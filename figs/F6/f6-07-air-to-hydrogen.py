@@ -4,7 +4,7 @@ from _f6_07 import AIR, GREY, INK, MOLECULE, SLIP, dot, figure, page, say, tint
 
 
 GASES = (("hydrogen", "hydrogen", (0.65, 0.14, "right")), ("ammonia", "ammonia", (-0.2, 0.18, "left")), ("carbon monoxide", "carbon monoxide", (0.25, -0.15, "right")),
-         ("carbon dioxide", "carbon dioxide", (0.25, -0.15, "right")), ("chlorine", "chlorine", (0.25, -0.15, "right")), ("diethyl ether", "ether", (-0.25, 0.15, "left")))
+         ("carbon dioxide", "carbon dioxide", (0.25, -0.15, "right")), ("chlorine", "chlorine", (-0.25, 0.15, "left")), ("diethyl ether", "ether", (0.25, -0.15, "right")))
 assert round(AIR * 1.247, 1) == 36.0
 
 

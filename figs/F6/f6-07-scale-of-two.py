@@ -16,7 +16,7 @@ def scale_of_two(c):
     xl, xr = 2.6, 8.0
     for x, step, top in ((xl, 2, 20), (xr, 1, 40)):
         c.segment((x, Y(0)), (x, Y(39)), color=GREY, width=1.6)
-        for m in range(0, 39, 2):
+        for m in range(4, 39, 2):
             side = -1 if x == xl else 1
             c.segment((x, Y(m)), (x + side * (0.22 if m % 10 == 0 else 0.12), Y(m)), color=GREY, width=0.9)
     say(c, xl, Y(39) + 0.3, "hydrogen gas = 1", color=GREY)
@@ -29,6 +29,6 @@ def scale_of_two(c):
         say(c, xr + 0.4, Y(m) + up, f"{m:g}", pos="right", color=SOURCE)
         say(c, 5.3, Y(m) + (0.24 if name != "ammonia" else -0.24), name)
     c.segment((xl, Y(1)), (xr, Y(1)), color="#B4322A", width=2.4)
-    say(c, xl - 0.4, Y(1) - 0.2, "0.5", pos="left", color="#B4322A")
-    say(c, xr + 0.4, Y(1) - 0.2, "1", pos="right", color="#B4322A")
-    say(c, xr + 1.0, Y(1) - 0.02, ["the piece in", "hydrogen chloride"], pos="right", color="#B4322A")
+    say(c, xl - 0.4, Y(1) - 0.05, "0.5", pos="left", color="#B4322A")
+    say(c, xr + 0.4, Y(1) - 0.05, "1", pos="right", color="#B4322A")
+    say(c, xr + 1.0, Y(1) - 0.05, ["the piece in", "hydrogen chloride"], pos="right", color="#B4322A")

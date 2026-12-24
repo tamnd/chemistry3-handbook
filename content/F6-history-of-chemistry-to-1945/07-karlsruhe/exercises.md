@@ -75,7 +75,7 @@ Two flasks have the same volume, the same temperature and the same pressure. One
 :::
 
 ::: exercise exr:krl-calomel (Read the page) {level=2 kind=context}
-The print takes calomel vapour as $\ce{HgCl}$. At the congress Kekulé said that he would rather take $\ce{Hg2Cl2}$ for the solid, and think that it splits in the heat into Hg and $\ce{HgCl2}$ [@wurtz1860]. Lothar Meyer tells of the same idea in his book and argues with it [@meyer1864, pages 100 and 101].
+The print takes calomel vapour as $\ce{HgCl}$. At the congress Kekulé said that he would rather take $\ce{Hg2Cl2}$ for the solid, and think that it splits when it turns into vapour [@wurtz1860]. Lothar Meyer tells in his book into what: into Hg and $\ce{HgCl2}$. And he argues with the idea [@meyer1864, pages 100 and 101].
 
 1. Compute the weight of a molecule HgCl. Then compute the mean of one Hg and one $\ce{HgCl2}$. What can the density tell you?
 2. Would the atomic weight of mercury change, if Kekulé were right?

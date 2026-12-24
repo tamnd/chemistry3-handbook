@@ -48,11 +48,11 @@ Read the first question once more. This is what your teacher tells you in the fi
 
 What did they decide? The sources do not agree in the tone. Wurtz writes that the talk on the questions led to no resolution. Dmitri Mendeleev, 26 years old, wrote a letter to his teacher at home two days after the end, and he tells of a proposal of the committee on the two words that was read on the second day [@rakocevic2019]. In the last session the chairman asked the hall, and it expressed one *wish*: whoever uses the doubled weights may put a bar through the letter [@wurtz1860]. That is all that came out on paper.
 
-Now defend the others. Three of the voices against the new weights had good reasons.
+Not everybody was in a hurry. Listen to three voices that asked for care. Only the second one speaks against a quick reform.
 
-- *Equivalents are measured.* Hermann Kopp said in the committee that the notion of the equivalent is perfectly clear, and that it needs neither molecules nor atoms. Chapter 6 has shown you that he was right: Wollaston's 40 for copper is a fact.
+- *Equivalents are measured.* Hermann Kopp said in the committee that the notion of the equivalent is perfectly clear, and that it needs neither molecules nor atoms. Chapter 6 has shown you that he was right: Wollaston's 40 for copper is a fact. Kopp was no enemy of the new weights. As chairman of the committee he said that some atomic weights should probably be doubled, but that the signs must not be mixed up.
 - *It is too early.* Alphonse Normandy from London said that the people who wanted the reform were those who worked on organic chemistry, and that they did not even agree among themselves. So why carry their quarrel into the chemistry of metals and salts?
-- *Somebody has to use the numbers.* Jean-Baptiste Dumas sat in the chair on the last day. Twenty years ago, he said, the table of Berzelius was the support of the science and the guide of industry, and today nothing stands in its place. A change of numbers costs something, and others pay for it.
+- *Somebody has to use the numbers.* Jean-Baptiste Dumas led the third meeting of the committee. The confusion of the day harms the teaching, the science and the works that must rely on it, he said. Twenty years earlier the table of Berzelius had been the support of the whole science and the guide of the works, and now nothing had such authority. That sounds like a wish for *one* table, and the report does not say which. We add a thought of our own: a change of numbers costs something too, and others pay for it.
 
 And could a vote have helped? Kekulé himself said no: it is not enough to impose a theory or a way of writing by a vote, but talk is necessary, and it will bear fruit [@wurtz1860].
 

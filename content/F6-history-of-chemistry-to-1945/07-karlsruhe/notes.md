@@ -42,7 +42,7 @@ The *Sunto* has a little more than 50 small pages in the English print, and the 
 
 ## Talk about it
 
-1. Dumas said that a change of numbers hurts teachers and factories. When is a better number worth the trouble? Think of a country that changes the side of the road on which it drives.
+1. Dumas said that two kinds of numbers side by side hurt teachers and factories. But a change costs something too. When is a better number worth the trouble? Think of a country that changes the side of the road on which it drives.
 2. Pavesi gave out the print *after* the last vote. Would you have done it before the first one?
 3. Is there a question in your school on which people vote, although it cannot be settled by a vote?
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="212.67pt" viewBox="0 0 339.92 212.67">
 <!-- figure f6-07-air-to-hydrogen from figs/F6/f6-07-air-to-hydrogen.py, function air_to_hydrogen; fig:krl-air-to-hydrogen -->
-<metadata id="m3-figure">{"name": "f6-07-air-to-hydrogen", "source": "figs/F6/f6-07-air-to-hydrogen.py", "function": "air_to_hydrogen", "labels": ["fig:krl-air-to-hydrogen"], "sha256": "7a7456f6fdfec816fce7499bb5b4ad493b0761a4898908b2b0453462ff42ea1c", "kind": "graph", "alt": "A graph. Across the density against air from 0 to 3, up the weight of the molecule from 0 to 90. A straight line through zero goes through 28.87 at the density 1. On it stand hydrogen 2, ammonia 17, carbon monoxide 28, carbon dioxide 44, chlorine 71 and ether 74. A ring at the density 1.247 is the old measurement for hydrogen chloride."}</metadata>
+<metadata id="m3-figure">{"name": "f6-07-air-to-hydrogen", "source": "figs/F6/f6-07-air-to-hydrogen.py", "function": "air_to_hydrogen", "labels": ["fig:krl-air-to-hydrogen"], "sha256": "0873c4d3a5c1456c86994010fa5369178112f614f9b615324f37fa13ab80e85c", "kind": "graph", "alt": "A graph. Across the density against air from 0 to 3, up the weight of the molecule from 0 to 90. A straight line through zero goes through 28.87 at the density 1. On it stand hydrogen 2, ammonia 17, carbon monoxide 28, carbon dioxide 44, chlorine 71 and ether 74. A ring at the density 1.247 is the old measurement for hydrogen chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -259,21 +259,21 @@
 <use xlink:href="#glyph-0-18" x="243.762" y="108.048"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="280.083" y="61.801"/>
-<use xlink:href="#glyph-0-13" x="283.915" y="61.801"/>
-<use xlink:href="#glyph-0-24" x="288.732" y="61.801"/>
-<use xlink:href="#glyph-0-16" x="291.095" y="61.801"/>
-<use xlink:href="#glyph-0-11" x="295.607" y="61.801"/>
-<use xlink:href="#glyph-0-10" x="298.937" y="61.801"/>
-<use xlink:href="#glyph-0-19" x="301.363" y="61.801"/>
-<use xlink:href="#glyph-0-18" x="306.216" y="61.801"/>
+<use xlink:href="#glyph-0-21" x="232.755" y="54.018"/>
+<use xlink:href="#glyph-0-13" x="236.587" y="54.018"/>
+<use xlink:href="#glyph-0-24" x="241.403" y="54.018"/>
+<use xlink:href="#glyph-0-16" x="243.766" y="54.018"/>
+<use xlink:href="#glyph-0-11" x="248.278" y="54.018"/>
+<use xlink:href="#glyph-0-10" x="251.609" y="54.018"/>
+<use xlink:href="#glyph-0-19" x="254.035" y="54.018"/>
+<use xlink:href="#glyph-0-18" x="258.887" y="54.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="253.533" y="48.866"/>
-<use xlink:href="#glyph-0-25" x="257.535" y="48.866"/>
-<use xlink:href="#glyph-0-13" x="260.364" y="48.866"/>
-<use xlink:href="#glyph-0-18" x="265.18" y="48.866"/>
-<use xlink:href="#glyph-0-11" x="269.182" y="48.866"/>
+<use xlink:href="#glyph-0-18" x="289.678" y="56.649"/>
+<use xlink:href="#glyph-0-25" x="293.68" y="56.649"/>
+<use xlink:href="#glyph-0-13" x="296.509" y="56.649"/>
+<use xlink:href="#glyph-0-18" x="301.325" y="56.649"/>
+<use xlink:href="#glyph-0-11" x="305.327" y="56.649"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-13" x="168.032" y="123.048"/>

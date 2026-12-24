@@ -36,7 +36,7 @@ You need about 40 minutes and a pencil. The full list with 126 lines is in the d
 3. *Slips.* One line of the sample has a town in the wrong country. Which one? Correct the count of question 1.
 4. *140 or 126?* Write three different reasons why a report can say 140 and a list 126, and for each of them one paper that could decide.
 5. *The callers.* 45 people signed the letter, and 20 of them are on the list. What percent is this? Among the ones who are not on the list are Liebig, Wöhler and Hofmann. Write down four thinkable reasons why a name is missing. How many of them can the list itself tell you?
-6. *First names.* For 68 of 126 names there is no first name at all. A friend says: "So up to 68 women could have been there." Is the sentence false? Is it honest?
+6. *First names.* For 66 of 126 names there is no first name at all. A friend says: "So up to 66 women could have been there." Is the sentence false? Is it honest?
 
 | Question | What the list shows | What it does not show |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ Two lists and what they share. The letter has 45 names and the list of the congr
 
 *The callers.* 20 of 45 is 44 percent. Thinkable reasons: no time, no money, an illness, no wish to quarrel, a plan that changed. The list tells you none of them. It shows *that* a name is missing. It is silent about *why*.
 
-*First names.* The sentence is not false in logic, and it is not honest. The list does not exclude it, and all that we know about universities in 1860 speaks against it. "The source does not say" is no licence to say anything one likes. The honest sentence is: "We know of no woman on this list, and the list has no first name for 68 people."
+*First names.* The sentence is not false in logic, and it is not honest. The list does not exclude it, and all that we know about universities in 1860 speaks against it. "The source does not say" is no licence to say anything one likes. The honest sentence is: "We know of no woman on this list, and the list has no first name for 66 people."
 
 ## Change one thing {#sec:krl-lab-list-change}
 

@@ -4,7 +4,7 @@ title: The Hall and the List
 
 ## 126 names or 140 people? {#sec:krl-hall}
 
-"140 chemists met together", says the report of the congress. Then it gives the list, and the list has 126 names. A note says that this is the printed list of members with additions by hand [@wurtz1860]. German accounts have 127 [@wikipediaweltzien2026]. An Italian page tells of 129 people who had said that they would come [@poeti2020].
+"140 chemists met together", says the report of the congress. Then it gives the list, and the list has 126 names. A note says that this is the printed list of members with additions by hand [@wurtz1860]. Two pages of today have 127, a German one [@wikipediakarlsruherkongress2026] and an Italian one [@poeti2020].
 
 Which number is right? Perhaps each of them is, and they count different things: people who wrote "yes", people who paid and got on a list, people who sat on a chair on one of the three days. A list is made by somebody, on one day, for one purpose. It is not a photograph of a hall.
 
@@ -31,7 +31,7 @@ Why then did it need the congress? Reading is one thing, and hearing a person wh
 (The English words are ours.) Four years after the congress Meyer had a book out that is built on it [@meyer1864]. That is how the vote was taken: one reader after another, each at his own desk.
 
 ::: figure fig:krl-names-and-later {fig=f6-07-names-and-later width=1}
-Six names of the list, and what these men did in the years after it. Our sources are pages on Cannizzaro [@encyclopediacannizzaro2026], Kekulé [@sciencehistorykekule2026] [@wikipediakekule2026], Meyer [@encyclopediameyer2018] and Borodin [@wikipediaborodin2026], the table of 1869 [@mendeleev1869] and an obituary of Gilbert [@timesgilbert1901].
+Six names of the list, and what these men did in the years after it. Our sources are pages on Cannizzaro [@encyclopediacannizzaro2026] [@tilden1912], Kekulé [@sciencehistorykekule2026] [@wikipediakekule2026], Meyer [@encyclopediameyer2018] and Borodin [@wikipediaborodin2026], the table of 1869 [@mendeleev1869] and an obituary of Gilbert [@timesgilbert1901].
 :::
 
 *Alexander Borodin* deserves a second look. The list has him under St. Petersburg. He was in his twenties, a doctor of medicine who had turned to chemistry. We have two sources for him, and they do not even agree on the year of his birth: 1833 [@wikipediaborodin2026] or 1834 [@natureborodin1934]. Ten years later he was a professor of chemistry, and his first symphony had been played in public. In 1872 he helped to found medical courses for women, and he gave lectures there without pay [@wikipediaborodin2026] [@natureborodin1934]. He taught chemistry for the rest of his life.

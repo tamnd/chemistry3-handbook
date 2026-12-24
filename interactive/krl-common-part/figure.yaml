@@ -20,8 +20,8 @@ say:
     en: "Some bars light up, and others have a rest. A weight of an atom must fit all of them."
     vi: "Vài thanh sáng lên, các thanh khác còn dư. Khối lượng nguyên tử phải khớp với mọi thanh."
   largest:
-    en: "All six light up. This is the largest brick that does it. So the table gives 35.5 for the atom, or a whole part of it."
-    vi: "Cả sáu thanh đều sáng. Đây là viên gạch lớn nhất làm được vậy. Bảng cho nguyên tử 35,5, hoặc một phần nguyên của nó."
+    en: "All six light up. This is the largest brick that does it. So the table gives 35.5 for the atom, or 35.5 divided by a whole number."
+    vi: "Cả sáu thanh đều sáng. Đây là viên gạch lớn nhất làm được vậy. Bảng cho nguyên tử 35,5, hoặc 35,5 chia cho một số nguyên."
   half:
     en: "All six light up here too. But each bar now has an even number of bricks. Nothing in the table asks for so small a piece."
     vi: "Ở đây cả sáu thanh cũng sáng. Nhưng thanh nào cũng có số viên chẵn. Không gì trong bảng đòi một mẩu nhỏ như vậy."

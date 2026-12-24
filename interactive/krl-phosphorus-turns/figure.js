@@ -18,7 +18,7 @@ chbFigure("krl-phosphorus-turns", (function () {
       var P = atoms(v), d = [], i, j;
       for (i = 0; i < 4; i++) for (j = 0; j < i; j++) d.push(Math.hypot(P[i][0] - P[j][0], P[i][1] - P[j][1]));
       d.sort(function (a, b) { return a - b; });
-      return { near: d[0], far: d[5], say: d[0] < 50 ? "hidden" : d[0] > 150 ? "square" : d[2] < 137 && d[3] > 205 ? "triangle" : "any" };
+      return { near: d[0], far: d[5], say: d[0] < 20 ? "hidden" : d[0] > 150 ? "square" : d[2] < 137 && d[3] > 205 ? "triangle" : "any" };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi";
