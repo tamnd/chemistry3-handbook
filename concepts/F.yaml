@@ -1416,6 +1416,7 @@
 - id: implicit-method
   term:
     en: implicit method
+    vi: phương pháp ẩn
   forms:
     en: [implicit methods]
   home: F5/08-many-reactions/03-look-from-the-end
@@ -1423,6 +1424,7 @@
 - id: step-size-control
   term:
     en: step size control
+    vi: điều khiển độ dài bước
   home: F5/08-many-reactions/04-a-step-that-chooses-its-length
   prerequisites: [numerical-solution, tolerance]
 - id: component

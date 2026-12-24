@@ -1727,6 +1727,66 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: implicit method
+    vi: phương pháp ẩn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step size control
+    vi: điều khiển độ dài bước
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step (of a mechanism)
+    vi: giai đoạn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: network (of reactions)
+    vi: mạng phản ứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: run (of a program)
+    vi: lượt chạy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: push (a small change of an amount)
+    vi: cú đẩy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: speed (with which a push dies out)
+    vi: tốc độ tắt
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stiff (equations)
+    vi: cứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: storm (in a run)
+    vi: cơn bão
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: floor (of a tolerance)
+    vi: mức sàn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trace (in the air)
+    vi: chất vết
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: clean air
+    vi: không khí sạch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: byte
     vi: byte
     home: F5
