@@ -1,0 +1,30 @@
+code: F7
+title: Symmetry and Group Theory in Chemistry
+description: >-
+  Turn a snowflake by 60 degrees, and nobody can tell that you did it. This "nothing" is worth a lot. You begin with a paper triangle, two mirrors on a hinge and models of clay, and you list the moves after which a thing looks the same. Then you find out what such a list can do. It says which molecules can have a dipole, how many bands the infrared light finds in carbon dioxide, which orbitals can mix, why five d orbitals split into three and two, and why no crystal has a fivefold axis. You build the first table of characters from six moves of ammonia, with no book beside you, and you know of each step if it is proved or only checked. At the end you count bands with your fingers, open a published spectrum, and say which of two platinum complexes was in the sample.
+slug: symmetry-and-group-theory-in-chemistry
+level: undergraduate
+year: 3
+budget: 380
+prerequisites: [F1, P1]
+math3: [A3]
+phys3: []
+cas: [65, 75]
+units: SI
+lean_lib: F7
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-moves-that-change-nothing
+  - 02-point-groups
+  - 03-what-symmetry-forbids-at-once
+  - 04-multiplication-tables
+  - 05-moves-as-matrices
+  - 06-the-character-table
+  - 07-taking-apart
+  - 08-counting-wiggles
+  - 09-which-ones-light-can-see
+  - 10-combining-orbitals
+  - 11-octahedra
+  - 12-symmetry-that-breaks
+  - 13-crystals
+  - 14-fluxional-molecules
