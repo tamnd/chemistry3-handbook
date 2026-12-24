@@ -81,7 +81,7 @@ In 2006 the hole had a mean area of 26.6 million square kilometres. The whole ea
 :::
 
 ::: exercise exr:ozn-one-in-a-million {level=2 kind=computation}
-How many single atoms are there beside the ozone? The wide door is balanced (@eq:ozn-fast).
+How many single atoms are there beside the ozone? The wide door is balanced, as @eq:ozn-fast says.
 
 1. Show that $[\mathrm{O}]/[\mathrm{O_3}] = J_3/(k_2[\mathrm{O_2}][\mathrm{M}])$.
 2. Compute it for 40 km and for 20 km, with the table of @ex:ozn-chapman. Take $k_2 = 9.1\times 10^{-34}$ at 40 km and $1.27\times 10^{-33}$ at 20 km. Oxygen is 0.2095 of the air.

@@ -1,9 +1,8 @@
 key: wmo2022
 type: report
-authors:
-  - "World Meteorological Organization"
 title: "Scientific Assessment of Ozone Depletion: 2022"
-publisher: "World Meteorological Organization, Geneva, GAW Report No. 278"
+publisher: World Meteorological Organization
+number: "Geneva, GAW Report No. 278"
 year: 2022
 url: https://csl.noaa.gov/assessments/ozone/2022/
 accessed: 2026-12-24

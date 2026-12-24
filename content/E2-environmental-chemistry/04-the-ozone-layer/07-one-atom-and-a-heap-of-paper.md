@@ -70,4 +70,4 @@ Did you guess that the twenty numbers are alike? They are not. The most frequent
 
 **From the paper to the sky.** Three things are different up there, and each makes the number larger. The chance to fall asleep is much smaller than one in six, so a chain is much longer. The chlorine wakes up again, many times. And it does this for years, until the air sinks and the rain takes it. In this way one atom comes to more than 100,000 molecules of ozone [@epaozonelayer2026].
 
-**What this lab leaves out.** The die knows nothing of light, of cold and of ice. Its chance is the same at each throw, while in the sky it changes with the height and the season. The game also takes for granted that an O is always at hand. Over the pole it is not, and there the atom needs another round (@eq:ozn-polar-sum).
+**What this lab leaves out.** The die knows nothing of light, of cold and of ice. Its chance is the same at each throw, while in the sky it changes with the height and the season. The game also takes for granted that an O is always at hand. Over the pole it is not, and there the atom needs another round, the one of @eq:ozn-polar-sum.

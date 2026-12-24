@@ -49,7 +49,7 @@ In 2002 there were 544.3 ppt of CFC-12 in the air, and in 2019 there were 504.6 
 
 A guess first: 17 years are a sixth of 102 years, so about a sixth should be gone.
 
-The sum. What stays is $544.3 \times \mathrm{e}^{-17/102} = 461$ ppt, 15 percent less. But only 7 percent less was measured. So something still came in. How much must it be each year? With a steady source $S$ the box of Chapter 1 gives (@eq:wdg-tau-k)
+The sum. What stays is $544.3 \times \mathrm{e}^{-17/102} = 461$ ppt, 15 percent less. But only 7 percent less was measured. So something still came in. How much must it be each year? With a steady source $S$ @eq:wdg-tau-k for the box of Chapter 1 gives
 $$ S = \frac{504.6 - 460.7}{102 \times (1 - \mathrm{e}^{-17/102})} = 2.8\ \text{ppt a year}, $$
 and with 120.9 g/mol and $1.77\times 10^{20}$ mol of air this is 60,000 tonnes a year.
 
