@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Cyclohexane_conformation
 accessed: 2026-12-23
 open: true
 note: "Read for the heights of the half-chair, the boat and the twist form over the chair, for the number of flips in a second, and for the story of Hermann Sachse. The page Rotamer has the same rate."
+uses:
+  F7/14: "The height of the flip of cyclohexane and its one and two lines of hydrogen."
