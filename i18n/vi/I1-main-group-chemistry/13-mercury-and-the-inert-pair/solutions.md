@@ -144,7 +144,7 @@ $v/c = Z\sqrt{27{,}2/511\,000} = Z/137$. Công thức này vẫn đúng hoàn to
 
 ::: solution exr:ine-derive-speed
 *Electron chậm.* $\tfrac12 m v^2 = 13{,}6\,Z^2$ eV. Chia cho $\tfrac12 mc^2 = 255\,500$ eV:
-$$ \left(\frac{v}{c}\right)^2 = \frac{\qty{13.6}{}\,Z^2}{255{,}500}, \qquad \frac{v}{c} = \qty{0.0073}{}\,Z = \frac{Z}{137}. $$
+$$ \left(\frac{v}{c}\right)^2 = \frac{\qty{13.6}{}\,Z^2}{255\,500}, \qquad \frac{v}{c} = \qty{0.0073}{}\,Z = \frac{Z}{137}. $$
 
 *Chỗ yếu.* $\tfrac12 mv^2$ chỉ đúng với vật chậm, và ở $0{,}58\,c$ thì nó sai.
 
