@@ -1,0 +1,13 @@
+id: propane-1-3-diamine
+name: propane-1,3-diamine
+formula: C3H10N2
+charge: 0
+smiles: "NCCCN"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, 0.2]
+    - [-0.866, -0.3]
+    - [0, 0.2]
+    - [0.866, -0.3]
+    - [1.732, 0.2]

@@ -1,0 +1,47 @@
+# P6, chapter 5. The terms of the sum over the levels of a molecule that turns, T in units of theta_r. The still picture is
+# figs/P6/p6-05-heat-the-rotor.py.
+inputs:
+  - key: t
+    label: {en: "Temperature T, in units of θr", vi: "Nhiệt độ T, tính theo θr"}
+    min: 0.2
+    max: 30
+    step: 0.2
+    start: 5
+readout:
+  - key: sum
+    label: {en: "Full sum", vi: "Tổng đầy đủ"}
+    unit: ""
+    digits: 3
+  - key: low
+    label: {en: "The short formula is too low by", vi: "Công thức ngắn thấp hơn"}
+    unit: "%"
+    digits: 1
+  - key: heat
+    label: {en: "Heat capacity", vi: "Nhiệt dung"}
+    unit: "R"
+    digits: 3
+  - key: top
+    label: {en: "Level with the most molecules", vi: "Mức có nhiều phân tử nhất"}
+    unit: ""
+    digits: 0
+say:
+  asleep:
+    en: "Nearly all molecules are on the level J = 0. The sum is close to 1, and the short formula is of no use."
+    vi: "Gần như mọi phân tử đều ở mức J = 0. Tổng gần bằng 1, và công thức ngắn không dùng được."
+  waking:
+    en: "A few levels are open. Add the terms, for the short formula misses a third of a state."
+    vi: "Một vài mức đã mở. Hãy cộng các số hạng, vì công thức ngắn thiếu một phần ba trạng thái."
+  good:
+    en: "Many levels are open. The short formula is good to 3 percent or better."
+    vi: "Nhiều mức đã mở. Công thức ngắn đúng đến 3 phần trăm hoặc tốt hơn."
+# By hand: at t = 5 the terms are 1, 3e^-0.4 = 2.011, 5e^-1.2 = 1.506, 7e^-2.4 = 0.635, 9e^-4 = 0.165, 11e^-6 = 0.027 and
+# 13e^-8.4 = 0.003, together 5.347. At t = 0.2 they are 1 and 3e^-10 = 0.000136. At t = 1 the text has 1.4184.
+checks:
+  - in: {t: 0.2}
+    out: {sum: 1.0001362, short: 0.2, low: 80.00272362, heat: 0.01361627003, top: 0, say: asleep}
+  - in: {t: 1}
+    out: {sum: 1.418442639, short: 1, low: 29.50014525, heat: 1.072912758, top: 0, say: waking}
+  - in: {t: 5}
+    out: {sum: 5.347202054, short: 5, low: 6.493153807, heat: 1.001048177, top: 1, say: waking}
+  - in: {t: 30}
+    out: {sum: 30.33556978, short: 30, low: 1.106192454, heat: 1.000025334, top: 3, say: good}

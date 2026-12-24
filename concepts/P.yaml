@@ -1514,13 +1514,13 @@
     vi: nhiệt độ đặc trưng
   forms:
     en: [characteristic temperatures]
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/01-the-staircase
   prerequisites: [partition-function, energy-level]
 - id: equipartition
   term:
     en: equipartition
     vi: sự phân bố đều năng lượng
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/04-a-molecule-that-shakes
   prerequisites: [heat-capacity, partition-function]
 - id: symmetry-number
   term:
@@ -1528,19 +1528,19 @@
     vi: số đối xứng
   forms:
     en: [symmetry numbers]
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/03-equal-ends
   prerequisites: [partition-function, rigid-rotor]
 - id: ortho-and-para-hydrogen
   term:
     en: ortho and para hydrogen
     vi: hydrogen ortho và hydrogen para
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [rigid-rotor, antisymmetry]
 - id: nuclear-spin-isomers
   term:
     en: nuclear spin isomers
     vi: đồng phân spin hạt nhân
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [ortho-and-para-hydrogen]
 - id: einstein-model
   term:
