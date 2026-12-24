@@ -63,7 +63,7 @@ Thứ tự của ba trường hợp không phải ngẫu nhiên. Trường hợp
 Từ một tín hiệu đến một cơ chế, kèm số chương. Con đường đi thành vòng: một cơ chế còn sống sót cho một dự báo, và dự báo ấy cần một tín hiệu mới.
 :::
 
-Nếu bạn đã theo một lối đi xuyên qua các chương này thì đó là lối đi sau đây. Một tín hiệu trở thành một lượng chất (Chương 1). Một lượng chất trở thành một bậc (Chương 2) và một hằng số với sai số trung thực (Chương 3). Bậc ấy đến với các danh sách giai đoạn, và phần lớn chúng chết (Chương 4 và 6). Hơi ấm cho một độ dốc, và độ dốc nói về rào năng lượng cao nhất trên đường đi (Chương 5 và 7). Áp suất, ánh sáng, chất trợ giúp và đám đông của một chất lỏng, mỗi thứ hỏi một câu riêng (Chương 8 đến 13). Rồi con đường lại bắt đầu từ đầu.
+Nếu bạn đã theo một lối đi xuyên qua các chương này thì đó là lối đi sau đây. Một tín hiệu trở thành một lượng chất (Chương 1). Một lượng chất trở thành một bậc (Chương 2) và một hằng số với sai số trung thực (Chương 3). Bậc ấy đến với các danh sách giai đoạn, và phần lớn chúng chết (Chương 4 và 6). Hơi ấm cho một độ dốc, và độ dốc nói về rào năng lượng cao nhất trên đường đi (Chương 5 và 7). Áp suất, ánh sáng, chất giúp việc và đám đông của một chất lỏng, mỗi thứ hỏi một câu riêng (Chương 8 đến 13). Rồi con đường lại bắt đầu từ đầu.
 
 ## Sáu câu hỏi cho một phản ứng mà bạn chưa biết {#sec:clo-six}
 
@@ -113,7 +113,7 @@ Bạn đã làm tất cả những điều này mà không biết A là gì.
 Sáu tập sách đi tiếp từ đây, và mỗi tập thêm điều gì. Chúng đã có trong kế hoạch, và phần lớn chưa được viết.
 :::
 
-Một điện cực có thể cho và nhận electron, và một điện áp vặn tốc độ của nó lên xuống (P7). Ánh sáng tạo ra một phân tử có chiếc đồng hồ của riêng nó (P9). Hai phân tử đơn lẻ đâm vào nhau trong chân không, và có người nhìn xem các mảnh bay về đâu (P14). Một mạng lưới có một trăm giai đoạn thì có những định luật riêng, và khi chỉ có ít phân tử thì may rủi cũng lên tiếng (P17). Một ion kim loại đổi các bạn đồng hành của mình (I7). Một enzyme là một chất trợ giúp có chiếc túi, và định luật của nó có phép cộng dưới gạch phân số, như giờ đây bạn đã đoán ra (B6).
+Một điện cực có thể cho và nhận electron, và một điện áp vặn tốc độ của nó lên xuống (P7). Ánh sáng tạo ra một phân tử có chiếc đồng hồ của riêng nó (P9). Hai phân tử đơn lẻ đâm vào nhau trong chân không, và có người nhìn xem các mảnh bay về đâu (P14). Một mạng lưới có một trăm giai đoạn thì có những định luật riêng, và khi chỉ có ít phân tử thì may rủi cũng lên tiếng (P17). Một ion kim loại đổi các bạn đồng hành của mình (I7). Một enzyme là một chất giúp việc có chiếc túi, và định luật của nó có phép cộng dưới gạch phân số, như giờ đây bạn đã đoán ra (B6).
 
 Nhưng trước hết là hai hàng cốc.
 
