@@ -22,7 +22,7 @@ readout:
 say:
   far:
     en: "K is large. At balance {percent} percent has turned to carbon dioxide and hydrogen. How long this takes, the table does not say."
-    vi: "K lớn. Khi cân bằng, {percent} phần trăm đã thành cacbon đioxit và hiđro. Mất bao lâu thì bảng không nói."
+    vi: "K lớn. Khi cân bằng, {percent} phần trăm đã thành carbon dioxide và hydrogen. Mất bao lâu thì bảng không nói."
   right:
     en: "K is larger than 1, and the products are ahead: {percent} percent has reacted."
     vi: "K lớn hơn 1 và phía sản phẩm nhiều hơn: {percent} phần trăm đã phản ứng."

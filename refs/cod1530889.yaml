@@ -1,0 +1,11 @@
+key: cod1530889
+type: web
+title: "Crystallography Open Database, entry 1530889: dipotassium heptafluoridotantalate(V)"
+publisher: Crystallography Open Database
+year: 1987
+url: https://www.crystallography.net/cod/1530889.html
+accessed: 2026-12-24
+open: true
+note: "P 2_1/c; the entry gives no temperature. It takes the places of the atoms from C. C. Torardi, L. H. Brixner and G. Blasse, Journal of Solid State Chemistry 67, 1987, pages 21 to 25."
+uses:
+  I2/01: "Seven fluorine atoms round tantalum, 191.9 to 197.6 pm, computed from the cell."

@@ -23,11 +23,11 @@ inputs:
     start: 12
 readout:
   - key: bond
-    label: {en: "Between the two joined mercury atoms", vi: "Giữa hai nguyên tử thủy ngân liên kết với nhau"}
+    label: {en: "Between the two joined mercury atoms", vi: "Giữa hai nguyên tử thuỷ ngân liên kết với nhau"}
     unit: "pm"
     digits: 0
   - key: next
-    label: {en: "To the nearest mercury atom of another piece", vi: "Tới nguyên tử thủy ngân gần nhất của mẩu khác"}
+    label: {en: "To the nearest mercury atom of another piece", vi: "Tới nguyên tử thuỷ ngân gần nhất của mẩu khác"}
     unit: "pm"
     digits: 0
   - key: count
@@ -36,10 +36,10 @@ readout:
 say:
   one:
     en: "Four atoms on one line: chlorine, mercury, mercury, chlorine. The thick stick is the bond between the two metal atoms."
-    vi: "Bốn nguyên tử trên một đường thẳng: chlorine, thủy ngân, thủy ngân, chlorine. Thanh đậm là liên kết giữa hai nguyên tử kim loại."
+    vi: "Bốn nguyên tử trên một đường thẳng: chlorine, thuỷ ngân, thuỷ ngân, chlorine. Thanh đậm là liên kết giữa hai nguyên tử kim loại."
   crowd:
     en: "The pieces stand side by side, and all point the same way. Mercury atoms of different pieces are much farther apart than the two of a pair."
-    vi: "Các mẩu đứng cạnh nhau và cùng hướng về một phía. Nguyên tử thủy ngân của các mẩu khác nhau cách nhau xa hơn nhiều so với hai nguyên tử của một cặp."
+    vi: "Các mẩu đứng cạnh nhau và cùng hướng về một phía. Nguyên tử thuỷ ngân của các mẩu khác nhau cách nhau xa hơn nhiều so với hai nguyên tử của một cặp."
 # By hand: the next atom is 447.95/sqrt(2) = 316.75 pm to the side and 1090.54/2 - 252.6 = 292.67 pm up; the root of the squares is 431.26 pm.
 checks:
   - in: {around: 0, turn: 24, tilt: 12}
