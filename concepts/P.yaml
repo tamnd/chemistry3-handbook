@@ -1426,7 +1426,7 @@
   term:
     en: Nernst equation
     vi: phương trình Nernst
-  home: P7/05-the-nernst-equation
+  home: P7/05-the-nernst-equation/01-from-one-border
   prerequisites: [galvanic-cell, chemical-potential]
 - id: overpotential
   term:
