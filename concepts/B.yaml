@@ -71,7 +71,7 @@
   term:
     en: hydrophobic effect
     vi: hiệu ứng kị nước
-  home: B1/02-water-weak-bonds-and-ph
+  home: B1/02-water-weak-bonds-and-ph/02-why-oil-hides
   prerequisites: [hydrogen-bond, entropy]
 - id: zwitterion
   term:
