@@ -36,9 +36,9 @@ Say first what would prove you wrong. If the two atoms were *not* bound, where w
 Two opinions, drawn as models of the electron density along the line between the inside atoms. The curves are invented. Both opinions agree on the distance, and they differ in the middle.
 :::
 
-What else could you ask? You could compute the same molecule with the two electrons of this bond *not* paired, so that no bond joins the inside atoms. This state is calculated to lie 80 kcal/mol, or 335 kJ/mol, higher [@wikipediapropellane2026]. This speaks for a bond of some kind. For its strength the estimates go from 59 to 65 kcal/mol, which is 247 to 272 kJ/mol, down to no strength at all. An ordinary C−C bond has about 350.
+What else could you ask? You could compute the same molecule with the two electrons of this bond *not* paired, so that no bond joins the inside atoms. This state is calculated to lie 80 kcal/mol, or 335 kJ/mol, higher [@wikipediapropellane2026]. This speaks for a bond of some kind. For its strength the estimates go from 59 to 65 kcal/mol, which is 247 to 272 kJ/mol, down to no strength at all. To pull the two halves of ethane apart costs 378 kJ/mol, from the heats of @sec:str-which-first.
 
-How can clever people look at one small molecule and disagree so much? Because they ask different questions with the same words. "Is there density in the middle?" "Do two electrons pair up?" "What does it cost to pull the atoms apart?" In ethane the three questions have one common answer, and so we have only one word. Here they come apart, and the word "bond" does not know which of them to follow. Chapter 5 of this volume comes back to such words.
+How can clever people look at one small molecule and disagree so much? Because they ask different questions with the same words. "Is there density in the middle?" "Do two electrons pair up?" "What does it cost to pull the atoms apart?" In ethane the three questions have one common answer, and so we have only one word. Here they come apart, and the word "bond" does not know which of them to follow.
 
 ## Much strain, and a high hill {#sec:str-strain-and-hill}
 
@@ -89,7 +89,7 @@ Seven rings, each with its strain and with the height of the hill for its openin
 
 The three rings with a strain near 110 to 140 have the highest hills, so there is *something* to the idea. But look at the right half. Bicyclo[2.2.0]hexane and spiropentane differ by 43 in strain, and the one with *less* strain has a hill that is 82 lower. If you had bet on strain, you would have lost by a factor of $10^{14}$ at room temperature.
 
-The difference lies in what happens at the pass. When the middle bond of bicyclo[2.2.0]hexane opens, two rings of four go away in one step. In spiropentane each bond belongs to one ring only. It opens, and the other ring keeps all its strain.
+A likely reason is what happens at the pass. When the middle bond of bicyclo[2.2.0]hexane opens, two rings of four go away in one step. In spiropentane each bond belongs to one ring only. It opens, and the other ring keeps all its strain.
 
 ::: figure fig:str-check-fast {fig=o3-02-check-fast-or-strained width=1}
 For @chk:str-fast. Four sentences about strained rings. Each one is allowed by the numbers of this section, forbidden by them, or neither.

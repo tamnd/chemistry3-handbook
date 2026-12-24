@@ -6,9 +6,9 @@ title: Bond Energies and Strain
 Rings of three, four and six straws. Each joint is a piece of wire that somebody bent to 109.5° before it went into the ring. The drawing is computed and is not a photograph.
 :::
 
-Cut three straws to the same length and join them to a triangle with three pieces of bent wire. Each wire was bent to 109.5°, the angle that four single bonds of a carbon atom have when nothing disturbs them. In the triangle it has to go down to 60°. You feel the wire push back. Let go of one corner, and the ring springs open.
+Cut three straws to the same length and join them to a triangle with three pieces of bent wire. Each wire was bent to 109.5°, the angle that four single bonds of a carbon atom have when nothing disturbs them. In the triangle it has to go down to 60°. You feel the wire push back. Let go before the last corner is in, and the ring gapes.
 
-Now look for the same thing in chemistry. By everything you feel in your fingers, a ring of three carbon atoms should not exist. But it does. It is called cyclopropane. It is a gas that catches fire easily, as the other small hydrocarbons of this chapter do [@pubchem2026]. You can cool it, store it and weigh it, and it does not spring open.
+Now look for the same thing in chemistry. By everything you feel in your fingers, a ring of three carbon atoms should not exist. But it does. It is called cyclopropane. It is a gas that catches fire easily, as the other small hydrocarbons of this chapter do [@pubchem2026]. You can cool it, store it and weigh it, and it does not fall open.
 
 So there must be a bill somewhere. Someone bent three joints by nearly fifty degrees each, and that costs energy. *How much? And who pays?*
 
