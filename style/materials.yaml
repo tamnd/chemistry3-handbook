@@ -913,3 +913,60 @@ raw-fish:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food, in a closed bag, on the same day", vi: "thùng rác thực phẩm, trong túi buộc kín, trong ngày"}
   note: "An adult handles it. It comes from the refrigerator shortly before the lab and goes away at once after it. The nose comes near the plate and nobody touches the fish. A person with an allergy to fish is not in the room. No child under six years takes part, and animals stay away. Hands are washed with soap before anything else is touched, and the plate and the knife are washed with hot water and soap."
+
+# The home labs of O3: two forks that turn, a drop of colour, a box with a string, and a marble on a fold (docs/plan/volumes/O3.md, Section 7)
+
+cork:
+  name: {en: "cork", vi: "nút bần"}
+  words: {en: ["cork", "corks"], vi: ["nút bần"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 2 pieces}
+  buy: {en: "a used one from the kitchen, or a shop for craft things", vi: "nút cũ trong bếp hoặc cửa hàng đồ thủ công"}
+  disposal: {en: "keep them for the next lab, or the waste bin", vi: "giữ lại cho lần sau, hoặc bỏ vào thùng rác"}
+  note: "Whole, dry and clean, about 2 cm wide or more. The cork lies on the table when a stick goes in, and the stick points at the table and never at the hand. Nobody cuts a cork with a knife. A small part: no child under six years and no animal is in the room."
+blunt-stick:
+  name: {en: "blunt wooden stick", vi: "que gỗ đầu tù"}
+  words: {en: ["blunt stick", "blunt sticks", "blunt wooden stick", "blunt wooden sticks"], vi: ["que gỗ đầu tù"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 6 pieces}
+  buy: {en: "a shop for craft things", vi: "cửa hàng đồ thủ công"}
+  disposal: {en: "keep them for the next lab, or the waste bin", vi: "giữ lại cho lần sau, hoặc bỏ vào thùng rác"}
+  note: "Round sticks of wood with two flat ends, 5 cm to 10 cm long, bought with this length. No pointed stick for meat, no toothpick, no match and no broken stick. Safety glasses on while the sticks go in and come out. Nobody walks about with a stick in the hand, and no face comes near the ends."
+paprika-powder:
+  name: {en: "sweet paprika powder", vi: "bột ớt ngọt paprika"}
+  words: {en: ["paprika", "paprika powder", "sweet paprika powder"], vi: ["bột ớt ngọt paprika", "bột paprika"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "with the oil in a paper towel, made wet with water, in a closed bag in the waste bin", vi: "thấm cùng dầu vào giấy thấm, làm ướt bằng nước, cho vào túi buộc kín rồi bỏ vào thùng rác"}
+  note: "Sweet paprika only, no hot paprika and no chilli, because these burn in the eyes. One pinch from a spoon, held low over the glass. Nobody blows at it, and nobody smells at the open bag. Safety glasses on, and hands are washed with soap before anybody touches an eye. Not for a person with an allergy to paprika or with asthma that dust sets off. Nobody eats it afterwards. The colour stays in cloth and wood, so paper lies under the glass."
+table-tennis-ball:
+  name: {en: "table tennis ball", vi: "quả bóng bàn"}
+  words: {en: ["table tennis ball", "table tennis balls"], vi: ["quả bóng bàn", "bóng bàn"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 2 pieces}
+  buy: {en: "a shop for sports things or toys", vi: "cửa hàng dụng cụ thể thao hoặc đồ chơi"}
+  disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Whole, light and dry. Never near a flame, a hot plate or a heater, because some balls burn fast. They are not cut and no hole is made in them. A ball on the floor makes a person fall, so it goes back into the box. A string at a ball is 50 cm long at most, and nobody puts it round a neck."
+hook-and-loop-tape:
+  name: {en: "hook and loop tape", vi: "băng dính gai"}
+  words: {en: ["hook and loop tape"], vi: ["băng dính gai", "băng gai"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 1 piece}
+  buy: {en: "a shop for craft things or for sewing things", vi: "cửa hàng đồ thủ công hoặc đồ may vá"}
+  disposal: {en: "keep it for the next lab, or the waste bin", vi: "giữ lại cho lần sau, hoặc bỏ vào thùng rác"}
+  note: "One piece of 20 cm at most, the kind with glue on its back. It is cut with scissors on a table, away from the hand. The patches are small parts: they are counted before and after, and no child under six years and no animal is in the room."
+marble:
+  name: {en: "glass marble", vi: "viên bi thuỷ tinh"}
+  words: {en: ["marble", "marbles", "glass marble"], vi: ["viên bi", "viên bi thuỷ tinh"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 1 piece}
+  buy: {en: "a toy shop", vi: "cửa hàng đồ chơi"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "A small part that can choke: no child under six years and no animal is in the room, and it never goes into the mouth. One marble only, whole and with no chip. It rolls and is never thrown. A rim or a towel at the end of the way stops it, and it is picked up at once, because a marble on the floor makes a person fall."
