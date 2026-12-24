@@ -1514,19 +1514,19 @@
   term:
     en: alchemy
     vi: giả kim thuật
-  home: F6/02-alchemies
+  home: F6/02-alchemies/01-what-did-they-do-all-day
   prerequisites: []
 - id: transmutation
   term:
     en: transmutation
   forms:
     en: [transmutations]
-  home: F6/02-alchemies
+  home: F6/02-alchemies/02-is-it-gold
   prerequisites: [alchemy]
 - id: pseudepigraphy
   term:
     en: pseudepigraphy
-  home: F6/02-alchemies
+  home: F6/02-alchemies/03-one-name-many-hands
   prerequisites: []
 - id: primary-source
   term:
