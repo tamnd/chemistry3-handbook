@@ -5,7 +5,7 @@ from _i2_02 import discs, molecule, page, panel, put
 from chb.figlib import FULL, figure
 
 # record, name, middle, donor atoms, turn, lewis
-UPPER = (("water", (1,), 0, 0.95), ("hydroxide", (1,), 0, 0.95), ("chloride", (1,), 0, 0.95), ("ammonia", (1,), 0, 0.95), ("pyridine", (4,), 90, 1.0),
+UPPER = (("water", (1,), 0, 0.95), ("hydroxide", (1,), 0, 0.95), ("chloride", (1,), 0, 0.95), ("ammonia", (1,), 0, 0.95), ("pyridine", (4,), 120, 1.0),
          ("cyanide", (1,), 0, 1.0), ("ethanoate", (3, 4), 0, 1.0))
 
 
@@ -17,14 +17,14 @@ def ten_molecules_mark_donors(c):
     page(c, FULL, 3.1)
     x = 0.1
     for name, atoms, turn, _ in UPPER:
-        wide = {"pyridine": 2.1, "cyanide": 1.95, "ethanoate": 2.4}.get(name, 1.62)
+        wide = {"pyridine": 2.1, "cyanide": 1.85, "ethanoate": 2.36}.get(name, 1.55)
         panel(c, x, 4.25, x + wide, 7.7)
         mol = molecule(name)
-        d = put(c, mol, (x + wide / 2, 6.1), bond=0.72, turn=turn, pairs="all")
+        d = put(c, mol, (x + wide / 2, 6.1), bond=0.7, turn=turn, pairs="all")
         discs(c, d, atoms, 0.21)
         c.text((x + wide / 2, 4.62), r"\strut " + name, gap=0)
-        x += wide + 0.13
-    assert x < 13.5, x
+        x += wide + 0.1233
+    assert abs(x - 13.4733) < 0.01, x
     for k, (name, atoms, words) in enumerate((("methane", (), "no pair at all"), ("pyrrole", (), "the pair works for the ring"),
                                               ("acetamide", (4,), "the pair of N is half away"))):
         x0 = 0.1 + 4.46 * k

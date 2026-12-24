@@ -12,7 +12,7 @@ def ammonium_has_no_hand(c):
     page(c, FULL, 2.15)
     panel(c, 0.1, 0.15, 5.2, 5.3, "ammonia")
     panel(c, 8.25, 0.15, 13.35, 5.3, "ammonium")
-    d = put(c, molecule("ammonia"), (1.95, 2.95), bond=0.92, lewis=True)
+    d = put(c, molecule("ammonia"), (1.95, 2.95), bond=0.92, turn=180, lewis=True)
     discs(c, d, (1,), 0.22)
     metal(c, (3.75, 2.95), r=0.4)
     hook(c, 4.6, 2.95, 0.22)

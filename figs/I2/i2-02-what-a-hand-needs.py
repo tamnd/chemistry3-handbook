@@ -45,7 +45,7 @@ def what_a_hand_needs(c):
         atoms += [(o, "O", OXYGEN, 0.3), (a, "", HYDROGEN, 0.17), (b, "", HYDROGEN, 0.17)]
         sticks += [(0, n, "#94A3B8" if k > 3 else "ink"), (n, n + 1, "ink"), (n, n + 2, "ink")]
     space(c, (6.7, 3.55), atoms, sticks, 32, 24, 0.0088)
-    for (x, y), a in (((4.3, 5.5), 70), ((9.2, 1.0), 200)):
+    for (x, y), a in (((4.3, 5.5), 70), ((9.05, 1.35), 200)):
         o = water((0, 0, 0), (math.cos(math.radians(a)), math.sin(math.radians(a)), 0), 1.57)
         space(c, (x, y), [(o[0], "O", OXYGEN, 0.27), (o[1], "", HYDROGEN, 0.16), (o[2], "", HYDROGEN, 0.16)], [(0, 1, "ink"), (0, 2, "ink")], 0, 0, 0.0082)
     c.text((11.72, 4.0), f("[Cu(H2O)6]", "2+"), size="large", gap=0)
