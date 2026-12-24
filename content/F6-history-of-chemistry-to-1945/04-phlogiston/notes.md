@@ -9,7 +9,7 @@ Jean Rey was born at Le Bugue about 1582 or 1583 and died in 1645 or later [@enc
 :::
 
 ::: note {for=history}
-Georg Ernst Stahl was born in 1659 and died in 1734. We know his words only from extracts in English on the pages of Le Moyne College, and not from the German and Latin books themselves [@stahl1718]. The pages of the *Dictionary* of Macquer come from the English edition of 1777, translated by James Keir [@macquer1777].
+Georg Ernst Stahl was born in 1659 and died in 1734. We know his words only from extracts in English on the pages of Le Moyne College, and not from the German and Latin books themselves [@stahl1718]. The pages of the *Dictionary* of Macquer come from the English edition of 1777, translated by James Keir [@macquer1777]. The first edition in French is of 1766 [@giuntapapers2026], and we have not compared the two. So some words that our speaker of 1773 takes from Macquer can be a few years younger than her lecture.
 :::
 
 ::: note {for=history}

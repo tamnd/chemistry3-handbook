@@ -5,12 +5,12 @@ from _f6_04 import FULL, GLASS, GREY, INK, METAL, SOURCE, WATER, WOOD, box, figu
 
 @figure("f6-04-lab-jar-over-water", size=(FULL, 2.7), aspect="auto", kind="drawing",
         alt="Two pictures with an arrow between them. On the first day two jars stand upside down on flat sticks in a dish of "
-            "water; in the bottom of the left jar, which is at the top now, is grey steel wool. The water stands equally high "
-            "inside and outside. After some days the wool is brown, the water in the left jar has risen, and a measure goes from "
-            "the rim to the water. In the right jar the water has not moved.")
+            "water; in the bottom of the left jar, which is at the top now, is grey steel wool. Both jars are full of air down "
+            "to the rim, and the water stands around them. After some days the wool is brown, the water in the left jar has risen, and a measure goes from "
+            "the rim to the water. In the right jar the water is still at the rim.")
 def lab_jar_over_water(c):
     page(c, FULL, 2.7)
-    for x0, name, wool, rise in ((0.15, "first day", METAL, 0.0), (7.15, "after some days", "#9A4B1E", 0.85)):
+    for x0, name, wool, rise in ((0.15, "first day", METAL, 0.0), (7.15, "after some days", "#9A4B1E", 1.1)):
         say(c, x0 + 3.05, 6.45, rf"\textbf{{{name}}}", size="normalsize")
         box(c, x0 + 0.1, 0.72, x0 + 6.0, 1.45, tint(WATER, 0.55), None)
         c.path([(x0, 1.75), (x0 + 0.1, 0.7), (x0 + 6.0, 0.7), (x0 + 6.1, 1.75)], color=GREY, width=1.8)
@@ -19,7 +19,8 @@ def lab_jar_over_water(c):
             r, top = 0.95, 5.75
             for s in (-0.75, 0.75):
                 box(c, q + s - 0.18, 0.74, q + s + 0.18, 0.88, tint(WOOD, 0.4), WOOD, 0.8)
-            level = 1.45 + (rise if full else 0)
+            level = 0.95 + (rise if full else 0)
+            box(c, q - r, 0.9, q + r, 1.5, "white", None)
             box(c, q - r, 0.9, q + r, level, tint(WATER, 0.45), None)
             c.segment((q - r, level), (q + r, level), color=GLASS, width=1.0)
             c.path([(q - r, 0.9), (q - r, top - 0.12), (q - r + 0.12, top), (q + r - 0.12, top), (q + r, top - 0.12), (q + r, 0.9)], color=GLASS, width=2.0)

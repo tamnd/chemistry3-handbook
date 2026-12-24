@@ -58,7 +58,7 @@ One small thing is wrong in the English text that we read: the 28 grains are add
 How many grains must be added if the cork were denser or lighter? The strip always weighs 6 grains. The dot is the strip of Guyton. On the web you move the density and see the balance tilt.
 :::
 
-And now he takes the step that makes this a theory. We live on the bottom of a sea of air. If phlogiston is lighter than air, as cork is lighter than water, then a metal with phlogiston in it is lighter *in air* than without it. Take the phlogiston out, and the calx is heavier. Not because it has more matter, but because it has lost its cork. In an empty space, he would say, everything is as it should be: there the metal is heavier than its calx.
+And now he takes the step that makes this a theory. We live on the bottom of a sea of air. If phlogiston is lighter than air, as cork is lighter than water, then a metal with phlogiston in it is lighter *in air* than without it. Take the phlogiston out, and the calx is heavier. Not because it has more matter, but because it has lost its cork. By this picture, in an empty space everything is as it should be: there the metal is heavier than its calx. The thought of the air is older than Guyton. It comes from Jean Pierre Chardenon, a member of the academy of Dijon (@sec:phg-who-else). Guyton himself went further. He held that phlogiston is lighter than *every* other substance, so that it makes a body lighter in whatever the body is weighed [@encyclopediaguyton2026].
 
 It is a fine thought. It uses only a law that is 2,000 years old. It needs no miracle and no negative weight. And it can be tested with a number that each chemist of 1772 knew.
 

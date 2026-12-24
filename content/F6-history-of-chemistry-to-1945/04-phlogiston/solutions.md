@@ -61,7 +61,7 @@ For the solution of @exr:phg-magnesium. The full gain of five metals. The lighte
 :::
 
 ::: solution exr:phg-air-for-wool
-1. Most people guess the bottle.
+1. Many may guess the bottle.
 2. $10 \times \dfrac{48.0}{111.7} = 4.30$ g of oxygen. This is $4.30/32.0 = 0.134$ mol, or 3.2 L. Of air it needs $3.24/0.21 = 15.4$ L. It is a large bucket.
 3. The cellar has $30{,}000 \times 0.21 = 6{,}300$ L of oxygen. The pad has taken $3.24/6{,}300 = 0.0005$, or a twentieth of one percent.
 4. One litre of air has 0.21 L of oxygen, or 0.0087 mol, or 0.28 g. This is enough for $0.28 \times 111.7/48.0 = 0.65$ g of iron.
@@ -157,8 +157,10 @@ Ask in each field: could a follower of this way have written the fact down *befo
 | --- | --- | --- | --- | --- |
 | fire has weight | against | against | can be made to fit | against |
 | the calx is denser | against | against | against | against |
-| phlogiston lifts | foretold | against | against | can be made to fit |
+| phlogiston lifts | foretold | can be made to fit | against | can be made to fit |
 | one out, one in | foretold | foretold | can be made to fit | can be made to fit |
+
+   The third way does not foretell the rush of air into the glass. But a clever follower can add it, as the solution of @exr:phg-defend shows.
 
 2. The second way. It has no answer to anything, because it does not speak about weight at all.
 3. The fourth way. It lives because it has *two* unknown numbers, what goes out and what comes in. With two free numbers one can fit each gain. It was wise to keep it in 1774, and it was wise to ask it for one of the two numbers.

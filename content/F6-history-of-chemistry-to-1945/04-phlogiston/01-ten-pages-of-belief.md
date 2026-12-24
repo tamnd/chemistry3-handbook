@@ -4,7 +4,7 @@ title: Ten Pages of Belief
 
 ## A lecture in the spring of 1773 {#sec:phg-lecture}
 
-This section leaves the year 1750 and sits down in a lecture room in the spring of 1773. The speaker is invented, and so are the words between the quotation marks of this section. Her facts are not. The strong ones stood in a book or in a paper of the year 1772 or earlier, and we name it. She holds the theory of phlogiston, and she is good at it. We do not interrupt her. If you find a hole, write it into the margin with the number of the fact. You will need it later.
+This section leaves the year 1750 and sits down in a lecture room in the spring of 1773. The speaker is invented, and so are the words between the quotation marks of this section. Her facts are not. The strong ones stood in a book or in a paper of the year 1772 or earlier, and we name it. (One book, the *Dictionary* of Macquer, we could read only in a later edition; see the notes of this chapter.) She holds the theory of phlogiston, and she is good at it. We do not interrupt her. If you find a hole, write it into the margin with the number of the fact. You will need it later.
 
 "You have all looked into a fire," she begins. "What is it that a log has and its ash has not?
 
@@ -38,7 +38,7 @@ What the speaker sees. On the left the air has room, and phlogiston leaves the w
 
 ## The sprig of mint {#sec:phg-mint}
 
-"This is my *fifth fact*, and I love it most. It is less than two years old. On 17 August 1771 Mr Priestley set a sprig of mint into air in which a wax candle had burned out. On the 27th another candle burned in the same air perfectly well. He did it eight or ten times that summer, and each time he divided the air into two parts and left one of them without a plant. In the part without a plant no candle would burn [@priestley1772, page 168].
+"This is my *fifth fact*, and I love it most. It is less than two years old. On 17 August 1771 Mr Priestley set a sprig of mint into air in which a wax candle had burned out. On the 27th another candle burned in the same air perfectly well. He did it eight or ten times that summer, and several times he divided the air into two parts and left one of them without a plant. In the part without a plant no candle would burn [@priestley1772, page 168].
 
 "What has the mint done? It has taken the phlogiston *out* of the air. It is what a plant is made of, and this is why a dry plant burns. When Dr Franklin had seen it, he wrote to Mr Priestley:
 

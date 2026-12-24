@@ -17,7 +17,7 @@ So take care with two words. The lime of the mason is no calx of this kind, alth
 What stood in the smoke of these fires is no tale of old times. Lead and its yellow and red calx are poisons, as dust and as smoke, and they can harm almost every organ of the body [@atsdrlead2020]. The smoke of hot zinc gives people a fever [@atsdrzinc2005]. The people at the fires of this chapter breathed both. Nobody heats a metal at home to see its calx, because the smoke cannot be kept out of the lungs there.
 
 ::: figure fig:phg-three-views {fig=f6-04-three-views-calx width=1}
-A calx in three views: the white powder on the bright tin, the atoms of tin and oxygen in it, and the equation. In 1773 only the first view was known to anybody.
+A calx in three views: the white powder on the bright tin, the atoms of tin and oxygen in it, and the equation. The atoms of the calx are drawn apart only so that you can count them. In 1773 only the first view was known to anybody.
 :::
 
 ## There and back {#sec:phg-there-back}

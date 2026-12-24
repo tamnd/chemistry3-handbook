@@ -47,7 +47,7 @@ In the preface of the translator one reads that these men cannot be suspected of
 How the French book is built. The text of the opponent stands there in full, a note of the translator stands under it, and the answer has its own pages behind it. The lines are only drawn, and nobody can read them.
 :::
 
-Kirwan answered in 1789, with the whole French book turned back into English [@lindahallkirwan2026]. Then he went on thinking. He had claimed that fixed air consists of inflammable air and pure air. So one must be able to make it from the two. He could not do it. In 1791 he wrote to the chemist Crell in Germany that a change of opinion often causes some astonishment, above all when the opinion was once defended with force, and that he now had to confess one: he had "now given up Stahl's system of phlogiston" [@folk2024, page 8].
+In 1789 the whole French book came out in English, with all the answers of the French chemists in it. The translator and editor was William Nicholson. Kirwan was back in Dublin and had no part in this edition [@lindahallkirwan2026]. But he went on thinking. He had claimed that fixed air consists of inflammable air and pure air. So one must be able to make it from the two. He could not do it. In 1791 he wrote to the chemist Crell in Germany that a change of opinion often causes some astonishment, above all when the opinion was once defended with force, and that he now had to confess one: he had "now given up Stahl's system of phlogiston" [@folk2024, page 8].
 
 Nobody forced him, and he was nearly sixty years old. If you ever have to say in public that you were wrong, think of Richard Kirwan. It took him one letter.
 

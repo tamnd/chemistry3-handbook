@@ -22,7 +22,7 @@ def open_or_closed_vessel(c):
             c.segment((x - 0.95, y + 3.2 - tip), (x + 0.95, y + 3.2 + tip), color=INK, width=1.8)
             c.circle((x, y + 3.2), 0.07, n=20, color=INK, fill="white", width=0.9)
             top = y + 3.2 - tip
-            c.segment((x - 0.95, top), (x - 0.95, top - 0.45), color=GREY, width=0.8)
+            c.segment((x - 0.95, top), (x - 0.95, top - (0.71 if k == 2 else 0.45)), color=GREY, width=0.8)
             glass(c, x - 0.95, top - 1.83, 0.64, "open" if k == 2 else "sealed", skin=k > 0)
             weight_y = y + 1.35 + tip
             c.segment((x + 0.95, y + 3.2 + tip), (x + 0.95, weight_y + 0.45), color=GREY, width=0.8)
