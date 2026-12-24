@@ -71,7 +71,7 @@ Six molecules from coffee, from your body and from the pharmacy. Which nitrogen 
 *Check.* Measured values are 7.9 to 8.0 [@pubchemlidocaine2026]. That is at the lower end. Two bonds away there is the C=O of the amide, and it pulls. The gates find the right atom, and for the last unit you need the pull as well.
 :::
 
-Paracetamol has one nitrogen atom, and it is an amide. So it takes no proton in your body, and it is not sold as a hydrochloride. Caffeine takes none either. Histamine and quinine take one, and adenine a little.
+Paracetamol has one nitrogen atom, and it is an amide. So it takes no proton in your body, and it is not sold as a hydrochloride. Caffeine takes none either. Histamine and quinine take one. Adenine hardly ever has one there, about one molecule in a thousand.
 
 Do you see what has happened? In the first section you had one molecule on a plate, and one pair. Now you look at a molecule from a tree and can say which of its atoms the acid of your stomach will find. That is a good distance for one chapter.
 
