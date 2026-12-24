@@ -18,17 +18,17 @@ Stream, wall, shaft, cable. Only the first way brings kilograms with it. The oth
 
 These are all the ways there are in this volume (@fig:enf-what-carries-energy):
 
-- **A stream** carries energy with its mass.
-- **Through a wall** goes *heat*, when one side is hotter than the other. Its sign is $\dot Q$.
-- **Through a shaft** goes *work*, when something turns or pushes.
-- **Through a cable** goes electrical work. We put it together with the work of the shaft, and the sign for both is $\dot W_\mathrm{s}$.
+- *A stream* carries energy with its mass.
+- *Through a wall* goes heat, when one side is hotter than the other. Its sign is $\dot Q$.
+- *Through a shaft* goes work, when something turns or pushes.
+- *Through a cable* goes electrical work. We put it together with the work of the shaft, and the sign for both is $\dot W_\mathrm{s}$.
 
 The dot means "in each second", as it did for the flow of mass. A kilojoule in each second is a kilowatt.
 
 One rule for the signs keeps you out of trouble: *what goes into the box counts as positive*. A radiator that warms a room gives heat away, so for the radiator $\dot Q$ is below zero. A turbine gives work away, so its $\dot W_\mathrm{s}$ is below zero.
 
 ::: definition def:enf-energy-balance (Energy balance) {lean="none: it names an account of a real box"}
-Draw a closed line and choose a time. The energy that crosses the line inwards, minus the energy that crosses it outwards, is the energy that is stored inside. This account is the *energy balance* of the box. When nothing inside changes with time, as much energy goes out as comes in.
+Draw a closed line and choose a time. The energy that crosses the line inwards, minus the energy that crosses it outwards, is the energy that is stored inside. This account is the **energy balance** of the box. When nothing inside changes with time, as much energy goes out as comes in.
 :::
 
 Compare this with the account of one substance in Chapter 3. That one had four terms: in, out, made and used up. Here two of them are missing. Why? Because nobody has ever seen energy being made or used up. It changes its form and its place, and the sum stays. You know this as the first law. For the accountant it is a present: the second book is *shorter* than the first one.

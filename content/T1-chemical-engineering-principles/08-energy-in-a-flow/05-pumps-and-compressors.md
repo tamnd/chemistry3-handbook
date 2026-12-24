@@ -7,7 +7,7 @@ Back to the two pumps at the beginning. Both raise a pressure. One gets hot, the
 ## The work of a shaft {#sec:enf-shaft}
 
 ::: definition def:enf-shaft-work (Shaft work) {lean="none: it names a kind of energy that crosses a line"}
-Work that crosses the line through something that turns or pushes, or through a cable, is called *shaft work*. The work that pushes a stream over the line does not belong to it, because the enthalpy has it already. The sign is $\dot W_\mathrm{s}$, and it is positive when the work goes into the box.
+Work that crosses the line through something that turns or pushes, or through a cable, is called **shaft work**. The work that pushes a stream over the line does not belong to it, because the enthalpy has it already. The sign is $\dot W_\mathrm{s}$, and it is positive when the work goes into the box.
 :::
 
 Put the line round a pump that gives no heat away. @eq:enf-flow says $\dot W_\mathrm{s} = \dot m\,(h_2 - h_1)$. So the work is known as soon as $h_2$ is known. But where do you get $h_2$ from?

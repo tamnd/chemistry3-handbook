@@ -9,7 +9,7 @@ How much energy is in a litre of warm water? The question sounds harmless. Try t
 There is no good answer, and you do not need one. In @eq:enf-flow only *differences* of $h$ do any work. So you may choose one state yourself and say: here it is zero.
 
 ::: definition def:enf-specific-enthalpy (Specific enthalpy) {lean="none: it names a measured quantity and a chosen zero"}
-The *specific enthalpy* $h$ is the enthalpy of one kilogram, counted from a state that somebody has chosen as zero. In this volume $h$ is zero for liquid water at 0.01 °C. The unit is kJ/kg.
+The **specific enthalpy** $h$ is the enthalpy of one kilogram, counted from a state that somebody has chosen as zero. In this volume $h$ is zero for liquid water at 0.01 °C. The unit is kJ/kg.
 :::
 
 It is the same with the height of a mountain. Is the summit 3143 m high, or 1500 m? That depends on whether you count from the sea or from the village. The way *up* from the village is the same for both. What would go wrong if one person counted from the sea and the other one from the village, in one and the same sum? That is the only trap, and it is a real one: two tables can have two zeros. Before you take numbers from two books, look for the state at which each of them has zero.
@@ -25,7 +25,7 @@ With more than one substance each substance may have its own zero, as long as it
 ## Heat that you can feel {#sec:enf-sensible}
 
 ::: definition def:enf-sensible-heat (Sensible heat) {lean="none: it names a kind of heat"}
-Heat that changes the temperature of a substance, while it stays solid, liquid or gas, is called *sensible heat*. For a stream with the heat capacity $c_p$ it is
+Heat that changes the temperature of a substance, while it stays solid, liquid or gas, is called **sensible heat**. For a stream with the heat capacity $c_p$ it is
 $$ \dot Q = \dot m\,c_p\,(T_2 - T_1) . $$ {#eq:enf-sensible}
 :::
 

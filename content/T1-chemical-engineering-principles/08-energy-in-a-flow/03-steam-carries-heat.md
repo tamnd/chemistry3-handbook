@@ -23,7 +23,7 @@ $$ \frac{\qty{2256.5}{kJ}}{\qty{2.2}{kW}} = \qty{1026}{s} . $$
 Was your guess larger or smaller? Most of the energy goes into the part in which the thermometer does nothing. What does the energy do there? The molecules in the liquid hold on to each other. To become steam, each one has to be pulled away from its neighbours. That takes energy, but it does not make the molecules faster. So the thermometer has nothing to report.
 
 ::: definition def:enf-latent-heat (Latent heat) {lean="none: it names a measured heat"}
-Heat that turns one phase into another one at the same temperature and the same pressure is called *latent heat*. For boiling it is the enthalpy of 1 kg of steam minus the enthalpy of 1 kg of the liquid.
+Heat that turns one phase into another one at the same temperature and the same pressure is called **latent heat**. For boiling it is the enthalpy of 1 kg of steam minus the enthalpy of 1 kg of the liquid.
 :::
 
 "Latent" means hidden. The heat is hidden from the thermometer, and not from the account.
