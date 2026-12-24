@@ -237,11 +237,11 @@
   prerequisites: [enzyme-inhibitor]
 - id: monosaccharide
   term:
-    en: simple sugar
+    en: monosaccharide
     vi: đường đơn
   forms:
-    en: [simple sugars]
-  home: B1/10-carbohydrates
+    en: [monosaccharides, simple sugar, simple sugars]
+  home: B1/10-carbohydrates/01-glucose-as-the-measure
   prerequisites: [functional-group]
 - id: polysaccharide
   term:
@@ -249,7 +249,7 @@
     vi: polysaccharide
   forms:
     en: [polysaccharides]
-  home: B1/10-carbohydrates
+  home: B1/10-carbohydrates/04-starch-and-paper
   prerequisites: [monosaccharide]
 - id: lipid
   term:
