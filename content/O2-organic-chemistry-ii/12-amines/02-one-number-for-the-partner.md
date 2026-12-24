@@ -54,7 +54,7 @@ Five drawings of one molecule. In the first two the pair is at the nitrogen atom
 
 The five drawings in @fig:amn-pair-into-ring are not five molecules. They are one molecule, and the three drawings on the right count for less, because plus and minus are pulled apart in them. But they count for something. The pair of aniline is spread out a little, and that makes the molecule lower in energy.
 
-Now a proton comes. It needs the pair for its bond, all of it. The three drawings on the right are gone, and what they gave is lost. *That* is the price, and it is the 35 kJ/mol of the example. Butan-1-amine has no such drawings, and it pays nothing.
+Now a proton comes. It needs the pair for its bond, all of it. The three drawings on the right are gone, and what they gave is lost. *That* is the price, and it is a large part of the 35 kJ/mol of the example. Butan-1-amine has no such drawings, and it pays nothing.
 
 Do not say that the pair of aniline "is not there". It is there, and it can take a proton. In a liquid as sour as vinegar nearly all of an aniline is ions. The pair is only less free than its picture says.
 

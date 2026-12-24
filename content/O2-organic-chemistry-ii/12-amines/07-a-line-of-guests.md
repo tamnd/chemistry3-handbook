@@ -49,7 +49,7 @@ All the work here is with numbers. Do not try to get any of these substances. Se
 
 ## If your numbers do not fit
 
-A slope near 0.35 means that you have changed the two axes. A slope near 2 comes from a line that was drawn through the zero of the sheet. Your axis to the right begins at 3.2, and no law says that the line should go through a corner of the paper. If your ninth value is above 3, look at the two points H and $\ce{NO2}$ (two steps) again. The line passes close to both.
+A slope near 0.35 means that you have changed the two axes. A slope near 4 or 5 comes from a line that was drawn through the corner of the sheet. Your axis to the right begins at 3.2, and no law says that the line should go through a corner of the paper. If your ninth value is above 3, look at the two points H and $\ce{NO2}$ (two steps) again. The line passes close to both.
 
 ## The answers to the steps
 

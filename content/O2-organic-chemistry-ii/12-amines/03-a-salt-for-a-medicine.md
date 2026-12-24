@@ -115,7 +115,7 @@ Lidocaine has two nitrogen atoms. One is a part of an amide, and the other one i
 Is the pH the whole story? The article that we read is careful. It says that sour tissue *partly* reduces the action, and that this is *partly* because of the ions. So two times it leaves room for something else. A good story with one cause is often a half of the truth.
 
 ::: check chk:amn-stomach-blood
-Three medicines and two places are in @fig:amn-check-stomach. Give the free share to one figure only.
+Three medicines and two places are in @fig:amn-check-stomach. Give the free share to two figures at most.
 
 1. Propranolol is a medicine for the heart. Its partner has 9.5 [@pubchempropranolol2026]. How much is free at pH 1.5, and how much at pH 7.4?
 2. Trimethoprim works against bacteria. Its partner has 7.1 [@iupac2026]. How much is free in the same two places?

@@ -83,7 +83,7 @@ Now trimethylamine. It has the same formula as propan-1-amine, $\ce{C3H9N}$, and
 It comes from a harmless molecule. Fish of the sea and other animals of the sea have a relative of it in their flesh, with an oxygen atom on N, which protects their proteins from the pressure of the water. Bacteria on the dead fish turn it into trimethylamine [@wikipediatmao2026]. So a strong smell of fish is a clock. Fresh fish hardly smells.
 
 ::: pitfall
-Pure trimethylamine and the other small amines are no kitchen matter. At a high concentration trimethylamine smells like ammonia, and where it touches the wet skin of the nose or the eyes it can destroy it [@wikipediatrimethylamine2026]. What you smell on a plate is a trace. In the lowest value that we found, a nose notices two parts of it in ten thousand million parts of air [@pubchemtrimethylamine2026].
+Pure trimethylamine and the other small amines are no kitchen matter. At a high concentration trimethylamine smells like ammonia, and where it touches the wet skin of the nose or the eyes it can destroy this skin [@wikipediatrimethylamine2026]. What you smell on a plate is a trace. In the lowest value that we found, a nose notices two parts of it in ten thousand million parts of air [@pubchemtrimethylamine2026].
 :::
 
 ::: check chk:amn-shape

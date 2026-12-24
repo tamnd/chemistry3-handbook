@@ -89,7 +89,7 @@ The numbers of the partners are: none, about −2, 3.98, 5.08, 5.23 and 11.25 [@
 
 | pH | Benzoate ion | Phenoxide ion | Ion of aniline |
 |:--|--:|--:|--:|
-| 2 | 0.6 % | 0.000001 % | 99.8 % |
+| 2 | 0.6 % | 0.000001 % | 99.7 % |
 | 7 | 99.8 % | 0.1 % | 0.4 % |
 | 12 | 100 % | 99.0 % | 0 % |
 
@@ -176,7 +176,7 @@ A plus charge is easier to bear if there are many electrons near it that can shi
 
 ::: solution exr:amn-third-chain
 - *(a)* 68, 47 and 30 kJ/mol. Each chain helps to carry the plus charge, and each further one helps less.
-- *(b)* +8.0, +3.4 and −7.5 kJ/mol. In water the steps are five to fifteen times smaller, and the last one has the other sign.
+- *(b)* +8.0, +3.4 and −7.5 kJ/mol. In water the steps are four to fourteen times smaller, and the last one has the other sign.
 - *(c)* $\ce{NH4+}$ has four, then three, two and one.
 - *(d)* In the gas only the help of the chains counts, so each chain lifts the number. In water each chain also takes one handle away, and it stands in the way of the water. For the first and the second chain the help is still a little larger than the loss. For the third one the loss is larger.
 - *(e)* The sentence is right for a gas. In water it leaves out half of the partners, the water. A number in water is always the answer of two: of the molecule and of the liquid.
