@@ -90,7 +90,7 @@ Nếu bột nhanh hơn thì sao không nghiền mọi viên thuốc ra? Vì nhà
 ## Không phải thuốc nào cũng là viên nén {#sec:pil-forms}
 
 ::: definition def:pil-dosage-form (Dạng bào chế) {lean="none: định nghĩa, không có gì để chứng minh"}
-**Dạng bào chế** là hình thức mà người ta làm ra một loại thuốc để dùng: viên nén, viên nang, si rô, kem bôi, miếng dán, thuốc xịt, thuốc nhỏ giọt, hoặc thuốc nước để tiêm.
+**Dạng bào chế** là hình thức của một loại thuốc khi được làm ra để dùng: viên nén, viên nang, si rô, kem bôi, miếng dán, thuốc xịt, thuốc nhỏ giọt, hoặc thuốc nước để tiêm.
 :::
 
 Dạng bào chế quyết định chất ấy đi vào bằng cách nào và nhanh đến đâu (@fig:pil-forms). Một thứ si rô trong đã rã xong và tan xong trước khi đến miệng bạn. Một thứ thuốc nước phải lắc trước khi dùng thì mới xong việc đầu, vì trong đó có bột mịn. Kem bôi phần lớn ở yên chỗ bạn bôi. Miếng dán đưa một ít qua da, hết giờ này sang giờ khác. Mũi tiêm thì bỏ qua ruột và đưa tất cả vào cơ thể cùng một lúc, và đó là một lí do vì sao chưa học thì không ai được tiêm.

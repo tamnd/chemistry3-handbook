@@ -149,7 +149,7 @@ Vài trăm kilôgam. Chúng tôi đoán là 400 kg.
 Đây là một phép đoán, và con số nào bạn cũng có thể đổi: 100 000 người sống trong khoảng 40 000 nhà. Mỗi nhà có 20 viên thuốc cũ, và một viên nặng nửa gam.
 $$ \qty{40\,000}{} \times 20 \times \qty{0.5}{g} = \qty{400\,000}{g} = \qty{400}{kg} $$
 
-Con số kém chắc nhất là 20. Chúng tôi không có nguồn nào cho nó. Có nhà không có viên nào, có nhà có hai trăm viên. Nếu nó sai ba lần thì câu trả lời nằm trong khoảng từ 130 kg đến 1200 kg. Muốn đoán tốt hơn, hãy hỏi mười gia đình để có một con số, hoặc hỏi một hiệu thuốc xem mỗi tháng họ nhận lại bao nhiêu.
+Con số kém chắc nhất là 20. Chúng tôi không có nguồn nào cho nó. Có nhà không có viên nào, có nhà có hai trăm viên. Nếu nó lệch gấp ba lần, về phía này hay phía kia, thì câu trả lời nằm trong khoảng từ 130 kg đến 1200 kg. Muốn đoán tốt hơn, hãy hỏi mười gia đình để có một con số, hoặc hỏi một hiệu thuốc xem mỗi tháng họ nhận lại bao nhiêu.
 :::
 
 ::: answer exr:pil-charged-at-five
