@@ -95,7 +95,7 @@ title: Solutions
 
 (c) The box is a tall rectangle from the front and a square from above. At the start the dot is at the upper right corner of the front picture. In the picture from above, with the front edge at the bottom, it is at the lower right corner. At the end the sticker is at the back and below, so you see it in neither picture. From the front the ring is at the lower left corner. From above it is at the upper left corner.
 
-(d) Use $(x, y, z)$ with $x$ to the right, $y$ away from you and $z$ up. $R$ makes $(-y, x, z)$, and then $Q$ makes $(y, x, -z)$. Do this twice, and $(x, y, z)$ is back. It is a half turn about a line that lies flat and runs from corner to corner of the bottom.
+(d) Use $(x, y, z)$ with $x$ to the right, $y$ away from you and $z$ up. $R$ makes $(-y, x, z)$, and then $Q$ makes $(y, x, -z)$. Do this twice, and $(x, y, z)$ is back. It is a half turn about a line that goes through the middle of the box and is parallel to a diagonal of its bottom.
 :::
 
 ::: answer exr:mtb-find-the-error
@@ -135,7 +135,7 @@ In the row of $B$ the boxes $BB$ and $BC$ must hold $E$ and $A$. If $BC$ were $E
 
 (b) The classes can be found from the table and nothing else. The tables agree, so the classes have 1, 2 and 3 moves again.
 
-(c) A half turn is something that you can do with a real thing. It keeps a right hand a right hand. A mirror does not. The table cannot see this. It tells how moves fit together and not what they do to a hand. For Chapter 3 this is the point that counts: a molecule with only the first group can have a hand, and one with the second cannot.
+(c) A half turn is something that you can do with a real thing. It keeps a right hand a right hand. A mirror does not. The table cannot see this. It tells how moves fit together and not what they do to a hand. For Chapter 3 this is the point that counts: a molecule that has the first group and no other move has a hand, and one with the second has none.
 
 (d) Both groups contain $E$, $C_3$ and $C_3^2$. Together they have $6 + 6 - 3 = 9$ moves. A half turn about the line through place 1, and then the upright mirror through the same line, is the mirror in the plane of the molecule. With the two turns it makes $S_3$ to both sides. That gives twelve.
 :::

@@ -55,6 +55,6 @@ The triangle from the front and from the back, and the sheet with the three plac
 
 **How good was your hand?** Count the boxes that you had to correct. If two in thirty-six were wrong, your hand works at 34 out of 36, which is about 94 %. With 24 moves the table has 576 boxes. At the same rate about 32 of them would be wrong. This is why one uses the rules of this chapter, or a computer, for the larger tables.
 
-**It did not work?** If the whole block of turns and mirrors is exchanged with its neighbour, you did the row first and the column second. That is a good table, too, but for the other custom. If the mirrors come out in a strange way, look whether you held the *place* or the *letter*. If the letters on the back do not lie under those on the front, write them again.
+**It did not work?** Two slips give a table that passes step 10, because each move still stands once in each row and each column. Look at the box "$\sigma_1$ after $C_3$". It should hold $\sigma_2$. If it holds $\sigma_3$, look at "$C_3$ after $\sigma_1$" too. With $\sigma_2$ there, you did the row first. That is a good table, but for the other custom. With $\sigma_3$ there as well, you held the mirror at the *letter* and not at the *place*. If the letters on the back do not lie under those on the front, write them again.
 
 **Change one thing.** Cut a triangle with only two equal sides. Which boxes are left? Then take a square with four letters. It has eight moves and 64 boxes. You need not fill them all: @exr:mtb-square-card shows how to get far with few.

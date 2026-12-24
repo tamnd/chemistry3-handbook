@@ -28,7 +28,7 @@ def cut(c):
     p, q = polar(r, 240, (1.75, 3.2)), polar(r, 0, (1.75, 3.2))
     dx, dy = 0.27 * math.sin(math.radians(30)), -0.27 * math.cos(math.radians(30))
     c.arrow((p[0] + dx, p[1] + dy), (q[0] + dx, q[1] + dy), color="muted", width=0.9, both=True)
-    c.label(((p[0] + q[0]) / 2 + 0.62, (p[1] + q[1]) / 2 - 0.42), r"\qty{8}{cm}", pos="center", size="small")
+    c.label(((p[0] + q[0]) / 2 + 0.62, (p[1] + q[1]) / 2 - 0.42), r"8\,\mathrm{cm}", pos="center", size="small")
     at = (10.6, 3.2)
     square(c, (8.25, 1.05), (12.95, 5.5), color="muted", fill="white", width=0.9)
     c.path([polar(r, a, at) for a in PLACE], closed=True, color=DARK, width=1.1)

@@ -12,7 +12,7 @@ A **subgroup** is a part of a group that is a group by itself: with two moves it
 
 You need not test the brackets again. They do not matter in the large group, so they do not matter in a part of it. In a group with a finite number of moves you need not even test the way back. Repeat a move, and before $E$ comes up you pass its way back. So the only work is to see whether the part is closed.
 
-To find all subgroups of a small group, begin with one move and repeat it. This gives a subgroup each time. Then take two moves together, and see what they make.
+To find all subgroups of a small group, begin with one move and repeat it. This gives a subgroup each time. Then take two moves together, and see what they make. Go on with three, until nothing new comes.
 
 ::: example ex:mtb-count-of-subgroups (The six subgroups of ammonia)
 *From nothing:* only $E$. It is the smallest group, and each group has it.

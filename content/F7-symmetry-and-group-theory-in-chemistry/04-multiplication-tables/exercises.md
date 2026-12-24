@@ -104,7 +104,7 @@ A square card lies on the table. As a flat drawing it has eight moves: four turn
 
 (c) Find all classes. Check that each size divides 8.
 
-(d) You do the mirror through two corners by turning the card over. Hold it at the height of your eyes. Draw what you see from the front before, in the middle of the motion and after it. Compare with the mirror through the middles of the sides.
+(d) You do the mirror through two corners by turning the card over. Hold it at the height of your eyes and at arm's length, because its corners pass in front of your face. Draw what you see from the front before, in the middle of the motion and after it. Compare with the mirror through the middles of the sides.
 
 (e) You have filled only the columns of $C_4$ and of one mirror. How do you find each other column without the card?
 :::
