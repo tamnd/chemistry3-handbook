@@ -48,9 +48,9 @@ title: Answers and solutions
 :::
 ::: solution exr:air-small-flask
 One litre of air holds 8.4 mmol of oxygen, and 50 mL is a twentieth of it:
-$$ 0.050 \times \qty{8.4}{mmol} = \qty{0.42}{mmol}, \qquad \frac{0.42}{0.1} = 4.2 . $$
+$$ \qty{0.050}{} \times \qty{8.4}{mmol} = \qty{0.42}{mmol}, \qquad \frac{\qty{0.42}{}}{\qty{0.1}{}} = \qty{4.2}{} . $$
 Each step leaves 5 percent, and this is again a twentieth:
-$$ 0.42 \times 0.05 = \qty{0.021}{mmol}, \qquad 0.021 \times 0.05 = \qty{0.00105}{mmol}. $$
+$$ \qty{0.42}{} \times \qty{0.05}{} = \qty{0.021}{mmol}, \qquad \qty{0.021}{} \times \qty{0.05}{} = \qty{0.00105}{mmol}. $$
 Against the batch of 0.1 mmol this is 21 percent and then 1 percent. One step looks like a good cleaning, because 95 percent of the air is gone. But a fifth of the batch would still be lost. What counts is not the share of the air but what stands beside it.
 :::
 
@@ -102,7 +102,7 @@ The law speaks only of the gas that was in the space of the flask. The water on 
 :::
 ::: solution exr:air-humid-day
 The water vapour has a pressure of $0.90 \times \qty{4.24}{kPa} = \qty{3.82}{kPa}$. Its share of the air is $3.82/101.3 = 0.0377$. At 30 °C a litre of gas holds a little less than at 25 °C, because it is warmer:
-$$ \qty{40.9}{mmol} \times \frac{298}{303} = \qty{40.2}{mmol}, \qquad 0.0377 \times \qty{40.2}{mmol} = \qty{1.52}{mmol}. $$
+$$ \qty{40.9}{mmol} \times \frac{298}{303} = \qty{40.2}{mmol}, \qquad \qty{0.0377}{} \times \qty{40.2}{mmol} = \qty{1.52}{mmol}. $$
 With 18.0 g/mol this is 27 mg.
 
 Two things grew at the same time. The humidity is $0.90/0.50 = 1.8$ times as high. And warm air can hold more: $4.24/3.17 = 1.34$ times as much for five degrees. Together this makes 2.4. "90 percent" is a share of something that grows itself. This is why a group in Can Tho has more trouble with water than a group in a cold, dry town, with the same flasks.
@@ -124,7 +124,7 @@ So "it worked well with the large batch" tells nothing about the leak. It was th
 :::
 ::: solution exr:air-cellar
 (a) The room has $5 \times 3 \times 2.4 = \qty{36}{m^3}$. The liquid becomes $25 \times 0.692 = \qty{17.3}{m^3}$ of gas, nearly half of the room.
-$$ \frac{36 - 17.3}{36} \times 0.209 = 0.109 $$
+$$ \frac{36 - \qty{17.3}{}}{36} \times \qty{0.209}{} = \qty{0.109}{} $$
 If the nitrogen mixed at once, it would be 12.9 percent. At 14 percent a person judges badly, and below 10 percent people faint.
 
 (b) The share 0.195 is reached when $(36 - v)/36 = 0.195/0.209 = 0.933$. So $v = 0.067 \times 36 = \qty{2.4}{m^3}$, and this is $2.4/0.692 = \qty{3.5}{L}$ of the liquid. A vessel of 25 L holds seven times as much. In this cellar it is no question of care but of the room. The vessel belongs in another one, with moving air.
