@@ -210,7 +210,7 @@ $$ 400 \times 2777.2 + 83.9\,w = 2705.9\,(400 + w) , \qquad w = \frac{400 \times
 :::
 
 ::: solution exr:enf-from-a-curve-to-a-box
-*(a)* The heat goes from the hotter side to the colder one. *(b)* Steam of 120 °C. Its molecules hit the wall, stay there as a film of water, and give away what held them apart. The temperature stays as long as steam and water are there together. On paper a very large stream of hot water could do it, too, but nobody pumps so much.
+*(a)* The heat goes from the hotter side to the colder one. *(b)* Steam of 120 °C. Its molecules hit the wall, stay there as a film of water, and give away what held them apart. The temperature stays as long as steam and water are there together. On paper a huge stream of hot water could do it, too, but nobody pumps so much.
 
 *(c)* $2.0 \times 4.18 \times 70 = 585$ kW. *(d)* Line round the whole wall: steam goes in, water of 120 °C goes out, cold water goes in, warm water goes out. $585/2202 = 0.27$ kg/s.
 
@@ -272,7 +272,7 @@ For part (e): perhaps the share of people who shower in just these two hours. Th
 
 *(c)* $3 \times 2.0 = 6.0$ kW go into the room, 2.0 come from the socket, so 4.0 come from the air. *(d)* $4.0/(1.00 \times 5) = 0.8$ kg/s, and $0.8/1.29 = 0.62$ m³. You can hear the fan.
 
-*(e)* The account would also close with thirty. There is a limit, and it depends on both temperatures. The limit is in Volume P3. *(f)* Ask: "At which temperature outside and at which temperature of the heating did somebody measure the three?" On a very cold day it is less.
+*(e)* The account would also close with thirty. There is a limit, and it depends on both temperatures. The limit is in Volume P3. *(f)* Ask: "At which temperature outside and at which temperature of the heating did somebody measure the three?" On a day with hard frost it is less.
 :::
 
 ::: answer exr:enf-the-pan-that-feeds-itself
