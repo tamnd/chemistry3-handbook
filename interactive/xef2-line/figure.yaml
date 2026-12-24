@@ -27,13 +27,13 @@ readout:
 say:
   side:
     en: "From the side: a straight line. Count the lone pairs on the belt."
-    vi: "Nhìn từ bên cạnh: một đường thẳng. Hãy đếm các cặp electron riêng trên vành đai."
+    vi: "Nhìn từ bên cạnh: một đường thẳng. Hãy đếm các cặp electron riêng trên vòng đai."
   between:
     en: "The line looks shorter, but the molecule has not changed. Only your place has."
     vi: "Đường thẳng trông ngắn lại, nhưng phân tử không đổi. Chỉ có chỗ đứng của bạn đổi."
   end:
     en: "Nearly from the end: one fluorine atom covers xenon, and the three lone pairs stand around it at 120 degrees."
-    vi: "Nhìn gần như từ đầu mút: một nguyên tử fluorine che khuất xenon, và ba cặp electron riêng đứng quanh nó, cách nhau 120 độ."
+    vi: "Nhìn gần như từ một đầu: một nguyên tử fluorine che khuất xenon, và ba cặp electron riêng đứng quanh nó, cách nhau 120 độ."
 # From a second program (Python), with |sin turn * cos tilt| as the part along the line of sight.
 checks:
   - in: {turn: 0, tilt: 0}

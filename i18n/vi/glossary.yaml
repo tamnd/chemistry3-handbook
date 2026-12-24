@@ -6483,6 +6483,16 @@ entries:
     home: I1
     source: choice of this project
     note: "algae that grow so fast that the water turns green. No textbook was opened for this term yet"
+  - en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+    home: I1
+    source: choice of this project
+    note: "the number 1/137.036, by which the speed of the innermost electron grows with each proton. No textbook was opened for this term yet"
+  - en: food chain
+    vi: chuỗi thức ăn
+    home: I1
+    source: choice of this project
+    note: "who eats whom, from tiny plants to a large fish. No textbook was opened for this term yet"
   - en: ozone
     vi: ozone
     home: I1
@@ -6518,3 +6528,58 @@ entries:
     home: I1
     source: choice of this project
     note: "three atoms in a line that share four electrons. No textbook was opened for this term yet"
+  - en: oxoacid
+    vi: oxoacid
+    home: I1
+    source: choice of this project
+    note: "an acid whose hydrogen sits on an oxygen of a central atom. Older books write axit có oxi. No textbook was opened for this term yet"
+  - en: interhalogen
+    vi: interhalogen
+    home: I1
+    source: choice of this project
+    note: "a compound of two different halogens only. No textbook was opened for this term yet"
+  - en: energy gap
+    vi: khe năng lượng
+    home: I1
+    source: choice of this project
+    note: "the energy from the highest filled orbital to the lowest empty one, in short khe. No textbook was opened for this term yet"
+  - en: bare oxygen
+    vi: oxygen trần
+    home: I1
+    source: choice of this project
+    note: "an oxygen of an oxoacid that holds no hydrogen. No textbook was opened for this term yet"
+  - en: trihalomethane
+    vi: trihalomethane
+    home: I1
+    source: choice of this project
+    note: "a by-product of chlorine in water, one carbon with three halogens. No textbook was opened for this term yet"
+  - en: thyroid gland
+    vi: tuyến giáp
+    home: I1
+    source: choice of this project
+    note: "the gland that uses iodine. No textbook was opened for this term yet"
+  - en: noble-gas compound
+    vi: hợp chất của khí hiếm
+    home: I1
+    source: choice of this project
+    note: "a compound in which the atom of a noble gas has bonds. A gas atom in a cage does not count. No textbook was opened for this term yet"
+  - en: critical element
+    vi: nguyên tố trọng yếu
+    home: I1
+    source: choice of this project
+    note: "an element with a supply that fails easily and a loss that would be large. Always for somebody and for one year. No textbook was opened for this term yet"
+  - en: residence time
+    vi: thời gian lưu
+    home: I1
+    source: choice of this project
+    note: "store over flow, the mean stay of an atom in a store. No textbook was opened for this term yet"
+  - en: companion element
+    vi: nguyên tố đi kèm
+    home: I1
+    source: choice of this project
+    note: "an element that is dug up only together with another one. No textbook was opened for this term yet"
+  - en: scrap
+    vi: phế liệu
+    home: I1
+    source: choice of this project
+    note: "used metal that is melted again. No textbook was opened for this term yet"
