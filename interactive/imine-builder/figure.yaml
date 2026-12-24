@@ -15,24 +15,24 @@ inputs:
     start: 3
 readout:
   - key: on_n
-    label: {en: "H on nitrogen", vi: "Số H trên nitrogen"}
+    label: {en: "H on nitrogen", vi: "Số H trên nitơ"}
     digits: 0
   - key: beside
-    label: {en: "H beside the C=O", vi: "Số H trên carbon cạnh C=O"}
+    label: {en: "H beside the C=O", vi: "Số H cạnh C=O"}
     digits: 0
 say:
   imine:
     en: "Two hydrogen atoms on nitrogen: both go into the water, and the product is an imine. The moves are A and L."
-    vi: "Hai nguyên tử hydrogen trên nitrogen: cả hai đi vào nước, và sản phẩm là một imine. Các bước là A và L."
+    vi: "Hai nguyên tử hydrogen trên nitơ: cả hai đi vào nước, và sản phẩm là một imine. Các động tác là A và L."
   enamine:
     en: "One hydrogen atom on nitrogen. The second one of the water comes from the carbon atom beside the C=O: an enamine. The moves are A, L and H."
-    vi: "Một nguyên tử hydrogen trên nitrogen. Nguyên tử thứ hai của nước đến từ carbon cạnh C=O: một enamine. Các bước là A, L và H."
+    vi: "Một nguyên tử hydrogen trên nitơ. Nguyên tử thứ hai của nước đến từ nguyên tử carbon cạnh C=O: một enamine. Các động tác là A, L và H."
   stop:
     en: "One hydrogen atom on nitrogen, and none on the carbon atom beside the C=O. The way stops at the iminium ion, and it goes back."
-    vi: "Một nguyên tử hydrogen trên nitrogen, và không có nguyên tử nào trên carbon cạnh C=O. Con đường dừng ở ion iminium rồi quay lại."
+    vi: "Một nguyên tử hydrogen trên nitơ, và không có nguyên tử nào trên carbon cạnh C=O. Con đường dừng ở ion iminium, rồi đi ngược lại."
   none:
     en: "No hydrogen atom on nitrogen. The amine can add, but then it only can leave again. Nothing lasting is made."
-    vi: "Không có nguyên tử hydrogen trên nitrogen. Amine có thể cộng vào, nhưng sau đó chỉ có thể rời đi. Không có sản phẩm bền nào."
+    vi: "Không có nguyên tử hydrogen trên nitơ. Amine cộng vào được, nhưng rồi chỉ còn cách rời đi. Không có sản phẩm bền nào."
 # By hand on the drawings: CH3-CHO has 3 H beside the C=O, CH3-CO-CH3 has 6, C6H5-CHO has 0. RNH2 has 2 H on N, the ring NH has 1, NR3 has 0.
 checks:
   - in: {carbonyl: 1, amine: 1}
