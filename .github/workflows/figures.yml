@@ -36,6 +36,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     env:
+      CHB_CACHE_MB: "0" # no limit: the store is larger than the 600 MB that chb keeps on a workstation
       ALL: ${{ true || inputs.all || github.event.schedule == '41 13 * * 0' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
