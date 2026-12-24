@@ -34,7 +34,7 @@ Why then did it need the congress? Reading is one thing, and hearing a person wh
 Six names of the list, and what these men did in the years after it. Our sources are pages on Cannizzaro [@encyclopediacannizzaro2026], Kekulé [@sciencehistorykekule2026] [@wikipediakekule2026], Meyer [@encyclopediameyer2018] and Borodin [@wikipediaborodin2026], the table of 1869 [@mendeleev1869] and an obituary of Gilbert [@timesgilbert1901].
 :::
 
-*Alexander Borodin* deserves a second look. The list has him under St. Petersburg. He was in his twenties, a doctor of medicine who had turned to chemistry. We have two sources for him, and they do not even agree on the year of his birth: 1833 [@wikipediaborodin2026] or 1834 [@natureborodin1934]. Ten years later he was a professor of chemistry, and his first symphony had been played in public. In 1872, as the encyclopedia page tells, he set up medical courses for women [@wikipediaborodin2026]. He taught chemistry for the rest of his life.
+*Alexander Borodin* deserves a second look. The list has him under St. Petersburg. He was in his twenties, a doctor of medicine who had turned to chemistry. We have two sources for him, and they do not even agree on the year of his birth: 1833 [@wikipediaborodin2026] or 1834 [@natureborodin1934]. Ten years later he was a professor of chemistry, and his first symphony had been played in public. In 1872 he helped to found medical courses for women, and he gave lectures there without pay [@wikipediaborodin2026] [@natureborodin1934]. He taught chemistry for the rest of his life.
 
 ## Fifty years, and who said what {#sec:krl-fifty-years}
 
