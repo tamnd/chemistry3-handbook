@@ -2,7 +2,7 @@
 # upper = exp(-t); lower = (exp(-t/10) - 0.1 exp(-t)) / 0.9, each as a share of its old store. The still picture is figs/E2/e2-01-chain.py (two).
 inputs:
   - key: time
-    label: {en: "Days after the tap was shut", vi: "Số ngày sau khi khóa vòi"}
+    label: {en: "Days after the tap was shut", vi: "Số ngày sau khi khoá vòi"}
     min: 0
     max: 30
     step: 0.5
@@ -19,7 +19,7 @@ readout:
 say:
   start:
     en: "The tap is shut now. Both tubs still have their old level."
-    vi: "Vòi vừa khóa. Cả hai bồn còn mức nước cũ."
+    vi: "Vòi vừa khoá. Cả hai bồn còn mức nước cũ."
   first:
     en: "The upper tub empties fast, and all its water goes into the lower one."
     vi: "Bồn trên cạn nhanh, và toàn bộ nước của nó chảy xuống bồn dưới."

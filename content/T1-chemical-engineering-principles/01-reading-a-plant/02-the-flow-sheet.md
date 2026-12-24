@@ -33,11 +33,11 @@ The table under the sheet belongs to it. It has a column for each stream, a row 
 *The question.* 1000 kg of juice go into the evaporator of @fig:pla-three-views-evaporator, with 15.0 percent of sugar. The rest is water. The syrup that comes out has 65.0 percent of sugar. The third arrow is steam, and no sugar goes with steam. Fill the table. All of these are our round numbers.
 
 *Column 1, the juice.* The sugar is
-$$ 0.150 \times \qty{1000}{kg} = \qty{150}{kg} , $$
+$$ \qty{0.150}{} \times \qty{1000}{kg} = \qty{150}{kg} , $$
 and the water is the other 850 kg.
 
 *Column 3, the syrup.* The sugar has only this one way out. So all 150 kg of it are in the syrup, and they are 65.0 percent of its mass. The whole syrup is
-$$ \frac{\qty{150}{kg}}{0.650} = \qty{230.8}{kg} , $$
+$$ \frac{\qty{150}{kg}}{\qty{0.650}{}} = \qty{230.8}{kg} , $$
 and the water in it is 80.8 kg.
 
 *Column 2, the steam.* It is the water that is left over:

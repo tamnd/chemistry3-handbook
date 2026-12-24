@@ -1,3 +1,0 @@
-- Changed: the words of the older Vietnamese chapters of volume P2 (1 to 12) after the reading of the whole volume. One word for scatter, uncertainty and the reading of an instrument, no word that can be read in two ways in the boxes of the machine, and a semicolon between the numbers of a list.
-- Changed: 48 Vietnamese figures of volume P2 are drawn again, because words or alternative texts in them changed.
-- Added: a list of what was hard in the whole first Vietnamese volume, in the plan for languages.

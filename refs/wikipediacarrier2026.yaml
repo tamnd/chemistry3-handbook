@@ -1,0 +1,11 @@
+key: wikipediacarrier2026
+type: web
+title: "Willis Carrier"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Willis_Carrier
+accessed: 2026-12-24
+open: true
+note: "Drawings of 17 July 1902; the paper grew and shrank with the weather, and the same sheet went through the press up to four times, each time with another colour."
+uses:
+  T1/06: "Why paper that changes its size spoils a print in colours."

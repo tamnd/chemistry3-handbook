@@ -1,0 +1,2 @@
+- Added: the front pages and the back pages of P4 in Vietnamese, with their six figures.
+- Fixed: the English page of words of P4 no longer says that no chapter is in Vietnamese.
