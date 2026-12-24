@@ -23,7 +23,7 @@ As an acid DMSO is weaker than water by about twenty powers of ten. So its windo
 Here are eleven acids that have a number in both liquids [@iupac2026; @reich2024]. (Trifluoroethanol, 4-nitrophenol and cyclopentadiene are poisonous when swallowed, phenol is poisonous and burns the skin, and benzenethiol can kill when it is swallowed or breathed in [@pubchem2026]. They are here because they are the best rulers that chemistry has.)
 
 | Acid | Atom with the minus | p$K_\mathrm{a}$ | p$K_\mathrm{a}$(DMSO) | Shift |
-| ------------------------ | ------------------------ | ------ | ------ | ------ |
+| ---------------------- | ------------------------ | ------ | ---------- | ------ |
 | methanol | one O | 15.5 | 29.0 | +13.5 |
 | ethanol | one O | 15.9 | 29.8 | +13.9 |
 | 2,2,2-trifluoroethanol | one O | 12.4 | 23.5 | +11.1 |
