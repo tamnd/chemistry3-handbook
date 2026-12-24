@@ -38,7 +38,7 @@ You need five sheets of squared paper, a pencil, an eraser and a ruler. The lab 
 **The second reader.**
 
 7. Give the first sheet and one of the four others to the second person. Do not say which matrix it was. The question is: *which move carries the first triangle to this one? A turn, and by how many degrees? Or a mirror, and where does its line stand?*
-8. The second person may use a protractor and may hold two sheets against a window. Write down the answer, and then turn the sheet over.
+8. The second person may use a protractor and may hold two sheets together up to the daylight. Write down the answer, and then turn the sheet over.
 
 **One more.**
 
