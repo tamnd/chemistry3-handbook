@@ -1,0 +1,15 @@
+id: 2-methylpentan-2-ol
+name: 2-methylpentan-2-ol
+formula: C6H14O
+charge: 0
+smiles: "CCCC(C)(C)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.979, -0.429]
+    - [-1.113, 0.071]
+    - [-0.247, -0.429]
+    - [0.619, 0.071]
+    - [0.119, 0.937]
+    - [1.119, -0.795]
+    - [1.485, 0.571]

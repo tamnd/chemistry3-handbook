@@ -1,0 +1,59 @@
+# O2, chapter 4. Pyruvate lies flat, and a hydride comes to its middle carbon atom from above or from below. In the flask the side of each molecule comes from a
+# fixed list of 24, with twelve of each side; it is a picture of chance and no measurement. In the enzyme the ring of NADH lies above, so each hydride comes
+# from there. The still pictures are figs/O2/o2-04-lactate-one-hand.py and figs/O2/o2-04-hydride-from-one-side.py.
+uses: space
+inputs:
+  - key: place
+    label: {en: "The place: 1 a flask, 2 the enzyme", vi: "Nơi phản ứng: 1 trong bình, 2 trong enzyme"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: n
+    label: {en: "Molecules that have met a hydride", vi: "Số phân tử đã gặp hydride"}
+    min: 1
+    max: 24
+    step: 1
+    start: 6
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees: 90 is the view from above", vi: "Nghiêng, độ: 90 là nhìn từ trên xuống"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: l
+    label: {en: "L-lactate, molecules", vi: "L-lactate, số phân tử"}
+    digits: 0
+  - key: d
+    label: {en: "D-lactate, molecules", vi: "D-lactate, số phân tử"}
+    digits: 0
+say:
+  few:
+    en: "Both faces are open, and each molecule meets its hydride on one of them by chance. Few molecules need not be half and half. Let more of them come."
+    vi: "Cả hai mặt đều mở, và mỗi phân tử gặp hydride ở một trong hai mặt một cách ngẫu nhiên. Với ít phân tử, tỉ lệ không nhất thiết là một nửa một nửa. Hãy tăng số phân tử."
+  flask:
+    en: "Twelve of each hand. A real flask has so many molecules that the two parts are equal for every balance: a racemate."
+    vi: "Mỗi dạng mười hai phân tử. Trong một bình thật có nhiều phân tử đến mức không cân nào thấy hai phần khác nhau: đó là hỗn hợp racemic."
+  enzyme:
+    en: "The ring of NADH lies above, so each hydride comes from above. Only one hand is made. Tilt to 90 degrees: from above the way from O to COO to CH₃ is clockwise."
+    vi: "Vòng của NADH nằm phía trên, vì vậy mọi hydride đều đến từ phía trên. Chỉ một dạng được tạo ra. Hãy nghiêng đến 90 độ: nhìn từ trên xuống, đường đi từ O qua COO đến CH₃ theo chiều kim đồng hồ."
+checks:
+  - in: {place: 1, n: 1, turn: 0, tilt: 20}
+    out: {l: 1, d: 0, say: few}
+  - in: {place: 1, n: 6, turn: 0, tilt: 20}
+    out: {l: 3, d: 3, say: few}
+  - in: {place: 1, n: 13, turn: 0, tilt: 20}
+    out: {l: 7, d: 6, say: few}
+  - in: {place: 1, n: 24, turn: 0, tilt: 20}
+    out: {l: 12, d: 12, say: flask}
+  - in: {place: 2, n: 1, turn: 0, tilt: 20}
+    out: {l: 1, d: 0, say: enzyme}
+  - in: {place: 2, n: 24, turn: 0, tilt: 20}
+    out: {l: 24, d: 0, say: enzyme}
