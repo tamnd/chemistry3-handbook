@@ -21,7 +21,7 @@ If you need only what Chapter 6 needs, take the proposition @prop:mtx-stay-or-go
 - *Sets with one row.* The program tried all choices of +1 and −1 for ammonia and for water.
 - *Photograph.* The size of 4000 by 3000 points and the slant of 8° are an example.
 - *No other source.* This chapter needs none. The product of matrices, the turn, the mirror and the volume come from Volume F1.
-- *Not found.* We know of no study on the two slips "a move has one matrix" and "the matrix moves the axes". We have met both in our own work.
+- *Not found.* We know of no study on the two slips "a move has one matrix" and "the matrix moves the axes".
 
 ## Where it goes
 
