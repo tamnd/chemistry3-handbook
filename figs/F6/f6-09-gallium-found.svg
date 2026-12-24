@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure f6-09-gallium-found from figs/F6/f6-09-gallium-found.py, function found; fig:crd-gallium-found -->
-<metadata id="m3-figure">{"name": "f6-09-gallium-found", "source": "figs/F6/f6-09-gallium-found.py", "function": "found", "labels": ["fig:crd-gallium-found"], "sha256": "c51d5d884e887f767b62c099497f609c1e5915e598d3873aa396bf0b38082c53", "kind": "graph", "alt": "A scale of density from 4.5 to 6.5. A pale band goes from 5.3 to 6.5, and a black line at 5.9 is the number that Mendeleev printed. The first piece of gallium has 4.7, an orange dot below the band. The metal without sodium has 5.9, a blue dot on the line."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-gallium-found", "source": "figs/F6/f6-09-gallium-found.py", "function": "found", "labels": ["fig:crd-gallium-found"], "sha256": "39ec3dffe120994b25d091c6a5a8626197074bb94542f203e11f2607a9ff160d", "kind": "graph", "alt": "A scale of density from 4.5 to 6.5. A pale band goes from 5.3 to 6.5, and a black line at 5.9 is the number that Mendeleev printed. The first piece of gallium has 4.7, an orange dot below the band. The metal without sodium has 5.9, a blue dot on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

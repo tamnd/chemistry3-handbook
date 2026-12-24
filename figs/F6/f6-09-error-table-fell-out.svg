@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.89pt" height="208.87pt" viewBox="0 0 375.89 208.87">
 <!-- figure f6-09-error-table-fell-out from figs/F6/f6-09-error-table-fell-out.py, function fell; fig:crd-error -->
-<metadata id="m3-figure">{"name": "f6-09-error-table-fell-out", "source": "figs/F6/f6-09-error-table-fell-out.py", "function": "fell", "labels": ["fig:crd-error"], "sha256": "69ad55e64154571dc20f40094f616b5791a2047944abbfcb7411bebcda6ef733", "kind": "periodic-table", "alt": "Two pairs of rows. The upper row of both is magnesium, aluminium, silicon, phosphorus, sulfur, chlorine, potassium, calcium. Above, by weight: zinc, arsenic, indium 75.6, selenium, bromine, rubidium, strontium; only zinc lies under a friend. Below: zinc, two gaps, arsenic, selenium, bromine, rubidium, strontium, and each lies under a friend. Indium has left for another line."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-error-table-fell-out", "source": "figs/F6/f6-09-error-table-fell-out.py", "function": "fell", "labels": ["fig:crd-error"], "sha256": "087aa0b69fc360537fbfad2bbc971909cd5e1688468ebb22275b1f479f8f1c09", "kind": "periodic-table", "alt": "Two pairs of rows. The upper row of both is magnesium, aluminium, silicon, phosphorus, sulfur, chlorine, potassium, calcium. Above, by weight: zinc, arsenic, indium 75.6, selenium, bromine, rubidium, strontium; only zinc lies under a friend. Below: zinc, two gaps, arsenic, selenium, bromine, rubidium, strontium, and each lies under a friend. Indium has left for another line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

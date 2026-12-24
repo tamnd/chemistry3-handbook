@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure f6-09-wrong-places from figs/F6/f6-09-wrong-places.py, function wrong; fig:crd-wrong-places -->
-<metadata id="m3-figure">{"name": "f6-09-wrong-places", "source": "figs/F6/f6-09-wrong-places.py", "function": "wrong", "labels": ["fig:crd-wrong-places"], "sha256": "990cc947d5cd557815c20de6fa4698ac7d5c65141d889456f7930802a57e33ee", "kind": "periodic-table", "alt": "The sheet of 1869 as boxes. Orange: indium 75.6 goes from the foot of the sheet to the line of boron and aluminium, where uranium was; uranium and thorium go to a new column at the right; tellurium stays. Black: gold goes to the line of copper and silver, mercury to that of zinc and cadmium, thallium to that of aluminium, lead to that of tin."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-wrong-places", "source": "figs/F6/f6-09-wrong-places.py", "function": "wrong", "labels": ["fig:crd-wrong-places"], "sha256": "96b45b698c36d68f3a65966061f04baa9b99b81d60bd8f0a0426d324c6f9a141", "kind": "periodic-table", "alt": "The sheet of 1869 as boxes. Orange: indium 75.6 goes from the foot of the sheet to the line of boron and aluminium, where uranium was; uranium and thorium go to a new column at the right; tellurium stays. Black: gold goes to the line of copper and silver, mercury to that of zinc and cadmium, thallium to that of aluminium, lead to that of tin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

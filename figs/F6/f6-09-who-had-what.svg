@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure f6-09-who-had-what from figs/F6/f6-09-who-had-what.py, function who; fig:crd-who -->
-<metadata id="m3-figure">{"name": "f6-09-who-had-what", "source": "figs/F6/f6-09-who-had-what.py", "function": "who", "labels": ["fig:crd-who"], "sha256": "fbe41aa62ae880b76838435e1cfa027cfbfab9af9a2b20c0c649d5d929ed1eba", "kind": "story", "alt": "A table with five people and five questions. Order by weight: all five. Empty places: Newlands in part, because he took his back; Odling, Meyer and Mendeleev in full. A number for a gap: Newlands and Mendeleev in full, Odling and Meyer in part. Weights doubted: Meyer in part, Mendeleev in full. Behaviour foretold: only Mendeleev."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-who-had-what", "source": "figs/F6/f6-09-who-had-what.py", "function": "who", "labels": ["fig:crd-who"], "sha256": "1526dee005930a775e02cae24ab7578b1d15dad26257d6fb91132fa10a303400", "kind": "story", "alt": "A table with five people and five questions. Order by weight: all five. Empty places: Newlands in part, because he took his back; Odling, Meyer and Mendeleev in full. A number for a gap: Newlands and Mendeleev in full, Odling and Meyer in part. Weights doubted: Meyer in part, Mendeleev in full. Behaviour foretold: only Mendeleev."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

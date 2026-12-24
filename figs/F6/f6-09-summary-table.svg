@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.67pt" height="180.07pt" viewBox="0 0 364.67 180.07">
 <!-- figure f6-09-summary-table from figs/F6/f6-09-summary-table.py, function steps; fig:crd-summary -->
-<metadata id="m3-figure">{"name": "f6-09-summary-table", "source": "figs/F6/f6-09-summary-table.py", "function": "steps", "labels": ["fig:crd-summary"], "sha256": "51fb80f6df0d6fdf66e5b29e760945bd7b1d04c2338b716a3c8332d7bc8abead", "kind": "story", "alt": "Five steps in a row with arrows: weigh, multiply, lay, leave a gap, foretell. Under each step there are three lines of words: what comes in, what a person decides, and what can go wrong. For example, multiply: the equivalent, for indium 37.8; the valence, 2 or 3; a whole factor, 75.6 for 113.4."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-summary-table", "source": "figs/F6/f6-09-summary-table.py", "function": "steps", "labels": ["fig:crd-summary"], "sha256": "fbf97d687201b04421d130e438884278b2ea26351ce6f7d662ef88e0b03d970d", "kind": "story", "alt": "Five steps in a row with arrows: weigh, multiply, lay, leave a gap, foretell. Under each step there are three lines of words: what comes in, what a person decides, and what can go wrong. For example, multiply: the equivalent, for indium 37.8; the valence, 2 or 3; a whole factor, 75.6 for 113.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

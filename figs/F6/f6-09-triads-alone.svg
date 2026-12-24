@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure f6-09-triads-alone from figs/F6/f6-09-triads-alone.py, function islands; fig:crd-islands -->
-<metadata id="m3-figure">{"name": "f6-09-triads-alone", "source": "figs/F6/f6-09-triads-alone.py", "function": "islands", "labels": ["fig:crd-islands"], "sha256": "612550389fdd1c0e1ba3c62999131f6c031940f97a3fdb1bef5520e57d30a93c", "kind": "drawing", "alt": "Four islands with three cards each: Li 7, Na 23, K 39; Cl 35.5, Br 80, I 127; Ca 40, Sr 87.6, Ba 137; S 32, Se 79.4, Te 128. Dashed lines with question marks go from each island to the next."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-triads-alone", "source": "figs/F6/f6-09-triads-alone.py", "function": "islands", "labels": ["fig:crd-islands"], "sha256": "90ac9bf095cd00ebc4ebc56c1f945aefac8da63a8405704e89b95517b9088bf3", "kind": "drawing", "alt": "Four islands with three cards each: Li 7, Na 23, K 39; Cl 35.5, Br 80, I 127; Ca 40, Sr 87.6, Ba 137; S 32, Se 79.4, Te 128. Dashed lines with question marks go from each island to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.79pt" height="201.67pt" viewBox="0 0 377.79 201.67">
 <!-- figure f6-09-meyer-1870 from figs/F6/f6-09-meyer-1870.py, function meyer; fig:crd-meyer-table -->
-<metadata id="m3-figure">{"name": "f6-09-meyer-1870", "source": "figs/F6/f6-09-meyer-1870.py", "function": "meyer", "labels": ["fig:crd-meyer-table"], "sha256": "d9987dab27f225fa5b996c63d43670ffc1c2f157783741796ea9278f376ce28f", "kind": "periodic-table", "alt": "Sixteen lines and nine columns. Boron 11.0, aluminium 27.3, an empty place, indium 113.4 with a question mark in orange, thallium 202.7. Carbon, silicon 28, an empty place, tin 117.8, lead 206.4. Below are the families of nitrogen, oxygen, fluorine, lithium and beryllium, with the lines of the heavy metals between them. Empty places are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-meyer-1870", "source": "figs/F6/f6-09-meyer-1870.py", "function": "meyer", "labels": ["fig:crd-meyer-table"], "sha256": "53f19ff48f627f45b49bb10a94fe5aba768b0b4ddc042f5751dd68bdce934f98", "kind": "periodic-table", "alt": "Sixteen lines and nine columns. Boron 11.0, aluminium 27.3, an empty place, indium 113.4 with a question mark in orange, thallium 202.7. Carbon, silicon 28, an empty place, tin 117.8, lead 206.4. Below are the families of nitrogen, oxygen, fluorine, lithium and beryllium, with the lines of the heavy metals between them. Empty places are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

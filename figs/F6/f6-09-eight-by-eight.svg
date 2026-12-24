@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.87pt" viewBox="0 0 378.1 219.87">
 <!-- figure f6-09-eight-by-eight from figs/F6/f6-09-eight-by-eight.py, function steps; fig:crd-eight-steps -->
-<metadata id="m3-figure">{"name": "f6-09-eight-by-eight", "source": "figs/F6/f6-09-eight-by-eight.py", "function": "steps", "labels": ["fig:crd-eight-steps"], "sha256": "09bb8350d421e5cf4778a76608f507ebb227825331c5627e3c82690ef880e041", "kind": "graph", "alt": "Six rows, one for each family, over a scale from 0 to 56. Black squares show the steps. In each row the steps between light neighbours are near 16: 16 for lithium to sodium, 16.5 for fluorine to chlorine. The later steps lie between 44 and 49.4. Nothing lies between 17 and 44. Dashed lines stand at the multiples of eight."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-eight-by-eight", "source": "figs/F6/f6-09-eight-by-eight.py", "function": "steps", "labels": ["fig:crd-eight-steps"], "sha256": "21cb3122bb40a4863e92ae5d80b948f517bed5eaac2012793f05b6c89db06b52", "kind": "graph", "alt": "Six rows, one for each family, over a scale from 0 to 56. Black squares show the steps. In each row the steps between light neighbours are near 16: 16 for lithium to sodium, 16.5 for fluorine to chlorine. The later steps lie between 44 and 49.4. Nothing lies between 17 and 44. Dashed lines stand at the multiples of eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

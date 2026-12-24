@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.61pt" height="140.47pt" viewBox="0 0 263.61 140.47">
 <!-- figure f6-09-empty-chair from figs/F6/f6-09-empty-chair.py, function empty_chair; fig:crd-chair -->
-<metadata id="m3-figure">{"name": "f6-09-empty-chair", "source": "figs/F6/f6-09-empty-chair.py", "function": "empty_chair", "labels": ["fig:crd-chair"], "sha256": "58dda8122cadff30b8834bc96cca35a9440c16ae8f77832f946e730b63caaf84", "kind": "story", "alt": "A long wooden table with papers on it and an empty chair in front. A white card stands beside the chair: weight 197.4, weighed by, and then a line with nothing on it."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-empty-chair", "source": "figs/F6/f6-09-empty-chair.py", "function": "empty_chair", "labels": ["fig:crd-chair"], "sha256": "d20c06c6018c045bdf998238c478554d1b74058615622734af38c5dc065bf5db", "kind": "story", "alt": "A long wooden table with papers on it and an empty chair in front. A white card stands beside the chair: weight 197.4, weighed by, and then a line with nothing on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

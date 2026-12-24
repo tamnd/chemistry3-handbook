@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f6-09-check-triad from figs/F6/f6-09-check-triad.py, function check; fig:crd-check-triad -->
-<metadata id="m3-figure">{"name": "f6-09-check-triad", "source": "figs/F6/f6-09-check-triad.py", "function": "check", "labels": ["fig:crd-check-triad"], "sha256": "afaf86e46c4a48df900cb9d30dfeaa5684c6c4318c2f96e573b1842f4699ec9c", "kind": "graph", "alt": "Three lines with the lightest element at the left, the heaviest at the right, a square at their mean and a blue dot for the element between. S 32, Se 79.4, Te 128, mean 80. Al 27.4, Fe 56, Rb 85.4, mean 56.4. Mg 24, Zn 65.2, Cd 112, mean 68."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-check-triad", "source": "figs/F6/f6-09-check-triad.py", "function": "check", "labels": ["fig:crd-check-triad"], "sha256": "efcdf01a2601089e3483673158f65809d428a0c2d048ec4ebd5a8c298a127acc", "kind": "graph", "alt": "Three lines with the lightest element at the left, the heaviest at the right, a square at their mean and a blue dot for the element between. S 32, Se 79.4, Te 128, mean 80. Al 27.4, Fe 56, Rb 85.4, mean 56.4. Mg 24, Zn 65.2, Cd 112, mean 68."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

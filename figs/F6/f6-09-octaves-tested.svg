@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f6-09-octaves-tested from figs/F6/f6-09-octaves-tested.py, function octaves; fig:crd-octaves -->
-<metadata id="m3-figure">{"name": "f6-09-octaves-tested", "source": "figs/F6/f6-09-octaves-tested.py", "function": "octaves", "labels": ["fig:crd-octaves"], "sha256": "25ce517dcd66a20619db18e6ae9ed0e049600dd7a777c905adc2fe32b155dbfe", "kind": "periodic-table", "alt": "Seven lines and eight columns with symbols and place numbers from hydrogen, 1, to thorium, 56. Blue boxes: F, Cl, Br, I; Li, Na, K, Rb, Cs; G, Mg, Ca, Sr, Ba; Bo, Al; C, Si, Sn; N, P, As, Sb, Bi; O, S, Se, Te. Orange boxes in the last line: Fe 21 and Au 49. Cobalt and nickel share place 22 in the first line."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-octaves-tested", "source": "figs/F6/f6-09-octaves-tested.py", "function": "octaves", "labels": ["fig:crd-octaves"], "sha256": "aabc88842568753d2e9d3120f2a210b86a56ddb2bb7cc1212bf2454a48ea8124", "kind": "periodic-table", "alt": "Seven lines and eight columns with symbols and place numbers from hydrogen, 1, to thorium, 56. Blue boxes: F, Cl, Br, I; Li, Na, K, Rb, Cs; G, Mg, Ca, Sr, Ba; Bo, Al; C, Si, Sn; N, P, As, Sb, Bi; O, S, Se, Te. Orange boxes in the last line: Fe 21 and Au 49. Cobalt and nickel share place 22 in the first line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

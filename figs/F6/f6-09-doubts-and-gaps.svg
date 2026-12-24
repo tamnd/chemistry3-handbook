@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure f6-09-doubts-and-gaps from figs/F6/f6-09-doubts-and-gaps.py, function marks; fig:crd-doubts-gaps -->
-<metadata id="m3-figure">{"name": "f6-09-doubts-and-gaps", "source": "figs/F6/f6-09-doubts-and-gaps.py", "function": "marks", "labels": ["fig:crd-doubts-gaps"], "sha256": "7bf29518c7a3624e1fc22cc564bb7968d4d6317b69e094aaf2900b7b645b64b3", "kind": "periodic-table", "alt": "The sheet of 1869 as boxes. Four dashed blue boxes have no symbol: 45, 68, 70 and 180. Seven orange boxes have a symbol and a question mark: Er 56, Y 60, In 75.6, Th 118, Te 128, Au 197 and Bi 210. All other boxes are grey."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-doubts-and-gaps", "source": "figs/F6/f6-09-doubts-and-gaps.py", "function": "marks", "labels": ["fig:crd-doubts-gaps"], "sha256": "d487db47a45079d233087f2716509ec00eda1acd05ee89b5b999261900d9542c", "kind": "periodic-table", "alt": "The sheet of 1869 as boxes. Four dashed blue boxes have no symbol: 45, 68, 70 and 180. Seven orange boxes have a symbol and a question mark: Er 56, Y 60, In 75.6, Th 118, Te 128, Au 197 and Bi 210. All other boxes are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

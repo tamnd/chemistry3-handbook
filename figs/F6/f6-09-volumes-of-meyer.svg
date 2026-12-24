@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.87pt" viewBox="0 0 378.1 219.87">
 <!-- figure f6-09-volumes-of-meyer from figs/F6/f6-09-volumes-of-meyer.py, function curve; fig:crd-meyer-curve -->
-<metadata id="m3-figure">{"name": "f6-09-volumes-of-meyer", "source": "figs/F6/f6-09-volumes-of-meyer.py", "function": "curve", "labels": ["fig:crd-meyer-curve"], "sha256": "ea0717398e60e350223f78e24480ac125c924265d4545b5e726e5585a4b53bef", "kind": "graph", "alt": "A line with peaks and valleys over the atomic weights from 7 to 240. The five peaks are lithium, sodium, potassium, rubidium and cesium, at about 12, 24, 45, 57 and 56 cubic centimetres. In the valleys lie boron, aluminium, iron, silver and platinum. The first waves are short and the later ones are long."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-volumes-of-meyer", "source": "figs/F6/f6-09-volumes-of-meyer.py", "function": "curve", "labels": ["fig:crd-meyer-curve"], "sha256": "8128d0d3b70da4af98ebc7013257664f507fd179d58c572c9c1dbc9c13510ef3", "kind": "graph", "alt": "A line with peaks and valleys over the atomic weights from 7 to 240. The five peaks are lithium, sodium, potassium, rubidium and cesium, at about 12, 24, 45, 57 and 56 cubic centimetres. In the valleys lie boron, aluminium, iron, silver and platinum. The first waves are short and the later ones are long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

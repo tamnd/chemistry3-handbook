@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="113.32pt" viewBox="0 0 339.92 113.32">
 <!-- figure f6-09-check-close from figs/F6/f6-09-check-close.py, function close; fig:crd-check-close -->
-<metadata id="m3-figure">{"name": "f6-09-check-close", "source": "figs/F6/f6-09-check-close.py", "function": "close", "labels": ["fig:crd-check-close"], "sha256": "dbe4eae0e8b2db7e4e19c7e6ddbed68233e8ec070e9a35b1bb03f69dc5dc4660", "kind": "story", "alt": "Three steps with arrows between them. 1, an empty box between silicon and tin. 2, the same box with the number 73. 3, a list: a metal of weight 72 and density 5.5, with a heavy white oxide and a chloride that boils near 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-check-close", "source": "figs/F6/f6-09-check-close.py", "function": "close", "labels": ["fig:crd-check-close"], "sha256": "74266d6e4f3ae793600677eae66d72bd8f15ffa2cd04b3500e0b8ecf5fd59433", "kind": "story", "alt": "Three steps with arrows between them. 1, an empty box between silicon and tin. 2, the same box with the number 73. 3, a list: a metal of weight 72 and density 5.5, with a heavy white oxide and a chloride that boils near 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

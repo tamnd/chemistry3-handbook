@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure f6-09-triads-1829 from figs/F6/f6-09-triads-1829.py, function triads; fig:crd-triads -->
-<metadata id="m3-figure">{"name": "f6-09-triads-1829", "source": "figs/F6/f6-09-triads-1829.py", "function": "triads", "labels": ["fig:crd-triads"], "sha256": "5ab32317628655df02fa45fadc5221b825570285181b88221264636adfa749fc", "kind": "graph", "alt": "Four lines, one for each family, with a square in the middle for the mean and a blue dot for the element in the middle. Lithia, soda, potash: 0.4 percent lighter than the mean. Lime, strontia, baryta: 1.4 percent. Sulfur, selenium, tellurium: 1.8 percent. Chlorine, bromine, iodine: 3.2 percent, and here the dot is far to the left of the square."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-triads-1829", "source": "figs/F6/f6-09-triads-1829.py", "function": "triads", "labels": ["fig:crd-triads"], "sha256": "80324d5fdf4dac7fdcfb02f6d873f35fce932ca29d21a3f6fbcb57a16507955a", "kind": "graph", "alt": "Four lines, one for each family, with a square in the middle for the mean and a blue dot for the element in the middle. Lithia, soda, potash: 0.4 percent lighter than the mean. Lime, strontia, baryta: 1.4 percent. Sulfur, selenium, tellurium: 1.8 percent. Chlorine, bromine, iodine: 3.2 percent, and here the dot is far to the left of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

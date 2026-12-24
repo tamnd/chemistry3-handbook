@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="67.03pt" viewBox="0 0 378.1 67.03">
 <!-- figure f6-09-field-order from figs/F6/f6-09-field-order.py, function order; fig:crd-field -->
-<metadata id="m3-figure">{"name": "f6-09-field-order", "source": "figs/F6/f6-09-field-order.py", "function": "order", "labels": ["fig:crd-field"], "sha256": "625dfce869ac28929d914378877d8cab3afd41eb45bb146d0c312c1186c57c06", "kind": "map", "alt": "Fourteen fields in two rows, each with a date and one word. The ninth field, 1869, order, is in colour. The eight fields before it are black and the five after it are grey."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-field-order", "source": "figs/F6/f6-09-field-order.py", "function": "order", "labels": ["fig:crd-field"], "sha256": "8fa04e60e9dc057c18b5fd5d77b7345014a635d4fc429070df46b3b94a99c25b", "kind": "map", "alt": "Fourteen fields in two rows, each with a date and one word. The ninth field, 1869, order, is in colour. The eight fields before it are black and the five after it are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

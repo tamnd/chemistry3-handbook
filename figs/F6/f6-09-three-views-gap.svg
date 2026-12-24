@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure f6-09-three-views-gap from figs/F6/f6-09-three-views-gap.py, function views; fig:crd-three-views -->
-<metadata id="m3-figure">{"name": "f6-09-three-views-gap", "source": "figs/F6/f6-09-three-views-gap.py", "function": "views", "labels": ["fig:crd-three-views"], "sha256": "a0c96990501967612f034d7c3ca922204b473e9421dd2ee13c28bffe5b3164b1", "kind": "three-views", "alt": "Three frames. A: an empty glass dish. B: an empty place with a question mark, aluminium 27.4 above it, indium 113.4 below, zinc 65.2 on the left and arsenic 75 on the right behind a second empty place. C: weight about 69, volume 11.7 cubic centimetres, 69 divided by 11.7 is 5.9 grams in a cubic centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-three-views-gap", "source": "figs/F6/f6-09-three-views-gap.py", "function": "views", "labels": ["fig:crd-three-views"], "sha256": "7314a4be00a585e03db12b3da0c59837a4956f06888fc5935f480b8d98d8af72", "kind": "three-views", "alt": "Three frames. A: an empty glass dish. B: an empty place with a question mark, aluminium 27.4 above it, indium 113.4 below, zinc 65.2 on the left and arsenic 75 on the right behind a second empty place. C: weight about 69, volume 11.7 cubic centimetres, 69 divided by 11.7 is 5.9 grams in a cubic centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f6-09-tellurium-doubt from figs/F6/f6-09-tellurium-doubt.py, function tellurium; fig:crd-tellurium -->
-<metadata id="m3-figure">{"name": "f6-09-tellurium-doubt", "source": "figs/F6/f6-09-tellurium-doubt.py", "function": "tellurium", "labels": ["fig:crd-tellurium"], "sha256": "754da37fb11ef36395ff62e8e864b7245586cf36a152c4609c80b344a250ccc2", "kind": "graph", "alt": "A scale of weights from 123 to 128 with three dates. In 1869 tellurium has 128. A grey band from 123 to 126 is the range that Mendeleev expected. In his book of 1897 stands 125, from Brauner, inside the band. Today it is 127.6, above the band and above the line of iodine at 126.9."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-tellurium-doubt", "source": "figs/F6/f6-09-tellurium-doubt.py", "function": "tellurium", "labels": ["fig:crd-tellurium"], "sha256": "c809a912df8184970a670e3978b3ea55a0c0f1f72677e0cd2c4204b8f6d39737", "kind": "graph", "alt": "A scale of weights from 123 to 128 with three dates. In 1869 tellurium has 128. A grey band from 123 to 126 is the range that Mendeleev expected. In his book of 1897 stands 125, from Brauner, inside the band. Today it is 127.6, above the band and above the line of iodine at 126.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="100.87pt" viewBox="0 0 339.92 100.87">
 <!-- figure f6-09-check-other-gap from figs/F6/f6-09-check-other-gap.py, function other; fig:crd-check-other-gap -->
-<metadata id="m3-figure">{"name": "f6-09-check-other-gap", "source": "figs/F6/f6-09-check-other-gap.py", "function": "other", "labels": ["fig:crd-check-other-gap"], "sha256": "70192e7e858427824ae138f49f1e59f47f7e44a92ec9fe1fa53abfdd27d9708e", "kind": "periodic-table", "alt": "Three rows of five. Mg 24, Al 27.4, Si 28, P 31, S 32. Zn 65.2, an empty place, the gap with a question mark, As 75, Se 79.4. Cd 112, In 113.4, Sn 118, Sb 122, Te 128. The four neighbours silicon, tin, zinc and arsenic have dark frames."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-check-other-gap", "source": "figs/F6/f6-09-check-other-gap.py", "function": "other", "labels": ["fig:crd-check-other-gap"], "sha256": "4e5973d12a5656ea04d85e567631fc96cdbd2b423e7940641bc23d5a5e462797", "kind": "periodic-table", "alt": "Three rows of five. Mg 24, Al 27.4, Si 28, P 31, S 32. Zn 65.2, an empty place, the gap with a question mark, As 75, Se 79.4. Cd 112, In 113.4, Sn 118, Sb 122, Te 128. The four neighbours silicon, tin, zinc and arsenic have dark frames."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

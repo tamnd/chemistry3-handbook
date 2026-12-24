@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure f6-09-indium-two-ways from figs/F6/f6-09-indium-two-ways.py, function two; fig:crd-indium -->
-<metadata id="m3-figure">{"name": "f6-09-indium-two-ways", "source": "figs/F6/f6-09-indium-two-ways.py", "function": "two", "labels": ["fig:crd-indium"], "sha256": "e97fccb0da03cc54aa988b1ed810e12e475dc9aae90a54a1a3d6774e5b05a7a9", "kind": "periodic-table", "alt": "Two rows of cards under the families of Mg, Al, Si, P, S and Cl. Upper row: Zn 65.2, two empty places, As 75, Se 79.4, Br 80. Lower row: Cd 112, a free place under aluminium, Sn 118, Sb 122, Te 128, I 127. Indium with InO has 75.6 and points at arsenic, where the place is taken. Indium with In2O3 has 113.4 and points at the free place."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-indium-two-ways", "source": "figs/F6/f6-09-indium-two-ways.py", "function": "two", "labels": ["fig:crd-indium"], "sha256": "16b88e5feeecdd0cada683d6cc49f0f800c781e28765aa39e05dfea222b73274", "kind": "periodic-table", "alt": "Two rows of cards under the families of Mg, Al, Si, P, S and Cl. Upper row: Zn 65.2, two empty places, As 75, Se 79.4, Br 80. Lower row: Cd 112, a free place under aluminium, Sn 118, Sb 122, Te 128, I 127. Indium with InO has 75.6 and points at arsenic, where the place is taken. Indium with In2O3 has 113.4 and points at the free place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

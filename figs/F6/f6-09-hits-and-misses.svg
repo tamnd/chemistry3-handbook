@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure f6-09-hits-and-misses from figs/F6/f6-09-hits-and-misses.py, function score; fig:crd-hits-misses -->
-<metadata id="m3-figure">{"name": "f6-09-hits-and-misses", "source": "figs/F6/f6-09-hits-and-misses.py", "function": "score", "labels": ["fig:crd-hits-misses"], "sha256": "e53d3384e55c759fd4bf72cc335999b9d2c7c29772b559fc1cec9d50dab6be3c", "kind": "graph", "alt": "Fifteen squares. The first three are dark, with the names Sc, Ga and Ge: described in full and found. Of the next ten, five are pale blue with Tc, Re, Po, Fr and Pa, and five are empty with a cross. The last two, the light gases, are empty with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-hits-and-misses", "source": "figs/F6/f6-09-hits-and-misses.py", "function": "score", "labels": ["fig:crd-hits-misses"], "sha256": "aeffdd22836884104c7db19a516037ab9ab6e51e2a6f1e6b2b7c24e667ea3c5c", "kind": "graph", "alt": "Fifteen squares. The first three are dark, with the names Sc, Ga and Ge: described in full and found. Of the next ten, five are pale blue with Tc, Re, Po, Fr and Pa, and five are empty with a cross. The last two, the light gases, are empty with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

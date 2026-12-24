@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure f6-09-volume-of-the-gap from figs/F6/f6-09-volume-of-the-gap.py, function volumes; fig:crd-volume-gap -->
-<metadata id="m3-figure">{"name": "f6-09-volume-of-the-gap", "source": "figs/F6/f6-09-volume-of-the-gap.py", "function": "volumes", "labels": ["fig:crd-volume-gap"], "sha256": "7a8bc1c110604ef43fbc42cddfd40fab7b473fc907d604c3e8769f448639243c", "kind": "graph", "alt": "Atomic volumes over four places. A blue line goes from aluminium, 10.5, to indium, 15.3, and passes the gap at 12.9. A black line goes from zinc, 9.2, over the gap at 10.5 and a second empty place to arsenic, 13.3. The distance between the lines at the gap is the band."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-volume-of-the-gap", "source": "figs/F6/f6-09-volume-of-the-gap.py", "function": "volumes", "labels": ["fig:crd-volume-gap"], "sha256": "03c766ccd140928ec9e1c918f7e380bd96161e839759a07ab164cce5f358ff29", "kind": "graph", "alt": "Atomic volumes over four places. A blue line goes from aluminium, 10.5, to indium, 15.3, and passes the gap at 12.9. A black line goes from zinc, 9.2, over the gap at 10.5 and a second empty place to arsenic, 13.3. The distance between the lines at the gap is the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

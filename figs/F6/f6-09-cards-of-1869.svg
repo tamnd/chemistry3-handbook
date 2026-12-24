@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure f6-09-cards-of-1869 from figs/F6/f6-09-cards-of-1869.py, function cards; fig:crd-cards -->
-<metadata id="m3-figure">{"name": "f6-09-cards-of-1869", "source": "figs/F6/f6-09-cards-of-1869.py", "function": "cards", "labels": ["fig:crd-cards"], "sha256": "2efc27f694d5882a52d21cfdd98677a9f3764bb1a546e181eb74597ebe6f1989", "kind": "periodic-table", "alt": "Seven rows of nine cards from hydrogen, 1, to bismuth, 210, in the order of the weights of 1869. An orange corner is on erbium 56, yttrium 60, indium 75.6, thorium 118, tellurium 128, gold 197 and bismuth 210."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-cards-of-1869", "source": "figs/F6/f6-09-cards-of-1869.py", "function": "cards", "labels": ["fig:crd-cards"], "sha256": "4446f7f08b168cc775595e2d738f4e7955ec137e8898341ebe7ade18029116a3", "kind": "periodic-table", "alt": "Seven rows of nine cards from hydrogen, 1, to bismuth, 210, in the order of the weights of 1869. An orange corner is on erbium 56, yttrium 60, indium 75.6, thorium 118, tellurium 128, gold 197 and bismuth 210."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

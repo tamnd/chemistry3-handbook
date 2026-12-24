@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f6-09-lab-first-moves from figs/F6/f6-09-lab-first-moves.py, function moves; fig:crd-first-moves -->
-<metadata id="m3-figure">{"name": "f6-09-lab-first-moves", "source": "figs/F6/f6-09-lab-first-moves.py", "function": "moves", "labels": ["fig:crd-first-moves"], "sha256": "259dadb158310a1b29234670dbcc9569d818694103fe53ac2ff9cdfd11ae4f4f", "kind": "periodic-table", "alt": "Three panels. Left: the cards from lithium to sodium one after the other, in one line that is folded at the edge of the panel. Middle: sodium lies under lithium and magnesium under beryllium. Right: potassium and calcium lie under sodium and magnesium, and titanium, vanadium, chromium and manganese follow without a friend above them."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-lab-first-moves", "source": "figs/F6/f6-09-lab-first-moves.py", "function": "moves", "labels": ["fig:crd-first-moves"], "sha256": "415bf6c6f02f9897f8d5d025c4f3039dbdb95551bfbf12430a73f5804f9e2452", "kind": "periodic-table", "alt": "Three panels. Left: the cards from lithium to sodium one after the other, in one line that is folded at the edge of the panel. Middle: sodium lies under lithium and magnesium under beryllium. Right: potassium and calcium lie under sodium and magnesium, and titanium, vanadium, chromium and manganese follow without a friend above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

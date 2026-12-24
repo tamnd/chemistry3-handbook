@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
 <!-- figure f6-09-eight-forecasts from figs/F6/f6-09-eight-forecasts.py, function eight; fig:crd-eight-forecasts -->
-<metadata id="m3-figure">{"name": "f6-09-eight-forecasts", "source": "figs/F6/f6-09-eight-forecasts.py", "function": "eight", "labels": ["fig:crd-eight-forecasts"], "sha256": "2ba888b92524baa40ae402cb6e5bd57409f8c6452cd85668946819610e95edbd", "kind": "graph", "alt": "Eight bars around a line at zero. Germanium: weight 0.4 percent too low, density 0.6 too high, density of the oxide 0.1 too low, boiling point of the chloride in degrees Celsius 4.7 too high, density of the chloride 0.7 too high. Gallium: weight 1.1 too low, density 0.0. Scandium: weight 0.1 too low. A pale field marks 3 percent on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-eight-forecasts", "source": "figs/F6/f6-09-eight-forecasts.py", "function": "eight", "labels": ["fig:crd-eight-forecasts"], "sha256": "c776b54091fe9a614c00be70dbf444980e790c4f057cbb03ea393f21f51a1311", "kind": "graph", "alt": "Eight bars around a line at zero. Germanium: weight 0.4 percent too low, density 0.6 too high, density of the oxide 0.1 too low, boiling point of the chloride in degrees Celsius 4.7 too high, density of the chloride 0.7 too high. Gallium: weight 1.1 too low, density 0.0. Scandium: weight 0.1 too low. A pale field marks 3 percent on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

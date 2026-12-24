@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="111.67pt" viewBox="0 0 359 111.67">
 <!-- figure f6-09-problem-beryllium from figs/F6/f6-09-problem-beryllium.py, function beryllium; fig:crd-beryllium -->
-<metadata id="m3-figure">{"name": "f6-09-problem-beryllium", "source": "figs/F6/f6-09-problem-beryllium.py", "function": "beryllium", "labels": ["fig:crd-beryllium"], "sha256": "0c9f06551e1bc883316be4c8d8b1a91962788fd5530d203c437e3b93f596764e", "kind": "periodic-table", "alt": "A row of six cards with spaces between them: lithium 7, boron 11, carbon 12, nitrogen 14, oxygen 16, fluorine 19. Below them two cards for beryllium with a question mark in place of the weight, one with the oxide BeO and one with the oxide Be2O3."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-problem-beryllium", "source": "figs/F6/f6-09-problem-beryllium.py", "function": "beryllium", "labels": ["fig:crd-beryllium"], "sha256": "d3958b6df3c85463e913184a0752c9fc769c7a6d05f188d326b3e4520a7bd5e1", "kind": "periodic-table", "alt": "A row of six cards with spaces between them: lithium 7, boron 11, carbon 12, nitrogen 14, oxygen 16, fluorine 19. Below them two cards for beryllium with a question mark in place of the weight, one with the oxide BeO and one with the oxide Be2O3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.32pt" height="122.47pt" viewBox="0 0 314.32 122.47">
 <!-- figure f6-09-check-which-fact from figs/F6/f6-09-check-which-fact.py, function which; fig:crd-check-which-fact -->
-<metadata id="m3-figure">{"name": "f6-09-check-which-fact", "source": "figs/F6/f6-09-check-which-fact.py", "function": "which", "labels": ["fig:crd-check-which-fact"], "sha256": "dcd7c62bdc535a9c8e8bee5f78afc457fd9fa0fa9cdb1964830a929c3fa03c4e", "kind": "story", "alt": "Three cards with four facts each. Uranium 116: the weight comes from a formula, the formula is a guess, it is a heavy metal, it sits with boron and aluminium. Gold 197: weight and formula are well known, it is like copper and silver, it sits with boron and aluminium. Tellurium 128: weighed with care, like sulfur and selenium, it sits before iodine, 127."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-check-which-fact", "source": "figs/F6/f6-09-check-which-fact.py", "function": "which", "labels": ["fig:crd-check-which-fact"], "sha256": "b897268d913f1208a62c9734c33e688724b544c53c7eff42aee2298ccd44a6ce", "kind": "story", "alt": "Three cards with four facts each. Uranium 116: the weight comes from a formula, the formula is a guess, it is a heavy metal, it sits with boron and aluminium. Gold 197: weight and formula are well known, it is like copper and silver, it sits with boron and aluminium. Tellurium 128: weighed with care, like sulfur and selenium, it sits before iodine, 127."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

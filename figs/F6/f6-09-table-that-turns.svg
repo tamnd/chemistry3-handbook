@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.98pt" height="219.67pt" viewBox="0 0 369.98 219.67">
 <!-- figure f6-09-table-that-turns from figs/F6/f6-09-table-that-turns.py, function screw; fig:crd-screw -->
-<metadata id="m3-figure">{"name": "f6-09-table-that-turns", "source": "figs/F6/f6-09-table-that-turns.py", "function": "screw", "labels": ["fig:crd-screw"], "sha256": "af3aeb4950bd4cb55c2fe630b4a747fb34f4d39b8ba33c39c23e875777137957", "kind": "periodic-table", "alt": "Left, a cylinder with a line that winds down around it. Li 7, Na 23, K 39 and Mn 55 stand over each other in front. Right, the skin of the cylinder laid flat, with six turns of 16 units. In one upright line are Li, Na, K and Mn. At the edge are O, S, then Se and Br. Rubidium, 85.4, is far from potassium."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-table-that-turns", "source": "figs/F6/f6-09-table-that-turns.py", "function": "screw", "labels": ["fig:crd-screw"], "sha256": "97b4916e822375d5c92545cc1edce7c9e9cb8d10eec53872ee10c2961003905c", "kind": "periodic-table", "alt": "Left, a cylinder with a line that winds down around it. Li 7, Na 23, K 39 and Mn 55 stand over each other in front. Right, the skin of the cylinder laid flat, with six turns of 16 units. In one upright line are Li, Na, K and Mn. At the edge are O, S, then Se and Br. Rubidium, 85.4, is far from potassium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
