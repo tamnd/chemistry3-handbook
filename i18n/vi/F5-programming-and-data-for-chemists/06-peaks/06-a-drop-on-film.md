@@ -1,7 +1,7 @@
 ---
 title: Quay phim một giọt màu
 source: content/F5-programming-and-data-for-chemists/06-peaks/06-a-drop-on-film.md
-source_hash: 7c6b7a03
+source_hash: f72a1fee
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

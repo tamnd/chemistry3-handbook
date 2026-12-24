@@ -45,7 +45,7 @@ Bản ghi của hai màu, 1000 và 1100 sóng trên một xentimét. Nó lịm �
 Tại hiệu đường đi bằng 0, tất cả đều đang ở đỉnh, bất kể bước sóng. Chúng cộng lại thành một cú vọt cao. Đi xa vài micrômét, các sóng ngắn đã dao động được một nửa, còn các sóng dài mới chỉ bắt đầu. Cái lên, cái xuống, và tổng thì nhỏ. Càng nhiều màu tham gia, cú vọt càng tắt nhanh.
 
 ::: figure fig:fou-burst {fig=f5-07-burst-in-the-middle width=1}
-Bảy sóng của bảy màu, vẽ cái này trên cái kia, và tổng của chúng. Chúng chỉ đồng ý với nhau tại 0.
+Bảy sóng của bảy màu, vẽ cái này trên cái kia, và tổng của chúng. Chúng chỉ cùng nhịp tại 0.
 :::
 
 ::: definition def:fou-interferogram (Giao thoa đồ) {lean="none: một định nghĩa, không có gì để chứng minh"}

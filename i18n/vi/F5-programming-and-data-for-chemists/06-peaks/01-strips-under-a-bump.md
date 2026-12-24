@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một ngọn đèn chiếu qua một cuvet thuỷ tinh mỏng, và một chất lỏng chảy qua cuvet. Chừng nào chất lỏng còn trong, máy dò ở phía sau chỉ số 0. Rồi có thứ gì đó đi tới và lấy bớt ánh sáng. Tín hiệu leo lên, qua đỉnh rồi hạ xuống. Sau mười hai giây thì hết. Đã có bao nhiêu chất đi qua?
+Một ngọn đèn chiếu qua một cuvet thuỷ tinh mỏng, và một chất lỏng chảy qua cuvet. Chừng nào chất lỏng còn trong, máy dò ở phía sau cho số 0. Rồi có thứ gì đó đi tới và lấy bớt ánh sáng. Tín hiệu leo lên, qua đỉnh rồi hạ xuống. Sau mười hai giây thì hết. Đã có bao nhiêu chất đi qua?
 
 Ở mỗi thời điểm, độ cao của tín hiệu cho biết lúc này trong cuvet có bao nhiêu. Vì thế một tín hiệu cao trong một giây được tính ngang với tín hiệu cao bằng một nửa trong hai giây. Cái cộng dồn lại là độ cao nhân với thời gian, và đó là một diện tích (@sec:are-peak).
 
