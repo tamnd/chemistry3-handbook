@@ -46,7 +46,7 @@ And how fast does it get there? In one second the pot loses a fixed *share* of i
 $$ \tau = \frac{\qty{1.5}{kg}\times\qty{4190}{J/(kg.K)}}{\qty{6}{W/K}} = \qty{1050}{s} = \qty{17.5}{min} . $$
 After 17.5 minutes it is at 52 °C, after 35 minutes at 63 °C and after an hour at 68 °C.
 
-Now put a lid on this pot *in the sum*, and let it lose only 3 W for each degree. The end moves to $20 + 300/3 = 120$ °C. The water never gets to 120 °C. But the curve *aims* there, and on its way it goes through 100 °C, after 38 minutes. Then the water boils. The lid has not brought any heat. It has moved the end.
+Now put a lid on this pot *in the sum*, and let it lose only 3 W for each degree. The end moves to $20 + 300/3 = 120$ °C. The water never gets to 120 °C. But the curve *aims* there, and on its way it goes through 100 °C, after 56 minutes. Then the water boils. The lid has not brought any heat. It has moved the end.
 
 ::: remark rem:tim-real-pot (How honest is this pot?)
 Not completely. A real open pot loses heat mostly because water evaporates, and near 100 °C far more evaporates than at 50 °C (Chapter 6). So the 6 W/K are not constant, and the real pot stays even further below the straight sum. The *question* stays the same: draw the heat that comes in, draw the heat that goes out against the temperature, and look for the crossing.

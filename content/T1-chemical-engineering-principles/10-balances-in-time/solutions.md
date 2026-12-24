@@ -26,7 +26,7 @@ title: Answers
 :::
 
 ::: answer chk:tim-warming
-1. The open pot rests at 70 °C and needs an hour to get near it. The pot with the lid boils. The pot with half the water rests at 70 °C, too, but it is there in half the time. The amount of water says *when*, and the loss says *where*.
+1. B is the open pot. It rests at 70 °C and needs an hour to get near it. C is the pot with the lid, and it boils. A is the pot with half the water. It rests at 70 °C, too, but it is there in half the time. The amount of water says *when*, and the loss says *where*.
 2. A third of 243 s, so 81 s.
 3. At 60 °C. The difference to the kitchen stays 50 degrees.
 4. $0.2 \times 10 = 2$ kW more.
