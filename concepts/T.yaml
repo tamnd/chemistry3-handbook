@@ -263,7 +263,7 @@
     vi: chi phí đầu tư
   forms:
     en: [capital costs]
-  home: T1/12-what-does-it-cost
+  home: T1/12-what-does-it-cost/02-once-and-every-year
   prerequisites: []
 - id: operating-cost
   term:
@@ -271,7 +271,7 @@
     vi: chi phí vận hành
   forms:
     en: [operating costs]
-  home: T1/12-what-does-it-cost
+  home: T1/12-what-does-it-cost/02-once-and-every-year
   prerequisites: []
 - id: external-cost
   term:
@@ -279,7 +279,7 @@
     vi: chi phí ngoại ứng
   forms:
     en: [external costs]
-  home: T1/12-what-does-it-cost
+  home: T1/12-what-does-it-cost/05-who-pays
   prerequisites: [operating-cost]
 
 # T2 Transport Phenomena and Unit Operations
