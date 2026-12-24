@@ -140,7 +140,7 @@ chbFigure("card-shuffler", (function () {
           x = k.out.length ? Math.max(14, 150 - wide / 2) : 120;
           k.out.forEach(function (d) { x = put(d, x, y) + 20; });
           text(k.out.length ? Math.max(x, 262) : x, y, k.words[vi], 11);
-        } else text(14, y, k.why[vi], 10.5);
+        } else text(14, y, k.why[vi], k.why[vi].split("|").some(function (w) { return w.length > 76; }) ? 9.9 : 10.5);
       });
       return out.join("");
     },
