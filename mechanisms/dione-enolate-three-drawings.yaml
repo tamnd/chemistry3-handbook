@@ -1,0 +1,19 @@
+# The ion of pentane-2,4-dione without its middle proton, as three drawings. Only pairs move.
+# Evidence: the rule of resonance; the ion is described in en.wikipedia.org/wiki/Acetylacetone, read.
+id: dione-enolate-three-drawings
+name: three drawings of the enolate of pentane-2,4-dione
+states:
+  - smiles: "[CH3:1][C:2]([O-:3])=[CH:4][C:5](=[O:6])[CH3:7]"
+    xy: {1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 5: [0.866, 0], 6: [0.866, 1], 7: [1.732, -0.5]}
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 2-4, to: 4}
+    then: "<->"
+  - smiles: "[CH3:1][C:2](=[O:3])[CH-:4][C:5](=[O:6])[CH3:7]"
+    xy: {1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 5: [0.866, 0], 6: [0.866, 1], 7: [1.732, -0.5]}
+    arrows:
+      - {from: 4, to: 4-5}
+      - {from: 5-6, to: 6}
+    then: "<->"
+  - smiles: "[CH3:1][C:2](=[O:3])[CH:4]=[C:5]([O-:6])[CH3:7]"
+    xy: {1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 5: [0.866, 0], 6: [0.866, 1], 7: [1.732, -0.5]}
