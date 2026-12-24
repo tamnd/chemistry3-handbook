@@ -38,7 +38,7 @@ say:
     vi: "Một kim loại trả lời, kim loại kia im lặng. Thể tích đo được thuộc về một kim loại."
   both:
     en: "Both answer. The volume is the sum of the two, and nobody can see how it is shared."
-    vi: "Cả hai đều trả lời. Thể tích là tổng của hai kim loại, và không ai thấy được nó chia ra sao."
+    vi: "Cả hai đều trả lời. Thể tích là tổng của cả hai, và không ai thấy được nó chia ra sao."
   nearly:
     en: "One metal answers, but the other one is less than six units lower and takes a few claws. The end is not sharp."
     vi: "Một kim loại trả lời, nhưng kim loại kia thấp hơn chưa đến sáu đơn vị và lấy mất vài càng. Điểm cuối không rõ nét."
@@ -47,7 +47,7 @@ say:
     vi: "Không kim loại nào được giữ đủ chặt. Ở pH này không có vách đứng."
   hydroxide:
     en: "Zinc falls out as its hydroxide in this water. A laboratory adds ammonia, or it stays at a lower pH."
-    vi: "Kẽm kết tủa thành hydroxide trong nước này. Phòng thí nghiệm thêm ammonia, hoặc dùng pH thấp hơn."
+    vi: "Kẽm kết tủa thành hydroxide trong nước này. Phòng thí nghiệm thêm ammonia, hoặc ở lại pH thấp hơn."
 # By another way: the share of each of the seven forms of EDTA from the constants multiplied out, with 50 digits; the words by the
 # rules of the chapter, by hand.
 checks:

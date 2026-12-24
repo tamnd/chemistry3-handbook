@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-lighter-share-better from figs/A1/a1-09-lighter-share-better.py, function share; fig:grv-heavy-partner -->
-<metadata id="m3-figure">{"name": "a1-09-lighter-share-better", "source": "figs/A1/a1-09-lighter-share-better.py", "function": "share", "labels": ["fig:grv-heavy-partner"], "sha256": "89bf0a2c4554ec41252365cf0c5758166dd7265f7214faec2a80516f18fa6a04", "kind": "graph", "alt": "A straight line through the origin: the error in percent grows with the gravimetric factor. Potassium lies at 0.2 percent, nickel at 0.4, chloride at 0.5, sulfate at 0.8, iron and calcium at 1.4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-lighter-share-better", "source": "figs/A1/a1-09-lighter-share-better.py", "function": "share", "labels": ["fig:grv-heavy-partner"], "sha256": "0cb7baf35921f4801101af3157ae9b54d9c8c2ae39077b22c1025b8839582825", "kind": "graph", "alt": "A straight line through the origin: the error in percent grows with the gravimetric factor. Potassium lies at 0.2 percent, nickel at 0.4, chloride at 0.5, sulfate at 0.8, iron and calcium at 1.4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

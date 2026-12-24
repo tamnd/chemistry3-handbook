@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-one-gram-of-solid from figs/A1/a1-09-one-gram-of-solid.py, function grams; fig:grv-one-gram -->
-<metadata id="m3-figure">{"name": "a1-09-one-gram-of-solid", "source": "figs/A1/a1-09-one-gram-of-solid.py", "function": "grams", "labels": ["fig:grv-one-gram"], "sha256": "1bd00498335f4ae2a9939d3ea308c9ad12ff001081a31476c76a801e4e08270d", "kind": "graph", "alt": "Six bars of the same length, one gram each. The coloured part is 0.715 gram of calcium, 0.699 gram of iron, 0.412 gram of sulfate, 0.247 gram of chloride, 0.203 gram of nickel, 0.109 gram of potassium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-one-gram-of-solid", "source": "figs/A1/a1-09-one-gram-of-solid.py", "function": "grams", "labels": ["fig:grv-one-gram"], "sha256": "5228333eab6baa88ef78e67c1ae24290b0c2e5c3a76b6e645057e74fad70eba6", "kind": "graph", "alt": "Six bars of the same length, one gram each. The coloured part is 0.715 gram of calcium, 0.699 gram of iron, 0.412 gram of sulfate, 0.247 gram of chloride, 0.203 gram of nickel, 0.109 gram of potassium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

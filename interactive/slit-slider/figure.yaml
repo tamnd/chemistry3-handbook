@@ -3,33 +3,33 @@
 # points of data/A1/methylene-blue. Still picture: figs/A1/a1-10-slit-slider.py.
 inputs:
   - key: wide
-    label: {en: "Width of the band, nm", vi: "Độ rộng của dải, nm"}
+    label: {en: "Width of the band, nm", vi: "Bề rộng của dải, nm"}
     min: 2
     max: 40
     step: 2
     start: 20
   - key: middle
-    label: {en: "Middle of the band, nm", vi: "Điểm giữa của dải, nm"}
+    label: {en: "Middle of the band, nm", vi: "Chỗ giữa của dải, nm"}
     min: 640
     max: 690
     step: 5
     start: 685
 readout:
   - key: one
-    label: {en: "Reading for a true absorbance of 1", vi: "Số đọc khi độ hấp thụ thật là 1"}
+    label: {en: "Reading for a true absorbance of 1", vi: "Số chỉ khi độ hấp thụ thật là 1"}
     unit: ""
     digits: 3
   - key: two
-    label: {en: "Reading for a true absorbance of 2", vi: "Số đọc khi độ hấp thụ thật là 2"}
+    label: {en: "Reading for a true absorbance of 2", vi: "Số chỉ khi độ hấp thụ thật là 2"}
     unit: ""
     digits: 3
 say:
   straight:
     en: "The line is nearly straight. The reading at 2 is less than 3 percent too low."
-    vi: "Đường gần như thẳng. Số đọc ở 2 thấp hơn chưa đến 3 phần trăm."
+    vi: "Đường gần như thẳng. Số chỉ ở 2 thấp đi chưa đến 3 phần trăm."
   bends:
     en: "The line bends. Light from the part of the band where the dye takes little comes through and hides the dark part."
-    vi: "Đường bị cong. Ánh sáng ở phần dải mà thuốc nhuộm hấp thụ ít vẫn đi qua và che mất phần tối."
+    vi: "Đường bị cong. Ánh sáng ở phần của dải mà chất màu lấy ít thì đi qua được và che mất phần tối."
 # The numbers are those of the table and the picture of the chapter, computed with numpy in figs/A1/_a1_10.py.
 checks:
   - in: {middle: 685, wide: 2}

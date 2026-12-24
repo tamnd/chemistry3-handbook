@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="187.27pt" viewBox="0 0 361.83 187.27">
 <!-- figure a1-09-path-of-the-factor from figs/A1/a1-09-path-of-the-factor.py, function path; fig:grv-path -->
-<metadata id="m3-figure">{"name": "a1-09-path-of-the-factor", "source": "figs/A1/a1-09-path-of-the-factor.py", "function": "path", "labels": ["fig:grv-path"], "sha256": "8b6885819a036ea84c3ddbff2426bbc0dd143aa5b8a3ef895e8b0fdb5c2739da", "kind": "drawing", "alt": "Four boxes in a row: mass of the solid, amount of the solid, amount of the ion, mass of the ion. Between them stand: divide by the molar mass of the solid; count the ions in one unit; multiply by the molar mass of the ion. One long arrow goes from the first to the last box with the words: times F, in one step. Below is iron in iron(III) oxide: one unit holds two iron atoms, and the factor is 0.6994."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-path-of-the-factor", "source": "figs/A1/a1-09-path-of-the-factor.py", "function": "path", "labels": ["fig:grv-path"], "sha256": "7438cb026928879a9c8360d909df495fdf98874ca44c5d923ae3b26ccbf90514", "kind": "drawing", "alt": "Four boxes in a row: mass of the solid, amount of the solid, amount of the ion, mass of the ion. Between them stand: divide by the molar mass of the solid; count the ions in one unit; multiply by the molar mass of the ion. One long arrow goes from the first to the last box with the words: times F, in one step. Below is iron in iron(III) oxide: one unit holds two iron atoms, and the factor is 0.6994."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
