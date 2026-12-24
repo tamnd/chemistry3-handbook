@@ -49,7 +49,7 @@ Sơ đồ của một bữa sáng, mới chỉ bắt đầu. Hãy điền độn
 
 **Người thứ hai nói cho bạn điều gì.** Chỗ nào câu chuyện dừng lại, chỗ ấy thiếu một chữ hoặc một mũi tên. Chỗ nào câu chuyện đi sai, chỗ ấy có mũi tên cắm nhầm đầu. Cả hai đều là lỗi của sơ đồ, không phải lỗi của người đọc. Sau này, hãy nhìn bản vẽ nào trong công việc của bạn cũng như thế: nó tốt khi một người không có mặt vẫn đọc được.
 
-**Vậy đó có phải là một nhà máy không?** Cả năm họ đều có mặt. Có thứ được dời chỗ, làm nóng, trộn, tách, và trong máy nướng, bánh mì biến thành chất mới. Nhà máy khác ở một điều quan trọng: nó chạy suốt ngày, còn bữa sáng thì xong rồi là hết. Điều đó làm thay đổi những gì là một chủ đề của Chương 3.
+**Vậy đó có phải là một nhà máy không?** Cả năm họ đều có mặt. Có thứ được dời chỗ, làm nóng, trộn, tách, và trong máy nướng, bánh mì biến thành chất mới. Nhà máy khác ở một điều quan trọng: nó chạy suốt ngày, còn bữa sáng thì xong rồi là hết. Điều đó làm thay đổi những gì thì Chương 3 sẽ bàn tới.
 
 **Không thành công?**
 
