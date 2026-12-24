@@ -9,11 +9,11 @@ inputs:
     start: 1
 readout:
   - key: h2
-    label: {en: "Hydrogen", vi: "Hydro"}
+    label: {en: "Hydrogen", vi: "Hydrogen"}
     unit: "g"
     digits: 1
   - key: o2
-    label: {en: "Oxygen", vi: "Oxy"}
+    label: {en: "Oxygen", vi: "Oxygen"}
     unit: "g"
     digits: 1
   - key: water
