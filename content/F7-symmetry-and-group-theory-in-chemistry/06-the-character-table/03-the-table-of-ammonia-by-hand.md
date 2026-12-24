@@ -66,7 +66,7 @@ Look at @fig:chr-arrows. The space has three axes because ammonia has three clas
 A corner of a room has three edges at right angles. For a fourth stick there is no direction left.
 :::
 
-Can it have fewer? No. A table always has as many rows as columns. This we only state. It is true for each finite group, the proof is in Math 3.0 (math3:A3), and our program has checked it for the fifteen tables of this volume.
+Can it have fewer? No. A table always has as many rows as columns. This we only state. It is true for each finite group, the proof is in Math 3.0 (math3:A8), and our program has checked it for the fifteen tables of this volume.
 
 The second rule is about the first column. For the move $E$ the sum of the diagonal is the number of directions of the row: 1, 1 and 2 for ammonia.
 
