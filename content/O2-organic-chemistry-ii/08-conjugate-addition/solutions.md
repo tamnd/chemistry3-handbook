@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:mic-doors
 1. In A, but-2-enal: C1 and C3. In B, cyclopent-2-en-1-one: C1 and C3. In C, but-3-enal: only C1, because a $\ce{CH2}$ stands between the two groups. In D, 4-methylpent-3-en-2-one: C2 and C4. So C has only one.
-2. The usual one; then $\ce{CH2=CH-C+(O-)-CH3}$; then $\ce{+CH2-CH=C(O-)-CH3}$. The first arrow goes from the π pair of C=O to oxygen, the second one from the C=C pair to the bond between C3 and C2.
+2. The usual one; then $\ce{CH2=CH-C^+(O^-)-CH3}$; then $\ce{^+CH2-CH=C(O^-)-CH3}$. The first arrow goes from the π pair of C=O to oxygen, the second one from the C=C pair to the bond between C3 and C2.
 3. The pair that moves over makes the bond between alpha and the C=O carbon. So the alpha carbon has a double bond on one side in each drawing and never a gap.
 4. On C1, C3 and C5. The plus jumps by two each time, so it stands on every second carbon atom.
 5. Whether the partner can come back out. The larger plus may win the start, and the end can be another one.
@@ -137,7 +137,7 @@ A is there at the end. B can be there for a while. C does not form.
 ::: solution exr:mic-why-not
 1. With $K = [\mathrm{P}]/([\mathrm{E}]c)$ the product is $[\mathrm{P}] = Kc[\mathrm{E}]$. Its share is $[\mathrm{P}]/([\mathrm{E}] + [\mathrm{P}]) = Kc/(1 + Kc)$.
 2. $Kc$ is 19.5, 0.0064 and 0.0044. The shares are 95 %, 0.6 % and 0.4 %.
-3. The product does not lie low enough. Even after a very long time only four molecules in a thousand would hold a thiol.
+3. The product does not lie low enough. Even after a long time only four molecules in a thousand would hold a thiol.
 4. He could wait longer and look again: a slow reaction goes on, and a finished one does not. Or he could start from the product and see whether the enone comes out of it.
 :::
 
