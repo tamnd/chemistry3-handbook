@@ -15,7 +15,7 @@ So there are three jobs. *Make the oxygen a better nucleophile. Hold the minus c
 *Chymotrypsin* is a protein of the gut. It opens a chain behind a large flat side chain like phenylalanine, because such a side chain fits into an oily pocket beside the place of work [@wikipediachymotrypsin2026]. At this place three side chains lie in a row: *Ser 195, His 57 and Asp 102* (@fig:enz-triad).
 
 ::: figure fig:enz-triad {fig=b1-07-triad-in-place width=1}
-The three side chains and the link that will be cut, at pH 7.4. Serine stands next to the C=O. Histidine can take the H of serine. Aspartate holds the histidine from the other side. The two N-H groups below wait for the oxygen. Drawn, not measured.
+The three side chains and the link that will be cut, at pH 7.4. Serine stands next to the C=O. Histidine can take the H of serine. Aspartate holds the histidine from the other side. The two N-H groups at the top wait for the oxygen. Drawn, not measured.
 :::
 
 Look at their numbers: 57, 102 and 195. They are far apart in the chain, and the fold brings them together, as in lysozyme.
