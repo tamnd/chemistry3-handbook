@@ -14,7 +14,7 @@ The anion of phenol and a diazonium ion. In step 1 a pair of the ring goes to th
 
 Both steps are old friends: a new bond with a pair from the ring, then H goes. Chapter 10 also tells you the place. The oxygen atom has a pair for the plus, so it sends the newcomer beside or opposite. The newcomer here is large, and he takes the roomy place opposite.
 
-This newcomer is choosy. The plus of a diazonium ion is spread out, and the ion is far more patient than the bromine with its helper. Benzene does not interest it at all. It needs a ring with a strong giver, such as $\ce{O-}$, OH or an amine. Then the coupling runs even in the cold, and that is lucky, because this ion has to be kept cold.
+This newcomer is choosy. The plus of a diazonium ion is spread out, and the ion is far less reactive than the bromine with its helper. With benzene it does nothing at all. It needs a ring with a strong giver, such as $\ce{O-}$, OH or an amine. Then the coupling runs even in the cold, and that is lucky, because this ion has to be kept cold.
 
 The product has the group −N=N− between two rings. It is an *azo group*, and a dye with it is an *azo dye*.
 
@@ -24,11 +24,13 @@ Ink on paper is black because it takes all the light. An orange cloth takes only
 
 Benzene has three double bonds, and it takes only ultraviolet light. Now join two rings with N=N. The π electrons do not stop at the edge of a ring. They run over the bridge into the other one, if everything lies in one plane. The row now has $3 + 1 + 3 = 7$ double bonds. This molecule is azobenzene, and its crystals are orange-red [@wikipediaazobenzene2026].
 
+The length by itself would not do it. The same row with CH=CH in the middle has no colour. But each nitrogen atom of the bridge has a lone pair, and little energy lifts one of its electrons into the row. The band that belongs to it is weak, and it is the orange of azobenzene. For a strong colour a dye needs more.
+
 ::: figure fig:dzn-where-colour {fig=o2-11-where-the-colour-lives width=1}
 Three dyes: azobenzene, butter yellow and the anion of methyl orange. The line goes around the atoms that belong to the row. The group with sulfur is outside: it makes the dye soluble in water and does hardly anything for the colour.
 :::
 
-There is a second thing beside the length. Put a giver on one end, a $\ce{N(CH3)2}$ group for example. Its pair joins the row. If the other end pulls, the pair has a place to go to. Then the molecule needs less energy to move its electrons across, and it takes light of a longer wavelength. A giver at one end and a taker at the other can do as much for a colour as a much longer row. A dye chemist can choose the colour with the guests, and for this he needs exactly what you learned in Chapter 10: who gives and who takes.
+So there is a second thing beside the length, and it is at the ends. Put a giver on one end, a $\ce{N(CH3)2}$ group for example. Its pair joins the row. If the other end pulls, the pair has a place to go to. Then the molecule needs less energy to move its electrons across, and it takes light of a longer wavelength. A giver at one end and a taker at the other can do as much for a colour as a much longer row. A dye chemist can choose the colour with the guests, and for this he needs exactly what you learned in Chapter 10: who gives and who takes.
 
 ::: model mod:dzn-row-with-ends (Length and ends) {lean="none: a rule of thumb with many exceptions, tested with a table and not proved"}
 Two things move the light that a flat molecule takes towards longer waves: a longer row of double and single bonds, and a giver at one end of the row with a taker at the other. Compare lengths only among molecules of one family.
@@ -44,7 +46,7 @@ All of this holds only when the molecule is flat. The bridge N=N is a double bon
 Azobenzene in its two forms. Above, the *trans* form is flat from end to end. Below, in the *cis* form, the two rings stand in each other's way, and they turn out of the plane. In the moving picture you turn both of them.
 :::
 
-The flat form is about 50 kJ/mol lower. Ultraviolet light, of 300 to 400 nm, turns it into the bent one. Visible light turns it back, and so does time, because the pass between the two is about 100 kJ/mol high [@wikipediaazobenzene2026]. With each turn the ends of the molecule come closer together or move apart. So it is a tiny motor that runs on light. Chemists build such bridges into other molecules to switch them on and off with a lamp.
+The flat form is about 50 kJ/mol lower. Ultraviolet light, of 300 to 400 nm, turns it into the bent one. Visible light turns it back, and so does time, because the pass lies about 100 kJ/mol above the bent form [@wikipediaazobenzene2026]. With each turn the ends of the molecule come closer together or move apart. So it is a tiny switch that light can turn. Chemists build such bridges into other molecules to switch them on and off with a lamp.
 
 ## A dye with a proton {#sec:dzn-proton}
 

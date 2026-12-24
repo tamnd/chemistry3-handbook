@@ -32,7 +32,7 @@ Methoxide and 1-fluoro-4-nitrobenzene. In step 1 a pair of the oxygen atom becom
 
 Follow the pairs. Methoxide brings one. The carbon atom is full, so one of its π pairs has to move over to the neighbour, and there it stands as a lone pair with a minus. The carbon atom at the top is now tetrahedral, with the old guest and the new one. Then the pair comes back and the old guest goes out.
 
-You know this. It is the way of an ester from Chapter 1, where the nucleophile added to C=O and a group left. There the oxygen atom kept the pair for a while. Here a whole ring must keep it. In Chapter 10 the ring lost a pair, had a plus and wanted a pair back. Now it has one too many.
+You know this. It is the way of an ester from Chapter 1, where the nucleophile added to C=O and a group left. There the oxygen atom kept the pair for a while. Here a whole ring must keep it. In Chapter 10 the ring lost a pair, had a plus and needed a pair back. Now it has one too many.
 
 ::: figure fig:dzn-three-ways {fig=o2-11-three-ways-to-replace width=1}
 Three ways to replace a guest on a ring. Read each line from left to right: who brings the pair, what stands in the middle, who leaves. The first line is Chapter 10. The second one is this section, and the third one is the next.
@@ -64,7 +64,7 @@ Move the nitro group around the ring, one place at a time, and look at the box o
 
 ## Ask an acid {#sec:dzn-ask-an-acid}
 
-That was a story with a pencil. Is there a measurement that sees it? We need a ring with a minus and a taker that we can move. Phenol is a good choice. When it gives its proton away, the oxygen atom has a minus, and this minus goes into the ring to the places beside and opposite (@def:hil-carbanion has its cousin on carbon). So a nitro group should help at 2 and at 4, and help less at 3.
+That was a story with a pencil. Is there a measurement that sees it? We need a ring with a minus and a taker that we can move. Phenol is a good choice. When it gives its proton away, the oxygen atom has a minus, and this minus goes into the ring to the places beside and opposite (a carbanion is the same case on carbon, @def:hil-carbanion). So a nitro group should help at 2 and at 4, and help less at 3.
 
 | Phenol | p$K_\mathrm{a}$ | Stronger than phenol by a factor of |
 | ------ | ------ | ------ |
@@ -79,9 +79,9 @@ This is a test of the picture and not of the speed. An acid tells about a valley
 
 ## The wrong guest is the right one {#sec:dzn-fluorine-first}
 
-You have seen fluorine in this section again and again, and perhaps you were surprised. In O1 it was the guest that never left. Iodide was fast, then bromide, then chloride, and fluoride you could forget. On these rings the order is the other way round. Fluorine goes fastest, and iodine is last [@wikipediasnar2026].
+You have seen fluorine in this section again and again, and perhaps you were surprised. In O1 it was the guest that never left. Iodide was fast, then bromide, then chloride, and fluoride you could forget. On these rings the order is the other way round. Fluorine goes fastest and iodine is last, and chlorine and bromine lie between and are nearly equal [@wikipediasnar2026].
 
-How can the worst leaving group be the best one? Ask which step is slow. Step 1 costs the calm of the ring, and step 2 brings it back. So in most of these exchanges step 1 has the high pass. And in step 1 the bond C−F *does not break*. It is of no importance how strong it is. What counts is how easily the carbon atom takes a pair. Fluorine pulls the electrons of this bond to its side harder than any other atom. The carbon atom at its foot is poor, and it is glad about a pair.
+How can the worst leaving group be the best one? Ask which step is slow. Step 1 costs the calm of the ring, and step 2 brings it back. So in most of these exchanges step 1 has the high pass. And in step 1 the bond C−F *does not break*. It is of no importance how strong it is. What counts is how easily the carbon atom takes a pair. Fluorine pulls the electrons of this bond to its side harder than any other atom. The carbon atom at its foot is poor, and so it takes a pair more easily.
 
 ::: figure fig:dzn-fluorine-first {fig=o2-11-fluorine-goes-first width=1}
 Fluorine and iodine on the same ring. The first pass is the high one, and it is lower for fluorine. When fluorine leaves, on the second pass, the matter has long been decided. The heights are drawn for the eye and not measured.
@@ -91,7 +91,7 @@ So "good leaving group" is an answer to one question only: is the bond to it ope
 
 For a long time every book said that all these exchanges go in two steps. In 2019 a group of chemists went through a large number of measurements and calculations, and it is not so simple. On some rings, mostly those without a strong taker, adding and leaving are one single step without a valley between. In one such case even the old order was back, with iodine first and fluorine last [@rohrbach2019]. This fits what you have just read. There the bond to the leaving group *is* half open on the highest pass.
 
-And the ion between, has anybody seen it? On rings with more than one taker it can be so content that it does not go on. Chemists have isolated such ions. They carry the name of Jakob Meisenheimer, who wrote about them in 1902 [@wikipediameisenheimer2026].
+And the ion between, has anybody seen it? On rings with more than one taker it can lie so low that it does not go on. Chemists have isolated such ions. They carry the name of Jakob Meisenheimer, who wrote about them in 1902 [@wikipediameisenheimer2026].
 
 ## A mark on the first one {#sec:dzn-sanger}
 
@@ -113,7 +113,7 @@ Five rings stand in @fig:dzn-check-replace. A methoxide ion comes to each of the
 1. For each ring say whether the exchange goes well, and which group leaves.
 2. In which of the rings is there a taker that does not help, and why not?
 3. One ring has a leaving group that is better in O1. Why does it not go faster here?
-4. In the ion of ring A, how many drawings have the minus on an oxygen atom, if you count both oxygen atoms of the nitro group?
+4. Draw the best drawing of the ion of ring A. How many of its oxygen atoms have a minus, which charge has nitrogen, and what is the sum of the charges?
 :::
 
 ::: figure fig:dzn-check-replace {fig=o2-11-check-does-it-replace width=1}

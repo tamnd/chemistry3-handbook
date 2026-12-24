@@ -8,7 +8,7 @@ title: Solutions
 1. A, fluorine opposite a nitro group: yes, fluoride leaves. B, chlorine two places from a nitro group: hardly at all. C, bromine beside a nitro group: yes, bromide leaves. D, chlorine and no other guest: no. E, iodine opposite C=O of a ketone: yes, but more slowly than with fluorine. Iodide leaves.
 2. In B. The minus never stands on place 3, so the taker cannot take it in.
 3. E has iodine. The slow step is the arrival of methoxide, and in it the bond to iodine does not open. Iodine makes its carbon atom less poor than fluorine does.
-4. Two, one for each oxygen atom. They are equal, so most people draw only one and say "fourth drawing". The other three have the minus on carbon.
+4. Both oxygen atoms have a minus, and nitrogen has a plus. The sum is $+1 - 2 = -1$, the charge of the ion. The methoxide brought it.
 :::
 
 ::: answer chk:dzn-exit
@@ -93,7 +93,7 @@ Look for an H on the carbon atom next to the ring. A has two of them, and the re
 
 ::: solution exr:dzn-judge-three-ions
 1. In A the minus is opposite the attack, on the carbon atom that holds the nitro group. All atoms have their eight electrons.
-2. In B the minus stands two places from the attack, on number 3. When you complete the double bonds, one carbon atom is left with three bonds and no charge, or one gets five. The minus is only on 2, 4 and 6.
+2. In B the minus stands two places from the attack, on number 3. Beside it only one double bond fits into the ring, and carbon atoms 2 and 4 are left with three bonds and no charge. The minus is only on 2, 4 and 6.
 3. C wants to show the best drawing: the minus is on an oxygen atom of the nitro group. But the student made the new bond C=N and left the old N=O where it was. Now nitrogen has five bonds. The pair of N=O has to go to its oxygen atom at the same moment. Right is C=N with a plus on nitrogen, two single N−O bonds, and a minus on both oxygen atoms. Together this is $+1 - 2 = -1$, the charge of the ion.
 :::
 
@@ -116,7 +116,7 @@ Look for an H on the carbon atom next to the ring. A has two of them, and the re
 ::: solution exr:dzn-two-bands
 1. The proton makes the bridge a strong taker. At the other end is a giver. Both together move the band to longer waves.
 2. What you see is the light that is left over. Without blue, yellow is left. Without green, it is red.
-3. At this wavelength both forms take equally much. When one turns into the other the sum does not change. If the curves of many mixtures all go through one point, there are only two forms in the glass.
+3. At this wavelength both forms take equally much. When one turns into the other the sum does not change. If the curves of many mixtures all go through one point, this speaks for only two forms in the glass.
 4. At 550 nm the curve of the yellow form is nearly at zero, and the red one is still high.
 5. @fig:dzn-answer-bands has both. In the last drawing the N=N bond has become a single bond, the ring next to it has a double bond on each side that leads out of it, and the $\ce{N(CH3)2}$ group has the plus.
 
@@ -192,7 +192,7 @@ An absorbance of about 1 means that nine tenths of the light at the peak are tak
 ::: solution exr:dzn-cloth-per-gram
 1. When at the peak of the band nine tenths of the light are missing. That is an absorbance of 1.
 2. The molar absorption coefficient. For strong dyes it is some 10,000 to 100,000 L/(mol·cm).
-3. $A = \varepsilon c l$, and $c l$ is the amount over one square centimetre. So $c l = 1/25\,000$ mol·cm/L, and with 1 L = 1000 cm³ this is $4.0 \times 10^{-8}$ mol for each square centimetre. One square metre has 10,000 of them, so it is $4.0 \times 10^{-4}$ mol, or 0.13 g.
+3. $A = \varepsilon c l$, and $c l$ is the amount over one square centimetre. So $c l = 1/25{,}000$ mol·cm/L, and with 1 L = 1000 cm³ this is $4.0 \times 10^{-8}$ mol for each square centimetre. One square metre has 10,000 of them, so it is $4.0 \times 10^{-4}$ mol, or 0.13 g.
 4. One gram is enough for $1/0.132 = 7.6$ square metres. This is $7.6/1.5 = 5$ metres of cloth.
 5. A pair of jeans has perhaps 2 square metres of cloth, so your number is 0.3 g. The jeans take 10 to 50 times as much. The dye does not lie there molecule by molecule. It sits in small heaps on the outside of the threads, and a molecule in the shadow of another one takes no light. This is also why jeans become pale when the outside is rubbed off. And in deep blue cloth much more than nine tenths of the light are taken.
 

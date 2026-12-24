@@ -41,5 +41,5 @@ For the azo dyes you count 6 in F and 9 in G and H. All three lie far above the 
 
 **What it says.** The rule of length is good within one family and useless between two. An azo dye has a giver on one side and a taker on the other, and the plant dye has the same CH groups from end to end. So look at the ends as well (@mod:dzn-row-with-ends). G and H have the same row, and only their guests differ. They are 24 nm apart, and this is the way from orange to red.
 
-**How sure is it?** The plants were measured in one liquid and the azo dyes in another, and the handbook has shifts from 2 to 24 nm when the same plant dye goes into another liquid. In water many azo dyes also move an H from oxygen to nitrogen, and then the real row looks a little different from the drawing. The gap between the families is larger than both.
+**How sure is it?** The plants were measured in one liquid and the azo dyes in another, and the handbook has shifts from 2 to 24 nm when the same plant dye goes into another liquid. In water many azo dyes also move an H from oxygen to nitrogen, and then the real row looks a little different from the drawing. The gap between the families is larger than the first effect. How much the second one does to the wavelength stays open here, for in water these three dyes are mostly in the form with the H on nitrogen.
 :::

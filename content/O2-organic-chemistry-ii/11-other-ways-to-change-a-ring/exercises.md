@@ -99,7 +99,7 @@ The side chain of ethylbenzene is oxidised as far as it goes. The carbon atom be
 :::
 
 ::: exercise exr:dzn-cloth-in-vinegar {level=2 kind=context}
-A cloth was dyed with an orange-yellow azo dye that has a $\ce{N(CH3)2}$ group. Somebody washes it with a little vinegar in the water, because he has read that this keeps colours. The cloth comes out red.
+A cloth was dyed with an orange-yellow azo dye that has a $\ce{N(CH3)2}$ group. Somebody washes it with vinegar in the water, because he has read that this keeps colours. The cloth comes out red.
 
 1. What has happened to the dye?
 2. Has the dye been washed out or destroyed? How could he find out without a machine?

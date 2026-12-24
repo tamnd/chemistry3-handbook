@@ -13,7 +13,7 @@ In 1858 Peter Griess found ions that have just this in them. He was twenty-eight
 *Di* is two, and *azo* comes from *azote*, the old French name for nitrogen. Count the electrons in @fig:dzn-diazonium. The inner nitrogen atom has four bonds and no lone pair, and so it has a plus. The outer one has three bonds and a lone pair, and so it has no charge. Now cover the ring with your finger. What is left looks like a molecule of nitrogen.
 
 ::: figure fig:dzn-diazonium {fig=o2-11-diazonium-two-drawings width=1}
-The benzenediazonium ion in two drawings. In the first one each atom has its eight electrons, and this one counts most. In the second the outer nitrogen atom has only six, and it has the plus. Look for the atom that is hungry: it is the outer one.
+The benzenediazonium ion in two drawings. In the first one each atom has its eight electrons, and this one counts most. In the second the outer nitrogen atom has only six, and it has the plus. Look for the atom that can take a pair: it is the outer one.
 :::
 
 This is not only a way of drawing. In a crystal the two nitrogen atoms are 1.083 Å apart, about as in the gas, and the line C−N−N is straight [@wikipediadiazonium2026]. The molecule of nitrogen is already there. It only holds on to the ring with one pair.
@@ -22,7 +22,7 @@ And it pulls at this pair. No other guest takes electrons from a ring as strongl
 
 ## Why it goes so well {#sec:dzn-why-it-goes}
 
-A leaving group takes the pair of its bond along. So we ask how much it wants to share this pair with somebody else afterwards. The less it wants to, the better it leaves. For guests that go out as whole molecules there is a clean way to measure it. One lets each of them take a proton in the gas and measures the energy that is set free.
+A leaving group takes the pair of its bond along. So we ask how strongly it binds something else with this pair afterwards. The weaker this bond is, the better it leaves. For guests that go out as whole molecules there is a clean way to measure it. One lets each of them take a proton in the gas and measures the energy that is set free.
 
 | Leaves as | Energy set free with $\ce{H+}$, in kJ/mol |
 | ------ | ------ |
@@ -30,10 +30,10 @@ A leaving group takes the pair of its bond along. So we ask how much it wants to
 | hydrogen chloride, HCl | 557 |
 | water, $\ce{H2O}$ | 691 |
 
-The values are from one table [@linstrom2026]. Water is a good leaving group (@sec:sub-leaver), and it still wants a proton much more than nitrogen does. Nitrogen has a lone pair, but the pair sits deep, and the molecule is content without a partner.
+The values are from one table [@linstrom2026]. Water is a good leaving group (@sec:sub-leaver), and it still binds a proton much more strongly than nitrogen does. Nitrogen has a lone pair, but the pair sits deep, and the molecule gains little from a partner.
 
 ::: figure fig:dzn-best-guest {fig=o2-11-best-guest-to-leave width=1}
-Three guests at the door. The length of a bar shows how gladly the guest would take a proton after he has left. The one with the shortest bar leaves best.
+Three guests at the door. The length of a bar shows how much energy is set free when the guest takes a proton after he has left. The one with the shortest bar leaves best.
 :::
 
 There is a second reason, and you know it from P2. A gas flies away. It does not stay in the flask and wait for the way back.
