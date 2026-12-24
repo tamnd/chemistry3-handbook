@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure b1-06-check-iron from figs/B1/b1-06-check-iron.py, function f; fig:hbn-check-iron -->
-<metadata id="m3-figure">{"name": "b1-06-check-iron", "source": "figs/B1/b1-06-check-iron.py", "function": "f", "labels": ["fig:hbn-check-iron"], "sha256": "d8f8d59dd8a704203631952692e40c4db369697090e375efcf44b4ac57fe83a1", "kind": "structure", "alt": "Four drawings A to D of a ring from the side as a line with an iron atom. A: the iron in the line, histidine below, and two single oxygen atoms on it that are not joined. B: the iron below the line with the histidine under it, and nothing above. C: the iron in the line, histidine below, and a leaning pair of joined oxygen atoms above. D: nothing below, and the histidine above beside a pair of oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-check-iron", "source": "figs/B1/b1-06-check-iron.py", "function": "f", "labels": ["fig:hbn-check-iron"], "sha256": "282fc657a697c1c0b533d5b8dd81f1b2345c206bfbaf9df109bb19a2fb454071", "kind": "structure", "alt": "Four drawings A to D of a ring from the side as a line with an iron atom. A: the iron in the line, histidine below, and two single oxygen atoms on it that are not joined. B: the iron below the line with the histidine under it, and nothing above. C: the iron in the line, histidine below, and a leaning pair of joined oxygen atoms above. D: nothing below, and the histidine above beside a pair of oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
