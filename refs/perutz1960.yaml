@@ -1,0 +1,12 @@
+key: perutz1960
+type: article
+authors: ["M. F. Perutz", "M. G. Rossmann", "Ann F. Cullis", "Hilary Muirhead", "Georg Will", "A. C. T. North"]
+title: "Structure of Hæmoglobin: A Three-Dimensional Fourier Synthesis at 5.5-Å. Resolution, Obtained by X-Ray Analysis"
+journal: "Nature"
+volume: "185"
+year: 1960
+pages: "416-422"
+doi: 10.1038/185416a0
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/06: "The first picture of the whole molecule."

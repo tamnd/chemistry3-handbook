@@ -15,19 +15,19 @@ readout:
     label: {en: "<var>φ</var>", vi: "<var>φ</var>"}
     digits: 3
   - key: f
-    label: {en: "Fugacity, <var>f</var>", vi: "Fugacity, <var>f</var>"}
+    label: {en: "Fugacity, <var>f</var>", vi: "Hoạt áp, <var>f</var>"}
     unit: "bar"
     digits: 1
 say:
   none:
     en: "No pressure, no area. The gas is ideal here, and φ is 1."
-    vi: "Áp suất bằng không thì diện tích cũng bằng không. Ở đây khí là lý tưởng và φ bằng 1."
+    vi: "Áp suất bằng không thì diện tích cũng bằng không. Ở đây khí là lí tưởng và φ bằng 1."
   some:
     en: "The curve lies below zero, so the area is negative and φ is smaller than 1. The curve itself does not begin at zero: at zero pressure it stands at B/(RT)."
     vi: "Đường cong nằm dưới số không, nên diện tích âm và φ nhỏ hơn 1. Bản thân đường cong không bắt đầu từ không: ở áp suất không nó bằng B/(RT)."
   end:
     en: "At 100 bar the gas has the chemical potential of an ideal gas at 62 bar."
-    vi: "Ở 100 bar, khí này có thế hoá học bằng của khí lý tưởng ở 62 bar."
+    vi: "Ở 100 bar, khí này có thế hoá học bằng của khí lí tưởng ở 62 bar."
 checks:
   - in: {p: 0}
     out: {area: 0, phi: 1, f: 0, say: none}

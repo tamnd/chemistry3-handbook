@@ -1,0 +1,20 @@
+# Keto form to enol with an acid: a proton comes to oxygen first, then water takes one from the alpha carbon. The oxonium ion comes back.
+# Evidence: the general article on enols (en.wikipedia.org/wiki/Enol), read.
+id: ethanal-becomes-ethenol-in-acid
+name: ethanal becomes ethenol with an acid
+states:
+  - smiles: "[H:3][CH2:4][CH:5]=[O:6].[H:1][OH2+:2]"
+    xy: {3: [-1.366, 0.366], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1], 1: [1.25, 1.35], 2: [2.15, 0.95]}
+    arrows:
+      - {from: 6, to: 1-6}
+      - {from: 1-2, to: 2}
+    then: "<=>"
+  - smiles: "[H:3][CH2:4][CH:5]=[O+:6][H:1].[OH2:2]"
+    xy: {3: [-1.366, 0.366], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1], 1: [0.866, 1.5], 2: [-2.7, 0.75]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[H:3][OH2+:2].[CH2:4]=[CH:5][O:6][H:1]"
+    xy: {2: [-3.1, 0.5], 3: [-2.2, 0.1], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1], 1: [0.866, 1.5]}

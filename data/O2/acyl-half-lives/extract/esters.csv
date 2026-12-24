@@ -1,0 +1,12 @@
+acid_part,alcohol_part,ka_h_per_s,kn_per_s,kb_oh_per_s,kh_per_s,half_life,unit
+acetic,ethyl,1.1e-11,1.5e-10,1.1e-8,1.1e-8,2.0,yr
+acetic,propan-2-yl,6.0e-12,,2.6e-9,2.6e-9,8.4,yr
+acetic,tert-butyl,1.3e-11,,1.5e-10,1.6e-10,140,yr
+acetic,ethenyl,1.4e-11,1.1e-7,1.0e-6,1.1e-6,7.3,d
+acetic,benzyl,1.1e-11,,2.0e-8,2.0e-8,1.10,yr
+acetic,phenyl,7.8e-12,6.6e-8,1.4e-7,2.1e-7,38,d
+chloroacetic,methyl,8.5e-12,2.1e-7,1.4e-5,1.4e-5,14,h
+dichloroacetic,methyl,2.3e-11,1.5e-5,2.8e-4,3.0e-4,38,min
+propanoic,ethyl,3.3e-12,,8.7e-9,8.8e-9,2.5,yr
+butanoic,ethyl,1.8e-12,,3.8e-9,3.8e-9,5.8,yr
+2-methylpropanoic,ethyl,,,2.3e-9,2.3e-9,9.6,yr

@@ -1,7 +1,7 @@
 ---
 title: Giọt cuối cùng
 source: content/A1-quantitative-analysis/11-calibration/09-the-last-drop.md
-source_hash: b3d281cc
+source_hash: a1d08036
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
