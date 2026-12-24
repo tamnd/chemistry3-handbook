@@ -24,6 +24,7 @@ uses:
   F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
   P3/02: "First aid for a grain in an eye, in the lab with sand."
   P4/11: "First aid for the eye, in the lab with yeast and peroxide."
+  P7/02: "First aid for salt water in an eye, in the lab with the stack of coins and foil."
   S1/09: First aid for a grain in an eye, in the lab with closed jars.
   S14/10: First aid when oil gets into an eye.
   S14/12: What to do when a grain or a drop gets into an eye in the home lab.
@@ -31,3 +32,4 @@ uses:
   S15/06: "First aid for vinegar in an eye, in the lab with soda and vinegar."
   S15/07: "First aid for vinegar in an eye, in the lab with five cups."
   S15/08: "First aid for salt in an eye, in the lab with a plate of salt water."
+  P7/01: "First aid for the eye in the home lab."
