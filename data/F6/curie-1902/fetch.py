@@ -7,6 +7,7 @@ usage:
 """
 
 import csv
+import hashlib
 import os
 import sys
 import urllib.request
@@ -56,9 +57,14 @@ def check():
 def fetch(out):
     os.makedirs(out, exist_ok=True)
     ask = urllib.request.Request(URL, headers={"User-Agent": "chemistry3-handbook-fetch"})
-    text = urllib.request.urlopen(ask, timeout=600).read().decode("utf-8", "replace")
-    with open(os.path.join(out, SOURCE), "w", encoding="utf-8") as f:
-        f.write(text)
+    raw = urllib.request.urlopen(ask, timeout=600).read()
+    with open(os.path.join(out, SOURCE), "wb") as f:
+        f.write(raw)
+    with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
+        want = {n: h for h, n in (line.split() for line in f)}
+    if want.get(SOURCE) != hashlib.sha256(raw).hexdigest():
+        fault("the text of the scan is not the one that was read")
+    text = raw.decode("utf-8", "replace")
     for r in table("weighings"):
         for key in ("chloride_g", "silver_chloride_g"):
             if r[key].replace(".", "*") not in text:
