@@ -21,7 +21,7 @@ There are three ways to go. You can say: the forecast has failed. You can say: t
 The pencil had been closer to the metal than the first balance. It does not happen often, so enjoy it. The atomic weight came out as 69.8, against "about 69".
 
 ::: figure fig:crd-gallium-hand {fig=f6-09-gallium-in-the-hand width=0.62}
-Crystals of gallium. In 1871 this metal was four neighbours and a sum. It melts at 30 °C, near the temperature of a warm hand, and none of the neighbours had given a hint of that.
+Crystals of gallium. In 1871 this metal was four neighbours and a sum. It melts at 30 °C, near the temperature of a warm hand, and none of the neighbours had given a hint of that. The photograph is by "Foobar", Wikimedia Commons, cut to a smaller field. This one picture keeps its own licence, CC BY-SA 3.0.
 :::
 
 ## Two more {#sec:crd-two-more}
