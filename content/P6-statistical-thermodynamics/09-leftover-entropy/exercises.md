@@ -119,7 +119,7 @@ Take the sheet of the lab with four points and eight lines A to H (@fig:lef-lab-
 
 *(c)* Follow the arrows A, G, D and F. Do they make a ring, too? Turn it, and find the way in the list.
 
-*(d)* How many rings must you turn to get from RRRR DDDD to LLLL UUUU?
+*(d)* Use only rings that pass no point twice. How many of them must you turn to get from RRRR DDDD to LLLL UUUU?
 :::
 
 ::: exercise exr:lef-is-this-a-test {level=2 kind=data}
@@ -165,19 +165,21 @@ You want to make ordered ice out of pure water, with no trace of a catalyst. The
 
 *(b)* Suppose that a crystal needs ten turns of each molecule to find its order. How long would it take at 72 K? And at 60 K?
 
-*(c)* The trace of potassium hydroxide lets ice find a large part of its order within days at temperatures below 72 K. By which factor, roughly, does it make the turns faster? Say how you count.
+*(c)* Suppose that with a trace of potassium hydroxide the crystal needs ten days at 72 K for the same ten turns. (The ten days are our guess, and not a measured number.) By which factor does the trace make the turns faster?
 
 *(d)* There is much ice at about 50 K far from the Sun, and it is as old as the planets, 4.5 billion years. Would you expect order there? What could spoil your estimate?
 :::
 
 ::: exercise exr:lef-bump {level=3 kind=data}
-Ice with a trace of potassium hydroxide is kept in the cold for a long time and then warmed. At 72 K it takes up extra heat in a sharp peak. From the leftover entropy one expects a certain heat, and 82 % of it was found [@kozliak2008].
+Ice with a trace of potassium hydroxide is kept in the cold for a long time and then warmed. At 72 K it takes up extra heat in a sharp peak. From the leftover entropy one expects a certain heat, and 82 % of it was found. (The number comes from work on heavy ice [@kozliak2008, section 4]. We use it here for ordinary ice.)
 
 *(a)* The order breaks at 72 K. With @eq:lef-pauling, how much heat do you expect for one mole?
 
 *(b)* How much was found?
 
-*(c)* How much entropy did this sample still keep near 0 K? How many ways is this for each molecule?
+*(c)* First reading, and it is ours: a part of the ice was too slow and never found its order. How much entropy did the sample then keep near 0 K? How many ways is this for each molecule?
 
-*(d)* The authors say that a part of the ice did not find its order, because it finds the way only slowly. What would you do with the sample to test this?
+*(d)* Second reading, from the paper: all of the ice was in order. But the forces between the molecules change while it gets warm, and this takes a part of the energy *before* the peak. How much entropy did the sample then keep near 0 K? Where is the rest of the heat?
+
+*(e)* Name one test that tells the two readings apart.
 :::

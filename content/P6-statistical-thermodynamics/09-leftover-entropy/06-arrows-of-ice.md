@@ -12,7 +12,7 @@ You need one sheet of paper, a pencil with an eraser, and one coin.
 
 ::: safety {}
 
-- **The coin:** do the lab where no child under six years is in the room. A small child puts a coin into the mouth. Use one coin, and put it into your purse when you have finished.
+- **The coin:** do the lab where no child under six years and no animal is in the room. A small child or a dog puts a coin into the mouth. Use one coin, and put it into your purse when you have finished.
 - **The floor:** throw the coin from a hand's width above the table. Pick it up at once when it falls down, so that nobody steps on it.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
 - **Throw away:** the sheet goes to the waste paper.

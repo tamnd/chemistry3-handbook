@@ -8,7 +8,7 @@ W = 0.8 * FULL
 
 @figure("p6-09-check-larger-sheet", size=(W, 2.8), kind="graph",
         alt="Molecules from 0 to 60, ways for each molecule from 1.50 to 1.79. Dots at 9, 16, 25 and 36 fall to 1.587; the dot for 4 lies "
-            "far above. A line at Lieb's number. At 49 molecules three rings: A at the height of the dot for 36, B a little lower, C "
+            "far above. A line at Lieb's number. At 49 molecules three rings: A higher than the dots for 25 and 36, B lower than both, C "
             "below the line.")
 def f(c):
     page(c, W, 2.8)
@@ -21,6 +21,6 @@ def f(c):
     c.segment(g(4, 1.752), g(4, 1.785), color=MANY, width=1.2, arrow="->")
     words(c, *g(5.2, 1.775), "4 molecules: 2.060", pos="right", size=SMALL, color=MANY)
     assert f"{each(49):.3f}" == "1.574"
-    for s, v in (("A", each(36)), ("B", each(49)), ("C", 1.522)):
+    for s, v in (("A", 1.64), ("B", each(49)), ("C", 1.522)):
         c.circle(g(49, v), 0.1, color=WAY, fill="white", width=1.4, layer=MARK)
-        words(c, g(49, v)[0] + 0.32, g(49, v)[1] + (0.06 if s == "A" else -0.05 if s == "B" else 0), s, color=WAY)
+        words(c, g(49, v)[0] + 0.32, g(49, v)[1] + 0, s, color=WAY)

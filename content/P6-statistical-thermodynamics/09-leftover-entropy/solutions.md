@@ -21,7 +21,7 @@ The line between the first and the second molecule of the upper row has two hydr
 :::
 
 ::: answer chk:lef-larger-sheet
-1. B, at 1.574. The steps down were 0.317, 0.094, 0.040 and 0.021, and each is less than the one before. A step of about 0.013 fits. A lies as high as the sheet of 36, and C is below Lieb's line.
+1. B, at 1.574. The steps down were 0.317, 0.094, 0.040 and 0.021, and each is less than the one before. A step of about 0.013 fits. A lies higher than the sheet of 36, so the row would have to turn round. C is below Lieb's line.
 2. If the numbers go on as they began, they come close to Lieb's number from above and never go below it. Five numbers do not prove this. They only make it likely.
 :::
 
@@ -78,7 +78,7 @@ The line between the first and the second molecule of the upper row has two hydr
 :::
 
 ::: solution exr:lef-other-heat
-*(a)* The line for the steam is $44\,900/298.15 = 150.60$, and the sum is 188.43 J/(K mol). The gap is only 0.28.
+*(a)* The line for the steam is $44{,}900/298.15 = 150.60$, and the sum is 188.43 J/(K mol). The gap is only 0.28.
 
 *(b)* @eq:ice-cc with the two pressures: $\ln(4247/2339) = 0.5964$, and $1/293.15 - 1/303.15 = 1.1253\times10^{-4}$ per kelvin. So $\Delta_\mathrm{vap}H = 8.3145\times0.5964/(1.1253\times10^{-4}) = 44.07$ kJ/mol.
 
@@ -108,7 +108,7 @@ The line between the first and the second molecule of the upper row has two hydr
 
 *(b)* Each molecule has two hydrogen places, and each place has H or D: $2R\ln2 = 11.53$ J/(K mol).
 
-*(c)* Yes, in the first case. The heats do not show the mixing that was already in the ice, and the three separate gases do not have it either. But a part is hidden in the molecules: HDO has two ways that $\ce{H2O}$ has not, because its two hydrogen atoms are different. So a careful count of the gas gives a part of the 11.53 by itself, and the heats lack all of it. If the mixing of the three gases is counted as well, the whole 11.53 is in the second account, and the gap is $3.37 + 11.53 = 14.9$.
+*(c)* Yes, in the first case. The heats do not show the mixing that was already in the ice, and the three separate gases do not have it either. But a part is hidden in the molecules: HDO has two ways that $\ce{H2O}$ has not, because its two hydrogen atoms are different. This is $R\ln2$ more for each mole of HDO. Half of the molecules are HDO, so it makes $\tfrac12R\ln2 = 2.88$, and the gap is $3.37 + 2.88 = 6.25$ J/(K mol). In the second case the mixing of the three gases comes on top. Their shares are a quarter, a half and a quarter, and this gives $1.5R\ln2 = 8.64$. Now the whole 11.53 is in the second account, and the gap is $3.37 + 11.53 = 14.9$ J/(K mol).
 :::
 
 ::: solution exr:lef-turn-a-ring
@@ -118,7 +118,7 @@ The line between the first and the second molecule of the upper row has two hydr
 
 *(c)* Yes. A goes from 1 to 2, G from 2 to 4, D from 4 over the edge to 3, and F from 3 over the edge to 1. After the turn A and D are L, and F and G are U: LRRL DUUD, way 9. This is one of the two ways that are easy to miss.
 
-*(d)* Four rings of two arrows: two rows and two columns. All eight arrows must turn, so with rings of two it cannot be fewer. With rings of four, two are enough: A, G, D, F and then B, E, C, H.
+*(d)* Four rings of two arrows: two rows and two columns. All eight arrows must turn, so with rings of two it cannot be fewer. With rings of four, two are enough: A, G, D, F and then B, E, C, H. One is not enough. A ring that passes no point twice has at most four arrows.
 :::
 
 ::: solution exr:lef-is-this-a-test
@@ -168,15 +168,15 @@ A Boltzmann factor in time: $t = \qty{4000}{s}\times\exp\left[2970\,\mathrm{K}\t
 ::: solution exr:lef-how-long-to-rest
 *(a)* A year has $3.16\times10^7$ s. $\ln(3.16\times10^7/4000) = 8.97$, so $1/T = 1/102 + 8.97/2970$ and $T = 78$ K. The ordered ice is stable only below 72 K, and there a turn already takes more than a year.
 
-*(b)* At 72 K one turn takes $4000\,\mathrm{e}^{12.13}$ s, or some twenty years. Ten turns are two hundred years. At 60 K one turn takes 90 000 years, and ten take a million.
+*(b)* At 72 K one turn takes $4000\,\mathrm{e}^{12.13}$ s, or some twenty years. Ten turns are two hundred years. At 60 K one turn takes 90,000 years, and ten take a million.
 
-*(c)* Ten turns in, say, ten days instead of two hundred years: a factor of about $10^4$ at 72 K, and more in deeper cold. Only the power of ten counts here, and even this one is rough.
+*(c)* Two hundred years are 73,000 days, and ten days are 1/7300 of this. So the factor is about $10^4$. Only the power of ten counts here, and it hangs on our guess.
 
 *(d)* At 50 K one turn takes $1.8\times10^9$ years. So about two turns were possible since the planets were made. This is too few by our own rule, but it is close. Impurities could help, as potassium hydroxide does. Radiation makes faults, and they could help, too. And the rule was measured above 100 K. If it bends a little, the time changes by powers of ten.
 :::
 
 ::: hint exr:lef-bump
-The heat of a jump is the entropy of the jump times its temperature, as for the melting. Be careful in (c): what did not come out in the peak was never put in order.
+The heat of a jump is the entropy of the jump times its temperature, as for the melting. In (c), what did not come in at the peak was never put in order. In (d) it came in earlier.
 :::
 
 ::: solution exr:lef-bump
@@ -186,5 +186,7 @@ The heat of a jump is the entropy of the jump times its temperature, as for the 
 
 *(c)* The peak has $199/72 = 2.76$ J/(K mol). So $3.37 - 2.76 = 0.61$ J/(K mol) stayed, and $\mathrm{e}^{0.61/8.3145} = 1.08$ ways for each molecule.
 
-*(d)* Keep the sample below 72 K for a longer time and measure again. If the authors are right, the peak grows with the time. If it always stops at 82 %, something else holds the rest.
+*(d)* Nothing. The missing 18 %, or 44 J/mol, went in below 72 K, little by little. The curve of the heat capacity is then higher there than for pure ice.
+
+*(e)* Keep the sample below 72 K for a longer time and measure again. In the first reading the peak grows with the time. In the second one it stops at 82 %. Or do the whole account up to the steam: in the first reading a gap of 0.61 is left, and in the second one no gap.
 :::

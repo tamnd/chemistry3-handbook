@@ -1,14 +1,21 @@
 """P6, Chapter 9, fig:lef-six-ways. The still picture of the moving figure: the six ways of one molecule between four neighbours."""
 
 import itertools
+import math
 
 from _p6_09 import FULL, GREY, MARK, SMALL, STORE, elements, page, seen, words
 from chb.figlib import figure
 
 FOUR = ((0.0, 0.0, 2.76), (-2.253, -1.301, -0.92), (0.0, 2.602, -0.92), (2.253, -1.301, -0.92))
-TURN, TILT = 28, 20
+TURN, TILT = 52, 33
 WAYS = list(itertools.combinations(range(4), 2))
 assert len(WAYS) == 6
+
+
+def rim(p, q):
+    """The point of the ring round p that lies in the direction of q."""
+    d = math.dist(p[:2], q[:2])
+    return tuple(p[i] + 0.27 * (q[i] - p[i]) / d for i in (0, 1))
 
 
 @figure("p6-09-six-ways-to-turn", size=(FULL, 3.6), kind="molecule-3d",
@@ -26,8 +33,8 @@ def f(c):
             mine = k in way
             f = 0.35 if mine else 0.65
             h = seen([f * v for v in d], TURN, TILT, at, 0.5)
-            pieces += [((o[2] + p[2]) / 2 - 0.3, "far", o, p, 0), (p[2], "O", p, k + 1, 0), (h[2] + 0.05, "H", h, mine, 0),
-                       (h[2], "bond", o if mine else p, h, mine)]
+            pieces += [((o[2] + p[2]) / 2 - 0.3, "far", o, rim(p, o), 0), (p[2], "O", p, k + 1, 0), (h[2] + 0.05, "H", h, mine, 0),
+                       (h[2], "bond", o if mine else rim(p, h), h, mine)]
         pieces.append((0.0, "me", o, 0, 0))
         for _, kind, p, q, mine in sorted(pieces, key=lambda v: v[0]):
             if kind == "far":

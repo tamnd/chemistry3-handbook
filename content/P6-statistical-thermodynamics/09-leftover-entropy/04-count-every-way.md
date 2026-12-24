@@ -87,7 +87,7 @@ For a mole of flat ice
 $$ R\ln1.5396 = \qty{3.59}{J/(K mol)}, \qquad R\ln1.5 = \qty{3.37}{J/(K mol)}. $$
 The short count has 2.6 % too few ways for each molecule, and 0.22 J/(K mol) too little entropy.
 
-*Look back.* This is what we could not know before: the size of the fault. It is as large as the doubt of the measurements. With a flat crystal of this kind a good laboratory could just see that Pauling's count is not exact.
+*Look back.* This is what we could not know before: the size of the fault. It is as large as the doubt of the measurements. With a flat crystal of this kind a good laboratory could barely see that Pauling's count is not exact.
 :::
 
 Real ice is not flat. Its rings have six molecules and not four, so the fault should be smaller. It is: a more careful count gives 3.41 for real ice [@iapws2009], and that is only 0.04 more than 3.37. No laboratory sees this difference. A simple argument and an honest count of small cases have done more here than a better calorimeter could.

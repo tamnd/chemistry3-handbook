@@ -9,7 +9,7 @@ What could be left in ice at 0 K? Nothing moves there that could stop moving. Bu
 The oxygen atoms in ice have fixed places. Each has four neighbours, 276 pm away, at the corners of a tetrahedron. Turn the piece in @fig:lef-net and look for one atom with all its four lines.
 
 ::: figure fig:lef-net {fig=p6-09-oxygen-net-of-ice width=1 interactive=p6-09-oxygen-net-of-ice}
-A piece of ice with only its oxygen atoms. Each atom inside has four neighbours. The atoms at the edge miss some of theirs. In the picture one atom with all four neighbours is blue, and one ring of six is orange. In the moving figure you turn the piece.
+A piece of ice with only its oxygen atoms. Each atom inside has four neighbours. The atoms at the edge miss some of theirs. In both pictures the same atom is blue. On the left its four lines are orange, one up and three down. On the right the lines of one ring of six are orange. In the moving figure you turn the piece.
 :::
 
 This net has no choice in it. Every ice cube has the same one, up to a few faults. If ice were made of oxygen atoms only, its account would begin at zero.

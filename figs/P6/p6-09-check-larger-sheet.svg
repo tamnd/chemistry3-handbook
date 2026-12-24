@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.31pt" height="198.07pt" viewBox="0 0 297.31 198.07">
 <!-- figure p6-09-check-larger-sheet from figs/P6/p6-09-check-larger-sheet.py, function f; fig:lef-check-larger -->
-<metadata id="m3-figure">{"name": "p6-09-check-larger-sheet", "source": "figs/P6/p6-09-check-larger-sheet.py", "function": "f", "labels": ["fig:lef-check-larger"], "sha256": "647709b2a0aecb665d6cf0b297e4a6b2bd1907594cf197a98fe61febc5181fbb", "kind": "graph", "alt": "Molecules from 0 to 60, ways for each molecule from 1.50 to 1.79. Dots at 9, 16, 25 and 36 fall to 1.587; the dot for 4 lies far above. A line at Lieb's number. At 49 molecules three rings: A at the height of the dot for 36, B a little lower, C below the line."}</metadata>
+<metadata id="m3-figure">{"name": "p6-09-check-larger-sheet", "source": "figs/P6/p6-09-check-larger-sheet.py", "function": "f", "labels": ["fig:lef-check-larger"], "sha256": "eadf7b62fa7ddfdfbe3a593c250a8f4c6e910ed3b24b0bb14efbed3f15f4036f", "kind": "graph", "alt": "Molecules from 0 to 60, ways for each molecule from 1.50 to 1.79. Dots at 9, 16, 25 and 36 fall to 1.587; the dot for 4 lies far above. A line at Lieb's number. At 49 molecules three rings: A higher than the dots for 25 and 36, B lower than both, C below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,7 +146,7 @@
 <path fill="#ca8753" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 115.63 -89.69 C 115.63 -88.19 114.41 -86.97 112.9 -86.97 C 111.4 -86.97 110.18 -88.19 110.18 -89.69 C 110.18 -91.19 111.4 -92.41 112.9 -92.41 C 114.41 -92.41 115.63 -91.19 115.63 -89.69 Z M 115.63 -89.69 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
 <path fill="#ca8753" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 151.03 -108.25 C 151.03 -106.75 149.81 -105.54 148.31 -105.54 C 146.81 -105.54 145.59 -106.75 145.59 -108.25 C 145.59 -109.76 146.81 -110.98 148.31 -110.98 C 149.81 -110.98 151.03 -109.76 151.03 -108.25 Z M 151.03 -108.25 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
 <path fill="#ca8753" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 194.29 -118.01 C 194.29 -116.5 193.07 -115.29 191.57 -115.29 C 190.07 -115.29 188.84 -116.5 188.84 -118.01 C 188.84 -119.51 190.07 -120.73 191.57 -120.73 C 193.07 -120.73 194.29 -119.51 194.29 -118.01 Z M 194.29 -118.01 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
-<path fill="#ffffff" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 245.45 -118.01 C 245.45 -116.5 244.24 -115.29 242.73 -115.29 C 241.23 -115.29 240.01 -116.5 240.01 -118.01 C 240.01 -119.51 241.23 -120.73 242.73 -120.73 C 244.24 -120.73 245.45 -119.51 245.45 -118.01 Z M 245.45 -118.01 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
+<path fill="#ffffff" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 245.45 -93.52 C 245.45 -92.01 244.24 -90.79 242.73 -90.79 C 241.23 -90.79 240.01 -92.01 240.01 -93.52 C 240.01 -95.02 241.23 -96.24 242.73 -96.24 C 244.24 -96.24 245.45 -95.02 245.45 -93.52 Z M 245.45 -93.52 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
 <path fill="#ffffff" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 245.45 -123.82 C 245.45 -122.32 244.24 -121.1 242.73 -121.1 C 241.23 -121.1 240.01 -122.32 240.01 -123.82 C 240.01 -125.32 241.23 -126.54 242.73 -126.54 C 244.24 -126.54 245.45 -125.32 245.45 -123.82 Z M 245.45 -123.82 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
 <path fill="#ffffff" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 245.45 -147.6 C 245.45 -146.1 244.24 -144.88 242.73 -144.88 C 241.23 -144.88 240.01 -146.1 240.01 -147.6 C 240.01 -149.11 241.23 -150.32 242.73 -150.32 C 244.24 -150.32 245.45 -149.11 245.45 -147.6 Z M 245.45 -147.6 " transform="matrix(0.995, 0, 0, -0.995, -3.619, 2.544)"/>
 <g fill="#1f2328">
@@ -292,10 +292,10 @@
 <use xlink:href="#glyph-1-23" x="132.537" y="37.06"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-25" x="243.513" y="121.319"/>
+<use xlink:href="#glyph-1-25" x="243.513" y="98.551"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-26" x="243.991" y="130.017"/>
+<use xlink:href="#glyph-1-26" x="243.991" y="128.663"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-27" x="243.732" y="152.348"/>

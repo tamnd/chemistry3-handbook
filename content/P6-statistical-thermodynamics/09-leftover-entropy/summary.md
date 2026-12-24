@@ -13,7 +13,7 @@ Two accounts leave a gap, two rules leave a choice, and the count of the choices
 - *A short count.* Four settings for each molecule, and three of eight are good: $W \approx 1.5^N$, or 3.37 J/(K mol) (@law:lef-pauling). It cheats where lines close to rings (@sec:lef-cheat).
 - *A full count.* The smallest flat sheet has 18 good ways of 256. Larger ones go from 2.06 ways for each molecule down towards 1.5396 (@law:lef-flat-ice). For flat ice the short count is 2.6 % too low, and for real ice about 0.5 %.
 - *Others.* A crystal remembers when the wrong way costs little and the hill between the ways is high (@sec:lef-two-ends). Two ways to lie give 5.76 J/(K mol) at most.
-- *Frozen is a clock.* Near 100 K a molecule in pure ice needs hours for a turn, and at 72 K perhaps twenty years (@ex:lef-how-long). A trace of a catalyst lets ice find its order (@sec:lef-help).
+- *Frozen is a clock.* Near 100 K a molecule in pure ice needs hours for a turn, and at 72 K perhaps twenty years (@ex:lef-how-long). In the freezer it takes 0.0001 s. A trace of a catalyst lets ice find its order (@sec:lef-help).
 - *The third law.* Near 0 K the entropy is $k\ln W_0$. It is zero only when one way is left (@law:lef-third-law).
 
 ## The formulas and their limits
@@ -46,4 +46,4 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 3. Where does the 6/16 in the short count come from? (@sec:lef-three-of-eight)
 4. Why is the short count worse for a flat sheet than for real ice? (@sec:lef-cheat)
 5. Which two things must a crystal have to remember? (@sec:lef-two-ends)
-6. Why is the entropy of an ice cube not zero, although it lies in one single way? (@sec:lef-third-law)
+6. Why is the entropy of ice at 10 K not zero, although the crystal lies in one single way? (@sec:lef-third-law)

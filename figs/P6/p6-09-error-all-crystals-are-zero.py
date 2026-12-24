@@ -16,7 +16,7 @@ from chb.figlib import figure
 
 
 @figure("p6-09-error-all-crystals-are-zero", size=(FULL, 2.7), kind="drawing",
-        alt="Two sheets of sixteen points with arrows. Left all level arrows point to the right and all upright ones down: this crystal has "
+        alt="Two flat sheets of ice with sixteen points and arrows. Left the ice that found its order, and all level arrows point to the right and all upright ones down: this crystal has "
             "one way, and its entropy is zero. Right the arrows have no pattern: this is one of 2970 ways, and the entropy is not zero.")
 def f(c):
     page(c, FULL, 2.7)

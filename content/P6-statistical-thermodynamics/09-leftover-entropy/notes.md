@@ -5,11 +5,11 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Carbon monoxide came first. J. O. Clayton and William Giauque published its heats in 1932. In 1935 Linus Pauling published his count for ice, and he named "other crystals with some randomness" in the title [@pauling1935]. So he had counted *before* the careful measurement on ice was printed. That came a year later, from Giauque and John Stout [@giauque1936]. A count that comes before the number it explains is worth more than one that comes after it. (These papers are not free to read. We know their titles and dates, and their results from later papers [@kozliak2008; @feistel2006].)
+Carbon monoxide came first. J. O. Clayton and William Giauque published its heats in 1932. In 1933 Giauque and Muriel Ashley wrote about ice, and later papers name this work for the discovery that ice keeps entropy [@li2024ice]. The title begins with "Molecular Rotation in Ice at 10 K", so they first thought of molecules that go on turning in the cold. In 1935 Linus Pauling published his count for ice, and he named "other crystals with some randomness" in the title [@pauling1935]. So the gap was known, and the count explained it without any motion. The careful measurement came a year later, from Giauque and John Stout [@giauque1936]. It was the test of the count, and the count passed. (These papers are not free to read. We know their titles and dates, and their results from later papers [@kozliak2008; @feistel2006; @li2024ice].)
 :::
 
 ::: note {for=history}
-For more than thirty years nobody knew the exact number, not even for flat ice. In 1967 Elliott Lieb found it for the flat sheet without end [@lieb1967]. For real ice, with its rings of six, no exact number is known to us. There are only estimates, and they are good.
+For more than thirty years nobody knew the exact number, not even for flat ice. In 1967 Elliott Lieb found it for the flat sheet without end [@lieb1967]. For real ice, with its rings of six, no exact number is known [@li2024ice]. There are only estimates, and they are good.
 :::
 
 ::: note {for=history}

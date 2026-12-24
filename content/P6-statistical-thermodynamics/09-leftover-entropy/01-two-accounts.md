@@ -51,7 +51,7 @@ Tables that take more care with the stretched molecule have 188.83 [@janaf1998].
 
 ## Which line could hide it? {#sec:lef-which-line}
 
-Now be hard on the accounts. Suppose that just one line is wrong, and that this closes the gap. How wrong must it be?
+Now be hard on the accounts. Suppose that only one line is wrong, and that this closes the gap. How wrong must it be?
 
 ::: figure fig:lef-which-line {fig=p6-09-which-line-could-hide-it width=1}
 By how many percent each measured number must be off, if it closes by itself the gap of 3.27 J/(K mol). For the pressure the number is the change of the pressure itself.

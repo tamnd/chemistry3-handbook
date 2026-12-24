@@ -6,7 +6,7 @@ Other solids do what ice does. A crystal keeps entropy when it had many ways and
 
 ## A molecule with two ends {#sec:lef-two-ends}
 
-Carbon monoxide is a short rod with two ends that are nearly alike (@sec:low-co). In its crystal each molecule lies as CO or as OC.
+Carbon monoxide is a poisonous gas, and here we need only its crystal far below zero. The molecule is a short rod with two ends that are nearly alike (@sec:low-co). In its crystal each molecule lies as CO or as OC.
 
 ::: figure fig:lef-co {fig=p6-09-co-lies-either-way width=1}
 A layer of solid carbon monoxide, drawn flat. About a quarter of the molecules, chosen by random numbers, lie the other way round.
@@ -18,7 +18,7 @@ $$ S_0 = -Nk\left[x\ln x + (1-x)\ln(1-x)\right]. $$ {#eq:lef-two-ends}
 It is largest for $x = \tfrac12$, and then it is $R\ln2 = \qty{5.76}{J/(K mol)}$ for one mole.
 :::
 
-This is @eq:thr-shares again. Two dots on the crowd of @law:lef-two-ends: the molecules must lie at random, and each place must be marked. In a crystal it is marked by itself, because a place does not move.
+This is @eq:thr-shares again. Two conditions belong to it. The molecules must lie at random, and each place must be marked. A place in a crystal needs no label, because it does not move.
 
 ::: example ex:lef-carbon-monoxide (What 4.6 tells)
 For carbon monoxide the heats give 4.6 J/(K mol) less than the spectrum [@kozliak2008].
@@ -73,7 +73,11 @@ So 4000 s become $7\times10^8$ s, or some twenty years. At 50 K it would be two 
 
 ## A crystal that gets help {#sec:lef-help}
 
-Is the freezer ice only stuck, and is there an ordered ice below it? There is, and one can get to it. If the water has a trace of potassium hydroxide in it, the hydrogen atoms move much more easily. Such a crystal finds its order when it is kept in the cold. When it gets warm again, its heat capacity has a sharp peak at 72 K, and there the order breaks [@kozliak2008]. The ordered form is called ice XI.
+Is the ice in the freezer stuck? No. At 255 K the rule of @ex:lef-how-long gives
+$$ \qty{4000}{s}\times\exp\left[\qty{2970}{K}\left(\frac{1}{\qty{255}{K}} - \frac{1}{\qty{102}{K}}\right)\right] \approx \qty{0.0001}{s} $$
+for one turn, with $\varepsilon/k = 2970$ K for the hill of 0.256 eV. Each molecule turns thousands of times in a second, and the crystal runs through its ways. This disorder is not a fault of the ice. Above 72 K it *is* the state of rest.
+
+Below 72 K an ordered ice would be the state of rest, but there pure ice has no time to find it. A crystal can get help. If the water has a trace of potassium hydroxide in it, the hydrogen atoms move much more easily. Such a crystal finds its order when it is kept in the cold. When it gets warm again, its heat capacity has a sharp peak at 72 K, and there the order breaks [@kozliak2008]. The ordered form is called ice XI.
 
 ::: figure fig:lef-trace {fig=p6-09-helped-by-a-trace width=1}
 Pure ice and ice with a trace of potassium hydroxide, both kept near 60 K. The trace makes a fault in the net. The fault can walk, and each line that it passes changes its arrow. Drawn flat and not to scale.
@@ -95,8 +99,12 @@ Two crystals on the way to 0 K. The upper one follows and ends with one way. The
 
 This does not break the third law of P3 (@law:low-third-law). That law speaks of a perfect crystal, and here you see what "perfect" asks for: not a clear and well-formed crystal, but *one way*. An ice cube is a well-formed crystal with $1.5^N$ ways.
 
-You may object. The crystal on the table lies in *one* of its ways and not in all of them. So why is its entropy not zero? Because the entropy counts what you do not know. You made the crystal by cooling water, and the recipe does not say which way will come out. Ten thousand ice cubes from the same tray would have ten thousand ways. The steam that you make from them has lost all trace of this. So an account that wants to end at the steam must count all of them.
+You may object. A crystal of ice at 10 K lies in *one* of its ways and not in all of them. So why is its entropy not zero?
+
+Begin in the freezer. At 255 K the crystal runs through its ways, and nobody doubts that all of them count. Now cool it. Near 100 K the turning stops. But at this stop no heat goes out, and an account that follows the heat sees no loss of ways. So they are still in the entropy at 0 K.
+
+You can say the same without heat. The entropy counts what you do not know. The recipe "cool the ice" does not say in which way it stops. Ten thousand cubes that were cooled alike have stopped in ten thousand ways. The steam that you make from them has lost all trace of this. So an account that wants to end at the steam must count all of them.
 
 ::: figure fig:lef-which-remember {fig=p6-09-which-crystals-remember width=1}
-Eight solids and what they keep near 0 K. Measured values from [@kozliak2008; @feistel2006]. For the three with a zero the text or P3 gives the reason.
+Eight solids and what they keep near 0 K. Measured values from [@kozliak2008; @feistel2006]. Laughing gas has 6, and two ways cannot give more than 5.76. The difference is the doubt of the measurement. For the three with a zero the text or P3 gives the reason.
 :::

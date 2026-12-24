@@ -5,12 +5,12 @@ from chb.figlib import figure
 
 
 def spaced(n):
-    return f"{n:,}".replace(",", r"\,") if n >= 10000 else str(n)
+    return f"{n:,}" if n >= 10000 else str(n)
 
 
 @figure("p6-09-growth-of-the-count", size=(FULL, 2.1), kind="drawing",
-        alt="A table. Molecules 4, 9, 16, 25, 36. Lines 8, 18, 32, 50, 72. Good ways 18, 148, 2970, 143224, 16448400. For each molecule "
-            "2.060, 1.742, 1.648, 1.608, 1.587. Short count, 1.5 to the power of the molecules: 5, 38, 657, 25251, 2184164.")
+        alt="A table. Molecules 4, 9, 16, 25, 36. Lines 8, 18, 32, 50, 72. Good ways 18, 148, 2970, 143,224, 16,448,400. For each molecule "
+            "2.060, 1.742, 1.648, 1.608, 1.587. Short count, 1.5 to the power of the molecules: 5, 38, 657, 25,251, 2,184,164.")
 def f(c):
     page(c, FULL, 2.1)
     xs = (1.9, 3.7, 7.2, 10.1, 13.0)

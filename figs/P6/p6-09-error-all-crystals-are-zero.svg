@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-09-error-all-crystals-are-zero from figs/P6/p6-09-error-all-crystals-are-zero.py, function f; fig:lef-error-zero -->
-<metadata id="m3-figure">{"name": "p6-09-error-all-crystals-are-zero", "source": "figs/P6/p6-09-error-all-crystals-are-zero.py", "function": "f", "labels": ["fig:lef-error-zero"], "sha256": "e8e319ec2b8d423849a0f5a5840e7257106dceace4e0a21bd4955578213f6a2f", "kind": "drawing", "alt": "Two sheets of sixteen points with arrows. Left all level arrows point to the right and all upright ones down: this crystal has one way, and its entropy is zero. Right the arrows have no pattern: this is one of 2970 ways, and the entropy is not zero."}</metadata>
+<metadata id="m3-figure">{"name": "p6-09-error-all-crystals-are-zero", "source": "figs/P6/p6-09-error-all-crystals-are-zero.py", "function": "f", "labels": ["fig:lef-error-zero"], "sha256": "adc1c68bb226d42a480b75c43d18dc38f08a3065e725d62320385550015a2ef6", "kind": "drawing", "alt": "Two flat sheets of ice with sixteen points and arrows. Left the ice that found its order, and all level arrows point to the right and all upright ones down: this crystal has one way, and its entropy is zero. Right the arrows have no pattern: this is one of 2970 ways, and the entropy is not zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

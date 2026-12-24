@@ -11,7 +11,7 @@ No. The law speaks of a sample that ends with *one* way (@law:lef-third-law). Ic
 :::
 
 ::: figure fig:lef-error-zero {fig=p6-09-error-all-crystals-are-zero width=1}
-Two crystals in which nothing moves. The left one has one way to lie, and its entropy is zero. The right one has many ways and lies in one of them, and its entropy is not zero.
+Two flat sheets of ice in which nothing moves. The left one had help and found its order. It has one way to lie, and its entropy is zero. The right one has many ways and lies in one of them, and its entropy is not zero.
 :::
 
 ::: misconception mis:lef-bad-measurement (Leftover entropy is a bad measurement)
