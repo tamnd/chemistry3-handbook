@@ -28,7 +28,7 @@ Các dòng này là của khoảng năm 2005, khi có 6,5 tỉ người. Ba tri�
 
 ## Cái nhãn đếm một thứ khác {#sec:pho-label}
 
-Trên một bao phân bón có ba con số, chẳng hạn 16-16-8. Chúng đứng cho nitơ, phosphorus và potassium. Nhưng số thứ hai không đếm phosphorus. Nó đếm $\ce{P2O5}$, mà trong bao thì không có $\ce{P2O5}$ nào. Cái nhãn dùng một cách đếm cũ, như thể toàn bộ phosphorus đều là oxide của nó.
+Trên một bao phân bón có ba con số, chẳng hạn 16-16-8. Chúng đứng cho nitơ, phosphorus và kali. Nhưng số thứ hai không đếm phosphorus. Nó đếm $\ce{P2O5}$, mà trong bao thì không có $\ce{P2O5}$ nào. Cái nhãn dùng một cách đếm cũ, như thể toàn bộ phosphorus đều là oxide của nó.
 
 ::: example ex:pho-sack (Từ cái nhãn đến nguyên tố)
 Trong $\ce{P2O5}$, phần của phosphorus là
@@ -40,7 +40,7 @@ Một bao 50 kg với 16 phần trăm $\ce{P2O5}$ có trên giấy $0{,}16 \time
 
 3,5 kg phosphorus: bằng lượng mà năm người có trong cơ thể. Đó là một cái bao.
 
-Số đầu tiên trên nhãn là nitơ, và một phần của nó có thể là ammonium nitrate (amoni nitrat). Muối này là một loại phân bón tốt, và nó có một gương mặt thứ hai. Đã có những kho muối này bốc cháy rồi nổ. Ngày 17 tháng 4 năm 2013, chuyện đó xảy ra ở thị trấn West, bang Texas. Mười lăm người chết, mười hai người trong số đó là lính cứu hoả tình nguyện, và 260 người bị thương. Cơ quan điều tra những tai nạn như thế đã yêu cầu 19 thay đổi về quy định và đào tạo [@csbwest2016]. Các quy định cho những kho như vậy đã lớn lên từ những tai nạn như vụ này. Nếu có lúc nào bạn thấy khói bốc lên từ một kho phân bón, hãy đi thật xa khỏi đó, rồi từ chỗ ấy gọi số cấp cứu.
+Số đầu tiên trên nhãn là nitơ, và một phần của nó có thể là ammonium nitrate (amoni nitrat). Muối này là một loại phân bón tốt, và nó có một gương mặt thứ hai. Đã có những kho muối này bốc cháy rồi nổ. Ngày 17 tháng 4 năm 2013, chuyện đó xảy ra ở thị trấn West, bang Texas. Mười lăm người chết, mười hai người trong số đó là lính cứu hoả tình nguyện, và 260 người bị thương. Cơ quan điều tra những tai nạn như thế đã yêu cầu 19 thay đổi về quy định và đào tạo [@csbwest2016]. Các quy định cho những kho như vậy đã lớn lên từ những tai nạn như vụ này. Nếu có lúc nào bạn thấy khói bốc lên từ một kho phân bón, hãy đi thật xa khỏi đó, rồi từ chỗ ấy gọi số khẩn cấp.
 
 ## Cái hồ có tấm màn {#sec:pho-lake}
 

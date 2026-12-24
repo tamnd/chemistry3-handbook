@@ -37,7 +37,7 @@ Một mol $\ce{P4}$ có khối lượng 123,9 g. Vậy một gam toả ra $2984/
 Tính cho mỗi gam thì than chứa nhiều nhiệt hơn. Điều làm phosphorus nguy hiểm không phải là lượng nhiệt. Nó tự bắt đầu, khói của nó cắn, và hơi của nó là chất độc.
 :::
 
-Ở đây cần một lời cảnh báo. Trên vài bờ biển, sóng đã đánh dạt vào những mẩu phosphorus trắng, và người ta nhặt lên vì không biết đó là gì [@wikipediaallotropesp2026]. Một cục hơi vàng, trông như sáp, nằm trên bãi biển không phải là đồ chơi, và có thể không phải là hổ phách. Cục nào bạn không biết là gì thì hãy để nó nằm yên ở đó, và đừng bao giờ bỏ vào túi, vì nó có thể bắt đầu cháy ở trong túi. Hãy giữ mọi người tránh xa, và gọi cảnh sát hoặc cứu hoả.
+Ở đây cần một lời cảnh báo. Trên vài bờ biển, sóng đã đánh dạt vào những mẩu phosphorus trắng, và người ta nhặt lên vì không biết đó là gì [@wikipediaallotropesp2026]. Một cục màu vàng nhạt, trông như sáp, nằm trên bãi biển không phải là đồ chơi, và có thể không phải là hổ phách. Cục nào bạn không biết là gì thì hãy để nó nằm yên ở đó, và đừng bao giờ bỏ vào túi, vì nó có thể bắt đầu cháy ở trong túi. Hãy giữ mọi người tránh xa, và gọi cảnh sát hoặc cứu hoả.
 
 ## Ba gương mặt của một nguyên tố {#sec:pho-three-faces}
 

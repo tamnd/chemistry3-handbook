@@ -48,7 +48,7 @@ Khi thầy cô nói về những người làm diêm, có thể có em xin xem h
 
 ## Chương này dẫn đến đâu
 
-Chương 10 dùng quy tắc của chương này một lần nữa, cho oxygen đi từng đôi và lưu huỳnh đi từng nhóm tám, rồi làm ra thứ acid mở được đá. Chương 14 đi theo nitơ, phosphorus và potassium như những dòng chảy của vật chất. Quy trình của Haber và Bosch ở trong P2, ATP trong tế bào ở trong P3 và B4, các chữ cái của DNA ở trong B1, còn hồ và sông ở trong E2.
+Chương 10 dùng quy tắc của chương này một lần nữa, cho oxygen đi từng đôi và lưu huỳnh đi từng nhóm tám, rồi làm ra thứ acid mở được đá. Chương 14 đi theo nitơ, phosphorus và kali như những dòng chảy của vật chất. Quy trình của Haber và Bosch ở trong P2, ATP trong tế bào ở trong P3 và B4, các chữ cái của DNA ở trong B1, còn hồ và sông ở trong E2.
 
 ## Hãy trò chuyện
 

@@ -94,7 +94,7 @@ Con tàu: $50\,000 \times (0{,}34 - 0{,}26) \times 0{,}436 = \qty{1700}{t}$ nhi�
 ::: solution exr:pho-read-the-label
 A: $50 \times 0{,}20 \times 0{,}436 = \qty{4.4}{kg}$, vậy một kilôgam giá 6,9 đô la. B: $50 \times 0{,}46 \times 0{,}436 = \qty{10.0}{kg}$, vậy là 4,5 đô la.
 
-Bao A còn mang theo 5 kg nitơ và một ít potassium, B thì không. Với thửa ruộng chỉ cần phosphorus thì B tốt hơn. Với thửa ruộng cần cả ba thì bạn phải cộng thêm giá của hai thứ kia.
+Bao A còn mang theo 5 kg nitơ và một ít kali, B thì không. Với thửa ruộng chỉ cần phosphorus thì B tốt hơn. Với thửa ruộng cần cả ba thì bạn phải cộng thêm giá của hai thứ kia.
 :::
 
 ::: solution exr:pho-from-the-colour
