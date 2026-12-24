@@ -76,7 +76,7 @@ def spread(c):
     assert rounds == [[1, 3, 1, 2, 1], [3, 4, 3, 4, 2], [4, 10, 4, 6, 4], [10, 14, 10, 14, 6]]
     for k, numbers in enumerate(rounds):
         x, y = 3.4 + 6.7 * (k % 2), 4.55 - 2.95 * (k // 2)
-        at = put(WINGS, (x + 0.2, y), 1.15)
+        at = put(WINGS, (x - 0.4, y), 1.15)
         for a, b, _ in BRANCH.bonds:
             c.segment(at[a - 1], at[b - 1], color=RAW, width=1.8)
         for j, p in enumerate(at, 1):
@@ -84,7 +84,7 @@ def spread(c):
             c.circle(p, 0.33, fill=tint(CHOSEN, 0.8) if twin else "white", color=CHOSEN if twin else "ink", width=1.6 if twin else 1.0)
             c.text(p, STRUT + str(numbers[j - 1]))
         c.text((x - 3.2, y + 0.85), STRUT + ("start" if not k else f"round {k}"), pos="right", gap=0, color=RAW)
-    at = put(WINGS, (3.6, 4.55), 1.15)
+    at = put(WINGS, (3.0, 4.55), 1.15)
     for j in (1, 3):
         c.text(at[j - 1] + (0.45, 0), STRUT + f"atom {j}", pos="right", gap=0, size=FINE, color=CHOSEN)
     c.segment((6.73, 0.2), (6.73, 5.8), color="light", width=1.0)

@@ -62,7 +62,7 @@ chbFigure("push-them-together", (function () {
       out.push(path(curve(sum, -4, 12, 200), 'stroke-width="2"'), line("axis", X0, Y0, X1, Y0));
       if (m.say !== "none") out.push(stroke(X(m.valley), Y0, X(m.valley), Y(sum(m.valley) + 0.18), BLUE, 2.4));
       [-4, -2, 0, 2, 4, 6, 8, 10, 12].forEach(function (s) { out.push(line("axis", X(s), Y0, X(s), Y0 + 4), text("num", X(s), Y0 + 16, s < 0 ? "−" + -s : s)); });
-      out.push(text("lab", X1, 20, m.say === "none" ? (vi ? "không có thung lũng" : "no valley") : (vi ? "đỉnh thứ hai được " : "the second peak gets ") + t.num(m.share, 1) + " %", "end"));
+      out.push(text("lab", X1, 20, m.say === "none" ? (vi ? "không có thung lũng" : "no valley") : (vi ? "pic thứ hai nhận " : "the second peak gets ") + t.num(m.share, 1) + " %", "end"));
       out.push(text("lab", 210, Y0 + 36, vi ? "khoảng cách tới đỉnh thứ nhất, tính theo σ" : "distance from the first top, in σ"));
       return out.join("");
     }

@@ -1378,6 +1378,7 @@
 - id: baseline
   term:
     en: baseline
+    vi: đường nền
   forms:
     en: [baselines]
   home: F5/06-peaks/02-the-floor
@@ -1385,6 +1386,7 @@
 - id: perpendicular-drop
   term:
     en: perpendicular drop
+    vi: đường hạ thẳng đứng
   forms:
     en: [perpendicular drops]
   home: F5/06-peaks/03-two-that-touch
@@ -1392,11 +1394,13 @@
 - id: peak-asymmetry
   term:
     en: peak asymmetry
+    vi: độ bất đối xứng của pic
   home: F5/06-peaks/04-a-peak-with-a-tail
   prerequisites: [peak-area]
 - id: discrete-fourier-transform
   term:
     en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
   forms:
     en: [discrete Fourier transforms]
   home: F5/07-spectra/01-eight-numbers
@@ -1404,11 +1408,13 @@
 - id: aliasing
   term:
     en: aliasing
+    vi: sự chồng phổ
   home: F5/07-spectra/03-how-long-and-how-often
   prerequisites: [discrete-fourier-transform]
 - id: interferogram
   term:
     en: interferogram
+    vi: giao thoa đồ
   forms:
     en: [interferograms]
   home: F5/07-spectra/02-a-mirror-that-moves
@@ -1416,6 +1422,7 @@
 - id: window-function
   term:
     en: window function
+    vi: hàm cửa sổ
   forms:
     en: [window functions]
   home: F5/07-spectra/04-a-soft-end
@@ -1423,11 +1430,13 @@
 - id: smoothing
   term:
     en: smoothing
+    vi: làm trơn
   home: F5/07-spectra/05-noise-and-smoothing
   prerequisites: [peak-area]
 - id: implicit-method
   term:
     en: implicit method
+    vi: phương pháp ẩn
   forms:
     en: [implicit methods]
   home: F5/08-many-reactions/03-look-from-the-end
@@ -1435,6 +1444,7 @@
 - id: step-size-control
   term:
     en: step size control
+    vi: điều khiển độ dài bước
   home: F5/08-many-reactions/04-a-step-that-chooses-its-length
   prerequisites: [numerical-solution, tolerance]
 - id: component
@@ -1478,6 +1488,7 @@
 - id: adjacency-list
   term:
     en: table of neighbours
+    vi: bảng láng giềng
   forms:
     en: [tables of neighbours]
   home: F5/11-graphs/01-two-lists
@@ -1485,6 +1496,7 @@
 - id: ring-count
   term:
     en: ring count
+    vi: số vòng
   forms:
     en: [ring counts]
   home: F5/11-graphs/04-bonds-minus-atoms
@@ -1820,7 +1832,7 @@
   term:
     en: reduction formula
     vi: công thức khai triển biểu diễn
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/01-how-much-of-each-row
   prerequisites: [character-table]
 - id: direct-product
   term:
@@ -1828,7 +1840,7 @@
     vi: tích trực tiếp
   forms:
     en: [direct products]
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/03-row-times-row
   prerequisites: [character-table]
 - id: degree-of-freedom
   term:
@@ -1836,7 +1848,7 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:

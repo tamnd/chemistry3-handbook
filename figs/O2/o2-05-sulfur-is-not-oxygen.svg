@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o2-05-sulfur-is-not-oxygen from figs/O2/o2-05-sulfur-is-not-oxygen.py, function sulfur; fig:acy-sulfur -->
-<metadata id="m3-figure">{"name": "o2-05-sulfur-is-not-oxygen", "source": "figs/O2/o2-05-sulfur-is-not-oxygen.py", "function": "sulfur", "labels": ["fig:acy-sulfur"], "sha256": "d409e7a418028817df91f2ce804f6399dcb582a329da8b5b0f291a5c7b5e585d", "kind": "orbital", "alt": "Two fields. Left an ester: the orbitals of the carbon atom and of the oxygen atom beside it are alike in size, stand close and touch well; the number of the leaving group is 15.9. Right a thioester: the orbital of the sulfur atom is larger and stands further away, so it touches badly; the number is 10.61."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-sulfur-is-not-oxygen", "source": "figs/O2/o2-05-sulfur-is-not-oxygen.py", "function": "sulfur", "labels": ["fig:acy-sulfur"], "sha256": "f5be281c868df99fa25d42e3e03e0b0830f1f52f3a29bfd5cb7a552532d22389", "kind": "orbital", "alt": "Two fields. Left an ester: the orbitals of the carbon atom and of the oxygen atom beside it are alike in size, stand close and touch well; the number of the leaving group is 15.9. Right a thioester: the orbital of the sulfur atom is larger and stands further away, so it touches badly; the number is 10.61."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

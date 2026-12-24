@@ -209,7 +209,7 @@
   term:
     en: spectrochemical series
     vi: dãy quang phổ hoá học
-  home: I2/05-colour
+  home: I2/05-colour/03-ligands-in-a-row
   prerequisites: [crystal-field-splitting]
 - id: stability-constant
   term:
@@ -282,14 +282,14 @@
     vi: màu phụ nhau
   forms:
     en: [complementary colours]
-  home: I2/05-colour
+  home: I2/05-colour/01-the-light-that-is-left
   prerequisites: [absorbance]
 - id: selection-rule-d-d
   term:
     en: selection rule for a d-d band
   forms:
     en: [selection rules for d-d bands]
-  home: I2/05-colour
+  home: I2/05-colour/04-pale-and-strong
   prerequisites: [crystal-field-splitting]
 - id: charge-transfer-band
   term:
@@ -297,7 +297,7 @@
     vi: dải chuyển điện tích
   forms:
     en: [charge-transfer bands]
-  home: I2/05-colour
+  home: I2/05-colour/04-pale-and-strong
   prerequisites: [coordination-complex, molecular-orbital]
 - id: pairing-energy
   term:
@@ -360,14 +360,14 @@
     en: π-donor ligand
   forms:
     en: [π-donor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: pi-acceptor-ligand
   term:
     en: π-acceptor ligand
   forms:
     en: [π-acceptor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: ligand-field
   term:
@@ -375,7 +375,7 @@
     vi: trường phối tử
   forms:
     en: [ligand fields]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/03-the-diagram-is-built
   prerequisites: [crystal-field-splitting, molecular-orbital]
 - id: hard-and-soft
   term:

@@ -59,9 +59,9 @@ chbFigure("walk-in-the-triangle", (function () {
       else out.push(text("lab", x, Y0 + 15, first), text("lab", y, Y0 + 15, second));
       out.push('<circle class="dot" r="2.6" cx="' + t.f2(X(low)) + '" cy="' + Y0 + '"/><circle class="dot" r="2.6" cx="' + t.f2(X(top)) + '" cy="' + Y0 + '"/>');
       out.push('<circle r="5.5" stroke="#fff" stroke-width="1.2" ' + ink("fill", hex) + ' cx="' + t.f2(X(m.mean)) + '" cy="' + t.f2(Y(m.difference)) + '"/>');
-      // what to expect from a solid in this region
+      // what to expect from a solid in this region: two columns in English, one in Vietnamese, where the lines are longer
       for (i = 0; i < 4; i++) {
-        out.push(text("lab", i % 2 ? 210 : 14, 246 + 22 * (i >> 1), w.rows[i] + ": " + w[m.place][i], "start", m.say === "edge" ? 'opacity="0.55"' : ""));
+        out.push(text("lab", t.lang !== "vi" && i % 2 ? 210 : 14, t.lang === "vi" ? 238 + 18 * i : 246 + 22 * (i >> 1), w.rows[i] + ": " + w[m.place][i], "start", m.say === "edge" ? 'opacity="0.55"' : ""));
       }
       return out.join("");
     }

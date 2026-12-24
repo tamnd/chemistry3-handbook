@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.02pt" height="226.87pt" viewBox="0 0 370.02 226.87">
 <!-- figure o2-05-soap-is-an-ester-cut from figs/O2/o2-05-soap-is-an-ester-cut.py, function fat; fig:acy-soap -->
-<metadata id="m3-figure">{"name": "o2-05-soap-is-an-ester-cut", "source": "figs/O2/o2-05-soap-is-an-ester-cut.py", "function": "fat", "labels": ["fig:acy-soap"], "sha256": "81a949a21f7f75f79a04c0fbe6fa26a1c9517e36878161b7ddd822ded94bcb9c", "kind": "structure", "alt": "Left, a fat: a short backbone of three carbon atoms, each with an oxygen atom that is joined to a C=O with a long zigzag chain. A dashed line crosses the three bonds between C=O and oxygen. Right, the pieces: glycerol, with three OH groups, and three carboxylate ions with long chains, bracketed with the word soap."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-soap-is-an-ester-cut", "source": "figs/O2/o2-05-soap-is-an-ester-cut.py", "function": "fat", "labels": ["fig:acy-soap"], "sha256": "081a3406110b4517abda423e171f71900f9c023d30dad59527512fdde5de7a42", "kind": "structure", "alt": "Left, a fat: a short backbone of three carbon atoms, each with an oxygen atom that is joined to a C=O with a long zigzag chain. A dashed line crosses the three bonds between C=O and oxygen. Right, the pieces: glycerol, with three OH groups, and three carboxylate ions with long chains, bracketed with the word soap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

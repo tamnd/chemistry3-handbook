@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="212.67pt" viewBox="0 0 370.05 212.67">
 <!-- figure b1-06-two-shapes-switch from figs/B1/b1-06-two-shapes-switch.py, function f; fig:hbn-switch -->
-<metadata id="m3-figure">{"name": "b1-06-two-shapes-switch", "source": "figs/B1/b1-06-two-shapes-switch.py", "function": "f", "labels": ["fig:hbn-switch"], "sha256": "bbf7135aae3be88fd15ac9dba6deddd8dfeae21c82528845cc681b77a8e11754", "kind": "molecule-3d", "alt": "Two clouds of small balls, one ball for each residue. Left, without oxygen, T: two pale alpha chains and two dark beta chains stand round a middle, with a wide gap between the beta chains. Right, with oxygen, R: the lower pair has turned and the gap between the beta chains is narrow. Four flat red haems with an iron atom lie in the chains."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-two-shapes-switch", "source": "figs/B1/b1-06-two-shapes-switch.py", "function": "f", "labels": ["fig:hbn-switch"], "sha256": "d6b983a83675783b5030774d20a883eafd0ea0dbca95ac1009f44a0dc9a834fd", "kind": "molecule-3d", "alt": "Two clouds of small balls, one ball for each residue. Left, without oxygen, T: two pale alpha chains and two dark beta chains stand round a middle, with a wide gap between the beta chains. Right, with oxygen, R: the lower pair has turned and the gap between the beta chains is narrow. Four flat red haems with an iron atom lie in the chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
