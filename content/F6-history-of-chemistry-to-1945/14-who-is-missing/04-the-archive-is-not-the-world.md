@@ -62,7 +62,7 @@ For @chk:wim-silence. Which of the four steps is too long?
 
 ## We count ourselves {#sec:wim-count}
 
-It is easy to count in other people's books. Now it is our turn. Each chapter of this volume has a list of its people, made for the checking of dates. We took the lists of Chapters 1 to 13 and counted.
+It is easy to count in other people's books. Now it is our turn. Each chapter of this volume has a list of its people, made for the checking of dates. We took the lists of Chapters 1 to 13 as they stood on 24 December 2026, and counted. A few names or sources may have come in since.
 
 The rule comes first. A person counts once in each chapter that has her in its list. A group without a name, such as "those who carried the ice", counts as one line. The place is where somebody worked and not where he was born. And only one of us decided on each line. Nobody has counted a second time. The table with all lines is in the folder `data/F6/names-and-sources`, so you can catch us.
 
