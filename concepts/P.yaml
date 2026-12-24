@@ -1725,7 +1725,7 @@
     vi: giản đồ Pourbaix
   forms:
     en: [Pourbaix diagrams]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/02-a-map-line-by-line
   prerequisites: [nernst-equation, ph]
 - id: mixed-potential
   term:
@@ -1733,7 +1733,7 @@
     vi: thế hỗn hợp
   forms:
     en: [mixed potentials]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/01-two-reactions-one-voltage
   prerequisites: [tafel-equation, corrosion]
 - id: fuel-cell
   term:
