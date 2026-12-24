@@ -1,7 +1,7 @@
 ---
 title: Viên sủi trên bàn cân
 source: content/F1-mathematics-for-chemists/04-slopes/07-a-tablet-on-the-scale.md
-source_hash: 1f1db8c8
+source_hash: bbb7c330
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trước khi bắt đầu, hãy viết ra dự đoán của bạn. Ở 34 °C, �
 
 ::: lab lab:slo-tablet (Viên sủi tan nhanh đến đâu?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="effervescent-tablet 3 tablets, water, warm-water 200 mL, ice 200 g, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
-Bạn thả ba viên vitamin C loại sủi bọt, lần lượt từng viên, vào 100 mL nước lạnh, nước bằng nhiệt độ phòng và nước ấm tay. Điện thoại quay phim con số trên cân. Sau đó, cứ 5 giây bạn đọc phim một lần, và mỗi cốc cho bạn một đồ thị. Hãy dành ra một giờ.
+Bạn thả ba viên sủi vitamin C, lần lượt từng viên, vào 100 mL nước lạnh, nước bằng nhiệt độ phòng và nước ấm tay. Điện thoại quay phim con số trên cân. Sau đó, cứ 5 giây bạn đọc phim một lần, và mỗi cốc cho bạn một đồ thị. Hãy dành ra một giờ.
 
 ::: safety {ghs=GHS07}
 

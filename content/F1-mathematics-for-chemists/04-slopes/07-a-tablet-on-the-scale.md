@@ -12,7 +12,7 @@ Before you start, write down what you expect. At 34 °C the first slope is _____
 
 ::: lab lab:slo-tablet (How fast does a tablet fizz?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="effervescent-tablet 3 tablets, water, warm-water 200 mL, ice 200 g, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
-You drop three fizzy vitamin C tablets, one after the other, into 100 mL of cold, room-warm and hand-warm water. A phone films the number on the scale. Later you read the film every 5 seconds and have a curve for each cup. Plan one hour.
+You drop three effervescent vitamin C tablets (the fizzy kind), one after the other, into 100 mL of cold, room-warm and hand-warm water. A phone films the number on the scale. Later you read the film every 5 seconds and have a curve for each cup. Plan one hour.
 
 ::: safety {ghs=GHS07}
 
