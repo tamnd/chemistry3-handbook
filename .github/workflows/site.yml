@@ -57,8 +57,25 @@ jobs:
           pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
           uv tool install --python "$(pin python)" "chb[browser] @ git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
           uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Bring the fonts of the figures
+        id: store
+        run: |
+          handbook/scripts/drawing-tools.sh
+          echo "name=$(handbook/scripts/figure-store.sh name)" >>"$GITHUB_OUTPUT"
+      - name: Take the store of drawings
+        # The workflow Figures fills it (docs/figures.md). This one only reads it: a figure that it does not have is drawn here.
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/chb/figs
+          key: ${{ steps.store.outputs.name }}read-only
+          restore-keys: ${{ steps.store.outputs.name }}
       - name: Build the website and check it
-        run: chb site sync --root handbook --site site
+        run: |
+          handbook/scripts/figure-store.sh start
+          chb site sync --root handbook --site site
+      - name: Count the drawings of the store
+        if: ${{ !cancelled() }}
+        run: handbook/scripts/figure-store.sh summary
       - name: Use each moving figure in Chrome
         # The list of faults goes to the summary of the run, and a fault stops the run. The list was empty for the first time
         # on 2026-12-23, with 266 moving figures in two languages.

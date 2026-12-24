@@ -27,6 +27,7 @@ jobs:
     permissions:
       contents: write # the release and its files
       issues: read # the open doubts in the notes
+      actions: read # the run of Figures that a minor release needs
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -41,6 +42,12 @@ jobs:
             echo "chapter=no" >>"$GITHUB_OUTPUT"
             echo "No chapter is on main yet, so there is no book to build." >>"$GITHUB_STEP_SUMMARY"
           fi
+      - name: A minor release needs a green full draw of the pictures
+        if: github.ref_type == 'tag' && endsWith(github.ref_name, '.0')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: scripts/full-draw.sh
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         if: steps.look.outputs.chapter == 'yes'
         with:
@@ -61,6 +68,23 @@ jobs:
           pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
           uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
           uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Bring the fonts of the figures
+        id: store
+        if: steps.look.outputs.chapter == 'yes'
+        run: |
+          scripts/drawing-tools.sh
+          echo "name=$(scripts/figure-store.sh name)" >>"$GITHUB_OUTPUT"
+      - name: Take the store of drawings
+        # The workflow Figures fills it (docs/figures.md). This one only reads it: a figure that it does not have is drawn here.
+        if: steps.look.outputs.chapter == 'yes'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/chb/figs
+          key: ${{ steps.store.outputs.name }}read-only
+          restore-keys: ${{ steps.store.outputs.name }}
+      - name: Remember what the store has
+        if: steps.look.outputs.chapter == 'yes'
+        run: scripts/figure-store.sh start
       - name: Release the books of the tag
         if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
         env:
@@ -77,6 +101,9 @@ jobs:
             cp "$f" "draft/${name/-$version/}"
           done
           ls -l draft
+      - name: Count the drawings of the store
+        if: ${{ !cancelled() && steps.look.outputs.chapter == 'yes' }}
+        run: scripts/figure-store.sh summary
       - name: Put the draft books in the prerelease
         if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
         env:

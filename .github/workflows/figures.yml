@@ -1,0 +1,78 @@
+name: Figures
+
+# The store of drawings (docs/figures.md, "The drawings on GitHub"). `chb` keeps each drawing under a name that is made from its program, its data, its
+# labels, the figure library and the versions of Tectonic and matplotlib. A run on GitHub starts with an empty computer, so this workflow keeps the store
+# in the cache of GitHub, and the workflows Site and Books take it from there. Only this workflow writes it, and only from main.
+#   Each day:             takes the store, draws the figures that are new or changed, and saves the store.
+#   Each Sunday:          starts with an empty store, draws all figures, and compares them with the pictures in git. A reader must see no difference.
+#   By hand, all=true:    the same as on Sunday. A minor release needs a green one (scripts/full-draw.sh, docs/releasing.md).
+# The times are far from the patch release of the day (release.yml, 22:17 UTC).
+
+on:
+  schedule:
+    - cron: "41 13 * * 1-6"
+    - cron: "41 13 * * 0"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Start with an empty store, draw all figures and compare them with the pictures in git
+        type: boolean
+        default: false
+
+run-name: ${{ (inputs.all || github.event.schedule == '41 13 * * 0') && 'Figures, all drawn again' || 'Figures' }}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: figures
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      ALL: ${{ inputs.all || github.event.schedule == '41 13 * * 0' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - name: Install Tectonic and poppler
+        run: scripts/drawing-tools.sh
+      - name: Install chb at the version that EDITION pins
+        run: |
+          pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
+          uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
+          uv tool dir --bin >>"$GITHUB_PATH"
+      - id: store
+        run: echo "name=$(scripts/figure-store.sh name)" >>"$GITHUB_OUTPUT"
+      - name: Take the store of drawings
+        if: env.ALL != 'true'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/chb/figs
+          key: ${{ steps.store.outputs.name }}${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ steps.store.outputs.name }}
+      - name: Draw the figures
+        run: |
+          scripts/figure-store.sh start
+          chb figs
+      - name: Compare all pictures with git
+        if: env.ALL == 'true'
+        run: '"$(uv tool dir)/chb/bin/python" -P scripts/compare_pictures.py "$GITHUB_STEP_SUMMARY"'
+      - id: drawn
+        run: |
+          scripts/figure-store.sh summary
+          scripts/figure-store.sh trim
+      - name: Save the store of drawings
+        if: env.ALL == 'true' || steps.drawn.outputs.new != '0'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/chb/figs
+          key: ${{ steps.store.outputs.name }}${{ github.run_id }}-${{ github.run_attempt }}
