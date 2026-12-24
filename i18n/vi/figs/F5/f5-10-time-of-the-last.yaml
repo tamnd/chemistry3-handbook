@@ -1,0 +1,5 @@
+"minutes until the last copy goes": "số phút cho đến khi bản cuối cùng mất đi"
+"cells": "số tế bào"
+"mean 57 min": "trung bình 57 phút"
+"49 min: curve below one": "49 phút: dưới một bản"
+"A heap of bars, each 5 minutes wide, for the time of the last copy in a thousand cells. The heap begins near 20 minutes, is highest between 40 and 60, and has a long tail to the right that goes beyond 120 minutes. A line marks the mean at 57 minutes. An arrow at 49 minutes marks where the smooth curve falls below one copy.": "Các cột dồn lại thành một đống, mỗi cột rộng 5 phút, cho thời điểm của bản cuối cùng trong một nghìn tế bào. Đống ấy bắt đầu ở gần 20 phút, cao nhất trong khoảng từ 40 đến 60, và có một cái đuôi dài về bên phải, quá 120 phút. Một vạch đứng ghi trung bình ở 57 phút. Một mũi tên ở 49 phút chỉ chỗ đường cong trơn xuống dưới một bản."
