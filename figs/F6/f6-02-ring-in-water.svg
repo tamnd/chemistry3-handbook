@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure f6-02-ring-in-water from figs/F6/f6-02-ring-in-water.py, function test; fig:alc-ring-in-water -->
-<metadata id="m3-figure">{"name": "f6-02-ring-in-water", "source": "figs/F6/f6-02-ring-in-water.py", "function": "test", "labels": ["fig:alc-ring-in-water"], "sha256": "e0b1291fcd377fd803c0c7deb80a6cb59ec0454ab2e8ac60b2ea4c034779813c", "kind": "drawing", "alt": "Two pictures. Left a glass of water stands on a scale, which shows 0.00 grams. Right a ring hangs from a thread in the water of the same glass and touches neither wall nor floor. The water stands a little higher, and the scale shows 0.40 grams: the mass of the water whose place the ring has taken."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-ring-in-water", "source": "figs/F6/f6-02-ring-in-water.py", "function": "test", "labels": ["fig:alc-ring-in-water"], "sha256": "0da30343a0d23b7fd4116972b437ed8417763b33e8b0e9837755cbd16a7053e1", "kind": "drawing", "alt": "Two pictures. Left a glass of water stands on a scale, which shows 0.00 grams. Right a ring hangs from a thread in the water of the same glass and touches neither wall nor floor. The water stands a little higher, and the scale shows 0.40 grams: the mass of the water whose place the ring has taken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -121,9 +121,11 @@ You will hear all four today, about other medicines.
 
 ## Harder ones
 
-::: solution exr:alc-bend
-*Hint.* Take one gram of alloy. For part 2, multiply the result with the straight line and look for a square.
+::: hint exr:alc-bend
+Take one gram of alloy. For part 2, multiply the result with the straight line and look for a square.
+:::
 
+::: solution exr:alc-bend
 1. One gram has the volume $w/\varrho_1 + (1-w)/\varrho_2$. So
 
 $$\varrho = \frac{1}{\dfrac{w}{\varrho_1}+\dfrac{1-w}{\varrho_2}} = \frac{\varrho_1\varrho_2}{w\varrho_2+(1-w)\varrho_1}$$
@@ -142,18 +144,22 @@ For @exr:alc-bend. Left the density with the straight line above it, right the v
 4. The gap is $w(1-w)(\varrho_1-\varrho_2)^2/N$. At $w = 0.25$ it is 0.85, at 0.50 it is 1.30, and at 0.75 it is 1.14 g/cm³. A finer search gives the largest gap, 1.33 g/cm³, near $w = 0.58$. It is not in the middle, because $N$ becomes smaller when there is more gold.
 :::
 
-::: solution exr:alc-core
-*Hint.* Compute the volume of each bar with four digits, and look only at the difference.
+::: hint exr:alc-core
+Compute the volume of each bar with four digits, and look only at the difference.
+:::
 
+::: solution exr:alc-core
 1. $100/19.26 - 100/19.28 = 5.1921 - 5.1867 = 0.0054$ cm³. This is half a step of the scale. It does not see it, not even when the whole bar is tungsten.
 2. The difference grows with the mass. For one step of 0.01 cm³ the bar must have $100 \times 0.01/0.0054 = 190$ g, in round numbers.
 3. The heart changes the volume of a bar of 1000 g by 0.054 cm³. Silver changes it by $1000\,s\,(1/10.5 - 1/19.28) = 43\,s$ cm³. So $s = 0.054/43 = 0.0012$. That is 0.12 percent of silver, or 1.2 g in the whole bar.
 4. He would have to know to about a tenth of a percent what is mixed with the honest gold. He would also need a water whose temperature he knows, and a surface without a bubble. The balance is the wrong tool here. Something that looks *inside* is better, such as sound or a cut.
 :::
 
-::: solution exr:alc-year-900
-*Hint.* Do not write what is true. Write what would have convinced *you* in that year.
+::: hint exr:alc-year-900
+Do not write what is true. Write what would have convinced *you* in that year.
+:::
 
+::: solution exr:alc-year-900
 1. For example: green stone gives red metal in the furnace. Sand and ash become clear glass. Red copper becomes yellow with a pale earth. Milk becomes cheese, and dough becomes bread.
 2. For example: "In all bodies there is one common stuff. Fire drives out what is unripe. What becomes better in a hundred years in the mountain can become better in a hundred days in the furnace."
 3. Perhaps "stuff", "ripe" or "gold". Look whether it changes its meaning. "Gold" means now a colour, now a metal and now a perfect state. This is what a chemical symbol does not allow: Au is one kind of atom and nothing else.
@@ -162,18 +168,22 @@ For @exr:alc-bend. Left the density with the straight line above it, right the v
 A good letter has no mistake in thinking. It has a wrong picture of what is inside, and this could not be seen.
 :::
 
-::: solution exr:alc-contradiction
-*Hint.* Each clue speaks of a sentence, of a copy or of a title. Which of them speaks of the whole text?
+::: hint exr:alc-contradiction
+Each clue speaks of a sentence, of a copy or of a title. Which of them speaks of the whole text?
+:::
 
+::: solution exr:alc-contradiction
 1. (A) gives "not before about 900". (B) gives "not after 880". (C) gives "not after 1100". A and B leave no year at all.
 2. For example: somebody added the passage with the quotation from the book of 900 later. Or the writer who died in 880 quotes an older work, from which the treatise has the same sentence. Or there were two treatises with one title. Or one of the dates, 900 or 880, is wrong, perhaps because of another way to count the years.
 3. For an added passage: a second copy without it, or a break in the style. For a common older work: the same sentence in a third book. For two treatises: a list of books with two entries. For a wrong date: how the year 880 is known, and from whom.
 4. "Before 1100. Between 880 and 900 the clues contradict each other." No single year. A table that shows a quarrel openly is better than a smooth one.
 :::
 
-::: solution exr:alc-no-proof
-*Hint.* What would have to be true so that a failed trial says something on *all* ways to do it?
+::: hint exr:alc-no-proof
+What would have to be true so that a failed trial says something on *all* ways to do it?
+:::
 
+::: solution exr:alc-no-proof
 1. "If it were possible, then one of these people would have done it. But nobody did. So it is not possible." The second step is a fact, as far as we know. The first step is weak. It assumes that the trials cover all the ways.
 2. Flying over an ocean, seeing a germ, talking to somebody on the other side of the Earth. And the change of one element into another is itself a good example. Today it is done, with nuclei.
 3. The failures are worth a lot *for what was tried*: fire, acids, mixing. But then we have to know what was tried, with which amounts, and with which test at the end. Of trials that were kept secret we know none of this, and so each new person tried the same thing again.

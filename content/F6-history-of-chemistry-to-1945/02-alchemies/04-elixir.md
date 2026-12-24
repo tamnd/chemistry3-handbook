@@ -39,7 +39,7 @@ What strikes us in Zhao Yi's report is how much they *knew*.
 - Wuzong grew thin. The lady Wang told her friends: every day he takes the medicine and says that it will keep him from dying, but I see him wither, and I am worried. In the end he could not speak for ten days.
 - Xuanzong, the last of them, had asked the learned Wei Ao for advice. The answer was: the makers are not to be listened to; metals and stones are poisonous and should not be taken. He took them.
 
-::: safety
+::: remark rem:alc-no-medicine (No medicine here)
 This is a report of harm. Nothing in this section is a medicine. Metals and minerals from old recipes are poisons, also when somebody sells them today as "old wisdom".
 :::
 

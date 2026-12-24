@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.64pt" height="212.47pt" viewBox="0 0 364.64 212.47">
 <!-- figure f6-02-alloy-line from figs/F6/f6-02-alloy-line.py, function line; fig:alc-alloy-line -->
-<metadata id="m3-figure">{"name": "f6-02-alloy-line", "source": "figs/F6/f6-02-alloy-line.py", "function": "line", "labels": ["fig:alc-alloy-line"], "sha256": "ff112dfe3c4f574e7ae366d47421fd2f8da67abc8c2ec3cad8b3d5f9639a0b8e", "kind": "graph", "alt": "A graph of the density against the share of gold. Two curves start at silver, 10.5, and at copper, 8.93, and meet at gold, 19.3. Both hang below the dashed straight lines between their ends. A level line at 15.0 meets the silver curve at 66 percent and the copper curve at 75 percent of gold."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-alloy-line", "source": "figs/F6/f6-02-alloy-line.py", "function": "line", "labels": ["fig:alc-alloy-line"], "sha256": "637f4e1b4436f3a525bccbbeefbed5dc5ecedd55141340f9cbf8cb9428dc964a", "kind": "graph", "alt": "A graph of the density against the share of gold. Two curves start at silver, 10.5, and at copper, 8.93, and meet at gold, 19.3. Both hang below the dashed straight lines between their ends. A level line at 15.0 meets the silver curve at 66 percent and the copper curve at 75 percent of gold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

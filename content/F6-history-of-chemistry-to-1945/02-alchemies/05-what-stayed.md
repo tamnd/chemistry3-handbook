@@ -20,7 +20,7 @@ Look at @fig:alc-shards once more. Four things went on.
 
 *The vessels.* The still with an arm, the furnace with an even heat, the bath, the joint that is tight. The alchemists of three languages improved them for more than a thousand years. Boyle and Lavoisier, whom you will meet in the next two chapters, still worked with such vessels.
 
-*The sorting.* Substances are put together by what they do and not by how they look. You saw the three groups in @tbl:alc-spirits.
+*The sorting.* Substances are put together by what they do and not by how they look. You saw the three groups in the table of @sec:alc-tables.
 
 *The habit to try again.* The gold for the list of 1121 was melted five times, and its water was weighed ten times (@sec:alc-khazini). Whoever works like this has understood that one trial is not enough.
 

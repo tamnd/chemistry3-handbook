@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f6-02-who-quotes-whom from figs/F6/f6-02-who-quotes-whom.py, function quotes; fig:alc-who-quotes -->
-<metadata id="m3-figure">{"name": "f6-02-who-quotes-whom", "source": "figs/F6/f6-02-who-quotes-whom.py", "function": "quotes", "labels": ["fig:alc-who-quotes"], "sha256": "0725eaea621fa45dfd236a7b2ccf1bb5d6696bb22cc4d7eb282e60c68b7c6f99", "kind": "story", "alt": "A line of time from the year 0 to 2000. Before Zosimos a dashed bar with a question mark stands for Maria. Then come Zosimos about 300, a collector in Constantinople between 700 and 900, a copyist between 950 and 1100 whose book is now in Venice, a printer in Paris in 1887, and we. Each is joined to the next one by an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-who-quotes-whom", "source": "figs/F6/f6-02-who-quotes-whom.py", "function": "quotes", "labels": ["fig:alc-who-quotes"], "sha256": "053254581794d2c35c979c2a5304e851aa7be0be0d8cfd1cc1e437ce9e065050", "kind": "story", "alt": "A line of time from the year 0 to 2000. Before Zosimos a dashed bar with a question mark stands for Maria. Then come Zosimos about 300, a collector in Constantinople between 700 and 900, a copyist between 950 and 1100 whose book is now in Venice, a printer in Paris in 1887, and we. Each is joined to the next one by an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

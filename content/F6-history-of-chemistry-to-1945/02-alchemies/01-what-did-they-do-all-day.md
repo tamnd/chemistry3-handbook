@@ -34,7 +34,7 @@ One and the same action can be in two boxes. A man who gilds a cup for a temple 
 Now we can say what the word of this chapter means, and we make it wide. It has to fit for a room in Alexandria, a palace in Chang'an (today Xi'an), a shop in Baghdad and a cellar on an island in the Danish sea.
 
 ::: definition def:alc-alchemy (Alchemy)
-*[[alchemy|Alchemy]]* is work with fire, water and vessels to change matter, together with the thought that a matter can be brought to a better or more perfect state: a metal to gold, a sick body to health, a mortal life to a long one.
+**Alchemy** is work with fire, water and vessels to change matter, together with the thought that a matter can be brought to a better or more perfect state: a metal to gold, a sick body to health, a mortal life to a long one.
 :::
 
 The first half of the sentence is what a chemist does today, too. The second half is an idea about the world. A person could be good at the first half, and wrong about the second, on the same afternoon.

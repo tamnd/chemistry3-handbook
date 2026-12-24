@@ -16,6 +16,7 @@ You need about 40 minutes. You need ten coins of one kind, a piece of wool yarn 
 - **Small children:** a coin can block the throat of a small child. No child under six is in the room, not even to look on, and no pet. No coin goes into a mouth.
 - **The scale:** a pocket scale can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. A scale with a loose lid is not used. After the lab the scale goes where no small child can reach it.
 - **Water and scale:** the scale runs on a battery and never on a cable. It stands on the dry cloth. If water runs over it, stop, and an adult dries it.
+- **Eyes:** you need no safety glasses here, because there is only cold water in the cup and nothing flies.
 - **Count:** there are ten coins. Count them before you start and again at the end.
 - **Who:** a reader under 14 does this with an adult beside. The adult cuts the yarn and ties the loop.
 - **Other people's things:** take only your own coins. The ring of another person is not used without asking, and it is not worth a quarrel.

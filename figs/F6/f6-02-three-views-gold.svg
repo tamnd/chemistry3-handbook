@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure f6-02-three-views-gold from figs/F6/f6-02-three-views-gold.py, function views; fig:alc-three-views -->
-<metadata id="m3-figure">{"name": "f6-02-three-views-gold", "source": "figs/F6/f6-02-three-views-gold.py", "function": "views", "labels": ["fig:alc-three-views"], "sha256": "fb051a6ace20eead84cff43b5abd5f6dd523b17daf91c207b5230c0cae56cd5c", "kind": "drawing", "alt": "Three frames. What you see: a yellow ring. What the particles do: 24 atoms in close rows, twelve of gold and twelve of silver, of nearly the same size, mixed. What the symbols say: density is mass over volume, 15.0 grams per cubic centimetre, and so 66 percent gold if the rest is silver."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-three-views-gold", "source": "figs/F6/f6-02-three-views-gold.py", "function": "views", "labels": ["fig:alc-three-views"], "sha256": "d66d4cc1b12c726ebd47175f6fc35f347a9a7393476e9483965c6925721d80e7", "kind": "drawing", "alt": "Three frames. What you see: a yellow ring. What the particles do: 24 atoms in close rows, twelve of gold and twelve of silver, of nearly the same size, mixed. What the symbols say: density is mass over volume, 15.0 grams per cubic centimetre, and so 66 percent gold if the rest is silver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

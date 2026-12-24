@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure f6-02-look-here-first from figs/F6/f6-02-look-here-first.py, function bath; fig:alc-look-first -->
-<metadata id="m3-figure">{"name": "f6-02-look-here-first", "source": "figs/F6/f6-02-look-here-first.py", "function": "bath", "labels": ["fig:alc-look-first"], "sha256": "65e7a9cb4c49a07c0380834a8868e412853a76395c3babd6c745dcc51cf1f0bd", "kind": "drawing", "alt": "A small vessel stands on a support in a larger vessel with water. Flames touch only the bottom of the large vessel. Labels: the fire touches only the large vessel; the water boils at about 100 degrees and gets no hotter; the wall of the small vessel gets no hotter than the water."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-look-here-first", "source": "figs/F6/f6-02-look-here-first.py", "function": "bath", "labels": ["fig:alc-look-first"], "sha256": "152c39a746057d6ffcc83384f8567e48b71c4562c42ff16d6b2ec7c8fbd2ed6f", "kind": "drawing", "alt": "A small vessel stands on a support in a larger vessel with water. Flames touch only the bottom of the large vessel. Labels: the fire touches only the large vessel; the water boils at about 100 degrees and gets no hotter; the wall of the small vessel gets no hotter than the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

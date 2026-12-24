@@ -15,7 +15,7 @@ Your eye can go wrong. The colour of gold changes with what is in it: with silve
 And this brings us to the great claim.
 
 ::: definition def:alc-transmutation (Transmutation)
-*[[transmutation|Transmutation]]* is the change of one metal into another metal, for example of lead into gold. Today the word is used for the change of one element into another one.
+**Transmutation** is the change of one metal into another metal, for example of lead into gold. Today the word is used for the change of one element into another one.
 :::
 
 What did a buyer in the year 1100 have to ask when somebody put a "made" piece of gold on the table? First of all this: is it gold at all?
@@ -74,7 +74,7 @@ The volumes of melted metals do not add up exactly, and so a real alloy can diff
 
 ## What the balance of 1121 could do {#sec:alc-khazini}
 
-Al-Khazini gives a list of nine metals. He tells how much water has the same volume as 100 mithqals of each metal. The instrument for this was that of al-Biruni, who had lived a century before. The gold was melted five times to make it pure. Then the water was weighed ten times, and the ten results were not equal. The smallest was 125 and the largest was 128 of the smallest weights in use. The list has 126 [@khanikoff1860, page 55]. So the book gives a value and also shows how far apart the trials were, as you do in a laboratory today. We have computed the density from the numbers of the list and set it beside the values of today (@tbl:alc-khazini).
+Al-Khazini gives a list of nine metals. He tells how much water has the same volume as 100 mithqals of each metal. The instrument for this was that of al-Biruni, who had lived a century before. The gold was melted five times to make it pure. Then the water was weighed ten times, and the ten results were not equal. The smallest was 125 and the largest was 128 of the smallest weights in use. The list has 126 [@khanikoff1860, page 55]. So the book gives a value and also shows how far apart the trials were, as you do in a laboratory today. We have computed the density from the numbers of the list and set it beside the values of today in the table below.
 
 | Metal | Density from the list of 1121, g/cm³ | Density today, g/cm³ |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Al-Khazini gives a list of nine metals. He tells how much water has the same vol
 | iron | 7.74 | 7.88 |
 | tin | 7.32 | 7.29 |
 
-: Densities from the *Book of the Balance of Wisdom*, computed by us from its list of water weights [@khanikoff1860, page 56], and values of today [@robie1995]. The list also has bronze, 8.82. {#tbl:alc-khazini}
+: Densities from the *Book of the Balance of Wisdom*, computed by us from its list of water weights [@khanikoff1860, page 56], and values of today [@robie1995]. The list also has bronze, 8.82.
 
 The largest gap in the table is that of copper, three percent. Perhaps his copper was not pure, or it had small holes inside. For gold the gap is a little more than one percent. This is good enough to find ten percent of silver in a coin, because that would change the density by eight percent.
 

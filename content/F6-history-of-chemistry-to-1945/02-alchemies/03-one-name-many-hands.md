@@ -27,7 +27,7 @@ Ibn al-Nadim does not agree, and he gives a reason. We translate it freely from 
 Is it a good reason? Think of the people who today write a message and send it under a famous name. Why do they do it? They want to be read. An unknown writer in Baghdad could have three reasons to use a great name: his book was copied and sold more often; he saw himself as a pupil who only wrote down what the master had taught; or he had something to say that was dangerous. In none of the three cases is he a fool.
 
 ::: definition def:alc-pseudepigraphy (Pseudepigraphy)
-*[[pseudepigraphy|Pseudepigraphy]]* means that a text stands under the name of a person who did not write it. The word says nothing on the reason. It can be a fraud, an honour for a teacher, or the mistake of a later copyist.
+**Pseudepigraphy** means that a text stands under the name of a person who did not write it. The word says nothing on the reason. It can be a fraud, an honour for a teacher, or the mistake of a later copyist.
 :::
 
 It was not only so in Baghdad. The manuscript in Venice has a page with circles, with a snake that bites its own tail, and with a still. Above it stands *Gold-making of Cleopatra* [@berthelotruelle1887, page 132]. The last queen of Egypt? Or a learned woman with the same name? Berthelot thought of a learned woman. The page itself does not say. And in Latin a set of books by "Geber" was read for centuries. Geber is the Latin form of Jabir. Yet the best known of them are not translations. Somebody wrote them in the thirteenth or fourteenth century, and he knew more chemistry than the Arabic books have [@plessnerjabir].
@@ -76,7 +76,7 @@ Let us not forget to open them. Whoever wrote the Jabir texts did something that
 | metals | melts, can be hammered, shines, and rings when it is struck | gold, silver, copper, iron, tin, lead |
 | other bodies | cannot be hammered, but can be crushed to powder | mica, shells, onyx |
 
-: The three groups of substances in the Jabir texts [@haq1990, page 249; @plessnerjabir]. {#tbl:alc-spirits}
+: The three groups of substances in the Jabir texts [@haq1990, page 249; @plessnerjabir].
 
 ::: figure fig:alc-tables-of-spirits {fig=f6-02-tables-of-spirits width=1}
 The three groups again, with the questions that lead to them, and the names of today beside the old ones. Mercury would not sit still in any group.
