@@ -15,7 +15,7 @@ def after(c):
         rect(c, x - 0.55, base, x + 0.55, base + high * share, MARK, tint(MARK, 0.6), 0.9)
         rect(c, x - 0.55, base + high * share, x + 0.55, base + high, SLIP, tint(SLIP, 0.6), 0.9)
         say(c, x, base - 0.3, top, color=GREY)
-    say(c, at(1940.5) + 0.7, base + 1.6, ["nine tenths:", "stockings"], pos="right", color=MARK)
+    say(c, at(1940.5) + 0.7, base + 1.6, ["nine", "tenths:", "stockings"], pos="right", color=MARK)
     say(c, at(1942.5) + 0.7, base + 1.6, ["nearly all:", "parachutes and", "cords for tyres"], pos="right", color=SLIP)
     x = at(1941 + 10 / 12)
     c.segment((x, 0.75), (x, 5.5), color=GREY, width=0.9, dash="dashed")

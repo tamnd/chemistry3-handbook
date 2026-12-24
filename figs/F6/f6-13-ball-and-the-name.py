@@ -16,7 +16,7 @@ def ball(c):
                                          (1920.3, 6.6, 1.65, "from 1920 on", ["papers of Dean; her", "name is missing"], SLIP), (1922.3, 9.5, 5.95, "1922", ["Hollmann prints", "``Ball's Method''"], SOURCE)):
         dot(c, at(year), base, "slip" if col == SLIP else "source", 0.12)
         up = y > base
-        c.segment((at(year), base + 0.12 if up else base - 0.6), (at(year), y - 0.75 if up else y + 0.32), color=col, width=1.0)
+        c.segment((at(year), base + 0.12 if up else base - 0.6), (at(year), y - 1.12 if up else y + 0.32), color=col, width=1.0)
         say(c, x, y, [bold(name), *words], pos="right", color=col)
     box(c, 5.0, 5.0, 8.4, 6.6, SLIP, tint(SLIP, 0.92), 0.9)
     say(c, 6.7, 6.15, ["what the world said:", bold("``Dean's derivatives''")], color=SLIP, lead=0.5)

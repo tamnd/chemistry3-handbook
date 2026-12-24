@@ -4,7 +4,7 @@ from _f6_13 import FULL, SLIP, SOURCE, W, bold, box, figure, land, page, say
 
 PLACES = (("Zurich", 8.5, 47.4, "1920", SOURCE), ("Freiburg", 7.8, 48.0, "1926", SOURCE), ("Oxford", -1.3, 51.75, "1940", SOURCE), ("Wilmington", -75.5, 39.7, "1930", SOURCE),
           ("Honolulu", -157.8, 21.3, "1915", SLIP), ("Tokyo", 139.7, 35.7, "1908, 1918", SLIP), ("Calcutta", 88.4, 22.6, "1889, 1896", SLIP))
-TAGS = {"Zurich": (6.75, 2.2), "Freiburg": (8.9, 5.95), "Oxford": (5.6, 5.55), "Wilmington": (2.6, 3.15), "Honolulu": (0.1, 2.35), "Tokyo": (11.3, 2.85), "Calcutta": (9.2, 1.85)}
+TAGS = {"Zurich": (6.75, 2.2), "Freiburg": (8.9, 5.65), "Oxford": (5.6, 5.55), "Wilmington": (2.6, 3.15), "Honolulu": (0.1, 2.35), "Tokyo": (11.3, 2.85), "Calcutta": (9.2, 1.85)}
 
 
 @figure("f6-13-names-on-the-map", size=(FULL, 2.55), aspect="auto", kind="story",

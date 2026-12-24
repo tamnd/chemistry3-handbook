@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.8pt" height="183.67pt" viewBox="0 0 372.8 183.67">
 <!-- figure f6-13-after-the-stocking from figs/F6/f6-13-after-the-stocking.py, function after; fig:nmt-after -->
-<metadata id="m3-figure">{"name": "f6-13-after-the-stocking", "source": "figs/F6/f6-13-after-the-stocking.py", "function": "after", "labels": ["fig:nmt-after"], "sha256": "4a3f31176bee420b618c64d8465b50c1e4eef4fb034e557367661d6209858689", "kind": "graph", "alt": "A line of time from 1940 to 1946. In 1940 nine tenths of a bar are stockings. From November 1941 the thread goes to the army. In 1942 nearly the whole bar is parachutes and cords for tyres. In June 1946 in Pittsburgh 40,000 people stand in line for 13,000 pairs, drawn as forty dots and thirteen dots."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-after-the-stocking", "source": "figs/F6/f6-13-after-the-stocking.py", "function": "after", "labels": ["fig:nmt-after"], "sha256": "45d9fef5685d9700cc112c5456dd0fa25a772ecc38f3ad14dcfcb0ab37c954a1", "kind": "graph", "alt": "A line of time from 1940 to 1946. In 1940 nine tenths of a bar are stockings. From November 1941 the thread goes to the army. In 1942 nearly the whole bar is parachutes and cords for tyres. In June 1946 in Pittsburgh 40,000 people stand in line for 13,000 pairs, drawn as forty dots and thirteen dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -288,26 +288,26 @@
 <use xlink:href="#glyph-0-10" x="73.483" y="96.616"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-0-11" x="79.721" y="96.616"/>
-<use xlink:href="#glyph-0-10" x="82.549" y="96.616"/>
-<use xlink:href="#glyph-0-8" x="86.55" y="96.616"/>
-<use xlink:href="#glyph-0-11" x="91.401" y="96.616"/>
-<use xlink:href="#glyph-0-12" x="94.229" y="96.616"/>
-<use xlink:href="#glyph-0-13" x="99.045" y="96.616"/>
-<use xlink:href="#glyph-0-14" x="102.535" y="96.616"/>
+<use xlink:href="#glyph-0-11" x="61.355" y="107.935"/>
+<use xlink:href="#glyph-0-10" x="64.183" y="107.935"/>
+<use xlink:href="#glyph-0-8" x="68.184" y="107.935"/>
+<use xlink:href="#glyph-0-11" x="73.035" y="107.935"/>
+<use xlink:href="#glyph-0-12" x="75.863" y="107.935"/>
+<use xlink:href="#glyph-0-13" x="80.679" y="107.935"/>
+<use xlink:href="#glyph-0-14" x="84.169" y="107.935"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-0-13" x="61.355" y="107.935"/>
-<use xlink:href="#glyph-0-11" x="64.846" y="107.935"/>
-<use xlink:href="#glyph-0-15" x="67.674" y="107.935"/>
+<use xlink:href="#glyph-0-13" x="61.355" y="119.281"/>
+<use xlink:href="#glyph-0-11" x="64.846" y="119.281"/>
+<use xlink:href="#glyph-0-15" x="67.674" y="119.281"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-0-16" x="72.247" y="107.935"/>
-<use xlink:href="#glyph-0-17" x="76.078" y="107.935"/>
-<use xlink:href="#glyph-0-9" x="80.661" y="107.935"/>
-<use xlink:href="#glyph-0-8" x="83.086" y="107.935"/>
-<use xlink:href="#glyph-0-18" x="87.937" y="107.935"/>
-<use xlink:href="#glyph-0-13" x="92.412" y="107.935"/>
+<use xlink:href="#glyph-0-16" x="72.247" y="119.281"/>
+<use xlink:href="#glyph-0-17" x="76.078" y="119.281"/>
+<use xlink:href="#glyph-0-9" x="80.661" y="119.281"/>
+<use xlink:href="#glyph-0-8" x="83.086" y="119.281"/>
+<use xlink:href="#glyph-0-18" x="87.937" y="119.281"/>
+<use xlink:href="#glyph-0-13" x="92.412" y="119.281"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-8" x="157.929" y="96.616"/>

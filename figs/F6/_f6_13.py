@@ -74,10 +74,11 @@ def wander(seed, frame, n, step=0.22, turns=1.0):
         head = [math.atan2(q[1] - p[1], q[0] - p[0]) for p, q in zip(out, out[1:], strict=False)]
         turn = max(abs(math.remainder(b - a, 2 * math.pi)) for a, b in zip(head, head[1:], strict=False))
         near = sum(math.dist(out[i], out[j]) < 0.7 * step for i in range(n) for j in range(i - 3)) / n
-        if turn < 1.0 and near < 0.12:
-            return out
-        if best is None or turn + near < best[0]:
-            best = (turn + near, out)
+        bad = max(0, turn - 0.7) + 4 * near
+        if best is None or bad < best[0]:
+            best = (bad, out)
+        if bad < 0.1:
+            break
     return best[1]
 
 

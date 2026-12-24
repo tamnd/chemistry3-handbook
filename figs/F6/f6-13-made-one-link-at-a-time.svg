@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="173.07pt" viewBox="0 0 377.85 173.07">
 <!-- figure f6-13-made-one-link-at-a-time from figs/F6/f6-13-made-one-link-at-a-time.py, function links; fig:nmt-links -->
-<metadata id="m3-figure">{"name": "f6-13-made-one-link-at-a-time", "source": "figs/F6/f6-13-made-one-link-at-a-time.py", "function": "links", "labels": ["fig:nmt-links"], "sha256": "5a6e49822dde65f8729f274d29fd53670a5639fab79f6a28b8a0874e51e2d61f", "kind": "story", "alt": "Six rows of oval pieces with a hook at each end. The rows have 1, 2, 3, 5, 9 and 14 pieces. Where two hooks grip each other stands a violet dot. Every row still has one free hook at each end. The last row runs out at the right edge, and dots say that it goes on."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-made-one-link-at-a-time", "source": "figs/F6/f6-13-made-one-link-at-a-time.py", "function": "links", "labels": ["fig:nmt-links"], "sha256": "179ea2dd8a66a2598ef5e479b69205fa99a739a1b2ddeae29812b1047b79632e", "kind": "story", "alt": "Six rows of oval pieces with a hook at each end. The rows have 1, 2, 3, 5, 9 and 14 pieces. Where two hooks grip each other stands a violet dot. Every row still has one free hook at each end. The last row runs out at the right edge, and dots say that it goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

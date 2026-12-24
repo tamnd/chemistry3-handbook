@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.89pt" height="122.47pt" viewBox="0 0 375.89 122.47">
 <!-- figure f6-13-check-kill from figs/F6/f6-13-check-kill.py, function cards; fig:nmt-check-kill -->
-<metadata id="m3-figure">{"name": "f6-13-check-kill", "source": "figs/F6/f6-13-check-kill.py", "function": "cards", "labels": ["fig:nmt-check-kill"], "sha256": "61c9c72b5c3e36efdf7115fdda25505041ecb7140f6ad07953518ffe15dbe4f6", "kind": "story", "alt": "Four cards. 1: dissolve it and see whether the solution is sticky. 2: look for a solvent in which the large particles fall apart. 3: take away the double bonds. 4: count the end groups and compare with the pressure. Under each card are two empty lines, clump and chain."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-check-kill", "source": "figs/F6/f6-13-check-kill.py", "function": "cards", "labels": ["fig:nmt-check-kill"], "sha256": "33139b9624a9c02cb343c622df3a2c604c7e6446d9700a844b96399d73309ea5", "kind": "story", "alt": "Four cards. 1: dissolve it and see whether the solution is sticky. 2: look for a solvent in which the large particles fall apart. 3: take away the double bonds. 4: count the end groups and compare with the pressure. Under each card are two empty lines, clump and chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -24,5 +24,5 @@ def tiles(c):
     say(c, 0.6, 1.65, "this mouse gets the powder", pos="right")
     c.circle((6.05, 1.65), 0.09, n=16, color=GREY, fill="white", width=0.7)
     say(c, 6.3, 1.65, "no powder", pos="right")
-    say(c, 0.2, 1.1, "Upper row of each tile: the four mice that would live anyhow. Lower row: the four that would not.", pos="right")
+    say(c, 0.2, 1.1, "Upper row: the four mice that would live anyhow. Lower row: the others.", pos="right")
     say(c, 0.2, 0.55, bold("Orange:") + " the pattern of the 25th of May, one tile in seventy", pos="right", color=SLIP)

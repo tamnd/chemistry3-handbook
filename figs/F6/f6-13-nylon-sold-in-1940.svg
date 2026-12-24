@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure f6-13-nylon-sold-in-1940 from figs/F6/f6-13-nylon-sold-in-1940.py, function sold; fig:nmt-sold -->
-<metadata id="m3-figure">{"name": "f6-13-nylon-sold-in-1940", "source": "figs/F6/f6-13-nylon-sold-in-1940.py", "function": "sold", "labels": ["fig:nmt-sold"], "sha256": "d455faa751d232059a161ffeb79e1661eb50ba8cd5e9cb85a9ecf2290ea3bc50", "kind": "graph", "alt": "Four cards with numbers as printed. A mass in the year: 2.6 million pounds. Money in the year: 9 million dollars. Pieces in the first year: 64 million pairs. Money for one pair: 1.15 dollars. Under them two bars for the money for one pound: nylon 4.27 dollars, silk 2.79 dollars."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-nylon-sold-in-1940", "source": "figs/F6/f6-13-nylon-sold-in-1940.py", "function": "sold", "labels": ["fig:nmt-sold"], "sha256": "f017584a00bd0e55623c8e9a6f5c93f5277c3d4b8bc73aa18f09ac842c27c339", "kind": "graph", "alt": "Four cards with numbers as printed. A mass in the year: 2.6 million pounds. Money in the year: 9 million dollars. Pieces in the first year: 64 million pairs. Money for one pair: 1.15 dollars. Under them two bars for the money for one pound: nylon 4.27 dollars, silk 2.79 dollars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -366,38 +366,29 @@
 <use xlink:href="#glyph-0-8" x="168.55" y="85.091"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-16" x="193.852" y="19.045"/>
-<use xlink:href="#glyph-0-4" x="198.488" y="19.045"/>
-<use xlink:href="#glyph-0-8" x="200.908" y="19.045"/>
+<use xlink:href="#glyph-0-16" x="205.526" y="19.045"/>
+<use xlink:href="#glyph-0-4" x="210.161" y="19.045"/>
+<use xlink:href="#glyph-0-8" x="212.582" y="19.045"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-18" x="204.963" y="19.045"/>
-<use xlink:href="#glyph-0-8" x="208.786" y="19.045"/>
-<use xlink:href="#glyph-0-2" x="212.778" y="19.045"/>
-<use xlink:href="#glyph-0-3" x="216.262" y="19.045"/>
+<use xlink:href="#glyph-0-18" x="216.637" y="19.045"/>
+<use xlink:href="#glyph-0-8" x="220.46" y="19.045"/>
+<use xlink:href="#glyph-0-2" x="224.452" y="19.045"/>
+<use xlink:href="#glyph-0-3" x="227.935" y="19.045"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-4" x="220.459" y="19.045"/>
-<use xlink:href="#glyph-0-5" x="222.88" y="19.045"/>
+<use xlink:href="#glyph-0-19" x="232.133" y="19.045"/>
+<use xlink:href="#glyph-0-10" x="237.135" y="19.045"/>
+<use xlink:href="#glyph-0-2" x="240.457" y="19.045"/>
+<use xlink:href="#glyph-0-6" x="243.941" y="19.045"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-6" x="229.954" y="19.045"/>
-<use xlink:href="#glyph-0-7" x="232.776" y="19.045"/>
-<use xlink:href="#glyph-0-8" x="237.581" y="19.045"/>
+<use xlink:href="#glyph-0-9" x="248.996" y="19.045"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-19" x="243.806" y="19.045"/>
-<use xlink:href="#glyph-0-10" x="248.808" y="19.045"/>
-<use xlink:href="#glyph-0-2" x="252.131" y="19.045"/>
-<use xlink:href="#glyph-0-6" x="255.614" y="19.045"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-9" x="260.669" y="19.045"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-8" x="265.206" y="19.045"/>
-<use xlink:href="#glyph-0-0" x="269.199" y="19.045"/>
-<use xlink:href="#glyph-0-10" x="273.281" y="19.045"/>
+<use xlink:href="#glyph-0-8" x="253.533" y="19.045"/>
+<use xlink:href="#glyph-0-0" x="257.525" y="19.045"/>
+<use xlink:href="#glyph-0-10" x="261.607" y="19.045"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-2" x="203.257" y="44.656"/>

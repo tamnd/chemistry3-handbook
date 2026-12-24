@@ -3,7 +3,7 @@
 from _f6_13 import FULL, GREY, SOFT, SOURCE, bold, box, dot, figure, page, rect, say, tint
 
 CARDS = (("a mass, in the year", "2.6 million pounds", "a museum page", "of nylon made"), ("money, in the year", "9 million dollars", "a museum page", "for all of this nylon"),
-         ("pieces, in the first year", "64 million pairs", "an encyclopedia", "of stockings sold"), ("money for one pair", "1.15 dollars", "a museum page", "in the shop"))
+         ("pieces, first year", "64 million pairs", "an encyclopedia", "of stockings sold"), ("money for one pair", "1.15 dollars", "a museum page", "in the shop"))
 assert round(4.27 / 2.79, 2) == 1.53
 
 

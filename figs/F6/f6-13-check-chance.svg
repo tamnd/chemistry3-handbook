@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="82.87pt" viewBox="0 0 378.1 82.87">
 <!-- figure f6-13-check-chance from figs/F6/f6-13-check-chance.py, function tiles; fig:nmt-check-chance -->
-<metadata id="m3-figure">{"name": "f6-13-check-chance", "source": "figs/F6/f6-13-check-chance.py", "function": "tiles", "labels": ["fig:nmt-check-chance"], "sha256": "3fc7d7f66f924ff931acb2eccef7acb2419009f3dd7ae691db2f3f38b0702c9f", "kind": "story", "alt": "Twenty small tiles in two rows of ten. Each tile has six dots in two rows of three, and three of them are filled. Only in one tile, with an orange frame, are the three upper dots filled."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-check-chance", "source": "figs/F6/f6-13-check-chance.py", "function": "tiles", "labels": ["fig:nmt-check-chance"], "sha256": "2307802ff882b61273cce4ac22b50de77d2f675713b46c7c4aaf0193bf0fc36f", "kind": "story", "alt": "Twenty small tiles in two rows of ten. Each tile has six dots in two rows of three, and three of them are filled. Only in one tile, with an orange frame, are the three upper dots filled."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2.02 L 69 2.02 L 69 67 L 1.99 67 Z M 1.99 2.02 "/>

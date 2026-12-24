@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.24pt" viewBox="0 0 378.1 148.24">
 <!-- figure f6-13-check-membrane from figs/F6/f6-13-check-membrane.py, function membrane; fig:nmt-check-membrane -->
-<metadata id="m3-figure">{"name": "f6-13-check-membrane", "source": "figs/F6/f6-13-check-membrane.py", "function": "membrane", "labels": ["fig:nmt-check-membrane"], "sha256": "8881f45a785099033323087670a73f05ab819461c9b1db290886450da2c5165b", "kind": "story", "alt": "Two pipes beside a scale in millimetres. In pipe A the liquid stands 2 mm above the level outside, in pipe B 8 mm. Under each stands: one gram in a litre. What swims in the vessels is not drawn."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-check-membrane", "source": "figs/F6/f6-13-check-membrane.py", "function": "membrane", "labels": ["fig:nmt-check-membrane"], "sha256": "ebb4e061b7f938c6a799442c8ba553f1d156831deed22b861b37782f5ce444f5", "kind": "story", "alt": "Two pipes beside a scale in millimetres. In pipe A the liquid stands 2 mm above the level outside, in pipe B 8 mm. Under each stands: one gram in a litre. What swims in the vessels is not drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

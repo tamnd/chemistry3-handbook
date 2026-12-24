@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.25pt" height="212.47pt" viewBox="0 0 377.25 212.47">
 <!-- figure f6-13-pressure-against-mass from figs/F6/f6-13-pressure-against-mass.py, function pressure; fig:nmt-pressure-mass -->
-<metadata id="m3-figure">{"name": "f6-13-pressure-against-mass", "source": "figs/F6/f6-13-pressure-against-mass.py", "function": "pressure", "labels": ["fig:nmt-pressure-mass"], "sha256": "3266683de19105486a67b79ffd26c4f9692439ada90ebb85b58f80657a9fd408", "kind": "graph", "alt": "A graph with steps of ten on both axes. The molar mass runs from 10 to one million grams for each mole, the pressure from 1 to 100,000 pascals. Five black points lie on a falling straight line: 36,400 pascals at 68.1, about 2480 at 1000, 248 at 10,000, 25 at 100,000 and 2.5 at one million."}</metadata>
+<metadata id="m3-figure">{"name": "f6-13-pressure-against-mass", "source": "figs/F6/f6-13-pressure-against-mass.py", "function": "pressure", "labels": ["fig:nmt-pressure-mass"], "sha256": "174a6a2f066ed31bc399c0db88db4571fabe0f8b220c18f302137e88a2b263ee", "kind": "graph", "alt": "A graph with steps of ten on both axes. The molar mass runs from 10 to one million grams for each mole, the pressure from 1 to 100,000 pascals. Five black points lie on a falling straight line: 36,400 pascals at 68.1, about 2480 at 1000, 248 at 10,000, 25 at 100,000 and 2.5 at one million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

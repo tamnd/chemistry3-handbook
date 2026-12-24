@@ -15,8 +15,8 @@ def night(c):
         box(c, 0.05, y - 0.35, 13.4, y + 1.75, col, tint(col, 0.95), 0.8)
         say(c, 0.25, y + 1.05, [bold(name), words], pos="right", color=col)
         for k in range(4):
-            mouse(c, 3.95 + 1.13 * k, y + 0.35, 0.66, col)
-            mouse(c, 9.1 + 1.13 * k, y + 0.35, 0.66, col, ill=r == 1)
-        c.arrow((7.8, y + 0.65), (8.35, y + 0.65), color=GREY, width=1.8)
+            mouse(c, 3.75 + 1.13 * k, y + 0.35, 0.66, col)
+            mouse(c, 9.3 + 1.13 * k, y + 0.35, 0.66, col, ill=r == 1)
+        c.arrow((7.85, y + 0.6), (8.45, y + 0.6), color=GREY, width=1.8)
         say(c, 11.0, y - 0.05, "alive" if r == 0 else "dead", color=col)
     say(c, 13.4, 0.35, "at 3.45 in the morning, from the diary of Heatley", pos="left", color=GREY)
