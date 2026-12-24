@@ -144,7 +144,7 @@ $$ M = \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix}. $$
 ::: solution exr:wlp-count-long-short
 (a) Each number is the sum of the two before it: 13 + 21 = 34, and so on. The number of L in one line is the number of all pieces in the line before.
 
-(b) One part in a thousand of 1.618 is 0.0016. Line 8 has 21/13 = 1.6154, which is off by 0.0027. Line 9 has 34/21 = 1.6190, off by 0.0010. The later lines are nearer still.
+(b) One part in a thousand of 1.618 is 0.0016. Line 8 has 21/13 = 1.6154, which is off by 0.0026. Line 9 has 34/21 = 1.6190, off by 0.0010. The later lines are nearer still.
 
 (c) $55 \times 1.618 + 34 \times 1 = 123.0$ cm.
 

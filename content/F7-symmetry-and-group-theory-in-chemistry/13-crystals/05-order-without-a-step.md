@@ -58,7 +58,7 @@ So a floor like this *almost* repeats, as well as you like, if you are willing t
 
 How can one know from outside if a thing has order inside? You send waves through it, electrons or X-rays, and look where they come out. Each atom sends on a small part of the wave. In most directions these parts are out of step and cancel. In a few directions they are in step, and you get a bright point. (Volume A6 does this properly. Here a computer adds the waves.)
 
-For a row with a step we expect sharp points, and the first graph in @fig:wlp-points shows them. For a disordered row there are none. And for the row of L and S? Look at the third graph. *The points are just as sharp.* They stand at other places, and between two strong ones there are always weaker ones. But they are points. So sharp points do not say "there is a step". They say "the order reaches far".
+For a row with a step we expect sharp points, and the first graph in @fig:wlp-points shows them. For a disordered row there is only the one in the middle, the light that goes straight ahead. There all waves are in step for any row, so it tells you nothing. Beside it there are only low and broad hills. And for the row of L and S? Look at the third graph. *The points are just as sharp.* They stand at other places, and between two strong ones there are always weaker ones. But they are points. So sharp points do not say "there is a step". They say "the order reaches far".
 
 ::: figure fig:wlp-points {fig=f7-13-points-from-a-row width=1}
 The strength of the wave in each direction for three rows with 144 pieces: with a step, with the pieces mixed by chance, and with the rule of L and S.

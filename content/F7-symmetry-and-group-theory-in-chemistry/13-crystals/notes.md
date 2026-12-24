@@ -21,7 +21,7 @@ For a short lesson take @sec:wlp-look, @sec:wlp-turned-step, @sec:wlp-footprints
 - *Stated and not shown.* That there are 17 plane groups, 14 lattices and 230 space groups. For the history we used the encyclopedia [@wikipediaspacegroup2026].
 - *Ice.* The structure is from X-rays at 243 K [@goto1990]. The 24 kinds of moves and the 12 with a push were counted from the file of the structure.
 - *The story of 1982.* It comes from the popular text of the Nobel committee, which we read in parts [@nobel2011chemistry]. We did not read the paper of 1984 itself.
-- *Floors without a step.* A program cut the tiles finer and finer, six times at most, and compared the corners. The shares of 61, 75, 83 and 88 % hold for a round piece with a radius of 8 edges and 236 corners. The bright points are a sum of waves from 756 corners. Real atoms were not put in.
+- *Floors without a step.* A program cut the tiles finer and finer and compared the corners. The shares of 61, 75, 83 and 88 % hold after seven cuts, for a round piece with a radius of 8 edges and 236 corners. The bright points are a sum of waves from the 756 corners after six cuts. Real atoms were not put in.
 - *The palace.* We read the paper of Bodner in parts [@bodner2013]. The other three numbers are quoted from it.
 
 ## Where it goes
