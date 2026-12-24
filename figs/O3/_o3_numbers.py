@@ -56,10 +56,10 @@ MAYR_N = {"styrene": (0.78, 0.95, "CH2Cl2"), "(Z)-but-2-ene": (-2.44, 1.09, "CH2
 SOLVENT = {100: (9.70e-8, -2.03), 90: (1.73e-6, -0.75), 80: (9.24e-6, 0.0), 70: (4.07e-5, 0.60), 60: (1.27e-4, 1.12),
            50: (3.67e-4, 1.66), 40: (1.29e-3, 2.20), 0: (3.3e-2, 3.49)}
 
-# Table J: (pKa in water, pKa in DMSO, heat in the gas in kJ/mol with its error). None: open, to read
-THREE_PLACES = {"water": (14.0, 31.4, None), "methanol": (15.5, 29.0, (1597, 8)), "ethanol": (15.9, 29.8, (1587, 4)),
-                "tert-butanol": (19.2, 32.2, (1568, 4)), "phenol": (9.99, 18.0, (1462, 10)), "acetic acid": (4.76, None, (1457, 6)),
-                "benzoic acid": (4.20, None, (1423, 9)), "toluene": (41, None, (1600, 2))}
+# Table J: (pKa in water, pKa in DMSO, heat in the gas in kJ/mol with its error). None as error: the source gives none
+THREE_PLACES = {"water": (14.0, 31.4, (1635, None)), "methanol": (15.5, 29.0, (1597, 8)), "ethanol": (15.9, 29.8, (1587, 4)),
+                "tert-butanol": (19.2, 32.2, (1568, 4)), "phenol": (9.99, 18.0, (1462, 10)), "acetic acid": (4.76, 12.6, (1457, 6)),
+                "benzoic acid": (4.20, 11.1, (1423, 9)), "toluene": (41, 43, (1600, 2))}
 
 # Table K: strain in kJ/mol for the whole ring (wikipediaringstrain2026), the number of CH2, and the heat of burning of a free CH2
 STRAIN = {3: 115.1, 4: 110.0, 5: 25.9, 6: 0.4, 7: 25.9, 8: 40.6}
