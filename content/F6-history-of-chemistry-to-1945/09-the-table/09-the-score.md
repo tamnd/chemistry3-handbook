@@ -75,4 +75,4 @@ Did you expect this? Between 100 and 235 about every third whole number is the w
 
 ## Change one thing {#sec:crd-score-change}
 
-Throw your own dice. You need ten numbers between 100 and 235: throw three dice at a time, read them as a number with three digits, and throw again when it lies outside. For example, 2, 1 and 6 give 216. Use rule A. Do you beat Mendeleev, too? And why can you not throw every number between 100 and 235 in this way?
+Play the rival yourself. You need ten numbers between 100 and 235. Write the digits 1 to 6 on six slips of paper. Draw one, write its digit down and put it back. Do this three times, read the three digits as one number, and begin again when it lies outside. For example, 2, 1 and 6 give 216. Use rule A. Do you beat Mendeleev, too? And why can you not draw every number between 100 and 235 in this way?
