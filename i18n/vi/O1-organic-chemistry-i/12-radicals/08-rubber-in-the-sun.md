@@ -67,7 +67,7 @@ Bài này kéo dài tám tuần, nhưng bạn chỉ làm việc trong ba ngày, 
 **Ngày làm việc.** Hãy làm việc này lúc bắt đầu, sau bốn tuần và sau tám tuần.
 
 5. Người lớn gác cán chổi lên lưng hai chiếc ghế cao bằng nhau, cách nhau khoảng 60 cm. Một chiếc bàn thấp hoặc ghế đẩu đứng giữa hai ghế, bên dưới cán chổi, và chiếc khăn thứ hai ở trên đó. Băng dính chắc giữ hai đầu cán chổi. Dây buộc của vật nặng dài vừa đủ để vật nặng treo cách chiếc khăn này vài xentimét.
-6. Đặt một sợi dây nằm phẳng bên cạnh thước và ghi chiều dài của nó bằng milimét. Hãy nhìn nó thật gần. Chụp một tấm ảnh và phóng to trên màn hình. Bạn có thấy những đường mảnh chạy ngang sợi dây không?
+6. Đặt một sợi dây nằm phẳng bên cạnh thước và ghi chiều dài của nó bằng milimét. Hãy nhìn nó thật gần. Chụp một tấm ảnh và phóng to trên màn hình. Bạn có thấy những vạch mảnh chạy ngang sợi dây không?
 7. Đeo kính vào. Người lớn treo sợi dây lên cán chổi và treo vật nặng vào sợi dây. Một bàn tay giữ vật nặng từ bên cạnh cho đến khi sợi dây đỡ được nó, rồi từ từ buông ra.
 8. Sau 30 giây, đọc từ bên cạnh chiều dài của sợi dây đã giãn. Thước đứng cạnh vật nặng trên chiếc bàn thấp, và khuôn mặt ở cách đó một cánh tay.
 9. Người lớn nhấc vật nặng ra. Làm như vậy với mười lăm sợi còn lại, rồi đặt mỗi nhóm về chỗ của nó.
