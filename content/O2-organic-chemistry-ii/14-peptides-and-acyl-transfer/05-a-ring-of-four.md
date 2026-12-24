@@ -36,7 +36,7 @@ Which of the two reasons counts more? The pages that we read name both and give 
 
 ## A wall with a missing link {#sec:ser-wall}
 
-Why does this kill bacteria, and why does it leave you alone?
+Why does this kill bacteria, and why does it do nothing to your own cells?
 
 Many bacteria live in thin liquids, and water pushes in. They need a wall. The wall is a net: long threads of sugars, and between them short peptides as links. The last step of the building is to tie two peptides together, and an enzyme does it with a serine [@wikipediaddtranspeptidase2026].
 
@@ -70,7 +70,7 @@ There are other ways to resist. Some bacteria change the wall enzyme so that pen
 
 ## A lock for the lactamase {#sec:ser-clavulanic}
 
-If the lactamase is a serine enzyme, can one lock *it*? A second mould product does this, clavulanic acid. It has a ring of four as well, and alone it hardly harms bacteria. The lactamase attacks it, the ring opens, and what hangs on the serine changes into something that holds on [@wikipediaclavulanic2026]. The enzyme is busy with it for good. Then a penicillin that is given together with it reaches the wall (@fig:ser-lock).
+If the lactamase is a serine enzyme, can one lock *it*? A second mould product does this, clavulanic acid. It has a ring of four as well, and by itself it hardly harms bacteria. The lactamase attacks it, the ring opens, and what hangs on the serine changes into something that holds on [@wikipediaclavulanic2026]. The enzyme is busy with it for good. Then a penicillin that is given together with it reaches the wall (@fig:ser-lock).
 
 ::: figure fig:ser-lock {fig=o2-14-lock-for-the-lactamase width=1}
 Two molecules with one plan. The first keeps the lactamase busy, and the second goes on to the enzyme of the wall.

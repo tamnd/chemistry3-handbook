@@ -87,7 +87,7 @@ In a protease the histidine of the triad has been exchanged for an alanine.
 
 - *(a)* Which jobs of the four acts are now without a worker? Go through the acts one by one.
 - *(b)* The enzyme still binds the chain nearly as well as before. How is this possible?
-- *(c)* The enzyme is much slower now, but it is still faster than water alone. Which parts of the pocket could be the reason?
+- *(c)* The enzyme is much slower now, but it is still faster than plain water. Which parts of the pocket could be the reason?
 - *(d)* Taking away one side chain cost about as much as taking away all three together. If each gave its own factor, what would you expect? What does the result say about how the three work?
 :::
 

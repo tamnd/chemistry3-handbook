@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:ser-holder
 1. First the oxygen atom at the ring of aspirin. Then the oxygen atom of serine 530. The third one is the oxygen atom of water, so the group is now acetic acid. In the fourth station it is still on the serine, days later.
 2. Between the first and the second one, and between the first and the third one. The way from serine to water is possible, but this enzyme gives no help for it.
-3. The acetyl group has gone to water, at least in part. As acetic acid it has an OH group as its holder, and this leaves very badly, so it cannot hang on a serine. He should not drink it, because nobody knows how much of what is in the glass, and because an old solution is no medicine.
+3. The acetyl group has gone to water, at least in part. As acetic acid it has an OH group as its holder, and this leaves badly, so it cannot hang on a serine. He should not drink it, because nobody knows how much of what is in the glass, and because an old solution is no medicine.
 4. It has no acetyl group. The part that would be the cork is missing.
 :::
 
@@ -100,7 +100,7 @@ C is a correct drawing of another molecule. The free amine is on glycine and the
 
 ::: solution exr:ser-why-not-mix
 - *(a)* Both have $\ce{-NH3+}$ and $\ce{-COO-}$. No nitrogen atom has a free pair, apart from a small share. And the carboxylate has the worst place on the ladder: O⁻ pushes hard, and nothing can leave.
-- *(b)* The link is uphill. In water even a very long wait ends with nearly all units apart.
+- *(b)* The link is uphill. In water even a long wait ends with nearly all units apart.
 - *(c)* Alanine with X can give the acid end. So Ala-Gly and Ala-Ala. Gly-Ala is *not* among them, because glycine would have to give the acid end. He has made the wrong unit ready.
 - *(d)* Glycine needs coat A on its nitrogen atom and X at its acid end. Alanine needs a free nitrogen atom and coat B on its acid end. They are joined, and then both coats come off. Now there is one product.
 :::
@@ -114,7 +114,7 @@ C is a correct drawing of another molecule. The free amine is on glycine and the
 
 ::: solution exr:ser-another-serine
 - *(a)* Act 1: serine comes in at the C=O of the ester. Act 2: the alcohol part $\ce{R'-OH}$ leaves, with a proton from the ring. Act 3: water comes in. Act 4: the serine leaves, and a fatty acid goes away.
-- *(b)* After act 1 two hold it, the old oxygen atom and the serine. After act 2 the serine alone. After act 3 the serine and the water. After act 4 the oxygen atom of the water, so it is an acid.
+- *(b)* After act 1 two hold it, the old oxygen atom and the serine. After act 2 only the serine. After act 3 the serine and the water. After act 4 the oxygen atom of the water, so it is an acid.
 - *(c)* Act 2. In the protease a nitrogen atom leaves, and here an oxygen atom. This is easier, because an alkoxide holds a pair better (about 16 against about 35 for the partner acids), even before the ring helps.
 - *(d)* A new ester. The acyl group goes from one alcohol to another one, by way of the serine. This is acyl transfer with nothing but O.
 :::

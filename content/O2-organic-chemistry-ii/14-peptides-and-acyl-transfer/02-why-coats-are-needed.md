@@ -48,7 +48,7 @@ Read @fig:ser-coat with the question "who has a pair that is free, and who has a
 
 Now the C=O of the first unit gets a good leaving group, which we call X. It is the same idea as in Chapter 5: go *up* the ladder first, then the way to the amide is downhill. To make a C=O ready in this way is called to *activate* it. This step has to be paid for. The nitrogen atom of the second unit comes in, and X goes out. A and L, one link, and no choice left.
 
-What makes a good coat? Three things. It goes on easily, it holds while the link is made, and it comes off under conditions in which the links stay and *the other coat stays too*. The last one is the art. If both coats fell at the same moment, you would be back at the box of magnets. Side chains such as that of serine have groups that react as well, so they often need coats of a third kind, which stay on until the very end.
+What makes a good coat? Three things. It goes on easily, it holds while the link is made, and it comes off under conditions in which the links stay and *the other coat stays too*. The last one is the art. If both coats fell at the same moment, you would be back at the box of magnets. Side chains such as that of serine have groups that react as well, so they often need coats of a third kind, which stay on until the end.
 
 For one link you count now: a coat on, another coat on, activate, join, a coat off. For the next link some of it comes again. A chain of a hundred units is long work.
 
@@ -87,7 +87,7 @@ Where does it hold? For a chain that is built one unit after the other. We count
 ::: example ex:ser-fifty-steps (Fifty steps with 90, 99 and 99.5 %)
 *A chain needs 50 steps. Which share is good at the end, if each step gives 90 %, 99 % or 99.5 %?*
 
-*Guess first.* 90 % is a very good mark in school. What would you say for 50 steps?
+*Guess first.* 90 % is a fine mark in school. What would you say for 50 steps?
 
 *Compute.* $0.90^{50} = 0.005$, so half a percent. $0.99^{50} = 0.61$, so 61 %. $0.995^{50} = 0.78$, so 78 %.
 

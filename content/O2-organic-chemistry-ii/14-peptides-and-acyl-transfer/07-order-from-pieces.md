@@ -82,6 +82,6 @@ FVNQHLCGSHLVEALYLVCGER GFFYTPK A.
 
 *Step 7.* TPKA is the last one. Five are left, and they have $5 \times 4 \times 3 \times 2 \times 1 = 120$ orders. The two F look the same, so each order is counted twice, and 60 different ones are left.
 
-*Step 8.* F, phenylalanine. Only the long piece of knife 1 begins with F, so it is the first one. This witness alone settles step 4, with A at the end. Two witnesses say the same, and that is worth more than one.
+*Step 8.* F, phenylalanine. Only the long piece of knife 1 begins with F, so it is the first one. This one witness settles step 4, with A at the end. Two witnesses say the same, and that is worth more than one.
 
 Your work was easier than Sanger's in one way: somebody had read the pieces for you. He had to find the order *inside* each piece as well, with weaker cuts and the yellow mark, and he had spots on paper and no letters. It took him and his coworkers years. The idea is the one that you have used.

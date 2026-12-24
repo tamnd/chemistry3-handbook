@@ -38,7 +38,7 @@ The four acts. The acyl half of the chain has a teal carbon atom. Blue is the pa
 
 *Act 1: A.* The oxygen atom of serine comes in at the C=O, and its proton goes to the ring. The second pair of the C=O swings up to its oxygen atom. The middle stands: four single bonds at one carbon atom, just as in Chapter 5. The acyl group is held by two, the old nitrogen atom and the new oxygen atom.
 
-*Act 2: L.* The pair at the oxygen atom comes back, and somebody has to go. It is the nitrogen atom, and here the ring helps a second time. A nitrogen atom that has to take a whole pair with it is a very poor leaving group, 35 on your list. But the ring gives a proton to the nitrogen atom while it goes, so it leaves as a plain amine. The second half of the chain floats away with a new N end. The first half now hangs on serine. What kind of bond is that? A C=O with an oxygen atom beside it: an *ester*. This stage is called the *acyl enzyme*.
+*Act 2: L.* The pair at the oxygen atom comes back, and somebody has to go. It is the nitrogen atom, and here the ring helps a second time. A nitrogen atom that has to take a whole pair with it is a leaving group of the worst kind, 35 on your list. But the ring gives a proton to the nitrogen atom while it goes, so it leaves as a plain amine. The second half of the chain floats away with a new N end. The first half now hangs on serine. What kind of bond is that? A C=O with an oxygen atom beside it: an *ester*. This stage is called the *acyl enzyme*.
 
 *Act 3: A.* The place of the amine is empty. A water molecule comes in. The ring takes its proton, and the oxygen atom of the water attacks the C=O.
 
@@ -88,7 +88,7 @@ How much is it worth? Here you can compute, with the clock of Volume O1.
 One hill, or four low ones. The high pass is computed from a half-life of 500 years, and the band shows how high the highest pass with an enzyme can be if it is $10^9$ to $10^{10}$ times faster. The small hills inside the band are drawn to show the four acts, and their single heights are not measured.
 :::
 
-Which part of the pocket does the work? Paul Carter and James Wells asked the enzyme itself, in 1988. They changed the three side chains into plain methyl groups. The enzyme still bound its chain nearly as well as before, but it cut about two million times more slowly [@carter1988]. So the triad is worth a factor of $2 \times 10^6$. And the rest? The changed enzyme was still some 500 to 5,000 times faster than water alone. The hole and the good fit are still there.
+Which part of the pocket does the work? Paul Carter and James Wells asked the enzyme itself, in 1988. They changed the three side chains into plain methyl groups. The enzyme still bound its chain nearly as well as before, but it cut about two million times more slowly [@carter1988]. So the triad is worth a factor of $2 \times 10^6$. And the rest? The changed enzyme was still some 500 to 5,000 times faster than plain water. The hole and the good fit are still there.
 
 You are ready for the rule of this chapter.
 

@@ -30,7 +30,7 @@ One more thing has a front and a back here. The carbon atom that holds the side 
 
 ## Why the link is flat {#sec:ser-flat}
 
-You met the amide in Chapter 5. The pair of its nitrogen atom is not at home on nitrogen alone. It is shared with the C=O next door. @fig:ser-flat shows the two drawings that say so.
+You met the amide in Chapter 5. The pair of its nitrogen atom is not at home only on nitrogen. It is shared with the C=O next door. @fig:ser-flat shows the two drawings that say so.
 
 ::: figure fig:ser-flat {fig=o2-14-why-it-is-flat width=1}
 One link in two drawings, with a double-headed arrow between them. The six atoms in the coloured plate lie in one plane: the C=O, the nitrogen atom, its hydrogen atom, and the two carbon atoms where the side chains hang.
@@ -42,7 +42,7 @@ The second drawing has a double bond between carbon and nitrogen. The molecule i
 
 *The six atoms should lie in a plane.* We computed it for the 49 links of the same file. A link that is perfectly flat has a turn of 0° in it. Half of the 49 are flatter than 4°, and 48 of them are flatter than 10°.
 
-*The bond should not turn easily.* It costs about 80 kJ/mol to turn it [@wikipediapeptide2026]. With the rule from height to clock (@eq:hil-from-height-to-k) this is a half-life of 12 seconds at 25 °C. For a molecule that is a very long time. A plain single bond turns millions of times while this one waits.
+*The bond should not turn easily.* It costs about 80 kJ/mol to turn it [@wikipediapeptide2026]. With the rule from height to clock (@eq:hil-from-height-to-k) this is a half-life of 12 seconds at 25 °C. For a molecule that is an age. A plain single bond turns millions of times while this one waits.
 
 (Be careful with the second and the third number of the insulin file. Who makes such a file gives the computer lengths and planes that are known from small crystals, as a help. So the file agrees with the small molecules, but it is not an independent witness. The crystal of ethanamide is one.)
 
