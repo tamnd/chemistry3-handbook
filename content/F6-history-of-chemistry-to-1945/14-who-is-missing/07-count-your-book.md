@@ -43,8 +43,6 @@ We cannot tell you what you will find, because we do not know your book. But we 
 
 **And now the main question.** Is the share low? You know from @sec:wim-two that you need a partner for it: the share of women among those who did chemistry in the time of which the book tells. If the book tells mostly of the years before 1900, few women were let in, and a low number belongs to the world and not to the book. If it has a chapter on the plastics and medicines of the last thirty years, and nobody but men there as well, then it belongs to the book.
 
-For comparison here is ours. This volume has 53 women among 294 names, 18 percent, and it searched for them on purpose. You can look up each line in `data/F6/names-and-sources`.
-
 ## Change one thing {#sec:wim-count-change}
 
 **Another book.** Take a chemistry book that is thirty or forty years older or younger, with the *same* rule. Now you can compare two numbers, and it is a much better question than "is it much?". Before you count, write down what you expect.

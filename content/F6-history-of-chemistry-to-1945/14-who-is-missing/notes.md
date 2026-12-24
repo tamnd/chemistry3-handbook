@@ -9,10 +9,6 @@ title: Notes
 :::
 
 ::: note {for=history}
-*Whom we asked about ourselves.* The count of the names in this volume was made by one person, and nobody has made it a second time. If you find a line in the wrong column, please tell us. The table is there for this.
-:::
-
-::: note {for=history}
 *Numbers that do not fit.* The petition speaks of some 300 papers in thirty years. The counts by decades that stand on the same page add up to 245 [@wikipediapetition2026]. We do not know why. Perhaps one of the two counts has short notes as well. We gave you the words of the petition as words of the petition.
 :::
 
@@ -21,7 +17,7 @@ title: Notes
 :::
 
 ::: note {for=history}
-*Living people.* This chapter names two people from Hawaii and some historians for their work only. We asked nobody. If you are named here and would like to have something changed, write to us.
+*Living people.* This chapter names two people from Hawaii and some historians for their work only. We asked nobody. If you are named here and want a change, write to us.
 :::
 
 ## Where it is used today

@@ -64,7 +64,7 @@ For @chk:wim-silence. Which of the four steps is too long?
 
 It is easy to count in other people's books. Now it is our turn. Each chapter of this volume has a list of its people, made for the checking of dates. We took the lists of Chapters 1 to 13 as they stood on 24 December 2026, and counted. A few names or sources may have come in since.
 
-The rule comes first. A person counts once in each chapter that has her in its list. A group without a name, such as "those who carried the ice", counts as one line. The place is where somebody worked and not where he was born. And only one of us decided on each line. Nobody has counted a second time. The table with all lines is in the folder `data/F6/names-and-sources`, so you can catch us.
+The rule comes first. A person counts once in each chapter that has her in its list. A group without a name, such as "those who carried the ice", counts as one line. The place is where somebody worked and not where he was born. And only one of us decided on each line. Nobody has counted a second time. The table with all lines is in the folder `data/F6/names-and-sources`, so you can catch us. If you find a line in the wrong column, please write to us.
 
 ::: figure fig:wim-count {fig=f6-14-count-of-this-volume width=1}
 The people of this volume, chapter by chapter. Men, women, and lines without a name. The right-hand side shows where they worked.
@@ -84,7 +84,7 @@ $$\frac{53}{294} = 18\ \text{percent}.$$
 *Check:* the four kinds give $241 + 53 + 27 + 2 = 323$, and the places $244 + 18 + 58 + 3 = 323$.
 :::
 
-The last line of the example hurts us most. We wrote about people outside Europe, and we were proud of it. But when somebody from Bengal or Ceylon comes into a chapter, it is nearly three times as likely that he comes as "the workers". It was not our intention. We took over what the sources gave, and those who had written the sources had asked for the weight of the indigo and not for the name of the man in the vat. This is how a gap gets inherited.
+The last line of the example hurts us most. We wrote about people outside Europe, and we were proud of it. But when somebody from Bengal or Ceylon comes into a chapter, it is nearly three times as likely that he comes as "the workers". We took over what the sources gave, and those who had written the sources had asked for the weight of the indigo and not for the name of the man in the vat. This is how a gap gets inherited.
 
 And the 18 percent of women? Do not be too quick to say that this is much, or that it is little. Each chapter has a page on which we *looked* for those who are missing. So the number does not say how many women did chemistry. It says how many you find if you search on purpose, in English, in open sources. A search for potters or for translators would have given a different book.
 

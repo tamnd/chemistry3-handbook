@@ -27,7 +27,7 @@ Is the prize wrong, then? Slowly. A Nobel Prize goes to three people at most. Th
 
 ## What a line of thanks can tell {#sec:wim-thanks}
 
-Between "author" and "nothing" there is a small room, and it is called the acknowledgement: the line of thanks. Historians love it. It is often the only place where you hear that somebody was there.
+Between "author" and "nothing" there is a small room, and it is called the acknowledgement: the line of thanks. It is often the only place where you hear that somebody was there.
 
 Richards and Lembert have an uncommonly fine one, and they put it at the beginning, not at the end:
 
