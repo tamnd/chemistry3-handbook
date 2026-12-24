@@ -59,7 +59,7 @@ Four side chains between two groups. Each has two faces, and the table under the
 - *Histidine* has a $\mathrm{p}K_\mathrm{a}$ of 6.54 in a chain. At pH 7.2 it is positive in 18 percent of the cases and neutral in 82 percent. A small push in the pH or a neighbour turns the balance. No other side chain can take a proton *and* give it back so easily in a cell, and this is why histidine sits in the middle of so many enzymes.
 - *Tyrosine* is a large flat ring with one OH. The ring is oily and the OH is polar. It is often half inside and half outside.
 - *Cysteine* has an SH, which holds water badly. Two of them can lose their hydrogen and join with an S-S bond, a bridge between two places of a chain (Chapter 4).
-- *Tryptophan* is the largest of all. It is oily for the most part, and one NH at its edge can give a hydrogen bond. That is why it stands near the middle of the map and not at the top.
+- *Tryptophan* is the largest of all. It is oily for the most part, and one NH at its edge can give a hydrogen bond. That is why it stands near the middle of the map and not at the top. *Proline* stands there too, at −1.6. Its ring has only carbon and hydrogen, so we count it as oily, but the scale puts it among the polar ones.
 
 The scale has the same problem as our groups. It gives *one* number to a thing with two sides. Other scales, made in other ways, put tyrosine and tryptophan in other places. Use the map to find your way, and do not argue about the second digit.
 
