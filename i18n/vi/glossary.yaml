@@ -2923,6 +2923,121 @@ entries:
     vi: phương trình Nernst
     home: P7
     source: university textbooks
+  - en: ionic mobility
+    vi: độ linh động của ion
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar conductivity
+    vi: độ dẫn điện mol
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: transport number
+    vi: số tải của ion
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrochemical potential
+    vi: thế điện hoá
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: liquid junction potential
+    vi: thế tiếp xúc lỏng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Debye-Hückel theory
+    vi: thuyết Debye-Hückel
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Debye length
+    vi: độ dài Debye
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: double layer
+    vi: lớp điện kép
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: double-layer capacitance
+    vi: điện dung của lớp điện kép
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overpotential
+    vi: quá thế
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: exchange current
+    vi: dòng trao đổi
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Butler-Volmer equation
+    vi: phương trình Butler-Volmer
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Tafel equation
+    vi: phương trình Tafel
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Donnan equilibrium
+    vi: cân bằng Donnan
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: membrane potential
+    vi: thế màng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: limiting current
+    vi: dòng giới hạn
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Cottrell equation
+    vi: phương trình Cottrell
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cyclic voltammogram
+    vi: đường von-ampe vòng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrochemical impedance
+    vi: tổng trở điện hoá
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Pourbaix diagram
+    vi: giản đồ Pourbaix
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mixed potential
+    vi: thế hỗn hợp
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fuel cell
+    vi: pin nhiên liệu
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absolute electrode potential
+    vi: thế điện cực tuyệt đối
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P10 Nuclear and Radiochemistry
   - en: radioactive half-life
     vi: chu kì bán rã
