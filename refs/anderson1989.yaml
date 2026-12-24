@@ -1,0 +1,17 @@
+key: anderson1989
+type: article
+authors:
+  - "J. G. Anderson"
+  - "W. H. Brune"
+  - "M. H. Proffitt"
+title: "Ozone destruction by chlorine radicals within the Antarctic vortex: The spatial and temporal evolution of ClO-O3 anticorrelation based on in situ ER-2 data"
+journal: Journal of Geophysical Research
+volume: 94
+number: D9
+year: 1989
+pages: "11465-11479"
+doi: 10.1029/JD094iD09p11465
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The flights of 1987 into the cold air over Antarctica: ClO and ozone at 18 km."

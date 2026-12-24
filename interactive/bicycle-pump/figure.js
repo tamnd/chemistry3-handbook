@@ -42,7 +42,7 @@ chbFigure("bicycle-pump", (function () {
       out.push('<polyline fill="none" stroke-width="1.1" stroke-dasharray="4 3" ' + ink("stroke", COOL) + ' points="' + curve(1, 1 / 3) + '"/>');
       out.push('<polyline fill="none" stroke-width="2.6" ' + ink("stroke", hot ? HOT : COOL) + ' points="' + curve(hot ? G : 1, m.part) + '"/>');
       out.push(text("num", X(17.5), Y(1.85), vi ? "không có nhiệt" : "no heat", "start"), text("num", X(8.6), Y(1.35), vi ? "bể 20 °C" : "bath, 20 °C", "end"));
-      out.push('<circle class="dot-b" r="3.4" cx="' + t.f2(X(V1)) + '" cy="' + t.f2(Y(1)) + '"/><circle class="dot-a" r="5" cx="' + t.f2(X(V1 * m.part)) + '" cy="' + t.f2(Y(v.p)) + '"/>');
+      out.push('<circle class="dot" r="3.4" cx="' + t.f2(X(V1)) + '" cy="' + t.f2(Y(1)) + '"/><circle class="dot-a" r="5" cx="' + t.f2(X(V1 * m.part)) + '" cy="' + t.f2(Y(v.p)) + '"/>');
       return out.join("");
     }
   };
