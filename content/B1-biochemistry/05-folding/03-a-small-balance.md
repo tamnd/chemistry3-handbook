@@ -36,7 +36,7 @@ Ubiquitin has 76 residues. In 28 of them the side chain is oily, which is 37 per
 
 @fig:fld-inside shows this core. And lysine 27? Its long chain is oily up to the last atom. The NH₃⁺ at its end lies 2.9 Å from an oxygen atom of aspartate 52, a plus beside a minus. A charge can be inside, if it has its partner there.
 
-::: figure fig:fld-inside {fig=b1-05-oily-inside width=0.95 interactive=oily-inside}
+::: figure fig:fld-inside {fig=b1-05-oily-inside width=0.97 interactive=oily-inside}
 Ubiquitin from the file 1UBQ. The path of the chain is grey. The oily side chains near the centre are drawn as balls in ochre.
 :::
 
@@ -64,13 +64,13 @@ What share of the chains is open at 25 °C if the balance is −20, −30 or −
 *Check.* A factor of ten is 5.7 kJ/mol. From 30 to 40 kJ/mol it is $10/5.7 = 1.75$ factors of ten, that is, a factor of 57. And 5.5 in a million divided by 57 is 0.1 in a million. It fits.
 :::
 
-::: figure fig:fld-share-curve {fig=b1-05-share-against-stability width=0.9}
+::: figure fig:fld-share-curve {fig=b1-05-share-against-stability width=0.97}
 The share of open chains at 25 °C against the balance, computed with @eq:fld-unfolded-share. Each step on the left axis is a factor of ten. The dot is ribonuclease.
 :::
 
 For ribonuclease the share is one in 27 million at 25 °C. That seems to be nothing. But one milligram of it has $4 \times 10^{16}$ molecules, so more than a thousand million of them are open *right now*. And they are not always the same ones. Each molecule opens now and then, and folds again. A folded protein is not a pebble. It is a thing that comes back again and again to the same shape (@fig:fld-breathe).
 
-::: figure fig:fld-breathe {fig=b1-05-two-states-breathe width=0.9}
+::: figure fig:fld-breathe {fig=b1-05-two-states-breathe width=0.97}
 A thousand molecules of a weak protein at two moments (simulated). The balance is −10 kJ/mol, so on average 17 of them are open. At the second moment they are other ones.
 :::
 
@@ -98,13 +98,13 @@ With $RT = 8.314 \times 330 = 2744$ J/mol the exponent is 2.59, and $f = 1/(1 + 
 
 Look at how steep that is (@fig:fld-melt). Ten degrees below $T_\mathrm{m}$ nearly every chain is folded, and ten degrees above it nearly every chain is open. A single hydrogen bond would weaken slowly over hundreds of degrees. A protein melts in a narrow range because all its holds work together. If a part of it opens, the rest loses its neighbours and opens as well. The large $\Delta H$ is the sign of this: it is the heat of the *whole* molecule in one step.
 
-::: figure fig:fld-melt {fig=b1-05-melting-curve width=0.9}
+::: figure fig:fld-melt {fig=b1-05-melting-curve width=0.97}
 The melting curve of ribonuclease, computed from the example. At 335 K half of the chains are open. Between 10 and 90 percent lie about 9 degrees.
 :::
 
 Now play with it. In @fig:fld-slide you change the heat and the melting temperature. Before you move anything, guess: does a larger $\Delta H$ push the curve to the right, or does it do something else?
 
-::: figure fig:fld-slide {fig=b1-05-slide-the-stability width=0.9 interactive=slide-the-stability}
+::: figure fig:fld-slide {fig=b1-05-slide-the-stability width=0.97 interactive=slide-the-stability}
 Three melting curves with the same melting temperature and different heats: 200, 400 and 600 kJ/mol. The larger the heat, the steeper the curve.
 :::
 
@@ -112,7 +112,7 @@ A larger heat makes the curve steeper and leaves its middle where it was. A high
 
 Why are proteins so weak, if a cell depends on them? People argue about this. One answer is that a protein must move to do its work, and a stiff one could not. Another answer is a count. Among all possible sequences there are far more that give a weak protein than a firm one. Chance changes in the letters lead to the large heap, and selection only stops them where the protein fails [@manrubia2021]. So a protein would be firm enough, and hardly more.
 
-::: figure fig:fld-check-climate {fig=b1-05-check-warm-climate width=0.9}
+::: figure fig:fld-check-climate {fig=b1-05-check-warm-climate width=0.97}
 For the check below. The melting curves of the same protein from two living things (computed with invented numbers). One lives in cold sea water, the other in a hot spring.
 :::
 

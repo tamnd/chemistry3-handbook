@@ -46,6 +46,6 @@ def draw(c):
     c.circle((x, y + 1.6), 0.1, n=24, fill=PROTEIN, color=None)
     c.text((x + 0.1, y + 1.45), STRUT + r"$T_\mathrm{m}$", pos="right", gap=4)
     c.text((x + 1.35, y + 3.45), STRUT + "open", pos="left", color=HOT, gap=0)
-    c.text((x - 1.2, y + 0.3), STRUT + "folded", pos="right", color=COLD, gap=0)
+    c.text((x - 1.2, y + 0.62), STRUT + "folded", pos="right", color=COLD, gap=0)
     for x, words in zip(xs, ("letters choose", "a small balance", "downhill", "heat opens it")):
         c.text((x, 0.6), STRUT + words)

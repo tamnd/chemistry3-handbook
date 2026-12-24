@@ -29,7 +29,7 @@ The last row holds a surprise. A low score can mean that the program failed. But
 
 You can see the same thing in a measured structure. Look at @fig:fld-confidence. In the crystal of ubiquitin each atom has a number that says how much it is smeared out. Most of the chain is firm. The last five residues have numbers four times as high: they hang out into the water.
 
-::: figure fig:fld-confidence {fig=b1-05-confidence-colours width=0.95}
+::: figure fig:fld-confidence {fig=b1-05-confidence-colours width=0.97}
 The chain of ubiquitin, coloured by how far each residue is smeared out in the crystal (file 1UBQ). Beside it is the key for the score of a program. Note that the two run in opposite directions.
 :::
 

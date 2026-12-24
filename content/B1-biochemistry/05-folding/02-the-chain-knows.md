@@ -10,7 +10,7 @@ In 1956 Christian Anfinsen and his group in the United States asked who gives a 
 
 It has eight cysteines, and in the native protein they form four S-S bridges: 26 with 84, 40 with 95, 58 with 110, and 65 with 72 (@fig:fld-ribonuclease). Two parts of the chain do the cutting. One is histidine 12 and the other is histidine 119. In the chain they are 107 places apart. In the folded protein two of their nitrogen atoms are 6.3 Å from each other [@wlodawer1988]. If the shape goes, the two lose each other, and the work stops.
 
-::: figure fig:fld-ribonuclease {fig=b1-05-ribonuclease-in-space width=0.95 interactive=ribonuclease-in-space}
+::: figure fig:fld-ribonuclease {fig=b1-05-ribonuclease-in-space width=0.97 interactive=ribonuclease-in-space}
 Ribonuclease from the file 7RSA. The path of the chain with its four bridges in yellow, and the two histidines that do the cutting.
 :::
 
@@ -48,7 +48,7 @@ Eight cysteines, four bridges. The first one has seven partners to choose from, 
 
 Then came the last step. They took the urea away and added a trace of the thiol. The thiol does not choose the right pairs. It only opens a bridge now and then, so that the two SH groups can choose again. In some hours the scrambled protein turned into the native one, with all its work [@anfinsen1972]. From 104 wrong ways and one right way, *all chains went to the same one*. A wrong bridge can open and close again. A right one sits inside a firm shape, where the thiol hardly reaches it. So the bridges were not leading. They followed.
 
-::: figure fig:fld-activity {fig=b1-05-activity-that-returns width=0.9}
+::: figure fig:fld-activity {fig=b1-05-activity-that-returns width=0.97}
 The work of ribonuclease after four treatments, as a share of the native protein. The values are the ones that Anfinsen gives in his lecture. The dashed line is pure chance, 1 in 105.
 :::
 

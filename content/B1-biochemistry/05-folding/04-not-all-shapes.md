@@ -18,7 +18,7 @@ A chain has 100 residues. Each pair of angles has three windows on the map of @s
 
 And real chains? Many small proteins fold in some thousandths of a second, and the fastest ones need only a few millionths [@wikipediafolding2026]. So the sum is wrong by more than thirty factors of ten. This is known as *Levinthal's paradox*. No careful change of the numbers can repair it. With two windows for each residue in place of three you still get billions of years (@fig:fld-count-time).
 
-::: figure fig:fld-count-time {fig=b1-05-count-against-time width=0.95}
+::: figure fig:fld-count-time {fig=b1-05-count-against-time width=0.97}
 The time to try all shapes of a chain at $10^{13}$ tries in a second, for two and for three windows at each residue. The band at the bottom shows how fast real small proteins fold.
 :::
 
@@ -32,7 +32,7 @@ A chain has something like this click. A turn of a helix is made of neighbours, 
 
 A picture for this is the *folding funnel* (@fig:fld-funnel). The width shows how many shapes the chain still has. The depth shows the energy of a shape together with the water around it. High up the funnel is wide: a loose chain with a huge number of shapes. Going down it gets narrow, because fewer and fewer shapes have so many good contacts. *There is no fixed path.* Each chain comes down on a way of its own, as drops of rain on all sides of a valley reach the same lake.
 
-::: figure fig:fld-funnel {fig=b1-05-folding-funnel width=0.95}
+::: figure fig:fld-funnel {fig=b1-05-folding-funnel width=0.97}
 A funnel for folding, drawn to explain and not measured. Many ways lead down. A pit at the side holds a chain for some time in a wrong shape. The floor is the native state.
 :::
 

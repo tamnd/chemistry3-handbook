@@ -37,7 +37,7 @@ def draw(c):
     page(c, FULL, 2.9)
     every = sorted(shapes(), key=lambda w: len(contacts(w)))
     assert len(every) == 36 and [sum(len(contacts(w)) == k for w in every) for k in (0, 1, 2)] == [28, 7, 1]
-    s, wide, high = 0.225, 1.47, 1.72
+    s, wide, high = 0.205, 1.47, 1.72
     for k, way in enumerate(every):
         p = np.array(way, float)
         if np.ptp(p[:, 1]) > np.ptp(p[:, 0]):

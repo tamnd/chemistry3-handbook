@@ -152,6 +152,6 @@ A program foretells the structure of a protein with 260 residues. Its scores (in
 - *(e)* Many laboratories keep their proteins in a fridge at 4 °C. Is the cold a good place for this protein, and what else speaks for the cold?
 :::
 
-::: figure fig:fld-problem-cold {fig=b1-05-problem-cold width=0.9}
+::: figure fig:fld-problem-cold {fig=b1-05-problem-cold width=0.97}
 For @exr:fld-cold-side. The balance of a protein that opens in the heat and in the cold. Below the line at zero the folded shape is better.
 :::
