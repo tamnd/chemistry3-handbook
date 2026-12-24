@@ -12,7 +12,7 @@ And a second guess. You play it twenty times. Will the twenty numbers be nearly 
 
 ::: lab lab:ozn-slips (How long is a chain?) {kind=activity kit=kitchen adult=true materials="paper 2 pieces, dice 1 piece"}
 
-You need two sheets of paper, a pencil and one die. An hour is enough for both games. An adult cuts the paper into 41 slips, each as large as a stamp, before you begin. No child under six is in the room, because a small child can choke on a die or on a slip. Nothing goes into the mouth. At the end you count the die and the slips. The paper goes to the waste paper.
+You need two sheets of paper, a pencil and one die. An hour is enough for both games. An adult cuts the paper into 41 slips, each as large as a stamp, before you begin. No child under six and no pet is in the room, because a small child can choke on a die or on a slip. Nothing goes into the mouth. If somebody chokes or has swallowed the die, call the emergency number at once. Write it here before you begin: ______. At the end you count the die and the slips. The paper goes to the waste paper.
 
 ::: figure fig:ozn-lab-slips {fig=e2-04-lab-slips width=1}
 The three kinds of slips, front and back, and one round of the game. A slip is turned over and never taken away.

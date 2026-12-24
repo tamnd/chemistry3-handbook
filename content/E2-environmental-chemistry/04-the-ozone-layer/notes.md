@@ -45,4 +45,4 @@ Chapter 5 brings ozone down into a street, where the same molecule is a harm. Ch
 2. The CFCs were liked because they seemed to harm nobody. Could the makers have known? Which question would you put on the list for each new substance today?
 3. The treaty gave poorer countries more time and money for the change. Was this fair, or a loss of time?
 
-And one thing to show. Put two coins of 1.5 mm on top of each other on the table. Say that this is the thickness of the ozone over your head, all of it, if it lay on the ground. Then ask your friend how thick the whole air would be. It is as high as a mountain, 8 km.
+And one thing to show. Put two coins of 1.5 mm on top of each other on the table. Say that this is the thickness of the ozone over your head, all of it, if it lay on the ground. Then ask your friend how thick the whole air would be. It is as high as a mountain, 8 km. Put the coins away afterwards when a small child is in the house.
