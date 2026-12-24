@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.74pt" height="248.91pt" viewBox="0 0 361.74 248.91">
 <!-- figure f1-00-log-log-paper from figs/F1/f1-00-log-log-paper.py, function paper; fig:f1-log-log-paper -->
-<metadata id="m3-figure">{"name": "f1-00-log-log-paper", "source": "figs/F1/f1-00-log-log-paper.py", "function": "paper", "labels": ["fig:f1-log-log-paper"], "sha256": "f88273dde2b358e435da5ca448322fbc2ae9f4f12ae43bba20fc57d19f9ff214", "kind": "graph", "sidecar": "09f378bcba6d0b714578b02adc4a2b736e396ac200d38bd0cbcfe0e0ecd1eff5", "alt": "Empty double logarithmic paper with three decades along the bottom and two up the side. In each decade the lines crowd together toward the next power of ten."}</metadata>
+<metadata id="m3-figure">{"name": "f1-00-log-log-paper", "source": "figs/F1/f1-00-log-log-paper.py", "function": "paper", "labels": ["fig:f1-log-log-paper"], "sha256": "f88273dde2b358e435da5ca448322fbc2ae9f4f12ae43bba20fc57d19f9ff214", "kind": "graph", "sidecar": "4fd4aaa2d9f978fe4de48cab45e1780c3bfdea37577d955338a8cc8e7ba12a8c", "alt": "Empty double logarithmic paper with three decades along the bottom and two up the side. In each decade the lines crowd together toward the next power of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
