@@ -3,7 +3,7 @@
 Two kinds of numbers are in this folder.
 
 - **Computed.** All energies, lengths, dipoles, weights and functions were computed for Chemistry 3.0 with PySCF 2.15.1 by the program `fetch.py` in this folder.
-- **Measured.** The heats of formation at 25 °C are from J. D. Cox, D. D. Wagman and V. A. Medvedev, *CODATA Key Values for Thermodynamics*, 1989. The constants of the vibration and the lengths are from K. P. Huber and G. Herzberg, "Constants of Diatomic Molecules", in the *NIST Chemistry WebBook*. The book references are `cox1989` and `huberherzberg2026`.
+- **Measured.** The heats of formation at 25 °C are from J. D. Cox, D. D. Wagman and V. A. Medvedev, *CODATA Key Values for Thermodynamics*, 1989, <https://www.codata.info/resources/databases/key1.html>. The constants of the vibration and the lengths are from K. P. Huber and G. Herzberg, "Constants of Diatomic Molecules", in the *NIST Chemistry WebBook*, <https://webbook.nist.gov/chemistry/>. The book references are `cox1989` and `huberherzberg2026`.
 
 ## What it holds
 
