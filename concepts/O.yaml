@@ -423,8 +423,16 @@
   term:
     en: aromaticity
     vi: tính thơm
-  home: O2/09-benzene
+  home: O2/09-benzene/03-the-circle-and-the-count
   prerequisites: [resonance, molecular-orbital]
+- id: resonance-energy
+  term:
+    en: resonance energy
+    vi: năng lượng cộng hưởng
+  forms:
+    en: [resonance energies]
+  home: O2/09-benzene/01-a-step-that-is-missing
+  prerequisites: [resonance, hess-law]
 - id: carbonyl-group
   term:
     en: carbonyl group
@@ -587,7 +595,7 @@
     vi: phản ứng thế electrophile vào vòng thơm
   forms:
     en: [electrophilic aromatic substitutions]
-  home: O2/10-substitution-on-the-ring
+  home: O2/10-substitution-on-the-ring/01-out-of-the-calm-and-back
   prerequisites: [aromaticity, electrophile]
 - id: arenium-ion
   term:
@@ -595,7 +603,21 @@
     vi: ion arenium
   forms:
     en: [arenium ions]
-  home: O2/10-substitution-on-the-ring
+  home: O2/10-substitution-on-the-ring/01-out-of-the-calm-and-back
+  prerequisites: [electrophilic-aromatic-substitution]
+- id: acylium-ion
+  term:
+    en: acylium ion
+    vi: ion acylium
+  forms:
+    en: [acylium ions]
+  home: O2/10-substitution-on-the-ring/02-five-electrophiles
+  prerequisites: [electrophile, acyl-group]
+- id: hydrogen-exchange
+  term:
+    en: hydrogen exchange
+    vi: sự trao đổi hydrogen
+  home: O2/10-substitution-on-the-ring/02-five-electrophiles
   prerequisites: [electrophilic-aromatic-substitution]
 - id: directing-group
   term:
@@ -603,15 +625,23 @@
     vi: nhóm định hướng
   forms:
     en: [directing groups]
-  home: O2/10-substitution-on-the-ring
+  home: O2/10-substitution-on-the-ring/03-the-guest-speaks
   prerequisites: [arenium-ion]
+- id: partial-rate-factor
+  term:
+    en: partial rate factor
+    vi: hệ số tốc độ của một vị trí
+  forms:
+    en: [partial rate factors]
+  home: O2/10-substitution-on-the-ring/04-how-fast-is-one-place
+  prerequisites: [directing-group, rate-constant]
 - id: nucleophilic-aromatic-substitution
   term:
     en: nucleophilic aromatic substitution
     vi: phản ứng thế nucleophile vào vòng thơm
   forms:
     en: [nucleophilic aromatic substitutions]
-  home: O2/11-other-ways-to-change-a-ring
+  home: O2/11-other-ways-to-change-a-ring/01-when-the-ring-takes
   prerequisites: [aromaticity, nucleophile]
 - id: diazonium-ion
   term:
@@ -619,7 +649,7 @@
     vi: ion diazonium
   forms:
     en: [diazonium ions]
-  home: O2/11-other-ways-to-change-a-ring
+  home: O2/11-other-ways-to-change-a-ring/02-nitrogen-as-a-guest-who-goes
   prerequisites: [aromaticity]
 - id: amine
   term:
@@ -627,7 +657,7 @@
     vi: amine
   forms:
     en: [amines]
-  home: O2/12-amines
+  home: O2/12-amines/01-a-pair-that-is-free
   prerequisites: [functional-group]
 - id: anomers
   term:
@@ -657,7 +687,7 @@
     vi: phản ứng chuyển nhóm acyl
   forms:
     en: [acyl transfers]
-  home: O2/14-peptides-and-acyl-transfer
+  home: O2/14-peptides-and-acyl-transfer/02-why-coats-are-needed
   prerequisites: [acyl-substitution]
 - id: lactam
   term:
@@ -665,7 +695,7 @@
     vi: lactam
   forms:
     en: [lactams]
-  home: O2/14-peptides-and-acyl-transfer
+  home: O2/14-peptides-and-acyl-transfer/05-a-ring-of-four
   prerequisites: [acyl-group]
 - id: disconnection
   term:

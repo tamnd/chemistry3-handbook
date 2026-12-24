@@ -1,0 +1,12 @@
+# An OH radical takes a hydrogen atom of methane and becomes water. The new radical has its electron on carbon.
+id: hydroxyl-radical-and-methane
+name: a hydroxyl radical and methane
+states:
+  - smiles: "[OH:1].[H:2][CH3:3]"
+    xy: {1: [0, 0], 2: [1.7, 0], 3: [2.8, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[OH:1][H:2].[CH3:3]"
+    xy: {1: [0, 0], 2: [1.1, 0], 3: [2.6, 0]}

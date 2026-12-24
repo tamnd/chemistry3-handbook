@@ -10,6 +10,6 @@ year: 2024
 doi: 10.1021/acs.jctc.4c00216
 url: https://arxiv.org/abs/2402.13877
 open: true
-note: "Ionization energies of small molecules, computed and measured. Read in the version of arXiv: the measured values for water, 12.62, 14.82, 18.72 and 32.4 eV."
+note: "Ionization energies of small molecules, computed and measured. Read in the version of arXiv: the measured values for water, 12.6, 14.8, 18.7 and 32.4 eV."
 uses:
   Q1/13: "The four measured prices of the electrons of water."

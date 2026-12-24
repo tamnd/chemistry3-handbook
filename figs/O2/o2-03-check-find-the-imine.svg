@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-03-check-find-the-imine from figs/O2/o2-03-check-find-the-imine.py, function stories; fig:imi-stories -->
-<metadata id="m3-figure">{"name": "o2-03-check-find-the-imine", "source": "figs/O2/o2-03-check-find-the-imine.py", "function": "stories", "labels": ["fig:imi-stories"], "sha256": "ac80e8dacd062428ef64d95f8cb7ced0a56c9bffce281f0ec0bbb80054615413", "kind": "structure", "alt": "Three pieces with wavy lines at their ends, A, B and C. A: a chain with a C=N in it. B: a chain with C=O, and beside this carbon atom an NH. C: a ring with a phosphate group, and at the ring a CH=N that goes on into a chain."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-find-the-imine", "source": "figs/O2/o2-03-check-find-the-imine.py", "function": "stories", "labels": ["fig:imi-stories"], "sha256": "dbc72bc46ea6884d677433c433c41d1391782477b9edb3eee8a50a2c647bbcc5", "kind": "structure", "alt": "Three pieces with wavy lines at their ends, A, B and C. A: a chain with a C=N in it. B: a chain with C=O, and beside this carbon atom an NH. C: a ring with a phosphate group, and at the ring a CH=N that goes on into a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
