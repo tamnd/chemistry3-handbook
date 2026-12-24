@@ -38,7 +38,7 @@ chbFigure("split-the-pair", (function () {
       }
       for (i = 0; i < v.protons; i++) out += '<circle fill="#0B1020" cx="' + (CX + (he ? 8 * i - 4 : 0)) + '" cy="' + CY + '" r="4.5"/>';
       out += line("axis", 24, 236, 24 + scale, 236) + line("axis", 24, 232, 24, 240) + line("axis", 24 + scale, 232, 24 + scale, 240) + text("num", 32 + scale, 240, "1 bohr", "start");
-      out += text("lab", CX, 18, he ? (vi ? "heli" : "helium") : "H⁻");
+      out += text("lab", CX, 18, he ? (vi ? "helium" : "helium") : "H⁻");
       for (i = 0; i <= (he ? 4 : 3); i++) { e = low + 0.02 * i; out += line("grid", X0, py(e), X1, py(e)) + text("num", X0 - 6, py(e) + 4, "−" + t.num(-e, 2), "end"); }
       for (i = 0; i <= 4; i++) out += line("tick", px(i / 5), Y0 + 8, px(i / 5), Y0 + 12) + text("num", px(i / 5), Y0 + 26, t.num(i / 5, i ? 1 : 0));
       out += line("axis", X0, Y0 + 8, X1 + 6, Y0 + 8) + line("axis", X0, Y0 + 8, X0, 30);
