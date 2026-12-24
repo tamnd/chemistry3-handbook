@@ -20,7 +20,7 @@ Four equal bonds, four equal prices? Say yes or no before you look at @fig:str-f
 The four steps of methane, computed from the heats of formation of methane, of its three pieces and of the two atoms [@linstrom2026]. The broken line is the mean. No step lies on it.
 :::
 
-The steps cost 438, 459, 426 and 340 kJ/mol. The last hydrogen atom comes off for a hundred less than the first. And look at the mean, 416 kJ/mol. It is the number in the tables of bond energies (@def:bon-bond-energy), and *not one* of the four steps has it.
+The steps cost 438, 459, 426 and 341 kJ/mol. The last hydrogen atom comes off for a hundred less than the first. And look at the mean, 416 kJ/mol. It is the number in the tables of bond energies (@def:bon-bond-energy), and *not one* of the four steps has it.
 
 How can that be? In methane the four bonds are alike, so any of them would cost 438 as the *first* one. But after the first step there is no methane any more. The next bond is broken in $\ce{CH3}$, a different particle: flat, with one single electron. What we call "the second C−H bond of methane" is the first one of something else.
 

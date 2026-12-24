@@ -10,7 +10,7 @@ And we found the number only because we first agreed on a ring that does not exi
 The price list of this chapter. All prices are heats for the gas at 298 K in kJ/mol.
 :::
 
-- *One bond or the mean:* the four steps of methane are 438, 459, 426 and 340 kJ/mol. Their mean is 416, and no step has it.
+- *One bond or the mean:* the four steps of methane are 438, 459, 426 and 341 kJ/mol. Their mean is 416, and no step has it.
 - *A bond energy is a step* from a molecule to two pieces. When it is small, the molecule may stand high, or the pieces may stand low.
 - *One more $\ce{CH2}$* in an open chain changes the heat of formation by −20.7 kJ/mol, from ethane to decane.
 - *A bill from groups* gives the heat of an open alkane within about 5 kJ/mol. What is left over tells you that something special is there.

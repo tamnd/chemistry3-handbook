@@ -36,7 +36,7 @@ In an alkane every neighbour is carbon or hydrogen, so four prices are enough. S
 | --- | --- | --- |
 | $\ce{CH3}$ | at an end | −42.2 |
 | $\ce{CH2}$ | in a chain | −20.7 |
-| $\ce{CH}$ | where a chain branches | −8.0 |
+| $\ce{CH}$ | where a chain branches | −7.9 |
 | $\ce{C}$ | where two branches start | +2.1 |
 
 The −20.7 of the table was fitted by other people, to other molecules too, and it is the slope of our line. And twice −42.2 is −84.4, the two ends.
