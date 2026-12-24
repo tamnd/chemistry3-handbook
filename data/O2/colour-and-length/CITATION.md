@@ -7,6 +7,7 @@ The three dyes for food come from the English Wikipedia: `wikipediatartrazine202
 ## Files
 
 - `extract/bands.csv`: the wavelengths at which each molecule takes the most light.
+- `extract/bands-from-the-bottom.csv`: the second typing of the peaks.
 - `extract/steps.csv`: ours. How far the middle band moves for one more double bond, between neighbours of the first table. `fetch.py --check` works it out again.
 
 | Column | What it holds |
@@ -18,7 +19,7 @@ The three dyes for food come from the English Wikipedia: `wikipediatartrazine202
 
 ## Two typings
 
-`extract/` was typed from the top and `typed-again/` from the bottom. One program made both, and it had seen the first typing, so this check is weaker than two separate readers. No person has compared the tables with the pages yet. `fetch.py` gets the handbook, so that a person can do it.
+The peaks were typed two times: in `extract/bands.csv` from the top, and in `extract/bands-from-the-bottom.csv` from the bottom, with only the names and the peaks. `fetch.py --check` compares them. One program made both, and it had seen the first typing, so this check is weaker than two separate readers. No person has compared the tables with the pages yet. `fetch.py` gets the handbook, so that a person can do it.
 
 ## Uncertainty
 

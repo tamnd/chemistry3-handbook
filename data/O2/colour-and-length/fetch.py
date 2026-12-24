@@ -40,7 +40,7 @@ def sums():
 
 
 def check():
-    first, again = table("extract", "bands"), table("typed-again", "bands")
+    first, again = table("extract", "bands"), table("extract", "bands-from-the-bottom")
     if {k: r["bands_nm"] for k, r in first.items()} != {k: r["bands_nm"] for k, r in again.items()}:
         fault("the two typings differ")
     print(f"bands: {len(first)} rows, typed two times")
