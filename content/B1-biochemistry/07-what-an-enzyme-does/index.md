@@ -13,7 +13,7 @@ Water is there in both cases, and in both cases water is what opens the link. No
 This chapter looks for the answer in five places. First we ask what an enzyme can change at all, and what it can never change. Then we go into its pocket and count what touches what. Then comes the idea that holds the chapter together: a pocket makes a reaction fast when it holds a shape that no bottle contains. After that you watch three side chains open the link in four acts, arrow by arrow. In the end we warm the enzyme and change the pH, and it stops.
 
 ::: figure fig:enz-three-views {fig=b1-07-three-views-brown-apple width=1}
-A cut apple in three views. What you see: the cut turns brown within an hour. What the molecules do: an enzyme with copper in its pocket meets its substrate and oxygen from the air. What one writes: the equation of the first step.
+A cut apple in three views. What you see: the cut turns brown within an hour. What the molecules do: an enzyme with copper in its pocket meets its substrate and oxygen from the air [@wikipediapolyphenoloxidase2026]. What one writes: the equation of the first step.
 :::
 
 ## Goals
