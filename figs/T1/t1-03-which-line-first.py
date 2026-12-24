@@ -35,9 +35,9 @@ def way(c):
     words(c, 0.99, y + 0.6, ["1000 kg", "of milk"])
     words(c, 0.99, y - 0.4, "13 percent")
     words(c, 5.65, y + 0.3, "? kg")
-    words(c, 5.68, y - 0.95, "45 percent")
+    words(c, 5.68, y - 1.3, "45 percent")
     words(c, 9.03, y + 0.3, "? kg")
-    words(c, 9.03, y - 0.95, "96 percent")
+    words(c, 9.03, y - 1.3, "96 percent")
     words(c, 12.75, y + 0.3, "? kg")
     dotted_box(c, 2.12, 1.0, 12.1, 5.45)
     for x, k in zip((2.75, 6.6, 9.95), ("boil", "dry", "mix")):

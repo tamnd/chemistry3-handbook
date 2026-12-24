@@ -1,0 +1,11 @@
+key: epagreatlakes2026
+type: web
+title: "Physical features of the Great Lakes"
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www.epa.gov/greatlakes/physical-features-great-lakes
+accessed: 2026-12-24
+open: true
+note: "The table with the volume and the retention time of each lake was read: Superior 12,100 cubic kilometres and 191 years, Erie 484 cubic kilometres and 2.6 years. The year is the year of reading."
+uses:
+  T1/10: "Volumes and mean times of two lakes."

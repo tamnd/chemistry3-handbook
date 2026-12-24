@@ -34,7 +34,7 @@ In 1929 Hans Bethe published a paper with the title "Termaufspaltung in Kristall
 
 ## Where it goes
 
-Chapter 12 takes moves away and looks at what falls apart. In I2 the gap becomes a color and a magnet, Chapter 8 of that volume puts numbers on $e_\sigma$ and $e_\pi$, and it orders the ligands. The compounds of metals with carbon monoxide and with rings of carbon belong to the volume on metals in organic chemistry, O7. If the metal is heavy, the spin of an electron and its path are coupled, and then the tables of this volume are not enough. I6 has this.
+Chapter 12 takes moves away and looks at what falls apart. In I2 the gap becomes a color and a magnet, Chapter 8 of that volume puts numbers on $e_\sigma$ and $e_\pi$, and it orders the ligands. The compounds of metals with carbon monoxide and with rings of carbon belong to I3, the volume on organometallic chemistry. If the metal is heavy, the spin of an electron and its path are coupled, and then the tables of this volume are not enough. I6 has this.
 
 ## Talk about it
 

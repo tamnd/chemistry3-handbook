@@ -15,7 +15,7 @@ Count the balls that stay at their places, for the ten kinds of moves.
 
 *Turns.* $E$: all 6. $C_3$, about the middle of a face: 0. $C_2'$, about the middle of an edge: 0. $C_4$ and $C_2$, about a corner: 2, the ones on the axis.
 
-*With the centre.* $i$ exchanges opposite balls: 0. $S_6$ and $S_4$ leave none. The mirror $\sigma_\mathrm d$ goes through two balls and between the others: 2. The mirror $\sigma_\mathrm h$ contains four balls: 4.
+*With the centre.* $i$ exchanges opposite balls: 0. $S_6$ leaves none. The mirror $\sigma_\mathrm d$ goes through two balls and between the others: 2. $S_4$ leaves none. The mirror $\sigma_\mathrm h$ contains four balls: 4.
 
 The list is 6, 0, 0, 2, 2, 0, 0, 2, 0, 4. Take it apart. For $\mathrm{A_{1g}}$ add all with their numbers:
 $$ (6 + 6\cdot2 + 3\cdot2 + 6\cdot2 + 3\cdot4)/48 = 48/48 = 1 . $$

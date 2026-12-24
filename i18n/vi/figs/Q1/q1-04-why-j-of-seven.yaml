@@ -1,0 +1,5 @@
+"$\\mathrm{states}$": "số trạng thái"
+"$\\mathrm{one\\ state}\\;(\\mathrm{\\%})$": "một trạng thái, \\%"
+"$\\mathrm{level}\\;(\\mathrm{\\%})$": "cả mức, \\%"
+"$J = 7$": "$J = 7$"
+"Three bar graphs against J from 0 to 24. The number of states grows in a straight line, 1, 3, 5 and so on. The chance of one state falls from 0.9 percent to almost nothing. Their product climbs to 8.3 percent at J = 7 and falls again.": "Ba đồ thị cột theo J từ 0 đến 24. Số trạng thái tăng theo một đường thẳng, 1, 3, 5 và tiếp nữa. Xác suất của một trạng thái giảm từ 0,9 phần trăm xuống gần như bằng không. Tích của chúng đi lên đến 8,3 phần trăm ở J = 7 rồi lại hạ xuống."

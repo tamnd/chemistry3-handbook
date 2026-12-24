@@ -14,7 +14,7 @@ The baker divides the water by the *whole loaf*. The scientist divides it by the
 *The parts.* The loaf has 0.380 kg of water and 0.620 kg of dry bread.
 
 *The dry way.*
-$$ \frac{\qty{0.380}{kg}}{\qty{0.620}{kg}} = 0.613 $$
+$$ \frac{\qty{0.380}{kg}}{\qty{0.620}{kg}} = \qty{0.613}{} $$
 So there are 0.613 kg of water for each kilogram of dry bread, or "61 percent on a dry basis".
 
 *Look back.* With the wet way you can never come to more than 100 percent. With the dry way you can: a slice of melon with 90 percent of water has 9 kg of it for each kilogram of dry melon. That is 900 percent. The 38 percent are our round number for a fresh loaf.
