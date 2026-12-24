@@ -80,7 +80,7 @@ Two electrons are in the orbitals $a$ and $b$. In state I they have opposite spi
 :::
 
 ::: exercise exr:scf-prices-of-water {level=2 kind=data}
-One determinant for water with the set cc-pVTZ has the levels −36.61, −19.30, −15.72 and −13.73 eV, and one far below at −559.33 eV. Light takes electrons out of water at 32.4, 18.72, 14.82 and 12.62 eV [@marie2024] (@fig:scf-ionize-water).
+One determinant for water with the set cc-pVTZ has the levels −36.61, −19.30, −15.72 and −13.73 eV, and one far below at −559.33 eV. Light takes electrons out of water at 32.4, 18.7, 14.8 and 12.6 eV [@marie2024] (@fig:scf-ionize-water).
 
 - *(a)* Compute the four misses in eV and in percent. On which side are they?
 - *(b)* Two errors of the theorem pull against each other. Which one wins in water?
