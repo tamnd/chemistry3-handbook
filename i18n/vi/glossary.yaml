@@ -1470,6 +1470,61 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fast Fourier transform
+    vi: biến đổi Fourier nhanh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: interferogram
+    vi: giao thoa đồ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: interferometer
+    vi: giao thoa kế
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: beam splitter
+    vi: tấm tách chùm
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: path difference
+    vi: hiệu đường đi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: rate of reading
+    vi: nhịp đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: window function
+    vi: hàm cửa sổ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: smoothing
+    vi: làm trơn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: scan (of an instrument)
+    vi: lượt quét
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: burst (of an interferogram)
+    vi: cú vọt
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: stack
     vi: ngăn xếp
     home: F5

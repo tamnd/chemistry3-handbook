@@ -31,10 +31,10 @@ say:
     vi: "Một màu cho một sóng đều. Sóng này không yếu đi."
   two:
     en: "Two colours get out of step and come together again. The record swells and fades."
-    vi: "Hai màu lệch nhịp rồi lại trùng nhịp. Bản ghi mạnh lên rồi yếu đi."
+    vi: "Hai màu lệch nhịp rồi lại cùng nhịp. Bản ghi mạnh lên rồi yếu đi."
   many:
     en: "Many colours agree in the middle only. Away from it they cancel, and the record is nearly flat."
-    vi: "Nhiều màu chỉ trùng nhau ở giữa. Ra xa thì chúng triệt tiêu nhau, và bản ghi gần như phẳng."
+    vi: "Nhiều màu chỉ đồng ý với nhau ở giữa. Ra xa thì chúng triệt tiêu nhau, và bản ghi gần như phẳng."
 checks:
   - in: {mirror: 0, lamp: 3}
     out: {path: 0, swing: 1.0, say: middle}
