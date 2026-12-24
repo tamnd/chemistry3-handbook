@@ -12,7 +12,7 @@ title: Solutions
 :::
 
 ::: answer chk:apt-errors
-1. B: his results 2, 0 and 2 are whole and not negative. A has thirds nowhere and halves in $\mathrm{A_1}$ and $\mathrm{A_2}$, so his number for the mirrors is wrong. C has thirds in all three rows, so his number for the turns is wrong.
+1. B: the results 2, 0 and 2 are whole and not negative. A has thirds nowhere and halves in $\mathrm{A_1}$ and $\mathrm{A_2}$, so the number for the mirrors is wrong. C has thirds in all three rows, so the number for the turns is wrong.
 2. Yes. All four results are a quarter away from a whole number, and a class of water has one move. So one number is wrong by 1. The signs +, +, −, − are those of the column $C_2$. The number for $C_2$ is too large by 1, and the right results are 1, 2, 1 and 2.
 3. The character of $\mathrm{E}$ for a mirror is 0, and the error is multiplied by it.
 4. For instance 9, 0, 3, which gives 3, 0 and 3, or 9, 3, 1, which gives 3, 2 and 2.
@@ -36,7 +36,7 @@ title: Solutions
 1. Six drawings and two things: the red balls are neighbors, or they stand across. The eight turns leave 6 ($E$), 0 (each of the two $C_4$), 2 (the half turn $C_2$ about the middle), 2 (each half turn through two corners) and 2 (each half turn through the middles of two sides). The mean is $(6 + 0 + 2 + 4 + 4)/8 = 2$.
 2. The sum goes over all 24 turns, and there are six turns $C_4$. Each of them leaves one drawing.
 3. One, because each corner can be turned to the top. The turns leave 6, 0, 0, 2 and 2 drawings, and the mean is $(6 + 6\cdot2 + 3\cdot2)/24 = 1$.
-4. A count of things is whole. He should look for a class that he has counted once, and for a drawing that he has missed.
+4. A count of things is whole. Look for a class that was counted once, and for a drawing that was missed.
 :::
 
 ## First steps

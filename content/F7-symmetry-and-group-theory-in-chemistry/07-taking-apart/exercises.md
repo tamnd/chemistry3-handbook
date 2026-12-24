@@ -132,7 +132,7 @@ Six different things go to the six faces of a cube.
 Alfred Werner compared three shapes for six ligands: a flat hexagon, a prism on a triangle, and an octahedron. A program counted the drawings of $\ce{[MA4B2]}$ and $\ce{[MA3B3]}$ that the turns leave.
 
 | Shape | Ligands | drawings | left by the turns |
-| ------------ | ------------ | ---- | ------------------------------------ |
+| ------------ | ------------ | -------- | ------------------------------------ |
 | hexagon, 12 turns | $\ce{MA4B2}$ | 15 | 3 by each of 7 half turns, 0 by all others |
 | hexagon, 12 turns | $\ce{MA3B3}$ | 20 | 2 by each of 2 turns by 120°, 4 by each of 3 half turns |
 | prism, 6 turns | $\ce{MA4B2}$ | 15 | 3 by each of 3 half turns |

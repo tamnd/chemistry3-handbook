@@ -11,7 +11,7 @@ The first difficulty is the size of the classes. Write all six moves of ammonia 
 
 The second one is the word *fraction*. It is tempting to round. Hand out three wrong lists and let them find the wrong number from the fraction, as in @ex:apt-repair-shop. An error is then something to look for and not a shame.
 
-If time is short, take @sec:apt-ones, @sec:apt-shadow, @sec:apt-three-errors, @sec:apt-first-row and @sec:apt-counting. The tables of the square and of the octahedron can be handed out with the tool written beside each row. The lab @lab:apt-colour-an-octahedron fits into one lesson, if the nets are printed before. Its safety box holds for the classroom too. No person has tested the lab yet.
+If time is short, take the mean and the shadows (@sec:apt-shadow), the three errors (@sec:apt-three-errors), the first row in a product (@sec:apt-first-row) and the count of things (@sec:apt-counting). The tables of the square and of the octahedron can be handed out with the tool written beside each row. The lab @lab:apt-colour-an-octahedron fits into one lesson, if the nets are printed before. Its safety box holds for the classroom too. No person has tested the lab yet.
 :::
 
 ## Where the numbers come from
