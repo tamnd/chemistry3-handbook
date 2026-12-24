@@ -91,7 +91,7 @@ The rules of 2005 gave the negative ligands the ending -ido in place of -o [@wik
 Cover the right side of the table and draw first.
 
 | Name | Drawing in words | Formula |
-| --- | --- | --- |
+| ------------------------------------ | ------------------------------------ | -------------------------------- |
 | hexaaquanickel(II) | six water, each with its oxygen; no charge on the ligands, so the ion has 2+ | $\ce{[Ni(H2O)6]^2+}$ |
 | tris(oxalato)ferrate(III) | three oxalate, two oxygen atoms each, six neighbours; $3 - 6 = -3$ | $\ce{[Fe(C2O4)3]^3-}$ |
 | tetraaquadichloridochromium(III) | four water, two chloride; $3 - 2 = +1$; cis or trans is open | $\ce{[CrCl2(H2O)4]+}$ |
