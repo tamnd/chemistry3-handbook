@@ -4,7 +4,7 @@ title: A molecule of four coins
 
 **Not yet tested by a person.** The expected numbers come from a calculation. No person has done this lab yet.
 
-::: lab lab:hbn-four-seats (A molecule of four coins) {kind=activity materials="coin 4 pieces" kit=kitchen}
+::: lab lab:hbn-four-seats (A molecule of four coins) {kind=activity materials="coin 4 pieces" kit=kitchen adult=true}
 
 **The question.** What does the rule "all four or none" do to a binding curve? First a guess. With coins that act each by itself, the taken seats go from a third to two thirds when the pressure rises by a factor of four. With the rule "all or none" they go from ______ to ______.
 

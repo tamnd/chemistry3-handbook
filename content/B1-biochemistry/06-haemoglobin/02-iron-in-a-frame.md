@@ -73,7 +73,7 @@ Look at the red end of @fig:hbn-colour. At 660 nm the form without oxygen takes 
 Dark blood is *not* empty blood. At 5.3 kPa it still has three of four seats taken. You will see this number in the next section.
 
 ::: remark rem:hbn-carbon-monoxide (A gas that takes the same seat)
-Carbon monoxide sits down on the same iron atom and holds on much longer than oxygen does. The seat is then lost for oxygen. This gas has no colour and no smell, so nobody notices it. A fire, a grill or an engine never belongs in a closed room. An alarm for carbon monoxide belongs in a home. If it sounds, or if several people in one room feel ill at once, everybody goes out into the open air at once and calls the emergency number from there. Nobody goes back in without advice [@nhscarbonmonoxide2025].
+Carbon monoxide sits down on the same iron atom and holds on much longer than oxygen does. The seat is then lost for oxygen. This gas has no colour and no smell, so nobody notices it. A fire, a grill or an engine never belongs in a closed room. An alarm for carbon monoxide belongs in a home. If it sounds, or if somebody feels ill in a room and better outside, or several people feel ill at once, everybody goes out into the open air at once and calls the emergency number from there. Nobody goes back in without advice [@nhscarbonmonoxide2025].
 :::
 
 ::: check chk:hbn-iron
