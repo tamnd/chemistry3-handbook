@@ -44,7 +44,7 @@ Hãy đọc phần này trước. Hai mối nguy ở đây là bánh cũ bị ch
 | Giấy và bút chì | một bảng có ba cột: giờ, lát bánh, hộp |
 
 ::: figure fig:mbl-lab-bread-on-the-balance {fig=t1-03-lab-bread-on-the-balance width=1}
-Hai lát bánh. Một lát nằm trên đĩa để ngoài không khí, lát kia trong hộp đậy nắp. Đường nét chấm quanh mỗi lát là đường bao của phép cân bằng.
+Hai lát bánh. Một lát nằm trên đĩa để ngoài không khí, lát kia trong hộp đậy nắp. Vòng nét chấm quanh mỗi lát là ranh giới của phép cân bằng.
 :::
 
 **Bắt đầu vào buổi sáng.**
