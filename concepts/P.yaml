@@ -1526,13 +1526,13 @@
   term:
     en: ortho and para hydrogen
     vi: hydrogen ortho và hydrogen para
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [rigid-rotor, antisymmetry]
 - id: nuclear-spin-isomers
   term:
     en: nuclear spin isomers
     vi: đồng phân spin hạt nhân
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [ortho-and-para-hydrogen]
 - id: einstein-model
   term:
