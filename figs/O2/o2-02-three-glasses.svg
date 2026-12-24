@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="239.12pt" viewBox="0 0 386.72 239.12">
 <!-- figure o2-02-three-glasses from figs/O2/o2-02-three-glasses.py, function three_glasses; fig:add-three-glasses -->
-<metadata id="m3-figure">{"name": "o2-02-three-glasses", "source": "figs/O2/o2-02-three-glasses.py", "function": "three_glasses", "labels": ["fig:add-three-glasses"], "sha256": "611b65f7bb11ad77539b87e0f68d5dbf2b4fd95df77e9c267ca54362d4fbbca1", "kind": "particles", "alt": "Three glasses with a hundred dots each. Methanal: a hundred full dots, and the words 1 in 2,000 has C=O. Ethanal: 55 full dots and 45 open rings, spread evenly. Acetone: a hundred open rings, and the words 1 in 500 is a hydrate. A key says that a full dot is a hydrate and a ring is a molecule with C=O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-three-glasses", "source": "figs/O2/o2-02-three-glasses.py", "function": "three_glasses", "labels": ["fig:add-three-glasses"], "sha256": "7bc62421685c1438ede6a5f311b0be1cc7ee1450106ffa0e27cbb3b13ced1e12", "kind": "particles", "alt": "Three glasses with a hundred dots each. Methanal: a hundred full dots, and the words 1 in 2,000 has C=O. Ethanal: 55 full dots and 45 open rings, spread evenly. Acetone: a hundred open rings, and the words 1 in 500 is a hydrate. A key says that a full dot is a hydrate and a ring is a molecule with C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

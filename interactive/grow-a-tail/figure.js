@@ -71,7 +71,7 @@ chbFigure("grow-a-tail", (function () {
       [0, 20, 40].forEach(function (h) { out.push(line("axis", X0 - 4, Y(h), X0, Y(h)), text("num", X0 - 7, Y(h) + 3.5, h, "end")); });
       [-4, -2, 0, 2, 4, 6, 8, 10, 12].forEach(function (s) { out.push(line("axis", X(s), Y0, X(s), Y0 + 4), text("num", X(s), Y0 + 16, s < 0 ? "−" + -s : s)); });
       out.push(line("axis", X0, Y0, X1, Y0), line("axis", X0, Y0, X0, Y1 - 4));
-      out.push(text("lab", X0 - 22, 16, vi ? "tín hiệu" : "signal", "start"), text("lab", X1, 40, (vi ? "chiều cao " : "height ") + t.num(m.height, 1), "end"));
+      out.push(text("lab", X0 - 22, 16, vi ? "tín hiệu" : "signal", "start"), text("lab", X1, 40, (vi ? "độ cao " : "height ") + t.num(m.height, 1), "end"));
       out.push(text("lab", X1, 58, (vi ? "độ bất đối xứng " : "asymmetry ") + t.num(m.asym, 2), "end"), text("lab", X1, 76, (vi ? "diện tích " : "area ") + "100", "end"));
       out.push(text("lab", (X0 + X1) / 2, Y0 + 36, vi ? "thời gian, tính theo σ" : "time, in σ"));
       return out.join("");

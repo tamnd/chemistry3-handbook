@@ -1,0 +1,12 @@
+key: pdb4cha
+type: dataset
+authors: [H. Tsukada, D. M. Blow]
+title: "4CHA: Structure of alpha-chymotrypsin refined at 1.68 angstrom resolution"
+publisher: Protein Data Bank
+year: 1985
+url: https://www.rcsb.org/structure/4CHA
+accessed: 2026-12-24
+open: true
+note: "The paper is J. Mol. Biol. 184 (1985) 703 and was not read. The places of serine 195, histidine 57 and aspartate 102 are from the file. CC0."
+uses:
+  O2/14: "The three side chains at their true places."

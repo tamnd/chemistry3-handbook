@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-11-signs-it-refuses from figs/F5/f5-11-reading.py, function refuses; fig:gph-refuses -->
-<metadata id="m3-figure">{"name": "f5-11-signs-it-refuses", "source": "figs/F5/f5-11-reading.py", "function": "refuses", "labels": ["fig:gph-refuses"], "sha256": "03eb6462a596ccdc4c583391f26be93bed7c1167a1227883d7474f01c246a316", "kind": "drawing", "alt": "The line CC[OH2+] in eight boxes. The first two have a blue ground, and the finger stands under the square bracket at place 3. Below is the answer of the program: position 3, found a square bracket; this reader has no square brackets, so it reads no charges and no hands."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-signs-it-refuses", "source": "figs/F5/f5-11-reading.py", "function": "refuses", "labels": ["fig:gph-refuses"], "sha256": "8b34dec566d0753625e43b93951bb7f455b6eff5b485195e7e851b71f823d848", "kind": "drawing", "alt": "The line CC[OH2+] in eight boxes. The first two have a blue ground, and the finger stands under the square bracket at place 3. Below is the answer of the program: position 3, found a square bracket; this reader has no square brackets, so it reads no charges and no hands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

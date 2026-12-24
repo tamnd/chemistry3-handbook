@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-09-share-from-a-cation from figs/O1/o1-09-share-from-a-cation.py, function shares; fig:eli-share-cation -->
-<metadata id="m3-figure">{"name": "o1-09-share-from-a-cation", "source": "figs/O1/o1-09-share-from-a-cation.py", "function": "shares", "labels": ["fig:eli-share-cation"], "sha256": "56b2d65e23daf6ee0a4f271671bbbb03fc02ab3df89be1b6aededcf7d746ff4e", "kind": "graph", "alt": "Bars for the share of alkene. Left, the same cation with three methyl groups: 36.3 percent from the chloride and 35.7 from the sulfur ion. Right, three bromides: 2-bromopropane with 6 hydrogen atoms 4.6, 2-bromobutane with 5 hydrogen atoms 8.5, 3-bromopentane with 4 hydrogen atoms 15.1."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-share-from-a-cation", "source": "figs/O1/o1-09-share-from-a-cation.py", "function": "shares", "labels": ["fig:eli-share-cation"], "sha256": "47e662dbddb0d9a827ed68d15565854f90b2f4eb0dc427ed424bf1fac8bb493a", "kind": "graph", "alt": "Bars for the share of alkene. Left, the same cation with three methyl groups: 36.3 percent from the chloride and 35.7 from the sulfur ion. Right, three bromides: 2-bromopropane with 6 hydrogen atoms 4.6, 2-bromobutane with 5 hydrogen atoms 8.5, 3-bromopentane with 4 hydrogen atoms 15.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-08-check-tolerance from figs/F5/f5-08-choose.py, function check_tolerance; fig:mny-check-tolerance -->
-<metadata id="m3-figure">{"name": "f5-08-check-tolerance", "source": "figs/F5/f5-08-choose.py", "function": "check_tolerance", "labels": ["fig:mny-check-tolerance"], "sha256": "6e970cbfeeaaf17445a8b17cb665723537034930e7d22eac76ed7275bc155466", "kind": "graph", "alt": "For the check. Three runs P, Q and R, with powers of ten on both axes. P has 102 steps and an error of 0.8 percent, Q has 285 steps and 0.1 percent, R has 867 steps and 0.011 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-check-tolerance", "source": "figs/F5/f5-08-choose.py", "function": "check_tolerance", "labels": ["fig:mny-check-tolerance"], "sha256": "403dc50c54536275bb8d8340bc37b4fb83419c1efb8e8b9c8cdb0238290ee182", "kind": "graph", "alt": "For the check. Three runs P, Q and R, with powers of ten on both axes. P has 102 steps and an error of 0.8 percent, Q has 285 steps and 0.1 percent, R has 867 steps and 0.011 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

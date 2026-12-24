@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure o1-08-error-either-or from figs/O1/o1-08-error-either-or.py, function either_or; fig:sub-either-or -->
-<metadata id="m3-figure">{"name": "o1-08-error-either-or", "source": "figs/O1/o1-08-error-either-or.py", "function": "either_or", "labels": ["fig:sub-either-or"], "sha256": "5eafab739cec625ce1884d2591e4edde709722fb3480f2ee0f7affca3c13bf02", "kind": "drawing", "alt": "Left, crossed out: a chest with two drawers with the names SN2 and SN1, and 2-bromopropane has to go into one of them. Right: a line of bars for 2-bromopropane at four amounts of base; the part of SN2 with the base grows from 17 percent at 0.01 mol/L through 50 and 67 to 95 percent at 1 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-error-either-or", "source": "figs/O1/o1-08-error-either-or.py", "function": "either_or", "labels": ["fig:sub-either-or"], "sha256": "437e543f2763fd16514a706778a5cd725e2091877afdaea6925f87fb8c1a57be", "kind": "drawing", "alt": "Left, crossed out: a chest with two drawers with the names SN2 and SN1, and 2-bromopropane has to go into one of them. Right: a line of bars for 2-bromopropane at four amounts of base; the part of SN2 with the base grows from 17 percent at 0.01 mol/L through 50 and 67 to 95 percent at 1 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
