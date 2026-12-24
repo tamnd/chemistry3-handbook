@@ -23,7 +23,7 @@ If the theory were perfect, $E'$ would be $E^\circ$ in each row. No theory is pe
 What is left of the voltage at 25 °C, against the molality, with three theories. Without a cloud the rest is steep and bent at the left edge. With the limiting law it is nearly a line there. With a size of 0.50 nm it is nearly level. All three run to one point. The lines only lead the eye. They are computed for ions of 0.60 nm. Data from [@bates1954].
 :::
 
-Look at the upper row of dots. It is the voltage with only the amount taken out. It drops with the root of $m$, and a root is steepest where we want to stop. Nobody can draw a line through that. The limiting law takes the root out, and what remains is a gentle slope.
+Look at the upper row of dots. It is the voltage with only the amount taken out. It climbs with the root of $m$, and a root is steepest at the left edge, where we want to go. Nobody can draw a line through that. The limiting law takes the root out, and what remains is a gentle slope.
 
 ::: derivation der:nst-why-a-line (Why the rest is a line) {lean="none: the first terms of a series"}
 *The question.* Take the limiting law as theory. Which shape has the rest at small $m$?
@@ -101,6 +101,6 @@ From 0 to 90 °C the coefficient falls from 0.807 to 0.765. Hot acid has a *stro
 ::: check chk:the-step-in-reverse
 1. In @fig:nst-line-to-zero the dots of the size 0.50 nm go down a little at the right side. Is the true size larger or smaller than 0.50 nm?
 2. A student takes $E^\circ$ from one cell with 0.1 mol/kg and the limiting law. What does the student get, and why is it too small?
-3. Somebody weighs the acid wrongly, 1 percent too much in each cell. By how much is $E^\circ$ wrong? Does a line through more rows help?
+3. In each cell there is 1 percent less acid than the notebook says. By how much is $E^\circ$ wrong? Does a line through more rows help?
 4. Which one of the three quantities $E$, $E^\circ$ and $\gamma_\pm$ needs no theory of the cloud?
 :::

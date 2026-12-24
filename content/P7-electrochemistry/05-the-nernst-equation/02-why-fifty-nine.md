@@ -8,7 +8,7 @@ title: Why fifty-nine?
 
 Look at the factor in the law. There is no silver in it, no water and no concentration:
 $$ \frac{RT}{F} = \frac{\qty{8.314}{J/(K mol)} \times \qty{298.15}{K}}{\qty{96485}{C/mol}} = \qty{25.69}{mV}. $$
-Divide $R$ and $F$ by the number of Avogadro, and it is $k_\mathrm{B}T/e$: the mean energy of heat for a particle, divided by the charge of an electron. It is the voltage that can push a single charge as strongly as heat does. We met it in the ion cloud, in @eq:com-chance, and in the double layer (@law:lay-flat-cloud).
+Divide $R$ and $F$ by the number of Avogadro, and it is $k_\mathrm{B}T/e$: the usual size of the energy of heat for one particle, divided by the charge of an electron. It is the voltage that can push a single charge as strongly as heat does. We met it in the ion cloud, in @eq:com-chance, and in the double layer (@law:lay-flat-cloud).
 
 ::: figure fig:nst-heat-against-volts {fig=p7-05-heat-against-volts width=1}
 How many single charges climb a step in the potential by their heat. At 25.7 mV it is one of 2.7. At 59.2 mV it is one of ten. Computed for 25 °C.
@@ -37,7 +37,7 @@ It is too small by 1.7 mV. You know why: the ions in the thicker acid have a den
 The factor of ten against the temperature. Open circles: half of the difference between two rows of the table. Full dots: the same after the cloud is taken out. The line is $\frac{RT}{F}\ln10$, with nothing fitted. Data from [@bates1954].
 :::
 
-The dots do not leave the line by more than 0.05 mV, over 90 degrees. Do not be too impressed. The authors smoothed their table, and they did it with this same law and a cloud of the same kind. So the dots show that table and law fit together. They are not eleven free witnesses. The authors measured 34 cells a second time, and the mean difference from the first time was 0.18 mV [@bates1954].
+The dots do not leave the line by more than 0.06 mV, over 90 degrees. Do not be too impressed. The authors smoothed their table, and they did it with this same law and a cloud of the same kind. So the dots show that table and law fit together. They are not eleven free witnesses. The authors measured 34 cells a second time, and the mean difference from the first time was 0.18 mV [@bates1954].
 
 The size of 0.50 nm matters little here. With 0.40 or 0.60 nm the values at 25 °C are 59.24 and 59.11 mV.
 

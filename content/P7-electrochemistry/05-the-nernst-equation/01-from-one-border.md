@@ -74,7 +74,7 @@ Four borders and who crosses them. The law is the same in each row. What stands 
 ::: example ex:nst-three-electrodes (Three electrodes at 25 °C)
 *Silver in silver ions with $a = 0.010$.* The strip is at $0.799 + 0.0592 \times \lg 0.010 = 0.799 - 0.118 = \qty{0.681}{V}$.
 
-*Platinum in water with ten $\ce{Fe^3+}$ for each $\ce{Fe^2+}$.* $0.769 + 0.0592 = \qty{0.829}{V}$. Both irons can be rare. Their ratio counts.
+*Platinum in water with ten $\ce{Fe^3+}$ for each $\ce{Fe^2+}$.* $0.770 + 0.059 = \qty{0.829}{V}$. Both irons can be rare. Their ratio counts.
 
 *Platinum with hydrogen of 1 bar at pH 7.* $0 + 0.0592 \times (-7) = \qty{-0.414}{V}$. "Zero volts for hydrogen" belongs to pH 0.
 :::

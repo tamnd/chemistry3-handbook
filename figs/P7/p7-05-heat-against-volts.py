@@ -24,4 +24,5 @@ def climb(c):
         if v < 100:
             say(c, f(v, y + 0.03), words, pos="right", gap=5)
         else:
+            c.segment(f(v - 10, y + 0.17), f(v, y + 0.03), width=0.7, color="muted")
             say(c, f(v - 10, y + 0.22), words, pos="center", gap=0)

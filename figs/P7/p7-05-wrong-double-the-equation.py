@@ -22,7 +22,7 @@ def double(c):
         c.label((x + 3.15, 5.3), line, pos="center")
         c.text((x + 3.15, 4.0), STRUT + last)
     c.segment((1.3, 4.65), (5.4, 5.95), width=1.6, color="#B3261E", layer=MARK)
-    c.text((6.73, 2.6), STRUT + "What decides is the charge that crosses in one step:")
+    c.text((6.73, 2.6), STRUT + "For a metal and its ion, the charge of one ion decides:")
     ion(c, 2.0, 1.3, 1, r=0.3)
     say(c, (2.4, 1.3), "one charge: 59 mV", gap=2)
     c.circle((8.0, 1.3), 0.4, color="#BE123C", width=0.8, fill="#BE123C", layer=MARK)

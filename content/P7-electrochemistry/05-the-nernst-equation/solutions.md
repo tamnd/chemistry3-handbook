@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:the-step-in-reverse
 1. Larger. The rest falls below $E^\circ$, so the theory took too much for the cloud. A larger size takes less.
 2. $\qty{214.9}{mV}$, too small by 7.4 mV. The limiting law makes the cloud too strong at 0.1 mol/kg.
-3. $E^\circ$ is 0.51 mV too high. A line does not help, because each row is shifted by the same amount. The rows agree with each other, and all are wrong together.
+3. $E^\circ$ comes out 0.51 mV too high: less acid gives a larger voltage, and the notebook does not know why. A line does not help, because each row is shifted by the same amount. The rows agree with each other, and all are wrong together.
 4. $E$. The meter shows it. $E^\circ$ needs a theory at the last step to zero, and $\gamma_\pm$ needs $E^\circ$.
 :::
 

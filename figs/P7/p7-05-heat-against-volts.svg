@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-05-heat-against-volts from figs/P7/p7-05-heat-against-volts.py, function climb; fig:nst-heat-against-volts -->
-<metadata id="m3-figure">{"name": "p7-05-heat-against-volts", "source": "figs/P7/p7-05-heat-against-volts.py", "function": "climb", "labels": ["fig:nst-heat-against-volts"], "sha256": "74f7c9f45aa3e9a2f070ade4c5e2d31b48099cfe20480ee4f633836f343d47ed", "kind": "graph", "alt": "A falling curve: the part of single charges that climb a step, against the height of the step from 0 to 130 millivolts. It starts at 1. Dots mark 1 of 2.7 at 25.7 millivolts, 1 of 10 at 59.2 and 1 of 100 at 118."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-heat-against-volts", "source": "figs/P7/p7-05-heat-against-volts.py", "function": "climb", "labels": ["fig:nst-heat-against-volts"], "sha256": "426c727966603263dfd3dca0f7adffe244bb76ca614fb2bff0a404a004762f7b", "kind": "graph", "alt": "A falling curve: the part of single charges that climb a step, against the height of the step from 0 to 130 millivolts. It starts at 1. Dots mark 1 of 2.7 at 25.7 millivolts, 1 of 10 at 59.2 and 1 of 100 at 118."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,6 +132,7 @@
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 106.56 -144.77 L 106.56 -100.49 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 181.02 -144.77 L 181.02 -132.72 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 312.67 -144.77 L 312.67 -143.55 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 290.41 -123.11 L 312.67 -139.95 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 49.35 -146.24 L 49.35 -143.26 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 105 -146.24 L 105 -143.26 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 160.64 -146.24 L 160.64 -143.26 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
