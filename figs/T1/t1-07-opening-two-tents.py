@@ -10,7 +10,7 @@ from chb.figlib import FULL, figure
 
 H = 3.3
 COLOURS = "real"
-SCENES = (("a warm evening, 20 °C", "#FBE3C2", "#7FA65A", "#C2572B", 1.0, "#2F6FD0"), ("a cold morning, 0 °C", "#C9D8E8", "#EEF3F8", "#3E6E9E", 0.42, "#E8A020"))
+SCENES = (("a warm evening, 20 °C", "#FBE3C2", "#7FA65A", "#C2572B", 1.0, "#2F6FD0"), ("a cold morning, −10 °C", "#C9D8E8", "#EEF3F8", "#3E6E9E", 0.42, "#E8A020"))
 
 
 def tongue(c, x, y, s, colour):
@@ -21,7 +21,7 @@ def tongue(c, x, y, s, colour):
 
 
 @figure("t1-07-opening-two-tents", size=(FULL, H), kind="drawing",
-        alt="Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 0 degrees Celsius with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove.")
+        alt="Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 10 degrees Celsius below zero with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove.")
 def way(c):
     page(c, FULL, H)
     luck = random.Random(4)

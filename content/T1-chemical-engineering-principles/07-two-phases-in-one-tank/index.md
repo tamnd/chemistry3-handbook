@@ -6,7 +6,7 @@ title: Two Phases in One Tank
 One stove, two journeys. On the left a summer evening, on the right a winter morning. The stove stands in the open, away from the tents. This is a drawing.
 :::
 
-In August you cook soup in front of your tent, and the stove hisses until the soup is ready. You take the same cartridge along in January. It is half full, and you can feel the liquid move inside. On the first morning the flame is small and yellow. Then it dies. The next cartridge in your bag is half full too. It weighs the same, and with it the stove burns (@fig:fls-opening-two-tents).
+In August you cook soup in front of your tent, and the stove hisses until the soup is ready. You take the same cartridge along in January. It is half full, and you can feel the liquid move inside. On the first morning it is −10 °C, and the flame is small and yellow. Then it dies. The next cartridge in your bag is half full too. It weighs the same, and with it the stove burns (@fig:fls-opening-two-tents).
 
 What is wrong with the first gas? It is not frozen. It has not leaked. There is as much of it as in the other one. And yet it does not want to come out.
 

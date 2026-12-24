@@ -19,7 +19,7 @@ Our round numbers: 100 mol/s of half propane and half butane go into a tank at 2
 Draw the line round the tank. Stream 1 is the feed, stream 2 the vapour, stream 3 the liquid. Nothing reacts, and nothing inside changes. So each substance has a balance, and with $\beta = \dot n_2/\dot n_1$ for the share that is vapour, it reads for one mole of feed
 $$ z_\mathrm{J} = \beta\,y_\mathrm{J} + (1 - \beta)\,x_\mathrm{J} . $$ {#eq:fls-balance}
 
-What is unknown? The two shares in the vapour, the two shares in the liquid, and $\beta$. That makes five locks (@fig:fls-locks-of-the-split). Count the keys: two balances. That is not enough. The shares in each stream add up to 1. That makes two more, but one of the five is then no news, because the two balances add up to the sum of all. So three keys of this kind for five locks.
+What is unknown? The two shares in the vapour, the two shares in the liquid, and $\beta$. That makes five locks (@fig:fls-locks-of-the-split). Count the keys: two balances. That is not enough. The shares in each stream add up to 1. That makes two more, but one of the four is then no news, because the two balances add up to the sum of all. So three keys of this kind for five locks.
 
 ::: figure fig:fls-locks-of-the-split {fig=t1-07-locks-of-the-split width=1}
 Five locks. The balances and the sums open three of them. The last two keys are the ratios $K$: they come from a table of measurements, and no balance can replace them.
@@ -58,14 +58,14 @@ The left side falls from left to right, without any hill or valley. That is wort
 *The ratios,* from @eq:fls-k-line: $K = 8.36/4.2 = 1.990$ for propane and $K = 2.08/4.2 = 0.495$ for butane.
 
 *First guess,* $\beta = 0.50$. The left side is
-$$ \frac{0.50 \times 0.990}{1 + 0.50 \times 0.990} + \frac{0.50 \times (-0.505)}{1 - 0.50 \times 0.505} = 0.331 - 0.338 = -0.007 . $$
+$$ \frac{0.50 \times 0.990}{1 + 0.50 \times 0.990} + \frac{0.50 \times (-0.505)}{1 - 0.50 \times 0.505} = 0.3312 - 0.3376 = -0.0064 . $$
 Too much vapour, but only a little.
 
-*Next guesses.* At 0.40 it is $+0.038$. So the answer lies between, and much nearer to 0.50. The line between the two guesses crosses zero at 0.486. There the left side is zero to three digits. So 48.6 percent of the feed is vapour.
+*Next guesses.* At 0.40 it is $+0.0385$. So the answer lies between, and much nearer to 0.50. The line between the two guesses crosses zero at 0.486. There the left side is zero to three digits. So 48.6 percent of the feed is vapour.
 
 *The streams,* from @eq:fls-x-and-y: the liquid has $x = 0.50/(1 + 0.486 \times 0.990) = 0.34$ of propane, and the vapour $1.990 \times 0.338 = 0.67$.
 
-*The check.* Propane comes in with 50 mol/s. The vapour takes $48.6 \times 0.672 = 32.6$ mol/s, and the liquid $51.4 \times 0.338 = 17.4$. That is 50.0.
+*The check.* Propane comes in with 50 mol/s. The vapour takes $48.58 \times 0.672 = 32.6$ mol/s, and the liquid $51.42 \times 0.338 = 17.4$. That is 50.0.
 
 *Look back.* It is the point of @fig:fls-read-the-lens again. For two substances the lens and the equation say the same. The lens is quicker, and the equation works for fifty.
 :::

@@ -28,7 +28,7 @@ Only 3.6 percent. Is the trick worth it, then? The brine is still 70 °C warm. S
 Three tanks with falling pressure, for 1000 kg of sea water. Our sum with the numbers of pure water. The steam goes off at the top, and the brine gets colder and saltier from tank to tank.
 :::
 
-What is $K$ for the salt here? In the steam there is none of it. So $K = 0$, and the equation of the split still has an answer. One of the two substances does not take part in the vapour at all, and the split is as clean as it can be.
+What is $K$ for the salt here? In the steam there is none of it. So $K = 0$, and the equation of the split still has an answer. (The theorem asks for ratios above zero. With $K = 0$ only $\beta = 1$ is not allowed, and that is right, because the salt cannot leave as vapour.) One of the two substances does not take part in the vapour at all, and the split is as clean as it can be.
 
 ## Sea water that freezes {#sec:fls-sea-ice}
 
@@ -71,10 +71,10 @@ One tank makes 67 percent propane out of 50. Not bad, and not pure. What if you 
 Three tanks, each colder than the one before, at one pressure. The dashed arrows are an idea: send each liquid back to the tank before it.
 :::
 
-What would you do with the three liquids? You would not throw them away. The liquid of the third tank has 72 percent propane, more than the *feed* of the second. So send it back there. If each tank gets the liquid of the tank above it, nothing is wasted any more, and you can use as many tanks as you like. Stack them on top of each other, and the vapour rises while the liquid runs down. That is a *column*. Volume T2 begins with this thought.
+What would you do with the three liquids? You would not throw them away. The liquid of the third tank has 72 percent propane, more than the *feed* of the second. So send it back there. If each tank gets the liquid of the tank above it, much less is wasted, and you can use as many tanks as you like. Stack them on top of each other, and the vapour rises while the liquid runs down. That is a *column*. Volume T2 begins with this thought.
 
 ::: note {for=history}
-**The first wash of air.** Air is a mixture of oxygen and nitrogen, and it splits like propane and butane, only much colder. Around 1900 Carl von Linde could make air liquid. Then he let it boil and sent the vapour up against liquid that ran down. The process was patented in 1902, and in 1903 a large plant began to work at Höllriegelskreuth near Munich [@wikipedialinde2026]. Much of the oxygen went to people who cut and welded steel.
+**The first wash of air.** Air is a mixture of oxygen and nitrogen, and it splits like propane and butane, only much colder. Around 1900 Carl von Linde could make air liquid. Then he let it boil and sent the vapour up against liquid that ran down. The process was patented in 1902, and in 1903 a large plant began to work at Höllriegelskreuth near Munich [@wikipedialinde2026].
 :::
 
 ::: figure fig:fls-history-first-wash-of-air {fig=t1-07-history-first-wash-of-air width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-07-opening-two-tents from figs/T1/t1-07-opening-two-tents.py, function way; fig:fls-opening-two-tents -->
-<metadata id="m3-figure">{"name": "t1-07-opening-two-tents", "source": "figs/T1/t1-07-opening-two-tents.py", "function": "way", "labels": ["fig:fls-opening-two-tents"], "sha256": "ad0f1750c5a45b6270b80e1399943d49c25eff2ec66a81cccd06fcce0c4cc2a1", "kind": "drawing", "alt": "Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 0 degrees Celsius with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove."}</metadata>
+<metadata id="m3-figure">{"name": "t1-07-opening-two-tents", "source": "figs/T1/t1-07-opening-two-tents.py", "function": "way", "labels": ["fig:fls-opening-two-tents"], "sha256": "c9f75e6eeb1d48c7381b8074cb78402d407b14fc8db2d518c5a97fb2625d4ca5", "kind": "drawing", "alt": "Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 10 degrees Celsius below zero with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,6 +57,12 @@
 </g>
 <g id="glyph-0-17">
 <path d="M 2.98 -0.45 C 3.03 -0.48 3.11 -0.5 3.12 -0.44 C 3.14 -0.22 3.22 0.09 3.22 0.09 C 3.28 0.11 3.33 0.11 3.39 0.09 C 3.58 -0.08 3.89 -0.2 4.44 -0.27 C 4.5 -0.33 4.5 -0.45 4.44 -0.52 C 3.88 -0.55 3.8 -0.72 3.8 -1.16 L 3.8 -5.2 C 3.8 -5.8 3.83 -6.16 3.83 -6.16 C 3.83 -6.22 3.8 -6.23 3.7 -6.23 C 3.48 -6.16 2.81 -6.03 2.45 -6 C 2.44 -5.92 2.45 -5.78 2.52 -5.73 C 2.53 -5.73 2.56 -5.73 2.59 -5.73 C 2.98 -5.7 3.08 -5.7 3.08 -5 L 3.08 -3.86 C 3.08 -3.8 3.06 -3.77 3 -3.77 C 2.97 -3.77 2.59 -3.92 2.31 -3.92 C 1.72 -3.92 1.33 -3.73 0.97 -3.39 C 0.58 -3 0.34 -2.47 0.34 -1.81 C 0.34 -0.72 0.91 0.09 1.88 0.09 C 2.22 0.09 2.55 -0.09 2.98 -0.45 Z M 3.08 -1.11 C 3.08 -0.94 3.06 -0.86 2.94 -0.77 C 2.61 -0.47 2.33 -0.33 2.09 -0.33 C 1.62 -0.33 1.12 -0.86 1.12 -1.97 C 1.12 -2.62 1.25 -2.97 1.38 -3.16 C 1.66 -3.58 2.03 -3.61 2.2 -3.61 C 2.53 -3.61 2.75 -3.5 2.94 -3.28 C 3.06 -3.14 3.08 -3.08 3.08 -2.81 Z M 3.08 -1.11 "/>
+</g>
+<g id="glyph-0-18">
+<path d="M 4.14 -2.02 C 4.25 -2.02 4.38 -2.22 4.38 -2.31 C 4.38 -2.39 4.34 -2.47 4.25 -2.47 L 0.77 -2.47 C 0.66 -2.47 0.53 -2.3 0.53 -2.16 C 0.53 -2.09 0.59 -2.02 0.67 -2.02 Z M 4.14 -2.02 "/>
+</g>
+<g id="glyph-0-19">
+<path d="M 2.58 -1.09 L 2.58 -4.19 C 2.58 -4.73 2.58 -5.27 2.59 -5.39 C 2.59 -5.44 2.58 -5.44 2.55 -5.44 C 2.06 -5.12 1.58 -4.91 0.8 -4.55 C 0.81 -4.44 0.84 -4.36 0.92 -4.3 C 1.34 -4.47 1.53 -4.52 1.7 -4.52 C 1.86 -4.52 1.89 -4.31 1.89 -4 L 1.89 -1.09 C 1.89 -0.34 1.64 -0.3 1.02 -0.28 C 0.97 -0.22 0.97 -0.03 1.02 0.02 C 1.45 0.02 1.78 0 2.27 0 C 2.69 0 2.91 0.02 3.36 0.02 C 3.41 -0.03 3.41 -0.22 3.36 -0.28 C 2.72 -0.3 2.58 -0.34 2.58 -1.09 Z M 2.58 -1.09 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -174,29 +180,31 @@
 <use xlink:href="#glyph-0-13" x="129.285" y="220.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="241.016" y="220.526"/>
+<use xlink:href="#glyph-0-0" x="236.484" y="220.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="247.331" y="220.526"/>
-<use xlink:href="#glyph-0-15" x="251.153" y="220.526"/>
-<use xlink:href="#glyph-0-16" x="255.654" y="220.526"/>
-<use xlink:href="#glyph-0-17" x="258.012" y="220.526"/>
+<use xlink:href="#glyph-0-14" x="242.798" y="220.526"/>
+<use xlink:href="#glyph-0-15" x="246.62" y="220.526"/>
+<use xlink:href="#glyph-0-16" x="251.122" y="220.526"/>
+<use xlink:href="#glyph-0-17" x="253.479" y="220.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="264.764" y="220.526"/>
-<use xlink:href="#glyph-0-15" x="271.819" y="220.526"/>
-<use xlink:href="#glyph-0-2" x="276.32" y="220.526"/>
-<use xlink:href="#glyph-0-6" x="279.643" y="220.526"/>
-<use xlink:href="#glyph-0-7" x="284.483" y="220.526"/>
-<use xlink:href="#glyph-0-6" x="286.903" y="220.526"/>
-<use xlink:href="#glyph-0-8" x="291.744" y="220.526"/>
-<use xlink:href="#glyph-0-9" x="296.209" y="220.526"/>
+<use xlink:href="#glyph-0-3" x="260.231" y="220.526"/>
+<use xlink:href="#glyph-0-15" x="267.287" y="220.526"/>
+<use xlink:href="#glyph-0-2" x="271.788" y="220.526"/>
+<use xlink:href="#glyph-0-6" x="275.11" y="220.526"/>
+<use xlink:href="#glyph-0-7" x="279.951" y="220.526"/>
+<use xlink:href="#glyph-0-6" x="282.371" y="220.526"/>
+<use xlink:href="#glyph-0-8" x="287.211" y="220.526"/>
+<use xlink:href="#glyph-0-9" x="291.677" y="220.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="300.407" y="220.526"/>
+<use xlink:href="#glyph-0-18" x="295.874" y="220.526"/>
+<use xlink:href="#glyph-0-19" x="300.786" y="220.526"/>
+<use xlink:href="#glyph-0-11" x="304.939" y="220.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="306.792" y="220.526"/>
-<use xlink:href="#glyph-0-13" x="309.177" y="220.526"/>
+<use xlink:href="#glyph-0-12" x="311.325" y="220.526"/>
+<use xlink:href="#glyph-0-13" x="313.709" y="220.526"/>
 </g>
 </svg>

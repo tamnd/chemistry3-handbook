@@ -22,7 +22,7 @@ In this chapter the lens is drawn at a fixed *temperature*, so the liquid is on 
 
 ## Where it goes
 
-Chapter 8 asks what this chapter has only touched: where the heat for the vapour comes from. Chapter 11 solves the split for a whole plant, again with guesses that get better. Volume P3 explains the straight line and the bent one. Volume T2 stacks the tanks into a column, and Volume E1 looks at the ice of the sea from above.
+Chapter 8 asks what this chapter has only touched: where the heat for the vapour comes from. Chapter 11 solves the split for a whole plant, again with guesses that get better. Volume P3 explains the straight line and the bent one. Volume T2 stacks the tanks into a column, and Volume E8 looks at the ice of the sea from above.
 
 ## Other books
 

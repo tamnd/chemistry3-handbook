@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:fls-lens
-1. Point 1 lies near the upper line, so its tank is almost all liquid. Point 2 is in the middle and has two layers of the same size. Point 3 lies near the lower line: almost all vapour.
+1. Point 1 lies near the upper line, so its tank is almost all liquid: B. Point 2 is in the middle and has two layers of the same size: C. Point 3 lies near the lower line, almost all vapour: A.
 2. At $0.30 \times 8.36 + 0.70 \times 2.08 = 3.96$ bar.
 3. Both ends of the line move to the left. So the liquid gets poorer in propane, *and* the vapour does, too. This sounds impossible. But the vapour becomes more, and it has more propane than the liquid.
 4. He took the mean as if both layers were of the same size. Each layer counts with its share: $0.486 \times 67.2 + 0.514 \times 33.8 = 50$.

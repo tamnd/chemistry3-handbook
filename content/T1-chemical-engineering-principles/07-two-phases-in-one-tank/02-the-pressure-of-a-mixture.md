@@ -9,7 +9,7 @@ Pure propane has 8.36 bar at 20 °C, and pure butane has 2.08 bar. What does a g
 In 1900 Jan von Zawidzki measured the pressure above mixtures of two liquids, with great care, for one pair after another [@zawidzki1900]. One pair was dibromopropane and dibromoethane, two molecules that are almost twins. @fig:fls-straight-line-of-pressure has his points.
 
 ::: figure fig:fls-straight-line-of-pressure {fig=t1-07-straight-line-of-pressure width=1}
-The pressure above seventeen mixtures at 85.05 °C, measured in 1900, and the straight line between the two pure liquids. No point is more than 1.1 mmHg away from the line.
+The pressure above seventeen mixtures at 85.05 °C, measured in 1900, and the straight line between the two pure liquids. No point is more than 1.2 mmHg away from the line.
 :::
 
 It is the middle. More than that, each mixture lies where the *line* says. A mixture with a quarter of one liquid has gone a quarter of the way. The largest miss is 0.8 percent.
@@ -70,7 +70,7 @@ The vapour has $0.30 \times 4.74/2.14 = 0.66$ of propane. Two of three molecules
 The pressure at 0 °C while a cartridge empties. The line is for tiny steps, and the dots are the six large steps of the paper lab. Below the dashed line no gas comes out at the sea.
 :::
 
-And the mystery of the two cartridges is solved, too. Both were half full, and both weighed the same. But the first one had been *used* in summer: its propane was gone. The other one had been filled with another mixture. A scale cannot see the difference, and a gauge can.
+And the mystery of the two cartridges is solved, too. Both were half full, and both weighed the same. But the first one had been *used* in summer: most of its propane was gone. If it had 30 percent at first and the summer took half of the liquid at 20 °C, 10 percent of propane is left. At −10 °C this liquid has $0.10 \times 3.45 + 0.90 \times 0.696 = 0.97$ bar, less than the air. The other one had been filled with another mixture. With isobutane in the place of butane, and used just as much, it still has 1.4 bar. A scale cannot see the difference, and a gauge can.
 
 ::: check chk:fls-pressure
 1. Read in @fig:fls-check-pressure: which pressure does a liquid with 60 percent propane have at 0 °C? Which liquid has 2.0 bar?
