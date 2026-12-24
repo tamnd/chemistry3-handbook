@@ -38,7 +38,7 @@ say:
     vi: "Còn một mảnh và không còn vòng nào. Bây giờ liên kết nào cũng cần."
   broken:
     en: "It fell into pieces. A bond went that was in no ring any more."
-    vi: "Phân tử đã rời thành nhiều mảnh. Đã bỏ một liên kết không còn nằm trong vòng nào."
+    vi: "Phân tử đã rời ra thành nhiều mảnh. Một liên kết đã bỏ đi không còn nằm trong vòng nào."
 # By hand: naphthalene has 10 atoms and 11 bonds. Bond 11 joins atoms 1 and 10, and bond 9 joins 4 and 9. With both gone, 9
 # bonds hold 10 atoms: 9 - 10 + 1 = 0. Without bonds 1 and 2 atom 2 is alone: 9 bonds, 2 pieces, and one ring is left.
 # Without bonds 1, 2 and 3 atoms 2 and 3 are both alone: 8 - 10 + 3 = 1. The same bond twice counts once.

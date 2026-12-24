@@ -11,5 +11,6 @@ doi: 10.1073/pnas.78.4.2179
 url: https://files.rcsb.org/view/1BNA.pdb
 open: true
 note: We did not open the paper. Read was the file of the crystal in the Protein Data Bank, entry 1BNA, with the places of all atoms but hydrogen, for a piece of DNA with twelve pairs.
-uses: 
+uses:
+  B1/12: "The places of the atoms of the helix 1BNA, turned upright, in data/B1/dodecamer."
   S14/10: The flat places of the atoms of two pairs, the letters of the strand and the lengths between the bases, in data/S14/dna-1bna.

@@ -1,0 +1,9 @@
+molecule,family,double_bonds,double_bonds_from,bands_nm,middle_or_only_band_nm,solvent,source
+phytoene,plant,3,source,276;286;297,286,petroleum ether,rodriguezamaya2004 page 14
+phytofluene,plant,5,source,331;348;367,348,petroleum ether,rodriguezamaya2004 page 14
+zeta-carotene,plant,7,source,378;400;425,400,petroleum ether,rodriguezamaya2004 page 13
+lycopene,plant,11,source,444;470;502,470,petroleum ether,rodriguezamaya2004 page 13
+beta-carotene,plant,11,source,425;450;477,450,petroleum ether,rodriguezamaya2004 page 14
+tartrazine,azo,6,count,425,425,water,wikipediatartrazine2026
+sunset yellow,azo,9,count,480,480,water at pH 1,wikipediasunsetyellow2026
+Allura red,azo,9,count,504,504,water,wikipediaallurared2026

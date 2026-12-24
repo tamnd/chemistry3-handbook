@@ -9,35 +9,35 @@ inputs:
     start: 0
 readout:
   - key: had
-    label: {en: "Desks that have had the gas", vi: "Số bàn làm việc đã có khí này"}
+    label: {en: "Desks that have had the gas", vi: "Số bàn viết đã có chất khí này"}
     unit: ""
     digits: 0
   - key: print
-    label: {en: "Desks whose own report was read out or printed", vi: "Số bàn đã có báo cáo riêng được đọc hoặc in"}
+    label: {en: "Desks whose own report was read out or printed", vi: "Số bàn viết có bài báo cáo riêng đã đọc hoặc đã in"}
     unit: ""
     digits: 0
 say:
   s0:
     en: "Before 1773. Scheele has the gas in Uppsala, and it stands in his notes. We know of nobody else who had it."
-    vi: "Trước năm 1773. Scheele đã có khí này ở Uppsala, và nó nằm trong sổ ghi chép của ông. Chúng ta không biết còn ai khác đã có khí này."
+    vi: "Trước năm 1773. Scheele có chất khí này ở Uppsala, và nó nằm trong các ghi chép của ông. Chúng ta không biết có ai khác đã có nó."
   s1:
     en: "1 August 1774. Priestley has the gas in England. He does not know what he has."
-    vi: "Ngày 1 tháng 8 năm 1774. Priestley có khí này ở Anh. Ông không biết mình đang có gì."
+    vi: "Ngày 1 tháng 8 năm 1774. Priestley có chất khí này ở Anh. Ông không biết mình đang có gì."
   s2:
     en: "October 1774. A letter from Scheele is on its way to Paris or has come, and Priestley tells of the gas at dinner in Paris."
-    vi: "Tháng 10 năm 1774. Thư của Scheele đang trên đường tới Paris hoặc đã tới, và Priestley kể về khí này trong một bữa tối ở Paris."
+    vi: "Tháng 10 năm 1774. Thư của Scheele đang trên đường tới Paris hoặc đã tới, và Priestley kể về chất khí này trong một bữa tối ở Paris."
   s3:
     en: "March 1775. Priestley knows now that this air is better than common air. His letters go to London."
-    vi: "Tháng 3 năm 1775. Giờ Priestley biết không khí này tốt hơn không khí thường. Thư của ông gửi tới London."
+    vi: "Tháng 3 năm 1775. Bây giờ Priestley biết rằng không khí này tốt hơn không khí thường. Các lá thư của ông đi đến London."
   s4:
     en: "April 1775. Lavoisier has the gas and reads a paper on it. He does not say who had told him."
-    vi: "Tháng 4 năm 1775. Lavoisier có khí này và đọc một báo cáo về nó. Ông không nói ai đã kể cho mình."
+    vi: "Tháng 4 năm 1775. Lavoisier có chất khí này và đọc một bài báo cáo về nó. Ông không nói ai đã kể cho mình."
   s5:
     en: "1777. The book of Scheele is printed at last. For many readers he comes third."
     vi: "Năm 1777. Cuối cùng cuốn sách của Scheele được in. Với nhiều độc giả, ông là người thứ ba."
   s6:
     en: "1778. Lavoisier says in print that the gas is one part of the air and goes into the thing that burns."
-    vi: "Năm 1778. Lavoisier viết trong bản in rằng khí này là một phần của không khí và đi vào vật đang cháy."
+    vi: "Năm 1778. Lavoisier nói trong bản in rằng chất khí này là một phần của không khí và đi vào thứ đang cháy."
 # Counted by hand from the dates in the chapter.
 checks:
   - in: {step: 0}

@@ -14,7 +14,7 @@ readout:
     unit: "%"
     digits: 1
   - key: speed
-    label: {en: "The same, in thousand km in one second", vi: "Cũng tốc độ đó, nghìn km trong một giây"}
+    label: {en: "The same, in thousand km in one second", vi: "Cũng tốc độ ấy, nghìn km trong một giây"}
     digits: 0
   - key: shrink
     label: {en: "Its circle is smaller by", vi: "Vòng tròn của nó nhỏ đi"}
@@ -26,10 +26,10 @@ say:
     vi: "Chưa tới một phần trăm. Với các nguyên tố nhẹ, có thể bỏ qua thuyết tương đối."
   some:
     en: "The circle is a little smaller. A fine measurement sees it, and the eye does not."
-    vi: "Vòng tròn nhỏ đi một ít. Một phép đo tinh thấy được, mắt thường thì không."
+    vi: "Vòng tròn nhỏ đi một ít. Một phép đo tinh thì thấy, còn mắt thường thì không."
   large:
     en: "More than a tenth. This holds for the innermost electron. The outer ones follow in their own ways, and this sum gives no number for them."
-    vi: "Hơn một phần mười. Điều này đúng với electron trong cùng. Các electron ngoài biến đổi theo cách riêng, và phép tính này không cho con số nào cho chúng."
+    vi: "Hơn một phần mười. Điều này đúng với electron trong cùng. Các electron lớp ngoài thay đổi theo cách riêng, và phép tính này không cho con số nào cho chúng."
 # From a second program (Python). By hand for 80: 80/137.036 = 0.58379, its square 0.34081, the root of 0.65919 is 0.81190.
 checks:
   - in: {z: 1}

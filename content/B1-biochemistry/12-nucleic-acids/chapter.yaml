@@ -1,0 +1,36 @@
+title: "Nucleic Acids"
+budget: 40
+concepts: [nucleotide, base-pair, double-helix, dna-melting, nucleic-acid]
+figures:
+  - b1-12-opening-cross-of-spots
+  - b1-12-three-views-dna
+  - b1-12-nucleotide-parts
+  - b1-12-field-five-bases
+  - b1-12-chain-with-ends
+  - b1-12-check-circle-the-link
+  - b1-12-two-pairs-one-width
+  - b1-12-wrong-pairs
+  - b1-12-dodecamer-in-space
+  - b1-12-grooves-from-above
+  - b1-12-spots-from-a-screw
+  - b1-12-shares-of-four-bases
+  - b1-12-check-other-strand
+  - b1-12-stack-does-most
+  - b1-12-add-up-a-helix
+  - b1-12-melting-by-light
+  - b1-12-slide-the-sequence
+  - b1-12-salt-holds-charges
+  - b1-12-check-first-to-melt
+  - b1-12-oh-attacks-its-neighbour
+  - b1-12-rna-folds
+  - b1-12-t-instead-of-u
+  - b1-12-check-dna-or-rna
+  - b1-12-a-thread-in-a-cell
+  - b1-12-lab-threads-in-a-glass
+  - b1-12-lab-paper-screw
+  - b1-12-error-bonds-hold-it-all
+  - b1-12-problem-short-test
+  - b1-12-summary-archive
+sims: []
+data: [B1/dodecamer, B1/dna-neighbours]
+sources: [bionumbersgenomes2026, drew1981, franklin1953, hurst2001, protozanova2004, santalucia1998, watson1953, wikipediaancientdna2026, wikipediachargaff2026, wikipediadna2026, wikipediadnaextraction2026, wikipediadnahelix2026, wikipediaecoli2026, wikipediahumangenome2026, wikipediahyperchromicity2026, wikipedianucquant2026, wikipedianucthermo2026, wikipediaphoto512026, wikipediapectin2026, wikipediaribozyme2026, wikipediarna2026, wikipediarnahydrolysis2026, wikipediatrna2026, wikipediauracil2026]

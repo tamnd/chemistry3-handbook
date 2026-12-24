@@ -1,0 +1,57 @@
+# B1, chapter 8. The 29 samples of the first day of Michaelis and Menten (1913) and the five runs computed from the two sliders, with the products in the pocket. The
+# samples are data/P2/michaelis-menten-1913. The still picture is figs/B1/b1-08-slide-the-fit.py.
+inputs:
+  - key: km
+    label: {en: "Michaelis constant, mmol/L", vi: "Hằng số Michaelis, mmol/L"}
+    min: 5
+    max: 30
+    step: 0.2
+    start: 7
+  - key: rmax
+    label: {en: "Highest rate, mmol/(L min)", vi: "Tốc độ cao nhất, mmol/(L phút)"}
+    min: 0.4
+    max: 1.2
+    step: 0.004
+    start: 0.56
+readout:
+  - key: sum
+    label: {en: "Sum of the squares of the misses", vi: "Tổng bình phương các độ lệch"}
+    digits: 4
+  - key: miss
+    label: {en: "A typical miss, as a share of the sugar", vi: "Độ lệch thường gặp, tính theo phần của lượng đường"}
+    digits: 3
+say:
+  far:
+    en: "The curves miss most of the samples. The short lines are the misses."
+    vi: "Các đường cong lệch khỏi phần lớn các mẫu. Những đoạn thẳng ngắn là độ lệch."
+  near:
+    en: "Some runs fit and others do not. Look which ones lie off: the thin solutions or the thick ones."
+    vi: "Có loạt đo khớp, có loạt không. Hãy xem loạt nào bị lệch: dung dịch loãng hay dung dịch đặc."
+  valley:
+    en: "You are in the valley. Move both sliders together, up or down, and the sum changes only a little."
+    vi: "Bạn đang ở trong thung lũng. Kéo cả hai thanh cùng lên hoặc cùng xuống, tổng chỉ thay đổi chút ít."
+  best:
+    en: "This pair is close to the best one. The samples still scatter a little around the curves."
+    vi: "Cặp số này gần với cặp tốt nhất. Các mẫu vẫn tản ra một chút quanh các đường cong."
+# By another way: each share by Newton steps on the numerical integral of dP/r (Python).
+checks:
+  - in: {km: 7, rmax: 0.56}
+    out: {sum: 0.04788677285, miss: 0.04211394282, say: near}
+  - in: {km: 16.4, rmax: 0.764}
+    out: {sum: 0.00938749944, miss: 0.01864631772, say: best}
+  - in: {km: 20, rmax: 0.764}
+    out: {sum: 0.02959906892, miss: 0.03310984464, say: near}
+  - in: {km: 20, rmax: 0.84}
+    out: {sum: 0.01192222084, miss: 0.02101341797, say: valley}
+  - in: {km: 5, rmax: 0.4}
+    out: {sum: 0.2303447748, miss: 0.09236497147, say: far}
+  - in: {km: 5, rmax: 1.2}
+    out: {sum: 1.413081423, miss: 0.2287713903, say: far}
+  - in: {km: 30, rmax: 0.4}
+    out: {sum: 1.709346529, miss: 0.2516130575, say: far}
+  - in: {km: 30, rmax: 1.2}
+    out: {sum: 0.08224965725, miss: 0.05519314814, say: far}
+  - in: {km: 30, rmax: 1.032}
+    out: {sum: 0.0334204915, miss: 0.03518232484, say: near}
+  - in: {km: 12, rmax: 0.764}
+    out: {sum: 0.05362074632, miss: 0.04456403895, say: near}

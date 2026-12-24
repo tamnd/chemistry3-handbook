@@ -1,0 +1,38 @@
+# T1, chapter 4. The box of N2 + 3 H2 -> 2 NH3 with 100 mol/s of nitrogen and 240 mol/s of hydrogen. n(out) = n(in) + nu x extent. The hydrogen ends at the
+# extent 240 / 3 = 80 mol/s. The still picture is figs/T1/t1-04-extent-lines.py, with the same feed.
+inputs:
+  - key: x
+    label: {en: "Extent, mol/s", vi: "Độ tiến triển, mol/s"}
+    min: 0
+    max: 80
+    step: 2
+    start: 20
+readout:
+  - key: all
+    label: {en: "All molecules that leave", vi: "Mọi phân tử đi ra"}
+    unit: "mol/s"
+    digits: 0
+  - key: hydrogen
+    label: {en: "H atoms that leave", vi: "Nguyên tử H đi ra"}
+    unit: "mol/s"
+    digits: 0
+say:
+  none:
+    en: "Nothing reacts. What goes in comes out."
+    vi: "Không có gì phản ứng. Thứ gì đi vào thì đi ra y như vậy."
+  some:
+    en: "One handle moves all three flows. The number of the molecules falls, and the number of the H atoms stays."
+    vi: "Một tay quay làm cả ba dòng thay đổi. Số phân tử giảm, còn số nguyên tử H giữ nguyên."
+  end:
+    en: "The hydrogen has run out. It is the limiting reactant, and the handle does not go further. 20 mol/s of nitrogen are left."
+    vi: "Hydro đã hết. Đó là chất phản ứng hết trước, nên tay quay không đi xa hơn được. Còn lại 20 mol/s nitơ."
+# By hand: at 20 there are 80, 180 and 40, together 300; the H atoms are 2 x 180 + 3 x 40 = 480 = 2 x 240.
+checks:
+  - in: {x: 0}
+    out: {n2: 100, h2: 240, nh3: 0, all: 340, hydrogen: 480, say: none}
+  - in: {x: 20}
+    out: {n2: 80, h2: 180, nh3: 40, all: 300, hydrogen: 480, say: some}
+  - in: {x: 50}
+    out: {n2: 50, h2: 90, nh3: 100, all: 240, hydrogen: 480, say: some}
+  - in: {x: 80}
+    out: {n2: 20, h2: 0, nh3: 160, all: 180, hydrogen: 480, say: end}

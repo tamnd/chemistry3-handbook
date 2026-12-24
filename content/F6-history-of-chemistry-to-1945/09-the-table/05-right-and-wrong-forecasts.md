@@ -50,7 +50,7 @@ First we need a rule, and we need it *before* we look at the numbers. Let us say
 
 For the weight of gallium the difference is
 
-$$ \frac{69 - 69.8}{69.8} = -0.011 = -1.1\ \%. $$
+$$ \frac{69 - \qty{69.8}{}}{\qty{69.8}{}} = -\qty{0.011}{} = -\qty{1.1}{}\ \%. $$
 
 In the same way the other weights give −0.4 % for germanium (72 against 72.3) and −0.1 % for scandium (44 against 44.03). The four densities give 0.0 %, +0.6 %, −0.1 % and +0.7 %. These are seven hits.
 
