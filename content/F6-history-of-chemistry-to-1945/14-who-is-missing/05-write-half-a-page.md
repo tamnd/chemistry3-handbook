@@ -30,7 +30,7 @@ What a story. A woman, a forgotten box, a missed prize. It is just what somebody
 
 *Who says so?* The radio page rests on one article by a chemist, Ivan Bernal. An encyclopedia repeats it, and in the same breath it says that a later study "has cast doubt on the quality of the sample" [@wikipediahumphrey2026]. So there is a later study. Off we go.
 
-*What does the box itself say?* In 2015 two chemists in Zurich wrote about their search in the old collection. The bottles are still there, with her crystals in them. They looked for the kind of crystals that carry the proof, and besides two that had been published before they found none. Such crystals, they write, are "expected to be very rare" [@blacqueberke2015].
+*What does the box itself say?* In 2015 two chemists in Zurich wrote about their search in the old collection. The bottles are still there, with her crystals in them. They looked for the kind of crystals that carry the proof, and besides two that had been published before they found none. They write that such crystals are to be expected only rarely [@blacqueberke2015].
 
 And there is more in the same paper. In 1902 and in 1904 two other pupils of Werner, Ernst Zinggeler and Paul Larisch, had the thing itself in their hands. With a different method each of them had separated one of the two mirror forms, and nobody saw what it meant [@blacqueberke2015].
 

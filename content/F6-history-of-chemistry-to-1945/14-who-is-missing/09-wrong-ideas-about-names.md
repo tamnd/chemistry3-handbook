@@ -7,7 +7,7 @@ title: Wrong Ideas about Missing Names
 The first of these sentences makes a person disappear. The second one makes somebody appear who never was. The third one is the reason why the first two are so sure of themselves. For the first there are studies that show how such a picture gets into the head. They are about children in the United States and about textbooks of biology, and none of them tests the sentence itself. For the other two we looked for a study and found none, so we *expect* them, no more.
 
 ::: misconception mis:wim-no-women (There were no women in chemistry before 1945)
-Of nearly 5000 drawings in the 1960s and 1970s, 28 showed a woman as a scientist [@miller2018]. Whoever grows up with such a picture reads this sentence and nods. And there is Marie Curie, of course, "the exception".
+Of nearly 5000 drawings in the 1960s and 1970s, 28 showed a woman as a scientist [@miller2018]. Whoever grows up with such a picture reads this sentence and nods. And there is Marie Curie, "the exception".
 
 ::: figure fig:wim-error-nobody {fig=f6-14-error-nobody-was-there width=1}
 The idea, and what the sources of this chapter say. On the left one woman stands by herself. On the right are numbers with a date, and each has its source.

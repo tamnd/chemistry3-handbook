@@ -138,7 +138,7 @@ The shares of women in the two books, and for book B once more without the page 
 2. 29, 59 and 149 names.
 3. $n = 3/p$.
 4. 28 percent: no reason for surprise yet.
-5. About 0.1 percent: a very good reason.
+5. About 0.1 percent: a good reason to ask.
 :::
 
 ::: solution exr:wim-how-long-a-list
@@ -150,7 +150,7 @@ The shares of women in the two books, and for book B once more without the page 
 :::
 
 ::: hint exr:wim-two-claims
-1. "Took" and "left out" are two very different things. What would an honest man have done in place of B?
+1. "Took" and "left out" are two different things. What would an honest man have done in place of B?
 3. Which name does the instrument have today?
 :::
 

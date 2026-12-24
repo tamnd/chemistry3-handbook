@@ -122,7 +122,7 @@ Let the share of women in the field be $p$, and draw 43 people by lot.
 1. Show that the chance of two women or fewer is $P = (1-p)^{41}\,(1 + 41p + 861p^2)$.
 2. Compute $P$ for $p = 0.05$, for $0.10$ and for $0.20$.
 3. At which share does $P$ fall below 5 percent? Look for it to one percent.
-4. Two assumptions are in the sum: the same $p$ for all 45 years, and 43 draws that know nothing of one another. Show for each one that it is not quite true here. Say in which direction the first one matters.
+4. Two assumptions are in the sum: the same $p$ for all 45 years, and 43 draws that know nothing of one another. Show for each one that it is not exactly true here. Say in which direction the first one matters.
 5. A friend says: "With 5 percent women, P is 0.64. So the chance that the committee was fair is 64 percent." What is wrong with this sentence?
 :::
 
@@ -141,7 +141,7 @@ You find a list without a single woman. When may you be surprised?
 
 1. Write for each claim: what would have to be on paper if it is true?
 2. Test both with what stands in @sec:wim-horovitz and in @sec:wim-kitchen.
-3. An encyclopedia says that her sliding trough "was a forerunner of the modern Langmuir–Blodgett trough" [@wikipediapockels2026]. Make a claim C from it that is better than B. At which door does her name stop?
+3. An encyclopedia says that her sliding trough "was a forerunner of the modern" Langmuir-Blodgett trough [@wikipediapockels2026]. Make a claim C from it that is better than B. At which door does her name stop?
 4. For claim A, make three guesses *why* her name is missing. Which of them can be tested, and with which paper?
 5. Write claim A so that nobody can object to it.
 :::
