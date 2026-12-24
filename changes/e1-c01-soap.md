@@ -1,2 +1,0 @@
-- Added: Chapter 1 of E1, Soap: why water leaves fat outside, the molecule with two ends, fat in small coats, how much soap hard water takes, where soap comes from, a data lab with the water of your town, 16 problems with solutions, 39 figures and 3 that move.
-- Added: Two data sets for E1: the amounts at which surfactants make balls (Mukerjee and Mysels 1971) and five classes of water hardness.

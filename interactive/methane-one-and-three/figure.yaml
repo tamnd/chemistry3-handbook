@@ -1,0 +1,85 @@
+# F7, chapter 10. The four filled orbitals of methane, turned about one of its bonds. The still picture is figs/F7/f7-10-methane-one-and-three.py.
+# Orbital 1 is 2a1, and the orbitals 2 to 4 are 1t2 along x (to the reader), y (to the right) and z (up). A broken ring shows an old place.
+uses: space
+inputs:
+  - key: orbital
+    label: {en: "Orbital (1 is 2a₁, 2 to 4 are 1t₂)", vi: "Orbital (1 là 2a₁, 2 đến 4 là 1t₂)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: go
+    label: {en: "Turn about one bond, degrees", vi: "Quay quanh một liên kết, độ"}
+    min: 0
+    max: 240
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: electrons
+    label: {en: "Electrons in this level", vi: "Số electron trong mức này"}
+    digits: 0
+  - key: cost
+    label: {en: "Price of one electron, eV", vi: "Giá của một electron, eV"}
+    digits: 1
+say:
+  one:
+    en: "All signs are equal. At 120 and at 240 degrees the cloud is the same as before. This row has one member."
+    vi: "Mọi dấu đều giống nhau. Ở 120 và 240 độ, đám mây giống như trước. Hàng này có một thành viên."
+  start:
+    en: "This is one of the three clouds of the level. Two hydrogen atoms have plus, two have minus. Turn it."
+    vi: "Đây là một trong ba đám mây của mức này. Hai nguyên tử hydro có dấu cộng, hai có dấu trừ. Hãy quay nó."
+  way:
+    en: "Half way: the atoms stand beside their old places. Turn on to 120 or 240 degrees."
+    vi: "Đang ở giữa đường: các nguyên tử nằm lệch chỗ cũ. Hãy quay tiếp đến 120 hoặc 240 độ."
+  x:
+    en: "The atoms stand on old places, and the cloud is now the one along x. The move has carried one member into another."
+    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo x. Phép quay đã đưa một thành viên thành một thành viên khác."
+  y:
+    en: "The atoms stand on old places, and the cloud is now the one along y. The move has carried one member into another."
+    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo y. Phép quay đã đưa một thành viên thành một thành viên khác."
+  z:
+    en: "The atoms stand on old places, and the cloud is now the one along z. The move has carried one member into another."
+    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo z. Phép quay đã đưa một thành viên thành một thành viên khác."
+checks:
+  - in: {orbital: 1, go: 0, turn: 0, tilt: 0}
+    out: {electrons: 2, cost: 23, say: one}
+  - in: {orbital: 1, go: 120, turn: 0, tilt: 0}
+    out: {electrons: 2, cost: 23, say: one}
+  - in: {orbital: 1, go: 240, turn: 0, tilt: 0}
+    out: {electrons: 2, cost: 23, say: one}
+  - in: {orbital: 2, go: 0, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: start}
+  - in: {orbital: 2, go: 120, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: y}
+  - in: {orbital: 2, go: 240, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: z}
+  - in: {orbital: 3, go: 0, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: start}
+  - in: {orbital: 3, go: 120, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: z}
+  - in: {orbital: 3, go: 240, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: x}
+  - in: {orbital: 4, go: 0, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: start}
+  - in: {orbital: 4, go: 120, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: x}
+  - in: {orbital: 4, go: 240, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: y}
+  - in: {orbital: 2, go: 60, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: way}
+  - in: {orbital: 3, go: 60, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: way}
+  - in: {orbital: 4, go: 60, turn: 0, tilt: 0}
+    out: {electrons: 6, cost: 14.5, say: way}

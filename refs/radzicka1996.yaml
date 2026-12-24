@@ -13,4 +13,5 @@ accessed: 2026-12-24
 open: true
 note: "The summary was read, the paper was not: half-lives of 350, 500 and 600 years at 25 °C for three model compounds."
 uses:
+  B1/07: "A peptide bond in water lasts some hundred years."
   O2/14: "A link in water lasts some hundred years."

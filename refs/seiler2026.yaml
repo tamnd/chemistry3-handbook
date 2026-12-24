@@ -1,0 +1,14 @@
+key: seiler2026
+type: article
+authors: [Magdalena Seiler, Giorgia Guardi, Stefan Wagner, Astrid Pundt]
+title: "Applicability range of potential step chronoamperometry for determining reliable diffusion coefficients of hydrogen and lithium in host materials"
+journal: Electrochimica Acta
+volume: 546
+year: 2026
+pages: "147790"
+doi: 10.1016/j.electacta.2025.147790
+open: true
+accessed: 2026-12-24
+note: "The paper was read in the open copy of the Karlsruhe Institute of Technology. A correction in volume 548 (2026), 148029, was seen by its title and not opened."
+uses:
+  P7/09: "How the palladium foils were measured, the coefficients 2.1 and 3.3 × 10^-11 m2/s, and that the authors trust the walk for about 70 s."

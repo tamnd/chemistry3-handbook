@@ -70,7 +70,7 @@ Bread is dry stuff and water. In the open, some water molecules leave the crust 
 *The dry stuff.* It is $100 - 38 = 62$ g at the beginning. None comes in and none goes out, so there are 62 g at the end.
 
 *The end.* Now the water is 12 percent of the whole, so the dry stuff is 88 percent. The bread that is left weighs
-$$ \frac{\qty{62}{g}}{0.88} = \qty{70.5}{g} . $$
+$$ \frac{\qty{62}{g}}{\qty{0.88}{}} = \qty{70.5}{g} . $$
 
 *The whole mass.* The rest crossed the line:
 $$ \qty{100}{g} - \qty{70.5}{g} = \qty{29.5}{g} . $$
