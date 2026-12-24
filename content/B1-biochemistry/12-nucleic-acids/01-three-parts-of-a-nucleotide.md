@@ -12,7 +12,7 @@ One nucleotide of DNA with its three parts. The phosphate is at the left, the su
 
 Look at @fig:dna-parts and ask of each part what it can do.
 
-- The *base* is flat. Its two faces have nothing that water could hold on to. Its edge has N-H groups, nitrogen atoms and oxygen atoms, and there hydrogen bonds can form. So a base likes to have a flat neighbour above and below it, and a partner at its edge.
+- The *base* is flat. Its two faces have nothing that water could hold on to. Its edge has N-H groups, nitrogen atoms and oxygen atoms, and there hydrogen bonds can form. So a base is held best with a flat neighbour above and below it, and with a partner at its edge.
 - The *sugar* is the joint. Its carbon 1′ holds the base, and its carbons 3′ and 5′ hold the chain. In DNA the sugar is *deoxyribose*. That is ribose with an H atom in the place of the OH group at carbon 2′. *Deoxy* means "one oxygen less".
 - The *phosphate* is the link, and it is charged. It has two bonds to sugars and one negative charge.
 
@@ -61,7 +61,7 @@ Follow the chain in @fig:dna-chain with a finger. You go from a sugar through ca
 A protein with a hundred units may have a few charges, and plus and minus nearly cancel. A strand of DNA with a hundred units has about a hundred charges, and all of them are negative. This is why it dissolves in water and why it needs salt (@sec:dna-salt).
 
 ::: check chk:dna-link
-@fig:dna-link has a short piece of a chain with three bases and three letters, P, Q and R, at three bonds.
+@fig:dna-link has a short piece of a chain with three bases and three letters, X, Y and Z, at three bonds.
 
 1. Which of the three bonds belong to a link between two units?
 2. Which end of the piece is at the top, 5′ or 3′? How do you see it?

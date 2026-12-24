@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-A flat base, a joint and a charge make a unit, and the three together make the helix. The faces of the bases want to be close, so the ladder turns to a screw. The edges choose the partner. The charges stay outside and want salt. @fig:dna-summary puts the steps on one line.
+A flat base, a joint and a charge make a unit, and the three together make the helix. The faces of the bases lie close together, so the ladder turns to a screw. The edges choose the partner. The charges stay outside and need salt. @fig:dna-summary puts the steps on one line.
 
 ::: figure fig:dna-summary {fig=b1-12-summary-archive width=1}
 From the part to the archive: the unit, the pair, the stack, and the one OH group that makes the other family.

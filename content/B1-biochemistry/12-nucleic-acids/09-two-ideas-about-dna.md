@@ -7,7 +7,7 @@ We looked for studies that count what learners think about the structure of DNA,
 ::: misconception mis:dna-bonds-hold-all (Hydrogen bonds hold the double helix together)
 Every picture of DNA has dotted lines between the two strands, two for A with T and three for G with C. A helix with many G and C melts later. So the hydrogen bonds hold the helix, and three hold better than two. Is that so?
 
-The dotted lines are real, and the conclusion is not. When a pair opens in water, the groups at its edge find water, and nearly all of the gain is lost again. What is left is small: 2.2 kJ/mol for a pair of G with C and nothing for a pair of A with T (@fig:dna-error). The contact of the faces gives 5.1 kJ/mol for a step in the mean. Steps with G and C also stack better, and this is the larger part of the reason why they melt later.
+The dotted lines are real, and the conclusion is not. When a pair opens in water, the groups at its edge find water, and nearly all of the gain is lost again. What is left is small: 2.2 kJ/mol for a pair of G with C and nothing for a pair of A with T (@fig:dna-error). The contact of the faces gives 5.1 kJ/mol for a step in the mean. Steps with G and C also stack better, by about as much as their pairs hold better. So about half of the reason why they melt later is the stacking.
 
 A test on paper: GCGCGCGC and GGGGCCCC have the same letters in another order, with 24 hydrogen bonds each. By our table they melt at 58.5 and 50.2 °C. If the bonds did it all, the two would melt together.
 

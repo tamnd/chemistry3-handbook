@@ -1,4 +1,4 @@
-"""B1, Chapter 12, fig:dna-link. A piece of a chain with the bases G, U and C, and the letters P, Q and R at three bonds."""
+"""B1, Chapter 12, fig:dna-link. A piece of a chain with the bases G, U and C, and the letters X, Y and Z at three bonds."""
 
 from _b1 import RNA, page, tint
 from _b1_12 import HOT, group, heading, line, pentagon, tile
@@ -9,7 +9,7 @@ H, STEP, R, X = 3.55, 2.95, 0.62, 5.9
 
 
 @figure("b1-12-check-circle-the-link", size=(FULL, H), kind="structure",
-        alt="A piece of a chain that runs down the page, with three rings of five atoms. The strips at the right have the letters G, U and C from the top down. Each ring has an OH group at its lower right corner. The letter P points at the bond from a phosphorus atom to the oxygen atom that leads to carbon 5 of the second ring. The letter Q points at the bond from the second ring to its strip. The letter R points at the bond from the second ring to the oxygen atom at its carbon 3.")
+        alt="A piece of a chain that runs down the page, with three rings of five atoms. The strips at the right have the letters G, U and C from the top down. Each ring has an OH group at its lower right corner. The letter X points at the bond from a phosphorus atom to the oxygen atom that leads to carbon 5 of the second ring. The letter Y points at the bond from the second ring to its strip. The letter Z points at the bond from the second ring to the oxygen atom at its carbon 3.")
 def f(c):
     page(c, FULL, H)
     last = None
@@ -51,14 +51,14 @@ def f(c):
             group(c, p, "P")
             if k == 1:
                 m = ((p[0] + top[0]) / 2, (p[1] + top[1]) / 2)
-                heading(c, m[0] - 0.2, m[1] - 0.3, "P", HOT)
+                heading(c, m[0] - 0.2, m[1] - 0.3, "X", HOT)
         last = s["C3"] + (-0.35, -0.5)
         line(c, s["C3"], last, 0, 0.17)
         group(c, last, "O")
         if k == 1:
             m = s["C1"] + (0.45, 0)
-            heading(c, m[0], m[1] + 0.32, "Q", HOT)
+            heading(c, m[0], m[1] + 0.32, "Y", HOT)
             m = (s["C3"] + last) / 2
-            heading(c, m[0] - 0.36, m[1] + 0.12, "R", HOT)
+            heading(c, m[0] - 0.36, m[1] + 0.12, "Z", HOT)
         if k == 2:
             c.segment(last + (-0.06, -0.17), last + (-0.2, -0.6), color="mutedtext", width=0.9, dash="dashed")

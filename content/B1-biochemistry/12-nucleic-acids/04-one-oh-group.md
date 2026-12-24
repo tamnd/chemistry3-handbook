@@ -2,7 +2,7 @@
 title: One OH group
 ---
 
-DNA and RNA differ in one atom of the sugar. At carbon 2′ RNA has an OH group, and DNA has an H atom. Is this worth a second name? Somebody leaves both in weak base and looks a day later. The strand of DNA is still long. The strand of RNA has fallen into pieces.
+DNA and RNA differ in one atom of the sugar. At carbon 2′ RNA has an OH group, and DNA has an H atom. Is this worth a second name? Somebody leaves long strands of both in warm weak base and looks a day later. The strand of DNA is still long. The strand of RNA has fallen into pieces.
 
 ## The neighbour attacks {#sec:dna-rna-breaks}
 
@@ -32,7 +32,7 @@ A chain that falls apart is a poor archive. But a cell also needs notes that do 
 
 ## A chain that folds and works {#sec:dna-rna-folds}
 
-Most DNA has a partner over its full length. Most RNA has none. But its bases are still flat, and their edges still want partners. So the chain finds partners in *itself*. It bends back, and where some letters fit, they make a short double helix. What does not fit becomes a loop.
+Most DNA has a partner over its full length. Most RNA has none. But its bases are still flat, and their edges can still hold a partner. So the chain finds partners in *itself*. It bends back, and where some letters fit, they make a short double helix. What does not fit becomes a loop.
 
 ::: figure fig:dna-rna-folds {fig=b1-12-rna-folds width=1}
 A chain that pairs with itself. At the left is one strand of RNA with a stem of five pairs and a loop, invented for this page. At the right is the plan of a transfer RNA: 76 units in four stems with three loops.

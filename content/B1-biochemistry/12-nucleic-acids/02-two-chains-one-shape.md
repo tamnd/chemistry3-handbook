@@ -13,7 +13,7 @@ The two pairs, drawn in one frame. A holds T with two hydrogen bonds, and G hold
 :::
 
 ::: figure fig:dna-wrong-pairs {fig=b1-12-wrong-pairs width=1}
-Three pairs that do not fit the frame. Two large bases are too wide. Two small ones do not reach each other. A with C has the right width, but at the marked place two atoms want to give the same thing.
+Three pairs that do not fit the frame. Two large bases are too wide. Two small ones do not reach each other. A with C has the right width, but at the marked place two atoms offer the same thing.
 :::
 
 Size is the first test, and the edge is the second one. A large base can meet C or T. Look at the edges in @fig:dna-two-pairs. A shows *give, take*, and T shows *take, give*. They fit like a plug and a socket. G shows *take, give, give*, and C shows *give, take, take*. They fit too, with one more place. But A with C puts a hydrogen atom in front of a hydrogen atom, and a free pair of electrons in front of another one (@fig:dna-wrong-pairs).
@@ -62,7 +62,7 @@ Look at a pair once more, now with the sugars. If one strand goes down the page 
 The helix 1BNA with its twelve pairs. The two bands go through the phosphorus atoms, and each bar is a pair, from one sugar to the other. Turn it: from one side you look into the wide groove, and from the other side into the narrow one.
 :::
 
-Now build it. Lay the flat pairs on top of each other. A flat base has nothing that holds water on its faces, so the next pair should lie close, at 3.4 Å, the thickness of a flat ring. But the links between the sugars are longer than that. In 1BNA the phosphorus atoms of one strand are 6.3 to 7.1 Å apart. A ladder with rungs at 3.4 Å and rails of 6.7 Å for each rung has too much rail. What does a rail do that is too long? *It goes around.* Each pair is turned a little against the one below, by 36° in the mean of 1BNA. After ten pairs the rail has gone around once.
+Now build it. Lay the flat pairs on top of each other. A flat base has nothing that holds water on its faces, so the next pair should lie close, at 3.4 Å, the thickness of a flat ring. But the links between the sugars are longer than that. In 1BNA the phosphorus atoms of one strand are 6.2 to 7.1 Å apart. A ladder with rungs at 3.4 Å and rails of 6.7 Å for each rung has too much rail. What does a rail do that is too long? *It goes around.* Each pair is turned a little against the one below, by 36° in the mean of 1BNA. After ten pairs the rail has gone around once.
 
 ::: figure fig:dna-grooves {fig=b1-12-grooves-from-above width=1}
 One pair of 1BNA seen along the axis. The two sugars do not sit at opposite ends of a line through the axis. So the way around from one to the other is short on one side and long on the other. Turned into a screw, the short side becomes the narrow groove.
@@ -70,7 +70,7 @@ One pair of 1BNA seen along the axis. The two sugars do not sit at opposite ends
 
 The bonds to the two sugars leave the pair on the same side, as @fig:dna-two-pairs and @fig:dna-grooves show. So the two rails do not divide the screw in halves. Along the axis one groove is 22 Å wide, the *major* groove, and the other is 12 Å, the *minor* one [@wikipediadnahelix2026]. Together they make 34 Å, one full turn. At the bottom of each groove lie the edges of the bases. A protein that looks for a word in the DNA mostly reaches into the wide one, because it can see more of the letters there.
 
-This shape, two strands around one axis with the flat pairs inside, is the **double helix**. It is right-handed, like a common wood screw and like the coil of starch in Chapter 10. The front rails go from lower left to upper right. No turn of the page can change that.
+This shape, two strands around one axis with the flat pairs inside, is the **double helix**. It is right-handed, like a common wood screw and like the α helix in Chapter 4. The front rails go from lower left to upper right. No turn of the page can change that.
 
 ## A screw makes a cross {#sec:dna-photo}
 

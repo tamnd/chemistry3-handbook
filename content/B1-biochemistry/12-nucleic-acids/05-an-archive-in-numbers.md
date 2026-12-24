@@ -44,7 +44,7 @@ This is the room for text, and not the text. The two sets of a cell are nearly t
 
 ## Who packs the thread? {#sec:dna-packing}
 
-A charged thread of two metres does not like to be in a ball of six micrometres. It has six negative charges in each nanometre, more than twelve billion in one cell. Something has to hold them.
+A charged thread of two metres does not go into a ball of six micrometres by itself. It has six negative charges in each nanometre, more than twelve billion in one cell. Something has to hold them.
 
 In the cells of animals and plants small proteins do it, the *histones*. They have many of the basic amino acids with a positive side chain, and these sit on the phosphate groups of the DNA [@wikipediadna2026]. You know this pair of charges from the salt bridges in Chapter 5. The DNA goes around a core of such proteins nearly twice, as a thread goes around a spool. Many spools in a row fold again.
 

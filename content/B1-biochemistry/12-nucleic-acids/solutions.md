@@ -5,7 +5,7 @@ title: Solutions
 ## Answers to the checks
 
 ::: answer chk:dna-link
-1. P and R. P is the bond from phosphorus to the oxygen atom at carbon 5′, and R is the bond from an oxygen atom to carbon 3′. Q holds a base to its sugar.
+1. X and Z. X is the bond from phosphorus to the oxygen atom at carbon 5′, and Z is the bond from an oxygen atom to carbon 3′. Y holds a base to its sugar.
 2. The 5′ end is at the top, because the free group there sits at a carbon 5′, the one outside the ring.
 3. From the top to the bottom: 5′-GUC-3′.
 4. RNA. The sugars have an OH group at carbon 2′, and one base is U.
@@ -79,7 +79,7 @@ From T in DNA to U in RNA: the H atom at carbon 2′ becomes OH, and the $\ce{CH
 :::
 
 ::: solution exr:dna-short-test
-*(1)* At half of the rise the curves are at 20, 29 and 53 °C. *(2)* All three have eight pairs. ATACGTAT has two pairs of G with C, CGATATCG has four, and GGCCGGCC has eight. More G and C means better stacking, so they melt in this order. *(3)* The steps are CG, GA, AT, TA, AT, TC (the row GA) and CG:
+*(1)* At half of the rise the curves are at 20, 29 and 53 °C. *(2)* All three have eight pairs. ATACGTAT has two pairs of G with C, CGATATCG has four, and GGCCGGCC has eight. More G and C means better stacking and firmer pairs, so they melt in this order. *(3)* The steps are CG, GA, AT, TA, AT, TC (the row GA) and CG:
 
 $$ \Delta H^\circ = 2(-44.4) + 2(-34.3) + 2(-30.1) - 30.1 + 2(0.4) = -246.9\ \mathrm{kJ/mol}. $$
 
@@ -135,7 +135,7 @@ Cells use this change. Some units of the RNA in the ribosome have such an $\ce{O
 :::
 
 ::: answer exr:dna-hot-springs
-G and C stack better. But salt, proteins and a ring without ends can keep a long helix closed too. For the short stems of RNA the share of G and C matters more.
+Steps with G and C stack better, and their pairs hold better. But salt, proteins and a ring without ends can keep a long helix closed too. For the short stems of RNA the share of G and C matters more.
 :::
 
 ::: solution exr:dna-hot-springs
