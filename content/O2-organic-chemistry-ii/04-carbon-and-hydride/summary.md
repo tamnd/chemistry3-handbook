@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Two glasses held one alcohol with two histories, and you found a third one. On the way carbon changed sides. In O1 it was the poor end of its bonds. Beside a metal it is the rich end, and then it can come to C=O as a partner. A hydrogen atom can do the same when it brings its pair. @fig:gri-summary puts the three givers of this chapter side by side.
+Two beakers held one alcohol with two histories, and you found a third one. On the way carbon changed sides. In O1 it was the poor end of its bonds. Beside a metal it is the rich end, and then it can come to C=O as a partner. A hydrogen atom can do the same when it brings its pair. @fig:gri-summary puts the three givers of this chapter side by side.
 
 ::: figure fig:gri-summary {fig=o2-04-summary-three-givers width=1}
 Three givers and one C=O group. The first two make alcohols with move A. The third one takes the oxygen atom away and leaves C=C.
