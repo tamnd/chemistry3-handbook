@@ -8,7 +8,7 @@ inputs:
     step: 5
     start: 20
   - key: s
-    label: {en: "Scatter of one time (percent)", vi: "Độ tản của một lần đo (phần trăm)"}
+    label: {en: "Scatter of one time (percent)", vi: "Độ phân tán của một lần đo (phần trăm)"}
     min: 2
     max: 30
     step: 1
@@ -21,13 +21,13 @@ inputs:
     start: 4
 readout:
   - key: ratio
-    label: {en: "Ratio, if the peroxide counts in full (else 1)", vi: "Tỉ số, nếu peroxide tính đủ (nếu không: 1)"}
+    label: {en: "Ratio, if the peroxide counts in full (else 1)", vi: "Tỉ số, nếu peroxide được tính đủ (nếu không: 1)"}
     digits: 2
   - key: half
     label: {en: "Each bar reaches up and down by the factor", vi: "Mỗi thanh vươn lên và xuống theo hệ số"}
     digits: 2
   - key: g
-    label: {en: "Gap over scatter, <var>g</var>", vi: "Khoảng cách trên độ tản, <var>g</var>"}
+    label: {en: "Gap over scatter, <var>g</var>", vi: "Khoảng cách trên độ phân tán, <var>g</var>"}
     digits: 1
 say:
   decides:
