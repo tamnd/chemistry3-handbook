@@ -1,7 +1,7 @@
 ---
 title: Một con mắt cho vách đứng
 source: content/A1-quantitative-analysis/05-acid-base-titration/04-an-eye-for-the-cliff.md
-source_hash: 87a79628
+source_hash: a59cd19c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Chính chất màu cũng tốn một chút, vì phải có proton để đổi n
 
 ## Cây thước bằng bắp cải tím {#sec:abt-cabbage}
 
-Bắp cải tím có một nhóm chất màu với hơn một bậc, nên nước của nó có hơn một cửa sổ (@fig:abt-cabbage). Bạn đã gặp nó ở S13 và ở P2. Làm thước đo pH thì nó hơn một chất màu đơn lẻ. Còn để tìm điểm cuối thì nó kém hơn, vì màu cứ tiếp tục đổi. Giữa pH 5 và 7 nó đi từ hồng qua tím đến xanh lam, và chẳng có lúc đầu tiên của điều gì cả.
+Bắp cải tím có một nhóm chất màu với hơn một bậc, nên nước của nó có hơn một cửa sổ (@fig:abt-cabbage). Bạn đã gặp nó ở S10 và ở P2. Làm thước đo pH thì nó hơn một chất màu đơn lẻ. Còn để tìm điểm cuối thì nó kém hơn, vì màu cứ tiếp tục đổi. Giữa pH 5 và 7 nó đi từ hồng qua tím đến xanh lam, và chẳng có lúc đầu tiên của điều gì cả.
 
 ::: figure fig:abt-cabbage {fig=a1-05-cabbage-as-a-ruler width=1}
 Các màu của nước bắp cải tím theo pH. Màu được vẽ theo màu thật, và chúng tuỳ vào cây bắp cải. Bên dưới là cửa sổ của ba chất màu.

@@ -30,7 +30,7 @@ chbFigure("odds-and-error", (function () {
       for (s = 2; s <= 10.001; s += 0.05) way.push(X(s).toFixed(1) + " " + Y(power(s)).toFixed(1));
       out.push('<path fill="none" stroke-width="2.4" ' + ink("stroke", A) + ' d="M' + way.join("L") + '"/>');
       p = m.power;
-      out.push(line("dash", X(v.sigma), FOOT, X(v.sigma), Y(p)));
+      out.push(line("ref", X(v.sigma), FOOT, X(v.sigma), Y(p)));
       out.push('<circle cx="' + t.f2(X(v.sigma)) + '" cy="' + t.f2(Y(p)) + '" r="6" ' + ink("fill", A) + "/>");
       out.push(text("lab", 6, 16, vi ? "tỉ số khả năng của A so với B" : "odds of A against B", "start"));
       out.push(text("lab", (X0 + X1) / 2, FOOT + 32, vi ? "sai số, ppm" : "error, in ppm"));

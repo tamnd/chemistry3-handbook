@@ -1,0 +1,80 @@
+# T1, chapter 10. Two flows for each half of an hour. The still picture is figs/T1/t1-10-flows-by-hand.py.
+inputs:
+  - key: in1
+    label: {en: "In, first half hour", vi: "Dòng vào, nửa giờ đầu"}
+    unit: "L/min"
+    min: 0
+    max: 10
+    step: 1
+    start: 8
+  - key: out1
+    label: {en: "Out, first half hour", vi: "Dòng ra, nửa giờ đầu"}
+    unit: "L/min"
+    min: 0
+    max: 10
+    step: 1
+    start: 3
+  - key: in2
+    label: {en: "In, second half hour", vi: "Dòng vào, nửa giờ sau"}
+    unit: "L/min"
+    min: 0
+    max: 10
+    step: 1
+    start: 5
+  - key: out2
+    label: {en: "Out, second half hour", vi: "Dòng ra, nửa giờ sau"}
+    unit: "L/min"
+    min: 0
+    max: 10
+    step: 1
+    start: 3
+readout:
+  - key: mid
+    label: {en: "Content after 30 minutes", vi: "Lượng nước sau 30 phút"}
+    unit: "L"
+    digits: 0
+  - key: end
+    label: {en: "Content after 60 minutes", vi: "Lượng nước sau 60 phút"}
+    unit: "L"
+    digits: 0
+say:
+  trick:
+    en: "The inflow falls, and the content still rises. It rises as long as more goes in than out."
+    vi: "Dòng vào giảm mà lượng nước vẫn tăng. Nước còn tăng chừng nào dòng vào còn lớn hơn dòng ra."
+  mirror:
+    en: "The inflow grows, and the content still falls. It falls as long as more goes out than in."
+    vi: "Dòng vào tăng mà lượng nước vẫn giảm. Nước còn giảm chừng nào dòng ra còn lớn hơn dòng vào."
+  peak:
+    en: "The content is highest in the middle. There the flows change places, and more goes out than in."
+    vi: "Lượng nước lớn nhất ở giữa giờ. Từ đó dòng ra lớn hơn dòng vào."
+  valley:
+    en: "The content is lowest in the middle. There the flows change places, and more goes in than out."
+    vi: "Lượng nước nhỏ nhất ở giữa giờ. Từ đó dòng vào lớn hơn dòng ra."
+  still:
+    en: "In and out are equal all the time. The water flows, and the content stands still."
+    vi: "Dòng vào luôn bằng dòng ra. Nước vẫn chảy, còn lượng nước đứng yên."
+  empty:
+    en: "The tank runs empty. From then on, no more can flow out than flows in."
+    vi: "Bể cạn. Từ lúc đó, dòng ra không thể lớn hơn dòng vào."
+  plain:
+    en: "The slope of the content is in minus out, in each half of the hour."
+    vi: "Trong mỗi nửa giờ, độ dốc của lượng nước bằng dòng vào trừ dòng ra."
+# By hand, from 300 L: 300 + 30 x (8 - 3) = 450, 450 + 30 x (5 - 3) = 510. 300 + 30 x (0 - 10) = 0, and it stays at 0.
+# 300 + 30 x (2 - 6) = 180, 180 + 30 x (4 - 6) = 120. 300 - 30 x 8 = 60, 60 - 30 x 4 = -60, so empty.
+checks:
+  - in: {in1: 8, out1: 3, in2: 5, out2: 3}
+    out: {mid: 450, end: 510, say: trick}
+  - in: {in1: 2, out1: 6, in2: 4, out2: 6}
+    out: {mid: 180, end: 120, say: mirror}
+  - in: {in1: 8, out1: 3, in2: 1, out2: 3}
+    out: {mid: 450, end: 390, say: peak}
+  - in: {in1: 1, out1: 3, in2: 6, out2: 3}
+    out: {mid: 240, end: 330, say: valley}
+  - in: {in1: 4, out1: 4, in2: 7, out2: 7}
+    out: {mid: 300, end: 300, say: still}
+  - in: {in1: 0, out1: 10, in2: 0, out2: 10}
+    out: {mid: 0, end: 0, say: empty}
+  - in: {in1: 0, out1: 8, in2: 0, out2: 4}
+    out: {mid: 60, end: 0, say: empty}
+  - in: {in1: 10, out1: 0, in2: 10, out2: 0}
+    out: {mid: 600, end: 900, say: plain}

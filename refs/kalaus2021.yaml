@@ -14,3 +14,4 @@ open: true
 note: "Table 2 has the open share of sugars, measured in two ways. Licence CC BY 4.0."
 uses:
   B1/10: "The share of the open chain of glucose in water."
+  O2/13: "The share of the open chain in glucose, mannose, galactose and idose in water."

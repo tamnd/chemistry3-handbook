@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-08-turn-the-tolerance from figs/F5/f5-08-choose.py, function turn; fig:mny-turn -->
-<metadata id="m3-figure">{"name": "f5-08-turn-the-tolerance", "source": "figs/F5/f5-08-choose.py", "function": "turn", "labels": ["fig:mny-turn"], "sha256": "6e970cbfeeaaf17445a8b17cb665723537034930e7d22eac76ed7275bc155466", "kind": "graph", "alt": "Steps that the program chose with the tolerance 0.001, on axes with powers of ten: one dot for a step, from tiny steps to steps of 16,000 seconds. Beside it stand 285 steps, 3 refused, A at 40 seconds 0.715926. In the interactive version you change the tolerance and see the error and the work."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-turn-the-tolerance", "source": "figs/F5/f5-08-choose.py", "function": "turn", "labels": ["fig:mny-turn"], "sha256": "403dc50c54536275bb8d8340bc37b4fb83419c1efb8e8b9c8cdb0238290ee182", "kind": "graph", "alt": "Steps that the program chose with the tolerance 0.001, on axes with powers of ten: one dot for a step, from tiny steps to steps of 16,000 seconds. Beside it stand 285 steps, 3 refused, A at 40 seconds 0.715926. In the interactive version you change the tolerance and see the error and the work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

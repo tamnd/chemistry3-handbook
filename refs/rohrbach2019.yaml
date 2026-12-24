@@ -1,0 +1,15 @@
+key: rohrbach2019
+type: article
+authors: [Simon Rohrbach, Andrew J. Smith, Jia Hao Pang, Darren L. Poole, Tell Tuttle, Shunsuke Chiba, John A. Murphy]
+title: "Concerted Nucleophilic Aromatic Substitution Reactions"
+journal: Angewandte Chemie International Edition
+volume: 58
+number: 46
+year: 2019
+pages: "16368-16388"
+doi: 10.1002/anie.201902216
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6899550/
+open: true
+note: "A review under the licence CC BY 4.0. We read a part of it: the introduction and the cases in which the order of the halogens is the reverse."
+uses:
+  O2/11: "That some exchanges on rings are one step, and that the order of the halogens is then the old one."

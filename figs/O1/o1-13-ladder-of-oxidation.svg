@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure o1-13-ladder-of-oxidation from figs/O1/o1-13-ladder-of-oxidation.py, function ladder; fig:oxy-ladder -->
-<metadata id="m3-figure">{"name": "o1-13-ladder-of-oxidation", "source": "figs/O1/o1-13-ladder-of-oxidation.py", "function": "ladder", "labels": ["fig:oxy-ladder"], "sha256": "1645add74ff97112fd9cd17585211719071f266de5421bc3cc1815203b777a00", "kind": "structure", "alt": "Three ladders side by side. The primary alcohol ethanol has two marked hydrogen atoms and climbs over ethanal to ethanoic acid. The secondary alcohol propan-2-ol has one marked hydrogen atom and climbs to propanone. The tertiary alcohol 2-methylpropan-2-ol has none and stays on the lowest rung."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-ladder-of-oxidation", "source": "figs/O1/o1-13-ladder-of-oxidation.py", "function": "ladder", "labels": ["fig:oxy-ladder"], "sha256": "32c43f03a6c060220748323a421c9157d577a6b747994c5b761a9cd947b79678", "kind": "structure", "alt": "Three ladders side by side. The primary alcohol ethanol has two marked hydrogen atoms and climbs over ethanal to ethanoic acid. The secondary alcohol propan-2-ol has one marked hydrogen atom and climbs to propanone. The tertiary alcohol 2-methylpropan-2-ol has none and stays on the lowest rung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

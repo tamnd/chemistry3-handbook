@@ -28,5 +28,5 @@ def two(c):
             f.curve(lambda s: enzyme(10 ** s), -2, 2, color=FORWARD)
             f.curve(lambda s: partner(10 ** s), -2, 2, color=BACK)
             c.text(f(2, 1.01), "an enzyme", pos="right", gap=5, color=FORWARD)
-            c.text(f(2, 0.51), "a guest with", pos="right", gap=5, color=BACK)
-            c.text(f(2, 0.22), "a partner", pos="right", gap=5, color=BACK)
+            c.text(f(2, 0.67), "a guest with", pos="right", gap=5, color=BACK)
+            c.text(f(2, 0.38), "a partner", pos="right", gap=5, color=BACK)

@@ -2,7 +2,7 @@
 # in the sample S38:4. The knobs take away a shift a and a tilt b: x0 = (x - a)/b. The still picture is figs/A1/a1-14-turn-the-knobs.py.
 inputs:
   - key: a
-    label: {en: "Shift a", vi: "Độ dời a"}
+    label: {en: "Shift a", vi: "Độ dịch a"}
     unit: "µmol/L"
     min: -5
     max: 15
@@ -17,11 +17,11 @@ inputs:
     start: 1
 readout:
   - key: one
-    label: {en: "First control (has 15.4)", vi: "Mẫu kiểm tra thứ nhất (có 15,4)"}
+    label: {en: "First control (has 15.4)", vi: "Mẫu kiểm soát thứ nhất (có 15,4)"}
     unit: "µmol/L"
     digits: 1
   - key: two
-    label: {en: "Second control (has 46.2)", vi: "Mẫu kiểm tra thứ hai (có 46,2)"}
+    label: {en: "Second control (has 46.2)", vi: "Mẫu kiểm soát thứ hai (có 46,2)"}
     unit: "µmol/L"
     digits: 1
   - key: sample
@@ -31,13 +31,13 @@ readout:
 say:
   home:
     en: "Both controls lie on the diagonal. Now you can read the sample."
-    vi: "Cả hai mẫu kiểm tra nằm trên đường chéo. Bây giờ bạn đọc được mẫu cần đo."
+    vi: "Cả hai mẫu kiểm soát nằm trên đường chéo. Bây giờ bạn đọc được mẫu cần đo."
   shift:
     en: "Both controls miss the diagonal by nearly the same amount. Turn the shift."
-    vi: "Cả hai mẫu kiểm tra lệch khỏi đường chéo gần như cùng một lượng. Hãy vặn độ dời."
+    vi: "Cả hai mẫu kiểm soát lệch khỏi đường chéo gần như cùng một lượng. Hãy vặn độ dịch."
   tilt:
     en: "The two controls miss the diagonal by different amounts. Turn the tilt."
-    vi: "Hai mẫu kiểm tra lệch khỏi đường chéo những lượng khác nhau. Hãy vặn độ nghiêng."
+    vi: "Hai mẫu kiểm soát lệch khỏi đường chéo những lượng khác nhau. Hãy vặn độ nghiêng."
 # By hand: (23.8 - 8.7)/0.97 = 15.567, (53.4 - 8.7)/0.97 = 46.082 and (62.2 - 8.7)/0.97 = 55.155.
 checks:
   - in: {a: 0, b: 1}

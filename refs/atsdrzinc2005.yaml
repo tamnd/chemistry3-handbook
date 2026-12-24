@@ -1,0 +1,11 @@
+key: atsdrzinc2005
+type: report
+title: "Toxicological Profile for Zinc"
+publisher: Agency for Toxic Substances and Disease Registry, Atlanta
+year: 2005
+url: https://www.atsdr.cdc.gov/toxprofiles/tp60.pdf
+accessed: 2026-12-24
+open: true
+note: Read in the public health statement (page 4) and in the part on breathing. Zinc dust and the fumes of smelting and welding can cause metal fume fever, which goes away again when the person is out of the smoke.
+uses:
+  F6/04: "The smoke of hot zinc gives people a fever."

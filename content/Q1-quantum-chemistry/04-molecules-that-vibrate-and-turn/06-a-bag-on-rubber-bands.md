@@ -78,7 +78,7 @@ What we expect, computed and not measured. The line does not go through zero, be
 *The place where the line cuts the axis* is not zero. It lies near −12 g in our model. With no salt at all there is still something that swings: the bag, the string, and a part of the chain. The upper end of the chain does not move and its lower end moves with the bag, so about a third of its mass counts. Does your line cut the axis near the mass of your bag plus one third of the chain?
 
 **From the bag to the atom.** Compare your bag of 100 g with the H atom in $\ce{HCl}$. The spring of the bond is about 40 times as stiff as our chain. That is not much. The mass is what counts, $\qty{1.6e-27}{kg}$ in place of 0.11 kg. In our model
-$$ \frac{\omega(\ce{HCl})}{\omega(\text{bag})} = \sqrt{\frac{516}{12} \times \frac{0.112}{\qty{1.627e-27}{}}} = \qty{5.4e13}{} . $$
+$$ \frac{\omega(\ce{HCl})}{\omega(\text{bag})} = \sqrt{\frac{516}{12} \times \frac{\qty{0.112}{}}{\qty{1.627e-27}{}}} = \qty{5.4e13}{} . $$
 While the bag swings once, the bond swings fifty million million times. Put in your own numbers.
 
 And the ladder? One step of the bag is $\hbar\omega = \qty{1.1e-33}{J}$. The swing of 2 cm has 2.4 mJ, and that is some $10^{30}$ steps. No instrument will ever see one of them.

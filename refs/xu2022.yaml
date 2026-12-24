@@ -10,3 +10,5 @@ pages: "45"
 doi: 10.3390/polym14010045
 open: true
 note: Table 1 has the heat of burning of the wood of five trees, dried, in a bomb calorimeter, with and without bark. With no bark it goes from 17.5 kJ/g for beech to 19.7 kJ/g for fir.
+uses:
+  T1/09: "The heat of burning of spruce wood, 18.7 kJ/g."

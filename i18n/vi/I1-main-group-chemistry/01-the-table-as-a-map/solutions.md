@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:where-the-map-ends
 1. $\ce{NF5}$ và $\ce{OF6}$. Nitơ và oxygen là nguyên tố đầu nhóm, và không có chỗ cho năm hay sáu láng giềng. $\ce{PF5}$ và $\ce{SF6}$ thì có thật.
-2. Hai liên kết đơn đem lại $2 \times 266 = 532$ kJ/mol, nhiều hơn 429 của một liên kết đôi. Trong một vòng hay một chuỗi, nguyên tử nào cũng có hai liên kết đơn. Vậy cứ hai nguyên tử thì tính hai liên kết đơn, so với một liên kết đôi trong phân tử nhỏ.
+2. Hai liên kết đơn đem lại $2 \times 266 = 532$ kJ/mol, nhiều hơn 429 của một liên kết đôi. Trong một vòng hay một mạch, nguyên tử nào cũng có hai liên kết đơn. Vậy cứ hai nguyên tử thì tính hai liên kết đơn, so với một liên kết đôi trong phân tử nhỏ.
 3. Carbon, láng giềng phía trên. Nó là nguyên tố đầu nhóm, và electron của nó đắt hơn hẳn electron của các nguyên tố khác trong cột.
 4. Ai đo, và đo trên cái gì? Chưa ai có một mẩu tennessine nào. Nếu con số do tính toán mà ra thì trang ấy phải nói tính bằng phương pháp nào, và sai số có thể lớn đến đâu.
 :::
@@ -126,7 +126,7 @@ Trong tuýp không có kim loại lithium. Lithium ở đó là ion $\ce{Li+}$ t
 ::: solution exr:trd-lithium-grease
 1. Kim loại phản ứng với nước vì nó có một electron để cho đi. Ion thì không còn electron nào để cho. Cũng như thế, ngày nào bạn cũng ăn ion sodium trong muối, mà không bao giờ chạm vào kim loại natri.
 2. Carbonate, phosphate và fluoride của lithium khó tan, còn các muối ấy của natri tan tốt hơn nhiều. Điều này gợi nhớ đến magnesium, một bước sang phải và một bước xuống dưới.
-3. Không. Đó là một sự giống nhau, và nó làm cho cách cư xử ấy nghe hợp lí. Xà phòng còn có một chuỗi dài, mà về các chuỗi thì bản đồ không nói gì. Mỡ bôi trơn cư xử thế nào ở 190 °C thì phải đo.
+3. Không. Đó là một sự giống nhau, và nó làm cho cách cư xử ấy nghe hợp lí. Xà phòng còn có một mạch dài, mà về các mạch thì bản đồ không nói gì. Mỡ bôi trơn cư xử thế nào ở 190 °C thì phải đo.
 :::
 
 ::: answer exr:trd-two-trends

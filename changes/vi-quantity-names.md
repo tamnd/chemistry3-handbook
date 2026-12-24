@@ -1,0 +1,1 @@
+- Fixed: the table of symbols in the Vietnamese books now has Vietnamese names for the quantities of all volumes. 181 names were missing, most of them in P2, F1, F3, P4 and F5, and the table printed them in English. The names use the words of the translated chapters: "số tỉ lượng" for the stoichiometric number, and "giai đoạn" for a step in P4.
