@@ -59,4 +59,4 @@ The address of Crookes takes an hour to read, and the anger of his critics is pr
 - @fig:brd-saltpetre-photo: workers inside a saltpetre works, about 1900, photographer unknown. Museo Histórico Nacional, Chile, FD-000241, shown by Memoria Chilena, Biblioteca Nacional de Chile. The record says that the picture is part of the common heritage and may be used and reproduced freely. <https://www.memoriachilena.gob.cl/602/w3-article-67919.html>
 - @fig:brd-immerwahr: Clara Immerwahr, about 1890, photographer unknown. Public domain, by the mark on its record at Wikimedia Commons. <https://commons.wikimedia.org/wiki/File:Clara_Immerwahr.jpg>
 
-The pictures were cut to their frame and made smaller. Nothing in them was painted over. All other pictures of this chapter are drawn by programs.
+The portrait was cut to its frame and made smaller. The other picture is as the library shows it, with its mark in the corner. Nothing was painted over. All other pictures of this chapter are drawn by programs.

@@ -41,9 +41,9 @@ How long do 100 million new acres last?
 
 *The growth.* His table has 516.5 million bread-eaters in 1898 and 746.1 million in 1931. In 33 years the number grows by the factor 1.445. A year has the 33rd root of this, 1.0112, so the growth is 1.12 percent a year.
 
-*The years.* The need starts at 183 million acres. It reaches 263 million when $1.0112^{\,n} = 263/183 = 1.437$. This gives $n = \ln 1.437/\ln 1.0112 = 32.5$ years.
+*The years.* The need starts at 183 million acres. It reaches 263 million when $1.0112^{\,n} = 263/183 = 1.437$. This gives $n = \ln 1.437/\ln 1.0112 = 32.6$ years.
 
-*The answer.* $1898 + 32.5$ is the end of 1930. His table says 264 million acres for 1931, and he prints the year 1931.
+*The answer.* $1898 + 32.6$ falls in 1930. His table says 264 million acres for 1931, and he prints the year 1931.
 
 *Look back.* Did you get 1941? Then you started from 163, the acres that were sown. The mouths do not wait for the plough. The need of 1898 is where the growth begins, and it was already ahead of the land.
 :::
@@ -66,8 +66,8 @@ Many people doubt the growth first, or the land. His critic Edward Atkinson of B
 
 The sum says: look at the acre. And a tenth is little for it. In the same year an acre in Denmark gave 41.8 bushels, an acre in the United Kingdom 29.1 and an acre in Russia 8.6 [@crookes1899, page 12]. The average of 12.7 is no law of nature. It is what farmers did.
 
-::: figure fig:brd-move-the-yield {fig=f6-12-move-the-yield width=1}
-Move the yield of an acre and see the year move. At 12.7 bushels the line of the need meets the line of the land in 1931. In print you see the case of Crookes in @fig:brd-bread-eaters.
+::: figure fig:brd-move-the-yield {fig=f6-12-move-the-yield width=1 interactive=brd-move-the-yield}
+Move the yield of an acre and see the year move. At 12.7 bushels the line of the need meets the line of the land in 1931. In print you see three yields: 12.7, 14 and 20 bushels.
 :::
 
 This is where the speech was going. Of the four numbers one can be changed by people who want to change it, and Crookes knew by whom.

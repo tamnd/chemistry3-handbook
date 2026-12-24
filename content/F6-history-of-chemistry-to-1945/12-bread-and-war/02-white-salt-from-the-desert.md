@@ -8,7 +8,7 @@ Between the Andes and the Pacific lies a strip of land where it almost never rai
 
 In 1913 a geographer, Walter Tower, came home from there and told what he had seen [@tower1913]. A place where saltpetre was won was called an *oficina*. Men broke the hard crust into pieces with heavy hammers and loaded it into carts. In the works the salt was dissolved out of it with hot water. About 40,000 people worked in these places. Most of them came from Chile, Peru and Bolivia, and the wages drew them, for they were higher than elsewhere. A man got between 6 and 15 pesos a day, a boy 3 or 4.
 
-::: figure fig:brd-saltpetre-photo {fig=f6-12-saltpetre-of-chile width=0.5}
+::: figure fig:brd-saltpetre-photo {fig=f6-12-saltpetre-of-chile width=0.4}
 Workers inside an *oficina*, about 1900. The record of the picture gives the year and the museum, and none of their names [@memoriachilena2026].
 :::
 

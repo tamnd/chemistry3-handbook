@@ -56,8 +56,8 @@ A thing, a process or a piece of knowledge has a **dual use** when it can serve 
 
 The definition has two halves, and people like to quote only the first one. "Every knife can cut bread or hurt" is true, and it ends the talk. The second half begins it: who decided, when, and what could this person know? For ammonia we can answer. In September 1914 Carl Bosch made a promise. The High Command accepted it. The state paid.
 
-::: figure fig:brd-roads-by-year {fig=f6-12-two-roads-by-year width=1}
-What reached the works from 1913 to 1919: an order, a promise, a plant, a second works, an end, a treaty. Step through the years. In print you see all of them at once in @fig:brd-one-sack and in the text.
+::: figure fig:brd-roads-by-year {fig=f6-12-two-roads-by-year width=1 interactive=brd-two-roads}
+What reached the works from 1913 to 1919: an order, a promise, a plant, a second works, an end, and the leave to go on [@basfbosch2026]. On the screen you can step through the six moments.
 :::
 
 Did he regret it? He wrote almost nothing about himself. But for a speech in 1932 he prepared some sentences on that time. When he had done what he was asked to do, he said there, he had often wondered whether it would not have been better to fail:

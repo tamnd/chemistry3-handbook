@@ -33,7 +33,7 @@ The sheet for the lab. The first line is the sum of Crookes, and the second one 
 | new land | 1927 | 1934 |
 | growth in percent | 1934 | 1928 |
 
-With his own numbers you get 1930.5, and he prints 1931.
+With his own numbers you get 1930.6, and he prints 1931.
 
 **Two numbers rule, and they are twins.** What one person eats and what one acre gives move the year by about nine years. They stand above and below the same line of the fraction, so a tenth more of one is nearly the same as a tenth less of the other.
 

@@ -45,7 +45,7 @@ Ninety-eight years, from The Hague to the day on which the convention of 1993 ca
 Use, making, keeping: which text forbids which? An empty field is a gap through which somebody can walk.
 :::
 
-The empty fields tell a story. After 1925 many states signed that they would not use gas, and went on making it. Some said that they would not be the first to use it. France and Britain were slow to ratify, and the United States did it only in 1975 [@schmidt2017]. For seventy years the law forbade the deed and allowed everything that leads up to it.
+The empty fields tell a story. After 1925 many states signed that they would not use gas, and went on making it. Some said that they would not be the first to use it. France and Britain were slow to ratify, and the United States did it only in 1975 [@schmidt2017]. Apart from the rules for Germany, the law of nations forbade the deed for almost seventy years and allowed everything that leads up to it.
 
 The convention of 1993 closed this gap, and it did a second thing that no earlier text had done. It has inspectors. They may enter a works and look. The convention has 193 member states, and the last of the stocks that the states had declared have been destroyed [@cwcarticle1]. It does not follow that nobody breaks it. But one can no longer say that it was not forbidden.
 

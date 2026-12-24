@@ -4,7 +4,7 @@ title: Summary
 
 A sum, a desert, a works, a day in April, and a sentence on paper. The question of the opening was: was it the same discovery? It was the same *gas* in the sack for the field and in the sack for the guns. But they were two decisions, and a discovery does not make decisions.
 
-- *The sum of Crookes.* 516.5 million bread-eaters needed the wheat of 183 million acres, and 163 were sown. With 100 million new acres and a growth of 1.12 percent a year the land is used up at the end of 1930.
+- *The sum of Crookes.* 516.5 million bread-eaters needed the wheat of 183 million acres, and 163 were sown. With 100 million new acres and a growth of 1.12 percent a year the land is used up in 1930.
 - *Its weak place* is the wheat of an acre. A tenth more moves the year by nine years, and a tenth more new land moves it by three.
 - *A question chooses whom it counts.* His bread-eaters were not all people who ate bread.
 - *The desert of Chile* sent out 1.45 million tons of saltpetre in 1900 and 2.74 in 1913. In the war a third was missing in 1914, and in its last five months it was nearly four fifths.

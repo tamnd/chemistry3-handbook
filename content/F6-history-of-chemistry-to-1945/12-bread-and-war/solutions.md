@@ -5,7 +5,7 @@ title: Answers
 ## The checks
 
 ::: answer chk:brd-year
-More than half as long: 18.3 years and not 32.5, which is 56 percent. The land of the invented world is used up in 1916. It would be half the time only at twice the rate, and 2 is less than twice 1.12. The two rates give the answer at once: $1.12/2 = 0.56$.
+More than half as long: 18.3 years and not 32.6, which is 56 percent. The land of the invented world is used up in 1916. It would be half the time only at twice the rate, and 2 is less than twice 1.12. The two rates give the answer at once: $1.12/2 = 0.56$.
 :::
 
 ::: answer chk:brd-desert
@@ -126,6 +126,10 @@ Write the need after one year, after two years, after $n$ years. Then take the l
 3. $0.1/0.0112 = 8.9$ years. The exact values are $\ln 1.1/\ln 1.0112 = 8.6$ and $\ln 0.9/\ln 1.0112 = -9.5$. The logarithm is a curve, and a step down on it is longer than a step up. In the table the yield gives 1939 and 1921 for this reason.
 4. $n = A/\ln(1 + g) \approx A/g$ with $A = \ln(Ly/(cP))$. If $g$ gets the factor 1.1, $n$ gets the factor $1/1.1 = 0.91$, so it loses 9 percent of itself. This is as much as $\delta/g$ when $0.1\,n = 0.1/g$, so $n = 1/g = 89$ years.
 5. For a sum over 300 years the growth is the number that carries the rest: a tenth more growth moves the end by 27 years, and the other numbers still move it by nine. And nobody knows the growth of the next 300 years to a tenth. So the further ahead somebody computes, the less one should look at the land and the more at the people.
+
+::: figure fig:brd-answer-year {fig=f6-12-answer-year width=0.9}
+For @exr:brd-derive-the-year. How far the year moves when one number changes by a tenth, for ends that are more or less far away. The yield moves it by the same step at each distance. The growth moves it more, the further away the end is, and they are equal near 89 years.
+:::
 :::
 
 ::: hint exr:brd-three-decisions
@@ -187,8 +191,4 @@ Begin with the share 0.48, and go from grams to moles to atoms. For part 3 think
 3. Take a world of two halves that trade no food. One half uses fertiliser on all its fields and could feed almost nobody without it. The other half uses none. Then about half of all people are fed by it, but in the bodies of one half there is no such nitrogen at all, and in the other half there is much more than 48 percent. The first number counts people who could not be fed. The second one follows atoms.
 4. 9000 tons are 9 million kg. A bread-eater needs 2.57 kg a year in the grain, so this makes $9{,}000{,}000/2.57 = 3.5$ million people.
 5. At Rothamsted one third arrived in the grain. This leaves $3.5 \times 0.33 = 1.2$ million people. Milling takes a part of it, too, and the seed takes some. So the first works from the air could feed a large city. It took many works to feed a continent.
-:::
-
-::: figure fig:brd-answer-year {fig=f6-12-answer-year width=0.9}
-For @exr:brd-derive-the-year. How far the year moves when one number changes by a tenth, for ends that are more or less far away. The yield moves it by the same step at each distance. The growth moves it more, the further away the end is, and they are equal near 89 years.
 :::

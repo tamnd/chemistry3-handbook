@@ -18,6 +18,6 @@ The process has two names, the war has generals, and the speech has a knight. Lo
 
 *The women in Haber's institute.* In the war it had some two thousand people, and most of them were women [@friedrichjames2017]. The histories name the scientists. We have seen no name of one of these women.
 
-*The men of the two divisions.* They are in @sec:brd-those-opposite. In 1929 people from Brittany put up a memorial at the place, with an old stone cross from their own country [@guingamp2015]. For the soldiers from North Africa our sources have a number of the division and no names at all. This is a gap in what we have read, and perhaps it is one in what was written.
+*The men of the two divisions.* They are in @sec:brd-those-opposite. In 1929 people from Brittany put up a memorial at the place, with an old stone cross from their own country [@guingamp2015]. For the soldiers from North Africa our sources have the number 45 and no names at all. This is a gap in what we have read, and perhaps it is one in what was written.
 
 Who is missing? The farmers who strewed the first sacks. The children of @sec:brd-clara-immerwahr, 57 of them, who ate at somebody's table in the winter of 1914, in a country that was running out of bread. And the millions who are alive because of a works, and who have never heard of it.
