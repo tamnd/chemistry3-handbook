@@ -171,7 +171,7 @@
     vi: điểm sôi bọt
   forms:
     en: [bubble points]
-  home: T1/07-two-phases-in-one-tank
+  home: T1/07-two-phases-in-one-tank/03-first-bubble-last-drop
   prerequisites: [vapour-pressure]
 - id: flash-separation
   term:
@@ -179,7 +179,7 @@
     vi: bay hơi tức thời
   forms:
     en: [flash separations]
-  home: T1/07-two-phases-in-one-tank
+  home: T1/07-two-phases-in-one-tank/04-split-a-feed
   prerequisites: [bubble-point, mass-balance]
 - id: energy-balance
   term:

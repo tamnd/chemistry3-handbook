@@ -18,7 +18,7 @@ Propane (red) and butane (grey) at 20 °C. In the liquid every second molecule i
 
 Count in @fig:fls-vapour-is-richer. In the liquid it is one to one. In the vapour it is four to one. You will compute the four to one in the next section. For now it is enough to see the *direction*: the vapour is richer in the substance that leaves more easily, and the liquid is richer in the other one.
 
-What if you look at the liquid alone, then at the vapour alone, and forget the feed? Then you cannot know how much of each there is. A bucket of vapour with four fifths of propane can come from a large tank or from a small one. The mixtures tell you *what* is where, and the balance tells you *how much*. This chapter needs both. That is all there is to it, and it is more than it sounds.
+What if you look at the liquid, then at the vapour, and forget the feed? Then you cannot know how much of each there is. A bucket of vapour with four fifths of propane can come from a large tank or from a small one. The mixtures tell you *what* is where, and the balance tells you *how much*. This chapter needs both. That is all there is to it, and it is more than it sounds.
 
 ## Who leaves more easily? {#sec:fls-who-leaves}
 

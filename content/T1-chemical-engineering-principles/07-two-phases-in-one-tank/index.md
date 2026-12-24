@@ -12,7 +12,7 @@ What is wrong with the first gas? It is not frozen. It has not leaked. There is 
 
 "It is too cold for it." Yes, but both cartridges lay in the same snow. Something is *different* in them, and no scale shows it. In this chapter you find out what it is, and you need only a balance and two numbers from a table.
 
-> **Never warm a cartridge.** No flame, no hot water, no second stove and no car heater. The pressure inside climbs, and the cartridge can burst. A stove also has no place in a tent or in a car, because it makes carbon monoxide, a gas that nobody can see or smell. The answer to a cold morning is another mixture, chosen at home.
+> **Never warm a cartridge.** No flame, no hot water, no second stove and no car heater. The pressure inside climbs, and the cartridge can burst [@primussafety2015]. A stove also has no place in a tent or in a car, because it makes carbon monoxide, a gas that nobody can see or smell [@nhscarbonmonoxide2025]. The answer to a cold morning is another mixture, chosen at home.
 
 A cartridge is a small tank with a liquid at the bottom and a gas on top. In a refinery the tank is as high as a house, and in a plant that makes fresh water from the sea it is as long as a train. The question is the same each time: two layers stand in one tank, and what is in which?
 

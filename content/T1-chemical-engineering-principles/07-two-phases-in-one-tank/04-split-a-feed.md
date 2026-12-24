@@ -25,7 +25,7 @@ What is unknown? The two shares in the vapour, the two shares in the liquid, and
 Five locks. The balances and the sums open three of them. The last two keys are the ratios $K$: they come from a table of measurements, and no balance can replace them.
 :::
 
-The missing keys are the two ratios, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Now it is five for five. This is the point of the whole chapter. *A balance alone cannot split a feed.* It needs to know what liquid and vapour agree on, and only an experiment can tell.
+The missing keys are the two ratios, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Now it is five for five. This is the point of the whole chapter. *A balance cannot split a feed without help.* It needs to know what liquid and vapour agree on, and only an experiment can tell.
 
 ## One equation for one share {#sec:fls-one-equation}
 
