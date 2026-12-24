@@ -1,0 +1,12 @@
+key: mesmer1991
+type: report
+authors: [R. E. Mesmer, H. F. Holmes]
+title: "pH, Definition and Measurement at High Temperatures"
+publisher: Oak Ridge National Laboratory
+year: 1991
+url: https://www.osti.gov/servlets/purl/5388530
+accessed: 2026-12-23
+open: true
+note: "Report CONF-9108114, number 3. The part on liquid junctions was read, with its table of computed junction potentials."
+uses:
+  P7/02: "The size of junction potentials with and without a strong bridge."

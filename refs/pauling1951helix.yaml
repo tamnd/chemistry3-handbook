@@ -1,0 +1,16 @@
+key: pauling1951helix
+type: article
+authors: [Linus Pauling, Robert B. Corey, H. R. Branson]
+title: "The structure of proteins: Two hydrogen-bonded helical configurations of the polypeptide chain"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "37"
+number: "4"
+year: 1951
+pages: "205-211"
+doi: "10.1073/pnas.37.4.205"
+url: "https://doi.org/10.1073/pnas.37.4.205"
+accessed: 2026-12-24
+open: false
+note: "The entry of the paper at Crossref was read, and not the paper."
+uses:
+  B1/04: "Named in the history of the helix."
