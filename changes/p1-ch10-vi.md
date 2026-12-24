@@ -1,4 +1,0 @@
-- Added: P1 Chapter 10, Dots That Predict, in Vietnamese, with its 33 figures.
-- Changed: P1 Chapter 10, the home lab with coins: "one atom counts two more" when a pair moves into the middle. The older sentence said it of each atom.
-- Changed: P1 Chapter 10, one displayed equation in the section on formal charge writes its decimals with `\qty`. The values are the same.
-- Fixed: P1 Chapter 9 in Vietnamese, the marks of the second reading: the figure of the nail in wax means a fingernail, and three figures of the home lab use the words of its text. The English description of the wax figure says "fingernail" too.

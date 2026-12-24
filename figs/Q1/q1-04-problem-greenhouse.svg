@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358pt" height="188.86pt" viewBox="0 0 358 188.86">
 <!-- figure q1-04-problem-greenhouse from figs/Q1/q1-04-problem-greenhouse.py, function glowing; fig:vib-problem-greenhouse -->
-<metadata id="m3-figure">{"name": "q1-04-problem-greenhouse", "source": "figs/Q1/q1-04-problem-greenhouse.py", "function": "glowing", "labels": ["fig:vib-problem-greenhouse"], "sha256": "a2967fb21a948be63aba24e1a615c9fd57f570427226afd16394ca4d2419651e", "kind": "graph", "alt": "The glow against the wavenumber from 0 to 2,600 per centimetre: a hill with its top at 565 and a long slope to the right. Three upright lines mark 667, close to the top, 1333, on the slope at about 0.4, and 2349, where the glow is almost zero."}</metadata>
+<metadata id="m3-figure">{"name": "q1-04-problem-greenhouse", "source": "figs/Q1/q1-04-problem-greenhouse.py", "function": "glowing", "labels": ["fig:vib-problem-greenhouse"], "sha256": "4b603e28027a0d3b543fe74d52d4e287f321e691aacee44ba93d2fcab61e3943", "kind": "graph", "alt": "The glow against the wavenumber from 0 to 2,600 per centimetre: a hill with its top at 565 and a long slope to the right. Three upright lines mark 667, close to the top, 1333, on the slope at about 0.4, and 2349, where the glow is almost zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,40 +149,32 @@
 <use xlink:href="#glyph-0-0" x="75.441" y="170.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="112.315" y="170.763"/>
-<use xlink:href="#glyph-0-3" x="116.019" y="170.763"/>
+<use xlink:href="#glyph-0-2" x="112.979" y="170.763"/>
+<use xlink:href="#glyph-0-3" x="116.682" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="118.434" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="122.138" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="125.841" y="170.763"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="119.093" y="170.763"/>
-<use xlink:href="#glyph-0-0" x="122.796" y="170.763"/>
-<use xlink:href="#glyph-0-0" x="126.499" y="170.763"/>
+<use xlink:href="#glyph-0-2" x="160.652" y="170.771"/>
+<use xlink:href="#glyph-0-3" x="164.355" y="170.771"/>
+<use xlink:href="#glyph-0-1" x="166.107" y="170.771"/>
+<use xlink:href="#glyph-0-0" x="169.811" y="170.771"/>
+<use xlink:href="#glyph-0-0" x="173.514" y="170.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="159.988" y="170.771"/>
-<use xlink:href="#glyph-0-3" x="163.691" y="170.771"/>
+<use xlink:href="#glyph-0-4" x="208.324" y="170.763"/>
+<use xlink:href="#glyph-0-3" x="212.027" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="213.78" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="217.483" y="170.763"/>
+<use xlink:href="#glyph-0-0" x="221.186" y="170.763"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="166.766" y="170.771"/>
-<use xlink:href="#glyph-0-0" x="170.469" y="170.771"/>
-<use xlink:href="#glyph-0-0" x="174.172" y="170.771"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="207.66" y="170.763"/>
-<use xlink:href="#glyph-0-3" x="211.364" y="170.763"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="214.438" y="170.763"/>
-<use xlink:href="#glyph-0-0" x="218.141" y="170.763"/>
-<use xlink:href="#glyph-0-0" x="221.845" y="170.763"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="255.304" y="170.771"/>
-<use xlink:href="#glyph-0-3" x="259.007" y="170.771"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="262.082" y="170.771"/>
-<use xlink:href="#glyph-0-0" x="265.785" y="170.771"/>
-<use xlink:href="#glyph-0-0" x="269.488" y="170.771"/>
+<use xlink:href="#glyph-0-4" x="255.968" y="170.771"/>
+<use xlink:href="#glyph-0-3" x="259.671" y="170.771"/>
+<use xlink:href="#glyph-0-1" x="261.423" y="170.771"/>
+<use xlink:href="#glyph-0-0" x="265.127" y="170.771"/>
+<use xlink:href="#glyph-0-0" x="268.83" y="170.771"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="279.766" y="164.297"/>

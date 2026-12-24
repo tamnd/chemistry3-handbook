@@ -1,0 +1,15 @@
+line,name_in_the_notebook,weight_in_the_notebook,atoms_read_by_us,sum_of_the_simple_weights
+1,hydrogen,1,H,1
+2,oxygen,5.66,O,5.66
+3,azot,4,N,4
+4,carbon (charcoal),4.5,C,4.5
+5,water,6.66,H O,6.66
+6,ammonia,5,N H,5
+7,nitrous gas,9.66,N O,9.66
+8,nitrous oxide,13.66,N N O,13.66
+9,nitric acid,15.32,N O O,15.32
+10,sulphur,17,S,17
+11,sulphureous acid,22.66,S O,22.66
+12,sulphuric acid,28.32,S O O,28.32
+13,carbonic acid,15.8,C O O,15.82
+14,oxide of carbone,10.2,C O,10.16

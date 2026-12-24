@@ -1,12 +1,13 @@
 key: appl1997
 type: report
-title: "The Haber-Bosch Heritage: The Ammonia Production Technology"
 authors: [Max Appl]
-publisher: "International Fertilizer Industry Association, Technical Conference, Sevilla"
+title: "The Haber-Bosch Heritage: The Ammonia Production Technology"
+publisher: 50th Anniversary of the IFA Technical Conference, Sevilla
 year: 1997
 url: https://www.fertilizer.org/wp-content/uploads/2023/01/HABER.pdf
 accessed: 2026-12-24
 open: true
-note: "Used for the number of test runs, the size of the first works in tons a day, and the years."
+note: "A history of ammonia plants by an engineer of BASF: Oppau 1913 with 30 t in a day, a plant for coke of 1940 beside a plant for natural gas of 1991, and a table of costs for 1996 in German marks."
 uses:
   F6/12: "The 2500 formulas and 6500 runs of Mittasch, and the 30 tons a day."
+  T1/12: "The growth of ammonia plants from 1913 to 1991, and the parts of a cost in 1996."

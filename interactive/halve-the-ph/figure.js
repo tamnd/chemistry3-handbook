@@ -56,7 +56,7 @@ chbFigure("halve-the-ph", (function () {
       out.push(text("num", X0 - 6, 69.5, "0", "end"));
       out.push(text("lab", X0 - 6, 32, vi ? "dương" : "plus", "end")); out.push(text("lab", X0 - 6, 108, vi ? "âm" : "minus", "end"));
       out.push(curve(1, 7, 0.02, 66, 44));
-      out.push(seg("m", X(m.guess), 60, X(m.guess), 72, 'stroke-width="3" ' + ink("stroke", col)));
+      out.push(seg("", X(m.guess), 60, X(m.guess), 72, 'stroke-width="3" ' + ink("stroke", col)));
 
       // below: only the interval that is left, always at the same width
       function Z(a) { return X0 + (X1 - X0) * (a - m.lo) / (m.hi - m.lo); }
@@ -67,7 +67,7 @@ chbFigure("halve-the-ph", (function () {
       out.push(text("num", X0 - 6, 213.5, "0", "end"));
       out.push(curve(m.lo, m.hi, top, 210, 48));
       y = Math.max(-1, Math.min(1, over(m.guess) / top));
-      out.push(seg("m", Z(m.guess), 160, Z(m.guess), 260, 'stroke-width="1.2" ' + ink("stroke", col)));
+      out.push(seg("", Z(m.guess), 160, Z(m.guess), 260, 'stroke-width="1.2" ' + ink("stroke", col)));
       out.push('<circle r="4" cx="' + t.f2(Z(m.guess)) + '" cy="' + t.f2(210 - 48 * y) + '" ' + ink("fill", col) + "/>");
       out.push(text("num", X0, 274, t.num(m.lo, 4), "start"));
       out.push(text("num", X1, 274, t.num(m.hi, 4), "end"));
