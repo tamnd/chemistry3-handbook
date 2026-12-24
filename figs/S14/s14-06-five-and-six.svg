@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="149.12pt" viewBox="0 0 311.12 149.12">
 <!-- figure s14-06-five-and-six from figs/S14/s14-06-five-and-six.py, function five_six; fig:shp-five-and-six -->
-<metadata id="m3-figure">{"name": "s14-06-five-and-six", "source": "figs/S14/s14-06-five-and-six.py", "function": "five_six", "labels": ["fig:shp-five-and-six"], "sha256": "4baa0a0bd277afc3ffc2418c522955caadbba7410b6fd8896f52e582a801f56f", "kind": "molecule-3d", "alt": "Left, phosphorus pentafluoride: three F in a pale flat triangle round P with 120 degrees, one F above and one below with 90 degrees to it. Right, sulfur hexafluoride: four F in a pale square round S, one above and one below, 90 degrees everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-five-and-six", "source": "figs/S14/s14-06-five-and-six.py", "function": "five_six", "labels": ["fig:shp-five-and-six"], "sha256": "2b5b0d759e1a22112840546f7c3543dcfa7885cce26dea4cccc35fa54eda08ac", "kind": "molecule-3d", "alt": "Left, phosphorus pentafluoride: three F in a pale flat triangle round P with 120 degrees, one F above and one below with 90 degrees to it. Right, sulfur hexafluoride: four F in a pale square round S, one above and one below, 90 degrees everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

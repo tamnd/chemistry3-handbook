@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure s14-06-balloons-two-three-four from figs/S14/s14-06-balloons-two-three-four.py, function bunches; fig:shp-balloons-two-three-four -->
-<metadata id="m3-figure">{"name": "s14-06-balloons-two-three-four", "source": "figs/S14/s14-06-balloons-two-three-four.py", "function": "bunches", "labels": ["fig:shp-balloons-two-three-four"], "sha256": "7a5e7127993c1c2487b1e417b6eb01e26bdacc53bf89ed48648d436b03e32c1b", "kind": "molecule-3d", "sidecar": "351ca4d394f7cfa39f94d7de9325c9413fb34c4f050d118ae07374f39c2a0408", "alt": "Three bunches of balloons that are tied at one point. Two balloons lie on one line, 180 degrees. Three lie in one plane, 120 degrees. Four stand in space: one points up, and three point down and outward, 109.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-balloons-two-three-four", "source": "figs/S14/s14-06-balloons-two-three-four.py", "function": "bunches", "labels": ["fig:shp-balloons-two-three-four"], "sha256": "27e5645fcf3984299335810a858c44604efd50b97284356a810a53f3a20d2478", "kind": "molecule-3d", "sidecar": "351ca4d394f7cfa39f94d7de9325c9413fb34c4f050d118ae07374f39c2a0408", "alt": "Three bunches of balloons that are tied at one point. Two balloons lie on one line, 180 degrees. Three lie in one plane, 120 degrees. Four stand in space: one points up, and three point down and outward, 109.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure s14-07-ozone-again from figs/S14/s14-07-ozone-again.py, function ozone; fig:rng-ozone -->
-<metadata id="m3-figure">{"name": "s14-07-ozone-again", "source": "figs/S14/s14-07-ozone-again.py", "function": "ozone", "labels": ["fig:rng-ozone"], "sha256": "5fcc7cf11ccd28d694d8a8f04cb0b27ed47a3a48d8eeaf026114b71e5e38742e", "kind": "molecule-3d", "sidecar": "5d3785f3267d663f6aafe366c3f705f57a9c6fcd9a4a0d561fa2c22ea12bfad2", "alt": "Two drawings of ozone with an arrow with two tips between them. In the first one the double line is on the left, and in the second one it is on the right. The end atom with the double line has two lone pairs, the other end atom has three, and the middle atom has one. Right, the molecule with two equal bonds of 127.8 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-ozone-again", "source": "figs/S14/s14-07-ozone-again.py", "function": "ozone", "labels": ["fig:rng-ozone"], "sha256": "25d4d3190e4b2d7fe16897673aea7f09cb9184047c974f9d29ce4588bcd00bf0", "kind": "molecule-3d", "sidecar": "5d3785f3267d663f6aafe366c3f705f57a9c6fcd9a4a0d561fa2c22ea12bfad2", "alt": "Two drawings of ozone with an arrow with two tips between them. In the first one the double line is on the left, and in the second one it is on the right. The end atom with the double line has two lone pairs, the other end atom has three, and the middle atom has one. Right, the molecule with two equal bonds of 127.8 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

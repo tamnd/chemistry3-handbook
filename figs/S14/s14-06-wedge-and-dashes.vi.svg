@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure s14-06-wedge-and-dashes from figs/S14/s14-06-wedge-and-dashes.py, function wedges; fig:shp-wedge-and-dashes -->
-<metadata id="m3-figure">{"name": "s14-06-wedge-and-dashes", "source": "figs/S14/s14-06-wedge-and-dashes.py", "function": "wedges", "labels": ["fig:shp-wedge-and-dashes"], "sha256": "b5e34b1e27c42f1d58b46dd94e11bf57df83c5d56fa6c94d97f9357877435f79", "kind": "molecule-3d", "sidecar": "0d45db1f5fa1340f53828570a22f6759645cc67d06554961640440071b246e42", "alt": "Left, two fingers hold the left ball of a model of methane. One bond goes up and one goes left on the page, one comes toward the reader and one goes away. Right, the same molecule with letters: two plain lines, a full wedge and a row of short dashes. Words beside the lines say: in the page, toward you, away from you."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-wedge-and-dashes", "source": "figs/S14/s14-06-wedge-and-dashes.py", "function": "wedges", "labels": ["fig:shp-wedge-and-dashes"], "sha256": "3ccafb3ce0bb87cb6e3e733210495d62f5cabeefe2cc31c2a276ad66defdc214", "kind": "molecule-3d", "sidecar": "0d45db1f5fa1340f53828570a22f6759645cc67d06554961640440071b246e42", "alt": "Left, two fingers hold the left ball of a model of methane. One bond goes up and one goes left on the page, one comes toward the reader and one goes away. Right, the same molecule with letters: two plain lines, a full wedge and a row of short dashes. Words beside the lines say: in the page, toward you, away from you."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

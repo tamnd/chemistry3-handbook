@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure s14-07-carbonate-three-drawings from figs/S14/s14-07-carbonate-three-drawings.py, function carbonate; fig:rng-carbonate -->
-<metadata id="m3-figure">{"name": "s14-07-carbonate-three-drawings", "source": "figs/S14/s14-07-carbonate-three-drawings.py", "function": "carbonate", "labels": ["fig:rng-carbonate"], "sha256": "561b011582a814052c6f4e8487197fa51b89df5662ef73264a6b6e07f2fdf1fc", "kind": "molecule-3d", "sidecar": "95219e9870c79a55be5d3dfececfd507af93167b641f93bf6e77f3719597f7bd", "alt": "Three drawings of the carbonate ion in brackets with the charge 2 minus, with arrows with two tips between them. The double line goes to the upper, the left and the right oxygen atom in turn. Right, the ion as a flat model with three equal bonds, 128.6 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-carbonate-three-drawings", "source": "figs/S14/s14-07-carbonate-three-drawings.py", "function": "carbonate", "labels": ["fig:rng-carbonate"], "sha256": "57bb811dace3b9f246066fec8f0cd24f884965e370c7dcd9b03af266ffa1be70", "kind": "molecule-3d", "sidecar": "95219e9870c79a55be5d3dfececfd507af93167b641f93bf6e77f3719597f7bd", "alt": "Three drawings of the carbonate ion in brackets with the charge 2 minus, with arrows with two tips between them. The double line goes to the upper, the left and the right oxygen atom in turn. Right, the ion as a flat model with three equal bonds, 128.6 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
