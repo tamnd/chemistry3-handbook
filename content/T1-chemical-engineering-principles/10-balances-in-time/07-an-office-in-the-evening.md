@@ -64,4 +64,6 @@ They can say that the room had two *different* mean times in the same week. This
 
 They cannot say *why*. The page of the set says nothing about doors, windows, a fan or the size of the room. Perhaps a door stood open on some evenings. Perhaps there was wind. We do not know, and nobody can find it in this table. If you ever measure something yourself, write down such things too, even if they look unimportant on the day. Nobody can add them ten years later.
 
+One evening has a jump. On 9 February, a little more than four hours after the last person left, the sensor shows about 900 to 1400 ppm for four minutes, and in the next minute 622 ppm again. The table says that nobody was in the room. Air in a whole room cannot change so fast and back again. So the number belongs to the air close to the sensor, or to the sensor itself. Which of the two it was, the table does not say. We have left the four points in the picture, because a point that somebody takes away in silence is a worse mistake than a strange one.
+
 Look at the end of the curves as well. On 5 February the first two hours lie nearly on a line, and later there is a slow tail. Is this the dead corner of @sec:tim-dead-corner? It could be. Or your value for outside is 20 ppm too low. Near the end you divide two small numbers, and then each of these mistakes looks like a discovery.
