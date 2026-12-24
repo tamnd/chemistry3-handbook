@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: angle
-    label: {en: "Turn of the middle bond, degrees", vi: "Góc xoay của liên kết giữa, độ"}
+    label: {en: "Turn of the middle bond, degrees", vi: "Góc xoay của liên kết ở giữa, độ"}
     min: 0
     max: 180
     step: 5
@@ -23,23 +23,23 @@ inputs:
     start: -60
 readout:
   - key: overlap
-    label: {en: "Overlap across the middle bond", vi: "Mức xen phủ qua liên kết giữa"}
+    label: {en: "Overlap across the middle bond", vi: "Mức xen phủ qua liên kết ở giữa"}
     unit: "%"
     digits: 0
   - key: ends
-    label: {en: "Distance of the two end carbons", vi: "Khoảng cách hai carbon ở hai đầu"}
+    label: {en: "Distance of the two end carbons", vi: "Khoảng cách giữa hai carbon ở hai đầu"}
     unit: "Å"
     digits: 2
 say:
   zigzag:
     en: "The flat zigzag. One long cloud lies over all four carbon atoms."
-    vi: "Dạng zigzag phẳng. Một đám mây dài nằm trên cả bốn nguyên tử carbon."
+    vi: "Dạng gấp khúc phẳng. Một đám mây dài nằm trên cả bốn nguyên tử carbon."
   hook:
     en: "The flat hook. The cloud is long again, and the two ends are near each other."
-    vi: "Dạng móc phẳng. Đám mây lại dài, và hai đầu ở gần nhau."
+    vi: "Cái móc phẳng. Đám mây lại dài, và hai đầu ở gần nhau."
   crossed:
     en: "The two halves stand across each other. The long cloud is broken into two."
-    vi: "Hai nửa vuông góc với nhau. Đám mây dài bị ngắt làm hai."
+    vi: "Hai nửa đứng vuông góc với nhau. Đám mây dài bị ngắt làm hai."
   much:
     en: "On the way from a flat form. Half of the overlap or more is still there."
     vi: "Đang lệch khỏi dạng phẳng. Một nửa sự xen phủ hoặc hơn vẫn còn."

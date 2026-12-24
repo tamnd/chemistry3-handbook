@@ -1,0 +1,8 @@
+"turned coins:": "đồng xu bị lật:"
+"each act turns": "lượt nào cũng lật"
+"thrown coins:": "đồng xu được tung:"
+"half of the acts turn": "nửa số lượt lật"
+"half is gone after 1480 s": "mất một nửa sau 1480 s"
+"ln of the angle": "ln của góc"
+"time in s": "thời gian, s"
+"A graph of ln of the angle against the time in seconds, with nine points that fall on a straight line from 0.39 at the start to -2.12 at 5360 seconds. Two dashed lines start at the same place. The one for turned coins is steep and runs through the points, or a little below them. The one for thrown coins falls half as fast and ends at -0.94, far above the points. A mark shows that half of the rotation is gone at 1480 seconds.": "Đồ thị của ln của góc theo thời gian tính bằng giây, có chín điểm nằm trên một đường thẳng đi xuống từ 0,39 lúc bắt đầu đến âm 2,12 ở 5360 giây. Hai đường nét đứt bắt đầu từ cùng một chỗ. Đường cho đồng xu bị lật thì dốc, và đi qua các điểm hoặc thấp hơn chúng một chút. Đường cho đồng xu được tung giảm chậm bằng một nửa và kết thúc ở âm 0,94, cao hơn các điểm nhiều. Một dấu cho thấy một nửa góc quay đã mất ở 1480 giây."
