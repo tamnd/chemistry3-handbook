@@ -111,7 +111,8 @@ def _general(c, mol, index, xy, at, names, colours, pairs, arrows, bond, letters
         n = a.map
         if n in names:                              # R, X, or a group such as OR
             if names[n]:
-                t, w = molecules._symbol(names[n])
+                t, w = molecules._symbol(names[n].rstrip("'"))
+                t += "'" * names[n].count("'")
                 left = n in h and h[n] == "left" or n not in h and xy[n][0] < -0.1
                 first = names[n][-1:] if left else names[n][:1]
                 shift = (w - molecules._symbol(first)[1]) / 2 * (-1 if left else 1)          # the bond goes to the letter beside it
@@ -261,6 +262,53 @@ def serine(c, x, y, bond=0.75, acyl=None, colours=None, names=None, foot=True):
     return d, at
 
 
+def atom(a, b, c, r, angle, turn):
+    """The atom behind a, b and c, with its distance to c, the angle at c and the turn round the bond from b to c."""
+    angle, turn = math.radians(angle), math.radians(turn)
+    u = (c - b) / np.linalg.norm(c - b)
+    n = np.cross(b - a, u)
+    n /= np.linalg.norm(n)
+    return c + r * (-math.cos(angle) * u + math.sin(angle) * (math.cos(turn) * np.cross(n, u) + math.sin(turn) * n))
+
+
+def plates(phi, psi):
+    """The places in units of 100 pm. The lengths and angles are the means of the insulin file (data/O2/serines-at-work); those of the H atoms and of the side
+    chain are common values."""
+    h, g = math.radians(111.4 / 2), math.radians(109.5 / 2)
+    p = {"CA": np.zeros(3), "N": 1.458 * np.array([-math.sin(h), -math.cos(h), 0]), "C": 1.524 * np.array([math.sin(h), -math.cos(h), 0]),
+         "CB": 1.53 * np.array([0, math.cos(g), math.sin(g)])}
+    p["C0"] = atom(p["C"], p["CA"], p["N"], 1.328, 121.1, phi)
+    p["O0"] = atom(p["CA"], p["N"], p["C0"], 1.231, 122.8, 0)
+    p["CA0"] = atom(p["CA"], p["N"], p["C0"], 1.524, 116.5, 180)
+    p["H"] = atom(p["C"], p["CA"], p["N"], 1.01, 119.4, phi + 180)
+    p["N2"] = atom(p["N"], p["CA"], p["C"], 1.328, 116.5, psi)
+    p["O"] = atom(p["N"], p["CA"], p["C"], 1.231, 120.8, psi + 180)
+    p["CA2"] = atom(p["CA"], p["C"], p["N2"], 1.458, 121.1, 180)
+    p["H2"] = atom(p["CA"], p["C"], p["N2"], 1.01, 119.4, 0)
+    return p
+
+# ------------------------------------------------------------------------------- penicillin
+PENAM = {1: (1.951, 1.309), 2: (1, 1), 3: (0, 1), 4: (0, 0), 5: (-0.707, -0.707), 6: (1, 0), 7: (1.951, -0.309), 8: (2.539, 0.5), 9: (3.348, 1.088), 10: (3.348, -0.088),
+         11: (2.26, -1.26), 14: (-0.707, 1.707), 15: (-1.673, 1.448), 16: (-1.932, 0.482), 17: (-2.38, 2.155)}
+OPEN = PENAM | {3: (0.05, 1.309), 4: (-0.42, 0.427), 5: (-1.38, 0.2), 14: (-0.75, 1.9), 20: (-0.2, -0.55), 21: (-1.07, -1.05)}
+
+
+def penicillin(c, x, y, bond=0.6, end="RCONH", opened="", colours=None, names=None, anchor=4, acid="COOH"):
+    """The core of penicillin with the carbon atom of its bent amide (the atom 4) at (x, y). end is the group on the left, or "" for the amide drawn in full with
+    R. opened is "" for the ring of four, "serine" for the acyl group on a serine, and "water" for the ring opened by water. The amine half is the atom 6."""
+    long = "[NH:14][C:15](=[O:16])[CH3:17]" if not end else "[CH3:14]"
+    say = {17: "R"} if not end else {14: end}
+    xy = PENAM
+    if opened:
+        xy = OPEN | ({} if end else {15: (-1.7, 1.6), 16: (-1.95, 0.65), 17: (-2.4, 2.3)})
+        smiles = f"[CH3:9][C:8]1([CH3:10])[S:1][CH:2]([CH:3]({long})[C:4](=[O:5])[{'O' if opened == 'serine' else 'OH'}:20]" + ("[CH3:21]" if opened == "serine" else "")
+        smiles += ")[NH:6][CH:7]1[CH3:11]"
+        say |= {21: ""}
+    else:
+        smiles = f"[CH3:9][C:8]1([CH3:10])[S:1][CH:2]2[CH:3]({long})[C:4](=[O:5])[N:6]2[CH:7]1[CH3:11]"
+    return general(c, smiles, xy, x, y, names=say | {11: acid} | (names or {}), colours={6: OUT} | (colours or {}), bond=bond, anchor=anchor)
+
+
 # ------------------------------------------------------------------------------- balls and sticks
 def balls(c, places, bonds, x, y, s, turn, tilt, letters=(), near=(), colours=None, size=0.17, stick=1.5, double=()):
     """Balls and sticks from places in space (a map of name to (element, xyz) in units of 100 pm). s is the length of 100 pm in centimetres. The middle of the
@@ -273,8 +321,11 @@ def balls(c, places, bonds, x, y, s, turn, tilt, letters=(), near=(), colours=No
         def draw(a=a, b=b):
             u = (at[b] - at[a]) / max(np.linalg.norm(at[b] - at[a]), 1e-9)
             v = np.array([-u[1], u[0]]) * 0.05
+            p, q = at[a] + 0.8 * size * u, at[b] - 0.8 * size * u                  # a stick ends at the ball, so that a letter in it stays free
+            if (q - p) @ u <= 0:
+                return
             for side in ((-1, 1) if (a, b) in double else (0,)):
-                c.path([at[a] + side * v, at[b] + side * v], color="ink", width=stick if side == 0 else 1.1, layer=MARK)
+                c.path([p + side * v, q + side * v], color="ink", width=stick if side == 0 else 1.1, layer=MARK)
         parts.append(((seen[a][2] + seen[b][2]) / 2, draw))
     for k, (e, _) in places.items():
         def ball(k=k, e=e):
@@ -360,4 +411,4 @@ def axes(c, x0, y0, x1, y1):
 
 __all__ = ["BALL", "CENTRE", "ENZYME", "FILL", "HOLD", "IN", "MARK", "NOTE", "OUT", "R3", "RICH", "RIGHT", "SERINE", "TRAFFIC", "WALL", "WRONG", "axes", "balls",
            "bent", "body", "chain", "coat", "cross", "dinner", "drop", "floor", "frame", "general", "goes", "hook", "link", "lines", "mark", "math", "models", "molecules",
-           "more", "mould", "move", "np", "page", "panel", "ring", "serine", "shape", "sheet", "smooth", "step", "table", "tablet", "tag", "tint", "unit", "way", "word", "words"]
+           "more", "mould", "move", "np", "page", "panel", "penicillin", "plates", "ring", "serine", "shape", "sheet", "smooth", "step", "table", "tablet", "tag", "tint", "unit", "way", "word", "words"]
