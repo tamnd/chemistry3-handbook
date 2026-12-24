@@ -447,7 +447,7 @@
     vi: hemiacetal
   forms:
     en: [hemiacetals]
-  home: O2/02-addition
+  home: O2/02-addition/03-an-alcohol-in-place-of-water
   prerequisites: [carbonyl-group]
 - id: acetal
   term:
@@ -455,7 +455,7 @@
     vi: acetal
   forms:
     en: [acetals]
-  home: O2/02-addition
+  home: O2/02-addition/04-the-acetal-with-all-its-protons
   prerequisites: [hemiacetal]
 - id: protecting-group
   term:
@@ -463,7 +463,7 @@
     vi: nhóm bảo vệ
   forms:
     en: [protecting groups]
-  home: O2/02-addition
+  home: O2/02-addition/05-a-coat-for-a-carbonyl
   prerequisites: [acetal]
 - id: imine
   term:
