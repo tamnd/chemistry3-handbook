@@ -27,7 +27,7 @@
     vi: protein
   forms:
     en: [proteins]
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [peptide-bond]
 - id: enzyme
   term:
@@ -141,13 +141,13 @@
   term:
     en: denaturation
     vi: sự biến tính
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [protein]
 - id: protein-folding
   term:
     en: folding
     vi: sự cuộn gấp protein
-  home: B1/05-folding
+  home: B1/05-folding/02-the-chain-knows
   prerequisites: [protein, hydrophobic-effect]
 - id: ligand-binding-curve
   term:

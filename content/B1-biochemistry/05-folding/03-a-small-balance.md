@@ -8,7 +8,7 @@ You have written down a guess: 40, 400 or 4000 kJ for a mole of folded protein. 
 
 What speaks *for* the folded shape, and what speaks against it? Take ribonuclease and go through the list with @fig:fld-balance.
 
-*For it: the oily surface.* You met the rule in Chapter 2. Each square nanometre of oily surface that leaves the water is worth about 10 kJ/mol [@milo2015c]. We computed the surface of ribonuclease from its crystal. The open chain would show about 100 nm² of carbon and sulfur to the water, and the folded one shows 33 nm². So about 69 nm² are hidden, and that is about 690 kJ/mol.
+*For it: the oily surface.* You met the rule in Chapter 2. Each square nanometre of oily surface that leaves the water is worth about 10 kJ/mol [@bionumbershydrophobic2026]. We computed the surface of ribonuclease from its crystal. The open chain would show about 100 nm² of carbon and sulfur to the water, and the folded one shows 33 nm². So about 69 nm² are hidden, and that is about 690 kJ/mol.
 
 *Against it: the freedom of the chain.* An open chain can turn in two places of each residue and takes a new shape all the time. The folded one has a single shape. Suppose that each residue has about ten different places in the open chain and one in the folded one. Then folding costs a factor of ten for each residue, and a factor of ten is worth 5.7 kJ/mol. For 124 residues that is about 710 kJ/mol.
 

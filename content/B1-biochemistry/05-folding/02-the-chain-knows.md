@@ -20,7 +20,7 @@ The group did the following. We tell it as history, and it is no recipe. Follow 
 
 *First they opened the protein.* Much urea in the water weakens the holds inside the ball. A second substance, a *thiol*, brings electrons and turns each S-S into two SH. What is left is a loose chain with eight free SH groups. It does no work at all.
 
-*Then they took both substances away.* In the air the SH groups slowly close to bridges again. After some hours the protein did its work again, and no test could tell it from the native one [@anfinsen1972].
+*Then they took both substances away.* The chain could now go back from the open state to the native one, and this way is called **folding**. In the air the SH groups slowly close to bridges again. After some hours the protein did its work again, and no test could tell it from the native one [@anfinsen1972].
 
 There was no cell in the glass, and no mould. So the shape came from the chain itself.
 
