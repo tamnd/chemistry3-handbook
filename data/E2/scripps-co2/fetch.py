@@ -80,7 +80,7 @@ def check():
     if not all(0 < means[y] - pole[y] < 6 for y in range(1990, 2026)):
         fault("the South Pole is not a little below Mauna Loa")
     rows = [(float(r["year"]), float(r["co2_ppm"])) for r in read("ice-and-air.csv")]
-    if rows != sorted(rows):
+    if [y for y, _ in rows] != sorted(y for y, _ in rows):
         fault("the years of the ice are not in order")
     old = [v for y, v in rows if y < 1750]
     print(f"Mauna Loa: {means[1959]:.1f} ppm in 1959, {means[2025]:.1f} ppm in 2025, no year without a rise; ice before 1750: {min(old):.1f} to {max(old):.1f} ppm")
