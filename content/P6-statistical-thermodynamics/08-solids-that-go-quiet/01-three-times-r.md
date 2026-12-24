@@ -61,7 +61,7 @@ We counted at a fixed volume, but a block on the table is free to grow. It is me
 :::
 
 ::: check chk:qui-three-salts
-Predict the heat capacity of one mole for silver chloride $\ce{AgCl}$, calcium fluoride $\ce{CaF2}$ and magnesium oxide $\ce{MgO}$ (@fig:qui-check-salts). Two of the three measured values lie well below your numbers. Which two would you suspect?
+Predict the heat capacity of one mole for silver chloride $\ce{AgCl}$, calcium fluoride $\ce{CaF2}$ and magnesium oxide $\ce{MgO}$ (@fig:qui-check-salts). Two of the three measured values [@wagman1968] lie well below your numbers. Which two would you suspect?
 :::
 
 ::: figure fig:qui-check-salts {fig=p6-08-check-heat-of-a-salt width=1}

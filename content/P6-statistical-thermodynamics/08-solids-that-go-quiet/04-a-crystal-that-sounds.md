@@ -115,7 +115,7 @@ Look at the points one by one (@fig:qui-two-models), with 1860 K from the table 
 :::
 
 ::: figure fig:qui-two-models {fig=p6-08-two-models-one-diamond width=1}
-Above: the twelve points with one step of 1300 K and with all tones up to 1860 K. Below: the cold end of both curves, on a scale where each mark is ten times the one before.
+Left: the twelve points with one step of 1300 K and with all tones up to 1860 K. Right: the cold end of both curves, on a scale where each mark is ten times the one before.
 :::
 
 ## Ten numbers for ten solids {#sec:qui-ten-numbers}
