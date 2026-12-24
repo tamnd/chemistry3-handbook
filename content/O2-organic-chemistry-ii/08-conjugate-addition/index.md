@@ -3,12 +3,12 @@ title: Conjugate Addition
 ---
 
 ::: figure fig:mic-opening {fig=o2-08-opening-smoking-pan width=1}
-Before you read on: find the two double bonds in the molecule over the pan. A partner that brings a pair could go to one of two carbon atoms. Which two?
+Before you read on: find the two double bonds in the molecule beside the pan. A partner that brings a pair could go to one of two carbon atoms. Which two?
 :::
 
 Somebody puts oil into a pan, and then the telephone rings. When he comes back, a blue haze stands over the pan, and it stings. It stings in the nose, it stings in the eyes, and he coughs.
 
-What do you do in such a kitchen? Turn the heat off. Leave the pan where it is, for a pan that is carried can spill. Open a window, and go out of the room if it stings. Never put water on hot oil: it turns to steam in one instant and throws burning drops through the room. If the oil burns, leave the room, close the door and call the fire service. And stay beside the pan the next time, because most of these fires begin when nobody is there [@usfacooking2026].
+What do you do in such a kitchen? Turn the heat off. Leave the pan where it is, for a pan that is carried can spill. Open a window, and go out of the room if it stings. Never put water on hot oil: it turns to steam in one instant and throws burning drops through the room. If the oil burns, leave the room, close the door and call the fire service [@lfbpanfires2026]. And stay beside the pan the next time, because most of these fires begin when nobody is there [@usfacooking2026].
 
 One of the molecules in the smoke is *propenal*, $\ce{CH2=CH-CHO}$. An old name for it is acrolein, from the Latin words for "sharp" and "oil" [@wikipediaacrolein2026]. It is a poison for the eyes and the lungs, even when there is little of it in the air. Smoke from wood and from tobacco has it too, and so your body meets some of it on most days.
 

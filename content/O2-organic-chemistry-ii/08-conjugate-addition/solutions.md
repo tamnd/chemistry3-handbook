@@ -146,11 +146,11 @@ Heat off, pan stays, window open, out if it stings. One gram of water makes \qty
 :::
 
 ::: solution exr:mic-kitchen
-1. Turn the heat off. Leave the pan where it is. Open a window, and go out of the room if it stings. Do not carry the pan, do not pour water on it, and do not put your face over it to have a look.
+1. Turn the heat off. Leave the pan where it is. Open a window, and go out of the room if it stings. Do not carry the pan, do not pour water on it, and do not put your face over it to have a look. Who still coughs in the fresh air after a while, or breathes with difficulty, calls the emergency number or the poison centre.
 2. Now nothing in the room matters but you. Leave, close the door behind you, and call the fire service from outside.
 3. $n = 1/18.0 = \qty{0.0555}{mol}$, and $V = nRT/p = 0.0555 \times 8.314 \times 373/10^5 = \qty{1.7e-3}{m^3} = \qty{1.7}{L}$. One millilitre has become 1700. Water sinks below the oil, turns to steam there and throws the oil up as fine drops.
 4. $\ce{CH2=CH-CHO}$, with the doors at C1 and C3. The product is $\ce{R-S-CH2-CH2-CHO}$.
-5. The nose gets used to a smell and stops telling you. So the window stays open for some time, and the haze and not the nose says when the air is good again.
+5. The nose gets used to a smell and stops telling you. The haze is no sure sign either, for propenal is a gas and has no colour. So the window stays open long after both are gone, and whoever still feels a sting stays out.
 :::
 
 ## Longer ones
@@ -291,7 +291,7 @@ a: a weaker base is set free. b: plenty of heavy water. f: new single bonds, and
 :::
 
 ::: solution exr:mic-mix-who-pays
-1. Row a: a carboxylate or an acid is a better leaving group and a weaker base than an alkoxide. Row b: there is much more D than H. Row f: two π pairs have become two single bonds between carbon atoms, and water has left. Row h: the proton between two C=O groups goes over to ethoxide, $K = 10^{5.2}$. Row j: the amine that is set free takes a proton from the acid at once and can attack no more.
+1. Row a: a carboxylate or an acid is a better leaving group and a weaker base than an alkoxide. Row b: there is much more D than H. Row f: two π pairs have become two single bonds between carbon atoms, and water has left. Row h: the proton between two C=O groups goes over to ethoxide. $K$ is about $10^5$ for ethyl 3-oxobutanoate, which has no $\ce{CH3}$ group on that carbon atom, and a little less with one. Row j: the amine that is set free takes a proton from the acid at once and can attack no more.
 2. Row g: with plenty of water the aldehyde wins, and when water is taken away the acetal wins. Row d too: an imine forms and falls apart with the amount of water. The rows e and f have a loss of water as well, but in base the new C=C stays.
 3. Row h uses up one ethoxide for each molecule of product. Row j uses up one acid proton for each link that is cut, because the amine keeps it.
 :::
