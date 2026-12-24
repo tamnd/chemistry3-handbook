@@ -165,7 +165,7 @@ fruit:
   adult: true
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
-  note: "An adult cuts it. Fruit of a lab is not eaten, also not the part that is left over. Not for a person with an allergy to this fruit."
+  note: "An adult cuts it. Fruit that was used in a lab is not eaten. Not for a person with an allergy to this fruit."
 steel-wool:
   name: {en: "steel wool", vi: "bùi nhùi thép"}
   words: {en: ["steel wool"], vi: ["bùi nhùi thép", "len thép"]}
