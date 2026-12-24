@@ -60,7 +60,7 @@ In the middle of acts 1 and 3 there is an $\ce{O-}$. In water it would be surrou
 The hole for the minus. The two N−H groups belong to units 193 and 195 of the enzyme. On the left the C=O before act 1, and on the right the middle, with a full minus sign.
 :::
 
-The pocket also chooses. Beside the place of work is a deep hollow, and the side chain in front of the link has to fit into it (@fig:ser-pocket). In chymotrypsin the hollow is wide and oily, and it takes the rings of phenylalanine, tyrosine and tryptophan. In trypsin there is a minus sign at its bottom, and it takes the long side chains with a plus, lysine and arginine. In elastase it is almost filled up, and only small side chains fit [@wikipediaserineprotease2026]. The three enzymes have the same three side chains at work and cut at different places. In the paper lab you will use two of them as two different knives.
+The pocket also chooses. Beside the place of work is a hollow, and the side chain in front of the link has to fit into it (@fig:ser-pocket). In chymotrypsin the hollow is wide and oily, and it takes the rings of phenylalanine, tyrosine and tryptophan. In trypsin there is a minus sign at its bottom, and it takes the long side chains with a plus, lysine and arginine. In elastase it is almost filled up, and only small side chains fit [@wikipediaserineprotease2026]. The three enzymes have the same three side chains at work and cut at different places. In the paper lab you will use two of them as two different knives.
 
 ::: figure fig:ser-pocket {fig=o2-14-pocket-chooses width=1}
 Three hollows, three side chains. The place of work above them is the same in all three enzymes.
