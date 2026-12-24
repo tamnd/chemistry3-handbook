@@ -58,7 +58,7 @@ A phone wants to give you a picture that you like, so it changes brightness, col
 
 1. **Hold what can be held.** Fix the focus, the exposure and the white where the phone allows it. The modes for night and for portraits are off, and so is each filter.
 2. **One picture for both.** Blank and sample stand in the same picture. When this is not possible, a strip of white paper is in both pictures.
-3. **Compare inside a picture.** Never compare a number of one picture with a number of another. Compare numbers of the same picture, or shares of the white strip.
+3. **Compare inside a picture.** Never set the value of one picture against the value of another. Compare numbers of the same picture, or shares of the white strip.
 4. **Nothing at the top.** No field may have the value 255, because a full scale hides how much light there was.
 5. **Three pictures** of each thing. Their scatter tells you how much the phone changes its mind.
 6. **The curve of your phone.** A value in a picture is not a share of the light. The lab of Chapter 1 gives you the curve that turns one into the other. Make it on the same day, with the same phone and the same mode.
