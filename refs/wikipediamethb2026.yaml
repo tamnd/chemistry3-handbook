@@ -1,0 +1,11 @@
+key: wikipediamethb2026
+type: web
+title: "Methemoglobin"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Methemoglobin"
+accessed: 2026-12-24
+open: true
+note: "Iron(III) in the haem binds no oxygen. One to two percent in healthy blood; an enzyme brings the iron back."
+uses:
+  B1/06: "What rusting would be."

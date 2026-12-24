@@ -1428,6 +1428,211 @@
     vi: phương trình Nernst
   home: P7/05-the-nernst-equation
   prerequisites: [galvanic-cell, chemical-potential]
+
+# P6 Statistical Thermodynamics
+- id: microstate
+  term:
+    en: microstate
+    vi: trạng thái vi mô
+  forms:
+    en: [microstates]
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [binomial-distribution]
+- id: macrostate
+  term:
+    en: macrostate
+    vi: trạng thái vĩ mô
+  forms:
+    en: [macrostates]
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [microstate]
+- id: most-probable-distribution
+  term:
+    en: most probable distribution
+    vi: phân bố có xác suất lớn nhất
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [macrostate]
+- id: boltzmann-factor
+  term:
+    en: Boltzmann factor
+    vi: thừa số Boltzmann
+  forms:
+    en: [Boltzmann factors]
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
+  prerequisites: [microstate, entropy, energy-level]
+- id: boltzmann-distribution
+  term:
+    en: Boltzmann distribution
+    vi: phân bố Boltzmann
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
+  prerequisites: [boltzmann-factor, most-probable-distribution]
+- id: canonical-ensemble
+  term:
+    en: canonical ensemble
+    vi: tập hợp chính tắc
+  home: P6/03-one-sum-that-knows-everything/04-entropy-and-helmholtz
+  prerequisites: [microstate, boltzmann-factor]
+- id: partition-function
+  term:
+    en: partition function
+    vi: tổng thống kê
+  forms:
+    en: [partition functions]
+  home: P6/03-one-sum-that-knows-everything/01-how-many-doors-are-open
+  prerequisites: [boltzmann-factor, degeneracy]
+- id: translational-partition-function
+  term:
+    en: translational partition function
+    vi: tổng thống kê tịnh tiến
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
+  prerequisites: [partition-function]
+- id: thermal-wavelength
+  term:
+    en: thermal wavelength
+    vi: bước sóng nhiệt
+  forms:
+    en: [thermal wavelengths]
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
+  prerequisites: [partition-function]
+- id: indistinguishable-particles
+  term:
+    en: indistinguishable particles
+    vi: các hạt đồng nhất
+  home: P6/04-a-gas-from-its-mass/03-atoms-have-no-names
+  prerequisites: [microstate, antisymmetry]
+- id: characteristic-temperature
+  term:
+    en: characteristic temperature
+    vi: nhiệt độ đặc trưng
+  forms:
+    en: [characteristic temperatures]
+  home: P6/05-spinning-and-shaking
+  prerequisites: [partition-function, energy-level]
+- id: equipartition
+  term:
+    en: equipartition
+    vi: sự phân bố đều năng lượng
+  home: P6/05-spinning-and-shaking
+  prerequisites: [heat-capacity, partition-function]
+- id: symmetry-number
+  term:
+    en: symmetry number
+    vi: số đối xứng
+  forms:
+    en: [symmetry numbers]
+  home: P6/05-spinning-and-shaking
+  prerequisites: [partition-function, rigid-rotor]
+- id: ortho-and-para-hydrogen
+  term:
+    en: ortho and para hydrogen
+    vi: hydrogen ortho và hydrogen para
+  home: P6/06-the-two-hydrogens
+  prerequisites: [rigid-rotor, antisymmetry]
+- id: nuclear-spin-isomers
+  term:
+    en: nuclear spin isomers
+    vi: đồng phân spin hạt nhân
+  home: P6/06-the-two-hydrogens
+  prerequisites: [ortho-and-para-hydrogen]
+- id: einstein-model
+  term:
+    en: Einstein model
+    vi: mô hình Einstein
+  home: P6/08-solids-that-go-quiet
+  prerequisites: [heat-capacity, harmonic-oscillator, partition-function]
+- id: debye-model
+  term:
+    en: Debye model
+    vi: mô hình Debye
+  home: P6/08-solids-that-go-quiet
+  prerequisites: [einstein-model]
+- id: pair-potential
+  term:
+    en: pair potential
+    vi: thế tương tác cặp
+  forms:
+    en: [pair potentials]
+  home: P6/10-when-molecules-feel-each-other
+  prerequisites: [virial-coefficient]
+- id: configurational-integral
+  term:
+    en: configurational integral
+    vi: tích phân cấu hình
+  forms:
+    en: [configurational integrals]
+  home: P6/10-when-molecules-feel-each-other
+  prerequisites: [partition-function, pair-potential]
+- id: pair-distribution-function
+  term:
+    en: pair distribution function
+    vi: hàm phân bố cặp
+  forms:
+    en: [pair distribution functions]
+  home: P6/11-the-structure-of-a-liquid
+  prerequisites: [pair-potential]
+- id: potential-of-mean-force
+  term:
+    en: potential of mean force
+    vi: thế của lực trung bình
+  home: P6/11-the-structure-of-a-liquid
+  prerequisites: [pair-distribution-function]
+- id: fluctuation
+  term:
+    en: fluctuation
+    vi: thăng giáng
+  forms:
+    en: [fluctuations]
+  home: P6/12-ups-and-downs
+  prerequisites: [standard-deviation, boltzmann-distribution]
+- id: ideal-chain
+  term:
+    en: ideal chain
+    vi: chuỗi lí tưởng
+  forms:
+    en: [ideal chains]
+  home: P6/12-ups-and-downs
+  prerequisites: [microstate]
+- id: jarzynski-equality
+  term:
+    en: Jarzynski equality
+    vi: đẳng thức Jarzynski
+  home: P6/12-ups-and-downs
+  prerequisites: [fluctuation, helmholtz-energy]
+- id: ising-model
+  term:
+    en: Ising model
+    vi: mô hình Ising
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [boltzmann-factor, partition-function]
+- id: lattice-gas
+  term:
+    en: lattice gas
+    vi: khí mạng
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model]
+- id: order-parameter
+  term:
+    en: order parameter
+    vi: tham số trật tự
+  forms:
+    en: [order parameters]
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model, critical-point]
+- id: mean-field
+  term:
+    en: mean field
+    vi: trường trung bình
+  forms:
+    en: [mean fields]
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model]
+- id: cooperativity
+  term:
+    en: cooperativity
+    vi: tính hợp tác
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [lattice-gas]
+
 - id: overpotential
   term:
     en: overpotential

@@ -1,0 +1,76 @@
+# F7, chapter 4. Xenon tetrafluoride with one of its four upright mirrors, which a turn carries along. The still picture is figs/F7/f7-04-mirrors-of-two-kinds.py.
+# The mirrors stand at 0 and 90 degrees (through atoms) and at 45 and 135 degrees (between them). The distance is 2 r sin(d/2) with r = 1.9349 angstroms.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Mirror (1 and 2 through atoms, 3 and 4 between them)", vi: "Gương (1 và 2 đi qua nguyên tử, 3 và 4 đi giữa)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn the molecule with this mirror by, degrees", vi: "Quay phân tử cùng với gương này một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: at
+    label: {en: "The mirror now stands at, degrees", vi: "Gương bây giờ đứng ở góc, độ"}
+    digits: 0
+  - key: gap
+    label: {en: "A fluorine atom is away from the nearest ring by, Å", vi: "Nguyên tử fluorine cách vòng gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start. The lines show the places of all four mirrors. Turn the molecule, and the mirror goes along."
+    vi: "Lúc bắt đầu. Các đường cho biết chỗ của cả bốn gương. Hãy quay phân tử, gương sẽ đi theo."
+  partner:
+    en: "A move, and it carried the mirror to the other one of its pair. The two are in one class."
+    vi: "Đây là phép đối xứng, và nó đưa gương tới gương kia của cặp. Hai gương thuộc một lớp."
+  itself:
+    en: "A move, and the mirror is back in its old place."
+    vi: "Đây là phép đối xứng, và gương trở lại chỗ cũ."
+  other:
+    en: "The mirror stands in a place of the other pair. But look at the rings: they are empty, so this turn is no move."
+    vi: "Gương đứng vào chỗ của cặp kia. Nhưng hãy nhìn các vòng: chúng trống, nên phép quay này không phải là phép đối xứng."
+  none:
+    en: "The rings are empty: no move. The mirror stands where the molecule has none."
+    vi: "Các vòng đều trống: không phải phép đối xứng. Gương đứng ở nơi phân tử không có gương nào."
+checks:
+  - in: {pick: 1, by: 0, turn: 0, tilt: 0}
+    out: {at: 0, gap: 0, say: start}
+  - in: {pick: 1, by: 90, turn: 0, tilt: 0}
+    out: {at: 90, gap: 0, say: partner}
+  - in: {pick: 1, by: 45, turn: 0, tilt: 0}
+    out: {at: 45, gap: 1.480908346566, say: other}
+  - in: {pick: 1, by: 180, turn: 0, tilt: 0}
+    out: {at: 0, gap: 0, say: itself}
+  - in: {pick: 3, by: 90, turn: 0, tilt: 0}
+    out: {at: 135, gap: 0, say: partner}
+  - in: {pick: 3, by: 45, turn: 0, tilt: 0}
+    out: {at: 90, gap: 1.480908346566, say: other}
+  - in: {pick: 4, by: 270, turn: 0, tilt: 0}
+    out: {at: 45, gap: 0, say: partner}
+  - in: {pick: 2, by: 30, turn: 0, tilt: 0}
+    out: {at: 120, gap: 1.001577940738, say: none}
+  - in: {pick: 3, by: 60, turn: 0, tilt: 0}
+    out: {at: 105, gap: 1.001577940738, say: none}
+  - in: {pick: 4, by: 360, turn: 0, tilt: 0}
+    out: {at: 135, gap: 0, say: start}
+  - in: {pick: 2, by: 135, turn: 0, tilt: 0}
+    out: {at: 45, gap: 1.480908346566, say: other}
+  - in: {pick: 1, by: 15, turn: 0, tilt: 0}
+    out: {at: 15, gap: 0.505110258653, say: none}

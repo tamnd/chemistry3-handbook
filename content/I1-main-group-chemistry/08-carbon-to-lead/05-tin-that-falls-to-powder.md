@@ -28,11 +28,11 @@ Why in the cold? You have the tool from P2. A change goes downhill if $\Delta G 
 
 ::: example ex:sil-tin (The temperature of the tins)
 Go from grey to white. The table of heats has $-0.50$ kcal/mol for grey tin, counted from white tin [@wagman1968]. So the atoms of grey tin are bound more strongly, and the way to white tin costs
-$$ \Delta H = 0.50 \times 4.184 = \qty{2.09}{kJ/mol}. $$
+$$ \Delta H = \qty{0.50}{} \times \qty{4.184}{} = \qty{2.09}{kJ/mol}. $$
 The entropies are 12.32 cal/(mol K) for white tin and 10.55 for grey. In white tin the atoms are held less stiffly and tremble more. So
-$$ \Delta S = (12.32 - 10.55) \times 4.184 = \qty{7.41}{J/(mol.K)}. $$
+$$ \Delta S = (\qty{12.32}{} - \qty{10.55}{}) \times \qty{4.184}{} = \qty{7.41}{J/(mol.K)}. $$
 Both are equal at
-$$ T = \frac{\Delta H}{\Delta S} = \frac{2092}{7.406} = \qty{282}{K}, $$
+$$ T = \frac{\Delta H}{\Delta S} = \frac{2092}{\qty{7.406}{}} = \qty{282}{K}, $$
 which is 9 °C. Below it grey tin is lower, above it white tin.
 :::
 

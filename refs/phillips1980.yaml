@@ -1,0 +1,12 @@
+key: phillips1980
+type: article
+authors: ["S. E. V. Phillips"]
+title: "Structure and refinement of oxymyoglobin at 1.6 Å resolution"
+journal: "Journal of Molecular Biology"
+volume: "142"
+year: 1980
+pages: "531-554"
+doi: 10.1016/0022-2836(80)90262-4
+note: "We read the entry 1MBO of the Protein Data Bank, not the article. The atoms are in data/B1/haemoglobin-two-shapes."
+uses:
+  B1/06: "The place of oxygen in myoglobin."
