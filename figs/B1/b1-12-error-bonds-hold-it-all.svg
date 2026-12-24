@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure b1-12-error-bonds-hold-it-all from figs/B1/b1-12-error-bonds-hold-it-all.py, function f; fig:dna-error -->
-<metadata id="m3-figure">{"name": "b1-12-error-bonds-hold-it-all", "source": "figs/B1/b1-12-error-bonds-hold-it-all.py", "function": "f", "labels": ["fig:dna-error"], "sha256": "f998b9e9548288e43365294203ada3b08b076ff8be90d2a90ff2a0d58a4ad2be", "kind": "graph", "alt": "Three bars on one scale from minus 1 to 6 kilojoules per mole. One pair of G with C gives 2.2, one pair of A with T gives minus 0.3 and points to the left, and one step of stacking gives 5.1 in the mean."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-error-bonds-hold-it-all", "source": "figs/B1/b1-12-error-bonds-hold-it-all.py", "function": "f", "labels": ["fig:dna-error"], "sha256": "e04fc0db34a3759f6608bf132924f9a35283859a284b8768c5ef45e508e5ce35", "kind": "graph", "alt": "Three bars on one scale from minus 1 to 6 kilojoules per mole. One pair of G with C gives 2.2, one pair of A with T gives minus 0.3 and points to the left, and one step of stacking gives 5.1 in the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

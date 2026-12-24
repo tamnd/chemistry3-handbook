@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-12-shares-of-four-bases from figs/B1/b1-12-shares-of-four-bases.py, function f; fig:dna-shares -->
-<metadata id="m3-figure">{"name": "b1-12-shares-of-four-bases", "source": "figs/B1/b1-12-shares-of-four-bases.py", "function": "f", "labels": ["fig:dna-shares"], "sha256": "5507a81b99edf9376692750e4e4c1f55246a472b0fdf838aaf506d3351e7b486", "kind": "graph", "alt": "Six groups of four bars for the shares of A, T, G and C in percent. Human, 29.3, 30.0, 20.7, 20.0. Maize, 26.8, 27.2, 22.8, 23.2. Wheat, 27.3, 27.1, 22.7, 22.8. Yeast, 31.3, 32.9, 18.7, 17.1. Gut bacterium, 24.7, 23.6, 26.0, 25.7. In these five the bars of A and T have nearly one height, and so have those of G and C. A small virus, apart at the right, has 24.0, 31.2, 23.3 and 21.5, and its bars of A and T differ."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-shares-of-four-bases", "source": "figs/B1/b1-12-shares-of-four-bases.py", "function": "f", "labels": ["fig:dna-shares"], "sha256": "970b1e535a22903f75459fdebfc9aa5ec25372c369d4eb75afaf97b42af39774", "kind": "graph", "alt": "Six groups of four bars for the shares of A, T, G and C in percent. Human, 29.3, 30.0, 20.7, 20.0. Maize, 26.8, 27.2, 22.8, 23.2. Wheat, 27.3, 27.1, 22.7, 22.8. Yeast, 31.3, 32.9, 18.7, 17.1. Gut bacterium, 24.7, 23.6, 26.0, 25.7. In these five the bars of A and T have nearly one height, and so have those of G and C. A small virus, apart at the right, has 24.0, 31.2, 23.3 and 21.5, and its bars of A and T differ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

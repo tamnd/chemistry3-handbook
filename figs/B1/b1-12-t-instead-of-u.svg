@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b1-12-t-instead-of-u from figs/B1/b1-12-t-instead-of-u.py, function f; fig:dna-t-instead -->
-<metadata id="m3-figure">{"name": "b1-12-t-instead-of-u", "source": "figs/B1/b1-12-t-instead-of-u.py", "function": "f", "labels": ["fig:dna-t-instead"], "sha256": "9a09263492ad543e4523bcfed6670daaf3efb656a71475e15b358a3a8fd79d68", "kind": "structure", "alt": "Three rings side by side. Left, cytosine with an NH2 group in orange at the top. An arrow with the words water, slowly leads to uracil, which has an oxygen atom in orange at this place. Right, after a dashed line, thymine: it is uracil with one more group, CH3, in orange."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-t-instead-of-u", "source": "figs/B1/b1-12-t-instead-of-u.py", "function": "f", "labels": ["fig:dna-t-instead"], "sha256": "3c38df39d6a99e895b698db416537a4a9ecb2e4860cd9f9ead339307a8aaee0d", "kind": "structure", "alt": "Three rings side by side. Left, cytosine with an NH2 group in orange at the top. An arrow with the words water, slowly leads to uracil, which has an oxygen atom in orange at this place. Right, after a dashed line, thymine: it is uracil with one more group, CH3, in orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-12-salt-holds-charges from figs/B1/b1-12-salt-holds-charges.py, function f; fig:dna-salt -->
-<metadata id="m3-figure">{"name": "b1-12-salt-holds-charges", "source": "figs/B1/b1-12-salt-holds-charges.py", "function": "f", "labels": ["fig:dna-salt"], "sha256": "822f28c6cd919980fa1f2de2d18be0ee59d87f6fd384e5026a47792e7e965135", "kind": "drawing", "alt": "Two panels. In each a blue disc, the double chain seen from its end, has ten minus signs on its rim. Left, little salt: a few small discs with plus signs stand loosely around it, far into the panel, and few with minus signs. Right, much salt: many discs with plus signs stand close to the rim, and farther out plus and minus signs are mixed."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-salt-holds-charges", "source": "figs/B1/b1-12-salt-holds-charges.py", "function": "f", "labels": ["fig:dna-salt"], "sha256": "4b8bed01244e5b87450b855dd81e4746ab9ca13172f582414bd80135d96fe24a", "kind": "drawing", "alt": "Two panels. In each a blue disc, the double chain seen from its end, has ten minus signs on its rim. Left, little salt: a few small discs with plus signs stand loosely around it, far into the panel, and few with minus signs. Right, much salt: many discs with plus signs stand close to the rim, and farther out plus and minus signs are mixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

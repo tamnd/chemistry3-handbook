@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b1-12-stack-does-most from figs/B1/b1-12-stack-does-most.py, function f; fig:dna-stack -->
-<metadata id="m3-figure">{"name": "b1-12-stack-does-most", "source": "figs/B1/b1-12-stack-does-most.py", "function": "f", "labels": ["fig:dna-stack"], "sha256": "8fcf7b482086781ad6a84a42798510d9c42f8501afc846e08feddeafe5f4f8d1", "kind": "graph", "alt": "Ten rows, one for each kind of step, with a dark bar for stacking and a light orange one for pairing, in kilojoules per mole. All bars of stacking go to the left, from minus 0.8 for T A to minus 9.1 for G C. The bars of pairing are short: 0.3 to the right for the steps with only A and T, 1.0 to the left for the mixed ones, and 2.2 to the left for the steps with only G and C."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-stack-does-most", "source": "figs/B1/b1-12-stack-does-most.py", "function": "f", "labels": ["fig:dna-stack"], "sha256": "60e132f6208fe7f89a6743ae1640bf11c07747019956bc5e5213b2b20674f310", "kind": "graph", "alt": "Ten rows, one for each kind of step, with a dark bar for stacking and a light orange one for pairing, in kilojoules per mole. All bars of stacking go to the left, from minus 0.8 for T A to minus 9.1 for G C. The bars of pairing are short: 0.3 to the right for the steps with only A and T, 1.0 to the left for the mixed ones, and 2.2 to the left for the steps with only G and C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

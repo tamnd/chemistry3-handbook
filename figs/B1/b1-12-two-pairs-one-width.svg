@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure b1-12-two-pairs-one-width from figs/B1/b1-12-two-pairs-one-width.py, function f; fig:dna-two-pairs -->
-<metadata id="m3-figure">{"name": "b1-12-two-pairs-one-width", "source": "figs/B1/b1-12-two-pairs-one-width.py", "function": "f", "labels": ["fig:dna-two-pairs"], "sha256": "2ad852c84681a0b2077cd11bb8e04c9866a80f337d5f1afce1461f520d97c971", "kind": "structure", "alt": "Two pairs of flat bases side by side. Left, adenine and thymine with two dotted hydrogen bonds. Right, guanine and cytosine with three. In each pair the bonds to the sugars end on two upright dashed lines that have the same distance in both pairs, 10.7 angstroms."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-two-pairs-one-width", "source": "figs/B1/b1-12-two-pairs-one-width.py", "function": "f", "labels": ["fig:dna-two-pairs"], "sha256": "a6db8d884e2cdda444b052049b65fc9dd5b1e5ef1c16a1632849185c9733a8b1", "kind": "structure", "alt": "Two pairs of flat bases side by side. Left, adenine and thymine with two dotted hydrogen bonds. Right, guanine and cytosine with three. In each pair the bonds to the sugars end on two upright dashed lines that have the same distance in both pairs, 10.7 angstroms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

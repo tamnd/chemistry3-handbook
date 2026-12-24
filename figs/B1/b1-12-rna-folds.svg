@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure b1-12-rna-folds from figs/B1/b1-12-rna-folds.py, function f; fig:dna-rna-folds -->
-<metadata id="m3-figure">{"name": "b1-12-rna-folds", "source": "figs/B1/b1-12-rna-folds.py", "function": "f", "labels": ["fig:dna-rna-folds"], "sha256": "5a7772e1b83881eed59bb39eda0448569bbe7a8e90ce77649fc5c90b379c8479", "kind": "drawing", "alt": "Left, a purple strand goes up with the letters G G C A U, around a loop with U C A A G, and down with A U G C C. Five short bars join G with C, G with C, C with G, A with U and U with A. Its two ends at the foot are marked 5 prime and 3 prime. Right, a plan of 76 small discs in the form of a cross: four stems with bars between their two strands, and three of them end in round loops. Both ends of the chain are at the top."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-rna-folds", "source": "figs/B1/b1-12-rna-folds.py", "function": "f", "labels": ["fig:dna-rna-folds"], "sha256": "b1ca463510b8d049fdc58c8c8a7f45caee1209ddf7833c6b9c87742d2db97c8f", "kind": "drawing", "alt": "Left, a purple strand goes up with the letters G G C A U, around a loop with U C A A G, and down with A U G C C. Five short bars join G with C, G with C, C with G, A with U and U with A. Its two ends at the foot are marked 5 prime and 3 prime. Right, a plan of 76 small discs in the form of a cross: four stems with bars between their two strands, and three of them end in round loops. Both ends of the chain are at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

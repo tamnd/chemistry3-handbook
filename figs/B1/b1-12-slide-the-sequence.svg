@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure b1-12-slide-the-sequence from figs/B1/b1-12-slide-the-sequence.py, function f; fig:dna-slide -->
-<metadata id="m3-figure">{"name": "b1-12-slide-the-sequence", "source": "figs/B1/b1-12-slide-the-sequence.py", "function": "f", "labels": ["fig:dna-slide"], "sha256": "48b9e1518134b6cba28570acd0e1c917e44750b33a3cd0cc2e7ef5a17d656bfa", "kind": "graph", "alt": "Six falling curves of the share of strands in a helix against the temperature, all at one micromole per litre. Each crosses one half at its melting temperature: ATATATAT at 2.3, AAAATTTT at 14.2, ATACGTAT at 19.9, ACGTACGT at 35.6, GGGGCCCC at 50.2 and CGCGCGCG at 57.9 degrees Celsius. The curve of ACGTACGT is drawn strongly."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-slide-the-sequence", "source": "figs/B1/b1-12-slide-the-sequence.py", "function": "f", "labels": ["fig:dna-slide"], "sha256": "cac3bc565b0319a6ec2873115b6bab1589e31b6814fbd631afd71ad7b1453f78", "kind": "graph", "alt": "Six falling curves of the share of strands in a helix against the temperature, all at one micromole per litre. Each crosses one half at its melting temperature: ATATATAT at 2.3, AAAATTTT at 14.2, ATACGTAT at 19.9, ACGTACGT at 35.6, GGGGCCCC at 50.2 and CGCGCGCG at 57.9 degrees Celsius. The curve of ACGTACGT is drawn strongly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

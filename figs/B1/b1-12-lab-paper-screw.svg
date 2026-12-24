@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure b1-12-lab-paper-screw from figs/B1/b1-12-lab-paper-screw.py, function f; fig:dna-paper -->
-<metadata id="m3-figure">{"name": "b1-12-lab-paper-screw", "source": "figs/B1/b1-12-lab-paper-screw.py", "function": "f", "labels": ["fig:dna-paper"], "sha256": "2107e8e3100a15c97aa3345c511aba2c5e405e32b886f86d61819b8afbe1d87d", "kind": "drawing", "alt": "Left, a flat ladder of paper, 28.8 centimetres long and 4 centimetres wide, with two rails, eight rungs and seven windows. Right, in the same scale, the ladder after two turns: it is 14 centimetres long, and its front rail goes from the lower left to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-lab-paper-screw", "source": "figs/B1/b1-12-lab-paper-screw.py", "function": "f", "labels": ["fig:dna-paper"], "sha256": "d6e4f386d54e18179ab9aae4dbdc3ae8308247b34a0ce80106eb4ba203b4a12a", "kind": "drawing", "alt": "Left, a flat ladder of paper, 28.8 centimetres long and 4 centimetres wide, with two rails, eight rungs and seven windows. Right, in the same scale, the ladder after two turns: it is 14 centimetres long, and its front rail goes from the lower left to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

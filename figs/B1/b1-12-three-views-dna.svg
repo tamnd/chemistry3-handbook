@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-12-three-views-dna from figs/B1/b1-12-three-views-dna.py, function f; fig:dna-three-views -->
-<metadata id="m3-figure">{"name": "b1-12-three-views-dna", "source": "figs/B1/b1-12-three-views-dna.py", "function": "f", "labels": ["fig:dna-three-views"], "sha256": "00176f608e162e37018082748bfb15a6d3216f30696b6680b8865a52f35f5756", "kind": "three-views", "alt": "Three panels. Left, for the eye: a narrow glass with a clear layer over a red one, and white threads that rise from the border. Middle, the molecule: two bands, dark and light blue, wind around each other, with bars between them, and a ruler of 2 nanometres. Right, the formula: the flat bases adenine and thymine side by side, with two dotted hydrogen bonds between them."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-three-views-dna", "source": "figs/B1/b1-12-three-views-dna.py", "function": "f", "labels": ["fig:dna-three-views"], "sha256": "44dcfb3fe071c495ded45e1711557152f1691acc4740d5fd52a7f67ee3034dac", "kind": "three-views", "alt": "Three panels. Left, for the eye: a narrow glass with a clear layer over a red one, and white threads that rise from the border. Middle, the molecule: two bands, dark and light blue, wind around each other, with bars between them, and a ruler of 2 nanometres. Right, the formula: the flat bases adenine and thymine side by side, with two dotted hydrogen bonds between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

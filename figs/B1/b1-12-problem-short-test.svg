@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b1-12-problem-short-test from figs/B1/b1-12-problem-short-test.py, function f; fig:dna-short-test -->
-<metadata id="m3-figure">{"name": "b1-12-problem-short-test", "source": "figs/B1/b1-12-problem-short-test.py", "function": "f", "labels": ["fig:dna-short-test"], "sha256": "cfd797417196d0718f2a7cdf2197445d11708d996e4d001fc87f9e3d339de7be", "kind": "graph", "alt": "Three falling curves of the share of strands in a helix against the temperature from 0 to 80 degrees Celsius. Curve 1 crosses one half at about 20 degrees, curve 2 at about 29 degrees and curve 3 at about 53 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-problem-short-test", "source": "figs/B1/b1-12-problem-short-test.py", "function": "f", "labels": ["fig:dna-short-test"], "sha256": "1e9b7aacdb504845798e2e20be4d82dc3f86d322504a8649bfd3ab7ff42a30ed", "kind": "graph", "alt": "Three falling curves of the share of strands in a helix against the temperature from 0 to 80 degrees Celsius. Curve 1 crosses one half at about 20 degrees, curve 2 at about 29 degrees and curve 3 at about 53 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

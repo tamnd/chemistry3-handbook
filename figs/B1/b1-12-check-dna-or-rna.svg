@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.57pt" height="252.96pt" viewBox="0 0 373.57 252.96">
 <!-- figure b1-12-check-dna-or-rna from figs/B1/b1-12-check-dna-or-rna.py, function f; fig:dna-dna-or-rna -->
-<metadata id="m3-figure">{"name": "b1-12-check-dna-or-rna", "source": "figs/B1/b1-12-check-dna-or-rna.py", "function": "f", "labels": ["fig:dna-dna-or-rna"], "sha256": "917abd1eddf379a7c993d7faa5be7ad1cd320b1e7ed670e5ac05e42038f173dc", "kind": "structure", "alt": "Four units, each a ring of the sugar with a base. A has H at carbon 2 prime and a ring of six atoms with a CH3 group. B has OH at carbon 2 prime and a base of two rings with NH2. C has H at carbon 2 prime and a ring of six atoms with two oxygen atoms and no CH3 group. D has OH at carbon 2 prime and the same base as C."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-check-dna-or-rna", "source": "figs/B1/b1-12-check-dna-or-rna.py", "function": "f", "labels": ["fig:dna-dna-or-rna"], "sha256": "4894007ed4a0f296b7b0e412556f04338e13849843df53303139585c5929658b", "kind": "structure", "alt": "Four units, each a ring of the sugar with a base. A has H at carbon 2 prime and a ring of six atoms with a CH3 group. B has OH at carbon 2 prime and a base of two rings with NH2. C has H at carbon 2 prime and a ring of six atoms with two oxygen atoms and no CH3 group. D has OH at carbon 2 prime and the same base as C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

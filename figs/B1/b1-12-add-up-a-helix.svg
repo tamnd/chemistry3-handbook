@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b1-12-add-up-a-helix from figs/B1/b1-12-add-up-a-helix.py, function f; fig:dna-add-up -->
-<metadata id="m3-figure">{"name": "b1-12-add-up-a-helix", "source": "figs/B1/b1-12-add-up-a-helix.py", "function": "f", "labels": ["fig:dna-add-up"], "sha256": "f106641c108654ea670bb628628ef40c4771197f14ee121ac5ff9c52cd97c1ea", "kind": "graph", "alt": "A staircase of bars for the sum in kilojoules per mole. Above it stand the pairs of CGTTGA with its partner. From 0 the steps go down by 9.07 for CG, 6.09 for GT, 4.26 for TT, 6.12 for TG and 5.51 for GA, to minus 31.05. Then two orange bars go up by 4.05 and 4.31 for the two ends. The last level is minus 22.69."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-add-up-a-helix", "source": "figs/B1/b1-12-add-up-a-helix.py", "function": "f", "labels": ["fig:dna-add-up"], "sha256": "6f52239ebcccbfd26df337ec8e0abdb48fc53b6ca291b2eae1e7eabe1f11cb74", "kind": "graph", "alt": "A staircase of bars for the sum in kilojoules per mole. Above it stand the pairs of CGTTGA with its partner. From 0 the steps go down by 9.07 for CG, 6.09 for GT, 4.26 for TT, 6.12 for TG and 5.51 for GA, to minus 31.05. Then two orange bars go up by 4.05 and 4.31 for the two ends. The last level is minus 22.69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

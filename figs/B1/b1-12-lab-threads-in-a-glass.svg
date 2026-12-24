@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure b1-12-lab-threads-in-a-glass from figs/B1/b1-12-lab-threads-in-a-glass.py, function f; fig:dna-lab-glass -->
-<metadata id="m3-figure">{"name": "b1-12-lab-threads-in-a-glass", "source": "figs/B1/b1-12-lab-threads-in-a-glass.py", "function": "f", "labels": ["fig:dna-lab-glass"], "sha256": "dbdf19894606605d2b824b44ee19c30b05e448e71ad025f9f5c480aa285619c1", "kind": "apparatus", "alt": "A narrow glass with a red layer below and a clear layer of the same height above it. At the border stands a white cloud, and white threads rise from it into the clear layer, with small round bubbles between them. Lines lead to the words clear layer, alcohol with water; threads with bubbles; border; red juice with soap and salt."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-lab-threads-in-a-glass", "source": "figs/B1/b1-12-lab-threads-in-a-glass.py", "function": "f", "labels": ["fig:dna-lab-glass"], "sha256": "2e9c6112ec22cc0d972d398ebae5803c37e3043ef5fe378006190d9076c184d1", "kind": "apparatus", "alt": "A narrow glass with a red layer below and a clear layer of the same height above it. At the border stands a white cloud, and white threads rise from it into the clear layer, with small round bubbles between them. Lines lead to the words clear layer, alcohol with water; threads with bubbles; border; red juice with soap and salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

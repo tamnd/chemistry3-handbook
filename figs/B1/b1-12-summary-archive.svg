@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure b1-12-summary-archive from figs/B1/b1-12-summary-archive.py, function f; fig:dna-summary -->
-<metadata id="m3-figure">{"name": "b1-12-summary-archive", "source": "figs/B1/b1-12-summary-archive.py", "function": "f", "labels": ["fig:dna-summary"], "sha256": "8f97d5cf4ef2a9cf154cbcc810ac673461898f3d3b2e424f8d9afcf3499b1658", "kind": "drawing", "alt": "Four panels. The unit: a phosphate, a ring of the sugar and a strip with the letter A. The pair: the flat bases G and C, with three marks at each edge that fit. The stack: flat pairs on top of each other, each a little turned, with two bands at their ends. The other family: the unit in purple with the letter U and an OH group in orange at carbon 2 prime."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-summary-archive", "source": "figs/B1/b1-12-summary-archive.py", "function": "f", "labels": ["fig:dna-summary"], "sha256": "17b9dce5781096541d61c3adc4dc57d6b88574bb2bee665af18c962817b1394f", "kind": "drawing", "alt": "Four panels. The unit: a phosphate, a ring of the sugar and a strip with the letter A. The pair: the flat bases G and C, with three marks at each edge that fit. The stack: flat pairs on top of each other, each a little turned, with two bands at their ends. The other family: the unit in purple with the letter U and an OH group in orange at carbon 2 prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

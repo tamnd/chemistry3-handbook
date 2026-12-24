@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-12-a-thread-in-a-cell from figs/B1/b1-12-a-thread-in-a-cell.py, function f; fig:dna-thread -->
-<metadata id="m3-figure">{"name": "b1-12-a-thread-in-a-cell", "source": "figs/B1/b1-12-a-thread-in-a-cell.py", "function": "f", "labels": ["fig:dna-thread"], "sha256": "7956241e58df7655673ca58f84a611ff7b7ddf396d770368ba01bd424ad2b0e5", "kind": "drawing", "alt": "Left, a cell with round ends, drawn 5 centimetres long, with a tangle of a hair-thin blue line in it. Right, a field of 760 short blue dashes in 20 rows of 38. Each dash stands for one length of the cell, so all together they are the length of the thread."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-a-thread-in-a-cell", "source": "figs/B1/b1-12-a-thread-in-a-cell.py", "function": "f", "labels": ["fig:dna-thread"], "sha256": "03abdfd832e967faa10eabec70246a197af714364828301ccc7ca64d573dbf71", "kind": "drawing", "alt": "Left, a cell with round ends, drawn 5 centimetres long, with a tangle of a hair-thin blue line in it. Right, a field of 760 short blue dashes in 20 rows of 38. Each dash stands for one length of the cell, so all together they are the length of the thread."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

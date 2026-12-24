@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-12-opening-cross-of-spots from figs/B1/b1-12-opening-cross-of-spots.py, function f; fig:dna-opening -->
-<metadata id="m3-figure">{"name": "b1-12-opening-cross-of-spots", "source": "figs/B1/b1-12-opening-cross-of-spots.py", "function": "f", "labels": ["fig:dna-opening"], "sha256": "a4299a4bc3847677ca296381f7fc20c05d1e6562e569f0195704caf0ff7e9920", "kind": "spectrum", "alt": "A square of film with grey and black spots that make a cross. The spots lie on level lines, numbered 1 to 10 from the middle upward. Lines 1, 2, 3 and 5 have spots that go outward. Line 4 has none. Line 10, near the upper edge, has a strong spot in the middle. The lower half is the mirror image of the upper one."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-opening-cross-of-spots", "source": "figs/B1/b1-12-opening-cross-of-spots.py", "function": "f", "labels": ["fig:dna-opening"], "sha256": "35c82b9e440e33e1ad313587e9407b7dafd1fcade453e113112b81e24c1d470b", "kind": "spectrum", "alt": "A square of film with grey and black spots that make a cross. The spots lie on level lines, numbered 1 to 10 from the middle upward. Lines 1, 2, 3 and 5 have spots that go outward. Line 4 has none. Line 10, near the upper edge, has a strong spot in the middle. The lower half is the mirror image of the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

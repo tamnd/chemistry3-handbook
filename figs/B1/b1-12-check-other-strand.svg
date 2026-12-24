@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-12-check-other-strand from figs/B1/b1-12-check-other-strand.py, function f; fig:dna-other-strand -->
-<metadata id="m3-figure">{"name": "b1-12-check-other-strand", "source": "figs/B1/b1-12-check-other-strand.py", "function": "f", "labels": ["fig:dna-other-strand"], "sha256": "fed97e99bf11968ce9df57a4e4c8ff9cc2f2bd41315f05d2da87eb0d0eeaebac", "kind": "drawing", "alt": "Above, a strand of eight letters from 5 prime to 3 prime, A C C G T G A G. Below, four strands, all from 5 prime to 3 prime. A, T G G C A C T C. B, C T C A C G G T. C, C T C A T G G T. D, A C C G T G A G."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-check-other-strand", "source": "figs/B1/b1-12-check-other-strand.py", "function": "f", "labels": ["fig:dna-other-strand"], "sha256": "81e2157382abbd8842dfcf20bf3773cd4ef43f03d180a69d361122525781a6fc", "kind": "drawing", "alt": "Above, a strand of eight letters from 5 prime to 3 prime, A C C G T G A G. Below, four strands, all from 5 prime to 3 prime. A, T G G C A C T C. B, C T C A C G G T. C, C T C A T G G T. D, A C C G T G A G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

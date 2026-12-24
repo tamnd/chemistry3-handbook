@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.41pt" height="202.41pt" viewBox="0 0 365.41 202.41">
 <!-- figure b1-12-spots-from-a-screw from figs/B1/b1-12-spots-from-a-screw.py, function f; fig:dna-spots -->
-<metadata id="m3-figure">{"name": "b1-12-spots-from-a-screw", "source": "figs/B1/b1-12-spots-from-a-screw.py", "function": "f", "labels": ["fig:dna-spots"], "sha256": "44a75e235cd81b2007a09e359c713e078b216bc9beed3a2297006a062f13bbf5", "kind": "graph", "alt": "Left, a screw of two bands that runs upward, dark and light blue, with marks for the turn of 3.4 nanometres and for one step of 0.34. Right, a film with a cross of grey spots on level lines, and a strong spot on line 10. A bracket at the edge of the film shows the distance of the first line from the middle, 4.5 millimetres, and another one the height of line 10, 50.8 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-spots-from-a-screw", "source": "figs/B1/b1-12-spots-from-a-screw.py", "function": "f", "labels": ["fig:dna-spots"], "sha256": "373c90ff99e9412246c8e9116d91bc7d007c97e38d2c3acf71c160a21ffccdfd", "kind": "graph", "alt": "Left, a screw of two bands that runs upward, dark and light blue, with marks for the turn of 3.4 nanometres and for one step of 0.34. Right, a film with a cross of grey spots on level lines, and a strong spot on line 10. A bracket at the edge of the film shows the distance of the first line from the middle, 4.5 millimetres, and another one the height of line 10, 50.8 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

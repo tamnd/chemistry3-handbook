@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-12-nucleotide-parts from figs/B1/b1-12-nucleotide-parts.py, function f; fig:dna-parts -->
-<metadata id="m3-figure">{"name": "b1-12-nucleotide-parts", "source": "figs/B1/b1-12-nucleotide-parts.py", "function": "f", "labels": ["fig:dna-parts"], "sha256": "a51d474d7c00c83b89d654f12171477ad491af46f93786e40b1c91b0c2bd195f", "kind": "structure", "alt": "A nucleotide in three tinted fields. Left: a phosphorus atom with four oxygen atoms, one of them with a double bond and one with a minus sign. Middle: a ring of four carbon atoms and one oxygen atom, with the numbers 1 to 5 with a mark, carbon 5 above the ring. Right: adenine, a ring of six atoms and a ring of five side by side, with an NH2 group. Grey dashed lines show where the chain goes on."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-nucleotide-parts", "source": "figs/B1/b1-12-nucleotide-parts.py", "function": "f", "labels": ["fig:dna-parts"], "sha256": "462e1bde8898847bcec74e5474dbb51b435af5cd2b21105b89ed774cec7ca0a2", "kind": "structure", "alt": "A nucleotide in three tinted fields. Left: a phosphorus atom with four oxygen atoms, one of them with a double bond and one with a minus sign. Middle: a ring of four carbon atoms and one oxygen atom, with the numbers 1 to 5 with a mark, carbon 5 above the ring. Right: adenine, a ring of six atoms and a ring of five side by side, with an NH2 group. Grey dashed lines show where the chain goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

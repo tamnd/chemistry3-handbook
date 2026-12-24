@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b1-12-grooves-from-above from figs/B1/b1-12-grooves-from-above.py, function f; fig:dna-grooves -->
-<metadata id="m3-figure">{"name": "b1-12-grooves-from-above", "source": "figs/B1/b1-12-grooves-from-above.py", "function": "f", "labels": ["fig:dna-grooves"], "sha256": "71e3a900987892368d3415d2f8e172b0a5c50dc662b77a71e42225c7c125fe6b", "kind": "molecule-3d", "alt": "A circle with a small cross in the middle, the axis. A pair of flat bases, A and T, lies across it. The two bonds to the sugars end at two dots that both lie below the axis. A short arc below joins the directions of the two dots, with the words short way, narrow groove. A long arc above joins them the other way, with the words long way, wide groove."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-grooves-from-above", "source": "figs/B1/b1-12-grooves-from-above.py", "function": "f", "labels": ["fig:dna-grooves"], "sha256": "533be0eb1f895c5457e0149b67c8f7ed1d8693872974dbe9db8dca6f862d6294", "kind": "molecule-3d", "alt": "A circle with a small cross in the middle, the axis. A pair of flat bases, A and T, lies across it. The two bonds to the sugars end at two dots that both lie below the axis. A short arc below joins the directions of the two dots, with the words short way, narrow groove. A long arc above joins them the other way, with the words long way, wide groove."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

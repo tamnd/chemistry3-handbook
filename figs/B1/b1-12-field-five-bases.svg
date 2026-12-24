@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure b1-12-field-five-bases from figs/B1/b1-12-field-five-bases.py, function f; fig:dna-five-bases -->
-<metadata id="m3-figure">{"name": "b1-12-field-five-bases", "source": "figs/B1/b1-12-field-five-bases.py", "function": "f", "labels": ["fig:dna-five-bases"], "sha256": "bf64ad90957b01a486c900707dcbbf2df4d9bf672200a58e64c4642b34a09a9d", "kind": "structure", "alt": "Five flat bases. Above, the large ones with two rings: adenine, A, and guanine, G. Below, the small ones with one ring: cytosine, C, thymine, T, and uracil, U. Marks stand at the right edge of each. From the top down, A has a full and an open one, and G an open and two full ones. C has a full and two open ones, and T and U an open and a full one. Thymine has a CH3 group at the far side, and uracil has none."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-field-five-bases", "source": "figs/B1/b1-12-field-five-bases.py", "function": "f", "labels": ["fig:dna-five-bases"], "sha256": "686a4948d345fffeacc19e298cfd5301e1c69ebd3dc8253bfdd510224a6f0f17", "kind": "structure", "alt": "Five flat bases. Above, the large ones with two rings: adenine, A, and guanine, G. Below, the small ones with one ring: cytosine, C, thymine, T, and uracil, U. Marks stand at the right edge of each. From the top down, A has a full and an open one, and G an open and two full ones. C has a full and two open ones, and T and U an open and a full one. Thymine has a CH3 group at the far side, and uracil has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure b1-12-chain-with-ends from figs/B1/b1-12-chain-with-ends.py, function f; fig:dna-chain -->
-<metadata id="m3-figure">{"name": "b1-12-chain-with-ends", "source": "figs/B1/b1-12-chain-with-ends.py", "function": "f", "labels": ["fig:dna-chain"], "sha256": "6159d996bf1385f447fd1e8787438bdd747eb29b13a055bf253251f5481719e3", "kind": "structure", "alt": "A chain that runs down the page. Four rings of five atoms stand under each other, each with a flat strip at its right: a long one with A, a short one with C, a long one with G and a short one with T. Between each two rings a disc with P and a minus sign joins carbon 3 of the upper ring to carbon 5 of the lower one. The top is marked 5 prime end with an OH group, and the foot 3 prime end with an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-chain-with-ends", "source": "figs/B1/b1-12-chain-with-ends.py", "function": "f", "labels": ["fig:dna-chain"], "sha256": "5035725293913ceabb01f48f17f965e6ef92e80b0595e0fe647893d2532e9dc2", "kind": "structure", "alt": "A chain that runs down the page. Four rings of five atoms stand under each other, each with a flat strip at its right: a long one with A, a short one with C, a long one with G and a short one with T. Between each two rings a disc with P and a minus sign joins carbon 3 of the upper ring to carbon 5 of the lower one. The top is marked 5 prime end with an OH group, and the foot 3 prime end with an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

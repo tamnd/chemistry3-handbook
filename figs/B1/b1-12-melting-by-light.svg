@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-12-melting-by-light from figs/B1/b1-12-melting-by-light.py, function f; fig:dna-melting -->
-<metadata id="m3-figure">{"name": "b1-12-melting-by-light", "source": "figs/B1/b1-12-melting-by-light.py", "function": "f", "labels": ["fig:dna-melting"], "sha256": "246c47646510ad7fb1c5d065622d3fb5ff1b4c2843d5707efe649e69c32301f9", "kind": "graph", "alt": "A graph of the absorbance at 260 nanometres against the temperature from 20 to 90 degrees Celsius. The cold solution has the value 1. The curve stays near 1 up to about 40 degrees, rises in an S and ends near 1.37. A dashed line marks half of the rise, 1.185, at 57.9 degrees, the melting temperature."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-melting-by-light", "source": "figs/B1/b1-12-melting-by-light.py", "function": "f", "labels": ["fig:dna-melting"], "sha256": "e1dc6064aeb4443b7302650ce06ddf1d5379864aa9286083220bf0043717ec2d", "kind": "graph", "alt": "A graph of the absorbance at 260 nanometres against the temperature from 20 to 90 degrees Celsius. The cold solution has the value 1. The curve stays near 1 up to about 40 degrees, rises in an S and ends near 1.37. A dashed line marks half of the rise, 1.185, at 57.9 degrees, the melting temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

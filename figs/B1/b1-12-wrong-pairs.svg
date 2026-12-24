@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-12-wrong-pairs from figs/B1/b1-12-wrong-pairs.py, function f; fig:dna-wrong-pairs -->
-<metadata id="m3-figure">{"name": "b1-12-wrong-pairs", "source": "figs/B1/b1-12-wrong-pairs.py", "function": "f", "labels": ["fig:dna-wrong-pairs"], "sha256": "96edd9ff2ea42dbb86411e5729302cdbc7f9f305de7e031c8725d3eca27a5cef", "kind": "drawing", "alt": "Three pairs of flat plates, each with two upright dashed lines for the width of a right pair. Left, A and G: both are large, and the end of G stands far outside the frame. Middle, C and T: both are small, both sit at their lines, and a wide gap is between them. Right, A and C: they fill the frame, but at the top two full marks meet and below them two open marks, and a red cross stands at each place."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-wrong-pairs", "source": "figs/B1/b1-12-wrong-pairs.py", "function": "f", "labels": ["fig:dna-wrong-pairs"], "sha256": "149032a7037fdac5a86d3d6b40a32cda817c6fe4efcaa514aa2ada6ace8bd4eb", "kind": "drawing", "alt": "Three pairs of flat plates, each with two upright dashed lines for the width of a right pair. Left, A and G: both are large, and the end of G stands far outside the frame. Middle, C and T: both are small, both sit at their lines, and a wide gap is between them. Right, A and C: they fill the frame, but at the top two full marks meet and below them two open marks, and a red cross stands at each place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

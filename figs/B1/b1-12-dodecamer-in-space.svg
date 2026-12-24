@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b1-12-dodecamer-in-space from figs/B1/b1-12-dodecamer-in-space.py, function f; fig:dna-dodecamer -->
-<metadata id="m3-figure">{"name": "b1-12-dodecamer-in-space", "source": "figs/B1/b1-12-dodecamer-in-space.py", "function": "f", "labels": ["fig:dna-dodecamer"], "sha256": "af4bd68aeb2bcc1a74b5da1471e5307a5b7c448e35bd615908331556baf5cb1e", "kind": "molecule-3d", "alt": "The same short helix twice, upright. Two bands, one dark and one light blue, wind around each other, and twelve bars join them. At the left the reader looks into a wide gap between the bands, at the right into a narrow one. A ruler shows 1 nanometre."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-dodecamer-in-space", "source": "figs/B1/b1-12-dodecamer-in-space.py", "function": "f", "labels": ["fig:dna-dodecamer"], "sha256": "d277a980395a835e335cf0b571f69831ab7141d2a4d29d9f118614c4c08d7ccc", "kind": "molecule-3d", "alt": "The same short helix twice, upright. Two bands, one dark and one light blue, wind around each other, and twelve bars join them. At the left the reader looks into a wide gap between the bands, at the right into a narrow one. A ruler shows 1 nanometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
