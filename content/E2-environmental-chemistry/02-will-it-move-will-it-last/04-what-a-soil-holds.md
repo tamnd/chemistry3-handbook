@@ -68,7 +68,7 @@ For benzene, with $K_\mathrm{oc}$ near 70, the same sum gives a factor of 7. It 
 Three molecules come to a plate of clay, which has negative charges. The one with a positive charge is held. The one with a negative charge is turned away and leaves with the water. The third one has no charge, and for it the brown part decides. A drawing.
 :::
 
-The plates of most clays have more negative charges than positive ones, for reasons that E7 explains. So a cation finds a place at the clay, and it does not matter to it how brown the soil is. Droge and Goss measured this for many organic molecules with a positive charge. The clays held them about as strongly as organic matter does. And it changed when other salts were in the water, because the ions of the salt want the same places [@droge2013].
+The plates of most clays have more negative charges than positive ones, for reasons that E7 explains. So a cation finds a place at the clay, and it does not matter to it how brown the soil is. Droge and Goss measured this for many organic molecules with a positive charge. Counted for each place with a negative charge, the clays held them about as strongly as organic matter does. And it changed when other salts were in the water, because the ions of the salt want the same places [@droge2013].
 
 An anion is turned away by the same clay. It swims with the water. Many weed killers are weak acids and are anions in a field, and nitrate from fertiliser is an anion too. You find them in the ground water, though the soil above is full of clay. Molecules with a long chain at one end and a charge at the other do both at once. Chapter 11 has a family of these.
 

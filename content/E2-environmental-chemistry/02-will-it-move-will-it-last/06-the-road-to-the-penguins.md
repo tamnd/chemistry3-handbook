@@ -87,7 +87,7 @@ Take one of these numbers away, and the penguin is clean. With $K_\mathrm{aw} = 
 
 And there the story takes a turn. Heidi Geisz and her colleagues measured DDT and its product DDE in Adélie penguins at the western coast of the Antarctic Peninsula [@geisz2008]. DDT that is fresh from a field has much DDT and little DDE, and old DDT has it the other way round. Since 1964 the ratio had fallen, so the DDT in the penguins of 2004 to 2006 was old. But the sum of the two had *not* fallen for more than thirty years. Old DDT, and no less of it. From where?
 
-They looked at the ice. Snow that fell in the years of the spraying became glacier. Now the glaciers melt, and the meltwater runs into the sea with what the snow brought. Geisz and her colleagues estimate that it is 1 to 4 kilograms a year along this coast. For one year in the whole world the profile has a use of 6553 tonnes, in 2011 [@atsdrddt2022].
+They thought of the ice. Snow that fell in the years of the spraying became glacier. Now the glaciers melt, and the meltwater runs into the sea with what the snow brought. Geisz and her colleagues estimate that it is 1 to 4 kilograms a year along this coast. For one year in the whole world the profile has a use of 6553 tonnes, in 2011 [@atsdrddt2022].
 
 A few kilograms. It is less than a millionth of what was used in the world in that one year. But it goes into a narrow strip of sea, where the penguins eat. The ice was a box with a long residence time, and we had forgotten about it. Something like it was seen in the Alps. In two Italian lakes below glaciers the DDT in mussels was in 2005 more than 150 times as high as in 2003, long after the ban of 1978, and the authors think that meltwater was the main cause [@bettinetti2008].
 

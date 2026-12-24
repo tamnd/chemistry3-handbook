@@ -27,13 +27,13 @@ This is a model with colours from the kitchen. It takes about an hour and a half
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **A broken glass:** an adult picks up the pieces, with shoes on and with a thick cloth. Clear plastic cups are the better choice, because wet hands drop things.
 - **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. After the lab the scale goes where no small child can reach it.
-- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse.
+- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse. Do not stop until they tell you.
 - **Throw away:** the water goes into the sink, and you rinse the sink. The squares, the cabbage and the filter go into the waste bin. At the end wash your hands.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
 :::
 
-**What you need.** Two cotton squares, white, about 15 cm wide, from an old clean shirt. One gram of ground turmeric. Red cabbage, 20 g. Table salt, 1 g. A measuring jug, a pocket scale, a coffee filter. Twelve clear glasses or cups of one kind, a fork, a teaspoon, a dark plate, white paper, a pen, a tray, about 600 mL of tap water, and safety glasses for everybody. @fig:mvl-lab shows the table.
+**What you need.** Two cotton squares, white, about 15 cm wide, from an old clean shirt. One gram of ground turmeric. Red cabbage, 20 g. Table salt, 1 g. A measuring jug, a pocket scale, a coffee filter. Twelve clear glasses or cups of one kind, a bowl for the cabbage, a fork, a teaspoon, a dark plate, white paper, a pen, a tray, about 600 mL of tap water, and safety glasses for everybody. @fig:mvl-lab shows the table.
 
 ::: figure fig:mvl-lab {fig=e2-02-lab-cloth-holds-back width=1}
 What stands on the table. Above, the yellow row: the glass with turmeric and five glasses for the rinses. Below, the purple row with cabbage and salt. Right, the dark plate with three drops. The colours show what we expect. It is a drawing and no photograph.
@@ -42,7 +42,7 @@ What stands on the table. Above, the yellow row: the glass with turmeric and fiv
 **Before.**
 
 1. The adult cuts the two squares, and cuts 20 g of cabbage into small pieces.
-2. The adult pours 60 mL of warm water on the cabbage. Wait for half an hour. Pour it through the coffee filter.
+2. The adult pours 60 mL of warm water on the cabbage in the bowl. Wait for half an hour. Pour it through the coffee filter into the measuring jug.
 3. Pour 50 mL of the purple water into a glass. Stir 1 g of salt into it until you see no more of it.
 4. Stir 1 g of turmeric into 50 mL of warm water in a second glass. Most of the powder does not dissolve. This is normal.
 5. Weigh one dry square, and write it down.
@@ -98,7 +98,7 @@ These are the causes that we expect, because nobody has sent a result yet.
 
 - **The purple stays in the cloth as well.** Then your cotton holds the colour of cabbage, or the square was pressed too little. Weigh the wet square. If it holds 15 mL, each glass thins only to a quarter.
 - **The purple turns blue or green.** The colour of cabbage changes with the pH, and your tap water has its own. Judge how strong it is, and not which colour.
-- **No ring on the plate, at no drop.** Take two drops on the same place, one after the other has dried. Hold the plate against the light.
+- **No ring on the plate, at no drop.** Take two drops on the same place, one after the other has dried. Hold the plate against the light of a lamp.
 - **The yellow water is strong in each glass.** There was too much powder on the square. Let it hang from the fork, and press it twice before glass 1.
 
 ## Change one thing

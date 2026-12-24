@@ -44,11 +44,11 @@ These are our own results from the table. Do yours first.
 - *The ladder.* $\log K_\mathrm{aw}$ is 1.5 for oxygen and methane, 1.3 for nitrogen monoxide, 0.6 for ozone, 0.2 for dinitrogen monoxide, 0.1 for carbon dioxide, $-0.5$ for mercury, $-0.7$ for benzene and $-1.5$ for sulfur dioxide. Then comes a gap. It is $-2.8$ for propanone, $-3.2$ for ammonia, $-3.7$ for ethanol, $-5.0$ for ethanoic acid, $-6.3$ for hydrogen peroxide and $-6.7$ for nitric acid.
 - *The cloud.* To the left of one half there are two, hydrogen peroxide with 52 percent in the drops and nitric acid with 72 percent. The mark for one percent lies at $K_\mathrm{aw} = 5\times 10^{-5}$. Between the two marks stands ethanoic acid with 4.7 percent.
 - *The groups.* Ethanol, ethanoic acid, hydrogen peroxide and nitric acid have OH groups, and they are the last four. Ammonia comes next. It has three N-H bonds and a pair of electrons that takes a hydrogen bond.
-- *The cold.* From 25 to 5 °C the ratio of oxygen goes from 31 to 23. The one of ethanol goes from $2.1\times 10^{-4}$ to $0.48\times 10^{-4}$. The first loses a quarter, and the second more than three quarters.
+- *The cold.* From 25 to 5 °C the ratio of oxygen goes from 31 to 23. The one of ethanol goes from $2.1\times 10^{-4}$ to $0.49\times 10^{-4}$. The first loses a quarter, and the second more than three quarters.
 - *The ions.* Ammonia, sulfur dioxide and nitric acid. For them the rain holds more than the ladder says. Carbon dioxide does it too, but in rain, which is a little acid, hardly at all. And ethanoic acid does it when the drop is not too acid.
 
 **What the data rule out.** "Heavy gases are washed out first." Mercury has 200 grams a mole and is to the right of benzene. Ammonia has 17 and is far to the left.
 
 **What they do not tell.** How *fast* a drop takes up a gas. The ladder says where it ends, and a drop falls for a few minutes only.
 
-*How good are the numbers?* For the simple gases different laboratories agree within some percent. For large molecules they do not. For DDT the measured constants in the collection go from 0.77 to 1.2 mol/(m³ Pa), and one older review has 0.19. On the ladder this moves DDT by six tenths of a step. For the question where the rain finds it, that is close enough.
+*How good are the numbers?* For the simple gases different laboratories agree within some percent. For large molecules they do not. For DDT the measured constants in the collection go from 0.77 to 1.2 mol/(m³ Pa), and one older review has 0.19. On the ladder the smallest and the largest of these stand eight tenths of a step apart. For the question where the rain finds it, that is close enough.
