@@ -1,2 +1,2 @@
-- Added: the front and back matter of I1 in Vietnamese: how to use the book, the marks, the kit, the plan of six weeks, the words and the notes for teachers, with the Vietnamese labels of six figures.
+- Added: the front and back matter of I1 in Vietnamese: the preface, how to use the book, the kit and the rules, the page for people who hate lists, the twelve questions, the answers, the tables, the marks, the words and the credits, with the Vietnamese labels of six figures.
 - Fixed: the English page of words in I1 said that no chapter is in Vietnamese yet. The column with the Vietnamese words is now full.
