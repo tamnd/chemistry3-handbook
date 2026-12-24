@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-04-hydride-from-one-side from figs/O2/o2-04-hydride-from-one-side.py, function one_side; fig:gri-one-side-3d -->
-<metadata id="m3-figure">{"name": "o2-04-hydride-from-one-side", "source": "figs/O2/o2-04-hydride-from-one-side.py", "function": "one_side", "labels": ["fig:gri-one-side-3d"], "sha256": "2585f97f9db9058d80891c4efe142190cb6c7aa61b29428fd29a271e56bb41de", "kind": "molecule-3d", "alt": "Left a model of pyruvate that lies flat, with the ring of NADH as a plate above it and a hydride between them. An arrow goes from the hydride down to the middle carbon atom. Right the same molecule seen from the hydride: oxygen at the right, COO at the lower left, CH3 at the upper left, and a round arrow that goes clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-hydride-from-one-side", "source": "figs/O2/o2-04-hydride-from-one-side.py", "function": "one_side", "labels": ["fig:gri-one-side-3d"], "sha256": "097eb0ba11ddeec3ca98d4cf639f8c0d46d448b8c8124a70e0072589b3c178d4", "kind": "molecule-3d", "alt": "Left a model of pyruvate that lies flat, with the ring of NADH as a plate above it and a hydride between them. An arrow goes from the hydride down to the middle carbon atom. Right the same molecule seen from the hydride: oxygen at the right, COO at the lower left, CH3 at the upper left, and a round arrow that goes clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
