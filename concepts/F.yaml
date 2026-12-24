@@ -1607,7 +1607,9 @@
   prerequisites: []
 - id: rule-of-simplicity
   term:
-    en: rule of greatest simplicity
+    en: rule of simplicity
+  forms:
+    en: [rule of greatest simplicity]
   home: F6/06-atoms-with-weights/02-one-to-one
   prerequisites: [chemical-formula]
 - id: law-of-dulong-and-petit
