@@ -1,0 +1,75 @@
+# F7, chapter 3. The mirror picture of bromochlorofluoromethane that turns over the molecule, with one atom held at its partner. The still picture is figs/F7/f7-03-mirror-picture-tries-to-fit.py.
+# The bonds have the lengths of the record in structures/. The four directions are those to the corners of a tetrahedron, so that each try comes to an exact place.
+uses: space
+inputs:
+  - key: apart
+    label: {en: "Move the picture (2) away from the molecule (1)", vi: "Đưa ảnh gương (2) ra xa phân tử (1)"}
+    min: 0
+    max: 10
+    step: 1
+    start: 10
+  - key: pick
+    label: {en: "Atom that lies on its partner (1 H, 2 Br, 3 Cl, 4 F)", vi: "Nguyên tử nằm đúng chỗ (1 H, 2 Br, 3 Cl, 4 F)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn the picture about this bond by, degrees", vi: "Quay ảnh gương quanh liên kết này một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: miss
+    label: {en: "Atoms that miss their partner", vi: "Số nguyên tử không nằm đúng chỗ"}
+    digits: 0
+say:
+  beside:
+    en: "Left the molecule, right its mirror picture. Move the picture over the molecule, and then turn it."
+    vi: "Bên trái là phân tử, bên phải là ảnh gương của nó. Hãy đưa ảnh gương lên trên phân tử rồi quay nó."
+  two:
+    en: "Two atoms lie right, green, and the other two have changed places, red. Hold another atom and turn again. Do you ever get four?"
+    vi: "Hai nguyên tử nằm đúng, màu xanh, hai nguyên tử còn lại đã đổi chỗ cho nhau, màu đỏ. Hãy giữ nguyên tử khác và quay lại. Có khi nào được cả bốn không?"
+  three:
+    en: "Only the atom that you hold lies right. The letters say which atom belongs into each red ring."
+    vi: "Chỉ có nguyên tử bạn giữ là nằm đúng. Các chữ cho biết nguyên tử nào thuộc về mỗi vòng đỏ."
+checks:
+  - in: {pick: 1, by: 0, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 1, by: 60, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: three}
+  - in: {pick: 1, by: 120, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 1, by: 240, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 2, by: 0, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 2, by: 45, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: three}
+  - in: {pick: 2, by: 120, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 3, by: 240, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 3, by: 180, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: three}
+  - in: {pick: 4, by: 0, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 4, by: 120, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 2, say: two}
+  - in: {pick: 4, by: 345, apart: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: three}
+  - in: {pick: 1, by: 0, apart: 10, turn: 0, tilt: 0}
+    out: {miss: 2, say: beside}

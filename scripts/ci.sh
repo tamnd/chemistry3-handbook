@@ -105,6 +105,10 @@ if [ "$chb" = 1 ] && [ "$install" = 1 ]; then
   export PATH
 fi
 
+# A picture with an old record is drawn again and compared (F010). chb gives the drawings of one check 300 seconds, and a
+# picture that is not reached is a fault (F003). A slow runner did not reach 157 of the 1100 on 2026-12-24.
+export CHB_REDRAW_SECONDS="${CHB_REDRAW_SECONDS:-1800}"
+
 if [ "$chb" = 1 ]; then
   command -v chb >/dev/null || { echo "ci: chb is not on PATH" >&2; exit 1; }
   chb --version 2>/dev/null || echo "chb on PATH: $(command -v chb)"
