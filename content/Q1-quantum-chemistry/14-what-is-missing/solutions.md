@@ -114,7 +114,15 @@ title: Solutions
 :::
 
 ::: solution exr:mis-pair-of-beryllium
-BE2SOL
+*(a)* It says that there is no bond. The broken line stays above zero at every distance, and it rises all the way when the atoms come closer.
+
+*(b)* The lowest point is near 250 pm, at about $-0.08$ eV. The bond of $\ce{H2}$ is 60 times as deep. The valley of $\ce{Be2}$ is only three times the thermal energy $kT$ of a warm room, 0.026 eV, so warm collisions shake such a pair apart.
+
+*(c)* It does not climb in one smooth bend. It rises steeply up to about 350 pm, and there it is still 0.02 eV below zero. Then it becomes flat and creeps to zero over a long way. The valley of $\ce{H2}$ in @fig:mis-pull-h2-again has no such shoulder.
+
+*(d)* There are four pairs on both sides, and no pair is new. But the pairs are not of the same *kind* before and after. In beryllium the empty 2p orbitals lie close above 2s, so the electrons of 2s have to decide already in the atom. Two atoms side by side offer more places to go, and the mixing grows. At 250 pm the rest is larger by 0.37 eV than in two free atoms. One determinant is 0.30 eV above zero there, and the difference is the bond. The rule counts pairs, and it knows nothing about close levels.
+
+*(e)* About 0.02 eV. Beyond 400 pm the curve looks like the outer side of a shallow valley, as between two atoms of a noble gas. Nothing in this part says that a valley four times as deep lies farther in.
 :::
 
 ::: solution exr:mis-any-angle

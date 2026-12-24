@@ -97,7 +97,7 @@ Atoms and ions with two electrons, computed with a large set that was fitted to 
 Two beryllium atoms: each has a full 2s orbital, so nobody would draw a bond between them. For decades calculations disagreed about this molecule. More than a hundred of them had been published when its spectrum was measured in 2009 and settled the matter [@merritt2009]. The molecule exists.
 
 ::: figure fig:mis-problem-bond-of-a-metal-pair {fig=q1-14-problem-bond-of-a-metal-pair width=0.95}
-For @exr:mis-pair-of-beryllium. The energy of two beryllium atoms against their distance, by one determinant and by all configurations of the four outer electrons, set cc-pVTZ. Zero is two separate atoms.
+For @exr:mis-pair-of-beryllium. The energy of two beryllium atoms against their distance, by one determinant and by all configurations of the four outer electrons, set cc-pVTZ. The dots are computed, and lines join them. Zero is two separate atoms.
 :::
 
 - *(a)* What does one determinant say about the bond?

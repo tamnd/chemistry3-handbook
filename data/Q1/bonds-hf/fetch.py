@@ -452,6 +452,26 @@ def check():
     near("the strength of F2 with two configurations", (pair_of["F2"]["E_atoms"] - pair_of["F2"]["E_two"]) * EV, 0.7, 1)
     near("the first weight of beryllium", pair_of["Be"]["share1"], 0.9, 1)
     near("the other weights of beryllium", pair_of["Be"]["share2"], 0.1, 1)
+    pair = read("be2")
+    if min(r["one_cp_meV"] for r in pair) < 0:
+        print("fault: the solution says that one determinant has no valley for two beryllium atoms")
+        faults += 1
+    best = min(pair, key=lambda r: r["all_cp_meV"])
+    near("the place of the valley of two beryllium atoms, in pm", 100 * best["R_angstrom"], 250, 0)
+    near("its depth, in eV", -best["all_cp_meV"] / 1000, 0.08, 2)
+    hold = table("molecules-rest", "molecule")
+    for m, printed in (("H2O", 10.1), ("HF", 10.6), ("N2", 15)):
+        q = hold[m]
+        near(f"the rest of {m} from its two sets", -(64 * (q["cc_Q"] - q["one_Q"]) - 27 * (q["cc_T"] - q["one_T"])) / 37 * EV, q["rest_eV"], 3)
+        near(f"the rest of {m}", q["rest_eV"], printed, 0 if printed == 15 else 1)
+    go = table("reactions", "molecule")
+    lost = {m: (q["E_one"] - q["E_cc"]) * EV for m, q in go.items()}
+    if not 1 < lost["C2H6"] - 2 * lost["CH3"] < 2:
+        print("fault: the chapter says that a broken pair of ethane costs 1 to 2 eV")
+        faults += 1
+    if not 0.15 < abs(2 * lost["CH4"] - lost["C2H6"] - lost["H2"]) < 0.8:
+        print("fault: the chapter says some tenths of an electronvolt for ethane and hydrogen")
+        faults += 1
     dodge = table("dodge", "z_bohr")
     near("the second electron on the far side, in percent", 100 * (dodge[-0.6]["all"] / dodge[-0.6]["one"] - 1), 14, 0)
     if dodge[0.6]["all"] / dodge[0.6]["one"] > 2 / 3:
