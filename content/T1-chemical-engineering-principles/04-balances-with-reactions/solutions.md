@@ -244,7 +244,7 @@ The equation is $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$.
 ## Three stars
 
 ::: answer exr:rxb-derive-excess
-*(a)* $2e$, $7.524\,(1 + e)$ and 1. *(b)* $x = 2e/(8.524 + 9.524\,e)$. *(c)* $e = 8.524\,x/(2 - 9.524\,x)$. *(d)* $e = x/(0.21 - x)$. *(e)* 23.5 against 21.1 percent.
+*(a)* $2e$, $7.524\,(1 + e)$ and 1. *(b)* $y = 2e/(8.524 + 9.524\,e)$. *(c)* $e = 8.524\,y/(2 - 9.524\,y)$. *(d)* $e = y/(0.21 - y)$. *(e)* 23.5 against 21.1 percent.
 :::
 
 ::: hint exr:rxb-derive-excess

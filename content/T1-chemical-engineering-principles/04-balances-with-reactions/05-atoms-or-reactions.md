@@ -80,7 +80,7 @@ The table of the atoms, and the count from it: five substances, three rows, two 
 
 *The answer.* You need two measurements. Both ways must give the same number, and if they do not, there is a mistake in your list.
 
-*But not any two.* Suppose that you measure the methane and the carbon monoxide. The carbon gives you the carbon dioxide, the oxygen gives you the steam, and the hydrogen the last one. Good. Any two of the five will do here. In other boxes they may not, and then two balances say the same thing, as you saw in Chapter 3.
+*But not any two.* Suppose that you measure the methane and the carbon monoxide. The carbon gives you the carbon dioxide, the oxygen gives you the steam, and the hydrogen the last one. Good. Any two of the five will do here. In other boxes they may not, and then two balances say the same thing, as you saw in Chapter 3 (@sec:mbl-one-too-many).
 :::
 
 Be careful with three traps.

@@ -158,7 +158,7 @@ A heap of garden waste weighs 100 kg. About 40 kg of it are dry, and about 45 pe
 Methane burns completely with the excess air $e$.
 
 - *(a)* Write the amounts of oxygen, nitrogen and carbon dioxide in the chimney for 1 mol of methane.
-- *(b)* Write the share $x$ of the oxygen in the dry gas.
+- *(b)* Write the share $y$ of the oxygen in the dry gas.
 - *(c)* Solve for $e$, and show that you get @eq:rxb-excess-from-oxygen.
 - *(d)* Do the same for pure carbon, $\ce{C + O2 -> CO2}$. Which rule comes out?
 - *(e)* Many people use the rule of (d) for natural gas, because it is easy to remember. How wrong is it at 4 percent of oxygen?

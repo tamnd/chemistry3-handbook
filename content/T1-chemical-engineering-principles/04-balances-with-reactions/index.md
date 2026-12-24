@@ -14,7 +14,7 @@ It sounds like a trick. You burned something, and burning makes things less, doe
 A gas flame, seen in three ways: what you see, what the molecules do, and what the table of the atoms says.
 :::
 
-In Chapter 3 nothing reacted. What went in came out, and you crossed out the two terms *made* and *used up* before you began. Now they come back. Methane goes into the flame, and none comes out. Steam comes out, and none went in (@fig:rxb-three-views-flame). So is the sentence of Chapter 3 worth nothing here? No. It holds as before, if you ask it about the right things. This chapter shows you which things these are.
+In Chapter 3 nothing reacted (@sec:mbl-four-terms). What went in came out, and you crossed out the two terms *made* and *used up* before you began. Now they come back. Methane goes into the flame, and none comes out. Steam comes out, and none went in (@fig:rxb-three-views-flame). So is the sentence of Chapter 3 worth nothing here? No. It holds as before, if you ask it about the right things. This chapter shows you which things these are.
 
 ## Goals
 
@@ -32,7 +32,7 @@ After this chapter you can:
 2. 6 mol of hydrogen meet 2 mol of oxygen and make water. What is left over, and how much water is there?
 3. A stream has five substances, and you know two of its numbers. How many are missing?
 
-These are the answers. In question 1 it is $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$, so 5 mol. In question 2 all of the oxygen is used, 4 mol of hydrogen go with it, and 2 mol of hydrogen are left beside 4 mol of water. In question 3 three are missing, because a stream has as many numbers as it has substances. Volume P1 has the reactant that runs out first (@def:lim-limiting), and Chapter 3 of this volume has the count.
+These are the answers. In question 1 it is $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$, so 5 mol. In question 2 all of the oxygen is used, 4 mol of hydrogen go with it, and 2 mol of hydrogen are left beside 4 mol of water. In question 3 three are missing, because a stream has as many numbers as it has substances. Volume P1 has the reactant that runs out first (@def:lim-limiting), and Chapter 3 of this volume has the count (@sec:mbl-count-the-locks).
 
 > **The extent of a reaction.** An equation is a recipe, and the extent $\xi$ says how many times the recipe was used, in moles. For $\ce{N2 + 3H2 -> 2NH3}$ and an extent of 5 mol, 5 mol of nitrogen and 15 mol of hydrogen are gone, and 10 mol of ammonia are there. Volume P2 has it in @def:eqp-extent.
 

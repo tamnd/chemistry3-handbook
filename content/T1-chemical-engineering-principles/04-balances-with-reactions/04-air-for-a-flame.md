@@ -78,8 +78,8 @@ Do the example again for other amounts of air, and draw the results. You get @fi
 | ------------------ | ---: | ---: | ---: | ---: | ---: | ---: |
 | excess air, % | 0 | 9.4 | 14.9 | 21.1 | 35.8 | 55.1 |
 
-A reading of 4 percent means 21 percent excess, "about a fifth" (@fig:rxb-chimney-as-instrument). You can also use a formula. If $x$ is the share of oxygen in the dry gas, then for methane
-$$ e = 0.895\, \frac{x}{0.21 - x} . $$ {#eq:rxb-excess-from-oxygen}
+A reading of 4 percent means 21 percent excess, "about a fifth" (@fig:rxb-chimney-as-instrument). You can also use a formula. If $y$ is the share of oxygen in the dry gas, then for methane
+$$ e = 0.895\, \frac{y}{0.21 - y} . $$ {#eq:rxb-excess-from-oxygen}
 @exr:rxb-derive-excess asks you to find it. Look at the bottom: when the reading comes near 21 percent, the excess grows without end. This is a chimney that carries nothing but air.
 
 ::: example ex:rxb-from-oxygen-to-air (More oxygen in the chimney)

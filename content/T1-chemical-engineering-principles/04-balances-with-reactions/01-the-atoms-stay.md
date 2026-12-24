@@ -30,7 +30,7 @@ There is one such line for each element.
 
 The sum looks harder than it is. Go through the table of streams from substance to substance, multiply each flow by the atoms in the molecule, and add. For the hydrogen of our box this is $2 \times 240 = 480$ mol of atoms going in.
 
-*Steady* is the same word as in Chapter 3: nothing piles up in the box. If carbon stays behind as soot on a wall, the carbon that goes in is more than the carbon that comes out. The difference is on the wall.
+*Steady* is the same word as in Chapter 3 (@def:mbl-steady-state): nothing piles up in the box. If carbon stays behind as soot on a wall, the carbon that goes in is more than the carbon that comes out. The difference is on the wall.
 
 ## Which rows of a table must close? {#sec:rxb-rows-that-close}
 
@@ -58,7 +58,7 @@ And is the row of all molecules never equal? Sometimes it is, by chance. In $\ce
 
 ## Two arrows inside the box {#sec:rxb-made-and-used}
 
-You can keep the substances, if you like. Then you have to pay for it with two more terms, those from Chapter 3:
+You can keep the substances, if you like. Then you have to pay for it with two more terms, those from Chapter 3 (@thm:mbl-general):
 $$ \text{in} + \text{made} = \text{out} + \text{used up} . $$ {#eq:rxb-made}
 
 ::: figure fig:rxb-made-and-used {fig=t1-04-made-and-used width=1}
