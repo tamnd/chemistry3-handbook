@@ -58,7 +58,7 @@ def steps(lines):
 
 def table(lines):
     """31 rows: from the largest load down to zero, and up again. The hour before and the test after the curve are left out."""
-    curve = steps(lines)[1:-1]
+    curve = steps(lines)[1:32]
     zero = next(k for k, s in enumerate(curve) if s[0][SET] == 0)
     out = [NAMES]
     for k, s in enumerate(curve):
