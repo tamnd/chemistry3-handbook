@@ -34,9 +34,9 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Bạn cần *đường thẳng tốt nhất* của Tập F3. Đó là đường làm cho tổng các bình phương của các khoảng cách thẳng đứng nhỏ hết mức. Phần còn lại của mỗi điểm là [[residual>|phần dư]] của nó, tức là độ cao đo được trừ đi độ cao của đường thẳng (F3, @sec:fit-votes). Hai công thức ở đó trở lại ở đây: độ phân tán $s$ của các điểm quanh đường thẳng (@eq:fit-scatter) và độ không đảm bảo đo của một giá trị đọc ngược (@eq:fit-read-back).
+Bạn cần *đường thẳng tốt nhất* của Tập F3. Đó là đường làm cho tổng các bình phương của các khoảng cách thẳng đứng nhỏ hết mức. Phần còn lại của mỗi điểm là *phần dư* của nó, tức là độ cao đo được trừ đi độ cao của đường thẳng (F3, @sec:fit-votes). Hai công thức ở đó trở lại ở đây: độ phân tán $s$ của các điểm quanh đường thẳng (@eq:fit-scatter) và độ không đảm bảo đo của một giá trị đọc ngược (@eq:fit-read-back).
 
-Từ Tập P2 bạn cần [[absorbance>|độ hấp thụ]] $A$ của một dung dịch có màu. Nó tỉ lệ với nồng độ và với quãng đường đi qua chất lỏng: $A = \varepsilon c l$ (@def:sol-absorbance, @eq:sol-beer-lambert). Chương 10 của tập này nói nhiều hơn về nó, nhưng ở đây thế là đủ.
+Từ Tập P2 bạn cần *độ hấp thụ* $A$ của một dung dịch có màu. Nó tỉ lệ với nồng độ và với quãng đường đi qua chất lỏng: $A = \varepsilon c l$ (@def:sol-absorbance, @eq:sol-beer-lambert). Chương 10 của tập này nói nhiều hơn về nó, nhưng ở đây thế là đủ.
 
 1. Một đường thẳng có độ dốc 0,050 L/mg và đi qua 0,001 tại số 0. Ở 4 mg/L nó cao bao nhiêu?
 2. Số chỉ ở 4 mg/L là 0,199. Phần dư là bao nhiêu?
