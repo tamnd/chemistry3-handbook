@@ -22,7 +22,7 @@ For one lesson take @sec:wig-three-each, @sec:wig-half-turn and @ex:wig-water. T
 - *Names of rows.* The database gives a row to each place. For the molecules of this chapter its names are the ones of this volume. In other books $\mathrm{B_1}$ and $\mathrm{B_2}$ are often exchanged, because the molecule was laid in the plane $xz$.
 - *Carbon dioxide.* The place 1333 is not a line that you can see by itself. It is the value without the disturbance that Volume F1 describes (@sec:eig-fermi).
 - *Characters.* No character is typed into a figure. A program of our own has the moves of each molecule as matrices. It counts the atoms that stay, and it also takes the sum of the diagonal of the full matrix. Both ways agree for each molecule in this chapter.
-- *Patterns.* The arrows in the pictures of the vibrations come from a simple model with springs for the bonds and for the angles. The rows of these patterns are exact. The lengths of the arrows are those of the model and not of a measurement.
+- *Patterns.* The arrows in the pictures of the vibrations come from a simple model with springs for the bonds and for the angles. We chose the strength of the springs so that the model gives the measured places within five percent. The rows of these patterns are exact. The lengths of the arrows are those of the model and not of a measurement, and the shortest arrows are drawn longer so that you can see them.
 - *Not found.* We know of no study on the slips "each bond has its own band", "an atom that changes places counts too" and "a pair is one vibration".
 
 ## Where it goes

@@ -24,7 +24,7 @@ The two patterns $\mathrm{A_1}$ are another matter. "Both bonds longer" does not
 Three pairs of patterns, all of the row $\mathrm{A_1}$. Each pair would be allowed by symmetry. Only the springs and the masses choose one.
 :::
 
-In water the choice is easy for the molecule. The two rhythms are far apart, 1595 and 3657, and patterns with very different rhythms mix little. So one is nearly a pure bend and the other nearly a pure stretch. In a molecule like $\ce{SF6}$, where the two $\mathrm{T_{1u}}$ lie at 616 and 948 cm⁻¹, "stretch" and "bend" are only names for what there is more of.
+In water the choice is easy for the molecule. The two rhythms are far apart, 1595 and 3657, and patterns with rhythms so far apart mix little. So one is nearly a pure bend and the other nearly a pure stretch. In a molecule like $\ce{SF6}$, where the two $\mathrm{T_{1u}}$ lie at 616 and 948 cm⁻¹, "stretch" and "bend" are only names for what there is more of.
 
 ## Two close stretches {#sec:wig-close-pair}
 

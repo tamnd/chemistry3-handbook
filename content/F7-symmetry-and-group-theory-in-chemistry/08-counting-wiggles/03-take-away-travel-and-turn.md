@@ -41,7 +41,7 @@ $$ \Gamma_\mathrm{vib} = 2\mathrm{A_1} + \mathrm{B_2} . $$
 :::
 
 ::: figure fig:wig-patterns {fig=f7-08-patterns-of-water width=1 interactive=patterns-of-water}
-The three patterns of water. The arrows of the hydrogen atoms are longer than the arrow of the oxygen atom, because hydrogen is so light.
+The three patterns of water. The arrows of the hydrogen atoms are longer than the arrow of the oxygen atom, because hydrogen is so light. The true arrow of the oxygen atom is shorter still. It is drawn longer here so that you can see it.
 :::
 
 ::: figure fig:wig-under-mirror {fig=f7-08-pattern-under-a-mirror width=1}

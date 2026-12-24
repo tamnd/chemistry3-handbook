@@ -75,7 +75,7 @@ title: Solutions
 
 (b) From above the axis $C_3$ is a point, $C_2$ is a line along one bond, and $\sigma_\mathrm{v}$ is a line in the same place. $\sigma_\mathrm{h}$ is the page itself. From the side $C_3$ is an upright line and $\sigma_\mathrm{h}$ a flat one. So $\sigma_\mathrm{h}$ and $C_3$ are better in the side view, and the others from above.
 
-(c) $E$: 6. $C_3$: the three atoms on the axis, 3. $C_2$: phosphorus and one atom of the triangle, 2. $\sigma_\mathrm{h}$: phosphorus and the triangle, 4. $S_3$: phosphorus alone keeps its place, because the upper and the lower atom change places, 1. $\sigma_\mathrm{v}$: the three atoms on the axis and one of the triangle, 4. Times 3, 0, −1, 1, −2, 1 this gives 18, 0, −2, 4, −2, 4.
+(c) $E$: 6. $C_3$: the three atoms on the axis, 3. $C_2$: phosphorus and one atom of the triangle, 2. $\sigma_\mathrm{h}$: phosphorus and the triangle, 4. $S_3$: only phosphorus keeps its place, because the upper and the lower atom change places, 1. $\sigma_\mathrm{v}$: the three atoms on the axis and one of the triangle, 4. Times 3, 0, −1, 1, −2, 1 this gives 18, 0, −2, 4, −2, 4.
 :::
 
 ::: answer exr:wig-say-before-turn
@@ -85,11 +85,11 @@ title: Solutions
 ::: solution exr:wig-say-before-turn
 (a) The atom that was at the left comes to the right and brings its "outward" with it. So the right one moves outward now, and the left one inward. Each arrow is the opposite of what stood there before. The number is −1.
 
-(b) The mirror between the hydrogen atoms does the same exchange: −1. The mirror in the plane of the page leaves all arrows alone, because they lie in it: +1. In the order $E$, $C_2$, $\sigma(xz)$, $\sigma(yz)$ this is 1, −1, −1, 1, the row $\mathrm{B_2}$.
+(b) The mirror between the hydrogen atoms does the same exchange: −1. The mirror in the plane of the page leaves all arrows as they are, because they lie in it: +1. In the order $E$, $C_2$, $\sigma(xz)$, $\sigma(yz)$ this is 1, −1, −1, 1, the row $\mathrm{B_2}$.
 
 (c) On the page you see the bent molecule and three arrows in its plane. From above the molecule is a straight line: hydrogen, oxygen, hydrogen. You see the arrows only as steps to the left and to the right. That the hydrogen atoms also go up and down is hidden, and so is the angle.
 
-(d) The half turn exchanges the hydrogen atoms, and "toward you" becomes "away from you": −1. The mirror between them leaves "toward you" alone: +1. The mirror of the page changes it: −1. This is $\mathrm{B_1}$. No bond gets longer and the angle stays as it is, for small steps. The molecule tips forward, about a line from left to right. No spring pulls it back.
+(d) The half turn exchanges the hydrogen atoms, and "toward you" becomes "away from you": −1. The mirror between them leaves "toward you" as it is: +1. The mirror of the page changes it: −1. This is $\mathrm{B_1}$. No bond gets longer and the angle stays as it is, for small steps. The molecule tips forward, about a line from left to right. No spring pulls it back.
 :::
 
 ::: answer exr:wig-ccl4-places

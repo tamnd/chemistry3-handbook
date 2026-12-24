@@ -53,7 +53,7 @@ An instrument finds the vibrations of $\ce{CCl4}$ at four places: 217, 314, 459 
 
 (a) How many vibrations lie at each place? Do you get all of them?
 
-(b) The four bonds give $\mathrm{A_1} + \mathrm{T_2}$, as in methane. Which places can you name as a stretch or a bend from the rows alone?
+(b) The four bonds give $\mathrm{A_1} + \mathrm{T_2}$, as in methane. Which places can you name as a stretch or a bend from the rows only?
 
 (c) For methane the gap between the stretches and the bends was from 1534 to 2917 cm⁻¹. Compare with $\ce{CCl4}$. What do you learn about the rule "stretches lie high"?
 :::
@@ -81,7 +81,7 @@ Formaldehyde, $\ce{H2CO}$, is flat. It lies in the plane $yz$, with the carbon a
 
 (c) Count the stretches. Which rows do they have?
 
-(d) The places are 1167 ($\mathrm{B_1}$), 1249 ($\mathrm{B_2}$), 1500 ($\mathrm{A_1}$), 1746 ($\mathrm{A_1}$), 2782 ($\mathrm{A_1}$) and 2843 cm⁻¹ ($\mathrm{B_2}$). Which three are the stretches? The rows alone do not decide this. Say what else you use.
+(d) The places are 1167 ($\mathrm{B_1}$), 1249 ($\mathrm{B_2}$), 1500 ($\mathrm{A_1}$), 1746 ($\mathrm{A_1}$), 2782 ($\mathrm{A_1}$) and 2843 cm⁻¹ ($\mathrm{B_2}$). Which three are the stretches? The rows by themselves do not decide this. Say what else you use.
 
 (e) Why must the vibration in the row $\mathrm{B_1}$ go out of the plane?
 :::
@@ -160,7 +160,7 @@ A molecule has an atom M in the middle and $n$ equal atoms X around it, and its 
 :::
 
 ::: exercise exr:wig-does-not-say {level=2 kind=context}
-*What does symmetry not say?* Here are eight sentences. For each of them say whether it follows from shape and count alone. If not, say what you would need.
+*What does symmetry not say?* Here are eight sentences. For each of them say whether it follows from shape and count only. If not, say what you would need.
 
 1. $\ce{H2S}$ has two vibrations that no move changes.
 2. The vibration $\mathrm{B_2}$ of $\ce{H2S}$ lies higher than both others.
