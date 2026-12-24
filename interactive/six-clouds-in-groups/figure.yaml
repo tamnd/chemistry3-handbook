@@ -1,0 +1,59 @@
+# I2, chapter 8. One cloud of the metal and the sum of six ligand clouds that fits it, with signs, as solids that one can turn. The weight of a ligand
+# in the sum goes with the size and the sign of the metal's cloud in its direction: by hand for z2 they are 2, 2, -1, -1, -1, -1 over the root of 12.
+# The overlap of the sum is the root of the sum of the squares, with one ligand on the best axis of that cloud as 1: s root 6 = 2.45,
+# p root 2 = 1.41, z2 root (1 + 1 + 4/4) = root 3 = 1.73, x2-y2 root (4 x 3/4) = root 3 (in units of z2), and xy, xz, yz 0. Distances are not to scale.
+uses: space
+inputs:
+  - key: cloud
+    label: {en: "Cloud of the metal, 1 to 9", vi: "Đám mây của kim loại, 1 đến 9"}
+    min: 1
+    max: 9
+    step: 1
+    start: 6
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: ligands
+    label: {en: "Ligands with a part in the sum", vi: "Số phối tử có phần trong tổng"}
+    unit: ""
+    digits: 0
+  - key: overlap
+    label: {en: "Overlap of the sum, one ligand on the best axis as 1", vi: "Độ xen phủ của tổng, lấy một phối tử trên trục tốt nhất là 1"}
+    unit: ""
+    digits: 2
+say:
+  one:
+    en: "One round cloud, one sum: six times plus. This is a1g."
+    vi: "Một đám mây tròn, một tổng: sáu dấu cộng. Đây là a1g."
+  three:
+    en: "Plus on one side and minus on the other. There are three such sums, one for each axis. This is t1u."
+    vi: "Dấu cộng ở một bên và dấu trừ ở bên kia. Có ba tổng như vậy, mỗi trục một tổng. Đây là t1u."
+  two:
+    en: "This d cloud aims at the ligands, and one sum has its signs. There are two such sums. This is eg."
+    vi: "Đám mây d này hướng vào các phối tử, và một tổng có cùng các dấu với nó. Có hai tổng như vậy. Đây là eg."
+  none:
+    en: "Each ligand sits where plus and minus of this cloud meet. None of the six sums is left for it. This is t2g."
+    vi: "Mỗi phối tử nằm ở chỗ dấu cộng và dấu trừ của đám mây này gặp nhau. Không còn tổng nào trong sáu tổng cho nó. Đây là t2g."
+checks:
+  - in: {cloud: 1, turn: -30, tilt: 20}
+    out: {ligands: 6, overlap: 2.45, say: one}
+  - in: {cloud: 3, turn: 40, tilt: 0}
+    out: {ligands: 2, overlap: 1.41, say: three}
+  - in: {cloud: 5, turn: -30, tilt: 20}
+    out: {ligands: 6, overlap: 1.73, say: two}
+  - in: {cloud: 6, turn: 0, tilt: 90}
+    out: {ligands: 4, overlap: 1.73, say: two}
+  - in: {cloud: 7, turn: 0, tilt: 90}
+    out: {ligands: 0, overlap: 0, say: none}
+  - in: {cloud: 9, turn: -30, tilt: 20}
+    out: {ligands: 0, overlap: 0, say: none}

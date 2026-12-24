@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-09-four-ways-out from figs/O1/o1-09-four-ways-out.py, function four_ways; fig:eli-four-ways -->
-<metadata id="m3-figure">{"name": "o1-09-four-ways-out", "source": "figs/O1/o1-09-four-ways-out.py", "function": "four_ways", "labels": ["fig:eli-four-ways"], "sha256": "2ea774cf8592cdc8b9f33f92e30a24e10c0efaa050aae7737e209ec4c3be9ef1", "kind": "drawing", "alt": "2-Bromopropane stands at the top, its cation at the bottom, the ether 2-ethoxypropane on the left and propene on the right. From the bromide one arrow leads straight to the ether, SN2, and one straight to propene, E2; in both ethoxide takes part. A third arrow leads down to the cation, slow and without a partner. From the cation one arrow leads to the ether, SN1, and one to propene, E1."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-four-ways-out", "source": "figs/O1/o1-09-four-ways-out.py", "function": "four_ways", "labels": ["fig:eli-four-ways"], "sha256": "3e1645702d0a06585c8e988b8f1ad91b2f0e25e127539dab06ff55094ae080d5", "kind": "drawing", "alt": "2-Bromopropane stands at the top, its cation at the bottom, the ether 2-ethoxypropane on the left and propene on the right. From the bromide one arrow leads straight to the ether, SN2, and one straight to propene, E2; in both ethoxide takes part. A third arrow leads down to the cation, slow and without a partner. From the cation one arrow leads to the ether, SN1, and one to propene, E1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

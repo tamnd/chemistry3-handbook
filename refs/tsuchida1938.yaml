@@ -1,0 +1,15 @@
+key: tsuchida1938
+type: article
+authors: [Ryutaro Tsuchida]
+title: "Absorption Spectra of Co-ordination Compounds. I"
+journal: Bulletin of the Chemical Society of Japan
+year: 1938
+volume: "13"
+issue: "5"
+pages: 388-400
+doi: 10.1246/bcsj.13.388
+accessed: 2026-12-24
+open: false
+note: "The paper behind the first row of ligands. We have read only its title and the record of its publisher."
+uses:
+  I2/05: "The history of the spectrochemical series."

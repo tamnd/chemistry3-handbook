@@ -86,4 +86,4 @@ Three bumps at three times, invented. The bump gets wider and lower. The area of
 
 **It did not work?** If the drop sinks as a ring or a string, it fell from too high up. If the picture is grey everywhere after a minute, the dish was shaken. If the bump is flat at the top, the signal is full there, and a paler drop helps: take one drop from a glass of water with one drop in it. The glass gets the label too. Everyone wears the safety glasses again while you drip.
 
-**Change one thing.** Put a sheet of white paper beside the window, so that both sides of the dish get the same light. Does the floor get flat? Do you two agree better now?
+**Change one thing.** Stand a sheet of white paper on the side of the dish opposite the window, so that both sides of the dish get the same light. Does the floor get flat? Do you two agree better now?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o1-10-why-the-other-way-round from figs/O1/o1-10-why-the-other-way-round.py, function other; fig:alk-other-way -->
-<metadata id="m3-figure">{"name": "o1-10-why-the-other-way-round", "source": "figs/O1/o1-10-why-the-other-way-round.py", "function": "other", "labels": ["fig:alk-other-way"], "sha256": "e1fe3763a6ec6482b826684aa7d581275ef2ffd9f7cde87ef7934bb5e83e00ff", "kind": "drawing", "sidecar": "46dfa87964debec1249cf3f9361301e08f49072396a26928df00c6e10d484746", "alt": "Two pictures of 2-methylpropene with a partner above it. Left, hydrogen bromide: hydrogen, the poor end, stands over the end carbon atom, and bromine, the rich end, over the branched one. Right, borane: boron, the poor end, stands over the end carbon atom, and hydrogen, the rich end, over the branched one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-why-the-other-way-round", "source": "figs/O1/o1-10-why-the-other-way-round.py", "function": "other", "labels": ["fig:alk-other-way"], "sha256": "656ed7db039529f4ab13e4675968a7fd3ee6097b379b4b3b476e4474a67afa36", "kind": "drawing", "sidecar": "46dfa87964debec1249cf3f9361301e08f49072396a26928df00c6e10d484746", "alt": "Two pictures of 2-methylpropene with a partner above it. Left, hydrogen bromide: hydrogen, the poor end, stands over the end carbon atom, and bromine, the rich end, over the branched one. Right, borane: boron, the poor end, stands over the end carbon atom, and hydrogen, the rich end, over the branched one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

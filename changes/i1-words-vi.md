@@ -1,0 +1,2 @@
+- Changed: twenty moving figures of I1 use the Vietnamese words of their chapters, for example "năng lượng mạng lưới", "láng giềng", "món vay" and "mối nối". The Vietnamese text of Chapters 1 to 7 and 13 has some words set right.
+- Added: I1 Chapter 7 says that borax is banned in food in Viet Nam, with its source. The home lab with salt in Chapter 2 says who calls the poison centre while you rinse an eye.

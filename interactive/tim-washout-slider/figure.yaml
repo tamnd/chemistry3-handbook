@@ -1,0 +1,53 @@
+# T1, chapter 10. A stirred tank that washes out. The still picture is figs/T1/t1-10-washout-slider.py.
+inputs:
+  - key: volume
+    label: {en: "Volume of the tank", vi: "Thể tích của bể"}
+    unit: "L"
+    min: 50
+    max: 400
+    step: 10
+    start: 100
+  - key: flow
+    label: {en: "Clean water in, and the same out", vi: "Nước sạch vào, và chừng ấy nước ra"}
+    unit: "L/min"
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+readout:
+  - key: tau
+    label: {en: "Mean time, volume over flow", vi: "Thời gian trung bình, thể tích chia cho dòng"}
+    unit: "min"
+    digits: 1
+  - key: left
+    label: {en: "Salt left after 60 minutes, percent", vi: "Muối còn lại sau 60 phút, phần trăm"}
+    digits: 1
+  - key: water
+    label: {en: "Water used until 5 percent is left", vi: "Nước đã dùng khi còn 5 phần trăm"}
+    unit: "L"
+    digits: 0
+say:
+  fast:
+    en: "After 60 minutes 5 percent or less is left. Three mean times or more have passed."
+    vi: "Sau 60 phút còn 5 phần trăm hoặc ít hơn. Đã qua ít nhất ba lần thời gian trung bình."
+  middle:
+    en: "After 60 minutes at least one mean time has passed, but not yet three. At most 37 percent of the salt is left."
+    vi: "Sau 60 phút đã qua ít nhất một lần thời gian trung bình, nhưng chưa đủ ba lần. Muối còn lại nhiều nhất 37 phần trăm."
+  slow:
+    en: "Sixty minutes are less than one mean time. More than 37 percent of the salt is still in the tank."
+    vi: "Sáu mươi phút ngắn hơn một lần thời gian trung bình. Hơn 37 phần trăm muối vẫn còn trong bể."
+# By hand: 100/5 = 20 min, exp(-3) = 0.0497871, and ln 20 = 2.9957323, so 299.57 L. 400/1 = 400 min, exp(-0.15) = 0.8607080.
+# 50/20 = 2.5 min, exp(-24) = 3.8e-11. 200/10 = 20 min again: twice of both, the same curve and twice the water.
+checks:
+  - in: {volume: 100, flow: 5}
+    out: {tau: 20, left: 4.97870683679, water: 299.573227355, say: fast}
+  - in: {volume: 200, flow: 10}
+    out: {tau: 20, left: 4.97870683679, water: 599.146454711, say: fast}
+  - in: {volume: 200, flow: 5}
+    out: {tau: 40, left: 22.3130160148, water: 599.146454711, say: middle}
+  - in: {volume: 60, flow: 1}
+    out: {tau: 60, left: 36.7879441171, water: 179.743936413, say: middle}
+  - in: {volume: 400, flow: 1}
+    out: {tau: 400, left: 86.0707976425, water: 1198.29290942, say: slow}
+  - in: {volume: 50, flow: 20}
+    out: {tau: 2.5, left: 0.00000000377513454, water: 149.786613678, say: fast}

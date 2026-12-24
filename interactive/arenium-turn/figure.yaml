@@ -1,0 +1,50 @@
+# O2, chapter 10. The ion C6H7+ in space: one carbon atom with two H atoms, above and below the plane of the ring. The ring is regular with sides of 1.40
+# angstroms, chosen for the drawing. The still picture is figs/O2/o2-10-arenium-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 4
+readout:
+  - key: open
+    label: {en: "How open you see the ring", vi: "Bạn nhìn thấy vòng mở ra bao nhiêu"}
+    unit: "%"
+    digits: 0
+  - key: gap
+    label: {en: "How much of the way between the two H atoms you see", vi: "Phần khoảng cách giữa hai nguyên tử H bạn nhìn thấy"}
+    unit: "%"
+    digits: 0
+say:
+  edge:
+    en: "You look along the plane. Six carbon atoms lie on one line. At one carbon atom an H stands above the plane and another below."
+    vi: "Bạn đang nhìn dọc theo mặt phẳng vòng. Sáu nguyên tử carbon nằm trên một hàng. Ở một nguyên tử carbon, có một H phía trên và một H phía dưới mặt phẳng."
+  front:
+    en: "The carbon atom with four bonds points at you. Its two H atoms stand above and below, and the ring lies behind it."
+    vi: "Nguyên tử carbon có bốn liên kết hướng về phía bạn. Hai nguyên tử H của nó ở trên và ở dưới, còn vòng nằm phía sau."
+  face:
+    en: "You look down on the ring. The two H atoms of the special carbon atom nearly cover each other, so a flat drawing hides one of them."
+    vi: "Bạn đang nhìn từ trên xuống vòng. Hai nguyên tử H của nguyên tử carbon đặc biệt gần như che nhau, nên hình vẽ phẳng giấu mất một nguyên tử."
+  between:
+    en: "The blue line runs along the five flat carbon atoms. It stops at the one with two H atoms, which has no place for the plus."
+    vi: "Nét màu xanh lam chạy theo năm nguyên tử carbon phẳng. Nó dừng ở nguyên tử có hai H, nơi không có chỗ cho điện tích dương."
+# By hand: a plane tilted by the angle b shows the part |sin b| of its area, and a line that stands on it the part cos b of its length.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {open: 0, gap: 100, say: edge}
+  - in: {turn: -90, tilt: 0}
+    out: {open: 0, gap: 100, say: front}
+  - in: {turn: 0, tilt: 90}
+    out: {open: 100, gap: 6.123233995736766e-15, say: face}
+  - in: {turn: 40, tilt: 30}
+    out: {open: 50, gap: 86.60254037844386, say: between}
+  - in: {turn: 40, tilt: -30}
+    out: {open: 50, gap: 86.60254037844386, say: between}

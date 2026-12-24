@@ -1,0 +1,94 @@
+# F7, chapter 7. The six forms with two corners of each of three colours, each beside its mirror image. The still picture is figs/F7/f7-07-two-two-two.py.
+# Left the form, right its mirror image, which can be turned by quarters about its upright axis. Both are seen from the same side.
+uses: space
+inputs:
+  - key: form
+    label: {en: "Form", vi: "Dạng"}
+    min: 1
+    max: 6
+    step: 1
+    start: 5
+  - key: quarter
+    label: {en: "Quarter turns of the right body, the mirror image", vi: "Số lần quay góc vuông của khối bên phải, ảnh gương"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -16
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: other
+    label: {en: "Corners with another color than at the left", vi: "Số đỉnh có màu khác với khối bên trái"}
+    digits: 0
+  - key: heap
+    label: {en: "Drawings of this form among the 90", vi: "Số hình vẽ của dạng này trong 90 hình"}
+    digits: 0
+say:
+  same:
+    en: "Each corner has the same color as at the left. Form and mirror image are one and the same thing."
+    vi: "Mỗi đỉnh có cùng màu với khối bên trái. Dạng này và ảnh gương của nó là cùng một vật."
+  more:
+    en: "Some corners differ. Turn the right body by one more quarter."
+    vi: "Một vài đỉnh còn khác nhau. Hãy quay khối bên phải thêm một góc vuông."
+  hand:
+    en: "Some corners differ, and no turn makes the two bodies equal. They are a left and a right hand."
+    vi: "Một vài đỉnh khác nhau, và không phép quay nào làm cho hai khối giống nhau. Chúng như tay trái và tay phải."
+checks:
+  - in: {form: 1, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 0, heap: 6, say: same}
+  - in: {form: 1, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 4, heap: 6, say: more}
+  - in: {form: 1, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 0, heap: 6, say: same}
+  - in: {form: 1, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 4, heap: 6, say: more}
+  - in: {form: 2, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 2, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 0, heap: 12, say: same}
+  - in: {form: 2, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 2, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 4, heap: 12, say: more}
+  - in: {form: 3, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 3, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 0, heap: 12, say: same}
+  - in: {form: 3, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 3, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 4, heap: 12, say: more}
+  - in: {form: 4, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 4, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 0, heap: 12, say: same}
+  - in: {form: 4, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 2, heap: 12, say: more}
+  - in: {form: 4, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 4, heap: 12, say: more}
+  - in: {form: 5, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 5, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 4, heap: 24, say: hand}
+  - in: {form: 5, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 5, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 6, quarter: 0, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 6, quarter: 1, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 6, quarter: 2, turn: 0, tilt: 0}
+    out: {other: 2, heap: 24, say: hand}
+  - in: {form: 6, quarter: 3, turn: 0, tilt: 0}
+    out: {other: 4, heap: 24, say: hand}
