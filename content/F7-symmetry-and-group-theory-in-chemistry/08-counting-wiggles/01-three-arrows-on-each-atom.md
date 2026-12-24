@@ -45,7 +45,7 @@ Do not learn $3N - 6$ like a telephone number. Say "all, without travel, without
 Hold a pencil between your palms and roll it. Its writing goes round, but its long line stays where it is. An atom is a point for our count, and points on the line have no writing. So for carbon dioxide the turn about its own line is not a movement at all (@fig:wig-straight). Two turns are left, and $9 - 3 - 2 = 4$. Volume F1 found the same four in another way: two stretches and a bend in two directions (@fig:eig-co2-modes).
 
 ::: figure fig:wig-straight {fig=f7-08-straight-molecule-turns-twice width=1 interactive=straight-molecule-turns-twice}
-Carbon dioxide and its three axes. Two of the turns move the oxygen atoms. The turn about the line of the molecule moves nothing.
+Carbon dioxide and its three axes, in blue. In the second drawing the axis points at you, so you see only the blue ring around the carbon atom. The dark arrows are the steps of the oxygen atoms. A dot in a ring is a step toward you, and a cross in a ring is one away from you. Two of the turns move the oxygen atoms. The turn about the line of the molecule moves nothing.
 :::
 
 So the number of vibrations depends on the number of atoms and on one question: do they all lie on one line? Nothing else counts. Strong or weak bonds, heavy or light atoms, none of this changes the number.

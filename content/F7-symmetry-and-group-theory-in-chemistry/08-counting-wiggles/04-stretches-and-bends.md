@@ -18,6 +18,8 @@ $$ \Gamma_\mathrm{bend} = \Gamma_\mathrm{vib} - \Gamma_\mathrm{stretch} . $$
 This holds when the bonds make no ring.
 :::
 
+The word "bend" is a little wide here. In ethene or in hydrogen peroxide one of these movements is a *twist*: one half of the molecule turns against the other one about a bond.
+
 ::: example ex:wig-methane (Methane: four stretches and five bends)
 *All movements.* 5, 2, 1, 1, 3 atoms stay under $E$, $C_3$, $C_2$, $S_4$, $\sigma_\mathrm{d}$. So $\chi_{3N} = 15,\ 0,\ -1,\ -1,\ 3$, and $\Gamma_{3N} = \mathrm{A_1} + \mathrm{E} + \mathrm{T_1} + 3\mathrm{T_2}$. Travel is $\mathrm{T_2}$ and turning is $\mathrm{T_1}$. There stays
 $$ \Gamma_\mathrm{vib} = \mathrm{A_1} + \mathrm{E} + 2\mathrm{T_2}, \qquad 1 + 2 + 2 \times 3 = 9 . $$
@@ -37,7 +39,7 @@ Measured places for water, ammonia and methane. Dark marks are stretches, light 
 :::
 
 ::: figure fig:wig-stretch-table {fig=f7-08-stretches-counted width=1}
-The stretches of five molecules, from the bonds that stay.
+The stretches of five molecules, from the bonds that stay. The classes of $\mathrm{D_{4h}}$ stand in the order $E$, $2C_4$, $C_2$, $2C_2'$, $2C_2''$, $i$, $2S_4$, $\sigma_\mathrm{h}$, $2\sigma_\mathrm{v}$, $2\sigma_\mathrm{d}$, and those of $\mathrm{O_h}$ in the order of @sec:wig-sf6.
 :::
 
 Do not carry the two villages over to all molecules. In sulfur hexafluoride all six places lie below 1000 cm⁻¹, because fluorine is heavy and hydrogen is light. The highest bend is at 616 and the lowest stretch at 642. The count still tells you the rows. The gap is no longer there to help you.
@@ -65,8 +67,10 @@ So the six cosines together are never below −2. In the tetrahedron each of the
 :::
 
 ::: proposition prop:wig-one-angle-too-many (An angle too many) {lean="none: a sum of unit arrows, or of three angles in a plane"}
-When all angles at an atom cannot open together, then one combination of the angles is no vibration. Take one first row out of the rows of the angles.
+This holds for three bonds in one plane, and for four bonds that point to the corners of a tetrahedron. All angles at the atom cannot open together, so one combination of them is no vibration. Take one first row out of the rows of the angles.
 :::
+
+Do not use this box for five or six bonds. The twelve right angles of sulfur hexafluoride have three combinations too many, not one. The safe way is always the one of @prop:wig-stretches: count all vibrations, take the stretches away, and keep what is left.
 
 The same happens in a flat molecule, and there you see it without any arrow. The three angles of boron trifluoride always make 360° as long as the molecule stays flat. If two of them open by 3°, the third one must close by 6°. The three angles have the characters 3, 0, 1, 3, 0, 1, which is $\mathrm{A_1'} + \mathrm{E'}$, and the $\mathrm{A_1'}$ is a pattern that no molecule can do. So boron trifluoride has two bends in its plane. The third bend goes out of the plane: the boron atom goes up and the fluorine atoms go down.
 

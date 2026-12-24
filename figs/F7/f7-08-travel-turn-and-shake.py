@@ -22,6 +22,6 @@ def sorted_ways(c):
         ways = (np.array([way] * len(WATER)), around_middle("water", way), None)
         for (x, _, color), u in zip(COLUMNS, ways, strict=True):
             tilted = u is not None
-            pattern(c, "water", k, (x, y), 1.15, 0.68, turn=28 if tilted else 0, tilt=20 if tilted else 0, arrows=u, color=color)
+            pattern(c, "water", k, (x, y), 1.15, 0.45 if color == TURN else 0.68, turn=28 if tilted else 0, tilt=20 if tilted else 0, arrows=u, color=color)
         for x in (0.45, 4.9):
             c.label((x, y - 0.25), "xyz"[k], pos="center", color="mutedtext")
