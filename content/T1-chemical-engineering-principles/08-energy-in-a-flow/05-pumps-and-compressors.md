@@ -78,12 +78,12 @@ Pressure against volume for one kilogram of air. The area beside the curve is th
 | ---------------------------- | ---: | ---: |
 | in one go | 239 | 258 |
 | two steps with cooling | 204 | 121 |
-| three steps with cooling | 194 | 84 |
+| three steps with cooling | 193 | 84 |
 | at 20 °C all the way, the limit | 175 | 20 |
 
 Three steps save a fifth of the work (@fig:enf-compress-in-steps). They save something else that counts for more in many plants: the machine never gets hotter than 84 °C. Oil, seals and some gases do not stand 258 °C.
 
-And here is a strange thing. After the last cooling the air has 20 °C again, as at the beginning. For such a gas $h$ depends only on the temperature. So the air that leaves has the *same* enthalpy as the air that came in. Where are the 194 kJ? Put the line round the whole, coolers included: they have gone out through the coolers, all of them. A compressor is a heater that also makes pressure. Works that are clever warm their rooms with it.
+And here is a strange thing. After the last cooling the air has 20 °C again, as at the beginning. For such a gas $h$ depends only on the temperature. So the air that leaves has the *same* enthalpy as the air that came in. Where are the 193 kJ? Put the line round the whole, coolers included: they have gone out through the coolers, all of them. A compressor is a heater that also makes pressure. Works that are clever warm their rooms with it.
 
 What did you pay for, then? Not for energy, for the book says that the air has no more of it than before. You paid for air that can *do* something: it can push a piston when it expands. The energy book has no column for this. Volume P3 opens that one.
 
