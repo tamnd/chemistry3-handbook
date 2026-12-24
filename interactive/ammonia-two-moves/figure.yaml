@@ -1,0 +1,84 @@
+# F7, chapter 4. Ammonia with one marked hydrogen atom, and two moves that you choose and do one after the other. The still picture is figs/F7/f7-04-ammonia-two-moves.py.
+# The moves are 1 E, 2 C3, 3 C3 squared, 4 to 6 the mirrors through the places 1 to 3. The checks come from matrices, the figure counts places.
+uses: space
+inputs:
+  - key: first
+    label: {en: "First move (1 E, 2 and 3 the turns, 4 to 6 the mirrors)", vi: "Phép thứ nhất (1 là E, 2 và 3 là phép quay, 4 đến 6 là gương)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: then
+    label: {en: "Second move (the same numbers)", vi: "Phép thứ hai (cùng các số ấy)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+  - key: step
+    label: {en: "How many of the two moves are done", vi: "Đã làm mấy phép"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 48
+readout:
+  - key: mark
+    label: {en: "The marked atom is at place", vi: "Nguyên tử có dấu ở chỗ số"}
+    digits: 0
+  - key: whole
+    label: {en: "Both moves together are the move number", vi: "Hai phép gộp lại là phép số"}
+    digits: 0
+  - key: other
+    label: {en: "In the other order they are the move number", vi: "Theo thứ tự ngược lại là phép số"}
+    digits: 0
+say:
+  start:
+    en: "The marked atom is at place 1. You see the axis or the mirror of the first move. Where will the mark go?"
+    vi: "Nguyên tử có dấu đang ở chỗ 1. Bạn thấy trục hoặc gương của phép thứ nhất. Dấu sẽ đi đâu?"
+  one:
+    en: "One move is done. The axis or the mirror of the second move stands in the room and did not go along with the atoms."
+    vi: "Đã làm một phép. Trục hoặc gương của phép thứ hai đứng yên trong phòng, không đi theo các nguyên tử."
+  counts:
+    en: "Both are done. In the other order it is another move: here the order counts."
+    vi: "Đã làm cả hai. Theo thứ tự ngược lại thì được phép khác: ở đây thứ tự có ý nghĩa."
+  same:
+    en: "Both are done. In the other order it is the same move: for this pair the order does not count."
+    vi: "Đã làm cả hai. Theo thứ tự ngược lại vẫn được phép ấy: với cặp này thứ tự không quan trọng."
+checks:
+  - in: {first: 2, then: 4, step: 0, turn: 0, tilt: 0}
+    out: {mark: 1, whole: 5, other: 6, say: start}
+  - in: {first: 2, then: 4, step: 1, turn: 0, tilt: 0}
+    out: {mark: 2, whole: 5, other: 6, say: one}
+  - in: {first: 2, then: 4, step: 2, turn: 0, tilt: 0}
+    out: {mark: 3, whole: 5, other: 6, say: counts}
+  - in: {first: 4, then: 2, step: 1, turn: 0, tilt: 0}
+    out: {mark: 1, whole: 6, other: 5, say: one}
+  - in: {first: 4, then: 2, step: 2, turn: 0, tilt: 0}
+    out: {mark: 2, whole: 6, other: 5, say: counts}
+  - in: {first: 4, then: 5, step: 2, turn: 0, tilt: 0}
+    out: {mark: 3, whole: 3, other: 2, say: counts}
+  - in: {first: 5, then: 4, step: 2, turn: 0, tilt: 0}
+    out: {mark: 2, whole: 2, other: 3, say: counts}
+  - in: {first: 2, then: 3, step: 2, turn: 0, tilt: 0}
+    out: {mark: 1, whole: 1, other: 1, say: same}
+  - in: {first: 2, then: 2, step: 2, turn: 0, tilt: 0}
+    out: {mark: 3, whole: 3, other: 3, say: same}
+  - in: {first: 5, then: 5, step: 2, turn: 0, tilt: 0}
+    out: {mark: 1, whole: 1, other: 1, say: same}
+  - in: {first: 6, then: 2, step: 2, turn: 0, tilt: 0}
+    out: {mark: 3, whole: 5, other: 4, say: counts}
+  - in: {first: 3, then: 5, step: 2, turn: 0, tilt: 0}
+    out: {mark: 1, whole: 4, other: 6, say: counts}
+  - in: {first: 1, then: 6, step: 2, turn: 0, tilt: 0}
+    out: {mark: 2, whole: 6, other: 6, say: same}

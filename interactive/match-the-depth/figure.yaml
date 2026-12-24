@@ -11,26 +11,26 @@ inputs:
     step: 1
     start: 1
   - key: depth
-    label: {en: "Depth of the unknown, mm", vi: "Bề dày lớp mẫu chưa biết, mm"}
+    label: {en: "Depth of the unknown, mm", vi: "Độ sâu của mẫu chưa biết, mm"}
     min: 5
     max: 45
     step: 0.5
     start: 20
 readout:
   - key: ratio
-    label: {en: "20 mm divided by this depth", vi: "20 mm chia cho bề dày này"}
+    label: {en: "20 mm divided by this depth", vi: "20 mm chia cho độ sâu này"}
     unit: ""
     digits: 2
 say:
   dark:
     en: "The right half is darker. Make its layer thinner."
-    vi: "Nửa bên phải sẫm hơn. Hãy làm lớp bên phải mỏng đi."
+    vi: "Nửa bên phải tối hơn. Hãy làm lớp của nó mỏng đi."
   pale:
     en: "The right half is paler. Make its layer thicker."
-    vi: "Nửa bên phải nhạt hơn. Hãy làm lớp bên phải dày lên."
+    vi: "Nửa bên phải nhạt hơn. Hãy làm lớp của nó dày lên."
   equal:
     en: "Equal, for an eye that notices 5 percent. The number is now the strength of the unknown, counted in known solutions."
-    vi: "Bằng nhau, với con mắt nhận ra 5 phần trăm. Con số bây giờ là độ đậm của mẫu chưa biết, tính theo dung dịch đã biết."
+    vi: "Bằng nhau, đối với một con mắt nhận ra 5 phần trăm. Con số bây giờ là độ đậm của mẫu chưa biết, tính theo dung dịch đã biết."
 # By hand: 20 / 12.5 = 1.6, 20 / 25 = 0.8, 20 / 32 = 0.625, which is 0.63 with two decimals; 20 / 7 = 2.857.
 checks:
   - in: {unknown: 1, depth: 20}

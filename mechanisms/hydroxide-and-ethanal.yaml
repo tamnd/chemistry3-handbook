@@ -1,0 +1,20 @@
+# Ethanal takes up water with the help of a base. A lone pair of the hydroxide ion makes a bond to the carbon atom of C=O.
+# Then the negative oxygen atom takes a proton from a water molecule, and a hydroxide ion is left.
+id: hydroxide-and-ethanal
+name: ethanal, a hydroxide ion and water give the hydrate and a hydroxide ion
+states:
+  - smiles: "[CH3:1][CH:2]=[O:3].[OH-:4]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [2.0, -0.5]}
+    arrows:
+      - {from: 4, to: 4-2}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]([O-:3])[OH:4].[H:5][O:6][H:7]"
+    enters: [5, 6, 7]
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [1.5, 1.0], 6: [2.5, 1.0], 7: [3.0, 1.866]}
+    arrows:
+      - {from: 3, to: 3-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]([O:3][H:5])[OH:4].[O-:6][H:7]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [0.866, 1.5], 6: [2.5, 1.0], 7: [3.0, 1.866]}

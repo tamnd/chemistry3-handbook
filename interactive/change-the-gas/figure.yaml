@@ -1,0 +1,57 @@
+# P6, chapter 4. The entropy of a mole of a gas of single atoms from its mass, temperature and pressure. Grey lines: helium,
+# argon and mercury at 1 bar. The still picture is figs/P6/p6-04-change-the-gas.py.
+inputs:
+  - key: mass
+    label: {en: "Mass of one atom (u)", vi: "Khối lượng một nguyên tử (u)"}
+    min: 1
+    max: 200
+    step: 1
+    start: 40
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 100
+    max: 1000
+    step: 10
+    start: 300
+  - key: p
+    label: {en: "Pressure (bar)", vi: "Áp suất (bar)"}
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+readout:
+  - key: entropy
+    label: {en: "Entropy of a mole", vi: "Entropy của một mol"}
+    unit: "J/(K mol)"
+    digits: 1
+  - key: wave
+    label: {en: "Thermal wavelength", vi: "Bước sóng nhiệt"}
+    unit: "pm"
+    digits: 1
+  - key: states
+    label: {en: "States for each atom, in millions", vi: "Số trạng thái cho mỗi nguyên tử, tính bằng triệu"}
+    unit: ""
+    digits: 4
+say:
+  light:
+    en: "A light atom has a long thermal wavelength, so it has fewer states in the same room and less entropy."
+    vi: "Nguyên tử nhẹ có bước sóng nhiệt dài, nên nó có ít trạng thái hơn trong cùng một khoảng không gian và có entropy nhỏ hơn."
+  middle:
+    en: "Move one input at a time. A larger mass and a higher temperature lift the entropy, and a higher pressure lowers it."
+    vi: "Hãy thay đổi từng đầu vào một. Khối lượng lớn hơn và nhiệt độ cao hơn làm entropy tăng, còn áp suất cao hơn làm entropy giảm."
+  heavy:
+    en: "A heavy atom has a short thermal wavelength, so it has many more states and more entropy."
+    vi: "Nguyên tử nặng có bước sóng nhiệt ngắn, nên nó có nhiều trạng thái hơn hẳn và có entropy lớn hơn."
+  crowded:
+    en: "At this pressure each atom has less room. The whole curve lies lower, and its form is the same."
+    vi: "Ở áp suất này mỗi nguyên tử có ít chỗ hơn. Cả đường cong nằm thấp hơn, còn hình dạng của nó không đổi."
+# By hand: 40 u at 300 K has the wavelength 1.594e-11 m; kT/p is 4.142e-26 m3, so q/N is 1.023e7 and S is 8.3145 x (16.141 + 2.5).
+checks:
+  - in: {mass: 40, T: 300, p: 1}
+    out: {entropy: 154.99046165870436, wave: 15.937099418487223, states: 10.232380746054536, say: middle}
+  - in: {mass: 4, T: 300, p: 1}
+    out: {entropy: 126.27332513748053, wave: 50.39753345896462, states: 0.3235762904358531, say: light}
+  - in: {mass: 200, T: 600, p: 1}
+    out: {entropy: 189.4707445015722, wave: 5.039753345896462, states: 647.1525808717063, say: heavy}
+  - in: {mass: 1, T: 100, p: 10}
+    out: {entropy: 67.00320147679575, wave: 174.58217705415836, states: 0.0002594678588701671, say: crowded}

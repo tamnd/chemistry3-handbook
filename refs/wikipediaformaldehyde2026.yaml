@@ -4,8 +4,9 @@ title: "Formaldehyde"
 publisher: Wikipedia
 year: 2026
 url: https://en.wikipedia.org/wiki/Formaldehyde
-accessed: 2026-12-23
+accessed: 2026-12-24
 open: true
-note: "A colourless gas with a sharp smell, formula CH₂O, classed as a cause of cancer in people. The year is the year of reading. The papers that the page cites were not opened."
+note: "The general article on methanal, with its section on safety."
 uses:
+  O2/01: "That the gas is poisonous."
   S15/05: "The gas that has the simplest formula CH₂O as its molecule."

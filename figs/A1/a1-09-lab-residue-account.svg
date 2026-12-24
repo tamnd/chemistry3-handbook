@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-09-lab-residue-account from figs/A1/a1-09-lab-residue-account.py, function bars; fig:grv-residue-account -->
-<metadata id="m3-figure">{"name": "a1-09-lab-residue-account", "source": "figs/A1/a1-09-lab-residue-account.py", "function": "bars", "labels": ["fig:grv-residue-account"], "sha256": "35ba32d388b41e143725801ec766729f5f1a6519466a661b71c1ac94ac77b054", "kind": "graph", "alt": "Two pairs of bars. Left water: the sum of the label is 497 milligrams a litre, and 314 stay, because carbon dioxide and water leave. Right water: the sum is 2,018, some gas leaves, but water in the crystals of gypsum comes in, and the ring weighs 2,210."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-lab-residue-account", "source": "figs/A1/a1-09-lab-residue-account.py", "function": "bars", "labels": ["fig:grv-residue-account"], "sha256": "c12d838ef116bd2362f3d368badcb21bc23116aa125262152e04a72ed97f58a6", "kind": "graph", "alt": "Two pairs of bars. Left water: the sum of the label is 497 milligrams a litre, and 314 stay, because carbon dioxide and water leave. Right water: the sum is 2,018, some gas leaves, but water in the crystals of gypsum comes in, and the ring weighs 2,210."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

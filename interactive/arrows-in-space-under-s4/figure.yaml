@@ -1,0 +1,76 @@
+# F7, chapter 5. Methane in a cube with three arrows on it, under a turn and a flat mirror. The still picture is figs/F7/f7-05-arrows-in-space-under-s4.py.
+# The arrows are x to the reader, y to the right and z up. The gap is the distance to the nearest corner that had a hydrogen atom.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn about the upright axis by, degrees", vi: "Quay quanh trục thẳng đứng một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: mirror
+    label: {en: "Flat mirror (0 without, 1 with)", vi: "Gương nằm ngang (0 là không, 1 là có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -32
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: gap
+    label: {en: "A hydrogen atom is away from the nearest ring by, Å", vi: "Nguyên tử hydrogen cách vòng gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start: three arrows on methane, and the matrix of E."
+    vi: "Lúc bắt đầu: ba mũi tên trên methane, và ma trận của E."
+  half:
+    en: "The half turn about this axis is a move of methane. The arrows x and y have turned round, and z has stayed."
+    vi: "Phép quay nửa vòng quanh trục này là một phép đối xứng của methane. Mũi tên x và y đã quay ngược, còn z ở nguyên."
+  quarter:
+    en: "The atoms stand in the four other corners. The quarter turn is only half of the move. Put the mirror in."
+    vi: "Các nguyên tử đứng ở bốn góc kia. Phép quay một phần tư mới là một nửa công việc. Hãy đặt gương vào."
+  improper:
+    en: "The atoms are back in the rings. Look at the last column: it is what the mirror does to the arrow z."
+    vi: "Các nguyên tử lại nằm trong các vòng. Hãy nhìn cột cuối: đó là việc gương làm với mũi tên z."
+  flat:
+    en: "The mirror without the turn: the atoms stand in the wrong corners."
+    vi: "Chỉ có gương mà không quay: các nguyên tử đứng sai góc."
+  wrong:
+    en: "The rings are empty. Every such pair of a turn and a mirror has a matrix, but methane does not have this move."
+    vi: "Các vòng trống. Cặp phép quay và gương nào cũng có ma trận, nhưng methane không có phép này."
+checks:
+  - in: {by: 0, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 0, say: start}
+  - in: {by: 90, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 1.2552, say: quarter}
+  - in: {by: 90, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 0, say: improper}
+  - in: {by: 0, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 1.2552, say: flat}
+  - in: {by: 180, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 0, say: half}
+  - in: {by: 180, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 1.2552, say: wrong}
+  - in: {by: 270, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 0, say: improper}
+  - in: {by: 45, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 0.679309344904, say: wrong}
+  - in: {by: 120, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 0.45943508683, say: wrong}
+  - in: {by: 360, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 0, say: start}
+  - in: {by: 270, mirror: 0, turn: 0, tilt: 0}
+    out: {gap: 1.2552, say: quarter}
+  - in: {by: 360, mirror: 1, turn: 0, tilt: 0}
+    out: {gap: 1.2552, say: flat}

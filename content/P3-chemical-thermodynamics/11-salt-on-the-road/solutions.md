@@ -134,7 +134,7 @@ A road service has a better way. A little salt on the road *before* the water fr
 ::: solution exr:osm-blood
 1. $b = 0.56/1.86 = \qty{0.301}{mol/kg}$.
 2. A kilogram of water is about a litre here, so $\Pi \approx 0.301 \times 0.08314 \times 310 = \qty{7.8}{bar}$. The other way: $-\ln a_\mathrm{w} = 0.00969 \times 0.56 = 0.00543$, and
-$$ \Pi = \frac{\const[4]{R} \times \qty{310.15}{K}}{\qty{1.814e-5}{m^3/mol}} \times 0.00543 = \qty{7.7e5}{Pa} = \qty{7.7}{bar}. $$
+$$ \Pi = \frac{\const[4]{R} \times \qty{310.15}{K}}{\qty{1.814e-5}{m^3/mol}} \times \qty{0.00543}{} = \qty{7.7e5}{Pa} = \qty{7.7}{bar}. $$
 3. $\Pi$ is in proportion to the lowering, and $0.53/0.56 = 0.95$. The two are close enough that red cells keep their size.
 :::
 
@@ -162,7 +162,7 @@ $\Delta S$ is 22.0 J/(mol K) for melting and 109 J/(mol K) for boiling. The shif
 The line of the water comes down by $RT x$ for a small $x$. Two lines whose slopes differ by $\Delta S$ move apart by $\Delta S\,\Delta T$ if you go $\Delta T$ away from the crossing. In the new crossing this has made up for the shift: $\Delta S\,\Delta T = RT x$.
 
 The slope of each line is the negative molar entropy of its phase. So $\Delta S = 6010/273.15 = \qty{22.0}{J/(mol.K)}$ between water and ice, and $40700/373 = \qty{109}{J/(mol.K)}$ between steam and water. With $x = 0.018015\,b$:
-$$ K_\mathrm{f} = \frac{8.314 \times 273.15 \times 0.018015}{22.0} = 1.86, \qquad K_\mathrm{b} = \frac{8.314 \times 373.1 \times 0.018015}{109} = 0.51, $$
+$$ K_\mathrm{f} = \frac{\qty{8.314}{} \times \qty{273.15}{} \times \qty{0.018015}{}}{\qty{22.0}{}} = \qty{1.86}{}, \qquad K_\mathrm{b} = \frac{\qty{8.314}{} \times \qty{373.1}{} \times \qty{0.018015}{}}{109} = \qty{0.51}{}, $$
 both in K kg/mol.
 
 The temperature speaks for boiling, by a factor of 1.4. The entropy speaks against it, by a factor of 5. Together the freezing point moves 3.6 times as far. Look at @fig:osm-boil: the steam cuts the two lines of water at a wide angle, and so the two cuts lie close together.

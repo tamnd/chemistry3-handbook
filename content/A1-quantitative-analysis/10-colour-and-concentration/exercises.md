@@ -99,7 +99,7 @@ A small factory makes a blue drink and may not put more than 100 mg/L of the dye
 
 ::: exercise exr:bee-dichromate-share {level=2 kind=data}
 In @lab:bee-five-strengths the shares of the two ions came from the report. Now compute them. In a kilogram of the strongest solution are 100.713 mg of $\ce{K2Cr2O7}$, with a molar mass of 294.185 g/mol. The equilibrium constant, for amounts in mol/kg, is
-$$ K = \frac{[\ce{Cr2O7^2-}]}{[\ce{HCrO4^-}]^2} = 32.9 \text{ kg/mol} . $$
+$$ K = \frac{[\ce{Cr2O7^2-}]}{[\ce{HCrO4^-}]^2} = \qty{32.9}{} \text{ kg/mol} . $$
 
 1. How many moles of chromium are in a kilogram? Think of the formula of the salt.
 2. Let $h$ be the amount of $\ce{HCrO4^-}$. Write the sum of the chromium with $h$ and $K$, and solve for $h$.

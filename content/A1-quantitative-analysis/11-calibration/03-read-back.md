@@ -62,7 +62,7 @@ And what is a repeat? If you read one and the same glass three times, you averag
 Here is a case where the formula is too careful. Two drinks are read on the same line, each five times. They give 4.60 and 4.66 mg/L, and each has $u = 0.015$. Are they different?
 
 Your first idea is to add the squares: $\sqrt{0.015^2 + 0.015^2} = 0.021$. The difference is 0.06, a little less than three times as much. But think of the line. If it lies too high, *both* results are too small, and by the same amount. In the difference this part goes away. What stays are the two sets of five readings:
-$$ u(c_1 - c_2) = \frac{s}{B}\sqrt{\frac{1}{5} + \frac{1}{5}} = 0.024 \times 0.632 = 0.015\ \mathrm{mg/L} . $$
+$$ u(c_1 - c_2) = \frac{s}{B}\sqrt{\frac{1}{5} + \frac{1}{5}} = \qty{0.024}{} \times \qty{0.632}{} = \qty{0.015}{}\ \mathrm{mg/L} . $$
 The difference is four times its uncertainty, and that is a real difference.
 
 This is worth knowing before you plan. If you want to compare two samples, read them on the same day and on the same line, close to each other. Then the ruler may even be a little wrong. If you want to compare your result with the one from another laboratory, you have no such gift. There, the whole bar counts, and the error of the stock comes on top.

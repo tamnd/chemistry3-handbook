@@ -117,7 +117,7 @@ $(\partial T/\partial p)_S = (\partial V/\partial S)_p$. The water gets warmer b
 The slopes of $H$ are $T$ with $S$, and $V$ with $p$. The order does not matter, so $(\partial T/\partial p)_S = (\partial V/\partial S)_p$. On the left: how much warmer something gets when it is pressed without heat. On the right: how much it swells for each unit of entropy that it gets at constant pressure.
 
 At constant pressure $\mathrm{d}S = C_p\,\mathrm{d}T/T$. So $(\partial V/\partial S)_p = (\partial V/\partial T)_p\,T/C_p$, and this is the formula. With numbers, for 99 bar:
-$$ \Delta T = \frac{298.15}{75.3}\times4.7\times10^{-3}\times99\times0.1 = \qty{0.18}{K}. $$
+$$ \Delta T = \frac{\qty{298.15}{}}{\qty{75.3}{}}\times\qty{4.7e-3}{}\times99\times\qty{0.1}{} = \qty{0.18}{K}. $$
 At 2 °C the slope of the volume is below zero at 1 bar, so the water gets a little colder.
 :::
 

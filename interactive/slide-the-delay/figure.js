@@ -47,7 +47,7 @@ chbFigure("slide-the-delay", (function () {
         for (k = -30; k <= 30; k++) { w = b[1] + 3 * b[2] * k / 30; if (w >= 350) { pts.push([w, h[i] * Math.exp(-0.5 * Math.pow((w - b[1]) / b[2], 2))]); } }
         out.push(f.path(pts, b[0], 2.2));
       });
-      g = plane(out, [262, 40, 436, 212], [-2, 0, 2, 4, 6, 8, 10], [0, 100], vi ? "độ trễ (µs)" : "delay (µs)", vi ? "chiều cao của mỗi dải" : "height of each band", 0, t);
+      g = plane(out, [262, 40, 436, 212], [-2, 0, 2, 4, 6, 8, 10], [0, 100], vi ? "độ trễ (µs)" : "delay (µs)", vi ? "độ cao của mỗi dải" : "height of each band", 0, t);
       for (d = -1; d <= v.delay + 1e-9; d += 0.5) { all.push(d); }
       all.forEach(function (d) {
         heights(d).forEach(function (y, i) { out.push('<circle r="' + (d > v.delay - 0.25 ? 4.4 : 2.4) + '" cx="' + t.f2(g.X(d)) + '" cy="' + t.f2(g.Y(y)) + '" ' + ink("fill", BANDS[i][0]) + "/>"); });

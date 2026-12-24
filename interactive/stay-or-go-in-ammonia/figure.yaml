@@ -1,0 +1,43 @@
+# F7, chapter 5. Ammonia from above under each of its six moves, with a ring on each atom that stays. The still picture is figs/F7/f7-05-stay-or-go-in-ammonia.py.
+# The moves are 1 E, 2 C3, 3 C3 squared, 4 to 6 the mirrors through the places 1 to 3. The sum is the trace of a 12 by 12 matrix built in Python.
+uses: space
+inputs:
+  - key: move
+    label: {en: "Move (1 E, 2 and 3 the turns, 4 to 6 the mirrors)", vi: "Phép (1 là E, 2 và 3 là phép quay, 4 đến 6 là gương)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: stay
+    label: {en: "Atoms that stay", vi: "Số nguyên tử ở nguyên chỗ"}
+    digits: 0
+  - key: each
+    label: {en: "Each of them adds", vi: "Mỗi nguyên tử ấy góp"}
+    digits: 0
+  - key: sum
+    label: {en: "Sum for the twelve arrows", vi: "Tổng cho mười hai mũi tên"}
+    digits: 0
+say:
+  all:
+    en: "Nobody has gone. Four atoms with three arrows each give 12."
+    vi: "Không ai đi đâu cả. Bốn nguyên tử, mỗi nguyên tử ba mũi tên, cho 12."
+  turn:
+    en: "Only the nitrogen atom stays. Its arrows give 0 for a turn by 120 degrees, so the sum is 0."
+    vi: "Chỉ nguyên tử nitrogen ở nguyên chỗ. Các mũi tên của nó cho 0 với phép quay 120 độ, nên tổng là 0."
+  mirror:
+    en: "Two atoms lie in the mirror. Each of them gives 1. The other two have gone and give nothing."
+    vi: "Hai nguyên tử nằm trong gương. Mỗi nguyên tử cho 1. Hai nguyên tử kia đã đi chỗ khác và không cho gì."
+checks:
+  - in: {move: 1}
+    out: {stay: 4, each: 3, sum: 12, say: all}
+  - in: {move: 2}
+    out: {stay: 1, each: 0, sum: 0, say: turn}
+  - in: {move: 3}
+    out: {stay: 1, each: 0, sum: 0, say: turn}
+  - in: {move: 4}
+    out: {stay: 2, each: 1, sum: 2, say: mirror}
+  - in: {move: 5}
+    out: {stay: 2, each: 1, sum: 2, say: mirror}
+  - in: {move: 6}
+    out: {stay: 2, each: 1, sum: 2, say: mirror}
