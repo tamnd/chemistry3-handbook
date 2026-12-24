@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.57pt" height="194.47pt" viewBox="0 0 333.57 194.47">
 <!-- figure f5-09-below-zero from figs/F5/f5-09-steps.py, function below_zero; fig:eqc-below-zero -->
-<metadata id="m3-figure">{"name": "f5-09-below-zero", "source": "figs/F5/f5-09-steps.py", "function": "below_zero", "labels": ["fig:eqc-below-zero"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "graph", "sidecar": "4c51db5091cb342257f68865ca88ce21f0e8e2baab13874ab142b85644286a50", "alt": "A curve against the amount of H plus from minus 1 to 2.2 in units of ten to the minus 7 mol/L. The left part below zero is tinted and called forbidden. The curve crosses zero at 0.30. At the guess 1.0 the balance is 3 too high, and the tangent there crosses zero at minus 0.5, in the forbidden part."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-below-zero", "source": "figs/F5/f5-09-steps.py", "function": "below_zero", "labels": ["fig:eqc-below-zero"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "graph", "sidecar": "c1c515ea23a8840d9af77caecb6f78762ac0e976f749a5f1b3671a2a97c839d9", "alt": "A curve against the amount of H plus from minus 1 to 2.2 in units of ten to the minus 7 mol/L. The left part below zero is tinted and called forbidden. The curve crosses zero at 0.30. At the guess 1.0 the balance is 3 too high, and the tangent there crosses zero at minus 0.5, in the forbidden part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure f5-09-code-of-the-balances from figs/F5/f5-09-steps.py, function code_balances; fig:eqc-code-balances -->
-<metadata id="m3-figure">{"name": "f5-09-code-of-the-balances", "source": "figs/F5/f5-09-steps.py", "function": "code_balances", "labels": ["fig:eqc-code-balances"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "4c51db5091cb342257f68865ca88ce21f0e8e2baab13874ab142b85644286a50", "alt": "Five lines of the program, and beside each what it is in chemistry: start with minus the total; for each species with its amount; for each stone; add how often the stone is in it times the amount; and the slope, how fast the count grows when a logarithm grows."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-code-of-the-balances", "source": "figs/F5/f5-09-steps.py", "function": "code_balances", "labels": ["fig:eqc-code-balances"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "c1c515ea23a8840d9af77caecb6f78762ac0e976f749a5f1b3671a2a97c839d9", "alt": "Five lines of the program, and beside each what it is in chemistry: start with minus the total; for each species with its amount; for each stone; add how often the stone is in it times the amount; and the slope, how fast the count grows when a logarithm grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

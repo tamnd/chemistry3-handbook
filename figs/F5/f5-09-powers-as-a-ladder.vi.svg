@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.67pt" height="234.07pt" viewBox="0 0 304.67 234.07">
 <!-- figure f5-09-powers-as-a-ladder from figs/F5/f5-09-steps.py, function ladder; fig:eqc-ladder -->
-<metadata id="m3-figure">{"name": "f5-09-powers-as-a-ladder", "source": "figs/F5/f5-09-steps.py", "function": "ladder", "labels": ["fig:eqc-ladder"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "4c51db5091cb342257f68865ca88ce21f0e8e2baab13874ab142b85644286a50", "alt": "A ladder with nine rungs, from ten to the minus 2 mol/L at the top to ten to the minus 10. At their heights stand amounts of the well water: hydrogencarbonate and calcium a little below ten to the minus 2, carbon dioxide, HPO4 two minus, ammonia, OH minus, H plus and at the bottom phosphoric acid. An arrow below says that it goes on and never reaches zero."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-powers-as-a-ladder", "source": "figs/F5/f5-09-steps.py", "function": "ladder", "labels": ["fig:eqc-ladder"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "c1c515ea23a8840d9af77caecb6f78762ac0e976f749a5f1b3671a2a97c839d9", "alt": "A ladder with nine rungs, from ten to the minus 2 mol/L at the top to ten to the minus 10. At their heights stand amounts of the well water: hydrogencarbonate and calcium a little below ten to the minus 2, carbon dioxide, HPO4 two minus, ammonia, OH minus, H plus and at the bottom phosphoric acid. An arrow below says that it goes on and never reaches zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

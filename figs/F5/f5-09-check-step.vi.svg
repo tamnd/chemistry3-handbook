@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.82pt" height="147.87pt" viewBox="0 0 323.82 147.87">
 <!-- figure f5-09-check-step from figs/F5/f5-09-steps.py, function check_step; fig:eqc-check-step -->
-<metadata id="m3-figure">{"name": "f5-09-check-step", "source": "figs/F5/f5-09-steps.py", "function": "check_step", "labels": ["fig:eqc-check-step"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "4c51db5091cb342257f68865ca88ce21f0e8e2baab13874ab142b85644286a50", "alt": "A ladder of powers of ten lying on its side, from ten to the minus 9 to ten to the minus 2 mol/L. Step A goes from ten to the minus 7 up to about ten to the minus 4.6. Step B goes from ten to the minus 5 down to ten to the minus 5.6. Step C goes from ten to the minus 3 down to ten to the minus 4.4."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-check-step", "source": "figs/F5/f5-09-steps.py", "function": "check_step", "labels": ["fig:eqc-check-step"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "drawing", "sidecar": "c1c515ea23a8840d9af77caecb6f78762ac0e976f749a5f1b3671a2a97c839d9", "alt": "A ladder of powers of ten lying on its side, from ten to the minus 9 to ten to the minus 2 mol/L. Step A goes from ten to the minus 7 up to about ten to the minus 4.6. Step B goes from ten to the minus 5 down to ten to the minus 5.6. Step C goes from ten to the minus 3 down to ten to the minus 4.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
