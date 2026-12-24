@@ -1,0 +1,11 @@
+key: atsdrddt2022
+type: report
+title: "Toxicological Profile for DDT, DDE, and DDD"
+publisher: "ATSDR"
+year: 2022
+url: "https://www.atsdr.cdc.gov/toxprofiles/tp35.pdf"
+accessed: 2026-12-24
+open: true
+note: "ATSDR is the Agency for Toxic Substances and Disease Registry in Atlanta. The final profile of April 2022. Chapters 4 and 5 were read: the properties, and what becomes of DDT in air, water and soil. The numbers that we use are in data/E2/ddt-numbers."
+uses:
+  E2/02: "The solubility, the constants for air, fat and soil, the half-lives in soils of 14 countries, in light and with OH, the air at Signy Island, and the use indoors against malaria."

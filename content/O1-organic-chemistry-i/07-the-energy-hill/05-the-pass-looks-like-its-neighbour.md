@@ -38,6 +38,10 @@ $$ E = 4E_0\left(x^\ddagger\right)^2 = E_0\left(1 + \frac{\Delta}{4E_0}\right)^2
 For $\Delta = 0$ the pass lies in the middle and has the height $E_0$. That is why we chose this letter.
 :::
 
+::: lean der:hil-early-or-late
+**A computer checked this.** Lean checked @eq:hil-place-of-the-pass and @eq:hil-height-of-the-pass, and that the two curves cross at one place only. It also checked that the pass lies late exactly when the way goes uphill, and before the end exactly when $\Delta$ is smaller than $4E_0$. Two equal parabolas are the model. No proof can say how well a real molecule follows it.
+:::
+
 Rudolph Marcus used this sum for electrons that jump and later for protons and atoms that change partners [@marcus1968]. It is a model of two parabolas, and real molecules are not made of parabolas. But it says three things that hold more widely.
 
 *First*, it contains the rule of Hammond: downhill, $\Delta < 0$, gives $x^\ddagger$ below 1/2, an early pass. Uphill gives a late one. *Second*, it holds only while $x^\ddagger$ lies between 0 and 1, for $\Delta$ between $-4E_0$ and $+4E_0$. *Third*, ask how much the hill changes when the end moves by one unit. The slope of @eq:hil-height-of-the-pass is

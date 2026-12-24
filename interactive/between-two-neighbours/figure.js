@@ -14,6 +14,9 @@ chbFigure("between-two-neighbours", (function () {
     return [k === 1 ? Math.max(u, (100 - u - after) / 3) : u, (100 - u * (KNOWN - k)) / k];
   }
 
+  /* One decimal, and none for a whole number, in the form of the language. */
+  function number(x, t) { var r = Math.round(x * 10) / 10; return t.num(r, r % 1 ? 1 : 0); }
+
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -38,8 +41,8 @@ chbFigure("between-two-neighbours", (function () {
         out.push('<text class="lab" x="' + x + '" y="' + (FLOOR + 18) + '" text-anchor="middle">' + k + "</text>");
       }
       l = limits(v.place, v.urea); x = 44 + 29 * (v.place - 0.5);
-      out.push('<text class="lab" x="' + x + '" y="' + (up(l[1]) - 7) + '" text-anchor="middle">' + Math.round(l[1] * 10) / 10 + "</text>");
-      if (l[0] > 12) out.push('<text class="lab" x="' + x + '" y="' + (up(l[0]) + 14) + '" text-anchor="middle">' + Math.round(l[0] * 10) / 10 + "</text>");
+      out.push('<text class="lab" x="' + x + '" y="' + (up(l[1]) - 7) + '" text-anchor="middle">' + number(l[1], t) + "</text>");
+      if (l[0] > 12) out.push('<text class="lab" x="' + x + '" y="' + (up(l[0]) + 14) + '" text-anchor="middle">' + number(l[0], t) + "</text>");
       out.push('<text class="lab" x="' + (44 + 29 * 3.5) + '" y="' + (FLOOR + 40) + '" text-anchor="middle">' + words[0] + "</text>");
       out.push('<text class="lab" x="' + (44 + 29 * 8.5) + '" y="' + (FLOOR + 40) + '" text-anchor="middle">' + words[1] + "</text>");
       return out.join("");

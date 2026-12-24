@@ -1,0 +1,11 @@
+key: wikipediacompositionbody2026
+type: web
+title: "Composition of the human body"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Composition_of_the_human_body
+accessed: 2026-12-24
+open: true
+note: "Table of the elements by mass and by atoms."
+uses:
+  B1/01: "Atoms of the human body."

@@ -1,0 +1,16 @@
+key: vanderent2017
+type: article
+authors:
+  - "Ruud van der Ent"
+  - "Obbe A. Tuinenburg"
+title: "The residence time of water in the atmosphere revisited"
+journal: "Hydrology and Earth System Sciences"
+volume: "21"
+number: "2"
+year: 2017
+pages: "779-790"
+doi: "10.5194/hess-21-779-2017"
+open: true
+note: "Free to read, licence CC BY 3.0. It gives the store of water in the air, the rain of a year and the residence time of 8.9 days, and lists the earlier studies."
+uses:
+  E2/01: "The residence time of water in the air, 8.9 days with an uncertainty of 0.4 days, and the history of the older values."
