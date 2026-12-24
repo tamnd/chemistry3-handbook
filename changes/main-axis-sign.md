@@ -1,0 +1,1 @@
+- Fixed: The moving figure "Find the main axis" (F7, chapter 2) writes no empty sign when the molecule has no turn about the chosen line.
