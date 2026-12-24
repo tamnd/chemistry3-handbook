@@ -1,0 +1,11 @@
+key: nistsrd46
+type: dataset
+authors: [R. M. Smith, A. E. Martell, R. J. Motekaitis]
+title: "NIST Critically Selected Stability Constants of Metal Complexes, Standard Reference Database 46, Version 8.0"
+publisher: National Institute of Standards and Technology
+year: 2004
+doi: 10.18434/M32154
+url: https://data.nist.gov/od/id/mds2-2154
+accessed: 2026-12-24
+open: true
+note: "Read in the database file for ammonia, ethane-1,2-diamine, the halides, EDTA, cyclam, 18-crown-6 and a cryptand. Each constant has its temperature and its ionic strength. A value in brackets is less certain by the words of the database. The project has ended, and the file stays online. The readme gives the right to print and to copy the data when NIST is named as the source and a change is told."

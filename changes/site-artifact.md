@@ -1,0 +1,1 @@
+- Added: The website of each release stays for 7 days as an artifact of the workflow Site, so that it can go online without a second build on a workstation.

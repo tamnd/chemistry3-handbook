@@ -1,0 +1,13 @@
+key: heer2010
+type: inproceedings
+authors: [Jeffrey Heer, Michael Bostock]
+title: "Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design"
+booktitle: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems
+year: 2010
+pages: "203-212"
+doi: 10.1145/1753326.1753357
+accessed: 2026-12-23
+open: true
+note: We read an open copy of the paper. It repeats an experiment of Cleveland and McGill from 1984, which we did not open.
+uses:
+  F5/04: "People judged which share of the larger one the smaller one is. Places at one axis were judged better than lengths, and areas worst."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.31pt" height="191.07pt" viewBox="0 0 353.31 191.07">
 <!-- figure a1-06-three-salts-three-constants from figs/A1/a1-06-three-salts-three-constants.py, function salts; fig:act-three-salts -->
-<metadata id="m3-figure">{"name": "a1-06-three-salts-three-constants", "source": "figs/A1/a1-06-three-salts-three-constants.py", "function": "salts", "labels": ["fig:act-three-salts"], "sha256": "185a39db3b91c30e1be212dd61f1b960013d315ce364b257d01e67bb908e7caf", "kind": "graph", "alt": "The three constants of citric acid at no salt, 0.1 mol/L and 1.0 mol/L. The first falls from 3.13 to 2.63, the second from 4.76 to 4.11, the third from 6.40 to 5.34. The third falls most."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-three-salts-three-constants", "source": "figs/A1/a1-06-three-salts-three-constants.py", "function": "salts", "labels": ["fig:act-three-salts"], "sha256": "d22bae1ee8865f02e95344cdaeced60c39ec546c72deb50eb195ca8011dc0808", "kind": "graph", "alt": "The three constants of citric acid at no salt, 0.1 mol/L and 1.0 mol/L. The first falls from 3.13 to 2.63, the second from 4.76 to 4.11, the third from 6.40 to 5.34. The third falls most."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

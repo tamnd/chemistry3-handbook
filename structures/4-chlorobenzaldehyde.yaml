@@ -1,0 +1,17 @@
+id: 4-chlorobenzaldehyde
+name: "4-chlorobenzaldehyde"
+formula: C7H5ClO
+charge: 0
+smiles: "Clc1ccc(C=O)cc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.268, -0.234]
+    - [-1.278, -0.09]
+    - [-0.658, -0.874]
+    - [0.331, -0.73]
+    - [0.701, 0.2]
+    - [1.69, 0.344]
+    - [2.31, -0.44]
+    - [0.081, 0.984]
+    - [-0.909, 0.84]
