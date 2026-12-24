@@ -11,19 +11,20 @@ The colour of red cabbage sits in a bag inside each cell, the vacuole, and the b
 **The question.** Four cups have the same pieces of leaf. One has cold water, one warm water, one salt water, and one gets a piece that was frozen. Which water gets the most colour? Guess first. The order is ______ , ______ , ______ , ______ .
 
 ::: safety
-An adult cuts the cabbage and pours the warm water.
+An adult cuts the cabbage and pours the warm water. The adult washes the knife and puts it away at once after the cutting.
 
 - *Allergy.* A person with an allergy to cabbage or to a relative of it does not do this lab.
-- *Not for food.* Write "LAB, do not eat" on a paper beside the cups. Nobody eats the pieces or drinks the water. The cup in the freezer has the label "lab, not food".
+- *Not for food.* Write "LAB, do not eat" on a paper beside the cups. Nobody eats the pieces or drinks the water. The cup in the freezer and the plate in the refrigerator both have the label "lab, not food", and they stand where a small child does not reach them.
 - *Only water and salt* go into the cups, and nothing for cleaning.
-- *Freezer.* The cup is small, open and of plastic. No glass and no closed cup goes into a freezer, and no plastic bag is used.
-- *Warm water* has at most 50 °C, from the tap, and the thermometer says so. Nothing is heated on a stove.
-- *Safety glasses* for everybody at the table, because salt water burns in an eye.
+- *Freezer.* The cup is small, open and of plastic. No glass and no closed cup goes into a freezer.
+- *Warm water* has at most 50 °C, from the tap, and the thermometer says so.
+- *Battery.* The thermometer can have a button battery. Its lid stays closed, and the thermometer lies where no small child can reach it. A swallowed battery can do severe damage within two hours [@poisoncontrolbattery2026].
+- *Safety glasses* for everybody at the table, because salt water burns in an eye. Wear old clothes or an apron, because the dye leaves stains.
 - *Frozen piece.* Take it with a spoon, and not with wet fingers.
 - *No child under six years and no pet* is in the room until all is put away.
-- *Throw away:* the pieces go into the bin for food, and the water goes into the sink. Wipe the floor if it is wet. Wash your hands.
-- *In an eye:* rinse at once with running water, and somebody else calls while you rinse. If you are by yourself, rinse for 15 to 20 minutes first and then call.
-- *A swollen face or trouble to breathe:* call the emergency number at once.
+- *Clear up.* The pieces go into the bin for food, and the water goes into the sink. Wash the cups, the spoon, the sieve and the plate with soap. Wipe the floor if it is wet. Wash your hands.
+- *In an eye:* rinse at once with running water, and somebody else calls while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
+- *Call the emergency number at once* when somebody chokes, cannot breathe, has a swollen face or a seizure, cannot be awakened, or may have swallowed a battery.
 - Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
@@ -33,7 +34,7 @@ You need two leaves of red cabbage, a ruler, a knife, five small clear cups of p
 
 1. The adult cuts 40 squares, each 2 cm wide, from the flat parts of the leaves, without the thick ribs.
 2. Rinse all of them in a sieve under cold water until the water that runs off has no colour. The cut has opened the cells at the edge, and this colour must go first.
-3. Put ten squares into one cup with the label, and put the cup into the freezer. Put the other 30 on a plate with a little water, and the plate into the refrigerator.
+3. Put ten squares into one cup with the label, and put the cup into the freezer. Put the other 30 on a plate with a little water and the same label, and the plate into the refrigerator.
 
 **The day.**
 
