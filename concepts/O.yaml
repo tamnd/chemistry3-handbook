@@ -627,7 +627,7 @@
     vi: amine
   forms:
     en: [amines]
-  home: O2/12-amines
+  home: O2/12-amines/01-a-pair-that-is-free
   prerequisites: [functional-group]
 - id: anomers
   term:
