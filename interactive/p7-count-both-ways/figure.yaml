@@ -1,0 +1,45 @@
+# P7, chapter 7. Two electrodes, watched for the same short time. The still picture is figs/P7/p7-07-count-both-ways.py. The counts at rest are
+# invented (the slow electrode has one crossing each way). Away from rest each way changes as in the equation of Butler and Volmer with
+# alpha = 0.5 at 25 °C: into the metal exp(F push / 2RT) times, out of it exp(-F push / 2RT) times. The counts are means, so they can have parts.
+inputs:
+  - key: n
+    label: {en: "Crossings each way at rest, fast electrode", vi: "Số lần qua mỗi chiều khi nghỉ, điện cực nhanh"}
+    min: 1
+    max: 8
+    step: 1
+    start: 7
+  - key: push
+    label: {en: "Push on both electrodes (mV)", vi: "Điện áp đẩy cả hai điện cực (mV)"}
+    min: -20
+    max: 20
+    step: 5
+    start: 0
+readout:
+  - key: fast
+    label: {en: "Fast electrode, into the metal minus out", vi: "Điện cực nhanh, số vào trừ số ra"}
+    digits: 1
+  - key: slow
+    label: {en: "Slow electrode, into the metal minus out", vi: "Điện cực chậm, số vào trừ số ra"}
+    digits: 1
+say:
+  rest:
+    en: "At rest the two counts are equal at each electrode. Both meters show zero, and no meter tells you which electrode is the fast one."
+    vi: "Khi nghỉ, hai số đếm ở mỗi điện cực bằng nhau. Cả hai đồng hồ chỉ số không, và không đồng hồ nào cho biết điện cực nào nhanh."
+  into:
+    en: "The same push on both. More electrons go into the metal than out: an oxidation. The fast electrode gives more current. A pale arrow is a part of a crossing, because the counts are means."
+    vi: "Cả hai điện cực bị đẩy như nhau. Số electron vào kim loại nhiều hơn số ra: sự oxi hoá. Điện cực nhanh cho dòng điện lớn hơn. Mũi tên nhạt là một phần của một lần qua, vì các số đếm là số trung bình."
+  out:
+    en: "The same push on both. More electrons go out of the metal than in: a reduction. The fast electrode gives more current. A pale arrow is a part of a crossing, because the counts are means."
+    vi: "Cả hai điện cực bị đẩy như nhau. Số electron ra khỏi kim loại nhiều hơn số vào: sự khử. Điện cực nhanh cho dòng điện lớn hơn. Mũi tên nhạt là một phần của một lần qua, vì các số đếm là số trung bình."
+# computed again in Python as the difference of the two exponentials
+checks:
+  - in: {n: 7, push: 0}
+    out: {fast: 0.0, slow: 0.0, say: rest}
+  - in: {n: 7, push: 20}
+    out: {fast: 5.587669577727619, slow: 0.7982385111039455, say: into}
+  - in: {n: 7, push: -20}
+    out: {fast: -5.587669577727619, slow: -0.7982385111039455, say: out}
+  - in: {n: 3, push: 10}
+    out: {fast: 1.1750366336396216, slow: 0.3916788778798739, say: into}
+  - in: {n: 8, push: -5}
+    out: {fast: -1.5593277196480155, slow: -0.19491596495600194, say: out}
