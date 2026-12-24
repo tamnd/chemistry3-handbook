@@ -47,7 +47,7 @@ So 532 trained people stand against 155. But look at the sentence with which Dew
 Read it again, for it is one of the most modern sentences in this chapter. *Plodding* means to walk slowly and not to stop. Here is a house that does not wait for one lucky holiday. It hires many good, ordinary, trained people, gives them a question and a table, and pays them also in the months in which nothing comes out.
 
 ::: definition def:dye-research-laboratory (Research laboratory of a works)
-A **research laboratory** is a place where a works pays trained people to look for new substances and for better ways to known ones, by a plan and for years. Its product is not the goods. It makes knowledge: substances with a description, patents, and a record of what did not work.
+A **research laboratory of a firm** is a place where a works pays trained people to look for new substances and for better ways to known ones, by a plan and for years. Its product is not the goods. It makes knowledge: substances with a description, patents, and a record of what did not work.
 :::
 
 Not every chemist of the 148 worked in such a room. Some of them watched the goods. Testing goods is another task: it asks "is this sack as good as the last one?", and research asks "is there a better thing to put into the sack?".

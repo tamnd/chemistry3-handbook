@@ -11,7 +11,7 @@ We looked for studies on what learners believe about the *history* of dyes, and 
 The idea, and the people. Left: the lucky boy. Right: the same colour with everybody who had a hand in it before the first yard was sold.
 :::
 
-Nobody spilled anything. He had a plan with a formula, and the plan was wrong (@eq:dye-letters). There was one piece of luck, the violet in the black. To see it he had to look at a failed experiment twice, and he had to know that a colour must stay on a cloth. He knew it because he and a friend had worked on coloured substances before. How many people before him had such a mess and washed it down the sink? Nobody has written that down, and this is the point.
+Nobody spilled anything. He had a plan with a formula, and the plan was wrong (@sec:dye-what-he-wanted). There was one piece of luck, the violet in the black. To see it he had to look at a failed experiment twice, and he had to know that a colour must stay on a cloth. He knew it because he and a friend had worked on coloured substances before. How many people before him had such a mess and washed it down the sink? Nobody has written that down, and this is the point.
 
 The other extreme is wrong as well: "It was all hard work." Without the lucky afternoon there would have been hard work and no violet.
 :::
@@ -27,5 +27,5 @@ And the other way round: "Then they should have kept their hands off it." In tha
 ::: misconception mis:dye-natural-other (A natural dye is another substance)
 "The indigo from the plant is natural, so it must be a different thing from the chemical one." Many careful people of 1900 thought so, and some of them had handled indigo all their lives.
 
-The molecule is the same (@rem:dye-same-molecule). The sacks are not. If you ever hear "natural" used as a reason, ask one question back: "Which property do you mean, and how would you measure it?" Sometimes there is a good answer. Growing a plant and running a works use land, water and coal in different ways, and one can compare them. But that is a statement about fields and works. It is not one about the blue.
+The molecule is the same (@rem:dye-same-molecule), and @sec:dye-three-sources shows what the numbers for it say. The sacks are not. If you ever hear "natural" used as a reason, ask one question back: "Which property do you mean, and how would you measure it?" Sometimes there is a good answer. Growing a plant and running a works use land, water and coal in different ways, and one can compare them. But that is a statement about fields and works. It is not one about the blue.
 :::

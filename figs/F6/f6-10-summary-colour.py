@@ -18,8 +18,8 @@ def summary(c):
         if k < 3:
             c.arrow((x + 3.0, 3.6), (x + 3.42, 3.6), color=INK if k < 2 else GREY, width=1.8)
     s = 0.62
-    for sx, turn in ((0.97, 0), (1.97, 0)):
-        c.polygon([(sx + 0.05 + s * math.cos(math.radians(60 * j + turn)), 3.6 + s * math.sin(math.radians(60 * j + turn))) for j in range(6)], color=INK, fill=tint(BLUE, 0.7), width=1.4)
+    for sx, turn in ((0.94, 30), (2.01, 30)):
+        c.polygon([(sx + s * math.cos(math.radians(60 * j + turn)), 3.6 + s * math.sin(math.radians(60 * j + turn))) for j in range(6)], color=INK, fill=tint(BLUE, 0.7), width=1.4)
     cloth(c, 3.95, 2.75, 6.0, 4.45, MADDER, 0.35)
     for u, v in ((7.85, 3.25), (8.6, 3.45), (8.15, 4.05)):
         c.circle((u, v), 0.46, n=40, color=SLIP, fill=tint(SLIP, 0.65), width=1.3)

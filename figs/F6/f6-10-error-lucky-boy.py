@@ -7,7 +7,7 @@ HANDS = (("Hofmann", "an idea", GREY), ("William", "a second look", VIOLET), ("C
 
 @figure("f6-10-error-lucky-boy", size=(FULL, 2.6), aspect="auto", kind="story",
         alt="Left, in an orange frame: one bust with a violet drop and the words: a boy, a drop, rich. Right, in a blue frame: a line of time from Easter 1856 to December 1857 with seven busts over it: Hofmann, an idea; William, a second look; Church, go on; Pullar, if; "
-            "Thomas, ounces; George, savings; Keith, first vats. An orange star stands at Easter 1856 with the word luck.")
+            "Thomas, ounces; George, savings; Keith, first vats. An orange dot stands at Easter 1856 with the word luck.")
 def lucky(c):
     page(c, FULL, 2.6)
     box(c, 0.05, 0.1, 3.0, 6.0, SLIP, tint(SLIP, 0.95), 1.4)
@@ -21,7 +21,7 @@ def lucky(c):
     c.path([(3.7, 2.0), (13.1, 2.0)], color=GREY, width=1.2, arrow="->")
     for k, (name, words, colour) in enumerate(HANDS):
         x = 4.05 + 1.4 * k
-        y = 3.35 if k % 2 == 0 else 4.35
+        y = 3.3 if k % 2 == 0 else 4.55
         c.segment((x, 2.0), (x, y - 0.75), color=SOFT, width=1.0)
         person(c, x, y, colour, 0.9)
         say(c, x, y - 0.24, bold(name))

@@ -4,7 +4,7 @@ from _f6_10 import CROP, FULL, GREY, INK, SOFT, SOURCE, bold, dot, figure, page,
 
 KM2 = 0.0040468564                                      # square kilometres in one acre
 ROWS = (("a lecture on the report of 1901", "India, mean of 1893 to 1898", "1,406,000 acres", 1406000 * KM2), ("the official tables", "India, season 1896-97", "1,608,901 acres", CROP["1896-97"][0] * KM2),
-        ("the official tables", "India, season 1897-98", "1,339,099 acres", CROP["1897-98"][0] * KM2), ("an encyclopedia page", "the world, ``mainly'' India, 1897", "7000 km$^2$", 7000.0))
+        ("the official tables", "India, season 1897-98", "1,339,099 acres", CROP["1897-98"][0] * KM2), ("an encyclopedia page", "world, ``mainly'' India, 1897", "7000 km$^2$", 7000.0))
 assert [round(v, -1) for *_, v in ROWS] == [5690, 6510, 5420, 7000]
 
 

@@ -10,10 +10,11 @@ Which cloth holds a colour from the kitchen? In @sec:dye-cloth-says-no a violet 
 
 ::: lab lab:dye-tea-and-cloth (Tea and three cloths) {kind=home kit=kitchen,measuring adult=true materials="water, warm-water 500 mL, tea-bag 3 pieces, cloth 4 pieces, coffee-filter 2 pieces, measuring-jug 1 piece, thermometer 1 piece"}
 
-You need about two and a half hours, and for most of it you only wait. You need three bags of black tea and two white squares of old wool cloth, about 15 cm wide. You also need two white squares of old cotton cloth of the same size and two white coffee filters. Then there are a measuring jug, a thermometer without mercury, an old plastic box that holds a litre, a tray, a bowl, a spoon, paper, a pencil and a clock. Buy no new cloth. An old undershirt and the back of a worn wool pullover will do.
+You need about two and a half hours, and for most of it you only wait. You need three bags of black tea and two white squares of old wool cloth, about 15 cm wide. You also need two white squares of old cotton cloth of the same size and two white coffee filters. Then there are a measuring jug, a thermometer from the kitchen with a digital display or a red liquid in it, an old plastic box that holds a litre, a tray, a bowl, a spoon, paper, a pencil and a clock. Buy no new cloth. An old undershirt and the back of a worn wool pullover will do.
 
 ::: safety
 - **Warm water:** water from the tap, never above 50 °C, because hotter water burns the skin. An adult measures it and pours it. This lab has no kettle, no pan and no stove.
+- **Eyes:** wear safety glasses while you pour, press and rinse, because tea and water splash.
 - **Small children:** no child under six is in the room, and no pet, because the box looks like a drink.
 - **Who:** a reader under 14 does this with an adult beside.
 - **Cutting:** the adult cuts the squares before you start and puts the scissors away, because they are sharp. No long strip and no loose thread, and no cloth goes around a neck or over a face. If wool makes your skin itch, somebody else holds it.
