@@ -25,10 +25,10 @@ say:
     vi: "Không có gì phản ứng. Những gì đi ra ở cùng độ cao với những gì đi vào, và không có nhiệt đi ra."
   part:
     en: "A part of the methane reacts. The same part of the 802 kilowatts comes out."
-    vi: "Một phần methane phản ứng. Đúng phần ấy của 802 kilowatt đi ra."
+    vi: "Một phần methane phản ứng. Đúng phần ấy của 802 kilôoát đi ra."
   all:
     en: "All the methane reacts. All 802 kilowatts come out, and there is no more to get at 25 °C."
-    vi: "Tất cả methane phản ứng. Cả 802 kilowatt đi ra, và ở 25 °C không lấy thêm được nữa."
+    vi: "Tất cả methane phản ứng. Cả 802 kilôoát đi ra, và ở 25 °C không lấy thêm được nữa."
 # By hand: 393.52 + 2 x 241.83 - 74.87 = 802.31 kJ for one mole, the water as a vapour. A quarter of it is 200.5775.
 checks:
   - in: {share: 0}

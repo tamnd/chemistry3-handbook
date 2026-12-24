@@ -7,7 +7,7 @@ title: Answers
 ::: answer chk:enr-sign
 1. In B. The products of the lime kiln lie higher than the stone, so heat goes in. In A and C the products lie lower, and heat goes out.
 2. The first row changes. It is not zero any more, because the air brings heat with it, and in the sum it is taken off. So the water gets *more* heat. For the air it is 42 kJ more for each mole of methane.
-3. The whole reaction, 802.3 kJ. With a zero for each substance alone, methane and carbon dioxide stand on different ground. The plus would say that the boiler has to be heated.
+3. The whole reaction, 802.3 kJ. With a zero of its own for each substance, methane and carbon dioxide stand on different ground. The plus would say that the boiler has to be heated.
 4. Because the heat does not depend on the road. We let the gases react at 25 °C, where we have a table, and warm the products afterwards.
 :::
 
@@ -80,7 +80,7 @@ Down means out, and up means in. Water and ammonia lie below the elements, so *(
 :::
 
 ::: answer exr:enr-dew-and-air
-*(a)* 19.0, 13.1 and 10.0 percent. *(b)* About 59, 51 and 46 °C. *(c)* With exactly enough air, and a very little with 50 percent excess. Not with twice the air. *(d)* See the solution.
+*(a)* 19.0, 13.1 and 10.0 percent. *(b)* About 59, 51 and 46 °C. *(c)* With exactly enough air, and just a little with 50 percent excess. Not with twice the air. *(d)* See the solution.
 :::
 
 ::: solution exr:enr-dew-and-air
