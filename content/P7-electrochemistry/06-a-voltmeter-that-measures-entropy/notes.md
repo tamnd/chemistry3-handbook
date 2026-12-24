@@ -5,7 +5,7 @@ title: Notes
 ## Who had the idea?
 
 ::: note {for=history}
-The rule that links a voltage with its slope carries the names of Gibbs and Helmholtz, and Volume P3 tells where it comes from (@sec:gib-gibbs-helmholtz). For this chapter we opened no paper of theirs, so we tell no story here. What we did open is the table of 1954. Roger Bates and Vincent Bower measured their cells at seventeen temperatures, at 25 °C with 81 cells and at 60 °C with 80 [@bates1954, Table 1]. It is patience, and not one clever trick, that puts a heat capacity into a table of voltages.
+The rule that links a voltage with its slope carries the names of Gibbs and Helmholtz, and you saw where it comes from (@sec:gib-gibbs-helmholtz). For this chapter we opened no paper of theirs, so we tell no story here. What we did open is the table of 1954. Roger Bates and Vincent Bower measured their cells at seventeen temperatures, at 25 °C with 81 cells and at 60 °C with 80 [@bates1954, Table 1]. It is patience, and not one clever trick, that puts a heat capacity into a table of voltages.
 :::
 
 ## Loose ends

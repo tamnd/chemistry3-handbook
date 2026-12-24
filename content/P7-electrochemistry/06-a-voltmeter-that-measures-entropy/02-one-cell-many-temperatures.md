@@ -39,14 +39,15 @@ The third line is the rule of Gibbs and Helmholtz in volts, and you know it as @
 ::: example ex:ent-whole-table (Four numbers out of thirteen)
 *The curve.* Let $x$ be the temperature minus 25 °C, in kelvins. The curve of second degree with the least sum of squares is
 $$ E^\circ = 222.37 - 0.6424\,x - 0.002822\,x^2 \quad\text{in mV}. $$
+The index "fit" says that a value comes from this curve, and not from a table of heats.
 
-*Height at 25 °C.* $\Delta G^\circ = -96{,}485\times0.22237 = \qty{-21.46}{kJ/mol}$.
+*Height at 25 °C.* $\Delta G^\circ_\text{fit} = -96{,}485\times0.22237 = \qty{-21.46}{kJ/mol}$.
 
-*Slope at 25 °C.* −0.6424 mV/K, so $\Delta S^\circ = \qty{-62.0}{J/(K.mol)}$.
+*Slope at 25 °C.* −0.6424 mV/K, so $\Delta S^\circ_\text{fit} = \qty{-62.0}{J/(K.mol)}$.
 
-*Sum.* $\Delta H^\circ = -21.46 - 298.15\times0.0620 = \qty{-39.9}{kJ/mol}$.
+*Sum.* $\Delta H^\circ_\text{fit} = -21.46 - 298.15\times0.0620 = \qty{-39.9}{kJ/mol}$.
 
-*Bend.* The second derivative is $2\times(-0.002822)$ mV/K². So $\Delta C_p^\circ = 96{,}485\times298.15\times(-5.644\times10^{-6}) = \qty{-162}{J/(K.mol)}$.
+*Bend.* The second derivative is $2\times(-0.002822)$ mV/K². So $\Delta C_{p,\text{fit}}^\circ = 96{,}485\times298.15\times(-5.644\times10^{-6}) = \qty{-162}{J/(K.mol)}$.
 :::
 
 (The table has 222.34 mV at 25 °C, and the curve has 222.37. The curve listens to all thirteen dots and not only to one.)

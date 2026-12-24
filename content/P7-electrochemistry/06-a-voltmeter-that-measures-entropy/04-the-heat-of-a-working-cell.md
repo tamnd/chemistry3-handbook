@@ -33,7 +33,7 @@ Where the volts of a working cell stay. Two parts are the price of haste: at the
 
 @eq:ent-two-parts has two different parts, and you should keep them apart:
 
-- $I\,(E - U)$ is the **price of haste**. It is never negative. You pay it for a quick border (Chapter 7), for ions that must walk (Chapter 1), and for a crowd that thins out (Chapter 9). A smaller current makes it smaller, and a better cell too.
+- $I\,(E - U)$ is the *price of haste*. It is never negative. You pay it for a quick border (Chapter 7), for ions that must walk (Chapter 1), and for a crowd that thins out (Chapter 9). A smaller current makes it smaller, and a better cell too.
 - $-I\,T\,\mathrm{d}E/\mathrm{d}T$ is the entropy of the reaction. No engineer can change it. It turns its sign when the current turns.
 
 ## Cool first, warm later {#sec:ent-cool-first}

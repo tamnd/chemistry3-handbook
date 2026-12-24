@@ -152,7 +152,7 @@ The slope is $-0.6424 - 0.005644\,x$. Where $\Delta S = 0$, what are $\Delta H$ 
 :::
 
 ::: solution exr:ent-where-the-slope-is-zero
-$x = -0.6424/0.005644 = \qty{-114}{K}$, so $t = \qty{-89}{\celsius}$.
+$x = -0.6424/0.005644 = \qty{-114}{K}$, so $t$ is −89 °C.
 
 There $\Delta S^\circ = 0$, and $\Delta H^\circ = \Delta G^\circ$. The curve has its top there: $222.37 + 0.6424\times113.8 - 0.002822\times113.8^2 = \qty{258.9}{mV}$. So the thermoneutral voltage is 0.259 V as well, and $\Delta H^\circ = \qty{-25.0}{kJ/mol}$.
 

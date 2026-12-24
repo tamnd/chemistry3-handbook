@@ -25,7 +25,7 @@ Read @fig:ent-four-cells-four-bars from left to right. The silver cell gives a l
 
 ## The lead cell takes heat {#sec:ent-lead-takes-heat}
 
-More work than heat looks like a trick. You met it with carbon in Volume P3 (@sec:gib-heat-is-no-limit). Here it is in each car with a lead battery.
+More work than heat looks like a trick. You met it with carbon (@sec:gib-heat-is-no-limit). Here it is in each car with a lead battery.
 
 ::: figure fig:ent-lead-takes-heat {fig=p7-06-lead-takes-heat width=1}
 The account of a lead cell that works with a tiny current, for two moles of electrons. The chemistry gives 359.4 kJ, the room gives 11.9 kJ, and both leave as work. Computed for standard states from [@wagman1968; @wagman1969].
