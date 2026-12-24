@@ -1,0 +1,1 @@
+- Fixed: the school volumes named on the page "Are you ready?" of P1, and in chapters of eight other volumes, follow the catalogue of today.
