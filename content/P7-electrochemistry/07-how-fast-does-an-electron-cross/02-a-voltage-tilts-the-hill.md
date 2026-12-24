@@ -37,7 +37,7 @@ Between the two sides stands the top. What does the voltage do there? The electr
 
 *By how much less* is the only thing that we do not know. We give the unknown a letter. When the left side goes down by $F\eta$, the top goes down by a part of it, $(1-\alpha)F\eta$. If $\alpha = 0.5$, the top moves by half of what the left side moves (@fig:btv-tilt-the-hill).
 
-::: figure fig:btv-tilt-the-hill {fig=p7-07-tilt-the-hill width=1}
+::: figure fig:btv-tilt-the-hill {fig=p7-07-tilt-the-hill width=1 interactive=p7-tilt-the-hill}
 The hill at three overpotentials, with $\alpha = 0.5$. At −0.2 V the left side stands 19.3 kJ/mol higher, at +0.2 V 19.3 lower. The top moves by half of this. The right side does not move. The numbers are the heights of the hill from each side, in kJ/mol.
 :::
 

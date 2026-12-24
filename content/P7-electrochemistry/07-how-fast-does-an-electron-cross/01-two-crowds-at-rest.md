@@ -46,7 +46,7 @@ Take $j_0 = \qty{1.0}{mA/cm^2}$. How many electrons cross in each direction, and
 *The other end.* On lead or mercury, the exchange current of hydrogen in acid is about $10^{-12}$ A/cm² (@sec:btv-ladder). This is a thousand million times less. There each place waits for its next visit for six years.
 :::
 
-::: figure fig:btv-count-both-ways {fig=p7-07-count-both-ways width=1}
+::: figure fig:btv-count-both-ways {fig=p7-07-count-both-ways width=1 interactive=p7-count-both-ways}
 Two electrodes at rest, watched for the same short time. In the fast one many electrons cross, and in the slow one hardly any. The counts below are equal in both pairs, so both meters show zero. The numbers are invented.
 :::
 

@@ -95,7 +95,7 @@ By how many percent the two short forms are wrong, against the overpotential. Th
 
 What do the two numbers of the electrode do to the curve? $j_0$ stretches it upward. $\alpha$ makes it lopsided.
 
-::: figure fig:btv-turn-the-exchange {fig=p7-07-turn-the-exchange width=1}
+::: figure fig:btv-turn-the-exchange {fig=p7-07-turn-the-exchange width=1 interactive=p7-turn-the-exchange}
 Left: three exchange currents with the same $\alpha$. A smaller $j_0$ makes a flat place around rest, and the current seems to wait for a push. Right: three values of $\alpha$ with the same $j_0$. All curves on the right have the same slope at rest. Computed.
 :::
 
