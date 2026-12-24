@@ -28,10 +28,9 @@ def ways(c):
     Ring(c, 9.3, 8.3, B, ())
     arrow(c, (7.35, 6.2), (8.75, 8.0), colour=IN, width=1.5)
     say(c, 9.85, 8.3, "cyclohexane", pos="right")
-    c.polygon([(11.3, 3.3), (13.45, 3.3), (13.45, 6.3), (11.3, 6.3)], color=None, fill=tint(IN, 0.9))
-    c.path([(13.45, 6.3), (11.3, 6.3), (11.3, 3.3), (13.45, 3.3)], color=IN, width=1.2)
-    say(c, 12.4, 5.9, "Chapter 11", IN)
-    q = Ring(c, 12.85, 4.7, B, turn=90)
+    panel(c, 11.0, 3.3, 13.2, 6.3, IN, tint(IN, 0.9), 1.2)
+    say(c, 12.1, 5.9, "Chapter 11", IN)
+    q = Ring(c, 12.65, 4.7, B, turn=90)
     n, m = q.out(1, 1.0), q.out(1, 2.2)
     bond(c, q[1], n, first=0, colour=OUT)
     bond(c, n, m, 3, colour=OUT)
@@ -44,7 +43,7 @@ def ways(c):
             r.guest(1, letters, IN, far=1.1)
         else:
             bridge(c, 7.75, y - 0.35, 0.42)
-        arrow(c, (11.2, 5.25 - 0.3 * k), (10.25, y - (0.1 if k == 0 else 0)), colour=IN, width=1.5)
+        arrow(c, (10.9, 5.25 - 0.3 * k), (10.25, y - (0.1 if k == 0 else 0)), colour=IN, width=1.5)
     c.segment((0.2, 2.15), (13.2, 2.15), color="light", width=0.8)
     y = 1.2
     for x, letters, colour in ((5.9, "F", OUT), (9.7, "OCH3", IN)):

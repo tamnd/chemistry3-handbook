@@ -22,7 +22,7 @@ def colour(c):
             g = r.out(5, 1.12)
             line(c, r[5], r.out(5, 0.8))
             group(c, g, "N(CH3)2", "left", OUT)
-            pair(c, g, -55, OUT, 0.19)
+            pair(c, g, 90, OUT, 0.185)
             bonds.append((r[5], g - 0.09 * r.unit(5)))
         if salt:
             line(c, s[2], s.out(2, 0.7))

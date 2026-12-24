@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="255.67pt" viewBox="0 0 372.09 255.67">
 <!-- figure o2-11-where-the-colour-lives from figs/O2/o2-11-where-the-colour-lives.py, function colour; fig:dzn-where-colour -->
-<metadata id="m3-figure">{"name": "o2-11-where-the-colour-lives", "source": "figs/O2/o2-11-where-the-colour-lives.py", "function": "colour", "labels": ["fig:dzn-where-colour"], "sha256": "8d2f88572daa01da15312885b2990eef696a79a467fad08ef4cf4415903a1702", "kind": "structure", "alt": "Three molecules, one below the other. Azobenzene: two rings with N=N between them. Butter yellow: the same with N(CH3)2 at one end. The anion of methyl orange: N(CH3)2 at one end and an SO3 group with a minus at the other. An orange band with a line around it covers both rings and the bridge, and also the nitrogen atom of N(CH3)2. The SO3 group is outside."}</metadata>
+<metadata id="m3-figure">{"name": "o2-11-where-the-colour-lives", "source": "figs/O2/o2-11-where-the-colour-lives.py", "function": "colour", "labels": ["fig:dzn-where-colour"], "sha256": "f248b2cab1f292774e85f3385f8b2e0cab976eefa89ad4597bfb1fdc7d936e6b", "kind": "structure", "alt": "Three molecules, one below the other. Azobenzene: two rings with N=N between them. Butter yellow: the same with N(CH3)2 at one end. The anion of methyl orange: N(CH3)2 at one end and an SO3 group with a minus at the other. An orange band with a line around it covers both rings and the bridge, and also the nitrogen atom of N(CH3)2. The SO3 group is outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,8 +296,8 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 118.29 -120.08 L 125.38 -124.19 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 132.38 -124.92 L 142.53 -119.03 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 71.69 -143.69 L 60.35 -150.27 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
-<path fill="#b45309" d="M 56.65 160.34 C 56.65 159.94 56.32 159.61 55.91 159.61 C 55.51 159.61 55.18 159.94 55.18 160.34 C 55.18 160.75 55.51 161.08 55.91 161.08 C 56.32 161.08 56.65 160.75 56.65 160.34 Z M 56.65 160.34 "/>
-<path fill="#b45309" d="M 59.11 158.62 C 59.11 158.21 58.78 157.89 58.38 157.89 C 57.97 157.89 57.64 158.21 57.64 158.62 C 57.64 159.03 57.97 159.36 58.38 159.36 C 58.78 159.36 59.11 159.03 59.11 158.62 Z M 59.11 158.62 "/>
+<path fill="#b45309" d="M 56.39 150.16 C 56.39 149.76 56.07 149.43 55.66 149.43 C 55.25 149.43 54.92 149.76 54.92 150.16 C 54.92 150.57 55.25 150.9 55.66 150.9 C 56.07 150.9 56.39 150.57 56.39 150.16 Z M 56.39 150.16 "/>
+<path fill="#b45309" d="M 53.43 150.16 C 53.43 149.76 53.1 149.43 52.69 149.43 C 52.29 149.43 51.95 149.76 51.95 150.16 C 51.95 150.57 52.29 150.9 52.69 150.9 C 53.1 150.9 53.43 150.57 53.43 150.16 Z M 53.43 150.16 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 85.86 -201.24 L 100.04 -209.45 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 100.04 -209.45 L 100.04 -225.9 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 100.04 -225.9 L 85.86 -234.12 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
@@ -321,8 +321,8 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 118.29 -202.28 L 125.38 -206.39 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 132.38 -207.13 L 142.53 -201.24 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 71.69 -225.9 L 60.35 -232.47 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
-<path fill="#b45309" d="M 56.65 242.35 C 56.65 241.95 56.32 241.61 55.91 241.61 C 55.51 241.61 55.18 241.95 55.18 242.35 C 55.18 242.76 55.51 243.09 55.91 243.09 C 56.32 243.09 56.65 242.76 56.65 242.35 Z M 56.65 242.35 "/>
-<path fill="#b45309" d="M 59.11 240.62 C 59.11 240.22 58.78 239.89 58.38 239.89 C 57.97 239.89 57.64 240.22 57.64 240.62 C 57.64 241.03 57.97 241.36 58.38 241.36 C 58.78 241.36 59.11 241.03 59.11 240.62 Z M 59.11 240.62 "/>
+<path fill="#b45309" d="M 56.39 232.17 C 56.39 231.77 56.07 231.43 55.66 231.43 C 55.25 231.43 54.92 231.77 54.92 232.17 C 54.92 232.58 55.25 232.91 55.66 232.91 C 56.07 232.91 56.39 232.58 56.39 232.17 Z M 56.39 232.17 "/>
+<path fill="#b45309" d="M 53.43 232.17 C 53.43 231.77 53.1 231.43 52.69 231.43 C 52.29 231.43 51.95 231.77 51.95 232.17 C 51.95 232.58 52.29 232.91 52.69 232.91 C 53.1 232.91 53.43 232.58 53.43 232.17 Z M 53.43 232.17 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 170.85 -184.79 L 180.77 -179.04 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="#ffffff" stroke-width="0.697" stroke="#be123c" stroke-miterlimit="10" d="M 207.24 -171.1 C 207.24 -169.36 205.83 -167.95 204.1 -167.95 C 202.36 -167.95 200.95 -169.36 200.95 -171.1 C 200.95 -172.84 202.36 -174.25 204.1 -174.25 C 205.83 -174.25 207.24 -172.84 207.24 -171.1 Z M 207.24 -171.1 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
 <path fill="none" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 202.2 -171.1 L 205.97 -171.1 " transform="matrix(0.998, 0, 0, -0.998, -1.519, 2.697)"/>
