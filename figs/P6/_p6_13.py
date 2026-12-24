@@ -216,27 +216,82 @@ def large(t):
     return rows
 
 
+def edge_loops(cells):
+    """The closed edges of a set of squares (column, row), each as unit steps with the squares on the left hand."""
+    out = {}
+    for u, v in cells:
+        for (du, dv), p, q in (((0, -1), (u, v), (u + 1, v)), ((1, 0), (u + 1, v), (u + 1, v + 1)),
+                               ((0, 1), (u + 1, v + 1), (u, v + 1)), ((-1, 0), (u, v + 1), (u, v))):
+            if (u + du, v + dv) not in cells:
+                out.setdefault(p, []).append(q)
+    loops = []
+    while out:
+        first = min(out)
+        loop, p, d = [first], first, None
+        while True:
+            ways = out[p]
+            # where two squares touch at a corner, turn left and stay with the same square
+            q = ways[0] if len(ways) == 1 else next(w for w in ways if d is None or (w[0] - p[0], w[1] - p[1]) == (-d[1], d[0]))
+            ways.remove(q)
+            if not ways:
+                del out[p]
+            d, p = (q[0] - p[0], q[1] - p[1]), q
+            if p == first:
+                break
+            loop.append(p)
+        loops.append(loop)
+    return loops
+
+
+def one_outline(cells):
+    """The outline of a connected set of squares as one closed line. A cut through the squares leads to each hole."""
+    loops = edge_loops(cells)
+    where = {(p, q): n for n, loop in enumerate(loops) for p, q in zip(loop, loop[1:] + loop[:1])}
+    outer = min(range(len(loops)), key=lambda n: min(loops[n]))
+    cut = {}
+    for n in range(len(loops)):
+        if n != outer:
+            u, v = min(loops[n])                      # the lower left corner of the hole; its left side is the step (u, v) to (u, v + 1)
+            side = ((u, v), (u, v + 1)) if ((u, v), (u, v + 1)) in where else ((u, v + 1), (u, v))
+            b = u - 1
+            while (b - 1, v) in cells:
+                b -= 1
+            cut.setdefault(((b, v + 1), (b, v)), []).append((n, side))
+
+    def walk(n, start=0):
+        loop = loops[n][start:] + loops[n][:start]
+        for p, q in zip(loop, loop[1:] + loop[:1]):
+            yield p
+            for m, (h, k) in cut.get((p, q), ()):
+                yield (p[0], h[1] + 0.5) if h[1] < k[1] else (p[0], k[1] + 0.5)
+                mid = (h[0], (h[1] + k[1]) / 2)
+                yield mid
+                ring = list(walk(m, loops[m].index(k)))
+                yield from ring
+                yield mid
+                yield (p[0], mid[1])
+    return list(walk(outer))
+
+
 def big(c, x, y, a, rows, turn=False, color=DARK):
-    """A large sheet of side a with its lower left corner at (x, y). Dark runs in a row are one rectangle; turn changes dark and light."""
+    """A large sheet of side a with its lower left corner at (x, y). Each dark island is one outline; turn changes dark and light."""
     n, k = len(rows), a / len(rows)
-    dark = [[(v == "#") != turn for v in row] for row in rows]
-
-    def stripe(line, low, high):
-        """The dark runs of a line as one outline; the way between two runs has no height."""
-        pts = [(x, low)]
-        for v, lot in itertools.groupby(range(n), key=lambda i: line[i]):
-            lot = list(lot)
-            if v:
-                u, w = x + k * lot[0], x + k * (lot[-1] + 1)
-                pts += [(u, low), (u, high), (w, high), (w, low)]
-        if len(pts) > 1:
-            c.path(pts, closed=True, color=None, fill=color)
-
-    for r in range(n):
-        edge = y + a - k * (r + 1)
-        stripe(dark[r], edge, edge + k)
-        if r < n - 1:                                     # where two rows are dark, cover the fine light seam between them
-            stripe([p and q for p, q in zip(dark[r], dark[r + 1])], edge - 0.3 * k, edge + 0.3 * k)
+    rest = {(u, n - 1 - r) for r, row in enumerate(rows) for u, v in enumerate(row) if (v == "#") != turn}
+    while rest:
+        todo = [rest.pop()]
+        island = set(todo)
+        while todo:
+            u, v = todo.pop()
+            for near in ((u + 1, v), (u - 1, v), (u, v + 1), (u, v - 1)):
+                if near in rest:
+                    rest.remove(near)
+                    island.add(near)
+                    todo.append(near)
+        pts = one_outline(island)
+        # leave out the points in the middle of a straight side
+        pts = [p for q, p, s in zip(pts[-1:] + pts[:-1], pts, pts[1:] + pts[:1])
+               if (p[0] - q[0]) * (s[1] - p[1]) != (p[1] - q[1]) * (s[0] - p[0]) or (s[0] - p[0]) * (p[0] - q[0]) + (s[1] - p[1]) * (p[1] - q[1]) < 0]
+        c.path([(x + k * u, y + k * v) for u, v in pts], closed=True, color=None, fill=color)
     rect(c, x, y, x + a, y + a, color=GREY, width=0.7)
     return n
 
