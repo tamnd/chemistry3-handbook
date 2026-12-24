@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-09-reagent-from-inside from figs/A1/a1-09-reagent-from-inside.py, function inside; fig:grv-from-inside -->
-<metadata id="m3-figure">{"name": "a1-09-reagent-from-inside", "source": "figs/A1/a1-09-reagent-from-inside.py", "function": "inside", "labels": ["fig:grv-from-inside"], "sha256": "bb5a432936e961803a777b8a31dd03113c839b594f683728168a76d60903c520", "kind": "drawing", "alt": "Two glasses. Left: a drop falls in, and below that place the reagent is dense and many tiny grains stand close together; the rest of the glass is empty. Right: small dots of the reagent are spread evenly over the whole glass, and a few larger grains grow far from each other."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-reagent-from-inside", "source": "figs/A1/a1-09-reagent-from-inside.py", "function": "inside", "labels": ["fig:grv-from-inside"], "sha256": "5d3d02870191e9863412d78ff34d00c670c1ac45c3721467d2928d1670d64019", "kind": "drawing", "alt": "Two glasses. Left: a drop falls in, and below that place the reagent is dense and many tiny grains stand close together; the rest of the glass is empty. Right: small dots of the reagent are spread evenly over the whole glass, and a few larger grains grow far from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

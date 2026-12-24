@@ -1,0 +1,11 @@
+key: handbookpyrite
+type: web
+title: "Pyrite (Handbook of Mineralogy)"
+publisher: "Mineral Data Publishing and the Mineralogical Society of America"
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/pyrite.pdf
+accessed: 2026-12-24
+open: true
+note: "Hardness 6 to 6.5 and density 5.018 g/cm3."
+uses:
+  F6/02: "The hardness and the density of pyrite."

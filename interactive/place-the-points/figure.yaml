@@ -8,7 +8,7 @@ inputs:
     step: 0.5
     start: 0
   - key: hi
-    label: {en: "Highest glass, mg/L", vi: "Cốc đặc nhất, mg/L"}
+    label: {en: "Highest glass, mg/L", vi: "Cốc đậm nhất, mg/L"}
     min: 6
     max: 12
     step: 0.5
@@ -21,23 +21,23 @@ inputs:
     start: 8
 readout:
   - key: u
-    label: {en: "Bar to each side", vi: "Độ không đảm bảo về mỗi phía"}
+    label: {en: "Bar to each side", vi: "Thanh về mỗi phía"}
     unit: "mg/L"
     digits: 2
   - key: share
-    label: {en: "Bar in percent of the sample", vi: "Tính theo phần trăm của mẫu"}
+    label: {en: "Bar in percent of the sample", vi: "Thanh, tính bằng phần trăm của mẫu"}
     unit: "%"
     digits: 1
 say:
   inside:
     en: "The sample lies between the glasses. Here the bar is short."
-    vi: "Mẫu nằm giữa các cốc. Ở đây độ không đảm bảo nhỏ."
+    vi: "Mẫu nằm giữa các cốc. Ở đây thanh ngắn."
   thin:
     en: "The sample lies between the glasses, but it is thin. The bar is as long as before, and that is a large part of a small number."
-    vi: "Mẫu nằm giữa các cốc nhưng loãng. Độ không đảm bảo vẫn thế, nên là một phần lớn của một số nhỏ."
+    vi: "Mẫu nằm giữa các cốc, nhưng nó loãng. Thanh vẫn dài như trước, và đó là một phần lớn của một con số nhỏ."
   outside:
     en: "The sample lies beyond the glasses. The bar grows, and nothing has shown that the line is still straight there."
-    vi: "Mẫu nằm ngoài các cốc. Độ không đảm bảo tăng, và chưa có gì cho thấy đường vẫn thẳng ở đó."
+    vi: "Mẫu nằm ngoài các cốc. Thanh dài ra, và chưa có gì cho thấy đường vẫn còn thẳng ở đó."
 # By hand: for glasses from 0 to 10 the mean is 5 and the sum of the squares is 70; 0.24 * sqrt(1 + 1/6 + 9/70) = 0.2731.
 checks:
   - in: {lo: 0, hi: 10, c: 8}

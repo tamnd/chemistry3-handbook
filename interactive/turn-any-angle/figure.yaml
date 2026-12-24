@@ -1,0 +1,53 @@
+# F7, chapter 5. Ammonia from above under a turn by any angle, with the square of four numbers. The still picture is figs/F7/f7-05-turn-any-angle.py.
+# The gap is 2 r sin(d/2) with r = 0.9377 angstroms and the angle d to the nearest multiple of 120 degrees.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn the molecule by, degrees", vi: "Quay phân tử một góc, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: c
+    label: {en: "Cosine of the angle", vi: "Cosin của góc"}
+    digits: 2
+  - key: s
+    label: {en: "Sine of the angle", vi: "Sin của góc"}
+    digits: 2
+  - key: gap
+    label: {en: "A hydrogen atom is away from the nearest ring by, Å", vi: "Nguyên tử hydrogen cách vòng gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start. The matrix is the one of the move E."
+    vi: "Lúc bắt đầu. Đây là ma trận của phép E."
+  move:
+    en: "The rings are filled. This matrix belongs to a move of ammonia."
+    vi: "Các vòng đều có nguyên tử. Ma trận này thuộc về một phép đối xứng của ammonia."
+  wrong:
+    en: "The matrix is a good one: it turns every point by this angle. But the rings are empty, so ammonia does not have this move."
+    vi: "Ma trận này vẫn đúng: nó quay mọi điểm đi góc ấy. Nhưng các vòng trống, nên ammonia không có phép này."
+checks:
+  - in: {by: 0}
+    out: {c: 1, s: 0, gap: 0, say: start}
+  - in: {by: 5}
+    out: {c: 0.996194698092, s: 0.087155742748, gap: 0.081803799065, say: wrong}
+  - in: {by: 40}
+    out: {c: 0.766044443119, s: 0.642787609687, gap: 0.641424576793, say: wrong}
+  - in: {by: 60}
+    out: {c: 0.5, s: 0.866025403784, gap: 0.9377, say: wrong}
+  - in: {by: 90}
+    out: {c: 0, s: 1, gap: 0.485389237185, say: wrong}
+  - in: {by: 120}
+    out: {c: -0.5, s: 0.866025403784, gap: 0, say: move}
+  - in: {by: 180}
+    out: {c: -1, s: 0, gap: 0.9377, say: wrong}
+  - in: {by: 205}
+    out: {c: -0.906307787037, s: -0.422618261741, gap: 0.56394365639, say: wrong}
+  - in: {by: 240}
+    out: {c: -0.5, s: -0.866025403784, gap: 0, say: move}
+  - in: {by: 300}
+    out: {c: 0.5, s: -0.866025403784, gap: 0.9377, say: wrong}
+  - in: {by: 360}
+    out: {c: 1, s: 0, gap: 0, say: start}

@@ -1,0 +1,18 @@
+id: cyclohexanone-ring-acetal
+name: cyclohexanone as a ring acetal with ethane-1,2-diol
+formula: C8H14O2
+charge: 0
+smiles: "O1CCOC12CCCCC2"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.065, -0.319]
+    - [1.734, 0.424]
+    - [1.234, 1.29]
+    - [0.256, 1.082]
+    - [0.151, 0.087]
+    - [-0.715, 0.587]
+    - [-1.581, 0.087]
+    - [-1.581, -0.913]
+    - [-0.715, -1.413]
+    - [0.151, -0.913]

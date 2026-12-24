@@ -1,0 +1,16 @@
+id: cyclohexylmethanol
+name: cyclohexylmethanol
+formula: C7H14O
+charge: 0
+smiles: "C1CCCCC1CO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.541, -0.813]
+    - [1.407, -0.313]
+    - [1.407, 0.688]
+    - [0.541, 1.187]
+    - [-0.325, 0.688]
+    - [-0.325, -0.312]
+    - [-1.191, -0.812]
+    - [-2.057, -0.312]

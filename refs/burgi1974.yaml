@@ -1,0 +1,15 @@
+key: burgi1974
+type: article
+title: "Stereochemistry of reaction paths at carbonyl centres"
+authors: [Hans-Beat Bürgi, Jack D. Dunitz, Jean-Marie Lehn, Georges Wipff]
+journal: Tetrahedron
+volume: "30"
+number: "12"
+pages: 1563-1572
+year: 1974
+doi: 10.1016/S0040-4020(01)90678-7
+accessed: 2026-12-24
+open: false
+note: "Only the title and the record of the paper were read. The numbers come from a general article."
+uses:
+  O2/01: "Named as the paper with the computation for a hydride and methanal."

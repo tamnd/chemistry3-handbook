@@ -3187,6 +3187,341 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: Legendre transform
+    vi: phép biến đổi Legendre
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tangent line
+    vi: tiếp tuyến
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hand warmer
+    vi: túi giữ ấm tay
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: natural variable
+    vi: biến riêng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mole fraction
+    vi: phần mol
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrochemical potential
+    vi: thế điện hoá
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electric potential
+    vi: điện thế
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: charge number
+    vi: số điện tích
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nerve cell
+    vi: tế bào thần kinh
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sodium pump
+    vi: bơm sodium
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: humidity
+    vi: độ ẩm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs-Duhem law
+    vi: định luật Gibbs-Duhem
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: water potential
+    vi: thế nước
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enthalpy of mixing
+    vi: enthalpy trộn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chord
+    vi: dây cung
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: osmosis
+    vi: thẩm thấu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: natural gas
+    vi: khí thiên nhiên
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fugacity
+    vi: hoạt áp
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fugacity coefficient
+    vi: hệ số hoạt áp
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: van der Waals equation
+    vi: phương trình van der Waals
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Boyle temperature
+    vi: nhiệt độ Boyle
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lever rule
+    vi: quy tắc đòn bẩy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: acentric factor
+    vi: hệ số lệch tâm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: law of corresponding states
+    vi: định luật các trạng thái tương ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: throttling
+    vi: sự tiết lưu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maxwell construction
+    vi: phép dựng Maxwell
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical temperature
+    vi: nhiệt độ tới hạn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Clausius-Clapeyron equation
+    vi: phương trình Clausius-Clapeyron
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: component
+    vi: cấu tử
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: degree of freedom
+    vi: bậc tự do
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sublimation
+    vi: sự thăng hoa
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: supercooled
+    vi: chậm đông
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: metastable
+    vi: giả bền
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dew point
+    vi: điểm sương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relative humidity
+    vi: độ ẩm tương đối
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of vaporization
+    vi: nhiệt hoá hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of fusion
+    vi: nhiệt nóng chảy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: melting line
+    vi: đường nóng chảy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diamond
+    vi: kim cương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: graphite
+    vi: than chì
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rhombic sulfur
+    vi: lưu huỳnh tà phương
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: monoclinic sulfur
+    vi: lưu huỳnh đơn tà
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dry ice
+    vi: đá khô
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: freeze-drying
+    vi: sấy lạnh
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: azeotrope
+    vi: hỗn hợp đẳng phí
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: regular solution
+    vi: dung dịch chính quy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excess Gibbs energy
+    vi: năng lượng Gibbs dư
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Henry's constant
+    vi: hằng số Henry
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: common tangent
+    vi: tiếp tuyến chung
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of mixing
+    vi: năng lượng Gibbs của sự trộn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: refractometer
+    vi: khúc xạ kế
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reference state
+    vi: trạng thái quy chiếu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: colligative property
+    vi: tính chất tập hợp
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: eutectic point
+    vi: điểm eutecti
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: freezing-point lowering
+    vi: độ hạ điểm đông đặc
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semipermeable
+    vi: bán thấm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: osmotic coefficient
+    vi: hệ số thẩm thấu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reverse osmosis
+    vi: sự thẩm thấu ngược
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: red blood cell
+    vi: hồng cầu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cooling curve
+    vi: đường nguội
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: slush
+    vi: đá nhão
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of reaction
+    vi: năng lượng Gibbs của phản ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: standard Gibbs energy of reaction
+    vi: năng lượng Gibbs chuẩn của phản ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: water-gas reaction
+    vi: phản ứng khí than ướt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: indicator paper
+    vi: giấy chỉ thị
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: inert gas
+    vi: khí trơ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: coupled reactions
+    vi: các phản ứng ghép
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
@@ -3344,6 +3679,41 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: chord
     vi: cát tuyến
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dead time
+    vi: thời gian chết
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: temperature jump
+    vi: cú nhảy nhiệt độ
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: viscosity
+    vi: độ nhớt
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative permittivity
+    vi: hằng số điện môi tương đối
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion limit
+    vi: giới hạn khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean life
+    vi: thời gian sống trung bình
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -3717,6 +4087,91 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: mean charge
     vi: điện tích trung bình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nucleation
+    vi: sự tạo mầm
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: occlusion
+    vi: sự hấp lưu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: inclusion (in a crystal)
+    vi: sự lẫn đồng hình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: digestion (of a precipitate)
+    vi: làm muồi kết tủa
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peptisation
+    vi: sự pepti hoá
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: homogeneous precipitation
+    vi: kết tủa đồng thể
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: primary method
+    vi: phương pháp gốc
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crucible
+    vi: chén nung
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: slit
+    vi: khe
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bandwidth
+    vi: bề rộng dải
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absorption spectrum
+    vi: phổ hấp thụ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: detector
+    vi: đầu dò
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffraction grating
+    vi: cách tử
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cuvette
+    vi: cuvette
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isosbestic point
+    vi: điểm đẳng quang
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: colorimeter
+    vi: máy so màu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: methylene blue
+    vi: xanh methylene
     home: A1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -6028,3 +6483,38 @@ entries:
     home: I1
     source: choice of this project
     note: "algae that grow so fast that the water turns green. No textbook was opened for this term yet"
+  - en: ozone
+    vi: ozone
+    home: I1
+    source: choice of this project
+    note: "the name of IUPAC in English, with ozon in brackets at the first use. No textbook was opened for this term yet"
+  - en: ring (of atoms)
+    vi: vòng
+    home: I1
+    source: choice of this project
+    note: "a closed row of atoms, as in the eight atoms of sulfur. No textbook was opened for this term yet"
+  - en: floor temperature
+    vi: nhiệt độ sàn
+    home: I1
+    source: choice of this project
+    note: "above it the chains of a substance grow, below it they do not. No textbook was opened for this term yet"
+  - en: peroxide bond
+    vi: liên kết peroxide
+    home: I1
+    source: choice of this project
+    note: "a single bond between two oxygen atoms. No textbook was opened for this term yet"
+  - en: plastic sulfur
+    vi: lưu huỳnh dẻo
+    home: I1
+    source: choice of this project
+    note: "liquid sulfur that was cooled fast, soft like rubber. No textbook was opened for this term yet"
+  - en: hypervalent
+    vi: siêu hoá trị
+    home: I1
+    source: choice of this project
+    note: "more neighbours than eight electrons have pairs. No textbook was opened for this term yet"
+  - en: four-electron bond
+    vi: liên kết bốn electron
+    home: I1
+    source: choice of this project
+    note: "three atoms in a line that share four electrons. No textbook was opened for this term yet"

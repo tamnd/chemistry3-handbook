@@ -1,0 +1,49 @@
+# F7, chapter 2. Hydrogen peroxide that turns about its one axis. The still picture is figs/F7/f7-02-box-c-n.py.
+# The places are those of structures/hydrogen-peroxide.yaml, with the middle of the atoms at the zero.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn the molecule by, degrees", vi: "Quay phân tử một góc, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. Set the view from the side to 90° to look along the O-O bond."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Đặt góc nhìn từ bên là 90° để nhìn dọc theo liên kết O-O."
+  move:
+    en: "The half turn fits. The two halves of the molecule have changed places."
+    vi: "Nửa vòng quay thì khớp. Hai nửa của phân tử đã đổi chỗ cho nhau."
+  wrong:
+    en: "The atoms stand outside the rings. Turn on."
+    vi: "Các nguyên tử nằm ngoài các vòng. Hãy quay tiếp."
+checks:
+  - in: {by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {by: 30, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {by: 90, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {by: 270, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {by: 360, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-problem-heat-steps from figs/A1/a1-09-problem-heat-steps.py, function problem; fig:grv-heat-steps -->
-<metadata id="m3-figure">{"name": "a1-09-problem-heat-steps", "source": "figs/A1/a1-09-problem-heat-steps.py", "function": "problem", "labels": ["fig:grv-heat-steps"], "sha256": "be7f2352f46c6ed1f17ff754bec42aa3369f3217aad04f82439ae2e8696ea050", "kind": "graph", "alt": "A curve of mass against temperature with four flat pieces: 25.00 milligrams up to 55 degrees, 21.39 from 75 to 100 degrees, 17.78 from 125 to 200 degrees, and 15.98 from 230 degrees. Between them the curve goes down."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-problem-heat-steps", "source": "figs/A1/a1-09-problem-heat-steps.py", "function": "problem", "labels": ["fig:grv-heat-steps"], "sha256": "5cb41c82056103c598848282759972e24e924b7f566e70a14253435c597197b0", "kind": "graph", "alt": "A curve of mass against temperature with four flat pieces: 25.00 milligrams up to 55 degrees, 21.39 from 75 to 100 degrees, 17.78 from 125 to 200 degrees, and 15.98 from 230 degrees. Between them the curve goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

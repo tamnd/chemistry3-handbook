@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-05-burette-and-balance from figs/A1/a1-05-burette-and-balance.py, function two_ways; fig:abt-burette-balance -->
-<metadata id="m3-figure">{"name": "a1-05-burette-and-balance", "source": "figs/A1/a1-05-burette-and-balance.py", "function": "two_ways", "labels": ["fig:abt-burette-balance"], "sha256": "4cf9d74cfaaa8e85ff0ad8b2980388300a88136165630666d3c0eac903cc66b7", "kind": "apparatus", "sidecar": "4396adbb10e7c491003d2f68f514c1c4cc19c136319bc8d29071d544064e59e6", "alt": "Left: a burette over a flask, with the readings 0.35 and 25.12 mL, so 24.77 mL. Right: a bottle with a dropper on a balance, with the readings 81.46 g before and 56.64 g after, so 24.82 g."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-burette-and-balance", "source": "figs/A1/a1-05-burette-and-balance.py", "function": "two_ways", "labels": ["fig:abt-burette-balance"], "sha256": "4cf9d74cfaaa8e85ff0ad8b2980388300a88136165630666d3c0eac903cc66b7", "kind": "apparatus", "sidecar": "c95dd2dbcac0872cc6d91df73c6d98d174800758c9908ec5cfa6d7cd3ebb394f", "alt": "Left: a burette over a flask, with the readings 0.35 and 25.12 mL, so 24.77 mL. Right: a bottle with a dropper on a balance, with the readings 81.46 g before and 56.64 g after, so 24.82 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

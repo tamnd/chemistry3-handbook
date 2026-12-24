@@ -28,7 +28,7 @@ The question "which way does the reaction go?" is now a question about a road. I
 
 The ground is the Gibbs energy of all that is in the cylinder. We write $G_\mathrm{sys}$ for it, in kilojoule, so that nobody takes it for a value per mole. Chapter 7 has the equation for its change when amounts change.
 
-::: derivation der:ext-slope (The slope of the Gibbs energy along a reaction) {lean="none: the change of G with the amounts, put on one road"}
+::: derivation der:ext-slope (The slope of the Gibbs energy along a reaction)
 The system is closed, and its temperature and pressure are constant. One reaction can happen in it. The only work is that of the pressure.
 
 *Step 1.* Begin with @eq:pot-dg. Because $\mathrm{d}T = 0$ and $\mathrm{d}p = 0$, only the terms with the amounts stay:
@@ -44,6 +44,10 @@ $$ \mathrm{d}G_\mathrm{sys} = \Bigl(\sum_\mathrm{B}\nu_\mathrm{B}\,\mu_\mathrm{B
 $$ \Delta G = \left(\frac{\partial G_\mathrm{sys}}{\partial \xi}\right)_{T,p} = \sum_\mathrm{B}\nu_\mathrm{B}\,\mu_\mathrm{B}. $$ {#eq:ext-slope}
 
 *Step 5.* A closed system at constant temperature and pressure can only lower its $G$ by itself (Chapter 6). So $\Delta G\,\mathrm{d}\xi < 0$ for each step that happens. Where $\Delta G$ is negative, $\mathrm{d}\xi$ is positive and the reaction goes to the right. Where $\Delta G$ is positive, it goes to the left. Where $\Delta G$ is zero, no small step in either direction lowers $G_\mathrm{sys}$.
+:::
+
+::: lean der:ext-slope
+**A computer checked this.** Lean checked @eq:ext-slope for a mixture of ideal gases, with any number of substances, where no gas is used up. Its prices change along the road, and Lean found that all these changes together add nothing. For other mixtures it checked nothing. There the slope stands on @eq:pot-dg, as in step 1.
 :::
 
 For our reaction the sum has four terms:
@@ -65,8 +69,8 @@ Chapter 7 had two rooms and one substance. Matter went to the room with the lowe
 What are the prices? For each gas we have $\mu_\mathrm{B} = \mu^\circ_\mathrm{B} + RT\ln(p_\mathrm{B}/p^\circ)$. The starts $\mu^\circ_\mathrm{B}$ need a common zero. The tables put it at the elements: carbon as graphite, $\ce{H2}$ and $\ce{O2}$ at 1 bar, all at the temperature in question. With this choice $\mu^\circ_\mathrm{B}$ is the Gibbs energy of formation. At 1000 K the JANAF tables have −200.275 kJ/mol for $\ce{CO}$, −192.590 for steam and −395.886 for $\ce{CO2}$. Hydrogen is an element and has zero [@janaf1998].
 
 At the point $\xi = \qty{0.1}{mol}$, the cylinder holds 0.9 mol each of the reactants and 0.1 mol each of the products, 2 mol in all. So the partial pressures are 0.45 and 0.05 bar. With $RT = \qty{8.314}{kJ/mol}$ at 1000 K,
-$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -200.275 - 192.590 + 2 \times 8.314 \times \ln 0.45 = \qty{-406.1}{kJ/mol}, $$
-$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -395.886 + 0 + 2 \times 8.314 \times \ln 0.05 = \qty{-445.7}{kJ/mol}. $$
+$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -\qty{200.275}{} - \qty{192.590}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.45}{} = \qty{-406.1}{kJ/mol}, $$
+$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -\qty{395.886}{} + 0 + 2 \times \qty{8.314}{} \times \ln \qty{0.05}{} = \qty{-445.7}{kJ/mol}. $$
 The products are cheaper by 39.6 kJ/mol. So here $\Delta G = \qty{-39.6}{kJ/mol}$, and the reaction goes to the right.
 
 What happens to the two prices further along the road? @fig:ext-two-potentials-meet follows them to the other end.
@@ -83,8 +87,8 @@ Come from the other end, with pure $\ce{CO2}$ and $\ce{H2}$, and you walk the sa
 A gas at 1000 K has $\ce{CO}$ and steam at 0.1 bar each, and $\ce{CO2}$ and hydrogen at 0.4 bar each. The system is this gas in a closed cylinder with a catalyst, and @eq:ext-shift can run in it. Which way does it go?
 
 The prices of the two sides are
-$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -392.865 + 2 \times 8.314 \times \ln 0.1 = \qty{-431.2}{kJ/mol}, $$
-$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -395.886 + 2 \times 8.314 \times \ln 0.4 = \qty{-411.1}{kJ/mol}. $$
+$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -\qty{392.865}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.1}{} = \qty{-431.2}{kJ/mol}, $$
+$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -\qty{395.886}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.4}{} = \qty{-411.1}{kJ/mol}. $$
 So $\Delta G = -411.1 - (-431.2) = \qty{+20.0}{kJ/mol}$. It is positive, and the reaction as written goes to the left: $\ce{CO2}$ and hydrogen turn back into $\ce{CO}$ and steam.
 
 *Second way.* Turn the equation around, and ask again. For $\ce{CO2 + H2 <=> CO + H2O}$ all stoichiometric numbers change their sign, so $\Delta G = \qty{-20.0}{kJ/mol}$, and this reaction goes to the right. It is the same event under another name. $\Delta G$ belongs to an equation, and you must say which one.
