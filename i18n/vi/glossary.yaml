@@ -6028,3 +6028,13 @@ entries:
     home: I1
     source: choice of this project
     note: "algae that grow so fast that the water turns green. No textbook was opened for this term yet"
+  - en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+    home: I1
+    source: choice of this project
+    note: "the number 1/137.036, by which the speed of the innermost electron grows with each proton. No textbook was opened for this term yet"
+  - en: food chain
+    vi: chuỗi thức ăn
+    home: I1
+    source: choice of this project
+    note: "who eats whom, from tiny plants to a large fish. No textbook was opened for this term yet"
