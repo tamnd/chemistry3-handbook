@@ -123,7 +123,7 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 2. The pesticide lies on the wall of the pore. The nitrate ions stay in the water in the middle, each with its coat of water molecules.
 3. In octanol there is a thousand times more of it in each litre than in water. An ion does not go into a phase by itself. It must take an ion of the other charge along, so the number depends on the partner.
 4. "The filter takes out what lies down on carbon, and nitrate does not. You have to measure nitrate, because nobody can smell it."
-5. The office for health or the people who control their well. A baby below six months is the one for whom the limit was made. And boiling does not help here.
+5. The office for health or the people who control their well. A baby below six months is the one for whom the limit was made. And boiling does not help here. Until the answer is there, the baby gets other water.
 :::
 
 ::: answer exr:tap-white-water
@@ -135,7 +135,7 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 2. First glass: clear water below, white above. Second glass: a thin clear layer on top, cloudy below.
 3. $v = 1000 \times 9.81 \times (5.0\times 10^{-5})^2/(18\times 1.0\times 10^{-3}) = 1.4\times 10^{-3}$ m/s. For 10 cm it needs 73 s.
 4. $v = 6.5\times 10^{-6}$ m/s. In an hour it sinks 2.4 cm, and for 10 cm it needs more than four hours.
-5. In the second one. Air in the water does no harm, and it leaves. Grains must have come from somewhere.
+5. In the second one. Air in the water does no harm, and it leaves. Grains must have come from somewhere. Until the works has answered, nobody drinks this glass.
 :::
 
 ::: answer exr:tap-last-house
