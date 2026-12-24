@@ -12,7 +12,7 @@ def shut(c, x, y, s=0.26):
 
 
 @figure("t1-10-closed-exchanger", size=(FULL, H), kind="drawing",
-        alt="Left: a heat exchanger. Heat comes in from below, a cold liquid flows through and carries it away. The small graph under it shows a flat temperature. Right: the same exchanger with a closed valve at each end of the cold side. Heat still comes in and no arrow leads out. The small graph shows a temperature that climbs out of the picture.")
+        alt="Left: a heat exchanger. Heat comes in from below, a cold liquid flows in and out again and carries it away. The small graph under it shows a flat temperature. Right: the same exchanger with a closed valve at each end of the cold side. Heat still comes in and no arrow leads out. The small graph shows a temperature that climbs out of the picture.")
 def way(c):
     page(c, FULL, H)
     for k, title in enumerate(("in is out", "in, and no way out")):
@@ -22,8 +22,9 @@ def way(c):
         words(c, x + 3.25, 6.6, "cold liquid" if k == 0 else "liquid, closed in")
         if k == 0:
             arrow(c, [(x + 0.3, 6.6), (x + 1.65, 6.6)], "mass", WATER)
-            arrow(c, [(x + 4.8, 6.6), (x + 6.2, 6.6)], "energy")
-            words(c, x + 5.6, 7.15, "heat out", colour=ENERGY)
+            arrow(c, [(x + 4.85, 6.95), (x + 6.2, 6.95)], "mass", WATER)
+            arrow(c, [(x + 4.85, 6.3), (x + 6.2, 6.3)], "energy")
+            words(c, x + 5.55, 5.8, "heat out", colour=ENERGY)
         else:
             for x0, x1, xv in ((0.4, 1.7, 1.05), (4.8, 6.1, 5.45)):
                 c.segment((x + x0, 6.6), (x + x1, 6.6), width=1.4)

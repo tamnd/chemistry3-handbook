@@ -89,7 +89,7 @@ more carbon dioxide than the air outside. That is 1800 ppm. With about 420 ppm o
 *What if the room were twice as large?* Then the end is the *same*: 1800 ppm more than outside. Only the way there takes twice as long. The volume says when. The flow of fresh air says where.
 :::
 
-Read the last lines once more. Many people believe that a large room needs no window. For a meeting of one hour they are nearly right. For a night they are wrong.
+Read the last lines once more. "The room is large, so it needs no window." For a meeting of one hour this is nearly right. For a night it is wrong.
 
 ## The same question for a lake and for the air {#sec:tim-lakes}
 
@@ -100,8 +100,8 @@ Content, flow and mean time for five boxes. The scale at the bottom has a factor
 :::
 
 - *Your own body.* Adults between 18 and 40 years exchange about a tenth of their water in one day. This is a mean of measurements with heavy water on many people [@yamada2022]. So a molecule of water stays with you for about ten days.
-- *The air of the Earth* loses 505 000 km³ of water as rain and snow in a year, and a drop stays in it for 9 days on average [@wikipediawatercycle2026]. Turn the question round, and you get the content: $505\,000 \times 9/365 = 12\,500$ km³. What evaporates today falls as rain next week.
-- *Lake Erie* has a volume of 484 km³ and a mean time of 2.6 years. *Lake Superior* has 12 100 km³ and needs 191 years [@epagreatlakes2026].
+- *The air of the Earth* loses 505,000 km³ of water as rain and snow in a year, and a drop stays in it for 9 days on average [@wikipediawatercycle2026]. Turn the question round, and you get the content: $505{,}000 \times 9/365 = 12{,}500$ km³. What evaporates today falls as rain next week.
+- *Lake Erie* has a volume of 484 km³ and a mean time of 2.6 years. *Lake Superior* has 12,100 km³ and needs 191 years [@epagreatlakes2026].
 
 What does this mean for a lake that has been polluted, once the pollution has stopped? If the lake were stirred well, and if the dirt left only with the river, then a tenth of it would remain after 2.3 mean times. For Lake Erie this is 6 years. For Lake Superior it is 440 years. The second sentence is a reason to be careful *before* something runs in. It is also a model with two big "ifs". Real dirt sinks to the ground, is eaten or evaporates.
 

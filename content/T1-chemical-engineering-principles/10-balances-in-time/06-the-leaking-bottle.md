@@ -93,7 +93,7 @@ The levels of our model against the stream. These are calculated points and not 
 These are the causes that we expect. No reader has sent a result yet.
 
 - **The level never stands still.** The stream is not steady. Somewhere in the house another tap is open, or the washing machine runs. Measure the stream before and after, and write both down.
-- **The bottle runs over.** Take a thinner stream. If the holes let less than 3 mL/s through with a full bottle, the adult makes them a little wider with the same pin, with the bottle empty, dry and on the board.
+- **The bottle runs over.** Take a thinner stream. If the holes let less than 3 mL/s through with a full bottle, the adult makes them a little wider with the same pin, with the bottle empty, dry and on the board. The glasses are on as before, and the pin is counted again.
 - **One of the holes only drips.** There is a rag of plastic or an air bubble in it. Then it is a lab with three holes. This is no fault. You only have another $k$.
 
 ## Change one thing

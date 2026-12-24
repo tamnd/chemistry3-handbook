@@ -74,7 +74,7 @@ How sure is the 0.92? With 420 ppm for outside it is $2/\ln(426/66) = 1.07$ h, a
 
 ## What the data can say, and what they cannot
 
-They can say that the room had two *different* mean times in the same week. This is a finding. A single evening would have given you one number, and you would have written it down as "the" mean time of the office.
+They can say that the room had two *different* mean times within five days. This is a finding. A single evening would have given you one number, and you would have written it down as "the" mean time of the office.
 
 They cannot say *why*. The page of the set says nothing about doors, windows, a fan or the size of the room. Perhaps a door stood open on some evenings. Perhaps there was wind. We do not know, and nobody can find it in this table. If you ever measure something yourself, write down such things too, even if they look unimportant on the day. Nobody can add them ten years later.
 

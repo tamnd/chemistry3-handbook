@@ -6,7 +6,7 @@ H = 2.7
 
 
 @figure("t1-10-tower-in-the-account", size=(FULL, H), kind="drawing",
-        alt="A high narrow tower with a dotted line round it. An arrow goes in at the left with a meter that shows 132.5 cubic metres an hour. The way out at the foot has a meter that shows zero. Beside the tower stands a frame with the sum: 132.5 minus 0 is 132.5 cubic metres more in each hour. Under it: no screen showed this line.")
+        alt="A high narrow tower with a dotted line round it. An arrow goes in at the left with a meter that shows 132.5 cubic metres an hour. The way out at the foot has a meter that shows 27, and beside it stands that the truth is zero. Beside the tower stands a frame with two sums. With the closed valve 132.5 minus 0 is 132.5 cubic metres more in each hour. With the wrong meter 132.5 minus 27 is still 105.5. Under them: no screen showed the difference.")
 def way(c):
     page(c, FULL, H)
     rect(c, 5.2, 0.7, 6.1, 4.2, colour=None, fill=PALE)
@@ -21,10 +21,13 @@ def way(c):
     words(c, 2.6, 3.7, ["in", "132.5 m³/h"], colour=IN)
     c.circle((7.2, 1.0), 0.4, width=1.2, fill="white", color=OUT)
     words(c, 7.2, 1.0, "F", colour=OUT)
-    words(c, 8.3, 1.0, "out: 0 m³/h", pos="right", colour=OUT)
-    panel(c, 7.3, 2.7, 13.2, 5.6)
-    words(c, 10.25, 4.95, "132.5 − 0 = 132.5")
-    words(c, 10.25, 4.4, "m³ more in each hour", colour=WATER)
-    words(c, 10.25, 3.35, "No screen showed this line.", colour=GREY)
+    words(c, 8.3, 1.0, "the meter: 27 m³/h, the truth: 0", pos="right", colour=OUT)
+    panel(c, 7.3, 2.5, 13.2, 6.2)
+    words(c, 10.25, 5.65, "more in each hour, m³", colour=WATER)
+    words(c, 7.6, 4.95, "closed valve", pos="right")
+    words(c, 12.9, 4.95, "132.5 − 0 = 132.5", pos="left")
+    words(c, 7.6, 4.2, "wrong meter", pos="right")
+    words(c, 12.9, 4.2, "132.5 − 27 = 105.5", pos="left")
+    words(c, 10.25, 3.1, "No screen showed the difference.", colour=GREY)
     words(c, 2.3, 5.9, "the line of the account", colour=LINE)
     c.segment((4.05, 5.75), (4.7, 5.4), color=LINE, width=0.7)

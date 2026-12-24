@@ -7,7 +7,7 @@ In each box, stop after the question and answer it before you read on.
 ::: misconception mis:tim-level-follows-flow (The level does not follow the inflow)
 The inflow of a tank gets smaller the whole afternoon. What does the level do?
 
-You cannot say. If the inflow is still above the outflow, the level rises, only more slowly (@fig:tim-error-level-copies-flow). Most people draw the level as a copy of the inflow: flow down, level down. In a study with 173 students of two famous universities only 44 percent found the moment at which most people were in a shop, although nearly all could read the flows [@cronin2009]. The content does not follow the *flow*. It follows the *difference* of the flows, and it is its sum over time (@sec:tim-two-flows).
+You cannot say. If the inflow is still above the outflow, the level rises, only more slowly (@fig:tim-error-level-copies-flow). Many people draw the level as a copy of the inflow: flow down, level down. In a study with 173 students of two famous universities only 44 percent found the moment at which most people were in a shop, although nearly all could read the flows [@cronin2009]. The content does not follow the *flow*. It follows the *difference* of the flows, and it is its sum over time (@sec:tim-two-flows).
 :::
 
 ::: figure fig:tim-error-level-copies-flow {fig=t1-10-error-level-copies-flow width=1}

@@ -96,14 +96,14 @@ so 10.7 percent.
 $$ \mathrm{e}^{-2} = 0.135 , $$
 so 13.5 percent.
 
-The buckets win, with the same water. Why? When you take a bucket out, no new water is in it yet. In the flow some new water leaves at once.
+The buckets win, with the same water. Why? The first bucket that you take out has no new water in it. In the flow some new water leaves at once.
 
 *And a check.* Take smaller and smaller steps, for example 100 times 2 L: $0.98^{100} = 0.133$. So the steps go over into the flow, as they should.
 :::
 
 You have met the first way before. In Chapter 5 a loop throws a fifth of its water away in each round, and then the old salt gets less in just this way. The loop and the tank are cousins.
 
-And what if you could empty the tank completely before you fill it again? Then one filling would do nearly all. A dishwasher does it like this, and so does a person who rinses a glass three times with little water and not once with much. Stirring is good for reactions and bad for washing.
+And what if you could empty the tank completely before you fill it again? Then one filling would do nearly all. A dishwasher does it like this, and so does a person who rinses a glass three times with little water and not once with much. When you want to wash something out, a stirrer does not help you.
 
 ## When the stirrer does not reach everywhere {#sec:tim-dead-corner}
 

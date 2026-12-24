@@ -4,9 +4,9 @@ from _t1_10 import FULL, GREY, WATER, dot, figure, math, page, words
 
 H = 3.2
 HOUR = 1 / 24                                                                 # all in days
-ROWS = (("a small room, air", "50 m³", "30 m³/h", 50 / 30 * HOUR, "1.7 hours"), ("the air of the Earth, water", "12 500 km³", "505 000 km³/year", 9, "9 days"),
+ROWS = (("a small room, air", "50 m³", "30 m³/h", 50 / 30 * HOUR, "1.7 hours"), ("the air of the Earth, water", "12,500 km³", "505,000 km³/year", 9, "9 days"),
         ("your body, water", "all of it", "a tenth a day", 10, "10 days"), ("Lake Erie", "484 km³", "186 km³/year", 2.6 * 365.25, "2.6 years"),
-        ("Lake Superior", "12 100 km³", "63 km³/year", 191 * 365.25, "191 years"))
+        ("Lake Superior", "12,100 km³", "63 km³/year", 191 * 365.25, "191 years"))
 assert round(484 / 186, 1) == 2.6 and abs(12100 / 63 - 191) < 1.5 and abs(505000 * 9 / 365 - 12500) < 60
 
 
@@ -26,7 +26,7 @@ def way(c):
         y = 6.75 - 1.05 * k
         words(c, 0.15, y, name if len(name) < 20 else [name.split(", ")[0] + ",", name.split(", ")[1]], pos="right")
         words(c, 4.35, y, content)
-        words(c, 6.55, y, flow if not flow.startswith("505") else ["505 000", "km³/year"])
+        words(c, 6.55, y, flow if not flow.startswith("505") else ["505,000", "km³/year"])
         c.segment((x0, y), (x1, y), color="light", width=0.7)
         dot(c, (place(days), y), WATER, 0.13)
         words(c, place(days), y + 0.36, says, colour=WATER)

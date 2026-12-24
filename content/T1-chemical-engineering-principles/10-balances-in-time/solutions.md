@@ -86,7 +86,7 @@ title: Answers
 :::
 
 ::: solution exr:tim-lakes
-*(a)* Content over mean time: $12\,100/191 = 63$ km³ and $484/2.6 = 186$ km³ in a year.
+*(a)* Content over mean time: $12{,}100/191 = 63$ km³ and $484/2.6 = 186$ km³ in a year.
 
 *(b)* The lakes hang on one chain, and Lake Erie comes near its end. The water of Lake Superior runs through it, too, together with that of the lakes between them.
 
@@ -202,7 +202,7 @@ title: Answers
 :::
 
 ::: answer exr:tim-air-the-class
-*(a)* After 15 min. *(b)* It ends at 920 ppm, and it is at 1000 after 35 min. *(c)* After 10 min. *(d)* For example: "Everybody out, all windows open, a quarter of an hour."
+*(a)* After 15 min. *(b)* It ends at 920 ppm, and it is at 1000 after 35 min. *(c)* After 10 min. *(d)* For example: "Everybody out. The teacher opens all the windows for a quarter of an hour."
 :::
 
 ::: solution exr:tim-air-the-class
@@ -226,7 +226,7 @@ title: Answers
 
 *(d)* The distance to the end is 1.0 m at first. After 7 days it is $\mathrm{e}^{-7/5.8} = 0.30$ m. So the lake stands at 1.3 m.
 
-*(e)* The storm brings 8.0 m³/s more for 10 800 s, 86 000 m³ in all. On 2.0 km² this is a layer of 4.3 cm, and then 0.17 m³/s more run over the sill. That is 2 percent of 8.0. A lake makes a wild river quiet. You see here why people build basins before a town.
+*(e)* The storm brings 8.0 m³/s more for 10,800 s, 86,000 m³ in all. On 2.0 km² this is a layer of 4.3 cm, and then 0.17 m³/s more run over the sill. That is 2 percent of 8.0. A lake makes a wild river quiet. You see here why people build basins before a town.
 :::
 
 ## Three stars
@@ -282,7 +282,7 @@ About 3 hours, with a factor of two or three to both sides.
 ::: solution exr:tim-window-a-hand-open
 *(a)* $70 \times 2.5 = 175$ m³. The gap is about 0.10 m wide and 1.2 m high, so 0.12 m².
 
-*(b)* Half of it, 0.06 m², is for the way in. We take 0.25 m/s. It is enough to bend the flame of a candle a little, and not enough to blow it out.
+*(b)* Half of it, 0.06 m², is for the way in. We take 0.25 m/s. Such a slow stream moves a light curtain a little, and you hardly feel it on your skin.
 
 *(c)* $0.06 \times 0.25 = 0.015$ m³/s, so 54 m³/h. $\tau = 175/54 = 3.2$ h.
 

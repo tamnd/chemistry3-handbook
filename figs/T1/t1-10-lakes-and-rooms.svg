@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure t1-10-lakes-and-rooms from figs/T1/t1-10-lakes-and-rooms.py, function way; fig:tim-lakes-and-rooms -->
-<metadata id="m3-figure">{"name": "t1-10-lakes-and-rooms", "source": "figs/T1/t1-10-lakes-and-rooms.py", "function": "way", "labels": ["fig:tim-lakes-and-rooms"], "sha256": "44fbd16d762951d0c9ac0b6f567b0edaf0a3b17b7d4d43bfcbf8227251921be2", "kind": "graph", "alt": "Five rows with content, flow and mean time, and a dot for the mean time on a logarithmic scale from one hour to a thousand years. The air of a small room: 50 cubic metres, 30 an hour, 1.7 hours. The water in the air of the Earth: 12500 cubic kilometres, 505000 a year, 9 days. The water of your body: a tenth a day, 10 days. Lake Erie: 484 cubic kilometres, 186 a year, 2.6 years. Lake Superior: 12100 cubic kilometres, 63 a year, 191 years."}</metadata>
+<metadata id="m3-figure">{"name": "t1-10-lakes-and-rooms", "source": "figs/T1/t1-10-lakes-and-rooms.py", "function": "way", "labels": ["fig:tim-lakes-and-rooms"], "sha256": "c5f5e2294389d65031364af051d65783e48102e30116a4e08c47107be1efc99c", "kind": "graph", "alt": "Five rows with content, flow and mean time, and a dot for the mean time on a logarithmic scale from one hour to a thousand years. The air of a small room: 50 cubic metres, 30 an hour, 1.7 hours. The water in the air of the Earth: 12500 cubic kilometres, 505000 a year, 9 days. The water of your body: a tenth a day, 10 days. Lake Erie: 484 cubic kilometres, 186 a year, 2.6 years. Lake Superior: 12100 cubic kilometres, 63 a year, 191 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,28 +262,26 @@
 <use xlink:href="#glyph-0-12" x="28.138" y="76.431"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="101.206" y="70.998"/>
-<use xlink:href="#glyph-0-26" x="105.369" y="70.998"/>
+<use xlink:href="#glyph-0-20" x="101.34" y="70.998"/>
+<use xlink:href="#glyph-0-26" x="105.503" y="70.998"/>
+<use xlink:href="#glyph-0-13" x="109.665" y="70.998"/>
+<use xlink:href="#glyph-0-14" x="111.635" y="70.998"/>
+<use xlink:href="#glyph-0-15" x="115.798" y="70.998"/>
+<use xlink:href="#glyph-0-15" x="119.96" y="70.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="111.769" y="70.998"/>
-<use xlink:href="#glyph-0-15" x="115.932" y="70.998"/>
-<use xlink:href="#glyph-0-15" x="120.094" y="70.998"/>
+<use xlink:href="#glyph-0-27" x="126.361" y="70.998"/>
+<use xlink:href="#glyph-0-7" x="130.944" y="70.998"/>
+<use xlink:href="#glyph-0-16" x="138.016" y="70.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-27" x="126.495" y="70.998"/>
-<use xlink:href="#glyph-0-7" x="131.079" y="70.998"/>
-<use xlink:href="#glyph-0-16" x="138.151" y="70.998"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="167.388" y="65.536"/>
-<use xlink:href="#glyph-0-15" x="171.55" y="65.536"/>
-<use xlink:href="#glyph-0-14" x="175.713" y="65.536"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="182.114" y="65.536"/>
-<use xlink:href="#glyph-0-15" x="186.276" y="65.536"/>
-<use xlink:href="#glyph-0-15" x="190.439" y="65.536"/>
+<use xlink:href="#glyph-0-14" x="167.522" y="65.536"/>
+<use xlink:href="#glyph-0-15" x="171.685" y="65.536"/>
+<use xlink:href="#glyph-0-14" x="175.847" y="65.536"/>
+<use xlink:href="#glyph-0-13" x="180.01" y="65.536"/>
+<use xlink:href="#glyph-0-15" x="181.979" y="65.536"/>
+<use xlink:href="#glyph-0-15" x="186.142" y="65.536"/>
+<use xlink:href="#glyph-0-15" x="190.305" y="65.536"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-27" x="164.366" y="76.431"/>
@@ -449,18 +447,17 @@
 <use xlink:href="#glyph-0-12" x="58.243" y="156.807"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="101.206" y="156.807"/>
-<use xlink:href="#glyph-0-26" x="105.369" y="156.807"/>
+<use xlink:href="#glyph-0-20" x="101.34" y="156.807"/>
+<use xlink:href="#glyph-0-26" x="105.503" y="156.807"/>
+<use xlink:href="#glyph-0-13" x="109.665" y="156.807"/>
+<use xlink:href="#glyph-0-20" x="111.635" y="156.807"/>
+<use xlink:href="#glyph-0-15" x="115.798" y="156.807"/>
+<use xlink:href="#glyph-0-15" x="119.96" y="156.807"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="111.769" y="156.807"/>
-<use xlink:href="#glyph-0-15" x="115.932" y="156.807"/>
-<use xlink:href="#glyph-0-15" x="120.094" y="156.807"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-27" x="126.495" y="156.807"/>
-<use xlink:href="#glyph-0-7" x="131.079" y="156.807"/>
-<use xlink:href="#glyph-0-16" x="138.151" y="156.807"/>
+<use xlink:href="#glyph-0-27" x="126.361" y="156.807"/>
+<use xlink:href="#glyph-0-7" x="130.944" y="156.807"/>
+<use xlink:href="#glyph-0-16" x="138.016" y="156.807"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-35" x="159.085" y="156.807"/>

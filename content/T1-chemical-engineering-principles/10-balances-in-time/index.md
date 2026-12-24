@@ -6,11 +6,11 @@ title: Balances in Time
 Two gauges. One shows what goes into a tower and the other one what goes out. There is an empty place between them.
 :::
 
-On a morning in March 2005 a tower in a refinery in Texas City is filled. The pump brings 132 m³ of liquid in each hour. The tower is as high as a house with seventeen floors, and it is meant to have liquid only at its foot. For three hours the pump runs, and for three hours nothing leaves the tower. The people in the control room can see the flow in on one screen and the flow out on another one [@csbtexascity2007].
+On a morning in March 2005 a tower in a refinery in Texas City is filled. The pump brings 132 m³ of liquid in each hour. The tower is as high as a house with seventeen floors, and it is meant to have liquid only at its foot. For three hours the pump runs. The way out is shut, and for three hours probably nothing leaves the tower. The people in the control room can see the flow in on one screen and the flow out on another one. The second gauge is wrong: it shows 27 m³ in each hour, although the valve is closed [@csbtexascity2007].
 
-Look at @fig:tim-opening-missing-number. Which number is missing? You have both flows. You know that one of them is zero. Is that not enough?
+Look at @fig:tim-opening-missing-number. Which number is missing? You have both flows, and one of them is not even right. Can that be enough?
 
-It is enough. That is the bitter part of the story. Everything that you need stands on the two gauges, but somebody has to do the sum. No screen did it on that morning. Section 10.1 tells you how it ended, and you will do the sum yourself in five lines.
+It is enough. That is the bitter part of the story. Take the 27 of the gauge or the zero of the closed valve: both times far more goes in than comes out. But somebody has to do the sum. No screen did it on that morning. Section 10.1 tells you how it ended, and you will do the sum yourself in five lines.
 
 ::: figure fig:tim-three-views-tank {fig=t1-10-three-views-tank width=1}
 A tank with salt water, into which clean water flows. What you see, what is in a drop, and what the curve says.
@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A box is steady. 5 kg go in in each minute. How much is stored in an hour?
+1. A box is steady. Each minute 5 kg go in. How much is stored in an hour?
 2. How much is $\mathrm{e}^{-1}$, and how much is $\mathrm{e}^{-3}$? Two digits are enough.
 3. A quantity $y$ obeys $\mathrm{d}y/\mathrm{d}t = -ky$. What does its curve look like?
 

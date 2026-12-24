@@ -134,11 +134,11 @@ For @exr:tim-car-park. Nobody has counted at the gate. Only the content is known
 :::
 
 ::: exercise exr:tim-air-the-class {level=2 kind=computation}
-A classroom has 180 m³ and 2400 ppm of carbon dioxide after a lesson. Outside there are 420 ppm. With all windows open 900 m³ of fresh air come in in each hour.
+A classroom has 180 m³ and 2400 ppm of carbon dioxide after a lesson. Outside there are 420 ppm. An adult opens all the windows, and nobody leans out. Now 900 m³ of fresh air come in each hour.
 
 - *(a)* The class goes out. When is the air at 1000 ppm?
 - *(b)* The class stays in and breathes out 0.45 m³ in an hour. Where does the curve end now, and when is it at 1000 ppm?
-- *(c)* There is a wind, and 1800 m³ come in in each hour. How long does it take with the class inside?
+- *(c)* There is a wind, and each hour 1800 m³ come in. How long does it take with the class inside?
 - *(d)* Write one sentence for the door of the classroom. It needs no formula.
 :::
 
@@ -178,7 +178,7 @@ In @sec:tim-two-flows the area between the flows was the water that is stored.
 A flat has 70 m² and no fan. It is winter, and one window stands open by the width of a hand. *How long does it take until the air of the flat has changed once?* Estimate it.
 
 - *(a)* Estimate the volume of the flat, and the open area of the window.
-- *(b)* Air has to go in *and* out through the same gap. How fast does it move there? Think of a candle or a curtain.
+- *(b)* Air has to go in *and* out through the same gap. How fast does it move there? Think of a curtain that moves a little.
 - *(c)* What is the mean time?
 - *(d)* Two people live there and breathe out 0.018 m³ of carbon dioxide each in an hour. Where does the air come to rest?
 - *(e)* The window is opened wide instead. What is your new mean time?

@@ -49,7 +49,7 @@ After 17.5 minutes it is at 52 °C, after 35 minutes at 63 °C and after an hour
 Now put a lid on this pot *in the sum*, and let it lose only 3 W for each degree. The end moves to $20 + 300/3 = 120$ °C. The water never gets to 120 °C. But the curve *aims* there, and on its way it goes through 100 °C, after 56 minutes. Then the water boils. The lid has not brought any heat. It has moved the end.
 
 ::: remark rem:tim-real-pot (How honest is this pot?)
-Not completely. A real open pot loses heat mostly because water evaporates, and near 100 °C far more evaporates than at 50 °C (Chapter 6). So the 6 W/K are not constant, and the real pot stays even further below the straight sum. The *question* stays the same: draw the heat that comes in, draw the heat that goes out against the temperature, and look for the crossing.
+Not completely. A real open pot loses heat mostly because water evaporates, and near 100 °C far more evaporates than at 50 °C (Chapter 6). So the 6 W/K are not constant. Near 100 °C the loss grows faster than our straight line. The *question* stays the same: draw the heat that comes in, draw the heat that goes out against the temperature, and look for the crossing.
 :::
 
 ## A house in a winter night {#sec:tim-house}
@@ -61,7 +61,7 @@ Take a house that loses 0.2 kW for each degree. Outside it is 0 °C. If its heat
 
 *If the heating stays on:* to hold 20 °C the house needs $0.2 \times 20 = 4$ kW, always.
 
-*If it is off for 8 hours:* the temperature falls to $20 \times \mathrm{e}^{-8/50} = 17.0$ °C. That is less than most people expect.
+*If it is off for 8 hours:* the temperature falls to $20 \times \mathrm{e}^{-8/50} = 17.0$ °C. In eight hours it has lost only 3 degrees.
 
 *In the morning* the heating gives 8 kW, all it can. At rest that would be 40 °C inside. So the house is on its way from 17 to 40 °C, and it passes 20 °C after
 $$ \qty{50}{h} \times \ln\frac{40-17.0}{40-20} = \qty{6.9}{h} . $$
@@ -93,7 +93,7 @@ Chapter 5 has many boxes in a row, and the content of the first one must be righ
 What comes out behind the first, the second and the third tank. The grey curve belongs to one single tank with the same total volume.
 :::
 
-Two things can be seen in @fig:tim-start-of-a-plant. The last tank does nothing at all for the first ten minutes, although everything is in order. If you turn a valve and see no effect, the reason can be simple: it is still on its way. A person who then turns the valve once more has done it twice. Volume T8 builds controllers, and they can make just this mistake.
+Two things can be seen in @fig:tim-start-of-a-plant. The last tank does almost nothing for the first ten minutes, although everything is in order. If you turn a valve and see no effect, the reason can be simple: it is still on its way. A person who then turns the valve once more has done it twice. Volume T8 builds controllers, and they can make just this mistake.
 
 And three small tanks are ready after 126 min, one large tank with the same volume only after 180. You have seen this with the buckets: steps wash better than one stirred box.
 

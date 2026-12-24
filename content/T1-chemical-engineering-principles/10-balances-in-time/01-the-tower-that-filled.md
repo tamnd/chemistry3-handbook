@@ -2,7 +2,7 @@
 title: The tower that filled
 ---
 
-A bank account does not care how rich you are. When more comes in than goes out, it grows. When less comes in, it shrinks. Nobody finds this hard with money. With water in a tub, many people do find it hard, and soon you will see how many.
+A bank account does not care how rich you are. When more comes in than goes out, it grows. When less comes in, it shrinks. A tub of water does the same. That sounds easy, and still many people get it wrong. Soon you will see how many.
 
 ::: figure fig:tim-look-here-first {fig=t1-10-look-here-first width=1}
 Look here first. One arrow in, one arrow out, and a line round the water. What the two arrows do not cancel is what moves the level.
@@ -62,25 +62,27 @@ You set the two flows of the first and the second half of an hour, and the conte
 
 Now you can do the sum that nobody did on 23 March 2005. All the numbers of this story are from the report of the office that studied the accident [@csbtexascity2007].
 
-The tower parts a mixture of light and less light oils, a bit like light petrol. It is a pipe that stands upright, 3.8 m wide and 52 m high. For some weeks it had been out of use, and on this morning it is started again. At 9:51 liquid begins to flow in. The way out is a valve at the foot. It is closed.
+The tower parts a mixture of light and less light oils, a bit like light petrol. It is a pipe that stands upright, 3.8 m wide and 52 m high. For some weeks it had been out of use, and on this morning it is started again. At 9:51 liquid begins to flow in. The way out is a valve at the foot. It is closed. The gauge at this valve still shows a flow of 4100 barrels a day. The operator knows that the valve is shut, and the office concludes that probably nothing flowed.
 
 The people in the control room have a gauge for the level. But it can see only the lowest part of the tower, up to about 2.7 m. For all that is above it is blind. Through the whole morning it shows a number a little below its upper end, and the number even falls a little. So it looks as if all is well.
 
 ::: example ex:tim-tower (How full is the tower?)
-*What we know.* The flow in is 20 000 barrels a day. A barrel of oil is 0.159 m³. The liquid stands 4.1 m high at 9:51. Nothing goes out until 12:59.
+*What we know.* The flow in is 20,000 barrels a day. A barrel of oil is 0.159 m³. The liquid stands 4.1 m high at 9:51. We take it that nothing goes out until 12:59.
 
 *The flow in:*
-$$ \dot V = \frac{20\,000 \times \qty{0.159}{m^3}}{\qty{24}{h}} = \qty{132.5}{m^3/h} . $$
+$$ \dot V = \frac{20{,}000 \times \qty{0.159}{m^3}}{\qty{24}{h}} = \qty{132.5}{m^3/h} . $$
 
 *The tower* has the area $\frac{\pi}{4} \times (\qty{3.81}{m})^2 = \qty{11.4}{m^2}$. So the level rises by
 $$ \frac{\mathrm{d}h}{\mathrm{d}t} = \frac{\qty{132.5}{m^3/h}}{\qty{11.4}{m^2}} = \qty{11.6}{m/h} , $$
 because out is zero.
 
-*At 11:16,* after 1.42 hours, it stands at $4.1 + 11.6 \times 1.42 = 20.5$ m. The gauge shows 2.6 m.
+*At 11:16,* after 1.42 hours, it stands at $4.1 + 11.6 \times 1.42 = 20.6$ m. The gauge for the level shows 2.6 m.
 
 *At 12:59,* after 3.13 hours, 415 m³ have come in, and the sum gives $4.1 + 11.6 \times 3.13 = 40.4$ m.
 
-*Is this true?* For 11:16 the report gives 67 feet, and that is 20.4 m. Our sum hits it. For the end the office did the same sum with all the data of the plant. It found that the liquid would have stood at about 44 m, *if it had stayed cold*.
+*Is this true?* For 11:16 the report gives 67 feet, and that is 20.4 m. Our sum is off by the length of a hand. The office did the same sum with all the data of the plant. It found that at 13:13 the liquid would have stood at about 44 m, *if it had stayed cold*. We have less, because we stop 14 minutes earlier and take one round flow for the whole morning.
+
+*And with the wrong gauge?* 4100 barrels a day are 27 m³/h. Then the sum is $132.5 - 27 = 105.5$ m³/h, and the level still rises by 9 m in each hour. Even with a wrong number the sum gives the alarm.
 :::
 
 ::: figure fig:tim-tower-of-2005 {fig=t1-10-tower-of-2005 width=1}
@@ -92,7 +94,7 @@ Look at the points in @fig:tim-tower-of-2005. At first they lie on our line. Lat
 At 1:14 in the afternoon the liquid ran over the top into the pipes that lead away. A part of it came out into the open, a cloud of vapour formed over the ground, and at 1:20 it caught fire. Fifteen people died, and 180 were hurt.
 
 ::: figure fig:tim-tower-in-the-account {fig=t1-10-tower-in-the-account width=1}
-The tower as a box. Two meters stand at its line. The sum in the middle is one line of arithmetic, and it stood on no screen.
+The tower as a box. Two meters stand at its line, and the one at the way out is wrong. The sum beside it is one line of arithmetic, and it stood on no screen.
 :::
 
 What does the report say about the reasons? It has more than three hundred pages, and it names many: a gauge that was known to be faulty, a glass that nobody could see through any more, tired people, too few of them, a way to let off vapour that was out of date, and years of cuts in the money for the plant. One of the reasons belongs to this chapter. The flow in stood on one screen and the flow out on another one, and no screen had the difference (@fig:tim-tower-in-the-account). The office asked the refinery to change its screens, so that they "indicate material balance for distillation towers". The written steps for the start did not ask for this sum, and the training of the people did not teach it.

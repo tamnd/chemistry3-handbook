@@ -48,10 +48,10 @@ Twenty-five pupils together breathe out 0.45 m³ of carbon dioxide in an hour, b
 
 *At first* nothing leaves that counts. The slope is $0.45/180 = 0.0025$ in an hour. That is 2500 ppm per hour.
 
-*The end:* $0.45/40 = 0.011$, so 11 000 ppm more than outside. And the mean time is $180/40 = 4.5$ h.
+*The end:* $0.45/40 = 0.011$, so 11,000 ppm more than outside. And the mean time is $180/40 = 4.5$ h.
 
 *After 45 minutes* the room is far away from its end:
-$$ 11\,250 \times \left(1 - \mathrm{e}^{-0.75/4.5}\right) = 1730 $$
+$$ 11{,}250 \times \left(1 - \mathrm{e}^{-0.75/4.5}\right) = 1730 $$
 ppm more than outside, so 2150 ppm. The lesson ends long before the curve does. With the slope of the beginning you would have found $0.75 \times 2500 = 1875$ ppm. That is not bad for a sum in your head.
 
 *Then somebody opens all windows* and 900 m³ come in each hour. The mean time is $180/900 = 0.2$ h, or 12 minutes. The new end lies only 500 ppm above outside, with the whole class in the room.
