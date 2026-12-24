@@ -33,7 +33,7 @@ From a voltage to an energy, for one mole of ions with the charge numbers 1 and 
 Take a cell with 12 mmol/L of sodium inside and 145 mmol/L outside, at 37 °C, and let the inside be 70 mV lower than the outside. These are round numbers. The lists of measured values give about 10 mmol/L inside and 100 to 200 mmol/L in blood plasma, and for the voltage about 100 mV [@bionumbersions2026; @bionumbersvoltage2026]. The system is both waters with the wall, and one mole of sodium ions crosses the wall from in to out. What does it cost?
 
 At 37 °C, $RT = \qty{2.579}{kJ/mol}$. The ratio first:
-$$ RT\ln\frac{145}{12} = 2.579 \times 2.492 = \qty{6.4}{kJ/mol}. $$
+$$ RT\ln\frac{145}{12} = \qty{2.579}{} \times \qty{2.492}{} = \qty{6.4}{kJ/mol}. $$
 Then the voltage. The outside is higher by 0.070 V, and $z = +1$:
 $$ zF\,(\varphi_\mathrm{out} - \varphi_\mathrm{in}) = \qty{96485}{C/mol} \times \qty{0.070}{V} = \qty{6.8}{kJ/mol}. $$
 Together $\Delta\tilde\mu = \qty{+13.2}{kJ/mol}$. The sum is positive, so sodium does not go out by itself. It comes in by itself, and each mole that goes out needs at least 13.2 kJ from somewhere.

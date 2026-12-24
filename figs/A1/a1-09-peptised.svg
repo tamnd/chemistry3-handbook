@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure a1-09-peptised from figs/A1/a1-09-peptised.py, function clots; fig:grv-peptised -->
-<metadata id="m3-figure">{"name": "a1-09-peptised", "source": "figs/A1/a1-09-peptised.py", "function": "clots", "labels": ["fig:grv-peptised"], "sha256": "5e357695304d725e28a8b5cf4137f10d60718c44b6dd6c25b4d96e44a6f852ae", "kind": "particles", "alt": "Two pictures. (a) Seven grains, each with six plus signs on its surface, touch each other in a clot, and many minus and plus ions stand around them. (b) In pure water nearly all of these ions are gone, and the seven grains have moved apart, with arrows away from each other."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-peptised", "source": "figs/A1/a1-09-peptised.py", "function": "clots", "labels": ["fig:grv-peptised"], "sha256": "c8d10fc10574b205220e17e701ab9d079a084fff4b8c7366c3a24d260bbb80c8", "kind": "particles", "alt": "Two pictures. (a) Seven grains, each with six plus signs on its surface, touch each other in a clot, and many minus and plus ions stand around them. (b) In pure water nearly all of these ions are gone, and the seven grains have moved apart, with arrows away from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

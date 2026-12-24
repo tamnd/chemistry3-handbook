@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="201.67pt" viewBox="0 0 320.84 201.67">
 <!-- figure a1-09-check-ratio-to-mass from figs/A1/a1-09-check-ratio-to-mass.py, function line; fig:grv-check-ratio -->
-<metadata id="m3-figure">{"name": "a1-09-check-ratio-to-mass", "source": "figs/A1/a1-09-check-ratio-to-mass.py", "function": "line", "labels": ["fig:grv-check-ratio"], "sha256": "ae80ca84b2a14481e20204e57c69ea3c8a934f43f7d1d433ec1e750f50afa3c8", "kind": "graph", "alt": "A straight line on a fine grid. The ratio runs from 132.70 to 132.90 grams of silver chloride from 100 grams of silver, and the molar mass of chlorine goes from about 35.27 to about 35.49 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-check-ratio-to-mass", "source": "figs/A1/a1-09-check-ratio-to-mass.py", "function": "line", "labels": ["fig:grv-check-ratio"], "sha256": "a9a3a10e425fe0b051e7d3eaa2fc41442d5630e3a7a8895155695c15349b9aaa", "kind": "graph", "alt": "A straight line on a fine grid. The ratio runs from 132.70 to 132.90 grams of silver chloride from 100 grams of silver, and the molar mass of chlorine goes from about 35.27 to about 35.49 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

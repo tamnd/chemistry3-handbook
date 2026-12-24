@@ -67,7 +67,7 @@ Two small partners and two large ones. The large ones walk at half the speed, an
 Water at 25 °C has a viscosity of $\qty{8.90e-4}{Pa.s}$ [@iapws2011]. What is the limit?
 
 *Solution.* By @eq:cro-limit, $k_\mathrm{D} = 8 \times 8.314 \times 298.15/(3 \times 8.90 \times 10^{-4}) = 7.4 \times 10^{6}\ \mathrm{m^3/(mol\,s)}$. A cubic metre has 1000 litres, so
-$$ k_\mathrm{D} = 7.4 \times 10^{9}\ \mathrm{L/(mol\,s)}. $$
+$$ k_\mathrm{D} = \qty{7.4e9}{L/(mol.s)}. $$
 
 *Take the other way.* Two small molecules with $D$ = $\qty{1e-9}{m^2/s}$ each and a touching distance of 0.4 nm have $k_\mathrm{D} = 4\pi \times 2 \times 10^{-9} \times 0.4 \times 10^{-9} \times 6.022 \times 10^{23} = 6.1 \times 10^{6}\ \mathrm{m^3/(mol\,s)}$, or $6.1 \times 10^{9}$ L/(mol s). The two ways differ by a fifth. More you cannot ask for: a law for balls in a smooth liquid is used here for molecules that are no larger than the "grains" of the liquid.
 :::

@@ -91,11 +91,11 @@ Morse read 27.05 atm at 25 °C. What do our formulas say?
 *The thin rule.* The solution has a volume of 1.207 L, so $c = 0.829$ mol/L, and $cRT = \qty{20.3}{atm}$. This is a quarter too small.
 
 *The mole fraction.* Go one step back to @eq:osm-pi-exact and take $a_\mathrm{w} = 1 - x$. With $x = 1/(1 + 55.51) = 0.0177$:
-$$ \Pi = -\frac{RT}{V_\mathrm{m}}\ln(1 - x) = \qty{1354}{atm} \times 0.01786 = \qty{24.2}{atm}. $$
+$$ \Pi = -\frac{RT}{V_\mathrm{m}}\ln(1 - x) = \qty{1354}{atm} \times \qty{0.01786}{} = \qty{24.2}{atm}. $$
 Better, and still 11 percent too small.
 
 *The freezing point.* The same workers froze such a solution and found a lowering of 2.066 K. Ice tells the activity, $\ln a_\mathrm{w} = -0.02003$ (@eq:osm-freezing-exact, with the heat of melting at this temperature). Then
-$$ \Pi = \qty{1354}{atm} \times 0.02003 = \qty{27.1}{atm}. $$
+$$ \Pi = \qty{1354}{atm} \times \qty{0.02003}{} = \qty{27.1}{atm}. $$
 
 *What does this tell you?* A thermometer in ice water and a clay cell with a pressure gauge are two different machines. They agree within 0.3 percent, if you leave out all rules about thin solutions and use $\mu$. (We used the activity at −2 °C for 25 °C. For sugar it changes little.)
 :::
