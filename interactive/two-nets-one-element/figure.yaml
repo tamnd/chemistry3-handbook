@@ -29,7 +29,7 @@ say:
     vi: "Từ đây các khe của than chì trông hẹp hơn, và các lớp bắt đầu che chúng. Nghiêng về gần 0 để mở chúng ra."
   above:
     en: "From above, or from below, you see the rings of six of graphite, and its gaps are hidden. You need a second direction to find them."
-    vi: "Nhìn từ trên xuống, hoặc từ dưới lên, bạn thấy các vòng sáu của than chì, còn các khe bị che khuất. Phải nhìn từ hướng khác mới thấy khe."
+    vi: "Nhìn từ trên xuống, hoặc từ dưới lên, bạn thấy các vòng sáu cạnh của than chì, còn các khe bị che khuất. Phải nhìn từ hướng khác mới thấy khe."
 # By hand: the cosine of 60 degrees is 1/2, and half of 335.55 is 167.8. The cosine of 80 degrees is 0.17365, which gives 58.3.
 checks:
   - in: {turn: 20, tilt: 0}
