@@ -1571,21 +1571,21 @@
   term:
     en: phlogiston
     vi: phlogiston
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/01-ten-pages-of-belief
   prerequisites: []
 - id: calx
   term:
     en: calx
   forms:
     en: [calces]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/02-the-metal-that-comes-back
   prerequisites: [phlogiston]
 - id: crucial-experiment
   term:
     en: crucial experiment
   forms:
     en: [crucial experiments]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/05-why-good-chemists-stayed
   prerequisites: []
 - id: priority
   term:
