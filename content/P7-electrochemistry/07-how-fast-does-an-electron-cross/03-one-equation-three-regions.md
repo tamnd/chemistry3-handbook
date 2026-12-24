@@ -78,7 +78,7 @@ Take the logarithm of the size of the current and solve for $\eta$.
 ::: law law:btv-tafel (The Tafel line) {lean="none: the law of Butler and Volmer without the way back"}
 Far from rest the overpotential goes with the logarithm of the current. For a reduction
 $$ |\eta| = b\,\lg\frac{|j|}{j_0}, \qquad b = \frac{RT\ln 10}{\alpha F}. $$ {#eq:btv-tafel}
-For an oxidation, $1-\alpha$ stands in the place of $\alpha$. $b$ is the *Tafel slope*: so many volts for ten times the current.
+This is the **Tafel equation**. For an oxidation, $1-\alpha$ stands in the place of $\alpha$. $b$ is the *Tafel slope*: so many volts for ten times the current.
 :::
 
 With $\alpha = 0.5$ at 25 °C the slope $b$ is 118 mV, two times the 59.16 mV that you know from the law of Nernst. The way back is below 1 percent as soon as $|\eta|$ is larger than 118 mV, whatever $\alpha$ is.

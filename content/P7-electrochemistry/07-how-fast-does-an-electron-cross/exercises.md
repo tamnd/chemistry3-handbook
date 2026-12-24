@@ -55,7 +55,7 @@ An electrode has a hill of 60 kJ/mol at rest and $\alpha = 0.70$. (a) Compute bo
 :::
 
 ::: exercise exr:btv-dirty-lead {level=2 kind=context}
-This is a problem for paper, because nobody opens a lead battery. A maker of batteries finds that some plates lose their charge ten times as fast as others. The lead of the bad plates has traces of another metal on its surface. (a) Take $\eta = \qty{-0.356}{V}$ for hydrogen on the plate, and take the values of @tbl:btv-ladder for lead and nickel. Which part of the surface must be nickel, so that the current of hydrogen is ten times as large? (b) Why does such a small spot matter for the whole plate? (c) Which metals of the table would be harmless as a trace?
+This is a problem for paper, because nobody opens a lead battery. A maker of batteries finds that some plates lose their charge ten times as fast as others. The lead of the bad plates has traces of another metal on its surface. (a) Take $\eta = \qty{-0.356}{V}$ for hydrogen on the plate, and take the values of the table in @sec:btv-ladder for lead and nickel. Which part of the surface must be nickel, so that the current of hydrogen is ten times as large? (b) Why does such a small spot matter for the whole plate? (c) Which metals of the table would be harmless as a trace?
 :::
 
 ::: exercise exr:btv-heat-or-volts {level=2 kind=estimation}

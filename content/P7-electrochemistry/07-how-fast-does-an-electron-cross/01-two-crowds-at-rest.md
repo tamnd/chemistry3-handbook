@@ -54,7 +54,7 @@ Six visits in a second and one visit in six years: both electrodes are at rest, 
 
 ## Away from rest {#sec:btv-away-from-rest}
 
-Each electrode has a potential at which it is in balance. Volume P2 gives the table, and the law of Nernst puts the concentrations in. We call this potential $E_\mathrm{eq}$. If no current runs and nothing else reacts, the electrode sits there. A whole cell then shows its **voltage at rest**, the difference of two such potentials.
+Each electrode has a potential at which it is in balance. Volume P2 gives the table, and the law of Nernst puts the concentrations in. We call this potential $E_\mathrm{eq}$. If no current runs and nothing else reacts, the electrode sits there. A whole cell then shows its *voltage at rest*, the difference of two such potentials.
 
 Now something from outside moves the electrode away from this place: a second electrode in a cell, or an instrument.
 

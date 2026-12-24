@@ -7,7 +7,7 @@ Two wires hang in the same acid. Both have the same voltage against the same ele
 ## One gas, many metals {#sec:btv-one-gas}
 
 ::: figure fig:btv-bubbles-on-two-metals {fig=p7-07-bubbles-on-two-metals width=1}
-Platinum and lead at the same potential, 0.12 V below the balance of hydrogen, in the same acid. On platinum the current is about 8 mA for each square centimetre, on lead about a thousand million times less. Computed with the numbers of @tbl:btv-ladder and 118 mV for a factor of ten.
+Platinum and lead at the same potential, 0.12 V below the balance of hydrogen, in the same acid. On platinum the current is about 8 mA for each square centimetre, on lead about a thousand million times less. Computed with the numbers of @sec:btv-ladder and 118 mV for a factor of ten.
 :::
 
 Let us first see what a difference in $j_0$ does to the voltage. Then we look at real metals.
@@ -44,9 +44,9 @@ Exchange current densities of hydrogen in sulfuric acid with 1 mol for each kilo
 | gold | −5.4 | mercury | −12.3 |
 | tungsten | −5.9 | | |
 
-Table: The exchange current density of hydrogen in acid, from [@wikipediaexchange2026]. {#tbl:btv-ladder}
+Table: The exchange current density of hydrogen in acid, from [@wikipediaexchange2026].
 
-@tbl:btv-ladder has one gas, one acid, and thirteen numbers. The top and the bottom are 9.3 powers of ten apart. In volts, with 118 mV for each power, this is 1.1 V.
+The table has one gas, one acid, and thirteen numbers. The top and the bottom are 9.3 powers of ten apart. In volts, with 118 mV for each power, this is 1.1 V.
 
 How far can you trust it? We looked for a second source and found two warnings.
 
@@ -80,7 +80,7 @@ The minus plate of a charged lead battery is lead, and it stands in sulfuric aci
 It does, but so slowly that the car still starts after weeks.
 
 ::: figure fig:btv-why-lead-can-store {fig=p7-07-why-lead-can-store width=1}
-Hydrogen at the potential of the lead plate, if the plate had the exchange current of lead, and if it had that of platinum. The vertical line is the potential of the plate. Computed with @tbl:btv-ladder and 118 mV for a factor of ten.
+Hydrogen at the potential of the lead plate, if the plate had the exchange current of lead, and if it had that of platinum. The vertical line is the potential of the plate. Computed with the table of @sec:btv-ladder and 118 mV for a factor of ten.
 :::
 
 ::: example ex:btv-lead-waits (How fast does the plate lose its charge?)

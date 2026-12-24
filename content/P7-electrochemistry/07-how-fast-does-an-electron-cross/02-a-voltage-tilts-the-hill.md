@@ -80,7 +80,7 @@ For a step with one electron, as long as the supply at the surface is as good as
 $$ j = j_0\left[\mathrm{e}^{(1-\alpha)F\eta/RT} - \mathrm{e}^{-\alpha F\eta/RT}\right]. $$ {#eq:btv-butler-volmer}
 :::
 
-The [[butler-volmer-equation|equation of Butler and Volmer]] has two numbers that belong to the electrode, $j_0$ and $\alpha$. The rest are constants and the temperature. The factor $F/RT$ is 38.9 for each volt at 25 °C, so one volt is a large thing in this exponent. That is the whole secret of the opening. *Heat gives the electron 2.5 kJ/mol to play with, and a tenth of a volt moves the hill by about twice as much.*
+The **Butler-Volmer equation** has two numbers that belong to the electrode, $j_0$ and $\alpha$. The rest are constants and the temperature. The factor $F/RT$ is 38.9 for each volt at 25 °C, so one volt is a large thing in this exponent. That is the whole secret of the opening. *Heat gives the electron 2.5 kJ/mol to play with, and a tenth of a volt moves the hill by about twice as much.*
 
 ::: example ex:btv-factor-of-a-volt (What a tenth of a volt does)
 How much faster does an oxidation run with $\eta = \qty{0.10}{V}$, and with 1.0 V? Take $\alpha = 0.5$ and 25 °C.
