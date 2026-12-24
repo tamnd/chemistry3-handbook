@@ -10,8 +10,8 @@ Bạn nhón một hạt muối lên, và chẳng thấy tê tê gì cả. Nó kh
 
 Chỉ có một cách. Trong hạt muối có bao nhiêu điện dương thì có bấy nhiêu điện âm.
 
-::: model mod:giv-zero-sum (Các điện tích cộng lại bằng không) {lean="none: một quy tắc tóm lại kinh nghiệm với các muối, không có gì để chứng minh"}
-Muối được tạo nên từ các ion dương và các ion âm. Trong mỗi mẩu muối mà bạn nhìn thấy được, điện tích của tất cả các ion cộng lại bằng không.
+::: model mod:giv-zero-sum (Các điện tích cộng lại bằng 0) {lean="none: một quy tắc tóm lại kinh nghiệm với các muối, không có gì để chứng minh"}
+Muối được tạo nên từ các ion dương và các ion âm. Trong mỗi mẩu muối mà bạn nhìn thấy được, điện tích của tất cả các ion cộng lại bằng 0.
 :::
 
 Quy tắc giản dị này là một công cụ mạnh. Biết hai ion là bạn có công thức của muối, không cần học thuộc danh sách nào.
@@ -35,11 +35,11 @@ Từ các ion đến công thức. Các chữ số nhỏ đếm số ion, và �
 :::
 
 1. Viết hai ion cùng điện tích của chúng, kim loại viết trước.
-2. Tìm những số ion nhỏ nhất có tổng điện tích bằng không.
+2. Tìm những số ion nhỏ nhất có tổng điện tích bằng 0.
 3. Viết các số ấy nhỏ và thấp, ngay sau kí hiệu. Bỏ số 1, và bỏ các điện tích.
 
 ::: example ex:giv-aluminium-oxide (Aluminium oxide)
-Các ion là $\ce{Al^3+}$ và $\ce{O^2-}$. Mỗi loại một ion thì được $+3 - 2 = +1$, chưa bằng không.
+Các ion là $\ce{Al^3+}$ và $\ce{O^2-}$. Mỗi loại một ion thì được $+3 - 2 = +1$, chưa bằng 0.
 
 Số nào vừa ghép được từ các số ba, vừa ghép được từ các số hai? Số nhỏ nhất là 6. Muốn có 6 thì cần hai ion aluminium, $2 \times 3 = 6$, và ba ion oxide, $3 \times 2 = 6$.
 $$ 2 \times (+3) + 3 \times (-2) = 0 $$
