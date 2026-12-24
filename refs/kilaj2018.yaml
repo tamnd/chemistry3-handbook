@@ -1,0 +1,15 @@
+key: kilaj2018
+type: article
+authors: [Ardita Kilaj, Hong Gao, Daniel Rösch, Uxia Rivero, Jochen Küpper, Stefan Willitsch]
+title: "Observation of different reactivities of para and ortho-water towards trapped diazenylium ions"
+journal: Nature Communications
+volume: 9
+number: 1
+pages: "2096"
+year: 2018
+doi: 10.1038/s41467-018-04483-3
+accessed: 2026-12-24
+open: true
+note: Read as the preprint arXiv 1804.05925. Para water reacts faster with the ion N2H+ than ortho water, by 23 percent with an uncertainty of 9.
+uses:
+  P6/06: "The two kinds of water react at different speeds."
