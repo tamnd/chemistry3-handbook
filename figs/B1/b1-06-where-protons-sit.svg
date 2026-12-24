@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-06-where-protons-sit from figs/B1/b1-06-where-protons-sit.py, function f; fig:hbn-protons -->
-<metadata id="m3-figure">{"name": "b1-06-where-protons-sit", "source": "figs/B1/b1-06-where-protons-sit.py", "function": "f", "labels": ["fig:hbn-protons"], "sha256": "18d0922571c6a06bde97bdf48c9f95a5425e44b3e249772bf72163128bad6aec", "kind": "molecule-3d", "alt": "Two drawings. Left, T: the ring of a histidine with a plus sign lies beside a side chain with a minus sign, 2.6 angstrom apart, joined by a dashed line. Right, R: the same two side chains lie 12.3 angstrom apart, and the histidine has no plus sign."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-where-protons-sit", "source": "figs/B1/b1-06-where-protons-sit.py", "function": "f", "labels": ["fig:hbn-protons"], "sha256": "2567aa6b0b99b27c219014f7de2003e1d90aacf462961de3289c9655c8ba514c", "kind": "molecule-3d", "alt": "Two drawings. Left, T: the ring of a histidine with a plus sign lies beside a side chain with a minus sign, 2.6 angstrom apart, joined by a dashed line. Right, R: the same two side chains lie 12.3 angstrom apart, and the histidine has no plus sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

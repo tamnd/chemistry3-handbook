@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-06-colour-of-blood from figs/B1/b1-06-colour-of-blood.py, function f; fig:hbn-colour -->
-<metadata id="m3-figure">{"name": "b1-06-colour-of-blood", "source": "figs/B1/b1-06-colour-of-blood.py", "function": "f", "labels": ["fig:hbn-colour"], "sha256": "c1c6fdfeb3d862470d7a1a37575c622f0076460eae9bc70a001a35796c8862e9", "kind": "spectrum", "alt": "A graph of the absorption of haemoglobin against the wavelength from 450 to 750 nanometres, with powers of ten on the left. The curve with oxygen has two peaks in the green and then falls steeply. The curve without oxygen has one peak in the green and falls slowly. At 660 nanometres an arrow marks a factor of ten between them."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-colour-of-blood", "source": "figs/B1/b1-06-colour-of-blood.py", "function": "f", "labels": ["fig:hbn-colour"], "sha256": "6f6ff83a3a896e953bd97bc852fc7d5890ecdf22c3aba9e4fa1268b10996a483", "kind": "spectrum", "alt": "A graph of the absorption of haemoglobin against the wavelength from 450 to 750 nanometres, with powers of ten on the left. The curve with oxygen has two peaks in the green and then falls steeply. The curve without oxygen has one peak in the green and falls slowly. At 660 nanometres an arrow marks a factor of ten between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: cod7052006
+type: web
+title: "Crystallography Open Database, entry 7052006: tris(ethane-1,2-diamine)chromium(III) chloride"
+publisher: Crystallography Open Database
+year: 2008
+url: https://www.crystallography.net/cod/7052006.html
+accessed: 2026-12-24
+open: true
+note: "P -3 c 1, 90 K. It takes the places of the atoms from S. Takamizawa, M. Kohbara, T. Akatsuka and R. Miyake, New Journal of Chemistry 32, 2008, page 1782, doi:10.1039/b806467a."
+uses:
+  I2/02: "The bites of three en on chromium(III)."

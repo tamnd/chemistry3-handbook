@@ -1,0 +1,11 @@
+key: mohtashim2026
+type: article
+authors: [Shah Ishmam Mohtashim, Manas Sajjan, Sabre Kais]
+title: "Chiral Torsional Double Wells: Tunneling and Polarizability"
+journal: arXiv preprint 2610.41782
+year: 2026
+url: https://arxiv.org/abs/2610.41782
+open: true
+note: "Calculated: how fast the two hands of hydrogen peroxide, hydrogen disulfide and hydrogen diselenide change into each other. We read the preprint."
+uses:
+  F7/03: "How fast hydrogen peroxide changes its hand."

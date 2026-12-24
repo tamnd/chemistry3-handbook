@@ -1,0 +1,50 @@
+# I2, chapter 2. The ion [Ni(en)3]2+ from the cell and the coordinates of the record 2300357 of the Crystallography Open Database (293 K), as in
+# data/I2/chelate-bite/extract/places.csv, with five decimals in angstroms. The hydrogen atoms are left out. By hand from the coordinates of the ligand in colour:
+# nickel to nitrogen 213.2 pm, nitrogen to nitrogen 279.6 pm, the angle at nickel 2 asin(279.6 / 2 / 213.2) = 81.9 degrees, nickel to carbon 293.7 pm.
+uses: space
+inputs:
+  - key: ask
+    label: {en: "Measure: 1 bond, 2 hand to hand, 3 bite, 4 next carbon", vi: "Đo: 1 liên kết, 2 giữa hai nguyên tử cho, 3 góc ở nickel, 4 carbon gần nhất"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: value
+    label: {en: "Measured, in pm (number 3: in degrees)", vi: "Đo được, theo pm (số 3: theo độ)"}
+    unit: ""
+    digits: 1
+say:
+  bond:
+    en: "From nickel to one nitrogen. Turn the ion until you see all six nitrogen atoms at once."
+    vi: "Từ nickel đến một nguyên tử nitrogen. Hãy xoay ion cho đến khi thấy cả sáu nguyên tử nitrogen cùng lúc."
+  hands:
+    en: "From one hand to the other. For a bite of 90 degrees it would have to be 302 pm."
+    vi: "Khoảng cách giữa hai nguyên tử cho của một phối tử. Muốn góc ở nickel là 90 độ thì khoảng cách này phải là 302 pm."
+  bite:
+    en: "The bite. Look straight down on the ring of five. You see that it is less than a right angle."
+    vi: "Góc N-Ni-N của vòng. Hãy nhìn thẳng từ trên xuống vòng năm cạnh, bạn sẽ thấy nó nhỏ hơn góc vuông."
+  carbon:
+    en: "The next atoms after nitrogen. They are much further away and hold nothing."
+    vi: "Các nguyên tử gần nhất sau nitrogen. Chúng ở xa hơn nhiều và không liên kết với nickel."
+checks:
+  - in: {ask: 1, turn: 0, tilt: 0}
+    out: {value: 213.2, say: bond}
+  - in: {ask: 2, turn: -20, tilt: 25}
+    out: {value: 279.6, say: hands}
+  - in: {ask: 3, turn: 90, tilt: 0}
+    out: {value: 81.9, say: bite}
+  - in: {ask: 4, turn: 0, tilt: -90}
+    out: {value: 293.7, say: carbon}

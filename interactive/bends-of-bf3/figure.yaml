@@ -1,0 +1,74 @@
+# F7, chapter 8. The three bends of boron trifluoride, moved by hand. The still picture is figs/F7/f7-08-bends-of-bf3.py.
+# The checks: the three angles from cross and dot products. The patterns come from the spring model in figs/F7/_f7_08.py.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Bend (1 and 2 in the plane, 3 out of it)", vi: "Kiểu uốn (1 và 2 trong mặt phẳng, 3 ra ngoài)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: swing
+    label: {en: "How far the atoms have gone, percent", vi: "Các nguyên tử đã đi bao xa, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 50
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: one
+    label: {en: "Angle 1-B-2, degrees", vi: "Góc 1-B-2, độ"}
+    digits: 1
+  - key: two
+    label: {en: "Angle 2-B-3, degrees", vi: "Góc 2-B-3, độ"}
+    digits: 1
+  - key: three
+    label: {en: "Angle 3-B-1, degrees", vi: "Góc 3-B-1, độ"}
+    digits: 1
+  - key: sum
+    label: {en: "Sum of the three angles, degrees", vi: "Tổng ba góc, độ"}
+    digits: 1
+say:
+  rest:
+    en: "The flat molecule: three angles of 120 degrees."
+    vi: "Phân tử phẳng: ba góc 120 độ."
+  flat:
+    en: "The molecule has stayed flat, so the sum is 360 degrees. What one angle wins, the others lose."
+    vi: "Phân tử vẫn phẳng, nên tổng là 360 độ. Góc này được bao nhiêu thì các góc kia mất bấy nhiêu."
+  out:
+    en: "The boron atom has left the plane of the fluorine atoms. All three angles are a little smaller, and the sum is below 360 degrees."
+    vi: "Nguyên tử bo đã rời mặt phẳng của các nguyên tử fluorine. Cả ba góc nhỏ đi một chút, và tổng dưới 360 độ."
+checks:
+  - in: {pattern: 1, swing: 0, turn: 20, tilt: 35}
+    out: {one: 119.999894850222, two: 120.000210299555, three: 119.999894850222, sum: 360, say: rest}
+  - in: {pattern: 1, swing: 100, turn: 20, tilt: 35}
+    out: {one: 140.182560798112, two: 79.634878403777, three: 140.182560798112, sum: 360, say: flat}
+  - in: {pattern: 1, swing: -100, turn: 20, tilt: 35}
+    out: {one: 101.758496964922, two: 156.483006070155, three: 101.758496964922, sum: 360, say: flat}
+  - in: {pattern: 1, swing: 40, turn: 20, tilt: 35}
+    out: {one: 128.088497290706, two: 103.823005418588, three: 128.088497290706, sum: 360, say: flat}
+  - in: {pattern: 2, swing: 100, turn: 20, tilt: 35}
+    out: {one: 151.098019309927, two: 121.945324005672, three: 86.956656684401, sum: 360, say: flat}
+  - in: {pattern: 2, swing: -60, turn: 20, tilt: 35}
+    out: {one: 100.007450438429, two: 120.713513689015, three: 139.279035872556, sum: 360, say: flat}
+  - in: {pattern: 2, swing: 10, turn: 20, tilt: 35}
+    out: {one: 123.301221517712, two: 120.020225786116, three: 116.678552696172, sum: 360, say: flat}
+  - in: {pattern: 3, swing: 100, turn: 20, tilt: 35}
+    out: {one: 111.164149766548, two: 111.164440199156, three: 111.164149766548, sum: 333.492739732253, say: out}
+  - in: {pattern: 3, swing: -100, turn: 20, tilt: 35}
+    out: {one: 111.164149766548, two: 111.164440199156, three: 111.164149766548, sum: 333.492739732253, say: out}
+  - in: {pattern: 3, swing: 50, turn: 20, tilt: 35}
+    out: {one: 117.55922422194, two: 117.559532183574, three: 117.55922422194, sum: 352.677980627454, say: out}
+  - in: {pattern: 3, swing: 0, turn: 20, tilt: 35}
+    out: {one: 119.999894850222, two: 120.000210299555, three: 119.999894850222, sum: 360, say: rest}

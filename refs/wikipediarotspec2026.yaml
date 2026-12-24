@@ -1,0 +1,11 @@
+key: wikipediarotspec2026
+type: web
+title: "Rotational spectroscopy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Rotational_spectroscopy
+accessed: 2026-12-24
+open: true
+note: The part on nuclear spin statistics. The weights of 15N2 are one to three, 14N has the spin one, 16O has the spin zero, and oxygen has only odd levels.
+uses:
+  P6/06: "The spins of the nuclei of nitrogen and oxygen, and which lines are missing."

@@ -1,0 +1,78 @@
+# F7, chapter 3. Penta-2,3-diene or its mirror picture that turns over the places of penta-2,3-diene. The still picture is figs/F7/f7-03-penta-2-3-diene-pair.py.
+# The places are those of structures/penta-2-3-diene.yaml, with the line of the three carbon atoms from left to right.
+uses: space
+inputs:
+  - key: form
+    label: {en: "Form (1 the molecule, 2 its mirror picture)", vi: "Dạng (1 phân tử, 2 ảnh gương của nó)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: over
+    label: {en: "Exchange left and right end (0 no, 1 yes, by a half turn)", vi: "Đổi đầu trái và đầu phải (0 không, 1 có, bằng nửa vòng quay)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: by
+    label: {en: "Turn about the long line by, degrees", vi: "Quay quanh đường dài một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The rings mark the places of the molecule. Turn the view from the side to 90° to look along the three carbon atoms."
+    vi: "Các vòng đánh dấu chỗ của phân tử. Hãy đặt góc nhìn từ bên là 90° để nhìn dọc theo ba nguyên tử carbon."
+  move:
+    en: "The two ends have changed places, and all fits. This half turn is the one move of the molecule besides E."
+    vi: "Hai đầu đã đổi chỗ cho nhau và tất cả đều khớp. Nửa vòng quay này là phép đối xứng duy nhất của phân tử ngoài E."
+  wrong:
+    en: "This position does not fit. Go on. With the ends exchanged there is an angle that fits."
+    vi: "Vị trí này không khớp. Hãy thử tiếp. Khi đổi hai đầu thì có một góc khớp."
+  picture:
+    en: "This is the mirror picture. Try all angles, with and without the exchange of the ends. No position fits: the two forms are a pair, like two hands."
+    vi: "Đây là ảnh gương. Hãy thử mọi góc, có đổi và không đổi hai đầu. Không vị trí nào khớp: hai dạng là một cặp, như hai bàn tay."
+checks:
+  - in: {form: 1, over: 0, by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {form: 1, over: 0, by: 360, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {form: 1, over: 1, by: 90, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {form: 1, over: 0, by: 90, turn: 0, tilt: 0}
+    out: {miss: 10, say: wrong}
+  - in: {form: 1, over: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 10, say: wrong}
+  - in: {form: 1, over: 1, by: 0, turn: 0, tilt: 0}
+    out: {miss: 10, say: wrong}
+  - in: {form: 2, over: 0, by: 0, turn: 0, tilt: 0}
+    out: {miss: 5, say: picture}
+  - in: {form: 2, over: 0, by: 90, turn: 0, tilt: 0}
+    out: {miss: 10, say: picture}
+  - in: {form: 2, over: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 5, say: picture}
+  - in: {form: 2, over: 1, by: 0, turn: 0, tilt: 0}
+    out: {miss: 10, say: picture}
+  - in: {form: 2, over: 1, by: 90, turn: 0, tilt: 0}
+    out: {miss: 5, say: picture}
+  - in: {form: 2, over: 1, by: 270, turn: 0, tilt: 0}
+    out: {miss: 5, say: picture}
+  - in: {form: 2, over: 1, by: 45, turn: 0, tilt: 0}
+    out: {miss: 10, say: picture}

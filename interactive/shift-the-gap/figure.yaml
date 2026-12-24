@@ -1,0 +1,54 @@
+# I2, chapter 5. The measured absorbance of a ruby (Rossman, Caltech, file of the data set data/I2/chromium-stones) with its first band moved to the
+# gap and the second by 0.8 of this way. A model and no measurement: a real stone with another gap has bands of another form. By hand: 10^7/18,000 = 556 nm
+# and 18,000 x 0.0119627 = 215 kJ/mol. The brightness and the words in the checks are from the Python program figs/I2/_i2_05.py.
+inputs:
+  - key: gap
+    label: {en: "Gap of chromium, per centimetre", vi: "Độ tách mức của chromium, cm⁻¹"}
+    min: 15500
+    max: 19500
+    step: 100
+    start: 18000
+  - key: layer
+    label: {en: "Layer: 2 is thin, 8 is thick", vi: "Lớp tinh thể: 2 là mỏng, 8 là dày"}
+    min: 2
+    max: 8
+    step: 1
+    start: 4
+readout:
+  - key: nm
+    label: {en: "Top of the first band", vi: "Đỉnh của dải thứ nhất"}
+    unit: "nm"
+    digits: 0
+  - key: kj
+    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: left
+    label: {en: "Brightness that is left", vi: "Độ sáng còn lại"}
+    unit: "%"
+    digits: 0
+say:
+  green:
+    en: "Green. The first band takes the red light, and the window between the two bands stands in the green."
+    vi: "Màu xanh lục. Dải thứ nhất lấy đi ánh sáng đỏ, còn cửa sổ giữa hai dải nằm ở vùng lục."
+  grey:
+    en: "Grey. For the eye the light of the two windows cancels to grey. This is the border between a green stone and a red one."
+    vi: "Màu xám. Với mắt, ánh sáng của hai cửa sổ bù nhau thành màu xám. Đây là ranh giới giữa viên đá lục và viên đá đỏ."
+  red:
+    en: "Pink to crimson. Red light passes on the long side of the first band, and the window between the bands has become narrow and blue-green."
+    vi: "Từ hồng đến đỏ thẫm. Ánh sáng đỏ đi qua ở phía bước sóng dài của dải thứ nhất, còn cửa sổ giữa hai dải đã hẹp lại và nằm ở vùng lam lục."
+checks:
+  - in: {gap: 15500, layer: 4}
+    out: {nm: 645, kj: 185, left: 34, say: green}
+  - in: {gap: 16500, layer: 4}
+    out: {nm: 606, kj: 197, left: 23, say: green}
+  - in: {gap: 17200, layer: 4}
+    out: {nm: 581, kj: 206, left: 18, say: grey}
+  - in: {gap: 17000, layer: 8}
+    out: {nm: 588, kj: 203, left: 8, say: green}
+  - in: {gap: 18000, layer: 4}
+    out: {nm: 556, kj: 215, left: 22, say: red}
+  - in: {gap: 18000, layer: 8}
+    out: {nm: 556, kj: 215, left: 13, say: red}
+  - in: {gap: 19500, layer: 2}
+    out: {nm: 513, kj: 233, left: 65, say: red}
