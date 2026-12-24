@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-01-cell-size-slider from figs/B1/b1-01-cell-size-slider.py, function f; fig:cel-size -->
-<metadata id="m3-figure">{"name": "b1-01-cell-size-slider", "source": "figs/B1/b1-01-cell-size-slider.py", "function": "f", "labels": ["fig:cel-size"], "sha256": "fc9a2a140faddbb6c8cc1a939496662b5889bade82fa928860ae2cd70436020f", "kind": "particles", "alt": "Four round cells to one scale, each with one hundred dots. 1 fL: a tiny ball, dark with dots, 170 nmol/L. 10 fL: 17 nmol/L. 100 fL: 1.7 nmol/L. 2000 fL: a large ball with dots far apart, 0.083 nmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-cell-size-slider", "source": "figs/B1/b1-01-cell-size-slider.py", "function": "f", "labels": ["fig:cel-size"], "sha256": "d6127a2cacfd4a2692840e12d8b40c0e17d3daf71695d134f12c82bb765b897c", "kind": "particles", "alt": "Four round cells to one scale, each with one hundred dots. 1 fL: a tiny ball, dark with dots, 170 nmol/L. 10 fL: 17 nmol/L. 100 fL: 1.7 nmol/L. 2000 fL: a large ball with dots far apart, 0.083 nmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

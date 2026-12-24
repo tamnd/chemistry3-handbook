@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="149.12pt" viewBox="0 0 348.56 149.12">
 <!-- figure b1-01-lab-water-between from figs/B1/b1-01-lab-water-between.py, function f; fig:cel-lab-water -->
-<metadata id="m3-figure">{"name": "b1-01-lab-water-between", "source": "figs/B1/b1-01-lab-water-between.py", "function": "f", "labels": ["fig:cel-lab-water"], "sha256": "0445e172f63531aa46882be70cd875d18bc1b4281c6c5d9362f9bd889a41c8ba", "kind": "particles", "alt": "The lower left corner of the sheet, 6 cm wide. One circle of 17 mm lies in it, and rows of blue dots of 1.1 mm fill all the paper around it. About fifteen dots in a row are as wide as the circle."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-lab-water-between", "source": "figs/B1/b1-01-lab-water-between.py", "function": "f", "labels": ["fig:cel-lab-water"], "sha256": "3d981f117f074dff5adf9f8468646782b1c8cc582435f49cb21b8580953abc0e", "kind": "particles", "alt": "The lower left corner of the sheet, 6 cm wide. One circle of 17 mm lies in it, and rows of blue dots of 1.1 mm fill all the paper around it. About fifteen dots in a row are as wide as the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

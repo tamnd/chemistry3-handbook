@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.8pt" height="111.67pt" viewBox="0 0 322.8 111.67">
 <!-- figure b1-01-check-hundred-copies from figs/B1/b1-01-check-hundred-copies.py, function f; fig:cel-check-hundred -->
-<metadata id="m3-figure">{"name": "b1-01-check-hundred-copies", "source": "figs/B1/b1-01-check-hundred-copies.py", "function": "f", "labels": ["fig:cel-check-hundred"], "sha256": "bc7a9a1529c5a793b5b3bded547597384347627488b85a92c494c8523c929796", "kind": "drawing", "alt": "A list with four rows. A: 100 copies, 1 fL, 170 nmol/L. B: 100 copies, 2000 fL, 0.083 nmol/L. C: 1000 copies, 1 fL, 17 µmol/L. D: 6 million copies, 1 fL, 10 mmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-check-hundred-copies", "source": "figs/B1/b1-01-check-hundred-copies.py", "function": "f", "labels": ["fig:cel-check-hundred"], "sha256": "2f821d49686f4a04be2c36763c6646e18443f0beaaeeafa9b698c26d905b2db2", "kind": "drawing", "alt": "A list with four rows. A: 100 copies, 1 fL, 170 nmol/L. B: 100 copies, 2000 fL, 0.083 nmol/L. C: 1000 copies, 1 fL, 17 µmol/L. D: 6 million copies, 1 fL, 10 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

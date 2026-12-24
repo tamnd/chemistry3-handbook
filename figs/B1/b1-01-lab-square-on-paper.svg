@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure b1-01-lab-square-on-paper from figs/B1/b1-01-lab-square-on-paper.py, function f; fig:cel-lab-square -->
-<metadata id="m3-figure">{"name": "b1-01-lab-square-on-paper", "source": "figs/B1/b1-01-lab-square-on-paper.py", "function": "f", "labels": ["fig:cel-lab-square"], "sha256": "183a5e10b84dab09ff454456b6714e497cc02d0747a059655d60aadec8a29611", "kind": "drawing", "alt": "A square sheet, 20 cm wide, with 35 circles of 17 mm that lie without touching. Between them are gaps of all sizes, and none is as large as the circle of 84 mm that lies beside the sheet."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-lab-square-on-paper", "source": "figs/B1/b1-01-lab-square-on-paper.py", "function": "f", "labels": ["fig:cel-lab-square"], "sha256": "52ebda94a3ed534ad4ebd3569fe57d2f9cf1d4173bceadc947273dbda219d0af", "kind": "drawing", "alt": "A square sheet, 20 cm wide, with 35 circles of 17 mm that lie without touching. Between them are gaps of all sizes, and none is as large as the circle of 84 mm that lies beside the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

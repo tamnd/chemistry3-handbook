@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure b1-01-where-the-mass-is from figs/B1/b1-01-where-the-mass-is.py, function f; fig:cel-mass -->
-<metadata id="m3-figure">{"name": "b1-01-where-the-mass-is", "source": "figs/B1/b1-01-where-the-mass-is.py", "function": "f", "labels": ["fig:cel-mass"], "sha256": "b53a241686987cf4f0b94b5217b7c0c32cd3e4b9755e94b2f6dafd6595a83246", "kind": "graph", "alt": "Two bars. The upper bar is the whole cell, 1000 femtograms: 700 water and 300 dry mass. Lines lead from the dry part to a lower bar that is three times as long for the same mass: protein 165, lipid 30, RNA 60, DNA 9, other 36."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-where-the-mass-is", "source": "figs/B1/b1-01-where-the-mass-is.py", "function": "f", "labels": ["fig:cel-mass"], "sha256": "c26bf7c44dbd167e46cdc645d1131c439f9302293372b6f2b1ada32f190da9c3", "kind": "graph", "alt": "Two bars. The upper bar is the whole cell, 1000 femtograms: 700 water and 300 dry mass. Lines lead from the dry part to a lower bar that is three times as long for the same mass: protein 165, lipid 30, RNA 60, DNA 9, other 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

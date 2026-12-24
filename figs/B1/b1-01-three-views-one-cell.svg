@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure b1-01-three-views-one-cell from figs/B1/b1-01-three-views-one-cell.py, function f; fig:cel-three-views -->
-<metadata id="m3-figure">{"name": "b1-01-three-views-one-cell", "source": "figs/B1/b1-01-three-views-one-cell.py", "function": "f", "labels": ["fig:cel-three-views"], "sha256": "4d6ee3f6669c579bda1f566602aeaad9256e9538d04218cc72982993ae1b3aad", "kind": "three-views", "alt": "Three panels. Left, what a microscope shows: grey rods in a round field, with a bar of 2 µm. Middle, inside: round proteins close together with dots of water between them, with a bar of 10 nm. Right, in numbers: 1 pg, 1 fL, 23 billion molecules of water, 3.0 million proteins, 6.7 nm from middle to middle."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-three-views-one-cell", "source": "figs/B1/b1-01-three-views-one-cell.py", "function": "f", "labels": ["fig:cel-three-views"], "sha256": "67d3a63685dcf644f8dd7017a13053d48c7b86b9667952bb08f413d4ee5e6b29", "kind": "three-views", "alt": "Three panels. Left, what a microscope shows: grey rods in a round field, with a bar of 2 µm. Middle, inside: round proteins close together with dots of water between them, with a bar of 10 nm. Right, in numbers: 1 pg, 1 fL, 23 billion molecules of water, 3.0 million proteins, 6.7 nm from middle to middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

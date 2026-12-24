@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure b1-01-water-for-each-protein from figs/B1/b1-01-water-for-each-protein.py, function f; fig:cel-water-each -->
-<metadata id="m3-figure">{"name": "b1-01-water-for-each-protein", "source": "figs/B1/b1-01-water-for-each-protein.py", "function": "f", "labels": ["fig:cel-water-each"], "sha256": "a0f28549b967e93959b7039e6a6956ac7ac15ae585946fb14860d56286e5f58f", "kind": "particles", "alt": "Left, a round slice, 8 nm wide: a protein of 4.2 nm in the middle and about six layers of small dots around it, one dot for each molecule of water. Right, two comparisons. By number: 1 protein and 7800 molecules of water. By mass: a bar for the protein and a bar for the water that is about four times as long."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-water-for-each-protein", "source": "figs/B1/b1-01-water-for-each-protein.py", "function": "f", "labels": ["fig:cel-water-each"], "sha256": "530c0c1a5d0b32333b5579ac898fd16fad9b356f766126a97ae237f759856ad5", "kind": "particles", "alt": "Left, a round slice, 8 nm wide: a protein of 4.2 nm in the middle and about six layers of small dots around it, one dot for each molecule of water. Right, two comparisons. By number: 1 protein and 7800 molecules of water. By mass: a bar for the protein and a bar for the water that is about four times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

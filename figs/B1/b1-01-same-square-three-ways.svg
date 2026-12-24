@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure b1-01-same-square-three-ways from figs/B1/b1-01-same-square-three-ways.py, function f; fig:cel-square -->
-<metadata id="m3-figure">{"name": "b1-01-same-square-three-ways", "source": "figs/B1/b1-01-same-square-three-ways.py", "function": "f", "labels": ["fig:cel-square"], "sha256": "56eae07e94d2051f83e9f2d8d79c606d2a675cb11ec98c95f5db327e60161ff5", "kind": "particles", "alt": "Three squares of 50 nm. Left, 35 round proteins and one ribosome with empty room between them: about a third of the square is covered. Middle, an even field of tiny dots of water. Right, both: proteins and ribosome stand close together and the dots fill every gap."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-same-square-three-ways", "source": "figs/B1/b1-01-same-square-three-ways.py", "function": "f", "labels": ["fig:cel-square"], "sha256": "6107f695e8164d228362df174efb2d63e97511ee9162779843a2423e1332456a", "kind": "particles", "alt": "Three squares of 50 nm. Left, 35 round proteins and one ribosome with empty room between them: about a third of the square is covered. Middle, an even field of tiny dots of water. Right, both: proteins and ribosome stand close together and the dots fill every gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

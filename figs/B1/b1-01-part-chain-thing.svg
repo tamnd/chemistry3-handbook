@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.67pt" height="254.4pt" viewBox="0 0 371.67 254.4">
 <!-- figure b1-01-part-chain-thing from figs/B1/b1-01-part-chain-thing.py, function f; fig:cel-chain -->
-<metadata id="m3-figure">{"name": "b1-01-part-chain-thing", "source": "figs/B1/b1-01-part-chain-thing.py", "function": "f", "labels": ["fig:cel-chain"], "sha256": "bdfa42606ec967048fd48719e1cebe8eeb8de372bba9ca12834286d93d582267", "kind": "drawing", "alt": "A table of four rows and three columns. Proteins: an amino acid, a chain of six, a folded body. Nucleic acids: a nucleotide, a chain of six with letters, a double helix. Carbohydrates: a sugar ring, a chain of six rings, a grain of starch. Lipids: a head with two tails, a row of lipids side by side, a closed double sheet. In the first three rows a red dot sits between neighbours of a chain."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-part-chain-thing", "source": "figs/B1/b1-01-part-chain-thing.py", "function": "f", "labels": ["fig:cel-chain"], "sha256": "499143411b810c8b456ac069ab3baa7f05d056ded73f9642f442e1f6ca1758cc", "kind": "drawing", "alt": "A table of four rows and three columns. Proteins: an amino acid, a chain of six, a folded body. Nucleic acids: a nucleotide, a chain of six with letters, a double helix. Carbohydrates: a sugar ring, a chain of six rings, a grain of starch. Lipids: a head with two tails, a row of lipids side by side, a closed double sheet. In the first three rows a red dot sits between neighbours of a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="127.52pt" viewBox="0 0 386.72 127.52">
 <!-- figure b1-01-check-which-number from figs/B1/b1-01-check-which-number.py, function f; fig:cel-check-number -->
-<metadata id="m3-figure">{"name": "b1-01-check-which-number", "source": "figs/B1/b1-01-check-which-number.py", "function": "f", "labels": ["fig:cel-check-number"], "sha256": "7bed6e4dfe7ccf81244a742a6cd1471018687f3f335d76d1f590775f5a0dba32", "kind": "drawing", "alt": "Four cards. A molecule of water with 23 billion molecules of water. A ball with 3.0 billion proteins. A ball among dots with 7800 molecules of water for each protein. A chain of beads with 900 million amino acids in all the proteins."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-check-which-number", "source": "figs/B1/b1-01-check-which-number.py", "function": "f", "labels": ["fig:cel-check-number"], "sha256": "7090a47a48bfa32df6869ed0f270c4b6898662b9e04e1b79eaaeacc45aaa4395", "kind": "drawing", "alt": "Four cards. A molecule of water with 23 billion molecules of water. A ball with 3.0 billion proteins. A ball among dots with 7800 molecules of water for each protein. A chain of beads with 900 million amino acids in all the proteins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b1-01-why-large-cells-have-roads from figs/B1/b1-01-why-large-cells-have-roads.py, function f; fig:cel-roads -->
-<metadata id="m3-figure">{"name": "b1-01-why-large-cells-have-roads", "source": "figs/B1/b1-01-why-large-cells-have-roads.py", "function": "f", "labels": ["fig:cel-roads"], "sha256": "d44b41a57ea5536ba2c760cc12ce1a2582e2dd486424ef43a12ef3c799c27dc1", "kind": "drawing", "alt": "Two cells. Above, a bacterium, 1 µm wide, with a crooked path of chance across it: 0.017 seconds by chance, 1 second carried. Below, a nerve cell with a round body and a fibre of 1 metre, drawn with a gap in it. A straight road runs through the fibre with a small carrier and its load: 530 years by chance, 12 days carried."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-why-large-cells-have-roads", "source": "figs/B1/b1-01-why-large-cells-have-roads.py", "function": "f", "labels": ["fig:cel-roads"], "sha256": "a94e561f538193dfa46caf51293ece7176c293c010fc90f51ced5f028230e2dc", "kind": "drawing", "alt": "Two cells. Above, a bacterium, 1 µm wide, with a crooked path of chance across it: 0.017 seconds by chance, 1 second carried. Below, a nerve cell with a round body and a fibre of 1 metre, drawn with a gap in it. A straight road runs through the fibre with a small carrier and its load: 530 years by chance, 12 days carried."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

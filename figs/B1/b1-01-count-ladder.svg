@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure b1-01-count-ladder from figs/B1/b1-01-count-ladder.py, function f; fig:cel-ladder -->
-<metadata id="m3-figure">{"name": "b1-01-count-ladder", "source": "figs/B1/b1-01-count-ladder.py", "function": "f", "labels": ["fig:cel-ladder"], "sha256": "c289d13707c15c3f574ce59375609cdff6700827a4e155a7d1aee1efa09963d3", "kind": "graph", "alt": "Seven rows with a dot on a scale of powers of ten: water 23 billion, ions of potassium 110 million, glutamate 54 million, lipids 24 million, proteins 3.0 million, ribosomes 17,000, DNA about 2."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-count-ladder", "source": "figs/B1/b1-01-count-ladder.py", "function": "f", "labels": ["fig:cel-ladder"], "sha256": "86f104df1e0a405ada4e29bfa539e4dbfcf2204b6c4ed571eab2eae2190d6d47", "kind": "graph", "alt": "Seven rows with a dot on a scale of powers of ten: water 23 billion, ions of potassium 110 million, glutamate 54 million, lipids 24 million, proteins 3.0 million, ribosomes 17,000, DNA about 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

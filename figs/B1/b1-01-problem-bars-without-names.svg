@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure b1-01-problem-bars-without-names from figs/B1/b1-01-problem-bars-without-names.py, function f; fig:cel-problem-bars -->
-<metadata id="m3-figure">{"name": "b1-01-problem-bars-without-names", "source": "figs/B1/b1-01-problem-bars-without-names.py", "function": "f", "labels": ["fig:cel-problem-bars"], "sha256": "0bb881709a5679dc4455142132c7c6ae1ad300e66d96499b42035e72ebe9bbbb", "kind": "graph", "alt": "Three bars of 100 percent with the shares of the mass. Bar 1: water 17, protein 3, lipid 80. Bar 2: water 70, protein 16.5, nucleic acids 7, lipid 3, other 3.5. Bar 3: water 68, protein 29, other 3. The bars have no names."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-problem-bars-without-names", "source": "figs/B1/b1-01-problem-bars-without-names.py", "function": "f", "labels": ["fig:cel-problem-bars"], "sha256": "a6145b1ad3a842f9f0280fdf4614e5bb0fca01013245b63d90a6e0e83f032fb1", "kind": "graph", "alt": "Three bars of 100 percent with the shares of the mass. Bar 1: water 17, protein 3, lipid 80. Bar 2: water 70, protein 16.5, nucleic acids 7, lipid 3, other 3.5. Bar 3: water 68, protein 29, other 3. The bars have no names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

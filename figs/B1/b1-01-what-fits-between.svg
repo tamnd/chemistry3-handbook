@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure b1-01-what-fits-between from figs/B1/b1-01-what-fits-between.py, function f; fig:cel-fits -->
-<metadata id="m3-figure">{"name": "b1-01-what-fits-between", "source": "figs/B1/b1-01-what-fits-between.py", "function": "f", "labels": ["fig:cel-fits"], "sha256": "4e27a4784c09fdb9e6dc0f7012a33512edd3f42039a0e9ac9441e3a93edea12d", "kind": "particles", "alt": "The same square with 35 proteins and a ribosome three times. The shaded part is where the middle of a guest can be. For an ion almost all room between the molecules is shaded. For a sugar it is a little less. For a protein only small separate patches are left."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-what-fits-between", "source": "figs/B1/b1-01-what-fits-between.py", "function": "f", "labels": ["fig:cel-fits"], "sha256": "95bc915698fec511eff96ce80da2a717e4e0e1ac97cd929870c86f22b0c5160b", "kind": "particles", "alt": "The same square with 35 proteins and a ribosome three times. The shaded part is where the middle of a guest can be. For an ion almost all room between the molecules is shaded. For a sugar it is a little less. For a protein only small separate patches are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

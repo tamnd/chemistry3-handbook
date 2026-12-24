@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.22pt" height="189.63pt" viewBox="0 0 381.22 189.63">
 <!-- figure b1-01-error-bag-of-water from figs/B1/b1-01-error-bag-of-water.py, function f; fig:cel-error-bag -->
-<metadata id="m3-figure">{"name": "b1-01-error-bag-of-water", "source": "figs/B1/b1-01-error-bag-of-water.py", "function": "f", "labels": ["fig:cel-error-bag"], "sha256": "28ec9a43e06133e525701bfe6e0d3af0741612f9f79b0a3cceba876167e09f66", "kind": "drawing", "alt": "Left, with a cross: a cell as a skin full of plain water with five small shapes and one thread in it. Below stands: 300,000 proteins, 10 nm from one to the next. Right, with a hook: a square of 50 nm, crowded with proteins, a ribosome and dots of water in all gaps. Below stands: 3 million proteins, 2.5 nm from one to the next."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-error-bag-of-water", "source": "figs/B1/b1-01-error-bag-of-water.py", "function": "f", "labels": ["fig:cel-error-bag"], "sha256": "2629453eb31b310c13b1b4a0c0caa42cba755bdb42ddff93ca7aaf1da0499012", "kind": "drawing", "alt": "Left, with a cross: a cell as a skin full of plain water with five small shapes and one thread in it. Below stands: 300,000 proteins, 10 nm from one to the next. Right, with a hook: a square of 50 nm, crowded with proteins, a ribosome and dots of water in all gaps. Below stands: 3 million proteins, 2.5 nm from one to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

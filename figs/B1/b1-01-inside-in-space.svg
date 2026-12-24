@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.54pt" height="201.67pt" viewBox="0 0 297.54 201.67">
 <!-- figure b1-01-inside-in-space from figs/B1/b1-01-inside-in-space.py, function f; fig:cel-cube -->
-<metadata id="m3-figure">{"name": "b1-01-inside-in-space", "source": "figs/B1/b1-01-inside-in-space.py", "function": "f", "labels": ["fig:cel-cube"], "sha256": "d40269b658d5397789896feaed54778a3a20e0dddc3915446a079cdff0483168", "kind": "particles", "alt": "A cube with thin edges, 30 nm wide, seen a little from above. It holds 90 round proteins of 4.2 nm. The near ones are dark and the far ones pale. Many cover others, and between them you can look through the cube in only a few places."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-inside-in-space", "source": "figs/B1/b1-01-inside-in-space.py", "function": "f", "labels": ["fig:cel-cube"], "sha256": "a6f6ca9066507a9dcd0272d4f06374114b67b6a4567fd3521a125a21a4d7e561", "kind": "particles", "alt": "A cube with thin edges, 30 nm wide, seen a little from above. It holds 90 round proteins of 4.2 nm. The near ones are dark and the far ones pale. Many cover others, and between them you can look through the cube in only a few places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

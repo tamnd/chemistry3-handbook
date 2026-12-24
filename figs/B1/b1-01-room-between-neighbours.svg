@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b1-01-room-between-neighbours from figs/B1/b1-01-room-between-neighbours.py, function f; fig:cel-room -->
-<metadata id="m3-figure">{"name": "b1-01-room-between-neighbours", "source": "figs/B1/b1-01-room-between-neighbours.py", "function": "f", "labels": ["fig:cel-room"], "sha256": "f58e2541e81227daf60c2afff0149b29213f2bff827e3c831cdcca1f1857f73e", "kind": "particles", "alt": "Three large balls in a row, each 4.2 nm wide. From the middle of one to the middle of the next it is 6.7 nm. In the gap of 2.5 nm between two balls lie nine small circles in a row, molecules of water."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-room-between-neighbours", "source": "figs/B1/b1-01-room-between-neighbours.py", "function": "f", "labels": ["fig:cel-room"], "sha256": "b8a074ece9d040cf14828ad1288f34370a9161ecbee2f031226d14ba0ffbbb51", "kind": "particles", "alt": "Three large balls in a row, each 4.2 nm wide. From the middle of one to the middle of the next it is 6.7 nm. In the gap of 2.5 nm between two balls lie nine small circles in a row, molecules of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

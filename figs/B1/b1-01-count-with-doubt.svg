@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="155.07pt" viewBox="0 0 363.81 155.07">
 <!-- figure b1-01-count-with-doubt from figs/B1/b1-01-count-with-doubt.py, function f; fig:cel-doubt -->
-<metadata id="m3-figure">{"name": "b1-01-count-with-doubt", "source": "figs/B1/b1-01-count-with-doubt.py", "function": "f", "labels": ["fig:cel-doubt"], "sha256": "6e96d2e3b488e18577b4a1ed9392a1c30fcef20d112490fbb1226738b76f84a1", "kind": "graph", "alt": "Four rows with a dot at 3.0 million proteins and a bar for the range. Mass of the cell: 1.5 to 8.7 million. Shares of water and protein: 2.1 to 3.9 million. Mass of a mean protein: 2.5 to 3.8 million. Estimate of the book: 2 to 4 million."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-count-with-doubt", "source": "figs/B1/b1-01-count-with-doubt.py", "function": "f", "labels": ["fig:cel-doubt"], "sha256": "0f15f35e45f1b44bc16db6875604dc9edad23ebb66d11e87310ed1412c920c0c", "kind": "graph", "alt": "Four rows with a dot at 3.0 million proteins and a bar for the range. Mass of the cell: 1.5 to 8.7 million. Shares of water and protein: 2.1 to 3.9 million. Mass of a mean protein: 2.5 to 3.8 million. Estimate of the book: 2 to 4 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

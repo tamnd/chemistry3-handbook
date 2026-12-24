@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.96pt" height="140.67pt" viewBox="0 0 359.96 140.67">
 <!-- figure b1-01-thirty-four-protons from figs/B1/b1-01-thirty-four-protons.py, function f; fig:cel-34 -->
-<metadata id="m3-figure">{"name": "b1-01-thirty-four-protons", "source": "figs/B1/b1-01-thirty-four-protons.py", "function": "f", "labels": ["fig:cel-34"], "sha256": "a0adab659abd5a60c548f992b2226a244735563b0082e906c240df70dbdc9fe1", "kind": "particles", "alt": "Left, a rod with 34 dots, the free protons of the whole cell. A small square in it is marked, and lines lead from it to a large square on the right. The large square is full of small circles, half of them filled and half empty. They are the groups that hold a proton or can take one. No free proton is in it."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-thirty-four-protons", "source": "figs/B1/b1-01-thirty-four-protons.py", "function": "f", "labels": ["fig:cel-34"], "sha256": "1b8df9a9c42bb297b54548b95c885289d58acd33fedb84c41ac692029b31751f", "kind": "particles", "alt": "Left, a rod with 34 dots, the free protons of the whole cell. A small square in it is marked, and lines lead from it to a large square on the right. The large square is full of small circles, half of them filled and half empty. They are the groups that hold a proton or can take one. No free proton is in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

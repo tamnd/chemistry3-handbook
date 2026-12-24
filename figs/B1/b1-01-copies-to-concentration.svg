@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.61pt" height="187.47pt" viewBox="0 0 332.61 187.47">
 <!-- figure b1-01-copies-to-concentration from figs/B1/b1-01-copies-to-concentration.py, function f; fig:cel-copies -->
-<metadata id="m3-figure">{"name": "b1-01-copies-to-concentration", "source": "figs/B1/b1-01-copies-to-concentration.py", "function": "f", "labels": ["fig:cel-copies"], "sha256": "daee48ee2f7636eefd44df7daa212065db8ef7cb8416e88b455179d9d5a32c30", "kind": "graph", "alt": "A graph with powers of ten on both axes: concentration against the number of copies. The upper line is for a bacterium of 1 fL, the lower line for a human cell of 2000 fL. At 100 copies the upper line reads 0.17 micromole in a litre and the lower one 0.083 nanomole in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-copies-to-concentration", "source": "figs/B1/b1-01-copies-to-concentration.py", "function": "f", "labels": ["fig:cel-copies"], "sha256": "33eb2cac9aaa508064e92de97c36a89e82b4f35a2eb0f0171df3d260a10b39ff", "kind": "graph", "alt": "A graph with powers of ten on both axes: concentration against the number of copies. The upper line is for a bacterium of 1 fL, the lower line for a human cell of 2000 fL. At 100 copies the upper line reads 0.17 micromole in a litre and the lower one 0.083 nanomole in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

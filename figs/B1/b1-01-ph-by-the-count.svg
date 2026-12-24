@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure b1-01-ph-by-the-count from figs/B1/b1-01-ph-by-the-count.py, function f; fig:cel-ph -->
-<metadata id="m3-figure">{"name": "b1-01-ph-by-the-count", "source": "figs/B1/b1-01-ph-by-the-count.py", "function": "f", "labels": ["fig:cel-ph"], "sha256": "391173698cb5dce59f6e0f060378fe98f366e22aa32ea80de16fd78093b6df8b", "kind": "particles", "alt": "Three rods of one size with dots for the free protons. pH 7.2: 34 dots. pH 7.5: 17 dots. pH 7.8: 9 dots."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-ph-by-the-count", "source": "figs/B1/b1-01-ph-by-the-count.py", "function": "f", "labels": ["fig:cel-ph"], "sha256": "110aabf59c112c330fbc9e66180f3cb7f6d9cb648304c11c93db566db2d1b719", "kind": "particles", "alt": "Three rods of one size with dots for the free protons. pH 7.2: 34 dots. pH 7.5: 17 dots. pH 7.8: 9 dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

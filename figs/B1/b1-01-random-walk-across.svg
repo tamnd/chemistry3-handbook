@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b1-01-random-walk-across from figs/B1/b1-01-random-walk-across.py, function f; fig:cel-walk -->
-<metadata id="m3-figure">{"name": "b1-01-random-walk-across", "source": "figs/B1/b1-01-random-walk-across.py", "function": "f", "labels": ["fig:cel-walk"], "sha256": "613c7b69a0cd4967c91e62afbd3d84007f7a34af974b10f6abc11d3d530b0432", "kind": "particles", "alt": "Three squares of one scale with the crooked path of one protein after 1, 4 and 16 parts of the time. An open circle marks the start and a dot the end. A dashed circle marks the typical distance. Its radius is 1, 2 and 4 units, and the path has turned back on itself many times."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-random-walk-across", "source": "figs/B1/b1-01-random-walk-across.py", "function": "f", "labels": ["fig:cel-walk"], "sha256": "c7eb85b687e43e0d37a3323bcaaa82179ba4fa8d9a9babdd86a27b09903f44d8", "kind": "particles", "alt": "Three squares of one scale with the crooked path of one protein after 1, 4 and 16 parts of the time. An open circle marks the start and a dot the end. A dashed circle marks the typical distance. Its radius is 1, 2 and 4 units, and the path has turned back on itself many times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

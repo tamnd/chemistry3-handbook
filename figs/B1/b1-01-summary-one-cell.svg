@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b1-01-summary-one-cell from figs/B1/b1-01-summary-one-cell.py, function f; fig:cel-summary -->
-<metadata id="m3-figure">{"name": "b1-01-summary-one-cell", "source": "figs/B1/b1-01-summary-one-cell.py", "function": "f", "labels": ["fig:cel-summary"], "sha256": "b82d9b7233124d8bc5284e0ccf6581431072ac7363ac678f26e8ba8f1b770f31", "kind": "drawing", "alt": "A card. Left, a rod, 2 µm long and 1 µm wide, with its volume of 1 fL and its mass of 1 pg. Below it two round proteins, 6.7 nm from middle to middle, and the time to cross the cell by chance, 0.017 seconds. Right, a table: 23 billion molecules of water, 110 million ions of potassium, 3.0 million proteins, 7800 molecules of water for each protein, 34 free protons, 1.7 nmol/L for one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-summary-one-cell", "source": "figs/B1/b1-01-summary-one-cell.py", "function": "f", "labels": ["fig:cel-summary"], "sha256": "6f03483487fceb6820af2fb79b092041914f5038930d63581c1fef412cadfc94", "kind": "drawing", "alt": "A card. Left, a rod, 2 µm long and 1 µm wide, with its volume of 1 fL and its mass of 1 pg. Below it two round proteins, 6.7 nm from middle to middle, and the time to cross the cell by chance, 0.017 seconds. Right, a table: 23 billion molecules of water, 110 million ions of potassium, 3.0 million proteins, 7800 molecules of water for each protein, 34 free protons, 1.7 nmol/L for one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

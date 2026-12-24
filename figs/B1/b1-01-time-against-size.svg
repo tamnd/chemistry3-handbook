@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.1pt" height="176.47pt" viewBox="0 0 332.1 176.47">
 <!-- figure b1-01-time-against-size from figs/B1/b1-01-time-against-size.py, function f; fig:cel-time -->
-<metadata id="m3-figure">{"name": "b1-01-time-against-size", "source": "figs/B1/b1-01-time-against-size.py", "function": "f", "labels": ["fig:cel-time"], "sha256": "fc09df256d3a37eb592f031ec6cc37018cbe458a67dd1b90e2807e802d72ae53", "kind": "graph", "alt": "A graph with powers of ten on both axes: time against distance. The line for chance goes from 0.017 seconds at 1 micrometre to 530 years at 1 metre. The dashed line for a carrier rises half as steeply, from 1 second to 12 days. They cross at 60 micrometres and one minute."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-time-against-size", "source": "figs/B1/b1-01-time-against-size.py", "function": "f", "labels": ["fig:cel-time"], "sha256": "8ae7e84d800fae39d49498d8905cf57c2808e9dae638f30cfa6a1e7b8233f7d9", "kind": "graph", "alt": "A graph with powers of ten on both axes: time against distance. The line for chance goes from 0.017 seconds at 1 micrometre to 530 years at 1 metre. The dashed line for a carrier rises half as steeply, from 1 second to 12 days. They cross at 60 micrometres and one minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

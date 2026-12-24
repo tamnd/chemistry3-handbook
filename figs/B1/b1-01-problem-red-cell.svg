@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="163.52pt" viewBox="0 0 367.64 163.52">
 <!-- figure b1-01-problem-red-cell from figs/B1/b1-01-problem-red-cell.py, function f; fig:cel-problem-red-cell -->
-<metadata id="m3-figure">{"name": "b1-01-problem-red-cell", "source": "figs/B1/b1-01-problem-red-cell.py", "function": "f", "labels": ["fig:cel-problem-red-cell"], "sha256": "20f6eed30ffbbee1ee02689a8d13fa835f93a07685e44fa274194ab4c3402071", "kind": "particles", "alt": "Left, a red blood cell, cut through its middle: a flat body with a dent above and below, thick at the rim. A bar shows 2 micrometres. Lines lead from a tiny square in it to a large square of 30 nm. It holds 14 round proteins of one size, and dots of water fill the narrow gaps. A bar shows 10 nm."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-problem-red-cell", "source": "figs/B1/b1-01-problem-red-cell.py", "function": "f", "labels": ["fig:cel-problem-red-cell"], "sha256": "16db2b8a1e074c516083b783b0296491e43c15b311a3c0b727da56837974d6b1", "kind": "particles", "alt": "Left, a red blood cell, cut through its middle: a flat body with a dent above and below, thick at the rim. A bar shows 2 micrometres. Lines lead from a tiny square in it to a large square of 30 nm. It holds 14 round proteins of one size, and dots of water fill the narrow gaps. A bar shows 10 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
