@@ -1,0 +1,41 @@
+# F5, chapter 10. A thousand cells, each followed from event to event until its last copy has gone. The half-life is 10 minutes. The
+# dice are those of the program of the chapter (the generator PCG of Go with the seed 10), so the start shows the printed run. The
+# still picture is figs/F5/f5-10-time-of-the-last.py.
+inputs:
+  - key: n
+    label: {en: "Copies in each cell at the start", vi: "Số bản sao trong mỗi tế bào lúc đầu"}
+    min: 1
+    max: 60
+    step: 1
+    start: 30
+readout:
+  - key: mean
+    label: {en: "Mean of the 1000 cells (min)", vi: "Trung bình của 1000 tế bào (phút)"}
+    digits: 1
+  - key: exact
+    label: {en: "Exact mean (min)", vi: "Trung bình chính xác (phút)"}
+    digits: 1
+  - key: curve
+    label: {en: "The curve falls below one copy (min)", vi: "Đường cong xuống dưới một bản (phút)"}
+    digits: 1
+say:
+  one:
+    en: "With one copy the last one is also the first. It is most often gone early, and now and then it stays long."
+    vi: "Khi chỉ có một bản sao, bản cuối cùng cũng là bản đầu tiên. Nó thường mất sớm, và thỉnh thoảng ở lại rất lâu."
+  few:
+    en: "Few copies, and the heap leans to the left. Twice as many copies move the mean by less than ten minutes."
+    vi: "Ít bản sao, và đống cột dồn về bên trái. Gấp đôi số bản sao chỉ dời trung bình đi chưa đến mười phút."
+  many:
+    en: "On average the last copy goes {late} minutes after the moment when the curve falls below one."
+    vi: "Trung bình, bản cuối cùng mất sau lúc đường cong xuống dưới một bản {late} phút."
+# By hand: the exact mean is (1 + 1/2 + ... + 1/n) times 14.427 minutes, and the curve falls below one after 10 log2(n) minutes. The
+# means of the 1000 cells come from the Python twin of the program.
+checks:
+  - in: {n: 1}
+    out: {mean: 13.975668593024473, exact: 14.426950408889635, curve: 0, say: one}
+  - in: {n: 2}
+    out: {mean: 21.35325137121321, exact: 21.64042561333445, curve: 10, say: few}
+  - in: {n: 30}
+    out: {mean: 57.09516174043343, exact: 57.63548122194077, curve: 49.06890595608519, late: 9, say: many}
+  - in: {n: 60}
+    out: {mean: 67.44934982536837, exact: 67.51625836768457, curve: 59.06890595608519, late: 8, say: many}

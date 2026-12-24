@@ -28,7 +28,7 @@ chbFigure("angle-turner", (function () {
       for (k = 0; k < 3; k++) out += arm(v.angle + 120 * k, 0, k ? "#6B7280" : front, k ? 1.6 : 3.4);              // the one in front turns
       if (v.angle >= 15) out += letter(0, back);
       out += letter(v.angle, front);
-      out += text("num", CX, 244, vi ? "xanh: phía trước, tím: phía sau" : "blue: in front, violet: behind");
+      out += text("num", CX, 244, vi ? "xanh dương: phía trước, tím: phía sau" : "blue: in front, violet: behind");
       for (j = 0; j <= MOST; j += 4) out += line("grid", X0, py(j), X1, py(j)) + text("num", X0 - 6, py(j) + 4, t.num(j, 0), "end");
       for (a = 0; a <= 180; a += 60) out += line("tick", px(a), Y0, px(a), Y0 + 4) + text("num", px(a), Y0 + 18, t.num(a, 0) + "°");
       out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, 32);

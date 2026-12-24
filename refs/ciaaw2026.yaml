@@ -10,6 +10,8 @@ note: Read as single values on the pages of the elements, the masses and shares 
 uses:
   A1/09: "The molar masses of silver and chlorine in the tables since 1961."
   F5/01: "The masses of the elements in the first program, by way of elements.yaml."
+  F6/05: "The atomic weights in all sums, in four digits."
+  F6/09: "The atomic weights of today for the count of the forecasts."
   S15/03: The atomic masses on the tiles, in four digits.
   S15/05: "The atomic masses of the wall table, with which every slip is computed."
   S15/06: "The atomic masses in all sums, in four digits."

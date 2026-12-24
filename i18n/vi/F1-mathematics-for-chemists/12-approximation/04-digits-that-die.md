@@ -19,7 +19,7 @@ Không còn một phân tử nào ư? Giá trị đúng là $8{,}3\times10^{-11}
 
 Trên cân cũng xảy ra đúng chuyện ấy. Một nhà hoá học cần tìm khối lượng của một chút chất rắn màu trắng đã sấy khô trong chén nung. Chị cân chén khi rỗng, rồi cân cả chén lẫn chất rắn:
 $$ \qty{18.2573}{g} - \qty{18.2406}{g} = \qty{0.0167}{g}. $$
-Cả hai số chỉ đều có sáu chữ số. Hiệu của chúng có ba. Ba chữ số đầu giống nhau, 18,2, và chúng chỉ nói về cái chén. Chúng mất đi trong phép trừ, như ở @fig:apx-crucible.
+Cả hai số chỉ đều có sáu chữ số. Hiệu của chúng có ba. Ba chữ số đầu giống nhau, 18,2, và chúng chỉ nói về cái chén. Chúng mất đi trong phép trừ, như ở @fig:apx-crucible. Màn hình của cân hiện dấu chấm ở chỗ ta viết dấu phẩy, và nhiều máy tính bỏ túi cũng vậy.
 
 ::: figure fig:apx-crucible {fig=f1-12-crucible width=1}
 Hai lần cân và hiệu của chúng. Mỗi số chỉ có độ không đảm bảo 0,0001 g, còn hiệu thì có đến gấp đôi. Bên cạnh 18 g, chừng ấy chẳng là gì, nhưng bên cạnh 0,0167 g thì đáng kể.

@@ -33,7 +33,7 @@ chbFigure("exh-rate-slider", (function () {
         out.push('<text class="num" x="' + t.f2(x(h)) + '" y="' + (Y0 + 19) + '" text-anchor="middle">' + String(h).replace("-", "\u2212") + "</text>");
       });
       out.push('<text class="lab" x="' + W / 2 + '" y="' + (H - 6) + '" text-anchor="middle">' +
-        (t.lang === "vi" ? "khoảng cách tới điểm giữa, tính bằng héc" : "distance from the middle in hertz") + "</text>");
+        (t.lang === "vi" ? "khoảng cách đến chính giữa, héc" : "distance from the middle in hertz") + "</text>");
       out.push('<path d="' + path + '" fill="none" stroke-width="2.2" stroke-linejoin="round" ' + ink("stroke", BLUE) + "/>");
       return out.join("");
     },
