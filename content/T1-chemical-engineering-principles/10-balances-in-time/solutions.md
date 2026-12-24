@@ -41,8 +41,9 @@ title: Answers
 
 ## The data lab
 
-::: answer lab:tim-room
-1. The 9 February begins highest, with 1788 ppm. The 6 February ends lowest after five hours, with 440 ppm.
+These answers belong to @lab:tim-room.
+
+1. 9 February begins highest, with 1788 ppm. 6 February ends lowest after five hours, with 440 ppm.
 2. About 440 ppm. On 2, 5 and 6 February the room goes down to 440 to 450 ppm and then hardly changes. This number is read from the same sensor, and that is better than a number from a book.
 3. The first difference is 406 ppm, and 37 percent of it are 150. After one hour 153 are left. So the mean time is about 1.0 h.
 4. The first difference is 1348 ppm, and 37 percent of it are 499. After two hours 546 are left, and after three hours 314. So it is about 2.2 h.
@@ -51,7 +52,6 @@ title: Answers
 7. $60/0.92 = 65$ m³/h and $60/2.2 = 27$ m³/h.
 8. For example a door or a window that stood open, a fan that ran, or wind. None of them can be tested with this table.
 9. With 420 ppm: $2/\ln(426/66) = 1.07$ h. With 460 ppm: $2/\ln(386/26) = 0.74$ h. It moves by up to a fifth. The difference to 9 February is larger than that, so the finding stands.
-:::
 
 ## First steps
 
@@ -245,9 +245,11 @@ title: Answers
 
 ## Three stars
 
-::: answer exr:tim-not-so-clean-water
-**Hint.** At rest nothing changes. Put a zero on the left.
+::: hint exr:tim-not-so-clean-water
+At rest nothing changes. Put a zero on the left.
+:::
 
+::: answer exr:tim-not-so-clean-water
 *(b)* At $c_\mathrm{in}$. *(e)* After 1.4 mean times. Never fully.
 :::
 
@@ -263,9 +265,11 @@ title: Answers
 *(e)* The distance to the end falls from 40 to 10 mg/L: $\ln 4 = 1.4$ mean times. The value 10 mg/L is the end, and the curve only comes nearer to it.
 :::
 
-::: answer exr:tim-area-is-stored
-**Hint.** For (c), ask for the sign of the slope a moment before and a moment after the top.
+::: hint exr:tim-area-is-stored
+For (c), ask for the sign of the slope a moment before and a moment after the top.
+:::
 
+::: answer exr:tim-area-is-stored
 *(e)* At 23.3 min. The formula ends at minute 20, because the inflow cannot get smaller than zero.
 :::
 
@@ -281,9 +285,11 @@ title: Answers
 *(e)* At minute 20 the content is $20 + 120 - 120 = 20$ L, and the tap is closed. Then 6 L leave in each minute, and $20/6 = 3.3$ min. The formula of your friend lets the inflow go below zero, as if the tap sucked water up. A formula does not know when the world has changed.
 :::
 
-::: answer exr:tim-window-a-hand-open
-**Hint.** 0.1 m times the height of the window, and only half of it is for the way in. A person who walks slowly makes 1 m/s. Air at a gap is slower.
+::: hint exr:tim-window-a-hand-open
+0.1 m times the height of the window, and only half of it is for the way in. A person who walks slowly makes 1 m/s. Air at a gap is slower.
+:::
 
+::: answer exr:tim-window-a-hand-open
 About 3 hours, with a factor of two or three to both sides.
 :::
 
@@ -301,9 +307,11 @@ About 3 hours, with a factor of two or three to both sides.
 *(f)* The speed of the air. It depends on the wind and on the difference of temperature, and it can be three times larger or smaller. The volume of the flat is good to a tenth.
 :::
 
-::: answer exr:tim-half-in-an-hour
-**Hint.** What does the filter get in the second hour: dirty water as at the start, or water that is half clean?
+::: hint exr:tim-half-in-an-hour
+What does the filter get in the second hour: dirty water as at the start, or water that is half clean?
+:::
 
+::: answer exr:tim-half-in-an-hour
 *(a)* A quarter, and 3 percent. *(b)* 1.44 h. *(c)* 21 m³/h. *(d)* After 6.6 h. *(f)* 14 g.
 :::
 
@@ -323,9 +331,11 @@ About 3 hours, with a factor of two or three to both sides.
 *(g)* Ask: "How many cubic metres go through the filter in an hour, and which share of the dirt does it catch?" With these two numbers and the size of the pool you can do the sum yourself.
 :::
 
-::: answer exr:tim-the-tank-that-grows
-**Hint.** After 50 minutes there are not 100 L in the tank. How many are there?
+::: hint exr:tim-the-tank-that-grows
+After 50 minutes there are not 100 L in the tank. How many are there?
+:::
 
+::: answer exr:tim-the-tank-that-grows
 *(c)* More. *(d)* 500 g. *(e)* 2.5 g/L. The mass was further off.
 :::
 
