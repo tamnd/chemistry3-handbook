@@ -65,13 +65,14 @@ You can read this house like a sentence, from the roof down: think, try, make.
 What goes in at the top, and what comes out at the bottom? Let us follow a hundred new substances through the house.
 
 ::: figure fig:dye-machine {fig=f6-10-laboratory-as-a-machine width=1 interactive=laboratory-as-a-machine}
-One hundred new substances and five questions. The numbers in this figure are invented, to show the kind of thing that happens. The questions are real ones. Move on step by step, and look at the shelf on the right: it fills.
+One hundred new substances and five questions. The numbers in this figure are invented, to show the kind of thing that happens. The questions are real ones. Move on step by step, and look at the shelf at the bottom: it fills.
 :::
 
 The five questions are the ones that you have met. Is it a new substance, and do we know what it is? Does it stain a fibre? Does the colour hold in the washing and in the light? Can the works make it, always the same, at a price? Will a dyer buy it, when there are already ten blues on his shelf?
 
 In our invented house 100 go in and 2 are sold. That may look like a poor machine. Now watch the other 98. They are not thrown away. In 1901 Green tells of the German houses that they "have accumulated in their laboratories thousands of intermediate products ready at any time" for a new treatment [@gardner1915, page 202]. The shelf is a memory. Who has it does not walk the same dead end twice. And Perkin's son Frederick, a chemist too, put it like this in 1914:
 
+<!-- chb:allow W002 a quotation, word for word -->
 > It is really not the discovery of a new substance which is the chief thing, for thousands of substances have been discovered which have been put on one side as useless until the inventive mind came along and opened out new branches of industry.
 >
 > [@gardner1915, page 299]
@@ -92,8 +93,9 @@ For @chk:dye-machine. Five things and one door. Which of them came through it?
 
 Was this better than luck? For one kind of question, yes. Perkin's violet was a colour that nobody had ordered. A house with a plan can go the other way round: it takes a colour that the whole world already buys, and asks how to make *this* one.
 
-The largest such colour was blue. In October 1900 Heinrich Brunck of the Badische works tells chemists in Berlin about it. The technical work took more than twenty years, he says, and in Germany alone there are 152 patented inventions on this one substance [@gardner1915, page 205]. He is proud, and he does not say "I":
+The largest such colour was blue. In October 1900 Heinrich Brunck of the Badische works tells chemists in Berlin about it. The technical work took more than twenty years, he says, and in Germany there are 152 patented inventions on this one substance [@gardner1915, page 205]. He is proud, and he does not say "I":
 
+<!-- chb:allow W002 a quotation, word for word -->
 > this new industry is not an unexpected gift fallen from the heavens, but that in order to complete the task the intellectual labour and the industry of many men had to be co-ordinated, in an organised attempt to attain a definite object, for a number of years.
 >
 > [@gardner1915, page 218]

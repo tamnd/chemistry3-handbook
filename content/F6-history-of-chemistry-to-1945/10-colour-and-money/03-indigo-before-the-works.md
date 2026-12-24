@@ -30,7 +30,7 @@ Before we follow Eden, let us give the planters their best three points. They ar
 
 *They are the ones who get cheated.* A planter pays *before* the crop, as an advance. The planters say that many ryots take the money and never mean to deliver [@eden1860, page 28]. And in Rungpore, Mr Fergusson says, people sell the plant freely on the market, at four bundles for a rupee [@eden1860, page 29].
 
-These are not stupid points. If the third one is right, then nobody is forced, and the ryot is a trader like others. How could you find out? Do what the commission did next. Leave the characters of the people alone, and count one field.
+These are not stupid points. If the third one is right, then nobody is forced, and the ryot is a trader like others. How could you find out? Do what the commission did next. Put the characters of the people aside, and count one field.
 
 ## One beegah {#sec:dye-one-beegah}
 

@@ -6,6 +6,7 @@ title: What the Dyers Knew
 
 It is the end of the summer of 1856, and we are in Perth. William Perkin has come to Scotland with new samples of his violet, to the people who dye for a living. Silk is easy. Silk takes the violet out of the water so fast that the first problem will be to slow it down. Cotton is another matter.
 
+<!-- chb:allow W002 a quotation, word for word -->
 Cotton takes a little. You get a pale lilac, and no more. For more, Perkin would write later, "no suitable mordants were known for this colouring matter" [@gardner1915, page 150]. The printers of cotton cloth had two complaints on top of this. The violet did not stand their bleach, and it was dear [@gardner1915, page 151; @jubilee1906, page 11]. And the Pullars in Perth became careful. Should it turn out that the printers have no use for it, they wrote, "it will be questionable whether it would be wise to erect works for the quantity dyers alone will require" [@gardner1915, page 152].
 
 They were right to be careful. More people wear cotton than silk. A colour that only silk accepts is a colour for a few.
@@ -71,7 +72,7 @@ And the violet on cotton? It got its clamp too. "Mr Pullar and I separately disc
 ## Older than chemistry {#sec:dye-older-than-chemistry}
 
 ::: figure fig:dye-chintz {fig=f6-10-cloth-older-than-chemistry width=0.55}
-A piece of chintz from India, 18th century, painted and dyed cotton. Cooper Hewitt, Smithsonian Design Museum, 1973-51-28, gift of Josephine Howell, public domain.
+A piece of chintz from India, 18th century, painted and dyed cotton. Cooper Hewitt, Smithsonian Design Museum, 1973-51-28, gift of Josephine Howell, public domain. You see its upper part.
 :::
 
 We step back a hundred years, because we do not want you to think that dyeing on cotton began in Manchester. The flowers in @fig:dye-chintz were made in India in the 18th century. The reds are still red. Whoever did this knew what a mordant can do, and we do not know the name.

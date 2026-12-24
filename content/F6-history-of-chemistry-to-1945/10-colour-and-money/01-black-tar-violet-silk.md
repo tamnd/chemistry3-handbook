@@ -60,7 +60,7 @@ The definition has two halves. The words "that people build" are about chemistry
 A skein from the historical dye collection of the technical university in Dresden, with the label "Mauvein". The card shows no year that we can read. Photo by JWBE, 2012, CC0.
 :::
 
-You see a red kind of violet, a little dull. Do not trust the exact shade. The thread is old, and a camera and a printer have come between it and you. What you can trust is that there is still a violet to see.
+You see a violet that leans to the blue, a little dull. Do not trust the exact shade. The thread is old, and a camera and a printer have come between it and you. What you can trust is that there is still a violet to see.
 
 This was new. Violet was the colour that ran away. Robert Pullar, the dyer in Perth, had seen it all his life, and told it when he was an old man:
 
@@ -75,10 +75,12 @@ The dyers have two words for this. A colour that holds is *fast*. A colour that 
 The sentence with "If" is famous. We looked for it, and we found it three times.
 
 ::: example ex:dye-three-letters (Which "If" is the right one?)
+<!-- chb:allow W002 a quotation, word for word -->
 *Perkin in 1896*, in a lecture in memory of Hofmann, gives a long piece of the letter: "it is decidedly one of the most valuable that has come out for a very long time" [@gardner1915, page 150].
 
 *Perkin in 1906*, in a lecture in America: "it is decidedly the most valuable that has come out for a long time" [@jubilee1906, page 66].
 
+<!-- chb:allow W002 a quotation, word for word -->
 *Pullar in 1906*, who wrote the letter, at a dinner in London: "If it is possible to apply that in a practical way, it should be a very valuable thing" [@jubilee1906, page 54].
 
 What do we do with this? Look at what is *equal* in all three: the dyer finds the colour valuable, and he makes one condition. Then ask who had the paper in his hand. The text of 1896 is long, it has details about cotton and about the old violets, and it gives the day. So it looks like a copy, and we use it. The other two look like memory. In ten years "one of the most valuable" has grown into "the most valuable". Nobody was lying. A good story gets smoother each time it is told.

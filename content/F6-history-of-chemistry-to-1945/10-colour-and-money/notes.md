@@ -48,7 +48,7 @@ Perkin's own lecture of 1896 and the lectures on the colour trade are free on th
 
 - @fig:dye-violet: from a picture of the historical dye collection of the technical university in Dresden, by JWBE, 2012, Wikimedia Commons. CC0. The picture was cut to one skein. <https://commons.wikimedia.org/wiki/File:Historische_Farbstoffsammlung_DSC00350.JPG>
 - @fig:dye-samples: from the scan of Crace-Calvert's book of 1876, page 83, Internet Archive. Public domain. Cut to the two pieces and their captions. <https://archive.org/details/gri_c00033125001045000>
-- @fig:dye-chintz: chintz fragment, India, 18th century. Cooper Hewitt, Smithsonian Design Museum, 1973-51-28, gift of Josephine Howell. Public domain. <https://commons.wikimedia.org/wiki/File:Chintz_Fragment_(India),_18th_century_(CH_18481767).jpg>
-- @fig:dye-greenford: the works at Greenford Green, print by A. S. Cattell and Co. Wellcome Collection, M0014185. CC BY 4.0, not changed. <https://commons.wikimedia.org/wiki/File:Coal_Tar_Colour_Works_at_Greenford_in_1858_%26_1873._Wellcome_M0014185.jpg>
+- @fig:dye-chintz: chintz fragment, India, 18th century. Cooper Hewitt, Smithsonian Design Museum, 1973-51-28, gift of Josephine Howell. Public domain. Cut to its upper part. <https://commons.wikimedia.org/wiki/File:Chintz_Fragment_(India),_18th_century_(CH_18481767).jpg>
+- @fig:dye-greenford: the works at Greenford Green, print by A. S. Cattell and Co. Wellcome Collection, M0014185. CC BY 4.0, not changed but for its size. <https://commons.wikimedia.org/wiki/File:Coal_Tar_Colour_Works_at_Greenford_in_1858_%26_1873._Wellcome_M0014185.jpg>
 
 All other pictures of this chapter are drawn by programs.

@@ -68,7 +68,7 @@ You need about 45 minutes, a pencil, a ruler, squared paper and a pocket calcula
 
 **One year.** For 1899 you find 1,026,900 and 1,027,000: the same number, rounded. For 1900 you find 990,375 and 964,000, 2.7 percent apart. The commission wrote while the season was still running, and later tables often mend an early estimate. We suppose that this is the reason. The table does not say so.
 
-**Five years.** The mean of A is 1,412,072 acres, and B has 1,406,000. They are 0.4 percent apart, although the labels are one year off. Let us test the label. If B really meant 1893-94 to 1897-98, then with the four seasons that A gives, the season 1893-94 would need only 980,000 acres. That would be a jump of 72 percent in one year. This is not impossible, but we would rather believe that somebody has moved the label by a year. We have not seen the report itself, so it stays a suspicion.
+**Five years.** The mean of A is 1,412,072 acres, and B has 1,406,000. They are 0.4 percent apart, although the labels are one year off. Let us test the label. If B meant 1893-94 to 1897-98, then with the four seasons that A gives, the season 1893-94 would need only 980,000 acres. That would be a jump of 72 percent in one year. This is not impossible, but we would rather believe that somebody has moved the label by a year. We have not seen the report itself, so it stays a suspicion.
 
 **Crop against ship.** 98 percent and 99 percent. India grew this blue for others. That the two sources fit so well is the best sign that both counted something real.
 

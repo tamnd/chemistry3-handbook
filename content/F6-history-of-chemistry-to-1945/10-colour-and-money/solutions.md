@@ -81,7 +81,7 @@ title: Answers
 1. For B draw ten equal flat molecules. For A draw six of them and four others of several kinds. The formula of the blue is $\ce{C16H10N2O2}$ for both.
 2. A: $9/0.60 = 15.0$ crowns. B: $12/0.97 = 12.4$ crowns. B is cheaper, although the sack costs more.
 3. A: $600/262.3 = 2.29$ mol. B: $970/262.3 = 3.70$ mol.
-4. It is not foolish. The other colours are really there. Dye two pieces with the same amount of the blue molecule, one from each sack. Let ten customers choose who do not know which is which. If they choose A clearly more often than B, he is right.
+4. It is not foolish. The other colours are there. Dye two pieces with the same amount of the blue molecule, one from each sack. Let ten customers choose who do not know which is which. If they choose A much more often than B, he is right.
 :::
 
 ::: solution exr:dye-a-ton-of-blue

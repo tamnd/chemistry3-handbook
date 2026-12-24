@@ -2,7 +2,7 @@
 title: Wrong Ideas about Colour and Money
 ---
 
-We looked for studies on what learners believe about the *history* of dyes, and we found none. So the first two ideas below are ones that we *expect*. We have met them in films, in schoolbooks and in ourselves. The third one is about substances, and volume S1 has its home and its study.
+We looked for studies on what learners believe about the *history* of dyes, and we found none. So the first two ideas below are ones that we *expect*. The third one is about substances, and volume S1 has its home and its study.
 
 ::: misconception mis:dye-lucky-boy (It was only luck)
 "A boy of eighteen spills something, it is violet, and he is rich." What is missing in this sentence?
@@ -21,7 +21,7 @@ The other extreme is wrong as well: "It was all hard work." Without the lucky af
 
 Go through @sec:dye-who-paid with a pencil. The dyer gained and the shareholder gained. For Khosal Mundol and his village the crop had been a burden, and they might have been glad to see it go. For somebody who had no land and cut the plants for a wage it was a living. One and the same event is good for the first, good for the second and bad for the third. You cannot add this up into one word.
 
-And the other way round: "Then they should have left it alone." In that case the ryots of 1860 would have to answer you.
+And the other way round: "Then they should have kept their hands off it." In that case the ryots of 1860 would have to answer you.
 :::
 
 ::: misconception mis:dye-natural-other (A natural dye is another substance)

@@ -10,6 +10,7 @@ The letter comes from Scotland, and it begins with "If".
 
 It is 12 June 1856. William Perkin is eighteen years old. By day he is an assistant at the Royal College of Chemistry in London. In the evening he works at home, in a part of a room with a table and a few bottles. At Easter he had tried to make a medicine against malaria. What he got was a black mess. He did not throw it away. There was a violet in it, and the violet went into silk and stayed there when the sun shone on it. So he sent some pieces of silk to a dyer in Perth whom he did not know. This is the answer:
 
+<!-- chb:allow W002 a quotation, word for word -->
 > If your discovery does not make the goods too expensive, it is decidedly one of the most valuable that has come out for a very long time.
 >
 > [@gardner1915, page 150]
