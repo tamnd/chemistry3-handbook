@@ -8,4 +8,4 @@ Ten pairs for the lab `lab:wat-blood-numbers` in Chapter 2 of B1. `extract/pairs
 
 ## Uncertainty
 
-The set has no scatter and no doubt, because nothing was measured. The pKa of 6.1 is the value for blood at 37 °C that the chapter uses, and the pH is rounded to two digits after the point.
+The set has no scatter and no doubt, because nothing was measured. The pKa of 6.1 is the value for blood at 37 °C that the chapter uses. A blood gas machine uses 6.105 (Rocktaeschel and colleagues 2003, <https://doi.org/10.1186/cc2333>). In the set the pH is rounded to two digits after the point.
