@@ -1,1 +1,0 @@
-- Fixed: The plans of E1, F3, I1 and S14 name the right volumes for density, bands, semiconductors, plastics and nanochemistry.

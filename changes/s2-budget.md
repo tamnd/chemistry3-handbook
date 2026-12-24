@@ -1,1 +1,0 @@
-- Changed: The page budget of S2 is 200 pages in place of 130, as in S1, because the text for young readers is set in 14 pt. The number follows from the built chapters of S1; no page of S2 has been counted yet.
