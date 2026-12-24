@@ -1565,12 +1565,12 @@
 - id: priority
   term:
     en: priority
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/01-who-was-first
   prerequisites: [primary-source]
 - id: caloric
   term:
     en: caloric
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/04-the-ice-and-the-guinea-pig
   prerequisites: []
 - id: equivalent-weight
   term:
@@ -1612,14 +1612,14 @@
     vi: bộ ba nguyên tố
   forms:
     en: [triads]
-  home: F6/09-the-table
+  home: F6/09-the-table/01-three-in-a-row
   prerequisites: [relative-atomic-mass]
 - id: forecast-by-neighbours
   term:
     en: forecast by neighbours
   forms:
     en: [forecasts by neighbours]
-  home: F6/09-the-table
+  home: F6/09-the-table/04-the-gap-under-aluminium
   prerequisites: [periodic-law]
 - id: synthetic-dye
   term:

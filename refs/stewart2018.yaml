@@ -1,0 +1,15 @@
+key: stewart2018
+type: article
+authors: [Philip J. Stewart]
+title: "Mendeleev's predictions: success and failure"
+journal: "Foundations of Chemistry"
+volume: 21
+year: 2019
+pages: "3-9"
+doi: "10.1007/s10698-018-9312-0"
+url: "https://d-nb.info/1160866953/34"
+accessed: 2026-12-24
+open: true
+note: "Under the licence CC BY 4.0. Three forecasts with a description and the other ones without, with what became of them. It takes the list from the book of Scerri, which we did not open."
+uses:
+  F6/09: "The count of the forecasts, with those that no element fits."

@@ -18,7 +18,7 @@ In hospitals a small machine reads sodium, potassium, calcium, chloride and the 
 
 ## Where it goes
 
-Chapter 13 gives a budget to a number from an electrode. Chapter 14 looks at drift again, with charts for whole months. Volume A7 opens the reference electrode and the wall of the membrane, and lets a current flow on purpose. Why the slope is $RT \ln 10 / F$ is told in P7, Chapter 5. And how to lay the best line through points, with weights for the good ones, comes in P10.
+Chapter 13 gives a budget to a number from an electrode. Chapter 14 looks at drift again, with charts for whole months. Volume A7 opens the reference electrode and the wall of the membrane, and lets a current flow on purpose. Why the slope is $RT \ln 10 / F$ is told in P7, Chapter 5. And how to lay the best line through points, with weights for the good ones, is in F3, Chapter 9.
 
 ## Other books
 

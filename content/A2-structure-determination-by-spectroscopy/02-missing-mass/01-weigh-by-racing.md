@@ -50,7 +50,7 @@ Look at the root. The energy is the same for all, so an ion with four times the 
 Four ions with one charge have the masses 43 u, 44 u, 45 u and 58 u. They get a push of 3000 V and fly over 1.000 m. When do they arrive?
 
 One u is $1.6605 \times 10^{-27}$ kg, and the charge is $1.6022 \times 10^{-19}$ C. For 44 u, @eq:mas-energy gives
-$$ v = \sqrt{\frac{2 \times 1.6022\times10^{-19} \times 3000}{44 \times 1.6605\times10^{-27}}} = 1.147 \times 10^{5}\ \text{m/s} . $$
+$$ v = \sqrt{\frac{2 \times \qty{1.6022e-19}{} \times 3000}{44 \times \qty{1.6605e-27}{}}} = \qty{1.147e5}{m/s} . $$
 This is 115 km in one second. The metre takes 8.72 µs.
 
 For the others you need no new sum. The time goes with the root of the mass, so 45 u needs $8.72 \times \sqrt{45/44} = 8.82$ µs. In the same way 43 u needs 8.62 µs and 58 u needs 10.01 µs.

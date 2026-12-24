@@ -1,0 +1,11 @@
+key: epaleakweek2026
+type: web
+title: "Fix a Leak Week"
+publisher: "US Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/watersense/fix-leak-week
+accessed: 2026-12-24
+open: true
+note: "A faucet that drips once each second can waste more than 3000 gallons a year."
+uses:
+  T1/02: The water of a dripping tap in a year.

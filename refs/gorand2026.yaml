@@ -1,0 +1,11 @@
+key: gorand2026
+type: web
+title: "Package math/rand/v2"
+publisher: The Go Project
+year: 2026
+url: https://pkg.go.dev/math/rand/v2
+accessed: 2026-12-24
+open: true
+note: "The page of the random numbers in the standard library of Go."
+uses:
+  F5/10: "The dice of the kind PCG with a seed, that the same seed gives the same row, and that they are not for secrets."
