@@ -55,7 +55,7 @@ Three en lie on a prism, each along a straight edge. Show that such an ion is it
 :::
 
 ::: figure fig:cis-prism-bridges {fig=i2-03-prism-with-three-bridges width=1}
-Three en on a prism, the two forms. The mirror plane is drawn in grey. What is on one side of it is also on the other.
+Three en on a prism, the two forms. The mirror plane is drawn in green. What is on one side of it is also on the other.
 :::
 
 ## 1911 {#sec:cis-king}

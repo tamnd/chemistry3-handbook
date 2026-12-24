@@ -7,7 +7,7 @@ Back to the shelf. Two bottles, and an empty place for a third. How can a count 
 And your three numbers? Hexagon 3, prism 3 or 4, octahedron 2. The prism has a pair of hands among its forms, and a count of bottles does not see it.
 
 ::: figure fig:cis-summary {fig=i2-03-summary-what-counts-prove width=1}
-What was found, and what it does to the three shapes. A cross means ruled out, a question mark means unlikely, and a hook means that the result fits.
+What was found, and what it does to the three shapes. A cross means ruled out, a question mark means unlikely, and a tick means that the result fits.
 :::
 
 - *One form or two?* Turn, compare, cross out. Drawings are not forms.

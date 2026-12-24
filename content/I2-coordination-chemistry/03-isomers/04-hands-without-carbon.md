@@ -9,7 +9,7 @@ You would think that the case was closed in 1911. It was not, and the reason is 
 Since Pasteur and van 't Hoff everybody knew where hands come from. They come from carbon with four different neighbours. All substances known to turn light in solution had carbon in them. And what is in $\ce{[Co(en)3]^3+}$? Six atoms of carbon.
 
 ::: figure fig:cis-carbon {fig=i2-03-carbon-must-be-the-reason width=1}
-A doubt with three steps. Each step sounds fair. Which one would you attack?
+The doubt and the way out of it. On the left an ion with two hands and with carbon in its blades, on the right one with two hands and no carbon.
 :::
 
 "So the hands of your cobalt salt," somebody could say, "are only the old hands of carbon in a new coat." You can answer that no carbon atom of en has four different neighbours, since each has two hydrogens. That is a good answer. But it asks the doubter to accept a rule about *which* carbon has a hand and which has none, and then to accept that no other way exists. It is an argument. An experiment is better.
@@ -61,7 +61,7 @@ It does not show that all complexes with six neighbours are octahedra. It does n
 Why is this one salt so famous? Because it was a case where theory said beforehand: this must have two hands, although nobody has ever seen such a thing. A theory that explains what is known is pleasant to have. A theory that sticks its neck out like this, and keeps its head, is believed.
 
 ::: figure fig:cis-check-prove {fig=i2-03-check-what-does-it-prove width=1}
-For @chk:cis-what-does-it-prove. One result in the middle, and three claims that somebody hangs on it.
+For @chk:cis-what-does-it-prove. Three claims that somebody hangs on one result.
 :::
 
 ::: check chk:cis-what-does-it-prove

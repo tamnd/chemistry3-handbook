@@ -15,7 +15,7 @@ More forms than a shape allows: by @law:cis-what-a-count-proves the octahedron i
 Read the last sentence of the law again. It holds *when the forms differ only in the places of the ligands*. These two do not. The place is the same, and the ligand is the same. What is different is the atom that touches the metal.
 
 ::: figure fig:cis-yellow-red {fig=i2-03-yellow-and-red width=1}
-The two salts in three views. In the yellow one nitrogen holds the cobalt, in the red one an oxygen does. The colours are drawn after the words of the sources and are not measured.
+The two salts, each as crystals in a bottle and as a drawing of the ion without its ammonia. In the yellow one nitrogen holds the cobalt, in the red one an oxygen does. The colours are drawn after the words of the sources and are not measured.
 :::
 
 You were warned. In the prediction of Chapter 2 you had to say which atom of nitrite takes the free place at a metal, and the answer was: it can be the one or the other. The nitrogen has a free pair, and so has each oxygen (@sec:lig-kappa).
