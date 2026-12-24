@@ -13,11 +13,11 @@ The rules in ten pictures.
 Read the rules once with the person who will sit at the table with you. The safety box of each lab adds its own.
 
 1. **An adult is there** in the three labs with water, from the first drop to the last rinse. The adult also does the cutting, and puts the scissors away before a game begins.
-2. **No child under six years is in the room** in a lab with water, except with an adult who watches only the child. Small paper, cards and string go into a mouth quickly, so count them and put them away.
+2. **No child under six years is in the room** in a lab with water, except with an adult who watches only the child. No child under six plays the games with paper, cards or string either, and an adult stays in the room while the pieces lie there, because small things go into a mouth quickly. Count them at the end and put them away. No string is longer than your hand, and nobody puts one round a neck, an arm or a finger.
 3. **Warm water has 50 °C at most,** because hotter water burns the skin. It comes from the tap, never from a kettle, a cooker or a flame. The thermometer goes in before any hand does.
-4. **Water on one table, electricity on another.** The computer, its charger and every lamp with a cable stay away from the water. The phone is not on its charger.
+4. **Water on one table, electricity on another.** The computer, its charger and every lamp with a cable stay away from the water. The phone is not on its charger. Wipe up each spill at once, because a wet floor is slippery.
 5. **The food colour:** at most 3 mL in one lab, on a tray, with old clothes and safety glasses, for a drop can jump. Somebody who does not tolerate food colours does not do these labs.
-6. **Nobody drinks from the lab.** Write "not for drinking" on each glass. The water goes into the sink right after the pictures.
+6. **Nobody drinks from the lab.** Write "not for drinking" on each glass. The water goes into the sink right after the pictures. Wash the glasses, the dish and the spoon with soap before anybody uses them again.
 7. **The phone over the dish** lies on a flat board across two low piles of books, 20 cm at most, and an adult builds it.
 8. **The lid of the battery stays closed,** and the thermometer goes out of the reach of small children after the lab. A button battery that is swallowed can do severe damage within two hours [@poisoncontrolbattery2026].
 9. **If glass breaks,** an adult picks up the pieces, with thick gloves or with a brush and a pan. Nobody walks there with bare feet until it is done.
@@ -39,4 +39,5 @@ Read the rules once with the person who will sit at the table with you. The safe
 - **Read a program of a stranger before you start it,** ours too. It can do on your computer what you can do.
 - **No password, no name and no address** goes into a program or into a folder that you give away (@sec:onc-never).
 - **The server of Chapter 12 answers only your own computer.** Do not open it to others.
+- **Do not touch a hot or smoking plug.** Leave the room, take everybody with you, and call the emergency number.
 - **Sit well, and stop.** After half an hour look out of the window. Most mistakes are found there.
