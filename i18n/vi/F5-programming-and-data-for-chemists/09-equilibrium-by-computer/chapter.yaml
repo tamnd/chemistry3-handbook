@@ -1,0 +1,47 @@
+title: "Máy tính đi tìm cân bằng"
+budget: 40
+concepts: [component]
+figures:
+  - f5-09-opening-well
+  - f5-09-three-views-bottle
+  - f5-09-letters-and-words
+  - f5-09-minus-one-h
+  - f5-09-table-of-the-bottle
+  - f5-09-choose-the-stones
+  - f5-09-check-stones
+  - f5-09-error-one-after-another
+  - f5-09-where-is-the-calcium
+  - f5-09-total-of-h
+  - f5-09-count-the-unknowns
+  - f5-09-charge-as-a-check
+  - f5-09-check-totals
+  - f5-09-below-zero
+  - f5-09-powers-as-a-ladder
+  - f5-09-log-is-safe
+  - f5-09-one-step-on-paper
+  - f5-09-cap-the-step
+  - f5-09-code-of-the-balances
+  - f5-09-twelve-steps
+  - f5-09-check-step
+  - f5-09-fifteen-bars
+  - f5-09-three-sentences
+  - f5-09-phosphate-shares
+  - f5-09-drip-the-acid
+  - f5-09-check-read
+  - f5-09-two-tables-two-answers
+  - f5-09-shake-the-constants
+  - f5-09-missing-species
+  - f5-09-error-program-found-it
+  - f5-09-activities-left-out
+  - f5-09-lab-buffer-table
+  - f5-09-problem-hard-water
+  - f5-09-problem-lemon
+  - f5-09-answer-lemon
+  - f5-09-summary-bottle
+sims: []
+data: [P2/phosphate-buffers-nbs]
+sources: [ball1991, bates1943, harveyacpka2026, hem1985, parkhurst2013, plummer1982, usgswateq4f2026, white1958]
+source: content/F5-programming-and-data-for-chemists/09-equilibrium-by-computer/chapter.yaml
+source_hash: dbfdca77
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1420,6 +1420,7 @@
 - id: component
   term:
     en: component
+    vi: cấu tử
   forms:
     en: [components]
   home: F5/09-equilibrium-by-computer/01-building-stones

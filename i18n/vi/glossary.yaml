@@ -1638,6 +1638,71 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: component
+    vi: cấu tử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: species (kind of particle)
+    vi: dạng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ion pair
+    vi: cặp ion
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: total (of a component)
+    vi: tổng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recipe (what was put in)
+    vi: công thức pha
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: balance (of a component)
+    vi: cuốn sổ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: miss (of a balance)
+    vi: phần còn lệch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: guess (starting value)
+    vi: số đoán
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tangent
+    vi: tiếp tuyến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: power of ten
+    vi: luỹ thừa của mười
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: data file
+    vi: tệp dữ liệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: limestone
+    vi: đá vôi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: well water
+    vi: nước giếng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: slice
     vi: slice
     home: F5
