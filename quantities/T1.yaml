@@ -67,6 +67,11 @@
   dim: 1
   unit: 1
   home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: \omega
+  name: humidity ratio
+  dim: 1
+  unit: 1
+  home: T1/06-gases-liquids-and-vapour-pressure
 - symbol: Z
   name: compression factor
   dim: 1

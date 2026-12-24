@@ -72,7 +72,7 @@ chbFigure("write-the-steps", (function () {
         y = Y1 - (Y1 - Y0) * rows[j][1][i] - 9;
         out += text(x, y.toFixed(1), "ABC"[i], "middle", HUE[i]);
       }
-      return out + text(X0 + 8, 20, vi ? "phần của lượng ban đầu" : "share of the start") + text((X0 + X1) / 2, 256, vi ? "thời gian, s" : "time in s", "middle");
+      return out + text(X0 + 8, 20, vi ? "tỉ lệ so với lúc đầu" : "share of the start") + text((X0 + X1) / 2, 256, vi ? "thời gian, s" : "time in s", "middle");
     },
   };
 })());

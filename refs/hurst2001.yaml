@@ -1,0 +1,12 @@
+key: hurst2001
+type: article
+authors: ["Laurence D. Hurst", "Alexa R. Merchant"]
+title: "High guanine-cytosine content is not an adaptation to high temperature: a comparative analysis amongst prokaryotes"
+journal: "Proceedings of the Royal Society of London. Series B: Biological Sciences"
+volume: "268"
+year: 2001
+pages: "493-497"
+doi: 10.1098/rspb.2000.1397
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/12: "A problem on hot springs: the title says that a large share of G and C is no adaptation to heat."

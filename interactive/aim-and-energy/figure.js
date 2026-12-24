@@ -29,7 +29,7 @@ chbFigure("aim-and-energy", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", hit = v.b <= 1, c = Math.sqrt(Math.max(0, 1 - v.b * v.b)), px = QX - 2 * R0 * c, py = QY - 2 * R0 * v.b, k = 128 / 200, base = 196;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      out.push(text("lab", 88, 18, vi ? "lần gặp" : "the meeting"), text("lab", 236, 18, vi ? "bia, nhìn dọc đường bay" : "target, seen along the way"), text("lab", 388, 18, vi ? "năng lượng (kJ/mol)" : "energy (kJ/mol)"));
+      out.push(text("lab", 88, 18, vi ? "cuộc gặp" : "the meeting"), text("lab", 236, 18, vi ? "tấm bia, nhìn dọc đường đi" : "target, seen along the way"), text("lab", 388, 18, vi ? "năng lượng (kJ/mol)" : "energy (kJ/mol)"));
       out.push(disc(QX, QY, R0, "#64748B", 0.4), disc(px, py, R0, "#1D4ED8", 0.4), disc(QX, QY, 1.6, "#64748B", 1), disc(px, py, 1.6, "#1D4ED8", 1));
       if (hit) {
         out.push(line("ref", px - 38 * c, py - 38 * v.b, QX + 38 * c, QY + 38 * v.b));
@@ -38,7 +38,7 @@ chbFigure("aim-and-energy", (function () {
         out.push(arrow(px - 50, py, px + 60, py, "#334155", 1.7));
       }
       out.push(disc(236, QY, 54, "#334155", 0.1), m.spot > 0 ? disc(236, QY, 54 * m.spot, "#B45309", 0.35) : "", disc(236, QY - 54 * v.b, 3.4, "#1D4ED8", 1));
-      out.push(text("num", 236, 212, m.spot > 0 ? (vi ? "vùng tốt: đến " : "good spot: up to ") + t.num(m.spot, 2) + " d" : (vi ? "không có vùng tốt" : "no good spot"), "middle"));
+      out.push(text("num", 236, 212, m.spot > 0 ? (vi ? "vết tốt: đến " : "good spot: up to ") + t.num(m.spot, 2) + " d" : (vi ? "không có vết tốt" : "no good spot"), "middle"));
       [[352, v.e, "#334155", vi ? "tất cả" : "all"], [412, m.part, "#86198F", vi ? "dọc đường nối tâm" : "along the line"]].forEach(function (b) {
         out.push('<rect x="' + (b[0] - 14) + '" y="' + (base - k * b[1]).toFixed(2) + '" width="28" height="' + (k * b[1]).toFixed(2) + '" fill="' + b[2] + '" fill-opacity="0.45" stroke="' + b[2] + '"/>');
         out.push(text("num", b[0], base - k * (b[1] > 38 && b[1] < 50 ? 50 : b[1]) - 5, t.num(b[1], 0)), text("num", b[0], base + 15, b[3]));

@@ -76,7 +76,7 @@ Quartz itself comes in two forms, with a left and with a right spiral. In nature
 
 ## Thirty-two boxes {#sec:fbd-classes}
 
-A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. Chapter 13 proves it. With this condition there are not endlessly many boxes, but 32. We count them with a program (`data/F7/crystal-classes`).
+A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. @sec:wlp-turned-step shows why. With this condition there are not endlessly many boxes, but 32. We count them with a program (`data/F7/crystal-classes`).
 
 ::: figure fig:fbd-thirty-two {fig=f7-03-thirty-two-boxes width=1}
 The 32 crystal classes with the names of Chapter 2. Four marks: a centre, only turns, a direction at rest, a voltage from a push.

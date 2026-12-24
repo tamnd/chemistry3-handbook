@@ -10,7 +10,7 @@ inputs:
     step: 0.1
     start: 3
   - key: shift
-    label: {en: "Shift of the method", vi: "Phương pháp bị lệch"}
+    label: {en: "Shift of the method", vi: "Độ dịch của phương pháp"}
     unit: "s"
     min: 0
     max: 3
@@ -18,26 +18,26 @@ inputs:
     start: 1
 readout:
   - key: rest
-    label: {en: "Days until a false alarm", vi: "Số ngày đến một báo động giả"}
+    label: {en: "Days until a false alarm", vi: "Số ngày đến lúc báo động giả"}
     unit: ""
     digits: 0
   - key: fault
-    label: {en: "Days until the shift is seen", vi: "Số ngày đến khi thấy sai lệch"}
+    label: {en: "Days until the shift is seen", vi: "Số ngày đến lúc thấy độ dịch"}
     unit: ""
     digits: 1
 say:
   same:
     en: "There is no shift. Each alarm is a false one."
-    vi: "Không có sai lệch nào. Mọi báo động đều là giả."
+    vi: "Không có độ dịch nào. Mọi báo động đều là giả."
   rings:
     en: "The limits are narrow. The chart sees the shift early, and it also rings often for nothing."
-    vi: "Giới hạn hẹp. Biểu đồ thấy sai lệch sớm, nhưng cũng hay báo động vô cớ."
+    vi: "Giới hạn hẹp. Biểu đồ thấy độ dịch sớm, nhưng cũng hay báo động vô cớ."
   middle:
     en: "Near three standard deviations a false alarm comes about once in one or two years of work."
-    vi: "Ở gần ba độ lệch chuẩn, khoảng một hai năm làm việc mới có một báo động giả."
+    vi: "Ở gần ba độ lệch chuẩn, cứ một hai năm làm việc thì có khoảng một báo động giả."
   sleeps:
     en: "The limits are wide. The chart is quiet, and a true shift can hide for a long time."
-    vi: "Giới hạn rộng. Biểu đồ im lặng, và một sai lệch thật có thể ẩn nấp rất lâu."
+    vi: "Giới hạn rộng. Biểu đồ yên lặng, và một độ dịch thật có thể ẩn nấp rất lâu."
 # By hand: outside 3 s lies 0.0026998 of the bell, and 1/0.0026998 = 370.4. After a shift of 1 s it is 0.0227501 + 0.0000317, so 43.9 days.
 checks:
   - in: {limit: 3, shift: 1}
