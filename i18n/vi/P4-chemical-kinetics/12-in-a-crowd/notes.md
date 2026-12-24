@@ -22,7 +22,7 @@ Một tế bào sống không phải là một cốc nước. Một phần ba b�
 
 ## Từ đây đi tiếp
 
-Trong Chương 13, bạn thấy người ta đo thế nào những gì xong xuôi trong một micrôgiây. Trong M4, các enzyme đến gần giới hạn, và một số enzyme chuyền bạn phản ứng của mình từ enzyme này sang enzyme kế tiếp, nên nó không hề phải bơi. Trong P7, bạn gặp đám mây ion với lí thuyết đầy đủ. P12 có những electron nhảy giữa hai bạn phản ứng, và ở đó dung môi không chỉ là kẻ giữ: chuyển động của nó *chính là* đường qua đèo. O1 đã dùng dung môi để chọn giữa hai cơ chế (@mod:sub-solvent).
+Trong Chương 13, bạn thấy người ta đo thế nào những gì xong xuôi trong một micrôgiây. Trong B6, các enzyme đến gần giới hạn, và một số enzyme chuyền bạn phản ứng của mình từ enzyme này sang enzyme kế tiếp, nên nó không hề phải bơi. Trong P7, bạn gặp đám mây ion với lí thuyết đầy đủ. P12 có những electron nhảy giữa hai bạn phản ứng, và ở đó dung môi không chỉ là kẻ giữ: chuyển động của nó *chính là* đường qua đèo. O1 đã dùng dung môi để chọn giữa hai cơ chế (@mod:sub-solvent).
 
 ## Những cuốn sách khác
 

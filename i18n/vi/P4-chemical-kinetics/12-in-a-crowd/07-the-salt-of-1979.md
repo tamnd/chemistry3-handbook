@@ -61,4 +61,4 @@ Hãy làm phần của mình trước. Đây là các con số của chúng tôi
 Tám điểm, bốn nhiệt độ, bốn đường thẳng. Ai chỉ nhìn xem nó có thẳng không thì nói "định luật đã được chứng minh", và bài báo nói đúng như thế. Hai câu hỏi nữa sẽ giúp bạn. *Độ dốc* có phải là độ dốc mà định luật cho không? Và các điểm có nằm trong *phạm vi* mà định luật được dành cho không? Một đường thẳng qua được cái nhìn đầu tiên, vì trên một đoạn ngắn thì gần như đường cong trơn nào cũng thẳng.
 :::
 
-Tiếp theo bạn sẽ đo gì? Cùng phản ứng ấy ở 0,002 đến 0,05 mol/L, nơi định luật phải đứng vững hoặc đổ. Rồi cùng $I$ ấy với sodium chloride thay cho kali chloride. Nếu các điện tích gây ra chuyện này thì không có gì thay đổi. Nếu ion kali gây ra nó thì bạn thấy ngay.
+Tiếp theo bạn sẽ đo gì? Cùng phản ứng ấy ở 0,002 đến 0,05 mol/L, nơi định luật phải đứng vững hoặc đổ. Rồi cùng $I$ ấy với natri chloride thay cho kali chloride. Nếu các điện tích gây ra chuyện này thì không có gì thay đổi. Nếu ion kali gây ra nó thì bạn thấy ngay.
