@@ -10,7 +10,4 @@ accessed: 2026-12-24
 note: "Data set, licence CC BY 4.0, with the paper of the same title in Fuel Cells 2026, 10.1002/fuce.70057, which was read for the conditions of the test."
 uses:
   P7/07: "The voltage of ten fuel cells at fifteen loads, down and up."
-<<<<<<< HEAD
   P7/13: "The voltage of ten fuel cells at fifteen loads, taken apart into three losses."
-=======
->>>>>>> p7-ch12
