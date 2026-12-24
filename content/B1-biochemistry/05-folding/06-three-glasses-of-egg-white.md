@@ -18,10 +18,10 @@ All substances come from the food shop, so there is no pictogram. The dangers ar
 - *Vinegar* is vinegar for food with 5 percent acid or less. No cleaning product is on the table.
 - *No heat.* Nobody heats anything for this lab. The cooked piece was made for a meal, by the person who always cooks.
 - *Who is there.* No child under six years and no animal is in the room from the first step until all is put away.
-- *Throw it away* on the same day. The liquids go into the sink with plenty of cold water, and all pieces of egg and the shell into the waste bin for food. Wash glasses, spoons, table and hands with soap.
+- *Throw it away* on the same day. The liquids go into the sink with plenty of cold water, and all pieces of egg and the shell into the waste bin for food. Wash the glasses, the cup of the egg, spoons, table and hands with soap.
 - *Broken glass.* An adult picks it up with gloves or a thick cloth.
-- *In an eye:* rinse at once with much running water. Somebody calls the poison centre or the emergency number while you rinse. If you are by yourself, rinse for 15 to 20 minutes first [@poisoncontrol2026].
-- *If something else goes wrong,* call the poison centre or the emergency number. Write the number here before you start: ______
+- *In an eye:* rinse at once with much running water. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first [@poisoncontrol2026].
+- *Help.* Call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. For something swallowed or in an eye, call the poison centre. Write the number here before you start: ______
 :::
 
 You need four clear glasses, four teaspoons, a cup, a pencil and paper. A teaspoon holds about 5 mL. The work takes an hour and a half, and most of it is waiting. An adult works with you.
