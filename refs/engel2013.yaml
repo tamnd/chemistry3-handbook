@@ -1,0 +1,13 @@
+key: engel2013
+type: preprint
+authors: [Nicholas Engel, Sergey I. Bokarev, Edlira Suljoti, Raul Garcia-Diez, Kathrin M. Lange, Kaan Atak, Ronny Golnak, Alexander Kothe, Marcus Dantz, Oliver Kühn, Emad F. Aziz]
+title: "Chemical Bonding in Aqueous Ferrocyanide: Experimental and Theoretical X-ray Spectroscopic Study"
+publisher: arXiv
+year: 2013
+arxiv: "1312.0236"
+url: https://arxiv.org/abs/1312.0236
+accessed: 2026-12-24
+open: true
+note: "Table 1 and the text beside it. The book cites single values and copies nothing."
+uses:
+  I2/08: "The share of iron d in four orbitals of the ion with six cyanide, from two computations that agree on one of them only."

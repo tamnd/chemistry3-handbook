@@ -10,3 +10,4 @@ open: true
 note: "Tables with the measured bands of complexes of chromium(III), nickel(II) and vanadium(III) in cm-1, among them the complexes of nickel with water, ammonia and ethane-1,2-diamine. Licence CC BY-NC-SA 4.0, so the book cites single values and copies nothing."
 uses:
   I2/04: "The three bands of nickel with water, ammonia and ethane-1,2-diamine, and the first band of chromium with fluoride."
+  I2/08: "The gap of chromium with fluoride and the first bands of nickel with water and ammonia."
