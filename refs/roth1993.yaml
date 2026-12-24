@@ -1,0 +1,14 @@
+key: roth1993
+type: article
+authors: [Katherine C. Roth, David M. Meyer, Isabel Hawkins]
+title: Interstellar cyanogen and the temperature of the cosmic microwave background radiation
+journal: The Astrophysical Journal
+volume: 413
+year: 1993
+pages: L67
+doi: 10.1086/186961
+accessed: 2026-12-24
+open: false
+note: The temperature of the radiation of the sky at a wavelength of 2.64 mm, from the first levels of turning of CN in five clouds between the stars. We read only the abstract, in the reports server of NASA (19930071093).
+uses:
+  P6/02: "The wavelength of the first step of CN, 2.64 mm, and the temperature from five clouds, 2.73 K."

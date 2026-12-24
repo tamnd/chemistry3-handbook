@@ -1,0 +1,16 @@
+key: smith2015
+type: article
+authors: [Trevor I. Smith, Donald B. Mountcastle, John R. Thompson]
+title: Student understanding of the Boltzmann factor
+journal: Physical Review Special Topics - Physics Education Research
+volume: 11
+number: 2
+year: 2015
+pages: "020123"
+doi: 10.1103/PhysRevSTPER.11.020123
+accessed: 2026-12-24
+open: true
+note: Many students do not see when the Boltzmann factor applies, and do not connect it with the number of ways. We read only the abstract.
+uses:
+  P6/02: "Students do not connect the factor with a number of ways, and do not see when it applies."
+  P6/03: "Students do not connect the factor with a number of ways."
