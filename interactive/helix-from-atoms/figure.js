@@ -54,7 +54,7 @@ chbFigure("helix-from-atoms", (function () {
       return { bonds: HOLDS.length, mean: sum / HOLDS.length, say: v.show === 1 ? "atoms" : "ribbon" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 18 }, parts = [], vi = t.lang === "vi", ends;
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 17 }, parts = [], vi = t.lang === "vi", ends;
       function on(p) { return S.place(p, o, true); }
       if (v.show === 1) {
         ATOMS.forEach(function (a) {
