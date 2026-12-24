@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.6pt" height="165.7pt" viewBox="0 0 361.6 165.7">
-<!-- figure q1-00-safety-page from figs/Q1/q1-00-safety-page.py, function ten; no label -->
-<metadata id="m3-figure">{"name": "q1-00-safety-page", "source": "figs/Q1/q1-00-safety-page.py", "function": "ten", "labels": [], "sha256": "fbb4328b183313c2085d4f7f1cb0852224d2739c1ee2cf1540c16c60a3b77155", "kind": "drawing", "alt": "Ten small pictures. A small child, crossed out. A large person behind a table. A small lamp with a striped resistor in its wire. A wall socket, a block battery and a flat round cell, crossed out. A small lamp that shines on a sheet of paper, and an eye above it that looks at the paper. Safety glasses. Two hands that pull a band, crossed out. A pocket scale from below, with a screw on the lid of its battery. A spoon with salt, crossed out. A sheet with a line for the poison centre and one for the emergency number."}</metadata>
+<!-- figure q1-00-safety-page from figs/Q1/q1-00-safety-page.py, function ten; fig:q1-safety-page -->
+<metadata id="m3-figure">{"name": "q1-00-safety-page", "source": "figs/Q1/q1-00-safety-page.py", "function": "ten", "labels": ["fig:q1-safety-page"], "sha256": "fbb4328b183313c2085d4f7f1cb0852224d2739c1ee2cf1540c16c60a3b77155", "kind": "drawing", "alt": "Ten small pictures. A small child, crossed out. A large person behind a table. A small lamp with a striped resistor in its wire. A wall socket, a block battery and a flat round cell, crossed out. A small lamp that shines on a sheet of paper, and an eye above it that looks at the paper. Safety glasses. Two hands that pull a band, crossed out. A pocket scale from below, with a screw on the lid of its battery. A spoon with salt, crossed out. A sheet with a line for the poison centre and one for the emergency number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

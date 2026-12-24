@@ -78,7 +78,7 @@ Total: 11 volumes, 6,433 pages.
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
 | 1 | F7 Symmetry and Group Theory in Chemistry | 380 | 96 | F1, P1 |
-| 2 | Q1 Quantum Chemistry | 500 | 79 | P2, F1 |
+| 2 | Q1 Quantum Chemistry | 738 | 79 | P2, F1 |
 | 3 | I2 Coordination Chemistry | 440 | 58 | I1, F7 |
 | 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
 | 5 | P7 Electrochemistry | 420 | 42 | P3, P4 |
@@ -93,7 +93,7 @@ Total: 11 volumes, 6,433 pages.
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
 | 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 6,500 pages.
+Total: 15 volumes, 6,738 pages.
 
 ### Phase 6: year 4
 

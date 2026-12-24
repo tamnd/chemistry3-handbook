@@ -80,7 +80,7 @@ P23|Water, Ice and Aqueous Interfaces|research||380|P11,P13,Q5|||66,68,69
 P24|Watching Reactions as They Happen|research||380|P14,P16||E13|73,67
 P25|The Electrochemical Interface|research||400|P12,P13,Q5|||72,66
 P26|Frontiers of Magnetic Resonance|research||380|P15||Q12|77
-Q1|Quantum Chemistry|undergraduate|3|500|P2,F1|A2,N4|Q1|65
+Q1|Quantum Chemistry|undergraduate|3|738|P2,F1|A2,N4|Q1|65
 Q2|Computational Chemistry|undergraduate|4|440|P6,F5|||65
 Q3|Electronic Structure Theory|graduate||520|Q2,F7|C3|Q3|65
 Q4|Density Functional Theory|graduate||460|Q3|N17|C1|65,76
@@ -359,6 +359,7 @@ PAGES_FROM_DRAFTS = {
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 48, counted in their own draft (docs/plan/volumes/O1.md, section 2.3).",
  "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
  "P4": "counted in the draft of the whole volume: 15 chapters 652, front matter 18, back matter with the index 23, solutions 58 (docs/plan/volumes/P4.md, section 2.3).",
+ "Q1": "counted in the draft of the whole volume: 14 chapters 646, front matter 18, back matter with the index 24, solutions 50 (docs/plan/volumes/Q1.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",

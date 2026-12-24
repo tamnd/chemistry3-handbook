@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure q1-00-kit-matrix from figs/Q1/q1-00-kit-matrix.py, function matrix; no label -->
-<metadata id="m3-figure">{"name": "q1-00-kit-matrix", "source": "figs/Q1/q1-00-kit-matrix.py", "function": "matrix", "labels": [], "sha256": "a34a79b038749cc312c3cf4d763947902754249016b4f842e61579fe2907a73f", "kind": "map", "alt": "A table of dots with nine rows of things against the fourteen chapters. Three LEDs, five resistors of 100 ohm and two batteries of 1.5 volts serve in Chapter 2, two dice in Chapter 3; dry table salt, new wide rubber bands, safety glasses and a pocket scale in Chapter 4; and paper in Chapter 6. The other chapters need nothing from this list."}</metadata>
+<!-- figure q1-00-kit-matrix from figs/Q1/q1-00-kit-matrix.py, function matrix; fig:q1-kit-matrix -->
+<metadata id="m3-figure">{"name": "q1-00-kit-matrix", "source": "figs/Q1/q1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:q1-kit-matrix"], "sha256": "a34a79b038749cc312c3cf4d763947902754249016b4f842e61579fe2907a73f", "kind": "map", "alt": "A table of dots with nine rows of things against the fourteen chapters. Three LEDs, five resistors of 100 ohm and two batteries of 1.5 volts serve in Chapter 2, two dice in Chapter 3; dry table salt, new wide rubber bands, safety glasses and a pocket scale in Chapter 4; and paper in Chapter 6. The other chapters need nothing from this list."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

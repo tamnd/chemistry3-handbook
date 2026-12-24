@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.94pt" height="166.07pt" viewBox="0 0 362.94 166.07">
-<!-- figure q1-00-units-ruler from figs/Q1/q1-00-units-ruler.py, function ruler; no label -->
-<metadata id="m3-figure">{"name": "q1-00-units-ruler", "source": "figs/Q1/q1-00-units-ruler.py", "function": "ruler", "labels": [], "sha256": "14dffc1323f26f72f889c756fa93f51b4a28676d00aa459edcca0bfb246a4934", "kind": "map", "alt": "A ruler of energies in steps of ten, with three scales: from 0.0001 to 100 electronvolts, from 0.00001 to 1 hartree, and from 0.01 to 10000 kilojoules per mole. Marks: one step in the turning of carbon monoxide at 0.00048 eV; the warmth of a room at 0.026 eV; one step in the shaking of hydrogen at 0.52 eV; what one orbital misses in helium at 1.1 eV; a coloured band for visible light from 1.8 to 3.1 eV; the bond of hydrogen at 4.5 eV; the electron of hydrogen leaves at 13.6 eV; both electrons leave helium at 79 eV."}</metadata>
+<!-- figure q1-00-units-ruler from figs/Q1/q1-00-units-ruler.py, function ruler; fig:q1-units-ruler -->
+<metadata id="m3-figure">{"name": "q1-00-units-ruler", "source": "figs/Q1/q1-00-units-ruler.py", "function": "ruler", "labels": ["fig:q1-units-ruler"], "sha256": "14dffc1323f26f72f889c756fa93f51b4a28676d00aa459edcca0bfb246a4934", "kind": "map", "alt": "A ruler of energies in steps of ten, with three scales: from 0.0001 to 100 electronvolts, from 0.00001 to 1 hartree, and from 0.01 to 10000 kilojoules per mole. Marks: one step in the turning of carbon monoxide at 0.00048 eV; the warmth of a room at 0.026 eV; one step in the shaking of hydrogen at 0.52 eV; what one orbital misses in helium at 1.1 eV; a coloured band for visible light from 1.8 to 3.1 eV; the bond of hydrogen at 4.5 eV; the electron of hydrogen leaves at 13.6 eV; both electrons leave helium at 79 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
