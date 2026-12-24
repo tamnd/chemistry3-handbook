@@ -27,7 +27,7 @@ And the proteins move. They sit in a liquid and wander sideways as the lipids do
 There are three kinds of doors, and you can tell them apart by counting.
 
 ::: figure fig:lip-doors {fig=b1-11-channel-and-pump width=1}
-A channel, a carrier and a pump in one sheet. The first two let a substance go downhill, from much to little. The pump moves it uphill and pays with ATP. The numbers say how many pass in one second.
+A channel, a carrier and a pump in one sheet. The first two let a substance go downhill, from much to little. The pump moves it uphill and pays with ATP. Below the first two stands how many pass in one second.
 :::
 
 **A channel** is a hole with a filter. While it is open, a million ions or more go through in a second [@wikipediaionchannel2026]. The filter is made of groups that stand where the water of the ion was. So the ion gives up its water and does not pay the full price. A channel for water lets about $10^9$ molecules pass in a second, one behind the other. No ion comes with them, and not even H⁺ [@wikipediaaquaporin2026].

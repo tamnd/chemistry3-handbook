@@ -1,0 +1,38 @@
+# B1, chapter 11. How a ball of radius 1 µm fills through a sheet, for ten permeabilities. The still picture is figs/B1/b1-11-filling-a-ball.py.
+inputs:
+  - key: power
+    label: {en: "Permeability, power of ten in cm/s", vi: "Độ thấm, số mũ của 10 tính bằng cm/s"}
+    min: -12
+    max: -3
+    step: 1
+    start: -8
+readout:
+  - key: tau
+    label: {en: "Time constant τ", vi: "Hằng số thời gian τ"}
+    unit: "s"
+    digits: 2
+  - key: share
+    label: {en: "Inside after one hour, percent of outside", vi: "Bên trong sau một giờ, phần trăm so với bên ngoài"}
+    digits: 2
+say:
+  full:
+    en: "After one hour the inside is like the outside."
+    vi: "Sau một giờ, bên trong giống như bên ngoài."
+  part:
+    en: "After one hour the ball is partly full. The curve has the same shape for each permeability. Only its place on the scale changes."
+    vi: "Sau một giờ, quả cầu mới đầy một phần. Đường cong có cùng hình dạng với mọi độ thấm. Chỉ vị trí của nó trên thang thay đổi."
+  empty:
+    en: "After one hour almost nothing is inside. A cell cannot wait that long. It needs a door."
+    vi: "Sau một giờ, bên trong gần như chưa có gì. Tế bào không thể đợi lâu như vậy. Nó cần một cánh cửa."
+# From a second program (Python): tau = r / (3 P) with r = 1e-4 cm.
+checks:
+  - in: {power: -3}
+    out: {tau: 0.0333333333333, share: 100, say: full}
+  - in: {power: -7}
+    out: {tau: 333.333333333, share: 99.9979600497, say: full}
+  - in: {power: -8}
+    out: {tau: 3333.33333333, share: 66.0404474355, say: part}
+  - in: {power: -9}
+    out: {tau: 33333.3333333, share: 10.237240357, say: part}
+  - in: {power: -12}
+    out: {tau: 33333333.3333, share: 0.010799416821, say: empty}

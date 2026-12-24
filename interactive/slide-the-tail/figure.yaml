@@ -1,0 +1,55 @@
+# B1, chapter 11. The number p of a lipid from the number of its tails, their length and the area of its head. The still picture is figs/B1/b1-11-slide-the-tail.py.
+inputs:
+  - key: tails
+    label: {en: "Number of tails", vi: "Số đuôi"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: carbons
+    label: {en: "Carbon atoms in a tail", vi: "Số nguyên tử carbon trong một đuôi"}
+    min: 8
+    max: 18
+    step: 2
+    start: 16
+  - key: head
+    label: {en: "Area of the head, nm²", vi: "Diện tích của đầu, nm²"}
+    min: 0.4
+    max: 0.8
+    step: 0.05
+    start: 0.65
+readout:
+  - key: p
+    label: {en: "The number p", vi: "Số p"}
+    digits: 2
+  - key: l
+    label: {en: "Length of a stretched tail", vi: "Chiều dài của đuôi khi duỗi thẳng"}
+    unit: "nm"
+    digits: 2
+say:
+  ball:
+    en: "The molecule fills up to a third of its box. Many of them close to a small ball."
+    vi: "Phân tử chiếm không quá một phần ba chiếc hộp của nó. Nhiều phân tử như vậy khép thành một quả cầu nhỏ."
+  rod:
+    en: "Between a third and a half of the box is full. The molecules make long rods."
+    vi: "Từ một phần ba đến một nửa chiếc hộp bị chiếm. Các phân tử tạo thành những que dài."
+  sheet:
+    en: "More than half of the box is full. The molecules lie side by side in a sheet of two layers."
+    vi: "Hơn một nửa chiếc hộp bị chiếm. Các phân tử nằm cạnh nhau thành màng hai lớp."
+  over:
+    en: "The tails need more room than the head gives. The layer curves the other way, with the heads inside."
+    vi: "Các đuôi cần nhiều chỗ hơn phần mà đầu che được. Lớp phân tử cong theo chiều ngược lại, với các đầu ở bên trong."
+# From a second program (Python): v = 0.0274 + 0.0269 n in nm³ and l = 0.15 + 0.1265 n in nm.
+checks:
+  - in: {tails: 2, carbons: 16, head: 0.65}
+    out: {p: 0.647937159437, l: 2.174000000000, say: sheet}
+  - in: {tails: 1, carbons: 12, head: 0.6}
+    out: {p: 0.349920063949, l: 1.668000000000, say: rod}
+  - in: {tails: 2, carbons: 18, head: 0.4}
+    out: {p: 1.053976102184, l: 2.427000000000, say: over}
+  - in: {tails: 1, carbons: 8, head: 0.8}
+    out: {p: 0.260972461274, l: 1.162000000000, say: ball}
+  - in: {tails: 1, carbons: 18, head: 0.45}
+    out: {p: 0.468433823193, l: 2.427000000000, say: rod}
+  - in: {tails: 1, carbons: 8, head: 0.4}
+    out: {p: 0.521944922547, l: 1.162000000000, say: sheet}

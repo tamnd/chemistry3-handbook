@@ -6,7 +6,7 @@ A drawing of a membrane looks like a fence: heads in two straight rows, tails li
 
 ## A step in a moment, a crossing in days {#sec:lip-flow}
 
-::: figure fig:lip-atoms {fig=b1-11-bilayer-in-atoms interactive=b1-11-bilayer-in-atoms width=1}
+::: figure fig:lip-atoms {fig=b1-11-bilayer-in-atoms interactive=bilayer-in-atoms width=1}
 Twelve phospholipids cut out of a computed sheet, without hydrogen atoms and without the water. The places come from a simulation of 128 molecules at 30 °C [@santuz2015]. Beside it the same piece as a cartoon. Turn the model, and look for a straight tail.
 :::
 

@@ -66,7 +66,7 @@ For $10^{-8}$ cm/s the time is $10^5$ times as long, 3300 s, a little less than 
 *Now with real molecules.* Water has $3.4 \times 10^{-3}$ cm/s and needs 0.01 s. Urea needs 8 s, glucose 13 days, and the sodium ion more than six years. Compare with a cell: a fast bacterium divides in less than an hour. Water comes into it by itself. Glucose does not, or far too late.
 :::
 
-::: figure fig:lip-filling {fig=b1-11-filling-a-ball interactive=b1-11-filling-a-ball width=1}
+::: figure fig:lip-filling {fig=b1-11-filling-a-ball interactive=filling-a-ball width=1}
 How a ball of radius 1 µm fills. Printed: the curve for one permeability, against the time in units of $\tau$. It is the same curve for each substance, and only the scale of the time changes. On the screen you choose $P$ and read the time in seconds, days or years.
 :::
 

@@ -48,7 +48,7 @@ Now a surprise. Make the tail longer, and $v$ grows, but $l$ grows too. From 8 t
 
 $$ p \approx \frac{0.21\ \text{nm}^2 \times \text{number of tails}}{a} . $$
 
-::: figure fig:lip-slide {fig=b1-11-slide-the-tail interactive=b1-11-slide-the-tail width=1}
+::: figure fig:lip-slide {fig=b1-11-slide-the-tail interactive=slide-the-tail width=1}
 The number $p$ for one and for two tails against the area of the head. The four fields are ball, rod, sheet and turned over. On the screen you choose the tails, their length and the head. Try to leave the field "sheet" with the length and nothing else.
 :::
 
