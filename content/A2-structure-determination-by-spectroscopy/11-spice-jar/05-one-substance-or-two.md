@@ -21,7 +21,7 @@ That is the mark of a mixture: *two sets of lines, and one ratio through the who
 
 *Compute.* Per hydrogen atom the areas are 1.00 and 0.25, so the numbers of molecules are as 4 to 1. The shares are
 
-$$\frac{1.00}{1.00 + 0.25} = 0.80 \quad\text{and}\quad \frac{0.25}{1.00 + 0.25} = 0.20,$$
+$$\frac{\qty{1.00}{}}{\qty{1.00}{} + \qty{0.25}{}} = \qty{0.80}{} \quad\text{and}\quad \frac{\qty{0.25}{}}{\qty{1.00}{} + \qty{0.25}{}} = \qty{0.20}{},$$
 
 80 percent and 20 percent *of the molecules*.
 

@@ -2,7 +2,7 @@
 # width, their places are invented, and the areas are the shares. The still picture is figs/A2/a2-12-areas-to-excess.py.
 inputs:
   - key: share
-    label: {en: "Share of the first hand, percent", vi: "Phần của dạng thứ nhất, phần trăm"}
+    label: {en: "Share of the first hand, percent", vi: "Phần của tay thứ nhất, phần trăm"}
     min: 0
     max: 100
     step: 1
@@ -17,22 +17,22 @@ readout:
     unit: ""
     digits: 0
   - key: excess
-    label: {en: "Excess of the first hand", vi: "Độ dư của dạng thứ nhất"}
+    label: {en: "Excess of the first hand", vi: "Lượng dư của tay thứ nhất"}
     unit: "%"
     digits: 0
 say:
   left:
     en: "Of 100 molecules, {left} have the first hand and {right} the second. The difference is {excess}."
-    vi: "Trong 100 phân tử, {left} thuộc dạng thứ nhất và {right} thuộc dạng thứ hai. Hiệu là {excess}."
+    vi: "Trong 100 phân tử, {left} có tay thứ nhất và {right} có tay thứ hai. Hiệu là {excess}."
   right:
     en: "The second hand is in excess now, and the difference has a minus sign."
-    vi: "Bây giờ dạng thứ hai dư, và hiệu có dấu trừ."
+    vi: "Bây giờ tay thứ hai dư ra, và hiệu có dấu trừ."
   half:
     en: "As many of one hand as of the other. The excess is zero, and the light does not turn."
-    vi: "Hai dạng nhiều bằng nhau. Độ dư bằng không, và ánh sáng không quay."
+    vi: "Hai tay nhiều bằng nhau. Lượng dư bằng 0, và ánh sáng không quay."
   pure:
     en: "One line only: one hand only, if the helper has one hand only."
-    vi: "Chỉ có một vạch: chỉ có một dạng, nếu chất trợ giúp cũng chỉ có một dạng."
+    vi: "Chỉ có một vạch: chỉ có một tay, nếu chất trợ giúp cũng chỉ có một tay."
 checks:
   - in: {share: 95}
     out: {left: 95, right: 5, excess: 90, say: left}

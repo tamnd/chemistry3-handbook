@@ -1,0 +1,12 @@
+key: goblogchacha2024
+type: web
+authors: [Russ Cox, Filippo Valsorda]
+title: "Secure Randomness in Go 1.22"
+publisher: The Go Blog
+year: 2024
+url: https://go.dev/blog/chacha8rand
+accessed: 2026-12-24
+open: true
+note: "How the random numbers of Go are made, with a short account of the older kinds."
+uses:
+  F5/10: "The random numbers of the old Unix are the rule multiply, add, keep the rest; PCG has a wheel with 2 to the power 128 places and a step that mixes the digits."
