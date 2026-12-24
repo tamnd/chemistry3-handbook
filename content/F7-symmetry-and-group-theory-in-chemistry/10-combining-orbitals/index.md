@@ -11,7 +11,7 @@ Methane has four bonds. They are equally long, and each stands at the same angle
 Both measurements are right. So the bonds are equal, and the electrons in them are not. How can that be? P1 showed a way out with four bonds that push on each other (@der:mag-four-bonds). In this chapter you will see why there was no other way: a tetrahedron *must* divide four into one and three. It cannot make two and two, and it cannot make four alike.
 
 ::: figure fig:cmb-three-views {fig=f7-10-three-views-benzene-orbitals width=1}
-Benzene three times: as a liquid in a closed bottle of a laboratory, as a ring of six carbon atoms with six hydrogen atoms, and as six rows of signs. The label warns: the liquid burns, and its vapor increases the risk of leukemia [@ncibenzene2024]. The bottle stays closed.
+Benzene three times: as a liquid in a closed bottle of a laboratory, as a ring of six carbon atoms with six hydrogen atoms, and as six rows of signs. The old label warns with a flame and a skull: the liquid burns, and it is toxic. Its vapor increases the risk of leukemia [@ncibenzene2024]. The bottle stays closed.
 :::
 
 Think of four drummers who stand round one large drum. All four can beat at the same moment. Or two beat while the other two lift their sticks, and there are three ways to choose the partners. When you hear the drum, you hear the four of them together. Nobody can say which part of the sound belongs to the first drummer.

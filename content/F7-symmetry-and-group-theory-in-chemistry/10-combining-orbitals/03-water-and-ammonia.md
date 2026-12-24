@@ -19,7 +19,7 @@ Water lies in the plane $yz$, with the axis $z$ through the oxygen atom. Its tab
 Six functions go in, so six levels come out: three of $\mathrm{a_1}$, two of $\mathrm{b_2}$ and one of $\mathrm{b_1}$. The oxygen atom brings six outer electrons and each hydrogen atom one. The eight electrons fill four levels.
 
 ::: figure fig:cmb-water-diagram {fig=f7-10-water-diagram-by-rows width=1}
-The levels of water. Lines join only equal rows. The energies of the filled levels are measured [@marie2024]. The places of the two empty levels are only drawn.
+The levels of water. Lines join only equal rows. The energies of the filled levels are measured [@marie2024]. The places of the two empty levels and of the atoms are only drawn.
 :::
 
 ::: proposition prop:cmb-names-in-small-letters (Names of orbitals) {lean="none: a rule for names"}
@@ -49,7 +49,7 @@ For ammonia the work is nearly done. The three hydrogen atoms give $\mathrm{a_1}
 In $\mathrm{a_1}$ there are three functions, so there are three levels. In $\mathrm{e}$ there is one pair on each side, so there are two levels with two orbitals each. Count: $3 + 2 \cdot 2 = 7$, and seven functions went in.
 
 ::: figure fig:cmb-ammonia-diagram {fig=f7-10-ammonia-diagram-by-rows width=1}
-The levels of ammonia. The upper two filled levels are measured, and the lowest one is computed [@marie2024]. The places of the empty levels are only drawn.
+The levels of ammonia. The upper two filled levels are measured, and the lowest one is computed [@marie2024]. The places of the empty levels and of the atoms are only drawn.
 :::
 
 The members of a pair have one energy, and this is no accident. A turn by 120° leads from one member to a mixture of both, and the energy does not change under a move. So a row with a 2 in its first column always gives two orbitals of equal energy, and a row with a 3 gives three. This is what the table says about energies. It says nothing more.
