@@ -3,14 +3,14 @@
 # is figs/F1/f1-13-halving.py.
 inputs:
   - key: n
-    label: {en: "Number of the guess", vi: "Lần thử thứ"}
+    label: {en: "Number of the guess", vi: "Lần đoán thứ"}
     min: 1
     max: 14
     step: 1
     start: 1
 readout:
   - key: guess
-    label: {en: "The guess", vi: "Giá trị thử"}
+    label: {en: "The guess", vi: "Giá trị đoán"}
     unit: "pH"
     digits: 4
   - key: plus
@@ -28,10 +28,10 @@ readout:
 say:
   low:
     en: "Guess {n} has more plus than minus. The true pH is higher, so the left half goes."
-    vi: "Lần thử {n} có nhiều điện tích dương hơn. pH đúng cao hơn, nên bỏ nửa bên trái."
+    vi: "Lần đoán {n} có nhiều điện tích dương hơn. pH đúng cao hơn, nên bỏ nửa bên trái."
   high:
     en: "Guess {n} has more minus than plus. The true pH is lower, so the right half goes."
-    vi: "Lần thử {n} có nhiều điện tích âm hơn. pH đúng thấp hơn, nên bỏ nửa bên phải."
+    vi: "Lần đoán {n} có nhiều điện tích âm hơn. pH đúng thấp hơn, nên bỏ nửa bên phải."
 # Computed with the program figs/F1/_f1_13.py: Ka = 10^-4.76, Kw = 1e-14, c = 0.10. By hand for the first guess: h = 1e-4,
 # minus = 1.7378e-6/(1e-4 + 1.7378e-5) + 1e-10 = 1.4806e-2.
 checks:

@@ -40,7 +40,7 @@ chbFigure("eyes-of-others", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', set = SETS[v.set].map(light);
       var looks = [function (c) { return c; }, function (c) { return seen(c, EYES[v.eyes - 1]); }, function (c) { var y = sum(c); return [y, y, y]; }];
-      var heads = [vi ? "mắt thường gặp" : "the usual eye", NAMES[vi ? "vi" : "en"][v.eyes - 1], vi ? "màu xám" : "in grey"];
+      var heads = [vi ? "mắt đa số người" : "the usual eye", NAMES[vi ? "vi" : "en"][v.eyes - 1], vi ? "màu xám" : "in grey"];
       looks.forEach(function (look, k) {
         var x0 = 14 + 156 * k, x1 = x0 + 140, y0 = 36, y1 = 200, i, x;
         out += '<rect x="' + x0 + '" y="' + y0 + '" width="140" height="164" fill="#ffffff" stroke="currentColor" stroke-width="1"/>';

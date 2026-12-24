@@ -1,0 +1,14 @@
+key: kaiser1990
+type: article
+authors: [Mary Elizabeth Kaiser, Edward L. Wright]
+title: A precise measurement of the cosmic microwave background radiation temperature from CN observations toward Zeta Persei
+journal: The Astrophysical Journal
+volume: 356
+year: 1990
+pages: L1
+doi: 10.1086/185737
+accessed: 2026-12-24
+open: false
+note: The molecule CN in front of the star Zeta Persei as a thermometer, 2.79 K with an error of 0.03 K. We read only the abstract, in the reports server of NASA (19900049604).
+uses:
+  P6/02: "The temperature of CN in front of Zeta Persei, 2.79 K."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.67pt" height="193.64pt" viewBox="0 0 376.67 193.64">
 <!-- figure i1-02-which-formula-wins from figs/I1/i1-02-the-salt-that-is-not-there.py, function which_formula_wins; fig:cyc-which-formula-wins -->
-<metadata id="m3-figure">{"name": "i1-02-which-formula-wins", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "which_formula_wins", "labels": ["fig:cyc-which-formula-wins"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "graph", "alt": "Two graphs of the heat of formation against the number of chlorides, the right one a cut of the left one. Sodium: minus 411 for one, plus 2187 for two. Magnesium: minus 129, minus 641, plus 3900. Aluminium: minus 111, minus 258, minus 704. The lowest points of the three curves lie at one, two and three, and all three are full points."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-which-formula-wins", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "which_formula_wins", "labels": ["fig:cyc-which-formula-wins"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "graph", "alt": "Two graphs of the heat of formation against the number of chlorides, the right one a cut of the left one. Sodium: minus 411 for one, plus 2187 for two. Magnesium: minus 129, minus 641, plus 3900. Aluminium: minus 111, minus 258, minus 704. The lowest points of the three curves lie at one, two and three, and all three are full points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

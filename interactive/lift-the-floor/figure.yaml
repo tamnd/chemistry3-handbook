@@ -2,7 +2,7 @@
 # The still picture is figs/F5/f5-04-truth.py (f5-04-lift-the-floor).
 inputs:
   - key: floor
-    label: {en: "The axis begins at", vi: "Trục bắt đầu từ"}
+    label: {en: "The axis begins at", vi: "Trục bắt đầu ở"}
     min: 0
     max: 99
     step: 1
@@ -17,10 +17,10 @@ readout:
 say:
   "true":
     en: "The axis begins at zero. The bars say the same as the numbers."
-    vi: "Trục bắt đầu từ không. Các cột nói đúng điều mà các con số nói."
+    vi: "Trục bắt đầu ở số không. Các cột nói đúng điều các con số nói."
   small:
     en: "The floor is up, but the two bars still look almost alike."
-    vi: "Sàn đã nâng lên, nhưng hai cột trông vẫn gần như nhau."
+    vi: "Cái sàn đã lên cao, nhưng hai cột trông vẫn gần như nhau."
   large:
     en: "The eye now sees a first bar that is {bars} times as long. The numbers have not changed."
     vi: "Giờ mắt thấy cột thứ nhất dài gấp {bars} lần. Các con số không đổi."
