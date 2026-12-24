@@ -6048,3 +6048,33 @@ entries:
     home: I1
     source: choice of this project
     note: "three atoms in a line that share four electrons. No textbook was opened for this term yet"
+  - en: oxoacid
+    vi: oxoacid
+    home: I1
+    source: choice of this project
+    note: "an acid whose hydrogen sits on an oxygen of a central atom. Older books write axit có oxi. No textbook was opened for this term yet"
+  - en: interhalogen
+    vi: interhalogen
+    home: I1
+    source: choice of this project
+    note: "a compound of two different halogens only. No textbook was opened for this term yet"
+  - en: energy gap
+    vi: khe năng lượng
+    home: I1
+    source: choice of this project
+    note: "the energy from the highest filled orbital to the lowest empty one, in short khe. No textbook was opened for this term yet"
+  - en: bare oxygen
+    vi: oxygen trần
+    home: I1
+    source: choice of this project
+    note: "an oxygen of an oxoacid that holds no hydrogen. No textbook was opened for this term yet"
+  - en: trihalomethane
+    vi: trihalomethane
+    home: I1
+    source: choice of this project
+    note: "a by-product of chlorine in water, one carbon with three halogens. No textbook was opened for this term yet"
+  - en: thyroid gland
+    vi: tuyến giáp
+    home: I1
+    source: choice of this project
+    note: "the gland that uses iodine. No textbook was opened for this term yet"
