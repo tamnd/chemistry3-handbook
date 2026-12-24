@@ -1,0 +1,57 @@
+# F6, chapter 11. The mean atomic weight of the metal in a salt of barium and radium while half of the barium goes at each step.
+# The start, 65,536 barium atoms for each radium atom, and the exact halves are our simplification. The weights 137 and 225 are those of the thesis.
+# The still picture is figs/F6/f6-11-weights-of-the-salt.py.
+inputs:
+  - key: step
+    label: {en: "Times that half of the barium was taken away", vi: "Số lần đã bỏ đi một nửa bari"}
+    min: 0
+    max: 22
+    step: 1
+    start: 0
+readout:
+  - key: ba
+    label: {en: "Barium atoms for each radium atom", vi: "Số nguyên tử bari cho mỗi nguyên tử radium"}
+    digits: 2
+  - key: share
+    label: {en: "Radium among the metal atoms, in percent", vi: "Radium trong số nguyên tử kim loại, theo phần trăm"}
+    digits: 3
+  - key: rays
+    label: {en: "Rays, compared with the first salt", vi: "Tia, so với muối ban đầu"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean atomic weight", vi: "Khối lượng nguyên tử trung bình"}
+    digits: 1
+say:
+  start:
+    en: "The electrometer already sees this salt. The balance says 137, as for pure barium."
+    vi: "Điện kế đã nhận ra muối này. Chiếc cân nói 137, như với bari nguyên chất."
+  asleep:
+    en: "The rays double and double, and the balance sees nothing. Work with one instrument only, and you give up here."
+    vi: "Tia cứ tăng gấp đôi, còn chiếc cân không thấy gì. Nếu chỉ có một dụng cụ, bạn sẽ bỏ cuộc ở đây."
+  wakes:
+    en: "Now the balance wakes. About one metal atom in a hundred must be radium before the weight moves by one."
+    vi: "Bây giờ chiếc cân mới tỉnh. Khoảng một phần trăm nguyên tử kim loại phải là radium thì khối lượng mới tăng một đơn vị."
+  climbs:
+    en: "The weight climbs fast. Each step now changes it by more than all the first ten together."
+    vi: "Khối lượng tăng nhanh. Mỗi bước bây giờ làm nó thay đổi nhiều hơn cả mười bước đầu cộng lại."
+  stops:
+    en: "The number hardly moves any more. That is how you see that the salt is nearly pure."
+    vi: "Con số gần như không đổi nữa. Nhờ vậy bạn biết muối đã gần nguyên chất."
+# From a program in Python with fractions: 137 plus 88 times the share of radium.
+checks:
+  - in: {step: 0}
+    out: {ba: 65536, share: 0.001525855623541, rays: 1, mean: 137.0013427529, say: start}
+  - in: {step: 1}
+    out: {ba: 32768, share: 0.003051664683085, rays: 1.999969483353, mean: 137.0026854649, say: asleep}
+  - in: {step: 9}
+    out: {ba: 128, share: 0.7751937984496, rays: 508.0387596899, mean: 137.6821705426, say: asleep}
+  - in: {step: 10}
+    out: {ba: 64, share: 1.538461538462, rays: 1008.261538462, mean: 138.3538461538, say: wakes}
+  - in: {step: 15}
+    out: {ba: 2, share: 33.33333333333, rays: 21845.66666667, mean: 166.3333333333, say: wakes}
+  - in: {step: 16}
+    out: {ba: 1, share: 50, rays: 32768.5, mean: 181, say: climbs}
+  - in: {step: 20}
+    out: {ba: 0.0625, share: 94.11764705882, rays: 61681.88235294, mean: 219.8235294118, say: climbs}
+  - in: {step: 22}
+    out: {ba: 0.015625, share: 98.46153846154, rays: 64528.73846154, mean: 223.6461538462, say: stops}

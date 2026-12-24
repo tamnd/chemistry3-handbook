@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure b1-06-opening-two-curves from figs/B1/b1-06-opening-two-curves.py, function f; fig:hbn-opening -->
-<metadata id="m3-figure">{"name": "b1-06-opening-two-curves", "source": "figs/B1/b1-06-opening-two-curves.py", "function": "f", "labels": ["fig:hbn-opening"], "sha256": "19f5f8504ba69ce134ced917486f3feecfaa9662355cd293edcc3cf9f9b4553e", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. The curve of myoglobin rises at once and stays near 1. The curve of blood is a lying S. In a pale band at 2.7 kilopascals, the muscle, myoglobin has 0.90 and blood 0.32. In a pale band at 13.3, the lung, both are near 1."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-opening-two-curves", "source": "figs/B1/b1-06-opening-two-curves.py", "function": "f", "labels": ["fig:hbn-opening"], "sha256": "c4f0828f63938f9dbb65fd70b981de7c580013eeb7c10933733e9ce19bc8795a", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. The curve of myoglobin rises at once and stays near 1. The curve of blood is a lying S. In a pale band at 2.7 kilopascals, the muscle, myoglobin has 0.90 and blood 0.32. In a pale band at 13.3, the lung, both are near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

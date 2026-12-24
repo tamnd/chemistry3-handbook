@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b1-06-poor-carrier from figs/B1/b1-06-poor-carrier.py, function f; fig:hbn-poor-carrier -->
-<metadata id="m3-figure">{"name": "b1-06-poor-carrier", "source": "figs/B1/b1-06-poor-carrier.py", "function": "f", "labels": ["fig:hbn-poor-carrier"], "sha256": "5cc2807e887e4b48df013f601100defaf501ab43fb8fdd2432d00d9b8a60a97c", "kind": "graph", "alt": "Three small graphs of the share of taken seats against pressure, each with dots at 2.7 and 13.3 kilopascals. Firm, half pressure 0.31: from 0.98 to 0.90, delivered 0.08. Best, half pressure 6.0: from 0.69 to 0.31, delivered 0.38. Loose, half pressure 30: from 0.31 to 0.08, delivered 0.22."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-poor-carrier", "source": "figs/B1/b1-06-poor-carrier.py", "function": "f", "labels": ["fig:hbn-poor-carrier"], "sha256": "a2f98c0e5554bf939af5ff235d06a0f24eac8a118a664ebacedc0ddb48b3061c", "kind": "graph", "alt": "Three small graphs of the share of taken seats against pressure, each with dots at 2.7 and 13.3 kilopascals. Firm, half pressure 0.31: from 0.98 to 0.90, delivered 0.08. Best, half pressure 6.0: from 0.69 to 0.31, delivered 0.38. Loose, half pressure 30: from 0.31 to 0.08, delivered 0.22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

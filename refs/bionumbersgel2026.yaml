@@ -1,0 +1,11 @@
+key: bionumbersgel2026
+type: web
+title: "Diffusion coefficient of lipid in solid gel, BNID 107245"
+publisher: BioNumbers
+year: 2026
+url: https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107245
+accessed: 2026-12-24
+open: true
+note: "About 0.001 square micrometres in a second, from a review of 2008."
+uses:
+  B1/11: "How much slower the lipids move in a stiff sheet."
