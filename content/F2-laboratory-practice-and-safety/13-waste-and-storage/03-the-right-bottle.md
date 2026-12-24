@@ -90,7 +90,7 @@ Each day a class of 24 students comes into the teaching laboratory. At the end e
 In one day
 $$ 24 \times \qty{20}{mL} = \qty{480}{mL} $$
 come together. The line stands at $\frac{4}{5} \times \qty{5}{L} = \qty{4}{L} = \qty{4000}{mL}$, and
-$$ \frac{\qty{4000}{mL}}{\qty{480}{mL}} = 8.3 . $$
+$$ \frac{\qty{4000}{mL}}{\qty{480}{mL}} = \qty{8.3}{} . $$
 Eight days fit, and on the ninth the liquid would go over the line. If the class comes on five days a week, the bottle has to be fetched in the second week, after Wednesday.
 
 With two rinses of 5 mL, as in @ex:was-smaller, each student uses 10 mL. Then the bottle lasts for 16 days.

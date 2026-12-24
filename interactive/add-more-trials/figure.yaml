@@ -10,13 +10,13 @@ inputs:
     start: 400
 readout:
   - key: answer
-    label: {en: "Answer for π", vi: "Kết quả cho π"}
+    label: {en: "Answer for π", vi: "Câu trả lời cho π"}
     digits: 3
   - key: u
-    label: {en: "Scatter of the answer", vi: "Độ phân tán của kết quả"}
+    label: {en: "Scatter of the answer", vi: "Độ xê dịch của câu trả lời"}
     digits: 3
   - key: away
-    label: {en: "Distance from π, in scatters", vi: "Khoảng cách đến π, tính bằng độ phân tán"}
+    label: {en: "Distance from π, in scatters", vi: "Khoảng cách đến π, tính bằng độ xê dịch"}
     digits: 1
 say:
   few:
