@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure f7-10-one-becomes-many from figs/F7/f7-10-one-becomes-many.py, function one; fig:cmb-one-becomes-many -->
-<metadata id="m3-figure">{"name": "f7-10-one-becomes-many", "source": "figs/F7/f7-10-one-becomes-many.py", "function": "one", "labels": ["fig:cmb-one-becomes-many"], "sha256": "467c0b5f60493b4369aa56d187ff6a382dd4226e1a714fe4276a7c1fa6d05b37", "kind": "drawing", "alt": "Six times the three hydrogen atoms of ammonia from above, with the nitrogen atom in the middle. After E the cloud is on atom 1, after C3 on atom 2, after C3 squared on atom 3, after sigma 1 on atom 1, after sigma 2 on atom 3, after sigma 3 on atom 2."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-one-becomes-many", "source": "figs/F7/f7-10-one-becomes-many.py", "function": "one", "labels": ["fig:cmb-one-becomes-many"], "sha256": "97e47ea798c7335cd8694043c7b2b0d119bb95fbe20a989d149ef432399a3515", "kind": "drawing", "alt": "Six times the three hydrogen atoms of ammonia from above, with the nitrogen atom in the middle. After E the cloud is on atom 1, after C3 on atom 2, after C3 squared on atom 3, after sigma 1 on atom 1, after sigma 2 on atom 3, after sigma 3 on atom 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

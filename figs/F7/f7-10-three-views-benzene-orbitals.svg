@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f7-10-three-views-benzene-orbitals from figs/F7/f7-10-three-views-benzene-orbitals.py, function views; fig:cmb-three-views -->
-<metadata id="m3-figure">{"name": "f7-10-three-views-benzene-orbitals", "source": "figs/F7/f7-10-three-views-benzene-orbitals.py", "function": "views", "labels": ["fig:cmb-three-views"], "sha256": "2634e653b38c684492c4d4ab9fa42d09738871a311d5859e0a941a2d6652ee5c", "kind": "three-views", "alt": "Three views of benzene. What you see: a photograph of a closed bottle of benzene with a label. What the particles do: a flat ring of six carbon atoms, each with one hydrogen atom. What the symbols say: six small rings in four floors, one, two, two and one, with plus and minus on the atoms."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-three-views-benzene-orbitals", "source": "figs/F7/f7-10-three-views-benzene-orbitals.py", "function": "views", "labels": ["fig:cmb-three-views"], "sha256": "a4b9f880534cd1ee972c7fe6e428e513d039f90eeefbd0df395461d9fb987efc", "kind": "three-views", "alt": "Three views of benzene. What you see: a photograph of a closed bottle of benzene with a label. What the particles do: a flat ring of six carbon atoms, each with one hydrogen atom. What the symbols say: six small rings in four floors, one, two, two and one, with plus and minus on the atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

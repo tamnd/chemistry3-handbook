@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.14pt" height="249.81pt" viewBox="0 0 369.14 249.81">
 <!-- figure f7-10-check-can-they-meet from figs/F7/f7-10-check-can-they-meet.py, function twelve; fig:cmb-check-twelve -->
-<metadata id="m3-figure">{"name": "f7-10-check-can-they-meet", "source": "figs/F7/f7-10-check-can-they-meet.py", "function": "twelve", "labels": ["fig:cmb-check-twelve"], "sha256": "4335b109144ba8a22c69f5de710704c46be20efe02208371a475f4b9d35c7a04", "kind": "orbital", "alt": "Twelve numbered pairs of clouds. The two atoms of each pair stand on the z axis, which goes to the right. 1: s and s. 2: s and p z. 3: s and p x. 4: p z and p z. 5: p x and p x. 6: p x and p y. 7: p z and p x. 8: s and d z squared. 9: s and d xz. 10: p x and d xz. 11: d xy and d xy. 12: s and d x squared minus y squared."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-check-can-they-meet", "source": "figs/F7/f7-10-check-can-they-meet.py", "function": "twelve", "labels": ["fig:cmb-check-twelve"], "sha256": "e5aa30e13a8000d223cab2d17245983b48d41fc1c9382fbea391bafa5ef2cec7", "kind": "orbital", "alt": "Twelve numbered pairs of clouds. The two atoms of each pair stand on the z axis, which goes to the right. 1: s and s. 2: s and p z. 3: s and p x. 4: p z and p z. 5: p x and p x. 6: p x and p y. 7: p z and p x. 8: s and d z squared. 9: s and d xz. 10: p x and d xz. 11: d xy and d xy. 12: s and d x squared minus y squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

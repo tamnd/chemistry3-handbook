@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f7-10-multiply-and-add from figs/F7/f7-10-multiply-and-add.py, function add; fig:cmb-multiply-and-add -->
-<metadata id="m3-figure">{"name": "f7-10-multiply-and-add", "source": "figs/F7/f7-10-multiply-and-add.py", "function": "add", "labels": ["fig:cmb-multiply-and-add"], "sha256": "aa03bcffa71c665eafe42dfce16ed3bd6c5b8f607719e5ef5bb3800e5e039732", "kind": "drawing", "alt": "A table with the six moves of ammonia. The first line shows where the cloud arrives: s1, s2, s3, s1, s3, s2. The line of A1 has six ones, and its sum is 2 s1 plus 2 s2 plus 2 s3. The line of A2 has 1, 1, 1, minus 1, minus 1, minus 1, and its sum is 0. The line of E has 2, minus 1, minus 1, 0, 0, 0, and its sum is 2 s1 minus s2 minus s3."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-multiply-and-add", "source": "figs/F7/f7-10-multiply-and-add.py", "function": "add", "labels": ["fig:cmb-multiply-and-add"], "sha256": "37ce1912eea5dabf21329b31849bacff8f78c88fea523650c071ef0c540bbd37", "kind": "drawing", "alt": "A table with the six moves of ammonia. The first line shows where the cloud arrives: s1, s2, s3, s1, s3, s2. The line of A1 has six ones, and its sum is 2 s1 plus 2 s2 plus 2 s3. The line of A2 has 1, 1, 1, minus 1, minus 1, minus 1, and its sum is 0. The line of E has 2, minus 1, minus 1, 0, 0, 0, and its sum is 2 s1 minus s2 minus s3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

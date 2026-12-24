@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure f7-10-start-from-another-atom from figs/F7/f7-10-start-from-another-atom.py, function another; fig:cmb-another-atom -->
-<metadata id="m3-figure">{"name": "f7-10-start-from-another-atom", "source": "figs/F7/f7-10-start-from-another-atom.py", "function": "another", "labels": ["fig:cmb-another-atom"], "sha256": "d5f951c9d24a1bba0d0f61a42b031834e8ed9e3b94fdb4f18f013748db026a6a", "kind": "drawing", "alt": "Three triangles from above, with a plus between them and an equal sign at the end. From atom 1 come 2, minus 1, minus 1. From atom 2 come minus 1, 2, minus 1. From atom 3 come minus 1, minus 1, 2. The sum is a triangle with three zeros."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-start-from-another-atom", "source": "figs/F7/f7-10-start-from-another-atom.py", "function": "another", "labels": ["fig:cmb-another-atom"], "sha256": "f3d6a393323648ddf0560c9368138e3ff03ae7e86e0dad6b9085a8d4738f18b2", "kind": "drawing", "alt": "Three triangles from above, with a plus between them and an equal sign at the end. From atom 1 come 2, minus 1, minus 1. From atom 2 come minus 1, 2, minus 1. From atom 3 come minus 1, minus 1, 2. The sum is a triangle with three zeros."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

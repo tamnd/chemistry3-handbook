@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure f7-10-overlap-of-equal-rows from figs/F7/f7-10-overlap-of-equal-rows.py, function going; fig:cmb-round-the-p -->
-<metadata id="m3-figure">{"name": "f7-10-overlap-of-equal-rows", "source": "figs/F7/f7-10-overlap-of-equal-rows.py", "function": "going", "labels": ["fig:cmb-round-the-p"], "sha256": "e1fc3e344fc99f7533b919d99577150e214050db3e8672f9c8b3ebfeda7ed759", "kind": "graph", "alt": "At the left a lying p cloud and a ball at three places of a circle: on the axis, at 60 degrees and at 90 degrees. At the right the overlap over the angle, a cosine from 1 at 0 degrees through 0 at 90 degrees to minus 1 at 180 degrees. Three dots mark 1, one half and 0."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-overlap-of-equal-rows", "source": "figs/F7/f7-10-overlap-of-equal-rows.py", "function": "going", "labels": ["fig:cmb-round-the-p"], "sha256": "00a66c56812cee82b7bb51f07d839168e48c3478bf40693d914cc1d2592234ef", "kind": "graph", "alt": "At the left a lying p cloud and a ball at three places of a circle: on the axis, at 60 degrees and at 90 degrees. At the right the overlap over the angle, a cosine from 1 at 0 degrees through 0 at 90 degrees to minus 1 at 180 degrees. Three dots mark 1, one half and 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,13 +94,13 @@
 <use xlink:href="#glyph-0-1" x="46.032" y="80.441"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-0" x="128.5" y="81.492"/>
+<use xlink:href="#glyph-0-0" x="128.5" y="73.552"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-0" x="100.333" y="32.7"/>
+<use xlink:href="#glyph-0-0" x="100.333" y="24.761"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-0" x="72.165" y="25.156"/>
+<use xlink:href="#glyph-0-0" x="72.165" y="17.217"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="184.769" y="35.062"/>

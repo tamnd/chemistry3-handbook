@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f7-10-touches-but-cannot-meet from figs/F7/f7-10-touches-but-cannot-meet.py, function cannot; fig:cmb-cannot-meet -->
-<metadata id="m3-figure">{"name": "f7-10-touches-but-cannot-meet", "source": "figs/F7/f7-10-touches-but-cannot-meet.py", "function": "cannot", "labels": ["fig:cmb-cannot-meet"], "sha256": "cab792f84e1c8f80d27c9958480b0557b80ab683069d7d0919716a343d791d2c", "kind": "orbital", "alt": "At the left an upright p cloud with plus above and minus below, and a round cloud with plus that lies partly in it. A broken line passes through both atoms. Above it a small field is marked plus times plus, below it the mirror field is marked plus times minus. At the right the sum: plus and minus are equally large, and the sum is zero."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-touches-but-cannot-meet", "source": "figs/F7/f7-10-touches-but-cannot-meet.py", "function": "cannot", "labels": ["fig:cmb-cannot-meet"], "sha256": "3b26ff4172595e5bbb51949eb2a2faee224a358f7bf5d8875d4623b717377d79", "kind": "orbital", "alt": "At the left an upright p cloud with plus above and minus below, and a round cloud with plus that lies partly in it. A broken line passes through both atoms. Above it a small field is marked plus times plus, below it the mirror field is marked plus times minus. At the right the sum: plus and minus are equally large, and the sum is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

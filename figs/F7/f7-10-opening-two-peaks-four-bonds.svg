@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure f7-10-opening-two-peaks-four-bonds from figs/F7/f7-10-opening-two-peaks-four-bonds.py, function opening; fig:cmb-opening -->
-<metadata id="m3-figure">{"name": "f7-10-opening-two-peaks-four-bonds", "source": "figs/F7/f7-10-opening-two-peaks-four-bonds.py", "function": "opening", "labels": ["fig:cmb-opening"], "sha256": "83eda5321acfc547fc3d300268e0e517fdd926a849bfd608e1a4329b3b8d3379", "kind": "graph", "alt": "At the left methane, with four equal bonds in space. At the right a graph of the number of electrons over the price of one electron in electronvolts. A large hill stands at 14.5 and is marked six electrons. A small hill stands at 23.0 and is marked two electrons."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-opening-two-peaks-four-bonds", "source": "figs/F7/f7-10-opening-two-peaks-four-bonds.py", "function": "opening", "labels": ["fig:cmb-opening"], "sha256": "6682d5867added88f9e1603a65495bf191710ee86833cc561c99281368bbb784", "kind": "graph", "alt": "At the left methane, with four equal bonds in space. At the right a graph of the number of electrons over the price of one electron in electronvolts. A large hill stands at 14.5 and is marked six electrons. A small hill stands at 23.0 and is marked two electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

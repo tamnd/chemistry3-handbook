@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure f7-10-does-it-behave from figs/F7/f7-10-does-it-behave.py, function behave; fig:cmb-does-it-behave -->
-<metadata id="m3-figure">{"name": "f7-10-does-it-behave", "source": "figs/F7/f7-10-does-it-behave.py", "function": "behave", "labels": ["fig:cmb-does-it-behave"], "sha256": "5d0f36616340399ca2d0c3da62241bb23d22e82065affcfcd8f74c06fa8b3fe5", "kind": "drawing", "alt": "Two lines. In the first line the pattern 1, 1, 1 on a triangle is the same after a turn by 120 degrees. In the second line the pattern 2, minus 1, minus 1 becomes minus 1, 2, minus 1, and this is minus one half of the first pattern of the pair plus three halves of the second one, 0, 1, minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-does-it-behave", "source": "figs/F7/f7-10-does-it-behave.py", "function": "behave", "labels": ["fig:cmb-does-it-behave"], "sha256": "ae8b1a1b61c8025e1d460e47bf0cf451a1985d33542fb4914d8ca64e16e32d48", "kind": "drawing", "alt": "Two lines. In the first line the pattern 1, 1, 1 on a triangle is the same after a turn by 120 degrees. In the second line the pattern 2, minus 1, minus 1 becomes minus 1, 2, minus 1, and this is minus one half of the first pattern of the pair plus three halves of the second one, 0, 1, minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

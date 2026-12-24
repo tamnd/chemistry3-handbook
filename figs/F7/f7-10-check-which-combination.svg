@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure f7-10-check-which-combination from figs/F7/f7-10-check-which-combination.py, function which; fig:cmb-check-triangle -->
-<metadata id="m3-figure">{"name": "f7-10-check-which-combination", "source": "figs/F7/f7-10-check-which-combination.py", "function": "which", "labels": ["fig:cmb-check-triangle"], "sha256": "d9da080982b59ac07f95f437f975d54f89a716f55641979c7dcf9ecfc7f909d2", "kind": "drawing", "alt": "Four triangles from above with the atoms 1, 2 and 3. Pattern A: 1, 1, 1. Pattern B: minus 1, minus 1, 2. Pattern C: 1, minus 1, 0. Pattern D: 1, 1, 0."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-check-which-combination", "source": "figs/F7/f7-10-check-which-combination.py", "function": "which", "labels": ["fig:cmb-check-triangle"], "sha256": "240a0b87fd2cec58ecc1270ec1fb5a31903f49404a5cfa6c973d7c62a85f518d", "kind": "drawing", "alt": "Four triangles from above with the atoms 1, 2 and 3. Pattern A: 1, 1, 1. Pattern B: minus 1, minus 1, 2. Pattern C: 1, minus 1, 0. Pattern D: 1, 1, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f7-10-four-drummers from figs/F7/f7-10-four-drummers.py, function drummers; fig:cmb-drummers -->
-<metadata id="m3-figure">{"name": "f7-10-four-drummers", "source": "figs/F7/f7-10-four-drummers.py", "function": "drummers", "labels": ["fig:cmb-drummers"], "sha256": "599cf817d264e5e1c3d8ff2e8ac2935ebe3a2862a9ac881acb965ac53003ae71", "kind": "drawing", "alt": "Four times a drum from above with four drummers round it. In the first picture all four have a plus. In each of the three others two have a plus and two have a minus, and the partners are different each time."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-four-drummers", "source": "figs/F7/f7-10-four-drummers.py", "function": "drummers", "labels": ["fig:cmb-drummers"], "sha256": "cd712c211ec8b24bcbf8fe3364897dcc4bab9892f21d940309429e63478037e5", "kind": "drawing", "alt": "Four times a drum from above with four drummers round it. In the first picture all four have a plus. In each of the three others two have a plus and two have a minus, and the partners are different each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

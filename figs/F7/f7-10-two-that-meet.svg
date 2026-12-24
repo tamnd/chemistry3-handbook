@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f7-10-two-that-meet from figs/F7/f7-10-two-that-meet.py, function meet; fig:cmb-two-that-meet -->
-<metadata id="m3-figure">{"name": "f7-10-two-that-meet", "source": "figs/F7/f7-10-two-that-meet.py", "function": "meet", "labels": ["fig:cmb-two-that-meet"], "sha256": "13baaf48241c40c183efeb674b8f4194c293d93e2267bb4f8715fc0dee3a947a", "kind": "orbital", "alt": "At the left a p cloud that lies on the line between two atoms, with its plus half toward a round plus cloud. The plus parts lie in each other. At the right two upright p clouds side by side, plus above beside plus above and minus below beside minus below."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-two-that-meet", "source": "figs/F7/f7-10-two-that-meet.py", "function": "meet", "labels": ["fig:cmb-two-that-meet"], "sha256": "7caa4a83273d73796e69855efe5e25e11d225d1361842c436cacb0e7b50a3c11", "kind": "orbital", "alt": "At the left a p cloud that lies on the line between two atoms, with its plus half toward a round plus cloud. The plus parts lie in each other. At the right two upright p clouds side by side, plus above beside plus above and minus below beside minus below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,7 +86,7 @@
 <use xlink:href="#glyph-0-1" x="32.77" y="52.307"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-0" x="136.637" y="53.356"/>
+<use xlink:href="#glyph-0-0" x="136.637" y="39.555"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-0" x="244.681" y="24.652"/>

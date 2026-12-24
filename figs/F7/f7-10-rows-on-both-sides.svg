@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure f7-10-rows-on-both-sides from figs/F7/f7-10-rows-on-both-sides.py, function bands; fig:cmb-rows-on-both-sides -->
-<metadata id="m3-figure">{"name": "f7-10-rows-on-both-sides", "source": "figs/F7/f7-10-rows-on-both-sides.py", "function": "bands", "labels": ["fig:cmb-rows-on-both-sides"], "sha256": "8dd4317374e9924276489c89528c4212ee4ad02fd3235845ebfcad70a5b6739b", "kind": "orbital", "alt": "Three bands one above the other. Band a1: at the left the round 2s cloud and the upright 2p cloud of oxygen, at the right both hydrogen atoms with plus. Band b2: at the left the 2p cloud that lies from side to side, at the right one hydrogen atom with plus and one with minus. Band b1: at the left the 2p cloud that points to the reader, at the right an empty field with the words nobody here."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-rows-on-both-sides", "source": "figs/F7/f7-10-rows-on-both-sides.py", "function": "bands", "labels": ["fig:cmb-rows-on-both-sides"], "sha256": "269976c46573cbbe16c2f96af281302fc79388354fb6bb20e47173c91dedef4b", "kind": "orbital", "alt": "Three bands one above the other. Band a1: at the left the round 2s cloud and the upright 2p cloud of oxygen, at the right both hydrogen atoms with plus. Band b2: at the left the 2p cloud that lies from side to side, at the right one hydrogen atom with plus and one with minus. Band b1: at the left the 2p cloud that points to the reader, at the right an empty field with the words nobody here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -223,7 +223,7 @@
 <use xlink:href="#glyph-1-0" x="20.866" y="53.711"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-2-0" x="78.778" y="49.884"/>
+<use xlink:href="#glyph-2-0" x="78.778" y="42.78"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="152.256" y="64.626"/>
@@ -232,10 +232,10 @@
 <use xlink:href="#glyph-2-0" x="152.256" y="33.722"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-2-0" x="315.94" y="62.026"/>
+<use xlink:href="#glyph-2-0" x="315.94" y="56.592"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-2-0" x="281.578" y="67.15"/>
+<use xlink:href="#glyph-2-0" x="281.578" y="61.715"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="77.852" y="78.801"/>
@@ -276,10 +276,10 @@
 <use xlink:href="#glyph-2-1" x="99.327" y="117.385"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-2-0" x="315.94" y="128.683"/>
+<use xlink:href="#glyph-2-0" x="315.94" y="123.249"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="281.578" y="132.754"/>
+<use xlink:href="#glyph-2-1" x="281.578" y="127.348"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="148.892" y="137.609"/>

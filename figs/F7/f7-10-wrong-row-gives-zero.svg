@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure f7-10-wrong-row-gives-zero from figs/F7/f7-10-wrong-row-gives-zero.py, function wrong; fig:cmb-wrong-row -->
-<metadata id="m3-figure">{"name": "f7-10-wrong-row-gives-zero", "source": "figs/F7/f7-10-wrong-row-gives-zero.py", "function": "wrong", "labels": ["fig:cmb-wrong-row"], "sha256": "148bd0d91d27358920cb82babfcb37b950129ac6f961b7b11eccae4efbc4098a", "kind": "drawing", "alt": "The three hydrogen atoms of ammonia from above. Two balls stand on each atom, one with plus and one with minus, and beside each ball stands its move. Atom 1 gets plus from E and minus from sigma 1, atom 2 plus from C3 and minus from sigma 3, atom 3 plus from C3 squared and minus from sigma 2. At the right stands: each atom, plus one minus one is zero."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-wrong-row-gives-zero", "source": "figs/F7/f7-10-wrong-row-gives-zero.py", "function": "wrong", "labels": ["fig:cmb-wrong-row"], "sha256": "b4cb9164a065e82baf41b6d803ac38d23ff5486b28bd2f1858f72c4a06a6107b", "kind": "drawing", "alt": "The three hydrogen atoms of ammonia from above. Two balls stand on each atom, one with plus and one with minus, and beside each ball stands its move. Atom 1 gets plus from E and minus from sigma 1, atom 2 plus from C3 and minus from sigma 3, atom 3 plus from C3 squared and minus from sigma 2. At the right stands: each atom, plus one minus one is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
