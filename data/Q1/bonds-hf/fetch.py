@@ -460,18 +460,14 @@ def check():
     near("the place of the valley of two beryllium atoms, in pm", 100 * best["R_angstrom"], 250, 0)
     near("its depth, in eV", -best["all_cp_meV"] / 1000, 0.08, 2)
     hold = table("molecules-rest", "molecule")
-    for m, printed in (("H2O", 10.1), ("HF", 10.6), ("N2", 15)):
+    for m, printed in (("H2O", 10.2), ("HF", 10.6), ("N2", 15)):
         q = hold[m]
         near(f"the rest of {m} from its two sets", -(64 * (q["cc_Q"] - q["one_Q"]) - 27 * (q["cc_T"] - q["one_T"])) / 37 * EV, q["rest_eV"], 3)
         near(f"the rest of {m}", q["rest_eV"], printed, 0 if printed == 15 else 1)
     go = table("reactions", "molecule")
     lost = {m: (q["E_one"] - q["E_cc"]) * EV for m, q in go.items()}
-    if not 1 < lost["C2H6"] - 2 * lost["CH3"] < 2:
-        print("fault: the chapter says that a broken pair of ethane costs 1 to 2 eV")
-        faults += 1
-    if not 0.15 < abs(2 * lost["CH4"] - lost["C2H6"] - lost["H2"]) < 0.8:
-        print("fault: the chapter says some tenths of an electronvolt for ethane and hydrogen")
-        faults += 1
+    near("the broken pair of ethane, in eV", lost["C2H6"] - 2 * lost["CH3"], 1.3, 1)
+    near("ethane and hydrogen to methane, in eV", lost["C2H6"] + lost["H2"] - 2 * lost["CH4"], 0.13, 2)
     dodge = table("dodge", "z_bohr")
     near("the second electron on the far side, in percent", 100 * (dodge[-0.6]["all"] / dodge[-0.6]["one"] - 1), 14, 0)
     if dodge[0.6]["all"] / dodge[0.6]["one"] > 2 / 3:

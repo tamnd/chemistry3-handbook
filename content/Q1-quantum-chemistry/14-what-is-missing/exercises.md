@@ -171,7 +171,7 @@ The rest of the first atoms, computed with coupled clusters and a large set:
 - *(a)* Draw the rest against half the number of electrons.
 - *(b)* Lay a line from the origin through helium, and one through neon. Which rests lie outside the two?
 - *(c)* From boron to nitrogen the new electrons have equal spin. From oxygen to neon each new one finds a partner. Compare the steps. What do you see?
-- *(d)* Make a rule of your own with *two* numbers: one for each pair of opposite spin, and one for something else. Test it on water (10.1 eV) and on $\ce{N2}$ (15 eV).
+- *(d)* Make a rule of your own with *two* numbers: one for each pair of opposite spin, and one for something else. Test it on water (10.2 eV) and on $\ce{N2}$ (15 eV).
 - *(e)* How large is the error of your rule beside a bond? What can such a rule be used for, and for what not?
 :::
 

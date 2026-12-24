@@ -93,13 +93,13 @@ So you can say in advance when one determinant will do well. Compare two states 
 *The question.* Which of these energies can one determinant give better?
 $$ \ce{C2H6 -> 2 CH3} \qquad\text{or}\qquad \ce{CH4 + CD4 -> CH3D + CD3H} $$
 
-*Count.* On the left of the first one there are nine pairs. The two pieces have four pairs each and one single electron. One pair is broken, and the error is 1 to 2 eV. In the second one every bond on the left has a partner of the same kind on the right. The pairs do not even notice. The error is zero.
+*Count.* On the left of the first one there are nine pairs. The two pieces have four pairs each and one single electron. One pair is broken, so expect an error of 1 to 2 eV. The computed one is 1.3 eV. In the second one every bond on the left has a partner of the same kind on the right. The pairs do not even notice. The error is zero.
 
-*In between* are reactions such as $\ce{C2H6 + H2 -> 2 CH4}$. The number of pairs is ten on both sides, but one $\ce{C-C}$ and one $\ce{H-H}$ become two $\ce{C-H}$. The error is some tenths of an electronvolt. That is far better than 1 to 2 eV, and it is still too much for many a question.
+*In between* are reactions such as $\ce{C2H6 + H2 -> 2 CH4}$. The number of pairs is ten on both sides, but one $\ce{C-C}$ and one $\ce{H-H}$ become two $\ce{C-H}$. The computed error is 0.13 eV. That is ten times better than 1.3 eV, and it is still too much for many a question.
 :::
 
 ::: check chk:mis-rest
-1. A water molecule has five pairs. Guess its rest, in eV, with the rule. Then compare with 10.1 eV, which careful calculations give.
+1. A water molecule has five pairs. Guess its rest, in eV, with the rule. Then compare with 10.2 eV, which careful calculations give.
 2. Look at @fig:mis-check-rest. For each of the five questions say whether one determinant is a safe adviser.
 3. Why is the correlation energy defined with the exact energy *without* relativity, and not with the measured one?
 4. A program finds a correlation energy of $+0.01\ E_\mathrm{h}$. What do you say?

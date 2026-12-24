@@ -12,7 +12,7 @@ title: Solutions
 :::
 
 ::: answer chk:mis-rest
-1. Between 5 and 10 eV. The careful number, 10.1 eV, is at the upper end. The eight outer electrons of water sit close around one nucleus, as in neon, so each pair has to avoid the others, too.
+1. Between 5 and 10 eV. The careful number, 10.2 eV, is a little above the upper end. The eight outer electrons of water sit close around one nucleus, as in neon, so each pair has to avoid the others, too.
 2. Safe: the length of $\ce{C-H}$, the minus end of $\ce{HCl}$, and the two forms of ethane. Nothing is broken there, and the dipole is far from zero. Not safe: the bond of $\ce{F2}$, where a pair is broken, and the question whether $\ce{Be2}$ exists, where the bond is weaker than the error.
 3. Because the name shall belong to *one* fault, the average cloud. Relativity is another fault with another cure. In neon it is worth 3 to 4 eV, and it would spoil the count of the pairs.
 4. That something went wrong. The best determinant can never be lower than the exact energy of the same set. Perhaps the two numbers belong to different sets, or the first circle had not closed.
@@ -208,7 +208,7 @@ Count for each atom the pairs of opposite spin that share an orbital. Then look 
 | ---- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Rule in eV | 1.15 | 1.15 | 2.30 | 3.15 | 4.00 | 4.85 | 6.85 | 8.85 | 10.85 |
 
-No atom is wrong by more than 0.3 eV. Water has five pairs, and six electrons more than the first four of oxygen. The rule gives $5 \times 1.15 + 6 \times 0.85 = 10.85$ eV, and 10.1 eV is right. $\ce{N2}$ has seven pairs, and six electrons beyond the first four of each atom. The rule gives $7 \times 1.15 + 6 \times 0.85 = 13.15$ eV, and about 15 eV is right.
+No atom is wrong by more than 0.3 eV. Water has five pairs, and six electrons more than the first four of oxygen. The rule gives $5 \times 1.15 + 6 \times 0.85 = 10.85$ eV, and 10.2 eV is right. $\ce{N2}$ has seven pairs, and six electrons beyond the first four of each atom. The rule gives $7 \times 1.15 + 6 \times 0.85 = 13.15$ eV, and about 15 eV is right.
 
 *(e)* For the two molecules the rule is wrong by 0.8 and by about 2 eV. A bond has 2 to 10 eV, and a question in chemistry often turns on 0.1 eV. So the rule tells you how large the rest is, and whether a program has gone wrong by a factor of two. It does not tell you the strength of a bond.
 :::
