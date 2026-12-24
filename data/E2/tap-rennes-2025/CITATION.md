@@ -27,4 +27,4 @@ A program read the numbers, and nobody typed them. `fetch.py --check` tests the 
 - The samples come from taps, tanks and the works. They are a control at chosen places and hours, and no mean over all the water of the town.
 - pH is measured twice in many samples, at the tap and in the laboratory. The table of numbers has both, and the list of samples has the first one.
 - Calcium, sodium and other salts were measured in 8 to 15 samples only, so their medians are less sure than that of nitrate with 281.
-- The service changes when results are corrected. A new download can differ, so `SHA256SUMS` has the sums of the extract and not of the answer of the service.
+- The service changes when results are corrected. `SHA256SUMS` has the sum of the answer as we read it on 2026-12-24, `35238-2025.json`. A new download can differ from it, and then it has another sum.
