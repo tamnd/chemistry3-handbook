@@ -1,0 +1,36 @@
+title: "Lipids and Membranes"
+budget: 40
+concepts: [lipid, phospholipid, lipid-bilayer, membrane-permeability]
+figures:
+  - b1-11-opening-twice-the-area
+  - b1-11-three-views-membrane
+  - b1-11-tails-straight-and-bent
+  - b1-11-field-fats-and-melting
+  - b1-11-head-and-two-tails
+  - b1-11-family-of-lipids
+  - b1-11-check-which-is-lipid
+  - b1-11-cone-and-cylinder
+  - b1-11-slide-the-tail
+  - b1-11-ball-and-sheet-cut
+  - b1-11-why-the-edge-closes
+  - b1-11-check-ball-or-sheet
+  - b1-11-bilayer-in-atoms
+  - b1-11-sea-of-two-layers
+  - b1-11-sideways-and-across
+  - b1-11-cholesterol-between
+  - b1-11-stiff-in-the-cold
+  - b1-11-check-cold-fish
+  - b1-11-ladder-of-permeability
+  - b1-11-filling-a-ball
+  - b1-11-why-ions-stay-out
+  - b1-11-check-order-of-three
+  - b1-11-helix-that-crosses
+  - b1-11-channel-and-pump
+  - b1-11-voltage-from-a-leak
+  - b1-11-lab-cups-of-cabbage
+  - b1-11-error-wall
+  - b1-11-problem-raisin
+  - b1-11-summary-membrane
+sims: []
+data: [B1/lipid-ladder, B1/lipid-sheet]
+sources: [bionumbersarea2026, bionumberscharge2026, bionumbersgel2026, bionumbersions2026, bionumberslateral2026, bionumberslipids2026, bionumberspermeability2026, bionumbersraven2026, bionumbersthickness2026, bionumberstransporters2026, brunner1980, fosella2025, gorter1925, hamley2024, milo2015d, nagy2022, nguyen2019, poisoncontrolbattery2026, santuz2015, usdafdc2025, vorobyov2014, walter1986, wikipediaaquaporin2026, wikipediabilayer2026, wikipediabilayerphase2026, wikipediacholesterol2026, wikipediacoconutoil2026, wikipediafluidity2026, wikipediafluidmosaic2026, wikipediafreezing2026, wikipediahomeoviscous2026, wikipediahydrophilicity2026, wikipediaionchannel2026, wikipedialard2026, wikipedialecithin2026, wikipedianakpump2026, wikipediaphosphatidylcholine2026, wikipediaraisin2026, wikipediaredcabbage2026, wikipediaredcell2026, wikipediatransmembrane2026, wikipediavacuole2026]
