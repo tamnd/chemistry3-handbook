@@ -85,7 +85,7 @@ Cobalt(III) with en has 196.8 pm from the metal to nitrogen and a bite of 85.2°
 :::
 
 ::: figure fig:lig-shampoo {fig=i2-02-problem-shampoo width=1}
-For @exr:lig-shampoo. Etidronate and citrate with all protons of their acid groups gone, and with their lone pairs.
+For @exr:lig-shampoo. Etidronate and citrate with all protons of their acid groups gone, and with their lone pairs. In the crystal with calcium, two protons still sit on each etidronate, so its charge there is 2−.
 :::
 
 ::: exercise exr:lig-two-mu {level=2 kind=computation}

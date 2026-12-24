@@ -14,7 +14,7 @@ chbFigure("build-a-name", (function () {
   var LIGANDS = [["H₂O", 0, "aqua", "#C2410C", 1], ["NH₃", 0, "ammine", "#2563EB", 1], ["Cl", -1, "chlorido", "#15803D", 1],
     ["Br", -1, "bromido", "#9A3412", 1], ["OH", -1, "hydroxido", "#0E7490", 1], ["NCS", -1, "thiocyanato-κN", "#A16207", 1, true],
     ["N", 0, "ethane-1,2-diamine", "#1D4ED8", 2, true], ["O", -2, "oxalato", "#B91C1C", 2]];
-  var GREEK = ["", "", "di", "tri", "tetra", "penta", "hexa"], TIMES = ["", "", "bis", "tris", "tetrakis"];
+  var GREEK = ["", "", "di", "tri", "tetra", "penta", "hexa"], TIMES = ["", "", "bis", "tris", "tetrakis", "pentakis", "hexakis"];
 
   // What stands at the six places. A ligand with two hands takes its place and the partner; the first one of a pair decides.
   function filled(v) {

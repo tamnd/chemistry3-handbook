@@ -37,7 +37,7 @@ Point 6 is no decoration. Try it.
 The name of the ion, cut into its parts, and each part in the drawing. The same colour and the same small letter mark the same thing.
 :::
 
-This ion is known since 1863, and the salt has a shorter name, by which you can still find it: *Reinecke's salt*. It is the name of a man. If you have never seen the salt, the name of the man tells you nothing at all. The long name tells you the drawing, and it tells it to somebody who has never heard of Mr Reinecke. This is what long names are for.
+This ion has been known since 1863, and the salt has a shorter name, by which you can still find it: *Reinecke's salt*. It is the name of a man. If you have never seen the salt, the name of the man tells you nothing at all. The long name tells you the drawing, and it tells it to somebody who has never heard of Mr Reinecke. This is what long names are for.
 
 Do we have to use them all the time? No. Even chemists say "Reinecke's salt" and "hexol" when they talk to each other. The hexol ion has a name by the rules too, with three pairs of brackets one inside the other. No reader needs it, and nobody ever recognized the ion by it. If a name gets longer than the drawing, *draw*.
 
