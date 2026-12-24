@@ -92,12 +92,12 @@ This is ethyl 4,4-dimethyl-3-oxopentanoate. The $\ce{CH2}$ between the two C=O g
 When both ester groups sit in one molecule, a ring closes. The rule is the one of @sec:ald-ring: five and six are good. This closing of a ring has a name of its own, the Dieckmann condensation.
 
 ::: figure fig:ald-check-claisen {fig=o2-07-check-claisen-product width=1}
-Three pairs of esters for @chk:ald-claisen.
+Three esters for @chk:ald-claisen. Each of them meets a second molecule of its own sort and ethoxide.
 :::
 
 ::: check chk:ald-claisen
-1. Draw the product of each pair in @fig:ald-check-claisen. In the pair with two different esters, take the crossed one.
-2. For which of the pairs does the last step fail?
+1. Draw the 3-oxo ester that each ester in @fig:ald-check-claisen would give, and count its carbon atoms.
+2. For which of the three does the last step fail?
 3. Why does the aldol need only a little base and the Claisen a full amount?
 4. Someone uses *methoxide*, $\ce{CH3O-}$, with ethyl acetate. What else can happen to the ester besides the Claisen condensation?
 5. Which step of the Claisen condensation runs uphill by nearly ten powers of ten? Show it with the two numbers.

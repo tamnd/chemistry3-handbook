@@ -47,7 +47,7 @@ An acid can do the same work. It makes an enol in place of the enolate, and it t
 
 ## The C=O that comes back in the count {#sec:ald-numbers-stay}
 
-When water has left, there is no OH to show you the place of the new bond. But the place has not moved. It lies between the same two atoms, and now it is the *double* bond (@fig:ald-check-enone has three examples). So one rule serves both products: the bond between alpha and beta is the new one (@mod:ald-cut-between-alpha-and-beta).
+When water has left, there is no OH to show you the place of the new bond. But the place has not moved. It lies between the same two atoms, and now it is the *double* bond. So one rule serves both products: the bond between alpha and beta is the new one (@mod:ald-cut-between-alpha-and-beta).
 
 ## Why it turns yellow {#sec:ald-yellow}
 
@@ -59,7 +59,7 @@ Three rows and their strong bands. One C=O alone lies below 200 nm. A C=C beside
 
 The smallest enone, but-3-en-2-one, has its band at 210 nm [@pubchem2026]. This is still far from visible light. But the enal has a $\ce{CH3}$ group at the end of its row, and the H atoms of this group are acids as well, for the row carries the pull of the C=O to them. So the next molecule of ethanal comes in there, and one more after it. The row grows. Long rows take violet and blue light, and the liquid looks yellow. This is the yellow of @fig:ald-three-views.
 
-There is a cleaner case. One molecule of a ketone can take two partners, one on each side. When each partner has a benzene ring, the product is a *dienone* with a C=O in the middle, two C=C, and a benzene ring at each end. All of it is one row. Its band lies at 327 nm in toluene [@pmcdienone2025], and it is wide. Its right flank reaches beyond 400 nm, takes some violet away, and the crystals are yellow (@fig:ald-crystals). There is a page about it in Section 7.6.
+There is a cleaner case. A *dienone* has a C=O in the middle and a C=C on each side. The one in the photograph also has a benzene ring at each end. All of it is one row. Its band lies at 327 nm in toluene [@pmcdienone2025], and it is wide. Its right flank reaches beyond 400 nm, takes some violet away, and the crystals are yellow (@fig:ald-crystals). @lab:ald-yellow-crystals is about it.
 
 ::: figure fig:ald-crystals {fig=o2-07-yellow-crystals width=0.7}
 Crystals of the dienone with a benzene ring at each end. Photograph by Smokefoot, Wikimedia Commons, CC BY-SA 4.0.

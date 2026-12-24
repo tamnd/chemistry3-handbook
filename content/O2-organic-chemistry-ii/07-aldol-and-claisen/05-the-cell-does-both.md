@@ -36,7 +36,7 @@ Other living things, such as many bacteria and fungi, have an aldolase with a me
 The lysine and the ketone in the pocket of aldolase from rabbit muscle, caught in a crystal as an imine. Turn it, and find the alpha carbon that will attack. Drawn from the entry 2QUU of the Protein Data Bank.
 :::
 
-This is no story made up at a desk. With one amino acid of the pocket exchanged, the enzyme stops half way, and a crystal of it shows the bond between nitrogen and carbon [@stjean2007] (@fig:ald-aldolase-turn).
+This is no story made up at a desk. With one amino acid of the pocket exchanged, the enzyme was caught half way, and a crystal of it shows the bond between nitrogen and carbon [@stjean2007] (@fig:ald-aldolase-turn).
 
 And one more difference. In a flask an aldol like this one makes several forms in space. In the pocket the aldehyde can come from one side only, and one form is made (@fig:ald-flask-pocket).
 
