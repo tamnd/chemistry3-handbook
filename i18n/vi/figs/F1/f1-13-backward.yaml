@@ -1,0 +1,5 @@
+"$\\mathrm{share\\ left}$": "$\\text{phần còn lại}$"
+"forward: slope of the start": "tiến: độ dốc lúc đầu"
+"backward: slope of the end": "lùi: độ dốc lúc cuối"
+"true curve": "đường cong đúng"
+"The share that is left against the time. The curve falls from 1. A forward step uses the steep slope of the start and lands at minus 0.5. A backward step starts at the same place, is flatter, and lands at 0.4. A short piece at the landing place has the same slope as the step.": "Phần còn lại theo thời gian. Đường cong giảm từ 1. Bước tiến dùng độ dốc lớn lúc đầu và đáp xuống trừ 0,5. Bước lùi bắt đầu ở cùng chỗ, thoải hơn và đáp xuống 0,4. Một đoạn ngắn ở chỗ đáp có cùng độ dốc với bước ấy."

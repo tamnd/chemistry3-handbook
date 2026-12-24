@@ -20,7 +20,7 @@ Hình thứ ba quan trọng không kém hình thứ nhất. Viên bi lăn vào b
 
 ## Năng lượng của hai nguyên tử {#sec:tie-curve}
 
-Bây giờ ta vẽ một cái bát như thế cho hai nguyên tử. Vị trí của viên bi là khoảng cách $d$ giữa hai hạt nhân. Độ cao là năng lượng $E$ của cả cặp. Ta phải chọn một mức không, và ta chọn thế này: hai nguyên tử ở xa nhau và đứng yên có năng lượng bằng không.
+Bây giờ ta vẽ một cái bát như thế cho hai nguyên tử. Vị trí của viên bi là khoảng cách $d$ giữa hai hạt nhân. Độ cao là năng lượng $E$ của cả cặp. Ta phải chọn một mức không, và ta chọn thế này: hai nguyên tử ở xa nhau và đứng yên có năng lượng bằng 0.
 
 @fig:tie-ball-in-the-valley vẽ đường cong của hydrogen. Hãy bắt đầu từ bên phải rồi đi sang trái, như thể bạn dùng tay đẩy hai nguyên tử lại gần nhau.
 

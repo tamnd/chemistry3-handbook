@@ -63,7 +63,7 @@ From its vibration, $\ce{H2}$ has a smallest shake of 25.96 kJ/mol [@huberherzbe
 By @eq:hyd-shake it is $25.96/\sqrt2 = \qty{18.4}{kJ/mol}$. Measured is 18.45. The spring is not perfect, and the forecast is still good.
 
 The valley is 458.0 kJ/mol deep for both. The way out from the shake is
-$$ 458.0 - 26.0 = \qty{432.0}{kJ/mol} \quad\text{for } \ce{H2}, \qquad 458.0 - 18.5 = \qty{439.5}{kJ/mol} \quad\text{for } \ce{D2}. $$
+$$ \qty{458.0}{} - \qty{26.0}{} = \qty{432.0}{kJ/mol} \quad\text{for } \ce{H2}, \qquad \qty{458.0}{} - \qty{18.5}{} = \qty{439.5}{kJ/mol} \quad\text{for } \ce{D2}. $$
 The heavy molecule is held 7.5 kJ/mol tighter at 0 K. At 25 °C the table gives $443.3 - 435.9 = \qty{7.4}{kJ/mol}$. The difference comes from the mass and from nothing else.
 :::
 

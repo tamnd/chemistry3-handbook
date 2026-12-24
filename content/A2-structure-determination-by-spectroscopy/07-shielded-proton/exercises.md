@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. A pencil, a calculator and @tbl:shi-ruler are enough. No problem needs a substance. Trust the table to half a ppm and no better.
+One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. A pencil, a calculator and the ruler of the protons in @sec:shi-map are enough. No problem needs a substance. Trust the ruler to half a ppm and no better.
 
 ## First steps
 
@@ -48,7 +48,7 @@ For each sheet write "excluded because" or "still here" beside each suspect.
 
 1. Use the number of signals first. Whom does it strike out?
 2. Then the areas. Whom do they strike out? Can they tell the last two apart?
-3. Now the places. Make a guess for each signal of the last two suspects from @tbl:shi-ruler, and compare.
+3. Now the places. Make a guess for each signal of the last two suspects from the ruler in @sec:shi-map, and compare.
 4. Which *one* signal would be enough for the choice between the last two?
 :::
 
@@ -118,7 +118,7 @@ The formula is $\ce{C8H10O}$, and one signal stands near 3.8 ppm with an area of
 ethoxybenzene, 2-phenylethanol, 1-phenylethanol, (4-methylphenyl)methanol, 1-methoxy-4-methylbenzene
 
 1. Draw all five. Which has no signal with an area of 2 near an oxygen atom?
-2. Place the $\ce{CH2}$ next to the oxygen atom in the others, with @tbl:shi-ruler and @eq:shi-two-steps. Whom do you strike out?
+2. Place the $\ce{CH2}$ next to the oxygen atom in the others, with the ruler in @sec:shi-map and @eq:shi-two-steps. Whom do you strike out?
 3. A friend strikes out ethoxybenzene, because its oxygen is neither the O of an alcohol nor the O of an ester. Is this fair?
 4. In the same sheet there is a signal near 1.4 with an area of 3. What does it do to your list?
 :::
@@ -181,7 +181,7 @@ In a file lies a sheet (@fig:shi-break-it) with this verdict:
 
 "There are four signals. 7.1 and 6.6 are the ring, one pair beside the $\ce{CH3}$ and one pair beside the oxygen. 3.8 is an $\ce{OCH3}$, and 2.1 is a $\ce{CH3}$ on a ring. All four places fit. The substance is 1-methoxy-4-methylbenzene, $\ce{C8H10O}$. Case closed."
 
-1. Check the places with @tbl:shi-ruler and @sec:shi-pushes. Is there a fault?
+1. Check the places with the ruler in @sec:shi-map and with @sec:shi-pushes. Is there a fault?
 2. The areas are 9.1, 18.2, 54.9 and 27.3, from left to right. What does the verdict expect? What do they say?
 3. Which formula do you propose? A mass spectrum from another drawer has the molecular ion at 152.083. Does it fit yours, and does it fit the verdict?
 4. The ring now has three hydrogens, and two of them are equal. Draw the two molecules with *equal* $\ce{OCH3}$ groups that allow this. In one of them no hydrogen of the ring can stand as far to the left as 7.1. Which one, and why?

@@ -16,7 +16,7 @@ assert f"{ONE.p[0]:.3f} {ONE.p[1]:.3f} {r2(lambda t: decay(t, *ONE.p), T41, Y41)
 
 @figure("f5-05-two-decays-one-line", size=(FULL, 2.9), kind="graph",
         alt="Above: 41 computed points that fall from 1 to 0.01 in 4 nanoseconds, and a curve that goes through nearly all of them. Below: what is left, twenty times larger. It begins at plus 0.023, "
-            "dips to minus 0.007, comes back above zero at about 1.7 and stays there: one slow wave.")
+            "dips to minus 0.013 at 0.5, comes back above zero at about 1.2, reaches plus 0.010 and stays above zero: one slow wave.")
 def one_for_two(c):
     page(c, FULL, 2.9)
     f = frame(c, (0, 4), (0, 1), (1.45, 4.35, 11.9, 7.05))
@@ -56,7 +56,7 @@ def above(slow, fast, t):
 
 @figure("f5-05-pairs-that-agree", size=(FULL, 3.0), kind="graph",
         alt="Above: four curves for four pairs of constants, which lie on each other as one line. Below: their differences from the true curve, a hundred times larger, inside a grey band of plus and minus 1 percent. "
-            "The pair 1.2 and 2.8 moves the most, from minus 0.0044 at the start to plus 0.004. The others stay near the middle.")
+            "The pair 1.2 and 2.8 moves the most, from plus 0.0025 at about 0.8 to minus 0.0044 at about 2.7. The others stay near the middle.")
 def pairs(c):
     page(c, FULL, 3.0)
     f = frame(c, (0, 4), (0, 1), (1.45, 5.35, 10.4, 7.15))
@@ -77,8 +77,8 @@ def pairs(c):
 
 
 @figure("f5-05-mix-two-decays", size=(FULL, 2.4), kind="graph",
-        alt="The difference between the best sum of the decays 1.2 and 2.8 and the points of the decays 1 and 2. The curve begins at minus 0.0044, rises to plus 0.004 and sinks back near zero. It stays inside a grey band "
-            "from minus 0.01 to 0.01. A dashed curve for the pair 1.4 and 5 leaves the band at the start.")
+        alt="The difference between the best sum of the decays 1.2 and 2.8 and the points of the decays 1 and 2. The curve begins close to zero, rises to plus 0.0025 at about 0.8 and sinks to minus 0.0044 at about 2.7. It stays inside a grey band "
+            "from minus 0.01 to 0.01. A dashed curve for the pair 1.4 and 5 leaves the band: soon after the start a little above it, and around 2 far below it.")
 def mix(c):
     page(c, FULL, 2.4)
     g = frame(c, (0, 4), (-0.02, 0.02), (1.45, 0.85, 11.9, 5.25))
@@ -187,7 +187,7 @@ def noisy(seed, f, t, error):
 
 
 @figure("f5-05-error-high-r", size=(FULL, 2.7), kind="graph",
-        alt="Two fits side by side, each with r squared 0.9987. Above, both curves go through their points. Below, what is left over: at the left one slow wave, at the right points that jump up and down without a pattern.")
+        alt="Two fits side by side, with r squared 0.9987 on the left and 0.9985 on the right. Above, both curves go through their points. Below, what is left over: at the left one slow wave, at the right points that jump up and down without a pattern.")
 def same_r(c):
     page(c, FULL, 2.7)
     y = noisy(4, lambda t: np.exp(-t), T41, 0.01)

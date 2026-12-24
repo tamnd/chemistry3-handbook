@@ -1,0 +1,14 @@
+key: steinier1972
+type: article
+authors: [Jean Steinier, Yves Termonia, Jules Deltour]
+title: "Smoothing and differentiation of data by simplified least square procedure"
+journal: Analytical Chemistry
+volume: 44
+number: 11
+year: 1972
+pages: 1906-1909
+doi: 10.1021/ac60319a045
+open: false
+note: "Only the title was read. It mends errors in the tables of 1964."
+uses:
+  F5/07: "The paper that mended the tables, not opened."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a2-05-lab-window-setup from figs/A2/a2-05-lab-window-setup.py, function setup; fig:ifr-lab-window -->
-<metadata id="m3-figure">{"name": "a2-05-lab-window-setup", "source": "figs/A2/a2-05-lab-window-setup.py", "function": "setup", "labels": ["fig:ifr-lab-window"], "sha256": "c6383f1622fd130c48313b12815bcfc1e814a272b413ba9d74f9704e47976718", "kind": "drawing", "alt": "A row on a table, from left to right: a lamp with a battery, 25 centimetres on a sheet of white paper that stands upright, held by heavy books, 25 centimetres on a cup with red water in a tray, then a long box on books with a slit at the left and a film at the right, and a phone behind the film. A line of light runs from the paper through the water and the slit to the film."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-lab-window-setup", "source": "figs/A2/a2-05-lab-window-setup.py", "function": "setup", "labels": ["fig:ifr-lab-window"], "sha256": "7d35d84767f37465fc675987f49d08d7dc3ccbfe81cebc835aae46ad1dbcae50", "kind": "drawing", "alt": "A row on a table, from left to right: a lamp with a battery, 25 centimetres on a sheet of white paper that stands upright, held by heavy books, 25 centimetres on a cup with red water in a tray, then a long box on books with a slit at the left and a film at the right, and a phone behind the film. A line of light runs from the paper through the water and the slit to the film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,9 +245,9 @@
 <use xlink:href="#glyph-0-10" x="235.11" y="97.941"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-23" x="318.093" y="97.941"/>
-<use xlink:href="#glyph-0-4" x="323.101" y="97.941"/>
-<use xlink:href="#glyph-0-3" x="325.461" y="97.941"/>
+<use xlink:href="#glyph-0-23" x="311.336" y="97.941"/>
+<use xlink:href="#glyph-0-4" x="316.344" y="97.941"/>
+<use xlink:href="#glyph-0-3" x="318.705" y="97.941"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="332.51" y="87.791"/>

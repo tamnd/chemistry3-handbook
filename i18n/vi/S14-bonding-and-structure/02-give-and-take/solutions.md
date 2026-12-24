@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:the-formula-from-the-charges
 1. $\ce{CaCl2}$ và $\ce{Na2O}$.
 2. Ba ion oxide có điện tích −6. Vậy hai ion sắt có +6, và mỗi ion là $\ce{Fe^3+}$.
-3. $\ce{(NH4)2SO4}$. Hai lần +1 và một lần −2 cho kết quả bằng không.
+3. $\ce{(NH4)2SO4}$. Hai lần +1 và một lần −2 cho kết quả bằng 0.
 :::
 
 ::: answer chk:who-pays-for-the-gift
@@ -230,5 +230,5 @@ Thể tích giữ nguyên, còn khối lượng giảm đi một phần nghìn.
 :::
 
 ::: solution exr:giv-missing-pairs
-Khối lượng giảm một phần nghìn: $2{,}163 \times 0{,}999 = \qty{2.161}{g/cm^3}$. Khối lập phương 1 cm³ nhẹ đi 0,002 g. Cân hiện đến 0,1 g cho 2,2 g cả hai lần. Cân hiện đến 0,001 g cho 2,163 và 2,161 g. Nhưng bạn cũng phải biết chính xác độ dài cạnh. Sai 0,01 mm ở cạnh làm thể tích đổi 3 phần nghìn, và như thế đã nhiều hơn điều cần tìm. Số hạt dương thiếu và số hạt âm thiếu phải bằng nhau, vì điện tích của cả tinh thể cộng lại bằng không.
+Khối lượng giảm một phần nghìn: $2{,}163 \times 0{,}999 = \qty{2.161}{g/cm^3}$. Khối lập phương 1 cm³ nhẹ đi 0,002 g. Cân hiện đến 0,1 g cho 2,2 g cả hai lần. Cân hiện đến 0,001 g cho 2,163 và 2,161 g. Nhưng bạn cũng phải biết chính xác độ dài cạnh. Sai 0,01 mm ở cạnh làm thể tích đổi 3 phần nghìn, và như thế đã nhiều hơn điều cần tìm. Số hạt dương thiếu và số hạt âm thiếu phải bằng nhau, vì điện tích của cả tinh thể cộng lại bằng 0.
 :::
