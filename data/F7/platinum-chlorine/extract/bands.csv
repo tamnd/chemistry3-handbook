@@ -1,0 +1,7 @@
+list,complex,source,bands_cm-1,form,decided_by
+1,C1,regiec2025,343 337,cis,infrared bands and nuclear resonance
+2,C2,regiec2025,345,trans,nuclear resonance and infrared bands
+3,C3,regiec2025,347,trans,infrared band
+4,C4,regiec2025,354,trans,X-ray structure
+5,C5,regiec2025,344 339,cis,infrared bands
+6,cisplatin,gwee2019,323,cis,known
