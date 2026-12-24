@@ -1,0 +1,54 @@
+# T1, chapter 4. The feed is a square with the side 1. X is the conversion, S the selectivity, and the area X times S is the yield. The still picture is
+# figs/T1/t1-04-x-s-y-square.py, with the plant for propene (0.40 and 0.90).
+inputs:
+  - key: x
+    label: {en: "Conversion, percent", vi: "Độ chuyển hoá, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 40
+  - key: s
+    label: {en: "Selectivity, percent", vi: "Độ chọn lọc, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 90
+readout:
+  - key: y
+    label: {en: "Yield, percent of what went in", vi: "Hiệu suất, phần trăm của lượng đi vào"}
+    digits: 1
+  - key: lost
+    label: {en: "Lost, percent of what went in", vi: "Mất đi, phần trăm của lượng đi vào"}
+    digits: 1
+say:
+  nothing:
+    en: "Nothing has reacted, so nobody can say what became of it. The yield is zero, whatever the selectivity is called."
+    vi: "Chưa có gì phản ứng, nên không ai nói được nó đã thành gì. Hiệu suất bằng không, dù độ chọn lọc được ghi là bao nhiêu."
+  equal:
+    en: "All that reacted became the product. Now the yield is as large as the conversion. It cannot get larger."
+    vi: "Mọi thứ đã phản ứng đều thành sản phẩm. Lúc này hiệu suất bằng độ chuyển hoá. Nó không thể lớn hơn."
+  waste:
+    en: "All that reacted is lost. The conversion says nothing about this."
+    vi: "Mọi thứ đã phản ứng đều mất đi. Độ chuyển hoá không nói gì về điều này."
+  most:
+    en: "More than half of what reacted is lost. A large conversion makes this worse."
+    vi: "Hơn một nửa lượng đã phản ứng bị mất. Độ chuyển hoá càng lớn thì càng tệ."
+  some:
+    en: "The green area is the yield. It lies inside the strip of what reacted, so it is never larger than the strip."
+    vi: "Phần màu xanh lá là hiệu suất. Nó nằm trong dải đã phản ứng, nên không bao giờ lớn hơn dải ấy."
+# By hand: 0.40 x 0.90 = 0.36; 0.90 x 0.50 = 0.45; 0.30 x 0.95 = 0.285.
+checks:
+  - in: {x: 40, s: 90}
+    out: {y: 36, lost: 4, left: 60, say: some}
+  - in: {x: 90, s: 50}
+    out: {y: 45, lost: 45, left: 10, say: some}
+  - in: {x: 30, s: 95}
+    out: {y: 28.5, lost: 1.5, left: 70, say: some}
+  - in: {x: 0, s: 90}
+    out: {y: 0, lost: 0, left: 100, say: nothing}
+  - in: {x: 80, s: 100}
+    out: {y: 80, lost: 0, left: 20, say: equal}
+  - in: {x: 80, s: 0}
+    out: {y: 0, lost: 80, left: 20, say: waste}
+  - in: {x: 80, s: 25}
+    out: {y: 20, lost: 60, left: 20, say: most}
