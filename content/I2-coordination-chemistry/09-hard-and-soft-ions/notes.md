@@ -42,6 +42,8 @@ Every longer book of inorganic chemistry has a page with this rule. Read it with
 
 This chapter has numbers, two photographs of rocks and drawings. You need none of the substances, and nothing here is a reason to get one. Mercury and its compounds, and those of cadmium and lead, are poisonous, some of them in small amounts and over a long time [@atsdrmercury2024]. This is no full list, and a substance that has no line here is not harmless. If you meet such a substance in a laboratory, its own label counts. If you find old mercury or a broken thermometer at home, leave it to the people of your local waste office.
 
+Soluble salts of nickel and of cobalt can cause allergies, and they may cause cancer [@pubchem2026]. We did not look up labels for the salts of chromium, tin and the other metals of this chapter. Ask for the label before you ask for the salt. A fluoride is a number in our tables, and that says nothing about its safety: many fluorides are poisonous.
+
 ## Credits for the pictures and the data {#sec:hsb-credits}
 
 - *Bauxite* and *cinnabar*: photographs from "Minerals in Your World", a work of the U.S. Geological Survey and the Mineral Information Institute. Public domain, by way of Wikimedia Commons. We saved them again, and the pictures are not changed.

@@ -9,9 +9,11 @@ You have sorted twelve ions with one number. Now give the groups their names, pu
 In 1958 three chemists, Ahrland, Chatt and Davies, spoke of metal ions of *class a* and *class b* [@ahrland1958]. Those are good names, because they say nothing except that there are two groups. Five years later Ralph Pearson gave them the names that everybody uses, *hard* and *soft*, and put many more substances into the two boxes [@pearson1963]. (Of both papers we have read only the title, and tell this after a paper of 2026 [@alvarado2026].)
 
 ::: definition def:hsb-hard-soft (Hard and soft, class a and class b) {lean="none: a description of an order in a table, with a middle that has no sharp edge"}
-A metal ion is called **hard**, or of class a, if its constants in water fall from fluoride to iodide. It is called **soft**, or of class b, if they rise. Ions with a small step in either direction are in **the middle**.
+A metal ion is called *hard*, or of class a, if its constants in water fall from fluoride to iodide. It is called *soft*, or of class b, if they rise. Ions with a small step in either direction are in *the middle*.
 
 A donor atom is called hard if the hard metals hold it better than its heavier relatives in the same group. Fluorine, oxygen and nitrogen are hard, and iodine, sulfur and phosphorus are soft. Chlorine and bromine stand between them.
+
+In books the whole order carries the name **hard and soft acids and bases**, or HSAB for short: the metal ion is the acid, which takes a pair of electrons, and the donor is the base, which brings it.
 :::
 
 Read the definition again and look for the word "because". It is not there. "Hard" is short for "falls from fluoride to iodide". It is a name for a line in a graph. The words sound like a stone and a cushion, and nobody has pressed on anything.
@@ -52,11 +54,7 @@ You could leave the two out and publish a fine rule. Better keep them. Both have
 
 ## Who holds what in the ground {#sec:hsb-ores}
 
-Halides in water are a small world. The ground is a large one, and there the partners are oxygen and sulfur, not fluoride and iodide.
-
-::: figure fig:hsb-two-ores {fig=i2-09-ores-of-metals width=1}
-Two ores. Left bauxite, a mixture of oxides and hydroxides of aluminium, with other minerals. Right cinnabar, mercury sulfide, the red parts. Mercury and its compounds are poisonous. Photographs of the U.S. Geological Survey and the Mineral Information Institute.
-:::
+Halides in water are a small world. The ground is a large one, and there the partners are oxygen and sulfur, not fluoride and iodide. You saw two rocks at the beginning of the chapter: bauxite, a mixture of oxides and hydroxides of aluminium with other minerals, and cinnabar, the sulfide of mercury.
 
 ::: figure fig:hsb-ore-table {fig=i2-09-ores-on-the-table width=1}
 What holds the metal in its main ore: oxygen (O), sulfur (S), both kinds of ore (O S), or nothing (0). Gold is found as the metal. Cadmium has no ore of its own and comes with zinc sulfide.
@@ -95,7 +93,7 @@ Now the rule can be used for what it is good at, a first guess.
 Sixteen metal ions and what is known about them here. On the screen you choose an ion, make your guess, and then uncover the step from fluoride to chloride and the main ore. The printed picture shows three of them.
 :::
 
-::: law rule:hsb-ask-for-numbers (Guess, then ask for a number) {lean="none: advice for work, no statement about numbers"}
+::: law law:hsb-ask-for-numbers (Guess, then ask for a number) {lean="none: advice for work, no statement about numbers"}
 Hard metals are usually found with hard donors, and soft metals with soft donors. Use this for a guess. Then ask for a constant, and believe the constant.
 :::
 

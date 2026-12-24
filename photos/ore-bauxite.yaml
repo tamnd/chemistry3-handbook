@@ -4,4 +4,4 @@ author: "U.S. Geological Survey and the Mineral Information Institute, Minerals 
 licence: public domain
 changed: saved again without the data of the camera
 date_read: 2026-12-24
-scale: "the coin of one US cent, 19 mm wide"
+scale: {from: [435, 283], to: [549, 283], length: 19 mm}

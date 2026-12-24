@@ -8,6 +8,7 @@ We begin with the most boring thing in the chapter, a table. It has two lines th
 
 A metal ion swims in water. One halide ion comes and takes the place of a water molecule next to the metal:
 
+<!-- chb:allow Q003 M stands for any metal ion, and its charge is left out, as the text says -->
 $$\ce{M(aq) + X^-(aq) <=> MX(aq)}$$
 
 The charges of M and MX are left out here. The constant of this first step is $K_1$. It is worth a moment to see what it asks. It does not ask "how strong is the bond between M and X?" The water was there before. So it asks: *how much better than water is this halide, for this metal?*
@@ -49,7 +50,7 @@ Nobody measured these numbers in the way in which they stand here. You should kn
 They stand in a data file of a program of the U.S. Geological Survey. The file was made for a program of the Environmental Protection Agency, and the manual of that program tells where the numbers were found [@epaminteqa2supplement1999]. Most come from a collection of the American office of standards, NIST, in which three chemists had judged the work of others. A smaller part comes from a second collection, or from older versions of the same file. Behind the collections stand hundreds of papers, and nobody has opened them for this book.
 
 ::: figure fig:hsb-road {fig=i2-09-road-of-a-number width=1}
-The road of one number, from a bottle to this page. At the third station it was changed: the makers of the file computed what the constant would be without other ions in the water. The two numbers under the picture are for aluminium(III) with fluoride.
+The road of one number, from a bottle to this page. At the fourth station it was changed: the makers of the file computed what the constant would be without other ions in the water. The two numbers under the picture are for aluminium(III) with fluoride.
 :::
 
 One thing was changed on the way. An ion in water is surrounded by all the other ions, and they weaken the pull between M and X. The more salt is in the water, the more. (The amount of salt is counted as the *ionic strength*, @def:act-ionic-strength.) So a constant belongs to one ionic strength, as it belongs to one temperature. The makers of the file moved each number to an ionic strength of 0, that is, to water without any other ions, with a formula.
@@ -88,7 +89,7 @@ Look for a border in this row. The two widest holes lie between cadmium and silv
 ## Lead cannot make up its mind {#sec:hsb-lead}
 
 ::: figure fig:hsb-lead {fig=i2-09-lead-does-not-choose width=1}
-Lead(II) in three tables, all for an ionic strength of 0. In one of them fluoride stands above chloride, in the two others below. Mercury(II) is drawn beside it in grey, on the same scale.
+Lead(II) in three tables, all for an ionic strength of 0. In one of them fluoride stands above chloride, in the two others below. The grey line is mercury(II) from the first table, on the same scale.
 :::
 
 Lead(II) has 1.85, 1.55, 1.70 and 2.00 for the four halides. If you try to read an order out of this line, stop. The largest and the smallest differ by less than half a power of ten.

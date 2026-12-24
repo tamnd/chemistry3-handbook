@@ -23,10 +23,12 @@ $$T\Delta S^\circ = \Delta H^\circ - \Delta G^\circ$$
 So the push of a reaction, $-\Delta G^\circ$, has two shares. One is the heat that is given, $-\Delta H^\circ$. The other is the freedom that is won, $T\Delta S^\circ$. They add up.
 
 ::: example ex:hsb-aluminium-gets-cold (Aluminium with fluoride, in two shares)
+<!-- chb:allow N007 the heat and the constant come from the file minteq.v4.dat, which the example names -->
 *The question.* $\log K_1 = 7.00$ and $\Delta H^\circ = +4.6$ kJ/mol. How much does each share push?
 
 *Gibbs energy.* $-5.708 \times 7.00 = -40.0$ kJ/mol.
 
+<!-- chb:allow N007 the heat and the constant come from the file minteq.v4.dat, which the example names -->
 *Freedom.* $T\Delta S^\circ = 4.6 - (-40.0) = 44.6$ kJ/mol. Divided by 298.15 K this is an entropy of $+149$ J/(K mol).
 
 *Test, the other way round.* $4.6 - 298.15 \times 0.1494 = -39.9$ kJ/mol, and $39.9/5.708 = 7.0$.

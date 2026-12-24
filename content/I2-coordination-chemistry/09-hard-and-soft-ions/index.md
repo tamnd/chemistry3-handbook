@@ -3,7 +3,7 @@ title: Hard and Soft
 ---
 
 ::: figure fig:hsb-opening {fig=i2-09-opening-spoon-and-rocks width=1}
-A silver spoon that has been in egg yolk, and two rocks. The bauxite on the left is the ore of aluminium, which is held there by oxygen. The red mineral on the right is cinnabar, the ore of mercury, which is held by sulfur. The coin on the bauxite is 19 mm wide. The spoon is drawn, and the rocks are photographs. A rock with mercury is a thing to look at in a picture or behind glass.
+A silver spoon that has been in egg yolk, and two rocks. The bauxite on the left is the ore of aluminium, which is held there by oxygen. The red mineral on the right is cinnabar, the ore of mercury, which is held by sulfur. The coin on the bauxite is 19 mm wide. The spoon is drawn, and the rocks are photographs of the U.S. Geological Survey and the Mineral Information Institute. Mercury and its compounds are poisonous. A rock with mercury is a thing to look at in a picture or behind glass.
 :::
 
 A silver spoon in the yolk of a boiled egg goes dark almost at once. The office in Birmingham that tests silver writes so on its page for the public [@assayofficetarnish2026]. The dark layer is silver sulfide. The sulfur comes out of the egg.
@@ -42,7 +42,7 @@ You need four things.
 
 *Heat and entropy.* $\Delta G^\circ = \Delta H^\circ - T\,\Delta S^\circ$ (@der:why-gibbs). A step can go because it gives heat, or because the entropy grows, or because of both.
 
-*Water is there first.* An ion of a metal in water is not bare. Water molecules stand round it, in a complex with a bracket and a number of neighbours (@def:wer-coordination-number).
+*Water is there first.* An ion of a metal in water is not bare. Water molecules stand round it, in a complex with a bracket and a coordination number (@def:wer-coordination-number).
 
 1. $\log K$ of one step is 5, that of another is 2. How many times larger is the first constant?
 2. What is $\Delta G^\circ$ for a step with $\log K = 2$ at 25 °C?
