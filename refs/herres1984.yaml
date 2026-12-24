@@ -1,0 +1,11 @@
+key: herres1984
+type: web
+title: "Understanding FT-IR Data Processing, Parts 1 to 3"
+publisher: "Werner Herres and Joern Gronholz, Bruker Analytische Messtechnik; copy at the California Institute of Technology"
+year: 1984
+url: https://mmrc.caltech.edu/FTIR/Literature/General/Understanding%20FTIR.pdf
+accessed: 2026-12-24
+open: true
+note: "Three articles from a journal for laboratories. The later parts give 1984 as the year of the first one. Read for the red light that gives the marks twice in each wave, the folding of the axis, the filter in front, the feet of a cut record (22 percent), the word apodization, and zero filling."
+uses:
+  F5/07: "Filters against aliasing, the feet of a line, apodization, and zeros at the end."

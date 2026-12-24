@@ -68,6 +68,6 @@ The empty plot for the lab, with the two boxes of step 5. Draw it at 18 cm by 18
 
 All seven parts are there, and each end is off by two residues at most. This is a good result for a rule with two boxes.
 
-Where does the rule fail, and why? It looks at one residue at a time. Residues 19 and 52 fall into the box H, and there is no helix, because a helix needs a row of them. Residues 73 and 74 have the angles of a strand and no neighbour strand to hold on to. The *angles* tell you the shape of the chain. Whether the shape is part of a sheet is decided by the hydrogen bonds, and for these you need the places of the atoms.
+Where does the rule fail, and why? It looks at one residue at a time. Residues 19, 38, 39 and 52 fall into the box H, and there is no helix. A turn of a helix takes more than three residues, so one or two of them in a row are too few. Residues 73 and 74 have the angles of a strand and no neighbour strand to hold on to. The *angles* tell you the shape of the chain. Whether the shape is part of a sheet is decided by the hydrogen bonds, and for these you need the places of the atoms.
 
 How sure is one angle? If one atom is misplaced by 0.1 Å, the angle turns by about 4°. So nobody can tell $-61°$ from $-58°$ in this table. A box of 50° is safe.

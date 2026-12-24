@@ -154,7 +154,7 @@ Vinegar with 50 g of acetic acid in a litre has 0.83 mol/L, so one small spoon o
 
 ## Back to the two lists {#sec:ami-two-lists}
 
-You can now read @fig:ami-opening like a chemist. The first list is *silk*, the heavy chain of the fibroin of the silkworm. It has 5263 parts. Glycine is 46 percent, alanine 30 percent and serine 12 percent of them [@uniprotfibroin2026]. These are the three smallest of the twenty. With so little in the way, chains can lie close together, sheet on sheet, as you will see in Chapter 4. And only 81 of the 5263 parts carry a charge at pH 7, which is 1.5 percent. Water finds little to hold.
+You can now read @fig:ami-opening like a chemist. The first list is *silk*, the heavy chain of the fibroin of the silkworm. Its list has 5263 letters. Glycine is 46 percent, alanine 30 percent and serine 12 percent of them [@uniprotfibroin2026]. These are the three smallest of the twenty. With so little in the way, chains can lie close together, sheet on sheet, as you will see in Chapter 4. And only 81 of the 5263 carry a charge at pH 7, which is 1.5 percent. Water finds little to hold.
 
 The second list is *lysozyme*. It has 17 positive side chains and 9 negative ones among 129 parts. That is one in five, thirteen times as many as in silk, and most of them are on its surface, where the water is. It also has large oily parts, and they hold its inside together. So one of them is a rope and the other is a body with a wet outside and an oily inside. The parts are the same, and the *list* makes the difference.
 

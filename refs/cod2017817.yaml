@@ -1,0 +1,11 @@
+key: cod2017817
+type: web
+title: "Crystallography Open Database, entry 2017817: trisodium octafluoridotantalate(V)"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/2017817.html
+accessed: 2026-12-24
+open: true
+note: "C 2/c, 153 K. The entry takes the places of the atoms from V. Langer, L. Smrčok and M. Boča, Acta Crystallographica C 66, 2010, pages i85 to i86, 10.1107/S0108270110030556."
+uses:
+  I2/01: "Eight fluorine atoms round tantalum, 198.1 to 203.6 pm, computed from the cell."

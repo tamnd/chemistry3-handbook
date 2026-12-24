@@ -19,13 +19,13 @@ readout:
 say:
   near:
     en: "A clear effect. If you see one like this, the two protons are near each other."
-    vi: "Hiệu ứng rõ. Nếu bạn thấy hiệu ứng như thế này, hai proton ở gần nhau."
+    vi: "Một hiệu ứng rõ. Nếu bạn thấy một hiệu ứng như thế này, hai proton ở gần nhau."
   edge:
     en: "Little is left. In many spectra the noise is as large as this effect."
-    vi: "Còn lại rất ít. Trong nhiều phổ, nhiễu cũng lớn bằng hiệu ứng này."
+    vi: "Còn lại rất ít. Trên nhiều tờ phổ, nhiễu cũng lớn bằng hiệu ứng này."
   gone:
     en: "Nothing to be seen. This does not say how far apart the two are, and it strikes out nobody."
-    vi: "Không còn gì để thấy. Điều này không nói hai proton cách nhau bao xa, và không gạch tên ai cả."
+    vi: "Không còn gì để thấy. Điều này không nói hai proton cách nhau bao xa, và không gạch bỏ ai cả."
 # By hand: 100 x (2/r)^6 and 100 x (2/r)^2. At 4 Å they are 100/64 and 100/4.
 checks:
   - in: {r: 2}

@@ -40,7 +40,7 @@ After this chapter you can:
 3. Which two things must meet for a hydrogen bond?
 4. Draw alanine as it is in water at pH 7.
 
-In question 1 the molecule is neither of them and has a share of both (@sec:more-than-one-drawing). In question 2 the angle is 180° (@def:vec-dihedral). In question 3 it is a hydrogen atom on N, O or F and a lone pair on N, O or F of a neighbour (@sec:the-hydrogen-bond). In question 4 it is $\ce{^+H3N-CH(CH3)-COO-}$ (@sec:ami-common-part). The second question matters most here. If the twist of a chain is new for you, go to @sec:vec-dihedral first, with four matches and some clay.
+In question 1 the molecule is neither of them and has a share of both (@sec:more-than-one-drawing). In question 2 the angle is 180° (@def:vec-dihedral). In question 3 it is a hydrogen atom on N, O or F and a lone pair on N, O or F of a neighbour (@sec:the-hydrogen-bond). In question 4 it is $\ce{^+H3N-CH(CH3)-COO-}$ (@sec:ami-common-part). The second question matters most here. If the twist of a chain is new for you, go to @sec:vec-dihedral first, with four toothpicks and some clay.
 
 ## Predict
 

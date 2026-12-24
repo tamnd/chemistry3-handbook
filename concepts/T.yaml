@@ -35,7 +35,7 @@
     vi: sơ đồ công nghệ
   forms:
     en: [flow sheets]
-  home: T1/01-reading-a-plant
+  home: T1/01-reading-a-plant/02-the-flow-sheet
   prerequisites: []
 - id: unit-operation
   term:
@@ -43,7 +43,7 @@
     vi: quá trình đơn vị
   forms:
     en: [unit operations]
-  home: T1/01-reading-a-plant
+  home: T1/01-reading-a-plant/03-five-families-of-boxes
   prerequisites: [flow-sheet]
 - id: control-volume
   term:
@@ -51,7 +51,7 @@
     vi: thể tích kiểm soát
   forms:
     en: [control volumes]
-  home: T1/01-reading-a-plant
+  home: T1/01-reading-a-plant/04-the-dotted-line
   prerequisites: [flow-sheet]
 - id: mass-flow
   term:
@@ -59,7 +59,7 @@
     vi: lưu lượng khối lượng
   forms:
     en: [mass flows]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/01-how-much-each-hour
   prerequisites: []
 - id: molar-flow
   term:
@@ -67,7 +67,7 @@
     vi: lưu lượng mol
   forms:
     en: [molar flows]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/03-moles-in-a-pipe
   prerequisites: [mass-flow, amount-of-substance]
 - id: basis-of-calculation
   term:
@@ -75,7 +75,7 @@
     vi: cơ sở tính toán
   forms:
     en: [bases of a calculation]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/05-choose-a-basis
   prerequisites: [mass-flow]
 - id: steady-state
   term:

@@ -126,8 +126,16 @@ chbFigure("pick-a-side-chain", (function () {
       "H -1.791 3.607 0.282; H -2.572 7.068 -0.384; H -3.14 5.437 -0.562; H 0.527 6.238 1.309; H -0.456 7.537 0.696",
       "1-0-1 1-6-1 1-7-1 0-2-1 0-9-1 0-3-1 2-4-2 2-5-1 9-10-1 9-16-1 9-17-1 10-11-1 10-18-1 10-19-1 11-12-1 11-20-1 11-21-1 12-13-1 12-22-1 13-14-1 13-15-2 14-23-1 14-24-1 15-25-1 15-26-1 1-8-1"]
   ].map(function (r) {
+    // the turning point: the middle of the two atoms that are farthest from each other, so that no end leaves the picture
+    var at = r[5].split("; ").map(function (a) { a = a.split(" "); return [a[0], +a[1], +a[2], +a[3]]; }), far = 0, mid = [0, 0, 0];
+    at.forEach(function (a) {
+      at.forEach(function (b) {
+        var d = Math.hypot(a[1] - b[1], a[2] - b[2], a[3] - b[3]);
+        if (d > far) { far = d; mid = [(a[1] + b[1]) / 2, (a[2] + b[2]) / 2, (a[3] + b[3]) / 2]; }
+      });
+    });
     return { short: r[0], name: r[1], group: r[2], size: r[3], common: r[4],
-      atoms: r[5].split("; ").map(function (a) { a = a.split(" "); return [a[0], +a[1], +a[2], +a[3]]; }),
+      atoms: at.map(function (a) { return [a[0], a[1] - mid[0], a[2] - mid[1], a[3] - mid[2]]; }),
       bonds: r[6].split(" ").map(function (b) { return b.split("-").map(Number); }) };
   });
 
@@ -135,12 +143,12 @@ chbFigure("pick-a-side-chain", (function () {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
     model: function (v) {
-      var r = ROWS[v.which - 1], side = r.atoms.slice(r.common);
-      var arm = Math.max.apply(null, side.map(function (a) { return Math.hypot(a[1], a[2], a[3]); }));
+      var r = ROWS[v.which - 1], side = r.atoms.slice(r.common), c = r.atoms[0];       // the α carbon is the first atom
+      var arm = Math.max.apply(null, side.map(function (a) { return Math.hypot(a[1] - c[1], a[2] - c[2], a[3] - c[3]); }));
       return { size: r.size, atoms: side.length, arm: arm, say: r.short === "Pro" ? "ring" : SAY[r.group] };
     },
     draw: function (v, m, t) {
-      var r = ROWS[v.which - 1], o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 262, scale: 26 };
+      var r = ROWS[v.which - 1], o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 182, scale: 26 };
       var parts = S.molecule(r, o, t.f2);
       r.atoms.forEach(function (a, i) {                    // a ring in the colour of the group round each atom of the side chain
         if (i < r.common) return;
