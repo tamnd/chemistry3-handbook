@@ -39,6 +39,7 @@ The two kinds of push for the 1s and the 2s orbital of beryllium, from simple fu
 
 *Helium, two electrons.* $h_1 = -1.9437$ and $J_{11} = 1.0258$. There is one pair.
 $$ 2 \cdot (-1.9437) + 1.0258 = -2.8616 $$
+With still more functions it is −2.8617, the number of Chapter 8.
 
 *Lithium, three electrons, 1s↑ 1s↓ 2s↑.* The three pairs are 1s with 1s, and 2s with each of the two 1s. One of the last two has equal spins. $h_1 = -4.4431$, $h_2 = -0.8274$, $J_{11} = 1.6499$, $J_{12} = 0.3227$, $K_{12} = 0.0143$.
 $$ -8.8863 - 0.8274 + 1.6499 + 0.6454 - 0.0143 = -7.4327 $$

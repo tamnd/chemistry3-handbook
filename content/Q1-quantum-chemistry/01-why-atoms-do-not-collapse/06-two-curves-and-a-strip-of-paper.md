@@ -58,7 +58,7 @@ Do your own drawing first. These are the sums, in electronvolts.
 
 **The size.** The lowest dots of hydrogen are those at 50 and 60 pm, and the curve between them is nearly flat. From the drawing you can say "between 48 and 58 pm". The formula says 52.9. For $\ce{He+}$ you find 24 to 29 pm, and the formula says 26.5.
 
-**The energy.** Did you notice that the energy is much easier to read than the size? Between 45 and 65 pm the sum of hydrogen changes by 0.5 eV only. This is no weakness of your pencil. Around each lowest place a curve is flat, so an error in the size costs hardly any energy. Chapter 5 uses this: with a poor guess for the form of the cloud you still get a good energy.
+**The energy.** Did you notice that the energy is much easier to read than the size? Between 45 and 65 pm the sum of hydrogen changes by 0.5 eV only. This is no weakness of your pencil. Around each lowest place a curve is flat, so an error in the size costs hardly any energy. Chapter 7 uses this: with a poor guess for the form of the cloud you still get a good energy.
 
 ::: example ex:col-lab-flat (How flat is flat?)
 You read 58 pm in place of 52.9, about 10 percent too much. What is your error in the energy?

@@ -1,0 +1,2 @@
+- Added: The front pages of Q1 with five sections and six figures, and the back pages with the answers of the test, the tables, the symbols, the words, and the pictures and data.
+- Fixed: Six places in Q1 that pointed to the wrong chapter or section, or named the correlation as new after Chapter 8 had weighed it, and one line that says how −2.8616 and −2.8617 for helium belong together.

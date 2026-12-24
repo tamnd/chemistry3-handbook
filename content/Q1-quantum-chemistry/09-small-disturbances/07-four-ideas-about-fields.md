@@ -19,7 +19,7 @@ The first order is large, the second is small, and one can forget it. Is this so
 ::: misconception mis:nud-first-order-cloud (The first order already knows the new cloud)
 A program gives the energy of a tilted box in first order, and the number is good to 0.3 percent. So the electron must have moved to the low side, and the number contains this. Does it?
 
-It does not. The first order is the average over the *old* cloud, and that cloud is as often on the left as on the right (@fig:nud-error-moves). The move to the low side is worth 1.15 meV, and this is what is missing in the number (@ex:nud-tilted-floor in @sec:nud-tilt).
+It does not. The first order is the average over the *old* cloud, and that cloud is as often on the left as on the right (@fig:nud-error-moves). The move to the low side is worth 1.15 meV, and this is what is missing in the number (@ex:nud-tilted-floor in @sec:nud-one-neighbour).
 :::
 
 ::: figure fig:nud-error-moves {fig=q1-09-error-first-order-moves-the-cloud width=1}

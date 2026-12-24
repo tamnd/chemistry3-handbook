@@ -30,7 +30,7 @@ How far does the periodic table go? Our estimate says that something goes wrong 
 
 ## Where it goes
 
-Chapter 2 gives the wave its equation. Chapter 5 puts a function in the place of the one number $r$ and finds −13.6 eV with no guess. Chapter 6 asks what two electrons do, and why a pebble does not shrink. In Chapter 10 the rule $+1$, $-2$, $-1$ comes back and says something that many books have wrong about the chemical bond. And Section 5.1 meets the reduced mass again.
+Chapter 2 gives the wave its equation. Chapter 5 puts a function in the place of the one number $r$ and finds −13.6 eV with no guess. Chapter 6 asks what two electrons do, and why a pebble does not shrink. In Chapter 10 the rule $+1$, $-2$, $-1$ comes back and says something that many books have wrong about the chemical bond. And the reduced mass comes back in Chapters 4 and 5.
 
 ## Other books
 
