@@ -12,7 +12,7 @@ The pipes are those of the opening. Each was 35.5 cm long, of black iron pipe wi
 
 ::: lab lab:pou-pipe-in-the-soil (Grams from a current) {kind=data data=P7/soil-1971 materials=none}
 
-These are the readings of two pipes. F8 lay at Berwick Lock, C8 at Sardis Dam. $E$ is against a half cell of copper and copper sulfate, and $I_0$ is the current of rust of the whole pipe, computed by the authors from the two bends of each curve. One day number is corrected: the report prints 2180 for F8, and its dates give 2107.
+These are the readings of two pipes. F8 lay at Berwick Lock, C8 at Sardis Dam. $E$ is against a half cell of copper and copper sulfate, and $I_0$ is the current of rust of the whole pipe, computed by the author from the two bends of each curve. One day number is corrected: the report prints 2180 for F8, and its dates give 2107.
 
 | F8, day | $E$, V | $I_0$, mA | C8, day | $E$, V | $I_0$, mA |
 | --- | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ Computed against weighed for sixteen pipes, on two scales where each step is a f
 
 **The order is right.** The current puts the four soils in the same order as the balance, over a range of 26 times. Nobody had to dig to know that Sardis is the quiet place.
 
-**The size is a little high.** Divide the computed mass by the weighed one for each of the sixteen pipes. The mean is 1.3. At Berwick and Bonnet Carre it is 1.5, and at the two others 1.1. One reason may lie in our number 2. If each iron atom gave three electrons, all computed masses would fall by a third. Another reason lies in the time between two readings. You drew a straight line through three months, and nobody saw them.
+**The size is a little high.** Divide the computed mass by the weighed one for each of the sixteen pipes. The mean is 1.3. It is 1.4 at Berwick, 1.7 at Bonnet Carre, and 1.1 at the two others. One reason may lie in our number 2. If each iron atom gave three electrons, all computed masses would fall by a third. Another reason lies in the time between two readings. You drew a straight line through three months, and nobody saw them.
 
 **The rate falls.** At F8 the current went from 4.9 mA to 0.4 mA. By day 1017 two thirds of the iron were gone. So never take the loss of the first year times fifty for a loss in fifty years. It would be far too much.
 
@@ -91,7 +91,7 @@ The four pipes on the map of iron. Each box has the range of its potentials in s
 
 C8 lies wholly in the field "dissolves". F8 lies wholly in the fields of the solids. So, by the map, F8 has the better place. The balance says the opposite, with 125 g against 4.8 g.
 
-Is the map wrong? It is not. C8 can dissolve, and it does. But the soil at Sardis was wet to the top, and the authors read the low potential, about −0.8 V on their scale, as a sign that little oxygen came. Without a taker nothing goes fast. F8 had oxygen. Its solid was stable, but it did not close the door.
+Is the map wrong? It is not. C8 can dissolve, and it does. But the soil at Sardis was wet to the top, and the author read the low potential, about −0.8 V on the scale of the report, as a sign that little oxygen came. Without a taker nothing goes fast. F8 had oxygen. Its solid was stable, but it did not close the door.
 
 So keep this pair in mind when somebody shows you a map and says "safe" or "bad". The box of C8 is in the bad field and hardly loses anything. The box of F8 is in the good field and has lost a third of a millimetre all round.
 

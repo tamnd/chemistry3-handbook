@@ -40,7 +40,7 @@ The sign belongs to washing soda, which irritates the eyes. An adult is at the t
 - **A cut:** rinse it with clean water and cover it.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody else calls the poison centre during this time [@poisoncontrol2026].
 - **Swallowed:** for a paper clip, call the emergency number at once and go to a hospital. For the water of a glass, rinse the mouth and call the poison centre at once.
-- **Throw away:** pour the glasses into the sink with much water, one after the other. The sink is free of bleach and other cleaners. Never pour them onto a plant or into a pond. The clips go into the waste bin, wrapped in paper. Rinse and dry the strips and keep them. The glasses do not go back to the kitchen. Wash your hands.
+- **Throw away:** pour the glasses into the sink with much water, one after the other. The sink is free of bleach and other cleaners. Never pour them onto a plant or into a pond. The clips go into the waste bin, wrapped in paper. Rinse and dry the strips and keep them. The glasses and the plastic spoon do not go back to the kitchen. Wash your hands.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -117,7 +117,7 @@ Where we expect the four clips after a week, on the map of iron. Each bar is an 
 4. Look at A and B. Salt makes the water conduct, so the place that gives and the place that takes can lie far apart. Which clip has the darker water? Does the map have a word about it?
 5. Look at the voltages of D. The clip should sit near the zinc, and both far below B. By how much? That difference is what the zinc does.
 
-What can you not find out? The loss in micrometres. With all the oxygen that still water lets through, a clip loses about 5 µm in a week, a few milligrams. A kitchen scale does not see that.
+What can you not find out? The loss in micrometres. With all the oxygen that still water lets through, a clip loses about 5 µm in a week, about ten milligrams. A kitchen scale does not see that.
 
 You have reached the goal if you can point at one glass where the map was right, and at one question that it could not answer.
 

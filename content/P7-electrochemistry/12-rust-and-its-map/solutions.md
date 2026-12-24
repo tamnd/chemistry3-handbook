@@ -77,7 +77,7 @@ $10/55.85 \times 2 \times 96{,}485 = \qty{3.46e4}{C}$. One milliampere brings 86
 ::: solution exr:pou-aluminium
 *In acid.* $\ce{Al2O3 + 6H+ -> 2Al^3+ + 3H2O}$ has $\Delta G^\circ_1 = \qty{-99.1}{kJ/mol}$ and $\lg K = 17.4$. With $10^{-6}$ mol/L, $17.4 = 2(-6) + 6\,\mathrm{pH}$, and pH = 4.89.
 
-*In alkali.* $\ce{Al2O3 + 5H2O -> 2Al(OH)4- + 2H+}$ has $\Delta G^\circ_2 = \qty{172.6}{kJ/mol}$ and $\lg K = -30.2$. Then $-30.2 = 2(-6) - 2\,\mathrm{pH}$, and pH = 9.12.
+*In alkali.* $\ce{Al2O3 + 5H2O -> 2Al(OH)4- + 2H+}$ has $\Delta G^\circ_2 = \qty{172.55}{kJ/mol}$ and $\lg K = -30.2$. Then $-30.2 = 2(-6) - 2\,\mathrm{pH}$, and pH = 9.11.
 
 No electrons cross in either of them, so both lines are upright. The skin is stable only between them.
 
@@ -135,7 +135,7 @@ You need no new idea. Write the five reactions that change electrons and the one
 
 The meeting points go from pH 8.45 to 9.48 (at −0.644 V) and from pH 6.75 to 8.15 (at −0.330 V). The upright border goes from pH 1.37 to 2.01.
 
-The slopes stay, because they come from counting. The field of $\ce{Fe^2+}$ grows to the right and down. An error of 2.0 kJ/mol is $2000/(2 \times 96{,}485) = \qty{0.010}{V}$. So the two tables differ by more than their errors, and one of them is wrong.
+The slopes stay, because they come from counting. The field of $\ce{Fe^2+}$ grows to the right and down. An error of 2.0 kJ/mol is $2000/(2 \times 96{,}485) = \qty{0.010}{V}$. So the two tables differ by more than their errors, and at least one of them is wrong.
 
 Take back? Iron in neutral water stands even worse than we said. And the pipe at −0.536 V is 0.11 V above "safe" now and not 0.05 V. That steel is protected there rests on weighed steel and not on this line. No sentence of the chapter turns round.
 :::

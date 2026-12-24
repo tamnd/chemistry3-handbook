@@ -92,7 +92,7 @@ Answer A has one kind of protection in mind. The map has room for more, because 
 What goes into the map, what comes out, and three questions to which it has no answer: how fast, with which other ions, and whether the solid sticks.
 :::
 
-A map of potential and pH is a drawing of energies. So it has the strength and the weakness of every law of energy. When it says "safe", you can rely on it. When it says "dissolves", it tells you a direction, and nothing about the time. It does not know the salt in the water, unless somebody put chlorides into the table. And when it says "skin", it only says that a solid is stable. Whether the solid covers the metal like a varnish or lies beside it like crumbs, you must find out.
+A map of potential and pH is a drawing of energies. So it has the strength and the weakness of every law of energy. When it says "safe", you can rely on it, as long as the water holds nothing that the map does not know. When it says "dissolves", it tells you a direction, and nothing about the time. It does not know the salt in the water, unless somebody put chlorides into the table. And when it says "skin", it only says that a solid is stable. Whether the solid covers the metal like a varnish or lies beside it like crumbs, you must find out.
 
 ::: figure fig:pou-check-read-the-map {fig=p7-12-check-read-the-map width=0.9}
 For the check below. Three points on the map of iron.

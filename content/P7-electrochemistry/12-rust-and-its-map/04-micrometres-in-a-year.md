@@ -57,10 +57,10 @@ In acid the picture changes. Hydrogen ions are small and fast and there are many
 ## A scale of losses {#sec:pou-scale-of-losses}
 
 ::: figure fig:pou-rates-side-by-side {fig=p7-12-rates-side-by-side width=1}
-Loss of metal in a year, on a scale where each step is a factor of ten. Bars with a full colour are ranges that somebody weighed. Open bars are computed in this chapter from a current. Values from [@galvanizers2026; @aga2021; @schwerdtfeger1971].
+Loss of metal in a year, on a scale where each step is a factor of ten. Bars with a full colour are ranges that somebody weighed. Open bars are computed in this chapter from a current. The two ends of the pipes' bar belong to different times in the soil. Values from [@galvanizers2026; @aga2021; @schwerdtfeger1971].
 :::
 
-The scale has nearly four powers of ten between the skin of a stainless steel and an iron nail in our invented acid. The pipes of the opening lie in the middle, from 1.8 µm in a year at Sardis to 65 µm at Berwick. The steel of a city street lies in the same range, though it is wet for only a part of the time.
+The scale has nearly four powers of ten between the skin of a stainless steel and an iron nail in our invented acid. The pipes of the opening lie in the middle, from 1.8 µm in a year at Sardis, in the mean of seven years, to 65 µm at Berwick, in the mean of the first two. The steel of a city street lies in the same range, though it is wet for only a part of the time.
 
 Where does gold stand? We looked for a measured value and did not find one that we could open and check. So gold is not in the figure.
 
@@ -72,7 +72,7 @@ Which loss is small? That depends on the wall. A water tank of 5 mm may lose 1 m
 Two ways to the same number. The balance is right about the past. The current is a guess about today.
 :::
 
-Weighing is the judge. You clean the metal, weigh it, let it lie, clean it again, and weigh it again. But a thin loss needs much patience. A clip that loses 0.25 mm in a year loses 5 µm in a week, a few milligrams. And the metal must come out of the ground.
+Weighing is the judge. You clean the metal, weigh it, let it lie, clean it again, and weigh it again. But a thin loss needs much patience. A clip that loses 0.25 mm in a year loses 5 µm in a week, about ten milligrams. And the metal must come out of the ground.
 
 The push with a small current needs a minute, and the metal stays where it is. You can come back every month. It has its own weak points. You need the slopes of the lines, or you guess them. You get the rate of today and not the sum of the years. And you must know the area that rusts.
 

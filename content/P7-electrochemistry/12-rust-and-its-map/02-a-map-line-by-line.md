@@ -119,7 +119,7 @@ The two meeting points of @ex:pou-three-meet, enlarged. At each of them three fo
 What if you choose another amount of dissolved iron? Then each border with an ion moves, and the borders between two solids stay.
 
 ::: figure fig:pou-other-amount-other-line {fig=p7-12-other-amount-other-line width=0.95}
-The map for $10^{-6}$ mol/L (solid) and for $10^{-2}$ mol/L (dashed). With more iron in the water the field of $\ce{Fe^2+}$ shrinks from two sides, by two units of pH at the edge of the oxides. Computed from [@wagman1968].
+The map for $10^{-6}$ mol/L (solid) and for $10^{-2}$ mol/L (dashed). With more iron in the water the field of $\ce{Fe^2+}$ shrinks from two sides, by two units of pH at its two corners. Computed from [@wagman1968].
 :::
 
 So a map without its amount is half a map. Look for the number in the caption before you use one from a book.

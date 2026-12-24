@@ -74,7 +74,7 @@ $$ j_\mathrm{lim} = 4 \times 96{,}485 \times 5.60\times10^{-7} = \qty{0.216}{A/m
 The crossing moves when you change the oxygen or the iron. On paper: half the oxygen, and iron that gives ten times as much at each potential. On the site you slide both. Watch which of the two changes the current, and which changes only the voltage. The lines are invented.
 :::
 
-Try both slides, or read the two examples on paper. More oxygen moves the crossing up *and* to the right, to a higher potential and more loss. A more eager iron moves it only down. The current stays, because the water sets it. This is odd at first. A worse steel does not rust faster under still water. In @sec:pou-oxygen-sets-the-pace we look at how far this goes.
+Try both slides, or read the two examples on paper. More oxygen moves the crossing up *and* to the right, to a higher potential and more loss. A more eager iron moves it only to the left, to a lower potential. The current stays, because the water sets it. This is odd at first. A worse steel does not rust faster under still water. In @sec:pou-oxygen-sets-the-pace we look at how far this goes.
 
 ## A current that no meter sees {#sec:pou-no-meter}
 

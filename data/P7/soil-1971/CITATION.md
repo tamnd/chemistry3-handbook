@@ -30,6 +30,6 @@ A program typed the tables from pictures of the pages, and compared them with th
 
 ## Uncertainty
 
-- The paper gives no error for a single reading. The computed masses are 1.1 to 1.5 times the weighed ones, on the mean of a site.
+- The paper gives no error for a single reading. The computed masses are 1.1 to 1.7 times the weighed ones, on the mean of a site.
 - The current is known only on the days of a visit, and the sum draws a straight line between two visits.
 - The sum takes two electrons for each atom of iron.
