@@ -1,0 +1,12 @@
+key: berthelothoudas1893
+type: book
+authors: [Marcellin Berthelot, Octave Houdas]
+title: "La chimie au moyen âge, tome III: L'alchimie arabe"
+publisher: "Imprimerie nationale, Paris"
+year: 1893
+url: https://archive.org/details/b24877797_0003
+accessed: 2026-12-24
+open: true
+note: "Arabic texts with the French translation of Houdas. We read the pages on Jabir in the catalogue of Ibn al-Nadim and pages 133 and 134."
+uses:
+  F6/02: "What Ibn al-Nadim says on Jabir, and the teacher who scolds the master for his riddles."
