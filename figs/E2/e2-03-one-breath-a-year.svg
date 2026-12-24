@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-03-one-breath-a-year from figs/E2/e2-03-taps.py, function breath; fig:atm-one-breath -->
-<metadata id="m3-figure">{"name": "e2-03-one-breath-a-year", "source": "figs/E2/e2-03-taps.py", "function": "breath", "labels": ["fig:atm-one-breath"], "sha256": "a946863559a4227ff9cccfc03a78388c3d0753df22a90fe13c38dd6fd7afbd24", "kind": "graph", "alt": "Eighteen months from January to June of the next year. Carbon dioxide rises to plus 3.3 ppm in May and falls to minus 3.6 in September. Oxygen falls to minus 4.6 ppm in April and rises to plus 5.3 in September. The two waves are mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-one-breath-a-year", "source": "figs/E2/e2-03-taps.py", "function": "breath", "labels": ["fig:atm-one-breath"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "graph", "alt": "Eighteen months from January to June of the next year. Carbon dioxide rises to plus 3.3 ppm in May and falls to minus 3.6 in September. Oxygen falls to minus 4.6 ppm in April and rises to plus 5.3 in September. The two waves are mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

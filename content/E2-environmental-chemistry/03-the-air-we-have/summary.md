@@ -14,7 +14,7 @@ Four pictures of the air: its weight on a square metre, its two lower layers, it
 - *The troposphere* is heated from below and turns over. In *the stratosphere* it is warmer above, and it lies still (@sec:atm-turns-over).
 - *Far from equilibrium:* at equilibrium not one molecule of methane would be left. Sources keep it there (@sec:atm-should).
 - *A steady state is not equilibrium.* The level stands still because as much comes in as goes out (@sec:atm-taps).
-- *OH* takes a hydrogen atom from nearly every molecule that has one to give. It is made by light from ozone and water, and in less than a second it is gone (@sec:atm-oh-source).
+- *OH* takes a hydrogen atom from nearly every molecule that has one to give. It is made by light from ozone and water, and in about a second it is gone (@sec:atm-oh-source).
 - *Little is enough,* because it is made again all the time. A gas lasts for $1/(k[\mathrm{OH}])$: methane for about nine years, formaldehyde for about a day (@sec:atm-clock).
 - *Who has nothing to give escapes.* A CFC passes OH by and gets into the stratosphere.
 

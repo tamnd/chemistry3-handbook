@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-03-problem-two-gases from figs/E2/e2-03-height.py, function two_gases; fig:atm-problem-two-gases -->
-<metadata id="m3-figure">{"name": "e2-03-problem-two-gases", "source": "figs/E2/e2-03-height.py", "function": "two_gases", "labels": ["fig:atm-problem-two-gases"], "sha256": "c6d5bd8ea2429d3d8b9754d47f6043b0daaa7b481ecff267388e644e1e875a6c", "kind": "particles", "alt": "Two columns with 24 open and 24 filled circles each. Left: the filled ones, the heavy gas, lie crowded at the bottom, and the open ones reach high. Right: open and filled ones thin out in the same way and are mixed at each height."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-problem-two-gases", "source": "figs/E2/e2-03-height.py", "function": "two_gases", "labels": ["fig:atm-problem-two-gases"], "sha256": "00304ec858f351e629da7f65fc0f2a98939c6742ff1cf3dc7d625a31f3b0a8b3", "kind": "particles", "alt": "Two columns with 24 open and 24 filled circles each. Left: the filled ones, the heavy gas, lie crowded at the bottom, and the open ones reach high. Right: open and filled ones thin out in the same way and are mixed at each height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-03-check-mountain from figs/E2/e2-03-height.py, function paper; fig:atm-check-mountain -->
-<metadata id="m3-figure">{"name": "e2-03-check-mountain", "source": "figs/E2/e2-03-height.py", "function": "paper", "labels": ["fig:atm-check-mountain"], "sha256": "c6d5bd8ea2429d3d8b9754d47f6043b0daaa7b481ecff267388e644e1e875a6c", "kind": "graph", "alt": "Squared paper. Height from 0 to 14 kilometres against pressure from 0 to 1000 hPa, with a line for each kilometre and each 50 hPa. A falling curve goes from 1000 hPa at the ground through 513 at 5 kilometres and 264 at 10 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-check-mountain", "source": "figs/E2/e2-03-height.py", "function": "paper", "labels": ["fig:atm-check-mountain"], "sha256": "00304ec858f351e629da7f65fc0f2a98939c6742ff1cf3dc7d625a31f3b0a8b3", "kind": "graph", "alt": "Squared paper. Height from 0 to 14 kilometres against pressure from 0 to 1000 hPa, with a line for each kilometre and each 50 hPa. A falling curve goes from 1000 hPa at the ground through 513 at 5 kilometres and 264 at 10 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

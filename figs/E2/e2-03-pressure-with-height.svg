@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-03-pressure-with-height from figs/E2/e2-03-height.py, function pressure; fig:atm-pressure-height -->
-<metadata id="m3-figure">{"name": "e2-03-pressure-with-height", "source": "figs/E2/e2-03-height.py", "function": "pressure", "labels": ["fig:atm-pressure-height"], "sha256": "c6d5bd8ea2429d3d8b9754d47f6043b0daaa7b481ecff267388e644e1e875a6c", "kind": "graph", "alt": "Height from 0 to 16 kilometres against pressure from 0 to 1000 hPa. A falling line, computed with a scale height of 7.5 kilometres, goes from 1013 hPa at the ground to 507 at 5.2 kilometres and 120 at 16. Small crosses of the standard atmosphere lie close to it. Marks for the highest mountain at 8.8 kilometres and an aeroplane at 10 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-pressure-with-height", "source": "figs/E2/e2-03-height.py", "function": "pressure", "labels": ["fig:atm-pressure-height"], "sha256": "00304ec858f351e629da7f65fc0f2a98939c6742ff1cf3dc7d625a31f3b0a8b3", "kind": "graph", "alt": "Height from 0 to 16 kilometres against pressure from 0 to 1000 hPa. A falling line, computed with a scale height of 7.5 kilometres, goes from 1013 hPa at the ground to 507 at 5.2 kilometres and 120 at 16. Small crosses of the standard atmosphere lie close to it. Marks for the highest mountain at 8.8 kilometres and an aeroplane at 10 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

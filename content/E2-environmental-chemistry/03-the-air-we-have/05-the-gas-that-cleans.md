@@ -37,7 +37,7 @@ Where does OH come from? It is a tub again, so look for the tap. The tap has two
 
 So it needs sun, a little ozone and moist air. That is why there is most of it in the warm and wet air of the tropics, and hardly any at night. F5 follows it through a day with a program (@sec:mny-air-day).
 
-The drain is wide open, because OH reacts with so much. In less than a second it is gone [@stevenson2020]. Often it comes back after a detour: with carbon monoxide it becomes $\ce{HO2}$, and nitrogen monoxide turns that into OH again. E5 has the whole wheel.
+The drain is wide open, because OH reacts with so much. In about a second it is gone [@stevenson2020]. Often it comes back after a detour: with carbon monoxide it becomes $\ce{HO2}$, and nitrogen monoxide turns that into OH again. E5 has the whole wheel.
 
 How much is there? Sixteen models of the air that were compared for the year 2000 give a mean of $11.1\times 10^5$ in each cubic centimetre, with a scatter of $1.6\times 10^5$ between the models [@naik2013]. That is a million of them in a sugar cube of air. It sounds like many. But the same cube at the ground has $2.5\times 10^{19}$ molecules of air. For one OH there are about twenty trillion others, $2\times 10^{13}$ (@fig:atm-so-few).
 
@@ -49,7 +49,7 @@ How rare is one in twenty trillion? Each of the first steps is a thousand times 
 
 Add up all the OH in the lower 12 km of the air, with one million in each cubic centimetre. It is about ten million moles, less than 200 tonnes. Five loaded lorries could carry it. And these 200 tonnes take away half a billion tonnes of methane in a year. How can that be?
 
-You know the answer from the tub. A store tells you nothing about a flow. The 200 tonnes are what is there at one moment. They are used up in less than a second, and they are made again in less than a second. In a year the same small store is filled and emptied more than thirty million times.
+You know the answer from the tub. A store tells you nothing about a flow. The 200 tonnes are what is there at one moment. They are used up in about a second, and in the same second they are made again. In a year the same small store is filled and emptied more than ten million times.
 
 The loss of another gas X is a reaction of second order. Its rate is $k[\mathrm{OH}][\mathrm{X}]$, and $k$ is a rate constant that is measured in the laboratory. The amount of OH stays about the same from year to year, so $k[\mathrm{OH}]$ is one fixed number. It is the share of X that leaves in each second. With the rule $\tau = 1/k$ of Chapter 1 (@eq:wdg-tau-k) you get
 

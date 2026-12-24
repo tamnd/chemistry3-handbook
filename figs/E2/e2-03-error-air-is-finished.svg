@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-03-error-air-is-finished from figs/E2/e2-03-taps.py, function error; fig:atm-error -->
-<metadata id="m3-figure">{"name": "e2-03-error-air-is-finished", "source": "figs/E2/e2-03-taps.py", "function": "error", "labels": ["fig:atm-error"], "sha256": "a946863559a4227ff9cccfc03a78388c3d0753df22a90fe13c38dd6fd7afbd24", "kind": "story", "alt": "Left a closed jar, struck out with a cross, with three layers named nitrogen, oxygen and argon. Right a tub with the same three layers, a tap that runs and a drain that runs."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-error-air-is-finished", "source": "figs/E2/e2-03-taps.py", "function": "error", "labels": ["fig:atm-error"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "story", "alt": "Left a closed jar, struck out with a cross, with three layers named nitrogen, oxygen and argon. Right a tub with the same three layers, a tap that runs and a drain that runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

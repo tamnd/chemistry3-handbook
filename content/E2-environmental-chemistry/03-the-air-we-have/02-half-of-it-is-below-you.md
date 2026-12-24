@@ -31,7 +31,7 @@ You know this kind of table. It is the decay of first order, with the height in 
 
 ## The scale height {#sec:atm-scale-height}
 
-Where does the share of 13 percent come from? Take thinner and thinner slices, and use the ideal gas law.
+Where does the share of 13 percent come from? And a slice of a whole kilometre is too thick. It takes its share from the pressure at its lower side, and higher up in the slice there is less to take. So the numbers of the table are a little too small. Take thinner and thinner slices, and use the ideal gas law.
 
 ::: derivation der:atm-barometer (From the slices to the law) {lean="none: thin slices and the law of a gas, with the steps in the text"}
 1. A slice with the thickness $\Delta z$ and the density $\rho$ has the mass $\rho\,\Delta z$ on each square metre. So the pressure above it is lower than the pressure below it by $\rho g\,\Delta z$.

@@ -24,7 +24,7 @@ title: Answers
 
 ::: answer chk:atm-source
 1. Argon. It has no drain.
-2. The water falls first. It stays for nine days only. Methane comes next. Oxygen falls last, after millions of years, and it takes a tenth of the nitrogen with it.
+2. The water falls first. It stays for nine days only. Methane comes next. Oxygen falls last, because its store is so large. Lightning and rain by themselves would need 20 million years or more to use it up. The rocks take oxygen as well, so it ends earlier.
 3. The potassium in the rocks, from which the argon comes, would have to be used up. Or there would have to be a drain that takes as much argon as comes in. Nobody knows such a drain.
 :::
 

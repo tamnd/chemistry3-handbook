@@ -37,14 +37,14 @@ say:
     en: "More than half of the air is still above you. Make the air colder and watch the red molecules."
     vi: "Hơn một nửa không khí vẫn ở phía trên bạn. Hãy làm không khí lạnh hơn và nhìn các phân tử màu đỏ."
   half:
-    en: "About one half is above you and one half below. The next half of the rest is as far up again."
+    en: "About one half is above you and one half below. Go as far up again, and half of this rest is left."
     vi: "Khoảng một nửa ở trên và một nửa ở dưới. Muốn còn lại một nửa của phần đó, bạn phải lên thêm một đoạn dài như vậy."
   high:
     en: "Most of the air is below you. A breath here holds fewer molecules."
     vi: "Phần lớn không khí ở phía dưới bạn. Một hơi thở ở đây có ít phân tử hơn."
   top:
-    en: "Only a small rest is above you. It is thin, and it has no edge."
-    vi: "Chỉ còn một phần nhỏ ở phía trên bạn. Không khí ở đó loãng, và không có mép."
+    en: "Only a small rest is above you. It is thin, and it has no edge. At least one red molecule is higher up than the picture shows."
+    vi: "Chỉ còn một phần nhỏ ở phía trên bạn. Không khí ở đó loãng, và không có mép. Ít nhất một phân tử màu đỏ ở cao hơn mép trên của hình."
 # The numbers were computed a second time with law and scale_height of figs/E2/_e2_03.py.
 checks:
   - in: {z: 0, kelvin: 255}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-03-three-planets from figs/E2/e2-03-taps.py, function planets; fig:atm-three-planets -->
-<metadata id="m3-figure">{"name": "e2-03-three-planets", "source": "figs/E2/e2-03-taps.py", "function": "planets", "labels": ["fig:atm-three-planets"], "sha256": "a946863559a4227ff9cccfc03a78388c3d0753df22a90fe13c38dd6fd7afbd24", "kind": "graph", "alt": "Shares of gases on a scale of powers of ten from one millionth to one, for three planets. Venus: carbon dioxide 0.965, nitrogen 0.035, sulfur dioxide, argon and water below 0.0002. Earth: nitrogen 0.78, oxygen 0.21, argon 0.0093, carbon dioxide 0.00042, methane 0.0000019. Mars: carbon dioxide 0.951, nitrogen 0.026, argon 0.019, oxygen 0.0016, carbon monoxide 0.0006."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-three-planets", "source": "figs/E2/e2-03-taps.py", "function": "planets", "labels": ["fig:atm-three-planets"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "graph", "alt": "Shares of gases on a scale of powers of ten from one millionth to one, for three planets. Venus: carbon dioxide 0.965, nitrogen 0.035, sulfur dioxide, argon and water below 0.0002. Earth: nitrogen 0.78, oxygen 0.21, argon 0.0093, carbon dioxide 0.00042, methane 0.0000019. Mars: carbon dioxide 0.951, nitrogen 0.026, argon 0.019, oxygen 0.0016, carbon monoxide 0.0006."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

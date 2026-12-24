@@ -34,7 +34,7 @@ The air does not lie on you like a sack. It is a crowd of molecules that fly in 
 
 ## All the air of the earth {#sec:atm-all-the-air}
 
-What works for one square metre works for all of them. The earth has $5.1\times 10^{14}$ of them. Can you take 1013 hPa for each? No. Much of the land is high, and the column on a mountain is shorter. The mean pressure at the *ground*, mountains included, is 985.5 hPa. Trenberth and Smith found it from the pressures that weather stations measured and from the height of the land [@trenberthsmith2005].
+What works for one square metre works for all of them. The earth has $5.1\times 10^{14}$ of them. Can you take 1013 hPa for each? No. Much of the land is high, and the column on a mountain is shorter. The mean pressure at the *ground*, mountains included, is 985.5 hPa. Trenberth and Smith found it with a model of the weather that is fed with measurements, and with a map of the heights of the land [@trenberthsmith2005].
 
 ::: example ex:atm-all (Weigh the air of the earth)
 How much does all the air weigh? Of the 985.5 hPa about 2.4 are the weight of the water in the air, the 24 mm of Chapter 1. For the dry air 983 hPa are left.

@@ -173,6 +173,10 @@ def temperature(c):
     p.points([standard(float(v))[0] - 273.15 for v in z], z, GREY, 1.6)
     south = [(z, t) for z, t, _, _ in sounding("hilo") if t is not None and z <= 31]
     north = sorted((z, t) for z, t, _, _ in sounding("utqiagvik") if t is not None and z <= 31)
+    # the turn over Alaska: 284 hPa and -51.3 degrees C were sent without a height, so it is computed from the level of 300 hPa below it
+    low, turn = next(r for r in sounding("utqiagvik") if r[2] == 300.0), next(r for r in sounding("utqiagvik") if r[3] == "tropopause")
+    tip = low[0] + 8.314 * (273.15 + (low[1] + turn[1]) / 2) / (0.02897 * 9.81) * math.log(low[2] / turn[2]) / 1000
+    north = sorted([*(r for r in north if r[0] == r[0]), (tip, turn[1])])
     p.dots([t for _, t in south], [z for z, _ in south], 1.3, "#C2410C")
     p.points([t for _, t in north], [z for z, _ in north], NORTH, 0.8)
     p.dots([t for _, t in north], [z for z, _ in north], 2.4, NORTH)
@@ -181,7 +185,7 @@ def temperature(c):
     p.text(-58, 9.4, "the standard", GREY, pos="left", size=FINE)
     p.text(-58, 7.7, "atmosphere", GREY, pos="left", size=FINE)
     p.text(-83.5, 13.4, "turn, 16 km", "#C2410C", pos="right", size=FINE)
-    p.show("the turn over Alaska, 9.4 km", (-19, 11.4), -47.6, 9.45, pos="right", size=FINE)
+    p.show("the turn over Alaska, 9.4 km", (-19, 11.4), turn[1] + 1.2, tip + 0.03, pos="right", size=FINE)
 
 
 @figure("e2-03-lab-stairs", size=(FULL, 3.3), kind="graph",

@@ -10,21 +10,21 @@ $$ \ce{CH4 + 2 O2 -> CO2 + 2 H2O}, $$
 
 and at equilibrium hardly anything of the methane is left. How much is "hardly anything"?
 
-Three scientists asked this for the whole earth. They took all the gases of the air and all the water and the salts of the sea. Then they let a computer find the mixture in which nothing more could happen, at the same temperature and pressure [@krissansentotton2016]. At this equilibrium the share of methane is about $10^{-48}$. The whole air has only $10^{44}$ molecules. So not one molecule of methane would be left on earth.
+Three scientists asked this for the whole earth [@krissansentotton2016]. They let a computer find the mixture in which nothing more could happen, at the same temperature and pressure. First they took only the gases of the air. At this equilibrium the share of methane is about $10^{-48}$. The whole air has only $10^{44}$ molecules. So not one molecule of methane would be left on earth.
 
 And we have five billion tonnes of it.
 
-The oxygen is as strange as the methane. In the same calculation it does not stay either. It joins with nitrogen and water, and what comes out is a sea with nitrate in it. No flame does this. Only lightning helps it a little, so the way there is endlessly slow. But the end is clear. *Our air is not what is left when everything has reacted.*
+The oxygen is as strange as the methane. Among the gases by themselves it stays. But then the three did a second calculation, with the water and the salts of the sea. In this one the oxygen goes too. It joins with nitrogen and water, and what comes out is a sea with nitrate in it. No flame does this. Only lightning helps it a little, so the way there is endlessly slow. But the end is clear. *Our air is not what is left when everything has reacted.*
 
 ## Taps and drains {#sec:atm-taps}
 
 What keeps it up? You have the tool for the answer since Chapter 1. A level in a tub can stand still for two reasons. Either nothing flows, or as much comes as goes. For methane we had both flows: about 575 million tonnes a year come in, and nearly the same amount leaves (@sec:wdg-methane-account). Look at the other gases in the same way (@fig:atm-river).
 
 ::: figure fig:atm-river {fig=e2-03-air-as-a-river width=1}
-The air as a row of tubs. The number in each tub is the share in dry air, and the number below is the residence time. Methane and water pass through quickly. Oxygen has a flow three hundred times that of methane, and a store so large that the flow hardly shows. Argon has a small tap and no drain. A drawing; the levels are not to scale.
+The air as a row of tubs. The number in each tub is the share of all molecules, and the number below is the residence time. Methane and water pass through quickly. Oxygen has a flow three hundred times that of methane, and a store so large that the flow hardly shows. Argon has a small tap and no drain. A drawing; the levels and the arrows are not to scale.
 :::
 
-*Oxygen* comes from green leaves and from algae. A leaf takes in carbon dioxide and water, builds sugar, and gives off oxygen (@fig:atm-sources). And something takes the oxygen back: the plants themselves, by day and by night, the small living things in the soil that eat dead leaves, all animals, and you. Fire takes it too.
+*Oxygen* comes from green leaves and from algae. A leaf takes in carbon dioxide and water, builds sugar, and gives off oxygen (@fig:atm-sources). And something takes the oxygen back: the plants themselves, by day and by night, the small living things in the soil that eat dead leaves, all animals, and you. Fire takes it too. Iron, sulfur and old carbon in the rocks take it as well, slowly.
 
 *Methane* comes from the mud. Where there is no oxygen, as at the bottom of a swamp, in a rice field under water or in the stomach of a cow, other small living things take a dead leaf apart in their own way. What bubbles up is methane. In the air it meets the oxygen that the same leaf gave off when it was green. So both taps are fed by plants, and that is why the two gases can be in one air.
 
@@ -52,10 +52,10 @@ Here is the point that most people miss. In one year a forest takes back nearly 
 
 Close the taps in your mind. All life stops tonight. What happens to the air?
 
-The methane goes first. With a residence time of 9.3 years, the 1936 ppb of 2025 would fall to 0.04 ppb in a hundred years. The last molecule would be gone after about 800 years, if nothing else changed. The oxygen would stay for much longer. Where lightning strikes, it joins nitrogen to oxygen, and the rain carries the acid into the sea. For the time in which this uses up the oxygen the three scientists give 20 to 200 million years [@krissansentotton2016]. It is an estimate, and you see it in its range. For the age of the earth it is a short time (@fig:atm-without-life).
+The methane goes first. With a residence time of 9.3 years, the 1936 ppb of 2025 would fall to 0.04 ppb in a hundred years. The last molecule would be gone after about 800 years, if nothing else changed. The oxygen would stay for much longer. It has two ways out. Where lightning strikes, it joins nitrogen to oxygen, and the rain carries the acid into the sea. On this way a tenth of the nitrogen would go along. Lightning and rain by themselves would need 20 to 200 million years for the oxygen, so the three scientists say [@krissansentotton2016]. It is an estimate, and you see it in its range. The other way is the rocks. They take oxygen at the same time, so it would be gone earlier. How much earlier, this estimate does not say. Compared with the age of the earth, even 200 million years are a short time (@fig:atm-without-life).
 
 ::: figure fig:atm-without-life {fig=e2-03-without-life width=1}
-The taps are closed. Water still goes round, because the sun lifts it. Methane is gone after some hundred years. Oxygen lasts for millions of years, and it takes a tenth of the nitrogen with it into the sea, as nitrate. Argon stays. A drawing; the times are calculated.
+The taps are closed. Water still goes round, because the sun lifts it. Methane is gone after some hundred years. Lightning and rain by themselves would need 20 to 200 million years for the oxygen, and a tenth of the nitrogen would go with it, as nitrate. The rocks take oxygen too, so its end comes earlier. Argon stays. A drawing; the times are calculated.
 :::
 
 There are planets on which we can look at the end of this story. Venus and Mars are our neighbours, and nobody has found life on them. @fig:atm-three-planets shows their air.

@@ -93,7 +93,7 @@ def sources(c):
 
 
 @figure("e2-03-without-life", size=(FULL, 2.8), kind="graph",
-        alt="A scale of time in powers of ten from one year to a thousand million years after the taps are closed. Water goes round the whole time. Methane ends at about 800 years. Oxygen lasts until 20 million years at least, and is gone between 20 and 200 million years. Nitrogen loses a tenth in this time. Argon stays.")
+        alt="A scale of time in powers of ten from one year to a thousand million years after the taps are closed. Water goes round the whole time. Methane ends at about 800 years. Oxygen would last 20 to 200 million years if only lightning took it, and less with the rocks. A tenth of the nitrogen goes along by lightning. Argon stays.")
 def closed(c):
     page(c, FULL, 2.8)
     s = Ladder(c, 2.6, 12.9, 1.3, 0, 9)
@@ -110,9 +110,9 @@ def closed(c):
         if name == "nitrogen":
             x2 = s.x(b)
             c.polygon([(x1, y - 0.24), (12.9, y - 0.24), (12.9, y + 0.19), (x2, y + 0.19), (x1, y + 0.24)], fill=tint(ink, 0.55), color=ink, width=0.9, layer=FILL)
-            words(c, 7.2, y, "a tenth of it goes with the oxygen", size=FINE)
+            words(c, 7.2, y, "by lightning a tenth of it goes with the oxygen", size=FINE)
         if name == "oxygen":
-            words(c, 6.6, y, "20 to 200 million years", size=FINE)
+            words(c, 6.6, y, "by lightning 20 to 200 million years, with the rocks less", size=FINE)
         if name == "methane":
             words(c, s.x(b) + 0.15, y, "gone after 800 years", ink, pos="right", size=FINE)
         if name in ("water", "argon"):
@@ -144,10 +144,10 @@ def planets(c):
 
 
 @figure("e2-03-check-source", size=(FULL, 2.8), kind="story",
-        alt="Five tubs. Water vapour has a full arrow in from the sea and an open arrow out with the rain. Methane has one in from mud and cows, and one out to OH. Oxygen has one in from leaves and one out to breath, rot and fire. Nitrogen has one in from soil and one out to living things and lightning. Argon has one in from the rocks and none out.")
+        alt="Five tubs. Water vapour has a full arrow in from the sea and an open arrow out with the rain. Methane has one in from mud and cows, and one out to OH. Oxygen has one in from leaves and one out to breath, fire and rocks. Nitrogen has one in from soil and one out to living things and lightning. Argon has one in from the rocks and none out.")
 def check(c):
     page(c, FULL, 2.8)
-    data = (("water", "the sea", "rain", 0.3), ("methane", "mud, cows", "OH", 0.2), ("oxygen", "leaves", "breath, fire", 0.7), ("nitrogen", "the soil", "living things", 0.8), ("argon", "the rocks", "", 0.5))
+    data = (("water", "the sea", "rain", 0.3), ("methane", "mud, cows", "OH", 0.2), ("oxygen", "leaves", "breath, fire, rocks", 0.7), ("nitrogen", "the soil", "living things", 0.8), ("argon", "the rocks", "", 0.5))
     for k, (name, a, b, level) in enumerate(data):
         x = 1.4 + 2.67 * k
         tub(c, x - 0.95, 2.3, x + 0.95, 4.2, level, hole=0.4 if b else 0, water=mix(AIR, 0.4), mark=False)

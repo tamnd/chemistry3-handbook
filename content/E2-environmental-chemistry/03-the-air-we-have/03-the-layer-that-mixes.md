@@ -9,7 +9,7 @@ Why does the weather end somewhere? From an aeroplane you can see it. Below you 
 Twice a day, at the same hour all over the world, people let balloons rise. Under each one hangs a small box that measures the temperature and the pressure and sends the numbers down by radio. @fig:atm-temperature shows two of them. Both went up in the same hour on 30 June 2026, one from Hilo in Hawaii and the other from Utqiaġvik at the northern end of Alaska [@igra2026].
 
 ::: figure fig:atm-temperature {fig=e2-03-temperature-with-height width=1}
-Temperature against height, measured by two balloons in the same hour, on 30 June 2026 in local time. Data: NOAA, public domain [@igra2026]. The heights are computed from the measured pressures and temperatures. The grey line is the standard atmosphere, a model of a mean day [@noaa1976].
+Temperature against height, measured by two balloons in the same hour, on 30 June 2026 in local time. Data: NOAA, public domain [@igra2026]. The heights are computed from the measured pressures and temperatures. The one of the turn over Alaska is our own sum, from 300 hPa up to 284 hPa. The grey line is the standard atmosphere, a model of a mean day [@noaa1976].
 :::
 
 Follow the balloon of Hilo. At the ground it had 27 °C. Then it got colder and colder, by 6.6 degrees for each kilometre, down to −78 °C at 16 km. And there it turned. From that height on the air got warmer again, and at 30 km it had −41 °C. In Alaska it was the same, only lower. The turn came near 9 km, at −51 °C.

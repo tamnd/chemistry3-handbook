@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-03-air-as-a-river from figs/E2/e2-03-taps.py, function river; fig:atm-river -->
-<metadata id="m3-figure">{"name": "e2-03-air-as-a-river", "source": "figs/E2/e2-03-taps.py", "function": "river", "labels": ["fig:atm-river"], "sha256": "a946863559a4227ff9cccfc03a78388c3d0753df22a90fe13c38dd6fd7afbd24", "kind": "story", "alt": "Four tubs with a tap and a drain. Water: 0.4 percent, nine days. Methane: 1.9 ppm, nine years. Oxygen: 21 percent, 3400 years, with wide arrows in and out. Argon: 0.93 percent, a small tap, no drain, it stays."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-air-as-a-river", "source": "figs/E2/e2-03-taps.py", "function": "river", "labels": ["fig:atm-river"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "story", "alt": "Four tubs with a tap and a drain. Water: 0.4 percent, nine days. Methane: 1.9 ppm, nine years. Oxygen: 21 percent, 3400 years, with wide arrows in and out. Argon: 0.93 percent, a small tap, no drain, it stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

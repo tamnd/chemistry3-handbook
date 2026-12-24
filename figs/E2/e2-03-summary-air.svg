@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.46pt" height="240.76pt" viewBox="0 0 372.46 240.76">
 <!-- figure e2-03-summary-air from figs/E2/e2-03-taps.py, function summary; fig:atm-summary -->
-<metadata id="m3-figure">{"name": "e2-03-summary-air", "source": "figs/E2/e2-03-taps.py", "function": "summary", "labels": ["fig:atm-summary"], "sha256": "a946863559a4227ff9cccfc03a78388c3d0753df22a90fe13c38dd6fd7afbd24", "kind": "story", "alt": "Four panels. Weight: a column of air on a square metre, ten tonnes. Layers: a troposphere that mixes below a stratosphere that lies still, half of the air is below 5.2 kilometres. Taps: a tub with a tap and a drain, methane stays nine years. The cleaner: OH, one in twenty trillion molecules."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-summary-air", "source": "figs/E2/e2-03-taps.py", "function": "summary", "labels": ["fig:atm-summary"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "story", "alt": "Four panels. Weight: a column of air on a square metre, ten tonnes. Layers: a troposphere that mixes below a stratosphere that lies still, half of the air is below 5.2 kilometres. Taps: a tub with a tap and a drain, methane stays nine years. The cleaner: OH, one in twenty trillion molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
