@@ -1,0 +1,78 @@
+# F7, chapter 1. One point of a brick and its partner on the other side of the middle. The still picture is figs/F7/f7-01-inversion-of-a-brick.py.
+# The brick is 6 long, 2 high and 4 deep, with the zero in its middle. The partner has all three signs changed, and the two are 2 sqrt(x² + y² + z²) apart.
+uses: space
+inputs:
+  - key: x
+    label: {en: "x of the point", vi: "x của điểm"}
+    min: -3
+    max: 3
+    step: 0.5
+    start: 3
+  - key: y
+    label: {en: "y of the point", vi: "y của điểm"}
+    min: -1
+    max: 1
+    step: 0.5
+    start: 1
+  - key: z
+    label: {en: "z of the point", vi: "z của điểm"}
+    min: -2
+    max: 2
+    step: 0.5
+    start: 2
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: px
+    label: {en: "x of the partner", vi: "x của điểm đối"}
+    digits: 1
+  - key: py
+    label: {en: "y of the partner", vi: "y của điểm đối"}
+    digits: 1
+  - key: pz
+    label: {en: "z of the partner", vi: "z của điểm đối"}
+    digits: 1
+  - key: apart
+    label: {en: "From the point to its partner", vi: "Khoảng cách giữa hai điểm"}
+    digits: 2
+say:
+  centre:
+    en: "The middle is its own partner. It is the only point that stays."
+    vi: "Tâm là điểm đối của chính nó. Đó là điểm duy nhất đứng yên."
+  corner:
+    en: "A corner goes to the corner opposite. Four such pairs make the eight corners."
+    vi: "Một đỉnh đi tới đỉnh đối diện. Bốn cặp như thế là đủ tám đỉnh."
+  edge:
+    en: "A point on an edge goes to the opposite edge."
+    vi: "Một điểm trên cạnh đi tới cạnh đối diện."
+  face:
+    en: "A point on a face goes to the opposite face."
+    vi: "Một điểm trên mặt đi tới mặt đối diện."
+  inside:
+    en: "A point inside goes to a point inside, just as far from the middle."
+    vi: "Một điểm bên trong đi tới một điểm bên trong, cách tâm một khoảng như cũ."
+checks:
+  - in: {x: 3, y: 1, z: 2, turn: 0, tilt: 0}
+    out: {px: -3, py: -1, pz: -2, apart: 7.483314773548, say: corner}
+  - in: {x: -3, y: 1, z: -2, turn: 0, tilt: 0}
+    out: {px: 3, py: -1, pz: 2, apart: 7.483314773548, say: corner}
+  - in: {x: 0, y: 0, z: 0, turn: 0, tilt: 0}
+    out: {px: 0, py: 0, pz: 0, apart: 0, say: centre}
+  - in: {x: 1.5, y: -0.5, z: 1, turn: 0, tilt: 0}
+    out: {px: -1.5, py: 0.5, pz: -1, apart: 3.741657386774, say: inside}
+  - in: {x: 3, y: 0, z: 0, turn: 0, tilt: 0}
+    out: {px: -3, py: 0, pz: 0, apart: 6, say: face}
+  - in: {x: 3, y: -1, z: 0.5, turn: 0, tilt: 0}
+    out: {px: -3, py: 1, pz: -0.5, apart: 6.403124237433, say: edge}
+  - in: {x: -1, y: 0.5, z: 2, turn: 0, tilt: 0}
+    out: {px: 1, py: -0.5, pz: -2, apart: 4.582575694956, say: face}

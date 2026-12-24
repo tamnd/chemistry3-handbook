@@ -95,7 +95,7 @@ Sổ thu chi không còn chỗ trống.
 :::
 
 ::: solution exr:tie-alone-in-space
-Năng lượng trên đường cong và năng lượng chuyển động cộng lại luôn bằng không. (a) Ở 74 pm, đường cong ở −4,75 eV, nên chuyển động có +4,75 eV. (b) Ở 120 pm, đường cong ở −3,10 eV, và chuyển động có 3,10 eV. (c) Muốn dừng lại thì chuyển động phải bằng không. Khi ấy đường cong cũng phải ở mức không. Điều này chỉ xảy ra trên vách, nơi chúng quay lại, và ở chỗ rất xa nhau. Vì vậy lần nào chúng cũng trở ra. (d) Giả sử hạt thứ ba mang đi 1 eV. Bây giờ tổng là −1 eV. Trên đường trở ra, các nguyên tử dừng ở chỗ đường cong bằng −1 eV rồi rơi trở lại. Chúng đã thành một phân tử đang dao động.
+Năng lượng trên đường cong và năng lượng chuyển động cộng lại luôn bằng 0. (a) Ở 74 pm, đường cong ở −4,75 eV, nên chuyển động có +4,75 eV. (b) Ở 120 pm, đường cong ở −3,10 eV, và chuyển động có 3,10 eV. (c) Muốn dừng lại thì chuyển động phải bằng 0. Khi ấy đường cong cũng phải ở mức không. Điều này chỉ xảy ra trên vách, nơi chúng quay lại, và ở chỗ rất xa nhau. Vì vậy lần nào chúng cũng trở ra. (d) Giả sử hạt thứ ba mang đi 1 eV. Bây giờ tổng là −1 eV. Trên đường trở ra, các nguyên tử dừng ở chỗ đường cong bằng −1 eV rồi rơi trở lại. Chúng đã thành một phân tử đang dao động.
 :::
 
 ::: answer exr:tie-upside-down

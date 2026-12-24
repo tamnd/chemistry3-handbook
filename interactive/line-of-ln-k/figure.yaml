@@ -32,7 +32,7 @@ say:
     vi: "Hai đường bắt đầu tách nhau. Trên đường đi, nhiệt phản ứng đã thay đổi."
   far:
     en: "The gap on the paper looks small, but it is a logarithm. The constant is wrong by the factor {f}."
-    vi: "Trên giấy, khoảng cách trông nhỏ, nhưng đây là lôgarit. Hằng số sai {f} lần."
+    vi: "Trên giấy, khoảng cách trông nhỏ, nhưng đây là logarit. Hằng số sai {f} lần."
 checks:
   - in: {t: 25}
     out: {a: 13.203, b: 13.203, f: 1, say: start}

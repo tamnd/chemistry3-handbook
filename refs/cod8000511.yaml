@@ -1,0 +1,11 @@
+key: cod8000511
+type: web
+title: "Crystallography Open Database, entry 8000511: tetrabutylammonium dichloridocuprate(I)"
+publisher: Crystallography Open Database
+year: 2021
+url: https://www.crystallography.net/cod/8000511.html
+accessed: 2026-12-24
+open: true
+note: "C 2/c, 170 K. The entry takes the places of the atoms from The Journal of Physical Chemistry Letters, 2021, pages 6639 to 6647, 10.1021/acs.jpclett.1c01794."
+uses:
+  I2/01: "Two chlorine atoms at 210.0 pm from copper, computed from the cell."

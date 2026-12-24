@@ -106,7 +106,7 @@ Ba người bạn đề nghị ba công thức cho $N$. Cả ba đều bắt đ�
 
 *Lời đoán 1*, $N = N_0\,(1 - kt)$. Độ dốc là $-k\,N_0$, luôn như nhau. Quy tắc đòi $-k\,N_0\,(1 - kt)$. Hai bên bằng nhau ở $t = 0$, và không bao giờ nữa. Loại.
 
-*Lời đoán 2*, $N = N_0/(1 + kt)$. Theo quy tắc hàm hợp, độ dốc là $-k\,N_0/(1 + kt)^2$. Quy tắc đòi $-k\,N_0/(1 + kt)$. Dưới mẫu thừa một dấu ngoặc. Loại.
+*Lời đoán 2*, $N = N_0/(1 + kt)$. Theo quy tắc dây chuyền, độ dốc là $-k\,N_0/(1 + kt)^2$. Quy tắc đòi $-k\,N_0/(1 + kt)$. Dưới mẫu thừa một dấu ngoặc. Loại.
 
 *Lời đoán 3*, $N = N_0\,\mathrm{e}^{-kt}$. Độ dốc là $-k\,N_0\,\mathrm{e}^{-kt}$. Quy tắc đòi $-k$ nhân với $N_0\,\mathrm{e}^{-kt}$. Hai bên như nhau, với mọi $t$. Đây là một nghiệm.
 :::

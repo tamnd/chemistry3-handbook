@@ -1,0 +1,1 @@
+- Added: The frame of volume P6, Statistical Thermodynamics: its record, 30 concepts, the letters with their dimensions, the words in Vietnamese, the figure helpers and a file that computes the shared numbers.

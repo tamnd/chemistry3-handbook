@@ -1,0 +1,30 @@
+code: B1
+title: Biochemistry
+description: >-
+  A bacterium weighs one millionth of a millionth of a gram, and in it three million proteins move between twenty-three billion molecules of water. This volume counts first and names afterwards. It asks of each part of a cell which weak forces, which charges and which rates make it do what it does. You draw a peptide and find the turns that are free, you see how haemoglobin fills four seats, and you follow an enzyme that opens a sugar chain. You build a double helix on paper, read the mass of a protein from a spectrum, and follow the paths of energy on one map. In the middle of the book lies a table of numbers from 1913. You find in it the two numbers of an enzyme, with their doubt.
+slug: biochemistry
+level: undergraduate
+year: 2
+budget: 500                      # the plan counts 570; Chapters 1 and 3 are built and counted first (docs/plan/volumes/B1.md, Section 2.3)
+prerequisites: [O1, P2]
+math3: []
+phys3: []
+cas: [6]
+units: SI
+lean_lib: B1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-cell-as-a-chemist-sees-it
+  - 02-water-weak-bonds-and-ph
+  - 03-amino-acids
+  - 04-the-peptide-chain
+  - 05-folding
+  - 06-haemoglobin
+  - 07-what-an-enzyme-does
+  - 08-michaelis-menten-kinetics
+  - 09-inhibitors
+  - 10-carbohydrates
+  - 11-lipids-and-membranes
+  - 12-nucleic-acids
+  - 13-finding-and-weighing-biomolecules
+  - 14-the-paths-of-energy

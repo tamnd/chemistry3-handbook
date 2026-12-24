@@ -13,7 +13,7 @@ inputs:
     step: 1
     start: 6
   - key: n
-    label: {en: "Nitrogen, N", vi: "Nitrogen, N"}
+    label: {en: "Nitrogen, N", vi: "Nitơ, N"}
     min: 0
     max: 4
     step: 1
@@ -46,7 +46,7 @@ say:
     vi: "Có những cặp chỗ trống. Mỗi cặp là một vòng hoặc một liên kết thêm, và phép đếm không cho biết là cái nào."
   half:
     en: "One place has no partner. In no molecule with this formula are all electrons in pairs. Did you forget a nitrogen atom?"
-    vi: "Một chỗ trống không có cặp. Không phân tử nào có công thức này mà mọi electron đều ghép đôi. Bạn có quên một nguyên tử nitrogen không?"
+    vi: "Một chỗ trống không có cặp. Không phân tử nào có công thức này mà mọi electron đều ghép đôi. Bạn có quên một nguyên tử nitơ không?"
   over:
     en: "There are more H and X than places. No single molecule has this formula."
     vi: "Số H và X nhiều hơn số chỗ. Không có một phân tử nào mang công thức này."

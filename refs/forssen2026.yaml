@@ -1,0 +1,15 @@
+key: forssen2026
+type: article
+authors: [Patrik Forssén, Torgny Fornstedt]
+title: "Accuracy of methods for integrating overlapping chromatographic peaks: A systematic evaluation"
+journal: Journal of Chromatography A
+volume: 1787
+year: 2026
+pages: "467393"
+doi: 10.1016/j.chroma.2026.467393
+url: https://www.diva-portal.org/smash/get/diva2:2103304/FULLTEXT01.pdf
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0. We read the methods and the results for bells of equal width without noise."
+uses:
+  F5/06: "How often the cut at the valley is good to 1 percent, and that most programs use it."
