@@ -76,7 +76,7 @@ A and B are nearly the same number with two signs. This is no law, but it makes 
 
 ## Two ideas at once
 
-::: solution exr:ham-ortho-leaves
+:::: solution exr:ham-ortho-leaves
 *(a)* The line foretells $\lg(k/k_0) = 0.07 + 2.48\,\sigma_p$, which is −0.35, 0.21, 0.63 and 1.98. Measured: −0.71, 0.75, 0.51 and 1.05. So the methyl ester is 2.3 times slower than the line says, the fluoro ester is 3.4 times faster, the chloro ester 1.3 times slower and the nitro ester 8.6 times slower (@fig:ham-answer-ortho).
 
 *(b)* The three have large guests. They stand in the way of hydroxide, and they push the C=O group out of the plane of the ring. Fluorine is hardly larger than hydrogen, so it takes no room. What is left is its pull, and from *ortho* the road is shorter than from anywhere else. $\sigma_p$ of fluorine is the small rest of a pull and a push, so it gives the pull too little weight.
@@ -84,11 +84,11 @@ A and B are nearly the same number with two signs. This is no law, but it makes 
 *(c)* *What one sees:* the flask with the *ortho* nitro ester is ready later than the one with *para* nitro, by a factor of 9.3. *The particles:* the two oxygen atoms of the nitro group stand on one side of the C=O carbon, and hydroxide finds one of its two doors half closed. *What we write:* a point at 1.05 where the line has 1.98.
 
 *(d)* You can define such numbers. But room weighs differently in each reaction: the methyl group that hinders hydroxide does not hinder a small proton. So one would first have to show that the same numbers fit a second reaction and a third. People have tried this with a second constant for room. Then you pay the price of Section 7.5.
-:::
 
 ::: figure fig:ham-answer-ortho {fig=o3-07-answer-ortho-leaves width=1}
 The distance of each *ortho* ester from the line. To the left it is slower than foretold, to the right it is faster.
 :::
+::::
 
 ::: solution exr:ham-two-media
 *(a)* Ethanol with water: $2.55 \pm 0.11$ (six points). Acetone with water: $2.48 \pm 0.05$ (four points).
