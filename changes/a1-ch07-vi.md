@@ -1,3 +1,0 @@
-- Added: A1 Chapter 7, "Complexes and Hard Water", in Vietnamese, with its 39 figures.
-- Changed: A1 Chapter 7, displayed equations write their decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the four moving figures of A1 Chapter 7 are the words of the chapter.

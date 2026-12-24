@@ -1,0 +1,51 @@
+# F7, chapter 10. A p cloud of oxygen that leans out of its place across the plane of water. The still picture is figs/F7/f7-10-the-lonely-one.py.
+# Leaning is a thought experiment. It shows what the mirror forbids at 0 degrees. The overlap is that of two s clouds of equal sign.
+uses: space
+inputs:
+  - key: lean
+    label: {en: "How far the p cloud leans, degrees", vi: "Đám mây p nghiêng bao nhiêu, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 42
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 18
+readout:
+  - key: overlap
+    label: {en: "Overlap with each hydrogen atom, percent of the value on the axis", vi: "Độ xen phủ với mỗi nguyên tử hydro, phần trăm của giá trị trên trục"}
+    digits: 0
+say:
+  zero:
+    en: "The cloud stands across the plane. The mirror in this plane keeps both hydrogen atoms and exchanges plus and minus, so both overlaps are zero."
+    vi: "Đám mây đứng ngang qua mặt phẳng. Gương trong mặt phẳng này giữ nguyên hai nguyên tử hydro và đổi chỗ cộng với trừ, nên cả hai độ xen phủ bằng không."
+  some:
+    en: "The cloud leans. It belongs to no single row now, and it meets both hydrogen atoms a little."
+    vi: "Đám mây bị nghiêng. Bây giờ nó không thuộc riêng một hàng nào, và nó gặp cả hai nguyên tử hydro một chút."
+  down:
+    en: "Now the cloud lies in the plane, along the axis of the half turn. It belongs to the row a₁ and meets both hydrogen atoms."
+    vi: "Bây giờ đám mây nằm trong mặt phẳng, dọc theo trục của phép quay nửa vòng. Nó thuộc hàng a₁ và gặp cả hai nguyên tử hydro."
+checks:
+  - in: {lean: 0, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {lean: 15, turn: 0, tilt: 0}
+    out: {overlap: 15.871322277, say: some}
+  - in: {lean: 30, turn: 0, tilt: 0}
+    out: {overlap: 30.661040169, say: some}
+  - in: {lean: 45, turn: 0, tilt: 0}
+    out: {overlap: 43.361258844, say: some}
+  - in: {lean: 60, turn: 0, tilt: 0}
+    out: {overlap: 53.106479386, say: some}
+  - in: {lean: 75, turn: 0, tilt: 0}
+    out: {overlap: 59.23258112, say: some}
+  - in: {lean: 90, turn: 0, tilt: 0}
+    out: {overlap: 61.322080338, say: down}

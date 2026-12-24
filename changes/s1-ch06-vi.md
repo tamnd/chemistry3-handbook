@@ -1,1 +1,0 @@
-- Added: Chapter 6 of S1, "Float or Sink", in Vietnamese, with the Vietnamese labels of 17 figures.
