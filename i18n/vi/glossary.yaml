@@ -457,6 +457,33 @@ entries:
     vi: đạo hàm
     home: F1
     source: GDPT 2018
+  - en: numerical solution
+    vi: nghiệm số
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stiff equation
+    vi: phương trình cứng
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Newton's method
+    vi: phương pháp Newton
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Euler's method
+    vi: phương pháp Euler
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Heun's method
+    vi: phương pháp Heun
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Runge-Kutta method
+    vi: phương pháp Runge và Kutta
   - en: linear approximation
     vi: phép gần đúng tuyến tính
     home: F1
