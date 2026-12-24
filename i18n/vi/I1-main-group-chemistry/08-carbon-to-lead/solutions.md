@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:one-element-many-faces
-1. Câu 1 đúng. Câu 2 sai: ta biết chiều nhưng không biết thời gian, nên hãy bỏ một nghìn năm đi. Câu 3 sai: các liên kết trong một lớp than chì còn mạnh hơn. Ngọn đồi giữ viên đá lại, chứ không phải độ mạnh của một liên kết. Câu 4 đúng. Trong câu 5, hãy viết "dạng thù hình" thay cho "đồng vị".
+1. Câu 1 đúng. Câu 2 sai: ta biết chiều nhưng không biết thời gian, nên hãy bỏ mấy nghìn năm ấy đi. Câu 3 sai: các liên kết trong một lớp than chì còn mạnh hơn. Ngọn đồi giữ viên đá lại, chứ không phải độ mạnh của một liên kết. Câu 4 đúng. Trong câu 5, hãy viết "dạng thù hình" thay cho "đồng vị".
 2. Kim cương. Nó có khối lượng riêng lớn hơn nên chiếm ít chỗ hơn, và áp suất ủng hộ thứ chiếm ít chỗ hơn.
 3. $\ce{Si-Si}$ với 199 và $\ce{Si-O}$ với 466 kJ/mol.
 4. Lớp ấy không thể phẳng được nữa, và cong lại thành một cái bát nông.
@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:glass
 1. Ba trong tám tấm dày ở phía trên. Sự chảy không làm được điều đó. Vậy chúng đã không đều từ khi được làm ra, và người thợ lắp chúng vào thế nào thì chúng nằm thế ấy.
 2. Một mol $\ce{Na2O}$ cắt một mol cầu. Số oxygen cho mỗi silicon là $9/4 = 2{,}25$, nên $s = 3{,}5$.
-3. Không. Vẫn những nguyên tử ấy lại có vẫn những láng giềng ấy. Cái đã đổi là *chỗ*: vòng nào có năm thành viên và vòng nào có bảy.
+3. Không. Các nguyên tử vẫn thế, và láng giềng của chúng vẫn thế. Cái đã đổi là *chỗ*: vòng nào có năm thành viên và vòng nào có bảy.
 4. Các chỗ trong thuỷ tinh đều hơi khác nhau, nên có chỗ buông sớm và có chỗ buông muộn.
 :::
 
