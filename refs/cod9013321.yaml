@@ -1,0 +1,11 @@
+key: cod9013321
+type: web
+title: "Crystallography Open Database, entry 9013321: quartz, SiO2"
+publisher: Crystallography Open Database
+year: 2008
+url: https://www.crystallography.net/cod/9013321.html
+accessed: 2026-12-24
+open: true
+note: "The cell has the edges 491.34 and 540.51 pm in the space group P 32 2 1, with the places of silicon and oxygen. The entry takes them from Antao and others, Canadian Mineralogist 46, 2008, pages 1501 to 1509."
+uses:
+  F7/03: "The places of the atoms for the pictures of quartz."

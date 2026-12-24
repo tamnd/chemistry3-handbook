@@ -9,3 +9,5 @@ doi: 10.6028/NBS.NSRDS.10
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds10.pdf
 open: true
 note: Table 1 has one selected value for each molecule, in debye, with a letter for its quality.
+uses:
+  F7/03: "The dipole moments of the molecules in the chapter."

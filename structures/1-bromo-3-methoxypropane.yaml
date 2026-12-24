@@ -1,0 +1,14 @@
+id: 1-bromo-3-methoxypropane
+name: 1-bromo-3-methoxypropane
+formula: C4H9BrO
+charge: 0
+smiles: "COCCCBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.165, -0.25]
+    - [-1.299, 0.25]
+    - [-0.433, -0.25]
+    - [0.433, 0.25]
+    - [1.299, -0.25]
+    - [2.165, 0.25]
