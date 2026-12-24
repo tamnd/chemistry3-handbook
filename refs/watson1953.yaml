@@ -1,0 +1,12 @@
+key: watson1953
+type: article
+authors: ["J. D. Watson", "F. H. C. Crick"]
+title: "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid"
+journal: "Nature"
+volume: "171"
+year: 1953
+pages: "737-738"
+doi: 10.1038/171737a0
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/12: "A line of history."

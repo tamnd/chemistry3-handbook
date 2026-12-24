@@ -9,7 +9,7 @@ authors:
   - "Judith Hauck"
   - "Peter Landschützer"
   - "Corinne Le Quéré"
-  - "and others"
+  - "others"
 title: "Global Carbon Budget 2025"
 journal: "Earth System Science Data"
 volume: "18"
@@ -17,7 +17,8 @@ year: 2026
 pages: "3211-3288"
 doi: "10.5194/essd-18-3211-2026"
 open: true
-note: "Free to read, licence CC BY 4.0. Read in parts: the abstract, the summary, the tables of the budget, and the note on the change from ppm to gigatonnes of carbon."
+note: "Free to read, licence CC BY 4.0. Read in parts: the abstract, the summary, the tables of the budget, the note on the change from ppm to gigatonnes of carbon, Figure 2 with the stores and flows, and Section 2.8 on oxygen."
 uses:
   E2/01: "The rule that the lower air is mixed within a year, with its limit."
+  E2/03: "The carbon that the plants on land bind in a year and hold (Fig. 2), the fossil carbon in the ground, 1.05 oxygen for one carbon dioxide (Section 2.8), and the mixing within a year."
   E2/06: "The carbon that people gave out, and where it went, in 2024, in ten years and since 1750."
