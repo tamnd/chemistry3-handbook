@@ -12,7 +12,7 @@ Colour can come from a dye, from a metal ion or from a flame. Here nobody puts a
 
 ::: safety {ghs=GHS02,GHS05,GHS07}
 
-Not at home. In a laboratory this needs a strong base. A splash of it in the eye can take the sight, and on the skin it burns. The vapour of one of the liquids catches fire, and the solid irritates the skin. It is work for a class with a trained person in the room, with safety glasses, gloves and moving air, and with no flame anywhere. The instructions come from the laboratory, from its own written procedure. You find none on this page.
+Not at home. In a laboratory this needs a strong base. A splash of it in the eye can take the sight, and on the skin it burns. The vapour of one of the liquids catches fire, and the solid irritates [@wikipediadibenzylideneacetone2026]. It is work for a class with a trained person in the room, with safety glasses, gloves and moving air, and with no flame anywhere. The instructions come from the laboratory, from its own written procedure. You find none on this page.
 
 - What is left over is waste, and the laboratory collects it. Nothing goes into the sink.
 - For an accident the laboratory has its emergency number on the wall. Do you know the one of your country?
@@ -27,7 +27,7 @@ Not at home. In a laboratory this needs a strong base. A splash of it in the eye
 
 **Two times the same thing.** To make this row, the C=O in the middle has to be the giver two times, once at each side. After the first time there is one C=C. After the second time there are two. If one half were missing, the row would be shorter and the solid paler.
 
-**If you have no laboratory, use the numbers.** The band of the dienone lies at 327.0 nm in toluene, and in two other liquids at 326.5 nm and 322.5 nm [@pmcdienone2025]. Is the colour a matter of the liquid? Compute how much energy the light at 327.0 nm has more or less than the light at 322.5 nm, in kJ/mol. (It has \qty{365.8}{kJ/mol}, and the other has \qty{370.9}{kJ/mol}. The difference is about one part in seventy, so the liquid hardly matters.)
+**If you have no laboratory, use the numbers.** The band of the dienone lies at 327.0 nm in toluene, and in two other liquids at 326.5 nm and 322.5 nm [@vasconcelos2025]. Is the colour a matter of the liquid? Compute how much energy the light at 327.0 nm has more or less than the light at 322.5 nm, in kJ/mol. (It has \qty{365.8}{kJ/mol}, and the other has \qty{370.9}{kJ/mol}. The difference is about one part in seventy, so the liquid hardly matters.)
 ::::
 
 ## Three questions to think about

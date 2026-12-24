@@ -547,7 +547,7 @@
     vi: phản ứng aldol
   forms:
     en: [aldol reactions]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/01-one-gives-one-takes
   prerequisites: [enolate]
 - id: claisen-condensation
   term:
@@ -555,7 +555,7 @@
     vi: phản ứng ngưng tụ Claisen
   forms:
     en: [Claisen condensations]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/04-the-claisen-and-its-last-step
   prerequisites: [enolate, acyl-substitution]
 - id: decarboxylation
   term:
@@ -563,7 +563,7 @@
     vi: phản ứng decarboxyl hoá
   forms:
     en: [decarboxylations]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/05-the-cell-does-both
   prerequisites: [enol]
 - id: conjugate-addition
   term:

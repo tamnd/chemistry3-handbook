@@ -46,7 +46,7 @@ The same three questions put to the flask and to the pocket: who makes the partn
 
 ## Two at a time {#sec:ald-malonyl}
 
-Now the fat. Its chain is built from acetyl groups that hang on sulfur, as thioesters (@sec:acy-sulfur). Two of them could make a Claisen: one gives, the other takes, and a thiolate leaves. An enzyme can do this. But the balance is bad. For two molecules of acetyl coenzyme A the constant is $1.1 \times 10^{-5}$ [@thiolase2018], and there is no strong base in a cell to pull with a last proton.
+Now the fat. Its chain is built from acetyl groups that hang on sulfur, as thioesters (@sec:acy-sulfur). Two of them could make a Claisen: one gives, the other takes, and a thiolate leaves. An enzyme can do this. But the balance is bad. For two molecules of acetyl coenzyme A the constant is $1.1 \times 10^{-5}$ [@vogeli2018], and there is no strong base in a cell to pull with a last proton.
 
 So the cell pays before the reaction. It hangs a $\ce{CO2}$ on the giver, at the alpha carbon, and spends one ATP on it. This giver is a *malonyl* thioester. When it meets its partner, the $\ce{CO2}$ goes out again, and it leaves its pair behind (@fig:ald-malonyl).
 
@@ -84,7 +84,7 @@ carbon atoms. Now you know why the fats of your kitchen have 16 or 18 carbon ato
 The price of a joining step. Two acetyl groups together would have to climb by \qty{28}{kJ/mol}. With a malonyl group the same bond lies \qty{4}{kJ/mol} down. The ATP that hung the carbon dioxide on has paid the difference.
 :::
 
-Look at the two numbers in @fig:ald-price. The first follows from the constant above: $-RT\ln(1.1 \times 10^{-5}) = \qty{28}{kJ/mol}$. The second is an estimate for the step with a malonyl group, about \qty{-4}{kJ/mol} [@thiolasereview2017]. A gas that leaves the cell is a good way to make a step go forward.
+Look at the two numbers in @fig:ald-price. The first follows from the constant above: $-RT\ln(1.1 \times 10^{-5}) = \qty{28}{kJ/mol}$. The second is an estimate for the step with a malonyl group, about \qty{-4}{kJ/mol} [@tippmann2017]. A gas that leaves the cell is a good way to make a step go forward.
 
 The flask pulls its Claisen with a proton *after* the bond is made. The cell pushes with a $\ce{CO2}$ *before*. In both the new carbon bond does not pay for itself, and somebody has to know where the money comes from.
 

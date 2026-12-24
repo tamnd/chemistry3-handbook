@@ -2,7 +2,7 @@
 title: The Claisen and Its Last Step
 ---
 
-In 1887 Ludwig Claisen, a German chemist, wrote about two esters that join in base [@wikipediaclaisen2026]. The first two moves are the ones of the aldol. Then an ester does what an ester does, and at the end comes a step that looks like an afterthought. Without it there would be no reaction.
+In 1887 Ludwig Claisen, a German chemist, published his first work on esters that join in base [@wikipediaclaisen2026]. The first two moves are the ones of the aldol. Then an ester does what an ester does, and at the end comes a step that looks like an afterthought. Without it there would be no reaction.
 
 ## An ester meets an ester {#sec:ald-claisen}
 

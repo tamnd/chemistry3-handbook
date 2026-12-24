@@ -14,7 +14,7 @@ The aldol loses water in base. First move H at the alpha carbon, and then hydrox
 
 The word is "H, L". But here the group does not leave from the carbon atom of C=O, as in Chapter 5. It leaves from the *beta* carbon. For this reason the list of the volume puts a star on this L.
 
-The product is but-2-enal. A molecule with C=C beside C=O is an *enal* when it comes from an aldehyde and an *enone* when it comes from a ketone. But-2-enal has a sharp smell, and its vapour is poisonous and burns the eyes. It is a substance for trained people. What such a molecule does next is the story of Chapter 8.
+The product is but-2-enal. A molecule with C=C beside C=O is an *enal* when it comes from an aldehyde and an *enone* when it comes from a ketone. But-2-enal has a sharp smell, and its vapour is poisonous and burns the eyes [@wikipediacrotonaldehyde2026]. It is a substance for trained people. What such a molecule does next is the story of Chapter 8.
 
 The two steps together, the joining and the loss of water, are called an *aldol condensation*. "Condensation" means here that two molecules join and a small one goes out. It has nothing to do with drops on a window, even though the small one is water.
 
@@ -59,10 +59,10 @@ Three rows and their strong bands. One C=O alone lies below 200 nm. A C=C beside
 
 The smallest enone, but-3-en-2-one, has its band at 210 nm [@pubchem2026]. This is still far from visible light. But the enal has a $\ce{CH3}$ group at the end of its row, and the H atoms of this group are acids as well, for the row carries the pull of the C=O to them. So the next molecule of ethanal comes in there, and one more after it. The row grows. Long rows take violet and blue light, and the liquid looks yellow. This is the yellow of @fig:ald-three-views.
 
-There is a cleaner case. A *dienone* has a C=O in the middle and a C=C on each side. The one in the photograph also has a benzene ring at each end. All of it is one row. Its band lies at 327 nm in toluene [@pmcdienone2025], and it is wide. Its right flank reaches beyond 400 nm, takes some violet away, and the crystals are yellow (@fig:ald-crystals). @lab:ald-yellow-crystals is about it.
+There is a cleaner case. A *dienone* has a C=O in the middle and a C=C on each side. The one in the photograph also has a benzene ring at each end. All of it is one row. Its band lies at 327 nm in toluene [@vasconcelos2025], and it is wide. Its right flank reaches beyond 400 nm, takes some violet away, and the crystals are yellow (@fig:ald-crystals). @lab:ald-yellow-crystals is about it.
 
 ::: figure fig:ald-crystals {fig=o2-07-yellow-crystals width=0.7}
-Crystals of the dienone with a benzene ring at each end. Photograph by Smokefoot, Wikimedia Commons, CC BY-SA 4.0.
+Crystals of the dienone with a benzene ring at each end. Photograph by Smokefoot, Wikimedia Commons, CC BY-SA 4.0 [@commonsdba2015].
 :::
 
 ::: figure fig:ald-check-enone {fig=o2-07-check-aldol-or-enone width=1}

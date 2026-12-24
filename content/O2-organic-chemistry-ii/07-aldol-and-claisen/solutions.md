@@ -107,7 +107,7 @@ The cut through the C=C bond of cinnamaldehyde and the two partners. The ring si
 2. The beta side becomes $\ce{C6H5CHO}$, benzaldehyde, with 7 carbon atoms. The alpha side becomes $\ce{CH3CHO}$, ethanal, with 2. Together 9, as in the product.
 3. Benzaldehyde has no alpha hydrogen, so it takes. Ethanal gives. There is no choice.
 4. Ethanal can also take: its aldol with itself. Keep ethanal scarce, so that its enolate meets benzaldehyde far more often.
-5. The cut shows *one* possible way and not the way that was used. Plants make cinnamaldehyde on another road, from an amino acid. A cut on paper is a proposal.
+5. The cut shows *one* possible way and not the way that was used. Plants make cinnamaldehyde on another road, from an amino acid [@wikipediacinnamaldehyde2026]. A cut on paper is a proposal.
 :::
 
 ::: answer exr:ald-judge-three
