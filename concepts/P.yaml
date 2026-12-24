@@ -1717,7 +1717,7 @@
     vi: tổng trở điện hoá
   forms:
     en: [impedance of an electrode]
-  home: P7/11-listening-to-an-electrode
+  home: P7/11-listening-to-an-electrode/01-a-small-wave
   prerequisites: [double-layer-capacitance, butler-volmer-equation]
 - id: pourbaix-diagram
   term:
