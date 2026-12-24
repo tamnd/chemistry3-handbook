@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
 <!-- figure i2-04-list-of-faults from figs/I2/i2-04-list-of-faults.py, function list_of_faults; fig:cfs-faults -->
-<metadata id="m3-figure">{"name": "i2-04-list-of-faults", "source": "figs/I2/i2-04-list-of-faults.py", "function": "list_of_faults", "labels": ["fig:cfs-faults"], "sha256": "51a7ebd5649d4a18419bb6a58a633cebe4ab2297c5e44655bf03a7875ddae096", "kind": "drawing", "alt": "Two lists. With a hook: six charges, two up and three down; four corners, the other way round; a tetrahedron has a smaller gap; one gap explains several numbers. With a cross: the order of the ligands; the size of the gap; ligands as points without electrons; what holds the ligands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-list-of-faults", "source": "figs/I2/i2-04-list-of-faults.py", "function": "list_of_faults", "labels": ["fig:cfs-faults"], "sha256": "119c3897eecbdc48d8db6ed9f0f689421e3bc590674b2fde418fd4ea9bc159cd", "kind": "drawing", "alt": "Two lists. With a hook: six charges, two up and three down; four corners, the other way round; a tetrahedron has a smaller gap; one gap explains several numbers. With a cross: the order of the ligands; the size of the gap; ligands as points without electrons; what holds the ligands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

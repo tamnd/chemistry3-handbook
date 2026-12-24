@@ -8,7 +8,7 @@ inputs:
     step: 0.02
     start: 0
   - key: distance
-    label: {en: "Distance of the two lines in hertz", vi: "Khoảng cách hai vạch, tính bằng héc"}
+    label: {en: "Distance of the two lines in hertz", vi: "Khoảng cách của hai vạch, héc"}
     min: 20
     max: 300
     step: 10
@@ -30,10 +30,10 @@ say:
     vi: "Hai vạch sắc nét. Proton ở lại đủ lâu để mỗi chỗ tự trả lời."
   lean:
     en: "The lines grow broad and lean to each other. There is still a valley between them."
-    vi: "Hai vạch rộng ra và ngả vào nhau. Giữa chúng vẫn còn một thung lũng."
+    vi: "Hai vạch rộng ra và nghiêng về phía nhau. Giữa chúng vẫn còn một thung lũng."
   melt:
     en: "The valley is just gone: here the two lines melt. Look at the last number, and try another distance."
-    vi: "Thung lũng vừa biến mất: tại đây hai vạch nhập làm một. Hãy nhìn con số cuối và thử một khoảng cách khác."
+    vi: "Thung lũng vừa biến mất: tại đây hai vạch nhập lại. Hãy nhìn con số cuối và thử một khoảng cách khác."
   broad:
     en: "One line in the middle, still broad."
     vi: "Một vạch ở giữa, còn rộng."

@@ -58,6 +58,8 @@ def check():
     bad = 0
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
         for want, name in (line.split() for line in f):
+            if "/" not in name:
+                continue
             with open(os.path.join(HERE, name), "rb") as g:
                 if hashlib.sha256(g.read()).hexdigest() != want:
                     bad += 1

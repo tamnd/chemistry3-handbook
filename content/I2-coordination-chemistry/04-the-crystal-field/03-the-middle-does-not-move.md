@@ -16,7 +16,7 @@ The way from the free ion to the octahedron, in two steps. First all five levels
 
 How large is the first step? With points of charge we can compute it with @law:bon-coulomb. An electron near the nucleus and six charges of 1−, each 205 pm away:
 
-$$6 \times \qty{1389}{kJ/mol} \times \frac{\qty{100}{pm}}{\qty{205}{pm}} = \qty{4066}{kJ/mol}.$$
+$$6 \times \qty{1389.35}{kJ/mol} \times \frac{\qty{100}{pm}}{\qty{205}{pm}} = \qty{4066}{kJ/mol}.$$
 
 And the distance between the shelves is 102 kJ/mol for nickel with six water. That is a fortieth. (The two numbers do not fully belong together. The first is for charges of 1−, and a water molecule has no charge as a whole. We come back to this.) From here on we look only at the second step, and we count from the height of the five equal levels on the ball. This height is our zero.
 
@@ -106,7 +106,7 @@ This ruler shows by itself why complexes have colours. The gaps of @fig:cfs-unit
 
 *In light.* $10^7/20300 = 493$ nm. This is blue-green light.
 
-*Beside a bond.* To split a mole of $\ce{Cl2}$ into atoms takes 243 kJ. So the gap is as large as a bond, although not a strong one. Beside the heat that is set free when a metal ion with charge 2+ and two chloride ions go from the gas into water, between 2,300 and 2,900 kJ/mol, it is small (@fig:cfs-holds).
+*Beside a bond.* To split a mole of $\ce{Cl2}$ into atoms takes 243 kJ. So the gap is as large as a bond, although not a strong one. Beside the heat that is set free when a metal ion with charge 2+ and two chloride ions go from the gas into water, between 2300 and 2900 kJ/mol, it is small (@fig:cfs-holds).
 
 *Remember both.* Large enough for light, and small beside what holds the ligands.
 :::

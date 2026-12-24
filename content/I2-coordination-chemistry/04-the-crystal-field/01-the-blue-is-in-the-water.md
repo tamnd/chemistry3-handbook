@@ -18,7 +18,7 @@ And the white salt? If the water is gone, you may think that the copper stands n
 One copper ion in the blue salt and in the white salt, with the measured distances. Both have six neighbours, and all twelve are oxygen atoms. Blue: four of them belong to water. White: all six belong to sulfates. Both crystals were measured at 100 K; the blue salt has a second kind of copper place that is much like this one [@cod7061270; @cod7061269; @ibrahim2022].
 :::
 
-This picture is worth a minute. The number of neighbours is the same. The kind of atom that touches the copper is the same. Even the distances are not far from each other: about 197 pm and 236 pm in the blue salt, 192, 204 and 236 pm in the white one. The difference is what the oxygen atom *belongs* to. In one crystal it is the oxygen of a water molecule, and in the other the oxygen of a sulfate ion.
+This picture is worth a minute. The number of neighbours is the same. The kind of atom that touches the copper is the same. Even the distances are not far from each other: about 197 pm and 236 pm at one of the two copper places of the blue salt, 192, 204 and 236 pm in the white one. The difference is what the oxygen atom *belongs* to. In one crystal it is the oxygen of a water molecule, and in the other the oxygen of a sulfate ion.
 
 So the sentence "white copper sulfate has no neighbours" is wrong, and you can find it in many places. The right sentence is: it has other neighbours.
 
@@ -34,7 +34,7 @@ If this is a story about copper only, it is not worth a chapter. Look at nickel.
 Four tubes with nickel(II), in a photograph. From left: with six ammonia, with three molecules of ethane-1,2-diamine (en), with five water and one chloride, with six water. Under three of them stands the first step of the electrons as it was measured [@libretextslancashire2023]. Nickel salts may cause cancer and an allergy [@pubchem2026]; the tubes are here to be looked at.
 :::
 
-In each tube there is $\ce{Ni^2+}$, and it has eight d electrons in each. Deep blue, purple, yellow-green, blue-green. The numbers under the tubes are wavenumbers of light that the ion takes up: 8,500 with water, 10,750 with ammonia, 11,200 with en. Each of the three ions takes up light at two more places, and those make the colour that you see. But already the first number goes up when the neighbours change, and nothing else has changed.
+In each tube there is $\ce{Ni^2+}$, and it has eight d electrons in each. Deep blue, purple, yellow-green, blue-green. The numbers under the tubes are wavenumbers of light that the ion takes up: 8500 with water, 10,750 with ammonia, 11,200 with en. Each of the three ions takes up light at two more places, and those make the colour that you see. But already the first number goes up when the neighbours change, and nothing else has changed.
 
 ::: example ex:cfs-first-step-of-nickel (How large is such a step?)
 *The question.* How much energy do $\qty{8500}{cm^-1}$ and $\qty{11200}{cm^-1}$ mean for one mole, and which light is it?

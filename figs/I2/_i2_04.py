@@ -37,6 +37,12 @@ LOBES = {"z2": ((0, 0, 1), (0, 0, -1)), "x2-y2": RING, "xy": ((H, H, 0), (-H, -H
          "xz": ((H, 0, H), (-H, 0, -H), (H, 0, -H), (-H, 0, H)), "yz": ((0, H, H), (0, -H, -H), (0, H, -H), (0, -H, H))}
 
 
+def digits(v):
+    """A number as the book prints it: a comma from 10,000 on."""
+    v = round(v)
+    return f"{v:,}" if abs(v) >= 10000 else str(v)
+
+
 def seen(p, turn, tilt):
     """A place in space as right, up, near. x comes to the reader and y goes to the right for turn 0; z is up. A tilt of 90 is the view
     from above, and with turn -90 x then goes to the right and y up."""

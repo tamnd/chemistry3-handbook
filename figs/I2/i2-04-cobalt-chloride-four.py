@@ -2,7 +2,7 @@
 
 import math
 
-from _i2_04 import SIX, model, page
+from _i2_04 import SIX, digits, model, page
 from _i2_numbers import DISTANCES, GAP, TUTTON
 from chb.figlib import FULL, figure
 
@@ -12,7 +12,7 @@ CHLORIDES = ((-1.291, -1.291, -1.345), (-1.291, 1.291, 1.345), (1.291, -1.291, 1
 
 @figure("i2-04-cobalt-chloride-four", size=(FULL, 2.6), aspect="auto", kind="molecule-3d",
         alt="Left a cobalt with four chlorides at the corners of a tetrahedron, all at 227 pm. Right a cobalt with six water at 206 to 210 pm. Under them "
-            "the gaps: 3,300 and 9,300 per centimetre.")
+            "the gaps: 3300 and 9300 per centimetre.")
 def cobalt_chloride_four(c):
     page(c, FULL, 2.6)
     far = [math.sqrt(sum(u * u for u in p)) for p in CHLORIDES]
@@ -23,4 +23,4 @@ def cobalt_chloride_four(c):
     model(c, (10.1, 3.75), "Co", [("H2O", tuple(w * u for u in p)) for p, w in zip(SIX, ways, strict=True)], 28, 18, 0.0098, rm=0.42, r=0.42)
     for x, one, key in ((3.3, "four chlorides, 227 pm", "[CoCl4]2-"), (10.1, "six water, 206 to 210 pm", "[Co(H2O)6]2+")):
         c.text((x, 0.75), r"\strut " + one, gap=0)
-        c.text((x, 0.3), rf"\strut gap {GAP[key][0]:,} cm$^{{-1}}$", gap=0, color="muted")
+        c.text((x, 0.3), rf"\strut gap {digits(GAP[key][0])} cm$^{{-1}}$", gap=0, color="muted")

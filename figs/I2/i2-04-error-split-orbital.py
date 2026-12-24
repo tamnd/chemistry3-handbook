@@ -19,7 +19,7 @@ def error_split_orbital(c):
     for y, keep, hue in ((3.6, (0, 1), AIMS), (1.6, (2, 3), BETWEEN)):
         half(c, (3.75, y), keep, hue)
     for k, name in enumerate(FIVE):
-        cloud(c, (5.65 + 0.77 * k, 2.6), name, 0.4, hue=GREY, axes=0, metal=0.04)
+        cloud(c, (5.6 + 0.8 * k, 2.6), name, 0.36, hue=GREY, axes=0, metal=0.04)
     c.arrow((9.3, 2.6), (9.9, 2.6))
     for k, name in enumerate(("z2", "x2-y2")):
         cloud(c, (11.1 + 1.05 * k, 3.7), name, 0.5, axes=0, metal=0.04)

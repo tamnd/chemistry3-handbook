@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure i2-04-why-the-mean-stays from figs/I2/i2-04-why-the-mean-stays.py, function why_the_mean_stays; fig:cfs-balance -->
-<metadata id="m3-figure">{"name": "i2-04-why-the-mean-stays", "source": "figs/I2/i2-04-why-the-mean-stays.py", "function": "why_the_mean_stays", "labels": ["fig:cfs-balance"], "sha256": "f04523d4a60e191d3a702057a6af19a899a6496a58fe996e14d38f4dd7cab491", "kind": "drawing", "alt": "A level beam on a wedge. Two equal weights hang three marks to the right of the wedge, and three equal weights hang two marks to the left. Two times three is three times two."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-why-the-mean-stays", "source": "figs/I2/i2-04-why-the-mean-stays.py", "function": "why_the_mean_stays", "labels": ["fig:cfs-balance"], "sha256": "72bb3ab6ac6a79b9ff85caf2db0b00e76ace22152c81c164a2987ad24fe7b5b3", "kind": "drawing", "alt": "A level beam on a wedge. Two equal weights hang three marks to the right of the wedge, and three equal weights hang two marks to the left. Two times three is three times two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

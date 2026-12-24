@@ -80,11 +80,11 @@ In the collection of an old school stands a glass jar. The label says "copper su
 :::
 
 ::: exercise exr:cfs-heats-and-the-mean {level=2 kind=data}
-When one mole of $\ce{M^2+}$ and two moles of $\ce{Cl-}$ go from the gas into water, this heat is set free: Ca 2,337, Mn 2,608, Fe 2,707, Ni 2,853, Zn 2,805 kJ/mol. The ions have 0, 5, 6, 8 and 10 d electrons. In water manganese(II) has three below and two above, iron(II) four and two, nickel(II) six and two.
+When one mole of $\ce{M^2+}$ and two moles of $\ce{Cl-}$ go from the gas into water, this heat is set free: Ca 2337, Mn 2608, Fe 2707, Ni 2853, Zn 2805 kJ/mol. The ions have 0, 5, 6, 8 and 10 d electrons. In water manganese(II) has three below and two above, iron(II) four and two, nickel(II) six and two.
 
 1. For which of the five ions does the gap give nothing?
 2. Draw the heat against the number of d electrons. Draw a straight line from Mn to Zn. By how much do Fe and Ni lie above it?
-3. Compute the same two numbers from the gaps 10,400 (iron) and 8,500 (nickel).
+3. Compute the same two numbers from the gaps 10,400 (iron) and 8500 (nickel).
 4. Somebody puts the levels at $+0.5$ and $-0.5$ in place of $+0.6$ and $-0.4$. What do you now expect for Ni above the line from Mn to Zn? Can these heats show that the mean stays?
 :::
 
@@ -149,7 +149,7 @@ For @exr:cfs-three-stones. The curve goes through ruby. The bars are 1 pm to eac
 :::
 
 ::: exercise exr:cfs-charge-of-a-water {level=3 kind=estimation}
-For six charges of 1− at 205 pm from a nickel(II) ion, the formula of @rem:cfs-with-an-integral gives about $\qty{3300}{cm^-1}$, with a simple cloud. Measured with six water are 8,500.
+For six charges of 1− at 205 pm from a nickel(II) ion, the formula of @rem:cfs-with-an-integral gives about $\qty{3300}{cm^-1}$, with a simple cloud. Measured with six water are 8500.
 
 1. Which charge would each water molecule need?
 2. An oxygen atom in water has two hydrogen atoms. What is the most negative charge that the oxygen could have if it had taken over both electrons completely?

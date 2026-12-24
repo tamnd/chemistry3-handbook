@@ -9,7 +9,7 @@ CARDS = (("A", r"$+0.6$ and $-0.4$", "of the gap"), ("B", r"20,300 cm$^{-1}$", "
 
 @figure("i2-04-check-model-or-fact", size=(FULL, 1.75), aspect="auto", kind="drawing",
         alt="Six cards. A: plus 0.6 and minus 0.4 of the gap. B: 20,300 per centimetre, titanium with six water. C: four ninths, tetrahedron to octahedron. D: 227 pm, cobalt "
-            "to chloride. E: 0, the gap with neutral ligands. F: 2,805 kilojoules per mole, a zinc ion "
+            "to chloride. E: 0, the gap with neutral ligands. F: 2805 kilojoules per mole, a zinc ion "
             "and two chloride ions into water.")
 def check_model_or_fact(c):
     page(c, FULL, 1.75)
