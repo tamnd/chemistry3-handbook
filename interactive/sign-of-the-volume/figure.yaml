@@ -1,0 +1,70 @@
+# F7, chapter 5. Three arrows with the box on them, and the arrow y that you push through the plane of the other two. The still picture is figs/F7/f7-05-sign-of-the-volume.py.
+# The volume is the determinant of the matrix with the three arrows as columns.
+uses: space
+inputs:
+  - key: push
+    label: {en: "Length of the arrow y (1 to −1 pushes it through the plane)", vi: "Độ dài mũi tên y (từ 1 đến −1 là đẩy nó qua mặt phẳng)"}
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+  - key: by
+    label: {en: "Turn all three arrows by, degrees", vi: "Quay cả ba mũi tên một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 28
+readout:
+  - key: volume
+    label: {en: "Volume of the box with its sign", vi: "Thể tích của hộp kèm dấu"}
+    digits: 1
+say:
+  right:
+    en: "The bent arrow goes against the clock, seen from the tip of z. Turn as you like: the volume stays 1."
+    vi: "Nhìn từ đầu mũi tên z, mũi tên cong đi ngược chiều kim đồng hồ. Quay thế nào thì thể tích vẫn là 1."
+  squeezed:
+    en: "The box is thinner now. No move of a molecule does this, because a move keeps every length."
+    vi: "Hộp bây giờ mỏng hơn. Không phép đối xứng nào của phân tử làm như vậy, vì phép đối xứng giữ mọi độ dài."
+  flat:
+    en: "The box is flat. This is the only way from plus to minus, and no turn takes it."
+    vi: "Hộp đã dẹt. Đây là con đường duy nhất từ dương sang âm, và không phép quay nào đi qua đó."
+  left:
+    en: "The arrow y points to the other side, as after a mirror. The bent arrow goes with the clock, and the volume is −1. Can you turn it back?"
+    vi: "Mũi tên y chỉ sang phía kia, như sau một phép gương. Mũi tên cong đi cùng chiều kim đồng hồ, và thể tích là −1. Bạn có quay nó trở lại được không?"
+checks:
+  - in: {by: 0, push: 1, turn: 0, tilt: 0}
+    out: {volume: 1, say: right}
+  - in: {by: 90, push: 1, turn: 0, tilt: 0}
+    out: {volume: 1, say: right}
+  - in: {by: 150, push: 1, turn: 0, tilt: 0}
+    out: {volume: 1, say: right}
+  - in: {by: 360, push: 1, turn: 0, tilt: 0}
+    out: {volume: 1, say: right}
+  - in: {by: 0, push: -1, turn: 0, tilt: 0}
+    out: {volume: -1, say: left}
+  - in: {by: 120, push: -1, turn: 0, tilt: 0}
+    out: {volume: -1, say: left}
+  - in: {by: 0, push: 0, turn: 0, tilt: 0}
+    out: {volume: 0, say: flat}
+  - in: {by: 45, push: 0, turn: 0, tilt: 0}
+    out: {volume: 0, say: flat}
+  - in: {by: 30, push: 0.5, turn: 0, tilt: 0}
+    out: {volume: 0.5, say: squeezed}
+  - in: {by: 0, push: -0.3, turn: 0, tilt: 0}
+    out: {volume: -0.3, say: squeezed}
+  - in: {by: 270, push: 0.9, turn: 0, tilt: 0}
+    out: {volume: 0.9, say: squeezed}
+  - in: {by: 180, push: -0.8, turn: 0, tilt: 0}
+    out: {volume: -0.8, say: squeezed}

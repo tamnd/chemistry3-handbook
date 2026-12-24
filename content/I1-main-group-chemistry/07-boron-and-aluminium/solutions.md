@@ -156,7 +156,7 @@ $\ce{BCl3 + Cl- -> BCl4-}$ has the charge −1, because a neutral molecule took 
 
 ::: solution exr:bor-potential-in-base
 (b) For the reaction in (a), $\Delta G^\circ = -1297.9 - 4 \times (-157.3) = \qty{-668.7}{kJ/mol}$. That is the direction in which aluminium gives. For the potential we write it the other way, $\Delta G^\circ = \qty{+668.7}{kJ/mol}$, and
-$$ E^\circ = -\frac{668\,700}{3 \times 96\,485} = \qty{-2.31}{V}. $$
+$$ E^\circ = -\frac{\qty{668700}{}}{3 \times \qty{96485}{}} = \qty{-2.31}{V}. $$
 
 (c) In base. Against −1.68 V in acid it is lower by 0.63 V. The ion $\ce{OH-}$ takes the $\ce{Al^3+}$ away as soon as it forms.
 
@@ -295,7 +295,7 @@ For page B, look first at the triangle of the two borons and one bridge hydrogen
 *Page A.* The formula and the wish to give each line a pair are right. The first mistake is "seven pairs", because $2 \times 3 + 6 = 12$ electrons are six pairs. "All links are equal" is wrong too: 119.6 and 133.9 pm.
 
 *Page B.* The bridges are right. "In one plane" is the mistake. Boron is flat when it has three neighbours, and here it has four. The number: in the triangle B, H, B the angle at boron has the cosine $88.75/133.9$, so it is 48.5°, and the two bridges make 97.0° at one boron. In one plane $360 - 121.8 - 97.0 = 141.2°$ would be left for two equal gaps, 70.6° each. The law of cosines gives
-$$ \sqrt{119.6^2 + 133.9^2 - 2 \times 119.6 \times 133.9 \times \cos 70.6^\circ} = \qty{147}{pm}. $$
+$$ \sqrt{\qty{119.6}{}^2 + \qty{133.9}{}^2 - 2 \times \qty{119.6}{} \times \qty{133.9}{} \times \cos \qty{70.6}{}^\circ} = \qty{147}{pm}. $$
 In the real molecule the bridges stand upright on the plane of the ends. Then the angle has the cosine $-\cos 60.9^\circ \times \cos 48.5^\circ = -0.322$, it is 108.8°, and the distance is 206 pm. The pairs have room.
 
 *Page C.* The places are right. The mistake is the bond from hydrogen to hydrogen. The distance between the two is $2 \times 133.9 \times \sin 48.5^\circ = \qty{201}{pm}$, nearly three times that of $\ce{H2}$. And the count again: four pairs at the ends leave two. If one of them held the two hydrogens to each other, one would be left to hold two bridges. Each bridge needs its own.

@@ -1,0 +1,13 @@
+id: 1-ethoxyethyl-cation
+name: the 1-ethoxyethyl cation
+formula: C4H9O
+charge: 1
+smiles: "CC=[O+]CC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.2]
+    - [-0.866, 0.3]
+    - [0, -0.2]
+    - [0.866, 0.3]
+    - [1.732, -0.2]

@@ -56,7 +56,7 @@ $$ p_\mathrm{c} = \frac{8a}{27b \times 2b} - \frac{a}{9b^2} = \frac{4a - 3a}{27b
 :::
 
 The test has a neat form. Take the number $pV_\mathrm{m}/(RT)$ at the critical point. The constants cancel:
-$$ \frac{p_\mathrm{c}V_\mathrm{c}}{RT_\mathrm{c}} = \frac{a}{27b^2} \times 3b \times \frac{27b}{8a} = \frac{3}{8} = 0.375. $$ {#eq:fug-three-eighths}
+$$ \frac{p_\mathrm{c}V_\mathrm{c}}{RT_\mathrm{c}} = \frac{a}{27b^2} \times 3b \times \frac{27b}{8a} = \frac{3}{8} = \qty{0.375}{}. $$ {#eq:fug-three-eighths}
 So the equation makes a promise about *each* gas, whatever its $a$ and $b$. @fig:fug-eighths has the answer of eight gases.
 
 ::: figure fig:fug-eighths {fig=p3-08-three-eighths width=1}
@@ -101,7 +101,7 @@ A line of van der Waals at 0.9 of the critical temperature. The level at 0.647 c
 Measure volume, pressure and temperature in units of the critical values, $v = V_\mathrm{m}/V_\mathrm{c}$ and so on. With @eq:fug-critical the equation of state becomes
 $$ p/p_\mathrm{c} = \frac{8\,T/T_\mathrm{c}}{3v - 1} - \frac{3}{v^2}. $$ {#eq:fug-reduced}
 Try $p/p_\mathrm{c} = 0.647$ at $T/T_\mathrm{c} = 0.9$. The cubic equation has the roots $v = 0.6034$, 1.0905 and 2.3488. The rectangle is $0.647 \times (2.3488 - 0.6034) = 1.129$. The area under the curve is
-$$ \frac{8 \times 0.9}{3}\,\ln\frac{3 \times 2.3488 - 1}{3 \times 0.6034 - 1} + \frac{3}{2.3488} - \frac{3}{0.6034} = 4.824 - 3.695 = 1.129. $$
+$$ \frac{8 \times \qty{0.9}{}}{3}\,\ln\frac{3 \times \qty{2.3488}{} - 1}{3 \times \qty{0.6034}{} - 1} + \frac{3}{\qty{2.3488}{}} - \frac{3}{\qty{0.6034}{}} = \qty{4.824}{} - \qty{3.695}{} = \qty{1.129}{}. $$
 They are equal, so this is the pressure of boiling. In @lab:fug-equal-areas you find it with a ruler and by counting squares.
 :::
 
@@ -122,11 +122,11 @@ $pV_\mathrm{m}/(RT)$ of six gases at 1.1, 1.2 and 1.5 of their critical temperat
 Argon, methane and nitrogen fall on one curve almost perfectly. Carbon dioxide is close. Ammonia and water go a little way on their own. The dashed curves have the right form. For argon they miss by up to 0.11, and for water by up to 0.22. This is the *law of corresponding states*. Know two numbers of a gas, $T_\mathrm{c}$ and $p_\mathrm{c}$, and you know roughly all of its map.
 
 Engineers wanted it better than roughly. They added a third number, the *acentric factor* $\omega$. It says how far the pressure of boiling at $0.7\,T_\mathrm{c}$ is below that of argon, in powers of ten:
-$$ \omega = -1 - \log_{10}\frac{p_\mathrm{s}(0.7\,T_\mathrm{c})}{p_\mathrm{c}}. $$
+$$ \omega = -1 - \log_{10}\frac{p_\mathrm{s}(\qty{0.7}{}\,T_\mathrm{c})}{p_\mathrm{c}}. $$
 For argon and methane it is about 0, for carbon dioxide 0.224, and for ammonia 0.256. In 1976 Peng and Robinson put it into an equation that still has a loop [@peng1976]. We did not derive it, and nobody can derive it. It is a well chosen form [@xiao2025]:
 $$ p = \frac{RT}{V_\mathrm{m} - b} - \frac{a}{V_\mathrm{m}^2 + 2bV_\mathrm{m} - b^2}. $$ {#eq:fug-peng-robinson}
 Here $b = 0.0778\,RT_\mathrm{c}/p_\mathrm{c}$. The constant of the pull changes with the temperature:
-$$ a = 0.45724\,\frac{R^2T_\mathrm{c}^2}{p_\mathrm{c}}\left[1 + \kappa\left(1 - \sqrt{T/T_\mathrm{c}}\right)\right]^2, \qquad \kappa = 0.37464 + 1.54226\,\omega - 0.26992\,\omega^2. $$ {#eq:fug-pr-a}
+$$ a = \qty{0.45724}{}\,\frac{R^2T_\mathrm{c}^2}{p_\mathrm{c}}\left[1 + \kappa\left(1 - \sqrt{T/T_\mathrm{c}}\right)\right]^2, \qquad \kappa = \qty{0.37464}{} + \qty{1.54226}{}\,\omega - \qty{0.26992}{}\,\omega^2. $$ {#eq:fug-pr-a}
 A hot gas pulls less, and $\kappa$ says how much less. The equal areas work as before, and at 13.1 °C they give 48.7 bar. That is right to 0.1 bar. For the liquid it gives 0.0558 L/mol in place of 0.0526, so it is not perfect. Its number at the critical point is 0.307, and in @fig:fug-eighths you see how that compares.
 
 ::: check chk:fug-areas

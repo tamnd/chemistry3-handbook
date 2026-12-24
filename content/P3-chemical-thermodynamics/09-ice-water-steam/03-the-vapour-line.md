@@ -65,7 +65,7 @@ The barometer on the summit showed 253 torr [@west1999]. That is 0.337 bar, or 0
 - *Solve @eq:ice-cc for the temperature.*
 $$ \frac{1}{T_2} = \frac{1}{T_1} - \frac{R}{\Delta_\mathrm{vap}H}\ln\frac{p_2}{p_1} $$
 - *Put in the numbers.* $\ln(0.337/1.013) = -1.10$. So
-$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{K}} + \frac{\qty{8.314}{J/(mol K)} \times 1.10}{\qty{40650}{J/mol}} = \qty{2.905e-3}{1/K}. $$
+$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{K}} + \frac{\qty{8.314}{J/(mol K)} \times \qty{1.10}{}}{\qty{40650}{J/mol}} = \qty{2.905e-3}{1/K}. $$
 - *The answer.* $T_2 = 344.2$ K, or 71.1 °C.
 
 The table of water reaches 0.337 bar at 71.8 °C [@nistvapour2026]. So the water on Everest boils at 72 °C, and our half page says 71. It is wrong by 0.7 K, since the heat is not constant between 72 and 100 °C.
@@ -83,7 +83,7 @@ The pressure of the air and the boiling point of water against the height. The p
 A pressure cooker lets steam out when the pressure inside is 2.0 bar. How hot is the water?
 
 The start is again 1.013 bar at 373.12 K. $\ln(2.0/1.013) = 0.680$, so
-$$ \frac{1}{T_2} = \frac{1}{373.12} - \frac{8.314 \times 0.680}{40650} = \qty{2.541e-3}{1/K}, $$
+$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{}} - \frac{\qty{8.314}{} \times \qty{0.680}{}}{\qty{40650}{}} = \qty{2.541e-3}{1/K}, $$
 and $T_2 = 393.5$ K, or 120.4 °C. The table has 120.2 °C. @fig:ice-pot has this pot.
 :::
 

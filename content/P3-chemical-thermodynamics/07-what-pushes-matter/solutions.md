@@ -85,7 +85,7 @@ On the way out the ratio gives $2.579 \times \ln(4/100) = \qty{-8.30}{kJ/mol}$ a
 
 ::: solution exr:pot-natural-gas
 @eq:pot-mixing has one term for each gas:
-$$ \Delta G = 2.479 \times (0.85\ln 0.85 + 0.10\ln 0.10 + 0.05\ln 0.05). $$
+$$ \Delta G = \qty{2.479}{} \times (\qty{0.85}{}\ln \qty{0.85}{} + \qty{0.10}{}\ln \qty{0.10}{} + \qty{0.05}{}\ln \qty{0.05}{}). $$
 The three terms are −0.1381, −0.2303 and −0.1498, with the sum −0.5182. So $\Delta G = \qty{-1.28}{kJ/mol}$. One cubic metre at 1 bar and 25 °C has $100000/(8.314 \times 298.15) = \qty{40.3}{mol}$, so the least work is $40.3 \times 1.28 = \qty{52}{kJ}$. A real plant pays far more, because no step of it is reversible. Notice the 5 percent of nitrogen: it makes 29 percent of the bill.
 :::
 
@@ -175,7 +175,7 @@ For path 1, 42 percent means 42 g of alcohol for each 58 g of water. Keep all di
 
 ::: solution exr:pot-two-paths
 *Path 1.* At 42 percent 1000 g of water go with $1000 \times 42/58 = \qty{724.14}{g}$ of alcohol, 15.7186 mol, and the volume is $1724.14/0.93107 = \qty{1851.78}{mL}$. At 46 percent it is 851.85 g, 18.4908 mol and 2007.28 mL. So
-$$ V_\mathrm{B} = \frac{2007.28 - 1851.78}{18.4908 - 15.7186} = \frac{155.50}{2.7722} = \qty{56.09}{cm^3/mol}. $$
+$$ V_\mathrm{B} = \frac{\qty{2007.28}{} - \qty{1851.78}{}}{\qty{18.4908}{} - \qty{15.7186}{}} = \frac{\qty{155.50}{}}{\qty{2.7722}{}} = \qty{56.09}{cm^3/mol}. $$
 *Path 2.* The rows have $x_\mathrm{B} = 0.22067$ and 0.24988, with $V_\mathrm{m} = 25.998$ and $\qty{27.125}{cm^3/mol}$. The slope is 38.61, the middle is at 0.2353 with 26.562, and $V_\mathrm{B} = 26.562 + 0.7647 \times 38.61 = \qty{56.09}{cm^3/mol}$ again.
 
 With all digits the two paths agree exactly, and not only about. They are one calculation: the chord in the second picture is the chord of the first, divided through by the total amount. Path 1 is the better one for a friend who has not yet seen the ruler, because it does what the definition says. Path 2 gives $V_\mathrm{A}$ as well, with no extra work.
@@ -191,7 +191,7 @@ The pressure of the gas in the air is its share of 1 bar. The way goes up from t
 
 ::: solution exr:pot-carbon-from-air
 In the air the partial pressure is $420 \times 10^{-6}$ bar. The way to pure gas at 1 bar goes up by
-$$ \Delta\mu = -2.479 \times \ln(420 \times 10^{-6}) = 2.479 \times 7.775 = \qty{19.3}{kJ/mol}. $$
+$$ \Delta\mu = -\qty{2.479}{} \times \ln(420 \times 10^{-6}) = \qty{2.479}{} \times \qty{7.775}{} = \qty{19.3}{kJ/mol}. $$
 With 44.01 g/mol this is 438 kJ for each kilogram. It is $19.3/393.5 = 4.9$ percent of the heat from burning the carbon. That sounds cheap, but real machines need several times the least work, and somebody has to make this energy without new carbon dioxide.
 
 When half of the gas is out, 210 molecules in each million are left, and the next mole costs $RT\ln 2 = \qty{1.7}{kJ}$ more, 21.0 kJ. The price climbs with each mole that is taken, and the last trace would cost without limit.

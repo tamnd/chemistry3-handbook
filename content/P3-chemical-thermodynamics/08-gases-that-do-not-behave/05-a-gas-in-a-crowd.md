@@ -53,7 +53,7 @@ At 450 °C and 100 bar the gas has 16.9 % ammonia, 20.8 % nitrogen and 62.3 % hy
 | $B_{ij}$ | −19.50 | 10.66 | 7.28 | 20.13 | 16.49 | 12.85 |
 
 The mixture has $B = 11.86$. For ammonia $2\sum_j x_jB_{ij} = 2 \times (-3.30 + 2.22 + 4.54) = 6.92$. The bracket is $6.92 - 11.86 = -4.94$ cm³/mol, so
-$$ \ln\phi = \frac{100 \times (-4.94)}{60{,}130} = -0.0082, \qquad \phi = 0.992. $$
+$$ \ln\phi = \frac{100 \times (\qty{-4.94}{})}{60{,}130} = -\qty{0.0082}{}, \qquad \phi = \qty{0.992}{}. $$
 
 *Then with the whole equation,* by a program: 0.994. For nitrogen it gives 1.036 and for hydrogen 1.023.
 
