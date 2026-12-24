@@ -8,7 +8,7 @@ title: Yellow out of Colourless
 
 Colour can come from a dye, from a metal ion or from a flame. Here nobody puts any of these in. Where does the yellow come from?
 
-:::: lab lab:ald-yellow-crystals (What one notices when a dienone forms) {kind=supervised}
+:::: lab lab:ald-yellow-crystals (What one notices when a dienone forms) {kind=supervised data=dienone-bands}
 
 ::: safety {ghs=GHS02,GHS05,GHS07}
 

@@ -1,5 +1,5 @@
 ---
-title: Count the Carbons
+title: Give, Take and Count
 ---
 
 A lab with paper. It trains the one thing that goes wrong most often with the aldol, and it takes no more than some cards and two colours.
@@ -18,7 +18,7 @@ These are the five molecules for the cards. They are names and drawings on paper
 | 4 | 2-methylpropanal | $\ce{(CH3)2CHCHO}$ | 1 | 4 |
 | 5 | 2,2-dimethylpropanal | $\ce{(CH3)3CCHO}$ | 0 | 5 |
 
-::: lab lab:ald-carbon-count (Give, take and count) {kind=home kit=kitchen materials=none}
+::: lab lab:ald-carbon-count (Fifteen aldols from five cards) {kind=home kit=kitchen materials=none}
 
 Take half an hour. You need two sheets of stiff paper, a pair of scissors, a pencil, and pens in orange and blue.
 
@@ -39,7 +39,7 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, a pen
 2. Count the carbon atoms of the product. Write the number into a table with a row for each orange card and a column for each blue card.
 3. Do this for all pairs. How many fields has your table?
 4. Which numbers of carbon atoms come more than once? Compare the formulas of these products.
-5. Look at the ring in each product. In which of them is an H atom left? Put a cross at each product that cannot lose water in base.
+5. Look at the ring in each product. In which of them is an H atom left? Put a cross at each product that cannot lose its OH group in base.
 6. Now play with two people. One draws a product from the table in pencil, without colours. The other one cuts it and lays down the two cards.
 
 :::
