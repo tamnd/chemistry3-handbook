@@ -97,7 +97,7 @@ Nước trong một thứ đất có gibbsite, ở pH 6 và ở pH 4. Các chấ
 
 Rừng và hồ đã nếm bức tường dốc của thung lũng. Đất sét nào cũng có nhôm, và không ai để ý, vì ở gần pH 6 nó nằm yên trong chất rắn. Khói than và khói dầu đưa acid vào mưa. "Mưa acid rửa nhôm ra khỏi đất", cơ quan môi trường của Hoa Kỳ viết như thế, rồi nước mang nó vào các con suối, nơi nó có thể làm hại cá. Ở pH 5, phần lớn trứng cá không nở [@epaacidrain2026].
 
-Hãy tính với năm dạng. Ở pH 6, mỗi lít nước phía trên gibbsite giữ 0,4 microgam nhôm. Ở pH 4 nó giữ 3,9 miligam, gấp chín nghìn lần. Đất thật không phải một cái lọ đựng gibbsite: đất sét và mùn cũng giữ nhôm, và chúng trả lại theo nhịp của riêng mình. Số lần sẽ khác, nhưng chiều thì như thế. Hai bước trên thang pH chỉ có vẻ nhỏ chừng nào bạn còn quên luỹ thừa bậc ba.
+Hãy tính với năm dạng. Ở pH 6, mỗi lít nước phía trên gibbsite giữ 0,4 micrôgam nhôm. Ở pH 4 nó giữ 3,9 miligam, gấp chín nghìn lần. Đất thật không phải một cái lọ đựng gibbsite: đất sét và mùn cũng giữ nhôm, và chúng trả lại theo nhịp của riêng mình. Số lần sẽ khác, nhưng chiều thì như thế. Hai bước trên thang pH chỉ có vẻ nhỏ chừng nào bạn còn quên luỹ thừa bậc ba.
 
 ::: figure fig:bor-check-faces {fig=i1-07-check-two-faces width=0.95}
 Dùng cho phần tự kiểm tra: ba oxide A, B và C, mỗi oxide lắc với một acid và với một base mạnh. Do chúng tôi bịa ra.
