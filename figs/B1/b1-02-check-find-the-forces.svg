@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.43pt" height="241.27pt" viewBox="0 0 336.43 241.27">
 <!-- figure b1-02-check-find-the-forces from figs/B1/b1-02-holds.py, function find; fig:wat-find -->
-<metadata id="m3-figure">{"name": "b1-02-check-find-the-forces", "source": "figs/B1/b1-02-holds.py", "function": "find", "labels": ["fig:wat-find"], "sha256": "78918aad18cab40eeb30b88429526b31b99cdc397b04af768222df8938507809", "kind": "structure", "alt": "Two large molecules as grey areas on the left and on the right, with groups that point at each other in the water between them. A: two groups that end in CH3. B: a C=O on the left and an H-N on the right, with a broken line. C: COO minus on the left, NH3 plus on the right. D: an NH3 plus on the right and the oxygen of a molecule of water. E: an OH on the left and the oxygen of a molecule of water, with a broken line."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-check-find-the-forces", "source": "figs/B1/b1-02-holds.py", "function": "find", "labels": ["fig:wat-find"], "sha256": "4ecea8aee2d85fd3310b8835c329f9308215233712205c5f12c6a3dbba5fdf60", "kind": "structure", "alt": "Two large molecules as grey areas on the left and on the right, with groups that point at each other in the water between them. A: two groups that end in CH3. B: a C=O on the left and an H-N on the right, with a broken line. C: COO minus on the left, NH3 plus on the right. D: an NH3 plus on the right and the oxygen of a molecule of water. E: an OH on the left and the oxygen of a molecule of water, with a broken line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

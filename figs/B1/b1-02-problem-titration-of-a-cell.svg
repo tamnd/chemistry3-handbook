@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.33pt" height="205.27pt" viewBox="0 0 334.33 205.27">
 <!-- figure b1-02-problem-titration-of-a-cell from figs/B1/b1-02-graphs.py, function titration; fig:wat-problem-titration -->
-<metadata id="m3-figure">{"name": "b1-02-problem-titration-of-a-cell", "source": "figs/B1/b1-02-graphs.py", "function": "titration", "labels": ["fig:wat-problem-titration"], "sha256": "0703be16e1f6250d3f843aa3d72519b6dba2f2507c27b6352a1b21dac32dc21d", "kind": "graph", "alt": "A graph with the pH from 3 to 11 against the base added to one litre, from 0 to 35 mmol. The curve starts at pH 3, is nearly flat around 10 mmol, rises faster near 21 mmol, is flatter again near 25 mmol and rises steeply after 30 mmol."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-problem-titration-of-a-cell", "source": "figs/B1/b1-02-graphs.py", "function": "titration", "labels": ["fig:wat-problem-titration"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the pH from 3 to 11 against the base added to one litre, from 0 to 35 mmol. The curve starts at pH 3, is nearly flat around 10 mmol, rises faster near 21 mmol, is flatter again near 25 mmol and rises steeply after 30 mmol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

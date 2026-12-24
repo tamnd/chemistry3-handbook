@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure b1-02-who-gains-what from figs/B1/b1-02-oil.py, function gains; fig:wat-who-gains -->
-<metadata id="m3-figure">{"name": "b1-02-who-gains-what", "source": "figs/B1/b1-02-oil.py", "function": "gains", "labels": ["fig:wat-who-gains"], "sha256": "f38b9d4d968df4e0ba9c4f5a6a8bc3a236366a00a7e2247d6ec0fd6a7d24a704", "kind": "particles", "alt": "Two frames with two oily balls and forty molecules of water each. Left, the balls are apart, and 26 dark molecules stand at them. Right, the balls touch, and 20 dark molecules stand at them. The other molecules are pale."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-who-gains-what", "source": "figs/B1/b1-02-oil.py", "function": "gains", "labels": ["fig:wat-who-gains"], "sha256": "a344b01dbfc207c8f60448d73582273e8be229ff959cde462728f185eac60cf8", "kind": "particles", "alt": "Two frames with two oily balls and forty molecules of water each. Left, the balls are apart, and 26 dark molecules stand at them. Right, the balls touch, and 20 dark molecules stand at them. The other molecules are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

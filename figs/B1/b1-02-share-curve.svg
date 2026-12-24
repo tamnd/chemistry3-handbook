@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure b1-02-share-curve from figs/B1/b1-02-graphs.py, function share_curve; fig:wat-share -->
-<metadata id="m3-figure">{"name": "b1-02-share-curve", "source": "figs/B1/b1-02-graphs.py", "function": "share_curve", "labels": ["fig:wat-share"], "sha256": "467cc9591412b10c4a39c6139384ada699f55117f14868b3743e87ce164d26bd", "kind": "graph", "alt": "A graph with the share without the proton from 0 to 1 against the pH from 0 to 14. Three curves of the same S shape rise from 0 to 1. They cross one half at pH 4.76 for acetic acid, at 7.2 for phosphate and at 10.4 for lysine. A dotted line marks one half."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-share-curve", "source": "figs/B1/b1-02-graphs.py", "function": "share_curve", "labels": ["fig:wat-share"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the share without the proton from 0 to 1 against the pH from 0 to 14. Three curves of the same S shape rise from 0 to 1. They cross one half at pH 4.76 for acetic acid, at 7.2 for phosphate and at 10.4 for lysine. A dotted line marks one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

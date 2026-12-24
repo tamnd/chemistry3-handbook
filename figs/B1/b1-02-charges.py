@@ -4,7 +4,7 @@ import math
 import numpy as np
 from _b1 import MINUS, OILY, PLUS, STRUT, WATER, page, tint
 from _b1_02 import CUT, arrow, bar, bond, ring, share, write
-from _b1_numbers import BLOOD, BUFFER, CELL, NA, SIDE
+from _b1_numbers import BLOOD, BUFFER, CELL, CHAIN, NA
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 
@@ -58,7 +58,7 @@ def rules(c):
 def forms(c):
     page(c, 0.9 * FULL, 1.75)
     y = 2.65
-    assert (round(SIDE["Glu"], 1), round(SIDE["Lys"], 1), round(SIDE["His"], 1)) == (4.2, 10.4, 6.5)       # 4.25 is 4.3 in the text
+    assert (round(CHAIN["Glu"], 1), round(CHAIN["Lys"], 1), round(CHAIN["His"], 1)) == (4.2, 10.4, 6.5)       # 4.25 is 4.3 in the text
     for k, (x, pka) in enumerate(((0.3, "4.3"), (4.2, "10.4"), (8.1, "6.5"))):
         t = np.linspace(-1.35, 1.35, 40)
         side = [(x + 0.55 + 0.12 * math.sin(3 * u + k), y + u) for u in t]

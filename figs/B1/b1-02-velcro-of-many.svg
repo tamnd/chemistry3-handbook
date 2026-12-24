@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-02-velcro-of-many from figs/B1/b1-02-holds.py, function velcro; fig:wat-velcro -->
-<metadata id="m3-figure">{"name": "b1-02-velcro-of-many", "source": "figs/B1/b1-02-holds.py", "function": "velcro", "labels": ["fig:wat-velcro"], "sha256": "78918aad18cab40eeb30b88429526b31b99cdc397b04af768222df8938507809", "kind": "drawing", "alt": "Left, two plates that are held together by a single thick link, with the chance 10 to the minus 61 below. Right, two plates with a row of one hundred thin links between them. Eight of them are open. Below stands 10 to the minus 109."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-velcro-of-many", "source": "figs/B1/b1-02-holds.py", "function": "velcro", "labels": ["fig:wat-velcro"], "sha256": "4ecea8aee2d85fd3310b8835c329f9308215233712205c5f12c6a3dbba5fdf60", "kind": "drawing", "alt": "Left, two plates that are held together by a single thick link, with the chance 10 to the minus 61 below. Right, two plates with a row of one hundred thin links between them. Eight of them are open. Below stands 10 to the minus 109."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.52pt" height="183.67pt" viewBox="0 0 314.52 183.67">
 <!-- figure b1-02-lab-milk-against-water from figs/B1/b1-02-graphs.py, function lab_example; fig:wat-lab-example -->
-<metadata id="m3-figure">{"name": "b1-02-lab-milk-against-water", "source": "figs/B1/b1-02-graphs.py", "function": "lab_example", "labels": ["fig:wat-lab-example"], "sha256": "0703be16e1f6250d3f843aa3d72519b6dba2f2507c27b6352a1b21dac32dc21d", "kind": "graph", "alt": "A graph with the number of drops from 0 to 30 for three people. Open rings for the water lie at 4, 5 and 3. Open rings for the milk lie at 19, 25 and 17."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-lab-milk-against-water", "source": "figs/B1/b1-02-graphs.py", "function": "lab_example", "labels": ["fig:wat-lab-example"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the number of drops from 0 to 30 for three people. Open rings for the water lie at 4, 5 and 3. Open rings for the milk lie at 19, 25 and 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

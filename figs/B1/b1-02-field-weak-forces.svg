@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-02-field-weak-forces from figs/B1/b1-02-holds.py, function field; fig:wat-field -->
-<metadata id="m3-figure">{"name": "b1-02-field-weak-forces", "source": "figs/B1/b1-02-holds.py", "function": "field", "labels": ["fig:wat-field"], "sha256": "78918aad18cab40eeb30b88429526b31b99cdc397b04af768222df8938507809", "kind": "graph", "alt": "A scale of energy with steps of ten from 1 to 1000 kJ/mol. A grey line stands at 2.5. A dot for the contact of two argon atoms lies at 1.2, left of the line. A bar for the hydrogen bond runs from 6 to 30, a dot for a charge and one water lies at 59, a bar for two charges runs from 6 to 244, and a bar for oily surface from 3 to 10. The dot of the C-C bond lies far to the right at 350."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-field-weak-forces", "source": "figs/B1/b1-02-holds.py", "function": "field", "labels": ["fig:wat-field"], "sha256": "4ecea8aee2d85fd3310b8835c329f9308215233712205c5f12c6a3dbba5fdf60", "kind": "graph", "alt": "A scale of energy with steps of ten from 1 to 1000 kJ/mol. A grey line stands at 2.5. A dot for the contact of two argon atoms lies at 1.2, left of the line. A bar for the hydrogen bond runs from 6 to 30, a dot for a charge and one water lies at 59, a bar for two charges runs from 6 to 244, and a bar for oily surface from 3 to 10. The dot of the C-C bond lies far to the right at 350."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

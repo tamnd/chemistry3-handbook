@@ -4,7 +4,7 @@ import math
 import numpy as np
 from _b1 import MINUS, OILY, PLUS, POLAR, PROTEIN, STRUT, page, tint
 from _b1_02 import PROBE, alkane, bar, curve, graph, phenyl, reached, share
-from _b1_numbers import BLOOD, BUFFER, COULOMB, OILY_SURFACE, R, SIDE, T25, WATER_PERMITTIVITY, thermal
+from _b1_numbers import BLOOD, BUFFER, CHAIN, COULOMB, OILY_SURFACE, R, T25, WATER_PERMITTIVITY, thermal
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 
@@ -126,7 +126,7 @@ def share_curve(c):
                fy=lambda t: f"{t:g}")
     c.segment(at(0, 0.5), at(14, 0.5), color="ink", width=1.0, dash="dashed")
     for ka, name, colour, dash in ((BUFFER["acetic acid"], "acetic acid", MINUS, "solid"), (BUFFER["phosphate in a cell"], "phosphate", PROTEIN, "dashed"),
-                                   (SIDE["Lys"], "lysine", PLUS, "solid")):
+                                   (CHAIN["Lys"], "lysine", PLUS, "solid")):
         assert abs(share(ka + 1, ka) - 0.909) < 1e-3
         c.path([at(*p) for p in curve(lambda x, k=ka: share(x, k), 0, 14)], color=colour, width=2.0, dash=dash)
         c.circle(at(ka, 0.5), 0.09, n=24, fill=colour, color="ink", width=0.6)
@@ -169,9 +169,9 @@ def histidine(c):
                fy=lambda t: f"${t:+g}$" if t else "0")
     p, q = at(6.8, -1), at(7.4, 1)
     c.polygon([p, (q[0], p[1]), q, (p[0], q[1])], fill="#D1D5DB", color=None, layer=BACK)
-    assert round(1 - share(7.4, SIDE["His"]), 2) == 0.12 and round(1 - share(6.8, SIDE["His"]), 2) == 0.35
+    assert round(1 - share(7.4, CHAIN["His"]), 2) == 0.12 and round(1 - share(6.8, CHAIN["His"]), 2) == 0.35
     for name, plus, colour, dash, word in (("Lys", True, PLUS, "solid", "lysine"), ("His", True, POLAR, "solid", "histidine"), ("Glu", False, MINUS, "dashed", "glutamic acid")):
-        c.path([at(x, (1 - share(x, SIDE[name])) if plus else -share(x, SIDE[name])) for x in np.linspace(2, 13, 200)], color=colour, width=2.0, dash=dash)
+        c.path([at(x, (1 - share(x, CHAIN[name])) if plus else -share(x, CHAIN[name])) for x in np.linspace(2, 13, 200)], color=colour, width=2.0, dash=dash)
         y = {"Lys": 0.0, "His": 0.0, "Glu": -1.0}[name]
     words(c, at(10.75, 0.55), "lysine", PLUS, "right", 2)
     c.text(at(3.0, 0.75), STRUT + "histidine", pos="right", color=POLAR, gap=0, halo=True)

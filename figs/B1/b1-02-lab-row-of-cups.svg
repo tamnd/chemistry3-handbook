@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-02-lab-row-of-cups from figs/B1/b1-02-charges.py, function cups; fig:wat-lab-row -->
-<metadata id="m3-figure">{"name": "b1-02-lab-row-of-cups", "source": "figs/B1/b1-02-charges.py", "function": "cups", "labels": ["fig:wat-lab-row"], "sha256": "1d73a11f3e887b1e1697dc077c791386f3e9a10830630c4e9ffb13266b0f0455", "kind": "drawing", "alt": "Two rows of three cups on white paper. Above, the water: W1 is blue and violet, W2 is between violet and pink with drops falling into it, W3 is pink. Below, the milk: M1 is pale violet, M2 is between with drops, and M3 is pale pink."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-lab-row-of-cups", "source": "figs/B1/b1-02-charges.py", "function": "cups", "labels": ["fig:wat-lab-row"], "sha256": "819efd0bd3d5ee072970c89f54ab6f90c40d6e7823e06a1c5f72c969ccf1cc8a", "kind": "drawing", "alt": "Two rows of three cups on white paper. Above, the water: W1 is blue and violet, W2 is between violet and pink with drops falling into it, W3 is pink. Below, the milk: M1 is pale violet, M2 is between with drops, and M3 is pale pink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
