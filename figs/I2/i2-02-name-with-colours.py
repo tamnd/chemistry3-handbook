@@ -6,7 +6,7 @@ from _i2_complex import SIX, hashed, wedge
 from chb.figlib import FULL, figure
 
 HUES = {"a": "#7C3AED", "b": "#A16207", "c": "#2563EB", "d": "#334155", "e": "#B91C1C"}
-PARTS = (("trans-", None, 1.02), ("diammine", "a", 1.75), ("tetrakis(thiocyanato-", "b", 3.72), (r"$\kappa$N", "c", 0.62), (")", None, 0.2),
+PARTS = (("trans-", None, 1.02), ("diammine", "a", 1.75), ("tetrakis(thiocyanato-", "b", 3.72), (r"κN", "c", 0.62), (")", None, 0.2),
          ("chromate", "d", 1.72), ("(III)", "e", 0.82))
 SAYS = (("a", "two ammonia, across from each other"), ("b", "four thiocyanate ions"), ("c", "the nitrogen holds"),
         ("d", "chromium, in a negative ion"), ("e", "it counts as 3+"))

@@ -40,7 +40,7 @@ def oxalate_and_acac(c):
         bond(c, *inner, 0.25 if i == 0 else 0.06, 0.25 if i == 3 else 0.06, dash="dashed", width=1.0)
     for i, s in ((1, 1), (3, -1)):
         u, v = unit(ring[i], ring[i - 1]), unit(ring[i], ring[i + 1])
-        w = SCALE * 150 / math.hypot(u[0] + v[0], u[1] + v[1])
+        w = SCALE * 135 / math.hypot(u[0] + v[0], u[1] + v[1])
         q = (ring[i][0] - w * (u[0] + v[0]), ring[i][1] - w * (u[1] + v[1]))
         bond(c, ring[i], q)
         c.text((q[0] + 0.02, q[1] + 0.12 * s), r"$\mathrm{CH_3}$", pos="right", gap=0)
@@ -49,5 +49,5 @@ def oxalate_and_acac(c):
         atom(c, p, "O", r=0.25)
     metal(c, o, "M", 0.36)
     c.label((12.6, 3.1), "-", pos="center", tick=True, gap=0)
-    c.text((3.4, 0.6), r"\strut stiff and flat", gap=0, color="mutedtext")
-    c.text((10.1, 0.6), r"\strut both bonds to M are alike", gap=0, color="mutedtext")
+    c.text((3.4, 0.5), r"\strut stiff and flat", gap=0, color="mutedtext")
+    c.text((10.1, 0.5), r"\strut both bonds to M are alike", gap=0, color="mutedtext")

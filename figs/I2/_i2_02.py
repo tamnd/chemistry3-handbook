@@ -57,7 +57,7 @@ def put(c, mol, middle, bond=0.7, turn=0.0, flip=False, lewis=False, **kw):
 
 
 def disc(c, p, element, r=0.2, k=0.68, layer=FILL):
-    c.circle(p, r, fill=tint(HUE[element], k), color=HUE[element], width=0.8, layer=layer)
+    c.circle(p, r, fill=tint(HUE[element], k), color=None, layer=layer)
 
 
 def discs(c, d, atoms, r=0.2):

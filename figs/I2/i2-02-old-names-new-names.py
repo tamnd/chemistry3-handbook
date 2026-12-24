@@ -7,7 +7,7 @@ from chb.figlib import table as tb
 
 ROWS = ((f("Cl", "-"), "chloro", "chlorido"), (f("Br", "-"), "bromo", "bromido"), (f("CN", "-"), "cyano", "cyanido"),
         (f("OH", "-"), "hydroxo", "hydroxido"), (f("H2O"), "aquo", "aqua"), (f("NH3"), "ammine", "ammine, as before"),
-        (r"$\mathrm{NO_2^{-}}$, by its N", "nitro", r"nitrito-$\kappa$N"), (r"$\mathrm{NO_2^{-}}$, by one O", "nitrito", r"nitrito-$\kappa$O"),
+        (r"$\mathrm{NO_2^{-}}$, by its N", "nitro", r"nitrito-κN"), (r"$\mathrm{NO_2^{-}}$, by one O", "nitrito", r"nitrito-κO"),
         ("en", "ethylenediamine", "ethane-1,2-diamine"))
 
 

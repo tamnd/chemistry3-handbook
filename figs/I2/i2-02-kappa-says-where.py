@@ -18,7 +18,7 @@ def spot(p, way, r=UNIT):
             "to one oxygen atom of nitrite, then nitrogen, then the other oxygen: nitrito-kappa-O.")
 def kappa_says_where(c):
     page(c, FULL, 1.85)
-    for x0, x1, name in ((0.1, 6.65, r"nitrito-$\kappa$N"), (6.8, 13.35, r"nitrito-$\kappa$O")):
+    for x0, x1, name in ((0.1, 6.65, r"nitrito-κN"), (6.8, 13.35, r"nitrito-κO")):
         panel(c, x0, 0.15, x1, 4.55)
         c.text(((x0 + x1) / 2, 0.55), r"\strut " + name, gap=0)
     m = (1.9, 2.65)
