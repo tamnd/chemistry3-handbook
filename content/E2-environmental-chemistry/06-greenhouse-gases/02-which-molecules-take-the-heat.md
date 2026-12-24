@@ -21,7 +21,7 @@ Four ways to swing. In nitrogen and in the first swing of carbon dioxide both en
 Carbon dioxide is a good test, because it does both (@fig:ghg-co2-moves). At rest its two polar bonds cancel. Then it has three kinds of swing:
 
 | Swing | Beat, as 1/cm | Wavelength | Does the dipole change? | Takes infrared light? |
-| ------------------------ | ---: | ---: | --- | --- |
+| ------------------------------ | ------: | ---------: | ------------------------ | ---------------- |
 | both O go out, both go in | 1333 | 7.5 µm | no, both sides stay equal | no |
 | C between the O bends out of the line | 667 | 15.0 µm | yes | yes |
 | one O goes out while the other goes in | 2349 | 4.3 µm | yes | yes |
