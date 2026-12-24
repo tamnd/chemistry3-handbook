@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-04-ester-takes-two from figs/O2/o2-04-ester-takes-two.py, function ester; fig:gri-ester-takes-two -->
-<metadata id="m3-figure">{"name": "o2-04-ester-takes-two", "source": "figs/O2/o2-04-ester-takes-two.py", "function": "ester", "labels": ["fig:gri-ester-takes-two"], "sha256": "44c92b643208261fa8059c7a072c4d93509db35f85402666452a32f102f7bc0e", "kind": "mechanism", "alt": "Four drawings and the alcohol. The methyl group of the first reagent comes to the carbon atom of C=O in ethyl acetate, move A. The pair on the negative oxygen atom comes back and the ethoxide group leaves, move L. Acetone is there and takes the methyl group of a second reagent, move A. Then water gives 2-methylpropan-2-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-ester-takes-two", "source": "figs/O2/o2-04-ester-takes-two.py", "function": "ester", "labels": ["fig:gri-ester-takes-two"], "sha256": "7fbc5c71074fb9c6b2f45ddb2ddf133fa88749742688b929cd7aa26e9dff3a67", "kind": "mechanism", "alt": "Four drawings and the alcohol. The methyl group of the first reagent comes to the carbon atom of C=O in ethyl acetate, move A. The pair on the negative oxygen atom comes back and the ethoxide group leaves, move L. Acetone is there and takes the methyl group of a second reagent, move A. Then water gives 2-methylpropan-2-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

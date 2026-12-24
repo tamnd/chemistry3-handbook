@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-04-ylide-two-drawings from figs/O2/o2-04-ylide-two-drawings.py, function ylide; fig:gri-ylide -->
-<metadata id="m3-figure">{"name": "o2-04-ylide-two-drawings", "source": "figs/O2/o2-04-ylide-two-drawings.py", "function": "ylide", "labels": ["fig:gri-ylide"], "sha256": "e2f3149962f759e140268784a0325a4b8268d9ced5a916b60000c1a3ad5f0000", "kind": "structure", "alt": "Two drawings of methylidenetriphenylphosphane with a double-headed arrow between them. On the left the CH2 group has a lone pair and a minus, and phosphorus has a plus. On the right a double bond stands between them. Three rings of six carbon atoms sit on phosphorus each time."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-ylide-two-drawings", "source": "figs/O2/o2-04-ylide-two-drawings.py", "function": "ylide", "labels": ["fig:gri-ylide"], "sha256": "5ac4384a8a8234f7b10284e490dc70f5932e5fc906cb67be687f42ecdb38ae0b", "kind": "structure", "alt": "Two drawings of methylidenetriphenylphosphane with a double-headed arrow between them. On the left the CH2 group has a lone pair and a minus, and phosphorus has a plus. On the right a double bond stands between them. Three rings of six carbon atoms sit on phosphorus each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

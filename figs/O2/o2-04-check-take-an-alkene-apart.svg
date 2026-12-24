@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o2-04-check-take-an-alkene-apart from figs/O2/o2-04-check-take-an-alkene-apart.py, function check; fig:gri-check-apart -->
-<metadata id="m3-figure">{"name": "o2-04-check-take-an-alkene-apart", "source": "figs/O2/o2-04-check-take-an-alkene-apart.py", "function": "check", "labels": ["fig:gri-check-apart"], "sha256": "075d060d5543a48ec3f5bea9d85481573a05ffb7fb38966f654716fea0ee7ba5", "kind": "drawing", "alt": "Three skeletons. A is a ring of six with a double bond to a CH2 group outside. B is a chain of five carbon atoms with the double bond between the second and the third. C is a chain of six with the double bond at the end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-check-take-an-alkene-apart", "source": "figs/O2/o2-04-check-take-an-alkene-apart.py", "function": "check", "labels": ["fig:gri-check-apart"], "sha256": "538bb917db421a7961c5efc258818d7af7b9206185ae02f0910154135c9f2aa2", "kind": "drawing", "alt": "Three skeletons. A is a ring of six with a double bond to a CH2 group outside. B is a chain of five carbon atoms with the double bond between the second and the third. C is a chain of six with the double bond at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

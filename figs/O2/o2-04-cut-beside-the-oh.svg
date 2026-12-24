@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-04-cut-beside-the-oh from figs/O2/o2-04-cut-beside-the-oh.py, function cuts; fig:gri-cut-beside -->
-<metadata id="m3-figure">{"name": "o2-04-cut-beside-the-oh", "source": "figs/O2/o2-04-cut-beside-the-oh.py", "function": "cuts", "labels": ["fig:gri-cut-beside"], "sha256": "86891fa17a502db4623401db19207586360452b699b9d61d665f06dba0b353cc", "kind": "drawing", "alt": "Left the skeleton of pentan-2-ol with the hydrogen atom on the carbon atom that has OH. Three dotted lines with the numbers 1, 2 and 3 cut its bonds to the methyl group, to the chain of three carbon atoms, and to the hydrogen atom. Right three lines, each after an open double arrow. 1: butanal and the methyl reagent. 2: ethanal and the propyl reagent. 3: pentan-2-one and a hydride."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-cut-beside-the-oh", "source": "figs/O2/o2-04-cut-beside-the-oh.py", "function": "cuts", "labels": ["fig:gri-cut-beside"], "sha256": "986b6d2df113b75a7a99cf9fcd73fa3b1da772598b6817743d0901a9d9a88d29", "kind": "drawing", "alt": "Left the skeleton of pentan-2-ol with the hydrogen atom on the carbon atom that has OH. Three dotted lines with the numbers 1, 2 and 3 cut its bonds to the methyl group, to the chain of three carbon atoms, and to the hydrogen atom. Right three lines, each after an open double arrow. 1: butanal and the methyl reagent. 2: ethanal and the propyl reagent. 3: pentan-2-one and a hydride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

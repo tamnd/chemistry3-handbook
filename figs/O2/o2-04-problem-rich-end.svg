@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o2-04-problem-rich-end from figs/O2/o2-04-problem-rich-end.py, function rich; fig:gri-problem-rich -->
-<metadata id="m3-figure">{"name": "o2-04-problem-rich-end", "source": "figs/O2/o2-04-problem-rich-end.py", "function": "rich", "labels": ["fig:gri-problem-rich"], "sha256": "3534f65f1c6e718b57233a5d4e2b92579fa074cf976ae34b98f6c3be79a77d8e", "kind": "structure", "alt": "Six drawings with a ring round one atom. A: carbon in CH3MgBr. B: a hydrogen atom in the ion BH4 minus. C: the carbon atom of CH2 beside a phosphorus atom with a plus. D: carbon in CH3Br. E: a hydrogen atom in the ion H3O plus. F: the middle carbon atom of acetone."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-problem-rich-end", "source": "figs/O2/o2-04-problem-rich-end.py", "function": "rich", "labels": ["fig:gri-problem-rich"], "sha256": "e34536524598c12b72b5167fbcd27b9a50350c49f049afac0e163f5f370215f6", "kind": "structure", "alt": "Six drawings with a ring round one atom. A: carbon in CH3MgBr. B: a hydrogen atom in the ion BH4 minus. C: the carbon atom of CH2 beside a phosphorus atom with a plus. D: carbon in CH3Br. E: a hydrogen atom in the ion H3O plus. F: the middle carbon atom of acetone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,7 +68,7 @@
 </defs>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 48.59 -40.88 L 58.96 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 74.35 -40.88 L 83.34 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
-<path fill="none" stroke-width="1.395" stroke="#86198f" stroke-miterlimit="10" d="M 57.32 -40.88 C 57.32 -33.52 51.35 -27.55 44 -27.55 C 36.64 -27.55 30.67 -33.52 30.67 -40.88 C 30.67 -48.23 36.64 -54.2 44 -54.2 C 51.35 -54.2 57.32 -48.23 57.32 -40.88 Z M 57.32 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
+<path fill="none" stroke-width="1.395" stroke="#86198f" stroke-miterlimit="10" d="M 51.08 -40.88 C 51.08 -34.3 45.75 -28.97 39.18 -28.97 C 32.6 -28.97 27.27 -34.3 27.27 -40.88 C 27.27 -47.45 32.6 -52.78 39.18 -52.78 C 45.75 -52.78 51.08 -47.45 51.08 -40.88 Z M 51.08 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 184.54 -40.88 L 172.07 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 197.01 -40.88 L 209.48 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 190.78 -34.64 L 190.78 -22.17 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
@@ -79,7 +79,7 @@
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 294.75 -33.22 C 294.75 -32.78 294.39 -32.43 293.96 -32.43 C 293.52 -32.43 293.16 -32.78 293.16 -33.22 C 293.16 -33.66 293.52 -34.01 293.96 -34.01 C 294.39 -34.01 294.75 -33.66 294.75 -33.22 Z M 294.75 -33.22 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.395" stroke="#86198f" stroke-miterlimit="10" d="M 309.55 -40.88 C 309.55 -33.52 303.58 -27.55 296.23 -27.55 C 288.87 -27.55 282.9 -33.52 282.9 -40.88 C 282.9 -48.23 288.87 -54.2 296.23 -54.2 C 303.58 -54.2 309.55 -48.23 309.55 -40.88 Z M 309.55 -40.88 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 57.8 -125.92 L 74.13 -125.92 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
-<path fill="none" stroke-width="1.395" stroke="#86198f" stroke-miterlimit="10" d="M 66.53 -125.92 C 66.53 -118.56 60.57 -112.59 53.21 -112.59 C 45.85 -112.59 39.88 -118.56 39.88 -125.92 C 39.88 -133.28 45.85 -139.24 53.21 -139.24 C 60.57 -139.24 66.53 -133.28 66.53 -125.92 Z M 66.53 -125.92 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
+<path fill="none" stroke-width="1.395" stroke="#86198f" stroke-miterlimit="10" d="M 60.29 -125.92 C 60.29 -119.34 54.96 -114.01 48.39 -114.01 C 41.81 -114.01 36.48 -119.34 36.48 -125.92 C 36.48 -132.49 41.81 -137.82 48.39 -137.82 C 54.96 -137.82 60.29 -132.49 60.29 -125.92 Z M 60.29 -125.92 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 185.07 -128.47 L 173.82 -133.51 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 196.47 -128.47 L 207.73 -133.51 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 190.78 -119.68 L 190.78 -107.49 " transform="matrix(0.998, 0, 0, -0.998, 2.732, 2.556)"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o2-04-hydride-adds from figs/O2/o2-04-hydride-adds.py, function hydride_adds; fig:gri-hydride-adds -->
-<metadata id="m3-figure">{"name": "o2-04-hydride-adds", "source": "figs/O2/o2-04-hydride-adds.py", "function": "hydride_adds", "labels": ["fig:gri-hydride-adds"], "sha256": "eb8a38d2702dc7de0e3f319f716397700426e345bf36e7ac66080ff9fa90890d", "kind": "mechanism", "alt": "The tetrahydroborate ion and acetone. One arrow goes from a bond between boron and hydrogen to the carbon atom of C=O, and one from the second bond of C=O to oxygen. After move A the hydrogen atom sits on carbon, the oxygen atom is negative, and BH3 stays."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-hydride-adds", "source": "figs/O2/o2-04-hydride-adds.py", "function": "hydride_adds", "labels": ["fig:gri-hydride-adds"], "sha256": "514948e76a88156f65691981962726464b8d018d4b77116c8b28a75a38ad30d5", "kind": "mechanism", "alt": "The tetrahydroborate ion and acetone. One arrow goes from a bond between boron and hydrogen to the carbon atom of C=O, and one from the second bond of C=O to oxygen. After move A the hydrogen atom sits on carbon, the oxygen atom is negative, and BH3 stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

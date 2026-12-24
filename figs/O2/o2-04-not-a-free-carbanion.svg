@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o2-04-not-a-free-carbanion from figs/O2/o2-04-not-a-free-carbanion.py, function three_drawings; fig:gri-not-free -->
-<metadata id="m3-figure">{"name": "o2-04-not-a-free-carbanion", "source": "figs/O2/o2-04-not-a-free-carbanion.py", "function": "three_drawings", "labels": ["fig:gri-not-free"], "sha256": "6eac706833c8dfe18b2af615a4c30631a70e1b0b742f5d0c4d3d32433cd0b82f", "kind": "drawing", "alt": "Three fields. Left, the short form: CH3 with a lone pair and a minus, Mg with two plus, and Br with a minus, each apart. In the middle CH3, Mg and Br in one row with two bonds. Right the magnesium atom has four neighbours: CH3, Br, and the oxygen atoms of two ether molecules, joined by dashed lines."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-not-a-free-carbanion", "source": "figs/O2/o2-04-not-a-free-carbanion.py", "function": "three_drawings", "labels": ["fig:gri-not-free"], "sha256": "d18ae0d358a940a07e74e7d9b7ea78dd37e5f7c802561cb0f0d546ef5c714631", "kind": "drawing", "alt": "Three fields. Left, the short form: CH3 with a lone pair and a minus, Mg with two plus, and Br with a minus, each apart. In the middle CH3, Mg and Br in one row with two bonds. Right the magnesium atom has four neighbours: CH3, Br, and the oxygen atoms of two ether molecules, joined by dashed lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

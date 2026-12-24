@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure o2-04-three-kinds-of-alcohol from figs/O2/o2-04-three-kinds-of-alcohol.py, function three_kinds; fig:gri-three-kinds -->
-<metadata id="m3-figure">{"name": "o2-04-three-kinds-of-alcohol", "source": "figs/O2/o2-04-three-kinds-of-alcohol.py", "function": "three_kinds", "labels": ["fig:gri-three-kinds"], "sha256": "caa9e63493bf63e05775c9e717abe7f07221a014d5d8b8b0a26b6e8b22134d41", "kind": "structure", "alt": "Three lines. In each one the skeleton of propylmagnesium bromide stands at the left, then a partner, then an arrow with the words: then water. Methanal gives butan-1-ol, a primary alcohol. Ethanal gives pentan-2-ol, a secondary alcohol. Acetone gives 2-methylpentan-2-ol, a tertiary alcohol. The new bond is thick, and the carbon atom with OH has a pale spot."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-three-kinds-of-alcohol", "source": "figs/O2/o2-04-three-kinds-of-alcohol.py", "function": "three_kinds", "labels": ["fig:gri-three-kinds"], "sha256": "0bdcc56e94fce5956bdbe5e30161a23fe0e9e4fd49c842ea0ff8192a8a1259ba", "kind": "structure", "alt": "Three lines. In each one the skeleton of propylmagnesium bromide stands at the left, then a partner, then an arrow with the words: then water. Methanal gives butan-1-ol, a primary alcohol. Ethanal gives pentan-2-ol, a secondary alcohol. Acetone gives 2-methylpentan-2-ol, a tertiary alcohol. The new bond is thick, and the carbon atom with OH has a pale spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

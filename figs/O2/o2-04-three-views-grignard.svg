@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o2-04-three-views-grignard from figs/O2/o2-04-three-views-grignard.py, function three_views; fig:gri-three-views -->
-<metadata id="m3-figure">{"name": "o2-04-three-views-grignard", "source": "figs/O2/o2-04-three-views-grignard.py", "function": "three_views", "labels": ["fig:gri-three-views"], "sha256": "e36aeeb712f7c16dd661365900b39fc257270f4223c41a9e3a0d15bb89566cb4", "kind": "three-views", "alt": "Three views of a carbon-magnesium reagent. What you see: a closed flask with a grey, cloudy liquid. What the particles do: a magnesium atom in the middle with four neighbours, a CH3 group, bromine, and the oxygen atoms of two ether molecules. What the symbols say: CH3MgBr."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-three-views-grignard", "source": "figs/O2/o2-04-three-views-grignard.py", "function": "three_views", "labels": ["fig:gri-three-views"], "sha256": "f06216aa438faabdb21dfeefb2f0088e7071c8ca8a61b56578f62b657c5125eb", "kind": "three-views", "alt": "Three views of a carbon-magnesium reagent. What you see: a closed flask with a grey, cloudy liquid. What the particles do: a magnesium atom in the middle with four neighbours, a CH3 group, bromine, and the oxygen atoms of two ether molecules. What the symbols say: CH3MgBr."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

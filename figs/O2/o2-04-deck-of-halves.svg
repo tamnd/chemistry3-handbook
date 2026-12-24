@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-04-deck-of-halves from figs/O2/o2-04-deck-of-halves.py, function deck; fig:gri-deck -->
-<metadata id="m3-figure">{"name": "o2-04-deck-of-halves", "source": "figs/O2/o2-04-deck-of-halves.py", "function": "deck", "labels": ["fig:gri-deck"], "sha256": "66a13424c82c79ce4aef0d538f80806652ca01ed2e908d409776aaaf4b2628d7", "kind": "drawing", "alt": "Twelve cards. Five givers in the upper row: the reagents with a methyl, a propyl and a pentyl group, a mild hydride, and a reagent with its own OH group and a question mark. Seven partners below: methanal, ethanal, butanal, hexanal, acetone, nonan-4-one, and 4-hydroxybutan-2-one with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-deck-of-halves", "source": "figs/O2/o2-04-deck-of-halves.py", "function": "deck", "labels": ["fig:gri-deck"], "sha256": "efaefb61f8b91c5720c1f554b2d0111bfa7ee401a2cac03afb7929aa346a392b", "kind": "drawing", "alt": "Twelve cards. Five givers in the upper row: the reagents with a methyl, a propyl and a pentyl group, a mild hydride, and a reagent with its own OH group and a question mark. Seven partners below: methanal, ethanal, butanal, hexanal, acetone, nonan-4-one, and 4-hydroxybutan-2-one with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

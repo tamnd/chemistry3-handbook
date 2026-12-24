@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-04-alkene-in-one-place from figs/O2/o2-04-alkene-in-one-place.py, function places; fig:gri-one-place -->
-<metadata id="m3-figure">{"name": "o2-04-alkene-in-one-place", "source": "figs/O2/o2-04-alkene-in-one-place.py", "function": "places", "labels": ["fig:gri-one-place"], "sha256": "b215ae9013062f8b5e2bbc7bed91dfd7e28efc27907e1d16b7baaca7b632549e", "kind": "structure", "alt": "Two rows. Above, 1-methylcyclohexan-1-ol loses water and gives mostly 1-methylcyclohexene, with the double bond in the ring, and little methylidenecyclohexane. Below, cyclohexanone and the ylide give only methylidenecyclohexane, with the double bond where the oxygen atom was, and triphenylphosphine oxide."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-alkene-in-one-place", "source": "figs/O2/o2-04-alkene-in-one-place.py", "function": "places", "labels": ["fig:gri-one-place"], "sha256": "0fa384a87255ce19212856b66dfbeac5088b5e76ae3028bbbfb62eaa8131fdb4", "kind": "structure", "alt": "Two rows. Above, 1-methylcyclohexan-1-ol loses water and gives mostly 1-methylcyclohexene, with the double bond in the ring, and little methylidenecyclohexane. Below, cyclohexanone and the ylide give only methylidenecyclohexane, with the double bond where the oxygen atom was, and triphenylphosphine oxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

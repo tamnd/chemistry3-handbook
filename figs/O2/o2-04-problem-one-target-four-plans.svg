@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-04-problem-one-target-four-plans from figs/O2/o2-04-problem-one-target-four-plans.py, function plans; fig:gri-four-plans -->
-<metadata id="m3-figure">{"name": "o2-04-problem-one-target-four-plans", "source": "figs/O2/o2-04-problem-one-target-four-plans.py", "function": "plans", "labels": ["fig:gri-four-plans"], "sha256": "0c6f9333806c72fdd701e6d9aa7b2e0eb5d70eaa7171270d1e5b89c30eaab91d", "kind": "drawing", "alt": "At the top the target 3-methylhexan-3-ol. Below four plans. A: butan-2-one and the propyl reagent. B: pentan-2-one and the methyl reagent. C: ethyl acetate and two parts of the propyl reagent. D: butan-2-one and the propyl reagent, with ethanol as the liquid."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-problem-one-target-four-plans", "source": "figs/O2/o2-04-problem-one-target-four-plans.py", "function": "plans", "labels": ["fig:gri-four-plans"], "sha256": "abb28f7b1bf78f6d2b26442c79655502eb2d74f6b5f50e2ca491d923585a2d97", "kind": "drawing", "alt": "At the top the target 3-methylhexan-3-ol. Below four plans. A: butan-2-one and the propyl reagent. B: pentan-2-one and the methyl reagent. C: ethyl acetate and two parts of the propyl reagent. D: butan-2-one and the propyl reagent, with ethanol as the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

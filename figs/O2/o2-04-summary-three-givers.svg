@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-04-summary-three-givers from figs/O2/o2-04-summary-three-givers.py, function summary; fig:gri-summary -->
-<metadata id="m3-figure">{"name": "o2-04-summary-three-givers", "source": "figs/O2/o2-04-summary-three-givers.py", "function": "summary", "labels": ["fig:gri-summary"], "sha256": "46243ae09074d4ea8d35406b4a49eaf63d80e21e0f5550b74a0deeffb0cbcde6", "kind": "drawing", "alt": "Three rows, each with acetone in the middle. A reagent with a propyl group on magnesium gives 2-methylpentan-2-ol after move A and water. A hydride gives propan-2-ol after move A and water. An ylide with a CHCH3 group gives 2-methylbut-2-ene: the oxygen atom goes with phosphorus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-summary-three-givers", "source": "figs/O2/o2-04-summary-three-givers.py", "function": "summary", "labels": ["fig:gri-summary"], "sha256": "0c97cafce4ca9e45fb221aa85614cb1b94ab27e789ebf3ece49476dc6d97ad6b", "kind": "drawing", "alt": "Three rows, each with acetone in the middle. A reagent with a propyl group on magnesium gives 2-methylpentan-2-ol after move A and water. A hydride gives propan-2-ol after move A and water. An ylide with a CHCH3 group gives 2-methylbut-2-ene: the oxygen atom goes with phosphorus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

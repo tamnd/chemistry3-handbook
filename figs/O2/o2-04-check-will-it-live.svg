@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-04-check-will-it-live from figs/O2/o2-04-check-will-it-live.py, function check; fig:gri-check-live -->
-<metadata id="m3-figure">{"name": "o2-04-check-will-it-live", "source": "figs/O2/o2-04-check-will-it-live.py", "function": "check", "labels": ["fig:gri-check-live"], "sha256": "9c1f4e617b669b59b28f8b41bee63cad93c3bf9e5761f5b8a0b870980c03e22b", "kind": "drawing", "alt": "Four skeletons with bromine at one end. A has an ether oxygen atom with a methyl group near the other end. B has an OH group. C has a ketone near the other end. D has a COOH group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-check-will-it-live", "source": "figs/O2/o2-04-check-will-it-live.py", "function": "check", "labels": ["fig:gri-check-live"], "sha256": "411a90c07f0c7129efe19a3c486b81f242c6c6dca8fb3b527eb25f85aec798fa", "kind": "drawing", "alt": "Four skeletons with bromine at one end. A has an ether oxygen atom with a methyl group near the other end. B has an OH group. C has a ketone near the other end. D has a COOH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

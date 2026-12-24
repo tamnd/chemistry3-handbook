@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-04-answer-one-target-four-plans from figs/O2/o2-04-answer-one-target-four-plans.py, function answer; fig:gri-answer-plans -->
-<metadata id="m3-figure">{"name": "o2-04-answer-one-target-four-plans", "source": "figs/O2/o2-04-answer-one-target-four-plans.py", "function": "answer", "labels": ["fig:gri-answer-plans"], "sha256": "cf072f55f11b21fc26cb8300493b779e3d2bb531891120a205172abb92bd82ec", "kind": "drawing", "alt": "Four products. A gives the target 3-methylhexan-3-ol, with the bond to the propyl group thick, and has a hook. B gives 2-methylpentan-2-ol, C gives 4-methylheptan-4-ol, and D gives propane. These three have a cross."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-answer-one-target-four-plans", "source": "figs/O2/o2-04-answer-one-target-four-plans.py", "function": "answer", "labels": ["fig:gri-answer-plans"], "sha256": "216a3716a098533986ee9f8e993cb60d169ecbae0f5993fb6bee58e2aefa8757", "kind": "drawing", "alt": "Four products. A gives the target 3-methylhexan-3-ol, with the bond to the propyl group thick, and has a hook. B gives 2-methylpentan-2-ol, C gives 4-methylheptan-4-ol, and D gives propane. These three have a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

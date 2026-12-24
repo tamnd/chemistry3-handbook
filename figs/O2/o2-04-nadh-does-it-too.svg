@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.91pt" viewBox="0 0 386.72 246.91">
 <!-- figure o2-04-nadh-does-it-too from figs/O2/o2-04-nadh-does-it-too.py, function nadh; fig:gri-nadh -->
-<metadata id="m3-figure">{"name": "o2-04-nadh-does-it-too", "source": "figs/O2/o2-04-nadh-does-it-too.py", "function": "nadh", "labels": ["fig:gri-nadh"], "sha256": "8a6d7110ea603a37304196b038badb4dc11e9b21511a56c481c92211f7332904", "kind": "mechanism", "alt": "The ring of NADH with R on its nitrogen atom, pyruvate, and a ring with nitrogen that belongs to the enzyme. Five arrows: the pair of nitrogen comes into the ring, the double bond moves, the pair of a C-H bond goes with hydrogen to the middle carbon atom of pyruvate, the pair of C=O takes a proton from the ring of the enzyme, and the pair of that N-H bond stays on nitrogen. Below, the flat ring NAD plus and lactate."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-nadh-does-it-too", "source": "figs/O2/o2-04-nadh-does-it-too.py", "function": "nadh", "labels": ["fig:gri-nadh"], "sha256": "b99620551397b5eac14f3e6d2619cc1c4836bf51eb06464b780a47dbf65065e4", "kind": "mechanism", "alt": "The ring of NADH with R on its nitrogen atom, pyruvate, and a ring with nitrogen that belongs to the enzyme. Five arrows: the pair of nitrogen comes into the ring, the double bond moves, the pair of a C-H bond goes with hydrogen to the middle carbon atom of pyruvate, the pair of C=O takes a proton from the ring of the enzyme, and the pair of that N-H bond stays on nitrogen. Below, the flat ring NAD plus and lactate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

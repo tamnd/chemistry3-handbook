@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o2-04-mild-and-strong from figs/O2/o2-04-mild-and-strong.py, function table; fig:gri-mild-strong -->
-<metadata id="m3-figure">{"name": "o2-04-mild-and-strong", "source": "figs/O2/o2-04-mild-and-strong.py", "function": "table", "labels": ["fig:gri-mild-strong"], "sha256": "491185885bd7f04f7e67eb212cca13c31ab1f45115ec66f11048e49eed76fe4d", "kind": "drawing", "alt": "A table with two rows and five columns. The mild hydride with boron has full circles at aldehyde and ketone, a half circle at ester, and open circles at acid and amide. The strong hydride with aluminium has five full circles. An arrow under the table goes from poor and easy on the left to less poor and slow on the right."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-mild-and-strong", "source": "figs/O2/o2-04-mild-and-strong.py", "function": "table", "labels": ["fig:gri-mild-strong"], "sha256": "187a363823b1bb5648421ed789dd04ed20e10eb6266e782bf7ebae7d224c1d43", "kind": "drawing", "alt": "A table with two rows and five columns. The mild hydride with boron has full circles at aldehyde and ketone, a half circle at ester, and open circles at acid and amide. The strong hydride with aluminium has five full circles. An arrow under the table goes from poor and easy on the left to less poor and slow on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

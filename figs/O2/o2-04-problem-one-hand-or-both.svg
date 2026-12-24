@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure o2-04-problem-one-hand-or-both from figs/O2/o2-04-problem-one-hand-or-both.py, function hands; fig:gri-problem-hands -->
-<metadata id="m3-figure">{"name": "o2-04-problem-one-hand-or-both", "source": "figs/O2/o2-04-problem-one-hand-or-both.py", "function": "hands", "labels": ["fig:gri-problem-hands"], "sha256": "32267ec2c364ff37062d7d888ceeac474322d1c2c9a5615adfeaaff91bac8f61", "kind": "drawing", "alt": "Three flat molecules, each on a leaning plate, with the oxygen atom at the right, one group at the back left and one at the front left. First acetone with two CH3 groups. Then butan-2-one with C2H5 behind and CH3 in front. Last pentan-3-one with two C2H5 groups. A hydride stands above and one below each plate, with an arrow to the carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-problem-one-hand-or-both", "source": "figs/O2/o2-04-problem-one-hand-or-both.py", "function": "hands", "labels": ["fig:gri-problem-hands"], "sha256": "98d476d4a188788c47816e3d60882a33e8fc6fda4a7b1dee0d0647e3b122e3af", "kind": "drawing", "alt": "Three flat molecules, each on a leaning plate, with the oxygen atom at the right, one group at the back left and one at the front left. First acetone with two CH3 groups. Then butan-2-one with C2H5 behind and CH3 in front. Last pentan-3-one with two C2H5 groups. A hydride stands above and one below each plate, with an arrow to the carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

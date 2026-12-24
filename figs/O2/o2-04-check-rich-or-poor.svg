@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.09pt" height="72.07pt" viewBox="0 0 343.09 72.07">
 <!-- figure o2-04-check-rich-or-poor from figs/O2/o2-04-check-rich-or-poor.py, function check; fig:gri-check-rich -->
-<metadata id="m3-figure">{"name": "o2-04-check-rich-or-poor", "source": "figs/O2/o2-04-check-rich-or-poor.py", "function": "check", "labels": ["fig:gri-check-rich"], "sha256": "98b90638b5d76f510cf43c6d1488eea03cbd112ba23023131d57e53bcd9d3f28", "kind": "drawing", "alt": "Five bonds with the electronegativity under each atom. A: carbon 2.55 and fluorine 3.98. B: carbon and zinc 1.65. C: carbon and nitrogen 3.04. D: carbon and lithium 0.98. E: carbon and sulfur 2.58."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-check-rich-or-poor", "source": "figs/O2/o2-04-check-rich-or-poor.py", "function": "check", "labels": ["fig:gri-check-rich"], "sha256": "0ef3bf5fcf55a0e36f82bf084b24521851db5e35526abbdc553f306808fde79b", "kind": "drawing", "alt": "Five bonds with the electronegativity under each atom. A: carbon 2.55 and fluorine 3.98. B: carbon and zinc 1.65. C: carbon and nitrogen 3.04. D: carbon and lithium 0.98. E: carbon and sulfur 2.58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

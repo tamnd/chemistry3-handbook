@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o2-04-groups-it-cannot-meet from figs/O2/o2-04-groups-it-cannot-meet.py, function groups; fig:gri-cannot-meet -->
-<metadata id="m3-figure">{"name": "o2-04-groups-it-cannot-meet", "source": "figs/O2/o2-04-groups-it-cannot-meet.py", "function": "groups", "labels": ["fig:gri-cannot-meet"], "sha256": "e2edf33f61e91a31e74e4a2864c154a581fdbe6e41caf9e688ff7609b3d25e66", "kind": "drawing", "alt": "Three fields. Upper left, groups that give a proton: ROH, R2NH and RCOOH. Lower left, groups that take the pair: aldehyde, ketone and ester. On the right, groups that it leaves in peace: an ether, C=C, and an acetal."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-groups-it-cannot-meet", "source": "figs/O2/o2-04-groups-it-cannot-meet.py", "function": "groups", "labels": ["fig:gri-cannot-meet"], "sha256": "fe385a895bcb7b0932770330d32b37913db689c2f53d2f4321a7b4042495bee0", "kind": "drawing", "alt": "Three fields. Upper left, groups that give a proton: ROH, R2NH and RCOOH. Lower left, groups that take the pair: aldehyde, ketone and ester. On the right, groups that it leaves in peace: an ether, C=C, and an acetal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

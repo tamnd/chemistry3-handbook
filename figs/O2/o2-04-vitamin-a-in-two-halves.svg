@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-04-vitamin-a-in-two-halves from figs/O2/o2-04-vitamin-a-in-two-halves.py, function vitamin; fig:gri-vitamin -->
-<metadata id="m3-figure">{"name": "o2-04-vitamin-a-in-two-halves", "source": "figs/O2/o2-04-vitamin-a-in-two-halves.py", "function": "vitamin", "labels": ["fig:gri-vitamin"], "sha256": "71ece830370bcf835f9347a67b7836904685f00eba207bc39da498f67a7dd071", "kind": "story", "alt": "The skeleton of vitamin A: a ring of six on the left and a long chain with four double bonds in a row and an OH group at the right end. A dotted line cuts the second double bond of the chain. The left half has a pale colour with the words 15 carbon atoms, ylide, and the right half another with the words 5 carbon atoms, aldehyde."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-vitamin-a-in-two-halves", "source": "figs/O2/o2-04-vitamin-a-in-two-halves.py", "function": "vitamin", "labels": ["fig:gri-vitamin"], "sha256": "a9b6e7d1f87d3230a99f35cb44a41f22d4db66142ed445a88ef44617396c27fe", "kind": "story", "alt": "The skeleton of vitamin A: a ring of six on the left and a long chain with four double bonds in a row and an OH group at the right end. A dotted line cuts the second double bond of the chain. The left half has a pale colour with the words 15 carbon atoms, ylide, and the right half another with the words 5 carbon atoms, aldehyde."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
