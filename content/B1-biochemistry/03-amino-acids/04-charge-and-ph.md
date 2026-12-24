@@ -65,6 +65,18 @@ Somewhere on its way from plus to minus the curve crosses zero. This point has a
 The **isoelectric point** pI of a molecule is the pH at which its mean charge is zero. Below its pI the molecule is positive, and above its pI it is negative.
 :::
 
+Can a molecule have two such points? It cannot, and the shape of the shares shows why.
+
+::: derivation der:ami-one-point (At most one point of zero charge)
+Raise the pH by a small step. The share $1/(1 + 10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}})$ of each plus group gets smaller, because the power of ten below the line grows. The share $1/(1 + 10^{\mathrm{p}K_\mathrm{a} - \mathrm{pH}})$ of each minus group gets larger, and it counts with a minus sign.
+
+So each group lowers $z$, and the sum falls at every step as long as there is at least one group. A curve that always falls has each height at most once. The height zero is one of them.
+
+A chain has an amino end and an acid end. At a low pH its charge is above zero and at a high pH it is below zero, so its curve does cross, and it crosses once.
+:::
+
+A molecule with only plus groups, or only minus groups, has no isoelectric point. Its curve comes near zero and never reaches it.
+
 For an amino acid with two groups you do not need the curve.
 
 ::: theorem thm:ami-pi-two (The mean of two values) {lean="none: two lines of algebra, given here"}
