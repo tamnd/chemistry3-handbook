@@ -1,0 +1,11 @@
+key: wikipediatppo2026
+type: web
+title: "Triphenylphosphine oxide"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Triphenylphosphine_oxide
+accessed: 2026-12-24
+open: true
+note: "Read for the length of the bond between phosphorus and oxygen, and for the oxide as a waste product."
+uses:
+  O2/04: "The bond of 1.48 ångström, and the waste."
