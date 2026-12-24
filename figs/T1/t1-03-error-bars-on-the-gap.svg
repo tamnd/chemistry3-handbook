@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t1-03-error-bars-on-the-gap from figs/T1/t1-03-error-bars-on-the-gap.py, function way; fig:mbl-error-bars-on-the-gap -->
-<metadata id="m3-figure">{"name": "t1-03-error-bars-on-the-gap", "source": "figs/T1/t1-03-error-bars-on-the-gap.py", "function": "way", "labels": ["fig:mbl-error-bars-on-the-gap"], "sha256": "b50ed2bb2997b67743aaf62609b050d8976e6ff89aa543039ff2d2fac4398355", "kind": "graph", "alt": "A graph of the gap in kilograms for three days, with a grey line at zero. Monday: 8, with a bar from minus 6 to 22, which crosses the zero line. Tuesday: 38, with a bar from 24 to 52, far above the zero line. Wednesday: minus 5, with a bar from minus 19 to 9, which crosses it."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-error-bars-on-the-gap", "source": "figs/T1/t1-03-error-bars-on-the-gap.py", "function": "way", "labels": ["fig:mbl-error-bars-on-the-gap"], "sha256": "d9de80b7af02952aca16f1cdc4dbd082b215331b5ddcd58c40a06180410aeaa1", "kind": "graph", "alt": "A graph of the gap in kilograms for three days, with a grey line at zero. Monday: 8, with a bar from minus 6 to 22, which crosses the zero line. Tuesday: 38, with a bar from 24 to 52, far above the zero line. Wednesday: minus 5, with a bar from minus 19 to 9, which crosses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

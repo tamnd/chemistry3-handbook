@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t1-03-count-by-hand from figs/T1/t1-03-count-by-hand.py, function way; fig:mbl-count-by-hand -->
-<metadata id="m3-figure">{"name": "t1-03-count-by-hand", "source": "figs/T1/t1-03-count-by-hand.py", "function": "way", "labels": ["fig:mbl-count-by-hand"], "sha256": "93fbdd67df561bab5b45b943c1e532b4d000490adc09772b5e518b49d22d653a", "kind": "drawing", "alt": "The evaporator with three streams and a ring for each number. Juice: two filled rings, 1000 kg and 15 percent sugar. Syrup: an empty ring for how much, and a filled ring for 65 percent sugar. Steam: one empty ring for how much. A card at the bottom says: 5 rings, 3 filled, 2 empty, and 2 empty minus 2 balances is 0."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-count-by-hand", "source": "figs/T1/t1-03-count-by-hand.py", "function": "way", "labels": ["fig:mbl-count-by-hand"], "sha256": "4406958089602849a3acf3420c159b394b41a71f4a35936921e144bde70bc8b3", "kind": "drawing", "alt": "The evaporator with three streams and a ring for each number. Juice: two filled rings, 1000 kg and 15 percent sugar. Syrup: an empty ring for how much, and a filled ring for 65 percent sugar. Steam: one empty ring for how much. A card at the bottom says: 5 rings, 3 filled, 2 empty, and 2 empty minus 2 balances is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure t1-03-gap-in-the-table from figs/T1/t1-03-gap-in-the-table.py, function way; fig:mbl-gap-in-the-table -->
-<metadata id="m3-figure">{"name": "t1-03-gap-in-the-table", "source": "figs/T1/t1-03-gap-in-the-table.py", "function": "way", "labels": ["fig:mbl-gap-in-the-table"], "sha256": "0a53c00654b95c16d453445587edde3015d17b1de848b24479f8323305b0aab7", "kind": "drawing", "alt": "A tank with a dotted line round it. An arrow with 1000 kg goes in, and an arrow with 962 kg goes out. Three places have a question: 1, two levels in the tank, one from the morning and a higher one from the evening, with the word stored. 2, a grey dashed arrow with a question mark that leaves the tank below, a missing arrow. 3, a round meter on the arrow out, a wrong number."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-gap-in-the-table", "source": "figs/T1/t1-03-gap-in-the-table.py", "function": "way", "labels": ["fig:mbl-gap-in-the-table"], "sha256": "499d1139935552ffa8a2249e0545e296bf55c9b895d3d9474f2b80c20273a636", "kind": "drawing", "alt": "A tank with a dotted line round it. An arrow with 1000 kg goes in, and an arrow with 962 kg goes out. Three places have a question: 1, two levels in the tank, one from the morning and a higher one from the evening, with the word stored. 2, a grey dashed arrow with a question mark that leaves the tank below, a missing arrow. 3, a round meter on the arrow out, a wrong number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

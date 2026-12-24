@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure t1-03-lab-bread-on-the-balance from figs/T1/t1-03-lab-bread-on-the-balance.py, function way; fig:mbl-lab-bread-on-the-balance -->
-<metadata id="m3-figure">{"name": "t1-03-lab-bread-on-the-balance", "source": "figs/T1/t1-03-lab-bread-on-the-balance.py", "function": "way", "labels": ["fig:mbl-lab-bread-on-the-balance"], "sha256": "853d4c213ad848f41ef5e9a0024630f594f93156f48aa91e9a00bb6520eb6d44", "kind": "drawing", "alt": "Left: a slice of bread on a flat plate on a small scale. A dotted line goes round the slice, and an arrow marked water crosses it upwards. Right: the same kind of slice in a box with its lid on, on the scale. A dotted line goes round the box, and no arrow crosses it."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-lab-bread-on-the-balance", "source": "figs/T1/t1-03-lab-bread-on-the-balance.py", "function": "way", "labels": ["fig:mbl-lab-bread-on-the-balance"], "sha256": "fc1076fb6f02b4a06df706c87318480e4457ae4139a975c7cde8cd8c6877cfd6", "kind": "drawing", "alt": "Left: a slice of bread on a flat plate on a small scale. A dotted line goes round the slice, and an arrow marked water crosses it upwards. Right: the same kind of slice in a box with its lid on, on the scale. A dotted line goes round the box, and no arrow crosses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

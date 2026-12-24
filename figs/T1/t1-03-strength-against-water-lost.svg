@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t1-03-strength-against-water-lost from figs/T1/t1-03-strength-against-water-lost.py, function way; fig:mbl-strength-against-water-lost -->
-<metadata id="m3-figure">{"name": "t1-03-strength-against-water-lost", "source": "figs/T1/t1-03-strength-against-water-lost.py", "function": "way", "labels": ["fig:mbl-strength-against-water-lost"], "sha256": "ca0b542adc57dcc647211fd62da4a265c955bd1c2b74eb7caddea8f91a1dbe99", "kind": "graph", "alt": "A curve of the percentage of sugar against the water that has left, for 1000 kilograms of juice. It starts at 15 percent, is still at 16.7 after 100 kilograms and at 30 after 500, then bends up: 50 at 700 and 65 at 769. A dashed end goes on to 100 percent at 850 kilograms, where no water is left."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-strength-against-water-lost", "source": "figs/T1/t1-03-strength-against-water-lost.py", "function": "way", "labels": ["fig:mbl-strength-against-water-lost"], "sha256": "5ad079d0d54c4e4c0355d7834889581e4e88410d379bc01f25390fd5dcff296a", "kind": "graph", "alt": "A curve of the percentage of sugar against the water that has left, for 1000 kilograms of juice. It starts at 15 percent, is still at 16.7 after 100 kilograms and at 30 after 500, then bends up: 50 at 700 and 65 at 769. A dashed end goes on to 100 percent at 850 kilograms, where no water is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

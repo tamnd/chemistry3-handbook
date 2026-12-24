@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t1-03-purse from figs/T1/t1-03-purse.py, function way; fig:mbl-purse -->
-<metadata id="m3-figure">{"name": "t1-03-purse", "source": "figs/T1/t1-03-purse.py", "function": "way", "labels": ["fig:mbl-purse"], "sha256": "16b3df8f52646e794bbde069fda5ccf3e252a5942ec72f8d00bfebd32f5a8319", "kind": "drawing", "alt": "Left: a purse with a dotted line round it. 15 come in from the left, 12 go out on the right, and in the purse 20 become 23. Right: a box with a dotted line in which round blue things turn into square red ones, although nothing crosses the line. The words say: here the picture of the purse ends."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-purse", "source": "figs/T1/t1-03-purse.py", "function": "way", "labels": ["fig:mbl-purse"], "sha256": "3d82ec6678aebf9f696b89fa304025a0af7380c0da1657b83b921867cddf385e", "kind": "drawing", "alt": "Left: a purse with a dotted line round it. 15 come in from the left, 12 go out on the right, and in the purse 20 become 23. Right: a box with a dotted line in which round blue things turn into square red ones, although nothing crosses the line. The words say: here the picture of the purse ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

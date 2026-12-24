@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t1-03-water-goes-into-the-air from figs/T1/t1-03-water-goes-into-the-air.py, function way; fig:mbl-water-goes-into-the-air -->
-<metadata id="m3-figure">{"name": "t1-03-water-goes-into-the-air", "source": "figs/T1/t1-03-water-goes-into-the-air.py", "function": "way", "labels": ["fig:mbl-water-goes-into-the-air"], "sha256": "289f5955162004347d8a8808fb4fcc00350d041531226ff4fd93e06f015420f7", "kind": "particles", "alt": "Below, a piece of bread with long winding brown chains and water molecules between them. Above the crust is air with molecules of nitrogen and oxygen, and among them eight molecules of water. Three arrows show water molecules that leave the crust, and one shows a molecule that comes back."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-water-goes-into-the-air", "source": "figs/T1/t1-03-water-goes-into-the-air.py", "function": "way", "labels": ["fig:mbl-water-goes-into-the-air"], "sha256": "4a953e2e66a8c2cc67e46380d3400456b1b077c5d146aca5f08c49a23972a18e", "kind": "particles", "alt": "Below, a piece of bread with long winding brown chains and water molecules between them. Above the crust is air with molecules of nitrogen and oxygen, and among them eight molecules of water. Three arrows show water molecules that leave the crust, and one shows a molecule that comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

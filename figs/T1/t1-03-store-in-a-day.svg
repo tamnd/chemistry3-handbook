@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t1-03-store-in-a-day from figs/T1/t1-03-store-in-a-day.py, function way; fig:mbl-store-in-a-day -->
-<metadata id="m3-figure">{"name": "t1-03-store-in-a-day", "source": "figs/T1/t1-03-store-in-a-day.py", "function": "way", "labels": ["fig:mbl-store-in-a-day"], "sha256": "5dcd24cf917d3a7c92eac29b18bb88d11ead55f3a5d2d87ad896f0022bd66d8c", "kind": "graph", "alt": "Two graphs over the 24 hours of a day. Above: water in is a flat line at 50 cubic metres in an hour. Water out has steps: 20 until 6 o'clock, 100 until 9, 45 until 17, 90 until 21, then 20. Below: the content of the tower rises from 200 to 380 at 6 o'clock, falls to 230 at 9, rises to 270 at 17, falls to 110 at 21 and is back at 200 at midnight. Grey bands mark the hours in which out is larger than in."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-store-in-a-day", "source": "figs/T1/t1-03-store-in-a-day.py", "function": "way", "labels": ["fig:mbl-store-in-a-day"], "sha256": "9d39d381cc9090c1d5c8974e33506578c096d99a22255c4d82221960eeb201d8", "kind": "graph", "alt": "Two graphs over the 24 hours of a day. Above: water in is a flat line at 50 cubic metres in an hour. Water out has steps: 20 until 6 o'clock, 100 until 9, 45 until 17, 90 until 21, then 20. Below: the content of the tower rises from 200 to 380 at 6 o'clock, falls to 230 at 9, rises to 270 at 17, falls to 110 at 21 and is back at 200 at midnight. Grey bands mark the hours in which out is larger than in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

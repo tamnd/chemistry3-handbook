@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t1-03-juice-with-a-side-road from figs/T1/t1-03-juice-with-a-side-road.py, function way; fig:mbl-juice-with-a-side-road -->
-<metadata id="m3-figure">{"name": "t1-03-juice-with-a-side-road", "source": "figs/T1/t1-03-juice-with-a-side-road.py", "function": "way", "labels": ["fig:mbl-juice-with-a-side-road"], "sha256": "f64fc561d731baafb237c17d5433b55fedb3f363aeb0d11af64d47c95558f5b9", "kind": "drawing", "alt": "Fresh juice, 1000 kg with 12 percent, comes to a point where it parts. 876 kg go to the evaporator, and 124 kg go round it below. The evaporator gives 714.3 kg of water at the top and 161.7 kg of thick juice with 65 percent. Thick juice and side road meet in the mixer, and 285.7 kg with 42 percent leave. A dotted line goes round the whole and cuts three arrows: fresh juice, water and product."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-juice-with-a-side-road", "source": "figs/T1/t1-03-juice-with-a-side-road.py", "function": "way", "labels": ["fig:mbl-juice-with-a-side-road"], "sha256": "b78d892b2a9c11f3fb5aa722094b2d8989f9c8b38af895088ba0784a2a2da59b", "kind": "drawing", "alt": "Fresh juice, 1000 kg with 12 percent, comes to a point where it parts. 876 kg go to the evaporator, and 124 kg go round it below. The evaporator gives 714.3 kg of water at the top and 161.7 kg of thick juice with 65 percent. Thick juice and side road meet in the mixer, and 285.7 kg with 42 percent leave. A dotted line goes round the whole and cuts three arrows: fresh juice, water and product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

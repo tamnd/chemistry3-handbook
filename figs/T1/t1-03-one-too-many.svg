@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t1-03-one-too-many from figs/T1/t1-03-one-too-many.py, function way; fig:mbl-one-too-many -->
-<metadata id="m3-figure">{"name": "t1-03-one-too-many", "source": "figs/T1/t1-03-one-too-many.py", "function": "way", "labels": ["fig:mbl-one-too-many"], "sha256": "dad9aba6f2abc39cece3b46662689af029e1670051998c2547fde5b7a6a74bc4", "kind": "graph", "alt": "A graph with the kilograms of the weak syrup along the page, from 72 to 84, and the kilograms of the strong syrup upwards, from 16 to 30. Three straight lines: 100 kg in all, 30 kg of sugar, 72 kg of water. They do not meet in one point but in three: 75 and 25, 80 and 20, 78 and 24. The small triangle between these points is grey."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-one-too-many", "source": "figs/T1/t1-03-one-too-many.py", "function": "way", "labels": ["fig:mbl-one-too-many"], "sha256": "a092e30fef8864ac11f4698b0c6ad0488004a0628b177188a7297577f995cef8", "kind": "graph", "alt": "A graph with the kilograms of the weak syrup along the page, from 72 to 84, and the kilograms of the strong syrup upwards, from 16 to 30. Three straight lines: 100 kg in all, 30 kg of sugar, 72 kg of water. They do not meet in one point but in three: 75 and 25, 80 and 20, 78 and 24. The small triangle between these points is grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,22 +238,22 @@
 <use xlink:href="#glyph-0-19" x="113.983" y="19.639"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-0" x="259.453" y="169.631"/>
-<use xlink:href="#glyph-0-4" x="263.613" y="169.631"/>
-<use xlink:href="#glyph-0-4" x="267.774" y="169.631"/>
+<use xlink:href="#glyph-0-0" x="259.453" y="161.796"/>
+<use xlink:href="#glyph-0-4" x="263.613" y="161.796"/>
+<use xlink:href="#glyph-0-4" x="267.774" y="161.796"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-11" x="274.17" y="169.631"/>
-<use xlink:href="#glyph-0-19" x="278.751" y="169.631"/>
+<use xlink:href="#glyph-0-11" x="274.17" y="161.796"/>
+<use xlink:href="#glyph-0-19" x="278.751" y="161.796"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-17" x="285.461" y="169.631"/>
-<use xlink:href="#glyph-0-18" x="287.886" y="169.631"/>
+<use xlink:href="#glyph-0-17" x="285.461" y="161.796"/>
+<use xlink:href="#glyph-0-18" x="287.886" y="161.796"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-10" x="294.971" y="169.631"/>
-<use xlink:href="#glyph-0-22" x="299.06" y="169.631"/>
-<use xlink:href="#glyph-0-22" x="301.422" y="169.631"/>
+<use xlink:href="#glyph-0-10" x="294.971" y="161.796"/>
+<use xlink:href="#glyph-0-22" x="299.06" y="161.796"/>
+<use xlink:href="#glyph-0-22" x="301.422" y="161.796"/>
 </g>
 <g fill="#9d174d">
 <use xlink:href="#glyph-0-6" x="259.453" y="111.874"/>

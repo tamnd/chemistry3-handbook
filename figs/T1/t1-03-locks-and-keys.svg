@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t1-03-locks-and-keys from figs/T1/t1-03-locks-and-keys.py, function way; fig:mbl-locks-and-keys -->
-<metadata id="m3-figure">{"name": "t1-03-locks-and-keys", "source": "figs/T1/t1-03-locks-and-keys.py", "function": "way", "labels": ["fig:mbl-locks-and-keys"], "sha256": "9a3883e5ffb92bb02b13d942e7bd5c19a2caf7da3d672679e96c335b5f88037b", "kind": "drawing", "alt": "Three cards. Left: two open locks, each with a key beside it, 2 minus 2 is 0, one answer. Middle: three locks, two of them open with a key and one closed without a key, 3 minus 2 is 1, a number is missing. Right: one open lock with a key, and a second key without a lock, 1 minus 2 is minus 1, one key too many."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-locks-and-keys", "source": "figs/T1/t1-03-locks-and-keys.py", "function": "way", "labels": ["fig:mbl-locks-and-keys"], "sha256": "9c9db4b190b77cce215ba90ef1d4b0954b6c38d96f0dbbe75572f01cb89215b7", "kind": "drawing", "alt": "Three cards. Left: two open locks, each with a key beside it, 2 minus 2 is 0, one answer. Middle: three locks, two of them open with a key and one closed without a key, 3 minus 2 is 1, a number is missing. Right: one open lock with a key, and a second key without a lock, 1 minus 2 is minus 1, one key too many."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

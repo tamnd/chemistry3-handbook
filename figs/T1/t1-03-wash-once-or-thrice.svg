@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t1-03-wash-once-or-thrice from figs/T1/t1-03-wash-once-or-thrice.py, function way; fig:mbl-wash-once-or-thrice -->
-<metadata id="m3-figure">{"name": "t1-03-wash-once-or-thrice", "source": "figs/T1/t1-03-wash-once-or-thrice.py", "function": "way", "labels": ["fig:mbl-wash-once-or-thrice"], "sha256": "763cf6ba6b39ff1cffe6c69267bd3ab11ac54cdc24db7d14a90629fca16f3061", "kind": "graph", "alt": "A graph of the percentage of salt that stays against the litres of water, from 0 to 3. The scale upwards has steps of a factor of ten, from 0.01 to 100. Both curves begin at 100. The curve for one wash falls to 9.1 at 1 litre and 3.2 at 3 litres. The curve for three equal washes falls to 1.2 at 1 litre and 0.075 at 3 litres."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-wash-once-or-thrice", "source": "figs/T1/t1-03-wash-once-or-thrice.py", "function": "way", "labels": ["fig:mbl-wash-once-or-thrice"], "sha256": "2bd2ab2d90a29237477d0a13f731aea1cf03ea30e8f4d81e2069fc60afa1cf57", "kind": "graph", "alt": "A graph of the percentage of salt that stays against the litres of water, from 0 to 3. The scale upwards has steps of a factor of ten, from 0.01 to 100. Both curves begin at 100. The curve for one wash falls to 9.1 at 1 litre and 3.2 at 3 litres. The curve for three equal washes falls to 1.2 at 1 litre and 0.075 at 3 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t1-03-three-views-drying from figs/T1/t1-03-three-views-drying.py, function way; fig:mbl-three-views-drying -->
-<metadata id="m3-figure">{"name": "t1-03-three-views-drying", "source": "figs/T1/t1-03-three-views-drying.py", "function": "way", "labels": ["fig:mbl-three-views-drying"], "sha256": "496bc71361babd8b6952f9552da1d16778447d9b02d454ec73705f8991f73eb1", "kind": "three-views", "alt": "Three panels. What you see: a loaf on a scale that shows 660 g. What the molecules do: some water molecules are still in the bread, others have left it and are above its crust. What the account says: 700 g in the evening are 660 g in the morning and 40 g that went out."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-three-views-drying", "source": "figs/T1/t1-03-three-views-drying.py", "function": "way", "labels": ["fig:mbl-three-views-drying"], "sha256": "e1362882f219f35b6264626b1fc1d0322c18c4a75903957bf4087d9ed9aecbb9", "kind": "three-views", "alt": "Three panels. What you see: a loaf on a scale that shows 660 g. What the molecules do: some water molecules are still in the bread, others have left it and are above its crust. What the account says: 700 g in the evening are 660 g in the morning and 40 g that went out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

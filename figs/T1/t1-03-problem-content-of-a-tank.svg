@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t1-03-problem-content-of-a-tank from figs/T1/t1-03-problem-content-of-a-tank.py, function way; fig:mbl-problem-content-of-a-tank -->
-<metadata id="m3-figure">{"name": "t1-03-problem-content-of-a-tank", "source": "figs/T1/t1-03-problem-content-of-a-tank.py", "function": "way", "labels": ["fig:mbl-problem-content-of-a-tank"], "sha256": "0afe57165de48e7eebdfd1fd6afe4859337df4c3936eda0e9ac358fe8c14f569", "kind": "graph", "alt": "A graph of the content of a tank in cubic metres against the hours from 0 to 6. The line rises straight from 10 at the start to 30 at 2 hours, is flat at 30 until 5 hours, and falls straight to 15 at 6 hours."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-problem-content-of-a-tank", "source": "figs/T1/t1-03-problem-content-of-a-tank.py", "function": "way", "labels": ["fig:mbl-problem-content-of-a-tank"], "sha256": "9de87d1a7ef21b2b3ce5fc8ffb36f34f893eeb7395eee8d0ffa99dede1451439", "kind": "graph", "alt": "A graph of the content of a tank in cubic metres against the hours from 0 to 6. The line rises straight from 10 at the start to 30 at 2 hours, is flat at 30 until 5 hours, and falls straight to 15 at 6 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

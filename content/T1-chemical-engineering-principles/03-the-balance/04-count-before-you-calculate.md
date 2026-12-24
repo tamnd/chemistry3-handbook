@@ -20,7 +20,7 @@ $$ f = \text{unknown numbers} - \text{new equations} . $$ {#eq:mbl-free}
 In this book we also say *what is still free*. It has nothing to do with freedom of people. It is the count of the numbers that somebody still has to give you. @fig:mbl-locks-and-keys has the three things that can happen.
 
 | $f$ | What it means | What you do |
-| ---: | ----------------------------------- | ------------------------------------ |
+| -------------: | ----------------------------------- | ------------------------------------ |
 | 0 | as many keys as locks | solve it |
 | 1 or more | so many numbers are missing | ask for them, or choose a basis |
 | below 0 | more was measured than you need | use the extra number as a test |

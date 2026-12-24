@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-03-lab-bread-hour-by-hour from figs/T1/t1-03-lab-bread-hour-by-hour.py, function way; fig:mbl-lab-bread-hour-by-hour -->
-<metadata id="m3-figure">{"name": "t1-03-lab-bread-hour-by-hour", "source": "figs/T1/t1-03-lab-bread-hour-by-hour.py", "function": "way", "labels": ["fig:mbl-lab-bread-hour-by-hour"], "sha256": "7ba77c421f2863b7cd3e7e7a9602ca1401b4d16dbc7d6c8bff8734b463f3f9c5", "kind": "graph", "alt": "Two graphs above each other against the hours from 0 to 24. Upper graph, open slice: from 40.0 grams it falls to 38.5 after 1 hour, 32.1 after 8 hours and 28.9 after 24 hours, steep at first and then flat. A dashed line at 24.8 grams marks the dry stuff. Lower graph, closed box with slice: all points lie at 112.4 grams, one a tenth lower and one a tenth higher."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-lab-bread-hour-by-hour", "source": "figs/T1/t1-03-lab-bread-hour-by-hour.py", "function": "way", "labels": ["fig:mbl-lab-bread-hour-by-hour"], "sha256": "7628b6b21aaa14057cd6b3e85faacc4ccf887ec2c53c3f4e9d791752423cbe02", "kind": "graph", "alt": "Two graphs above each other against the hours from 0 to 24. Upper graph, open slice: from 40.0 grams it falls to 38.5 after 1 hour, 32.1 after 8 hours and 28.9 after 24 hours, steep at first and then flat. A dashed line at 24.8 grams marks the dry stuff. Lower graph, closed box with slice: all points lie at 112.4 grams, one a tenth lower and one a tenth higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

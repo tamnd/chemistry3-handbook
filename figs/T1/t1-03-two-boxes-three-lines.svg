@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure t1-03-two-boxes-three-lines from figs/T1/t1-03-two-boxes-three-lines.py, function way; fig:mbl-two-boxes-three-lines -->
-<metadata id="m3-figure">{"name": "t1-03-two-boxes-three-lines", "source": "figs/T1/t1-03-two-boxes-three-lines.py", "function": "way", "labels": ["fig:mbl-two-boxes-three-lines"], "sha256": "b07b455e41778be92828213689989a87a2f2b71dc667cf9253aedf7ef935e023", "kind": "drawing", "alt": "A box marked clean and a box marked boil down in a row. Stream 1 enters the first box, stream 2 leaves it downwards, stream 3 goes to the second box, stream 4 leaves that box upwards and stream 5 to the right. One dotted line goes round each box, and a third, wider one goes round both. The wide line cuts streams 1, 2, 4 and 5, but not stream 3."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-two-boxes-three-lines", "source": "figs/T1/t1-03-two-boxes-three-lines.py", "function": "way", "labels": ["fig:mbl-two-boxes-three-lines"], "sha256": "24b50ddfbc5733f7b4cdab7d01f8f8718b17f8e5dc3df3b357667f0797091b4a", "kind": "drawing", "alt": "A box marked clean and a box marked boil down in a row. Stream 1 enters the first box, stream 2 leaves it downwards, stream 3 goes to the second box, stream 4 leaves that box upwards and stream 5 to the right. One dotted line goes round each box, and a third, wider one goes round both. The wide line cuts streams 1, 2, 4 and 5, but not stream 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
