@@ -1,0 +1,7 @@
+"right, or more": "đúng, hoặc hơn"
+"6 rounds": "6 vòng"
+"10 rounds": "10 vòng"
+"12 rounds": "12 vòng"
+"18 rounds": "18 vòng"
+"chance by luck, in \\%": "khả năng do may mắn, tính bằng \\%"
+"A table with rows for 6, 10, 12 and 18 rounds and columns for 3 to 12 right answers. Each field holds the chance in percent for this many or more by luck. The first field below 5 percent is green: 5 of 6, 7 of 10, 8 of 12 and 10 of 18.": "Một bảng có các hàng cho 6, 10, 12 và 18 vòng, và các cột cho 3 đến 12 câu đúng. Mỗi ô cho khả năng, tính bằng phần trăm, để chỉ nhờ may mắn mà được chừng này câu đúng trở lên. Ô đầu tiên dưới 5 phần trăm có màu xanh lục: 5 trên 6, 7 trên 10, 8 trên 12 và 10 trên 18."

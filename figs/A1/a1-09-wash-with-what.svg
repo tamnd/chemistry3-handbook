@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-wash-with-what from figs/A1/a1-09-wash-with-what.py, function wash; fig:grv-wash-with -->
-<metadata id="m3-figure">{"name": "a1-09-wash-with-what", "source": "figs/A1/a1-09-wash-with-what.py", "function": "wash", "labels": ["fig:grv-wash-with"], "sha256": "b57d37cc573f2611ea6928850cd7db23124eba165aa61729aa99d786642a9baf", "kind": "graph", "alt": "Both axes in steps of ten. With hardly any chloride in the washing liquid the line is flat at 0.38 milligrams. From about 0.00001 moles per litre on it falls, to 0.005 milligrams at 0.001 moles per litre. A dashed line at 0.1 milligrams is marked: a good balance sees only what lies over it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-wash-with-what", "source": "figs/A1/a1-09-wash-with-what.py", "function": "wash", "labels": ["fig:grv-wash-with"], "sha256": "0b31aa92df23f5653ef83cdff8c0978128e03464ef515042262ebfd5d1b3ff0e", "kind": "graph", "alt": "Both axes in steps of ten. With hardly any chloride in the washing liquid the line is flat at 0.38 milligrams. From about 0.00001 moles per litre on it falls, to 0.005 milligrams at 0.001 moles per litre. A dashed line at 0.1 milligrams is marked: a good balance sees only what lies over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

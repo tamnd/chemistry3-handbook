@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.41pt" height="194.47pt" viewBox="0 0 375.41 194.47">
 <!-- figure a1-09-cure-for-each from figs/A1/a1-09-cure-for-each.py, function table; fig:grv-cures -->
-<metadata id="m3-figure">{"name": "a1-09-cure-for-each", "source": "figs/A1/a1-09-cure-for-each.py", "function": "table", "labels": ["fig:grv-cures"], "sha256": "e83c1c1c8273a21092c4952733a9c53a4e5af91b17c37d6ed7dd91c41373fa65", "kind": "drawing", "alt": "A table. A guest on the surface: washing helps, waiting helps a little, dissolving and doing it again helps. A guest in a hole: washing does not help, waiting helps, doing it again helps. A guest in the crystal: only doing it again helps."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-cure-for-each", "source": "figs/A1/a1-09-cure-for-each.py", "function": "table", "labels": ["fig:grv-cures"], "sha256": "ce162ca3e09b0c5dee374cc0fa98622b8ad869f31582e5a748c58eb9fdc48176", "kind": "drawing", "alt": "A table. A guest on the surface: washing helps, waiting helps a little, dissolving and doing it again helps. A guest in a hole: washing does not help, waiting helps, doing it again helps. A guest in the crystal: only doing it again helps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

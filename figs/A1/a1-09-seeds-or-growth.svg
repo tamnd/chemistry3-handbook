@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-09-seeds-or-growth from figs/A1/a1-09-seeds-or-growth.py, function seeds; fig:grv-seeds -->
-<metadata id="m3-figure">{"name": "a1-09-seeds-or-growth", "source": "figs/A1/a1-09-seeds-or-growth.py", "function": "seeds", "labels": ["fig:grv-seeds"], "sha256": "33101d3d221c3b15b62c21e47045ef83043a71f2a31f1b003ffb5b9416675fed", "kind": "particles", "alt": "Two pictures with the same ions. (a) Twelve small crystals with six pairs of ions each. (b) Two large crystals with 36 pairs each."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-seeds-or-growth", "source": "figs/A1/a1-09-seeds-or-growth.py", "function": "seeds", "labels": ["fig:grv-seeds"], "sha256": "cae141fcb56ade6fb4f1dbfa9d1388b7269d8db8a71508cff16c900641d8b3bb", "kind": "particles", "alt": "Two pictures with the same ions. (a) Twelve small crystals with six pairs of ions each. (b) Two large crystals with 36 pairs each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
