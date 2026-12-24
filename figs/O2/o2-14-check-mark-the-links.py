@@ -1,4 +1,4 @@
-"""O2, Chapter 14, fig:ser-check-links. Aspartame, for the reader to mark."""
+"""O2, Chapter 14, fig:ser-check-links. A chain of three units, V-S-A, for the reader to mark."""
 
 from _o2_14 import page, shape
 
@@ -8,8 +8,8 @@ H = 2.25
 
 
 @figure("o2-14-check-mark-the-links", size=(FULL, H), aspect="auto", kind="structure",
-        alt="The skeletal formula of aspartame. In its middle stands a chain with two C=O groups, a nitrogen atom with one hydrogen atom, and two carbon atoms with side chains. One side "
-            "chain ends in an acid group and the other one in a benzene ring. At one end of the chain there is an NH2 group, and at the other end an OCH3 group.")
-def aspartame(c):
+        alt="The skeletal formula of a chain of three units, valine, serine and alanine, at pH 7. From left to right: an NH3 group with a plus, a carbon atom with a side chain that forks, a C=O "
+            "group, an N-H group, a carbon atom with a CH2OH side chain, a C=O group, an N-H group, a carbon atom with a CH3 side chain, and an acid group with a minus.")
+def chain_of_three(c):
     page(c, FULL, H)
-    shape(c, "aspartame", 6.73, 2.86, bond=0.92, letters=(1,))
+    shape(c, "valyl-seryl-alanine", 6.73, 2.86, bond=0.92)

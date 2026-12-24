@@ -21,18 +21,18 @@ Behind means: towards the C end. So each piece ends with one of the letters of i
 
 ::: lab lab:ser-order-from-pieces (Two knives and one chain) {kind=home materials=none}
 
-You need paper, a pencil and scissors. You can do it without help.
+You need paper, a pencil and scissors. A child does the cutting together with an adult.
 
 ::: safety {}
 
-- **Hazards:** the scissors are sharp. Cut away from your hand, and lay them down closed.
+- **Hazards:** the scissors are sharp. Sit down to cut, keep the points away from you and from others, and lay the scissors down closed.
 - **Eyes and hands:** safety glasses and gloves are not needed, because nothing can splash.
 - **Throw away:** the strips go to the waste paper.
-- **If somebody is hurt all the same:** call the emergency number of your country. Write the number here before you start: ______
+- **If somebody is cut all the same:** press a clean cloth on the cut and call an adult. If it does not stop, call the emergency number of your country. Write the number here before you start: ______
 
 :::
 
-*Table 1. A chain to warm up. It has nine units.*
+*Table 1. A chain to warm up. It has nine units, and it was invented for this page.*
 
 | Knife | The pieces, in the order of the alphabet |
 | ------ | ------------------------------------------------ |

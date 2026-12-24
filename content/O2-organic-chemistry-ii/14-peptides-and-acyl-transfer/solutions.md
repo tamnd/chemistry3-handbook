@@ -5,9 +5,9 @@ title: Solutions
 ## Answers to the checks
 
 ::: answer chk:ser-links
-1. It is the amide between the two units. Six atoms lie in one plane: the carbon atom and the oxygen atom of the C=O, the nitrogen atom with its hydrogen atom, and the two carbon atoms on either side with the side chains.
-2. The N end is the free amine group of the aspartic acid. At the C end the acid group of the phenylalanine has become an ester, with a methyl group on the oxygen atom.
-3. The ester. In the amide the nitrogen atom gives more of its pair to the C=O than the oxygen atom does in an ester, so the amide stands lower on the ladder. The rule is that the weaker push stands higher.
+1. There are two, one between V and S and one between S and A. Six atoms lie in one plane at the first one: the carbon atom and the oxygen atom of the C=O, the nitrogen atom with its hydrogen atom, and on either side the carbon atom that carries the side chain.
+2. The N end is the amine group of the valine, with a third hydrogen atom and a plus at pH 7. The C end is the acid group of the alanine, with a minus. The OH group belongs to a side chain. The chain goes past it from N to C.
+3. The ester. In an amide the nitrogen atom gives more of its pair to the C=O than the oxygen atom does in an ester, so the amide stands lower on the ladder. The rule is that the weaker push stands higher.
 4. $20 + 29 = 49$. A chain has one link less than units, and there are two chains.
 :::
 
@@ -95,7 +95,7 @@ C is a correct drawing of another molecule. The free amine is on glycine and the
 - *(b)* A L, with water as the partner that comes.
 - *(c)* One third is gone, two thirds are left. So one molecule of salicylic acid for two of aspirin.
 - *(d)* It cannot leave an acetyl group there, because it has none.
-- *(e)* First, one does not know how much of each substance is in a tablet now. Secondly, the salicylic acid is not nothing: it acts in the body too, and one tablet more brings more of it. An old medicine is not for swallowing. The pharmacy, or the place for old medicines in your town, says how to throw it away.
+- *(e)* First, one does not know how much of each substance is in a tablet now. Secondly, the salicylic acid is not nothing: it acts in the body too, and one tablet more brings more of it. An old medicine is not for swallowing. The bottle goes back to the pharmacy, or where the rules of your town say. Until then it stays out of the reach of children.
 :::
 
 ::: solution exr:ser-why-not-mix

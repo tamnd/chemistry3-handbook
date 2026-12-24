@@ -8,7 +8,7 @@ A tablet, a mould and a dinner. In each of the three stories a C=O group leaves 
 
 Three things lie on a table, and nobody would put them into one box.
 
-The first is a tablet against a headache. The second is a mould. Alexander Fleming found in 1928 that one mould gives off something that kills bacteria, and the pure substance later saved thousands of soldiers [@wikipediapenicillin2026]. (Mouldy bread is for the bin. It is not a medicine, and nobody eats it.) The third is a plate with beans and rice, and it needs a helper that you cannot see: a juice in your body that takes the proteins of the beans to pieces before the evening.
+The first is a tablet against a headache. The second is a mould. Alexander Fleming found in 1928 that one mould gives off something that kills bacteria, and the pure substance later saved thousands of soldiers [@wikipediapenicillin2026]. (Mouldy bread goes into a closed bag and then into the bin, and nobody smells at it. It is not a medicine, and nobody eats it.) The third is a plate with beans and rice, and it needs a helper that you cannot see: a juice in your body that takes the proteins of the beans to pieces before the evening.
 
 What do the three have in common? Not the colour, not the size, and not the shop that sells them.
 

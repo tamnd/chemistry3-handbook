@@ -4,7 +4,7 @@ title: A Tablet and a Serine
 
 Somebody has a headache and swallows a tablet of aspirin. After a while the pain is less. A few hours later nearly all of the aspirin is gone from the blood. But something in the body is changed, and it stays changed until next week. How can a molecule act for longer than it is there?
 
-This section tells what the molecule does. It does not tell whether you should take one. That is a question for a doctor or a pharmacist, for a child most of all.
+This section tells what the molecule does. It does not tell whether you should take one. That is a question for a doctor or a pharmacist, for a child most of all. Nobody starts or stops a medicine because of this page.
 
 ## A group that is easy to give away {#sec:ser-aspirin}
 

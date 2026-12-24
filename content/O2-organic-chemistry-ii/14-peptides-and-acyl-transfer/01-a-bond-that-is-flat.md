@@ -77,14 +77,14 @@ From a dough to a map. The story in four stations, from a hormone in a bottle to
 In the paper lab of this chapter you do a part of this work yourself, with the long chain of insulin and a pencil (@sec:ser-lab-order).
 
 ::: check chk:ser-links
-@fig:ser-check-links shows aspartame, a sweetener. It is a peptide of two units with a small change at one end.
+@fig:ser-check-links shows a small chain of three units, V, S and A: valine, serine and alanine.
 
-1. Mark the peptide bond. How many atoms lie in one plane there? Name them.
-2. Find the N end. What has been done to the C end?
-3. There are two C=O groups beside the marked atoms with a neighbour that has a free pair: an amide and an ester. Which one opens more easily in water, and which rule of Chapter 5 says so?
+1. Mark the peptide bonds. How many are there? How many atoms lie in one plane at the first one? Name them.
+2. Find the N end and the C end. The serine carries an OH group. Is it a part of the chain or of a side chain?
+3. Suppose that the acid group at the C end has been changed into an ester. Now the chain has amides and one ester. Which of them opens more easily in water, and which rule of Chapter 5 says so?
 4. How many peptide bonds has insulin? (Two chains, 21 and 30 units. A bridge between sulfur atoms is not a peptide bond.)
 :::
 
 ::: figure fig:ser-check-links {fig=o2-14-check-mark-the-links width=1}
-For questions 1 to 3. Aspartame, made from aspartic acid and phenylalanine [@wikipediaaspartame2026]. The side chains are drawn in full.
+For questions 1 to 3. The chain V-S-A at pH 7. The side chains are drawn in full.
 :::

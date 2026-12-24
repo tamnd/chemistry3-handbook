@@ -8,7 +8,7 @@ When its structure was known, one part of it looked wrong to every chemist: an a
 
 ## An amide that cannot be flat {#sec:ser-four-ring}
 
-An ester that closes to a ring is called a lactone. The amide has its own word for the same thing.
+The C=O and the nitrogen atom of an amide can be two atoms of one ring. Such an amide has a name of its own.
 
 ::: definition def:ser-lactam (Lactam) {lean="none: a definition, with nothing to prove"}
 A **lactam** is an amide in a ring: the C=O and the nitrogen atom of the amide are both atoms of the ring. A *beta-lactam* has a ring of four atoms, three of carbon and one of nitrogen.
@@ -66,7 +66,7 @@ One can even take a picture of the moment between act 2 and act 3. In 1992 the s
 
 So the difference between life and death of a bacterium is not a new reaction. It is the *time* that an ester lives.
 
-There are other ways to resist. Some bacteria change the wall enzyme so that penicillin fits badly, and some let less of it in through their outer skin. And one thing is often said wrongly: it is the *bacteria* that become resistant, not the person [@medlineplusresistance2026].
+One thing is often said wrongly. It is the *bacteria* that become resistant, not the person [@medlineplusresistance2026].
 
 ## A lock for the lactamase {#sec:ser-clavulanic}
 

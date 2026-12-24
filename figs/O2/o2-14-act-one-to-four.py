@@ -30,4 +30,4 @@ def acts(c):
         move(c, letter, x0 + 1.4, y0 + h - 0.4, 0.21)
         words(c, x0 + w - 0.2, y0 + h - 0.4, name, IN if letter == "A" else OUT, "left")
         words(c, x0 + 1.1, y0 + 0.42, "serine", ENZYME)
-        words(c, x0 + 5.05, y0 + 0.42, "histidine", ENZYME, "right")
+        words(c, x0 + 4.75, y0 + 0.42, "histidine", ENZYME, "right")
