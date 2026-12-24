@@ -6,7 +6,7 @@ title: Notes
 
 The table of the vapour pressure is computed by our own program from the formulas of an international release [@iapws2012]. Its first row is for 0 °C, where the liquid and the ice have nearly the same value, 0.611 kPa. All sums of this chapter use it, with 101.3 kPa for the pressure of the air and 18.02 and 28.97 g/mol for water and dry air.
 
-The factors $Z$ are from the tables of NIST [@nistgasesz2026]. The rooms, the walls, the museum, the café and the day in @fig:vap-day-in-a-room are invented, and the text says so. The two stations of @lab:vap-two-stations are real readings [@dwdcdc2026].
+The factors $Z$ are from the tables of NIST [@nistgasesz2026]. The curves in @fig:vap-compression-factor and in the moving bottle are our own smooth lines through them. The rooms, the walls, the museum, the café and the day in @fig:vap-day-in-a-room are invented, and the text says so. The two stations of @lab:vap-two-stations are real readings [@dwdcdc2026].
 
 We treat the vapour in air as an ideal gas, and we leave out that air raises the vapour pressure of water a little. In a room both together are worth less than one percent. A laboratory that tests instruments for humidity does not leave them out.
 

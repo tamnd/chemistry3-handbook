@@ -1,0 +1,57 @@
+# T1, chapter 6. Moist air at 101.3 kPa is warmed or cooled. The still picture is figs/T1/t1-06-walk-on-the-chart.py.
+inputs:
+  - key: t
+    label: {en: "Temperature of the air", vi: "Nhiệt độ không khí"}
+    unit: "°C"
+    min: 0
+    max: 40
+    step: 1
+    start: 30
+  - key: f
+    label: {en: "Relative humidity, percent", vi: "Độ ẩm tương đối, phần trăm"}
+    min: 10
+    max: 100
+    step: 5
+    start: 70
+  - key: e
+    label: {en: "Bring it to", vi: "Đưa nó đến"}
+    unit: "°C"
+    min: 0
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: before
+    label: {en: "Water for 1 kg of dry air, at the start", vi: "Nước cho 1 kg không khí khô, lúc đầu"}
+    unit: "g"
+    digits: 1
+  - key: gone
+    label: {en: "Water that leaves the air", vi: "Nước rời khỏi không khí"}
+    unit: "g"
+    digits: 1
+  - key: percent
+    label: {en: "Relative humidity at the end, percent", vi: "Độ ẩm tương đối lúc cuối, phần trăm"}
+    digits: 0
+say:
+  warm:
+    en: "Warming: the road goes to the right at the same height. The grams stay, and the percentage falls."
+    vi: "Làm ấm: đường đi sang phải ở cùng độ cao. Số gam giữ nguyên, còn phần trăm giảm."
+  stay:
+    en: "The end is the start. Move the third slider."
+    vi: "Điểm cuối trùng điểm đầu. Hãy kéo thanh trượt thứ ba."
+  cool:
+    en: "Cooling without drops: the road goes to the left and does not reach the line of 100 percent."
+    vi: "Làm lạnh mà không có giọt nào: đường đi sang trái và chưa chạm đường 100 phần trăm."
+  drip:
+    en: "The road met the line of 100 percent and turned down along it. The height that it lost is the water that left."
+    vi: "Đường đi đã gặp đường 100 phần trăm rồi rẽ xuống dọc theo nó. Độ cao mất đi chính là phần nước đã rời đi."
+# By hand: 0.70 x 4.247 = 2.973 kPa and 622 x 2.973 / (101.325 - 2.973) = 18.8 g; at 10 °C 622 x 1.228 / 100.097 = 7.6 g; the difference is 11.2 g.
+checks:
+  - in: {t: 30, f: 70, e: 10}
+    out: {before: 18.7978772, gone: 11.1667603, percent: 100.0000000, say: drip}
+  - in: {t: 20, f: 50, e: 35}
+    out: {before: 7.2629113, gone: 0.0000000, percent: 20.7796468, say: warm}
+  - in: {t: 25, f: 60, e: 18}
+    out: {before: 11.8968855, gone: 0.0000000, percent: 92.1145037, say: cool}
+  - in: {t: 0, f: 80, e: 0}
+    out: {before: 3.0158628, gone: 0.0000000, percent: 80.0000000, say: stay}

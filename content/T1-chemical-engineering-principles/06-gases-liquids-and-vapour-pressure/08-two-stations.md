@@ -41,7 +41,7 @@ The day at both places. At the top the relative humidity, at the bottom the wate
 | Temperature, °C | 10.6 to 25.8 | 13.5 to 18.7 |
 | Relative humidity, percent | 30 to 94 | 57 to 81 |
 | largest divided by smallest | 3.2 | 1.4 |
-| Water, g/kg of dry air | 5.7 to 7.4 | 7.0 to 8.3 |
+| Water, g/kg of dry air | 5.7 to 7.5 | 7.0 to 8.3 |
 | largest divided by smallest | 1.3 | 1.2 |
 
 In Potsdam the percentage falls to a third, and the water changes by a quarter only. So nearly the whole swing is the *frame*. The night was cold, the frame was small, and 7 grams filled it. In the afternoon the frame was more than two and a half times as large.

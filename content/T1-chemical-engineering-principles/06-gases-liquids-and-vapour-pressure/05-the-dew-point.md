@@ -72,6 +72,8 @@ $$ m_\text{liquid} = 18.8 - 7.6 = \qty{11.2}{g} \quad \text{for each kilogram of
 
 *In an hour:* 1000 m³ of the warm air have 1130 kg of dry air in them. So 12.6 kg of water run off, more than a bucket.
 
+*A second way, without the ratio:* 1000 m³ at 30 °C with 2.97 kPa of water hold $n = pV/(RT) = 1180$ mol of it, and that is 21.2 kg. The 1130 kg of dry air carry 7.6 g each out of the box, 8.6 kg. The difference is again 12.6 kg.
+
 *Look back.* The coil had to be at 10 °C or colder. With a coil of 25 °C not one drop would come, however large it is, because the dew point of this air is 23.9 °C.
 :::
 

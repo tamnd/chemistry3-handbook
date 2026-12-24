@@ -1,0 +1,49 @@
+# T1, chapter 6. Air with 1.90 kPa of water vapour (60 percent at 25 °C) at other temperatures. The still picture is figs/T1/t1-06-same-water-other-percent.py.
+inputs:
+  - key: t
+    label: {en: "Temperature of the air", vi: "Nhiệt độ không khí"}
+    unit: "°C"
+    min: 0
+    max: 40
+    step: 1
+    start: 25
+readout:
+  - key: there
+    label: {en: "Water vapour there", vi: "Hơi nước đang có"}
+    unit: "kPa"
+    digits: 2
+  - key: possible
+    label: {en: "Water vapour possible", vi: "Hơi nước có thể có"}
+    unit: "kPa"
+    digits: 2
+  - key: percent
+    label: {en: "Relative humidity, percent", vi: "Độ ẩm tương đối, phần trăm"}
+    digits: 0
+say:
+  start:
+    en: "The summer air of the example. The frame is filled to 60 percent."
+    vi: "Không khí mùa hè trong ví dụ. Khung được lấp đầy 60 phần trăm."
+  warmer:
+    en: "Warmer: the frame has grown, and the water is the same. So the percentage is smaller, and nobody has dried the air."
+    vi: "Ấm hơn: khung lớn lên, còn nước vẫn thế. Vì vậy phần trăm nhỏ đi, dù không ai làm khô không khí."
+  cooler:
+    en: "Cooler: the frame has shrunk around the same water. The percentage climbs, and nobody has added water."
+    vi: "Mát hơn: khung co lại quanh cùng lượng nước ấy. Phần trăm tăng lên, dù không ai thêm nước."
+  edge:
+    en: "The frame is nearly full. One or two degrees more, and there is no room for all of the water."
+    vi: "Khung gần đầy. Chỉ lạnh thêm một hai độ nữa là không còn đủ chỗ cho tất cả nước."
+  drops:
+    en: "The air is colder than its dew point, 16.7 °C. It has 100 percent, and the rest of the water leaves it as drops."
+    vi: "Không khí đã lạnh hơn điểm sương của nó, 16,7 °C. Nó có 100 phần trăm, và phần nước còn lại rời khỏi nó thành giọt."
+# By hand: the table has 3.170 kPa at 25 °C, and 0.60 x 3.170 = 1.902; at 10 °C it has 1.228 kPa, less than 1.902.
+checks:
+  - in: {t: 25}
+    out: {possible: 3.16974685, there: 1.90184811, percent: 60.0000000, say: start}
+  - in: {t: 10}
+    out: {possible: 1.22818387, there: 1.22818387, percent: 100.0000000, say: drops}
+  - in: {t: 17}
+    out: {possible: 1.93829088, there: 1.90184811, percent: 98.1198504, say: edge}
+  - in: {t: 35}
+    out: {possible: 5.62862014, there: 1.90184811, percent: 33.7888872, say: warmer}
+  - in: {t: 20}
+    out: {possible: 2.33921477, there: 1.90184811, percent: 81.3028432, say: cooler}
