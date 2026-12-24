@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f7-03-error-bond-dipoles-so-dipole", size=(FULL, 2.8), kind="molecule-3d",
-        alt="Left the molecule CF4 with a red arrow from the fluorine side to the carbon atom drawn beside each bond, and the words four arrows, with the wrong conclusion a large sum and a red cross. Right the same molecule with two long arrows: the sum of the first two bond arrows points to the left, the sum of the other two to the right, and both have the same length. The sum of all is zero, with a green hook.")
+        alt="Left the molecule CF4 with a red arrow in line with each bond, drawn outside the fluorine atom and pointing to the carbon atom, and the words four arrows, with the wrong conclusion a large sum and a red cross. Right the same molecule with two long arrows: the sum of the first two bond arrows points to the left, the sum of the other two to the right, and both have the same length. The sum of all is zero, with a green hook.")
 def error(c):
     page(c, FULL, 2.8)
     mol, xyz = read("tetrafluoromethane")
