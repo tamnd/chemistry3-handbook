@@ -51,9 +51,9 @@ Do your own work first.
 
 *The large circle.* A program dropped the circles two thousand times (simulated, places at random without overlap). In only one of these cases did the ribosome find a free place.
 
-*The guest.* In the same way the program computed where the middle of a small circle could be. It is 30 percent of the sheet. So we expect about 12 yes in your 40 throws, and anything from 6 to 18 is ordinary luck. For a molecule of water the free part is 74 percent.
+*The guest.* In the same way the program computed where the middle of a small circle could be. It is 30 percent of the places that count. So we expect about 12 yes in your 40 throws, and anything from 6 to 18 is ordinary luck. For a molecule of water the free part is 77 percent.
 
-This is the lesson of the lab. *The free room is there, but it lies in small pieces.* The same sheet is 74 percent open for water, 30 percent open for a protein and closed for a ribosome.
+This is the lesson of the lab. *The free room is there, but it lies in small pieces.* The same sheet is 77 percent open for water, 30 percent open for a protein and closed for a ribosome.
 
 *Step 7.* With the ribosome on the sheet, 345 cm² are left for the circles, and they fit easily. So a cell with ribosomes in it is possible. It is only hard to bring one in *later*, when everything else has its place. In a real cell the neighbours move, and a hole opens now and then.
 
