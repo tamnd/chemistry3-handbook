@@ -20,7 +20,7 @@ def way(c):
     s.go(2, (5.0, 5.3), "warm", "lime", into="top", at=0.25, where=(5.35, 5.1, "right"))
     s.go(3, "warm", "settle")
     s.go(4, "settle", (8.5, 0.5), "mud", out="bottom", kind="gone", at=0.72, where=(8.85, 0.6, "right"))
-    s.go(5, "settle", (12.1, y), "clear juice", at=0.72, where=(12.2, y + 0.55, "left"))
+    s.go(5, "settle", (12.1, y), "clear juice", at=0.72, where=(12.95, y + 0.55, "left"))
     x0, y0, x1, y1 = s.around("warm", "settle", pad=0.75)
     assert s.crossing((x0, y0, x1, y1)) == ([1, 2], [4, 5])
     for p in ((x0, y), (5.0, y1), (8.5, y0), (x1, y)):

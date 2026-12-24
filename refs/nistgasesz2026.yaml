@@ -1,0 +1,11 @@
+key: nistgasesz2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Thermophysical Properties of Fluid Systems, isotherms of gases"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/fluid/
+accessed: 2026-12-24
+open: true
+note: "The densities of isotherms, turned by us into the factor Z = p/(density R T). At 25 °C and 100 bar methane has 0.852, nitrogen 1.004 and hydrogen 1.060. Single states for propane, ammonia, carbon dioxide, oxygen and steam. The page computes its numbers from equations that were fitted to measurements. The year is the year of reading."
+uses:
+  T1/06: "The factor Z of methane, nitrogen and hydrogen at 25 °C up to 400 bar, the pressure at which four gases leave the ideal law by one percent between -50 and 300 °C, and Z of single gases in pipes."

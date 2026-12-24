@@ -1,0 +1,67 @@
+# F7, chapter 10. The six p clouds of benzene after one move of each of the twelve kinds. The still picture is figs/F7/f7-10-six-atoms-under-moves.py.
+# The kinds have the order of the table of D6h. A ring marks an atom that stays in its place. The red dot shows where atom 1 went.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Kind of move, in the order of the table", vi: "Loại phép, theo thứ tự của bảng"}
+    min: 1
+    max: 12
+    step: 1
+    start: 5
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 32
+readout:
+  - key: stay
+    label: {en: "Atoms that stay in their place", vi: "Số nguyên tử ở lại chỗ của mình"}
+    digits: 0
+  - key: sum
+    label: {en: "Number of the set for this move", vi: "Con số của tập hợp với phép này"}
+    digits: 0
+say:
+  start:
+    en: "The first move does nothing. All six atoms stay, and all clouds stay as they are."
+    vi: "Phép đầu tiên không làm gì. Cả sáu nguyên tử ở lại, và mọi đám mây giữ nguyên."
+  none:
+    en: "No atom stays in its place, so the set gets 0 for this move."
+    vi: "Không nguyên tử nào ở lại chỗ của mình, nên tập hợp nhận 0 với phép này."
+  plus:
+    en: "The marked atoms stay, and their clouds stay upright. Each counts as 1."
+    vi: "Các nguyên tử được đánh dấu ở lại, và đám mây của chúng không bị lật. Mỗi nguyên tử tính là 1."
+  minus:
+    en: "The marked atoms stay, but their clouds are turned over. Each counts as −1."
+    vi: "Các nguyên tử được đánh dấu ở lại, nhưng đám mây của chúng bị lật ngược. Mỗi nguyên tử tính là −1."
+checks:
+  - in: {kind: 1, turn: 0, tilt: 0}
+    out: {stay: 6, sum: 6, say: start}
+  - in: {kind: 2, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 3, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 4, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 5, turn: 0, tilt: 0}
+    out: {stay: 2, sum: -2, say: minus}
+  - in: {kind: 6, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 7, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 8, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 9, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 10, turn: 0, tilt: 0}
+    out: {stay: 6, sum: -6, say: minus}
+  - in: {kind: 11, turn: 0, tilt: 0}
+    out: {stay: 0, sum: 0, say: none}
+  - in: {kind: 12, turn: 0, tilt: 0}
+    out: {stay: 2, sum: 2, say: plus}

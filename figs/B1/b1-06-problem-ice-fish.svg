@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure b1-06-problem-ice-fish from figs/B1/b1-06-problem-ice-fish.py, function f; fig:hbn-ice-fish -->
-<metadata id="m3-figure">{"name": "b1-06-problem-ice-fish", "source": "figs/B1/b1-06-problem-ice-fish.py", "function": "f", "labels": ["fig:hbn-ice-fish"], "sha256": "8d02e4571f983b342ba6551f2e421262e8b781c3560c9a135197c5c4f8c90145", "kind": "graph", "alt": "Three bars of what a carrier takes up at 13 kilopascals, with the part that it gives away at 3 kilopascals filled. Dissolved gas gives 77 of 100, a firm seat 7 of 98, red blood 58 of 97."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-problem-ice-fish", "source": "figs/B1/b1-06-problem-ice-fish.py", "function": "f", "labels": ["fig:hbn-ice-fish"], "sha256": "a63eb245d9f72525648b2ff2005935974bddfbcfdd08299c88b94bfd76ce6a23", "kind": "graph", "alt": "Three bars of what a carrier takes up at 13 kilopascals, with the part that it gives away at 3 kilopascals filled. Dissolved gas gives 77 of 100, a firm seat 7 of 98, red blood 58 of 97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

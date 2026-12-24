@@ -1,0 +1,14 @@
+id: butane-1-4-diamine
+name: butane-1,4-diamine
+formula: C4H12N2
+charge: 0
+smiles: "NCCCCN"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.165, -0.25]
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-2.165, 0.25]

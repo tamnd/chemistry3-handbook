@@ -1,0 +1,4 @@
+"pH": "pH"
+"base in mL": "base, mL"
+"$V \\cdot 10^{-\\mathrm{pH}}$ in $10^{-9}$ mL": "$V \\cdot 10^{-\\mathrm{pH}}$, tính bằng $10^{-9}$ mL"
+"Left: 23 dots of the pH from 8.0 at 3.9 mL to 10.2 at 46.2 mL. They rise slowly, with no cliff. Right: the last eight points after the sum fall on a straight line from 10.9 to 2.9, and the line meets the axis at 50.0 mL.": "Trái: 23 chấm của pH, từ 8,0 ở 3,9 mL đến 10,2 ở 46,2 mL. Chúng đi lên chậm, không có vách đứng nào. Phải: tám điểm cuối, sau phép tính, nằm trên một đường thẳng đi xuống từ 10,9 đến 2,9, và đường thẳng gặp trục ở 50,0 mL."

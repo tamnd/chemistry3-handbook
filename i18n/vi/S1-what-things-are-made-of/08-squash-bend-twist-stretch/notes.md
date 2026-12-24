@@ -1,7 +1,7 @@
 ---
 title: Dành cho người lớn
 source: content/S1-what-things-are-made-of/08-squash-bend-twist-stretch/notes.md
-source_hash: 07353834
+source_hash: 9f15145d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -15,5 +15,5 @@ reviewed_by: ""
 
 **Những chiếc máy.** Chiếc máy ép như trong hình ép thùng giấy và giấy cũ thành khối để tái chế [@wikipediabaler2026]. Có máy uốn ống sao cho ống cứ cong như thế [@wikipediatubebending2026]. Dây thừng làm từ những sợi dài vặn vào nhau [@wikipediaropewalk2026]. Dây kim loại được làm ra khi máy kéo kim loại qua một cái lỗ, hết lần này đến lần khác. Nó mảnh hơn và dài hơn, và vẫn là kim loại ấy [@wikipediawiredrawing2026].
 
-**Tiếp theo là gì.** Nước đá tan là một thay đổi kiểu khác, có trong tập S2. Trong lửa, giấy biến thành một vật liệu mới. Điều đó có trong tập S6. Bây giờ đừng kể cho trẻ, và đừng cho trẻ xem lửa.
+**Tiếp theo là gì.** Nước đá tan là một thay đổi kiểu khác, có trong tập S2. Trong lửa, giấy biến thành một vật liệu mới. Điều đó có trong tập S4. Bây giờ đừng kể cho trẻ, và đừng cho trẻ xem lửa.
 :::

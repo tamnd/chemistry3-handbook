@@ -1,0 +1,53 @@
+# B1, chapter 5. The share of open chains of a protein with two states: ln K of opening = -(ΔH/R)(1/T - 1/Tm), with one heat for all temperatures.
+# The thin dashed curve has the values of the start. The still picture is figs/B1/b1-05-slide-the-stability.py.
+inputs:
+  - key: heat
+    label: {en: "Heat of opening, kJ/mol", vi: "Nhiệt mở chuỗi, kJ/mol"}
+    min: 100
+    max: 700
+    step: 25
+    start: 400
+  - key: tm
+    label: {en: "Melting temperature, K", vi: "Nhiệt độ nóng chảy, K"}
+    min: 315
+    max: 355
+    step: 1
+    start: 335
+readout:
+  - key: body
+    label: {en: "Open at 310 K, which is 37 °C", vi: "Đã mở ở 310 K, tức 37 °C"}
+    unit: "%"
+    digits: 3
+  - key: width
+    label: {en: "Degrees between 10 and 90 percent open", vi: "Số độ giữa 10 và 90 phần trăm đã mở"}
+    unit: "K"
+    digits: 1
+say:
+  middle:
+    en: "Change the heat and look at the dot. It stays, and only the slope changes. Then change the melting temperature, and the whole curve moves."
+    vi: "Hãy đổi nhiệt mở chuỗi và nhìn vào chấm tròn. Nó đứng yên, chỉ độ dốc thay đổi. Rồi đổi nhiệt độ nóng chảy, và cả đường cong dịch đi."
+  flat:
+    en: "A small heat gives a flat curve. The chains open over a wide range of temperature."
+    vi: "Nhiệt nhỏ cho đường cong thoải. Các chuỗi mở ra trong một khoảng nhiệt độ rộng."
+  steep:
+    en: "A large heat gives a steep curve. A few degrees decide between folded and open."
+    vi: "Nhiệt lớn cho đường cong dốc. Vài độ là đủ để chuyển từ gấp sang mở."
+  warm:
+    en: "At 37 °C more than one chain in a hundred is open now. For a warm body this protein is too weak."
+    vi: "Ở 37 °C giờ đây hơn một phần trăm số chuỗi đã mở. Với một cơ thể ấm, protein này quá yếu."
+# By another way: from the Gibbs energy of folding, -ΔH(1 - T/Tm), and a search for the two temperatures (Python).
+checks:
+  - in: {heat: 400, tm: 335}
+    out: {body: 0.000933852036712627, width: 10.253447889, say: middle}
+  - in: {heat: 100, tm: 335}
+    out: {body: 5.238448677380236, width: 41.158348103, say: warm}
+  - in: {heat: 700, tm: 335}
+    out: {body: 1.5775884565401706e-07, width: 5.858189297, say: steep}
+  - in: {heat: 400, tm: 320}
+    out: {body: 0.7769946304070509, width: 9.355594042, say: middle}
+  - in: {heat: 200, tm: 350}
+    out: {body: 0.014080303512346746, width: 22.402105665, say: flat}
+  - in: {heat: 100, tm: 315}
+    out: {body: 35.072956436523235, width: 36.374776577, say: warm}
+  - in: {heat: 475, tm: 355}
+    out: {body: 7.15598500857093e-09, width: 9.695778670, say: steep}

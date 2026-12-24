@@ -1,0 +1,15 @@
+key: lagatta2021
+type: article
+authors: [Salvatore La Gatta, Linda Leone, Ornella Maglio, Maria De Fenza, Flavia Nastri, Vincenzo Pavone, Marco Chino, Angela Lombardi]
+title: Unravelling the Structure of the Tetrahedral Metal-Binding Site in METP3 through an Experimental and Computational Approach
+journal: Molecules
+year: 2021
+volume: "26"
+issue: "17"
+pages: "5221"
+doi: 10.3390/molecules26175221
+accessed: 2026-12-24
+open: true
+note: "Cobalt(II) held by two sulfur and two nitrogen atoms of a small protein: 470 L/(mol cm) at 624 nm for the d electrons, and 2100 at 308 nm for a jump from sulfur to cobalt. Licence CC BY 4.0."
+uses:
+  I2/05: "The strength of a tetrahedral cobalt(II) and of a jump from sulfur to cobalt."

@@ -97,7 +97,7 @@ chbFigure("imine-builder", (function () {
       out += '<path class="line" style="fill:none" d="M271 89H290M285 85.500L290 89L285 92.500"/>';
       out += sketch(DRAWN["C" + v.carbonyl], 62, 89, 20, t.f2) + sketch(DRAWN["A" + v.amine], 208, 89, 20, t.f2);
       words(62, 170, m.beside + (vi ? " H cạnh C=O" : " H beside the C=O"));
-      words(208, 170, m.on_n + (vi ? " H trên nitrogen" : " H on nitrogen"));
+      words(208, 170, m.on_n + (vi ? " H trên nitơ" : " H on nitrogen"));
       var made = DRAWN["P" + v.carbonyl + v.amine];
       if (made) {
         var letters = m.say === "imine" ? "AL" : "ALH";

@@ -54,7 +54,7 @@ The rows have the same numbers. Only the symbols differ: in the first molecule t
 
 ## The lists in Go {#sec:gph-lists-in-go}
 
-In the program each list is a slice, and each row is a `struct` as in Chapter 2. An atom has a name and two more boxes that we need later. A bond has two numbers and its order.
+In the program each list is a slice, and each row is a `struct` as in Chapter 2. An atom has a name and three more boxes that we need later. A bond has two numbers and its order.
 
 ```go file=examples/F5/graph/graph.go region=molecule
 // Atom is one atom of a molecule.

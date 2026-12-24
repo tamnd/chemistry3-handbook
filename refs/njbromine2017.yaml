@@ -7,3 +7,5 @@ url: https://nj.gov/health/eoh/rtkweb/documents/fs/0252.pdf
 accessed: 2026-12-23
 open: true
 note: "A fuming red-brown liquid. Contact can cause severe burns of the skin and the eyes. Inhaling it can irritate the lungs, and higher exposure can fill the lungs with fluid. Revision of April 2017."
+uses:
+  O2/10: "What the vapour and the liquid do to the skin, the eyes and the lungs, for the first section."

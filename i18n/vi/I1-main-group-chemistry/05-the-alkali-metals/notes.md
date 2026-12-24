@@ -26,8 +26,8 @@ Chương này cố ý không có thí nghiệm nào với kim loại, và sách 
 
 ## Các con số từ đâu ra
 
-- *Nhiệt, năng lượng Gibbs và entropy.* Lấy từ các bảng miễn phí của Cục Tiêu chuẩn Quốc gia Mỹ, Technical Note 270, phần 3 và phần 8 [@wagman1968], đối chiếu với ấn bản năm 1982 [@wagman1982]. Thế của caesium tính ra là −3,026 V từ bản thứ nhất và −3,027 từ bản thứ hai. Các bước của @ex:alm-potential-of-lithium dùng giá trị năm 1982 cho các nguyên tử và các ion trong nước.
-- *Năng lượng ion hoá và các vạch.* Lấy từ các cơ sở dữ liệu của Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ [@kramida2024; @sansonetti2005].
+- *Nhiệt, năng lượng Gibbs và entropy.* Lấy từ các bảng miễn phí của Cục Tiêu chuẩn Quốc gia Hoa Kỳ, Technical Note 270, phần 3 và phần 8 [@wagman1968], đối chiếu với ấn bản năm 1982 [@wagman1982]. Thế của caesium tính ra là −3,026 V từ bản thứ nhất và −3,027 từ bản thứ hai. Các bước của @ex:alm-potential-of-lithium dùng giá trị năm 1982 cho các nguyên tử và các ion trong nước.
+- *Năng lượng ion hoá và các vạch.* Lấy từ các cơ sở dữ liệu của Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ [@kramida2024; @sansonetti2005].
 - *Entropy của các oxide.* Các bảng có đủ cho natri, còn với các kim loại khác thì chỉ có một phần. Hai vạch kẻ trong @fig:alm-oxides-map là của natri và dùng chung cho cả năm kim loại.
 - *Các ion đi trong nước.* Lấy từ một nghiên cứu bằng cộng hưởng từ ở 30 °C [@hayamizu2021]. Ở đó không có giá trị cho kali, nên bảng của chúng tôi cũng không có. Các kích thước suy ra từ tốc độ, với hằng số 4,8 thay cho 6, đúng như trong bài báo.
 - *Đá và biển.* Lấy từ một bảng gom nhiều nguồn, và với các nguyên tố hiếm thì các nguồn ấy lệch nhau hàng chục phần trăm [@wikipediaabundances2026].
