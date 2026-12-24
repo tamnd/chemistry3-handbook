@@ -26,7 +26,7 @@ And it is the trap for the count that you met in @sec:rxb-how-many-new. Write th
 *The basis* is one tonne of clinker, so 0.65 t of $\ce{CaO}$.
 
 *The balance of the calcium.* Each unit of $\ce{CaO}$ was one unit of $\ce{CaCO3}$, and each gave one molecule of $\ce{CO2}$. So the masses are in the ratio of the molar masses:
-$$ m_{\ce{CO2}} = \qty{0.65}{t} \times \frac{44.01}{56.08} = \qty{0.51}{t} . $$
+$$ m_{\ce{CO2}} = \qty{0.65}{t} \times \frac{\qty{44.01}{}}{\qty{56.08}{}} = \qty{0.51}{t} . $$
 
 *The stone.* $0.65 \times 100.09/56.08 = 1.16$ t of calcium carbonate were needed.
 
@@ -46,7 +46,7 @@ What could the works do about the stone? A balance already shows the doors. It c
 ## The world's cement {#sec:rxb-world-cement}
 
 In 2024 the world made about 4000 million tonnes of cement [@usgscement2025]. Cement is not all clinker. For the world in 2018 about 71 percent of it was [@andrew2019], and the share differs from country to country. We take this older share for 2024, too. Then
-$$ 4000 \times 0.71 \times 0.51 = \qty{1448}{Mt} , $$
+$$ 4000 \times \qty{0.71}{} \times \qty{0.51}{} = \qty{1448}{Mt} , $$
 about 1.4 thousand million tonnes of carbon dioxide, from the stone only. A data set which counts country by country has 1490 million tonnes for this year [@andrew2026]. Our estimate was made with three numbers and one equation.
 
 ::: figure fig:rxb-cement-countries {fig=t1-04-cement-countries width=1}
