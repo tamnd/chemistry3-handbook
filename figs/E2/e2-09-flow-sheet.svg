@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e2-09-flow-sheet from figs/E2/e2-09-works.py, function sheet; fig:tap-flow-sheet -->
-<metadata id="m3-figure">{"name": "e2-09-flow-sheet", "source": "figs/E2/e2-09-works.py", "function": "sheet", "labels": ["fig:tap-flow-sheet"], "sha256": "fc435e193b3d93fa59bc0ec073d50a2c3ff26e359480ca097fa0b43e50aca09f", "kind": "drawing", "alt": "Seven boxes in a row: screen, salt, settling, sand with a layer of carbon, chlorine, a covered tank, and the pipes of the town. Above each box stands what is done: hold back, stir in, let sink, filter, stop germs, wait, send. Below stands what stays behind: leaves and branches, nothing yet, mud in flocs, fine flocs and germs, and nothing in the last three."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-flow-sheet", "source": "figs/E2/e2-09-works.py", "function": "sheet", "labels": ["fig:tap-flow-sheet"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "Seven boxes in a row: screen, salt, settling, sand with a layer of carbon, chlorine, a covered tank, and the pipes of the town. Above each box stands what is done: hold back, stir in, let sink, filter, stop germs, wait, send. Below stands what stays behind: leaves and branches, nothing yet, mud in flocs, fine flocs and germs, and nothing in the last three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

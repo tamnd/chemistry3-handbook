@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.3pt" height="173.07pt" viewBox="0 0 360.3 173.07">
 <!-- figure e2-09-opening-river-in-a-glass from figs/E2/e2-09-works.py, function opening; fig:tap-opening -->
-<metadata id="m3-figure">{"name": "e2-09-opening-river-in-a-glass", "source": "figs/E2/e2-09-works.py", "function": "opening", "labels": ["fig:tap-opening"], "sha256": "fc435e193b3d93fa59bc0ec073d50a2c3ff26e359480ca097fa0b43e50aca09f", "kind": "drawing", "alt": "A brown river runs from hills on the left. A pipe leads from it to a building with a large question mark on it. A second pipe leads under the ground to a tap, and a hand holds a glass of clear water under it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-opening-river-in-a-glass", "source": "figs/E2/e2-09-works.py", "function": "opening", "labels": ["fig:tap-opening"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "A brown river runs from hills on the left. A pipe leads from it to a building with a large question mark on it. A second pipe leads under the ground to a tap, and a hand holds a glass of clear water under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

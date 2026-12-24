@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure e2-09-report-of-a-works from figs/E2/e2-09-cards.py, function report; fig:tap-report -->
-<metadata id="m3-figure">{"name": "e2-09-report-of-a-works", "source": "figs/E2/e2-09-cards.py", "function": "report", "labels": ["fig:tap-report"], "sha256": "a79210ad0e09b84936e76dd212d2d70834484c9b8f4a6fb55034c1986324306f", "kind": "drawing", "alt": "One row of a report with six cells: nitrate, mg per litre, 52, 18, 31 and 50. Above the cells stand what, in which unit, how often, the middle, the largest and the limit. Below each cell stands a question that you can ask."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-report-of-a-works", "source": "figs/E2/e2-09-cards.py", "function": "report", "labels": ["fig:tap-report"], "sha256": "3bba60b7a04f98ee4516258805267e7a36f7f09c21c267198352db7954b7cc91", "kind": "drawing", "alt": "One row of a report with six cells: nitrate, mg per litre, 52, 18, 31 and 50. Above the cells stand what, in which unit, how often, the middle, the largest and the limit. Below each cell stands a question that you can ask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

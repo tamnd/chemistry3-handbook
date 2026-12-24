@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-09-clean-water-or-something-else from figs/E2/e2-09-cards.py, function causes; fig:tap-something-else -->
-<metadata id="m3-figure">{"name": "e2-09-clean-water-or-something-else", "source": "figs/E2/e2-09-cards.py", "function": "causes", "labels": ["fig:tap-something-else"], "sha256": "a79210ad0e09b84936e76dd212d2d70834484c9b8f4a6fb55034c1986324306f", "kind": "drawing", "alt": "Six cards with arrows to one box in the middle, fewer deaths. Three cards on the left are works of the town: sand filters, chlorine, sewers. Three on the right would have come without them: more and better food, washed hands, better care of the ill."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-clean-water-or-something-else", "source": "figs/E2/e2-09-cards.py", "function": "causes", "labels": ["fig:tap-something-else"], "sha256": "3bba60b7a04f98ee4516258805267e7a36f7f09c21c267198352db7954b7cc91", "kind": "drawing", "alt": "Six cards with arrows to one box in the middle, fewer deaths. Three cards on the left are works of the town: sand filters, chlorine, sewers. Three on the right would have come without them: more and better food, washed hands, better care of the ill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

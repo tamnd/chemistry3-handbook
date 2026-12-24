@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e2-09-what-each-step-takes from figs/E2/e2-09-works.py, function takes; fig:tap-what-each-step-takes -->
-<metadata id="m3-figure">{"name": "e2-09-what-each-step-takes", "source": "figs/E2/e2-09-works.py", "function": "takes", "labels": ["fig:tap-what-each-step-takes"], "sha256": "fc435e193b3d93fa59bc0ec073d50a2c3ff26e359480ca097fa0b43e50aca09f", "kind": "drawing", "alt": "A table of marks. Rows are four steps, columns are mud, germs, brown matter and dissolved salts with nitrate. Salt and settling: full, half, half, empty. Sand: full, half, empty, empty. Carbon: empty, empty, half, empty. Chlorine: empty, full, empty, empty."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-what-each-step-takes", "source": "figs/E2/e2-09-works.py", "function": "takes", "labels": ["fig:tap-what-each-step-takes"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "A table of marks. Rows are four steps, columns are mud, germs, brown matter and dissolved salts with nitrate. Salt and settling: full, half, half, empty. Sand: full, half, empty, empty. Carbon: empty, empty, half, empty. Chlorine: empty, full, empty, empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
