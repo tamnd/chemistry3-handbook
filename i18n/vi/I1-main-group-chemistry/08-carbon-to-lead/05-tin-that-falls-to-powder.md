@@ -24,7 +24,7 @@ Mọi nguyên tử trong vòng 500 pm quanh một nguyên tử, tức nguyên t�
 
 Liên kết ngắn hơn, vậy mà lại tốn chỗ hơn. Đó chính là điểm hay của kiểu kim cương: bốn láng giềng là ít, và khoảng giữa chúng để ngỏ. Mỗi xentimét khối thiếc trắng có 7,29 g, còn thiếc xám có 5,77. Vậy một mẩu thiếc khi biến đổi thì nở thêm 26 phần trăm. Hãy xem điều đó làm gì với một viên thiếc. Sự biến đổi bắt đầu ở một chỗ nào đó trên mặt. Chất rắn mới ở đó cần thêm một phần tư chỗ so với chỗ nó có, nên nó đẩy, và nó nứt. Vết nứt tạo ra những mép mới, và ở mép thì sự biến đổi đi tiếp. Vì thế thiếc xám là bột chứ không phải viên.
 
-Cái tên *bệnh dịch thiếc* đã có từ lâu, vì sự biến đổi trông như một căn bệnh lan từ chỗ này sang chỗ kia. Nhưng không có mầm bệnh nào cả. Một tinh thể lớn lên và một tinh thể khác nhỏ đi.
+Cái tên *bệnh dịch thiếc* đã có từ lâu, vì sự biến đổi trông như một căn bệnh lan từ chỗ này sang chỗ kia. Thật ra chỉ có một tinh thể lớn lên và một tinh thể khác nhỏ đi.
 
 ## Nơi cả hai ngang nhau {#sec:sil-tin-balance}
 

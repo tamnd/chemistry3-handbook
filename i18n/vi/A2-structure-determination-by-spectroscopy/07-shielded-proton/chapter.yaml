@@ -1,0 +1,11 @@
+title: Vụ án proton được che chắn
+budget: 40
+concepts: [nuclear-shielding, ring-current]
+figures: [a2-07-opening-two-houses, a2-07-field-neighbour, a2-07-look-here-first, a2-07-cloud-against-field, a2-07-three-views-shift, a2-07-halogens-in-a-row, a2-07-check-order-of-four, a2-07-sixty-and-five-hundred, a2-07-why-a-big-magnet, a2-07-map-of-protons, a2-07-two-neighbours-add, a2-07-check-place, a2-07-area-by-squares, a2-07-integral-steps, a2-07-check-areas, a2-07-not-rested, a2-07-mixture, a2-07-ring-with-field-lines, a2-07-ring-in-space, a2-07-inside-and-outside, a2-07-ring-pushes-and-pulls, a2-07-check-ring, a2-07-vanillin-moves, a2-07-solvent-lines, a2-07-error-shielding-reversed, a2-07-lab-sheets-pure, a2-07-lab-sheets-mixed, a2-07-lab-ruler-setup, a2-07-lab-moves, a2-07-summary-two-readings, a2-07-problem-three-clouds, a2-07-problem-two-esters, a2-07-problem-two-in-one-tube, a2-07-problem-water-line, a2-07-problem-olive-oil, a2-07-problem-three-rings, a2-07-problem-break-it]
+sims: []
+data: [bmrb-protons]
+sources: [bmrb2026, codata2022, fulmer2010, hoch2023, ncibenzene2024, pubchem2026, wikipediaaromaticringcurrent2026, wikipediacyclooctadecanonaene2026, wikipediadeuteratedchloroform2026, wikipediahnmr2026, wikipedianmr2026, wikipediavanillin2026]
+source: content/A2-structure-determination-by-spectroscopy/07-shielded-proton/chapter.yaml
+source_hash: d4bffefd
+translator: agent:vi-2026-12
+reviewed_by: ""
