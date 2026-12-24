@@ -1,0 +1,14 @@
+key: pope2009
+type: article
+authors: ["C. Arden Pope III", "Majid Ezzati", "Douglas W. Dockery"]
+title: "Fine-Particulate Air Pollution and Life Expectancy in the United States"
+journal: "New England Journal of Medicine"
+volume: 360
+number: 4
+year: 2009
+pages: "376-386"
+doi: 10.1056/NEJMsa0805646
+open: true
+note: "51 areas from about 1980 to about 2000. 0.61 of a year more life for 10 micrograms in a cubic metre less, with a standard error of 0.20."
+uses:
+  E2/05: "Cleaner air and longer lives in 51 areas."
