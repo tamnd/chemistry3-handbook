@@ -1,0 +1,1 @@
+- Fixed: A1, the moving figure of the citrate molecule in Chapter 4 stays in its frame when it is turned and tilted to the end. The strip of seven verbs in the Vietnamese drawings of Chapters 8, 9 and 10 ends with "trả lời", as in the text.
