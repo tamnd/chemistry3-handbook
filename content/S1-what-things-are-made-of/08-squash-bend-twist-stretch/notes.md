@@ -11,5 +11,5 @@ title: For the adult
 
 **The machines.** A press like the one in the picture makes blocks of old boxes and paper for recycling [@wikipediabaler2026]. A machine can bend a pipe so that it stays bent [@wikipediatubebending2026]. Rope is made of long threads that are twisted together [@wikipediaropewalk2026]. Wire is made when a machine pulls metal through a hole, again and again. It gets thinner and longer, and it is the same metal [@wikipediawiredrawing2026].
 
-**What comes next.** Ice that melts is a change of another kind, and it is in the volume S2. In a fire, paper turns into a new material. That is in S6. Tell the child nothing of it now, and show no fire.
+**What comes next.** Ice that melts is a change of another kind, and it is in the volume S2. In a fire, paper turns into a new material. That is in S4. Tell the child nothing of it now, and show no fire.
 :::

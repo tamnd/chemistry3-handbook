@@ -10,7 +10,7 @@ chbFigure("step-judge", (function () {
     ["O\u2083 \u2192 O\u2082 + O", [1], [1, 1], 1, "one molecule breaks", "một phân tử vỡ ra"],
     ["4 NH\u2083 + 5 O\u2082 \u2192 4 NO + 6 H\u2082O", [4, 5], [4, 6], 0, "nine would have to meet", "chín hạt phải gặp nhau"],
     ["NO + O\u2083 \u2192 NO\u2082 + O\u2082", [1, 1], [1, 1], 1, "two partners meet", "hai hạt gặp nhau"],
-    ["2 N\u2082O\u2085 \u2192 4 NO\u2082 + O\u2082", [2], [4, 1], 0, "five pieces would leave at once", "năm mảnh phải bay ra cùng lúc"],
+    ["2 N\u2082O\u2085 \u2192 4 NO\u2082 + O\u2082", [2], [4, 1], 0, "five pieces would leave at once", "năm mảnh phải bay ra cùng một lúc"],
     ["2 Br + M \u2192 Br\u2082 + M", [2, 1], [1, 1], 1, "three meet, and M takes the energy away", "ba hạt gặp nhau, và M mang năng lượng đi"],
   ];
   function sum(a) { return a.reduce(function (s, n) { return s + n; }, 0); }
@@ -43,7 +43,7 @@ chbFigure("step-judge", (function () {
       row(l[1], false);
       row(l[2], true);
       out.push('<line class="axis" x1="212" y1="116" x2="244" y2="116"/><path class="axis" fill="none" d="M238 111 L245 116 L238 121"/>');
-      out.push(text(230, 162, open ? (vi ? "một bước, hay chỉ là tổng?" : "one step, or only a sum?") : m.can ? (vi ? "có thể là một bước" : "can be a step") : (vi ? "chỉ là tổng" : "only a sum"), ' font-weight="600" ' + ink("fill", hex)));
+      out.push(text(230, 162, open ? (vi ? "một giai đoạn, hay chỉ là tổng?" : "one step, or only a sum?") : m.can ? (vi ? "có thể là một giai đoạn" : "can be a step") : (vi ? "chỉ là tổng" : "only a sum"), ' font-weight="600" ' + ink("fill", hex)));
       if (!open) out.push(text(230, 186, l[vi ? 5 : 4]));
       return out.join("");
     },

@@ -1,0 +1,45 @@
+# T1, chapter 1. Five boxes take the salt out of sea water. The reader puts the dotted line round one box or round several.
+# The still picture, with the line round boxes 3 and 4, is figs/T1/t1-01-line-to-move.py, with the same streams.
+inputs:
+  - key: a
+    label: {en: "First box inside", vi: "Hộp đầu tiên ở trong"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: b
+    label: {en: "Last box inside", vi: "Hộp cuối cùng ở trong"}
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+readout:
+  - key: ins
+    label: {en: "Streams that go in", vi: "Số dòng đi vào"}
+  - key: outs
+    label: {en: "Streams that go out", vi: "Số dòng đi ra"}
+  - key: hidden
+    label: {en: "Streams that stay inside", vi: "Số dòng nằm bên trong"}
+say:
+  whole:
+    en: "The line goes round the whole plant. You see what the plant takes from the world and gives to it, and nothing of what goes on inside."
+    vi: "Đường chấm bao quanh cả nhà máy. Bạn thấy nhà máy lấy gì từ bên ngoài và trả lại gì, nhưng không thấy gì ở bên trong."
+  single:
+    en: "The line goes round one box. All its streams cross the line, so you can ask about each of them."
+    vi: "Đường chấm bao quanh một hộp. Mọi dòng của hộp đều cắt đường này, nên bạn có thể hỏi về từng dòng."
+  some:
+    en: "The streams between your boxes do not cross the line, so they do not count. To know one of them, move the line until it cuts it."
+    vi: "Các dòng giữa những hộp ở trong không cắt đường chấm, nên không được tính. Muốn biết một dòng, hãy dời đường chấm cho đến khi nó cắt dòng ấy."
+checks:
+  - in: {a: 3, b: 4}
+    out: {ins: 2, outs: 2, hidden: 1, say: some}
+  - in: {a: 1, b: 5}
+    out: {ins: 2, outs: 3, hidden: 4, say: whole}
+  - in: {a: 5, b: 1}
+    out: {ins: 2, outs: 3, hidden: 4, say: whole}
+  - in: {a: 1, b: 1}
+    out: {ins: 1, outs: 2, hidden: 0, say: single}
+  - in: {a: 2, b: 2}
+    out: {ins: 1, outs: 1, hidden: 0, say: single}
+  - in: {a: 2, b: 3}
+    out: {ins: 1, outs: 2, hidden: 1, say: some}

@@ -1,7 +1,7 @@
 ---
 title: Bên trong có gì?
 source: content/P1-general-chemistry-the-structure-of-matter/04-what-is-inside/index.md
-source_hash: f972e897
+source_hash: bef52fd8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Hai quả cầu nhỏ đều mang điện dương. Chúng hút nhau hay đẩy nhau? Điều gì đổi khác khi một quả mang điện âm? Tập S14 của bộ sách phổ thông có phần điện tích.
+1. Hai quả cầu nhỏ đều mang điện dương. Chúng hút nhau hay đẩy nhau? Điều gì đổi khác khi một quả mang điện âm? Tập physics3:S20 có phần điện tích.
 2. Một quả cầu có khối lượng $m$ và tốc độ $v$ thì có năng lượng $\tfrac{1}{2}mv^2$. Tốc độ tăng gấp đôi. Năng lượng thay đổi thế nào?
 3. Trong một cái lọ, 75 trên 100 đồng xu nặng 3,5 g, 25 đồng còn lại nặng 3,7 g. Khối lượng trung bình của một đồng xu là bao nhiêu?
 4. Một mol nguyên tử hydrogen nặng 1,008 g. Một nguyên tử nặng bao nhiêu? Chương 2 của tập này chỉ đường đi từ mol đến nguyên tử.
