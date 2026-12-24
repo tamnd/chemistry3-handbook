@@ -42,7 +42,7 @@ The brake of the two products is $a$ = 1/58.8 + 1/91 = 0.0280 L/mmol, measured b
 4. Do it once more with $a = 0$. Compare the lowest scatter with the one of step 3.
 5. Leave out the run with 20.8 and then the one with 333 mmol/L. How far does the lowest place move?
 
-**Your sentence.** Finish this in one or two sentences, for somebody who has never seen a formula: "In a drop with much less than ___ mmol/L of sucrose the enzyme is ___, and far above it ___."
+**Your sentence.** Finish this in one or two sentences, for somebody who has never seen a formula: "In a drop with much less than \_\_\_\_ mmol/L of sucrose the enzyme is \_\_\_\_, and far above it \_\_\_\_."
 
 :::
 

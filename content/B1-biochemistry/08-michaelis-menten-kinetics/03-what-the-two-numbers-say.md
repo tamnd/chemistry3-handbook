@@ -28,7 +28,7 @@ and one act takes 0.1 s.
 Now you can compare. @fig:mmk-acts shows how far apart enzymes are. One act of chymotrypsin on a certain test substance takes seven seconds. Carbonic anhydrase, which turns the CO₂ of your blood into hydrogen carbonate and back, does 400,000 in *one* second [@wikipediamichaelismenten2026]. And the common enzyme? Half of all enzymes in a large collection make fewer than about ten acts in a second, and half of them more [@milo2015e]. The famous ones in the books are the record holders.
 
 ::: figure fig:mmk-acts {fig=b1-08-acts-in-a-second width=0.97}
-Acts in a second for full pockets, on a scale of powers of ten. A bar stands for a range. The values come from collections and depend on the substrate, the pH and the temperature.
+Acts in a second for full pockets, on a scale of powers of ten. A bar stands for a range, and a black dot for the middle of a large collection. The values depend on the substrate, the pH and the temperature [@wikipediamichaelismenten2026; @milo2015e; @switala2002].
 :::
 
 ## How often does a meeting count? {#sec:mmk-meeting}
