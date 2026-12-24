@@ -1,0 +1,82 @@
+# F7, chapter 3. Ammonia and boron trifluoride with an arrow, and where a move carries the arrow. The still picture is figs/F7/f7-03-the-arrow-must-stay.py.
+# The places are those of the records in structures/. The moves 3, 4 and 5 are the upright mirrors through one N-H or B-F bond each. The arrow leans toward the first of these bonds.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 ammonia, 2 boron trifluoride)", vi: "Phân tử (1 ammonia, 2 boron trifluoride)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: lean
+    label: {en: "Lean the arrow away from the axis, degrees", vi: "Nghiêng mũi tên khỏi trục, độ"}
+    min: 0
+    max: 180
+    step: 10
+    start: 50
+  - key: do
+    label: {en: "Move (0 none, 1 and 2 turns, 3 to 5 upright mirrors, 6 flat mirror)", vi: "Phép (0 không làm gì, 1 và 2 quay, 3 đến 5 gương đứng, 6 gương nằm ngang)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: apart
+    label: {en: "Angle between the red arrow and the grey one, degrees", vi: "Góc giữa mũi tên đỏ và mũi tên xám, độ"}
+    digits: 0
+say:
+  start:
+    en: "The red arrow is a guess. Choose a move. The molecule covers itself after it. Does the arrow stay as well?"
+    vi: "Mũi tên đỏ là một phỏng đoán. Hãy chọn một phép. Sau phép đó phân tử phủ lên chính nó. Mũi tên có đứng yên không?"
+  stays:
+    en: "This move leaves the arrow where it is. Now try the other moves. All of them must agree."
+    vi: "Phép này để mũi tên đứng yên. Hãy thử các phép còn lại. Tất cả đều phải đồng ý."
+  wrong:
+    en: "The move carries the arrow to the grey place, but the molecule looks the same. One molecule cannot have both arrows, so this guess is wrong."
+    vi: "Phép này đưa mũi tên đến chỗ màu xám, nhưng phân tử trông vẫn như cũ. Một phân tử không thể có cả hai mũi tên, nên phỏng đoán này sai."
+  none:
+    en: "Ammonia is no flat molecule, and this mirror is not in its list. It tells you nothing about the arrow."
+    vi: "Ammonia không phẳng, và gương này không có trong danh sách của nó. Nó không cho biết gì về mũi tên."
+checks:
+  - in: {pick: 1, lean: 0, do: 0, turn: 0, tilt: 0}
+    out: {apart: 0, say: start}
+  - in: {pick: 1, lean: 0, do: 1, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 1, lean: 0, do: 3, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 1, lean: 50, do: 1, turn: 0, tilt: 0}
+    out: {apart: 83.121525140319, say: wrong}
+  - in: {pick: 1, lean: 50, do: 3, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 1, lean: 90, do: 4, turn: 0, tilt: 0}
+    out: {apart: 120, say: wrong}
+  - in: {pick: 1, lean: 0, do: 6, turn: 0, tilt: 0}
+    out: {apart: 180, say: none}
+  - in: {pick: 1, lean: 180, do: 2, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 2, lean: 0, do: 1, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 2, lean: 0, do: 6, turn: 0, tilt: 0}
+    out: {apart: 180, say: wrong}
+  - in: {pick: 2, lean: 90, do: 6, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 2, lean: 90, do: 3, turn: 0, tilt: 0}
+    out: {apart: 0, say: stays}
+  - in: {pick: 2, lean: 90, do: 1, turn: 0, tilt: 0}
+    out: {apart: 120, say: wrong}
+  - in: {pick: 2, lean: 180, do: 6, turn: 0, tilt: 0}
+    out: {apart: 180, say: wrong}
+  - in: {pick: 2, lean: 30, do: 5, turn: 0, tilt: 0}
+    out: {apart: 51.317812546511, say: wrong}

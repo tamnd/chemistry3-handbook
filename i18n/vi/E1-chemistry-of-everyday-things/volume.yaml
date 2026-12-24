@@ -1,0 +1,34 @@
+code: E1
+title: Hoá học của những thứ hằng ngày
+description: >-
+  Một giọt nước rửa bát lấy đi lớp mỡ trên cái đĩa mà cả một xô nước không rửa sạch được. Tập này đi qua một ngôi nhà trong một ngày bình thường, từ bánh xà phòng lúc bảy giờ sáng đến ngọn đèn lúc đêm xuống, và trước mỗi thứ nó hỏi trong đó có gì và nó hoạt động thế nào. Bạn học vì sao nước cứng làm mất bọt xà phòng, con số trên kem chống nắng hứa điều gì, trong một viên thuốc ngoài hoạt chất còn có gì, những sản phẩm tẩy rửa nào không bao giờ được gặp nhau, và cách đọc nhãn của bất cứ thứ gì. Sách dành cho mọi người đọc tò mò, ở nhà và không có thầy cô; ý nào cũng được kể từ số không, và không chương nào cần chương đứng trước nó.
+slug: chemistry-of-everyday-things
+level: undergraduate
+year: 1
+budget: 711                      # the pages of the built draft: chapters 610, front matter, back matter and index 41, solutions 60
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
+prerequisites: [S20, S22]
+math3: []
+phys3: []
+cas: [46, 62]
+units: SI
+lean_lib: E1
+chapters:
+  - 01-soap
+  - 02-shampoo-and-conditioner
+  - 03-teeth
+  - 04-sun-and-skin
+  - 05-coffee-tea-and-a-cup-of-water
+  - 06-pots-and-pans
+  - 07-baking-powder-bread-and-bubbles
+  - 08-the-laundry
+  - 09-limescale-rust-and-drains
+  - 10-paint-glue-and-plastic
+  - 11-batteries-lamps-and-screens
+  - 12-the-medicine-cabinet
+  - 13-reading-a-label
+  - 14-one-day-one-notebook
+source: content/E1-chemistry-of-everyday-things/volume.yaml
+source_hash: 66a63212
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,13 @@
+id: glycinate
+name: glycinate ion
+formula: C2H4NO2
+charge: -1
+smiles: "NCC(=O)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.386, 0]
+    - [-0.52, -0.5]
+    - [0.346, 0]
+    - [0.346, 1]
+    - [1.212, -0.5]

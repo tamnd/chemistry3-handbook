@@ -1,0 +1,11 @@
+key: wikipediabirthday2026
+type: web
+title: "Birthday problem"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Birthday_problem"
+accessed: 2026-12-24
+open: true
+note: "With 23 people the chance of two equal birthdays is just over one half."
+uses:
+  F5/13: "The 23 people and their 253 pairs, beside the checksums that are too short."

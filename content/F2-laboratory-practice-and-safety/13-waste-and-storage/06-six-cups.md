@@ -72,7 +72,7 @@ A person who guesses is right five times out of five in only 1 of 32 rounds. So 
 
 **The symbols:** let $m_k$ be the mass that you carried out of cup $k$, and $M_k$ the mass that was in the cup before. The cup passes on the share $m_k/M_k$ of what it got, and it keeps the rest. For a perfect hand the shares that stay are
 
-$$ 0.9 + 0.09 + 0.009 + 0.0009 + 0.00009 + 0.00001 = 1. $$ {#eq:was-six-cups}
+$$ \qty{0.9}{} + \qty{0.09}{} + \qty{0.009}{} + \qty{0.0009}{} + \qty{0.00009}{} + \qty{0.00001}{} = 1. $$ {#eq:was-six-cups}
 
 The last cup keeps all that it gets, and so the sum ends at exactly 1.
 

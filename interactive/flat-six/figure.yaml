@@ -1,0 +1,47 @@
+# B1, chapter 4. One link of ubiquitin, between Glu 24 and Asn 25, from 1UBQ (refs of data/B1/ubiquitin-backbone); the H is computed, 1.01 Å from N. The
+# card is the plane that fits the six atoms best. The still picture is figs/B1/b1-04-flat-six.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: open
+    label: {en: "Angle between your eye and the card", vi: "Góc giữa hướng nhìn và tấm thẻ"}
+    unit: "°"
+    digits: 0
+  - key: away
+    label: {en: "Farthest atom from the plane of the card", vi: "Nguyên tử xa mặt phẳng của tấm thẻ nhất"}
+    unit: "Å"
+    digits: 2
+say:
+  face:
+    en: "You look at the face of the card. The two α carbons sit at opposite corners, and O and H point to opposite sides."
+    vi: "Bạn đang nhìn thẳng vào mặt tấm thẻ. Hai cacbon α nằm ở hai góc đối nhau, còn O và H hướng về hai phía ngược nhau."
+  between:
+    en: "Turn on until the card becomes a line."
+    vi: "Xoay tiếp cho đến khi tấm thẻ chỉ còn là một đường."
+  edge:
+    en: "You look along the edge. All six atoms lie in one row, so the link is flat."
+    vi: "Bạn đang nhìn dọc theo cạnh. Cả sáu nguyên tử nằm trên một hàng, vậy liên kết này phẳng."
+# By another way: the normal of the card, turned with two matrices.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {open: 90, away: 0.01, say: face}
+  - in: {turn: 90, tilt: 0}
+    out: {open: 0, away: 0.01, say: edge}
+  - in: {turn: 0, tilt: 85}
+    out: {open: 5, away: 0.01, say: edge}
+  - in: {turn: 40, tilt: 30}
+    out: {open: 41.56076257, away: 0.01, say: between}
+  - in: {turn: -60, tilt: 50}
+    out: {open: 18.74723725, away: 0.01, say: between}
