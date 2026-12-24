@@ -1718,7 +1718,7 @@
   term:
     en: piezoelectricity
     vi: hiện tượng áp điện
-  home: F7/03-what-symmetry-forbids-at-once
+  home: F7/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage
   prerequisites: [inversion-centre, crystal]
 - id: mathematical-group
   term:
