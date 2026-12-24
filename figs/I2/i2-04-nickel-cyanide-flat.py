@@ -26,11 +26,11 @@ def frame():
     return out
 
 
-@figure("i2-04-nickel-cyanide-flat", size=(FULL, 2.5), aspect="auto", kind="molecule-3d",
+@figure("i2-04-nickel-cyanide-flat", size=(FULL, 2.1), aspect="auto", kind="molecule-3d",
         alt="The same ion twice. From above: a nickel with four carbon atoms at right angles, at 186 pm, and a nitrogen behind each carbon. From the side all nine "
             "atoms lie in one line: the ion is flat.")
 def nickel_cyanide_flat(c):
-    page(c, FULL, 2.5)
+    page(c, FULL, 2.1)
     atoms = frame()
     assert max(abs(q[2]) for _, q in atoms) < 4                                          # no atom is 4 pm out of the plane
     a, b = atoms[0][1], atoms[2][1]
@@ -53,7 +53,7 @@ def nickel_cyanide_flat(c):
                 c.label(at, rf"\mathrm{{{kind}}}", pos="center", size="footnotesize", tick=True, gap=0)
         if side:
             centre(c, o, "Ni", 0.33)
-    put((3.4, 3.5), False)
-    put((10.0, 3.5), True)
+    put((3.4, 3.0), False)
+    put((10.0, 3.0), True)
     c.text((3.4, 0.4), r"\strut from above, Ni to C 186 pm", gap=0)
     c.text((10.0, 0.4), r"\strut from the side: flat", gap=0)
