@@ -83,4 +83,4 @@ On the map $z^2$ gives 2, 2, −1, −1, −1, −1 with the places $z$ and $-z$
 
 **It did not work?** If the turn by 120° brings $xy$ to $xz$ and not to $yz$, you have turned the other way round. If a card does not fit round the ball, make its hole larger.
 
-**Change one thing.** Slip $x^2-y^2$ on, and turn it slowly about the straw $z$. After 45° it lies as the card $xy$ does. So its strength goes from 3 to 0. Where on the way is it 1.5? Guess first. Then use the value $\tfrac{\sqrt3}{2}\cos 2\alpha$ for a lobe that is turned by $\alpha$ away from its straw.
+**Change one thing.** Slip $x^2-y^2$ on, and turn it slowly about the straw $z$. After 45° it lies as the card $xy$ does. So its strength goes from 3 to 0. Where on the way is it 1.5? Guess first. Then use the value $\tfrac{\sqrt3}{2}\cos 2\alpha$ for a lobe that is turned by $\alpha$ away from its straw. The place is at 22.5°, halfway between the two cards.
