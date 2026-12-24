@@ -13,7 +13,7 @@ chbFigure("slide-the-tail", (function () {
     },
     draw: function (v, m, t) {
       var f = t.f2, vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', now = NAMES.indexOf(m.say), i, k;
-      var words = vi ? ["quả cầu", "que", "màng", "lật ngược"] : ["ball", "rod", "sheet", "turned over"];
+      var words = vi ? ["quả cầu", "que", "lớp kép", "lật ngược"] : ["ball", "rod", "sheet", "turned over"];
       function line(x1, y1, x2, y2, c, w) { out += '<line x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '" stroke="' + c + '" stroke-width="' + w + '" stroke-linecap="round"/>'; }
       function disc(x, y, r) { out += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '" fill="' + FILL + '" stroke="' + HEAD + '" stroke-width="1.2"/>'; }
       function text(x, y, s, c) { out += '<text class="lab" x="' + f(x) + '" y="' + f(y) + '" text-anchor="middle"' + (c ? ' style="font-weight:600;fill:' + c + '"' : "") + ">" + s + "</text>"; }
