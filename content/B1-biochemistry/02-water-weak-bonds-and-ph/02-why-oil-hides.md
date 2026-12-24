@@ -23,7 +23,7 @@ Two oily balls in water, apart and together. The dark molecules of water stand a
 :::
 
 ::: definition def:wat-hydrophobic-effect (Hydrophobic effect) {lean="none: a definition"}
-Oily molecules or oily parts of molecules gather in water, because less oily surface then meets the water, and the water has more ways to be arranged. This is the *hydrophobic effect*. It comes from the water, and it needs no pull between the oily parts beyond the one that all molecules have.
+Oily molecules or oily parts of molecules gather in water, because less oily surface then meets the water, and the water has more ways to be arranged. This is the **hydrophobic effect**. It comes from the water, and it needs no pull between the oily parts beyond the one that all molecules have.
 :::
 
 The name means "afraid of water", and it is not a happy one. No molecule is afraid of anything. Some books also speak of a "hydrophobic bond". There is no bond: take the water away, and the effect is gone.

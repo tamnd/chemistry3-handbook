@@ -2,7 +2,7 @@
 title: Blood breathes
 ---
 
-Hold your breath, and after a while you *must* breathe. What tells you to? In most cases it is not a lack of oxygen. It is carbon dioxide that piles up, and your body notices it by the pH. Breathing is a part of the way in which blood holds its pH. How this works was the story of @sec:buf-two-doors in *Chemistry 3.0*, Volume P2. Here we ask only one new question about it. The $\mathrm{p}K_\mathrm{a}$ of this buffer is 6.1, and the blood is at 7.4. By the rules of one it should be a bad buffer. *Why does the body trust it?*
+Nobody can hold the breath for long. After a while a person *must* breathe. What tells the body to? In most cases it is not a lack of oxygen. It is carbon dioxide that piles up, and the body notices it by the pH. Breathing is a part of the way in which blood holds its pH. How this works was the story of @sec:buf-two-doors in *Chemistry 3.0*, Volume P2. Here we ask only one new question about it. The $\mathrm{p}K_\mathrm{a}$ of this buffer is 6.1, and the blood is at 7.4. By the rules of one it should be a bad buffer. *Why does the body trust it?*
 
 ## The numbers {#sec:wat-blood-numbers}
 
@@ -31,6 +31,8 @@ $$ \mathrm{pH} = 6.1 + \log \frac{22}{1.2} = 7.36 $$
 
 *Check.* Closed, the ratio falls from 20 to 6.9, nearly a factor of three, and half a unit is right for this. Open, it falls from 20 to 18.3, a factor of 0.92, and $\log 0.92 = -0.04$.
 :::
+
+The two bottles are a sum on paper. Nobody closes a bottle over an acid and baking soda, because the gas can burst it.
 
 The closed bottle loses 0.46, the open one 0.04. The same molecules do more than ten times as well when one of them can leave.
 

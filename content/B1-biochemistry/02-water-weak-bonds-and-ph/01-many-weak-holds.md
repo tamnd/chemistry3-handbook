@@ -2,7 +2,7 @@
 title: Many weak holds
 ---
 
-Break an egg into a hot pan. In a minute the clear part turns white and firm, and no cooling makes it clear again. The egg white is a solution of proteins, and each of them is a chain folded into a ball. Heat has undone the folding, and the loose chains have caught each other. Did the heat break the chains? It did not. A C-C bond costs about 350 kJ/mol, and a pan has far too little for that. So whatever held the balls in shape was something weaker than a bond. What was it?
+Somebody breaks an egg into a hot pan. In a minute the clear part turns white and firm, and no cooling makes it clear again. The egg white is a solution of proteins, and each of them is a chain folded into a ball. Heat has undone the folding, and the loose chains have caught each other. Did the heat break the chains? It did not. A C-C bond costs about 350 kJ/mol, and a pan has far too little for that. So whatever held the balls in shape was something weaker than a bond. What was it?
 
 You met the candidates one by one in *Chemistry 3.0*, Volume P1. Here they are together, because in a cell they act together.
 

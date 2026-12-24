@@ -12,7 +12,7 @@ Think about what is in them. Water from the tap has a little hydrogencarbonate. 
 
 Red cabbage shows you the pH. You know its colours from @lab:pro-cabbage-ladder: blue to violet where nothing is added, and pink in something sour. New here is a trick. Milk is white, and a colour in white milk looks pale. So each liquid gets its own two cups to compare with, one without vinegar and one with much of it.
 
-::: lab lab:wat-drops-of-vinegar (How many drops until it is pink?) {kind=home kit=kitchen,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, water 150 mL, milk 150 mL, vinegar 30 mL 5 %, coffee-filter 1 piece, syringe 1 piece, safety-glasses 2 pieces"}
+::: lab lab:wat-drops-of-vinegar (How many drops until it is pink?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, water 150 mL, milk 150 mL, vinegar 30 mL 5 %, coffee-filter 1 piece, syringe 1 piece, safety-glasses 2 pieces"}
 
 Take one hour. Half of it is waiting.
 
@@ -20,16 +20,16 @@ Take one hour. Half of it is waiting.
 
 - **Who:** an adult is there from the first step to the last. No child under six and no pet is in the room until all is put away.
 - **Not with an allergy to milk.** A person who has one does not take part and does not wash the cups.
-- **Wear:** everybody at the table wears safety glasses, because vinegar stings in the eye. The juice stains cloth.
+- **Wear:** everybody at the table wears safety glasses, because vinegar stings in the eye. Take contact lenses out if it is easy. The juice stains cloth.
 - **An adult** cuts the cabbage and pours the warm water. It is never hotter than 50 °C, because hotter water burns the skin. You begin when the juice is cold.
 - **Only food vinegar of 5 percent or less.** Vinegar essence and vinegar for cleaning are stronger and can hurt the skin and the eyes.
 - **No cleaning product in any cup, and none in place of the vinegar.** Some of them give off a poisonous gas with vinegar.
-- **Not for food.** The cups get the label "LAB, do not eat". Nobody tastes anything, and the milk does not go back into the refrigerator.
+- **Not for food.** The jar and the cups get the label "LAB, do not eat". Nobody tastes anything, and the milk does not go back into the refrigerator.
 - **The syringe** has no needle. It is new or was used for labs only, and it is never used for a medicine afterwards.
 - **A spill:** wipe it up at once, because milk on the floor is slippery.
 - **Throw away:** on the same day all cups go into the sink with much water. The cabbage goes to the food waste, and the filter into the bin. Wash the cups with soap, and keep them for labs.
 - **In an eye:** rinse at once with much water from the tap. Somebody else calls the poison centre or the emergency number *while* you rinse. Do not stop until they tell you. If nobody is with you, rinse for 15 to 20 minutes and then call [@poisoncontrolfirstaid2026].
-- **If something goes wrong, call.** The poison centre and the emergency number of your country: ______
+- **If something goes wrong:** call the emergency number at once if somebody chokes, cannot breathe, has a seizure or cannot be awakened. For the rest call the poison centre. Write both numbers here before you start: ______
 
 :::
 

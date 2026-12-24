@@ -4,7 +4,7 @@ title: Ten pairs of numbers
 
 ## Sort them by what has changed {#sec:wat-ten-question}
 
-@sec:blood-breathes ended with two hands on one ratio. In this lab of numbers you find out which hand has moved. You need a pencil and a calculator. The ten pairs in the table are **invented for this page**. They belong to no person, and this page is no help for reading a blood test. A laboratory measures more than this, and what the numbers mean for somebody is a question for a doctor.
+@sec:blood-breathes ended with two hands on one ratio. In this lab of numbers you find out which hand has moved. You need a pencil and a calculator. The ten pairs in the table are *invented for this page*. They belong to no person, and this page is no help for reading a blood test. A laboratory measures more than this, and what the numbers mean for somebody is a question for a doctor.
 
 ::: lab lab:wat-blood-numbers (Which side of the balance has moved?) {kind=data data=invented-blood-pairs}
 
@@ -36,9 +36,9 @@ The ratios of A to J are 20, 13.3, 13.3, 30, 26.7, 20, 20, 13.3, 15 and 37.1. Th
 
 **The heaps.** Only the left number: C and E. Only the right number: B and D. Both, with the pH of A: F and G. Both, with another pH: H, I and J.
 
-**B, C and H** have the same pH and three different stories. In B there is too much $\ce{CO2}$. In C there is too little $\ce{HCO3-}$. In H the $\ce{HCO3-}$ has fallen to half, and the $\ce{CO2}$ has gone down too, but not far enough. From the pH we cannot tell which it is. This is the reason why one always looks at two numbers.
+B, C and H have the same pH and three different stories. In B there is too much $\ce{CO2}$. In C there is too little $\ce{HCO3-}$. In H the $\ce{HCO3-}$ has fallen to half, and the $\ce{CO2}$ has gone down too, but not far enough. From the pH we cannot tell which it is. This is the reason why one always looks at two numbers.
 
-**F and G** have a perfect pH, and still they are not like A. In F both sides are a third lower, in G both are a third higher. The ratio is all right, and the store is not. The next acid would change F more than A. Try it with 2 mmol/L in an open bottle: A falls by 0.038, and F falls by 0.058.
+F and G have a perfect pH, and still they are not like A. In F both sides are a third lower, in G both are a third higher. The ratio is all right, and the store is not. The next acid would change F more than A. Try it with 2 mmol/L in an open bottle: A falls by 0.038, and F falls by 0.058.
 
 **The repair of C.** The $\ce{CO2}$ must go to $16/20 = 0.80$ mmol/L. The lungs can do it by deeper breathing, and then C has become F.
 
