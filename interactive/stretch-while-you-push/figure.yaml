@@ -2,7 +2,7 @@
 # data/P4/three-hydrogens. The still picture is figs/P4/p4-08-stretch-while-you-push.py.
 inputs:
   - key: s
-    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên đường đi (pm tính từ đèo)"}
+    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên con đường (pm tính từ đèo)"}
     min: -130
     max: 130
     step: 5
@@ -29,13 +29,13 @@ say:
     vi: "Bây giờ liên kết cũ dài ra, đến {b} pm, trong khi nguyên tử mới tới gần. Năng lượng là {e} kJ/mol."
   pass:
     en: "The pass: both distances are {a} pm. Nobody can say who is the old partner."
-    vi: "Đèo: cả hai khoảng cách đều là {a} pm. Không ai nói được đâu là bạn cũ."
+    vi: "Đèo: cả hai khoảng cách đều là {a} pm. Không ai nói được đâu là nguyên tử cũ."
   over:
     en: "Over the top. The new bond closes, to {a} pm, and the old one opens."
     vi: "Đã qua đỉnh. Liên kết mới khép lại, còn {a} pm, và liên kết cũ mở ra."
   end:
     en: "The second valley. The new pair is ready, and the old partner is {b} pm away."
-    vi: "Thung lũng thứ hai. Cặp mới đã xong, và bạn cũ cách {b} pm."
+    vi: "Thung lũng thứ hai. Cặp mới đã xong, và nguyên tử cũ cách {b} pm."
 checks:
   - in: {s: -100}
     out: {a: 189, b: 74.5, e: 6, say: far}

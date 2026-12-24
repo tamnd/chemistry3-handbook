@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.83pt" height="200.8pt" viewBox="0 0 383.83 200.8">
 <!-- figure o2-05-pear-and-pineapple from figs/O2/o2-05-pear-and-pineapple.py, function pear_and_pineapple; fig:acy-fruit -->
-<metadata id="m3-figure">{"name": "o2-05-pear-and-pineapple", "source": "figs/O2/o2-05-pear-and-pineapple.py", "function": "pear_and_pineapple", "labels": ["fig:acy-fruit"], "sha256": "25d0972fefa84e2b3bd553ca041ff5d2854303f17c4a29e0239f36e7ad5e8834", "kind": "photograph", "alt": "Two photographs side by side. Left: two yellow and red pears with drops of water on a tree. Right: pineapples with grey green leaves for sale."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-pear-and-pineapple", "source": "figs/O2/o2-05-pear-and-pineapple.py", "function": "pear_and_pineapple", "labels": ["fig:acy-fruit"], "sha256": "256a1bdf704dcc58fc105095fc8dce545831672ed08591721b5dbb369280fb84", "kind": "photograph", "alt": "Two photographs side by side. Left: two yellow and red pears with drops of water on a tree. Right: pineapples with grey green leaves for sale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

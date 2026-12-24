@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-02-glucose-open-and-ring from figs/O2/o2-02-glucose-open-and-ring.py, function turn; fig:add-glucose-turn -->
-<metadata id="m3-figure">{"name": "o2-02-glucose-open-and-ring", "source": "figs/O2/o2-02-glucose-open-and-ring.py", "function": "turn", "labels": ["fig:add-glucose-turn"], "sha256": "5fc744801280c52561388903c08e333ee2a656dc58e23d5518e4104f0f9170d0", "kind": "molecule-3d", "alt": "Two models with balls and sticks. Left the open chain of glucose, right the ring of six atoms. In both, carbon atom 1 has the number 1, and in the ring the bond from carbon atom 1 to the oxygen atom of the ring has a wide teal band."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-glucose-open-and-ring", "source": "figs/O2/o2-02-glucose-open-and-ring.py", "function": "turn", "labels": ["fig:add-glucose-turn"], "sha256": "c8472dae39ef20de299df761c50db9af57df77b69ebbb0055bcd51666e838e1a", "kind": "molecule-3d", "alt": "Two models with balls and sticks. Left the open chain of glucose, right the ring of six atoms. In both, carbon atom 1 has the number 1, and in the ring the bond from carbon atom 1 to the oxygen atom of the ring has a wide teal band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
