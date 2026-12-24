@@ -22,7 +22,7 @@ def way(c):
     ends = ((72, 84), (72, 84), (75, 82))
     for (f, colour, text), (a, b) in zip(LINES, ends):
         c.path([at(a, f(a)), at(b, f(b))], color=colour, width=2.0)
-    words(c, *at(84.2, 16.2), LINES[0][2], pos="right", colour=MASS)
+    words(c, *at(84.2, 17.0), LINES[0][2], pos="right", colour=MASS)
     words(c, *at(84.2, 22.1), LINES[1][2], pos="right", colour=SUGAR)
     words(c, *at(75.4, 29.4), LINES[2][2], pos="right", colour=WATER)
     for (x, y), pos, dx, dy in zip(CORNERS, ("center", "center", "center"), (-0.55, -0.75, 0.95), (-0.35, -0.3, 0.22)):

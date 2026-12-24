@@ -3,7 +3,7 @@ line. All in centimetres."""
 
 import math
 
-from _t1 import BACK, FILL, GREY, LINE, MAIN, MARK, WATER, tint, words
+from _t1 import BACK, FILL, GONE, GREY, LINE, MAIN, MARK, WATER, arrow, dotted_box, tint, words
 from _t1_02 import DRY, METAL, PALE, loaf
 
 INK = "#1b1b1b"
@@ -128,7 +128,6 @@ def block(c, x, y, text, w=1.7, h=1.2):
 def unit(c, x, y, text, ins, outs, up=None, w=1.7, h=1.5, reach=2.15, line=True, pad=0.22, gap=0.8):
     """One box with its middle at (x, y). ins and outs are lists of words for the streams from the left and to the right, up is
     the words of the water that leaves at the top."""
-    from _t1 import GONE, arrow, dotted_box
     c.path([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)], closed=True, width=1.1, fill=tint(GREY, 0.88))
     words(c, x, y, text)
     for side, streams in ((-1, ins), (1, outs)):
