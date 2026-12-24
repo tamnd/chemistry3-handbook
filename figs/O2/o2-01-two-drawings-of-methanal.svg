@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure o2-01-two-drawings-of-methanal from figs/O2/o2-01-two-drawings-of-methanal.py, function two; fig:mov-two-drawings -->
-<metadata id="m3-figure">{"name": "o2-01-two-drawings-of-methanal", "source": "figs/O2/o2-01-two-drawings-of-methanal.py", "function": "two", "labels": ["fig:mov-two-drawings"], "sha256": "4f5b3429b80d0935b0f250f60cd0188e48493935428b5f6b463609f46df7b21e", "kind": "mechanism", "alt": "Two drawings of methanal with an arrow with two heads between them. In the first one C and O share two pairs, and a curved arrow takes one of them to oxygen. In the second one C has a plus and three bonds, and O has three lone pairs and a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-two-drawings-of-methanal", "source": "figs/O2/o2-01-two-drawings-of-methanal.py", "function": "two", "labels": ["fig:mov-two-drawings"], "sha256": "042e05ebda4d87706c3c4ac959fde8b12c399fc66a7dfe56300a927da605a738", "kind": "mechanism", "alt": "Two drawings of methanal with an arrow with two heads between them. In the first one C and O share two pairs, and a curved arrow takes one of them to oxygen. In the second one C has a plus and three bonds, and O has three lone pairs and a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-02-head-and-tail from figs/O1/o1-02-head-and-tail.py, function head_and_tail; fig:drw-head-tail -->
-<metadata id="m3-figure">{"name": "o1-02-head-and-tail", "source": "figs/O1/o1-02-head-and-tail.py", "function": "head_and_tail", "labels": ["fig:drw-head-tail"], "sha256": "d71fe602b974aebfdd1ca62e2e039e7afbf1c02e8dd1d991f31927ebe001c006", "kind": "graph", "sidecar": "bcb74fab0074a5efbc23f95e30eca3c640299469c73ce48e4ad7df11ec2c668b", "alt": "Five zigzag chains of 4 to 8 carbon atoms with one OH each, and bars on a scale of powers of ten for the grams that go into a litre of water: 63, 22, 5.9, 1.7 and 0.54. Each bar is shorter than the one before by about the same piece."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-head-and-tail", "source": "figs/O1/o1-02-head-and-tail.py", "function": "head_and_tail", "labels": ["fig:drw-head-tail"], "sha256": "8552d0f63b53b9733035bcbac20fdb80fcc1ef4e560332f32c42a888c4e36f6a", "kind": "graph", "sidecar": "bcb74fab0074a5efbc23f95e30eca3c640299469c73ce48e4ad7df11ec2c668b", "alt": "Five zigzag chains of 4 to 8 carbon atoms with one OH each, and bars on a scale of powers of ten for the grams that go into a litre of water: 63, 22, 5.9, 1.7 and 0.54. Each bar is shorter than the one before by about the same piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-08-share-slider from figs/O1/o1-08-share-slider.py, function share_slider; fig:sub-share -->
-<metadata id="m3-figure">{"name": "o1-08-share-slider", "source": "figs/O1/o1-08-share-slider.py", "function": "share_slider", "labels": ["fig:sub-share"], "sha256": "e5dadd0d1e7f0db0e4adcaae1d099acf27d8e0bd4751e4596cabfd6af345c444", "kind": "graph", "sidecar": "2867beffcb2465ac269d2dbe7e176aadc33b8e57c91e498719a214c7457a6ab4", "alt": "The share of the stream with the base against the amount of base on an axis with powers of ten. Three curves rise from 0 to 100 percent: bromomethane passes 50 percent at 0.00016 mol/L, bromoethane at 0.0008 and 2-bromopropane at 0.05. The line of 2-bromo-2-methylpropane stays at 0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-share-slider", "source": "figs/O1/o1-08-share-slider.py", "function": "share_slider", "labels": ["fig:sub-share"], "sha256": "bdc13fd43a6d9ee266b7f11b5ff82f620fad1c069308f54173bbbf351a35d571", "kind": "graph", "sidecar": "2867beffcb2465ac269d2dbe7e176aadc33b8e57c91e498719a214c7457a6ab4", "alt": "The share of the stream with the base against the amount of base on an axis with powers of ten. Three curves rise from 0 to 100 percent: bromomethane passes 50 percent at 0.00016 mol/L, bromoethane at 0.0008 and 2-bromopropane at 0.05. The line of 2-bromo-2-methylpropane stays at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

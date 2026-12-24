@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-13-three-views-alcohol from figs/O1/o1-13-three-views-alcohol.py, function three_views; fig:oxy-three-views -->
-<metadata id="m3-figure">{"name": "o1-13-three-views-alcohol", "source": "figs/O1/o1-13-three-views-alcohol.py", "function": "three_views", "labels": ["fig:oxy-three-views"], "sha256": "b7d0a9b57c0e6e883ea5c2d6a26ca7bbba0f59cd7bfa15ab0e95002102160ab9", "kind": "three-views", "alt": "Three views of a drop of ethanol that dries. What you see: a small drop on a finger, with vapour that rises from it. What the particles do: molecules lie close together at the bottom, and three fly off with all their bonds whole. What the symbols say: the formula of ethanol as a liquid, an arrow, and the same formula as a gas."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-three-views-alcohol", "source": "figs/O1/o1-13-three-views-alcohol.py", "function": "three_views", "labels": ["fig:oxy-three-views"], "sha256": "78f84537061946a4975ec396602ac466dfc60453eaa02db136ce47ecf7f6a73f", "kind": "three-views", "alt": "Three views of a drop of ethanol that dries. What you see: a small drop on a finger, with vapour that rises from it. What the particles do: molecules lie close together at the bottom, and three fly off with all their bonds whole. What the symbols say: the formula of ethanol as a liquid, an arrow, and the same formula as a gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

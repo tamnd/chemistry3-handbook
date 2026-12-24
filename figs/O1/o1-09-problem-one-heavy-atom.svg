@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.16pt" height="111.67pt" viewBox="0 0 288.16 111.67">
 <!-- figure o1-09-problem-one-heavy-atom from figs/O1/o1-09-problem-one-heavy-atom.py, function heavy; fig:eli-problem-heavy -->
-<metadata id="m3-figure">{"name": "o1-09-problem-one-heavy-atom", "source": "figs/O1/o1-09-problem-one-heavy-atom.py", "function": "heavy", "labels": ["fig:eli-problem-heavy"], "sha256": "58129b1776d6c6a14d2c5e4b48d45eeb4290b989aadb065e1f88cb86c3288de6", "kind": "structure", "alt": "Two Newman circles, P and Q, with Br at the top in front, CH3 at the lower right and H at the lower left. Behind, CH3 stands at the bottom. In P H is at the upper left and D at the upper right; in Q D is at the upper left and H at the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-problem-one-heavy-atom", "source": "figs/O1/o1-09-problem-one-heavy-atom.py", "function": "heavy", "labels": ["fig:eli-problem-heavy"], "sha256": "006e3e8cbe302e589ffb9cda0c4ee66cf1d54ab18249984ccecd3144cd176a01", "kind": "structure", "alt": "Two Newman circles, P and Q, with Br at the top in front, CH3 at the lower right and H at the lower left. Behind, CH3 stands at the bottom. In P H is at the upper left and D at the upper right; in Q D is at the upper left and H at the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

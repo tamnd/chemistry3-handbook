@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o1-10-ring-gives-trans from figs/O1/o1-10-ring-gives-trans.py, function ring; fig:alk-ring-trans -->
-<metadata id="m3-figure">{"name": "o1-10-ring-gives-trans", "source": "figs/O1/o1-10-ring-gives-trans.py", "function": "ring", "labels": ["fig:alk-ring-trans"], "sha256": "f10df395df24dbef7d240552e0e77cbe975abc1f7edf60d0301cc33182608485", "kind": "structure", "sidecar": "496008c5861778a6998dfa3f1b91df78c7a63034c7066dffbc5b402a4e261fee", "alt": "Cyclohexene, an arrow with Br2, and two trans-1,2-dibromocyclohexanes, mirror images, each with one bromine atom on a wedge and one on dashes. Beside them, crossed out, the cis form with both bromine atoms on one side."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-ring-gives-trans", "source": "figs/O1/o1-10-ring-gives-trans.py", "function": "ring", "labels": ["fig:alk-ring-trans"], "sha256": "98e29f122d7c6e6ecdbe683645c1d49d2f466b83ea8c7ae844919855c9219b46", "kind": "structure", "sidecar": "496008c5861778a6998dfa3f1b91df78c7a63034c7066dffbc5b402a4e261fee", "alt": "Cyclohexene, an arrow with Br2, and two trans-1,2-dibromocyclohexanes, mirror images, each with one bromine atom on a wedge and one on dashes. Beside them, crossed out, the cis form with both bromine atoms on one side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
