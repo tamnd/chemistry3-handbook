@@ -20,7 +20,7 @@ inputs:
     start: -1
 readout:
   - key: shift
-    label: {en: "Shift of the line", vi: "Độ dịch chuyển của vạch"}
+    label: {en: "Shift of the line", vi: "Độ chuyển dịch của vạch"}
     unit: "ppm"
     digits: 2
   - key: way
