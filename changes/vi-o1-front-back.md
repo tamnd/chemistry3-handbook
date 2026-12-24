@@ -1,0 +1,1 @@
+- Added: the front pages and the back pages of O1, "Organic Chemistry I", in Vietnamese, with the Vietnamese title of the volume and the labels of six figures.

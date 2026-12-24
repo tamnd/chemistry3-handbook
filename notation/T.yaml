@@ -120,6 +120,12 @@ symbols:
     concept: relative-humidity
     volume: T1/06-gases-liquids-and-vapour-pressure
     local: false
+  - latex: \omega
+    macro: ""
+    meaning: "humidity ratio, the mass of water vapour for each kilogram of dry air"
+    concept: humidity-ratio
+    volume: T1/06-gases-liquids-and-vapour-pressure
+    local: false
   - latex: Z
     macro: ""
     meaning: "compression factor, as in P1 Chapter 13; no atomic number in this volume"

@@ -1,1 +1,0 @@
-- Fixed: F3 was read as one book. References in Chapters 1, 2, 4, 9 and 13 point to the right place, large numbers have one form, and the mean has one sign in all chapters. The kit page now names the coins that Chapter 12 needs, and the preface says that some derivations have a Lean box. The index has more words, as detection limit, bootstrap, Birge ratio and dark uncertainty.

@@ -1,0 +1,56 @@
+# I2, chapter 3. The three drawings of fig:cis-same-or-different: B above and in front on the left (1), both B in front (2), B above and below (3). Drawing 2
+# stands on the left. An ideal octahedron, not measured. By hand: from drawing 1 a turn of 90 degrees brings the lower B to the front right, and a tilt of 90
+# degrees brings the upper B forward to the front left. Then all six letters fit. In drawing 3 the two B are always across from each other.
+uses: space
+inputs:
+  - key: drawing
+    label: {en: "On the right: drawing 1 or drawing 3", vi: "Bên phải: hình 1 hoặc hình 3"}
+    min: 1
+    max: 3
+    step: 2
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 15
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 15
+    start: 0
+readout:
+  - key: places
+    label: {en: "Balls that stand on a ball of the left model, of 6", vi: "Số quả cầu nằm đúng chỗ của một quả cầu bên trái, trên 6"}
+    unit: ""
+    digits: 0
+  - key: fit
+    label: {en: "B that stand on a B, of 2", vi: "Số B nằm đúng chỗ của một B, trên 2"}
+    unit: ""
+    digits: 0
+say:
+  fits:
+    en: "Everything fits. The two drawings show the same ion, seen from two sides."
+    vi: "Tất cả đều trùng khít. Hai hình vẽ là cùng một ion, nhìn từ hai phía."
+  half:
+    en: "The shapes fit, and one B stands on a B. The other one does not. Go on turning."
+    vi: "Hai hình khối trùng khít và một B nằm đúng chỗ của một B. B còn lại thì không. Hãy xoay tiếp."
+  wrong:
+    en: "The shapes fit, and no B stands on a B. Go on turning."
+    vi: "Hai hình khối trùng khít nhưng không B nào nằm đúng chỗ của một B. Hãy xoay tiếp."
+  between:
+    en: "The model on the right stands between two positions."
+    vi: "Mô hình bên phải đang nằm giữa hai vị trí."
+checks:
+  - in: {drawing: 1, turn: 0, tilt: 0}
+    out: {places: 6, fit: 1, say: half}
+  - in: {drawing: 1, turn: 90, tilt: 90}
+    out: {places: 6, fit: 2, say: fits}
+  - in: {drawing: 1, turn: 15, tilt: 0}
+    out: {places: 2, fit: 0, say: between}
+  - in: {drawing: 3, turn: 0, tilt: 0}
+    out: {places: 6, fit: 0, say: wrong}
+  - in: {drawing: 3, turn: -90, tilt: -90}
+    out: {places: 6, fit: 1, say: half}

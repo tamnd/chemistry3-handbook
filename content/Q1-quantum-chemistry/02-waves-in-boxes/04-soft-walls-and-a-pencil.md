@@ -21,7 +21,7 @@ Two values and one bend give the next value. The dashed line goes straight on. T
 :::
 
 Now take the bend from @eq:box-pencil-form, with steps of $s = 0.05$ nm. Then $26.25 \times 0.05^2 = 0.0656$, and the rule for the pencil has two lines:
-$$ \text{new change} = \text{old change} + 0.0656\,(V - E) \times \text{height}, $$
+$$ \text{new change} = \text{old change} + \qty{0.0656}{}\,(V - E) \times \text{height}, $$
 $$ \text{new height} = \text{height} + \text{new change}. $$ {#eq:box-pencil-rule}
 
 Take energies in eV. Inside the well $V - E$ is negative, so the change gets more and more negative, and the curve turns down. In the wall $V - E$ is positive, and the curve turns up.
