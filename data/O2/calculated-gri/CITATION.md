@@ -29,7 +29,7 @@ The methods:
 
 - The energies are those of molecules at rest. The motion of the atoms at zero temperature, the heat and the entropy are not in them. A reaction that joins two molecules into one loses entropy, so its Gibbs energy goes down by less, by some tens of kJ/mol at room temperature.
 - There is no solvent. In ether the metal holds two molecules of the solvent, before and after the reaction, and this changes the depths. We did not calculate by how much. The book says only that both ways go far down.
-- One reaction of the table has measured heats: ethene and water to methanal and methane. The measured heats give +6 kJ/mol, and our method gives @@TEST@@ kJ/mol. With other functionals and more functions we got -8 kJ/mol (PBE0 with def2-TZVP) and -2 kJ/mol (r2SCAN with def2-QZVP). So a depth of this data set can be wrong by about 20 kJ/mol, and `fetch.py --check` allows 25.
+- One reaction of the table has measured heats: ethene and water to methanal and methane. The measured heats give +6 kJ/mol, and our method gives -11 kJ/mol. With other functionals and more functions we got -8 kJ/mol (PBE0 with def2-TZVP) and -2 kJ/mol (r2SCAN with def2-QZVP). So a depth of this data set can be wrong by about 20 kJ/mol, and `fetch.py --check` allows 25.
 - Each energy was calculated with one form of the molecule, the one that the first places lead to.
 - The text gives the depths to the nearest ten kJ/mol with the word *about*, and nothing in the book depends on them more closely than on their sign and their rough size.
 - The misfit of the charges and what they cannot show are described in `data/O1/charges-o1/CITATION.md`.

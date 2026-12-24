@@ -9,3 +9,12 @@ layout:
     - [-1, 0]
     - [0, 0]
     - [1, 0]
+space:
+  source: "calculated: the places with the least energy by B3LYP/def2-SVPD, data/O2/calculated-gri"
+  xyz:
+    - [0.0000, 0.0000, 0.0000]
+    - [2.0827, 0.0000, 0.0000]
+    - [4.4633, 0.0000, 0.0000]
+    - [-0.4049, 1.0252, 0.0000]
+    - [-0.4050, -0.5126, 0.8878]
+    - [-0.4050, -0.5126, -0.8878]

@@ -22,7 +22,7 @@ You do not have to believe the numbers of a table for this. @fig:gri-changes-sid
 Bromomethane and methylmagnesium bromide, calculated with one method. Red with a minus is rich, and blue with a plus is poor. Look at the left end, the carbon atom with its three hydrogen atoms: it goes from blue to red. The carbon atom by itself is red in both, because it also pulls at the pairs of its hydrogen atoms. The model has no solvent.
 :::
 
-@@CHARGES@@
+Add up the four charges of the $\ce{CH3}$ group in each molecule. In bromomethane the group has +0.12 of a proton charge, and in methylmagnesium bromide it has −0.31. The metal atom carries +0.76, and the bromine atom beside it −0.44.
 
 An atom in a molecule has no charge that somebody could measure (@sec:whe-meaning). So do not learn these numbers by heart. Learn the direction, because the usual methods agree on it.
 
