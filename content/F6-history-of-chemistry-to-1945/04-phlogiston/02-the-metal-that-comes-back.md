@@ -72,7 +72,7 @@ This is why the theory worked so well. It is not a wild guess that was lucky eig
 
 A dictionary makes the pattern visible.
 
-::: remark box:phg-dictionary (A small dictionary)
+::: remark rem:phg-dictionary (A small dictionary)
 
 | | In the language of phlogiston | In the language of oxygen |
 | --- | --- | --- |
