@@ -24,8 +24,8 @@ You need half an hour and a stair that you use anyway. No phone with a sensor, o
 - **Eyes:** safety glasses are not needed, because nothing splashes or flies. You need to see each step.
 - **Throw away:** there is nothing to throw away. The sheet with your table is for your notebook.
 - **The app:** one that shows the pressure does not need your name, your place or money. If it asks for them, take another one.
-- *Small children* do not run ahead on the stairs.
-- *If somebody falls* and cannot get up, or was hit on the head, do not move the person. Call the emergency number at once. Write the number here before you start: ______
+- *A child under six* does not come along. It stays with another adult, because the adult of the lab reads a phone and has one hand on the rail. No child runs ahead on the stairs.
+- *If somebody falls* and cannot get up, or was hit on the head, call the emergency number at once. Do the same for a person with a pain in the chest, or for one who does not get enough breath. That person stops and sits down. Write the number here before you start: ______
 
 :::
 
@@ -89,7 +89,7 @@ The readings of the table against the height. Open rings: invented, on the way u
 These are the causes that we expect, because nobody has sent a result yet.
 
 - **The app shows no number.** Many phones do not have this sensor. Take our readings.
-- **The numbers of up and down lie far apart.** The weather changes. When a storm comes, the pressure can fall by a hectopascal in an hour, which is as much as three floors. Do it again on a quiet day, and faster.
+- **The numbers of up and down lie far apart.** The weather changes. When a storm comes, the pressure can fall by a hectopascal in an hour, which is as much as three floors. Do it again on a quiet day, and read only on each second floor. Climb as calmly as before.
 - **One floor is out of line.** In a house with a fan or in a strong wind, a door that shuts makes a small push. Wait until the number is quiet.
 - **The number follows slowly.** Some apps show a mean over many seconds. Wait for half a minute on each floor.
 

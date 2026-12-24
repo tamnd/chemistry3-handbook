@@ -6,9 +6,9 @@ title: The Air We Have
 Two gases in one room: oxygen, and here and there a molecule of methane. Together they could become water and carbon dioxide. Why are they still here? The methane is drawn far too often. A drawing.
 :::
 
-Turn on a gas stove, and a small blue flame burns under the pot. What burns is methane. What it burns in is the oxygen of the kitchen. From the two come carbon dioxide and water, and so much heat that your soup boils.
+On a gas stove, a small blue flame burns under a pot of soup. What burns is methane. What it burns in is the oxygen of the kitchen. From the two come carbon dioxide and water, and so much heat that the soup boils.
 
-Now go outside, far from any kitchen. The air has oxygen in it, one fifth of all its molecules. It also has methane, about two molecules in a million. The two have been in the same air for as long as there have been people. They meet all the time: each molecule in the air is hit billions of times in a second.
+Now think of the air outside, far from any kitchen. It has oxygen in it, one fifth of all its molecules. It also has methane, about two molecules in a million. The two have been in the same air for as long as there have been people. They meet all the time: each molecule in the air is hit billions of times in a second.
 
 So why is there still methane?
 
