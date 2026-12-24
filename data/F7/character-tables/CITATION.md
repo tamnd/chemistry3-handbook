@@ -2,6 +2,8 @@
 
 Fifteen character tables, found by a program of Chemistry 3.0. No table was copied and nothing was downloaded. Everybody can make the same file with `fetch.py`.
 
+A list to compare with stands at <https://en.wikipedia.org/wiki/List_of_character_tables_for_chemically_important_3D_point_groups>, opened on 24 December 2026. A program compared all fifteen tables with it: the names of the rows, the sizes of the classes and the 666 numbers are the same.
+
 ## File
 
 `extract/tables.csv` has one line for each number of each table, 666 in all.
