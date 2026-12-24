@@ -53,13 +53,13 @@ readout:
 say:
   many:
     en: "Three pairs or more must part. Take the bottle with the most lines and give it a place of its own."
-    vi: "Còn ít nhất ba cặp phải tách ra. Hãy chọn chai có nhiều đường nối nhất và cho nó một chỗ riêng."
+    vi: "Còn ít nhất ba cặp phải tách ra. Hãy chọn chai có nhiều nét nối nhất và cho nó một chỗ riêng."
   near:
     en: "Nearly done. One move may bring two others together, so look at the whole shelf after it."
-    vi: "Gần xong rồi. Một lần chuyển có thể làm hai chai khác gặp nhau, nên hãy nhìn lại cả kệ."
+    vi: "Gần xong rồi. Một lần dời có thể làm hai chai khác gặp nhau, nên hãy nhìn lại cả kệ."
   good:
     en: "Every bottle has neighbours it can stand with. Could it be done with one place less?"
-    vi: "Chai nào cũng có chai bên cạnh phù hợp. Hãy thử dùng ít hơn một chỗ."
+    vi: "Chai nào cũng có hàng xóm mà nó đứng chung được. Hãy thử dùng ít hơn một chỗ."
 # By hand: at the start the places 2 (base, salt) and 3 (oxidizer, nitric acid) hold one bad pair each. With all seven on place 1 there are
 # 21 pairs; acetic acid with acetone and the two salts may stay, so 19 must part.
 checks:

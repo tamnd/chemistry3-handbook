@@ -1,0 +1,1 @@
+- Fixed: P3 in Vietnamese, Chapter 11, "Salt on the Road": the line on the table of Pitzer, Peiper and Busey printed the raw key of the source. It now has the three names and the citation, as in English.

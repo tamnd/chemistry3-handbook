@@ -1,0 +1,52 @@
+# B1, chapter 5. Ribonuclease from 7RSA (data/B1/ribonuclease-bridges): the smooth way through the α carbons, the four S-S bridges and the rings of
+# histidine 12 and histidine 119. The still picture is figs/B1/b1-05-ribonuclease-in-space.py.
+uses: space
+inputs:
+  - key: pair
+    label: {en: "0 histidines, 1 to 4 a bridge", vi: "0 hai histidine, 1 đến 4 một cầu nối"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 120
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: apart
+    label: {en: "Places from one to the other along the chain", vi: "Số vị trí từ gốc này đến gốc kia dọc theo chuỗi"}
+    digits: 0
+  - key: far
+    label: {en: "Distance between their nearest N or S atoms", vi: "Khoảng cách giữa hai nguyên tử N hoặc S gần nhất"}
+    unit: "Å"
+    digits: 1
+say:
+  rings:
+    en: "Two histidines do the cutting. Follow the chain from one to the other: it is a long way round. In space they are neighbours, and only the fold makes them so."
+    vi: "Hai histidine làm việc cắt. Hãy đi dọc chuỗi từ gốc này sang gốc kia: đường vòng rất dài. Trong không gian chúng là hàng xóm, và chỉ nhờ nếp gấp."
+  bridge:
+    en: "One S-S bridge. It joins two places that are far apart in the chain, and its two S atoms are bonded, about 2.0 Å from each other."
+    vi: "Một cầu S-S. Nó nối hai vị trí cách xa nhau trong chuỗi, và hai nguyên tử S của nó liên kết với nhau, cách nhau khoảng 2,0 Å."
+  short:
+    en: "The bridge with the shortest loop. Its two cysteines are only 7 places apart, so this bridge takes the least freedom from the chain."
+    vi: "Cầu nối có vòng ngắn nhất. Hai cysteine của nó chỉ cách nhau 7 vị trí, nên cầu này lấy đi ít tự do nhất của chuỗi."
+# By another way: the distances from the rounded places, computed in Python.
+checks:
+  - in: {pair: 0, turn: 120, tilt: 0}
+    out: {apart: 107, far: 6.346187832, say: rings}
+  - in: {pair: 1, turn: -90, tilt: -30}
+    out: {apart: 52, far: 1.978231533, say: bridge}
+  - in: {pair: 2, turn: -45, tilt: 0}
+    out: {apart: 7, far: 1.974715169, say: short}
+  - in: {pair: 3, turn: 0, tilt: 30}
+    out: {apart: 58, far: 2.003871253, say: bridge}
+  - in: {pair: 4, turn: 45, tilt: 60}
+    out: {apart: 55, far: 2.016953148, say: bridge}

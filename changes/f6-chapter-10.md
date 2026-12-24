@@ -1,0 +1,2 @@
+- Added: F6 Chapter 10, "Colour and Money": the violet of 1856 and the seven people behind it, what a clamp of metal does for a dye on cotton, a field of indigo in Bengal in the minutes of 1860, the works laboratory with 148 chemists, and the land under indigo in India from 1894 to 1926 in three sources that do not agree. With a home lab on tea and three cloths, a data lab, three moving figures and 15 problems.
+- Changed: F6 has a budget of 745 pages, from Chapters 5 and 9, which are built and counted.
