@@ -153,7 +153,7 @@ Khoảng 29 µL, 1,2 µmol hay 34 µg. Trong 5 L không khí, đó là khoảng 
 :::
 
 ::: hint exr:alk-banana-in-a-day
-Hãy nhân tốc độ với khối lượng tính bằng kilogram và với 24 giờ. Rồi hãy đi từ thể tích đến lượng chất nhờ 24 L/mol, và đến khối lượng nhờ 28 g/mol. Một phần trong một triệu là 1 µL khí ấy trong 1 L không khí.
+Hãy nhân tốc độ với khối lượng tính bằng kilôgam và với 24 giờ. Rồi hãy đi từ thể tích đến lượng chất nhờ 24 L/mol, và đến khối lượng nhờ 28 g/mol. Một phần trong một triệu là 1 µL khí ấy trong 1 L không khí.
 
 Một cái túi thật thay đổi điều gì? Giấy không kín, nên một phần khí thoát ra. Mặt khác, chẳng bao lâu quả bơ cũng làm ra ethene. Và 10 µL là đầu trên: một quả chuối xanh cho 0,3 [@gross2016]. Vậy cho vào túi thì phải là một quả chuối *chín*.
 :::

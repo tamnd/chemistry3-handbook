@@ -75,7 +75,7 @@ Hãy chứng tỏ rằng nhiệt của sự chuyển từ (*Z*)- sang (*E*)-but-
 :::
 
 ::: exercise exr:alk-banana-in-a-day {level=3 kind=estimation}
-Một quả chuối đang chín ở 20 °C toả ra tới 10 µL ethene cho mỗi kilogram và mỗi giờ [@gross2016]. Phần bạn ăn và vỏ của nó cộng lại nặng khoảng 120 g. Hãy ước lượng thể tích, lượng chất và khối lượng của ethene từ một quả chuối trong một ngày. Một mol khí chiếm 24 L ở nhiệt độ này. Rồi hãy cho khí ấy vào một túi giấy 5 L không để mất gì. Không khí trong túi có đủ mạnh để làm chín một quả khác không, nếu 10 phần trong một triệu là đủ? Một cái túi thật làm gì với câu trả lời của bạn?
+Một quả chuối đang chín ở 20 °C toả ra tới 10 µL ethene cho mỗi kilôgam và mỗi giờ [@gross2016]. Phần bạn ăn và vỏ của nó cộng lại nặng khoảng 120 g. Hãy ước lượng thể tích, lượng chất và khối lượng của ethene từ một quả chuối trong một ngày. Một mol khí chiếm 24 L ở nhiệt độ này. Rồi hãy cho khí ấy vào một túi giấy 5 L không để mất gì. Không khí trong túi có đủ mạnh để làm chín một quả khác không, nếu 10 phần trong một triệu là đủ? Một cái túi thật làm gì với câu trả lời của bạn?
 :::
 
 ::: exercise exr:alk-one-hand-only {level=3 kind=context}

@@ -79,9 +79,9 @@ How crowded is the pool? For copper the number is easy to find, because each ato
 
 ::: example ex:met-electrons-in-a-gram (Electrons in one cubic centimetre)
 One cubic centimetre of copper has a mass of 8.93 g [@robie1995]. One atom has the mass 63.5 u, and 1 u is $1.66 \times 10^{-24}$ g.
-$$ 63.5 \times 1.66 \times 10^{-24}\ \mathrm{g} = 1.054 \times 10^{-22}\ \mathrm{g} $$
+$$ \qty{63.5}{} \times \qty{1.66e-24}{}\ \mathrm{g} = \qty{1.054e-22}{}\ \mathrm{g} $$
 Divide the mass of the cube by the mass of one atom.
-$$ \frac{8.93\ \mathrm{g}}{1.054 \times 10^{-22}\ \mathrm{g}} = 8.47 \times 10^{22} $$
+$$ \frac{\qty{8.93}{}\ \mathrm{g}}{\qty{1.054e-22}{}\ \mathrm{g}} = \qty{8.47e22}{} $$
 So a cube of copper as large as a small game die has about $8.5 \times 10^{22}$ atoms. It has as many electrons in its pool.
 :::
 

@@ -1,0 +1,59 @@
+# O2 Organic Chemistry II (quantities/README.md)
+#
+# O2 takes the letters of O1 and P2 for energies, constants and rates. The entries here are the signs that are new in O2 or that have another meaning than in those volumes (docs/plan/volumes/O2.md, Section 1). The constant k_B of this volume is the rate constant with base; Boltzmann's constant does not occur. The writer of a chapter adds its own.
+
+- symbol: K_\mathrm{h}
+  name: hydration constant
+  dim: 1
+  unit: 1
+  home: O2/02-addition
+- symbol: K_\mathrm{E}
+  name: enol constant
+  dim: 1
+  unit: 1
+  home: O2/06-the-alpha-carbon
+- symbol: k_\mathrm{h}
+  name: rate constant of hydrolysis at a fixed pH
+  dim: T^-1
+  unit: 1/s
+  home: O2/05-acyl-substitution
+- symbol: k_\mathrm{A}
+  name: rate constant of hydrolysis with acid
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: O2/05-acyl-substitution
+- symbol: k_\mathrm{N}
+  name: rate constant of hydrolysis with water
+  dim: T^-1
+  unit: 1/s
+  home: O2/05-acyl-substitution
+- symbol: k_\mathrm{B}
+  name: rate constant of hydrolysis with base
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: O2/05-acyl-substitution
+- symbol: \delta
+  name: chemical shift
+  dim: 1
+  unit: 1
+  home: O2/06-the-alpha-carbon
+- symbol: y
+  name: yield of one step
+  dim: 1
+  unit: 1
+  home: O2/14-peptides-and-acyl-transfer
+- symbol: n
+  name: number of steps
+  dim: 1
+  unit: 1
+  home: O2/15-the-second-map
+- symbol: d
+  name: length of a bond
+  dim: L
+  unit: m
+  home: O2/01-one-group-four-moves
+- symbol: q
+  name: charge at one end of a dipole
+  dim: I T
+  unit: C
+  home: O2/01-one-group-four-moves

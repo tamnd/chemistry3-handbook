@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Mô hình decane trong sách là một đường gấp khúc thẳng. Ở @ex:trn-decane-straight, chỉ một phân tử trong mười hai có hình dạng ấy. Vậy decane dài bao nhiêu, tính từ đầu này đến đầu kia, nếu lấy trung bình của nhiều phân tử?
+Mô hình decane trong sách là một nét gấp khúc thẳng. Ở @ex:trn-decane-straight, chỉ một phân tử trong mười hai có hình dạng ấy. Vậy decane dài bao nhiêu, tính từ đầu này đến đầu kia, nếu lấy trung bình của nhiều phân tử?
 
 Một sợi kẽm nhung trả lời được câu này, nếu ta để cho sự tình cờ bẻ nó. Hãy viết lời đoán của bạn trước khi bắt đầu. Mạch duỗi thẳng của bài này đo được 14,7 cm từ đầu này đến đầu kia. Trung bình của mười mạch do sự tình cờ bẻ là ______ cm.
 
@@ -34,7 +34,7 @@ Mạch cần 18 cm. Hãy đo đoạn ấy ở giữa sợi kẽm. Phần thừa 
 **Việc của bạn.**
 
 1. **Các dấu.** Đánh mười dấu lên sợi kẽm, dấu này cách dấu trước 2,0 cm, từ đầu dán băng dính này đến đầu kia. Đó là mười nguyên tử carbon, và chín đoạn ở giữa chúng là các liên kết.
-2. **Hình mẫu.** Trên một tờ giấy, vẽ một mặt đồng hồ có ba nan, ở số 12, số 4 và số 8. Nó cho bạn thấy một phần ba vòng xoay. Trên tờ kia, vẽ một đường gấp khúc phẳng: chín vạch dài 2,0 cm với góc 109,5° ở mỗi đỉnh. Bẻ sợi kẽm cho đến khi nó nằm đúng lên hình mẫu. Đo từ dấu đầu tiên đến dấu cuối cùng. Bạn phải được 14,7 cm.
+2. **Hình mẫu.** Trên một tờ giấy, vẽ một mặt đồng hồ có ba nan, ở số 12, số 4 và số 8. Nó cho bạn thấy một phần ba vòng xoay. Trên tờ kia, vẽ một nét gấp khúc phẳng: chín vạch dài 2,0 cm với góc 109,5° ở mỗi đỉnh. Bẻ sợi kẽm cho đến khi nó nằm đúng lên hình mẫu. Đo từ dấu đầu tiên đến dấu cuối cùng. Bạn phải được 14,7 cm.
 3. **Các tờ phiếu.** Cắt hai mươi tờ phiếu bằng nhau. Viết "thẳng" lên 14 tờ, "+" lên 3 tờ, và "−" lên 3 tờ. Gấp chúng lại và trộn trong một cái cốc.
 4. **Bốc thăm.** Đoạn đầu và đoạn cuối chỉ có nguyên tử hydrogen ở đầu ngoài, nên xoay ở đó không dời nguyên tử carbon nào. Cứ để yên hai đoạn này. Với mỗi liên kết trong bảy liên kết ở phía trong, hãy bốc một tờ phiếu, ghi lại, rồi *bỏ nó trở vào cốc* trước lần bốc sau.
 5. **Xoay.** Đi dọc theo mạch từ liên kết trong đầu tiên đến liên kết trong cuối cùng. Nhìn dọc liên kết, và cầm sợi kẽm sao cho đoạn trước nó, đoạn đi về phía bạn, chỉ vào số 6 trên mặt đồng hồ. Đoạn ở phía sau liên kết bây giờ phải chỉ vào số 12 nếu phiếu là "thẳng", vào số 4 nếu là "+", và vào số 8 nếu là "−". Nếu nó chỉ vào chỗ khác, hãy mở đỉnh ấy ra cho thẳng, rồi bẻ lại đúng góc cũ theo hướng đúng. Hãy kiểm tra cả những liên kết "thẳng", vì mỗi đỉnh bạn bẻ đều kéo theo phần còn lại của sợi kẽm. Sợi kẽm bật lại một chút, nên hãy bẻ quá tay một tí rồi để nó tự về chỗ.

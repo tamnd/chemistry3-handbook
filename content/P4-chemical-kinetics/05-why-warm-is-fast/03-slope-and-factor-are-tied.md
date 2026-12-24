@@ -17,7 +17,7 @@ The five points of 1921 and the way to $1/T = 0$. All that was measured lies in 
 The five points stand between $2.957 \times 10^{-3}$ and $3.354 \times 10^{-3}\ \mathrm{K}^{-1}$. Their middle is at $3.149 \times 10^{-3}$. So from the middle to the left edge it is eight times as far as from the first point to the last. Hold a ruler by a short piece at its end, and move your hand a little. The far end swings.
 
 How much does it swing? The line turns about the middle of its points. If $E_\mathrm{a}$ grows by 1 kJ/mol, then $\ln A$ grows by
-$$ \frac{1000}{8.314} \times 3.149 \times 10^{-3} = 0.379, $$
+$$ \frac{1000}{\qty{8.314}{}} \times \qty{3.149e-3}{} = \qty{0.379}{}, $$
 and $A$ grows by the factor $\mathrm{e}^{0.379} = 1.46$. One kilojoule in the slope is worth 46 percent in the factor. This is the whole secret of the two groups.
 
 ::: example ex:war-n2o5 (Slope, factor and their tie)

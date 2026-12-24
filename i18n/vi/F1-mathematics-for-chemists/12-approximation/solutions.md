@@ -19,8 +19,8 @@ reviewed_by: ""
 1. $1 - 0{,}2 + 0{,}02 = 0{,}82$. Số hạng tiếp theo là $-0{,}2^3/6 = -0{,}0013$. Vậy giá trị đúng nằm giữa 0,8187 và 0,8200. Nó là 0,81873.
 2. Độ cao là 1, độ dốc là 0, và độ cong là $-1$. Vậy $\cos x \approx 1 - x^2/2$. Không có số hạng với $x$, vì tại 0 đường cong nằm ngang.
 3. $0{,}05 - 0{,}05^2/2 = 0{,}04875$. Số hạng tiếp theo là $0{,}05^3/3 = 0{,}00004$, nên đáp số đúng đến khoảng bốn chữ số sau dấu phẩy. Giá trị đúng là 0,04879.
-4. Không. Độ cứng là độ cong ở đáy giếng. Năng lượng để phá liên kết là độ cao của vách ở rất xa phía ngoài. Hai giếng có thể có cùng độ cong mà sâu khác nhau.
-5. Không. Đường cong của một lò xo hoàn hảo giống nhau ở hai phía, nên các nguyên tử dao động vào và ra xa như nhau. Trung bình đứng yên tại chỗ. Chỉ số hạng còn thiếu, thứ làm giếng dốc hơn ở phía trong, mới đẩy trung bình ra phía ngoài.
+4. Không. Độ cứng là độ cong ở đáy thung lũng. Năng lượng để phá liên kết là độ cao của sườn ở rất xa phía ngoài. Hai thung lũng có thể có cùng độ cong mà sâu khác nhau.
+5. Không. Đường cong của một lò xo hoàn hảo giống nhau ở hai phía, nên các nguyên tử dao động vào và ra xa như nhau. Trung bình đứng yên tại chỗ. Chỉ số hạng còn thiếu, thứ làm thung lũng dốc hơn ở phía trong, mới đẩy trung bình ra phía ngoài.
 :::
 
 ::: answer chk:which-term-may-go
