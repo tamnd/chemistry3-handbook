@@ -1,0 +1,49 @@
+# O2, chapter 2. The open form of glucose and its ring of six, as models that turn. The places of the atoms are those of
+# structures/glucose-open.yaml and structures/beta-d-glucose.yaml, which are calculated shapes. The still picture is
+# figs/O2/o2-02-glucose-open-and-ring.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 0 the open form, 1 the ring", vi: "Hiện: 0 dạng mở, 1 dạng vòng"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 50
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -50
+readout:
+  - key: atoms
+    label: {en: "Atoms in the molecule", vi: "Số nguyên tử trong phân tử"}
+    digits: 0
+  - key: ring
+    label: {en: "Atoms in the ring", vi: "Số nguyên tử trong vòng"}
+    digits: 0
+  - key: oh
+    label: {en: "OH groups", vi: "Số nhóm OH"}
+    digits: 0
+  - key: near
+    label: {en: "Oxygen atoms bonded to carbon atom 1", vi: "Số nguyên tử oxygen gắn với carbon số 1"}
+    digits: 0
+say:
+  open:
+    en: "The open form. Carbon atom 1 has one oxygen atom, with a double bond. Count five carbon atoms along the chain and find the OH group that closes the ring of six."
+    vi: "Dạng mở. Carbon số 1 có một nguyên tử oxygen với liên kết đôi. Hãy đếm năm nguyên tử carbon dọc theo mạch và tìm nhóm OH sẽ khép vòng sáu cạnh."
+  ring:
+    en: "The ring. The wide bond is new. Carbon atom 1 has two oxygen atoms now: the one of the ring, and the old one of C=O, which is an OH group."
+    vi: "Dạng vòng. Liên kết đậm là liên kết mới. Bây giờ carbon số 1 có hai nguyên tử oxygen: một của vòng, và nguyên tử cũ của C=O, nay là nhóm OH."
+# Counted by hand in the two formulas.
+checks:
+  - in: {pick: 0}
+    out: {atoms: 24, ring: 0, oh: 5, near: 1, say: open}
+  - in: {pick: 1}
+    out: {atoms: 24, ring: 6, oh: 5, near: 2, say: ring}

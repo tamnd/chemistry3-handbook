@@ -32,7 +32,7 @@ $$ \Delta G = RT\ln\frac{p_2}{p_1}. $$ {#eq:gib-g-gas}
 **The border** runs around one mole at 25 °C.
 
 **Liquid water.** Its mean volume between the two pressures is 18.03 cm³. So
-$$ \Delta G = 18.03\times10^{-6}\times99\times10^5 = \qty{178.5}{J} = \qty{0.179}{kJ}. $$
+$$ \Delta G = \qty{18.03e-6}{}\times99\times10^5 = \qty{178.5}{J} = \qty{0.179}{kJ}. $$
 
 **An ideal gas.** $\Delta G = 8.314\times298.15\times\ln 100 = \qty{11.4}{kJ}$.
 
@@ -75,7 +75,7 @@ This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Wa
 **Two values.** Compute $\Delta G^\circ/T$. At 25 °C it is $8.314\times\ln(1/0.03170) = 28.70$ J/K, and at 75 °C it is $8.314\times\ln(1/0.38597) = 7.91$ J/K.
 
 **The slope.** $1/T$ is 3.3540 and 2.8723 in units of $10^{-3}$ K⁻¹. So the slope is
-$$ \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
+$$ \frac{\qty{28.70}{} - \qty{7.91}{}}{(\qty{3.3540}{}-\qty{2.8723}{})\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
 and this is $\Delta H^\circ$. A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
 :::
 

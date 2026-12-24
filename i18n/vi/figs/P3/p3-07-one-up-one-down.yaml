@@ -1,0 +1,5 @@
+"$\\text{slope}\\times x\\;(\\mathrm{cm³/mol})$": "$\\text{độ dốc}\\times x\\;(\\mathrm{cm³/mol})$"
+"alcohol, $x_\\mathrm{B}\\,\\mathrm{d}V_\\mathrm{B}/\\mathrm{d}x_\\mathrm{B}$": "cồn, $x_\\mathrm{B}\\,\\mathrm{d}V_\\mathrm{B}/\\mathrm{d}x_\\mathrm{B}$"
+"water, $x_\\mathrm{A}\\,\\mathrm{d}V_\\mathrm{A}/\\mathrm{d}x_\\mathrm{B}$": "nước, $x_\\mathrm{A}\\,\\mathrm{d}V_\\mathrm{A}/\\mathrm{d}x_\\mathrm{B}$"
+"the sum": "tổng"
+"Two curves over the mole fraction of alcohol from 0 to 0.75. The one of the alcohol starts below zero, rises to a peak near 0.15 and falls slowly. The one of the water is its mirror image below. Small grey points on the zero line are the sum.": "Hai đường cong theo phần mol của cồn từ 0 đến 0,75. Đường của cồn bắt đầu dưới số không, lên đến đỉnh ở gần 0,15 rồi giảm chậm. Đường của nước là ảnh trong gương của nó, ở phía dưới. Các điểm nhỏ màu xám trên đường số không là tổng."
