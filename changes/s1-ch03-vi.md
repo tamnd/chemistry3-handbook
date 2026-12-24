@@ -1,1 +1,0 @@
-- Added: Chapter 3 of S1, "Hard, Soft, Bendy, Stretchy", in Vietnamese, with the Vietnamese labels of 16 figures.

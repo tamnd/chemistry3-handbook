@@ -1,0 +1,5 @@
+form,celsius,start_rotation,end_rotation,half_life_minutes
+alpha,20,112.16,52.70,47.63
+beta,20,18.70,52.58,48.16
+alpha,0.2,111.46,52.10,406.2
+beta,0.2,18.43,52.10,407.9
