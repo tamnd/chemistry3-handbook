@@ -1,0 +1,61 @@
+# F7, chapter 2. Three molecules without an axis, to try a mirror and a centre on them. The still picture is figs/F7/f7-02-box-poor.py.
+# The mirror stands on the x axis at the middle of the atoms. In methanol it holds C, O and two H. The third molecule is composed from the lengths in smaller molecules.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 CHFClBr, 2 methanol, 3 CHFCl-CHFCl)", vi: "Phân tử (1 CHFClBr, 2 methanol, 3 CHFCl-CHFCl)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: do
+    label: {en: "Do (0 nothing, 1 the mirror, 2 the inversion)", vi: "Làm (0 không làm gì, 1 gương, 2 nghịch đảo)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 50
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The start. The rings mark the places of the atoms. Now try the mirror, and then the inversion."
+    vi: "Lúc bắt đầu. Các vòng đánh dấu chỗ của các nguyên tử. Hãy thử gương, rồi thử phép nghịch đảo."
+  move:
+    en: "Every atom has found a place of its kind. This is a move of the molecule, and the only one besides E."
+    vi: "Mỗi nguyên tử đều tìm được chỗ cùng loại. Đây là phép đối xứng của phân tử, và là phép duy nhất ngoài E."
+  wrong:
+    en: "Some atoms stand outside the rings, or in a ring of another kind. This is no move of the molecule."
+    vi: "Có nguyên tử nằm ngoài các vòng, hoặc trong vòng của loại khác. Đây không phải là phép đối xứng của phân tử."
+checks:
+  - in: {pick: 1, do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 1, do: 1, turn: 0, tilt: 0}
+    out: {miss: 5, say: wrong}
+  - in: {pick: 1, do: 2, turn: 0, tilt: 0}
+    out: {miss: 5, say: wrong}
+  - in: {pick: 2, do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 2, do: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, do: 2, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {pick: 3, do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 3, do: 1, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {pick: 3, do: 2, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
