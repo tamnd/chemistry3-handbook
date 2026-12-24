@@ -27,10 +27,10 @@ say:
     vi: "Với mắt này hai đường gần như cùng màu, và ở màu xám cả ba đường giống nhau."
   weak:
     en: "The colours are closer together than for the usual eye, and in grey all three are alike."
-    vi: "Các màu gần nhau hơn so với mắt thường gặp, và ở màu xám cả ba đường giống nhau."
+    vi: "Các màu gần nhau hơn so với mắt của đa số người, và ở màu xám cả ba đường giống nhau."
   clear:
     en: "The three curves stay apart in all three pictures, because their lightness differs, too."
-    vi: "Ba đường vẫn tách nhau trong cả ba hình, vì độ sáng của chúng cũng khác nhau."
+    vi: "Ba đường vẫn phân biệt được trong cả ba hình, vì chúng khác nhau cả về độ sáng."
 checks:
   - in: {set: 0, eyes: 1}
     out: {other: 36.74281881509, grey: 0.9107317163695, say: weak}

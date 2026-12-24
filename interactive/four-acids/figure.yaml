@@ -37,7 +37,7 @@ readout:
 say:
   none:
     en: "One oxygen, and it holds the hydrogen. No oxygen is bare, and the acid is weak."
-    vi: "Một oxygen, và nó giữ hydrogen. Không có oxygen trần, và axit yếu."
+    vi: "Một oxygen, và nó giữ hydrogen. Không có oxygen trần, và acid yếu."
   one:
     en: "The new oxygen sits where a lone pair was. The hydrogen stays where it is."
     vi: "Oxygen mới nằm ở chỗ trước đây là một cặp electron riêng. Hydrogen vẫn ở chỗ cũ."
@@ -46,7 +46,7 @@ say:
     vi: "Hai oxygen trần. Sau khi proton rời đi, ba oxygen chia nhau điện tích."
   three:
     en: "Three bare oxygens and no lone pair on the chlorine. This is the strongest of the four."
-    vi: "Ba oxygen trần và chlorine không còn cặp electron riêng nào. Đây là axit mạnh nhất trong bốn axit."
+    vi: "Ba oxygen trần và chlorine không còn cặp electron riêng nào. Đây là acid mạnh nhất trong bốn acid."
 # By counting: with n bare oxygens there are n + 1 oxygens, and 7 + 1 - 2(n + 1) = 6 - 2n electrons are left on the chlorine.
 checks:
   - in: {bare: 0, turn: 30, tilt: 15}

@@ -64,7 +64,7 @@ def ladder_of_nacl2(c):
     y = lambda e: f(0, e)[1]
     for x0, x1 in ((1.45, 4.55), (5.6, 13.2)):
         c.segment((x0, y(0)), (x1, y(0)), color="muted", width=0.8, dash="dashed")
-    c.text((6.9, y(0)), "elements", pos="above", gap=2, size="footnotesize")
+    c.text((10.6, y(0)), "elements", pos="above", gap=2, size="footnotesize")
     # NaCl
     top = ION["Na+"] + HALF_CL2
     free = ION["Na+"] + ION["Cl-"]
