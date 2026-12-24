@@ -68,10 +68,10 @@ What is going on? Think of water behind a dam. How deep the valley lies below te
 If the ring is nearly open at the pass, most of the strain is gone there. It has helped with the climb. When the pass comes early, with the ring still closed, the strain is still in the molecule, up there as down here. Then it cancels, and it does not help at all. The two numbers of our clock cannot tell which case we have. They only tell that 427 is not the number that counts.
 
 ::: law law:str-strain-and-rate (Strain and the speed of a reaction) {lean="none: a consequence of the definition of a hill as a difference of two heights"}
-Strain lowers a hill only by the part that is gone at the pass. The strain of the start alone tells how much energy a reaction *can* give, and not how fast it goes.
+Strain lowers a hill only by the part that is gone at the pass. The strain of the start by itself tells how much energy a reaction *can* give, and not how fast it goes.
 :::
 
-Is there at least a trend? More strain, lower hill, on the average? Let us look, and say first what we expect. If strain alone decided, the points of a graph would fall on a line that goes down.
+Is there at least a trend? More strain, lower hill, on the average? Let us look, and say first what we expect. If nothing but strain decided, the points of a graph would fall on a line that goes down.
 
 ::: figure fig:str-beside-hill {fig=o3-02-strain-beside-the-hill width=1}
 Seven rings, each with its strain and with the height of the hill for its opening in the gas, as energy of activation [@benson1970]. No line is drawn, because none belongs there.

@@ -82,7 +82,7 @@ A group knows the names of its nearest neighbours and nothing more. What about t
 
 Look along the middle bond of @fig:str-crowd. Six pairs of $\ce{CH3}$ groups stand only 60° apart, and no turn can help. Turn one half, and it gets worse. You know such a pair from butane: its form with the two ends at 60° costs about 3 kJ/mol more than the stretched one (@sec:trn-steric). The bill needs a line for this. Benson and O'Neal take 3.3 kJ/mol for each close pair, counted in the best form of the molecule.
 
-For our crowded molecule the groups alone give −248.9 kJ/mol. The measured heat is −225.9. The gap of 23 is far more than any error of a flame. With six close pairs the bill says −228.8, and only 2.9 are left.
+For our crowded molecule the groups without a correction give −248.9 kJ/mol. The measured heat is −225.9. The gap of 23 is far more than any error of a flame. With six close pairs the bill says −228.8, and only 2.9 are left.
 
 So the correction is needed. Is it also *right*? Here be careful. In 2-methylbutane there is one close pair, and the correction makes the bill slightly worse: a gap of 1.9 instead of 1.5. In 2,2-dimethylbutane it goes the right way for the wrong amount. It turns a gap of 2 below into a gap of 5 above, and that is worse as well. In 2,3-dimethylbutane, with two pairs, it is right on the spot. One number for all close pairs is a rough tool.
 
