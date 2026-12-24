@@ -1,0 +1,2 @@
+- Added: The front pages of O2 have a map of the fifteen chapters with three ways through them, a page of six safety pictures, and a picture of the five things that a reader needs from O1.
+- Added: The end of O2 has a sheet to print, with the starts of the 24 reactions of Chapter 8 and room for the products and the words.
