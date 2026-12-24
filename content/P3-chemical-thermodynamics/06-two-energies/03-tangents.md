@@ -22,7 +22,7 @@ For argon the curve has a formula. The heat capacity is $\tfrac32R = 12.47$ J/K,
 
 Lay a ruler along the curve at 300 K and follow it to the left, down to the axis where $S$ is zero. Where does it hit? It goes down by 300 J for each J/K, and it has 13.70 J/K to go:
 
-$$ 3742 - 300\times13.70 = \qty{-368}{J}. $$ {#eq:gib-foot}
+$$ 3742 - 300\times\qty{13.70}{} = \qty{-368}{J}. $$ {#eq:gib-foot}
 
 With more digits it is −369 J. The height of the foot is $U - TS$. This is $A$. The Helmholtz energy is not a new substance in the flask. It is the place where a ruler hits the axis. @fig:gib-tangent-legendre has the points and their feet.
 
@@ -54,10 +54,14 @@ Now let the volume move as well. On a slow path the heat is $T\,\mathrm{d}S$ and
 
 The other three follow. From $A = U - TS$ comes $\mathrm{d}A = \mathrm{d}U - T\,\mathrm{d}S - S\,\mathrm{d}T$, and the terms with $\mathrm{d}S$ cancel. In the same way $H = U + pV$ trades $V$ for $p$, and $G$ trades both.
 
-::: law law:gib-fundamental (The four fundamental equations) {lean="none: the two laws and the rule for the change of a product"}
+::: law law:gib-fundamental (The four fundamental equations)
 For a calm system of fixed composition that can do no other work than the push on its surroundings:
 $$ \begin{aligned} \mathrm{d}U &= T\,\mathrm{d}S - p\,\mathrm{d}V, & \mathrm{d}H &= T\,\mathrm{d}S + V\,\mathrm{d}p, \\ \mathrm{d}A &= -S\,\mathrm{d}T - p\,\mathrm{d}V, & \mathrm{d}G &= -S\,\mathrm{d}T + V\,\mathrm{d}p. \end{aligned} $$ {#eq:gib-fundamental}
 Each of them is a **fundamental equation**. It holds the same knowledge as the other three.
+:::
+
+::: lean law:gib-fundamental
+**A computer checked this.** Lean checked what @fig:gib-curve-from-tangents shows, at constant volume. Take a curve $U(S)$ that bends upward and has one slope $T$ at each point. Give away the curve and keep only the numbers $A(T) = U - TS$, one for each of these slopes. Then the whole curve $U(S)$ comes back from them: at each $S$ it is the largest value of $A(T) + TS$. Lean did not check the four equations. The first one is physics, and the other three follow from it by the rule for the change of a product.
 :::
 
 Each energy has two variables of its own, the ones behind the $\mathrm{d}$. @fig:gib-four-energies lists them. The pair tells you two things: what you have to hold, and which energy decides when you hold it. Hold $T$ and $p$, and $G$ falls to its lowest value. Hold $T$ and $V$, and it is $A$. In a thermos bottle that is shut and rigid, $U$ and $V$ are held, and there the entropy decides and goes up.

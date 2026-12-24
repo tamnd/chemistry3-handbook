@@ -1,0 +1,14 @@
+id: 2-oxopropanoic-acid
+name: pyruvic acid
+formula: C3H4O3
+charge: 0
+smiles: "CC(=O)C(=O)O"
+layout:
+  by: hand
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
+    - [0.866, -1.5]
+    - [1.732, 0]

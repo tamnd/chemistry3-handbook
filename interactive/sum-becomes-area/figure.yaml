@@ -1,0 +1,40 @@
+# P6, chapter 4. The sum of e^(-a j^2) over j = 1, 2, 3 ... as bars, and the area under the curve. The reader moves a and sees
+# when the area may stand for the sum. The still picture is figs/P6/p6-04-sum-becomes-area.py.
+inputs:
+  - key: a
+    label: {en: "Number a in the exponent", vi: "Số a trong số mũ"}
+    min: 0.01
+    max: 1
+    step: 0.01
+    start: 0.1
+readout:
+  - key: sum
+    label: {en: "Sum of the bars", vi: "Tổng của các cột"}
+    unit: ""
+    digits: 3
+  - key: area
+    label: {en: "Area under the curve", vi: "Diện tích dưới đường cong"}
+    unit: ""
+    digits: 3
+  - key: missing
+    label: {en: "Share of the area that the bars leave out", vi: "Phần diện tích mà các cột bỏ sót"}
+    unit: "%"
+    digits: 1
+say:
+  coarse:
+    en: "The terms fall fast. Only one or two bars count, and the area is a poor stand-in for the sum."
+    vi: "Các số hạng giảm nhanh. Chỉ một hoặc hai cột có đóng góp, và diện tích thay cho tổng rất kém."
+  middle:
+    en: "Several bars count now. The bars still leave out a visible strip under the curve."
+    vi: "Bây giờ có vài cột đóng góp. Các cột vẫn bỏ sót một dải nhìn thấy được dưới đường cong."
+  fine:
+    en: "Many bars count, and each one is thin. The strip that they leave out is a small part of the area."
+    vi: "Nhiều cột đóng góp, và mỗi cột đều hẹp. Dải mà chúng bỏ sót chỉ là một phần nhỏ của diện tích."
+# By hand: for a = 1 the sum is 0.36788 + 0.01832 + 0.00012 = 0.38632 and the area is half the root of pi, 0.88623.
+checks:
+  - in: {a: 0.1}
+    out: {sum: 2.302495608198964, area: 2.8024956081989645, missing: 17.84124116152772, say: middle}
+  - in: {a: 1}
+    out: {sum: 0.3863186024133261, area: 0.8862269254527579, missing: 56.40861371753485, say: coarse}
+  - in: {a: 0.01}
+    out: {sum: 8.362269254527572, area: 8.86226925452758, missing: 5.641895835477662, say: fine}

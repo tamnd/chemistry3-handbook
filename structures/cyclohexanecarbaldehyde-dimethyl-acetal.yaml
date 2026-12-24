@@ -1,0 +1,19 @@
+id: cyclohexanecarbaldehyde-dimethyl-acetal
+name: (dimethoxymethyl)cyclohexane, the acetal of cyclohexanecarbaldehyde and methanol
+formula: C9H18O2
+charge: 0
+smiles: "C1CCCCC1C(OC)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.236, -1.136]
+    - [1.102, -1.636]
+    - [1.968, -1.136]
+    - [1.968, -0.136]
+    - [1.102, 0.364]
+    - [0.236, -0.136]
+    - [-0.63, 0.364]
+    - [-0.63, 1.364]
+    - [-1.496, 1.864]
+    - [-1.496, -0.136]
+    - [-2.362, 0.364]

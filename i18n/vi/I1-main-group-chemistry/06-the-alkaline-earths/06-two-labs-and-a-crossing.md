@@ -1,7 +1,7 @@
 ---
 title: Hai bài ở nhà và một bài trên giấy
 source: content/I1-main-group-chemistry/06-the-alkaline-earths/06-two-labs-and-a-crossing.md
-source_hash: d1e44bd2
+source_hash: 45b09e72
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Bạn cần mười phút buổi tối và mười phút buổi sáng.
 
 :::
 
-Bạn còn cần một cái đĩa màu sẫm mà nhà bạn không dùng để ăn nữa, một cái thìa cà phê sạch, ba mẩu giấy, một cái đèn, và chai nước khoáng còn nhãn. Ba thứ nước là nước máy, nước khoáng và nước cất mua ở cửa hàng. Nước mưa sạch mà bạn hứng bằng cốc cũng tốt.
+Bạn còn cần một cái đĩa màu sẫm mà nhà bạn không dùng để ăn nữa, một cái thìa cà phê sạch, ba mẩu giấy, một cái đèn, và chai nước khoáng còn nhãn. Ba thứ nước là nước máy, nước khoáng và nước cất mua ở cửa hàng.
 
 1. Rửa đĩa, tráng nó bằng nước cất rồi lau khô.
 2. Đặt ba mẩu giấy cạnh đĩa: "máy", "khoáng", "cất".

@@ -56,7 +56,7 @@ Cái bình của @ex:abt-ethanoic được bốn người chuẩn độ. Mỗi n
 Quá sớm thì tệ hơn quá muộn. Giữa pH 5 và pH 6 có gần 8 mL, còn giữa pH 9 và pH 10 có một giọt.
 :::
 
-Còn nếu mỗi người trong bốn người làm phép chuẩn độ mười lần? Mười kết quả của họ sẽ khớp với nhau. Người dừng ở pH 6 lần nào cũng dừng ở đó, và trung bình của mười lần cũng sai như lần đầu. Đó là *độ chệch*, không phải độ tản mát (@def:tru-trueness).
+Còn nếu mỗi người trong bốn người làm phép chuẩn độ mười lần? Mười kết quả của họ sẽ khớp với nhau. Người dừng ở pH 6 lần nào cũng dừng ở đó, và trung bình của mười lần cũng sai như lần đầu. Đó là *độ chệch*, không phải độ phân tán (@def:tru-trueness).
 
 @fig:abt-choose có một cửa sổ mà bạn dời được trên đường cong.
 
@@ -101,8 +101,8 @@ Có một lối ra, và bài thực hành ở cuối chương dùng nó. Đừng
 
 Một điện cực pH đi theo chính đường cong, và khi ấy không cần cửa sổ nào. (Điện cực làm việc ra sao thì Chương 12 kể.) Nhưng bạn vẫn cần một quy tắc để biết chỗ kết thúc ở đâu. Chỗ dốc nhất có vẻ là một ứng viên tốt. Làm sao tìm nó từ những con số được ghi cứ mỗi 0,1 mL?
 
-::: example ex:abt-second-slope (Chỗ dốc nhất từ sáu số đọc)
-Sáu số đọc gần chỗ kết thúc, tính cho cái bình của @ex:abt-ethanoic:
+::: example ex:abt-second-slope (Chỗ dốc nhất từ sáu số chỉ)
+Sáu số chỉ gần chỗ kết thúc, tính cho cái bình của @ex:abt-ethanoic:
 
 | V, mL | pH | Độ dốc đến số kế tiếp, trên mỗi mL | Độ thay đổi của độ dốc, trên mỗi mL² |
 | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Sáu số đọc gần chỗ kết thúc, tính cho cái bình của @ex:abt-eth
 Đường cong, độ dốc của nó và độ dốc của độ dốc. Đường thứ ba cắt số không ở chỗ dốc nhất.
 :::
 
-Phương pháp này không cần chất màu và không cần hằng số, nhưng nó có cái giá. Mỗi cột là hiệu của cột trước. Một số đọc sai 0,03 làm độ dốc sai 0,3 và cột cuối sai 3 hoặc hơn. Phép trừ làm độ tản mát lớn lên. Khi máy đo pH không yên, người chỉ đọc cột cuối sẽ thấy một điểm cuối ở mỗi chỗ rung. Vậy hãy nhìn cả đường cong trước, rồi mới nhìn độ dốc của nó.
+Phương pháp này không cần chất màu và không cần hằng số, nhưng nó có cái giá. Mỗi cột là hiệu của cột trước. Một số chỉ sai 0,03 làm độ dốc sai 0,3 và cột cuối sai 3 hoặc hơn. Phép trừ làm độ phân tán lớn lên. Khi máy đo pH không yên, người chỉ đọc cột cuối sẽ thấy một điểm cuối ở mỗi chỗ rung. Vậy hãy nhìn cả đường cong trước, rồi mới nhìn độ dốc của nó.
 
 Và chỗ dốc nhất không đúng hẳn là điểm tương đương. Với một acid yếu, nó nằm trước điểm ấy một chút xíu. Với cái bình của ta, chỗ khác nhau nhỏ hơn một giọt rất nhiều. Với một acid có $\mathrm{p}K_\mathrm{a} = 9$ thì đó là 0,02 mL, nếu có ai nhìn thấy được.
 
