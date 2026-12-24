@@ -51,7 +51,7 @@ Three years later a teacher at a school in Vienna publishes a small book at his 
 In it he draws atoms as circles. A large plain circle is carbon, a double one is oxygen, a small one is hydrogen. Where two atoms hold each other, the circles touch. Where they hold each other with more than one bond, the circles overlap, and two or three short strokes stand in the overlap. He numbers his drawings, and he comes to 368.
 
 ::: figure fig:smo-loschmidt-photo {fig=f6-08-loschmidt-1861 width=1}
-A row from plate 4 of the book of 1861. Number 185 is benzene: a large circle that stands for six carbon atoms, with six small circles for the hydrogen around it. From [@loschmidt1861], in the public domain.
+Part of a row from plate 4 of the book of 1861. Number 185 is benzene: a large circle that stands for six carbon atoms, with six small circles for the hydrogen around it. From [@loschmidt1861], in the public domain.
 :::
 
 Look at number 185. A big round with six small ones on the outside: it looks like the ring of today. Did he know it, then, four years before Kekulé? Read what he says himself. It is difficult, he writes, to form a plausible idea of how the six carbon atoms of this kernel are joined. He tries two arrangements in the drawings before it. Then he gives up in a remarkable way.

@@ -17,7 +17,6 @@ In many books this chapter has two names, Kekulé and van 't Hoff. You have alre
 *Lydia Sesemann, Vyborg, 1845 to 1925.* Vyborg lay in Finland then. In 1869 she went to Zurich, one of the few universities that took women as students, and on 15 May 1874 she became a doctor there with a work on chemistry [@euchemssesemann; @kemiasesemann]. This was four months before the paper from Utrecht.
 
 
-
 Was Lydia Sesemann the first woman in the world with a doctor's degree in chemistry? A page of a society of chemists says so [@euchemssesemann]. For a long time people have said the same of Julia Lermontova, who also became a doctor in 1874, in Göttingen, and an encyclopedia still says it [@wikipedialermontova2026]. You can treat this like the question of Couper and Kekulé, and put the days side by side. For Lydia Sesemann it is a day in May. For Julia Lermontova it is "that fall", the autumn of the same year. If both pages are right, May comes first. So Lydia Sesemann is the oldest that we have found, and we are ready to change it.
 
 And who is missing? The people who filled the shelf. Van 't Hoff counts substances that others had made, hundreds of them, and Körner's bottles must have cost weeks each. The papers name the professors. Who washed the crystals, and who wrote the labels, they do not say.

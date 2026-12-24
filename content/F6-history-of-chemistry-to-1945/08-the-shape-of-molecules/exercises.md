@@ -95,7 +95,7 @@ Ethene, with four places for hydrogen, and room for your three drawings.
 :::
 
 ::: exercise exr:smo-weak-bottle (What is a missing bottle worth?) {level=2 kind=context}
-Order these five reports by how much they say *against* a flat carbon atom, from nothing to very much. Give one sentence for each. Be careful: one of them points in the other direction.
+Order these five reports by how much they say *against* a flat carbon atom, from nothing to a great deal. Give one sentence for each. Be careful: one of them points in the other direction.
 
 1. Nobody has ever thought about a second $\ce{CH2Cl2}$.
 2. Three laboratories have made $\ce{CH2Cl2}$ in five different ways, and it always boils at the same temperature.

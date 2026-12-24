@@ -27,7 +27,7 @@ You need about 25 minutes, by yourself or with a friend.
 1. For each row say whether all four groups are different. Mark the rows in which two are equal.
 2. In lactic acid replace OH by H. Are there still four different groups? What does the rule expect of the new substance?
 3. Tartaric acid has *two* carbon atoms of this kind. Write down the four groups of the second one, too. What do you notice?
-4. The exception. The list says that a chemist named Chancel had propyl alcohol that turned the light a little. Van 't Hoff adds that according to a private letter an impurity did it. Write down two things that you would do in order to find out who is right.
+4. The exception. The list says that a chemist named Chancel had propyl alcohol that turned the light a little. Van 't Hoff adds that according to a private letter an impurity did it. Write down two things that would show who is right.
 5. He says that the rule does not work backwards: not each substance with such a carbon atom turns the light. Give one reason. @sec:smo-light has it.
 6. Fill in the last table with one word for each field: *kills*, *weakens* or *nothing*.
 

@@ -68,7 +68,7 @@ From two bromines to three. The numbers 2, 3 and 1 are the count of Körner, as 
 
 Isn't this remarkable? Nobody has seen a ring, and still somebody can write on a bottle: "in here the two sit opposite each other". Peter Griess went the same way in the other direction. He had several acids with three groups on the ring. Each of them loses one group, and then he looked which substance with two groups remained, here the three diamines $\ce{C6H4(NH2)2}$. One of these came from three different acids, one from two and one from a single acid. Three, two, one: meta, ortho, para [@ladenburg1876, pages 42 and 43]. Six acids are possible, and he had all six.
 
-In the real world this takes years. One has to make each substance pure, and to be sure that two of them are really two and not the same thing with some dirt in it. The count takes five minutes. But it says what the years are good for.
+In the real world this takes years. One has to make each substance pure, and to be sure that two of them are two and not the same thing with some dirt in it. The count takes five minutes. But it says what the years are good for.
 
 ## A wrong shape that passes {#sec:smo-prism}
 

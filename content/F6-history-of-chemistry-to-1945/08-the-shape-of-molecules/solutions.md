@@ -77,7 +77,7 @@ Six acids and three bases. The ring with COOH stands above, and what is left wit
 ::: solution exr:smo-circles-of-1862
 1. That it is "impossible, after what we have so far, to come to a definite result on this". And that he treats the kernel as if it were an element with six places.
 2. That all six hang on the kernel in the same way, each with one bond.
-3. Change one hydrogen into bromine and see how many bromobenzenes one can get. If there are two that are really different, the six places are not equal.
+3. Change one hydrogen into bromine and see how many bromobenzenes one can get. If there are two that differ, the six places are not equal.
 4. He says who holds whom: a closed chain, in which each carbon atom holds two others and one hydrogen. And he makes a forecast with numbers from it, one kind for one change and probably three for two.
 :::
 

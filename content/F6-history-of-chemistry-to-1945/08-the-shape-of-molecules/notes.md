@@ -46,7 +46,7 @@ The plates of Loschmidt can be looked at like a picture book [@loschmidt1861]. T
 
 ## Talk about it
 
-1. Wurtz let a paper lie, and a life went another way. How much of this is his fault, how much is bad luck, and what would you need to know in order to judge?
+1. Wurtz let a paper lie, and a life went another way. How much of this is his fault, how much is bad luck, and what would you need to know before you judge?
 2. Biot asked for a test before his eyes. Would you take this as an insult or as an honour?
 3. Think of something that you believe because *nobody has ever seen the contrary*. How well has somebody looked?
 

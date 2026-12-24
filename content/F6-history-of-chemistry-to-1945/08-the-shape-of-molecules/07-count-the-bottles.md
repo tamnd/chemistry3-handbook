@@ -8,9 +8,9 @@ Which shape gives as many forms as the shelf has bottles? You build a carbon ato
 
 *Your guess.* You put four different colours on four corners. How many different squares are there? ______ How many different tetrahedra? ______
 
-::: lab lab:smo-count-the-bottles (Count the bottles) {kind=home kit=kitchen adult=true materials="paper 5 pieces"}
+::: lab lab:smo-count-the-bottles (Count the bottles) {kind=home kit=kitchen adult=true materials="paper 3 pieces"}
 
-You need about 50 minutes, two sheets of thick paper, scissors with round ends, a ruler, clear tape, and pens in four colours: red, blue, yellow and green. Two people can share the folding.
+You need about 50 minutes, three sheets of thick paper of the size A4, scissors with round ends, a ruler, clear tape, and pens in four colours: red, blue, yellow and green. Two people can share the folding.
 
 ::: safety
 - **Scissors:** use scissors with round ends, cut away from your hand, and lay them down closed. An adult cuts the paper for a child who cannot do it safely.
@@ -20,7 +20,7 @@ You need about 50 minutes, two sheets of thick paper, scissors with round ends, 
 - **If something goes wrong:** call the emergency number of your country. Emergency: ______ Poison centre: ______
 :::
 
-1. Draw eight triangles with three equal sides of 12 cm. In each one mark the middle of the three sides, and join these points. Now you see four small triangles (@fig:smo-lab-net). Cut out the eight large ones.
+1. Draw eight triangles with three equal sides of 12 cm. In each one mark the middle of the three sides, and join these points. Now you see four small triangles (@fig:smo-lab-net). Six of the large ones fit on one sheet, if every second one stands on its tip. Cut out the eight large ones.
 2. Fold along the three inner lines, and bring the three tips together. They meet in one corner. This is a tetrahedron with edges of 6 cm. Do not tape it yet, because one colours better on a flat sheet.
 3. In the net the three tips are *one* corner of the solid. So give the three tips the same colour. Each of the other three corners is the middle of a side.
 4. Colour the first two nets with two corners red and two blue, in two ways that look different on the flat paper. Then tape them.
