@@ -22,7 +22,7 @@ inputs:
     start: 20
 readout:
   - key: far
-    label: {en: "A fluorine atom is away from the sulfur atom by, Å", vi: "Nguyên tử flo cách nguyên tử lưu huỳnh, Å"}
+    label: {en: "A fluorine atom is away from the sulfur atom by, Å", vi: "Nguyên tử fluorine cách nguyên tử lưu huỳnh, Å"}
     digits: 2
 say:
   start:

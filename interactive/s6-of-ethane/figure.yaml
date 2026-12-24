@@ -28,7 +28,7 @@ inputs:
     start: 25
 readout:
   - key: miss
-    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydro nằm ngoài vòng"}
+    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydrogen nằm ngoài vòng"}
     digits: 0
 say:
   start:
@@ -38,8 +38,8 @@ say:
     en: "A turn that is a move. The upper three atoms fill the upper rings, and no mirror was needed."
     vi: "Một phép quay đối xứng. Ba nguyên tử phía trên lấp đầy ba vòng phía trên, không cần đến gương."
   wrong:
-    en: "The atoms stand over the gaps. The turn by itself is no move. Now try the mirror too."
-    vi: "Các nguyên tử nằm trên các khoảng trống. Chỉ quay thì chưa phải phép đối xứng. Hãy thử thêm gương."
+    en: "The upper rings are empty. The turn by itself is no move. Now try the mirror too."
+    vi: "Các vòng phía trên còn trống. Chỉ quay thì chưa phải phép đối xứng. Hãy thử thêm gương."
   both:
     en: "Now all six are right. Turn and mirror together are one move. With 180° it is the inversion."
     vi: "Bây giờ cả sáu đều đúng chỗ. Quay và gương cùng nhau là một phép đối xứng. Với 180° đó là phép nghịch đảo."

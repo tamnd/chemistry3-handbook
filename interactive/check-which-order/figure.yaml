@@ -28,7 +28,7 @@ inputs:
     start: 15
 readout:
   - key: miss
-    label: {en: "Fluorine atoms outside a ring", vi: "Số nguyên tử flo nằm ngoài vòng"}
+    label: {en: "Fluorine atoms outside a ring", vi: "Số nguyên tử fluorine nằm ngoài vòng"}
     digits: 0
 say:
   nothing:
@@ -36,7 +36,7 @@ say:
     vi: "Đây là lúc bắt đầu. Hãy nhìn từ bên và dọc theo trục trước khi quay. Chấm đỏ đi theo một nguyên tử."
   move:
     en: "Each ring holds a fluorine atom: a move. What part of a full turn is it?"
-    vi: "Mỗi vòng đều có một nguyên tử flo: một phép đối xứng. Nó bằng mấy phần của một vòng?"
+    vi: "Mỗi vòng đều có một nguyên tử fluorine: một phép đối xứng. Nó bằng mấy phần của một vòng?"
   wrong:
     en: "Some rings are empty. This turn is no move."
     vi: "Có vòng còn trống. Phép quay này không phải là phép đối xứng."

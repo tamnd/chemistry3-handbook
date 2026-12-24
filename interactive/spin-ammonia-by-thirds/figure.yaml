@@ -22,7 +22,7 @@ inputs:
     start: 40
 readout:
   - key: gap
-    label: {en: "A hydrogen atom is away from the nearest ring by, Å", vi: "Nguyên tử hydro cách vòng gần nhất, Å"}
+    label: {en: "A hydrogen atom is away from the nearest ring by, Å", vi: "Nguyên tử hydrogen cách vòng gần nhất, Å"}
     digits: 2
 say:
   nothing:
