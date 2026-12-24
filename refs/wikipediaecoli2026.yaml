@@ -1,0 +1,11 @@
+key: wikipediaecoli2026
+type: web
+title: "Escherichia coli"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Escherichia_coli"
+accessed: 2026-12-24
+open: true
+note: "Read for the length of the genome, about 4.6 million pairs, and for the length and the volume of a cell."
+uses:
+  B1/12: "How long the DNA of a bacterium is."
