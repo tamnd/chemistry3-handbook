@@ -108,7 +108,7 @@ But what if the first guess is a bad one? Let us try to break the method.
 Three starts: an empty loop, a loop with far too much in it, and one that was nearly right. All three end at the same height.
 :::
 
-In @fig:wfs-three-guesses-one-end one person starts with nothing, and one with 900 mol, of which 100 are argon. The third has read Chapter 5 and starts with 380 mol. After 5 rounds they stand at 254, 573 and 388 mol. In the end all of them stand at 390 mol.
+In @fig:wfs-three-guesses-one-end one person starts with nothing, and one with 900 mol, of which 100 are argon. The third has read Chapter 5 and starts with 380 mol, of which 40 are argon. After 5 rounds they stand at 254, 573 and 388 mol. In the end all of them stand at 390 mol.
 
 The end does not remember who began where. Each round takes away 22 percent of the error in the reactants and 2.5 percent of the error in the argon, and it does not ask how the error came in. So the first guess decides only how *long* you go round. You can choose it freely, and you can choose it without shame.
 

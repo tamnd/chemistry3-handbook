@@ -76,7 +76,7 @@ Ask the map. Suppose that you know each number only roughly.
 Which meter helps with which question. The larger the disc, the more the answer depends on this number.
 :::
 
-If you want to know the ammonia, measure the fresh gas, and measure it well. One percent of error there does as much harm as ten percent at the other places (@fig:wfs-what-to-measure-first). If you want to know how large the pump must be, the share of one pass is the number that counts.
+If you want to know the ammonia, measure the fresh gas, and measure it well. One percent of error there does as much harm as ten percent in the reactor or at the split (@fig:wfs-what-to-measure-first). If you want to know how large the pump must be, the share of one pass is the number that counts.
 
 And if you have no idea where to begin? Then begin at the large line, as always. The streams that cross it are few, and they tell you what the plant does. The recycle comes next, because it tells you *how* the plant does it.
 

@@ -22,7 +22,7 @@ We put the test with the overall balance beside the test on the change on purpos
 
 Chapter 12 asks what the pump, the purge and the ammonia cost, and then the map of @sec:wfs-four-screws gets a price on each bar. Volume F1 has the straight line that touches a curve in its Chapter 12, and rounds as a program in its Chapter 13. Volume T4 builds the plant, with all that we have left out. Volume T8 tells how a plant is held at the point that you have calculated, although the world pulls at it.
 
-Outside of plants the same rounds are everywhere. A computer finds the shape of a molecule by going round: electrons, field, electrons, field, until nothing changes any more. Volume P5 calls it a self-consistent field. You know now what the word promises, and what it does not promise.
+Outside of plants the same rounds are everywhere. A computer finds the shape of a molecule by going round: electrons, field, electrons, field, until nothing changes any more. Volume Q1 calls it a self-consistent field (its Chapter 13). You know now what the word promises, and what it does not promise.
 
 ## Other books
 

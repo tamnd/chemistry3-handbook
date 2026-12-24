@@ -94,7 +94,7 @@ Between $-1$ and 1 the rounds find the end, and the nearer the slope is to zero,
 
 ## When the line is a curve {#sec:wfs-curve}
 
-The jump is exact for a straight line. Is the plant's line straight? In our loop it is, because one fifth reacts, however the gas is mixed. In a real reactor argon is in the way: the more argon, the less reacts. Then the line bends.
+The jump is exact for a straight line. Is the plant's line straight? (On a bent line the table above still counts near the crossing, with the slope that the line has there.) In our loop it is, because one fifth reacts, however the gas is mixed. In a real reactor argon is in the way: the more argon, the less reacts. Then the line bends.
 
 ::: figure fig:wfs-jump-that-misses {fig=t1-11-jump-that-misses width=1}
 A plant with a bent line. The jump from the first two rounds lands too far to the right. Rounds from there and a second jump repair it.
