@@ -2,7 +2,7 @@
 # and the two CH3 groups turn as one piece. The energy is a simple model: 88 kJ/mol times the square of the sine. The still picture is figs/A2/a2-09-dmf-turns.py.
 inputs:
   - key: angle
-    label: {en: "Turn about the bond between C and N, degrees", vi: "Góc xoay quanh liên kết giữa C và N, độ"}
+    label: {en: "Turn about the bond between C and N, degrees", vi: "Góc quay quanh liên kết giữa C và N, độ"}
     min: 0
     max: 180
     step: 5
@@ -15,16 +15,16 @@ readout:
 say:
   flat:
     en: "All heavy atoms lie in one plane, and the lone pair of N helps the bond. Group 1 is beside the oxygen atom."
-    vi: "Mọi nguyên tử nặng nằm trên một mặt phẳng, cặp electron riêng của N giúp cho liên kết. Nhóm 1 ở cạnh nguyên tử oxygen."
+    vi: "Mọi nguyên tử nặng nằm trên một mặt phẳng, cặp electron tự do của N giúp cho liên kết. Nhóm 1 ở cạnh nguyên tử oxygen."
   up:
     en: "Uphill. The lone pair of N fits less and less to the C=O."
-    vi: "Đang lên dốc. Cặp electron riêng của N ngày càng ít khớp với nhóm C=O."
+    vi: "Đang lên đồi. Cặp electron tự do của N ngày càng ít khớp với C=O."
   top:
     en: "The top of the hill. The lone pair has no neighbour to help, and the bond is a single bond."
-    vi: "Đỉnh dốc. Cặp electron riêng không còn hàng xóm nào để giúp, và liên kết là liên kết đơn."
+    vi: "Đỉnh đồi. Cặp electron tự do không còn láng giềng nào để giúp, và liên kết là liên kết đơn."
   down:
     en: "Downhill. The groups are on the way to the other house."
-    vi: "Đang xuống dốc. Hai nhóm đang trên đường sang nhà bên kia."
+    vi: "Đang xuống đồi. Hai nhóm đang trên đường sang nhà bên kia."
   back:
     en: "Flat again, and nobody can tell it from the start. But the groups 1 and 2 have changed places."
     vi: "Lại phẳng như cũ, không ai phân biệt được với lúc đầu. Nhưng nhóm 1 và nhóm 2 đã đổi chỗ."

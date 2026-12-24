@@ -2,7 +2,7 @@
 # (data/A2/empa-ei, record N_HEXANE). The still picture is figs/A2/a2-04-hexane-steps.py.
 inputs:
   - key: cut
-    label: {en: "The bond that breaks, counted from the left", vi: "Liên kết bị đứt, đếm từ trái"}
+    label: {en: "The bond that breaks, counted from the left", vi: "Liên kết bị đứt, đếm từ bên trái"}
     min: 1
     max: 5
     step: 1
@@ -25,7 +25,7 @@ say:
     vi: "Mảnh lớn hơn giữ điện tích thường xuyên hơn: 57 có 100 phần trăm, còn 29 có 34."
   middle:
     en: "Two equal halves. Whichever has the charge, the peak stands at 43."
-    vi: "Hai nửa bằng nhau. Dù nửa nào giữ điện tích, đỉnh vẫn nằm ở 43."
+    vi: "Hai nửa bằng nhau. Dù nửa nào giữ điện tích, pic vẫn nằm ở 43."
 # By hand: CH3 is 15 and each CH2 is 14, so the left piece has 15 + 14 x (cut - 1), and the two pieces are 86 together.
 checks:
   - in: {cut: 1}

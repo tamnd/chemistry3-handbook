@@ -23,7 +23,7 @@ chbFigure("dilute-slider", (function () {
       }
       out += '<path fill="none" stroke-width="1.8" ' + ink("stroke", PURPLE) + ' d="' + d + '"/>' + line("axis", 20, 180, 440, 180);
       for (n = 3800; n >= 3000; n -= 200) out += line("axis", X(n), 180, X(n), 185) + text("num", X(n), 199, n);
-      out += text("num", X(3640), 26, vi ? "tự do" : "free") + text("num", X(3340), 26, vi ? "có liên kết" : "bound");
+      out += text("num", X(3640), 26, vi ? "tự do" : "free") + text("num", X(3340), 26, vi ? "có láng giềng" : "bound");
       return out + text("num", 230, 222, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹");
     },
   };
