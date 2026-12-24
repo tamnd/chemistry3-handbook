@@ -92,7 +92,7 @@ Các lượng: (a), (c), (f). Các lưu lượng: (b), (d), (e), (g). *(h)* 625 
 
 *(c)* Chia lượng nước cho 250 kg: $750/250 = 3{,}0$, rồi 1,0; 0,43 và 0,18.
 
-*(d)* Nước giảm từ 750 kg xuống 250 kg. Vậy 500 trên 750 kg đã đi mất, tức hai phần ba. Phần trăm tính trên cái tổng lúc đầu thay đổi chậm, vì cái tổng cũng nhỏ đi cùng với nước. Các con số ở câu (c) cho thấy ngay điều đó: từ 3,0 xuống 1,0.
+*(d)* Nước giảm từ 750 kg xuống 250 kg. Vậy 500 trên 750 kg đã đi mất, tức hai phần ba. Lúc đầu, phần trăm tính trên cái tổng thay đổi chậm, vì cái tổng cũng nhỏ đi cùng với nước. Các con số ở câu (c) cho thấy ngay điều đó: từ 3,0 xuống 1,0.
 :::
 
 ::: answer exr:ucf-parts-in-a-pool

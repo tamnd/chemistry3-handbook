@@ -53,11 +53,11 @@ Chỗ của từng thứ. Ca đong ở dưới vòi, điện thoại nằm ở c
 2. Nói "bắt đầu", đưa ca vào dưới dòng nước và bấm đồng hồ cùng một lúc. Có người giúp cầm điện thoại thì dễ hơn.
 3. Sau 5 giây, kéo ca ra. Đặt ca lên bàn và đọc ở ngang tầm mắt.
 4. Ghi thể tích. Đổ ca vào xô.
-5. Làm như thế mười lần. Rồi đổ xô đi ngay.
+5. Làm như thế mười lần. Rồi đổ hết nước trong xô ngay.
 
 **Mười lần dài.**
 
-6. Làm y như vậy với 10 giây. Sau năm lần, trong xô có khoảng 3 L. Đổ xô đi, rồi làm năm lần còn lại.
+6. Làm y như vậy với 10 giây. Sau năm lần, trong xô có khoảng 3 L. Đổ hết nước trong xô, rồi làm năm lần còn lại.
 7. Bây giờ khoá vòi.
 
 **Một vòi rỉ.**
