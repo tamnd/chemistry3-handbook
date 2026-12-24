@@ -25,7 +25,7 @@ $$ \left(\mathrm{e}^{-kt}\right)^N = \mathrm{e}^{-Nkt}. $$
 
 $$ \text{mean wait} = \frac{1}{N k}. $$
 
-*Step 4.* To draw one wait, draw a number $u$ between 0 and 1 and let it be the chance that nothing has happened yet: $\mathrm{e}^{-Nkt} = 1 - u$. Then
+*Step 4.* To draw one wait, draw a number $u$ between 0 and 1 and let $1 - u$ be the chance that nothing has happened yet: $\mathrm{e}^{-Nkt} = 1 - u$. Then
 
 $$ t = \frac{-\ln(1 - u)}{N k}. $$
 

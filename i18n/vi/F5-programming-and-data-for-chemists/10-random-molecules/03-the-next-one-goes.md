@@ -1,7 +1,7 @@
 ---
 title: Bản tiếp theo mất đi
 source: content/F5-programming-and-data-for-chemists/10-random-molecules/03-the-next-one-goes.md
-source_hash: 57956f79
+source_hash: 3af98fc4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
