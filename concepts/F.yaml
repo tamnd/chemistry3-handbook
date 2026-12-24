@@ -1836,19 +1836,19 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:
     en: rule of the zero integral
     vi: quy tắc tích phân bằng 0
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/01-zero-unless
   prerequisites: [direct-product]
 - id: mutual-exclusion-rule
   term:
     en: rule of mutual exclusion
     vi: quy tắc loại trừ lẫn nhau
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/03-raman-light-and-the-centre
   prerequisites: [zero-integral-rule, inversion-centre]
 - id: projection-operator
   term:
