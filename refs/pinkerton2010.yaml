@@ -1,0 +1,15 @@
+key: pinkerton2010
+type: article
+authors: [David M. Pinkerton, Martin G. Banwell, Anthony C. Willis]
+title: "(+)-Hexacyclinol"
+journal: Acta Crystallographica Section E
+volume: 66
+pages: o342-o343
+year: 2010
+doi: 10.1107/S1600536810000620
+url: https://doi.org/10.1107/S1600536810000620
+open: true
+accessed: 2026-12-23
+note: "We read the paper in PubMed Central (PMC2979687). Creative Commons Attribution Licence, without a version."
+uses:
+  A2/13: "The crystal of hexacyclinol: places of the atoms, errors and sizes of the ellipses."
