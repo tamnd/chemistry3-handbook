@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-06-check-tail from figs/F5/f5-06-tail.py, function check; fig:pks-check-tail -->
-<metadata id="m3-figure">{"name": "f5-06-check-tail", "source": "figs/F5/f5-06-tail.py", "function": "check", "labels": ["fig:pks-check-tail"], "sha256": "8923caa86e8a99295dbf4f96b2237ef843c72885c01c63ca90ddc7c297e930d2", "kind": "graph", "alt": "A peak with a tail on squared paper, ten squares high. A level line one square above the ground is cut by the flanks 1.8 squares in front of the top and 3.1 squares behind it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-check-tail", "source": "figs/F5/f5-06-tail.py", "function": "check", "labels": ["fig:pks-check-tail"], "sha256": "c81019148dca6cfe4fedbc64b608e21ce804c47af0af872b54c3a75bdbe785d1", "kind": "graph", "alt": "A peak with a tail on squared paper, ten squares high. A level line one square above the ground is cut by the flanks 1.8 squares in front of the top and 3.1 squares behind it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

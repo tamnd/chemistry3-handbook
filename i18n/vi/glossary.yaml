@@ -1730,6 +1730,46 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: graph (of a molecule)
+    vi: đồ thị (của một phân tử)
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: neighbour (of an atom)
+    vi: láng giềng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: table of neighbours
+    vi: bảng láng giềng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring count
+    vi: số vòng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: piece (of a graph)
+    vi: mảnh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recursion
+    vi: đệ quy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pointer
+    vi: con trỏ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: canonical line
+    vi: dòng chính tắc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: table
     vi: bảng
     home: F5
@@ -1991,6 +2031,61 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fast Fourier transform
+    vi: biến đổi Fourier nhanh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: interferogram
+    vi: giao thoa đồ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: interferometer
+    vi: giao thoa kế
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: beam splitter
+    vi: tấm tách chùm
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: path difference
+    vi: hiệu đường đi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: rate of reading
+    vi: nhịp đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: window function
+    vi: hàm cửa sổ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: smoothing
+    vi: làm trơn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: scan (of an instrument)
+    vi: lượt quét
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: burst (of an interferogram)
+    vi: cú vọt
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: stack
     vi: ngăn xếp
     home: F5
@@ -2092,6 +2187,66 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: implicit method
+    vi: phương pháp ẩn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step size control
+    vi: điều khiển độ dài bước
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step (of a mechanism)
+    vi: giai đoạn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: network (of reactions)
+    vi: mạng phản ứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: run (of a program)
+    vi: lượt chạy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: push (a small change of an amount)
+    vi: cú đẩy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: speed (with which a push dies out)
+    vi: tốc độ tắt
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: stiff (equations)
+    vi: cứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: storm (in a run)
+    vi: cơn bão
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: floor (of a tolerance)
+    vi: mức sàn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trace (in the air)
+    vi: chất vết
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: clean air
+    vi: không khí sạch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: byte
     vi: byte
     home: F5
@@ -2104,6 +2259,66 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: baseline
+    vi: đường nền
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: perpendicular drop
+    vi: đường hạ thẳng đứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peak asymmetry
+    vi: độ bất đối xứng của pic
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peak (of a signal)
+    vi: pic
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: valley (between two peaks)
+    vi: thung lũng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: shoulder (of a peak)
+    vi: vai
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: foot (of a peak)
+    vi: chân
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tail (of a peak)
+    vi: đuôi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: flank (of a peak)
+    vi: sườn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step (between two readings)
+    vi: bước đo
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: quiet place (of a record)
+    vi: chỗ yên
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: counts (of a detector)
+    vi: số đếm
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: map
     vi: map
     home: F5
