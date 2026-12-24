@@ -23,7 +23,7 @@ The idea has a good root. The first half of the sentence does sound like a defin
 
 What does the balance say? In @sec:scp-willow the earth could have given 0.076 percent of the tree and not more. The rest came from water and, as you saw in @sec:scp-missing, from a gas in the air.
 
-The idea has a good root. Without good earth a plant grows badly, and we put fertilizer on fields. The earth does give something that the plant cannot do without, only it is very little by weight. "Necessary" and "a lot of it" are two different things. You need a key to come into your house, and still your house is not made of keys.
+The idea has a good root. Without good earth a plant grows badly, and we put fertilizer on fields. The earth does give something that the plant cannot do without, only it is little by weight. "Necessary" and "much of it" are two different things. You need a key to come into your house, and still your house is not made of keys.
 :::
 
 ::: misconception mis:scp-fire-shows (Fire shows what a thing is made of)

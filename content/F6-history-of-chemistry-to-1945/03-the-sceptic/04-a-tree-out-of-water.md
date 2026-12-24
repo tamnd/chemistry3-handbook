@@ -4,7 +4,7 @@ title: A Tree out of Water
 
 ## Five years in a pot {#sec:scp-willow}
 
-Jan Baptista van Helmont lived in Brussels, from 1579 to 1644 [@ducheynehelmont, page 305]. For him there were only two elements that are really first ones: air and water. Earth, he thought, is born from water [@vanhelmont1662]. This is no more strange than the four of Aristotle. But he did not only say it. He weighed it.
+Jan Baptista van Helmont lived in Brussels, from 1579 to 1644 [@ducheynehelmont, page 305]. For him there were only two first elements: air and water. Earth, he thought, is born from water [@vanhelmont1662]. This is no more strange than the four of Aristotle. But he did not only say it. He weighed it.
 
 He put 200 pounds of earth, dried in an oven, into a large pot. He planted a willow of five pounds in it. An iron plate with many small holes covered the pot, so that no dust could fall in. The tree got rain water or distilled water, and nothing else. After five years he took it out and weighed it. It had 169 pounds and about three ounces. Then he dried the earth again. It weighed 200 pounds as before, less about two ounces. "Therefore 164 pounds of Wood, Barks, and Roots, arose out of water onely" [@vanhelmont1662].
 
@@ -61,7 +61,7 @@ $$\qty{18.6}{kg} \times \frac{\qty{44.0}{}}{\qty{12.0}{}} = \qty{68.2}{kg}.$$
 Sixty-eight kilograms, as heavy as a grown person, came in through the leaves without anybody seeing it. And van Helmont was not wrong in everything. Three quarters of the gain *was* water, some of it as water and some of it built into the wood. "Onely" is the word that fails.
 
 ::: figure fig:scp-three-views {fig=f6-03-three-views-willow width=1}
-The willow in three views. The model in the middle shows one leaf and only a few molecules out of very many. One pair of them stands for what goes in and what comes out.
+The willow in three views. The model in the middle shows one leaf and only a few of the many molecules. One pair of them stands for what goes in and what comes out.
 :::
 
 :::: figure fig:scp-slider {fig=f6-03-willow-slider width=0.95 interactive=willow-slider}

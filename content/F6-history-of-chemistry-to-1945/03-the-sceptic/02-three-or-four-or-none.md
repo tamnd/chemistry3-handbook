@@ -24,7 +24,7 @@ Nobody thought that a stick has little bottles inside with the labels "fire" and
 Left: the four elements as pairs of qualities. Two neighbours share one quality, so one can change into the other. Right: the three principles of the chymists. Each stands for a way to behave. None of them is a substance with a label.
 :::
 
-The four explain a lot with a little. Ice, water and steam. Mud that dries. A stone that falls and a flame that rises. For a farmer, a potter and a doctor this was a good tool, and it stayed in use for about two thousand years. Look at the table in @fig:scp-clever before you smile.
+The four explain many things with few. Ice, water and steam. Mud that dries. A stone that falls and a flame that rises. For a farmer, a potter and a doctor this was a good tool, and it stayed in use for about two thousand years. Look at the table in @fig:scp-clever before you smile.
 
 ::: figure fig:scp-clever {fig=f6-03-why-it-was-clever width=1}
 What each of the four explains well, and one thing that it has to leave open.
@@ -58,7 +58,7 @@ In @fig:scp-which-principle, which sentences speak of a substance that one can p
 
 ## What Carneades does with it {#sec:scp-carneades}
 
-Carneades does not laugh at the three. He offers a deal. Call the dry part with a taste salt, if you like, the oily part sulfur, and the third one mercury. "I shall not much quarrel with them for so doing" [@boyle1680, page 245]. Names are free. But then comes the other half of the sentence. If they tell him that these three are *simple* bodies, and that they were really in the wood before the fire touched it, then "they must give me leave to doubt" whether their experiments prove all this [@boyle1680, page 245].
+Carneades does not laugh at the three. He offers a deal. Call the dry part with a taste salt, if you like, the oily part sulfur, and the third one mercury. "I shall not much quarrel with them for so doing" [@boyle1680, page 245]. Names are free. But then comes the other half of the sentence. If they tell him that these three are *simple* bodies, and that they were in the wood before the fire touched it, then "they must give me leave to doubt" whether their experiments prove all this [@boyle1680, page 245].
 
 Look at what he has done. He has cut one claim into three.
 

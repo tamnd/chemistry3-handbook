@@ -29,11 +29,11 @@ Four words need help.
 - *Advertize* has nothing to do with selling. It means to tell or to warn.
 - *Body* is any piece of matter: a stone, water, blood.
 - *Perfectly mixt bodies* are not what we call mixtures. They are bodies such as wood or gold that look the same all through, although their ingredients were thought to be inside.
-- *Resolved* means taken apart, and *ultimately* means at the very end.
+- *Resolved* means taken apart, and *ultimately* means at the last step.
 
 Put into the English of today, the first part says: by an element I mean a simple body that is not made of other bodies, and other bodies are made of such simple ones and fall apart into them in the end. Boyle does not say that this is his own idea. He says that the plainest speakers among the chymists mean the same by their "principles". He repeats *their* definition, so that everybody quarrels about the same thing.
 
-The second part has the sting. Is there one single body of this kind that is really found in *all* the bodies that are said to be made of elements? He does not say yes. He does not say no either. It is the thing he questions.
+The second part has the sting. Is there one single body of this kind that is found in *all* the bodies that are said to be made of elements? He does not say yes. He does not say no either. It is the thing he questions.
 
 ::: example ex:scp-count-the-elements (Count the demands and the doubts)
 *The question.* Which words in the sentence say what an element must be, and which say that Boyle doubts?
@@ -77,7 +77,7 @@ Try it on somebody who had no wish to become famous. Boyle had a gardener who gr
 The words of the gardener, line by line [@boyle1680, page 108]. The letters D, S and T say the same as the colours.
 :::
 
-It is a beautiful piece of work. He does something, he looks, he does the next thing. He found that the earth weighed as much as before, and he did not trust himself: "which made me think I had not dry'd it Sufficiently". This is the only thought in the whole passage, and it is a doubt about his own hand. Then he does the obvious thing. He dries the earth again and weighs it again.
+Look at how he works. He does something, he looks, he does the next thing. He found that the earth weighed as much as before, and he did not trust himself: "which made me think I had not dry'd it Sufficiently". This is the only thought in the whole passage, and it is a doubt about his own hand. Then he does the obvious thing. He dries the earth again and weighs it again.
 
 Here is the other kind of writing. The speaker is Themistius, the man in the garden who defends the four elements. He says that a piece of green wood in the chimney is enough to see them all. In his speech *seen* and *thought* sit in one and the same sentence, and it needs care to pull them apart (@fig:scp-colour).
 

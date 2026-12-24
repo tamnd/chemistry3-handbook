@@ -40,7 +40,7 @@ You need about 25 minutes, by yourself or with a friend.
 
 *Why does Boyle print the cucumbers at all?* They fit his idea worst. He could have kept quiet about them. In place of this he writes that he "must not conceal" the result from his friend [@boyle1680, page 108]. Then he gives his own opinion, that the main body of the plant was water that had been changed, and we see that one of the most careful people of the time makes the same slip as van Helmont.
 
-*The missing line.* It is the air. A second one would do as well: the water. Nobody writes how much was poured in, although somebody must have carried a lot of it. With this number they would have seen that far more water goes in than the plant weighs, and that most of it is gone at the end. Where did it go? This question could have led them to the leaves.
+*The missing line.* It is the air. A second one would do as well: the water. Nobody writes how much was poured in, although somebody must have carried many buckets. With this number they would have seen that far more water goes in than the plant weighs, and that most of it is gone at the end. Where did it go? This question could have led them to the leaves.
 
 *The sentence.* One that you can defend: "These three plants took most of what they gained from something else than the earth." One that you cannot defend: "Plants are made of water." The first one says what the balance says. The second one says what is left when you have forgotten something.
 

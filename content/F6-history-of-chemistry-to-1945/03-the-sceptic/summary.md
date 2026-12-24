@@ -6,7 +6,7 @@ You came with a burning stick and the question whether its four parts were in th
 
 - *Boyle's sentence* has two halves. The first one says what an element must be, in the words of others. The second one asks if there is any such body in all things.
 - *A primary source* was made by somebody who was there. It tells you how near the writer stood, and not whether he is right. It depends on your question.
-- *Done, seen, thought*: with three colours you find the place at which two people really disagree.
+- *Done, seen, thought*: with three colours you find the place at which two people disagree.
 - *A principle of bodies* carries a quality, such as "burns" or "flies off". The trouble begins when somebody looks for the bottle.
 - *Fire* parts, joins and changes, and it takes something from the air. So its list of parts proves nothing on its own.
 - *The willow* gained 164 pounds, and the earth lost two ounces. So wood is not made of earth. The word "only" was wrong, because nobody weighed the air.

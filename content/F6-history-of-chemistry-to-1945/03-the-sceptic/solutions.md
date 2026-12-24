@@ -50,7 +50,7 @@ Take vinegar, water and baking soda in water. They give three colours. A second 
 
 ::: solution exr:scp-one-percent
 1. One percent of 200 pounds is 2 pounds, or 32 ounces.
-2. The error is 16 times as large as the result. So the number "two ounces" says more about good luck, or about a very good balance, than about the earth. He himself writes "about".
+2. The error is 16 times as large as the result. So the number "two ounces" says more about good luck, or about a fine balance, than about the earth. He himself writes "about".
 3. The loss could be $2 + 0.125 = 2.125$ pounds. This is $2.125/164.19 = 0.013$, or 1.3 percent of the gain.
 4. Yes. Even then nearly 99 percent came from something else. A result can be rough in its number and firm in its message.
 :::
@@ -156,7 +156,7 @@ Look at the two halves of the sentence: "not being made of any other bodies" and
 :::
 
 ::: solution exr:scp-this-is-one
-1. That the body is not made of others. And that it is met with in all the bodies that are said to be made of elements, or at least that it really comes out of some of them. (His question asks for *all*. Today we no longer ask for this: gold is an element and is not in wood.)
+1. That the body is not made of others. And that it is met with in all the bodies that are said to be made of elements, or at least that it comes out of some of them. (His question asks for *all*. Today we no longer ask for this: gold is an element and is not in wood.)
 2. For example: it must not bring in anything of its own. It must not join what it should part. Two people who use it in two ways must find the same parts.
 3. The first one. If the parts together weigh as much as the body did, nothing came in from outside and nothing was lost.
 4. No. Each yes is only a yes until somebody comes with a better tool. This does not make the question bad. It becomes a question to work with: "What has nobody been able to take apart so far?" You can answer it, and the answer can get better.

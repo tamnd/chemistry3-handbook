@@ -15,7 +15,7 @@ A good sceptic does not stop at "perhaps". He looks for a case in which the two 
 
 *What the claim demands.* The elements are in the wood before we light anything. They cannot know which kind of fire is coming. So both fires must give the same list.
 
-*What was done and seen.* Boyle takes the wood of the guaiacum, a tree of the Caribbean. Burnt with an open fire in a chimney, it gives ashes and soot. The same wood, heated in a closed vessel, gives "Oyl, Spirit, Vinager, Water and Charcoal" [@boyle1680, page 49].
+*What was done and seen.* Boyle takes the wood of the guaiacum, a tree of the Caribbean. Burnt with an open fire in a chimney, it gives ashes and soot. The same wood, heated in a closed vessel, gives "Oyl, Spirit, Vinegar, Water and Charcoal" [@boyle1680, page 49].
 
 *What follows.* The lists do not agree. Not one name stands on both. At least one of the two fires has done more than open the box, and we do not know which one.
 
@@ -44,7 +44,7 @@ Grains of two kinds go into the fire, and one glass comes out. No more fire part
 
 A tool that joins and parts, as it happens to come, is a poor judge of what was one and what was two. If you see one body come out of the fire, you cannot say "it is simple". If you see three, you cannot say "it was three".
 
-There is a second hidden partner. In the open hearth there is a lot of air. In 1672 Boyle described what happens to a flame under a glass when an air pump takes the air away (@fig:scp-flame). The flame went out. Then a little air was let in, and there were "divers little flashes". Two more strokes of the pump took the air out again, and the flashes were gone [@boyle1672]. So the flame needs something that is in the air. A burning stick in the chimney is never only wood and fire. It is wood, fire *and air*, and nobody had put the third one on the list. Who sorts the smoke into "came from the wood" and "came from the air"?
+There is a second hidden partner. In the open hearth there is much air. In 1672 Boyle described what happens to a flame under a glass when an air pump takes the air away (@fig:scp-flame). The flame went out. Then a little air was let in, and there were "divers little flashes". Two more strokes of the pump took the air out again, and the flashes were gone [@boyle1672]. So the flame needs something that is in the air. A burning stick in the chimney is never only wood and fire. It is wood, fire *and air*, and nobody had put the third one on the list. Who sorts the smoke into "came from the wood" and "came from the air"?
 
 ::: figure fig:scp-flame {fig=f6-03-flame-without-air width=1}
 What Boyle wrote in 1672 on a flame under a glass, in three states. This is a report from his room with his pump and his assistants. It is nothing to try.
@@ -61,7 +61,7 @@ Themistius says: "All bodies are made of four elements, and the fire shows it." 
 One must be fair here as well. Carneades has not shown that there are no elements. He has not shown that there are not four of them. He has shown that *this witness* cannot settle the matter. In court this is a common result, and it does not set anybody free.
 
 ::: remark rem:scp-today-element (What we know today)
-An [[element]] is a substance all of whose atoms have the same number of protons. Wood consists mostly of three elements, carbon, oxygen and hydrogen. None of them stands on the list of Themistius. Water, smoke and most of the ash are compounds. Many of them are only made in the fire, some with oxygen from the air. The charcoal in the closed vessel comes nearest to an element: it is mostly carbon.
+An [[element>]] is a substance all of whose atoms have the same number of protons. Wood consists mostly of three elements, carbon, oxygen and hydrogen. None of them stands on the list of Themistius. Water, smoke and most of the ash are compounds. Many of them are only made in the fire, some with oxygen from the air. The charcoal in the closed vessel comes nearest to an element: it is mostly carbon.
 
 Boyle's demand "not made of any other bodies" is still a good one. His way to test it, take apart and look, needs a balance, and it can only say "not yet taken apart". This is the way that you will meet in Chapter 5.
 :::
@@ -70,7 +70,7 @@ Boyle's demand "not made of any other bodies" is still a good one. His way to te
 
 In all the pages on wood, blood and gold there is hardly a number. How much soot? How much charcoal? Did the parts weigh as much as the wood? We are not told, or only by the way.
 
-One year later the same man printed a page that looks quite different. It is a table with 25 rows. Air is shut in at one end of a bent glass tube, and mercury presses on it. For each row he gives the space that the air takes and the height of the mercury that presses on it [@boyle1662]. We multiply the two numbers of each row (@fig:scp-numbers).
+One year later the same man printed a page that looks different. It is a table with 25 rows. Air is shut in at one end of a bent glass tube, and mercury presses on it. For each row he gives the space that the air takes and the height of the mercury that presses on it [@boyle1662]. We multiply the two numbers of each row (@fig:scp-numbers).
 
 ::: figure fig:scp-numbers {fig=f6-03-numbers-of-1662 width=1}
 The table of 1662 as two graphs. Left: space against pressure. Right: the product of the two. In all 25 rows it lies between 1396 and 1415, so it changes by less than 2 percent while the pressure grows to four times its value.

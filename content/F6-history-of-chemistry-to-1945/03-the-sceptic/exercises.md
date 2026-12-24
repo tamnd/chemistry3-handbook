@@ -127,7 +127,7 @@ A mass $M$ is weighed at the start, and nearly the same mass is weighed at the e
 2. For which $e$ can you say that there was a loss at all? Write it as a rule with $d$ and $M$.
 3. Put in the numbers for the earth of the willow, with $M = 200$ pounds and $d = 0.125$ pounds.
 4. Do the same for the gain of the tree. Up to which $e$ can you still say that the tree gained something?
-5. One of his two results needs a very good balance, and the other one does not. Which one carries his argument?
+5. One of his two results needs a fine balance, and the other one does not. Which one carries his argument?
 :::
 
 ::: exercise exr:scp-defend-the-three (Defend the three) {level=3 kind=context views=true}

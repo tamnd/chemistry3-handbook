@@ -1,9 +1,9 @@
 /* F6, chapter 3: eight pieces from the speech of Themistius, sorted one after the other into done, seen and thought. */
 chbFigure("colour-the-page", (function () {
   var W = 506, H = 292, TOP = 20, ROW = 29, KINDS = "DSTTSSST";
-  var LINES = ["a piece of green-Wood burning in a Chimney", "the smoke by ascending to the top of the chimney", "like a River losing it self in the Sea",
-    "sufficiently manifests to what Element it belongs", "The water boyling and hissing at the ends of the burning Wood", "betrayes it self to more then one of our senses",
-    "the ashes by their weight, their firiness, and their dryness", "put it past doubt that they belong to the Element of Earth"];
+  var LINES = ["a piece of green Wood burning in a Chimney", "the smoake by ascending to the top of the chimney", "like a River losing it self in the Sea",
+    "sufficiently manifests to what Element it belongs", "The water in its own form boyling and hissing at the ends", "betrayes it self to more than one of our senses",
+    "the ashes by their weight, their firiness", "put it past doubt that they belong to the Element of Earth"];
   var WORDS = { en: { D: "D done", S: "S seen", T: "T thought", next: "Which letter does this piece get?" }, vi: { D: "D làm", S: "S thấy", T: "T nghĩ", next: "Mảnh này được chữ nào?" } };
 
   function badge(kind, x, y, t) {

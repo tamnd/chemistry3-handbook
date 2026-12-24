@@ -14,9 +14,9 @@ Then he does the opposite and takes something that is the enemy of acids, for ex
 The syrup of violets after the words of 1664: blue by itself, red with an acid, green with an alkali. It is a drawing. The colours are chosen after the words, and nobody has made a photograph for this book yet.
 :::
 
-*Alkali* was the name for the things that behave like the salt of plant ash. Today we say base. A dye that works like this syrup is called an [[indicator]].
+*Alkali* was the name for the things that behave like the salt of plant ash. Today we say base. A dye that works like this syrup is called an [[indicator>]].
 
-This is one of the few places in the old books where "seen" is quite free of "thought". There is a colour. You can call somebody else over and ask. And it takes only one drop, so the rest of the liquid stays as it was.
+This is one of the few places in the old books where "seen" is free of "thought". There is a colour. You can call somebody else over and ask. And it takes only one drop, so the rest of the liquid stays as it was.
 
 ## What the colour says {#sec:scp-colour-says}
 
@@ -41,7 +41,7 @@ He could use the test at once against the friends of the three principles. A "sp
 A test answers the question that it can see, and not the question that you have in mind.
 
 ::: figure fig:scp-blind {fig=f6-03-test-has-blind-spots width=1}
-Eight liquids on one line, from acid to alkaline, with the colours of red cabbage juice under them. Liquids that stand near each other have the same colour, although they are quite different substances. The colours are those of a drawing.
+Eight liquids on one line, from acid to alkaline, with the colours of red cabbage juice under them. Liquids that stand near each other have the same colour, although they are different substances. The colours are those of a drawing.
 :::
 
 Vinegar and lemon juice both turn the dye red. The test says "acid", and it is right. *Which* acid it does not say. Water, sugar in water and alcohol in water all leave it as it is. The test says "neither", and it is right again. But if you conclude "so it is water", you have made the mistake yourself.
@@ -68,7 +68,7 @@ Five liquids that look like water. All of them stand in the same kind of glass, 
 From the five liquids in @fig:scp-which-colours choose three that the colour test can tell apart, each one from each other one. Is there a second choice? Which two can it never tell apart, and what would you do instead?
 :::
 
-Compare the two witnesses of this chapter. The fire gives many answers to a question that nobody has asked clearly. The syrup gives one small answer to a small question. With small answers you do not get to a theory of the world in one evening. But you can lean on them, and they are still there in the morning.
+Compare the two witnesses of this chapter. The fire gives many answers to a question that nobody has put into words. The syrup gives one small answer to a small question. With small answers you do not get to a theory of the world in one evening. But you can lean on them, and they are still there in the morning.
 
 ::: remark rem:scp-today-colour (What we know today)
 Many red and blue plants have dyes whose molecules change when they take up a hydrogen ion or lose one, and their colour changes with them. Red cabbage has such dyes. They go from bright red in a strong acid over purple and blue to yellow in a strong base [@wu2022]. So the dye does not see "acids". It sees how easily a liquid gives away hydrogen ions, and vinegar and lemon juice are alike in this one point.
