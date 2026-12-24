@@ -1,0 +1,15 @@
+key: wood2020
+type: article
+authors: [Sara Wood, Jeremy A. Henning, Luoying Chen, Taylor McKibben, Michael L. Smith, Marjorie Weber, Ash Zemenick, Cissy J. Ballen]
+title: "A scientist like me: demographic analysis of biology textbooks reveals both progress and long-term lags"
+journal: "Proceedings of the Royal Society B"
+volume: 287
+number: 1929
+doi: 10.1098/rspb.2020.0877
+year: 2020
+url: "https://api.crossref.org/works/10.1098/rspb.2020.0877"
+accessed: 2026-12-24
+open: true
+note: "Only the abstract was read, in the open record of Crossref."
+uses:
+  F6/14: "What names stand in textbooks of biology."
