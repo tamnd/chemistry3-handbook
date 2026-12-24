@@ -19,7 +19,7 @@ def last(c):
         bins[min(int(ends[-1] / 5), 39)] += 1
     mean = sum(ends) / 1000
     assert round(mean, 1) == 57.1 and sum(t > 150 for t in ends) < 5
-    f = Frame(c, (1.05, 1.05, 13.2, 5.35), (0, 150), (0, 135), range(0, 151, 30), (0, 50, 100), xlabel="minutes until the last copy goes", ylabel="cells")
+    f = Frame(c, (1.05, 1.05, 13.2, 5.35), (0, 150), (0, 150), range(0, 151, 30), (0, 50, 100), xlabel="minutes until the last copy goes", ylabel="cells")
     for i, n in enumerate(bins[:30]):
         if n:
             f.bar(5 * i + 2.5, n, 5, color="muted", width=0.6, fill="#DBEAFE")
