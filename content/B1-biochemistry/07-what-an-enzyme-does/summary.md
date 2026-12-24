@@ -12,7 +12,7 @@ The chapter on one card. Two ends that stay, a top that sinks, a pocket with its
 - *The ends stay.* The enzyme lowers the top for both directions by the same amount. Both rate constants grow by one factor, and the equilibrium does not move (@thm:enz-same-equilibrium).
 - *The pocket* is a small part of the protein. The fold brings together what is far apart in the chain (@def:enz-active-site).
 - *What holds the guest* is what holds a protein together: hydrogen bonds, oily contacts and charges, many weak ones in the right places (@sec:enz-what-holds).
-- *One hand.* With three contacts a pocket tells a molecule from its mirror image (@sec:enz-one-hand).
+- *One hand.* With three contacts and one open side a pocket tells a molecule from its mirror image (@sec:enz-one-hand).
 - *Lock or glove.* Many pockets close around the right guest (@def:enz-induced-fit).
 - *Hold the top, not the substrate.* The speed comes from the difference between the two holdings (@eq:enz-factor). A pocket that only fits the substrate is a trap.
 - *Ten times faster is \qty{5.7}{kJ/mol}* at 25 °C. A million is \qty{34}{kJ/mol}, a few good contacts at the right moment.
@@ -45,7 +45,7 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 
 1. Draw a profile with and without an enzyme. Which three things are the same in both? (@sec:the-same-two-ends)
 2. Why can no enzyme help one direction only? (@sec:enz-both-ways)
-3. Name three things that a pocket can use to hold a guest. Why does it need three to know the hand? (@sec:a-pocket-with-a-shape)
+3. Name three things that a pocket can use to hold a guest. A guest comes in from one side only. Why does the pocket need three to know the hand? (@sec:a-pocket-with-a-shape)
 4. A pocket holds the substrate perfectly. Why is it a bad enzyme? (@sec:hold-the-top-best)
 5. Tell the four acts of the triad as a story, and say where the proton is after each act. (@sec:three-side-chains-at-work)
 6. Why does the rate fall so much more steeply on the hot side than on the cold side? (@sec:warm-but-not-hot)

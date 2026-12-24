@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.41pt" height="245.07pt" viewBox="0 0 350.41 245.07">
 <!-- figure b1-07-problem-find-triad from figs/B1/b1-07-problem-find-triad.py, function draw; fig:enz-problem-find-triad -->
-<metadata id="m3-figure">{"name": "b1-07-problem-find-triad", "source": "figs/B1/b1-07-problem-find-triad.py", "function": "draw", "labels": ["fig:enz-problem-find-triad"], "sha256": "e266ef427a1196afb005711543989ab385ecd12784ff7df810de40ee576eff1c", "kind": "graph", "alt": "A map with a grid, 0 to 12 ångström to the right and 0 to 10 up. O of Ser 41 at 2.0 and 3.0. Two N of the ring of His 88 at 4.7 and 3.4 and at 6.7 and 4.2. O of Asp 130 at 9.2 and 5.2. O of Ser 12 at 3.0 and 8.0. N of Lys 101 at 5.9 and 8.5. O of Asp 75 at 10.5 and 1.0."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-problem-find-triad", "source": "figs/B1/b1-07-problem-find-triad.py", "function": "draw", "labels": ["fig:enz-problem-find-triad"], "sha256": "66c302e36907a8f379afa1c0709608ac041e485c06a50ce8acd8c184a68fea39", "kind": "graph", "alt": "A map with a grid, 0 to 12 ångström to the right and 0 to 10 up. O of Ser 41 at 2.0 and 3.0. Two N of the ring of His 88 at 4.7 and 3.4 and at 6.7 and 4.2. O of Asp 130 at 9.2 and 5.2. O of Ser 12 at 3.0 and 8.0. N of Lys 101 at 5.9 and 8.5. O of Asp 75 at 10.5 and 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,8 +99,8 @@
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 59.9 -14.29 L 293.19 -14.29 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 59.9 -14.29 L 59.9 -208.72 L 293.19 -208.72 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 157.55 -144.2 L 176.37 -148.96 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
+<path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 158.23 -141.59 L 174.42 -145.68 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 176.37 -148.96 L 186.72 -132.55 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
-<path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 175.53 -145.22 L 184.43 -131.11 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 186.01 -122.06 L 173.6 -107.18 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 173.6 -107.18 L 149.56 -116.79 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>
 <path fill="none" stroke-width="1.096" stroke="#4d7c0f" stroke-miterlimit="10" d="M 172.09 -110.66 L 153.07 -118.29 " transform="matrix(0.996, 0, 0, -0.996, -5.666, 2.746)"/>

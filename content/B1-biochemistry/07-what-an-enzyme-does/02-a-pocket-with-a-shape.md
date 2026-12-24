@@ -44,13 +44,13 @@ This is a good habit for every picture of an active site. *Ask who is in the poc
 
 ## One hand and not the other {#sec:enz-one-hand}
 
-In Chapter 3 you saw that proteins are built from one hand only. Now you see what follows from it. Hold three points of a shape in space, and you have fixed the whole shape. A molecule and its mirror image can agree in *two* contacts always. In a third one they part (@fig:enz-glove).
+In Chapter 3 you saw that proteins are built from one hand only. Now you see what follows from it. A pocket has a floor, and a guest comes in from one side only. A molecule and its mirror image can agree in *two* contacts always. In a third one they part (@fig:enz-glove).
 
 ::: figure fig:enz-glove {fig=b1-07-hand-in-a-glove width=1}
 A pocket with three places, and two molecules that are mirror images. The left one meets all three. The right one meets any two of them, and then its third group is on the wrong side. Drawn, not measured.
 :::
 
-How large is the misfit in a real pocket? We took the sugar of 1HEW and made its mirror image in the computer. Four of its atoms have a partner for a hydrogen bond. We laid three of them exactly on their places. Then the fourth one was wrong by at least \qty{3.7}{Å}, whichever three we took. That is more than the length of a hydrogen bond. A real molecule can bend a little, so do not take the number as the last word. But it cannot bend by that much.
+How large is the misfit in a real pocket? We took the sugar of 1HEW and made its mirror image in the computer. Four of its atoms have a partner for a hydrogen bond. We laid three of them exactly on their places. Then the fourth one was wrong by at least \qty{3.7}{Å}, whichever three we took. Why the fourth here, and not the third? In the computer there is no floor. The mirror image may come from behind, and from there it reaches any three points. A fourth point stops it. In a pocket the floor does this work, and three places are enough. That is more than the length of a hydrogen bond. A real molecule can bend a little, so do not take the number as the last word. But it cannot bend by that much.
 
 So an enzyme can pick one hand out of a mixture of both, and it can make one hand from a substrate that has none. A bottle cannot, because everything in it is as good for the left hand as for the right one. You know the reason from Volume O1: to tell two hands apart, you need a hand (@sec:mir-image).
 
@@ -75,7 +75,7 @@ Do not ask too much of this idea. A closed pocket says *which* molecule reacts. 
 ::: check chk:a-pocket-with-a-shape
 1. @fig:enz-check-fits has a pocket with an oily corner, a place that gives a hydrogen bond, and a minus charge. Which of the four molecules meets all three?
 2. The amino acids 35 and 52 of lysozyme both work on the same link. How can they, with sixteen others between them in the chain?
-3. Two molecules are mirror images. How many contacts must a pocket have at least to tell them apart?
+3. Two molecules are mirror images. A guest can come into the pocket from one side only. How many contacts must the pocket have at least to tell the two apart?
 4. In a structure you see an enzyme with a molecule in its pocket. Why is this molecule probably *not* the real substrate?
 :::
 

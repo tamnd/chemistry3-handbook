@@ -37,7 +37,7 @@ This curve is called a *bell*. Its middle is halfway between the two values, at 
 
 Two things happen on the way to a pH near 1, and one should not mix them up. First the working group gets a wrong proton. This can be undone: go back to the right pH, and the enzyme works again. Further out the whole protein gets so many equal charges that the fold opens. Then going back may not help.
 
-*Pepsin* shows how far a best pH can lie from 7. It works in the stomach and is best at a pH between 1.5 and 2.5. From pH 6.5 on it does nothing, and it is spoiled for good only near pH 8 [@wikipediapepsin2026]. At its place of work there is an aspartate and no triad. In a chain the $\mathrm{p}K_\mathrm{a}$ of aspartate is 3.67 [@thurlkill2006]. So near pH 2 most of these side chains have their proton, and at pH 7 nearly none has. For a group like this, acid is the right water.
+*Pepsin* shows how far a best pH can lie from 7. It works in the stomach and is best at a pH between 1.5 and 2.5. From pH 6.5 on it does nothing, and it is spoiled for good only near pH 8 [@wikipediapepsin2026]. At its place of work there are two aspartates and no triad [@wikipediaasparticprotease2026], and one of them must keep its proton. In a chain the $\mathrm{p}K_\mathrm{a}$ of aspartate is 3.67 [@thurlkill2006]. So near pH 2 most of these side chains have their proton, and at pH 7 nearly none has. For a group like this, acid is the right water.
 
 ::: check chk:warm-but-not-hot
 1. An enzyme is cooled from 40 to 4 °C and warmed again. Another one is heated from 40 to 90 °C and cooled again. Which one works afterwards, and why?

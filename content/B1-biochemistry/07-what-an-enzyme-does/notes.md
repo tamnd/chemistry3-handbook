@@ -16,7 +16,7 @@ The glove of Daniel Koshland came in 1958 [@koshland1958]. The numbers without a
 
 A pocket holds the top of the hill better than the start. This we can say. How much of the holding comes from which part? One group of researchers points to the charges: in a pocket they already stand in the right places, and in water the molecules must turn first. Others ask whether movements of the whole protein help. A proton can also go *through* a low hill and not over it. This has been measured in some enzymes, but it seems to help the reaction in water about as much [@wikipediaenzymecatalysis2026].
 
-There is an honest test. Somebody who knows how a pocket works should be able to build one. People do design new enzymes today. Compare the speed of such an enzyme with the numbers of @sec:enz-water-slow when you read about one.
+There is an honest test. Somebody who knows how a pocket works should be able to build one. People do design new enzymes today. Compare the speed of such an enzyme with the numbers of @fig:enz-slow when you read about one.
 
 ## Where it goes
 

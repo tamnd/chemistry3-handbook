@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:a-pocket-with-a-shape
 1. Molecule *c*. Of the others, *a* has a minus where it needs a plus, *b* has nothing that takes the hydrogen bond, and *d* has all three groups in the wrong arrangement.
 2. The fold brings them together. Neighbours in space need not be neighbours in the chain.
-3. Three.
+3. Three. The floor of the pocket does the rest.
 4. The real substrate would have reacted long before the picture was finished.
 :::
 

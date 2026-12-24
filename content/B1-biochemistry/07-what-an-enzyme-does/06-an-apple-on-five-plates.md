@@ -14,22 +14,22 @@ The dangers are the knife, a splash of vinegar, warm water, an allergy, oil on t
 - *Allergy.* Ask everybody first. Nobody with an allergy to apples takes part or touches the slices. If lips or face swell, or if somebody struggles to breathe, call the emergency number at once [@nhsanaphylaxis2026].
 - *Not for food.* Nobody eats a slice, also not the plain one. Write "not for eating" on a paper beside the plates.
 - *Glasses.* Both of you wear safety glasses from the moment when the vinegar is opened until it is closed and wiped up.
-- *Knife and warm water.* An adult cuts the apple. The warm water comes from the tap with at most 50 °C, and the adult pours it. After the cut the adult puts the knife away. Nothing goes on a stove.
+- *Knife and warm water.* An adult cuts the apple. The warm water comes from the tap with at most 50 °C, and the adult pours it. After the cut the adult puts the knife away. Nothing goes on a stove. If somebody is cut, the lab stops: press a clean cloth on the cut.
 - *Only these five.* No other liquid of the household is tried, and no cleaning product is on the table.
 - *Battery.* A thermometer can have a button battery. Its lid stays closed, and it lies where no small child can reach it, because a swallowed battery burns the throat within two hours [@poisoncontrolbattery2026].
 - *Who is there.* No child under six years and no animal is in the room until all is put away.
-- *Throw it away.* The slices go into the bin for food. Vinegar and water go into the sink. An adult takes up the oil with kitchen paper, makes this paper wet with water, puts it into a small bag, closes the bag at once and puts it into the bin, away from anything hot. No empty bag stays on the table. Wash plates, bowl, cup, spoon, table and hands with soap, and wipe up oil on the floor at once.
+- *Throw it away.* The slices go into the bin for food. Vinegar and water go into the sink. An adult takes up the oil with kitchen paper, makes this paper wet with water, puts it into a small bag, closes the bag at once and puts it into the bin, away from anything hot. No empty bag stays on the table. Wash plates, bowls, cup, spoon, table and hands with soap, and wipe up oil on the floor at once.
 - *In an eye:* rinse at once with much running water. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first [@poisoncontrol2026].
 - *Help.* Call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. For all else call the poison centre. Write the number here before you start: ______
 :::
 
-You need one large apple, a bowl, a cup, five white plates, a small spoon, a clock and a telephone with a camera. An adult works with you. It takes an hour and a half.
+You need one large apple, two bowls of the same size, a measuring cup, five white plates, a small spoon, a clock and a telephone with a camera. An adult works with you. It takes an hour and a half.
 
 **Read this before you begin.** *Warm water of 50 °C may do little.* Many enzymes keep their fold at this temperature. Do not make the water hotter to force a result. "No difference" is a result too.
 
-1. Put the letters A to E on five pieces of paper beside the plates. Fill the bowl with cool water from the tap.
-2. The adult pours 200 mL of warm water into the cup and measures it. It must have 50 °C or less. Write the number down.
-3. The adult cuts five slices of the same thickness from the apple, quickly one after the other. Four go into the cool water at once. The fifth goes into the warm water. Look at the clock.
+1. Put the letters A to E on five pieces of paper beside the plates. Measure 800 mL of cool water from the tap into the first bowl.
+2. The adult pours 200 mL of warm water into the second bowl and measures its temperature. It must have 50 °C or less. Write the number down.
+3. The adult cuts five slices of the same thickness from the apple, quickly one after the other. Four go into the cool water at once. The fifth goes into the warm water. So each slice has 200 mL. Turn all slices over once with the spoon, because they float. Look at the clock.
 4. After *ten minutes* take all of them out and dab them dry with kitchen paper. The warm slice goes on plate E.
 5. Plate A gets a slice and nothing else.
 6. Glasses on. Plate B: pour the vinegar over the slice, turn it once, and let it lie in the liquid. Close the bottle. Plate C: strew the salt over the slice.

@@ -35,7 +35,7 @@ def draw(c):
     p = [at(*q) for q in ring]
     for k in range(5):
         q = (k + 1) % 5
-        bond(c, p[k], p[q], 2 if k in (1, 3) else 1, (0.24 if k in (0, 2) else 0, 0.24 if q in (0, 2) else 0), POLAR, side=1)
+        bond(c, p[k], p[q], 2 if k in (0, 3) else 1, (0.24 if k in (0, 2) else 0, 0.24 if q in (0, 2) else 0), POLAR, side=1)
     for name, atoms in ATOMS.items():
         colour = COLOUR[name[:3]]
         for word, *q in atoms:
