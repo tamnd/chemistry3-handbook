@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.87pt" height="206.52pt" viewBox="0 0 338.87 206.52">
 <!-- figure q1-14-small-dipole-wrong-sign from figs/Q1/q1-14-small-dipole-wrong-sign.py, function dipole; fig:mis-small-dipole-wrong-sign -->
-<metadata id="m3-figure">{"name": "q1-14-small-dipole-wrong-sign", "source": "figs/Q1/q1-14-small-dipole-wrong-sign.py", "function": "dipole", "labels": ["fig:mis-small-dipole-wrong-sign"], "sha256": "86018aa750384cf71512c7bf3ece6d92d26d332d04a777b52c14f6eb5c4ac95c", "kind": "graph", "alt": "Two falling lines: the dipole of carbon monoxide against the distance of the nuclei from 95 to 135 picometres. Both change their sign. At the length of the bond, 113 picometres, coupled clusters are at plus 0.13 debye, on the side with the minus end at the carbon, beside the measured dot at 0.12. One determinant is at minus 0.27 debye, on the other side of the zero line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-small-dipole-wrong-sign", "source": "figs/Q1/q1-14-small-dipole-wrong-sign.py", "function": "dipole", "labels": ["fig:mis-small-dipole-wrong-sign"], "sha256": "db439a8285aefc7abb94087df72ec7ddd36b16be8db3a51d4c9ad3098ed5ce08", "kind": "graph", "alt": "Two falling lines: the dipole of carbon monoxide against the distance of the nuclei from 95 to 135 picometres. Both change their sign. At the length of the bond, 113 picometres, coupled clusters are at plus 0.13 debye, on the side with the minus end at the carbon, beside the measured dot at 0.12. One determinant is at minus 0.27 debye, on the other side of the zero line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

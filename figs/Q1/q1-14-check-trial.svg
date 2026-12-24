@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.15pt" height="183.67pt" viewBox="0 0 314.15 183.67">
 <!-- figure q1-14-check-trial from figs/Q1/q1-14-check-trial.py, function bars; fig:mis-check-trial -->
-<metadata id="m3-figure">{"name": "q1-14-check-trial", "source": "figs/Q1/q1-14-check-trial.py", "function": "bars", "labels": ["fig:mis-check-trial"], "sha256": "d39602ec32c91f8ccfb2f8d6ec1b10e8fed4209eb14e3df0476b45d98ee03a92", "kind": "graph", "alt": "Three pairs of bars in electronvolts. Molecule 1: one determinant minus 1.6, measured 1.7. Molecule 2: 3.6 and 4.7. Molecule 3: 5.0 and 9.9."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-check-trial", "source": "figs/Q1/q1-14-check-trial.py", "function": "bars", "labels": ["fig:mis-check-trial"], "sha256": "c07be77bd381a04b63040a4198134df0d56439ded0ac95dd4d9274bdedc000dd", "kind": "graph", "alt": "Three pairs of bars in electronvolts. Molecule 1: one determinant minus 1.6, measured 1.7. Molecule 2: 3.6 and 4.7. Molecule 3: 5.0 and 9.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

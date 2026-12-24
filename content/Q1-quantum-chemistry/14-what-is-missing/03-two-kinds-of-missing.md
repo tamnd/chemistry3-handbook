@@ -84,7 +84,7 @@ Now the odd line of the table in @sec:mis-does-not-cancel. $\ce{F2}$ has one new
 
 The bond of fluorine is long and weak, and its antibonding orbital lies low. So the second configuration has a larger share than in $\ce{H2}$ at its length. This is a first touch of deciding. And round the bond sit six lone pairs, three on each atom, crowded together. When the two electrons of the bond are both at one atom for a moment, all the lone pairs there have to make room at once. This is dodging, many times over.
 
-So neither of the cures is enough by itself for this molecule. Two configurations bind it, and too weakly. Many small ones upon a single determinant bind it only when the method is a good one. Many a new method is tested on $\ce{F2}$ first, for this reason.
+So this molecule needs both cures. Two configurations bind it, and too weakly: the valley is 0.7 eV deep instead of 1.7. Coupled clusters add many small configurations to a single determinant, and with the same set they reach 1.5 eV (@ex:mis-four-bonds).
 
 ## Which kind is it? {#sec:mis-which-kind}
 

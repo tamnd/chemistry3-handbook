@@ -19,25 +19,25 @@ and the lower energy of the mixture is
 $$ E = \frac{E_1 + E_2}{2} - \sqrt{\Bigl(\frac{E_2 - E_1}{2}\Bigr)^2 + K_{12}^2} . $$ {#eq:mis-two-by-two}
 :::
 
-It is the integral that you know from the triplet of helium (@eq:spi-exchange-integral). There it was the distance of two levels. Here it lets a pair jump. *One integral, two jobs.*
+It is the integral that you know from the triplet of helium, @eq:spi-exchange-integral. There it was the distance of two levels. Here it lets a pair jump. *One integral, two jobs.*
 
 ::: example ex:mis-h2-with-two (A part of the missing energy, by hand)
 *The question.* How much does the second configuration bring at 1.4 bohr, with the numbers of the card?
 
-*What you have.* $S = 0.6593$, $H_{11} = -1.1204$, $H_{12} = -0.9584$, and the pushes $(11|11) = 0.7746$, $(11|22) = 0.5697$, $(11|12) = 0.4441$, $(12|12) = 0.2970$ (@sec:scf-h2-one-step). One determinant has $E_1 = -1.1167\ E_\mathrm{h}$.
+*What you have.* $S = 0.6593$, $H_{11} = -1.1204$, $H_{12} = -0.9584$, and the pushes $(11|11) = 0.7746$, $(11|22) = 0.5697$, $(11|12) = 0.4441$, $(12|12) = 0.2970$ (@sec:scf-h2-one-step). We print four digits and compute with more, so your last digit may differ by one or two. One determinant has $E_1 = -1.1167\ E_\mathrm{h}$.
 
 *Step 1. The second configuration.* In $\psi_2 = (\mathrm{A} - \mathrm{B})/\sqrt{2(1 - S)}$ one electron has the bare energy
-$$ \frac{H_{11} - H_{12}}{1 - S} = \frac{-0.1620}{0.3407} = -0.4755 . $$
+$$ \frac{H_{11} - H_{12}}{1 - S} = \frac{-0.1620}{0.3407} = -0.4756 . $$
 Two electrons in it push each other with
-$$ \frac{(11|11) + (11|22) - 4\,(11|12) + 2\,(12|12)}{2\,(1 - S)^2} = \frac{0.1619}{0.2322} = 0.697 . $$
+$$ \frac{(11|11) + (11|22) - 4\,(11|12) + 2\,(12|12)}{2\,(1 - S)^2} = \frac{0.1619}{0.2322} = 0.6975 . $$
 With the push of the nuclei, $1/1.4 = 0.7143$, this makes
-$$ E_2 = 2 \times (-0.4755) + 0.697 + 0.7143 = 0.4607\ E_\mathrm{h} . $$
+$$ E_2 = 2 \times (-0.4756) + 0.6975 + 0.7143 = 0.4606\ E_\mathrm{h} . $$
 
 *Step 2. The tie.* Put $\psi_1$ and $\psi_2$ into @eq:mis-k12 and multiply out. Most terms cancel, and
-$$ K_{12} = \frac{(11|11) - (11|22)}{2\,(1 - S^2)} = \frac{0.2049}{1.1306} = 0.1812 . $$
+$$ K_{12} = \frac{(11|11) - (11|22)}{2\,(1 - S^2)} = \frac{0.2049}{1.1306} = 0.1813 . $$
 
-*Step 3. The table.* Half of the distance is $(0.4607 + 1.1167)/2 = 0.7887$, and the mean is $-0.3280$. So
-$$ E = -0.3280 - \sqrt{0.7887^2 + 0.1812^2} = -0.3280 - 0.8093 = -1.1373\ E_\mathrm{h} . $$
+*Step 3. The table.* Half of the distance is $(0.4606 + 1.1167)/2 = 0.7886$, and the mean is $-0.3281$. So
+$$ E = -0.3281 - \sqrt{0.7886^2 + 0.1813^2} = -0.3281 - 0.8092 = -1.1373\ E_\mathrm{h} . $$
 
 *Read it.* The energy went down by $0.0206\ E_\mathrm{h}$, or 0.56 eV. The exact value at this distance is $-1.1745$. So there is still a miss of $0.037\ E_\mathrm{h}$, or 1.0 eV. That is the fault of a set with two functions.
 :::
@@ -46,7 +46,7 @@ $$ E = -0.3280 - \sqrt{0.7887^2 + 0.1812^2} = -0.3280 - 0.8093 = -1.1373\ E_\mat
 The table of two by two for $\ce{H2}$ at 1.4 bohr. Two levels, one tie, and the result, 0.0206 $E_\mathrm{h}$ below the lower level.
 :::
 
-And the shares? The second configuration enters with the number $(E - E_1)/K_{12} = -0.0206/0.1812 = -0.113$. The minus sign takes something away from the places where both electrons are at one atom, as in @sec:pic-second-function. Its square is 0.013, so its share is 1.3 percent. A share of one percent has brought half an electronvolt.
+And the shares? The second configuration enters with the number $(E - E_1)/K_{12} = -0.02056/0.1813 = -0.113$. The minus sign takes something away from the places where both electrons are at one atom, as in @sec:pic-second-function. Its square is 0.013, so its share is 1.3 percent. A share of one percent has brought half an electronvolt.
 
 Now let the atoms go. The two orbitals become equally good, $E_2 - E_1$ goes to zero, and only the tie is left: $E = E_1 - K_{12}$. Both shares become one half. @exr:mis-one-half asks you to show it.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure q1-14-two-kinds-table from figs/Q1/q1-14-two-kinds-table.py, function kinds; fig:mis-two-kinds-table -->
-<metadata id="m3-figure">{"name": "q1-14-two-kinds-table", "source": "figs/Q1/q1-14-two-kinds-table.py", "function": "kinds", "labels": ["fig:mis-two-kinds-table"], "sha256": "fb67b44fdfc72569692f4e688e9feab235a935d24ee84a8a1b4cdf7e98ae9a5f", "kind": "drawing", "alt": "A table of two columns, electrons dodge and electrons must decide, with five rows: the other name, where it is found, what the curve does, the largest weight, and what repairs it."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-two-kinds-table", "source": "figs/Q1/q1-14-two-kinds-table.py", "function": "kinds", "labels": ["fig:mis-two-kinds-table"], "sha256": "a2b8a4cae84e14d7a0d6398b3019aa3924a03a5ada173b9b8d59a11e8b1c252a", "kind": "drawing", "alt": "A table of two columns, electrons dodge and electrons must decide, with five rows: the other name, where it is found, what the curve does, the largest weight, and what repairs it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

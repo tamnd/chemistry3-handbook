@@ -12,7 +12,7 @@ The three electrons of a lithium atom cost 5.392, 75.640 and 122.454 eV, one aft
 - *(a)* What is the measured energy of the whole atom, in $E_\mathrm{h}$?
 - *(b)* How large is the rest, in eV? How many percent of the whole is it?
 - *(c)* Helium has a rest of 1.14 eV. Why does the third electron add so little?
-- *(d)* You used a measured energy, and @def:mis-correlation-energy asks for the exact one without relativity. For lithium the difference is about 0.02 eV. Does it matter here?
+- *(d)* You used a measured energy, and @def:mis-correlation-energy asks for the exact one without relativity. For lithium this one is $-7.47806\ E_\mathrm{h}$ [@puchalski2006]. How large is the difference in eV? Does it matter here?
 :::
 
 ::: exercise exr:mis-dodge-or-decide {level=1 kind=context}

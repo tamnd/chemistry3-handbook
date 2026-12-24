@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure q1-14-explosion from figs/Q1/q1-14-explosion.py, function explosion; fig:mis-explosion -->
-<metadata id="m3-figure">{"name": "q1-14-explosion", "source": "figs/Q1/q1-14-explosion.py", "function": "explosion", "labels": ["fig:mis-explosion"], "sha256": "bff7a529ef1555831113d254ef1a17859002dc5a531e97678f4d4fa68fce377f", "kind": "graph", "alt": "A graph with a logarithmic scale from 1 to ten to the 70. For one to six water molecules the dots of the larger set climb from ten to the 9 to ten to the 62, those of the smaller set from ten to the 6 to ten to the 43. A broken line at ten to the 15 lies below nearly all of them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-explosion", "source": "figs/Q1/q1-14-explosion.py", "function": "explosion", "labels": ["fig:mis-explosion"], "sha256": "738eabaf3e0d72c31c97fb3ffce5266075695f8d52cdb50e5bbbd42ac7bd5866", "kind": "graph", "alt": "A graph with a logarithmic scale from 1 to ten to the 70. For one to six water molecules the dots of the larger set climb from ten to the 9 to ten to the 62, those of the smaller set from ten to the 6 to ten to the 43. A broken line at ten to the 15 lies below nearly all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

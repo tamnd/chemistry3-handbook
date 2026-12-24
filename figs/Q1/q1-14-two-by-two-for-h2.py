@@ -5,14 +5,14 @@ from _q1_14 import BETTER, FULL, INK, KINETIC, ONE, WALL, level, math, page, tex
 from chb.figlib import figure
 
 H = 2.75
-E1, E2, K = -1.1167, 0.4607, 0.1812                               # as the example prints them, from the card
+E1, E2, K = -1.1167, 0.4606, 0.1813                               # as the example prints them, from the card
 LOW, SHARE = two_by_two(-1.11671, 0.46058, 0.18126)              # the same with all digits
 HIGH = E1 + E2 - LOW
 assert round(LOW, 4) == -1.1373 and round(E1 - LOW, 4) == 0.0206 and round(SHARE, 3) == 0.013
 
 
 @figure("q1-14-two-by-two-for-h2", size=(FULL, H), kind="drawing",
-        alt="Left a table of two by two with minus 1.1167 and plus 0.4607 on the diagonal and 0.1812 in the two other places. Right two levels, the pair in psi 1 and the pair in psi 2, joined by a tie, and beside them the two levels of the mixture, the lower one 0.0206 hartree deeper.")
+        alt="Left a table of two by two with minus 1.1167 and plus 0.4606 on the diagonal and 0.1813 in the two other places. Right two levels, the pair in psi 1 and the pair in psi 2, joined by a tie, and beside them the two levels of the mixture, the lower one 0.0206 hartree deeper.")
 def table(c):
     page(c, FULL, H)
     # the table

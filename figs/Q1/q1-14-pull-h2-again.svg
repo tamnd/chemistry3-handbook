@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="228.07pt" viewBox="0 0 370.62 228.07">
 <!-- figure q1-14-pull-h2-again from figs/Q1/q1-14-pull-h2-again.py, function pull; fig:mis-pull-h2-again -->
-<metadata id="m3-figure">{"name": "q1-14-pull-h2-again", "source": "figs/Q1/q1-14-pull-h2-again.py", "function": "pull", "labels": ["fig:mis-pull-h2-again"], "sha256": "b1ddc5b4cc36df27c190292946b1227901d179d9d0b6519a9f6bd43195c30649", "kind": "graph", "alt": "Left the energy of hydrogen against the distance from 1 to 10 bohr. One determinant has a valley and then climbs far above two atoms. Two configurations and all configurations run into the line of two atoms. A dotted line marks 3 bohr. Right two bars with the shares there, 89 and 11 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-pull-h2-again", "source": "figs/Q1/q1-14-pull-h2-again.py", "function": "pull", "labels": ["fig:mis-pull-h2-again"], "sha256": "5723673745a2e455e354afdd91faf96d803106d2d3578b8afd9cf13dc5a175ad", "kind": "graph", "alt": "Left the energy of hydrogen against the distance from 1 to 10 bohr. One determinant has a valley and then climbs far above two atoms. Two configurations and all configurations run into the line of two atoms. A dotted line marks 3 bohr. Right two bars with the shares there, 89 and 11 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

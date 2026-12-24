@@ -2,7 +2,7 @@
 title: What Is Missing
 ---
 
-Fluorine is a gas of a pale yellow colour. Its molecules have two atoms, 141 pm apart. The bond is weak for a bond, and it takes 1.66 eV to break it. But it is there. No sample of the gas is made of single atoms.
+Fluorine is a gas of a pale yellow colour. Its molecules have two atoms, 141 pm apart. The bond is weak for a bond, and it takes only 1.6 eV to break it. But it is there. No sample of the gas is made of single atoms.
 
 Now ask the best calculation that you have. In Chapter 13 you let the program find the best orbitals, all of them at once, until nothing changed any more. Give it both nuclei, 18 electrons and a good set of functions. Its answer is that two separate atoms lie 1.6 eV *lower* than the molecule. If the calculation were right, no fluorine molecule would hold together (@fig:mis-opening-four-bars).
 

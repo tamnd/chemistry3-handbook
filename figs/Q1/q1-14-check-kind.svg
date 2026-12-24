@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-check-kind from figs/Q1/q1-14-check-kind.py, function kinds; fig:mis-check-kind -->
-<metadata id="m3-figure">{"name": "q1-14-check-kind", "source": "figs/Q1/q1-14-check-kind.py", "function": "kinds", "labels": ["fig:mis-check-kind"], "sha256": "e8a9d59777653e5ab4ffce1e907f27df18a6fd116215fd8bc639153030aa6b7b", "kind": "graph", "alt": "Four small graphs of energy against distance, each with a full and a broken line. For hydrogen and for fluorine the broken line climbs away from the full one; for fluorine the lines end at 3.8 bohr. For two hydrogen atoms with equal spins and for the ion HeH+ the two lines stay side by side."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-check-kind", "source": "figs/Q1/q1-14-check-kind.py", "function": "kinds", "labels": ["fig:mis-check-kind"], "sha256": "6a09e8f555afbc1553214a94ebbe6773d513bd555ac516ac8a6559c69d927939", "kind": "graph", "alt": "Four small graphs of energy against distance, each with a full and a broken line. For hydrogen and for fluorine the broken line climbs away from the full one; for fluorine the lines end at 3.8 bohr. For two hydrogen atoms with equal spins and for the ion HeH+ the two lines stay side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q1-14-bonds-on-trial from figs/Q1/q1-14-bonds-on-trial.py, function bars; fig:mis-bonds-on-trial -->
-<metadata id="m3-figure">{"name": "q1-14-bonds-on-trial", "source": "figs/Q1/q1-14-bonds-on-trial.py", "function": "bars", "labels": ["fig:mis-bonds-on-trial"], "sha256": "19c6d914bf881e5bf323cebfe6f72e459114e9e95536fd7969289a67b56ade92", "kind": "graph", "alt": "Four groups of three bars in electronvolts: one determinant, coupled clusters, measured. Nitrogen 5.0, 9.4, 9.9. Carbon monoxide 7.5, 10.9, 11.2. Hydrogen fluoride 4.2, 5.9, 6.1. Fluorine minus 1.6, 1.5, 1.7."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-bonds-on-trial", "source": "figs/Q1/q1-14-bonds-on-trial.py", "function": "bars", "labels": ["fig:mis-bonds-on-trial"], "sha256": "3f42c7ec91604c3ffeda85839d0697973dc820cc072b3ed93ee3e8be82c03b31", "kind": "graph", "alt": "Four groups of three bars in electronvolts: one determinant, coupled clusters, measured. Nitrogen 5.0, 9.4, 9.9. Carbon monoxide 7.5, 10.9, 11.2. Hydrogen fluoride 4.2, 5.9, 6.1. Fluorine minus 1.6, 1.5, 1.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

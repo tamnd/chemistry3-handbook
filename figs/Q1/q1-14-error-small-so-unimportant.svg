@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.41pt" height="194.47pt" viewBox="0 0 349.41 194.47">
 <!-- figure q1-14-error-small-so-unimportant from figs/Q1/q1-14-error-small-so-unimportant.py, function small; fig:mis-error-small-so-unimportant -->
-<metadata id="m3-figure">{"name": "q1-14-error-small-so-unimportant", "source": "figs/Q1/q1-14-error-small-so-unimportant.py", "function": "small", "labels": ["fig:mis-error-small-so-unimportant"], "sha256": "d3a36bf0b0acde366771c07a3734e53cdfd6ff9fb573cd66859b3691aacc5a73", "kind": "graph", "alt": "Left, crossed out: a tall bar for the whole energy of nitrogen and beside it the rest as a line at the bottom. Right: the bar of the bond and beside it the bar of the rest, which is half as high again."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-error-small-so-unimportant", "source": "figs/Q1/q1-14-error-small-so-unimportant.py", "function": "small", "labels": ["fig:mis-error-small-so-unimportant"], "sha256": "b190cd4aaeda9094658c1796026b0156f5535866348f6ff4ed746afc36ba3b44", "kind": "graph", "alt": "Left, crossed out: a tall bar for the whole energy of nitrogen and beside it the rest as a line at the bottom. Right: the bar of the bond and beside it the bar of the rest, which is half as high again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

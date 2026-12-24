@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q1-14-they-dodge from figs/Q1/q1-14-they-dodge.py, function dodge; fig:mis-they-dodge -->
-<metadata id="m3-figure">{"name": "q1-14-they-dodge", "source": "figs/Q1/q1-14-they-dodge.py", "function": "dodge", "labels": ["fig:mis-they-dodge"], "sha256": "0ede852a1b0b6a73397780f9e07a45d5ebc6a362e297bc4101136b0e6c24e778", "kind": "graph", "alt": "Two hills over a line through the nucleus. The broken one is equal on both sides. The full one is lower on the right, where the first electron was found, with a flat dent there, and higher on the left."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-they-dodge", "source": "figs/Q1/q1-14-they-dodge.py", "function": "dodge", "labels": ["fig:mis-they-dodge"], "sha256": "7abd8363be975abdb0b2fa4aedbbf6044d7d64282efc616709f16955ecb01ebc", "kind": "graph", "alt": "Two hills over a line through the nucleus. The broken one is equal on both sides. The full one is lower on the right, where the first electron was found, with a flat dent there, and higher on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

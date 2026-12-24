@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.64pt" height="194.47pt" viewBox="0 0 335.64 194.47">
 <!-- figure q1-14-opening-four-bars from figs/Q1/q1-14-opening-four-bars.py, function bars; fig:mis-opening-four-bars -->
-<metadata id="m3-figure">{"name": "q1-14-opening-four-bars", "source": "figs/Q1/q1-14-opening-four-bars.py", "function": "bars", "labels": ["fig:mis-opening-four-bars"], "sha256": "13121da082f42ecab6d37de1560b9a79c6c7f693cf7439c6193eff69b91b5707", "kind": "graph", "alt": "Four pairs of bars in electronvolts. Measured: nitrogen 9.9, carbon monoxide 11.2, hydrogen fluoride 6.1, fluorine 1.7. One determinant: 5.0, 7.5, 4.2, and for fluorine a bar that points down to minus 1.6."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-opening-four-bars", "source": "figs/Q1/q1-14-opening-four-bars.py", "function": "bars", "labels": ["fig:mis-opening-four-bars"], "sha256": "a9d7e1e23e789914c2eeccd2b04c7cd36a40a73c27570e698478508ef63e94e3", "kind": "graph", "alt": "Four pairs of bars in electronvolts. Measured: nitrogen 9.9, carbon monoxide 11.2, hydrogen fluoride 6.1, fluorine 1.7. One determinant: 5.0, 7.5, 4.2, and for fluorine a bar that points down to minus 1.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

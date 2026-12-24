@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.35pt" height="190.87pt" viewBox="0 0 335.35 190.87">
 <!-- figure q1-14-lengths-on-trial from figs/Q1/q1-14-lengths-on-trial.py, function lengths; fig:mis-lengths-on-trial -->
-<metadata id="m3-figure">{"name": "q1-14-lengths-on-trial", "source": "figs/Q1/q1-14-lengths-on-trial.py", "function": "lengths", "labels": ["fig:mis-lengths-on-trial"], "sha256": "236cab45ea9c8c21cadcf8f593c99a76ebe79d98fad3b1a506bb833c61f61461", "kind": "graph", "alt": "For five molecules the error of the computed length in picometres. One determinant is always too short: hydrogen by 0.7, nitrogen by 3, carbon monoxide by 2.4, hydrogen fluoride by 1.9, fluorine by 8. Coupled clusters lie within one picometre of the zero line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-lengths-on-trial", "source": "figs/Q1/q1-14-lengths-on-trial.py", "function": "lengths", "labels": ["fig:mis-lengths-on-trial"], "sha256": "a11f8530d8e388e2f8b951f59c0e9f22f2fd921e80bcd829f95fd1e3395f48da", "kind": "graph", "alt": "For five molecules the error of the computed length in picometres. One determinant is always too short: hydrogen by 0.7, nitrogen by 3, carbon monoxide by 2.4, hydrogen fluoride by 1.9, fluorine by 8. Coupled clusters lie within one picometre of the zero line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

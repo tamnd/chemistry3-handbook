@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure q1-14-what-pictures-show from figs/Q1/q1-14-what-pictures-show.py, function show; fig:mis-what-pictures-show -->
-<metadata id="m3-figure">{"name": "q1-14-what-pictures-show", "source": "figs/Q1/q1-14-what-pictures-show.py", "function": "show", "labels": ["fig:mis-what-pictures-show"], "sha256": "382d777853ede0782ccf9cd0cf6672f99a9fb9373a57fafd68dc8cf2e2e4404b", "kind": "graph", "alt": "Left a molecule of nitrogen with 14 electrons, right its ion with 13. An electron leaves on the way between them. Below the arrow is the function that connects both states, with two hills outside the nuclei and one of the other sign between them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-what-pictures-show", "source": "figs/Q1/q1-14-what-pictures-show.py", "function": "show", "labels": ["fig:mis-what-pictures-show"], "sha256": "25e3e8659152747768d4870a2bc5d29b1b138c8ef2ee7b0c5ef57389e828042e", "kind": "graph", "alt": "Left a molecule of nitrogen with 14 electrons, right its ion with 13. An electron leaves on the way between them. Below the arrow is the function that connects both states, with two hills outside the nuclei and one of the other sign between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

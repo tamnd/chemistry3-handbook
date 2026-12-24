@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q1-14-cusp-of-two-electrons from figs/Q1/q1-14-cusp-of-two-electrons.py, function cusp; fig:mis-cusp-of-two-electrons -->
-<metadata id="m3-figure">{"name": "q1-14-cusp-of-two-electrons", "source": "figs/Q1/q1-14-cusp-of-two-electrons.py", "function": "cusp", "labels": ["fig:mis-cusp-of-two-electrons"], "sha256": "841e3bec11e8f3caca7251f4c99b5a8f3b3de7dd086134f7a1930900aaba38f2", "kind": "graph", "alt": "A graph against the angle from minus 180 to 180 degrees. With s functions only the line is level. With p functions it has a round valley at 0 degrees. With d functions and with functions up to g the valley gets deeper and its bottom narrower, but it stays round. A small drawing shows two electrons at the same distance from a nucleus with the angle between them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-cusp-of-two-electrons", "source": "figs/Q1/q1-14-cusp-of-two-electrons.py", "function": "cusp", "labels": ["fig:mis-cusp-of-two-electrons"], "sha256": "bff4833f9e1c31270ac5dd018021662ee244e43e2ce2a4294de38b16f51b4cea", "kind": "graph", "alt": "A graph against the angle from minus 180 to 180 degrees. With s functions only the line is level. With p functions it has a round valley at 0 degrees. With d functions and with functions up to g the valley gets deeper and its bottom narrower, but it stays round. A small drawing shows two electrons at the same distance from a nucleus with the angle between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

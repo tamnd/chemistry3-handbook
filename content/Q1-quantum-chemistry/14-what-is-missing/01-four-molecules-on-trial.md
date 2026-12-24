@@ -42,7 +42,7 @@ The computed length minus the measured one, for five molecules. One determinant 
 
 How can a method be bad for the energy and good for the length? The length is the *place* of the lowest point. To find a place you compare the molecule with itself, a little longer and a little shorter. It has the same pairs of electrons each time. What the method leaves out is nearly the same at both places, and it falls out of the comparison. It does not fall out completely. The longer bond loses a little more, and so the lowest place moves to the short side.
 
-To find the strength you compare the molecule with two atoms. There a pair is broken, and nothing falls out.
+To find the strength you compare the molecule with two atoms. There a pair is broken, and its part of the fault does not fall out.
 
 ## On which side {#sec:mis-which-side}
 

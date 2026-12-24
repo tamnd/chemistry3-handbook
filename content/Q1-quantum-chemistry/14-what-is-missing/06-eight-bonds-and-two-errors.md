@@ -51,7 +51,7 @@ What is missing in the eight bonds, by one determinant and by coupled clusters, 
 | $\ce{H2}$ | 1.12 eV | 1.1 eV | −0.7 pm | −0.9 % |
 | $\ce{HF}$ | 1.98 eV | 2.0 eV | −1.9 pm | −2.1 % |
 | $\ce{HCl}$ | 1.31 eV | 1.3 eV | −0.8 pm | −0.6 % |
-| $\ce{Cl2}$ | 1.75 eV | 1.7 eV | −0.4 pm | −0.2 % |
+| $\ce{Cl2}$ | 1.75 eV | 1.8 eV | −0.4 pm | −0.2 % |
 | $\ce{O2}$ | 3.80 eV | 3.8 eV | −4.9 pm | −4.1 % |
 | $\ce{F2}$ | 3.27 eV | 3.3 eV | −8.3 pm | −5.9 % |
 | $\ce{CO}$ | 3.70 eV | 1.9 eV | −2.4 pm | −2.1 % |
@@ -69,4 +69,4 @@ What is missing in the eight bonds, by one determinant and by coupled clusters, 
 
 **What the data cannot tell.** They are eight small molecules, and only two of them have more than one new pair. The line is held up by $\ce{CO}$ and $\ce{N2}$. Nothing here says how the rule does for a bond of a metal, or for a bond that is half broken.
 
-**What would you measure next?** Look for molecules with one new pair and small atoms full of lone pairs. Hydrogen peroxide has such a bond, and so has hydrazine with only one lone pair on each atom. If crowding is the reason, their points should lie between the line and $\ce{F2}$.
+**What would you measure next?** Look for one new pair between small atoms full of lone pairs. Pull hydrogen peroxide apart into two halves $\ce{OH}$, and one pair is broken. The same holds for hydrazine and its two halves $\ce{NH2}$, with only one lone pair on each side. If crowding is the reason, their points should lie between the line and $\ce{F2}$.

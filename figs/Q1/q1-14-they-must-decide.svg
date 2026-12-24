@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.47pt" height="214.71pt" viewBox="0 0 363.47 214.71">
 <!-- figure q1-14-they-must-decide from figs/Q1/q1-14-they-must-decide.py, function decide; fig:mis-they-must-decide -->
-<metadata id="m3-figure">{"name": "q1-14-they-must-decide", "source": "figs/Q1/q1-14-they-must-decide.py", "function": "decide", "labels": ["fig:mis-they-must-decide"], "sha256": "b07ceb946f2d6afa979abea47af2794f755521b2f67e8232cc4c3bec2c81af1f", "kind": "graph", "alt": "Two graphs one above the other, with two nuclei 6 bohr apart and one electron at the left one. Above, one determinant: the second electron has two equal peaks, one at each nucleus. Below, all configurations: only the peak at the right nucleus, three times as high."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-they-must-decide", "source": "figs/Q1/q1-14-they-must-decide.py", "function": "decide", "labels": ["fig:mis-they-must-decide"], "sha256": "684177c44d10504c75718f6d475d66f6af4aca8226b256c4ae6e2f3b94f8cfab", "kind": "graph", "alt": "Two graphs one above the other, with two nuclei 6 bohr apart and one electron at the left one. Above, one determinant: the second electron has two equal peaks, one at each nucleus. Below, all configurations: only the peak at the right nucleus, three times as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

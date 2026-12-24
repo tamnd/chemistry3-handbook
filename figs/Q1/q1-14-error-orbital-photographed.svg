@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.84pt" height="154.87pt" viewBox="0 0 331.84 154.87">
 <!-- figure q1-14-error-orbital-photographed from figs/Q1/q1-14-error-orbital-photographed.py, function photo; fig:mis-error-orbital-photographed -->
-<metadata id="m3-figure">{"name": "q1-14-error-orbital-photographed", "source": "figs/Q1/q1-14-error-orbital-photographed.py", "function": "photo", "labels": ["fig:mis-error-orbital-photographed"], "sha256": "7b9f53653afa516385d8ecc57c5f2fe44bdf4f75c49e1343520ed341489cb4d4", "kind": "drawing", "alt": "Left a camera in front of an orbital with two lobes, crossed out. Right a molecule before and after, with an arrow between them and an electron that leaves."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-error-orbital-photographed", "source": "figs/Q1/q1-14-error-orbital-photographed.py", "function": "photo", "labels": ["fig:mis-error-orbital-photographed"], "sha256": "30cd24189a0846512e63f2895fe8698b3a00db4b66dd21b0e24aa7b1fca16eae", "kind": "drawing", "alt": "Left a camera in front of an orbital with two lobes, crossed out. Right a molecule before and after, with an arrow between them and an electron that leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

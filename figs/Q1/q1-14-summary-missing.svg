@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-summary-missing from figs/Q1/q1-14-summary-missing.py, function summary; fig:mis-summary-missing -->
-<metadata id="m3-figure">{"name": "q1-14-summary-missing", "source": "figs/Q1/q1-14-summary-missing.py", "function": "summary", "labels": ["fig:mis-summary-missing"], "sha256": "e31ebf7fcce223ebec6298c312675fb6f11aa30176e3640fe4dc90f6cf7b7d18", "kind": "drawing", "alt": "Left two levels, one determinant above and the exact energy below, with the rest between them, 1 to 2 electronvolts for each pair. In the middle two cards: electrons dodge, and electrons must decide. Right the volumes: Q3 and Q4 for the first, Q3 for the second, and Q2 where the rest falls out."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-summary-missing", "source": "figs/Q1/q1-14-summary-missing.py", "function": "summary", "labels": ["fig:mis-summary-missing"], "sha256": "8de93f3eba867079cd733ad1c501433f2abf21bd12c1cc8827320e7732e61f7c", "kind": "drawing", "alt": "Left two levels, one determinant above and the exact energy below, with the rest between them, 1 to 2 electronvolts for each pair. In the middle two cards: electrons dodge, and electrons must decide. Right the volumes: Q3 and Q4 for the first, Q3 for the second, and Q2 where the rest falls out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

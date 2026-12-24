@@ -48,7 +48,7 @@ title: Solutions
 
 *(c)* It is in 2s, far outside the other two. They seldom come close, so there is little to avoid. And with one of the two it shares its spin, so the minus sign keeps these two apart.
 
-*(d)* No. 0.02 eV is less than 2 percent of the rest. For neon it would matter much.
+*(d)* With one digit more the sum is $-7.47798\ E_\mathrm{h}$. The difference is $0.00008\ E_\mathrm{h}$ or 0.002 eV, and that is nothing beside 1.23 eV. We had luck here. Relativity lowers the energy, the small motion of the nucleus raises it by 0.016 eV, and the two nearly cancel.
 :::
 
 ::: solution exr:mis-dodge-or-decide
@@ -120,7 +120,7 @@ title: Solutions
 
 *(c)* It does not climb in one smooth bend. It rises steeply up to about 350 pm, and there it is still 0.02 eV below zero. Then it becomes flat and creeps to zero over a long way. The valley of $\ce{H2}$ in @fig:mis-pull-h2-again has no such shoulder.
 
-*(d)* There are four pairs on both sides, and no pair is new. But the pairs are not of the same *kind* before and after. In beryllium the empty 2p orbitals lie close above 2s, so the electrons of 2s have to decide already in the atom. Two atoms side by side offer more places to go, and the mixing grows. At 250 pm the rest is larger by 0.37 eV than in two free atoms. One determinant is 0.30 eV above zero there, and the difference is the bond. The rule counts pairs, and it knows nothing about close levels.
+*(d)* There are four pairs on both sides, and no pair is new. But the pairs are not of the same *kind* before and after. In beryllium the empty 2p orbitals lie close above 2s, so the electrons of 2s have to decide already in the atom. Two atoms side by side offer more places to go, and the mixing grows. At 250 pm one determinant is 0.30 eV above zero and the other curve is 0.08 eV below it. So the rest is larger by almost 0.4 eV than in two free atoms. The rule counts pairs, and it knows nothing about close levels.
 
 *(e)* About 0.02 eV. Beyond 400 pm the curve looks like the outer side of a shallow valley, as between two atoms of a noble gas. Nothing in this part says that a valley four times as deep lies farther in.
 :::
@@ -132,7 +132,7 @@ title: Solutions
 
 *(c)* $a_1b_2 - b_1a_2$ has the terms $s_1s_2$ and $p_1p_2$ twice with opposite signs, and they cancel. The others give $(\cos^2\theta + \sin^2\theta)(s_1p_2 - p_1s_2)$.
 
-*(d)* Only (a). Then the density is $a^2$, and it is not $s^2$. A turn changes nothing only among orbitals that are all filled.
+*(d)* (a) and (b) are about the two functions, and they stay true. But the sum in (b) is no longer the density. That is $s^2$ before the turn and $a^2$ after it, and these differ. (c) falls away, because no determinant has both orbitals. So a turn changes nothing only among orbitals that are all filled.
 :::
 
 ::: solution exr:mis-why-too-short
@@ -180,11 +180,11 @@ For (b): 21 and 12 have equal energies. Take their sum, divided by $\sqrt2$, as 
 :::
 
 ::: answer exr:mis-two-far-molecules
-*(a)* One molecule gains $\sqrt{d^2 + K_{12}^2} - d = 0.8092 - 0.7887 = 0.0206\ E_\mathrm{h}$. Two far away from each other must gain exactly twice as much, 0.0411.
+*(a)* One molecule gains $\sqrt{d^2 + K_{12}^2} - d = 0.8092 - 0.7886 = 0.0206\ E_\mathrm{h}$. Two far away from each other must gain exactly twice as much, 0.0411.
 
 *(b)* The sum of 21 and 12 has the energy $2d$ and is tied to 11 by $\sqrt2K_{12}$. The table of two by two gives the formula. With numbers the gain is $0.0406\ E_\mathrm{h}$. The loss is $0.0005\ E_\mathrm{h}$, or 0.014 eV.
 
-*(c)* $\sqrt{0.6220 + 3.287} - 0.7887 = 1.188\ E_\mathrm{h}$. The right gain is 2.057. Only 58 percent is left.
+*(c)* $\sqrt{0.6220 + 3.287} - 0.7886 = 1.188\ E_\mathrm{h}$. The right gain is 2.057. Only 58 percent is left.
 
 *(d)* Multiply the functions of the two molecules: $(c_1 1 + c_2 2)(c_1 1 + c_2 2)$. It has all four configurations, and its energy is the sum of the two. The share of 22 is $c_2^2 \times c_2^2 = 0.0127^2$, or 0.00016.
 

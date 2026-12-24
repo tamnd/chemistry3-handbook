@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.84pt" height="205.22pt" viewBox="0 0 370.84 205.22">
 <!-- figure q1-14-data-lab-errors from figs/Q1/q1-14-data-lab-errors.py, function errors; fig:mis-data-lab-errors -->
-<metadata id="m3-figure">{"name": "q1-14-data-lab-errors", "source": "figs/Q1/q1-14-data-lab-errors.py", "function": "errors", "labels": ["fig:mis-data-lab-errors"], "sha256": "aae3e22179cb0cc5bcbaf9db2e9f084f4882717ff7793c4439d8d58df8d7f5b6", "kind": "graph", "alt": "Eight pairs of bars, the part of the measured bond that is missing in the calculation, in electronvolts. One determinant misses between 1 and 5, most for nitrogen and oxygen. Coupled clusters miss about one half for nitrogen and less for the others."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-data-lab-errors", "source": "figs/Q1/q1-14-data-lab-errors.py", "function": "errors", "labels": ["fig:mis-data-lab-errors"], "sha256": "b9875577ce4f9406400d254735f3a6256f0e456d3dba390ccec13240763c7d0b", "kind": "graph", "alt": "Eight pairs of bars, the part of the measured bond that is missing in the calculation, in electronvolts. One determinant misses between 1 and 5, most for nitrogen and oxygen. Coupled clusters miss about one half for nitrogen and less for the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

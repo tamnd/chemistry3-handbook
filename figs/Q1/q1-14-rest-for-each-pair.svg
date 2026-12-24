@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.37pt" height="213.67pt" viewBox="0 0 369.37 213.67">
 <!-- figure q1-14-rest-for-each-pair from figs/Q1/q1-14-rest-for-each-pair.py, function rest; fig:mis-rest-for-each-pair -->
-<metadata id="m3-figure">{"name": "q1-14-rest-for-each-pair", "source": "figs/Q1/q1-14-rest-for-each-pair.py", "function": "rest", "labels": ["fig:mis-rest-for-each-pair"], "sha256": "553576a64235022244f7b956e0800a518c40cb4ca146e4f178a4859a8124a2a0", "kind": "graph", "alt": "A graph with half the number of electrons from 0 to 5 and the rest from 0 to 11 electronvolts. The dots climb from helium with 1.1 over lithium with 1.2, beryllium with 2.6 and nitrogen with 5.1 to neon with 10.7. Two thin lines from the origin have slopes of 1 and 2 electronvolts for each pair, and most of the dots lie between them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-rest-for-each-pair", "source": "figs/Q1/q1-14-rest-for-each-pair.py", "function": "rest", "labels": ["fig:mis-rest-for-each-pair"], "sha256": "921e370116161e57a688322d1a31eca99acb6997d736baa53b2312cf339e9eae", "kind": "graph", "alt": "A graph with half the number of electrons from 0 to 5 and the rest from 0 to 11 electronvolts. The dots climb from helium with 1.1 over lithium with 1.2, beryllium with 2.6 and nitrogen with 5.1 to neon with 10.7. Two thin lines from the origin have slopes of 1 and 2 electronvolts for each pair, and most of the dots lie between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

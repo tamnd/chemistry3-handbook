@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.59pt" height="213.75pt" viewBox="0 0 338.59 213.75">
 <!-- figure q1-14-problem-bond-of-a-metal-pair from figs/Q1/q1-14-problem-bond-of-a-metal-pair.py, function pair; fig:mis-problem-bond-of-a-metal-pair -->
-<metadata id="m3-figure">{"name": "q1-14-problem-bond-of-a-metal-pair", "source": "figs/Q1/q1-14-problem-bond-of-a-metal-pair.py", "function": "pair", "labels": ["fig:mis-problem-bond-of-a-metal-pair"], "sha256": "032ce309b57e105a886b1098a1c9a4b6a392e8cd3fa8dffc8e99b4a45ca1d443", "kind": "graph", "alt": "The energy in electronvolts against the distance from 200 to 800 picometres. The dots are computed, and lines join them. The broken line of one determinant stays above zero everywhere. The full line has a small valley near 250 picometres, 0.08 electronvolts deep. On its right side it rises steeply up to about 350 picometres and then slowly, with a shoulder."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-problem-bond-of-a-metal-pair", "source": "figs/Q1/q1-14-problem-bond-of-a-metal-pair.py", "function": "pair", "labels": ["fig:mis-problem-bond-of-a-metal-pair"], "sha256": "4acaff445d80d2dcbe3a9d0ed35fa3a97ee17fde7418ebd1b15cf130e86f4337", "kind": "graph", "alt": "The energy in electronvolts against the distance from 200 to 800 picometres. The dots are computed, and lines join them. The broken line of one determinant stays above zero everywhere. The full line has a small valley near 250 picometres, 0.08 electronvolts deep. On its right side it rises steeply up to about 350 picometres and then slowly, with a shoulder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q1-14-ladder-to-the-next-volumes from figs/Q1/q1-14-ladder-to-the-next-volumes.py, function ladder; fig:mis-ladder-to-the-next-volumes -->
-<metadata id="m3-figure">{"name": "q1-14-ladder-to-the-next-volumes", "source": "figs/Q1/q1-14-ladder-to-the-next-volumes.py", "function": "ladder", "labels": ["fig:mis-ladder-to-the-next-volumes"], "sha256": "3609cab7eae9e3ef6eaba351f0d433b1a6aa53a68715971616b64e5e46bbccfa", "kind": "drawing", "alt": "A box at the foot, the best determinant. Three arrows lead up from it to three boxes: Q2, use it well; Q3, add configurations; Q4, take the density."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-ladder-to-the-next-volumes", "source": "figs/Q1/q1-14-ladder-to-the-next-volumes.py", "function": "ladder", "labels": ["fig:mis-ladder-to-the-next-volumes"], "sha256": "dba10557f049b7c624f2892852db5e9bea599b000834efb13325f2d41a287320", "kind": "drawing", "alt": "A box at the foot, the best determinant. Three arrows lead up from it to three boxes: Q2, use it well; Q3, add configurations; Q4, take the density."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
