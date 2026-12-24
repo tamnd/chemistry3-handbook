@@ -31,7 +31,7 @@ In space something *can* be left. An arrow at a slant has a part along the axis,
 Now patterns on the three hydrogen atoms. Give them any three numbers $a$, $b$, $c$. Each number visits each place equally often. So after the mean each atom has $(a + b + c)/3$.
 
 ::: figure fig:chr-survives {fig=f7-06-what-survives-the-mean width=1}
-Three patterns before and after the mean of all moves. Of the first everything is left, of the second one third, of the last nothing.
+Three patterns before and after the mean of all moves. Of the first everything is left, of the second its even part, of the last nothing.
 :::
 
 The pattern (1, 1, 1) stays as it is. The pattern (3, 0, 0) becomes (1, 1, 1). The pattern (2, −1, −1) becomes (0, 0, 0). What survives is the even part, the one that no move changes.
@@ -84,7 +84,7 @@ The row of ones is the exception. Whatever has this row *is* left as it is by al
 And a mixture? Take the three atoms with their sums 3, 0 and 1. The six numbers are 3, 0, 0, 1, 1, 1, and their mean is $6/6 = 1$. There is one pattern that no move changes, the pattern (1, 1, 1). In @exr:mtx-sf6-arrows you added 48 numbers for sulfur hexafluoride and divided by 48, and the result was 1. We said that this was no accident. The 1 counts one pattern: all six fluorine atoms go outward together. In Chapter 7 you will prove that the mean always counts these patterns.
 
 ::: pitfall pit:chr-classes-count (Forget the size of a class)
-"$2 - 1 + 0$ is 1 and not zero, so the rule is wrong." The sum goes over the *moves*. There are two turns, and each brings −1. In front of each class stands its size. Take it into each sum from now on. This is the most frequent reason for a fraction where a whole number should stand.
+"$2 - 1 + 0$ is 1 and not zero, so the rule is wrong." The sum goes over the *moves*. There are two turns, and each brings −1. In front of each class stands its size. Take it into each sum from now on. This is a frequent reason for a fraction where a whole number should stand.
 :::
 
 ::: figure fig:chr-does-survive {fig=f7-06-check-does-it-survive width=1}

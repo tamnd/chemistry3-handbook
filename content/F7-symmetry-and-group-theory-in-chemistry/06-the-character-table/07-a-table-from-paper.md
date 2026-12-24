@@ -24,10 +24,10 @@ A young reader does this lab with an adult.
 
 **Get ready.**
 
-1. Draw eight triangles on the thin paper, each with three equal sides of 8 cm, and cut them out. Two fit on one sheet.
-2. Lay a triangle with one corner to the right. Make a dot on each side, 2 cm from each corner. These are six dots, two near each corner. Number them from 1 to 6, against the clock. Dot 1 is the lower one at the right corner, and dot 2 is the upper one there (@fig:chr-lab-dots).
-3. Hold the triangle to the daylight, and copy the dots to the back, each at the same place.
-4. Do this for seven triangles. Write the signs of one pattern beside the dots, on the front *and* on the back:
+1. Draw seven triangles on the thin paper, each with three equal sides of 8 cm. Two fit on one sheet. Draw an eighth one with sides of 14 cm beside the seventh. Cut all of them out.
+2. Lay a small triangle with one corner to the right. Make a dot on each side, 2 cm from each corner. These are six dots, two near each corner. Number them from 1 to 6, against the clock. Dot 1 is the lower one at the right corner, and dot 2 is the upper one there (@fig:chr-lab-dots).
+3. Hold the triangle against a window, but not toward the Sun, and copy the dots to the back, each at the same place.
+4. Do this for all seven small triangles. Write the signs of one pattern beside the dots, on the front *and* on the back:
 
 | Triangle | 1 | 2 | 3 | 4 | 5 | 6 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -49,9 +49,9 @@ A young reader does this lab with an adult.
 
 **The pair.**
 
-9. On the eighth triangle draw an arrow of 4 cm from the middle straight to the corner at the right, on both sides of the paper. Lay the triangle on a sheet, and mark the tip of the arrow and the middle on the sheet. Draw a long line through both. This is the line $x$.
+9. On the large triangle draw an arrow of 4 cm from the middle straight to the corner at the right, on both sides of the paper. Lay the triangle on a sheet, and mark the tip of the arrow and the middle on the sheet. Draw a long line through both. This is the line $x$.
 10. Turn the triangle by 120°. How far does the arrow reach along the line $x$ now? Go from its tip at a right angle to the line. Measure from the middle, with a minus if you are on the other side. Divide by 4 cm.
-11. Do the same with an arrow of 4 cm that points up. Its line is $y$. Add the two results.
+11. Do the same with an arrow of 4 cm that points straight up from the middle. Its line is $y$. Add the two results.
 12. Find the same sum for a mirror that holds the corner at the right.
 
 **The mean.**

@@ -5,11 +5,11 @@ from _f7_06 import DARK, ROWS, cross, hook, square, tint
 
 from chb.figlib import FULL, figure
 
-TOOLS = ("ones and signs", "ask $x$, $y$ and $z$", "row times row of signs", "take away what is known")
+TOOLS = ("ones and signs", "ask $x$, $y$ and $z$", "row times row of signs", "what is left")
 
 
 @figure("f7-06-error-characters-by-heart", size=(FULL, 2.8), kind="drawing",
-        alt="Left a sheet that is full of the hundred numbers of the octahedron, with a red cross. Right a list of four tools, ones and signs, ask x, y and z, row times row of signs, take away what is known, with a pencil and a green hook.")
+        alt="Left a sheet that is full of the hundred numbers of the octahedron, with a red cross. Right a list of four tools, ones and signs, ask x, y and z, row times row of signs, what is left, with a pencil and a green hook.")
 def heart(c):
     page(c, FULL, 2.8)
     square(c, (0.5, 0.9), (6.1, 6.9), color=DARK, fill="white", width=1.2)

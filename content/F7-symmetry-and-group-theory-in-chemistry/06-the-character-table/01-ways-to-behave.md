@@ -2,7 +2,7 @@
 title: Ways to behave
 ---
 
-A drum, a swing and a cloud have nothing to do with each other. Think of each of them in front of a mirror, and ask only one question: *what does it look like now, compared with before?* A round drum looks the same. A swing that was at the left is at the right. A cloud with a dark side and a light side has them exchanged. The question is so poor that three things of different kinds can give the same answer. That is what makes it useful.
+A drum, a swing and a cloud have nothing to do with each other. Think of each of them in front of a mirror, and ask only one question: *what does it look like now, compared with before?* A round drum looks the same. A swing that was at the left is at the right. A cloud that is dark at the lower left and light everywhere else is dark at the lower right. That is neither the same nor the opposite, but something else. The question is so poor that three things of different kinds can give the same answer. That is what makes it useful.
 
 ::: figure fig:chr-ways {fig=f7-06-ways-to-behave width=1}
 Three things in one mirror, and three ways to answer: "I am as before", "I am the opposite", and "I have become something else". For the third answer you need a partner.

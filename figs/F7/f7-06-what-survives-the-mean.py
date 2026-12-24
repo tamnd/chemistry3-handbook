@@ -6,7 +6,7 @@ from _f7_06 import ATOM, pattern
 
 from chb.figlib import FULL, figure
 
-CASES = {(1, 1, 1): "all of it is left", (3, 0, 0): "one third is left", (2, -1, -1): "nothing is left"}
+CASES = {(1, 1, 1): "all of it is left", (3, 0, 0): "the even part is left", (2, -1, -1): "nothing is left"}
 
 
 @figure("f7-06-what-survives-the-mean", size=(FULL, 2.9), kind="drawing",

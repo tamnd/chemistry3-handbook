@@ -35,11 +35,17 @@ def cloud(c, x, y, f):
     for a, b, r in BUMPS:
         c.circle((x + a, y + b), r + 0.03, color=DARK, fill=DARK, width=1.2)
     for a, b, r in BUMPS:
-        c.circle((x + a, y + b), r, color=None, fill=tint("#475569", 0.25) if a * f < 0 else PAPER)
+        c.circle((x + a, y + b), r, color=None, fill=PAPER)
+    for a, b, r in BUMPS:  # the part of each circle that lies below the slanted line
+        dark = [p for p in ((a + r * math.cos(t), b + r * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 181)) if f * p[0] + 1.6 * p[1] < -0.12]
+        if len(dark) > 2:
+            middle = math.atan2(-1.6, -f)
+            dark.sort(key=lambda p: (math.atan2(p[1] - b, p[0] - a) - middle + math.pi) % (2 * math.pi))
+            c.path([(x + p, y + q) for p, q in dark], closed=True, color=None, fill=tint("#475569", 0.25))
 
 
 @figure("f7-06-ways-to-behave", size=(FULL, 2.0), kind="drawing",
-        alt="Three pairs of pictures, each with a broken orange mirror line between them. A round drum looks the same in the mirror, with the words as before. A swing hangs to the left, and in the mirror to the right, with the words the opposite. A cloud is dark at the left, and in the mirror dark at the right, with the words something else.")
+        alt="Three pairs of pictures, each with a broken orange mirror line between them. A round drum looks the same in the mirror, with the words as before. A swing hangs to the left, and in the mirror to the right, with the words the opposite. A cloud is dark at the lower left and light above a slanted line, and in the mirror it is dark at the lower right, with the words something else.")
 def ways(c):
     page(c, FULL, 2.0)
     for k, (draw, words) in enumerate(((drum, "as before"), (swing, "the opposite"), (cloud, "something else"))):
