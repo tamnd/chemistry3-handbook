@@ -1,0 +1,14 @@
+key: fowle1920
+type: book
+authors: [Frederick E. Fowle]
+title: "Smithsonian Physical Tables"
+edition: seventh revised
+publisher: Smithsonian Institution
+year: 1920
+url: https://archive.org/details/smithsonianphys00fowlgoog
+accessed: 2026-12-23
+open: true
+note: "Table 422, pages 349 and 350, has the equivalent conductance of salts, acids and bases after Noyes and others (1908). Table 424, page 352, has the single ions from 0 to 156 °C after Johnston (1909). The two papers were not opened."
+uses:
+  P7/01: "Old conductances of salts and of single ions; they are in data/P7/ions-1920."
+  P7/03: "The conductances of seven salts and acids at 18 °C, for the two brakes."

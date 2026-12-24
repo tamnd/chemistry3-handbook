@@ -1,0 +1,11 @@
+key: bionumbersproteins2026
+type: web
+title: "Cell Biology by the Numbers: How many proteins are in a cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/how-many-proteins-are-in-a-cell/
+accessed: 2026-12-24
+open: true
+note: "2 to 4 million proteins for 1 fL of E. coli; measured lists for larger cells are up to ten times lower than the estimate."
+uses:
+  B1/01: "The count of the proteins, its inputs and its doubt."

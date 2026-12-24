@@ -1,0 +1,1 @@
+- Added: F5 Chapter 10, "Random Molecules", in Vietnamese, with its figures and the words of random numbers in the glossary.

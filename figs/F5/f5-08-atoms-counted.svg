@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-08-atoms-counted from figs/F5/f5-08-air.py, function atoms; fig:mny-atoms -->
-<metadata id="m3-figure">{"name": "f5-08-atoms-counted", "source": "figs/F5/f5-08-air.py", "function": "atoms", "labels": ["fig:mny-atoms"], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "graph", "alt": "The nitrogen atoms in the traces through one computed day, in thousand millions in a cubic centimetre. With the balanced list the line stays at 2.43. With the list that forgets one NO2 it falls after sunrise, and from ten in the morning only 0.12 are left."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-atoms-counted", "source": "figs/F5/f5-08-air.py", "function": "atoms", "labels": ["fig:mny-atoms"], "sha256": "f1d6e3a1350a2ebe6beba18da10ea94dce17b71451cd56ab01627dde4f15626e", "kind": "graph", "alt": "The nitrogen atoms in the traces through one computed day, in thousand millions in a cubic centimetre. With the balanced list the line stays at 2.43. With the list that forgets one NO2 it falls after sunrise, and from ten in the morning only 0.12 are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

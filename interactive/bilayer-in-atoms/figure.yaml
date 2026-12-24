@@ -1,0 +1,47 @@
+# B1, chapter 11. Twelve phospholipids of a computed sheet, to turn. The places are those of data/B1/lipid-sheet. The still picture is
+# figs/B1/b1-11-bilayer-in-atoms.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 5
+  - key: one
+    label: {en: "Show one molecule: 0 all, 1 to 12", vi: "Tô riêng một phân tử: 0 tất cả, 1 đến 12"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: ends
+    label: {en: "Straight tail from end to end", vi: "Đuôi không gấp khúc, đo từ đầu này đến đầu kia"}
+    unit: "nm"
+    digits: 2
+say:
+  side:
+    en: "You look at the sheet from the side. The number is the mean of the twelve tails with 16 carbon atoms. Stretched, such a tail has 1.90 nm."
+    vi: "Bạn nhìn màng từ phía bên. Con số là trung bình của mười hai đuôi có 16 nguyên tử carbon. Khi duỗi thẳng, đuôi như vậy dài 1,90 nm."
+  above:
+    en: "You look at the heads as the water does. The tails are behind them, and the heads do not stand in rows."
+    vi: "Bạn nhìn thấy các đầu như khi đứng trong nước. Các đuôi ở phía sau, và các đầu không xếp thành hàng."
+  one:
+    en: "One molecule of the twelve. Its tail with 16 carbon atoms would have 1.90 nm when stretched. Compare the number."
+    vi: "Một trong mười hai phân tử. Đuôi có 16 nguyên tử carbon của nó dài 1,90 nm khi duỗi thẳng. Hãy so sánh với con số đọc được."
+# From a second program (Python) with the same places.
+checks:
+  - in: {turn: 25, tilt: 5, one: 0}
+    out: {ends: 1.509972478821, say: side}
+  - in: {turn: 0, tilt: 90, one: 0}
+    out: {ends: 1.509972478821, say: above}
+  - in: {turn: 0, tilt: 0, one: 1}
+    out: {ends: 1.553673067283, say: one}
+  - in: {turn: -90, tilt: -90, one: 12}
+    out: {ends: 1.462395295397, say: one}

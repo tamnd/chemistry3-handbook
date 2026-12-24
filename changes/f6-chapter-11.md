@@ -1,0 +1,1 @@
+- Added: F6 Chapter 11, "Ions, Rays and Bonds": the pieces in salt water that nobody had cut, the weight that climbs from 137 to 225 while radium salt gets purer, Moseley's numbers and the empty places, two kinds of lead, the pair of electrons of 1916, and the drop that splits. With two data labs, four moving figures and 16 problems.

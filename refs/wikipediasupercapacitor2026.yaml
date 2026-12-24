@@ -1,0 +1,11 @@
+key: wikipediasupercapacitor2026
+type: web
+title: "Supercapacitor"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Supercapacitor
+accessed: 2026-12-23
+open: true
+note: "The page was read for the farads of a gram, the voltage limits and the patent of 1957. The papers that it cites were not opened."
+uses:
+  P7/04: "Farads of a gram of carbon, the limits of the voltage, and the first patent."

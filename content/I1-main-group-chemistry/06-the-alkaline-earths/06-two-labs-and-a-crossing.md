@@ -108,7 +108,7 @@ You need ten minutes in the evening and ten in the morning.
 
 :::
 
-You also need a dark old plate, a clean teaspoon, three slips of paper, a lamp, and the bottle of the mineral water with its label. The three waters are tap water, the mineral water, and bought distilled water. Clean rain that you caught in a cup is good too.
+You also need a dark old plate, a clean teaspoon, three slips of paper, a lamp, and the bottle of the mineral water with its label. The three waters are tap water, the mineral water, and bought distilled water.
 
 1. Wash the plate, rinse it with the distilled water and dry it.
 2. Lay the three slips beside the plate: "tap", "mineral", "distilled".

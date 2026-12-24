@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-09-chance-against-measured from figs/O1/o1-09-chance-against-measured.py, function chance; fig:eli-chance -->
-<metadata id="m3-figure">{"name": "o1-09-chance-against-measured", "source": "figs/O1/o1-09-chance-against-measured.py", "function": "chance", "labels": ["fig:eli-chance"], "sha256": "29dbedda403323f376173082f7d6f18e2d95aca41431479866a1924a5a16ed0e", "kind": "graph", "sidecar": "8c898c3437e1b2a088150fcf09c764fcdfe4bc9c6fc812931cb8275ab3e1f395", "alt": "Above, 2-methylbut-2-ene on the left and 2-methylbut-1-ene on the right. Below, three bars from 0 to 100 percent, each split into the inner and the outer part. Chance: 25 and 75. With ethoxide, E2: 71 and 29. Without a base, E1: 82 and 18."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-chance-against-measured", "source": "figs/O1/o1-09-chance-against-measured.py", "function": "chance", "labels": ["fig:eli-chance"], "sha256": "868d119b58e2b2afb43cd2549f8838630988c03fb4cf1d03a217577850af9215", "kind": "graph", "sidecar": "8c898c3437e1b2a088150fcf09c764fcdfe4bc9c6fc812931cb8275ab3e1f395", "alt": "Above, 2-methylbut-2-ene on the left and 2-methylbut-1-ene on the right. Below, three bars from 0 to 100 percent, each split into the inner and the outer part. Chance: 25 and 75. With ethoxide, E2: 71 and 29. Without a base, E1: 82 and 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

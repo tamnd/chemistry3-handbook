@@ -43,7 +43,7 @@ A tablet has 300 mg of the active ingredient of aspirin. How many molecules is t
 
 **Do it.**
 $$ n = \frac{m}{M} = \frac{\qty{0.300}{g}}{\qty{180.16}{g/mol}} = \qty{1.67e-3}{mol} = \qty{1.67}{mmol}, $$
-$$ N = \qty{1.67e-3}{mol} \times \const[4]{N_A} = 1.0 \times 10^{21}. $$
+$$ N = \qty{1.67e-3}{mol} \times \const[4]{N_A} = \qty{1.0e21}{}. $$
 
 **Look back.** That is a one with 21 zeros. Share them out among the eight billion people on Earth, and each one gets more than a hundred billion.
 :::

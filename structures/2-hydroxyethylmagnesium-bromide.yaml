@@ -1,0 +1,13 @@
+id: 2-hydroxyethylmagnesium-bromide
+name: 2-hydroxyethylmagnesium bromide
+formula: C2H5BrMgO
+charge: 0
+smiles: "OCC[Mg]Br"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.732, -0.4]
+    - [0.866, 0.1]
+    - [0, -0.4]
+    - [-0.866, 0.1]
+    - [-1.732, 0.6]

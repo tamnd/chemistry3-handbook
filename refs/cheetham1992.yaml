@@ -12,5 +12,5 @@ accessed: 2026-12-24
 open: true
 note: "The places are in entry 1HEW of the Protein Data Bank, which was read. The paper was not."
 uses:
-  B1/07: "The forty distances in the pocket, and the three sugar units."
   B1/03: "The hand of 117 amino acids in a measured structure."
+  B1/07: "The forty distances in the pocket, and the three sugar units."

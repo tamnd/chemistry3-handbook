@@ -9,7 +9,7 @@ inputs:
     start: 5
 readout:
   - key: z
-    label: {en: "Speed times step", vi: "Tốc độ nhân với bước"}
+    label: {en: "Speed times step", vi: "Tốc độ tắt nhân với bước"}
     digits: 2
   - key: f
     label: {en: "Each step multiplies the push by", vi: "Mỗi bước nhân cú đẩy với"}
@@ -20,13 +20,13 @@ readout:
 say:
   calm:
     en: "The push fades without a jump over the line. That takes many steps."
-    vi: "Cú đẩy tắt dần mà không nhảy qua đường ngang. Như vậy phải đi nhiều bước."
+    vi: "Cú đẩy tắt dần mà không nhảy qua vạch êm. Như vậy phải đi nhiều bước."
   rings:
     en: "It jumps over the line each time, but each jump is smaller. It rings and dies out."
-    vi: "Mỗi lần nó nhảy qua đường ngang, nhưng bước nhảy sau nhỏ hơn. Nó dao động rồi tắt."
+    vi: "Mỗi lần nó nhảy qua vạch êm, nhưng cú nhảy sau nhỏ hơn. Nó dao động rồi tắt."
   storm:
     en: "Speed times step is above 2. Each jump is larger than the one before: the run breaks."
-    vi: "Tốc độ nhân với bước vượt quá 2. Mỗi bước nhảy lớn hơn bước trước: phép tính vỡ."
+    vi: "Tốc độ tắt nhân với bước vượt quá 2. Mỗi cú nhảy lớn hơn cú trước: lượt chạy vỡ."
 checks:
   - in: {h: 1}
     out: {z: 0.3393000000, f: 0.6607000000, n: 400000, say: calm}

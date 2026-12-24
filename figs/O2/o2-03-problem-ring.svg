@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="102.32pt" viewBox="0 0 310.41 102.32">
 <!-- figure o2-03-problem-ring from figs/O2/o2-03-problem-ring.py, function problem_ring; fig:imi-problem-ring -->
-<metadata id="m3-figure">{"name": "o2-03-problem-ring", "source": "figs/O2/o2-03-problem-ring.py", "function": "problem_ring", "labels": ["fig:imi-problem-ring"], "sha256": "85a816dbf05220867977c427077014accc78502d12b551a4adf4e30815e2467c", "kind": "structure", "alt": "A chain: a carbon atom with a group COO minus and a group NH2, then two CH2 groups, then an aldehyde group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-problem-ring", "source": "figs/O2/o2-03-problem-ring.py", "function": "problem_ring", "labels": ["fig:imi-problem-ring"], "sha256": "8e9c14533156e483d9b126595f4b63e10cacba34515bdeeda8226bcecbbf0aff", "kind": "structure", "alt": "A chain: a carbon atom with a group COO minus and a group NH2, then two CH2 groups, then an aldehyde group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b1-06-four-seats-together from figs/B1/b1-06-four-seats-together.py, function f; fig:hbn-four-together -->
-<metadata id="m3-figure">{"name": "b1-06-four-seats-together", "source": "figs/B1/b1-06-four-seats-together.py", "function": "f", "labels": ["fig:hbn-four-together"], "sha256": "005ca9784ceef5503389ac2f187fc5aa31d21a345a3aa59b554e59d52833ee98", "kind": "particles", "alt": "Three boxes with nine molecules each. A molecule is a group of four seats, all square or all round. At low pressure eight molecules are square and nearly empty, and one is round and full: 6 of 36 seats are taken. At middle pressure five are square with none or one guest and four are round with three or four: 18 of 36. At high pressure eight are round: 31 of 36."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-four-seats-together", "source": "figs/B1/b1-06-four-seats-together.py", "function": "f", "labels": ["fig:hbn-four-together"], "sha256": "9dfba9c185bff7b69af485923a678c803e31481e5d28901f4a8c04ba2a61f6d8", "kind": "particles", "alt": "Three boxes with nine molecules each. A molecule is a group of four seats, all square or all round. At low pressure eight molecules are square and nearly empty, and one is round and full: 6 of 36 seats are taken. At middle pressure five are square with none or one guest and four are round with three or four: 18 of 36. At high pressure eight are round: 31 of 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
