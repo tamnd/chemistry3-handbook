@@ -1,7 +1,7 @@
 ---
 title: Không có gương mà cũng không có tay
 source: content/F7-symmetry-and-group-theory-in-chemistry/03-what-symmetry-forbids-at-once/03-no-mirror-and-no-hand.md
-source_hash: a1ca0231
+source_hash: 98fa90f3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

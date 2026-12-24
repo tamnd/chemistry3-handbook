@@ -1,7 +1,7 @@
 ---
 title: Ép một cái, có điện áp
 source: content/F7-symmetry-and-group-theory-in-chemistry/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage.md
-source_hash: f109d38d
+source_hash: d1c9dc48
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
