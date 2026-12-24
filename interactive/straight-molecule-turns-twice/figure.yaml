@@ -1,0 +1,67 @@
+# F7, chapter 8. Carbon dioxide with a turn about one of its three axes. The still picture is figs/F7/f7-08-straight-molecule-turns-twice.py.
+# The checks: how far a turn matrix carries the point (0, 1.16, 0).
+uses: space
+inputs:
+  - key: axis
+    label: {en: "Axis (1 upright, 2 to the reader, 3 along the molecule)", vi: "Trục (1 thẳng đứng, 2 về phía bạn, 3 dọc phân tử)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn by, degrees", vi: "Quay một góc, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 30
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: way
+    label: {en: "An oxygen atom is away from its first place by, Å", vi: "Một nguyên tử oxygen cách chỗ đầu, Å"}
+    digits: 2
+say:
+  rest:
+    en: "The molecule lies in its rings. Turn it."
+    vi: "Phân tử nằm trong các vòng của nó. Hãy quay nó."
+  moves:
+    en: "The oxygen atoms have left their rings. This turn is a movement of the atoms, and it counts."
+    vi: "Các nguyên tử oxygen đã rời vòng. Phép quay này là một chuyển động của các nguyên tử, và nó được đếm."
+  line:
+    en: "You turn, and no atom goes anywhere. This turn is no movement. So a straight molecule keeps one more way to shake."
+    vi: "Bạn quay mà không nguyên tử nào đi đâu. Phép quay này không phải chuyển động. Vì thế phân tử thẳng có thêm một kiểu dao động."
+checks:
+  - in: {axis: 1, by: 0, turn: 20, tilt: 20}
+    out: {way: 0, say: rest}
+  - in: {axis: 1, by: 45, turn: 20, tilt: 20}
+    out: {way: 0.887825563087, say: moves}
+  - in: {axis: 1, by: 90, turn: 20, tilt: 20}
+    out: {way: 1.640487732353, say: moves}
+  - in: {axis: 1, by: 180, turn: 20, tilt: 20}
+    out: {way: 2.32, say: moves}
+  - in: {axis: 2, by: 60, turn: 20, tilt: 20}
+    out: {way: 1.16, say: moves}
+  - in: {axis: 2, by: 270, turn: 20, tilt: 20}
+    out: {way: 1.640487732353, say: moves}
+  - in: {axis: 2, by: 360, turn: 20, tilt: 20}
+    out: {way: 0, say: rest}
+  - in: {axis: 3, by: 0, turn: 20, tilt: 20}
+    out: {way: 0, say: rest}
+  - in: {axis: 3, by: 90, turn: 20, tilt: 20}
+    out: {way: 0, say: line}
+  - in: {axis: 3, by: 200, turn: 20, tilt: 20}
+    out: {way: 0, say: line}
+  - in: {axis: 3, by: 360, turn: 20, tilt: 20}
+    out: {way: 0, say: rest}
+  - in: {axis: 1, by: 330, turn: 20, tilt: 20}
+    out: {way: 0.600460184638, say: moves}
