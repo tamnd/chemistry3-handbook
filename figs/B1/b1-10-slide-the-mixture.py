@@ -1,4 +1,4 @@
-"""B1, Chapter 10, fig:swe-slide. The turn of light against the share of alpha. The moving figure is interactive/b1-10-slide-the-mixture."""
+"""B1, Chapter 10, fig:swe-slide. The turn of light against the share of alpha. The moving figure is interactive/slide-the-mixture."""
 
 import math
 

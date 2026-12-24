@@ -89,7 +89,7 @@ The plates show you the numbers at once, and they hide what is flat or upright. 
 ::: solution exr:swe-lactose-free
 *(1)* $48/342.30 = 0.140$ mol. *(2)* Each lactose gives one glucose: $0.1402 \times 180.16 = 25.3$ g. The same mass of galactose comes with it. Together this is 50.5 g, a little more than 48 g, for the water of the cut has joined them. *(3)* Eight hours are four half-lives: $48/2^4 = 3.0$ g/L. *(4)* $48/0.1 = 480$, and $\log_2 480 = 8.9$. So it takes $8.9 \times 2 = 17.8$ hours. *(5)* From each molecule of a sugar that is not much sweet come two molecules of sugars that are sweeter. The mass is nearly the same, and the number of sweet molecules is doubled.
 
-*A second look.* The two rising curves lie on each other. At two hours half of the lactose is gone, and the three curves cross at one point, at 0.070 mol/L. The figure shows it.
+*A second look.* The two rising curves lie on each other. At two hours half of the lactose is gone, and the three curves of the figure cross at one point, at one half. In moles this is 0.070 mol/L.
 :::
 
 ::: answer exr:swe-four-powders

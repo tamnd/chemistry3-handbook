@@ -43,7 +43,7 @@ You need three bananas: one that is still green, a yellow one and one with brown
 Do your own map first.
 
 ::: figure fig:swe-banana {fig=b1-10-lab-banana-drops width=1}
-What we expect, as a drawing. The green slice goes dark nearly everywhere. The yellow one has blue in some parts. The spotted one keeps the brown of the drop. The shares below are the starch and the sugar in 100 g of fresh fruit, as typical numbers from a review.
+What we expect, as a drawing. The green slice goes dark nearly everywhere. The yellow one has blue in some parts. The spotted one keeps the brown of the drop. The bars give the range of starch and the most sugar in 100 g of fresh fruit, at the start and at the end of ripening, from a review.
 :::
 
 *What is behind it.* A banana is picked green, with 12 to 35 percent starch. At the end of ripening it has between 15 and less than 1 percent, and up to 20 percent of soluble sugar. Four fifths of this sugar is sucrose, and the rest is glucose and fructose in equal parts [@cordenunsi2019]. So the starch has not gone away. Enzymes of the fruit have cut it into glucose units, and from them the fruit has made smaller sugars.

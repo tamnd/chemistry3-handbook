@@ -11,7 +11,7 @@ Think of a chain of 50,000 units in one line. Enzymes that build it up or take i
 Now cut the chain into 4000 pieces, and join each piece to another one from the side. The store has the same mass, and it has thousands of ends. Thousands of enzymes can work at the same time. The side joint is the α-1,6 link: the first unit of a branch sits on carbon 6 of a unit in the stem.
 
 ::: figure fig:swe-tree {fig=b1-10-glycogen-tree width=1}
-The first tiers of a tree of glycogen. Each short line is a chain of about 13 units. Every chain inside carries two branches. In the middle sits the protein with which the tree begins. The outer ends, with dots, are where glucose is added and taken away.
+The first six tiers of a tree of glycogen. Each short line is a chain of about 13 units. Every chain inside carries two branches. In the middle sits the protein with which the tree begins. The outer ends, with dots, are where glucose is added and taken away.
 :::
 
 The rule of @fig:swe-tree is simple. A mean chain has 13 units, and each chain carries two others, except the outermost ones [@liuglycogen2021]. Each new layer of chains is a *tier*. So the number of chains doubles from tier to tier: 1, 2, 4, 8 and so on.

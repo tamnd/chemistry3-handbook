@@ -70,5 +70,5 @@ Eleven ways to join two equal units: compare that with proteins. Two molecules o
 :::
 
 ::: figure fig:swe-name-the-link {fig=b1-10-check-name-the-link width=1}
-For @chk:swe-name-the-link. Three pairs of glucose rings. The rings are drawn as flat plates.
+For @chk:swe-name-the-link. Three pairs of glucose rings, drawn as flat plates. A full wedge comes out of the paper, and a broken one goes behind it. The number 6 is the $\ce{CH2OH}$ group.
 :::

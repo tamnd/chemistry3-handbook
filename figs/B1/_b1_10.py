@@ -7,8 +7,11 @@ the carbon atom with two oxygen atoms has a green disc, and what differs from gl
 
 import math
 import re
+from itertools import pairwise
+from pathlib import Path
 
 import numpy as np
+import yaml
 from _b1 import STRUT, tint
 from chb.figlib import elements
 from chb.figlib.molecules import _write
@@ -434,9 +437,10 @@ UNITS = {
               "O6": (2.369, -2.644, -3.231), "O2": (1.793, -4.861, 2.943), "O3": (4.091, -3.440, 1.996), "O1": (0.012, -4.089, 0.830)},
     "beta": {"O4": (-0.451, -0.821, -2.144), "C4": (-0.019, -0.249, -0.905), "C3": (-1.032, 0.772, -0.389), "C2": (-0.540, 1.366, 0.929),
               "C1": (-0.155, 0.239, 1.900), "O5": (0.765, -0.683, 1.334), "C5": (0.198, -1.321, 0.178), "C6": (1.123, -2.443, -0.314),
-              "O6": (0.382, -3.462, -0.978), "O2": (-1.581, 2.193, 1.472), "O3": (-1.206, 1.815, -1.359), "O1": (0.451, 0.821, 3.046)},
+              "O6": (0.482, -3.233, -1.311), "O2": (-1.581, 2.193, 1.472), "O3": (-1.206, 1.815, -1.359), "O1": (0.451, 0.821, 3.046)},
 }
 SCREW = {"alpha": (-60.0, 8.0 / 6), "beta": (180.0, 10.38 / 2)}
+SHEET = (116.0, 8.0)                      # the next band of a sheet: its direction in degrees and its distance in Å. Here each OH group finds a partner at 2.8 Å.
 RING = ("O5", "C1", "C2", "C3", "C4", "C5")
 
 
@@ -452,6 +456,23 @@ def chain_in_space(kind, n):
     return [(k, name, p - (0, 0, mid)) for k, name, p in out]
 
 
+def view(scale, o, turn=0.0, end=False):
+    """The place on the page and the height towards the reader. From the side the axis runs to the right, and the direction `turn` (in degrees) goes up. end=True looks along the axis."""
+    up, to = np.array([*polar(turn), 0]), np.array([*polar(turn - 90), 0])
+    if end:
+        return lambda p: (o[0] + scale * float(p @ to), o[1] + scale * float(p @ up), float(p[2]))
+    return lambda p: (o[0] + scale * float(p[2]), o[1] + scale * float(p @ up), -float(p @ to))
+
+
+def ruler(c, x, y, scale, length, words):
+    """A ruler for a drawing with scale cm for each Å. length is in Å."""
+    w = scale * length
+    c.segment((x, y), (x + w, y), color="ink", width=1.2)
+    for q in (x, x + w):
+        c.segment((q, y - 0.08), (q, y + 0.08), color="ink", width=0.8)
+    say(c, x + w / 2, y + 0.27, words)
+
+
 def sticks(c, atoms, at, r=0.09, width=1.5, colours=None, link=None, far=1.75, halo=True, faded=0.0):
     """A molecule as sticks. at gives for a place its place on the page and its height towards the reader. link is the colour of the oxygen atoms between two units."""
     seen = [at(p) for *_, p in atoms]
@@ -459,16 +480,19 @@ def sticks(c, atoms, at, r=0.09, width=1.5, colours=None, link=None, far=1.75, h
     paint = []
     low, high = min(s[2] for s in seen), max(s[2] for s in seen)
     pale = lambda h: faded * (1 - (h - low) / max(high - low, 1e-9))
+    bonds = [(i, j) for i in range(len(atoms)) for j in range(i + 1, len(atoms)) if np.linalg.norm(atoms[i][2] - atoms[j][2]) < far]
+    # a ball is painted after its own bonds, so that it stays a full disc
+    front = {i: max([seen[i][2]] + [(seen[m][2] + seen[n][2]) / 2 for m, n in bonds if i in (m, n)]) for i in range(len(atoms))}
     for i, (k, a, p) in enumerate(atoms):
-        for j in range(i + 1, len(atoms)):
-            if np.linalg.norm(p - atoms[j][2]) < far:
+        for m, j in bonds:
+            if m == i:
                 h = (seen[i][2] + seen[j][2]) / 2
                 ink = (colours or {}).get(k, "#374151")
                 paint.append((h - 0.01, "line", seen[i][:2], seen[j][:2], tint(ink, pale(h)) if faded else ink, width))
         if a[0] == "O":
             between = a == "O4" and k > 0
             ink = link if between and link else elements.colour("O")
-            paint.append((seen[i][2], "ball", seen[i][:2], None, tint(ink, pale(seen[i][2])) if faded else ink, r * (1.35 if between and link else 1)))
+            paint.append((front[i], "ball", seen[i][:2], None, tint(ink, pale(seen[i][2])) if faded else ink, r * (1.35 if between and link else 1)))
     for _, what, p, q, ink, w in sorted(paint, key=lambda e: e[0]):
         if what == "line":
             if halo:
@@ -482,9 +506,9 @@ def sticks(c, atoms, at, r=0.09, width=1.5, colours=None, link=None, far=1.75, h
 # ---------------------------------------------------------------------------------------------------------------- a plate seen from above, tiles
 class Plate:
     """A sugar ring seen from above, in the plane of the page. turn is the direction of the ring oxygen atom in degrees. The numbers go round clockwise, or against the
-    clock when over=True: then the ring is turned over. A group that is up in the flat ring comes out of the paper (a full wedge), and with over=True it goes behind it."""
+    clock when over=True: then the ring is turned over. The number 6 is the CH2OH group. A group that is up in the flat ring comes out of the paper (a full wedge), and with over=True it goes behind it."""
 
-    def __init__(self, c, x, y, sugar="glc", form="b", turn=90.0, size=0.62, over=False, show=(), numbers=True, colour="ink", six=True):
+    def __init__(self, c, x, y, sugar="glc", form="b", turn=90.0, size=0.62, over=False, show=(), numbers=True, colour="ink", six=True, far=0.6):
         self.c, self.over, self.size = c, over, size
         self.ring, self.two = groups_of(sugar, form)
         n, s = len(self.ring), 1 if over else -1
@@ -500,12 +524,18 @@ class Plate:
         if numbers:
             for k in self.ring[1:]:
                 number(c, self.o + 0.6 * (self.at[k] - self.o), k, CENTRE if k == self.ring[1] else "mutedtext")
-        for k in (*show, *((5,) if six else ())):
+        for k in show:
             up, low = self.two[k]
-            if k == 2 and n == 5 and up == "CH2OH":
-                self.stub(k, up, "up")
-            else:
-                self.stub(k, up or low, "up" if up else "down")
+            self.stub(k, up or low, "up" if up else "down", far)
+        if six:
+            self.arm(5, 6, "up")
+
+    def arm(self, k, n, way, angle=None, far=0.5):
+        """A carbon atom outside the ring, without a letter: only its number n stands there."""
+        p, a = self.at[k], self.way[k] if angle is None else angle
+        q = p + far * polar(a)
+        wedge(self.c, p, q, "w" if (way == "up") != self.over else "h")
+        number(self.c, q + 0.18 * polar(a), n)
 
     def __getitem__(self, k):
         return self.at[k]
@@ -590,3 +620,42 @@ def panel(c, x0, y0, x1, y1, colour="light", fill="white", width=0.8):
 
 def arrow(c, p, q, colour="ink", width=0.9, dash="solid"):
     c.path([p, q], color=colour, width=width, arrow="->", dash=dash)
+
+
+# ---------------------------------------------------------------------------------------------------------------- a coil of tiles
+def tiled_coil(c, o, n, step, wide, deep, r, width=1.4):
+    """n tiles on a coil with six in each turn, with a ball for each link. o is the middle, deep is how far the coil swings along the line. The tiles at the back are pale."""
+    phase = [math.radians(60 * k + 40) for k in range(n)]
+    at = [np.array([o[0] + step * (k - (n - 1) / 2) + deep * math.cos(a), o[1] + wide * math.sin(a)]) for k, a in enumerate(phase)]
+    near = [math.cos(a) for a in phase]
+    for front in (False, True):
+        for k, (p, q) in enumerate(pairwise(at)):
+            if (near[k] + near[k + 1] > 0) == front:
+                ink = ALPHA if front else tint(ALPHA, 0.6)
+                c.segment(p, q, color=ink, width=width)
+                c.circle((p + q) / 2, 0.24 * r, color=None, fill=ink)
+        for p, z in zip(at, near, strict=True):
+            if (z > 0) == front:
+                tile(c, p, r, 0, "#4B5563" if front else "#B6BCC6", width=1.0)
+
+
+# ---------------------------------------------------------------------------------------------------------------- one glucose ring in space
+HEAVY = ("C6", "C5", "C4", "C3", "C2", "C1", "O5", "O1", "O2", "O3", "O4", "O6")        # the order of the atoms in structures/alpha- and beta-d-glucose
+
+
+def ring_in_space(form):
+    """The atoms of one glucose ring as (name, place) from the record in structures/. The ring lies level, with carbon 1 to the right and the ring oxygen atom at the back.
+    The three directions are right, up and towards the reader."""
+    path = Path(__file__).parents[2] / "structures" / f"{form}-d-glucose.yaml"
+    p = np.array(yaml.safe_load(path.read_text(encoding="utf-8"))["space"]["xyz"], float)
+    at = dict(zip(HEAVY, p, strict=False))
+    ring = np.array([at[k] for k in RING])
+    p = p - ring.mean(axis=0)
+    up = np.linalg.svd(ring - ring.mean(axis=0))[2][2]
+    if up @ sum(np.cross(ring[k], ring[k - 1]) for k in range(6)) < 0:           # from above the numbers go round clockwise
+        up = -up
+    right = at["C1"] - at["C4"]
+    right = right - (right @ up) * up
+    right = right / np.linalg.norm(right)
+    p = p @ np.column_stack([right, up, np.cross(right, up)])
+    return [(HEAVY[k] if k < 12 else "H", q) for k, q in enumerate(p)]

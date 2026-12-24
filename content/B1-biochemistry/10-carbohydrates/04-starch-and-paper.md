@@ -41,7 +41,7 @@ An angle that comes back at each step makes a circle, or a coil if it also climb
 
 The same number of units makes a band four times as long as the coil. The coil has its length wound up.
 
-::: figure fig:swe-coil-band {fig=b1-10-coil-and-band interactive=b1-10-coil-and-band width=1}
+::: figure fig:swe-coil-band {fig=b1-10-coil-and-band interactive=coil-and-band width=1}
 Eight glucose units with α links, and eight with β links, at one scale. On the left you look at the coil from the side and from the end. On the right is the band. We computed the places of the atoms for this page from the measured height of a turn and the measured length of a unit, with the bond lengths of the single ring.
 :::
 

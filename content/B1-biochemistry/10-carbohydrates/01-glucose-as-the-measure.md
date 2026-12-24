@@ -49,7 +49,7 @@ How does "right or left" of the chain become a place at the ring? In two steps. 
 *One group the other way in the chain is one group upright at the ring.*
 
 ::: figure fig:swe-family {fig=b1-10-field-family-of-glucose width=1}
-Glucose and three relatives. In mannose the OH of carbon 2 is upright, and in galactose the OH of carbon 4. Fructose has the same groups as glucose at carbon 3, 4 and 5. Its C=O sits at carbon 2 and not at carbon 1, so another ring closes. The group that differs is in colour.
+Glucose and three relatives. In mannose the OH of carbon 2 is upright, and in galactose the OH of carbon 4. Fructose has the same groups as glucose at carbon 3, 4 and 5. Its C=O sits at carbon 2 and not at carbon 1, so another ring closes: here the ring of five that it has in table sugar. The group that differs is in colour.
 :::
 
 @fig:swe-family has the four sugars that you will meet again and again. Glucose is everywhere. Mannose is a part of the sugar chains on proteins. Galactose is one half of the sugar of milk. Fructose is one half of table sugar. For each of them you now have a sentence and not a picture: "mannose is glucose with the group at carbon 2 the other way".

@@ -22,7 +22,7 @@ Chapter 13 of Volume O2 tells this reaction in full. Three words come from there
 
 So carbon 1 is the special one. The other groups stay as they are for the whole life of the molecule. The group at carbon 1 changes its side whenever the ring opens and closes. In the words of the last section: β-D-glucose is the ring to learn, with nothing upright. α-D-glucose is the same ring with the group at carbon 1 upright.
 
-::: figure fig:swe-ring-space {fig=b1-10-glucose-ring-in-space interactive=b1-10-glucose-ring-in-space width=1}
+::: figure fig:swe-ring-space {fig=b1-10-glucose-ring-in-space interactive=glucose-ring-in-space width=1}
 The two rings of glucose as models. Turn them, and look along the ring from the side. In β the edge of the ring is flat all around. In α one OH group sticks out below, and the arrow marks it.
 :::
 
@@ -61,7 +61,7 @@ $$ 112.2\,x + 18.7\,(1 - x) = 52.6 . $$
 
 Now go back to your guess of the first page. Many people say "nearly all", because an upright group is crowded. The crowding is there, but it is small. The β form is better by 1.40 kJ/mol, and that is less than $RT$. An energy of this size only shifts a balance. In a crystal it is different: there a molecule cannot open, and pure α stays α for years.
 
-::: figure fig:swe-slide {fig=b1-10-slide-the-mixture interactive=b1-10-slide-the-mixture width=1}
+::: figure fig:swe-slide {fig=b1-10-slide-the-mixture interactive=slide-the-mixture width=1}
 The turn of light for each share of α. It is a straight line between the two pure forms. Read upward from a share, or sideways from a turn. On the screen you move the share and read both the turn and the energy.
 :::
 

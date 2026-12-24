@@ -56,7 +56,7 @@ Somebody dissolves pure β-D-glucose in water at 20 °C. The numbers you need ar
 :::
 
 ::: figure fig:swe-five-doubles {fig=b1-10-problem-five-doubles width=1}
-For @exr:swe-five-doubles. Five double sugars, drawn as flat plates. A carbon atom sits at each corner without a letter. Groups that you do not need are left out.
+For @exr:swe-five-doubles. Five double sugars, drawn as flat plates. A carbon atom sits at each corner without a letter. A full wedge comes out of the paper, and a broken one goes behind it. The number 6 is the $\ce{CH2OH}$ group. The OH group of an open end is drawn. Of the other OH groups only one that differs from glucose is drawn.
 :::
 
 ::: exercise exr:swe-lactose-free {level=2 kind=data}
@@ -70,7 +70,7 @@ For @exr:swe-five-doubles. Five double sugars, drawn as flat plates. A carbon at
 :::
 
 ::: figure fig:swe-lactose-free {fig=b1-10-problem-lactose-free width=1}
-For @exr:swe-lactose-free. The lactose falls, and glucose and galactose rise together. The half-life of two hours is invented for this page.
+For @exr:swe-lactose-free. The lactose falls, and glucose and galactose rise together. The scale counts molecules. The half-life of two hours is invented for this page.
 :::
 
 ::: exercise exr:swe-four-powders {level=2 kind=data}
