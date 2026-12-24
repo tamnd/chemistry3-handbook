@@ -1,1 +1,2 @@
 - Added: F5 Chapter 11, "Graphs", in Vietnamese, with its figures and the words of graphs in the glossary.
+- Fixed: F5 Chapter 11: the text says that an atom has three more boxes in the program, as the listing does.
