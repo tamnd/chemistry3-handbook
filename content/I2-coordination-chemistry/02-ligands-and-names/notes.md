@@ -41,7 +41,7 @@ This chapter needs no substance. All ions in it are drawings, or numbers from a 
 | Substance | Lines |
 | --- | --- |
 | copper(II) sulfate | harmful if swallowed; serious damage to the eyes [@pubchem2026] |
-| ethane-1,2-diamine | a liquid that burns, and its vapour too (H226); harmful if swallowed (H302), and on the skin or when breathed in (H311, H312); severe burns of the skin and the eyes (H314); may cause an allergy of the skin (H317), and allergy or asthma when breathed in (H334) [@pubchem2026] |
+| ethane-1,2-diamine | a liquid that burns, and its vapour too (H226); harmful if swallowed or breathed in (H302, H332); toxic or harmful on the skin (H311, H312); severe burns of the skin and the eyes (H314); may cause an allergy of the skin (H317), and allergy or asthma when breathed in (H334) [@pubchem2026] |
 | nickel(II) salts, here nickel sulfate | harmful if swallowed or breathed in (H302, H332); irritates the skin (H315); may cause allergy of the skin and of the airways (H317, H334); may cause cancer when breathed in (H350i); may damage the unborn child (H360D); damages organs after a long time (H372); poisonous for life in water, with effects that last long (H410) [@pubchem2026] |
 | cobalt(II) chloride | harmful if swallowed (H302); serious damage to the eyes (H318); may cause allergy of the skin and of the airways (H317, H334); may cause cancer (H350); may damage fertility or the unborn child (H360); poisonous for life in water (H410) [@pubchem2026] |
 | Reinecke's salt | harmful if swallowed, on the skin or breathed in (H302, H312, H332); poisonous for life in water, with effects that last long (H410) [@wikipediareinecke2026] |

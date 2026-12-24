@@ -8,7 +8,7 @@ A list of ingredients in small print, with three of its words marked, and the mo
 
 You stand under the shower and have nothing to read. So you turn the bottle round. Water, a soap with a long name, salt, perfume. Then come words that look as if somebody had fallen asleep on the keyboard: *disodium EDTA*, *tetrasodium etidronate*, *citric acid*.
 
-None of the three cleans anything. None of them foams, none has a colour, and you would not smell them if they were gone. They are in there for the *water*. The water of most taps brings calcium along and a trace of iron, and both make trouble in a bottle or in a wash tub. Calcium makes soap fall out as a grey scum (@def:soa-hard-water). A trace of a metal can let a product spoil in air [@wikipediaedta2026]. You cannot pick the metal ions out of the water. But you can give them something else to do. A molecule takes the metal ion between its hands, and from then on the ion is busy.
+In this bottle none of the three does the cleaning. None of them foams, none has a colour, and you would not smell them if they were gone. They are in there for the *water*. The water of most taps brings calcium along and a trace of iron, and both make trouble in a bottle or in a wash tub. Calcium makes soap fall out as a grey scum (@def:soa-hard-water). A trace of a metal can let a product spoil in air [@wikipediaedta2026]. You cannot pick the metal ions out of the water. But you can give them something else to do. A molecule takes the metal ion between its hands, and from then on the ion is busy.
 
 Between its hands? The three molecules look different from each other. One has nitrogen, one has phosphorus, and one is the acid of the lemon. What do they have in common, that a calcium ion would notice?
 

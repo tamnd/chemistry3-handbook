@@ -85,3 +85,7 @@ checks:
     out: {ligands: 4, charge: 1, say: open}
   - in: {metal: 2, p1: 2, p2: 6, p3: 2, p4: 6, p5: 6, p6: 6}
     out: {ligands: 6, charge: -1, say: open}
+  - in: {metal: 5, p1: 6, p2: 6, p3: 6, p4: 6, p5: 6, p6: 6}
+    out: {ligands: 6, charge: -2, say: one}
+  - in: {metal: 1, p1: 6, p2: 6, p3: 6, p4: 6, p5: 6, p6: 2}
+    out: {ligands: 6, charge: -2, say: one}

@@ -150,7 +150,7 @@ Seven; three, two and one; three calcium ions; it is a bridge between two calciu
 2. Three, two and one. The same ion has three different denticities at one metal. This is why @def:lig-denticity says *in a complex*.
 3. For one calcium there are $3 + 2 + 1 = 6$ contacts with etidronate, and one etidronate belongs to each calcium. So each etidronate has six contacts as well, three with one calcium, two with a second and one with a third. It touches three calcium ions.
 4. It holds one calcium at 234.9 pm and another one at 249.2 pm. It is a bridge, μ. So only *five* different oxygen atoms of an etidronate make the six contacts.
-5. No. In the crystal there is hardly any water, and every calcium ion has to share. In much water with few calcium ions, one etidronate can hold one calcium with its best two or three hands, and water takes the other places. The crystal shows what the molecule can do. It is no photograph of the shampoo.
+5. No. In the crystal there are only a few water molecules for each calcium ion, and every calcium ion has to share. In much water with few calcium ions, one etidronate can hold one calcium with its best two or three hands, and water takes the other places. The crystal shows what the molecule can do. It is no photograph of the shampoo.
 :::
 
 ::: answer exr:lig-two-mu
