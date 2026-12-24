@@ -1,0 +1,41 @@
+title: "Multiplication Tables"
+budget: 38
+concepts: [mathematical-group, subgroup, class-of-moves]
+figures:
+  - f7-04-opening-mattress
+  - f7-04-socks-and-shoes
+  - f7-04-corners-named-in-the-room
+  - f7-04-do-one-then-the-other
+  - f7-04-fill-the-first-row
+  - f7-04-fill-the-table-of-ammonia
+  - f7-04-table-with-colours
+  - f7-04-ammonia-two-moves
+  - f7-04-check-three-boxes
+  - f7-04-four-rules-of-a-group
+  - f7-04-three-sets-one-is-none
+  - f7-04-way-back-pairs
+  - f7-04-each-once-in-a-row
+  - f7-04-check-is-it-a-group
+  - f7-04-same-or-not-same
+  - f7-04-error-order-does-not-count
+  - f7-04-mattress-table
+  - f7-04-mattress-walk
+  - f7-04-plus-sign-cards
+  - f7-04-check-order-of-a-move
+  - f7-04-subgroups-of-ammonia
+  - f7-04-rows-of-equal-length
+  - f7-04-tree-of-methane
+  - f7-04-check-can-it-have-five
+  - f7-04-walk-round-the-model
+  - f7-04-q-r-q-back
+  - f7-04-classes-of-ammonia
+  - f7-04-mirrors-of-two-kinds
+  - f7-04-classes-of-methane
+  - f7-04-error-class-is-a-subgroup
+  - f7-04-check-same-class
+  - f7-04-lab-triangle-to-cut
+  - f7-04-problem-dancers
+  - f7-04-summary-six-moves-one-table
+sims: []
+data: []
+sources: [veith2022, poisoncontrolfirstaid2026]
