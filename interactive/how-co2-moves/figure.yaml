@@ -15,7 +15,7 @@ inputs:
     start: 6
 readout:
   - key: apart
-    label: {en: "From the middle of the plus to the middle of the minus, as drawn, in percent of a bond", vi: "Từ tâm điện tích dương đến tâm điện tích âm, theo hình vẽ, bằng phần trăm của một liên kết"}
+    label: {en: "Plus and minus lie apart, in percent of a bond", vi: "Khoảng cách giữa dương và âm, phần trăm của liên kết"}
     unit: ""
     digits: 0
 say:

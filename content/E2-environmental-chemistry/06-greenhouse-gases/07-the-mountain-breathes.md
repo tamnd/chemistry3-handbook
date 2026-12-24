@@ -46,7 +46,7 @@ The second table has the months of three years, in ppm.
 | June | 321.9 | 363.1 | 429.5 | December | 319.4 | 360.6 | 427.1 |
 
 1. **Predict.** Does the CO₂ grow by the same amount in each ten years? Is there a year in which it fell? Write both down first.
-2. **Draw** the mean of each year. Lay a ruler from 1959 to 2025. On which side of it are the points in between?
+2. **Draw.** Plot the mean of each year. Lay a ruler from 1959 to 2025. On which side of it are the points in between?
 3. **Growth.** By how many ppm did it grow from 1960 to 1970, from 1970 to 1980, and so on? And from 2015 to 2025?
 4. **Single years.** Look for the smallest and the largest step from one year to the next.
 5. **The breath.** For each year of the second table take the highest month minus the lowest. In which months are they?

@@ -38,7 +38,7 @@ chbFigure("where-the-light-leaves", (function () {
       for (k = 0, s = ""; k <= 40; k++) s += (k ? "L" : "M") + f2(98 + 5 * Math.sin(k * Math.PI / 5)) + " " + f2(y - (y - 32) * k / 40);
       if (y > 40) out += '<path fill="none" stroke-width="' + f2(wide) + '" ' + ink("stroke", RED) + ' d="' + s + '"/>';
       out += '<path ' + ink("fill", RED) + ' d="M98 22L91 34L105 34Z"/>';
-      out += text(X1 + 6, Math.max(38, y + 4).toFixed(1), Math.round(m.t) + " K", "start");
+      out += text(X1 + 6, Math.max(38, Math.min(LOW - 5, y + 4)).toFixed(1), Math.round(m.t) + " K", "start");
       out += '<line class="axis" x1="' + GX + '" y1="' + LOW + '" x2="' + (GX + 90 * STEP) + '" y2="' + LOW + '"/><line class="axis" x1="' + GX + '" y1="' + (LOW - 28 * KM) + '" x2="' + GX + '" y2="' + LOW + '"/>';
       for (k = 0; k <= 80; k += 20) out += text(GX + STEP * k, LOW + 16, k);
       out += text(GX + 45 * STEP, LOW + 34, vi ? "cách giữa dải, cm⁻¹" : "distance from the middle, cm⁻¹");

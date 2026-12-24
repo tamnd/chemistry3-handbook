@@ -19,5 +19,5 @@ def draw(c):
         words(c, u + 0.12, v + 0.05, name, color, pos="right", size=FINE)
         words(c, u + 0.12, v - 0.38, more, color, pos="right", size=FINE)
     p.dots(x, y, 3.0)
-    for a, b, name, side in ((0.32, 0.22, "1960s", -1), (0.96, 0.50, "1980s", -1), (2.41, 1.06, "2015\u20132024", 1)):
-        p.text(a + (0.07 if side < 0 else -0.05), b + (-0.09 if a < 0.5 else -0.2 if side < 0 else 0.13), name, pos="right" if side < 0 else "left", size=FINE)
+    for a, b, name, side in ((0.32, 0.22, "1960s", -1), (2.41, 1.06, "2015\u20132024", 1)):
+        p.text(a + (0.07 if side < 0 else -0.05), b + (-0.09 if side < 0 else 0.13), name, pos="right" if side < 0 else "left", size=FINE)

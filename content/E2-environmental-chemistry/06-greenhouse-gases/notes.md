@@ -22,7 +22,7 @@ Charles David Keeling reported his first years in 1960. He wrote of a swing with
 - **The small model** of the last layer is ours. Its band is a simple tent on a logarithmic scale, with the strength and the slope of Jeevanjee and colleagues [@jeevanjee2020], and its air is the standard atmosphere. There is no water in it and no cloud. It is good for seeing why. It is not good for the third digit.
 - **The spectrum** of 1970 was traced by us from the printed drawing in the report, so it is good to some percent.
 - **The forcings** come from two lists. The NOAA index has only the gases that stay long [@noaaaggi2026]. The list of Forster and colleagues has ozone, haze and land as well [@forster2026]. For CO₂ both say 2.37.
-- **Forcing with the stratosphere at rest** and "effective" forcing are two sorts, and we did not keep them apart. For CO₂ they differ by some percent.
+- **Two sorts.** Forcing with the stratosphere at rest and "effective" forcing are two sorts, and we did not keep them apart. For CO₂ they differ by some percent.
 - **Zero.** For the forcings it is the year 1750, for the warming the mean of 1850 to 1900. Nobody has a good mean temperature of the earth for 1750.
 - **What is left out:** the heat that wind and rain carry up, the turning of the earth, day and night, and the way in which water and CO₂ cover each other.
 

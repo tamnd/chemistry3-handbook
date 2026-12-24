@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-06-push-and-warmth from figs/E2/e2-06-push-and-warmth.py, function draw; fig:ghg-push-and-warmth -->
-<metadata id="m3-figure">{"name": "e2-06-push-and-warmth", "source": "figs/E2/e2-06-push-and-warmth.py", "function": "draw", "labels": ["fig:ghg-push-and-warmth"], "sha256": "e382298d004337f136a4b860ad0c7a4bf1d6a955cca40f59ac7c7a71c8812d68", "kind": "graph", "alt": "Six dots climb from 0.32 watts and 0.22 degrees in the 1960s to 2.41 watts and 1.06 degrees for 2015 to 2024. Three lines begin at the first dot: a flat one for a bare ball, a steep one for an earth in balance, and between them a line that lies near the dots."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-push-and-warmth", "source": "figs/E2/e2-06-push-and-warmth.py", "function": "draw", "labels": ["fig:ghg-push-and-warmth"], "sha256": "85e8cf9dd2a8847f86ac080a8353631a41202cf8631f584ae2ec97b51f109eb2", "kind": "graph", "alt": "Six dots climb from 0.32 watts and 0.22 degrees in the 1960s to 2.41 watts and 1.06 degrees for 2015 to 2024. Three lines begin at the first dot: a flat one for a bare ball, a steep one for an earth in balance, and between them a line that lies near the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,12 +113,9 @@
 <path d="M 1.3 -3.08 C 1.53 -3.89 2.11 -4.8 3.3 -5.23 C 3.3 -5.34 3.27 -5.42 3.19 -5.47 C 2.28 -5.2 1.73 -4.83 1.23 -4.25 C 0.67 -3.59 0.39 -2.78 0.39 -2.08 C 0.39 -0.27 1.42 0.09 2.11 0.09 C 3.28 0.09 3.77 -1.03 3.77 -1.81 C 3.77 -2.58 3.36 -3.27 2.14 -3.27 C 1.91 -3.27 1.56 -3.2 1.3 -3.08 Z M 1.2 -2.75 C 1.5 -2.95 1.8 -2.95 1.95 -2.95 C 2.83 -2.95 3.03 -2.09 3.03 -1.64 C 3.03 -0.66 2.66 -0.22 2.22 -0.22 C 1.64 -0.22 1.14 -0.52 1.14 -2.05 C 1.14 -2.25 1.16 -2.48 1.2 -2.75 Z M 1.2 -2.75 "/>
 </g>
 <g id="glyph-1-31">
-<path d="M 3.52 -4.34 C 3.52 -4.98 3.02 -5.47 2.14 -5.47 C 1.23 -5.47 0.64 -4.92 0.64 -4.22 C 0.64 -3.72 0.88 -3.36 1.42 -3.02 L 1.66 -2.88 C 1.39 -2.73 1.16 -2.58 0.94 -2.38 C 0.56 -2.06 0.41 -1.66 0.41 -1.31 C 0.41 -0.39 1.06 0.09 2 0.09 C 3.17 0.09 3.75 -0.77 3.75 -1.45 C 3.75 -1.97 3.53 -2.42 3.05 -2.72 L 2.42 -3.09 C 2.84 -3.3 3.52 -3.77 3.52 -4.34 Z M 2.02 -0.22 C 1.62 -0.22 1.02 -0.5 1.02 -1.31 C 1.02 -1.58 1.12 -2.2 1.89 -2.72 L 2.31 -2.47 C 2.88 -2.12 3.09 -1.7 3.09 -1.27 C 3.09 -0.38 2.42 -0.22 2.02 -0.22 Z M 2.09 -5.14 C 2.67 -5.14 2.89 -4.77 2.89 -4.34 C 2.89 -3.88 2.42 -3.47 2.17 -3.28 L 1.89 -3.45 C 1.33 -3.83 1.27 -4.12 1.27 -4.39 C 1.27 -4.81 1.56 -5.14 2.09 -5.14 Z M 2.09 -5.14 "/>
-</g>
-<g id="glyph-1-32">
 <path d="M 2.86 -1.69 C 2.86 -0.84 2.41 -0.22 1.88 -0.22 C 1.53 -0.22 1.42 -0.44 1.28 -0.62 C 1.16 -0.77 1.02 -0.91 0.83 -0.91 C 0.66 -0.91 0.48 -0.75 0.48 -0.58 C 0.48 -0.2 1.25 0.09 1.75 0.09 C 2.86 0.09 3.66 -0.72 3.66 -1.86 C 3.66 -2.72 3.05 -3.5 2.05 -3.5 C 1.67 -3.5 1.33 -3.42 1.17 -3.36 L 1.36 -4.86 C 1.69 -4.81 1.97 -4.77 2.41 -4.77 C 2.67 -4.77 2.97 -4.8 3.34 -4.83 L 3.48 -5.44 L 3.42 -5.47 C 2.91 -5.42 2.42 -5.38 1.95 -5.38 C 1.62 -5.38 1.3 -5.39 0.98 -5.42 L 0.69 -2.84 C 1.16 -3.02 1.5 -3.05 1.81 -3.05 C 2.41 -3.05 2.86 -2.67 2.86 -1.69 Z M 2.86 -1.69 "/>
 </g>
-<g id="glyph-1-33">
+<g id="glyph-1-32">
 <path d="M 0.59 -2.12 L 4.2 -2.12 C 4.33 -2.12 4.44 -2.31 4.44 -2.42 C 4.44 -2.5 4.41 -2.56 4.31 -2.56 L 0.7 -2.56 C 0.59 -2.56 0.47 -2.39 0.47 -2.28 C 0.47 -2.22 0.5 -2.12 0.59 -2.12 Z M 0.59 -2.12 "/>
 </g>
 </g>
@@ -358,18 +355,11 @@
 <use xlink:href="#glyph-1-2" x="92.79" y="180.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-28" x="133.735" y="164.509"/>
-<use xlink:href="#glyph-1-29" x="137.898" y="164.509"/>
-<use xlink:href="#glyph-1-31" x="142.061" y="164.509"/>
-<use xlink:href="#glyph-1-22" x="146.224" y="164.509"/>
-<use xlink:href="#glyph-1-2" x="150.387" y="164.509"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-24" x="211.838" y="82.344"/>
 <use xlink:href="#glyph-1-22" x="216.001" y="82.344"/>
 <use xlink:href="#glyph-1-28" x="220.164" y="82.344"/>
-<use xlink:href="#glyph-1-32" x="224.327" y="82.344"/>
-<use xlink:href="#glyph-1-33" x="228.49" y="82.344"/>
+<use xlink:href="#glyph-1-31" x="224.327" y="82.344"/>
+<use xlink:href="#glyph-1-32" x="228.49" y="82.344"/>
 <use xlink:href="#glyph-1-24" x="233.396" y="82.344"/>
 <use xlink:href="#glyph-1-22" x="237.559" y="82.344"/>
 <use xlink:href="#glyph-1-24" x="241.722" y="82.344"/>

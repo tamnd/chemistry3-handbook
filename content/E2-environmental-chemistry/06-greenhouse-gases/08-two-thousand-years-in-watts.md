@@ -31,8 +31,8 @@ The second table has means over ten years. The push of all that people changed i
 | 2010 | 2.41 | 1.06 |
 
 1. **Predict.** In which year was half of the push of 2020 reached? Write a year down before you compute.
-2. **Compute** the push of CO₂ for each year of the first table with @eq:ghg-log. Take 276.5 ppm, the value of 1750, as $C_0$.
-3. **Draw** the push against the year from 1750 on. Look for the year in which it has half of its value of 2020.
+2. **Compute.** Find the push of CO₂ for each year of the first table with @eq:ghg-log. Take 276.5 ppm, the value of 1750, as $C_0$.
+3. **Draw.** Plot the push against the year from 1750 on. Look for the year in which it has half of its value of 2020.
 4. **How sure?** One value of the ice is good to about 1.2 ppm. How many W/m² is this? How far do the values of the years 1000 and 1600 lie from the one of 1750?
 5. **Hold it against the thermometer.** Draw the warming upward and the push of all to the right, one dot for each row of the second table. Lay a straight line through the dots.
 6. **The slope.** How many degrees belong to one W/m² on your line? Compare with the 0.27 of the bare ball in @ex:ghg-no-feedback, and with the $1/1.30 = 0.77$ of an earth that has come into balance.
