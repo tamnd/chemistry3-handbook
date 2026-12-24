@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:pair-that-stays
 1. Lead dioxide, với 58 kJ/mol cho nửa mol oxygen. Chất kế tiếp, của thiếc, đòi 295.
 2. Nhóm 15, vậy thấp hơn mức cao nhất hai đơn vị là +3. Đây là lời đoán từ một quy luật. Các nhà hoá học chưa bao giờ có đủ nguyên tố 115 để nhìn nó trong một cái ly.
-3. "Chì ở lại +2 vì các liên kết của nó quá yếu, không trả nổi cho hai electron cuối. Hai electron ấy tốn hơn ở thiếc, nhưng ít tốn hơn ở germanium, mà germanium thì vẫn cho."
+3. "Chì ở lại +2 vì các liên kết của nó quá yếu, không trả nổi cho hai electron cuối. Hai electron ấy tốn nhiều hơn so với ở thiếc, nhưng tốn ít hơn so với ở germanium, mà germanium thì vẫn cho."
 4. Khá hơn. Bước 1 tốn ít hơn, và bước 2 trả nhiều hơn.
 :::
 

@@ -40,7 +40,7 @@ chbFigure("map-of-the-volume", (function () {
       ["Nó lớn hơn carbon, nên liên kết thứ hai với oxygen yếu.", "SiO₂ là chất rắn, vì mỗi nguyên tử tạo bốn liên kết đơn.", "Nó giữ oxygen rất chặt, nên nó ở lại trong đá: một phần tư vỏ Trái Đất là silicon."]],
     ["Pb", 82, 14,
       ["Its 6s pair is held firmly, so lead mostly stops at +2.", "PbO₂ takes electrons readily, because +4 lies high on the map.", "It harms the brain, so it is no longer put into the petrol for cars."],
-      ["Cặp electron 6s bị giữ chặt, nên lead thường dừng ở +2.", "PbO₂ dễ nhận electron, vì mức +4 nằm cao trên bản đồ.", "Nó gây hại cho não, nên người ta không còn pha nó vào xăng ô tô."]],
+      ["Cặp electron 6s bị giữ chặt, nên chì thường dừng ở +2.", "PbO₂ dễ nhận electron, vì mức +4 nằm cao trên bản đồ.", "Nó gây hại cho não, nên người ta không còn pha nó vào xăng ô tô."]],
     ["N", 7, 15,
       ["It is small, so its triple bond is stronger than three single bonds.", "N₂ hardly reacts, because this bond has to open first.", "Plants cannot open N₂, so factories make ammonia for the fields."],
       ["Nó nhỏ, nên liên kết ba của nó bền hơn ba liên kết đơn.", "N₂ hầu như không phản ứng, vì trước hết phải mở liên kết này.", "Cây không mở được N₂, nên nhà máy làm ammonia cho đồng ruộng."]],
