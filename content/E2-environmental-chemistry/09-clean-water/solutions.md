@@ -95,7 +95,7 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 ::: answer exr:tap-jug
 1. The smell of chlorine goes, and they notice it. Nitrate has no smell, no taste at this amount and no colour, so they cannot notice whether it is still there.
 2. The pesticide lies on the wall of the pore. The nitrate ions stay in the water in the middle, each with its coat of water molecules.
-3. In octanol there is a thousand times more of it in each litre than in water. An ion does not go into a phase alone. It must take an ion of the other charge along, so the number depends on the partner.
+3. In octanol there is a thousand times more of it in each litre than in water. An ion does not go into a phase by itself. It must take an ion of the other charge along, so the number depends on the partner.
 4. "The filter takes out what lies down on carbon, and nitrate does not. You have to measure nitrate, because nobody can smell it."
 5. The office for health or the people who control their well. A baby below six months is the one for whom the limit was made. And boiling does not help here.
 :::
@@ -191,7 +191,7 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 1. 130.7 in 1891 and 34.9 in 1893.
 2. The largest fall came seven years *before* the canal. So the canal cannot have made it. What did, the figure does not say.
 3. The mean fell by almost one half, so it does not speak against the canal. But the line was falling already, and it jumps up again to 31.1 in 1902, after the canal. You would want towns without a canal in the same years.
-4. "The works brought the deaths from 88 down to 12 in two years." The jump would have done it alone: after a year with an outbreak a normal year follows. Whoever starts something in the worst year always looks good a year later.
+4. "The works brought the deaths from 88 down to 12 in two years." The jump would have done it without the chlorine: after a year with an outbreak a normal year follows. Whoever starts something in the worst year always looks good a year later.
 5. For example clean milk, better sewers, doctors who find the illness earlier, or better homes. The chapter names filters and chlorine too.
 6. Many towns, with the date of each step in each one. Then you compare each town with those that had not taken the step yet. This is what the two groups of economists in @sec:tap-something-else did, and they still did not agree.
 :::

@@ -57,7 +57,7 @@ A step lets the share $p$ of the germs through.
 1. Show that two steps with $p_1$ and $p_2$ let the share $p_1 p_2$ through.
 2. Works people count in powers: a step has $L = -\log_{10} p$. Show that the $L$ of steps in a row add up.
 3. One works has two steps of 99 percent. Another one has one step of 99.99 percent. Are they equally good on a normal day? And on a day on which one step does not work at all?
-4. In question 1 you used an assumption without saying it. Think of germs that travel inside a lump of clay. Does the second step have the same chance as if they swam alone?
+4. In question 1 you used an assumption without saying it. Think of germs that travel inside a lump of clay. Does the second step have the same chance as if each one swam by itself?
 :::
 
 ::: exercise exr:tap-hot-stones {level=2 kind=context}

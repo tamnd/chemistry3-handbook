@@ -48,7 +48,7 @@ At pH 7.0 the ratio is $10^{-0.55} = 0.28$, and $x = 1/1.28 = 0.78$. At pH 8.0 i
 The share of HOCl and of its ion against the pH. The band is the range of the tap water of Rennes in 2025, 7.3 to 8.3. The lines are computed with @eq:tap-share, and the band is measured [@hubeau2026].
 :::
 
-Now look at the band in @fig:tap-hocl-against-ph. The town of Rennes, in the west of France, has published each sample of its tap water of 2025, and we will come back to it. Its water had a pH between 7.3 and 8.3. From one end of the band to the other the strong form falls from 64 to 15 percent. Water with a higher pH is kinder to pipes, because it dissolves less lead from them [@wikipediawaterpurification2026]. So a works cannot choose the pH for the chlorine alone. It must give the weaker mixture more time.
+Now look at the band in @fig:tap-hocl-against-ph. The town of Rennes, in the west of France, has published each sample of its tap water of 2025, and we will come back to it. Its water had a pH between 7.3 and 8.3. From one end of the band to the other the strong form falls from 64 to 15 percent. Water with a higher pH is kinder to pipes, because it dissolves less lead from them [@wikipediawaterpurification2026]. So a works cannot choose the pH with only the chlorine in mind. It must give the weaker mixture more time.
 
 ## Time and dose {#sec:tap-time}
 
@@ -60,7 +60,7 @@ So time helps. A higher concentration helps as well, and for many germs only the
 Left: the law of Chick. After each stretch of time a tenth is left. Computed, with an invented unit of time. Right: what it took to stop 90 percent of the germ *Cryptosporidium* in a laboratory, as concentration times minutes. Each step of the scale is a factor of ten. Data: [@korich1990]. This is a measurement for works, and no rule for a household.
 :::
 
-The right side of @fig:tap-time-and-dose shows the limit of chlorine. *Cryptosporidium* is a parasite that travels in a shell. In 1990 a laboratory measured what stops it. Ozone needed 5 units of concentration times minutes, and chlorine needed about 7200. The authors wrote that, with the possible exception of ozone, disinfection alone should not be expected to stop it in drinking water [@korich1990].
+The right side of @fig:tap-time-and-dose shows the limit of chlorine. *Cryptosporidium* is a parasite that travels in a shell. In 1990 a laboratory measured what stops it. Ozone needed 5 units of concentration times minutes, and chlorine needed about 7200. The authors wrote that, with the possible exception of ozone, disinfection by itself should not be expected to stop it in drinking water [@korich1990].
 
 Three years later a whole town learned this. In March 1993 one of the two works of Milwaukee, on Lake Michigan, let more grains through its filter than before. The turbidity of its water rose for two weeks. The parasite came through with the grains. A survey by telephone let the authors estimate that 403,000 people had diarrhoea from it [@mackenzie1994]. Chlorine cannot do much against the shell. The salt and the sand must hold it back, and there they did not.
 
@@ -92,7 +92,7 @@ David Cutler and Grant Miller took large cities and the first decades of the cen
 
 Mark Anderson, Kerwin Charles and Daniel Rees did the sum again in 2022, with 25 cities from 1900 to 1940. They found that a filter lowered the deaths of infants by 11 to 12 percent. None of the other steps that they studied seems to have added to the fall of the deaths, and chlorine is among them [@anderson2022].
 
-What do the two *agree* on? That filters saved infants. What they quarrel about is how many, and how much is left for chlorine. On typhoid alone the paper with our data found a clear direction: the more a city had spent on water and sewers, the less typhoid spread in it [@phillips2020].
+What do the two *agree* on? That filters saved infants. What they quarrel about is how many, and how much is left for chlorine. On typhoid by itself the paper with our data found a clear direction: the more a city had spent on water and sewers, the less typhoid spread in it [@phillips2020].
 
 Keep the two questions apart. "Does chlorine stop typhoid bacteria?" is a question for a laboratory, and it is answered. "How many of the lives saved between 1900 and 1940 were saved by water?" is a question for a statistician. That one is open.
 

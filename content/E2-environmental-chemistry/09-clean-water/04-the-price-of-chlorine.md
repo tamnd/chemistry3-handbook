@@ -67,13 +67,13 @@ The second number is from Iro Evlampidou and colleagues. They took measured trih
 The two numbers of the table, in powers of ten. The left bar is counted. The right bar is calculated and has the range of its authors. They do not count the same thing: left are deaths from one illness, right are cases. Data: [@phillips2020; @evlampidou2020].
 :::
 
-*Is this a fair comparison?* Not quite, and it is good to say why. One side has deaths and the other one cases. One is a town of 1900 and the other one is Europe a hundred years later. And typhoid is only one of the illnesses that water carries, so the left bar is too short. All this does not turn the order around. A town that leaves out the chlorine *to avoid the by-products* gives up much to win little.
+*Is this a fair comparison?* Not in full, and it is good to say why. One side has deaths and the other one cases. One is a town of 1900 and the other one is Europe a hundred years later. And typhoid is only one of the illnesses that water carries, so the left bar is too short. All this does not turn the order around. A town that leaves out the chlorine *to avoid the by-products* gives up much to win little.
 
 So is the matter closed? No. A limit asks another question: *how low should it be?* And here people who know the data do not agree.
 
 - Emilie Helte and colleagues put the studies together again in 2025. They found a higher risk for bladder and for bowel, and for the bladder from 41 µg/L on. They call the evidence limited, and still they say that the limits of the United States and of Europe fail to protect people [@helte2025].
 - Steve Hrudey and colleagues wrote in 2015 that the risk computed from the laboratory and the risk from the studies of people do not fit together. They see strengths and limits in the evidence, and they ask for more studies [@hrudey2015].
-- Joseph Cotruvo and Harry Amato looked in 2019 at bladder cancer in eight countries over more than 45 years. In most of them the trihalomethanes had gone down, and the rates of the illness had stayed about the same. The authors call the link questionable and the risk likely small. They add that it may take more time to see one [@cotruvo2019].
+- Joseph Cotruvo and Heather Amato looked in 2019 at bladder cancer in eight countries over more than 45 years. In most of them the trihalomethanes had gone down, and the rates of the illness had stayed about the same. The authors call the link questionable and the risk likely small. They add that it may take more time to see one. A grant of the World Chlorine Council paid for the work, and the paper says so itself [@cotruvo2019].
 
 That is a real quarrel, with names on all sides. It is *not* about whether to disinfect. Not one of these papers asks for water without it.
 

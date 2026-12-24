@@ -402,7 +402,7 @@
   term:
     en: flocculation
     vi: sự tạo bông
-  home: E2/09-clean-water
+  home: E2/09-clean-water/02-grains-that-will-not-sink
   prerequisites: [ion]
 - id: disinfection-by-product
   term:
@@ -410,7 +410,7 @@
     vi: sản phẩm phụ của quá trình khử trùng
   forms:
     en: [by-products of disinfection, disinfection by-product, disinfection by-products]
-  home: E2/09-clean-water
+  home: E2/09-clean-water/04-the-price-of-chlorine
   prerequisites: [chemical-reaction]
 - id: metal-speciation
   term:
