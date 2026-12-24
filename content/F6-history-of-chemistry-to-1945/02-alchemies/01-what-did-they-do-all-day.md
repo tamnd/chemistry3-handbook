@@ -52,7 +52,7 @@ For @chk:alc-sort. Eight actions, each of them from a text of which this chapter
 Look at the vessel in the middle of the room (@fig:alc-arm). A pot stands over a fire. On it sits a wide head. From the head an arm leads down to a flask. What leaves the pot as a vapour meets the cool head, becomes a liquid and runs down the arm. This is a still. You know it from the volumes on separation, where @def:dis-distillate says what comes over.
 
 ::: figure fig:alc-arm {fig=f6-02-vessel-with-an-arm width=1}
-An old still with one arm and its parts, drawn after the description in words. Left the names of today, right the names in the Greek texts and in the later Latin ones. The picture has no measure and no filling, because this is not a plan for building.
+An old still with one arm and its parts, drawn after the description in words. Left the names of today, right the Greek names that stand beside the drawings in the old manuscripts [@berthelotruelle1887, pages 27, 134 and 139]. The picture has no measure and no filling, because this is not a plan for building.
 :::
 
 The vessel that Zosimos has from Maria has three arms and three flasks, and it is called *tribikos*. The text says of what the tubes are made, how they are fastened, and that the joints are closed with flour paste. It also explains why the glass flasks have to be large and strong: hot liquid runs into them, and they must not crack [@berthelotruelle1888, page 229]. Who writes so has seen a flask crack.
