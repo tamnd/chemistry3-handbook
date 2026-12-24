@@ -47,10 +47,10 @@ say:
     vi: "Một vòng ba nguyên tử carbon, với OH ở ngoài vòng."
   m8:
     en: "A ring of four, with the oxygen atom in it. Turn it: the ring is nearly flat."
-    vi: "Một vòng bốn nguyên tử, có oxygen trong vòng. Hãy xoay: vòng gần như phẳng."
+    vi: "Một vòng bốn nguyên tử, có oxygen trong vòng. Xoay thử sẽ thấy vòng gần như phẳng."
   m9:
     en: "A ring of three with the oxygen atom in it, and one carbon atom outside. This drawing is one hand of two."
-    vi: "Một vòng ba có nguyên tử oxygen, và một nguyên tử carbon ở ngoài. Hình này là một trong hai dạng đối quang."
+    vi: "Một vòng ba có nguyên tử oxygen, và một nguyên tử carbon ở ngoài. Hình này là một trong hai dạng, như tay trái và tay phải."
 # The kinds of carbon atoms come from a second program, which compares the neighbours in the records (figs/A2/_a2_01.py).
 checks:
   - in: {number: 1, turn: 0, tilt: 0}

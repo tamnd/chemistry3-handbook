@@ -17,7 +17,7 @@ chbFigure("downhill-to-equal", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var names = vi ? ["không khí", "nước"] : ["air", "water"];
       out.push(text("lab", 100, 16, vi ? "oxygen trong một lít, mmol" : "oxygen in one litre, mmol"));
-      out.push(text("lab", 310, 16, vi ? "thế hóa học, kJ/mol" : "chemical potential, kJ/mol"));
+      out.push(text("lab", 310, 16, vi ? "thế hoá học, kJ/mol" : "chemical potential, kJ/mol"));
       [[ALL - v.w, 60, AIR, 1], [v.w, 140, WATER, 2]].forEach(function (r, k) {
         var h = 150 * r[0] / 8.6;
         out.push('<rect x="' + (r[1] - 24) + '" y="' + (196 - h).toFixed(1) + '" width="48" height="' + h.toFixed(1) + '" fill-opacity="0.65" ' + ink("fill", r[2]) + "/>");

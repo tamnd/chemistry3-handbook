@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.73pt" height="172.87pt" viewBox="0 0 331.73 172.87">
 <!-- figure i1-02-mgcl-falls-apart from figs/I1/i1-02-the-salt-that-is-not-there.py, function mgcl_falls_apart; fig:cyc-mgcl-falls-apart -->
-<metadata id="m3-figure">{"name": "i1-02-mgcl-falls-apart", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "mgcl_falls_apart", "labels": ["fig:cyc-mgcl-falls-apart"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "energy-profile", "alt": "A slope with three flat places. At the top two magnesium and one chlorine molecule, at 0. Halfway a ledge with two MgCl at minus 258 kJ. At the bottom a valley with magnesium and MgCl2 at minus 641 kJ. From the ledge 384 kJ lead down to the valley."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-mgcl-falls-apart", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "mgcl_falls_apart", "labels": ["fig:cyc-mgcl-falls-apart"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "energy-profile", "alt": "A slope with three flat places. At the top two magnesium and one chlorine molecule, at 0. Halfway a ledge with two MgCl at minus 258 kJ. At the bottom a valley with magnesium and MgCl2 at minus 641 kJ. From the ledge 384 kJ lead down to the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

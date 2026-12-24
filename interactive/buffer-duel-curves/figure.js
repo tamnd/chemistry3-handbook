@@ -41,7 +41,7 @@ chbFigure("buffer-duel-curves", (function () {
       [0, 4, 8, 12, 16].forEach(function (n) { out.push(text("num", X(n), Y0 + 14, n)); });
       out.push(line("axis", X0, Y0, X1 + 4, Y0), line("axis", X0, Y0, X0, Y1 - 6));
       out.push(text("lab", X0 + 6, Y1 - 10, "pH", "start"));
-      out.push(text("lab", X1, Y0 + 30, vi ? "axit mạnh thêm vào, mmol" : "strong acid added, mmol", "end"));
+      out.push(text("lab", X1, Y0 + 30, vi ? "acid mạnh thêm vào, mmol" : "strong acid added, mmol", "end"));
       if (v.base > 0) out.push(line("ref", X(v.base), Y0, X(v.base), Y(8)));
       out.push(curve("alt", function (n) { return ph(0, 0, n); }), curve("path", function (n) { return ph(v.acid, v.base, n); }));
       out.push('<circle class="muted" r="4" cx="' + t.f2(X(v.n)) + '" cy="' + t.f2(Y(m.water)) + '"/>');

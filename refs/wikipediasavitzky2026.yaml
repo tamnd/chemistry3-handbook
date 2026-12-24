@@ -1,0 +1,11 @@
+key: wikipediasavitzky2026
+type: web
+title: "Savitzky-Golay filter"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Savitzky%E2%80%93Golay_filter
+accessed: 2026-12-24
+open: true
+note: "Read for the weights -3, 12, 17, 12, -3 over 35, for the tables of 1964 and for their correction in 1972."
+uses:
+  F5/07: "The history of the weights of the parabola."

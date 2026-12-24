@@ -48,7 +48,7 @@ One layer of KCl and one of LiCl, to scale. In KCl unlike ions touch. In LiCl th
 
 ::: example ex:cyc-calcium-chloride (The formula of a friend)
 For $\ce{CaCl2}$ we have $\nu = 3$, $\lvert z_+z_-\rvert = 2$ and $r = 103.5 + 180.3 = \qty{283.8}{pm}$. So
-$$ E_\mathrm{latt} \approx 121380 \times \frac{3 \times 2}{283.8} \times \left(1 - \frac{34.5}{283.8}\right) = 2566 \times 0.878 = \qty{2254}{kJ/mol}. $$
+$$ E_\mathrm{latt} \approx \qty{121380}{} \times \frac{3 \times 2}{\qty{283.8}{}} \times \left(1 - \frac{\qty{34.5}{}}{\qty{283.8}{}}\right) = 2566 \times \qty{0.878}{} = \qty{2254}{kJ/mol}. $$
 The ladder of $\ce{CaCl2}$ has 2255. That it is so close is luck. For $\ce{MgCl2}$ the formula gives 2478, and the ladder 2524.
 :::
 

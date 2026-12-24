@@ -1,0 +1,2 @@
+- Added: Chapter 1 of I1, "The Table as a Map", in Vietnamese, with the Vietnamese labels of 37 figures.
+- Changed: I1 Chapter 1, one displayed equation writes its numbers with `\qty`. The values are the same.

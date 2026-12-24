@@ -34,7 +34,7 @@ Bốn cách làm một phép tính ngắn hơn hoặc an toàn hơn, sai số c�
 | các bước cho acid yếu | @eq:apx-factor | mỗi bước nhân sai số với $-f/(2(1 - f))$ |
 | $a - b$ với hai số gần bằng nhau | @eq:apx-lost | sai số tương đối lớn lên $a/(a - b)$ lần |
 
-Ba hàng đầu và hàng cuối là toán học. Ở hàng của lò xo, $a$ cho biết giếng của liên kết hẹp đến đâu, và chính đường cong thì đến từ mô hình đơn giản đứng sau @eq:apx-well. Các hàng về acid bỏ qua nước và lực giữa các ion.
+Ba hàng đầu và hàng cuối là toán học. Ở hàng của lò xo, $a$ cho biết thung lũng của liên kết hẹp đến đâu, và chính đường cong thì đến từ mô hình đơn giản đứng sau @eq:apx-well. Các hàng về acid bỏ qua nước và lực giữa các ion.
 
 ## Các kí hiệu
 

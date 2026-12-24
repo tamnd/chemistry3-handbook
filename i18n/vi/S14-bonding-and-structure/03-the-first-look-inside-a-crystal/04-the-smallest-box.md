@@ -12,7 +12,7 @@ Bây giờ bạn có một khoảng cách, 282 pm. Nhưng một khoảng cách c
 
 Hãy nghĩ đến một tờ giấy dán tường in hoa. Bạn không cần tả từng bông hoa trên tường. Bạn tả một mảnh, rồi nói: cứ thế lặp lại. Tinh thể là một thứ giấy dán tường theo ba hướng. Mảnh ấy là một cái hộp nhỏ, và tên của nó là *[ô mạng cơ sở]{.idx}*.
 
-::: definition def:brg-unit-cell (Ô mạng cơ sở) {lean="none: a definition, with nothing to prove"}
+::: definition def:brg-unit-cell (Ô mạng cơ sở) {lean="none: một định nghĩa, không có gì để chứng minh"}
 *Ô mạng cơ sở* là một cái hộp nhỏ mà từ đó bạn dựng được cả tinh thể, bằng cách đặt các bản sao của nó cạnh nhau theo mọi hướng.
 :::
 

@@ -36,7 +36,7 @@ say:
     vi: "Sắt(III) và kẽm ở trên vạch. Calcium và magnesium bị giữ quá yếu."
   three:
     en: "Only magnesium is still below the line. But do not forget that iron and zinc fall out in basic water without a partner."
-    vi: "Chỉ còn magnesium ở dưới vạch. Nhưng nhớ rằng sắt và kẽm sẽ kết tủa trong nước có tính bazơ nếu không có chất giữ."
+    vi: "Chỉ còn magnesium ở dưới vạch. Nhưng nhớ rằng sắt và kẽm sẽ kết tủa trong nước có tính base nếu không có chất giữ."
   four:
     en: "All four are above the line. For calcium and magnesium this is the pH of the hardness of water."
     vi: "Cả bốn đều ở trên vạch. Với calcium và magnesium, đây là vùng pH để đo độ cứng của nước."
