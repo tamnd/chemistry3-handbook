@@ -113,18 +113,22 @@ title: Answers and Solutions
 
 ## An evening's work
 
-::: solution exr:hsb-coin
-*Hint.* The number of rows with 8 heads is the number of ways to choose 2 of 10 throws for the tails.
+::: hint exr:hsb-coin
+The number of rows with 8 heads is the number of ways to choose 2 of 10 throws for the tails.
+:::
 
+::: answer exr:hsb-coin
 1. $45 + 10 + 1 = 56$ rows of 1024, about 5.5%. So 8 of 10 is better than most coins, and not by far.
 2. Once in 512 times.
 3. Six of nine: the six hard ones.
 4. Aluminium, chromium and iron(III) are right, and silver, mercury and cadmium too. Manganese(II), magnesium and calcium are wrong. Six of nine again. So the rule is better than charge by itself. To beat a coin is a low bar. The question is always: which cheap rival did you let it run against?
 :::
 
-::: solution exr:hsb-charge-and-fluoride
-*Hint.* Put the marks of one charge in one column, and look at the height and at the spread.
+::: hint exr:hsb-charge-and-fluoride
+Put the marks of one charge in one column, and look at the height and at the spread.
+:::
 
+::: answer exr:hsb-charge-and-fluoride
 ::: figure fig:hsb-answer-charge {fig=i2-09-answer-charge-and-fluoride width=1}
 For @exr:hsb-charge-and-fluoride. Sixteen ions and fluoride. The short lines are the means. The mean for 2+ is drawn without tin.
 :::
@@ -135,18 +139,22 @@ For @exr:hsb-charge-and-fluoride. Sixteen ions and fluoride. The short lines are
 4. For iodide. There the ions with 2+ run from $-2.0$ for zinc to 13.4 for mercury. For the charge they are all the same, so the charge cannot be the reason.
 :::
 
-::: solution exr:hsb-solvent-cycle
-*Hint.* Walk round the picture and write a plus for a step along the arrow and a minus for a step against it.
+::: hint exr:hsb-solvent-cycle
+Walk round the picture and write a plus for a step along the arrow and a minus for a step against it.
+:::
 
+::: answer exr:hsb-solvent-cycle
 1. $\Delta G^\circ(\text{water}) = \Delta G^\circ_t(\ce{Zn^2+}) + \Delta G^\circ_t(\ce{I-}) + \Delta G^\circ(\text{acetonitrile}) - \Delta G^\circ_t(\ce{ZnI+})$, where the index t means "carried from water to acetonitrile".
 2. In water $+8.7$ kJ/mol, in acetonitrile $-25.7$ kJ/mol. The carrying steps together, $\Delta G^\circ_t(\ce{Zn^2+}) + \Delta G^\circ_t(\ce{I-}) - \Delta G^\circ_t(\ce{ZnI+})$, make $+34.4$ kJ/mol.
 3. The zinc ion, the iodide ion and the ion $\ce{ZnI+}$. Only the sum follows. For the single ones one needs other measurements.
 4. For example: how well a zinc salt and an iodide dissolve in the two liquids. If the ions are held much better in water, and $\ce{ZnI+}$ is not, then the liquid makes the difference. The length of the bond between zinc and iodine in both liquids would be a second test. If it is the same, the bond is not the reason.
 :::
 
-::: solution exr:hsb-is-soft-a-reason
-*Hint.* Ask for each speaker which sentence would become false if silver behaved otherwise.
+::: hint exr:hsb-is-soft-a-reason
+Ask for each speaker which sentence would become false if silver behaved otherwise.
+:::
 
+::: answer exr:hsb-is-soft-a-reason
 There is no single right answer. Some points that a good answer has:
 
 1. Hoa is right that "soft" is defined by the behaviour that it is to explain. Bình is right that a class carries over from metal to metal: whoever knows copper(I) can guess silver. Lan is right that a pattern makes one look for a cause. She is not right that a cause must be *one*. For aluminium and mercury we found two.
