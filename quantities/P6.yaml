@@ -264,3 +264,43 @@
   dim: M T^-2
   unit: N/m
   home: P6/07-equilibrium-from-spectra
+- symbol: \theta_\mathrm{E}
+  name: temperature of the one step of a crystal
+  dim: Θ
+  unit: K
+  home: P6/08-solids-that-go-quiet
+- symbol: \nu_\mathrm{D}
+  name: highest frequency of the count
+  dim: T^-1
+  unit: Hz
+  home: P6/08-solids-that-go-quiet
+- symbol: N_\mathrm{t}
+  name: number of the tones up to a frequency
+  dim: 1
+  unit: 1
+  home: P6/08-solids-that-go-quiet
+- symbol: v_\mathrm{s}
+  name: mean speed of sound in a crystal
+  dim: L T^-1
+  unit: m/s
+  home: P6/08-solids-that-go-quiet
+- symbol: \gamma
+  name: factor of the heat of the electrons
+  dim: M L^2 T^-2 Θ^-2 N^-1
+  unit: J/(mol K^2)
+  home: P6/08-solids-that-go-quiet
+- symbol: n
+  name: number of half waves along one edge
+  dim: 1
+  unit: 1
+  home: P6/08-solids-that-go-quiet
+- symbol: c_\mathrm{b}
+  name: heat capacity of one gram of the salt water
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: P6/08-solids-that-go-quiet
+- symbol: c_\mathrm{s}
+  name: heat capacity of one gram of the salt
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: P6/08-solids-that-go-quiet

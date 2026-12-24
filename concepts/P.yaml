@@ -1538,13 +1538,13 @@
   term:
     en: Einstein model
     vi: mô hình Einstein
-  home: P6/08-solids-that-go-quiet
+  home: P6/08-solids-that-go-quiet/02-one-number-for-diamond
   prerequisites: [heat-capacity, harmonic-oscillator, partition-function]
 - id: debye-model
   term:
     en: Debye model
     vi: mô hình Debye
-  home: P6/08-solids-that-go-quiet
+  home: P6/08-solids-that-go-quiet/04-a-crystal-that-sounds
   prerequisites: [einstein-model]
 - id: pair-potential
   term:
