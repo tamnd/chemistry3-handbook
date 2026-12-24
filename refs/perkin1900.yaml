@@ -1,0 +1,16 @@
+key: perkin1900
+type: article
+authors: [Frederick Mollwo Perkin]
+title: "The Present Condition of the Indigo Industry"
+journal: "Nature"
+volume: 63
+number: 1622
+year: 1900
+pages: "111-112"
+doi: "10.1038/063111a0"
+url: "https://archive.org/details/paper-doi-10_1038_063111a0"
+accessed: 2026-12-24
+open: true
+note: "Written by Frederick Mollwo Perkin, a son of William Henry Perkin. Its number of people at work on indigo in India, a million and a half, has no source in the article."
+uses:
+  F6/10: "The indigo trade as a chemist saw it in November 1900."
