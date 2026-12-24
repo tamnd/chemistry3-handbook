@@ -54,7 +54,7 @@ The share of the sunlight that gets through 300 DU of ozone, and through 100 DU.
 
 Read the first line again. For UV-C it makes no difference if a hole is over your head or not. A third of the ozone still stops all of it. And for UV-A it makes none either, because ozone hardly takes it. The whole quarrel is about the narrow band in the middle, a strip of thirty nanometres. There 3 mm of gas decide how fast skin burns.
 
-This is also how the instrument in the hut works. It looks at two waves in this band. The sun gives both, and what comes down differs with the ozone. If you know how strongly ozone takes each of the two, the *ratio* of the two tells you the column. A thin cloud or a dusty lens weakens both nearly alike, and the ratio stays.
+This is also how the instrument in the hut works. It looks at two waves in or near this band. The sun gives both, and what comes down differs with the ozone. If you know how strongly ozone takes each of the two, the *ratio* of the two tells you the column. A thin cloud or a dusty lens weakens both nearly alike, and the ratio stays.
 
 *Never look at the sun to test any of this.* It harms the eye, and no eye can see ultraviolet light. The instrument looks for you.
 
