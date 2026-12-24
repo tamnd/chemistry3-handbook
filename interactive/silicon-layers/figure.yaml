@@ -26,7 +26,7 @@ say:
     vi: "Các nguyên tử trông như một đám mây. Hãy xoay khối này cho đến khi chúng xếp thành hàng dọc."
   side:
     en: "You look along an edge of the cell. The rows are 136 picometres apart."
-    vi: "Bạn đang nhìn dọc theo một cạnh của ô. Các hàng cách nhau 136 picômét."
+    vi: "Bạn đang nhìn dọc theo một cạnh của ô mạng. Các hàng cách nhau 136 picômét."
   layers:
     en: "Now the rows are 192 picometres apart. Each row is a layer of atoms, seen from its edge. X-rays measure this distance."
     vi: "Lúc này các hàng cách nhau 192 picômét. Mỗi hàng là một lớp nguyên tử nhìn từ cạnh. Tia X đo khoảng cách này."

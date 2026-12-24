@@ -1,0 +1,44 @@
+# An ester from an acid and an alcohol with a strong acid as the helper. The acid takes a proton at its C=O. Ethanol comes in (move A). One
+# proton goes off the new oxygen atom and one goes on an OH group; the record has both in one drawing, with a second ethanol molecule between
+# them. Water leaves (move L), and the last proton comes off.
+# Evidence: a general article on the esterification of Fischer and Speier (refs/wikipediafischer2026.yaml), read; the numbers of the
+# atoms go through all states.
+id: ethanoic-acid-and-ethanol-with-acid
+name: ethanoic acid and ethanol with an acid as the helper
+states:
+  - smiles: "[CH3:1][C:2](=[O:3])[O:4][H:5].[H:6][O+:7]([H:8])[CH2:9][CH3:10]"
+    xy: {1: [0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [-0.866, -0.5], 5: [-0.866, -1.5], 6: [1.4, 1.35], 7: [2.4, 1.35], 8: [2.9, 2.1], 9: [2.9, 0.55], 10: [3.85, 0.55]}
+    arrows:
+      - {from: 3, to: 3-6}
+      - {from: 6-7, to: 7}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2](=[O+:3][H:6])[O:4][H:5].[O:7]([H:8])[CH2:9][CH3:10]"
+    xy: {1: [0.866, -0.5], 2: [0, 0], 3: [0, 1], 6: [0.866, 1.5], 4: [-0.866, -0.5], 5: [-0.866, -1.5], 7: [-1.75, 0.95], 8: [-1.85, 1.9], 9: [-2.7, 0.65], 10: [-3.5, 1.2]}
+    arrows:
+      - {from: 7, to: 7-2}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([O:3][H:6])([O+:7]([H:8])[CH2:9][CH3:10])[O:4][H:5].[O:11]([H:12])[CH2:13][CH3:14]"
+    xy: {1: [1, 0], 2: [0, 0], 3: [0, 1], 6: [0.866, 1.5], 7: [-1, 0], 8: [-1.5, -0.8], 9: [-1.5, 0.866], 10: [-2.5, 0.866], 4: [0, -1], 5: [0.866, -1.5], 11: [-2.3, -1.75], 12: [-1.3, -2.0], 13: [-3.15, -1.25], 14: [-4.0, -1.75]}
+    enters: [11, 12, 13, 14]
+    arrows:
+      - {from: 11, to: 11-8}
+      - {from: 7-8, to: 7}
+      - {from: 4, to: 4-12}
+      - {from: 11-12, to: 11}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([O:3][H:6])([O:7][CH2:9][CH3:10])[O+:4]([H:5])[H:12]"
+    xy: {1: [1, 0], 2: [0, 0], 3: [0, 1], 6: [0.866, 1.5], 7: [-1, 0], 9: [-1.5, 0.866], 10: [-2.5, 0.866], 4: [0, -1], 5: [0.866, -1.5], 12: [-0.866, -1.5]}
+    leaves: [11, 8, 13, 14]
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 2-4, to: 4}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2](=[O+:3][H:6])[O:7][CH2:9][CH3:10].[O:4]([H:5])[H:12]"
+    xy: {1: [0.866, -0.5], 2: [0, 0], 3: [0, 1], 6: [0.95, 1.35], 7: [-0.866, -0.5], 9: [-1.732, 0], 10: [-2.598, -0.5], 4: [2.35, 1.35], 5: [2.9, 0.6], 12: [2.9, 2.1]}
+    arrows:
+      - {from: 4, to: 4-6}
+      - {from: 3-6, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2](=[O:3])[O:7][CH2:9][CH3:10].[O+:4]([H:5])([H:6])[H:12]"
+    xy: {1: [0.866, -0.5], 2: [0, 0], 3: [0, 1], 7: [-0.866, -0.5], 9: [-1.732, 0], 10: [-2.598, -0.5], 4: [2.6, 0.5], 5: [3.1, -0.366], 6: [1.6, 0.5], 12: [3.1, 1.366]}

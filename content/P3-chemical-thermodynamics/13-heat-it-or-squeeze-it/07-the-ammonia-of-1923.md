@@ -62,7 +62,7 @@ Do your own work first.
 **Plot.** The ideal row walks by nine percent and crosses zero shortly before 100 atmospheres. The real row lies too high everywhere and walks by five.
 
 **Turn it round.** The mean of the four constants is $4.30 \times 10^{-5}$. The shift is
-$$ \delta = \frac{RT}{2}\ln\frac{4.90}{4.30} = \frac{6.013}{2} \times 0.130 = \qty{+0.39}{kJ/mol}, $$
+$$ \delta = \frac{RT}{2}\ln\frac{\qty{4.90}{}}{\qty{4.30}{}} = \frac{\qty{6.013}{}}{2} \times \qty{0.130}{} = \qty{+0.39}{kJ/mol}, $$
 and the heat of formation becomes −45.51 kJ/mol. The 2 stands there because the equation makes two molecules. All 28 points together gave −45.55 (@sec:sqz-turned).
 
 **What does not fit.** Look at your last column. The constants creep upwards, from 4.14 to 4.49. That is 8 percent, and the authors spoke of 3 at the most. For ideal gases it would be 20 percent, so $\phi$ has done most of the work, but not all of it. Is the rest a fault of the equation of Peng and Robinson? Of the analysis, at 10 atmospheres, where only one molecule in fifty is ammonia? This table cannot say. At other temperatures the creeping is smaller. We tell you so that you do not take the fit for more than it is.

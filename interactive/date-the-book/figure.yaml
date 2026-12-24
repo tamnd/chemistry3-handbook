@@ -1,0 +1,48 @@
+# F6, chapter 2. Five clues for the age of an invented book. Each clue leaves the years from `first` to `last`; together they leave the largest first year and
+# the smallest last year. The still picture is figs/F6/f6-02-date-the-book.py.
+inputs:
+  - key: clues
+    label: {en: "Number of clues that you use", vi: "Số manh mối bạn dùng"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: first
+    label: {en: "Not before the year", vi: "Không sớm hơn năm"}
+    digits: 0
+  - key: last
+    label: {en: "Not after the year", vi: "Không muộn hơn năm"}
+    digits: 0
+  - key: years
+    label: {en: "Years that are left", vi: "Số năm còn lại"}
+    digits: 0
+say:
+  none:
+    en: "No clue yet. The picture begins at 750 and ends at 1300 only because it has to end somewhere."
+    vi: "Chưa có manh mối nào. Hình bắt đầu ở 750 và kết thúc ở 1300 chỉ vì nó phải dừng ở đâu đó."
+  copy:
+    en: "A book is at least as old as its copy. This says nothing about how much older."
+    vi: "Một cuốn sách ít nhất cũng cũ bằng bản chép của nó. Điều này không cho biết nó cũ hơn bao nhiêu."
+  more:
+    en: "Each clue cuts off some years. None of them names the year."
+    vi: "Mỗi manh mối cắt bớt vài năm. Không manh mối nào nói đúng năm."
+  narrow:
+    en: "Four clues leave 65 years."
+    vi: "Bốn manh mối để lại 65 năm."
+  clash:
+    en: "The title page does not fit the other four. One of the five clues must be wrong. Which one would you give up?"
+    vi: "Trang bìa không khớp với bốn manh mối kia. Một trong năm manh mối phải sai. Bạn sẽ bỏ manh mối nào?"
+checks:
+  - in: {clues: 0}
+    out: {first: 750, last: 1300, years: 550, say: none}
+  - in: {clues: 1}
+    out: {first: 750, last: 1250, years: 500, say: copy}
+  - in: {clues: 2}
+    out: {first: 860, last: 1250, years: 390, say: more}
+  - in: {clues: 3}
+    out: {first: 860, last: 987, years: 127, say: more}
+  - in: {clues: 4}
+    out: {first: 860, last: 925, years: 65, say: narrow}
+  - in: {clues: 5}
+    out: {first: 860, last: 815, years: 0, say: clash}

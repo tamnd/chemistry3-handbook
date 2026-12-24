@@ -1,0 +1,11 @@
+key: wikipediakojibiose2026
+type: web
+title: "Kojibiose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Kojibiose"
+accessed: 2026-12-24
+open: true
+note: "A pair of glucose units that is present in honey."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."

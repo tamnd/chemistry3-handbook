@@ -63,7 +63,7 @@ chbFigure("residual-reader", (function () {
       f = plane(out, [42, 24, 440, 124], [0, 10, 20, 30, 40], [0, 50, 100], "", '<tspan class="it">c</tspan>', t);
       for (i = 0; s(i / 10) > 108; i++) {}                                         // the curve of order two starts above the picture
       out.push(f.curve(s, i / 10, v.T, "#B45309", 1.8));
-      g = plane(out, [42, 158, 440, 214], [0, 10, 20, 30, 40], [-14, 0, 14], '<tspan class="it">t</tspan> (min)', vi ? "phần còn lại" : "left over", t);
+      g = plane(out, [42, 158, 440, 214], [0, 10, 20, 30, 40], [-14, 0, 14], '<tspan class="it">t</tspan> (min)', vi ? "còn lại" : "left over", t);
       out.push(line("axis", 42, g.Y(0), 440, g.Y(0)));
       for (i = 0; i < X.length; i++) {
         if (i >= m.points) { out.push(open(f.X(X[i]), f.Y(Y[i]), 1.4, "#9CA3AF")); continue; }

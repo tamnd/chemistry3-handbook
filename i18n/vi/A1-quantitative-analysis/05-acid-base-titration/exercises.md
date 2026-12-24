@@ -52,14 +52,14 @@ Benzoic acid có $\mathrm{p}K_\mathrm{a} = 4{,}202$. Một cái bình chứa 20,
 ::: exercise exr:abt-find-the-lie {level=2 kind=data}
 @fig:abt-lie là một trang trong một cuốn sổ ghi chép. Ba lần chạy, và ba lần cùng một thể tích.
 
-1. Hãy tự tính các thể tích đã dùng từ các số đọc. Bạn thấy gì?
+1. Hãy tự tính các thể tích đã dùng từ các số chỉ. Bạn thấy gì?
 2. Người ấy có lẽ đã viết số nào trước, và sau đó đã xảy ra điều gì?
 3. Trung bình và độ lệch chuẩn trung thực là bao nhiêu?
 4. Người ấy nói: "Nhưng trung bình hầu như không đổi." Trang giấy đã mất cái gì?
 :::
 
 ::: figure fig:abt-lie {fig=a1-05-problem-lie-five width=1}
-Dành cho @exr:abt-find-the-lie. Một trang trong sổ ghi chép với các số đọc của burette. Các con số do chúng tôi đặt ra.
+Dành cho @exr:abt-find-the-lie. Một trang trong sổ ghi chép với các số chỉ của burette. Các con số do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:abt-unknown-acid {level=2 kind=data}

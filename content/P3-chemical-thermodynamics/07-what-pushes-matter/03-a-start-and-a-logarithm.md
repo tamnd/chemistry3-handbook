@@ -60,7 +60,7 @@ A wall that only oxygen can cross, between air and pure oxygen. When nothing cha
 The weather report gives a humidity of 50 percent at 25 °C. The system is a drop of water with the air of the room. Vapour crosses between the two, at 1 bar and 25 °C. How far below the drop does the water in the air lie?
 
 The humidity is a ratio. It compares the partial pressure of water in the air with the pressure in full air, which is 0.0317 bar at 25 °C. In full air nothing moves, so there the vapour has the $\mu$ of the liquid. Write @eq:pot-gas-in-mixture for the room and for full air, and subtract. The start $\mu^\circ$ and the pressure $p^\circ$ drop out:
-$$ \mu_\mathrm{air} - \mu_\mathrm{drop} = RT\ln\frac{p}{p_\mathrm{full}} = \qty{2.479}{kJ/mol} \times \ln 0.50 = \qty{-1.72}{kJ/mol}. $$
+$$ \mu_\mathrm{air} - \mu_\mathrm{drop} = RT\ln\frac{p}{p_\mathrm{full}} = \qty{2.479}{kJ/mol} \times \ln \qty{0.50}{} = \qty{-1.72}{kJ/mol}. $$
 The water in the air lies 1.72 kJ/mol lower, so the drop dries up. Notice what we did not need: the number 0.0317 itself.
 
 *Second way.* Volume P2 took the Gibbs energy of the reaction from liquid to vapour from a table, 8.56 kJ/mol, and added $RT\ln 0.016$ (@sec:far-towel). The result was −1.7 kJ/mol. The two ways agree, and they must, because the table and the full air describe the same balance.
@@ -82,9 +82,9 @@ Two gases in two rooms mix when you open the door. Nobody pushes them, and no he
 The system is 0.79 mol of nitrogen and 0.21 mol of oxygen, at first in two rooms, each at 1 bar and 25 °C. The wall between them is taken away. No matter crosses the outer border. How much does $G$ change?
 
 Before, each gas has the pressure $p^\circ$, and its $\mu$ is $\mu^\circ$. Afterwards the total pressure is still 1 bar, and the partial pressures are 0.79 and 0.21 bar. Use the plain sum, @eq:pot-sum, before and after:
-$$ \Delta G = 0.79\,(\mu_\mathrm{N} - \mu_\mathrm{N}^\circ) + 0.21\,(\mu_\mathrm{O} - \mu_\mathrm{O}^\circ) = RT\,(0.79\ln 0.79 + 0.21\ln 0.21). $$
+$$ \Delta G = \qty{0.79}{}\,(\mu_\mathrm{N} - \mu_\mathrm{N}^\circ) + \qty{0.21}{}\,(\mu_\mathrm{O} - \mu_\mathrm{O}^\circ) = RT\,(\qty{0.79}{}\ln \qty{0.79}{} + \qty{0.21}{}\ln \qty{0.21}{}). $$
 The bracket is $-0.186 - 0.328 = -0.514$, so for one mole of air
-$$ \Delta G = \qty{2.479}{kJ/mol} \times (-0.514) = \qty{-1.27}{kJ/mol}. $$
+$$ \Delta G = \qty{2.479}{kJ/mol} \times (\qty{-0.514}{}) = \qty{-1.27}{kJ/mol}. $$
 Both logarithms are negative, so this is negative for each ratio. Gases always mix. Turn the number around, and you have a bill: whoever has to have pure gases from one mole of air must pay at least 1.27 kJ of work.
 :::
 
@@ -126,7 +126,7 @@ So now @fig:pot-price-of-one-more has its reason. The price starts at minus infi
 Now the two cups of the opening page. One holds pure water, the other a saturated solution of salt, and both stand under one box at 25 °C. The substance to follow is water. There are three places for it: the first cup, the air of the box, the second cup.
 
 The first cup has a simple price. Pure water is our zero. For the second cup, let it stand under a box of its own first. The air there comes to a humidity of 75.3 percent, and then nothing changes any more. So the water in the solution has the $\mu$ of this air:
-$$ \mu_\mathrm{salt\ cup} - \mu_\mathrm{water\ cup} = \qty{2.479}{kJ/mol} \times \ln 0.753 = \qty{-0.70}{kJ/mol}. $$
+$$ \mu_\mathrm{salt\ cup} - \mu_\mathrm{water\ cup} = \qty{2.479}{kJ/mol} \times \ln \qty{0.753}{} = \qty{-0.70}{kJ/mol}. $$
 Water in salt water lies 0.70 kJ/mol lower than pure water. In the common box, water leaves the pure cup, since the air is not full, and it enters the salt cup, since for that cup the air is too full. The cups do not have to touch. The air is the door.
 
 So the answer is C, and the salt cup is the one that rises. When does it stop? The salt water gets thinner as it gains, and its $\mu$ climbs towards zero. It never arrives there while salt is in the cup. So the last drop of pure water goes too, if the box is tight and you have enough patience. How long that takes, the chemical potential does not say. @lab:pot-two-cups-one-box asks the cups themselves.

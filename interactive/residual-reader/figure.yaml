@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
   - key: T
-    label: {en: "Follow the run for (min)", vi: "Theo dõi lần đo trong (phút)"}
+    label: {en: "Follow the run for (min)", vi: "Theo dõi lần chạy trong (phút)"}
     min: 8
     max: 40
     step: 2
@@ -18,18 +18,18 @@ readout:
     label: {en: "Points", vi: "Số điểm"}
     digits: 0
   - key: s
-    label: {en: "Scatter that is left over", vi: "Độ tản còn lại"}
+    label: {en: "Scatter that is left over", vi: "Độ phân tán còn lại"}
     digits: 1
 say:
   hidden:
     en: "The law is wrong, but the run is too short to show it. What is left over, {s}, could be noise."
-    vi: "Định luật này sai, nhưng lần đo quá ngắn để lộ ra. Phần còn lại, {s}, có thể chỉ là nhiễu."
+    vi: "Định luật này sai, nhưng lần chạy quá ngắn để lộ ra điều đó. Những gì còn lại, {s}, có thể chỉ là nhiễu."
   pattern:
     en: "Now the signs come in long groups, and the scatter is {s}. The law does not fit."
-    vi: "Giờ các dấu đi thành nhóm dài, và độ tản là {s}. Định luật này không khớp."
+    vi: "Bây giờ các dấu đi thành nhóm dài, và độ phân tán là {s}. Định luật này không khớp."
   noise:
     en: "The scatter is {s}, close to the 1 that we put in. The signs show no pattern that lasts."
-    vi: "Độ tản là {s}, gần số 1 mà ta đã đưa vào. Các dấu không cho thấy quy luật nào bền."
+    vi: "Độ phân tán là {s}, gần số 1 mà chúng tôi đã đưa vào. Các dấu không cho thấy hoạ tiết nào kéo dài."
 # The scatters come from figs/P4/_p4_03.py, which does the same search with numpy.
 checks:
   - in: {"n": 2, T: 40}
