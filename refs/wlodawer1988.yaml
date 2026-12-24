@@ -1,0 +1,16 @@
+key: wlodawer1988
+type: article
+authors: [Alexander Wlodawer, L. Anders Svensson, Lennart Sjölin, Gary L. Gilliland]
+title: "Structure of phosphate-free ribonuclease A refined at 1.26 Å"
+journal: "Biochemistry"
+volume: "27"
+number: "8"
+year: 1988
+pages: "2705-2717"
+doi: "10.1021/bi00408a010"
+url: https://doi.org/10.1021/bi00408a010
+accessed: 2026-12-24
+open: false
+note: "The entry 7RSA of the Protein Data Bank was read, and not the paper. The data of the archive are free (CC0 1.0)."
+uses:
+  B1/05: "All places and distances in ribonuclease are computed from this entry."
