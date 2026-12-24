@@ -23,7 +23,14 @@ uses:
   P3/12: "The Gibbs energies of water vapour and liquid water, for the humidity over copper sulfate."
   P4/04: "The heats and the entropies of I2 and of I, for the constant of the splitting of iodine near 700 K."
   P7/02: "The Gibbs energies of ten couples, for the lab with the two rulers."
+  P7/04: "The Gibbs energy of water, for the 1.23 V at which it could split."
+  P7/05: "The Gibbs energies behind the rungs of silver with its salts, and of copper and zinc."
+  P7/06: "Heats, Gibbs energies, entropies and heat capacities of the partners in four cells."
   S14/01: The heat of formation of methane, for the price of the bond C-H.
   S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."
   P6/03: "The heat capacity of oxygen at 25 degrees, 7.016 cal/(mol K)."
+<<<<<<< HEAD
   P6/08: "The heat capacities of silver chloride, calcium fluoride and magnesium oxide at 25 °C."
+=======
+  P7/14: "The Gibbs energy of the hydrogen atom, and the potentials of the couples on the two scales."
+>>>>>>> p6-c07

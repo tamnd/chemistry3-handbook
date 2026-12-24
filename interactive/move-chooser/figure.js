@@ -4,7 +4,7 @@
 chbFigure("move-chooser", (function () {
   var W = 420, H = 262, ROW = [74, 196];
   var INK = { A: "#1D4ED8", L: "#B45309", H: "#86198F", E: "#4D7C0F" }, ARROW = "#0F6868", RED = "#C30503";
-  var WORDS = { A: ["add", "cộng vào"], L: ["leave", "rời đi"], H: ["take the proton", "lấy proton"], E: ["the enolate attacks", "enolate tấn công"] };
+  var WORDS = { A: ["add", "cộng"], L: ["leave", "rời đi"], H: ["take the proton", "lấy proton"], E: ["the enolate attacks", "enolate tấn công"] };
   var FOUR = [
     { letter: "A", before: 3, after: 4,
       first: { line: [[139.8, -28.3, 155.2, -21.6], [199.6, 25.1, 230, 7.5], [233, 7.5, 233, -21.6], [227, 7.5, 227, -21.6], [230, 7.5, 254.1, 21.5], [266.8, 21.5, 290.9, 7.5]],

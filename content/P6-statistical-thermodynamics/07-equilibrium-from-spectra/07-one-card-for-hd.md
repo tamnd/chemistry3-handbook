@@ -13,7 +13,7 @@ You need one sheet of paper, a pencil and a calculator with the key $\mathrm{e}^
 ::: safety {}
 
 - **Paper edges cut.** Lift the sheet at a corner, and do not run a finger along the edge.
-- **The pencil:** put it down when you stand up. Do not carry it in the mouth. Keep it away from small children.
+- **The pencil:** put it down when you stand up. Do not carry it in the mouth. Keep it away from small children. No small child is at the table while you work.
 - **The floor:** a sheet on a smooth floor is slippery. Pick it up at once.
 - **Eyes:** safety glasses are not needed here. Sit in good light.
 - **Throw away:** the sheet goes to the waste paper, or into this book.

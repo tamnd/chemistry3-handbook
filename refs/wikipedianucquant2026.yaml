@@ -1,0 +1,11 @@
+key: wikipedianucquant2026
+type: web
+title: "Quantification of nucleic acids"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Quantification_of_nucleic_acids"
+accessed: 2026-12-24
+open: true
+note: "Read for the amount that goes with an absorbance of 1 at 260 nm: 50 micrograms in a millilitre for a double chain."
+uses:
+  B1/12: "A problem on light and amount."

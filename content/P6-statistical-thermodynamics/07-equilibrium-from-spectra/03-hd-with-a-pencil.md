@@ -32,7 +32,7 @@ $$ \mathrm{e}^{-655/(8.3145\times298.15)} = 0.768. $$ {#eq:keq-floor-hd}
 The step from floor to floor, drawn large. Two molecules of $\ce{HD}$ stand 54.8 cm⁻¹ higher than one $\ce{H2}$ and one $\ce{D2}$.
 :::
 
-655 J/mol is not much. It is a six-hundredth part of the energy that breaks the bond. Yet it takes nearly a quarter of $K$ away. All this comes from the fact that no bond can ever be still. Without the zero-point energy the gas would have the $K$ of the cards already at room temperature.
+655 J/mol is not much. It is a six-hundredth part of the energy that breaks the bond. Yet it takes nearly a quarter of $K$ away. All this comes from the fact that no bond can ever be still. Without the zero-point energy $K$ would be 4.25 at room temperature, a little above the 4 of the cards.
 
 ## Turning: three sums {#sec:keq-turning}
 

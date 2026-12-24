@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-08-one-and-two-halves from figs/F5/f5-08-choose.py, function halves; fig:mny-halves -->
-<metadata id="m3-figure">{"name": "f5-08-one-and-two-halves", "source": "figs/F5/f5-08-choose.py", "function": "halves", "labels": ["fig:mny-halves"], "sha256": "6e970cbfeeaaf17445a8b17cb665723537034930e7d22eac76ed7275bc155466", "kind": "drawing", "alt": "A decay from 1 over a time with kh equal to 1.2. One long step lands at 0.455, two half steps land at 0.391. An open ring at 0.327, as far again below, is close to the right value 0.301."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-one-and-two-halves", "source": "figs/F5/f5-08-choose.py", "function": "halves", "labels": ["fig:mny-halves"], "sha256": "403dc50c54536275bb8d8340bc37b4fb83419c1efb8e8b9c8cdb0238290ee182", "kind": "drawing", "alt": "A decay from 1 over a time with kh equal to 1.2. One long step lands at 0.455, two half steps land at 0.391. An open ring at 0.327, as far again below, is close to the right value 0.301."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

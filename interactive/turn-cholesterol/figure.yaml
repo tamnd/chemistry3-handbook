@@ -29,10 +29,10 @@ say:
     vi: "Nhìn gần như từ trên xuống. Thấy được bốn vòng nằm cạnh nhau."
   side:
     en: "From the side. The rings are a wavy band, and it is hard to count them. The two lists are the same."
-    vi: "Nhìn từ bên cạnh. Các vòng thành một dải gợn sóng và khó đếm. Hai danh sách vẫn như cũ."
+    vi: "Nhìn từ bên cạnh. Các vòng thành một dải gợn sóng và khó đếm. Hai danh sách thì vẫn thế."
   between:
     en: "Another view of the same two lists. 31 bonds minus 28 atoms plus 1 is 4."
-    vi: "Một góc nhìn khác của cùng hai danh sách. 31 liên kết trừ 28 nguyên tử cộng 1 bằng 4."
+    vi: "Vẫn hai danh sách ấy, nhìn từ một góc khác. 31 liên kết trừ 28 nguyên tử cộng 1 bằng 4."
 # The heights were computed once more with a small Python program from the same places: the largest y after the turn minus the
 # smallest, from middle to middle of the atoms. The view is from above when the normal of the paper is at most 25 degrees from
 # the eye, and from the side when it is at least 65 degrees away; its cosine is cos(turn) cos(tilt).

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure f5-08-tanks-and-pipes from figs/F5/f5-08-list.py, function tanks; fig:mny-tanks -->
-<metadata id="m3-figure">{"name": "f5-08-tanks-and-pipes", "source": "figs/F5/f5-08-list.py", "function": "tanks", "labels": ["fig:mny-tanks"], "sha256": "02fd690cf742bde01832337c3569464834523b6d45e7da7f25a2733774e22bc0", "kind": "drawing", "alt": "Three tanks A, B and C. A pipe with a pump leads from A to B, one from B to C and one from B back to A. The numbers at the pumps are 0.036, 0.012 and 0.020. Tank B is so small that it is almost a point."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-tanks-and-pipes", "source": "figs/F5/f5-08-list.py", "function": "tanks", "labels": ["fig:mny-tanks"], "sha256": "c8e80add69e5fa528d1b2f5394b678636396e5288be4c4d0859df1ff4a4804c3", "kind": "drawing", "alt": "Three tanks A, B and C. A pipe with a pump leads from A to B, one from B to C and one from B back to A. The numbers at the pumps are 0.036, 0.012 and 0.020. Tank B is so small that it is almost a point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

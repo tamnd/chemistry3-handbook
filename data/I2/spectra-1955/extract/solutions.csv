@@ -1,0 +1,4 @@
+solution,ion,mol_per_litre,thickness_cm,temperature_C
+copper,copper(II) with water,0.0799,1,25
+cobalt,cobalt(II) with water,0.0366,1,25
+chromate,chromate,0.000206,1,25

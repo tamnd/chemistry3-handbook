@@ -10,3 +10,5 @@ pages: "3073-3076"
 doi: 10.1073/pnas.72.8.3073
 open: true
 note: "Aspirin puts its acetyl group on one protein, the enzyme that makes prostaglandins. We read the abstract only."
+uses:
+  O2/14: "The mark of radioactive aspirin."

@@ -43,7 +43,7 @@ The parts of $K$ for hydrogen iodide at 427 °C, as steps on a line of factors. 
 
 One word on the $\ce{I2}$. It has a great many open turns, because it is heavy and long. That is why the starting side is not poor, although the masses speak for HI. A heavy molecule has many states wherever it is.
 
-## Where are the five percent? {#sec:keq-hand-or-full}
+## Where does the gap come from? {#sec:keq-hand-or-full}
 
 The short formula for $\ce{H2}$ is the weak one. Its steps are 171 K and more, and at 700 K that is not small. The sum over all levels with the weights 1/4 and 3/4 gives 4.27 and not 4.10. This one step brings 57 down to 54.7. With the small corrections for bonds that stretch and are no springs we get 54.4. That is 3 % above the measured number.
 
@@ -69,7 +69,7 @@ Table: Seven of the eleven temperatures. Measured: from the shares in [@bodenste
 All eleven constants of 1899 and our two computed lines.
 :::
 
-The full sums stay within 10 % at all temperatures, and within 4 % between 302 and 443 °C. At both ends the measured numbers are lower than ours by 7 to 10 %. A fault of the floor cannot do this. It would move the cold end up and the hot end down, or the other way round. So the ends have to do with something else. For the coldest bulbs Bodenstein himself had doubts about the temperature and about the iodine (@lab:ste-the-iodide-of-1899). For the hottest ones we do not know.
+The full sums stay within 10 % at all temperatures, and within 4 % between 302 and 443 °C. At both ends the measured numbers are lower than ours by 7 to 10 %. A fault of the floor cannot do this. It moves all points to the same side, the cold ones a little more than the hot ones. Here both ends miss, and the middle does not. So the ends have to do with something else. For the coldest bulbs Bodenstein himself had doubts about the temperature and about the iodine (@lab:ste-the-iodide-of-1899). For the hottest ones we do not know.
 
 ## An honest word about the floor {#sec:keq-hi-honest}
 
