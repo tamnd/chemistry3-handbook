@@ -20,7 +20,7 @@ Chapter 6 asks how the electrons sit when the gap is large or small, and why cob
 
 ## Other books
 
-The LibreTexts page on crystal field theory has most of our gaps [@libretextscrystalfield2022]. A second page has spectra of nickel and chromium complexes, band by band [@libretextslancashire2023], and a third explains the two rules and gives the usual strengths [@haas2025]. The *Mineral Spectroscopy Server* of George Rossman holds measured spectra of hundreds of stones, as pictures and as numbers [@rossman2025]. If you like one page of this chapter, spend an evening there. For ruby and emerald the paper of 2008 can be read freely, and its first pages do not need more than this chapter [@garcialastra2008].
+The LibreTexts page on crystal field theory has most of our gaps [@libretextscrystalfield2022]. A second page has spectra of nickel and chromium complexes, band by band [@libretextslancashire2023], and a third explains the two rules and gives the usual strengths [@haas2025]. The *Mineral Spectroscopy Server* of George Rossman holds measured spectra of hundreds of stones, as pictures and as numbers [@rossman2025]. If you like one page of this chapter, spend an evening there. For ruby and emerald the paper of 2008 can be read freely, and its first pages do not need more than this chapter [@garcialastra2008]. We found this paper through a search on a host that is closed to programs, and we read it on arxiv.org, which is open.
 
 ## Talk about it
 
