@@ -34,7 +34,7 @@ def tries(c):
     for s in ("F", "Cl"):
         p, _ = _spot(where[s], *view)
         c.circle(p, 0.44, color=RED, width=1.6, dash="dashed")
-        way = np.array(p) - np.array(view[3])
+        way = np.array((0.7, 0.7)) if s == "F" else np.array(p) - np.array(view[3])            # the letter F stands free of bromine
         q = np.array(p) + 0.72 * way / np.linalg.norm(way)
         more.append((9, lambda q=q, s=s: elements.atom(c, tuple(q), s, 0.2)))
     shown(c, (mol, over), view, more)
