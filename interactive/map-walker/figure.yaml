@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 4
   - key: p
-    label: {en: "Partner: 1 good nucleophile and weak base, 2 the solvent only, 3 strong base (ethoxide)", vi: "Đối tác: 1 nucleophile tốt và base yếu, 2 chỉ có dung môi, 3 base mạnh (ethoxide)"}
+    label: {en: "Partner: 1 good nucleophile and weak base, 2 the solvent only, 3 strong base (ethoxide)", vi: "Bạn phản ứng: 1 nucleophile tốt và base yếu, 2 chỉ có dung môi, 3 base mạnh (ethoxide)"}
     unit: ""
     min: 1
     max: 3
@@ -26,25 +26,25 @@ readout:
     unit: ""
     digits: 0
   - key: open
-    label: {en: "Ways that are open", vi: "Số đường đang mở"}
+    label: {en: "Ways that are open", vi: "Số lối đang mở"}
     unit: ""
     digits: 0
 say:
   none:
     en: "No carbon atom stands beside the one with bromine. So no alkene can form, with any partner."
-    vi: "Không có nguyên tử carbon nào bên cạnh nguyên tử C mang bromine. Vì vậy không thể tạo alkene, với bất kì đối tác nào."
+    vi: "Không có nguyên tử carbon nào bên cạnh nguyên tử C mang bromine. Vì vậy không thể tạo alkene, với bất kì bạn phản ứng nào."
   measured:
     en: "Of 100 molecules, {x} become an alkene. This was measured at {t} °C. Change one thing, foretell the bar, and then look."
-    vi: "Trong 100 phân tử, {x} phân tử thành alkene. Số này đo ở {t} °C. Hãy đổi một yếu tố, dự đoán thanh màu, rồi nhìn."
+    vi: "Trong 100 phân tử, {x} phân tử thành alkene. Số này đo ở {t} °C. Hãy thay đổi một điều, đoán trước thanh màu, rồi nhìn."
   exchange:
     en: "We found no number for this field that we could check. A weak base takes few protons, and the way to carbon is open. So expect mostly exchange, and say that it is a guess with a reason."
-    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Base yếu lấy ít proton, còn đường tới carbon đang mở. Vậy hãy dự đoán chủ yếu là phản ứng thế, và nói rõ đó là dự đoán có lí do."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Base yếu lấy ít proton, còn lối tới carbon đang mở. Vậy hãy chờ đợi chủ yếu là trao đổi, và nói rõ đó là phỏng đoán có lí do."
   cation:
     en: "We found no number for this field that we could check. The way from behind is closed, so the cation decides: some exchange and some alkene."
-    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Đường từ phía sau đã đóng, nên cation quyết định: một phần thế và một phần alkene."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Lối từ phía sau đã đóng, nên cation quyết định: một phần trao đổi và một phần alkene."
   slow:
     en: "We found no number for this field that we could check. The partner is weak and a cation is too costly here. So every way is slow."
-    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Đối tác yếu và cation ở đây quá tốn năng lượng. Vì vậy mọi đường đều chậm."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Bạn phản ứng yếu, còn cation ở đây quá đắt. Vì vậy mọi lối đều chậm."
 # Shares from the tables of 1948; carbon groups, hydrogen atoms and ways counted by hand from the formulas.
 checks:
   - in: {b: 4, p: 3}

@@ -1,7 +1,7 @@
 ---
 title: Ai đã từng nhìn thấy nguyên tử?
 source: content/P1-general-chemistry-the-structure-of-matter/01-who-has-seen-an-atom/index.md
-source_hash: 6ae6cf69
+source_hash: 58397b2b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,10 +43,10 @@ Các nhà hoá học nhảy qua nhảy lại giữa ba cách nhìn suốt ngày 
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Một khối kim loại có ba cạnh 2 cm, 3 cm và 5 cm, nặng 81 g. Khối lượng riêng của nó là bao nhiêu? Khối lượng riêng nằm ở tập S15.
-2. Trong các chất sau, chất nào là đơn chất, chất nào là hợp chất: oxygen, nước, đồng (copper), copper oxide (đồng oxit) màu đen? Hai từ này nằm ở tập S13.
+1. Một khối kim loại có ba cạnh 2 cm, 3 cm và 5 cm, nặng 81 g. Khối lượng riêng của nó là bao nhiêu? Khối lượng riêng nằm ở tập physics3:S9.
+2. Trong các chất sau, chất nào là đơn chất, chất nào là hợp chất: oxygen, nước, đồng (copper), copper oxide (đồng oxit) màu đen? Hai từ này nằm ở tập S8.
 3. Viết 0,39 mm ra mét, dùng luỹ thừa của mười, rồi ra micrômét (µm).
-4. $\ln\frac{50}{100}$ bằng bao nhiêu? Còn $\ln\frac{25}{100}$? Logarit nằm ở tập S18.
+4. $\ln\frac{50}{100}$ bằng bao nhiêu? Còn $\ln\frac{25}{100}$? Logarit nằm ở tập math3:S18.
 5. Một đường thẳng đi qua hai điểm (0; 4) và (10; 1). Độ dốc của nó là bao nhiêu?
 
 Đáp án là 2,7 g/cm³; oxygen và đồng là đơn chất, nước và copper oxide là hợp chất; $3{,}9\times10^{-4}$ m và 390 µm; $-0{,}69$ và $-1{,}39$; $-0{,}3$.

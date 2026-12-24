@@ -10,8 +10,8 @@ from chb.figlib import FULL, figure
         alt="A map. From the start one arrow, atom economy, goes to the promise, and another goes to what has to leave, such as a gas. From the promise one arrow, yield, goes to what is made, on the scale. Another goes to the rest: on the things, in the water, not reacted, something else.")
 def f(c):
     page(c, FULL, 1.95)
-    ideas(c, {"start": (1.5, 2.5, 2.4, 1.3, ["the start:", "all reagents"], GREY), "promise": (6.2, 3.7, 2.7, 1.3, ["the promise:", "theoretical yield"], MARK),
+    ideas(c, {"start": (1.5, 2.5, 2.4, 1.3, ["the start:", "all reagents"], GREY), "promise": (6.2, 3.7, 3.0, 1.3, ["the promise:", "theoretical yield"], MARK),
               "leaves": (6.2, 1.2, 2.7, 1.3, ["has to leave,", "such as a gas"], OTHER), "made": (11.5, 3.95, 3.1, 1.2, ["made:", "on the scale"], MADE),
               "rest": (11.5, 1.45, 3.4, 2.1, ["the rest:", "on the things, in the", "water, not reacted,", "something else"], GREY)},
           [("start", "promise"), ("start", "leaves"), ("promise", "made", "yield", 1), ("promise", "rest")])
-    c.text((3.45, 3.6), "atom economy", color="mutedtext")
+    c.text((2.7, 3.75), "atom economy", color="mutedtext")

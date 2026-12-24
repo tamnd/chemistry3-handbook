@@ -1,7 +1,7 @@
 ---
 title: Đếm bằng cân
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/index.md
-source_hash: 9233f97b
+source_hash: 9f5d69a2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -39,10 +39,10 @@ Sau chương này bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Một túi có 12 viên bi giống nhau, nặng 60 g không tính vải. Mỗi viên bi nặng bao nhiêu? Túi 200 g thì có bao nhiêu viên?
-2. Viết 0,000 25 và 3 400 000 bằng luỹ thừa của mười. Tập S15 của bộ sách phổ thông có phần này.
+2. Viết 0,000 25 và 3 400 000 bằng luỹ thừa của mười. Tập math3:S15 có phần này.
 3. Tính $(6\times10^{23}) \times (2\times10^{-2})$ và $(6\times10^{23}) / (3\times10^{22})$.
 4. Một nguyên tử carbon có khối lượng trung bình 12,011 u, một nguyên tử oxygen 15,999 u. Khối lượng của một phân tử $\ce{CO2}$ là bao nhiêu u? Bảng nguyên tử khối có trong @sec:p1-tables.
-5. Một dòng điện \qty{0.5}{A} chạy trong \qty{20}{s}. Bao nhiêu điện tích đã đi qua? Dòng điện có trong tập S18.
+5. Một dòng điện \qty{0.5}{A} chạy trong \qty{20}{s}. Bao nhiêu điện tích đã đi qua? Dòng điện có trong tập physics3:S11.
 
 Đáp án: 5 g và 40 viên; $2{,}5\times10^{-4}$ và $3{,}4\times10^{6}$; $1{,}2\times10^{22}$ và 20; 44,009 u; \qty{10}{C}.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="194.47pt" viewBox="0 0 301.76 194.47">
 <!-- figure a1-09-crystal-with-guest from figs/A1/a1-09-crystal-with-guest.py, function block; fig:grv-crystal-guest -->
-<metadata id="m3-figure">{"name": "a1-09-crystal-with-guest", "source": "figs/A1/a1-09-crystal-with-guest.py", "function": "block", "labels": ["fig:grv-crystal-guest"], "sha256": "4b44fb101537953594fbb72c07c9441c979a9ab09330351f2064fb3332756a00", "kind": "molecule-3d", "alt": "A block of balls in space. Small orange silver ions and large blue chloride ions take turns in all three directions. In the front layer one blue ball is replaced by a slightly larger violet one, a bromide ion."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-crystal-with-guest", "source": "figs/A1/a1-09-crystal-with-guest.py", "function": "block", "labels": ["fig:grv-crystal-guest"], "sha256": "82d75d673522fe57378c0fa4af986bc35c1abcf5ae1e80665fb34961599d0384", "kind": "molecule-3d", "alt": "A block of balls in space. Small orange silver ions and large blue chloride ions take turns in all three directions. In the front layer one blue ball is replaced by a slightly larger violet one, a bromide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

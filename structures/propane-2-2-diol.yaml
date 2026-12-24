@@ -1,0 +1,13 @@
+id: propane-2-2-diol
+name: propane-2,2-diol, the hydrate of acetone
+formula: C3H8O2
+charge: 0
+smiles: "CC(C)(O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, 0.5]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]

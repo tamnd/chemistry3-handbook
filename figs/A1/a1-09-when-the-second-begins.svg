@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-09-when-the-second-begins from figs/A1/a1-09-when-the-second-begins.py, function second; fig:grv-second-begins -->
-<metadata id="m3-figure">{"name": "a1-09-when-the-second-begins", "source": "figs/A1/a1-09-when-the-second-begins.py", "function": "second", "labels": ["fig:grv-second-begins"], "sha256": "1b0ca367043b21eeee0b3a2e8e246918e8003d113d7ead70a2120975a1b99617", "kind": "particles", "alt": "Two pictures of the same water. First: a crystal of silver iodide with 12 pairs, 3 iodide ions and 12 chloride ions in the water. Then: the crystal has 15 pairs, no iodide ion is in the water, and next to it stands a tiny crystal of silver chloride with 2 pairs; 10 chloride ions swim."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-when-the-second-begins", "source": "figs/A1/a1-09-when-the-second-begins.py", "function": "second", "labels": ["fig:grv-second-begins"], "sha256": "6c82aa3546909d4b70eea92e5d1883ae739d344c0429bd4824db031844c18119", "kind": "particles", "alt": "Two pictures of the same water. First: a crystal of silver iodide with 12 pairs, 3 iodide ions and 12 chloride ions in the water. Then: the crystal has 15 pairs, no iodide ion is in the water, and next to it stands a tiny crystal of silver chloride with 2 pairs; 10 chloride ions swim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+"run": "lần làm"
+"start, mL": "lúc đầu, mL"
+"end, mL": "lúc cuối, mL"
+"volume, mL": "thể tích, mL"
+"A table with the columns run, start, end and volume, all in mL. Run 1: 0.10 and 21.00. Run 2: 21.00 and 41.85. Run 3: 0.05 and 20.90. Run 4: 0.40 and 21.20. Run 5: 21.20 and 42.15. The column for the volume is empty.": "Một bảng có các cột lần làm, lúc đầu, lúc cuối và thể tích, tính bằng mL. Lần 1: 0,10 và 21,00. Lần 2: 21,00 và 41,85. Lần 3: 0,05 và 20,90. Lần 4: 0,40 và 21,20. Lần 5: 21,20 và 42,15. Cột thể tích để trống."

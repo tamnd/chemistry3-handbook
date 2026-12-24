@@ -1,0 +1,34 @@
+complex,gap_per_cm,how,source
+[Ti(H2O)6]3+,20300,table of gaps,libretextscrystalfield2022
+[V(H2O)6]3+,18900,table of gaps,libretextscrystalfield2022
+[V(H2O)6]2+,12600,table of gaps,libretextscrystalfield2022
+[CrCl6]3-,13000,table of gaps,libretextscrystalfield2022
+[CrF6]3-,16050,first band,libretextslancashire2023
+emerald,16260,first band,libretextslancashire2023
+[Cr(H2O)6]3+,17400,table of gaps,libretextscrystalfield2022
+[Cr(C2O4)3]3-,17544,first band,libretextslancashire2023
+[Cr(NH3)6]3+,21500,table of gaps,libretextscrystalfield2022
+[Cr(en)3]3+,21600,first band,libretextslancashire2023
+[Cr(CN)6]3-,26600,table of gaps,libretextscrystalfield2022
+Cr(CO)6,34150,table of gaps,libretextscrystalfield2022
+[Cr(H2O)6]2+,13900,table of gaps,libretextscrystalfield2022
+[Mn(H2O)6]2+,8500,table of gaps,libretextscrystalfield2022
+[Mn(H2O)6]3+,21000,table of gaps,libretextscrystalfield2022
+[Fe(H2O)6]2+,10400,table of gaps,libretextscrystalfield2022
+[Fe(CN)6]4-,32800,table of gaps,libretextscrystalfield2022
+[Fe(H2O)6]3+,14300,table of gaps,libretextscrystalfield2022
+[Fe(CN)6]3-,35000,table of gaps,libretextscrystalfield2022
+[Co(H2O)6]2+,9300,table of gaps,libretextscrystalfield2022
+[CoF6]3-,13000,table of gaps,libretextscrystalfield2022
+[Co(NH3)6]3+,22900,table of gaps,libretextscrystalfield2022
+[Co(CN)6]3-,34800,table of gaps,libretextscrystalfield2022
+[Ni(H2O)6]2+,8500,table of gaps,libretextscrystalfield2022
+[Ni(NH3)6]2+,10750,first band,libretextslancashire2023
+[Ni(en)3]2+,11200,first band,libretextslancashire2023
+[Cu(H2O)6]2+,12400,first band,raiguel2026
+[Rh(NH3)6]3+,34000,table of gaps,libretextscrystalfield2022
+[Ir(NH3)6]3+,41000,table of gaps,libretextscrystalfield2022
+VCl4,9010,table of gaps,libretextscrystalfield2022
+[CoCl4]2-,3300,table of gaps,libretextscrystalfield2022
+[CoBr4]2-,2900,table of gaps,libretextscrystalfield2022
+[CoI4]2-,2700,table of gaps,libretextscrystalfield2022

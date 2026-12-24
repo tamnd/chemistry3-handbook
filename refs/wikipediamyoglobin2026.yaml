@@ -1,0 +1,11 @@
+key: wikipediamyoglobin2026
+type: web
+title: "Myoglobin"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Myoglobin"
+accessed: 2026-12-24
+open: true
+note: "A single chain with one haem, the store of oxygen in muscle."
+uses:
+  B1/06: "The carrier with one seat."

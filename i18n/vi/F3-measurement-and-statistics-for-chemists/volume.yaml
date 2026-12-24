@@ -1,0 +1,33 @@
+code: F3
+title: Đo lường và thống kê cho nhà hoá học
+description: >-
+  Bạn cân cùng một đồng xu hai lần và được hai con số. Số nào đúng, và số kia sai bao nhiêu? Tập này nói về vài chữ đứng sau một con số, "xê xích chừng này", và về nguồn gốc của chúng. Bạn học cách nhìn độ phân tán của chính các số đọc của mình, tìm một sai số mà đo lại bao nhiêu lần cũng không để lộ, và viết những điều mình không biết thành một danh sách có con số. Bạn cũng nói được khi nào hai kết quả khác nhau, và khi nào không ai nói được. Đến cuối sách, bạn đo khối lượng riêng của nước trong nhà bếp và nói mình tin nó đến đâu. Rồi bạn theo một chênh lệch nửa phần trăm giữa hai loại nitơ, cho đến khi nó hoá ra là một nguyên tố mới.
+slug: measurement-and-statistics-for-chemists
+level: undergraduate
+year: 1
+budget: 698
+prerequisites: [S23]
+math3: [P1]
+phys3: [F2]
+cas: [79, 80]
+units: SI
+lean_lib: F3
+status: draft                    # not every chapter is complete; remove this line for the release
+chapters:
+  - 01-what-is-a-measurement
+  - 02-the-units-of-chemistry
+  - 03-scatter
+  - 04-trueness-and-precision
+  - 05-the-budget
+  - 06-combining
+  - 07-reporting
+  - 08-comparing-two-means
+  - 09-a-line-through-points
+  - 10-outliers
+  - 11-many-laboratories
+  - 12-atomic-weights
+  - 13-the-constants
+source: content/F3-measurement-and-statistics-for-chemists/volume.yaml
+source_hash: b50259de
+translator: agent:vi-2026-12
+reviewed_by: ""

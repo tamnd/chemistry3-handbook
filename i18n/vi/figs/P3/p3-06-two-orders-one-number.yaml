@@ -1,0 +1,8 @@
+"east": "đông"
+"north": "bắc"
+"climb to the east,": "lên về phía đông,"
+"behind minus in front": "sau trừ trước"
+"climb to the north,": "lên về phía bắc,"
+"right minus left": "phải trừ trái"
+"both are": "cả hai là"
+"Left: a tile on a hill, seen from the side, with four poles. Their heights are 10 and 13 in front and 14 and 19 behind. The front edge climbs by 3 and the back edge by 5. The left edge climbs by 4 and the right edge by 6. Right: 5 minus 3 is 2, and 6 minus 4 is 2.": "Bên trái: một ô nhỏ trên quả đồi nhìn từ bên cạnh, với bốn cái cọc. Độ cao của chúng là 10 và 13 ở phía trước, 14 và 19 ở phía sau. Cạnh trước lên 3 và cạnh sau lên 5. Cạnh trái lên 4 và cạnh phải lên 6. Bên phải: 5 trừ 3 là 2, và 6 trừ 4 là 2."

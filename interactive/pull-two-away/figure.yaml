@@ -1,0 +1,53 @@
+# I2, chapter 4. Six charges round nickel(II); the two on the z axis go away together, up to three times the distance of the other four. Energies in gaps of
+# the octahedron, computed for point charges: with s = 1/distance and t = 2.5421 (Slater's 3d function of nickel at 205.3 pm, no measured number)
+#   x2-y2:  0.5429 + 0.5714 t + 0.0571 s^5 - 0.5714 t s^3        xy: 1 less
+#   z2:     0.2571 - 0.5714 t + 0.3429 s^5 + 0.5714 t s^3        xz, yz: -0.1714 - 0.2857 t - 0.2286 s^5 + 0.2857 t s^3
+# The same numbers come from the angular integrals in figs/I2/_i2_04.py. By hand for s = 1: 0.6, -0.4, 0.6, -0.4.
+inputs:
+  - key: far
+    label: {en: "Distance of the two charges (1 = like the other four)", vi: "Khoảng cách của hai điện tích (1 = như bốn điện tích kia)"}
+    min: 1
+    max: 3
+    step: 0.05
+    start: 1
+readout:
+  - key: a
+    label: {en: "x² − y²", vi: "x² − y²"}
+    unit: ""
+    digits: 2
+  - key: b
+    label: {en: "xy", vi: "xy"}
+    unit: ""
+    digits: 2
+  - key: c
+    label: {en: "z²", vi: "z²"}
+    unit: ""
+    digits: 2
+  - key: d
+    label: {en: "xz and yz", vi: "xz và yz"}
+    unit: ""
+    digits: 2
+say:
+  six:
+    en: "Six equal charges: two levels above, three below."
+    vi: "Sáu điện tích như nhau: hai mức ở trên, ba mức ở dưới."
+  parts:
+    en: "Each shelf breaks up. What has z in its name goes down, and what lies in the plane goes up. The sum stays zero."
+    vi: "Mỗi nhóm mức tách ra. Những orbital có z trong tên đi xuống, những orbital nằm trong mặt phẳng đi lên. Tổng vẫn bằng không."
+  crossed:
+    en: "Now xy stands above z². The highest gap has not changed at all: it is still exactly one gap of the octahedron."
+    vi: "Bây giờ xy đã ở trên z². Khoảng cách giữa hai mức cao nhất vẫn bằng đúng một độ tách của bát diện."
+  flat:
+    en: "Almost a square. With this cloud z² lies lowest, but the order of the lower ones depends on the metal."
+    vi: "Gần như là hình vuông. Với đám mây này z² nằm thấp nhất, nhưng thứ tự của các mức thấp phụ thuộc vào kim loại."
+checks:
+  - in: {far: 1}
+    out: {a: 0.6, b: -0.4, c: 0.6, d: -0.4, say: six}
+  - in: {far: 1.05}
+    out: {say: parts}
+  - in: {far: 1.25}
+    out: {a: 1.27, b: 0.27, c: -0.34, d: -0.6, say: crossed}
+  - in: {far: 2}
+    out: {a: 1.82, b: 0.82, c: -1, d: -0.81, say: flat}
+  - in: {far: 3}
+    out: {a: 1.94, b: 0.94, c: -1.14, d: -0.87, say: flat}

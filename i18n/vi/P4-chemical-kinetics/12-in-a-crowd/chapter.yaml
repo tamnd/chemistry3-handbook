@@ -1,0 +1,10 @@
+title: Giữa đám đông
+budget: 44
+concepts: [cage-effect, diffusion-controlled-reaction, kinetic-salt-effect]
+figures: [p4-12-opening-crowd, p4-12-three-views-cage, p4-12-rare-visits-many-bumps, p4-12-pair-in-the-cage, p4-12-two-in-a-cage, p4-12-joined-again, p4-12-chance-to-escape, p4-12-check-cage, p4-12-stream-to-a-ball, p4-12-thin-near-the-ball, p4-12-size-cancels, p4-12-seven-billion, p4-12-limit-against-viscosity, p4-12-limit-calculator, p4-12-reactions-at-the-limit, p4-12-check-limit-in-water, p4-12-way-and-act, p4-12-which-one-sets-it, p4-12-thicker-liquid, p4-12-viscosity-test, p4-12-check-viscosity, p4-12-where-pull-equals-heat, p4-12-pull-and-push, p4-12-charge-factor-bars, p4-12-protons-hand-to-hand, p4-12-check-charges, p4-12-cloud-round-an-ion, p4-12-salt-lines, p4-12-add-the-salt, p4-12-where-the-law-ends, p4-12-salt-data-1979, p4-12-check-salt, p4-12-hold-start-hold-pass, p4-12-three-kinds-of-step, p4-12-one-step-many-solvents, p4-12-check-solvent, p4-12-lab-two-walkers, p4-12-lab-walkers-example, p4-12-error-slow-so-rare, p4-12-error-salt-is-idle, p4-12-problem-glue-that-thickens, p4-12-summary-crowd]
+data: [salt-1979]
+sources: [ahmed1979, atkins2016, buxton1988, eigen1967, franck1934, iapws2011, perlmutter1964, rabinowitch1936, smoluchowski1918, wikipediabjerrumlength2026, wikipediacageeffect2026, wikipediadiffusioncontrolled2026, wikipediadiffusionlimitedenzyme2026, wikipediadiffusivity2026, wikipediamichaelismenten2026, wikipediamolarconductivity2026, wikipediasmoluchowski2026, wikipediasolventeffects2026, wikipediaviscosities2026]
+source: content/P4-chemical-kinetics/12-in-a-crowd/chapter.yaml
+source_hash: 00a2c5f1
+translator: agent:vi-2026-12
+reviewed_by: ""

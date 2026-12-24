@@ -432,7 +432,7 @@ File 30. On the full scale the septet at 2.96 nearly disappears. The slip above 
 1. A C≡C at the end of the chain has a proton that heavy water can take. Both pieces, OH and C≡C, hang on the CH₂.
 2. $\ce{CO2H}$ is left. Its C=O stands at 190.6 because the acid has lost its proton.
 3. The chain ends at a $\ce{CO2H}$ without its proton. How does this differ from file 2?
-4. The two C=C are joined to each other. The CH₃ sits on the one that has no other hydrogen beside it, 143.8.
+4. The two C=C are joined to each other. The CH₃ sits on the carbon atom that carries no hydrogen, 143.8.
 5. Br-CH₂-CH₂-CO-. In an ester with BrCH₂-CO-O- the ethyl group would give a quartet above 4.
 6. The oxygen atom is between the CH₂ and a hydrogen atom that went into the water.
 7. 155.7 is a carbon atom of the ring with OH on it. The other group is CH₃, opposite.
