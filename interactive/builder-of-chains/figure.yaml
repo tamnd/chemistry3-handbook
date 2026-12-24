@@ -2,19 +2,19 @@
 # side (Z), on two sides (E) or none. The numbers of atoms are counted. The still picture is figs/O1/o1-11-builder-of-chains.py.
 inputs:
   - key: left
-    label: {en: "Carbon atoms of the bromide on the left", vi: "Số carbon của bromide bên trái"}
+    label: {en: "Carbon atoms of the bromide on the left", vi: "Số nguyên tử carbon của bromide bên trái"}
     min: 0
     max: 4
     step: 1
     start: 2
   - key: right
-    label: {en: "Carbon atoms of the bromide on the right", vi: "Số carbon của bromide bên phải"}
+    label: {en: "Carbon atoms of the bromide on the right", vi: "Số nguyên tử carbon của bromide bên phải"}
     min: 0
     max: 4
     step: 1
     start: 2
   - key: last
-    label: {en: "Last step: 0 none, 1 tired metal and H₂, 2 sodium in liquid ammonia", vi: "Bước cuối: 0 không, 1 kim loại đã giảm hoạt tính và H₂, 2 natri trong ammonia lỏng"}
+    label: {en: "Last step: 0 none, 1 tired metal and H₂, 2 sodium in liquid ammonia", vi: "Bước cuối: 0 không, 1 kim loại đã mệt và H₂, 2 natri trong ammonia lỏng"}
     min: 0
     max: 2
     step: 1

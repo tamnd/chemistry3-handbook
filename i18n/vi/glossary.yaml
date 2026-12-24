@@ -1068,6 +1068,16 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: adjustment of constants
+    vi: hiệu chỉnh các hằng số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: defining constant
+    vi: hằng số định nghĩa
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: isotopic abundance
     vi: độ phổ biến đồng vị
     home: F3
@@ -4494,10 +4504,10 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: conformer
-    vi: đồng phân cấu dạng
+    vi: cấu dạng bền
     home: O1
     source: choice of this project
-    note: "one lasting shape of a molecule, at the foot of an energy valley. Some books write cấu dạng bền. No textbook was opened for this term yet. Not sure: a native reader should choose"
+    note: "one lasting shape of a molecule, at the foot of an energy valley. Some books write đồng phân cấu dạng. No textbook was opened for this term yet. Not sure: a native reader should choose"
   - en: chirality
     vi: tính chiral
     home: O1
@@ -4544,15 +4554,20 @@ entries:
     source: choice of this project
     note: "the shape with 180 degrees between the two large groups. Some books write dạng đối. No textbook was opened for this term yet. Not sure: a native reader should choose"
   - en: twist form
-    vi: dạng thuyền xoắn
+    vi: dạng xoắn
     home: O1
     source: choice of this project
-    note: "of a ring of six. No textbook was opened for this term yet. Not sure: a native reader should choose"
+    note: "of a ring of six. Some books write dạng thuyền xoắn. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: half-chair
+    vi: dạng nửa ghế
+    home: O1
+    source: choice of this project
+    note: "of a ring of six, at the top of the hill between chair and twist form. No textbook was opened for this term yet. Not sure: a native reader should choose"
   - en: A value
-    vi: giá trị A
+    vi: giá của chỗ đứng thẳng
     home: O1
     source: choice of this project
-    note: "the price in energy of a group in the axial place of a ring of six. No textbook was opened for this term yet"
+    note: "the price in energy of a group in the axial place of a ring of six. Some books write giá trị A. No textbook was opened for this term yet"
   - en: charge map
     vi: bản đồ điện tích
     home: O1
@@ -4604,10 +4619,10 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: ozonolysis
-    vi: phản ứng ozone phân
+    vi: sự cắt bằng ozone
     home: O1
     source: choice of this project
-    note: "a double bond is cut with ozone. No textbook was opened for this term yet. Not sure: a native reader should choose"
+    note: "a double bond is cut with ozone. Some books write phản ứng ozone phân. No textbook was opened for this term yet. Not sure: a native reader should choose"
   - en: iodine number
     vi: chỉ số iodine
     home: O1
@@ -4632,7 +4647,7 @@ entries:
     vi: phản ứng tổng hợp Williamson
     home: O1
     source: choice of this project
-    note: "an ether from an alkoxide and a halide. No textbook was opened for this term yet"
+    note: "an ether from an alkoxide and a halide; the plan for it is kế hoạch Williamson. No textbook was opened for this term yet"
   - en: retrosynthesis
     vi: phân tích tổng hợp ngược
     home: O1

@@ -15,7 +15,7 @@ readout:
     label: {en: "Share of the left-turning hand (%)", vi: "Phần của tay làm quay trái (%)"}
     digits: 0
   - key: excess
-    label: {en: "Excess (%)", vi: "Độ dư (%)"}
+    label: {en: "Excess (%)", vi: "Lượng dư (%)"}
     digits: 0
 say:
   half:
@@ -23,7 +23,7 @@ say:
     vi: "Mỗi bên năm mươi. Mỗi chấm có một chấm của tay kia làm bạn, và ánh sáng không bị quay."
   some:
     en: "The pairs undo each other. The full dots that are left over turn the light. Their number is the excess."
-    vi: "Các cặp triệt tiêu lẫn nhau. Những chấm đậm còn lại làm quay ánh sáng. Số chấm đó là độ dư."
+    vi: "Các cặp triệt tiêu lẫn nhau. Những chấm đậm còn lại làm quay ánh sáng. Số chấm đó là lượng dư."
   pure:
     en: "One hand and no other. All 100 dots turn the light to the same side."
     vi: "Chỉ có một tay. Cả 100 chấm đều làm quay ánh sáng về cùng một phía."
