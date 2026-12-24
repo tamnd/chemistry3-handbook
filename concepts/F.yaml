@@ -1468,6 +1468,7 @@
 - id: application-programming-interface
   term:
     en: application programming interface
+    vi: giao diện lập trình ứng dụng
   forms:
     en: [application programming interfaces]
   home: F5/12-databases/02-ask-a-small-server

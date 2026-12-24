@@ -1420,6 +1420,61 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: database
+    vi: cơ sở dữ liệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: server
+    vi: máy chủ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: service (on the net)
+    vi: dịch vụ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: application programming interface
+    vi: giao diện lập trình ứng dụng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: address (on the net)
+    vi: địa chỉ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: path (in an address)
+    vi: đường dẫn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: page of rules (robots.txt)
+    vi: trang quy định
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: log (of a program)
+    vi: nhật kí
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: check digit
+    vi: chữ số kiểm tra
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: key (of a table)
+    vi: khoá
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: join (two tables)
+    vi: ghép
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: record
     vi: bản ghi
     home: F5
