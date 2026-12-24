@@ -23,7 +23,7 @@ chbFigure("layer-by-layer", (function () {
     { name: "L-alanine", layers: ["C3H7NO2", "/c1-2(4)3(5)6", "/h2H,4H2,1H3,(H,5,6)", "/t2-/m0/s1"],
       fit: [[], [KETO, alanine(1, 1, 1, 2), alanine(1, 2, 1, 1), alanine(2, 1, 1, 1)], [KETO], [HAND]], count: [391, 4, 1, 1], left: [0, 0, 2, 1] },
   ];
-  var WORDS = { en: ["the formula", "the bonds", "the hydrogens", "the mark"], vi: ["công thức", "các liên kết", "các hydro", "dấu"] };
+  var WORDS = { en: ["the formula", "the bonds", "the hydrogens", "the mark"], vi: ["công thức", "các liên kết", "các hydrogen", "dấu"] };
 
   function pick(v) { var m = M[v.molecule - 1]; return { m: m, k: Math.min(v.layers, m.layers.length) - 1 }; }
   function small(d, cx, cy, s, t) {

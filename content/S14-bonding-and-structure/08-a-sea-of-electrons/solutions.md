@@ -169,7 +169,7 @@ $$ \frac12 \times w \times \frac{\sqrt3}{2}w = \frac{\sqrt3}{4}w^2. $$
 In each corner lies a piece of a coin with an angle of 60°. That is one sixth of a full circle. Three corners make half a coin, with the area
 $$ \frac12 \times \frac{\pi}{4}w^2 = \frac{\pi}{8}w^2. $$
 The share is
-$$ \frac{\pi/8}{\sqrt3/4} = \frac{\pi}{2\sqrt3} = 0.907. $$
+$$ \frac{\pi/8}{\sqrt3/4} = \frac{\pi}{2\sqrt3} = \qty{0.907}{}. $$
 The whole packed layer can be cut into such triangles, some of them upside down, with no gap and no overlap. All of them are equal, so the share is the same for the layer.
 :::
 

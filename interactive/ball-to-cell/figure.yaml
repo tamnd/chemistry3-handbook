@@ -16,16 +16,16 @@ readout:
 say:
   ball:
     en: "The ball, 94 millimetres wide in truth."
-    vi: "Quả cầu, bề rộng thật là 94 milimet."
+    vi: "Quả cầu, bề rộng thật là 94 milimét."
   edge:
     en: "Only its edge is left, and it looks straight and smooth. Go on."
     vi: "Chỉ còn thấy mép quả cầu, trông thẳng và nhẵn. Hãy phóng to tiếp."
   skin:
     en: "A skin shows on the silicon. It is oxide, about 2 nanometres thick."
-    vi: "Trên silicon hiện ra một lớp vỏ. Đó là oxide, dày khoảng 2 nanomet."
+    vi: "Trên silicon hiện ra một lớp vỏ. Đó là oxide, dày khoảng 2 nanômét."
   cells:
     en: "Rows of atoms. The red square is one cell, 0.543 nanometres wide, with its eight atoms."
-    vi: "Các hàng nguyên tử. Ô vuông đỏ là một ô mạng, rộng 0,543 nanomet, có tám nguyên tử."
+    vi: "Các hàng nguyên tử. Ô vuông đỏ là một ô mạng, rộng 0,543 nanômét, có tám nguyên tử."
 # By hand: 93.72372 mm times 10^3 is 93.72 m, and times 10^8 it is 9372 km.
 checks:
   - in: {z: 0}

@@ -2,7 +2,7 @@
    lost when none of them is there. Each bar is the amount of calcium times a molar mass and a count. See figure.yaml. */
 chbFigure("builder-for-your-water", (function () {
   var W = 400, H = 220, LEFT = 118, RIGHT = 340, FLOOR = 180;
-  var WORDS = { en: ["washing soda", "zeolite A", "citrate", "soap lost"], vi: ["soda giặt", "zeolit A", "xitrat", "xà phòng mất"] };
+  var WORDS = { en: ["washing soda", "zeolite A", "citrate", "soap lost"], vi: ["soda giặt", "zeolite A", "citrate", "xà phòng mất"] };
   var HEX = ["#0F6868", "#1D4ED8", "#6D28D9", "#B45309"], GRAMS = [105.99, 2191.0 / 6, 294.10, 2 * 306.46], INK = "#5A6470";
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }

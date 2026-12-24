@@ -23,7 +23,7 @@ chbFigure("coin-builder", (function () {
         out += '<circle fill-opacity="0.18" stroke-width="1.6" ' + ink("fill", up ? "#6D28D9" : "#4D7C0F") + ' cx="' + x + '" cy="30" r="13"/>';
         out += '<path fill="none" stroke-width="2" ' + ink("stroke", up ? "#6D28D9" : "#4D7C0F") + ' d="M' + x + (up ? " 38V23M" + (x - 5) + " 28L" + x + " 22L" + (x + 5) + " 28" : " 22V37M" + (x - 5) + " 32L" + x + " 38L" + (x + 5) + " 32") + '"/>';
       }
-      if (n) out += text("lab", 100 + 22 * (n - 1), 60, vi ? "hàng xóm" : (n === 1 ? "neighbour" : "neighbours"));
+      if (n) out += text("lab", 100 + 22 * (n - 1), 60, vi ? "láng giềng" : (n === 1 ? "neighbour" : "neighbours"));
       out += line("axis", X0, Y0, X1, Y0);
       for (f = -20; f <= 20; f += 10) out += line("tick", px(f), Y0, px(f), Y0 + 4) + text("num", px(f), Y0 + 18, (f < 0 ? "−" : "") + t.num(Math.abs(f), 0));
       for (i = 0; i <= 1080; i++) {
@@ -33,7 +33,7 @@ chbFigure("coin-builder", (function () {
       }
       out += '<path fill="none" stroke-width="1.8" ' + ink("stroke", "#1D4ED8") + ' d="' + pts + '"/>';
       for (k = 0; k <= n; k++) out += text("num", px((n / 2 - k) * J), Y0 - TOP * m.row[k] / all - 6, String(m.row[k]));
-      return out + text("num", (X0 + X1) / 2, H - 8, vi ? "khoảng cách tới giữa, Hz" : "distance from the middle, Hz");
+      return out + text("num", (X0 + X1) / 2, H - 8, vi ? "khoảng cách đến chính giữa, Hz" : "distance from the middle, Hz");
     },
   };
 })());

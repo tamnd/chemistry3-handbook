@@ -50,7 +50,7 @@ How many of 20 molecules have the count 0 to 8, on average. Slow: two heaps at t
 | middle, a change in 1 of 4 | 5.6 | 8.9 | 5.6 |
 | fast, a change in 1 of 2 | 2.9 | 14.2 | 2.9 |
 
-Table: What 20 molecules give on average. {#tbl:exh-heaps}
+Table: What 20 molecules give on average.
 
 With only 20 molecules your numbers will differ from these, and by three or four in a box of the table that is nothing special. If you want a smoother picture, put the crosses of several people together.
 

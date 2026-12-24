@@ -1,0 +1,6 @@
+"$\\mathrm{factor\\ of\\ one\\ step}$": "$\\text{thừa số của một bước}$"
+"truth": "đúng"
+"backward step": "bước lùi"
+"forward step": "bước tiến"
+"here it explodes": "ở đây nó nổ tung"
+"The factor of one step against k times step from 0 to 3.4. The true factor falls from 1 toward 0. The factor of the backward step falls more slowly and stays above 0. The factor of the forward step is a straight line that is 0 at 1, minus 1 at 2, and minus 2 at 3. The region below minus 1 is shaded and marked: here it explodes.": "Thừa số của một bước theo k nhân với bước, từ 0 đến 3,4. Thừa số đúng giảm từ 1 về 0. Thừa số của bước lùi giảm chậm hơn và ở trên 0. Thừa số của bước tiến là một đường thẳng, bằng 0 ở 1, trừ 1 ở 2 và trừ 2 ở 3. Vùng dưới trừ 1 được tô và ghi: ở đây nó nổ tung."
