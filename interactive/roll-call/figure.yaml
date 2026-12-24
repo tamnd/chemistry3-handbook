@@ -1,0 +1,73 @@
+# F6, chapter 11. The places from 13 to 79 with the strongest lines of the tables of 1914 (data/P1/moseley-1914).
+# The rule is 1215.2/(N - 1)^2 for the K line up to silver, 47, and (81.0/(N - 7.4))^2 for the L line after it.
+# The still picture is figs/F6/f6-11-three-places-empty.py.
+inputs:
+  - key: place
+    label: {en: "Call a place", vi: "Gọi một ô"}
+    min: 13
+    max: 79
+    step: 1
+    start: 13
+readout:
+  - key: wave
+    label: {en: "The line that the rule foretells", vi: "Vạch mà quy tắc báo trước"}
+    unit: "Å"
+    digits: 3
+  - key: here
+    label: {en: "Places with a line so far", vi: "Số ô đã có vạch"}
+    digits: 0
+  - key: gaps
+    label: {en: "Places without an element so far", vi: "Số ô chưa có nguyên tố"}
+    digits: 0
+say:
+  here-k:
+    en: "Here! The K line stands in the table, close to the rule."
+    vi: "Có mặt! Vạch K có trong bảng, gần với quy tắc."
+  here-l:
+    en: "Here! From this side of silver on we use the L line. It stands in the table, close to the rule."
+    vi: "Có mặt! Từ sau bạc ta dùng vạch L. Vạch này có trong bảng, gần với quy tắc."
+  known:
+    en: "The paper has a name for this place, but no line in its tables. The place is not empty."
+    vi: "Bài báo có tên cho ô này, nhưng trong bảng không có vạch. Ô này không trống."
+  cobalt:
+    en: "Cobalt answers before nickel. By weight it would stand behind it."
+    vi: "Cobalt trả lời trước nickel. Theo khối lượng thì nó đứng sau."
+  rhodium:
+    en: "Rhodium answers with its L line, 4.622 angstrom. Its K line is not in the table."
+    vi: "Rhodi trả lời bằng vạch L, 4,622 angstrom. Vạch K của nó không có trong bảng."
+  p43:
+    en: "Silence. No element is known here. The rule foretells 0.689 angstrom, so the search can begin."
+    vi: "Im lặng. Ở đây chưa biết nguyên tố nào. Quy tắc báo trước 0,689 angstrom, nên có thể bắt đầu tìm."
+  p61:
+    en: "Silence. No element is known here. The rule foretells 2.284 angstrom, so the search can begin."
+    vi: "Im lặng. Ở đây chưa biết nguyên tố nào. Quy tắc báo trước 2,284 angstrom, nên có thể bắt đầu tìm."
+  p75:
+    en: "Silence. No element is known here. The rule foretells 1.436 angstrom, so the search can begin."
+    vi: "Im lặng. Ở đây chưa biết nguyên tố nào. Quy tắc báo trước 1,436 angstrom, nên có thể bắt đầu tìm."
+  last:
+    en: "Gold is the last one. Three places from 13 to 79 have nobody."
+    vi: "Vàng là nguyên tố cuối cùng. Từ ô 13 đến ô 79 có ba ô không có ai."
+# From a program in Python with fractions that reads the tables of the data folder.
+checks:
+  - in: {place: 13}
+    out: {wave: 8.438888888889, here: 1, gaps: 0, say: here-k}
+  - in: {place: 15}
+    out: {wave: 6.2, here: 2, gaps: 0, say: known}
+  - in: {place: 27}
+    out: {wave: 1.797633136095, here: 11, gaps: 0, say: cobalt}
+  - in: {place: 43}
+    out: {wave: 0.6888888888889, here: 18, gaps: 1, say: p43}
+  - in: {place: 45}
+    out: {wave: 0.6276859504132, here: 20, gaps: 1, say: rhodium}
+  - in: {place: 47}
+    out: {wave: 0.5742911153119, here: 22, gaps: 1, say: here-k}
+  - in: {place: 48}
+    out: {wave: 3.980319833046, here: 22, gaps: 1, say: known}
+  - in: {place: 61}
+    out: {wave: 2.283707395857, here: 28, gaps: 2, say: p61}
+  - in: {place: 75}
+    out: {wave: 1.435742796121, here: 35, gaps: 3, say: p75}
+  - in: {place: 74}
+    out: {wave: 1.479181884587, here: 35, gaps: 2, say: here-l}
+  - in: {place: 79}
+    out: {wave: 1.279805561624, here: 39, gaps: 3, say: last}
