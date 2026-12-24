@@ -1,0 +1,6 @@
+title: One Sum That Knows Everything
+budget: 44
+concepts: [canonical-ensemble, partition-function]
+figures: [p6-03-opening-receipt, p6-03-three-views-two-states, p6-03-how-many-doors-are-open, p6-03-q-of-two-states, p6-03-add-the-bars, p6-03-several-states-one-energy, p6-03-upper-step-wins, p6-03-ladder-by-halving, p6-03-doors-of-a-ladder, p6-03-check-count-the-doors, p6-03-mean-from-shares, p6-03-slope-of-ln-q, p6-03-two-roads-to-the-energy, p6-03-energy-climbs-to-half, p6-03-move-the-gap, p6-03-check-hot-limit, p6-03-why-a-hump, p6-03-hump-of-two-states, p6-03-where-humps-are-measured, p6-03-hump-and-ladder, p6-03-oxygen-starts-to-shake, p6-03-how-few-are-enough, p6-03-check-which-gap, p6-03-entropy-from-zero-to-ln2, p6-03-area-gives-the-same, p6-03-a-u-ts, p6-03-sample-and-store-together, p6-03-low-energy-or-many-ways, p6-03-check-entropy-of-three, p6-03-squares-with-names, p6-03-product-of-two-motions, p6-03-levels-move-up, p6-03-heat-or-work, p6-03-squeeze-a-box, p6-03-from-q-to-everything, p6-03-lab-three-ladders, p6-03-error-q-is-a-number-of-molecules, p6-03-problem-three-states, p6-03-problem-limits, p6-03-summary-one-sum]
+data: [P2/nbs-270, P6/oxygen-heats-1947]
+sources: [gibbs1902, huberherzberg2026, smith2010, smith2015, wacker1947, wagman1968, wikipediapartition2026, wikipediaschottky2026]

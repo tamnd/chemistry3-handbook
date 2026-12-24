@@ -1,0 +1,12 @@
+key: gibbs1902
+type: book
+authors: [J. Willard Gibbs]
+title: "Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics"
+publisher: Charles Scribner's Sons, New York
+year: 1902
+url: https://archive.org/details/elementaryprinci00gibbrich
+accessed: 2026-12-24
+open: true
+note: The preface gives the name canonical to the distribution in which the logarithm of the probability is a linear function of the energy (page xi). We read only the preface.
+uses:
+  P6/03: "The name of the canonical ensemble."

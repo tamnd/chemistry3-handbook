@@ -1,0 +1,35 @@
+# P6, chapter 3. A box with twelve molecules on four levels and a wall that moves in slowly. The levels go as 1/L^2, the molecules stay
+# on them, and the temperature with the same shares goes as the levels. The still picture is figs/P6/p6-03-squeeze-a-box.py.
+inputs:
+  - key: length
+    label: {en: "Length of the box", vi: "Chiều dài của hộp"}
+    min: 0.8
+    max: 1
+    step: 0.01
+    start: 1
+readout:
+  - key: levels
+    label: {en: "Levels, times the old ones", vi: "Các mức, gấp mức cũ"}
+    digits: 3
+  - key: temperature
+    label: {en: "Temperature in K", vi: "Nhiệt độ, K"}
+    digits: 0
+say:
+  start:
+    en: "The box is as long as at the start. Five, four, two and one molecules sit on the levels."
+    vi: "Hộp dài như lúc đầu. Trên các mức có năm, bốn, hai và một phân tử."
+  half:
+    en: "The levels went up from the dotted lines. No molecule changed its level, and the sample is warmer."
+    vi: "Các mức đã đi lên khỏi các đường chấm. Không phân tử nào đổi mức, và mẫu ấm hơn."
+  far:
+    en: "All levels are higher by the same factor, so the same shares belong to a much higher temperature."
+    vi: "Mọi mức cao lên theo cùng một hệ số, nên cùng các phần đó thuộc về một nhiệt độ cao hơn nhiều."
+checks:
+  - in: {length: 1}
+    out: {levels: 1, temperature: 300, say: start}
+  - in: {length: 0.95}
+    out: {levels: 1.10803324099723, temperature: 332.409972299169, say: half}
+  - in: {length: 0.9}
+    out: {levels: 1.2345679012345678, temperature: 370.3703703703703, say: half}
+  - in: {length: 0.8}
+    out: {levels: 1.5624999999999998, temperature: 468.74999999999994, say: far}

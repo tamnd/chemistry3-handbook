@@ -2,7 +2,7 @@
 # The thickness of the cloud is a drawing and no computed density. The still picture is figs/A2/a2-07-halogens-in-a-row.py.
 inputs:
   - key: pull
-    label: {en: "Electronegativity of the neighbour", vi: "Độ âm điện của nguyên tử hàng xóm"}
+    label: {en: "Electronegativity of the neighbour", vi: "Độ âm điện của láng giềng"}
     min: 2.5
     max: 4
     step: 0.02
