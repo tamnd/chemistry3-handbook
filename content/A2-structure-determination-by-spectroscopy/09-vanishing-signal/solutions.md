@@ -150,7 +150,7 @@ Between two oxygen atoms the steps of both neighbours add. For question 3 ask wh
 2. Between 4.5 and 5.5, because two oxygen atoms pull. The line of HOD stands there at 4.79.
 3. In warm water fewer hydrogen bonds are closed at any moment. The mean moves towards the free OH, and that is to the right.
 4. "At 60 °C a signal appears at 4.78, area 1, two teeth. At 25 °C it was hidden under HOD. It has one neighbour." The account is now even for the hydrogens on carbon.
-5. In the cold tube the waves would hit the signal that he is looking for. If he sends them to 4.40 in the warm tube, the signal stands 0.38 ppm away. In @tbl:exh-killed a signal 31 Hz away had lost most of its area. At 500 MHz 0.38 ppm is 190 Hz, so it has a much better chance. He should compare the area with and without the waves.
+5. In the cold tube the waves would hit the signal that he is looking for. If he sends them to 4.40 in the warm tube, the signal stands 0.38 ppm away. In the table of @sec:exh-killed a signal 31 Hz away had lost most of its area. At 500 MHz 0.38 ppm is 190 Hz, so it has a much better chance. He should compare the area with and without the waves.
 :::
 
 ::: hint exr:exh-break-it

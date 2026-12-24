@@ -39,7 +39,7 @@ say:
     vi: "H của nhóm OH nằm ngoài mặt phẳng của vòng, và không bên nào ở gần."
   me:
     en: "The OH is turned to the CH₃ group. Now c is far, and the sixth power leaves little of its effect."
-    vi: "Nhóm OH quay về phía nhóm CH₃. Bây giờ c ở xa, và lũy thừa bậc sáu để lại rất ít hiệu ứng với c."
+    vi: "Nhóm OH quay về phía nhóm CH₃. Bây giờ c ở xa, và luỹ thừa bậc sáu để lại rất ít hiệu ứng với c."
 # The two distances were computed with numpy from the record, with a turn of the hydrogen atom round the line from carbon 1 to the oxygen atom.
 checks:
   - in: {oh: 0, turn: 8, tilt: 12}

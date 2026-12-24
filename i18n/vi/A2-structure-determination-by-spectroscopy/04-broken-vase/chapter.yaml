@@ -1,0 +1,11 @@
+title: Vụ án chiếc lọ vỡ
+budget: 40
+concepts: [fragment-ion, neutral-loss, mclafferty-rearrangement]
+figures: [a2-04-opening-vase, a2-04-field-pieces, a2-04-look-here-first, a2-04-which-side-keeps-the-charge, a2-04-seen-and-unseen, a2-04-three-views-toluene, a2-04-ionise-then-break, a2-04-check-which-ion, a2-04-subtract, a2-04-loss-ruler, a2-04-co-or-ethene, a2-04-check-losses, a2-04-hexane-steps, a2-04-decane-fence, a2-04-branch-breaks, a2-04-beside-the-ring, a2-04-bromoethane-breaks, a2-04-beside-oxygen, a2-04-check-straight-or-branched, a2-04-six-atoms-in-a-ring, a2-04-mclafferty-builder, a2-04-no-hydrogen-no-peak, a2-04-three-dichloroethenes, a2-04-what-it-does-not-see, a2-04-error-explain-all, a2-04-lab-strips, a2-04-lab-sheet, a2-04-summary-pieces, a2-04-problem-three-losses, a2-04-problem-two-ketones, a2-04-problem-jump-or-not, a2-04-problem-four-alcohols, a2-04-problem-one-list, a2-04-problem-ester-or-not, a2-04-problem-break-it]
+sources: [blanksby2003, cooks2011, dunnivant2008, empaei2025, kingston1974, linstrom2026, mclafferty1959, pubchem2026, stamm2023, wikipediamassinterpretation2026, wikipediamclafferty2026, wikipediatropylium2026]
+sims: []
+data: [empa-ei]
+source: content/A2-structure-determination-by-spectroscopy/04-broken-vase/chapter.yaml
+source_hash: 80b0ef07
+translator: agent:vi-2026-12
+reviewed_by: ""
