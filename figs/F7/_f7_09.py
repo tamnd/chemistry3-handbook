@@ -89,8 +89,8 @@ def two_lights(c, x, y, infrared, raman, ends=(0.6, 13.0), names=True, **kw):
     bars(c, x, y, infrared, True, INFRARED, **kw)
     bars(c, x, y, raman, False, RAMAN, **kw)
     if names:
-        c.text((ends[0], y + 0.25), "infrared", pos="right", gap=0, size="small", color=INFRARED)
-        c.text((ends[0], y - 0.27), "Raman", pos="right", gap=0, size="small", color=RAMAN)
+        c.text((ends[0] - 0.15, y + 0.25), "infrared", pos="left", gap=0, size="small", color=INFRARED)
+        c.text((ends[0] - 0.15, y - 0.27), "Raman", pos="left", gap=0, size="small", color=RAMAN)
 
 
 def tiles(c, at, f, half=1.2, n=12, edge=True):
