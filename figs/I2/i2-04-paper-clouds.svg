@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-04-paper-clouds from figs/I2/i2-04-paper-clouds.py, function paper_clouds; fig:cfs-paper-clouds -->
-<metadata id="m3-figure">{"name": "i2-04-paper-clouds", "source": "figs/I2/i2-04-paper-clouds.py", "function": "paper_clouds", "labels": ["fig:cfs-paper-clouds"], "sha256": "da985edd67f7f6378651e9ceb8be20938b5107c558d3cb85f9dba410f30bf0be", "kind": "drawing", "alt": "Three pieces of paper. First a clover leaf with four lobes. Second a cloud with a long lobe up and one down and a short bar across the middle. Third a sheet with two lines that cross at right angles and four charges on them at the same distance from the middle."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-paper-clouds", "source": "figs/I2/i2-04-paper-clouds.py", "function": "paper_clouds", "labels": ["fig:cfs-paper-clouds"], "sha256": "5d2247641764005123ac17be8817814d1bfbb8c320de8b4d6a933168c04b5cd1", "kind": "drawing", "alt": "Three pieces of paper. First a clover leaf with four lobes. Second a cloud with a long lobe up and one down and a short bar across the middle. Third a sheet with two lines that cross at right angles and four charges on them at the same distance from the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

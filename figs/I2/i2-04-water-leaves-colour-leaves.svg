@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.81pt" height="194.47pt" viewBox="0 0 378.81 194.47">
 <!-- figure i2-04-water-leaves-colour-leaves from figs/I2/i2-04-water-leaves-colour-leaves.py, function water_leaves_colour_leaves; fig:cfs-neighbours -->
-<metadata id="m3-figure">{"name": "i2-04-water-leaves-colour-leaves", "source": "figs/I2/i2-04-water-leaves-colour-leaves.py", "function": "water_leaves_colour_leaves", "labels": ["fig:cfs-neighbours"], "sha256": "e0da57d333afa73014280f240d674e382a6e5cb0f213412798b50cb475967775", "kind": "molecule-3d", "alt": "Two coppers with six neighbours in space. In the blue salt four water stand round the copper at 197 and 198 pm, and an oxygen of a sulfate above and below at 236 pm. In the white salt all six are oxygen atoms of sulfates: two at 192, two at 204 and two at 236 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-water-leaves-colour-leaves", "source": "figs/I2/i2-04-water-leaves-colour-leaves.py", "function": "water_leaves_colour_leaves", "labels": ["fig:cfs-neighbours"], "sha256": "49d869268d5b096bb2970ed84d5f08be5f3fcb5256677fb365a3747888e061fa", "kind": "molecule-3d", "alt": "Two coppers with six neighbours in space. In the blue salt four water stand round the copper at 197 and 198 pm, and an oxygen of a sulfate above and below at 236 pm. In the white salt all six are oxygen atoms of sulfates: two at 192, two at 204 and two at 236 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

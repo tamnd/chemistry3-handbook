@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-04-nickel-cyanide-flat from figs/I2/i2-04-nickel-cyanide-flat.py, function nickel_cyanide_flat; fig:cfs-nickel-flat -->
-<metadata id="m3-figure">{"name": "i2-04-nickel-cyanide-flat", "source": "figs/I2/i2-04-nickel-cyanide-flat.py", "function": "nickel_cyanide_flat", "labels": ["fig:cfs-nickel-flat"], "sha256": "627ade6e9676441a8787da36c36ac4ed062b1ecb7e38a1730b689188547ef3a9", "kind": "molecule-3d", "alt": "The same ion twice. From above: a nickel with four carbon atoms at right angles, at 186 pm, and a nitrogen behind each carbon. From the side all nine atoms lie in one line: the ion is flat."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-nickel-cyanide-flat", "source": "figs/I2/i2-04-nickel-cyanide-flat.py", "function": "nickel_cyanide_flat", "labels": ["fig:cfs-nickel-flat"], "sha256": "a835123544cabcb5027c9c4bf7312cc2ab91f33df81bcb958ce38295d32e7c0f", "kind": "molecule-3d", "alt": "The same ion twice. From above: a nickel with four carbon atoms at right angles, at 186 pm, and a nitrogen behind each carbon. From the side all nine atoms lie in one line: the ion is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

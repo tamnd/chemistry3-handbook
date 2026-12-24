@@ -2,7 +2,7 @@
 title: Four Charges, Two Ways
 ---
 
-Six charges are not the only case. In Chapter 1 there were ions with four neighbours. Four points can stand round a metal in two ways that matter: at the corners of a tetrahedron, or in a flat square. The model gives a different picture for each, and none of the two is new. You can make both out of things that you have.
+Six charges are not the only case. In @sec:wer-two-to-nine there were ions with four neighbours. Four points can stand round a metal in two ways that matter: at the corners of a tetrahedron, or in a flat square. The model gives a different picture for each, and none of the two is new. You can make both out of things that you have.
 
 ## Half a cube {#sec:cfs-half-a-cube}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-04-check-sort-two from figs/I2/i2-04-check-sort-two.py, function check_sort_two; fig:cfs-check-sort -->
-<metadata id="m3-figure">{"name": "i2-04-check-sort-two", "source": "figs/I2/i2-04-check-sort-two.py", "function": "check_sort_two", "labels": ["fig:cfs-check-sort"], "sha256": "238fa1a079aac2fdd618dd015376d017dfd71119eae6110e1aa38b2a35d5be0d", "kind": "orbital", "alt": "Two clover leaves from above with four charges. The charges stand on the two diagonals between the axes x and y. The left leaf has its lobes on the axes, the right one has its lobes on the diagonals."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-check-sort-two", "source": "figs/I2/i2-04-check-sort-two.py", "function": "check_sort_two", "labels": ["fig:cfs-check-sort"], "sha256": "82b4c63504a52d638eb420297d2cc9fcb8d376ffb9233c167deaede827af430e", "kind": "orbital", "alt": "Two clover leaves from above with four charges. The charges stand on the two diagonals between the axes x and y. The left leaf has its lobes on the axes, the right one has its lobes on the diagonals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

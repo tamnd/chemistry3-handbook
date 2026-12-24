@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-04-check-energy-of-d2 from figs/I2/i2-04-check-energy-of-d2.py, function check_energy_of_d2; fig:cfs-check-d2 -->
-<metadata id="m3-figure">{"name": "i2-04-check-energy-of-d2", "source": "figs/I2/i2-04-check-energy-of-d2.py", "function": "check_energy_of_d2", "labels": ["fig:cfs-check-d2"], "sha256": "9c7ab1638a8c2a3d757cbb2bb7a70cacadb5759ab67fe42f444d18209d0b47ff", "kind": "energy-profile", "alt": "Three pairs of shelves with two electrons each. P has both on the lower shelf in two orbitals. Q has one below and one above. R has both on the upper shelf."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-check-energy-of-d2", "source": "figs/I2/i2-04-check-energy-of-d2.py", "function": "check_energy_of_d2", "labels": ["fig:cfs-check-d2"], "sha256": "5f17172c93f574c32ad383681311ac23302194eec4fc11696853e79955da56e2", "kind": "energy-profile", "alt": "Three pairs of shelves with two electrons each. P has both on the lower shelf in two orbitals. Q has one below and one above. R has both on the upper shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

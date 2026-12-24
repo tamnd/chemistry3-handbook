@@ -14,7 +14,7 @@ Now count what is there. The white powder is copper sulfate, $\ce{CuSO4}$. The b
 
 *Where was the blue?*
 
-It is tempting to say "in the water" or "in the copper", and each of the two has a good witness against it. What is new in the wet place is only this: water now stands *next to* the copper. In Chapter 1 the neighbours of a metal were counted. In Chapters 2 and 3 they got names and places. Now they start to do something. They change the energy of the electrons that the metal had all the time.
+It is tempting to say "in the water" or "in the copper", and each of the two has a good witness against it. What is new in the wet place is only this: water now stands *next to* the copper. In Chapter 1 the neighbours of a metal were counted (@def:wer-coordination-number). In Chapters 2 and 3 they got names and places. Now they start to do something. They change the energy of the electrons that the metal had all the time.
 
 For this we shall use a picture that is almost rude in its simplicity. The six neighbours are six points with a negative charge, and the metal is an ion with five clouds. Nothing else. We tell you on the first page what the end of the chapter will say: this model has the *pattern* right and the *reason* wrong. It says correctly how many levels there are and which lies above which. When you ask it how large the gap is, or why the ligands stay at all, it gives wrong answers. Physicists and chemists knew both and went on to use it, and at the end you can judge whether they were right.
 

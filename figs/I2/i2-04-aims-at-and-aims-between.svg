@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-04-aims-at-and-aims-between from figs/I2/i2-04-aims-at-and-aims-between.py, function aims_at_and_aims_between; fig:cfs-aims -->
-<metadata id="m3-figure">{"name": "i2-04-aims-at-and-aims-between", "source": "figs/I2/i2-04-aims-at-and-aims-between.py", "function": "aims_at_and_aims_between", "labels": ["fig:cfs-aims"], "sha256": "a34362dc24eb8d7541ad23919b11089f0c6bb6edb4aa628eae61b4934d964378", "kind": "orbital", "alt": "Two clover leaves from above, each with four minus charges on the axes x and y. On the left the four lobes point straight at the charges. On the right the leaf is turned by 45 degrees and its lobes point into the gaps between the charges."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-aims-at-and-aims-between", "source": "figs/I2/i2-04-aims-at-and-aims-between.py", "function": "aims_at_and_aims_between", "labels": ["fig:cfs-aims"], "sha256": "9bf5af811439a42c1eb55ea5c0968e0722306ee60809986177d50a9d7b17d05a", "kind": "orbital", "alt": "Two clover leaves from above, each with four minus charges on the axes x and y. On the left the four lobes point straight at the charges. On the right the leaf is turned by 45 degrees and its lobes point into the gaps between the charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

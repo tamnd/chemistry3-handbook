@@ -10,7 +10,7 @@ Before anybody makes a model, there is something to look at. What does the coppe
 Blue copper sulfate in three views. (a) What you see. (b) What stands round one copper ion: four water close to it, and two oxygen atoms of sulfates further away. (c) What the symbols say: four water are held by the copper, and the fifth stands apart, between the ions.
 :::
 
-The formula $\ce{CuSO4.5H2O}$ says "five water", and it does not say where they are. From Chapter 1 you know what to ask. How many of them are neighbours of the metal? A crystal answers. Round a copper ion there are four water molecules in a square, and above and below sits one oxygen atom of a sulfate. The fifth water does not touch the copper at all.
+The formula $\ce{CuSO4.5H2O}$ says "five water", and it does not say where they are. From @sec:wer-inside you know what to ask. How many of them are neighbours of the metal? A crystal answers. Round a copper ion there are four water molecules in a square, and above and below sits one oxygen atom of a sulfate. The fifth water does not touch the copper at all.
 
 And the white salt? If the water is gone, you may think that the copper stands naked in its crystal. It does not.
 

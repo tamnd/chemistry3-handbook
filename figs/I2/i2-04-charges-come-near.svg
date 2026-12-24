@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-04-charges-come-near from figs/I2/i2-04-charges-come-near.py, function charges_come_near; fig:cfs-come-near -->
-<metadata id="m3-figure">{"name": "i2-04-charges-come-near", "source": "figs/I2/i2-04-charges-come-near.py", "function": "charges_come_near", "labels": ["fig:cfs-come-near"], "sha256": "ef0dc6fd795f81607c02358af2c5a4b7093fe358b92447e6036fa5175003ddfc", "kind": "energy-profile", "alt": "Four steps. Six charges stand at 400, 300, 250 and 205 pm from the metal. The two groups of levels are together at 400 pm, with a gap of 300 per centimetre, and go apart: 1,270 at 300 pm, 3,150 at 250 pm and 8,500 at 205 pm. Two levels go up, three go down."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-charges-come-near", "source": "figs/I2/i2-04-charges-come-near.py", "function": "charges_come_near", "labels": ["fig:cfs-come-near"], "sha256": "836d92c788de999742870eeb495f442ef837950d8b45566bdd8a7b8d053300f0", "kind": "energy-profile", "alt": "Four steps. Six charges stand at 400, 300, 250 and 205 pm from the metal. The two groups of levels are together at 400 pm, with a gap of 300 per centimetre, and go apart: 1,270 at 300 pm, 3,150 at 250 pm and 8,500 at 205 pm. Two levels go up, three go down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

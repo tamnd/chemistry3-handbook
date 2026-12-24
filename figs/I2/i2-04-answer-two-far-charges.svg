@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-04-answer-two-far-charges from figs/I2/i2-04-answer-two-far-charges.py, function answer_two_far_charges; fig:cfs-two-charges-answer -->
-<metadata id="m3-figure">{"name": "i2-04-answer-two-far-charges", "source": "figs/I2/i2-04-answer-two-far-charges.py", "function": "answer_two_far_charges", "labels": ["fig:cfs-two-charges-answer"], "sha256": "fa552622f3eda85a5705132d2322630a77926d727abd5e7c4bf443304ccc99d4", "kind": "energy-profile", "alt": "Three levels. At the top z squared alone at plus 1.8, then xz and yz together at plus 0.5, and at the bottom x squared minus y squared and xy together at minus 1.4, in gaps of the octahedron. A dashed line shows the mean."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-answer-two-far-charges", "source": "figs/I2/i2-04-answer-two-far-charges.py", "function": "answer_two_far_charges", "labels": ["fig:cfs-two-charges-answer"], "sha256": "65a913f1c3261e335bffdd6a52ff78bbf5bde63d307e09a8ab9604dadcece1f0", "kind": "energy-profile", "alt": "Three levels. At the top z squared alone at plus 1.8, then xz and yz together at plus 0.5, and at the bottom x squared minus y squared and xy together at minus 1.4, in gaps of the octahedron. A dashed line shows the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

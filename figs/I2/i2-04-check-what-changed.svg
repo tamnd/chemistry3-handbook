@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.3pt" height="154.87pt" viewBox="0 0 375.3 154.87">
 <!-- figure i2-04-check-what-changed from figs/I2/i2-04-check-what-changed.py, function check_what_changed; fig:cfs-check-changed -->
-<metadata id="m3-figure">{"name": "i2-04-check-what-changed", "source": "figs/I2/i2-04-check-what-changed.py", "function": "check_what_changed", "labels": ["fig:cfs-check-changed"], "sha256": "3a3cc4d6371fe52820ce3f7c96fea30590d587d11f66d3d0f1e6c2214a364172", "kind": "structure", "alt": "Left a nickel with six water and a blue-green patch, in the middle a nickel with six ammonia and a deep blue patch. Right four lines with an empty box each: the metal, its charge, the number of d electrons, the neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-check-what-changed", "source": "figs/I2/i2-04-check-what-changed.py", "function": "check_what_changed", "labels": ["fig:cfs-check-changed"], "sha256": "5d4f805a2b635541dfaecb4b452dd35610cb4d70f77c5ea8d22fdc9e445157d6", "kind": "structure", "alt": "Left a nickel with six water and a blue-green patch, in the middle a nickel with six ammonia and a deep blue patch. Right four lines with an empty box each: the metal, its charge, the number of d electrons, the neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
