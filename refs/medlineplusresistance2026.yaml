@@ -1,0 +1,11 @@
+key: medlineplusresistance2026
+type: web
+title: "Antibiotic Resistance"
+publisher: "MedlinePlus, National Library of Medicine"
+year: 2026
+url: https://medlineplus.gov/antibioticresistance.html
+accessed: 2026-12-24
+open: true
+note: "The bacteria become resistant and not the body. The year is the year of reading."
+uses:
+  O2/14: "Who is resistant."

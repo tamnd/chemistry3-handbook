@@ -657,7 +657,7 @@
     vi: phản ứng chuyển nhóm acyl
   forms:
     en: [acyl transfers]
-  home: O2/14-peptides-and-acyl-transfer
+  home: O2/14-peptides-and-acyl-transfer/02-why-coats-are-needed
   prerequisites: [acyl-substitution]
 - id: lactam
   term:
@@ -665,7 +665,7 @@
     vi: lactam
   forms:
     en: [lactams]
-  home: O2/14-peptides-and-acyl-transfer
+  home: O2/14-peptides-and-acyl-transfer/05-a-ring-of-four
   prerequisites: [acyl-group]
 - id: disconnection
   term:
