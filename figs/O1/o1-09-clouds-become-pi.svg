@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure o1-09-clouds-become-pi from figs/O1/o1-09-clouds-become-pi.py, function clouds; fig:eli-clouds -->
-<metadata id="m3-figure">{"name": "o1-09-clouds-become-pi", "source": "figs/O1/o1-09-clouds-become-pi.py", "function": "clouds", "labels": ["fig:eli-clouds"], "sha256": "f422f80d7e38530dfeea6ca4e1381e6f04e61466fa456734757e92b76f7de90e", "kind": "orbital", "alt": "Three pictures of two carbon atoms. Left: the cloud of the C-H bond stands up on the left atom, and beside it on the right atom stands the empty back side of the C-Br bond, whose cloud points down. Middle: one pi cloud above and one below both atoms. Right: the C-H cloud is turned to the reader, and beside the back side is no cloud."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-clouds-become-pi", "source": "figs/O1/o1-09-clouds-become-pi.py", "function": "clouds", "labels": ["fig:eli-clouds"], "sha256": "a86b61653bb39ba500c6e6724b9e7a94bd46288e91e368b5f044c4659a6ea03b", "kind": "orbital", "alt": "Three pictures of two carbon atoms. Left: the cloud of the C-H bond stands up on the left atom, and beside it on the right atom stands the empty back side of the C-Br bond, whose cloud points down. Middle: one pi cloud above and one below both atoms. Right: the C-H cloud is turned to the reader, and beside the back side is no cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

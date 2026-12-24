@@ -1,0 +1,57 @@
+# F7, chapter 13. The corners of a floor of two rhombs, and a copy that slides to the best places. The still picture is figs/F7/f7-13-copy-that-never-fits.py.
+# The checks: the corners of the floor cut in Python, and the share of the 236 corners within 8 edges of the middle that come within 0.02 edges of a corner.
+inputs:
+  - key: stop
+    label: {en: "Stop on the way (each one is better than all before)", vi: "Điểm dừng trên đường (điểm sau tốt hơn mọi điểm trước)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 5
+  - key: part
+    label: {en: "How far to this stop, percent", vi: "Đi bao xa đến điểm dừng này, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: far
+    label: {en: "Length of the slide, in edges", vi: "Độ dài lần trượt, tính bằng cạnh"}
+    digits: 2
+  - key: fit
+    label: {en: "Corners that lie on corners, percent", vi: "Số góc nằm trên góc, phần trăm"}
+    digits: 0
+say:
+  start:
+    en: "The copy lies on the floor, and all corners fit. Now slide it."
+    vi: "Bản sao nằm trên sàn, và mọi góc đều khớp. Bây giờ hãy trượt nó."
+  way:
+    en: "Between the good places hardly a corner fits."
+    vi: "Giữa các chỗ tốt hầu như không góc nào khớp."
+  best:
+    en: "Whole fields are green, with blue islands between them. The next stop is better and lies further away. No stop reaches 100."
+    vi: "Cả những vùng lớn màu xanh lá, xen giữa là các đảo xanh dương. Điểm dừng sau tốt hơn và nằm xa hơn. Không điểm dừng nào đạt 100."
+checks:
+  - in: {stop: 1, part: 100}
+    out: {far: 1.000000461769, fit: 38.983050847458, say: best}
+  - in: {stop: 1, part: 0}
+    out: {far: 0, fit: 100, say: start}
+  - in: {stop: 2, part: 100}
+    out: {far: 2.618033719549, fit: 55.932203389831, say: best}
+  - in: {stop: 2, part: 0}
+    out: {far: 0, fit: 100, say: start}
+  - in: {stop: 3, part: 100}
+    out: {far: 3.077684, fit: 61.440677966102, say: best}
+  - in: {stop: 4, part: 100}
+    out: {far: 4.979797, fit: 75, say: best}
+  - in: {stop: 4, part: 0}
+    out: {far: 0, fit: 100, say: start}
+  - in: {stop: 4, part: 50}
+    out: {far: 2.4898985, fit: 0, say: way}
+  - in: {stop: 5, part: 100}
+    out: {far: 8.05748, fit: 83.050847457627, say: best}
+  - in: {stop: 6, part: 100}
+    out: {far: 13.037277, fit: 88.135593220339, say: best}
+  - in: {stop: 6, part: 0}
+    out: {far: 0, fit: 100, say: start}
+  - in: {stop: 6, part: 50}
+    out: {far: 6.5186385, fit: 0, say: way}

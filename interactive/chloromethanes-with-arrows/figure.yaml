@@ -1,0 +1,47 @@
+# F7, chapter 3. Methane and the four chloromethanes, each with the arrow of its measured dipole moment. The still picture is figs/F7/f7-03-chloromethanes-with-arrows.py.
+# The dipole moments in debye are those of the table of Nelson, Lide and Maryott (1967), as in the text. The arrow has 0.8 angstroms for one debye.
+uses: space
+inputs:
+  - key: count
+    label: {en: "Chlorine atoms", vi: "Số nguyên tử chlorine"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: debye
+    label: {en: "Measured dipole moment, D", vi: "Mômen lưỡng cực đo được, D"}
+    digits: 2
+say:
+  td:
+    en: "Four equal corners give several axes. An arrow would have to lie on all of them, so there is none."
+    vi: "Bốn đỉnh giống nhau cho nhiều trục. Mũi tên sẽ phải nằm trên tất cả các trục đó, nên không có mũi tên nào."
+  three:
+    en: "One axis of order 3, and mirrors that hold it. An arrow is allowed, and it lies on this axis."
+    vi: "Một trục bậc 3 và các gương chứa trục đó. Mũi tên được phép có, và nó nằm trên trục này."
+  two:
+    en: "One axis of order 2, and two mirrors that hold it. The arrow lies on the axis, between the two hydrogen atoms."
+    vi: "Một trục bậc 2 và hai gương chứa trục đó. Mũi tên nằm trên trục, ở giữa hai nguyên tử hydrogen."
+checks:
+  - in: {count: 0, turn: 0, tilt: 0}
+    out: {debye: 0, say: td}
+  - in: {count: 1, turn: 0, tilt: 0}
+    out: {debye: 1.87, say: three}
+  - in: {count: 2, turn: 0, tilt: 0}
+    out: {debye: 1.6, say: two}
+  - in: {count: 3, turn: 0, tilt: 0}
+    out: {debye: 1.01, say: three}
+  - in: {count: 4, turn: 0, tilt: 0}
+    out: {debye: 0, say: td}

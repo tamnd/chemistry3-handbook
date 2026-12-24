@@ -9,26 +9,26 @@ inputs:
     step: 1
     start: 6
   - key: area
-    label: {en: "Cross section (nm²)", vi: "Tiết diện va chạm (nm²)"}
+    label: {en: "Cross section (nm²)", vi: "Tiết diện (nm²)"}
     min: 0.05
     max: 1
     step: 0.05
     start: 0.35
 readout:
   - key: all
-    label: {en: "All meetings", vi: "Mọi lần gặp"}
+    label: {en: "All meetings", vi: "Mọi cuộc gặp"}
     unit: "10⁻¹⁰ cm³/s"
     digits: 1
   - key: part
-    label: {en: "Share with enough energy", vi: "Tỉ lệ đủ năng lượng"}
+    label: {en: "Share with enough energy", vi: "Phần có đủ năng lượng"}
     unit: "%"
     digits: 2
   - key: factor
-    label: {en: "Steric factor P", vi: "Hệ số không gian P"}
+    label: {en: "Steric factor P", vi: "Thừa số không gian P"}
     unit: ""
     digits: 4
   - key: need
-    label: {en: "Area that would give P = 1", vi: "Tiết diện cho P = 1"}
+    label: {en: "Area that would give P = 1", vi: "Diện tích để P = 1"}
     unit: "nm²"
     digits: 4
 say:

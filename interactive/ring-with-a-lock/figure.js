@@ -23,6 +23,13 @@ chbFigure("ring-with-a-lock", (function () {
     [1, 5].forEach(function (k) { ["up", "out"].forEach(function (w) { all.push({ k: k, w: w, a: twist(r[0], d, r[k], r[k][w]) }); }); });
     return all;
   }
+  // How much smaller the picture must be so that every ball stays inside. pts has [x, y, z, radius on the page]; room has the free way left, right, up and down.
+  function fit(pts, o, room) {
+    return pts.reduce(function (s, a) {
+      var p = S.place(a, o), r = p.f * a[3], x = p.x - o.cx, y = p.y - o.cy;
+      return Math.min(s, (room[0] - r) / Math.max(-x, 1), (room[1] - r) / Math.max(x, 1), (room[2] - r) / Math.max(-y, 1), (room[3] - r) / Math.max(y, 1));
+    }, 1);
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -33,6 +40,7 @@ chbFigure("ring-with-a-lock", (function () {
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: 216, cy: 128, scale: 36 }, r = ring(), all = [], open = hydrogens(r, v.form);
       function along(c, d, len) { return [0, 1, 2].map(function (i) { return c.at[i] + len * d[i]; }); }
+      o.scale *= fit([along(r[0], v.form === 1 ? r[0].up : r[0].out, CBR).concat(15), along(r[3], r[3].out, 1.9).concat(25)], o, [214, 222, 126, 120]);
       function ln(p, q, color, w, r1, r2) {                            /* from the edge of one ball to the edge of the other */
         var d = minus(q, p), len = Math.sqrt(dot(d, d)), cut = function (s) { return S.place([0, 1, 2].map(function (i) { return p[i] + s * d[i]; }), o); };
         var a = cut(r1 / o.scale / len), b = cut(1 - r2 / o.scale / len);
