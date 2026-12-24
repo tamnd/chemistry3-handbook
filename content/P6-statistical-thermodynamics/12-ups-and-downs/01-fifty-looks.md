@@ -69,8 +69,8 @@ What if it wobbles more? Then the grains come in groups. If they stick together 
 Three windows with the same mean number of grains, each at three moments. Left: grains that keep their distance. Middle: grains that ignore each other. Right: grains in clumps of three. The positions are invented.
 :::
 
-| Quotient of variance and mean | What it tells you |
-| ----- | ------------------------------------------------ |
+| Quotient | What it tells you |
+| ----------- | ------------------------------------------------ |
 | below 1 | the things keep each other away, or there is little room |
 | near 1 | they come and go without a care |
 | above 1 | they come in groups, or something else changes between the looks |
