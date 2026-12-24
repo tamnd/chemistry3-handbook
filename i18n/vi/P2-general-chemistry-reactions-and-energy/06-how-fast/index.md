@@ -1,7 +1,7 @@
 ---
 title: Nhanh đến mức nào?
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/index.md
-source_hash: 3ffa2e81
+source_hash: ab2be36f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Bạn cho \qty{5.0}{mL} một chất lỏng có \qty{0.0400}{mol/L} vitamin C vào cốc rồi thêm nước đến \qty{25}{mL}. Bây giờ nồng độ là bao nhiêu? Chương 2 có sự pha loãng.
-2. Một đường thẳng đi qua hai điểm $(2, 10)$ và $(6, 4)$. Độ dốc của nó là bao nhiêu? Độ dốc của đồ thị nằm ở tập S14 của bộ sách phổ thông.
+2. Một đường thẳng đi qua hai điểm $(2, 10)$ và $(6, 4)$. Độ dốc của nó là bao nhiêu? Độ dốc của đồ thị nằm ở tập math3:S14.
 3. Hydrogen peroxide, $\ce{H2O2}$, biến ion iodide, $\ce{I-}$, thành iodine, $\ce{I2}$. Ion hydrogen, $\ce{H+}$, tham gia phản ứng, và nước được tạo thành. Hãy viết phương trình sao cho số nguyên tử và điện tích cân bằng. Chương 1 của tập này chỉ cách làm.
 4. Đạo hàm của $f(t) = 10 - 3t$ là gì, và nó cho biết gì về đồ thị? Nếu cần, hãy đọc math3:N1, Chương 7.
 5. Với $x$ nào thì $e^x = \frac{1}{2}$? Dùng phím $\ln$ trên máy tính bỏ túi. Logarit nằm ở math3:N1, Chương 16.
