@@ -52,5 +52,5 @@ The seven values of the lab. Filled marks: each row with its own numbers. Open m
 ## Change one thing {#sec:abs-change-one-thing}
 
 - Put −1104.5 kJ/mol into the measured row [@stroh2026]. Where does the point land in @fig:abs-data-one-cycle? Which thing did you leave out of the cycle?
-- A program is wrong by the same 0.09 eV in the energy of $\ce{H2}$ and in the energy of the proton in water. Why does the sum not notice it?
+- A program is wrong by 0.18 eV in the energy of $\ce{H2}$ and by 0.09 eV, with the same sign, in the energy of the proton in water. Why does the sum not notice it?
 - Take the mean of the six computed values. Would you trust it more than the best single row? What would have to be true of their errors?

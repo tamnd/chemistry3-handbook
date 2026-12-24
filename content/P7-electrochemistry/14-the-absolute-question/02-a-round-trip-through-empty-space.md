@@ -76,7 +76,7 @@ A proton gets its water. Outside nothing is near it. Inside it holds on to one m
 How do you measure this number? You cannot take a flask of protons and pour it into water. A nanomole of protons, without partners, on a ball with a radius of 1 cm would have 87 million volts. Ions come in pairs with opposite charge, always. So you can measure what $\ce{H+}$ *and* $\ce{Cl-}$ gain together. For this pair it is 1409 kJ/mol, and nobody argues about it (@exr:abs-split-a-salt). The split between the two is another matter.
 
 ::: figure fig:abs-single-ion-is-an-assumption {fig=p7-14-single-ion-is-an-assumption width=1}
-What is measured, and where an assumption comes in. The sum for a salt is safe. To split it, somebody must decide on a rule that no experiment on the salt itself can test.
+What is measured, and where an assumption comes in. The sum for a salt is safe. To split it into clean shares, somebody must decide on a rule that no experiment on the salt itself can test. A measurement through a real surface needs no rule, but then the skin of the water sits in both shares.
 :::
 
 People have found three doors to the last step.

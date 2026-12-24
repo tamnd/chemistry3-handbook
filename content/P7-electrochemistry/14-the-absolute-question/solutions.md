@@ -140,7 +140,7 @@ Subtract the second from the first and sort.
 
 *Assumptions.* None. $E^\circ$ is the voltage of a cell, and the first two steps of both trips are energies of gases. So the *difference* between two ions of the same charge is measured.
 
-*Proton and chloride.* For a pair with opposite charges only the sum is measured. The unknown share of a single ion enters all ions with one plus in the same way, and all ions with one minus in the opposite way. One number is missing in the whole table of ions, and it is the same for all.
+*Proton and chloride.* For a pair with opposite charges, cells give only the sum. The unknown share of a single ion enters all ions with one plus in the same way, and all ions with one minus in the opposite way. One number is missing in the whole table of ions, and it is the same for all.
 :::
 
 ::: hint exr:abs-skin-of-alcohol
