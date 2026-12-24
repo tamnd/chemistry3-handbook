@@ -67,7 +67,7 @@ The five points of the clock. Left: all points have the same bar, 10 s to each s
 Nothing new has to be derived. In each sum of @der:fit-line every point brings its $w_i$ with it: the mean of the $x$ becomes $\sum w_i x_i/\sum w_i$, and in the same way for $\bar{y}$, $S_{xx}$ and $S_{xy}$. If all weights are equal, they cancel, and you get the old line back.
 
 What are the right weights for the clock? The pairs of runs suggest that a time scatters by a fixed share of itself: the difference of two runs is between 5 and 14 percent of their mean. If each mean is good to 5 percent, the last point has 11 s and the first 2.3 s. The best line then is
-$$ B = 1.57 \pm 0.07\ \mathrm{s/mg}, \qquad A = -18 \pm 4\ \mathrm{s}. $$
+$$ B = \qty{1.57}{} \pm \qty{0.07}{}\ \mathrm{s/mg}, \qquad A = -18 \pm 4\ \mathrm{s}. $$
 With equal votes we had $1.44 \pm 0.09$ and $-7 \pm 9$.
 
 The slope has moved by more than one of its uncertainties. And look at the constant. With equal votes it agreed with zero. Now, if the 5 percent are right, it is four uncertainties away from zero. The short times are sure enough to say that a line through them does not start at zero. So either the clock has a bow, or the zero of the amount is not where we think. This is the bow that we could not decide on in @sec:fit-clock-residuals, and the weights make the question sharper. They do not answer it. For that somebody would have to run the clock with less than 40 mg.

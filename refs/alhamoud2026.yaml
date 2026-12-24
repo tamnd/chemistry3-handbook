@@ -1,0 +1,16 @@
+key: alhamoud2026
+type: article
+authors: [Gadah Abdulaziz Al-Hamoud]
+title: "False Novelty in Antibacterial Natural-Product Discovery: Rediscovery, Structural Misassignment, and a Checkpoint Framework for Early Verification"
+journal: Pharmaceuticals
+volume: 19
+number: 8
+pages: 1182
+year: 2026
+doi: 10.3390/ph19081182
+url: https://doi.org/10.3390/ph19081182
+open: true
+accessed: 2026-12-23
+note: "We read the paper."
+uses:
+  A2/13: "How many printed structures were corrected later, and what went wrong."

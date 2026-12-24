@@ -1,0 +1,20 @@
+id: 4-propan-2-yl-benzoic-acid
+name: "4-(propan-2-yl)benzoic acid"
+formula: C10H12O2
+charge: 0
+smiles: "CC(C)c1ccc(C(=O)O)cc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.5, -0.866]
+    - [2, 0]
+    - [2.5, 0.866]
+    - [1, 0]
+    - [0.5, 0.866]
+    - [-0.5, 0.866]
+    - [-1, 0]
+    - [-2, 0]
+    - [-2.5, -0.866]
+    - [-2.5, 0.866]
+    - [-0.5, -0.866]
+    - [0.5, -0.866]

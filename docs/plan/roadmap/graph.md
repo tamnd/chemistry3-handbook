@@ -310,7 +310,7 @@ Each concept has one home, where it is defined and explained in full. Every othe
 | Radial distribution function | none | P6 | P11, Q5, P23 |
 | Nernst equation | S19 (first look) | P7 | A7, P12, T15, B2 |
 | Pourbaix diagram | none | P7 | M8, T10, E4 |
-| Butler-Volmer equation | none | P12 | P25, T15, T19 |
+| Butler-Volmer equation | none | P7 | P12, P25, M8, T15, T19 |
 | Marcus theory | none | P12 | P19, P20, B2, Q6 |
 | Adsorption isotherms | none | P8 | P13, T5, M10 |
 | Beer-Lambert law | none | A1 | A3, A9, P4, B1 |

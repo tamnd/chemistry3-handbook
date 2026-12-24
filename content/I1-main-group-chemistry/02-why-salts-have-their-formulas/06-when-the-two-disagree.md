@@ -9,7 +9,7 @@ Every beginner in the laboratory learns that they are not alike. A spoon of salt
 ## Too strong for balls {#sec:cyc-too-strong}
 
 Build both numbers for silver chloride. The ladder gives
-$$ 1021.73 - 233.13 + 127.07 = \qty{915.7}{kJ/mol}. $$
+$$ \qty{1021.73}{} - \qty{233.13}{} + \qty{127.07}{} = \qty{915.7}{kJ/mol}. $$
 The estimate of Born and Landé, with $r_0 = \qty{277.5}{pm}$ and the exponent 9.5, gives 783. (By custom silver counts here like krypton, with 10, copper(I) like argon and thallium like xenon.) The gap is 133 kJ/mol. For $\ce{NaCl}$ it was 34.
 
 @fig:cyc-silver-does-not-fit shows the gap for more salts. The alkali metals make a low row. Silver, thallium and copper stand far above it.
@@ -65,7 +65,7 @@ Two ways down from the free ions, for NaCl and for AgCl. Left in each half the c
 
 ::: example ex:cyc-hydration (Salt and silver chloride in water)
 The table has $\ce{Na+}$ in water at −240.12 and $\ce{Cl-}$ in water at −167.16 kJ/mol, together −407.28. The free ions lie at $609.36 - 233.13 = 376.23$. So the water brings them down by 783.5 kJ/mol. The crystal brings them down by 787.4. To dissolve one mole of salt costs
-$$ 787.4 - 783.5 = \qty{3.9}{kJ/mol}. $$
+$$ \qty{787.4}{} - \qty{783.5}{} = \qty{3.9}{kJ/mol}. $$
 Salt cools its water a little. Two giants of nearly 800 pull against each other, and what you notice is the small rest.
 
 For silver chloride the water gives 850.2 and the crystal 915.7. The rest is 65.5 kJ/mol, and hardly anything dissolves.

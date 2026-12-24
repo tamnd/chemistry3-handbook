@@ -1,0 +1,12 @@
+key: sundialsroberts2026
+type: web
+title: "cvRoberts_dns.c, an example of the library SUNDIALS, with the file of its output"
+authors: [S. D. Cohen, A. C. Hindmarsh, R. Serban]
+publisher: "Lawrence Livermore National Laboratory, on GitHub"
+year: 2026
+url: "https://github.com/LLNL/sundials/blob/main/examples/cvode/serial/cvRoberts_dns.c"
+accessed: 2026-12-24
+open: true
+note: "The three equations with 0.04, 1e4 and 3e7, and the sentence that the problem is stiff. The file says that the problem comes from chemical kinetics. Its output at 40 s is 0.7158017, 9.185037e-06 and 0.2841892."
+uses:
+  F5/08: "The three steps of A, B and C as a known test for programs, and the output of a library as a second opinion."

@@ -1,0 +1,14 @@
+key: schmid2022
+type: article
+authors: [Michael Schmid, David Rath, Ulrike Diebold]
+title: "Why and How Savitzky-Golay Filters Should Be Replaced"
+journal: ACS Measurement Science Au
+volume: 2
+number: 2
+year: 2022
+pages: 185-196
+doi: 10.1021/acsmeasuresciau.1c00054
+open: true
+note: "Read at PubMed Central. The filters keep the height of a peak well, but they press down fast noise badly, and near the ends of the data they make artifacts."
+uses:
+  F5/07: "The weak sides of the parabola filter."

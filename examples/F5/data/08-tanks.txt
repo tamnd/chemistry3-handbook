@@ -1,0 +1,4 @@
+# invented: three tanks in a row, for a problem of Chapter 8
+A -> B ; 0.5
+B -> C ; 2
+C -> D ; 0.1

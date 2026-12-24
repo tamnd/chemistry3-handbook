@@ -18,3 +18,10 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | `03-sample-second.csv` | 3 | computed | each number of `03-sample-first.csv` times 0.5 and plus 0.020, with three decimals |
 | `05-cup.csv` | 5 | computed | a cup in a room of 21 °C: 21 + u/(1 - u/60) + 3 exp(-t/1.5) with u = 16.1 exp(-0.014 t), t in minutes, with one decimal; nobody measured it |
 | `05-run-26.csv` | 5 | computed | a copy of the 16 readings of run 26 in `data/P2/daniels-johnston-1921`; the last line of that file has the word `inf` and is left out, no number is changed |
+| `07-three-lines.csv` | 7 | computed | the record of an interferometer that never existed: 1,024 readings, each four waves of 632.8 nm further on, from three lines and noise. `make_record` in `figs/F5/_f5_07.py` made it, with the seed 7. Where the lines are stands in the lab of the chapter |
+| `08-four.txt` | 8 | invented | four steps of A, B, C, D and E for a problem; no fault |
+| `08-lost.txt` | 8 | invented | the four steps of the decay of dinitrogen pentoxide, with constants rounded from Chapter 6 of volume P4; the last step makes one NO2 and must make two, so nitrogen gets lost |
+| `08-robertson.txt` | 8 | invented | the three steps of A, B and C of Table E of the plan of this volume; the constants are those of a known test for programs, and no reaction has them |
+| `08-swing.txt` | 8 | invented | three steps in which X and Y swing, for a problem; no fault |
+| `08-tanks.txt` | 8 | invented | three decays one after the other, for a problem; no fault |
+| `11-fifty-lines.txt` | 11 | invented | fifty molecules as SMILES, each with its name and the formula that it should have; one line has a digit without a partner, and one line has an atom too few |

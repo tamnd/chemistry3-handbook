@@ -42,7 +42,7 @@ def setup(c):
         for e in (a, b):
             c.segment(at(e, 22), at(e, 24), width=0.7)
     for x, y, words in ((LAMP - 1.5, 11, "lamp"), (PAPER + 1.2, 16.5, "white paper"), (PAPER, -3, "heavy books"), (CUP, -3, "cup in a tray"), (CUP, 16.5, "red water"), ((SLIT + FILM) / 2, 11, "box"),
-                        ((SLIT + FILM) / 2, -3, "dry books"), (SLIT + 1, 17.5, "slit"), (FILM - 1.5, 17.5, "film"), (FILM + 4, 20.5, "phone")):
+                        ((SLIT + FILM) / 2, -3, "dry books"), (SLIT + 1, 17.5, "slit"), (FILM - 3.5, 17.5, "film"), (FILM + 4, 20.5, "phone")):
         text(c, *at(x, y), words, pos="right" if words == "white paper" else "center", gap=0 if words == "white paper" else 3)
     text(c, *at(CUP, -7), "label: not for drinking")
     text(c, *at(LAMP - 5, -3), "battery", pos="right", gap=0)

@@ -28,7 +28,7 @@ say:
     vi: "Gần nước chuẩn. Nước máy nằm bên trái và nước cam nằm bên phải."
   glasses:
     en: "The two glasses stand far apart. The bars show one standard uncertainty."
-    vi: "Hai cốc nằm cách xa nhau. Vạch ngang cho biết một độ không đảm bảo chuẩn."
+    vi: "Hai cốc nằm cách xa nhau. Vạch ngang cho biết một độ không đảm bảo đo chuẩn."
 # By hand: the ruler in view is 2000 / 2^z permil long, so 2000, 250 and 62.5 for z = 0, 3 and 5 around the middle, and one
 # permil is 0.15576 heavy atoms for a million light ones.
 checks:

@@ -1,0 +1,60 @@
+# A2, chapter 10. The COSY map of linalool, drawn with equal steps between the nine proton signals a to i. The still picture is
+# figs/A2/a2-10-cosy-linalool.py. The pairs are the spots with a twin on the other side of the diagonal that the chapter uses. The measured map
+# has more marks (i with f and g, f with e, e with b), which may be the crossing feet of tall signals (data/A2/bmrb-maps).
+inputs:
+  - key: signal
+    label: {en: "Signal, 1 for a to 9 for i", vi: "Tín hiệu, từ 1 là a đến 9 là i"}
+    min: 1
+    max: 9
+    step: 1
+    start: 5
+readout:
+  - key: shift
+    label: {en: "Shift in ppm", vi: "Độ chuyển dịch, ppm"}
+    digits: 2
+  - key: strong
+    label: {en: "Partners over three bonds", vi: "Số bạn cặp qua ba liên kết"}
+    digits: 0
+  - key: weak
+    label: {en: "Partners over four bonds", vi: "Số bạn cặp qua bốn liên kết"}
+    digits: 0
+say:
+  a:
+    en: "a has two partners, b and d. They are the two hydrogen atoms at the end of the double bond."
+    vi: "a có hai bạn cặp là b và d. Đó là hai hydrogen ở đầu của liên kết đôi."
+  b:
+    en: "b talks to a. The walk a, b, d ends here, because the next carbon atom has no hydrogen."
+    vi: "b trò chuyện với a. Đường đi a, b, d dừng ở đây, vì nguyên tử carbon kế tiếp không có hydrogen."
+  c:
+    en: "c has a strong partner, e, and two weak ones, f and g, over four bonds."
+    vi: "c có một bạn cặp mạnh là e, và hai bạn cặp yếu là f và g, qua bốn liên kết."
+  d:
+    en: "d talks to a, as b does."
+    vi: "d trò chuyện với a, giống như b."
+  e:
+    en: "e stands in the middle: c on one side, h on the other. This is the longest walk of the map."
+    vi: "e đứng ở giữa: một bên là c, bên kia là h. Đây là đường đi dài nhất trên tấm bản đồ."
+  f:
+    en: "f has one weak spot that we use, with c, over four bonds and the double bond. The measured map also has marks of f with e and i. We do not trust them."
+    vi: "f có một đốm yếu mà ta dùng, với c, qua bốn liên kết, trong đó có liên kết đôi. Tấm bản đồ đo được còn có dấu của f với e và với i. Ta không tin các dấu ấy."
+  g:
+    en: "g has one weak spot that we use, with c, as f does. A mark of g with i is left out."
+    vi: "g có một đốm yếu mà ta dùng, với c, giống như f. Ta bỏ qua dấu của g với i."
+  h:
+    en: "h talks to e. On its other side stands the C-OH, a wall without hydrogen."
+    vi: "h trò chuyện với e. Phía bên kia là nhóm C-OH, một bức tường không có hydrogen."
+  i:
+    en: "i is a singlet and has no partner. The measured map has marks of i with f and g, and we do not use them. HMBC must help."
+    vi: "i là một vạch đơn và không có bạn cặp nào. Tấm bản đồ đo được có dấu của i với f và g, nhưng ta không dùng chúng. Phải nhờ đến HMBC."
+# Counted by hand in the formula of linalool.
+checks:
+  - in: {signal: 1}
+    out: {shift: 5.91, strong: 2, weak: 0, say: a}
+  - in: {signal: 3}
+    out: {shift: 5.12, strong: 1, weak: 2, say: c}
+  - in: {signal: 5}
+    out: {shift: 2.03, strong: 2, weak: 0, say: e}
+  - in: {signal: 6}
+    out: {shift: 1.69, strong: 0, weak: 1, say: f}
+  - in: {signal: 9}
+    out: {shift: 1.28, strong: 0, weak: 0, say: i}
