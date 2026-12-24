@@ -1415,6 +1415,46 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: graph (of a molecule)
+    vi: đồ thị (của một phân tử)
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: neighbour (of an atom)
+    vi: láng giềng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: table of neighbours
+    vi: bảng láng giềng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring count
+    vi: số vòng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: piece (of a graph)
+    vi: mảnh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recursion
+    vi: đệ quy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pointer
+    vi: con trỏ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: canonical line
+    vi: dòng chính tắc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: table
     vi: bảng
     home: F5
