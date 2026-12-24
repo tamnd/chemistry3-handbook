@@ -18,10 +18,10 @@ Read this first. Nothing here is hotter than the room. But a glass can break, a 
 
 - **The cup:** take a smooth one of metal. Only when you have none, take a glass, and never one that is hot or has a crack. In the bathroom it is the metal cup only, because the floor is wet and feet are bare.
 - **How much:** one cup with 200 mL of water, and at most 200 g of ice.
-- **The ice:** a spoon moves it, because ice from a freezer can stick to wet fingers. No child under six years is in the room, because a piece of ice can block the throat of a small child.
+- **The ice:** a spoon moves it, because ice from a freezer can stick to wet fingers. No child under six years and no animal is in the room, because a piece of ice can block the throat of a small child. If somebody chokes, call the emergency number at once.
 - **The thermometer:** one without mercury. It only measures. The spoon stirs, never the thermometer, because its glass can break.
 - **The button battery:** a thermometer with a display can have one, and a small child who swallows it can be badly hurt within two hours [@poisoncontrolbattery2026]. So its lid stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
-- **Eyes:** cold water needs no safety glasses, because nothing burns, breaks or flies when the spoon stirs gently.
+- **Eyes:** cold water needs no safety glasses, because nothing burns or flies when the spoon stirs gently.
 - **The floor:** wipe up each drop at once.
 - **Broken glass:** an adult picks it up, with gloves or with a brush and a pan, and not a child.
 - **Throw away:** water and ice go into the sink.
