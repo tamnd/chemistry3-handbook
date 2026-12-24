@@ -8,15 +8,15 @@ inputs:
     start: 0
 readout:
   - key: ways
-    label: {en: "Ways that the sheet still allows", vi: "Số cách mà phiếu còn cho phép"}
+    label: {en: "Ways that the sheet still allows", vi: "Số cách mà tờ phổ còn cho phép"}
     digits: 0
   - key: strokes
-    label: {en: "Strokes in your margin", vi: "Số vạch ở lề của bạn"}
+    label: {en: "Strokes in your margin", vi: "Số gạch ở lề của bạn"}
     digits: 0
 say:
   none:
     en: "You have three groups and a ring, and ten ways to join them. You are stuck in step 6."
-    vi: "Bạn có ba nhóm và một vòng, và mười cách để nối chúng. Bạn đang mắc ở bước 6."
+    vi: "Bạn có ba nhóm và một vòng, và mười cách để nối chúng. Bạn đang kẹt ở bước 6."
   where:
     en: "First hint, where to look: is there a comb with 8 Hz among the lines of the ring? It names a place and no result."
     vi: "Gợi ý thứ nhất, nhìn vào đâu: trong các vạch của vòng có chiếc lược nào với bước 8 Hz không? Nó chỉ ra một chỗ, không cho kết quả."
@@ -25,7 +25,7 @@ say:
     vi: "Gợi ý thứ hai, nghĩa là gì: không có, vậy không có hai nguyên tử hydrogen nào của vòng nằm cạnh nhau. Phần còn lại chỉ là một bước nhỏ."
   joins:
     en: "Third hint, how it joins: the groups sit in 1, 3 and 5. Now only the names of the lines are left for you."
-    vi: "Gợi ý thứ ba, nối ra sao: các nhóm ngồi ở vị trí 1, 3 và 5. Giờ bạn chỉ còn phải đặt tên cho các vạch."
+    vi: "Gợi ý thứ ba, nối ra sao: các nhóm đứng ở 1, 3 và 5. Giờ bạn chỉ còn phải đặt tên cho các vạch."
 # The first hint shows a place and strikes nothing out; nine of the ten ways have two hydrogen atoms side by side.
 checks:
   - in: {hint: 0}

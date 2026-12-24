@@ -30,7 +30,7 @@ We do not derive this rule here. Where a chapter of this volume turns a height i
 
 ::: example ex:hil-height-and-time (Four hills and their clocks)
 How long does half of a substance need to cross a hill of 80 kJ/mol at 25 °C? First the rate constant:
-$$ k = \qty{6.21e12}{1/s} \times e^{-80/2.479} = \qty{6.21e12}{1/s} \times \qty{9.65e-15}{} = \qty{0.060}{1/s}. $$
+$$ k = \qty{6.21e12}{1/s} \times e^{-80/\qty{2.479}{}} = \qty{6.21e12}{1/s} \times \qty{9.65e-15}{} = \qty{0.060}{1/s}. $$
 The half-life of a reaction of the first order is $\ln 2/k$ (@der:fas-half-life), here $0.693/0.060 = \qty{11.6}{s}$.
 
 Now go up in tens. Each 10 kJ/mol divides $k$ by $e^{10/2.479} = 56.5$. So each half-life is 56.5 times the one before. It is 11 minutes for 90 kJ/mol, 10 hours for 100, 24 days for 110, and 3.7 years for 120.
@@ -56,7 +56,7 @@ The share of the tries with at least a given energy, $e^{-E/RT}$, at two tempera
 
 ::: example ex:hil-warm-hand (Ten degrees)
 In 1935 chemists in London measured how fast iodide changes places with the iodine of 2-iodooctane. From four temperatures they found an activation energy; our own line through their points gives 75.4 kJ/mol [@hughes1935]. What do ten degrees do, from 25 to 35 °C?
-$$ \frac{k_{35}}{k_{25}} = \exp\left(\frac{75.4}{\qty{0.0083145}{}}\left(\frac{1}{298.15} - \frac{1}{308.15}\right)\right) = e^{0.987} = 2.7 $$
+$$ \frac{k_{35}}{k_{25}} = \exp\left(\frac{\qty{75.4}{}}{\qty{0.0083145}{}}\left(\frac{1}{\qty{298.15}{}} - \frac{1}{\qty{308.15}{}}\right)\right) = e^{\qty{0.987}{}} = \qty{2.7}{} $$
 The warmth of a hand makes this reaction nearly three times faster.
 :::
 

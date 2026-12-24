@@ -38,7 +38,7 @@ Two constants in @fig:con-before-and-after-2019 were never voted on, and still t
 
 ::: derivation der:con-exact (Two constants that became exact for nothing) {lean="none: products of numbers that are exact by definition"}
 The Boltzmann constant $k_\mathrm{B}$ belongs to one particle, and the gas constant $R$ to one mole of them:
-$$ R = N_\mathrm{A}\,k_\mathrm{B} = 6.02214076\times10^{23} \times 1.380649\times10^{-23} = 8.31446261815324 $$
+$$ R = N_\mathrm{A}\,k_\mathrm{B} = \qty{6.02214076e23}{} \times \qty{1.380649e-23}{} = \qty{8.31446261815324}{} $$
 in J/(mol K). In the same way the Faraday constant $F$ is the charge of one mole of elementary charges:
 $$ F = N_\mathrm{A}\,e. $$
 Both factors have no uncertainty, so the product has none.
@@ -72,7 +72,7 @@ Until 2019 the molar mass constant $M_\mathrm{u}$ was exactly 1 g/mol, and carbo
 *Before.* The table of 2018 had 0.99999999965(30) g/mol [@codataolder2026].
 
 *Compare.* The value moved by 0.00000000140 g/mol. In uncertainties of 2018 this is
-$$ \frac{0.00000000140}{0.00000000030} = 4.7. $$
+$$ \frac{\qty{0.00000000140}{}}{\qty{0.00000000030}{}} = \qty{4.7}{}. $$
 
 *Look back.* For your balance this is nothing; @ex:usi-mole-2019 has the sum. For the people who made the table of 2018 it is much. With honest bars, a step of 4.7 should almost never happen.
 :::

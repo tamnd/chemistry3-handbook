@@ -8,5 +8,6 @@ accessed: 2026-12-23
 open: true
 note: The edges of the cell are a = 4.9135 and c = 5.4050 angstroms, and the cell has three units SiO2. The measured density is 2.65 g/cm3.
 uses:
+  F5/12: "The cell and the density of quartz."
   I1/08: The formula and the hardness of quartz.
   S14/11: "The density of quartz, 2.65 g/cm3."
