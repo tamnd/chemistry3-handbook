@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure o1-04-dye-with-and-without from figs/O1/o1-04-dye-with-and-without.py, function dye_with_and_without; fig:psh-dye -->
-<metadata id="m3-figure">{"name": "o1-04-dye-with-and-without", "source": "figs/O1/o1-04-dye-with-and-without.py", "function": "dye_with_and_without", "labels": ["fig:psh-dye"], "sha256": "4f996c337ce919223578649da0aebd30303401fece15dc7952e76437f300ff3e", "kind": "structure", "alt": "Two skeletal formulas of the same long molecule: a ring with OH and OCH3 at each end, and between them a chain of seven carbon atoms with double bonds, C=O and OH. The upper one is on a yellow field. In the lower one, on a red field, the oxygen atom at the left end has no hydrogen atom, three lone pairs and a minus sign."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-dye-with-and-without", "source": "figs/O1/o1-04-dye-with-and-without.py", "function": "dye_with_and_without", "labels": ["fig:psh-dye"], "sha256": "9d56487cf85a0f8b5d35b5526fb016a14b779423daa1ff7a2dab131bbd9529e7", "kind": "structure", "alt": "Two skeletal formulas of the same long molecule: a ring with OH and OCH3 at each end, and between them a chain of seven carbon atoms with double bonds, C=O and OH. The upper one is on a yellow field. In the lower one, on a red field, the oxygen atom at the left end has no hydrogen atom, three lone pairs and a minus sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

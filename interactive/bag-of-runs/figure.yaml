@@ -10,20 +10,20 @@ inputs:
     start: 300
 readout:
   - key: uk
-    label: {en: "Scatter of <var>K</var><sub>M</sub> (program: 0.45)", vi: "Độ tản mát của <var>K</var><sub>M</sub> (chương trình: 0,45)"}
+    label: {en: "Scatter of <var>K</var><sub>M</sub> (program: 0.45)", vi: "Độ phân tán của <var>K</var><sub>M</sub> (chương trình: 0,45)"}
     unit: "µmol/L"
     digits: 2
   - key: uv
-    label: {en: "Scatter of <var>V</var> (program: 0.004)", vi: "Độ tản mát của <var>V</var> (chương trình: 0,004)"}
+    label: {en: "Scatter of <var>V</var> (program: 0.004)", vi: "Độ phân tán của <var>V</var> (chương trình: 0,004)"}
     unit: "µmol/(L s)"
     digits: 3
 say:
   first:
     en: "One bag gives one pair. It says nothing about the scatter yet. Draw the next one."
-    vi: "Một túi cho một cặp số. Nó chưa nói gì về độ tản mát. Hãy rút túi tiếp theo."
+    vi: "Một túi cho một cặp số. Nó chưa nói gì về độ phân tán. Hãy rút túi tiếp theo."
   few:
     en: "With a few bags the scatter still jumps. Go on, and watch the two numbers settle."
-    vi: "Với vài túi, độ tản mát còn nhảy nhiều. Hãy rút tiếp và xem hai con số ổn định dần."
+    vi: "Với vài túi, độ phân tán còn nhảy nhiều. Hãy rút tiếp và xem hai con số ổn định dần."
   many:
     en: "The cloud is long and thin: a large K comes with a large V. The small cross covers only its middle."
     vi: "Đám mây dài và hẹp: K lớn đi cùng V lớn. Dấu cộng nhỏ chỉ che được phần giữa."

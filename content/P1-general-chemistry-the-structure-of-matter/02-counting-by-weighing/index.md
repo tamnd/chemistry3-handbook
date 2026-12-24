@@ -35,10 +35,10 @@ After this chapter you can:
 ## Are you ready?
 
 1. A bag holds 12 equal marbles and weighs 60 g without its cloth. What does one marble weigh? How many are in a bag of 200 g?
-2. Write 0.000 25 and 3,400,000 with powers of ten. Volume S15 of the school books has them.
+2. Write 0.000 25 and 3,400,000 with powers of ten. Volume math3:S15 has them.
 3. Compute $(6\times10^{23}) \times (2\times10^{-2})$ and $(6\times10^{23}) / (3\times10^{22})$.
 4. One atom of carbon has a mass of 12.011 u on the average, and one atom of oxygen 15.999 u. What is the mass of one molecule of $\ce{CO2}$ in u? The table of atomic masses is in @sec:p1-tables.
-5. A current of \qty{0.5}{A} flows for \qty{20}{s}. How much charge has passed? Volume S18 has the current.
+5. A current of \qty{0.5}{A} flows for \qty{20}{s}. How much charge has passed? Volume physics3:S11 has the current.
 
 The answers are 5 g and 40 marbles; $2.5\times10^{-4}$ and $3.4\times10^{6}$; $1.2\times10^{22}$ and 20; 44.009 u; \qty{10}{C}.
 

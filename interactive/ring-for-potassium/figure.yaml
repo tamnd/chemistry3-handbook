@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: guest
-    label: {en: "Potassium ion (0 no, 1 yes)", vi: "Ion potassium (0: không, 1: có)"}
+    label: {en: "Potassium ion (0 no, 1 yes)", vi: "Ion potassium (0 không, 1 có)"}
     min: 0
     max: 1
     step: 1
@@ -37,10 +37,10 @@ readout:
 say:
   full:
     en: "Six oxygen atoms, all nearly equally far away, hold the ion in the middle. Outside there is only carbon and hydrogen, so the whole thing goes into a plastic film."
-    vi: "Sáu nguyên tử oxygen, gần như cách đều, giữ ion ở giữa. Bên ngoài chỉ có carbon và hydrogen, nên cả khối tan được trong một màng nhựa."
+    vi: "Sáu nguyên tử oxygen, gần như cách đều, giữ ion ở giữa. Bên ngoài chỉ có carbon và hydrogen, nên cả khối tan được vào một màng nhựa."
   empty:
     en: "The ring without its guest, drawn in the shape that it has round the ion. The picture does not say which shape a free ring has."
-    vi: "Cái vòng khi không có khách, vẽ theo hình dạng của nó lúc ôm ion. Hình này không cho biết cái vòng tự do có hình dạng nào."
+    vi: "Vòng khi không có khách, vẽ theo hình dạng của nó khi ôm ion. Hình này không cho biết vòng tự do có hình dạng nào."
 checks:
   - in: {guest: 1, turn: 0, tilt: 0}
     out: {near: 2.7768460526287733, far: 2.8115280542793806, z: 1, say: full}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-09-error-one-after-another from figs/F5/f5-09-totals.py, function one_after_another; fig:eqc-error-order -->
-<metadata id="m3-figure">{"name": "f5-09-error-one-after-another", "source": "figs/F5/f5-09-totals.py", "function": "one_after_another", "labels": ["fig:eqc-error-order"], "sha256": "cd28957fdf536739665f1d2d232c62d794f70ee3c6c92b511fba8cdf8df56a53", "kind": "drawing", "alt": "Two pictures. Left, with a red cross, the wrong idea: three reactions stand in a queue at a counter and take stones one after the other. Right, with a green tick, what is true: calcium, carbonate, H plus, phosphate and ammonia are joined by lines to the words they are part of, all at once."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-error-one-after-another", "source": "figs/F5/f5-09-totals.py", "function": "one_after_another", "labels": ["fig:eqc-error-order"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "alt": "Two pictures. Left, with a red cross, the wrong idea: three reactions stand in a queue at a counter and take stones one after the other. Right, with a green tick, what is true: calcium, carbonate, H plus, phosphate and ammonia are joined by lines to the words they are part of, all at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,50 @@
+title: Chất hết trước
+budget: 38
+concepts: [reagent-in-excess]
+figures:
+  - s15-07-bread-and-cheese
+  - s15-07-guess-the-line
+  - s15-07-sandwich-recipe
+  - s15-07-made-and-left
+  - s15-07-two-tables-of-food
+  - s15-07-sandwiches-beside-molecules
+  - s15-07-check-bicycles
+  - s15-07-box-with-a-rest
+  - s15-07-before-and-after-box
+  - s15-07-wrong-after-box
+  - s15-07-three-boxes
+  - s15-07-fewer-but-left-over
+  - s15-07-check-draw-the-rest
+  - s15-07-two-masses-two-roads
+  - s15-07-need-and-have
+  - s15-07-smaller-mass-stays
+  - s15-07-misconception-smaller-mass
+  - s15-07-sum-in-five-lines
+  - s15-07-three-views-run-out
+  - s15-07-check-two-masses
+  - s15-07-five-cups
+  - s15-07-walk-over-the-corner
+  - s15-07-left-and-right-of-the-corner
+  - s15-07-one-last-spoon
+  - s15-07-run-until-one-is-gone
+  - s15-07-corner-moves
+  - s15-07-check-read-corner
+  - s15-07-rest-has-a-mass
+  - s15-07-why-use-too-much
+  - s15-07-start-change-end
+  - s15-07-quotients
+  - s15-07-lab-five-cups
+  - s15-07-lab-graph
+  - s15-07-data-lab-corner
+  - s15-07-problem-boxes-after
+  - s15-07-problem-two-lines
+  - s15-07-answer-draw-the-rest
+  - s15-07-solution-boxes-after
+  - s15-07-summary-need-and-have
+sims: []
+data: []
+sources: [ateba2025, ciaaw2026, epaco2026, huddle1996, ligerbelair2021, nurrenbern1987, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolvinegar2026, wikipediabakingsoda2026]
+source: content/S15-moles-and-equations/07-the-first-to-run-out/chapter.yaml
+source_hash: a72f57b0
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,7 @@
+"base in mol/L": "base, mol/L"
+"constant in $10^{-5}$ 1/s": "hằng số, $10^{-5}$ 1/s"
+"without the base": "không có base"
+"with the base": "có base"
+"equal parts": "bằng nhau"
+"slope 4.75": "độ dốc 4.75"
+"The constant against the amount of base from 0 to 0.2 mol/L. A straight line starts at 0.237 on the upright axis, not at zero, and rises to 1.19. A level band below 0.237 is the part without the base, and the wedge above it is the part with the base. At 0.05 mol/L both parts are equal.": "Hằng số theo lượng base từ 0 đến 0,2 mol/L. Một đường thẳng bắt đầu ở 0,237 trên trục đứng, không phải ở 0, và đi lên đến 1,19. Dải nằm ngang dưới 0,237 là phần không có base, còn hình nêm phía trên nó là phần có base. Ở 0,05 mol/L hai phần bằng nhau."

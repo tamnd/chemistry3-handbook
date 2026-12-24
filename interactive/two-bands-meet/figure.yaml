@@ -2,14 +2,14 @@
 # The still picture is figs/S15/s15-12-two-bands-meet.py, for a loss of 2.50 g and the half widths 0.01, 0.10 and 0.50 g.
 inputs:
   - key: x
-    label: {en: "Loss on the scale", vi: "Khối lượng mất đi trên cân"}
+    label: {en: "Loss on the scale", vi: "Độ hao trên cân"}
     unit: "g"
     min: 2.3
     max: 2.8
     step: 0.01
     start: 2.5
   - key: w
-    label: {en: "Half width of the loss", vi: "Nửa bề rộng"}
+    label: {en: "Half width of the loss", vi: "Nửa bề rộng của độ hao"}
     unit: "g"
     min: 0.01
     max: 0.6
@@ -27,7 +27,7 @@ readout:
 say:
   apart:
     en: "The bands stay apart. Something is there that nobody has counted yet."
-    vi: "Hai dải tách rời nhau. Có điều gì đó chưa ai tính đến."
+    vi: "Hai dải tách rời nhau. Ở đó có một điều chưa được tính đến."
   meet:
     en: "The bands meet. The two numbers agree as well as anybody can tell."
     vi: "Hai dải gặp nhau. Hai con số khớp nhau trong chừng mực ta biết được."

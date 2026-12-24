@@ -1,0 +1,36 @@
+page,name_in_the_paper,litres,minutes,mu
+44,Bromotetraminpurpureobromid,125,0,282.3
+46,Bromopraseokobaltbromid,500,0,190.6
+46,Bromopraseokobaltbromid,500,5,288.0
+46,Bromopraseokobaltbromid,500,10,325.5
+46,Bromopraseokobaltbromid,500,15,340.7
+46,Bromopraseokobaltbromid,500,20,347.8
+46,Bromopraseokobaltbromid,500,40,363.5
+49,Platosemidiamminchlorid,1000,0,1.17
+49,Platosemidiamminchlorid,1000,2,1.81
+49,Platosemidiamminchlorid,1000,4,2.41
+49,Platosemidiamminchlorid,1000,10,2.61
+49,Platosemidiamminchlorid,1000,15,4.33
+49,Platosemidiamminchlorid,1000,30,11.03
+49,Platosemidiamminchlorid,1000,180,21.87
+51,Platiniamminchlorid,1000,0,3.52
+51,Platiniamminchlorid,1000,1,4.43
+51,Platiniamminchlorid,1000,4,8.17
+51,Platiniamminchlorid,1000,7,11.95
+51,Platiniamminchlorid,1000,10,14.92
+51,Platiniamminchlorid,1000,15,20.15
+51,Platiniamminchlorid,1000,20,23.88
+51,Platiniamminchlorid,1000,60,33.40
+51,Platinisemidiamminchlorid,1000,0,6.99
+51,Platinisemidiamminchlorid,1000,2,9.02
+51,Platinisemidiamminchlorid,1000,4,11.04
+51,Platinisemidiamminchlorid,1000,7,14.62
+51,Platinisemidiamminchlorid,1000,10,16.63
+51,Platinisemidiamminchlorid,1000,15,20.52
+54,Zweites Salz von Cossa,125,0,108.5
+54,Zweites Salz von Cossa,125,1,114.4
+54,Zweites Salz von Cossa,125,5,130.7
+54,Zweites Salz von Cossa,125,10,141.6
+54,Zweites Salz von Cossa,125,20,175.8
+54,Zweites Salz von Cossa,125,30,190.4
+54,Zweites Salz von Cossa,125,360,211.8

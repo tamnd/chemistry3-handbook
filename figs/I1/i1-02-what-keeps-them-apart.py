@@ -58,10 +58,10 @@ def two_clouds_meet(*panels):
             foot = s * 0.42
             c.arrow((foot + s * f, -1.42), (foot, -1.42), color=PULL, width=2.2)
             if g > 0.1:
-                c.arrow((foot, -1.72), (foot + s * g, -1.72), color=PUSH, width=2.2)
+                c.arrow((foot, -1.81), (foot + s * g, -1.81), color=PUSH, width=2.2)
         c.text((0, -1.42), "pull", color=PULL, size="footnotesize")
         if g > 0.1:
-            c.text((0, -1.74), "push", color=PUSH, size="footnotesize")
+            c.text((0, -1.83), "push", color=PUSH, size="footnotesize")
         c.caption = words
 
 
