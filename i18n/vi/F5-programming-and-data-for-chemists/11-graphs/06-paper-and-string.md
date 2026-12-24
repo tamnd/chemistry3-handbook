@@ -49,7 +49,7 @@ Trò chơi này dành cho hai người từ mười tuổi trở lên. Bạn c�
 **Chơi.**
 
 5. Một bạn làm *dòng chữ*. Bạn ấy đọc một kí tự rồi chờ cho đến khi người kia nói "tiếp". Các kí tự có tên: "C", "mở ngoặc", "đóng ngoặc", "một".
-6. Người kia làm *chương trình*. Bạn ấy đặt các hình tròn xuống theo thứ tự các số và làm theo @alg:gph-read. Một liên kết là một sợi dây từ hình tròn này sang hình tròn kia. Trước mỗi nước đi, hãy nói số của quy tắc.
+6. Người kia làm *chương trình*. Bạn ấy đặt các hình tròn xuống theo thứ tự các số và làm theo @alg:gph-read. Một liên kết là một sợi dây từ hình tròn này sang hình tròn kia. Trước mỗi lần đi, hãy nói số của quy tắc.
 7. Khi hết dòng, hãy nhìn cái chồng và hai cái ô. Chúng có trống không?
 8. Đếm số hình tròn và số sợi dây. Viết lại.
 9. Bây giờ lấy dây đi, mỗi lần một sợi. Một sợi chỉ được bỏ nếu không có nó mà mọi hình tròn vẫn dính với nhau. Đặt nó bên cạnh bàn. Dừng khi sợi nào cũng cần.
