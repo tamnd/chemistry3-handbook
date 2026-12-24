@@ -178,10 +178,6 @@ In this group $z$ is $\mathrm{A_{2u}}$, and $x$, $y$ are $\mathrm{E_{1u}}$. The 
 (d) Somebody replaces one hydrogen atom of benzene with the heavy one, deuterium. The springs stay the same. Which moves are left? In the new group $\mathrm{C_{2v}}$, with the axis through the changed corner, the 30 vibrations are $11\mathrm{A_1} + 3\mathrm{A_2} + 6\mathrm{B_1} + 10\mathrm{B_2}$. How many can now take infrared light? Do you expect 27 strong bands?
 :::
 
-::: hint exr:see-benzene-silent
-Count each $\mathrm{E}$ as two vibrations and as one place. For (c) and (d), ask what happens to a forbidden band when the molecule loses moves.
-:::
-
 ::: exercise exr:see-same-count {level=3 kind=computation}
 A compound $\ce{MA2B2}$ could be a tetrahedron, or flat with the two atoms A side by side (cis), or flat with the two atoms A opposite (trans). The vibrations are:
 
@@ -198,10 +194,6 @@ A compound $\ce{MA2B2}$ could be a tetrahedron, or flat with the two atoms A sid
 (b) Which two shapes can the count never tell apart? Does it help to count only the stretches of the bonds M-A?
 
 (c) Think of a way to decide between these two that has nothing to do with light. How many *different* substances $\ce{MA2B2}$ can there be if the shape is a tetrahedron, and how many if it is flat?
-:::
-
-::: hint exr:see-same-count
-For (c), put the two atoms A at two corners of a square in all possible ways, and then at two corners of a tetrahedron. Count only the forms that no turning makes equal.
 :::
 
 ::: exercise exr:see-atom-at-the-centre {level=3 kind=derivation}
@@ -222,8 +214,4 @@ An atom sits exactly at the centre of a molecule, like carbon in carbon dioxide.
 : Carbon dioxide with two kinds of carbon, in cm⁻¹.
 
 (d) In sulfur hexafluoride the three arrows of the sulfur atom, along $x$, $y$ and $z$, have the row $\mathrm{T_{1u}}$. In how many of its six places does the sulfur atom move? Is it enough to say "it has a u"?
-:::
-
-::: hint exr:see-atom-at-the-centre
-In a vibration of a row with g, the pattern after the inversion must be the *same* pattern. Look at the one place that the inversion does not exchange with another.
 :::

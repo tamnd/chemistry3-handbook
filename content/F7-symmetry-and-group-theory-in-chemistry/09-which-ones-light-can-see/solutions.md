@@ -223,6 +223,10 @@ title: Solutions
 (a) 30 vibrations at 20 places. (b) 4, 7, none, 9. (c) A double step, or neighbours, or a different kind of atom. (d) 27 vibrations; no.
 :::
 
+::: hint exr:see-benzene-silent
+Count each $\mathrm{E}$ as two vibrations and as one place. For (c) and (d), ask what happens to a forbidden band when the molecule loses moves.
+:::
+
 ::: solution exr:see-benzene-silent
 (a) The rows with one member: $2 + 1 + 2 + 1 + 2 + 2 = 10$. The pairs: $1 + 4 + 3 + 2 = 10$ places with 20 vibrations. Together 30 vibrations at 20 places, and $3 \times 12 - 6 = 30$.
 
@@ -237,6 +241,10 @@ title: Solutions
 (a) Tetrahedron 8, 9, 8. Cis 8, 9, 8. Trans 6, 3, none. (b) The tetrahedron and the flat cis form; no. (c) One substance if it is a tetrahedron, two if it is flat.
 :::
 
+::: hint exr:see-same-count
+For (c), put the two atoms A at two corners of a square in all possible ways, and then at two corners of a tetrahedron. Count only the forms that no turning makes equal.
+:::
+
 ::: solution exr:see-same-count
 (a) In $\mathrm{C_{2v}}$ all but $\mathrm{A_2}$ show in the infrared, and all show in Raman light. Both shapes have nine vibrations and one $\mathrm{A_2}$: 8, 9 and 8. In $\mathrm{D_{2h}}$ the infrared has $2 + 2 + 2 = 6$ and Raman light has $2 + 1 = 3$, with none in both.
 
@@ -247,6 +255,10 @@ title: Solutions
 
 ::: answer exr:see-atom-at-the-centre
 (a) The arrow turns round and the atom stays, so $\mathbf{u} = -\mathbf{u}$. (b) No. (c) The first must stay, the two others go down. (d) In two of the six. No.
+:::
+
+::: hint exr:see-atom-at-the-centre
+In a vibration of a row with g, the pattern after the inversion must be the *same* pattern. Look at the one place that the inversion does not exchange with another.
 :::
 
 ::: solution exr:see-atom-at-the-centre

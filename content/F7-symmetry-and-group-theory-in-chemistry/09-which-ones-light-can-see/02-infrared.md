@@ -22,7 +22,7 @@ A vibration can take infrared light in one step only if its row is the row of $x
 This holds for a molecule by itself that swings by small amounts around its shape of rest.
 :::
 
-In the language of Volume A2 the same rule says: the [[dipole-moment|dipole moment]] must change while the molecule swings (@sec:ifr-silent). The dipole moment is an arrow, so its parts have the rows of $x$, $y$ and $z$. If a vibration has another row, it cannot change any of them, and light finds nothing to pull. The two rules are one rule. The new form has an advantage: you do not have to imagine the charges. You read a table.
+In the language of Volume A2 the same rule says: the [[dipole-moment>|dipole moment]] must change while the molecule swings (@sec:ifr-silent). The dipole moment is an arrow, so its parts have the rows of $x$, $y$ and $z$. If a vibration has another row, it cannot change any of them, and light finds nothing to pull. The two rules are one rule. The new form has an advantage: you do not have to imagine the charges. You read a table.
 
 ## Back to the air {#sec:see-air}
 
@@ -61,7 +61,7 @@ Move the molecule in @fig:see-at-rest. In the middle of each swing the arrow is 
 ::: misconception mis:see-no-dipole (No dipole, no infrared band)
 **The idea:** "Carbon dioxide has no dipole moment, so it has no infrared spectrum."
 
-**What is true:** What counts is the *change* of the dipole moment during the vibration. Carbon dioxide has no dipole moment at rest, and still its band at 2349 cm⁻¹ is the strongest one in our whole list of measured strengths. Methane, boron trifluoride and sulfur hexafluoride have none at rest either, and all of them have infrared bands (@fig:see-six-molecules).
+**What is true:** What counts is the *change* of the dipole moment during the vibration. Carbon dioxide has no dipole moment at rest, and still its band at 2349 cm⁻¹ is the strongest one in our whole list of measured strengths. Methane, boron trifluoride and sulfur hexafluoride have none at rest either, and all of them have infrared bands (@sec:see-six).
 
 For a molecule of two equal atoms the short rule gives the right answer by luck. It has no dipole moment at rest and never gets one.
 
@@ -109,7 +109,7 @@ Strengths of allowed infrared bands, measured in kilometres per mole. All of the
 ::: misconception mis:see-allowed-strong (Allowed means strong)
 **The idea:** "The table says that this vibration is allowed in the infrared, so we will see a strong band."
 
-**What is true:** The table says only that the integral need not be zero. All three vibrations of water are allowed. Their measured strengths are 62.5 for the bend, 41.7 for the higher stretch and 2.9 for the lower one [@cccbdbfundamentals2022]. The bend takes more than twenty times as much light as the lower stretch. In ammonia the strongest and the weakest allowed band differ by a factor of 32.
+**What is true:** The table says only that the integral need not be zero. All three vibrations of water are allowed. Their measured strengths are 62.5 for the bend, 41.7 for the higher stretch and 2.9 for the lower one [@cccbdbfundamentals2022]. The bend takes more than twenty times as much light as the lower stretch. In ammonia the strongest and the weakest allowed band differ by a factor of 32. Where the size comes from is the matter of @sec:see-size.
 
 We know of no study on this slip. It is easy to make, because "forbidden" and "allowed" sound like two words of the same kind. They are not. "Forbidden" is a number, namely zero. "Allowed" is no number at all.
 

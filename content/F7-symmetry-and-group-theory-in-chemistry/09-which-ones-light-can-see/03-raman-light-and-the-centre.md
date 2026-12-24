@@ -14,7 +14,7 @@ Raman light. Green light comes in, and light of a smaller wavenumber goes out to
 
 This light is called *Raman light*, after the Indian physicist C. V. Raman. Nobody needs infrared light for it. The instrument reads small differences between two visible colours. How this is done with a strong laser in a closed box, Volume P5 will tell. We ask our old question: *which* vibrations can do it?
 
-Here is what happens. The field of the green light pulls the electrons of the molecule to one side, then to the other. The cloud follows, and so the molecule becomes a small dipole that swings with the light. A dipole that swings sends out light. How well the cloud follows is called the [[polarizability|polarizability]]. For an atom you met it in Volume Q1 (@def:nud-polarizability): the dipole moment is $\mu = \alpha_\mathrm{p}\,\mathcal{E}$. Now let the atoms move while this goes on. In a molecule with long bonds the electrons are held less tightly, and the cloud follows farther. When the bonds are short, it follows less. So $\alpha_\mathrm{p}$ goes up and down in the slow rhythm of the vibration, and the fast swing of the dipole gets larger and smaller with it. This is what mixes the two rhythms (@fig:see-cloud).
+Here is what happens. The field of the green light pulls the electrons of the molecule to one side, then to the other. The cloud follows, and so the molecule becomes a small dipole that swings with the light. A dipole that swings sends out light. How well the cloud follows is called the *polarizability*. For an atom you met it in Volume Q1 (@def:nud-polarizability): the dipole moment is $\mu = \alpha_\mathrm{p}\,\mathcal{E}$. Now let the atoms move while this goes on. In a molecule with long bonds the electrons are held less tightly, and the cloud follows farther. When the bonds are short, it follows less. So $\alpha_\mathrm{p}$ goes up and down in the slow rhythm of the vibration, and the fast swing of the dipole gets larger and smaller with it. This is what mixes the two rhythms (@fig:see-cloud).
 
 ::: figure fig:see-cloud {fig=f7-09-cloud-follows-the-pull width=1}
 The same pull on the same molecule, with short bonds and with long ones. The cloud of the longer molecule follows farther.
@@ -69,7 +69,7 @@ Through the centre, $x$ becomes $-x$. But $x^2$ stays what it was, and so does $
 
 *Line 3.* A vibration of such a molecule has one row, with one sign under $i$. It cannot be +1 and −1.
 
-So **in a molecule with a centre, no vibration shows both in infrared and in Raman light.** This is the [[mutual-exclusion-rule|rule of mutual exclusion]].
+So **in a molecule with a centre, no vibration shows both in infrared and in Raman light.** This is the **rule of mutual exclusion**.
 :::
 
 ::: figure fig:see-three-lines {fig=f7-09-exclusion-in-three-lines width=1}

@@ -43,7 +43,7 @@ Must you try all moves each time, and look for a good one? No. The table of char
 ::: proposition prop:see-zero-unless (The zero integral) {lean="none: it follows from the sum of a row over all moves, Chapter 6; the lean role ties it later"}
 **The integral is zero unless the product under it contains the row that no move changes.** **If it does contain this row, symmetry says nothing on the size.**
 
-The integral must go over a region that every move carries onto itself, as all of space, or the square of this section. This is the [[zero-integral-rule|rule of the zero integral]].
+The integral must go over a region that every move carries onto itself, as all of space, or the square of this section. This is the **rule of the zero integral**.
 :::
 
 Where does it come from? Let $I$ be the integral of a pattern $f$. Do a move with the pattern. The region comes to lie on itself, so nothing is lost and nothing is added, and the integral is still $I$. This is true for each of the $h$ moves. So add up all $h$ moved patterns and divide by $h$. The integral of this *mean pattern* is $I$ as well. But the mean pattern does not change under any move, because a further move only changes the order of the sum. It is the part of $f$ that lies in the first row. If $f$ has no such part, the mean pattern is zero at each point, and with it the integral.

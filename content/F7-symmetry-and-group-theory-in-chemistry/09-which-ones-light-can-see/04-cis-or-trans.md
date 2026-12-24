@@ -43,7 +43,7 @@ The rule has an arrow, and the arrow comes from the two halves of our sentence. 
 ::: misconception mis:see-missing-proves (A missing band proves the form)
 **The idea:** "I see one band and not two, so the complex is trans. This is a proof."
 
-**What is true:** One band *fits* the trans form, and it does not exclude the cis form. In cisplatin, the best known of all these complexes, the two chlorine atoms stand side by side. A measurement of its powder found *one* broad band at 323 cm⁻¹ [@gwee2019]. Somebody who only counts bands would have called it trans.
+**What is true:** One band *fits* the trans form, and it does not exclude the cis form. In cisplatin, the best known of all these complexes, the two chlorine atoms stand side by side. A measurement of its powder found *one* broad band at 323 cm⁻¹ [@gwee2019]. Somebody who only counts bands would have called it trans. How two bands can look like one is the matter of @sec:see-one-broad.
 
 We know of no study on this slip. Good chemists make it when they are in a hurry.
 
