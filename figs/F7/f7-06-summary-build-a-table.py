@@ -5,12 +5,12 @@ from _f7_06 import HEAD, KIND, ROWS, box, move, numbers, row, tint
 
 from chb.figlib import FULL, figure
 
-TOOLS = ("ones and signs", "ask $x$, $y$, $z$", ("a row times", "a row of signs"), ("take away", "what is known"))
+TOOLS = ("ones and signs", "ask $x$, $y$, $z$", ("a row times", "a row of signs"), "what is left")
 TESTS = (("two rows:", "the sum is 0"), ("a row with itself:", "the sum is $h$"))
 
 
 @figure("f7-06-summary-build-a-table", size=(FULL, 2.6), kind="drawing",
-        alt="Four blue boxes at the left with the tools: ones and signs, ask x, y, z, a row times a row of signs, take away what is known. An arrow leads to the table of ammonia in the middle. A second arrow leads to two green boxes with the tests: for two rows the sum is 0, for a row with itself the sum is h.")
+        alt="Four blue boxes at the left with the tools: ones and signs, ask x, y, z, a row times a row of signs, what is left. An arrow leads to the table of ammonia in the middle. A second arrow leads to two green boxes with the tests: for two rows the sum is 0, for a row with itself the sum is h.")
 def summary(c):
     page(c, FULL, 2.6)
     for k, words in enumerate(TOOLS):

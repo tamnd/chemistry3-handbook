@@ -272,7 +272,7 @@ In each box M and MY together are ten. The EDTA is MY and Y′ together.
 (b) pM is 0.10, 0.30, 0.70 and 1.00. From one half to the end it climbs by 0.4, and from the end to one and a half by 0.3. A slope with no step in it.
 
 (c) A box stands for $0.0020$ mol/L of metal, so one particle is 0.00020 mol/L.
-$$ K' = \frac{8 \times 0.00020}{(2 \times 0.00020)^2} = 1.0 \times 10^4 . $$
+$$ K' = \frac{8 \times \qty{0.00020}{}}{(2 \times \qty{0.00020}{})^2} = \qty{1.0}{} \times 10^4 . $$
 
 (d) $\log_{10}\alpha = 4.0 - 10.69 = -6.7$. The table in @sec:edt-protons has $-6.43$ at pH 5 and $-8.42$ at pH 4, so the pH is about 4.9. There nearly every free claw holds two protons, one on each nitrogen.
 

@@ -29,7 +29,7 @@ P2 has a relative of this number, the saturation ratio $\Omega$ of @eq:sto-omega
 ::: example ex:grv-crowded (How crowded is the glass?)
 In the moment of mixing a solution holds 0.0100 mol/L of barium ions and the same of sulfate ions. The solubility of barium sulfate in water is $1.05 \times 10^{-5}$ mol/L. How large is the ratio? What if all solutions are ten times thinner?
 
-$$ \mathrm{RSS} = \frac{0.0100 - 0.0000105}{0.0000105} \approx 950 $$
+$$ \mathrm{RSS} = \frac{\qty{0.0100}{} - \qty{0.0000105}{}}{\qty{0.0000105}{}} \approx 950 $$
 In the thin solutions $Q = 0.00100$ mol/L, and the ratio is about 94.
 
 *Look back.* There is ten times less in each litre, and the crowd is ten times smaller. The mass of the solid is the same, if the chemist takes ten times as much of the solutions.

@@ -25,7 +25,7 @@ If time is short, take @sec:chr-three-things, @sec:chr-four-tools, @sec:chr-righ
 
 ## Where it goes
 
-Chapter 7 counts which rows are in a set and how often, and finds the patterns that belong to them. Chapter 8 uses this for vibrations. Chapter 9 asks which sums over space must be zero, and there the lemma of the mean comes back. Groups with rows that need complex numbers, and the general proofs, are in volume math3:A8. A straight molecule and an endless crystal have more moves than any number. Their tables have no last row, and this volume does not print them.
+Chapter 7 counts which rows are in a set and how often. Chapter 10 finds the patterns that belong to them. Chapter 8 uses this for vibrations. Chapter 9 asks which sums over space must be zero, and there the lemma of the mean comes back. Groups with rows that need complex numbers, and the general proofs, are in volume math3:A8. A straight molecule and an endless crystal have more moves than any number. Their tables have no last row, and this volume does not print them.
 
 ## Talk about it
 
