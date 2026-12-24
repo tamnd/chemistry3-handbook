@@ -1,6 +1,6 @@
 """I2, Chapter 4, fig:cfs-come-near. Six charges come to a nickel ion: the gap grows with the distance to the power -5."""
 
-from _i2_04 import AIMS, BETWEEN, SIX, energies, page
+from _i2_04 import AIMS, BETWEEN, SIX, digits, energies, page
 from _i2_numbers import GAP, KJ
 from chb.figlib import FULL, figure
 
@@ -13,7 +13,7 @@ def gap(pm):
 
 @figure("i2-04-charges-come-near", size=(FULL, 2.7), aspect="auto", kind="energy-profile",
         alt="Four steps. Six charges stand at 400, 300, 250 and 205 pm from the metal. The two groups of levels are together at 400 pm, with a gap of 300 per "
-            "centimetre, and go apart: 1,270 at 300 pm, 3,150 at 250 pm and 8,500 at 205 pm. Two levels go up, three go down.")
+            "centimetre, and go apart: 1270 at 300 pm, 3150 at 250 pm and 8500 at 205 pm. Two levels go up, three go down.")
 def charges_come_near(c):
     page(c, FULL, 2.7)
     six = energies(SIX)
@@ -28,7 +28,7 @@ def charges_come_near(c):
                 c.segment((a, h), (a + 0.45, h), color=hue, width=2.2)
         c.text((x[pm], 2.15), r"\strut " + f"{pm} pm", gap=0)
         number = round(gap(pm), -1 if pm > NEAR else 0)
-        c.text((x[pm], 1.7), r"\strut " + f"{number:,.0f}" + r" cm$^{-1}$", gap=0, color="muted")
+        c.text((x[pm], 1.7), r"\strut " + digits(number) + r" cm$^{-1}$", gap=0, color="muted")
         r = 0.56 * pm / 400
         c.circle((x[pm], 0.76), 0.07, fill="ink", color="ink", width=0.5)
         for u, v in ((1, 0), (-1, 0), (0, 1), (0, -1)):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-04-problem-cube from figs/I2/i2-04-problem-cube.py, function problem_cube; fig:cfs-problem-cube -->
-<metadata id="m3-figure">{"name": "i2-04-problem-cube", "source": "figs/I2/i2-04-problem-cube.py", "function": "problem_cube", "labels": ["fig:cfs-problem-cube"], "sha256": "baa080f4c321808c73b30ce673d72eadf423182fa6ee37b7c9ac2b0511571dd5", "kind": "orbital", "alt": "Two cubes with a charge on each corner. In the left one a cloud with two long lobes up and down and a ring, whose lobes point at the middle of two faces. In the right one a clover leaf, whose four lobes point at the middle of four edges."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-problem-cube", "source": "figs/I2/i2-04-problem-cube.py", "function": "problem_cube", "labels": ["fig:cfs-problem-cube"], "sha256": "cfaabaecc4f9e1987c3c0650d183c480032385340367d2b1aa9cfad91191994f", "kind": "orbital", "alt": "Two cubes with a charge on each corner. In the left one a cloud with two long lobes up and down and a ring, whose lobes point at the middle of two faces. In the right one a clover leaf, whose four lobes point at the middle of four edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,7 +7,7 @@ title: Answers and Solutions
 ::: answer chk:cfs-changed
 1. The metal, its charge and its eight d electrons are the same. The neighbours are not.
 2. Only the last one: the neighbours.
-3. Look at a bottle with water and at a bottle with ammonia in water. Both are colourless. So neither brings a colour with it.
+3. Look at a bottle with water and at a bottle with ammonia in water. Both bottles stay closed. Both liquids are colourless. So neither brings a colour with it.
 4. Ten. All five places are full, so there is no step inside the d electrons, and zinc(II) with water has no colour.
 :::
 
@@ -158,7 +158,7 @@ Ca, Mn and Zn. Fe 60 and Ni 127 above the line; from the gaps 50 and 122. The he
 ::: solution exr:cfs-heats-and-the-mean
 Ca has no d electrons. Mn has $3 \times (-0.4) + 2 \times 0.6 = 0$. Zn has $6 \times (-0.4) + 4 \times 0.6 = 0$.
 
-The line rises from 2,608 to 2,805, by 197 over five electrons, which is 39.4 for each. At iron the line has 2,647, and the heat is 2,707: 60 above. At nickel the line has 2,726, and the heat is 2,853: 127 above.
+The line rises from 2608 to 2805, by 197 over five electrons, which is 39.4 for each. At iron the line has 2647, and the heat is 2707: 60 above. At nickel the line has 2726, and the heat is 2853: 127 above.
 
 From the gaps: iron $0.4 \times 10.4 \times 11.96 = 50$, nickel $1.2 \times 8.5 \times 11.96 = 122$ kJ/mol. That is a good agreement for so simple a line.
 
@@ -264,7 +264,7 @@ Spinel: $18070 \times (196.5/198.0)^5 = 17{,}400$. Emerald: $18070 \times (196.5
 
 One pm of 196.5 is 0.51 percent, and five times this is 2.5 percent of the gap, about $\qty{460}{cm^-1}$.
 
-Spinel lies 1,120 *above* what is foretold and emerald 1,600 *below*. To put them on the curve, spinel would need 195.5 pm, which is 2.5 pm less than measured, and emerald 201.0 pm, nearly 4 pm more. The errors are about 1 pm for each stone. And if ruby and the other stone were both wrong by 1 pm, each in the better direction? Then the model gives 18,300 for spinel and 16,850 for emerald. That is still not what was measured. The distances do not explain the gaps.
+Spinel lies 1120 *above* what is foretold and emerald 1600 *below*. To put them on the curve, spinel would need 195.5 pm, which is 2.5 pm less than measured, and emerald 201.0 pm, nearly 4 pm more. The errors are about 1 pm for each stone. And if ruby and the other stone were both wrong by 1 pm, each in the better direction? Then the model gives 18,300 for spinel and 16,850 for emerald. That is still not what was measured. The distances do not explain the gaps.
 
 What else can be different? The six oxygen atoms are the nearest neighbours, but the crystal goes on behind them. Other ions stand further out, and they stand in other places in each stone. The authors of the paper computed that this makes the difference [@garcialastra2008]. That is a result of a computation, and no measurement of ours tests it here.
 :::

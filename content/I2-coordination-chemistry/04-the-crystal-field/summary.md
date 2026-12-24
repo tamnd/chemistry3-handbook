@@ -15,7 +15,7 @@ Three arrangements of charges and what they do to the same five orbitals. The br
 - *The ring counts.* $\mathrm{d}_{z^2}$ is two clover leaves added together, and so it has the energy of a clover leaf on the axes.
 - *Up, then apart.* All five go up together by a large amount. Then they go apart by a small amount, and the mean stays.
 - *The numbers:* two at $+0.6\,\Delta_\mathrm{o}$ and three at $-0.4\,\Delta_\mathrm{o}$. For some electrons, add.
-- *Units.* $\qty{1000}{cm^-1}$ are 11.96 kJ/mol. Gaps lie between about 8,000 and 30,000, in or near the visible light.
+- *Units.* $\qty{1000}{cm^-1}$ are 11.96 kJ/mol. Gaps lie between about 8000 and 30,000, in or near the visible light.
 - *Four on the corners of a cube* turn the order over: three above, two below. With the same charges at the same distance the gap is $\tfrac49$.
 - *Four in a square* give four levels. The highest stands by itself, one $\Delta_\mathrm{o}$ above the next.
 - *What the model gets right* depends on where the ligands stand. *What it gets wrong* depends on what they are: the size of the gap, the order of the ligands, and what holds them.

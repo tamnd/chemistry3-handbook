@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.65pt" height="161.19pt" viewBox="0 0 369.65 161.19">
 <!-- figure i2-04-same-ion-other-neighbour from figs/I2/i2-04-same-ion-other-neighbour.py, function same_ion_other_neighbour; fig:cfs-same-ion -->
-<metadata id="m3-figure">{"name": "i2-04-same-ion-other-neighbour", "source": "figs/I2/i2-04-same-ion-other-neighbour.py", "function": "same_ion_other_neighbour", "labels": ["fig:cfs-same-ion"], "sha256": "b90e50250ee31f01097f6cb06f4cdfb21ae361ef7cb05f0a95c1bd6ebb890ac4", "kind": "photograph", "alt": "A photograph of four glass tubes with clear solutions: deep blue, violet, yellow-green and blue-green. Under them the formulas of nickel with six ammonia, with three ethylenediamine, with one chlorido and five water, and with six water. The gaps are 10,750 and 11,200, no value here, and 8,500."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-same-ion-other-neighbour", "source": "figs/I2/i2-04-same-ion-other-neighbour.py", "function": "same_ion_other_neighbour", "labels": ["fig:cfs-same-ion"], "sha256": "19378b137729857fa0bf3e8d82003c2997fed831f345746ddb995b5ab997efe0", "kind": "photograph", "alt": "A photograph of four glass tubes with clear solutions: deep blue, violet, yellow-green and blue-green. Under them the formulas of nickel with six ammonia, with three ethylenediamine, with one chlorido and five water, and with six water. The gaps are 10,750 and 11,200, no value here, and 8500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -290,18 +290,17 @@
 <use xlink:href="#glyph-3-0" x="324.913" y="134.277"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-22" x="286.073" y="153.645"/>
-<use xlink:href="#glyph-1-5" x="290.222" y="153.645"/>
-<use xlink:href="#glyph-1-7" x="292.184" y="153.645"/>
-<use xlink:href="#glyph-1-4" x="296.333" y="153.645"/>
-<use xlink:href="#glyph-1-4" x="300.481" y="153.645"/>
+<use xlink:href="#glyph-1-22" x="287.054" y="153.645"/>
+<use xlink:href="#glyph-1-7" x="291.203" y="153.645"/>
+<use xlink:href="#glyph-1-4" x="295.351" y="153.645"/>
+<use xlink:href="#glyph-1-4" x="299.5" y="153.645"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-8" x="306.86" y="153.645"/>
-<use xlink:href="#glyph-1-9" x="310.679" y="153.645"/>
+<use xlink:href="#glyph-1-8" x="305.879" y="153.645"/>
+<use xlink:href="#glyph-1-9" x="309.697" y="153.645"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-1" x="317.727" y="150.299"/>
-<use xlink:href="#glyph-3-2" x="321.581" y="150.299"/>
+<use xlink:href="#glyph-3-1" x="316.745" y="150.299"/>
+<use xlink:href="#glyph-3-2" x="320.599" y="150.299"/>
 </g>
 </svg>

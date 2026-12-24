@@ -6,7 +6,7 @@ title: The Crystal Field
 Three photographs. Left copper sulfate as it is sold, in the middle the same salt without water, behind glass, and right the white salt on a dish on which some water has fallen. These are pictures to look at. Copper sulfate does serious damage to the eyes and is harmful if swallowed. It is a strong poison for everything that lives in water, for a long time [@pubchem2026].
 :::
 
-Look at the third picture. A hand holds a glass dish against the light. On the dish lies a white powder, as white as flour. In the middle some water has fallen on it, and there it is blue.
+Look at the third picture. A hand holds a glass dish against the light. (The bare hand in the picture is no example. This salt belongs in gloves.) On the dish lies a white powder, as white as flour. In the middle some water has fallen on it, and there it is blue.
 
 Nobody has poured a dye. Water has no colour. The white powder has none either. Two things without a colour have met, and out of it came the blue of the first picture.
 

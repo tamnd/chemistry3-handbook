@@ -16,7 +16,7 @@ HUES = {"ruby": "#BE123C", "spinel": "#9D174D", "emerald": "#15803D"}
 def problem_three_stones(c):
     page(c, FULL, 2.7)
     g = ph.Frame(c, (195, 200), (15000, 20000), box=(1.9, 1.2, 10.3, 6.3))
-    g.axes("", "", "", "", xticks=range(195, 201), yticks=range(15000, 20001, 1000), yticklabels=[f"{v:,}" for v in range(15000, 20001, 1000)], over=0.15)
+    g.axes("", "", "", "", xticks=range(195, 201), yticks=range(15000, 20001, 1000), yticklabels=[f"{v:,}".replace(",", "{,}") for v in range(15000, 20001, 1000)], over=0.15)
     r0, d0 = STONES["ruby"][1][0], STONES["ruby"][2]
     xs = np.linspace(195, 200, 40)
     g.curve((xs, d0 * (r0 / xs) ** 5), color="muted")
@@ -32,4 +32,4 @@ def problem_three_stones(c):
     at = g(200, d0 * (r0 / 200) ** 5)
     c.label((at[0] + 0.15, at[1]), r"\propto 1/R^5", pos="right", gap=0, color="muted")
     c.text((6.1, 0.35), r"distance $R$ from chromium to oxygen, in pm", gap=0)
-    c.text((1.5, 6.6), r"gap in cm$^{-1}$", pos="right", gap=0)
+    c.text((2.2, 6.6), r"gap in cm$^{-1}$", pos="right", gap=0)

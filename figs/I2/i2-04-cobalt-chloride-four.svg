@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-04-cobalt-chloride-four from figs/I2/i2-04-cobalt-chloride-four.py, function cobalt_chloride_four; fig:cfs-cobalt -->
-<metadata id="m3-figure">{"name": "i2-04-cobalt-chloride-four", "source": "figs/I2/i2-04-cobalt-chloride-four.py", "function": "cobalt_chloride_four", "labels": ["fig:cfs-cobalt"], "sha256": "0a3cf54f6d604e7606d457e08a26109b0710d90bb5ccb7a2c52724ac3c1681a7", "kind": "molecule-3d", "alt": "Left a cobalt with four chlorides at the corners of a tetrahedron, all at 227 pm. Right a cobalt with six water at 206 to 210 pm. Under them the gaps: 3,300 and 9,300 per centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-cobalt-chloride-four", "source": "figs/I2/i2-04-cobalt-chloride-four.py", "function": "cobalt_chloride_four", "labels": ["fig:cfs-cobalt"], "sha256": "31079ff74b6ddf990729eeac11cb8a08b25e90135d0594e7dde4f8d40a00006e", "kind": "molecule-3d", "alt": "Left a cobalt with four chlorides at the corners of a tetrahedron, all at 227 pm. Right a cobalt with six water at 206 to 210 pm. Under them the gaps: 3300 and 9300 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -242,24 +242,23 @@
 <use xlink:href="#glyph-2-15" x="127.465" y="162.703"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-16" x="66.628" y="174.835"/>
-<use xlink:href="#glyph-2-17" x="71.1" y="174.835"/>
-<use xlink:href="#glyph-2-14" x="75.188" y="174.835"/>
+<use xlink:href="#glyph-2-16" x="67.611" y="174.835"/>
+<use xlink:href="#glyph-2-17" x="72.084" y="174.835"/>
+<use xlink:href="#glyph-2-14" x="76.172" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-18" x="82.067" y="174.835"/>
-<use xlink:href="#glyph-2-11" x="86.226" y="174.835"/>
-<use xlink:href="#glyph-2-18" x="88.194" y="174.835"/>
-<use xlink:href="#glyph-2-19" x="92.354" y="174.835"/>
-<use xlink:href="#glyph-2-19" x="96.513" y="174.835"/>
+<use xlink:href="#glyph-2-18" x="83.051" y="174.835"/>
+<use xlink:href="#glyph-2-18" x="87.21" y="174.835"/>
+<use xlink:href="#glyph-2-19" x="91.37" y="174.835"/>
+<use xlink:href="#glyph-2-19" x="95.529" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="102.909" y="174.835"/>
-<use xlink:href="#glyph-2-15" x="106.737" y="174.835"/>
+<use xlink:href="#glyph-2-4" x="101.925" y="174.835"/>
+<use xlink:href="#glyph-2-15" x="105.753" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-0" x="113.804" y="171.48"/>
-<use xlink:href="#glyph-3-1" x="117.668" y="171.48"/>
+<use xlink:href="#glyph-3-0" x="112.82" y="171.48"/>
+<use xlink:href="#glyph-3-1" x="116.684" y="171.48"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-10" x="237.808" y="162.703"/>
@@ -295,23 +294,22 @@
 <use xlink:href="#glyph-2-15" x="318.582" y="162.703"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-16" x="254.573" y="174.835"/>
-<use xlink:href="#glyph-2-17" x="259.045" y="174.835"/>
-<use xlink:href="#glyph-2-14" x="263.133" y="174.835"/>
+<use xlink:href="#glyph-2-16" x="255.557" y="174.835"/>
+<use xlink:href="#glyph-2-17" x="260.029" y="174.835"/>
+<use xlink:href="#glyph-2-14" x="264.117" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-25" x="270.012" y="174.835"/>
-<use xlink:href="#glyph-2-11" x="274.172" y="174.835"/>
-<use xlink:href="#glyph-2-18" x="276.14" y="174.835"/>
-<use xlink:href="#glyph-2-19" x="280.299" y="174.835"/>
-<use xlink:href="#glyph-2-19" x="284.458" y="174.835"/>
+<use xlink:href="#glyph-2-25" x="270.996" y="174.835"/>
+<use xlink:href="#glyph-2-18" x="275.156" y="174.835"/>
+<use xlink:href="#glyph-2-19" x="279.315" y="174.835"/>
+<use xlink:href="#glyph-2-19" x="283.474" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="290.854" y="174.835"/>
-<use xlink:href="#glyph-2-15" x="294.683" y="174.835"/>
+<use xlink:href="#glyph-2-4" x="289.87" y="174.835"/>
+<use xlink:href="#glyph-2-15" x="293.699" y="174.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-0" x="301.749" y="171.48"/>
-<use xlink:href="#glyph-3-1" x="305.614" y="171.48"/>
+<use xlink:href="#glyph-3-0" x="300.765" y="171.48"/>
+<use xlink:href="#glyph-3-1" x="304.63" y="171.48"/>
 </g>
 </svg>

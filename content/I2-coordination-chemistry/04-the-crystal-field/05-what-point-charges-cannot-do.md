@@ -17,7 +17,7 @@ The gap of chromium(III) with six fluoride, six water, six ammonia and six cyani
 
 *The charge* is 1− for both. *The distance* to fluorine is 189.7 pm, and to the carbon atom of cyanide it is 207.1 pm in the mean.
 
-*The fifth power.* $(189.7/207.1)^5 = 0.645$, and $0.645 \times 16050 = 10{,}350$. So a little more than 10,000. (The figure prints 10,300. The next digit depends on how the mean of the six distances is taken, and it does not matter here.)
+*The fifth power.* $(189.7/207.1)^5 = 0.645$, and $0.645 \times 16050 = 10{,}350$. So a little more than 10,000.
 
 *Measured* are 26,600. The model has less than half of it.
 
@@ -30,7 +30,7 @@ You can now repair it a little. A water molecule is not without charge everywher
 
 ## The wrong size {#sec:cfs-wrong-size}
 
-Set fluoride aside and compute from the bottom, with the formula of @rem:cfs-with-an-integral. For nickel(II) with six charges of 1− at 205 pm it gives about $\qty{3300}{cm^-1}$, if one takes a simple form of the 3d cloud. Measured with six water are 8,500. To reach it, each water molecule would need a charge of about 2.6−. It has none.
+Set fluoride aside and compute from the bottom, with the formula of @rem:cfs-with-an-integral. For nickel(II) with six charges of 1− at 205 pm it gives about $\qty{3300}{cm^-1}$, if one takes a simple form of the 3d cloud. Measured with six water are 8500. To reach it, each water molecule would need a charge of about 2.6−. It has none.
 
 The common way out was honest. Take the *pattern* from the model, and take the *size* of the gap from the spectrum. Then $\Delta_\mathrm{o}$ is no result of the theory. It is a number that you read from an experiment and put in. That is how we have used it from the beginning of this chapter, and that is how the whole volume uses it.
 
@@ -42,7 +42,7 @@ There is a third trouble, and it catches many good students. They have learned s
 The heat that is set free when one mole of metal ions and two moles of chloride ions go from the gas into water. The violet end of a bar is the part that comes from electrons on the lower shelf, computed from the measured gap. Calcium, manganese and zinc have none. Heats computed from a table [@wagman1982].
 :::
 
-Zinc(II) has ten d electrons, four above and six below. $4 \times 0.6 - 6 \times 0.4 = 0$. The gap gives it nothing at all. And yet the bar of zinc is longer than that of iron(II), which gets 50 from the gap: 2,805 against 2,707 kJ/mol. For nickel the gap gives 122 out of 2,853, which is 4 percent. What holds the ligands is the attraction between the positive ion and the negative ends of the molecules, and electrons that are shared. The gap is a small extra. It decides colours and magnets, and sometimes it decides between two shapes that are nearly equal. It does not hold the complex together.
+Zinc(II) has ten d electrons, four above and six below. $4 \times 0.6 - 6 \times 0.4 = 0$. The gap gives it nothing at all. And yet the bar of zinc is longer than that of iron(II), which gets 50 from the gap: 2805 against 2707 kJ/mol. For nickel the gap gives 122 out of 2853, which is 4 percent. What holds the ligands is the attraction between the positive ion and the negative ends of the molecules, and electrons that are shared. The gap is a small extra. It decides colours and magnets, and sometimes it decides between two shapes that are nearly equal. It does not hold the complex together.
 
 (Why is there chloride in this figure? A table of heats cannot say what ions of one sign would give without a further assumption. With two chloride ions the charges add up to zero. The share of chloride is the same in all five bars, so what differs between the bars comes from the metal.)
 
@@ -64,7 +64,7 @@ Until then we keep the shelves and forget the points.
 
 One riddle is left, and it is the first one. In the white salt, sulfate ions stand round the copper. A sulfate has the charge 2−. In the blue salt it is neutral water. A believer in points of charge must expect the *larger* gap with sulfate. Then the white salt would be the one that takes light with more energy.
 
-It is the other way round. The four bands of the white salt, taken together, give a mean gap of $\qty{6790}{cm^-1}$ [@wildner2014], and copper with water has 12,400 [@raiguel2026]. The charged neighbour does *less* than the neutral one. The small gap moves all the light that is taken up out of the visible range, into the infrared. So the white powder is white, for an eye. For an eye that could see at 1000 nm it would be a dark powder.
+It is the other way round. The four bands of the white salt lie from $\qty{7320}{cm^-1}$ to $\qty{11720}{cm^-1}$ [@wildner2014], and the band of copper with water has its top at 12,400 [@raiguel2026]. All four are below it. The charged neighbour does *less* than the neutral one. The small gap moves all the light that is taken up out of the visible range, into the infrared. So the white powder is white, for an eye. For an eye that could see at 1000 nm it would be a dark powder.
 
 There is the answer to the question of the opening. The blue was not in the copper, and it was not in the water. It was in the gap, and the gap belongs to both.
 

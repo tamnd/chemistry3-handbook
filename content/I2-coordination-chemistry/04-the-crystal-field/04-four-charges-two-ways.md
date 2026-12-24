@@ -74,7 +74,7 @@ Two ions of cobalt(II) with the same seven d electrons. Left four chlorides in a
 :::
 
 ::: example ex:cfs-cobalt-four-against-six (Is it four ninths?)
-*The question.* $\ce{[CoCl4]^2-}$ has 3,300 and $\ce{[Co(H2O)6]^2+}$ has $\qty{9300}{cm^-1}$. Does this test the rule?
+*The question.* $\ce{[CoCl4]^2-}$ has 3300 and $\ce{[Co(H2O)6]^2+}$ has $\qty{9300}{cm^-1}$. Does this test the rule?
 
 *The ratio.* $3300/9300 = 0.35$.
 

@@ -17,7 +17,7 @@ Nothing breaks. There are five orbitals before and five after, and each can hold
 ::: misconception mis:cfs-gap-holds-the-complex (The split holds the complex together)
 "The ligands stay because the electrons go to the lower shelf."
 
-Then zinc(II) could not hold one single water molecule. Its two shelves are full, and the sum is zero. But zinc holds six. For nickel(II), which gains more than any other ion with charge 2+ in @fig:cfs-holds, the lower shelf gives 122 out of 2,853 kJ/mol (@sec:cfs-what-holds).
+Then zinc(II) could not hold one single water molecule. Its two shelves are full, and the sum is zero. But zinc holds six. For nickel(II), which gains more than any other ion with charge 2+ in @fig:cfs-holds, the lower shelf gives 122 out of 2853 kJ/mol (@sec:cfs-what-holds).
 
 The mistake has a good reason. In a chapter like this one everything is about the gap, and what a book talks about all the time seems to be the most important thing. The gap decides about colour and magnets. Most of the force that holds the ligands comes from elsewhere.
 :::
