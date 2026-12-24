@@ -1,7 +1,38 @@
 title: "What an Enzyme Does"
 budget: 38
 concepts: [enzyme, active-site, induced-fit, catalytic-triad]
-figures: []
+figures:
+  - b1-07-opening-400-years-and-a-second
+  - b1-07-three-views-brown-apple
+  - b1-07-same-ends-lower-hill
+  - b1-07-field-both-ways
+  - b1-07-check-what-changed
+  - b1-07-contacts-in-a-pocket
+  - b1-07-hand-in-a-glove
+  - b1-07-pocket-closes
+  - b1-07-check-which-fits
+  - b1-07-fits-the-top
+  - b1-07-factor-to-energy
+  - b1-07-deeper-hole-is-no-help
+  - b1-07-slow-reactions-list
+  - b1-07-check-speed-from-hill
+  - b1-07-triad-in-place
+  - b1-07-triad-attack
+  - b1-07-triad-first-leaves
+  - b1-07-triad-water-comes
+  - b1-07-triad-second-leaves
+  - b1-07-profile-of-two-halves
+  - b1-07-check-arrow-missing
+  - b1-07-warm-then-hot
+  - b1-07-ph-bell
+  - b1-07-lab-apple-plates
+  - b1-07-error-pushes-to-product
+  - b1-07-summary-enzyme
+  - b1-07-problem-profile
+  - b1-07-problem-hands
+  - b1-07-problem-find-triad
+  - b1-07-problem-apple-data
+  - b1-07-problem-bell
 sims: []
-data: [lysozyme-pocket]
-sources: []
+data: [B1/lysozyme-pocket]
+sources: [bretz2012, carter1988, cheetham1992, koshland1958, linenberger2014, milo2015e, nhsanaphylaxis2026, nobelsumner1946, poisoncontrol2026, poisoncontrolbattery2026, radzicka1995, radzicka1996, thurlkill2006, wikipediacatalytictriad2026, wikipediachymotrypsin2026, wikipediadetergentenzymes2026, wikipediaenzyme2026, wikipediaenzymecatalysis2026, wikipediafoodbrowning2026, wikipedialysozyme2026, wikipediaompdecarboxylase2026, wikipediaoxyanionhole2026, wikipediapepsin2026, wikipediapolyphenoloxidase2026, wikipediasubtilisin2026, wikipediaurease2026, wolfenden2008]

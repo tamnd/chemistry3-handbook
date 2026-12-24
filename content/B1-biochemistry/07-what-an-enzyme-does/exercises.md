@@ -134,7 +134,7 @@ Pepsin works in the stomach near pH 2, and chymotrypsin works in the gut near pH
 ## Longer questions
 
 ::: exercise exr:enz-prove-no-shift {level=3 kind=derivation}
-@thm:enz-same-equilibrium has one top and few substrate molecules. Now do it with a pocket. The steps are $\ce{E + S <=> ES}$, $\ce{ES <=> EP}$ and $\ce{EP <=> E + P}$, with the equilibrium constants $K_1$, $K_2$ and $K_3$.
+@thm:enz-same-equilibrium has one top and few substrate molecules. Now do it with a pocket. The steps are $\mathrm{E} + \mathrm{S} \rightleftharpoons \mathrm{ES}$, $\mathrm{ES} \rightleftharpoons \mathrm{EP}$ and $\mathrm{EP} \rightleftharpoons \mathrm{E} + \mathrm{P}$, with the equilibrium constants $K_1$, $K_2$ and $K_3$.
 
 - *(a)* Write $K_1$, $K_2$ and $K_3$ with concentrations. Show that $K_1 K_2 K_3 = [\ce{P}]/[\ce{S}]$ at the end, and that E has disappeared from it.
 - *(b)* Without the enzyme the end is at $[\ce{P}]/[\ce{S}] = K$. Why must $K_1 K_2 K_3 = K$ hold for *every* enzyme of this reaction? Use the energy levels.
@@ -153,7 +153,7 @@ How much can an enzyme win by *bringing two partners together* and by nothing el
 :::
 
 ::: exercise exr:enz-hold-top-catalyst {level=3 kind=context}
-A chemist makes a stable molecule T that looks like the top of a hill. Then a protein is found that holds T very firmly: half of its pockets are full at \qty{1}{nmol/L} of T. For the substrate S the same number is \qty{1}{mmol/L}. The protein has never seen S before.
+A chemist makes a stable molecule T that looks like the top of a hill. Then a protein is found that holds T firmly: half of its pockets are full at \qty{1}{nmol/L} of T. For the substrate S the same number is \qty{1}{mmol/L}. The protein has never seen S before.
 
 - *(a)* How many kJ/mol better does it hold T than S, at 25 °C?
 - *(b)* Why may one expect that this protein is a catalyst for the reaction of S? What is the largest factor that you expect?

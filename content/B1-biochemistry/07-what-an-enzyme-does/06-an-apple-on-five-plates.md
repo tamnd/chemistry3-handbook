@@ -4,7 +4,7 @@ title: An apple on five plates
 
 **Not yet tested by a person.** What we expect comes from reading and not from a kitchen. No person has done this lab yet.
 
-::: lab lab:enz-brown-apple (An apple on five plates) {kind=home kit=kitchen,measuring adult=true materials="fruit 300 g, vinegar 15 mL 5 %, salt 2 g, vegetable-oil 15 mL, warm-water 200 mL, water, paper 6 pieces, thermometer 1 piece, safety-glasses 2 pieces"}
+::: lab lab:enz-brown-apple (An apple on five plates) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="fruit 300 g, vinegar 15 mL 5 %, salt 2 g, vegetable-oil 15 mL, warm-water 200 mL, water, paper 6 pieces, thermometer 1 piece, safety-glasses 2 pieces"}
 
 **The question.** What stops a cut apple from turning brown, and does this fit an enzyme? The enzyme meets its substrate and oxygen when the knife opens the cells, and it works best between pH 5 and 7 [@wikipediafoodbrowning2026]. Five slices wait on five plates: plain, with vinegar, with salt, under oil, and one that was in warm water. First your guess. Which one is the palest after an hour? ______ And which is the brownest? ______
 
@@ -63,7 +63,7 @@ Do your own work first.
 
 ## What the lab shows, and what it does not {#sec:enz-apple-limits}
 
-It shows that the brown colour needs something that vinegar takes away. It fits an enzyme with a best pH. Does it prove one? No. Acid could also stop a reaction that has no enzyme in it. A better test would be heat that surely unfolds the protein, followed by a check whether the apple stays pale in air. That needs hot water, and hot water burns people. So this book leaves it to factories, where vegetables go through hot water before they are frozen, for this very reason [@wikipediafoodbrowning2026].
+It shows that the brown colour needs something that vinegar takes away. It fits an enzyme with a best pH. Does it prove one? No. Acid could also stop a reaction that has no enzyme in it. A better test would be heat that surely unfolds the protein, followed by a check whether the apple stays pale in air. That needs hot water, and hot water burns people. So this book leaves it to factories, where vegetables go through hot water before they are frozen, for exactly this reason [@wikipediafoodbrowning2026].
 
 And a pale slice does not tell you *which* need was missing. For the vinegar we know the pH, and still there are two stories: the working group has a wrong proton, or the whole fold is gone. How would you tell them apart? Rinse the slice of plate B with much cool water, and wait for one more hour. If it turns brown now, the enzyme was only at rest. If it stays pale, you cannot say, because the vinegar may still be inside.
 

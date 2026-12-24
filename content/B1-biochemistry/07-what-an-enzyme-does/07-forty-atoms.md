@@ -39,7 +39,7 @@ $$ d = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2} . $$
 
 1. *Try the formula.* Take N2 of unit 1 and the O of Ala 107. Do you get \qty{2.80}{Å}?
 2. *Choose.* We call it a hydrogen bond when both atoms are N or O and they are 2.6 to \qty{3.2}{Å} apart. Which atoms of the table can you leave out at once? How many pairs of a sugar atom and a protein atom stay?
-3. *Save work.* If the two values of $x$ alone differ by more than \qty{3.2}{Å}, the distance is larger, whatever $y$ and $z$ are. The same is true for $y$ and for $z$. Go through the pairs with this rule and do no other arithmetic. How many pairs survive?
+3. *Save work.* If already the two values of $x$ differ by more than \qty{3.2}{Å}, the distance is larger, whatever $y$ and $z$ are. The same is true for $y$ and for $z$. Go through the pairs with this rule and do no other arithmetic. How many pairs survive?
 4. *Compute* the distance for each survivor. Which ones are hydrogen bonds by our rule? Say for each one whether the backbone or a side chain holds the sugar, and who brings the H.
 5. *Doubt.* Two of the distances are *shorter* than \qty{2.6}{Å}. What could be wrong with them? The title of the file is a clue: "Refinement of an enzyme complex with inhibitor bound at partial occupancy".
 6. *The oily end.* C8 is the $\ce{CH3}$ of the extra group. Find its three nearest atoms in the protein. Is any of them a hydrogen bond?
@@ -64,7 +64,7 @@ Do your own work first.
 | O3 | NE1 of Trp 63, side chain | 2.91 | the N-H of the protein |
 | O6 | NE1 of Trp 62, side chain | 2.91 | the N-H of the protein |
 
-In the first line the O of the protein has no H, so the sugar must bring it. In the others the protein has an N-H and no free pair to give. Look at the first two lines together. One group of the sugar, $\ce{-NH-CO-}$, gives a hydrogen bond on one side and takes one on the other. The backbone answers it with the same group. It is what two strands of a protein do with each other.
+In the first line the O of the protein has no H, so the sugar must bring it. In the others the protein has an N-H and no free pair to give. Look at the first two lines together. One group of the sugar, an NH beside a CO, gives a hydrogen bond on one side and takes one on the other. The backbone answers it with the same group. It is what two strands of a protein do with each other.
 
 Two more survivors are too far apart. O4 is at \qty{4.56}{Å} from Trp 62. O7 is at \qty{3.40}{Å} from the N of Trp 63, just outside of our rule. Would you count it? The N-H of Trp 63 has only one H, and O3 has it already. So we do not. But notice what this means: *the limit of 3.2 is a choice.* Nature has no line there.
 

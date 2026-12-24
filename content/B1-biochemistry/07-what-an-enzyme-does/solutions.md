@@ -88,7 +88,7 @@ Read the three places of the pocket from above, in the direction of the clock: $
 ::: solution exr:enz-find-triad
 *(a)* From the O of Ser 41 at (2.0, 3.0) to the first N of His 88 at (4.7, 3.4) it is $\sqrt{2.7^2 + 0.4^2} = \qty{2.7}{Å}$. From the second N at (6.7, 4.2) to the O of Asp 130 at (9.2, 5.2) it is $\sqrt{2.5^2 + 1.0^2} = \qty{2.7}{Å}$. Both are good distances for a hydrogen bond, and the histidine stands between the other two.
 
-*(b)* Ser 12 and Lys 101 are \qty{2.9}{Å} apart. But there is no third group in the row. Asp 75 stands alone, \qty{5}{Å} away from the ring.
+*(b)* Ser 12 and Lys 101 are \qty{2.9}{Å} apart. But there is no third group in the row. Asp 75 stands apart, \qty{5}{Å} away from the ring.
 
 *(c)* No. Numbers are places in the chain, and a triad is a matter of space. In chymotrypsin the numbers are 57, 102 and 195, and in subtilisin 32, 64 and 221.
 
@@ -156,7 +156,7 @@ Read the three places of the pocket from above, in the direction of the clock: $
 
 *(d)* $\qty{2.479}{kJ/mol} \times \ln 10^4 = \qty{22.8}{kJ/mol}$. This is for one atom that never touches the substrate.
 
-*(e)* No. The OH of serine is as poor as the OH of water when nobody takes its H. It was never the serine alone.
+*(e)* No. The OH of serine is as poor as the OH of water when nobody takes its H. It was never the serine by itself.
 :::
 
 ::: answer exr:enz-washing
@@ -200,7 +200,7 @@ Each form of the enzyme stands once above and once below the line. This is the s
 
 *(b)* Each constant is $K_i = e^{-\Delta G_i/RT}$. The product has the sum of the three steps in the exponent, and the sum is the level of P minus the level of S. The levels between them cancel. So the product is $e^{-\Delta G^\circ/RT} = K$, for this enzyme and for every other.
 
-*(c)* $K_1$ becomes ten times larger. The product must stay, so $K_2 K_3$ must be ten times smaller. If the pocket holds P more firmly too, $K_3$ falls and $K_2$ stays. If it holds only S more firmly, $K_2$ falls. No change of a pocket can move one of the three alone.
+*(c)* $K_1$ becomes ten times larger. The product must stay, so $K_2 K_3$ must be ten times smaller. If the pocket holds P more firmly too, $K_3$ falls and $K_2$ stays. If it holds only S more firmly, $K_2$ falls. No change of a pocket can move only one of the three.
 
 *(d)* The free molecules still have $[\ce{P}]/[\ce{S}] = K$. For all together it is $([\ce{P}] + [\ce{EP}])/([\ce{S}] + [\ce{ES}])$, and this is another number, if the pocket holds one of them better. With so much enzyme it is no longer a catalyst that stands aside. It is a partner. In a cell this happens, because some enzymes there are as common as their substrates.
 :::
@@ -238,7 +238,7 @@ Turn the two concentrations into a ratio, and use @eq:enz-factor.
 
 *(c)* T is stable, so it is *not* the top. Its bonds are a bit too short, and its charges are a bit too small. The protein fits T and misses the true top a little. And holding is not everything: there is no side chain that gives or takes a proton at the right moment, because nobody asked for one. A factor of 1000 is \qty{17}{kJ/mol}, one half of what T promised.
 
-*(d)* T takes the pockets, and there is no place for S. A copy of the top is a very good plug for an enzyme. Chapter 9 of this volume is about such guests.
+*(d)* T takes the pockets, and there is no place for S. A copy of the top is an excellent plug for an enzyme. Chapter 9 of this volume is about such guests.
 :::
 
 ::: hint exr:enz-slice-of-bread

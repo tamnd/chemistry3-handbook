@@ -9,7 +9,7 @@ A teaspoon has no job in the chemistry of tea. It goes in, the sugar dissolves f
 You met one in Volume P2. *Invertase*, a protein from yeast, splits cane sugar in water, and afterwards it is there as before and takes the next molecule (@sec:cat-pocket). Such a protein is so useful that a cell of a bacterium has hundreds of kinds of it. Now we give the word its exact meaning.
 
 ::: definition def:enz-enzyme (Enzyme) {lean="none: a definition"}
-An **enzyme** is a protein that is a catalyst: it makes a reaction faster, and after each round it is again what it was at the beginning. The molecule that it changes is its **substrate**. A few catalysts in cells are made of RNA and do the same job.
+An **enzyme** is a protein that is a catalyst: it makes a reaction faster, and after each round it is again what it was at the beginning. The molecule that it changes is its *substrate*. A few catalysts in cells are made of RNA and do the same job.
 :::
 
 Four letters save us many words from here on. E is the enzyme, S is its substrate, ES is the two of them together with S in the pocket, and P is the product. So one round is

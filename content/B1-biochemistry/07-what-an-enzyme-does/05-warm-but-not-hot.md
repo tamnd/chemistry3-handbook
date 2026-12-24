@@ -16,7 +16,7 @@ The rate of one folded enzyme rises with the temperature, and the share of folde
 
 Look at the shape. The left side rises slowly, and the right side falls like a cliff. You know why from Chapter 5 of this volume: many weak contacts hold the fold, and they give way together. The hill of the reaction is one step, and the unfolding is hundreds of small ones at once.
 
-The peak is *not* a property of the enzyme alone. Many proteins that have unfolded in heat clump and never come back, and that takes time. After ten minutes the peak stands lower and further to the left than after ten seconds. When a book says "best at 37 °C", ask how long they waited.
+The peak is *not* a property of the enzyme and nothing else. Many proteins that have unfolded in heat clump and never come back, and that takes time. After ten minutes the peak stands lower and further to the left than after ten seconds. When a book says "best at 37 °C", ask how long they waited.
 
 And an enzyme from a hot spring? It has the same twenty amino acids, and more contacts that hold the fold. Its cliff is further to the right. For washing powder, people look for enzymes that stay folded in warm water, and also for some that are fast in cold water (@exr:enz-washing).
 
@@ -24,7 +24,7 @@ And an enzyme from a hot spring? It has the same twenty amino acids, and more co
 
 Vinegar on an apple is not warm, and still the cut stays white for longer. What does acid do to an enzyme?
 
-Go back to the triad. Histidine can take the H of serine only if its nitrogen has a *free* pair. In acid the ring already has a proton and is $\ce{HisH+}$. Then it can take no other, and act 1 does not begin. You can compute which share of the histidine is ready. In a chain its $\mathrm{p}K_\mathrm{a}$ is 6.54 [@thurlkill2006]. At pH 7.2 it is free in 82 percent of the enzymes, at pH 6 in 22 percent and at pH 5 in 3 percent.
+Go back to the triad. Histidine can take the H of serine only if its nitrogen has a *free* pair. In acid the ring already has a proton and is positive. Then it can take no other, and act 1 does not begin. You can compute which share of the histidine is ready. In a chain its $\mathrm{p}K_\mathrm{a}$ is 6.54 [@thurlkill2006]. At pH 7.2 it is free in 82 percent of the enzymes, at pH 6 in 22 percent and at pH 5 in 3 percent.
 
 Many enzymes need a second group *with* its proton at the same time. Then the rate falls on the other side too, when this proton goes (@fig:enz-bell). Let an invented enzyme need a histidine without a proton (6.54) and a lysine with one (10.40). The share of enzymes with both is
 $$ s = \frac{1}{1 + 10^{6.54 - \mathrm{pH}}} \times \frac{1}{1 + 10^{\mathrm{pH} - 10.40}} . $$ {#eq:enz-bell}
@@ -35,7 +35,7 @@ The share of enzymes that have histidine without its proton (rising line) and ly
 
 This curve is called a *bell*. Its middle is halfway between the two values, at pH 8.47, and there 98 percent of the enzymes are ready. At pH 6.54 it is one half, and at 10.40 again. So from a measured bell you can read two numbers, and they hint at which side chains do the work. A value near 6.5 makes one think of histidine. It is a hint and no proof, because a neighbour can move the value (Chapter 3 of this volume).
 
-Two things happen on the way to a very low pH, and one should not mix them up. First the working group gets a wrong proton. This can be undone: go back to the right pH, and the enzyme works again. Further out the whole protein gets so many equal charges that the fold opens. Then going back may not help.
+Two things happen on the way to a pH near 1, and one should not mix them up. First the working group gets a wrong proton. This can be undone: go back to the right pH, and the enzyme works again. Further out the whole protein gets so many equal charges that the fold opens. Then going back may not help.
 
 *Pepsin* shows how far a best pH can lie from 7. It works in the stomach and is best at a pH between 1.5 and 2.5. From pH 6.5 on it does nothing, and it is spoiled for good only near pH 8 [@wikipediapepsin2026]. At its place of work there is an aspartate and no triad. In a chain the $\mathrm{p}K_\mathrm{a}$ of aspartate is 3.67 [@thurlkill2006]. So near pH 2 most of these side chains have their proton, and at pH 7 nearly none has. For a group like this, acid is the right water.
 

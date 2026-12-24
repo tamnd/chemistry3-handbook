@@ -6,7 +6,7 @@ Now we go back to the 400 years. The link in a protein is an *amide*, C(=O)-N. W
 
 ## Why water is so slow {#sec:enz-water-slow}
 
-To open the link, an oxygen atom must attack the carbon of the C=O. Two things stand in its way. The oxygen of water has a pair, but it holds on to it: with both its H atoms it is a poor nucleophile. And the carbon does not need the pair badly, because the nitrogen next to it shares its own pair with the C=O. Then, when the attack has happened, the nitrogen must leave, and as $\ce{R-NH-}$ it is a very bad leaving group (@def:sub-leaving-group).
+To open the link, an oxygen atom must attack the carbon of the C=O. Two things stand in its way. The oxygen of water has a pair, but it holds on to it: with both its H atoms it is a poor nucleophile. And the carbon does not need the pair badly, because the nitrogen next to it shares its own pair with the C=O. Then, when the attack has happened, the nitrogen must leave, and as $\ce{R-NH-}$ it is a bad leaving group (@def:sub-leaving-group).
 
 So there are three jobs. *Make the oxygen a better nucleophile. Hold the minus charge that comes up on the other oxygen. Give the nitrogen a proton before it leaves.* A chemist in a laboratory uses strong acid or strong base and boils for a day. The enzyme uses three side chains and two N-H groups, in neutral water.
 
@@ -20,7 +20,7 @@ The three side chains and the link that will be cut, at pH 7.4. Serine stands ne
 
 Look at their numbers: 57, 102 and 195. They are far apart in the chain, and the fold brings them together, as in lysozyme.
 
-What does each one do? The OH of *serine* is no better than water when it is alone. But next to it the ring of *histidine* has a nitrogen atom with a free pair. It takes the H of the serine at the moment when the oxygen attacks. The ring becomes positive by this, and on its other side the minus of *aspartate* holds it, in the right turn and with the right charge. The other oxygen, the one of the C=O, becomes negative. It lies between two N-H groups of the backbone, and they hold it [@wikipediaoxyanionhole2026].
+What does each one do? The OH of *serine* is no better than water when nothing helps it. But next to it the ring of *histidine* has a nitrogen atom with a free pair. It takes the H of the serine at the moment when the oxygen attacks. The ring becomes positive by this, and on its other side the minus of *aspartate* holds it, in the right turn and with the right charge. The other oxygen, the one of the C=O, becomes negative. It lies between two N-H groups of the backbone, and they hold it [@wikipediaoxyanionhole2026].
 
 ::: definition def:enz-triad (Catalytic triad) {lean="none: a definition"}
 A **catalytic triad** is a row of three side chains in an active site that work together: one attacks the substrate, the second takes its proton and gives it on, and the third holds the second in its place. In chymotrypsin they are serine, histidine and aspartate.
@@ -72,7 +72,7 @@ Subtilisin opens a link $10^9$ to $10^{10}$ times faster than water does. Of thi
 *Check.* Factors multiply and energies add: $36.0 + 15.4 = \qty{51.4}{kJ/mol}$.
 :::
 
-So an enzyme that has lost all its three working side chains is still hundreds of times faster than water. A good place alone is worth something. And one more result: when only the aspartate of chymotrypsin is missing, the enzyme is more than 10,000 times slower [@wikipediacatalytictriad2026]. The aspartate never touches the substrate. It holds the one that holds the proton.
+So an enzyme that has lost all its three working side chains is still hundreds of times faster than water. Even without them, a good place is worth something. And one more result: when only the aspartate of chymotrypsin is missing, the enzyme is more than 10,000 times slower [@wikipediacatalytictriad2026]. The aspartate never touches the substrate. It holds the one that holds the proton.
 
 Here is a last surprise. Subtilisin comes from a bacterium. Its fold is different from the fold of chymotrypsin, and its three side chains have other numbers: Asp 32, His 64 and Ser 221 [@wikipediasubtilisin2026]. Even their order in the chain is different. The two proteins are not relatives. The same three side chains in the same row were *found twice*, and by now people know more than twenty families of proteins that have such a row, each with its own fold [@wikipediacatalytictriad2026]. There seem to be only a few good ways to do this job with the twenty amino acids.
 
