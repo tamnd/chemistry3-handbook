@@ -94,7 +94,7 @@ Two roads to the entropy of a gas. The road of light needs the mass and the leve
 A test needs the other road of @fig:stp-table-or-test: a crystal near zero, a heater, and all jumps up to the gas. For oxygen both roads were walked, and they agree (@sec:low-size). For three gases they do not:
 
 - For carbon monoxide the heats give 4.6 J/(K mol) less (@sec:low-co). In the crystal some molecules lie the wrong way round, and the heater does not see that.
-- For steam they give 3.3 less. Chapter 9 counts the ways in which the hydrogens of ice can lie.
+- For steam they give 3.4 less. Chapter 9 counts the ways in which the hydrogens of ice can lie.
 - For hydrogen they give less, too, and Chapter 6 tells why.
 
 In all three cases the light is right about the gas, and the crystal keeps a secret. *So a count of states in a gas can tell you what a solid is doing.* This is more than anybody asked of it.

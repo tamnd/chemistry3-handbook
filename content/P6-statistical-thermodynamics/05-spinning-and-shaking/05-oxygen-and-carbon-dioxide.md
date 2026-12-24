@@ -59,8 +59,8 @@ The positions of the three atoms in one swing, for each motion. In the moving fi
 ::: example ex:stp-carbon-dioxide (Carbon dioxide at the melting point of ice)
 The three steps are 959.7 K (two times), 1917.9 K and 3379.7 K. With $T = \qty{273.15}{K}$ the bend has $x = 3.513$ and $\mathrm{e}^x = 33.56$. So one bend takes
 $$ \frac{x^2\,\mathrm{e}^x}{(\mathrm{e}^x-1)^2} = \frac{12.34\times33.56}{32.56^2} = \qty{0.3907}{}. $$
-In the same way the slow stretch with $x = 7.02$ takes 0.0441, and the fast one with $x = 12.4$ takes 0.0007. The flying, the turning and the pushing give $\tfrac72$. Together
-$$ \frac{C_p}{R} = 3.5 + 2\times0.3907 + 0.0441 + 0.0007 = \qty{4.326}{}. $$
+In the same way the slow stretch with $x = 7.02$ takes 0.0441, and the fast one with $x = 12.4$ takes 0.00065. The flying, the turning and the pushing give $\tfrac72$. Together
+$$ \frac{C_p}{R} = 3.5 + 2\times0.3907 + 0.0441 + 0.00065 = \qty{4.326}{}. $$
 
 *Look back.* They measured 4.324. The two bends carry 95 % of all the heat of the shaking. Without the stretches we would have 4.281, and this misses by 1 %.
 :::

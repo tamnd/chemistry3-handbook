@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p6-05-table-or-test from figs/P6/p6-05-table-or-test.py, function f; fig:stp-table-or-test -->
-<metadata id="m3-figure">{"name": "p6-05-table-or-test", "source": "figs/P6/p6-05-table-or-test.py", "function": "f", "labels": ["fig:stp-table-or-test"], "sha256": "cbca5394016bafd0abaf4d5822023bfad03d859cf318f0372f97e1f1bd70edc2", "kind": "drawing", "alt": "Two rows of three boxes. The road of light: mass and levels, sums over states, an entropy. The road of heat: a crystal near zero, a heater and all jumps, an entropy. Between the two last boxes stands: equal? This is the test. Oxygen: yes. Carbon monoxide: 4.6 less. Steam: 3.3 less."}</metadata>
+<metadata id="m3-figure">{"name": "p6-05-table-or-test", "source": "figs/P6/p6-05-table-or-test.py", "function": "f", "labels": ["fig:stp-table-or-test"], "sha256": "47a64388f90aff62a90783949e79eb7e19e4192369f218d961bafaa98f2e8a33", "kind": "drawing", "alt": "Two rows of three boxes. The road of light: mass and levels, sums over states, an entropy. The road of heat: a crystal near zero, a heater and all jumps, an entropy. Between the two last boxes stands: equal? This is the test. Oxygen: yes. Carbon monoxide: 4.6 less. Steam: 3.4 less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -442,7 +442,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-30" x="329.449" y="131.699"/>
 <use xlink:href="#glyph-0-28" x="333.612" y="131.699"/>
-<use xlink:href="#glyph-0-30" x="335.581" y="131.699"/>
+<use xlink:href="#glyph-0-27" x="335.581" y="131.699"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="341.983" y="131.699"/>

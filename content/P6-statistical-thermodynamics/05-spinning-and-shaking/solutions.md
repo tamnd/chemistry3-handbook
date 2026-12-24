@@ -57,7 +57,7 @@ The bend has the lowest step, so its curve goes up first. It goes up to two $R$,
 :::
 
 ::: solution exr:stp-awake-hot
-*(a)* All have $1.5 + 1$ and their shaking. So $C_V$ is 2.591 $R$ = 21.5, 2.923 $R$ = 24.3, 2.952 $R$ = 24.5 and 3.449 $R$ = 28.7 J/(K mol).
+*(a)* All have $1.5 + 1$ and their shaking. So $C_V$ is 2.591 $R$ = 21.5, 2.922 $R$ = 24.3, 2.952 $R$ = 24.5 and 3.449 $R$ = 28.7 J/(K mol).
 
 *(b)* Hydrogen has just begun to wake up. Nitrogen and hydrogen iodide are waking up and are nearly half way. Chlorine is awake.
 
@@ -135,11 +135,11 @@ The bend has the lowest step, so its curve goes up first. It goes up to two $R$,
 
 *(c)* One $kT$ for each ladder, whatever its colour.
 
-*(d)* Each of the endless many ladders would hold $kT$. The oven would hold energy without end, and it would glow most strongly in the shortest waves. No oven does this. The steps save us: for short waves the first step is too high. This riddle of the light led Planck to his constant.
+*(d)* Each of the endless many ladders would hold $kT$. The oven would hold energy without end, and it would glow most strongly in the shortest waves. No oven does this. The steps save us: for short waves the first step is too high.
 :::
 
 ::: solution exr:stp-find-the-bend
-*(a)* $(4.324 - 3.5 - 0.0441 - 0.0007)/2 = 0.3896\,R$.
+*(a)* $(4.324 - 3.5 - 0.0441 - 0.00065)/2 = 0.3896\,R$.
 
 *(b)* From 660 to 680 cm⁻¹ the heat falls by 0.040 $R$, so 0.002 $R$ for each cm⁻¹. From 4.340 to 4.324 there are 0.016, or 8 cm⁻¹. The bend is at 668 cm⁻¹.
 

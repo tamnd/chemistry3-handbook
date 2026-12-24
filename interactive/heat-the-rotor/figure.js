@@ -22,17 +22,20 @@ chbFigure("heat-the-rotor", (function () {
       return { sum: q, short: v.t, low: 100 * (1 - v.t / q), heat: s / q - m * m, top: top, say: v.t < 0.4 ? "asleep" : v.t < 10 ? "waking" : "good" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", out = [], j, x, high = 1.12 * Math.max(term(m.top, v.t), 1), step = high > 6 ? 2 : high > 2.2 ? 1 : 0.5, y, d = "", cut = false;
+      var vi = t.lang === "vi", out = [], j, x, high = 1, step, y, d = "";
       function X(j) { return L + WIDE * (j + 0.6) / (LAST + 1.2); }
       function Y(y) { return FOOT - (FOOT - TOP) * y / high; }
       function n(s) { return vi ? String(s).replace(".", ",") : String(s); }
+      for (x = 0; x <= LAST + 0.5; x += 0.1) high = Math.max(high, term(x, v.t));
+      high *= 1.12;
+      step = high > 6 ? 2 : high > 2.2 ? 1 : 0.5;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       for (j = 0; j <= LAST; j++) {
         y = Y(term(j, v.t));
         out.push('<rect x="' + t.f2(X(j - 0.4)) + '" y="' + t.f2(y) + '" width="' + t.f2(X(0.8) - X(0)) + '" height="' + t.f2(FOOT - y) + '" fill="' + WAY + '" fill-opacity="0.4" stroke="' + WAY + '" stroke-width="1"/>');
         if (j % 2 === 0) out.push(text("num", X(j), FOOT + 15, j));
       }
-      for (x = -0.5; x <= LAST + 0.5; x += 0.1) { y = Math.max(0, term(x, v.t)); if (y > high) { cut = true; continue; } d += (d && !cut ? "L" : "M") + X(x).toFixed(1) + " " + Y(y).toFixed(1); cut = false; }
+      for (x = 0; x <= LAST + 0.5; x += 0.1) d += (d ? "L" : "M") + X(x).toFixed(1) + " " + Y(term(x, v.t)).toFixed(1);
       out.push('<path d="' + d + '" fill="none" stroke="' + MANY + '" stroke-width="2" stroke-dasharray="5 3"/>');
       for (y = 0; y < high; y += step) {
         out.push('<line class="axis" x1="' + (L - 4) + '" y1="' + t.f2(Y(y)) + '" x2="' + L + '" y2="' + t.f2(Y(y)) + '"/>');

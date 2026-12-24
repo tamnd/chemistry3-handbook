@@ -36,7 +36,7 @@ say:
     en: "This motion sleeps. It takes less than a tenth of R."
     vi: "Chuyển động này đang ngủ. Nó nhận ít hơn một phần mười của R."
   waking:
-    en: "This motion is waking up. A little more heat, and a little more of it moves."
+    en: "This motion is waking up. The warmer it gets, the more molecules swing on a higher rung."
     vi: "Chuyển động này đang thức dậy. Thêm một ít nhiệt thì thêm một ít phân tử dao động mạnh hơn."
   awake:
     en: "This motion is awake. It takes nearly a full R, whatever its step is."

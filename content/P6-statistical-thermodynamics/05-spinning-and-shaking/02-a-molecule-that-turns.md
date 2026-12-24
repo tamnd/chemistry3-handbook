@@ -98,7 +98,7 @@ The short formula has no idea of a lowest level. At $T = 0.2\,\theta_\mathrm{r}$
 The energy is $kT^2$ times the slope of $\ln q$. With $q = T/\theta_\mathrm{r}$ the logarithm is $\ln T$ and a number, and the slope is $1/T$. So the energy of the turning is $kT$ for each molecule, and the heat capacity is $R$ for a mole. *This is the second stair.* It has the same height for each molecule of two atoms, because $\theta_\mathrm{r}$ falls out.
 
 ::: law law:stp-rotation (A line that turns) {lean="none: the area of the sum over the levels, tested in the text against the full sum"}
-A molecule whose atoms lie on a line has two different ends and the temperature $\theta_\mathrm{r}$. For $T$ much larger than $\theta_\mathrm{r}$
+Take a molecule whose atoms lie on a line and whose two ends are different. Its turning has the temperature $\theta_\mathrm{r}$. For $T$ much larger than $\theta_\mathrm{r}$
 $$ q_\mathrm{rot} = \frac{T}{\theta_\mathrm{r}}, \qquad U_\mathrm{rot} = NkT, \qquad C_\mathrm{rot} = R. $$ {#eq:stp-rotation}
 :::
 

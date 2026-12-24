@@ -41,7 +41,7 @@ Build each molecule in your mind or from clay, and turn it.
 :::
 
 ::: exercise exr:stp-awake-hot {level=1 kind=context views=true}
-At 1000 K the bonds of four gases take this heat: $\ce{H2}$ 0.091 $R$, $\ce{N2}$ 0.423 $R$, $\ce{HI}$ 0.452 $R$ and $\ce{Cl2}$ 0.949 $R$.
+At 1000 K the bonds of four gases take this heat: $\ce{H2}$ 0.091 $R$, $\ce{N2}$ 0.422 $R$, $\ce{HI}$ 0.452 $R$ and $\ce{Cl2}$ 0.949 $R$.
 
 *(a)* Draw a bar for each gas with its three parts: flying, turning, shaking. Write $C_V$ in J/(K mol) over it.
 

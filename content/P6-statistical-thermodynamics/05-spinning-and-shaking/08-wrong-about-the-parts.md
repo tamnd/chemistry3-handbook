@@ -7,7 +7,7 @@ Three sentences that sound right. Answer each question before you read on.
 ::: misconception mis:stp-share-alike (Each motion gets its share)
 Energy spreads out. So the flying, the turning and the shaking of nitrogen should each get their part, on a warm day as on a hot one?
 
-The shaking of nitrogen gets nothing on a warm day. Its first step is 11 $kT$ high, and about one molecule in 80,000 is up there (@sec:stp-theta). "Equal parts for all squares" is a law for motions whose steps are small (@sec:stp-squares). @fig:stp-error shows the wrong bill and the right one. We found no study about this one.
+The shaking of nitrogen gets nothing on a warm day. Its first step is 11 $kT$ high, and about one molecule in 76,000 is up there (@sec:stp-theta). "Equal parts for all squares" is a law for motions whose steps are small (@sec:stp-squares). @fig:stp-error shows the wrong bill and the right one. We found no study about this one.
 :::
 
 ::: figure fig:stp-error {fig=p6-05-error-all-share-alike width=1}
