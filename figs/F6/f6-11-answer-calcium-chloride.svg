@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure f6-11-answer-calcium-chloride from figs/F6/f6-11-answer-calcium-chloride.py, function parts; no label -->
-<metadata id="m3-figure">{"name": "f6-11-answer-calcium-chloride", "source": "figs/F6/f6-11-answer-calcium-chloride.py", "function": "parts", "labels": [], "sha256": "590b2623dfcc75c1fafb9a95c69d6c13baf508113658776128cb5df1a4d21e95", "kind": "three-views", "alt": "Two glasses. The left one holds five violet calcium particles with the charge 2 plus and ten green chlorine particles with a minus. The right one holds five whole pieces of sugar. Under them stands 5 units, 15 pieces, and 5 units, 5 pieces."}</metadata>
+<!-- figure f6-11-answer-calcium-chloride from figs/F6/f6-11-answer-calcium-chloride.py, function parts; fig:irb-answer-parts -->
+<metadata id="m3-figure">{"name": "f6-11-answer-calcium-chloride", "source": "figs/F6/f6-11-answer-calcium-chloride.py", "function": "parts", "labels": ["fig:irb-answer-parts"], "sha256": "590b2623dfcc75c1fafb9a95c69d6c13baf508113658776128cb5df1a4d21e95", "kind": "three-views", "alt": "Two glasses. The left one holds five violet calcium particles with the charge 2 plus and ten green chlorine particles with a minus. The right one holds five whole pieces of sugar. Under them stands 5 units, 15 pieces, and 5 units, 5 pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

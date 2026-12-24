@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure f6-11-answer-ammonia from figs/F6/f6-11-answer-ammonia.py, function ammonia; no label -->
-<metadata id="m3-figure">{"name": "f6-11-answer-ammonia", "source": "figs/F6/f6-11-answer-ammonia.py", "function": "ammonia", "labels": [], "sha256": "6e54bda64f6a06fb6d7e717596ab4d22b7a449d2f17ca2d5b15dd4a63afebc19", "kind": "three-views", "alt": "Three drawings. Left: N with H to the left, to the right and below, a blue pair of dots on the way to each, and a red pair above. Middle: N in the middle of a tetrahedron, H at three corners, and the red pair at the upper corner. Right: the same dots with a fourth H at the red pair, in brackets with a plus."}</metadata>
+<!-- figure f6-11-answer-ammonia from figs/F6/f6-11-answer-ammonia.py, function ammonia; fig:irb-answer-ammonia -->
+<metadata id="m3-figure">{"name": "f6-11-answer-ammonia", "source": "figs/F6/f6-11-answer-ammonia.py", "function": "ammonia", "labels": ["fig:irb-answer-ammonia"], "sha256": "6e54bda64f6a06fb6d7e717596ab4d22b7a449d2f17ca2d5b15dd4a63afebc19", "kind": "three-views", "alt": "Three drawings. Left: N with H to the left, to the right and below, a blue pair of dots on the way to each, and a red pair above. Middle: N in the middle of a tetrahedron, H at three corners, and the red pair at the upper corner. Right: the same dots with a fourth H at the red pair, in brackets with a plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
