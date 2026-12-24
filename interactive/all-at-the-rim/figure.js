@@ -18,7 +18,7 @@ chbFigure("all-at-the-rim", (function () {
       return { open: open, marked: MARKS[v.mark].length, say: v.mark === 1 ? "large" : v.mark === 2 ? "small" : open < 10 ? "edge" : open > 90 ? "face" : "between" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 210, cy: 135, scale: 35 }, out = S.molecule(MOL, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 210, cy: 135, scale: 28 }, out = S.molecule(MOL, o, t.f2);
       var rings = MARKS[v.mark].map(function (i) {
         var a = MOL.atoms[i], p = S.place([a[1], a[2], a[3]], o);
         return '<circle cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2((a[0] === "H" ? 0.34 : 0.45) * o.scale * p.f) + '" fill="none" stroke-width="3" style="stroke:color-mix(in srgb, ' +

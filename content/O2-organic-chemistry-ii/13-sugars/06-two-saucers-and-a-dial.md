@@ -20,7 +20,7 @@ You need five minutes on the first day and two minutes on each of the next seven
 - **Eyes:** wear safety glasses while you stir the syrup and while you wash the saucers. Syrup in an eye stings. If some gets in, hold the eye under running water from the tap.
 - **Heat:** warm water from the tap is enough. Sugar does not go onto a stove or into a microwave oven, because hot syrup sticks to the skin and burns deep.
 - **Throw away:** at the end both saucers go under the tap, into the sink, with much water. Wipe the shelf with a wet cloth.
-- **If something goes wrong:** if a child under one year has eaten honey, or perhaps has, ask a doctor on the same day, also when the child looks well. If a person has trouble with breathing, or a face that swells, call the emergency number of your country at once. Write the number here before you start: ______
+- **If something goes wrong:** if a child under one year has eaten honey, or perhaps has, ask a doctor on the same day, also when the child looks well. If a person has trouble with breathing, or a face that swells, call the emergency number of your country at once. Before you start, write two numbers here, the emergency number and the number of the poison centre: ______
 
 :::
 
@@ -49,7 +49,7 @@ The plan of the lab. Two thin layers under paper, a label, and a line for each d
 
 **The question.** What do readings against time tell about the two forms of glucose, and do the two starts agree?
 
-**The data.** H. S. Isbell and W. W. Pigman worked at the National Bureau of Standards in Washington. They dissolved 3.9 g of glucose in 100 mL and read the light in a tube of 40 cm, at 20 °C [@isbell1937]. The readings are in degrees of a sugar scale, °S, and not in degrees of an angle. To get the specific rotation, multiply by 2.20. The folder has all 63 readings, also those at 0.2 °C. A program typed them two times, and from the typed readings it worked out the 55 rates that the authors print beside them. All fit. No person has compared the numbers with the page yet.
+**The data.** H. S. Isbell and W. W. Pigman worked at the National Bureau of Standards in Washington. They dissolved 3.9 g of glucose in 100 mL and read the light in a tube of 40 cm, at 20 °C [@isbell1937]. The readings are in degrees of a sugar scale, °S, and not in degrees of an angle. To get the specific rotation, multiply by about 2.20 (2.201 for the run of α and 2.193 for the run of β, both in the file `lines.csv`). The folder has all 63 readings, also those at 0.2 °C. A program typed them two times, and from the typed readings it worked out the 55 rates that the authors print beside them. All fit. No person has compared the numbers with the page yet.
 
 | Minutes | α put in, °S | Minutes | β put in, °S |
 | ------ | ------ | ------ | ------ |
@@ -76,7 +76,7 @@ The readings of the table. The two dotted lines show the half of the way for eac
 5. Draw the logarithm of the difference against time. Is it a straight line? Lengthen it back to the time zero, and read the start.
 6. Change start and end into specific rotations, and work out the share of α with @eq:sug-share.
 
-**What you should find.** The ends are 0.04 apart. The half-life is 48 minutes in both runs, and the next half takes the same time again. The line leads back to about 50.95 for α and 8.53 for β. That makes 112.2 and 18.7, and with 52.7 at the end the share of α is 0.36.
+**What you should find.** The ends are 0.04 apart. The half-life is 48 minutes in both runs, and the next half takes the same time again. The line leads back to about 50.95 for α and 8.53 for β. That makes about 112.2 and 18.7, and with 52.7 at the end the share of α is 0.36.
 
 **What it says.** Each half takes the same time. That is the mark of a first-order change (P2). And the two runs have *one* half-life, although one goes down and the other up, for the constant of the dial is the sum of both directions. A single run could be told as "something decays". Two runs from two sides cannot.
 

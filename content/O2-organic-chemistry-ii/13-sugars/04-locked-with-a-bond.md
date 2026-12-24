@@ -59,7 +59,7 @@ $$ \ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6} $$
 One of the two products is glucose, and the other is fructose. A bee carries an enzyme that does this. Flowers give her thin sweet water, and much of the sugar in it is sucrose. On the way to the comb the enzyme cuts it, and later the bees let the water dry off [@wikipediainvertase2026; @wikipediahoney2026].
 
 ::: figure fig:sug-bees {fig=o2-13-bees-cut-sucrose width=1}
-One sugar goes in and two come out. The enzyme of the bee cuts the bond between the two locked doors, and then both can open.
+One sugar goes in and two come out. The enzyme of the bee cuts between carbon 1 of glucose and the oxygen of the bridge. Water brings the new OH of glucose. The old oxygen stays at fructose, and both doors can open again.
 :::
 
 What does the light do? Think before you read. Sucrose turns it by +66.5. Glucose turns it to the right too, and fructose to the left, and strongly.
@@ -73,13 +73,13 @@ The plus has become a minus.
 
 *A small thing that is easy to forget.* Water has gone in. From $\ce{C12H22O11}$ with 342.3 g/mol come two sugars with 180.2 g/mol each, so 100 g of sucrose give 105.3 g of the mixture. The angle in the same tube is therefore 5 % larger in size than you would think. For each gram of sucrose that you had at the start it is $-19.0 \times 1.053 = -20.0$.
 
-*Check.* The same office measured the mixture itself and found −20.0 for each gram of mixture. Our sum gave −19.0 for this. One degree is missing, and it is no mistake of ours. The turns of two sugars add only nearly. In a glass with much sugar the two notice each other.
+*Check.* The same office measured the mixture itself and found −20.0 for each gram of mixture, which is −21.1 for each gram of sucrose. Our sums gave −19.0 and −20.0. One degree is missing, and it is no mistake of ours. The turns of two sugars add only nearly. In a glass with much sugar the two notice each other.
 :::
 
-Because the sign turns over, the mixture is called *invert sugar* [@wikipediainvertsugar2026], and the enzyme *invertase*.
+Because the sign turns over, the mixture is called *invert sugar* [@wikipediainvertsugar2026], and an enzyme that makes it is an *invertase*. The bee has one [@li2026bees] and yeast has another one. They cut at the two sides of the same oxygen atom, the bee's at glucose and that of yeast at fructose [@wikipediainvertase2026]. The two sugars at the end are the same.
 
 ::: figure fig:sug-plus-to-minus {fig=o2-13-plus-to-minus width=1}
-The light while sucrose is cut. The line goes from +66.5 to about −20 and crosses zero when three quarters are cut. At this moment the glass is full of sugar, and it turns nothing.
+The light while sucrose is cut. The line goes from +66.5 to about −21, counted for each gram of sucrose at the start, and crosses zero when three quarters are cut. At this moment the glass is full of sugar, and it turns nothing.
 :::
 
 This change of light is one of the famous measurements of chemistry. In 1850 Ludwig Wilhelmy followed it with a clock and found the first law for the speed of a reaction [@wilhelmy1850]. P2 tells his story.

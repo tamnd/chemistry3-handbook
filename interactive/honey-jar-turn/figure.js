@@ -1,6 +1,6 @@
 /* O2, chapter 13: sucrose and its two halves from all sides, with the places of structures/sucrose.yaml. The still twin is figs/O2/o2-13-honey-jar-turn.py. */
 chbFigure("honey-jar-turn", (function () {
-  var S = chbSpace, W = 500, H = 262, SCALE = 18.5, COLOURS = ["", "#B45309", "#0F6868"];
+  var S = chbSpace, W = 500, H = 262, SCALE = 16.2, COLOURS = ["", "#B45309", "#0F6868"];
   // marks: nothing, the oxygen atom at the cut, the carbon atoms with two oxygen atoms
   var ALL = [{ name: "sucrose", x: 104, marks: [[], [7], [8, 4]],
       atoms: [["O", -0.898, -0.404, -4.175], ["C", -0.226, 0.448, -3.253], ["C", 0.848, -0.293, -2.46], ["O", 1.603, 0.608, -1.625], ["C", 1.72, 0.009, -0.313], ["C", 3.158,
