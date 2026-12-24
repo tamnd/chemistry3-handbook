@@ -1461,6 +1461,66 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: baseline
+    vi: đường nền
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: perpendicular drop
+    vi: đường hạ thẳng đứng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peak asymmetry
+    vi: độ bất đối xứng của pic
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peak (of a signal)
+    vi: pic
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: valley (between two peaks)
+    vi: thung lũng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: shoulder (of a peak)
+    vi: vai
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: foot (of a peak)
+    vi: chân
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tail (of a peak)
+    vi: đuôi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: flank (of a peak)
+    vi: sườn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step (between two readings)
+    vi: bước đo
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: quiet place (of a record)
+    vi: chỗ yên
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: counts (of a detector)
+    vi: số đếm
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: map
     vi: map
     home: F5
