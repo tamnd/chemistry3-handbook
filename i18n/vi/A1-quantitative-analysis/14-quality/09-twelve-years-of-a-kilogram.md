@@ -12,7 +12,7 @@ Bạn ngồi bên cái cân, và đó là ngày cuối cùng của năm 1984. B�
 
 ::: lab lab:qua-twelve-years-of-a-kilogram (Mười hai năm của một quả kilôgam) {kind=data data=mass-check-1975}
 
-@fig:qua-kilogram có tất cả các giá trị, và bảng này tóm tắt từng năm [@nistcontrol2012]. Các con số tính bằng microgam, so với đường giữa của những năm cho đến hết 1984. Độ lệch chuẩn của một giá trị đơn lẻ là 30,7 µg. Hãy đặt một tờ giấy lên bảng, sao cho bạn chỉ thấy các dòng đến năm 1984.
+@fig:qua-kilogram có tất cả các giá trị, và bảng này tóm tắt từng năm [@nistcontrol2012]. Các con số tính bằng micrôgam, so với đường giữa của những năm cho đến hết 1984. Độ lệch chuẩn của một giá trị đơn lẻ là 30,7 µg. Hãy đặt một tờ giấy lên bảng, sao cho bạn chỉ thấy các dòng đến năm 1984.
 
 | Năm | Số giá trị | Trung bình, µg | Số giá trị phía trên đường giữa |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Bạn ngồi bên cái cân, và đó là ngày cuối cùng của năm 1984. B�
 3. *Mở năm 1985.* Trung bình cách đường giữa bao nhiêu độ không đảm bảo đo chuẩn? Bạn có dừng không?
 4. *Mở năm 1986, rồi 1987, rồi 1988.* Mỗi lần hãy viết ra: dừng hay làm tiếp, và vì sao.
 5. *Làm gì đó.* Bạn đã dừng. Hãy kể ba thứ bạn sẽ kiểm tra, và thứ tự các lần kiểm tra ấy.
-6. *Một chỗ sơ suất.* Trang của cuốn sổ tay nói rằng độ lệch chuẩn là 0,03065 mg. Các chương trình bên cạnh trang ấy viết "microgam" trên trục cho cùng những con số ấy. Cái nào có thể đúng? Một cái cân cho quả kilôgam đứng trong không khí, mang một vật bằng thép có diện tích bề mặt khoảng 140 cm². Một lớp phân tử nước trên 1 cm² nặng 0,03 µg.
+6. *Một chỗ sơ suất.* Trang của cuốn sổ tay nói rằng độ lệch chuẩn là 0,03065 mg. Các chương trình bên cạnh trang ấy viết "micrôgam" trên trục cho cùng những con số ấy. Cái nào có thể đúng? Một cái cân cho quả kilôgam đứng trong không khí, mang một vật bằng thép có diện tích bề mặt khoảng 140 cm². Một lớp phân tử nước trên 1 cm² nặng 0,03 µg.
 
 :::
 

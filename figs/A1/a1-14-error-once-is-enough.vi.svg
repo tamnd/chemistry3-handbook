@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-14-error-once-is-enough from figs/A1/a1-14-error-once-is-enough.py, function once; fig:qua-once -->
-<metadata id="m3-figure">{"name": "a1-14-error-once-is-enough", "source": "figs/A1/a1-14-error-once-is-enough.py", "function": "once", "labels": ["fig:qua-once"], "sha256": "80c847c978572be1dd05c600d4963d8863701f9d6d7b6eea5ee1ec41f0bc7952", "kind": "graph", "sidecar": "e701475199d99bcc976dd8f4a26b6602cde6c6840ce894edc4147a97bc35b713", "alt": "Left a sheet with a stamp: tested once, good for ever, and a red line through it. Right the means of fourteen years in microgram around zero with bars. They go up from 1975 to 1980, down to 1984, and from 1985 to 1988 up again, from 10 to 43 microgram."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-error-once-is-enough", "source": "figs/A1/a1-14-error-once-is-enough.py", "function": "once", "labels": ["fig:qua-once"], "sha256": "80c847c978572be1dd05c600d4963d8863701f9d6d7b6eea5ee1ec41f0bc7952", "kind": "graph", "sidecar": "201e6633ee1fd76c4e3d79d2ba99fb416f62444a426d5b0c020f16a146ba680c", "alt": "Left a sheet with a stamp: tested once, good for ever, and a red line through it. Right the means of fourteen years in microgram around zero with bars. They go up from 1975 to 1980, down to 1984, and from 1985 to 1988 up again, from 10 to 43 microgram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
