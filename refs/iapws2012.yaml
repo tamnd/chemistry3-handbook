@@ -1,0 +1,11 @@
+key: iapws2012
+type: web
+title: "Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam"
+publisher: International Association for the Properties of Water and Steam
+year: 2012
+url: https://iapws.org/technical-guidance/release/IF97-Rev.download
+accessed: 2026-12-24
+open: true
+note: "The release R7-97(2012). Read in parts: the formulas, the coefficients and the test values of the liquid, of the steam and of the line between the two. Our program for the table of water and steam uses them."
+uses:
+  T1/08: "The table of water and steam, computed by our own program and compared with the test values of the release."

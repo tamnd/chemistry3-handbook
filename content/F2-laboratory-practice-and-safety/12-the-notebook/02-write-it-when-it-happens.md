@@ -39,7 +39,7 @@ What is the left side good for, if the right side has the answer? You find out o
 ::: example ex:nbk-lost-tare (The lost dish)
 Two people took apart the same mixture of 32.0 g. Both write in the evening: sand 19.8 g, salt 12.6 g, clips 2.0 g. Then they add up:
 
-$$ 19.8 + 12.6 + 2.0 = \qty{34.4}{g}. $$
+$$ \qty{19.8}{} + \qty{12.6}{} + \qty{2.0}{} = \qty{34.4}{g}. $$
 
 That is 2.4 g more than they had at the start. Mass does not come from nowhere, so one line is wrong. But which one?
 
@@ -47,7 +47,7 @@ That is 2.4 g more than they had at the start. Mass does not come from nowhere, 
 
 *The second page* has the raw lines: "dish, empty 3.0 g" and "dish + salt 12.6 g". Now the mistake shows itself. The salt is
 
-$$ 12.6 - 3.0 = \qty{9.6}{g}, $$
+$$ \qty{12.6}{} - \qty{3.0}{} = \qty{9.6}{g}, $$
 
 and the sum is $19.8 + 9.6 + 2.0 = \qty{31.4}{g}$. That is a little less than 32.0 g, as it should be when some grains stay behind.
 
@@ -99,11 +99,11 @@ Look once more at the pages of Marie Curie in @fig:nbk-curie-spread. On the righ
 ::: example ex:nbk-factor-of-ten (Ninety percent gone?)
 A student cleans 2.60 g of a white solid by letting it crystallise. The page ends with "yield 0.25 g". That would be
 
-$$ \frac{0.25}{2.60} = 0.096 = 9.6\,\%. $$
+$$ \frac{\qty{0.25}{}}{\qty{2.60}{}} = \qty{0.096}{} = \qty{9.6}{}\,\%. $$
 
 Nine tenths of the substance lost? But the heap in the dish looks almost as large as before. Before anybody pours it away, there are two raw lines to look at: "dish, empty 31.42 g" and "dish + crystals 33.92 g". So
 
-$$ 33.92 - 31.42 = \qty{2.50}{g}, \qquad \frac{2.50}{2.60} = 0.962 = 96.2\,\%. $$
+$$ \qty{33.92}{} - \qty{31.42}{} = \qty{2.50}{g}, \qquad \frac{\qty{2.50}{}}{\qty{2.60}{}} = \qty{0.962}{} = \qty{96.2}{}\,\%. $$
 
 Almost nothing was lost. The pen put the point in the wrong place. The student draws one line through 0.25, writes 2.50 beside it, and adds: "point misplaced, see the raw lines".
 :::
