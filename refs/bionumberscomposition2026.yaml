@@ -1,0 +1,11 @@
+key: bionumberscomposition2026
+type: web
+title: "Cell Biology by the Numbers: What is the macromolecular composition of the cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-macromolecular-composition-of-the-cell/
+accessed: 2026-12-24
+open: true
+note: "Dry mass of E. coli at a doubling time of 40 minutes: 55 percent protein, 20 percent RNA, 10 percent lipid, 3 percent DNA; the page expects an error of 10 to 30 percent."
+uses:
+  B1/01: "The parts of the dry mass and their doubt."
