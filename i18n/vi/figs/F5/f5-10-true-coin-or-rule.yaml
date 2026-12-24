@@ -1,0 +1,4 @@
+"Row A": "Hàng A"
+"Row B": "Hàng B"
+"Row C": "Hàng C"
+"Three rows, A, B and C, with thirty squares each, black for 1 and white for 0. Row A has nowhere more than two equal squares side by side. Row B has several pieces of three and four equal squares. In row C black and white take turns from the first square to the last.": "Ba hàng A, B và C, mỗi hàng ba mươi ô vuông, đen là 1 và trắng là 0. Ở hàng A không chỗ nào có quá hai ô giống nhau đứng liền nhau. Hàng B có nhiều đoạn ba và bốn ô giống nhau. Ở hàng C, đen và trắng thay phiên nhau từ ô đầu đến ô cuối."

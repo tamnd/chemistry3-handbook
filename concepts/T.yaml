@@ -11,7 +11,7 @@
     vi: cân bằng vật chất
   forms:
     en: [mass balances]
-  home: T1/03-the-balance
+  home: T1/03-the-balance/01-what-goes-in-comes-out
   prerequisites: [conservation-of-mass]
 - id: conversion
   term:
@@ -83,19 +83,19 @@
     vi: trạng thái dừng
   forms:
     en: [steady states]
-  home: T1/03-the-balance
+  home: T1/03-the-balance/02-steady-and-stored
   prerequisites: [control-volume, mass-flow]
 - id: accumulation
   term:
     en: accumulation
     vi: sự tích luỹ
-  home: T1/03-the-balance
+  home: T1/03-the-balance/02-steady-and-stored
   prerequisites: [mass-balance]
 - id: degrees-of-freedom-of-a-balance
   term:
     en: degrees of freedom of a balance
     vi: số bậc tự do của bài toán cân bằng
-  home: T1/03-the-balance
+  home: T1/03-the-balance/04-count-before-you-calculate
   prerequisites: [mass-balance]
 - id: excess-air
   term:
