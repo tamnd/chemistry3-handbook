@@ -11,7 +11,7 @@ Twenty-four starts. The product goes on the line, and its word goes into the yel
 Use it like this. Cover nothing and ask nobody. Go down the first column and write for each start the product and its word. Then open the filled sheet, @fig:mic-sheet-full, and count. A wrong word tells you more than a right one, so mark the wrong places and go to the chapter that has them.
 
 | Places | What they have in common | Chapter |
-| --- | ------------------------------------ | --- |
+| ---------- | ------------------------------------ | -------- |
 | 1 to 4 | oxygen adds, and the way back | 2 |
 | 5 to 7 | nitrogen adds, and the way back | 3 |
 | 8 to 11 | hydride and carbon add | 4 |

@@ -6,26 +6,26 @@ The numbers that this volume uses again and again stand here in one place. After
 
 ## Acids
 
-The acid number, p$K_\mathrm{a}$, in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten. Values far above 14 cannot be seen in water directly. They come from the speed of an exchange, from other liquids or from an estimate, and other books print other numbers.
+The acid number, p$K_\mathrm{a}$, in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten. Values far above 14 cannot be seen in water directly. They come from the speed of an exchange, from other liquids or from an estimate, and other books print other numbers. Where the last column is empty, the value is from the list of IUPAC [@iupac2026].
 
 | Acid | Formula | p$K_\mathrm{a}$ | Source |
-| ---------------------------- | ------------------------ | -------- | ---------- |
+| ---------------------------- | ---------------------- | -------- | ------------------ |
 | hydrogen chloride | $\ce{HCl}$ | −7 | @sec:o1-tables |
-| anilinium ion | $\ce{C6H5NH3+}$ | 4.60 | [@iupac2026] |
-| acetic acid | $\ce{CH3COOH}$ | 4.76 | [@iupac2026] |
-| benzenethiol | $\ce{C6H5SH}$ | 6.62 | [@iupac2026] |
-| imidazolium ion | $\ce{C3H5N2+}$ | 6.95 | [@iupac2026] |
-| 4-nitrophenol | $\ce{O2N-C6H4-OH}$ | 7.16 | [@iupac2026] |
-| pentane-2,4-dione, C−H in the middle | $\ce{(CH3CO)2CH2}$ | 8.95 | [@iupac2026] |
-| ammonium ion | $\ce{NH4+}$ | 9.25 | [@iupac2026] |
-| phenol | $\ce{C6H5OH}$ | 9.99 | [@iupac2026] |
-| ethanethiol | $\ce{CH3CH2SH}$ | 10.61 | [@iupac2026] |
-| methylammonium ion | $\ce{CH3NH3+}$ | 10.66 | [@iupac2026] |
-| ethyl 3-oxobutanoate, C−H in the middle | $\ce{CH3COCH2CO2CH2CH3}$ | 10.68 | [@iupac2026] |
+| anilinium ion | $\ce{C6H5NH3+}$ | 4.60 |  |
+| acetic acid | $\ce{CH3COOH}$ | 4.76 |  |
+| benzenethiol | $\ce{C6H5SH}$ | 6.62 |  |
+| imidazolium ion | $\ce{C3H5N2+}$ | 6.95 |  |
+| 4-nitrophenol | $\ce{O2N-C6H4-OH}$ | 7.16 |  |
+| pentane-2,4-dione, C−H in the middle | $\ce{(CH3CO)2CH2}$ | 8.95 |  |
+| ammonium ion | $\ce{NH4+}$ | 9.25 |  |
+| phenol | $\ce{C6H5OH}$ | 9.99 |  |
+| ethanethiol | $\ce{CH3CH2SH}$ | 10.61 |  |
+| methylammonium ion | $\ce{CH3NH3+}$ | 10.66 |  |
+| ethyl 3-oxobutanoate, C−H in the middle | $\ce{CH3COCH2CO2CH2CH3}$ | 10.68 |  |
 | diethyl propanedioate, C−H in the middle | $\ce{CH2(CO2CH2CH3)2}$ | 13.3 | [@williamspka2022] |
-| water | $\ce{H2O}$ | 14.00 |  |
-| methanol | $\ce{CH3OH}$ | 15.5 | [@iupac2026] |
-| ethanol | $\ce{CH3CH2OH}$ | 15.9 | [@iupac2026] |
+| water | $\ce{H2O}$ | 14.00 | @sec:o1-tables |
+| methanol | $\ce{CH3OH}$ | 15.5 |  |
+| ethanol | $\ce{CH3CH2OH}$ | 15.9 |  |
 | ethanal, C−H beside C=O | $\ce{CH3CHO}$ | 16.7 | [@reich2024] |
 | acetone, C−H beside C=O | $\ce{CH3COCH3}$ | 19.3 | [@reich2024] |
 | ethyl acetate, C−H beside C=O | $\ce{CH3CO2CH2CH3}$ | 25.6 | [@amyes1996] |
