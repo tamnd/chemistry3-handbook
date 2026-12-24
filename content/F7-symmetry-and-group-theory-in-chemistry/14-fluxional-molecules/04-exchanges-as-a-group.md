@@ -57,7 +57,7 @@ Four molecules, the time of a method, and the group that you use for it.
 
 ## A molecule with more than a million forms {#sec:flx-bullvalene}
 
-How far can this go? In 1963 people thought about a molecule that nobody had made, and they said what it should do. In the same year Gerhard Schröder made it [@wikipediabullvalene2026]. It is called bullvalene, $\ce{C10H10}$. The name comes from "Bull", the nickname of William Doering, who was one of the first to think about it. Ten carbon atoms make a cage, and each of them holds one hydrogen atom. At the bottom stands a ring of three, at the top one single atom, and three arms with one double bond each lead from the ring to the top.
+How far can this go? In 1963 people thought about a molecule that nobody had made, and they said what it should do. Soon after, Gerhard Schröder made it [@bismillah2020]. It is called bullvalene, $\ce{C10H10}$. The name comes from "Bull", the nickname of William Doering, who was one of the first to think about it. Ten carbon atoms make a cage, and each of them holds one hydrogen atom. At the bottom stands a ring of three, at the top one single atom, and three arms with one double bond each lead from the ring to the top.
 
 ::: figure fig:flx-bullvalene {fig=f7-14-bullvalene-one-step width=1 interactive=bullvalene-one-step}
 One step of bullvalene. One bond of the small ring opens. A new bond closes at the other end of the two arms beside it. Two of the three double bonds take new places.
@@ -71,7 +71,7 @@ $$ \frac{3{,}628{,}800}{3} = 1{,}209{,}600 \text{ forms} . $$
 
 *Can it reach them all?* A count of forms does not say this. We let a program walk, step by step, from one form to all that can be reached. It came to every one of the 1,209,600. The farthest one is 29 steps away, and it is a single one.
 
-*What does the magnet see?* At rest there are four kinds of hydrogen: one at the top, and three times three in the arms and in the ring. When it is cold enough, there are indeed four lines. When it is warm, each atom goes through all ten places, and there is **one** line for ten hydrogen atoms [@wikipediabullvalene2026].
+*What does the magnet see?* At rest there are four kinds of hydrogen: one at the top, and three times three in the arms and in the ring. When it is cold enough, there are indeed four lines, as an encyclopedia reports [@wikipediabullvalene2026]. At room temperature each atom goes through all ten places, and there is **one** wide line for ten hydrogen atoms. When the substance gets warmer still, this line gets sharp [@bismillah2020].
 :::
 
 ::: figure fig:flx-million {fig=f7-14-million-forms width=1}

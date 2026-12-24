@@ -16,7 +16,7 @@ The two pyramids are equal in every length and in every angle. As long as the at
 The nitrogen atom goes through the plane of the three hydrogen atoms. In the middle the molecule is flat.
 :::
 
-How hard is the way? In the middle all four atoms lie in one plane, and there the energy is highest. This height is 24.2 kJ/mol [@wikipediapyramidal2026], or about 2020 cm⁻¹ in the unit of Chapter 8. The strongest umbrella movement that ammonia does at rest is far below this (@fig:flx-valleys). You would expect that the molecule stays on its side for a long time.
+How hard is the way? In the middle all four atoms lie in one plane, and there the energy is highest. This height is about 24.2 kJ/mol, or 2020 cm⁻¹ in the unit of Chapter 8 [@twagirayezu2016]. No instrument shows it directly. People measure the lines of ammonia, and then they look for the curve that gives these lines. Another curve of this kind has its top at 2031 cm⁻¹ [@ocola2025], so do not trust the last digits. The strongest umbrella movement that ammonia does at rest is far below this (@fig:flx-valleys). You would expect that the molecule stays on its side for a long time.
 
 ::: figure fig:flx-valleys {fig=f7-14-curve-with-two-valleys width=1}
 The energy along the way of the nitrogen atom. The curve has two valleys and a hill between them. The lines are the lowest levels, computed for this curve. The lower pair comes out 1.4 cm⁻¹ wide, and the measured one has 0.79 cm⁻¹: this simple curve is a model.
@@ -48,7 +48,7 @@ In a second the molecule could go to and fro some 24 thousand million times.
 *Against the levels of a vibration.* The umbrella band lies at 950 cm⁻¹. The pair is more than a thousand times narrower. Without a good instrument you see one level.
 :::
 
-This small distance made history. It gave the first spectrum that anybody measured with waves of this kind, and in the first maser a beam of ammonia worked with it [@wikipediaammonia2026]. A maser is the older brother of the laser, for radio waves. Volume P5 tells the story.
+This small distance made history. It gave the first spectrum that anybody measured with waves of this kind, and in the first maser a beam of ammonia worked with it [@wikipediaammonia2026]. A maser is the older brother of the laser, for radio waves.
 
 ## Twelve moves {#sec:flx-twelve}
 
@@ -104,7 +104,7 @@ Put three different groups on a nitrogen atom, for example hydrogen, a methyl gr
 For the check: a central atom with three different groups, before and after the way through the plane.
 :::
 
-No. The umbrella turns the left form into the right one, and it does this far too often at room temperature. Amines of this kind usually have no lasting hand. For phosphorus the same way costs 132 kJ/mol and not 24, and molecules with three different groups on phosphorus do keep their hand [@wikipediapyramidal2026]. With the simple rule of @exr:flx-how-many-steps, phosphane waits some hundreds of years between two turns of its umbrella. The shape at rest is of the same kind in both. The difference lies in the *time*.
+No. The umbrella turns the left form into the right one, and it does this far too often at room temperature. Amines of this kind usually have no lasting hand. In phosphane, $\ce{PH3}$, the same way costs about 132 kJ/mol and not 24. This number was estimated from measured lines, and pure calculations give heights between 133 and 150 [@sousasilva2016]. So molecules with three different groups on phosphorus do keep their hand, and chemists make use of it [@sigmund2022]. With the simple rule of @exr:flx-how-many-steps, phosphane waits some hundreds of years between two turns of its umbrella. The shape at rest is of the same kind in both. The difference lies in the *time*.
 
 ::: check chk:flx-umbrella
 1. Which of the twelve moves of ammonia belong to the mirror $\sigma_\mathrm{v}$ and to the turn $S_3$ of the flat shape?

@@ -25,7 +25,7 @@ The shape at rest. Two atoms stand on the axis, and three stand in the triangle.
 The way of Berry. Atom 3 is the pivot. The angle between 1 and 2 closes from 180° to 120°, and the angle between 4 and 5 opens from 120° to 180°.
 :::
 
-Halfway both angles are 150°. Then the four atoms cannot be told apart, and the shape is a pyramid on a square, with the pivot at its top. Its group is $\mathrm{C_{4v}}$. This is the highest point of the way. It lies only about 15 kJ/mol above the shape at rest [@wikipediaberry2026]. Each of the four bonds makes an angle of 105° with the bond at the top (@fig:flx-halfway).
+Halfway both angles are 150°. Then the four atoms cannot be told apart, and the shape is a pyramid on a square, with the pivot at its top. Its group is $\mathrm{C_{4v}}$. This is the highest point of the way. A calculation puts it only about 15 kJ/mol above the shape at rest [@cass2005]. Each of the four bonds makes an angle of 105° with the bond at the top (@fig:flx-halfway).
 
 ::: figure fig:flx-halfway {fig=f7-14-halfway-is-a-pyramid width=1 interactive=halfway-is-a-pyramid}
 Halfway. The turn by 90° belongs to this shape, and it does not belong to the shapes at the two ends of the way.
@@ -57,7 +57,7 @@ Only *turns* count here. You cannot do a mirror with a molecule in your hand. If
 *A name for each.* The form is given if you know which two atoms stand on the axis, and in which sense the other three go round. There are ten pairs: 12, 13, 14, 15, 23, 24, 25, 34, 35 and 45. Look at the triangle from the *smaller* number on the axis, and read the three other numbers upward. If they rise against the clock, write a plus. If they rise with the clock, write a minus. So 12+ and 12− are the two forms with 1 and 2 on the axis. They are mirror images. Ten pairs with two signs are 20, and the count agrees.
 :::
 
-If you guessed ten, you were near. You saw the two atoms on the axis, and you did not think of the hand of the triangle. If you guessed sixty, you divided by the turn about the axis or by the half turn, and not by all six.
+If you guessed ten, you were near. You saw the two atoms on the axis, and you did not think of the hand of the triangle. If you guessed sixty, you divided by one half turn, and not by all six.
 
 ## A walk among twenty forms {#sec:flx-walk}
 
@@ -119,7 +119,7 @@ Five equal bonds, a long one and a short one each put to their mean. No molecule
 "The magnet sees five equal atoms, so in truth $\ce{PF5}$ has five equal bonds." The mean of many pictures need not be one of the pictures. A family with 1 child and a family with 4 children have 2.5 children each on the average, and nobody has met such a family. The mean *signal* is real, and the instrument has measured it. A molecule with the mean *shape* does not stand behind it (@sec:flx-still-two). (We know of no study that counted how often people think this. We wrote it down as an easy slip.)
 :::
 
-One more molecule shows that this is no special trick of fluorine. In iron pentacarbonyl, $\ce{Fe(CO)5}$, five groups $\ce{CO}$ stand round an iron atom at the same two kinds of places. The magnet that looks at carbon atoms finds one line at room temperature. When the substance is cold, it finds two lines, with the strengths 2 and 3 [@wikipediafluxional2026]. Here somebody has caught both pictures with one instrument.
+One more molecule shows that this is no special trick of fluorine. In iron pentacarbonyl, $\ce{Fe(CO)5}$, five groups $\ce{CO}$ stand round an iron atom at the same two kinds of places. The magnet that looks at carbon atoms finds one line, and it still finds one at −170 °C. This way is lower than the one of $\ce{PF5}$: about 10 kJ/mol. The number comes from infrared light. The jumps here are so fast that even the infrared bands get a little wider and run into each other when the temperature goes up. From the change of their form a group of chemists worked out how high the way is [@portius2019]. The magnet is far too slow for this molecule, and infrared light is almost too slow.
 
 ::: check chk:flx-berry
 1. In the form of @fig:flx-check-step, atom 1 is the pivot. Which two atoms stand on the axis after the step?

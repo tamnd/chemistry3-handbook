@@ -30,7 +30,7 @@ def lines(c):
         y = 1.15 + 1.22 * j
         one = k == 6664
         c.path([(7.9 + 5.0 * a / 3600, y + 0.98 * b / s.max()) for a, b in zip(v, s, strict=True)], color=TURN if one else "ink", width=2.0 if one else 1.4)
-        c.text((2.2, y + 0.2), f"{round(k, -2):,}", pos="left", gap=0, color=TURN if one else "ink")
+        c.text((2.2, y + 0.2), f"{round(k, -2):,}" if k >= 10000 else str(round(k, -2)), pos="left", gap=0, color=TURN if one else "ink")
         if one:
             c.text((0.35, y + 0.68), "just one hill", size="small", pos="right", gap=0, color=TURN)
     a, b = 7.9 - 5.0 * 1500 / 3600, 7.9 + 5.0 * 1500 / 3600

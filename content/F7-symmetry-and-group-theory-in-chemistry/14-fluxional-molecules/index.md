@@ -8,12 +8,12 @@ Phosphorus pentafluoride at rest has two kinds of places for fluorine. The signa
 
 Phosphorus pentafluoride, $\ce{PF5}$, has five fluorine atoms at two kinds of places. Three stand round the phosphorus atom in a flat triangle, at a distance of 1.53 Å. Two stand above and below the triangle, at 1.58 Å [@cccbdbfundamentals2022]. No move of $\mathrm{D_{3h}}$ carries an atom from the triangle to the axis. So there are two kinds of fluorine, and you know this since Chapter 2.
 
-Magnetic resonance is a method that counts kinds. In a strong magnet each atom of fluorine answers with its own radio signal, and atoms at different places answer at different frequencies. So the fluorine atoms of $\ce{PF5}$ should give two signals, with the strengths 3 and 2. They give one. People cooled the substance down to −100 °C and looked again. It was still one [@wikipediafluxional2026].
+Magnetic resonance is a method that counts kinds. In a strong magnet each atom of fluorine answers with its own radio signal, and atoms at different places answer at different frequencies. So the fluorine atoms of $\ce{PF5}$ should give two signals, with the strengths 3 and 2. They give one [@mitpseudorotation2026]. An encyclopedia reports that people cooled the substance down to −100 °C and looked again. It was still one [@wikipediafluxional2026].
 
 Is the structure wrong? No. In the infrared the molecule has five bands. This is what the shape with two kinds of places must have, and a pyramid on a square would have six. Is the magnet at fault? No. It counts the kinds of atoms in water, in ethanol and in many other substances, and chemists rely on it each day. Two good measurements, one molecule, and two answers that do not agree.
 
 ::: figure fig:flx-three-views {fig=f7-14-three-views-ammonia-maser width=1}
-Ammonia: a closed bottle in a laboratory, the molecule that turns itself over like an umbrella, and its moves. The bottle stays closed. The gas is corrosive: it can burn the skin and the eyes, and to breathe it in harms the lungs [@njammonia2016].
+Ammonia: a closed bottle in a laboratory, the molecule that turns itself over like an umbrella, and its moves. The bottle stays closed, and the sign on this drawing says only "take care". The gas is corrosive: it can burn the skin and the eyes, and to breathe it in harms the lungs [@njammonia2016].
 :::
 
 In Chapter 1 we gave ourselves a rule: "We take the atoms at rest, at the middle of their vibration. What happens when they move is a question for later chapters" (@sec:kal-move). For thirteen chapters the rule served us well. This is the last chapter, and the question is due. What are the moves of a molecule whose atoms change their places?

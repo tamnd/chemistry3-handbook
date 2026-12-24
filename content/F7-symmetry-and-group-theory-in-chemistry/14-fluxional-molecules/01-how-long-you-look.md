@@ -64,7 +64,7 @@ The Latin word behind it means *flowing*. Do not think of a soft molecule withou
 
 ## A ring that turns itself inside out {#sec:flx-chair}
 
-Cyclohexane, $\ce{C6H12}$, is a ring of six carbon atoms in the shape of a chair. Its twelve hydrogen atoms stand at two kinds of places. Six point up or down, along the axis of the ring. The other six point outward. At room temperature the magnet finds one kind of hydrogen. When the substance is cold, it finds two [@wikipediacyclohexaneconformation2026].
+Cyclohexane, $\ce{C6H12}$, is a ring of six carbon atoms in the shape of a chair. Its twelve hydrogen atoms stand at two kinds of places. Six point up or down, along the axis of the ring. The other six point outward. At room temperature the magnet finds one kind of hydrogen. At −90 °C it finds two [@toreki2026].
 
 The ring can flip. The end that points up goes down, the end that points down goes up, and the chair has become another chair. Look at one hydrogen atom in @fig:flx-chair and follow it. Before the flip it points along the axis. After the flip it points outward. *Each* of the twelve atoms has changed its kind.
 
@@ -72,7 +72,7 @@ The ring can flip. The end that points up goes down, the end that points down go
 Cyclohexane before the flip and after it. The dark balls are the same six hydrogen atoms in both pictures.
 :::
 
-The flip needs about 43 kJ/mol [@wikipediacyclohexaneconformation2026]. When it is cold, few molecules have so much, and the atoms stay where they are for a long time. So you can choose with the thermometer which picture you get. Nothing jumps from the one picture to the other. In between the lines get wide, as in @fig:flx-two-lines.
+The flip needs about 43 kJ/mol [@shainyan2020]. When it is cold, few molecules have so much, and the atoms stay where they are for a long time. So you can choose with the thermometer which picture you get. Nothing jumps from the one picture to the other. In between the lines get wide, as in @fig:flx-two-lines.
 
 Compare this with benzene. It has one kind of hydrogen too, but for another reason: its ring stands still, and the turns by 60° carry each hydrogen atom to each other one. No move of the chair carries an upright hydrogen atom to an outward one. So one line can come from a *move* or from a *motion*. The spectrum at one temperature does not tell you which.
 

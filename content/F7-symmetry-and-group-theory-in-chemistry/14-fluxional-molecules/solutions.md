@@ -240,7 +240,7 @@ For (b) write the pairs under each other, and count how many different numbers y
 
 (b) Three steps back to the start would join three pairs, each with each. They would need six numbers. For four steps call the pairs P, Q, R, S and then P again. Q and S both lie in the three numbers that are not in P. If Q and S are different, they use up all three, and R must be made of the two others. This is P. So the walk went from P to Q and back, or it has Q = S.
 
-(c) The ways to the forms in the columns are 1 each, 1 each, 2 each, 4 each, and 12 at the end. In the third column each form has two lines that come from the column before, so $1 + 1 = 2$. In the fourth one again two lines: $2 + 2 = 4$. The last form has three: $4 + 4 + 4 = 12$.
+(c) The ways to the forms in the columns are 1 each, 1 each, 2 each, 4 each, and 12 at the end. Each form two steps away has one line that comes from the column before. Each form three steps away has two, so $1 + 1 = 2$. Four steps away there are again two lines: $2 + 2 = 4$. The last form has three: $4 + 4 + 4 = 12$.
 
 (d) There are 20 forms, and after a while none is preferred: $1000/20 = 50$, with a scatter of several. After an odd number of steps it cannot stand on 12+. Each step leads from an even column to an odd one or back.
 :::

@@ -16,8 +16,8 @@ For a short lesson take @sec:flx-fan, @sec:flx-shutter, @sec:flx-berry and @sec:
 
 ## Where the numbers come from
 
-- *The magnetic lines of $\ce{PF5}$, of iron pentacarbonyl and of bullvalene.* They come from pages of an encyclopedia that we read [@wikipediafluxional2026] [@wikipediabullvalene2026]. We did not open the first papers behind them. The lines in the figures are drawn and not measured.
-- *The heights of the ways.* From the same encyclopedia, for ammonia and phosphane [@wikipediapyramidal2026], for $\ce{PF5}$ [@wikipediaberry2026] and for cyclohexane [@wikipediacyclohexaneconformation2026].
+- *The magnetic lines.* The one signal of $\ce{PF5}$ at room temperature stands in the notes of a course [@mitpseudorotation2026]. We found the −100 °C only in an encyclopedia [@wikipediafluxional2026], and the four lines of cold bullvalene too [@wikipediabullvalene2026]. The one line of bullvalene is in a review [@bismillah2020], and the two kinds of hydrogen in cyclohexane are in a textbook page [@toreki2026]. For iron pentacarbonyl the encyclopedia tells of two lines in the cold. The paper that we read says the opposite: one line down to −170 °C [@portius2019]. We follow the paper. The lines in our figures are drawn and not measured.
+- *The heights of the ways.* No instrument reads such a height. For ammonia two papers give 2020 and 2031 cm⁻¹ from the measured lines [@twagirayezu2016] [@ocola2025]. For phosphane 11,030 cm⁻¹ is the one estimate from measured lines, and calculations give from 11,130 to 12,560 cm⁻¹ [@sousasilva2016]. For $\ce{PF5}$ the 3.6 kcal/mol come from a calculation [@cass2005]. For cyclohexane a review gives 10.3 kcal/mol [@shainyan2020]. For iron pentacarbonyl it is $2.5 \pm 0.4$ kcal/mol from the infrared bands [@portius2019]. We changed all of them into kJ/mol.
 - *The way of Berry.* We read the abstract of the paper of 1960 [@berry1960]. Of the paper of Longuet-Higgins we saw only the title [@longuethiggins1963].
 - *The pair of ammonia.* The number 0.7935 cm⁻¹ stands in the abstract of the paper of 1947 [@bleaney1947].
 - *The curve with two valleys.* It is a model of ours: the simplest curve with the right height and the right distance of the valleys. A program computed its levels. The lowest pair comes out as 1.36 cm⁻¹ and not as the measured 0.79. The shape of the picture is right, and the number is not.
@@ -27,7 +27,7 @@ For a short lesson take @sec:flx-fan, @sec:flx-shutter, @sec:flx-berry and @sec:
 
 ## Where it goes
 
-Volume A2 measures with two lines that become one. Volume A3 explains the magnet. Volume P4 brings the speed of a step and the rule behind @exr:flx-how-many-steps. Volume P5 tells of the maser and of clocks. Volume O7 is about molecules like bullvalene, whose bonds take new places.
+Volume A2 measures with two lines that become one. It also explains the magnet, and Volume P15 goes deep into it. Volume P4 brings the speed of a step and the rule behind @exr:flx-how-many-steps. Volume O7 is about molecules like bullvalene, whose bonds take new places.
 
 ## Talk about it
 

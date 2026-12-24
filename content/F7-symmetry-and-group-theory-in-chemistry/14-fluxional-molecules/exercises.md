@@ -75,7 +75,7 @@ You are to find the table of characters for the exchanges of three things, witho
 :::
 
 ::: exercise exr:flx-cold-cyclohexane {level=2 kind=data}
-The magnet finds one kind of hydrogen in cyclohexane at room temperature, and two kinds when it is cold. The flip needs 43 kJ/mol [@wikipediacyclohexaneconformation2026].
+The magnet finds one kind of hydrogen in cyclohexane at room temperature, and two kinds at −90 °C [@toreki2026]. The flip needs about 43 kJ/mol [@shainyan2020].
 
 (a) The chair has the group $\mathrm{D_{3d}}$ with twelve moves. Into which two sets do these moves sort the twelve hydrogen atoms?
 

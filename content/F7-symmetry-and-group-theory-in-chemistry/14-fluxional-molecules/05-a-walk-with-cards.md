@@ -63,4 +63,4 @@ The paper cone has two shapes in which it stays, and it holds against your finge
 
 **It did not work?** If a card comes twice with different signs, you looked from the larger number on the axis. If the three toothpicks of the triangle are no longer at 120° after a step, press them into place before you read the form. If a column has too many cards, look for two cards with the same name.
 
-**Change one thing.** Call the atoms 4 and 5 by the same letter X, as if they were of the same kind. Which cards are now the same form? (A form keeps its name if you exchange 4 and 5. Instead of twenty you have ten different forms.)
+**Change one thing.** Call the atoms 4 and 5 by the same letter X, as if they were of the same kind. Which cards are now the same form? (Two cards are the same form if the exchange of 4 and 5 makes one from the other. So the twenty cards make ten pairs.)
