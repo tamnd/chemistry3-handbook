@@ -33,7 +33,7 @@ chbFigure("halve-the-ph", (function () {
       return { n: Math.round(v.n), guess: w.m, plus: 1000 * h, minus: 1000 * minus(h), width: w.hi - w.lo, lo: w.lo, hi: w.hi, say: w.low ? "low" : "high" };
     },
     draw: function (v, m, t) {
-      var out = [], pts, i, p, q, top, y, col = m.say === "low" ? PLUS : MINUS;
+      var vi = t.lang === "vi", out = [], pts, i, p, q, top, y, col = m.say === "low" ? PLUS : MINUS;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
 
       function curve(lo, hi, size, ymid, half) {
@@ -54,7 +54,7 @@ chbFigure("halve-the-ph", (function () {
       for (i = 1; i <= 7; i++) { out.push(seg("grid", X(i), 22, X(i), 110)); out.push(text("num", X(i), 122, t.num(i, 0))); }
       out.push(seg("axis", X0, 66, X1, 66));
       out.push(text("num", X0 - 6, 69.5, "0", "end"));
-      out.push(text("lab", X0 - 6, 32, "plus", "end")); out.push(text("lab", X0 - 6, 108, "minus", "end"));
+      out.push(text("lab", X0 - 6, 32, vi ? "dương" : "plus", "end")); out.push(text("lab", X0 - 6, 108, vi ? "âm" : "minus", "end"));
       out.push(curve(1, 7, 0.02, 66, 44));
       out.push(seg("m", X(m.guess), 60, X(m.guess), 72, 'stroke-width="3" ' + ink("stroke", col)));
 

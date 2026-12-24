@@ -32,7 +32,7 @@ chbFigure("roof-slider", (function () {
         out += line("", px(o), Y0 - TOP * m.low / 4 - 8, px(n), Y0 - TOP * m.high / 4 - 8, ' stroke-width="1.6" ' + ink("stroke", "#B45309"));
         out += line("", px(-o), Y0 - TOP * m.low / 4 - 8, px(-n), Y0 - TOP * m.high / 4 - 8, ' stroke-width="1.6" ' + ink("stroke", "#B45309"));
       }
-      return out + text("num", (X0 + X1) / 2, 242, vi ? "khoảng cách tới giữa, Hz" : "distance from the middle, Hz");
+      return out + text("num", (X0 + X1) / 2, 242, vi ? "khoảng cách đến chính giữa, Hz" : "distance from the middle, Hz");
     },
   };
 })());

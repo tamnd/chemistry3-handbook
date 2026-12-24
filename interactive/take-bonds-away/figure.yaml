@@ -1,0 +1,57 @@
+# F5, chapter 11. The reader takes up to three bonds of naphthalene away and sees whether the ten atoms still hang together.
+# The still picture is figs/F5/f5-11-rings.py (f5-11-take-bonds-away). Nothing moves by itself.
+inputs:
+  - key: one
+    label: {en: "First bond to take away (0: none)", vi: "Liên kết bỏ đi thứ nhất (0: không bỏ)"}
+    min: 0
+    max: 11
+    step: 1
+    start: 11
+  - key: two
+    label: {en: "Second bond (0: none)", vi: "Liên kết thứ hai (0: không bỏ)"}
+    min: 0
+    max: 11
+    step: 1
+    start: 9
+  - key: three
+    label: {en: "Third bond (0: none)", vi: "Liên kết thứ ba (0: không bỏ)"}
+    min: 0
+    max: 11
+    step: 1
+    start: 0
+readout:
+  - key: bonds
+    label: {en: "Bonds left", vi: "Số liên kết còn lại"}
+    digits: 0
+  - key: pieces
+    label: {en: "Pieces", vi: "Số mảnh"}
+    digits: 0
+  - key: rings
+    label: {en: "Bonds minus atoms plus pieces", vi: "Số liên kết trừ số nguyên tử cộng số mảnh"}
+    digits: 0
+say:
+  ring:
+    en: "One piece. The blue bonds are in a ring, so one of them can still go."
+    vi: "Còn một mảnh. Các liên kết màu xanh nằm trong vòng, nên vẫn bỏ được một trong số đó."
+  tree:
+    en: "One piece, and no ring is left. Each bond is needed now."
+    vi: "Còn một mảnh và không còn vòng nào. Bây giờ liên kết nào cũng cần."
+  broken:
+    en: "It fell into pieces. A bond went that was in no ring any more."
+    vi: "Phân tử đã rời thành nhiều mảnh. Đã bỏ một liên kết không còn nằm trong vòng nào."
+# By hand: naphthalene has 10 atoms and 11 bonds. Bond 11 joins atoms 1 and 10, and bond 9 joins 4 and 9. With both gone, 9
+# bonds hold 10 atoms: 9 - 10 + 1 = 0. Without bonds 1 and 2 atom 2 is alone: 9 bonds, 2 pieces, and one ring is left.
+# Without bonds 1, 2 and 3 atoms 2 and 3 are both alone: 8 - 10 + 3 = 1. The same bond twice counts once.
+checks:
+  - in: {one: 11, two: 9, three: 0}
+    out: {bonds: 9, pieces: 1, rings: 0, say: tree}
+  - in: {one: 0, two: 0, three: 0}
+    out: {bonds: 11, pieces: 1, rings: 2, say: ring}
+  - in: {one: 9, two: 9, three: 0}
+    out: {bonds: 10, pieces: 1, rings: 1, say: ring}
+  - in: {one: 1, two: 2, three: 0}
+    out: {bonds: 9, pieces: 2, rings: 1, say: broken}
+  - in: {one: 1, two: 2, three: 3}
+    out: {bonds: 8, pieces: 3, rings: 1, say: broken}
+  - in: {one: 11, two: 9, three: 5}
+    out: {bonds: 8, pieces: 2, rings: 0, say: broken}

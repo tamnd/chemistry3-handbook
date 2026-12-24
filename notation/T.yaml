@@ -1,0 +1,182 @@
+# The notation of shelf T, Technology, catalysis, energy and industry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. T1 is the first volume of the shelf. It takes the letters of P1, P2 and P3. Later volumes add their own below.
+
+conventions:
+  - "The line. Every account begins with a closed dotted line round a part of the world, the arrows that cross it, and a name for each arrow. The line has no thickness and holds no substance. In the text it is \"the line\", in the registry control-volume."
+  - "A flow sheet has boxes with upright words for units, and arrows for streams with a number in a small diamond. The numbers run from the first feed to the last product. The main stream goes from left to right, and what goes round again goes back over the top."
+  - "The table of the streams stands under the flow sheet, with one column for each stream, one row for each substance, and the sum in the last row."
+  - "The index of a flow is the number of its stream and then the substance, upright, as in \\dot n_{3,\\mathrm{Ar}}."
+  - "Mass flows are blue-grey, energy is red, what goes round again is violet, and what leaves for good is ochre. A plain arrow, a wavy arrow, an arrow with two heads and an arrow with a bar at its end repeat the four colours."
+  - "The width of a band is proportional to the flow, and a small ruler beside it says how many units one millimetre is."
+  - "The account has six steps: draw, choose a line, choose a basis, name what you know, count what is free, solve and check with a line that you have not used."
+  - "Each result stands with its basis, as \"for 1000 kg of juice\" or \"for 100 mol of fresh gas\"."
+  - "Mass and the atoms of each element are conserved. The amount of a substance is conserved only where nothing reacts."
+  - "What is stored is what comes in and what is made, minus what goes out and what is used up. A term that is zero is written once and crossed out with its reason."
+  - "A box is steady when no number inside changes in time. The word equilibrium stands only where two phases have come to rest with each other."
+  - "Heat and work are positive when they go into the box, as in P2."
+  - "A table of streams has three good digits. A sum is made with the digits of the program and rounded at the end."
+  - "Each number of a plant has one of three words: our round numbers, measured (who and when), claimed (who says so)."
+  - "SI units, with hours, days, litres and bar beside them. American units stand only in a report that is quoted, with the change of units in the same line. A price has its currency, its year and its source."
+
+symbols:
+  # T1 Chemical Engineering Principles
+  - latex: \dot m
+    macro: ""
+    meaning: "mass that passes for each unit of time; the dot is said \"dot\" and is no derivative of the content of a tank"
+    concept: mass-flow
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: \dot n
+    macro: ""
+    meaning: "amount of substance that passes for each unit of time"
+    concept: molar-flow
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: \dot V
+    macro: ""
+    meaning: "volume that passes for each unit of time"
+    concept: ""
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: w
+    macro: ""
+    meaning: "share of the mass that is the substance in the index; no work, which is \\dot W here"
+    concept: mass-fraction
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: x
+    macro: ""
+    meaning: "share of the amount in a liquid that is the substance in the index"
+    concept: ""
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: y
+    macro: ""
+    meaning: "share of the amount in a gas or a vapour that is the substance in the index"
+    concept: ""
+    volume: T1/02-units-flow-and-composition
+    local: false
+  - latex: f
+    macro: ""
+    meaning: "unknowns minus independent equations"
+    concept: degrees-of-freedom-of-a-balance
+    volume: T1/03-the-balance
+    local: false
+  - latex: \dot\xi
+    macro: ""
+    meaning: "extent of reaction in a flow, for each unit of time"
+    concept: extent-of-reaction
+    volume: T1/04-balances-with-reactions
+    local: false
+  - latex: X
+    macro: ""
+    meaning: "share of a named reactant that has reacted, in one pass or in the whole plant; the text says which"
+    concept: conversion
+    volume: T1/04-balances-with-reactions
+    local: false
+  - latex: S
+    macro: ""
+    meaning: "share of the reacted reactant that became the named product; this volume has no entropy"
+    concept: selectivity
+    volume: T1/04-balances-with-reactions
+    local: false
+  - latex: Y
+    macro: ""
+    meaning: "share of the reactant that went in and became the named product, Y = XS"
+    concept: ""
+    volume: T1/04-balances-with-reactions
+    local: false
+  - latex: p_\mathrm{w}
+    macro: ""
+    meaning: "part of the pressure of moist air that comes from water"
+    concept: ""
+    volume: T1/06-gases-liquids-and-vapour-pressure
+    local: false
+  - latex: \varphi
+    macro: ""
+    meaning: "pressure of the water in the air divided by the vapour pressure at the same temperature, in percent; no angle in this volume"
+    concept: relative-humidity
+    volume: T1/06-gases-liquids-and-vapour-pressure
+    local: false
+  - latex: Z
+    macro: ""
+    meaning: "compression factor, as in P1 Chapter 13; no atomic number in this volume"
+    concept: real-gas
+    volume: T1/06-gases-liquids-and-vapour-pressure
+    local: false
+  - latex: z
+    macro: ""
+    meaning: "share of the amount in the feed that is the substance in the index"
+    concept: ""
+    volume: T1/07-two-phases-in-one-tank
+    local: true
+  - latex: K
+    macro: ""
+    meaning: "y divided by x for the substance in the index; an equilibrium constant of a reaction does not stand in this volume"
+    concept: ""
+    volume: T1/07-two-phases-in-one-tank
+    local: false
+  - latex: \beta
+    macro: ""
+    meaning: "amount of the vapour divided by the amount of the feed"
+    concept: flash-separation
+    volume: T1/07-two-phases-in-one-tank
+    local: false
+  - latex: h
+    macro: ""
+    meaning: "enthalpy of one kilogram, in kJ/kg, zero for liquid water at 0.01 °C"
+    concept: specific-enthalpy
+    volume: T1/08-energy-in-a-flow
+    local: false
+  - latex: c_p
+    macro: ""
+    meaning: "heat capacity of one kilogram at constant pressure"
+    concept: heat-capacity
+    volume: T1/08-energy-in-a-flow
+    local: false
+  - latex: \dot H
+    macro: ""
+    meaning: "flow of enthalpy that a stream carries, \\dot m h"
+    concept: energy-balance
+    volume: T1/08-energy-in-a-flow
+    local: false
+  - latex: \dot Q
+    macro: ""
+    meaning: "heat that goes in through the wall, for each second; positive when it goes in"
+    concept: energy-balance
+    volume: T1/08-energy-in-a-flow
+    local: false
+  - latex: \dot W_\mathrm{s}
+    macro: ""
+    meaning: "work that goes in through a shaft or a cable, for each second; positive when it goes in"
+    concept: shaft-work
+    volume: T1/08-energy-in-a-flow
+    local: false
+  - latex: \tau
+    macro: ""
+    meaning: "content divided by flow"
+    concept: mean-time-in-a-tank
+    volume: T1/10-balances-in-time
+    local: false
+  - latex: h
+    macro: ""
+    meaning: "height of the water in a tank, with the word \"level\"; h is an enthalpy in the other chapters"
+    concept: ""
+    volume: T1/10-balances-in-time
+    local: true
+  - latex: g
+    macro: ""
+    meaning: "share or flow that one round of the loop gives for a guess x"
+    concept: fixed-point-iteration
+    volume: T1/11-the-whole-flow-sheet
+    local: true

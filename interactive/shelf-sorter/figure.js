@@ -7,7 +7,7 @@ chbFigure("shelf-sorter", (function () {
   var COLOUR = { acetic: "#8A6D00", burns: "#B3471B", base: "#0F6868", salt: "#5B3E8C", oxidizer: "#A12A5E", nitric: "#8A6D00" };
   var WORDS = {
     en: [["acetic", "acid"], ["acetone"], ["ammonia", "solution"], ["copper", "sulfate"], ["hydrogen", "peroxide"], ["nitric", "acid"], ["sodium", "chloride"]],
-    vi: [["axit", "axetic"], ["axeton"], ["dung dịch", "amoniac"], ["đồng", "sunfat"], ["hydro", "peroxit"], ["axit", "nitric"], ["natri", "clorua"]],
+    vi: [["acetic", "acid"], ["acetone"], ["dung dịch", "ammonia"], ["copper", "sulfate"], ["hydrogen", "peroxide"], ["nitric", "acid"], ["sodium", "chloride"]],
   };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }

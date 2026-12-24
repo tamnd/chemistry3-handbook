@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure f5-09-activities-left-out from figs/F5/f5-09-doubt.py, function activities; fig:eqc-salt -->
-<metadata id="m3-figure">{"name": "f5-09-activities-left-out", "source": "figs/F5/f5-09-doubt.py", "function": "activities", "labels": ["fig:eqc-salt"], "sha256": "ba4ab7a84623d198976107841076085554ce76536e9ef536064c951ce57d5bf2", "kind": "graph", "alt": "A curve of the shift of the constant against the ionic strength from 0 to 0.5 mol/L. It falls steeply at first, minus 0.10 at 0.005 and minus 0.32 at 0.1, and flattens to about minus 0.4. After 0.1 the curve is dashed. A dot marks the well water."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-activities-left-out", "source": "figs/F5/f5-09-doubt.py", "function": "activities", "labels": ["fig:eqc-salt"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "alt": "A curve of the shift of the constant against the ionic strength from 0 to 0.5 mol/L. It falls steeply at first, minus 0.10 at 0.005 and minus 0.32 at 0.1, and flattens to about minus 0.4. After 0.1 the curve is dashed. A dot marks the well water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

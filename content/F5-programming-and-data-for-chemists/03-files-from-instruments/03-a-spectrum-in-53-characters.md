@@ -21,7 +21,7 @@ A small file in the form JCAMP-DX. The numbers are the test example of the stand
 :::
 
 Some names are for the person: title, origin, owner. Others are for the program, and they are the ones that matter now. `XUNITS` and `YUNITS` say the units. `FIRSTX`, `LASTX` and `NPOINTS` say where the readings begin, where they end and how many there are. So nobody has to write 53 places x into the file. They have equal steps, and you can compute each one. The posts of the fence come back from @eq:fil-lines:
-$$ \Delta x = \frac{x_\text{last} - x_\text{first}}{N - 1} = \frac{700.158 - 599.860}{52} = 1.92881. $$ {#eq:fil-step-x}
+$$ \Delta x = \frac{x_\text{last} - x_\text{first}}{N - 1} = \frac{\qty{700.158}{} - \qty{599.860}{}}{52} = \qty{1.92881}{}. $$ {#eq:fil-step-x}
 
 And `YFACTOR` is a number by which each y must be multiplied. The file has only whole numbers, because they are short. Here the factor is 0.001, so the whole number 128 means an absorbance of 0.128. Forget the factor, and your spectrum is a thousand times too high. It will still have the right shape, and that is why this fault is so easy to miss.
 
