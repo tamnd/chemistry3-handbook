@@ -11,7 +11,7 @@ The link in both chains is the same: a phosphorus atom with two oxygen atoms tha
 RNA has an attacker that need not come from outside. The OH group at carbon 2′ sits beside the link, on the next carbon atom. When it loses its proton, a negative oxygen atom is born at the right place.
 
 ::: figure fig:dna-oh-attacks {fig=b1-12-oh-attacks-its-neighbour width=1}
-How a chain of RNA breaks in base. An $\ce{OH-}$ ion takes the proton of the OH group at carbon 2′. The oxygen atom left behind attacks the phosphorus atom. For a moment phosphorus has five neighbours. Then the oxygen atom of the next sugar leaves. $\ce{OCH3}$ stands for the rest of the chain.
+How a chain of RNA breaks in base. An $\ce{OH-}$ ion takes the proton of the OH group at carbon 2′. The oxygen atom left behind attacks the phosphorus atom. For a moment phosphorus has five neighbours. Then the oxygen atom of the next sugar leaves. $\ce{OCH3}$ stands for the rest of the chain. The ring is the sugar, drawn without its base and without its carbon 5′.
 :::
 
 Go through @fig:dna-oh-attacks with a pencil.

@@ -99,7 +99,7 @@ So the spots lie on level lines, one for each $n$. A *large* turn makes lines th
 :::
 
 ::: figure fig:dna-spots {fig=b1-12-spots-from-a-screw interactive=spots-from-a-screw width=1}
-A screw on the left and its spots on the right. On the screen you change the height of a step and the number of steps in a turn. A longer turn moves the lines together, and the strong spot stays on the line with the number of the steps.
+A screw on the left and its computed spots on the right. The strong spot is the light of the flat bases, one at each step, and the other spots are the light of the two strands. On the screen you change the height of a step and the number of steps in a turn. A longer turn moves the lines together, and the strong spot stays on the line with the number of the steps.
 :::
 
 *The missing line.* And line four? For this one needs *two* strands. The second one is the same screw, moved up by the narrow groove. That is 12 of 34 Å, a little more than a third of a turn. On line $n$ the light of the second strand is late by $n$ times this part of a wave. For $n = 4$ and a shift of three eighths of a turn this is $4 \times 3/8 = 1.5$ waves. Half a wave too much means that crest meets trough. The two strands cancel each other, and the line is empty. So the gap in the picture says two things: *there are two strands, and they are not half a turn apart.*
