@@ -22,7 +22,7 @@ The two maps of @fig:mic-plus-moves are calculated with the free program PySCF [
 
 ## Where it goes
 
-Chapter 9 turns to a ring that has three C=C bonds and does not take a partner at any of them. In Chapter 14 the far end comes back in one line, and in Chapter 15 the pattern 1,5 is one of the cuts with which you plan a molecule. The chains that grow by the far end belong to volume M1. What decides which hand of a molecule forms is a matter of volume O5, and hard and soft get numbers in the Q volumes.
+Chapter 9 turns to a ring that has three C=C bonds and does not take a partner at any of them. In Chapter 14 the far end comes back in one line. The chains that grow by the far end belong to volume M1. What decides which hand of a molecule forms is a matter of volume O5, and hard and soft get numbers in the Q volumes.
 
 ## Other books
 
