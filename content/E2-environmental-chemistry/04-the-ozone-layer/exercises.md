@@ -119,7 +119,7 @@ What does ozone do if the light changes?
 
 1. *All* light becomes twice as strong, so $J_1$ and $J_3$ both double. What does @eq:ozn-ratio say about ozone? What does @eq:ozn-fast say about the single atoms?
 2. Only the hard light below 242 nm doubles. By which factor do ozone and the atoms change now?
-3. In the calculation for the whole layer over the equator, twice the hard light gives 721 DU in place of 654. This is a factor of 1.10, and your answer in 2 is larger. Which light does the formula take as given that is not given for a real layer?
+3. In the calculation for the whole layer over the equator, twice the hard light gives 723 DU in place of 656. This is a factor of 1.10, and your answer in 2 is larger. Which light does the formula take as given that is not given for a real layer?
 4. Long ago the air had less oxygen. Suppose that it had half of ours, and that the light at a height were the same. How much ozone would there be at this height? Would the light be the same in truth, and where would the hill go?
 :::
 

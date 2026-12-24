@@ -18,7 +18,7 @@ In the spring of 2019 there was news from the south. The hole was smaller than i
 The area of the ozone hole in each spring since 1979, a mean from 7 September to 13 October. The lines are means of ten years. Three years with a warm winter are named. Measured by satellites [@nasaozonewatch2026].
 :::
 
-One year later it was as large as ever. So what happened in 2019? *Warmth*. At the end of August a wave of the weather pushed the ring of wind off the pole, and warm air with much ozone came in. The clouds went, and the chlorine went back to sleep early. The amount of chlorine was the same as in 2018 and in 2020. The same thing had happened in 2002 and, weaker, in 1988. *What a single year shows you is the weather over the pole.*
+One year later it was as large as in most years. So what happened in 2019? *Warmth*. At the end of August a wave of the weather pushed the ring of wind off the pole, and warm air with much ozone came in. The clouds went, and the chlorine went back to sleep early. The amount of chlorine was the same as in 2018 and in 2020. The same thing had happened in 2002 and, weaker, in 1988. *What a single year shows you is the weather over the pole.*
 
 Then how do you see a cure at all? You do the same as with a noisy instrument: you take many years, and you ask how large the scatter is. From 2000 to 2009 the mean area was 22.7 million square kilometres. From 2010 to 2019 it was 20.0. The single years lie about 4.5 away from their mean, up or down. So a difference of 2.7 between two means of ten years is no more than chance could make. In @sec:ozn-find you do this with the numbers in your hand.
 

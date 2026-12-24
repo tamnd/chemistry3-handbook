@@ -61,7 +61,7 @@ The two rows of the lab. Above, the area of the hole; below, the lowest ozone. T
 | 2010 to 2019 | 20.0 ± 1.5 | 130 ± 6 | 21.2 ± 0.9 | 126 ± 4 |
 | 2016 to 2025 | 20.2 ± 1.4 | 124 ± 6 | 21.4 ± 0.8 | 119 ± 5 |
 
-The number after ± is the standard uncertainty of the mean, which is the scatter divided by the root of the number of years. With all years the area went down by $2.7 \pm 2.0$. That is a hint and no more. Without the two warm years it went down by $2.7 \pm 1.2$, a bit more than twice its uncertainty. And after 2010 to 2019 nothing more was won. The last ten years of the table are no better than the ten before.
+The number after ± is the standard uncertainty of the mean, which is the scatter divided by the root of the number of years. With all years the area went down by $2.7 \pm 2.0$. That is a hint and no more. Without the two warm years it went down by $2.8 \pm 1.2$, a bit more than twice its uncertainty. And after 2010 to 2019 nothing more was won. The last ten years of the table are no better than the ten before.
 
 *Are you allowed to leave out 2002 and 2019?* You may never leave out a year because it does not suit you. But here there is a reason that does not come from this row: in both years a measured wave of warm air broke the ring of wind. If you leave years out, say so, say why, and show both results, as we did.
 

@@ -25,7 +25,7 @@ readout:
     unit: "%"
     digits: 1
   - key: recovery
-    label: {en: "Recovery: malachite not lost", vi: "Thu hồi: malachite không bị mất"}
+    label: {en: "Recovery: malachite not lost", vi: "Độ thu hồi: malachite không bị mất"}
     unit: "%"
     digits: 1
   - key: mass
@@ -35,16 +35,16 @@ readout:
 say:
   start:
     en: "This is the ore as it comes from the hill. Only one part in twenty is green."
-    vi: "Đây là quặng vừa lấy từ đồi về. Chỉ một phần hai mươi là màu xanh."
+    vi: "Đây là quặng vừa lấy từ đồi về. Chỉ một phần hai mươi là màu xanh lục."
   good:
     en: "The basket is lighter and richer. A little of the green stone is in the river."
-    vi: "Rổ nhẹ hơn và giàu hơn. Một ít đá xanh đã trôi theo sông."
+    vi: "Rổ nhẹ hơn và giàu hơn. Một ít đá xanh lục đã trôi theo sông."
   rich:
     en: "More than half of the basket is green now. Is one more walk to the river worth it?"
-    vi: "Giờ hơn nửa rổ là đá xanh. Có đáng đi ra sông thêm một lần nữa không?"
+    vi: "Giờ hơn nửa rổ là đá xanh lục. Có đáng đi ra sông thêm một lần nữa không?"
   lost:
     en: "More than a quarter of the green stone is in the river now. Nobody will bring it back."
-    vi: "Hơn một phần tư đá xanh đã trôi theo sông. Không ai mang nó trở lại được."
+    vi: "Hơn một phần tư đá xanh lục đã trôi theo sông. Không ai mang nó trở lại được."
   same:
     en: "The water does not know one stone from the other. The basket gets lighter, but not richer."
     vi: "Nước không phân biệt được hai loại đá. Rổ nhẹ đi, nhưng không giàu lên."

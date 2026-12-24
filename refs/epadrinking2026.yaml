@@ -9,3 +9,4 @@ open: true
 note: The table of the limits for drinking water in the United States, in mg/L. Nitrate has 10, "measured as Nitrogen", and arsenic 0.010.
 uses:
   I1/11: "The limits for chlorine, trihalomethanes, haloacetic acids and fluoride, and what they are for."
+  S15/09: "Eight numbers from the list for drinking water, turned from milligrams into particles."

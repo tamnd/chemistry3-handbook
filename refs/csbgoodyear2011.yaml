@@ -1,0 +1,11 @@
+key: csbgoodyear2011
+type: web
+title: "Heat exchanger rupture and ammonia release in Houston, Texas"
+publisher: U.S. Chemical Safety and Hazard Investigation Board
+year: 2011
+url: https://www.csb.gov/assets/1/20/Case_Study.pdf?13960
+accessed: 2026-12-24
+open: true
+note: "Case study 2008-06-I-TX, January 2011. Read in parts: the summary, the story of the two days in June 2008 and the findings. A work of the US government."
+uses:
+  T1/08: "A heat exchanger whose cold side was shut off from its way out while the hot side went on."

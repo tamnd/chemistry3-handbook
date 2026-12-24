@@ -1,0 +1,14 @@
+key: shreiner2004
+type: report
+authors: [R. H. Shreiner, K. W. Pratt]
+title: "Primary Standards and Standard Reference Materials for Electrolytic Conductivity"
+publisher: National Institute of Standards and Technology
+number: Special Publication 260-142, 2004 edition
+year: 2004
+url: https://www.nist.gov/system/files/documents/srm/260-142-2ndVersion.pdf
+accessed: 2026-12-23
+open: true
+note: "Table 4, page 9, has the conductivity of three solutions of potassium chloride from 0 to 50 °C, measured in a cell of known length and area."
+uses:
+  P7/01: "The known liquids; the values are in data/P7/kcl-standard."
+  P7/09: "The conductivity of potassium chloride with 0.1 mol/kg, 1.28 S/m at 25 °C."

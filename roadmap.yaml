@@ -39,7 +39,7 @@ volumes:
     shelf: S
     level: elementary
     grades: [1, 2]
-    budget: 200
+    budget: 309
     prerequisites: []
     math3: []
     phys3: []
@@ -387,7 +387,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 2
-    budget: 400
+    budget: 745
     prerequisites: [S20, S21]
     math3: []
     phys3: [F7]

@@ -20,6 +20,16 @@ chbFigure("turn-and-measure", (function () {
   }
   function nearest(at) { return [20, 21, 22].reduce(function (a, b) { return far(at[b], at[23]) < far(at[a], at[23]) ? b : a; }); }
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -28,7 +38,9 @@ chbFigure("turn-and-measure", (function () {
       return { toc: toc, tome: tome, say: toc < 2.55 ? "c" : tome < 2.4 ? "me" : "between" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 6, scale: 44 }, at = atoms(v.oh), parts = S.molecule({ atoms: at, bonds: BONDS }, o, t.f2), f = t.f2;
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 6, scale: 44 }, at = atoms(v.oh), parts, f = t.f2;
+      fit(at.map(function (a) { return a.slice(1).concat(0.36); }), o, [2, W - 2, 2, H - 2]);
+      parts = S.molecule({ atoms: at, bonds: BONDS }, o, t.f2);
       function put(i) { return S.place(at[i].slice(1), o); }
       var color = "color-mix(in srgb, " + NEAR + " 78%, var(--ink, #1a1a1a))";
       [[24, m.toc], [nearest(at), m.tome]].forEach(function (b) {      // a thread for each distance; the shorter one is thick

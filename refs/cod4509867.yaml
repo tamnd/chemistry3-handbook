@@ -1,0 +1,11 @@
+key: cod4509867
+type: web
+title: "Crystallography Open Database, entry 4509867: a calcium etidronate hydrate"
+publisher: Crystallography Open Database
+year: 2014
+url: https://www.crystallography.net/cod/4509867.html
+accessed: 2026-12-24
+open: true
+note: "P -1, 77 K, found from a powder. It takes the places of the atoms from F. Niekiel and N. Stock, Crystal Growth & Design 14, 2014, page 599, doi:10.1021/cg401459a."
+uses:
+  I2/02: "The seven neighbours of calcium, and which molecule gives which of them."

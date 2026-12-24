@@ -1,0 +1,19 @@
+# OUR OWN ROUND NUMBERS, made up for the book. Nobody measured them. Tonnes for 100 t of cane.
+stream,name,water_t,sugar_t,fibre_t,other_t
+1,cane,70,14,14,2
+2,cane from the pile,70,14,14,2
+3,cut cane,70,14,14,2
+4,water for the press,20,0,0,0
+5,wet fibre,14,1,14,0
+6,juice,76,13,0,2
+7,mud,3,0,0,1
+8,clear juice,73,13,0,1
+9,steam of the evaporator,65,0,0,0
+10,syrup,8,13,0,1
+11,steam from the crystals,6.8,0,0,0
+12,crystals in their syrup,3.2,19,0,4
+13,syrup that goes back,2,6,0,3
+14,molasses,1,2,0,1
+15,wet sugar,0.2,11,0,0
+16,steam from the dryer,0.2,0,0,0
+17,raw sugar,0,11,0,0

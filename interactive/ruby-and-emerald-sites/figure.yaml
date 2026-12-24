@@ -1,0 +1,76 @@
+# I2, chapter 5. The place of a chromium ion in ruby and in emerald, from two records of the Crystallography Open Database: 1000017 (aluminium oxide, 1985)
+# and 1539823 (beryl with 1 % chromium, 1989). Both are means over all such places in the crystal, and nearly all of them hold aluminium. Distances from
+# the coordinates: ruby O 185.5 (three) and 197.2 (three), Al 265.5 (one), 279.2 (three), 321.9 (three); emerald O 192.4 (six), Be 266.9 (three),
+# Si 329.5 (six). By hand for the first oxygen of ruby: the root of 92.2^2 + 137.4^2 + 83.8^2 is 185.5. The balls are not to scale, the places are.
+uses: space
+inputs:
+  - key: stone
+    label: {en: "Stone: 1 ruby, 2 emerald", vi: "Viên đá: 1 ruby, 2 ngọc lục bảo"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: reach
+    label: {en: "Show atoms up to, pm", vi: "Hiện nguyên tử đến, pm"}
+    min: 180
+    max: 330
+    step: 10
+    start: 200
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 40
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: oxygen
+    label: {en: "Oxygen atoms", vi: "Số nguyên tử oxygen"}
+    unit: ""
+    digits: 0
+  - key: other
+    label: {en: "Other atoms", vi: "Số nguyên tử khác"}
+    unit: ""
+    digits: 0
+  - key: last
+    label: {en: "Distance of the last one that came in", vi: "Khoảng cách của nguyên tử vào sau cùng"}
+    unit: "pm"
+    digits: 1
+say:
+  none:
+    en: "Only the chromium ion. Let the reach grow."
+    vi: "Chỉ có ion chromium. Hãy tăng khoảng cách."
+  three:
+    en: "Three oxygen atoms are there, all on one side. Three more stand a little further away."
+    vi: "Đã có ba nguyên tử oxygen, cùng nằm một phía. Ba nguyên tử nữa ở xa hơn một chút."
+  six:
+    en: "Six oxygen atoms, in both stones. So far the two places are nearly alike. Now go on to the next atoms."
+    vi: "Sáu nguyên tử oxygen, ở cả hai viên đá. Đến đây hai vị trí gần giống nhau. Hãy tăng tiếp để gặp các nguyên tử kế tiếp."
+  ruby:
+    en: "In ruby one aluminium stands straight on one side of the chromium and none on the other. Turn the picture and look for its partner: there is none."
+    vi: "Trong ruby có một nguyên tử aluminium nằm thẳng về một phía của chromium, phía kia không có. Hãy xoay hình để tìm nguyên tử đối diện: không có."
+  emerald:
+    en: "In emerald the next atoms are three beryllium atoms in a flat ring round the chromium, and none on the axis."
+    vi: "Trong ngọc lục bảo, các nguyên tử kế tiếp là ba beryllium nằm trong một mặt phẳng quanh chromium, không có nguyên tử nào trên trục."
+checks:
+  - in: {stone: 1, reach: 180, turn: 0, tilt: 0}
+    out: {oxygen: 0, other: 0, last: 0, say: none}
+  - in: {stone: 1, reach: 190, turn: 40, tilt: 10}
+    out: {oxygen: 3, other: 0, last: 185.5, say: three}
+  - in: {stone: 1, reach: 200, turn: 40, tilt: 10}
+    out: {oxygen: 6, other: 0, last: 197.2, say: six}
+  - in: {stone: 1, reach: 270, turn: 0, tilt: 90}
+    out: {oxygen: 6, other: 1, last: 265.5, say: ruby}
+  - in: {stone: 1, reach: 330, turn: 0, tilt: 0}
+    out: {oxygen: 6, other: 7, last: 321.9, say: ruby}
+  - in: {stone: 2, reach: 200, turn: 40, tilt: 10}
+    out: {oxygen: 6, other: 0, last: 192.4, say: six}
+  - in: {stone: 2, reach: 270, turn: 0, tilt: 90}
+    out: {oxygen: 6, other: 3, last: 266.9, say: emerald}
+  - in: {stone: 2, reach: 330, turn: 0, tilt: 0}
+    out: {oxygen: 6, other: 9, last: 329.5, say: emerald}

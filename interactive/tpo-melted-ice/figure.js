@@ -1,7 +1,7 @@
 /* F6, chapter 5: pounds of melted ice become heat along a straight line. See figure.yaml. */
 chbFigure("tpo-melted-ice", (function () {
   var W = 460, H = 262, X0 = 44, X1 = 330, Y0 = 212, Y1 = 26, MELT = 0.334, BLUE = "#1D4ED8", FIRE = "#D9480F", COAL = "#6B7280", ICE = "#7FB3D5";
-  var FUEL = [["charcoal", "than củi", COAL, 96.5, 32.762], ["phosphorus", "phốt pho", FIRE, 100, 24.3], ["hydrogen", "hydro", BLUE, 295.59, 141.766]];
+  var FUEL = [["charcoal", "than củi", COAL, 96.5, 32.762], ["phosphorus", "phosphorus", FIRE, 100, 24.3], ["hydrogen", "hydrogen", BLUE, 295.59, 141.766]];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function x(u) { return X0 + u / 450 * (X1 - X0); }
@@ -24,7 +24,7 @@ chbFigure("tpo-melted-ice", (function () {
         out.push('<line class="grid" x1="' + t.f2(x(i)) + '" y1="' + Y0 + '" x2="' + t.f2(x(i)) + '" y2="' + Y1 + '"/><text class="num" x="' + t.f2(x(i)) + '" y="' + (Y0 + 17) + '" text-anchor="middle">' + i + "</text>");
       }
       out.push('<line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y1 + '"/>');
-      words((X0 + X1) / 2, H - 12, vi ? "pound băng cho một pound nhiên liệu" : "pounds of ice for one pound of fuel", 'text-anchor="middle"');
+      words((X0 + X1) / 2, H - 12, vi ? "pound nước đá cho một pound nhiên liệu" : "pounds of ice for one pound of fuel", 'text-anchor="middle"');
       words(6, 15, "kJ/g");
       out.push('<line class="ax" stroke-width="1.6" x1="' + x(0) + '" y1="' + y(0) + '" x2="' + x(449) + '" y2="' + t.f2(y(449 * MELT)) + '"/>');
       FUEL.forEach(function (f) {
@@ -39,7 +39,7 @@ chbFigure("tpo-melted-ice", (function () {
         words(364, 34 + 22 * k, vi ? f[1] : f[0]);
       });
       words(346, 102, vi ? "vòng tròn: 1789" : "ring: 1789");
-      words(346, 120, vi ? "chấm đặc: hôm nay" : "full: today");
+      words(346, 120, vi ? "chấm đặc: ngày nay" : "full: today");
       // the jar under the inner ice: 9 kg fill it
       var full = 70, h = full * m.water / 9;
       out.push('<rect x="362" y="' + t.f2(Y0 - h) + '" width="56" height="' + t.f2(h) + '" fill="' + ICE + '"/><path class="ax" fill="none" d="M362 ' + (Y0 - full) + "V" + Y0 + "H418V" + (Y0 - full) + '"/>');

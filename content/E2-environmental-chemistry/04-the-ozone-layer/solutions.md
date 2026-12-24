@@ -12,7 +12,7 @@ title: Answers
 
 ::: answer chk:ozn-hill
 1. The curve with the lower hill, Q. It has less ozone at each height, and its hill is lower, at 22.4 km in place of 23.6 km. With less ozone overhead the hard light gets further down.
-2. The root. Four times less making would give half as much ozone at a height. In the whole layer it is even less of a change, 526 DU in place of 654, because the light gets deeper.
+2. The root. Four times less making would give half as much ozone at a height. In the whole layer it is even less of a change, 528 DU in place of 656, because the light gets deeper.
 3. The room of the single atoms. An atom that waits longer stays longer, so more of them are there at the same time.
 :::
 
@@ -31,7 +31,7 @@ title: Answers
 ::: answer chk:ozn-treaty
 1. The highest value was 130 ppt in 1992. In 1998 it was 64 ppt, a half. It passed a quarter between 2001, with 38 ppt, and 2002, with 31 ppt. A gas with a lifetime of 5 years halves in 3.5 years if nothing comes in. The first half took six years, because the tap was still closing. The second took less than four, and that is in line.
 2. It would still rise. The source of 1990 was about 20 ppt a year. With it the level goes to $20 \times 102$, or about 2000 ppt, and in 2019 it would have been about 880 ppt. A frozen source is an open tap.
-3. For example: "It rose by 15 ppt a year before the treaty, and now it falls, and it cannot fall fast, because the gas lives for a hundred years."
+3. For example: "It rose by about 17 ppt a year before the treaty, and now it falls, and it cannot fall fast, because the gas lives for a hundred years."
 :::
 
 ::: answer chk:ozn-heal

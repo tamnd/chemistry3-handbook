@@ -1,0 +1,40 @@
+# T1, chapter 3. Locks are unknown numbers, keys are equations that say something new. The still picture is figs/T1/t1-03-locks-and-keys.py.
+inputs:
+  - key: unknown
+    label: {en: "Numbers you do not know", vi: "Số ẩn"}
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+  - key: fresh
+    label: {en: "New equations", vi: "Phương trình mới"}
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: free
+    label: {en: "What is still free, f", vi: "Số còn tự do, f"}
+say:
+  missing:
+    en: "Some locks have no key. Somebody has to give you more numbers, or you choose a basis. Each new number takes one lock away."
+    vi: "Có ổ khoá chưa có chìa. Cần thêm số liệu, hoặc bạn chọn cơ sở tính toán. Mỗi con số mới bớt đi một ổ khoá."
+  fits:
+    en: "Each lock has its key. The task has one answer, and you can start."
+    vi: "Mỗi ổ khoá có một chìa. Bài toán có một đáp số, và bạn có thể bắt đầu tính."
+  many:
+    en: "Each lock is open, and a key is left over. Do not throw it away: it tests your answer, because two measurements hardly ever agree to the last digit."
+    vi: "Mọi ổ khoá đều mở, và còn thừa chìa. Đừng bỏ nó: hãy dùng nó để kiểm tra đáp số, vì hai phép đo hiếm khi khớp đến chữ số cuối."
+checks:
+  - in: {unknown: 4, fresh: 2}
+    out: {free: 2, say: missing}
+  - in: {unknown: 3, fresh: 2}
+    out: {free: 1, say: missing}
+  - in: {unknown: 2, fresh: 2}
+    out: {free: 0, say: fits}
+  - in: {unknown: 1, fresh: 2}
+    out: {free: -1, say: many}
+  - in: {unknown: 6, fresh: 0}
+    out: {free: 6, say: missing}
+  - in: {unknown: 1, fresh: 6}
+    out: {free: -5, say: many}

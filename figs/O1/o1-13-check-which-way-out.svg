@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-13-check-which-way-out from figs/O1/o1-13-check-which-way-out.py, function check_which_way_out; fig:oxy-check-way -->
-<metadata id="m3-figure">{"name": "o1-13-check-which-way-out", "source": "figs/O1/o1-13-check-which-way-out.py", "function": "check_which_way_out", "labels": ["fig:oxy-check-way"], "sha256": "cd351084e282ab98279b725329ed564dcb5abe6541890fd4a574ae28737a9d88", "kind": "structure", "alt": "Four lines from an alcohol to an aim, with a question mark over each arrow. 1: (R)-butan-2-ol to (S)-2-bromobutane. 2: 2-methylpropan-2-ol to 2-methylpropene. 3: butan-1-ol to 1-chlorobutane. 4: (R)-butan-2-ol to (S)-2-methoxybutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-which-way-out", "source": "figs/O1/o1-13-check-which-way-out.py", "function": "check_which_way_out", "labels": ["fig:oxy-check-way"], "sha256": "67d63126d10d6f0efc3de33956374c303d7b311539e775d77ba7a909faaae7fc", "kind": "structure", "alt": "Four lines from an alcohol to an aim, with a question mark over each arrow. 1: (R)-butan-2-ol to (S)-2-bromobutane. 2: 2-methylpropan-2-ol to 2-methylpropene. 3: butan-1-ol to 1-chlorobutane. 4: (R)-butan-2-ol to (S)-2-methoxybutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

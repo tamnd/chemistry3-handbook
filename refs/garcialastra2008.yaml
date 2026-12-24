@@ -4,9 +4,11 @@ authors: [J. M. García-Lastra, M. T. Barriuso, J. A. Aramburu, M. Moreno]
 title: "MgAl2O4:Cr3+ and emerald display a different colour but the local symmetry is the same: Microscopic origin"
 year: 2008
 arxiv: "0805.3186"
+doi: 10.1103/PhysRevB.78.085117
 url: https://arxiv.org/abs/0805.3186
 accessed: 2026-12-24
 open: true
-note: "Three stones with chromium side by side: ruby, a red spinel and emerald. The distances from chromium to oxygen, 196 to 198 pm with an error of 1 pm, and the gaps are measured. That the ions outside the six oxygen atoms make the difference of colour is the result of a computation. arXiv has the right to distribute the paper and no free licence, so the book cites single numbers and copies no figure."
+note: "Three stones with chromium side by side: ruby, a red spinel and emerald. The distances from chromium to oxygen, 196 to 198 pm with an error of 1 pm, and the gaps are measured. That the ions outside the six oxygen atoms make the difference of colour is the result of a computation. arXiv has the right to distribute the paper and no free licence, so the book cites single numbers and copies no figure. We read the arXiv version of May 2008. The journal version has another title, Microscopic origin of the different colors displayed by MgAl2O4:Cr3+ and emerald, Physical Review B 78, 085117 (2008), and the DOI is its DOI; we did not open it. Title and authors were compared with the page on arxiv.org and with Crossref on 24 December 2026."
 uses:
   I2/04: "The distances and gaps of chromium in ruby, a red spinel and emerald, for a problem."
+  I2/05: "The gaps, distances and computed gaps of the three stones, and the reason that the authors give."

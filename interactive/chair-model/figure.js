@@ -50,7 +50,7 @@ chbFigure("chair-model", (function () {
       });
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
       [[UP, vi ? "đứng (axial)" : "upright (axial)"], [OUT, vi ? "hướng ra (equatorial)" : "outward (equatorial)"]].forEach(function (p, i) {
-        out += '<line x1="318" x2="334" y1="' + (24 + 20 * i) + '" y2="' + (24 + 20 * i) + '" stroke="' + p[0] + '" stroke-width="3"/><text class="num" x="340" y="' + (27.5 + 20 * i) + '">' + p[1] + "</text>";
+        out += '<line x1="313" x2="329" y1="' + (24 + 20 * i) + '" y2="' + (24 + 20 * i) + '" stroke="' + p[0] + '" stroke-width="3"/><text class="num" x="335" y="' + (27.5 + 20 * i) + '">' + p[1] + "</text>";
       });
       return out;
     },

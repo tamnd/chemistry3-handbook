@@ -1,0 +1,45 @@
+# T1, chapter 3. The six steps, filled with one task: 1000 kg of juice with 15 percent of sugar become syrup with 65 percent. The still picture is figs/T1/t1-03-six-steps.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: known
+    label: {en: "Numbers on the sheet", vi: "Số đã ghi trên giấy"}
+  - key: letters
+    label: {en: "Letters without a number", vi: "Chữ chưa có số"}
+say:
+  s1:
+    en: "Draw. One box for the evaporator, one arrow for each stream. No number yet."
+    vi: "Vẽ. Một hộp cho nồi cô đặc, một mũi tên cho mỗi dòng. Chưa có con số nào."
+  s2:
+    en: "Choose a line. It goes round the box and cuts all three arrows, so all three are in the account."
+    vi: "Chọn đường bao. Nó đi quanh hộp và cắt cả ba mũi tên, nên cả ba đều được tính."
+  s3:
+    en: "Choose a basis. It stands at the top: all the numbers are for 1000 kg of juice."
+    vi: "Chọn cơ sở. Nó nằm ở đầu trang: mọi con số đều tính cho 1000 kg nước mía."
+  s4:
+    en: "Write what you know. Each number goes to its arrow. Two masses are missing, and they get the letters m2 and m3."
+    vi: "Ghi điều đã biết. Mỗi con số nằm cạnh mũi tên của nó. Còn thiếu hai khối lượng, gọi là m2 và m3."
+  s5:
+    en: "Count. Two letters are missing, and two substances give two balances. Nothing is free, so the task has one answer."
+    vi: "Đếm. Thiếu hai chữ, và hai chất cho hai phép cân bằng. Không còn gì tự do, nên bài toán có một đáp số."
+  s6:
+    en: "Solve and check. The sugar gives the syrup, the whole mass gives the steam. The water was not used, and it agrees: 850.0 kg in and out."
+    vi: "Giải và kiểm tra. Đường cho khối lượng si-rô, toàn bộ khối lượng cho hơi nước. Nước chưa dùng đến, và nó khớp: 850,0 kg vào và ra."
+checks:
+  - in: {step: 1}
+    out: {known: 0, letters: 0, say: s1}
+  - in: {step: 2}
+    out: {known: 0, letters: 0, say: s2}
+  - in: {step: 3}
+    out: {known: 1, letters: 0, say: s3}
+  - in: {step: 4}
+    out: {known: 3, letters: 2, say: s4}
+  - in: {step: 5}
+    out: {known: 3, letters: 2, say: s5}
+  - in: {step: 6}
+    out: {known: 5, letters: 0, say: s6}
