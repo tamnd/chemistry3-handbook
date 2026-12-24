@@ -27,7 +27,7 @@ In a drawing the two have different lines: a full line for the bond, and a broke
 ::: misconception mis:wat-acid-is-charged (An acid is charged when it is in acid)
 Aspartic acid is an acid, and an acid is about charges. So in a strongly acid solution it should have its full charge. Has it?
 
-It is the other way round. In a strongly acid solution protons are plentiful, so the group *keeps* its proton. It is $\ce{-COOH}$ and has no charge at all. Only where protons are rare, far above its $\mathrm{p}K_\mathrm{a}$ of 3.7, does it become $\ce{-COO-}$. An amine does the opposite: it is charged in acid and neutral in base.
+It is the other way round. In a strongly acid solution protons are plentiful, so the group *keeps* its proton. It is $\ce{COOH}$ and has no charge at all. Only where protons are rare, far above its $\mathrm{p}K_\mathrm{a}$ of 3.7, does it become $\ce{COO-}$. An amine does the opposite: it is charged in acid and neutral in base.
 
 The word acid names what a group can *give*, and not what it *has*. Do the two steps of @sec:wat-which-one each time. First ask if the proton is on, and then look at the charge of what you wrote down.
 :::

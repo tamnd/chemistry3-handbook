@@ -45,14 +45,14 @@ The table below has the groups that you will meet again and again. They stand in
 
 | Group | With the proton | Without it | $\mathrm{p}K_\mathrm{a}$ | At pH 7.4, most of it is |
 | --- | --- | --- | --- | --- |
-| acid end of a chain | $\ce{-COOH}$ | $\ce{-COO-}$ | 3.7 | minus |
-| aspartic acid | $\ce{-COOH}$ | $\ce{-COO-}$ | 3.7 | minus |
-| glutamic acid | $\ce{-COOH}$ | $\ce{-COO-}$ | 4.3 | minus |
+| acid end of a chain | $\ce{COOH}$ | $\ce{COO-}$ | 3.7 | minus |
+| aspartic acid | $\ce{COOH}$ | $\ce{COO-}$ | 3.7 | minus |
+| glutamic acid | $\ce{COOH}$ | $\ce{COO-}$ | 4.3 | minus |
 | histidine | ring with $\ce{NH+}$ | ring with $\ce{N}$ | 6.5 | neutral |
-| amino end of a chain | $\ce{-NH3+}$ | $\ce{-NH2}$ | 8.0 | plus |
-| cysteine | $\ce{-SH}$ | $\ce{-S-}$ | 8.6 | neutral |
-| tyrosine | $\ce{-OH}$ | $\ce{-O-}$ | 9.8 | neutral |
-| lysine | $\ce{-NH3+}$ | $\ce{-NH2}$ | 10.4 | plus |
+| amino end of a chain | $\ce{NH3+}$ | $\ce{NH2}$ | 8.0 | plus |
+| cysteine | $\ce{SH}$ | $\ce{S-}$ | 8.6 | neutral |
+| tyrosine | $\ce{OH}$ | $\ce{O-}$ | 9.8 | neutral |
+| lysine | $\ce{NH3+}$ | $\ce{NH2}$ | 10.4 | plus |
 
 Table: Groups in a chain at 25 °C, in water with 0.1 mol/L of potassium chloride [@thurlkill2006]. Chapter 3 explains the names. You need no more of them here than their numbers.
 

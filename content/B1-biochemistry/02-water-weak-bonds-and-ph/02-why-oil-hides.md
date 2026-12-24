@@ -2,7 +2,7 @@
 title: Why oil hides
 ---
 
-"Oil and water repel each other." You have heard this sentence, and perhaps you have said it. Test it. If they repelled each other, a drop of oil on clean water should pull itself together into a ball that touches the water as little as it can. But a small drop of cooking oil on really clean water spreads out into a wide thin film. The water holds it. So the two attract each other, and still they part. We need a better reason.
+"Oil and water repel each other." You have heard this sentence, and perhaps you have said it. Test it. If they repelled each other, a drop of oil on clean water should pull itself together into a ball that touches the water as little as it can. But a small drop of cooking oil on clean water spreads out into a wide thin film. The water holds it. So the two attract each other, and still they part. We need a better reason.
 
 ## The water at the wall {#sec:wat-at-the-wall}
 
