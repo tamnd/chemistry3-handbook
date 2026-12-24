@@ -695,7 +695,7 @@
   term:
     en: isotopic labelling
     vi: phương pháp đánh dấu đồng vị
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/03-a-marked-atom
   prerequisites: [isotope]
 - id: crossover-experiment
   term:
@@ -703,7 +703,7 @@
     vi: thí nghiệm trao đổi chéo
   forms:
     en: [crossover experiments, crossover test, crossover tests]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/04-together-or-apart
   prerequisites: [isotopic-labelling, reaction-mechanism]
 - id: microscopic-reversibility
   term:
@@ -711,7 +711,7 @@
     vi: tính thuận nghịch vi mô
   forms:
     en: [principle of microscopic reversibility]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/05-the-way-back
   prerequisites: [transition-state, chemical-equilibrium]
 - id: bond-dissociation-energy
   term:

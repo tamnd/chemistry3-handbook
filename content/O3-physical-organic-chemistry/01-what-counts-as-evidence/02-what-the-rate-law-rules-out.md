@@ -24,7 +24,7 @@ The order −1 surprises many readers. Suppose that A gives off a particle X in 
 So the law kills every mechanism with another crowd on its slow pass. That can be a large catch.
 
 ::: example ex:evi-ten-times (Ten times as much hydroxide)
-*The question.* A compound RCl loses its chloride in water that has a little hydroxide in it. Model 1 says that RCl opens alone in the slow step. Model 2 says that hydroxide pushes the chloride out in one step. What do you do, and what kills which?
+*The question.* A compound RCl loses its chloride in water that has a little hydroxide in it. Model 1 says that RCl opens by itself in the slow step. Model 2 says that hydroxide pushes the chloride out in one step. What do you do, and what kills which?
 
 *First what each one foretells.* Make the hydroxide ten times as strong and leave everything else. Model 1 has the law $r = k[\text{RCl}]$ and foretells the factor 1. Model 2 has $r = k[\text{RCl}][\ce{OH-}]$ and foretells the factor 10.
 
@@ -57,10 +57,11 @@ Three profiles for one rate law. One step. A fast balance with a hidden species 
 *One step.* $\ce{A + B -> P}$ with the constant $k_1$. By @law:ste-rate-of-a-step the rate is
 $$ r = k_1[\mathrm{A}][\mathrm{B}] . $$
 
+<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
 *A balance, then a slow step.* $\ce{A + B <=> I}$ is fast in both directions, with the constant $K$, and only a little I is ever there. Then $\ce{I -> P}$ is slow, with $k_2$. The balance says $[\mathrm{I}] = K[\mathrm{A}][\mathrm{B}]$, so
 $$ r = k_2[\mathrm{I}] = k_2K\,[\mathrm{A}][\mathrm{B}] . $$
 
-*A dead end beside the way.* $\ce{A + B -> P}$ with $k_1$, and in addition the fast balance $\ce{A + B <=> D}$ with a little D. Nothing comes of D. It only goes back. The product is made by the first step alone, so
+*A dead end beside the way.* $\ce{A + B -> P}$ with $k_1$, and in addition the fast balance $\ce{A + B <=> D}$ with a little D. Nothing comes of D. It only goes back. The product is made by the first step only, so
 $$ r = k_1[\mathrm{A}][\mathrm{B}] . $$
 
 In each case a constant stands before $[\mathrm{A}][\mathrm{B}]$, and the clock measures this one number. It does not say whether the number is a $k_1$ or a $k_2K$.
@@ -84,7 +85,7 @@ A law that three models share cannot choose between them. You need a place where
 Three models, and on each line between two of them the experiment that parts them. If you do not know such an experiment, you have one model with two names.
 :::
 
-- *One step or a balance?* If I is there, enough B will push a large part of A into it. Then the rate stops growing with B. The line of the rate against $[\mathrm{B}]$ bends. With one step alone it never does.
+- *One step or a balance?* If I is there, enough B will push a large part of A into it. Then the rate stops growing with B. The line of the rate against $[\mathrm{B}]$ bends. With only one step it never does.
 - *One step or a dead end?* The same bend comes, because D also takes A away.
 - *A balance or a dead end?* Now the bend does not help. Both models give it, with the same formula. You must look at the first moments. If the product comes *from* I, it has to wait until I is there. If the species is only a dead end, the product starts at once, at its full speed.
 

@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def where_the_mark_goes(c):
     page(c, FULL, 2.95)
     for letter, y, cut in (("A", 5.55, (4, 6)), ("B", 1.9, (7, 6))):
-        frame(c, 0.12, y - 1.7, 13.47, y + 1.75, MODELS[letter], 0.95)
+        frame(c, 0.12, y - 1.7, 13.4, y + 1.75, MODELS[letter], 0.95)
         tag(c, letter, 0.6, y + 1.25)
         d, at = general(c, ESTER, FLAT, 1.0, y, bond=0.88, dashed=cut)
         words(c, 4.65, y, "+")

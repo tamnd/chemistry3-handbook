@@ -13,7 +13,7 @@ def three_views_evidence(c):
     page(c, FULL, 2.15)
     for k, t in enumerate(("(a) what you see", "(b) what the particles do", "(c) what the symbols say")):
         x = 0.15 + 4.5 * k
-        c.rounded_rect(x, 0.75, x + 4.25, 5.3, 0.06, color=GREY, width=0.7)
+        c.rounded_rect(x, 0.75, x + 4.22, 5.3, 0.06, color=GREY, width=0.7)
         words(c, x + 2.12, 0.35, t)
     flask(c, 1.2, 1.75, 2.0, "#F472B6")
     way(c, 1.98, 2.7, 0.6)

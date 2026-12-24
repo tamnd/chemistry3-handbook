@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
             "but still several.")
 def misconception_proved(c):
     page(c, FULL, 2.25)
-    c.rounded_rect(0.15, 0.15, 13.45, 5.0, 0.1, color=GREY, width=1.6, fill=tint(GREY, 0.97))
+    c.rounded_rect(0.15, 0.15, 13.4, 5.0, 0.1, color=GREY, width=1.6, fill=tint(GREY, 0.97))
     words(c, 6.8, 5.35, "agrees with the products")
     c.rounded_rect(4.75, 0.4, 10.15, 4.2, 0.25, color=LEFT_OVER, width=1.3, dash="dashed", fill=tint(LEFT_OVER, 0.93))
     words(c, 7.45, 4.55, "after one more test", LEFT_OVER)

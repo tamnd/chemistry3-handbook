@@ -51,6 +51,7 @@ The products in two flasks, in percent. The numbers are model numbers. The thin 
 ## Two ideas at once
 
 ::: exercise exr:evi-before-you-look {level=2 kind=data}
+<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
 *Before you look.* $\ce{A + B -> P}$ is measured with the same small $[\mathrm{A}]$ and more and more B. There are three models.
 
 - 1: one step.
@@ -95,7 +96,7 @@ In a crossover test 30 percent of the products are mixed, with an error of 2 per
 :::
 
 ::: exercise exr:evi-goes-too-far {level=2 kind=context}
-*What does it not say?* An ester is cut in water in which hydroxide and water have heavy oxygen. At the end the mark is in the acid, and less than 1 percent of it is in the alcohol. A control has shown that the alcohol alone takes up no mark. Which of these conclusions are safe, and which go too far?
+*What does it not say?* An ester is cut in water in which hydroxide and water have heavy oxygen. At the end the mark is in the acid, and less than 1 percent of it is in the alcohol. A control has shown that the alcohol by itself takes up no mark. Which of these conclusions are safe, and which go too far?
 
 - *(a)* In nearly all molecules the bond between the C=O and the oxygen atom has broken.
 - *(b)* There is a middle with four single bonds.
@@ -105,6 +106,7 @@ In a crossover test 30 percent of the products are mixed, with an error of 2 per
 :::
 
 ::: exercise exr:evi-a-loop-in-numbers {level=2 kind=derivation}
+<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
 Three substances turn into each other: $\ce{A <=> B}$, $\ce{B <=> C}$ and $\ce{C <=> A}$.
 
 - *(a)* Write for each pair that forward and back are equal at equilibrium. Multiply the three equations, and show that the product of the constants one way round is the product of those the other way round.

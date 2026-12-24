@@ -14,7 +14,7 @@ Start with what there is. In the flask of @fig:evi-arrows-are-not-in-the-flask y
 Three layers. What the eye sees, what an instrument gives, and what we draw to make sense of both. Data belong to the first two layers, and a mechanism belongs to the third.
 :::
 
-This is no reason to be sad. A map is not in the landscape either, and a good map brings you home. But a map can be wrong, and you notice it when you stand in a river that is not on it. So ask of each mechanism: where would I have to stand to notice?
+This is no reason to be sad. A map is not the land either, and a good map brings you home. But a map can be wrong, and you notice it when you stand in a river that is not on it. So ask of each mechanism: where would I have to stand to notice?
 
 ## What it forbids {#sec:evi-forbids}
 
@@ -63,7 +63,7 @@ Results are seldom a yes or a no. Most of them are numbers with an error, and so
 
 *Count in errors.* From the first model the measurement is $(6.4 - 1.0)/0.3 = 18$ errors away. From the second one it is $(6.9 - 6.4)/0.3 = 1.7$.
 
-*Say it.* The first model is ruled out. No unlucky day makes 18 errors. The second one is left. If it is exactly right, chance alone takes you 1.7 errors or more away about once in ten measurements, so there is nothing to worry about, and nothing to celebrate either.
+*Say it.* The first model is ruled out. No unlucky day makes 18 errors. The second one is left. If it is exactly right, mere chance takes you 1.7 errors or more away about once in ten measurements, so there is nothing to worry about, and nothing to celebrate either.
 
 *Look back.* A third model that foretells 6.0 is $(6.4 - 6.0)/0.3 = 1.3$ errors away. It would be left, too, and it would even look a little better than the second one. Your number cannot tell them apart. An error of 0.1 could.
 :::

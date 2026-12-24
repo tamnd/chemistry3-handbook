@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def opening_three_books(c):
     page(c, FULL, 2.95)
     for k, (letter, name, bond) in enumerate((("A", "hydroxide-and-ethyl-acetate", 0.6), ("B", "hydroxide-and-the-ethyl-group", 0.6), ("C", "hydroxide-takes-a-proton-of-ethyl-acetate", 0.52))):
-        x0, x1 = 0.12 + 4.5 * k, 4.47 + 4.5 * k
+        x0, x1 = 0.12 + 4.48 * k, 4.42 + 4.48 * k
         ink = MODELS[letter]
         c.rounded_rect(x0, 0.15, x1, 7.3, 0.1, fill=tint(ink, 0.55), color=ink, width=1.2)
         for s in (0.14, 0.08, 0.0):

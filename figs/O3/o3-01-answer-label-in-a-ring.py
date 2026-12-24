@@ -15,7 +15,7 @@ SPOTS[5] = (R3, 1.25)
 def answer_label_in_a_ring(c):
     page(c, FULL, 2.35)
     for letter, y in (("A", 4.45), ("B", 1.5)):
-        frame(c, 0.12, y - 1.35, 13.47, y + 1.4, MODELS[letter], 0.95)
+        frame(c, 0.12, y - 1.35, 13.4, y + 1.4, MODELS[letter], 0.95)
         tag(c, letter, 0.65, y + 0.9)
-        d, at = general(c, CHAIN, SPOTS, 3.2, y, bond=0.98, colours={2 if letter == "A" else 6: IN})
+        d, at = general(c, CHAIN, SPOTS, 3.2, y + 0.1, bond=0.95, colours={2 if letter == "A" else 6: IN})
         heavy(c, at(2 if letter == "A" else 6), side=(0.05, -0.47))

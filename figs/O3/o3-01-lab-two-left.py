@@ -12,7 +12,7 @@ def lab_two_left(c):
     page(c, FULL, 1.85)
     for k, (t, say) in enumerate((("A1", ["Hydroxide comes in and stays.", "Later the group leaves."]), ("A2", ["Hydroxide comes in", "while the group leaves."]))):
         x0 = 0.12 + 6.8 * k
-        frame(c, x0, 1.2, x0 + 6.55, 4.55, MODELS["A"], 0.95)
+        frame(c, x0, 1.2, x0 + 6.48, 4.55, MODELS["A"], 0.95)
         c.circle((x0 + 0.6, 3.75), 0.36, fill=tint(MODELS["A"], 0.86), color=MODELS["A"], width=1.2)
         words(c, x0 + 0.6, 3.75, t, MODELS["A"])
         lines(c, x0 + 1.25, 3.75, say, pos="right")

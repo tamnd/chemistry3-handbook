@@ -22,11 +22,11 @@ title: Solutions
 1. In the first pair the mark is in the acid, so the bond between the C=O and the oxygen atom broke. In the second pair it is in the alcohol, so the bond between the oxygen atom and the $\ce{CH2}$ broke.
 2. 40 percent of the molecules. 20 percent of the oxygen atoms.
 3. Only B. In A1, A2 and C the alcohol keeps this oxygen atom.
-4. Two ways run side by side. Or one of the products has exchanged oxygen with the water, before or after. A control with each product alone parts the two.
+4. Two ways run side by side. Or one of the products has exchanged oxygen with the water, before or after. A control with one product at a time parts the two.
 :::
 
 ::: answer chk:evi-crossover
-1. The first flask has 8, 0 and 8, so free halves are ruled out. The second one has 4, 8 and 4, so halves that always stay together are ruled out. The third one has 6, 4 and 6, and that rules out *both* pure models. By chance alone 16 pairs can miss the exact numbers by a few, so a real test has to count more of them.
+1. The first flask has 8, 0 and 8, so free halves are ruled out. The second one has 4, 8 and 4, so halves that always stay together are ruled out. The third one has 6, 4 and 6, and that rules out *both* pure models. By mere chance 16 pairs can miss the exact numbers by a few, so a real test has to count more of them.
 2. $s = 0.20$.
 3. No, fewer. The dark halves have joined again before most of the light ones part, so dark finds dark.
 4. You see mixed products and conclude that the halves part during the reaction. That would be wrong. The control: put the two products without mixing into a flask under the same conditions, and look if mixed ones form.
@@ -46,7 +46,7 @@ title: Solutions
 :::
 
 ::: solution exr:evi-what-a-law-forbids
-*(a)* On the pass are RX and $\ce{Y-}$. The law would be $k[\ce{RX}][\ce{Y-}]$, and the rate does not follow $\ce{Y-}$. *(b)* On the pass is RX alone. *(c)* X has left, and $\ce{Y-}$ comes in, so the law would be $k[\ce{RX}][\ce{Y-}]/[\ce{X-}]$. *(d)* On the pass are RX and a molecule of the solvent. The solvent is silent, so the law is $k[\ce{RX}]$, as for (b). A clock cannot part (b) and (d).
+*(a)* On the pass are RX and $\ce{Y-}$. The law would be $k[\ce{RX}][\ce{Y-}]$, and the rate does not follow $\ce{Y-}$. *(b)* On the pass is only RX. *(c)* X has left, and $\ce{Y-}$ comes in, so the law would be $k[\ce{RX}][\ce{Y-}]/[\ce{X-}]$. *(d)* On the pass are RX and a molecule of the solvent. The solvent is silent, so the law is $k[\ce{RX}]$, as for (b). A clock cannot part (b) and (d).
 :::
 
 ::: answer exr:evi-crowds
@@ -60,7 +60,7 @@ title: Solutions
 :::
 
 ::: answer exr:evi-share-of-the-mark
-*(a)* 25 percent of the molecules, 12.5 percent of the atoms. *(b)* None on way A, 25 percent on way B. *(c)* 3 to 1. *(d)* 5 percent. *(e)* The acid alone in the same water.
+*(a)* 25 percent of the molecules, 12.5 percent of the atoms. *(b)* None on way A, 25 percent on way B. *(c)* 3 to 1. *(d)* 5 percent. *(e)* The acid by itself in the same water.
 :::
 
 ::: solution exr:evi-share-of-the-mark
@@ -151,13 +151,14 @@ $$ k_{\mathrm{AB}}k_{\mathrm{BC}}k_{\mathrm{CA}} = k_{\mathrm{BA}}k_{\mathrm{CB}
 ::: answer exr:evi-a-fourth-mechanism
 **Hint.** Let something happen to A before it meets B.
 
+<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
 One solution: $\ce{A <=> A'}$ is fast, with little $\mathrm{A}'$, and then $\mathrm{A}'$ and B go over the slow pass. The law is $k_2K[\mathrm{A}][\mathrm{B}]$.
 :::
 
 ::: solution exr:evi-a-fourth-mechanism
 *(a)* The balance gives $[\mathrm{A}'] = K[\mathrm{A}]$, and the slow step gives $r = k_2[\mathrm{A}'][\mathrm{B}] = k_2K[\mathrm{A}][\mathrm{B}]$. The profile has a low pass, a valley that lies higher than the beginning, and then a high pass. *(b)* A has only changed its shape, so the atoms are those of one A and one B, as the law says.
 
-*(c)* With very much B, every $\mathrm{A}'$ is caught at once. Then the step from A to $\mathrm{A}'$ is the slow one, and the rate no longer follows B. It is flat, and its height is the rate of that first step. A single step forbids this.
+*(c)* With a great deal of B, every $\mathrm{A}'$ is caught at once. Then the step from A to $\mathrm{A}'$ is the slow one, and the rate no longer follows B. It is flat, and its height is the rate of that first step. A single step forbids this.
 
 *(d)* Put a second shape $\mathrm{A}''$ before the first one, then a third, and so on. Each time the law stays, and only the constant has one factor more. So the list has no end, and "the only mechanism" cannot follow from this law. What you can say: "of those that we have thought of, this one is left".
 :::

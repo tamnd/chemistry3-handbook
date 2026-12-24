@@ -12,8 +12,8 @@ def check_atoms_at_the_pass(c):
     page(c, FULL, 1.75)
     laws = ("$k\\,[\\mathrm{A}][\\mathrm{B}]$", "$k\\,[\\mathrm{A}]^{2}$", "$k\\,[\\mathrm{A}]/[\\mathrm{X}]$")
     for k, t in enumerate(laws):
-        x0 = 0.12 + 4.52 * k
-        frame(c, x0, 0.15, x0 + 4.32, 4.3, k=0.97)
+        x0 = 0.12 + 4.5 * k
+        frame(c, x0, 0.15, x0 + 4.28, 4.3, k=0.97)
         words(c, x0 + 0.45, 3.8, str(k + 1), "mutedtext")
         words(c, x0 + 2.16, 3.8, t)
         x = np.linspace(x0 + 0.25, x0 + 4.07, 80)

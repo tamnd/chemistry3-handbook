@@ -10,5 +10,5 @@ from chb.figlib import FULL, figure
             "halves part: 25, 50 and 25.")
 def twenty_five_fifty_twenty_five(c):
     page(c, FULL, 2.15)
-    for (x0, y0, w, h), v in zip(two(c, 0.12, 0.2, 13.35, 4.45, ("the halves stay together", "all halves part"), 0.35), ((50, 0, 50), (25, 50, 25)), strict=True):
+    for (x0, y0, w, h), v in zip(two(c, 0.12, 0.2, 13.28, 4.45, ("the halves stay together", "all halves part"), 0.35), ((50, 0, 50), (25, 50, 25)), strict=True):
         bars(c, x0 + 1.45, y0 + 0.75, 5.4, v, ("dark", "mixed", "light"), wide=0.9, step=1.35, digits=" \\%")

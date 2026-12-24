@@ -1,0 +1,44 @@
+# O3, chapter 1. Three mechanisms with the law r = k[A][B], with k = 1 and [A] = [B] = 1 at the start. One step; a balance with the constants share * back and
+# back and a slow step 1 / share, so that k2 K = 1; one step with a dead end. Letters only, and the time has no unit. The still picture is
+# figs/O3/o3-01-three-mechanisms-by-steps.py.
+inputs:
+  - key: back
+    label: {en: "How fast the hidden species goes back", vi: "Chất ẩn quay lại nhanh bao nhiêu"}
+    min: 10
+    max: 400
+    step: 10
+    start: 400
+  - key: share
+    label: {en: "K of the balance, in hundredths", vi: "K của cân bằng, tính theo phần trăm"}
+    min: 2
+    max: 10
+    step: 1
+    start: 5
+readout:
+  - key: one
+    label: {en: "P at the time 1, one step", vi: "P ở thời điểm 1, một bước"}
+    digits: 2
+  - key: two
+    label: {en: "P at the time 1, a balance first", vi: "P ở thời điểm 1, cân bằng trước"}
+    digits: 2
+  - key: three
+    label: {en: "P at the time 1, with the dead end", vi: "P ở thời điểm 1, có ngõ cụt"}
+    digits: 2
+say:
+  same:
+    en: "The balance is fast. The three curves for P are nearly the same, and a rough clock will not part them."
+    vi: "Cân bằng nhanh. Ba đường của P gần như trùng nhau, và một chiếc đồng hồ thô không phân biệt nổi."
+  between:
+    en: "The balance is slower now. In the middle panel P begins to fall behind."
+    vi: "Cân bằng đã chậm hơn. Ở khung giữa, P bắt đầu tụt lại."
+  late:
+    en: "The first step no longer keeps up. In the middle panel P starts late, because it has to wait for I. With the dead end it starts at once."
+    vi: "Bước đầu không còn kịp nữa. Ở khung giữa, P xuất hiện muộn vì phải chờ I. Với ngõ cụt thì P có ngay từ đầu."
+# From an own calculation with ten times smaller steps. The first value is exact: 1 - 1 / (1 + 1) = 0.5.
+checks:
+  - in: {back: 400, share: 5}
+    out: {one: 0.5, two: 0.4718, three: 0.4832, say: same}
+  - in: {back: 100, share: 5}
+    out: {two: 0.4403, say: between}
+  - in: {back: 10, share: 5}
+    out: {two: 0.2419, three: 0.4835, say: late}

@@ -8,7 +8,7 @@ Molecules have no map, but they come to the same end.
 
 ## The same pass both ways {#sec:evi-same-pass}
 
-At equilibrium each step runs forward as often as it runs back. You know this as detailed balance (@def:ste-detailed-balance), and it holds for *each* step alone, not only for the sum. So take a reaction with two passes, and let 100 molecules in a second go over the first one and 1 over the second. Then 100 come back over the first one, and 1 over the second.
+At equilibrium each step runs forward as often as it runs back. You know this as detailed balance (@def:ste-detailed-balance), and it holds for *each* single step, not only for the sum. So take a reaction with two passes, and let 100 molecules in a second go over the first one and 1 over the second. Then 100 come back over the first one, and 1 over the second.
 
 ::: law law:evi-way-back (Microscopic reversibility) {evidence=lab:ste-the-iodide-of-1899 lean="none: it follows in one line from detailed balance, for one mixture at one temperature"}
 At equilibrium a reaction runs back over the same passes as forward, step by step in the opposite order, and each pass carries as many molecules in one direction as in the other. This is **microscopic reversibility**. The main way forward is the main way back.

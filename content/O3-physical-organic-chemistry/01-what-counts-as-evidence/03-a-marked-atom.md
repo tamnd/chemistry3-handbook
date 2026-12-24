@@ -30,7 +30,7 @@ Where the mark goes in model A and in model B. The bond that breaks is dashed. T
 
 What was found? In 1934 Michael Polanyi and A. L. Szabo cut an ester of ethanoic acid with a longer alcohol, pentanol, in water with heavy oxygen. The bond between the oxygen atom and the C=O opens [@polanyi1934; @ashenhurst2022]. The question from the other side has the same answer. When ethyl propanoate has the mark beside its ethyl group, the mark is in the ethanol at the end [@columbiaacyl2026]. For these esters book B is ruled out, and we close it.
 
-Did the mark stay where it was put? Suppose that pentanol and water exchange their oxygen atoms by themselves, without any ester. Then the mark says nothing. So one has to put pentanol alone into the heavy water and wait. It took up no heavy oxygen [@ashenhurst2022]. An experiment of this kind is called a *control*. It is the dull half of the work, and without it the other half is worth nothing.
+Did the mark stay where it was put? Suppose that pentanol and water exchange their oxygen atoms by themselves, without any ester. Then the mark says nothing. So one has to put pentanol, and no ester, into the heavy water and wait. It took up no heavy oxygen [@ashenhurst2022]. An experiment of this kind is called a *control*. It is the dull half of the work, and without it the other half is worth nothing.
 
 ::: figure fig:evi-mass-spectrum-of-the-answer {fig=o3-01-mass-spectrum-of-the-answer width=1}
 How a balance for molecules shows the answer. Computed for water in which half of the oxygen is heavy, with the peaks of whole molecules only. In model A the ethanoic acid has a second peak two units higher, and in model B the ethanol has it.

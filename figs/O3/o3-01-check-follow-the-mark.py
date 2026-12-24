@@ -12,7 +12,7 @@ def check_follow_the_mark(c):
     page(c, FULL, 1.75)
     for k in (0, 1):
         x0 = 0.12 + 6.8 * k
-        frame(c, x0, 0.15, x0 + 6.55, 4.3, k=0.97)
+        frame(c, x0, 0.15, x0 + 6.48, 4.3, k=0.97)
         words(c, x0 + 0.45, 3.8, str(k + 1), "mutedtext")
         d, at = general(c, ACID_ION, FLAT, x0 + 0.5, 2.1, bond=0.95)
         words(c, x0 + 3.4, 2.1, "+")

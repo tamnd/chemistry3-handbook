@@ -18,6 +18,6 @@ def half_and_half_is_hard(c):
     c.path([at(0, 30), at(0.6, 30), at(0.6, 0)], color=LEFT_OVER, width=0.9, dash="dashed")
     measured(c, *at(0.6, 30))
     for y, title, tell in ((5.1, "one story", ["60 of 100 pairs part,", "40 stay together"]), (2.35, "another story", ["all 100 pairs part,", "40 find the old partner"])):
-        frame(c, 8.35, y - 1.1, 13.47, y + 1.1, k=0.97)
+        frame(c, 8.35, y - 1.1, 13.4, y + 1.1, k=0.97)
         words(c, 10.9, y + 0.65, title, "mutedtext")
         lines(c, 10.9, y - 0.25, tell)

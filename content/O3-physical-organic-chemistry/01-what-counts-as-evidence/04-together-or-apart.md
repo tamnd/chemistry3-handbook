@@ -39,7 +39,7 @@ And why in *one* flask? In two flasks nobody could meet a stranger, so the answe
 :::
 
 ::: figure fig:evi-twenty-five-fifty-twenty-five {fig=o3-01-twenty-five-fifty-twenty-five width=1 interactive=crossover-by-share}
-What each model foretells for equal amounts of the two reactants. The mixed bar in the middle decides. Computed from chance alone.
+What each model foretells for equal amounts of the two reactants. The mixed bar in the middle decides. Computed from chance only.
 :::
 
 A real case. In some ethers of phenol an allyl group, $\ce{CH2=CHCH2}$, moves from the oxygen atom to the ring. Does it swim? Two such ethers with different halves were together in one flask, and only the products without mixing were found [@wikipediacrossover2026]. The way with two free parts is ruled out.
@@ -53,7 +53,7 @@ $$ \text{mixed} = \frac{s}{2}, \qquad \text{dark} = \text{light} = \frac12 - \fr
 With 30 percent, $s = 0.60$, and the other two bars have 35 percent each.
 
 ::: figure fig:evi-half-and-half-is-hard {fig=o3-01-half-and-half-is-hard width=1}
-The mixed share against the share of the pairs that part. A measured 30 percent with an error of 2 gives 0.60 with an error of 0.04. The two stories below the line give the same point.
+The mixed share against the share of the pairs that part. A measured 30 percent with an error of 2 gives 0.60 with an error of 0.04. The two stories beside the graph give the same point.
 :::
 
 Now be careful with the words. "Sixty percent go one way and forty percent the other way" is one story. Here is another one. *All* pairs part, but in a liquid the two halves are held by the crowd around them, and forty of a hundred find their old partner before they can swim off. This story gives the same three bars. Zero percent does not say "they never part" either. It says that they do not part *for long enough to meet a stranger*.

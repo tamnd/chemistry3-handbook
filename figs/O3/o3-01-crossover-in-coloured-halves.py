@@ -19,7 +19,7 @@ def crossover_in_coloured_halves(c):
     many(c, 1.08, 4.6, "dd ll ll dd dd ll ll dd", 2)
     words(c, 1.56, 5.45, "before")
     for y, title, row, tell in ((4.95, "the halves stay together", "dd ll dd ll ll dd ll dd", "4 dark, 0 mixed, 4 light"), (1.55, "they part and join by chance", "dl ll dd ld ld dd dl ll", "2 dark, 4 mixed, 2 light")):
-        frame(c, 4.6, y - 1.45, 13.47, y + 1.55, k=0.97)
+        frame(c, 4.6, y - 1.45, 13.4, y + 1.55, k=0.97)
         words(c, 4.9, y + 1.1, title, pos="right")
         many(c, 5.4, y + 0.25, row, 4)
         words(c, 9.3, y - 0.15, tell, pos="right")

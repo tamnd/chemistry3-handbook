@@ -19,8 +19,8 @@ def hill(c, x0, y0, spots, **kw):
 def three_mechanisms_one_law(c):
     page(c, FULL, 2.6)
     for k, t in enumerate(("one step", "a balance, then a slow step", "a dead end beside the way")):
-        x = 0.12 + 4.52 * k
-        c.rounded_rect(x, 0.85, x + 4.32, 5.75, 0.08, color=GREY, width=0.7)
+        x = 0.12 + 4.5 * k
+        c.rounded_rect(x, 0.85, x + 4.28, 5.75, 0.08, color=GREY, width=0.7)
         words(c, x + 2.16, 6.2, t)
         words(c, x + 2.16, 0.42, "$r = k\\,[\\mathrm{A}][\\mathrm{B}]$", LEFT_OVER)
     hill(c, 0.12, 0, [(0.3, 2.6), (0.9, 2.6), (2.2, 5.0), (3.5, 1.7), (4.05, 1.7)])

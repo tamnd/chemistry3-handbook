@@ -4,7 +4,7 @@ from _o3_01 import GREY, IN, LEFT_OVER, MODELS, axes, np, page, way, words
 
 from chb.figlib import FULL, figure
 
-def course(kind, back=200.0, share=0.05, last=3.0, n=6000):
+def course(kind, back=400.0, share=0.05, last=3.0, n=6000):
     """The amounts of A, of the hidden species and of P. One step: A + B -> P with k = 1. Balance: A + B <=> I with the constants
     share * back and back, and I -> P with 1 / share, so that k2 K = 1. Dead end: A + B -> P with 1 and A + B <=> D."""
     h, y, out = last / n, np.array([1.0, 0.0, 0.0]), []

@@ -21,8 +21,8 @@ def humps(c, x, y, tops, **kw):
 def check_back_the_same_way(c):
     page(c, FULL, 2.1)
     for k in range(3):
-        x0 = 0.12 + 4.52 * k
-        frame(c, x0, 0.15, x0 + 4.32, 5.2, k=0.97)
+        x0 = 0.12 + 4.5 * k
+        frame(c, x0, 0.15, x0 + 4.28, 5.2, k=0.97)
         words(c, x0 + 0.35, 4.8, str(k + 1), "mutedtext")
         c.segment((x0 + 0.2, 2.6), (x0 + 4.12, 2.6), color="muted", width=0.5)
         for y, t, ink in ((2.95, "there", IN), (0.45, "back", OUT)):

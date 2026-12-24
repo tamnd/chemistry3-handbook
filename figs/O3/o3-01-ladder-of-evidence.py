@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def ladder_of_evidence(c):
     page(c, FULL, 2.95)
     steps = ((["order of", "reaction"], "1, 5"), (["marked", "atom"], "1"), (["crossover", "test"], "1"), (["entropy,", "volume"], "6"), (["row of", "groups"], "7"), (["isotope", "effect"], "8"), (["ratio of", "products"], "9"))
-    w = 1.9
+    w = 1.88
     for k, (t, n) in enumerate(steps):
         x, up = 0.15 + w * k, 0.95 + 0.82 * k
         c.polygon([(x, 0.15), (x + w, 0.15), (x + w, up), (x, up)], fill=tint(LEFT_OVER, 0.9 - 0.06 * k), color=LEFT_OVER, width=0.9)
