@@ -1,0 +1,13 @@
+key: fischer2023
+type: dataset
+authors: [Matthias Fischer, Caroline Schmidt, Christopher Zurek, Stefan Palkovits, Regina Palkovits]
+title: Automated analysis of HPLC chromatograms obtained during the dehydration of N-Acetylglucosamine into 3-Acetamido-5-acetylfurane using Python
+publisher: Zenodo
+year: 2023
+doi: 10.5281/zenodo.10082436
+url: https://zenodo.org/records/10082436
+accessed: 2026-12-24
+open: true
+note: "Version 1, licence CC BY 4.0. We read the page of the record, the list of samples, the tables of results and five traces at 210 nm."
+uses:
+  F5/06: "Four standards and one record without the product, for the floor of the blank and for the data lab."
