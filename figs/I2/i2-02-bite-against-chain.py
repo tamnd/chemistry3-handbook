@@ -32,7 +32,7 @@ def bite_against_chain(c):
         if a > 74:
             c.segment(p, at(230, a), color="light", width=0.6)
     c.text(((x0 + x1) / 2, 0.3), r"\strut distance from the metal to nitrogen, pm", gap=0)
-    c.text((x0 + 0.25, 6.88), r"\strut the bite", pos="right", gap=0)
+    c.text((x0 + 0.25, 6.7), r"\strut the bite", pos="right", gap=0)
     c.path([at(d, bite(d, 279.6)) for d in (194 + 0.5 * k for k in range(71))], color=LINE, width=1.6, dash="dashed")
     c.text((4.6, 6.6), r"\strut a chain of fixed length, 279.6 pm", pos="right", gap=0, color=LINE)
     seen = []

@@ -14,7 +14,7 @@ Between its hands? The three molecules look different from each other. One has n
 
 *Which atoms do the holding, and what must an atom have to hold a metal?*
 
-In Chapter 1 we counted neighbours. We never asked how a neighbour does it. Werner did not know, and he said so. The question can be answered now, and the answer is short. It is a pair of electrons, turned the right way. With this answer you can look at any molecule and put your finger on the atoms that will hold. You can say how many places it takes at the metal, whether it can close its hands round one metal or needs two, and how a name of thirty letters tells you to draw it.
+In Chapter 1 we counted neighbours (@def:wer-coordination-number). We never asked how a neighbour does it. Werner did not know, and he said so. The question can be answered now, and the answer is short. It is a pair of electrons, turned the right way. With this answer you can look at any molecule and put your finger on the atoms that will hold. You can say how many places it takes at the metal, whether it can close its hands round one metal or needs two, and how a name of thirty letters tells you to draw it.
 
 (The bottle is invented. The three words are not. Look at your own bottle, if you like. Leave it closed, and only read.)
 

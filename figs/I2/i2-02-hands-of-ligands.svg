@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure i2-02-hands-of-ligands from figs/I2/i2-02-hands-of-ligands.py, function hands_of_ligands; fig:lig-hands -->
-<metadata id="m3-figure">{"name": "i2-02-hands-of-ligands", "source": "figs/I2/i2-02-hands-of-ligands.py", "function": "hands_of_ligands", "labels": ["fig:lig-hands"], "sha256": "03af8c05f17e19c10976f76d785cc1263e5d38ccf1fd5282eb13ee6d0ca29750", "kind": "structure", "alt": "Five ligands with their donor atoms on coloured discs. One hand: ammonia. Two: ethane-1,2-diamine, short en. Three: a chain with three nitrogen atoms, short dien. Four: cyclam, a closed ring with four nitrogen atoms. Six: the EDTA ion, short edta, with two nitrogen and four oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-hands-of-ligands", "source": "figs/I2/i2-02-hands-of-ligands.py", "function": "hands_of_ligands", "labels": ["fig:lig-hands"], "sha256": "bbfa0dfd82706eb0c09a09014c7c9a4aff2d8db3fdc925ca19e790ac1a55d6bf", "kind": "structure", "alt": "Five ligands with their donor atoms on coloured discs. One hand: ammonia. Two: ethane-1,2-diamine, short en. Three: a chain with three nitrogen atoms, short dien. Four: cyclam, a closed ring with four nitrogen atoms. Six: the EDTA ion, short edta, with two nitrogen and four oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

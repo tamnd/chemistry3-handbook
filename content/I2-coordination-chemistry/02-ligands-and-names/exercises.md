@@ -121,7 +121,7 @@ Somebody suggests four experiments.
 
 - (a) Find the percentage of nitrogen.
 - (b) Count the free bromide with silver ions.
-- (c) Count the ions with a needle, as in Chapter 1.
+- (c) Count the ions with a needle (@rem:wer-count-the-ions).
 - (d) Find the places of the atoms in a crystal.
 
 For each: what does the first drawing foretell, and what the second? Which one decides, and which two distances or angles would you look at first?

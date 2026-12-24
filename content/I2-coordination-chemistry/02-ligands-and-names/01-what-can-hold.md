@@ -20,7 +20,7 @@ You know what is there. The oxygen of water has two lone pairs. The hydrogen ato
 Ammonia comes to a metal ion. Left, the lone pair of the nitrogen looks to the empty place. Right, the pair lies between the two and belongs to both. The clouds are drawn after computed ones, and their size is chosen for the eye.
 :::
 
-@fig:lig-pair-meets-metal shows the same for ammonia, where only one pair is free and the picture is simpler. The nitrogen brings two electrons and the metal brings none. That is the bond between a metal and its neighbour. It is the bond that ammonia makes with boron trifluoride, and the proton holds on to ammonia in the same way. And this solves the riddle on the shelf of Chapter 1. Ammonia *is* finished, by the rule of the hands. All its hands are taken. But it still has a pair that it does not need for them, and the rule of the hands never looked at pairs.
+@fig:lig-pair-meets-metal shows the same for ammonia, where only one pair is free and the picture is simpler. The nitrogen brings two electrons and the metal brings none. That is the bond between a metal and its neighbour. It is the bond that ammonia makes with boron trifluoride, and the proton holds on to ammonia in the same way. And this solves the riddle on the shelf of Chapter 1 (@sec:wer-rules). Ammonia *is* finished, by the rule of the hands. All its hands are taken. But it still has a pair that it does not need for them, and the rule of the hands never looked at pairs.
 
 ::: definition def:lig-ligand (Ligand) {lean="none: a definition, with nothing to prove"}
 A **ligand** is a molecule or an ion that is bound to a metal atom or a metal ion, and that brings the electrons for this bond along.

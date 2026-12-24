@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-02-cards-that-bite from figs/I2/i2-02-cards-that-bite.py, function cards_that_bite; fig:lig-strips -->
-<metadata id="m3-figure">{"name": "i2-02-cards-that-bite", "source": "figs/I2/i2-02-cards-that-bite.py", "function": "cards_that_bite", "labels": ["fig:lig-strips"], "sha256": "976b959fcf507010bc07f5a66fab656d0301acc24a3b0f135ca5be5819b43e9b", "kind": "drawing", "alt": "Left a cross of two lines at right angles with M in the middle and a mark on each arm, 4.0 cm from the middle. Right three strips of paper with two dots each. From dot to dot it is 4.4 cm on the short strip, 5.25 cm on the middle one and 6.0 cm on the long one."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-cards-that-bite", "source": "figs/I2/i2-02-cards-that-bite.py", "function": "cards_that_bite", "labels": ["fig:lig-strips"], "sha256": "57a15f461538f5538c17d1c57a629c047285cb271d3eb815b010eece84bb243b", "kind": "drawing", "alt": "Left a cross of two lines at right angles with M in the middle and a mark on each arm, 4.0 cm from the middle. Right three strips of paper with two dots each. From dot to dot it is 4.4 cm on the short strip, 5.25 cm on the middle one and 6.0 cm on the long one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

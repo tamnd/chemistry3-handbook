@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-02-one-oxygen-two-metals from figs/I2/i2-02-one-oxygen-two-metals.py, function one_oxygen_two_metals; fig:lig-one-oxygen -->
-<metadata id="m3-figure">{"name": "i2-02-one-oxygen-two-metals", "source": "figs/I2/i2-02-one-oxygen-two-metals.py", "function": "one_oxygen_two_metals", "labels": ["fig:lig-one-oxygen"], "sha256": "fcaa732e4c4e358fd2945943588baafc53c25908de14402b6427397e6cdf7636", "kind": "structure", "alt": "Left a hydroxide on one cobalt: the oxygen has a bond to cobalt, a bond to hydrogen and two lone pairs. Right the same hydroxide between two cobalt ions: bonds of 194 pm and 189 pm with an angle of 98 degrees between them, a bond to hydrogen, and one lone pair left."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-one-oxygen-two-metals", "source": "figs/I2/i2-02-one-oxygen-two-metals.py", "function": "one_oxygen_two_metals", "labels": ["fig:lig-one-oxygen"], "sha256": "37ae429cafcd4e5ba83bfbd47f8f60f614961d3c4bea0000445adc8c72956ff1", "kind": "structure", "alt": "Left a hydroxide on one cobalt: the oxygen has a bond to cobalt, a bond to hydrogen and two lone pairs. Right the same hydroxide between two cobalt ions: bonds of 194 pm and 189 pm with an angle of 98 degrees between them, a bond to hydrogen, and one lone pair left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

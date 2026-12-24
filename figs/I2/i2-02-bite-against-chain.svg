@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure i2-02-bite-against-chain from figs/I2/i2-02-bite-against-chain.py, function bite_against_chain; fig:lig-bite-graph -->
-<metadata id="m3-figure">{"name": "i2-02-bite-against-chain", "source": "figs/I2/i2-02-bite-against-chain.py", "function": "bite_against_chain", "labels": ["fig:lig-bite-graph"], "sha256": "c123182403c1fbcf5b385cb298e1ad69497887b4cc20e3f9c24b2933552e7206", "kind": "graph", "alt": "A graph. To the right the distance from metal to nitrogen, 190 to 230 pm; upwards the bite, 74 to 94 degrees. Five points fall from 85 degrees for cobalt(III) over chromium(III), nickel(II) and zinc(II) to 78 degrees for manganese(II). A steeper line for a chain of fixed length goes through nickel, from 90.5 degrees at cobalt to 76 degrees at manganese."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-bite-against-chain", "source": "figs/I2/i2-02-bite-against-chain.py", "function": "bite_against_chain", "labels": ["fig:lig-bite-graph"], "sha256": "5efc5e61d16ffdf2082fc348066b1f6a233e4ce51d2138e9c77ae757be236028", "kind": "graph", "alt": "A graph. To the right the distance from metal to nitrogen, 190 to 230 pm; upwards the bite, 74 to 94 degrees. Five points fall from 85 degrees for cobalt(III) over chromium(III), nickel(II) and zinc(II) to 78 degrees for manganese(II). A steeper line for a chain of fixed length goes through nickel, from 90.5 degrees at cobalt to 76 degrees at manganese."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -294,15 +294,15 @@
 <use xlink:href="#glyph-2-11" x="268.486" y="192.785"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="55.401" y="14.54"/>
-<use xlink:href="#glyph-2-12" x="58.227" y="14.54"/>
-<use xlink:href="#glyph-2-7" x="63.04" y="14.54"/>
+<use xlink:href="#glyph-2-3" x="55.401" y="19.404"/>
+<use xlink:href="#glyph-2-12" x="58.227" y="19.404"/>
+<use xlink:href="#glyph-2-7" x="63.04" y="19.404"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="69.274" y="14.54"/>
-<use xlink:href="#glyph-2-1" x="73.684" y="14.54"/>
-<use xlink:href="#glyph-2-3" x="76.108" y="14.54"/>
-<use xlink:href="#glyph-2-7" x="78.935" y="14.54"/>
+<use xlink:href="#glyph-2-17" x="69.274" y="19.404"/>
+<use xlink:href="#glyph-2-1" x="73.684" y="19.404"/>
+<use xlink:href="#glyph-2-3" x="76.108" y="19.404"/>
+<use xlink:href="#glyph-2-7" x="78.935" y="19.404"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-4" x="131.387" y="22.118"/>

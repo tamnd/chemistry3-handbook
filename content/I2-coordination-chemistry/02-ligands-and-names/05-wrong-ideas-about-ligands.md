@@ -5,7 +5,7 @@ title: Three Wrong Ideas about Ligands
 Each of these ideas is half right, and that is why they last. For each we say what evidence we have that people think so. It is not much.
 
 ::: misconception mis:lig-count-pairs (Count the ligands, or count the pairs)
-"Three ligands, so the coordination number is three." You know this one from Chapter 1, and you will not fall for it again. But it has a younger brother: "EDTA has lone pairs on ten atoms, so it gives ten neighbours."
+"Three ligands, so the coordination number is three." You know this one from @mis:wer-number-is-charge, and you will not fall for it again. But it has a younger brother: "EDTA has lone pairs on ten atoms, so it gives ten neighbours."
 
 The first counts too little, and the second counts too much. The first looks at the visitor and not at his hands. The second looks at every hand in the room, and not at the hands on this one door. Two of the ten atoms are nitrogen and eight are oxygen, and only one oxygen of each acid group comes to the metal (@fig:lig-edta). So it is $2 + 4 = 6$.
 
@@ -17,7 +17,7 @@ A study with 140 university students found many different wrong answers about co
 ::: misconception mis:lig-charge-holds (The charge of the ligand holds)
 "The metal is positive. So it holds chloride and hydroxide. Ammonia has no charge, so it cannot be a real ligand."
 
-The first two sentences are fair. Opposite charges attract, and this is a part of what holds an ion on a metal. But look at the bottles of Chapter 1. In the yellow salt six ammonia molecules without any charge sit on the cobalt, and three chlorides with a full charge stand outside. If nothing but the charge decided, it would be the other way round.
+The first two sentences are fair. Opposite charges attract, and this is a part of what holds an ion on a metal. But look at the bottles of Chapter 1 (@sec:wer-inside). In the yellow salt six ammonia molecules without any charge sit on the cobalt, and three chlorides with a full charge stand outside. If nothing but the charge decided, it would be the other way round.
 
 What a ligand *must* have is a pair that is free to go (@sec:lig-three-things). It may have a charge as well. The ion $\ce{NH4+}$ has a charge and no pair, and it is no ligand. The ion $\ce{BF4-}$ has the right charge, and its fluorine atoms have pairs, and yet it is known as an ion that seldom goes to a metal. A charge is no ticket.
 

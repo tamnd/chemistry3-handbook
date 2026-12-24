@@ -60,7 +60,7 @@ A piece of the chain in the crystal of $\ce{CoCl2.2H2O}$. Each cobalt has four c
 
 It is six. In @fig:lig-chain each cobalt has *four* chlorine atoms round it, two at 245.8 pm and two at 248.7 pm, and two water molecules at 203.4 pm. But each chlorine belongs to two cobalt atoms. So each cobalt owns only a half of it, and four halves are two. The formula was right all the time. It counts what there is. It does not say how often a thing is used.
 
-In Chapter 1 you saw a formula that promised too many neighbours, because one chloride lay by itself. Here is one that promises too few, because the chlorides are shared. There is no rule by which you could tell it from the letters. Somebody has to look into the crystal. But when a formula offers fewer neighbours than the metal usually has, and there are chlorides or hydroxides in it, then *bridge* is a good first guess.
+In Chapter 1 you saw a formula that promised too many neighbours, because one chloride lay by itself (@sec:wer-misleads). Here is one that promises too few, because the chlorides are shared. There is no rule by which you could tell it from the letters. Somebody has to look into the crystal. But when a formula offers fewer neighbours than the metal usually has, and there are chlorides or hydroxides in it, then *bridge* is a good first guess.
 
 ::: figure fig:lig-check-mu {fig=i2-02-check-find-the-mu width=1}
 For @chk:lig-mu. Three drawings with two metals each. M is any metal, and the empty places are filled with water that is not drawn.

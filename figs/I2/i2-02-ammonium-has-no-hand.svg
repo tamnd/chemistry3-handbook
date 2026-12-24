@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure i2-02-ammonium-has-no-hand from figs/I2/i2-02-ammonium-has-no-hand.py, function ammonium_has_no_hand; fig:lig-ammonium -->
-<metadata id="m3-figure">{"name": "i2-02-ammonium-has-no-hand", "source": "figs/I2/i2-02-ammonium-has-no-hand.py", "function": "ammonium_has_no_hand", "labels": ["fig:lig-ammonium"], "sha256": "bf29e17fc8bf0a7da13786c72b7620b174e6ac320a6fa8eb06996af403e5916e", "kind": "structure", "alt": "Left ammonia with a lone pair on its nitrogen, and a metal M beside it with a hook: it can hold. Right the ammonium ion with four hydrogen atoms and no lone pair, and a metal M with a cross: no hand is free. Between them an arrow in both directions with one proton."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-ammonium-has-no-hand", "source": "figs/I2/i2-02-ammonium-has-no-hand.py", "function": "ammonium_has_no_hand", "labels": ["fig:lig-ammonium"], "sha256": "4fe3b2e3162772bce45c21b564c71b32064d8a4a9b9c968907db6b577252c962", "kind": "structure", "alt": "Left ammonia with a lone pair on its nitrogen, and a metal M beside it with a hook: it can hold. Right the ammonium ion with four hydrogen atoms and no lone pair, and a metal M with a cross: no hand is free. Between them an arrow in both directions with one proton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

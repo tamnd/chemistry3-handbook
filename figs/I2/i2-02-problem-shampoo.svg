@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure i2-02-problem-shampoo from figs/I2/i2-02-problem-shampoo.py, function problem_shampoo; fig:lig-shampoo -->
-<metadata id="m3-figure">{"name": "i2-02-problem-shampoo", "source": "figs/I2/i2-02-problem-shampoo.py", "function": "problem_shampoo", "labels": ["fig:lig-shampoo"], "sha256": "c2370dedc01082fe621f1e2da4c0d00f3bda665e4ff75d5de54c9e9178332afd", "kind": "structure", "alt": "Left the etidronate ion with four charges: two phosphorus atoms on one carbon, each with three oxygen atoms, and an OH group and a methyl group on the same carbon. Right the citrate ion with three charges: three acid groups without protons and one OH group. All lone pairs are drawn."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-problem-shampoo", "source": "figs/I2/i2-02-problem-shampoo.py", "function": "problem_shampoo", "labels": ["fig:lig-shampoo"], "sha256": "63fa09766e00baa21b4e75f75a20ad743fcb4edf3055ec89ea3b99f6c5f75e66", "kind": "structure", "alt": "Left the etidronate ion with four charges: two phosphorus atoms on one carbon, each with three oxygen atoms, and an OH group and a methyl group on the same carbon. Right the citrate ion with three charges: three acid groups without protons and one OH group. All lone pairs are drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

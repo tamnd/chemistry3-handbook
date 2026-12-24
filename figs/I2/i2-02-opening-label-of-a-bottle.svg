@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure i2-02-opening-label-of-a-bottle from figs/I2/i2-02-opening-label-of-a-bottle.py, function opening_label_of_a_bottle; fig:lig-opening -->
-<metadata id="m3-figure">{"name": "i2-02-opening-label-of-a-bottle", "source": "figs/I2/i2-02-opening-label-of-a-bottle.py", "function": "opening_label_of_a_bottle", "labels": ["fig:lig-opening"], "sha256": "0aaea72ab5343c0f307b8d8b3f84d42f6dec4d3c76d3ba67ddbf80a2b7a77f1d", "kind": "story", "alt": "On the left the back of a bottle with a list of ingredients in small print. Three words are marked and numbered: disodium EDTA, tetrasodium etidronate, citric acid. On the right the ion behind each word. In the EDTA ion two nitrogen and four oxygen atoms stand on coloured discs, in etidronate and in citrate only oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-opening-label-of-a-bottle", "source": "figs/I2/i2-02-opening-label-of-a-bottle.py", "function": "opening_label_of_a_bottle", "labels": ["fig:lig-opening"], "sha256": "f6ef1f50824723796fd3a2c45d8a12e99478bc1dbe5d3829f7e861da913b06c2", "kind": "story", "alt": "On the left the back of a bottle with a list of ingredients in small print. Three words are marked and numbered: disodium EDTA, tetrasodium etidronate, citric acid. On the right the ion behind each word. In the EDTA ion two nitrogen and four oxygen atoms stand on coloured discs, in etidronate and in citrate only oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

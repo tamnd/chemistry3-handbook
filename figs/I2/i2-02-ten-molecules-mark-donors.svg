@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure i2-02-ten-molecules-mark-donors from figs/I2/i2-02-ten-molecules-mark-donors.py, function ten_molecules_mark_donors; fig:lig-ten -->
-<metadata id="m3-figure">{"name": "i2-02-ten-molecules-mark-donors", "source": "figs/I2/i2-02-ten-molecules-mark-donors.py", "function": "ten_molecules_mark_donors", "labels": ["fig:lig-ten"], "sha256": "063747633e0300488a5f6a1e383537f08b2de45b3de4d58c75c61c68d160bac4", "kind": "structure", "alt": "Ten molecules and ions with their lone pairs. Upper row: water, hydroxide, chloride, ammonia, pyridine, cyanide and ethanoate. The donor atoms stand on coloured discs: O, O, Cl, N, N, the carbon of cyanide, and both oxygen atoms of ethanoate. Lower row: methane without a pair, pyrrole whose nitrogen pair belongs to the ring, and acetamide, where the oxygen and not the nitrogen is marked."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-ten-molecules-mark-donors", "source": "figs/I2/i2-02-ten-molecules-mark-donors.py", "function": "ten_molecules_mark_donors", "labels": ["fig:lig-ten"], "sha256": "f94daa5aca3318ab7d321546d9c1e523ec2b39f5905414288ef149456c1b7fe2", "kind": "structure", "alt": "Ten molecules and ions with their lone pairs. Upper row: water, hydroxide, chloride, ammonia, pyridine, cyanide and ethanoate. The donor atoms stand on coloured discs: O, O, Cl, N, N, the carbon of cyanide, and both oxygen atoms of ethanoate. Lower row: methane without a pair, pyrrole whose nitrogen pair belongs to the ring, and acetamide, where the oxygen and not the nitrogen is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

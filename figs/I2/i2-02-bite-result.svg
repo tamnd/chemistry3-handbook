@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-02-bite-result from figs/I2/i2-02-bite-result.py, function bite_result; fig:lig-strips-result -->
-<metadata id="m3-figure">{"name": "i2-02-bite-result", "source": "figs/I2/i2-02-bite-result.py", "function": "bite_result", "labels": ["fig:lig-strips-result"], "sha256": "0ce575894624c4e7d1c960ef0f3ea3742a64c7f07068f98c879356187857f989", "kind": "graph", "alt": "Left the marks on two arms of the stiff cross, 5.66 cm apart, and three lines from the upper mark: the short strip ends 1.3 cm before the next mark, the middle one 0.4 cm before it, the long one 0.3 cm behind it. Right three pairs of legs of 4.0 cm with the strips between their ends: the angles are 67, 82 and 97 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-bite-result", "source": "figs/I2/i2-02-bite-result.py", "function": "bite_result", "labels": ["fig:lig-strips-result"], "sha256": "824a0caf9cf2340701031f4da173d8433e0762d134d41bc3d6d36d32cf615f6b", "kind": "graph", "alt": "Left the marks on two arms of the stiff cross, 5.66 cm apart, and three lines from the upper mark: the short strip ends 1.3 cm before the next mark, the middle one 0.4 cm before it, the long one 0.3 cm behind it. Right three pairs of legs of 4.0 cm with the strips between their ends: the angles are 67, 82 and 97 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

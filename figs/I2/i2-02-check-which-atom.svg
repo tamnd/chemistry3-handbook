@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure i2-02-check-which-atom from figs/I2/i2-02-check-which-atom.py, function check_which_atom; fig:lig-check-which-atom -->
-<metadata id="m3-figure">{"name": "i2-02-check-which-atom", "source": "figs/I2/i2-02-check-which-atom.py", "function": "check_which_atom", "labels": ["fig:lig-check-which-atom"], "sha256": "e136cdf84ff68d5e398491baca256fb4de5ce3b9ed51cea15cd4c922b992f6a1", "kind": "structure", "alt": "Four ions with all lone pairs: thiocyanate with sulfur, carbon and nitrogen in a line; glycinate with a nitrogen and two oxygen atoms; the ion of glutamic acid with two acid groups and a nitrogen that carries three hydrogen atoms and a plus; carbonate with three oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-check-which-atom", "source": "figs/I2/i2-02-check-which-atom.py", "function": "check_which_atom", "labels": ["fig:lig-check-which-atom"], "sha256": "bdb1279535879236dbbe562a3b4607b9c9c3b76104b457cc03dbfa4fe71307ed", "kind": "structure", "alt": "Four ions with all lone pairs: thiocyanate with sulfur, carbon and nitrogen in a line; glycinate with a nitrogen and two oxygen atoms; the ion of glutamic acid with two acid groups and a nitrogen that carries three hydrogen atoms and a plus; carbonate with three oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

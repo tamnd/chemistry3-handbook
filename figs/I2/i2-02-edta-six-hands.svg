@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure i2-02-edta-six-hands from figs/I2/i2-02-edta-six-hands.py, function edta_six_hands; fig:lig-edta -->
-<metadata id="m3-figure">{"name": "i2-02-edta-six-hands", "source": "figs/I2/i2-02-edta-six-hands.py", "function": "edta_six_hands", "labels": ["fig:lig-edta"], "sha256": "8ed079e6817f38649f7f2dce78bc91b19dea8679d447faf7a1fb1a5550d1aa7e", "kind": "structure", "alt": "The EDTA ion drawn flat: two nitrogen atoms joined by a bridge of two carbon atoms, and two arms on each nitrogen that end in an acid group. Both nitrogen atoms and one oxygen atom of each acid group stand on coloured discs with the numbers 1 to 6. The other four oxygen atoms have lone pairs but no disc."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-edta-six-hands", "source": "figs/I2/i2-02-edta-six-hands.py", "function": "edta_six_hands", "labels": ["fig:lig-edta"], "sha256": "f336c957ea5aae89c7413f741779e074069d9a5dc2052be70a9c42e570e01781", "kind": "structure", "alt": "The EDTA ion drawn flat: two nitrogen atoms joined by a bridge of two carbon atoms, and two arms on each nitrogen that end in an acid group. Both nitrogen atoms and one oxygen atom of each acid group stand on coloured discs with the numbers 1 to 6. The other four oxygen atoms have lone pairs but no disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.26pt" height="162.07pt" viewBox="0 0 376.26 162.07">
 <!-- figure i2-02-rings-of-four-to-seven from figs/I2/i2-02-rings-of-four-to-seven.py, function rings_of_four_to_seven; fig:lig-rings -->
-<metadata id="m3-figure">{"name": "i2-02-rings-of-four-to-seven", "source": "figs/I2/i2-02-rings-of-four-to-seven.py", "function": "rings_of_four_to_seven", "labels": ["fig:lig-rings"], "sha256": "55be350213b17692aea310dba8f50ace0a997086a3896141cde1b545782f3992", "kind": "structure", "alt": "Four rings, each with a metal below and a ligand above. Carbonate on cobalt: a ring of four with 67 degrees at the metal. Ethane-1,2-diamine on cobalt: a ring of five with 85 degrees. Acetylacetonate on cobalt: a ring of six with 97 degrees. Butane-1,4-diamine: a ring of seven with a question mark at the angle."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-rings-of-four-to-seven", "source": "figs/I2/i2-02-rings-of-four-to-seven.py", "function": "rings_of_four_to_seven", "labels": ["fig:lig-rings"], "sha256": "0d8c8790a7aaacd97d7d0a4a5ae439346b3a889513c6e40411e6469cbf5caf83", "kind": "structure", "alt": "Four rings, each with a metal below and a ligand above. Carbonate on cobalt: a ring of four with 67 degrees at the metal. Ethane-1,2-diamine on cobalt: a ring of five with 85 degrees. Acetylacetonate on cobalt: a ring of six with 97 degrees. Butane-1,4-diamine: a ring of seven with a question mark at the angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

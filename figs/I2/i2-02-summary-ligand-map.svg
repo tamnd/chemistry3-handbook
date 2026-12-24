@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure i2-02-summary-ligand-map from figs/I2/i2-02-summary-ligand-map.py, function summary_ligand_map; fig:lig-summary -->
-<metadata id="m3-figure">{"name": "i2-02-summary-ligand-map", "source": "figs/I2/i2-02-summary-ligand-map.py", "function": "summary_ligand_map", "labels": ["fig:lig-summary"], "sha256": "11a7d8ab44b01748a24c1869ec5a232d4062f051ce43b815869289a7e5d68e84", "kind": "story", "alt": "A table of twelve lines with the ligands of the chapter, their donor atoms, their hands and the ring on one metal. Ammonia, water, hydroxide, chloride and cyanide have one hand and no ring. Pyrazine holds two metals. Carbonate makes a ring of four, en and oxalate a ring of five, acac a ring of six. Dien has three hands, cyclam four and edta six."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-summary-ligand-map", "source": "figs/I2/i2-02-summary-ligand-map.py", "function": "summary_ligand_map", "labels": ["fig:lig-summary"], "sha256": "cb64c93787bf3e4b095e6ad289b8410a652ea1065937883141bb0aa822c075af", "kind": "story", "alt": "A table of twelve lines with the ligands of the chapter, their donor atoms, their hands and the ring on one metal. Ammonia, water, hydroxide, chloride and cyanide have one hand and no ring. Pyrazine holds two metals. Carbonate makes a ring of four, en and oxalate a ring of five, acac a ring of six. Dien has three hands, cyclam four and edta six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
