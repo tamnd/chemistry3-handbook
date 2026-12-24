@@ -28,6 +28,12 @@ conventions:
   - "The arrows, the energy profile and the view in space of one reaction have the same numbers for their steps."
   - "When two routes compete, the text gives the shares in percent with the conditions, or it says that no number was found."
   - "An atom does not want, like or try. A pair of electrons moves because the new place is lower in energy, or the text says that we do not give a reason."
+  - "O2: a carbonyl group does four moves: A, a partner adds to C=O; L, a group leaves; H, a base takes the proton beside C=O; E, the enolate attacks. The four letters are upright, stand in a small coloured square in a figure and never in a formula. The helper figs/O2/_o2.py has the four colours."
+  - "O2: protons that go on and off oxygen and nitrogen are traffic and no move. A figure draws them in grey, and the count of moves leaves them out. A proton that comes off carbon is a move H."
+  - "O2: methanal, ethanal, acetone and acetic acid are the names after the first use. Ethanal has the old name acetaldehyde, methanal formaldehyde."
+  - "O2: a frame of a mechanism has the word acid or base in its corner. In acid there is no strong base, and in base there is no OH2 with a plus."
+  - "O2: the text says that a reaction goes to one side only with a constant or a share beside it, or it says that the number is open."
+  - "O2: Z upright is the group on an acyl carbon atom that can leave, E+ upright is an electrophile, and Ar is a group with its free bond on an aromatic ring. The descriptors Z and E are italic."
 
 symbols:
   # O1 Organic Chemistry I
@@ -150,4 +156,89 @@ symbols:
     meaning: "number of acts of exchange for each molecule, as a mean"
     concept: ""
     volume: O1/08-sn2-and-sn1
+    local: true
+  # O2 Organic Chemistry II
+  - latex: 'K_\mathrm{h}'
+    macro: ""
+    meaning: "hydration constant: hydrate divided by carbonyl form, with the water left out; a number"
+    concept: carbonyl-group
+    volume: O2/02-addition
+    local: false
+  - latex: 'K_\mathrm{E}'
+    macro: ""
+    meaning: "enol constant: enol divided by keto form; a number"
+    concept: tautomers
+    volume: O2/06-the-alpha-carbon
+    local: false
+  - latex: 'k_\mathrm{h}'
+    macro: ""
+    meaning: "rate constant of a hydrolysis at a fixed pH, in 1/s"
+    concept: ester-hydrolysis
+    volume: O2/05-acyl-substitution
+    local: false
+  - latex: 'k_\mathrm{A}'
+    macro: ""
+    meaning: "rate constant of a hydrolysis with acid, in L/(mol s)"
+    concept: ester-hydrolysis
+    volume: O2/05-acyl-substitution
+    local: false
+  - latex: 'k_\mathrm{N}'
+    macro: ""
+    meaning: "rate constant of a hydrolysis with water by itself, in 1/s"
+    concept: ester-hydrolysis
+    volume: O2/05-acyl-substitution
+    local: false
+  - latex: 'k_\mathrm{B}'
+    macro: ""
+    meaning: "rate constant of a hydrolysis with base, in L/(mol s); Boltzmann's constant does not occur in O2"
+    concept: ester-hydrolysis
+    volume: O2/05-acyl-substitution
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: "wavelength of the strongest band, in nm"
+    concept: ""
+    volume: O2/03-nitrogen-meets-carbonyl
+    local: false
+  - latex: '\delta'
+    macro: ""
+    meaning: "chemical shift, in ppm"
+    concept: chemical-shift
+    volume: O2/06-the-alpha-carbon
+    local: false
+  - latex: '\beta'
+    macro: ""
+    meaning: "energy of the Hückel model that belongs to two neighbours; it is negative"
+    concept: ""
+    volume: O2/09-benzene
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "yield of one step, as a share between 0 and 1"
+    concept: yield
+    volume: O2/14-peptides-and-acyl-transfer
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: "number of steps of a plan"
+    concept: ""
+    volume: O2/15-the-second-map
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "dipole moment, in debye"
+    concept: dipole-moment
+    volume: O2/01-one-group-four-moves
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: "length of a bond, in Å"
+    concept: ""
+    volume: O2/01-one-group-four-moves
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "charge at one end of a dipole, in units of the charge of a proton"
+    concept: ""
+    volume: O2/01-one-group-four-moves
     local: true

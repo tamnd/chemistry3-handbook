@@ -89,7 +89,7 @@ def parabola(c):
 
 @figure("f5-05-two-steps-by-hand", size=(FULL, 2.3), panels=1, kind="graph",
         alt="Three plots with the same four invented points. Left the curve for k 0.300 with arrows of 0.141, 0.149 and 0.207 down to the points, S 0.0846. Middle the curve for k 0.460, much nearer, S 0.0036. "
-            "Right the curve for 0.496, S 0.0020, and nothing is left to do.")
+            "Right the curve for 0.496, S 0.0016, and nothing is left to do.")
 def hand(c):
     page(c, FULL, 2.3)
     for i, k in enumerate((0.3, K1, K2)):

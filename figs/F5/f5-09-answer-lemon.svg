@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure f5-09-answer-lemon from figs/F5/f5-09-doubt.py, function answer_lemon; fig:eqc-answer-lemon -->
-<metadata id="m3-figure">{"name": "f5-09-answer-lemon", "source": "figs/F5/f5-09-doubt.py", "function": "answer_lemon", "labels": ["fig:eqc-answer-lemon"], "sha256": "ba4ab7a84623d198976107841076085554ce76536e9ef536064c951ce57d5bf2", "kind": "graph", "alt": "The four glasses with their shares. No sodium, pH 1.79: H3Cit 94 percent and H2Cit minus 6. One sodium, pH 3.67: H3Cit 14, H2Cit minus 72, HCit two minus 14. Two sodium, pH 5.03: H2Cit minus 15, HCit two minus 69, Cit three minus 16. Three sodium, pH 9.54: Cit three minus 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-answer-lemon", "source": "figs/F5/f5-09-doubt.py", "function": "answer_lemon", "labels": ["fig:eqc-answer-lemon"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "alt": "The four glasses with their shares. No sodium, pH 1.79: H3Cit 94 percent and H2Cit minus 6. One sodium, pH 3.67: H3Cit 14, H2Cit minus 72, HCit two minus 14. Two sodium, pH 5.03: H2Cit minus 15, HCit two minus 69, Cit three minus 16. Three sodium, pH 9.54: Cit three minus 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

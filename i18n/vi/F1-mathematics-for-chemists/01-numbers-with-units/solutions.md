@@ -91,9 +91,9 @@ Câu ấy không nói "trên mỗi mét vuông", và cũng không cần nói. Th
 :::
 
 ::: solution exr:uni-ionization
-Một electronvôn cho mỗi phân tử là 96,485 kJ/mol, vậy $13{,}6 \times 96{,}485 = 1312$ kJ/mol. Đây là một thừa số bằng một: cùng một năng lượng, một lần tính cho một nguyên tử, một lần tính cho một mol nguyên tử.
+Một electronvolt cho mỗi phân tử là 96,485 kJ/mol, vậy $13{,}6 \times 96{,}485 = 1312$ kJ/mol. Đây là một thừa số bằng một: cùng một năng lượng, một lần tính cho một nguyên tử, một lần tính cho một mol nguyên tử.
 
-Một electronvôn cũng là 8065,5 sóng trên một xentimét. Vậy $\tilde\nu = 13{,}6 \times 8065{,}5\,\mathrm{cm^{-1}} = 1{,}097 \times 10^{5}\,\mathrm{cm^{-1}}$, và $\lambda = 1/\tilde\nu = 9{,}12 \times 10^{-6}$ cm $= 91{,}2$ nm. Số sóng trên một xentimét không phải là năng lượng. Định luật $E = hc/\lambda$ nằm sẵn trong con số 8065,5.
+Một electronvolt cũng là 8065,5 sóng trên một xentimét. Vậy $\tilde\nu = 13{,}6 \times 8065{,}5\,\mathrm{cm^{-1}} = 1{,}097 \times 10^{5}\,\mathrm{cm^{-1}}$, và $\lambda = 1/\tilde\nu = 9{,}12 \times 10^{-6}$ cm $= 91{,}2$ nm. Số sóng trên một xentimét không phải là năng lượng. Định luật $E = hc/\lambda$ nằm sẵn trong con số 8065,5.
 :::
 
 ::: answer exr:uni-which-kelvin
