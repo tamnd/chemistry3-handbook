@@ -269,12 +269,12 @@
   term:
     en: linkage isomers
     vi: đồng phân liên kết
-  home: I2/03-isomers
+  home: I2/03-isomers/05-same-ligand-other-atom
   prerequisites: [donor-atom]
 - id: propeller-chirality
   term:
     en: propeller chirality
-  home: I2/03-isomers
+  home: I2/03-isomers/03-two-hands-of-a-propeller
   prerequisites: [denticity, chirality]
 - id: complementary-colour
   term:
