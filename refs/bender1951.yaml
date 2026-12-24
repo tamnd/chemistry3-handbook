@@ -1,0 +1,14 @@
+key: bender1951
+type: article
+authors: [Myron L. Bender]
+title: "Oxygen Exchange as Evidence for the Existence of an Intermediate in Ester Hydrolysis"
+journal: Journal of the American Chemical Society
+volume: 73
+number: 4
+year: 1951
+pages: 1626-1629
+doi: 10.1021/ja01148a063
+open: false
+note: We know the title only.
+uses:
+  O2/05: "Named in the notes as the paper of the heavy oxygen, by its title."

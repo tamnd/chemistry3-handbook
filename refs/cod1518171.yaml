@@ -1,0 +1,11 @@
+key: cod1518171
+type: web
+title: "Crystallography Open Database, entry 1518171: dipotassium sodium hexafluoridochromate"
+publisher: Crystallography Open Database
+year: 1986
+url: https://www.crystallography.net/cod/1518171.html
+accessed: 2026-12-24
+open: true
+note: "F m -3 m, measured at 293 K. From W. Massa, D. Babel, M. Epple and W. Rüdorff, Revue de Chimie minérale 23, 1986, pages 508 to 519."
+uses:
+  I2/04: "Six fluorine atoms at 189.7 pm from chromium, for the comparison of the model with cyanide."

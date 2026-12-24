@@ -1,0 +1,56 @@
+# O2, chapter 1. Methanal with the charge of Section 1.2 on its skin: +0.403 e at carbon, -0.403 e at oxygen and nothing at the two H atoms. The skin
+# is at 1.2 times the radius of each atom, and the steps of colour are those of the still picture figs/O2/o2-01-methanal-map-turn.py. The molecule lies
+# flat like a table at the start.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the molecule, degrees", vi: "Xoay phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: blue
+    label: {en: "Blue on the skin that you see", vi: "Phần xanh trên bề mặt nhìn thấy"}
+    unit: "%"
+    digits: 0
+  - key: red
+    label: {en: "Red", vi: "Phần đỏ"}
+    unit: "%"
+    digits: 0
+say:
+  edge:
+    en: "You look at the edge. The molecule is flat, with a blue end and a red end. Now tilt it to 90°."
+    vi: "Bạn đang nhìn vào cạnh. Phân tử phẳng, có một đầu xanh và một đầu đỏ. Bây giờ hãy nghiêng nó đến 90°."
+  above:
+    en: "You look at the flat side. The carbon atom lies open in the blue part, and no other atom stands in front of it."
+    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Nguyên tử carbon nằm lộ ra trong phần xanh, không có nguyên tử nào che phía trước."
+  oxygen:
+    en: "You look at the oxygen atom. It is red, and it hides the carbon atom. A negative partner has no way in from here."
+    vi: "Bạn đang nhìn vào nguyên tử oxygen. Nó màu đỏ và che nguyên tử carbon. Tiểu phân mang điện âm không thể đi vào từ phía này."
+  hydrogen:
+    en: "You look between the two H atoms. The side is blue, but the H atoms stand in the way to carbon."
+    vi: "Bạn đang nhìn vào giữa hai nguyên tử H. Phía này màu xanh, nhưng hai nguyên tử H cản đường tới carbon."
+  between:
+    en: "You look from a slant. Turn on, until the carbon atom lies free in the blue part."
+    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi nguyên tử carbon nằm lộ ra trong phần xanh."
+# The parts of the visible skin beyond the first step of colour, counted on the same grid by a second program in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {blue: 43.59441408621736, red: 37.340619307832426, say: edge}
+  - in: {turn: 0, tilt: 45}
+    out: {blue: 45.126993502658, red: 36.32604843473125, say: between}
+  - in: {turn: 0, tilt: 90}
+    out: {blue: 48.071548351034096, red: 34.37674678591392, say: above}
+  - in: {turn: -90, tilt: 0}
+    out: {blue: 5.503258508327299, red: 75.95944967414917, say: oxygen}
+  - in: {turn: 90, tilt: 0}
+    out: {blue: 100.0, red: 0.0, say: hydrogen}
+  - in: {turn: 35, tilt: -60}
+    out: {blue: 58.935801041064195, red: 27.530364372469634, say: above}

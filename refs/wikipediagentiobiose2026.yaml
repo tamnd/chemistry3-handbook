@@ -1,0 +1,11 @@
+key: wikipediagentiobiose2026
+type: web
+title: "Gentiobiose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Gentiobiose"
+accessed: 2026-12-24
+open: true
+note: "Two glucose units with a β-1,6 bond, a part of crocin from saffron."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."

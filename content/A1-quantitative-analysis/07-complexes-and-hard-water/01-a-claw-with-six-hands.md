@@ -65,7 +65,7 @@ You have the claw, and you have one for one. How do you see when the last calciu
 50.00 mL of water from the lower village take 12.50 mL of EDTA with 0.0100 mol/L. All of its calcium and magnesium are then in claws. How hard is the water?
 
 **The amount.** By @eq:edt-one-to-one
-$$ c = \frac{0.0100\ \mathrm{mol/L} \times 12.50\ \mathrm{mL}}{50.00\ \mathrm{mL}} = 0.00250\ \mathrm{mol/L} = 2.50\ \mathrm{mmol/L} . $$
+$$ c = \frac{\qty{0.0100}{}\ \mathrm{mol/L} \times \qty{12.50}{}\ \mathrm{mL}}{\qty{50.00}{}\ \mathrm{mL}} = \qty{0.00250}{}\ \mathrm{mol/L} = \qty{2.50}{}\ \mathrm{mmol/L} . $$
 
 **As calcium carbonate.** $2.50 \times 100.09 = 250$ mg/L.
 

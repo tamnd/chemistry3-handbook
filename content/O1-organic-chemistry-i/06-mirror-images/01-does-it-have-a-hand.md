@@ -34,12 +34,16 @@ Five things. A broken line shows a plane that cuts a thing into two halves which
 
 A plane like this is a *mirror plane* of the thing. Why does it settle the question?
 
-::: derivation der:mir-plane (A mirror plane takes the hand away) {lean="none: an argument in words about reflections in space"}
+::: derivation der:mir-plane (A mirror plane takes the hand away)
 Let a thing have a mirror plane $M$. A mirror that stands in $M$ sends the left half onto the right half and the right half onto the left. So the image in *this* mirror is the thing itself, and no turn is needed.
 
 Now put the mirror in any other place $N$. You get the image in $N$ from the image in $M$ in two steps: go back through $M$, then go through $N$. These are two reflections, one after the other. Two reflections together never change a left glove into a right one. They only move the thing: they turn it, or they shift it.
 
 So the image in $N$ is the thing itself in another position. Turn it back, and it matches. A thing with a mirror plane is achiral.
+:::
+
+::: lean der:mir-plane
+**A computer checked this.** Lean checked it for any molecule in a fixed shape, with one set of points in space for each kind of atom. If the mirror in one plane brings the thing onto itself, then turns and shifts bring it onto its image in any other plane through the same point, each atom onto a place of its own kind. Lean did not need the plane itself. Any movement that changes the hand and brings the thing onto itself takes the hand away too.
 :::
 
 With molecules it goes in the same way. @fig:mir-plane-molecule has propan-2-ol, the alcohol of many hand gels. The plane goes through the middle carbon atom, its hydrogen atom and the whole OH group. One $\ce{CH3}$ is on the left and the other on the right. Propan-2-ol has no hand.

@@ -1,0 +1,12 @@
+key: reich2024
+type: web
+authors: [Hans J. Reich]
+title: "Equilibrium pKa Table (H2O Solvent)"
+publisher: ACS Division of Organic Chemistry
+year: 2024
+url: https://organicchemistrydata.org/hansreich/resources/pka/
+accessed: 2026-12-24
+open: true
+note: "An open table of acid numbers in water and in dimethyl sulfoxide, with the first papers. Acetone 19.3, ethanal 16.7, di(propan-2-yl)amine about 36."
+uses:
+  O2/06: "The acid numbers of ethanal, acetone and the amine."

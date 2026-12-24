@@ -48,7 +48,7 @@ You see the reason in the figure as well. The upright group stands over the ring
 **The two chairs of methylcyclohexane.** *The chair with the methyl group upright lies 7.3 kJ/mol above the other one. How large are the shares at 25 °C, and how large is the ratio at 172 K?*
 
 *Solution.* There is one chair of each kind. The ratio at 298.15 K is
-$$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{298.15}{K}}} = 19.0. $$
+$$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{298.15}{K}}} = \qty{19.0}{}. $$
 Of 20 molecules 19 have the group outward, which is $19/20 = 95$ percent. At 172 K the same line gives
 $$ \mathrm{e}^{\frac{\qty{7.3}{kJ/mol}}{\const[4]{R} \times \qty{172}{K}}} = 165. $$
 

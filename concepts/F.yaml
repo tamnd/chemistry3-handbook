@@ -547,7 +547,7 @@
 - id: mixed-melting-point
   term:
     en: mixed melting point
-    vi: nhiệt độ nóng chảy hỗn hợp
+    vi: điểm nóng chảy hỗn hợp
   forms:
     en: [mixed melting points]
   home: F2/10-is-it-pure/03-mix-and-melt-again
@@ -555,6 +555,7 @@
 - id: laboratory-notebook
   term:
     en: laboratory notebook
+    vi: sổ thí nghiệm
   forms:
     en: [laboratory notebooks]
   home: F2/12-the-notebook/01-a-page-for-a-stranger
@@ -562,6 +563,7 @@
 - id: raw-data
   term:
     en: raw data
+    vi: số liệu thô
   forms:
     en: []
   home: F2/12-the-notebook/02-write-it-when-it-happens
@@ -569,6 +571,7 @@
 - id: standard-operating-procedure
   term:
     en: standard operating procedure
+    vi: quy trình thao tác chuẩn
   forms:
     en: [standard operating procedures, SOP]
   home: F2/12-the-notebook/03-from-a-page-to-a-claim
@@ -576,6 +579,7 @@
 - id: distillation
   term:
     en: distillation
+    vi: chưng cất
   forms:
     en: [distillations]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -583,6 +587,7 @@
 - id: distillate
   term:
     en: distillate
+    vi: phần cất
   forms:
     en: [distillates]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -590,6 +595,7 @@
 - id: separating-funnel
   term:
     en: separating funnel
+    vi: phễu chiết
   forms:
     en: [separating funnels]
   home: F2/08-liquids-from-liquids/03-two-layers
@@ -597,6 +603,7 @@
 - id: extraction
   term:
     en: extraction
+    vi: chiết
   forms:
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
@@ -604,6 +611,7 @@
 - id: emulsion
   term:
     en: emulsion
+    vi: nhũ tương
   forms:
     en: [emulsions]
   home: F2/08-liquids-from-liquids/05-when-the-layers-do-not-part
@@ -611,6 +619,7 @@
 - id: stationary-phase
   term:
     en: stationary phase
+    vi: pha tĩnh
   forms:
     en: [stationary phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -618,6 +627,7 @@
 - id: mobile-phase
   term:
     en: mobile phase
+    vi: pha động
   forms:
     en: [mobile phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -625,11 +635,13 @@
 - id: chromatography
   term:
     en: chromatography
+    vi: sắc kí
   home: F2/09-following-a-reaction/01-spots-that-walk
   prerequisites: [stationary-phase, mobile-phase]
 - id: retention-factor
   term:
     en: retention factor
+    vi: hệ số lưu giữ
   forms:
     en: [retention factors]
   home: F2/09-following-a-reaction/02-a-number-for-a-spot
@@ -637,6 +649,7 @@
 - id: thin-layer-chromatography
   term:
     en: thin-layer chromatography
+    vi: sắc kí lớp mỏng
   home: F2/09-following-a-reaction/03-a-plate-of-silica
   prerequisites: [chromatography, retention-factor]
 
@@ -1201,6 +1214,7 @@
 - id: pyrophoric-substance
   term:
     en: pyrophoric substance
+    vi: chất tự cháy
   forms:
     en: [pyrophoric substances]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
@@ -1208,6 +1222,7 @@
 - id: inert-atmosphere
   term:
     en: inert atmosphere
+    vi: môi trường khí trơ
   forms:
     en: [inert atmospheres]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
@@ -1215,6 +1230,7 @@
 - id: cold-trap
   term:
     en: cold trap
+    vi: bẫy lạnh
   forms:
     en: [cold traps]
   home: F2/11-keeping-air-out/02-a-line-with-two-taps
@@ -1222,6 +1238,7 @@
 - id: hazardous-waste
   term:
     en: hazardous waste
+    vi: chất thải nguy hại
   forms:
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
@@ -1229,6 +1246,7 @@
 - id: incompatible-substances
   term:
     en: incompatible substances
+    vi: các chất kị nhau
   forms:
     en: [incompatible, incompatible liquids]
   home: F2/13-waste-and-storage/03-the-right-bottle
@@ -1236,11 +1254,13 @@
 - id: secondary-containment
   term:
     en: secondary containment
+    vi: vật chứa thứ hai
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
 - id: peroxide-former
   term:
     en: peroxide former
+    vi: chất tạo peroxide
   forms:
     en: [peroxide former, peroxide formers]
   home: F2/13-waste-and-storage/04-who-stands-beside-whom
@@ -1438,6 +1458,7 @@
 - id: pseudorandom-number
   term:
     en: pseudorandom number
+    vi: số giả ngẫu nhiên
   forms:
     en: [pseudorandom numbers]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1445,6 +1466,7 @@
 - id: random-seed
   term:
     en: seed
+    vi: hạt giống
   forms:
     en: [seeds]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1452,6 +1474,7 @@
 - id: monte-carlo-method
   term:
     en: Monte Carlo method
+    vi: phương pháp Monte Carlo
   forms:
     en: [Monte Carlo methods]
   home: F5/10-random-molecules/02-thirty-copies
@@ -1459,6 +1482,7 @@
 - id: metropolis-rule
   term:
     en: Metropolis rule
+    vi: quy tắc Metropolis
   home: F5/10-random-molecules/05-up-and-down-two-levels
   prerequisites: [monte-carlo-method]
 - id: adjacency-list
@@ -1480,6 +1504,7 @@
 - id: application-programming-interface
   term:
     en: application programming interface
+    vi: giao diện lập trình ứng dụng
   forms:
     en: [application programming interfaces]
   home: F5/12-databases/02-ask-a-small-server
@@ -1526,19 +1551,19 @@
   term:
     en: alchemy
     vi: giả kim thuật
-  home: F6/02-alchemies
+  home: F6/02-alchemies/01-what-did-they-do-all-day
   prerequisites: []
 - id: transmutation
   term:
     en: transmutation
   forms:
     en: [transmutations]
-  home: F6/02-alchemies
+  home: F6/02-alchemies/02-is-it-gold
   prerequisites: [alchemy]
 - id: pseudepigraphy
   term:
     en: pseudepigraphy
-  home: F6/02-alchemies
+  home: F6/02-alchemies/03-one-name-many-hands
   prerequisites: []
 - id: primary-source
   term:
@@ -1639,7 +1664,7 @@
     vi: thuốc nhuộm tổng hợp
   forms:
     en: [synthetic dyes]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/01-black-tar-violet-silk
   prerequisites: []
 - id: mordant
   term:
@@ -1647,14 +1672,14 @@
     vi: chất cầm màu
   forms:
     en: [mordants]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/02-what-the-dyers-knew
   prerequisites: []
 - id: research-laboratory
   term:
     en: research laboratory of a firm
   forms:
     en: [research laboratories of firms]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/04-a-laboratory-as-a-machine
   prerequisites: []
 - id: fractional-crystallisation
   term:
@@ -1728,7 +1753,7 @@
     vi: nhóm điểm
   forms:
     en: [point groups]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-operation]
 - id: principal-axis
   term:
@@ -1736,7 +1761,7 @@
     vi: trục chính
   forms:
     en: [principal axes]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-element]
 - id: piezoelectricity
   term:
@@ -1750,7 +1775,7 @@
     vi: nhóm (toán học)
   forms:
     en: [mathematical groups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/02-what-makes-a-group
   prerequisites: [symmetry-operation]
 - id: class-of-moves
   term:
@@ -1758,7 +1783,7 @@
     vi: lớp các phép đối xứng
   forms:
     en: [classes of moves]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/05-the-same-from-another-side
   prerequisites: [mathematical-group]
 - id: subgroup
   term:
@@ -1766,7 +1791,7 @@
     vi: nhóm con
   forms:
     en: [subgroups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/04-groups-in-a-group
   prerequisites: [mathematical-group]
 - id: matrix-representation
   term:
@@ -1774,7 +1799,7 @@
     vi: biểu diễn ma trận
   forms:
     en: [matrix representations]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/02-they-multiply-as-the-moves
   prerequisites: [mathematical-group]
 - id: character-of-a-move
   term:
@@ -1782,7 +1807,7 @@
     vi: đặc biểu
   forms:
     en: [characters of the moves]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/04-the-sum-of-the-diagonal
   prerequisites: [matrix-representation]
 - id: irreducible-representation
   term:

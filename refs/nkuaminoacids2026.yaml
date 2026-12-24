@@ -1,0 +1,11 @@
+key: nkuaminoacids2026
+type: web
+title: "The proteinogenic amino acids"
+publisher: Northern Kentucky University
+year: 2026
+url: https://websites.nku.edu/~russellk/courses/che311/aminoacids.htm
+accessed: 2026-12-24
+open: true
+note: "A second table of the pKa values of the free amino acids, with the isoelectric points."
+uses:
+  B1/03: "A second set of pKa values."
