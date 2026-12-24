@@ -61,7 +61,7 @@ But the promise of The Hague is of 1899, and it stood between Germany and France
 
 ## The question that is left {#sec:brd-question-left}
 
-This chapter does not end with a mark for Fritz Haber. In 1919 he learned that he would get the Nobel Prize of 1918, for the synthesis of ammonia. The speaker in Stockholm called it a way of "the greatest benefit to mankind" [@nobel1918]. Chemists in the countries that had been attacked did not all agree. In 1933 the race laws of the new German government forced nearly all the people of his institute out of their posts. Haber did not agree to it, and he resigned. He died in Basel in January 1934 [@nobelhaber1918].
+This chapter does not end with a mark for Fritz Haber. In 1919 he learned that he would get the Nobel Prize of 1918, for the synthesis of ammonia. The speaker in Stockholm called it a way of "the greatest benefit to mankind" [@nobelhaberspeech1918]. Chemists in the countries that had been attacked did not all agree. In 1933 the race laws of the new German government forced nearly all the people of his institute out of their posts. Haber did not agree to it, and he resigned. He died in Basel in January 1934 [@nobel1918].
 
 You can hold all of it in your head at once. The process feeds people today who would not be alive without it. The man who found the way to it also proposed the attack at Ypres. Neither of the two sentences takes anything from the other. What you *can* take along is a set of questions, and they work for any year. What exactly was decided? By whom, and on which day? What could this person know? Who said no, and what did it cost?
 
