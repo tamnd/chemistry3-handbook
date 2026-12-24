@@ -9,7 +9,7 @@ You have now met two dozen reactions of the C=O group and of its neighbours. In 
 @fig:mic-sheet-empty shows the sheet. Each place has a start, a partner and a product. The word is missing. Have a look at place 5 before you go on. Can you say its word?
 
 ::: figure fig:mic-sheet-empty {fig=o2-08-sheet-empty width=1}
-The big sheet. The letter R stands for a group of carbon atoms and M for a metal. The box at the end of each line waits for a word.
+The big sheet. The letter R stands for a group of carbon atoms, M for a metal, X for a halogen and Ph for a ring of benzene. Water and other small products are not written. The box at the end of each line waits for a word.
 :::
 
 There are four letters, and you know them since Chapter 1 (@sec:mov-naming).
