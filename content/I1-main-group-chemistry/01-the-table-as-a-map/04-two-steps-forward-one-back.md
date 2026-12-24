@@ -92,7 +92,7 @@ From the heats of formation and entropies of the ions one gets the standard pote
 | I | 5 | 1.59 |
 
 The higher the number, the more strongly the ion takes electrons. The way down does not go up evenly, and it does not go down. It has a peak in the middle. Compare the ion of bromine with that of chlorine. The difference is 0.51 V for two electrons, so
-$$ \Delta G = -2 \times 96.485 \times 0.51 = \qty{-98}{kJ/mol}. $$
+$$ \Delta G = -2 \times \qty{96.485}{} \times \qty{0.51}{} = \qty{-98}{kJ/mol}. $$
 This is how much more it costs to bring bromine up to +7. An agent that is strong enough for chlorine can be far too weak here.
 :::
 

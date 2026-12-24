@@ -1,0 +1,11 @@
+title: Vụ án liên kết biết hát
+budget: 44
+concepts: [infrared-spectrum, wavenumber, force-constant, fingerprint-region, chromophore]
+figures: [a2-05-opening-choir, a2-05-three-spectra, a2-05-look-here-first, a2-05-field-bonds, a2-05-mass-against-note, a2-05-spring-slider, a2-05-stretch-and-bend, a2-05-dipole-must-change, a2-05-how-light-is-lost, a2-05-check-higher-lower, a2-05-map-of-four-zones, a2-05-zone-window, a2-05-check-zones, a2-05-three-views-carbonyl, a2-05-softer-by-resonance, a2-05-stiffer-by-oxygen, a2-05-ring-strain, a2-05-carbonyl-ruler, a2-05-check-carbonyl, a2-05-crowd-of-oh, a2-05-dilute-slider, a2-05-nh-two-teeth, a2-05-empty-place, a2-05-silent-triple, a2-05-forest-compared, a2-05-check-absence, a2-05-uv-what-it-sees, a2-05-uv-row-length, a2-05-uv-two-curves, a2-05-lab-rubber-setup, a2-05-lab-window-setup, a2-05-seven-carbonyls, a2-05-lab-supervised-crystal, a2-05-error-bond-breaks, a2-05-summary-reading-order, a2-05-problem-old-oil, a2-05-problem-four-isomers]
+sims: []
+data: [A2/chemotion-ir, A2/liquid-films]
+sources: [chemotionir2026, christensen2008, clp2026, conjugated2019, connor2019, cullipher2015, huberherzberg2026, libarkin2011, libretextsirtable2026, mcmurry2023i, myers2018, nistco2vib2026, nistcovib2026, nistheavywatervib2026, nistn2vib2026, nistwatervib2026, omlccarotene2026, poisoncontrol2026, poisoncontrolbattery2026, wikipediaacetonedata2026, wikipediacoblentz2026, wikipediagermicidal2026, wikipediainfrared2026, wikipediainfraredspectroscopy2026, wikipediairtable2026, wikipediakidneybean2026, wikipediarancidification2026, wikipediasilverblaze2026, wikipediaultraviolet2026]
+source: content/A2-structure-determination-by-spectroscopy/05-singing-bond/chapter.yaml
+source_hash: 7152710a
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,34 @@
+code: I1
+title: Hoá học các nguyên tố nhóm chính
+description: >-
+  Vì sao muối ăn là NaCl mà không bao giờ là NaCl2? Vì sao carbon với oxygen cho một chất khí, còn silicon thì cho một tảng đá? Vì sao suốt sáu mươi năm ai cũng tin rằng xenon chẳng làm gì cả? Chừng bốn mươi nguyên tố của tập này xây nên biển, đất đá, không khí, xương của bạn và tấm kính cửa sổ nhà bạn. Bạn không học chúng như học một danh sách. Bạn học ba công cụ, một tấm bản đồ của bảng tuần hoàn, một cái thang năng lượng và một đồ thị các số oxi hoá, rồi mang chúng đi qua bảng, lần lượt từng họ. Đến cuối, bạn nhìn một công thức mà bạn chưa thấy bao giờ, và dựa vào số liệu, bạn nói được một chất như thế có thể tồn tại hay không.
+slug: main-group-chemistry
+level: undergraduate
+year: 2
+budget: 751
+prerequisites: [P2]
+math3: []
+phys3: []
+cas: [78]
+units: SI
+lean_lib: I1
+status: draft
+chapters:
+  - 01-the-table-as-a-map
+  - 02-why-salts-have-their-formulas
+  - 03-redox-maps-of-an-element
+  - 04-hydrogen
+  - 05-the-alkali-metals
+  - 06-the-alkaline-earths
+  - 07-boron-and-aluminium
+  - 08-carbon-to-lead
+  - 09-nitrogen-and-phosphorus
+  - 10-oxygen-and-sulfur
+  - 11-the-halogens
+  - 12-the-noble-gases
+  - 13-mercury-and-the-inert-pair
+  - 14-elements-in-the-world
+source: content/I1-main-group-chemistry/volume.yaml
+source_hash: 6bbfacc3
+translator: agent:vi-2026-12
+reviewed_by: ""
