@@ -8,3 +8,5 @@ url: https://github.com/phreeqc-dev/phreeqc3
 accessed: 2026-12-24
 open: true
 note: "Constants of complexes in water at an ionic strength of 0, in a text file. Read for ethane-1,2-diamine on six metals and for EDTA on ten. The program is a work of the government of the United States and in the public domain. Some of its values differ from those of NIST, so a chapter names which table it uses."
+uses:
+  I2/09: "The constants and the heats of the halides, of ammonia and of acetate, and of the oxides and sulfides."
