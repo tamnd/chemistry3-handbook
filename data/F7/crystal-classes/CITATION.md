@@ -1,6 +1,8 @@
 # Citation
 
-The 32 crystal classes, counted by a program of Chemistry 3.0. No table was copied and nothing was downloaded. Everybody can make the same file with `fetch.py`.
+The 32 crystal classes, counted by a program of Chemistry 3.0. No table was copied and nothing was downloaded. Everybody can make the same file with `fetch.py`. Cite the set as "crystal classes, Chemistry 3.0, data set crystal-classes".
+
+A list to compare with stands at <https://en.wikipedia.org/wiki/Crystallographic_point_group>, opened on 24 December 2026. A program compared the 32 rows: name, crystal name and number of moves are the same in all of them.
 
 ## File
 
@@ -26,5 +28,5 @@ For the column `direction` it takes the mean of the traces of all moves. For the
 ## Uncertainty
 
 - Nothing here is measured. All numbers are whole numbers, and the program stops if one is not.
-- The names were typed by us, each with moves that make the group. The program stops if a name has no kind or a kind has no name. It does not notice if two names are exchanged.
+- The names were typed by us, each with moves that make the group. The program stops if a name has no kind or a kind has no name. It does not notice if two names are exchanged. The comparison with the list was made for this, and it found no exchange.
 - The table says which classes *allow* a voltage. It says nothing about its size.
