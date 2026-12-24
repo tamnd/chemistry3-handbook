@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-09-count-to-derivative from figs/P7/p7-09-count-to-derivative.py, function path; fig:way-count-to-derivative -->
-<metadata id="m3-figure">{"name": "p7-09-count-to-derivative", "source": "figs/P7/p7-09-count-to-derivative.py", "function": "path", "labels": ["fig:way-count-to-derivative"], "sha256": "2e139f38432b31133ee6faffddb00c17d9ddd2adf31f98fdf638bf17fcaf6907", "kind": "drawing", "alt": "A map with two ways. Above: count at one border, half of the left box minus half of the right box; it leads to the first law, the stream is minus D times the slope. Below: count at two borders, in minus out; it leads to the second law, the change with time is D times the bend. An arrow goes from the first law to the second."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-count-to-derivative", "source": "figs/P7/p7-09-count-to-derivative.py", "function": "path", "labels": ["fig:way-count-to-derivative"], "sha256": "71ddd3ebc698e57701181336d2e57d40b0960f585bc98add90a727d6220c0e7b", "kind": "drawing", "alt": "A map with two ways. Above: count at one border, half of the left box minus half of the right box; it leads to the first law, the stream is minus D times the slope. Below: count at two borders, in minus out; it leads to the second law, the change with time is D times the bend. An arrow goes from the first law to the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

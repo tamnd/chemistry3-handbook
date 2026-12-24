@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p7-09-small-disc-stands-still from figs/P7/p7-09-small-disc-stands-still.py, function small; fig:way-small-disc-stands-still -->
-<metadata id="m3-figure">{"name": "p7-09-small-disc-stands-still", "source": "figs/P7/p7-09-small-disc-stands-still.py", "function": "small", "labels": ["fig:way-small-disc-stands-still"], "sha256": "44e472441451da262a7dfdffc1d78ee8fec7034befd334b386053565d95ccd21", "kind": "graph", "alt": "The current density against the time from 0.001 to 1000 seconds, both axes with powers of ten. Both discs begin on the same falling line. The large disc follows it down to 0.02 milliamperes for each square centimetre. The tiny disc leaves it near a hundredth of a second and stays at 1.7."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-small-disc-stands-still", "source": "figs/P7/p7-09-small-disc-stands-still.py", "function": "small", "labels": ["fig:way-small-disc-stands-still"], "sha256": "52fbcd0185485735036dfe5c0f8c606e7c3756ff7d05caaba8f1c8029597221c", "kind": "graph", "alt": "The current density against the time from 0.001 to 1000 seconds, both axes with powers of ten. The large disc follows a dashed falling line for about a second and is at 0.02 milliamperes for each square centimetre at the end. The tiny disc leaves the line near a hundredth of a second and stays at 1.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

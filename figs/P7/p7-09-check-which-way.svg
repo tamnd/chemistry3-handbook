@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p7-09-check-which-way from figs/P7/p7-09-check-which-way.py, function which; fig:way-check-which-way -->
-<metadata id="m3-figure">{"name": "p7-09-check-which-way", "source": "figs/P7/p7-09-check-which-way.py", "function": "which", "labels": ["fig:way-check-which-way"], "sha256": "863c23323feeb0bb3831ca7ad440ae32b7fc65d4ee37b181039a004406d85b98", "kind": "drawing", "alt": "A table with five rows and an empty last column named way. 1: a partner without charge, liquid at rest. 2: silver ions, thin silver nitrate, no other salt, at rest. 3: the same with 0.1 moles per litre of potassium nitrate. 4: a partner without charge, stirred, 1 centimetre from the metal. 5: the same glass, 1 micrometre from the metal."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-check-which-way", "source": "figs/P7/p7-09-check-which-way.py", "function": "which", "labels": ["fig:way-check-which-way"], "sha256": "6e8094a8b83722d2f524d8e3e32674e58b9c8d53ce29e7385360c2802145a4a9", "kind": "drawing", "alt": "A table with five rows and an empty last column named way. 1: a partner without charge, liquid at rest. 2: silver ions, thin silver nitrate, no other salt, at rest. 3: the same with 0.1 moles per litre of potassium nitrate. 4: a partner without charge, stirred, 1 centimetre from the metal. 5: the same glass, 1 micrometre from the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

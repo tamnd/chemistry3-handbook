@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-09-curve-says-fill-or-empty from figs/P7/p7-09-curve-says-fill-or-empty.py, function fills; fig:way-curve-says-fill-or-empty -->
-<metadata id="m3-figure">{"name": "p7-09-curve-says-fill-or-empty", "source": "figs/P7/p7-09-curve-says-fill-or-empty.py", "function": "fills", "labels": ["fig:way-curve-says-fill-or-empty"], "sha256": "da75a6c4ffc3406021f26d4226607bb9d0964d04447346ec1fecf6252a91b673", "kind": "graph", "alt": "A curve of the concentration along the liquid. First a hump, with an arrow down: it empties. Then a straight piece that falls, without an arrow: it stays. Then a hollow, with an arrow up: it fills."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-curve-says-fill-or-empty", "source": "figs/P7/p7-09-curve-says-fill-or-empty.py", "function": "fills", "labels": ["fig:way-curve-says-fill-or-empty"], "sha256": "91525efb3e4fdf94bc2bb5715882f61097d1e88367acabdb0150814b81e79a10", "kind": "graph", "alt": "A curve of the concentration along the liquid. First a hump, with an arrow down: it empties. Then a straight piece that falls, without an arrow: it stays. Then a hollow, with an arrow up: it fills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

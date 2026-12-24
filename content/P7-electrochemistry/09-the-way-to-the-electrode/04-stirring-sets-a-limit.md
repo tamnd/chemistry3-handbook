@@ -92,7 +92,7 @@ Our partner meets a disc in water at 25 °C with $\nu_\mathrm{k} = \qty{0.89e-6}
 | 2500 | 0.778 | 8.7 |
 :::
 
-In still water the layer had 14 µm after a tenth of a second. A motor holds it at that moment for as long as it runs. @fig:way-opening-stir-and-jump is explained: after 20 s of rest the layer was 0.21 mm, the disc cut it down to 14 µm, and the current grew by a factor of 14.
+In still water the layer had 14 µm after a tenth of a second. A motor holds it at that moment for as long as it runs. @fig:way-opening-stir-and-jump is explained: after 20 s of rest the layer was 0.21 mm, the disc cut it down to 14 µm, and the current grew by a factor of about 14.
 
 ::: figure fig:way-spin-the-disc {fig=p7-09-spin-the-disc width=1 interactive=p7-spin-the-disc}
 The still layer and the limit of the current for one speed. In the moving picture you change the speed of the disc. Its second slider makes the crossing slow; you will want it in @sec:way-two-in-a-row.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-09-three-ways from figs/P7/p7-09-three-ways.py, function ways; fig:way-three-ways -->
-<metadata id="m3-figure">{"name": "p7-09-three-ways", "source": "figs/P7/p7-09-three-ways.py", "function": "ways", "labels": ["fig:way-three-ways"], "sha256": "85bf85e7b516a4b4e8d96fb5a58eb8be7434dde0064801b87b7cefba52797d66", "kind": "drawing", "alt": "Three pictures side by side. The first: a metal plate stands in a glass of liquid. The second: a metal at the left, and dots in the liquid beside it. Close to the metal there are few dots, far away many. An arrow to the left stands for the partner that comes. The third: a curve of the concentration begins at zero at the metal, rises and ends flat at the value c star."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-three-ways", "source": "figs/P7/p7-09-three-ways.py", "function": "ways", "labels": ["fig:way-three-ways"], "sha256": "a0956344442d9990953e69e60bc984cb376541a7a16c6835b7d82fefb2c0445c", "kind": "drawing", "alt": "Three pictures side by side. The first: a metal plate stands in a glass of liquid. The second: a metal at the left, and dots in the liquid beside it. Close to the metal there are few dots, far away many. An arrow to the left stands for the partner that comes. The third: a curve of the concentration begins at zero at the metal, rises and ends flat at the value c star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p7-09-walk-the-row from figs/P7/p7-09-walk-the-row.py, function row; fig:way-walk-the-row -->
-<metadata id="m3-figure">{"name": "p7-09-walk-the-row", "source": "figs/P7/p7-09-walk-the-row.py", "function": "row", "labels": ["fig:way-walk-the-row"], "sha256": "85bc98ddba0d90d53c9193d80f2f8dd81b9ad35218f83e918686b011d30e587b", "kind": "graph", "alt": "Four pictures with a metal at the left and fourteen columns beside it. After 0 steps all columns are full. After 1 step the first one is half full. After 4 steps the first four are lower than full: 0.38, 0.63, 0.88 and 0.94. After 16 steps the first column holds 0.20, and about nine are visibly lower."}</metadata>
+<metadata id="m3-figure">{"name": "p7-09-walk-the-row", "source": "figs/P7/p7-09-walk-the-row.py", "function": "row", "labels": ["fig:way-walk-the-row"], "sha256": "78b12dc29cd09464ab0c746d23e946fe30ec2ce85de1839140efb7030abd4300", "kind": "graph", "alt": "Four pictures with a metal at the left and fourteen columns beside it. After 0 steps all columns are full. After 1 step the first one is half full. After 4 steps the first four are lower than full: 0.38, 0.63, 0.88 and 0.94. After 16 steps the first column holds 0.20, and about nine are visibly lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
