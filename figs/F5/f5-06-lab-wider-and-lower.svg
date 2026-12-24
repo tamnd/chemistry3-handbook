@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure f5-06-lab-wider-and-lower from figs/F5/f5-06-lab.py, function lab_wider; fig:pks-lab-wider -->
-<metadata id="m3-figure">{"name": "f5-06-lab-wider-and-lower", "source": "figs/F5/f5-06-lab.py", "function": "lab_wider", "labels": ["fig:pks-lab-wider"], "sha256": "87ee1c18eab8c6e577856ce760fa482b28eada825c690b80cc26f5d5a5cc8e23", "kind": "graph", "alt": "Three bumps with the widths 2.4, 3.6 and 7.2 centimetres and the heights 120, 53.3 and 13.3. Above each the round drop that belongs to it, larger and paler each time. The areas of the row are 307, 204 and 102."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-lab-wider-and-lower", "source": "figs/F5/f5-06-lab.py", "function": "lab_wider", "labels": ["fig:pks-lab-wider"], "sha256": "31b127996b41a1cd8a3c41cf98391de3d104a2173afad17d8feae5d50074defd", "kind": "graph", "alt": "Three bumps with the widths 2.4, 3.6 and 7.2 centimetres and the heights 120, 53.3 and 13.3. Above each the round drop that belongs to it, larger and paler each time. The areas of the row are 307, 204 and 102."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

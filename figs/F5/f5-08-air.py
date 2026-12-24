@@ -172,7 +172,7 @@ def which_step(c):
 
 
 @figure("f5-08-model-knows-only-its-list", size=(FULL, 2.0), kind="drawing",
-        alt="A sheet with lines of a list. Two lines are written. Between them is an empty dashed place. An arrow leads from it to the words: the program does not miss it.")
+        alt="A sheet with lines of a list. Three lines are written. Between the second and the third is an empty place with a dashed edge, for a step that nobody wrote. An arrow leads from it to three sentences: the atoms still balance, the curves are still smooth, the program misses nothing.")
 def only_list(c):
     page(c, FULL, 2.0)
     card(c, 0.3, 0.4, 7.4, 4.7, color="muted", fill="#F6F4EE")

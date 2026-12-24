@@ -1,0 +1,62 @@
+# F7, chapter 8. A mixture of the two stretches of ammonia in the row E. The still picture is figs/F7/f7-08-pair-that-mixes.py.
+# The checks: cosine and sine of the mixing angle, and the part of the arrows along each bond.
+uses: space
+inputs:
+  - key: mix
+    label: {en: "Mixing angle, degrees", vi: "Góc trộn, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 120
+readout:
+  - key: first
+    label: {en: "Amount of the first pattern", vi: "Phần của kiểu thứ nhất"}
+    digits: 2
+  - key: second
+    label: {en: "Amount of the second pattern", vi: "Phần của kiểu thứ hai"}
+    digits: 2
+  - key: one
+    label: {en: "Pull on bond 1", vi: "Độ kéo ở liên kết 1"}
+    digits: 2
+  - key: two
+    label: {en: "Pull on bond 2", vi: "Độ kéo ở liên kết 2"}
+    digits: 2
+  - key: three
+    label: {en: "Pull on bond 3", vi: "Độ kéo ở liên kết 3"}
+    digits: 2
+say:
+  first:
+    en: "The first pattern. Bond 1 does the most, and the two others do half as much the other way."
+    vi: "Kiểu thứ nhất. Liên kết 1 làm nhiều nhất, hai liên kết kia làm một nửa và ngược chiều."
+  turned:
+    en: "This is the first pattern again, turned by a third of a turn or by two. It is a mixture of the two, and it has the same frequency."
+    vi: "Đây lại là kiểu thứ nhất, quay đi một phần ba vòng hay hai phần ba vòng. Nó là một hỗn hợp của hai kiểu, và có cùng tần số."
+  second:
+    en: "The second pattern. Bond 1 rests, and the two others go against each other."
+    vi: "Kiểu thứ hai. Liên kết 1 nghỉ, hai liên kết kia đi ngược nhau."
+  mixed:
+    en: "A mixture. The three pulls always add up to zero. Each mixture shakes at the same frequency, so the two patterns share one place."
+    vi: "Một hỗn hợp. Ba độ kéo luôn có tổng bằng không. Mọi hỗn hợp dao động với cùng tần số, nên hai kiểu ở chung một chỗ."
+checks:
+  - in: {mix: 0}
+    out: {first: 1, second: 0, one: 1.094359889119, two: -0.547177004503, three: -0.547177004503, say: first}
+  - in: {mix: 30}
+    out: {first: 0.866025403784, second: 0.5, one: 0.94774346486, two: 1.2827219e-05, three: -0.947751199752, say: mixed}
+  - in: {mix: 45}
+    out: {first: 0.707106781187, second: 0.707106781187, one: 0.773829298655, two: 0.283257800042, three: -1.05708294083, say: mixed}
+  - in: {mix: 90}
+    out: {first: 0, second: 1, one: 0, two: 0.947764026971, three: -0.947764026971, say: second}
+  - in: {mix: 120}
+    out: {first: -0.5, second: 0.866025403784, one: -0.54717994456, two: 1.094376226402, three: -0.547199221898, say: turned}
+  - in: {mix: 180}
+    out: {first: -1, second: 0, one: -1.094359889119, two: 0.547177004503, three: 0.547177004503, say: mixed}
+  - in: {mix: 210}
+    out: {first: -0.866025403784, second: -0.5, one: -0.94774346486, two: -1.2827219e-05, three: 0.947751199752, say: mixed}
+  - in: {mix: 240}
+    out: {first: -0.5, second: -0.866025403784, one: -0.54717994456, two: -0.547199221898, three: 1.094376226402, say: turned}
+  - in: {mix: 270}
+    out: {first: 0, second: -1, one: 0, two: -0.947764026971, three: 0.947764026971, say: mixed}
+  - in: {mix: 300}
+    out: {first: 0.5, second: -0.866025403784, one: 0.54717994456, two: -1.094376226402, three: 0.547199221898, say: mixed}
+  - in: {mix: 360}
+    out: {first: 1, second: 0, one: 1.094359889119, two: -0.547177004503, three: -0.547177004503, say: first}

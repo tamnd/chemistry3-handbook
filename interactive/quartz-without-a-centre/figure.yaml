@@ -1,0 +1,63 @@
+# F7, chapter 3. One spiral of the chain Si-O-Si-O in quartz, before and after the inversion, with a dot that climbs over the silicon atoms. The still picture is figs/F7/f7-03-quartz-without-a-centre.py.
+# The places are those of entry 9013321 of the Crystallography Open Database. A step of the stair is a third of 5.405118 angstroms.
+uses: space
+inputs:
+  - key: flip
+    label: {en: "Crystal (0 quartz, 1 after the inversion)", vi: "Tinh thể (0 thạch anh, 1 sau phép nghịch đảo)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: step
+    label: {en: "Climb over silicon atoms", vi: "Leo lên theo các nguyên tử silicon"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: high
+    label: {en: "Height over the lowest silicon atom, Å", vi: "Độ cao so với nguyên tử silicon thấp nhất, Å"}
+    digits: 2
+  - key: by
+    label: {en: "Way around the axis, degrees (plus: against the clock, seen from above)", vi: "Góc đi quanh trục, độ (dương: ngược chiều kim đồng hồ, nhìn từ trên)"}
+    digits: 0
+say:
+  right:
+    en: "Climb, and follow the red ring. This spiral goes up against the clock, like a common screw. Set the view from above to 90° to look down the axis."
+    vi: "Hãy leo lên và nhìn theo vòng đỏ. Đường xoắn này đi lên ngược chiều kim đồng hồ, như một chiếc ốc thường. Đặt góc nhìn từ trên là 90° để nhìn dọc theo trục."
+  left:
+    en: "Climb, and follow the red ring. This spiral goes up with the clock. No turn makes it into the other one."
+    vi: "Hãy leo lên và nhìn theo vòng đỏ. Đường xoắn này đi lên theo chiều kim đồng hồ. Không phép quay nào biến nó thành đường xoắn kia."
+checks:
+  - in: {flip: 0, step: 0, turn: 0, tilt: 0}
+    out: {high: 0, by: 0, say: left}
+  - in: {flip: 0, step: 1, turn: 0, tilt: 0}
+    out: {high: 1.801706, by: -120, say: left}
+  - in: {flip: 0, step: 2, turn: 0, tilt: 0}
+    out: {high: 3.603412, by: -240, say: left}
+  - in: {flip: 0, step: 3, turn: 0, tilt: 0}
+    out: {high: 5.405118, by: -360, say: left}
+  - in: {flip: 0, step: 4, turn: 0, tilt: 0}
+    out: {high: 7.206824, by: -480, say: left}
+  - in: {flip: 1, step: 0, turn: 0, tilt: 0}
+    out: {high: 0, by: 0, say: right}
+  - in: {flip: 1, step: 1, turn: 0, tilt: 0}
+    out: {high: 1.801706, by: 120, say: right}
+  - in: {flip: 1, step: 2, turn: 0, tilt: 0}
+    out: {high: 3.603412, by: 240, say: right}
+  - in: {flip: 1, step: 3, turn: 0, tilt: 0}
+    out: {high: 5.405118, by: 360, say: right}
+  - in: {flip: 1, step: 4, turn: 0, tilt: 0}
+    out: {high: 7.206824, by: 480, say: right}

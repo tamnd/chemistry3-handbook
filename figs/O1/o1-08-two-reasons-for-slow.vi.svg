@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-08-two-reasons-for-slow from figs/O1/o1-08-two-reasons-for-slow.py, function two_reasons; fig:sub-two-reasons -->
-<metadata id="m3-figure">{"name": "o1-08-two-reasons-for-slow", "source": "figs/O1/o1-08-two-reasons-for-slow.py", "function": "two_reasons", "labels": ["fig:sub-two-reasons"], "sha256": "6f71096d2a0b52980e385acb78861c7a792d1408bfdbc9c1a069093d5b1e751c", "kind": "graph", "sidecar": "caaca6388ba4e599b17fe2dc7c2b8df1370214f4b5e9b2bf56fb573de7098b84", "alt": "Left: three points on an axis with powers of ten, for bromomethane 0.0214, bromoethane 0.00171 and 2-bromopropane 0.0000475. Right: three pairs of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13,000 and 313 times."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-two-reasons-for-slow", "source": "figs/O1/o1-08-two-reasons-for-slow.py", "function": "two_reasons", "labels": ["fig:sub-two-reasons"], "sha256": "91d8c12c61b29ceb21e60713f1bbff77bdd7b5d9f77f51f608752c04471dc318", "kind": "graph", "sidecar": "caaca6388ba4e599b17fe2dc7c2b8df1370214f4b5e9b2bf56fb573de7098b84", "alt": "Left: three points on an axis with powers of ten, for bromomethane 0.0214, bromoethane 0.00171 and 2-bromopropane 0.0000475. Right: three pairs of numbers. Bromoethane: hill 4.6 times, meetings 3.4 times. 1-bromo-2-methylpropane: 73 and 7.6 times. 1-bromo-2,2-dimethylpropane: 13,000 and 313 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

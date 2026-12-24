@@ -1,0 +1,12 @@
+key: lynn2012
+type: web
+authors: [Jeffrey W. Lynn]
+title: "Magnetic Neutron Scattering, in: Characterization of Materials"
+publisher: NIST Center for Neutron Research
+year: 2012
+url: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=908109
+accessed: 2026-12-24
+open: true
+note: "The part on the magnetic form factor of potassium hexachloridoiridate(IV), after J. W. Lynn, G. Shirane and M. Blume, Physical Review Letters 37, 1976, page 154, which we did not open."
+uses:
+  I2/08: "Neutrons see a part of the magnet of iridium(IV) on two of the six chlorides."
