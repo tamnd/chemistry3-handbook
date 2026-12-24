@@ -22,7 +22,7 @@ Bên trái, tờ giấy của ethane, mỗi mối nối trong bảy mối nối 
 
 ::: lab lab:bor-twelve-beans (Mười hai electron có giữ nổi tám nguyên tử?) {kind=home kit=kitchen adult=true materials="dry-beans 10 g, paper 2 pieces"}
 
-Bạn cần 14 hạt đậu khô, một cái cốc có nắp, 2 tờ giấy, một cây bút chì và cái kéo. Đừng lấy đậu thận đỏ, vì hạt sống của nó có độc. Bài này mất chừng 30 phút.
+Bạn cần 14 hạt đậu khô, một cái cốc có nắp, 2 tờ giấy, một cây bút chì và cái kéo. Đừng lấy đậu thận (đậu tây), dù đỏ hay trắng, vì hạt sống có độc. Bài này mất chừng 30 phút.
 
 ::: safety
 
