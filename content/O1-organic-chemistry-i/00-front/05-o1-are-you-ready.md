@@ -28,6 +28,4 @@ Twelve questions, about twenty minutes, one sheet of paper. The first eight come
 11. Which end of a bond between carbon and chlorine is poor in electrons, and why? (@sec:bon-tug and @sec:one-number-for-pull)
 12. What angle do the bonds make in methane, $\ce{CH4}$, and in carbon dioxide, $\ce{CO2}$? (@sec:groups-that-keep-away)
 
-**Your score.** With ten or more, turn to Chapter 1. With six to nine, read the places that your wrong answers name, and then start. That is an evening or two. With fewer, begin with volume F4: it is short, it has many drawings, and this volume leans on it on every page.
-
-If only question 4 went wrong, start all the same. Counting chains is a sport, and Chapter 1 plays it again.
+**Your score.** With ten or more, turn to Chapter 1. With six to nine, read the places that your wrong answers name, and then start. With fewer, begin with volume F4: it is short, it has many drawings, and this volume leans on it on every page. A wrong answer to question 4 does not count, because Chapter 1 counts chains again.
