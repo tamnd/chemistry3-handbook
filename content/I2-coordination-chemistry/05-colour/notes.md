@@ -36,8 +36,9 @@ The salts of this chapter are photographs, spectra and numbers. You need none of
 | --- | --- |
 | titanium(III) chloride, the salt of the photograph | can catch fire by itself in air (H250); toxic if swallowed (H301); severe burns of the skin and damage to the eyes (H314, H318); may cause an allergy of the skin (H317); fatal if breathed in (H330); may irritate the airways (H335) [@pubchem2026] |
 | cobalt(II) chloride | harmful if swallowed (H302); serious damage to the eyes (H318); may cause an allergy of the skin (H317); dust may cause allergy, asthma or trouble with breathing (H334); may cause cancer (H350); may damage fertility or the unborn child (H360); toxic to life in water, with effects that last long (H410) [@pubchem2026]; cobalt compounds that release cobalt ions in the body are listed as reasonably anticipated to be human carcinogens [@ntpcobalt2021] |
-| chromate and permanganate | here they are numbers and a computed square; we did not look up their labels for this chapter, and chromates belong in no kitchen and no school bag |
-| complexes with cyanide | poisonous; here they are gaps in a table, and this book tells nothing else about them |
+| potassium chromate | may irritate the skin and the eyes (H315, H319); may cause an allergy of the skin (H317); may cause genetic defects (H340) and cancer (H350); some of the labels add toxic if swallowed (H301) and fatal if breathed in (H330) [@pubchem2026]; here it is numbers and a computed square, and it belongs in no kitchen and no school bag |
+| permanganate | here it is a number; we did not look up its label for this chapter |
+| cyanide, the ligand | cyanide salts are fast poisons, and only trained people with a rescue plan work with them; here cyanide is a name beside a gap in a table, and this book tells nothing else about it |
 | ruby, emerald, spinel, chrysoberyl | stones; look at them and leave them whole, because the dust of any stone is bad for the lungs |
 
 ## Credits for the pictures and the data {#sec:hue-credits}

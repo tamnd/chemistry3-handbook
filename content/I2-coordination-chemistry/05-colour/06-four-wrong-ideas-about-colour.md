@@ -11,7 +11,7 @@ We looked for studies that asked learners about the colours of complexes. We sea
 One glass and two explanations. The left one gives the solution the colour that it takes. Right: green ends in the glass, and what comes out looks purple.
 :::
 
-It sounds right because the word "has" is hiding in it: the solution *has* taken the purple, so it has purple. But light that has been taken is gone. It is heat now. Your eye gets what the solution did *not* want. The lab shows it in a minute: water that looks blue makes the red square of a phone dark, and not the blue one (@lab:hue-water-before-screen).
+It sounds right because the word "has" is hiding in it: the solution *has* taken the purple, so it has purple. But light that has been taken is gone. In a solution like this it is heat now. Your eye gets what the solution did *not* take. The lab shows it in a minute: water that looks blue makes the red square of a phone dark, and not the blue one (@lab:hue-water-before-screen).
 :::
 
 ::: misconception mis:hue-strong-field-deep-colour (A strong field gives a strong colour)

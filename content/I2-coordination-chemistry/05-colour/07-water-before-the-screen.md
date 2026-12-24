@@ -30,9 +30,11 @@ How the things stand. The phone stands behind the tray and has no cable. The gla
 - **Wear:** safety glasses while you open the little bottle, drop and stir.
 - **Eyes:** the brightness of the phone is in the middle. You look at the screen and never through the glass at the sun or at a strong lamp.
 - **Food colour stains skin and cloth.** Put on old clothes and lay a cloth under the tray. If a drop falls, wipe it up at once.
-- **A small child beside you:** the little bottle stays closed and out of its reach.
+- **If a drop gets into an eye:** rinse at once with much running water, and take out contact lenses. Somebody else calls the poison centre or the emergency number while you rinse, and you do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call [@poisoncontrol2026].
+- **No child under six and no pet is in the room.** A glass of blue water looks like a drink, and a small child cannot read the label. So the glass and the little bottle stay out of the reach of small children, and you empty the glass before you leave the table.
+- **If the glass breaks:** an adult picks up the pieces, with shoes and gloves on. A clear cup of plastic does as well and does not break.
 - **At the end:** the coloured water goes down the sink with water. The glass is emptied and washed.
-- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe or cannot be awakened. Call the poison centre when something was swallowed. Write both numbers here before you start: ______
+- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Call the poison centre when something was swallowed. Write both numbers here before you start: ______
 
 :::
 
@@ -56,7 +58,7 @@ We have not done it, but we can say what should come out if the blue is Brillian
 
 - *The red square* gets dark. Its light is the one that the water takes.
 - *The green square* gets a little darker or stays.
-- *The blue square* stays bright. The blue water has no use for blue light.
+- *The blue square* stays bright. The blue water lets blue light through.
 - *The white square* looks blue or blue-green. Two of its three lights come through.
 
 If your blue square is the darkest, look at the label of the bottle. You may have a mixture of dyes, or the bottle says blue and holds something else. Write down what you *saw*, not what we said.
@@ -67,7 +69,7 @@ And now read your prediction again. Many people write "the blue one, because the
 
 Choose one, and write a prediction for it first.
 
-- Put a second drop of blue in. Which square changes most, and which does not care?
+- Put a second drop of blue in. Which square changes most, and which does not change?
 - Empty and wash the glass. Take yellow food colour in place of the blue. Which square should go dark now?
 - Put one drop of yellow into the blue water. Which squares are left? What colour has the water, and does it fit to the two bites of @sec:hue-green?
 - Make a fifth square, a yellow one. What does it look like through the blue water? Think of the two lights that it is made of.

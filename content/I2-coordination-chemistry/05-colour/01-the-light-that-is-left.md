@@ -2,7 +2,7 @@
 title: The Light That Is Left
 ---
 
-Colour begins with a lamp. That sounds too simple to be said. But a ruby in a dark room is not red, and in the light of a lamp that sends no red it is nearly black. So let us look at the light first and at the stone later.
+Colour begins with a lamp. That sounds too simple to be said. But a ripe tomato in a dark room is not red, and in the light of a lamp that sends no red it is nearly black. So let us look at the light first and at the stones later.
 
 ## What goes in and what comes out {#sec:hue-in-and-out}
 
@@ -12,7 +12,7 @@ White light goes through a coloured solution, in three views. One part of the li
 
 White light is a mixture. A glass prism or a wet lawn in the sun can spread it out, and then you see a rainbow. The colours that we call by names are parts of it, from violet at 400 nm to deep red at 700 nm. (@fig:fla-ruler-of-colours has a ruler for them.) Before it and behind it there is more light, but our eyes do not take it.
 
-Now put something in the way. A packet of light can go through, or it can end there. If it ends, its energy goes into the thing that took it. In a complex an electron goes from the lower shelf to the upper one. Then the packet is gone. It is not turned into another colour, and it does not come out at the side. A moment later the electron comes down again, and in most complexes the energy has become heat: the ligands shake a little more.
+Now put something in the way. A packet of light can go through, or it can end there. If it ends, its energy goes into the thing that took it. In a complex an electron goes from the lower shelf to the upper one. Then the packet is gone. A moment later the electron comes down again, and in most complexes the energy has become heat: the ligands shake a little more. No light of another colour comes out at the side. A few things do send out light of their own. Ruby is one of them, and @sec:hue-windows comes back to it.
 
 So a coloured solution makes no colour. It only takes some light away. What you call its colour is the rest.
 

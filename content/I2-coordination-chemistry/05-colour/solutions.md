@@ -243,10 +243,10 @@ The number is right, and the band is so weak that nobody sees it: each step must
 1. $10^7/14300 = 699$ nm. The number is right. And if a strong band lay there, a blue-green would be left. Both steps are right, and the result is wrong.
 2. $8 - 3 = 5$. As in manganese(II), each electron has an orbital for itself, and all spins are the same. Every step up must turn a spin. The strength is up to 1, so the solution is nearly without colour from these bands.
 3. By @law:hue-which-band. Five is not on its list. The 14,300 were computed from other bands.
-4. A high charge on the metal and electrons of oxygen near by: a charge-transfer band. It has its top in the ultraviolet and a foot that reaches into the violet and blue. Draw a steep slope that ends near 480 nm and nothing after it.
+4. A high charge on the metal and electrons of oxygen near by: a charge-transfer band. It has its top in the ultraviolet and a foot that reaches into the violet and blue. Draw a steep slope that ends near 480 nm and nothing after it. And there is more to it: the ion with six whole water molecules is pale violet. In water it easily loses a proton, and the ions that are left after this are yellow to orange-red [@wikipediairon2026]. With chloride at the iron the solution is yellow too [@wikipediaferricchloride2026]. So the picture of your friend does not show the complex of the 14,300 at all, or not only this one.
 5. For example: "Ask three things before you name a colour: where are *all* the bands, how strong is each, and does a stronger one stand beside it?"
 
-Your friend made one mistake only, but a common one. He took the gap for the spectrum.
+Your friend made two mistakes, and both are common. He took the gap for the spectrum, and he took a solution of an iron salt for one single complex.
 :::
 
 ::: hint exr:hue-emerald-or-glass

@@ -10,7 +10,7 @@ Back to the two stones. We now have all that we need for the first half of the r
 The place of a chromium ion in ruby and in emerald, with six oxygen atoms and some of the ions behind them. The places come from crystal structures of aluminium oxide [@cod1000017] and of beryl with one percent of chromium [@cod1539823]. Nearly all the places that were measured hold aluminium, so the distances are means and not those of chromium. On the screen you can turn both and let more atoms appear.
 :::
 
-Neither stone is a complex in the usual sense. There is no small charged group that could swim away. But the chromium ion does not know that. It sits in a place that belonged to aluminium, and round it stand six oxygen atoms at the corners of an octahedron. In ruby three of them are nearer than the other three. In emerald all six are at one distance.
+Neither stone is a complex in the usual sense. There is no small charged group that could swim away. But for the gap this makes no difference. The chromium ion sits in a place that belonged to aluminium, and round it stand six oxygen atoms at the corners of an octahedron. In ruby three of them are nearer than the other three. In emerald all six are at one distance.
 
 For the chromium ion itself, people have measured the mean distance to oxygen: 196.5 pm in ruby, and 197 to 197.5 pm in emerald, each with an uncertainty of 1 pm [@garcialastra2008]. Remember these two numbers. They will make trouble.
 
@@ -27,7 +27,7 @@ Look at the shapes. They are so alike that you could lay one over the other. The
 ::: example ex:hue-windows-of-ruby (Two windows)
 The hills of the ruby have their tops at 414 and 560 nm. Those of the emerald, for light that swings in the same way, have them at 434 and 605 nm. Which light passes?
 
-*Ruby.* The first window lies between the hills, at 480 nm. It is narrow, and a part of the light is taken there too. After the second hill nearly everything passes from 620 nm on: that is all of the red. The eye gets much red and a little blue.
+*Ruby.* The first window lies between the hills, at 480 nm. It is narrow, and a part of the light is taken there too. After the second hill nearly everything passes from 640 nm on: that is nearly all of the red. The eye gets much red and a little blue.
 
 *Emerald.* The window between the hills is at 510 nm. It is wide and lets most of the light through. The second hill sits in the orange and reaches far into the red. At 650 nm, where ruby lets nearly all light through, emerald still takes a good part. The eye gets green.
 
@@ -37,6 +37,8 @@ The hills of the ruby have their tops at 414 and 560 nm. Those of the emerald, f
 So the first half of the riddle is solved. Both stones have a red window and a green window. In ruby the red one is open, in emerald the green one. A hill that moves by 45 nm closes one and opens the other.
 
 The squares for the ruby look more like raspberry than like the stone in the photograph. We say it before you do. The spectrum belongs to a thin slice of one stone from Thailand, and light goes straight through it once. In a cut stone it runs back and forth between the faces, and takes a longer way. The rule stays: what is left is red with a little blue.
+
+The stone has one more trick, and our slice does not show it. Ruby gives a part of the energy that it took back as light of its own. This light is deep red, at 694 nm, and it adds to the red of the stone [@wikipediaruby2026]. So here something does come out at the side, and a ruby under a blue or green lamp can glow red where a tomato is dark.
 
 ## Turn the gap {#sec:hue-shift}
 
