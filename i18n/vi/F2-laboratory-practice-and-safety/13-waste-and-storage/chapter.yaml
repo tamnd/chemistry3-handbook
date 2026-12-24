@@ -1,0 +1,11 @@
+title: Chất thải và cất giữ
+budget: 46
+concepts: [hazardous-waste, incompatible-substances, secondary-containment, peroxide-former]
+figures: [f2-13-three-beakers-and-a-sink, f2-13-line-before-the-start, f2-13-each-step-has-an-end, f2-13-less-beats-sorted, f2-13-aspirin-waste-table, f2-13-drop-in-ten-bowls, f2-13-dilute-is-not-gone, f2-13-three-views-dilution, f2-13-one-to-hundred-litres, f2-13-where-the-drain-goes, f2-13-may-it-go-down, f2-13-check-which-end, f2-13-five-waste-bottles, f2-13-gas-in-a-closed-bottle, f2-13-ask-before-you-join, f2-13-waste-label, f2-13-full-names-please, f2-13-reused-bottle, f2-13-room-at-the-top, f2-13-waste-bottle-fills, f2-13-closed-but-for-the-pour, f2-13-tray-under-bottles, f2-13-shelf-by-the-alphabet, f2-13-matrix-of-neighbours, f2-13-storage-map, f2-13-low-and-high, f2-13-fridge, f2-13-peroxide-clock, f2-13-two-dates, f2-13-three-signs, f2-13-kitchen-cupboard, f2-13-problem-label, f2-13-problem-week, f2-13-problem-store, f2-13-lab-shelf-map, f2-13-lab-six-cups, f2-13-lab-forty-bottles, f2-13-summary-cradle-to-bin]
+sims: []
+data: [ghs-registry]
+sources: [austin2026peroxides, clp2026, epageneratorfaq2026, epahhw2026, epahierarchy2026, epaldr2026, epapretreatment2011, epaprimer2004, eparcrahistory2026, mitprevention2026, mitstorage2026, mitwaste2026, nioshschool2006, poisoncontrolbattery2026, poisoncontrolcleaning2026, poisoncontrolvinegar2026, pubchempropanoic2026, ucsdfridge2023, ucsdstorage2024, wikipediathermalexpansion2026]
+source: content/F2-laboratory-practice-and-safety/13-waste-and-storage/chapter.yaml
+source_hash: 702e2e06
+translator: agent:vi-2026-12
+reviewed_by: ""

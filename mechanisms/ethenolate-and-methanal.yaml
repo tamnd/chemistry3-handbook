@@ -1,0 +1,14 @@
+# A pair of the oxygen comes down, and the pair of C=C makes a new bond to the carbon atom of methanal (move E of O2).
+# Evidence: the general article on the aldol reaction (en.wikipedia.org/wiki/Aldol_reaction), read.
+id: ethenolate-and-methanal
+name: the enolate of ethanal and methanal
+states:
+  - smiles: "[O-:1][CH:2]=[CH2:3].[H:5][C:4]([H:6])=[O:7]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [0.866, -0.5], 4: [3.2, 0], 5: [2.7, -0.866], 6: [3.7, -0.866], 7: [3.2, 1]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3-4}
+      - {from: 4-7, to: 7}
+    then: "<=>"
+  - smiles: "[O:1]=[CH:2][CH2:3][C:4]([H:5])([H:6])[O-:7]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [0.866, -0.5], 4: [1.732, 0], 5: [1.732, -1], 6: [2.732, 0], 7: [1.732, 1]}

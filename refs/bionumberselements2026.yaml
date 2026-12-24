@@ -1,0 +1,11 @@
+key: bionumberselements2026
+type: web
+title: "Cell Biology by the Numbers: What is the elemental composition of a cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-elemental-composition-of-a-cell/
+accessed: 2026-12-24
+open: true
+note: "Dry matter of a bacterium as atoms: C4 H7 O2 N. Share of the elements in the crust by atoms, and the place of carbon."
+uses:
+  B1/01: "Atoms of the dry matter and of the crust."

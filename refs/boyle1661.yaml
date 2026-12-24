@@ -1,0 +1,12 @@
+key: boyle1661
+type: book
+authors: [Robert Boyle]
+title: "The Sceptical Chymist"
+publisher: "Printed by J. Cadwell for J. Crooke, London"
+year: 1661
+url: https://www.gutenberg.org/ebooks/22914
+accessed: 2026-12-24
+open: true
+note: "Read in part, as the typed text of Project Gutenberg, which keeps the old spelling. The title page has both words, Chymist and Alchymists."
+uses:
+  F6/02: "The two words on the title page, and what Boyle says of the makers."

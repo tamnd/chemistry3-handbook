@@ -38,6 +38,10 @@ $$ T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1}. $$ {#eq:acc-adiabat-tv}
 $$ \frac{T_2}{T_1} = \left(\frac{p_2}{p_1}\right)^{(\gamma-1)/\gamma} \qquad\text{and}\qquad p_1V_1^{\gamma} = p_2V_2^{\gamma}. $$ {#eq:acc-adiabat-tp}
 :::
 
+::: lean der:acc-adiabat
+**A computer checked this.** Lean checked @eq:acc-adiabat-tv and the second equation in @eq:acc-adiabat-tp, for a gas that grows and for a gas that shrinks. It took four things as given. The gas is ideal, no heat comes in on the way, the pressure outside follows the gas, and $C_{V,\mathrm{m}}$ stays constant. The last one is good for some hundred kelvin, and no proof can make it better.
+:::
+
 The number $\gamma$ is 1.67 for helium, 1.40 for nitrogen and for air, and 1.29 for carbon dioxide. You find it from the bars of @fig:acc-cv-cp. A gas with a small heat capacity has nowhere to put the work but into its speed. So it gets hotter.
 
 ::: example ex:acc-pump (The air in the pump)

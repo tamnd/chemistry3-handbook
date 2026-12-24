@@ -1,0 +1,14 @@
+# The first step of the Claisen condensation: a base takes a proton beside C=O of the ester (move H of O2).
+# Evidence: the general article on the Claisen condensation (en.wikipedia.org/wiki/Claisen_condensation), read.
+id: methoxide-and-methyl-ethanoate
+name: methoxide takes a proton of methyl ethanoate
+states:
+  - smiles: "[CH3:1][O-:2].[H:3][CH2:4][C:5](=[O:6])[O:7][CH3:8]"
+    xy: {1: [-3.7, 1], 2: [-2.8, 0.6], 3: [-1.366, 0.366], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1], 7: [0.866, -0.5], 8: [1.732, 0]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[CH3:1][O:2][H:3].[CH2:4]=[C:5]([O-:6])[O:7][CH3:8]"
+    xy: {1: [-3.9, 0.5], 2: [-3.034, 0], 3: [-2.168, 0.5], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1], 7: [0.866, -0.5], 8: [1.732, 0]}

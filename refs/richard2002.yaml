@@ -1,0 +1,13 @@
+key: richard2002
+type: article
+authors: [John P. Richard, Glenn Williams, AnnMarie C. O'Donoghue, Tina L. Amyes]
+title: "Formation and Stability of Enolates of Acetamide and Acetate Anion: An Eigen Plot for Proton Transfer at α-Carbonyl Carbon"
+journal: Journal of the American Chemical Society
+volume: 124
+year: 2002
+pages: 2957-2968
+doi: 10.1021/ja0125321
+open: false
+note: "The value 28.4 for acetamide. We read the abstract only."
+uses:
+  O2/06: The acid number of the alpha hydrogen in the table of Section 6.1.

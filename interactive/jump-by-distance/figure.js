@@ -40,7 +40,7 @@ chbFigure("jump-by-distance", (function () {
       }
       out.push('<polyline points="' + pts.join(" ") + '" fill="none" stroke-width="2.4" style="' + ink("stroke", GREY) + '"/>');
       out.push(line(px(50), py(volts(49.9, v.apart)), px(50), py(volts(50.1, v.apart)), LEAP, 6));
-      out.push(word(px(50) + 12, py(m.middle) + 5, (vi ? "bước nhảy " : "jump ") + t.num(m.leap, 2) + " V", LEAP, "start"));
+      out.push(word(px(50) + 12, py(m.middle) + 5, (vi ? "cú nhảy " : "jump ") + t.num(m.leap, 2) + " V", LEAP, "start"));
       out.push(word(X0 + 8, 16, (vi ? "thế so với cặp dưới, V" : "potential above the lower pair, V"), GREY, "start"));
       out.push(word(X1, Y0 + 34, (vi ? "thể tích, mL" : "volume, mL"), GREY, "end"));
       return out.join("");

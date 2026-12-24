@@ -21,19 +21,19 @@ readout:
 say:
   before:
     en: "Nearly every silver ion finds a chloride ion. The solid grows, and pCl climbs slowly."
-    vi: "Hầu như mỗi ion bạc đều gặp một ion chloride. Chất rắn nhiều lên, và pCl tăng chậm."
+    vi: "Hầu như mỗi ion bạc đều tìm được một ion chloride. Chất rắn nhiều lên, và pCl lên chậm."
   near:
     en: "Little chloride is left, so each step takes a larger share of it than the step before."
-    vi: "Còn lại rất ít chloride, nên mỗi bước lấy đi một phần lớn hơn bước trước."
+    vi: "Chloride còn lại rất ít, nên mỗi bước lấy đi một tỉ phần lớn hơn bước trước."
   end:
     en: "The end: as much silver as chloride. Both numbers are the same."
-    vi: "Điểm tương đương: bạc bằng đúng chloride. Hai số bằng nhau."
+    vi: "Điểm cuối: bạc nhiều bằng chloride. Hai con số bằng nhau."
   just:
     en: "The end is passed. Now silver is left over, and the solid hardly grows any more."
-    vi: "Đã qua điểm tương đương. Giờ bạc còn dư, và chất rắn hầu như không tăng thêm nữa."
+    vi: "Đã qua điểm cuối. Bây giờ bạc còn thừa, và chất rắn hầu như không tăng thêm nữa."
   after:
     en: "Only free silver is added now. The curve is flat again, and the solid stays as it is."
-    vi: "Giờ chỉ thêm ion bạc tự do. Đường cong lại nằm ngang, và lượng chất rắn giữ nguyên."
+    vi: "Bây giờ chỉ có thêm bạc tự do. Đường cong lại nằm ngang, và chất rắn vẫn như cũ."
 checks:
   - in: {v: 0.1}
     out: {pcl: 1.303638347124438, pag: 8.441089147772256, mg: 1.4331739950886517, say: before}

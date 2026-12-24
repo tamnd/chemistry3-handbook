@@ -1,0 +1,50 @@
+# O2, chapter 6. The share of enol of pentane-2,4-dione in seven surroundings, and of ethanal in water. The constants K = enol / keto form are data that
+# other people measured (wikipediaacetylacetone2026; ethanal from the source of Section 6.2). The still picture
+# is figs/O2/o2-06-enol-share.py.
+inputs:
+  - key: pick
+    label: {en: "Pentane-2,4-dione 1 in cyclohexane, 2 as a gas, 3 in toluene, 4 in tetrahydrofuran, 5 in deuterated chloroform, 6 in dimethyl sulfoxide, 7 in water; 8 ethanal in water", vi: "Pentane-2,4-dione 1 trong cyclohexane, 2 ở thể khí, 3 trong toluene, 4 trong tetrahydrofuran, 5 trong chloroform chứa deuterium, 6 trong dimethyl sulfoxide, 7 trong nước; 8 ethanal trong nước"}
+    min: 1
+    max: 8
+    step: 1
+    start: 5
+readout:
+  - key: enol
+    label: {en: "Share of enol", vi: "Tỉ lệ enol"}
+    unit: "%"
+    digits: 5
+  - key: energy
+    label: {en: "Energy from keto form to enol", vi: "Năng lượng từ dạng keto sang enol"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  most:
+    en: "Nearly all molecules are enol. The H atom of the enol is held inside the molecule, and nothing outside asks for it."
+    vi: "Gần như mọi phân tử ở dạng enol. Nguyên tử H của enol được giữ bên trong phân tử, và bên ngoài không có gì liên kết với nó."
+  many:
+    en: "Most molecules are enol, but the keto form has its part too."
+    vi: "Đa số phân tử ở dạng enol, nhưng dạng keto cũng có phần của nó."
+  few:
+    en: "Water holds the two C=O groups of the keto form with hydrogen bonds. Now the keto form is the larger part."
+    vi: "Nước giữ hai nhóm C=O của dạng keto bằng liên kết hydrogen. Bây giờ dạng keto chiếm phần lớn hơn."
+  trace:
+    en: "The bar is empty for the eye. Less than one molecule in a million is enol, and yet reactions go through it."
+    vi: "Mắt thường thấy thanh này trống. Chưa tới một phần triệu số phân tử ở dạng enol, vậy mà phản ứng vẫn đi qua dạng này."
+# 100 K / (1 + K) and -5.708 log10 K, computed by a second program.
+checks:
+  - in: {pick: 1}
+    out: {enol: 97.67441860465117, energy: -9.265506949591215, say: most}
+  - in: {pick: 2}
+    out: {enol: 92.1259842519685, energy: -6.097204898847091, say: most}
+  - in: {pick: 3}
+    out: {enol: 90.9090909090909, energy: -5.708, say: most}
+  - in: {pick: 4}
+    out: {enol: 87.8048780487805, energy: -4.89365388962968, say: most}
+  - in: {pick: 5}
+    out: {enol: 85.07462686567165, energy: -4.314533676178581, say: many}
+  - in: {pick: 6}
+    out: {enol: 66.66666666666666, energy: -1.7182792152500046, say: many}
+  - in: {pick: 7}
+    out: {enol: 18.69918699186992, energy: 3.64325751201158, say: few}
+  - in: {pick: 8}
+    out: {enol: 5.79999663600195e-05, energy: 35.59835301274275, say: trace}
