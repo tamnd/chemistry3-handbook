@@ -1,0 +1,11 @@
+key: wikipediasilverchloride2026
+type: web
+title: "Silver chloride electrode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Silver_chloride_electrode
+accessed: 2026-12-23
+open: true
+note: "The page was read for the build of the electrode and its potentials in chloride solutions. The tables that it cites were not opened."
+uses:
+  P7/02: "The electrode of silver and silver chloride and its potential."

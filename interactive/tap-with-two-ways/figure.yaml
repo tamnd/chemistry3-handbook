@@ -2,7 +2,7 @@
 # An idea to read a drawing with, no order of work. The still picture is figs/F2/f2-11-valve-two-ways.py.
 inputs:
   - key: tap
-    label: {en: "Tap: 1 to the pump, 2 closed, 3 to the gas", vi: "Khoá: 1 về phía bơm, 2 đóng, 3 về phía khí"}
+    label: {en: "Tap: 1 to the pump, 2 closed, 3 to the gas", vi: "Khoá: 1 đến bơm, 2 đóng, 3 đến khí"}
     min: 1
     max: 3
     step: 1
@@ -17,7 +17,7 @@ readout:
 say:
   vacuum:
     en: "What was in the flask goes up to the pump. The gas tube is shut off."
-    vi: "Những gì có trong bình đi lên phía bơm. Ống khí bị chặn lại."
+    vi: "Những gì có trong bình đi lên đến bơm. Ống khí bị chặn lại."
   closed:
     en: "The flask is joined to nothing. What is in it stays in it."
     vi: "Bình không nối với ống nào. Trong bình có gì thì giữ nguyên như vậy."

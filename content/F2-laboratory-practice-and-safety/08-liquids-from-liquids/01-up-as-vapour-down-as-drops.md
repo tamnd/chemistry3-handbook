@@ -59,7 +59,7 @@ How far apart can the flask and the bulb be? Take salt water. Salt makes water b
 A flask holds 110 g of water and 10.0 g of sodium chloride. How hot does the liquid boil at the start, and how hot after 80 g of water have gone over?
 
 The salt is $10.0/58.44 = 0.171$ mol, and in water it is twice as many ions, 0.342 mol. Each mole of particles in one kilogram of water raises the boiling point by about 0.51 °C. At the start this gives
-$$ 0.51 \times \frac{0.342}{0.110} = 1.6, $$
+$$ \qty{0.51}{} \times \frac{\qty{0.342}{}}{\qty{0.110}{}} = \qty{1.6}{}, $$
 so the liquid boils near 101.6 °C. At the end only 30 g of water are left, and the same sum gives 5.8, so 105.8 °C. This is an estimate, because in such a strong brine the rule is only roughly right. The bulb at the arm is wet with pure water. At normal pressure it reads 100.0 °C all the time.
 :::
 

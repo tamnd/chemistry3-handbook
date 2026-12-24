@@ -1,0 +1,16 @@
+key: ramachandran1963
+type: article
+authors: [G. N. Ramachandran, C. Ramakrishnan, V. Sasisekharan]
+title: "Stereochemistry of polypeptide chain configurations"
+journal: "Journal of Molecular Biology"
+volume: "7"
+number: "1"
+year: 1963
+pages: "95-99"
+doi: "10.1016/S0022-2836(63)80023-6"
+url: "https://doi.org/10.1016/S0022-2836(63)80023-6"
+accessed: 2026-12-24
+open: false
+note: "The table of the smallest distances between atoms without a bond, with two columns, was read."
+uses:
+  B1/04: "The limits for the map of the two angles."
