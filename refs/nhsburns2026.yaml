@@ -9,5 +9,7 @@ open: true
 note: First aid for a burn, with 20 minutes of cool running water, and the burns that need a hospital. The page was last reviewed on 31 March 2026.
 uses:
   F5/05: "First aid for a burn, in the lab with a cup of warm water."
+  F6/10: "The 20 minutes of cool running water for a burn, in the lab with tea and cloth."
   S2/05: Scalds come from hot liquids or steam, and the first aid for them in the note for the adult.
   S2/07: First aid for a scald, in the lab with two boxes of water.
+  T1/08: "First aid for a scald, in the lab with two waters in a jug."
