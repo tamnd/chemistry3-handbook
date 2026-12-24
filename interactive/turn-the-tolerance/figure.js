@@ -47,7 +47,7 @@ chbFigure("turn-the-tolerance", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var r = run(v.p), miss = 1e6 * Math.abs(r.at40 - RIGHT);
+      var r = run(v.p), miss = +(1e6 * Math.abs(r.at40 - RIGHT)).toFixed(6);
       return { steps: r.dots.length, refused: r.refused, a: r.at40, miss: miss, say: miss > 500 ? "rough" : miss > 20 ? "figure" : "fine" };
     },
     draw: function (v, m, t) {

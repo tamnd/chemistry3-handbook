@@ -189,7 +189,7 @@
     vi: phức chất
   forms:
     en: [coordination complexes]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [oxidation-number]
 - id: ligand
   term:
@@ -233,7 +233,7 @@
     vi: số phối trí
   forms:
     en: [coordination numbers]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [coordination-complex]
 - id: inner-sphere
   term:
@@ -241,7 +241,7 @@
     vi: cầu nội
   forms:
     en: [inner spheres]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [coordination-complex]
 - id: donor-atom
   term:
