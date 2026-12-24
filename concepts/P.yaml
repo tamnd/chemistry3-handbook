@@ -1470,7 +1470,7 @@
   term:
     en: canonical ensemble
     vi: tập hợp chính tắc
-  home: P6/03-one-sum-that-knows-everything
+  home: P6/03-one-sum-that-knows-everything/04-entropy-and-helmholtz
   prerequisites: [microstate, boltzmann-factor]
 - id: partition-function
   term:
@@ -1478,7 +1478,7 @@
     vi: tổng thống kê
   forms:
     en: [partition functions]
-  home: P6/03-one-sum-that-knows-everything
+  home: P6/03-one-sum-that-knows-everything/01-how-many-doors-are-open
   prerequisites: [boltzmann-factor, degeneracy]
 - id: translational-partition-function
   term:
