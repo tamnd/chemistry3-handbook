@@ -1,7 +1,7 @@
 "holder with two cells": "đế có hai viên pin"
 "100 ohm": "100 ôm"
 "red LED": "đèn LED đỏ"
-"long leg": "chân dài"
+"long leg": "\\raisebox{3pt}{chân dài}\\kern5pt"
 "sugar or Epsom salt in water": "đường hoặc muối Epsom trong nước"
 "paper clips": "kẹp giấy"
 "A holder with two cells of 1.5 volts. From its plus end a wire goes to a resistor of 100 ohm, then to the long leg of a red LED, then to a paper clip. From the minus end a wire goes to a second paper clip. The two clips stand in a cup of water at opposite walls and do not touch.": "Một đế có hai viên pin 1,5 vôn. Từ đầu dương của nó, một sợi dây đi đến điện trở 100 ôm, rồi đến chân dài của đèn LED đỏ, rồi đến một cái kẹp giấy. Từ đầu âm, một sợi dây đi đến cái kẹp giấy thứ hai. Hai cái kẹp đứng trong một cốc nước, ở hai thành đối diện, và không chạm nhau."

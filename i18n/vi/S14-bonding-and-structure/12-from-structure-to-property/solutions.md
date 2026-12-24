@@ -115,7 +115,7 @@ Ion hoặc một mạng khổng lồ. Ví dụ magnesium oxide hoặc thạch an
 :::
 
 ::: solution exr:des-job-card
-"Vẫn rắn ở 1000 °C" bỏ đi các phân tử nhỏ, và cả một số muối và kim loại. "Không dẫn điện" bỏ đi các kim loại và than chì. "Hơi nước không làm hại nó" bỏ đi những muối tan được. "Hơi giòn" thì được phép, nên ion và mạng được ở lại. Magnesium oxide nóng chảy ở 2852 °C và thạch anh ở 1710 °C. Đồng dẫn dòng điện đi vòng qua sợi dây. Muối ăn nóng chảy ở 801 °C. Các máy sưởi thật dùng những mảnh mica hoặc gốm [@wikipediaheatingelement2026]. Một phép thử: một phòng thí nghiệm giữ mảnh ấy ở 1000 °C trong một ngày, rồi đo hình dạng của nó và dòng điện đi qua nó. "Tôi sai nếu nó cong đi, hoặc nếu có dòng điện đi qua."
+"Vẫn rắn ở 1000 °C" bỏ đi các phân tử nhỏ, và cả một số muối và kim loại. "Không dẫn điện" bỏ đi các kim loại và than chì. "Hơi nước không làm hỏng nó" bỏ đi những muối tan được. "Hơi giòn" thì được phép, nên ion và mạng được ở lại. Magnesium oxide nóng chảy ở 2852 °C và thạch anh ở 1710 °C. Đồng dẫn dòng điện đi vòng qua sợi dây. Muối ăn nóng chảy ở 801 °C. Các máy sưởi thật dùng những mảnh mica hoặc gốm [@wikipediaheatingelement2026]. Một phép thử: một phòng thí nghiệm giữ mảnh ấy ở 1000 °C trong một ngày, rồi đo hình dạng của nó và dòng điện đi qua nó. "Tôi sai nếu nó cong đi, hoặc nếu có dòng điện đi qua."
 :::
 
 ::: answer exr:des-wet-powder
@@ -161,7 +161,7 @@ Một câu hỏi có thể cho bao nhiêu kết quả khác nhau, và hai câu h
 :::
 
 ::: answer exr:des-fewest-questions
-(a) Một câu hỏi có hai câu trả lời, mà có bốn cấu trúc. (b) Trước hết là "Khi nóng chảy nó có dẫn điện không?" Câu có để lại ion và kim loại, và dòng điện khi khô quyết định giữa hai loại ấy. Câu không để lại phân tử nhỏ và mạng khổng lồ, và vạch 300 °C quyết định. (c) 60 thay vì 69. Nhưng câu hỏi đầu tiên cần một chất nóng chảy, thường phải ở trong lò nung. Năm trong ba mươi chất không có thể lỏng ở áp suất thường, và với ba chất nữa chúng tôi không tìm được số đo nào. Silicon thậm chí sẽ nhận câu trả lời sai. Con đường ngắn không phải là con đường rẻ.
+(a) Một câu hỏi có hai câu trả lời, mà có bốn cấu trúc. (b) Trước hết là "Khi nóng chảy nó có dẫn điện không?" Câu trả lời "có" để lại ion và kim loại, và dòng điện khi khô quyết định giữa hai loại ấy. Câu trả lời "không" để lại phân tử nhỏ và mạng khổng lồ, và vạch 300 °C quyết định. (c) 60 thay vì 69. Nhưng câu hỏi đầu tiên cần một chất nóng chảy, thường phải ở trong lò nung. Năm trong ba mươi chất không có thể lỏng ở áp suất thường, và với ba chất nữa chúng tôi không tìm được số đo nào. Silicon thậm chí sẽ nhận câu trả lời sai. Con đường ngắn không phải là con đường rẻ.
 :::
 
 ::: hint exr:des-sodium-astatide

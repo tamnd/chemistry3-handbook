@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.07pt" height="135.65pt" viewBox="0 0 360.07 135.65">
 <!-- figure s14-12-lab-tester from figs/S14/s14-12-lab-tester.py, function tester; fig:des-lab-tester -->
-<metadata id="m3-figure">{"name": "s14-12-lab-tester", "source": "figs/S14/s14-12-lab-tester.py", "function": "tester", "labels": ["fig:des-lab-tester"], "sha256": "57fb4a1c8eb8372f0b40c6c2ec4b81cb9e96c0218ba57ab4de06cc6d64fda7c0", "kind": "apparatus", "sidecar": "e950a5fa87ddc74b9c9771b1150ae731cdc8a759b288422c5dd3f0cd2e4fa212", "alt": "A holder with two cells of 1.5 volts. From its plus end a wire goes to a resistor of 100 ohm, then to the long leg of a red LED, then to a paper clip. From the minus end a wire goes to a second paper clip. The two clips stand in a cup of water at opposite walls and do not touch."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-lab-tester", "source": "figs/S14/s14-12-lab-tester.py", "function": "tester", "labels": ["fig:des-lab-tester"], "sha256": "57fb4a1c8eb8372f0b40c6c2ec4b81cb9e96c0218ba57ab4de06cc6d64fda7c0", "kind": "apparatus", "sidecar": "afe100fc445101c0792d5d4fe95063c7036dca2f4e82226a3fea2475208eecce", "alt": "A holder with two cells of 1.5 volts. From its plus end a wire goes to a resistor of 100 ohm, then to the long leg of a red LED, then to a paper clip. From the minus end a wire goes to a second paper clip. The two clips stand in a cup of water at opposite walls and do not touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -235,15 +235,15 @@
 <use xlink:href="#glyph-0-22" x="237.149" y="49.727"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="183.944" y="21.612"/>
-<use xlink:href="#glyph-0-8" x="187.771" y="21.612"/>
-<use xlink:href="#glyph-0-23" x="192.583" y="21.612"/>
-<use xlink:href="#glyph-0-13" x="196.67" y="21.612"/>
+<use xlink:href="#glyph-0-6" x="181.459" y="18.747"/>
+<use xlink:href="#glyph-0-8" x="185.287" y="18.747"/>
+<use xlink:href="#glyph-0-23" x="190.099" y="18.747"/>
+<use xlink:href="#glyph-0-13" x="194.186" y="18.747"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-24" x="203.753" y="21.612"/>
-<use xlink:href="#glyph-0-25" x="208.278" y="21.612"/>
-<use xlink:href="#glyph-0-10" x="212.365" y="21.612"/>
+<use xlink:href="#glyph-0-24" x="201.269" y="18.747"/>
+<use xlink:href="#glyph-0-25" x="205.794" y="18.747"/>
+<use xlink:href="#glyph-0-10" x="209.881" y="18.747"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="222.941" y="129.696"/>

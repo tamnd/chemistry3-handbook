@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s14-12-problem-order-ten from figs/S14/s14-12-problem-order-ten.py, function ten; fig:des-problem-order-ten -->
-<metadata id="m3-figure">{"name": "s14-12-problem-order-ten", "source": "figs/S14/s14-12-problem-order-ten.py", "function": "ten", "labels": ["fig:des-problem-order-ten"], "sha256": "4596129fa124bf2ebed579cb75b1f0b68c57d998430a6977c5279ba4abfc9920", "kind": "drawing", "sidecar": "2dfcbf7fa53dc5492ab97ad5f28bbcb7a6ec6e5c3387ba7c9e2512361b421b18", "alt": "Ten cards in two rows with formulas and names and no numbers: potassium bromide, tungsten, tin(IV) chloride, aluminium, magnesium oxide, methane, graphite, sodium, sodium fluoride and mercury."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-problem-order-ten", "source": "figs/S14/s14-12-problem-order-ten.py", "function": "ten", "labels": ["fig:des-problem-order-ten"], "sha256": "e66477b17e86417c9f96385214a430ef05ebad00bb91993dbb849d0c6768ad4f", "kind": "drawing", "sidecar": "88ecb88186cc5d8a4df5e8535daa0fcaf6b6cd5a586b6cdc503fcbcad40fc3de", "alt": "Ten cards in two rows with formulas and names and no numbers: potassium bromide, tungsten, tin(IV) chloride, aluminium, magnesium oxide, methane, graphite, sodium, sodium fluoride and mercury."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -339,14 +339,11 @@
 <use xlink:href="#glyph-0-6" x="178.198" y="69.591"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="163.703" y="82.672"/>
-<use xlink:href="#glyph-0-4" x="167.191" y="82.672"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="171.762" y="82.672"/>
-<use xlink:href="#glyph-0-8" x="176.288" y="82.672"/>
-<use xlink:href="#glyph-0-9" x="178.712" y="82.672"/>
-<use xlink:href="#glyph-0-10" x="183.462" y="82.672"/>
+<use xlink:href="#glyph-0-15" x="168.358" y="82.672"/>
+<use xlink:href="#glyph-0-6" x="173.206" y="82.672"/>
+<use xlink:href="#glyph-0-5" x="177.294" y="82.672"/>
+<use xlink:href="#glyph-0-2" x="180.121" y="82.672"/>
+<use xlink:href="#glyph-0-8" x="183.448" y="82.672"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-33" x="238.634" y="65.726"/>
