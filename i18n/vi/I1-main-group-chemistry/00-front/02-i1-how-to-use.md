@@ -42,7 +42,7 @@ Câu hỏi cuối là câu có ích nhất trong năm câu. Nó trở lại mỗ
 
 1. **Phần mở đầu** cho xem một thứ và đặt một câu hỏi. Rồi đến một bài thử ngắn, "Bạn đã sẵn sàng chưa?", và một dự đoán để bạn viết ra. Một mục ở phía sau sẽ quay lại với nó.
 2. **Các mục,** mỗi mục có một ý mới. Cuối mỗi mục có hai hoặc ba câu hỏi kèm một hình. Các câu trả lời nằm ở cuối chương.
-3. **Những ý nghĩ sai** đứng trong khung riêng. Ý nào nghe cũng đúng, và người có bằng cấp cũng mắc phải.
+3. **Những quan niệm sai** đứng trong khung riêng. Ý nào nghe cũng đúng, và người có bằng cấp cũng mắc phải.
 4. **Các bài thực hành.** Vài bài dành cho bàn bếp, với muối, một quả trứng, đất nặn hay hạt đậu. Phần lớn làm trên giấy, với những con số mà ai đó đã đo.
 5. **Phần tóm tắt, các bài tập** và **ghi chú:** ai đã tìm ra điều này, chúng tôi đã đọc gì, và chúng tôi không tìm được gì.
 
