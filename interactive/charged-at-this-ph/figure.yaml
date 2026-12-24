@@ -29,10 +29,10 @@ say:
     vi: "Hầu hết giữ ion hydrogen và không mang điện. Chúng có thể đi qua màng tế bào."
   half:
     en: "Both forms are there. A small step of pH changes much."
-    vi: "Cả hai dạng cùng có mặt. pH đổi một chút là thay đổi nhiều."
+    vi: "Cả hai dạng cùng có mặt. Một bước pH nhỏ làm thay đổi nhiều."
   high:
     en: "Nearly all have a charge, and water holds them back. The few with no charge pass, and then the others share out again."
-    vi: "Hầu hết mang điện và bị nước giữ lại. Một ít không mang điện đi qua, rồi phần còn lại chia lại thành hai dạng."
+    vi: "Gần như tất cả mang điện, và nước giữ chúng lại. Số ít không mang điện thì đi qua, rồi những phân tử còn lại chia nhau lại từ đầu."
 # By hand: two steps above the half it is 100 to 1, so 100/101 = 99.0099 percent.
 checks:
   - in: {ph: 5.5, half: 3.5}

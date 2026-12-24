@@ -1,0 +1,14 @@
+key: brunner1980
+type: article
+authors: [Josef Brunner, David E. Graham, Helmut Hauser, Giorgio Semenza]
+title: "Ion and sugar permeabilities of lecithin bilayers: Comparison of curved and planar bilayers"
+journal: "The Journal of Membrane Biology"
+volume: 57
+number: 2
+year: 1980
+pages: "133-141"
+doi: 10.1007/BF01868999
+open: false
+note: "The paper was not opened. We read its Table 2 as a picture on BioNumbers, BNID 110807."
+uses:
+  B1/11: "The permeabilities of glucose and sucrose."
