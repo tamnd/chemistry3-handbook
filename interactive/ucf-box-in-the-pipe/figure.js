@@ -31,7 +31,7 @@ chbFigure("ucf-box-in-the-pipe", (function () {
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
       out += '<line class="axis" x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '"/>';
       out += '<circle cx="' + t.f2(a.x) + '" cy="' + t.f2(a.y) + '" r="2.4" fill="' + WATER + '"/><circle cx="' + t.f2(b.x) + '" cy="' + t.f2(b.y) + '" r="2.4" fill="' + WATER + '"/>';
-      out += '<text class="num" x="' + t.f2(c.x) + '" y="' + t.f2(c.y - 5) + '" text-anchor="middle">' + (vi ? "vạch mốc" : "the mark") + "</text>";
+      out += '<text class="num" x="' + t.f2(c.x) + '" y="' + t.f2(Math.max(11, c.y - 5)) + '" text-anchor="middle">' + (vi ? "vạch mốc" : "the mark") + "</text>";
       out += '<text class="lab" x="' + W / 2 + '" y="' + (H - 26) + '" text-anchor="middle">' + (vi ? "chiều dài: nước đi trong 1 s" : "length: the way of the water in 1 s") + "</text>";
       return out + '<text class="num" x="' + W / 2 + '" y="' + (H - 8) + '" text-anchor="middle">' + (vi ? "bề ngang vẽ to gấp mười lần" : "widths drawn ten times too large") + "</text>";
     },
