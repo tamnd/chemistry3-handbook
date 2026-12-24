@@ -1,0 +1,11 @@
+key: nisocredit2026
+type: web
+title: "CRediT role descriptors"
+publisher: "National Information Standards Organization"
+year: 2026
+url: "https://credit.niso.org/contributor-roles-defined/"
+accessed: 2026-12-24
+open: true
+note: "The page changes with time, so the year is the year of reading."
+uses:
+  F6/14: "The list of 14 roles that a journal of today can print beside the names of the authors."
