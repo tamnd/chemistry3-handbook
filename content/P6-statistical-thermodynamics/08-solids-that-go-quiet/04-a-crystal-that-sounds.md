@@ -49,8 +49,8 @@ This is the **Debye model**. Again one number stands for the whole solid. It bel
 And now something new is possible. The right side of @eq:qui-debye-temperature has the speed of sound and the number of atoms. There is no heat in it.
 
 ::: example ex:qui-sound (The heat of copper from its sound)
-Copper has 8.93 g/cm³, so $N/V = \qty{8.47e28}{m^{-3}}$. How stiff it is was measured by squeezing and shearing it, and with sound [@ledbetter1974]. The two numbers give 4740 m/s for the wave that swings along its way and 2260 m/s for the two that swing across. A mean that counts tones, $3/v_\mathrm{s}^3 = 1/v_1^3 + 2/v_2^3$, gives $v_\mathrm{s}$ = 2540 m/s. Then
-$$ \nu_\mathrm{D} = \qty{2540}{m/s}\times\left(\frac{3\times\qty{8.47e28}{m^{-3}}}{4\pi}\right)^{1/3} = \qty{6.9e12}{Hz}, $$
+Copper has 8.93 g/cm³, so $N/V = \qty{8.46e28}{m^{-3}}$. How stiff it is was measured by squeezing and shearing it, and with sound [@ledbetter1974]. The two numbers give 4740 m/s for the wave that swings along its way and 2260 m/s for the two that swing across. A mean that counts tones, $3/v_\mathrm{s}^3 = 1/v_1^3 + 2/v_2^3$, gives $v_\mathrm{s}$ = 2540 m/s. Then
+$$ \nu_\mathrm{D} = \qty{2540}{m/s}\times\left(\frac{3\times\qty{8.46e28}{m^{-3}}}{4\pi}\right)^{1/3} = \qty{6.9e12}{Hz}, $$
 $$ \theta_\mathrm{D} = \frac{\qty{6.63e-34}{J.s}\times\qty{6.9e12}{Hz}}{\qty{1.38e-23}{J/K}} = \qty{332}{K}. $$
 
 *Look back.* The heat of copper below 5 K gives 344.5 K [@nsrds1968]. The two numbers have different sources: one is a push and the other one a heat. They agree within 4 %. The stiffness was that of room temperature, and copper gets stiffer in the cold. So the true test would be a little better still. The shortest wave at $\nu_\mathrm{D}$ is 0.37 nm long, and that is shorter than two atoms side by side. There no wave can fail to notice the atoms. So we know where this model must be rough.
@@ -95,7 +95,7 @@ The entropy of copper below 10 K as an area under $C_p/T$ [@nsrds1968]. The lowe
 :::
 
 ::: example ex:qui-hundred-kelvin (Diamond at 100 K)
-The heat of diamond at 25 °C is 6.115 J/(K mol) [@janaf1998], and this gives $\theta_\mathrm{D}$ = 1861 K, about 1860. How much heat does a diamond take at 100 K? A twelfth of 1860 K is 155 K, so the short law holds:
+The heat of diamond at 25 °C is 6.115 J/(K mol) [@wagman1968], and this gives $\theta_\mathrm{D}$ = 1861 K, about 1860. How much heat does a diamond take at 100 K? A twelfth of 1860 K is 155 K, so the short law holds:
 $$ C_V = \qty{1944}{J/(mol.K)}\times\left(\frac{100}{1860}\right)^3 = \qty{0.302}{J/(mol.K)}. $$
 One step of 1300 K would give 0.0095, thirty times less. At 50 K the two numbers are 0.038 and 0.000 000 09.
 
@@ -115,18 +115,18 @@ Look at the points one by one (@fig:qui-two-models), with 1860 K from the table 
 :::
 
 ::: figure fig:qui-two-models {fig=p6-08-two-models-one-diamond width=1}
-Left: the twelve points with one step of 1300 K and with all tones up to 1860 K. Right: the cold end of both curves, on a scale where each mark is ten times the one before.
+Left: the twelve points with one step of 1300 K and with all tones up to 1860 K. Right: the cold end of both curves, on a scale where each mark is ten times the one before. The two numbers are the heats at 100 K in J/(K mol), 0.302 from all tones and 0.0095 from one step.
 :::
 
-## Ten numbers for ten solids {#sec:qui-ten-numbers}
+## Eleven numbers for eleven solids {#sec:qui-ten-numbers}
 
-@fig:qui-theta-table has the Debye temperatures of ten solids. For each one we took the heat at 100 K and asked which $\theta_\mathrm{D}$ gives it. Then the count predicts the heats at 200 and at 298 K.
+@fig:qui-theta-table has the Debye temperatures of eleven solids. For each one we took the heat at 100 K and asked which $\theta_\mathrm{D}$ gives it. Then the count predicts the heats at 200 and at 298 K.
 
 ::: figure fig:qui-theta-table {fig=p6-08-theta-of-ten-solids width=1}
-Ten solids with one number each, from the heat at 100 K. The bars show the measured heats at 200 K [@janaf1998], the marks the predictions of the count.
+Eleven solids with one number each, from the heat at 100 K. The bars show the measured heats at 200 K [@janaf1998], the marks the predictions of the count.
 :::
 
-For copper the count gives 23.6 at 298 K and the table has 24.4. The missing 0.7 is the difference between the two heat capacities (@rem:qui-cp-cv). For silicon it gives 17.1 at 200 K, and the table has 15.6. Silicon has two atoms in its smallest cell, and its tones are not spread like those of a long wave. So the number $\theta_\mathrm{D}$ depends a little on the temperature at which you take it. For copper it is 344 K below 5 K and 313 K at 100 K. A table of Debye temperatures should always say where they come from.
+For copper the count gives 23.6 at 298 K and the table has 24.4. The missing 0.7 is the difference between the two heat capacities (@rem:qui-cp-cv). For silicon it gives 17.1 at 200 K, and the table has 15.6. Silicon has two atoms in its smallest cell, and its tones are not spread like those of a long wave. Boron is a hard case here too. The count gives 6.5 at 200 K and 12.3 at 298 K, and the table has 6.0 and 11.3. This is a miss of up to 9 %, and with one step it was up to 62 %. So the number $\theta_\mathrm{D}$ depends a little on the temperature at which you take it. For copper it is 344 K below 5 K and 313 K at 100 K. A table of Debye temperatures should always say where they come from.
 
 ::: check chk:qui-one-hundredth
 @fig:qui-check-hundredth has the curve for all tones on a scale with powers of ten. A crystal takes 0.50 J/(K mol) at 20 K, and $\theta_\mathrm{D}$ is far above. *(a)* How much does it take at 2 K? *(b)* Compute $\theta_\mathrm{D}$. *(c)* Your friend says: "At a tenth of the temperature a tenth of the heat." What did he forget?

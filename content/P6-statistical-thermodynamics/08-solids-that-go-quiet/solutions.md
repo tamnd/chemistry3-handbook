@@ -187,7 +187,7 @@ Set $77.9\,(T/\theta_\mathrm{D})^3 = 0.01$. The 77.9 is $4\pi^4/5$.
 ::: answer exr:qui-one-percent
 *(a)* $T/\theta_\mathrm{D} = (0.01/77.9)^{1/3} = 0.050$, about a twentieth.
 
-*(b)* 94 K, 17 K and 3.3 K.
+*(b)* 94 K, 17.4 K and 3.3 K.
 
 *(c)* Diamond is quiet in liquid nitrogen. Copper is quiet in liquid helium, and lead not yet.
 

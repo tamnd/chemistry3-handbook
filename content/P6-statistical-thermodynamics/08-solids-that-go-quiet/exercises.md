@@ -80,7 +80,7 @@ Two groups do @lab:qui-cold-salt. The numbers are invented.
 :::
 
 ::: exercise exr:qui-diamond-entropy {level=2 kind=computation}
-**Is this a test?** The heat capacity of diamond at 298.15 K is 6.115 J/(K mol), and its entropy is 2.377 J/(K mol) [@janaf1998].
+**Is this a test?** The heat capacity of diamond at 298.15 K is 6.115 J/(K mol), and its entropy is 2.377 J/(K mol) [@wagman1968].
 
 *(a)* The heat capacity gives $\theta_\mathrm{E}$ = 1309 K. The entropy of a ladder is $R\left[x/(\mathrm{e}^x - 1) - \ln(1 - \mathrm{e}^{-x})\right]$. Compute the entropy for three ladders of each atom.
 

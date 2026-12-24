@@ -64,7 +64,7 @@ The water gets colder by 2.0 K. Now the way back, with a reading of 20.0 °C:
 $$ c_\mathrm{s} = \frac{\qty{200}{g}\times\qty{3.27}{J/(g.K)}\times\qty{2.0}{K}}{\qty{100}{g}\times\qty{15.0}{K}} = \qty{0.87}{J/(g.K)}, $$
 and one mole, 58.44 g, takes 51 J/(K mol).
 
-*Look back.* If your thermometer shows steps of 0.1 K, the fall of 2.0 K has a doubt of 0.15 K or 7 %. The temperature of the salt has a doubt, too. So 51 can be 43 or 59. This is enough to say no to $3R$ and to $9R$.
+*Look back.* If your thermometer shows steps of 0.1 K, the fall of 2.0 K has a doubt of 0.15 K or 7 %. The salt itself may be 1 K warmer or colder than you think. Of its 15 K this is another 7 %. If both go the same way, 51 can be 44 or 58. This is enough to say no to $3R$ and to $9R$.
 :::
 
 @fig:qui-lab-curve shows what you would see with other masses. These are computed curves, and no person has measured them.

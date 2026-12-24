@@ -1,4 +1,4 @@
-"""P6, Chapter 8, fig:qui-one-curve. Thirty heats of ten solids on one curve."""
+"""P6, Chapter 8, fig:qui-one-curve. The heats of eleven solids on one curve."""
 
 from _p6_08 import FACTOR, FULL, GREY, HEAT, SMALL, STEP_OF, TEN, WAY, curve, dots, graph, one_step, page, words
 from _p6_08 import THREE_R as FULL_HEAT
@@ -8,7 +8,7 @@ from chb.figlib import figure
 
 @figure("p6-08-one-curve-for-all", size=(FULL, 3.1), kind="graph",
         alt="Heat in parts of 3R from 0 to 1.1 against T divided by the step, from 0 to 2. The computed line rises steeply between 0.1 and "
-        "0.5 and flattens near 1. Most dots lie near it. Two of silicon and beryllium lie under it, and at the right the dots lie above "
+        "0.5 and flattens near 1. Most dots lie near it. Two of silicon and beryllium lie under it, two of boron far under it, and at the right the dots lie above "
         "it.")
 def f(c):
     page(c, FULL, 3.1)
@@ -28,9 +28,15 @@ def f(c):
     warm = [(t / STEP_OF[s], HEAT[s][t] / FULL_HEAT) for s in TEN for t in (200.0, 298.15) if t / STEP_OF[s] < 2]
     assert all(-0.09 < y - one_step(x) < 0.12 for x, y in warm)
     dots(c, g, warm, r=0.075)
-    for p in cold:
-        c.circle(tuple(g(*p)), 0.085, color=WAY, width=1.1, fill="white")
-    c.circle(tuple(g(1.18, 0.33)), 0.085, color=WAY, width=1.1, fill="white")
+    dots(c, g, cold, r=0.045, color=WAY)
+    dots(c, g, [(1.18, 0.33)], r=0.045, color=WAY)
+    boron = [(t / STEP_OF["B"], HEAT["B"][t] / FULL_HEAT) for t in (100.0, 200.0, 298.15)]
+    assert [f"{abs(one_step(x) - y):.2f}" for x, y in boron] == ["0.00", "0.15", "0.19"]
+    dots(c, g, boron[:1], r=0.045, color=WAY)
+    dots(c, g, boron[1:], r=0.075)
+    c.segment(g(boron[1][0] + 0.02, boron[1][1] - 0.01), g(0.53, 0.2), color=GREY, width=0.6)
+    c.segment(g(boron[2][0] + 0.01, boron[2][1] - 0.03), g(0.56, 0.25), color=GREY, width=0.6)
+    words(c, *g(0.55, 0.19), "boron", pos="right", size=SMALL)
     words(c, *g(1.22, 0.33), "at 100 K, used for the step", pos="right", color=WAY)
     dots(c, g, [(1.18, 0.23)])
     words(c, *g(1.22, 0.23), "at 200 and at 298 K", pos="right")

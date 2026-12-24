@@ -89,9 +89,10 @@ for _r in read("P6/heats-of-solids/extract/solids.csv"):
     HEAT.setdefault(_r["solid"], {})[float(_r["T_K"])] = float(_r["Cp_J_per_K_mol"]) / int(_r["atoms_in_formula"])
 STEP_OF = {s: theta_from(one_step, 100, h[100]) for s, h in HEAT.items()}
 EDGE_OF = {s: theta_from(all_tones, 100, h[100]) for s, h in HEAT.items()}
-DIAMOND = 6.115                                   # J/(K mol) at 298.15 K, janaf1998
+DIAMOND = 6.115                                   # J/(K mol) at 298.15 K, wagman1968: 1.4615 cal, page 106
 TEN = ("Pb", "KCl", "NaCl", "W", "Cu", "Mg", "Al", "Fe", "Si", "Be")
 assert [round(EDGE_OF[s]) for s in TEN] == [65, 225, 278, 312, 313, 319, 388, 412, 572, 1014], [EDGE_OF[s] for s in TEN]
+assert round(EDGE_OF["B"]) == 1215 and round(STEP_OF["B"]) == 705
 assert [round(STEP_OF[s]) for s in ("Pb", "Cu", "Al", "Si")] == [50, 236, 289, 408]
 
 COPPER = [(float(r["T_K"]), float(r["Cp_J_per_K_mol"])) for r in read("P6/heats-of-solids/extract/cold-metals.csv") if r["metal"] == "Cu"]

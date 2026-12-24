@@ -18,7 +18,7 @@ Peter Debye gave the count of the tones in 1912 [@wikipediadebyemodel2026]. We d
 
 ## Our numbers
 
-A program computed all curves of this chapter. The heats of eleven solids come from the tables of the NIST [@janaf1998], and the cold metals from a report of 1968 [@nsrds1968]. We typed the twelve lines of 1907 two times from a picture of the page. No person has compared our typing with the page, and no person has tried the two labs.
+A program computed all curves of this chapter. The heats of eleven solids come from the tables of the NIST [@janaf1998], the two numbers of diamond at 25 °C from an older table [@wagman1968], and the cold metals from a report of 1968 [@nsrds1968]. We typed the twelve lines of 1907 two times from a picture of the page. No person has compared our typing with the page, and no person has tried the two labs.
 
 We looked for an open table of the heat of diamond below 200 K and did not find one that we could read. So the cold test in this chapter is copper. In copper the electrons take a part of the heat, and we have taken it off with one number.
 

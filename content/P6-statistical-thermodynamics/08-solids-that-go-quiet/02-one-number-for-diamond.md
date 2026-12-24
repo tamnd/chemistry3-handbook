@@ -84,15 +84,17 @@ Compare diamond with lead. The steps are 1300 K and 50 K, a factor of 26. A lead
 
 ## One curve for all {#sec:qui-one-curve}
 
-In @eq:qui-einstein only the quotient $T/\theta_\mathrm{E}$ appears. So each solid has the same curve, stretched by its own number. Take the heat of ten solids at 100, 200 and 298 K. Give each solid one number, and draw all of them against $T/\theta_\mathrm{E}$.
+In @eq:qui-einstein only the quotient $T/\theta_\mathrm{E}$ appears. So each solid has the same curve, stretched by its own number. Take the heat of eleven solids at 100, 200 and 298 K. Give each solid one number, and draw all of them against $T/\theta_\mathrm{E}$.
 
 ::: figure fig:qui-one-curve {fig=p6-08-one-curve-for-all width=1}
-Thirty heats of ten solids [@janaf1998] over the temperature divided by the step of each solid. The step comes from the heat at 100 K. So the points at 100 K lie on the curve by our choice, and the open question is about the other twenty.
+The heats of eleven solids [@janaf1998] over the temperature divided by the step of each solid. The step comes from the heat at 100 K. So the points at 100 K lie on the curve by our choice, and the open question is about the other twenty-two.
 :::
 
 The points of silicon at 298 K and of aluminium at 200 K are neighbours in @fig:qui-one-curve. On one perfect curve, one solid at one temperature is the same as another solid at another temperature. Diamond at 1000 K does what copper does at 180 K. Physicists speak of corresponding states.
 
-Now look for the points that miss. Of the twenty, sixteen lie within 0.06 of the curve, in parts of $3R$. Lead and iron at 298 K lie higher, by 0.08 and 0.09. Silicon and beryllium at 200 K lie lower, by 0.09 and 0.06. So one number for each solid does much, and it does not do everything. @sec:qui-too-quiet finds the first reason in the cold.
+Now look for the points that miss. Of the twenty-two, sixteen lie within 0.06 of the curve, in parts of $3R$. Lead and iron at 298 K lie higher, by 0.08 and 0.09. Silicon and beryllium at 200 K lie lower, by 0.088 and 0.063. Boron misses most: it is too low by 0.15 at 200 K and by 0.19 at 298 K. At 100 K only the cheapest shakes of boron are awake. The step that they give is too low for all the others.
+
+So one number for each solid does much, and it does not do everything. @sec:qui-too-quiet goes on with this in the cold.
 
 ::: check chk:qui-lead-or-diamond
 @fig:qui-check-curves has four curves without names. They belong to lead, copper, silicon and diamond. *(a)* Which is which? *(b)* A fifth solid takes half of $3R$ at 100 K. How large is its step?

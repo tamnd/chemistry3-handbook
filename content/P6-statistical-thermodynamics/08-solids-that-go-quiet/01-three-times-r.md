@@ -5,7 +5,7 @@ title: Three times R
 Put three blocks on the table: lead, copper and diamond. Each block has one mole of atoms. They do not look alike at all.
 
 ::: figure fig:qui-three-blocks {fig=p6-08-three-blocks-one-mole width=1}
-One mole of atoms three times, drawn to one scale. Under each block stand its mass and the heat that it takes for one degree at 25 °C. The densities are from [@hubbell2004], the size of the cell of diamond from [@wyckoff1963], and the heats from [@janaf1998].
+One mole of atoms three times, drawn to one scale. Under each block stand its mass and the heat that it takes for one degree at 25 °C. The densities are from [@hubbell2004], the size of the cell of diamond from [@wyckoff1963], and the heats from [@janaf1998] and, for diamond, from [@wagman1968].
 :::
 
 The lead has 17 times the mass of the diamond. But look at the heats in @fig:qui-three-blocks. Lead takes 26.8 J for one degree and copper 24.4 J. The mass has no say in it. What counts is the *number* of atoms. Only the diamond is out of line, with 6.1 J.
@@ -34,7 +34,7 @@ Read the condition once more: *when all shakes are awake*. In 1819 nobody knew t
 @fig:qui-ten-solids shows how good the rule is at 25 °C. Eight of the twelve solids lie within 2 J/(K mol) of the line. Four lie below it: silicon, beryllium, boron and diamond. Do they have anything in common? They are light, and they are hard. Keep that in mind for the next section.
 
 ::: figure fig:qui-ten-solids {fig=p6-08-heat-per-mole-of-atoms width=1}
-The heat of one mole of atoms at 25 °C [@janaf1998]. The broken line is $3R$. For the two salts one mole of atoms is half a mole of the formula.
+The heat of one mole of atoms at 25 °C [@janaf1998], for diamond from [@wagman1968]. The broken line is $3R$. For the two salts one mole of atoms is half a mole of the formula.
 :::
 
 ## Two atoms, six shakes {#sec:qui-two-atoms}
