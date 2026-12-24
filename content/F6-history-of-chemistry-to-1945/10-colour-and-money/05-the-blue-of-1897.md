@@ -58,7 +58,7 @@ Look at @fig:dye-blue for a minute. Before 1897 the land goes up and down like t
 
 ## Three sources, three numbers {#sec:dye-three-sources}
 
-You could have looked it up in a much shorter way. An encyclopedia says that in 1897 7000 km² were under indigo, "mainly in India", and that the plants gave 19,000 tons of the dye in that year and 1000 tons in 1914 [@wikipediaindigo]. Do we need the old tables at all?
+You could have looked it up in a much shorter way. An encyclopedia says that in 1897 7000 km² were under indigo, "mainly in India", and that the plants gave 19,000 tons of the dye in that year and 1000 tons in 1914 [@wikipediaindigo2026]. Do we need the old tables at all?
 
 ::: example ex:dye-two-sources (Seven thousand or one million?)
 *Make the units equal.* One acre is 0.004047 km². So the 1,406,000 acres of the commission are

@@ -104,7 +104,7 @@ How many blue shirts can be dyed with one tonne of indigo?
 :::
 
 ::: exercise exr:dye-empress (Who says so?) {level=2 kind=context}
-"Mauve became a fashion because Queen Victoria and the Empress Eugénie wore it." You find this sentence on many pages, and an encyclopedia has a form of it too [@wikipediaperkin].
+"Mauve became a fashion because Queen Victoria and the Empress Eugénie wore it." You find this sentence on many pages, and an encyclopedia has a form of it too [@wikipediaperkin2026].
 
 1. What are the two claims in this sentence? Which of them would be easy to check, and where?
 2. Perkin, who was there, names two other things in his lectures: clamps for cotton, and the printers in France [@gardner1915, page 154; @jubilee1906, page 11]. Does this contradict the queen?

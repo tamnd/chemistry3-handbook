@@ -13,7 +13,7 @@ They were right to be careful. More people wear cotton than silk. A colour that 
 So here is a question for you. Why does the same violet, from the same bath, sit fast on one cloth and leave the other? The dyers of 1856 had a good word for it. A colouring matter has more *affinity* for wool and silk, which come from animals, than for cotton, hemp and flax, which come from plants [@crace1876, page 18]. It is a good word because it says what happens. It is a weak word because it does not say why.
 
 ::: remark rem:dye-today-hold (What we know today)
-Wool and silk are proteins. Their long molecules carry many places with an electric charge, and a dye molecule with the other charge is held there. Cotton is cellulose. It has almost no charged places, and a small dye molecule finds little to hold on to [@wikipediadye]. In 1856 nobody could say this, because nobody knew what a protein or a cellulose looks like.
+Wool and silk are proteins. Their long molecules carry many places with an electric charge, and a dye molecule with the other charge is held there. Cotton is cellulose. It has almost no charged places, and a small dye molecule finds little to hold on to [@wikipediadye2026]. In 1856 nobody could say this, because nobody knew what a protein or a cellulose looks like.
 :::
 
 ::: figure fig:dye-why-holds {fig=f6-10-why-colour-holds width=1}
@@ -24,7 +24,7 @@ Not known in 1856. The same dye before two fibres. The wool has many places that
 
 Now the good news from the dye house. People had solved the problem of cotton long before there was any chemistry to explain it. If the cloth will not hold the colour, give it something that holds both.
 
-The old dyers put a salt of a metal on the cloth first, often one of aluminium or iron. The metal sits fast in the fibre. The dye then sits fast on the metal. The French called such a salt *mordant*, from a Latin word for "to bite" [@wikipediamordant]. Frederick Crace-Calvert, a professor in Manchester, says what comes out. His book on dyeing was printed in 1876, after his death:
+The old dyers put a salt of a metal on the cloth first, often one of aluminium or iron. The metal sits fast in the fibre. The dye then sits fast on the metal. The French called such a salt *mordant*, from a Latin word for "to bite" [@wikipediamordant2026]. Frederick Crace-Calvert, a professor in Manchester, says what comes out. His book on dyeing was printed in 1876, after his death:
 
 > a dyed fabric may be considered as a ternary compound of tissue, metallic oxide, and colouring principle. This is the fundamental principle of the theory of mordants
 >

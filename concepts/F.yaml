@@ -1627,7 +1627,7 @@
     vi: thuốc nhuộm tổng hợp
   forms:
     en: [synthetic dyes]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/01-black-tar-violet-silk
   prerequisites: []
 - id: mordant
   term:
@@ -1635,14 +1635,14 @@
     vi: chất cầm màu
   forms:
     en: [mordants]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/02-what-the-dyers-knew
   prerequisites: []
 - id: research-laboratory
   term:
     en: research laboratory of a firm
   forms:
     en: [research laboratories of firms]
-  home: F6/10-colour-and-money
+  home: F6/10-colour-and-money/04-a-laboratory-as-a-machine
   prerequisites: []
 - id: fractional-crystallisation
   term:

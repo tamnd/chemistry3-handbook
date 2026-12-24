@@ -6,7 +6,7 @@ title: Indigo before the Works
 
 It is Saturday, 21 July 1860, and it is the rainy season in Calcutta. The first violet from London has been on sale for two and a half years. The blue in this room is much older, and it comes from a plant. Britain rules India, and four fifths of the world's indigo, one of the members says today, comes from here [@eden1860, page 33].
 
-But since last year farmers in many villages of Lower Bengal refuse to sow it [@wikipediaindigorevolt]. The minutes call them *ryots*, people who work a piece of land and pay a rent for it. There were fights, and arrests. So the government has set up a commission of five. One of them speaks for the planters, Mr Fergusson, and one for the owners of land, Baboo Chunder Mohun Chatterjee. For the ryots speaks a missionary, Mr Sale. No ryot sits at the table. But 134 people will be heard before the summer is over, and 77 of them are ryots [@buckland1901, page 189].
+But since last year farmers in many villages of Lower Bengal refuse to sow it [@wikipediaindigorevolt2026]. The minutes call them *ryots*, people who work a piece of land and pay a rent for it. There were fights, and arrests. So the government has set up a commission of five. One of them speaks for the planters, Mr Fergusson, and one for the owners of land, Baboo Chunder Mohun Chatterjee. For the ryots speaks a missionary, Mr Sale. No ryot sits at the table. But 134 people will be heard before the summer is over, and 77 of them are ryots [@buckland1901, page 189].
 
 Today an officer sits in the chair. Ashley Eden has been a magistrate in the indigo districts. Question 3573 asks if the ryots grow indigo of their own free will.
 
@@ -34,7 +34,7 @@ These are not stupid points. If the third one is right, then nobody is forced, a
 
 ## One beegah {#sec:dye-one-beegah}
 
-Question 3646 asks for numbers, and Eden has brought them. The unit is the *beegah*, a piece of land. How large is it? In Bengal it is now counted as about a third of an acre, a square of 37 metres [@wikipediabigha]. A writer of 1823 warns that its size "differs in almost every province" [@hobsonjobson1903, page 79]. For our sum the size does not matter, because cost and payment are for the same beegah.
+Question 3646 asks for numbers, and Eden has brought them. The unit is the *beegah*, a piece of land. How large is it? In Bengal it is now counted as about a third of an acre, a square of 37 metres [@wikipediabigha2026]. A writer of 1823 warns that its size "differs in almost every province" [@hobsonjobson1903, page 79]. For our sum the size does not matter, because cost and payment are for the same beegah.
 
 ::: example ex:dye-a-field-in-bengal (What one field leaves)
 *First land: good land that could carry tobacco.* To grow indigo on one beegah costs the ryot 13 rupees 6 annas, with the rent. The field gives 20 bundles of plants, each as thick as a chain of six feet can go around [@indigo1861, page 26], and for them he gets 4 rupees. A rupee has 16 annas.
