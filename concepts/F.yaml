@@ -1464,6 +1464,7 @@
 - id: adjacency-list
   term:
     en: table of neighbours
+    vi: bảng láng giềng
   forms:
     en: [tables of neighbours]
   home: F5/11-graphs/01-two-lists
@@ -1471,6 +1472,7 @@
 - id: ring-count
   term:
     en: ring count
+    vi: số vòng
   forms:
     en: [ring counts]
   home: F5/11-graphs/04-bonds-minus-atoms
