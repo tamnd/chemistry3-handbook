@@ -31,7 +31,7 @@ chbFigure("match-the-depth", (function () {
         '<path d="M' + x + " " + (y - r) + "A" + r + " " + r + " 0 0 0 " + x + " " + (y + r) + 'Z" fill="' + colour(KNOWN) + '"/>' +
         '<path d="M' + x + " " + (y - r) + "A" + r + " " + r + " 0 0 1 " + x + " " + (y + r) + 'Z" fill="' + colour(same(v)) + '"/>' +
         '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="none" stroke="#5B6472"/>' +
-        '<text class="num" x="' + x + '" y="192" text-anchor="middle">' + (vi ? "mắt nhìn từ trên xuống thấy" : "what the eye sees from above") + "</text>";
+        '<text class="num" x="' + x + '" y="192" text-anchor="middle">' + (vi ? "điều con mắt thấy từ trên" : "what the eye sees from above") + "</text>";
     },
   };
 })());

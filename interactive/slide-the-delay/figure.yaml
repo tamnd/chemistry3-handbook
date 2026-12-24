@@ -9,10 +9,10 @@ inputs:
     start: 0.5
 readout:
   - key: hidden
-    label: {en: "Hidden band, percent of its largest height", vi: "Dải ẩn, phần trăm của chiều cao lớn nhất"}
+    label: {en: "Hidden band, percent of its largest height", vi: "Dải ẩn, phần trăm của độ cao lớn nhất"}
     digits: 0
   - key: product
-    label: {en: "Band of the product, percent of its largest height", vi: "Dải của sản phẩm, phần trăm của chiều cao lớn nhất"}
+    label: {en: "Band of the product, percent of its largest height", vi: "Dải của sản phẩm, phần trăm của độ cao lớn nhất"}
     digits: 0
 say:
   before:

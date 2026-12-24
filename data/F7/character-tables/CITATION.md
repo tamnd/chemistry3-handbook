@@ -1,6 +1,6 @@
 # Citation
 
-Own calculation. The tables come from `figs/F7/_f7_groups.py` of this repository. That program builds each group from one to four moves, finds its classes, and tests the length of the rows and the right angles between them.
+Own calculation, so there is no source to fetch. The tables come from `figs/F7/_f7_groups.py` of this repository, <https://github.com/tamnd/chemistry3-handbook>. That program builds each group from one to four moves, finds its classes, and tests the length of the rows and the right angles between them.
 
 ## Files
 
@@ -10,7 +10,9 @@ Own calculation. The tables come from `figs/F7/_f7_groups.py` of this repository
 
 ## Check
 
-`python make.py --check` computes the tables again, compares them with the file, and tests that each row has the length one and that two rows give zero.
+The source is a calculation, so `SHA256SUMS` has the checksum of the program in this folder.
+
+`python fetch.py --check` computes the tables again, compares them with the file, and tests that each row has the length one and that two rows give zero.
 
 ## Uncertainty
 

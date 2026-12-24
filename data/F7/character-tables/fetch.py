@@ -2,8 +2,8 @@
 """The tables of characters of Volume F7 as a file, from figs/F7/_f7_groups.py. Nobody typed them here.
 
 usage:
-  python make.py --check     compute the tables again and compare them with extract/
-  python make.py --write     write extract/character-tables.csv
+  python fetch.py --check     compute the tables again and compare them with extract/
+  python fetch.py --write     write extract/character-tables.csv
 """
 
 import csv

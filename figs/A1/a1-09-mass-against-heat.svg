@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-09-mass-against-heat from figs/A1/a1-09-mass-against-heat.py, function steps; fig:grv-steps -->
-<metadata id="m3-figure">{"name": "a1-09-mass-against-heat", "source": "figs/A1/a1-09-mass-against-heat.py", "function": "steps", "labels": ["fig:grv-steps"], "sha256": "9a6a9bde9602920b3c14d842cfd0ed877dca13b6225f4737018cd026340dbd69", "kind": "graph", "alt": "A curve of mass against temperature with four flat pieces and three slopes. 17.61 milligrams, calcium oxalate with one water, then 15.44, calcium oxalate, from 250 degrees; 12.06, calcium carbonate, from 550 degrees; 6.76, calcium oxide, from 800 degrees. At the slopes water, carbon monoxide and carbon dioxide leave."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-mass-against-heat", "source": "figs/A1/a1-09-mass-against-heat.py", "function": "steps", "labels": ["fig:grv-steps"], "sha256": "59ecb3b453ddc8917d1271e123b336b490a17071696da7e016da25cfe116372b", "kind": "graph", "alt": "A curve of mass against temperature with four flat pieces and three slopes. 17.61 milligrams, calcium oxalate with one water, then 15.44, calcium oxalate, from 250 degrees; 12.06, calcium carbonate, from 550 degrees; 6.76, calcium oxide, from 800 degrees. At the slopes water, carbon monoxide and carbon dioxide leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
