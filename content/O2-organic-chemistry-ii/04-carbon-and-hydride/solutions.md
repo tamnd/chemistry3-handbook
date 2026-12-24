@@ -233,7 +233,7 @@ Two equal groups give the same pair of halves. For question 4 count OH as one of
 
 2. Methanol has H, H, H, so $n = 1$. Ethanol has H, H, methyl, so 2. Propan-2-ol has H, methyl, methyl, so 2. Butan-2-ol has H, methyl, ethyl, so 3. 3-Methylhexan-3-ol has methyl, ethyl, propyl, so 3.
 
-3. An ester gives two equal groups from the reagent, and they are carbon groups. Of the five only propan-2-ol has two equal carbon groups. The third group is H, so the ester has H on its C=O.
+3. With an ester two equal groups come from the reagent, and here they are carbon groups. Of the five only propan-2-ol has two equal carbon groups. The third group is H, so the ester has H on its C=O.
 
 4. The carbon atom needs four different groups. OH is one of them, so the other three must all be different, and $n = 3$. From a flat C=O group both hands come in equal parts, as long as nothing else in the glass has a hand.
 :::

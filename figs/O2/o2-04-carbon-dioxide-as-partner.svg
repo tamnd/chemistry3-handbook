@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o2-04-carbon-dioxide-as-partner from figs/O2/o2-04-carbon-dioxide-as-partner.py, function co2; fig:gri-co2 -->
-<metadata id="m3-figure">{"name": "o2-04-carbon-dioxide-as-partner", "source": "figs/O2/o2-04-carbon-dioxide-as-partner.py", "function": "co2", "labels": ["fig:gri-co2"], "sha256": "fc267a83d79c9fa56ef7fce6a0d61e2a99457fb175a24a7826c19a4820cd2221", "kind": "structure", "alt": "Propylmagnesium bromide plus carbon dioxide gives butanoic acid after a second step. The carbon atom of carbon dioxide has a pale spot, and the same atom has it in the acid. The new bond is thick."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-carbon-dioxide-as-partner", "source": "figs/O2/o2-04-carbon-dioxide-as-partner.py", "function": "co2", "labels": ["fig:gri-co2"], "sha256": "677e59fad9fd7ae528c4acfe4e14e7555a83c5aa4877b6cdf4d484f99a0875d0", "kind": "structure", "alt": "Propylmagnesium bromide plus carbon dioxide gives butanoic acid after a second step. The carbon atom of carbon dioxide has a pale spot, and the same atom has it in the acid. The new bond is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

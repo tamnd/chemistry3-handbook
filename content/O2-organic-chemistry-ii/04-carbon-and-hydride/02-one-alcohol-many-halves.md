@@ -98,7 +98,7 @@ Compare this with an exchange by SN2, where a haloalkane shall take up a carbon 
 
 ::: check chk:gri-which-halves
 1. @fig:gri-check-halves has three alcohols. Find all pairs of halves for each one, with carbon and with hydrogen.
-2. Which of the three can be made from an ester and two parts of one reagent?
+2. Which of the three can be made from an ester and two parts of one carbon reagent?
 3. An alcohol was made from methanal. What do you know about its OH group?
 4. A plan says: "Heptan-4-one and the propyl reagent give 4-propylheptan-4-ol." How many different carbon cuts does this alcohol have?
 :::

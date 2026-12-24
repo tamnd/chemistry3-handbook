@@ -70,11 +70,11 @@ def ends(d, m, n):
     return p + r[0] * u, q - r[1] * u
 
 
-def cut(c, d, m, n, long=0.42, colour=OUT, words="", side=1):
-    """A dotted line across the middle of a bond. words stand at its end on the left of the way from m to n, or on the right for side=-1."""
+def cut(c, d, m, n, long=0.42, colour=OUT, words="", side=1, place=0.5):
+    """A dotted line across the middle of a bond. words stand at its end on the left of the way from m to n, or on the right for side=-1. place is the part of the way from m to n."""
     p, q = ends(d, m, n)
     u = (q - p) / np.linalg.norm(q - p)
-    v, o = side * np.array([-u[1], u[0]]), (p + q) / 2
+    v, o = side * np.array([-u[1], u[0]]), p + place * (q - p)
     c.segment(o - long * v, o + long * v, color=colour, width=1.7, dash="dotted")
     if words:
         disc(c, o + (long + 0.2) * v, words, colour)

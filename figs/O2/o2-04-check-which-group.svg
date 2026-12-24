@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="84.32pt" viewBox="0 0 386.72 84.32">
 <!-- figure o2-04-check-which-group from figs/O2/o2-04-check-which-group.py, function check; fig:gri-check-group -->
-<metadata id="m3-figure">{"name": "o2-04-check-which-group", "source": "figs/O2/o2-04-check-which-group.py", "function": "check", "labels": ["fig:gri-check-group"], "sha256": "af6646949de98b6a8ca8d07b1a350a0cb7f353dce64d9ce57ce99927577d9c53", "kind": "drawing", "alt": "The skeleton of methyl 6-oxoheptanoate: a chain of seven carbon atoms with a C=O group on the second atom from the left end, and a COOCH3 group at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-check-which-group", "source": "figs/O2/o2-04-check-which-group.py", "function": "check", "labels": ["fig:gri-check-group"], "sha256": "6cce87dea9bcb15844ba36cac6938f1011b814591e552ed679262eac2b0d905f", "kind": "drawing", "alt": "The skeleton of methyl 6-oxoheptanoate: a chain of seven carbon atoms with a C=O group on the second atom from the left end, and a COOCH3 group at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

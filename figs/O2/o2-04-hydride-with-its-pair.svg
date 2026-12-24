@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o2-04-hydride-with-its-pair from figs/O2/o2-04-hydride-with-its-pair.py, function pair; fig:gri-hydride-pair -->
-<metadata id="m3-figure">{"name": "o2-04-hydride-with-its-pair", "source": "figs/O2/o2-04-hydride-with-its-pair.py", "function": "pair", "labels": ["fig:gri-hydride-pair"], "sha256": "45b5e62b5c660757287da0357c766347874c82a145f1f1a75713c2ee15abd3ad", "kind": "drawing", "alt": "Three hydrogen atoms in a row. The proton H plus is a bare small dot with no electron, and it takes a pair. The hydrogen atom has one electron in a pale cloud. The hydride ion H minus has two electrons in a larger cloud, and it brings a pair."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-hydride-with-its-pair", "source": "figs/O2/o2-04-hydride-with-its-pair.py", "function": "pair", "labels": ["fig:gri-hydride-pair"], "sha256": "ea9f2a6cf089d74872ce9165b9b1c2d51f5473c618a0db5c05c7ac102ac5cb12", "kind": "drawing", "alt": "Three hydrogen atoms in a row. The proton H plus is a bare small dot with no electron, and it takes a pair. The hydrogen atom has one electron in a pale cloud. The hydride ion H minus has two electrons in a larger cloud, and it brings a pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

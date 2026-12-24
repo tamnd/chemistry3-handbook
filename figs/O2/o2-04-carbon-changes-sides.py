@@ -14,7 +14,7 @@ _o2_charge.RADIUS.setdefault("Mg", 1.73)
 
 @figure("o2-04-carbon-changes-sides", size=(FULL, H), kind="structure",
         alt="Two charge maps with the carbon atom at the left. In bromomethane the end with carbon and its hydrogen atoms is blue, poor, and the bromine end is pale red. In methylmagnesium "
-            "bromide the end with carbon is red, rich, the magnesium in the middle is blue, and the bromine end is red again.")
+            "bromide the end with carbon is nearly white with a red edge, the magnesium in the middle is strongly blue, and the bromine end is red.")
 def sides(c):
     page(c, FULL, H)
     for x, name, words in ((3.1, "bromomethane", "bromomethane"), (9.5, "methylmagnesium-bromide", "methylmagnesium bromide")):

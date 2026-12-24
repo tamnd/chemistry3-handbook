@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-04-lactate-one-hand from figs/O2/o2-04-lactate-one-hand.py, function one_hand; fig:gri-one-hand -->
-<metadata id="m3-figure">{"name": "o2-04-lactate-one-hand", "source": "figs/O2/o2-04-lactate-one-hand.py", "function": "one_hand", "labels": ["fig:gri-one-hand"], "sha256": "1390ba78e2423e33e503fab016619f65d20a8e66fac96e4c50b2b986ff53a542", "kind": "drawing", "alt": "Two rows. Above, in a flask, pyruvate lies flat, a hydride comes from above and one from below, and both hands of lactate are made, half and half. Below, in the enzyme, the ring of NADH lies over pyruvate and gives its hydride from above, a wall of the enzyme lies under it, and only L-lactate is made."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-lactate-one-hand", "source": "figs/O2/o2-04-lactate-one-hand.py", "function": "one_hand", "labels": ["fig:gri-one-hand"], "sha256": "3b54fe5d8d2002f99719fd16e5fe1924cb787cd3098304dd515c4176e7c62933", "kind": "drawing", "alt": "Two rows. Above, in a flask, pyruvate lies flat, a hydride comes from above and one from below, and both hands of lactate are made, half and half. Below, in the enzyme, the ring of NADH lies over pyruvate and gives its hydride from above, a wall of the enzyme lies under it, and only L-lactate is made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

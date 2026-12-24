@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o2-04-phosphorus-takes-oxygen from figs/O2/o2-04-phosphorus-takes-oxygen.py, function pays; fig:gri-pays -->
-<metadata id="m3-figure">{"name": "o2-04-phosphorus-takes-oxygen", "source": "figs/O2/o2-04-phosphorus-takes-oxygen.py", "function": "pays", "labels": ["fig:gri-pays"], "sha256": "7773b2c12b19b95dde00c5b316596940cfeff374be5ac9f71adf6ab3a954d573", "kind": "energy-profile", "alt": "Three levels that go down like stairs. Methanal and an ylide with three methyl groups on phosphorus at zero, the ring of four 150 kilojoules per mole lower, and ethene with the oxide of phosphorus 240 kilojoules per mole below the start. Dashed lines join the levels."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-phosphorus-takes-oxygen", "source": "figs/O2/o2-04-phosphorus-takes-oxygen.py", "function": "pays", "labels": ["fig:gri-pays"], "sha256": "fc08ac87fb5c8e39a8b731f458417e002cf711d8a8f4f344d726d1c1f8e28354", "kind": "energy-profile", "alt": "Three levels that go down like stairs. Methanal and an ylide with three methyl groups on phosphorus at zero, the ring of four 150 kilojoules per mole lower, and ethene with the oxide of phosphorus 240 kilojoules per mole below the start. Dashed lines join the levels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

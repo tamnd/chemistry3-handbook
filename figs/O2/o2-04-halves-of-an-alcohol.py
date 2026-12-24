@@ -14,7 +14,7 @@ H = 3.6
 ALCOHOLS = (
     ("pentan-2-ol", 7.9, 4, -1, ((4, 5, "1", 1), (3, 4, "2", 1)),
      (("butanal", "methylmagnesium-bromide", True), ("ethanal", "propylmagnesium-bromide", True), ("pentan-2-one", "mild hydride", True))),
-    ("3-methylhexan-3-ol", 7.75, 4, 0, ((4, 5, "1", -1), (4, 7, "2", 1), (3, 4, "3", -1)),
+    ("3-methylhexan-3-ol", 7.75, 4, 0, ((4, 5, "1", -1), (4, 7, "2", 1), (3, 4, "3", 1)),
      (("hexan-3-one", "methylmagnesium-bromide", True), ("pentan-2-one", "ethylmagnesium-bromide", True), ("butan-2-one", "propylmagnesium-bromide", True))),
     ("butane-1-3-diol", 7.5, 2, 1, ((1, 2, "1", 1), (2, 4, "2", 1)),
      (("3-hydroxypropanal", "methylmagnesium-bromide", False), ("ethanal", "2-hydroxyethylmagnesium-bromide", False), ("4-hydroxybutan-2-one", "mild hydride", True))))
@@ -35,7 +35,7 @@ def halves(c):
         if way:
             hydrogen(c, d.atom(centre), way)
         for a, b, words, side in cuts:
-            cut(c, d, a, b, long=0.27, words=words, side=side)
+            cut(c, d, a, b, long=0.27, words=words, side=side, place=0.3 if (name, words) == ("3-methylhexan-3-ol", "3") else 0.5)
         say(c, x0 + 2.19, 6.3, name.replace("butane-1-3-diol", "butane-1,3-diol"), "mutedtext")
         for j, (partner, giving, good) in enumerate(pairs):
             y = 5.05 - 1.95 * j

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o2-04-carbon-adds from figs/O2/o2-04-carbon-adds.py, function carbon_adds; fig:gri-carbon-adds -->
-<metadata id="m3-figure">{"name": "o2-04-carbon-adds", "source": "figs/O2/o2-04-carbon-adds.py", "function": "carbon_adds", "labels": ["fig:gri-carbon-adds"], "sha256": "537ce5c52706495fec95414843ffa257179e9ef9b3f88fa7f50a139e8f301f3f", "kind": "mechanism", "alt": "Three drawings. First methylmagnesium bromide and ethanal: one arrow goes from the bond between carbon and magnesium to the carbon atom of C=O, and one from the second bond of C=O to oxygen. Then the new molecule with a negative oxygen atom, beside MgBr with a plus, and water: an arrow goes from oxygen to a hydrogen atom of water. Last the alcohol propan-2-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-carbon-adds", "source": "figs/O2/o2-04-carbon-adds.py", "function": "carbon_adds", "labels": ["fig:gri-carbon-adds"], "sha256": "d2ecc2cd5e8d02a22ed11dd23608cce48dd9e214da2d55105579b88e346ce75b", "kind": "mechanism", "alt": "Three drawings. First methylmagnesium bromide and ethanal: one arrow goes from the bond between carbon and magnesium to the carbon atom of C=O, and one from the second bond of C=O to oxygen. Then the new molecule with a negative oxygen atom, beside MgBr with a plus, and water: an arrow goes from oxygen to a hydrogen atom of water. Last the alcohol propan-2-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

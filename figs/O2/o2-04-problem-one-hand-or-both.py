@@ -9,12 +9,12 @@ H = 2.05
 
 
 @figure("o2-04-problem-one-hand-or-both", size=(FULL, H), kind="drawing",
-        alt="Three flat molecules, each on a leaning plate, with the oxygen atom at the right, one group at the back left and one at the front left. First acetone with two CH3 groups. Then butan-2-one with "
+        alt="Three flat molecules, each on a leaning plate, with the oxygen atom at the right, one group at the back left and one at the front left. First acetone with two CH3 groups. Then butanone with "
             "C2H5 behind and CH3 in front. Last pentan-3-one with two C2H5 groups. A hydride stands above and one below each plate, with an arrow to the carbon atom.")
 def hands(c):
     page(c, FULL, H)
     me, et = r"\mathrm{CH_3}", r"\mathrm{C_2H_5}"
-    for x, name, back, front in ((2.35, "acetone", me, me), (6.85, "butan-2-one", et, me), (11.35, "pentan-3-one", et, et)):
+    for x, name, back, front in ((2.35, "acetone", me, me), (6.85, "butanone", et, me), (11.35, "pentan-3-one", et, et)):
         y = 2.75
         flat(c, x, y, r"\mathrm{O}", back, front, long=0.95)
         for s in (1, -1):

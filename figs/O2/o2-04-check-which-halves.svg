@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="87.92pt" viewBox="0 0 386.72 87.92">
 <!-- figure o2-04-check-which-halves from figs/O2/o2-04-check-which-halves.py, function check; fig:gri-check-halves -->
-<metadata id="m3-figure">{"name": "o2-04-check-which-halves", "source": "figs/O2/o2-04-check-which-halves.py", "function": "check", "labels": ["fig:gri-check-halves"], "sha256": "5d8667d3345f9f736d43fd6716511fd9f4d0c62c64333ca91b4dd266e296769a", "kind": "drawing", "alt": "Three skeletons. A is butan-2-ol: OH on the second carbon atom of a chain of four. B is 2-methylpropan-2-ol: OH on a carbon atom with three methyl groups. C is hexan-1-ol: OH at the end of a chain of six."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-check-which-halves", "source": "figs/O2/o2-04-check-which-halves.py", "function": "check", "labels": ["fig:gri-check-halves"], "sha256": "3933dd9f2dfc83efc68f758b164a86495b1db58e25d3dce4e925aba4e6ad521e", "kind": "drawing", "alt": "Three skeletons. A is butan-2-ol: OH on the second carbon atom of a chain of four. B is 2-methylpropan-2-ol: OH on a carbon atom with three methyl groups. C is hexan-1-ol: OH at the end of a chain of six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

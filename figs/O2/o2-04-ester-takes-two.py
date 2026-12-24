@@ -21,6 +21,7 @@ def ester(c):
     state(c, m, 2, x + 1.75, 4.9, bond=0.8)
     go(c, 0.25, 1.6, 1.2)
     move(c, "L", 0.8, 2.0)
+    say(c, 0.25, 1.1, r"$\mathrm{C_2H_5O^-}$ leaves", "mutedtext", "right")
     d, _ = state(c, m, 3, 1.75, 1.7, bond=0.8, letters=(10,))
     x = d.box[2] + 0.35
     go(c, x, 1.6, 1.2)

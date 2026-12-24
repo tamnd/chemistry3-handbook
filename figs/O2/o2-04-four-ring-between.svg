@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o2-04-four-ring-between from figs/O2/o2-04-four-ring-between.py, function ring; fig:gri-four-ring -->
-<metadata id="m3-figure">{"name": "o2-04-four-ring-between", "source": "figs/O2/o2-04-four-ring-between.py", "function": "ring", "labels": ["fig:gri-four-ring"], "sha256": "42ab6d8ab1d8fb3b4e581614ffabacf339060f473d76a27dd8c852b338145cb4", "kind": "mechanism", "alt": "Three drawings with Ph for each ring on phosphorus. First the ylide and ethanal: the pair on carbon goes to C=O, and the pair of C=O goes to phosphorus. Then a ring of four atoms, carbon, carbon, oxygen and phosphorus, with two arrows that open it. Last propene and triphenylphosphine oxide."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-four-ring-between", "source": "figs/O2/o2-04-four-ring-between.py", "function": "ring", "labels": ["fig:gri-four-ring"], "sha256": "fb40c3b17364b237fd760f7471bb1c0121708ce1dc124236822cf62cdc6c2d5c", "kind": "mechanism", "alt": "Three drawings with Ph for each ring on phosphorus. First the ylide and ethanal: the pair on carbon goes to C=O, and the pair of C=O goes to phosphorus. Then a ring of four atoms, carbon, carbon, oxygen and phosphorus, with two arrows that open it. Last propene and triphenylphosphine oxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

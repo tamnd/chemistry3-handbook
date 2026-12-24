@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o2-04-carbon-changes-sides from figs/O2/o2-04-carbon-changes-sides.py, function sides; fig:gri-changes-sides -->
-<metadata id="m3-figure">{"name": "o2-04-carbon-changes-sides", "source": "figs/O2/o2-04-carbon-changes-sides.py", "function": "sides", "labels": ["fig:gri-changes-sides"], "sha256": "d151fa7a3b7b76df8a2dd06396628ecc4d677c07c72318c58887f8f2246911cf", "kind": "structure", "alt": "Two charge maps with the carbon atom at the left. In bromomethane the end with carbon and its hydrogen atoms is blue, poor, and the bromine end is pale red. In methylmagnesium bromide the end with carbon is red, rich, the magnesium in the middle is blue, and the bromine end is red again."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-carbon-changes-sides", "source": "figs/O2/o2-04-carbon-changes-sides.py", "function": "sides", "labels": ["fig:gri-changes-sides"], "sha256": "4afd099da8f343bde074f9d6f6d7ba4d00a1da14975f7900fb0afa505fcf2999", "kind": "structure", "alt": "Two charge maps with the carbon atom at the left. In bromomethane the end with carbon and its hydrogen atoms is blue, poor, and the bromine end is pale red. In methylmagnesium bromide the end with carbon is nearly white with a red edge, the magnesium in the middle is strongly blue, and the bromine end is red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

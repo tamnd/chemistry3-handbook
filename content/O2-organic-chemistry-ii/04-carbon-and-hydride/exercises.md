@@ -123,7 +123,7 @@ The carbon atom with OH in an alcohol holds three more groups. A group can be H 
 
 1. Let $n$ be the number of *different* groups among the three. Show that there are $n$ plans in which a giver brings one of them to C=O.
 2. Which $n$ belongs to methanol, to ethanol, to propan-2-ol, to butan-2-ol and to 3-methylhexan-3-ol?
-3. Which of the plans in question 2 can use an ester and two equal parts?
+3. Which of the alcohols in question 2 can be made from an ester and two equal parts of a *carbon* reagent?
 4. When is the alcohol made in two hands? Give the answer with $n$.
 :::
 

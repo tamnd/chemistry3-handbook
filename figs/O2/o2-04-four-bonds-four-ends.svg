@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o2-04-four-bonds-four-ends from figs/O2/o2-04-four-bonds-four-ends.py, function four_bonds; fig:gri-four-bonds -->
-<metadata id="m3-figure">{"name": "o2-04-four-bonds-four-ends", "source": "figs/O2/o2-04-four-bonds-four-ends.py", "function": "four_bonds", "labels": ["fig:gri-four-bonds"], "sha256": "5ef08368c62a4269b2f8f0b026468259381b7dc27b4c309445a984116468795a", "kind": "drawing", "alt": "Four rows with a bond of carbon each: to oxygen, chlorine, magnesium and lithium. Beside each bond a bar starts at a line in the middle. The bars of oxygen, 0.89, and of chlorine, 0.61, go to the left, where the partner pulls more and carbon is poor, with a plus. The bars of magnesium, 1.24, and of lithium, 1.57, go to the right, where carbon pulls more and is rich, with a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-four-bonds-four-ends", "source": "figs/O2/o2-04-four-bonds-four-ends.py", "function": "four_bonds", "labels": ["fig:gri-four-bonds"], "sha256": "5b470c3f5f676ae1e922cfd590b7ff8359acd860e209e17fd6f65452c79091a1", "kind": "drawing", "alt": "Four rows with a bond of carbon each: to oxygen, chlorine, magnesium and lithium. Beside each bond a bar starts at a line in the middle. The bars of oxygen, 0.89, and of chlorine, 0.61, go to the left, where the partner pulls more and carbon is poor, with a plus. The bars of magnesium, 1.24, and of lithium, 1.57, go to the right, where carbon pulls more and is rich, with a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

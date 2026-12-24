@@ -6,9 +6,9 @@ title: Carbon and Hydride as Nucleophiles
 Pentan-2-ol, drawn two times, with a dotted line through one bond. The left line cuts off a piece with one carbon atom, and the right line a piece with three. Each cut is a way to make this alcohol.
 :::
 
-Two glasses stand on a table. In both of them is pentan-2-ol, a clear liquid with five carbon atoms and one OH group. You may measure what you like: the boiling temperature, the density, the spectra. The two glasses agree in everything.
+Two beakers stand on a table. In both of them is pentan-2-ol, a clear liquid with five carbon atoms and one OH group. You may measure what you like: the boiling temperature, the density, the spectra. The two beakers agree in everything.
 
-But they do not have the same history. In the left glass each molecule was joined from an aldehyde with four carbon atoms and a piece with one. In the right glass it was joined from an aldehyde with two carbon atoms and a piece with three. The molecule keeps no memory of this. Nothing in its shape shows which bond is the young one.
+But they do not have the same history. In the left beaker each molecule was joined from an aldehyde with four carbon atoms and a piece with one. In the right beaker it was joined from an aldehyde with two carbon atoms and a piece with three. The molecule keeps no memory of this. Nothing in its shape shows which bond is the young one.
 
 This sounds like a loss, and for a chemist it is a gift. If a molecule does not care how it was made, then you are free to choose. You look at the drawing, put a dotted line through a bond, and ask: could these two halves find each other? @fig:gri-opening shows two such lines.
 

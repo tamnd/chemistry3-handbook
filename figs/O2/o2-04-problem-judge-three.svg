@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o2-04-problem-judge-three from figs/O2/o2-04-problem-judge-three.py, function judge; fig:gri-problem-judge -->
-<metadata id="m3-figure">{"name": "o2-04-problem-judge-three", "source": "figs/O2/o2-04-problem-judge-three.py", "function": "judge", "labels": ["fig:gri-problem-judge"], "sha256": "7148c4c4670f5d3549d4515b2c4938d061e92008b124cd5714d31eb58d5f8b6c", "kind": "mechanism", "alt": "Three drawings of the ion BH4 minus beside acetone. A: an arrow from a B-H bond to the carbon atom of C=O, and an arrow from the second bond of C=O to oxygen. B: the first arrow starts at the minus sign on boron, and the second is as in A. C: only the arrow from the B-H bond to carbon, and none to oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-problem-judge-three", "source": "figs/O2/o2-04-problem-judge-three.py", "function": "judge", "labels": ["fig:gri-problem-judge"], "sha256": "2fbb83332d98f5ef138635d2af15c4beee504842e6780123a23002aa52ea850a", "kind": "mechanism", "alt": "Three drawings of the ion BH4 minus beside acetone. A: an arrow from a B-H bond to the carbon atom of C=O, and an arrow from the second bond of C=O to oxygen. B: the first arrow starts at the minus sign on boron, and the second is as in A. C: only the arrow from the B-H bond to carbon, and none to oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

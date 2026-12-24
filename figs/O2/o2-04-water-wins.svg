@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o2-04-water-wins from figs/O2/o2-04-water-wins.py, function wins; fig:gri-water-wins -->
-<metadata id="m3-figure">{"name": "o2-04-water-wins", "source": "figs/O2/o2-04-water-wins.py", "function": "wins", "labels": ["fig:gri-water-wins"], "sha256": "15f7237d0de3f0c6bb9ae1351c591fe145ffbcfc97f9c127ef348e81ddee7276", "kind": "energy-profile", "alt": "A level in the middle holds the methyl reagent. To the left a low pass leads down to methane, 140 kilojoules per mole deep, the way of water. To the right a higher pass leads down to the alkoxide of an alcohol, 170 kilojoules per mole deep, the way of acetone. The passes are drawn without a number."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-water-wins", "source": "figs/O2/o2-04-water-wins.py", "function": "wins", "labels": ["fig:gri-water-wins"], "sha256": "dfa764861fdd4ad9ad6bf86ebb2ccfca1075fe66ff3b7abc37929a3b6ae3ab40", "kind": "energy-profile", "alt": "A level in the middle holds the methyl reagent. To the left a low pass leads down to methane, 140 kilojoules per mole deep, the way of water. To the right a higher pass leads down to the alkoxide of an alcohol, 170 kilojoules per mole deep, the way of acetone. The passes are drawn without a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

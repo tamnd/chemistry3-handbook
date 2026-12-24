@@ -27,7 +27,7 @@ $$ K = \frac{K_\mathrm{a}(\ce{H2O})}{K_\mathrm{a}(\ce{RH})} = 10^{\,\mathrm{p}K_
 
 *How sure is this?* The 56 is an estimate, for nobody can measure such a weak acid in water. Suppose that it is wrong by 4 units and should be 60. Then the constant is $10^{46}$. The two differ by a factor of 10,000, and the answer is the same: at the end no reagent is left as long as there is water.
 
-*Check.* One mole has $6 \times 10^{23}$ molecules. With a constant of this size, less than one molecule of a whole mole would stay. A number like this means "all of it", and nothing finer.
+*Check.* One mole has $6 \times 10^{23}$ molecules. With equal amounts of reagent and water, about 600 molecules of a whole mole would stay. With one mole of water to spare, not even one would. A number like this means "all of it", and nothing finer.
 :::
 
 So the answer to the question on the first page is the third one. The reagent is gone before the aldehyde comes.
