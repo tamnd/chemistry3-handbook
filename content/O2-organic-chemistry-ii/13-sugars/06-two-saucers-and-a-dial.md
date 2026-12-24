@@ -4,7 +4,7 @@ title: Two Saucers and a Dial
 
 The first lab needs a shelf, a week and a little patience. The second one needs a pencil and the readings of two men who sat in a dark room in Washington in the 1930s. **Not yet tested by a person.** No reader has done them for the book, and we would like to hear how it went.
 
-::: lab lab:sug-two-saucers (Two saucers) {kind=home kit=kitchen adult=true materials="honey 5 g, sugar 5 g, warm-water 5 mL, hand-lens 1 piece, paper 2 pieces"}
+::: lab lab:sug-two-saucers (Two saucers) {kind=home kit=kitchen,pharmacy adult=true materials="honey 5 g, sugar 5 g, warm-water 5 mL, water 1 L, hand-lens 1 piece, paper 2 pieces, safety-glasses 1 piece"}
 
 You need five minutes on the first day and two minutes on each of the next seven.
 
@@ -12,11 +12,12 @@ You need five minutes on the first day and two minutes on each of the next seven
 
 ::: safety
 
-- **No food:** write "LAB, do not eat" on a slip of paper and lay it beside the saucers. Nobody tastes anything of this lab, on no day.
+- **No food:** write "LAB, do not eat" on a slip of paper and lay it beside the saucers. Nobody tastes anything of this lab, on any day.
 - **Babies:** honey is not for a child under one year, also not a taste of it, because it can carry germs that make a poison in the bowel of a baby.
 - **Small children, ants and pets:** the saucers stand on a high shelf that none of them can reach.
 - **Allergy:** a person with an allergy to honey or to pollen does not do this lab.
 - **Hand lens:** it can start a fire and burn an eye. Nobody looks at the Sun or at a lamp through it. Use it away from the window, and an adult puts it into a drawer after each look.
+- **Eyes:** wear safety glasses while you stir the syrup and while you wash the saucers. Syrup in an eye stings. If some gets in, hold the eye under running water from the tap.
 - **Heat:** warm water from the tap is enough. Sugar does not go onto a stove or into a microwave oven, because hot syrup sticks to the skin and burns deep.
 - **Throw away:** at the end both saucers go under the tap, into the sink, with much water. Wipe the shelf with a wet cloth.
 - **If something goes wrong:** if a child under one year has eaten honey, or perhaps has, ask a doctor on the same day, also when the child looks well. If a person has trouble with breathing, or a face that swells, call the emergency number of your country at once. Write the number here before you start: ______

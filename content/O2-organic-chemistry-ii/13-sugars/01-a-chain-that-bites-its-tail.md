@@ -39,7 +39,7 @@ Do not look at the shapes. Look at the numbers. The ladder of @def:dep-fischer h
 So you need a way to find carbon 1 that does not depend on the paper. There is one, and it has never failed anybody.
 
 ::: model mod:sug-find-c1 (Find carbon 1) {lean="none: a rule for reading drawings"}
-In any drawing of a sugar, look for the carbon atom that holds **two oxygen atoms**. This is the carbon atom that was C=O in the open chain. In glucose it is carbon 1. In a ring it has the oxygen atom of the ring on one side and an oxygen atom outside the ring on the other.
+In any drawing of a sugar, look for the carbon atom that holds *two oxygen atoms*. This is the carbon atom that was C=O in the open chain. In glucose it is carbon 1. In a ring it has the oxygen atom of the ring on one side and an oxygen atom outside the ring on the other.
 
 *Limit.* In a sugar that is a ketone, such as fructose, the same rule finds carbon 2, because there the C=O was at carbon 2. The rule finds the *place where the ring can open*, and that is what we want.
 :::

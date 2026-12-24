@@ -633,7 +633,7 @@
   term:
     en: anomers
     vi: đồng phân anomer
-  home: O2/13-sugars
+  home: O2/13-sugars/02-the-dial-runs-back
   prerequisites: [hemiacetal, diastereomers]
 - id: mutarotation
   term:
@@ -641,7 +641,7 @@
     vi: hiện tượng quay hỗ biến
   forms:
     en: [mutarotations]
-  home: O2/13-sugars
+  home: O2/13-sugars/02-the-dial-runs-back
   prerequisites: [anomers, specific-rotation]
 - id: glycosidic-bond
   term:
@@ -649,7 +649,7 @@
     vi: liên kết glycoside
   forms:
     en: [glycosidic bonds]
-  home: O2/13-sugars
+  home: O2/13-sugars/04-locked-with-a-bond
   prerequisites: [acetal, anomers]
 - id: acyl-transfer
   term:

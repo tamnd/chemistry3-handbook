@@ -13,7 +13,7 @@ Two rings, one difference. In α-glucose the $\ce{OH}$ of carbon 1 is on the low
 :::
 
 ::: definition def:sug-anomers (Anomers) {lean="none: a definition in words"}
-**Anomers** are two forms of a sugar ring that differ only at the carbon atom which was C=O in the open chain. This carbon atom is called the *anomeric* carbon atom. For a D sugar in the usual flat drawing, **α** has its $\ce{OH}$ down and **β** has it up.
+**Anomers** are two forms of a sugar ring that differ only at the carbon atom which was C=O in the open chain. This carbon atom is called the *anomeric* carbon atom. For a D sugar in the usual flat drawing, *α* has its $\ce{OH}$ down and *β* has it up.
 :::
 
 The two letters have been used in this volume before. In Chapter 6 the α carbon was the neighbour of a C=O, and in Chapter 9 α and β were two energies. A sugar has nothing to do with either. Here the letters say down and up, and no more.
@@ -83,8 +83,10 @@ What was your guess at the beginning of the chapter? Most people expect half and
 **How much lower is β?** *Turn the two shares into an energy at 20 °C.*
 
 *Solution.* The constant for α going to β is
+<!-- chb:allow N007 the constant is the measured ratio of the shares, not a value from a table of the volume -->
 $$ K = \frac{63.6}{36.4} = 1.75, $$
 and
+<!-- chb:allow N007 the constant is the measured ratio of the shares, not a value from a table of the volume -->
 $$ \Delta G^\circ = -RT \ln K = -2.437 \times 0.560 = -1.36 \text{ kJ/mol.} $$
 
 *Check.* The sum in the other direction must give the shares back: $e^{1.36/2.437} = 1.75$. The energy is less than a tenth of what one hydrogen bond in water is worth, and still the dial moves by sixty degrees. Shares are a sharp instrument for small energies.

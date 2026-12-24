@@ -175,10 +175,10 @@ $$ [\alpha]_\beta = \frac{[\alpha] - x\,[\alpha]_\alpha}{1 - x}. $$
 3. Lactose is galactose β 1→4 glucose. The first four lines fit it word by word. Only the marks tell them apart: in lactose carbon 4 would be the one without.
 
 Look at how the lines cut the possibilities down. Glucose and galactose can be joined in 20 ways (@exr:sug-how-many-pairs). With β only, and with the free door on glucose, four are left. The marks leave one.
-:::
 
 ::: figure fig:sug-answer-new {fig=o2-13-answer-new-sugar width=1}
 The answer to @exr:sug-new-sugar. The β bond goes from carbon 1 of galactose to carbon 6 of glucose. The door of glucose is free.
+:::
 :::
 
 ::: answer exr:sug-help-of-alpha

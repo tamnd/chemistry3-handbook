@@ -18,9 +18,9 @@ Take a chair of glucose in your mind. The bond at carbon 4 leaves the ring outwa
 
 You can feel the difference with six paper clips. Join them end to end, and you have a line. Bend each a little, always to the same side, and you have a ring.
 
-**Starch** has two parts. A fifth to a quarter is *amylose*, long chains that wind up [@wikipediastarch2026; @wikipediaamylose2026]. The rest is *amylopectin*, which has branches. At about every 25th unit a second chain starts from carbon 6 [@wikipediaamylopectin2026]. It is a bush with many ends, and at each end an enzyme can begin to cut. A plant wants its store like this: packed in grains, and quick to open.
+*Starch* has two parts. A fifth to a quarter is *amylose*, long chains that wind up [@wikipediastarch2026; @wikipediaamylose2026]. The rest is *amylopectin*, which has branches. At about every 25th unit a second chain starts from carbon 6 [@wikipediaamylopectin2026]. It is a bush with many ends, and at each end an enzyme can begin to cut. A plant wants its store like this: packed in grains, and quick to open.
 
-**Cellulose** has no branches and no coil. The straight chains lie side by side, and their OH groups all point outward, to the neighbours.
+*Cellulose* has no branches and no coil. The straight chains lie side by side, and their OH groups all point outward, to the neighbours.
 
 ::: figure fig:sug-sheets {fig=o2-13-sheets-of-cellulose width=1}
 Chains of cellulose side by side. The dotted lines are hydrogen bonds. One of them is weak. There are several for each unit, and a chain has thousands of units.
