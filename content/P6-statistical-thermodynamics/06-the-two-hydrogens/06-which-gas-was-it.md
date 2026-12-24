@@ -23,9 +23,9 @@ Use the temperatures 100, 150 and 200 K, and $\theta_\mathrm{r} = 85.35$ K. Give
 
 1. *Guess.* Four gases are possible: one kind with all levels, all para, one to three that stays, one to three that follows. Which one do you expect to fit?
 2. *Six terms.* For each temperature compute the terms of $J$ = 0 to 5, without the weights of the spins. Add the even ones to $q_\mathrm{even}$ and the odd ones to $q_\mathrm{odd}$.
-3. *Two means.* For each ladder find the mean energy and the mean of the squared energy. The heat is
-$$ \frac{C}{R} = \left(\frac{\theta_\mathrm{r}}{T}\right)^{2}\left(\text{mean of the squares} - \text{square of the mean}\right). $$ {#eq:oph-spread}
-(This is @exr:prt-spread.) You have the heat of para and the heat of ortho.
+3. *Two means.* For each ladder find the mean energy $\langle\varepsilon\rangle$ and the mean of the squared energy $\langle\varepsilon^2\rangle$. The heat is
+$$ \frac{C}{R} = \frac{\langle\varepsilon^2\rangle - \langle\varepsilon\rangle^2}{(kT)^2}. $$ {#eq:oph-spread}
+(This is @exr:prt-spread.) With your unit of energy, $kT$ is the number $T/\theta_\mathrm{r}$. You have the heat of para and the heat of ortho.
 4. *The third gas.* Take one quarter of the first and three quarters of the second.
 5. *The fourth gas.* Give the odd terms the weight three, put all six into one sum, and use @eq:oph-spread once more. For the gas with one kind do the same without the weight.
 6. *Draw.* Put the points on squared paper and your four curves through your three temperatures.

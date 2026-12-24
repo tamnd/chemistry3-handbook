@@ -60,12 +60,12 @@ $$ C_\mathrm{rot} = \tfrac14\,C_\mathrm{para} + \tfrac34\,C_\mathrm{ortho}. $$ {
 :::
 
 ::: example ex:oph-by-hand (Para hydrogen at 100 K)
-On the even ladder $J = 0$ has the term 1, and $J = 2$ has $5\,\mathrm{e}^{-5.121} = 0.02985$. The term of $J = 4$ is smaller than a millionth. So the share of $J = 2$ is $0.02985/1.02985 = 0.02899$, and its energy is $6\,\theta_\mathrm{r} = 512.1$ K times $k$.
+On the even ladder $J = 0$ has the term 1, and $J = 2$ has $5\,\mathrm{e}^{-5.121} = 0.02985$. The term of $J = 4$ is smaller than a millionth. So the share of $J = 2$ is $0.02985/1.02985 = 0.02899$, and its energy is $6\,\theta_\mathrm{r} = \qty{512.1}{K}$ times $k$.
 
 With two levels the heat is the square of the step in units of $kT$, times the two shares (@der:prt-hump):
 $$ \frac{C_\mathrm{para}}{R} = \left(\frac{512.1}{100}\right)^{2}\times0.02899\times0.97101 = 0.738. $$
 
-On the odd ladder the first step is $12 - 2 = 10\,\theta_\mathrm{r}$. The same arithmetic gives $C_\mathrm{ortho} = 0.033\,R$. The mixture has $\tfrac14\times0.738 + \tfrac34\times0.033 = 0.210$.
+On the odd ladder the first step is $(12 - 2)\,\theta_\mathrm{r} = 10\,\theta_\mathrm{r}$. The same arithmetic gives $C_\mathrm{ortho}/R = 0.033$. The mixture has $\tfrac14\times0.738 + \tfrac34\times0.033 = 0.210$.
 
 *Look back.* Is it strange that so few molecules on $J = 2$ give so much heat? Only 2.9 % are up there. But each one carries more than five times $kT$, and a degree more brings many new ones up.
 :::

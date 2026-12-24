@@ -23,7 +23,7 @@ $$ (I+1) : I . $$ {#eq:oph-weights}
 For the proton with $I = \tfrac12$ this is three to one, and for the deuteron with $I = 1$ it is two to one.
 
 ::: example ex:oph-deuterium (Deuterium, warm and cold)
-Deuterium has $\theta_\mathrm{r} = 43.03$ K. At 25 °C both sums are 3.636, so one third is para, 33.33 %. At 20 K the even ladder gives $6\times1$. The odd one gives $3\times3\,\mathrm{e}^{-4.303} = 0.1218$. So $0.1218/6.1218 = 1.99$ % is para, and the table of 1948 has 1.998 [@woolley1948].
+Deuterium has $\theta_\mathrm{r} = \qty{43.03}{K}$. At 25 °C both sums are 3.636, so one third is para, 33.33 %. At 20 K the even ladder gives $6\times1$. The odd one gives $3\times3\,\mathrm{e}^{-4.303} = 0.1218$. So $0.1218/6.1218 = 1.99$ % is para, and the table of 1948 has 1.998 [@woolley1948].
 
 *Look back.* Cold hydrogen becomes all para, and cold deuterium becomes nearly all ortho. The names go with the number of the spins. The cold goes with $J = 0$.
 :::
