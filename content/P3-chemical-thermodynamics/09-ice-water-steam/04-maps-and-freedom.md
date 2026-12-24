@@ -78,6 +78,10 @@ $$ \boxed{\mathcal{F} = C - P + 2} $$ {#eq:ice-phase-rule}
 *Two checks.* Pure water, one phase: $1 - 1 + 2 = 2$, and that is a field. Three phases: $1 - 3 + 2 = 0$, and that is a corner.
 :::
 
+::: lean der:ice-phase-rule
+**A computer checked this.** Lean checked the count for any number of components and phases. It looked at small steps of all unknowns, and took each condition as a linear one, as it is for a small step. One assumption stands in the text in few words: each condition uses up one unknown, so no condition follows from the others. Without this assumption there can be more freedoms than @eq:ice-phase-rule says, and never fewer. With it there are never more than $C + 2$ phases. Lean took each component to be in each phase.
+:::
+
 This is the **phase rule**. It answers the question of the three laboratories. With one component and three phases there is nothing left to choose. It also forbids something. $\mathcal{F}$ cannot be negative, so *four* phases of a pure substance never stand side by side in balance. Sulfur has four phases, and no corner of its map has all of them.
 
 @fig:ice-count makes the count for more than one component too. Salt water in an open cup has three freedoms: its temperature, its pressure and its strength. As soon as ice floats in it there are two. If you say the pressure and the strength, the temperature is no longer yours. This is the line that Chapter 11 follows on a winter road.

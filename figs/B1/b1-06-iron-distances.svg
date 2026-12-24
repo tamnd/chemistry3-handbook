@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-06-iron-distances from figs/B1/b1-06-iron-distances.py, function f; fig:hbn-iron-distances -->
-<metadata id="m3-figure">{"name": "b1-06-iron-distances", "source": "figs/B1/b1-06-iron-distances.py", "function": "f", "labels": ["fig:hbn-iron-distances"], "sha256": "606133779f896fecaade277030c068d32236a644d08f1a3898544414ff401ab9", "kind": "molecule-3d", "alt": "Two drawings of four irons at the corners of a skew four-sided figure with its diagonals. Left, without oxygen: beta to beta 39.5 angstrom, alpha to alpha 34.1, inside the pairs 36.4 and 36.3, between them 24.3 and 24.2. Right, with oxygen: beta to beta 34.9, alpha to alpha 34.1, inside the pairs 34.8, between them 25.5."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-iron-distances", "source": "figs/B1/b1-06-iron-distances.py", "function": "f", "labels": ["fig:hbn-iron-distances"], "sha256": "c7227b3175ae12888d37d1abfd718374427262b35dfde00c5bfd56c894cd6ba1", "kind": "molecule-3d", "alt": "Two drawings of four irons at the corners of a skew four-sided figure with its diagonals. Left, without oxygen: beta to beta 39.5 angstrom, alpha to alpha 34.1, inside the pairs 36.4 and 36.3, between them 24.3 and 24.2. Right, with oxygen: beta to beta 34.9, alpha to alpha 34.1, inside the pairs 34.8, between them 25.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -66,7 +66,7 @@ Ten molecules of one hand turn the light by ten units. One of them is turned ove
 
 That is the heart of the matter. Now we do it for a whole flask, where the acts hit the molecules by chance.
 
-::: derivation der:sub-factor-two (One act costs two) {lean="none: it has a chance in it, that each molecule is hit equally often"}
+::: derivation der:sub-factor-two (One act costs two)
 At the start all molecules have the same hand. At some later moment, let $N_1$ be the number of molecules with this first hand, and $N_2$ the number of turned ones. The turn of the light goes with the difference $N_1 - N_2$.
 
 Wait for a short time, in which a small part $q$ of all molecules has an act. Each act turns its molecule. The first hand loses $q N_1$ molecules and gets $q N_2$ back. The turned hand loses $q N_2$ and gets $q N_1$. So the difference changes from $N_1 - N_2$ to
@@ -78,6 +78,10 @@ $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-2x}. $$ {#eq:sub-turned}
 Suppose now that only half of the acts turn a molecule. Then $q$ becomes $q/2$, and
 $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-x}. $$ {#eq:sub-half-turned}
 And if no act turns the molecule, nothing changes, and the part that is left is 1.
+:::
+
+::: lean der:sub-factor-two
+**A computer checked this.** Lean checked @eq:sub-turned and @eq:sub-half-turned as two cases of one rule. If each act turns the molecule with the chance $p$, the part of the rotation that is left is $\mathrm{e}^{-2px}$. Lean found the same number in a second way, without small steps: chance decides how many acts each molecule has, with $x$ as the mean. Each act may hit any molecule equally often. This went in as it is.
 :::
 
 So the three ideas give three different answers. If each act turns the molecule, the second clock runs *two* times as fast as the first one. If the acts give half and half, both clocks run equally fast. If all acts come from the front, the second clock stands still.

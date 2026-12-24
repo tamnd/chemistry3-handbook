@@ -1,0 +1,56 @@
+# F6, chapter 3. The willow of van Helmont gained 169 pounds 3 ounces - 5 pounds = 164.1875 pounds. `air` and `water` are the pounds that stay in the tree from each of the two.
+# The sum closes when it is within one pound of the gain. The green field, 33 to 49 pounds from the air, is the carbon of the tree when 60 to 40 percent of the fresh wood
+# is water and half of the dry wood is carbon. The still picture is figs/F6/f6-03-willow-slider.py.
+inputs:
+  - key: air
+    label: {en: "Pounds that stay from the air", vi: "Số pound ở lại từ không khí"}
+    min: 0
+    max: 200
+    step: 1
+    start: 0
+  - key: water
+    label: {en: "Pounds that stay from the water", vi: "Số pound ở lại từ nước"}
+    min: 0
+    max: 200
+    step: 1
+    start: 164
+readout:
+  - key: sum
+    label: {en: "Together, in pounds", vi: "Cộng lại, tính bằng pound"}
+    digits: 0
+  - key: miss
+    label: {en: "More than the tree gained, in pounds", vi: "Nhiều hơn phần cây nặng thêm, tính bằng pound"}
+    digits: 1
+  - key: share
+    label: {en: "Share from the air", vi: "Phần từ không khí"}
+    unit: "%"
+    digits: 0
+say:
+  short:
+    en: "The sum is too small. The balance says no."
+    vi: "Tổng quá nhỏ. Cái cân nói không."
+  over:
+    en: "The sum is too large. The balance says no."
+    vi: "Tổng quá lớn. Cái cân nói không."
+  few:
+    en: "The sum closes, and the balance says yes. But the air gives too little carbon for this much wood."
+    vi: "Tổng đã khớp, và cái cân nói có. Nhưng không khí cho quá ít carbon so với chừng ấy gỗ."
+  many:
+    en: "The sum closes, and the balance says yes. But this is more carbon than there is in wood."
+    vi: "Tổng đã khớp, và cái cân nói có. Nhưng chừng này nhiều hơn lượng carbon có trong gỗ."
+  closes:
+    en: "The sum closes, and there is enough from the air for the carbon in the wood."
+    vi: "Tổng đã khớp, và phần từ không khí đủ cho carbon trong gỗ."
+checks:
+  - in: {air: 0, water: 164}
+    out: {sum: 164, miss: -0.1875, share: 0, say: few}
+  - in: {air: 41, water: 123}
+    out: {sum: 164, miss: -0.1875, share: 25, say: closes}
+  - in: {air: 100, water: 64}
+    out: {sum: 164, miss: -0.1875, share: 60.9756097561, say: many}
+  - in: {air: 20, water: 100}
+    out: {sum: 120, miss: -44.1875, share: 16.6666666667, say: short}
+  - in: {air: 200, water: 200}
+    out: {sum: 400, miss: 235.8125, share: 50, say: over}
+  - in: {air: 0, water: 0}
+    out: {sum: 0, miss: -164.1875, share: 0, say: short}

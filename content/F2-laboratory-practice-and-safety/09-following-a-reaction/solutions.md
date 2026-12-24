@@ -41,7 +41,7 @@ title: Solutions
 :::
 ::: solution exr:tlc-three-values
 The start line is at 10 mm, the spots are at 23, 49 and 62 mm, and the front is at 75 mm. Take 10 mm off each of them. The front has climbed $75 - 10 = \qty{65}{mm}$, and the spots 13, 39 and 52 mm. So
-$$ \frac{13}{65} = 0.20, \qquad \frac{39}{65} = 0.60, \qquad \frac{52}{65} = 0.80. $$
+$$ \frac{13}{65} = \qty{0.20}{}, \qquad \frac{39}{65} = \qty{0.60}{}, \qquad \frac{52}{65} = \qty{0.80}{}. $$
 If you forget the 10 mm, you get 0.31, 0.65 and 0.83. All three are too large, and the lowest spot has the worst error.
 :::
 
@@ -202,10 +202,10 @@ Two round spots of equal width touch when their middles are one width apart. For
 :::
 ::: solution exr:tlc-how-long
 The middles are $0.30\,h - 0.25\,h = 0.05\,h$ apart. The spots touch when this is 3 mm:
-$$ h = \frac{\qty{3}{mm}}{0.05} = \qty{60}{mm}. $$
+$$ h = \frac{\qty{3}{mm}}{\qty{0.05}{}} = \qty{60}{mm}. $$
 
 If the spots grow, their width is $w = \qty{3}{mm} \times \sqrt{h/\qty{52}{mm}}$. They touch when $0.05\,h = w$. Divide by $\sqrt{h}$:
-$$ 0.05\,\sqrt{h} = \frac{\qty{3}{mm}}{\sqrt{\qty{52}{mm}}}, \qquad h = \frac{(\qty{60}{mm})^2}{\qty{52}{mm}} = \qty{69}{mm}. $$
+$$ \qty{0.05}{}\,\sqrt{h} = \frac{\qty{3}{mm}}{\sqrt{\qty{52}{mm}}}, \qquad h = \frac{(\qty{60}{mm})^2}{\qty{52}{mm}} = \qty{69}{mm}. $$
 
 The distance grows with $h$ and the width only with $\sqrt{h}$, so a longer way does part the spots in the end. But the gain is small and the price is high. From 52 to 69 mm the way is 1.33 times as long, and the time grows by the square of this, 1.8 times. After that the spots only touch. For a gap as wide as a spot the distance must be twice the width, so $\sqrt{h}$ must double: $h = 4 \times \qty{69}{mm} = \qty{276}{mm}$, longer than this page. In another liquid the two may stand at 0.35 and 0.60, and then the short plate has 13 mm between them.
 :::
