@@ -26,7 +26,7 @@ You may have heard that "nine percent of plastic is recycled". It is true for al
 
 ## Dust {#sec:pop-dust}
 
-What happens to a bag that nobody collects? Enzymes for polyethylene are rare. Its chains are far too long to go into a cell, and they have no handle. So it is left to the sun, the wind and the waves.
+What happens to a bag that nobody collects? Enzymes for polyethylene are rare. Its chains are far too long to go into a cell. They have no ester and no amide, and hydrogen on carbon is the hardest of the handles. So it is left to the sun, the wind and the waves.
 
 Light with much energy breaks a bond here and there. Oxygen from the air steps in, and the chain is cut in two. After many such cuts the bag loses its strength. A fold becomes a crack, and the wind does the rest (@fig:pop-bag-dust).
 
@@ -74,4 +74,4 @@ Are there small plastics in people? Several laboratories say yes. How much, and 
 
 The difficulty is in the method. You heat a sample until it falls apart, and you look for the pieces that a polymer leaves behind. But polyethylene is a long chain of $\ce{CH2}$ groups, and so is the tail of a fat. When they fall apart, they give the same pieces. In 2025 a group in New Mexico reported polyethylene in the brains of people who had died, more of it than in liver and kidney [@nihart2025]. Brain has much fat in it. Another group showed in 2026 that the soaps of fats in a brain sample can look like a polymer, if the fat is not taken out first [@dzierzynski2026]. And a review of 2026 reports a test with blood from the placenta: 10 of 22 finds of polyethylene were false [@jang2026].
 
-This does not say that there is no plastic in the body. It says that the number is not known yet. And a find is not a harm. For harm one needs a dose and an effect, and Chapter 14 shows how such a thing is studied. If you read "scientists found plastic in …", ask two questions: how did they tell it from fat, and what was in the empty sample?
+This does not say that there is no plastic in the body. It says that the number is not known yet. And a find is not a harm. For harm one needs a dose and an effect, and Chapter 14 shows how such a thing is studied. If you read "scientists found plastic in the body", ask two questions: how did they tell it from fat, and what was in the empty sample?

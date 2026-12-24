@@ -49,7 +49,7 @@ We did not open the book, so we do not quote a sentence of it. You will meet it 
 When DDT left the fields, something else took its place. Did it get better? Ask the two questions of this chapter: how long does it last, and what does it hit?
 
 ::: figure fig:pop-what-came-after {fig=e2-11-what-came-after width=1}
-Four insecticides from four families, with their half-life in soil and the place that they hit in the insect. DDT from the profile of the ATSDR [@atsdrddt2022], the others from the National Pesticide Information Center [@npicmalathion2010; @npicpermethrin2009; @npicimidacloprid2010].
+Four insecticides from four families, with their half-life in soil and the place that they hit in the insect. DDT from the profile of the ATSDR [@atsdrddt2022], the others from the National Pesticide Information Center [@npicmalathion2009; @npicpermethrin2009; @npicimidacloprid2010].
 :::
 
 | Insecticide | Family | Half-life in soil | It hits |

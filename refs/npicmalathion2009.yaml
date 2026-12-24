@@ -1,0 +1,11 @@
+key: npicmalathion2009
+type: web
+title: "Malathion Fact Sheet"
+publisher: "National Pesticide Information Center"
+year: 2009
+url: "https://npic.orst.edu/factsheets/malagen.html"
+accessed: 2026-12-24
+open: true
+note: "Authors: Gervais, Luukinen, Buhl and Stone. We use the half-life in soil and what it does in an insect."
+uses:
+  E2/11: "The half-life of malathion in soil, and the place that it hits."

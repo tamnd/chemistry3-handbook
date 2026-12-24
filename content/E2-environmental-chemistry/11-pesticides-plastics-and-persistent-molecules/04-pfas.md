@@ -7,7 +7,7 @@ title: PFAS and the Blood of a Town
 The foam of Ronneby holds a molecule with the name perfluorooctanesulfonic acid. Everybody says PFOS. Its relatives have names of the same kind: PFOA, PFHxS and several thousand more. The names look like a secret, but they can be read (@fig:pop-names).
 
 ::: figure fig:pop-names {fig=e2-11-pfas-names width=1}
-Three names taken apart. PF stands for perfluoro: fluorine sits in every place of the chain where hydrogen could be. The middle counts the carbon atoms. The end tells you the group that likes to give away a hydrogen ion: S for a sulfonic acid, A for a carboxylic acid.
+Three names taken apart. PF stands for perfluoro: fluorine sits in every place of the chain where hydrogen could be. The middle counts the carbon atoms. The end tells you the group that can give away a hydrogen ion: S for a sulfonic acid, A for a carboxylic acid.
 :::
 
 What do all the members have in common? In 2021 a group of experts of the OECD, an organisation of about forty states, answered with a rule that you can check on a drawing.
@@ -30,7 +30,7 @@ A chain of eight carbon atoms, with hydrogen on it on the left, and with fluorin
 
 A chain with hydrogen mixes with fat. A chain with fluorine keeps the electrons so close to its atoms that it holds on weakly to everything: to water, to fat, and to its own kind. That is why oil and water both run off such a coat, and why it is on pans, on rain jackets and on paper for greasy food.
 
-PFOS puts such a chain on one end and a charge on the other one. The charge goes into the water, and the chain wants out of it. So these molecules collect at the surface, and they make a film of water spread over burning fuel, where water by itself would sink. This is the good use: a burning aircraft can be put out. It is also the reason why the foam came onto the ground, again and again, where people trained.
+PFOS puts such a chain on one end and a charge on the other one. The water holds the charge and pushes the chain out. So these molecules collect at the surface, and they make a film of water spread over burning fuel, where water by itself would sink. This is the good use: a burning aircraft can be put out. It is also the reason why the foam came onto the ground, again and again, where people trained.
 
 ## After the tap was clean {#sec:pop-tap-clean}
 
