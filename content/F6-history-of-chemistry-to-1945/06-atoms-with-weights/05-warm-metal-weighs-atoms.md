@@ -4,7 +4,7 @@ title: Warm Metal Weighs Atoms
 
 ## A clock and a thermometer {#sec:atw-cooling}
 
-Put a spoon of lead and a spoon of iron into the same warm room. Both get warm, but not for the same price. A gram of iron takes almost four times as much heat as a gram of lead for the same rise. How much a gram of a substance takes for one degree is its *specific heat*. Water has the number 1 here, since the chemists of 1819 used water as their standard.
+Think of a spoon of lead and a spoon of iron in the same warm room. Both get warm, but not for the same price. A gram of iron takes almost four times as much heat as a gram of lead for the same rise. How much a gram of a substance takes for one degree is its *specific heat*. Water has the number 1 here, since the chemists of 1819 used water as their standard.
 
 Pierre-Louis Dulong had trained as a doctor and become a chemist. Alexis Thérèse Petit was a professor of physics at the École polytechnique; at ten and a half he had been good enough to enter that school, and he had to wait until he was sixteen [@mactutorpetit2026]. They were friends, and together they set out to measure this number better than anybody before them. They needed to. In the best tables, they say, one meets numbers "three or four times as great as they ought to be".
 

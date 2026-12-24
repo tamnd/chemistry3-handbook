@@ -62,7 +62,7 @@ In Italy, too, somebody had read both papers. Amedeo Avogadro was a count from T
 >
 > [@avogadro1811, section I]
 
-If this is so, then you can weigh atoms with a glass flask. Fill it with hydrogen and weigh it; fill it with oxygen and weigh it. There are as many particles in it both times. So the particles have the same ratio as the two weighings.
+If this is so, then you can weigh atoms with a glass flask. Somebody weighs it full of hydrogen, and then full of oxygen. There are as many particles in it both times. So the particles have the same ratio as the two weighings.
 
 ::: example ex:atw-avogadro-1811 (Fifteen from a flask)
 Given, with air as 1: the density of oxygen is 1.10359, that of hydrogen is 0.07321, that of steam is 0.625. Find: the weight of a particle of oxygen and of a particle of steam, with hydrogen as 1.
