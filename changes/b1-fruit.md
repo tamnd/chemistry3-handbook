@@ -1,0 +1,1 @@
+- Safety: banana and strawberry are in the list of materials for home labs, inside the old limit for fruit (500 g, an adult cuts it), for the plan of B1 Chapters 10 and 12. New for all fruit: what is used in a lab is not eaten, also not the rest, and a person with an allergy to the fruit does not do the lab.

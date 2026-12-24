@@ -158,14 +158,14 @@ egg:
   note: "Wash the hands after each touch of a raw egg."
 fruit:
   name: {en: "fruit", vi: "trái cây"}
-  words: {en: ["fruit", "apple", "apple slice", "lemon", "lemon juice"], vi: ["trái cây", "quả táo", "lát táo", "quả chanh", "nước chanh"]}
+  words: {en: ["fruit", "apple", "apple slice", "lemon", "lemon juice", "banana", "bananas", "banana slice", "strawberry", "strawberries"], vi: ["trái cây", "quả táo", "lát táo", "quả chanh", "nước chanh", "quả chuối", "lát chuối", "quả dâu tây", "dâu tây"]}
   kit: kitchen
   limits:
     elementary: {amount: 500 g}
   adult: true
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
-  note: "An adult cuts it."
+  note: "An adult cuts it. Fruit of a lab is not eaten, also not the part that is left over. Not for a person with an allergy to this fruit."
 steel-wool:
   name: {en: "steel wool", vi: "bùi nhùi thép"}
   words: {en: ["steel wool"], vi: ["bùi nhùi thép", "len thép"]}
