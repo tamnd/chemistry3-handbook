@@ -12,7 +12,7 @@ Hai nửa của một quả bơ chín, và cửa của hai căn phòng dùng đ�
 
 Hai quả bơ còn cứng được mua từ chợ về. Một quả nằm trên kệ. Quả kia nằm trong túi giấy, cùng với một quả chuối chín. Vài ngày sau, quả trong túi đã mềm, còn quả trên kệ thì chưa. Nhiều người nấu bếp biết mẹo này, nhưng ít ai nói được vì sao nó hiệu nghiệm. Có thứ gì đó đã đi ra từ quả chuối.
 
-Một phòng thí nghiệm đã đo tác dụng ấy cẩn thận hơn [@chen2017]. Thịt của một quả bơ mới hái chỉ chịu thua một thanh thép mảnh khi thanh thép ấn với lực 112 newton. Sau tám ngày ở 20 °C thì 16 newton là đủ. Những quả bơ khác trước đó đã nằm một ngày trong bình có 100 phần của một chất khí trong một triệu phần không khí. Chúng mềm đến mức ấy chỉ sau *bốn* ngày.
+Một phòng thí nghiệm đã đo tác dụng ấy cẩn thận hơn [@chen2017]. Thịt của một quả bơ mới hái chỉ chịu thua một thanh thép mảnh khi thanh thép ấn với lực 112 niutơn. Sau tám ngày ở 20 °C thì 16 niutơn là đủ. Những quả bơ khác trước đó đã nằm một ngày trong bình có 100 phần của một chất khí trong một triệu phần không khí. Chúng mềm đến mức ấy chỉ sau *bốn* ngày.
 
 Khí ấy là ethene, $\ce{C2H4}$. Đây là một trong những phân tử nhỏ nhất mà carbon tạo được, và quả chuối lúc nào cũng toả nó ra. Bây giờ hãy nhìn hai cánh cửa trong @fig:alk-opening. Chuối được hái khi còn xanh và vượt biển ở 13 đến 14 °C. Sau đó chúng vào một căn phòng kín, không khí ở đó có ethene, và sau một hai ngày chúng bắt đầu vàng [@gross2016]. Chỉ cần từ 10 đến 50 phần trong một triệu.
 
