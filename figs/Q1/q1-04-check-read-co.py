@@ -14,7 +14,7 @@ assert round(STEP) == 626
 def second(c):
     page(c, MOST, H)
     f = frame(c, (0, 3500), (0, 1), (0.8, 0.95, 10.4, 3.9))
-    f.axes(r"\mathrm{frequency}", r"\mathrm{lines}", r"\mathrm{GHz}", xticks=tuple(range(0, 3501, 500)), xticklabels=["0", "500", "1,000", "1,500", "2,000", "2,500", "3,000", "3,500"], yticks=(), over=(0.1, 0.25))
+    f.axes(r"\mathrm{frequency}", r"\mathrm{lines}", r"\mathrm{GHz}", xticks=tuple(range(0, 3501, 500)), xticklabels=["0", "500", "1{,}000", "1{,}500", "2{,}000", "2{,}500", "3{,}000", "3{,}500"], yticks=(), over=(0.1, 0.25))
     for k in range(1, 6):
         c.segment(f(k * STEP, 0), f(k * STEP, 0.85), color=TOTAL, width=2.4)
     text(c, *f(3400, 0.95), "a second gas", INK, "left", gap=0)
