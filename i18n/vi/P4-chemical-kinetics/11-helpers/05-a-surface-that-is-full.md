@@ -61,7 +61,7 @@ Từ đó $4 + 4x = 1{,}45 + 5{,}8x$, và $x = 1{,}42$.
 
 ## Hai định luật mà không ai phân biệt được {#sec:hel-power-or-places}
 
-Hãy nhìn bức hình ở giữa một lần nữa. Trong cuốn sách, stibine được mô tả bằng một *luỹ thừa*, $r = k\,p^{0.6}$. Định luật về các chỗ nói một điều khác, với $1+Kp$ ở dưới vạch phân số. Cái nào đúng?
+Hãy nhìn bức hình ở giữa một lần nữa. Trong cuốn sách, stibine được mô tả bằng một *luỹ thừa*, $r = k\,p^{0{,}6}$. Định luật về các chỗ nói một điều khác, với $1+Kp$ ở dưới vạch phân số. Cái nào đúng?
 
 Chúng tôi đã khớp cả hai với 27 số đọc. Định luật luỹ thừa lệch khỏi chúng nhiều nhất là 0,4 phần trăm của lượng ban đầu, còn định luật về các chỗ nhiều nhất là 0,8. Bậc một lệch 6 phần trăm, và bậc 0 lệch 11. Vậy các bậc đơn giản bị loại. Nhưng giữa hai định luật kia, các số liệu này khó phân xử được. Hinshelwood đã thấy điều đó: trong một khoảng nhỏ, hai định luật gần như là một.
 
