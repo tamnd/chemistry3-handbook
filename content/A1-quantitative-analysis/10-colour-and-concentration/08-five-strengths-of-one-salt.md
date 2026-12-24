@@ -26,7 +26,7 @@ A single solution scatters by 0.002 to 0.013 in these units.
 
 1. *Look.* By how many percent does $a$ change from the first row to the last, at each of the six wavelengths? Where does it rise, where does it fall, and where does it stand still?
 2. *Is it luck?* Take 235 nm. How large is the scatter of a mean of six, at most? How many times larger is the change?
-3. *Guess.* Stray light and a broad band make a reading too low, and more so in a dark sample. Which rows of the table can they explain? Which not?
+3. *Guess.* Stray light and a broad band make a reading too low, and more so in a dark sample. Which columns of the table can they explain? Which not?
 4. *The two forms.* In water with a little acid two ions share the chromium:
 $$ \ce{2 HCrO4^- <=> Cr2O7^2- + H2O} . $$
 Which side wins when the solution gets stronger? The report computes the share of the chromium that sits in $\ce{Cr2O7^2-}$, from an equilibrium constant that others had measured: 0.90, 1.78, 2.62, 3.44 and 4.23 percent. Draw $a$ at 235 nm and at 257 nm against this share. What do you see?

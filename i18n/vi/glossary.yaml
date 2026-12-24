@@ -3682,6 +3682,41 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: dead time
+    vi: thời gian chết
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: temperature jump
+    vi: cú nhảy nhiệt độ
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: viscosity
+    vi: độ nhớt
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative permittivity
+    vi: hằng số điện môi tương đối
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion limit
+    vi: giới hạn khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean life
+    vi: thời gian sống trung bình
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: pseudo-first-order
     vi: giả bậc một
     home: P4
@@ -4052,6 +4087,91 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: mean charge
     vi: điện tích trung bình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nucleation
+    vi: sự tạo mầm
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: occlusion
+    vi: sự hấp lưu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: inclusion (in a crystal)
+    vi: sự lẫn đồng hình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: digestion (of a precipitate)
+    vi: làm muồi kết tủa
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peptisation
+    vi: sự pepti hoá
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: homogeneous precipitation
+    vi: kết tủa đồng thể
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: primary method
+    vi: phương pháp gốc
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crucible
+    vi: chén nung
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: slit
+    vi: khe
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bandwidth
+    vi: bề rộng dải
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absorption spectrum
+    vi: phổ hấp thụ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: detector
+    vi: đầu dò
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffraction grating
+    vi: cách tử
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cuvette
+    vi: cuvette
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isosbestic point
+    vi: điểm đẳng quang
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: colorimeter
+    vi: máy so màu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: methylene blue
+    vi: xanh methylene
     home: A1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
