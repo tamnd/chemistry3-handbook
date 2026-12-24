@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:stp-five-gases
-Lower stair, $\tfrac32R$: helium, which has no parts, and hydrogen at 40 K. The first step of its turning is 171 K high. Middle stair, $\tfrac52R$: hydrogen iodide at 300 K. Upper stair, $\tfrac72R$: nitrogen at 3000 K with 3.40 and chlorine at 1000 K with 3.45. Both are a little below the top. The temperature alone does not decide, only the temperature beside $\theta$.
+Lower stair, $\tfrac32R$: helium, which has no parts, and hydrogen at 40 K. The first step of its turning is 171 K high. Middle stair, $\tfrac52R$: hydrogen iodide at 300 K. Upper stair, $\tfrac72R$: nitrogen at 3000 K with 3.40 and chlorine at 1000 K with 3.45. Both are a little below the top. The temperature does not decide by itself. You have to put it beside $\theta$.
 :::
 
 ::: answer chk:stp-hi
@@ -217,5 +217,5 @@ Two atoms fly, turn and push: $\tfrac72R$. What is left is the shaking. For (b) 
 
 *(c)* They go down. A hot gas uses the higher rungs, and there the steps are smaller. So it is a true bond and no ladder. (The bond that gets longer helps, too.)
 
-*(d)* Flying, turning with $s = 2$, and the shaking with 0.63 J/(K mol) give for $\ce{F2}$ 154.22 + 47.93 + 0.63 = 202.78. Oxygen would have 196.6, or 205.7 with its three states of the electrons. Chlorine would have 221.3. It is fluorine. (The heats alone give the same answer: neither oxygen with 2239 K nor chlorine with 798 K is near 1270 K.)
+*(d)* Flying, turning with $s = 2$, and the shaking with 0.63 J/(K mol) give for $\ce{F2}$ 154.22 + 47.93 + 0.63 = 202.78. Oxygen would have 196.6, or 205.7 with its three states of the electrons. Chlorine would have 221.3. It is fluorine. (The heats give the same answer without it: neither oxygen with 2239 K nor chlorine with 798 K is near 1270 K.)
 :::

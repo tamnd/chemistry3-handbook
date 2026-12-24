@@ -12,4 +12,3 @@ open: true
 note: Table 2 on page 655 has the heat capacity of oxygen at -30, 40.04 and 90 degrees, reduced to the ideal gas with two equations, beside values from spectra. The authors used oxygen to test their apparatus. Page 658 has the estimate of the error, 0.06 percent from the known sources of error and 0.07 percent from the comparison with spectra. We read these pages and the first one in the scan.
 uses:
   P6/03: "The heat capacity of oxygen at three temperatures, and its error."
-  P6/05: "The heat capacity of oxygen at three temperatures, in the figure of oxygen."
