@@ -239,7 +239,7 @@
     vi: thời gian lưu trung bình
   forms:
     en: [mean times in a tank]
-  home: T1/10-balances-in-time
+  home: T1/10-balances-in-time/02-a-tank-that-washes-out
   prerequisites: [accumulation]
 - id: tear-stream
   term:
