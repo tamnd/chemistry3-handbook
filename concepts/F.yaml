@@ -1750,7 +1750,7 @@
     vi: biểu diễn ma trận
   forms:
     en: [matrix representations]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/02-they-multiply-as-the-moves
   prerequisites: [mathematical-group]
 - id: character-of-a-move
   term:
@@ -1758,7 +1758,7 @@
     vi: đặc biểu
   forms:
     en: [characters of the moves]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/04-the-sum-of-the-diagonal
   prerequisites: [matrix-representation]
 - id: irreducible-representation
   term:
