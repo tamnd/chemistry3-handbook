@@ -32,6 +32,10 @@ conventions:
   - "P3 uses \\phi for the fugacity coefficient and \\varphi for the electric potential."
   - "In P4 the figure of a rate constant is the number of the step, and a minus sign is the way back, as k_1 and k_{-1}. A rate stands beside the equation that it belongs to, and a constant has its unit, its temperature and its solvent."
   - "In P4 an elementary step stands in a frame with one arrow and its constant, and an overall equation has no frame. The double dagger in \\Delta G^\\ddagger is the top of the pass."
+  - "A cell stands in one line, as Zn | Zn^2+ || Cu^2+ | Cu. One line is a border between two phases, two lines are a bridge. Its voltage is E = E_\\mathrm{right} - E_\\mathrm{left}, and its equation has the reduction at the right."
+  - "In P7 the current of one electrode is positive for an oxidation: positive charge goes from the metal into the solution. The current of a whole cell that works has no sign, and the text says its direction in words."
+  - "In P7 the anode is the electrode of the oxidation and the cathode the electrode of the reduction. The two names say nothing about plus and minus."
+  - "In P7 a measured value is a filled dot, a computed value is a line, and an invented value is an open ring with the word \"invented\"."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -1214,4 +1218,209 @@ symbols:
     meaning: second concentration of a model that oscillates, without a unit
     concept: ""
     volume: P4/14-back-and-forth
+    local: true
+  # P7 Electrochemistry
+  - latex: \kappa
+    macro: ""
+    meaning: conductivity
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: molar conductivity of a salt
+    concept: molar-conductivity
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: molar conductivity of an ion
+    concept: molar-conductivity
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: u
+    macro: ""
+    meaning: mobility of an ion
+    concept: ionic-mobility
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: t_\mathrm{B}
+    macro: ""
+    meaning: transport number of the ion B
+    concept: transport-number
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: \eta_\mathrm{v}
+    macro: ""
+    meaning: viscosity
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: I
+    macro: ""
+    meaning: electric current; in A1 and P4 the letter is the ionic strength
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: false
+  - latex: \tilde\mu
+    macro: ""
+    meaning: electrochemical potential
+    concept: electrochemical-potential
+    volume: P7/02-where-the-voltage-sits
+    local: false
+  - latex: I_m
+    macro: ""
+    meaning: ionic strength on the molality scale
+    concept: ionic-strength
+    volume: P7/03-ions-are-never-alone
+    local: false
+  - latex: \lambda_\mathrm{D}
+    macro: ""
+    meaning: thickness of the ion cloud
+    concept: debye-length
+    volume: P7/03-ions-are-never-alone
+    local: false
+  - latex: \varepsilon_\mathrm{r}
+    macro: ""
+    meaning: relative permittivity
+    concept: ""
+    volume: P7/03-ions-are-never-alone
+    local: false
+  - latex: f
+    macro: ""
+    meaning: Faraday constant divided by RT
+    concept: ""
+    volume: P7/04-the-thin-layer
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: charge on a unit of surface
+    concept: ""
+    volume: P7/04-the-thin-layer
+    local: false
+  - latex: C_\mathrm{d}
+    macro: ""
+    meaning: capacitance of the double layer for a unit of surface
+    concept: double-layer-capacitance
+    volume: P7/04-the-thin-layer
+    local: false
+  - latex: E_\mathrm{eq}
+    macro: ""
+    meaning: potential of an electrode at rest, from the law of Nernst
+    concept: nernst-equation
+    volume: P7/05-the-nernst-equation
+    local: false
+  - latex: U
+    macro: ""
+    meaning: voltage of a cell with a current
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: j
+    macro: ""
+    meaning: current density
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: \eta
+    macro: ""
+    meaning: overpotential
+    concept: overpotential
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: transfer coefficient of the reduction
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: k^\circ
+    macro: ""
+    meaning: rate constant of an electrode at the formal potential
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: R_\mathrm{ct}
+    macro: ""
+    meaning: resistance of the electron step times the area
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: j_0
+    macro: ""
+    meaning: exchange current density, the two equal currents at rest
+    concept: exchange-current
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: false
+  - latex: P_\mathrm{B}
+    macro: ""
+    meaning: permeability of a wall for B
+    concept: ""
+    volume: P7/08-walls-that-choose
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: thickness of the still layer
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: false
+  - latex: j_\mathrm{lim}
+    macro: ""
+    meaning: limiting current density
+    concept: limiting-current
+    volume: P7/09-the-way-to-the-electrode
+    local: false
+  - latex: v
+    macro: ""
+    meaning: speed at which the voltage changes
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: false
+  - latex: E_\mathrm{p}
+    macro: ""
+    meaning: potential at a peak of a voltammogram
+    concept: cyclic-voltammogram
+    volume: P7/10-the-curve-with-two-peaks
+    local: false
+  - latex: j_\mathrm{p}
+    macro: ""
+    meaning: current density at a peak of a voltammogram
+    concept: cyclic-voltammogram
+    volume: P7/10-the-curve-with-two-peaks
+    local: false
+  - latex: Z
+    macro: ""
+    meaning: impedance times the area
+    concept: electrochemical-impedance
+    volume: P7/11-listening-to-an-electrode
+    local: false
+  - latex: "Z'"
+    macro: ""
+    meaning: part of the impedance in step with the current
+    concept: electrochemical-impedance
+    volume: P7/11-listening-to-an-electrode
+    local: false
+  - latex: "Z''"
+    macro: ""
+    meaning: part of the impedance a quarter turn away; graphs show its negative upward
+    concept: electrochemical-impedance
+    volume: P7/11-listening-to-an-electrode
+    local: false
+  - latex: E_\mathrm{corr}
+    macro: ""
+    meaning: mixed potential of a metal that corrodes
+    concept: mixed-potential
+    volume: P7/12-rust-and-its-map
+    local: false
+  - latex: j_\mathrm{corr}
+    macro: ""
+    meaning: current density of the corrosion
+    concept: mixed-potential
+    volume: P7/12-rust-and-its-map
+    local: false
+  - latex: \Phi
+    macro: ""
+    meaning: work function of a metal
+    concept: ""
+    volume: P7/14-the-absolute-question
     local: true

@@ -2923,6 +2923,121 @@ entries:
     vi: phương trình Nernst
     home: P7
     source: university textbooks
+  - en: ionic mobility
+    vi: độ linh động của ion
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar conductivity
+    vi: độ dẫn điện mol
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: transport number
+    vi: số tải của ion
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrochemical potential
+    vi: thế điện hoá
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: liquid junction potential
+    vi: thế tiếp xúc lỏng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Debye-Hückel theory
+    vi: thuyết Debye-Hückel
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Debye length
+    vi: độ dài Debye
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: double layer
+    vi: lớp điện kép
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: double-layer capacitance
+    vi: điện dung của lớp điện kép
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overpotential
+    vi: quá thế
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: exchange current
+    vi: dòng trao đổi
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Butler-Volmer equation
+    vi: phương trình Butler-Volmer
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Tafel equation
+    vi: phương trình Tafel
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Donnan equilibrium
+    vi: cân bằng Donnan
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: membrane potential
+    vi: thế màng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: limiting current
+    vi: dòng giới hạn
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Cottrell equation
+    vi: phương trình Cottrell
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cyclic voltammogram
+    vi: đường von-ampe vòng
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrochemical impedance
+    vi: tổng trở điện hoá
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Pourbaix diagram
+    vi: giản đồ Pourbaix
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mixed potential
+    vi: thế hỗn hợp
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fuel cell
+    vi: pin nhiên liệu
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absolute electrode potential
+    vi: thế điện cực tuyệt đối
+    home: P7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P10 Nuclear and Radiochemistry
   - en: radioactive half-life
     vi: chu kì bán rã
@@ -4509,3 +4624,153 @@ entries:
     home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: symmetry operation
+    vi: phép đối xứng
+    home: F7
+    source: choice of this project
+    note: "a move after which nobody can tell that something moved. No textbook was opened for this term yet"
+  - en: symmetry element
+    vi: yếu tố đối xứng
+    home: F7
+    source: choice of this project
+    note: "the line, the plane or the point at which the move is done. No textbook was opened for this term yet"
+  - en: inversion centre
+    vi: tâm đối xứng
+    home: F7
+    source: choice of this project
+    note: "a point through which each part has a partner. No textbook was opened for this term yet"
+  - en: improper rotation
+    vi: phép quay phản xạ
+    home: F7
+    source: choice of this project
+    note: "a turn and a mirror across its axis, as one move. No textbook was opened for this term yet"
+  - en: point group
+    vi: nhóm điểm
+    home: F7
+    source: choice of this project
+    note: "all moves of one thing together. No textbook was opened for this term yet"
+  - en: principal axis
+    vi: trục chính
+    home: F7
+    source: choice of this project
+    note: "the axis with the most turns. No textbook was opened for this term yet"
+  - en: piezoelectricity
+    vi: hiện tượng áp điện
+    home: F7
+    source: choice of this project
+    note: "a voltage from a push on a crystal. No textbook was opened for this term yet"
+  - en: mathematical group
+    vi: nhóm (toán học)
+    home: F7
+    source: choice of this project
+    note: "a set of moves that is closed, with a way back for each. No textbook was opened for this term yet"
+  - en: class of moves
+    vi: lớp các phép đối xứng
+    home: F7
+    source: choice of this project
+    note: "moves that are the same when you look from another side. No textbook was opened for this term yet"
+  - en: subgroup
+    vi: nhóm con
+    home: F7
+    source: choice of this project
+    note: "a smaller closed set in a group. No textbook was opened for this term yet"
+  - en: matrix representation
+    vi: biểu diễn ma trận
+    home: F7
+    source: choice of this project
+    note: "matrices that multiply as the moves do. No textbook was opened for this term yet"
+  - en: character of a move
+    vi: đặc biểu
+    home: F7
+    source: choice of this project
+    note: "the sum of the diagonal of the matrix of a move. No textbook was opened for this term yet"
+  - en: irreducible representation
+    vi: biểu diễn bất khả quy
+    home: F7
+    source: choice of this project
+    note: "a set of matrices that does not fall apart: one row of the table. No textbook was opened for this term yet"
+  - en: character table
+    vi: bảng đặc biểu
+    home: F7
+    source: choice of this project
+    note: "all rows of a group for all its classes. No textbook was opened for this term yet"
+  - en: reduction formula
+    vi: công thức khai triển biểu diễn
+    home: F7
+    source: choice of this project
+    note: "how often a row is in a set of characters. No textbook was opened for this term yet"
+  - en: direct product
+    vi: tích trực tiếp
+    home: F7
+    source: choice of this project
+    note: "the characters of two things multiplied. No textbook was opened for this term yet"
+  - en: degree of freedom of a molecule
+    vi: bậc tự do của phân tử
+    home: F7
+    source: choice of this project
+    note: "one of the 3N ways in which a molecule can move. No textbook was opened for this term yet"
+  - en: rule of the zero integral
+    vi: quy tắc tích phân bằng 0
+    home: F7
+    source: choice of this project
+    note: "the integral is zero unless the product under it contains the row that no move changes. No textbook was opened for this term yet"
+  - en: rule of mutual exclusion
+    vi: quy tắc loại trừ lẫn nhau
+    home: F7
+    source: choice of this project
+    note: "with a centre, no vibration shows in both spectra. No textbook was opened for this term yet"
+  - en: projection operator
+    vi: toán tử chiếu
+    home: F7
+    source: choice of this project
+    note: "a sum over moves that keeps one row and wipes out the others. No textbook was opened for this term yet"
+  - en: symmetry-adapted combination
+    vi: tổ hợp thích ứng đối xứng
+    home: F7
+    source: choice of this project
+    note: "a mixture of functions that belongs to one row. No textbook was opened for this term yet"
+  - en: ligand group orbital
+    vi: orbital nhóm phối tử
+    home: F7
+    source: choice of this project
+    note: "a symmetry-adapted combination on the atoms around a metal. No textbook was opened for this term yet"
+  - en: descent in symmetry
+    vi: sự hạ bậc đối xứng
+    home: F7
+    source: choice of this project
+    note: "what the rows become when moves are lost. No textbook was opened for this term yet"
+  - en: Jahn-Teller theorem
+    vi: định lí Jahn-Teller
+    home: F7
+    source: choice of this project
+    note: "a shape with an unequal filling of equal levels does not stay. No textbook was opened for this term yet"
+  - en: plane lattice
+    vi: mạng phẳng
+    home: F7
+    source: choice of this project
+    note: "the points that two steps make. No textbook was opened for this term yet"
+  - en: plane group
+    vi: nhóm phẳng
+    home: F7
+    source: choice of this project
+    note: "one of the 17 ways to repeat a pattern in a plane. No textbook was opened for this term yet"
+  - en: crystallographic restriction
+    vi: giới hạn tinh thể học
+    home: F7
+    source: choice of this project
+    note: "a lattice allows only turns of order 1, 2, 3, 4 and 6. No textbook was opened for this term yet"
+  - en: quasicrystal
+    vi: giả tinh thể
+    home: F7
+    source: choice of this project
+    note: "order without a step that repeats. No textbook was opened for this term yet"
+  - en: fluxional molecule
+    vi: phân tử linh động
+    home: F7
+    source: choice of this project
+    note: "a molecule that goes through equal shapes. No textbook was opened for this term yet"
+  - en: permutation group
+    vi: nhóm hoán vị
+    home: F7
+    source: choice of this project
+    note: "exchanges of equal atoms as a group. No textbook was opened for this term yet"
