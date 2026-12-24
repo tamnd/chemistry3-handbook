@@ -14,7 +14,7 @@ It is January 1939. Forty years have passed since the sacks came to Paris, and i
 
 *Ida Noddack*, born Tacke, 1896 to 1978, you know from the places 75 and 43. She comes back in a moment.
 
-*Marguerite Perey*, 1909 to 1975, wanted to study medicine. Her father died, and there was no money. At 19 she became an assistant to Marie Curie. For ten years she purified actinium, and she did it so well and so quickly that she saw rays which did not fit. They came from element 87. It stands under caesium, and half of it is gone in about twenty minutes. On 9 January 1939 another person read her note to the Academy, because she was a laboratory assistant [@wikipediaperey2026; @perey1939]. In 1962 the same Academy elected her. She was the first woman in it. Marie Curie had missed it in 1911 by one or two votes [@wikipediacurie2026]. She worked until 1960, and then she was too ill. Her last illness was a cancer that is put down to her work [@encyclopediaperey2026].
+*Marguerite Perey*, 1909 to 1975, wanted to study medicine. Her father died, and there was no money. At 19 she became an assistant to Marie Curie. For ten years she purified actinium, and she did it so well and so quickly that she saw rays which did not fit. They came from element 87. It stands under caesium, and half of it is gone in about twenty minutes. On 9 January 1939 another person read her note to the Academy, because she was a laboratory assistant [@wikipediaperey2026; @perey1939]. In 1962 the same Academy elected her. She was the first woman in it. Marie Curie had missed it in 1911 by one or two votes [@wikipediacurie2026]. Perey worked until 1960, and then she was too ill. Her last illness was a cancer that is put down to her work [@encyclopediaperey2026].
 
 *Lise Meitner*, 1878 to 1968, had worked beside Otto Hahn in Berlin since before the first war. In 1938 she had to flee, because her family was of Jewish origin [@sciencehistoryhahn2026]. That winter she was in Sweden, with little to work with. What she did there takes one letter and one sum.
 
@@ -60,7 +60,7 @@ The charge is not lost, so the other part has $92 - 56 = 36$. The number 36 is k
 *Check:* this is something that a chemist can look for. Where there is new barium there must be new krypton, atom for atom. You also see at once why Fermi's list was too short. It ended at lead, with number 82, and both parts lie far below it. Moseley's numbers made this sum possible. With atomic weights it would never have come out so clean, because some neutrons fly away too.
 :::
 
-What gives the parts their speed? Meitner and Frisch computed that the two charged halves push each other apart with an energy of about 200 million electron volts, for one atom. That is some ten million times more than one atom gives in a fire. On 11 February 1939 this stood in *Nature*, on two pages. What people made of it from 1940 on is not a part of this volume, and here our chapter ends its story.
+What gives the parts their speed? Meitner and Frisch computed that the two charged halves push each other apart with an energy of about 200 million electron volts, for one atom. That is some tens of millions of times more than one atom gives in a fire. On 11 February 1939 this stood in *Nature*, on two pages. What people made of it from 1940 on is not a part of this volume, and here our chapter ends its story.
 
 The Nobel Prize for Chemistry of 1944 went to Otto Hahn, with one name on it [@nobelhahn1944]. "Who says so?" is the question of Problem @exr:irb-who-said-first.
 

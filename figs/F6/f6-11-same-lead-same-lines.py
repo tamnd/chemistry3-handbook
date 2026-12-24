@@ -25,6 +25,6 @@ def lines(c):
     c.circle(m, r, color=GREY, fill="#111827", width=2.2)
     d = 4.3 * 0.075 / 2                                 # 0.0043 angstrom, a thousand times too large
     c.segment((m[0] - r, m[1]), (m[0] + r, m[1]), color=GREY, width=0.8)
-    c.segment((m[0] + d, m[1] + 0.05), (m[0] + d, m[1] + 1.5), color=LIGHT, width=2.2)
-    c.segment((m[0] - d, m[1] - 0.05), (m[0] - d, m[1] - 1.5), color=LIGHT, width=2.2)
+    c.segment((m[0] - d, m[1] + 0.05), (m[0] - d, m[1] + 1.5), color=LIGHT, width=2.2)
+    c.segment((m[0] + d, m[1] - 0.05), (m[0] + d, m[1] - 1.5), color=LIGHT, width=2.2)
     say(c, m[0], 1.4, [r"difference 0.0043 \AA", "a thousand times too large"], color=SOURCE)

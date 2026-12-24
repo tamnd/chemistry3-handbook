@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.17pt" height="169.27pt" viewBox="0 0 373.17 169.27">
 <!-- figure f6-11-same-lead-same-lines from figs/F6/f6-11-same-lead-same-lines.py, function lines; fig:irb-same-lines -->
-<metadata id="m3-figure">{"name": "f6-11-same-lead-same-lines", "source": "figs/F6/f6-11-same-lead-same-lines.py", "function": "lines", "labels": ["fig:irb-same-lines"], "sha256": "0dcbfbade9e8b7cb03c9b23d0ef3957310fc3882fe65d1ecca5e8977996d6117", "kind": "spectrum", "alt": "Two dark strips over a scale of wavelength from 4000 to 4100 angstrom, one for common lead and one for lead from a uranium mineral. In both stands one violet line at 4058. At the right a round lens shows the two lines a little apart, 0.0043 angstrom, drawn a thousand times too large."}</metadata>
+<metadata id="m3-figure">{"name": "f6-11-same-lead-same-lines", "source": "figs/F6/f6-11-same-lead-same-lines.py", "function": "lines", "labels": ["fig:irb-same-lines"], "sha256": "3b5585d6ab49879e7d98be800453f2b95f0f0a058cdd8b4a5afce65720b82a0a", "kind": "spectrum", "alt": "Two dark strips over a scale of wavelength from 4000 to 4100 angstrom, one for common lead and one for lead from a uranium mineral. In both stands one violet line at 4058. At the right a round lens shows the two lines a little apart, 0.0043 angstrom, drawn a thousand times too large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,8 +144,8 @@
 <path fill="none" stroke-width="2.192" stroke="#6b7280" stroke-miterlimit="10" d="M 357.88 -67.21 C 357.88 -41.19 336.52 -20.1 310.17 -20.1 C 283.82 -20.1 262.46 -41.19 262.46 -67.21 C 262.46 -93.23 283.82 -114.32 310.17 -114.32 C 336.52 -114.32 357.88 -93.23 357.88 -67.21 Z M 357.88 -67.21 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 262.46 -67.21 L 357.88 -67.21 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
-<path fill="none" stroke-width="2.192" stroke="#a78bfa" stroke-miterlimit="10" d="M 314.56 -65.88 L 314.56 -26.82 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
-<path fill="none" stroke-width="2.192" stroke="#a78bfa" stroke-miterlimit="10" d="M 305.78 -68.54 L 305.78 -107.6 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
+<path fill="none" stroke-width="2.192" stroke="#a78bfa" stroke-miterlimit="10" d="M 305.78 -65.88 L 305.78 -26.82 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
+<path fill="none" stroke-width="2.192" stroke="#a78bfa" stroke-miterlimit="10" d="M 314.56 -68.54 L 314.56 -107.6 " transform="matrix(0.996, 0, 0, -0.996, -6.268, 2.545)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="13.849" y="26.066"/>
 <use xlink:href="#glyph-0-1" x="17.921" y="26.066"/>

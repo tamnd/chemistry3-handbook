@@ -64,7 +64,7 @@ One atom in 220 would do. So the objection "it was not pure" was a good one, and
 :::
 
 ::: figure fig:irb-same-lines {fig=f6-11-same-lead-same-lines width=1}
-What the two leads share, and what they do not share. The strongest line of lead lies at 4058 Å for both. Years later a finer instrument found a difference of 0.0043 Å. It is drawn a thousand times too large in the lens, or you could not see it.
+What the two leads share, and what they do not share. The strongest line of lead lies at 4058 Å for both. Years later a finer instrument found the line of the uranium lead 0.0043 Å further to the long waves [@nobelsoddy1921]. It is drawn a thousand times too large in the lens, or you could not see it.
 :::
 
 ::: figure fig:irb-horovitz {fig=f6-11-horovitz-at-the-bench width=0.8}

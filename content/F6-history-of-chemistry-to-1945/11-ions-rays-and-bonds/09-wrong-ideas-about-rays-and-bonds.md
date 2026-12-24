@@ -38,7 +38,8 @@ But old things are still lying about. For many years watches and instruments wer
 
 ::: remark rem:irb-old-things (If you find an old thing)
 - An old thing that glows, or an old glass of a yellow-green colour, stays whole. Nobody opens it, scrapes it, sands it or grinds it.
-- The harm comes from dust. A grain that gets into the body stays there and goes on radiating.
+- The greatest harm comes from dust. A grain that gets into the body stays there and goes on radiating. A whole thing in good condition is usually no danger to health, but it sends out a little too [@epaantiques2026].
+- Nobody wears it, eats from it or drinks from it. It stays out of the reach of children until the office has answered.
 - If such a thing is broken already, nobody sweeps it up. Leave it where it is, and keep people away.
 - Ask the office for radiation safety of your country what to do with it. Do not put it into the bin, and do not post it.
 :::

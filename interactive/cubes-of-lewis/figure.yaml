@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: pairs
-    label: {en: "Shared pairs: 1 for chlorine, 2 for oxygen", vi: "Số cặp dùng chung: 1 cho clo, 2 cho oxy"}
+    label: {en: "Shared pairs: 1 for chlorine, 2 for oxygen", vi: "Số cặp dùng chung: 1 cho chlorine, 2 cho oxygen"}
     min: 1
     max: 2
     step: 1
