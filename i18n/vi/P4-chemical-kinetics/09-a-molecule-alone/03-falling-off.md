@@ -1,7 +1,7 @@
 ---
 title: Suy giảm
 source: content/P4-chemical-kinetics/09-a-molecule-alone/03-falling-off.md
-source_hash: 664ce4e1
+source_hash: 934fbcd2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Bây giờ một nhà hoá học đo chất khí ấy và không biết rằng c
 
 Phân tử thật có mọi mức năng lượng từ ngưỡng trở lên, nên có bao nhiêu loại cũng được. Đường cong thật thấp hơn định luật ở khoảng giữa, và nó cần nhiều vạch hơn trên trục áp suất để đi từ giới hạn này đến giới hạn kia. "Thấp hơn và rộng hơn" nghĩa là như thế.
 
-Các bảng mô tả điều này bằng thêm một con số. $F_\mathrm{c}$ là thừa số ở điểm giữa, cho biết hằng số thấp hơn định luật bao nhiêu. Nhóm của @atkinson2004 [trang 1469] dùng
+Các bảng mô tả điều này bằng thêm một con số. $F_\mathrm{c}$ là thừa số ở điểm giữa, cho biết hằng số thấp hơn định luật bao nhiêu. Nhóm của Atkinson [@atkinson2004, trang 1469] dùng
 $$ \frac{k}{k_\infty} = \frac{x}{1 + x}\,F, \qquad \log F = \frac{\log F_\mathrm{c}}{1 + (\log x/N)^2}, \qquad N = \qty{0.75}{} - \qty{1.27}{}\log F_\mathrm{c}, $$ {#eq:alo-broad}
 với logarit cơ số mười. Với $\ce{N2O5}$, nhóm ấy lấy $F_\mathrm{c} = 0{,}35$. Công thức này là một cách mô tả, hợp với cả lí thuyết lẫn phép đo. Nó không phải là một định luật, và hai đầu không phụ thuộc vào nó: xa điểm giữa thì $F$ tiến đến một.
 
