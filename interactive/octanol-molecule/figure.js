@@ -1,7 +1,7 @@
 /* E2, chapter 2: octan-1-ol to turn, with its long end or its short end in view; see figure.yaml. The places are those of
    structures/octan-1-ol.yaml, a calculated shape; `chb model octan-1-ol` prints them. */
 chbFigure("octanol-molecule", (function () {
-  var S = chbSpace, W = 460, H = 220;
+  var S = chbSpace, W = 460, H = 296;
   var OCTANOL = { atoms: [["O", 4.154, 1.013, 0.38], ["C", 3.92, -0.211, -0.302], ["C", 2.586, -0.82, 0.114], ["C", 1.401, 0.077, -0.254], ["C", 0.071, -0.569, 0.14], ["C",
       -1.113, 0.325, -0.228], ["C", -2.442, -0.321, 0.165], ["C", -3.626, 0.573, -0.202], ["C", -4.95, -0.066, 0.187], ["H", 4.137, 0.825, 1.334],
       ["H", 4.742, -0.896, -0.068], ["H", 3.941, -0.013, -1.378], ["H", 2.583, -0.983, 1.199], ["H", 2.473, -1.798, -0.369], ["H", 1.409, 0.27,
@@ -24,7 +24,7 @@ chbFigure("octanol-molecule", (function () {
       return { n: n, share: 100 * mass(v.pick) / mass(0), say: ["all", "long", "short"][v.pick] };
     },
     draw: function (v, m, t) {
-      var parts = S.molecule(OCTANOL, { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 36 }, t.f2), first = OCTANOL.bonds.length;
+      var parts = S.molecule(OCTANOL, { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 33 }, t.f2), first = OCTANOL.bonds.length;
       parts = parts.map(function (p, i) {                                                  // each bond is single, so the atoms begin at `first`
         var b = i < first ? OCTANOL.bonds[i] : null, on = b ? seen(b[0], v.pick) && seen(b[1], v.pick) : seen(i - first, v.pick);
         return on ? p : { z: p.z, svg: '<g opacity="0.22">' + p.svg + "</g>" };
