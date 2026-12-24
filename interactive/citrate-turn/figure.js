@@ -2,7 +2,7 @@
    structures/citric-acid.yaml, a calculated shape of the whole molecule; the ions keep it here, and only the protons go.
    The still picture is figs/A1/a1-04-citrate-turn.py. */
 chbFigure("citrate-turn", (function () {
-  var S = chbSpace, W = 420, H = 264, SCALE = 30;
+  var S = chbSpace, W = 420, H = 264, SCALE = 29;
   var ATOMS = [["O", -2.923, 1.744, -0.504], ["C", -2.212, 0.659, -0.141], ["O", -2.706, -0.455, -0.191],
     ["C", -0.822, 1.018, 0.306], ["C", -0.004, -0.227, 0.676], ["O", -0.636, -0.856, 1.807], ["C", 0.096, -1.172, -0.538],
     ["O", 0.413, -0.864, -1.675], ["O", -0.236, -2.445, -0.235], ["C", 1.408, 0.121, 1.153], ["C", 2.266, 0.732, 0.086],

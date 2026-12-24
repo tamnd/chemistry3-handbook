@@ -12,7 +12,7 @@ readout:
     label: {en: "Share of electrons behind the wall", vi: "Tỉ lệ electron ở sau tường"}
     digits: 5
   - key: many
-    label: {en: "Of 100,000 electrons, so many get through", vi: "Trong 100.000 electron, số electron đi qua"}
+    label: {en: "Of 100,000 electrons, so many get through", vi: "Trong 100 000 electron, số electron đi qua"}
     digits: 0
 say:
   none:

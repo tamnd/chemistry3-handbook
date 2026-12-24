@@ -1,1 +1,0 @@
-- Fixed: A2 Chapters 7 and 9. The references to tables and the marks behind four captions printed as plain text such as `@tbl:shi-ruler`. The text now names each table in words and gives its section.

@@ -1,7 +1,7 @@
 ---
 title: Nó là gấp đôi của cái gì?
 source: content/A1-quantitative-analysis/10-colour-and-concentration/01-what-is-it-twice-of.md
-source_hash: cf13333e
+source_hash: 802b5e6a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

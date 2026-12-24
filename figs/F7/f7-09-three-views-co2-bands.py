@@ -23,7 +23,7 @@ def views(c):
         c.circle((x, y), r, color="#0369A1", fill="white", width=0.8)
     for k, (u, words) in enumerate(((TOGETHER, "no infrared band"), (AGAINST, "a band"), (BEND, "a band"))):
         y = (5.45, 3.75, 1.75)[k]
-        ball_and_stick(c, (0, 0, 1.2, (6.75, y)), ["C", "O", "O"], LINE, STICKS, u, 0.62 if k < 1 else 0.42, size=0.9)
+        ball_and_stick(c, (0, 0, 0.85, (6.75, y)), ["C", "O", "O"], LINE, STICKS, u, 0.62 if k < 1 else 0.42, size=0.9)
         c.text((6.75, y - 0.72), words, size="small", color=INFRARED if k else "mutedtext")
     square(c, (9.45, 1.75), (13.15, 5.2), color="light", fill=tint("#CBD5E1", 0.7))
     for k, words in enumerate(("The integral is zero", "unless the product", "contains the row", "that no move changes.")):
