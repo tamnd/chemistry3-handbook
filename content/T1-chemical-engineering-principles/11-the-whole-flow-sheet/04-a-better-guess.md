@@ -100,7 +100,7 @@ The jump is exact for a straight line. Is the plant's line straight? In our loop
 A plant with a bent line. The jump from the first two rounds lands too far to the right. Rounds from there and a second jump repair it.
 :::
 
-For @fig:wfs-jump-that-misses we made such a rule ourselves: the share that reacts is 24 percent, less half the share of argon. This is a toy, and no measured reactor. From an empty loop the reactants come back as 87.2 and 154.1 mol. The jump lands at 372.5 mol. The true end is 352.4 mol.
+For @fig:wfs-jump-that-misses we made such a rule ourselves: the share that reacts is 24 percent, less half the share of argon, and the argon stands at its last value from the start. This is a toy, and no measured reactor. From an empty loop the reactants come back as 87.2 and 154.1 mol. The jump lands at 372.5 mol. The true end is 352.4 mol.
 
 So did the jump fail? Before it, 198 mol were missing. After it, 20 mol are too many. This is not the end, but it is a much better guess. Go two rounds from there, 367.4 and 363.6 mol, and jump again. You land at 352.4 mol. For a curve you do not jump once. You go round, jump, go round, jump.
 

@@ -38,7 +38,7 @@ You guessed 0 and got 77.2. That is a poor match, and it is a good start.
 | 2 | 77.2 | 137.5 | 1.93 | 17.6 |
 | 3 | 137.5 | 184.4 | 2.85 | 23.6 |
 | 5 | 221.1 | 249.7 | 4.64 | 32.0 |
-| 10 | 311.0 | 321.7 | 8.72 | 41.0 |
+| 10 | 313.5 | 321.7 | 8.72 | 41.2 |
 | 20 | 347.9 | 348.6 | 15.5 | 44.7 |
 | 50 | 351.0 | 351.0 | 28.0 | 45.0 |
 | 200 | 351.0 | 351.0 | 38.8 | 45.0 |
@@ -112,7 +112,7 @@ In @fig:wfs-three-guesses-one-end one person starts with nothing, and one with 9
 
 The end does not remember who began where. Each round takes away 22 percent of the error in the reactants and 2.5 percent of the error in the argon, and it does not ask how the error came in. So the first guess decides only how *long* you go round. You can choose it freely, and you can choose it without shame.
 
-Look at the third curve once more. It began close to the end, and still it needs many rounds for its last few moles. Why? Its error was in the argon.
+Look at the two far starts once more. After 20 rounds one is still 26 mol too low, and the other one 40 mol too high. From there they creep. Why? What is left of their error is nearly all argon.
 
 ## A round is not a day {#sec:wfs-not-a-day}
 

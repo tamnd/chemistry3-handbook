@@ -43,7 +43,7 @@ Do your own rounds first. Here are ours.
 | 3 | 184.43 | 2.8525 | 421.71 | 2.8525 |
 | 4 | 221.08 | 3.7562 | 406.15 | 3.7562 |
 | 5 | 249.66 | 4.6373 | 394.02 | 4.6373 |
-| 6 | 271.96 | 5.4963 | 384.55 | 5.4963 |
+| 6 | 271.95 | 5.4963 | 384.55 | 5.4963 |
 
 One curve comes from below, and the other one from above. The end lies between them, and it is 351 mol. After six rounds the upper curve is much nearer. This is no merit of the method. It started nearer.
 
