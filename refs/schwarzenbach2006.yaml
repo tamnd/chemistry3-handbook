@@ -1,0 +1,21 @@
+key: schwarzenbach2006
+type: article
+authors:
+  - "René P. Schwarzenbach"
+  - "Beate I. Escher"
+  - "Kathrin Fenner"
+  - "Thomas B. Hofstetter"
+  - "C. Annette Johnson"
+  - "Urs von Gunten"
+  - "Bernhard Wehrli"
+title: "The challenge of micropollutants in aquatic systems"
+journal: "Science"
+volume: "313"
+number: "5790"
+year: 2006
+pages: "1072-1077"
+doi: "10.1126/science.1127291"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "Fresh water in the whole world holds thousands of compounds from factories and from nature, most of them at low concentrations."

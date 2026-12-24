@@ -1,0 +1,12 @@
+# Two drawings of one ion.
+id: acetone-two-drawings
+name: the enolate ion of acetone in two drawings
+states:
+  - smiles: "[O-:1][C:2]([CH3:4])=[CH2:3]"
+    xy: {1: [0, 1], 2: [0, 0], 4: [-0.866, -0.5], 3: [0.866, -0.5]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3}
+    then: "<->"
+  - smiles: "[O:1]=[C:2]([CH3:4])[CH2-:3]"
+    xy: {1: [0, 1], 2: [0, 0], 4: [-0.866, -0.5], 3: [0.866, -0.5]}

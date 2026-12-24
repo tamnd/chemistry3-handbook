@@ -1,0 +1,56 @@
+# F7, chapter 5. A mirror line that turns, with the pictures of the arrows x and y. The still picture is figs/F7/f7-05-mirror-at-an-angle.py.
+# The checks are the entries of a mirror matrix that is made of two turns and the mirror at 0 degrees.
+uses: space
+inputs:
+  - key: at
+    label: {en: "The mirror line stands at, degrees", vi: "Đường gương đứng ở góc, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 25
+readout:
+  - key: c
+    label: {en: "Cosine of twice the angle", vi: "Cosin của hai lần góc"}
+    digits: 2
+  - key: s
+    label: {en: "Sine of twice the angle", vi: "Sin của hai lần góc"}
+    digits: 2
+say:
+  flat:
+    en: "The mirror lies along x. The arrow x stays, and y turns to its opposite."
+    vi: "Gương nằm dọc x. Mũi tên x ở nguyên, còn y quay ngược lại."
+  up:
+    en: "The mirror stands along y. Now y stays, and x turns to its opposite."
+    vi: "Gương đứng dọc y. Bây giờ y ở nguyên, còn x quay ngược lại."
+  swap:
+    en: "The mirror stands just between the arrows or just across. Each arrow goes to the line of the other one: the diagonal is empty."
+    vi: "Gương đứng đúng giữa hai mũi tên hoặc vuông góc với chỗ đó. Mỗi mũi tên đi tới đường của mũi tên kia: đường chéo trống."
+  ammonia:
+    en: "This is a mirror of ammonia. Compare the four numbers with those of the turns."
+    vi: "Đây là một gương của ammonia. Hãy so bốn số này với các số của phép quay."
+  other:
+    en: "The picture of x lies as far behind the mirror as x lies before it. So it has turned by twice the angle."
+    vi: "Ảnh của x nằm sau gương đúng bằng góc mà x nằm trước gương. Vì thế nó đã quay đi hai lần góc ấy."
+checks:
+  - in: {at: 0}
+    out: {c: 1, s: 0, say: flat}
+  - in: {at: 10}
+    out: {c: 0.939692620786, s: 0.342020143326, say: other}
+  - in: {at: 25}
+    out: {c: 0.642787609687, s: 0.766044443119, say: other}
+  - in: {at: 45}
+    out: {c: 0, s: 1, say: swap}
+  - in: {at: 60}
+    out: {c: -0.5, s: 0.866025403784, say: ammonia}
+  - in: {at: 75}
+    out: {c: -0.866025403784, s: 0.5, say: other}
+  - in: {at: 90}
+    out: {c: -1, s: 0, say: up}
+  - in: {at: 120}
+    out: {c: -0.5, s: -0.866025403784, say: ammonia}
+  - in: {at: 135}
+    out: {c: 0, s: -1, say: swap}
+  - in: {at: 160}
+    out: {c: 0.766044443119, s: -0.642787609687, say: other}
+  - in: {at: 180}
+    out: {c: 1, s: 0, say: flat}

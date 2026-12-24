@@ -1,0 +1,43 @@
+# B1, chapter 4. The helix of ubiquitin, residues 23 to 34, from 1UBQ (data/B1/ubiquitin-backbone): the backbone with its hydrogen bonds, and the ribbon through
+# the α carbons. The H are computed, 1.01 Å from N. The still picture is figs/B1/b1-04-helix-from-atoms.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "1 atoms, 2 ribbon", vi: "1 nguyên tử, 2 dải ruy băng"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: bonds
+    label: {en: "Hydrogen bonds inside the helix", vi: "Số liên kết hydrogen trong xoắn"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean distance from O to N in them", vi: "Khoảng cách trung bình từ O đến N"}
+    unit: "Å"
+    digits: 2
+say:
+  atoms:
+    en: "Follow a dotted line from an O upwards. It ends at the H of the fourth residue after it. Tilt the helix to 90° and look along its axis."
+    vi: "Hãy đi theo một đường chấm từ một O lên trên. Nó dừng ở H của gốc thứ tư kế sau. Nghiêng xoắn đến 90° để nhìn dọc theo trục."
+  ribbon:
+    en: "The same path as a ribbon. It winds like the thread of a common screw, so it is right-handed. No atom is drawn, but they are all still there."
+    vi: "Vẫn đường đi ấy, vẽ thành dải ruy băng. Nó xoắn như ren của đinh vít thông thường, tức là xoắn phải. Không vẽ nguyên tử nào, nhưng chúng vẫn ở đó."
+# By another way: the distances from the rounded places, computed in Python.
+checks:
+  - in: {show: 1, turn: 20, tilt: 0}
+    out: {bonds: 8, mean: 2.952080753, say: atoms}
+  - in: {show: 2, turn: -90, tilt: 30}
+    out: {bonds: 8, mean: 2.952080753, say: ribbon}

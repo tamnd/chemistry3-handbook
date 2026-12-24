@@ -1,0 +1,11 @@
+key: bionumbersdensity2026
+type: web
+title: "Cell Biology by the Numbers: What is the density of cells?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-density-of-cells/
+accessed: 2026-12-24
+open: true
+note: "Density of proteins 1.3 to 1.4 times that of water."
+uses:
+  B1/01: "The volume of a protein from its mass."

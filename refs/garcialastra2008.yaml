@@ -8,3 +8,5 @@ url: https://arxiv.org/abs/0805.3186
 accessed: 2026-12-24
 open: true
 note: "Three stones with chromium side by side: ruby, a red spinel and emerald. The distances from chromium to oxygen, 196 to 198 pm with an error of 1 pm, and the gaps are measured. That the ions outside the six oxygen atoms make the difference of colour is the result of a computation. arXiv has the right to distribute the paper and no free licence, so the book cites single numbers and copies no figure."
+uses:
+  I2/04: "The distances and gaps of chromium in ruby, a red spinel and emerald, for a problem."

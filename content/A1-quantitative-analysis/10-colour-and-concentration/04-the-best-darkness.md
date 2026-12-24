@@ -36,7 +36,7 @@ The relative error of the concentration, for a light that is wrong by 0.5 percen
 
 The formula behind the curve is short. If the light has the error $\Delta T$, then for small errors
 
-$$ \frac{\Delta c}{c} = \frac{\Delta A}{A} = \frac{0.434\,\Delta T}{T \cdot A} . $$ {#eq:bee-valley}
+$$ \frac{\Delta c}{c} = \frac{\Delta A}{A} = \frac{\qty{0.434}{}\,\Delta T}{T \cdot A} . $$ {#eq:bee-valley}
 
 Read the fraction as a sentence. The product $T \cdot A$ stands below. In a clear sample $A$ is small, and in a dark one $T$ is small. Both are fatal, and the best place is where their product is largest. @exr:bee-best-darkness finds it with a derivative.
 

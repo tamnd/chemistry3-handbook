@@ -14,7 +14,7 @@ Three suspects share 100 %, because the program was told that there are three. T
 
 ::: example ex:wrg-outside (What is left of 99 %)
 You ask yourself: how sure am I that the right structure is on my list at all? Say 80 %, because you found the three suspects in one afternoon. Then the chance that it is A is at most
-$$ 0.80 \times 0.99 = 0.79 . $$
+$$ \qty{0.80}{} \times \qty{0.99}{} = \qty{0.79}{} . $$
 From 99 to 79. Not one line was measured again. The answer to the prediction in the opening is B.
 :::
 

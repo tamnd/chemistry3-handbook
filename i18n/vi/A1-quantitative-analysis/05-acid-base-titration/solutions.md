@@ -95,14 +95,14 @@ Phép thứ nhất: chất nào trong ba chất cũng được; phenolphthalein;
 :::
 
 ::: answer exr:abt-find-the-lie
-1. 24,62; 24,70 và 24,64 mL. 2. Số đầu tiên; hai số kia được viết theo nó. 3. 24,65 và 0,04 mL. 4. Độ tản mát.
+1. 24,62; 24,70 và 24,64 mL. 2. Số đầu tiên; hai số kia được viết theo nó. 3. 24,65 và 0,04 mL. 4. Độ phân tán.
 :::
 
 ::: solution exr:abt-find-the-lie
 1. $24{,}97 - 0{,}35 = 24{,}62$, $24{,}80 - 0{,}10 = 24{,}70$ và $25{,}84 - 1{,}20 = 24{,}64$ mL. Trang giấy có 24,62 ba lần.
-2. Số đầu tiên đúng. Các số đọc của lần chạy thứ hai và thứ ba có lẽ là trung thực. Người ấy đã tính hiệu thứ nhất và mong hai hiệu kia bằng nó.
+2. Số đầu tiên đúng. Các số chỉ của lần chạy thứ hai và thứ ba có lẽ là trung thực. Người ấy đã tính hiệu thứ nhất và mong hai hiệu kia bằng nó.
 3. Trung bình 24,65 mL, độ lệch chuẩn 0,04 mL.
-4. Độ tản mát là thứ duy nhất trên trang giấy cho bạn biết các lần chạy tốt đến đâu. Với ba số bằng nhau, độ lệch chuẩn là không, và không ai dùng nó được cho một độ không đảm bảo. Ba thể tích bằng nhau, đọc đến 0,01 mL với những giọt 0,05 mL, lẽ ra phải làm người đọc nghi ngờ ngay. Hãy sửa một trang như thế bằng một nét gạch qua con số sai, để vẫn còn đọc được nó, và viết con số đúng bên cạnh.
+4. Độ phân tán là thứ duy nhất trên trang giấy cho bạn biết các lần chạy tốt đến đâu. Với ba số bằng nhau, độ lệch chuẩn là không, và không ai dùng nó được cho một độ không đảm bảo. Ba thể tích bằng nhau, đọc đến 0,01 mL với những giọt 0,05 mL, lẽ ra phải làm người đọc nghi ngờ ngay. Hãy sửa một trang như thế bằng một nét gạch qua con số sai, để vẫn còn đọc được nó, và viết con số đúng bên cạnh.
 :::
 
 ::: answer exr:abt-unknown-acid
@@ -214,7 +214,7 @@ Giải theo $V$ thì được @eq:abt-volume.
 1. Bốn giọt là 0,2 mL, và pH đi từ 3,70 đến 10,30. Đó là 6,6 đơn vị, tức là trung bình 1,6 cho một giọt.
 2. $0{,}05 \times 22{,}3 = 1{,}1$ g, tức là 22 giọt. pH nhúc nhích 0,20, nên một giọt là 0,009. Giọt của phòng thí nghiệm làm được gấp khoảng 180 lần.
 3. 0,1 đơn vị là 11 giọt, hay 0,56 g. So với 20 g mà cái cốc đã dùng thì đó là 2,8 phần trăm.
-4. Không. Một bậc 0,01 g đã chỉ là 0,05 phần trăm của 20 g. Con mắt là độ tản mát lớn hơn, và chỉ cái lớn hơn mới đáng bỏ công: ánh sáng tốt hơn, tờ giấy trắng, chất lỏng cao bằng nhau trong mọi cốc, thêm cốc nữa. Dù sao phần sai số chung cũng bị loại đi trong phép chia.
+4. Không. Một bậc 0,01 g đã chỉ là 0,05 phần trăm của 20 g. Con mắt là độ phân tán lớn hơn, và chỉ cái lớn hơn mới đáng bỏ công: ánh sáng tốt hơn, tờ giấy trắng, chất lỏng cao bằng nhau trong mọi cốc, thêm cốc nữa. Dù sao phần sai số chung cũng bị loại đi trong phép chia.
 :::
 
 ::: hint exr:abt-strong-and-weak
@@ -234,9 +234,9 @@ Khi pH bằng hằng số của ammonium, một nửa số ammonium đã phản 
 Hai lượng chất trên đường cong. Lượng thứ nhất kết thúc ở một vách đứng. Lượng thứ hai kết thúc ở chỗ không nhìn thấy gì, nhưng chỗ giữa của nó thì đọc được. Đã được tính.
 :::
 
-4. Không. Mỗi điểm sau vách đứng đều có thể là "nửa đường" của một acid nào đó. Hai số đọc ở hai thể tích thì giúp được, vì có hai ẩn số, hằng số và lượng chất.
+4. Không. Mỗi điểm sau vách đứng đều có thể là "nửa đường" của một acid nào đó. Hai số chỉ ở hai thể tích thì giúp được, vì có hai ẩn số, hằng số và lượng chất.
 
-Phương pháp này có một điểm yếu: nó đứng trên một số đọc pH và trên một hằng số thuộc về thứ nước có ít ion. Một sai số 0,1 ở một trong hai thứ ấy làm thể tích dời đi khoảng 0,7 mL. Cách chưng cất trong @sec:abt-will-it-work tốt hơn.
+Phương pháp này có một điểm yếu: nó đứng trên một số chỉ pH và trên một hằng số thuộc về thứ nước có ít ion. Một sai số 0,1 ở một trong hai thứ ấy làm thể tích dời đi khoảng 0,7 mL. Cách chưng cất trong @sec:abt-will-it-work tốt hơn.
 ::::
 
 ::: hint exr:abt-third-proton

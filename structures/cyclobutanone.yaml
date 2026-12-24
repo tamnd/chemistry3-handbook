@@ -1,0 +1,13 @@
+id: cyclobutanone
+name: cyclobutanone
+formula: C4H6O
+charge: 0
+smiles: "O=C1CCC1"
+layout:
+  by: hand
+  xy:
+    - [0, 1]
+    - [0, 0]
+    - [0.707, -0.707]
+    - [0, -1.414]
+    - [-0.707, -0.707]

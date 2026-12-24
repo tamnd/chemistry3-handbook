@@ -1,0 +1,13 @@
+# A pair of the oxygen comes back, and the group with sulfur leaves with its pair (move L of O2).
+# Evidence: T. Soderberg, Organic Chemistry with a Biological Emphasis, Section 11.4 on LibreTexts, read.
+id: thioester-adduct-leaves
+name: a thiolate leaves the addition product of a thioester and hydroxide
+states:
+  - smiles: "[H:1][O:2][C:4]([CH3:3])([O-:5])[S:6][CH3:7]"
+    xy: {1: [-1.5, 0.866], 2: [-1, 0], 3: [0, -1], 4: [0, 0], 5: [0, 1], 6: [1, 0], 7: [1.6, 0.8]}
+    arrows:
+      - {from: 5, to: 4-5}
+      - {from: 4-6, to: 6}
+    then: "->"
+  - smiles: "[H:1][O:2][C:4]([CH3:3])=[O:5].[S-:6][CH3:7]"
+    xy: {1: [-1.732, 0], 2: [-0.866, -0.5], 3: [0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [2.4, 0.2], 7: [3.3, 0.6]}
