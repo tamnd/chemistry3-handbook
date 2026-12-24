@@ -27,7 +27,7 @@ Both lines come from the tube. One molecule of gas 1 meets $\sigma\bar v_\mathrm
 How many meetings are there each second in one millilitre of nitrogen, at 25 °C and $\const[4]{p_std}$?
 
 One molecule has $7.1 \times 10^9$ of them (@ex:hit-one-molecule), and in $\qty{1}{mL}$ there are $2.46 \times 10^{19}$ molecules. So
-$$ Z_{11} = \tfrac12 \times 7.1 \times 10^{9}\ \mathrm{s}^{-1} \times 2.46 \times 10^{19}\ \mathrm{mL}^{-1} = 8.7 \times 10^{28}\ \mathrm{mL}^{-1}\,\mathrm{s}^{-1}. $$
+$$ Z_{11} = \tfrac12 \times \qty{7.1}{} \times 10^{9}\ \mathrm{s}^{-1} \times \qty{2.46}{} \times 10^{19}\ \mathrm{mL}^{-1} = \qty{8.7}{} \times 10^{28}\ \mathrm{mL}^{-1}\,\mathrm{s}^{-1}. $$
 This is the first number of @fig:hit-opening. If you counted a billion of them in each second, you would be busy for 200 times the age of the universe, and only one second of air would be done.
 :::
 
@@ -51,7 +51,7 @@ Read the units as a sentence. An area times a speed is a volume per second. It i
 ::: example ex:hit-if-all-count (If each meeting counted)
 Two gases with molecules as large and as heavy as nitrogen meet at 25 °C. How large is the rate constant if each meeting is a reaction? How long would a molecule live in the pure partner at $\const[4]{p_std}$?
 
-$$ k_\text{all} = 0.43 \times 10^{-18}\ \mathrm{m}^2 \times 1.414 \times 475\ \mathrm{m/s} \times N_\mathrm{A} = 1.7 \times 10^{8}\ \mathrm{m^3/(mol\,s)} = 1.7 \times 10^{11}\ \mathrm{L/(mol\,s)}. $$
+$$ k_\text{all} = \qty{0.43}{} \times 10^{-18}\ \mathrm{m}^2 \times \qty{1.414}{} \times 475\ \mathrm{m/s} \times N_\mathrm{A} = \qty{1.7}{} \times 10^{8}\ \mathrm{m^3/(mol\,s)} = \qty{1.7}{} \times 10^{11}\ \mathrm{L/(mol\,s)}. $$
 In the other unit it is $2.9 \times 10^{-10}\ \mathrm{cm^3}$ per molecule and second. The pressure of the partner gives 0.041 mol/L, so the rate constant for one molecule is $1.7 \times 10^{11} \times 0.041 = 7.1 \times 10^{9}\ \mathrm{s}^{-1}$. This is $z$ again, as it must be. The molecule lives for 0.14 nanoseconds.
 :::
 

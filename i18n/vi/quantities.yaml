@@ -28,21 +28,53 @@ orbital quantum number: số lượng tử phụ
 distance from the nucleus: khoảng cách tới hạt nhân
 dipole moment: moment lưỡng cực
 speed of a particle: tốc độ của một hạt
+height in a column of grains: độ cao trong một cột hạt
+electric field strength: cường độ điện trường
+magnetic flux density: cảm ứng từ
+length of the plates: chiều dài của hai bản
+share of the atoms with the first mass: phần nguyên tử có khối lượng thứ nhất
+share of the atoms with the second mass: phần nguyên tử có khối lượng thứ hai
 mass number: số khối
 kinetic energy: động năng
+Rydberg constant of hydrogen: hằng số Rydberg của hydrogen
 principal quantum number: số lượng tử chính
+speed of light in empty space: tốc độ ánh sáng trong chân không
+distance between the slits of a grating: khoảng cách giữa hai khe của cách tử
+angle of a line of light from the straight way: góc lệch của một vạch sáng so với đường đi thẳng
 magnetic quantum number: số lượng tử từ
 spin quantum number: số lượng tử spin
+depth of a level, the energy that frees one electron from it: độ sâu của một mức, tức là năng lượng để lấy một electron ra khỏi mức ấy
+energy of one photon: năng lượng của một photon
 ionization energy: năng lượng ion hoá
 electron affinity: ái lực electron
+shielding constant: hằng số chắn
 electronegativity: độ âm điện
 bond energy: năng lượng liên kết
+charge of an ion: điện tích của một ion
 bond angle: góc liên kết
+energy of one atomic level: năng lượng của một mức nguyên tử
+coupling of two atomic levels: sự ghép của hai mức nguyên tử
+overlap of two waves: độ xen phủ của hai sóng
+edge of the unit cell of a crystal: cạnh của ô mạng cơ sở
+depth of the energy well between two molecules: độ sâu của giếng năng lượng giữa hai phân tử
+sum of the pulls and pushes on one ion, with one pair of neighbours as the unit (Madelung constant): tổng các lực hút và đẩy lên một ion, lấy một cặp ion cạnh nhau làm đơn vị (hằng số Madelung)
+number of half waves in a box: số nửa bước sóng trong một cái hộp
+length of a room between two walls: chiều dài của căn phòng giữa hai bức tường
+outer electrons that are there: số electron ngoài cùng hiện có
+places for outer electrons: số chỗ cho electron ngoài cùng
+outer electrons that the free atoms bring: số electron ngoài cùng mà các nguyên tử tự do mang đến
+electrons in lone pairs of a molecule: số electron trong các cặp riêng của một phân tử
+shared pairs, or bonds of one atom: số cặp dùng chung, hoặc số liên kết của một nguyên tử
+outer electrons of the free atom: số electron ngoài cùng của nguyên tử tự do
+lone electrons of one atom: số electron riêng của một nguyên tử
+formal charge, in electron charges: điện tích hình thức, tính theo điện tích của một electron
 
 # P2 General Chemistry: Reactions and Energy
 
 amount concentration: nồng độ mol
 amount concentration at the start: nồng độ mol ban đầu
+list of the stoichiometric numbers of an equation: danh sách các số tỉ lượng của một phương trình
+number in front of the fourth substance of an equation: hệ số đứng trước chất thứ tư của một phương trình
 dilution factor: hệ số pha loãng
 number of dilution steps: số bước pha loãng
 intensity of light: cường độ ánh sáng
@@ -50,8 +82,17 @@ absorbance: độ hấp thụ
 length of the way of the light in the liquid: độ dài đường đi của ánh sáng trong chất lỏng
 molar absorption coefficient: hệ số hấp thụ mol
 extent of reaction: độ tiến triển của phản ứng
+stoichiometric number of a substance J: số tỉ lượng của chất J
+number of atoms of the element E in one particle of J: số nguyên tử của nguyên tố E trong một hạt của chất J
+diameter of a spark: đường kính của một hạt tia lửa
+temperature above that of the room: phần nhiệt độ cao hơn nhiệt độ phòng
+heat that a vessel loses in a second for each kelvin above the room: nhiệt mà bình mất đi trong một giây ứng với mỗi kelvin cao hơn nhiệt độ phòng
+rate constant of the loss of heat: hằng số tốc độ của sự mất nhiệt
 heat: nhiệt lượng
 heat capacity at constant pressure: nhiệt dung đẳng áp
+internal energy of a system: nội năng của một hệ
+work done on a system: công thực hiện lên hệ
+enthalpy of a system: enthalpy của một hệ
 molar enthalpy: enthalpy mol
 molar entropy: entropy mol
 molar Gibbs energy: năng lượng Gibbs mol
@@ -66,15 +107,55 @@ switching time of the clock: thời điểm đổi màu của đồng hồ
 activation energy: năng lượng hoạt hoá
 molar energy of a meeting of two particles: năng lượng mol của một lần hai hạt gặp nhau
 pre-exponential factor of a first-order reaction: thừa số trước hàm mũ của phản ứng bậc một
+rate constant with the substances in excess inside it, for order one in the rest: hằng số tốc độ đã gộp nồng độ của các chất dư, khi phản ứng có bậc một theo chất còn lại
+rate constant of the slow step of the clock: hằng số tốc độ của giai đoạn chậm của đồng hồ iodine
+rate constant of the fast step of the clock: hằng số tốc độ của giai đoạn nhanh của đồng hồ iodine
+rate constant of the fast step times the concentration at the start: hằng số tốc độ của giai đoạn nhanh nhân với nồng độ ban đầu
+temperature on the Celsius scale: nhiệt độ theo thang Celsius
+distance of a point from the fitted line: khoảng cách từ một điểm đến đường thẳng đã khớp
+amount concentration of all iodine atoms: nồng độ mol của mọi nguyên tử iodine
+amount concentration of iodine molecules at the start: nồng độ mol ban đầu của phân tử iodine
+amount concentration of iodine molecules: nồng độ mol của phân tử iodine
 pH: pH
+concentration of oxonium ions divided by 1 mol/L: nồng độ ion oxonium chia cho 1 mol/L
+amount concentration divided by 1 mol/L: nồng độ mol chia cho 1 mol/L
+pOH: pOH
 concentration of hydroxide ions divided by 1 mol/L: nồng độ ion hydroxide chia cho 1 mol/L
 small number that bounds the error of the short formula for a weak acid: số nhỏ giới hạn sai số của công thức gần đúng cho acid yếu
+largest less smallest of three colour numbers: số lớn nhất trừ số nhỏ nhất trong ba con số chỉ màu
 acid constant: hằng số acid
 base constant: hằng số base
 ion product of water: tích số ion của nước
 solubility product: tích số tan
 electrode potential: thế điện cực
 number of electrons in a half-reaction: số electron trong một bán phản ứng
+highest rate of an enzyme reaction: tốc độ cao nhất của phản ứng có enzyme
+concentration of both partners of a buffer together, divided by 1 mol/L: tổng nồng độ hai chất của cặp đệm, chia cho 1 mol/L
+strong base added, divided by 1 mol/L: lượng base mạnh thêm vào mỗi lít, chia cho 1 mol/L
+ionic strength, divided by 1 mol/kg: lực ion, chia cho 1 mol/kg
+ratio of the two partners of a buffer: tỉ số giữa hai chất của cặp đệm
+buffer capacity divided by 1 mol/L: dung lượng đệm chia cho 1 mol/L
+concentration of dissolved carbon dioxide in an open buffer, divided by 1 mol/L: nồng độ carbon dioxide tan trong một hệ đệm mở, chia cho 1 mol/L
+solubility, divided by 1 mol/L: độ tan, chia cho 1 mol/L
+concentration of an ion that is in the water already, divided by 1 mol/L: nồng độ của một ion đã có sẵn trong nước, chia cho 1 mol/L
+length over which the concentration in a gap falls by the factor e: quãng đường mà trên đó nồng độ trong khe giảm e lần
+height of a gap or a drop of water: chiều cao của một khe hoặc một giọt nước
+angle of a drop at its rim: góc của giọt nước ở mép
+alkalinity of a kilogram of sea water, divided by 1 mol/kg: độ kiềm của một kilôgam nước biển, chia cho 1 mol/kg
+total carbon of a kilogram of sea water, divided by 1 mol/kg: tổng lượng carbon trong một kilôgam nước biển, chia cho 1 mol/kg
+saturation of a water with a solid: độ bão hoà của nước đối với một chất rắn
+amount of free protons for a kilogram of sea water, divided by 1 mol/kg: lượng proton tự do trong một kilôgam nước biển, chia cho 1 mol/kg
+first acid constant of carbon dioxide in sea water: hằng số acid thứ nhất của carbon dioxide trong nước biển
+second acid constant of carbon dioxide in sea water: hằng số acid thứ hai của carbon dioxide trong nước biển
+acid constant of boric acid in sea water: hằng số acid của boric acid trong nước biển
+ion product of water in sea water: tích số ion của nước trong nước biển
+alkalinity of the carbon less the total carbon, divided by 1 mol/kg: độ kiềm của carbon trừ tổng lượng carbon, chia cho 1 mol/kg
+total boron of a kilogram of sea water, divided by 1 mol/kg: tổng lượng boron trong một kilôgam nước biển, chia cho 1 mol/kg
+amount of carbon dioxide for a kilogram, divided by 1 mol/kg: lượng carbon dioxide trong một kilôgam, chia cho 1 mol/kg
+amount of carbonate for a kilogram, divided by 1 mol/kg: lượng carbonate trong một kilôgam, chia cho 1 mol/kg
+amount of hydrogencarbonate for a kilogram, divided by 1 mol/kg: lượng hydrogencarbonate trong một kilôgam, chia cho 1 mol/kg
+alkalinity without borate and the ions of water, divided by 1 mol/kg: độ kiềm không kể borate và các ion của nước, chia cho 1 mol/kg
+length of a record, in years: độ dài của chuỗi số đo, tính bằng năm
 
 # P3 Chemical Thermodynamics
 
@@ -87,7 +168,7 @@ standard molar enthalpy: enthalpy mol chuẩn
 standard molar entropy: entropy mol chuẩn
 standard molar Gibbs energy: năng lượng Gibbs mol chuẩn
 molar internal energy: nội năng mol
-stoichiometric number: hệ số tỉ lượng
+stoichiometric number: số tỉ lượng
 chemical potential: thế hoá học
 chemical potential of a substance B: thế hoá học của chất B
 partial molar volume of the first substance: thể tích mol riêng phần của chất thứ nhất
@@ -113,15 +194,22 @@ constant of freezing: hằng số nghiệm lạnh
 number of particles from one unit of solute: số hạt từ một đơn vị chất tan
 osmotic pressure: áp suất thẩm thấu
 Gibbs energy of a system in which a reaction runs: năng lượng Gibbs của hệ có phản ứng
+partial molar volume of B: thể tích mol riêng phần của B
+interaction energy of a pair of liquids in the regular solution: năng lượng tương tác của một cặp chất lỏng trong dung dịch chính quy
+molar Gibbs energy of mixing: năng lượng Gibbs trộn lẫn tính cho một mol
+excess molar Gibbs energy: năng lượng Gibbs dư tính cho một mol
+amount of a gas in 1 kg of water for each bar of this gas: lượng một chất khí tan trong 1 kg nước ứng với mỗi bar của khí ấy
+share of the heat that an engine turns into work: phần nhiệt mà động cơ biến thành công
 
 # P4 Chemical Kinetics
 
 signal of an instrument: tín hiệu của dụng cụ đo
+time from the middle to a point on one side: khoảng thời gian từ chỗ chính giữa đến một điểm ở một phía
 initial rate: tốc độ đầu
 time after which the distance from the end has fallen to 1/e: thời gian để khoảng cách tới giá trị cuối giảm còn 1/e
-rate constant of step 1, first order: hằng số tốc độ của bước 1, bậc một
-rate constant of the way back of step 1, first order: hằng số tốc độ của chiều ngược của bước 1, bậc một
-rate constant of step 2, first order: hằng số tốc độ của bước 2, bậc một
+rate constant of step 1, first order: hằng số tốc độ của giai đoạn 1, bậc một
+rate constant of the way back of step 1, first order: hằng số tốc độ của chiều nghịch của giai đoạn 1, bậc một
+rate constant of step 2, first order: hằng số tốc độ của giai đoạn 2, bậc một
 lowest molar energy that is enough: năng lượng mol nhỏ nhất đủ để phản ứng
 meetings of one molecule in a unit of time: số va chạm của một phân tử trong một đơn vị thời gian
 meetings of all molecules in a volume and a unit of time: số va chạm của mọi phân tử trong một thể tích và một đơn vị thời gian
@@ -147,11 +235,30 @@ rate constant when the partners are together: hằng số tốc độ khi hai h�
 ionic strength: lực ion
 first concentration of a model that oscillates, without a unit: nồng độ thứ nhất của mô hình dao động, không có đơn vị
 second concentration of a model that oscillates, without a unit: nồng độ thứ hai của mô hình dao động, không có đơn vị
-number of a substance in one event of a step, positive when it is made: hệ số của một chất trong một sự kiện của bước, dương khi chất được tạo ra
-how often a step runs for one turn of the equation: số lần một bước xảy ra cho mỗi lượt của phương trình
-rate constant of a step in which three partners meet: hằng số tốc độ của bước có ba hạt gặp nhau
+order in the substance that fades: bậc theo chất mất dần
+order in the partner, or the number of B for each A at the start: bậc theo chất kia, hoặc số hạt B ứng với mỗi hạt A lúc đầu
+highest rate, with all places taken: tốc độ lớn nhất, khi mọi chỗ đều bận
+concentration at which half of the places are taken: nồng độ mà ở đó một nửa số chỗ đã bận
+time at which nothing is left: thời điểm không còn gì
+difference of the concentrations of two partners: hiệu nồng độ của hai chất tham gia
+part of the hole that counts, or a part of the start: phần của lỗ được tính, hoặc một phần của lượng ban đầu
+area of the hole: diện tích của lỗ
+area of the bottle: diện tích mặt cắt của chai
+height of the water above the hole: độ cao của mặt nước phía trên lỗ
+number of a substance in one event of a step, positive when it is made: hệ số của một chất trong một sự kiện của giai đoạn, dương khi chất được tạo ra
+how often a step runs for one turn of the equation: số lần một giai đoạn xảy ra cho mỗi lượt của phương trình
+rate constant of a step in which three partners meet: hằng số tốc độ của giai đoạn có ba hạt gặp nhau
 equilibrium constant of the splitting of iodine, as a concentration: hằng số cân bằng của phản ứng tách iodine, tính theo nồng độ
 part of the hydrogen iodide that is split: phần hydrogen iodide đã bị phân huỷ
+distance from the coming atom to the middle atom: khoảng cách từ nguyên tử đang đến tới nguyên tử ở giữa
+distance from the middle atom to the last atom: khoảng cách từ nguyên tử ở giữa tới nguyên tử cuối
+number of states that the warmth can reach: số trạng thái mà năng lượng nhiệt với tới được
+the same number at the pass, without the motion along the way: cũng số trạng thái ấy ở con đèo, không kể chuyển động dọc theo đường đi
+length of the short piece at the top: độ dài của đoạn ngắn trên đỉnh đèo
+Planck constant: hằng số Planck
+factor by which a true curve of fall-off lies below the law of Lindemann: hệ số cho biết đường suy giảm thật nằm thấp hơn định luật Lindemann bao nhiêu lần
+the same factor at the centre of the fall-off: cũng hệ số ấy ở giữa vùng suy giảm
+swings of a spring in one second: số dao động của một lò xo trong một giây
 
 # P7 Electrochemistry
 
@@ -219,12 +326,55 @@ density of a gas divided by that of another gas: tỉ khối của khí này so 
 
 # A1 Quantitative Analysis
 
+number of readings, grains or beans: số lần đọc, số hạt hoặc số hạt đậu
+share of the pieces that are of one sort: phần hạt thuộc một loại
+number of samples: số mẫu
+chance that a sample holds none of the pieces of one sort: khả năng một mẫu không có hạt nào của một loại
+scatter of the sampling: độ phân tán của việc lấy mẫu
+scatter of the method: độ phân tán của phương pháp
+relative scatter of a result: độ phân tán tương đối của một kết quả
 sampling constant: hằng số lấy mẫu
+relative scatter of the sampling: độ phân tán tương đối của việc lấy mẫu
 recovery: độ thu hồi
-ionic strength: lực ion
+share of one form of a substance: phần của một dạng của một chất
+mean charge given up by one molecule: số proton trung bình mà một phân tử đã cho đi
+concentration of the hydronium ion divided by 1 mol/L: nồng độ ion oxonium chia cho 1 mol/L
+total concentration of all forms of a substance: nồng độ chung của mọi dạng của một chất
+surplus of plus charge over minus charge: điện tích dương trừ đi điện tích âm
+step, minus the logarithm of the activity coefficient of an ion with one charge: bậc, tức là số đối của logarit hệ số hoạt độ của một ion có một điện tích
 conditional constant: hằng số bền điều kiện
 gravimetric factor: hệ số chuyển
 transmittance: độ truyền qua
+light that comes out of the cell with the blank: ánh sáng đi ra khỏi cuvette có mẫu trắng
+light that comes out of the cell with the sample: ánh sáng đi ra khỏi cuvette có mẫu
+share of stray light: phần ánh sáng lạc
+absorbance in one centimetre divided by the concentration in grams per kilogram: độ hấp thụ của 1 cm chia cho nồng độ tính bằng gam trên kilôgam
+slope of an electrode: độ dốc của một điện cực
+pH at which an electrode gives no voltage: pH mà tại đó điện áp của điện cực bằng 0
+concentration of the analyte before the titration: nồng độ chất phân tích trước khi chuẩn độ
+volume of the analyte before the titration: thể tích mẫu trước khi chuẩn độ
+concentration of the base in the burette: nồng độ base trong burette
+surplus of hydronium over hydroxide: nồng độ oxonium trừ đi nồng độ hydroxide
+mean number of protons that a molecule of a base has taken: số proton trung bình mà một phân tử base đã nhận
+part of the titrant that is missing or too much: phần chất chuẩn độ còn thiếu hoặc bị thừa
+mass of the substance in a volume of the solution: khối lượng chất trong một thể tích dung dịch
+mean concentration of the standards: nồng độ trung bình của các dung dịch chuẩn
+signal of a sample with nothing in it: tín hiệu của một mẫu không chứa gì
+slope of the calibration line: độ dốc của đường chuẩn
+scatter of the points around the calibration line: độ phân tán của các điểm quanh đường chuẩn
+scatter of the blank: độ phân tán của mẫu trắng
+signal, as an absorbance: tín hiệu, ở đây là độ hấp thụ
+sum of the squared distances of the standards from their mean: tổng bình phương khoảng cách từ các chuẩn đến trung bình của chúng
+uncertainty of a concentration that is read back: độ không đảm bảo đo của một nồng độ đọc ngược từ đường chuẩn
+number of readings of the sample: số lần đọc mẫu
+added concentration: nồng độ thêm vào
+concentration in the sample before an addition: nồng độ trong mẫu trước khi thêm
+slope of the line of the additions: độ dốc của đường thẳng qua các lần thêm
+concentration of the standard that is added: nồng độ của dung dịch chuẩn thêm vào
+volume of the sample before an addition: thể tích mẫu trước khi thêm
+volume of the standard that is added: thể tích dung dịch chuẩn thêm vào
+load on the load cell, in the units of the source: tải đặt lên cảm biến lực, theo đơn vị của nguồn số liệu
+deflection of the load cell: số chỉ của cảm biến lực
 
 # A2 Structure Determination by Spectroscopy
 
@@ -238,6 +388,7 @@ temperature: nhiệt độ
 
 # I1 Main Group Chemistry
 
+gas constant: hằng số khí
 molar ionization energy: năng lượng ion hoá mol
 shortest distance between two ions in a crystal: khoảng cách ngắn nhất giữa hai ion trong tinh thể
 Madelung constant: hằng số Madelung
@@ -254,13 +405,20 @@ number of a level: số thứ tự của mức
 fall of the function in a wall: độ giảm của hàm sóng trong tường
 momentum: động lượng
 wave number: số sóng
-force constant of a bond: hằng số lực của liên kết
 angular frequency: tần số góc
 number of the vibration: số lượng tử dao động
+length of the bell curve of a spring: độ dài đặc trưng của đường cong hình chuông của một lò xo
+distance from the lowest point of the valley: khoảng cách tới điểm thấp nhất của giếng thế
+energy in units of the step: năng lượng tính theo đơn vị của một bậc
+wavenumber of a vibration at the lowest point: số sóng của dao động tại điểm thấp nhất
+number of the part of the angular momentum: số lượng tử của thành phần moment động lượng
+constant of a turning molecule: hằng số quay của phân tử
+how much a turning bond gives way: hằng số cho biết liên kết dãn ra bao nhiêu khi phân tử quay
+part of the angular momentum along an axis: thành phần moment động lượng dọc theo một trục
 number of the turn: số lượng tử quay
 moment of inertia: moment quán tính
 distance of two nuclei: khoảng cách giữa hai hạt nhân
-radial distribution: phân bố theo bán kính
+radial distribution: phân bố xuyên tâm
 overlap of two functions: độ xen phủ của hai hàm
 energy integral between two functions: tích phân năng lượng giữa hai hàm
 Coulomb integral: tích phân Coulomb
@@ -385,6 +543,7 @@ volume of one mole: thể tích của một mol
 depth of the smooth pair curve: độ sâu của đường cong cặp trơn
 distance where the smooth pair curve is zero: khoảng cách mà đường cong cặp trơn bằng không
 distance of two centres: khoảng cách giữa hai tâm
+gap between a share and one half: độ lệch giữa một tỉ phần và một nửa
 # I2 Coordination Chemistry
 
 molar conductivity: độ dẫn điện mol
@@ -417,3 +576,124 @@ sum over the levels with even J: tổng trên các mức có J chẵn
 sum over the levels with odd J: tổng trên các mức có J lẻ
 share of the para molecules: tỉ phần phân tử para
 spin of a nucleus: spin của hạt nhân
+
+# F6 History of Chemistry to 1945
+
+atomic weight on the scale of the chapter: trọng lượng nguyên tử theo thang của chương
+density of a gas or vapour on the scale where hydrogen is 2: tỉ khối của một chất khí hoặc hơi, theo thang lấy hydrogen bằng 2
+mass fraction of an element or a mineral: phần khối lượng của một nguyên tố hoặc một khoáng vật
+specific heat on the scale where water is 1: nhiệt dung riêng theo thang lấy nước bằng 1
+atomic volume, the volume of one mole of atoms in a solid element: thể tích nguyên tử, tức là thể tích của một mol nguyên tử trong một đơn chất rắn
+wavelength of an X-ray line: bước sóng của một vạch tia X
+number of the place of an element, as Moseley wrote it: số thứ tự của một nguyên tố, theo cách viết của Moseley
+number that Moseley computed from the frequency of a line: con số mà Moseley tính từ tần số của một vạch
+number of units in a chain: số mắt xích trong một mạch
+
+# F1 Mathematics for Chemists
+
+rate constant of a first-order step: hằng số tốc độ của một giai đoạn bậc một
+time constant of a decay: hằng số thời gian của sự tắt dần
+molar heat capacity at constant pressure: nhiệt dung mol đẳng áp
+heat capacity at constant volume: nhiệt dung đẳng tích
+molar heat capacity at constant volume: nhiệt dung mol đẳng tích
+distance: khoảng cách
+angle: góc
+imaginary unit: đơn vị ảo
+column of stoichiometric numbers: cột số tỉ lượng
+matrix of the reactions: ma trận của các phản ứng
+rate constant of the first of two steps: hằng số tốc độ của giai đoạn đầu trong hai giai đoạn
+rate constant of the second of two steps: hằng số tốc độ của giai đoạn sau trong hai giai đoạn
+position: vị trí
+length of a cell edge: độ dài một cạnh ô mạng
+length of a second cell edge: độ dài cạnh thứ hai của ô mạng
+length of a third cell edge: độ dài cạnh thứ ba của ô mạng
+angle through which a solution turns polarized light: góc mà một dung dịch làm quay ánh sáng phân cực
+angle of a cell: một góc của ô mạng
+second angle of a cell: góc thứ hai của ô mạng
+third angle of a cell: góc thứ ba của ô mạng
+matrix of a rotation: ma trận của một phép quay
+metric of a cell: metric của ô mạng, tức là bảng để tính khoảng cách trên các trục nghiêng
+eigenvalue of a matrix of pure numbers: giá trị riêng của một ma trận gồm các số thuần tuý
+strength of the coupling of two pendulums: độ mạnh của sự ghép giữa hai con lắc
+phase angle: pha, tính bằng góc
+amplitude of a tone: biên độ của một nốt
+spectrum, the Fourier transform of a signal: phổ, tức là biến đổi Fourier của một tín hiệu
+length of a record: độ dài của bản ghi
+difference of two frequencies: hiệu của hai tần số
+frequency of a tone: tần số của một nốt
+chance of one place to have the property that is counted: xác suất để một chỗ có tính chất đang đếm
+number of places with the property that is counted: số chỗ có tính chất đang đếm
+mean of a count: trung bình của một số đếm
+spread of a count, its standard deviation: độ phân tán của một số đếm, tức là độ lệch chuẩn của nó
+share of an acid that has split: phần acid đã phân li
+concentration of hydrogen ions divided by 1 mol/L: nồng độ ion hydrogen chia cho 1 mol/L
+
+# F2 Laboratory Practice and Safety
+
+height of a liquid: chiều cao của chất lỏng
+inner width of a tube: bề rộng bên trong của ống
+air changes of a room per time: số lần thay khí của một căn phòng trong một đơn vị thời gian
+
+# F3 Measurement and Statistics for Chemists
+
+one reading: một số đọc
+number of readings or points: số lượng số đọc hoặc số điểm
+standard deviation of the readings: độ lệch chuẩn của các số đọc
+step of a scale: bước số của cân
+half width of a flat distribution: nửa bề rộng của phân bố đều
+number of degrees of freedom: số bậc tự do
+factor of Student for 95 percent: hệ số của Student cho 95 phần trăm
+gap divided by its uncertainty: chênh lệch chia cho độ không đảm bảo của nó
+chance of a gap this large or larger when there is no real difference: khả năng gặp một chênh lệch lớn như thế hoặc lớn hơn khi thật ra không có khác biệt
+one reading that depends on x: một số đọc phụ thuộc vào x
+constant of a straight line: hằng số của một đường thẳng
+slope of a straight line: độ dốc của một đường thẳng
+distance of x from its mean: khoảng cách từ x đến trung bình của nó
+sum of the squared distances of x from its mean: tổng bình phương khoảng cách từ x đến trung bình của nó
+sum of the products of y with the distance of x from its mean: tổng các tích của y với khoảng cách từ x đến trung bình của nó
+height of a straight line at the mean of x: độ cao của đường thẳng tại trung bình của x
+residual of a point: phần dư của một điểm
+square root of the coefficient of determination: căn bậc hai của hệ số xác định
+distance of the farthest reading from the mean, in standard deviations: khoảng cách từ số đọc xa nhất đến trung bình, tính bằng độ lệch chuẩn
+standard deviation within one laboratory: độ lệch chuẩn trong một phòng thí nghiệm
+standard deviation between laboratories: độ lệch chuẩn giữa các phòng thí nghiệm
+standard deviation of single results from different laboratories: độ lệch chuẩn của từng kết quả đơn lẻ từ các phòng thí nghiệm khác nhau
+score of a laboratory: điểm số của một phòng thí nghiệm
+root of the sum of the squared distances in units of their uncertainty: căn bậc hai của tổng bình phương các khoảng cách, mỗi khoảng cách tính bằng độ không đảm bảo của nó
+number of heavy atoms for each light atom: số nguyên tử nặng ứng với mỗi nguyên tử nhẹ
+atomic weight of an element in one sample: nguyên tử khối của một nguyên tố trong một mẫu
+edge of the cell of silicon: cạnh ô mạng của silicon
+
+# F4 The Language of Chemistry: Names, Formulas and Structures
+
+oxidation number of one atom: số oxi hoá của một nguyên tử
+count of charges of the positive ion: số điện tích của ion dương
+count of charges of the negative ion: số điện tích của ion âm
+number of positive ions in one formula unit: số ion dương trong một đơn vị công thức
+number of negative ions in one formula unit: số ion âm trong một đơn vị công thức
+greatest common divisor of two charges: ước chung lớn nhất của hai số điện tích
+number of waters in one formula unit: số phân tử nước trong một đơn vị công thức
+number of carbon atoms: số nguyên tử carbon
+number of hydrogen atoms: số nguyên tử hydrogen
+
+# F5 Programming and Data for Chemists
+
+quantity that is set: đại lượng do người đo đặt trước
+reading of an instrument: số đọc của dụng cụ
+number of readings: số lượng số đọc
+step between two readings: bước giữa hai số đo
+sum of the squares of the residuals: tổng bình phương các phần dư
+height of a peak: độ cao của một đỉnh
+width of a peak of Gauss, from its middle to the bend: bề rộng của một đỉnh Gauss, từ giữa đỉnh đến điểm uốn
+time of the tail of a peak: hằng số thời gian của phần đuôi một đỉnh
+resolution of two peaks: độ phân giải của hai đỉnh
+number for frequency j in a discrete Fourier transform: con số ứng với tần số j trong biến đổi Fourier rời rạc
+longest path difference of an interferometer: hiệu đường đi lớn nhất của giao thoa kế
+change of substance i in step j: lượng thay đổi của chất i trong giai đoạn j
+rate of step j: tốc độ của giai đoạn j
+total of the component i: tổng của cấu tử i
+decimal logarithm of the concentration of i over 1 mol/L: logarit thập phân của nồng độ i chia cho 1 mol/L
+number of atoms in a molecular graph: số nguyên tử trong một đồ thị phân tử
+number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
+number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
+number of rings in a molecular graph: số vòng trong một đồ thị phân tử

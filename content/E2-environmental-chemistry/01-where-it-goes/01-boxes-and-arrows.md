@@ -58,7 +58,7 @@ One in a billion sounds like nothing. How much is it for all the air?
 
 The air presses on each square metre of the ground with the weight of about ten tonnes. This makes about $5.12\times 10^{18}$ kg of air on the whole earth, and with 28.97 g for one mole it is $1.77\times 10^{20}$ mol. One billionth of this is $1.77\times 10^{11}$ mol. A mole of methane has 16.04 g. So 1 ppb of methane, spread evenly in all the air, is
 
-$$ 1.77\times 10^{11}\ \text{mol} \times 16.04\ \text{g/mol} = 2.84\times 10^{12}\ \text{g}. $$
+$$ \qty{1.77}{}\times 10^{11}\ \text{mol} \times \qty{16.04}{}\ \text{g/mol} = \qty{2.84}{}\times 10^{12}\ \text{g}. $$
 
 This is 2.84 million tonnes. One in a billion is a train of goods wagons that never ends.
 

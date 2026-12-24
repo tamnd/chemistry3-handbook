@@ -1,0 +1,11 @@
+key: cod4302110
+type: web
+title: "Crystallography Open Database, entry 4302110: tetrapotassium hexacyanidoferrate(II) with three water"
+publisher: Crystallography Open Database
+year: 2009
+url: https://www.crystallography.net/cod/4302110.html
+accessed: 2026-12-24
+open: true
+note: "C 1 2/c 1, 295 K. From M. J. Willans, R. E. Wasylishen and R. McDonald, Inorganic Chemistry 48, 2009, pages 4342 to 4353, doi 10.1021/ic802134j."
+uses:
+  I2/08: "Iron to carbon 191.6 to 194.2 pm and carbon to nitrogen 115.6 to 116.2 pm, with one value of 110.0 pm that the chapter shows as odd, computed from the record."

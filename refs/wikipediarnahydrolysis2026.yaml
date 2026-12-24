@@ -1,0 +1,11 @@
+key: wikipediarnahydrolysis2026
+type: web
+title: "RNA hydrolysis"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/RNA_hydrolysis"
+accessed: 2026-12-24
+open: true
+note: "Read for the steps by which a chain of RNA breaks in base, and for the double chain that breaks less."
+uses:
+  B1/12: "The break of a chain of RNA."

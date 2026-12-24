@@ -44,7 +44,7 @@ chbFigure("pressure-slider", (function () {
         out += line("grid", px(a[2]), Y0, px(a[2]), Y1) + text("num", px(a[2]), Y0 + 18, vi ? a[1] : a[0]);
       });
       for (i = 0; i <= 40; i += 10) out += line("grid", X0, py(i), X1, py(i)) + text("num", X0 - 7, py(i) + 4, String(i), "end");
-      out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1 - 6) + text("num", X0 - 40, 16, vi ? "độ cao, km" : "height, km", "start") + text("num", X1, Y0 + 36, vi ? "phân tử chờ" : "wait of a molecule", "end");
+      out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1 - 6) + text("num", X0 - 40, 16, vi ? "độ cao, km" : "height, km", "start") + text("num", X1, Y0 + 36, vi ? "phân tử đợi" : "wait of a molecule", "end");
       for (h = 0; h <= 80; h++) pts += (h ? "L" : "M") + t.f2(px(at(h / 2).wait)) + " " + t.f2(py(h / 2));
       out += '<path fill="none" stroke-width="2.4" ' + ink("stroke", "#B45309") + ' d="' + pts + '"/><circle r="6.5" ' + ink("fill", "#B45309") + ' cx="' + t.f2(px(m.wait)) + '" cy="' + t.f2(py(v.h)) + '"/>';
       full = Y0 - Y1;

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-08-partner-does-not-count from figs/O1/o1-08-partner-does-not-count.py, function partner; fig:sub-partner -->
-<metadata id="m3-figure">{"name": "o1-08-partner-does-not-count", "source": "figs/O1/o1-08-partner-does-not-count.py", "function": "partner", "labels": ["fig:sub-partner"], "sha256": "e45d8a75c9f959bffffb3f292b49bb15d48420783c1ddd90308cf6d47f3acc46", "kind": "graph", "alt": "Two graphs of a rate against the amount of the partner, both from 0 to 0.2 mol/L. Left, 2-iodooctane with iodide: three points at 0.102, 0.106 and 0.182 mol/L on a line that starts at zero and rises. Right, 1-bromo-2,2-dimethylpropane with hydroxide: three points at 0.015, 0.075 and 0.200 mol/L on a level line at 1.54."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-partner-does-not-count", "source": "figs/O1/o1-08-partner-does-not-count.py", "function": "partner", "labels": ["fig:sub-partner"], "sha256": "c92191ff5efcd2c3d8199eada4e4bd25152ab74381ccfb0e1218e7c116991d58", "kind": "graph", "alt": "Two graphs of a rate against the amount of the partner, both from 0 to 0.2 mol/L. Left, 2-iodooctane with iodide: three points at 0.102, 0.106 and 0.182 mol/L on a line that starts at zero and rises. Right, 1-bromo-2,2-dimethylpropane with hydroxide: three points at 0.015, 0.075 and 0.200 mol/L on a level line at 1.54."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
