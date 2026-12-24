@@ -20,7 +20,7 @@ $$ K = \frac{(4.69\times10^9)^2}{1.197\times10^{14}}\times1.68\times10^{-8} = 1.
 :::
 
 ::: figure fig:keq-price {fig=p6-07-price-and-number width=1}
-Iodine at 1000 K. Up goes the price of the bond, a factor of 60 million against the atoms. Down go the open states, a factor of 184,000 for them. What is left is the constant.
+Iodine at 1000 K. Down goes the price of the bond, a factor of 60 million against the atoms. Up go the open states, a factor of 184,000 for them. What is left is the constant.
 :::
 
 What share of the molecules is that? Let a share $x$ be split, at the whole pressure $p$. Of one mole $1-x$ is left and $2x$ atoms are there, so the pressures are $\frac{1-x}{1+x}\,p$ and $\frac{2x}{1+x}\,p$. This gives
@@ -56,7 +56,7 @@ Two logarithms for iodine against the temperature. The price $D_0/(RT)$ falls. T
 We did the same for $\ce{Cl2}$, $\ce{H2}$, $\ce{O2}$ and $\ce{N2}$. When half of the molecules are split at 1 bar, the ratio of the states lies between $10^5$ and $10^7$, and $D_0/(RT)$ lies between 12 and 16. So a bond of 149 kJ/mol gives way near 1480 K, and one of 942 kJ/mol near 7200 K. The rule is rough, but it needs only one number.
 
 ::: figure fig:keq-heat-iodine {fig=p6-07-heat-the-iodine width=1 interactive=heat-the-iodine}
-Iodine vapour at 1000, 1200 and 1400 K and 0.1 bar. Fifty molecules at the start, some of them split. In the moving figure you choose the temperature and the pressure.
+Iodine vapour at 1000, 1200 and 1400 K and 0.1 bar. Fifty molecules at the start. Blue: whole. Brown: split. In the moving figure you choose the temperature and the pressure.
 :::
 
 And the pressure? @eq:keq-share-split has it under the root. A low pressure gives each particle more room. Two free atoms gain twice from it, and the molecule gains once. So thin gas falls apart sooner.
