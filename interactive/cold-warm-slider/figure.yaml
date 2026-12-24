@@ -31,13 +31,13 @@ readout:
 say:
   hills:
     en: "The mixture is still as the hills made it. The lower hill rules: kinetic control."
-    vi: "Hỗn hợp vẫn như lúc các đỉnh năng lượng tạo ra nó. Đỉnh thấp hơn quyết định: kiểm soát động học."
+    vi: "Hỗn hợp vẫn như lúc các ngọn đồi tạo ra nó. Ngọn đồi thấp hơn quyết định: kiểm soát động học."
   between:
     en: "Molecules go back and over the other hill. The mixture is on its way."
-    vi: "Các phân tử quay lại và vượt qua đỉnh kia. Hỗn hợp đang thay đổi."
+    vi: "Các phân tử quay lại và vượt ngọn đồi kia. Hỗn hợp đang trên đường."
   valleys:
     en: "The mixture has come to rest. The lower valley rules: thermodynamic control."
-    vi: "Hỗn hợp đã ổn định. Thung lũng thấp hơn quyết định: kiểm soát nhiệt động."
+    vi: "Hỗn hợp đã yên. Thung lũng thấp hơn quyết định: kiểm soát nhiệt động."
 # Computed with a second program, in Python: at 0 degrees 71 to 29 at the start; at 40 degrees 15 to 85 at the end.
 checks:
   - in: {celsius: 0, power: 0}

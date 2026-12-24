@@ -40,13 +40,13 @@ How different are the two kinds of hold? Take one molecule of water. We compute 
 
 ::: example ex:gec-boil-or-break (To boil or to break)
 *The price to leave the liquid.* Chemists have measured the heat that turns water into vapour. At 25 °C it is 44.0 kJ for one mole [@cox1989]. One mole is a huge number of molecules, and for one molecule we divide by 96.5, as in the notes of Chapter 4:
-$$ 44.0 \div 96.5 = 0.456 \text{ eV}. $$
+$$ \qty{44.0}{} \div \qty{96.5}{} = \qty{0.456}{} \text{ eV}. $$
 
 *The price to break the molecule.* It has two O-H bonds, and each costs 4.80 eV on average:
-$$ 2 \times 4.80 = 9.60 \text{ eV}. $$
+$$ 2 \times \qty{4.80}{} = \qty{9.60}{} \text{ eV}. $$
 
 *Compare.* We divide the second price by the first:
-$$ 9.60 \div 0.456 = 21. $$
+$$ \qty{9.60}{} \div \qty{0.456}{} = 21. $$
 
 To break a molecule of water costs 21 times as much as to take it out of the liquid. When you heat a pot, the cheap thing happens first. All the water is gone long before the bonds are in danger.
 :::

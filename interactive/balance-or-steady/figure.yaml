@@ -12,23 +12,23 @@ readout:
     label: {en: "Of 100 molecules of B go back", vi: "Trong 100 phân tử B, số quay về là"}
     digits: 0
   - key: whole
-    label: {en: "Constant of the whole", vi: "Hằng số chung"}
+    label: {en: "Constant of the whole", vi: "Hằng số toàn phần"}
     unit: "1/s"
     digits: 4
   - key: short
-    label: {en: "Short way, <var>K</var><var>k</var>₂", vi: "Cách tính tắt, <var>K</var><var>k</var>₂"}
+    label: {en: "Short way, <var>K</var><var>k</var>₂", vi: "Lối tắt, <var>K</var><var>k</var>₂"}
     unit: "1/s"
     digits: 4
 say:
   first:
     en: "Nearly every B goes on. The whole runs as fast as the first step, and the short way is far too high."
-    vi: "Gần như mọi B đều đi tiếp. Cả phản ứng nhanh bằng bước đầu, còn cách tính tắt cho kết quả quá lớn."
+    vi: "Gần như mọi B đều đi tiếp. Cả phản ứng nhanh bằng giai đoạn đầu, còn lối tắt cho kết quả lớn hơn nhiều."
   between:
     en: "Some B go back and some go on. Keep both constants below the line."
     vi: "Một phần B quay về, một phần đi tiếp. Phải giữ cả hai hằng số ở mẫu số."
   balance:
     en: "Nearly every B goes back. This is the pre-equilibrium, and the short way is good to 5 percent."
-    vi: "Gần như mọi B đều quay về. Đây là tiền cân bằng, và cách tính tắt đúng trong khoảng 5 phần trăm."
+    vi: "Gần như mọi B đều quay về. Đây là cân bằng nhanh đứng trước, và lối tắt đúng đến 5 phần trăm."
 # By hand for 10 per second: half go back, 1 × 10/20 = 0.5, and the short way gives 10/10 = 1.
 checks:
   - in: {x: 1}

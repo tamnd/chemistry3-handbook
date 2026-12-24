@@ -77,7 +77,7 @@ Nurudeen Salahudeen and Adamu Rasheed published such runs in 2020, with their nu
 | $k'$, 1/min | 0.146 | 0.230 | 0.313 |
 
 Then they asked for the order in hydroxide. From the two upper runs it is
-$$ m = \frac{\ln(0.313/0.230)}{\ln(0.024/0.016)} = 0.76. $$
+$$ m = \frac{\ln(\qty{0.313}{}/\qty{0.230}{})}{\ln(\qty{0.024}{}/\qty{0.016}{})} = \qty{0.76}{}. $$
 
 ::: figure fig:fad-dye-with-hydroxide {fig=p4-02-dye-with-hydroxide width=1}
 The three constants at 21 °C against the hydroxide [@salahudeen2020], with a straight line and with a power. Both go through the points. They part where nobody has measured.

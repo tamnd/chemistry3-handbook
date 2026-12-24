@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: guess
-    label: {en: "Your answer (0 none yet, 1 can be a step, 2 only a sum)", vi: "Câu trả lời của bạn (0 chưa chọn, 1 có thể là một bước, 2 chỉ là tổng)"}
+    label: {en: "Your answer (0 none yet, 1 can be a step, 2 only a sum)", vi: "Câu trả lời của bạn (0 chưa chọn, 1 có thể là một giai đoạn, 2 chỉ là tổng)"}
     min: 0
     max: 2
     step: 1
@@ -27,16 +27,16 @@ say:
     vi: "Vế trái có {before} hạt, vế phải có {after}. Tất cả có thể xảy ra trong một sự kiện không? Hãy quyết định rồi kéo thanh trượt thứ hai."
   right-step:
     en: "Right. This line can be one step. It need not be one: only experiments can tell."
-    vi: "Đúng. Dòng này có thể là một bước. Nó không nhất thiết là một bước: chỉ thí nghiệm mới cho biết."
+    vi: "Đúng. Dòng này có thể là một giai đoạn. Nó không nhất thiết là một giai đoạn: chỉ thí nghiệm mới cho biết."
   right-sum:
     en: "Right. This line is only a sum. Too much would have to happen in one event."
-    vi: "Đúng. Dòng này chỉ là tổng. Quá nhiều thứ sẽ phải xảy ra trong một sự kiện."
+    vi: "Đúng. Dòng này chỉ là tổng. Quá nhiều việc sẽ phải xảy ra trong một sự kiện."
   wrong-step:
     en: "Look again. This line can be one step: few particles meet, and few bonds change."
-    vi: "Hãy nhìn lại. Dòng này có thể là một bước: ít hạt gặp nhau, và ít liên kết thay đổi."
+    vi: "Hãy nhìn lại. Dòng này có thể là một giai đoạn: ít hạt gặp nhau, và ít liên kết thay đổi."
   wrong-sum:
     en: "Look again. This line cannot be one step. Count the partners, the pieces and the bonds that change."
-    vi: "Hãy nhìn lại. Dòng này không thể là một bước. Hãy đếm các hạt gặp nhau, các mảnh và các liên kết thay đổi."
+    vi: "Hãy nhìn lại. Dòng này không thể là một giai đoạn. Hãy đếm các hạt gặp nhau, các mảnh và các liên kết thay đổi."
 # By hand: the numbers in front of the formulas of each side are added.
 checks:
   - in: {line: 1, guess: 1}

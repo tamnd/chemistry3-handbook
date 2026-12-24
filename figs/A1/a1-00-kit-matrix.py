@@ -8,21 +8,21 @@ STUFF = materials()
 PLAIN = {"water", "warm-water"}
 GROUPS = [("from the kitchen and the drawer", [
               ("dry beans, two sorts", ("dry-beans",), "100 pieces"), ("salt", ("salt",), "10 g"), ("sugar, baking soda", ("sugar", "baking-soda"), "5 g, 5 g"), ("lemons; red cabbage", ("fruit", "red-cabbage"), "2; 50 g"),
-              ("tea bags", ("tea-bag",), "3"), ("food colour, blue", ("food-colour",), "1 mL"), ("coffee filters", ("coffee-filter",), "2"), ("paper bag", ("paper-bag",), "1"), ("coin", ("coin",), "1"),
+              ("tea bags", ("tea-bag",), "3"), ("food colour, blue", ("food-colour",), "1 mL"), ("coffee filters", ("coffee-filter",), "2"), ("paper bag", ("paper-bag",), "1"), ("coin", ("coin",), "1"), ("a die", ("dice",), "1"),
               ("paper", ("paper",), "1 to 4 sheets"), ("measuring jug", ("measuring-jug",), "1")]),
           ("from the pharmacy and other shops", [
               ("safety glasses", ("safety-glasses",), "a pair each"), ("gloves", ("gloves",), "a pair each"), ("pocket scale, 0.01 g", ("pocket-scale",), "1"),
               ("syringe, no needle", ("syringe",), "1"), ("washing soda", ("washing-soda",), "7.5 g"), ("citric acid", ("citric-acid",), "5 g"), ("play sand, washed", ("sand",), "40 g")])]
 SHOWN = {name for _, rows in GROUPS for _, names, _ in rows for name in names}
 assert SHOWN | PLAIN == set(STUFF), (SHOWN | PLAIN) ^ set(STUFF)
-assert STUFF["safety-glasses"] == {2, 3, 5, 9, 10, 11} and STUFF["pocket-scale"] == {2, 3, 5, 9, 10, 14} and STUFF["syringe"] == {11} and STUFF["gloves"] == {5}
+assert STUFF["safety-glasses"] == {2, 3, 5, 9, 10, 11} and STUFF["pocket-scale"] == {2, 3, 5, 9, 10, 14} and STUFF["syringe"] == {11} and STUFF["gloves"] == {5} and STUFF["dice"] == {11}
 assert set().union(*STUFF.values()) == {1, 2, 3, 5, 9, 10, 11, 14}
-DX, DY = 0.48, 0.4
+DX, DY = 0.48, 0.387
 
 
-@figure("a1-00-kit-matrix", size=(FULL, 3.55), aspect="auto", kind="map",
-        alt="A table of dots with eighteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 9, 10 and 11, the pocket scale in 2, 3, 5, 9, 10 and 14, the syringe in 11, gloves, washing soda, "
-            "citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop.")
+@figure("a1-00-kit-matrix", size=(FULL, 3.6), aspect="auto", kind="map",
+        alt="A table of dots with nineteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 9, 10 and 11, the pocket scale in 2, 3, 5, 9, 10 and 14, the syringe in 11, gloves, washing soda, "
+            "citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, a die in 11, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop.")
 def matrix(c):
     for ch in range(1, 15):
         c.text((ch * DX, 0.08), r"\strut " + str(ch), size="small")

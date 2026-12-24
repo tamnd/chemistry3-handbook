@@ -28,7 +28,7 @@ def where_the_digits_end(c):
         x, places = 4.35, []
         for ch in value:
             if ch == ".":
-                c.point((x + 0.09, y + 0.14), r=1.1)
+                c.text((x + 0.09, y + 0.2), ".", pos="center", gap=0, color="ink")
                 x += 0.18
                 continue
             places.append(x)
