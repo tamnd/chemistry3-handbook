@@ -40,7 +40,7 @@ say:
     vi: "Hydro theo số liệu hôm nay. Không nhiên liệu nào trong chương này cho nhiều nhiệt hơn trên một gam."
   line:
     en: "Three more pounds of ice for one pound of fuel mean one more kilojoule for each gram."
-    vi: "Thêm ba pound băng cho một pound nhiên liệu nghĩa là thêm một kilojun cho mỗi gam."
+    vi: "Thêm ba pound băng cho một pound nhiên liệu nghĩa là thêm một kilôjun cho mỗi gam."
 # Computed in Python: 0.334 kJ/g times the pounds, and pounds times grams.
 checks:
   - in: {ice: 0, fuel: 10}
