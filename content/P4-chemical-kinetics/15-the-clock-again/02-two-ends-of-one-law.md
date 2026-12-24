@@ -69,7 +69,7 @@ And your prediction? 1 and 5 are the answers of the two laws. Anything between t
 ## Read the ratio backwards {#sec:clo-backwards}
 
 What does a ratio between 1 and 5 mean? Let the glass with much peroxide have the value $x$. The one with five times less has $x/5$. Take the whole law for both and divide:
-$$ R = \frac{t_\mathrm{less}}{t_\mathrm{more}} = 5 \times \frac{1 + x/5}{1 + x} = \frac{5 + x}{1 + x}, \qquad \text{so} \qquad x = \frac{5 - R}{R - 1}. $$ {#eq:clo-ratio}
+$$ R = \frac{t_\text{less}}{t_\text{more}} = 5 \times \frac{1 + x/5}{1 + x} = \frac{5 + x}{1 + x}, \qquad \text{so} \qquad x = \frac{5 - R}{R - 1}. $$ {#eq:clo-ratio}
 
 This is a small machine. You put in two times from a stopwatch, and out comes what a molecule does that nobody in your kitchen can see. For $R$ = 3 it gives $x$ = 1: half of the $\ce{HOI}$ turns back. For $R$ = 4.2 it gives 0.25, and one in five turns back.
 
