@@ -59,15 +59,17 @@ def _spot(p, turn, tilt, scale, at):
     return where, depth
 
 
-def axis(c, way, n, turn=0.0, tilt=0.0, scale=0.55, at=(0.0, 0.0), half=2.0, improper=False, both=False):
+def axis(c, way, n, turn=0.0, tilt=0.0, scale=0.55, at=(0.0, 0.0), half=2.0, improper=False, both=False, clear=0.36):
     """An axis through the centre as parts for the `more` of models.molecule, with its sign on the end that way points to, and with
     both=True on the two ends. half is the length of each half in angstroms. The line is cut into pieces, so that a ball hides only
-    what is behind it."""
+    what is behind it. clear is the radius of the ball at the centre: the line stops there, so that it does not run over the letter of the atom."""
     way = np.asarray(way, float) / np.linalg.norm(way)
-    line, out, steps = IMPROPER if improper else TURN, [], 16
+    line, out, steps = IMPROPER if improper else TURN, [], 24
     for k in range(steps):
         a, b = (way * half * (2 * j / steps - 1) for j in (k, k + 1))
         (p, z), (q, w) = _spot(a, turn, tilt, scale, at), _spot(b, turn, tilt, scale, at)
+        if half * max(abs(2 * k / steps - 1), abs(2 * (k + 1) / steps - 1)) <= clear:
+            continue
         if not improper or k % 4 != 3:                                   # an improper axis has gaps
             out.append(((z + w) / 2, lambda p=p, q=q: c.segment(p, q, color=line, width=1.3)))
     for s in (1, -1) if both else (1,):

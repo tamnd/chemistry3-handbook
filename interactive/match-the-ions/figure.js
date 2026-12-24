@@ -25,7 +25,7 @@ chbFigure("match-the-ions", (function () {
         out += '<text class="lab" x="24" y="' + h + '">' + r[2] + '</text><rect x="24" y="' + (h + 6) + '" width="' + t.f2(0.4 * r[0]) + '" height="18" fill="' + r[1] + '"/><text class="num" x="' +
           t.f2(32 + 0.4 * r[0]) + '" y="' + (h + 20) + '">' + t.num(r[0], 0) + " kJ/mol</text>";
       });
-      return out + '<text class="num" x="24" y="262">' + (vi ? "so với magnesi" : "compared with magnesium") + "</text>";
+      return out + '<text class="num" x="24" y="262">' + (vi ? "so với magnesium" : "compared with magnesium") + "</text>";
     },
   };
 })());

@@ -41,7 +41,7 @@ Phép biến đổi nhìn như việc xếp đồ. Cái gì thuộc về nồng 
 
 Bước 2 có được phép không? Kí hiệu $\mathrm{d}c/\mathrm{d}t$ là một độ dốc chứ không phải một phân số, vậy làm sao nhân với nửa dưới của nó được? Hãy đọc bước 2 như một cách viết tắt. Viết đầy đủ thì nó là
 $$ \frac{1}{c}\,\frac{\mathrm{d}c}{\mathrm{d}t} = -k, $$
-và bây giờ hãy cộng cả hai vế theo *thời gian*. Vế trái là độ dốc của $\ln c$, nên diện tích của nó là độ biến thiên của $\ln c$. Đó chính là vế trái của bước 4. Đằng sau cách viết tắt là quy tắc hàm hợp, và nó luôn đúng, miễn là bạn không chia cho không.
+và bây giờ hãy cộng cả hai vế theo *thời gian*. Vế trái là độ dốc của $\ln c$, nên diện tích của nó là độ biến thiên của $\ln c$. Đó chính là vế trái của bước 4. Đằng sau cách viết tắt là quy tắc dây chuyền, và nó luôn đúng, miễn là bạn không chia cho không.
 
 ::: pitfall pit:req-constant (Hằng số đến muộn)
 Giả sử bạn tính tích phân mà không ghi hai điểm cuối. Bạn được $\ln c = -kt$, rồi $c = \mathrm{e}^{-kt}$. Lúc ấy bạn mới nhớ đến hằng số, và viết $c = \mathrm{e}^{-kt} + C$. Hãy thay trở lại. Độ dốc là $-k\,\mathrm{e}^{-kt}$, còn quy tắc đòi $-k\,(\mathrm{e}^{-kt} + C)$. Công thức sai với mọi $C$ khác không, và @fig:req-late-constant cho thấy nó sai thế nào.
