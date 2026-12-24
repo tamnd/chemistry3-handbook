@@ -12,7 +12,7 @@ A chain of straws can turn at each joint, as a chain of carbon atoms can. It mus
 
 Write a prediction first. The gap between the ends will be smallest for a ring of ______ sides, and largest for a ring of ______ sides.
 
-::: lab lab:str-straw-joints (Rings of straws) {kind=home kit=models adult=true materials="paper-straw 3 pieces, pipe-cleaner 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:str-straw-joints (Rings of straws) {kind=home kit=models,pharmacy adult=true materials="paper-straw 3 pieces, pipe-cleaner 2 pieces, safety-glasses 2 pieces"}
 
 You do this with an adult at the table. It takes about an hour. You need 3 wide paper straws of about 20 cm, 2 pipe cleaners of 30 cm, sticky tape, scissors, a ruler, a pen and two sheets of paper.
 

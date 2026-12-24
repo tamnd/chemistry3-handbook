@@ -38,20 +38,20 @@ title: Answers and Solutions
 
 ## First steps
 
-::: answer exr:str-heat-from-groups
+::: solution exr:str-heat-from-groups
 1. $2 \times (-42.17) + 8 \times (-20.71) = -250.0$ kJ/mol, 0.3 too low.
 2. Three ends, three links and one branch give −196.6, which is 1.6 too low. With the pair it is −193.3, and that is 1.7 too high. Neither is nearer in any useful sense.
 3. $-84.3 - 18 \times 20.71 = -457$ kJ/mol.
 4. The heat that turns the wax into gas. The solid lies lower than the gas by this amount, so the wax gives less heat than the gas would.
 :::
 
-::: answer exr:str-nine
+::: solution exr:str-nine
 1. $-182.7 + 49.7 = -133.0$ kJ/mol.
 2. $-133.0 + 9 \times 20.7 = 53.3$ kJ/mol in all, and 5.9 for each group.
 3. In all it stands between the ring of eight (39.5) and the ring of four (109.4). For each group it stands between the ring of five (5.4) and the ring of four (27.4).
 :::
 
-::: answer exr:str-which-number
+::: solution exr:str-which-number
 1. The energy of certain bonds: the one in the middle, about 400, against the ones at the ends, about 420.
 2. The group bill. Two ends and two links give the heat of formation, and with carbon dioxide and water you have the flame. The mean of all bonds does it too, with a larger error.
 3. The strain, 109 kJ/mol.
@@ -59,7 +59,7 @@ title: Answers and Solutions
 5. None of them. You need the height of the hill, 274 kJ/mol. At 100 °C the ring stays closed.
 :::
 
-::: answer exr:str-isomers
+::: solution exr:str-isomers
 1. All four burn to the same six $\ce{CO2}$ and seven $\ce{H2O}$. So the one that starts highest gives most: hexane has the tallest bar, B, then come 2-methylpentane (D), 2,3-dimethylbutane (A) and 2,2-dimethylbutane (C).
 2. $185.6 - 167.2 = 18.4$ kJ/mol of about 4190, or 0.4 percent.
 3. As four bars of the same height, for all four have five C−C and fourteen C−H bonds.

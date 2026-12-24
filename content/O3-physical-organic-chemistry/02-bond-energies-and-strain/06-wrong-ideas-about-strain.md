@@ -7,7 +7,7 @@ For the first idea there are studies. For the other two we found none, and we sa
 ::: misconception mis:str-store (A strained bond stores energy that comes free when it breaks)
 "The bonds of cyclopropane are full of energy. When they break, the energy comes out."
 
-Half of it is true, and this makes it hard to get rid of. The ring *does* give 115 kJ more than three free groups. But it does not give them because bonds break. To break costs, also in a ring of three. It costs *less* here than in an open chain, 274 against 364 kJ/mol, because the bond was a poor one.
+Half of it is true, and this makes it hard to get rid of. The ring *does* give 115 kJ more than three free groups (@sec:str-flame). But it does not give them because bonds break. To break costs, also in a ring of three. It costs *less* here than in an open chain, 274 against 364 kJ/mol, because the bond was a poor one.
 
 ::: figure fig:str-store {fig=o3-02-misconception-energy-in-the-bond width=1}
 A bond as a full box, and a bond as a debt. The box cannot explain why it costs energy to break. A strained bond is a smaller debt, and not a fuller box.
