@@ -24,7 +24,7 @@ The word is "H, E", the same as for the aldol. The giver is the same and the mov
 
 The enolate of a 1,3-diester could also attack the near door. It does. But you know from the last section that it falls off again, and one time or another it finds the far end. There it stays. Two things pay for this.
 
-First, a π pair of a C=C has become a single bond between two carbon atoms, and a single bond is worth more. Second, look at the last frame. The new enolate belongs to a ketone, whose acid number is about 19.3. It finds plenty of molecules of the diester, whose number is 13.3, and takes a proton from one of them.
+First, a π pair of a C=C has become a single bond between two carbon atoms, and a single bond is worth more. Second, look at the last frame. The new enolate belongs to a ketone, whose acid number is about 19.3. It finds plenty of molecules of the diester, whose number is 13.3 [@williamspka2022], and takes a proton from one of them.
 
 ::: example ex:mic-chain-of-protons
 **The last proton once more.** *The enolate of a ketone (19.3) takes a proton from diethyl propanedioate (13.3). How large is the constant, and what is the energy at 25 °C? Does this reaction need a full amount of base?*
