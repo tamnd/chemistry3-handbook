@@ -14,7 +14,7 @@ The enolate of diethyl propanedioate and but-3-en-2-one. Move H, move E, and a p
 
 Read @fig:mic-michael from the left. The molecule on the blue side is *but-3-en-2-one*, the smallest enone. You know its hazard from the first section: a poison that burns the eyes and the lungs. In this book it is a drawing and stays one.
 
-1. *Move H.* The base takes a proton from the $\ce{CH2}$ between the two C=O groups. The enolate is there, almost to the last molecule.
+1. *Move H.* The base takes a proton from the $\ce{CH2}$ between the two C=O groups. Almost every particle of the base has its proton then, and for each one there is an enolate.
 2. *Move E.* The pair of the enolate reaches out to the far end of the enone. The pair of the C=C moves over and makes a new enolate, that of a ketone.
 3. *Proton traffic.* The new enolate takes a proton at its alpha carbon. The C=O of the ketone is back.
 

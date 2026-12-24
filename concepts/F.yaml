@@ -1500,6 +1500,7 @@
 - id: checksum
   term:
     en: checksum
+    vi: tổng kiểm tra
   forms:
     en: [checksums]
   home: F5/13-one-command/03-a-number-for-a-file
@@ -1507,11 +1508,13 @@
 - id: version-control
   term:
     en: version control
+    vi: quản lí phiên bản
   home: F5/13-one-command/02-a-history-that-nobody-has-to-remember
   prerequisites: []
 - id: provenance
   term:
     en: provenance
+    vi: lai lịch
   home: F5/13-one-command/01-a-folder-that-explains-itself
   prerequisites: [raw-data, metadata]
 
@@ -1673,14 +1676,14 @@
   term:
     en: fractional crystallisation
     vi: kết tinh phân đoạn
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram
   prerequisites: []
 - id: x-ray-line
   term:
     en: X-ray line
   forms:
     en: [X-ray lines]
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/03-the-roll-call
   prerequisites: [proton-number]
 - id: dual-use
   term:
@@ -1755,7 +1758,7 @@
   term:
     en: piezoelectricity
     vi: hiện tượng áp điện
-  home: F7/03-what-symmetry-forbids-at-once
+  home: F7/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage
   prerequisites: [inversion-centre, crystal]
 - id: mathematical-group
   term:
@@ -1803,7 +1806,7 @@
     vi: biểu diễn bất khả quy
   forms:
     en: [irreducible representations]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [matrix-representation]
 - id: character-table
   term:
@@ -1811,7 +1814,7 @@
     vi: bảng đặc biểu
   forms:
     en: [character tables]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
 - id: reduction-formula
   term:
@@ -1833,7 +1836,7 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:

@@ -62,4 +62,4 @@ Did your guess hold? Most guesses of this sort are wrong by a good deal, and it 
 
 **What it does not tell.** A right word is not yet a reaction that goes. The sheet says what *can* happen. How fast it goes, which partner wins, and what pays for it are questions of energy and of time, and they are in the chapters.
 
-**Change one thing.** Read ten lines of the sheet backwards. Each A becomes an L, and each L becomes an A. Which of the ten backward reactions have you met in this volume?
+**Change one thing.** Choose ten lines from places 1 to 16 whose word has no H, and read them backwards. Each A becomes an L, and each L becomes an A. Which of the ten backward reactions have you met in this volume?

@@ -1,0 +1,11 @@
+key: nobelcurie1911
+type: web
+title: "Marie Curie, biographical"
+publisher: "The Nobel Foundation"
+year: 1966
+url: "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/"
+accessed: 2026-12-24
+open: true
+note: "From Nobel Lectures, Chemistry 1901-1921, of 1966."
+uses:
+  F6/11: "Her death in 1934."

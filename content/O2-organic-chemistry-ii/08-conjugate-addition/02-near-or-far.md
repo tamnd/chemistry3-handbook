@@ -87,7 +87,7 @@ Three questions for a partner. The first one counts most. If the partner can fal
 ::: example ex:mic-give-back
 **It falls off again.** *The enolate of diethyl propanedioate, whose acid has the number 13.3 [@williamspka2022], attacks the near door of an enone. Compare it as a leaving group with an ethoxide ion, whose acid has 15.9.*
 
-*Solution.* The weaker base leaves better. The two numbers differ by $15.9 - 13.3 = 2.6$, so the enolate is a weaker base by a factor of $10^{2.6} \approx 400$. If the rate of leaving followed the strength of the base in full, the enolate would leave some hundred times faster than ethoxide does, and ethoxide does leave from such a carbon atom (@sec:acy-ladder).
+*Solution.* The weaker base leaves better. The two numbers differ by $15.9 - 13.3 = 2.6$, so the enolate is a weaker base by a factor of $10^{2.6} \approx 400$. If the rate of leaving followed the strength of the base in full, the enolate would leave some hundreds of times faster than ethoxide does, and ethoxide does leave from such a carbon atom (@sec:acy-ladder).
 
 *Check.* Is the rule good enough for a number? No. A carbon atom rebuilds its shape when it leaves, and this costs time. So take from this the direction and not the factor: the near product of this partner is not for ever, and in the end the far one has it all.
 :::
