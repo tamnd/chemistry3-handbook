@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-05-sum-against-k from figs/F5/f5-05-walk.py, function valley; fig:cur-sum-against-k -->
-<metadata id="m3-figure">{"name": "f5-05-sum-against-k", "source": "figs/F5/f5-05-walk.py", "function": "valley", "labels": ["fig:cur-sum-against-k"], "sha256": "145171ce3cd2b32117a30522ec44f804d4a6860d3ec8274e911440bfe99db70b", "kind": "graph", "alt": "The sum of squares S against k from 0.15 to 1.1. The curve falls steeply from the left, has its lowest place near 0.5 and rises slowly to the right. Seven dots lie on it at k 0.2, 0.3, 0.4, 0.5, 0.6, 0.8 and 1.0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-sum-against-k", "source": "figs/F5/f5-05-walk.py", "function": "valley", "labels": ["fig:cur-sum-against-k"], "sha256": "3ed0c26ea5ff2de4b171a60adbf85a767bd6aaef637d82a29abdc7bf5ac6bf41", "kind": "graph", "alt": "The sum of squares S against k from 0.15 to 1.1. The curve falls steeply from the left, has its lowest place near 0.5 and rises slowly to the right. Seven dots lie on it at k 0.2, 0.3, 0.4, 0.5, 0.6, 0.8 and 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

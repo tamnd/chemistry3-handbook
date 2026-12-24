@@ -1,0 +1,6 @@
+"$\\mathrm{step}\\;(\\mathrm{min})$": "$\\text{bước}\\;(\\mathrm{min})$"
+"Euler: 2 times less": "Euler: còn một nửa"
+"Heun: 4 times less": "Heun: còn một phần tư"
+"four slopes: 16 times less": "bốn độ dốc: còn một phần 16"
+"The error on a scale with powers of ten, from one thousand-millionth to one tenth, against the length of the step, also with equal ratios, 0.25 to 2 minutes. Three straight rows of points. The method of Euler is on top and falls slowly to the left, by 2 for each halving. The method of Heun falls by 4. The method with four slopes lies far below and falls by 16.": "Sai số, trên thang luỹ thừa của mười từ một phần tỉ đến một phần mười, theo độ dài của bước, cũng với tỉ số đều nhau, từ 0,25 đến 2 phút. Ba hàng chấm thẳng. Phương pháp Euler ở trên cùng và giảm chậm về bên trái, 2 lần cho mỗi lần chia đôi. Phương pháp Heun giảm 4 lần. Phương pháp có bốn độ dốc nằm thấp hơn hẳn và giảm 16 lần."
+"$\\mathrm{error}$": "$\\text{sai số}$"

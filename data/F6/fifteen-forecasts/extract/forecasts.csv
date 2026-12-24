@@ -1,0 +1,16 @@
+number,weight_foretold,place,family,described,nearest_today,nearest_weight,in_place_today,in_place_weight
+1,44,under boron,III,yes,Sc,44.96,Sc,44.96
+2,69,under aluminium,III,yes,Ga,69.72,Ga,69.72
+3,72,under silicon,IV,yes,Ge,72.63,Ge,72.63
+4,100,under manganese,VII,no,Ru,101.07,Tc,97
+5,140,under molybdenum,VI,no,Ce,140.12,,
+6,146,under niobium,V,no,Pm,145,,
+7,155,under cadmium,II,no,Gd,157.25,,
+8,170,under iodine,VII,no,Tm,168.93,,
+9,175,under caesium,I,no,Lu,174.97,,
+10,190,"under manganese, two steps down",VII,no,Os,190.23,Re,186.21
+11,212,under tellurium,VI,no,At,210,Po,209
+12,220,"under caesium, two steps down",I,no,Rn,222,Fr,223
+13,235,under tantalum,V,no,U,238.03,Pa,231.04
+14,,"ether, lighter than hydrogen",,no,,,,
+15,,"coronium, lighter than hydrogen",,no,,,,

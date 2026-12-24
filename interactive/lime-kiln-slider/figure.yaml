@@ -3,7 +3,7 @@
 # figs/I1/i1-06-out-of-the-fire.py.
 inputs:
   - key: metal
-    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesi đến bari"}
+    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesium đến barium"}
     min: 0
     max: 3
     step: 1
