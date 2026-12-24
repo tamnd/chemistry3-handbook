@@ -85,7 +85,7 @@ We found the six because we had the list of mistakes. Nobody gives you such a li
 5. Keep every test that was ever red. Its mistake may come back.
 :::
 
-Look at the third column of @fig:tst-against once more. $\ce{Al2(SO4)3}$ shows the same three mistakes as $\ce{Ca(OH)2}$. Which one would you keep? The shorter one, and @fig:tst-smallest gives the reason. When a lamp is red, somebody must find out why. A long formula has many places where it could have gone wrong. The shortest one that is still red points with a finger.
+Look at the line of $\ce{Al2(SO4)3}$ in @fig:tst-against once more. It shows the same three mistakes as the line of $\ce{Ca(OH)2}$. Which one would you keep? The shorter one, and @fig:tst-smallest gives the reason. When a lamp is red, somebody must find out why. A long formula has many places where it could have gone wrong. The shortest one that is still red points with a finger.
 
 ::: figure fig:tst-smallest {fig=f5-02-smallest-input width=1}
 A red lamp, and the input made shorter as long as it stays red. The parser does not mind that the third text is no formula of a substance.

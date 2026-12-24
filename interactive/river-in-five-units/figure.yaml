@@ -9,21 +9,21 @@ inputs:
     start: 0
 readout:
   - key: ca
-    label: {en: "Calcium in this unit", vi: "Canxi theo đơn vị này"}
+    label: {en: "Calcium in this unit", vi: "Calcium theo đơn vị này"}
     digits: 2
   - key: hco
-    label: {en: "Hydrogencarbonate in this unit", vi: "Hydrogencacbonat theo đơn vị này"}
+    label: {en: "Hydrogencarbonate in this unit", vi: "Hydrogencarbonate theo đơn vị này"}
     digits: 2
 say:
   mass:
     en: "Milligrams in a litre. Hydrogencarbonate has the longest bar, and sulfate the second."
-    vi: "Miligam trong một lít. Hydrogencacbonat có thanh dài nhất, sunfat đứng thứ hai."
+    vi: "Miligam trong một lít. Hydrogencarbonate có thanh dài nhất, sulfate đứng thứ hai."
   count:
     en: "Each mass is divided by its molar mass. Sulfate is heavy, so it falls from the second place to the fifth."
-    vi: "Mỗi khối lượng được chia cho khối lượng mol. Sunfat nặng nên tụt từ hạng hai xuống hạng năm."
+    vi: "Mỗi khối lượng được chia cho khối lượng mol. Sulfate nặng nên tụt từ hạng hai xuống hạng năm."
   charge:
     en: "The ions with two charges count twice. Calcium is now a little ahead of hydrogencarbonate."
-    vi: "Ion có hai điện tích được tính hai lần. Giờ canxi nhỉnh hơn hydrogencacbonat một chút."
+    vi: "Ion có hai điện tích được tính hai lần. Giờ calcium nhỉnh hơn hydrogencarbonate một chút."
 # By hand: 38 / 40.078 = 0.94815, times 2 = 1.89630; 113 / 61.017 = 1.85194.
 checks:
   - in: {u: 0}

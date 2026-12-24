@@ -130,9 +130,9 @@ Kapustinskii: 2630 kJ/mol. Born and Landé: 2590. The first is nearer to 2635, a
 
 ::: solution exr:cyc-fluorite-in-short
 For the short formula $\nu = 3$ and $\lvert z_+z_-\rvert = 2$:
-$$ 121380 \times \frac{6}{236.5} \times \left(1 - \frac{34.5}{236.5}\right) = 3079.4 \times 0.8541 = \qty{2630}{kJ/mol}. $$
+$$ \qty{121380}{} \times \frac{6}{\qty{236.5}{}} \times \left(1 - \frac{\qty{34.5}{}}{\qty{236.5}{}}\right) = \qty{3079.4}{} \times \qty{0.8541}{} = \qty{2630}{kJ/mol}. $$
 For the other one:
-$$ 2.5194 \times \frac{138935 \times 2}{236.5} \times \left(1 - \frac18\right) = 2960 \times 0.875 = \qty{2590}{kJ/mol}. $$
+$$ \qty{2.5194}{} \times \frac{\qty{138935}{} \times 2}{\qty{236.5}{}} \times \left(1 - \frac18\right) = 2960 \times \qty{0.875}{} = \qty{2590}{kJ/mol}. $$
 The first misses by 0.2 percent and the second by 1.7. But one salt decides nothing. The estimate of Born and Landé knows the pattern, and it always leaves out the same small terms. The short formula uses the constant of rock salt for a crystal that is not rock salt. That raises its result here, and it hides a part of the error.
 :::
 
@@ -225,7 +225,7 @@ The pull is $1.7476 \times 138935/314.7 = \qty{771.5}{kJ/mol}$, and with $n = 9$
 Without any push: $1293.6 - 771.5 = +522$. The salt is still lost.
 
 For zero the crystal must hold 1293.6. So
-$$ r_0 = \frac{1.7476 \times 138935}{1293.6} \times \frac89 = \qty{166.8}{pm}. $$
+$$ r_0 = \frac{\qty{1.7476}{} \times \qty{138935}{}}{\qty{1293.6}{}} \times \frac89 = \qty{166.8}{pm}. $$
 But the chloride ion by itself has about 180 pm. The argon ion would have to sit inside its partner. (With the push at this place the ions could not come so close at all.)
 :::
 

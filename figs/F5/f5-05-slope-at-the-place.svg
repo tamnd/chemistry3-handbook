@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-05-slope-at-the-place from figs/F5/f5-05-walk.py, function parabola; fig:cur-slope-at-the-place -->
-<metadata id="m3-figure">{"name": "f5-05-slope-at-the-place", "source": "figs/F5/f5-05-walk.py", "function": "parabola", "labels": ["fig:cur-slope-at-the-place"], "sha256": "145171ce3cd2b32117a30522ec44f804d4a6860d3ec8274e911440bfe99db70b", "kind": "graph", "alt": "The valley of S against k. At k 0.3 a dashed parabola touches the curve. Its lowest point is at 0.460. An arrow leads down from the curve at 0.3 to the parabola's lowest point, and from there a short line goes to the true curve at 0.460."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-slope-at-the-place", "source": "figs/F5/f5-05-walk.py", "function": "parabola", "labels": ["fig:cur-slope-at-the-place"], "sha256": "3ed0c26ea5ff2de4b171a60adbf85a767bd6aaef637d82a29abdc7bf5ac6bf41", "kind": "graph", "alt": "The valley of S against k. At k 0.3 a dashed parabola touches the curve. Its lowest point is at 0.460. An arrow leads down from the curve at 0.3 to the parabola's lowest point, and from there a short line goes to the true curve at 0.460."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

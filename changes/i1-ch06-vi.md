@@ -1,0 +1,2 @@
+- Added: Chapter 6 of I1, "The alkaline earths", in Vietnamese, with the Vietnamese labels of 42 figures.
+- Changed: I1 Chapter 6, displayed equations write their numbers with `\qty`. The values are the same.

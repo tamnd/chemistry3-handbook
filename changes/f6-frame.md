@@ -1,0 +1,1 @@
+- Added: Chapter 1 of F6, "Fire, Clay and Metal": what an unwashed pot, a sherd, a heap of slag, a blue powder and a broken vessel tell of people who left no book. With 34 figures, of which two move, 15 problems, a home lab in which beans play the ore and a data lab on where a sentence in an encyclopedia stands.

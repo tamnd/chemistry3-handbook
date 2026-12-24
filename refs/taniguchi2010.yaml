@@ -1,0 +1,16 @@
+key: taniguchi2010
+type: article
+authors: [Yuichi Taniguchi, Paul J. Choi, Gene-Wei Li, Huiyi Chen, Mohan Babu, Jeremy Hearn, Andrew Emili, X. Sunney Xie]
+title: "Quantifying E. coli Proteome and Transcriptome with Single-Molecule Sensitivity in Single Cells"
+journal: Science
+volume: 329
+number: 5991
+pages: "533-538"
+year: 2010
+doi: 10.1126/science.1188308
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2922915/
+accessed: 2026-12-24
+open: true
+note: "We read the author's copy at PMC. It counted messages and proteins one by one in single cells of the bacterium E. coli."
+uses:
+  F5/10: "For 137 genes the mean number of messages in one cell lay between 0.05 and 5, so a few copies of a molecule are nothing strange."
