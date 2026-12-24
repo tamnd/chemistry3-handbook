@@ -14,12 +14,12 @@ Now you are the judge. Four models stand before you, and twelve witnesses wait i
 
 You need two sheets of paper and a pencil, and half an hour. It is better with two people. One reads the cards aloud, and the other judges and does not look into the book.
 
-**The models.** All four are for ethyl ethanoate and hydroxide in water.
+**The models.** All four are for ethyl ethanoate and hydroxide.
 
 - **A1.** Hydroxide comes to the C=O and stays. Later the group $\ce{OCH2CH3}$ leaves.
 - **A2.** Hydroxide comes to the C=O, and the group leaves at the same moment.
 - **B.** Hydroxide comes to the $\ce{CH2}$ from behind, and the ion of the acid leaves.
-- **C.** Hydroxide takes a proton from the $\ce{CH3}$. The group leaves, and then water is taken up.
+- **C.** Hydroxide takes a proton from the $\ce{CH3}$. The group leaves, and then $\ce{H2O}$ is taken up.
 
 ::: figure fig:evi-lab-cards-of-evidence {fig=o3-01-lab-cards-of-evidence width=1}
 The sheet. One row for each card: its number, the letters that are still in the game, and the question that you want to ask next. The first row is filled in as an example.
@@ -39,7 +39,7 @@ Put the pieces into the waste paper at the end.
 
 ## The twelve cards {#sec:evi-the-cards}
 
-Cover this table with a sheet of paper when you play without a partner. An **r** means that we have read the result in a source, for this ester or for a near relative. An **m** means that it is a result of our models, made for the game.
+Cover this table with a sheet of paper when you play without a partner. An *r* means that we have read the result in a source, for this ester or for a near relative. An *m* means that it is a result of our models, made for the game.
 
 | No. | Result | |
 | ---: | --------------------------------------------------------- | --- |
@@ -56,14 +56,14 @@ Cover this table with a sheet of paper when you play without a partner. An **r**
 | 11 | The pink colour of the indicator fades. | m |
 | 12 | A computer finds a small valley for the middle of A1. | m |
 
-The results with an **r** are from the sources of @sec:evi-which-bond and @sec:evi-mark-silent, and the two laws are those of @eq:evi-ester-law.
+The results with an *r* are from the sources of @sec:evi-which-bond and @sec:evi-mark-silent, and the two laws are those of @eq:evi-ester-law.
 
 ## The verdicts {#sec:evi-verdicts}
 
 Do not read on before you have played.
 
 | Card | It kills | Why |
-| --- | --- | ----------------------------------------- |
+| ------ | ------ | --------------------------------------- |
 | 1, 2, 3, 11 | none | all four models foretell it |
 | 4, 5, 8 | B | in B the bond between O and $\ce{CH2}$ breaks, and the carbon atom is turned inside out |
 | 6 | C | C needs the H; the verdict is taken over from a relative |

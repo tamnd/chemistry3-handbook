@@ -105,10 +105,10 @@ title: Solutions
 *(b)* In model A the mark is at the end that was the C=O. In model B it is in the OH group at the other end.
 
 *(c)* Both products have one heavy oxygen atom, so both weigh the same. *(d)* The question is *where* in the molecule the mark is. An instrument that breaks molecules and weighs the pieces can answer it: is the piece with the C=O heavier? *(e)* This atom stays in the molecule in both models. In A it is in the OH group, and in B it is in the acid end. So you would have to look at the pieces again.
-:::
 
 ::: figure fig:evi-answer-label-in-a-ring {fig=o3-01-answer-label-in-a-ring width=1}
 The ring after it has opened, in model A and in model B. It is the same substance, with the mark at the one end or at the other.
+:::
 :::
 
 ::: answer exr:evi-thirty-percent
@@ -148,11 +148,12 @@ $$ k_{\mathrm{AB}}k_{\mathrm{BC}}k_{\mathrm{CA}} = k_{\mathrm{BA}}k_{\mathrm{CB}
 
 ## No path is given
 
-::: answer exr:evi-a-fourth-mechanism
-**Hint.** Let something happen to A before it meets B.
+::: hint exr:evi-a-fourth-mechanism
+Let something happen to A before it meets B.
+:::
 
-<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
-One solution: $\ce{A <=> A'}$ is fast, with little $\mathrm{A}'$, and then $\mathrm{A}'$ and B go over the slow pass. The law is $k_2K[\mathrm{A}][\mathrm{B}]$.
+::: answer exr:evi-a-fourth-mechanism
+One solution: A turns into another form $\mathrm{A}'$ and back, fast, and there is little $\mathrm{A}'$. Then $\mathrm{A}'$ and B go over the slow pass. The law is $k_2K[\mathrm{A}][\mathrm{B}]$.
 :::
 
 ::: solution exr:evi-a-fourth-mechanism
@@ -163,9 +164,11 @@ One solution: $\ce{A <=> A'}$ is fast, with little $\mathrm{A}'$, and then $\mat
 *(d)* Put a second shape $\mathrm{A}''$ before the first one, then a third, and so on. Each time the law stays, and only the constant has one factor more. So the list has no end, and "the only mechanism" cannot follow from this law. What you can say: "of those that we have thought of, this one is left".
 :::
 
-::: answer exr:evi-smallest-share
-**Hint.** Compare the signal with the error, and not with the background.
+::: hint exr:evi-smallest-share
+Compare the signal with the error, and not with the background.
+:::
 
+::: answer exr:evi-smallest-share
 *(a)* 0.205 percent. *(b)* $w/100$. *(c)* At least 10 percent. *(d)* No. *(e)* See below.
 :::
 
@@ -177,9 +180,11 @@ One solution: $\ce{A <=> A'}$ is fast, with little $\mathrm{A}'$, and then $\mat
 *(d)* No. If the water has the same 0.2 percent as the ester, it does not matter where an atom comes from. There is no mark at all. *(e)* A slow exchange between ethanol and water, a trace of water with the mark in the sample, or another molecule with the same mass. For each of them there is a control.
 :::
 
-::: answer exr:evi-a-letter
-**Hint.** Make a table with two columns, X foretells and Y foretells.
+::: hint exr:evi-a-letter
+Make a table with two columns, X foretells and Y foretells.
+:::
 
+::: answer exr:evi-a-letter
 After the crossing out only the valley of the computer is left, and it is the result of a model.
 :::
 
@@ -193,9 +198,11 @@ After the crossing out only the valley of the computer is left, and it is the re
 *(e)* For example: "Both mechanisms explain the orders and the products. Only one of them allows the reactant to exchange an atom before it reacts. We ask both groups to mark this atom, to stop halfway and to look at the reactant that is left. If the mark is lost, the single step falls. If it stays, the middle does not turn back." That is 60 words. The last sentence is careful: a middle that always goes forward would leave the mark in its place, too.
 :::
 
-::: answer exr:evi-the-next-experiment
-**Hint.** Ask where the product of the first millisecond can come from.
+::: hint exr:evi-the-next-experiment
+Ask where the product of the first millisecond can come from.
+:::
 
+::: answer exr:evi-the-next-experiment
 *(c)* Follow P in the first milliseconds. If P starts slowly and gets its full speed only when S is there, the dead end is ruled out. If it starts at full speed, the way over S is ruled out.
 :::
 
@@ -209,9 +216,11 @@ After the crossing out only the valley of the computer is left, and it is the re
 *(e)* Take S without A and B. If P comes at once, S can make P. But S can also go back to A and B, and then P comes from them, with a delay. So look at the beginning again: P that comes at once speaks for the way over S, and P that comes late speaks for the dead end. What can go wrong: S is not pure, or it is another substance than the one in the flask.
 :::
 
-::: answer exr:evi-near-models
-**Hint.** The error of a mean of $N$ measurements is smaller by the factor $\sqrt{N}$.
+::: hint exr:evi-near-models
+The error of a mean of $N$ measurements is smaller by the factor $\sqrt{N}$.
+:::
 
+::: answer exr:evi-near-models
 *(a)* 1.8 and 1.2 errors. *(b)* About 2.5 times. No. *(c)* 4. *(d)* The first one is ruled out. *(e)* Nothing.
 :::
 
@@ -223,9 +232,11 @@ After the crossing out only the valley of the computer is left, and it is the re
 *(e)* The mean gets narrower, but at the wrong place. With a shift of 0.10 the true ratio could be 1.16, and that lies in the middle between the two. Only another method finds such an error, and more of the same does not.
 :::
 
-::: answer exr:evi-forbids-nothing
-**Hint.** For each sentence ask what your colleague would say if the result were the opposite.
+::: hint exr:evi-forbids-nothing
+For each sentence ask what your colleague would say if the result were the opposite.
+:::
 
+::: answer exr:evi-forbids-nothing
 *(a)* None. *(d)* No, but it is empty.
 :::
 

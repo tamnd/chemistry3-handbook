@@ -105,8 +105,7 @@ In a crossover test 30 percent of the products are mixed, with an error of 2 per
 :::
 
 ::: exercise exr:evi-a-loop-in-numbers {level=2 kind=derivation}
-<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
-Three substances turn into each other: $\ce{A <=> B}$, $\ce{B <=> C}$ and $\ce{C <=> A}$.
+Three substances turn into each other in a ring: A and B, B and C, C and A, each pair in both directions.
 
 - *(a)* Write for each pair that forward and back are equal at equilibrium. Multiply the three equations, and show that the product of the constants one way round is the product of those the other way round.
 - *(b)* Given, all in 1/s: $k_{\mathrm{AB}} = 2$, $k_{\mathrm{BA}} = 1$, $k_{\mathrm{BC}} = 3$, $k_{\mathrm{CB}} = 1$, $k_{\mathrm{AC}} = 4$. Compute $k_{\mathrm{CA}}$.

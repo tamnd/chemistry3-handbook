@@ -8,7 +8,7 @@ Most numbers of this chapter are model numbers, and the text says so where they 
 
 What the heavy oxygen showed we have from a page of James Ashenhurst [@ashenhurst2022] and from the slides of a course at Columbia University [@columbiaacyl2026]. Of the old papers we have read only the titles [@polanyi1934; @roberts1938; @bender1951]. The crossover test and the two dates of @sec:evi-same-pass are from two articles of Wikipedia [@wikipediacrossover2026; @wikipediamicroscopic2026]. If you have a library near you, look up one of the papers, and see if we have told it well.
 
-We do not know a report of the test with heavy water in @sec:evi-mark-silent. In the card game its result is marked with an **m**.
+We do not know a report of the test with heavy water in @sec:evi-mark-silent. In the card game its result is marked with an *m*.
 
 ## A word about words
 
@@ -27,6 +27,8 @@ Chapter 5 takes up the three mechanisms and the bend of the curve. Chapters 6 to
 A text on physical organic chemistry often begins with energies and comes to the evidence later. When you open one, take any mechanism in it, and look for the sentence that says how it is known. Some books have it on the same page. In a study with graduate students, most of them looked for a case that they knew when they had to write a mechanism, and they could write steps without understanding them. We have read only the summary [@kraft2010].
 
 ## The story of a mark
+
+The way back is older than the mark, for somebody had to find heavy oxygen first (@fig:evi-history-of-a-mark). William Giauque and Dr. Johnston were not looking for it. They measured oxygen gas, and in the light that had crossed the air some weak lines did not fit. After months of thinking Giauque woke up one morning and knew: these lines come from molecules with a heavier atom [@giauque1949].
 
 ::: figure fig:evi-history-of-a-mark {fig=o3-01-history-of-a-mark width=1}
 Five dates for the two ideas of this chapter: the way back and the marked atom. Of the papers we have read only the titles. What they found is told by the sources of the text.
