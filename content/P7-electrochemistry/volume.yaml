@@ -1,0 +1,31 @@
+code: P7
+title: Electrochemistry
+description: >-
+  Two strips of metal in a cup of vinegar give half a volt or more. Where in the cup is it? The answer is a layer that is thinner than a virus. You follow the charge through a whole loop, from the electron in the wire to the ion that walks through water at a few centimetres in an hour. You predict the voltage of a cell within a millivolt from a law and a cloud of ions, and then you read an energy, an entropy and a rate from a voltmeter. The second half asks for a current: how fast an electron crosses, how its partner gets there, and how one curve shows which of the two is slow. At the end you can read the map of rust and the losses of a fuel cell, and you know what a voltmeter cannot say. The hard lesson of the subject stands in each part: the voltage says what a cell could do, and only the current says what it does.
+slug: electrochemistry
+level: undergraduate
+year: 3
+budget: 420                      # the number of the catalogue; the plan counts 678 and gets a new number from the built Chapters 3 and 7 (plan, Section 2.3)
+prerequisites: [P3, P4]
+math3: []
+phys3: [E1]
+cas: [72]
+units: SI
+lean_lib: P7
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-can-water-carry-a-current
+  - 02-where-the-voltage-sits
+  - 03-ions-are-never-alone
+  - 04-the-thin-layer
+  - 05-the-nernst-equation
+  - 06-a-voltmeter-that-measures-entropy
+  - 07-how-fast-does-an-electron-cross
+  - 08-walls-that-choose
+  - 09-the-way-to-the-electrode
+  - 10-the-curve-with-two-peaks
+  - 11-listening-to-an-electrode
+  - 12-rust-and-its-map
+  - 13-boxes-of-charge
+  - 14-the-absolute-question
