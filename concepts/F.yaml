@@ -1636,7 +1636,7 @@
 - id: vapour-density-method
   term:
     en: vapour density method
-  home: F6/07-karlsruhe
+  home: F6/07-karlsruhe/02-half-a-molecule-of-hydrogen
   prerequisites: [relative-gas-density]
 - id: type-theory
   term:
@@ -1856,13 +1856,13 @@
   term:
     en: rule of the zero integral
     vi: quy tắc tích phân bằng 0
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/01-zero-unless
   prerequisites: [direct-product]
 - id: mutual-exclusion-rule
   term:
     en: rule of mutual exclusion
     vi: quy tắc loại trừ lẫn nhau
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/03-raman-light-and-the-centre
   prerequisites: [zero-integral-rule, inversion-centre]
 - id: projection-operator
   term:
@@ -1870,7 +1870,7 @@
     vi: toán tử chiếu
   forms:
     en: [projection operators]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [reduction-formula]
 - id: symmetry-adapted-combination
   term:
@@ -1878,7 +1878,7 @@
     vi: tổ hợp thích ứng đối xứng
   forms:
     en: [symmetry-adapted combinations]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [projection-operator]
 - id: ligand-group-orbital
   term:

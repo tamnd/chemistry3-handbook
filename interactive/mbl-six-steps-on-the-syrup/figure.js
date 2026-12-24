@@ -2,7 +2,7 @@
 chbFigure("mbl-six-steps-on-the-syrup", (function () {
   var W = 480, H = 270, LINE = "#D9480F", GREEN = "#15803D", BLUE = "#1F6FB8";
   var JUICE = 1000, IN = 0.15, OUT = 0.65, SYRUP = JUICE * IN / OUT, STEAM = JUICE - SYRUP;
-  var NAMES = [["1 Draw", "1 Vẽ"], ["2 Line", "2 Đường"], ["3 Basis", "3 Cơ sở"], ["4 Known", "4 Đã biết"], ["5 Count", "5 Đếm"], ["6 Solve", "6 Giải"]];
+  var NAMES = [["1 Draw", "1 Vẽ"], ["2 Line", "2 Khoanh"], ["3 Basis", "3 Cơ sở"], ["4 Known", "4 Đã biết"], ["5 Count", "5 Đếm"], ["6 Solve", "6 Giải"]];
   function text(x, y, s, side, extra) { return '<text class="num" x="' + x + '" y="' + y + '" text-anchor="' + (side || "middle") + '" style="font-size:12px' + (extra || "") + '">' + s + "</text>"; }
   function arrow(x1, y1, x2, y2) {
     var dx = Math.sign(x2 - x1), dy = Math.sign(y2 - y1);
@@ -26,7 +26,7 @@ chbFigure("mbl-six-steps-on-the-syrup", (function () {
       out += arrow(90, 160, 196, 160) + arrow(284, 160, 396, 160) + arrow(240, 138, 240, 74);
       out += '<rect class="axis" x="196" y="138" width="88" height="44" style="stroke-width:1.6"/>' + text(240, 164, vi ? "cô đặc" : "evaporator");
       out += number(122, 160, "1") + number(346, 160, "2") + number(240, 93, "3");
-      out += text(84, 164, vi ? "nước mía" : "juice", "end") + text(402, 164, vi ? "xi-rô" : "syrup", "start") + text(256, 80, vi ? "hơi nước" : "steam", "start");
+      out += text(84, 164, vi ? "nước mía" : "juice", "end") + text(402, 164, vi ? "si-rô" : "syrup", "start") + text(256, 80, vi ? "hơi nước" : "steam", "start");
       if (s >= 2) out += '<rect x="178" y="118" width="124" height="80" rx="10" fill="none" stroke="' + LINE + '" stroke-width="2.4" stroke-dasharray="2 4"/>';
       if (s >= 3) out += '<rect x="8" y="42" width="152" height="24" rx="4" fill="none" stroke="' + BLUE + '" stroke-width="1.6"/>' + text(84, 58, vi ? "cơ sở: 1000 kg nước mía" : "basis: 1000 kg of juice");
       if (s >= 4) {
