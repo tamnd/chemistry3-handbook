@@ -41,7 +41,7 @@ In this lift 731 of 1000 molecules cost nothing. Nothing is less than $\Delta A 
 :::
 
 ::: figure fig:ups-bars {fig=p6-12-work-as-bars width=1}
-The work of 1000 lifts at one stroke, with the mean work and with $\Delta A$. A program drew the 1000 molecules by chance.
+Left: the two pieces of work of the lift at one stroke and their shares, with the mean work and with $\Delta A$. Right: the same shares times the factor of the work. The empty part of the bar is what the factor takes away.
 :::
 
 ## Why the mean of the factors is right {#sec:ups-why-right}
