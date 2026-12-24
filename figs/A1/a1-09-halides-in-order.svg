@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-09-halides-in-order from figs/A1/a1-09-halides-in-order.py, function stairs; fig:grv-halides -->
-<metadata id="m3-figure">{"name": "a1-09-halides-in-order", "source": "figs/A1/a1-09-halides-in-order.py", "function": "stairs", "labels": ["fig:grv-halides"], "sha256": "1ef389b4c0f2244ef2b2a350b7a84af54d585ebc71d46244d59ced5fee63cd96", "kind": "graph", "alt": "A curve of pAg against the volume of silver nitrate with three steps down. From 0 to 25 millilitres iodide falls, pAg is above 12. From 25 to 50 bromide falls, pAg is near 10. From 50 to 75 chloride falls, pAg is near 8. After 75 pAg is near 2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-halides-in-order", "source": "figs/A1/a1-09-halides-in-order.py", "function": "stairs", "labels": ["fig:grv-halides"], "sha256": "1a87c8fd7f72853e83d85ab4d22c9fdda616a8a7903690b2cfabf1a9fb58a6e1", "kind": "graph", "alt": "A curve of pAg against the volume of silver nitrate with three steps down. From 0 to 25 millilitres iodide falls, pAg is above 12. From 25 to 50 bromide falls, pAg is near 10. From 50 to 75 chloride falls, pAg is near 8. After 75 pAg is near 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

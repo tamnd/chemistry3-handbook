@@ -67,7 +67,7 @@ Trong một phép **chuẩn độ**, một dung dịch có nồng độ đã bi�
 Trong cái bình đỏ, điểm tương đương ở $247{,}5/100 = 2{,}475$ mL. Đó là 49,5 giọt, nên nó nằm ở giữa giọt thứ 50. Điểm cuối ở 50 giọt, 2,500 mL. Hai điểm cách nhau nửa giọt, một phần trăm của tất cả. Với giọt to chừng này, không ai làm tốt hơn được với một thể tích nhỏ như thế. Có hai lối ra: để phép chuẩn độ cần nhiều chất chuẩn độ hơn, hoặc làm cho giọt nhỏ đi. @fig:abt-burette-balance có lối thứ ba.
 
 ::: figure fig:abt-burette-balance {fig=a1-05-burette-and-balance width=1}
-Một phép chuẩn độ, đọc theo hai cách. Burette cho một thể tích với độ không đảm bảo khoảng 0,02 mL. Cái cân cho khối lượng đã rời khỏi chai, và nó không để tâm đến những giọt bám trên thành hay đến nhiệt độ. Các số đọc do chúng tôi đặt ra.
+Một phép chuẩn độ, đọc theo hai cách. Burette cho một thể tích với độ không đảm bảo khoảng 0,02 mL. Cái cân cho khối lượng đã rời khỏi chai, và nó không để tâm đến những giọt bám trên thành hay đến nhiệt độ. Các số chỉ do chúng tôi đặt ra.
 :::
 
 Lối thứ ba ở bên phải của hình. Đừng đọc thể tích nữa. Hãy cân chất chuẩn độ trước và sau. Một giọt có khối lượng khoảng 0,05 g, và một cái cân hiện đến 0,01 g thấy được một phần năm giọt. Ta sẽ dùng cách này cho quả chanh.

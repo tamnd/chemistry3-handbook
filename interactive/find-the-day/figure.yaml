@@ -1,0 +1,62 @@
+# F5, chapter 13. The reader hides a bad step in a history of ten, and chooses where to look. The still picture is
+# figs/F5/f5-13-history.py (f5-13-find-the-day). Nothing moves by itself.
+inputs:
+  - key: bad
+    label: {en: "The number changes in step", vi: "Con số thay đổi ở bước"}
+    min: 2
+    max: 10
+    step: 1
+    start: 7
+  - key: a
+    label: {en: "First look at step", vi: "Lần xem thứ nhất, ở bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 5
+  - key: b
+    label: {en: "Second look at step", vi: "Lần xem thứ hai, ở bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 8
+  - key: c
+    label: {en: "Third look at step", vi: "Lần xem thứ ba, ở bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 7
+  - key: d
+    label: {en: "Fourth look at step", vi: "Lần xem thứ tư, ở bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 6
+readout:
+  - key: left
+    label: {en: "Steps still in question", vi: "Số bước còn nghi ngờ"}
+    digits: 0
+  - key: looks
+    label: {en: "Looks that were needed", vi: "Số lần đã xem"}
+    digits: 0
+say:
+  found:
+    en: "One step is left, and it is the one that changed the number."
+    vi: "Chỉ còn một bước, và đó chính là bước làm con số thay đổi."
+  more:
+    en: "More than one step is left. Look in the middle of the blue ones."
+    vi: "Vẫn còn hơn một bước. Hãy xem ở giữa những bước màu xanh."
+  wasted:
+    en: "One look told you nothing new. It went to a step whose answer you knew already."
+    vi: "Có một lần xem không cho biết gì mới, vì câu trả lời ở bước đó đã biết rồi."
+# By hand, with a pencil on the ten steps: a good step takes 1 up to itself away, a bad one all behind it.
+checks:
+  - in: {bad: 7, a: 5, b: 8, c: 7, d: 6}
+    out: {left: 1, looks: 4, first: 7, last: 7, say: found}
+  - in: {bad: 7, a: 6, b: 7, c: 1, d: 1}
+    out: {left: 1, looks: 2, first: 7, last: 7, say: found}
+  - in: {bad: 2, a: 5, b: 3, c: 2, d: 1}
+    out: {left: 1, looks: 4, first: 2, last: 2, say: found}
+  - in: {bad: 10, a: 1, b: 2, c: 3, d: 4}
+    out: {left: 6, looks: 4, first: 5, last: 10, say: more}
+  - in: {bad: 7, a: 5, b: 5, c: 8, d: 9}
+    out: {left: 3, looks: 4, first: 6, last: 8, say: wasted}

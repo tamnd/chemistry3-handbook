@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-09-lab-ring-setup from figs/A1/a1-09-lab-ring-setup.py, function setup; fig:grv-ring-setup -->
-<metadata id="m3-figure">{"name": "a1-09-lab-ring-setup", "source": "figs/A1/a1-09-lab-ring-setup.py", "function": "setup", "labels": ["fig:grv-ring-setup"], "sha256": "61415f6bfd7b4733d69a180777a0dfd874a9558e1da00b90e2f78b1ee9d8af45", "kind": "drawing", "alt": "A table with two flat dishes side by side under one folded roof of paper that is open at the sides. Dish R holds a layer of water. Dish E is empty. Each dish has a label with the words Lab. Do not drink. Arrows show air that goes in under the roof and water vapour that goes out."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-lab-ring-setup", "source": "figs/A1/a1-09-lab-ring-setup.py", "function": "setup", "labels": ["fig:grv-ring-setup"], "sha256": "1a6ad293614380207b32e7264e6936e871e11b66563c408e801e16f0d1fe8bdf", "kind": "drawing", "alt": "A table with two flat dishes side by side under one folded roof of paper that is open at the sides. Dish R holds a layer of water. Dish E is empty. Each dish has a label with the words Lab. Do not drink. Arrows show air that goes in under the roof and water vapour that goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

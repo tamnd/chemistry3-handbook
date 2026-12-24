@@ -1,0 +1,7 @@
+"a slow act": "hành động chậm"
+"a middle act": "hành động vừa"
+"a fast act": "hành động nhanh"
+"act": "hành động"
+"way": "đường đi"
+"$1/k\\ \\text{in}\\ 10^{-10}\\ \\mathrm{L^{-1}\\,mol\\,s},\\quad \\eta\\ \\text{in}\\ \\mathrm{mPa\\,s}$": "$1/k\\ \\text{theo}\\ 10^{-10}\\ \\mathrm{L^{-1}\\,mol\\,s},\\quad \\eta\\ \\text{theo}\\ \\mathrm{mPa\\,s}$"
+"Three graphs with the same axes, one over k against the viscosity, each with a line and five rings. The slope is the same in all three. With a slow act the line starts at 10, with a middle act at 2.5, and with a fast act close to zero.": "Ba đồ thị với cùng các trục, một trên k theo độ nhớt, mỗi đồ thị có một đường thẳng và năm vòng rỗng. Độ dốc giống nhau ở cả ba. Với hành động chậm, đường thẳng bắt đầu ở 10, với hành động vừa ở 2,5, và với hành động nhanh ở gần 0."

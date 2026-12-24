@@ -28,7 +28,7 @@ The scatter of the ten is 0.0024 g in 132.87 g. That is two parts in a hundred t
 The mean of the ten runs is 1.328667 g of chloride for 1 g of silver. Today silver has the molar mass 107.8682 g/mol. What does chlorine have?
 
 With @eq:grv-ratio
-$$ M(\ce{Cl}) = 0.328667 \times \qty{107.8682}{g/mol} = \qty{35.4527}{g/mol} . $$
+$$ M(\ce{Cl}) = \qty{0.328667}{} \times \qty{107.8682}{g/mol} = \qty{35.4527}{g/mol} . $$
 The standard uncertainty of the mean of ten is $0.0024/\sqrt{10} = 0.0008$ g in the ratio for 100 g of silver. For chlorine this is $0.000008 \times 107.87 = 0.0008$ g/mol.
 
 *Look back.* The table of today has 35.45, and so says a balance of 1905.

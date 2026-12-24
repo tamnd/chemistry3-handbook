@@ -144,7 +144,7 @@ The four pairs with their boiling points [@rossini1952] and the question that de
 ::: solution exr:gec-bars-without-names
 (a) The dearest bond, 9.80 eV, is the triple bond of nitrogen: B. O-H costs 4.80 eV and C-H 4.31 eV, so C is water and D is methane. The bond in chlorine is the cheapest, 2.51 eV: A.
 
-(b) and (c) The lower bars are 0.06 eV for nitrogen, 0.09 for methane, 0.21 for chlorine and 0.46 for water. In this order they boil: −196, −161, −34 and 100 °C [@rossini1952]. The upper bars would have given another order, and it would have been wrong.
+(b) and (c) The lower bars are 0.06 eV for nitrogen, 0.08 for methane, 0.21 for chlorine and 0.46 for water. In this order they boil: −196, −161, −34 and 100 °C [@rossini1952]. The upper bars would have given another order, and it would have been wrong.
 :::
 
 ::: answer exr:gec-liquid-neon

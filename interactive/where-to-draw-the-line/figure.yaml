@@ -3,46 +3,46 @@
 # figs/A1/a1-11-where-to-draw-the-line.py.
 inputs:
   - key: z
-    label: {en: "The line, in widths of the blank", vi: "Vạch ranh giới, tính theo độ phân tán của mẫu trắng"}
+    label: {en: "The line, in widths of the blank", vi: "Vạch, đếm theo bề rộng của mẫu trắng"}
     min: 0
     max: 6
     step: 0.1
     start: 3
   - key: c
-    label: {en: "Dye in the glass, mg/L", vi: "Phẩm màu trong cốc, mg/L"}
+    label: {en: "Dye in the glass, mg/L", vi: "Chất màu trong cốc, mg/L"}
     min: 0
     max: 0.192
     step: 0.012
     start: 0.072
 readout:
   - key: alarm
-    label: {en: "False alarms with an empty glass", vi: "Báo nhầm khi cốc không có gì"}
+    label: {en: "False alarms with an empty glass", vi: "Báo động giả với cốc không có gì"}
     unit: "%"
     digits: 2
   - key: miss
-    label: {en: "Misses with this glass", vi: "Bỏ sót khi cốc có phẩm màu"}
+    label: {en: "Misses with this glass", vi: "Bỏ sót với cốc này"}
     unit: "%"
     digits: 1
   - key: limit
-    label: {en: "The line as a concentration", vi: "Vạch ranh giới đổi ra nồng độ"}
+    label: {en: "The line as a concentration", vi: "Vạch, tính ra nồng độ"}
     unit: "mg/L"
     digits: 3
 say:
   empty:
     en: "Both glasses are empty now. Each time you say \"dye\", it is a false alarm."
-    vi: "Bây giờ cả hai cốc đều không có gì. Mỗi lần nói \"có phẩm màu\" là một lần báo nhầm."
+    vi: "Bây giờ cả hai cốc đều không có gì. Mỗi lần bạn nói \"có chất màu\" là một báo động giả."
   coin:
     en: "The glass holds as much as the line says, and it is found every second time."
-    vi: "Cốc chứa đúng bằng vạch ranh giới, và cứ hai lần đo thì chỉ một lần phát hiện được."
+    vi: "Cốc chứa đúng bằng vạch, và cứ hai lần thì chỉ một lần được tìm thấy."
   low:
     en: "The line lies low. Many empty glasses give an alarm."
-    vi: "Vạch nằm thấp. Nhiều cốc không có gì vẫn bị báo là có."
+    vi: "Vạch nằm thấp. Nhiều cốc không có gì gây ra báo động."
   high:
     en: "Few false alarms, and many misses. A higher line or a thinner glass makes it worse."
-    vi: "Ít báo nhầm nhưng bỏ sót nhiều. Vạch cao hơn hoặc cốc loãng hơn thì càng bỏ sót."
+    vi: "Ít báo động giả, và nhiều lần bỏ sót. Vạch cao hơn hoặc cốc loãng hơn thì càng tệ hơn."
   good:
     en: "Both errors are rare. The glass holds much more than the line asks for."
-    vi: "Cả hai loại sai đều hiếm. Cốc chứa nhiều hơn hẳn mức của vạch."
+    vi: "Cả hai loại sai đều hiếm. Cốc chứa nhiều hơn hẳn mức mà vạch đòi hỏi."
 checks:
   - in: {z: 3, c: 0.072}
     out: {alarm: 0.13498980316300957, miss: 50, limit: 0.072, say: coin}

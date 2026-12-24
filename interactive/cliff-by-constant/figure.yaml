@@ -2,7 +2,7 @@
 # from 12.40 to 12.60 mL, as in the table of the section. The still picture is figs/A1/a1-07-three-ph-three-cliffs.py.
 inputs:
   - key: lk
-    label: {en: "log <var>K</var>′, the conditional constant", vi: "log <var>K</var>′, hằng số điều kiện"}
+    label: {en: "log <var>K</var>′, the conditional constant", vi: "log <var>K</var>′, hằng số bền điều kiện"}
     min: 2
     max: 12
     step: 0.1
@@ -35,7 +35,7 @@ say:
     vi: "Còn tự do từ một phần nghìn đến một phần trăm. Vẫn làm được, nhưng không đến 0,1 phần trăm."
   none:
     en: "More than one percent is still free at the end. The cliff has become a slope."
-    vi: "Hơn một phần trăm còn tự do ở điểm cuối. Vách đứng đã thành một đoạn dốc."
+    vi: "Hơn một phần trăm còn tự do ở điểm cuối. Vách đứng đã thành một con dốc."
 # By another way: the balance of the metal, halved 160 times on the free metal with 50 digits.
 checks:
   - in: {lk: 10.2, power: -2.6}

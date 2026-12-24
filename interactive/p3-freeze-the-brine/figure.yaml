@@ -32,7 +32,7 @@ say:
     vi: "Nước trong nước muối ở thấp hơn nước đá. Nước đá tan ở đây mà không cần thứ gì ấm lên."
   even:
     en: "The two are close to equal. This is the freezing point of this brine, to within 0.3 °C."
-    vi: "Hai bên gần bằng nhau. Đây là điểm đông của nước muối này, sai lệch không quá 0,3 °C."
+    vi: "Hai bên gần bằng nhau. Đây là điểm đông đặc của nước muối này, sai lệch không quá 0,3 °C."
 # computed again in Python from the same table and the same heat of melting
 checks:
   - in: {b: 0, t: 0}

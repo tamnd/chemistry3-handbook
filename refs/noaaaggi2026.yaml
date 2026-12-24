@@ -1,0 +1,11 @@
+key: noaaaggi2026
+type: web
+title: "The NOAA Annual Greenhouse Gas Index (AGGI)"
+publisher: "NOAA Global Monitoring Laboratory"
+year: 2026
+url: https://gml.noaa.gov/aggi/
+accessed: 2026-12-24
+open: true
+note: "The page as updated in the fall of 2026. The numbers that the book uses are in data/E2/greenhouse-index."
+uses:
+  E2/01: "The mean of methane in the air of 2025, 1936 ppb."

@@ -1,0 +1,39 @@
+# B1, chapter 6. The equation of Hill with the half pressure of human blood, 3.55 kPa, and what 100 seats give between the lung
+# (13.3 kPa) and a working muscle (2.7 kPa, the model of the chapter). The still picture is figs/B1/b1-06-slide-hill.py.
+inputs:
+  - key: n
+    label: {en: "Hill number", vi: "Số Hill"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: up
+    label: {en: "Taken in the lung, of 100", vi: "Có oxygen ở phổi, trong 100 chỗ"}
+    digits: 0
+  - key: down
+    label: {en: "Taken in the muscle, of 100", vi: "Có oxygen ở cơ, trong 100 chỗ"}
+    digits: 0
+  - key: gives
+    label: {en: "Given to the muscle, of 100", vi: "Giao cho cơ, trong 100 chỗ"}
+    digits: 0
+say:
+  one:
+    en: "Each seat acts by itself. The curve is bent from the start, and most of the oxygen stays on the carrier."
+    vi: "Mỗi chỗ hoạt động riêng. Đường cong uốn ngay từ đầu, và phần lớn oxygen ở lại trên chất mang."
+  some:
+    en: "The seats work together. The curve is an S. The value of human blood, 2.7, lies between 2 and 3."
+    vi: "Các chỗ phối hợp với nhau. Đường cong có dạng chữ S. Giá trị của máu người, 2,7, nằm giữa 2 và 3."
+  all:
+    en: "This is the limit for four seats: all four fill at once. No real molecule reaches it."
+    vi: "Đây là giới hạn của bốn chỗ: cả bốn đầy cùng một lúc. Không phân tử thật nào đạt tới."
+# From a second program (Python): 1 / (1 + (3.55/p)^n) in the place of the form in figure.js.
+checks:
+  - in: {n: 1}
+    out: {up: 78.93175074184, down: 43.2, gives: 35.73175074184, say: one}
+  - in: {n: 2}
+    out: {up: 93.34934100294, down: 36.64697750408, gives: 56.70236349886, say: some}
+  - in: {n: 3}
+    out: {up: 98.13383977596, down: 30.55328644191, gives: 67.58055333405, say: some}
+  - in: {n: 4}
+    out: {up: 99.49498064809, down: 25.07186182809, gives: 74.42311882, say: all}

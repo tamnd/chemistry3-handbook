@@ -1,0 +1,46 @@
+# F7, chapter 4. A walk round a table with a model of ammonia: the plan on the left, and what you see on the right. The still picture is figs/F7/f7-04-walk-round-the-model.py.
+# The number is 2 r sin(d/2) with r = 0.9377 angstroms and the angle d to the nearest of the three chairs.
+uses: space
+inputs:
+  - key: walk
+    label: {en: "Walk round the table, degrees", vi: "Đi quanh bàn, độ"}
+    min: 0
+    max: 345
+    step: 15
+    start: 0
+readout:
+  - key: gap
+    label: {en: "A hydrogen atom is away from where you saw one at first by, Å", vi: "Nguyên tử hydrogen cách chỗ bạn thấy lúc đầu, Å"}
+    digits: 2
+say:
+  one:
+    en: "You sit at place 1. The mirror in front of you is σ₁. Look well, and then walk."
+    vi: "Bạn ngồi ở chỗ 1. Mặt gương trước mặt bạn là σ₁. Hãy nhìn kỹ rồi đi."
+  two:
+    en: "You see just what you saw from place 1. But the mirror in front of you is now σ₂."
+    vi: "Bạn thấy đúng như lúc ở chỗ 1. Nhưng mặt gương trước mặt bạn bây giờ là σ₂."
+  three:
+    en: "Again the same view, and now the mirror in front of you is σ₃. The three are one class."
+    vi: "Lại cảnh ấy, và bây giờ mặt gương trước mặt bạn là σ₃. Cả ba thuộc một lớp."
+  between:
+    en: "From here the model looks different. This walk is no move of the molecule."
+    vi: "Từ đây mô hình trông khác. Đoạn đường này không ứng với phép đối xứng nào của phân tử."
+checks:
+  - in: {walk: 0}
+    out: {gap: 0, say: one}
+  - in: {walk: 30}
+    out: {gap: 0.485389237185, say: between}
+  - in: {walk: 60}
+    out: {gap: 0.9377, say: between}
+  - in: {walk: 90}
+    out: {gap: 0.485389237185, say: between}
+  - in: {walk: 120}
+    out: {gap: 0, say: two}
+  - in: {walk: 165}
+    out: {gap: 0.717684509057, say: between}
+  - in: {walk: 240}
+    out: {gap: 0, say: three}
+  - in: {walk: 285}
+    out: {gap: 0.717684509057, say: between}
+  - in: {walk: 345}
+    out: {gap: 0.244788820889, say: between}

@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 1
   - key: turn
-    label: {en: "Turn the mirror image, degrees", vi: "Xoay ảnh gương, độ"}
+    label: {en: "Turn the mirror image, degrees", vi: "Xoay ảnh trong gương, độ"}
     min: -180
     max: 180
     step: 5
@@ -33,10 +33,10 @@ readout:
 say:
   search:
     en: "The small balls are the mirror image. Turn it and watch the number. Can you bring it to zero?"
-    vi: "Các quả cầu nhỏ là ảnh gương. Hãy xoay ảnh và theo dõi con số. Bạn có đưa được nó về không?"
+    vi: "Các quả cầu nhỏ là ảnh trong gương. Hãy xoay ảnh và theo dõi con số. Bạn có đưa được nó về 0 không?"
   match:
     en: "Each small ball sits in a large one. The mirror image is the molecule itself, so 2-bromopropane has no hand."
-    vi: "Mỗi quả cầu nhỏ nằm trong một quả cầu lớn. Ảnh gương chính là phân tử, nên 2-bromopropane không có tay."
+    vi: "Mỗi quả cầu nhỏ nằm trong một quả cầu lớn. Ảnh trong gương chính là phân tử, nên 2-bromopropane không có tay."
   never:
     en: "This is the best that any turn can do. The image does not match, so 2-bromobutane has a hand."
     vi: "Đây là cách khớp nhất trong mọi cách xoay. Ảnh vẫn không trùng, nên 2-bromobutane có tay."

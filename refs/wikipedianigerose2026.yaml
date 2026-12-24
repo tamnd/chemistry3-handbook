@@ -1,0 +1,11 @@
+key: wikipedianigerose2026
+type: web
+title: "Nigerose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Nigerose"
+accessed: 2026-12-24
+open: true
+note: "It comes from nigeran, a long chain of black mould, and from dextrans."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."
