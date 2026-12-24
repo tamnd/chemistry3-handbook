@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-A wall that lets one ion through and holds another back has a voltage. It takes very few ions to make it. What the voltage is depends on who can cross. @fig:wal-summary-map has the three cases.
+A wall that lets one ion through and holds another back has a voltage. A few ions are enough to make it. What the voltage is depends on who can cross. @fig:wal-summary-map has the three cases.
 
 ::: figure fig:wal-summary-map {fig=p7-08-summary-map width=1}
 One question, "who can cross?", and three answers. Each has its own condition and its own equation. The glass bulb is a fourth case that looks like the third and is built like the first.

@@ -65,11 +65,11 @@ A gel has the concentration $c_\mathrm{X}$ of fixed minus charges, one on each p
 :::
 
 ::: exercise exr:wal-goldman-to-nernst {level=3 kind=derivation}
-(a) Show that a very small ease $p = P_{\ce{Na}}/P_{\ce{K}}$ moves the voltage from the balance of potassium by about
+(a) Show that a small ease $p = P_{\ce{Na}}/P_{\ce{K}}$ moves the voltage from the balance of potassium by about
 $$ \frac{RT}{F}\Bigl(\frac{c_{\ce{Na}}^\mathrm{out}}{c_{\ce{K}}^\mathrm{out}} - \frac{c_{\ce{Na}}^\mathrm{in}}{c_{\ce{K}}^\mathrm{in}}\Bigr)p. $$
 (b) How far does the voltage move for $p = 10^{-4}$, $10^{-3}$ and $10^{-2}$ in the cell of this chapter, with this short form and with the full equation? (c) Up to which $p$ may you say "a wall for potassium only", if your meter is good to 1 mV? (d) Now take @eq:wal-batteries in place of Goldman. Which ratio $g_{\ce{Na}}/g_{\ce{K}}$ gives −77.8 mV? Why is it not 0.01?
 :::
 
 ::: exercise exr:wal-energy-of-leaks {level=3 kind=estimation}
-What does a brain pay for its leaks? Take 10 W for all its sodium pumps; this is an assumption for the estimate. One mole of ATP gives about 50 kJ in a cell. (a) How many moles of ATP are that in a second, and how many kilograms in a day, with 507 g/mol? How can that be? (b) How much $\ce{Na+}$ is pumped out in a day? (c) Take the leak of @exr:wal-pump-current. How large is the wall that leaks so much? (d) How many kilojoules does one turn of the pump store for one mole of ATP in the cell of this chapter at −70 mV? Which part of the 50 kJ is that? (e) Which of your numbers would you trust to a factor of two?
+What does a brain pay for its leaks? Take 10 W for all its sodium pumps; this is an assumption for the estimate. One mole of ATP gives about 50 kJ in a cell (@ex:cou-atp-in-the-cell). (a) How many moles of ATP are that in a second, and how many kilograms in a day, with 507 g/mol? How can that be? (b) How much $\ce{Na+}$ is pumped out in a day? (c) Take the leak of @exr:wal-pump-current. How large is the wall that leaks so much? (d) How many kilojoules does one turn of the pump store for one mole of ATP in the cell of this chapter at −70 mV? Which part of the 50 kJ is that? (e) Which of your numbers would you trust to a factor of two?
 :::

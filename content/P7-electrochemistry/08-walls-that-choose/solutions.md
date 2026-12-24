@@ -66,7 +66,7 @@ The part from @eq:wal-part: $3\times0.01\times0.060/(96485\times140\times5\times
 ::: solution exr:wal-chloride-too
 Without chloride: $26.73\times\ln\frac{4 + 5.8}{100 + 0.48} = \qty{-62.2}{mV}$. With chloride there are $0.45\times10 = 4.5$ more above the line and $0.45\times110 = 49.5$ more below it: $26.73\times\ln\frac{14.3}{150.0} = \qty{-62.8}{mV}$.
 
-The balance of chloride alone is $26.73\times\ln(10/110) = -64.1$ mV. The cell was already nearly there. An ion pulls the voltage toward its own balance, and here it had almost nothing to pull. In many cells chloride simply follows the voltage that the others make.
+The balance of chloride by itself is $26.73\times\ln(10/110) = -64.1$ mV. The cell was already nearly there. An ion pulls the voltage toward its own balance, and here it had almost nothing to pull. In many cells chloride simply follows the voltage that the others make.
 :::
 
 ::: solution exr:wal-read-a-glass
@@ -161,7 +161,7 @@ $$ J = \frac{D\beta}{d}\,u\,\frac{c^\mathrm{in}\mathrm{e}^{u} - c^\mathrm{out}}{
 
 (c) Up to about $p = 0.001$. The factor 36 makes the condition much harder than "small against 1".
 
-(d) From @eq:wal-batteries with $E_{\ce{K}} = -86.0$ and $E_{\ce{Na}} = +66.6$ mV: $g_{\ce{Na}}/g_{\ce{K}} = (-77.8 + 86.0)/(66.6 + 77.8) = 0.057$. A conductance counts the doors *and* the ions that are there to go through them. There is much sodium outside and little potassium, so sodium gets a larger weight than its ease alone would give.
+(d) From @eq:wal-batteries with $E_{\ce{K}} = -86.0$ and $E_{\ce{Na}} = +66.6$ mV: $g_{\ce{Na}}/g_{\ce{K}} = (-77.8 + 86.0)/(66.6 + 77.8) = 0.057$. A conductance counts the doors *and* the ions that are there to go through them. There is much sodium outside and little potassium, so sodium gets a larger weight than its ease by itself would give.
 :::
 
 ::: solution exr:wal-energy-of-leaks
