@@ -34,4 +34,4 @@ The number of the opening depends on the piece of protein that one measures. Thr
 2. Enzymes make reactions fast that would take longer than the Earth has existed. What does this say about a reaction that we never see in nature? Is it impossible, or does it only wait?
 3. The lock and the key are a hundred years old and not fully right. Should a teacher still show them on the first day?
 
-And one thing to show: take one glove, turned inside out, and one that is as it should be. Ask a friend with closed eyes to say after one touch of a finger tip which hand it is for, and then after three touches at places that the friend may choose. It needs only a pair of gloves.
+And one thing to show: take one glove, turned inside out, and one that is as it should be. Ask a friend with closed eyes to say after one touch of a finger tip which hand it is for, and then after three touches at places that the friend may choose. It needs only a pair of knitted gloves.

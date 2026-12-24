@@ -63,7 +63,7 @@ An enzyme in fresh juice slowly spoils its taste. Its hill is \qty{60}{kJ/mol}, 
 - *(a)* How many times faster does it work at 20 °C than at 10 °C?
 - *(b)* How many times faster than in a fridge at 4 °C?
 - *(c)* At 20 °C the taste is gone after two days. How long does it last in the fridge?
-- *(d)* A friend says: "The cold destroys the enzyme." What would you do to show whether this is true?
+- *(d)* A friend says: "The cold destroys the enzyme." How could a laboratory show whether this is true?
 :::
 
 ::: exercise exr:enz-apple-data {level=2 kind=data}

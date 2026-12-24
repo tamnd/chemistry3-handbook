@@ -96,13 +96,13 @@ Read the three places of the pocket from above, in the direction of the clock: $
 :::
 
 ::: answer exr:enz-cold-and-warm
-(a) 2.4 times. (b) 4.1 times. (c) About eight days. (d) Let the cold juice get warm again.
+(a) 2.4 times. (b) 4.1 times. (c) About eight days. (d) Bring the cold sample back to 20 °C and measure.
 :::
 
 ::: solution exr:enz-cold-and-warm
 *(a)* $\dfrac{60\,000}{8.314}\left(\dfrac{1}{283.15} - \dfrac{1}{293.15}\right) = 0.87$, and $e^{0.87} = 2.4$. *(b)* With \qty{277.15}{K} the exponent is 1.42 and the factor 4.1. *(c)* $2 \times 4.1 = 8.3$ days.
 
-*(d)* Keep one bottle at 4 °C for a day and another one at 20 °C. Then put the first one at 20 °C too, and watch how fast its taste changes from now on. If it is as fast as in the second bottle, the enzyme is whole. The number in (a) says the same: a factor of 2.4 for ten degrees is what a hill does, and no enzyme has been lost.
+*(d)* On paper: a laboratory has two samples of the juice, one kept at 4 °C for a day and one at 20 °C. Then both are at 20 °C, and an instrument follows the substance that the enzyme makes. Nobody tastes juice that stood in the warm: germs grow in it, and in a closed bottle gas can build up. If the two samples work at the same speed, the enzyme is whole. The number in (a) says the same: a factor of 2.4 for ten degrees is what a hill does, and no enzyme has been lost.
 :::
 
 ::: answer exr:enz-apple-data
