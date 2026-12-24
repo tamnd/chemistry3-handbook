@@ -24,7 +24,7 @@ Each volume lists its kit in the front matter, with an approximate price. A lab 
 | Pharmacy | middle and up | Vitamin C tablets, 3 percent hydrogen peroxide, iodine tincture (drops only), citric acid, washing soda, Epsom salt, calcium lactate (E327), rubbing alcohol (small amounts, no flame near), food colours, gloves, safety glasses | about 15 US dollars |
 | Measuring | middle and up | A pocket scale to 0.01 g, a thermometer, plastic syringes of 1 and 10 mL without needles, pH paper, a stopwatch, a phone with a camera | about 25 US dollars |
 | Light | high and up | A phone colorimeter from card, white LEDs, food colours for calibration, a piece of diffraction grating film | about 10 US dollars |
-| Electric | high and up | 1.5 V and 9 V batteries, wires with clips, resistors of 100 ohm, pencil leads, copper and zinc strips, a multimeter | about 20 US dollars |
+| Electric | high and up | 1.5 V and 9 V batteries, wires with clips, resistors of 100 ohm and 1000 ohm, pencil leads, copper and zinc strips, a multimeter | about 20 US dollars |
 | Models | middle and up | Clay and toothpicks, or a set of molecular models; paper templates printed from the site | 0 to 25 US dollars |
 
 Safety glasses are in every kit from middle school on. The first lab of each volume has the reader put them on.
