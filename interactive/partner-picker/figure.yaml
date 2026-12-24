@@ -1,0 +1,90 @@
+# O2, chapter 7. Two partners from a closed list of five aldehydes, and the table of their aldols. Only the aldols are shown, with no conditions and
+# no next step. The still picture is figs/O2/o2-07-table-of-four.py.
+inputs:
+  - key: first
+    label: {en: "First partner: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal", vi: "Chất thứ nhất: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: second
+    label: {en: "Second partner, from the same list", vi: "Chất thứ hai, theo cùng danh sách"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+readout:
+  - key: products
+    label: {en: "Fields with an aldol", vi: "Số ô có aldol"}
+    digits: 0
+  - key: one
+    label: {en: "Alpha hydrogen atoms of the first partner", vi: "Số nguyên tử H alpha của chất thứ nhất"}
+    digits: 0
+  - key: two
+    label: {en: "Alpha hydrogen atoms of the second partner", vi: "Số nguyên tử H alpha của chất thứ hai"}
+    digits: 0
+say:
+  four:
+    en: "Both partners can give and both can take. Four aldols come out at once."
+    vi: "Cả hai chất đều có thể cho và có thể nhận. Bốn aldol tạo thành cùng lúc."
+  two:
+    en: "One partner has no alpha hydrogen atom and can only take. Its row falls out, and two aldols are left."
+    vi: "Một chất không có H alpha nên chỉ có thể nhận. Hàng của nó bị loại, và còn lại hai aldol."
+  same:
+    en: "One partner with itself. The giver and the taker are the same substance, so only one aldol is made."
+    vi: "Một chất phản ứng với chính nó. Phân tử cho và phân tử nhận là cùng một chất, nên chỉ có một aldol."
+  none:
+    en: "No molecule here can give. Without an alpha hydrogen atom there is no enolate and no aldol."
+    vi: "Ở đây không có phân tử nào có thể cho. Không có H alpha thì không có enolate và không có aldol."
+# A second program counted the fields as a set of pairs (giver, taker) in which the giver has an alpha hydrogen atom. All 25 places of the sliders.
+checks:
+  - in: {first: 1, second: 1}
+    out: {products: 0, one: 0, two: 0, say: none}
+  - in: {first: 1, second: 2}
+    out: {products: 2, one: 0, two: 3, say: two}
+  - in: {first: 1, second: 3}
+    out: {products: 2, one: 0, two: 2, say: two}
+  - in: {first: 1, second: 4}
+    out: {products: 2, one: 0, two: 1, say: two}
+  - in: {first: 1, second: 5}
+    out: {products: 0, one: 0, two: 0, say: none}
+  - in: {first: 2, second: 1}
+    out: {products: 2, one: 3, two: 0, say: two}
+  - in: {first: 2, second: 2}
+    out: {products: 1, one: 3, two: 3, say: same}
+  - in: {first: 2, second: 3}
+    out: {products: 4, one: 3, two: 2, say: four}
+  - in: {first: 2, second: 4}
+    out: {products: 4, one: 3, two: 1, say: four}
+  - in: {first: 2, second: 5}
+    out: {products: 2, one: 3, two: 0, say: two}
+  - in: {first: 3, second: 1}
+    out: {products: 2, one: 2, two: 0, say: two}
+  - in: {first: 3, second: 2}
+    out: {products: 4, one: 2, two: 3, say: four}
+  - in: {first: 3, second: 3}
+    out: {products: 1, one: 2, two: 2, say: same}
+  - in: {first: 3, second: 4}
+    out: {products: 4, one: 2, two: 1, say: four}
+  - in: {first: 3, second: 5}
+    out: {products: 2, one: 2, two: 0, say: two}
+  - in: {first: 4, second: 1}
+    out: {products: 2, one: 1, two: 0, say: two}
+  - in: {first: 4, second: 2}
+    out: {products: 4, one: 1, two: 3, say: four}
+  - in: {first: 4, second: 3}
+    out: {products: 4, one: 1, two: 2, say: four}
+  - in: {first: 4, second: 4}
+    out: {products: 1, one: 1, two: 1, say: same}
+  - in: {first: 4, second: 5}
+    out: {products: 2, one: 1, two: 0, say: two}
+  - in: {first: 5, second: 1}
+    out: {products: 0, one: 0, two: 0, say: none}
+  - in: {first: 5, second: 2}
+    out: {products: 2, one: 0, two: 3, say: two}
+  - in: {first: 5, second: 3}
+    out: {products: 2, one: 0, two: 2, say: two}
+  - in: {first: 5, second: 4}
+    out: {products: 2, one: 0, two: 1, say: two}
+  - in: {first: 5, second: 5}
+    out: {products: 0, one: 0, two: 0, say: none}
