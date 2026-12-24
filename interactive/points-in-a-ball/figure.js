@@ -15,7 +15,7 @@ chbFigure("points-in-a-ball", (function () {
       return { points: n, volume: ball, share: 100 * n / ball, say: v.r <= 3 ? "few" : v.r <= 8 ? "middle" : "many" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 134 }, all = [], out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 124 }, all = [], out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
       var unit = 1.35 / Math.max(v.r + 1, 5), half = 0.42, size = Math.max(2.2, 7 - 0.4 * v.r);
       function at(a, b, c) { return S.place([a * unit - half, c * unit - 0.52, half - b * unit], o, true); }
       function line(p, q, look) { return '<line x1="' + t.f2(p.x) + '" y1="' + t.f2(p.y) + '" x2="' + t.f2(q.x) + '" y2="' + t.f2(q.y) + '" ' + look + "/>"; }
