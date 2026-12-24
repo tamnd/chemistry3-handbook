@@ -165,7 +165,7 @@
 - id: radial-distribution
   term:
     en: radial distribution
-    vi: phân bố theo bán kính
+    vi: phân bố xuyên tâm
   forms:
     en: [radial distributions]
   home: Q1/05-the-hydrogen-atom/05-how-large-is-it
