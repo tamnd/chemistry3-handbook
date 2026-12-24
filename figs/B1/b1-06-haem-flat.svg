@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-06-haem-flat from figs/B1/b1-06-haem-flat.py, function f; fig:hbn-haem-flat -->
-<metadata id="m3-figure">{"name": "b1-06-haem-flat", "source": "figs/B1/b1-06-haem-flat.py", "function": "f", "labels": ["fig:hbn-haem-flat"], "sha256": "fdf4357708a2fbe99c3c9aebc7c334e013ffd39b310520667d1a9c14a5b2d576", "kind": "structure", "alt": "The haem from above. An iron atom in the middle with four nitrogen atoms round it. Each nitrogen belongs to a small ring with five corners, and four bridges join the four small rings to a large flat one. Two short arms at the lower side end in two oxygen atoms each and have a negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-haem-flat", "source": "figs/B1/b1-06-haem-flat.py", "function": "f", "labels": ["fig:hbn-haem-flat"], "sha256": "b52f0c138e6d67e87af4e0a55005c692fabfef08872073d96724859729414964", "kind": "structure", "alt": "The haem from above. An iron atom in the middle with four nitrogen atoms round it. Each nitrogen belongs to a small ring with five corners, and four bridges join the four small rings to a large flat one. Two short arms at the lower side end in two oxygen atoms each and have a negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

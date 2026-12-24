@@ -1,0 +1,15 @@
+key: andrew2019
+type: article
+authors: [Robbie M. Andrew]
+title: "Global CO2 emissions from cement production, 1928-2018"
+journal: Earth System Science Data
+volume: 11
+year: 2019
+pages: "1675-1710"
+doi: 10.5194/essd-11-1675-2019
+url: https://essd.copernicus.org/articles/11/1675/2019/
+accessed: 2026-12-24
+open: true
+note: "Under CC BY 4.0. How the carbon dioxide from the stone is counted for each country, from the clinker where a country gives it."
+uses:
+  T1/04: "0.52 t of carbon dioxide from the stone for one tonne of clinker, the share of clinker in cement, the part of the energy, and what old concrete takes back."
