@@ -26,6 +26,16 @@ chbFigure("quiet-radical", (function () {
       '" fill="#0F766E" fill-opacity="0.3" stroke="#0F766E" stroke-width="1"/>' };
   }
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -36,6 +46,7 @@ chbFigure("quiet-radical", (function () {
     },
     draw: function (v, m, t) {
       var one = M[v.show - 1], o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 120, scale: SCALE[v.show - 1] }, more = [], k;
+      fit(one.atoms.map(function (a) { return a.slice(1).concat(0.36); }), o, [2, W - 2, 2, 226]);
       for (k in one.share) more.push(ball(one.atoms[k].slice(1), one.share[k], 1, o, t.f2), ball(one.atoms[k].slice(1), one.share[k], -1, o, t.f2));
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(S.molecule(one, o, t.f2).concat(more)) +
         '<text class="lab" x="' + W / 2 + '" y="' + (H - 6) + '" text-anchor="middle">' + one.name[t.lang === "vi" ? "vi" : "en"] + "</text>";
