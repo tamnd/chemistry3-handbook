@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng tử ngoại và khả kiến
 source: content/A2-structure-determination-by-spectroscopy/05-singing-bond/06-ultraviolet-and-visible-light.md
-source_hash: eeaa96c9
+source_hash: fbc7d0b7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,21 +42,21 @@ Phần của phân tử hấp thụ ánh sáng tử ngoại hoặc khả kiến 
 | --- | --- | --- |
 | ethene | 1 | 171 nm |
 | buta-1,3-diene | 2 | 217 nm |
-| but-3-en-2-one | 2, trong đó có một C=O | 219 nm |
+| but-3-en-2-one | 2, trong đó có một C=O | 210 nm |
 | hexa-1,3,5-triene | 3 | 258 nm |
-| octa-1,3,5,7-tetraene | 4 | 290 nm |
+| octa-1,3,5,7-tetraene | 4 | 304 nm |
 | β-carotene | 11 | 451 nm |
 
-Table: Chỗ của dải mạnh, theo [@mcmurry2023i], với ethene theo [@conjugated2019] và với β-carotene theo [@omlccarotene2026].
+Table: Chỗ của dải mạnh: ethene theo [@conjugated2019], các mạch có hai và ba liên kết đôi theo [@libretextsuv2026], but-3-en-2-one trong alcohol theo [@pubchem2026], mạch có bốn liên kết đôi theo [@wikipediaconjugated2026] và β-carotene theo [@omlccarotene2026].
 
 ::: figure fig:ifr-uv-row-length {fig=a2-05-uv-row-length width=1}
-Năng lượng của gói theo một chia cho số liên kết đôi trong dãy. Các mạch có nhóm methyl ở hai đầu nằm trên một đường thẳng, đúng như @eq:cjg-row nói. Các con số lấy từ O1 Chương 11 [@christensen2008; @mcmurry2023i; @omlccarotene2026].
+Năng lượng của gói theo một chia cho số liên kết đôi trong dãy. Các mạch có nhóm methyl ở hai đầu nằm trên một đường thẳng, đúng như @eq:cjg-row nói. Các con số lấy từ O1 Chương 11 [@christensen2008; @libretextsuv2026; @wikipediaconjugated2026; @omlccarotene2026].
 :::
 
 Bạn đọc một phổ như thế bằng ba câu hỏi, và chúng ngắn.
 
 1. *Trên 200 nm có dải nào không?* Nếu không thì không có dãy dài, và không có vòng benzene.
-2. *Dải cuối cùng nằm ở đâu?* Càng xa về bên phải thì dãy càng dài. Ở 220 nm dãy dài hai liên kết đôi, gần 290 nm là bốn, và từ 400 nm trở đi thì bạn thấy màu.
+2. *Dải cuối cùng nằm ở đâu?* Càng xa về bên phải thì dãy càng dài. Ở 220 nm dãy dài hai liên kết đôi, gần 300 nm là bốn, và từ 400 nm trở đi thì bạn thấy màu.
 3. *Dải mạnh đến đâu?* Muốn trả lời thì cần lượng chất trong ánh sáng, quãng đường của ánh sáng, và định luật từ P2 (@def:sol-absorbance). Dải mạnh là một dãy hoặc một vòng. Dải yếu có thể có lí do khác.
 
 Đường cong này vẽ ngược với hồng ngoại. Độ hấp thụ đi *lên*, nên một dải là một ngọn đồi. Trục ghi nanômét, và số tăng từ trái sang phải. Và không có cây kim nào. Một chất lỏng có một hoặc hai ngọn đồi rộng chứ không phải hai mươi, vì trong lúc electron nhảy, phân tử có thể dao động theo nhiều cách, và mọi bước nhảy ấy nằm sát nhau.
@@ -65,7 +65,7 @@ Bạn đọc một phổ như thế bằng ba câu hỏi, và chúng ngắn.
 
 Cyclohexa-1,3-diene và cyclohexa-1,4-diene có cùng công thức, $\ce{C6H8}$, cùng một vòng và mỗi chất có hai liên kết đôi. Khối lượng của chúng bằng nhau, và phổ hồng ngoại của cả hai đều có C=C và có C-H trên liên kết đôi. Nhưng ở chất thứ nhất, hai liên kết đôi là láng giềng trong một dãy, còn ở chất thứ hai, mỗi bên có một nhóm $\ce{CH2}$ chen vào giữa.
 
-Chất thứ nhất có một dải mạnh ở 256 nm [@mcmurry2023i]. Chất thứ hai có hai liên kết đôi không biết gì về nhau, và mỗi liên kết cần ánh sáng dưới 200 nm, như trong ethene (@fig:ifr-uv-two-curves). Một cái nhìn, và một trong hai chất bị gạch bỏ.
+Chất thứ nhất có một dải mạnh ở 256 nm trong hexane [@kaliappanuv2026]. Chất thứ hai có hai liên kết đôi không biết gì về nhau, và mỗi liên kết cần ánh sáng dưới 200 nm, như trong ethene (@fig:ifr-uv-two-curves). Một cái nhìn, và một trong hai chất bị gạch bỏ.
 
 ::: figure fig:ifr-uv-two-curves {fig=a2-05-uv-two-curves width=1}
 Hai đồng phân trong ánh sáng tử ngoại. Chỉ có dãy mới tạo ra ngọn đồi trong phần mà thiết bị nhìn thấy. Chỗ của ngọn đồi ở 256 nm là số đo, còn hình dạng là tự đặt cho trang này.
