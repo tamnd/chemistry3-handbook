@@ -72,7 +72,7 @@ A ruler from β to α. The left end is pure β at +18.7, and the right end is pu
 $$ x = \frac{52.7 - 18.7}{112.2 - 18.7} = \frac{34.0}{93.5} = 0.364. $$
 So 36.4 % is α and 63.6 % is β. Neither one half nor all: β leads, with nearly two thirds.
 
-*Check.* Isbell and Pigman had a second way. Bromine in water attacks β much faster than α, so they could count the two by their speed. They found 37.4 % of α [@isbell1937]. Two methods that have nothing in common agree to one percent.
+*Check.* Isbell and Pigman had a second way. Bromine in water attacks β much faster than α, so they could count the two by their speed. They found 37.4 % of α, in the cold at 0 °C [@isbell1937]. Two methods that have nothing in common agree to one percent.
 :::
 
 In another table of the same paper you find 36.2 % and 63.8 %. Is one of them wrong? No. The ruler is 93.5 long, so an error of a tenth in the turn moves the share by 0.1 %. Two careful readings differ by that much. Say "36 and 64", and you are on the safe side.

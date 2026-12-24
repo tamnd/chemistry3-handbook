@@ -14,7 +14,7 @@ The question about the odd preference of carbon 1 is from 1955, and it is still 
 
 ## Where it is used today
 
-A strip for blood sugar has an enzyme on it that takes only β-glucose, and it works because the forms change into each other. Bakers and makers of sweets use invertase and invert sugar: a filling that is firm when the chocolate goes round it turns soft later, because an enzyme cuts its sucrose [@wikipediainvertase2026]. Paper, cotton and wood are cellulose. To cut its β bonds well and cheaply, and so to turn straw into glucose, is a task that many people work on. And a polarimeter still stands in every sugar factory, as in the time of Dubrunfaut.
+A strip for blood sugar has an enzyme on it that takes only β-glucose, and it works because the forms change into each other. Bakers and makers of sweets use invertase and invert sugar: a filling that is firm when the chocolate goes round it turns soft later, because an enzyme cuts its sucrose [@wikipediainvertase2026]. Paper, cotton and wood are cellulose. To cut its β bonds well and cheaply, and so to turn straw into glucose, is a task that many people work on. And sugar is still tested by the turn of light, as in the time of Dubrunfaut.
 
 ## Where it goes
 

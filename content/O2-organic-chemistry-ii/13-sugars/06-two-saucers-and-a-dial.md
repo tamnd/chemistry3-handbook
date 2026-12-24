@@ -35,7 +35,7 @@ You need five minutes on the first day and two minutes on each of the next seven
 The plan of the lab. Two thin layers under paper, a label, and a line for each day. The squares are empty, because nobody has done it for the book.
 :::
 
-**What you should see.** The syrup of table sugar loses water and grows crystals, first at the rim. If the layer is very thin, it can also dry to a clear, sticky skin. The honey most likely looks the same after a week.
+**What you should see.** The syrup of table sugar loses water and grows crystals, first at the rim. A thin layer can also dry to a clear, sticky skin. The honey most likely looks the same after a week.
 
 **What it says.** Keep three cases apart. *Table sugar by itself* is one substance, and it crystallises soon when its water goes. *Honey* is a mixture, and its glucose needs months. *A syrup of cut sugar* is a mixture with less glucose for its water, and it stays clear. You have seen the first two. The third one is in the shop, and you do not make it at home.
 
