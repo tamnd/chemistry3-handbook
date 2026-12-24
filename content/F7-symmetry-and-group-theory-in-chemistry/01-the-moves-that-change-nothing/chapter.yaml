@@ -1,0 +1,41 @@
+title: "The Moves That Change Nothing"
+budget: 36
+concepts: [symmetry-operation, symmetry-element, inversion-centre, improper-rotation]
+figures:
+  - f7-01-opening-cup-plate-pencil
+  - f7-01-three-views-snowflake
+  - f7-01-turn-it-while-i-look-away
+  - f7-01-do-nothing-counts
+  - f7-01-card-in-its-frame
+  - f7-01-propeller-has-no-mirror
+  - f7-01-check-count-the-letters
+  - f7-01-brick-three-half-turns
+  - f7-01-turn-of-order-n
+  - f7-01-spin-ammonia-by-thirds
+  - f7-01-element-and-move
+  - f7-01-one-axis-many-moves
+  - f7-01-axes-of-the-cube
+  - f7-01-check-which-order
+  - f7-01-mirror-through-ammonia
+  - f7-01-two-mirrors-are-a-turn
+  - f7-01-check-mirror-or-turn
+  - f7-01-hinge-of-two-mirrors
+  - f7-01-angles-that-close
+  - f7-01-inversion-of-a-brick
+  - f7-01-sf6-through-the-middle
+  - f7-01-half-turn-or-inversion
+  - f7-01-check-has-a-centre
+  - f7-01-s4-in-two-steps
+  - f7-01-paper-with-four-flaps
+  - f7-01-s1-s2-s3
+  - f7-01-s6-of-ethane
+  - f7-01-five-kinds-page
+  - f7-01-error-pretty-is-not-symmetrical
+  - f7-01-error-left-equals-right
+  - f7-01-lab-hinge-setup
+  - f7-01-lab-angle-table
+  - f7-01-problem-hubcaps
+  - f7-01-summary-five-moves
+sims: []
+data: []
+sources: [markut2023, markut2024, poisoncontrolfirstaid2026]
