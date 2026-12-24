@@ -192,7 +192,7 @@
     vi: hệ số phân bố
   forms:
     en: [partition coefficients]
-  home: E2/02-will-it-move-will-it-last
+  home: E2/02-will-it-move-will-it-last/01-one-ratio-for-two-boxes
   prerequisites: [chemical-equilibrium, solution]
 - id: ozone-layer
   term:
@@ -246,19 +246,19 @@
     vi: hệ số phân bố octanol-nước
   forms:
     en: [octanol-water ratios]
-  home: E2/02-will-it-move-will-it-last
+  home: E2/02-will-it-move-will-it-last/03-water-and-fat
   prerequisites: [partition-coefficient]
 - id: sorption
   term:
     en: sorption
     vi: sự hấp thu và hấp phụ
-  home: E2/02-will-it-move-will-it-last
+  home: E2/02-will-it-move-will-it-last/04-what-a-soil-holds
   prerequisites: [partition-coefficient]
 - id: persistence
   term:
     en: persistence
     vi: độ bền vững trong môi trường
-  home: E2/02-will-it-move-will-it-last
+  home: E2/02-will-it-move-will-it-last/05-how-long
   prerequisites: [half-life]
 - id: scale-height
   term:

@@ -19,7 +19,7 @@ Agency for Toxic Substances and Disease Registry, toxicological profiles, <https
 
 The numbers were typed by hand. `fetch.py DIR` gets the seven files and looks for each number in their text.
 
-## How sure it is
+## Uncertainty
 
 - The profiles collect values from many papers. Some are measured, and some are computed from the structure of the molecule. The value of propanone for organic carbon is an estimate.
 - For hexachlorobenzene the profile prints 6.08, 5.22 and 3.59. The largest is 300 times the smallest.
