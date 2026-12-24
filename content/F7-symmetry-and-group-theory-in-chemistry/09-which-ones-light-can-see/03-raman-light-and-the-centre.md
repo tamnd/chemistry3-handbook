@@ -76,7 +76,7 @@ So **in a molecule with a centre, no vibration shows both in infrared and in Ram
 The three lines as three pictures.
 :::
 
-It is a small derivation with a large use. You take two spectra of an unknown molecule and lay them one above the other. You do not have to understand a single band. If one of the places is clearly in both, the molecule has *no* centre. (One pair of places that nearly agree can be chance, when many bands lie close together. Two or three pairs can hardly be chance.)
+It is a small derivation with a large use. You take two spectra of an unknown molecule and lay them one above the other. You do not have to understand a single band. If one vibration is clearly in both, the molecule has *no* centre. But look twice. Two different vibrations can lie at nearly the same place by chance, and the larger the molecule, the easier this happens. (In ethene, which has a centre, it happens two times, @exr:see-ethene-two-lights.) When *most* of the places agree, chance is no longer a good explanation.
 
 Can you turn the sentence round? "Nothing in both, so there is a centre"? Careful. The derivation speaks only of molecules that have one. A flat ring with five equal corners has no centre, because each corner lies opposite an edge. And yet, when you work out its rows, $x$, $y$ and $z$ share none with the squares. Such groups are rare, but they exist. Also, a band may be too weak to be seen. So a band in both kinds of light is strong evidence against a centre, and no common band is only a hint for one.
 
@@ -92,9 +92,9 @@ Carbon dioxide: the places in the infrared above, those in Raman light below. No
 Water: three places in the infrared above. In Raman light the table has one, and it is one of the three.
 :::
 
-Both molecules have three atoms, two equal bonds and an atom in the middle. With nothing but @fig:see-co2-spectra and @fig:see-water-spectra, somebody who had never heard of their shapes could say that water has no centre. The place near 3655 cm⁻¹ is in both. A molecule $\ce{OXO}$ without a centre is not a straight one with equal bonds. So water is bent (or its two bonds are different). Nobody saw a molecule for this. We compared a few numbers.
+Both molecules have three atoms, two equal bonds and an atom in the middle. With nothing but @fig:see-co2-spectra and @fig:see-water-spectra, somebody who had never heard of their shapes could say that water has no centre. The place near 3655 cm⁻¹ is in both. Could this be chance? The only Raman line lies 3 cm⁻¹ from an infrared band, on a ruler of 4000 cm⁻¹ with three bands on it. That would be a rare chance, less than one in a hundred. A molecule $\ce{OXO}$ without a centre is not a straight one with equal bonds. So water is bent (or its two bonds are different). Nobody saw a molecule for this. We compared a few numbers.
 
-But wait. The table of rows *allows* all three vibrations of water in Raman light. Where are the two others? The old table has no value for them. Remember the second half of our sentence: allowed promises nothing. They may be too weak for the instruments of that time, and nobody can say more from this table. For our conclusion it does not matter. One place in both is enough, and places that are missing prove nothing.
+But wait. The table of rows *allows* all three vibrations of water in Raman light. Where are the two others? The old table has no value for them. Remember the second half of our sentence: allowed promises nothing. They may be too weak for the instruments of that time, and nobody can say more from this table. For our conclusion it does not matter. One vibration in both is enough, and places that are missing prove nothing.
 
 There are also vibrations in the last column of the table of rows, which show in *neither* light. They are called silent. They are real, the molecule does them all the time, and both instruments are blind to them. You will meet one in @lab:see-measured-spectra.
 
