@@ -1,0 +1,13 @@
+key: noaach42026
+type: web
+authors: [Xin Lan, Kirk W. Thoning, E. J. Dlugokencky]
+title: "Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements"
+publisher: "NOAA Global Monitoring Laboratory"
+year: 2026
+doi: "10.15138/P8XG-AA10"
+url: https://gml.noaa.gov/ccgg/trends_ch4/
+accessed: 2026-12-24
+open: true
+note: "Version of December 2026, last updated on 16 December 2026. The table with the growth of methane for each year from 1984 to 2025 is in data/E2/greenhouse-index."
+uses:
+  E2/01: "How the methane of the whole earth is measured, and its growth for each year since 1984."
