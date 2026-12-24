@@ -9,7 +9,7 @@ Three losses between the paper and your lamp. Under each one stand its question 
 :::
 
 1. The charge of a pair follows from its equation: electrons times $F$, over the mass of all that reacts (@der:pwr-charge-of-a-pair).
-2. A real box holds between a sixth and two thirds of the paper value. Metal, liquid, wall and case weigh, too.
+2. A real box holds between a fifth and nearly three quarters of the paper value. Metal, liquid, wall and case weigh, too.
 3. A pair with air looks light because nobody weighs the oxygen. Ask what is in the kilogram.
 4. Under a current three losses stand in a row: the step, the resistance and the way (@law:pwr-three-losses).
 5. In the fuel cell of this chapter the step takes the most volts at every load. The other two grow faster at the end.

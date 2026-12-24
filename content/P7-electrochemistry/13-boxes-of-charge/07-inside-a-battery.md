@@ -25,7 +25,8 @@ You need half an hour. Read the safety box to its end first. The adult reads it,
 ::: safety {ghs=none}
 
 - **Only alkaline batteries of 1.5 V, size AA or AAA.** One new battery and one that is nearly used up. Never a lithium battery, a button cell, a battery for charging, a 9 V block, or the pack of a tool, a car or a telephone. Nothing here is ever joined to a socket, a charger or a USB plug.
-- **One battery at a time** is on the table. Two batteries are never joined.
+- **One battery at a time.** The other one stays in its bag, and two batteries are never joined.
+- **Wear:** everybody at the table, the adult too, wears safety glasses the whole time.
 - **Never pole to pole.** No wire, no clip and no coin joins the two poles. A resistor is always between them. A short circuit makes the wire and the battery hot and can make it leak.
 - **Never less than 20 ohm, never longer than five seconds,** and a minute of rest after it. These are the limits of this lab, also when you change something.
 - **The meter stays on volts of direct current,** in the range of 2 V. Set it before you touch the battery with it. Never turn it to amperes: then the meter is a wire, and you have a short circuit. The lid of its own battery stays closed.
@@ -106,7 +107,7 @@ Say that $R_\text{in}$ is 0.3 ohm and $U_0$ is 1.50 V. What do you expect with 5
 6. Multiply $U$ by $I$ for the smallest resistor. That is the power that you took, in watts. Compute from @eq:pwr-power how much it would be at the top. Why does nobody go there?
 
 ::: figure fig:pwr-lab-drop-against-current {fig=p7-13-lab-drop-against-current width=1}
-The forecast. Open rings: the invented readings of the table below. The slope of each line is the resistance inside. The thin bars are one digit of the meter.
+The forecast. Open rings: the invented readings of the table below. The slope of each line is the resistance inside. One digit of the meter, 1 mV, is smaller than a ring.
 :::
 
 You have reached the goal if you can give the resistance of your new battery with its doubt, and if you can say why the smallest load tells you nothing.

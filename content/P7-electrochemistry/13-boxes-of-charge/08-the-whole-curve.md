@@ -53,7 +53,7 @@ A test for step 2: with the first four rows you should find $b = \qty{94}{mV}$ a
 14. Somebody writes: "Our fit shows that the resistance of the wall is 0.0343 ohm cm²." Which two sentences should follow?
 
 ::: figure fig:pwr-lab-order-of-the-fit {fig=p7-13-lab-order-of-the-fit width=1}
-The same fifteen dots, taken apart in four ways. Each bar is the loss at 1.80 A/cm², counted down from 1.18 V. The sum is always the same, and the parts are not. Computed from [@fensterle2026].
+The same fifteen dots, taken apart in four ways. Each bar is the loss at 1.80 A/cm², counted down from 1.18 V. The sums agree within 12 mV, and the parts do not. Computed from [@fensterle2026].
 :::
 
 ## What we found {#sec:pwr-lab-found}

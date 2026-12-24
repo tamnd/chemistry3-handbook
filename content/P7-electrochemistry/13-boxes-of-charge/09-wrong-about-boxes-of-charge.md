@@ -21,7 +21,7 @@ Left: the wrong picture, a box of electrons that gets empty. Right: the count fo
 ::: misconception mis:pwr-higher-voltage (A higher voltage means more energy)
 *"This cell has 3.7 V and that one has 1.5 V, so this one holds more than twice as much."*
 
-The voltage is energy for each *coulomb*. How many coulombs there are is another question. On paper lithium with cobalt oxide has 370 Wh/kg at 3.7 V, and zinc with $\ce{MnO2}$ has 336 at 1.5 V (@ex:pwr-on-paper). And a small cell and a large one of the same kind have the same voltage.
+The voltage is energy for each *coulomb*. How many coulombs there are is another question. On paper lithium with cobalt oxide has 370 Wh/kg at 3.7 V, and zinc with $\ce{MnO2}$ has 336 at 1.5 V (@ex:pwr-on-paper in @sec:pwr-one-turn). And a small cell and a large one of the same kind have the same voltage.
 
 *Better:* multiply volts by ampere-hours, and divide by the mass.
 :::
@@ -39,7 +39,7 @@ The equation of the sum is the same as for a flame, and there the likeness ends.
 
 In a lithium-ion cell the liquid is only a road. As many ions go in as come out. The lead battery is the exception: its acid does take part, and it gets thinner while the battery works (@ex:pwr-on-paper).
 
-*Better:* look at the equation. What stands in it is used up. What does not stand in it is a road.
+*Better:* look at the equation. What stands in it is used up. What does not stand in it is a road (@sec:pwr-host-voltage).
 :::
 
 ## Two smaller traps {#sec:pwr-smaller-traps}

@@ -79,7 +79,7 @@ $$ P_\mathrm{max} = \frac{U_0^2}{4R}. $$
 *The price.* At the top half of the volts stay inside. The cell heats itself with as much power as it gives you.
 :::
 
-So the answer to the question in Predict is **B**. The efficiency goes with $U$, and $U$ falls all the way. At the point of the largest power it is lower than at any smaller current.
+So the answer to the question in Predict is B. The efficiency goes with $U$, and $U$ falls all the way. At the point of the largest power it is lower than at any smaller current.
 
 ::: example ex:pwr-power (The fuel cell at three loads)
 

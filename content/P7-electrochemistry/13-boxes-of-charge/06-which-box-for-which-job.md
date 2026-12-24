@@ -25,7 +25,7 @@ For each job ask first which of the two numbers runs out.
 ::: example ex:pwr-start (Starting a motor)
 A motor needs 150 A at 10 V for two seconds, so 1.5 kW. How heavy is a box that can do it?
 
-*By energy.* $1500\times2/3600 = \qty{0.83}{Wh}$. A lead battery with 35 Wh/kg would need 24 g.
+*By energy.* $1500\times2/3600 = 0.83\text{ Wh}$. A lead battery with 35 Wh/kg would need 24 g.
 
 *By power.* A lead battery gives 180 W/kg, so it needs $1500/180 = \qty{8.3}{kg}$.
 

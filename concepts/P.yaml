@@ -1757,7 +1757,7 @@
     vi: pin nhiên liệu
   forms:
     en: [fuel cells]
-  home: P7/13-boxes-of-charge
+  home: P7/13-boxes-of-charge/03-a-cell-that-is-fed
   prerequisites: [galvanic-cell, overpotential]
 - id: absolute-electrode-potential
   term:

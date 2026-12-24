@@ -8,8 +8,8 @@ In a lead battery both sides turn into something new. In a lithium-ion cell noth
 
 The solid that takes the guests in is a [host]{.idx}. Graphite is one: between two sheets of carbon there is room for lithium (@fig:pwr-lithium-between-sheets).
 
-::: figure fig:pwr-lithium-between-sheets {fig=p7-13-lithium-between-sheets width=1}
-Lithium between two sheets of graphite, full: one lithium for each six carbon atoms. Turn it and look along the sheets. The lithium lies over the middles of the rings, and each one keeps away from its neighbours.
+::: figure fig:pwr-lithium-between-sheets {fig=p7-13-lithium-between-sheets width=1 interactive=lithium-between-sheets}
+Lithium between two sheets of graphite, full: one lithium for each six carbon atoms. Left: from the side. Right: from above. The lithium lies over the middles of the rings, and each one keeps away from its neighbours.
 :::
 
 Let a piece of lithium metal be the other electrode. Then the cell compares two homes for the same atom, metal and host. Say that a share $x$ of the rooms in the host is taken.
@@ -60,7 +60,7 @@ No cell in a telephone has lithium metal in it. It has two hosts, and its voltag
 ::: example ex:pwr-two-hosts (The voltage of a cell from two half cells)
 What voltage do the oxide and the graphite of @fig:pwr-flat-or-sloping give together?
 
-*Half full.* The oxide has 3.805 V against lithium, and the graphite 0.100 V. The lithium of the ruler cancels: $3.805 - 0.100 = \qty{3.71}{V}$.
+*Half full.* The oxide has 3.805 V against lithium, and the graphite 0.100 V. The lithium of the ruler cancels: $3.805 - 0.100 = \qty{3.70}{V}$.
 
 *Nearly charged.* The graphite is 90 percent full with 0.061 V, and the oxide is only 10 percent full with 4.149 V: together 4.09 V.
 

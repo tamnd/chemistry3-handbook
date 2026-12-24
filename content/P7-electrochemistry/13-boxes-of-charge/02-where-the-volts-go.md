@@ -28,12 +28,12 @@ Be careful with one word. A *loss of volts* is no loss of electrons. The same cu
 
 ## Taking a curve apart {#sec:pwr-take-apart}
 
-Now to the dots of a real cell. A laboratory in Germany measured a stack of ten fuel cells at fifteen loads [@fensterle2026]. In Chapter 7 we fitted the first ten loads with a logarithm and a resistance (@eq:btv-fuel-cell-curve). The last five fell below the curve. Now you know a third loss, so we can take all of them.
+Now to the dots of a real cell. A laboratory in Germany measured a stack of ten fuel cells at fifteen loads [@fensterle2026]. In Chapter 7 we fitted the first ten loads with a logarithm and a resistance, @eq:btv-fuel-cell-curve. The last five fell below the curve. Now you know a third loss, so we can take all of them.
 
 We need the price of the way for a slow step.
 
 ::: derivation der:pwr-price-of-the-way (The way behind a slow step) {lean="none: Tafel's law with the concentration at the metal"}
-*What is left at the metal.* At the current density $j$ the partner at the metal has the share $1 - j/j_\mathrm{lim}$ of its full concentration (@eq:way-straight with @eq:way-limit).
+*What is left at the metal.* At the current density $j$ the partner at the metal has the share $1 - j/j_\mathrm{lim}$ of its full concentration, from @eq:way-straight with @eq:way-limit.
 
 *A slow step is proportional to it.* With less partner, the same push gives a current that is smaller by this factor.
 
@@ -41,7 +41,7 @@ We need the price of the way for a slow step.
 $$ \eta_\text{way} = b\,\lg\frac{1}{1 - j/j_\mathrm{lim}}. $$ {#eq:pwr-way}
 :::
 
-Here $b$ is the slope of the step, the volts for a factor of ten. If the step were at rest, the number before the logarithm would be smaller (@eq:way-lack). The whole curve is then
+Here $b$ is the slope of the step, the volts for a factor of ten. If the step were at rest, the number before the logarithm would be smaller, see @eq:way-lack. The whole curve is then
 $$ U = U_1 - b\,\lg\frac{j}{1\ \text{A/cm}^2} - Rj - b\,\lg\frac{1}{1 - j/j_\mathrm{lim}}. $$ {#eq:pwr-whole-curve}
 
 ::: example ex:pwr-fit (Four numbers for fifteen dots)

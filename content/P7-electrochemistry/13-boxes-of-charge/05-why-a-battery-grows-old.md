@@ -45,10 +45,10 @@ The skin between graphite and liquid. Close to the carbon it holds salts such as
 
 *Nearly* can be put in numbers. Something must still cross the skin, an electron or a molecule of the liquid, or it would not grow at all. The thicker the skin, the longer the way. You know this pattern from the still liquid of @sec:way-one-shape: a way that grows by its own work gets longer with the square root of the time. So the lost charge should go as $\sqrt n$ when each cycle takes the same time.
 
-Test it. A laboratory charged and emptied cells as big as a finger, again and again [@zhu2022]. One of them at 35 °C lost 198 mAh in its first hundred cycles. With a root law the second hundred should cost $198\,(\sqrt2 - 1) = \qty{82}{mAh}$, the third 63 and the fourth 53. The cell lost 81, 61 and 53.
+Test it. A laboratory charged and emptied cells as big as a finger, again and again [@zhu2022]. One of them at 35 °C lost 198 mAh in its first hundred cycles. With a root law the second hundred should cost $198\,(\sqrt2 - 1) = 82\text{ mAh}$, the third 63 and the fourth 53. The cell lost 81, 61 and 53.
 
 ::: figure fig:pwr-ageing-curves {fig=p7-13-ageing-curves width=1}
-Lost charge of three cells against the square root of the number of cycles. A straight line from the corner means the root law. The cells at 35 and 45 °C stay close to it, and the one at 25 °C bends away. Computed from the data of Zhu and others, CC BY 4.0 [@zhu2022].
+Lost charge of three cells against the square root of the number of cycles. A straight line from the corner means the root law. The cells at 35 and 45 °C stay close to it, and the one at 25 °C bends away. One run of the 35 °C cell broke off, and we left it out. Computed from the data of Zhu and others, CC BY 4.0 [@zhu2022].
 :::
 
 Three forecasts from one number, and all three within 2 mAh. Be happy, and be careful. Up to 600 cycles all four cells at 35 °C lose a little faster than a root: the power is 0.57 to 0.61 and not 0.50. And the cells at 25 °C do not follow at all: one lost 159, 92, 101 and 158 mAh. Their loss gets *faster*. There a second thief works, the lithium metal of @sec:pwr-no-metal, and it does not stop itself (@sec:led-too-cold). A root law tells you about a skin. It is no promise for a battery.
