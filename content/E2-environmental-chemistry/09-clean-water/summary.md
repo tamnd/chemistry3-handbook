@@ -10,7 +10,7 @@ Four steps, what each one takes out, and the price of each. Read a row from left
 
 - *A works is a row of doors.* No step takes everything, and what one lets through the next one can stop (@sec:tap-which-step).
 - *Count in powers of ten.* Look at what is left. The shares that get through multiply, and the powers add (@sec:tap-powers).
-- *Small grains stay up,* because the speed of sinking goes with the square of the size. Clay of 1 µm sinks 8 cm in a day (@law:tap-stokes).
+- *Small grains stay up,* because the speed of sinking goes with the square of the size. Clay of 1 µm sinks 8 cm in a day (@eq:tap-stokes).
 - *They do not grow by themselves,* because each one has a negative charge. A salt of aluminium or iron takes it away, and flocs form (@def:tap-flocculation).
 - *Sand is no sieve.* Its gaps are much larger than a germ. It holds what sticks (@sec:tap-sand).
 - *Chlorine in water is an acid and its ion,* and the acid is the strong form. At pH 7 it has 78 percent, at pH 8 only 26 (@sec:tap-hocl).
