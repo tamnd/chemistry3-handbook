@@ -39,7 +39,7 @@ Two hundred cards, half of them HH and half DD at the start. In each step two ca
 
 ## What the gas said {#sec:keq-old-points}
 
-Now the gas. In 1934 two groups let mixtures of the hydrogens come to equilibrium and measured the shares of the three kinds of molecules. A review of 1948 put their constants into one drawing [@woolley1948]. @fig:keq-old-points has the points.
+Now the gas. In 1934 two groups measured the shares of the three kinds of molecules in gases at equilibrium. A review of 1948 put their constants into one drawing [@woolley1948]. @fig:keq-old-points has the points.
 
 ::: figure fig:keq-old-points {fig=p6-07-k-from-the-old-points width=1}
 The constant of $\ce{H2 + D2 <=> 2 HD}$, measured between 83 and 741 K by two groups. We read the points from Figure 5 of [@woolley1948]. The broken line is the number of the cards.

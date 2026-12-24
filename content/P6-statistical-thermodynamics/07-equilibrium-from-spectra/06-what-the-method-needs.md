@@ -12,7 +12,7 @@ A sum that is 5 % wrong makes $K$ wrong by some 5 %. A floor that is 5 % wrong c
 What an error in $\Delta E_0$ does to $K$: the factor for 1, 2 and 5 kJ/mol against the temperature.
 :::
 
-@fig:keq-exponent has the factor $\mathrm{e}^{\delta E/(RT)}$ for an error $\delta E$ of the floor. At 298 K 1 kJ/mol changes $K$ by the factor 1.5, and 5 kJ/mol by 7.5. In the heat it is milder: at 1000 K 5 kJ/mol give 1.8. *So the first question to a computed constant is always: how well is the floor known?* For HD it was known to a few joules. For a molecule of ten atoms it may be some kilojoules, and then nobody should print two digits of a constant at room temperature.
+@fig:keq-exponent has the factor $\mathrm{e}^{\delta E/(RT)}$ for an error $\delta E$ of the floor. At 298 K 1 kJ/mol changes $K$ by the factor 1.5, and 5 kJ/mol by 7.5. In the heat it is milder: at 1000 K 5 kJ/mol give 1.8. *So the first question to a computed constant is always: how well is the floor known?* For HD it was known to some ten joules. For a molecule of ten atoms it may be some kilojoules, and then nobody should print two digits of a constant at room temperature.
 
 Quantum chemistry can compute floors, too. Q2 tells how, and how far you can trust them. What you have learned here stays the same: the sums turn a floor into a constant.
 

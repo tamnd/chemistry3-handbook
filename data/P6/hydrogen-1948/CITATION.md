@@ -26,7 +26,7 @@ The figure joins measurements from many laboratories, and its legend names them.
 
 ## The points of Figure 5
 
-The figure has 1/T against the logarithm of K. The filled marks are measurements of Gould, Bleakney and Taylor, and the open ones are of Rittenberg, Bleakney and Urey, both of 1934. A program read the middle of each mark and nine places on the curve from an image of the page. The authors write that some of the points of the first group are not in the article of that group. One of the three marks at 272.4 K is half hidden, and its value 3.17 is less sure than the others. No person has compared the points with the figure.
+The figure has K from 0 to 4 against T from 0 to 800 K, both on even scales. The filled marks are measurements of Gould, Bleakney and Taylor, and the open ones are of Rittenberg, Bleakney and Urey, both of 1934. A program read the middle of each mark and nine places on the curve from an image of the page. The authors write that some of the points of the first group are not in the article of that group. One of the three marks at 272.4 K is half hidden, and its value 3.17 is less sure than the others. No person has compared the points with the figure.
 
 ## Two typings
 

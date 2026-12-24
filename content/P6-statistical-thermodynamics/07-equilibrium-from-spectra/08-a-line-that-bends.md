@@ -32,12 +32,12 @@ Finish your own work before you read on. @fig:keq-bends has the sheet.
 The sheet of the lab. Dots: measured. Straight line: the best one through the 15 points above 150 K. Curve: from our sums. Below 150 K the line and the points part.
 :::
 
-A program found by least squares: slope 610 J/mol, and 4.21 for the hot end. No person has tried this lab.
+A program found by least squares: slope about 610 J/mol, and 4.21 for the hot end. No person has tried this lab.
 
 **The slope is near the floor.** We computed $\Delta E_0 = 655$ J/mol from light. The vessels say 610, and with their scatter nobody can tell the two apart. So the zero-point energy, which no one can take out of a bond, can be read with a ruler.
 
 **The end is near the short formula.** It is 4.21, and the short formulas gave 4.24 (@ex:keq-short-formula-too-far). It is not 4, although 4 is the true hot limit. Your line knows only temperatures at which the bonds sleep. *A straight line does not know what it has not seen.*
 
-**In the cold the line fails.** At 83 K it wants 1.74. The points have 2.36 and 2.18, and that is far more than their scatter. The heat of the reaction is not the same there. From the sums it is 368 J/mol at 83 K and 637 J/mol at 298 K. In the cold the turning energies of the three gases are no longer the same. $\ce{H2}$ in the vessels of 1934 had exchanged atoms for a long time, so its turns could follow, and one sum for both kinds is right here (@sec:oph-follow).
+**In the cold the line fails.** At 83 K it wants 1.74. The points have 2.36 and 2.18, and that is far more than their scatter. The heat of the reaction is not the same there. From the sums it is 368 J/mol at 83 K and 637 J/mol at 298 K. In the cold the turning energies of the three gases are no longer the same. $\ce{H2}$ in the vessels of 1934 had exchanged atoms on a catalyst, so its turns could follow, and one sum for both kinds is right here (@sec:oph-follow).
 
-**What you should take home.** With all 17 points in one line you would find 405 J/mol, a third too little. The two cold points pull it over. The line would look fair, and its slope would be the heat of no temperature at all. When a line bends, the bend is the news. Do not hide it in a slope.
+**What you should take home.** With all 17 points in one line you would find about 400 J/mol, a third too little. The two cold points pull it over. The line would look fair, and its slope would be the heat of no temperature at all. When a line bends, the bend is the news. Do not hide it in a slope.

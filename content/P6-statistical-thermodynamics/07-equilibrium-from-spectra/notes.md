@@ -14,11 +14,13 @@ Max Bodenstein comes twice in this chapter. His bulbs with hydrogen iodide are f
 
 ## Our numbers
 
-All constants of this chapter come from small programs of our own. The masses are from a table of isotopes [@nistisotopes2015], the levels from the book of the spectra [@huberherzberg2026], and the constants of nature from [@codata2022]. For HD the floors contain the first correction for a bond that is no spring. The authors of 1948 knew the levels better. Their curve lies 2.4 % below ours at 91 K, 0.8 % at 277 K and 0.2 % at 600 K.
+All constants of this chapter come from small programs of our own. The masses are from a table of isotopes [@nistisotopes2015], the levels from the book of the spectra [@huberherzberg2026], and the constants of nature from [@codata2022]. For HD the floors contain the first correction for a bond that is no spring. The curve of 1948 lies 2.4 % below ours at 91 K, 0.8 % at 277 K and 0.2 % at 600 K. Its authors took 159.5 cal for the floor, which is 667 J/mol, and we have 655. These 12 J/mol explain more than half of the distance. They write that their floor may be wrong by a few calories per mole.
+
+Our "full sums" leave out one small thing: a molecule that turns fast gets a little longer. The second reader, an AI agent, put it in with a program, and found 54.1 in place of 54.4 for HI at 427 °C, and 0.4 % less for iodine.
 
 A program read the measured points of HD from an old drawing. The drawing cannot give more than two good digits after the point. No person has compared our reading with the paper, and no person has tried the two labs.
 
-The floors of HI and of iodine come from a table of heats [@cox1989]. For HI the book of the spectra goes back to a heat, too. For iodine the energy of the bond is known from light. The constants of Starck and Bodenstein we read from the tables, and not from their own paper.
+The floor of HI comes from a table of heats [@cox1989], because the book of the spectra goes back to a heat, too. The floor of iodine comes from light, from the end of its spectrum. The table of heats gives the same 148.82 kJ/mol, and we use it only as a check. The constants of Starck and Bodenstein we read from the tables, and not from their own paper.
 
 ## Where the neighbour begins
 
