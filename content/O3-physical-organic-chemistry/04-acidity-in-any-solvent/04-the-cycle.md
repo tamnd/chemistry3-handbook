@@ -18,7 +18,7 @@ $$ \Delta G^\circ(\text{liquid}) = \Delta G_\mathrm{acid} + \Delta G_\mathrm{s}(
 and $\Delta G^\circ(\text{liquid}) = RT\ln 10 \times \mathrm{p}K_\mathrm{a}$ in this liquid.
 :::
 
-The values $\Delta G_\mathrm{s}$ of ions are large and negative. That is how 1,573 kJ/mol for methanol in the gas shrinks to 88 in water: the liquid pays nearly all of it back, first of all for the proton. But how large is the share of the proton, and how large is that of the anion? You cannot take one ion alone out of a liquid and weigh it, and tables that split the sum have made an extra assumption.
+The values $\Delta G_\mathrm{s}$ of ions are large and negative. That is how 1573 kJ/mol for methanol in the gas shrinks to 88 in water: the liquid pays nearly all of it back, first of all for the proton. But how large is the share of the proton, and how large is that of the anion? You cannot take one ion by itself out of a liquid and weigh it, and tables that split the sum have made an extra assumption.
 
 There is a way around this trouble, and it is the most useful step of the chapter. *Compare two acids in the same liquid.* The proton is the same in both sums, so it drops out:
 $$ \qty{5.71}{kJ/mol} \times (\mathrm{p}K_1 - \mathrm{p}K_2) = \delta\Delta G_\mathrm{acid} + \delta\Delta G_\mathrm{s}(\ce{A-}) - \delta\Delta G_\mathrm{s}(\ce{HA}). $$ {#eq:sup-difference}
@@ -48,14 +48,14 @@ So here is the answer to the question on the first page. The water did not make 
 
 The cycle can go one step further back. In the gas an acid can also be taken apart in three steps. Break the bond, and you have two atoms. Take the electron from the hydrogen atom. Give it to the other atom. So
 $$ \Delta H_\mathrm{acid} = D(\ce{H-A}) + E_\mathrm{i}(\ce{H}) - E_\mathrm{ea}(\ce{A}). $$ {#eq:sup-three-costs}
-The middle term, 1,312 kJ/mol, is the same for each acid in the world. What differs is the bond $D$ and the energy that A sets free when it takes an electron, its [[electron-affinity]] $E_\mathrm{ea}$. For the four acids of the halogens everything has been measured [@linstrom2026]. (Hydrogen fluoride can kill when it touches the skin, is swallowed or is breathed in [@pubchem2026].)
+The middle term, 1312 kJ/mol, is the same for each acid in the world. What differs is the bond $D$ and the energy that A sets free when it takes an electron, its [[electron-affinity]] $E_\mathrm{ea}$. For the four acids of the halogens everything has been measured [@linstrom2026]. (Hydrogen fluoride can kill when it touches the skin, is swallowed or is breathed in [@pubchem2026].)
 
-| Acid | Bond | + 1,312 − electron | = in the gas | Measured | p$K_\mathrm{a}$ |
+| Acid | Bond | + 1312 − electron | = in the gas | Measured | p$K_\mathrm{a}$ |
 | ------ | ------ | ------------ | ------------ | ------------ | ------ |
-| HF | 571 | −328 | 1,555 | 1,555 | 3.2 |
-| HCl | 432 | −349 | 1,395 | 1,395 | −7.3 |
-| HBr | 366 | −325 | 1,354 | 1,354 | −9.8 |
-| HI | 298 | −295 | 1,315 | 1,315 | −10.3 |
+| HF | 571 | −328 | 1555 | 1555 | 3.2 |
+| HCl | 432 | −349 | 1395 | 1395 | −7.3 |
+| HBr | 366 | −325 | 1354 | 1354 | −9.8 |
+| HI | 298 | −295 | 1315 | 1315 | −10.3 |
 
 All numbers but the last column are in kJ/mol. The sums and the measured values agree to within 1 kJ/mol. This is how the ladder of Section 4.3 gets its feet on the ground.
 

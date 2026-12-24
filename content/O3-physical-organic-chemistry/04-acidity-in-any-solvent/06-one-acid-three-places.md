@@ -16,16 +16,16 @@ All the work here is with numbers.
 
 | Acid | p$K_\mathrm{a}$ | p$K_\mathrm{a}$(DMSO) | Gas |
 | ------------------------------ | ------------ | ------------ | ------------ |
-| acetic acid | 4.76 | 12.6 | 1,457 ± 6 |
-| benzenethiol | 6.6 | 10.3 | 1,424 ± 9 |
-| benzoic acid | 4.20 | 11.1 | 1,423 ± 9 |
-| *tert*-butanol | 19.2 | 32.2 | 1,568 ± 4 |
-| cyclopentadiene | 15 | 18.0 | 1,481 ± 9 |
-| methanol | 15.5 | 29.0 | 1,597 ± 8 |
-| phenol | 9.99 | 18.0 | 1,462 ± 10 |
-| toluene | about 41 | about 43 | 1,600 ± 2 |
-| 2,2,2-trifluoroethanol | 12.4 | 23.5 | 1,513 ± 10 |
-| water | 14.0 | 31.4 | 1,635 |
+| acetic acid | 4.76 | 12.6 | 1457 ± 6 |
+| benzenethiol | 6.6 | 10.3 | 1424 ± 9 |
+| benzoic acid | 4.20 | 11.1 | 1423 ± 9 |
+| *tert*-butanol | 19.2 | 32.2 | 1568 ± 4 |
+| cyclopentadiene | 15 | 18.0 | 1481 ± 9 |
+| methanol | 15.5 | 29.0 | 1597 ± 8 |
+| phenol | 9.99 | 18.0 | 1462 ± 10 |
+| toluene | about 41 | about 43 | 1600 ± 2 |
+| 2,2,2-trifluoroethanol | 12.4 | 23.5 | 1513 ± 10 |
+| water | 14.0 | 31.4 | 1635 |
 
 **Your work.**
 
@@ -58,7 +58,7 @@ Stop here if your own sheet is still empty.
 
 *Step 4.* From water to DMSO five pairs change places: water with methanol and with cyclopentadiene, trifluoroethanol with cyclopentadiene, and benzenethiol with acetic acid and with benzoic acid. From water to the gas there are seven: water with methanol, *tert*-butanol, cyclopentadiene and toluene, methanol with *tert*-butanol, trifluoroethanol with cyclopentadiene, and benzenethiol with acetic acid.
 
-*Step 5.* Benzoic acid and benzenethiol stand at 1,423 and 1,424, so nobody can order them, in either direction. The pairs that cross differ by 29 kJ/mol and more, and that is more than twice the error of each difference. For water the table has no error. Write that down, too.
+*Step 5.* Benzoic acid and benzenethiol stand at 1423 and 1,424, so nobody can order them, in either direction. The pairs that cross differ by 29 kJ/mol and more, and that is more than twice the error of each difference. For water the table has no error. Write that down, too.
 
 *Step 6.* Two examples. *Benzenethiol and acetic acid:* acetate has two small oxygen atoms that take hydrogen bonds, and the large sulfur atom takes hardly any, so acetic acid leads only where the liquid gives such bonds. *Water and toluene:* hydroxide has its whole charge on one small atom and nobody in the gas to help it, and the anion of toluene can spread its charge over a ring.
 

@@ -39,7 +39,7 @@ The answers are these. In question 1 it is 99 percent: two units of pH above the
 
 Write down two orders before you go on, each from the best acid to the worst.
 
-- Methanol, ethanol and *tert*-butanol in water, and the same three in the gas. You have just read the answer. So add what is harder: *one sentence with a reason* for each order.
+- Methanol, ethanol and *tert*-butanol in water, and the same three in the gas. You have read the answer above. So add what is harder: *one sentence with a reason* for each order.
 - Toluene is a benzene ring with a $\ce{CH3}$ group, a liquid that catches fire easily and is dangerous to swallow [@pubchem2026]. In water it is such a poor acid that nobody can measure it there. How does it compare with methanol in the gas? Is it far worse, a little worse, or about equal?
 
 The second answer is in @fig:sup-gas-ladder.

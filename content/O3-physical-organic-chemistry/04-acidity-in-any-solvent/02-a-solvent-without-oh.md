@@ -49,7 +49,7 @@ Which rows of the table would you group together, if you had to? Try it with a p
 Why should an anion be better off in water? Two answers offer themselves. First say what would show each of them wrong, then look.
 
 - *Model A: water is the smoother cushion.* Water is a liquid of small dipoles, and it weakens the field of a charge more than DMSO does. The permittivities are 78 and 47 [@wikipediapka2026]. In this model only the size of an ion counts, and nothing else about it. It foretells that all anions of about one size shift by the same amount. And we can compute the amount: a charged ball with a radius of 2.0 Å gains 343 kJ/mol in water and 340 kJ/mol in DMSO. The difference is 3 kJ/mol, half a unit.
-- *Model B: water holds the anion by hand.* It gives hydrogen bonds to the atom with the minus. The model foretells a large shift where the whole minus sits on one small oxygen atom, a smaller shift where it is spread, little for sulfur and carbon, which are poor partners for a hydrogen bond, and nearly nothing where no anion is made.
+- *Model B: water holds the anion by hand.* It gives hydrogen bonds to the atom with the minus. The model foretells a large shift where the whole minus sits on one small oxygen atom, a smaller shift where it is spread, and nearly nothing where no anion is made. For sulfur and carbon it foretells little, because they are poor partners for a hydrogen bond.
 
 Go back to the table. Methanol moves by 13.5 units, and that is 77 kJ/mol. Model A has 3 to offer. The groups are those of model B, down to the two cations at the end. So the data rule out A as the main reason, and they agree with B.
 
@@ -81,9 +81,9 @@ One acid at a time. On the left its anion, and on the right its place on the two
 
 For a chemist this is daily bread. You have an acid HA, and you want its anion. Which base is strong enough to make it? The rule is the one of O1 (@eq:whe-k): the base must come from an acid with a *higher* number. Each unit is a factor of ten. New is one condition only. Both numbers must come from the liquid in the flask.
 
-Take acetone. It has a C−H bond beside its C=O group, and Chapter 6 of O2 needed the anion that is left when this proton goes. (Acetone catches fire very easily.) Is methoxide a good base for it?
+Take acetone. It has a C−H bond beside its C=O group, and Chapter 6 of O2 needed the anion that is left when this proton goes. (Acetone catches fire easily.) Is methoxide a good base for it?
 
-- *In water,* acetone has 19.3 and methanol 15.5. So $K = 10^{15.5-19.3} = 10^{-3.8}$. One molecule in 6,300: a bad deal.
+- *In water,* acetone has 19.3 and methanol 15.5. So $K = 10^{15.5-19.3} = 10^{-3.8}$. One molecule in 6300: a bad deal.
 - *In DMSO,* acetone has 26.5 and methanol 29.0. So $K = 10^{29.0-26.5} = 10^{2.5}$, or 320. Nearly all of the acetone gives its proton away.
 
 The base is the same and so is the acid. The direction has turned round. Methoxide without its coat of water is a different beast. That is why many reactions of anions are run in liquids without OH, and why the same recipe can fail when the solvent is wet.
@@ -93,14 +93,14 @@ Bases on the ruler of DMSO, each at the number of its acid. A base can take the 
 :::
 
 ::: pitfall pit:sup-mixed (One sum, two rulers)
-Fluorene is a solid hydrocarbon, very poisonous for life in water [@pubchem2026]. It has 22.6. Methanol has 15.5. So methoxide cannot take the proton of fluorene, by seven powers of ten?
+Fluorene is a solid hydrocarbon, and it is a strong poison for life in water [@pubchem2026]. It has 22.6. Methanol has 15.5. So methoxide cannot take the proton of fluorene, by seven powers of ten?
 
 The first number is from DMSO, and the second is from water. The sum is like taking a height in feet away from a height in metres. In DMSO methanol has 29.0, and methoxide wins with $10^{29.0-22.6} = 10^{6.4}$. Before you take one p$K_\mathrm{a}$ away from another one, look at the head of both tables.
 :::
 
 ## The left end of the DMSO window {#sec:sup-left-end}
 
-DMSO takes a proton a little less willingly than water does. So its left wall is thinner, and three acids that look equal in water step apart: hydrogen bromide has 0.9, methanesulfonic acid 1.6 and hydrogen chloride 1.8 [@reich2024]. You have just read a value for HCl that is *measured* and not guessed. But it is one for DMSO. In water nobody will ever see it.
+DMSO takes a proton a little less willingly than water does. So its left wall is thinner, and three acids that look equal in water step apart: hydrogen bromide has 0.9, methanesulfonic acid 1.6 and hydrogen chloride 1.8 [@reich2024]. So here is a value for HCl that is *measured* and not guessed. But it is one for DMSO. In water nobody will ever see it.
 
 ::: figure fig:sup-check-mixed {fig=o3-04-check-mixed-tables width=1}
 Four sums from four notebooks, for @chk:sup-dmso. Which of them may stay?

@@ -14,7 +14,7 @@ What the signs on such a bottle say: it eats skin and metal, and its vapour harm
 
 In a thin solution a proton sits on water, and each proton is surrounded by so much water that it does not notice the others. Then the concentration of $\ce{H3O+}$ tells you what the acid can do. In strong sulfuric acid most of the water is used up. The protons sit on poorer hosts, on sulfuric acid itself, and such a host passes its proton on far more readily. So the power to give protons grows much faster than the amount of acid [@wikipediahammettacidity2026]. The concentration no longer tells you what the acid can do.
 
-So stop counting protons, and ask a witness. Put a trace of a very weak base into the acid, so weak that in water it would never take a proton. Then look which share of it has got one. If the base has two colours, one with the proton and one without, your eye or a spectrometer can read the share.
+So stop counting protons, and ask a witness. Put a trace of a weak base into the acid, one so weak that in water it would never take a proton. Then look which share of it has got one. If the base has two colours, one with the proton and one without, your eye or a spectrometer can read the share.
 
 ## From two colours to a number {#sec:sup-h-zero}
 
@@ -93,15 +93,15 @@ An ion that is large and has its charge spread over many atoms of fluorine or ox
 
 ## The cations that stayed {#sec:sup-cations-stay}
 
-For organic chemists the story of these acids has one great chapter. Since the 1920s Christopher Ingold and Edward Hughes in Britain and Hans Meerwein in Germany had good reasons to think that some reactions run over a *carbocation*, a molecule with a plus on a carbon atom ([[carbocation]]). But nobody had seen one of the simple ones. They live for a ten billionth to a millionth of a second, and then some neighbour with a lone pair takes them [@nobelchemistry1994]. A chemist could only argue from the traces.
+For organic chemists the story of these acids has one great chapter. Some reactions run over a *carbocation*, a molecule with a plus on a carbon atom ([[carbocation]]). Since the 1920s Christopher Ingold and Edward Hughes in Britain and Hans Meerwein in Germany had good reasons to think so. But nobody had seen one of the simple ones. They live for a ten billionth to a millionth of a second, and then some neighbour with a lone pair takes them [@nobelchemistry1994]. A chemist could only argue from the traces.
 
-In the early 1960s George Olah asked the question the other way round. What if there is no such neighbour? In a very strong acid at low temperature every lone pair is taken already. There the cations stayed, for as long as he liked, and he could record their NMR spectra like those of any other molecule. In 1994 he received the Nobel Prize "for his contribution to carbocation chemistry".
+In the early 1960s George Olah asked the question the other way round. What if there is no such neighbour? In a superacid at low temperature every lone pair is taken already. There the cations stayed, for as long as he liked, and he could record their NMR spectra like those of any other molecule. In 1994 he received the Nobel Prize "for his contributions to carbocation chemistry".
 
 ::: figure fig:sup-cations {fig=o3-04-cations-that-stay width=1}
 One cation, two surroundings. On the left it lasts a millionth of a second at most. On the right, where nobody has a pair to give, it stays, and an instrument can look at it.
 :::
 
-One quarrel ended with it. For thirty years chemists had argued about the shape of one small cation: is it one bridged ion, or two ions that change into each other very fast? Around 1980, at a very low temperature, the spectra agreed with the bridge [@nobelchemistry1994]. Chapter 14 tells this story as a case, with all its witnesses.
+One quarrel ended with it. For thirty years chemists had argued about the shape of one small cation: is it one bridged ion, or two ions that change into each other too fast to see? Around 1980, in the cold, the spectra agreed with the bridge [@nobelchemistry1994]. Chapter 14 tells this story as a case, with all its witnesses.
 
 What does the cation in the strong acid *not* say? It says that such an ion can exist, and which shape it has. It does not say that a given reaction in alcohol or in water runs over it. For that you need the tools of the other chapters.
 
@@ -111,7 +111,7 @@ Four liquids, for @chk:sup-h0. Which of them has a pH?
 
 ::: check chk:sup-h0
 1. For which of the liquids in @fig:sup-check-h0 is pH enough, and which ones need $H_0$?
-2. A dye with $\mathrm{p}K_{\ce{BH+}} = -4$ has lost all its colour, and a dye with −9 has all of it. What do you know about $H_0$?
+2. In a strong acid a dye with $\mathrm{p}K_{\ce{BH+}} = -4$ has its proton in all molecules that you can see, and a dye with −9 has it in none. What do you know about $H_0$?
 3. Why must two neighbours in the chain of dyes both show a mixed colour in the *same* liquid?
 4. Two families of bases give −11.9 and −12.6 for one liquid. Has one of the laboratories made a mistake?
 :::

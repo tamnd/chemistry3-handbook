@@ -22,7 +22,7 @@ What does the meter meet in the three liquids? It meets $\ce{H3O+}$, and water h
 
 ## Two walls {#sec:sup-two-walls}
 
-At the other end of the scale the same thing happens to bases. Think of the anion of methanol, methoxide, $\ce{CH3O-}$. Methanol has 15.5, and water has 14.00, so water is the better acid of the two. Methoxide in water takes a proton from the nearest water molecule, and hydroxide is left. With 0.010 mol in a litre, one methoxide ion in 3,200 is still there. The anion of *tert*-butanol is the stronger base, with 19.2. Of it one ion in 16 million is left. (Nobody tries this at home. Such strong bases burn skin and eyes as lye does [@pubchem2026].)
+At the other end of the scale the same thing happens to bases. Think of the anion of methanol, methoxide, $\ce{CH3O-}$. Methanol has 15.5, and water has 14.00, so water is the better acid of the two. Methoxide in water takes a proton from the nearest water molecule, and hydroxide is left. With 0.010 mol in a litre, one methoxide ion in 3200 is still there. The anion of *tert*-butanol is the stronger base, with 19.2. Of it one ion in 16 million is left. (This is no experiment for the home. Such strong bases burn skin and eyes as lye does [@pubchem2026].)
 
 ::: definition def:sup-leveling (Levelling effect) {lean="none: a definition, with nothing to prove"}
 In a solvent, an acid that is much stronger than *the solvent with a proton* gives all its protons to the solvent. A base that is much stronger than *the solvent without a proton* takes its protons from the solvent. Afterwards all such acids look equally strong, and all such bases do too. This is the **levelling effect** of the solvent.
@@ -32,7 +32,7 @@ In a solvent, an acid that is much stronger than *the solvent with a proton* giv
 What water lets us see. Between the walls each acid shows its own strength. To the left of 0 all of them are turned into $\ce{H3O+}$. To the right of 14 no anion survives: it is turned into $\ce{OH-}$.
 :::
 
-So water has a window with two walls (@fig:sup-window-of-water). The left wall is $\ce{H3O+}$ at 0, and the right one is $\ce{OH-}$ at 14. The walls are soft. Nitric acid, which burns the skin and feeds a fire [@pubchem2026], has −1.4 in the table [@reich2024]. It keeps one molecule in 2,500 whole at 0.010 mol/L, and at 1 mol/L it would keep one in 27. This can be seen with a good instrument. At −7.3 the wall is thick.
+So water has a window with two walls (@fig:sup-window-of-water). The left wall is $\ce{H3O+}$ at 0, and the right one is $\ce{OH-}$ at 14. The walls are soft. Nitric acid, which burns the skin and feeds a fire [@pubchem2026], has −1.4 in the table [@reich2024]. It keeps one molecule in 2500 whole at 0.010 mol/L, and at 1 mol/L it would keep one in 27. This can be seen with a good instrument. At −7.3 the wall is thick.
 
 Do you remember the two ways to count water, 14.00 and 15.74? They are in @pit:whe-two-waters, and this book uses 14.00 and 0.
 
@@ -58,7 +58,7 @@ Four windows on the ruler of water. In ammonia hydrogen chloride and acetic acid
 
 Look along a vertical line in @fig:sup-window-each and you find two strange sentences, and both are true. *In liquid ammonia vinegar is a strong acid.* Acetic acid has 4.76, the left wall is at 9.2, and so ammonia takes every proton. Hydrogen chloride does the same there and no more. *In pure acetic acid hydrogen chloride is a weak acid* [@wikipedialeveling2026]. This liquid is a poor base, so a part of the HCl stays whole, and suddenly one can see that HI is better than HCl.
 
-A liquid that takes protons easily makes strong acids equal. A liquid that takes them unwillingly keeps them apart. If you want to compare strong acids, take a poor base as the solvent. If you want to compare very weak ones, take a liquid that is itself hardly an acid. The next section does the second thing.
+A liquid that takes protons easily makes strong acids equal. A liquid that takes them unwillingly keeps them apart. If you want to compare strong acids, take a poor base as the solvent. If you want to compare the weakest ones, take a liquid that is itself hardly an acid. The next section does the second thing.
 
 ::: figure fig:sup-check-window {fig=o3-04-check-inside-the-window width=1}
 Two windows and five acids, A to E, for @chk:sup-window.
@@ -68,5 +68,5 @@ Two windows and five acids, A to E, for @chk:sup-window.
 1. In @fig:sup-check-window, which of the five acids can be told apart in liquid 1? Which in liquid 2?
 2. You want to know whether A or B is the stronger acid. Which kind of liquid do you look for?
 3. The strongest base that can last in a liquid is always the same kind of thing. What is it?
-4. "Nitric acid and hydrogen iodide are equally strong." Correct the sentence with three words.
+4. "Nitric acid and hydrogen iodide are equally strong." Correct the sentence by adding a few words.
 :::

@@ -17,7 +17,7 @@ It is true in water, and in DMSO as well. In the gas it is false (@sec:sup-surpr
 ::: misconception mis:sup-below-zero (A number below zero cannot be)
 A p$K_\mathrm{a}$ of −7, or an $H_0$ of −12. Must this be a misprint, since the scale runs from 0 to 14?
 
-No. The scale of water runs from 0 to 14 because *water* has walls there (@sec:sup-two-walls). A p$K_\mathrm{a}$ is a logarithm of a ratio, and a ratio can be ten million just as well as a ten millionth. The minus says that nearly all molecules have lost their proton. What is right in the doubt is this: such a number was not read in thin solutions in water. So ask where it is from. And $H_0 = -12$ is no concentration at all (@pit:sup-not-a-ph).
+No. The scale of water runs from 0 to 14 because *water* has walls there (@sec:sup-two-walls). A p$K_\mathrm{a}$ is a logarithm of a ratio, and a ratio can be ten million as well as one ten millionth. The minus says that nearly all molecules have lost their proton. What is right in the doubt is this: such a number was not read in thin solutions in water. So ask where it is from. And $H_0 = -12$ is no concentration at all (@pit:sup-not-a-ph).
 :::
 
 ::: misconception mis:sup-methyl-pushes (More methyl groups always make a weaker acid)
