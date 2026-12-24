@@ -25,7 +25,7 @@ The first people who had chlorine in their tap water got it in an emergency. Mai
 - **Rennes.** All numbers come from the service Hub'Eau, read on 24 December 2026. The service can correct its data later.
 - **The two dangers.** 43.4 is the mean of the yearly rates from 1889 to 1907. 1.6 is 6561 cases divided by 404.7 million people over 20. The authors give a range from 3389 to 9537, so from 0.8 to 2.4.
 - **Kill by ozone and by chlorine.** The numbers are read from the summary of a paper of 1990 on one parasite, for 90 percent. The products of concentration and time are ours. The law with the plain product is a rough rule.
-- **We read only the summary** of the papers of Villanueva, Korich, Mac Kenzie, Cutler, Anderson and Bellar. The others we read in parts.
+- *We read only the summary* of the papers of Villanueva, Korich, Mac Kenzie, Cutler, Anderson and Bellar. The others we read in parts.
 
 ## One open question
 

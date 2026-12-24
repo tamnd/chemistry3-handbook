@@ -1,5 +1,5 @@
 ---
-title: Wrong Ideas and the Ledger
+title: Four Sentences and the Ledger
 ---
 
 Each of these sentences has something right in it. That is why they last. We searched for studies that count how many people think so, and found none.

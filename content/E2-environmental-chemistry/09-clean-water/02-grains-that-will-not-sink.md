@@ -8,11 +8,9 @@ A pebble falls through a glass of water in a moment. Grind the pebble to dust, s
 
 Two things pull at a grain in water. Its weight, less the weight of the water that it pushes aside, pulls it down. This goes with its volume, so with the third power of the diameter $d$. The friction of the water holds it back, and for a small and slow ball it goes only with the first power of $d$. The two balance almost at once, and from then on the grain sinks with a steady speed. George Stokes found the friction in 1851 [@wikipediastokeslaw2026]. We take it as given, and P4 uses it for another purpose, for molecules that meet (@eq:cro-stokes-einstein).
 
-::: law law:tap-stokes (How fast a small ball sinks) {evidence="measured in many liquids, and derived by Stokes" lean="none: physics of a liquid"}
-A ball with the diameter $d$, which is heavier than the water by $\Delta\varrho$ in each cubic metre, sinks with the speed
+*How fast a small ball sinks.* A ball with the diameter $d$, which is heavier than the water by $\Delta\varrho$ in each cubic metre, sinks with the speed
 $$ v = \frac{\Delta\varrho\; g\; d^{2}}{18\,\eta}. $$ {#eq:tap-stokes}
 Here $g = 9.81\ \mathrm{m/s^2}$, and $\eta$ is the viscosity of the water, $1.0\times 10^{-3}$ Pa s at 20 °C. The law holds for a ball that sinks slowly, so that the water closes behind it without a whirl.
-:::
 
 ::: example ex:tap-clay (A grain of clay and a floc)
 How long does a grain of 1 µm need for the 3 m to the ground of a settling tank? Take a density of 2650 kg/m³ for the rock and 1000 kg/m³ for the water.
