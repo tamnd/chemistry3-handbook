@@ -30,16 +30,16 @@ readout:
     unit: "°"
     digits: 1
   - key: hands
-    label: {en: "Hands on the metal", vi: "Số tay giữ kim loại"}
+    label: {en: "Hands on the metal", vi: "Số bàn tay giữ kim loại"}
     unit: ""
     digits: 0
 say:
   back:
     en: "This ring is the back of the claw: metal, nitrogen, two carbons, nitrogen."
-    vi: "Vòng này là lưng của chiếc càng: kim loại, nitrogen, hai carbon, nitrogen."
+    vi: "Vòng này là lưng của cái càng: kim loại, nitơ, hai carbon, nitơ."
   arm:
     en: "This ring is one arm: metal, nitrogen, two carbons, oxygen. There are four arms like it."
-    vi: "Vòng này là một cánh tay: kim loại, nitrogen, hai carbon, oxygen. Có bốn cánh tay như vậy."
+    vi: "Vòng này là một cánh tay: kim loại, nitơ, hai carbon, oxygen. Có bốn cánh tay như vậy."
 # By another way: the angle from the scalar product of the two bonds at the metal, with 50 digits.
 checks:
   - in: {ring: 1}

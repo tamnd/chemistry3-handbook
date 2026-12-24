@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-11-three-views-standards from figs/A1/a1-11-three-views-standards.py, function views; fig:cal-three-views -->
-<metadata id="m3-figure">{"name": "a1-11-three-views-standards", "source": "figs/A1/a1-11-three-views-standards.py", "function": "views", "labels": ["fig:cal-three-views"], "sha256": "6be7d089d08750802f8dd1771b9e5be7a20e59988a5e48b09a4c367d83df8129", "kind": "three-views", "alt": "Three views. What you see: three cells, pale, middle and deep yellow, with 2, 6 and 10 milligrams per litre. What the particles do: three boxes of water with 4, 12 and 20 yellow dye molecules. What the symbols say: six points on a line that climbs from 0.001 to 0.501."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-three-views-standards", "source": "figs/A1/a1-11-three-views-standards.py", "function": "views", "labels": ["fig:cal-three-views"], "sha256": "1360349be2e5b72794784633dd7f096e48d2ed50a268a1d2bd543b61b6efc326", "kind": "three-views", "alt": "Three views. What you see: three cells, pale, middle and deep yellow, with 2, 6 and 10 milligrams per litre. What the particles do: three boxes of water with 4, 12 and 20 yellow dye molecules. What the symbols say: six points on a line that climbs from 0.001 to 0.501."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

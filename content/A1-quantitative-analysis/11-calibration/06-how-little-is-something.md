@@ -79,7 +79,7 @@ That is the difficulty. How many right answers do you need before we believe you
 Somebody does ten rounds with the same trace and is right seven times. How likely is that by luck?
 
 *By luck.* In each round the chance is $1/3$. Seven right and three wrong in one fixed order have the chance $(1/3)^7 (2/3)^3 = 8/59{,}049$. There are 120 orders, so exactly seven has the chance $960/59{,}049$. For eight, nine and ten right answers we get $180$, $20$ and $1$ of $59{,}049$. Together that is
-$$ \frac{960 + 180 + 20 + 1}{59{,}049} = \frac{1161}{59{,}049} = 0.020 . $$
+$$ \frac{960 + 180 + 20 + 1}{\qty{59049}{}} = \frac{1161}{\qty{59049}{}} = \qty{0.020}{} . $$
 
 *So?* Luck does it in 2 of 100 cases. With six right answers it would be 8 of 100, and most people would not call this proof.
 

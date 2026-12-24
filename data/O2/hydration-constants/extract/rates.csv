@@ -1,0 +1,13 @@
+substance,temperature_K,ph,k_in_per_s,k_in_recalculated,k_out_per_s,k_out_recalculated,source
+methanal,295,7 to 9,9.8,0,0.0049,1,Sutton and Downes 1972
+methanal,295,4 to 7,10.6,1,0.0053,0,Bell and Evans 1966
+methanal,293,6 to 8,10.6,1,0.0053,0,Winkelman et al. 2000
+methanal,295,5 to 7,9.7,0,0.0066,0,Winkelman et al. 2002
+methanal,277,5 to 7,5.1,0,0.0015,0,Winkelman et al. 2002
+ethanal,298,7,0.005,1,0.0041,0,Tur'yan 2000a
+ethanal,298,7,0.016,0,0.013,1,Bell et al. 1956
+ethanal,298,7,0.011,0,0.009,1,Kurz and Coburn 1967
+ethanal,298,7,0.017,0,0.014,1,Bell and Clunie 1952
+ethanal,295,7,0.015,0,0.012,1,Ahrens et al. 1970
+ethanal,273,7,0.002,0,0.0017,1,Bell and Clunie 1952
+ethanal,273,7,0.0019,0,0.0016,1,Pocker and Dikerson 1969

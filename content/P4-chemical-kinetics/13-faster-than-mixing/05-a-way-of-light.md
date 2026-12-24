@@ -16,13 +16,13 @@ So the clock of the fastest chemistry is a ruler again. It is the idea of Hartri
 
 ::: example ex:jum-light-way (Millimetres and picoseconds)
 *What does a millimetre mean?* Light goes $\qty{3.0e8}{m/s}$. For 0.30 mm it needs
-$$ t = \frac{\qty{0.30e-3}{m}}{\qty{3.0e8}{m/s}} = \qty{1.0e-12}{s} = 1.0\ \text{ps}. $$
+$$ t = \frac{\qty{0.30e-3}{m}}{\qty{3.0e8}{m/s}} = \qty{1.0e-12}{s} = \qty{1.0}{ps}. $$
 For 0.30 µm it needs 1.0 fs, a millionth of a nanosecond.
 
 *And the mirror?* The light goes to the mirror and back, so the mirror moves by half of the way: 0.15 mm for 1.0 ps.
 
 *Is this short enough for a bond?* Two atoms that fly apart have about 1 km/s. In 100 fs they go
-$$ \qty{1.0e3}{m/s} \times \qty{100e-15}{s} = \qty{1.0e-10}{m} = 0.10\ \text{nm}, $$
+$$ \qty{1.0e3}{m/s} \times \qty{100e-15}{s} = \qty{1.0e-10}{m} = \qty{0.10}{nm}, $$
 and this is about the length of a bond. So a bond opens in some hundred femtoseconds, and to see it you need flashes that are shorter.
 :::
 

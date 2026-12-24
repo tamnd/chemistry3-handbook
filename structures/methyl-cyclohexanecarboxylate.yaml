@@ -1,0 +1,18 @@
+id: methyl-cyclohexanecarboxylate
+name: methyl cyclohexanecarboxylate
+formula: C8H14O2
+charge: 0
+smiles: "C1CCCCC1C(=O)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.953, -0.55]
+    - [1.819, -0.05]
+    - [1.819, 0.95]
+    - [0.953, 1.45]
+    - [0.087, 0.95]
+    - [0.087, -0.05]
+    - [-0.779, -0.55]
+    - [-0.779, -1.55]
+    - [-1.645, -0.05]
+    - [-2.511, -0.55]
