@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Câu hỏi trong các mục
 
 ::: answer chk:a-round-hill
-1. Trên giấy nến.
+1. Trên giấy nướng.
 2. Nó ngấm vào giấy bếp.
 :::
 
@@ -75,7 +75,7 @@ Nước không bám lấy chiếc áo mưa.
 :::
 
 ::: solution exr:drp-raincoat
-Áo mưa giống giấy nến. Nước giữ lấy nước, đứng thành những giọt tròn rồi lăn đi. Len giống giấy bếp, và nước ngấm vào.
+Áo mưa giống giấy nướng. Nước giữ lấy nước, đứng thành những giọt tròn rồi lăn đi. Len giống giấy bếp, và nước ngấm vào.
 :::
 
 ::: answer exr:drp-last-drop

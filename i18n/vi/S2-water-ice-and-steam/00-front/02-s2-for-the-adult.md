@@ -65,8 +65,8 @@ Mỗi bài thực hành có danh sách riêng, với kích thước và số lư
 | @lab:dew-two-cans | hai chiếc lon mới giống nhau có nước ngọt sẫm màu, giấy bếp màu trắng, một chiếc đồng hồ | một đêm trước đó, rồi 25 phút |
 | @lab:rai-box | hai chiếc hộp nhựa trong giống nhau, khoảng 2 L, có nắp, một tấm thẻ nhựa sạch, hai chiếc khăn, một chiếc đồng hồ | một giờ trước đó, rồi nửa giờ |
 | @lab:six-paper | hai tờ giấy mỏng hình tròn, kéo cho bạn | 20 phút |
-| @lab:drp-circle | giấy nến, giấy viết, một chiếc cốc nhựa, một chiếc ống nhỏ giọt bằng nhựa hoặc một chiếc thìa nhựa nhỏ | mười lăm phút |
-| @lab:wtr-slices | một quả táo, dao cho bạn, giấy nến, giấy bếp, một chiếc giá lưới | mười lăm phút, rồi nhìn mỗi ngày một lần trong năm ngày |
+| @lab:drp-circle | giấy nướng, giấy viết, một chiếc cốc nhựa, một chiếc ống nhỏ giọt bằng nhựa hoặc một chiếc thìa nhựa nhỏ | mười lăm phút |
+| @lab:wtr-slices | một quả táo, dao cho bạn, giấy nướng, giấy bếp, một chiếc giá lưới | mười lăm phút, rồi nhìn mỗi ngày một lần trong năm ngày |
 | @lab:jrn-game | giấy, kéo cho bạn | 20 phút |
 
 - **Nhà không có ngăn đá?** Hãy đọc truyện tranh trong Chương 2, 3 và 4. Các truyện ấy kể kết quả ra sao.

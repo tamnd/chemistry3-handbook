@@ -15,9 +15,9 @@ reviewed_by: ""
 
 **Cái ao.** Trẻ chỉ ra chỗ có nước ngoài trời khi nắm tay bạn, cả khi nước không sâu. Đọc xong chương này, trẻ có thể nghĩ rằng nước đỡ được cả trẻ em. Vì thế hãy nói điều này ở bờ ao: nước không đỡ được. Không ai bắt con gọng vó.
 
-**Các con số.** Những lần thử được 9, 11 và 10 giọt thuộc về câu chuyện của chúng tôi. Chưa có ai đo chúng. Chúng tôi đã tính hình dạng của gò nước trên một tờ giấy giống giấy nến. Vòng tròn 1,5 cm chứa được khoảng mười giọt của ống nhỏ giọt bằng nhựa, và gò nước chỉ cao 4 mm. Giọt từ đầu thìa có thể to hơn, và khi ấy số giọt ít hơn.
+**Các con số.** Những lần thử được 9, 11 và 10 giọt thuộc về câu chuyện của chúng tôi. Chưa có ai đo chúng. Chúng tôi đã tính hình dạng của gò nước trên một tờ giấy giống giấy nướng. Vòng tròn 1,5 cm chứa được khoảng mười giọt của ống nhỏ giọt bằng nhựa, và gò nước chỉ cao 4 mm. Giọt từ đầu thìa có thể to hơn, và khi ấy số giọt ít hơn.
 
 **Xà phòng.** Nước rửa bát làm cay mắt, và trẻ nuốt phải thì có thể bị ốm. Không bao giờ trộn nó với một chất tẩy rửa khác, vì có thể sinh ra khí nguy hiểm. Nếu có người nuốt phải, hãy súc miệng bằng nước, cho uống từng ngụm nước nhỏ, và hỏi ngay trung tâm chống độc [@poisoncontroldishsoap2026].
 
-**Phần tiếp theo.** Chương 10 tìm nước ở những chỗ không ai thấy giọt nào: trong quả táo, trong hòn đá và trong em. Xà phòng có cả một quyển riêng, quyển S20.
+**Phần tiếp theo.** Chương 10 tìm nước ở những chỗ không ai thấy giọt nào: trong quả táo, trong hòn đá và trong em. Xà phòng trở lại ở quyển S22, cùng với các chất béo.
 :::

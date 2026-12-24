@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Sam thả hai giọt nước. Một giọt rơi lên giấy bếp, và một giọt rơi lên giấy nến.
+Sam thả hai giọt nước. Một giọt rơi lên giấy bếp, và một giọt rơi lên giấy nướng.
 
 ::: figure fig:drp-drop-on-two-papers {fig=s2-09-drop-on-two-papers width=1}
 Hai giọt nước, nhìn từ bên cạnh.
@@ -14,7 +14,7 @@ Hai giọt nước, nhìn từ bên cạnh.
 
 Nước ngấm vào giấy bếp. Em thấy một vết ướt, và vết ấy phẳng.
 
-Trên giấy nến, nước ở lại bên trên. Nó đứng đó như một ngọn đồi nhỏ và tròn. Ta gọi nó là gò nước.
+Trên giấy nướng, nước ở lại bên trên. Nó đứng đó như một ngọn đồi nhỏ và tròn. Ta gọi nó là gò nước.
 
 Thêm nhiều giọt rơi lên gò nước. Nó sẽ thế nào?
 
@@ -33,7 +33,7 @@ Những giọt nước trên lá.
 Em lấy ngón tay vẽ mép của gò nước trong không khí. Rồi em vẽ vết ướt phẳng.
 
 ::: note {for=parents}
-Hỏi: Nhìn từ bên cạnh thì nó giống cái gì? Đừng nói: Giọt nước giống giọt nước mắt. Trên giấy nến nó là một gò nước tròn, còn giọt nhỏ đang rơi thì tròn như quả bóng. Các hình vẽ giọt nước to hơn thật rất nhiều.
+Hỏi: Nhìn từ bên cạnh thì nó giống cái gì? Đừng nói: Giọt nước giống giọt nước mắt. Trên giấy nướng nó là một gò nước tròn, còn giọt nhỏ đang rơi thì tròn như quả bóng. Các hình vẽ giọt nước to hơn thật rất nhiều.
 :::
 
 ::: check chk:a-round-hill

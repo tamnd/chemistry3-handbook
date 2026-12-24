@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-- Trên giấy nến, giọt nước đứng như một ngọn đồi nhỏ và tròn.
+- Trên giấy nướng, giọt nước đứng như một ngọn đồi nhỏ và tròn.
 - Nước giữ lấy nước. Hai giọt chạm nhau thì thành một giọt.
 - Chiếc cốc đầy có thể có một gò nước cao hơn miệng cốc.
 - Con gọng vó đứng trên mặt nước. Mặt nước trũng xuống dưới chân nó và không rách.

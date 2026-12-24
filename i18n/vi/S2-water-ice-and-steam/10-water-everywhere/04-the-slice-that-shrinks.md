@@ -18,7 +18,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______. Trẻ bị hóc hoặc không thở được thì phải gọi số cấp cứu ngay [@poisoncontrolfirstaid2026].
 - **Không ai ăn các lát táo,** ngày đầu không ăn mà ngày cuối cũng không, vì chúng để ngoài nhiều ngày và có thể hỏng, và vì một miếng táo có thể làm trẻ tắc thở.
-- **Khi trẻ trên một tuổi bị hóc:** trẻ còn ho to thì cứ để trẻ ho, và ở lại bên trẻ. Khi trẻ ho không ra tiếng hoặc không hít vào được, hãy kêu to để có người đến giúp. Vỗ mạnh vào lưng trẻ, giữa hai xương bả vai, nhiều nhất năm cái. Sau đó ấn mạnh vào bụng trẻ, nhiều nhất năm lần, và làm tiếp lần lượt hai cách cho đến khi vật ra. Đừng dùng ngón tay móc họng trẻ. Nếu vật không ra, hãy gọi số cấp cứu và làm tiếp. Khi trẻ không còn tỉnh, hãy đặt trẻ nằm trên chỗ phẳng và cứng, gọi ngay và bắt đầu hồi sức. Sau đó cũng phải đưa trẻ đi khám [@nhschoking2026].
+- **Khi trẻ trên một tuổi bị hóc:** trẻ còn ho to thì cứ để trẻ ho, và ở lại bên trẻ. Khi trẻ ho không ra tiếng hoặc không hít vào được, hãy kêu to để có người đến giúp. Vỗ mạnh vào lưng trẻ, giữa hai xương bả vai, nhiều nhất năm cái. Sau đó ấn mạnh vào bụng trẻ (thủ thuật Heimlich), nhiều nhất năm lần, và làm tiếp lần lượt hai cách cho đến khi vật ra. Đừng dùng ngón tay móc họng trẻ. Nếu vật không ra, hãy gọi số cấp cứu và làm tiếp. Khi trẻ không còn tỉnh, hãy đặt trẻ nằm trên chỗ phẳng và cứng, gọi ngay và bắt đầu hồi sức. Sau đó cũng phải đưa trẻ đi khám [@nhschoking2026].
 - **Ở bên trẻ:** mỗi lần trẻ chạm vào lát táo, bạn ở ngay cạnh trẻ, trong tầm tay với. Lúc ấy không có trẻ dưới sáu tuổi trong phòng.
 - **Con dao:** cắt các lát táo và bỏ lõi trước khi trẻ đến. Rồi rửa dao và cất đi, vì trẻ không được với tới nó.
 - **Dị ứng:** ai bị dị ứng với táo thì không chạm vào các lát táo.
@@ -32,7 +32,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 
 :::
 
-**Cần có.** Ba lát táo, dày bằng nửa ngón tay em. Một tờ giấy, một chiếc bút chì, giấy nến, giấy bếp và một chiếc giá lưới. Hôm nay bài này làm trong mười lăm phút. Rồi mỗi ngày em nhìn một lần, trong năm ngày.
+**Cần có.** Ba lát táo, dày bằng nửa ngón tay em. Một tờ giấy, một chiếc bút chì, giấy nướng, giấy bếp và một chiếc giá lưới. Hôm nay bài này làm trong mười lăm phút. Rồi mỗi ngày em nhìn một lần, trong năm ngày.
 
 1. Người lớn cắt ba lát táo, bỏ lõi và cất dao đi. Rồi em đến bàn nhé.
 2. Em đặt các lát táo lên tờ giấy. Em vẽ một nét quanh mỗi lát. Em viết 1, 2 và 3 bên cạnh các nét vẽ.
@@ -41,7 +41,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 Người lớn đã cắt xong. Em vẽ các nét.
 :::
 
-3. Người lớn trải giấy nến lên giá lưới và đặt các lát táo lên đó. Rồi đậy giấy bếp lên trên.
+3. Người lớn trải giấy nướng lên giá lưới và đặt các lát táo lên đó. Rồi đậy giấy bếp lên trên.
 4. Em rửa tay.
 5. Mỗi ngày em nhìn một lần cùng người lớn. Người lớn lấy giá xuống và lật các lát táo.
 6. Sau năm đêm, em đặt từng lát lại lên nét vẽ của nó. Em nhìn khe hở nhé.

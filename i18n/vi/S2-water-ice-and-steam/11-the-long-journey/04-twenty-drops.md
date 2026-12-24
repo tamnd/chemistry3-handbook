@@ -27,9 +27,9 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 
 :::
 
-**Cần có.** Hai mươi giọt nước to bằng giấy. Năm tờ giấy có các từ: biển, không khí, mây, đồi, sông. Mười lăm tấm thẻ, mỗi từ này có ba tấm: bay hơi, ngưng tụ, rơi, đông đặc, nóng chảy. Bài này làm trong hai mươi phút.
+**Cần có.** Hai mươi hình giọt to bằng giấy. Năm tờ giấy có các từ: biển, không khí, mây, đồi, sông. Mười lăm tấm thẻ, mỗi từ này có ba tấm: bay hơi, ngưng tụ, rơi, đông đặc, nóng chảy. Bài này làm trong hai mươi phút.
 
-1. Người lớn cắt các giọt nước, các tấm thẻ và cất kéo đi. Rồi em đến bàn nhé.
+1. Người lớn cắt các hình giọt, các tấm thẻ và cất kéo đi. Rồi em đến bàn nhé.
 2. Em đặt năm tờ giấy như trong hình. Cả hai mươi giọt nằm trên biển.
 
 ::: figure fig:jrn-lab-game-board {fig=s2-11-lab-game-board width=1}
@@ -42,7 +42,7 @@ Bàn chơi. Tấm thẻ cho biết các giọt đi theo mũi tên nào.
 6. Có giọt nào ở sông không? Nếu có, một giọt chảy ra biển. Thế là xong một lượt.
 
 ::: figure fig:jrn-lab-game-steps {fig=s2-11-lab-game-steps width=1}
-Lật thẻ, đưa giọt nước đi, cho một giọt chảy, đếm.
+Lật thẻ, đưa giọt đi, cho một giọt chảy, đếm.
 :::
 
 7. Em đếm tất cả các giọt trên năm tờ giấy.

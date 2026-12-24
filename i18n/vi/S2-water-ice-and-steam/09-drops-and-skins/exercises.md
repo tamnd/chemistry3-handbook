@@ -11,7 +11,7 @@ Bài có một ngôi sao chỉ cần một ý. Bài có hai ngôi sao cần hai 
 :::
 
 ::: exercise exr:drp-side-view {level=1 kind=context}
-Bốn thứ nhìn từ bên cạnh. Tấm thẻ nào vẽ một giọt nước trên giấy nến?
+Bốn thứ nhìn từ bên cạnh. Tấm thẻ nào vẽ một giọt nước trên giấy nướng?
 
 ::: figure fig:drp-problem-side-view {fig=s2-09-problem-side-view width=1}
 Các tấm thẻ từ A đến D.

@@ -32,9 +32,9 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 
 :::
 
-**Cần có.** Một tờ giấy nến và một tờ giấy viết. Một chiếc bút chì. Một chiếc cốc nhựa có một ít nước lạnh. Một chiếc ống nhỏ giọt bằng nhựa hoặc một chiếc thìa nhựa nhỏ. Một chiếc khăn. Bài này làm trong mười lăm phút.
+**Cần có.** Một tờ giấy nướng và một tờ giấy viết. Một chiếc bút chì. Một chiếc cốc nhựa có một ít nước lạnh. Một chiếc ống nhỏ giọt bằng nhựa hoặc một chiếc thìa nhựa nhỏ. Một chiếc khăn. Bài này làm trong mười lăm phút.
 
-1. Người lớn vẽ ba vòng tròn ở mặt sau của tờ giấy nến. Mỗi vòng tròn rộng 1,5 cm, như móng tay cái của người lớn. Rồi người lớn lật tờ giấy lại và đặt nó nằm phẳng trên bàn. Các vạch hiện qua giấy và vẫn khô.
+1. Người lớn vẽ ba vòng tròn ở mặt sau của tờ giấy nướng. Mỗi vòng tròn rộng 1,5 cm, như móng tay cái của người lớn. Rồi người lớn lật tờ giấy lại và đặt nó nằm phẳng trên bàn. Các vạch hiện qua giấy và vẫn khô.
 2. Em lấy một ít nước vào ống nhỏ giọt, hoặc lên đầu thìa.
 3. Em giữ đầu ống ở phía trên giữa vòng tròn đầu tiên, cách tờ giấy một ngón tay. Em thả một giọt.
 
@@ -62,7 +62,7 @@ Em chép bảng này lên giấy của em. Một ô là một giọt.
 
 Vòng tròn chứa được mấy giọt? Em đoán có gần đúng không?
 
-Trên giấy nến, nước đứng như một ngọn đồi. Nó giữ lấy nước, và hầu như không bám lấy giấy.
+Trên giấy nướng, nước đứng như một ngọn đồi. Nó giữ lấy nước, và hầu như không bám lấy giấy.
 
 Em có được ba số khác nhau không? Đó không phải là lỗi. Có giọt to hơn giọt kia một chút.
 
@@ -71,7 +71,7 @@ Mới vài giọt mà nước đã tràn qua vạch à? Vậy tờ giấy chưa 
 Lúc đầu, các giọt cũng có thể đứng trên giấy viết. Rồi nước ngấm vào giấy, và tờ giấy ướt.
 
 ::: note {for=parents}
-Hỏi: Trước giọt cuối cùng, gò nước trông thế nào? Đừng nói: Số của con sai rồi. Không có số nào là số đúng, vì nó tuỳ vào ống nhỏ giọt và tờ giấy. Trên giấy nến của bạn, nước cũng nằm bẹp à? Khi ấy hãy dùng mặt kia của tờ giấy.
+Hỏi: Trước giọt cuối cùng, gò nước trông thế nào? Đừng nói: Số của con sai rồi. Không có số nào là số đúng, vì nó tuỳ vào ống nhỏ giọt và tờ giấy. Trên giấy nướng của bạn, nước cũng nằm bẹp à? Khi ấy hãy dùng mặt kia của tờ giấy.
 :::
 
 ::: check chk:count-the-drops

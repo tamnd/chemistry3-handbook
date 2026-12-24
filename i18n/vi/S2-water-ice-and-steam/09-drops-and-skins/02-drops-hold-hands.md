@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hai giọt nước nằm trên giấy nến. Sam nâng nhẹ một bên của tờ giấy lên, và hai giọt lăn đi.
+Hai giọt nước nằm trên giấy nướng. Sam nâng nhẹ một bên của tờ giấy lên, và hai giọt lăn đi.
 
 ::: figure fig:drp-drops-meet {fig=s2-09-drops-meet width=1}
 Hai giọt, rồi một giọt.
@@ -27,7 +27,7 @@ Em nhìn phía trên nhé! Nước đứng cao hơn miệng cốc, mà nó khôn
 Nhưng nước không giữ được mãi. Cứ nhỏ thêm, thêm nữa thì nước tràn ra.
 
 ::: figure fig:drp-add-a-drop {fig=s2-09-add-a-drop interactive=add-a-drop width=1}
-Một vòng tròn trên giấy nến. Khi nào nước tràn qua vạch?
+Một vòng tròn trên giấy nướng. Khi nào nước tràn qua vạch?
 :::
 
 Em nói cho Teddy nghe: Nước giữ lấy cái gì?

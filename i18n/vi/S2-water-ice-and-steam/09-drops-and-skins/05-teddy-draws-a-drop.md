@@ -11,7 +11,7 @@ Teddy có hai ý. Em sẽ nói gì với Teddy?
 ::: misconception mis:drp-tear
 "Giọt nước đội mũ nhọn, như giọt nước mắt."
 
-Nhiều bức tranh vẽ như thế. Nhưng giọt nhỏ đang rơi thì tròn như quả bóng. Trên giấy nến, nó là một gò nước tròn. Em xem lại @sec:a-round-hill nhé.
+Nhiều bức tranh vẽ như thế. Nhưng giọt nhỏ đang rơi thì tròn như quả bóng. Trên giấy nướng, nó là một gò nước tròn. Em xem lại @sec:a-round-hill nhé.
 :::
 
 ::: misconception mis:drp-insect-swims
