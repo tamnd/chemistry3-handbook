@@ -27,7 +27,7 @@ readout:
     unit: "%"
     digits: 0
   - key: angle
-    label: {en: "True angle between neighbours", vi: "Góc thật giữa hai liên kết cạnh nhau"}
+    label: {en: "True angle between neighbours", vi: "Góc thật giữa hai láng giềng"}
     unit: "°"
     digits: 0
 say:
