@@ -10,7 +10,7 @@ Two rings of D-glucose can be linked in 11 ways (@ex:swe-eleven). Which of them 
 
 ::: lab lab:swe-eleven-ways (Eleven ways) {kind=data data=B1/glucose-pairs}
 
-**The cards.** Cut two hexagons from paper, each about 8 cm wide. On both, write O at one corner. Go around with the clock and write 1, 2, 3, 4 and 5 at the other corners. Write 6 on a short strip, and glue it to corner 5. The side that you see is the upper side. On the back write the same number at the back of each corner. If small children are in the home, put the scissors away afterwards.
+**The cards.** A child cuts only beside an adult. Cut two hexagons from paper, each about 8 cm wide. On both, write O at one corner. Go around with the clock and write 1, 2, 3, 4 and 5 at the other corners. Write 6 on a short strip, and glue it to corner 5. The side that you see is the upper side. On the back write the same number at the back of each corner. If small children are in the home, put the scissors away afterwards.
 
 **Your work.**
 

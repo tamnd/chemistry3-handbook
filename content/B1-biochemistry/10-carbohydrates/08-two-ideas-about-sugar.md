@@ -19,7 +19,7 @@ The wrong idea and the right one. Above, two boxes with nothing in common. Below
 ::: misconception mis:swe-another-glucose (Cellulose has another kind of glucose)
 We can eat starch, and we cannot use cellulose. So the glucose in wood must be of another kind: a mirror image perhaps, or a "β-glucose" that our body does not know. Is that so?
 
-No. Take cotton, cut every link, and dissolve what you get in water. After some hours the light is turned by +52.6. Do the same with starch, and you read the same number. It is one substance, D-glucose, and in water it is 36 percent α and 64 percent β, whatever chain it came from (@sec:swe-count-light).
+No. Suppose somebody cuts every link of cotton and dissolves what is left in water. After some hours the light is turned by +52.6. The same with starch gives the same number. It is one substance, D-glucose, and in water it is 36 percent α and 64 percent β, whatever chain it came from (@sec:swe-count-light).
 
 The words mislead here. "Starch is made of α-glucose and cellulose of β-glucose" stands in many books. In the chain it is a true sentence about the *links*: the link freezes carbon 1 in one direction. Cut the link, and the ring can open. The memory of the direction is gone in some hours. *The unit is the same. The link is not.* And an enzyme works on the link.
 :::

@@ -12,15 +12,15 @@ title: A map of a banana
 An adult does all steps with the knife and with the bottle. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
 - *Allergy.* A person with an allergy to iodine, banana or latex does not do this lab and does not sit at its table. This holds for the adult too.
-- *Safety glasses* for everybody at the table. *Gloves* and an old shirt for the adult, because iodine stains skin and cloth.
+- *Safety glasses* for everybody at the table. *Gloves* and an old shirt for the adult, because iodine stains skin and cloth. Glasses and gloves stay on until the plate is washed.
 - *No flame* and no smoking in the room, for the tincture has alcohol in it. Open a window, and close the bottle after the last drop.
 - *Never with a cleaning product.* The tincture does not meet ammonia, bleach or anything else for cleaning.
-- *Not for food.* Write "LAB, do not eat" on a slip of paper and lay it beside the plate. Nobody tastes a slice or the rest of the three bananas, also not the pieces without iodine.
+- *Not for food.* Lay a slip "LAB, do not eat" beside the plate and a slip "LAB, do not drink" beside the cup. Nobody tastes a slice or the rest of the three bananas, also not the pieces without iodine.
 - *No child under six years and no pet* is in the room until all is put away.
-- *Throw away:* put vitamin C water on the slices until the blue is gone. Then they go into the bin with the paper. The water goes down the sink with more water. The bottle goes back to a locked place. Wash your hands with soap.
-- *In an eye:* rinse at once with running water, and somebody else calls while you rinse. If you are by yourself, rinse for 15 to 20 minutes first and then call.
-- *Swallowed:* call at once, and do not make the person vomit.
-- *A swollen face or trouble to breathe:* call the emergency number at once.
+- *Throw away:* the adult puts vitamin C water on the slices until the blue is gone. The slices, the paper and the rest of the three bananas go into the bin. The water goes down the sink with more water. The adult washes the plate, the knife and the cup with soap, and the bottle goes back to a locked place. All wash their hands with soap.
+- *In an eye:* rinse at once with running water, and take contact lenses out if that is easy. Somebody else calls the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
+- *Swallowed:* call the poison centre at once, and do not make the person vomit.
+- *Call the emergency number at once* when somebody has a swollen face, chokes, cannot breathe, has a seizure or cannot be awakened.
 - Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
@@ -32,10 +32,10 @@ You need three bananas: one that is still green, a yellow one and one with brown
 2. The adult cuts one slice from the middle of each banana, about 5 mm thick, and lays the three on the plate. The plate stands on old newspaper, because iodine stains. Write "green", "yellow" and "spotted" on a paper beside them.
 3. Look at the slices before the drop. Draw three circles, each as large as a cup. Draw what you see: the edge, the flesh, and the middle with its three parts.
 4. All put on safety glasses, and the adult puts on gloves. The adult lets *one* drop of tincture fall on the middle of each slice, and closes the bottle.
-5. Lift the plate a little to each side, so that the drop runs over the slice. Wait for two minutes.
+5. The adult lifts the plate a little to each side, so that the drop runs over the slice. Wait for two minutes.
 6. Colour your three circles. Use dark blue where the slice is blue or black, and brown where the drop has kept its colour. Take a photograph too, in daylight.
 7. Give each slice a number: how many tenths of its face are blue?
-8. Pour vitamin C water over the slices, and watch the blue go. Then clear up as the box says.
+8. The adult pours vitamin C water over the slices, and you watch the blue go. Then clear up as the box says. Glasses stay on until the plate is washed.
 :::
 
 ## Compare {#sec:swe-banana-compare}

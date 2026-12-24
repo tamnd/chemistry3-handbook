@@ -74,7 +74,7 @@ For @exr:swe-lactose-free. The lactose falls, and glucose and galactose rise tog
 :::
 
 ::: exercise exr:swe-four-powders {level=2 kind=data}
-Four white powders lie on a table, and a drop of iodine falls on each. The table has the colours. It is made up from the ruler of @sec:swe-iodine, and nobody has done this test for us.
+This is a problem on paper. Four white powders lie on a table, and a drop of iodine falls on each. The table has the colours. It is made up from the ruler of @sec:swe-iodine, and nobody has done this test for us.
 
 | Powder | Colour with iodine | In cold water |
 | ------ | ------------------ | ------------- |

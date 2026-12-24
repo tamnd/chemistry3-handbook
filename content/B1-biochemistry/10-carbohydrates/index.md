@@ -2,7 +2,7 @@
 title: Carbohydrates
 ---
 
-A sheet of paper lies on the table, and beside it a spoon of potato starch. Let a drop of brown iodine fall on each of them. The drop on the paper stays brown, or it goes a little grey. The drop on the starch turns dark blue within a second.
+A sheet of paper lies on the table, and beside it a spoon of potato starch. A drop of brown iodine falls on each of them. The drop on the paper stays brown, or it goes a little grey. The drop on the starch turns dark blue within a second.
 
 Now ask a chemist to take both apart. Paper is mostly *cellulose*, a long chain. Cut the chain into its units, and you get glucose. Starch is made of long chains too. Cut them, and you get glucose again, the same white sugar with the same formula. So here are two materials from one unit. You can live on one of them. The other one leaves you hungry and holds up trees. *Paper and bread are both long chains of glucose. What differs?*
 
