@@ -1836,7 +1836,7 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:
