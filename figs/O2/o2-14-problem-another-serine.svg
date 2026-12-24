@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o2-14-problem-another-serine from figs/O2/o2-14-problem-another-serine.py, function lipase; fig:ser-problem-lipase -->
-<metadata id="m3-figure">{"name": "o2-14-problem-another-serine", "source": "figs/O2/o2-14-problem-another-serine.py", "function": "lipase", "labels": ["fig:ser-problem-lipase"], "sha256": "0238217fbe0789a99ec090ea896db1fc3398cef49968f4f29bef9adf781a0974", "kind": "structure", "alt": "A violet enzyme with a wide pocket. In the pocket lies an ester: R, a teal carbon atom with its double-bonded oxygen atom, an oxygen atom and R prime. Below it the OH group of a serine stands on the floor, and beside it are named a histidine and an acid group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-problem-another-serine", "source": "figs/O2/o2-14-problem-another-serine.py", "function": "lipase", "labels": ["fig:ser-problem-lipase"], "sha256": "0b1ae9a1a1fe5e3e935bb87a5f7f4dad3933537c82d9307e36fd35c445a187ba", "kind": "structure", "alt": "A violet enzyme with a wide pocket. In the pocket lies an ester: R, a teal carbon atom with its double-bonded oxygen atom, an oxygen atom and R prime. Below it the OH group of a serine stands on the floor, and beside it are named a histidine and an acid group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

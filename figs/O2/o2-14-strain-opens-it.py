@@ -28,14 +28,14 @@ def two_roads(c):
     words(c, 7.6, 0.38, "way of the reaction")
     low, high, top1, top2, end = 2.15, 4.3, 5.75, 5.2, 1.3
     c.path(road(low, top1, end, x0, x1), color=OUT, width=1.8)
-    c.path(road(high, top2, end, x0, x1), color=CENTRE, width=1.8)
-    peak = x0 + 0.42 * (x1 - x0)
+    c.path(road(high, top2, end, x0, x1, 0.27), color=CENTRE, width=1.8)
+    peak, first = (x0 + s * (x1 - x0) for s in (0.42, 0.27))
     c.path([(x0, low), (peak + 0.2, low)], color=OUT, width=0.7, dash="dashed")
-    c.path([(x0, high), (peak - 0.55, high)], color=CENTRE, width=0.7, dash="dashed")
-    for x, a, b, ink in ((peak, low, top1, OUT), (peak - 0.75, high, top2 - 0.1, CENTRE)):
+    c.path([(x0, high), (first + 0.2, high)], color=CENTRE, width=0.7, dash="dashed")
+    for x, a, b, ink in ((peak, low, top1, OUT), (first, high, top2, CENTRE)):
         c.path([(x, a), (x, b)], color=ink, width=1.1, arrow="<->")
     words(c, peak + 0.18, 3.1, "high hill", OUT, "right")
-    words(c, peak - 1.0, 5.45, "low hill", CENTRE, "left")
+    words(c, first - 0.2, 5.6, "low hill", CENTRE)
     _, at = general(c, "[CH3:1][C:2](=[O:3])[NH:4][CH3:5]", {1: (-R3, -0.5), 2: (0, 0), 3: (0, 1), 4: (R3, -0.5), 5: (2 * R3, 0)}, 1.95, 1.85, names={1: "R", 5: "R'"},
                     colours={4: OUT}, bond=0.62, anchor=2)
     mark(c, at(2), CENTRE, k=0.6, r=0.22)

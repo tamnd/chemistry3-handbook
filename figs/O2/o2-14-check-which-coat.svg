@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-14-check-which-coat from figs/O2/o2-14-check-which-coat.py, function learner; fig:ser-check-coat -->
-<metadata id="m3-figure">{"name": "o2-14-check-which-coat", "source": "figs/O2/o2-14-check-which-coat.py", "function": "learner", "labels": ["fig:ser-check-coat"], "sha256": "7a30b53c7c11d938291cd18788f1c73a39bf113b7ea7cc72347472738c5acd5f", "kind": "structure", "alt": "Two molecules with a plus sign between them, and an arrow to the words Ala-Ser with a question mark. The first is alanine with a free NH2 group and the letter X at its C=O. The second is serine with a free NH2 group, an OH group on its side chain and an OH group at its acid end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-check-which-coat", "source": "figs/O2/o2-14-check-which-coat.py", "function": "learner", "labels": ["fig:ser-check-coat"], "sha256": "6b7e40480cd459accfa8c7fd7097e4677c327225dfb527849c1c62fefa2e3b2f", "kind": "structure", "alt": "Two molecules with a plus sign between them, and an arrow to the words Ala-Ser with a question mark. The first is alanine with a free NH2 group and the letter X at its C=O. The second is serine with a free NH2 group, an OH group on its side chain and an OH group at its acid end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

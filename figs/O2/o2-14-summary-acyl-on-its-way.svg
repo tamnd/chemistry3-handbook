@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-14-summary-acyl-on-its-way from figs/O2/o2-14-summary-acyl-on-its-way.py, function stations; fig:ser-summary -->
-<metadata id="m3-figure">{"name": "o2-14-summary-acyl-on-its-way", "source": "figs/O2/o2-14-summary-acyl-on-its-way.py", "function": "stations", "labels": ["fig:ser-summary"], "sha256": "194e028277f678e34e80d37dbb94a071589e57402996e6fa9cd982eb823114f2", "kind": "drawing", "alt": "Three fields on the left, an amide, an ester and a bent ring, each with a teal carbon atom. Arrows with the moves A and L go from them to the middle, where the acyl group hangs on the oxygen atom of a serine on a violet floor. From there two arrows with A and L go to the right, to an acid with water and to a new amide with an amine. A third field on the right, it stays, has no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-summary-acyl-on-its-way", "source": "figs/O2/o2-14-summary-acyl-on-its-way.py", "function": "stations", "labels": ["fig:ser-summary"], "sha256": "b5c65b42cf656c19819c4c29b5d9b8b7b0318d412bb450cb079f8357dbfeddf0", "kind": "drawing", "alt": "Three fields on the left, an amide, an ester and a bent ring, each with a teal carbon atom. Arrows with the moves A and L go from them to the middle, where the acyl group hangs on the oxygen atom of a serine on a violet floor. From there two arrows with A and L go to the right, to an acid with water and to a new amide with an amine. A third field on the right, it stays, has no arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

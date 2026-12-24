@@ -7,11 +7,12 @@ from chb.figlib import FULL, figure
 H = 3.55
 R3 = 0.866
 BENT = {2: (0, 0), 3: (-0.707, 0.707), 4: (1, 0), 7: (1.707, 0.707), 5: (1, -1), 6: (0, -1)}
+HANGS = {6: (0, 0), 7: (-R3, -0.5), 2: (0, 1), 3: (R3, 1.5), 1: (-R3, 1.5), 5: (-2 * R3, 1), 4: (-2 * R3, 0), 8: (-2.35, -0.6)}       # an acyl group with its amine half
 
 
 @figure("o2-14-same-two-moves-three-times", size=(FULL, H), aspect="auto", kind="story",
         alt="A table with three columns, a plate with beans, a tablet and a dish with a mould, and four rows, the four acts. In row 1, add, a serine attacks a teal carbon atom of a C=O in "
-            "all columns, an amide, an ester and an amide in a ring of four. In row 2, leave, the acyl group hangs on the serine in all columns. In row 3 water comes in only in the first column. In row 4 the serine is free in the first "
+            "all columns, an amide, an ester and an amide in a ring of four. In row 2, leave, the acyl group hangs on the serine in all columns. Under the mould the amine half still hangs on the acyl group. In row 3 water comes in only in the first column. In row 4 the serine is free in the first "
             "column, and in the two others the acyl group still hangs on it.")
 def stories(c):
     page(c, FULL, H)
@@ -32,6 +33,11 @@ def stories(c):
             floor(c, x + 0.1, x + (1.7 if r == 0 else 1.9), y0 + 0.36, 0.26, wave=0.03)
             if r == 0 or r == 3 and k == 0:
                 serine(c, x + 0.62, y0 + 0.85, b)
+            elif k == 2:                                        # the amine half stays on the acyl half
+                _, at = general(c, "[CH3:7][O:6][C:2](=[O:3])[CH2:1][CH2:5][NH:4][CH3:8]", HANGS, x + 1.35, y0 + 0.83, names={7: "", 8: ""}, colours={4: OUT}, bond=b, anchor=6,
+                                h={4: "left"})
+                c.path([at(7), at(7) + (0, -0.55 * b)], color="ink", width=1.1)
+                mark(c, at(2), CENTRE, k=0.6, r=0.19)
             else:
                 _, at = serine(c, x + 0.85, y0 + 0.83, b, acyl="")
                 mark(c, at(2), CENTRE, k=0.6, r=0.19)

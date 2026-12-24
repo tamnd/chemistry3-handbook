@@ -42,7 +42,7 @@ The second drawing has a double bond between carbon and nitrogen. The molecule i
 
 *The six atoms should lie in a plane.* We computed it for the 49 links of the same file. A link that is perfectly flat has a turn of 0° in it. Half of the 49 are flatter than 4°, and 48 of them are flatter than 10°.
 
-*The bond should not turn easily.* It costs about 80 kJ/mol to turn it [@wikipediapeptide2026]. With the rule from height to clock (@eq:hil-from-height-to-k) this is a half-life of 12 seconds at 25 °C. For a molecule that is an age. A plain single bond turns millions of times while this one waits.
+*The bond should not turn easily.* It costs about 80 kJ/mol to turn it [@wikipediapeptide2026]. With the rule from height to clock (@eq:hil-from-height-to-k) this is a half-life of 12 seconds at 25 °C. For a molecule that is an age. A plain single bond turns thousands of millions of times while this one waits.
 
 (Be careful with the second and the third number of the insulin file. Who makes such a file gives the computer lengths and planes that are known from small crystals, as a help. So the file agrees with the small molecules, but it is not an independent witness. The crystal of ethanamide is one.)
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-14-pocket-chooses from figs/O2/o2-14-pocket-chooses.py, function pockets; fig:ser-pocket -->
-<metadata id="m3-figure">{"name": "o2-14-pocket-chooses", "source": "figs/O2/o2-14-pocket-chooses.py", "function": "pockets", "labels": ["fig:ser-pocket"], "sha256": "b8e2c2f6d7228938591c523a80d8c3c85aeb0132b05a53890edda3b8347b77e0", "kind": "drawing", "alt": "Three pictures of a chain that lies on a violet body with a hollow. In chymotrypsin the hollow is wide, and the ring of phenylalanine stands in it. In trypsin it is long, with a minus sign at the bottom, and the side chain of lysine with NH3 plus reaches down to it. In elastase the hollow is shallow and takes one methyl group. A dashed brown line marks the cut at the same place in all three."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-pocket-chooses", "source": "figs/O2/o2-14-pocket-chooses.py", "function": "pockets", "labels": ["fig:ser-pocket"], "sha256": "9ac48ddf2e8092db389d1cc7e9b6b497648f66e1f40afd62fae7e2676b27429a", "kind": "drawing", "alt": "Three pictures of a chain that lies on a violet body with a hollow. In chymotrypsin the hollow is wide, and the ring of phenylalanine stands in it. In trypsin it is long, with a minus sign at the bottom, and the side chain of lysine with NH3 plus reaches down to it. In elastase the hollow is shallow and takes one methyl group. A dashed brown line marks the cut at the same place in all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

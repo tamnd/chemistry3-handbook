@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o2-14-triad-turn from figs/O2/o2-14-triad-turn.py, function turned; fig:ser-triad-turn -->
-<metadata id="m3-figure">{"name": "o2-14-triad-turn", "source": "figs/O2/o2-14-triad-turn.py", "function": "turned", "labels": ["fig:ser-triad-turn"], "sha256": "c7ad96fff07475c3f5de4fb3a8d96d9307ffdebfa19b86e53243535ae2faa06f", "kind": "molecule-3d", "alt": "Balls and sticks at the places of a crystal. Above, the front view: the oxygen atom of serine, the flat ring of histidine and one oxygen atom of aspartate stand in one line, with two dashed lines of 282 and 261 pm between them. Below, the same three from the edge of the ring, which looks like a stick now."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-triad-turn", "source": "figs/O2/o2-14-triad-turn.py", "function": "turned", "labels": ["fig:ser-triad-turn"], "sha256": "049c64dab05a28cbb00597ea812b8389479204766373bc7a10d013848fb8b98e", "kind": "molecule-3d", "alt": "Balls and sticks at the places of a crystal. Above, the front view: the oxygen atom of serine, the flat ring of histidine and one oxygen atom of aspartate stand in one line, with two dashed lines of 282 and 261 pm between them. Below, the same three from the edge of the ring, which looks like a stick now."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

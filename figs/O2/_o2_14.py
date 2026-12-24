@@ -94,7 +94,7 @@ def shape(c, name, x, y, **kw):
     return molecules.skeletal(c, mol, at=(x - (b[0] + b[2]) / 2, y - (b[1] + b[3]) / 2), **kw)
 
 
-def _general(c, mol, index, xy, at, names, colours, pairs, arrows, bond, letters, h, ink):
+def _general(c, mol, index, xy, at, names, colours, pairs, arrows, bond, letters, h, ink, own=None):
     c.fixed = 1.0
     mol.xy = [xy[a.map] for a in mol.atoms]
     d = molecules.Drawn(mol, [np.asarray(at, float) + bond * np.asarray(p, float) for p in mol.xy])
@@ -125,6 +125,11 @@ def _general(c, mol, index, xy, at, names, colours, pairs, arrows, bond, letters
     molecules._electrons(c, d, dotted, toward, ink)
     drawn = []
     for s, e in arrows:
+        if own and (tuple(s), tuple(e)) in own:                # the four points of a curve, for an arrow with its own way
+            pts = molecules._bezier(*(np.asarray(p, float) for p in own[tuple(s), tuple(e)](lambda n: d.at[index[n]])))
+            molecules._tipped(c, pts, "accent")
+            drawn.append(pts)
+            continue
         molecules.push(c, d, mech.Arrow(tuple(s), tuple(e)), index, others=drawn)
     return d
 
@@ -145,12 +150,13 @@ def general(c, smiles, xy, x, y, names=None, colours=None, pairs=(), arrows=(), 
 
 
 def frame(c, record, k, x, y, anchor=6, arrows=True, **kw):
-    """The state k of a mechanism, drawn with letters for general groups. The atom anchor has its place at (x, y)."""
+    """The state k of a mechanism, drawn with letters for general groups. The atom anchor has its place at (x, y). own is a map from the two ends of an arrow to
+    a function that gives the four points of its curve."""
     s = record.states[k - 1]
     xy = {n: s.mol.xy[i] for n, i in s.index.items()}
     p = (x - kw["bond"] * xy[anchor][0], y - kw["bond"] * xy[anchor][1])
     say = [kw.get("names") or {}, kw.get("colours") or {}, kw.get("pairs") or (), [(a.start, a.end) for a in s.arrows] if arrows else (), kw["bond"],
-           kw.get("letters") or (), kw.get("h") or {}, kw.get("ink")]
+           kw.get("letters") or (), kw.get("h") or {}, kw.get("ink"), kw.get("own")]
     d = _general(c, s.mol, s.index, xy, p, *say)
     return d, lambda n: d.at[s.index[n]]
 

@@ -8,7 +8,7 @@ title: Order from Pieces
 
 You have a chain, and you cannot read it. You can only cut it, spread out the pieces, and read each piece, because the pieces are short. When you cut, you lose the order. How can you get it back?
 
-One knife is not enough. Two knives are, if they cut at different places. Then a piece from the second cut lies over a gap of the first one, like a brick over the joint below it.
+One knife is not enough. Two knives often are, if they cut at different places. Then a piece from the second cut lies over a gap of the first one, like a brick over the joint below it.
 
 Each unit has a letter here, for short. The letters that you need for the knives are these.
 

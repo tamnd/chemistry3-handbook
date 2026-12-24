@@ -36,7 +36,7 @@ The chain of the bean lies down in the pocket, with one of its links beside the 
 The four acts. The acyl half of the chain has a teal carbon atom. Blue is the partner that comes in, brown the group that goes. The ring of histidine takes a proton in acts 1 and 3 and gives it back in acts 2 and 4.
 :::
 
-*Act 1: A.* The oxygen atom of serine comes in at the C=O, and its proton goes to the ring. The second pair of the C=O swings up to its oxygen atom. The middle stands: four single bonds at one carbon atom, just as in Chapter 5. The acyl group is held by two, the old nitrogen atom and the new oxygen atom.
+*Act 1: A.* The oxygen atom of serine comes in at the C=O, and its proton goes to the ring. The pair of the O-H bond becomes the new bond to carbon, and the two lone pairs stay where they are. The second pair of the C=O swings up to its oxygen atom. The middle stands: four single bonds at one carbon atom, just as in Chapter 5. The acyl group is held by two, the old nitrogen atom and the new oxygen atom.
 
 *Act 2: L.* The pair at the oxygen atom comes back, and somebody has to go. It is the nitrogen atom, and here the ring helps a second time. A nitrogen atom that has to take a whole pair with it is a leaving group of the worst kind, 35 on your list. But the ring gives a proton to the nitrogen atom while it goes, so it leaves as a plain amine. The second half of the chain floats away with a new N end. The first half now hangs on serine. What kind of bond is that? A C=O with an oxygen atom beside it: an *ester*. This stage is called the *acyl enzyme*.
 
@@ -82,7 +82,7 @@ How much is it worth? Here you can compute, with the clock of Volume O1.
 *Judge.* Centuries became seconds, and the hill has lost less than a half of its height. This is what "exponential" means. The two numbers come from different links and different enzymes, so take the seconds as an order of size and not as a measurement. For chymotrypsin and our bean we found no number.
 :::
 
-@fig:ser-moment shows the two roads. Valley and valley are at the same height with and without the enzyme. A catalyst does not change where the end is (@def:cat-catalyst). Water and amide go downhill anyway, by 8 to 16 kJ/mol, and the enzyme only opens the road.
+@fig:ser-moment shows the two roads. Valley and valley are at the same height with and without the enzyme. A catalyst does not change where the end is (@def:cat-catalyst). Water and amide go downhill anyway, by 8 to 16 kJ/mol [@wikipediapeptide2026], and the enzyme only opens the road.
 
 ::: figure fig:ser-moment {fig=o2-14-centuries-to-a-moment width=1}
 One hill, or four low ones. The high pass is computed from a half-life of 500 years, and the band shows how high the highest pass with an enzyme can be if it is $10^9$ to $10^{10}$ times faster. The small hills inside the band are drawn to show the four acts, and their single heights are not measured.

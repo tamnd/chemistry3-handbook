@@ -22,7 +22,7 @@ Three amides. On the left an open one, flat and patient. In the middle a plain b
 
 Look at @fig:ser-four with two questions.
 
-*What do the angles say?* The carbon atom of a C=O would like 120° between its neighbours. In a ring of four it gets about 90°. A ring of four carbon atoms holds about 109 kJ/mol of strain (@def:trn-ring-strain), and a ring with one nitrogen atom is not much better off. When a partner comes in at the C=O, the carbon atom goes from three neighbours to four, and four neighbours are content with a smaller angle. So a part of the strain is let go in move A. In move L the ring opens, and the rest is gone.
+*What do the angles say?* The carbon atom of a C=O has its lowest energy with about 120° between its neighbours. In a ring of four it gets about 90°. A ring of four carbon atoms holds about 109 kJ/mol of strain (@def:trn-ring-strain), and a ring with one nitrogen atom is not much better off. When a partner comes in at the C=O, the carbon atom goes from three neighbours to four, and with four neighbours the angle of lowest energy is smaller. So a part of the strain is let go in move A. In move L the ring opens, and the rest is gone.
 
 *Where is the pair of the nitrogen atom?* In an open amide the nitrogen atom is flat and lends its pair to the C=O. In penicillin the four-ring shares its nitrogen atom with a ring of five, like two pages of a half-open book. The nitrogen atom stands above the plane of its three neighbours, and its pair points away. It cannot lend much. You can see it in the length of the bond. In ethanamide the bond between C=O and nitrogen has 132.5 pm [@wikipediaamide2026], and in the ring of penicillin it has 140.6 pm [@wikipediapenam2026]. It is nearly a single bond.
 

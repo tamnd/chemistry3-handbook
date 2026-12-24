@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-14-three-views-peptide from figs/O2/o2-14-three-views-peptide.py, function three; fig:ser-three-views -->
-<metadata id="m3-figure">{"name": "o2-14-three-views-peptide", "source": "figs/O2/o2-14-three-views-peptide.py", "function": "three", "labels": ["fig:ser-three-views"], "sha256": "4da9edc7a04ff8264a623a3ec323f36465bbeaf4bfa0c2790efd1d29472c57cd", "kind": "three-views", "alt": "Three fields from left to right. Left: a twisted thread of wool with a few loose hairs. Middle: six long wavy lines side by side, the chains. Right: a short piece of one chain as a chemist draws it, four units in a zigzag of N, C and C, with C=O groups and side chains R to both sides, and dots at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-three-views-peptide", "source": "figs/O2/o2-14-three-views-peptide.py", "function": "three", "labels": ["fig:ser-three-views"], "sha256": "02a1c625e854d7e30739daa8ef4d98a10bc3dd940a168f6238afe096af29d78d", "kind": "three-views", "alt": "Three fields from left to right. Left: a twisted thread of wool with a few loose hairs. Middle: six long wavy lines side by side, the chains. Right: a short piece of one chain as a chemist draws it, four units in a zigzag of N, C and C, with C=O groups and side chains R to both sides, and dots at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

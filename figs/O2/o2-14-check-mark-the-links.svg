@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="167.12pt" viewBox="0 0 386.72 167.12">
 <!-- figure o2-14-check-mark-the-links from figs/O2/o2-14-check-mark-the-links.py, function chain_of_three; fig:ser-check-links -->
-<metadata id="m3-figure">{"name": "o2-14-check-mark-the-links", "source": "figs/O2/o2-14-check-mark-the-links.py", "function": "chain_of_three", "labels": ["fig:ser-check-links"], "sha256": "bde706feb10ee12c90bd0eedb2d9c713e7e33bbcf8d975e97daa23d7f2222777", "kind": "structure", "alt": "The skeletal formula of a chain of three units, valine, serine and alanine, at pH 7. From left to right: an NH3 group with a plus, a carbon atom with a side chain that forks, a C=O group, an N-H group, a carbon atom with a CH2OH side chain, a C=O group, an N-H group, a carbon atom with a CH3 side chain, and an acid group with a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-check-mark-the-links", "source": "figs/O2/o2-14-check-mark-the-links.py", "function": "chain_of_three", "labels": ["fig:ser-check-links"], "sha256": "c956eaa579c0e7553e5b8ce152762880313c4c8a81662c10798d0260608d1b9d", "kind": "structure", "alt": "The skeletal formula of a chain of three units, valine, serine and alanine, at pH 7. From left to right: an NH3 group with a plus, a carbon atom with a side chain that forks, a C=O group, an N-H group, a carbon atom with a CH2OH side chain, a C=O group, an N-H group, a carbon atom with a CH3 side chain, and an acid group with a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

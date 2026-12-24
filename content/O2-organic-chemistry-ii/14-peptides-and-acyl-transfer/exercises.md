@@ -77,7 +77,7 @@ In the back of a cupboard stands a bottle of aspirin tablets, ten years old. It 
 **Why not?** To get Gly-Ala, a learner wants to mix glycine and alanine in water and to wait.
 
 - *(a)* In which form are the two amino acids at pH 7? Which group has a free pair, and which C=O has a good leaving group?
-- *(b)* Water that opens a peptide bond sets free 8 to 16 kJ/mol. What does this say about the end of the waiting?
+- *(b)* Water that opens a peptide bond sets free 8 to 16 kJ/mol [@wikipediapeptide2026]. What does this say about the end of the waiting?
 - *(c)* Now suppose that he makes the acid end of alanine ready with X and forgets both coats. Which pairs can form? Is Gly-Ala one of them?
 - *(d)* Which unit needs X, and which ends need a coat? Make a correct plan with coat A, coat B and X.
 :::

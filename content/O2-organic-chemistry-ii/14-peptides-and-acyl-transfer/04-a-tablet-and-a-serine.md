@@ -23,7 +23,7 @@ Pain and fever have messengers in the body, small molecules with the name *prost
 An aspirin molecule goes into the channel, and there the acetyl group finds the OH group of the serine. Act 1: A. Act 2: L. Salicylic acid leaves, and the acetyl group now hangs on serine 530 by an ester (@fig:ser-530).
 
 ::: figure fig:ser-530 {fig=o2-14-serine-530 width=1}
-Serine 530 with its acetyl group, at the true places of the atoms from the file 5F19. The small drawing on the right shows the idea: a channel with a cork in it.
+Serine 530 with its acetyl group, at the true places of the atoms from the file 5F19, the kind COX-2. The small drawing on the right shows the idea: a channel with a cork in it.
 :::
 
 That something of this kind happens was found in 1975. Aspirin with a mark in its acetyl group was given to the enzyme, and the mark stayed on *one* protein. In a quarter of an hour half of the enzyme had it [@roth1975]. Forty years later one could see the group itself in a crystal. It stands in the channel, and it blocks the groove where the oily chain of the fatty acid should lie [@lucido2016]. The kind called COX-1 stops completely. COX-2 can still do something, but it makes another product.

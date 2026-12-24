@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-14-one-link-two-ends from figs/O2/o2-14-one-link-two-ends.py, function ends; fig:ser-one-link -->
-<metadata id="m3-figure">{"name": "o2-14-one-link-two-ends", "source": "figs/O2/o2-14-one-link-two-ends.py", "function": "ends", "labels": ["fig:ser-one-link"], "sha256": "c0d22e19e221df7b34edf6b84b2e7d19cbc47f22493f6843db58c3efe9a08b84", "kind": "structure", "alt": "The chain glycine, alanine, serine as a zigzag. At the left end stands NH3 with a plus, at the right end O with a minus. A band marks each of the two bonds between a C=O group and a nitrogen atom. Under the chain three brackets name the units Gly, Ala and Ser. The left end has the name N end and the right end the name C end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-one-link-two-ends", "source": "figs/O2/o2-14-one-link-two-ends.py", "function": "ends", "labels": ["fig:ser-one-link"], "sha256": "f3a81fee1537ef2b5ff2073ad50499bee41c14776deb51756fa31be5f6ddee72", "kind": "structure", "alt": "The chain glycine, alanine, serine as a zigzag. At the left end stands NH3 with a plus, at the right end O with a minus. A band marks each of the two bonds between a C=O group and a nitrogen atom. Under the chain three brackets name the units Gly, Ala and Ser. The left end has the name N end and the right end the name C end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

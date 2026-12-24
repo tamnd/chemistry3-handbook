@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-14-lactamase-answers from figs/O2/o2-14-lactamase-answers.py, function answers; fig:ser-lactamase -->
-<metadata id="m3-figure">{"name": "o2-14-lactamase-answers", "source": "figs/O2/o2-14-lactamase-answers.py", "function": "answers", "labels": ["fig:ser-lactamase"], "sha256": "beb93b63bc11bd48983781a8f73b4d9a4a982b1c3e8e1d3ee5fece3b157c511f", "kind": "mechanism", "alt": "Two rows. Above, the enzyme of the wall: penicillin comes to the serine, and after A and L its acyl group hangs on the serine and stays. Below, a lactamase: the same two states, but a second side chain of the enzyme holds a water molecule beside the ester. After A and L again the serine is free, and a penicillin with an open ring and an acid group leaves."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-lactamase-answers", "source": "figs/O2/o2-14-lactamase-answers.py", "function": "answers", "labels": ["fig:ser-lactamase"], "sha256": "e56867529ce74f9a4b059e4bf23c0b7f0eb2520a03537496bfdf98d9a3f06144", "kind": "mechanism", "alt": "Two rows. Above, the enzyme of the wall: penicillin comes to the serine, and after A and L its acyl group hangs on the serine and stays. Below, a lactamase: the same two states, but a second side chain of the enzyme holds a water molecule beside the ester. After A and L again the serine is free, and a penicillin with an open ring and an acid group leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-14-problem-find-the-order from figs/O2/o2-14-problem-find-the-order.py, function witnesses; fig:ser-problem-order -->
-<metadata id="m3-figure">{"name": "o2-14-problem-find-the-order", "source": "figs/O2/o2-14-problem-find-the-order.py", "function": "witnesses", "labels": ["fig:ser-problem-order"], "sha256": "8d55e9d2f4a889719539e02c8ec129a393bd808019f8cb0be0e2cf77f8aab0fb", "kind": "drawing", "alt": "Four fields. Pieces: S G, G F, F V and G A, each as two linked circles. The count: two of G, one each of S, A, F and V. The mark: a yellow flag on a circle S at the left end of a chain of open circles. The knife: a chain with a circle F, cut behind it, and two pieces of five units and one unit."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-problem-find-the-order", "source": "figs/O2/o2-14-problem-find-the-order.py", "function": "witnesses", "labels": ["fig:ser-problem-order"], "sha256": "5786fe891b638d096fafe9335b830c2c03de88fb650e92619bb9ab7d6c097b15", "kind": "drawing", "alt": "Four fields. Pieces: S G, G F, F V and G A, each as two linked circles. The count: two of G, one each of S, A, F and V. The mark: a yellow flag on a circle S at the left end of a chain of open circles. The knife: a chain with a circle F, cut behind it, and two pieces of five units and one unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
