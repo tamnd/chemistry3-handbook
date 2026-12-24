@@ -92,7 +92,7 @@ $$ \ln\frac{Z}{V^N} = \frac{N^2v_\mathrm{x}}{2V}. $$ {#eq:vir-ln-z}
 :::
 
 ::: figure fig:vir-pairs-only {fig=p6-10-pairs-only width=1}
-A thin gas and a dense one, simulated. A line joins two atoms that are nearer than 1.7 diameters. In the thin gas there are only pairs. In the dense gas each atom belongs to several of them.
+A thin gas and a dense one, simulated. A line joins two atoms that are nearer than 1.7 diameters. In the thin gas there are only pairs. In the dense gas most atoms belong to several of them.
 :::
 
 ::: check chk:vir-bonus

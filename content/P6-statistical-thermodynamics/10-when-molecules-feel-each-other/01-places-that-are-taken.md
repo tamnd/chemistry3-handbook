@@ -76,7 +76,7 @@ and this is 36.5 cm³/mol.
 
 So here is the answer to the question before this section. *Hard balls are harder to press than an ideal gas, at every temperature.* No energy came into the count. Every way with an overlap is simply gone, whether it is cold or hot.
 
-@fig:vir-throw shows the same count with chance. Balls are thrown at random places into a flat box. With 2 balls, 96 of 100 throws have no overlap. With 8 balls it is one throw in four. With 20 balls it is about one in a thousand. Each new ball takes away a larger share of the ways than the one before it.
+@fig:vir-throw shows the same count with chance. Balls are thrown at random places into a flat box. With 2 balls, 96 of 100 throws have no overlap. With 8 balls it is one throw in four. With 20 balls it is about three throws in a hundred thousand, from two million throws of a program. (The figure makes only 1000 throws for each number of balls. If you see a good one with 20 balls, it is luck.) Each new ball takes away a larger share of the ways than the one before it.
 
 ::: figure fig:vir-throw {fig=p6-10-throw-balls-into-a-box width=1 interactive=throw-balls-into-a-box}
 Balls at random places, simulated. Two that overlap are marked, and such a throw does not count as a way. In the moving figure you choose the number of balls and throw again.

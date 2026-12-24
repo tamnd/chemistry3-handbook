@@ -53,7 +53,7 @@ title: Solutions
 ::: solution exr:vir-colour-the-sign
 *(b)* Gas A is negative, because its hill wins. Gas B is zero. Gas C is positive.
 
-*(c)* The bottle with gas A. Its molecules need less room than the gas law says, so more of them fit in at 1 bar. In the drawing some molecules of A stand in pairs. Those of C do not, and there are a few less of them.
+*(c)* The bottle with gas A. Its molecules need less room than the gas law says, so more of them fit in at 1 bar. In the drawing some molecules of A stand in pairs. Those of C do not, and there are a few fewer of them.
 
 *(d)* It has both a size and a pull. The two cancel in this one sum, at this one temperature.
 :::

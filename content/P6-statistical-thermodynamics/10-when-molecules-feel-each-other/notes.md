@@ -45,4 +45,4 @@ P3 Chapter 8 has the gas from the outside: throttles, fugacity and mixtures. P1 
 2. A model fits all points. Which two questions do you ask before you believe its numbers?
 3. Where in your day do two large things nearly cancel, so that a small one decides?
 
-And one thing to do. Take a bag of coins and draw a ring around one of them, where the centre of a second coin cannot come. How many coins would fill the ring, by area? For balls it is eight. For coins it is not.
+And one thing to do. Take a bag of coins, keep them away from small children because a coin can choke them, and draw a ring around one of them, where the centre of a second coin cannot come. How many coins would fill the ring, by area? For balls it is eight. For coins it is not.

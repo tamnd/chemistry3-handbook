@@ -79,7 +79,7 @@ The deepest valley is half as deep again as the flattest, and still each of the 
 The three valleys of the example, and what they give for the nine points. From the right side nobody would guess how different the left side is.
 :::
 
-So what may you believe? The size, to about 3 %. The depth, only together with the width. That the wall is steep and the pull reaches less than two diameters: yes. *The shape of the valley: no.* A curve $B(T)$ is one number for each temperature, and in each of them the whole valley is added up.
+So what may you believe? The size, to about 3 % among wells with straight walls. (The smooth curve has another wall, and its number is 0.349 nm.) The depth, only together with the width. That the wall is steep and most of the pull comes from less than two diameters: yes. *The shape of the valley: no.* A curve $B(T)$ is one number for each temperature, and in each of them the whole valley is added up.
 
 The shape comes from other work. Two beams of atoms cross in a vacuum, and a detector counts how many are turned by which angle (@fig:vir-beam). Atoms that pass at different distances are turned by different angles, so the angles tell the shape. A computer can also compute the energy of two atoms from their electrons. For argon this gives a lowest point at 0.376 nm and a depth of 1.19 kJ/mol, which is 143 K times $R$ [@patkowski2010]. (We read the summary of this paper.) Our smooth fit has 0.391 nm and 118 K. It misses the distance by 4 % and the depth by 17 %, though it gives back the gas so well. *A good fit is no proof of the numbers in it.*
 
