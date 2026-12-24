@@ -13,7 +13,7 @@ Opposed spins change their sign, so the turning must keep it. $J = 3$ is forbidd
 :::
 
 ::: answer chk:oph-read-kind
-Look at 150 K. The highest curve, with 1.4 $R$, is the nearly pure para gas. The lowest one, with 0.54 $R$, is normal hydrogen. The one in the middle was half para. All three come together above 300 K, so a warm measurement could not tell them apart.
+Look at 150 K. The highest curve, with 1.4 $R$, is the nearly pure para gas. The lowest one, with 0.54 $R$, is normal hydrogen. The one in the middle was half para. Above 300 K all three come close together, so a warm measurement could not tell them apart.
 :::
 
 ::: answer chk:oph-warm-storage
@@ -109,7 +109,7 @@ In the warm three of four molecules should be ortho. So para goes *up* to ortho,
 
 *(c)* $1391/(8.314\times77.36) = 2.163$, and $0.504\times0.496\times2.163^2 = 1.170$. The first two parts give $0.504\times0.288 + 0.496\times0.005 = 0.148$. The sum is 1.317, as in the table.
 
-*(d)* No. It is a square times two positive numbers. The heat of a gas that follows is never less than the heat of the *same* mixture when it stays. Below 110 K the third part is most of the heat.
+*(d)* No. It is a square times two positive numbers. The heat of a gas that follows is never less than the heat of the *same* mixture when it stays. Below 110 K the third part is most of the heat. The two curves of @fig:oph-fast-or-slow belong to *different* mixtures, for the gas that stays keeps its one quarter of para. Even so, by our sums from 20 to 600 K, the curve that follows never goes below the other one.
 :::
 
 ::: solution exr:oph-table-twelve

@@ -10,6 +10,6 @@ year: 1948
 doi: 10.6028/jres.041.037
 accessed: 2026-12-24
 open: true
-note: "Research Paper RP1932. Read in the scan: Table 4 with the computed heats of para, ortho and normal hydrogen, Table 12 with the share of para at rest in hydrogen and deuterium, Figure 3 with measured heats of many laboratories, the energy of the first level (339 cal/mol), the heat of boiling and the speed of the change in the liquid, 0.0114 for each hour. The other parts of the paper were not read."
+note: "Research Paper RP1932. Read in the scan: Table 4 with the computed heats of para, ortho and normal hydrogen, Table 5 with the heat of HD at 50 K, Table 12 with the share of para at rest in hydrogen and deuterium, Figure 3 with measured heats of many laboratories, the energy of the first level (339 cal/mol), the heat of boiling and the speed of the change in the liquid, 0.0114 for each hour. The other parts of the paper were not read."
 uses:
   P6/06: "The measured heats of cold hydrogen, the shares of para after a long rest, the heat of boiling, and the speed of the change in the liquid."

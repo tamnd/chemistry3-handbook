@@ -30,7 +30,7 @@ Deuterium has $\theta_\mathrm{r} = \qty{43.03}{K}$. At 25 °C both sums are 3.63
 
 In deuterium only one third of the molecules sits on the wrong ladder, and the step is half as high. The change sets free 224 J for each mole at 20 K. This is a fifth of the heat in hydrogen.
 
-HD has two *different* nuclei. An exchange is no symmetry there, and the sign has nothing to say. HD has one kind of molecule and all levels, and its heat has the hump that hydrogen should have had. The table of 1948 gives 1.10 $R$ at 50 K [@woolley1948], as our sum does.
+HD has two *different* nuclei. An exchange is no symmetry there, and the sign has nothing to say. HD has one kind of molecule and all levels, and its heat has the hump that hydrogen should have had. Table 5 of the paper of 1948 gives 1.10 $R$ at 50 K [@woolley1948], as our sum does.
 
 ## Why nobody notices {#sec:oph-nobody-notices}
 
@@ -40,7 +40,7 @@ HD has two *different* nuclei. An exchange is no symmetry there, and the sign ha
 Six molecules: the spins of the equal nuclei, the weights, and what a thermometer and light see of them. The three isotopes in the last lines are the common ones.
 :::
 
-Because of $\theta_\mathrm{r}$. For nitrogen it is 2.86 K, and nitrogen is a gas only above 77 K. At 77 K the even and the odd sum are both 13.68. The two kinds take the same heat, one $R$, and their shares never change. Two gases that agree in each number are one gas for a thermometer. You would have to go below 10 K to see a difference, and there is no gas left. Hydrogen is the exception, because its two atoms are so light.
+Because of $\theta_\mathrm{r}$. For nitrogen it is 2.86 K, and nitrogen is a gas only above 77 K. At 77 K the even and the odd sum are both 13.68. The two kinds take the same heat, one $R$, and their shares never change. Two gases that agree in each number are one gas for a thermometer. You would have to go below 15 K to see a difference, and there is no gas left. Hydrogen is the exception, because its two atoms are so light.
 
 But *light* sees each level by itself, and it needs no cold. In the spectrum of nitrogen the lines of even $J$ are twice as strong as their neighbours. With the heavier $\ce{^{15}N}$ the spin is one half, and the strengths change to one and three. And common oxygen has the spin zero. Then $I/(I+1)$ is nothing, and *every second line is missing* [@wikipediarotspec2026]. In @fig:oph-lines you see all three.
 
@@ -51,10 +51,12 @@ How the molecules are spread over the levels at 298 K, as computed: $\ce{^{14}N2
 In oxygen the odd levels are left and not the even ones. This is an exception to the rule of the plain cases. The two unpaired electrons of oxygen (@sec:stp-oxygen-spin) give a part that changes its sign, and so the turning has to change it, too.
 
 ::: figure fig:oph-hot {fig=p6-06-hot-limit-is-the-two width=1}
-The even sum, the odd sum, and the mean with the weights one to three, against $T/\theta_\mathrm{r}$. Above $T = 3\,\theta_\mathrm{r}$ all three run beside $T/(2\,\theta_\mathrm{r})$.
+The even sum, the odd sum, and the mean with the weights one to three, against $T/\theta_\mathrm{r}$. Above $T = 3\,\theta_\mathrm{r}$ all three run beside $T/(2\,\theta_\mathrm{r})$. The heats need more: about $5\,\theta_\mathrm{r}$.
 :::
 
-@fig:oph-hot shows the bridge to Chapter 5 for all of them. From $3\,\theta_\mathrm{r}$ on you need no weights. You divide by two, and you are done. Hydrogen reaches this at 256 K. So in a warm room even hydrogen is a gas like the others.
+@fig:oph-hot shows the bridge to Chapter 5 for all of them. From $3\,\theta_\mathrm{r}$ on the two sums differ by one percent or less. For a sum or a share you need no weights then. You divide by two, and you are done. Hydrogen reaches this at 256 K.
+
+The *heat* takes longer, because it is made of slopes, and slopes show small differences. At $3\,\theta_\mathrm{r}$ para still takes 1.19 $R$ and ortho 0.81 $R$. The mixture takes 0.91 $R$, and "divide by two" says 1.00 $R$. At $5\,\theta_\mathrm{r}$ the two kinds differ by 0.01 $R$ only. For hydrogen this is 427 K. So in a warm room hydrogen has the shares of the hot limit, but its heat is still 0.96 $R$.
 
 ## Water, too {#sec:oph-water}
 

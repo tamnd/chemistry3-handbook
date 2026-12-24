@@ -2,7 +2,7 @@
 title: The Two Hydrogens
 ---
 
-Hydrogen gas becomes liquid at 20 K. Think of a perfect bottle, one that lets no heat in at all, and fill it with fresh liquid hydrogen. One day later 18 % of the liquid is gone. After ten days more than half is gone. Nothing leaks and nothing reacts. Yet the liquid boils, and boiling takes heat. Where does the heat come from?
+Hydrogen gas becomes liquid at 20 K. Think of a perfect bottle with an open neck, one that lets no heat in at all, and fill it with fresh liquid hydrogen. One day later 18 % of the liquid is gone. After ten days more than half is gone. Nothing leaks and nothing reacts. Yet the liquid boils, and boiling takes heat. Where does the heat come from?
 
 ::: figure fig:oph-opening {fig=p6-06-opening-bottle-that-boils width=1}
 A perfect bottle of liquid hydrogen on five days. The levels are computed for one mole of fresh liquid and no heat from outside. The speed behind them was measured [@woolley1948].

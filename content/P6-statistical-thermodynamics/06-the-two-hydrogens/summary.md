@@ -14,7 +14,7 @@ From the signs of the spins to the heat: which turns go with which spins, how ma
 - *One to three.* Warm hydrogen is one quarter para. After a long rest at 20 K it is 99.8 % para (@law:oph-equilibrium-share).
 - *Mix the heats.* For a gas that stays as it is, compute each kind by itself and take the mean of the heats (@law:oph-frozen-mixture). One sum for both gives a hump that nobody measured (@sec:oph-follow).
 - *Slow heat.* The step from ortho to para is 1.42 kJ/mol. Fresh liquid hydrogen sets 1.06 kJ free for each mole, more than it needs to boil (@sec:oph-one-step).
-- *Other nuclei.* Two equal nuclei with the spin $I$ have the weights $(I+1)$ to $I$ (@law:oph-any-spin). Above $3\,\theta_\mathrm{r}$ no thermometer sees them, and the symmetry number is all that is left (@law:oph-hot).
+- *Other nuclei.* Two equal nuclei with the spin $I$ have the weights $(I+1)$ to $I$ (@law:oph-any-spin). From $3\,\theta_\mathrm{r}$ on the sums need only the symmetry number (@law:oph-hot). From about $5\,\theta_\mathrm{r}$ on no thermometer sees the two kinds.
 
 ## The formulas and their limits
 

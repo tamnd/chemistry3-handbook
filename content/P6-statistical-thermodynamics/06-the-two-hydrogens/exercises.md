@@ -186,7 +186,7 @@ No bottle is perfect. A good one lets in so much heat that 1 % of the liquid boi
 :::
 
 ::: exercise exr:oph-lines-of-nitrogen {level=3 kind=data}
-The spin of a nucleus from the strength of lines. Here are shares of the molecules of $\ce{^{14}N2}$ on six levels at 298 K, as computed from the spectrum with the weights that nature has. For nitrogen $\theta_\mathrm{r} = 2.863$ K.
+The spin of a nucleus from the strength of lines. Here are shares of the molecules of $\ce{^{14}N2}$ on six levels at 298.15 K, as computed from the spectrum with the weights that nature has. For nitrogen $\theta_\mathrm{r} = 2.863$ K.
 
 | $J$ | 4 | 5 | 6 | 7 | 8 | 9 |
 | ------------ | ----: | ----: | ----: | ----: | ----: | ----: |

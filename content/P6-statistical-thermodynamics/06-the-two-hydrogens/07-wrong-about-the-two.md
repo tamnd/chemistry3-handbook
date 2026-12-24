@@ -23,7 +23,7 @@ No. Isotopes differ in the *number* of neutrons in the nucleus, and so in the ma
 ::: misconception mis:oph-magnets-cost (The spins cost energy)
 Ortho hydrogen has more energy than para hydrogen. So two magnets side by side must push each other?
 
-They do, but it is far too weak to matter here. The 1.4 kJ/mol are energy of the *turning*. Ortho molecules must have odd $J$, because the signs ask for it, and the lowest odd level lies one step up (@sec:oph-one-step). We found no study about this one either.
+They act on each other, but far too weakly to matter here. The 1.4 kJ/mol are energy of the *turning*. Ortho molecules must have odd $J$, because the signs ask for it, and the lowest odd level lies one step up (@sec:oph-one-step). We found no study about this one either.
 :::
 
 What do the three have in common? Each one looks for the difference in a *thing*: another atom, another mass, another force. But the difference is a sign.
