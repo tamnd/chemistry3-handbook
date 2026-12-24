@@ -1,0 +1,43 @@
+# O2, chapter 1. The reader chooses who comes to methyl acetate, or to what it became, and sees the arrows, the letter of the move and the first
+# product. The list has these four entries and no free choice. The still picture is figs/O2/o2-01-move-chooser.py.
+inputs:
+  - key: pick
+    label: {en: "1 hydroxide comes, 2 what it became, 3 methoxide comes, 4 its enolate comes", vi: "1 hydroxide đến, 2 thứ mà nó đã trở thành, 3 methoxide đến, 4 enolate của nó đến"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: arrows
+    label: {en: "Curved arrows", vi: "Số mũi tên cong"}
+    digits: 0
+  - key: before
+    label: {en: "Partners of the carbon atom of C=O before", vi: "Số láng giềng của nguyên tử carbon trong C=O lúc trước"}
+    digits: 0
+  - key: after
+    label: {en: "After", vi: "Lúc sau"}
+    digits: 0
+say:
+  add:
+    en: "Move A. The pair of hydroxide goes to the carbon atom, and the π pair goes to oxygen. Carbon has one partner more."
+    vi: "Động tác A. Cặp của hydroxide đi đến nguyên tử carbon, và cặp π đi sang oxygen. Carbon có thêm một láng giềng."
+  leave:
+    en: "Move L. A pair comes back from oxygen, C=O is there again, and methoxide goes with its pair."
+    vi: "Động tác L. Một cặp từ oxygen trở về, C=O lại có mặt, và methoxide ra đi cùng cặp của nó."
+  take:
+    en: "Move H. The base takes a proton beside C=O. The carbon atom of C=O keeps its three partners, and an enolate is left."
+    vi: "Động tác H. Base lấy một proton ở cạnh C=O. Nguyên tử carbon của C=O giữ nguyên ba láng giềng, và còn lại một enolate."
+  attack:
+    en: "Move E. The enolate gives a pair to the carbon atom of C=O of a second molecule. A new bond between two carbon atoms forms."
+    vi: "Động tác E. Enolate đưa một cặp cho nguyên tử carbon của C=O ở phân tử thứ hai. Một liên kết mới giữa hai nguyên tử carbon hình thành."
+# Counted by hand in the four drawings of Section 1.4: the curved arrows, and the atoms bonded to the carbon atom of C=O (of the second ester for
+# move E) in the first and in the second drawing.
+checks:
+  - in: {pick: 1}
+    out: {arrows: 2, before: 3, after: 4, say: add}
+  - in: {pick: 2}
+    out: {arrows: 2, before: 4, after: 3, say: leave}
+  - in: {pick: 3}
+    out: {arrows: 3, before: 3, after: 3, say: take}
+  - in: {pick: 4}
+    out: {arrows: 3, before: 3, after: 4, say: attack}

@@ -3,13 +3,13 @@
 # figs/I1/i1-06-out-of-the-fire.py.
 inputs:
   - key: metal
-    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesi đến bari"}
+    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesium đến barium"}
     min: 0
     max: 3
     step: 1
     start: 1
   - key: lg
-    label: {en: "Pressure of the gas, powers of ten in bar", vi: "Áp suất của khí, lũy thừa của mười, tính bằng bar"}
+    label: {en: "Pressure of the gas, powers of ten in bar", vi: "Áp suất của khí, luỹ thừa của mười, tính bằng bar"}
     min: -3
     max: 1
     step: 0.5
@@ -32,13 +32,13 @@ readout:
 say:
   stays:
     en: "ΔG is over zero. The stone keeps its gas."
-    vi: "ΔG lớn hơn không. Đá giữ khí của nó."
+    vi: "ΔG lớn hơn 0. Đá giữ khí của nó."
   goes:
     en: "ΔG is under zero. The gas can go out, and lime is left. How fast it goes is another question."
-    vi: "ΔG nhỏ hơn không. Khí có thể thoát ra và để lại vôi. Nhanh hay chậm là câu hỏi khác."
+    vi: "ΔG nhỏ hơn 0. Khí có thể thoát ra và để lại vôi. Nhanh hay chậm là câu hỏi khác."
   even:
     en: "ΔG is nearly zero. As much gas goes back into the stone as comes out."
-    vi: "ΔG gần bằng không. Khí thoát ra bao nhiêu thì quay lại đá bấy nhiêu."
+    vi: "ΔG gần bằng 0. Khí thoát ra bao nhiêu thì quay lại đá bấy nhiêu."
 # By hand: 178.3 / 0.1606 = 1110.2 K. A tenth of a bar adds 8.314 * 2.3026 = 19.14 to the entropy: 178.3 / 0.17974 = 992.0 K.
 checks:
   - in: {metal: 1, lg: 0, kelvin: 900}

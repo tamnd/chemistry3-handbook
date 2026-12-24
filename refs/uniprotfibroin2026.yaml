@@ -1,0 +1,11 @@
+key: uniprotfibroin2026
+type: web
+title: "P05790, fibroin heavy chain of the silkworm"
+publisher: UniProt
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P05790.txt
+accessed: 2026-12-24
+open: true
+note: "Entry version 103, 5263 letters. The data of UniProt have the licence CC BY 4.0."
+uses:
+  B1/03: "The first list of the opening: the parts of silk."

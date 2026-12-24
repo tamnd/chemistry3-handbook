@@ -1,0 +1,61 @@
+# F6, chapter 9. The forecast for the gap under aluminium. The volumes are weight divided by density: Al 27.4/2.6, In with 7.4,
+# Zn 65.2/7.1. The gap is half of the way in the column and a third of the way in the row. The still picture is
+# figs/F6/f6-09-volume-of-the-gap.py.
+inputs:
+  - key: in
+    label: {en: "Weight of indium", vi: "Trọng lượng của indium"}
+    min: 70
+    max: 120
+    step: 0.2
+    start: 75.6
+  - key: as
+    label: {en: "Volume of arsenic in cm³", vi: "Thể tích của arsenic, cm³"}
+    min: 12
+    max: 19
+    step: 0.1
+    start: 13.3
+readout:
+  - key: wcol
+    label: {en: "Weight from the column", vi: "Trọng lượng theo cột"}
+    digits: 1
+  - key: col
+    label: {en: "Density from the column", vi: "Khối lượng riêng theo cột"}
+    unit: "g/cm³"
+    digits: 2
+  - key: row
+    label: {en: "Density from the row", vi: "Khối lượng riêng theo hàng"}
+    unit: "g/cm³"
+    digits: 2
+  - key: both
+    label: {en: "Density from both", vi: "Khối lượng riêng theo cả hai đường"}
+    unit: "g/cm³"
+    digits: 2
+  - key: band
+    label: {en: "Width of the band", vi: "Bề rộng của dải số"}
+    unit: "g/cm³"
+    digits: 2
+say:
+  shout:
+    en: "The column gives a weight below zinc, 65.2, but the gap comes after zinc. One card is wrong. The two volumes may still meet nearly, and that proves nothing."
+    vi: "Cột cho một trọng lượng nhỏ hơn của kẽm, 65,2, nhưng chỗ trống lại đứng sau kẽm. Có một lá bài sai. Hai thể tích vẫn có thể gần gặp nhau, và điều đó không chứng minh gì."
+  antimony:
+    en: "About 18 is the volume of antimony, one place below arsenic. The row gives a lower density now."
+    vi: "Khoảng 18 là thể tích của antimony, ở dưới arsenic một chỗ. Bây giờ hàng cho khối lượng riêng nhỏ hơn."
+  mended:
+    en: "Indium is mended. Both together give nearly 5.9, and the two ways differ by about one gram in a cubic centimetre."
+    vi: "Indium đã được sửa. Cả hai cùng nhau cho gần 5,9, và hai đường lệch nhau khoảng một gam trong một xentimét khối."
+  other:
+    en: "Move the two sliders and watch the band. Which number moves the forecast more?"
+    vi: "Hãy kéo hai thanh trượt và nhìn dải số. Con số nào làm lời dự báo dời đi nhiều hơn?"
+# From a program in Python with fractions.
+checks:
+  - in: {in: 75.6, as: 13.3}
+    out: {wcol: 51.5, col: 4.962736652309, row: 6.4864119557, both: 5.731054724894, band: 1.523675303391, say: shout}
+  - in: {in: 113.4, as: 13.3}
+    out: {wcol: 70.4, col: 5.444115755627, row: 6.4864119557, both: 5.912542960803, band: 1.042296200073, say: mended}
+  - in: {in: 113.4, as: 18}
+    out: {wcol: 70.4, col: 5.444115755627, row: 5.648102246321, both: 5.542814210056, band: 0.2039864906937, say: antimony}
+  - in: {in: 120, as: 15}
+    out: {wcol: 73.7, col: 5.509316963245, row: 6.155930772478, both: 5.802862108634, band: 0.6466138092328, say: other}
+  - in: {in: 70, as: 12}
+    out: {wcol: 48.7, col: 4.870506289635, row: 6.764100185529, both: 5.823095966717, band: 1.893593895894, say: shout}

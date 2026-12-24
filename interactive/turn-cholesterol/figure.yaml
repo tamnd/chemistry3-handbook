@@ -1,0 +1,47 @@
+# F5, chapter 11. Cholesterol in space without its hydrogens; the reader turns it and counts the rings. The places of the atoms
+# are those of structures/cholesterol.yaml, a calculated shape, turned as a whole so that the longest direction is level. The
+# still picture is figs/F5/f5-11-space.py (f5-11-turn-cholesterol). Nothing moves by itself.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -75
+readout:
+  - key: high
+    label: {en: "Height of the molecule in this view", vi: "Chiều cao của phân tử ở góc nhìn này"}
+    unit: "pm"
+    digits: 0
+  - key: rings
+    label: {en: "Bonds minus atoms plus 1", vi: "Số liên kết trừ số nguyên tử cộng 1"}
+    digits: 0
+say:
+  above:
+    en: "Almost from above. You can see four rings, side by side."
+    vi: "Nhìn gần như từ trên xuống. Thấy được bốn vòng nằm cạnh nhau."
+  side:
+    en: "From the side. The rings are a wavy band, and it is hard to count them. The two lists are the same."
+    vi: "Nhìn từ bên cạnh. Các vòng thành một dải gợn sóng và khó đếm. Hai danh sách thì vẫn thế."
+  between:
+    en: "Another view of the same two lists. 31 bonds minus 28 atoms plus 1 is 4."
+    vi: "Vẫn hai danh sách ấy, nhìn từ một góc khác. 31 liên kết trừ 28 nguyên tử cộng 1 bằng 4."
+# The heights were computed once more with a small Python program from the same places: the largest y after the turn minus the
+# smallest, from middle to middle of the atoms. The view is from above when the normal of the paper is at most 25 degrees from
+# the eye, and from the side when it is at least 65 degrees away; its cosine is cos(turn) cos(tilt).
+checks:
+  - in: {turn: 0, tilt: -75}
+    out: {high: 384.72358005893363, rings: 4, say: side}
+  - in: {turn: 0, tilt: 0}
+    out: {high: 430.6, rings: 4, say: above}
+  - in: {turn: 90, tilt: 0}
+    out: {high: 430.6, rings: 4, say: side}
+  - in: {turn: 40, tilt: -30}
+    out: {high: 683.6148050083059, rings: 4, say: between}

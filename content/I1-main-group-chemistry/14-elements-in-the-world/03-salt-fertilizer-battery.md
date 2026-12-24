@@ -59,7 +59,7 @@ Fertilizers also have to be stored with care. Ammonium nitrate is one of them, a
 High in the Andes lie flat white plains of salt, and under the crust stands brine with lithium in it. It is pumped into ponds, and the sun takes the water away. The lithium goes into batteries.
 
 How much lithium does a battery need? You can compute the least. Each lithium ion that goes from one side to the other takes one electron with it, and the electron works at about 3.7 V. One kilowatt-hour is $\qty{3.6e6}{J}$, so
-$$ n = \frac{3.6 \times 10^6}{3.7 \times 96485} = \qty{10.1}{mol}, \qquad m = 10.1 \times 6.94 = \qty{70}{g}. $$
+$$ n = \frac{\qty{3.6}{} \times 10^6}{\qty{3.7}{} \times 96485} = \qty{10.1}{mol}, \qquad m = \qty{10.1}{} \times \qty{6.94}{} = \qty{70}{g}. $$
 Real batteries need more, since some of the lithium stays where it is. A car with 50 kWh has at least 3.5 kg. This is a reason why the world dug 77,000 tonnes in 2019 and 240,000 tonnes in 2024 [@usgslithium2020; @usgslithium2025].
 
 ::: figure fig:cri-brine {fig=i1-14-brine-two-sides width=1}
@@ -84,7 +84,7 @@ But there is a limit, and it has nothing to do with lazy people.
 
 ::: example ex:cri-can (Why scrap cannot feed a growing use)
 A car lives 15 years. The scrap of today is the metal of 15 years ago. Suppose that the use of aluminium grows by 3 percent a year. Then the need of 15 years ago was smaller than that of today by the factor $1.03^{15} = 1.56$. So even if nobody loses a gram, scrap can give at most
-$$ \frac{1}{1.03^{15}} = 0.64 $$
+$$ \frac{1}{\qty{1.03}{}^{15}} = \qty{0.64}{} $$
 of what is needed now. The other 36 percent has to come from bauxite. For a house that stands 50 years the share is $1/1.03^{50} = 0.23$. For a can that comes back after ten weeks it is 99 percent.
 :::
 

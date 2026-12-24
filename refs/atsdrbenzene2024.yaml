@@ -1,0 +1,11 @@
+key: atsdrbenzene2024
+type: report
+title: "Toxicological Profile for Benzene"
+publisher: "ATSDR"
+year: 2024
+url: "https://www.atsdr.cdc.gov/toxprofiles/tp3.pdf"
+accessed: 2026-12-24
+open: true
+note: "ATSDR is the Agency for Toxic Substances and Disease Registry in Atlanta. Read in parts: the table of the physical and chemical properties. The edition of October 2024 is a draft for public comment."
+uses:
+  E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."

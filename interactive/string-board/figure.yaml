@@ -8,14 +8,14 @@ inputs:
     step: 1
     start: 1
   - key: threads
-    label: {en: "Threads on the board", vi: "Số sợi chỉ trên bảng"}
+    label: {en: "Threads on the board", vi: "Số sợi chỉ trên tấm bảng"}
     min: 0
     max: 5
     step: 1
     start: 1
 readout:
   - key: held
-    label: {en: "Joints with a thread", vi: "Số mối nối có chỉ giữ"}
+    label: {en: "Joints with a thread", vi: "Số mối nối có sợi chỉ"}
     digits: 0
   - key: loose
     label: {en: "Threads this order cannot explain", vi: "Số sợi chỉ mà thứ tự này không giải thích được"}
@@ -23,16 +23,16 @@ readout:
 say:
   start:
     en: "No thread yet. Both orders are on the list. Put in the first one."
-    vi: "Chưa có sợi chỉ nào. Cả hai thứ tự đều còn trong danh sách. Hãy căng sợi đầu tiên."
+    vi: "Chưa có sợi chỉ nào. Cả hai thứ tự đều còn trong danh sách. Hãy gắn sợi đầu tiên."
   some:
     en: "Joints with a thread: {held} of 3. This order explains all the threads so far."
-    vi: "Số mối nối có chỉ giữ: {held} trên 3. Đến giờ thứ tự này giải thích được mọi sợi chỉ."
+    vi: "Số mối nối có sợi chỉ: {held} trên 3. Đến giờ thứ tự này giải thích được mọi sợi chỉ."
   done:
     en: "All three joints have a thread, and no thread is left over. The other order is the one to strike out."
-    vi: "Cả ba mối nối đều có chỉ giữ và không sợi nào bị thừa. Thứ tự kia mới là thứ tự phải gạch bỏ."
+    vi: "Cả ba mối nối đều có sợi chỉ, và không thừa sợi nào. Thứ tự kia mới là thứ tự phải gạch bỏ."
   loose:
     en: "Threads that would need four bonds or more: {loose}. A joint without a thread stays a question mark."
-    vi: "Số sợi chỉ phải đi qua bốn liên kết trở lên: {loose}. Mối nối không có chỉ thì vẫn là dấu hỏi."
+    vi: "Số sợi chỉ phải đi qua bốn liên kết trở lên: {loose}. Mối nối không có sợi chỉ thì vẫn là một dấu hỏi."
 # The bonds were counted by hand in the two formulas.
 checks:
   - in: {order: 1, threads: 0}

@@ -1,0 +1,12 @@
+key: wikipediacinnamaldehyde2026
+type: web
+title: "Cinnamaldehyde"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cinnamaldehyde
+accessed: 2026-12-24
+open: true
+note: "The molecule that gives cinnamon its smell, with its history."
+uses:
+  O2/01: "The molecule in the oil of cinnamon, and its first isolation in 1834 by Dumas and Peligot."
+  O2/07: "One problem: the plant makes the molecule from an amino acid."

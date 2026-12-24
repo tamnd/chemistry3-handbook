@@ -2,7 +2,7 @@
 # questions that a reader has a year later. The still picture is figs/F2/f2-12-strike-do-not-erase.py.
 inputs:
   - key: way
-    label: {en: "Tool (0: one line, 1: eraser)", vi: "Cách sửa (0: gạch một nét, 1: tẩy)"}
+    label: {en: "Tool (0: one line, 1: eraser)", vi: "Cách sửa (0: gạch một đường, 1: tẩy)"}
     min: 0
     max: 1
     step: 1
@@ -21,16 +21,16 @@ readout:
 say:
   first:
     en: "The display shows 12.6 g. The page says 16.2 g."
-    vi: "Màn hình chỉ 12,6 g. Trang giấy ghi 16,2 g."
+    vi: "Màn hình ghi 12,6 g. Trang giấy ghi 16,2 g."
   s2:
     en: "One line goes through the wrong number. It can still be read."
-    vi: "Gạch một nét qua số sai. Vẫn còn đọc được số ấy."
+    vi: "Gạch một đường qua số sai. Vẫn còn đọc được số ấy."
   s3:
     en: "The new value stands beside it. A reader still asks why it was changed."
     vi: "Số mới nằm ngay bên cạnh. Người đọc vẫn hỏi vì sao lại sửa."
   s4:
     en: "Reason, date and initials. No question is left."
-    vi: "Lý do, ngày và chữ ký tắt. Không còn câu hỏi nào."
+    vi: "Lí do, ngày và chữ kí tắt. Không còn câu hỏi nào."
   e2:
     en: "The wrong number is gone, and nobody can tell now what it was."
     vi: "Số sai đã mất, và giờ không ai biết trước đó là số nào."
@@ -39,7 +39,7 @@ say:
     vi: "Số mới nằm trên một vết xám. Vết ấy cho biết đã có chuyện gì đó, nhưng không nói là chuyện gì."
   e4:
     en: "The page looks neat, and two questions stay open for ever."
-    vi: "Trang giấy trông gọn gàng, nhưng hai câu hỏi sẽ mãi bỏ ngỏ."
+    vi: "Trang giấy trông gọn gàng, nhưng hai câu hỏi sẽ mãi để ngỏ."
 checks:
   - in: {way: 0, step: 1}
     out: {open: 1, say: first}

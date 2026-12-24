@@ -1,0 +1,226 @@
+# P6 Statistical Thermodynamics (quantities/README.md)
+#
+# The letters of P3 and Q1 hold here too, but two of them change: q and Q are sums over states in P6 and never a heat or a reaction quotient. A heat is written T \Delta S, \Delta H or in words. Each sum over states is a pure number. The writer of a chapter adds its own rows.
+# p_n and n_n hold for each index that is a number, as p_0 and n_2. An index that is a letter, as p_J, needs its own row. \Delta E_0 is read from E_0, and q^\ddagger from q.
+# Still to add by the writers: the reduced mass \mu in Chapter 5 (it is the chemical potential elsewhere), and \sigma_\mathrm{p} as a length in Chapter 10. In Chapter 14 the sums are for one unit of volume, and the rate constant is k_\mathrm{r}, never k(T).
+
+- symbol: W
+  name: number of ways
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: n_i
+  name: number of molecules in level i
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: p_i
+  name: share of level i
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: \varepsilon
+  name: energy of a level of one molecule
+  dim: M L^2 T^-2
+  unit: J
+  home: P6
+- symbol: g
+  name: number of states with one energy
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: k
+  name: Boltzmann constant
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: P6
+- symbol: q
+  name: sum over the states of one molecule
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: Q
+  name: sum over the states of the whole sample
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: \Lambda
+  name: thermal wavelength
+  dim: L
+  unit: m
+  home: P6
+- symbol: \theta_\mathrm{r}
+  name: characteristic temperature of turning
+  dim: Θ
+  unit: K
+  home: P6
+- symbol: \theta_\mathrm{v}
+  name: characteristic temperature of shaking
+  dim: Θ
+  unit: K
+  home: P6
+- symbol: \theta_\mathrm{D}
+  name: characteristic temperature of Debye
+  dim: Θ
+  unit: K
+  home: P6
+- symbol: s
+  name: symmetry number
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: \tilde B
+  name: constant of rotation as a wave number
+  dim: L^-1
+  unit: 1/m
+  home: P6
+- symbol: \tilde\nu
+  name: wave number of a vibration
+  dim: L^-1
+  unit: 1/m
+  home: P6
+- symbol: J
+  name: number of the turn
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: v
+  name: number of the vibration
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: u
+  name: energy of a pair of molecules
+  dim: M L^2 T^-2
+  unit: J
+  home: P6
+- symbol: B
+  name: second virial coefficient
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P6
+- symbol: \rho
+  name: number of molecules in one unit of volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P6
+- symbol: \sigma
+  name: standard deviation of a count
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: \varepsilon_\mathrm{n}
+  name: price of a pair of neighbours
+  dim: M L^2 T^-2
+  unit: J
+  home: P6/13-neighbours-on-a-grid
+- symbol: m
+  name: mean mark of a grid
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: b
+  name: length of a link
+  dim: L
+  unit: m
+  home: P6/12-ups-and-downs
+- symbol: f
+  name: force on a chain
+  dim: M L T^-2
+  unit: N
+  home: P6/12-ups-and-downs
+- symbol: w
+  name: work on the sample
+  dim: M L^2 T^-2
+  unit: J
+  home: P6
+- symbol: d
+  name: diameter of a hard ball
+  dim: L
+  unit: m
+  home: P6
+- symbol: R
+  name: molar gas constant
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: P6
+- symbol: A
+  name: Helmholtz energy
+  dim: M L^2 T^-2
+  unit: J
+  home: P6
+- symbol: E_0
+  name: lowest level for one mole
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P6
+- symbol: p_n
+  name: share of level n
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: n_n
+  name: number of molecules in level n
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: P6
+- symbol: I
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: P6/05-spinning-and-shaking
+- symbol: q_\mathrm{even}
+  name: sum over the levels with even J
+  dim: 1
+  unit: 1
+  home: P6/06-the-two-hydrogens
+- symbol: q_\mathrm{odd}
+  name: sum over the levels with odd J
+  dim: 1
+  unit: 1
+  home: P6/06-the-two-hydrogens
+- symbol: p_\mathrm{para}
+  name: share of the para molecules
+  dim: 1
+  unit: 1
+  home: P6/06-the-two-hydrogens
+- symbol: I
+  name: spin of a nucleus
+  dim: 1
+  unit: 1
+  home: P6/06-the-two-hydrogens
+- symbol: \sigma_E
+  name: standard deviation of the energy
+  dim: M L^2 T^-2
+  unit: J
+  home: P6/12-ups-and-downs
+- symbol: q
+  name: sum over the states of one molecule for one unit of volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P6/14-rates-from-counting
+- symbol: k_\mathrm{r}
+  name: rate constant for one pair of molecules
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: P6/14-rates-from-counting
+- symbol: Q_\mathrm{r}
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: P6
+- symbol: \theta
+  name: share of the places of a surface that are taken
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: \delta
+  name: gap between a share and one half
+  dim: 1
+  unit: 1
+  home: P6/01-why-do-big-numbers-behave

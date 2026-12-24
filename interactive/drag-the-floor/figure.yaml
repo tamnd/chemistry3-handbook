@@ -1,0 +1,51 @@
+# F5, chapter 6. A bell of 40 mV and sigma 3 s on a floor that climbs from 4 to 10 mV in 30 s. The reader moves the two ends of a
+# straight floor. Where the signal lies below this floor, the strips count with minus. The still picture is
+# figs/F5/f5-06-floor.py, f5-06-drag-the-floor.
+inputs:
+  - key: l
+    label: {en: "Floor at the left end, mV", vi: "Nền ở đầu trái, mV"}
+    min: 0
+    max: 16
+    step: 1
+    start: 4
+  - key: r
+    label: {en: "Floor at the right end, mV", vi: "Nền ở đầu phải, mV"}
+    min: 0
+    max: 16
+    step: 1
+    start: 4
+readout:
+  - key: area
+    label: {en: "Area above your floor, mV s", vi: "Diện tích trên nền đã chọn, mV s"}
+    digits: 1
+  - key: extra
+    label: {en: "Too much, mV s", vi: "Phần thừa, mV s"}
+    digits: 0
+say:
+  right:
+    en: "Your floor lies on the dashed one. This is the area of the peak."
+    vi: "Nền đã chọn trùng với vạch đứt. Đây là diện tích của pic."
+  luck:
+    en: "The number is right and the floor is wrong. What it takes too much on one side it gives back on the other. With other limits this does not hold."
+    vi: "Con số đúng nhưng nền sai. Phần lấy thừa ở bên này được trả lại ở bên kia. Với giới hạn khác thì không còn đúng."
+  much:
+    en: "Too much area. A part of the floor is counted as peak."
+    vi: "Diện tích quá lớn. Một phần của nền bị tính vào pic."
+  little:
+    en: "Too little area. A part of the peak is counted as floor."
+    vi: "Diện tích quá nhỏ. Một phần của pic bị tính vào nền."
+# By hand: the true floor has 30 times 7 = 210 mV s under it, a straight one from l to r has 15 (l + r). The bell between 0 and 30 s
+# has 40 times 3 times the root of 2 pi, 300.7954, less what lies more than 5 sigma away.
+checks:
+  - in: {l: 4, r: 4}
+    out: {area: 390.7952205088, extra: 90, say: much}
+  - in: {l: 4, r: 10}
+    out: {area: 300.7952205088, extra: 0, say: right}
+  - in: {l: 10, r: 10}
+    out: {area: 210.7952205088, extra: -90, say: little}
+  - in: {l: 7, r: 7}
+    out: {area: 300.7952205088, extra: 0, say: luck}
+  - in: {l: 0, r: 0}
+    out: {area: 510.7952205088, extra: 210, say: much}
+  - in: {l: 10, r: 4}
+    out: {area: 300.7952205088, extra: 0, say: luck}

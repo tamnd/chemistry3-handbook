@@ -30,10 +30,10 @@ readout:
 say:
   stays:
     en: "The bonds pay more than the step up costs. The higher chloride lies below the start and is the lower one in energy."
-    vi: "Các liên kết trả lại nhiều hơn giá của bước lên. Chloride cao hơn nằm dưới điểm xuất phát, tức là có năng lượng thấp hơn."
+    vi: "Các liên kết trả lại nhiều hơn giá của bước lên. Chloride có số oxi hoá cao hơn nằm dưới điểm xuất phát, tức là có năng lượng thấp hơn."
   breaks:
     en: "The bonds do not cover the step up. The higher chloride lies above the start, and it falls apart. The metal keeps its pair."
-    vi: "Các liên kết không bù được bước lên. Chloride cao hơn nằm trên điểm xuất phát và bị phân hủy. Kim loại giữ lại cặp electron."
+    vi: "Các liên kết không bù được bước lên. Chloride có số oxi hoá cao hơn nằm phía trên điểm xuất phát và bị phân huỷ. Kim loại giữ lại cặp electron."
 # By hand for tin: 2 x 121.679 = 243.358; -325.097 + 243.358 + 511.285 = 429.546; the difference is 186.188.
 checks:
   - in: {metal: 1, bonds: 100}

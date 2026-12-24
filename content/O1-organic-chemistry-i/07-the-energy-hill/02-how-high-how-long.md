@@ -30,7 +30,7 @@ We do not derive this rule here. Where a chapter of this volume turns a height i
 
 ::: example ex:hil-height-and-time (Four hills and their clocks)
 How long does half of a substance need to cross a hill of 80 kJ/mol at 25 °C? First the rate constant:
-$$ k = \qty{6.21e12}{1/s} \times e^{-80/2.479} = \qty{6.21e12}{1/s} \times \qty{9.65e-15}{} = \qty{0.060}{1/s}. $$
+$$ k = \qty{6.21e12}{1/s} \times e^{-80/\qty{2.479}{}} = \qty{6.21e12}{1/s} \times \qty{9.65e-15}{} = \qty{0.060}{1/s}. $$
 The half-life of a reaction of the first order is $\ln 2/k$ (@der:fas-half-life), here $0.693/0.060 = \qty{11.6}{s}$.
 
 Now go up in tens. Each 10 kJ/mol divides $k$ by $e^{10/2.479} = 56.5$. So each half-life is 56.5 times the one before. It is 11 minutes for 90 kJ/mol, 10 hours for 100, 24 days for 110, and 3.7 years for 120.
@@ -56,7 +56,7 @@ The share of the tries with at least a given energy, $e^{-E/RT}$, at two tempera
 
 ::: example ex:hil-warm-hand (Ten degrees)
 In 1935 chemists in London measured how fast iodide changes places with the iodine of 2-iodooctane. From four temperatures they found an activation energy; our own line through their points gives 75.4 kJ/mol [@hughes1935]. What do ten degrees do, from 25 to 35 °C?
-$$ \frac{k_{35}}{k_{25}} = \exp\left(\frac{75.4}{\qty{0.0083145}{}}\left(\frac{1}{298.15} - \frac{1}{308.15}\right)\right) = e^{0.987} = 2.7 $$
+$$ \frac{k_{35}}{k_{25}} = \exp\left(\frac{\qty{75.4}{}}{\qty{0.0083145}{}}\left(\frac{1}{\qty{298.15}{}} - \frac{1}{\qty{308.15}{}}\right)\right) = e^{\qty{0.987}{}} = \qty{2.7}{} $$
 The warmth of a hand makes this reaction nearly three times faster.
 :::
 
@@ -83,6 +83,10 @@ The substance A turns into B over a pass of the height $\Delta G^\ddagger_\mathr
 $$ \text{rate to B} = k_\mathrm{B}\,[\mathrm{A}], \qquad \text{rate to C} = k_\mathrm{C}\,[\mathrm{A}]. $$
 Divide the two. The concentration drops out, and with it the time. At each moment B and C are made in the ratio $k_\mathrm{B}/k_\mathrm{C}$, so all that has been made stands in this ratio too. Now put in the heights. The number of tries is the same for both and drops out as well:
 $$ \frac{\text{amount of B}}{\text{amount of C}} = \frac{e^{-\Delta G^\ddagger_\mathrm{B}/RT}}{e^{-\Delta G^\ddagger_\mathrm{C}/RT}} = e^{\Delta/RT}, \qquad \Delta = \Delta G^\ddagger_\mathrm{C} - \Delta G^\ddagger_\mathrm{B}. $$ {#eq:hil-ratio}
+:::
+
+::: lean der:hil-ratio-from-difference
+**A computer checked this.** Lean checked the step from the two rates to @eq:hil-ratio, for all heights and each temperature above zero. The lower pass always has the larger constant. Two things went in as they are: at the start there is no B and no C, and both ways have the same number of tries. In real reactions the two numbers differ, often by a small factor.
 :::
 
 Only the *difference* of the two hills counts. Whether they are 60 and 66 or 120 and 126 kJ/mol high changes the time that you wait, and not the shares that you find.

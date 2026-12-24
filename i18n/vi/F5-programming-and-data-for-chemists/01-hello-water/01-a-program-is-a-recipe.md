@@ -63,7 +63,7 @@ Muốn hiểu một chương trình, cách tốt nhất là sửa nó một chú
 Từ nước sang carbon dioxide. Chỉ những kí tự được tô màu là mới. Chương trình in ra 44,009 g/mol.
 :::
 
-Trước khi chạy, hãy tính: $12{,}011 + 2 \times 15{,}999 = 44{,}009$. Chương trình in ra `CO2 44.009 g/mol`. Hãy để ý rằng cái tên `hydrogen` phải bỏ đi. Nếu hộp vẫn mang tên `hydrogen` mà bên trong là 12.011 thì chương trình vẫn chạy tốt. Trình biên dịch không bận tâm. Người đọc nó sau này thì có, và người đó thường là chính bạn.
+Trước khi chạy, hãy tính: $12{,}011 + 2 \times 15{,}999 = 44{,}009$. Chương trình in ra `CO2 44.009 g/mol`. Hãy để ý rằng cái tên `hydrogen` phải bỏ đi. Nếu hộp vẫn mang tên `hydrogen` mà bên trong là `12.011` thì chương trình vẫn chạy tốt. Trình biên dịch không bận tâm. Người đọc nó sau này thì có, và người đó thường là chính bạn.
 
 ## Cái hộp có tên {#sec:hlo-box}
 

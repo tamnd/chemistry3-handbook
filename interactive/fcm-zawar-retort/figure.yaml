@@ -1,0 +1,52 @@
+# F6, chapter 1. A closed clay vessel of the kind used at Zawar, to turn and to open. The form follows the words of the sources (a closed body in the hot room, a
+# long narrow neck that points down into the cool room); the sizes are ours. The still picture is figs/F6/f6-01-zawar-retort.py.
+uses: space
+inputs:
+  - key: open
+    label: {en: "Cut the wall open, degrees", vi: "Mở thành bình, độ"}
+    min: 0
+    max: 180
+    step: 20
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -40
+    max: 40
+    step: 2
+    start: 10
+readout:
+  - key: gone
+    label: {en: "Part of the wall that is cut away", vi: "Phần thành bình đã cắt bỏ"}
+    unit: "%"
+    digits: 0
+say:
+  closed:
+    en: "Closed all around. Only one way leads out, and it goes down through the plate."
+    vi: "Kín mọi phía. Chỉ có một lối ra, và lối đó đi xuống qua tấm ngăn."
+  inside:
+    en: "Ore and charcoal fill the body. The vapour of the metal can go only down, into the cool room, and there it turns to metal."
+    vi: "Quặng và than củi nằm đầy thân bình. Hơi kim loại chỉ có thể đi xuống, vào gian mát, và ở đó nó trở thành kim loại."
+  behind:
+    en: "The cut is on the other side now. Turn the vessel to look in."
+    vi: "Vết cắt giờ ở phía bên kia. Hãy xoay bình để nhìn vào trong."
+  under:
+    en: "You look up from the cool room. The mouth of the neck is all that this room sees of the vessel."
+    vi: "Bạn đang nhìn từ gian mát lên. Gian này chỉ thấy miệng của cổ bình."
+# By hand: 180 of 360 degrees are 50 percent, 120 of 360 are 33.3 percent.
+checks:
+  - in: {open: 0, turn: 0, tilt: 10}
+    out: {gone: 0, say: closed}
+  - in: {open: 180, turn: 0, tilt: 10}
+    out: {gone: 50, say: inside}
+  - in: {open: 120, turn: 30, tilt: 0}
+    out: {gone: 33.3333333333, say: inside}
+  - in: {open: 120, turn: 180, tilt: 0}
+    out: {gone: 33.3333333333, say: behind}
+  - in: {open: 180, turn: 0, tilt: -30}
+    out: {gone: 50, say: under}

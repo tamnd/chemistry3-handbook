@@ -1,0 +1,11 @@
+key: wikipediaburnsideslemma2026
+type: web
+title: Burnside's lemma
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Burnside%27s_lemma
+accessed: 2026-12-24
+open: true
+note: We read the statement, the count of the cubes with three colors, which is 57, and the part on the history, with Cauchy in 1845, Frobenius in 1887, Burnside in 1897 and the paper of P. M. Neumann of 1979. We did not open the works that it names.
+uses:
+  F7/07: "The history of the count by a mean, and the number 57 to compare with."

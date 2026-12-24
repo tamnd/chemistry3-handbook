@@ -10,3 +10,7 @@ pages: "468-483"
 doi: 10.1039/c8rp00297e
 open: false
 note: A study with 140 university students. Only the abstract was read, at Crossref.
+uses:
+  I2/01: "That a study of learners and complexes exists. Only its abstract was read."
+  I2/02: "That students gave many different wrong answers on the coordination number. Only its abstract was read."
+  I2/03: "That students gave many different wrong answers about complexes. Only its abstract was read."

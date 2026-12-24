@@ -1,0 +1,11 @@
+key: cod2017857
+type: web
+title: "Crystallography Open Database, entry 2017857: a salt with nickel(II), sulfate and the ring molecule cyclam"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/2017857.html
+accessed: 2026-12-24
+open: true
+note: "P -1, 100 K. It takes the places of the atoms from A. J. Churchard, M. K. Cyrański and W. Grochala, Acta Crystallographica C 66, 2010, pages m263 to m265, doi:10.1107/S0108270110031598."
+uses:
+  I2/02: "Four nitrogen atoms in one ring round nickel: distances and angles."

@@ -1,0 +1,13 @@
+id: s-methyl-ethanethioate
+name: S-methyl ethanethioate
+formula: C3H6OS
+charge: 0
+smiles: "CC(=O)SC"
+layout:
+  by: hand
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
+    - [1.732, 0]

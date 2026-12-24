@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-quantum-chemistry/13-the-hartree-fock-method/solutions.md
-source_hash: 3208054e
+source_hash: 9ae65cba
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Bạn có tìm ra được một lỗi kiểu 0,5697 bị chép thành 0,5679 kh
 :::
 
 ::: solution exr:scf-prices-of-water
-*(a)* Các mức đòi quá nhiều: 36,61 so với 32,4 là 4,2 eV hay 13 phần trăm; 19,30 so với 18,72 là 0,6 eV hay 3 phần trăm; 15,72 so với 14,82 là 0,9 eV hay 6 phần trăm; 13,73 so với 12,62 là 1,1 eV hay 9 phần trăm.
+*(a)* Các mức đòi quá nhiều: 36,61 so với 32,4 là 4,2 eV hay 13 phần trăm; 19,30 so với 18,7 là 0,6 eV hay 3 phần trăm; 15,72 so với 14,8 là 0,9 eV hay 6 phần trăm; 13,73 so với 12,6 là 1,1 eV hay 9 phần trăm.
 
 *(b)* Sai số thứ nhất, do các orbital không được phép co lại. Ở đây phần tương quan bị mất nhỏ hơn.
 

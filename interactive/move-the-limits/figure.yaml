@@ -1,0 +1,52 @@
+# F5, chapter 6. A bell of the width sigma with two limits. The share between them and the two shares outside come from the error
+# function. The still picture is figs/F5/f5-06-strips.py, f5-06-move-the-limits.
+inputs:
+  - key: a
+    label: {en: "First limit, in σ", vi: "Giới hạn đầu, theo σ"}
+    min: -4
+    max: 0
+    step: 0.25
+    start: -1.5
+  - key: b
+    label: {en: "Second limit, in σ", vi: "Giới hạn sau, theo σ"}
+    min: 0
+    max: 4
+    step: 0.25
+    start: 2.5
+readout:
+  - key: inside
+    label: {en: "Between the limits, %", vi: "Giữa hai giới hạn, %"}
+    digits: 1
+  - key: front
+    label: {en: "Lost in front, %", vi: "Mất ở phía trước, %"}
+    digits: 2
+  - key: back
+    label: {en: "Lost behind, %", vi: "Mất ở phía sau, %"}
+    digits: 2
+say:
+  all:
+    en: "Nearly all of the bell is inside. Limits further out bring no more area, but in a real record they bring more floor."
+    vi: "Gần như cả cái chuông đã nằm bên trong. Nới giới hạn ra nữa không thêm diện tích, nhưng ở bản ghi thật thì thêm nền."
+  front:
+    en: "Most of what is lost lies in front of the first limit. Move this one outwards."
+    vi: "Phần mất chủ yếu nằm trước giới hạn đầu. Hãy dời giới hạn này ra ngoài."
+  back:
+    en: "Most of what is lost lies behind the second limit. Move this one outwards."
+    vi: "Phần mất chủ yếu nằm sau giới hạn sau. Hãy dời giới hạn này ra ngoài."
+  both:
+    en: "Both sides lose about the same."
+    vi: "Hai bên mất gần bằng nhau."
+# From math.erfc of Python. By a table of the bell: 68.3, 95.4 and 99.7 percent for 1, 2 and 3 sigma on both sides.
+checks:
+  - in: {a: -1.5, b: 2.5}
+    out: {inside: 92.69831334054, front: 6.680720126886, back: 0.6209665325776, say: front}
+  - in: {a: -1, b: 1}
+    out: {inside: 68.26894921371, front: 15.86552539315, back: 15.86552539315, say: both}
+  - in: {a: -2, b: 2}
+    out: {inside: 95.44997361036, front: 2.275013194818, back: 2.275013194818, say: both}
+  - in: {a: -3, b: 3}
+    out: {inside: 99.73002039367, front: 0.134989803163, back: 0.134989803163, say: all}
+  - in: {a: -3, b: 1}
+    out: {inside: 83.99948480369, front: 0.134989803163, back: 15.86552539315, say: back}
+  - in: {a: 0, b: 0}
+    out: {inside: 0, front: 50, back: 50, say: both}

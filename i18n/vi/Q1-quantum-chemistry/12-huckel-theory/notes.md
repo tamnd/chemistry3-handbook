@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-quantum-chemistry/12-huckel-theory/notes.md
-source_hash: 9596ef3b
+source_hash: 85c964cb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ Cyclobutadiene rơi vào dạng hình chữ nhật, và có hai hình chữ nh�
 - Chương 13 đưa lực đẩy giữa các electron vào. Bạn sẽ thấy khi ấy $\alpha$ phụ thuộc thế nào vào chỗ ở của các electron.
 - O1 có nhiệt và các phản ứng của những mạch có hai liên kết đôi (@def:cjg-conjugation).
 - Trang về graphene có cùng mô hình ấy cho một tấm carbon vô tận, ở đó các mức nằm sát nhau đến mức chúng làm thành các dải [@wikipediagraphene2026].
-- @atkins2016 là một tiếng nói thứ hai về các orbital thuộc về cả phân tử.
+- Cuốn sách của Atkins, Jones và Laverman [@atkins2016] là một tiếng nói thứ hai về các orbital thuộc về cả phân tử.

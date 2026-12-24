@@ -1,0 +1,134 @@
+# T1 Chemical Engineering Principles (quantities/README.md)
+#
+# T1 takes the letters of P1 and P2 for amounts, extents, pressures and enthalpies of a reaction. The entries here are the signs that are new in T1 or that have another meaning than in those volumes (docs/plan/volumes/T1.md, Section 1). A dot over a letter means "for each second" and is no derivative of the content of a tank. The writer of a chapter adds its own.
+
+- symbol: \dot m
+  name: mass flow
+  dim: M T^-1
+  unit: kg/s
+  home: T1/02-units-flow-and-composition
+- symbol: \dot n
+  name: molar flow
+  dim: N T^-1
+  unit: mol/s
+  home: T1/02-units-flow-and-composition
+- symbol: \dot V
+  name: volume flow
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: T1/02-units-flow-and-composition
+- symbol: w
+  name: mass fraction
+  dim: 1
+  unit: 1
+  home: T1/02-units-flow-and-composition
+- symbol: x
+  name: mole fraction in the liquid
+  dim: 1
+  unit: 1
+  home: T1/02-units-flow-and-composition
+- symbol: y
+  name: mole fraction in the gas
+  dim: 1
+  unit: 1
+  home: T1/02-units-flow-and-composition
+- symbol: f
+  name: numbers that are still free
+  dim: 1
+  unit: 1
+  home: T1/03-the-balance
+- symbol: \dot\xi
+  name: extent of reaction for each second
+  dim: N T^-1
+  unit: mol/s
+  home: T1/04-balances-with-reactions
+- symbol: X
+  name: conversion
+  dim: 1
+  unit: 1
+  home: T1/04-balances-with-reactions
+- symbol: S
+  name: selectivity
+  dim: 1
+  unit: 1
+  home: T1/04-balances-with-reactions
+- symbol: Y
+  name: yield
+  dim: 1
+  unit: 1
+  home: T1/04-balances-with-reactions
+- symbol: p_\mathrm{w}
+  name: pressure of the water in moist air
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: \varphi
+  name: relative humidity
+  dim: 1
+  unit: 1
+  home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: \omega
+  name: humidity ratio
+  dim: 1
+  unit: 1
+  home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: Z
+  name: compression factor
+  dim: 1
+  unit: 1
+  home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: z
+  name: mole fraction in the feed of a tank with two phases
+  dim: 1
+  unit: 1
+  home: T1/07-two-phases-in-one-tank
+- symbol: K
+  name: ratio of the mole fractions in vapour and liquid
+  dim: 1
+  unit: 1
+  home: T1/07-two-phases-in-one-tank
+- symbol: \beta
+  name: share of the feed that is vapour
+  dim: 1
+  unit: 1
+  home: T1/07-two-phases-in-one-tank
+- symbol: h
+  name: enthalpy of one kilogram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: T1/08-energy-in-a-flow
+- symbol: c_p
+  name: heat capacity of one kilogram
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: T1/08-energy-in-a-flow
+- symbol: \dot H
+  name: flow of enthalpy
+  dim: M L^2 T^-3
+  unit: W
+  home: T1/08-energy-in-a-flow
+- symbol: \dot Q
+  name: flow of heat into the box
+  dim: M L^2 T^-3
+  unit: W
+  home: T1/08-energy-in-a-flow
+- symbol: \dot W_\mathrm{s}
+  name: shaft work for each second
+  dim: M L^2 T^-3
+  unit: W
+  home: T1/08-energy-in-a-flow
+- symbol: \tau
+  name: mean time in a tank
+  dim: T
+  unit: s
+  home: T1/10-balances-in-time
+- symbol: h
+  name: level in a tank
+  dim: L
+  unit: m
+  home: T1/10-balances-in-time
+- symbol: g
+  name: what one round of the loop makes of a guess
+  dim: 1
+  unit: 1
+  home: T1/11-the-whole-flow-sheet

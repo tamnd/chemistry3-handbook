@@ -1,0 +1,44 @@
+# F5, chapter 10. Five cells with 30 copies each, followed for an hour in steps of one minute with the seeds 10 to 14. The end of each
+# copy comes from the program of the chapter (examples/F5/dice, Steps) and stands in figure.js; 0 is a copy that is still there after
+# an hour. The still picture is figs/F5/f5-10-thirty-dots.py.
+inputs:
+  - key: t
+    label: {en: "Minutes that have gone by", vi: "Số phút đã trôi qua"}
+    min: 0
+    max: 60
+    step: 1
+    start: 10
+readout:
+  - key: all
+    label: {en: "Copies left in all five cells", vi: "Số bản sao còn lại trong cả năm tế bào"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean of the five cells", vi: "Trung bình của năm tế bào"}
+    digits: 1
+  - key: law
+    label: {en: "The law, for one cell", vi: "Theo định luật, cho một tế bào"}
+    digits: 1
+say:
+  start:
+    en: "Each cell has its 30 copies. Nobody can say which one goes first."
+    vi: "Mỗi tế bào có đủ 30 bản sao. Không ai nói được bản nào sẽ biến mất trước."
+  early:
+    en: "The most copies in one cell: {most}. The fewest: {least}. Each cell has its own story."
+    vi: "Tế bào còn nhiều nhất: {most} bản. Còn ít nhất: {least} bản. Mỗi tế bào có câu chuyện riêng."
+  half:
+    en: "One half-life. The law says 15, and the five cells have between {least} and {most}."
+    vi: "Một chu kì bán huỷ. Định luật nói 15, còn năm tế bào có từ {least} đến {most} bản."
+  late:
+    en: "Empty cells: {empty} of 5. The smooth curve is never at zero, but a cell can be."
+    vi: "Số tế bào đã hết: {empty} trên 5. Đường cong trơn không bao giờ xuống đến 0, nhưng một tế bào thì có thể."
+# Counted in the runs with the seeds 10 to 14: after 10 minutes 14, 14, 17, 13, 11; after 30 minutes 5, 3, 2, 4, 0; after an hour
+# 1, 0, 0, 2, 0. The law is 30 times one half to the power t/10.
+checks:
+  - in: {t: 0}
+    out: {all: 150, mean: 30, law: 30, say: start}
+  - in: {t: 10}
+    out: {all: 69, mean: 13.8, law: 15, most: 17, least: 11, say: half}
+  - in: {t: 30}
+    out: {all: 14, mean: 2.8, law: 3.75, empty: 1, say: late}
+  - in: {t: 60}
+    out: {all: 3, mean: 0.6, law: 0.46875, empty: 3, say: late}

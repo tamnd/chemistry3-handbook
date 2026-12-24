@@ -1,0 +1,53 @@
+# F5, chapter 6. Two bells of the same width. The reader sets their distance as the resolution, 1 for 4 sigma, and the height of the
+# second one. The line stands at the lowest place between the tops. The still picture is figs/F5/f5-06-valley.py,
+# f5-06-push-them-together.
+inputs:
+  - key: rs
+    label: {en: "Resolution (1 is 4 σ)", vi: "Độ phân giải (1 là 4 σ)"}
+    min: 0.4
+    max: 2
+    step: 0.05
+    start: 1.25
+  - key: h
+    label: {en: "Height of the second peak", vi: "Độ cao của pic thứ hai"}
+    min: 0.05
+    max: 1
+    step: 0.05
+    start: 0.2
+readout:
+  - key: valley
+    label: {en: "Valley at, in σ", vi: "Thung lũng tại, theo σ"}
+    digits: 2
+  - key: share
+    label: {en: "The second peak gets, %", vi: "Pic thứ hai nhận, %"}
+    digits: 1
+say:
+  none:
+    en: "No valley. There is nothing to cut at, so both numbers stand at 0. There are still two peaks."
+    vi: "Không có thung lũng nên không có chỗ để cắt, và cả hai số đều để là 0. Vẫn có hai pic."
+  same:
+    en: "Two equal peaks. Each gives as much as it gets, at any distance at which there is a valley."
+    vi: "Hai pic bằng nhau. Mỗi pic cho bao nhiêu thì nhận bấy nhiêu, ở mọi khoảng cách còn thung lũng."
+  good:
+    en: "Less than 1 percent is lost."
+    vi: "Mất chưa tới 1 phần trăm."
+  some:
+    en: "Between 1 and 5 percent are lost. Push the peaks apart, or make the small one higher."
+    vi: "Mất từ 1 đến 5 phần trăm. Hãy kéo hai pic ra xa nhau, hoặc cho pic nhỏ cao hơn."
+  bad:
+    en: "More than 5 percent are lost. The large peak takes it."
+    vi: "Mất hơn 5 phần trăm. Pic lớn lấy phần này."
+# From a grid and halving in Python, with math.erfc. By hand: equal peaks have the valley in the middle and 100 percent each.
+checks:
+  - in: {rs: 1.25, h: 0.2}
+    out: {valley: 2.883782001501, share: 99.26601308934, say: good}
+  - in: {rs: 1, h: 0.2}
+    out: {valley: 2.541083650765, share: 95.53333027549, say: some}
+  - in: {rs: 1, h: 0.05}
+    out: {valley: 3.035596394671, share: 85.65842396562, say: bad}
+  - in: {rs: 1, h: 1}
+    out: {valley: 2, share: 100, say: same}
+  - in: {rs: 0.75, h: 0.2}
+    out: {valley: 0, share: 0, say: none}
+  - in: {rs: 1.5, h: 0.05}
+    out: {valley: 3.562541795741, share: 99.62773521226, say: good}

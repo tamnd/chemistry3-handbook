@@ -11,4 +11,6 @@ doi: 10.1063/1.459150
 open: false
 note: Only the abstract was read, and the file of the crystal in the Crystallography Open Database, entry 1538173. The abstract gives the temperature, 243 K, and the two O-H distances. The file gives the cell and the places of the atoms.
 uses:
+  F5/12: "The cell of ice and its temperature, for the first record that a program asks for."
   S14/10: The places of the oxygen atoms in ice, in data/F1/cod-1538173-ice.
+  F7/13: The cell of ice, its space group and its 24 moves.

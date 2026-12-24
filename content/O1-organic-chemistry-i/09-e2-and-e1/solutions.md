@@ -150,7 +150,7 @@ All these plans are for paper only. The bromides are harmful, and strong bases s
 
 ::: solution exr:eli-amyl-pair
 1. At 65 °C there are $49.4/50.6 = 0.976$ molecules of alkene for each molecule that is exchanged, and at 83 °C there are $53.4/46.6 = 1.146$. Then
-$$ \Delta = \frac{R\,\ln(1.146/0.976)}{1/338.15 - 1/356.15} = \qty{8.9}{kJ/mol}. $$
+$$ \Delta = \frac{R\,\ln(\qty{1.146}{}/\qty{0.976}{})}{1/\qty{338.15}{} - 1/\qty{356.15}{}} = \qty{8.9}{kJ/mol}. $$
 2. From 65 to 50 °C the ratio falls by the factor $\exp\!\left[-\frac{8910}{8.314}\left(\frac{1}{323.15} - \frac{1}{338.15}\right)\right] = 0.863$. It becomes 0.843, and the share is $0.843/1.843 = 45.7$ %.
 3. The gap was 9.1 parts, and the temperature explains $49.4 - 45.7 = 3.7$ of them. A gap of 5.4 is left.
 4. If the first share is too low by one and the second one too high by one, the true difference is only 4.5 kJ/mol. The other way round it is 13.4 kJ/mol. Then the foretold share lies between 43 and 49 %. The chloride with 40.3 % is still outside, but not by much. If the shares can be wrong by 3 parts, as the group once said for other bromides, the gap means little. A fair sentence is this: "The pair agrees less well than the first one, and a measurement at the same temperature would decide it."

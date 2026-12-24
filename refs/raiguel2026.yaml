@@ -1,0 +1,15 @@
+key: raiguel2026
+type: article
+authors: [S. Raiguel, K. Binnemans]
+title: "Pivotal influence of ligand field stabilization energy on the extraction order of divalent metal ions by acidic extractants"
+journal: Reaction Chemistry & Engineering
+volume: 11
+pages: 2042-2052
+year: 2026
+doi: 10.1039/d6re00168h
+accessed: 2026-12-24
+open: true
+note: "Read in part. The paper has CC BY 3.0. It gives the band of copper(II) in water at 809 nm, which is 12,400 per centimetre."
+uses:
+  I2/04: "The gap of copper(II) with water."
+  I2/05: "The gap of copper(II) with water, in the row of metals."

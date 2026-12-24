@@ -1,0 +1,11 @@
+key: cod1539823
+type: web
+title: "Crystallography Open Database, entry 1539823: emerald, a beryl with chromium"
+publisher: Crystallography Open Database
+year: 1989
+url: https://www.crystallography.net/cod/1539823.html
+accessed: 2026-12-24
+open: true
+note: "P 6/m c c, with 1 percent of chromium on the aluminium site. From O. A. Evdokimova, E. L. Belokoneva and V. S. Urusov, Doklady Akademii Nauk SSSR 306, 1989, pages 95 to 99."
+uses:
+  I2/05: "The six oxygen atoms round an aluminium site at 192.4 pm, three beryllium at 266.9 pm and six silicon at 329.5 pm, computed from the cell."

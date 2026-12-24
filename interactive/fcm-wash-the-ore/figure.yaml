@@ -1,0 +1,66 @@
+# F6, chapter 1. An ore of 1000 g with 50 g of malachite is washed. Each washing keeps the same share of the malachite and the same share of the grey stone.
+# With 99 and 43 percent, four washings give the basket of the worked example. The still picture is figs/F6/f6-01-wash-the-ore.py.
+inputs:
+  - key: n
+    label: {en: "Number of washings", vi: "Số lần đãi"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: keep
+    label: {en: "Malachite that one washing keeps, percent", vi: "Phần malachite giữ lại sau một lần đãi, phần trăm"}
+    min: 80
+    max: 100
+    step: 1
+    start: 99
+  - key: stone
+    label: {en: "Grey stone that one washing keeps, percent", vi: "Phần đá xám giữ lại sau một lần đãi, phần trăm"}
+    min: 20
+    max: 100
+    step: 1
+    start: 43
+readout:
+  - key: grade
+    label: {en: "Grade: malachite in the basket", vi: "Hàm lượng: malachite trong rổ"}
+    unit: "%"
+    digits: 1
+  - key: recovery
+    label: {en: "Recovery: malachite not lost", vi: "Độ thu hồi: malachite không bị mất"}
+    unit: "%"
+    digits: 1
+  - key: mass
+    label: {en: "Mass that the fire has to heat", vi: "Khối lượng mà lửa phải nung"}
+    unit: "g"
+    digits: 0
+say:
+  start:
+    en: "This is the ore as it comes from the hill. Only one part in twenty is green."
+    vi: "Đây là quặng vừa lấy từ đồi về. Chỉ một phần hai mươi là màu xanh lục."
+  good:
+    en: "The basket is lighter and richer. A little of the green stone is in the river."
+    vi: "Rổ nhẹ hơn và giàu hơn. Một ít đá xanh lục đã trôi theo sông."
+  rich:
+    en: "More than half of the basket is green now. Is one more walk to the river worth it?"
+    vi: "Giờ hơn nửa rổ là đá xanh lục. Có đáng đi ra sông thêm một lần nữa không?"
+  lost:
+    en: "More than a quarter of the green stone is in the river now. Nobody will bring it back."
+    vi: "Hơn một phần tư đá xanh lục đã trôi theo sông. Không ai mang nó trở lại được."
+  same:
+    en: "The water does not know one stone from the other. The basket gets lighter, but not richer."
+    vi: "Nước không phân biệt được hai loại đá. Rổ nhẹ đi, nhưng không giàu lên."
+# Computed in Python from the same two shares.
+checks:
+  - in: {n: 0, keep: 99, stone: 43}
+    out: {grade: 5, recovery: 100, mass: 1000, say: start}
+  - in: {n: 2, keep: 99, stone: 43}
+    out: {grade: 21.812961809, recovery: 98.01, mass: 224.66, say: good}
+  - in: {n: 4, keep: 99, stone: 43}
+    out: {grade: 59.6581158416, recovery: 96.059601, mass: 80.50841, say: rich}
+  - in: {n: 6, keep: 99, stone: 43}
+    out: {grade: 88.6861834485, recovery: 94.1480149401, mass: 53.0793023666, say: rich}
+  - in: {n: 4, keep: 90, stone: 43}
+    out: {grade: 50.2499789017, recovery: 65.61, mass: 65.2836095, say: lost}
+  - in: {n: 3, keep: 80, stone: 80}
+    out: {grade: 5, recovery: 51.2, mass: 512, say: same}
+  - in: {n: 5, keep: 95, stone: 60}
+    out: {grade: 34.3716125153, recovery: 77.37809375, mass: 112.561046875, say: good}

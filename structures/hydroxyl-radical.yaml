@@ -1,0 +1,14 @@
+# The unpaired electron is on the oxygen atom, which has 7 electrons round it.
+id: hydroxyl-radical
+name: hydroxyl radical
+vi: gốc hydroxyl
+formula: HO
+charge: 0
+smiles: "[OH]"
+open: [1]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: "NIST CCCBDB (Standard Reference Database 101), the experimental geometry of OH, reference 1979HUB/HER: r(OH) 0.9697 angstroms"
+  xyz:
+    - [0, 0, 0]
+    - [0, 0.9697, 0]

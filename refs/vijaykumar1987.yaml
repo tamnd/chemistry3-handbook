@@ -1,0 +1,17 @@
+key: vijaykumar1987
+type: article
+authors: [Senadhi Vijay-Kumar, Charles E. Bugg, William J. Cook]
+title: "Structure of ubiquitin refined at 1.8 Å resolution"
+journal: "Journal of Molecular Biology"
+volume: "194"
+number: "3"
+year: 1987
+pages: "531-544"
+doi: "10.1016/0022-2836(87)90679-6"
+url: "https://doi.org/10.1016/0022-2836(87)90679-6"
+accessed: 2026-12-24
+open: false
+note: "The entry 1UBQ of the Protein Data Bank was read, and not the paper. The data of the archive are free (CC0 1.0)."
+uses:
+  B1/04: "All lengths and angles of ubiquitin are computed from this entry."
+  B1/05: "The core of ubiquitin and the spread of its atoms are computed from this entry."

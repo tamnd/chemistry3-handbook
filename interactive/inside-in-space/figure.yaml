@@ -1,0 +1,44 @@
+# B1, chapter 1. A cube of 30 nm with its 90 proteins as balls of 4.24 nm, seen from far away, so that all balls have one size. A protein is
+# wholly in sight when no nearer ball covers a part of it. The places are those of cube_30() in figs/B1/_b1_01.py, by chance with a fixed start.
+# The still picture is figs/B1/b1-01-inside-in-space.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: sight
+    label: {en: "Proteins wholly in sight, of 90", vi: "Số protein nhìn thấy trọn vẹn, trong 90"}
+    digits: 0
+  - key: full
+    label: {en: "Share of the cube that they fill", vi: "Phần thể tích khối mà chúng chiếm"}
+    unit: "%"
+    digits: 0
+say:
+  face:
+    en: "You look straight at one side of the cube. Most proteins stand behind others, and still they fill only an eighth of it."
+    vi: "Bạn nhìn thẳng vào một mặt của khối. Phần lớn protein nằm sau protein khác, vậy mà chúng chỉ chiếm khoảng một phần tám khối."
+  slant:
+    en: "Turn it slowly and look between the balls. The gaps are narrower than one protein, and water fills them."
+    vi: "Hãy xoay chậm và nhìn vào giữa các quả cầu. Các khe hẹp hơn một protein, và nước lấp đầy chúng."
+# From a second program (Python) that turns the places with matrices.
+checks:
+  - in: {turn: 25, tilt: 20}
+    out: {sight: 20, full: 13.33412831002, say: slant}
+  - in: {turn: 0, tilt: 0}
+    out: {sight: 20, full: 13.33412831002, say: face}
+  - in: {turn: 90, tilt: 90}
+    out: {sight: 16, full: 13.33412831002, say: face}
+  - in: {turn: -45, tilt: 35}
+    out: {sight: 20, full: 13.33412831002, say: slant}
+  - in: {turn: 130, tilt: -60}
+    out: {sight: 22, full: 13.33412831002, say: slant}

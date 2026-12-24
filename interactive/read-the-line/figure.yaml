@@ -1,0 +1,73 @@
+# F5, chapter 11. The reader goes through a line of SMILES sign by sign with the six rules of the card, and the atoms and bonds
+# grow. The still picture is figs/F5/f5-11-reading.py (f5-11-read-the-line). Nothing moves by itself.
+inputs:
+  - key: which
+    label: {en: "Molecule: 1 menthol, 2 caffeine", vi: "Phân tử: 1 menthol, 2 caffeine"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: read
+    label: {en: "Signs read", vi: "Số kí tự đã đọc"}
+    min: 0
+    max: 26
+    step: 1
+    start: 10
+readout:
+  - key: atoms
+    label: {en: "Atoms", vi: "Số nguyên tử"}
+    digits: 0
+  - key: bonds
+    label: {en: "Bonds", vi: "Số liên kết"}
+    digits: 0
+  - key: pile
+    label: {en: "Numbers on the pile", vi: "Các số nằm trên chồng"}
+    digits: 0
+  - key: waits
+    label: {en: "Digits that wait", vi: "Số chữ số đang chờ"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is read yet. Both lists are empty."
+    vi: "Chưa đọc gì cả. Cả hai danh sách đều trống."
+  letter:
+    en: "A letter: a new atom, and a bond from the finger to it. The finger goes to the new atom."
+    vi: "Một chữ cái: thêm một nguyên tử, và một liên kết từ ngón tay đến nó. Ngón tay chuyển sang nguyên tử mới."
+  open:
+    en: "An opening bracket: the number of the finger's atom goes on the pile."
+    vi: "Ngoặc mở: số của nguyên tử ở ngón tay được đặt lên chồng."
+  close:
+    en: "A closing bracket: the finger goes back to the atom on top of the pile, and its number is taken off."
+    vi: "Ngoặc đóng: ngón tay trở về nguyên tử trên đỉnh chồng, và số của nó được lấy ra."
+  double:
+    en: "The sign =: the next bond will be a double bond."
+    vi: "Dấu =: liên kết tiếp theo sẽ là liên kết đôi."
+  first:
+    en: "A digit for the first time: the atom at the finger waits for the same digit."
+    vi: "Một chữ số đến lần đầu: nguyên tử ở ngón tay nằm trong ngăn và chờ chữ số ấy đến lần nữa."
+  second:
+    en: "The same digit again: a bond closes the ring, and nobody waits for this digit any more."
+    vi: "Chữ số ấy đến lần nữa: một liên kết khép kín vòng, và ngăn của nó lại trống."
+  done:
+    en: "The line is over. The pile is empty and no digit waits, so the line is whole."
+    vi: "Đã hết dòng. Chồng trống và không chữ số nào còn chờ, vậy dòng này đầy đủ."
+# By hand with the line CC(C)C1CCC(C)CC1O: ten signs are CC(C)C1CCC, seven letters and so six bonds, and the 1 waits. The
+# line has 17 signs, 11 letters and one pair of digits, so 11 bonds. Cn1cnc2c1c(=O)n(C)c(=O)n2C has 26 signs, 14 letters and
+# two pairs, so 15 bonds. A step behind the last sign counts as the last.
+checks:
+  - in: {which: 1, read: 10}
+    out: {atoms: 7, bonds: 6, pile: 0, waits: 1, say: letter}
+  - in: {which: 1, read: 0}
+    out: {atoms: 0, bonds: 0, pile: 0, waits: 0, say: start}
+  - in: {which: 1, read: 3}
+    out: {atoms: 2, bonds: 1, pile: 1, waits: 0, say: open}
+  - in: {which: 1, read: 16}
+    out: {atoms: 10, bonds: 10, pile: 0, waits: 0, say: second}
+  - in: {which: 1, read: 26}
+    out: {atoms: 11, bonds: 11, pile: 0, waits: 0, say: done}
+  - in: {which: 2, read: 7}
+    out: {atoms: 5, bonds: 4, pile: 0, waits: 2, say: first}
+  - in: {which: 2, read: 12}
+    out: {atoms: 7, bonds: 7, pile: 1, waits: 1, say: double}
+  - in: {which: 2, read: 26}
+    out: {atoms: 14, bonds: 15, pile: 0, waits: 0, say: done}

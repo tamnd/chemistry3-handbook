@@ -1,10 +1,10 @@
 title: Luỹ thừa và logarit
-budget: 44
+budget: 46
 concepts: [decimal-logarithm, logarithmic-scale, natural-logarithm, semi-log-plot]
 figures: [f1-02-moon-ruler, f1-02-dilution-row, f1-02-decades, f1-02-concentration-scale, f1-02-two-rulers, f1-02-between-the-marks, f1-02-reading, f1-02-doublings, f1-02-which-power, f1-02-three-rules, f1-02-slide-rule, f1-02-log-curve, f1-02-mirror, f1-02-reference, f1-02-ph-three-views, f1-02-mix-3-and-5, f1-02-ph-error, f1-02-absorbance, f1-02-k-and-energy, f1-02-steps-to-e, f1-02-slope-one, f1-02-two-bases, f1-02-half-lives, f1-02-same-curve, f1-02-lin-log, f1-02-low-points, f1-02-three-papers, f1-02-log-log, f1-02-vapour-line, f1-02-vapour-residuals, f1-02-emanation-setup, f1-02-emanation-1900, f1-02-emanation-line, f1-02-button, f1-02-times-or-plus, f1-02-candle-or-atoms, f1-02-mean-of-ph, f1-02-prob-scale, f1-02-prob-two-glasses, f1-02-prob-paper, f1-02-prob-gauges, f1-02-prob-power, f1-02-prob-background, f1-02-prob-solvent, f1-02-chapter-map]
 data: [rutherford-1900]
 sources: [nasamoon2026, genomepcr2020, lnhb, iapws1992, rutherford1900, watters2006]
 source: content/F1-mathematics-for-chemists/02-powers-and-logarithms/chapter.yaml
-source_hash: 33dcd246
+source_hash: fd4d0e5c
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: Chất nào hết trước?
 source: content/P1-general-chemistry-the-structure-of-matter/03-who-runs-out-first/index.md
-source_hash: 7c30da15
+source_hash: 8c021857
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Viết hai phương trình đã cân bằng: hydrogen và oxygen tạo thành nước; methane, $\ce{CH4}$, cháy với oxygen thành carbon dioxide và nước. Tập S17 của bộ sách phổ thông có phần này.
+1. Viết hai phương trình đã cân bằng: hydrogen và oxygen tạo thành nước; methane, $\ce{CH4}$, cháy với oxygen thành carbon dioxide và nước. Tập S9 của bộ sách phổ thông có phần này.
 2. Ba phân tử $\ce{CO2}$ có bao nhiêu nguyên tử oxygen?
 3. 36,0 g nước là bao nhiêu mol? Hãy dùng bản đồ ở @fig:mol-map.
 4. \qty{0.250}{mol} $\ce{CO2}$ nặng bao nhiêu?

@@ -8,3 +8,5 @@ url: https://www.nobelprize.org/prizes/chemistry/1914/richards/lecture/
 accessed: 2026-12-23
 open: true
 note: "The lecture for the prize of 1914. We read the passage on radioactive lead, with the names of the people who sent the samples."
+uses:
+  F6/11: "The third result, from the laboratory of Marie Curie."

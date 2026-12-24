@@ -1,0 +1,11 @@
+key: wikipedialysozyme2026
+type: web
+title: "Lysozyme"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lysozyme
+accessed: 2026-12-24
+open: true
+note: "The isoelectric point of the lysozyme of egg white is 11.35. Alexander Fleming gave the name in 1922."
+uses:
+  B1/03: "The measured zero for the data lab, and the name."

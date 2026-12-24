@@ -8,10 +8,10 @@ inputs:
     start: 100
 readout:
   - key: hill
-    label: {en: "Most frequent level, <var>J</var>", vi: "Mức thường gặp nhất, <var>J</var>"}
+    label: {en: "Most frequent level, <var>J</var>", vi: "Mức đông nhất, <var>J</var>"}
     digits: 0
   - key: share
-    label: {en: "Its share", vi: "Phần của mức này"}
+    label: {en: "Its share", vi: "Tỉ lệ của mức này"}
     unit: "%"
     digits: 1
   - key: many
@@ -20,16 +20,16 @@ readout:
 say:
   cold:
     en: "In so cold a gas only a few levels are in use."
-    vi: "Trong khí lạnh như thế này chỉ có vài mức được dùng."
+    vi: "Trong khí lạnh như thế này chỉ vài mức có phân tử."
   cool:
     en: "Warm it, and the hill moves out to larger J. The dashed line is the gas at 25 °C."
-    vi: "Khi khí ấm lên, đỉnh dời ra phía J lớn hơn. Đường nét đứt là khí ở 25 °C."
+    vi: "Hãy làm nó ấm lên, và đỉnh đồi dời ra phía J lớn hơn. Đường nét đứt là khí ở 25 °C."
   room:
     en: "Near room temperature the hill is at J = 7, and many levels share the molecules."
-    vi: "Gần nhiệt độ phòng, đỉnh nằm ở J = 7, và nhiều mức chia nhau các phân tử."
+    vi: "Gần nhiệt độ phòng, đỉnh đồi nằm ở J = 7, và nhiều mức chia nhau các phân tử."
   hot:
     en: "The hill is far out, low and wide, because more levels share the same molecules."
-    vi: "Đỉnh nằm xa, thấp và rộng, vì có nhiều mức hơn chia nhau cùng số phân tử."
+    vi: "Ngọn đồi nằm ở xa, thấp và rộng, vì có nhiều mức hơn chia nhau cùng số phân tử."
 # From a second program with a sum over 200 levels.
 checks:
   - in: {k: 10}

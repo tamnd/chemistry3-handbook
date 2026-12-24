@@ -1,0 +1,61 @@
+# F6, chapter 5. From the ice that one pound of a fuel melts to the heat of one gram of it: 0.334 kJ for each gram of ice.
+# The points of 1789 are those of the book, and the points of today are those of the chapter. The still picture is figs/F6/f6-05-melted-ice-slider.py.
+inputs:
+  - key: ice
+    label: {en: "Pounds of ice for one pound of fuel", vi: "Số pound nước đá cho một pound nhiên liệu"}
+    min: 0
+    max: 450
+    step: 0.5
+    start: 96.5
+  - key: fuel
+    label: {en: "Fuel that is burnt, grams", vi: "Nhiên liệu đã cháy, gam"}
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: heat
+    label: {en: "Heat of one gram of fuel", vi: "Nhiệt của một gam nhiên liệu"}
+    unit: "kJ/g"
+    digits: 1
+  - key: water
+    label: {en: "Water that runs out of the inner ice", vi: "Nước chảy ra từ nước đá bên trong"}
+    unit: "kg"
+    digits: 2
+say:
+  none:
+    en: "No ice has melted, so no heat has come out."
+    vi: "Không có nước đá nào tan, vậy không có nhiệt nào thoát ra."
+  pair:
+    en: "Charcoal and phosphorus of 1789 lie nearly on one spot. Charcoal is still right today. Phosphorus is not."
+    vi: "Than và phosphorus của năm 1789 nằm gần như cùng một chỗ. Con số của than đến nay vẫn đúng. Của phosphorus thì không."
+  phosphorus:
+    en: "Here phosphorus should have been. The machine of 1789 gave more than a third too much."
+    vi: "Đáng lẽ phosphorus phải ở đây. Cái máy năm 1789 cho nhiều hơn giá trị đúng trên một phần ba."
+  old:
+    en: "Hydrogen in 1789: three times as much ice as charcoal, and still almost a third too little."
+    vi: "Hydrogen năm 1789: nước đá nhiều gấp ba lần so với than, mà vẫn thiếu gần một phần ba."
+  now:
+    en: "Hydrogen today. No fuel of this chapter gives more heat for one gram."
+    vi: "Hydrogen ngày nay. Trong chương này không nhiên liệu nào cho nhiều nhiệt hơn từ một gam."
+  line:
+    en: "Three more pounds of ice for one pound of fuel mean one more kilojoule for each gram."
+    vi: "Thêm ba pound nước đá cho một pound nhiên liệu nghĩa là thêm một kilôjun cho mỗi gam."
+# Computed in Python: 0.334 kJ/g times the pounds, and pounds times grams.
+checks:
+  - in: {ice: 0, fuel: 10}
+    out: {heat: 0, water: 0, say: none}
+  - in: {ice: 96.5, fuel: 10}
+    out: {heat: 32.231, water: 0.965, say: pair}
+  - in: {ice: 100, fuel: 1}
+    out: {heat: 33.4, water: 0.1, say: pair}
+  - in: {ice: 73, fuel: 20}
+    out: {heat: 24.382, water: 1.46, say: phosphorus}
+  - in: {ice: 200, fuel: 5}
+    out: {heat: 66.8, water: 1, say: line}
+  - in: {ice: 295.5, fuel: 10}
+    out: {heat: 98.697, water: 2.955, say: old}
+  - in: {ice: 424.5, fuel: 2}
+    out: {heat: 141.783, water: 0.849, say: now}
+  - in: {ice: 450, fuel: 20}
+    out: {heat: 150.3, water: 9, say: line}

@@ -1,0 +1,39 @@
+# F5, chapter 7. The eight readings of the chapter, cos(1 turn) + 0.5 cos(3 turns), times a wave of so many turns, added (eq:fou-dft).
+# The still picture is figs/F5/f5-07-eight.py.
+inputs:
+  - key: turns
+    label: {en: "The question: how many turns?", vi: "Câu hỏi: bao nhiêu vòng?"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 3
+readout:
+  - key: total
+    label: {en: "Sum of the eight products", vi: "Tổng của tám tích"}
+    unit: ""
+    digits: 2
+say:
+  there:
+    en: "A whole number of turns, and the sum is not zero. This wave is in the readings."
+    vi: "Số vòng là số nguyên, và tổng khác 0. Sóng này có trong các số đo."
+  missing:
+    en: "A whole number of turns, and the products cancel. This wave is not in the readings."
+    vi: "Số vòng là số nguyên, và các tích triệt tiêu nhau. Sóng này không có trong các số đo."
+  between:
+    en: "Between two whole numbers the sum goes over smoothly. The program does not ask here."
+    vi: "Giữa hai số nguyên, tổng chuyển từ giá trị này sang giá trị kia một cách êm. Chương trình không hỏi ở đây."
+checks:
+  - in: {turns: 0}
+    out: {total: 0.0, say: missing}
+  - in: {turns: 1}
+    out: {total: 4.0, say: there}
+  - in: {turns: 2}
+    out: {total: 0.0, say: missing}
+  - in: {turns: 3}
+    out: {total: 2.0, say: there}
+  - in: {turns: 4}
+    out: {total: 0.0, say: missing}
+  - in: {turns: 1.5}
+    out: {total: 1.5, say: between}
+  - in: {turns: 2.6}
+    out: {total: 1.648507113895, say: between}

@@ -48,7 +48,7 @@ The inner ones stand at −2.9 ppm. That is on the "wrong" side of the reference
 At 120 °C the same sample shows *one* signal, at 5.45 ppm. What happened to the two?
 
 In the hot sample the ring twists quickly, and each hydrogen is now inside, now outside. The instrument is slow against this, so it sees the mean. All eighteen take part:
-$$ \delta = \frac{12 \times 9.25 + 6 \times (-2.9)}{18} = \frac{111.0 - 17.4}{18} = 5.20\ \text{ppm} . $$
+$$ \delta = \frac{12 \times \qty{9.25}{} + 6 \times (\qty{-2.9}{})}{18} = \frac{\qty{111.0}{} - \qty{17.4}{}}{18} = \qty{5.20}{}\ \text{ppm} . $$
 
 The measured line is at 5.45, a quarter of a ppm away. The two places themselves move a little with the temperature, and we have used the numbers of the cold sample. The size is right, and one more thing is worth a look: the simple mean of the two numbers, 3.2, does not fit at all. Twelve hydrogens weigh more than six.
 :::
@@ -58,7 +58,7 @@ The measured line is at 5.45, a quarter of a ppm away. The two places themselves
 Now you have the ring at 7.36. What does a group on the ring do? Some groups pull electrons out of it, and others push electrons into it. O1 has the reason (@sec:whe-share-and-pull). On the map this is what you see:
 
 ::: figure fig:shi-pushes {fig=a2-07-ring-pushes-and-pulls width=1}
-4-Hydroxybenzaldehyde. The two hydrogens beside the CHO stand to the left of benzene, and the two beside the OH stand to the right of it. Shifts of record 582 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; benzene in DMSO from @fulmer2010.
+4-Hydroxybenzaldehyde. The two hydrogens beside the CHO stand to the left of benzene, and the two beside the OH stand to the right of it. Shifts of record 582 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; benzene in DMSO from the tables of Fulmer and others [@fulmer2010].
 :::
 
 - A C=O on the ring *pulls*. The hydrogens beside it move to the left. In this molecule they stand at 7.76 ppm.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-quantum-chemistry/13-the-hartree-fock-method/exercises.md
-source_hash: 29422f77
+source_hash: dfb7cba3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Hai electron ở trong các orbital $a$ và $b$. Ở trạng thái I chúng khá
 :::
 
 ::: exercise exr:scf-prices-of-water {level=2 kind=data}
-Một định thức cho nước với bộ cc-pVTZ có các mức −36,61; −19,30; −15,72 và −13,73 eV, và một mức nằm sâu bên dưới ở −559,33 eV. Ánh sáng lấy electron ra khỏi nước ở 32,4; 18,72; 14,82 và 12,62 eV [@marie2024] (@fig:scf-ionize-water).
+Một định thức cho nước với bộ cc-pVTZ có các mức −36,61; −19,30; −15,72 và −13,73 eV, và một mức nằm sâu bên dưới ở −559,33 eV. Ánh sáng lấy electron ra khỏi nước ở 32,4; 18,7; 14,8 và 12,6 eV [@marie2024] (@fig:scf-ionize-water).
 
 - *(a)* Tính bốn chỗ lệch bằng eV và bằng phần trăm. Chúng lệch về phía nào?
 - *(b)* Hai sai số của định lí kéo ngược chiều nhau. Trong nước, bên nào thắng?

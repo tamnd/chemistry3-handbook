@@ -1,0 +1,49 @@
+# O2, chapter 3. Retinal in the pocket of rhodopsin turns, and one of three distances is measured. The still picture is
+# figs/O2/o2-03-retinal-on-lysine.py. The places are those of the crystal 1U19.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Measure: 1 C=N, 2 nitrogen to oxygen, 3 ring to end", vi: "Đo: 1 C=N, 2 nitơ đến oxygen, 3 vòng đến đầu mút"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -30
+    max: 30
+    step: 5
+    start: 0
+readout:
+  - key: length
+    label: {en: "Distance", vi: "Khoảng cách"}
+    unit: "Å"
+    digits: 2
+say:
+  bond:
+    en: "The bond C=N to lysine 296. It is short, as a double bond is."
+    vi: "Liên kết C=N với lysine 296. Nó ngắn, đúng như một liên kết đôi."
+  salt:
+    en: "From the nitrogen atom to the nearest oxygen atom of glutamate 113. This is no bond, and a plus and a minus stand face to face."
+    vi: "Từ nguyên tử nitơ đến nguyên tử oxygen gần nhất của glutamate 113. Đây không phải là liên kết: một dấu cộng và một dấu trừ đứng đối mặt nhau."
+  chain:
+    en: "From the carbon atom at the ring to the last one of the chain. This is the distance that grows when the light has done its work."
+    vi: "Từ nguyên tử carbon ở vòng đến nguyên tử carbon cuối cùng của mạch. Đây là khoảng cách sẽ tăng khi ánh sáng đã làm xong việc."
+# By hand from the places in the crystal. C15 (7.086, -1.859, 0.929) and N (8.268, -2.255, 0.476): the differences are 1.182, 0.396 and 0.453,
+# and the root of 1.759149 is 1.3263. N and O (10.583, -1.016, -1.76): 2.315, 1.239 and 2.236, the root of 11.894042. C6 (-2.691, 0.022,
+# -0.153) and C15: 9.777, 1.881 and 1.082, the root of 100.298614.
+checks:
+  - in: {pick: 1, turn: 0, tilt: 0}
+    out: {length: 1.326329144669603, say: bond}
+  - in: {pick: 1, turn: 90, tilt: 30}
+    out: {length: 1.326329144669603, say: bond}
+  - in: {pick: 2, turn: 0, tilt: 0}
+    out: {length: 3.448773985056138, say: salt}
+  - in: {pick: 3, turn: 0, tilt: 0}
+    out: {length: 10.014919570321073, say: chain}

@@ -1,0 +1,50 @@
+# P6, chapter 6. A function of J that is turned with its molecule, and its sign at one fixed place, the top. The still picture is
+# figs/P6/p6-06-sign-of-even-and-odd.py.
+inputs:
+  - key: j
+    label: {en: "The turning, J", vi: "Mức quay J"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn of the molecule, degrees", vi: "Góc quay của phân tử, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+readout:
+  - key: top
+    label: {en: "The function at the top (1 at the start)", vi: "Hàm số ở đỉnh (lúc đầu là 1)"}
+    unit: ""
+    digits: 3
+say:
+  start:
+    en: "The start. The grey dots keep this picture. Turn the molecule by 180 degrees, and its two protons have changed places."
+    vi: "Lúc đầu. Các chấm xám giữ lại hình này. Quay phân tử 180 độ thì hai proton của nó đổi chỗ cho nhau."
+  way:
+    en: "On the way. Go on to 180 degrees: only there do the two protons stand in each other's place."
+    vi: "Đang quay. Hãy quay tiếp đến 180 độ: chỉ ở đó hai proton mới đứng vào chỗ của nhau."
+  same:
+    en: "Half a turn, and the picture lies on the grey dots with the same signs. Even J keep their sign."
+    vi: "Nửa vòng, và hình nằm trùng lên các chấm xám với cùng dấu. J chẵn giữ nguyên dấu."
+  other:
+    en: "Half a turn, and the picture lies on the grey dots, but plus stands where minus stood. Odd J change their sign."
+    vi: "Nửa vòng, và hình nằm trùng lên các chấm xám, nhưng dấu cộng đứng ở chỗ của dấu trừ. J lẻ đổi dấu."
+# By hand, with c = cos(turn): J = 1 has c, J = 2 has (3 c^2 - 1)/2 and J = 3 has (5 c^3 - 3 c)/2. At 60 degrees c = 0.5, so these
+# are 0.5, -0.125 and -0.4375. At 180 degrees c = -1, and they are -1, 1 and -1.
+checks:
+  - in: {j: 0, turn: 180}
+    out: {top: 1, say: same}
+  - in: {j: 1, turn: 0}
+    out: {top: 1, say: start}
+  - in: {j: 1, turn: 180}
+    out: {top: -1, say: other}
+  - in: {j: 2, turn: 60}
+    out: {top: -0.125, say: way}
+  - in: {j: 2, turn: 180}
+    out: {top: 1, say: same}
+  - in: {j: 3, turn: 60}
+    out: {top: -0.4375, say: way}
+  - in: {j: 3, turn: 180}
+    out: {top: -1, say: other}

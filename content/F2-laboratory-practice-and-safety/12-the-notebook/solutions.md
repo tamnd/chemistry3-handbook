@@ -94,7 +94,7 @@ The wrong dish was taken off. The yield is 4.7 g, or 94 %. The line of 14:12 sav
 ::: solution exr:nbk-slip-in-the-balance
 Two dishes were weighed. At 14:12 all of the liquid went into dish 1. In the sum stands 35.6 g, and this is dish 2. So
 
-$$ 45.9 - 41.2 = \qty{4.7}{g}, \qquad \frac{4.7}{5.0} = 0.94 = 94\,\%. $$
+$$ \qty{45.9}{} - \qty{41.2}{} = \qty{4.7}{g}, \qquad \frac{\qty{4.7}{}}{\qty{5.0}{}} = \qty{0.94}{} = 94\,\%. $$
 
 One line goes through 10.3 g and one through 206 %. Beside them stand the new values with "dish 1 and not dish 2, see 14:12", the date and a letter. The raw lines stay as they are, because none of them is wrong.
 
@@ -146,7 +146,7 @@ Change only one of the two next time. If you change both, the page cannot tell y
 ::: solution exr:nbk-yield-with-doubt
 The crystals have $36.1 - 28.4 = 7.7$ g, so the yield is $7.7/10.0 = 77\,\%$. Each reading can be off by 0.05 g. The crystals come from two readings, so they have 7.6 to 7.8 g. The start is one reading, 9.95 to 10.05 g. The limits are
 
-$$ \frac{7.6}{10.05} = 75.6\,\% \quad \text{and} \quad \frac{7.8}{9.95} = 78.4\,\%. $$
+$$ \frac{\qty{7.6}{}}{\qty{10.05}{}} = \qty{75.6}{}\,\% \quad \text{and} \quad \frac{\qty{7.8}{}}{\qty{9.95}{}} = \qty{78.4}{}\,\%. $$
 
 The second day gives 79 percent, between 77.6 and 80.4 percent. The two ranges overlap, from 77.6 to 78.4 percent. So one true yield could stand behind both days. The honest sentence is "77 and 79 percent, and our scale cannot tell them apart". With steps of 0.01 g it could.
 

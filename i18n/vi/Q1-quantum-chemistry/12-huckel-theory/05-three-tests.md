@@ -1,7 +1,7 @@
 ---
 title: Ba phép thử
 source: content/Q1-quantum-chemistry/12-huckel-theory/05-three-tests.md
-source_hash: 560e0497
+source_hash: a43386bc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho hydrogen vào một liên kết đôi thì nhiệt toả ra. Cho nó vào ba
 Hai phân tử, một chữ cái, và lệch nhau hai lần (@fig:huc-heats-of-six). Lỗi không nằm ở các phép đo. O1 có cùng nhiệt ấy với một giá trị tốt hơn cho butane, và tìm được 15,6 kJ/mol thay cho 17,0 (@ex:cjg-fifteen). Với giá trị đó thì $\beta$ còn nhỏ hơn nữa, 33 kJ/mol. Trong bài thực hành ở cuối chương, bạn tự tính tất cả những điều này và đi tìm lí do (@lab:huc-what-is-beta).
 
 ::: figure fig:huc-heats-of-six {fig=q1-12-heats-of-six width=1}
-Nhiệt toả ra khi thêm hydrogen, cho bốn phân tử. Phần nhạt là phần còn thiếu so với các liên kết đôi riêng rẽ. Nhiệt tạo thành của các chất khí lấy từ @linstrom2026.
+Nhiệt toả ra khi thêm hydrogen, cho bốn phân tử. Phần nhạt là phần còn thiếu so với các liên kết đôi riêng rẽ. Nhiệt tạo thành của các chất khí lấy từ NIST Chemistry WebBook [@linstrom2026].
 :::
 
 ## Độ dài {#sec:huc-length}
@@ -33,7 +33,7 @@ $$ \ell = \qty{154.9}{pm} - p \cdot \qty{22.7}{pm}, $$ {#eq:huc-length}
 và không liên kết nào lệch quá 3 pm. Với một bảng các số không và số một thì đó là kết quả tốt. Nhờ nó, bạn đoán được độ dài của một liên kết mà chưa ai đo.
 
 ::: figure fig:huc-order-against-length {fig=q1-12-order-against-length width=1}
-Bậc liên kết từ mô hình và độ dài đo được. Số liệu cho các phân tử lấy từ @nistgeometry2022, cho than chì lấy từ @trucano1975. Đường thẳng được vẽ cho khớp với chín điểm.
+Bậc liên kết từ mô hình và độ dài đo được. Số liệu cho các phân tử lấy từ các bảng hình học của NIST [@nistgeometry2022], cho than chì lấy từ Trucano và Chen [@trucano1975]. Đường thẳng được vẽ cho khớp với chín điểm.
 :::
 
 Hãy nhìn cả điểm lệch nhiều nhất. Đó là liên kết giữa của butadiene, dài hơn mức mà đường thẳng nói. Trong thực tế, các liên kết ngắn và dài của phân tử này khác nhau nhiều hơn mô hình tưởng. Cái bảng coi mọi cặp nguyên tử kề nhau là như nhau, mà một cái mạch thì không như vậy. Hãy nhớ điều này cho phép thử tiếp theo.
@@ -59,7 +59,7 @@ Một chữ cái và bốn giá trị. Độ lớn của $\beta$ từ hai nhiệ
 Khi mạch dài ra thì các mạch nói gì? @fig:huc-colours-of-chains vẽ năng lượng của ánh sáng theo khoảng chênh trong mô hình. Nếu mô hình đúng, các điểm sẽ nằm trên một đường thẳng đi qua số không. Chúng có đi xuống cùng với khoảng chênh, nhưng quá chậm, và chúng không hướng về số không. Trong mô hình, một mạch dài vô tận không có khoảng chênh, còn trong thực tế thì có. Các liên kết của nó ngắn và dài thay phiên nhau [@wikipediapolyacetylene2026], và điều này giữ cho hai mức ở đường biên cách xa nhau, như trong hình chữ nhật ở @sec:huc-square-gives-way.
 
 ::: figure fig:huc-colours-of-chains {fig=q1-12-colours-of-chains width=1}
-Năng lượng của ánh sáng được nhận vào, vẽ theo khoảng chênh ở đường biên tính theo đơn vị $\beta$, cho ethene và ba mạch. Các đường nét đứt đi qua số không, một đường với $\beta$ từ nhiệt của benzene và một đường với $\beta$ từ ánh sáng của ethene. Số liệu từ @clark2023 và @wikipediaconjugated2026.
+Năng lượng của ánh sáng được nhận vào, vẽ theo khoảng chênh ở đường biên tính theo đơn vị $\beta$, cho ethene và ba mạch. Các đường nét đứt đi qua số không, một đường với $\beta$ từ nhiệt của benzene và một đường với $\beta$ từ ánh sáng của ethene. Số liệu từ hai trang mở [@clark2023; @wikipediaconjugated2026].
 :::
 
 ## Chữ cái ấy giấu điều gì {#sec:huc-what-beta-hides}
