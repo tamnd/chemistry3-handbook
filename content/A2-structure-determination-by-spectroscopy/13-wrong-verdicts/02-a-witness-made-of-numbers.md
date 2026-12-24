@@ -65,7 +65,7 @@ On the bell curve a deviation $d$ has a chance that is proportional to $\exp(-d^
 
 ::: example ex:wrg-odds (A million to one)
 The squares of the deviations in @ex:wrg-two-lists add to $S_\mathrm{A} = 15.55$ and $S_\mathrm{B} = 129.60$. Take $\sigma = 2$ ppm. Then
-$$ \frac{129.60 - 15.55}{2 \times 2^2} = 14.26, \qquad \mathrm{e}^{14.26} \approx 1.6 \text{ million}. $$
+$$ \frac{\qty{129.60}{} - \qty{15.55}{}}{2 \times 2^2} = \qty{14.26}{}, \qquad \mathrm{e}^{\qty{14.26}{}} \approx \qty{1.6}{} \text{ million}. $$
 The odds are 1.6 million to one for A. In percent, A has 99.99994. Almost all of it comes from the two bad lines, whose squares are 54.8 and 67.2.
 :::
 
@@ -77,7 +77,7 @@ Where did $\sigma = 2$ ppm come from? From tests with *other* molecules. If your
 
 ::: example ex:wrg-wider-error (The same lists, a more careful person)
 Take $\sigma = 4$ ppm and change nothing else:
-$$ \frac{129.60 - 15.55}{2 \times 4^2} = 3.56, \qquad \mathrm{e}^{3.56} \approx 35 . $$
+$$ \frac{\qty{129.60}{} - \qty{15.55}{}}{2 \times 4^2} = \qty{3.56}{}, \qquad \mathrm{e}^{\qty{3.56}{}} \approx 35 . $$
 From 1.6 million to 35! Suspect A still leads, with 97 %. But three in a hundred is a chance that you meet in daily life.
 :::
 

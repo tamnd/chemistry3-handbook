@@ -1,0 +1,2 @@
+- Added: Chapter 7 of I1, "Boron and aluminium", in Vietnamese, with the Vietnamese labels of 41 figures.
+- Changed: I1 Chapter 7, displayed equations write their numbers with `\qty`. The values are the same.

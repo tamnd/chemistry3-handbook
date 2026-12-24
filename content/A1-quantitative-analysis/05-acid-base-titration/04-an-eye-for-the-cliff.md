@@ -85,7 +85,7 @@ The dye itself costs something as well, because it takes protons to change it. T
 
 ## A ruler of cabbage {#sec:abt-cabbage}
 
-Red cabbage has a set of dyes with more than one step, so its juice has more than one window (@fig:abt-cabbage). You met it in S13 and in P2. As a ruler for the pH it is better than a single dye. For an end point it is worse, because the colour goes on moving. Between pH 5 and 7 it goes from pink through violet to blue, and there is no first moment of anything.
+Red cabbage has a set of dyes with more than one step, so its juice has more than one window (@fig:abt-cabbage). You met it in S10 and in P2. As a ruler for the pH it is better than a single dye. For an end point it is worse, because the colour goes on moving. Between pH 5 and 7 it goes from pink through violet to blue, and there is no first moment of anything.
 
 ::: figure fig:abt-cabbage {fig=a1-05-cabbage-as-a-ruler width=1}
 The colours of cabbage juice against the pH. The colours are drawn after the real ones, and they depend on the cabbage. Below are the windows of three dyes.
