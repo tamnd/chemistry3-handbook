@@ -18,7 +18,7 @@ A living cell is not a glass of water. A third of its inside can be large molecu
 
 ## Where it goes
 
-In Chapter 13 you see how one measures what is over in a microsecond. In M4 enzymes come close to the limit, and some of them pass their partner on from one to the next, so that it never swims at all. In P7 you find the cloud of ions with its full theory. P12 has electrons that jump between two partners, and there the solvent is not only a holder: its motion *is* the way over the pass. O1 used the solvent to choose between two mechanisms (@mod:sub-solvent).
+In Chapter 13 you see how one measures what is over in a microsecond. In B6 enzymes come close to the limit, and some of them pass their partner on from one to the next, so that it never swims at all. In P7 you find the cloud of ions with its full theory. P12 has electrons that jump between two partners, and there the solvent is not only a holder: its motion *is* the way over the pass. O1 used the solvent to choose between two mechanisms (@mod:sub-solvent).
 
 ## Other books
 

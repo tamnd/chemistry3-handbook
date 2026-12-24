@@ -16,7 +16,7 @@ PKA = {
     "pentane-2,4-dione": (8.95, "iupac2026"), "ethyl 3-oxobutanoate": (10.68, "iupac2026"), "diethyl propanedioate": (13.3, "Bell 1959"),
     "ethanal": (16.7, "Reich"), "1-phenylethanone": (18.3, "Reich"), "acetone": (19.3, "O1"), "ethyl acetate": (25.6, "Amyes 1996"),
     "acetonitrile": (25, "Pearson 1953"), "acetamide C-H": (28.4, "Richard 2002"), "di(propan-2-yl)amine N-H": (36, "Reich"),
-    "pyridinium": (5.23, "iupac2026"), "imidazolium": (6.95, "iupac2026"), "pyrrole with a proton": (0.4, "source missing"),
+    "pyridinium": (5.23, "iupac2026"), "imidazolium": (6.95, "iupac2026"), "pyrrole with a proton": (-3.8, "wikipediapyrrole2026"),
     "trimethylammonium": (9.80, "iupac2026"), "methylammonium": (10.66, "O1"), "ammonium": (9.25, "O1"), "ammonia N-H": (35, "O1"),
     "water": (14.00, "O1"), "ethanol": (15.9, "O1"), "acetic acid": (4.76, "O1"), "phenol": (9.99, "O1")}
 ANILINIUM = {"4-amino": 6.16, "4-methoxy": 5.34, "4-methyl": 5.08, "none": 4.60, "4-chloro": 3.98, "4-bromo": 3.86, "4-cyano": 1.74,
@@ -32,8 +32,8 @@ HYDROLYSIS = {
     "methyl chloroacetate": 1.4e-5, "methyl dichloroacetate": 3.0e-4, "acetamide": 5.6e-12, "N-methylacetamide": 5.8e-13}
 LADDER = ("acyl chloride", "anhydride", "thioester", "ester", "amide", "carboxylate")
 
-# Table D: measured heats of hydrogenation of gases, in kJ/mol, with their errors (NIST WebBook)
-HYDROGENATION = {"cyclohexene": (-118.0, 6.0), "cyclohexa-1,3-diene": (-229.6, 0.4), "benzene": (-205.3, 0.6)}
+# Table D: measured heats of hydrogenation of gases, in kJ/mol, with their errors (NIST WebBook; Kistiakowsky 1936, corrected to 25 °C)
+HYDROGENATION = {"cyclohexene": (-118.6, 0.42), "cyclohexa-1,3-diene": (-229.6, 0.4), "benzene": (-205.3, 0.6)}
 
 # Table E: enol over keto form. Acetone is open and has no number here
 ENOL = {"ethanal": 5.8e-7, "pentane-2,4-dione": 0.27}
@@ -54,9 +54,9 @@ DOZENS = (
     ("a fatty acid grows by two carbons: the joining step", 7, "E* L"), ("a thiol adds to an enone at the far end", 8, "A"),
     ("a 1,3-diester, a base and an enone join at the far end", 8, "H E"))
 
-# Table G: bands of retinal in nm; the first two are open. Table H: specific rotations at 20 °C
+# Table G: bands of retinal in nm; the first two after Hong and Palczewski 2023. Table H: specific rotations at 20 °C
 # (glucose: Isbell and Pigman 1937, Table 3) and the shares of fructose in heavy water at 20 °C (Barclay 2012)
-BAND = {"retinal": (380, "open"), "retinal, imine with a proton": (440, "open"), "rhodopsin": (498, "")}
+BAND = {"retinal": (380, "Hong 2023"), "retinal, imine with a proton": (440, "Hong 2023"), "rhodopsin": (498, "")}
 TURN = {"alpha-glucose": 112.2, "beta-glucose": 18.7, "glucose at equilibrium": 52.7, "sucrose": 66.5, "fructose": -92.0}
 FRUCTOSE = {"beta six-ring": 68.2, "alpha six-ring": 2.7, "beta five-ring": 22.4, "alpha five-ring": 6.2, "open": 0.5}
 

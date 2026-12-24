@@ -247,7 +247,7 @@ Với câu 3, hãy nghĩ đến phần nhiệt phải rời khỏi muối ở nh
 :::
 
 ::: hint exr:low-glass-law
-Từ 140 K đến 200 K, hiệu của hai entropy thay đổi đúng bằng diện tích của 60 J/(mol K) chia cho $T$. Đó là một lôgarit.
+Từ 140 K đến 200 K, hiệu của hai entropy thay đổi đúng bằng diện tích của 60 J/(mol K) chia cho $T$. Đó là một logarit.
 :::
 
 ::: answer exr:low-glass-law

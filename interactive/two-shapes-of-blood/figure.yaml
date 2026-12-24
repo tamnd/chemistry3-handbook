@@ -1,0 +1,48 @@
+# B1, chapter 6. All residues of haemoglobin without oxygen (2DN2) and with it (2DN1), to turn. The still picture is
+# figs/B1/b1-06-two-shapes-switch.py. The distances are those of the irons.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape: 1 without oxygen, 2 with oxygen", vi: "Hình dạng: 1 không có oxygen, 2 có oxygen"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: beta
+    label: {en: "From the iron of one β chain to that of the other", vi: "Từ sắt của chuỗi β này đến sắt của chuỗi β kia"}
+    unit: "Å"
+    digits: 1
+  - key: alpha
+    label: {en: "From α to α", vi: "Từ α đến α"}
+    unit: "Å"
+    digits: 1
+  - key: pair
+    label: {en: "From α to β in one pair", vi: "Từ α đến β trong một cặp"}
+    unit: "Å"
+    digits: 1
+say:
+  t:
+    en: "Without oxygen. The gap between the two dark chains is wide. Now go to shape 2 and watch the lower pair turn."
+    vi: "Không có oxygen. Khe giữa hai chuỗi màu sẫm rộng. Hãy chuyển sang hình dạng 2 và xem cặp phía dưới xoay."
+  r:
+    en: "With oxygen. One pair of chains has turned against the other, and the gap between the two dark chains is narrow."
+    vi: "Có oxygen. Một cặp chuỗi đã xoay so với cặp kia, và khe giữa hai chuỗi màu sẫm hẹp lại."
+# From a second program (Python with numpy) with the irons in tenths of an angstrom.
+checks:
+  - in: {shape: 1, turn: 0, tilt: 0}
+    out: {beta: 39.50012658208, alpha: 34.11641833487, pair: 36.43144246389, say: t}
+  - in: {shape: 2, turn: 0, tilt: 0}
+    out: {beta: 34.94538596153, alpha: 34.09648075682, pair: 34.75125897, say: r}

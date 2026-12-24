@@ -32,7 +32,7 @@ say:
     vi: "Hàng thứ nhất đã dư OH⁻. Hàng thứ hai vẫn cần thêm."
   done:
     en: "Now the second row is done too. It needed six, twice as many."
-    vi: "Bây giờ hàng thứ hai cũng xong. Nó cần sáu, gấp đôi hàng kia."
+    vi: "Bây giờ hàng thứ hai cũng xong. Hàng này cần sáu, gấp đôi hàng kia."
   over:
     en: "Both rows have OH⁻ left over. In a glass with the dye both would be pink."
     vi: "Cả hai hàng đều dư OH⁻. Trong cốc có chất chỉ thị thì cả hai đều hồng."
