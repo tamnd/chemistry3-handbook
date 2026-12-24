@@ -75,7 +75,7 @@ You may also put the parts together again, as at the end of @ex:apt-ammonia-twel
 ::: misconception mis:apt-rounding (A fraction is a rounding error)
 **The idea:** "2.33 is about 2. The numbers in the laboratory are never whole either."
 
-**What is true:** Nothing here was measured, so there is nothing to round. All members of the sum are whole numbers, and the result is a count. 2.33 is not a bad 2. It is the sign that a step went wrong, and here the right result is 3 (@ex:apt-forgotten-factor).
+**What is true:** Nothing here was measured, so there is nothing to round. All members of the sum are whole numbers, and the result is a count. 2.33 is not a bad 2. It is the sign that a step went wrong, and here the right result is 3 (@ex:apt-forgotten-factor and @sec:apt-three-errors).
 
 We know of no study on this slip. It is easy to make for anybody who comes from a laboratory, where whole numbers are rare.
 :::

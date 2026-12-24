@@ -12,7 +12,7 @@ $$ a + b + 2e = 12, \qquad a + b - e = 0, \qquad a - b = 2 . $$
 Take the second line away from the first: $3e = 12$, so $e = 4$. Then $a + b = 4$ and $a - b = 2$, which gives $a = 3$ and $b = 1$. The set holds $3\mathrm{A_1} + \mathrm{A_2} + 4\mathrm{E}$. Count the directions to be sure: $3 + 1 + 4 \times 2 = 12$. None is lost.
 
 ::: figure fig:apt-by-looking {fig=f7-07-by-looking-first width=1}
-Taking apart by looking. Four times the row $\mathrm{E}$ comes off first, because it is the only one with a minus in the column of the turns. What is left has one single mirror sign.
+Taking apart by looking. Four times the row $\mathrm{E}$ comes off first, because it is the only one with a minus in the column of the turns. What is left is 4, 4, 2: four rows of signs, and one of them has a minus for the mirrors.
 :::
 
 This is honest work, and for a small table it is quick. You ask which single row can explain a number, take it away, and look at the rest. For the slip of paper from the opening it is hard: ten rows give ten equations with ten unknown numbers. We want a sum that finds *one* of the unknown numbers and does not care about the others.
