@@ -1,5 +1,5 @@
 ---
-title: Four wrong ideas about heat
+title: Four wrong ideas about flames and boilers
 ---
 
 In each box, stop after the question and answer it before you read on.

@@ -66,7 +66,7 @@ The temperature of a flame of methane that loses no heat, against the air. The t
 | smoke, mol for 1 mol of methane | 10.5 | 12.4 | 15.3 | 20.0 |
 | flame that loses no heat, °C | 2053 | 1796 | 1515 | 1207 |
 
-Did you predict "hotter"? There is a good reason for this answer. You blow on glowing charcoal, and it glows brighter. That is true, and it is another case. The charcoal has too *little* air, and each extra bit of air lets more carbon burn, so more heat is made in each second. The gas flame of our question already has enough. The extra air has nothing to burn, and it only wants to be warmed.
+Did you predict "hotter"? There is a good reason for this answer. You blow on glowing charcoal, and it glows brighter. That is true, and it is another case. The charcoal has too *little* air, and each extra bit of air lets more carbon burn, so more heat is made in each second. The gas flame of our question already has enough. The extra air has nothing to burn, and it only takes heat to get warm.
 
 ::: figure fig:enr-nitrogen-warms-too {fig=t1-09-nitrogen-warms-too width=1}
 What a flame of two molecules of methane has to warm, drawn as particles. With exactly enough air there are 15 molecules of nitrogen for 6 molecules that the reaction has made. With twice the air there are 30, and four molecules of oxygen are left over.

@@ -12,7 +12,7 @@ The gas in a pipe is not pure methane. With other gases in it, all numbers move 
 
 The readings of the boiler in winter are made up, too, and the page says so. If you know an open set of real ones, please tell us.
 
-The measured flames are from a page of the German Aerospace Center [@dlrflames2026]. We have read the table there, and not the papers behind it. The old measurements are from an article of 1911 [@britannica1911flame], and we have not read the papers of the people who made them. For the wood we have used the heating value of a paper about the wood of five trees, and taken the spruce [@xu2022], and a share of hydrogen that an encyclopedia gives for wood in general [@wikipediawood2026].
+The measured flames are from a page of the German Aerospace Center [@dlrflames2026]. We have read the table there, and not the papers behind it. The old measurements are from an article of 1911 [@britannica1911flame], and we have not read the papers of the people who made them. The heating value of the wood is from a paper about five kinds of trees, and we have taken the spruce [@xu2022]. Its share of hydrogen is one that an encyclopedia gives for wood in general [@wikipediawood2026].
 
 ## A word about words
 

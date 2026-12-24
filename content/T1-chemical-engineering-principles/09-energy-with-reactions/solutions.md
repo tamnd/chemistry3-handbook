@@ -80,7 +80,7 @@ Down means out, and up means in. Water and ammonia lie below the elements, so *(
 :::
 
 ::: answer exr:enr-dew-and-air
-*(a)* 19.0, 13.1 and 10.0 percent. *(b)* About 59, 51 and 46 °C. *(c)* With exactly enough air, and just a little with 50 percent excess. Not with twice the air. *(d)* See the solution.
+*(a)* 19.0, 13.1 and 10.0 percent. *(b)* About 59, 51 and 46 °C. *(c)* With exactly enough air, and a little with 50 percent excess. Not with twice the air. *(d)* See the solution.
 :::
 
 ::: solution exr:enr-dew-and-air
@@ -120,7 +120,7 @@ Down means out, and up means in. Water and ammonia lie below the elements, so *(
 
 *(c)* The smoke is 4 mm wide, the walls stay at 2 mm, and the water gets 94 mm. What the smoke does not take, the water has.
 
-*(d)* $9.4 \times 2/3 = 6.3$ percent. On the curve this is at about 142 °C. With the rule: $6.3/0.0535 = 117$ degrees above 25 °C.
+*(d)* $9.4 \times 2/3 = 6.27$ percent. On the curve this is at about 142 °C. With the rule: $6.27/0.0535 = 117$ degrees above 25 °C.
 
 *(e)* The bands show the whole and its parts, for one temperature. The curve shows how one part changes, for all temperatures. You see in the bands that the loss is small, and in the curve that it grows evenly.
 :::
@@ -134,7 +134,7 @@ Down means out, and up means in. Water and ammonia lie below the elements, so *(
 
 *(b)* $0.8 \times 17.4 - 0.2 \times 2.44 = 13.4$ MJ.
 
-*(c)* The dry part stays, 500 kg. It is 80 percent of the weight now, so the wood weighs $500/0.8 = 625$ kg. The tree gives $1000 \times 7.48 = 7480$ MJ fresh and $625 \times 13.43 = 8395$ MJ dried.
+*(c)* The dry part stays, 500 kg. It is 80 percent of the weight now, so the wood weighs $500/0.8 = 625$ kg. The tree gives $1000 \times 7.48 = 7480$ MJ fresh and $625 \times 13.43 = 8394$ MJ dried.
 
 *(d)* One *kilogram* gives $13.4/7.5 = 1.8$ times as much, because there is more wood in it. The *tree* gives 12 percent more. The air did for nothing what the fire had to do before. And fresh wood burns badly and with much smoke, but this is not in our account.
 
