@@ -10,8 +10,8 @@ Now take the table and get the two numbers out of it. We do it twice. The first 
 
 The law speaks of a rate at a known amount of substrate. In a run the substrate gets less all the time. Only at the start do you know what is in the tube, namely what you put in. So you need the slope of each run *at time zero* (@fig:mmk-start).
 
-::: figure fig:mmk-start {fig=b1-08-start-of-a-run width=0.95}
-The run with 41.6 mmol/L. The line through zero and the first sample is steeper than the line to the later ones. The slope at zero must be a bit steeper still.
+::: figure fig:mmk-start {fig=b1-08-start-of-a-run width=0.97}
+The run with 41.6 mmol/L. The line through zero and the first sample is steeper than the dashed one to the sample at 91 minutes. The second sample lies a bit above the first line, because each sample has its scatter. The slope at zero must be steeper than both lines.
 :::
 
 There is a difficulty. Nobody can take a sample at time zero. The first sample of this run comes after ten minutes, and in the run with 83 mmol/L after nearly fifty. You have to go back to zero with a ruler, or with a rule of calculation, and different people do this in different ways.
@@ -24,7 +24,7 @@ In @lab:cat-invertase you did it like this: divide the product by the time for e
 
 Before you compute anything, guess. Draw a curve through the five dots by hand (@fig:mmk-first-guess). Where will it flatten? About at 0.8. Half of it is 0.4, and there the curve is left of the first dot, at some 15 or 20 mmol/L. So you have both numbers after half a minute, and no machine can tell you nonsense from now on.
 
-::: figure fig:mmk-first-guess {fig=b1-08-first-guess width=0.95}
+::: figure fig:mmk-first-guess {fig=b1-08-first-guess width=0.97}
 The five starting rates and a curve by hand. Guess the flat end first, go to half of it, and read the substrate there.
 :::
 
@@ -147,11 +147,11 @@ The runs for three pairs of numbers. *Left:* $K_\mathrm{M}$ too small. *Middle:*
 
 You will find a surprise. Make $K_\mathrm{M}$ a bit too large, and the fit gets worse. Now make $r_\mathrm{max}$ larger as well, and most of the damage is repaired. With 16.4 and 0.764 the sum is 0.0094. With $K_\mathrm{M}$ = 20 it goes up to 0.030 if you leave $r_\mathrm{max}$ where it is, and only to 0.012 if you raise $r_\mathrm{max}$ to 0.84. *The two numbers can lie together.* On a map of the sum this is a long, narrow valley (@fig:mmk-valley).
 
-::: figure fig:mmk-valley {fig=b1-08-valley-of-the-fit width=0.95}
+::: figure fig:mmk-valley {fig=b1-08-valley-of-the-fit width=0.97}
 The sum of the squares as a map, computed for the 29 samples. The dot is the best pair. The inner line holds the pairs that are about one standard error away, and it is long and thin. The dashed line has all pairs with the same ratio $r_\mathrm{max}/K_\mathrm{M}$.
 :::
 
-The valley runs roughly along the dashed line. On that line the ratio $r_\mathrm{max}/K_\mathrm{M}$ stays the same, and by @eq:mmk-low-end this ratio is the slope at low substrate. In percent, our samples know $K_\mathrm{M}$ to 7.6 and $r_\mathrm{max}$ to 3.6. They know the ratio to 4.4, better than $K_\mathrm{M}$ itself. When you read two constants of an enzyme in a paper, remember that their errors come as a pair.
+The valley leans the same way as the dashed line, and it is less steep. On the dashed line the ratio $r_\mathrm{max}/K_\mathrm{M}$ stays the same, and by @eq:mmk-low-end this ratio is the slope at low substrate. In percent, our samples know $K_\mathrm{M}$ to 7.6 and $r_\mathrm{max}$ to 3.6. They know the ratio to 4.4, better than $K_\mathrm{M}$ itself. When you read two constants of an enzyme in a paper, remember that their errors come as a pair.
 
 ::: example ex:mmk-leave-one-out (Take one run away)
 Fit again with one run left out, five times.

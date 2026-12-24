@@ -82,14 +82,14 @@ For substrate A the ratio $k_\mathrm{cat}/K_\mathrm{M}$ is $10^6$ L/(mol s), and
 :::
 
 ::: figure fig:mmk-two-in-one {fig=b1-08-two-substrates-one-seat width=0.97}
-Two substrates in one tube, as in the example (computed, with $K_\mathrm{M}$ = 1 mmol/L and 1000 acts in a second for A, 0.1 mmol/L and 1 act for B). *Left:* the pockets at one moment. *Right:* what is left of each. A is nearly used up before B begins to fall.
+Two substrates in one tube, as in the example (computed, with $K_\mathrm{M}$ = 1 mmol/L and 1000 acts in a second for A, 0.1 mmol/L and 1 act for B). *Left:* the pockets at one moment. *Right:* what is left of each. When one percent of A is left, B has lost less than five percent.
 :::
 
 Look at the pockets in the figure. At that moment B sits in ten of the twelve, and A in one. Whoever counts the seats would bet on B. But the one A is gone after a thousandth of a second and the next one comes, while each B stays for a second.
 
 This is how an enzyme "chooses", although it chooses nothing. Seats are taken by chance, and one kind of guest is turned into product more often for each time that it meets an empty pocket. A cell has thousands of substances in the same water, and this ratio keeps their reactions apart.
 
-::: figure fig:mmk-check-better {fig=b1-08-check-better-enzyme width=0.95}
+::: figure fig:mmk-check-better {fig=b1-08-check-better-enzyme width=0.97}
 For the check below. Equal amounts of two enzymes that work on the same substrate (invented).
 :::
 

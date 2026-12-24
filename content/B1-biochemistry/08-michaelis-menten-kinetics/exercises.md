@@ -66,7 +66,7 @@ The grey curve in @fig:mmk-problem-twice belongs to one amount of an enzyme. *A*
 - *(d)* Which curve could come from a changed enzyme whose pocket finds the substrate as before, and which works twice as fast?
 :::
 
-::: figure fig:mmk-problem-twice {fig=b1-08-problem-twice-the-enzyme width=0.95}
+::: figure fig:mmk-problem-twice {fig=b1-08-problem-twice-the-enzyme width=0.97}
 For @exr:mmk-twice-the-enzyme. Four curves with invented numbers.
 :::
 
@@ -79,7 +79,7 @@ How much sucrose is in the juice of a sugar beet? One can ask invertase. On pape
 - *(d)* Why does nobody use the juice without water?
 :::
 
-::: figure fig:mmk-problem-beet {fig=b1-08-problem-beet-juice width=0.95}
+::: figure fig:mmk-problem-beet {fig=b1-08-problem-beet-juice width=0.97}
 For @exr:mmk-beet-juice. The curve of the enzyme and the two rates. Follow each one to the right and down.
 :::
 

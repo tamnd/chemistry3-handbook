@@ -45,7 +45,7 @@ The **Michaelis constant** $K_\mathrm{M}$ of an enzyme for a substrate is the co
 
 Test the definition on the law: with $[\mathrm{S}] = K_\mathrm{M}$ the fraction is $K_\mathrm{M}/(2K_\mathrm{M})$, one half. So $K_\mathrm{M}$ is a mark on the axis of the *substrate*. It does not say how fast the enzyme is, and it does not change when you take more enzyme. (Most books in English write $v$ and $V_\mathrm{max}$ for our $r$ and $r_\mathrm{max}$. The law is the same.)
 
-::: figure fig:mmk-curve {fig=b1-08-field-saturation-curve width=0.95}
+::: figure fig:mmk-curve {fig=b1-08-field-saturation-curve width=0.97}
 The law without units: the rate as a share of the highest one, against the substrate in multiples of $K_\mathrm{M}$. The curve comes near its limit slowly. At nine times $K_\mathrm{M}$ it is still ten percent below.
 :::
 
@@ -85,7 +85,7 @@ Twice the substrate gives twice the rate. The pockets are nearly all empty, so *
 
 *Far above* $K_\mathrm{M}$ you may leave out $K_\mathrm{M}$. Then $r \approx r_\mathrm{max}$, a flat line. The pockets are nearly all full, and the *work in the pocket* is what limits the rate.
 
-::: figure fig:mmk-two-ends {fig=b1-08-straight-start-flat-end width=0.95}
+::: figure fig:mmk-two-ends {fig=b1-08-straight-start-flat-end width=0.97}
 The curve between its two lines. The straight start and the flat end cross exactly above $K_\mathrm{M}$, and there the curve is at half of the height.
 :::
 

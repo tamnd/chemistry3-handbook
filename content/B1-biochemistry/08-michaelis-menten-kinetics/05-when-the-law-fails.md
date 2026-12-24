@@ -19,7 +19,7 @@ In a test tube there is a molecule of enzyme for a thousand or a million of subs
 In the first moment all pockets are empty, and no product comes. They have to fill first. That takes a time of about
 $$ \tau = \frac{1}{k_1[\mathrm{S}] + k_{-1} + k_\mathrm{cat}} = \frac{1}{k_1([\mathrm{S}] + K_\mathrm{M})}. $$ {#eq:mmk-first-moment}
 
-::: figure fig:mmk-slow-start {fig=b1-08-slow-start width=0.95}
+::: figure fig:mmk-slow-start {fig=b1-08-slow-start width=0.97}
 The first three milliseconds, computed from the scheme without a steady state (invented constants). The pockets fill, and then the product grows along a straight line. That line, followed back, meets the axis at the time $\tau$.
 :::
 

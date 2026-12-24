@@ -19,7 +19,7 @@ Two invented enzymes with one curve. *Left:* the rate as a share of the highest 
 ::: misconception mis:mmk-graph-and-scheme (The graph is one topic and the scheme is another one)
 In interviews, students could read a curve of an enzyme and could explain a scheme with arrows, and many could not say what one had to do with the other [@rodriguez2019a]. Try it yourself. Point to the place in @fig:mmk-curve at which nearly all enzyme is ES. Point to the place at which most of it is E.
 
-All is ES far to the right, and most is E at the left end. At $K_\mathrm{M}$ it is half and half. The height of the curve is the share of ES, no more and no less (@fig:mmk-seats). So each time you see such a curve, ask: which state of the pocket is the common one here?
+All is ES far to the right, and most is E at the left end. At $K_\mathrm{M}$ it is half and half. The height of the curve is the share of ES, no more and no less (@fig:mmk-seats). So each time you see such a curve, ask: which state of the pocket is the common one here? If you are not sure, go back to @sec:mmk-count-seats.
 :::
 
 ::: misconception mis:mmk-works-harder (More substrate makes the enzyme work harder)

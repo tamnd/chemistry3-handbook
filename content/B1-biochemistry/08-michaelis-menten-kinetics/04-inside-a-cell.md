@@ -16,7 +16,7 @@ $$ \frac{r(2x)}{r(x)} = \frac{2(1 + x)}{1 + 2x}. $$ {#eq:mmk-doubling}
 An enzyme far below its $K_\mathrm{M}$ follows its substrate. If twice as much comes, it does nearly twice as much, and the substrate does not pile up. But most of its pockets are empty, and the cell has made them all. An enzyme far above its $K_\mathrm{M}$ is used well, and it cannot react to anything (@fig:mmk-dose).
 
 ::: figure fig:mmk-dose {fig=b1-08-dose-and-response width=0.97}
-The substrate doubles at three places on the curve. The arrow to the right is always a factor of two. The arrow upwards gets shorter and shorter.
+The substrate doubles at three places on the curve. Both axes are scales of powers of ten, so equal lengths are equal factors. The arrow to the right is always a factor of two. The arrow upwards gets shorter and shorter, with a factor of 1.83, 1.33 and 1.05.
 :::
 
 Near $K_\mathrm{M}$ an enzyme has something of both: half of the pockets are used, and the rate still answers. This is an argument for enzymes that work near their $K_\mathrm{M}$, and you will find it in many books. It says what such an enzyme can do. It does not say how many enzymes in a real cell are there. For that one has to measure both the substrate and $K_\mathrm{M}$, and we have found no open table of both that we could check.
