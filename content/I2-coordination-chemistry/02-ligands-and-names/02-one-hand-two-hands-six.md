@@ -9,7 +9,7 @@ Some molecules have more than one atom that passes the three questions. If two o
 F4 told you the pictures for it, teeth and a claw (@sec:cpx-teeth). Now we need the number.
 
 ::: definition def:lig-denticity (Denticity) {lean="none: a definition, with nothing to prove"}
-The **denticity** of a ligand is the number of its donor atoms that are bound to one and the same metal atom. The word comes from the Latin word for tooth. A ligand with two or more of them on one metal is a **chelate** ligand.
+The **denticity** of a ligand is the number of its donor atoms that are bound to one and the same metal atom. The word comes from the Latin word for tooth. A ligand with two or more of them on one metal is a *chelate* ligand.
 :::
 
 Read the definition once more and look for the small word *are*. It does not say "can be". The denticity belongs to a ligand *in a complex*. Carbonate holds cobalt with two of its oxygen atoms in $\ce{[Co(CO3)(NH3)4]+}$ and with only one in $\ce{[Co(CO3)(NH3)5]+}$. It is the same ion. In the first complex four ammonia leave two places free, and carbonate takes both. In the second one five ammonia leave only one, and the other hand of carbonate stays empty. So when somebody asks "how many teeth has carbonate", the honest answer is a question: where?
@@ -18,7 +18,7 @@ Read the definition once more and look for the small word *are*. It does not say
 Ligands with one, two, three, four and six hands. Each has its short name, if it has one. The number is the largest one that is common for *one* metal; a ligand can also use fewer.
 :::
 
-::: rule rule:lig-count-donors (Count the donor atoms)
+::: remark rem:lig-count-donors (Count the donor atoms)
 The coordination number of a metal is the sum of the donor atoms that touch it. For each kind of ligand multiply the number of ligands by the denticity, and add up:
 $$
 \text{coordination number} = n_1 d_1 + n_2 d_2 + \cdots
@@ -44,7 +44,7 @@ So far en was a word with two hands. Now look at it.
 The ion $\ce{[Ni(en)3]^2+}$ from a crystal at 293 K. One of the three ligands is in colour. On the screen you can turn the ion and measure: from the nickel to a nitrogen, from nitrogen to nitrogen, and the angle between them. The hydrogen atoms are left out. Crystallography Open Database, record 2300357 [@cod2300357].
 :::
 
-Five atoms make a ring: nickel, nitrogen, carbon, carbon, nitrogen. The angle at the nickel in this ring is called the **bite**. If the six neighbours stood at the corners of a perfect octahedron, each angle between two that are side by side would be 90°. The bite of en on nickel is 81.9°. The molecule is a little too short for the place. It pulls its two nitrogen atoms together, and the octahedron leans.
+Five atoms make a ring: nickel, nitrogen, carbon, carbon, nitrogen. The angle at the nickel in this ring is called the *bite*. If the six neighbours stood at the corners of a perfect octahedron, each angle between two that are side by side would be 90°. The bite of en on nickel is 81.9°. The molecule is a little too short for the place. It pulls its two nitrogen atoms together, and the octahedron leans.
 
 ::: example ex:lig-bite-of-en (How far apart are the two hands?)
 *The question.* The nitrogen atoms are 213.2 pm from nickel, and the angle at the nickel is 81.9°. How far are the two nitrogen atoms from each other?
@@ -56,7 +56,7 @@ Five atoms make a ring: nickel, nitrogen, carbon, carbon, nitrogen. The angle at
 *Compare.* The crystal says 279.6 pm. For a bite of 90° they would have to be $2 \times 213.2 \times \sin 45° = 302$ pm apart. So 22 pm are missing, and the ligand has no more to give.
 :::
 
-Has it really no more to give? Here is something that surprised us. By itself, in its own cold crystal, the molecule en is stretched out. Its nitrogen atoms are 384.5 pm apart [@cod2100664]. They look away from each other. To bite, it must first *fold*: turn round the bond in the middle until both hands are on one side. Then the distance is about 280 pm. You could say that en has no bite of its own. It gets one when there is something to bite.
+Is there no more to give? Here is something that surprised us. By itself, in its own cold crystal, the molecule en is stretched out. Its nitrogen atoms are 384.5 pm apart [@cod2100664]. They look away from each other. To bite, it must first *fold*: turn round the bond in the middle until both hands are on one side. Then the distance is about 280 pm. You could say that en has no bite of its own. It gets one when there is something to bite.
 
 Now give the same molecule to five metals.
 
@@ -104,7 +104,7 @@ Two ligands that hold with two oxygen atoms and make flat rings. Oxalate is stif
 
 And seven? Add one more carbon to the chain, and you have butane-1,4-diamine. On paper it closes a ring of seven atoms without trouble. In a crystal with silver it did not do it. Each silver ion there has two nitrogen neighbours, at 213.4 and 213.8 pm, and they belong to *two different molecules* [@cod2203000]. Each molecule holds one silver with its left hand and the next silver with its right hand, and so on through the whole crystal. A long chain has so many ways to lie that its second hand seldom comes back to the first metal by itself. Let us be fair to the seven-ring, though. Silver with two neighbours has them across from each other, and no short chain can reach that far. The crystal shows what the ligand *can* do instead. It does not show that a ring of seven is impossible, and with other ligands such rings exist.
 
-::: rule rule:lig-ring-size (The size of the ring)
+::: remark rem:lig-ring-size (The size of the ring)
 Rings of five and of six atoms, the metal counted, fit two neighbouring places of an octahedron with little strain. A ring of four fits badly and still occurs. From seven on the second hand often holds another metal.
 :::
 
@@ -118,7 +118,7 @@ Back to the bottle in the shower. The word EDTA stands for a molecule with *two*
 The ion $\ce{edta^4-}$ with its six hands marked: two nitrogen atoms, and one oxygen atom from each of the four acid groups. The other four oxygen atoms have lone pairs too, but a second hand of the same group would need a ring of four. How the molecule looks when it is closed round a metal you see in F4 (@sec:cpx-six) and, with its energy, in Chapter 11.
 :::
 
-Count the rings that close. One goes over the bridge of the two nitrogen atoms, and one goes over each arm. That makes five, and each of the five has five atoms. Somebody has planned this molecule with @rule:lig-ring-size in his head, or he had luck.
+Count the rings that close. One goes over the bridge of the two nitrogen atoms, and one goes over each arm. That makes five, and each of the five has five atoms. Somebody has planned this molecule with @rem:lig-ring-size in his head, or he had luck.
 
 But be careful with "six". EDTA has ten atoms with lone pairs, and it uses six. And a metal that is large enough can take still more neighbours beside it. Iron(III) with edta keeps one water as well, and then it has seven [@wikipediaedta2026]. The hands of the ligand and the places of the metal are two numbers, and they need not be equal.
 

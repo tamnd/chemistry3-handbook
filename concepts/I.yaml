@@ -194,7 +194,7 @@
     vi: phối tử
   forms:
     en: [ligands]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/01-what-can-hold
   prerequisites: [coordination-complex, lewis-structure]
 - id: crystal-field-splitting
   term:
@@ -246,13 +246,13 @@
     vi: nguyên tử cho
   forms:
     en: [donor atoms]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/01-what-can-hold
   prerequisites: [ligand]
 - id: denticity
   term:
     en: denticity
     vi: dung lượng phối trí
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/02-one-hand-two-hands-six
   prerequisites: [donor-atom]
 - id: bridging-ligand
   term:
@@ -260,7 +260,7 @@
     vi: phối tử cầu nối
   forms:
     en: [bridging ligands]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/03-between-two-metals
   prerequisites: [ligand]
 - id: linkage-isomers
   term:

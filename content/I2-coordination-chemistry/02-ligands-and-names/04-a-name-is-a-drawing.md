@@ -8,7 +8,7 @@ title: A Name Is a Drawing
 
 F4 gave the rules for writing a name (@def:cpx-order-of-ligands). They are made for the one who writes. The one who reads does better to start at the *end*. The end says which atom goes into the middle and what it counts as. Then you put the ligands round it, one after the other.
 
-::: rule rule:lig-name-in-order (From a name to a drawing)
+::: remark rem:lig-name-in-order (From a name to a drawing)
 1. *The metal.* Take it from the end of the name. The ending -ate tells you that the whole thing is negative.
 2. *The Roman number.* It is the oxidation number of the metal. It is **not** the charge of the ion.
 3. *The ligands.* Cut the name where a ligand begins. The word before it says how many: di, tri, tetra, or bis, tris, tetrakis before a name in brackets.
@@ -40,6 +40,22 @@ The name of the ion, cut into its parts, and each part in the drawing. The same 
 This ion is known since 1863, and the salt has a shorter name, by which you can still find it: *Reinecke's salt*. It is the name of a man. If you have never seen the salt, the name of the man tells you nothing at all. The long name tells you the drawing, and it tells it to somebody who has never heard of Mr Reinecke. This is what long names are for.
 
 Do we have to use them all the time? No. Even chemists say "Reinecke's salt" and "hexol" when they talk to each other. The hexol ion has a name by the rules too, with three pairs of brackets one inside the other. No reader needs it, and nobody ever recognized the ion by it. If a name gets longer than the drawing, *draw*.
+
+## What does the metal count as? {#sec:lig-metal-charge}
+
+Point 2 of the rule gives you the number of the metal, if you have the name. Often you have only the formula. Then you do the sum of F4 (@eq:cpx-charge) from the other end: take the charge of the whole ion, and take away what the ligands bring.
+
+::: example ex:lig-charge-of-the-metal (Three metals and what they count as)
+*The question.* What is the oxidation number of the metal in $\ce{[Fe(CN)6]^4-}$, in $\ce{[Co(edta)]-}$ and in $\ce{[PtCl2(NH3)2]}$?
+
+*The first.* Six cyanide ions bring $6 \times (-1) = -6$. The whole ion has −4. So iron counts as $-4 - (-6) = +2$: iron(II).
+
+*The second.* The ion $\ce{edta^4-}$ brings −4, all in one piece. The whole has −1. So cobalt counts as $-1 - (-4) = +3$: cobalt(III).
+
+*The third.* Two chlorides bring −2, two ammonia bring nothing, and the whole has no charge. So platinum counts as $0 - (-2) = +2$: platinum(II).
+
+*Look back.* The metal has a plus each time. The whole ion has a minus twice and a zero once. And the number of hands did not enter the sum at all: edta holds with six atoms, and it brings four charges.
+:::
 
 ## κ says where {#sec:lig-kappa}
 

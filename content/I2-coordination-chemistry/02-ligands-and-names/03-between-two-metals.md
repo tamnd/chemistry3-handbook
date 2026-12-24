@@ -13,7 +13,7 @@ Hydroxide at one metal and between two. On the left the oxygen has two lone pair
 :::
 
 ::: definition def:lig-bridge (Bridging ligand and μ) {lean="none: a definition, with nothing to prove"}
-A ligand that is bound to two or more metal atoms at the same time is a **bridging ligand**. In a name or a formula the Greek letter **μ** stands before it. When it joins more than two, a small number says how many: μ₃ holds three.
+A ligand that is bound to two or more metal atoms at the same time is a **bridging ligand**. In a name or a formula the Greek letter μ stands before it. When it joins more than two, a small number says how many: μ₃ holds three.
 :::
 
 The letter μ is read "mew", like the sound of a cat. In names it says one thing: *this one stands between*. (In Chapter 6 the same letter is a magnetic moment. The two never stand in the same place.)
