@@ -1,7 +1,7 @@
 ---
 title: Cao bao nhiêu, lâu bấy nhiêu
 source: content/O1-organic-chemistry-i/07-the-energy-hill/02-how-high-how-long.md
-source_hash: 568e80ed
+source_hash: 03413551
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,10 @@ Chất A biến thành B qua một ngọn đèo cao $\Delta G^\ddagger_\mathrm{B
 $$ \text{tốc độ đến B} = k_\mathrm{B}\,[\mathrm{A}], \qquad \text{tốc độ đến C} = k_\mathrm{C}\,[\mathrm{A}]. $$
 Chia hai vế cho nhau. Nồng độ mất đi, và thời gian mất theo. Ở mọi lúc, B và C được tạo ra theo tỉ số $k_\mathrm{B}/k_\mathrm{C}$, nên tất cả những gì đã tạo ra cũng theo tỉ số ấy. Bây giờ đặt các chiều cao vào. Số lần thử của hai lối như nhau nên cũng mất đi:
 $$ \frac{\text{lượng B}}{\text{lượng C}} = \frac{e^{-\Delta G^\ddagger_\mathrm{B}/RT}}{e^{-\Delta G^\ddagger_\mathrm{C}/RT}} = e^{\Delta/RT}, \qquad \Delta = \Delta G^\ddagger_\mathrm{C} - \Delta G^\ddagger_\mathrm{B}. $$ {#eq:hil-ratio}
+:::
+
+::: lean der:hil-ratio-from-difference
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra bước đi từ hai tốc độ đến @eq:hil-ratio, với mọi chiều cao và mọi nhiệt độ lớn hơn không. Đèo thấp hơn luôn có hằng số lớn hơn. Có hai điều được đưa vào như có sẵn: lúc đầu chưa có B và chưa có C, và hai lối có số lần thử như nhau. Trong phản ứng thật, hai số lần thử ấy khác nhau, thường chỉ hơn kém nhau một thừa số nhỏ.
 :::
 
 Chỉ có *hiệu* của hai ngọn đồi là đáng kể. Chúng cao 60 và 66, hay 120 và 126 kJ/mol, thì thời gian bạn đợi sẽ khác, còn các phần bạn thu được thì không.

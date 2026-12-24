@@ -1,7 +1,7 @@
 ---
 title: Đèo trông giống láng giềng của nó
 source: content/O1-organic-chemistry-i/07-the-energy-hill/05-the-pass-looks-like-its-neighbour.md
-source_hash: 36ed3986
+source_hash: 06ff9f3d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ $$ x^\ddagger = \frac12 + \frac{\Delta}{8E_0}. $$ {#eq:hil-place-of-the-pass}
 Chiều cao ở chỗ này là
 $$ E = 4E_0\left(x^\ddagger\right)^2 = E_0\left(1 + \frac{\Delta}{4E_0}\right)^2. $$ {#eq:hil-height-of-the-pass}
 Khi $\Delta = 0$, đèo nằm ở giữa và có chiều cao $E_0$. Vì thế ta đã chọn chữ này.
+:::
+
+::: lean der:hil-early-or-late
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-place-of-the-pass và @eq:hil-height-of-the-pass, và rằng hai đường cong chỉ cắt nhau ở một chỗ. Nó cũng đã kiểm tra rằng đèo nằm muộn đúng khi đường đi lên dốc, và nằm trước điểm cuối đúng khi $\Delta$ nhỏ hơn $4E_0$. Hai parabol giống nhau là mô hình. Không chứng minh nào nói được một phân tử thật theo mô hình ấy sát đến đâu.
 :::
 
 Rudolph Marcus dùng phép tính này cho những electron nhảy từ chỗ này sang chỗ khác, và về sau cho những proton và nguyên tử đổi bạn [@marcus1968]. Đó là mô hình của hai parabol, còn phân tử thật thì không làm bằng parabol. Nhưng nó nói ba điều đúng rộng hơn thế.

@@ -1,7 +1,7 @@
 ---
 title: Nó có tay không?
 source: content/O1-organic-chemistry-i/06-mirror-images/01-does-it-have-a-hand.md
-source_hash: ec9331c9
+source_hash: 8225b955
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,12 +38,16 @@ Năm đồ vật. Đường đứt nét là một mặt phẳng cắt vật thà
 
 Một mặt phẳng như vậy là *mặt phẳng gương* của vật. Vì sao nó đủ để trả lời câu hỏi?
 
-::: derivation der:mir-plane (Có mặt phẳng gương thì không có tay) {lean="none: một lập luận bằng lời về những phép phản chiếu trong không gian"}
+::: derivation der:mir-plane (Có mặt phẳng gương thì không có tay)
 Giả sử một vật có mặt phẳng gương $M$. Tấm gương dựng đúng ở $M$ đưa nửa trái sang nửa phải và nửa phải sang nửa trái. Vậy ảnh trong *tấm gương này* là chính vật ấy, chẳng cần xoay gì.
 
 Bây giờ hãy đặt gương ở một chỗ $N$ bất kì. Từ ảnh trong $M$, bạn có ảnh trong $N$ sau hai bước: đi ngược lại qua $M$, rồi đi qua $N$. Đó là hai lần phản chiếu, lần này sau lần kia. Hai lần phản chiếu liền nhau không bao giờ biến chiếc găng trái thành chiếc găng phải. Chúng chỉ dời vật đi: làm nó xoay, hoặc làm nó trượt.
 
 Vậy ảnh trong $N$ là chính vật ấy ở một vị trí khác. Xoay lại thì nó trùng. Vật nào có mặt phẳng gương thì không có tay.
+:::
+
+::: lean der:mir-plane
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho mọi phân tử có hình dạng cố định, với mỗi loại nguyên tử là một tập hợp điểm trong không gian. Nếu tấm gương ở một mặt phẳng đưa vật về trùng với chính nó, thì các phép xoay và phép trượt đưa vật đến trùng với ảnh của nó trong bất kì mặt phẳng nào khác đi qua cùng một điểm, và mỗi nguyên tử rơi vào chỗ của một nguyên tử cùng loại. Lean không cần đến chính mặt phẳng gương. Bất kì phép dời nào đổi tay mà đưa vật về trùng với chính nó thì cũng làm vật mất tay.
 :::
 
 Với phân tử cũng y như vậy. @fig:mir-plane-molecule vẽ propan-2-ol, thứ cồn trong nhiều loại gel rửa tay. Mặt phẳng đi qua nguyên tử carbon ở giữa, qua nguyên tử hydrogen của nó và qua cả nhóm OH. Một nhóm $\ce{CH3}$ nằm bên trái, nhóm kia nằm bên phải. Propan-2-ol không có tay.

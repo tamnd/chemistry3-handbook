@@ -1,7 +1,7 @@
 ---
 title: Lộn từ trong ra ngoài
 source: content/O1-organic-chemistry-i/08-sn2-and-sn1/02-inside-out.md
-source_hash: 7c84ddc0
+source_hash: 6066dd14
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Mười phân tử cùng một tay làm quay ánh sáng mười đơn vị. Lậ
 
 Đó là cốt lõi của vấn đề. Bây giờ ta làm điều ấy cho cả một bình, nơi các lượt đổi rơi vào phân tử nào là do ngẫu nhiên.
 
-::: derivation der:sub-factor-two (Một lượt tốn hai) {lean="none: trong đó có ngẫu nhiên, là phân tử nào cũng có khả năng gặp lượt đổi như nhau"}
+::: derivation der:sub-factor-two (Một lượt tốn hai)
 Lúc đầu mọi phân tử đều cùng một tay. Ở một lúc nào đó về sau, gọi $N_1$ là số phân tử có tay ban đầu, và $N_2$ là số phân tử đã lật. Góc quay của ánh sáng tỉ lệ với hiệu $N_1 - N_2$.
 
 Hãy đợi một khoảng ngắn, trong đó một phần nhỏ $q$ của tất cả các phân tử có một lượt đổi. Mỗi lượt lật phân tử của nó. Tay ban đầu mất $q N_1$ phân tử và nhận lại $q N_2$. Tay đã lật mất $q N_2$ và nhận $q N_1$. Vậy hiệu đổi từ $N_1 - N_2$ thành
@@ -82,6 +82,10 @@ $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-2x}. $$ {#eq:sub-turned}
 Bây giờ giả sử chỉ một nửa số lượt đổi lật phân tử. Khi đó $q$ thành $q/2$, và
 $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-x}. $$ {#eq:sub-half-turned}
 Và nếu không lượt đổi nào lật phân tử thì chẳng có gì thay đổi, và phần còn lại là 1.
+:::
+
+::: lean der:sub-factor-two
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:sub-turned và @eq:sub-half-turned như hai trường hợp của một quy tắc. Nếu mỗi lượt đổi lật phân tử với cơ hội $p$, thì phần góc quay còn lại là $\mathrm{e}^{-2px}$. Lean tìm ra cùng con số ấy bằng một cách thứ hai, không cần các bước nhỏ: sự ngẫu nhiên quyết định mỗi phân tử có bao nhiêu lượt đổi, với trung bình là $x$. Mỗi lượt đổi có thể trúng phân tử nào cũng như nhau. Điều này được đưa vào như có sẵn.
 :::
 
 Vậy ba ý cho ba câu trả lời khác nhau. Nếu mỗi lượt đổi lật phân tử một lần, đồng hồ thứ hai chạy nhanh gấp *hai* đồng hồ thứ nhất. Nếu mỗi phía một nửa, hai đồng hồ chạy nhanh như nhau. Nếu mọi lượt đổi đều đến từ phía trước, đồng hồ thứ hai đứng yên.
