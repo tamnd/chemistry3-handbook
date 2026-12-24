@@ -1,0 +1,40 @@
+# P6, chapter 1. The chance of each share of marks for N fair squares, computed from Pascal's numbers. The band from 45 to 55 % is
+# shaded. Nothing is drawn at random. The still picture is figs/P6/p6-01-throw-more-squares.py.
+inputs:
+  - key: squares
+    label: {en: "Number of squares", vi: "Số mảnh giấy"}
+    min: 10
+    max: 1000
+    step: 10
+    start: 10
+readout:
+  - key: inside
+    label: {en: "Throws between 45 and 55 %", vi: "Số lần tung từ 45 đến 55 %"}
+    unit: "%"
+    digits: 1
+  - key: number
+    label: {en: "Spread of the number", vi: "Độ lệch của số chấm"}
+    digits: 1
+  - key: share
+    label: {en: "Spread of the share", vi: "Độ lệch của tỉ lệ"}
+    unit: "%"
+    digits: 1
+say:
+  wide:
+    en: "Few squares: most throws end outside the shaded band. The share tells you little before you throw."
+    vi: "Ít mảnh giấy: phần lớn các lần tung rơi ra ngoài dải tô màu. Trước khi tung, bạn biết rất ít về tỉ lệ."
+  between:
+    en: "The hill begins to fit into the band. The number of dots strays more than before, and the share strays less."
+    vi: "Ngọn đồi bắt đầu nằm gọn trong dải. Số chấm lệch nhiều hơn trước, còn tỉ lệ lệch ít hơn."
+  narrow:
+    en: "With 400 squares or more, two spreads to each side fit into the band, and at least 95 of 100 throws end inside."
+    vi: "Từ 400 mảnh giấy trở lên, hai lần độ lệch về mỗi phía nằm gọn trong dải, và ít nhất 95 trong 100 lần tung rơi vào trong."
+checks:
+  - in: {squares: 10}
+    out: {inside: 24.609375, number: 1.5811388300841898, share: 15.811388300841896, say: wide}
+  - in: {squares: 40}
+    out: {inside: 57.04094921566139, number: 3.1622776601683795, share: 7.905694150420948, say: between}
+  - in: {squares: 400}
+    out: {inside: 95.97692603193617, number: 10, share: 2.5, say: narrow}
+  - in: {squares: 1000}
+    out: {inside: 99.86082584055784, number: 15.811388300841896, share: 1.5811388300841898, say: narrow}

@@ -4,7 +4,7 @@ title: One electron and out
 
 @fig:alm-five-metals shows the family. Nobody touches these metals with bare fingers, and none of them lies in the open air. Lithium and sodium stand under oil. The three others are sealed in glass, and they never saw the air of the room.
 
-::: figure fig:alm-five-metals {fig=i1-05-five-soft-metals width=0.9}
+::: figure fig:alm-five-metals {fig=i1-05-five-soft-metals width=0.92}
 The five metals in a collection. The label says that a plastic stamp keeps the lithium down, for it would float on its oil. Photograph: Tomihahndorf, CC BY-SA 3.0.
 :::
 

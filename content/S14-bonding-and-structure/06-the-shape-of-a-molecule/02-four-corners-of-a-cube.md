@@ -50,7 +50,7 @@ Take a cube with edges of length 1. The carbon is in the middle, and H stands at
 *From C to H.* This is half of the long way through the cube, from a corner to the opposite corner. The long way is $\sqrt{1^2 + 1^2 + 1^2} = 1.732$, and half of it is 0.866.
 
 *The triangle.* So C and two H make a triangle with the sides 0.866, 0.866 and 1.414. Call the angle at C $\theta$ (say "theta"), and cut the triangle in half through C. In each half a right angle appears. The side across from half the angle is 0.707, and the longest side is 0.866:
-$$ \sin\left(\frac{\theta}{2}\right) = \frac{0.707}{0.866} = 0.816 . $$
+$$ \sin\left(\frac{\theta}{2}\right) = \frac{\qty{0.707}{}}{\qty{0.866}{}} = \qty{0.816}{} . $$
 So half the angle is 54.7°, and the whole angle is $\theta = 109.5°$.
 
 *Check without a calculator.* For a right angle at C, the two H would have to be $0.866 \times 1.414 = 1.22$ apart. They are 1.41 apart. That is more, so the angle must be larger than 90°. Good.

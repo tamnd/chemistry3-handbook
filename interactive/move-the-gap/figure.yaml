@@ -1,0 +1,38 @@
+# P6, chapter 3. The sum, the energy and the heat capacity of a mole with two states, from 0 to 400 K, for a gap that you choose.
+# The dashed line stands at the top of the hump. The still picture is figs/P6/p6-03-move-the-gap.py.
+inputs:
+  - key: gap
+    label: {en: "Gap in kJ/mol", vi: "Khoảng cách mức, kJ/mol"}
+    min: 0.5
+    max: 4
+    step: 0.1
+    start: 1
+readout:
+  - key: top
+    label: {en: "Top of the hump in K", vi: "Đỉnh bướu, K"}
+    digits: 0
+  - key: up
+    label: {en: "Share above at 25 °C", vi: "Phần ở mức trên tại 25 °C"}
+    digits: 3
+  - key: energy
+    label: {en: "Energy at 25 °C in J/mol", vi: "Năng lượng tại 25 °C, J/mol"}
+    digits: 0
+say:
+  small:
+    en: "A small gap. The hump comes early, and at room temperature nearly half of the molecules are above."
+    vi: "Khoảng cách nhỏ. Bướu đến sớm, và ở nhiệt độ phòng gần một nửa số phân tử đã ở mức trên."
+  middle:
+    en: "The hump moves with the gap. Its height is the same for each gap."
+    vi: "Bướu dời theo khoảng cách. Chiều cao của nó như nhau với mọi khoảng cách."
+  large:
+    en: "A large gap. The sample stays shut for longer, and the hump comes late. It is wide, but not lower."
+    vi: "Khoảng cách lớn. Mẫu đóng cửa lâu hơn, và bướu đến muộn. Nó rộng hơn nhưng không thấp hơn."
+checks:
+  - in: {gap: 0.5}
+    out: {top: 25.063452621592045, up: 0.4497458225886591, energy: 224.87291129432953, say: small}
+  - in: {gap: 1}
+    out: {top: 50.12690524318409, up: 0.4004968192829191, energy: 400.4968192829191, say: middle}
+  - in: {gap: 2}
+    out: {top: 100.25381048636818, up: 0.3085747543853318, energy: 617.1495087706636, say: middle}
+  - in: {gap: 4}
+    out: {top: 200.50762097273636, up: 0.16609191841849505, energy: 664.3676736739803, say: large}

@@ -2,7 +2,7 @@
    their number stays. On the right two bars: the concentration falls and the amount does not. See figure.yaml. */
 chbFigure("dilute-is-not-gone", (function () {
   var W = 400, H = 250, BLUE = "#1F6FB5", WATER = "#3B78A8", GOOD = "#0F6868", N = 40;
-  var WORDS = { en: ["concentration", "amount of acid", "of 10 L"], vi: ["nồng độ", "lượng axit", "trên 10 L"] };
+  var WORDS = { en: ["concentration", "amount of acid", "of 10 L"], vi: ["nồng độ", "lượng acid", "trên 10 L"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   /* Even steps to the right and golden steps upwards: the dots fill the box evenly at each height. */

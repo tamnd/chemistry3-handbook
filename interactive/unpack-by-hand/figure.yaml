@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 1
   - key: step
-    label: {en: "Pieces read", vi: "Số mảnh đã đọc"}
+    label: {en: "Pieces read", vi: "Số mẩu đã đọc"}
     min: 1
     max: 11
     step: 1
@@ -32,7 +32,7 @@ say:
     vi: "Một số lần. Lặp lại bước vừa rồi. Bước đã có sẵn cũng được tính là một lần."
   done:
     en: "The line is over. Compare the last reading with the check at the head of the next line."
-    vi: "Đã hết dòng. Hãy so số đo cuối cùng với số kiểm tra ở đầu dòng tiếp theo."
+    vi: "Đã hết dòng. Hãy so số đo cuối cùng với giá trị kiểm tra ở đầu dòng tiếp theo."
 # By hand: line 1 gives 102 127 139 139 128 117 120, line 2 gives 1 2 3 3 2 1 0 -1 -2 -3, line 3 gives
 # 0 0 0 0 2 4 4 4 7 5 4 4 5. A step behind the last piece counts as the last piece.
 checks:

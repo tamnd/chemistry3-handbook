@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.64pt" viewBox="0 0 367.22 165.64">
 <!-- figure i1-02-second-electron-wall from figs/I1/i1-02-the-salt-that-is-not-there.py, function second_electron_wall; fig:cyc-second-electron-wall -->
-<metadata id="m3-figure">{"name": "i1-02-second-electron-wall", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "second_electron_wall", "labels": ["fig:cyc-second-electron-wall"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "graph", "alt": "Bars for the cost of each electron. Lithium: 526, then 7304. Sodium: 502, then 4568. Potassium: 425, then 3058. Magnesium: 744, 1457, then 7739. Aluminium: 583, 1823, 2751, with no wall among the three. The tall dark bars are electrons of an inner shell."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-second-electron-wall", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "second_electron_wall", "labels": ["fig:cyc-second-electron-wall"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "graph", "alt": "Bars for the cost of each electron. Lithium: 526, then 7304. Sodium: 502, then 4568. Potassium: 425, then 3058. Magnesium: 744, 1457, then 7739. Aluminium: 583, 1823, 2751, with no wall among the three. The tall dark bars are electrons of an inner shell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

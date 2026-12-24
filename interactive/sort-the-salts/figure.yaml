@@ -1,0 +1,53 @@
+# I2, chapter 1. Molar conductivity in 1000 litres at 25 degrees, Werner and Miolati 1893, in the unit of that year: the means of
+# data/I2/werner-1893/extract/dilution.csv, and for the last two salts the first reading of with-time.csv. K2[PtCl6] is from Walden, in
+# 1024 litres. [Co(NO2)3(NH3)3] is in 500 litres. The grey fields are the groups of the still picture. The list is closed.
+# Ions by the bracket, by hand: what stands outside, plus one for the bracket if it has a charge.
+inputs:
+  - key: salt
+    label: {en: "Salt from the list, 1 to 10", vi: "Muối trong danh sách, 1 đến 10"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: ions
+    label: {en: "Your answer: number of ions", vi: "Câu trả lời của bạn: số ion"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: mu
+    label: {en: "Measured, µ in the unit of 1893", vi: "Đo được, µ theo đơn vị năm 1893"}
+    unit: ""
+    digits: 1
+say:
+  one:
+    en: "One ion alone cannot be. In water the charges must cancel, so there are at least two ions or none."
+    vi: "Không thể chỉ có một ion. Trong nước các điện tích phải triệt tiêu nhau, nên phải có ít nhất hai ion hoặc không có ion nào."
+  more:
+    en: "The red point stands further right than your group. It has more ions."
+    vi: "Điểm đỏ nằm bên phải nhóm bạn chọn. Muối này có nhiều ion hơn."
+  fewer:
+    en: "The red point stands further left than your group. It has fewer ions."
+    vi: "Điểm đỏ nằm bên trái nhóm bạn chọn. Muối này có ít ion hơn."
+  fits:
+    en: "The point stands in this group. Now count what is outside the bracket and add one: the bracket says the same."
+    vi: "Điểm đỏ nằm trong nhóm này. Bây giờ hãy đếm những gì ở ngoài dấu ngoặc rồi cộng thêm một: dấu ngoặc cũng cho kết quả đó."
+  bare:
+    en: "Almost no ions, and nothing stands outside the bracket. A chain would let at least one group go."
+    vi: "Hầu như không có ion, và không có gì ở ngoài dấu ngoặc. Nếu là chuỗi thì ít nhất một nhóm phải tách ra."
+checks:
+  - in: {salt: 1, ions: 2}
+    out: {mu: 257.6, say: more}
+  - in: {salt: 1, ions: 3}
+    out: {mu: 257.6, say: fits}
+  - in: {salt: 6, ions: 3}
+    out: {mu: 106.8, say: fewer}
+  - in: {salt: 7, ions: 4}
+    out: {mu: 412.9, say: fits}
+  - in: {salt: 8, ions: 5}
+    out: {mu: 399.5, say: fewer}
+  - in: {salt: 9, ions: 0}
+    out: {mu: 1.17, say: bare}
+  - in: {salt: 10, ions: 1}
+    out: {mu: 3.52, say: one}

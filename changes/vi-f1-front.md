@@ -1,0 +1,2 @@
+- Added: the front matter and the back matter of F1 in Vietnamese ("Toán học cho người học hoá"): the preface, how to use the book, the kit, constants and notation, the test before the start, the answers, the tables, the symbols, the papers, the word list and the credits, with the words of their seven figures.
+- Fixed: the lab of F1 Chapter 4 with the three fizzy tablets names the effervescent vitamin C tablet as its material, in English and in Vietnamese, so the page shows the limits and the rules for that tablet.

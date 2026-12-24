@@ -1,0 +1,5 @@
+"$\\mathrm{charge}\\;(\\mathrm{mol/L})$": "$\\text{điện tích}\\;(\\mathrm{mol/L})$"
+"plus": "dương"
+"minus": "âm"
+"pH 9.25": "pH 9,25"
+"Charge in mol/L against the pH from 6 to 13. The plus charge is level at 0.20, falls between pH 8 and 10.5 and goes to zero. The minus charge is level at 0.10 and climbs steeply after pH 12. The two curves cross once, at pH 9.25.": "Điện tích tính bằng mol/L theo pH từ 6 đến 13. Điện tích dương nằm ngang ở 0,20, giảm giữa pH 8 và 10,5 rồi về không. Điện tích âm nằm ngang ở 0,10 và leo dốc sau pH 12. Hai đường cong cắt nhau một lần, ở pH 9,25."
