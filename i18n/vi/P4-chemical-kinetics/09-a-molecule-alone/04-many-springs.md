@@ -103,9 +103,8 @@ Hãy trở lại với hai cái đồng hồ. Điểm giữa của vùng suy gi�
 
 Vậy *phân tử càng lớn thì điểm giữa càng thấp.* Bạn sẽ thấy điều này bằng những con số thật ở mục sau. Với các phân tử ba nguyên tử, điểm giữa ở trên mười lần áp suất của không khí. Với phân tử năm nguyên tử duy nhất trong bảng, nó bằng một nửa áp suất ấy. Với các phân tử lớn, bạn phải hút thật lâu và thật mạnh, và các giai đoạn của chúng có bậc một trong mọi cái bình thường dùng. Vì thế câu đố của năm 1920 mới là một câu đố: các nhà hoá học làm việc với những phân tử cỡ vừa trong khí đặc.
 
-Còn một hiệu ứng thứ hai, và nó đi cùng chiều. Nhiều lò xo làm cho các phân tử nóng *hay gặp hơn*. Với một lò xo, phần có nhiều hơn $E_0$ là $\mathrm{e}^{-E_0/RT}$. Với $s$ lò xo thì có nhiều cách hơn để giữ năng lượng, và với một ngưỡng cao, phần ấy lớn hơn khoảng
-$$ \frac{1}{(s-1)!}\left(\frac{E_0}{RT}\right)^{s-1} $$ {#eq:alo-more-common}
-lần.
+Còn một hiệu ứng thứ hai, và nó đi cùng chiều. Nhiều lò xo làm cho các phân tử nóng *hay gặp hơn*. Với một lò xo, phần có nhiều hơn $E_0$ là $\mathrm{e}^{-E_0/RT}$. Với $s$ lò xo thì có nhiều cách hơn để giữ năng lượng, và với một ngưỡng cao, phần ấy được nhân thêm với khoảng
+$$ \frac{1}{(s-1)!}\left(\frac{E_0}{RT}\right)^{s-1}. $$ {#eq:alo-more-common}
 
 ::: example ex:alo-many-carriers (Nhiều phân tử nóng hơn Arrhenius nghĩ)
 *Cho $E_0/RT = 40$. Với 3, 5 và 8 lò xo thì được giúp thêm bao nhiêu lần?* Với 3 lò xo là $40^2/2 = 800$. Với 5 lò xo là $40^4/24 = 1{,}1 \times 10^5$, và với 8 lò xo là $40^7/5040 = 3{,}3 \times 10^7$.

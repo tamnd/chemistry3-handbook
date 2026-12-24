@@ -39,7 +39,7 @@ $d$ lớn bao nhiêu? Phân tử không có mép cứng, nên câu trả lời t
 | nitơ, $\ce{N2}$ | 0,37 | 0,43 |
 | carbon dioxide, $\ce{CO2}$ | 0,45 | 0,64 |
 
-Mọi phân tử nhỏ đều nằm gần nửa nanomét vuông. Hãy nhớ điều này. Dù là khí nào, bạn cũng đoán được tiết diện của nó đến một thừa số hai, và phần lớn chương này không cần hơn thế.
+Mọi phân tử nhỏ đều nằm gần nửa nanômét vuông. Hãy nhớ điều này. Dù là khí nào, bạn cũng đoán được tiết diện của nó đến một thừa số hai, và phần lớn chương này không cần hơn thế.
 
 ## Số cuộc gặp trong một giây {#sec:hit-frequency}
 
