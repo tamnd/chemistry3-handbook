@@ -36,14 +36,14 @@ say:
 # By hand for the start: 21.6 minus 10.8 is 10.8, lg 10.8 = 1.0334, and -0.610 + 0.118 times 1.0334 is -0.4881.
 checks:
   - in: {wire: 10.8}
-    out: {e: -0.4881, j: 10.8, loss: 125.28, say: part}
+    out: {e: -0.488055996853, j: 10.8, loss: 125.28, say: part}
   - in: {wire: 0}
-    out: {e: -0.4525, j: 21.6, loss: 250.56, say: free}
+    out: {e: -0.452534457364, j: 21.6, loss: 250.56, say: free}
   - in: {wire: 17.4}
-    out: {e: -0.5365, j: 4.2000, loss: 48.7200, say: rule}
+    out: {e: -0.536456583733, j: 4.2, loss: 48.72, say: rule}
   - in: {wire: 21.4}
-    out: {e: -0.6925, j: 0.2000, loss: 2.3200, say: far}
+    out: {e: -0.692478460512, j: 0.2, loss: 2.32, say: far}
   - in: {wire: 20.6}
     out: {e: -0.61, j: 1, loss: 11.6, say: far}
   - in: {wire: 1.6}
-    out: {e: -0.4565, j: 20, loss: 232, say: part}
+    out: {e: -0.456478460512, j: 20, loss: 232, say: part}

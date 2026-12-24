@@ -412,6 +412,11 @@ entries:
     home: S14
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: link between structure and property
+    vi: mối liên hệ giữa cấu trúc và tính chất
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # F1 Mathematics for Chemists
   - en: complex number
     vi: số phức
@@ -6743,6 +6748,11 @@ entries:
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: zero-point energy
+    vi: năng lượng điểm không
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: harmonic oscillator
     vi: dao động tử điều hoà
     home: Q1
@@ -6774,7 +6784,7 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
   - en: radial distribution
-    vi: phân bố theo bán kính
+    vi: phân bố xuyên tâm
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet

@@ -1,0 +1,71 @@
+# F7, chapter 13. A lattice and the points that two steps of your choice reach. The still picture is figs/F7/f7-13-two-steps-make-all.py.
+# The checks: the area between the two arrows in centimetres, divided by the area of one cell, computed in Python; the share was counted on 144 points.
+inputs:
+  - key: p
+    label: {en: "First arrow, steps to the right", vi: "Mũi tên thứ nhất, số bước sang phải"}
+    min: -2
+    max: 2
+    step: 1
+    start: 2
+  - key: q
+    label: {en: "First arrow, steps upward", vi: "Mũi tên thứ nhất, số bước lên trên"}
+    min: -2
+    max: 2
+    step: 1
+    start: 1
+  - key: r
+    label: {en: "Second arrow, steps to the right", vi: "Mũi tên thứ hai, số bước sang phải"}
+    min: -2
+    max: 2
+    step: 1
+    start: 0
+  - key: s
+    label: {en: "Second arrow, steps upward", vi: "Mũi tên thứ hai, số bước lên trên"}
+    min: -2
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: area
+    label: {en: "Area between the arrows, in cells", vi: "Diện tích giữa hai mũi tên, tính bằng ô"}
+    digits: 0
+  - key: share
+    label: {en: "Share of the points that they reach, percent", vi: "Phần số điểm mà chúng tới được, phần trăm"}
+    digits: 1
+say:
+  all:
+    en: "The area is one cell, and the two steps reach every point. This pair is as good as any other."
+    vi: "Diện tích là một ô, và hai bước tới được mọi điểm. Cặp này tốt như mọi cặp khác."
+  miss:
+    en: "The area is larger than one cell. The open points are never reached. One of them lies in the yellow box or on its rim."
+    vi: "Diện tích lớn hơn một ô. Các điểm rỗng không bao giờ tới được. Một điểm như thế nằm trong hộp vàng hoặc trên cạnh của nó."
+  line:
+    en: "The two arrows lie on one line, or one of them has no length. They make no net. Change one of them."
+    vi: "Hai mũi tên nằm trên một đường thẳng, hoặc một mũi tên có độ dài không. Chúng không tạo thành lưới. Hãy đổi một mũi tên."
+checks:
+  - in: {p: 1, q: 0, r: 0, s: 1}
+    out: {area: 1, share: 100, say: all}
+  - in: {p: 1, q: 1, r: 0, s: 1}
+    out: {area: 1, share: 100, say: all}
+  - in: {p: 2, q: 1, r: 1, s: 1}
+    out: {area: 1, share: 100, say: all}
+  - in: {p: 1, q: 1, r: -1, s: 1}
+    out: {area: 2, share: 50, say: miss}
+  - in: {p: 2, q: 0, r: 0, s: 1}
+    out: {area: 2, share: 50, say: miss}
+  - in: {p: 2, q: 1, r: -1, s: 2}
+    out: {area: 5, share: 20, say: miss}
+  - in: {p: 2, q: 2, r: -2, s: 2}
+    out: {area: 8, share: 12.5, say: miss}
+  - in: {p: 1, q: 2, r: 2, s: 1}
+    out: {area: 3, share: 33.333333333333, say: miss}
+  - in: {p: 1, q: 1, r: 2, s: 2}
+    out: {area: 0, share: 0, say: line}
+  - in: {p: 0, q: 0, r: 1, s: 1}
+    out: {area: 0, share: 0, say: line}
+  - in: {p: -1, q: 2, r: -2, s: 1}
+    out: {area: 3, share: 33.333333333333, say: miss}
+  - in: {p: 2, q: 0, r: 1, s: 0}
+    out: {area: 0, share: 0, say: line}
+  - in: {p: 1, q: -1, r: 0, s: -1}
+    out: {area: 1, share: 100, say: all}

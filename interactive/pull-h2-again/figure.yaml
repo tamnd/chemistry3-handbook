@@ -1,0 +1,51 @@
+# Q1, chapter 14. A hydrogen molecule is pulled apart. Three energies: one determinant, two configurations with the best orbitals for them, all configurations of the set aug-cc-pVTZ.
+# The numbers are the 22 rows of data/Q1/bonds-hf/extract/h2-curve.csv (PySCF). Between them runs a natural cubic spline.
+# The still picture is figs/Q1/q1-14-pull-h2-again.py.
+inputs:
+  - key: R
+    label: {en: "Distance of the nuclei, bohr", vi: "Khoảng cách hai hạt nhân, bohr"}
+    min: 1
+    max: 10
+    step: 0.1
+    start: 3
+readout:
+  - key: one
+    label: {en: "One determinant, hartree", vi: "Một định thức, hartree"}
+    digits: 4
+  - key: two
+    label: {en: "Two configurations", vi: "Hai cấu hình"}
+    digits: 4
+  - key: all
+    label: {en: "All configurations", vi: "Mọi cấu hình"}
+    digits: 4
+  - key: gap
+    label: {en: "One determinant is too high by", vi: "Một định thức cao hơn"}
+    unit: "eV"
+    digits: 2
+  - key: left
+    label: {en: "Two configurations are too high by", vi: "Hai cấu hình cao hơn"}
+    unit: "eV"
+    digits: 2
+  - key: share
+    label: {en: "Share of the second configuration", vi: "Tỉ phần của cấu hình thứ hai"}
+    unit: "%"
+    digits: 1
+say:
+  dodge:
+    en: "The electrons dodge. One configuration has nearly all, and the second one repairs a part of the gap."
+    vi: "Các electron né nhau. Một cấu hình chiếm gần hết, cấu hình thứ hai chỉ sửa được một phần khoảng cách."
+  between:
+    en: "The second configuration grows. The curve of one determinant leaves the other two."
+    vi: "Cấu hình thứ hai lớn dần. Đường của một định thức tách khỏi hai đường kia."
+  decide:
+    en: "The electrons have decided: one at each nucleus. Two configurations are enough, and one determinant is far too high."
+    vi: "Các electron đã chọn chỗ: mỗi hạt nhân một electron. Hai cấu hình là đủ, còn một định thức thì quá cao."
+checks:
+  - in: {R: 1.4}
+    out: {one: -1.133027000000, two: -1.151473000000, all: -1.172633000000, gap: 1.07773416366, left: 0.57579293297, share: 1.2000000000, say: dodge}
+  - in: {R: 2.2}
+    out: {one: -1.070258116723, two: -1.104247081940, all: -1.118839882464, gap: 1.32197719210, left: 0.39709033147, share: 4.1403484055, say: between}
+  - in: {R: 3}
+    out: {one: -0.989018000000, two: -1.047962000000, all: -1.056347000000, gap: 1.83211542456, left: 0.22816747367, share: 11.3000000000, say: between}
+  - in: {R: 10}
+    out: {one: -0.767606000000, two: -0.999643000000, all: -0.999651000000, gap: 6.31426612145, left: 0.00021769109, share: 49.7810000000, say: decide}

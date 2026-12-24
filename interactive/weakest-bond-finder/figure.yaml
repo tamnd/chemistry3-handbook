@@ -19,7 +19,7 @@ readout:
     label: {en: "The weakest bond costs, kJ/mol", vi: "Liên kết yếu nhất tốn, kJ/mol"}
     digits: 0
   - key: open
-    label: {en: "Bonds that this energy can break", vi: "Số liên kết mà năng lượng này phá được"}
+    label: {en: "Bonds that this energy can break", vi: "Số liên kết mà năng lượng này cắt được"}
     digits: 0
 say:
   none:

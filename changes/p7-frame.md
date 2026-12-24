@@ -1,1 +1,0 @@
-- Added: The frame of volume P7, Electrochemistry: the notation with its sign rules for the voltage of a cell and for a current, 24 quantities, 23 new concepts with Vietnamese terms that are the choice of this project, and the first helpers for its figures: the colours of the volume, maps of ideas and the shared numbers with a check for each table.
