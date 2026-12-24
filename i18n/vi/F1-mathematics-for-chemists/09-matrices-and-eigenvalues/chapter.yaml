@@ -1,10 +1,10 @@
 title: Ma trận và giá trị riêng
-budget: 50
+budget: 54
 concepts: [eigenvalue, eigenvector, normal-mode]
 figures: [f1-09-two-tones, f1-09-two-flasks, f1-09-machine, f1-09-unit-square, f1-09-table-times-table, f1-09-order-counts, f1-09-walk, f1-09-check-by-hand, f1-09-arrows-that-stay, f1-09-split, f1-09-determinant-zero, f1-09-quadratic, f1-09-how-many, f1-09-pendulums-on-a-string, f1-09-sum-and-difference, f1-09-beats, f1-09-co2-table, f1-09-co2-modes, f1-09-model-and-measured, f1-09-bend, f1-09-chain-as-matrix, f1-09-three-directions, f1-09-chain-three-views, f1-09-modes-in-time, f1-09-fast-dies-first, f1-09-same-curve-twice, f1-09-way-back, f1-09-level-triangle, f1-09-two-levels, f1-09-orbitals-drawn, f1-09-twins, f1-09-mixture-shares, f1-09-unequal-levels, f1-09-fermi-pair, f1-09-fold, f1-09-right-angle-pair, f1-09-split-a-start, f1-09-allyl-butadiene, f1-09-string-of-beads, f1-09-long-chains, f1-09-each-bond-its-tone, f1-09-shares-both-levels, f1-09-lab-setup, f1-09-lab-three-runs, f1-09-beat-data, f1-09-chapter-map, f1-09-prob-squares, f1-09-prob-arrows, f1-09-prob-modes, f1-09-prob-far-levels, f1-09-prob-beat, f1-09-prob-ring, f1-09-prob-four-boxes, f1-09-prob-unequal, f1-09-sol-unequal, f1-09-sol-ring]
 data: []
 sources: [nistco2vib2026, nistgeometry2022, hudson1917, hudson1917a, nistcs2vib2022, iaearadonchain2026, floresrangel2025, strang2010, thomas2011, wawro2019, wei1962]
 source: content/F1-mathematics-for-chemists/09-matrices-and-eigenvalues/chapter.yaml
-source_hash: d00229b1
+source_hash: d38fff01
 translator: agent:vi-2026-12
 reviewed_by: ""
