@@ -1,7 +1,7 @@
 ---
 title: Giọt cuối cùng
 source: content/A1-quantitative-analysis/11-calibration/09-the-last-drop.md
-source_hash: b3d281cc
+source_hash: a1d08036
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ai biết cốc nào có màu xanh thì sẽ nhìn ra nó. Đó không phải l�
 
 Hãy viết ra điều bạn đoán: Tôi còn nhìn thấy được ______ giọt phẩm màu trong một bồn tắm 100 lít.
 
-::: lab lab:cal-last-drop (Giọt cuối cùng) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, water, syringe 1 piece, safety-glasses 2 pieces, paper 1 piece"}
+::: lab lab:cal-last-drop (Giọt cuối cùng) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, water, syringe 1 piece, safety-glasses 2 pieces, paper 1 piece, dice 1 piece"}
 
 Bạn cần một người thứ hai, một con xúc xắc và chừng một giờ. Bạn có thể làm bài này cùng ngày với @lab:cal-the-blue-unknown, bằng phần dung dịch xanh loãng còn lại.
 
