@@ -18,7 +18,7 @@ Why a talk, and not a list of theorems? Because in a talk one person can say wha
 
 Themistius has an old and strong position. It goes back to Aristotle, who lived in Greece about two thousand years before this summer day. In this view the world has four simple bodies, and each of them carries two qualities out of four. "Fire is hot and dry", he says, and air is hot and moist, water is cold and moist, and earth is cold and dry [@aristotlegc].
 
-Nobody thought that a stick has little bottles inside with the labels "fire" and "earth". The four are carriers of *qualities* (@fig:scp-four-three). A thing is hard and heavy because earth has a large share in it. It flows because water has a large share. And one can become another: heat water, which is cold and moist, and you change *cold* into *hot*. Now it is hot and moist, and this is air. Stand beside a pot with boiling water, and you see it happen.
+Nobody thought that a stick has little bottles inside with the labels "fire" and "earth". The four are carriers of *qualities* (@fig:scp-four-three). A thing is hard and heavy because earth has a large share in it. It flows because water has a large share. And one can become another: heat water, which is cold and moist, and you change *cold* into *hot*. Now it is hot and moist, and this is air. A pot of boiling water seems to show it to everybody in the kitchen.
 
 ::: figure fig:scp-four-three {fig=f6-03-four-and-three width=1}
 Left: the four elements as pairs of qualities. Two neighbours share one quality, so one can change into the other. Right: the three principles of the chymists. Each stands for a way to behave. None of them is a substance with a label.

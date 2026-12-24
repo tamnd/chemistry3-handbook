@@ -23,7 +23,7 @@ A good sceptic does not stop at "perhaps". He looks for a case in which the two 
 :::
 
 ::: figure fig:scp-two-fires {fig=f6-03-open-and-closed-fire width=1}
-One wood and two fires. The two lists are those of Boyle. The drawing shows only what goes in and what comes out.
+One wood and two fires. The two lists are those of Boyle. The drawing shows only what goes in and what comes out. It is a report from a laboratory of that time and nothing to try, because a shut vessel over a fire can burst.
 :::
 
 How many parts does a body have, by the way? That should at least be a fixed number. Gold stays gold in the fire and gives not one element [@boyle1680, page 33]. Many woods give three or four things. Blood gives five: phlegm, spirit, oil, salt and earth [@boyle1680, page 34]. *Phlegm* was the word for the watery part, and *spirit* for something that comes over easily and has a strong smell.

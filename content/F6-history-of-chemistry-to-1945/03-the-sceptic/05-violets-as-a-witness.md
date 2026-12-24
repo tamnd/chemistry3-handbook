@@ -57,7 +57,7 @@ Boyle saw this limit, and he wrote it down. With such a test you can only find i
 
 *What they do not say.* Which of the two red glasses is the vinegar. Whether the water is clean. What the white in the milk is. How *much* acid is in a glass, unless you compare it with a row of glasses that you know.
 
-*Check.* Your nose finds out in a second which glass is the vinegar. So the colour does not know more than you do. It knows something else, and it knows it for liquids too that nobody may smell or taste. Therefore two different tests are better than one test done twice.
+*Check.* Everybody knows the smell of vinegar. So the colour does not tell you more than you know already. It knows something else, and it knows it for liquids too that nobody may smell or taste. Therefore two different tests are better than one test done twice.
 :::
 
 ::: figure fig:scp-which-colours {fig=f6-03-check-colours width=1}
