@@ -1,0 +1,11 @@
+key: cod2200710
+type: web
+title: "Crystallography Open Database, entry 2200710: tris(ethane-1,2-diamine)cobalt(III) triiodide monohydrate"
+publisher: Crystallography Open Database
+year: 2001
+url: https://www.crystallography.net/cod/2200710.html
+accessed: 2026-12-24
+open: true
+note: "P 21 21 21, 123 K. It takes the places of the atoms from R. Matsuki, M. Shiro, T. Asahi and H. Asai, Acta Crystallographica E 57, 2001, pages m448 to m450, doi:10.1107/S1600536801015008."
+uses:
+  I2/02: "The bites of three en on cobalt(III)."

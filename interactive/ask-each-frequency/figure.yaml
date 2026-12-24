@@ -15,13 +15,13 @@ readout:
 say:
   there:
     en: "A whole number of turns, and the sum is not zero. This wave is in the readings."
-    vi: "Số vòng nguyên và tổng khác không. Sóng này có trong các số đo."
+    vi: "Số vòng là số nguyên, và tổng khác 0. Sóng này có trong các số đo."
   missing:
     en: "A whole number of turns, and the products cancel. This wave is not in the readings."
-    vi: "Số vòng nguyên và các tích triệt tiêu nhau. Sóng này không có trong các số đo."
+    vi: "Số vòng là số nguyên, và các tích triệt tiêu nhau. Sóng này không có trong các số đo."
   between:
     en: "Between two whole numbers the sum goes over smoothly. The program does not ask here."
-    vi: "Giữa hai số nguyên, tổng biến đổi trơn. Chương trình không hỏi ở đây."
+    vi: "Giữa hai số nguyên, tổng chuyển từ giá trị này sang giá trị kia một cách êm. Chương trình không hỏi ở đây."
 checks:
   - in: {turns: 0}
     out: {total: 0.0, say: missing}

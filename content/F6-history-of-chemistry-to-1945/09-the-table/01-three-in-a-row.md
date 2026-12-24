@@ -25,13 +25,13 @@ Test two of his triads.
 
 *The alkalis.* Lithia has 195.310 and potash 589.916. The mean is
 
-$$\frac{195.310 + 589.916}{2} = 392.613.$$
+$$\frac{\qty{195.310}{} + \qty{589.916}{}}{2} = \qty{392.613}{}.$$
 
 Soda was found as 390.897. It is lighter than the mean by 1.7, and this is 0.4 percent.
 
 *The salt formers.* The mean of chlorine and iodine is
 
-$$\frac{35.470 + 126.470}{2} = 80.970.$$
+$$\frac{\qty{35.470}{} + \qty{126.470}{}}{2} = \qty{80.970}{}.$$
 
 Bromine was found as 78.383. It is lighter than the mean by 2.6, and this is 3.2 percent.
 

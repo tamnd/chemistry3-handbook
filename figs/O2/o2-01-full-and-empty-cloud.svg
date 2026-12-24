@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o2-01-full-and-empty-cloud from figs/O2/o2-01-full-and-empty-cloud.py, function clouds; fig:mov-clouds -->
-<metadata id="m3-figure">{"name": "o2-01-full-and-empty-cloud", "source": "figs/O2/o2-01-full-and-empty-cloud.py", "function": "clouds", "labels": ["fig:mov-clouds"], "sha256": "0575ca7218173c643116f16e5603d363231f2e89af276ff16b1eb9b8788167e4", "kind": "mechanism", "alt": "Two pictures of C=O from the edge of the flat molecule. Left, the full cloud: small lobes at carbon and large lobes at oxygen, with the same sign on the same side. Right, the empty cloud: large lobes at carbon that lean outward, and small lobes at oxygen, with opposite signs on the same side."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-full-and-empty-cloud", "source": "figs/O2/o2-01-full-and-empty-cloud.py", "function": "clouds", "labels": ["fig:mov-clouds"], "sha256": "a9412360f706913a4f0df7b6fdde2b697f8a3b8cb92eab6ff61fd36733887d20", "kind": "mechanism", "alt": "Two pictures of C=O from the edge of the flat molecule. Left, the full cloud: small lobes at carbon and large lobes at oxygen, with the same sign on the same side. Right, the empty cloud: large lobes at carbon that lean outward, and small lobes at oxygen, with opposite signs on the same side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-05-half-lives-on-a-line from figs/O2/o2-05-half-lives-on-a-line.py, function clock; fig:acy-half-lives -->
-<metadata id="m3-figure">{"name": "o2-05-half-lives-on-a-line", "source": "figs/O2/o2-05-half-lives-on-a-line.py", "function": "clock", "labels": ["fig:acy-half-lives"], "sha256": "9952f444f50046c6fe25495bb56a2cc7520cb14c67ff739d3e6cb5b97bd17a23", "kind": "graph", "alt": "A line of powers of ten from a quarter of an hour to 100,000 years with eight half-lives. From left to right: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, ethyl acetate 2 years, propan-2-yl acetate 8.4 years, tert-butyl acetate 140 years, acetamide 3,950 years, N-methylacetamide 38,000 years. Skeletal formulas stand beside the marks. The two amides are in brown."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-half-lives-on-a-line", "source": "figs/O2/o2-05-half-lives-on-a-line.py", "function": "clock", "labels": ["fig:acy-half-lives"], "sha256": "56e57d7279beccc88030095dbc1e300a2a1240742d2928d2cb1623e3f42b015e", "kind": "graph", "alt": "A line of powers of ten from a quarter of an hour to 100,000 years with eight half-lives. From left to right: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, ethyl acetate 2 years, propan-2-yl acetate 8.4 years, tert-butyl acetate 140 years, acetamide 3,950 years, N-methylacetamide 38,000 years. Skeletal formulas stand beside the marks. The two amides are in brown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

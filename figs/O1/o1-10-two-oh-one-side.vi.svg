@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-two-oh-one-side from figs/O1/o1-10-two-oh-one-side.py, function two; fig:alk-two-oh -->
-<metadata id="m3-figure">{"name": "o1-10-two-oh-one-side", "source": "figs/O1/o1-10-two-oh-one-side.py", "function": "two", "labels": ["fig:alk-two-oh"], "sha256": "036588aa2231d0323084a774ba22c073221a53065fa53ff3f24d4b65b6d30a9f", "kind": "structure", "sidecar": "d929d86e514b88bcb52fa7f4cc1d706554008074e43347b0f5c9bb135d2ec92d", "alt": "Cyclohexene at the left. The upper arrow, permanganate, leads to cis-cyclohexane-1,2-diol with both OH groups on the same sort of wedge. The lower arrow, bromine, leads to trans-1,2-dibromocyclohexane with one bromine atom on a wedge and one on dashes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-two-oh-one-side", "source": "figs/O1/o1-10-two-oh-one-side.py", "function": "two", "labels": ["fig:alk-two-oh"], "sha256": "2b0b5edb401c3ebf0496f8c408ac7ebb1b4dfbd7f7956024e831d17833e3bf56", "kind": "structure", "sidecar": "d929d86e514b88bcb52fa7f4cc1d706554008074e43347b0f5c9bb135d2ec92d", "alt": "Cyclohexene at the left. The upper arrow, permanganate, leads to cis-cyclohexane-1,2-diol with both OH groups on the same sort of wedge. The lower arrow, bromine, leads to trans-1,2-dibromocyclohexane with one bromine atom on a wedge and one on dashes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

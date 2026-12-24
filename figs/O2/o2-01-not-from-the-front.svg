@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-01-not-from-the-front from figs/O2/o2-01-not-from-the-front.py, function ways; fig:mov-directions -->
-<metadata id="m3-figure">{"name": "o2-01-not-from-the-front", "source": "figs/O2/o2-01-not-from-the-front.py", "function": "ways", "labels": ["fig:mov-directions"], "sha256": "25b14d0f411b4463e22c46ef3af6541fe3d66c911b594fe54b3e0ef92e14720e", "kind": "mechanism", "alt": "Three pictures of C=O from the edge with the empty cloud at carbon. First, the partner comes along the bond from the side of oxygen, with a cross. Second, it comes in the plane from the side of the H atoms, with a cross. Third, it comes from above the carbon atom at 105 degrees to the bond, with a tick."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-not-from-the-front", "source": "figs/O2/o2-01-not-from-the-front.py", "function": "ways", "labels": ["fig:mov-directions"], "sha256": "52dc811db6e66fff2a71fcd5d90605b1ea0c9450531a68c2d7701d2e6c7914f9", "kind": "mechanism", "alt": "Three pictures of C=O from the edge with the empty cloud at carbon. First, the partner comes along the bond from the side of oxygen, with a cross. Second, it comes in the plane from the side of the H atoms, with a cross. Third, it comes from above the carbon atom at 105 degrees to the bond, with a tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
