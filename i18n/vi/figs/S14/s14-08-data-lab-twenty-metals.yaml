@@ -1,0 +1,4 @@
+"copper": "đồng"
+"current, copper = 100": "dẫn điện, đồng = 100"
+"heat, copper = 100": "dẫn nhiệt, đồng = 100"
+"Empty axes from 0 to 120, for the current along the bottom and for heat along the side, with a fine net. A straight line goes from the corner through the point of copper at 100 and 100.": "Hai trục còn trống từ 0 đến 120, trục dưới cho sự dẫn điện và trục bên cho sự dẫn nhiệt, có lưới mảnh. Một đường thẳng đi từ góc qua điểm của đồng ở 100 và 100."
