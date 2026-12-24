@@ -17,7 +17,7 @@ inputs:
     step: 1
     start: 6
   - key: q
-    label: {en: "Preference q for one inner hydrogen", vi: "Mức ưu tiên q cho một H bên trong"}
+    label: {en: "Preference q for one inner hydrogen", vi: "Độ ưu tiên q của một H bên trong"}
     unit: ""
     min: 0.5
     max: 20
@@ -25,30 +25,30 @@ inputs:
     start: 7.4
 readout:
   - key: chance
-    label: {en: "Inner part, if only chance decides", vi: "Phần bên trong, nếu chỉ do ngẫu nhiên"}
+    label: {en: "Inner part, if only chance decides", vi: "Phần bên trong, nếu chỉ có may rủi"}
     unit: "%"
     digits: 1
   - key: x
-    label: {en: "Inner part, with this preference", vi: "Phần bên trong, với mức ưu tiên này"}
+    label: {en: "Inner part, with this preference", vi: "Phần bên trong, với độ ưu tiên này"}
     unit: "%"
     digits: 1
   - key: hill
-    label: {en: "Difference of the two hills at 25 °C, for one hydrogen", vi: "Hiệu hai đỉnh dốc ở 25 °C, tính cho một H"}
+    label: {en: "Difference of the two hills at 25 °C, for one hydrogen", vi: "Hiệu của hai ngọn đồi ở 25 °C, tính cho một H"}
     unit: "kJ/mol"
     digits: 1
 say:
   chance:
     en: "No preference. The parts go with the numbers of hydrogen atoms."
-    vi: "Không có ưu tiên. Các phần tỉ lệ với số nguyên tử hydrogen."
+    vi: "Không bên nào được ưu tiên. Các phần tỉ lệ với số nguyên tử hydrogen."
   inner:
     en: "The inner hydrogen atoms give more than half of the alkene."
-    vi: "Các nguyên tử H bên trong cho hơn một nửa lượng alkene."
+    vi: "Các nguyên tử hydrogen bên trong cho hơn một nửa lượng alkene."
   even:
     en: "Both alkenes form in nearly the same amount. Here the count and the preference balance."
-    vi: "Hai alkene tạo thành gần như bằng nhau. Ở đây số lượng và mức ưu tiên cân bằng nhau."
+    vi: "Hai alkene tạo thành gần như bằng nhau. Ở đây số lượng và độ ưu tiên cân bằng nhau."
   outer:
     en: "The outer hydrogen atoms give more than half. Their number is stronger than the preference."
-    vi: "Các nguyên tử H bên ngoài cho hơn một nửa. Số lượng của chúng thắng mức ưu tiên."
+    vi: "Các nguyên tử hydrogen bên ngoài cho hơn một nửa. Số lượng của chúng thắng độ ưu tiên."
 # From a second program with decimal numbers of thirty digits; the inner part is computed as 100 minus the outer part.
 checks:
   - in: {a: 2, b: 6, q: 7.4}
