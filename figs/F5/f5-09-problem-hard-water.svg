@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.85pt" height="133.27pt" viewBox="0 0 326.85 133.27">
 <!-- figure f5-09-problem-hard-water from figs/F5/f5-09-doubt.py, function hard_water; fig:eqc-problem-hard-water -->
-<metadata id="m3-figure">{"name": "f5-09-problem-hard-water", "source": "figs/F5/f5-09-doubt.py", "function": "hard_water", "labels": ["fig:eqc-problem-hard-water"], "sha256": "ba4ab7a84623d198976107841076085554ce76536e9ef536064c951ce57d5bf2", "kind": "graph", "alt": "Two bars made of three parts each, on an axis in mmol/L of charge from 0 to 8, marked as invented. Plus: calcium about 5, magnesium about 1, sodium 1. Minus: hydrogencarbonate 5, sulfate 1, chloride about one half. The plus bar is a little longer."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-problem-hard-water", "source": "figs/F5/f5-09-doubt.py", "function": "hard_water", "labels": ["fig:eqc-problem-hard-water"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "alt": "Two bars made of three parts each, on an axis in mmol/L of charge from 0 to 8, marked as invented. Plus: calcium about 5, magnesium about 1, sodium 1. Minus: hydrogencarbonate 5, sulfate 1, chloride about one half. The plus bar is a little longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

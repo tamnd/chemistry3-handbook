@@ -63,7 +63,7 @@ chbFigure("box-poor", (function () {
       return { miss: miss, say: v.do === 0 ? "start" : miss ? "wrong" : "move" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 145, scale: 62 }, one = LIST[v.pick - 1];
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 145, scale: 55 }, one = LIST[v.pick - 1];
       function f(p) { return moved(p, v.do); }
       var pieces = model(f, one.atoms, one.bonds, o, t).concat([dot(f(one.atoms[one.atoms.length - 1].slice(1)), o, t)]);
       if (v.do === 1) pieces = pieces.concat(sheet([0, 1.7, 0], [0, 0, 1.7], o, t));

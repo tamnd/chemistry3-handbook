@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.28pt" height="173.99pt" viewBox="0 0 340.28 173.99">
 <!-- figure i1-02-exponent-makes-the-wall from figs/I1/i1-02-what-keeps-them-apart.py, function exponent_makes_the_wall; fig:cyc-exponent-makes-the-wall -->
-<metadata id="m3-figure">{"name": "i1-02-exponent-makes-the-wall", "source": "figs/I1/i1-02-what-keeps-them-apart.py", "function": "exponent_makes_the_wall", "labels": ["fig:cyc-exponent-makes-the-wall"], "sha256": "5ff3f019878d3992d1ce0f1e6a288d02d29e7e4b2853421a69e4a75e21d8dd5c", "kind": "energy-profile", "alt": "Three valleys with the bottom at 282.0 pm. With the exponent 5 the bottom lies at minus 689, with 8 at minus 753 and with 12 at minus 789. The larger the exponent, the steeper the wall on the left."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-exponent-makes-the-wall", "source": "figs/I1/i1-02-what-keeps-them-apart.py", "function": "exponent_makes_the_wall", "labels": ["fig:cyc-exponent-makes-the-wall"], "sha256": "cde21379899cce469dd62fc85e9e9224bfe7b19e79e99e11a9047246ffbb5485", "kind": "energy-profile", "alt": "Three valleys with the bottom at 282.0 pm. With the exponent 5 the bottom lies at minus 689, with 8 at minus 753 and with 12 at minus 789. The larger the exponent, the steeper the wall on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

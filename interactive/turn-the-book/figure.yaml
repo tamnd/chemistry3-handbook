@@ -22,7 +22,7 @@ inputs:
     start: 20
 readout:
   - key: d
-    label: {en: "From one hydrogen atom to the other", vi: "Khoảng cách giữa hai nguyên tử hiđro"}
+    label: {en: "From one hydrogen atom to the other", vi: "Khoảng cách giữa hai nguyên tử hydrogen"}
     unit: "pm"
     digits: 0
 say:
@@ -31,13 +31,13 @@ say:
     vi: "Phân tử tự do, ở thể khí, có hình dạng này. Bốn nguyên tử không cùng nằm trên một mặt phẳng."
   shut:
     en: "The book is nearly shut. The two hydrogen atoms are as near to each other as they can be. The free molecule is not like this."
-    vi: "Quyển sách gần như khép lại. Hai nguyên tử hiđro ở gần nhau nhất có thể. Phân tử tự do không như thế này."
+    vi: "Quyển sách gần như khép lại. Hai nguyên tử hydrogen ở gần nhau nhất có thể. Phân tử tự do không như thế này."
   flat:
     en: "The book lies nearly flat, and so do the four atoms. The free molecule is not like this."
     vi: "Quyển sách gần như mở phẳng, và bốn nguyên tử cũng vậy. Phân tử tự do không như thế này."
   other:
     en: "The bonds and the angle at each oxygen atom stay the same. Only the twist changes."
-    vi: "Các liên kết và góc tại mỗi nguyên tử oxi vẫn giữ nguyên. Chỉ có độ xoắn thay đổi."
+    vi: "Các liên kết và góc tại mỗi nguyên tử oxygen vẫn giữ nguyên. Chỉ có độ xoắn thay đổi."
 # By hand for the shut book: the two hydrogen atoms stand one above the other, 145.2 + 2 x 96.2 x cos 80 degrees = 178.6 pm apart. The rest from a second program (Python).
 checks:
   - in: {angle: 114, turn: 16, tilt: 20}

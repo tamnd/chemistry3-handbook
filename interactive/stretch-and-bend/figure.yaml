@@ -29,7 +29,7 @@ inputs:
     start: 0
 readout:
   - key: note
-    label: {en: "Measured note", vi: "Số sóng đo được"}
+    label: {en: "Measured note", vi: "Nốt đo được"}
     unit: "cm⁻¹"
     digits: 0
   - key: angle
@@ -42,13 +42,13 @@ say:
     vi: "Lúc này các nguyên tử đi qua vị trí cân bằng. Chúng đang nhanh nhất."
   same:
     en: "Both bonds are longer or shorter at the same time. The oxygen atom moves a little the other way."
-    vi: "Hai liên kết cùng dài ra hoặc cùng ngắn lại. Nguyên tử oxy dịch một chút theo chiều ngược lại."
+    vi: "Hai liên kết cùng dài ra hoặc cùng ngắn lại. Nguyên tử oxygen dời một chút theo chiều ngược lại."
   other:
     en: "One bond is longer while the other is shorter. This note is the highest of the three."
-    vi: "Một liên kết dài ra trong khi liên kết kia ngắn lại. Số sóng này cao nhất trong ba số."
+    vi: "Một liên kết dài ra trong khi liên kết kia ngắn lại. Nốt này cao nhất trong ba nốt."
   bend:
     en: "The angle opens and closes, and the bonds keep almost their length. To bend is easier than to stretch, so this note is the lowest."
-    vi: "Góc mở ra rồi khép lại, còn độ dài liên kết gần như không đổi. Uốn dễ hơn kéo, nên số sóng này thấp nhất."
+    vi: "Góc mở ra rồi khép lại, còn độ dài liên kết gần như không đổi. Uốn dễ hơn kéo dãn, nên nốt này thấp nhất."
 checks:
   - in: {mode: 1, far: 0, turn: 0, tilt: 0}
     out: {note: 3657, angle: 104.47983881836642, say: rest}

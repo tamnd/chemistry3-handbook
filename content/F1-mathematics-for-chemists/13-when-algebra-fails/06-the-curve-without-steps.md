@@ -94,7 +94,7 @@ The computed row for the lemon and for an acid with gaps. $V$ is the volume of t
 
 **The equation backwards.** The equation of degree five is hard only when you ask for the pH. If the paper has told you the pH, you can ask for the acid, and one division does it. Take $V$ for the soda solution in millilitres. Then the citric acid of your lemon, in the juice before you thinned it, is
 
-$$ c_\mathrm{juice} = \frac{0.0586\,V + 0.034 + 3h}{z(h)} \ \text{mol/L}. $$ {#eq:num-backwards}
+$$ c_\mathrm{juice} = \frac{\qty{0.0586}{}\,V + \qty{0.034}{} + 3h}{z(h)} \ \text{mol/L}. $$ {#eq:num-backwards}
 
 The three terms above the line are the plus charges, counted for 10 mL. The first two are the sodium of your soda and the other ions of the juice. For glasses 3 to 6 the third one is too small to matter. In our simulated row glasses 3, 4 and 5 give 0.22, 0.31 and 0.25 mol/L, with a mean of 0.26. The program had put in 0.25.
 

@@ -27,7 +27,7 @@ readout:
 say:
   single:
     en: "One drawing and nothing of the other: three sides as in ethene and three as in ethane. The measured ring is not like this: its six sides are equal."
-    vi: "Chỉ một cách vẽ, không có cách kia: ba cạnh như ở etilen và ba cạnh như ở etan. Vòng đo được không như vậy: sáu cạnh của nó bằng nhau."
+    vi: "Chỉ một cách vẽ, không có cách kia: ba cạnh như ở ethene và ba cạnh như ở ethane. Vòng đo được không như vậy: sáu cạnh của nó bằng nhau."
   mixed:
     en: "The sides are still not equal. Turn the ring by 60°: it does not cover its outline."
     vi: "Các cạnh vẫn chưa bằng nhau. Hãy xoay vòng 60°: nó không trùng với đường viền."

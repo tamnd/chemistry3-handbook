@@ -17,7 +17,7 @@ inputs:
     start: 2
 readout:
   - key: exact
-    label: {en: "Constant of the whole, exact", vi: "Hằng số chung, tính đúng"}
+    label: {en: "Constant of the whole, exact", vi: "Hằng số toàn phần, chính xác"}
     unit: "1/h"
     digits: 3
   - key: steady
@@ -35,13 +35,13 @@ readout:
 say:
   poor:
     en: "The two lines lie apart. B holds too much of the material, and the steady state is not fair."
-    vi: "Hai đường tách xa nhau. B giữ quá nhiều chất, nên không dùng được trạng thái dừng."
+    vi: "Hai đường tách xa nhau. B giữ quá nhiều chất, nên không được dùng trạng thái dừng."
   keep:
     en: "The constant is good to 5 percent, because nearly every B goes on. But the lines of B still lie apart."
-    vi: "Hằng số đúng trong khoảng 5 phần trăm, vì gần như mọi B đều đi tiếp. Nhưng hai đường của B vẫn còn tách nhau."
+    vi: "Hằng số đúng đến 5 phần trăm, vì gần như mọi B đều đi tiếp. Nhưng hai đường của B vẫn còn tách nhau."
   fair:
     en: "The two lines lie on each other after a short beginning. The steady state is fair."
-    vi: "Sau một đoạn đầu ngắn, hai đường trùng lên nhau. Dùng được trạng thái dừng."
+    vi: "Sau lúc bắt đầu ngắn ngủi, hai đường nằm chồng lên nhau. Ở đây được dùng trạng thái dừng."
 # By hand for 2 and 2: (5 - √17)/2 = 0.4384 and 2/4 = 0.5, which is 14.0 % too high.
 checks:
   - in: {km: 2, k2: 2}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.65pt" height="162.07pt" viewBox="0 0 330.65 162.07">
 <!-- figure p4-06-control-in-numbers from figs/P4/p4-06-control-in-numbers.py, function control; fig:nev-control-in-numbers -->
-<metadata id="m3-figure">{"name": "p4-06-control-in-numbers", "source": "figs/P4/p4-06-control-in-numbers.py", "function": "control", "labels": ["fig:nev-control-in-numbers"], "sha256": "a1bc2388063536dfeeabb395ec71221f3bb6a8fd243273ea7a0db19801643697", "kind": "graph", "alt": "Three pairs of bars for the mechanisms P, Q and R. The control of step 1 and step 2: P 0.010 and 0.990, Q 0.999 and 0.001, R 0.50 and 0.50."}</metadata>
+<metadata id="m3-figure">{"name": "p4-06-control-in-numbers", "source": "figs/P4/p4-06-control-in-numbers.py", "function": "control", "labels": ["fig:nev-control-in-numbers"], "sha256": "e5320a5b1efa3901a338afd9408eb6c9bef767629aed431efe49f0f52552dbe0", "kind": "graph", "alt": "Three pairs of bars for the mechanisms P, Q and R. The control of step 1 and step 2: P 0.010 and 0.990, Q 0.999 and 0.001, R 0.50 and 0.50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <path fill="#ddb290" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 181.45 -136.8 L 209.65 -136.8 L 209.65 -136.72 L 181.45 -136.72 Z M 181.45 -136.8 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
 <path fill="#d2dcf7" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 243.53 -136.8 L 271.73 -136.8 L 271.73 -86 L 243.53 -86 Z M 243.53 -136.8 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
 <path fill="#ddb290" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 275.47 -136.8 L 303.71 -136.8 L 303.71 -86 L 275.47 -86 Z M 275.47 -136.8 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
-<path fill="#d2dcf7" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 240.01 -11.34 L 247.01 -11.34 L 247.01 -4.34 L 240.01 -4.34 Z M 240.01 -11.34 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
+<path fill="#d2dcf7" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 218.53 -11.34 L 225.53 -11.34 L 225.53 -4.34 L 218.53 -4.34 Z M 218.53 -11.34 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
 <path fill="#ddb290" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 277.63 -11.34 L 284.63 -11.34 L 284.63 -4.34 L 277.63 -4.34 Z M 277.63 -11.34 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 37.02 -136.8 L 40 -136.8 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 37.02 -86 L 40 -86 " transform="matrix(0.994, 0, 0, -0.994, -5.592, 2.542)"/>
@@ -151,13 +151,13 @@
 <use xlink:href="#glyph-3-2" x="263.833" y="152.107"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-3" x="244.741" y="12.016"/>
-<use xlink:href="#glyph-3-4" x="248.217" y="12.016"/>
-<use xlink:href="#glyph-3-5" x="251.035" y="12.016"/>
-<use xlink:href="#glyph-3-6" x="255.02" y="12.016"/>
+<use xlink:href="#glyph-3-3" x="223.376" y="12.016"/>
+<use xlink:href="#glyph-3-4" x="226.853" y="12.016"/>
+<use xlink:href="#glyph-3-5" x="229.67" y="12.016"/>
+<use xlink:href="#glyph-3-6" x="233.655" y="12.016"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-7" x="261.876" y="12.016"/>
+<use xlink:href="#glyph-3-7" x="240.511" y="12.016"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-3-3" x="282.142" y="12.025"/>

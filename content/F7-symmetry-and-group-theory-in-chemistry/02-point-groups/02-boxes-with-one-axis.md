@@ -2,7 +2,7 @@
 title: Boxes with one axis
 ---
 
-Most of the forty molecules in the drawer are not special. They have one axis, or two, or a single mirror. We begin with those that have least.
+Most of the forty molecules in the drawer are no line and no cube. Some of them have a main axis, and some have no axis at all. We begin with those that have least.
 
 ## Three poor boxes {#sec:knd-poor}
 
