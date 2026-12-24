@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-06-problem-two-planets from figs/E2/e2-06-problem-two-planets.py, function draw; fig:ghg-problem-planets -->
-<metadata id="m3-figure">{"name": "e2-06-problem-two-planets", "source": "figs/E2/e2-06-problem-two-planets.py", "function": "draw", "labels": ["fig:ghg-problem-planets"], "sha256": "02c962564f396e141fcfac8902522c1deeaf6602b5c082c9e844b1ba63bbbc96", "kind": "graph", "alt": "Two curves against the light from 0 to 400 watts for each square metre. The lower one, no gas, and the upper one, one layer, both rise and get flatter. Dotted upright lines stand at 110 for Mars and at 240 for the earth."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-problem-two-planets", "source": "figs/E2/e2-06-problem-two-planets.py", "function": "draw", "labels": ["fig:ghg-problem-planets"], "sha256": "b6f4511e752896c458fd5f209d2a76c8e7ec19c7c502a863acc8f8ce1a8b061f", "kind": "graph", "alt": "Two curves against the light from 0 to 400 watts for each square metre. The lower one, no gas, and the upper one, one layer, both rise and get flatter. Dotted upright lines stand at 110 for Mars and at 240 for the earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

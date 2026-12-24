@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e2-06-problem-six-molecules from figs/E2/e2-06-problem-six-molecules.py, function draw; fig:ghg-problem-six -->
-<metadata id="m3-figure">{"name": "e2-06-problem-six-molecules", "source": "figs/E2/e2-06-problem-six-molecules.py", "function": "draw", "labels": ["fig:ghg-problem-six"], "sha256": "19e2e785f3bc82d20c5a2c2a8637c6543b0dbe0940780dafa9d179b4c7fa6250", "kind": "molecule-3d", "alt": "Six molecules in two rows, named a to f: N2, CO, CO2 in a straight line, CH4 with four H around C, O2, and N2O in a straight line with the order N, N, O."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-problem-six-molecules", "source": "figs/E2/e2-06-problem-six-molecules.py", "function": "draw", "labels": ["fig:ghg-problem-six"], "sha256": "5601fd08e5122388ab7a5c148bfdde373252537344b6f03350635f5a65cd5ef5", "kind": "molecule-3d", "alt": "Six molecules in two rows, named a to f: N2, CO, CO2 in a straight line, CH4 with four H around C, O2, and N2O in a straight line with the order N, N, O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

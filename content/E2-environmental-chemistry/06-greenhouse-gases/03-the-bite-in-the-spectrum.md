@@ -12,15 +12,15 @@ The infrared light of the earth, measured from space over the valley of the Nige
 
 Read it like this. The thin lines say how much light a black body of 320, 260 or 215 K sends. If the air were clear, the measured line would follow the line of 320 K all the way, because this is how hot the ground was. In the window it does so. Between 800 and 1000 per centimetre you look down to the hot ground.
 
-At 667 you see something else. There the line falls into a deep bite. Its floor lies at about 215 K, which is −58 °C. No ground of Africa is as cold as that. So this light did *not* come from the ground. It came from a place that is as cold as that, and you know one from Chapter 3: the air at 10 to 20 km. Someone stands between the ground and the satellite, takes all the light of the ground at this beat, and sends light of his own, which is much weaker. The place of the bite tells who it is. It is the bend of CO₂ (@sec:ghg-band).
+Around 667 you see something else. There the line falls into a deep bite. On both sides of 667 its floor lies at about 215 K, which is −58 °C. (The small peak in the middle has its own story, and it comes in @sec:ghg-last-layer.) No ground of Africa is as cold as that. So this light did *not* come from the ground. It came from a place that is as cold as that, and you know one from Chapter 3: the air at 10 to 20 km. Someone stands between the ground and the satellite, takes all the light of the ground at these beats, and sends light of his own, which is much weaker. The place of the bite tells who it is. It is the bend of CO₂ (@sec:ghg-band).
 
 | Where in the spectrum, 1/cm | Temperature of the light, K | Who sends it |
 | ---: | ---: | --- |
 | 900 | 320 | the ground, through the window |
-| 1100 | 316 | the ground |
-| 1041 | 289 | ozone, in part, and the ground |
-| 1306 | 264 | methane and water, some kilometres up |
-| 1400 | 255 | water vapour, some kilometres up |
+| 1100 | 315 | the ground |
+| 1050 | 280 | ozone, in part, and the ground |
+| 1306 | 266 | methane and water, some kilometres up |
+| 1400 | 257 | water vapour, some kilometres up |
 | 690 | 213 | CO₂, high and cold |
 
 So the bite is no light that was "swallowed" and is gone. It is the difference between the light of a warm ground and the light of cold air. It makes the sum of the light that leaves the planet smaller. This was measured from space, with one instrument, in one flight, and you can lay your ruler on it.
@@ -60,7 +60,7 @@ We put numbers on this with a small model. CO₂ takes light most strongly at 66
 | 40 | 11.4 km, 217 K | 13.6 km, 217 K |
 | 0 | 22 km, 219 K | 25 km, 221 K |
 
-Read the table from top to bottom. Far out, at 80, the ground could still send its light to space, and with twice the gas it no longer can. In the flank, at 60, the last layer climbs by 2.4 km and gets 16 degrees colder. At 40 it is up where the air is as cold at 14 km as at 11, so nothing changes. And right in the middle something odd happens. There the last layer lies in the stratosphere, where it is *warmer* the higher you go. With more CO₂ it sends more light, not less.
+Read the table from top to bottom. Far out, at 80, the ground could still send its light to space, and with twice the gas it no longer can. In the flank, at 60, the last layer climbs by 2.4 km and gets 16 degrees colder. At 40 it is up where the air is as cold at 14 km as at 11, so nothing changes. And right in the middle something odd happens. There the last layer lies in the stratosphere, where it is *warmer* the higher you go. With more CO₂ it sends more light, not less. Go back to @fig:ghg-earth-from-space and you find it: the small peak in the middle of the bite, at 667, is the light of this warmer air.
 
 So the man with the lid is right about the middle of the band, and he is wrong about its sides. *The sides of the band do the work.*
 

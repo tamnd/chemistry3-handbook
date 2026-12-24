@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:ghg-window
-1. A from about 317 K, B from 255 K, and C from 213 K.
+1. A from about 314 K, B from 257 K, and C from 213 K.
 2. A. It lies in the window, and there the light comes from the ground.
 3. A changes most. It falls to 220 K, because the cloud stands in front of the ground. C hardly changes, because its light comes from the height of the cloud top or from above it.
 :::
@@ -176,13 +176,13 @@ From space you see only the layer, because no light of the ground gets through. 
 :::
 
 ::: answer exr:ghg-one-layer
-Earth 255 K and 303 K; Mars 210 K and 249 K; the earth more, by 48 against 40 degrees; Mars has hardly any air; about 111 layers.
+Earth 255 K and 303 K; Mars 210 K and 250 K; the earth more, by 48 against 40 degrees; Mars has hardly any air; about 111 layers.
 :::
 
 ::: solution exr:ghg-one-layer
 1. Only the layer sends light to space: $\sigma T_1^4 = E$.
 2. The ground gets $E$ from the sun and $\sigma T_1^4 = E$ from the layer. So $\sigma T_\mathrm{ground}^4 = 2E$, and the fourth root of 2 is 1.19.
-3. Earth: 255 K and 303 K. Mars takes in $586 \times 0.75/4 = 110$ W/m²: 210 K and 249 K.
+3. Earth: 255 K and 303 K. Mars takes in $586 \times 0.75/4 = 110$ W/m²: 210 K and 250 K.
 4. The earth, 48 degrees against 40. The layer multiplies the temperature by 1.19, and 19 percent of a larger number is more.
 5. Its air is thin. The pressure at the ground is less than a hundredth of ours. CO₂ takes its one band there and leaves the rest open, and Mars has hardly any water vapour. So a layer that takes *all* infrared light is a poor picture of Mars.
 6. The top layer sends $E$ up and $E$ down. The second sends $2E$ to each side: it must hand up $E$ in all, and $E$ comes down on it. The third sends $3E$, and so on. The ground under $n$ layers sends $(n + 1)E$. So $T_\mathrm{ground} = (n+1)^{1/4}\, T_1$.

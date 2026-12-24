@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-06-water-follows from figs/E2/e2-06-water-follows.py, function draw; fig:ghg-water-follows -->
-<metadata id="m3-figure">{"name": "e2-06-water-follows", "source": "figs/E2/e2-06-water-follows.py", "function": "draw", "labels": ["fig:ghg-water-follows"], "sha256": "86670a99b19db63d22a4fbe0890eb5c2eb1b2062c427bacf1fd4316c9fcb0428", "kind": "drawing", "alt": "Two rows of cards with arrows. Top: more CO2, warmer air, more water vapour, warmer again, with an arrow that goes back from warmer again to more water vapour and says each round smaller. Bottom: more water vapour put in first, a cloud and rain within days, and all as before."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-water-follows", "source": "figs/E2/e2-06-water-follows.py", "function": "draw", "labels": ["fig:ghg-water-follows"], "sha256": "ce83e58bffed05fcb377c846d61fa75a32cf4e722602b5bc5a5e8bde17a9c0fa", "kind": "drawing", "alt": "Two rows of cards with arrows. Top: more CO2, warmer air, more water vapour, warmer again, with an arrow that goes back from warmer again to more water vapour and says each round smaller. Bottom: more water vapour put in first, a cloud and rain within days, and all as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

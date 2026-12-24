@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-06-log-curve from figs/E2/e2-06-log-curve.py, function draw; fig:ghg-log-curve -->
-<metadata id="m3-figure">{"name": "e2-06-log-curve", "source": "figs/E2/e2-06-log-curve.py", "function": "draw", "labels": ["fig:ghg-log-curve"], "sha256": "15fa0acb6f5b7a1674a8361da99687214609b491fe4c6d163244a438a99a6ceb", "kind": "graph", "alt": "A curve that rises and gets flatter, from 0 at 280 ppm to 11.1 watts for each square metre at 2240 ppm. Dashed lines at 560, 1120 and 2240 ppm meet it at 3.7, 7.4 and 11.1: the steps upward are equal, and the steps to the right double. A dot at 426 ppm and 2.2 is named 2025."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-log-curve", "source": "figs/E2/e2-06-log-curve.py", "function": "draw", "labels": ["fig:ghg-log-curve"], "sha256": "2721b15b54848a81c686363e89a319f14107401ef10acae2f96b7080de203b20", "kind": "graph", "alt": "A curve that rises and gets flatter, from 0 at 280 ppm to 11.1 watts for each square metre at 2240 ppm. Dashed lines at 560, 1120 and 2240 ppm meet it at 3.7, 7.4 and 11.1: the steps upward are equal, and the steps to the right double. A dot at 426 ppm and 2.2 is named 2025."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

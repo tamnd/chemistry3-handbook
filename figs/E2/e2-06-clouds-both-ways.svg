@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-06-clouds-both-ways from figs/E2/e2-06-clouds-both-ways.py, function draw; fig:ghg-clouds -->
-<metadata id="m3-figure">{"name": "e2-06-clouds-both-ways", "source": "figs/E2/e2-06-clouds-both-ways.py", "function": "draw", "labels": ["fig:ghg-clouds"], "sha256": "bf8526d7517ecf913ead7486ad115e9e17ed1ffcecba42f8e5e7646e9a4c84d7", "kind": "drawing", "alt": "Left a low and thick cloud with the name 280 K: much sunlight is thrown back from its top and little reaches the ground, and three strong wavy rays of infrared light go up. Right a high and thin cloud with the name 220 K: the sunlight passes through it to the ground, and one thin wavy ray goes up."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-clouds-both-ways", "source": "figs/E2/e2-06-clouds-both-ways.py", "function": "draw", "labels": ["fig:ghg-clouds"], "sha256": "d4aced072f6d927b97733adc7b2ccfcccdeef62a964d47c87880adb989b0789f", "kind": "drawing", "alt": "Left a low and thick cloud with the name 280 K: much sunlight is thrown back from its top and little reaches the ground, and three strong wavy rays of infrared light go up. Right a high and thin cloud with the name 220 K: the sunlight passes through it to the ground, and one thin wavy ray goes up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

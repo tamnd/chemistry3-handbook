@@ -37,7 +37,7 @@ Say for each sentence if it is *measured*, *calculated* or *still argued about*.
 2. The forcing of methane in 2025 is 0.57 W/m².
 3. A quarter of a large pulse of CO₂ is in the air after 1000 years.
 4. The low clouds over the sea will become fewer.
-5. In 1970 the light from the Niger at 667 per centimetre was as weak as that of a body at 215 K.
+5. In 1970 the light from the Niger at 690 per centimetre was as weak as that of a body at 215 K.
 6. Without greenhouse gases the earth would send its light at 255 K from the ground.
 7. The haze from chimneys hides half a degree of warming.
 8. The air loses 4.7 ppm of oxygen in a year.

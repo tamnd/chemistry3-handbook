@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-06-error-full-lid from figs/E2/e2-06-error-full-lid.py, function draw; fig:ghg-error -->
-<metadata id="m3-figure">{"name": "e2-06-error-full-lid", "source": "figs/E2/e2-06-error-full-lid.py", "function": "draw", "labels": ["fig:ghg-error"], "sha256": "8b20607873aa5ae83a7d885360797e057c1fe5320c2a69a24af6a0d1918f01d2", "kind": "drawing", "alt": "Left, struck out by two red lines: the ground and one black lid over it that stops the light, and a second coat of paint beside it. Right: two piles of layers beside each other. In the left pile light for space leaves from the fourth layer at 5.5 km and 253 K; in the right pile with more CO2 from the fifth layer, higher and colder, and the ray is thinner."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-error-full-lid", "source": "figs/E2/e2-06-error-full-lid.py", "function": "draw", "labels": ["fig:ghg-error"], "sha256": "5f0832fa1657451d97a382a5617506feb22132ed6be1c4bb8623b3bba813f1c5", "kind": "drawing", "alt": "Left, struck out by two red lines: the ground and one black lid over it that stops the light, and a second coat of paint beside it. Right: two piles of layers beside each other. In the left pile light for space leaves from the fourth layer at 5.5 km and 253 K; in the right pile with more CO2 from the fifth layer, higher and colder, and the ray is thinner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-06-problem-after-a-stop from figs/E2/e2-06-problem-after-a-stop.py, function draw; fig:ghg-problem-stop -->
-<metadata id="m3-figure">{"name": "e2-06-problem-after-a-stop", "source": "figs/E2/e2-06-problem-after-a-stop.py", "function": "draw", "labels": ["fig:ghg-problem-stop"], "sha256": "052869c3ae587a3431c8193bf2e117f4e433ec8eeffcc8f9c7bb5465739d08df", "kind": "graph", "alt": "Two curves that begin at 1 watt for each square metre. S falls to nearly nothing within 40 years. L falls slowly: 0.64 after 100 years, 0.45 after 200, 0.30 after 400, above a dashed line at 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-problem-after-a-stop", "source": "figs/E2/e2-06-problem-after-a-stop.py", "function": "draw", "labels": ["fig:ghg-problem-stop"], "sha256": "4f274761d91054d81ba01b46303ac8e70248c26d29f8a65015635df7194bfc52", "kind": "graph", "alt": "Two curves that begin at 1 watt for each square metre. S falls to nearly nothing within 40 years. L falls slowly: 0.64 after 100 years, 0.45 after 200, 0.30 after 400, above a dashed line at 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

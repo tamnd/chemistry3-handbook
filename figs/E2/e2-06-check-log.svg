@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-06-check-log from figs/E2/e2-06-check-log.py, function draw; fig:ghg-check-log -->
-<metadata id="m3-figure">{"name": "e2-06-check-log", "source": "figs/E2/e2-06-check-log.py", "function": "draw", "labels": ["fig:ghg-check-log"], "sha256": "b98a1259fd1cad3a632b1a754a3779847382e6cbcc9583ab9f6b6c76e3e15b48", "kind": "graph", "alt": "A curve of the forcing against CO2 from 280 to 740 ppm that rises and gets flatter. Under it three level arrows of equal length: 1 from 280 to 420 ppm, 2 from 420 to 560, 3 from 560 to 700."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-check-log", "source": "figs/E2/e2-06-check-log.py", "function": "draw", "labels": ["fig:ghg-check-log"], "sha256": "f1b0ac4962112d15723a16bd76080553b1b7a677da1ae0953f9552d85a89696b", "kind": "graph", "alt": "A curve of the forcing against CO2 from 280 to 740 ppm that rises and gets flatter. Under it three level arrows of equal length: 1 from 280 to 420 ppm, 2 from 420 to 560, 3 from 560 to 700."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

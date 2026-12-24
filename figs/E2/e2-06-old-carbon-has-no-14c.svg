@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-06-old-carbon-has-no-14c from figs/E2/e2-06-old-carbon-has-no-14c.py, function draw; fig:ghg-old-carbon -->
-<metadata id="m3-figure">{"name": "e2-06-old-carbon-has-no-14c", "source": "figs/E2/e2-06-old-carbon-has-no-14c.py", "function": "draw", "labels": ["fig:ghg-old-carbon"], "sha256": "5b24b3e2ecee3bd52f6f4bdb92c328a198a6189393e3679bb89c0cca565174d4", "kind": "particles", "alt": "Two cards of air, before and after. Between them stands a black sack with the words old carbon. Before: 12 pairs of oxygen, and carbon dioxide with two ringed carbon-13 and one starred carbon-14. After: fewer pairs of oxygen and more carbon dioxide, with the same ringed and starred ones among them. Under the cards three lines name what gets less."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-old-carbon-has-no-14c", "source": "figs/E2/e2-06-old-carbon-has-no-14c.py", "function": "draw", "labels": ["fig:ghg-old-carbon"], "sha256": "993dfa0538775b567975ce7172c73be19200157cc7de95f1f62602d7c8aceb5b", "kind": "particles", "alt": "Two cards of air, before and after. Between them stands a black sack with the words old carbon. Before: 12 pairs of oxygen, and carbon dioxide with two ringed carbon-13 and one starred carbon-14. After: fewer pairs of oxygen and more carbon dioxide, with the same ringed and starred ones among them. Under the cards three lines name what gets less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-06-without-and-with-feedback from figs/E2/e2-06-without-and-with-feedback.py, function draw; fig:ghg-feedback -->
-<metadata id="m3-figure">{"name": "e2-06-without-and-with-feedback", "source": "figs/E2/e2-06-without-and-with-feedback.py", "function": "draw", "labels": ["fig:ghg-feedback"], "sha256": "358aa1d386f0b5ed0b04893b3d4adb2d1f275cdbe593eda56e77abc387ae782d", "kind": "graph", "alt": "Five rows against the warming from 0 to 7 degrees. Nothing else changes: a dot at 1.0. Arrhenius 1896: a thick bar from 5 to 6. Plass 1956: a dot at 3.6. Manabe and Wetherald 1967: a dot near 2. The group of 2020: a thick line from 2.6 to 3.9 on a thin line from 2.3 to 4.5."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-without-and-with-feedback", "source": "figs/E2/e2-06-without-and-with-feedback.py", "function": "draw", "labels": ["fig:ghg-feedback"], "sha256": "ccf4f5a4c558a40415359274afaef5e91941c135832f7cad65b6c25ee8c9dcb8", "kind": "graph", "alt": "Five rows against the warming from 0 to 7 degrees. Nothing else changes: a dot at 1.0. Arrhenius 1896: a thick bar from 5 to 6. Plass 1956: a dot at 3.6. Manabe and Wetherald 1967: a dot near 2. The group of 2020: a thick line from 2.6 to 3.9 on a thin line from 2.3 to 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

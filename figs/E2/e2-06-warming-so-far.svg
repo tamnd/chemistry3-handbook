@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-06-warming-so-far from figs/E2/e2-06-warming-so-far.py, function draw; fig:ghg-so-far -->
-<metadata id="m3-figure">{"name": "e2-06-warming-so-far", "source": "figs/E2/e2-06-warming-so-far.py", "function": "draw", "labels": ["fig:ghg-so-far"], "sha256": "d3ea6cd30e7575d38a22218492c0893188a4b9ac99af9dd9cedf33e1594d41c5", "kind": "graph", "alt": "Dots for each year scatter by about 0.2 degrees around zero until 1920, rise a little to 1940, stay level until 1970, and climb to 1.5 in 2024 and 1.4 in 2025. A smooth line, made by people, runs through them and ends at 1.37."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-warming-so-far", "source": "figs/E2/e2-06-warming-so-far.py", "function": "draw", "labels": ["fig:ghg-so-far"], "sha256": "a9e6dc2986c7f19a81229a38488ce3cea5c1d79e3cf8d1916af4fef0317b1930", "kind": "graph", "alt": "Dots for each year scatter by about 0.2 degrees around zero until 1920, rise a little to 1940, stay level until 1970, and climb to 1.5 in 2024 and 1.4 in 2025. A smooth line, made by people, runs through them and ends at 1.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

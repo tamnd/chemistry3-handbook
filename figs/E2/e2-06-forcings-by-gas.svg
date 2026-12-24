@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure e2-06-forcings-by-gas from figs/E2/e2-06-forcings-by-gas.py, function draw; fig:ghg-forcings -->
-<metadata id="m3-figure">{"name": "e2-06-forcings-by-gas", "source": "figs/E2/e2-06-forcings-by-gas.py", "function": "draw", "labels": ["fig:ghg-forcings"], "sha256": "1e2bd6e1efffae7e0497c2bb4641279382a08c577a6dc6a6fc42d8b6a17ddcb0", "kind": "graph", "alt": "Bars against the forcing from minus 1.5 to 4 watts for each square metre. To the right: carbon dioxide 2.37, methane 0.57, nitrous oxide 0.23, CFCs and others 0.41, ozone 0.48. To the left: haze by its light minus 0.20, haze by the clouds minus 0.76 with a long thin line. The lowest bar, all together, is 3.10 with a long thin line."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-forcings-by-gas", "source": "figs/E2/e2-06-forcings-by-gas.py", "function": "draw", "labels": ["fig:ghg-forcings"], "sha256": "689bc05fff84e6b83f6ba962946240fb7935b6e0e8c29972c26808b67ad30bc3", "kind": "graph", "alt": "Bars against the forcing from minus 1.5 to 4 watts for each square metre. To the right: carbon dioxide 2.37, methane 0.57, nitrous oxide 0.23, CFCs and others 0.41, ozone 0.48. To the left: haze by its light minus 0.20, haze by the clouds minus 0.76 with a long thin line. The lowest bar, all together, is 3.10 with a long thin line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

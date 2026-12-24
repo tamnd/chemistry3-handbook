@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-06-a-year-of-breath from figs/E2/e2-06-a-year-of-breath.py, function draw; fig:ghg-breath -->
-<metadata id="m3-figure">{"name": "e2-06-a-year-of-breath", "source": "figs/E2/e2-06-a-year-of-breath.py", "function": "draw", "labels": ["fig:ghg-breath"], "sha256": "9d45e4d82f1cf468c8ee1322f4831370345f57be074c1047e440d9f0db276ab7", "kind": "graph", "alt": "Two lines over the months of 2025. Mauna Loa rises from January to a top in May, falls until September and rises again, a swing of about six ppm. The South Pole lies lower and moves little: it falls a little until March, then rises slowly until October. Its February is missing."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-a-year-of-breath", "source": "figs/E2/e2-06-a-year-of-breath.py", "function": "draw", "labels": ["fig:ghg-breath"], "sha256": "b899eb7a42b0f06f1680e236fda23cfb85d4641a92944bf41dff20b84f2f7b5d", "kind": "graph", "alt": "Two lines over the months of 2025. Mauna Loa rises from January to a top in May, falls until September and rises again, a swing of about six ppm. The South Pole lies lower and moves little: it falls a little until March, then rises slowly until October. Its February is missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

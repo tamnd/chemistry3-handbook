@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e2-06-look-here-first from figs/E2/e2-06-look-here-first.py, function draw; fig:ghg-look-here -->
-<metadata id="m3-figure">{"name": "e2-06-look-here-first", "source": "figs/E2/e2-06-look-here-first.py", "function": "draw", "labels": ["fig:ghg-look-here"], "sha256": "21571fcb2a3b06aabeedf94d871f1adf8aac295180399f37803ccb97fcda7a65", "kind": "drawing", "alt": "A drawing: a yellow ray of the sun goes through a layer of air down to the ground. Three wavy rays leave the ground. One goes through the air to space, and two end at molecules of carbon dioxide in the air. From the air wavy rays go up to space and down to the ground. A question mark stands at the ground."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-look-here-first", "source": "figs/E2/e2-06-look-here-first.py", "function": "draw", "labels": ["fig:ghg-look-here"], "sha256": "28681889a1a8d762dd54e993995771b7a1fe86f15f3cf27c1b08419c307e080d", "kind": "drawing", "alt": "A drawing: a yellow ray of the sun goes through a layer of air down to the ground. Three wavy rays leave the ground. One goes through the air to space, and two end at molecules of carbon dioxide in the air. From the air wavy rays go up to space and down to the ground. A question mark stands at the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

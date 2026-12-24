@@ -40,9 +40,11 @@ def check():
     if [n for n, _ in rows] != sorted(n for n, _ in rows):
         fault("the wavenumbers are not in order")
     mean = lambda a, b: sum(temperature(n, r) for n, r in rows if a <= n <= b) / sum(a <= n <= b for n, _ in rows)
-    window, bite, ozone = mean(890, 960), mean(680, 700), mean(1030, 1055)
-    print(f"{len(rows)} points; the window sends as a body of {window:.0f} K, the middle of the CO2 band as {bite:.0f} K, ozone as {ozone:.0f} K")
-    if not (312 < window < 324 and 208 < bite < 222 and 270 < ozone < 300):
+    window, ozone = mean(890, 960), mean(1030, 1055)
+    bite = (mean(643, 657) + mean(677, 691)) / 2
+    peak = max((r, n) for n, r in rows if 650 < n < 685)[1]
+    print(f"{len(rows)} points; the window sends as a body of {window:.0f} K, the CO2 band beside its middle as {bite:.0f} K, ozone as {ozone:.0f} K; the peak in the middle is at {peak:.0f}")
+    if not (312 < window < 324 and 208 < bite < 222 and 270 < ozone < 300 and 661 < peak < 673):
         fault("a part of the spectrum has another temperature than in the report")
 
 

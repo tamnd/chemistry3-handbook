@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-06-three-molecules-three-bands from figs/E2/e2-06-three-molecules-three-bands.py, function draw; fig:ghg-three-molecules -->
-<metadata id="m3-figure">{"name": "e2-06-three-molecules-three-bands", "source": "figs/E2/e2-06-three-molecules-three-bands.py", "function": "draw", "labels": ["fig:ghg-three-molecules"], "sha256": "46c015e493b9cb610bbd6aec0861fe285b67a7404b6a3a45f078200a749ce10e", "kind": "spectrum", "alt": "Above, a hill of light against the wavenumber from 0 to 2600 per centimetre, with its top near 560. Below it three rows. Carbon dioxide has lines at 667 and 2349, water a grey field from 0 to 500 and a line at 1595, methane a line at 1306. A pale stripe between 800 and 1200, in which none of them has a line, is named: the window."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-three-molecules-three-bands", "source": "figs/E2/e2-06-three-molecules-three-bands.py", "function": "draw", "labels": ["fig:ghg-three-molecules"], "sha256": "54286cf4fef73c58d84601233db8234c283e906140c8f6a0806b7dadb26e97f9", "kind": "spectrum", "alt": "Above, a hill of light against the wavenumber from 0 to 2600 per centimetre, with its top near 560. Below it three rows. Carbon dioxide has lines at 667 and 2349, water a grey field from 0 to 500 and a line at 1595, methane a line at 1306. A pale stripe between 800 and 1200, in which none of them has a line, is named: the window."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

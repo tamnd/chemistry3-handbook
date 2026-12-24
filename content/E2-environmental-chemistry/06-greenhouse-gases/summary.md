@@ -11,7 +11,7 @@ Five steps: light in, heat out, a molecule that catches, a push that is counted 
 - *In and out:* the earth takes in 240 W/m². A bare ball that sends this has 255 K, and the ground has 288 K (@sec:ghg-bare).
 - *The effect:* the ground sends 150 W/m² more than leaves the planet (@def:ghg-greenhouse-effect).
 - *Who takes the light:* molecules whose dipole moment changes while they swing or turn. $\ce{N2}$, $\ce{O2}$ and Ar do not (@sec:ghg-charge).
-- *The bite:* at 667 per centimetre the light for space comes from air at about 215 K, and in the window it comes from the ground (@sec:ghg-niger).
+- *The bite:* around 667 per centimetre the light for space comes from air at about 215 K, and in the window it comes from the ground (@sec:ghg-niger).
 - *The last layer:* more gas lifts it into colder air. The sides of the band do the work, not the middle (@sec:ghg-last-layer).
 - *The push:* equal factors give equal pushes, 3.7 W/m² for each doubling. In 2025 the CO₂ pushed with 2.4 W/m² (@law:ghg-log).
 - *The haze* pushes the other way, and how much is not well known (@sec:ghg-others).

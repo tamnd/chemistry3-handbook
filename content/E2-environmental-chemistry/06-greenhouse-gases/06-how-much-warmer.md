@@ -70,7 +70,7 @@ With all three lines together the group got 2.6 to 3.9 K. By their account the t
 What a doubling of CO₂ gives. On top the sum without any feedback. Below it four answers: Arrhenius 1896, Plass 1956, Manabe and Wetherald 1967, and the group of 2020 with its range. The thick line holds two of three chances, and the thin line is what they got when they changed their suppositions [@arrhenius1896; @plass1956; @manabe1967; @sherwood2020].
 :::
 
-Notice how old the question is. Svante Arrhenius, whom you know from the rate of reactions (@law:war-arrhenius), did the sum by hand in 1896. He had measured light from the moon, which another man had taken for another purpose, and he got 5 to 6 degrees [@arrhenius1896]. That was too much, but it was the right question. In 1967 Syukuro Manabe and Richard Wetherald let the water vapour follow the temperature and got about 2 [@manabe1967]. More than fifty years later the range is 2.6 to 3.9. So the number has not become sharp. But it has not moved away either.
+Notice how old the question is. Svante Arrhenius, whom you know from the rate of reactions (@law:war-arrhenius), did the sum by hand in 1896. He used the numbers of another man, who had measured the heat rays of the moon for another purpose, and he got 5 to 6 degrees [@arrhenius1896]. That was too much, but it was the right question. In 1967 Syukuro Manabe and Richard Wetherald let the water vapour follow the temperature and got about 2 [@manabe1967]. More than fifty years later the range is 2.6 to 3.9. So the number has not become sharp. But it has not moved away either.
 
 ## So far {#sec:ghg-so-far}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e2-06-quarter-of-the-sun from figs/E2/e2-06-quarter-of-the-sun.py, function draw; fig:ghg-quarter -->
-<metadata id="m3-figure">{"name": "e2-06-quarter-of-the-sun", "source": "figs/E2/e2-06-quarter-of-the-sun.py", "function": "draw", "labels": ["fig:ghg-quarter"], "sha256": "d6d15554e26d62c66541b53204a7e08994a71c80bfaa1e8fb6f8e785b870f5f7", "kind": "drawing", "alt": "Three drawings of the earth. Left, parallel yellow rays go through a round disc of the size of the earth, 1361 watts for each square metre. In the middle, the same light is spread over the whole ball, 340. Right, a part goes back, and 240 are taken in and leave as infrared light on all sides."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-quarter-of-the-sun", "source": "figs/E2/e2-06-quarter-of-the-sun.py", "function": "draw", "labels": ["fig:ghg-quarter"], "sha256": "2bebba469576cc05b12e652cff476d41ec1169d3c3b50dd80d14f0e32484c1e1", "kind": "drawing", "alt": "Three drawings of the earth. Left, parallel yellow rays go through a round disc of the size of the earth, 1361 watts for each square metre. In the middle, the same light is spread over the whole ball, 340. Right, a part goes back, and 240 are taken in and leave as infrared light on all sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

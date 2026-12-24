@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure e2-06-check-balance from figs/E2/e2-06-check-balance.py, function draw; fig:ghg-check-balance -->
-<metadata id="m3-figure">{"name": "e2-06-check-balance", "source": "figs/E2/e2-06-check-balance.py", "function": "draw", "labels": ["fig:ghg-check-balance"], "sha256": "3dacd86ddbd377fb5216711f81aac2c321bd898d32f2bdfffc9a39370c60426d", "kind": "drawing", "alt": "Two balls beside each other. The left one, A, is dark grey: a wide yellow arrow brings light, and a narrow arrow takes 30 percent back. The right one, B, is nearly white: an arrow of the same width brings light, and a wider one takes 60 percent back."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-check-balance", "source": "figs/E2/e2-06-check-balance.py", "function": "draw", "labels": ["fig:ghg-check-balance"], "sha256": "6bac9a7cc6bfafdd8ca337805d444094090a7791066c97f6cd4d914b7a754328", "kind": "drawing", "alt": "Two balls beside each other. The left one, A, is dark grey: a wide yellow arrow brings light, and a narrow arrow takes 30 percent back. The right one, B, is nearly white: an arrow of the same width brings light, and a wider one takes 60 percent back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

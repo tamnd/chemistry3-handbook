@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="144.27pt" viewBox="0 0 362.06 144.27">
 <!-- figure e2-06-two-temperatures from figs/E2/e2-06-two-temperatures.py, function draw; fig:ghg-two-temperatures -->
-<metadata id="m3-figure">{"name": "e2-06-two-temperatures", "source": "figs/E2/e2-06-two-temperatures.py", "function": "draw", "labels": ["fig:ghg-two-temperatures"], "sha256": "aef10452ac04ad0f9e1ebf4eb8ce8ca3315b2a36609e106392bef9bd99e67ae1", "kind": "graph", "alt": "A level scale of temperature from minus 40 to plus 30 degrees Celsius, with kelvin under it. An open mark at minus 18 degrees, 255 kelvin, is named: a bare ball, calculated. A filled dot at plus 15 degrees, 288 kelvin, is named: the ground, measured. An arrow between them says 33 degrees. The scale crosses the freezing point of water between them."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-two-temperatures", "source": "figs/E2/e2-06-two-temperatures.py", "function": "draw", "labels": ["fig:ghg-two-temperatures"], "sha256": "30d5b981878a5a93d89b88bc704a63ca184c4f26a6246394676525db3938e104", "kind": "graph", "alt": "A level scale of temperature from minus 40 to plus 30 degrees Celsius, with kelvin under it. An open mark at minus 18 degrees, 255 kelvin, is named: a bare ball, calculated. A filled dot at plus 15 degrees, 288 kelvin, is named: the ground, measured. An arrow between them says 33 degrees. The scale crosses the freezing point of water between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

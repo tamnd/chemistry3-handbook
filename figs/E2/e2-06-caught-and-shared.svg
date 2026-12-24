@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e2-06-caught-and-shared from figs/E2/e2-06-caught-and-shared.py, function draw; fig:ghg-caught -->
-<metadata id="m3-figure">{"name": "e2-06-caught-and-shared", "source": "figs/E2/e2-06-caught-and-shared.py", "function": "draw", "labels": ["fig:ghg-caught"], "sha256": "b4847f3cd37fc34bf0b0f537a998bf788c8d6c86b7458b197d8fcf5e9f85dff9", "kind": "particles", "alt": "Two rows of three pictures. Upper row: a wavy ray reaches a straight CO2; the CO2 is bent and a nitrogen molecule comes near; the CO2 is straight again and both fly off with longer arrows. Lower row: a fast nitrogen molecule hits a straight CO2; the CO2 is bent and the nitrogen leaves with a shorter arrow; the CO2 is straight again and a wavy ray leaves it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-caught-and-shared", "source": "figs/E2/e2-06-caught-and-shared.py", "function": "draw", "labels": ["fig:ghg-caught"], "sha256": "7cac8691dcc3ea9c98bc4b583b0f2f8888416bed34a0bf72338c6742c290e080", "kind": "particles", "alt": "Two rows of three pictures. Upper row: a wavy ray reaches a straight CO2; the CO2 is bent and a nitrogen molecule comes near; the CO2 is straight again and both fly off with longer arrows. Lower row: a fast nitrogen molecule hits a straight CO2; the CO2 is bent and the nitrogen leaves with a shorter arrow; the CO2 is straight again and a wavy ray leaves it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

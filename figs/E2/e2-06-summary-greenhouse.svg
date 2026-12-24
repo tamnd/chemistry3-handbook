@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.37pt" height="218.11pt" viewBox="0 0 362.37 218.11">
 <!-- figure e2-06-summary-greenhouse from figs/E2/e2-06-summary-greenhouse.py, function draw; fig:ghg-summary -->
-<metadata id="m3-figure">{"name": "e2-06-summary-greenhouse", "source": "figs/E2/e2-06-summary-greenhouse.py", "function": "draw", "labels": ["fig:ghg-summary"], "sha256": "15db5d82e95adf05855204fe759aa22459814dd943b4607874e3475327372da5", "kind": "drawing", "alt": "Five cards beside each other with arrows. Light in: a sun and an earth, 240 watts for each square metre. Heat out: a wavy ray from the ground, ground 288 kelvin, space sees 255 kelvin. The catch: a bent CO2 and a wavy ray, 667 per centimetre. The push: 3.7 watts for each doubling. The warming: 1.39 degrees in 2025."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-summary-greenhouse", "source": "figs/E2/e2-06-summary-greenhouse.py", "function": "draw", "labels": ["fig:ghg-summary"], "sha256": "b1fb740778aa28659967b49bec8af3c555e4bbb4a7f9711e33f484d55e391f8c", "kind": "drawing", "alt": "Five cards beside each other with arrows. Light in: a sun and an earth, 240 watts for each square metre. Heat out: a wavy ray from the ground, ground 288 kelvin, space sees 255 kelvin. The catch: a bent CO2 and a wavy ray, 667 per centimetre. The push: 3.7 watts for each doubling. The warming: 1.39 degrees in 2025."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

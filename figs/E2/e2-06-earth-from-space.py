@@ -6,7 +6,7 @@ H = 3.2
 
 
 @figure("e2-06-earth-from-space", size=(FULL, H), kind="spectrum",
-        alt="A graph of the light against the wavenumber from 400 to 1600 per centimetre. A dark measured line follows the thin line of 320 kelvin between 800 and 1000, falls into a deep bite at 667 down to the line of 215 kelvin, and has a smaller bite near 1040, named ozone. Beyond 1200 it lies near the line of 260 kelvin, named water, with a dip near 1306, named methane.")
+        alt="A graph of the light against the wavenumber from 400 to 1600 per centimetre. A dark measured line follows the thin line of 320 kelvin between 800 and 1000, falls into a deep bite around 667 down to the line of 215 kelvin, with a small sharp peak in its middle, and has a smaller bite near 1040, named ozone. Beyond 1200 it lies near the line of 260 kelvin, named water, with a dip near 1306, named methane.")
 def draw(c):
     page(c, FULL, H)
     p = Plot(c, (1.35, 1.25, 12.2, 7.35), (400, 1600), (0, 200))

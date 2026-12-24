@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure e2-06-check-account from figs/E2/e2-06-check-account.py, function draw; fig:ghg-check-account -->
-<metadata id="m3-figure">{"name": "e2-06-check-account", "source": "figs/E2/e2-06-check-account.py", "function": "draw", "labels": ["fig:ghg-check-account"], "sha256": "1cf5761c48deae3e1b047943b5acb60de9df2d50669671fbb7d78a256c1187bd", "kind": "drawing", "alt": "A box of air. Two full arrows go in from the left, 10.0 and 1.0. Three hollow arrows go out to the right: stays in the air 5.0, into the sea 3.0, into plants and soil with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-check-account", "source": "figs/E2/e2-06-check-account.py", "function": "draw", "labels": ["fig:ghg-check-account"], "sha256": "20e8152e0371c6e9a1be6c24ce1650f2f40554bb1bd3fe8cd8be4ba63217aced", "kind": "drawing", "alt": "A box of air. Two full arrows go in from the left, 10.0 and 1.0. Three hollow arrows go out to the right: stays in the air 5.0, into the sea 3.0, into plants and soil with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

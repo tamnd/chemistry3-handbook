@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.23pt" height="200.51pt" viewBox="0 0 363.23 200.51">
 <!-- figure e2-06-forcing-seen-at-the-ground from figs/E2/e2-06-forcing-seen-at-the-ground.py, function draw; fig:ghg-at-the-ground -->
-<metadata id="m3-figure">{"name": "e2-06-forcing-seen-at-the-ground", "source": "figs/E2/e2-06-forcing-seen-at-the-ground.py", "function": "draw", "labels": ["fig:ghg-at-the-ground"], "sha256": "a03b7faf204ed367a74704e94c3b1303df6bf749ced1d273f0074e523198559a", "kind": "graph", "alt": "Two graphs beside each other, Oklahoma and Alaska, from 2000 to 2011. In each a dark line rises from 0 by 0.2 watts for each square metre in ten years, inside a pale fan of the uncertainty and a grey band of the swing in a year."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-forcing-seen-at-the-ground", "source": "figs/E2/e2-06-forcing-seen-at-the-ground.py", "function": "draw", "labels": ["fig:ghg-at-the-ground"], "sha256": "0eda549fbcb9326eab5b3e4585e1e705763ce444c7de78b906ef759b57360986", "kind": "graph", "alt": "Two graphs beside each other, Oklahoma and Alaska, from 2000 to 2011. In each a dark line rises from 0 by 0.2 watts for each square metre in ten years, inside a pale fan of the uncertainty and a grey band of the swing in a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

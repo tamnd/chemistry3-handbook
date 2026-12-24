@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-06-push-and-warmth from figs/E2/e2-06-push-and-warmth.py, function draw; fig:ghg-push-and-warmth -->
-<metadata id="m3-figure">{"name": "e2-06-push-and-warmth", "source": "figs/E2/e2-06-push-and-warmth.py", "function": "draw", "labels": ["fig:ghg-push-and-warmth"], "sha256": "85e8cf9dd2a8847f86ac080a8353631a41202cf8631f584ae2ec97b51f109eb2", "kind": "graph", "alt": "Six dots climb from 0.32 watts and 0.22 degrees in the 1960s to 2.41 watts and 1.06 degrees for 2015 to 2024. Three lines begin at the first dot: a flat one for a bare ball, a steep one for an earth in balance, and between them a line that lies near the dots."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-push-and-warmth", "source": "figs/E2/e2-06-push-and-warmth.py", "function": "draw", "labels": ["fig:ghg-push-and-warmth"], "sha256": "004faf94eec1cc003708deb3abaf72814cf15cea39aa32becf2e924ba2ae8f47", "kind": "graph", "alt": "Six dots climb from 0.32 watts and 0.22 degrees in the 1960s to 2.41 watts and 1.06 degrees for 2015 to 2024. Three lines begin at the first dot: a flat one for a bare ball, a steep one for an earth in balance, and between them a line that lies near the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

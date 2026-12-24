@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure e2-06-carbon-account-2024 from figs/E2/e2-06-carbon-account-2024.py, function draw; fig:ghg-account -->
-<metadata id="m3-figure">{"name": "e2-06-carbon-account-2024", "source": "figs/E2/e2-06-carbon-account-2024.py", "function": "draw", "labels": ["fig:ghg-account"], "sha256": "39597a0337682a346c53b94c6dbed5009f65e7564775a0d9d13798c704580765", "kind": "drawing", "alt": "Two wide arrows go into a box of air from the left: fossil carbon and cement 10.3, and change of the land 1.3. Three hollow arrows go out to the right: stays in the air 7.9, into the sea 3.4, into plants and soil 1.9. Under them stands the gap, minus 1.7."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-carbon-account-2024", "source": "figs/E2/e2-06-carbon-account-2024.py", "function": "draw", "labels": ["fig:ghg-account"], "sha256": "bd3a20a9ce3000b5d839fc9546e7a7ea8f663b54d5bef6084d9f140ab986f11e", "kind": "drawing", "alt": "Two wide arrows go into a box of air from the left: fossil carbon and cement 10.3, and change of the land 1.3. Three hollow arrows go out to the right: stays in the air 7.9, into the sea 3.4, into plants and soil 1.9. Under them stands the gap, minus 1.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

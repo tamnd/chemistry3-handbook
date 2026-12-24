@@ -50,7 +50,7 @@ The second table has the months of three years, in ppm.
 3. **Growth.** By how many ppm did it grow from 1960 to 1970, from 1970 to 1980, and so on? And from 2015 to 2025?
 4. **Single years.** Look for the smallest and the largest step from one year to the next.
 5. **The breath.** For each year of the second table take the highest month minus the lowest. In which months are they?
-6. **The slope in the tooth.** Within a year the CO₂ also rises. From January to December this makes the swing look smaller than it is. Take the growth of the year, share it out over the months, and correct the swing.
+6. **The slope in the tooth.** Within a year the CO₂ also rises. From January to December this makes the swing look smaller than it is. The growth of a year is half the step from the mean of the year before to the mean of the year after. For 2025 there is no year after yet, so take the step from the mean of 2024 to that of 2025. Share the growth out over the twelve months, and correct the swing.
 7. **Look ahead.** At the pace of 2015 to 2025, in which year does the mean reach 560 ppm? Name one reason why it may come earlier, and one why it may come later or never.
 
 :::
@@ -75,7 +75,7 @@ From 2015 to 2025 it was 26.2 ppm.
 
 *The year 560.* At 2.62 ppm a year it takes 51 more years, until about 2076. If the steps go on growing, it comes earlier. If people give out less, it comes later or never. A ruler on a graph is no prophecy.
 
-*What the data rule out.* "The CO₂ goes up and down by itself." Within a year it does. But no fall from one yearly mean to the next is in 67 years. And "it comes from the volcano under the instrument". A volcano knows nothing of May. The South Pole, 11,000 km away, shows the same slow rise.
+*What the data rule out.* "The CO₂ goes up and down by itself." Within a year it does. But no fall from one yearly mean to the next is in 67 years. And "it comes from the volcano under the instrument". A volcano knows nothing of May. The South Pole, 12,000 km away, shows the same slow rise.
 
 *What they do not tell.* They do not say where the CO₂ comes from. For that you need the four witnesses of @sec:ghg-whose.
 

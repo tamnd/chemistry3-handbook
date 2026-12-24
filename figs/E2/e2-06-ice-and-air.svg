@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-06-ice-and-air from figs/E2/e2-06-ice-and-air.py, function draw; fig:ghg-ice-and-air -->
-<metadata id="m3-figure">{"name": "e2-06-ice-and-air", "source": "figs/E2/e2-06-ice-and-air.py", "function": "draw", "labels": ["fig:ghg-ice-and-air"], "sha256": "48f392593db0dc8cbcc7091e19a08033707789b0630a60e34320ff6aea9cac52", "kind": "graph", "alt": "Hollow dots lie on a level near 280 ppm from the year 13 to about 1750 and then rise. At a dashed upright line at 1958 a full line takes over from them and climbs almost straight up to 412 ppm in 2020."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-ice-and-air", "source": "figs/E2/e2-06-ice-and-air.py", "function": "draw", "labels": ["fig:ghg-ice-and-air"], "sha256": "a6b8d50e786e6bbc646bf72ab9d66e6c68c051d4cfa2cd07265c46408e85faf5", "kind": "graph", "alt": "Hollow dots lie on a level near 280 ppm from the year 13 to about 1750 and then rise. At a dashed upright line at 1958 a full line takes over from them and climbs almost straight up to 412 ppm in 2020."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

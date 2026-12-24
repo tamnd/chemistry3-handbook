@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-06-mauna-loa from figs/E2/e2-06-mauna-loa.py, function draw; fig:ghg-mauna-loa -->
-<metadata id="m3-figure">{"name": "e2-06-mauna-loa", "source": "figs/E2/e2-06-mauna-loa.py", "function": "draw", "labels": ["fig:ghg-mauna-loa"], "sha256": "cd2b9d2ea31fa3eb960284738c2d0c785f889cd2fc270e79f7a44ff0c7b52767", "kind": "graph", "alt": "A thin line with small teeth rises from 316 ppm in 1958 to 429 ppm in 2026, and gets a little steeper. A smooth line runs through its middle. An arrow under it marks one tooth in a small card: up in spring, down in summer, about six ppm."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-mauna-loa", "source": "figs/E2/e2-06-mauna-loa.py", "function": "draw", "labels": ["fig:ghg-mauna-loa"], "sha256": "a00092a0287298a5b34c57a8da22acf445fecae790103fea237bd9eff825c428", "kind": "graph", "alt": "A thin line with small teeth rises from 316 ppm in 1958 to 429 ppm in 2026, and gets a little steeper. A smooth line runs through its middle. An arrow under it marks one tooth in a small card: up in spring, down in summer, about six ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

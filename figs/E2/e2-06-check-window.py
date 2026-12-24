@@ -6,7 +6,7 @@ H = 3.0
 
 
 @figure("e2-06-check-window", size=(FULL, H), kind="spectrum",
-        alt="The measured spectrum over the Niger again. Thin lines show black bodies at 320, 290, 255 and 215 kelvin. Three dots are marked: C near 690 in the bite on the lowest thin line, A near 1180 just under the highest, and B near 1400 on the line of 255 kelvin.")
+        alt="The measured spectrum over the Niger again. Thin lines show black bodies at 320, 290, 255 and 215 kelvin. Three dots are marked: C near 690 in the bite on the lowest thin line, A near 1180 just under the highest, and B near 1400 close to the line of 255 kelvin.")
 def draw(c):
     page(c, FULL, H)
     p = Plot(c, (1.35, 1.25, 12.2, 6.9), (400, 1600), (0, 200))
@@ -19,7 +19,7 @@ def draw(c):
         p.text(x, float(planck(x, t)) + up, f"{t} K", COMPUTED, size=FINE)
     x, y = niger()
     p.points(x, y, INK, 1.4)
-    for name, a, side in (("A", 1180, 14), ("B", 1400, 14), ("C", 692, -11)):
+    for name, a, side in (("A", 1180, 14), ("B", 1400, 14), ("C", 687, -11)):
         v = float(np.interp(a, x, y))
         p.dots([a], [v], 3.2, STUFF)
         p.text(a + (12 if name != "C" else 0), v + side, name, STUFF)
