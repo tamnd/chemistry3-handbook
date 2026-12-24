@@ -14,9 +14,9 @@ The chapter on one card: letters choose a shape, two large sums leave a small re
 - *The chain knows.* Ribonuclease found its shape again in a glass, and with it the right one of 105 sets of bridges (@sec:fld-anfinsen, @law:fld-sequence-decides).
 - *Two large sums.* The oily surface that is hidden speaks for the fold, the lost freedom of the chain against it. The rest is about 40 kJ/mol (@sec:fld-two-sums).
 - *Oily inside.* In the middle of ubiquitin 15 of 17 side chains are oily (@ex:fld-core).
-- *Some are open.* At −30 kJ/mol and 25 °C five or six chains in a million are open at each moment, and they are not always the same ones (@eq:fld-unfolded-share).
-- *Melting.* At $T_\mathrm{m}$ half of the chains are open. A large $\Delta H$ makes the curve steep (@eq:fld-stability).
-- *Not all shapes.* To try them all would take $10^{27}$ years. A chain keeps what is already good, for a while, and goes downhill on many ways (@sec:fld-levinthal, @sec:fld-funnel).
+- *Some are open.* At −30 kJ/mol and 25 °C five or six chains in a million are open at each moment, and they are not always the same ones, as @eq:fld-unfolded-share says.
+- *Melting.* At $T_\mathrm{m}$ half of the chains are open. A large $\Delta H$ makes the curve steep, as @eq:fld-stability says.
+- *Not all shapes.* To try them all would take $10^{27}$ years. A chain keeps what is already good, for a while, and goes downhill on many ways (@sec:fld-levinthal).
 - *Helpers* keep other chains away. They do not choose the shape (@sec:fld-helpers).
 - *Foretold shapes* come with a doubt for each residue. Read the doubt first (@sec:fld-doubt).
 

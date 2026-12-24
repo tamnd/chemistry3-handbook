@@ -65,7 +65,7 @@ What share of the chains is open at 25 °C if the balance is −20, −30 or −
 :::
 
 ::: figure fig:fld-share-curve {fig=b1-05-share-against-stability width=0.97}
-The share of open chains at 25 °C against the balance, computed with @eq:fld-unfolded-share. Each step on the left axis is a factor of ten. The dot is ribonuclease.
+The share of open chains at 25 °C against the balance, computed with @eq:fld-unfolded-share. Each line of the grid is a factor of a hundred below the one above it. The dot is ribonuclease.
 :::
 
 For ribonuclease the share is one in 27 million at 25 °C. That seems to be nothing. But one milligram of it has $4 \times 10^{16}$ molecules, so more than a thousand million of them are open *right now*. And they are not always the same ones. Each molecule opens now and then, and folds again. A folded protein is not a pebble. It is a thing that comes back again and again to the same shape (@fig:fld-breathe).
