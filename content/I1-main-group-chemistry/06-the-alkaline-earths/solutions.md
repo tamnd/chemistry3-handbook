@@ -85,7 +85,7 @@ At most 0.015 mg of barium for a litre. For 2 mg of barium 0.73 mg of sulfate is
 
 ::: solution exr:ear-barium-and-sulfate
 96 mg of sulfate are $96/96.06 = 1.0$ mmol, so the concentration is $1.0\times10^{-3}$ mol/L. Then
-$$ [\ce{Ba^2+}] = \frac{1.1\times10^{-10}}{1.0\times10^{-3}} = \qty{1.1e-7}{mol/L}, $$
+$$ [\ce{Ba^2+}] = \frac{\qty{1.1e-10}{}}{\qty{1.0e-3}{}} = \qty{1.1e-7}{mol/L}, $$
 and times 137.33 g/mol that is 0.015 mg for a litre.
 
 The other way: 2 mg of barium are $2/137330 = 1.46\times10^{-5}$ mol. The sulfate that holds it there is $1.1\times10^{-10}/1.46\times10^{-5} = 7.5\times10^{-6}$ mol/L, which is 0.73 mg.
@@ -98,7 +98,7 @@ At 1372 K, or 1099 °C. That is 262 K over limestone.
 :::
 
 ::: solution exr:ear-strontium-kiln
-$$ T = \frac{\Delta H}{\Delta S} = \frac{234600}{171.0} = \qty{1372}{K}. $$
+$$ T = \frac{\Delta H}{\Delta S} = \frac{\qty{234600}{}}{\qty{171.0}{}} = \qty{1372}{K}. $$
 Minus 273 it is 1099 °C. Limestone has 1110 K on the same paper.
 
 The entropy is nearly the same, so the heat decides. The large strontium ion pulls less at the carbonate, and its oxide gains less from the short distance. Both make the carbonate harder to break up.
@@ -157,7 +157,7 @@ Four calcium ions and eight fluoride ions, so $\ce{CaF2}$, fluorite. 3.18 g/cm³
 The eight corners count an eighth each, and the six faces a half: $1 + 3 = 4$ calcium ions. All eight fluoride ions lie inside. The ratio is 4 to 8, or 1 to 2.
 
 Four units have the mass $4 \times 78.07 = \qty{312.3}{g}$ for each mole of cells. One cell has $(\qty{5.46e-8}{cm})^3 = \qty{1.63e-22}{cm^3}$. So
-$$ \frac{312.3}{6.022\times10^{23} \times 1.63\times10^{-22}} = \qty{3.18}{g/cm^3}. $$
+$$ \frac{\qty{312.3}{}}{\qty{6.022e23}{} \times \qty{1.63e-22}{}} = \qty{3.18}{g/cm^3}. $$
 
 For the other two views: in your hand it is a clear or coloured stone, often in cubes with corners that break off smoothly. The name is fluorite or calcium fluoride, and the formula is $\ce{CaF2}$. Never draw a single $\ce{CaF2}$ molecule: each calcium ion has eight neighbours here, and each fluoride ion has four.
 :::
@@ -230,7 +230,7 @@ Above about 133 K, which is −140 °C. You will not find it as a stone.
 
 ::: solution exr:ear-beryllium-carbonate
 $\Delta H = -609.6 - 393.5 + 1025 = \qty{21.9}{kJ/mol}$. For magnesium it was 100.6.
-$$ T = \frac{21900}{165} = \qty{133}{K}. $$
+$$ T = \frac{\qty{21900}{}}{165} = \qty{133}{K}. $$
 At 25 °C $\Delta G = 21.9 - 298 \times 0.165 = \qty{-27}{kJ/mol}$, so the gas would leave with a pressure far over 1 bar.
 
 Be careful with the 133. The heat is a small difference of large numbers, and the entropy is a guess. If the heat were wrong by 10 kJ/mol, the temperature would move by 60 K. It would still be far below a winter night. In the mountains beryllium sits in silicates, beryl for example. A compound with a number in a table need not be one that you can put into a bottle.
@@ -264,7 +264,7 @@ Beryllium oxide. The crystal pays 653 kJ/mol more than in magnesium oxide, and t
 
 ::: solution exr:ear-beryllium-oxide
 With $\nu = 2$ and charges of two, @eq:cyc-kapustinskii gives
-$$ \frac{971040}{165}\left(1 - \frac{34.5}{165}\right) - \frac{971040}{211}\left(1 - \frac{34.5}{211}\right) = 4655 - 3850 = \qty{805}{kJ/mol}. $$
+$$ \frac{\qty{971040}{}}{165}\left(1 - \frac{\qty{34.5}{}}{165}\right) - \frac{\qty{971040}{}}{211}\left(1 - \frac{\qty{34.5}{}}{211}\right) = 4655 - 3850 = \qty{805}{kJ/mol}. $$
 The water pays only 561 more, so the crystal wins already in this rough count. The model of balls is weak for beryllium, where electrons are shared, so we do not trust the 805 to better than a hundred or two.
 
 A percentage of 3376 and 2815 would tell you nothing. Both numbers are counted against hydrogen. Another zero shifts both by the same amount, and then the percentage changes. The difference stays.

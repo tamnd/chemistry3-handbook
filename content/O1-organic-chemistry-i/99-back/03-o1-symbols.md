@@ -12,7 +12,7 @@ The table lists the quantities of the book with their symbols and their SI units
 Organic chemistry has few formulas, but it borrows letters from many fields. These have two or three jobs in this volume. The chapter tells you which one is on duty.
 
 | Letter | Its jobs | Where |
-| --- | ------------------------------------ | ------------ |
+| -------------- | -------------------------------- | -------------- |
 | $A$ | the factor in front in the law of Arrhenius | Chapters 7, 8 and 11 |
 | A value, with a plain letter | the price of the upright place in cyclohexane | Chapter 5 |
 | $C$ | the concentration at which a ring and a chain form equally fast | Chapter 14 |
@@ -52,7 +52,7 @@ Chapter 7 also has the Boltzmann constant in its first derivation, with the same
 ## The signs in a drawing
 
 | Sign | What it says | Read |
-| ------------ | ------------------------------------ | --- |
+| ---------------- | ------------------------------ | -------------- |
 | curved arrow with a full head | a pair of electrons moves from the tail to the head | @def:psh-curved-arrow |
 | curved arrow with half a head | one electron moves | @sec:rad-two-ways |
 | straight arrow | this mixture becomes that one | @sec:psh-cover |

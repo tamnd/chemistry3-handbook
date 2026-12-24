@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.19pt" height="104.47pt" viewBox="0 0 356.19 104.47">
 <!-- figure f5-04-log-axis-ticks from figs/F5/f5-04-ticks.py, function log_axis; fig:plt-log -->
-<metadata id="m3-figure">{"name": "f5-04-log-axis-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "log_axis", "labels": ["fig:plt-log"], "sha256": "ee0f07d7b317ed71af697a813d0ed91d7910a95dedb420886620ad3bb2e2f659", "kind": "graph", "alt": "A logarithmic axis from 0.001 to 1. The long ticks are at 0.001, 0.01, 0.1 and 1 with the same distance between them. Between two of them stand short ticks at 2 and 5, and they are not in the middle. The pixels under the ticks are 60, 193, 327 and 460."}</metadata>
+<metadata id="m3-figure">{"name": "f5-04-log-axis-ticks", "source": "figs/F5/f5-04-ticks.py", "function": "log_axis", "labels": ["fig:plt-log"], "sha256": "3220feae6c64c8e1ee41072288ecfadced7fc51beffa6290181a952f3d7fa788", "kind": "graph", "alt": "A logarithmic axis from 0.001 to 1. The long ticks are at 0.001, 0.01, 0.1 and 1 with the same distance between them. Between two of them stand short ticks at 2 and 5, and they are not in the middle. The pixels under the ticks are 60, 193, 327 and 460."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

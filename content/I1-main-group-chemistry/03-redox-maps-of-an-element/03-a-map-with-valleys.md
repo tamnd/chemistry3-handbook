@@ -60,7 +60,7 @@ Oxygen in acid (left) and in base (right). The thin line joins the two ends, and
 
 ::: example ex:fro-peroxide (How far down is it?)
 In acid $\ce{H2O2}$ is at −0.695 V and water at −2.458. The straight line from $\ce{O2}$ to water passes $z = -1$ at half of it, −1.229. The point is higher by
-$$ -0.695 - (-1.229) = \qty{0.534}{V}, $$
+$$ \qty{-0.695}{} - (\qty{-1.229}{}) = \qty{0.534}{V}, $$
 and this is 51.5 kJ for a mole of oxygen atoms. One mole of $\ce{H2O2}$ has two, so 103 kJ. From the potentials you get the same: $1.763 - 0.695 = \qty{1.068}{V}$ for two electrons that serve two molecules, and $\qty{1.068}{V} \times F = \qty{103}{kJ/mol}$.
 :::
 

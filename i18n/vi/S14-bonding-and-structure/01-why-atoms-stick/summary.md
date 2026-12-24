@@ -14,7 +14,7 @@ Thung lũng của hai nguyên tử với hai con số của nó, và ba cách gi
 
 **Cái gì giữ.** Mỗi hạt nhân hút cả các electron của nguyên tử kia. Khi một phần đám mây electron vào giữa hai hạt nhân, cả hai cùng hút nó. Hai hạt nhân đẩy nhau, và các electron cũng đẩy nhau. Ở xa thì lực hút thắng, ở quá gần thì lực đẩy thắng, và có một khoảng cách mà ở đó hai bên bằng nhau.
 
-**Thung lũng.** Hai nguyên tử ở xa nhau và đứng yên có năng lượng bằng không. Phân tử có ít hơn, nên nó nằm dưới mức không. Khoảng cách ở chỗ thấp nhất là độ dài liên kết. Độ sâu cho biết tách các nguyên tử ra thì tốn bao nhiêu.
+**Thung lũng.** Hai nguyên tử ở xa nhau và đứng yên có năng lượng bằng 0. Phân tử có ít hơn, nên nó nằm dưới mức không. Khoảng cách ở chỗ thấp nhất là độ dài liên kết. Độ sâu cho biết tách các nguyên tử ra thì tốn bao nhiêu.
 
 **Sổ thu chi.** Phá một liên kết thì tốn năng lượng, lúc nào cũng thế. Tạo một liên kết thì được năng lượng, lúc nào cũng thế. Một phản ứng toả nhiệt khi các liên kết mới đem lại nhiều hơn số mà các liên kết cũ đã tốn. Phải có thứ gì đó mang năng lượng đi, nếu không phân tử mới lại rời ra.
 
@@ -32,5 +32,5 @@ Thung lũng của hai nguyên tử với hai con số của nó, và ba cách gi
 | --- | --- | --- |
 | $d$ | khoảng cách giữa hai hạt nhân | 74 pm trong $\ce{H2}$ |
 | pm | picômét, một phần nghìn nanômét | 100 pm = 0,1 nm |
-| $E$ | năng lượng của cả cặp, bằng không khi hai nguyên tử ở xa nhau | −4,75 eV ở chỗ thấp nhất của $\ce{H2}$ |
+| $E$ | năng lượng của cả cặp, bằng 0 khi hai nguyên tử ở xa nhau | −4,75 eV ở chỗ thấp nhất của $\ce{H2}$ |
 | eV | electronvolt, một đơn vị năng lượng cho một liên kết | chuyển động nhiệt ở 25 °C là 0,026 eV |

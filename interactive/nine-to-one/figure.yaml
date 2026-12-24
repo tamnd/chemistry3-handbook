@@ -29,7 +29,7 @@ readout:
     label: {en: "Suspects that are left", vi: "Số nghi phạm còn lại"}
     digits: 0
   - key: once
-    label: {en: "Suspects with one cross only", vi: "Số nghi phạm chỉ có một dấu gạch"}
+    label: {en: "Suspects with one cross only", vi: "Số nghi phạm chỉ có một dấu chéo"}
     digits: 0
 say:
   start:
@@ -40,10 +40,10 @@ say:
     vi: "Vẫn còn nhiều hơn một nghi phạm. Bạn muốn hỏi manh mối nào tiếp theo?"
   weak:
     en: "One suspect is left. But some of the others have one cross only, so one clue that is read wrongly could change the end."
-    vi: "Chỉ còn một nghi phạm. Nhưng vài nghi phạm khác chỉ có một dấu gạch, nên chỉ cần đọc sai một manh mối là kết quả có thể khác."
+    vi: "Chỉ còn một nghi phạm. Nhưng vài nghi phạm khác chỉ có một dấu chéo, nên chỉ cần đọc sai một manh mối là kết quả có thể khác."
   safe:
     en: "One suspect is left, and each of the others has two crosses or more."
-    vi: "Chỉ còn một nghi phạm, và mỗi nghi phạm khác có từ hai dấu gạch trở lên."
+    vi: "Chỉ còn một nghi phạm, và mỗi nghi phạm khác có từ hai dấu chéo trở lên."
 # Counted by hand in the table of ex:clu-nine-to-one.
 checks:
   - in: {carbon: 0, band: 0, wide: 0, proton: 0}

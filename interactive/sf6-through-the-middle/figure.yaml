@@ -1,0 +1,50 @@
+# F7, chapter 1. The six fluorine atoms of sulfur hexafluoride on their straight ways through the middle. The still picture is figs/F7/f7-01-sf6-through-the-middle.py.
+# At the part s of the way each point p is at (1 - 2s) p. The S-F distance is drawn with 1.5607 angstroms.
+uses: space
+inputs:
+  - key: way
+    label: {en: "How far on the way through the middle, %", vi: "Đã đi được bao nhiêu trên đường qua tâm, %"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: far
+    label: {en: "A fluorine atom is away from the sulfur atom by, Å", vi: "Nguyên tử fluorine cách nguyên tử lưu huỳnh, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start. The numbers 1 and 2 are partners, 3 and 4, and 5 and 6."
+    vi: "Lúc bắt đầu. Các số 1 và 2 là một cặp, 3 và 4, 5 và 6."
+  way:
+    en: "Only a way to think of it. No real atom goes through another one, and no hand can do this."
+    vi: "Đây chỉ là cách hình dung. Không nguyên tử thật nào đi xuyên qua nguyên tử khác, và không bàn tay nào làm được việc này."
+  middle:
+    en: "Every point is at the middle now. The sulfur atom has not moved, and it will not."
+    vi: "Lúc này mọi điểm đều ở tâm. Nguyên tử lưu huỳnh chưa hề di chuyển, và sẽ không di chuyển."
+  done:
+    en: "The end. In each pair the numbers have changed places. Without the numbers nobody could tell."
+    vi: "Kết thúc. Trong mỗi cặp hai số đã đổi chỗ. Nếu không có số thì không ai nhận ra."
+checks:
+  - in: {way: 0, turn: 0, tilt: 0}
+    out: {far: 1.5607, say: start}
+  - in: {way: 25, turn: 0, tilt: 0}
+    out: {far: 0.78035, say: way}
+  - in: {way: 50, turn: 0, tilt: 0}
+    out: {far: 0, say: middle}
+  - in: {way: 80, turn: 0, tilt: 0}
+    out: {far: 0.93642, say: way}
+  - in: {way: 100, turn: 0, tilt: 0}
+    out: {far: 1.5607, say: done}
