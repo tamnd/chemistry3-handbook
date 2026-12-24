@@ -12,4 +12,4 @@ H = 2.25
             "group, an N-H group, a carbon atom with a CH2OH side chain, a C=O group, an N-H group, a carbon atom with a CH3 side chain, and an acid group with a minus.")
 def chain_of_three(c):
     page(c, FULL, H)
-    shape(c, "valyl-seryl-alanine", 6.73, 2.86, bond=0.92)
+    shape(c, "valyl-seryl-alanine", 6.73, 2.86, bond=0.9)
