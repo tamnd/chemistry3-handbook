@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a2-07-three-views-shift from figs/A2/a2-07-three-views-shift.py, function three_views; fig:shi-three-views -->
-<metadata id="m3-figure">{"name": "a2-07-three-views-shift", "source": "figs/A2/a2-07-three-views-shift.py", "function": "three_views", "labels": ["fig:shi-three-views"], "sha256": "8e525173c7f55929377c5f3ddab794471c9c470782771062a514f8f39a5eb54a", "kind": "three-views", "alt": "Three frames. What you see: a sheet with a pale signal at 0.9 ppm and a strong signal at 3.0 ppm, and an arrow to the left between them. What the particles do: a proton in a thick cloud above, a proton in a thin cloud below. What the symbols say: the field at the nucleus is the field of the magnet times one minus sigma; a smaller sigma gives a larger shift."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-three-views-shift", "source": "figs/A2/a2-07-three-views-shift.py", "function": "three_views", "labels": ["fig:shi-three-views"], "sha256": "f5eaa9a7901ef5917a24f44013b1eceba61faf465505c0ecfc3f0661cfdc8b77", "kind": "three-views", "alt": "Three frames. What you see: a sheet with a pale signal at 0.9 ppm and a strong signal at 3.0 ppm, and an arrow to the left between them. What the particles do: a proton in a thick cloud above, a proton in a thin cloud below. What the symbols say: the field at the nucleus is the field of the magnet times one minus sigma; a smaller sigma gives a larger shift."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

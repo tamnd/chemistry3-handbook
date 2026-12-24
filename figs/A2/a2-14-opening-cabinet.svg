@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a2-14-opening-cabinet from figs/A2/a2-14-opening-cabinet.py, function opening_cabinet; fig:cld-opening -->
-<metadata id="m3-figure">{"name": "a2-14-opening-cabinet", "source": "figs/A2/a2-14-opening-cabinet.py", "function": "opening_cabinet", "labels": ["fig:cld-opening"], "sha256": "48399373a7783fb71fc2fc90b3784bf39cb0dce585bf663f1d422ef1f0c00db6", "kind": "story", "alt": "A cabinet with thirty numbered drawers in three rows: ten for warming up, twelve of the usual size and eight for an evening. Drawer 2 is open, and a sheet of paper with three lines stands in it. Below the rows is one wide drawer, number 31, with a seal."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-opening-cabinet", "source": "figs/A2/a2-14-opening-cabinet.py", "function": "opening_cabinet", "labels": ["fig:cld-opening"], "sha256": "b03cc3a6bb580ac5ee75a18de1b842671496418cae7d79fff4ee12b2ff9beeed", "kind": "story", "alt": "A cabinet with thirty numbered drawers in three rows: ten for warming up, twelve of the usual size and eight for an evening. Drawer 2 is open, and a sheet of paper with three lines stands in it. Below the rows is one wide drawer, number 31, with a seal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

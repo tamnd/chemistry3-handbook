@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a2-14-sheet-30 from figs/A2/a2-14-sheet-30.py, function sheet; fig:cld-sheet-30 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-30", "source": "figs/A2/a2-14-sheet-30.py", "function": "sheet", "labels": ["fig:cld-sheet-30"], "sha256": "62fec780eaa6fdaa5dc5506fba0ff750fcff2b2ed6c985a3b7906a3465d9e6f0", "kind": "spectrum", "alt": "A sheet with the carbon lines above and the proton lines below. File 30: 7 carbon lines at 169.3, 154.9, 130.7, 129.4, 127.1, 35.1, 24.1  ppm; 4 proton signals at 7.94, 7.29, 2.96, 1.26 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-30", "source": "figs/A2/a2-14-sheet-30.py", "function": "sheet", "labels": ["fig:cld-sheet-30"], "sha256": "268f0f7e240766ca9ba0815e2096e48fd8f95503de7754bb3aac3966cd466ace", "kind": "spectrum", "alt": "A sheet with the carbon lines above and the proton lines below. File 30: 7 carbon lines at 169.3, 154.9, 130.7, 129.4, 127.1, 35.1, 24.1  ppm; 4 proton signals at 7.94, 7.29, 2.96, 1.26 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

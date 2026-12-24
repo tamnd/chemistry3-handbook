@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-14-look-here-first from figs/A2/a2-14-look-here-first.py, function look_here_first; fig:cld-look-here -->
-<metadata id="m3-figure">{"name": "a2-14-look-here-first", "source": "figs/A2/a2-14-look-here-first.py", "function": "look_here_first", "labels": ["fig:cld-look-here"], "sha256": "4712ac62b3176e73df1c60a30b93a9b8d82cd30248173ef83a249712eba4e4c6", "kind": "drawing", "sidecar": "3ff014c85ea8ce999162dedd49e9fba41a383cb58217ec5bb9af72284f833a64", "alt": "A sheet of a file. Its top line, with the formula, is large and in colour, and the lines of carbon and proton below it are grey. An arrow leads from the top line to three cards: how many atoms, how many rings and double bonds, and what is still missing."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-look-here-first", "source": "figs/A2/a2-14-look-here-first.py", "function": "look_here_first", "labels": ["fig:cld-look-here"], "sha256": "d962d34cb60330db511a2dd7b318ed13876227c0b6dc62c4c3aa18a8488bf663", "kind": "drawing", "sidecar": "3ff014c85ea8ce999162dedd49e9fba41a383cb58217ec5bb9af72284f833a64", "alt": "A sheet of a file. Its top line, with the formula, is large and in colour, and the lines of carbon and proton below it are grey. An arrow leads from the top line to three cards: how many atoms, how many rings and double bonds, and what is still missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

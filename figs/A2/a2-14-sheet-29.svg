@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a2-14-sheet-29 from figs/A2/a2-14-sheet-29.py, function sheet; fig:cld-sheet-29 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-29", "source": "figs/A2/a2-14-sheet-29.py", "function": "sheet", "labels": ["fig:cld-sheet-29"], "sha256": "f69b88c86cbbea3799abb7a67047c7be5549615bcdbdef5b17d4de4c29debba1", "kind": "spectrum", "alt": "A sheet with the carbon lines and an HMBC map above and the proton lines below. File 29: 12 carbon lines at 198.9, 143.2, 136.2, 135.9,  131.6, 39.7, 34.0, 33.5, 28.8, 27.2, 21.8, 18.9 ppm; 8 proton signals at 7.27, 6.11, 2.30, 2.07, 1.76, 1.62, 1.49, 1.07 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-29", "source": "figs/A2/a2-14-sheet-29.py", "function": "sheet", "labels": ["fig:cld-sheet-29"], "sha256": "fd2d863d0b5d8d7030818dd1204cca4f50f07e82d5049696c41815cb368bf5a7", "kind": "spectrum", "alt": "A sheet with the carbon lines and an HMBC map above and the proton lines below. File 29: 12 carbon lines at 198.9, 143.2, 136.2, 135.9,  131.6, 39.7, 34.0, 33.5, 28.8, 27.2, 21.8, 18.9 ppm; 8 proton signals at 7.27, 6.11, 2.30, 2.07, 1.76, 1.62, 1.49, 1.07 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

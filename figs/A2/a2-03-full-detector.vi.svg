@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.7pt" height="183.67pt" viewBox="0 0 363.7 183.67">
 <!-- figure a2-03-full-detector from figs/A2/a2-03-full-detector.py, function full_detector; fig:twp-full -->
-<metadata id="m3-figure">{"name": "a2-03-full-detector", "source": "figs/A2/a2-03-full-detector.py", "function": "full_detector", "labels": ["fig:twp-full"], "sha256": "ed35c0a196f5ea4d4df01c432ab37a6716bd2787ac5e447959fb278cea03f9b7", "kind": "graph", "sidecar": "db0018aca7e507e99befa71e7723fdb6d5c2608ef9761b694109189fdc61f98c", "alt": "Two pairs of bars. On the left 100 and 32. On the right a dashed line cuts the first bar at half of its height, and the part above it is open with a dashed edge. The second bar is as before. The ratio on the paper is now 100 to 64."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-full-detector", "source": "figs/A2/a2-03-full-detector.py", "function": "full_detector", "labels": ["fig:twp-full"], "sha256": "272ce57bad1b2f6d9dc5e1b4d13a37336e5e96a8a5fffc6c0706e9857e87278b", "kind": "graph", "sidecar": "db0018aca7e507e99befa71e7723fdb6d5c2608ef9761b694109189fdc61f98c", "alt": "Two pairs of bars. On the left 100 and 32. On the right a dashed line cuts the first bar at half of its height, and the part above it is open with a dashed edge. The second bar is as before. The ratio on the paper is now 100 to 64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

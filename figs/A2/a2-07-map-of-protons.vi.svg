@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.47pt" viewBox="0 0 378.1 241.47">
 <!-- figure a2-07-map-of-protons from figs/A2/a2-07-map-of-protons.py, function lands; fig:shi-map-of-protons -->
-<metadata id="m3-figure">{"name": "a2-07-map-of-protons", "source": "figs/A2/a2-07-map-of-protons.py", "function": "lands", "labels": ["fig:shi-map-of-protons"], "sha256": "b00e655ea0f3b5e3047931bc7bef40c22db32ea8ad35237a471e8e596f635cfa", "kind": "graph", "sidecar": "cb67169fb10fbbe60fe91dfc8ef24b788d340edd0c46d1a083e62e3ce836042b", "alt": "An axis of proton shifts from 12 to 0 ppm. Bars above it show the lands of the groups: chain 0.8 to 1.6, beside a double bond or a ring 1.6 to 2.9, beside bromine or chlorine 2.7 to 4.1, beside oxygen 3.3 to 5.0, on a double bond 4.8 to 7.7, on a ring of benzene 6.4 to 8.1, aldehyde 9.5 to 10. A pale dashed bar over the whole axis is OH and NH."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-map-of-protons", "source": "figs/A2/a2-07-map-of-protons.py", "function": "lands", "labels": ["fig:shi-map-of-protons"], "sha256": "fd59bec12a3a38e4fbdde239e796f7c6345bb9939c125556641979a569608f68", "kind": "graph", "sidecar": "cb67169fb10fbbe60fe91dfc8ef24b788d340edd0c46d1a083e62e3ce836042b", "alt": "An axis of proton shifts from 12 to 0 ppm. Bars above it show the lands of the groups: chain 0.8 to 1.6, beside a double bond or a ring 1.6 to 2.9, beside bromine or chlorine 2.7 to 4.1, beside oxygen 3.3 to 5.0, on a double bond 4.8 to 7.7, on a ring of benzene 6.4 to 8.1, aldehyde 9.5 to 10. A pale dashed bar over the whole axis is OH and NH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

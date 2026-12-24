@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure a2-10-problem-c6-ester from figs/A2/a2-10-problem-c6-ester.py, function ester; fig:crs-whole-way -->
-<metadata id="m3-figure">{"name": "a2-10-problem-c6-ester", "source": "figs/A2/a2-10-problem-c6-ester.py", "function": "ester", "labels": ["fig:crs-whole-way"], "sha256": "0db57188611392984b6be1cf3b69072a3509003c72f9ec97c556cde7582eb3e4", "kind": "spectrum", "sidecar": "0030b2a7b63a6fd88a841158031e7059038922c242f20ad54c8d7ddd6bc01696", "alt": "A computed HMBC map. Proton a at 3.85 has spots with the carbon lines A 171.1, C 27.7 and E 19.1; b at 2.05 with A only; c at 1.93 with B 70.6 and E; d at 0.93 with B, C and E."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-c6-ester", "source": "figs/A2/a2-10-problem-c6-ester.py", "function": "ester", "labels": ["fig:crs-whole-way"], "sha256": "28ad7ab43efbb8e7da7748b7c70a19de4c042e426730451995c47eb7bfe4f78f", "kind": "spectrum", "sidecar": "0030b2a7b63a6fd88a841158031e7059038922c242f20ad54c8d7ddd6bc01696", "alt": "A computed HMBC map. Proton a at 3.85 has spots with the carbon lines A 171.1, C 27.7 and E 19.1; b at 2.05 with A only; c at 1.93 with B 70.6 and E; d at 0.93 with B, C and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

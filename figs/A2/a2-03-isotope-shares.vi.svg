@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-03-isotope-shares from figs/A2/a2-03-isotope-shares.py, function isotope_shares; fig:twp-isotope-shares -->
-<metadata id="m3-figure">{"name": "a2-03-isotope-shares", "source": "figs/A2/a2-03-isotope-shares.py", "function": "isotope_shares", "labels": ["fig:twp-isotope-shares"], "sha256": "db87bcf928b6ec5c11c9f27c273a6508ec43643add83578f16a3e4bfd840593b", "kind": "graph", "sidecar": "fd1702e2d9257c46851ab40f88216c25ad6a2580b421b48dc39f021cf40d1214", "alt": "A bar chart for H, C, N, O, S, Cl and Br. Open bars are for isotopes one unit heavier: 0.012, 1.08, 0.37, 0.04 and 0.79. Filled bars are for isotopes two units heavier: 0.21 for O, 4.47 for S, 32.0 for Cl and 97.3 for Br. Only the bars of chlorine and bromine are tall."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-isotope-shares", "source": "figs/A2/a2-03-isotope-shares.py", "function": "isotope_shares", "labels": ["fig:twp-isotope-shares"], "sha256": "856ef7bc508d289ae1b4b988a6a6f58144c1200285499e2fc9767e1248c98e8b", "kind": "graph", "sidecar": "fd1702e2d9257c46851ab40f88216c25ad6a2580b421b48dc39f021cf40d1214", "alt": "A bar chart for H, C, N, O, S, Cl and Br. Open bars are for isotopes one unit heavier: 0.012, 1.08, 0.37, 0.04 and 0.79. Filled bars are for isotopes two units heavier: 0.21 for O, 4.47 for S, 32.0 for Cl and 97.3 for Br. Only the bars of chlorine and bromine are tall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

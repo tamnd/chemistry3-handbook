@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.27pt" viewBox="0 0 378.1 234.27">
 <!-- figure a2-07-opening-two-houses from figs/A2/a2-07-opening-two-houses.py, function opening; fig:shi-opening -->
-<metadata id="m3-figure">{"name": "a2-07-opening-two-houses", "source": "figs/A2/a2-07-opening-two-houses.py", "function": "opening", "labels": ["fig:shi-opening"], "sha256": "de10840c9530f0de403a637be036dff00c2109bc79a150489a05c84c4b67e7a1", "kind": "spectrum", "sidecar": "4eb72a22206a5ddfda13b529ec66fae90b4faec65ceb3f7de6714d152aa8850b", "alt": "Two proton spectra of vanillin above each other, from 10.5 to 3 ppm. Above, in DMSO, signals stand at 9.77, 7.42 with 7.39, 6.96 and 3.84, and a pale label OH stands at 10.26. Below, in heavy water, they stand at 9.46, 7.41, 7.30, 6.81 and 3.83."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-opening-two-houses", "source": "figs/A2/a2-07-opening-two-houses.py", "function": "opening", "labels": ["fig:shi-opening"], "sha256": "3e274b0bdfed2939971aae83765d84d1df43d9396aecffc8ec00d167bc5bee69", "kind": "spectrum", "sidecar": "4eb72a22206a5ddfda13b529ec66fae90b4faec65ceb3f7de6714d152aa8850b", "alt": "Two proton spectra of vanillin above each other, from 10.5 to 3 ppm. Above, in DMSO, signals stand at 9.77, 7.42 with 7.39, 6.96 and 3.84, and a pale label OH stands at 10.26. Below, in heavy water, they stand at 9.46, 7.41, 7.30, 6.81 and 3.83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-10-problem-overlap from figs/A2/a2-10-problem-overlap.py, function overlap; fig:crs-overlap -->
-<metadata id="m3-figure">{"name": "a2-10-problem-overlap", "source": "figs/A2/a2-10-problem-overlap.py", "function": "overlap", "labels": ["fig:crs-overlap"], "sha256": "49b1e09c204f8ede92e47dfe44cb91003e08fe8595a5c37b16a96c166519c2ab", "kind": "spectrum", "sidecar": "e41f04eb2bee4b7dc9bf6749f0b7577b24534e37b3909efb4d9f8f4c3b196810", "alt": "Left a computed COSY map with signals at 2.41, 1.60, 1.05 and 0.92 ppm. Spots join 2.41 with 1.60, 2.41 with 1.05 and 1.60 with 0.92. Right the HSQC map: two spots at 2.41, with 44.4 and 35.9, and one each at 1.60 with 17.4, 1.05 with 7.9 and 0.92 with 13.8."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-overlap", "source": "figs/A2/a2-10-problem-overlap.py", "function": "overlap", "labels": ["fig:crs-overlap"], "sha256": "80e288fe07117405b6ae11476c71d3c1cbdfdb0c9753c45d7ea21adcad585c2e", "kind": "spectrum", "sidecar": "e41f04eb2bee4b7dc9bf6749f0b7577b24534e37b3909efb4d9f8f4c3b196810", "alt": "Left a computed COSY map with signals at 2.41, 1.60, 1.05 and 0.92 ppm. Spots join 2.41 with 1.60, 2.41 with 1.05 and 1.60 with 0.92. Right the HSQC map: two spots at 2.41, with 44.4 and 35.9, and one each at 1.60 with 17.4, 1.05 with 7.9 and 0.92 with 13.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

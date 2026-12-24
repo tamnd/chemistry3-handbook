@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-pattern-builder from figs/A2/a2-03-pattern-builder.py, function pattern_builder; fig:twp-builder -->
-<metadata id="m3-figure">{"name": "a2-03-pattern-builder", "source": "figs/A2/a2-03-pattern-builder.py", "function": "pattern_builder", "labels": ["fig:twp-builder"], "sha256": "4dddc1da5bb98a9437747813035f87da97e5835887010bbda9303064476bc83a", "kind": "spectrum", "sidecar": "a5c9593d09e4b8b99497f7bd175c8f8a19e79b97ffa7d86139c326b70b422dd7", "alt": "Two green balls and one dark ball stand on the left. On the right is their pattern in steps of two units: 62, 100, 45 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-pattern-builder", "source": "figs/A2/a2-03-pattern-builder.py", "function": "pattern_builder", "labels": ["fig:twp-builder"], "sha256": "712fc90295add1a4f3eb2e9472b02f6d576297fe2e9c5c6ece11c9ad985cbb1a", "kind": "spectrum", "sidecar": "a5c9593d09e4b8b99497f7bd175c8f8a19e79b97ffa7d86139c326b70b422dd7", "alt": "Two green balls and one dark ball stand on the left. On the right is their pattern in steps of two units: 62, 100, 45 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

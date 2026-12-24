@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.07pt" viewBox="0 0 378.1 155.07">
 <!-- figure a2-07-problem-break-it from figs/A2/a2-07-problem-break-it.py, function break_it; fig:shi-break-it -->
-<metadata id="m3-figure">{"name": "a2-07-problem-break-it", "source": "figs/A2/a2-07-problem-break-it.py", "function": "break_it", "labels": ["fig:shi-break-it"], "sha256": "04393e14db2b2e03e8bc9ff2de16a48e5d32c4bce6a136e92253c9a933406cdb", "kind": "spectrum", "sidecar": "8139f8059e4124fdbb321bf302fea81bba3af9ebcac15ffdb47f85e42056fd63", "alt": "A proton spectrum from 8 to 1 ppm with four signals and their areas: 9.1 at 7.1, 18.2 at 6.6, 54.9 at 3.8 and 27.3 at 2.1 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-break-it", "source": "figs/A2/a2-07-problem-break-it.py", "function": "break_it", "labels": ["fig:shi-break-it"], "sha256": "b60488a52e88264217a6c18b7693b94c099b52db0d9c8eba28612129aff0860b", "kind": "spectrum", "sidecar": "8139f8059e4124fdbb321bf302fea81bba3af9ebcac15ffdb47f85e42056fd63", "alt": "A proton spectrum from 8 to 1 ppm with four signals and their areas: 9.1 at 7.1, 18.2 at 6.6, 54.9 at 3.8 and 27.3 at 2.1 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

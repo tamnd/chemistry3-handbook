@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure a2-03-binomial-steps from figs/A2/a2-03-binomial-steps.py, function binomial_steps; fig:twp-steps -->
-<metadata id="m3-figure">{"name": "a2-03-binomial-steps", "source": "figs/A2/a2-03-binomial-steps.py", "function": "binomial_steps", "labels": ["fig:twp-steps"], "sha256": "26d5a6dad7b22309fc4fb6009f9d6b3ec501ccbea1e42fb4dd1bcaefe9a3d8f1", "kind": "drawing", "sidecar": "8248a9032c339e7af04161aa9bce6459eb41ca19bc31b861b5de3b4bcb1604ed", "alt": "A triangle of boxes with the rows 1 1, 1 2 1, 1 3 3 1 and 1 4 6 4 1. Thin lines lead from each box to the two boxes below it. Beside each row stand the bars of bromine: two equal ones, then 51, 100, 49, then 34, 100, 97, 32, then five bars with the third one the tallest."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-binomial-steps", "source": "figs/A2/a2-03-binomial-steps.py", "function": "binomial_steps", "labels": ["fig:twp-steps"], "sha256": "5baca51483ed99b4418683ee8cf90573b29d42de99d41829e35416aeeb9ab4f7", "kind": "drawing", "sidecar": "8248a9032c339e7af04161aa9bce6459eb41ca19bc31b861b5de3b4bcb1604ed", "alt": "A triangle of boxes with the rows 1 1, 1 2 1, 1 3 3 1 and 1 4 6 4 1. Thin lines lead from each box to the two boxes below it. Beside each row stand the bars of bromine: two equal ones, then 51, 100, 49, then 34, 100, 97, 32, then five bars with the third one the tallest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

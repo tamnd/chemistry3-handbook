@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a2-10-vanillin-map from figs/A2/a2-10-vanillin-map.py, function vanillin; fig:crs-vanillin -->
-<metadata id="m3-figure">{"name": "a2-10-vanillin-map", "source": "figs/A2/a2-10-vanillin-map.py", "function": "vanillin", "labels": ["fig:crs-vanillin"], "sha256": "79e085911ae5ae4c3720206398dfe72a7b5d39136c43dc297af55dd791d4d79a", "kind": "spectrum", "alt": "The measured HMBC map of vanillin in three pieces across, around 9.77, from 7.7 to 6.7 and around 3.84 ppm, and three pieces down. The spots of the protons a to e stand in the rows of the carbon lines A to H as the table lists them. The tallest one is e with C."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-vanillin-map", "source": "figs/A2/a2-10-vanillin-map.py", "function": "vanillin", "labels": ["fig:crs-vanillin"], "sha256": "9607510e4d5545b586aa4e1ad746e08f70689b787cda91d520710838920e48bc", "kind": "spectrum", "alt": "The measured HMBC map of vanillin in three pieces across, around 9.77, from 7.7 to 6.7 and around 3.84 ppm, and three pieces down. The spots of the protons a to e stand in the rows of the carbon lines A to H as the table lists them. The tallest one is e with C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

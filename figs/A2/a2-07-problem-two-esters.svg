@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure a2-07-problem-two-esters from figs/A2/a2-07-problem-two-esters.py, function esters; fig:shi-two-esters -->
-<metadata id="m3-figure">{"name": "a2-07-problem-two-esters", "source": "figs/A2/a2-07-problem-two-esters.py", "function": "esters", "labels": ["fig:shi-two-esters"], "sha256": "676b199e0893f8ba69a0353e5dd3d555b07a3429c85e2eafecf7348e86aa3a65", "kind": "spectrum", "alt": "Two proton spectra from 5 to 0.5 ppm. The upper sheet has signals at 4.12 for 2 H, 2.05 for 3 H and 1.26 for 3 H. The lower sheet has signals at 3.67 for 3 H, 2.32 for 2 H and 1.15 for 3 H."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-two-esters", "source": "figs/A2/a2-07-problem-two-esters.py", "function": "esters", "labels": ["fig:shi-two-esters"], "sha256": "99add559d45d5a03b382f537e5a5509ea1e0bc46a1cebd28c24f7cc8cf4e08f2", "kind": "spectrum", "alt": "Two proton spectra from 5 to 0.5 ppm. The upper sheet has signals at 4.12 for 2 H, 2.05 for 3 H and 1.26 for 3 H. The lower sheet has signals at 3.67 for 3 H, 2.32 for 2 H and 1.15 for 3 H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

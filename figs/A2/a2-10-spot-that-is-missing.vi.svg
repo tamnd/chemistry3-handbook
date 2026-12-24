@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-10-spot-that-is-missing from figs/A2/a2-10-spot-that-is-missing.py, function missing; fig:crs-missing -->
-<metadata id="m3-figure">{"name": "a2-10-spot-that-is-missing", "source": "figs/A2/a2-10-spot-that-is-missing.py", "function": "missing", "labels": ["fig:crs-missing"], "sha256": "43f19fcfdfb461bf77e62e723f8eac2e6593a55378fff898dfe5c64746a15d7d", "kind": "graph", "sidecar": "1e7b07c6702e07b465d855edd6df55fb7ba03d6fda4f33b889131c99eba458c8", "alt": "A curve over the coupling J from 0 to 18 Hz. The share that goes over is 0 at 0 Hz, 0.20 at 1 Hz, 0.38 at 2 Hz, 0.71 at 4 Hz and 1.00 at 8 Hz, and falls to 0 at 16 Hz. The range below 2 Hz is shaded and marked: weak or missing."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-spot-that-is-missing", "source": "figs/A2/a2-10-spot-that-is-missing.py", "function": "missing", "labels": ["fig:crs-missing"], "sha256": "51ab72b5ce4fe12ae2a1b01168c1b8ea5cd9fe118760bab37bfccd85676c72c6", "kind": "graph", "sidecar": "1e7b07c6702e07b465d855edd6df55fb7ba03d6fda4f33b889131c99eba458c8", "alt": "A curve over the coupling J from 0 to 18 Hz. The share that goes over is 0 at 0 Hz, 0.20 at 1 Hz, 0.38 at 2 Hz, 0.71 at 4 Hz and 1.00 at 8 Hz, and falls to 0 at 16 Hz. The range below 2 Hz is shaded and marked: weak or missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

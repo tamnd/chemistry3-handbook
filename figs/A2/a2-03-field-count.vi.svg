@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-field-count from figs/A2/a2-03-field-count.py, function field_count; fig:twp-field -->
-<metadata id="m3-figure">{"name": "a2-03-field-count", "source": "figs/A2/a2-03-field-count.py", "function": "field_count", "labels": ["fig:twp-field"], "sha256": "4a6bb2dfabb126cd1139255bcdd8c61fae42d05c2321041b1747a682b504908e", "kind": "story", "sidecar": "194cd6f2692688d3df01b753f3c168bf1cadee70e9e8f459d975c7b3f72eb243", "alt": "Fourteen fields with the questions of the chapters. The third one, count the chances, is lit. Below it three pictures: a bag with light and heavy atoms, a group of three peaks with a bracket, and a card with the question which atoms and how many."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-field-count", "source": "figs/A2/a2-03-field-count.py", "function": "field_count", "labels": ["fig:twp-field"], "sha256": "a76243d136f7315e5c17a66f5eb158a23df85447bd6e7e0718c67cf1f7c15ad3", "kind": "story", "sidecar": "194cd6f2692688d3df01b753f3c168bf1cadee70e9e8f459d975c7b3f72eb243", "alt": "Fourteen fields with the questions of the chapters. The third one, count the chances, is lit. Below it three pictures: a bag with light and heavy atoms, a group of three peaks with a bracket, and a card with the question which atoms and how many."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

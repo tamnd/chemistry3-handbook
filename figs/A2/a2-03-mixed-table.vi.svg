@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a2-03-mixed-table from figs/A2/a2-03-mixed-table.py, function mixed_table; fig:twp-mixed-table -->
-<metadata id="m3-figure">{"name": "a2-03-mixed-table", "source": "figs/A2/a2-03-mixed-table.py", "function": "mixed_table", "labels": ["fig:twp-mixed-table"], "sha256": "26a5d4dbc3c9f8a929a5734b27569c644f06c667deedfc96ed71af5a13c451a1", "kind": "drawing", "sidecar": "7ffd404642a4235242f415cb1160392b25a6ec034d4fe7348302c9f1998025eb", "alt": "A square with four fields. Green balls with 35 and 37 stand at the top, dark balls with 79 and 81 at the left. The fields have the masses 114, 116, 116 and 118 with the chances 0.3840, 0.1229, 0.3736 and 0.1195. A slanted line goes through the two fields with 116. On the right are three bars at 114, 116 and 118 with 77, 100 and 24."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-mixed-table", "source": "figs/A2/a2-03-mixed-table.py", "function": "mixed_table", "labels": ["fig:twp-mixed-table"], "sha256": "2e83c7645b3058a3acccaba24ccc4b6589b8bde68f83f5cc1e5abee8968784e7", "kind": "drawing", "sidecar": "7ffd404642a4235242f415cb1160392b25a6ec034d4fe7348302c9f1998025eb", "alt": "A square with four fields. Green balls with 35 and 37 stand at the top, dark balls with 79 and 81 at the left. The fields have the masses 114, 116, 116 and 118 with the chances 0.3840, 0.1229, 0.3736 and 0.1195. A slanted line goes through the two fields with 116. On the right are three bars at 114, 116 and 118 with 77, 100 and 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

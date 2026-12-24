@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a2-14-order-of-work from figs/A2/a2-14-order-of-work.py, function order_of_work; fig:cld-order -->
-<metadata id="m3-figure">{"name": "a2-14-order-of-work", "source": "figs/A2/a2-14-order-of-work.py", "function": "order_of_work", "labels": ["fig:cld-order"], "sha256": "3fce03ed7b351386d360b74fbf7a44fd1a674cc39140a561a4632747593ef8c3", "kind": "drawing", "sidecar": "3884eb00e926213343d986219c05bfaf1c47505677ac6d0724d4d259aabb3263", "alt": "Seven boxes in a row: formula, rings, groups, carbon count, proton pieces, joints, test. Brackets above them say: list, count, join, attack. Below them a bar of fifty minutes is cut into seven parts of 4, 3, 6, 8, 12, 10 and 7 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-order-of-work", "source": "figs/A2/a2-14-order-of-work.py", "function": "order_of_work", "labels": ["fig:cld-order"], "sha256": "d56a684c294bc2d22cf52ded7d1f9fa5c9e0cbe286900201fc6b5c69825c744e", "kind": "drawing", "sidecar": "3884eb00e926213343d986219c05bfaf1c47505677ac6d0724d4d259aabb3263", "alt": "Seven boxes in a row: formula, rings, groups, carbon count, proton pieces, joints, test. Brackets above them say: list, count, join, attack. Below them a bar of fifty minutes is cut into seven parts of 4, 3, 6, 8, 12, 10 and 7 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

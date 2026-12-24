@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-03-problem-verdict from figs/A2/a2-03-problem-verdict.py, function problem_verdict; fig:twp-break -->
-<metadata id="m3-figure">{"name": "a2-03-problem-verdict", "source": "figs/A2/a2-03-problem-verdict.py", "function": "problem_verdict", "labels": ["fig:twp-break"], "sha256": "1c75acbe1572cd831bc6cf6b7caf8d6f2b0c8cace08fb02e8521b582e86eb5b3", "kind": "story", "sidecar": "4c27fd00c83656e3168315d02e1babc6dbfa901fc674b3e99fbace02cefff029", "alt": "On the left three bars at 400, 401 and 402 with 100, 25.4 and 4.3. A lens shows the two small ones on a larger scale. On the right a card says: verdict of the program, one sulfur atom, because 4.3 percent is nearly 4.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-problem-verdict", "source": "figs/A2/a2-03-problem-verdict.py", "function": "problem_verdict", "labels": ["fig:twp-break"], "sha256": "74944362792c9cd867a186e14e65f4738d85d0b2e41f9485def1df76c392cd04", "kind": "story", "sidecar": "4c27fd00c83656e3168315d02e1babc6dbfa901fc674b3e99fbace02cefff029", "alt": "On the left three bars at 400, 401 and 402 with 100, 25.4 and 4.3. A lens shows the two small ones on a larger scale. On the right a card says: verdict of the program, one sulfur atom, because 4.3 percent is nearly 4.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

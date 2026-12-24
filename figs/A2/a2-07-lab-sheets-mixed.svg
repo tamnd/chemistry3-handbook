@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.27pt" viewBox="0 0 378.1 252.27">
 <!-- figure a2-07-lab-sheets-mixed from figs/A2/a2-07-lab-sheets-mixed.py, function mixed; fig:shi-lab-sheets-b -->
-<metadata id="m3-figure">{"name": "a2-07-lab-sheets-mixed", "source": "figs/A2/a2-07-lab-sheets-mixed.py", "function": "mixed", "labels": ["fig:shi-lab-sheets-b"], "sha256": "c9513383f481590f02d98db8edc0ee4df88daa0bd70a80e6867fe2d8c3438632", "kind": "spectrum", "alt": "Two sheets on squared paper with an axis from 8 to 0 ppm and triangles at 7.07, 2.31 and 1.43. On sheet C they cover 8, 12 and 24 squares, and on sheet D 12, 18 and 12 squares."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-lab-sheets-mixed", "source": "figs/A2/a2-07-lab-sheets-mixed.py", "function": "mixed", "labels": ["fig:shi-lab-sheets-b"], "sha256": "af3bc7b3c8ee884b35e7aa2a5419d615c75ba71fdc49fcdfaba8a48c324388c1", "kind": "spectrum", "alt": "Two sheets on squared paper with an axis from 8 to 0 ppm and triangles at 7.07, 2.31 and 1.43. On sheet C they cover 8, 12 and 24 squares, and on sheet D 12, 18 and 12 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

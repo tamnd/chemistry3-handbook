@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a2-14-sheet-19-20 from figs/A2/a2-14-sheet-19-20.py, function sheet; fig:cld-sheet-19-20 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-19-20", "source": "figs/A2/a2-14-sheet-19-20.py", "function": "sheet", "labels": ["fig:cld-sheet-19-20"], "sha256": "cd78742aaeb06e713f42cac5941caa587e766813ce01c1beaf6c8a0cdd25d1c2", "kind": "spectrum", "sidecar": "3920d02809c06920f37abeb742caad2868cbb257411219fcdb12c60499b998c5", "alt": "Two sheets with the carbon lines on the left and the proton lines on the right. File 19: 6 carbon lines at 192.9, 166.6, 138.9, 135.7,  129.9, 129.5 ppm; 4 proton signals at 13.40, 10.10, 8.13 to 8.11, 8.02 to 7.99 ppm. File 20: 6 carbon lines at 177.3, 160.2, 153.2, 124.6,  110.2, 13.8 ppm; 4 proton signals at 9.53, 7.34, 6.39, 2.41 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-19-20", "source": "figs/A2/a2-14-sheet-19-20.py", "function": "sheet", "labels": ["fig:cld-sheet-19-20"], "sha256": "d856de396471e158b8e749f49b591ac27b767247bed92dc5da4141720206b754", "kind": "spectrum", "sidecar": "3920d02809c06920f37abeb742caad2868cbb257411219fcdb12c60499b998c5", "alt": "Two sheets with the carbon lines on the left and the proton lines on the right. File 19: 6 carbon lines at 192.9, 166.6, 138.9, 135.7,  129.9, 129.5 ppm; 4 proton signals at 13.40, 10.10, 8.13 to 8.11, 8.02 to 7.99 ppm. File 20: 6 carbon lines at 177.3, 160.2, 153.2, 124.6,  110.2, 13.8 ppm; 4 proton signals at 9.53, 7.34, 6.39, 2.41 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a2-10-spectrum-against-itself from figs/A2/a2-10-spectrum-against-itself.py, function square; fig:crs-square -->
-<metadata id="m3-figure">{"name": "a2-10-spectrum-against-itself", "source": "figs/A2/a2-10-spectrum-against-itself.py", "function": "square", "labels": ["fig:crs-square"], "sha256": "a326477e6906f5c76f8fdee5e140704e5049579e424b6545ca31f8351691af88", "kind": "spectrum", "sidecar": "156e6075e0411ca2618ff5589e149f391c937313d4e637b4c13c0c35bbbc42d1", "alt": "The spectrum of two signals a and b lies on top of a square and, turned, at its left side. Two rings on the dashed diagonal stand at a with a and at b with b. Two filled spots stand at the other two corners, a with b and b with a. A red square joins the four. At the right: on the diagonal it says nothing new; beside it: a and b are partners."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-spectrum-against-itself", "source": "figs/A2/a2-10-spectrum-against-itself.py", "function": "square", "labels": ["fig:crs-square"], "sha256": "5b4afeb13e9c95bf25f5d35b86317fd276ddac6946c8baa7d908bcb101275bb6", "kind": "spectrum", "sidecar": "156e6075e0411ca2618ff5589e149f391c937313d4e637b4c13c0c35bbbc42d1", "alt": "The spectrum of two signals a and b lies on top of a square and, turned, at its left side. Two rings on the dashed diagonal stand at a with a and at b with b. Two filled spots stand at the other two corners, a with b and b with a. A red square joins the four. At the right: on the diagonal it says nothing new; beside it: a and b are partners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

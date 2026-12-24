@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-03-lab-cards from figs/A2/a2-03-lab-cards.py, function lab_cards; fig:twp-lab-cards -->
-<metadata id="m3-figure">{"name": "a2-03-lab-cards", "source": "figs/A2/a2-03-lab-cards.py", "function": "lab_cards", "labels": ["fig:twp-lab-cards"], "sha256": "530f19f6f08207ce33d4e57a4fee6a0c394963077b6e86c9bcfe50f151433116", "kind": "drawing", "alt": "Two playing cards lie side by side: a heart with the number 37 below it and a club with the number 35. Between them an arrow says back into the pack and mix. An arrow leads to the sum 72. On the right are three rows for 70, 72 and 74 with tally marks, and the new mark stands in the row of 72."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-lab-cards", "source": "figs/A2/a2-03-lab-cards.py", "function": "lab_cards", "labels": ["fig:twp-lab-cards"], "sha256": "d34b08aae4e227980630ef35efdd56281db50aae91703e9747db39b6f444dce4", "kind": "drawing", "alt": "Two playing cards lie side by side: a heart with the number 37 below it and a club with the number 35. Between them an arrow says back into the pack and mix. An arrow leads to the sum 72. On the right are three rows for 70, 72 and 74 with tally marks, and the new mark stands in the row of 72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure a2-07-sixty-and-five-hundred from figs/A2/a2-07-sixty-and-five-hundred.py, function two_magnets; fig:shi-sixty-and-five-hundred -->
-<metadata id="m3-figure">{"name": "a2-07-sixty-and-five-hundred", "source": "figs/A2/a2-07-sixty-and-five-hundred.py", "function": "two_magnets", "labels": ["fig:shi-sixty-and-five-hundred"], "sha256": "25baaa50a1b6db33fa32b3870a8e5fc588ff05b7b0903add119483f4029df9fa", "kind": "spectrum", "alt": "Four small spectra. In the left column the axis is in hertz from 4000 to 0: at 60 MHz the two signals stand at 424 and 138, and at 500 MHz at 3533 and 1154. In the right column the axis is in ppm: on both magnets the signals stand at 7.07 and 2.31."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-sixty-and-five-hundred", "source": "figs/A2/a2-07-sixty-and-five-hundred.py", "function": "two_magnets", "labels": ["fig:shi-sixty-and-five-hundred"], "sha256": "4eca9be8951d8ca271244988f5929b442aaef332f1f71d64b7e2a074be65cd60", "kind": "spectrum", "alt": "Four small spectra. In the left column the axis is in hertz from 4000 to 0: at 60 MHz the two signals stand at 424 and 138, and at 500 MHz at 3533 and 1154. In the right column the axis is in ppm: on both magnets the signals stand at 7.07 and 2.31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

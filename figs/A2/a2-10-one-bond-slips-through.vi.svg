@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.38pt" height="201.67pt" viewBox="0 0 380.38 201.67">
 <!-- figure a2-10-one-bond-slips-through from figs/A2/a2-10-one-bond-slips-through.py, function slips; fig:crs-slips-through -->
-<metadata id="m3-figure">{"name": "a2-10-one-bond-slips-through", "source": "figs/A2/a2-10-one-bond-slips-through.py", "function": "slips", "labels": ["fig:crs-slips-through"], "sha256": "4b99109b4cf67acea182c9283a28444d3ece63a1efa704e63ededc5c806a7221", "kind": "spectrum", "sidecar": "b8acc11a58c534cb9b56304d3acaa3e98f5342114b03c86bd7bdee22f445850a", "alt": "A cut from the measured HMBC map of linalool at the level of the carbon line G, 27.9 ppm. Two spots stand at 1.407 and 1.155 ppm. The proton signal i, drawn on top at 1.28, stands in the middle, and under it the map is empty. A double arrow between the spots is marked 126 Hz."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-one-bond-slips-through", "source": "figs/A2/a2-10-one-bond-slips-through.py", "function": "slips", "labels": ["fig:crs-slips-through"], "sha256": "42c995008179396c011408e2a2cd2273dca74f29ffd971354111329b465375e3", "kind": "spectrum", "sidecar": "b8acc11a58c534cb9b56304d3acaa3e98f5342114b03c86bd7bdee22f445850a", "alt": "A cut from the measured HMBC map of linalool at the level of the carbon line G, 27.9 ppm. Two spots stand at 1.407 and 1.155 ppm. The proton signal i, drawn on top at 1.28, stands in the middle, and under it the map is empty. A double arrow between the spots is marked 126 Hz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

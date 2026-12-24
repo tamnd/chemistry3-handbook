@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.67pt" viewBox="0 0 378.1 212.67">
 <!-- figure a2-07-why-a-big-magnet from figs/A2/a2-07-why-a-big-magnet.py, function big_magnet; fig:shi-why-a-big-magnet -->
-<metadata id="m3-figure">{"name": "a2-07-why-a-big-magnet", "source": "figs/A2/a2-07-why-a-big-magnet.py", "function": "big_magnet", "labels": ["fig:shi-why-a-big-magnet"], "sha256": "d2a61a3b95ecc49aaef0b4ca8b4dc26709d563705b6409eee861b8d2b4a635b1", "kind": "spectrum", "alt": "Two computed spectra from 3.0 to 1.8 ppm. At 60 MHz the three signals at 2.77, 2.35 and 2.05 ppm are broad combs that nearly touch each other. At 500 MHz the same signals are three narrow groups with wide empty room between them."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-why-a-big-magnet", "source": "figs/A2/a2-07-why-a-big-magnet.py", "function": "big_magnet", "labels": ["fig:shi-why-a-big-magnet"], "sha256": "72e2d0f3f1d01ef918bf6c1c86de5012384604e0fcd3b1e021ac7e9c8cf5e58a", "kind": "spectrum", "alt": "Two computed spectra from 3.0 to 1.8 ppm. At 60 MHz the three signals at 2.77, 2.35 and 2.05 ppm are broad combs that nearly touch each other. At 500 MHz the same signals are three narrow groups with wide empty room between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

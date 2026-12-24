@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.27pt" viewBox="0 0 378.1 162.27">
 <!-- figure a2-07-check-areas from figs/A2/a2-07-check-areas.py, function areas; fig:shi-check-areas -->
-<metadata id="m3-figure">{"name": "a2-07-check-areas", "source": "figs/A2/a2-07-check-areas.py", "function": "areas", "labels": ["fig:shi-check-areas"], "sha256": "262d1ba3fc0c59c23ebb63e8d2c6f9477448fe62b6ce0204c203d7aeb59cc94b", "kind": "spectrum", "alt": "A proton spectrum with five signals from 8 to 0 ppm. Above them stand the areas, from the left 251 at 7.2, 101 at 3.6, 49 at 3.0, 99 at 2.6 and 203 at 1.6."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-check-areas", "source": "figs/A2/a2-07-check-areas.py", "function": "areas", "labels": ["fig:shi-check-areas"], "sha256": "2aeea8aba59437c240c7b2e63cd987cdbda4786102531709a71a9717bc12f803", "kind": "spectrum", "alt": "A proton spectrum with five signals from 8 to 0 ppm. Above them stand the areas, from the left 251 at 7.2, 101 at 3.6, 49 at 3.0, 99 at 2.6 and 203 at 1.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
