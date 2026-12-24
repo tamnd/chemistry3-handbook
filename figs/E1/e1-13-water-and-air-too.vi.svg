@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-13-water-and-air-too from figs/E1/e1-13-water-and-air-too.py, function steps; fig:cla-water-and-air-too -->
-<metadata id="m3-figure">{"name": "e1-13-water-and-air-too", "source": "figs/E1/e1-13-water-and-air-too.py", "function": "steps", "labels": ["fig:cla-water-and-air-too"], "sha256": "17d74ae90f5159162e442b78fdee6d6839db12884dce5776694202095e553746", "kind": "drawing", "sidecar": "4f3806aae2e79a9b7c3e9fcd25e9ead22302e6dc085c640281e1d7aca59ccfb4", "alt": "Two rows with three steps from too little over enough to too much. Water: an empty glass, a full glass, and many full glasses in a short time. Oxygen: thin air on a high mountain, the air around us, and nearly pure oxygen from a bottle without a doctor."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-water-and-air-too", "source": "figs/E1/e1-13-water-and-air-too.py", "function": "steps", "labels": ["fig:cla-water-and-air-too"], "sha256": "17d74ae90f5159162e442b78fdee6d6839db12884dce5776694202095e553746", "kind": "drawing", "sidecar": "75981bb225ac936ce3f8a8f65cc23af012673938b6aa2415c0012aced7306e51", "alt": "Two rows with three steps from too little over enough to too much. Water: an empty glass, a full glass, and many full glasses in a short time. Oxygen: thin air on a high mountain, the air around us, and nearly pure oxygen from a bottle without a doctor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -237,34 +237,29 @@
 <use xlink:href="#glyph-0-16" x="226.178" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="255.961" y="91.568"/>
-<use xlink:href="#glyph-0-1" x="260.468" y="91.568"/>
-<use xlink:href="#glyph-0-2" x="265.226" y="91.568"/>
+<use xlink:href="#glyph-0-7" x="263.761" y="91.568"/>
+<use xlink:href="#glyph-0-8" x="268.617" y="91.568"/>
+<use xlink:href="#glyph-0-9" x="273.438" y="91.568"/>
+<use xlink:href="#glyph-0-10" x="275.866" y="91.568"/>
+<use xlink:href="#glyph-0-1" x="279.871" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="271.561" y="91.568"/>
-<use xlink:href="#glyph-0-8" x="276.417" y="91.568"/>
-<use xlink:href="#glyph-0-9" x="281.238" y="91.568"/>
-<use xlink:href="#glyph-0-10" x="283.666" y="91.568"/>
-<use xlink:href="#glyph-0-1" x="287.671" y="91.568"/>
+<use xlink:href="#glyph-0-13" x="286.869" y="91.568"/>
+<use xlink:href="#glyph-0-24" x="290.704" y="91.568"/>
+<use xlink:href="#glyph-0-13" x="295.22" y="91.568"/>
+<use xlink:href="#glyph-0-28" x="299.055" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="294.669" y="91.568"/>
-<use xlink:href="#glyph-0-24" x="298.504" y="91.568"/>
-<use xlink:href="#glyph-0-13" x="303.02" y="91.568"/>
-<use xlink:href="#glyph-0-28" x="306.855" y="91.568"/>
+<use xlink:href="#glyph-0-0" x="303.267" y="91.568"/>
+<use xlink:href="#glyph-0-1" x="307.774" y="91.568"/>
+<use xlink:href="#glyph-0-2" x="312.532" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="311.066" y="91.568"/>
-<use xlink:href="#glyph-0-1" x="315.573" y="91.568"/>
-<use xlink:href="#glyph-0-2" x="320.331" y="91.568"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="326.666" y="91.568"/>
-<use xlink:href="#glyph-0-8" x="331.523" y="91.568"/>
-<use xlink:href="#glyph-0-29" x="336.343" y="91.568"/>
-<use xlink:href="#glyph-0-7" x="340.438" y="91.568"/>
-<use xlink:href="#glyph-0-8" x="345.295" y="91.568"/>
+<use xlink:href="#glyph-0-7" x="318.866" y="91.568"/>
+<use xlink:href="#glyph-0-8" x="323.723" y="91.568"/>
+<use xlink:href="#glyph-0-29" x="328.544" y="91.568"/>
+<use xlink:href="#glyph-0-7" x="332.638" y="91.568"/>
+<use xlink:href="#glyph-0-8" x="337.495" y="91.568"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="86.147" y="172.783"/>
