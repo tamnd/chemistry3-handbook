@@ -131,7 +131,7 @@ Go through it in steps.
 The hole is still there, and it is still the reason. Only the last step of the story runs through the nucleus. For atoms and small molecules this has been known since good calculations became possible in the 1970s [@wikipediahund2026]. You may keep the short version for a quick guess of the order. When somebody asks you *why*, take the long one.
 
 ::: remark
-**Did we not say that equal spins keep farther apart?** We said it for two electrons without charge and with fixed functions, and there it is exact. In helium the clouds of the triplet and of the singlet are not the same clouds any more. The hole at short distance stays in each case. The *average* distance also depends on the size of the atom.
+**Did we not say that equal spins keep farther apart?** We said it for two electrons without charge and with fixed functions, and there it is exact. In helium the clouds of the triplet and of the singlet are not the same clouds any more. The hole of the triplet at short distance stays, with charge or without. The *average* distance also depends on the size of the atom.
 :::
 
 ::: check chk:spi-hole

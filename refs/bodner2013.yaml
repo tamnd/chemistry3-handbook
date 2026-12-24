@@ -1,0 +1,13 @@
+key: bodner2013
+type: inproceedings
+authors: [B. L. Bodner]
+title: "The Planar Crystallographic Groups Represented at the Alhambra"
+booktitle: "Proceedings of Bridges 2013: Mathematics, Music, Art, Architecture, Culture"
+pages: "225"
+year: 2013
+url: https://archive.bridgesmathart.org/2013/bridges2013-225.pdf
+accessed: 2026-12-24
+open: true
+note: "Read in parts. How many of the 17 plane groups are on the walls of the Alhambra, with the counts of earlier authors. The paper finds 14 when colour is left out."
+uses:
+  F7/13: How many of the 17 plane groups four counts found in one palace.

@@ -60,7 +60,7 @@ The law has a condition that is easy to miss: the crystals take no water with th
 100 g of Epsom salt are dissolved in 50 g of water at 50 °C. How much comes out at 20 °C, where 100 g of the full solution hold 26.2 g of $\ce{MgSO4}$?
 
 Of the mass of Epsom salt, 48.8 percent are $\ce{MgSO4}$. So there are 48.8 g of it in 150 g of solution. Let $x$ be the mass of the crystals in grams. What is left is $150 - x$ grams of solution, and it has $48.8 - 0.488x$ grams of $\ce{MgSO4}$:
-$$ 48.8 - 0.488x = 0.262\,(150 - x), \qquad x = \frac{48.8 - 39.3}{0.488 - 0.262} = 42. $$
+$$ \qty{48.8}{} - \qty{0.488}{}x = \qty{0.262}{}\,(150 - x), \qquad x = \frac{\qty{48.8}{} - \qty{39.3}{}}{\qty{0.488}{} - \qty{0.262}{}} = 42. $$
 About 42 g come out. The number is less sharp than the solubility in it: if the water holds 1.5 percent more, 3 percent less comes out.
 :::
 

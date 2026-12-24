@@ -1,0 +1,12 @@
+key: cod2106310
+type: web
+title: "Crystallography Open Database, entry 2106310: tripotassium hexacyanidochromate"
+publisher: Crystallography Open Database
+year: 1981
+url: https://www.crystallography.net/cod/2106310.html
+accessed: 2026-12-24
+open: true
+note: "P -1. From B. N. Figgis, P. A. Reynolds and G. A. Williams, Acta Crystallographica B 37, 1981, pages 504 to 508."
+uses:
+  I2/04: "Six carbon atoms at 207.1 pm in the mean from chromium, for the comparison of the model with fluoride."
+  I2/08: "The spread of the distances to carbon and from carbon to nitrogen, for the row of six cyanides."

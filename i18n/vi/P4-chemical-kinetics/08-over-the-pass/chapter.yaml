@@ -1,0 +1,10 @@
+title: Qua đèo
+budget: 48
+concepts: [transition-state, eyring-equation, gibbs-energy-of-activation, entropy-of-activation]
+figures: [p4-08-opening-map-of-a-pass, p4-08-three-atoms-two-distances, p4-08-surface-as-a-map, p4-08-pass-in-two-directions, p4-08-three-views-pass, p4-08-from-map-to-hill, p4-08-roll-over-the-pass, p4-08-stretch-while-you-push, p4-08-check-find-the-pass, p4-08-count-at-the-top, p4-08-short-strip, p4-08-six-times-ten-to-the-twelve, p4-08-one-way-traffic, p4-08-balance-with-the-top, p4-08-check-assumptions, p4-08-height-to-time, p4-08-height-time-slider, p4-08-standard-state-matters, p4-08-line-of-eyring, p4-08-two-lines-one-table, p4-08-check-height, p4-08-tight-and-loose, p4-08-bond-that-breaks, p4-08-ring-that-closes, p4-08-narrow-the-pass, p4-08-entropy-from-far-away, p4-08-enthalpy-and-entropy-tied, p4-08-check-sign, p4-08-hydrogen-atom-comes, p4-08-three-hydrogens-swing, p4-08-factors-of-the-count, p4-08-computed-and-measured, p4-08-check-which-motion, p4-08-those-that-come-back, p4-08-through-the-hill, p4-08-not-in-balance, p4-08-where-it-breaks, p4-08-data-lab-eyring, p4-08-error-pass-in-a-bottle, p4-08-error-height-is-all, p4-08-problem-ring-closing, p4-08-answer-eyring-band, p4-08-summary-pass, p4-08-story-1935]
+data: [daniels-johnston-1921, three-hydrogens]
+sources: [atkins2016, benson1970, boothroyd1996, daniels1921, evanspolanyi1935, eyring1935, hughes1935, kramers1940, krug1976, laidler1983, lique2014, mielke2003, popova2018]
+source: content/P4-chemical-kinetics/08-over-the-pass/chapter.yaml
+source_hash: 1d1fb0e8
+translator: agent:vi-2026-12
+reviewed_by: ""

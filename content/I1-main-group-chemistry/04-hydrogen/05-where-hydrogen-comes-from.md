@@ -24,11 +24,11 @@ One molecule of methane and two of steam, before and after. The hydrogens from t
 
 ::: example ex:hyd-cost-of-hydrogen (What one kilogram costs)
 From the heats of formation, in kJ/mol [@wagman1982]:
-$$ \Delta H = -393.51 - (-74.81) - 2\times(-241.82) = +164.94. $$
+$$ \Delta H = \qty{-393.51}{} - (\qty{-74.81}{}) - 2\times(\qty{-241.82}{}) = \qty{+164.94}{}. $$
 It goes *up*. For one mole of hydrogen the price is $164.94/4 = \qty{41.2}{kJ}$.
 
 Each four moles of $\ce{H2}$ bring one mole of $\ce{CO2}$. For one kilogram of hydrogen that is
-$$ \frac{1000}{2.016}\times\frac14\times \qty{44.01}{g} = \qty{5460}{g}, $$
+$$ \frac{1000}{\qty{2.016}{}}\times\frac14\times \qty{44.01}{g} = \qty{5460}{g}, $$
 so 5.5 kg of carbon dioxide. And this is before the heat is counted. If methane is burned for the 165 kJ, it becomes 6.6 kg. Real plants are said to give 6.6 to 9.3 kg [@wikipediahydrogenproduction2026]. No plant of this kind can go below 5.5, however good it is, unless it catches the gas.
 :::
 

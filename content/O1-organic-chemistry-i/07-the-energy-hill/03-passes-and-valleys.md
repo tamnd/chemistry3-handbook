@@ -91,6 +91,10 @@ $$ \frac{1}{k} = \frac{1}{k(G_1)} + \frac{1}{k(G_2)}, $$ {#eq:hil-waits-add}
 where $k(G)$ is the constant for one hill of the height $G$, *counted from the start*.
 :::
 
+::: lean der:hil-heights-add
+**A computer checked this.** Lean checked @eq:hil-waits-add for two passes and a valley of any height. The height of the valley drops out. Two things went in as they are: the intermediate does not pile up, and all passes have the same number of tries. When the valley lies lower than the start, the first one does not hold, and the equation says nothing.
+:::
+
 The rule is short: count each pass from the start, and the highest one decides. It is right as long as the valleys on the way lie higher than the start, so that nothing piles up in them. With two passes at 93 and 87 kJ/mol the second adds $e^{-6/2.479}$, 9 percent, to the waiting time. With 93 and 70 it adds one part in ten thousand, and nobody would notice that there is a second pass at all.
 
 ::: example ex:hil-the-higher-pass (The small second hill)

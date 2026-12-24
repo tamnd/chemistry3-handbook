@@ -22,6 +22,16 @@ chbFigure("filter-turn", (function () {
     return MOL.bonds.some(function (b) { return b[2] > 1 && (b[0] === i || b[1] === i); });
   });
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -32,9 +42,10 @@ chbFigure("filter-turn", (function () {
     },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2 - 14, cy: 126, scale: SCALE }, patch = "";
+      fit(MOL.atoms.map(function (a) { return a.slice(1).concat(0.36); }), o, [2, W - 2, 2, H - 2]);
       if (v.row) patch = ROW.map(function (i) {
         var a = MOL.atoms[i], p = S.place([a[1], a[2], a[3]], o);
-        return '<circle cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(SCALE * 0.8) + '" fill="#F5C518"/>';
+        return '<circle cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(o.scale * 0.8) + '" fill="#F5C518"/>';
       }).join("");
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/><g opacity="0.4">' + patch + "</g>" + S.paint(S.molecule(MOL, o, t.f2));
     },

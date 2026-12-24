@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-04-pair-to-place-turn from figs/O1/o1-04-pair-to-place-turn.py, function pair_to_place; fig:psh-pair-in-space -->
-<metadata id="m3-figure">{"name": "o1-04-pair-to-place-turn", "source": "figs/O1/o1-04-pair-to-place-turn.py", "function": "pair_to_place", "labels": ["fig:psh-pair-in-space"], "sha256": "58d632a64f7087d7eb1170a8b9ddee3ab6e1ed2c800f291ba6257a647f8acb84", "kind": "molecule-3d", "alt": "Two models in space. On the left ammonia: a blue nitrogen atom with three hydrogen atoms on the left, and on the right a drop with two electrons. On the right chloromethane: a carbon atom with its three hydrogen atoms bent toward ammonia, a green chlorine atom on the right, and an empty drop with a broken edge on the left of carbon. Nitrogen, the two drops, carbon and chlorine lie on one line."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-pair-to-place-turn", "source": "figs/O1/o1-04-pair-to-place-turn.py", "function": "pair_to_place", "labels": ["fig:psh-pair-in-space"], "sha256": "604bf8537f607a46c80b2d3f0f906d85807e4638dec0030630c5af10d2861234", "kind": "molecule-3d", "alt": "Two models in space. On the left ammonia: a blue nitrogen atom with three hydrogen atoms on the left, and on the right a drop with two electrons. On the right chloromethane: a carbon atom with its three hydrogen atoms bent toward ammonia, a green chlorine atom on the right, and an empty drop with a broken edge on the left of carbon. Nitrogen, the two drops, carbon and chlorine lie on one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure o1-08-hand-lost-in-part from figs/O1/o1-08-hand-lost-in-part.py, function hand_lost; fig:sub-hand-lost -->
-<metadata id="m3-figure">{"name": "o1-08-hand-lost-in-part", "source": "figs/O1/o1-08-hand-lost-in-part.py", "function": "hand_lost", "labels": ["fig:sub-hand-lost"], "sha256": "640c4ab2f82b4f5d8716aaea20d4c51e6884aece5e244d0eaa2c601664664e7d", "kind": "graph", "alt": "Six bars from 0 to 100 percent, each split into molecules covered from behind and from the front. From behind: 100 percent for SN2, 83 for 2-bromooctane, about 70, 56 and 52 for 1-chloro-1-phenylethane in water and in propanone with less and less water, and 50 for half and half."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-hand-lost-in-part", "source": "figs/O1/o1-08-hand-lost-in-part.py", "function": "hand_lost", "labels": ["fig:sub-hand-lost"], "sha256": "8e680811a45b63caeb75ec191cc9a467628dfaa3446b36b42d5eeee072c14390", "kind": "graph", "alt": "Six bars from 0 to 100 percent, each split into molecules covered from behind and from the front. From behind: 100 percent for SN2, 83 for 2-bromooctane, about 70, 56 and 52 for 1-chloro-1-phenylethane in water and in propanone with less and less water, and 50 for half and half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

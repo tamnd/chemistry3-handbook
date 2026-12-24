@@ -57,7 +57,7 @@ Water stands over a drop of mercury and holds $\ce{Hg2^2+}$. Which part of it ha
 
 The metal is a pure liquid and does not count, so $K = [\ce{Hg^2+}]/[\ce{Hg2^2+}]$. With $\Delta G^\circ = -RT\ln K$,
 <!-- chb:allow N007 the volume names no table of its own; the values are printed above with their source -->
-$$ \ln K = -\frac{10880}{8.314 \times 298.15} = -4.39, \qquad K = \mathrm{e}^{-4.39} = 0.0124. $$
+$$ \ln K = -\frac{10880}{\qty{8.314}{} \times \qty{298.15}{}} = -\qty{4.39}{}, \qquad K = \mathrm{e}^{-\qty{4.39}{}} = \qty{0.0124}{}. $$
 For each 80 pairs there is one $\ce{Hg^2+}$. The number is good to about one digit. An error of 1 kJ/mol in $\Delta G^\circ$ moves it by half.
 :::
 
@@ -77,7 +77,7 @@ Not all of group 12 is strange to us. Zinc is needed in every cell. Because $\ce
 A zinc finger, a loop of a protein that reads DNA. The line is the chain. Two sulfur atoms and two nitrogen atoms hold the zinc ion. Coordinates: [@pavletich1991].
 :::
 
-The chain in @fig:ine-zinc-finger has 28 links. Without the zinc it would be a loose thread. With it, the thread folds into a finger that fits a groove of DNA. Four atoms hold the ion: two nitrogen atoms at 2.0 Å and two sulfur atoms at 2.2 and 2.3 Å. B4 has more of these. Remember the sulfur, for cadmium and mercury bind to it more firmly than zinc does. That is one of the ways in which they harm (@sec:ine-kinds).
+The chain in @fig:ine-zinc-finger has 28 links. Without the zinc it would be a loose thread. With it, the thread folds into a finger that fits a groove of DNA. Four atoms hold the ion: two nitrogen atoms at 2.0 Å and two sulfur atoms at 2.2 and 2.3 Å. I4 has more of these. Remember the sulfur, for cadmium and mercury bind to it more firmly than zinc does. That is one of the ways in which they harm (@sec:ine-kinds).
 
 Cadmium travels with zinc from the start. It sits in the same ores and comes out when zinc is made [@usgscadmium2025]. It served in batteries, in yellow and red pigments and in coatings, and today also in thin solar panels. Its fame is a sad one, and Section 13.4 has it.
 

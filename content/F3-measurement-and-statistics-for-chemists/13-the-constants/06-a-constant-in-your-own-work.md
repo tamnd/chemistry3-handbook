@@ -10,7 +10,7 @@ You have a syringe with 50 mL of gas on the bench, and you would like to know ho
 The syringe has 50.0(5) mL of gas at 101.3(2) kPa and 295.0(5) K. How many moles are in it, and which line of the budget rules?
 
 *Value.* The volume is $50.0\times10^{-6}$ m³, so
-$$ n = \frac{pV}{RT} = \frac{101.3\times10^{3}\times50.0\times10^{-6}}{8.314463\times295.0} = 2.065\times10^{-3}\ \text{mol}. $$
+$$ n = \frac{pV}{RT} = \frac{\qty{101.3e3}{}\times\qty{50.0e-6}{}}{\qty{8.314463}{}\times\qty{295.0}{}} = \qty{2.065e-3}{}\ \text{mol}. $$
 
 *Budget.* All four stand in a product, so we need the relative uncertainties. The volume has 1.00 percent, the pressure 0.20, the temperature 0.17, and $R$ has 0. The root of the sum of the squares is 1.03 percent.
 

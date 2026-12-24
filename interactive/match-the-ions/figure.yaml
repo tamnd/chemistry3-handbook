@@ -4,7 +4,7 @@
 # figs/I1/i1-06-solid-or-dissolved.py.
 inputs:
   - key: metal
-    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesi đến bari"}
+    label: {en: "Metal, from magnesium to barium", vi: "Kim loại, từ magnesium đến barium"}
     min: 0
     max: 3
     step: 1
@@ -27,7 +27,7 @@ readout:
 say:
   start:
     en: "This is magnesium itself, so both bars are zero. Choose a larger metal."
-    vi: "Đây chính là magnesi, nên cả hai thanh đều bằng không. Hãy chọn kim loại lớn hơn."
+    vi: "Đây chính là magnesium, nên cả hai thanh đều bằng 0. Hãy chọn kim loại lớn hơn."
   better:
     en: "The crystal loses more than the water. With this small anion the salt of the larger metal dissolves better."
     vi: "Tinh thể mất nhiều hơn nước. Với anion nhỏ này, muối của kim loại lớn hơn tan tốt hơn."

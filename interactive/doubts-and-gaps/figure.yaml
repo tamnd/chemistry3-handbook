@@ -1,0 +1,66 @@
+# F6, chapter 9. The eleven question marks of the sheet of 1869, one after the other. The still picture is figs/F6/f6-09-doubts-and-gaps.py.
+inputs:
+  - key: step
+    label: {en: "The next question mark", vi: "Dấu hỏi tiếp theo"}
+    min: 1
+    max: 11
+    step: 1
+    start: 1
+readout:
+  - key: weight
+    label: {en: "The weight at this mark", vi: "Trọng lượng ở dấu hỏi này"}
+    digits: 1
+  - key: gaps
+    label: {en: "Somebody is missing", vi: "Có ai đó vắng mặt"}
+    digits: 0
+  - key: doubts
+    label: {en: "A card that is not believed", vi: "Lá bài không được tin"}
+    digits: 0
+say:
+  g45:
+    en: "No symbol, only 45. Somebody is missing here, after calcium."
+    vi: "Không có kí hiệu, chỉ có 45. Có ai đó vắng mặt ở đây, sau calcium."
+  er:
+    en: "The mark stands before erbium: I do not know where you belong."
+    vi: "Dấu hỏi đứng trước erbium: tôi không biết chỗ của bạn ở đâu."
+  y:
+    en: "The mark stands before yttrium. Its oxide was written YO."
+    vi: "Dấu hỏi đứng trước yttrium. Khi ấy người ta viết oxide của nó là YO."
+  g68:
+    en: "No symbol, only 68. Somebody is missing here, in the line of aluminium."
+    vi: "Không có kí hiệu, chỉ có 68. Có ai đó vắng mặt ở đây, trong dòng của nhôm."
+  g70:
+    en: "No symbol, only 70. Somebody is missing here, in the line of silicon."
+    vi: "Không có kí hiệu, chỉ có 70. Có ai đó vắng mặt ở đây, trong dòng của silicon."
+  in:
+    en: "The mark stands before indium. With 75.6 it finds no chair. The number 37.8 from the balance is good, and the formula is not."
+    vi: "Dấu hỏi đứng trước indium. Với 75,6 nó không tìm được ghế. Con số 37,8 từ cái cân thì tốt, còn công thức thì không."
+  th:
+    en: "Now the mark stands behind the weight: I do not believe this number. Tin has 118 as well."
+    vi: "Bây giờ dấu hỏi đứng sau trọng lượng: tôi không tin con số này. Thiếc cũng có 118."
+  te:
+    en: "Tellurium would be heavier than iodine. He doubts the weight and keeps the place."
+    vi: "Tellurium lẽ ra nặng hơn iodine. Ông nghi ngờ trọng lượng và giữ nguyên chỗ."
+  g180:
+    en: "No symbol, only 180. Somebody is missing here, behind zirconium."
+    vi: "Không có kí hiệu, chỉ có 180. Có ai đó vắng mặt ở đây, sau zirconium."
+  au:
+    en: "The mark stands behind the weight of gold. The place in the line of aluminium was the greater trouble."
+    vi: "Dấu hỏi đứng sau trọng lượng của vàng. Cái chỗ trong dòng của nhôm mới là điều phiền hơn."
+  bi:
+    en: "Bismuth is the last one. Four marks say that somebody is missing, and seven say that a card is not believed."
+    vi: "Bismuth là lá cuối cùng. Bốn dấu nói rằng có ai đó vắng mặt, và bảy dấu nói rằng một lá bài không được tin."
+# Counted in Python from data/S13/mendeleev-1871/extract/table-1869.csv.
+checks:
+  - in: {step: 1}
+    out: {gaps: 1, doubts: 0, weight: 45, say: g45}
+  - in: {step: 2}
+    out: {gaps: 1, doubts: 1, weight: 56, say: er}
+  - in: {step: 5}
+    out: {gaps: 3, doubts: 2, weight: 70, say: g70}
+  - in: {step: 6}
+    out: {gaps: 3, doubts: 3, weight: 75.6, say: in}
+  - in: {step: 9}
+    out: {gaps: 4, doubts: 5, weight: 180, say: g180}
+  - in: {step: 11}
+    out: {gaps: 4, doubts: 7, weight: 210, say: bi}

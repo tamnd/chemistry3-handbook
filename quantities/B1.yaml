@@ -1,0 +1,94 @@
+# B1 Biochemistry (quantities/README.md)
+#
+# B1 takes the letters of P1, P2 and O1 for amounts, energies, constants and rates. The entries here are the signs that are new in B1 or that have another meaning than in those volumes (docs/plan/volumes/B1.md, Section 1). The letter a of a brake by the products, in L/mmol, is local to Chapter 8, and its writer adds it. The writer of a chapter adds its own.
+
+- symbol: d
+  name: distance between two neighbours in a cell
+  dim: L
+  unit: m
+  home: B1/01-the-cell-as-a-chemist-sees-it
+- symbol: x
+  name: distance that a molecule goes
+  dim: L
+  unit: m
+  home: B1/01-the-cell-as-a-chemist-sees-it
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: B1
+- symbol: z
+  name: mean charge of a molecule in charges of a proton
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \mathrm{pI}
+  name: isoelectric point
+  dim: 1
+  unit: 1
+  home: B1/03-amino-acids
+- symbol: T_\mathrm{m}
+  name: melting temperature of a protein or of a double helix
+  dim: Θ
+  unit: K
+  home: B1/05-folding
+- symbol: p
+  name: partial pressure of oxygen
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/06-haemoglobin
+- symbol: p_{50}
+  name: pressure at which half of the seats are taken
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/06-haemoglobin
+- symbol: Y
+  name: share of the seats that are taken
+  dim: 1
+  unit: 1
+  home: B1/06-haemoglobin
+- symbol: n_\mathrm{H}
+  name: Hill number
+  dim: 1
+  unit: 1
+  home: B1/06-haemoglobin
+- symbol: k_\mathrm{un}
+  name: rate constant without the enzyme
+  dim: T^-1
+  unit: 1/s
+  home: B1/07-what-an-enzyme-does
+- symbol: k_\mathrm{cat}
+  name: rate constant with the enzyme (from Chapter 8 on, the turnover number)
+  dim: T^-1
+  unit: 1/s
+  home: B1/07-what-an-enzyme-does
+- symbol: k_1
+  name: rate constant for joining
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: B1/08-michaelis-menten-kinetics
+- symbol: k_{-1}
+  name: rate constant for parting
+  dim: T^-1
+  unit: 1/s
+  home: B1/08-michaelis-menten-kinetics
+- symbol: K_\mathrm{I}
+  name: constant of an inhibitor
+  dim: N L^-3
+  unit: mol/m^3
+  home: B1/09-inhibitors
+- symbol: P
+  name: permeability of a membrane
+  dim: L T^-1
+  unit: m/s
+  home: B1/11-lipids-and-membranes
+- symbol: a
+  name: specific activity
+  dim: N T^-1 M^-1
+  unit: mol/(kg s)
+  home: B1/13-finding-and-weighing-biomolecules
+- symbol: Q
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: B1/14-the-paths-of-energy

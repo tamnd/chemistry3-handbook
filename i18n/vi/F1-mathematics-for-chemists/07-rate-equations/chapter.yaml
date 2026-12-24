@@ -1,10 +1,10 @@
 title: Phương trình tốc độ
-budget: 56
+budget: 64
 concepts: [differential-equation, consecutive-reactions]
 figures: [f1-07-generator, f1-07-two-oclock, f1-07-predict-frame, f1-07-number-or-function, f1-07-follow-the-field, f1-07-slope-field, f1-07-resting-line, f1-07-put-it-back, f1-07-separation, f1-07-late-constant, f1-07-one-curve, f1-07-factors-of-ten, f1-07-first-three-views, f1-07-wilhelmy-exponential, f1-07-area-under-k, f1-07-first-and-second, f1-07-second-line, f1-07-there-and-back, f1-07-return-curve, f1-07-tank, f1-07-tank-bars, f1-07-chain-boxes, f1-07-chain-particles, f1-07-integrating-factor, f1-07-b-as-difference, f1-07-flat-top, f1-07-chain, f1-07-generator-curve, f1-07-daughter-follows, f1-07-generator-week, f1-07-four-ratios, f1-07-tmax-map, f1-07-equal-constants, f1-07-bottleneck, f1-07-two-waits, f1-07-steady-state, f1-07-rutherford-setup, f1-07-rutherford-points, f1-07-trial, f1-07-misfit, f1-07-fit-valley, f1-07-swap, f1-07-slip-sheet, f1-07-slip-rules, f1-07-slip-table, f1-07-slip-curves, f1-07-lab-parabola, f1-07-clock, f1-07-empty-at-the-top, f1-07-compute-now, f1-07-prob-field, f1-07-prob-curves, f1-07-prob-tea, f1-07-prob-tank, f1-07-chapter-map]
 data: [wilhelmy-1850, rutherford-1905]
 sources: [lnhb, rutherford1905, eanm2019, dailymed2026b, wilhelmy1850, leicester1952, bain2018, cakmakci2010, harcourt1866, turanyi2013, atkins2016]
 source: content/F1-mathematics-for-chemists/07-rate-equations/chapter.yaml
-source_hash: 1f8f2bf1
+source_hash: c97da1c8
 translator: agent:vi-2026-12
 reviewed_by: ""

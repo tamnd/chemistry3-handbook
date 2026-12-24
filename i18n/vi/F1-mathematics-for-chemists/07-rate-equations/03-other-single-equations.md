@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Lời đoán 2 trong @ex:req-put-back là $N = N_0/(1 + kt)$, và nó đã bị loại. Nó bắt đầu ở đúng độ cao, nó đi xuống, và nó thoải dần theo thời gian. Đó là một đường cong tử tế đặt sai chỗ. Nó theo quy tắc nào?
 
-Hãy lấy độ dốc của nó và xem. Theo quy tắc hàm hợp, độ dốc là $-k\,N_0/(1 + kt)^2$. Bình phương của chính đường cong là $N_0^2/(1 + kt)^2$. Vậy độ dốc bằng
+Hãy lấy độ dốc của nó và xem. Theo quy tắc dây chuyền, độ dốc là $-k\,N_0/(1 + kt)^2$. Bình phương của chính đường cong là $N_0^2/(1 + kt)^2$. Vậy độ dốc bằng
 $$ -\frac{k}{N_0}\,N^2. $$
 Trong đó có một bình phương. Khi độ cao còn một nửa, đường cong này đi xuống với *một phần tư* tốc độ. Có phản ứng nào làm thế không?
 

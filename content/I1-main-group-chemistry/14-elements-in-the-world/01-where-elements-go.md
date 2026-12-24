@@ -56,9 +56,9 @@ Look at the first two baths in @fig:cri-bath. The second has a tap that runs twi
 
 ::: example ex:cri-years-of-chloride (How long does chloride stay in the sea?)
 The sea has 1.332 billion cubic kilometres of water [@charette2010], and a cubic metre weighs about 1025 kg. That makes $1.37 \times 10^{21}$ kg. In each kilogram are 35 g of salt, and 55 percent of the salt is chloride [@ioc2010]. So
-$$ M = 1.37 \times 10^{21} \times 0.035 \times 0.55 = \qty{2.6e19}{kg}. $$
+$$ M = \qty{1.37}{} \times 10^{21} \times \qty{0.035}{} \times \qty{0.55}{} = \qty{2.6e19}{kg}. $$
 Now the flow. All rivers together carry $3.9 \times 10^{12}$ kg of dissolved matter a year, and the mean river has 120 mg in a kilogram of water [@livingstone1963]. Then the rivers bring $3.9 \times 10^{12}/(120 \times 10^{-6}) = \qty{3.25e16}{kg}$ of water. Each kilogram has 7.8 mg of chloride, so
-$$ F = 3.25 \times 10^{16} \times 7.8 \times 10^{-6} = \qty{2.5e11}{kg} \text{ a year}, \qquad \tau = \frac{2.6 \times 10^{19}}{2.5 \times 10^{11}} \approx 100 \text{ million years}. $$
+$$ F = \qty{3.25}{} \times 10^{16} \times \qty{7.8}{} \times 10^{-6} = \qty{2.5e11}{kg} \text{ a year}, \qquad \tau = \frac{\qty{2.6}{} \times 10^{19}}{\qty{2.5}{} \times 10^{11}} \approx 100 \text{ million years}. $$
 How good is this number? A part of the chloride in rivers is sea salt that the wind blew over the land. It only goes round and round. Without it the flow is smaller, and the stay is longer. So read "about a hundred million years, or more".
 :::
 

@@ -18,7 +18,7 @@ def f(c):
     c.label((1.5, 2.8), "n", pos="center", size="Large")
     c.label((3.1, 2.8), "M", pos="center", size="Large")
     words(c, 2.3, 1.4, ["It gives $n$.", "Where is $N$?"])
-    a = place(c, 6.2, 4.8, 1.8, 0.9, "mass", "m")
+    a = place(c, 6.2, 4.8, 2.2, 0.9, "mass", "m")
     b = place(c, 9.15, 3.55, 1.9, 0.9, "moles", "n", colour=MARK, strong=True)
     d = place(c, 11.95, 4.8, 2.5, 0.9, "particles", "N")
     link(c, a, b)

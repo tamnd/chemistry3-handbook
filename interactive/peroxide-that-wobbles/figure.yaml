@@ -1,0 +1,51 @@
+# F7, chapter 3. Hydrogen peroxide whose twist goes from one hand through the flat shape to the other hand. The still picture is figs/F7/f7-03-peroxide-that-wobbles.py.
+# O-O 1.4518 and O-H 0.962 angstroms, 100 degrees at each O, as in the still picture. Bond lengths and angles are held fixed; only the twist changes.
+uses: space
+inputs:
+  - key: twist
+    label: {en: "Twist about the O-O bond, degrees", vi: "Góc xoắn quanh liên kết O-O, độ"}
+    min: 114
+    max: 246
+    step: 3
+    start: 114
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 22
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: other
+    label: {en: "Twist of the mirror picture, degrees", vi: "Góc xoắn của ảnh gương, độ"}
+    digits: 0
+say:
+  one:
+    en: "This shape has a hand. Its mirror picture has the other twist. Go on past 180°, and you reach it."
+    vi: "Hình này có tay. Ảnh gương của nó có góc xoắn kia. Hãy đi tiếp qua 180° và bạn sẽ đến đó."
+  flat:
+    en: "All four atoms lie in one plane, and this plane is a mirror. For this moment the molecule has no hand."
+    vi: "Cả bốn nguyên tử nằm trong một mặt phẳng, và mặt phẳng này là một gương. Trong khoảnh khắc này phân tử không có tay."
+  two:
+    en: "Now it has the other hand. No bond was broken on the way."
+    vi: "Bây giờ nó có tay kia. Trên đường đi không liên kết nào bị đứt."
+checks:
+  - in: {twist: 114, turn: 0, tilt: 0}
+    out: {other: 246, say: one}
+  - in: {twist: 147, turn: 0, tilt: 0}
+    out: {other: 213, say: one}
+  - in: {twist: 177, turn: 0, tilt: 0}
+    out: {other: 183, say: one}
+  - in: {twist: 180, turn: 0, tilt: 0}
+    out: {other: 180, say: flat}
+  - in: {twist: 183, turn: 0, tilt: 0}
+    out: {other: 177, say: two}
+  - in: {twist: 213, turn: 0, tilt: 0}
+    out: {other: 147, say: two}
+  - in: {twist: 246, turn: 0, tilt: 0}
+    out: {other: 114, say: two}

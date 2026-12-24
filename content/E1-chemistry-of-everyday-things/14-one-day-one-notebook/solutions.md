@@ -204,7 +204,7 @@ Let the tablet have $T$ milligrams. How many milligrams are then in the 20 mL of
 
 ::: solution exr:day-secret-tablet
 a) The tablet goes into 200 mL, 5.0 mL of this into 250 mL, and 20 mL of that into the cup. So the cup has
-$$ \frac{T}{200} \times \frac{5.0}{250} \times 20 = \frac{T}{500}. $$
+$$ \frac{T}{200} \times \frac{\qty{5.0}{}}{250} \times 20 = \frac{T}{500}. $$
 For 1000 mg this is 2.0 mg and 29 drops, for 500 mg 1.0 mg and 14 drops, for 100 mg 0.20 mg and 3 drops. One drop of doubt in 3 is a third of the result.
 
 b) The first step already tells the three apart: 29, 14 or 3 drops. If you find about 3, take the strong liquid of this tablet, which has 0.50 mg in each millilitre. 4.0 mL of it with 16 mL of water have 2.0 mg, and again 29 drops. Now you know not only which of the three it is, but also the amount to about 5 percent.

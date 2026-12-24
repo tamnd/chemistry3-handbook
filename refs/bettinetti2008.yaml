@@ -1,0 +1,20 @@
+key: bettinetti2008
+type: article
+authors:
+  - "Roberta Bettinetti"
+  - "Silvia Quadroni"
+  - "Silvana Galassi"
+  - "Renato Bacchetta"
+  - "Luca Bonardi"
+  - "Giovanni Vailati"
+title: "Is meltwater from Alpine glaciers a secondary DDT source for lakes?"
+journal: "Chemosphere"
+volume: "73"
+number: "7"
+year: 2008
+pages: "1027-1031"
+doi: "10.1016/j.chemosphere.2008.08.017"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "In 2005 the DDT in mussels and fish of two lakes below Alpine glaciers rose steeply, 27 years after its use had ended in Italy."

@@ -1,0 +1,11 @@
+key: wikipediaquartzclock2026
+type: web
+title: "Quartz clock"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Quartz_clock
+accessed: 2026-12-24
+open: true
+note: "In nearly all quartz watches a small fork of quartz swings 32 768 times in a second, and a usual watch gains or loses 15 seconds in 30 days. The brothers Jacques and Pierre Curie found the effect in 1880."
+uses:
+  F7/03: "The fork in a quartz watch, its number of swings, and the year 1880."

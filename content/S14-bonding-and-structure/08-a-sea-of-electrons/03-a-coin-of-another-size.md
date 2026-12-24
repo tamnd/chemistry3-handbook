@@ -74,7 +74,7 @@ A copper atom has the mass 63.5 u, and a tin atom 118.7 u. We only need the rati
 *Tin.* 10 divided by 118.7 is 0.0842.
 
 *Share of tin.*
-$$ \frac{0.0842}{1.417 + 0.0842} = 0.056 $$
+$$ \frac{\qty{0.0842}{}}{\qty{1.417}{} + \qty{0.0842}{}} = \qty{0.056}{} $$
 
 So 5.6 percent of the atoms are tin, about one atom in 18. Ten percent of the mass sounds like more.
 :::

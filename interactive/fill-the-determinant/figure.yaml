@@ -29,7 +29,7 @@ readout:
 say:
   zero:
     en: "Two columns are equal, so the determinant is zero, at these places and at all others. There is no such state."
-    vi: "Hai cột bằng nhau, nên định thức bằng không, ở các chỗ này và ở mọi chỗ khác. Không có trạng thái như vậy."
+    vi: "Hai cột giống nhau, nên định thức bằng không, ở ba chỗ này và ở mọi chỗ khác. Không có trạng thái nào như vậy."
   row:
     en: "Three different columns. The determinant is not zero, and this state exists."
     vi: "Ba cột khác nhau. Định thức khác không, và trạng thái này tồn tại."

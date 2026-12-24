@@ -1,0 +1,12 @@
+key: grimus2013
+type: preprint
+authors: [Walter Grimus]
+title: "On the 100th anniversary of the Sackur-Tetrode equation"
+year: 2013
+arxiv: "1112.3748"
+url: https://arxiv.org/abs/1112.3748
+accessed: 2026-12-24
+open: true
+note: The story of the entropy of a gas of single atoms, two derivations, and the test with the vapour of mercury, done again with modern data. Free to read at arXiv. We read version 2.
+uses:
+  P6/04: "How Sackur and Tetrode found the formula in 1911 and 1912, their tests with mercury, and the result of the author, z = 1.003."

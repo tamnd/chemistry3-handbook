@@ -1,0 +1,8 @@
+"$\\mathrm{amount}$": "$\\text{lượng}$"
+"push": "cú đẩy"
+"old rest": "nghỉ cũ"
+"new rest": "nghỉ mới"
+"the amount follows": "lượng đi theo sau"
+"what the rest demands": "mức nghỉ đòi hỏi"
+"jumps at once (dashed)": "nhảy ngay (nét đứt)"
+"A line of an amount against time. It is level at the old rest. At a red arrow with the word push the dashed line of the rest jumps to a higher level. The amount cannot jump: it runs up to the new level as an exponential. The distance to the new level is marked x.": "Một đường của một lượng theo thời gian. Nó nằm ngang ở trạng thái nghỉ cũ. Tại một mũi tên đỏ có chữ cú đẩy, đường nét đứt của trạng thái nghỉ nhảy lên một mức cao hơn. Lượng thì không nhảy được: nó chạy lên mức mới theo một hàm mũ. Khoảng cách đến mức mới được ghi là x."

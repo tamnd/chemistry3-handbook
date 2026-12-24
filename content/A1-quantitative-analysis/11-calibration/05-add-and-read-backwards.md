@@ -48,7 +48,7 @@ The best line through the five points has the slope 0.040 L/mg and the height 0.
 *The value.* $c_0 = 0.080/0.040 = 2.00$ mg/L. The water line had said 1.60.
 
 *The bar.* We read back at the height zero, and nobody measured this height, so the term $1/M$ is absent. The mean of the additions is 2, $S_{cc} = 4 + 1 + 0 + 1 + 4 = 10$, and the crossing is 4 away from the mean:
-$$ u = \frac{0.0012}{0.040}\sqrt{\frac{1}{5} + \frac{4^2}{10}} = 0.030 \times 1.34 = 0.040\ \mathrm{mg/L} . $$
+$$ u = \frac{\qty{0.0012}{}}{\qty{0.040}{}}\sqrt{\frac{1}{5} + \frac{4^2}{10}} = \qty{0.030}{} \times \qty{1.34}{} = \qty{0.040}{}\ \mathrm{mg/L} . $$
 
 *Is it sensible?* The bar is longer than the one from the water line, 0.028 mg/L. The crossing lies outside the points, and there the band is wide. You pay with a longer bar, and you get rid of an error of 0.40.
 :::

@@ -1,0 +1,58 @@
+# I2, chapter 1. The cobalt atom Co4 of [Co(NH3)6]Cl3 with everything within 470 pm of it, from the cell and the coordinates of the record
+# 2106540 of the Crystallography Open Database (1978, no temperature). The hydrogen atoms are left out. Distances by hand from the
+# coordinates: nitrogen 195.5, 195.9 and 198.3 pm, two of each; chlorine 431.4, 443.5 (two of each), 460.8 and 461.3 (four of each).
+# The balls are not to scale, the places are.
+uses: space
+inputs:
+  - key: reach
+    label: {en: "Radius of the sphere, pm", vi: "Bán kính quả cầu, pm"}
+    min: 150
+    max: 470
+    step: 5
+    start: 250
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: nitrogen
+    label: {en: "Nitrogen atoms in the sphere", vi: "Số nguyên tử nitơ trong quả cầu"}
+    unit: ""
+    digits: 0
+  - key: chlorine
+    label: {en: "Chlorine atoms in the sphere", vi: "Số nguyên tử chlorine trong quả cầu"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "Only the cobalt is in the sphere. Make the sphere larger."
+    vi: "Trong quả cầu chỉ có cobalt. Hãy tăng bán kính quả cầu."
+  six:
+    en: "Six nitrogen atoms. They came in almost together. Their hydrogen atoms are not drawn. Now go on for a long way, until the count changes."
+    vi: "Sáu nguyên tử nitơ. Chúng vào gần như cùng lúc. Các nguyên tử hydrogen của chúng không được vẽ. Hãy tăng tiếp một quãng dài cho đến khi số đếm thay đổi."
+  outer:
+    en: "Now chlorine comes in, more than twice as far away as the nitrogen. This is the chloride that stands outside the bracket."
+    vi: "Bây giờ chlorine mới vào, xa hơn gấp đôi so với nitơ. Đây là các ion chloride nằm ngoài dấu ngoặc vuông."
+checks:
+  - in: {reach: 150, turn: 20, tilt: 20}
+    out: {nitrogen: 0, chlorine: 0, say: none}
+  - in: {reach: 195, turn: 20, tilt: 20}
+    out: {nitrogen: 0, chlorine: 0, say: none}
+  - in: {reach: 200, turn: -90, tilt: 0}
+    out: {nitrogen: 6, chlorine: 0, say: six}
+  - in: {reach: 430, turn: 0, tilt: 90}
+    out: {nitrogen: 6, chlorine: 0, say: six}
+  - in: {reach: 435, turn: 20, tilt: 20}
+    out: {nitrogen: 6, chlorine: 2, say: outer}
+  - in: {reach: 445, turn: 20, tilt: 20}
+    out: {nitrogen: 6, chlorine: 4, say: outer}
+  - in: {reach: 470, turn: 20, tilt: 20}
+    out: {nitrogen: 6, chlorine: 12, say: outer}

@@ -7,3 +7,6 @@ url: https://book.bionumbers.org/what-are-the-concentrations-of-different-ions-i
 accessed: 2026-12-23
 open: true
 note: Table 1 has 100 mM potassium and 10 mM sodium for a mammalian cell, and 4 mM potassium and 100 to 200 mM sodium for blood plasma. The page says that potassium is usually close to its equilibrium.
+uses:
+  B1/01: "Potassium in a cell, for the count of small things in one bacterium."
+  B1/11: "The concentrations of potassium inside and outside of a cell of a mammal."

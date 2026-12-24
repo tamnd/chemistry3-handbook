@@ -1,0 +1,13 @@
+key: wikipediaformaldehyde2026
+type: web
+title: "Formaldehyde"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Formaldehyde
+accessed: 2026-12-24
+open: true
+note: "The general article on methanal, with its section on safety."
+uses:
+  O2/01: "That the gas is poisonous."
+  O2/04: "The hazard of methanal, in one sentence."
+  S15/05: "The gas that has the simplest formula CH₂O as its molecule."

@@ -80,7 +80,7 @@ Suppose that the volume, the mass and the edge of the cell are shared, and the o
 *Own.* For the first ball, $7.6^2 + 4.7^2 + 1.5^2 = 82.1$. The second has $6.0^2 + 6.2^2 + 1.3^2 = 76.1$. We take the middle, $u_1^2 = 79.1$.
 
 *The mean.* With @eq:con-shared
-$$ u = \sqrt{79.1/2 + 113.3} = 12.4. $$
+$$ u = \sqrt{\qty{79.1}{}/2 + \qty{113.3}{}} = \qty{12.4}{}. $$
 
 *Look back.* It is 12, not 10. The paper joined its results with more care than we did and gives 12 as well.
 :::
