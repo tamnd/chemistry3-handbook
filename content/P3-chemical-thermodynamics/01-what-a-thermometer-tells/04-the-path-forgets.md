@@ -69,6 +69,10 @@ $$ \mathrm{d}U = \tfrac{3}{2}nR\,\mathrm{d}T + 0\,\mathrm{d}V, \qquad \text{heat
 4. So the test fails in every state, and no function of $T$ and $V$ has the heat as its change.
 :::
 
+::: lean der:zer-heat-not-exact
+**A computer checked this.** Lean checked a little more. It did not use the test. It assumed that somebody has a function with the heat as its change, and led this to a contradiction, for any amount of gas. In the same way as for the work in F1, Chapter 6, the function cannot exist. Lean took from physics that $U = \frac{3}{2}nRT$ and $p = nRT/V$.
+:::
+
 ::: figure fig:zer-small-steps {fig=p3-01-small-steps-and-exact width=0.96}
 The test for the energy and for the heat of one mole of a gas of single atoms. The second row fails.
 :::
