@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o3-01-where-the-mark-goes from figs/O3/o3-01-where-the-mark-goes.py, function where_the_mark_goes; fig:evi-where-the-mark-goes -->
-<metadata id="m3-figure">{"name": "o3-01-where-the-mark-goes", "source": "figs/O3/o3-01-where-the-mark-goes.py", "function": "where_the_mark_goes", "labels": ["fig:evi-where-the-mark-goes"], "sha256": "7da19b6811a8944a503139abb027e0066ea5210bc29720618fdf902b47939343", "kind": "structure", "alt": "Two rows. Model A: the bond between the carbon atom of the C=O and the oxygen atom beside the ethyl group is dashed. The heavy oxygen of the hydroxide is in the ethanoate, and the ethanol has none. Model B: the bond between this oxygen atom and the CH2 group is dashed. The heavy oxygen is in the ethanol, and the ethanoate has none."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-where-the-mark-goes", "source": "figs/O3/o3-01-where-the-mark-goes.py", "function": "where_the_mark_goes", "labels": ["fig:evi-where-the-mark-goes"], "sha256": "703b500cce262f34131d0decbadffb725dc4aecfc863919fea2dac61219ce0f7", "kind": "structure", "alt": "Two rows. Model A: the bond between the carbon atom of the C=O and the oxygen atom beside the ethyl group is dashed. The heavy oxygen of the hydroxide is in the ethanoate, and the ethanol has none. Model B: the bond between this oxygen atom and the CH2 group is dashed. The heavy oxygen is in the ethanol, and the ethanoate has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

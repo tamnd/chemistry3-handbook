@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o3-01-answer-label-in-a-ring from figs/O3/o3-01-answer-label-in-a-ring.py, function answer_label_in_a_ring; fig:evi-answer-label-in-a-ring -->
-<metadata id="m3-figure">{"name": "o3-01-answer-label-in-a-ring", "source": "figs/O3/o3-01-answer-label-in-a-ring.py", "function": "answer_label_in_a_ring", "labels": ["fig:evi-answer-label-in-a-ring"], "sha256": "b1ded3b4e2fa71b5006a7176959099e3f396043ef1b7c81d93c568896fcc4ecb", "kind": "structure", "alt": "Two chains from the opened ring, each with an ion of an acid at one end, five CH2 groups and an OH group at the other end. In model A the small number 18 is at the acid end. In model B it is at the oxygen atom of the OH group."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-answer-label-in-a-ring", "source": "figs/O3/o3-01-answer-label-in-a-ring.py", "function": "answer_label_in_a_ring", "labels": ["fig:evi-answer-label-in-a-ring"], "sha256": "12757965ade44bf8a891670c4980f51c7af535ea1c97c3559dad080f5ac30338", "kind": "structure", "alt": "Two chains from the opened ring, each with an ion of an acid at one end, five CH2 groups and an OH group at the other end. In model A the small number 18 is at the acid end. In model B it is at the oxygen atom of the OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

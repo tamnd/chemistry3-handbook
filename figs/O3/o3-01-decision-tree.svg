@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o3-01-decision-tree from figs/O3/o3-01-decision-tree.py, function decision_tree; fig:evi-decision-tree -->
-<metadata id="m3-figure">{"name": "o3-01-decision-tree", "source": "figs/O3/o3-01-decision-tree.py", "function": "decision_tree", "labels": ["fig:evi-decision-tree"], "sha256": "a3c7135aacae7f623894f8d6afc7aa039e35a1bf4347cf6aa31ee580f6eeaffa", "kind": "drawing", "alt": "Three questions, one under the other. Is the mark beside the ethyl group in the alcohol at the end? No leaves B. Yes leaves A1, A2 and C and leads to the second question. Is an ester without an H beside its C=O cut too? No leaves C. Yes leaves A1 and A2 and leads to the third one. Has the ester that is left over lost the mark in its C=O? No leaves A2. Yes leaves A1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-decision-tree", "source": "figs/O3/o3-01-decision-tree.py", "function": "decision_tree", "labels": ["fig:evi-decision-tree"], "sha256": "b3013024d765878b84d30a157710a020cfb27ddc4954f70a44dfb5363d3feca2", "kind": "drawing", "alt": "Three questions, one under the other. Is the mark beside the ethyl group in the alcohol at the end? No leaves B. Yes leaves A1, A2 and C and leads to the second question. Is an ester without an H beside its C=O cut too? No leaves C. Yes leaves A1 and A2 and leads to the third one. Has the ester that is left over lost the mark in its C=O? No leaves A2. Yes leaves A1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

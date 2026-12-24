@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure o3-01-lab-two-left from figs/O3/o3-01-lab-two-left.py, function lab_two_left; fig:evi-lab-two-left -->
-<metadata id="m3-figure">{"name": "o3-01-lab-two-left", "source": "figs/O3/o3-01-lab-two-left.py", "function": "lab_two_left", "labels": ["fig:evi-lab-two-left"], "sha256": "a40b40a481c8701c66fc60df8bdb2fcf2b089535ae006e6f13c389edcc23d0b1", "kind": "drawing", "alt": "Two boxes. A1: hydroxide comes in, stays, and later the group leaves. A2: hydroxide comes in while the group leaves. Under both boxes stands: what I would measure, and an empty line. In each box stands: forbids, and an empty line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-lab-two-left", "source": "figs/O3/o3-01-lab-two-left.py", "function": "lab_two_left", "labels": ["fig:evi-lab-two-left"], "sha256": "0329b02308565483ac6f9e765c93f863ce7848b75ab4c46c701a1acaec56a9fa", "kind": "drawing", "alt": "Two boxes. A1: hydroxide comes in, stays, and later the group leaves. A2: hydroxide comes in while the group leaves. Under both boxes stands: what I would measure, and an empty line. In each box stands: forbids, and an empty line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

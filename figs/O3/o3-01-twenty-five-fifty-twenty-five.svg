@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure o3-01-twenty-five-fifty-twenty-five from figs/O3/o3-01-twenty-five-fifty-twenty-five.py, function twenty_five_fifty_twenty_five; fig:evi-twenty-five-fifty-twenty-five -->
-<metadata id="m3-figure">{"name": "o3-01-twenty-five-fifty-twenty-five", "source": "figs/O3/o3-01-twenty-five-fifty-twenty-five.py", "function": "twenty_five_fifty_twenty_five", "labels": ["fig:evi-twenty-five-fifty-twenty-five"], "sha256": "53f6f8133449bf0449870c96ad6187a089cebfdb3c701a99abaa83806a185fd2", "kind": "graph", "alt": "Two groups of three bars, in percent, for dark, mixed and light products. The halves stay together: 50, 0 and 50. All halves part: 25, 50 and 25."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-twenty-five-fifty-twenty-five", "source": "figs/O3/o3-01-twenty-five-fifty-twenty-five.py", "function": "twenty_five_fifty_twenty_five", "labels": ["fig:evi-twenty-five-fifty-twenty-five"], "sha256": "6db7e122bd0b2923f74c54a8d071e23df1587f76fd932479ff3ef13222b08820", "kind": "graph", "alt": "Two groups of three bars, in percent, for dark, mixed and light products. The halves stay together: 50, 0 and 50. All halves part: 25, 50 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

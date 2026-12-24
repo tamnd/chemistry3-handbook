@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.15pt" height="194.47pt" viewBox="0 0 365.15 194.47">
 <!-- figure o3-01-three-mechanisms-by-steps from figs/O3/o3-01-three-mechanisms-by-steps.py, function three_mechanisms_by_steps; fig:evi-three-mechanisms-by-steps -->
-<metadata id="m3-figure">{"name": "o3-01-three-mechanisms-by-steps", "source": "figs/O3/o3-01-three-mechanisms-by-steps.py", "function": "three_mechanisms_by_steps", "labels": ["fig:evi-three-mechanisms-by-steps"], "sha256": "b9e641bc71348a52fadb73eaa3bad63334b307ebdb30cc74525bcdd6b362d9e3", "kind": "graph", "alt": "Three panels with the amounts of the species against the time, for the three mechanisms with invented constants. In each one A falls from 1 and P rises from 0, and the two curves are nearly the same in all three. In the second and the third panel a hidden species, I or D, is drawn ten times too high: it jumps up at the start and falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-three-mechanisms-by-steps", "source": "figs/O3/o3-01-three-mechanisms-by-steps.py", "function": "three_mechanisms_by_steps", "labels": ["fig:evi-three-mechanisms-by-steps"], "sha256": "b4e9d8b76099f3742272946c24ea684211841717c6e1fe4bd8b5165847f7975d", "kind": "graph", "alt": "Three panels with the amounts of the species against the time, for the three mechanisms with invented constants. In each one A falls from 1 and P rises from 0, and the two curves are nearly the same in all three. In the second and the third panel a hidden species, I or D, is drawn ten times too high: it jumps up at the start and falls slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

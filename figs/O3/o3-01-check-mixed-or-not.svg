@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o3-01-check-mixed-or-not from figs/O3/o3-01-check-mixed-or-not.py, function check_mixed_or_not; fig:evi-check-mixed-or-not -->
-<metadata id="m3-figure">{"name": "o3-01-check-mixed-or-not", "source": "figs/O3/o3-01-check-mixed-or-not.py", "function": "check_mixed_or_not", "labels": ["fig:evi-check-mixed-or-not"], "sha256": "2da04b1b5e13a0e0899f29a99d9ee14eaba9558c30df99e7e7f0517e0b3bdf2e", "kind": "particles", "alt": "Three flasks with 16 pairs of halves each. The task is to count the pairs with two dark halves, the mixed pairs and the pairs with two light halves."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-check-mixed-or-not", "source": "figs/O3/o3-01-check-mixed-or-not.py", "function": "check_mixed_or_not", "labels": ["fig:evi-check-mixed-or-not"], "sha256": "f9f15f7fb3ad3aa6cb76fbeb0bf6d41d6ab09abcdabb83bb8850a7aa08f1834a", "kind": "particles", "alt": "Three flasks with 16 pairs of halves each. The task is to count the pairs with two dark halves, the mixed pairs and the pairs with two light halves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

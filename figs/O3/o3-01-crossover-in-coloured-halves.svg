@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-01-crossover-in-coloured-halves from figs/O3/o3-01-crossover-in-coloured-halves.py, function crossover_in_coloured_halves; fig:evi-crossover-in-coloured-halves -->
-<metadata id="m3-figure">{"name": "o3-01-crossover-in-coloured-halves", "source": "figs/O3/o3-01-crossover-in-coloured-halves.py", "function": "crossover_in_coloured_halves", "labels": ["fig:evi-crossover-in-coloured-halves"], "sha256": "7010e30bb65cd54ccc24e6ca39d9d8db0256dde7acda91d232643a5032feb37c", "kind": "particles", "alt": "Left, before the reaction: four pairs with two dark halves and four pairs with two light halves. An arrow up right to the case where the halves stay together: four dark pairs, no mixed pair and four light pairs. An arrow down right to the case where they part and join by chance: two dark pairs, four mixed pairs and two light pairs."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-crossover-in-coloured-halves", "source": "figs/O3/o3-01-crossover-in-coloured-halves.py", "function": "crossover_in_coloured_halves", "labels": ["fig:evi-crossover-in-coloured-halves"], "sha256": "322a2fa5449d118f074581a92d93a72c4bc850fc73d0504f862ebf2daa67bd63", "kind": "particles", "alt": "Left, before the reaction: four pairs with two dark halves and four pairs with two light halves. An arrow up right to the case where the halves stay together: four dark pairs, no mixed pair and four light pairs. An arrow down right to the case where they part and join by chance: two dark pairs, four mixed pairs and two light pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="140.67pt" viewBox="0 0 377.31 140.67">
 <!-- figure o3-01-two-fates-of-a-model from figs/O3/o3-01-two-fates-of-a-model.py, function two_fates_of_a_model; fig:evi-two-fates-of-a-model -->
-<metadata id="m3-figure">{"name": "o3-01-two-fates-of-a-model", "source": "figs/O3/o3-01-two-fates-of-a-model.py", "function": "two_fates_of_a_model", "labels": ["fig:evi-two-fates-of-a-model"], "sha256": "7de7eeaa0d642e80a7c72ab7b19f69a1923d7dec306bdff1625e7d333f27ab01", "kind": "drawing", "alt": "A model goes into one test. If the forbidden thing has happened, the upper arrow leads to the box ruled out, and the way ends there with a cross. If it has not happened, the lower arrow leads to the box left, and an arrow goes on to the next test. No box has the word proved."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-two-fates-of-a-model", "source": "figs/O3/o3-01-two-fates-of-a-model.py", "function": "two_fates_of_a_model", "labels": ["fig:evi-two-fates-of-a-model"], "sha256": "6882b630259fcf351f2da7ad6813e24f5b3ee8659d1965fb982595f0bde3d642", "kind": "drawing", "alt": "A model goes into one test. If the forbidden thing has happened, the upper arrow leads to the box ruled out, and the way ends there with a cross. If it has not happened, the lower arrow leads to the box left, and an arrow goes on to the next test. No box has the word proved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

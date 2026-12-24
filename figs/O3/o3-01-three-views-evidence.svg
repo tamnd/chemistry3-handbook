@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o3-01-three-views-evidence from figs/O3/o3-01-three-views-evidence.py, function three_views_evidence; fig:evi-three-views-evidence -->
-<metadata id="m3-figure">{"name": "o3-01-three-views-evidence", "source": "figs/O3/o3-01-three-views-evidence.py", "function": "three_views_evidence", "labels": ["fig:evi-three-views-evidence"], "sha256": "428ca7275e688d317d872fad1f119237de469d41f54f5aea3d6cab9cbfdae176", "kind": "three-views", "alt": "Three frames. (a) What you see: a flask with a pink liquid, and later the same flask with a nearly clear one. (b) What the particles do: a hydroxide ion near a molecule of ethyl ethanoate. (c) What the symbols say: the rate is k times the concentration of the ester times that of hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-three-views-evidence", "source": "figs/O3/o3-01-three-views-evidence.py", "function": "three_views_evidence", "labels": ["fig:evi-three-views-evidence"], "sha256": "f4f6f185ed22f1e4a64e14589c24c85c64d735ae666220efdacad7e6a88d5d13", "kind": "three-views", "alt": "Three frames. (a) What you see: a flask with a pink liquid, and later the same flask with a nearly clear one. (b) What the particles do: a hydroxide ion near a molecule of ethyl ethanoate. (c) What the symbols say: the rate is k times the concentration of the ester times that of hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

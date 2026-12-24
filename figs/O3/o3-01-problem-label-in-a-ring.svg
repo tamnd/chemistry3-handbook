@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o3-01-problem-label-in-a-ring from figs/O3/o3-01-problem-label-in-a-ring.py, function problem_label_in_a_ring; fig:evi-problem-label-in-a-ring -->
-<metadata id="m3-figure">{"name": "o3-01-problem-label-in-a-ring", "source": "figs/O3/o3-01-problem-label-in-a-ring.py", "function": "problem_label_in_a_ring", "labels": ["fig:evi-problem-label-in-a-ring"], "sha256": "e5345075e51ddfaaac9cfe0672bd14984d2c39ecbd5723e4d7d7335fb3b68af0", "kind": "structure", "alt": "A ring of seven atoms: a carbon atom with a double bond to an oxygen atom, an oxygen atom in the ring, and five CH2 groups. Beside it a hydroxide ion with the small number 18 at its oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-problem-label-in-a-ring", "source": "figs/O3/o3-01-problem-label-in-a-ring.py", "function": "problem_label_in_a_ring", "labels": ["fig:evi-problem-label-in-a-ring"], "sha256": "b2dc8d4fbd991f81afd2d3232971a824b86e2db3c97d93e0e977ef9d622c04cb", "kind": "structure", "alt": "A ring of seven atoms: a carbon atom with a double bond to an oxygen atom, an oxygen atom in the ring, and five CH2 groups. Beside it a hydroxide ion with the small number 18 at its oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

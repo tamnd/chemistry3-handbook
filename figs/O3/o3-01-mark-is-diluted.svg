@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-01-mark-is-diluted from figs/O3/o3-01-mark-is-diluted.py, function mark_is_diluted; fig:evi-mark-is-diluted -->
-<metadata id="m3-figure">{"name": "o3-01-mark-is-diluted", "source": "figs/O3/o3-01-mark-is-diluted.py", "function": "mark_is_diluted", "labels": ["fig:evi-mark-is-diluted"], "sha256": "a46a0d00cac83ffc69c21f72f508e944d3a2fdacfd83b7d906bcc116cedc5664", "kind": "graph", "alt": "The share of heavy oxygen in the oxygen of the acid against its share in the water. For way A it is a solid line through zero with half the height: 10 percent in the water give 5 percent. The dashed line for an acid that trades both oxygen atoms with the water has equal shares: 10 percent give 10."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-mark-is-diluted", "source": "figs/O3/o3-01-mark-is-diluted.py", "function": "mark_is_diluted", "labels": ["fig:evi-mark-is-diluted"], "sha256": "57250ae2e6a0db796dcbac4aa402feeb4d623154946afd2fcade8ab688ed8fe3", "kind": "graph", "alt": "The share of heavy oxygen in the oxygen of the acid against its share in the water. For way A it is a solid line through zero with half the height: 10 percent in the water give 5 percent. The dashed line for an acid that trades both oxygen atoms with the water has equal shares: 10 percent give 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

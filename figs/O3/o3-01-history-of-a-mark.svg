@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="129.67pt" viewBox="0 0 377.76 129.67">
 <!-- figure o3-01-history-of-a-mark from figs/O3/o3-01-history-of-a-mark.py, function history_of_a_mark; fig:evi-history-of-a-mark -->
-<metadata id="m3-figure">{"name": "o3-01-history-of-a-mark", "source": "figs/O3/o3-01-history-of-a-mark.py", "function": "history_of_a_mark", "labels": ["fig:evi-history-of-a-mark"], "sha256": "bcf0dc0fc7729acb7cb1f028478bc1f8ac2a4861d456e7516e2fa2f775abe89e", "kind": "drawing", "alt": "A line of years. 1901: Wegscheider, a ring of reactions. 1925: Lewis, the way back. 1934: Polanyi and Szabo, an ester and the mark. 1938: Roberts and Urey, making an ester with the mark. 1951: Bender, does the oxygen of the ester trade?"}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-history-of-a-mark", "source": "figs/O3/o3-01-history-of-a-mark.py", "function": "history_of_a_mark", "labels": ["fig:evi-history-of-a-mark"], "sha256": "0360e25d8b54ad5da8d1a20c980fc060cca91e19ba4800441a9fd7b3cc033afc", "kind": "drawing", "alt": "A line of years. 1901: Wegscheider, a ring of reactions. 1925: Lewis, the way back. 1934: Polanyi and Szabo, an ester and the mark. 1938: Roberts and Urey, making an ester with the mark. 1951: Bender, does the oxygen of the ester trade?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

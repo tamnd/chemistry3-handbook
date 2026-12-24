@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o3-01-marked-oxygen from figs/O3/o3-01-marked-oxygen.py, function marked_oxygen; fig:evi-marked-oxygen -->
-<metadata id="m3-figure">{"name": "o3-01-marked-oxygen", "source": "figs/O3/o3-01-marked-oxygen.py", "function": "marked_oxygen", "labels": ["fig:evi-marked-oxygen"], "sha256": "ef0254c1c938e77c90623b5a52287c67458e3053a6e16a452ed63476f8b85fd8", "kind": "structure", "alt": "Two frames with an ester and a hydroxide ion. In the first experiment the oxygen atom of the hydroxide has the small number 18. In the second experiment the oxygen atom between the C=O and the ethyl group has it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-marked-oxygen", "source": "figs/O3/o3-01-marked-oxygen.py", "function": "marked_oxygen", "labels": ["fig:evi-marked-oxygen"], "sha256": "b6a11d2286b13e2bb9d2266bcbaead0007d9271473e2d29272ef18a9cd0ab8e0", "kind": "structure", "alt": "Two frames with an ester and a hydroxide ion. In the first experiment the oxygen atom of the hydroxide has the small number 18. In the second experiment the oxygen atom between the C=O and the ethyl group has it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

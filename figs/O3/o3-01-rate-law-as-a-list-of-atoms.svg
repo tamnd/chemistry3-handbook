@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o3-01-rate-law-as-a-list-of-atoms from figs/O3/o3-01-rate-law-as-a-list-of-atoms.py, function rate_law_as_a_list_of_atoms; fig:evi-rate-law-as-a-list-of-atoms -->
-<metadata id="m3-figure">{"name": "o3-01-rate-law-as-a-list-of-atoms", "source": "figs/O3/o3-01-rate-law-as-a-list-of-atoms.py", "function": "rate_law_as_a_list_of_atoms", "labels": ["fig:evi-rate-law-as-a-list-of-atoms"], "sha256": "ea353518284005f61b307fb67abefb3f9b3f096ac96aeffb5ca9c64a877a0c1d", "kind": "drawing", "alt": "From left to right. The rate law r equals k times A times B, with the order 1 at both. A list of members: one A and one B. An energy hill with a dashed ring on its top that holds one A and one B, with a question mark for how they stand."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-rate-law-as-a-list-of-atoms", "source": "figs/O3/o3-01-rate-law-as-a-list-of-atoms.py", "function": "rate_law_as_a_list_of_atoms", "labels": ["fig:evi-rate-law-as-a-list-of-atoms"], "sha256": "bc2ef795ae6c3f237b385aec9a758c978527fedde4c62bfbbc703f1d87f22d10", "kind": "drawing", "alt": "From left to right. The rate law r equals k times A times B, with the order 1 at both. A list of members: one A and one B. An energy hill with a dashed ring on its top that holds one A and one B, with a question mark for how they stand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

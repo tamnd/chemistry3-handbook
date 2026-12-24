@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-01-problem-slow-and-fast from figs/O3/o3-01-problem-slow-and-fast.py, function problem_slow_and_fast; fig:evi-problem-slow-and-fast -->
-<metadata id="m3-figure">{"name": "o3-01-problem-slow-and-fast", "source": "figs/O3/o3-01-problem-slow-and-fast.py", "function": "problem_slow_and_fast", "labels": ["fig:evi-problem-slow-and-fast"], "sha256": "a2a06dabe04de00aa2363d4a6257e357f8b669181d01e1fe9356f37983e7d5f6", "kind": "graph", "alt": "The rate against the concentration of B. Five points: 1.11 at 0.1, 2.00 at 0.2, 3.33 at 0.4, 5.00 at 0.8 and 6.67 at 1.6 mol/L. The points rise less and less."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-problem-slow-and-fast", "source": "figs/O3/o3-01-problem-slow-and-fast.py", "function": "problem_slow_and_fast", "labels": ["fig:evi-problem-slow-and-fast"], "sha256": "31ffb17e5a1b6380e5d5254f5ff29d5051dd913d61b438207c3973ed93ac805f", "kind": "graph", "alt": "The rate against the concentration of B. Five points: 1.11 at 0.1, 2.00 at 0.2, 3.33 at 0.4, 5.00 at 0.8 and 6.67 at 1.6 mol/L. The points rise less and less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

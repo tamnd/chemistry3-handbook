@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o3-01-same-pass-both-ways from figs/O3/o3-01-same-pass-both-ways.py, function same_pass_both_ways; fig:evi-same-pass-both-ways -->
-<metadata id="m3-figure">{"name": "o3-01-same-pass-both-ways", "source": "figs/O3/o3-01-same-pass-both-ways.py", "function": "same_pass_both_ways", "labels": ["fig:evi-same-pass-both-ways"], "sha256": "542365cab36f203d34c6d2bca3e72255075f29b2813cb6589836b5360fedce28", "kind": "energy-profile", "alt": "Two valleys, R on the left and P on the right, and two passes between them. The solid pass is 20 kJ/mol lower than the dashed one. On the solid pass an arrow to the right and an arrow to the left have the number 3200, and on the dashed pass both have the number 1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-same-pass-both-ways", "source": "figs/O3/o3-01-same-pass-both-ways.py", "function": "same_pass_both_ways", "labels": ["fig:evi-same-pass-both-ways"], "sha256": "b968ad6b5590fc22fa93cf00ddf4b5979e90cef234be69cb040d481813648fe1", "kind": "energy-profile", "alt": "Two valleys, R on the left and P on the right, and two passes between them. The solid pass is 20 kJ/mol lower than the dashed one. On the solid pass an arrow to the right and an arrow to the left have the number 3200, and on the dashed pass both have the number 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

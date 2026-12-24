@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o3-01-check-follow-the-mark from figs/O3/o3-01-check-follow-the-mark.py, function check_follow_the_mark; fig:evi-check-follow-the-mark -->
-<metadata id="m3-figure">{"name": "o3-01-check-follow-the-mark", "source": "figs/O3/o3-01-check-follow-the-mark.py", "function": "check_follow_the_mark", "labels": ["fig:evi-check-follow-the-mark"], "sha256": "3ef39f58215c37bb379dc14a6a22195e5479db429847447b8e0c4e012ab50b76", "kind": "structure", "alt": "Two pairs of products, each an ethanoate ion and ethanol. In pair 1 the small number 18 stands at an oxygen atom of the ethanoate. In pair 2 it stands at the oxygen atom of the ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-check-follow-the-mark", "source": "figs/O3/o3-01-check-follow-the-mark.py", "function": "check_follow_the_mark", "labels": ["fig:evi-check-follow-the-mark"], "sha256": "b6d0bb546f22523f0e738e78fd110c184b7d1d64aefe56e472e54a67a6a461e9", "kind": "structure", "alt": "Two pairs of products, each an ethanoate ion and ethanol. In pair 1 the small number 18 stands at an oxygen atom of the ethanoate. In pair 2 it stands at the oxygen atom of the ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

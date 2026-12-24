@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o3-01-check-back-the-same-way from figs/O3/o3-01-check-back-the-same-way.py, function check_back_the_same_way; fig:evi-check-back-the-same-way -->
-<metadata id="m3-figure">{"name": "o3-01-check-back-the-same-way", "source": "figs/O3/o3-01-check-back-the-same-way.py", "function": "check_back_the_same_way", "labels": ["fig:evi-check-back-the-same-way"], "sha256": "07978f0c22b53d99351033bd5294f43622de5e2a20f71d56de48d6ed0ba8432f", "kind": "energy-profile", "alt": "Three pairs of profiles, the way there above and the way back below. Pair 1: there over two passes with a valley between, and back over the same two passes. Pair 2: there over two passes, and back over one other pass. Pair 3: there over two ways, 90 percent on the solid one and 10 percent on the dashed one, and back with the same shares."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-check-back-the-same-way", "source": "figs/O3/o3-01-check-back-the-same-way.py", "function": "check_back_the_same_way", "labels": ["fig:evi-check-back-the-same-way"], "sha256": "d0bbe98b7d268d3d1c62eb3e21bc6c7496205bcb13657d70165fc37512b99136", "kind": "energy-profile", "alt": "Three pairs of profiles, the way there above and the way back below. Pair 1: there over two passes with a valley between, and back over the same two passes. Pair 2: there over two passes, and back over one other pass. Pair 3: there over two ways, 90 percent on the solid one and 10 percent on the dashed one, and back with the same shares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

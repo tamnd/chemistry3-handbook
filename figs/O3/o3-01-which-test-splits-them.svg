@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-01-which-test-splits-them from figs/O3/o3-01-which-test-splits-them.py, function which_test_splits_them; fig:evi-which-test-splits-them -->
-<metadata id="m3-figure">{"name": "o3-01-which-test-splits-them", "source": "figs/O3/o3-01-which-test-splits-them.py", "function": "which_test_splits_them", "labels": ["fig:evi-which-test-splits-them"], "sha256": "0011c7d03b840d4104be3c50fe7bc3656e75b59ff889d5efeb57f3ca3df28c2d", "kind": "drawing", "alt": "Three boxes in a triangle: one step, a balance then a slow step, and a dead end beside the way. On the line between the first and the second, and on the line between the first and the third, stands: take much B, does the rate bend? On the line between the second and the third stands: look at the first moments, does the product start at once?"}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-which-test-splits-them", "source": "figs/O3/o3-01-which-test-splits-them.py", "function": "which_test_splits_them", "labels": ["fig:evi-which-test-splits-them"], "sha256": "a5714d22a6cfb5695f97e1881b9ea7f7d60f5e4ca52f0e8f15c6f34df2bc3154", "kind": "drawing", "alt": "Three boxes in a triangle: one step, a balance then a slow step, and a dead end beside the way. On the line between the first and the second, and on the line between the first and the third, stands: take much B, does the rate bend? On the line between the second and the third stands: look at the first moments, does the product start at once?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

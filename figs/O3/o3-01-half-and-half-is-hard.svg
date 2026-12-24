@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-01-half-and-half-is-hard from figs/O3/o3-01-half-and-half-is-hard.py, function half_and_half_is_hard; fig:evi-half-and-half-is-hard -->
-<metadata id="m3-figure">{"name": "o3-01-half-and-half-is-hard", "source": "figs/O3/o3-01-half-and-half-is-hard.py", "function": "half_and_half_is_hard", "labels": ["fig:evi-half-and-half-is-hard"], "sha256": "1006a03d6068aabe93d6457874ab12de60869889855f41011f366bc947262bd8", "kind": "graph", "alt": "The share of mixed products against the share of the pairs that part, a straight line from zero to 50 percent. A band at 30 percent plus or minus 2 goes over to the line and down to 0.60 plus or minus 0.04. Beside the graph stand two stories for this point. One: 60 of 100 pairs part, 40 stay together. Two: all pairs part, and 40 of 100 find the old partner."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-half-and-half-is-hard", "source": "figs/O3/o3-01-half-and-half-is-hard.py", "function": "half_and_half_is_hard", "labels": ["fig:evi-half-and-half-is-hard"], "sha256": "c19d59cb5ad3d2fd893d9aa4c1a8f033ae76d337937e51f170ed183d3c8fe4cb", "kind": "graph", "alt": "The share of mixed products against the share of the pairs that part, a straight line from zero to 50 percent. A band at 30 percent plus or minus 2 goes over to the line and down to 0.60 plus or minus 0.04. Beside the graph stand two stories for this point. One: 60 of 100 pairs part, 40 stay together. Two: all pairs part, and 40 of 100 find the old partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

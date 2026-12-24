@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o3-01-forbidden-loop from figs/O3/o3-01-forbidden-loop.py, function forbidden_loop; fig:evi-forbidden-loop -->
-<metadata id="m3-figure">{"name": "o3-01-forbidden-loop", "source": "figs/O3/o3-01-forbidden-loop.py", "function": "forbidden_loop", "labels": ["fig:evi-forbidden-loop"], "sha256": "55b3f5e8d1c6ca555857d24624ed11f4aa7a8e78b779efdba4120242ad569bb4", "kind": "drawing", "alt": "Two valleys, R and P. An arrow from R to P goes over pass 1 at the top. An arrow from P back to R goes over pass 2 at the bottom. The two arrows make a ring, and a large cross lies over it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-forbidden-loop", "source": "figs/O3/o3-01-forbidden-loop.py", "function": "forbidden_loop", "labels": ["fig:evi-forbidden-loop"], "sha256": "ddca8292782209bc35a53dc9ccf1ea0f5a700afd9297864d357c226e6678b3d2", "kind": "drawing", "alt": "Two valleys, R and P. An arrow from R to P goes over pass 1 at the top. An arrow from P back to R goes over pass 2 at the bottom. The two arrows make a ring, and a large cross lies over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

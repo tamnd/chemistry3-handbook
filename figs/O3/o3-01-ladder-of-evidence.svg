@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o3-01-ladder-of-evidence from figs/O3/o3-01-ladder-of-evidence.py, function ladder_of_evidence; fig:evi-ladder-of-evidence -->
-<metadata id="m3-figure">{"name": "o3-01-ladder-of-evidence", "source": "figs/O3/o3-01-ladder-of-evidence.py", "function": "ladder_of_evidence", "labels": ["fig:evi-ladder-of-evidence"], "sha256": "15ca928cc3b9d14c3f83d0dd994bda417fe8ad0a58e7ceddc98e67dfe5355035", "kind": "drawing", "alt": "A stair with seven steps that goes up from left to right, each with a witness and the chapters of this volume. Order of reaction, Chapters 1 and 5. Marked atom, Chapter 1. Crossover test, Chapter 1. Entropy and volume, Chapter 6. Row of groups, Chapter 7. Isotope effect, Chapter 8. Ratio of products, Chapter 9."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-ladder-of-evidence", "source": "figs/O3/o3-01-ladder-of-evidence.py", "function": "ladder_of_evidence", "labels": ["fig:evi-ladder-of-evidence"], "sha256": "167c7815f450e7a4017b86c0c578830fd1296def0dc341221a9389d1b458c971", "kind": "drawing", "alt": "A stair with seven steps that goes up from left to right, each with a witness and the chapters of this volume. Order of reaction, Chapters 1 and 5. Marked atom, Chapter 1. Crossover test, Chapter 1. Entropy and volume, Chapter 6. Row of groups, Chapter 7. Isotope effect, Chapter 8. Ratio of products, Chapter 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

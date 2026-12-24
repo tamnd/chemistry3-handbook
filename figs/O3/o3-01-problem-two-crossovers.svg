@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o3-01-problem-two-crossovers from figs/O3/o3-01-problem-two-crossovers.py, function problem_two_crossovers; fig:evi-problem-two-crossovers -->
-<metadata id="m3-figure">{"name": "o3-01-problem-two-crossovers", "source": "figs/O3/o3-01-problem-two-crossovers.py", "function": "problem_two_crossovers", "labels": ["fig:evi-problem-two-crossovers"], "sha256": "2f75705d2985cd84eb91f6c0408c8f4e712bb6d537b0bf00b9de48a57d16702c", "kind": "graph", "alt": "Bars with thin error lines of 2 percent for the products in two flasks. Flask P: 48 percent dark, 4 mixed, 48 light. Flask Q: 25.5 percent dark, 49 mixed, 25.5 light."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-problem-two-crossovers", "source": "figs/O3/o3-01-problem-two-crossovers.py", "function": "problem_two_crossovers", "labels": ["fig:evi-problem-two-crossovers"], "sha256": "754079b63f5953686007f72f2c155052083ae9f7278d7ddf032fd99f7ba977f5", "kind": "graph", "alt": "Bars with thin error lines of 2 percent for the products in two flasks. Flask P: 48 percent dark, 4 mixed, 48 light. Flask Q: 25.5 percent dark, 49 mixed, 25.5 light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

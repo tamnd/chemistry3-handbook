@@ -51,11 +51,10 @@ The products in two flasks, in percent. The numbers are model numbers. The thin 
 ## Two ideas at once
 
 ::: exercise exr:evi-before-you-look {level=2 kind=data}
-<!-- chb:allow Q002 A, B, C, I and P are letters for substances here and not chemical elements -->
 *Before you look.* $\ce{A + B -> P}$ is measured with the same small $[\mathrm{A}]$ and more and more B. There are three models.
 
 - 1: one step.
-- 2: a fast balance $\ce{A + B <=> I}$, and then slowly $\ce{I -> P}$. With much B, a large part of A sits in I.
+- 2: a fast balance $\ce{A + B <=> I}$, and then a slow step from I to P. With much B, a large part of A sits in I.
 - 3: A changes slowly by itself, and then B takes what comes, fast.
 
 *(a)* Sketch for each model how the rate goes with $[\mathrm{B}]$. Do it now, and then look at @fig:evi-problem-slow-and-fast.
