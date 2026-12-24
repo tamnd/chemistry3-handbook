@@ -13,7 +13,7 @@ Three boxes with their locks and keys. Left: each lock has a key. Middle: one lo
 :::
 
 ::: definition def:mbl-free (What is still free) {lean="none: a definition of a count, with nothing to prove"}
-Take the numbers that you do not know, and take away the equations that say something new. What is left are the **degrees of freedom** of the balance:
+Take the numbers that you do not know, and take away the equations that say something new. What is left are the **degrees of freedom of a balance**:
 $$ f = \text{unknown numbers} - \text{new equations} . $$ {#eq:mbl-free}
 :::
 

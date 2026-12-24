@@ -82,7 +82,7 @@ $$ \qty{100}{g} - \qty{70.5}{g} = \qty{29.5}{g} . $$
 The same slice as two bars. The dark part, the dry stuff, is equally long in both. It ties the two bars together.
 :::
 
-@fig:mbl-dry-bread-ties shows why this was so short. You did not begin with the water, although the question is about water. You began with the part that *nothing happens to*. In Chapter 2 it had the name "what goes straight through". From now on we call it the **tie**.
+@fig:mbl-dry-bread-ties shows why this was so short. You did not begin with the water, although the question is about water. You began with the part that *nothing happens to*. In Chapter 2 it had the name "what goes straight through". From now on we call it the *tie*.
 
 And the loaf from the first page? It lost 40 g, and only water can fly. So 40 g of water are in the air of the kitchen now, or they left by the window. If the loaf had 38 percent of water in the evening, then it had 434 g of dry stuff. In the morning this is 434 of 660 g. The loaf has 34 percent of water now. It is a little drier, and it is not yet old bread.
 

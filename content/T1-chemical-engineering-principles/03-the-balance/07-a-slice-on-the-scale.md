@@ -23,7 +23,7 @@ Read this first. Old bread in a mouth and the battery of the scale are the two d
 - **The scale:** a small scale often has a button battery. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and the scale goes back where no small child can reach it. If somebody has swallowed a battery, call the emergency number at once, and do not make the person vomit.
 - **Eyes:** a slice of bread needs no safety glasses, because nothing burns, breaks or flies.
 - **Who is there:** an adult. No child under six years is in the room while the scale is out.
-- **Throw away:** both slices go into the bin after one day at most. The plate and the box are washed, and so are your hands.
+- **Throw away:** both slices go into the bin after one day at most, and no animal gets them. The plate and the box are washed, and so are your hands.
 - **If something goes wrong:** call the emergency number of your country. Write it here before you start: ______ The poison centre has the number ______
 
 :::

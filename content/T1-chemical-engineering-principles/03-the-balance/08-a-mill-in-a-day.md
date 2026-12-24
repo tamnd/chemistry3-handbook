@@ -10,7 +10,7 @@ You close the account of a real mill now, and then the account of a mill with tw
 
 **The question.** Does the sugar in a mill close, and what do you learn when it does not? Before you begin, guess: how much of the sugar in the cane reaches the bag? ______ percent.
 
-::: lab lab:mbl-mill (The sugar of a mill, line by line) {kind=activity materials=none}
+::: lab lab:mbl-mill (The sugar of a mill, line by line) {kind=data data=mill-day}
 
 You only read, count and calculate. It takes about 45 minutes. Nobody visits a mill for this lab.
 
@@ -75,8 +75,6 @@ This is no fault of the authors. They say how they worked, and only for this rea
 
 **Part 2.** Four numbers are missing: the steam, and the water, the sugar and the rest in the molasses. The line round the whole gives four balances, but the one of the fibre has no unknown in it. It is a key for a door that is open already. So 3 keys are left for 4 locks, and one number is free. The line round the evaporator has one unknown and opens at once: $73 - 8 = 65$ t of steam. Now the whole gives 1 t of water, 2 t of sugar and 1 t of the rest. The molasses weighs 4 t. The fibre was not used: 14 t in, 14 t out.
 
-**Part 3.** For the whole mass the largest streams count. One percent of 100 t of cane, 65 t of steam, 29 t of wet fibre, 20 t of water and 11 t of sugar are 1.0, 0.65, 0.29, 0.20 and 0.11 t. As the sides of a right triangle they give 1.3 t. So the molasses is 4 t, give or take 1.3 t. For the sugar, one percent of 14 t and of 11 t give 0.18 t. So there are 2 t of sugar in the molasses, give or take 0.2 t.
+**Part 3.** For the whole mass the largest streams count. One percent of 100 t of cane, 65 t of steam, 29 t of wet fibre, 20 t of water and 11 t of sugar are 1.0, 0.65, 0.29, 0.20 and 0.11 t. As the sides of a right triangle they give about 1.25 t. So the molasses is 4 t, give or take 1.25 t. For the sugar, one percent of 14 t and of 11 t give 0.18 t. So there are 2 t of sugar in the molasses, give or take 0.2 t.
 
-::: note {for=everyone}
 A small stream that you find as a difference of large ones is badly known. If you can, put it on a scale. If you cannot, balance the substance of which there is little elsewhere.
-:::

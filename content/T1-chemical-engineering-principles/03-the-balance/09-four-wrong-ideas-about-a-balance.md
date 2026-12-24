@@ -19,7 +19,7 @@ Left: the wrong idea, crossed out. Right: what happens. Count the water molecule
 ::: misconception mis:mbl-steady-is-equilibrium (Steady is not the same as equilibrium)
 The level of a river does not change all day. Is the river in equilibrium?
 
-No. The water runs downhill the whole time, and the sun has to lift it up again. Close the upper end, and the picture is gone in a few hours. Something is steady when its numbers do not change *while* things flow through it. Something is in equilibrium when its numbers do not change and nothing has to flow. A closed bottle that is half full of water is in equilibrium. A river, a candle flame and you yourself are steady at best (@fig:mbl-error-steady-is-equilibrium, @def:mbl-steady-state).
+No. The water runs downhill the whole time, and the sun has to lift it up again. Close the upper end, and the picture is gone in a few hours. Something is steady when its numbers do not change *while* things flow through it. Something is in equilibrium when its numbers do not change and nothing has to flow. A closed bottle that is half full of water is in equilibrium. A river, a candle flame and you yourself are steady at best (@fig:mbl-error-steady-is-equilibrium, @sec:mbl-steady).
 :::
 
 ::: figure fig:mbl-error-steady-is-equilibrium {fig=t1-03-error-steady-is-equilibrium width=1}
@@ -29,7 +29,7 @@ The test is a lid. Cut all arrows. The river changes at once, because it was onl
 ::: misconception mis:mbl-more-equations (More equations do not give more answers)
 You are stuck with two unknowns and one equation. A friend says: "Write the balance of the whole mass as well, and the one round both boxes. Then you have three." Does it help?
 
-Only if the new ones say something new. The balance of the whole mass is the sum of the balances of the substances. The line round both boxes is the sum of the two lines. A copy of a key opens no second lock (@fig:mbl-keys-that-fit-the-same-lock, @thm:mbl-lines-add). You can see it when you go on: at the end you get "$0 = 0$". That is true, and it helps nobody.
+Only if the new ones say something new. The balance of the whole mass is the sum of the balances of the substances. The line round both boxes is the sum of the two lines. A copy of a key opens no second lock (@fig:mbl-keys-that-fit-the-same-lock, @sec:mbl-count-the-locks). You can see it when you go on: at the end you get "$0 = 0$". That is true, and it helps nobody.
 :::
 
 ::: misconception mis:mbl-gap-is-a-leak (A gap is not always a leak)

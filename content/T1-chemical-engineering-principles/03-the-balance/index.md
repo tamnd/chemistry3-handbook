@@ -39,7 +39,7 @@ These are the answers. In question 1 they are 75 and 25. If you call them $x$ an
 
 > **Two equations, two unknowns.** Take $x + y = 100$ and $0.2x + 0.6y = 30$. The first one says that $x = 100 - y$. Put this into the second one: $0.2\,(100 - y) + 0.6y = 30$. So $20 + 0.4y = 30$, and $y = 25$. Then $x = 75$. Test both in the equation that you used last: $15 + 15 = 30$. It is right.
 
-> **Mass is conserved.** When paper burns in a closed glass, the glass weighs the same before and after. No scale has ever seen mass appear or vanish in a chemical change. Chapter 5 of Volume S9 tells how people found this out. Here you only need to use it.
+> **Mass is conserved.** When paper burns inside a closed vessel in a laboratory, the vessel weighs the same before and after. No scale has ever seen mass appear or vanish in a chemical change. Chapter 5 of Volume S9 tells how people found this out. Here you only need to use it.
 
 ## Predict
 
