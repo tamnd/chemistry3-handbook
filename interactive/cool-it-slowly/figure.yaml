@@ -1,0 +1,43 @@
+# P6, chapter 6. The levels of hydrogen at a temperature T, in a gas that stays at one to three and in one that follows, for a
+# molecule that does not stretch, with theta_r = 85.35 K. The still picture is figs/P6/p6-06-cool-it-slowly.py.
+inputs:
+  - key: T
+    label: {en: "Temperature T, K", vi: "Nhiệt độ T, K"}
+    min: 10
+    max: 300
+    step: 5
+    start: 50
+readout:
+  - key: para
+    label: {en: "Para after a long rest", vi: "Para sau khi nghỉ lâu"}
+    unit: "%"
+    digits: 1
+  - key: stays
+    label: {en: "Heat of the gas that stays", vi: "Nhiệt dung của khí giữ nguyên tỉ lệ"}
+    unit: "R"
+    digits: 3
+  - key: follows
+    label: {en: "Heat of the gas that follows", vi: "Nhiệt dung của khí đổi theo"}
+    unit: "R"
+    digits: 3
+say:
+  cold:
+    en: "In the cold the rested gas is nearly all para. In the gas that was cooled fast, three of four molecules sit on J = 1 and cannot leave."
+    vi: "Khi lạnh, khí đã nghỉ lâu gần như toàn là para. Trong khí làm lạnh nhanh, cứ bốn phân tử thì ba nằm ở J = 1 và không rời đi được."
+  apart:
+    en: "Here the two gases differ. Compare the bars of J = 0 and J = 1, and then the two heats."
+    vi: "Ở đây hai khí khác nhau. Hãy so các thanh của J = 0 và J = 1, rồi so hai nhiệt dung."
+  warm:
+    en: "In the warm the rested gas has nearly one quarter of para by itself. The two gases are nearly one."
+    vi: "Khi ấm, khí đã nghỉ lâu tự có gần một phần tư para. Hai khí gần như là một."
+# By hand: at 100 K the sums are 1 + 5e^-5.121 = 1.0299 and 3e^-1.707 + 7e^-10.242 = 0.5445, so para has 1.0299/(1.0299 + 1.6334)
+# = 38.7 percent. The text of the chapter has the heats 0.210 and 0.885 at 100 K, and 77.15 percent at 50 K.
+checks:
+  - in: {T: 10}
+    out: {para: 99.99996526, stays: 0, follows: 0.0001012284166, even: 1, odd: 1.158015703e-7, say: cold}
+  - in: {T: 50}
+    out: {para: 77.1526982, stays: 0.004691445181, follows: 2.066762349, even: 1.000178207, odd: 0.09872790755, say: apart}
+  - in: {T: 100}
+    out: {para: 38.66847864, stays: 0.20956991, follows: 0.884891294, even: 1.029850597, odd: 0.5444771047, say: apart}
+  - in: {T: 200}
+    out: {para: 25.96103464, stays: 0.7697825394, follows: 0.791322954, even: 1.388098934, odd: 1.319585426, say: warm}

@@ -39,13 +39,13 @@ chbFigure("fcm-wash-the-ore", (function () {
         else out.push('<rect x="' + t.f2(x(v.n) - 4.5) + '" y="' + t.f2(y(a.recovery) - 4.5) + '" width="9" height="9" ' + ink("fill", c[1]) + "/>");
       });
       out.push('<rect x="290" y="13" width="9" height="9" ' + ink("fill", RUST) + '/><circle cx="294.5" cy="37" r="5" ' + ink("fill", TEAL) + "/>");
-      words(306, 22, vi ? "thu hồi" : "recovery");
+      words(306, 22, vi ? "độ thu hồi" : "recovery");
       words(306, 41, vi ? "hàm lượng" : "grade");
       var full = 140, side = full * Math.sqrt(a.mass / 1000), part = side * a.grade, left = 290 + (full - side) / 2;
       out.push('<rect class="ref" x="290" y="' + (Y0 - full) + '" width="' + full + '" height="' + full + '"/>');
       out.push('<rect x="' + t.f2(left) + '" y="' + t.f2(Y0 - side) + '" width="' + t.f2(side) + '" height="' + t.f2(side - part) + '" fill="' + GREY + '"/>');
       out.push('<rect x="' + t.f2(left) + '" y="' + t.f2(Y0 - part) + '" width="' + t.f2(side) + '" height="' + t.f2(part) + '" fill="' + GREEN + '"/>');
-      words(360, Y0 + 17, vi ? "xanh: malachite, xám: đá" : "green: malachite, grey: stone", 'text-anchor="middle"');
+      words(360, Y0 + 17, vi ? "xanh lục: malachite, xám: đá" : "green: malachite, grey: stone", 'text-anchor="middle"');
       return out.join("");
     },
   };
