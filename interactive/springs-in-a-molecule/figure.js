@@ -1,6 +1,6 @@
 /* P4, chapter 9: N2O5 with its bonds as springs, to turn; the places of the atoms are those of figs/P4/_p4_09.py, from round lengths; see figure.yaml. */
 chbFigure("springs-in-a-molecule", (function () {
-  var S = chbSpace, W = 440, H = 270, C = [0, -0.2, 0];
+  var S = chbSpace, W = 440, H = 324, C = [0, -0.2, 0];
   var ATOMS = [["O", 0, 0.869, 0], ["N", -1.244, 0.03, 0], ["O", -1.097, -1.025, 0.552], ["O", -2.167, 0.561, -0.552], ["N", 1.244, 0.03, 0], ["O", 2.167, 0.561, 0.552], ["O", 1.097, -1.025, -0.552]];
   var BONDS = [[0, 1], [0, 4], [1, 2], [1, 3], [4, 5], [4, 6]], U = [1.244, -0.839, 0].map(function (a) { return a / Math.hypot(1.244, 0.839); });
 
@@ -20,8 +20,8 @@ chbFigure("springs-in-a-molecule", (function () {
       return { angle: a, say: a <= 25 ? "along" : a >= 65 ? "side" : "other" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 128, scale: 62 }, all = [], at;
-      o.scale *= fit(ATOMS.map(function (a) { return [a[1] - C[0], a[2] - C[1], a[3] - C[2], 16, 16]; }), o, [219, 219, 127, 120]);
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 150, scale: 57 }, all = [], at;
+      o.scale *= fit(ATOMS.map(function (a) { return [a[1] - C[0], a[2] - C[1], a[3] - C[2], 16, 16]; }), o, [219, 219, 149, 152]);
       at = ATOMS.map(function (a) { return S.place([a[1] - C[0], a[2] - C[1], a[3] - C[2]], o); });
       ATOMS.forEach(function (a, i) {
         var p = at[i], n = a[0] === "N";

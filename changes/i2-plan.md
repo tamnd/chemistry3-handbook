@@ -1,2 +1,0 @@
-- Added: The detailed plan of I2, "Coordination Chemistry": 13 chapters with their sections, 498 figures of which 36 move, worked numbers, tables of measured gaps, moments, distances, constants and exchange times with their sources, labs, problems and data, and a section that names what the volume leaves out for safety. Eleven chapters can start at once.
-- Changed: The entry of I2 in the roadmap has the chelate effect at one ionic strength (8.30, 17.61 and 53 kJ/mol). The home labs use no metal salt: they are paper, clay, food colour and labels.

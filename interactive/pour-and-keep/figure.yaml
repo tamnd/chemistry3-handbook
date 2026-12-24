@@ -1,0 +1,41 @@
+# S15, chapter 9. The same 24 dots in 100 to 400 mL, with a window of one size. The dots stay, and only the room grows. The still picture
+# is figs/S15/s15-09-pour-and-keep.py.
+inputs:
+  - key: volume
+    label: {en: "Volume of the solution", vi: "Thể tích dung dịch"}
+    unit: "mL"
+    min: 100
+    max: 400
+    step: 20
+    start: 100
+readout:
+  - key: dots
+    label: {en: "Dots in the glass", vi: "Số chấm trong cốc"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Dots for each 100 mL", vi: "Số chấm trong mỗi 100 mL"}
+    unit: ""
+    digits: 1
+  - key: seen
+    label: {en: "Dots in the window", vi: "Số chấm trong khung"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "There are {seen} dots in the window. Say first: how many will it be with 200 mL, and how many are then in the whole glass?"
+    vi: "Trong khung có {seen} chấm. Hãy đoán trước: với 200 mL thì còn mấy chấm trong khung, và cả cốc có mấy chấm?"
+  more:
+    en: "The window shows fewer dots, and the glass has {dots} as before. Water brings no dots, and it takes none away."
+    vi: "Trong khung còn ít chấm hơn, nhưng cả cốc vẫn có {dots} chấm. Nước không thêm chấm nào và cũng không lấy đi chấm nào."
+  end:
+    en: "Four times the volume, and a quarter of the dots in the window. In the glass there are still {dots}."
+    vi: "Thể tích gấp bốn thì trong khung còn một phần tư số chấm. Cả cốc vẫn có {dots} chấm."
+# By hand: 24 dots in 100 mL are 24 for each 100 mL; in 200 mL 12, in 400 mL 6. The window has a third of the area of 100 mL: 8, 4, 2.
+checks:
+  - in: {volume: 100}
+    out: {dots: 24, share: 24, seen: 8, say: start}
+  - in: {volume: 200}
+    out: {dots: 24, share: 12, seen: 4, say: more}
+  - in: {volume: 400}
+    out: {dots: 24, share: 6, seen: 2, say: end}

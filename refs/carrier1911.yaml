@@ -1,0 +1,15 @@
+key: carrier1911
+type: article
+authors: [Willis H. Carrier]
+title: "Rational Psychrometric Formulae: Their Relation to the Problems of Meteorology and of Air Conditioning"
+journal: Journal of the American Society of Mechanical Engineers
+volume: 33
+number: 11
+year: 1911
+pages: "1311"
+url: https://en.wikisource.org/wiki/Rational_Psychrometric_Formulae/Paper
+accessed: 2026-12-24
+open: true
+note: "Read in part, in the copy of Wikisource. It names lithographing among the industries for which humidity matters, explains the dew point, and has charts of moist air."
+uses:
+  T1/06: "The first charts of moist air for engineers, and the industries for which humidity matters."

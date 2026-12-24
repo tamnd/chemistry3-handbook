@@ -18,7 +18,7 @@ From a potassium ion in a mineral to a gas in the sky. The arrows show the way a
 A story needs a check on its size. The Earth is 4.54 billion years old. That is $4.54/1.25 = 3.63$ half-lives, so $2^{-3.63} = 0.081$ of the first potassium-40 is left, and 0.919 has decayed. Of these 10.7 percent became argon, or 0.098 of the first amount. So one tenth of all potassium-40 of the young Earth is argon now.
 
 The air has $6.6 \times 10^{16}$ kg of argon. Both nuclei have nearly the same mass, so the first potassium-40 had at least
-$$ \frac{6.6 \times 10^{16}}{0.098} = \qty{6.7e17}{kg}, $$
+$$ \frac{\qty{6.6e16}{}}{\qty{0.098}{}} = \qty{6.7e17}{kg}, $$
 and $0.081 \times 6.7 \times 10^{17} = \qty{5.4e16}{kg}$ of it is left. Today potassium-40 is only 0.0117 percent of all potassium [@iaealivechart2026]. So the Earth must hold $5.4 \times 10^{16}/0.000117 = \qty{4.6e20}{kg}$ of potassium. Divide by the mass of the Earth, $5.97 \times 10^{24}$ kg, and you get 0.008 percent. Is this easy to believe? A common mineral, potassium feldspar $\ce{KAlSi3O8}$, has 14 percent of its mass in potassium. So a little of it in much rock is enough.
 :::
 

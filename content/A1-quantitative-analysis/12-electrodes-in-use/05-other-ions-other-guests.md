@@ -62,7 +62,7 @@ A laboratory has 50.0 mL of tap water and 50.0 mL of the salt mixture in a beake
 *The ratio.* Fluoride is a minus ion, so more of it makes the voltage fall. It fell by 39.5 mV. That is a factor of $10^{39.5/58.0} = 4.80$ in the concentration.
 
 *The balance.* Before, the 100 mL held the concentration $c$. After, 101 mL hold $100\,c$ and $1.00 \times 0.0100$, in mmol. So
-$$ \frac{100\,c + 0.0100}{101} = 4.80\,c, \qquad c = \frac{0.0100}{4.80 \times 101 - 100} = 2.60 \times 10^{-5}\ \mathrm{mol/L}. $$
+$$ \frac{100\,c + \qty{0.0100}{}}{101} = \qty{4.80}{}\,c, \qquad c = \frac{\qty{0.0100}{}}{\qty{4.80}{} \times 101 - 100} = \qty{2.60}{} \times 10^{-5}\ \mathrm{mol/L}. $$
 
 *Back to the tap.* The water was thinned to a half. So the tap water has $5.20 \times 10^{-5}$ mol/L, which is 0.99 mg of fluoride in a litre.
 :::
@@ -71,7 +71,7 @@ $$ \frac{100\,c + 0.0100}{101} = 4.80\,c, \qquad c = \frac{0.0100}{4.80 \times 1
 The voltage before and after the addition of the example, on the line of this electrode. You do not need to know where the line stands. You need its slope, and how far you went.
 :::
 
-Look at what you did not need. The zero of the line dropped out, and with it the plug, the crowd and the soap, as long as they are the same before and after. You needed the slope, the volumes and one good standard. The addition must be large enough, or the two voltages lie too close. A factor between two and ten is a good aim. Chapter 10 has the same idea with a straight line.
+Look at what you did not need. The zero of the line dropped out, and with it the plug, the crowd and the soap, as long as they are the same before and after. You needed the slope, the volumes and one good standard. The addition must be large enough, or the two voltages lie too close. A factor between two and ten is a good aim. Chapter 11 has the same idea with a straight line.
 
 ## Volts for a titration {#sec:elc-silver-volts}
 

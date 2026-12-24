@@ -1,0 +1,33 @@
+code: I2
+title: Hoá học phức chất
+description: >-
+  Một muối vàng của cobalt cho ngay cả ba ion chloride khi tan trong nước. Một muối tía thiếu một ammonia thì chỉ cho hai. Ion thứ ba ở đâu? Năm 1893, một người 26 tuổi nói rằng kim loại giữ sáu láng giềng quanh mình, và phần còn lại của muối đứng ở ngoài. Tập này đi theo ý ấy. Bạn đếm số dạng bằng mô hình giấy, đọc từ một màu ra khe giữa hai tầng electron, dùng nam châm để tìm xem các electron ngồi thế nào, và tính xem ai có thể lấy kim loại khỏi tay ai. Cuối cùng bạn nhìn một lọ mực, một viên đá hay một thứ thuốc và hỏi bốn câu theo cùng một thứ tự: có bao nhiêu láng giềng, khe rộng bao nhiêu, các electron ngồi thế nào, và ai có thể lấy kim loại đi?
+slug: coordination-chemistry
+level: undergraduate
+year: 3
+budget: 440                      # bản kế hoạch đếm được 646; Chương 4 và Chương 10 đếm trước (docs/plan/volumes/I2.md, Section 2.3)
+prerequisites: [I1, F7]
+math3: []
+phys3: []
+cas: [78]
+units: SI
+lean_lib: I2
+status: draft                    # khung của tập; các chương đến lần lượt
+chapters:
+  - 01-werner-against-jorgensen
+  - 02-ligands-and-names
+  - 03-isomers
+  - 04-the-crystal-field
+  - 05-colour
+  - 06-high-spin-and-low-spin
+  - 07-the-energy-colour-leaves
+  - 08-from-charges-to-orbitals
+  - 09-hard-and-soft
+  - 10-stability-constants
+  - 11-the-chelate-effect
+  - 12-ligands-that-come-and-go
+  - 13-complexes-at-work
+source: content/I2-coordination-chemistry/volume.yaml
+source_hash: c488a0be
+translator: agent:vi-2026-12
+reviewed_by: ""

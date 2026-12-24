@@ -21,7 +21,7 @@ readout:
     unit: ""
     digits: 0
   - key: broken
-    label: {en: "Broken up", vi: "Đã phân huỷ"}
+    label: {en: "Broken up", vi: "Đã tan rã"}
     unit: ""
     digits: 0
 say:
