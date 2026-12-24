@@ -1,1 +1,1 @@
-- Fixed: In nine moving figures of A2, E1 and O1 a label left the picture at the end of a slider. All labels now stay inside.
+- Fixed: In thirteen moving figures of A2, E1, O1, F2, F7, P4 and T1 a label left the picture at the end of a slider. All labels now stay inside.
