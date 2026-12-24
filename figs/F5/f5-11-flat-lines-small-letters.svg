@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-11-flat-lines-small-letters from figs/F5/f5-11-hydrogens.py, function small; fig:gph-small-letters -->
-<metadata id="m3-figure">{"name": "f5-11-flat-lines-small-letters", "source": "figs/F5/f5-11-hydrogens.py", "function": "small", "labels": ["fig:gph-small-letters"], "sha256": "7c4120bb80e2cf7ac7e3cdf13dbf35bb4a72535c156570f7d1859f511c5e9ea0", "kind": "drawing", "alt": "Two rings with six carbons. Left, the line C1CCCCC1 with large letters: each carbon has two bonds in the ring and gets two hydrogens, C6H12. Right, the line c1ccccc1 with small letters: a circle in the ring stands for the third bond of each carbon, and each gets one hydrogen, C6H6."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-flat-lines-small-letters", "source": "figs/F5/f5-11-hydrogens.py", "function": "small", "labels": ["fig:gph-small-letters"], "sha256": "6d297d8f1267d5df0183d9877300eeb972ba371b3b36f2ab40fcafd52d80b0a6", "kind": "drawing", "alt": "Two rings with six carbons. Left, the line C1CCCCC1 with large letters: each carbon has two bonds in the ring and gets two hydrogens, C6H12. Right, the line c1ccccc1 with small letters: a circle in the ring stands for the third bond of each carbon, and each gets one hydrogen, C6H6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

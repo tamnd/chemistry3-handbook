@@ -1,0 +1,14 @@
+key: clarke1897
+type: book
+authors: [Frank Wigglesworth Clarke]
+title: "A Recalculation of the Atomic Weights"
+edition: New edition
+publisher: Smithsonian Institution
+place: Washington
+year: 1897
+url: https://archive.org/details/recalculationofa00clarrich
+accessed: 2026-12-23
+open: true
+note: "Read in part. The chapter on magnesium prints the ten pairs of Burton and Vorce again, with the percent of magnesium in the oxide, and says that the oxide may have held gas."
+uses:
+  S15/05: "The same ten pairs of masses, and the remark on gas in the oxide."

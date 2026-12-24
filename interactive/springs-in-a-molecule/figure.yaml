@@ -21,13 +21,13 @@ readout:
 say:
   side:
     en: "You see the red bond from the side. The energy can be in any of the springs. The molecule opens only when enough of it is in the red one."
-    vi: "Bạn nhìn liên kết màu đỏ từ bên cạnh. Năng lượng có thể ở bất kỳ lò xo nào. Phân tử chỉ mở ra khi đủ năng lượng nằm ở lò xo màu đỏ."
+    vi: "Bạn nhìn liên kết màu đỏ từ bên cạnh. Năng lượng có thể ở bất kì lò xo nào. Phân tử chỉ mở ra khi lò xo màu đỏ có đủ năng lượng."
   along:
     en: "You look along the red bond. The two parts of the molecule stand one behind the other. When it opens, they fly along your line of view."
     vi: "Bạn nhìn dọc theo liên kết màu đỏ. Hai phần của phân tử đứng trước sau nhau. Khi nó mở ra, chúng bay dọc theo hướng nhìn của bạn."
   other:
     en: "Count the springs: six bonds are drawn. The angles bend too, so the molecule has more ways to swing than bonds."
-    vi: "Hãy đếm lò xo: hình vẽ có sáu liên kết. Các góc cũng gập được, nên phân tử có nhiều kiểu dao động hơn số liên kết."
+    vi: "Hãy đếm lò xo: hình vẽ có sáu liên kết. Các góc cũng uốn được, nên phân tử có nhiều kiểu dao động hơn số liên kết."
 checks:
   - in: {turn: 25, tilt: 10}
     out: {angle: 63.7588125822, say: other}

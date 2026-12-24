@@ -46,7 +46,7 @@ Safety glasses are in every kit from middle school on. The first lab of each vol
 | A1 | Vitamin C in juice by titration with iodine drops | A concentration with an uncertainty that the reader can defend |
 | F3 | Weigh the same coin forty times | What a standard deviation looks like |
 | A3 | A phone colorimeter for food colours | Beer's law, and the place where it bends |
-| M1 | A slime of glue and a gel of alginate | What crosslinks do to a liquid |
+| M1 | Pieces of shop plastic in tap water and in salt water | Plastic is not one substance, and a density lies between two limits |
 
 The numbers in the last column are goals for the test readers, and the text prints what they got.
 

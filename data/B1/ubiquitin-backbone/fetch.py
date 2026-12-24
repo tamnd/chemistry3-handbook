@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The backbone of ubiquitin, from the entry 1UBQ of the Protein Data Bank: the places of its atoms, the two angles of each residue, and the numbers of Volume B1, Chapter 4.
+"""The backbone of ubiquitin, from the entry 1UBQ of the Protein Data Bank: the places of its atoms, the two angles of each residue, and the numbers of Volume B1, Chapters 4
+and 5.
 
 usage:
   python3 -I fetch.py --check   check the numbers only, without the network
@@ -17,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 URLS = {"1UBQ.pdb": "https://files.rcsb.org/download/1UBQ.pdb"}
 KEPT = ("N", "CA", "C", "O", "CB")
 SEQUENCE = "MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG"
+OILY = "AVLIMFWP"
 POSITIVE = [10, 35, 46, 47, 60, 64, 75]
 faults = []
 
@@ -79,6 +81,17 @@ def check():
     bonds = [math.dist(at[n, "O"], at[n + 4, "N"]) for n in range(23, 31)]
     say("O to N of the fourth one after it, shortest", min(bonds), 2.87, 0.01)
     say("O to N of the fourth one after it, longest", max(bonds), 3.09, 0.01)
+    middle(at)
+
+
+def middle(at):
+    """The seventeen side chains next to the middle of the molecule (Chapter 5)."""
+    near = sorted(read("residues.csv"), key=lambda r: float(r["to_middle_A"]))[:17]
+    letters = [SEQUENCE[int(r["residue"]) - 1] for r in near]
+    say("oily ones of the 17 in the middle", sum(k in OILY for k in letters), 15, 1)
+    say("oily ones of all 76", sum(k in OILY for k in SEQUENCE), 28, 1)
+    side = {(int(r["residue"]), r["atom"]): tuple(float(r[k]) for k in ("x_A", "y_A", "z_A")) for r in read("side-chains.csv")}
+    say("Lys 27 to Asp 52", math.dist(side[27, "NZ"], side[52, "OD2"]), 2.9, 0.1)
 
 
 def compare(out):
@@ -88,11 +101,32 @@ def compare(out):
             if line.startswith("ATOM") and line[12:16].strip() in KEPT:
                 atoms[line[22:26].strip(), line[12:16].strip()] = (line[17:20].title(), *(line[k:k + 8].strip() for k in (30, 38, 46)))
     rows = read("backbone.csv")
+    entry(out)
     if len(rows) != len(atoms):
         fault(f"{len(rows)} rows and {len(atoms)} atoms in the entry")
     for r in rows:
         if atoms[r["residue"], r["atom"]] != (r["name"], r["x_A"], r["y_A"], r["z_A"]):
             fault(f"residue {r['residue']} {r['atom']}: not the numbers of the entry")
+
+
+def entry(out):
+    """The other two tables against the entry: the side chains as they are, the distances and the mean B computed again."""
+    atoms = []
+    with open(os.path.join(out, "1UBQ.pdb"), encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("ATOM"):
+                atoms.append((line[22:26].strip(), line[12:16].strip(), *(line[k:k + 8].strip() for k in (30, 38, 46)), float(line[60:66])))
+    places = {a[:2]: a[2:5] for a in atoms}
+    for r in read("side-chains.csv"):
+        if places[r["residue"], r["atom"]] != (r["x_A"], r["y_A"], r["z_A"]):
+            fault(f"residue {r['residue']} {r['atom']}: not the numbers of the entry")
+    centre = [mean(float(a[k]) for a in atoms) for k in (2, 3, 4)]
+    for r in read("residues.csv"):
+        own = [a for a in atoms if a[0] == r["residue"]]
+        side = [a for a in own if a[1] not in ("N", "CA", "C", "O", "OXT")] or [a for a in own if a[1] == "CA"]
+        far = math.dist([mean(float(a[k]) for a in side) for k in (2, 3, 4)], centre)
+        if abs(far - float(r["to_middle_A"])) > 0.0501 or abs(mean(a[5] for a in own) - float(r["mean_B_A2"])) > 0.0501:
+            fault(f"residue {r['residue']}: {far:.2f}")
 
 
 def fetch(out):

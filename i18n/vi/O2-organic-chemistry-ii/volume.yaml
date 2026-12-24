@@ -1,0 +1,35 @@
+code: O2
+title: Hoá học hữu cơ II
+description: >-
+  Một thanh quế, một quả vani và một lát dưa chuột có ba mùi khác nhau, vậy mà trong cả ba phân tử, cùng hai nguyên tử làm công việc ấy: C=O. Tập này cho thấy nhóm ấy chỉ làm bốn việc. Một bạn phản ứng cộng vào nó, một nhóm rời đi, một proton rời nguyên tử carbon ở bên cạnh, và enolate còn lại đi tấn công. Với bốn động tác này, bạn theo dõi một phân tử bắt ánh sáng trong mắt bạn, một tế bào dựng một phân tử đường từ hai nửa, và vòng benzene giữ sự điềm tĩnh của riêng mình. Bạn đọc được vòng của glucose, và bạn thấy aspirin và penicillin dùng cùng một mẹo. Ở cuối tập, bạn vẽ hai tá phản ứng lên một tờ giấy lớn theo trí nhớ, và lập kế hoạch ngược cho một phân tử nhỏ trên giấy.
+slug: organic-chemistry-ii
+level: undergraduate
+year: 2
+budget: 500                      # the plan counts 740; Chapters 1 and 2 are built and counted first (docs/plan/volumes/O2.md, Section 2.3)
+prerequisites: [O1, P2]
+math3: []
+phys3: []
+cas: [21, 25]
+units: SI
+lean_lib: O2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-one-group-four-moves
+  - 02-addition
+  - 03-nitrogen-meets-carbonyl
+  - 04-carbon-and-hydride
+  - 05-acyl-substitution
+  - 06-the-alpha-carbon
+  - 07-aldol-and-claisen
+  - 08-conjugate-addition
+  - 09-benzene
+  - 10-substitution-on-the-ring
+  - 11-other-ways-to-change-a-ring
+  - 12-amines
+  - 13-sugars
+  - 14-peptides-and-acyl-transfer
+  - 15-the-second-map
+source: content/O2-organic-chemistry-ii/volume.yaml
+source_hash: dfdd0bd2
+translator: agent:vi-2026-12
+reviewed_by: ""

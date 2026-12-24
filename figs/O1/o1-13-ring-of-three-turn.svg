@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-13-ring-of-three-turn from figs/O1/o1-13-ring-of-three-turn.py, function ring_of_three_turn; fig:oxy-ring-turn -->
-<metadata id="m3-figure">{"name": "o1-13-ring-of-three-turn", "source": "figs/O1/o1-13-ring-of-three-turn.py", "function": "ring_of_three_turn", "labels": ["fig:oxy-ring-turn"], "sha256": "79b10e39d99453a784026d07529d3ea3aad6c9ec5480c5d8d3e1065f65ee21fb", "kind": "molecule-3d", "alt": "Two molecules as balls and sticks to one scale. Left: oxirane, a ring of three, with bent bonds that bulge out of the triangle and angles near 60 degrees. Right: oxolane, a ring of five with straight bonds and angles from 102 to 108 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-ring-of-three-turn", "source": "figs/O1/o1-13-ring-of-three-turn.py", "function": "ring_of_three_turn", "labels": ["fig:oxy-ring-turn"], "sha256": "fc187eff0355ed7e1c177870b7b8c2447aa42e8b1395e151ac069bf18cc82fa2", "kind": "molecule-3d", "alt": "Two molecules as balls and sticks to one scale. Left: oxirane, a ring of three, with bent bonds that bulge out of the triangle and angles near 60 degrees. Right: oxolane, a ring of five with straight bonds and angles from 102 to 108 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
