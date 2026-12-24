@@ -503,7 +503,7 @@
     vi: trung gian tứ diện
   forms:
     en: [tetrahedral intermediates]
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/01-in-first-then-out
   prerequisites: [acyl-group, reaction-intermediate]
 - id: acyl-substitution
   term:
@@ -511,13 +511,13 @@
     vi: phản ứng thế acyl
   forms:
     en: [acyl substitutions]
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/01-in-first-then-out
   prerequisites: [tetrahedral-intermediate]
 - id: ester-hydrolysis
   term:
     en: hydrolysis of an ester
     vi: thuỷ phân ester
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/03-years-and-centuries
   prerequisites: [acyl-substitution]
 - id: alpha-carbon
   term:

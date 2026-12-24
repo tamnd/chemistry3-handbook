@@ -10,3 +10,5 @@ pages: "64-77"
 doi: 10.1039/c6rp00126b
 open: false
 note: "Students rarely drew reversed arrows. A new kind of error was to pick up electrons at one atom and to set them down at another, and scores were lower when atoms were not written. Only the abstract was read."
+uses:
+  O2/05: "Errors with curved arrows in the exams of students."

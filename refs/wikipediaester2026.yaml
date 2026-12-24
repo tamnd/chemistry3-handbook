@@ -6,6 +6,7 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Ester
 accessed: 2026-12-24
 open: true
-note: "The general article on esters, with their usual shape (the Z form)."
+note: "The general article on esters, with their usual shape (the Z form). It says that fats are esters of glycerol, and a list says which ester smells of which fruit. The papers that the page cites were not opened."
 uses:
   O2/01: "The usual shape of an ester."
+  O2/05: "The esters in the smell of pears and pineapples."
