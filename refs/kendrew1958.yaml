@@ -1,0 +1,12 @@
+key: kendrew1958
+type: article
+authors: ["J. C. Kendrew", "G. Bodo", "H. M. Dintzis", "R. G. Parrish", "H. Wyckoff", "D. C. Phillips"]
+title: "A Three-Dimensional Model of the Myoglobin Molecule Obtained by X-Ray Analysis"
+journal: "Nature"
+volume: "181"
+year: 1958
+pages: "662-666"
+doi: 10.1038/181662a0
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/06: "The first picture of a folded protein."

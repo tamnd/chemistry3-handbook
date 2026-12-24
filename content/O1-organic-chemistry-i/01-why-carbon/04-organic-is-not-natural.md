@@ -66,7 +66,7 @@ Four substances from plants and animals, and four that people make. The place sh
 
 If origin decided, all the leaves would be on the left and all the flasks on the right. They are not. Ants make methanoic acid, and it burns the skin. The hot substance of the chilli has the same signal word as vinyl chloride. Sugar carries no signal word, and the sweetener sucralose carries none. The word on the bottle comes from what the molecule does in a body.
 
-The amount matters as much. There is citric acid in every lemon, and lemons are good for you. A spoonful of the pure white powder in your eye would be another story. What the figure cannot tell you is therefore how much of a thing is too much. For that you need the dose, and you need the reading on the label of the product in your hand. The volume on poisons, B7, treats it with care.
+The amount matters as much. There is citric acid in every lemon, and lemons are good for you. A spoonful of the pure white powder in your eye would be another story. What the figure cannot tell you is therefore how much of a thing is too much. For that you need the dose, and you need the reading on the label of the product in your hand. The volume on poisons, B11, treats it with care.
 
 So when a package says "without chemicals", what is left? No water, no sugar, no starch and no salt. The package would have to be empty, and then the air in it would be the next problem.
 

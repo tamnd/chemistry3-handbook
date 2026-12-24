@@ -3,7 +3,7 @@
 # The still picture is figs/O1/o1-04-break-this-make-that.py.
 inputs:
   - key: step
-    label: {en: "Moment: 1 the arrows, 2 the old line goes, 3 the new line comes, 4 the charges", vi: "Thời điểm: 1 hai mũi tên, 2 xoá liên kết cũ, 3 vẽ liên kết mới, 4 ghi điện tích"}
+    label: {en: "Moment: 1 the arrows, 2 the old line goes, 3 the new line comes, 4 the charges", vi: "Thời điểm: 1 hai mũi tên, 2 xoá vạch cũ, 3 vẽ vạch mới, 4 ghi điện tích"}
     unit: ""
     min: 1
     max: 4
@@ -11,11 +11,11 @@ inputs:
     start: 4
 readout:
   - key: atc
-    label: {en: "Lines at carbon", vi: "Số liên kết của carbon"}
+    label: {en: "Lines at carbon", vi: "Số vạch ở carbon"}
     unit: ""
     digits: 0
   - key: atn
-    label: {en: "Lines at nitrogen", vi: "Số liên kết của nitrogen"}
+    label: {en: "Lines at nitrogen", vi: "Số vạch ở nitơ"}
     unit: ""
     digits: 0
   - key: all
@@ -28,10 +28,10 @@ say:
     vi: "Hình dưới là bản chép lại, không có mũi tên. Hãy nói to cả hai mệnh lệnh trước khi đi tiếp: cặp electron nào đi, và đi đến đâu?"
   s2:
     en: "Arrow 2 is done. The line between C and Cl is rubbed out, and its pair is now two dots at Cl."
-    vi: "Mũi tên 2 đã xong. Gạch nối giữa C và Cl đã được xoá, và cặp electron của nó giờ là hai chấm ở Cl."
+    vi: "Mũi tên 2 đã xong. Vạch giữa C và Cl đã được xoá, và cặp electron của nó giờ là hai chấm ở Cl."
   s3:
     en: "Arrow 1 is done. The two dots of N are now a line from N to C. Only your pencil works in this order. In the flask both changes are one step."
-    vi: "Mũi tên 1 đã xong. Hai chấm của N giờ là một gạch nối từ N đến C. Chỉ cây bút của bạn làm theo thứ tự này. Trong bình, cả hai thay đổi là một bước."
+    vi: "Mũi tên 1 đã xong. Hai chấm của N giờ là một vạch từ N đến C. Chỉ cây bút của bạn làm theo thứ tự này. Trong bình, cả hai thay đổi là một giai đoạn."
   s4:
     en: "N gave a pair and shares it now, so its charge is +1. Cl shared a pair and has it for itself now, so its charge is −1. Go back to moment 1 and do it with your own pencil."
     vi: "N đã cho một cặp electron và giờ dùng chung cặp đó, nên có điện tích +1. Cl từng dùng chung một cặp và giờ giữ riêng cặp đó, nên có điện tích −1. Hãy quay lại thời điểm 1 và tự làm bằng bút của bạn."

@@ -20,7 +20,7 @@ readout:
 say:
   over:
     en: "More than the promise. Something besides chalk lies on the scale. Wait, and weigh again."
-    vi: "Nhiều hơn lượng tính được. Trên cân có thứ khác ngoài đá phấn. Hãy chờ rồi cân lại."
+    vi: "Nhiều hơn lời hứa. Trên cân có thứ khác ngoài đá phấn. Hãy chờ rồi cân lại."
   hidden:
     en: "Now the yield is under 100 percent, and it looks good. But at the last weighing the mass was larger. Wait, and weigh again."
     vi: "Bây giờ hiệu suất dưới 100 phần trăm và trông có vẻ ổn. Nhưng ở lần cân trước khối lượng còn lớn hơn. Hãy chờ rồi cân lại."

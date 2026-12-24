@@ -1,0 +1,53 @@
+# P6, chapter 4. The points (jx, jy, jz) with whole numbers from 1 on that lie no farther than r from the corner, and the volume
+# of the eighth of a ball. The reader turns the points and moves r. The still picture is figs/P6/p6-04-points-in-a-ball.py.
+uses: space
+inputs:
+  - key: r
+    label: {en: "Radius of the ball", vi: "Bán kính của quả cầu"}
+    min: 2
+    max: 12
+    step: 1
+    start: 6
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: -126
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 24
+readout:
+  - key: points
+    label: {en: "Points counted", vi: "Số điểm đếm được"}
+    unit: ""
+    digits: 0
+  - key: volume
+    label: {en: "Volume of the eighth of the ball", vi: "Thể tích của một phần tám quả cầu"}
+    unit: ""
+    digits: 1
+  - key: share
+    label: {en: "Points for each 100 of volume", vi: "Số điểm cho mỗi 100 đơn vị thể tích"}
+    unit: ""
+    digits: 0
+say:
+  few:
+    en: "You can count these points by eye. The volume is far too large a guess."
+    vi: "Bạn có thể đếm các điểm này bằng mắt. Thể tích là một ước lượng lớn hơn nhiều so với số điểm."
+  middle:
+    en: "The points fill more of the ball. The volume is still too large, because the layer next to the three walls is empty."
+    vi: "Các điểm lấp quả cầu nhiều hơn. Thể tích vẫn quá lớn, vì lớp sát ba mặt phẳng không có điểm nào."
+  many:
+    en: "Hundreds of points now. The empty layer is a smaller part of the ball, so the volume comes closer to the count."
+    vi: "Bây giờ có hàng trăm điểm. Lớp trống là phần nhỏ hơn của quả cầu, nên thể tích gần với số điểm hơn."
+# By hand: for r = 3 the points are 111, 112 in three orders and 122 in three orders, so 7, and pi/6 x 27 = 14.137.
+checks:
+  - in: {r: 3, turn: -126, tilt: 24}
+    out: {points: 7, volume: 14.137166941154067, share: 49.51487118414522, say: few}
+  - in: {r: 6, turn: -126, tilt: 24}
+    out: {points: 78, volume: 113.09733552923254, share: 68.96714200648799, say: middle}
+  - in: {r: 10, turn: 0, tilt: 90}
+    out: {points: 410, volume: 523.5987755982989, share: 78.30423200121251, say: many}
