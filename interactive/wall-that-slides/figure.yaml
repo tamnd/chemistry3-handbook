@@ -1,0 +1,49 @@
+# P6, chapter 1. A tube with a wall that slides without friction. The number of ways for each place x of the wall goes as x to the power
+# of the atoms on the left, times 1 - x to the power of the atoms on the right. The hill is compared with its top. The atoms are drawn
+# at fixed places and only up to 40 of them. The still picture is figs/P6/p6-01-wall-that-slides.py.
+inputs:
+  - key: size
+    label: {en: "Atoms together: 1 is 40, 2 is 400, 3 is 4000", vi: "Tổng số nguyên tử: 1 là 40, 2 là 400, 3 là 4000"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: part
+    label: {en: "Part of the atoms on the left", vi: "Phần nguyên tử ở bên trái"}
+    unit: "%"
+    min: 10
+    max: 90
+    step: 5
+    start: 75
+readout:
+  - key: left
+    label: {en: "Atoms on the left", vi: "Nguyên tử bên trái"}
+    digits: 0
+  - key: right
+    label: {en: "Atoms on the right", vi: "Nguyên tử bên phải"}
+    digits: 0
+  - key: best
+    label: {en: "Best place of the wall", vi: "Vị trí tốt nhất của vách"}
+    digits: 2
+  - key: spread
+    label: {en: "Spread of the wall", vi: "Độ lệch của vách"}
+    digits: 3
+say:
+  few:
+    en: "With 40 atoms the hill is wide. The wall wanders by several parts in a hundred of the tube."
+    vi: "Với 40 nguyên tử, ngọn đồi rộng. Vách trôi qua lại vài phần trăm chiều dài ống."
+  some:
+    en: "With 400 atoms the hill is about three times as narrow. Its top is at the same place."
+    vi: "Với 400 nguyên tử, ngọn đồi hẹp hơn khoảng ba lần. Đỉnh vẫn ở chỗ cũ."
+  many:
+    en: "With 4000 atoms the hill is ten times as narrow as with 40. Each part of the tube has the same number of atoms for each centimetre."
+    vi: "Với 4000 nguyên tử, ngọn đồi hẹp hơn mười lần so với 40 nguyên tử. Hai phần ống có cùng số nguyên tử trên mỗi xentimét."
+checks:
+  - in: {size: 1, part: 75}
+    out: {left: 30, right: 10, best: 0.75, spread: 0.06704921094455712, say: few}
+  - in: {size: 2, part: 75}
+    out: {left: 300, right: 100, best: 0.75, spread: 0.021605551599995793, say: some}
+  - in: {size: 3, part: 75}
+    out: {left: 3000, right: 1000, best: 0.75, spread: 0.006845105673785734, say: many}
+  - in: {size: 1, part: 50}
+    out: {left: 20, right: 20, best: 0.5, spread: 0.07624928516630233, say: few}

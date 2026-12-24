@@ -95,7 +95,7 @@ Sack A also brings 5 kg of nitrogen and some potassium, which B does not. For a 
 
 ::: solution exr:pho-from-the-colour
 At 0 °C $K = 0.88/0.12^2 = 61$. At 60 °C $K = 0.30/0.70^2 = 0.61$. Then
-$$ \Delta H^\circ = -R\,\frac{\ln(K_1/K_2)}{1/T_1 - 1/T_2} = -\frac{8.314 \times \ln(61.1/0.612)}{1/273.15 - 1/333.15} = \qty{-58}{kJ/mol}. $$
+$$ \Delta H^\circ = -R\,\frac{\ln(K_1/K_2)}{1/T_1 - 1/T_2} = -\frac{\qty{8.314}{} \times \ln(\qty{61.1}{}/\qty{0.612}{})}{1/\qty{273.15}{} - 1/\qty{333.15}{}} = \qty{-58}{kJ/mol}. $$
 The table has −57.2. The small difference comes from the rounded shares. This is how one measures a weak bond with nothing but a colour and a thermometer.
 :::
 
