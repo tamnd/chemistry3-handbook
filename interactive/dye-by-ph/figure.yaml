@@ -1,0 +1,40 @@
+# O2, chapter 11. Methyl orange at a pH that the reader sets: the share with the proton, the two hills and the colour. Only this dye. pKa 3.47; the hills
+# stand at 510 nm (with the proton) and 458 nm (without). Their width and height are drawn for the eye. The still picture is figs/O2/o2-11-dye-by-ph.py.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 7
+    step: 0.1
+    start: 3.5
+readout:
+  - key: with
+    label: {en: "With the proton", vi: "Có proton"}
+    unit: "%"
+    digits: 0
+  - key: without
+    label: {en: "Without the proton", vi: "Không có proton"}
+    unit: "%"
+    digits: 0
+say:
+  red:
+    en: "Most molecules have the proton, and the solution is red."
+    vi: "Phần lớn phân tử có proton, và dung dịch có màu đỏ."
+  orange:
+    en: "Between pH 3.1 and 4.4 both forms are there, and the solution is orange."
+    vi: "Trong khoảng pH từ 3,1 đến 4,4 có cả hai dạng, và dung dịch có màu da cam."
+  yellow:
+    en: "Most molecules have no proton, and the solution is yellow."
+    vi: "Phần lớn phân tử không có proton, và dung dịch có màu vàng."
+# By hand: the share with the proton is 1/(1 + 10^(pH - 3.47)).
+checks:
+  - in: {ph: 0}
+    out: {with: 99.96612706203317, without: 0.03387293796683891, say: red}
+  - in: {ph: 2.5}
+    out: {with: 90.32184042951808, without: 9.678159570481913, say: red}
+  - in: {ph: 3.5}
+    out: {with: 48.27374755676238, without: 51.726252443237605, say: orange}
+  - in: {ph: 4.5}
+    out: {with: 8.535924209948732, without: 91.46407579005127, say: yellow}
+  - in: {ph: 7}
+    out: {with: 0.029503385200401737, without: 99.9704966147996, say: yellow}

@@ -1,0 +1,11 @@
+key: cod2203000
+type: web
+title: "Crystallography Open Database, entry 2203000: a silver(I) salt with butane-1,4-diamine"
+publisher: Crystallography Open Database
+year: 2003
+url: https://www.crystallography.net/cod/2203000.html
+accessed: 2026-12-24
+open: true
+note: "P 21/n, 293 K. It takes the places of the atoms from H.-L. Zhu and others, Acta Crystallographica E 59, 2003, pages m1048 to m1049, doi:10.1107/S1600536803023298."
+uses:
+  I2/02: "A long diamine that holds two metal ions, one with each end."

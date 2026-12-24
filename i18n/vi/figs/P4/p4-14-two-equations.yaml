@@ -1,0 +1,7 @@
+"X makes X from A": "X làm ra X từ A"
+"Y makes Y from X": "Y làm ra Y từ X"
+"fuel": "nhiên liệu"
+"grazes on A": "gặm A"
+"hunts X": "săn X"
+"goes away": "đi mất"
+"Four balls in a row: A, X, Y and P, with arrows from one to the next. A bent arrow over X leads back to X and says that X makes more X from A. A bent arrow over Y leads back to Y and says that Y makes more Y from X. The last arrow, from Y to P, is plain.": "Bốn quả bóng xếp thành hàng: A, X, Y và P, với các mũi tên từ quả này sang quả kế tiếp. Một mũi tên cong phía trên X quay về X và cho biết X làm ra thêm X từ A. Một mũi tên cong phía trên Y quay về Y và cho biết Y làm ra thêm Y từ X. Mũi tên cuối, từ Y đến P, là mũi tên thường."

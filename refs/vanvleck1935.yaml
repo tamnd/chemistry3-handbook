@@ -1,0 +1,14 @@
+key: vanvleck1935
+type: article
+authors: [J. H. Van Vleck]
+title: "Valence Strength and the Magnetism of Complex Salts"
+journal: The Journal of Chemical Physics
+volume: 3
+pages: 807-813
+year: 1935
+doi: 10.1063/1.1749596
+accessed: 2026-12-24
+open: false
+note: "Only the abstract was read, by way of Crossref. It sets three explanations of the weak magnetism of ferrocyanides and ferricyanides side by side: directed bonds after Pauling, the crystalline potential, and the molecular orbitals of Mulliken."
+uses:
+  I2/08: "Three explanations of one magnetic fact, side by side, in the year 1935."

@@ -12,7 +12,7 @@ chbFigure("readiness-slider", (function () {
     { left: CH3, right: "SCH\u2083", ink: "#7A6A1E", rank: [2, 1.5, 1], say: "c-s" },
     { left: CH3, right: "Cl", ink: "#2F7D4C", rank: [2, 0.5, 3], say: "c-cl" },
     { left: CH3, right: "O\u207b", ink: RED, rank: [2, 3, 0.5], say: "c-ion" }];
-  var BARS = [["crowd", "chen chúc", "#6B7280"], ["push", "đẩy", "#1D4ED8"], ["pull", "hút", "#B45309"]];
+  var BARS = [["crowd", "chật", "#6B7280"], ["push", "đẩy", "#1D4ED8"], ["pull", "kéo", "#B45309"]];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
 
