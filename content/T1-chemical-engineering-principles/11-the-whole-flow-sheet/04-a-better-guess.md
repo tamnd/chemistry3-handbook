@@ -106,7 +106,7 @@ So did the jump fail? Before it, 198 mol were missing. After it, 20 mol are too 
 
 Two things can go wrong, and it is good to know them before you meet them.
 
-- *The jump lands at nonsense.* If the slope is near 1, the jump is very long, and it can end below zero. No pipe carries less than nothing. Early users of the method met this in their programs, and they set limits for the jump [@barchers1975]. When it happens to you, go two more plain rounds and try again.
+- *The jump lands at nonsense.* If the slope is near 1, the jump is long, and it can end below zero. No pipe carries less than nothing. Early users of the method met this in their programs, and they set limits for the jump [@barchers1975]. When it happens to you, go two more plain rounds and try again.
 - *The streams talk to each other.* If the argon changes how much hydrogen reacts, then the line for the hydrogen moves while you climb. Jump only when the ratio of the changes has become steady.
 
 After each jump go one round. It costs you a minute, and it tells you whether you have landed.

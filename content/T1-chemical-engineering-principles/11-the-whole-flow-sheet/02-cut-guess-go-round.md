@@ -9,7 +9,7 @@ Now do the same with a flow sheet. We take the loop of Chapter 5, because there 
 ## Two numbers at one place {#sec:wfs-two-numbers}
 
 ::: figure fig:wfs-cut-and-guess {fig=t1-11-cut-and-guess width=1 interactive=wfs-go-round-by-hand}
-The loop, cut open at stream 7. At one end of the cut stands your guess, and at the other end what the plant makes of it. In the moving version you press "one round", and the table fills.
+The loop, cut open at stream 7. At one end of the cut stands your guess, and at the other end what the plant makes of it. In the moving version you set the first guess and go round, one round at a time.
 :::
 
 The cut has two ends (@fig:wfs-cut-and-guess). At the one end you write what you *guess*. At the other end arrives what the plant *makes* of your guess. In the real pipe there is only one stream, so the two numbers must be the same. As long as they are not, your guess was wrong. But the number that arrives is a better guess than yours, so you carry it over to the other side and go round again.
@@ -102,13 +102,13 @@ In the hotel it is the same with the long pipe in the wall. The tap answers at o
 
 ## Any start will do {#sec:wfs-any-start}
 
-But what if the first guess is really bad? Let us try to break the method.
+But what if the first guess is a bad one? Let us try to break the method.
 
 ::: figure fig:wfs-three-guesses-one-end {fig=t1-11-three-guesses-one-end width=1}
 Three starts: an empty loop, a loop with far too much in it, and one that was nearly right. All three end at the same height.
 :::
 
-In @fig:wfs-three-guesses-one-end one person starts with nothing, and one with 900 mol, of which 100 are argon. The third has read Chapter 5 and starts with 380 mol. After 5 rounds they stand at 254, 611 and 387 mol. In the end all of them stand at 390 mol.
+In @fig:wfs-three-guesses-one-end one person starts with nothing, and one with 900 mol, of which 100 are argon. The third has read Chapter 5 and starts with 380 mol. After 5 rounds they stand at 254, 573 and 388 mol. In the end all of them stand at 390 mol.
 
 The end does not remember who began where. Each round takes away 22 percent of the error in the reactants and 2.5 percent of the error in the argon, and it does not ask how the error came in. So the first guess decides only how *long* you go round. You can choose it freely, and you can choose it without shame.
 
@@ -130,7 +130,7 @@ Only when you begin with an empty loop, and when all boxes answer at once (@fig:
 From the slide rule to the program. The method has stayed the same. Only the hand that goes round is another one.
 :::
 
-What did people do before there were computers? They did what you do in this chapter. Three teachers of this subject have written down how it was. People calculated by hand, with a slide rule or a mechanical calculator. Recycle streams could make the work extremely slow and tedious, and sometimes a balance that did not quite close was accepted [@biegler1996].
+What did people do before there were computers? They did what you do in this chapter. Three teachers of this subject have written down how it was. People calculated by hand, with a slide rule or a mechanical calculator. Recycle streams could make the work extremely slow and tedious, and sometimes a balance that did not fully close was accepted [@biegler1996].
 
 In the middle of the 1950s came the computer IBM 704 and the language FORTRAN. By 1967 at least six programs from companies and two from universities could calculate a flow sheet. A program of 1968 took from its user something that you know by now: a guess for one stream in each loop. Then it went round until the change was small enough [@biegler1996]. The company Monsanto had written a program for its own plants. It gave licences to others from 1968, and by the middle of the 1970s more than seventy companies had taken it [@scihistflowtran2026].
 

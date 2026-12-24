@@ -63,7 +63,7 @@ With $s = 0.5$ you have an easy life: what is left is as much as the last step. 
 *A warning.* The factor comes from the difference of two numbers that are nearly equal. If you had read 0.51 in place of 0.513, you would get $s = 0.980$ and 25 mol. So keep more digits in your table than you want in your answer.
 :::
 
-::: note
+::: remark
 **Look at each substance by itself.** If you add up reactants and argon and watch only the sum, the factor seems to be 0.78 at the beginning. Later it climbs, to 0.87 in round 20 and 0.95 in round 30. The fast part has gone, and the slow part shows itself at last.
 :::
 

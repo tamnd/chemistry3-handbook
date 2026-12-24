@@ -12,11 +12,11 @@ It is an account and no recipe. There is no temperature, no pressure and no cata
 
 ::: lab lab:wfs-ammonia-loop (One sentence, one plant) {kind=activity materials=none}
 
-You need paper, a pencil and a pocket calculator. The book may stay open for formulas. Only leave the pages alone on which the numbers of this plant are printed.
+You need paper, a pencil and a pocket calculator. The book may stay open for formulas. Only keep away from the pages on which the numbers of this plant are printed.
 
 **The sentence.** A plant is fed with 100 mol of fresh gas, 24.75 mol of nitrogen, 74.25 mol of hydrogen and 1.00 mol of argon. In each pass a fifth of the reactants becomes ammonia, all ammonia is taken out, and a part of the rest is thrown away so that the argon does not pile up. The gas that is thrown away has 10 percent of argon.
 
-**From the tables.** The enthalpy of formation at 25 °C is $\qty{-45.90}{kJ/mol}$ for ammonia and $\qty{-241.83}{kJ/mol}$ for water as vapour. The molar masses are 28.014 g/mol for nitrogen, 2.016 g/mol for hydrogen, 39.95 g/mol for argon and 17.031 g/mol for ammonia. The enthalpies are from tables of NIST [@linstrom2026], and the masses are the ones of this whole volume.
+**From the tables.** The enthalpy of formation at 25 °C is $\qty{-45.90}{kJ/mol}$ for ammonia and $\qty{-241.83}{kJ/mol}$ for H₂O as a gas. The molar masses are 28.014 g/mol for nitrogen, 2.016 g/mol for hydrogen, 39.95 g/mol for argon and 17.031 g/mol for ammonia. The enthalpies are from tables of NIST [@linstrom2026], and the masses are the ones of this whole volume.
 
 **What we want to know.** The order of this list is not the order of the work.
 
@@ -24,7 +24,7 @@ You need paper, a pencil and a pocket calculator. The book may stay open for for
 - How large is the recycle, and what is in it?
 - How much heat leaves the plant, if everything comes in at 25 °C and goes out at 25 °C?
 - How much gas is thrown away, and what is in it?
-- Hydrogen could also be burned. How much heat could the hydrogen of the feed give, if water leaves as vapour? Where in the plant is this energy at the end?
+- Hydrogen could also be burned. How much heat could the hydrogen of the feed give, if H₂O leaves as a gas? Where in the plant is this energy at the end?
 - What does the thrown gas cost: how many kilograms of hydrogen for each tonne of ammonia, and how many kilowatt hours of fuel for this feed?
 
 **What must be on your sheet.**

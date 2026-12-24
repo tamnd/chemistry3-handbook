@@ -172,7 +172,7 @@ A plant with the numbers of our ammonia loop is started with an empty loop. Afte
 :::
 
 ::: exercise exr:wfs-too-good {level=3 kind=context}
-A program calculates our loop with a very small purge and writes: "Used by the plant: 99.98 percent of the reactants." The boss is happy. Can it be true?
+A program calculates our loop with a tiny purge and writes: "Used by the plant: 99.98 percent of the reactants." The boss is happy. Can it be true?
 
 - *(a)* How much of the reactants leaves with the purge, and how large is the purge?
 - *(b)* What is the share of argon in it?
