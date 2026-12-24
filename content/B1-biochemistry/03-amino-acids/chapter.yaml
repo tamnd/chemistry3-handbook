@@ -1,0 +1,38 @@
+title: "Amino Acids"
+budget: 36
+concepts: [amino-acid, zwitterion, side-chain, isoelectric-point]
+figures:
+  - b1-03-opening-two-parts-lists
+  - b1-03-three-views-glycine
+  - b1-03-field-common-part
+  - b1-03-build-one-in-steps
+  - b1-03-pick-a-side-chain
+  - b1-03-why-both-charges
+  - b1-03-check-common-part
+  - b1-03-two-hands-alanine
+  - b1-03-corn-rule
+  - b1-03-cysteine-exception
+  - b1-03-check-two-hands-of-four
+  - b1-03-map-of-twenty
+  - b1-03-oily-ones
+  - b1-03-polar-ones
+  - b1-03-charged-ones
+  - b1-03-border-cases
+  - b1-03-check-place-on-map
+  - b1-03-shares-that-add
+  - b1-03-charge-against-ph
+  - b1-03-peptide-builder
+  - b1-03-between-two-plates
+  - b1-03-less-soluble-at-zero
+  - b1-03-check-charge-and-field
+  - b1-03-lab-curd-in-filter
+  - b1-03-lab-curd-against-ph
+  - b1-03-lab-lysozyme-charge
+  - b1-03-error-no-charges
+  - b1-03-problem-two-drawings
+  - b1-03-problem-unknown-mixture
+  - b1-03-problem-charge-curve
+  - b1-03-summary-twenty
+sims: []
+data: [lysozyme-letters]
+sources: [cheetham1992, lysozymecharge2009, nhsanaphylaxis2026, nkuaminoacids2026, poisoncontrol2026, poisoncontrolbattery2026, thurlkill2006, uniprotcollagen2026, uniprotfibroin2026, uniprotlysozyme2026, wikipediaaminoacid2026, wikipediacasein2026, wikipediadamino2026, wikipediaglycine2026, wikipediahomochirality2026, wikipedialysozyme2026, wikipediamilk2026, wikipediamsg2026, wikipediaproteinogenic2026, wwpdbccd2026, zwitterion2005]

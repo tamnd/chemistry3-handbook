@@ -11,7 +11,7 @@ Take a piece of bread with butter and look at it as a chemist does. Most of what
 | nucleic acids | nucleotides, four kinds in one chain | a bond over a phosphate | they keep and carry the plan of the proteins |
 | lipids | fatty acids and a few small partners | ester bonds, and in a membrane no bond at all | they make membranes and store energy |
 
-Three of the families are chains. The fourth is the odd one. A lipid is not large, but in water many thousands of lipid molecules come together, and the sheet that they form is the largest thing in the cell.
+Three of the families are chains. The fourth is the odd one. A lipid is not large, but in water many thousands of lipid molecules come together, and the sheet that they form goes around the whole cell.
 
 **One small molecule takes all of them apart.** A chain grows when two parts come together and one molecule of water leaves. The way back takes one molecule of water for each bond. A cell is full of water, so one may ask why the chains last at all. The answer is a high hill. Without help a peptide bond in water lasts for centuries, and the numbers stand in Chapter 7. A cell opens the bond when it needs to, with an enzyme.
 

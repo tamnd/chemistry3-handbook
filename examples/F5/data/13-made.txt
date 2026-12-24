@@ -1,0 +1,6 @@
+# computed by 13-rebuild with the seed 1921: the SHA-256 checksums of the five files that it makes
+b141a5d7261473900d1e6e3cdea85e744e2e4f2aad152abf8875eb0cae27014f  rate.svg
+9702200f3042cd71bdb70c0aacf5ec3de2e0da0847b429ee555eb45b97eb4013  rates.csv
+98f9e113dcd5076402ef32838944ad1c3105127bb987b797fad72809abebe2be  straight.svg
+80ad16f991774b4025a5a9e7fefdd434dcf738ffa0a011077cc3e8f7cd0e8297  table.txt
+413727587f9a52ccc12ffc2a137e40d5a8572995d48b33512e913e1c0a31902f  whole.svg

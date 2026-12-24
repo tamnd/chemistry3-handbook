@@ -18,12 +18,16 @@ From one form to the next you multiply by the constant between them, divided by 
 
 It does not matter that you do not know how many molecules of the first form there are. Say that there is one, and count the others against it. In the end you divide by the total. This is what a cook does who writes "one part vinegar, three parts oil".
 
-::: derivation der:spc-shares (The share of each form) {lean="none: a derivation on paper, from three equilibria and one sum"}
+::: derivation der:spc-shares (The share of each form)
 Set the first form to 1. The rungs of the ladder give the four terms
 $$ 1, \qquad \frac{K_1}{h}, \qquad \frac{K_1K_2}{h^2}, \qquad \frac{K_1K_2K_3}{h^3}. $$ {#eq:spc-terms}
 Call their sum $D$. No molecule of the acid is anywhere else, so $D$ stands for all of them. The share of a form is its own term divided by $D$:
 $$ \alpha_0 = \frac{1}{D}, \quad \alpha_1 = \frac{K_1/h}{D}, \quad \alpha_2 = \frac{K_1K_2/h^2}{D}, \quad \alpha_3 = \frac{K_1K_2K_3/h^3}{D}. $$ {#eq:spc-shares}
 The small number at $\alpha$ counts the protons that are gone. An acid with one proton has two terms, one with two protons has three, and an acid with six, which you meet in Chapter 7, has seven.
+:::
+
+::: lean der:spc-shares
+**A computer checked this.** Lean checked this for an acid with any number of protons and at any pH. The shares add up to 1, and each form is $K/h$ times as common as its neighbour with one proton more. That no molecule of the acid is anywhere else went in as it is.
 :::
 
 ::: law law:spc-shares-add-to-one (The shares add to one) {evidence=xp:eqp-sealed-vessel lean="none: a rule of bookkeeping; its content is that no molecule of the acid is lost"}

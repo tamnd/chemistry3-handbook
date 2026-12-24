@@ -1,0 +1,11 @@
+key: wikipediasha2026
+type: web
+title: "SHA-2"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/SHA-2"
+accessed: 2026-12-24
+open: true
+note: "The family of rules with SHA-256: who made it and when it was published."
+uses:
+  F5/13: "SHA-256 comes from the National Security Agency of the USA and was published in 2001."
