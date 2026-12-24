@@ -9,16 +9,16 @@ HALVES = (("F or Cl?", ["Cr3+", "Mn2+", "Fe3+", "Co2+", "Ni2+", "Cu2+", "Zn2+", 
           ("O or S?", ["Mg2+", "Ca2+", "Al3+", "Cr3+", "Mn2+", "Fe3+", "Co2+", "Ni2+", "Cu2+", "Zn2+", "Sn2+", "Pb2+", "Ag+", "Cd2+", "Hg2+"]))
 
 
-@figure("i2-09-guess-against-measured", size=(FULL, 2.05), aspect="auto", kind="drawing",
+@figure("i2-09-guess-against-measured", size=(FULL, 2.4), aspect="auto", kind="drawing",
         alt="Two rows of squares. First row, fluoride or chloride: chromium, manganese and iron(III) are hard and hold fluoride, a hook; silver, cadmium and mercury are soft and "
             "hold chloride, a hook; six ions of the middle have no hook. Second row, oxygen or sulfur in the ore: six hard metals with oxygen and three soft ones with sulfur have "
             "a hook, six of the middle have none.")
 def count(c):
-    page(c, FULL, 2.05)
+    page(c, FULL, 2.4)
     w = 0.86
     right = []
     for j, (title, ions) in enumerate(HALVES):
-        y = 2.95 - 2.05 * j
+        y = 3.55 - 2.35 * j
         c.text((0.1, y + 0.75), STRUT + r"\textbf{" + title + "}", pos="right", gap=0)
         n = 0
         for m in ions:
@@ -43,4 +43,4 @@ def count(c):
         right.append(n)
     assert right == [6, 9]
     for x, words, k in ((0.1, "hard", "H"), (5.4, "middle: no guess", "M"), (10.7, "soft", "S")):
-        c.text((x, 4.75), STRUT + words, pos="right", gap=0, color=CLASS_HUE[k])
+        c.text((x, 5.6), STRUT + words, pos="right", gap=0, color=CLASS_HUE[k])

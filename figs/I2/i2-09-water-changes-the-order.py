@@ -27,4 +27,4 @@ def solvent(c):
         c.segment((a, y), (at(v), y), color="light", width=1.0, layer=0)
         c.text((a - 0.15, y), STRUT + name, pos="left", gap=0, color=hue if name == "water" else "ink")
         c.circle((at(v), y), 0.11, n=40, fill=hue, color=hue)
-        c.label((at(v) + 0.25, y), number(v, 1 if name in ("DMA", "acetonitrile") else 2), pos="right", gap=0, color=hue)
+        c.label((at(v) + 0.25 if v != -0.70 else at(0) + 0.15, y), number(v, 1 if name in ("DMA", "acetonitrile") else 2), pos="right", gap=0, color=hue)

@@ -131,7 +131,7 @@ For @exr:hsb-charge-and-fluoride. Sixteen ions and fluoride. The short lines are
 
 1. See @fig:hsb-answer-charge.
 2. 1+: 0.10. 2+: 1.80 with tin, 1.53 without. 3+: 6.08.
-3. About 1.5. Ten of eleven ions lie within 0.5 of it. The eleventh lies 3 higher.
+3. About 1.5. Ten of eleven ions lie within 0.6 of it. The eleventh lies 3 higher.
 4. For iodide. There the ions with 2+ run from $-2.0$ for zinc to 13.4 for mercury. For the charge they are all the same, so the charge cannot be the reason.
 :::
 

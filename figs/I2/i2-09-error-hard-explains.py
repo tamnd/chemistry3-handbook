@@ -24,8 +24,8 @@ def circle(c):
     for a, b in ((-58, 58), (122, 238)):
         pts = [(3.2 + 1.75 * math.cos(math.radians(t)), 2.6 + 1.28 * math.sin(math.radians(t))) for t in [a + (b - a) * j / 30 for j in range(31)]]
         c.path(pts, width=1.4, arrow="->")
-    c.text((3.2, 2.82), STRUT + "because", gap=0, color="mutedtext")
-    c.text((3.2, 2.4), STRUT + "because", gap=0, color="mutedtext")
+    c.text((1.3, 2.6), STRUT + "because", pos="left", gap=0, color="mutedtext")
+    c.text((5.1, 2.6), STRUT + "because", pos="right", gap=0, color="mutedtext")
     c.segment((6.35, 0.4), (6.35, 5.2), color="light", width=0.9)
     c.text((10.0, 5.1), STRUT + r"\textbf{the way out}", gap=0)
     box(10.0, 4.05, 3.3, ("it holds iodide",))

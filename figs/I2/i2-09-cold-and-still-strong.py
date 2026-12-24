@@ -12,7 +12,7 @@ def cold(c):
     page(c, FULL, 2.5)
     k, zero = 0.052, 4.75
     pairs = (("Al3+", "F", HARD, r"\mathrm{Al^{3+},\,F^-}"), ("Hg2+", "I", SOFT, r"\mathrm{Hg^{2+},\,I^-}"))
-    for x, title, get in ((0.9, r"$\Delta H^\circ$, the heat", lambda m, h: WARM[m, h]), (7.7, r"$\Delta G^\circ$, the way it goes", lambda m, h: -push(m, h)[0])):
+    for x, title, get in ((0.9, r"$\Delta H^\circ$, the heat", lambda m, h: WARM[m, h]), (7.7, r"$\Delta G^\circ$, the push", lambda m, h: -push(m, h)[0])):
         c.segment((x, zero), (x + 5.0, zero), width=0.9)
         c.text((x + 2.5, 6.0), STRUT + title, gap=0)
         c.text((x - 0.12, zero), "0", pos="left", gap=0, size="footnotesize", tick=True)
