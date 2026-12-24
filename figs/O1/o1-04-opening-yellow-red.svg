@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-04-opening-yellow-red from figs/O1/o1-04-opening-yellow-red.py, function opening; fig:psh-opening -->
-<metadata id="m3-figure">{"name": "o1-04-opening-yellow-red", "source": "figs/O1/o1-04-opening-yellow-red.py", "function": "opening", "labels": ["fig:psh-opening"], "sha256": "125a97c644d0a6998cfa43b086ac9f01870b98553c8d1d075433886433c3a7fb", "kind": "drawing", "alt": "A strip of yellow paper with three wet fields. The field with plain water is yellow. The field with soap water is red. The field with soap water and then lemon juice is yellow again, with a red rim."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-opening-yellow-red", "source": "figs/O1/o1-04-opening-yellow-red.py", "function": "opening", "labels": ["fig:psh-opening"], "sha256": "4d9af910f08dd9f01560db788f02f20b1148574aab9459d98cdfed2fa0c79310", "kind": "drawing", "alt": "A strip of yellow paper with three wet fields. The field with plain water is yellow. The field with soap water is red. The field with soap water and then lemon juice is yellow again, with a red rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

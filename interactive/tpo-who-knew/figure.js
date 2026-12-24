@@ -35,13 +35,13 @@ chbFigure("tpo-who-knew", (function () {
         }
       });
       out.push('<line class="ax" x1="' + (x(0) - 14) + '" y1="190" x2="' + (x(6) + 14) + '" y2="190"/>');
-      [[2, vi ? "đã có khí" : "had the gas"], [1, vi ? "đã nghe kể" : "had heard of it"], [3, vi ? "đã in: khí đi đâu khi cháy" : "said in print where it goes in a fire"]].forEach(function (e, i) {
+      [[2, vi ? "đã có chất khí" : "had the gas"], [1, vi ? "đã nghe kể" : "had heard of it"], [3, vi ? "đã in: nó đi đâu khi cháy" : "said in print where it goes in a fire"]].forEach(function (e, i) {
         var p = [18, 150, 18][i], q = [BASE + 8, BASE + 8, BASE + 38][i];
         mark(p, q, e[0], "#6B7280");
         words(p + 17, q + 5, e[1]);
       });
       out.push('<line x1="292" y1="' + (BASE + 8) + '" x2="312" y2="' + (BASE + 8) + '" stroke-width="2.6" ' + ink("stroke", "#6B7280") + "/>");
-      words(319, BASE + 13, vi ? "báo cáo đã công bố" : "own report is out");
+      words(319, BASE + 13, vi ? "bài riêng đã công bố" : "own report is out");
       return out.join("");
     },
   };

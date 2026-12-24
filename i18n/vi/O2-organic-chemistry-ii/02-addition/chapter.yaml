@@ -1,0 +1,11 @@
+title: Phản ứng cộng
+budget: 44
+concepts: [hemiacetal, acetal, protecting-group]
+figures: [o2-02-opening-jar, o2-02-three-views-hydrate, o2-02-three-glasses, o2-02-share-against-k, o2-02-two-methyls-one-million, o2-02-why-the-methyl-counts, o2-02-acids-with-water-on, o2-02-check-which-glass, o2-02-base-route, o2-02-acid-route, o2-02-catalyst-comes-back, o2-02-lower-pass-same-valleys, o2-02-oxygen-changes-places, o2-02-what-1903-saw, o2-02-check-which-route, o2-02-hemiacetal-is-in-between, o2-02-ring-closes-on-itself, o2-02-glucose-open-and-ring, o2-02-find-the-hidden-carbonyl, o2-02-check-five-or-six, o2-02-cation-with-help, o2-02-acetal-frame-by-frame, o2-02-which-water-leaves, o2-02-pull-the-water-away, o2-02-error-rom-minus-in-acid, o2-02-check-back-to-start, o2-02-coat-on-coat-off, o2-02-what-the-coat-stands, o2-02-ring-coat, o2-02-plan-with-a-coat, o2-02-cherry-and-almond, o2-02-check-needs-a-coat, o2-02-lab-six-cards, o2-02-lab-line-of-constants, o2-02-lab-steric-or-pull, o2-02-summary-water-alcohol-ring, o2-02-problem-hidden, o2-02-problem-heavy-oxygen, o2-02-problem-judge-three, o2-02-problem-share-and-heat, o2-02-problem-coat-plan, o2-02-problem-two-sugars, o2-02-answer-two-acetals, o2-02-answer-bottom-of-the-curve]
+sources: [bhattacharjee2025, clp2026, doussin2013, lapworth1903, lewis2006, rodil2025, serse2025, thavarajah2012, thavornprasert2013, winkelman2002, yeats2018]
+sims: []
+data: [O2/hydration-constants]
+source: content/O2-organic-chemistry-ii/02-addition/chapter.yaml
+source_hash: 87bb646f
+translator: agent:vi-2026-12
+reviewed_by: ""

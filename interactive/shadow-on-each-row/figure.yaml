@@ -1,0 +1,80 @@
+# F7, chapter 7. A set as an arrow, and its three shadows on the rows of the table of ammonia. The still picture is figs/F7/f7-07-shadow-on-each-row.py.
+# One step on an axis is one whole row. The three rows stand at right angles, so each shadow has its own axis.
+uses: space
+inputs:
+  - key: one
+    label: {en: "How often A₁", vi: "Bao nhiêu lần A₁"}
+    min: 0
+    max: 3
+    step: 1
+    start: 3
+  - key: two
+    label: {en: "How often A₂", vi: "Bao nhiêu lần A₂"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: pair
+    label: {en: "How often E", vi: "Bao nhiêu lần E"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: e
+    label: {en: "Number for E", vi: "Con số của E"}
+    digits: 0
+  - key: c
+    label: {en: "Number for each turn C₃", vi: "Con số của mỗi phép quay C₃"}
+    digits: 0
+  - key: s
+    label: {en: "Number for each mirror", vi: "Con số của mỗi gương"}
+    digits: 0
+say:
+  none:
+    en: "Nothing is in the set. Give one of the rows a number."
+    vi: "Tập hợp còn trống. Hãy cho một hàng một con số."
+  single:
+    en: "Only one row is in the set. The arrow lies on the axis of this row."
+    vi: "Trong tập hợp chỉ có một hàng. Mũi tên nằm trên trục của hàng đó."
+  flat:
+    en: "Two rows are in the set. The arrow has no shadow on the third axis."
+    vi: "Trong tập hợp có hai hàng. Mũi tên không có bóng trên trục thứ ba."
+  all:
+    en: "All three rows are in the set. Change one number: the two other shadows stay as they are."
+    vi: "Cả ba hàng đều có trong tập hợp. Hãy đổi một con số: hai cái bóng kia vẫn giữ nguyên."
+checks:
+  - in: {one: 3, two: 1, pair: 4, turn: 0, tilt: 0}
+    out: {e: 12, c: 0, s: 2, say: all}
+  - in: {one: 0, two: 0, pair: 0, turn: 0, tilt: 0}
+    out: {e: 0, c: 0, s: 0, say: none}
+  - in: {one: 1, two: 0, pair: 0, turn: 0, tilt: 0}
+    out: {e: 1, c: 1, s: 1, say: single}
+  - in: {one: 0, two: 1, pair: 0, turn: 0, tilt: 0}
+    out: {e: 1, c: 1, s: -1, say: single}
+  - in: {one: 0, two: 0, pair: 1, turn: 0, tilt: 0}
+    out: {e: 2, c: -1, s: 0, say: single}
+  - in: {one: 2, two: 2, pair: 0, turn: 0, tilt: 0}
+    out: {e: 4, c: 4, s: 0, say: flat}
+  - in: {one: 3, two: 0, pair: 4, turn: 0, tilt: 0}
+    out: {e: 11, c: -1, s: 3, say: flat}
+  - in: {one: 0, two: 3, pair: 4, turn: 0, tilt: 0}
+    out: {e: 11, c: -1, s: -3, say: flat}
+  - in: {one: 3, two: 3, pair: 4, turn: 0, tilt: 0}
+    out: {e: 14, c: 2, s: 0, say: all}
+  - in: {one: 1, two: 1, pair: 1, turn: 0, tilt: 0}
+    out: {e: 4, c: 1, s: 0, say: all}
+  - in: {one: 2, two: 3, pair: 1, turn: 0, tilt: 0}
+    out: {e: 7, c: 4, s: -1, say: all}
