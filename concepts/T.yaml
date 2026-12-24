@@ -187,7 +187,7 @@
     vi: cân bằng năng lượng
   forms:
     en: [energy balances]
-  home: T1/08-energy-in-a-flow
+  home: T1/08-energy-in-a-flow/01-a-second-book
   prerequisites: [mass-balance, enthalpy]
 - id: specific-enthalpy
   term:
@@ -195,13 +195,13 @@
     vi: enthalpy riêng
   forms:
     en: [specific enthalpies]
-  home: T1/08-energy-in-a-flow
+  home: T1/08-energy-in-a-flow/02-warm-streams
   prerequisites: [enthalpy]
 - id: sensible-heat
   term:
     en: sensible heat
     vi: nhiệt hiện
-  home: T1/08-energy-in-a-flow
+  home: T1/08-energy-in-a-flow/02-warm-streams
   prerequisites: [specific-enthalpy]
 - id: latent-heat
   term:
@@ -209,13 +209,13 @@
     vi: nhiệt ẩn
   forms:
     en: [latent heats]
-  home: T1/08-energy-in-a-flow
+  home: T1/08-energy-in-a-flow/03-steam-carries-heat
   prerequisites: [specific-enthalpy]
 - id: shaft-work
   term:
     en: shaft work
     vi: công trên trục
-  home: T1/08-energy-in-a-flow
+  home: T1/08-energy-in-a-flow/05-pumps-and-compressors
   prerequisites: [energy-balance]
 - id: heating-value
   term:
