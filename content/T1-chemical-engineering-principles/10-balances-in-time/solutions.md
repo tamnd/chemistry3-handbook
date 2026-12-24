@@ -39,20 +39,6 @@ title: Answers
 4. No. The pump could have brought just as much as the house took. A flat curve says only that both flows were equal.
 :::
 
-## The data lab
-
-These answers belong to @lab:tim-room.
-
-1. 9 February begins highest, with 1788 ppm. 6 February ends lowest after five hours, with 440 ppm.
-2. About 440 ppm. On 2, 5 and 6 February the room goes down to 440 to 450 ppm and then hardly changes. This number is read from the same sensor, and that is better than a number from a book.
-3. The first difference is 406 ppm, and 37 percent of it are 150. After one hour 153 are left. So the mean time is about 1.0 h.
-4. The first difference is 1348 ppm, and 37 percent of it are 499. After two hours 546 are left, and after three hours 314. So it is about 2.2 h.
-5. For 9 February nearly straight over all five hours. For 5 February it is straight for about two hours. Then the tail begins, and there the difference is about as large as the doubt about outside.
-6. For 5 February $2/\ln(406/46) = 0.92$ h. For 9 February $2/\ln(1348/546) = 2.2$ h.
-7. $60/0.92 = 65$ m³/h and $60/2.2 = 27$ m³/h.
-8. For example a door or a window that stood open, a fan that ran, or wind. None of them can be tested with this table.
-9. With 420 ppm: $2/\ln(426/66) = 1.07$ h. With 460 ppm: $2/\ln(386/26) = 0.74$ h. It moves by up to a fifth. The difference to 9 February is larger than that, so the finding stands.
-
 ## First steps
 
 ::: answer exr:tim-rain-barrel

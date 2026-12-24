@@ -50,6 +50,20 @@ The whole table is in the data of this book, under the name `room-co2`.
 
 :::
 
+## What came out for us
+
+Write down your own numbers before you read on.
+
+**Part 1.** 9 February begins highest, with 1788 ppm. 6 February ends lowest after five hours, with 440 ppm. For the air outside we take 440 ppm. On 2, 5 and 6 February the room goes down to 440 to 450 ppm and then hardly changes. This number comes from the same sensor, and that is better than a number from a book.
+
+**Part 2.** On 5 February the first difference is 406 ppm, and 37 percent of it are 150. After one hour 153 are left, so the mean time is about 1.0 h. On 9 February the first difference is 1348 ppm, and 37 percent of it are 499. After two hours 546 are left, and after three hours 314. So it is about 2.2 h.
+
+With the logarithmic scale 9 February is nearly straight over all five hours. 5 February is straight for about two hours. Then a tail begins, and there the difference is about as large as the doubt about outside. The slopes of the first two hours give $2/\ln(406/46) = 0.92$ h for 5 February and $2/\ln(1348/546) = 2.2$ h for 9 February.
+
+**Part 3.** In a room of 60 m³ this is $60/0.92 = 65$ m³ of fresh air in an hour on 5 February, and $60/2.2 = 27$ m³ on 9 February. The difference could come from a door or a window that stood open, from a fan that ran, or from wind. None of them can be tested with this table.
+
+How sure is the 0.92? With 420 ppm for outside it is $2/\ln(426/66) = 1.07$ h, and with 460 ppm $2/\ln(386/26) = 0.74$ h. So it moves by up to a fifth. The difference to 9 February is larger than that, and the finding stands.
+
 ## What you see, what the particles do, what the symbols say
 
 **You see:** a curve that falls fast at first and then more and more slowly. It does not go to zero.
