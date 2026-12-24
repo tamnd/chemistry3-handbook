@@ -1,6 +1,6 @@
 title: "Crystals"
 budget: 42
-concepts: [plane-lattice, plane-group, crystallographic-restriction, quasicrystal]
+concepts: [plane-lattice, plane-group, glide, crystal-class, crystallographic-restriction, quasicrystal]
 figures:
   - f7-13-opening-ten-points
   - f7-13-three-views-ice-crystal
@@ -39,4 +39,4 @@ figures:
   - f7-13-summary-crystals
 sims: []
 data: [F7/patterns, F7/crystal-classes, F1/cod-1538173-ice]
-sources: [nobel2011chemistry, bodner2013, goto1990, wikipediawallpapergroup2026, wikipediaspacegroup2026]
+sources: [nobel2011chemistry, bodner2013, goto1990, wikipediawallpapergroup2026, wikipediaspacegroup2026, poisoncontrolfirstaid2026]

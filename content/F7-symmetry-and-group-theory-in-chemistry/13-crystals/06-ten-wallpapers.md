@@ -2,13 +2,13 @@
 title: Ten wallpapers
 ---
 
-**Not yet tested by a person.** We planned this lab on paper. A program made the 17 patterns and found their names with the same key, but nobody has yet walked through a town with it. If you do, tell us where the key left you alone.
+**Not yet tested by a person.** We planned this lab on paper. A program made the 17 patterns and found their names with the same key, but nobody has yet walked through a town with it. If you do, tell us where the key gave you no answer.
 
 **The question.** How many of the 17 names can you find within one day, at home and in the street? And which ones does nobody seem to like?
 
-:::: lab lab:wlp-ten-wallpapers (Ten patterns and their names) {kind=home kit=kitchen adult=true materials="paper 12 pieces"}
+:::: lab lab:wlp-ten-wallpapers (Ten patterns and their names) {kind=home kit=kitchen adult=true materials="paper 8 pieces"}
 
-You need a phone or a camera, or only a pencil. You need ten sheets of thin paper that let the light through, for instance baking paper, and a soft pencil. You also need the key of @fig:wlp-key and the sheet of @fig:wlp-lab. The walk takes about an hour, and the names take another one.
+You need a phone or a camera, or only a pencil. You need five sheets of thin paper that let the light through, for instance baking paper, each folded and torn into two halves, and a soft pencil. Three sheets of common paper are for the table and the drawing at the end. You also need the key of @fig:wlp-key and the sheet of @fig:wlp-lab. The walk takes about an hour, and the names take another one.
 
 ::: safety
 

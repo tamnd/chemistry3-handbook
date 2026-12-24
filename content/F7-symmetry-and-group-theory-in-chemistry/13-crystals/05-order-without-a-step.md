@@ -25,7 +25,7 @@ Begin with something much simpler than an alloy, a row of pieces on a line. Ther
 
 *Count the kinds.* The seventh line has 13 L and 8 S. The number of L over the number of S is 13/8 = 1.625. In the next line it is 21/13 = 1.615, then 34/21 = 1.619. It comes nearer and nearer to one number. Which one? If a line has $r$ times as many L as S, the next line has $1 + 1/r$ times as many. A number that stays as it is must obey $r = 1 + 1/r$. This gives $r = \tfrac12(1 + \sqrt5) = 1.618$, the golden ratio.
 
-*Is there a step?* Suppose that the endless row repeats after some block, say one with $p$ long and $q$ short pieces. Then the ratio over a very long row is $p/q$, a fraction. So we ask if the golden ratio can be a fraction. Let $p/q$ be this fraction, with the smallest whole numbers that do it. From $r = 1 + 1/r$ follows $r = 1/(r - 1) = q/(p - q)$. This is the same ratio with *smaller* whole numbers, and that cannot be. So it is no fraction, and the row has no step.
+*Is there a step?* Suppose that the endless row repeats after some block, say one with $p$ long and $q$ short pieces. Then the ratio over a long row is $p/q$, a fraction. So we ask if the golden ratio can be a fraction. Let $p/q$ be this fraction, with the smallest whole numbers that do it. From $r = 1 + 1/r$ follows $r = 1/(r - 1) = q/(p - q)$. This is the same ratio with *smaller* whole numbers, and that cannot be. So it is no fraction, and the row has no step.
 :::
 
 You know this kind of argument: take the smallest one, and find one that is smaller. In the second section it threw out the turn by a fifth. Here it throws out the step.
@@ -72,7 +72,7 @@ But why *ten*, if pentagons and angles of 72° point to five? Look at one direct
 
 Go back to @sec:wlp-turned-step and read the argument against five once more. It says: "take a shortest step". Here is the hole, and it is no hole in the argument. It is a condition. *If* there is a step, *then* there is no turn by a fifth. The alloy has the turn. So it has no step. That is all. It breaks no law.
 
-What people had really believed was a different sentence: "Where there is order, there is a step." This one was never shown by anybody. It was only so usual that nobody said it aloud.
+What people had believed was a different sentence: "Where there is order, there is a step." This one was never shown by anybody. It was only so usual that nobody said it aloud.
 
 ::: misconception mis:wlp-never-five (Five can never be)
 "A crystal lets a turn by a fifth never happen, so no solid can have one." The first half is right for a crystal *with a lattice*. The second half forgets the condition. @sec:wlp-two-tiles has a pattern with perfect order and no step, and its points stand in rings of ten. When you use a law, say its "if" together with its "then". (We know of no study that counted this slip. But the story of 1982 shows that experts made it too.)
@@ -82,7 +82,7 @@ What people had really believed was a different sentence: "Where there is order,
 A **quasicrystal** is a solid with order that reaches as far as in a crystal, so that waves give sharp points, but without a lattice of steps.
 :::
 
-The name came on Christmas Eve 1984 from Paul Steinhardt and Dov Levine, five weeks after the paper of Shechtman and his colleagues. Not all were glad. Linus Pauling, with two Nobel Prizes, was one of the hardest critics. In 1992 the union of the crystal scientists changed its own definition. Before, a crystal was a substance with a "regularly ordered, repeating" pattern. Now it is "any solid having an essentially discrete diffraction diagram" [@nobel2011chemistry]. Discrete means: separate points. The word "repeating" is gone. By the new definition a quasicrystal *is* a crystal, and in this chapter we have to say "a crystal with a lattice" when we mean the old kind.
+The name came on Christmas Eve 1984 from Paul Steinhardt and Dov Levine, five weeks after the paper of Shechtman and his colleagues. Not all were glad. Linus Pauling, with two Nobel Prizes, was one of the hardest critics. In 1992 the union of the crystal scientists changed its own definition. Before, a crystal was a substance with a "regularly ordered, repeating" pattern. Now it is any solid whose "diffraction diagram" is, in the main, "discrete" [@nobel2011chemistry]. Discrete means: separate points. The word "repeating" is gone. By the new definition a quasicrystal *is* a crystal, and in this chapter we have to say "a crystal with a lattice" when we mean the old kind.
 
 Since then hundreds of quasicrystals have been made in laboratories. In 2009 one was found in nature, in samples from the river Khatyrka in the east of Russia. It is made of aluminium, copper and iron, and is called icosahedrite [@nobel2011chemistry]. The icosahedron is the body with twenty faces and six axes of order 5. You met its moves in Chapter 2 on the football of carbon (@sec:knd-cube). There they belonged to a single thing. Now they belong to a solid as well.
 

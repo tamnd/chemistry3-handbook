@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:wlp-five
 1. The turn by 45° fits one octagon, but it would put a small square where an octagon lies beside it. About A the largest turn is 90°, and about B it is 90° as well.
 2. The sum for a turn is $2\cos\theta$ and never above 2. So this matrix is no turn. It pulls the plane longer in some direction.
-3. In the very first one, "its shortest step has the length 1". We asked for it in @def:wlp-lattice: no step is shorter than some smallest length.
+3. In the first one, "its shortest step has the length 1". We asked for it in @def:wlp-lattice: no step is shorter than some smallest length.
 4. No. The turn by 72° is a move of the ring. The crystal has only the moves that bring all its molecules back.
 :::
 
@@ -134,7 +134,7 @@ $$ M = \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix}. $$
 
 (b) You read two joints. Together their error is about $3\ \text{mm} \times 1.4 = 4$ mm. One part in a thousand of 25 cm is 0.25 mm. So $N$ must be about $4/0.25$, which is 16 to 17, and the piece of wall is about 4 m long. This works only if the mason did not make the bricks longer and longer on the way.
 
-(c) A grain of half a millimetre has about a million cells in a row. All of them share in the measurement, so the step is known very sharply, and the bright points are sharp as well. With ten cells each error weighs much more, and the points become wide.
+(c) A grain of half a millimetre has about a million cells in a row. All of them share in the measurement, so the step is known sharply, and the bright points are sharp as well. With ten cells each error weighs much more, and the points become wide.
 :::
 
 ::: answer exr:wlp-count-long-short
@@ -180,7 +180,7 @@ $$ M = \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix}. $$
 :::
 
 ::: answer exr:wlp-ice-corners
-(a) 3.673 Å. Twice: a turn by 120° and one cell. Three times: a turn by 180° and one and a half cells. (b) 0°, 120° and 240°. (c) About 136 000 cells; one part in 270 000. (d) Because nobody can see a push of 3.7 Å.
+(a) 3.673 Å. Twice: a turn by 120° and one cell. Three times: a turn by 180° and one and a half cells. (b) 0°, 120° and 240°. (c) About 136,000 cells; one part in 270,000. (d) Because nobody can see a push of 3.7 Å.
 :::
 
 ::: solution exr:wlp-ice-corners
@@ -188,7 +188,7 @@ $$ M = \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix}. $$
 
 (b) The turns by 60°, 180° and 300° need half of $c$.
 
-(c) $1.0 \times 10^{-4}\ \text{m} / 7.346 \times 10^{-10}\ \text{m} = 136\,000$. The push is half a cell, so it is one part in about 270 000 of the thickness.
+(c) $1.0 \times 10^{-4}\ \text{m} / 7.346 \times 10^{-10}\ \text{m} = 136\,000$. The push is half a cell, so it is one part in about 270,000 of the thickness.
 
 (d) On the outside of the flake only the directions count, and a push of 3.7 Å changes no direction. The arms grow into six directions that are equal in the crystal class. The class has the turn by 60°, and the arms ask no more. That all six arms of one flake often have the same *branches* is another matter. For this the weather must be the same for all six while they grow.
 :::
@@ -270,5 +270,5 @@ The line in the middle of the border must come back onto itself. So each move wi
 | half turns, upright mirrors, glide | VΛVΛ |
 | half turns, upright mirrors, level mirror | HHHH |
 
-(d) From above the crown is a circle with a mark for each letter. From the side you see the letters, narrow at the left and at the right end. The step has become a turn by one part of the circle. So a ring with $n$ letters has a point group with an axis of order $n$. The seven friezes go over into seven families of Chapter 2: $\mathrm{C}_n$, $\mathrm{D}_n$, $\mathrm{C}_{n\mathrm{v}}$, $\mathrm{C}_{n\mathrm{h}}$, $\mathrm{S}_{2n}$, $\mathrm{D}_{n\mathrm{d}}$ and $\mathrm{D}_{n\mathrm{h}}$.
+(d) From above the crown is a circle with a mark for each letter. From the side you see the letters, narrow at the left and at the right end. The step has become a turn by one part of the circle. So a ring with $n$ steps has a point group with an axis of order $n$. The seven friezes go over into seven families of Chapter 2: $\mathrm{C}_n$, $\mathrm{D}_n$, $\mathrm{C}_{n\mathrm{v}}$, $\mathrm{C}_{n\mathrm{h}}$, $\mathrm{S}_{2n}$, $\mathrm{D}_{n\mathrm{d}}$ and $\mathrm{D}_{n\mathrm{h}}$.
 :::

@@ -15,15 +15,15 @@ LAST = {"cm": "with a glide between the mirrors", "pm": "without such a glide", 
         alt="A tree that begins with the largest turn, 1, 2, 3, 4 or 6, and branches by the questions: is there a mirror, in one or more directions, does every centre lie on a mirror, is there a glide. At its 17 ends stand the names of the plane groups.")
 def f(c):
     page(c, FULL, 3.55)
-    rows, y = [], 8.05
+    rows, y = [], 8.12
     last = None
     for name, g in sorted(GROUPS.items(), key=lambda q: (int(q[1]["largest_turn"]), q[1]["mirror"] == "no", ORDER.index(q[0]))):
         n = int(g["largest_turn"])
-        y -= 0.44 if n == last else 0.66 if last else 0.0
+        y -= 0.43 if n == last else 0.66 if last else 0.0
         last = n
         rows.append((name, n, g["mirror"] == "yes", y))
     for x, words in ((1.1, "largest turn"), (3.6, "mirror?"), (8.0, "next question"), (12.6, "name")):
-        c.text((x, 8.65), words, size="small", color="mutedtext")
+        c.text((x, 8.68), words, size="small", color="mutedtext")
     for n in (1, 2, 3, 4, 6):
         all_ = [r for r in rows if r[1] == n]
         mid = sum(r[3] for r in all_) / len(all_)

@@ -13,12 +13,12 @@ def f(c):
     page(c, FULL, 3.3)
     for y, w, fill in ((5.0, 72, TILE_A), (2.1, 36, TILE_B)):
         t, s = math.radians(w / 2), 1.45
-        p = [(1.95 - s * math.cos(t), y), (1.95, y - s * math.sin(t)), (1.95 + s * math.cos(t), y), (1.95, y + s * math.sin(t))]
+        p = [(2.05 - s * math.cos(t), y), (2.05, y - s * math.sin(t)), (2.05 + s * math.cos(t), y), (2.05, y + s * math.sin(t))]
         c.path(p, closed=True, color="ink", fill=fill, width=1.1)
         c.label((p[0][0] + 0.55 if w == 72 else p[0][0] - 0.33, y), rf"{w}^\circ", pos="center", size="small")
-        c.label((1.95, p[3][1] + (-0.42 if w == 72 else 0.25)), rf"{180 - w}^\circ", pos="center", size="small")
-    c.text((1.95, 3.55), "thick", size="small")
-    c.text((1.95, 1.1), "thin", size="small")
+        c.label((2.05, p[3][1] + (-0.42 if w == 72 else 0.25)), rf"{180 - w}^\circ", pos="center", size="small")
+    c.text((2.05, 3.55), "thick", size="small")
+    c.text((2.05, 1.1), "thin", size="small")
     box, s, o = (4.35, 0.15, 13.35, 8.2), 0.74, (8.1, 3.7)
     tiles, _ = penrose(6)
     for thick, pts in tiles:
