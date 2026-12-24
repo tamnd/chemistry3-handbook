@@ -215,7 +215,7 @@ If Ada is right, the two quotients of question 1 must be equal. Ask how equal th
 :::
 
 ::: answer exr:mlo-whose-gap-is-it
-1.24 and 1.26; 2.05 and 2.00. Ada foretells about 15,700 for vanadium(II) with ammonia. Several views can be defended.
+1.24 and 1.26; 2.05 and 2.00. Ada foretells about 15,750 for vanadium(II) with ammonia. Several views can be defended.
 :::
 
 ::: solution exr:mlo-whose-gap-is-it

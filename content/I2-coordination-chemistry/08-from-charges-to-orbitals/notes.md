@@ -36,7 +36,7 @@ The substances of this chapter are drawings, distances and numbers. You need non
 
 | Substance | Lines |
 | --- | --- |
-| chromium hexacarbonyl | toxic if swallowed (H301); may cause an allergy of the skin (H317); some labels: may cause cancer if breathed in (H350i), toxic to life in water, with effects that last long (H410) [@pubchem2026]; it turns to vapour at room temperature |
+| chromium hexacarbonyl | toxic if swallowed (H301); may cause an allergy of the skin (H317); most labels: may cause cancer if breathed in (H350i), toxic to life in water, with effects that last long (H410) [@pubchem2026]; it turns to vapour at room temperature |
 | carbon monoxide | a poison without colour and smell; everybody goes out into the open air and calls the emergency number from there [@nhscarbonmonoxide2025] |
 | cyanide, the ligand | cyanide salts are fast poisons, and only trained people with a rescue plan work with them; here cyanide is a name beside a gap or a distance, and this book tells nothing else about it |
 | the other ions of the figures | here they are distances from records and numbers from tables; we did not look up their labels for this chapter |

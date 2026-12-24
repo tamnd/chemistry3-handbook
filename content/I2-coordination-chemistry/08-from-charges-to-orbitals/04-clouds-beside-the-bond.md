@@ -140,7 +140,7 @@ Read the figure for its faults too. We see four things that one should know.
 - Among the halides the donor part does not grow from fluoride to iodide. It gets smaller, from 2000 to 670. They stand in the row as they do because the σ part, which counts three times, falls by more. "Iodide is the best donor" is a sentence that many people learn, and this table does not say it.
 - Water has 15,250 here, and stands below fluoride. In our own table it has 17,400 and stands above it. Two tables, two orders: neighbours in the row can change places.
 - For bromide the table prints 12,430. Its own two numbers give 12,340. Two digits have probably changed places in the source, and we drew the sum.
-- Six equal ligands give *one* number, the gap. We look for *two*. One equation is not enough for two unknowns. The table got further with complexes that have two kinds of ligands and more bands, and with the assumption that ammonia has no π part. So these numbers are good for an order and for a rough size. They are not constants of nature.
+- Six equal ligands give *one* number, the gap. We look for *two*. One equation is not enough for two unknowns. A complex with two kinds of ligands has more bands, and with more bands one can get further. The table also needs an assumption: it puts the π part of ammonia at zero. So these numbers are good for an order and for a rough size. They are not constants of nature.
 
 For carbon monoxide there is no row in this table, because it does not sit on chromium(III). With chromium(0) the gap is 34,150, and we cannot divide it into two parts. That it stands on top fits the picture. It is not a proof of it.
 

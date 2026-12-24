@@ -29,7 +29,7 @@ First the twelve electrons of the six ligands, then the three of chromium(III). 
 Each of the six ligands brings a pair. That is twelve electrons, and the six low levels have room for exactly twelve. So the floor is full before the metal has put in a single electron.
 
 ::: law law:mlo-electrons-of-the-ligand-fill-below (The electrons of the ligands fill the floor) {lean="none: a counting rule for a drawing"}
-In a complex with six ligands that bring one pair each, twelve electrons fill the six low levels. The d electrons of the metal come on top: first to $\mathrm{t_{2g}}$, and to $\mathrm{e_g^*}$.
+In a complex with six ligands that bring one pair each, twelve electrons fill the six low levels. The d electrons of the metal come on top: first to $\mathrm{t_{2g}}$, and then, or with a small gap at once, to $\mathrm{e_g^*}$.
 :::
 
 It does not matter which electron came from where. Electrons have no name tags. We say "the electrons of the ligands" because the low levels belong mostly to the ligands, and because the count is easy to do in this way.
@@ -78,7 +78,7 @@ How much of an orbital belongs to the d clouds of iron, in the ion with iron(II)
 
 An orbital that is made of two clouds belongs in part to each. If the levels had the same height, it would be half and half. The ligands lie lower, so the low level belongs more to them, and the upper one more to the metal. This is the simple expectation (@fig:eig-mixture-shares).
 
-@fig:mlo-density compares it with two real computations. For the lower $\mathrm{e_g}$ both say 33 % iron. So the pair of the ligand is found on the iron for a third of the time. For the upper $\mathrm{e_g^*}$ one says 57 %, which fits the simple expectation, and the other says 35 %. You see, too, that they quarrel about the lower shelf and the empty level. Which of them is right? We cannot tell you. "How much of an orbital belongs to an atom" cannot be measured directly. It depends on where one draws a border in a cloud that has none. What can be measured is the magnet on the chloride ions of @sec:mlo-three-facts. The direction is safe: the electrons are shared, and the numbers for the shares are to be read as rough.
+@fig:mlo-density compares it with two real computations. For the lower $\mathrm{e_g}$ both say 33 % iron. So the pair of the ligand is found on the iron for a third of the time. For the upper $\mathrm{e_g^*}$ one says 57 %, which roughly fits the simple expectation (100 less 33, so 67 %), and the other says 35 %. You see, too, that they quarrel about the lower shelf and the empty level. Which of them is right? We cannot tell you. "How much of an orbital belongs to an atom" cannot be measured directly. It depends on where one draws a border in a cloud that has none. What can be measured is the magnet on the chloride ions of @sec:mlo-three-facts. The direction is safe: the electrons are shared, and the numbers for the shares are to be read as rough.
 
 ## A ladder from memory {#sec:mlo-error-ladder}
 

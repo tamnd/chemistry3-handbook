@@ -7,7 +7,7 @@ Before we throw a model away, or repair it, we look at what it has against it. T
 ## A white crystal without a charge {#sec:mlo-carbonyl}
 
 ::: figure fig:mlo-three-views {fig=i2-08-three-views-chromium-carbonyl width=1}
-Chromium hexacarbonyl in three views. It is a solid of white crystals or grains, and it turns to vapour at room temperature. The distances come from a crystal at 11 K [@cod2204095]. A drawing to look at: the substance is toxic if swallowed and may cause an allergy of the skin, and one of its labels says that it may cause cancer if it is breathed in [@pubchem2026].
+Chromium hexacarbonyl in three views. It is a solid of white crystals or grains, and it turns to vapour at room temperature. The distances come from a crystal at 11 K [@cod2204095]. A drawing to look at: the substance is toxic if swallowed and may cause an allergy of the skin, and most of its labels say that it may cause cancer if it is breathed in [@pubchem2026].
 :::
 
 @fig:mlo-three-views shows the winner of the contest. In the middle sits a chromium atom, and round it six molecules of carbon monoxide, each with its carbon atom towards the metal. Add up the charges. The molecule has none, carbon monoxide has none, so the chromium has the oxidation number 0. This is a neutral metal atom with six neutral molecules, and the whole thing goes off into the air as a vapour.

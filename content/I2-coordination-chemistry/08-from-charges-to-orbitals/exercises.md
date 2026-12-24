@@ -134,7 +134,7 @@ An acceptor pulls the lower shelf down. That helps only if there are electrons o
 ::: exercise exr:mlo-monoxide-in-the-blood {level=2 kind=context}
 In the blood an iron(II) atom carries the oxygen. It has five ligands that stay, and the sixth place is for the oxygen molecule. Carbon monoxide goes to the same place and holds the iron much more strongly than oxygen does.
 
-This gas has no colour and no smell. It comes from a fire or an engine that burns badly. If the alarm sounds, or if several people in a room get a headache or feel sick, everybody goes out into the open air at once and calls the emergency number from there. Nobody goes back in without advice [@nhscarbonmonoxide2025].
+This gas has no colour and no smell. It comes from a fire or an engine that burns badly. If the alarm sounds, or if you, or others in the room, get a headache or feel sick, everybody goes out into the open air at once and calls the emergency number from there. Nobody goes back in without advice [@nhscarbonmonoxide2025].
 
 1. Which cloud of carbon monoxide brings the pair for the σ bond, and which clouds can take electrons back?
 2. Iron(II) has six d electrons. Why does that suit this ligand?
