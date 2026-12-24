@@ -1,0 +1,17 @@
+id: 4-methoxycyclohexan-1-ol
+name: 4-methoxycyclohexan-1-ol
+formula: C7H14O2
+charge: 0
+smiles: "OC1CCC(CC1)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.021, -1.056]
+    - [-1.155, -0.556]
+    - [-0.289, -1.056]
+    - [0.577, -0.556]
+    - [0.577, 0.444]
+    - [-0.289, 0.944]
+    - [-1.155, 0.444]
+    - [1.443, 0.944]
+    - [2.309, 0.444]

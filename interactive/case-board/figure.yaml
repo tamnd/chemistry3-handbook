@@ -28,13 +28,13 @@ say:
     vi: "Chín vạch cho chín nguyên tử: một vòng có ba CH, và một CH₃ còn thiếu. Giờ nguyên tử nào cũng đã thuộc một mảnh."
   five:
     en: "The proton pieces agree, and neither CH₃ has a neighbour. Three different groups can sit on the ring in ten ways."
-    vi: "Các mảnh từ phổ proton đều khớp, và cả hai CH₃ đều không có hàng xóm. Ba nhóm khác nhau có mười cách ngồi trên vòng."
+    vi: "Các mảnh từ phổ proton đều khớp, và cả hai CH₃ đều không có láng giềng. Ba nhóm khác nhau có mười cách đứng trên vòng."
   six:
     en: "No step of 8 Hz stands on the sheet. Nine patterns have two hydrogen atoms side by side, and they fall."
-    vi: "Trên phiếu không có bước 8 Hz nào. Chín kiểu có hai nguyên tử hydrogen cạnh nhau, và chúng bị loại."
+    vi: "Trên tờ phổ không có bước 8 Hz nào. Chín kiểu có hai nguyên tử hydrogen cạnh nhau, và chúng bị gạch bỏ."
   seven:
     en: "The test: each line has its atom, and only two pairs of lines may change places. One suspect is left."
-    vi: "Kiểm tra: vạch nào cũng có nguyên tử của nó, chỉ có hai cặp vạch có thể đổi chỗ cho nhau. Còn lại một nghi phạm."
+    vi: "Phép thử: vạch nào cũng có nguyên tử của nó, chỉ có hai cặp vạch có thể đổi chỗ cho nhau. Còn lại một nghi phạm."
 # Counted by hand: 22 atoms; OH has 2 and the ethanoate 7; the ring with three H has 9 and the CH3 has 4.
 checks:
   - in: {step: 1}

@@ -59,13 +59,13 @@ The reaction is $\ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}$, with the four gases as
 
 At 298.15 K the tables have −137.163 for $\ce{CO}$, −228.582 for steam and −394.389 kJ/mol for $\ce{CO2}$ [@janaf1998]:
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
-$$ \Delta G^\circ = -394.389 + 0 - (-137.163 - 228.582) = \qty{-28.644}{kJ/mol}, $$
+$$ \Delta G^\circ = -\qty{394.389}{} + 0 - (\qty{-137.163}{} - \qty{228.582}{}) = \qty{-28.644}{kJ/mol}, $$
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
-$$ \ln K = \frac{28.644}{2.479} = 11.55, \qquad K = 1.04 \times 10^5. $$
+$$ \ln K = \frac{\qty{28.644}{}}{\qty{2.479}{}} = \qty{11.55}{}, \qquad K = \qty{1.04}{} \times 10^5. $$
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 At 1000 K we had $\Delta G^\circ = \qty{-3.021}{kJ/mol}$, so
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
-$$ \ln K = \frac{3.021}{8.314} = 0.3634, \qquad K = 1.44. $$
+$$ \ln K = \frac{\qty{3.021}{}}{\qty{8.314}{}} = \qty{0.3634}{}, \qquad K = \qty{1.44}{}. $$
 
 *Second way.* The tables also print the logarithm of the constant of formation for each substance, $\log_{10}K_\mathrm{f}$. At 1000 K they have 10.461, 10.060 and 20.679. Logarithms of constants add as Gibbs energies do: $20.679 - 10.461 - 10.060 = 0.158$, and $10^{0.158} = 1.44$.
 :::
@@ -91,7 +91,7 @@ From an energy to a factor in $K$, at three temperatures. One weak bond between 
 Now turn the sentence around, because it has a hard side. No table is exact. If $\Delta G^\circ$ is wrong by 1 kJ/mol, $K$ is wrong by the factor $\mathrm{e}^{1/2.479} = 1.50$ at 25 °C. An error of 5.7 kJ/mol, one percent of a large formation energy, gives ten times too much or too little.
 
 How good is our $K$? The largest doubts come from the heats of formation. The committee CODATA gives ±0.17 kJ/mol for $\ce{CO}$, ±0.13 for $\ce{CO2}$ and ±0.04 for steam [@cox1989]. Suppose that these errors are independent. Then their squares add (Volume F3):
-$$ \delta = \sqrt{0.17^2 + 0.13^2 + 0.04^2} = \qty{0.22}{kJ/mol}. $$
+$$ \delta = \sqrt{\qty{0.17}{}^2 + \qty{0.13}{}^2 + \qty{0.04}{}^2} = \qty{0.22}{kJ/mol}. $$
 At 298 K this is a factor of $\mathrm{e}^{0.22/2.479} = 1.09$, so 9 percent in $K$. At 1000 K it is 2.6 percent. The entropies add a little more, and we leave them out. So we may write $K(\qty{1000}{K}) = 1.44 \pm 0.04$, and the digits 1.438 that a calculator shows promise too much. @fig:ext-error-becomes-factor draws the band for a larger error, 1 kJ/mol.
 
 ::: figure fig:ext-error-becomes-factor {fig=p3-12-error-becomes-factor width=1}
@@ -111,7 +111,7 @@ The constant of the water-gas reaction from the paper of 1945 (dots) and from th
 The new values are larger by about 5 percent. In energy this is 0.38 kJ/mol at 1000 K, and that is more than the 0.22 from above. Where did it come from? Compare the constants of formation, substance by substance. Those for steam and $\ce{CO2}$ have hardly moved. The whole change sits in $\ce{CO}$, and it is the same 0.02 in $\log_{10}K_\mathrm{f}$ at every temperature. A step in $\log K$ that does not depend on the temperature is a step in the entropy. Here it is 0.02 × 2.303 × 8.314, about 0.4 J/(K mol), and the whole entropy of $\ce{CO}$ is near 198 J/(K mol). So one small new value for the entropy of one gas moved the whole curve. Say which table you used, and never take one number from one table and the next from another.
 
 One dot does not fit. At 500 K the newer constant is larger by 9 percent, and at 400 and 600 K by 5. A constant that follows from smooth heats and entropies cannot make such a jump. Who is wrong? The paper answers this itself, because it prints the same information twice. Its Table 11 has $\log_{10}K = 2.10025$ for the reaction at 500 K, so $K = 126.0$. Its Table 8 has the constants of formation, and from them we get
-$$ 41.25820 - 16.25283 - 22.88551 = 2.11986, \qquad K = 131.8. $$
+$$ \qty{41.25820}{} - \qty{16.25283}{} - \qty{22.88551}{} = \qty{2.11986}{}, \qquad K = \qty{131.8}{}. $$
 With 131.8 the ratio is 1.045, as at all other temperatures. So the slip is in one row of Table 11, and it has nothing to do with chemistry. We know of no correction by the authors. In @lab:ext-water-gas you can find the row yourself. One wrong number among fourteen shows up as soon as you plot a ratio, and hardly ever when you read the column.
 
 We looked for constants that somebody *measured* with this reaction, in a source that everybody can open. We found none that we could read, so the figure has none.

@@ -1,0 +1,70 @@
+# F7, chapter 2. The ball of sixty carbon atoms, dark, that turns about one of its axes inside a pale copy that stays. The still picture is figs/F7/f7-02-ball-of-sixty.py.
+# The places are computed from the shape, with 1.45 angstroms on the edges of the five-sided faces and 1.40 on the others.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Axis (1 to 6 of order five, 7 of order three, 8 of order two)", vi: "Trục (1 đến 6 bậc năm, 7 bậc ba, 8 bậc hai)"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn the ball by, degrees", vi: "Quay quả cầu một góc, độ"}
+    min: 0
+    max: 360
+    step: 12
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: order
+    label: {en: "Order of the axis", vi: "Bậc của trục"}
+    digits: 0
+  - key: miss
+    label: {en: "Carbon atoms that find no old place", vi: "Số nguyên tử carbon không tìm được chỗ cũ"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. The dark ball covers the pale one. The red dot follows one atom."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Quả cầu đậm phủ kín quả cầu nhạt. Chấm đỏ đi theo một nguyên tử."
+  move:
+    en: "All sixty atoms have found an old place: a move."
+    vi: "Cả sáu mươi nguyên tử đều tìm được chỗ cũ: một phép đối xứng."
+  wrong:
+    en: "The pale ball shows between the dark lines: no move yet. Order five fits at 72°, order three at 120° and order two at 180°."
+    vi: "Quả cầu nhạt lộ ra giữa các nét đậm: chưa phải phép đối xứng. Bậc năm khớp ở 72°, bậc ba ở 120°, bậc hai ở 180°."
+checks:
+  - in: {pick: 1, by: 72, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 2, by: 144, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 3, by: 288, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 4, by: 216, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 5, by: 72, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 6, by: 144, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: move}
+  - in: {pick: 7, by: 120, turn: 0, tilt: 0}
+    out: {order: 3, miss: 0, say: move}
+  - in: {pick: 8, by: 180, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: move}
+  - in: {pick: 1, by: 36, turn: 0, tilt: 0}
+    out: {order: 5, miss: 60, say: wrong}
+  - in: {pick: 7, by: 180, turn: 0, tilt: 0}
+    out: {order: 3, miss: 48, say: wrong}
+  - in: {pick: 8, by: 72, turn: 0, tilt: 0}
+    out: {order: 2, miss: 60, say: wrong}
+  - in: {pick: 2, by: 0, turn: 0, tilt: 0}
+    out: {order: 5, miss: 0, say: start}

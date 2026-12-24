@@ -1,0 +1,20 @@
+# The enolate attacks the C=O of a second ester (move E of O2), and then methoxide leaves (move L).
+# Evidence: the general article on the Claisen condensation (en.wikipedia.org/wiki/Claisen_condensation), read.
+id: ester-enolate-and-ester
+name: the enolate of methyl ethanoate and methyl ethanoate
+states:
+  - smiles: "[O-:1][C:2]([O:8][CH3:9])=[CH2:3].[CH3:5][C:4]([O:6][CH3:10])=[O:7]"
+    xy: {1: [0, 1], 2: [0, 0], 8: [-0.866, -0.5], 9: [-1.732, 0], 3: [0.866, -0.5], 4: [3.4, 0], 5: [3.4, -1], 6: [4.266, -0.5], 10: [5.132, 0], 7: [3.4, 1]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3-4}
+      - {from: 4-7, to: 7}
+    then: "<=>"
+  - smiles: "[O:1]=[C:2]([O:8][CH3:9])[CH2:3][C:4]([CH3:5])([O:6][CH3:10])[O-:7]"
+    xy: {1: [0, 1], 2: [0, 0], 8: [-0.866, -0.5], 9: [-1.732, 0], 3: [0.866, -0.5], 4: [1.732, 0], 5: [1.732, -1], 6: [2.732, 0], 10: [3.4, -0.75], 7: [1.732, 1]}
+    arrows:
+      - {from: 7, to: 4-7}
+      - {from: 4-6, to: 6}
+    then: "<=>"
+  - smiles: "[O:1]=[C:2]([O:8][CH3:9])[CH2:3][C:4]([CH3:5])=[O:7].[O-:6][CH3:10]"
+    xy: {1: [0, 1], 2: [0, 0], 8: [-0.866, -0.5], 9: [-1.732, 0], 3: [0.866, -0.5], 4: [1.732, 0], 5: [2.598, -0.5], 7: [1.732, 1], 6: [3.7, 0.2], 10: [4.6, 0.6]}

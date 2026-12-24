@@ -17,7 +17,7 @@ Such an axis hides how large the differences are, so let us turn the constants i
 
 *Solution.* With much more ethoxide than bromide, its amount stays nearly the same, and @eq:sub-second-order becomes a law of the first order with the constant $k_2 c_\mathrm{Nu}$. The half-life is $0.693$, divided by $k_2 c_\mathrm{Nu}$. For bromomethane, $k_2 = \qty{0.0344}{L/(mol.s)}$, and so
 <!-- chb:allow U003 the numbers stand without their units, which cancel to seconds -->
-$$ t_{1/2} = \frac{0.693}{0.0344 \times 1} = \qty{20}{s}. $$
+$$ t_{1/2} = \frac{\qty{0.693}{}}{\qty{0.0344}{} \times 1} = \qty{20}{s}. $$
 In the same way bromoethane needs 6 minutes, 1-bromopropane 21 minutes, 1-bromo-2-methylpropane 3.3 hours, and 1-bromo-2,2-dimethylpropane 2.7 years.
 
 *Check.* The constant of the last one is $8.26 \times 10^{-9}$ L/(mol s), and this is 4.2 million times smaller than the first one. And 20 seconds times 4.2 million are $8.4 \times 10^{7}$ s, or 2.7 years.

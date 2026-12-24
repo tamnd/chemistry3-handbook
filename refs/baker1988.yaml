@@ -1,0 +1,16 @@
+key: baker1988
+type: article
+authors: [Edward N. Baker, Thomas Leon Blundell, John F. Cutfield, Eleanor Joy Dodson, George Guy Dodson, Dorothy Mary Crowfoot Hodgkin, Roderick E. Hubbard, Neil W. Isaacs, Colin D. Reynolds, Kiwako Sakabe, Norioshi Sakabe, Numminate M. Vijayan]
+title: "The structure of 2Zn pig insulin crystals at 1.5 Å resolution"
+journal: "Philosophical Transactions of the Royal Society of London. B, Biological Sciences"
+volume: "319"
+number: "1195"
+year: 1988
+pages: "369-456"
+doi: "10.1098/rstb.1988.0058"
+url: "https://doi.org/10.1098/rstb.1988.0058"
+accessed: 2026-12-24
+open: false
+note: "The summary and the entry 4INS of the Protein Data Bank were read, and not the paper. The data of the archive are free (CC0 1.0)."
+uses:
+  B1/04: "The letters and the three bridges of insulin."

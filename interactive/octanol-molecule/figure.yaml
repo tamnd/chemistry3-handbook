@@ -16,8 +16,8 @@ inputs:
     start: 10
   - key: tilt
     label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
-    min: -90
-    max: 90
+    min: -20
+    max: 20
     step: 5
     start: 15
 readout:

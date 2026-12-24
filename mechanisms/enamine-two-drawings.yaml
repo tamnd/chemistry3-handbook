@@ -1,0 +1,13 @@
+# One molecule and two drawings: the pair of nitrogen spreads over the C=C, and the outer carbon atom gets a share of the minus sign.
+# Evidence: Wikipedia, Enamine (refs/wikipediaenamine2026.yaml), read: the enamine gives its pair at this carbon atom.
+id: enamine-two-drawings
+name: two drawings of the enamine of acetone and morpholine
+states:
+  - smiles: "[CH2:1]=[C:2]([CH3:3])[N:5]1[CH2:6][CH2:7][O:8][CH2:9][CH2:10]1"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-0.866, -0.5], 5: [0.866, -0.5], 6: [1.732, 0], 7: [2.598, -0.5], 8: [2.598, -1.5], 9: [1.732, -2], 10: [0.866, -1.5]}
+    arrows:
+      - {from: 5, to: 2-5}
+      - {from: 1-2, to: 1}
+    then: "<->"
+  - smiles: "[CH2-:1][C:2]([CH3:3])=[N+:5]1[CH2:6][CH2:7][O:8][CH2:9][CH2:10]1"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-0.866, -0.5], 5: [0.866, -0.5], 6: [1.732, 0], 7: [2.598, -0.5], 8: [2.598, -1.5], 9: [1.732, -2], 10: [0.866, -1.5]}

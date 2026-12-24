@@ -1,0 +1,14 @@
+key: busey1953
+type: article
+authors: [R. H. Busey, W. F. Giauque]
+title: "The Heat Capacity of Mercury from 15 to 330 °K. Thermodynamic Properties of Solid Liquid and Gas. Heat of Fusion and Vaporization"
+journal: Journal of the American Chemical Society
+volume: 75
+number: 4
+pages: 806-809
+year: 1953
+doi: 10.1021/ja01100a014
+open: false
+note: Only the title was read, in the record of Crossref, on 2026-12-24.
+uses:
+  P6/04: The title only, as the place to look for later heats of solid mercury.
