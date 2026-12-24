@@ -13,7 +13,7 @@ The two boxes on the left. On the right a list of what one man, Zosimos, did acc
 
 Zosimos describes a tube so well that one could build it, and he dreams of a man of copper. Tycho Brahe measured the stars better than anybody before him, and he kept quiet about his furnaces. The maker of false gold was there as well, and the judge needed the balance for him. All of them stood in the same kind of room. So the box "mad" and the box "right" are not two kinds of people. They are two kinds of *sentences*, and one person can say both on one day.
 
-Al-Biruni did not believe that gold can be made. But he saw this about 1030: "many intelligent people are entirely given to alchemy, whilst ignorant people ridicule the art and its adepts" [@ray1902, page xxxiii]. To laugh is no proof that one has understood it.
+Al-Biruni did not believe that gold can be made. But he saw this about 1030: "many intelligent people are entirely given to alchemy, whilst ignorant people ridicule the art and its adepts" [@ray1902, pages xxxiii and xxxiv]. To laugh is no proof that one has understood it.
 
 The idea has a good root. There were many frauds, and the great goal was never reached. And the first chemists liked to tell the story like this, because it made them look new.
 :::
