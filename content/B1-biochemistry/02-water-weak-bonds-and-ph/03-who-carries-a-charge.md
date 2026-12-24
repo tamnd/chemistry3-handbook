@@ -71,7 +71,7 @@ Acetic acid has a $\mathrm{p}K_\mathrm{a}$ of 4.76. Which share still has its pr
 
 *Solution.* At pH 4.76 it is one half. At pH 3 the share *without* is $1/(1 + 10^{1.76}) = 0.017$, so 98 percent have the proton. At pH 7.2 the ratio of $\ce{A-}$ to $\ce{HA}$ is $10^{2.44} = 275$, so one in 276 has it, 0.4 percent.
 
-*Check.* From pH 3 to 7.2 the ratio must grow by $10^{4.2} = 15800$. At pH 3 it is $10^{-1.76} = 0.0174$, and $0.0174 \times 15800 = 275$.
+*Check.* From pH 3 to 7.2 the ratio must grow by $10^{4.2} = 15{,}800$. At pH 3 it is $10^{-1.76} = 0.0174$, and $0.0174 \times 15{,}800 = 275$.
 :::
 
 This last example explains an old use of vinegar. The form with the proton has no charge, so it can cross the oily skin of a cell. The form without it is held back by the water. In something sour most of the acid is neutral and slips in. Inside, at pH 7.2, it loses its proton at once and is caught there with its charge. The cell must then get rid of more and more protons. A food in vinegar keeps well for this reason and because of the low pH itself. The sum does not tell which food is safe to keep, and for how long. For that people follow tested recipes.

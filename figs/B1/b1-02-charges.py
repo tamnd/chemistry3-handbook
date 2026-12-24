@@ -249,7 +249,7 @@ def cups(c):
         for k, colour in enumerate((PURPLE, MIX, PINK)):
             x = 3.5 + 3.7 * k
             vessel(c, x, y, 2.5, 2.3, tint(colour, pale) if pale else colour, 0.68)
-            words(c, (x, y - 0.35), f"{letter}{k + 1}, " + ("juice only", "with drops", "with 5 mL")[k], "ink")
+            words(c, (x, y - 0.35), f"{letter}{k + 1}, " + ("juice only", "with drops", "with 5 mL" if letter == "W" else "with 10 mL")[k], "ink")
             if k == 1:
                 for v in (1.85, 2.25, 2.62):
                     disc_drop(c, x, y + v)

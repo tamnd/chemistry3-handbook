@@ -72,7 +72,7 @@ The pure water, A, takes the least. Then come D and B, and C takes the most.
 :::
 
 ::: solution exr:wat-four-cups
-A has no buffer. From pH 7.4 to 6.4 it takes less than a thousandth of a millimole. B and C have the same pH near the $\mathrm{p}K_\mathrm{a}$, and C has five times as much of the buffer. So C takes five times as much as B: 24 and 4.8 mmol. D has as much phosphate as C, but its pH is two units above the $\mathrm{p}K_\mathrm{a}$. Between 9.2 and 8.2 nearly all of it stays $\ce{HPO4^2-}$, and only 9 percent of the whole takes a proton away, from 99 to 91 percent without one. That is 8 percent or 4.1 mmol. So D takes less than B, although it has five times as much in it. A buffer needs both: the amount and the right place.
+A has no buffer. From pH 7.4 to 6.4 it takes less than a thousandth of a millimole. B and C have the same pH near the $\mathrm{p}K_\mathrm{a}$, and C has five times as much of the buffer. So C takes five times as much as B: 24 and 4.8 mmol. D has as much phosphate as C, but its pH is two units above the $\mathrm{p}K_\mathrm{a}$. Between 9.2 and 8.2 nearly all of it stays $\ce{HPO4^2-}$, and only 8 percent of the whole takes a proton up: the share without one goes from 99 to 91 percent. That is 4.1 mmol. So D takes less than B, although it has five times as much in it. A buffer needs both: the amount and the right place.
 :::
 
 ::: answer exr:wat-some-base

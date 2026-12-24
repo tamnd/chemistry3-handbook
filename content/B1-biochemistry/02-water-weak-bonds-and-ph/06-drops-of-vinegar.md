@@ -44,21 +44,21 @@ The six cups at the end of the lab. Above, the water. Below, the milk. The cup i
 1. **The juice.** The adult cuts 100 g of red cabbage into small pieces and pours 250 mL of warm water on it. Stir, wait for half an hour, and pour the juice through the coffee filter into the jar. Let it get cold.
 2. **The cups.** Put 50 mL of cold water from the tap into three cups and 50 mL of milk into the other three. Write W1, W2, W3 and M1, M2, M3 on them.
 3. **The colour.** Stir 10 mL of juice into each cup. Stand the cups on the white paper, away from the sun.
-4. **The two ends.** W1 and M1 stay as they are. Give W3 and M3 5 mL of vinegar each, and stir.
+4. **The two ends.** W1 and M1 stay as they are. Give W3 5 mL of vinegar and M3 10 mL, because the milk needs more, and stir.
 5. **The drops.** Fill the syringe with vinegar. Let one drop fall into W2, stir, and compare. Go on until W2 looks more like W3 than like W1. Write the number of drops down.
 6. **The milk.** Do the same with M2 between M1 and M3. If nothing has happened after 20 drops, give five drops at a time. Stop at 100 drops in any case.
 7. **A second eye.** Somebody who does not know the count says for each cup in the middle to which neighbour it belongs.
 
 | Cup | Our number | Yours |
 | --- | --- | --- |
-| W2, water | 2 to 10 drops, computed | |
+| W2, water | 2 to 15 drops, computed | |
 | M2, milk | more than the water, not measured | |
 
 :::
 
 ## Compare {#sec:wat-drops-compare}
 
-**The water.** One drop from a syringe has about 0.05 mL. Food vinegar of 5 percent has about 0.83 mol/L of acetic acid, so a drop brings 0.04 mmol. How much $\ce{HCO3-}$ your tap water has depends on the ground that it came through. We reckon with 1 to 4 mmol/L, and in 50 mL that is 0.05 to 0.2 mmol. To come down to pH 5, nearly all of it must take a proton, and only 63 percent of the acetic acid gives its proton away at this pH. This makes about 2 to 7 drops. Your eye adds some doubt, so we print 2 to 10. If your water is soft, a single drop may be too much.
+**The water.** One drop from a syringe has about 0.05 mL. Food vinegar of 5 percent has about 0.83 mol/L of acetic acid, so a drop brings 0.04 mmol. How much $\ce{HCO3-}$ your tap water has depends on the ground that it came through. We reckon with 1 to 4 mmol/L, and in 50 mL that is 0.05 to 0.2 mmol. To come down to pH 5, nearly all of it must take a proton, and only 63 percent of the acetic acid gives its proton away at this pH. This makes about 2 to 7 drops. But W3 stands near pH 3.3, so your eye may change its mind only at 4.5. There 35 percent of the acid gives its proton away, and the same sum makes 3 to 14 drops. So we print 2 to 15. If your water is soft, a single drop may be too much.
 
 **The milk.** Milk has much more in its safe. A litre has 30 to 35 g of protein [@wikipediamilk2026] with its many groups, and phosphate and citrate besides. So it should take more drops than the water. How many more, we do not know, and we did not want to print a number that nobody has measured for this lab. @fig:wat-lab-example shows how your result could look.
 

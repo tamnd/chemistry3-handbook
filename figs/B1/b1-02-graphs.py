@@ -130,9 +130,9 @@ def share_curve(c):
         assert abs(share(ka + 1, ka) - 0.909) < 1e-3
         c.path([at(*p) for p in curve(lambda x, k=ka: share(x, k), 0, 14)], color=colour, width=2.0, dash=dash)
         c.circle(at(ka, 0.5), 0.09, n=24, fill=colour, color="ink", width=0.6)
-        q = at(ka + 0.35, 0.5)
-        c.text((q[0], q[1] - 0.34), STRUT + name, pos="right", gap=0, color=colour, halo=True)
-        c.text((q[0], q[1] - 0.76), STRUT + f"{ka:g}", pos="right", gap=0, color=colour, halo=True)
+        side, q, up = ("left", at(ka - 0.3, 0.5), 0.78) if name == "acetic acid" else ("right", at(ka + 0.35, 0.5), -0.34)
+        c.text((q[0], q[1] + up), STRUT + name, pos=side, gap=0, color=colour, halo=True)
+        c.text((q[0], q[1] + up - 0.42), STRUT + f"{ka:g}", pos=side, gap=0, color=colour, halo=True)
 
 
 @figure("b1-02-with-and-without", size=(0.95 * FULL, 2.8), kind="graph",

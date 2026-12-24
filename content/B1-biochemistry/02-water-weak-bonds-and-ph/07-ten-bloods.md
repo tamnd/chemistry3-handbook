@@ -47,3 +47,5 @@ F and G have a perfect pH, and still they are not like A. In F both sides are a 
 ## Change one thing {#sec:wat-ten-change}
 
 Give each number of pair A a doubt of 5 percent. By how much does the pH change if both errors work against each other? Then do it when both have the same sign. Which of the two cases does the pH not notice at all?
+
+You should find a change of about 0.04 when the errors work against each other, and none when both have the same sign. The pH sees only the ratio. So an error that both numbers share stays hidden, and only the two numbers themselves can show it.

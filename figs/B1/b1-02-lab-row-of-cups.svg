@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-02-lab-row-of-cups from figs/B1/b1-02-charges.py, function cups; fig:wat-lab-row -->
-<metadata id="m3-figure">{"name": "b1-02-lab-row-of-cups", "source": "figs/B1/b1-02-charges.py", "function": "cups", "labels": ["fig:wat-lab-row"], "sha256": "09bae02c6738fa4e4866e43abc5976b162bbc20dbed262b21ce19db4fbf2dd33", "kind": "drawing", "alt": "Two rows of three cups on white paper. Above, the water: W1 is blue and violet, W2 is between violet and pink with drops falling into it, W3 is pink. Below, the milk: M1 is pale violet, M2 is between with drops, and M3 is pale pink."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-lab-row-of-cups", "source": "figs/B1/b1-02-charges.py", "function": "cups", "labels": ["fig:wat-lab-row"], "sha256": "1d73a11f3e887b1e1697dc077c791386f3e9a10830630c4e9ffb13266b0f0455", "kind": "drawing", "alt": "Two rows of three cups on white paper. Above, the water: W1 is blue and violet, W2 is between violet and pink with drops falling into it, W3 is pink. Below, the milk: M1 is pale violet, M2 is between with drops, and M3 is pale pink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,6 +84,9 @@
 </g>
 <g id="glyph-0-26">
 <path d="M 5.94 -1.03 C 5.98 -0.31 5.94 -0.3 5.36 -0.28 C 5.31 -0.22 5.31 -0.03 5.36 0.02 C 5.69 0.02 6.05 0 6.33 0 C 6.59 0 7 0.02 7.3 0.02 C 7.34 -0.03 7.34 -0.22 7.3 -0.28 C 6.69 -0.3 6.66 -0.34 6.61 -1.08 L 6.34 -4.86 C 6.3 -5.34 6.34 -5.47 6.95 -5.5 C 7.02 -5.55 7.02 -5.73 6.95 -5.8 L 5.78 -5.78 L 3.89 -1.23 C 3.84 -1.14 3.83 -1.11 3.81 -1.11 C 3.78 -1.11 3.77 -1.16 3.73 -1.23 L 1.89 -5.78 L 0.59 -5.8 C 0.55 -5.73 0.55 -5.55 0.59 -5.5 C 1.22 -5.47 1.27 -5.44 1.2 -4.77 L 0.84 -1.08 C 0.8 -0.55 0.69 -0.33 0.17 -0.28 C 0.12 -0.22 0.12 -0.03 0.17 0.02 C 0.45 0.02 0.73 0 0.95 0 C 1.16 0 1.52 0.02 1.8 0.02 C 1.84 -0.03 1.84 -0.22 1.8 -0.28 C 1.2 -0.33 1.16 -0.59 1.2 -1.09 L 1.55 -4.69 L 1.56 -4.69 L 3.41 -0.05 C 3.44 0.02 3.48 0.09 3.55 0.09 C 3.59 0.09 3.64 0.03 3.67 -0.05 L 5.69 -4.78 L 5.7 -4.78 Z M 5.94 -1.03 "/>
+</g>
+<g id="glyph-0-27">
+<path d="M 2.05 0.09 C 2.73 0.09 3.78 -0.61 3.78 -2.72 C 3.78 -3.59 3.56 -4.36 3.17 -4.88 C 2.94 -5.19 2.56 -5.47 2.08 -5.47 C 1.19 -5.47 0.34 -4.41 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.05 0.09 Z M 2.08 -5.14 C 2.23 -5.14 2.38 -5.09 2.48 -5 C 2.75 -4.77 3 -4.08 3 -2.89 C 3 -2.06 2.97 -1.5 2.84 -1.03 C 2.66 -0.3 2.22 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.73 1.67 -5.14 2.08 -5.14 Z M 2.08 -5.14 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -234,21 +237,22 @@
 <use xlink:href="#glyph-0-20" x="222.074" y="200.065"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="271.772" y="200.065"/>
-<use xlink:href="#glyph-0-21" x="279.278" y="200.065"/>
-<use xlink:href="#glyph-0-7" x="283.439" y="200.065"/>
+<use xlink:href="#glyph-0-26" x="269.692" y="200.065"/>
+<use xlink:href="#glyph-0-21" x="277.198" y="200.065"/>
+<use xlink:href="#glyph-0-7" x="281.358" y="200.065"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="287.643" y="200.065"/>
-<use xlink:href="#glyph-0-10" x="294.327" y="200.065"/>
-<use xlink:href="#glyph-0-2" x="296.751" y="200.065"/>
-<use xlink:href="#glyph-0-17" x="299.578" y="200.065"/>
+<use xlink:href="#glyph-0-0" x="285.563" y="200.065"/>
+<use xlink:href="#glyph-0-10" x="292.246" y="200.065"/>
+<use xlink:href="#glyph-0-2" x="294.671" y="200.065"/>
+<use xlink:href="#glyph-0-17" x="297.498" y="200.065"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="306.628" y="200.065"/>
+<use xlink:href="#glyph-0-6" x="304.548" y="200.065"/>
+<use xlink:href="#glyph-0-27" x="308.708" y="200.065"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-23" x="313.025" y="200.065"/>
-<use xlink:href="#glyph-0-24" x="320.093" y="200.065"/>
+<use xlink:href="#glyph-0-23" x="315.105" y="200.065"/>
+<use xlink:href="#glyph-0-24" x="322.173" y="200.065"/>
 </g>
 </svg>
