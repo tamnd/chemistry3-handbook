@@ -31,7 +31,7 @@ A piece of a chain, turned at two different places. On the left the turn is at t
 
 Which molecule meets serine 530 in each of the two cases?
 
-The same one. A brand is a name that a firm gives, and the other name says what the molecule is. The channel of the enzyme cannot read a packet. It meets a C=O with a good leaving group, and act 1 begins.
+The same one. A brand is a name that a firm gives, and the other name says what the molecule is. The channel of the enzyme cannot read a packet. It meets a C=O with a good leaving group, and act 1 begins (@sec:ser-cox).
 
 *Where the idea works.* Two tablets with the same molecule can still differ. One may dissolve faster, one may have a coat against the acid of the stomach, and the amounts can differ. So read the names on the packet, and ask in the pharmacy before you change anything.
 
@@ -43,7 +43,7 @@ The same one. A brand is a name that a firm gives, and the other name says what 
 
 Who has the lactamase?
 
-The bacterium. Resistance to an antibiotic is a property of bacteria. A health library of the United States says it in one sentence: antibiotic resistance does not mean that your body is resistant to antibiotics [@medlineplusresistance2026]. When many bacteria meet penicillin, those that can open the ring stay alive, and the next ones come from them. So the *next* infection may not be stopped, in you or in your neighbour, even if your neighbour never took a tablet.
+The bacterium. Resistance to an antibiotic is a property of bacteria. A health library of the United States says it in one sentence: antibiotic resistance does not mean that your body is resistant to antibiotics [@medlineplusresistance2026]. When many bacteria meet penicillin, those that can open the ring stay alive, and the next ones come from them (@sec:ser-lactamase). So the *next* infection may not be stopped, in you or in your neighbour, even if your neighbour never took a tablet.
 
 *Where the idea works.* A body can get used to some medicines, and doctors have a word for that. With an antibiotic it is the wrong picture, because the medicine does not aim at your body at all.
 

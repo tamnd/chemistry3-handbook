@@ -33,6 +33,7 @@ def table(folder, name):
 
 # ------------------------------------------------------------------------------- words and frames
 def words(c, x, y, text, colour="ink", pos="center", **kw):
+    text = text.replace(" %", r"\,\%")
     c.text((x, y), text if text.startswith("$") else STRUT + text, color=colour, pos=pos, gap=0, **kw)
 
 

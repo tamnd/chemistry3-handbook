@@ -76,10 +76,10 @@ title: Solutions
 - *(b)* SGAGFV and SGFVGA.
 - *(c)* Behind F there is one unit in the first chain and three in the second. So it is SGAGFV, Ser-Gly-Ala-Gly-Phe-Val.
 - *(d)* AG. It closes the gap between SGA and GFV. In the other chain it would be VG. @fig:ser-answer-order shows how the pieces lie over each other.
-:::
 
 ::: figure fig:ser-answer-order {fig=o2-14-answer-find-the-order width=1}
 The pieces laid over each other. In one place no piece of two units covers the joint, and there the knife has to help.
+:::
 :::
 
 ::: solution exr:ser-judge-three
@@ -99,7 +99,7 @@ C is a correct drawing of another molecule. The free amine is on glycine and the
 :::
 
 ::: solution exr:ser-why-not-mix
-- *(a)* Both have $\ce{-NH3+}$ and $\ce{-COO-}$. No nitrogen atom has a free pair, apart from a small share. And the carboxylate has the worst place on the ladder: O⁻ pushes hard, and nothing can leave.
+- *(a)* Both have an NH₃⁺ group and a COO⁻ group. No nitrogen atom has a free pair, apart from a small share. And the carboxylate has the worst place on the ladder: O⁻ pushes hard, and nothing can leave.
 - *(b)* The link is uphill. In water even a long wait ends with nearly all units apart.
 - *(c)* Alanine with X can give the acid end. So Ala-Gly and Ala-Ala. Gly-Ala is *not* among them, because glycine would have to give the acid end. He has made the wrong unit ready.
 - *(d)* Glycine needs coat A on its nitrogen atom and X at its acid end. Alanine needs a free nitrogen atom and coat B on its acid end. They are joined, and then both coats come off. Now there is one product.

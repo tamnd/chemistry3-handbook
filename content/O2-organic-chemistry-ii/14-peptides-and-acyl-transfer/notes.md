@@ -48,4 +48,4 @@ The half-life of aspirin in the blood and the life of the platelets are from one
 
 1. Clavulanic acid was patented in 1974 [@wikipediaclavulanic2026]. What speaks for a patent on a medicine, and what speaks against it? Think of the people who find it, of those who test it, and of those who need it.
 2. In some places antibiotics are given to healthy animals so that they grow faster. Who has the gain, and who pays, if you think of the lactamase?
-3. In a report you read "the yield of each step was essentially quantitative". Which two numbers do you ask for?
+3. In a report you read "each step gave nearly everything". Which two numbers do you ask for?
