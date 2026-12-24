@@ -1,0 +1,11 @@
+key: wikipedianakpump2026
+type: web
+title: "Sodium-potassium pump"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Sodium%E2%80%93potassium_pump
+accessed: 2026-12-24
+open: true
+note: "For each ATP three sodium ions go out and two potassium ions come in."
+uses:
+  B1/11: "The numbers of the pump."

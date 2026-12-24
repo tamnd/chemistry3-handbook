@@ -1,0 +1,15 @@
+key: merritt2009
+type: article
+authors: [Jeremy M. Merritt, Vladimir E. Bondybey, Michael C. Heaven]
+title: "Beryllium Dimer: Caught in the Act of Bonding"
+journal: Science
+volume: 324
+pages: "1548-1551"
+year: 2009
+doi: 10.1126/science.1174326
+url: https://doi.org/10.1126/science.1174326
+accessed: 2026-12-24
+open: false
+note: "We read the abstract only. It tells of more than 100 calculations on Be2 before, and that the measured spectrum reaches all bound levels of the vibration. It has no number for the depth."
+uses:
+  Q1/14: "That more than a hundred calculations disagreed before the spectrum was measured."

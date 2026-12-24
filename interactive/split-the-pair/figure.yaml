@@ -3,7 +3,7 @@
 # The still picture is figs/Q1/q1-08-split-the-pair.py.
 inputs:
   - key: protons
-    label: {en: "Protons in the nucleus: 1 is H⁻, 2 is helium", vi: "Số proton trong hạt nhân: 1 là H⁻, 2 là heli"}
+    label: {en: "Protons in the nucleus: 1 is H⁻, 2 is helium", vi: "Số proton trong hạt nhân: 1 là H⁻, 2 là helium"}
     min: 1
     max: 2
     step: 1
@@ -33,7 +33,7 @@ say:
     vi: "Hãy tách xa hơn nữa. Năng lượng vẫn còn giảm, vì hai electron ít gặp nhau hơn."
   best:
     en: "This is about the best split for helium. One electron is closer to the nucleus, and the other one is farther out."
-    vi: "Đây gần như là độ tách tốt nhất cho heli. Một electron ở gần hạt nhân hơn, electron kia ở xa hơn."
+    vi: "Đây gần như là độ tách tốt nhất cho helium. Một electron ở gần hạt nhân hơn, electron kia ở xa hơn."
   too-far:
     en: "This is too far. The tight cloud costs much motion, and the loose one loses its pull."
     vi: "Thế này là quá xa. Đám mây chặt tốn nhiều năng lượng chuyển động, còn đám mây lỏng mất lực hút."

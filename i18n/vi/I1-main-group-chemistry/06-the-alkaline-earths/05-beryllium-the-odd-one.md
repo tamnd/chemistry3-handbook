@@ -14,7 +14,7 @@ Trong mục này chúng ta phá một quy tắc của chương. Chúng ta đã n
 Beryllium bên cạnh magnesium và calcium. Trong năm hàng thì ở bốn hàng nó làm khác. Số liệu: [@wagman1982; @wikipediaberyllium2026].
 :::
 
-Hãy đi qua các hàng của @fig:ear-odd. Trong nước, ion beryllium có bốn phân tử nước quanh mình, magnesium có sáu, còn calcium có lẽ là tám [@wikipediametalions2026]. Beryllium oxide (beri oxit) phản ứng với acid, như mọi oxide của nhóm, nhưng nó còn phản ứng với cả base mạnh. Beryllium chloride (beri clorua) gồm những chuỗi có electron dùng chung, còn calcium chloride (canxi clorua) gồm các ion. Dung dịch của một muối beryllium có tính acid [@wikipediaberyllium2026].
+Hãy đi qua các hàng của @fig:ear-odd. Trong nước, ion beryllium có bốn phân tử nước quanh mình, magnesium có sáu, còn calcium có lẽ là tám [@wikipediametalions2026]. Beryllium oxide (beri oxit) phản ứng với acid, như mọi oxide của nhóm, nhưng nó còn phản ứng với cả base mạnh. Beryllium chloride (beri clorua) gồm những mạch có electron dùng chung, còn calcium chloride (canxi clorua) gồm các ion. Dung dịch của một muối beryllium có tính acid [@wikipediaberyllium2026].
 
 Nếu bạn đã đọc Chương 1 thì hai trong các nếp ấy làm bạn nhớ đến nhôm, kim loại đứng lệch sang phải một ô và xuống dưới một ô. Chương ấy nói sự giống nhau này đi được bao xa và dừng ở đâu. Ở đây chúng ta hỏi các nếp ấy từ đâu mà ra.
 

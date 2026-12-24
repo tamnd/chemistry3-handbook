@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-11-add-the-hydrogens from figs/F5/f5-11-hydrogens.py, function add; fig:gph-add-hydrogens -->
-<metadata id="m3-figure">{"name": "f5-11-add-the-hydrogens", "source": "figs/F5/f5-11-hydrogens.py", "function": "add", "labels": ["fig:gph-add-hydrogens"], "sha256": "7c4120bb80e2cf7ac7e3cdf13dbf35bb4a72535c156570f7d1859f511c5e9ea0", "kind": "drawing", "alt": "Acetone in three pictures. One: at each atom stands the number of its bonds, 1 at the outer carbons, 4 at the middle carbon, 2 at the oxygen. Two: the outer carbons get 3 hydrogens each, the others none. Three: the sum, three carbons, six hydrogens and one oxygen, gives the formula."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-add-the-hydrogens", "source": "figs/F5/f5-11-hydrogens.py", "function": "add", "labels": ["fig:gph-add-hydrogens"], "sha256": "6d297d8f1267d5df0183d9877300eeb972ba371b3b36f2ab40fcafd52d80b0a6", "kind": "drawing", "alt": "Acetone in three pictures. One: at each atom stands the number of its bonds, 1 at the outer carbons, 4 at the middle carbon, 2 at the oxygen. Two: the outer carbons get 3 hydrogens each, the others none. Three: the sum, three carbons, six hydrogens and one oxygen, gives the formula."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

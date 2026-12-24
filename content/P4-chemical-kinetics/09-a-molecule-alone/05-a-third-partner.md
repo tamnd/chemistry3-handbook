@@ -67,7 +67,7 @@ An oxygen atom, an oxygen molecule and a partner M. M is nearly always nitrogen 
 At 25 °C the constant is $5.7 \times 10^{-34}\ \mathrm{cm^6/s}$ for nitrogen as M and $6.1 \times 10^{-34}$ for oxygen [@atkinson2004, page 1473]. *How long does an oxygen atom live in the air at the ground, and at 30 km?*
 
 *Ground.* There are $2.46 \times 10^{19}$ molecules in a cubic centimetre, 21 percent of them $\ce{O2}$. The mean $k_0$ is $5.8 \times 10^{-34}$. The chance to be caught in one second is
-$$ 5.8 \times 10^{-34} \times 5.2 \times 10^{18} \times 2.46 \times 10^{19} = 7.4 \times 10^{4}\ \mathrm{s}^{-1}, $$
+$$ \qty{5.8e-34}{} \times \qty{5.2e18}{} \times \qty{2.46e19}{} = \qty{7.4e4}{s^{-1}}, $$
 so the atom lives for 14 millionths of a second.
 
 *How often did it meet $\ce{O2}$ in this time?* With $2.9 \times 10^{-10}\ \mathrm{cm^3/s}$ for all meetings it met one $1.5 \times 10^{9}$ times in a second. So it had 20,000 meetings before one held. Two that fit perfectly come together 20,000 times in vain.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o1-13-check-plan-an-ether from figs/O1/o1-13-check-plan-an-ether.py, function check_plan; fig:oxy-check-plan -->
-<metadata id="m3-figure">{"name": "o1-13-check-plan-an-ether", "source": "figs/O1/o1-13-check-plan-an-ether.py", "function": "check_plan", "labels": ["fig:oxy-check-plan"], "sha256": "d7dbdb7af553882b9e2efbdf102421028fdbc73ad4da52bb919b06a4e60ffb57", "kind": "structure", "alt": "Three ethers. 1: methoxycyclohexane. 2: 1-ethoxybutane. 3: 2-ethoxy-2-methylbutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-plan-an-ether", "source": "figs/O1/o1-13-check-plan-an-ether.py", "function": "check_plan", "labels": ["fig:oxy-check-plan"], "sha256": "e1d26280a11f353647062ccd7ab91d495be5d2419467f5d0955c0bf93e7d4223", "kind": "structure", "alt": "Three ethers. 1: methoxycyclohexane. 2: 1-ethoxybutane. 3: 2-ethoxy-2-methylbutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

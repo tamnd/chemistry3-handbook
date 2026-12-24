@@ -1,0 +1,11 @@
+key: uniprotinsulin2026
+type: dataset
+title: "Insulin, Bos taurus (P01317)"
+publisher: UniProt
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P01317.txt
+accessed: 2026-12-24
+open: true
+note: "The order of the units in the two chains of insulin from cattle and the places of the three sulfur bridges. CC BY 4.0."
+uses:
+  O2/14: "The map of insulin and the paper lab."

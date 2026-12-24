@@ -1,0 +1,16 @@
+key: mitchell2007
+type: article
+authors: [Alexander R. Mitchell]
+title: "R. Bruce Merrifield and Solid-Phase Peptide Synthesis: A Historical Assessment"
+journal: Biopolymers
+volume: 90
+number: 3
+year: 2008
+pages: 175-184
+doi: 10.1002/bip.20925
+url: https://www.osti.gov/servlets/purl/944322
+accessed: 2026-12-24
+open: true
+note: "The manuscript UCRL-JRNL-237037 was read: the pentapeptide in 11 months, the first chain of four units, the yields of bradykinin and oxytocin, the talk in 1962, the prize of 1984."
+uses:
+  O2/14: "The first chains on beads and their yields."

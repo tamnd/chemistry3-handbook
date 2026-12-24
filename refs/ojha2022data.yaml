@@ -1,0 +1,12 @@
+key: ojha2022data
+type: dataset
+authors: [Kasinath Ojha, Katharina Doblhoff-Dier, Marc Koper]
+title: "Double-layer structure of the Pt(111)-aqueous electrolyte interface - capacitance data"
+publisher: Zenodo
+year: 2022
+doi: 10.5281/zenodo.5834860
+accessed: 2026-12-23
+open: true
+note: "Current against potential for a platinum crystal in thin acid with perchlorate salts, version v1, licence CC BY 4.0. The folder data/P7/platinum-dip has the curves of two of its figures."
+uses:
+  P7/04: "The curves of the dip in six solutions and with four salts, for four figures and the data lab."
