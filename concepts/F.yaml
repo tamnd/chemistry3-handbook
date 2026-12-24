@@ -1676,14 +1676,14 @@
   term:
     en: fractional crystallisation
     vi: kết tinh phân đoạn
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram
   prerequisites: []
 - id: x-ray-line
   term:
     en: X-ray line
   forms:
     en: [X-ray lines]
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/03-the-roll-call
   prerequisites: [proton-number]
 - id: dual-use
   term:
