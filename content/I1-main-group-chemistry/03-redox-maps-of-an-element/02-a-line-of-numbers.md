@@ -58,7 +58,7 @@ $$ E^\circ = \frac{n_1E_1^\circ + n_2E_2^\circ + \dots}{n_1 + n_2 + \dots}. $$ {
 
 ::: example ex:fro-skipped (Three steps in one)
 From $\ce{ClO3-}$ to $\ce{Cl2}$ in acid the line has three steps. Chlorine goes from +5 to +3, to +1, to 0, with 2, 2 and 1 electrons at 1.157, 1.673 and 1.630 V. So
-$$ E^\circ = \frac{2 \times 1.157 + 2 \times 1.673 + 1 \times 1.630}{5} = \qty{1.458}{V}. $$
+$$ E^\circ = \frac{2 \times \qty{1.157}{} + 2 \times \qty{1.673}{} + 1 \times \qty{1.630}{}}{5} = \qty{1.458}{V}. $$
 Two tests come free with it. The result lies between the smallest and the largest of the three, as a mean must. And the plain mean of the three, 1.487, is a little different, because it forgets that two of the steps are worth two electrons.
 :::
 

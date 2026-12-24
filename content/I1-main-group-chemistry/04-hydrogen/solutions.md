@@ -100,7 +100,7 @@ The lattice enthalpy is 710.99 kJ/mol. The metal made up for it: its electron an
 
 ::: solution exr:hyd-ladder-of-potassium
 The steps up: $89.24 + 217.97 + 425.02 - 78.98 = \qty{653.25}{kJ/mol}$. The crystal lies at −57.74, so
-$$ 653.25 + 57.74 = \qty{710.99}{kJ/mol}. $$
+$$ \qty{653.25}{} + \qty{57.74}{} = \qty{710.99}{kJ/mol}. $$
 
 The crystal pays $915.3 - 711.0 = \qty{204.3}{kJ/mol}$ less than that of lithium, because the potassium ion is larger. The electron is $526.4 - 425.0 = \qty{101.4}{kJ/mol}$ cheaper, and the atoms are $159.4 - 89.2 = \qty{70.1}{kJ/mol}$ cheaper. Together that is 171.5.
 
@@ -125,7 +125,7 @@ About 33 million tonnes of hydrogen, about 220 million tonnes of $\ce{CO2}$, or 
 
 ::: solution exr:hyd-hydrogen-for-ammonia
 In $\ce{NH3}$ each nitrogen has three hydrogens. So 14.0 g of nitrogen go with 3.02 g of hydrogen:
-$$ 152 \times \frac{3\times1.008}{14.007} = 32.8. $$
+$$ 152 \times \frac{3\times\qty{1.008}{}}{\qty{14.007}{}} = \qty{32.8}{}. $$
 
 The unit is a million tonnes, as in the problem. This agrees with the 34 million tonnes of the text, which are for another year and another source.
 

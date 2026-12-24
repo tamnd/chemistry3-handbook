@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: liquid
-    label: {en: "Solvent: 1 diethyl ether, 2 ethyl acetate", vi: "Dung môi: 1 đietyl ete, 2 etyl axetat"}
+    label: {en: "Solvent: 1 diethyl ether, 2 ethyl acetate", vi: "Dung môi: 1 diethyl ether, 2 ethyl acetate"}
     min: 1
     max: 2
     step: 1

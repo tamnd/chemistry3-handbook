@@ -112,7 +112,7 @@ $$ \sum_i z_i\, c_i = \sum_j z_j\, T_j . $$ {#eq:eqc-charge}
 
 ::: example ex:eqc-charge (Is the recipe neutral?)
 For the well water the right side is, in mmol/L,
-$$ 4.7 \times 1 + 2.0 \times 2 - 4.2 \times 2 - 0.1 \times 3 + 0.2 \times 0 = 4.7 + 4.0 - 8.4 - 0.3 = 0. $$
+$$ \qty{4.7}{} \times 1 + \qty{2.0}{} \times 2 - \qty{4.2}{} \times 2 - \qty{0.1}{} \times 3 + \qty{0.2}{} \times 0 = \qty{4.7}{} + \qty{4.0}{} - \qty{8.4}{} - \qty{0.3}{} = 0. $$
 So the water will be neutral, whatever the constants are.
 :::
 

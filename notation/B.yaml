@@ -1,0 +1,195 @@
+# The notation of shelf B, Biological chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. B1 is the first volume of the shelf. It takes the letters of P1, P2 and O1 for amounts, energies, constants and rates. Later volumes add their own below.
+
+conventions:
+  - "Rates are r and r_max, as in P2 and P4. Most books of biochemistry write v and V_max, and Chapter 8 says so once."
+  - "E, S, ES, P and I are upright: enzyme, substrate, the two together, product and inhibitor. [E]_0 is all the enzyme, free and bound."
+  - "One letter has more than one job, and the noun always stands beside it: P is a permeability in italics and a product or an atom of phosphorus upright, and p is a partial pressure."
+  - "α and β name a helix and a strand, the chains of haemoglobin, and the two hands of the first carbon atom of a ring sugar. The noun stands with the letter each time."
+  - "A pressure of oxygen is in kPa with mmHg in round brackets, because reports on blood print both. 1 kPa is 7.50 mmHg."
+  - "The Gibbs energy of folding goes from the unfolded to the folded form, so a stable protein has a negative number."
+  - "The prime in ΔG°′ says that the standard state has pH 7. A standard value and a value in a cell never stand in one column without a heading."
+  - "Amino acids have three letters in the text, as in Glu 35, and one letter in sequences and tables. The number is the number in the file of the Protein Data Bank."
+  - "A peptide is written from the amino end to the acid end, and a nucleic acid from 5′ to 3′. A figure marks both ends."
+  - "A drawing of a molecule with an acid or a base group says its pH. The default is 7.4."
+  - "Four colours stand for four groups of side chains, each with a sign: oily is ochre with a drop, polar green with a dot, positive blue with a plus, negative red with a minus. The helper figs/B1/_b1.py has them."
+  - "A figure that shows sizes says how many times larger it is, or that it is not to scale."
+  - "Each curve says whether it is measured, computed or invented, and each structure names its file, as in \"from 1UBQ\"."
+  - "A ribbon is a drawing of the chain and no thing."
+  - "A molecule has no wishes. An enzyme does not want, know, recognise or choose: the text says what fits, what is held and for how long."
+  - "Lengths of the size of a protein are in nm, and bonds and distances in a structure are in Å. 1 nm is 10 Å."
+
+symbols:
+  # B1 Biochemistry
+  - latex: 'N'
+    macro: ""
+    meaning: "number of molecules, or number of residues in a chain"
+    concept: ""
+    volume: B1/01-the-cell-as-a-chemist-sees-it
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: "molar mass, in g/mol"
+    concept: molar-mass
+    volume: B1/01-the-cell-as-a-chemist-sees-it
+    local: false
+  - latex: 'd'
+    macro: ""
+    meaning: "distance between the middles of two neighbours"
+    concept: macromolecular-crowding
+    volume: B1/01-the-cell-as-a-chemist-sees-it
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: "distance that a molecule has to go"
+    concept: ""
+    volume: B1/01-the-cell-as-a-chemist-sees-it
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: "diffusion coefficient: how fast a molecule wanders, in µm²/s"
+    concept: diffusion
+    volume: B1/01-the-cell-as-a-chemist-sees-it
+    local: false
+  - latex: 'z'
+    macro: ""
+    meaning: "mean charge of a molecule, in charges of a proton, with its sign; in Chapter 13 the whole number of charges of one ion"
+    concept: ""
+    volume: B1/03-amino-acids
+    local: false
+  - latex: '\mathrm{pI}'
+    macro: ""
+    meaning: "isoelectric point: the pH at which the mean charge is zero"
+    concept: isoelectric-point
+    volume: B1/03-amino-acids
+    local: false
+  - latex: '\varphi'
+    macro: ""
+    meaning: "first turn angle of a residue, about the bond from N to Cα"
+    concept: dihedral-angle
+    volume: B1/04-the-peptide-chain
+    local: false
+  - latex: '\psi'
+    macro: ""
+    meaning: "second turn angle of a residue, about the bond from Cα to C′"
+    concept: dihedral-angle
+    volume: B1/04-the-peptide-chain
+    local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: "turn angle of the peptide bond, near 180°"
+    concept: dihedral-angle
+    volume: B1/04-the-peptide-chain
+    local: false
+  - latex: 'T_\mathrm{m}'
+    macro: ""
+    meaning: "melting temperature: half of the molecules are unfolded, or half of the strands are apart"
+    concept: ""
+    volume: B1/05-folding
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: "partial pressure of oxygen, in kPa"
+    concept: ""
+    volume: B1/06-haemoglobin
+    local: false
+  - latex: 'Y'
+    macro: ""
+    meaning: "share of the seats that are taken, between 0 and 1; the text says saturation"
+    concept: ligand-binding-curve
+    volume: B1/06-haemoglobin
+    local: false
+  - latex: 'p_{50}'
+    macro: ""
+    meaning: "pressure at which half of the seats are taken, in kPa"
+    concept: ligand-binding-curve
+    volume: B1/06-haemoglobin
+    local: false
+  - latex: 'n_\mathrm{H}'
+    macro: ""
+    meaning: "Hill number: the steepness of a binding curve at its middle; not the number of seats"
+    concept: hill-coefficient
+    volume: B1/06-haemoglobin
+    local: false
+  - latex: 'k_\mathrm{un}'
+    macro: ""
+    meaning: "rate constant of a reaction without the enzyme, in 1/s"
+    concept: rate-constant
+    volume: B1/07-what-an-enzyme-does
+    local: false
+  - latex: 'k_\mathrm{cat}'
+    macro: ""
+    meaning: "turnover number: how many molecules one enzyme changes in a second when it is full"
+    concept: turnover-number
+    volume: B1/07-what-an-enzyme-does
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "rate of a reaction, in mmol/(L min) or µmol/(L s)"
+    concept: rate-of-reaction
+    volume: B1/07-what-an-enzyme-does
+    local: false
+  - latex: 'k_1'
+    macro: ""
+    meaning: "rate constant for the joining of enzyme and substrate, in L/(mol s)"
+    concept: rate-constant
+    volume: B1/08-michaelis-menten-kinetics
+    local: false
+  - latex: 'k_{-1}'
+    macro: ""
+    meaning: "rate constant for the parting of enzyme and substrate, in 1/s"
+    concept: rate-constant
+    volume: B1/08-michaelis-menten-kinetics
+    local: false
+  - latex: 'K_\mathrm{M}'
+    macro: ""
+    meaning: "Michaelis constant, in mmol/L: the concentration of the substrate at half of the highest rate"
+    concept: michaelis-constant
+    volume: B1/08-michaelis-menten-kinetics
+    local: false
+  - latex: 'r_\mathrm{max}'
+    macro: ""
+    meaning: "highest rate: all the enzyme is full"
+    concept: ""
+    volume: B1/08-michaelis-menten-kinetics
+    local: false
+  - latex: 'K_\mathrm{I}'
+    macro: ""
+    meaning: "constant of an inhibitor, in mmol/L: the concentration that doubles the apparent Michaelis constant when the two need the same place"
+    concept: competitive-inhibition
+    volume: B1/09-inhibitors
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: "permeability of a membrane, in cm/s; the product P is upright"
+    concept: membrane-permeability
+    volume: B1/11-lipids-and-membranes
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: "absorbance"
+    concept: ""
+    volume: B1/12-nucleic-acids
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: "reaction quotient"
+    concept: ""
+    volume: B1/14-the-paths-of-energy
+    local: false
+  - latex: '\Delta G^{\circ\prime}'
+    macro: ""
+    meaning: "standard Gibbs energy of reaction at pH 7, for one mole"
+    concept: gibbs-energy
+    volume: B1/14-the-paths-of-energy
+    local: false

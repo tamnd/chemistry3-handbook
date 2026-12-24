@@ -22,16 +22,16 @@ say:
     vi: "Đỉnh cầu thang: một mol lưu huỳnh, 32 g. Chưa có nhiệt."
   dioxide:
     en: "Sulfur dioxide. The first step is the highest of the four."
-    vi: "Lưu huỳnh đioxit. Bậc đầu tiên là bậc cao nhất trong bốn bậc."
+    vi: "Sulfur dioxide. Bậc đầu tiên là bậc cao nhất trong bốn bậc."
   trioxide:
     en: "Sulfur trioxide, with half a molecule of oxygen more for each sulfur atom."
-    vi: "Lưu huỳnh trioxit, thêm nửa phân tử oxi cho mỗi nguyên tử lưu huỳnh."
+    vi: "Sulfur trioxide, thêm nửa phân tử oxygen cho mỗi nguyên tử lưu huỳnh."
   acid:
     en: "The trioxide has met water. This is the pure acid."
-    vi: "Trioxit đã gặp nước. Đây là axit nguyên chất."
+    vi: "Sulfur trioxide đã gặp nước. Đây là acid nguyên chất."
   thin:
     en: "The acid thinned with much water. This last step gives nearly a sixth of the whole."
-    vi: "Axit đã pha loãng với nhiều nước. Bậc cuối này cho gần một phần sáu tổng lượng nhiệt."
+    vi: "Acid đã pha loãng với nhiều nước. Bậc cuối này cho gần một phần sáu tổng lượng nhiệt."
 # By hand: 296.8 + 98.9 = 395.7, + 132.4 = 528.1, + 95.3 = 623.4. These are the sums of the table in the chapter.
 checks:
   - in: {step: 0}
