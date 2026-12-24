@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-12-light-splits-chlorine from figs/O1/o1-12-light-splits-chlorine.py, function light_splits_chlorine; fig:rad-light -->
-<metadata id="m3-figure">{"name": "o1-12-light-splits-chlorine", "source": "figs/O1/o1-12-light-splits-chlorine.py", "function": "light_splits_chlorine", "labels": ["fig:rad-light"], "sha256": "6b2d6f89cd12284c6fcdbc73d704f80f5bebc2d501835e07a24e53c79ef4d11b", "kind": "drawing", "alt": "Above, a wave of light comes from the left to a chlorine molecule of two balls, and two chlorine atoms with one dot each fly apart. Below, a strip of the colours from 380 to 700 nanometres. Light left of 493 nanometres, violet and blue, can split chlorine. Light left of 620 nanometres can split bromine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-light-splits-chlorine", "source": "figs/O1/o1-12-light-splits-chlorine.py", "function": "light_splits_chlorine", "labels": ["fig:rad-light"], "sha256": "0ac071eacd7776b5ea0d60667ca13cb9fe3ce3c3c71862305d809cd08d10e048", "kind": "drawing", "alt": "Above, a wave of light comes from the left to a chlorine molecule of two balls, and two chlorine atoms with one dot each fly apart. Below, a strip of the colours from 380 to 700 nanometres. Light left of 493 nanometres, violet and blue, can split chlorine. Light left of 620 nanometres can split bromine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
