@@ -46,7 +46,7 @@ chbFigure("halogen-patterns", (function () {
         out.push(text("num", x, Y(h, 100) - 4, h < 1 ? t.num(h, 1) : t.num(h, 0)));
         out.push(text("num", x, FOOT + 15, j ? "M+" + 2 * j : "M"));
       });
-      out.push(text("lab", 6, 16, vi ? "% của vạch cao nhất" : "% of the tallest bar", "start"));
+      out.push(text("lab", 6, 16, vi ? "% của cột cao nhất" : "% of the tallest bar", "start"));
       out.push(text("lab", (X0 + X1) / 2, FOOT + 34, vi ? "số đơn vị nặng hơn ion nhẹ nhất" : "units above the lightest ion"));
       return out.join("");
     }

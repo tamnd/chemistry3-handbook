@@ -2,13 +2,13 @@
 # particles stand for the 2.5 mmol of the acid. The still picture is figs/P2/p2-09-titration-weak.py.
 inputs:
   - key: v
-    label: {en: "Sodium hydroxide added, mL", vi: "Thể tích natri hydroxide thêm vào, mL"}
+    label: {en: "Sodium hydroxide added, mL", vi: "Thể tích sodium hydroxide thêm vào, mL"}
     min: 0
     max: 40
     step: 0.1
     start: 12.5
   - key: pka
-    label: {en: "p<var>K</var><sub>a</sub> of the acid", vi: "p<var>K</var><sub>a</sub> của axit"}
+    label: {en: "p<var>K</var><sub>a</sub> of the acid", vi: "p<var>K</var><sub>a</sub> của acid"}
     min: 3.5
     max: 9.5
     step: 0.01
@@ -19,11 +19,11 @@ readout:
     unit: ""
     digits: 2
   - key: acid
-    label: {en: "Molecules of the acid", vi: "Phân tử axit"}
+    label: {en: "Molecules of the acid", vi: "Phân tử acid"}
     unit: "%"
     digits: 1
   - key: base
-    label: {en: "Ions of the base", vi: "Ion bazơ"}
+    label: {en: "Ions of the base", vi: "Ion base"}
     unit: "%"
     digits: 1
   - key: oh
@@ -33,22 +33,22 @@ readout:
 say:
   start:
     en: "A weak acid and nothing else. Few of its molecules have given their proton away."
-    vi: "Chỉ có một axit yếu. Rất ít phân tử của nó đã cho proton."
+    vi: "Chỉ có một acid yếu. Rất ít phân tử của nó đã cho proton."
   first:
     en: "The first drops make the first ions of the base. The ratio is still far from one, so the pH climbs."
-    vi: "Những giọt đầu tạo ra những ion bazơ đầu tiên. Tỉ số còn xa một, nên pH tăng nhanh."
+    vi: "Những giọt đầu tạo ra những ion base đầu tiên. Tỉ số còn xa một, nên pH tăng nhanh."
   buffer:
     en: "A buffer. Each hydroxide ion turns one molecule of the acid into one ion of the base, and the pH moves slowly."
-    vi: "Đây là dung dịch đệm. Mỗi ion hydroxide biến một phân tử axit thành một ion bazơ, và pH thay đổi chậm."
+    vi: "Đây là dung dịch đệm. Mỗi ion hydroxide biến một phân tử acid thành một ion base, và pH thay đổi chậm."
   near:
     en: "Little of the acid is left. The buffer is near its end, and the pH climbs faster and faster."
-    vi: "Axit còn rất ít. Dung dịch đệm sắp hết tác dụng, và pH tăng càng lúc càng nhanh."
+    vi: "Acid còn rất ít. Dung dịch đệm sắp hết tác dụng, và pH tăng càng lúc càng nhanh."
   equal:
     en: "The equivalence point. The hydroxide is as much as the acid was, and only the base partner is left. So the pH is above 7."
-    vi: "Điểm tương đương. Lượng hydroxide bằng lượng axit ban đầu, và chỉ còn bazơ của cặp. Vì thế pH lớn hơn 7."
+    vi: "Điểm tương đương. Lượng hydroxide bằng lượng acid ban đầu, và chỉ còn base của cặp. Vì thế pH lớn hơn 7."
   after:
     en: "There is no acid left to take the new hydroxide, so it stays free and sets the pH."
-    vi: "Không còn axit để nhận hydroxide mới, nên nó ở dạng tự do và quyết định pH."
+    vi: "Không còn acid để nhận hydroxide mới, nên nó ở dạng tự do và quyết định pH."
 # By another way: the positive root of the cubic of the balance, with 50 digits.
 checks:
   - in: {v: 0, pka: 4.76}

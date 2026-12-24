@@ -1,0 +1,31 @@
+code: O2
+title: Organic Chemistry II
+description: >-
+  A stick of cinnamon, a bean of vanilla and a slice of cucumber smell of three different things, and in each of the three molecules the same two atoms do the work: C=O. This volume shows that this group does four things only. A partner adds to it, a group leaves, a proton goes from the carbon beside it, and the enolate that is left attacks. With these four moves you follow a molecule that catches light in your eye, a cell that builds a sugar from two halves, and the ring of benzene that keeps its own calm. You read the ring of glucose, and you see that aspirin and penicillin do one and the same trick. At the end you draw two dozen reactions on one large sheet from memory, and you plan a small molecule backwards on paper.
+slug: organic-chemistry-ii
+level: undergraduate
+year: 2
+budget: 500                      # the plan counts 740; Chapters 1 and 2 are built and counted first (docs/plan/volumes/O2.md, Section 2.3)
+prerequisites: [O1, P2]
+math3: []
+phys3: []
+cas: [21, 25]
+units: SI
+lean_lib: O2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-one-group-four-moves
+  - 02-addition
+  - 03-nitrogen-meets-carbonyl
+  - 04-carbon-and-hydride
+  - 05-acyl-substitution
+  - 06-the-alpha-carbon
+  - 07-aldol-and-claisen
+  - 08-conjugate-addition
+  - 09-benzene
+  - 10-substitution-on-the-ring
+  - 11-other-ways-to-change-a-ring
+  - 12-amines
+  - 13-sugars
+  - 14-peptides-and-acyl-transfer
+  - 15-the-second-map

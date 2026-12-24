@@ -27,7 +27,7 @@ The text of the volume has the licence CC BY-NC-SA 4.0: share it and change it, 
 The data labs and many figures use measurements of other people. Each set stands in `data/O1` with a script that gets it or checks it, the licence that we read, and a note on its errors. The tables of the old papers were typed two times from the page. A program compared the two typings, and no person has checked them against the paper yet.
 
 | Folder | What was measured | Source |
-| ---------------- | ------------------------------------ | ------------ |
+| ---------------- | ------------------------ | ------------------------ |
 | `a-values` | the price of the upright place, two tables | [@wikipediaavalue2026; @ubcavalues2012] |
 | `acids-o1` | 35 values for the strength of acids in water, two of them for a second proton | [@iupac2026] |
 | `angles-1937` | the turn of light by two halides and by what forms from them | [@hughes1937octyl; @hughes1937phenyl] |

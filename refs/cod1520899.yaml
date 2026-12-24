@@ -1,0 +1,11 @@
+key: cod1520899
+type: web
+title: "Crystallography Open Database, entry 1520899: dipotassium nonahydridorhenate(VII)"
+publisher: Crystallography Open Database
+year: 1999
+url: https://www.crystallography.net/cod/1520899.html
+accessed: 2026-12-24
+open: true
+note: "P -6 2 m; the entry gives no temperature. It takes the places of the atoms from W. Bronger, L. à Brassard, P. Müller, B. Lebech and T. Schultz, volume 625 of 1999, pages 1143 to 1146, with the title K2ReH9, eine Neubestimmung der Struktur. The entry leaves the name of the journal out."
+uses:
+  I2/01: "Nine hydrogen atoms round rhenium, 167.3 to 170.3 pm, computed from the cell."
