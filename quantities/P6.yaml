@@ -224,3 +224,43 @@
   dim: 1
   unit: 1
   home: P6/01-why-do-big-numbers-behave
+- symbol: \nu_i
+  name: stoichiometric number
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: q_i^\circ
+  name: sum over the states of one molecule in the room of its gas at one bar, for one mole
+  dim: N^-1
+  unit: 1/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: q^\circ
+  name: sum over the states of one molecule in the room of its gas at one bar, for one mole
+  dim: N^-1
+  unit: 1/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: U_i
+  name: mean energy of one mole above its lowest level
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: s_i
+  name: symmetry number
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: x
+  name: share of the molecules that have changed
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: r
+  name: length of a bond
+  dim: L
+  unit: m
+  home: P6/07-equilibrium-from-spectra
+- symbol: k_\mathrm{f}
+  name: force constant
+  dim: M T^-2
+  unit: N/m
+  home: P6/07-equilibrium-from-spectra
