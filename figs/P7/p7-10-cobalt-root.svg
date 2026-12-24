@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p7-10-cobalt-root from figs/P7/p7-10-cobalt-root.py, function root; fig:duk-cobalt-root -->
-<metadata id="m3-figure">{"name": "p7-10-cobalt-root", "source": "figs/P7/p7-10-cobalt-root.py", "function": "root", "labels": ["fig:duk-cobalt-root"], "sha256": "2dae1c519dee612f31fec54193904fd371266289e2bb71a2d1ce43cadadf53ae", "kind": "graph", "alt": "The height of the first peak in microamperes against the root of the scan speed. Six dots from 18 at 0.45 to 57 at 1.41 lie on a straight line through zero. A dashed curve through the first dot bends up and leaves the picture at a root of about 0.95."}</metadata>
+<metadata id="m3-figure">{"name": "p7-10-cobalt-root", "source": "figs/P7/p7-10-cobalt-root.py", "function": "root", "labels": ["fig:duk-cobalt-root"], "sha256": "a9639fb3a840410840e556ae8637012a3b22665c6cc759ea8972dd1748109402", "kind": "graph", "alt": "The height of the first peak in microamperes against the root of the scan speed. Six dots from 18 at 0.45 to 57 at 1.41 lie on a straight line through zero. A dashed curve through the first dot bends up and leaves the picture at a root of about 0.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -299,26 +299,26 @@
 <use xlink:href="#glyph-1-6" x="203.553" y="66.331"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-8" x="289.708" y="111.534"/>
+<use xlink:href="#glyph-1-8" x="249.431" y="123.592"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-20" x="296.038" y="111.534"/>
-<use xlink:href="#glyph-1-8" x="302.726" y="111.534"/>
-<use xlink:href="#glyph-1-18" x="306.817" y="111.534"/>
-<use xlink:href="#glyph-1-15" x="309.181" y="111.534"/>
+<use xlink:href="#glyph-1-20" x="255.761" y="123.592"/>
+<use xlink:href="#glyph-1-8" x="262.449" y="123.592"/>
+<use xlink:href="#glyph-1-18" x="266.54" y="123.592"/>
+<use xlink:href="#glyph-1-15" x="268.904" y="123.592"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-11" x="316.003" y="111.534"/>
-<use xlink:href="#glyph-1-1" x="320.533" y="111.534"/>
+<use xlink:href="#glyph-1-11" x="275.726" y="123.592"/>
+<use xlink:href="#glyph-1-1" x="280.256" y="123.592"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-5" x="325.108" y="111.534"/>
-<use xlink:href="#glyph-1-6" x="329.11" y="111.534"/>
+<use xlink:href="#glyph-1-5" x="284.831" y="123.592"/>
+<use xlink:href="#glyph-1-6" x="288.833" y="123.592"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-2" x="334.84" y="111.534"/>
-<use xlink:href="#glyph-1-4" x="337.669" y="111.534"/>
-<use xlink:href="#glyph-1-22" x="342.486" y="111.534"/>
-<use xlink:href="#glyph-1-6" x="344.912" y="111.534"/>
+<use xlink:href="#glyph-1-2" x="294.563" y="123.592"/>
+<use xlink:href="#glyph-1-4" x="297.392" y="123.592"/>
+<use xlink:href="#glyph-1-22" x="302.209" y="123.592"/>
+<use xlink:href="#glyph-1-6" x="304.635" y="123.592"/>
 </g>
 </svg>

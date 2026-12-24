@@ -85,7 +85,7 @@ The second peak, measured from zero, is 0.69 to 0.70 times the first one at each
 Now the same people added a second substance, bromobutane. The form with $\ce{Co+}$ reacts with it: it takes over the carbon chain and becomes a new molecule [@sheng2024]. What do you expect to happen to the second peak?
 
 ::: figure fig:duk-product-taken-away {fig=p7-10-product-taken-away width=1}
-Without bromobutane at 0.20 V/s (dashed), and with 20 mmol/L of it at 0.10 V/s (solid). Each curve is divided by the root of its speed. The first peak stays, and the second is nearly gone. Data: Sheng and others, 2024, CC BY 4.0 [@sheng2024data]; divided by us.
+Without bromobutane at 0.20 V/s (dashed), and with 20 mmol/L of it at 0.10 V/s (solid). Each curve is divided by the root of its speed, so two different speeds may share one graph. The first peak stays, and the second is nearly gone. Data: Sheng and others, 2024, CC BY 4.0 [@sheng2024data]; divided by us.
 :::
 
 The metal still does its part, so the first peak is there. But when the potential comes back, hardly any product is waiting. Somebody has taken it away.

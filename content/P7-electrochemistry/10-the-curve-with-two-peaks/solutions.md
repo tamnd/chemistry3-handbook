@@ -29,7 +29,7 @@ title: Solutions
 1. The glass holds the oxidized form, the one with $\ce{Co^{2+}}$. The first thing that can happen is that it takes an electron. This is a reduction, and it is negative in this book.
 2. The current goes into $D$ with its square: 8 percent.
 3. The speed grows four times, so the peak should double. It goes from 17.8 to 35.9 µA, 2.02 times.
-4. It comes back. At 50 V/s only some hundredths of a second pass between the two peaks, and most of the product has not yet met a bromobutane. From zero one expects nearly the 0.7 of the liquid without it.
+4. It comes back. At 50 V/s only about a hundredth of a second passes between the two peaks, and most of the product has not yet met a bromobutane. From zero one expects nearly the 0.7 of the liquid without it.
 :::
 
 ::: answer chk:what-pushes-the-peaks-apart

@@ -27,4 +27,4 @@ def root(c):
     f.curve((xs, [FILM * x * x for x in xs]), color="ink", width=1.6, dash="dashed")
     measured(c, [f(*p) for p in DOTS], r=0.1)
     c.text(f(0.84, 64), STRUT + "a film would do this", pos="left", gap=4)
-    c.text(f(1.2, 45), STRUT + "a walk does this", pos=315, gap=4, color="accent")
+    c.text(f(1.0, 38.5), STRUT + "a walk does this", pos=315, gap=4, color="accent")
