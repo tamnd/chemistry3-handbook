@@ -28,16 +28,46 @@ orbital quantum number: số lượng tử phụ
 distance from the nucleus: khoảng cách tới hạt nhân
 dipole moment: moment lưỡng cực
 speed of a particle: tốc độ của một hạt
+height in a column of grains: độ cao trong một cột hạt
+electric field strength: cường độ điện trường
+magnetic flux density: cảm ứng từ
+length of the plates: chiều dài của hai bản
+share of the atoms with the first mass: phần nguyên tử có khối lượng thứ nhất
+share of the atoms with the second mass: phần nguyên tử có khối lượng thứ hai
 mass number: số khối
 kinetic energy: động năng
+Rydberg constant of hydrogen: hằng số Rydberg của hydrogen
 principal quantum number: số lượng tử chính
+speed of light in empty space: tốc độ ánh sáng trong chân không
+distance between the slits of a grating: khoảng cách giữa hai khe của cách tử
+angle of a line of light from the straight way: góc lệch của một vạch sáng so với đường đi thẳng
 magnetic quantum number: số lượng tử từ
 spin quantum number: số lượng tử spin
+depth of a level, the energy that frees one electron from it: độ sâu của một mức, tức là năng lượng để lấy một electron ra khỏi mức ấy
+energy of one photon: năng lượng của một photon
 ionization energy: năng lượng ion hoá
 electron affinity: ái lực electron
+shielding constant: hằng số chắn
 electronegativity: độ âm điện
 bond energy: năng lượng liên kết
+charge of an ion: điện tích của một ion
 bond angle: góc liên kết
+energy of one atomic level: năng lượng của một mức nguyên tử
+coupling of two atomic levels: sự ghép của hai mức nguyên tử
+overlap of two waves: độ xen phủ của hai sóng
+edge of the unit cell of a crystal: cạnh của ô mạng cơ sở
+depth of the energy well between two molecules: độ sâu của giếng năng lượng giữa hai phân tử
+sum of the pulls and pushes on one ion, with one pair of neighbours as the unit (Madelung constant): tổng các lực hút và đẩy lên một ion, lấy một cặp ion cạnh nhau làm đơn vị (hằng số Madelung)
+number of half waves in a box: số nửa bước sóng trong một cái hộp
+length of a room between two walls: chiều dài của căn phòng giữa hai bức tường
+outer electrons that are there: số electron ngoài cùng hiện có
+places for outer electrons: số chỗ cho electron ngoài cùng
+outer electrons that the free atoms bring: số electron ngoài cùng mà các nguyên tử tự do mang đến
+electrons in lone pairs of a molecule: số electron trong các cặp riêng của một phân tử
+shared pairs, or bonds of one atom: số cặp dùng chung, hoặc số liên kết của một nguyên tử
+outer electrons of the free atom: số electron ngoài cùng của nguyên tử tự do
+lone electrons of one atom: số electron riêng của một nguyên tử
+formal charge, in electron charges: điện tích hình thức, tính theo điện tích của một electron
 
 # P2 General Chemistry: Reactions and Energy
 
@@ -219,12 +249,56 @@ density of a gas divided by that of another gas: tỉ khối của khí này so 
 
 # A1 Quantitative Analysis
 
+number of readings, grains or beans: số lần đọc, số hạt hoặc số hạt đậu
+share of the pieces that are of one sort: phần hạt thuộc một loại
+number of samples: số mẫu
+chance that a sample holds none of the pieces of one sort: khả năng một mẫu không có hạt nào của một loại
+scatter of the sampling: độ phân tán của việc lấy mẫu
+scatter of the method: độ phân tán của phương pháp
+relative scatter of a result: độ phân tán tương đối của một kết quả
 sampling constant: hằng số lấy mẫu
+relative scatter of the sampling: độ phân tán tương đối của việc lấy mẫu
 recovery: độ thu hồi
+share of one form of a substance: phần của một dạng của một chất
+mean charge given up by one molecule: số proton trung bình mà một phân tử đã cho đi
+concentration of the hydronium ion divided by 1 mol/L: nồng độ ion oxonium chia cho 1 mol/L
+total concentration of all forms of a substance: nồng độ chung của mọi dạng của một chất
+surplus of plus charge over minus charge: điện tích dương trừ đi điện tích âm
 ionic strength: lực ion
+step, minus the logarithm of the activity coefficient of an ion with one charge: bậc, tức là số đối của logarit hệ số hoạt độ của một ion có một điện tích
 conditional constant: hằng số bền điều kiện
 gravimetric factor: hệ số chuyển
 transmittance: độ truyền qua
+light that comes out of the cell with the blank: ánh sáng đi ra khỏi cuvette có mẫu trắng
+light that comes out of the cell with the sample: ánh sáng đi ra khỏi cuvette có mẫu
+share of stray light: phần ánh sáng lạc
+absorbance in one centimetre divided by the concentration in grams per kilogram: độ hấp thụ của 1 cm chia cho nồng độ tính bằng gam trên kilôgam
+slope of an electrode: độ dốc của một điện cực
+pH at which an electrode gives no voltage: pH mà tại đó điện áp của điện cực bằng 0
+concentration of the analyte before the titration: nồng độ chất phân tích trước khi chuẩn độ
+volume of the analyte before the titration: thể tích mẫu trước khi chuẩn độ
+concentration of the base in the burette: nồng độ base trong burette
+surplus of hydronium over hydroxide: nồng độ oxonium trừ đi nồng độ hydroxide
+mean number of protons that a molecule of a base has taken: số proton trung bình mà một phân tử base đã nhận
+part of the titrant that is missing or too much: phần chất chuẩn độ còn thiếu hoặc bị thừa
+mass of the substance in a volume of the solution: khối lượng chất trong một thể tích dung dịch
+mean concentration of the standards: nồng độ trung bình của các dung dịch chuẩn
+signal of a sample with nothing in it: tín hiệu của một mẫu không chứa gì
+slope of the calibration line: độ dốc của đường chuẩn
+scatter of the points around the calibration line: độ phân tán của các điểm quanh đường chuẩn
+scatter of the blank: độ phân tán của mẫu trắng
+signal, as an absorbance: tín hiệu, ở đây là độ hấp thụ
+sum of the squared distances of the standards from their mean: tổng bình phương khoảng cách từ các chuẩn đến trung bình của chúng
+uncertainty of a concentration that is read back: độ không đảm bảo đo của một nồng độ đọc ngược từ đường chuẩn
+number of readings of the sample: số lần đọc mẫu
+added concentration: nồng độ thêm vào
+concentration in the sample before an addition: nồng độ trong mẫu trước khi thêm
+slope of the line of the additions: độ dốc của đường thẳng qua các lần thêm
+concentration of the standard that is added: nồng độ của dung dịch chuẩn thêm vào
+volume of the sample before an addition: thể tích mẫu trước khi thêm
+volume of the standard that is added: thể tích dung dịch chuẩn thêm vào
+load on the load cell, in the units of the source: tải đặt lên cảm biến lực, theo đơn vị của nguồn số liệu
+deflection of the load cell: số chỉ của cảm biến lực
 
 # A2 Structure Determination by Spectroscopy
 
@@ -402,3 +476,15 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
+
+# F6 History of Chemistry to 1945
+
+atomic weight on the scale of the chapter: trọng lượng nguyên tử theo thang của chương
+density of a gas or vapour on the scale where hydrogen is 2: tỉ khối của một chất khí hoặc hơi, theo thang lấy hydrogen bằng 2
+mass fraction of an element or a mineral: phần khối lượng của một nguyên tố hoặc một khoáng vật
+specific heat on the scale where water is 1: nhiệt dung riêng theo thang lấy nước bằng 1
+atomic volume, the volume of one mole of atoms in a solid element: thể tích nguyên tử, tức là thể tích của một mol nguyên tử trong một đơn chất rắn
+wavelength of an X-ray line: bước sóng của một vạch tia X
+number of the place of an element, as Moseley wrote it: số thứ tự của một nguyên tố, theo cách viết của Moseley
+number that Moseley computed from the frequency of a line: con số mà Moseley tính từ tần số của một vạch
+number of units in a chain: số mắt xích trong một mạch
