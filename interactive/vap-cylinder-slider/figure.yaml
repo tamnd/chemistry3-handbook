@@ -32,10 +32,10 @@ say:
 # By hand: 100 bar x 50 L / (0.0831446 x 298.15 L bar/mol) = 201.70 mol, and 201.70 / 0.8516 = 236.85 mol.
 checks:
   - in: {p: 100}
-    out: {ideal: 201.697728, real: 236.843825, z: 0.8516064, say: away}
+    out: {ideal: 201.69772772923483, real: 236.84382460537978, z: 0.851606446, say: away}
   - in: {p: 10}
-    out: {ideal: 20.169773, real: 20.526521, z: 0.9826201, say: away}
+    out: {ideal: 20.169772772923483, real: 20.52652149813606, z: 0.9826201080760336, say: away}
   - in: {p: 300}
-    out: {ideal: 605.093183, real: 662.739137, z: 0.9130186, say: back}
+    out: {ideal: 605.093183, real: 662.739137, z: 0.9130186360000003, say: back}
   - in: {p: 400}
-    out: {ideal: 806.790911, real: 773.562037, z: 1.0429557, say: behind}
+    out: {ideal: 806.790911, real: 773.562037, z: 1.0429556679999994, say: behind}

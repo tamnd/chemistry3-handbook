@@ -48,10 +48,10 @@ say:
 # By hand: 0.70 x 4.247 = 2.973 kPa and 622 x 2.973 / (101.325 - 2.973) = 18.8 g; at 10 °C 622 x 1.228 / 100.097 = 7.6 g; the difference is 11.2 g.
 checks:
   - in: {t: 30, f: 70, e: 10}
-    out: {before: 18.7978772, gone: 11.1667603, percent: 100.0000000, say: drip}
+    out: {before: 18.797877106837817, gone: 11.166760279550193, percent: 100.0000000, say: drip}
   - in: {t: 20, f: 50, e: 35}
-    out: {before: 7.2629113, gone: 0.0000000, percent: 20.7796468, say: warm}
+    out: {before: 7.2629113, gone: 0.0000000, percent: 20.77964675960604, say: warm}
   - in: {t: 25, f: 60, e: 18}
-    out: {before: 11.8968855, gone: 0.0000000, percent: 92.1145037, say: cool}
+    out: {before: 11.89688545007551, gone: 0.0000000, percent: 92.1145037, say: cool}
   - in: {t: 0, f: 80, e: 0}
-    out: {before: 3.0158628, gone: 0.0000000, percent: 80.0000000, say: stay}
+    out: {before: 3.015862792258808, gone: 0.0000000, percent: 80.0000000, say: stay}

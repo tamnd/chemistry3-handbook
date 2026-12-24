@@ -38,12 +38,12 @@ say:
 # By hand: the table has 3.170 kPa at 25 °C, and 0.60 x 3.170 = 1.902; at 10 °C it has 1.228 kPa, less than 1.902.
 checks:
   - in: {t: 25}
-    out: {possible: 3.16974685, there: 1.90184811, percent: 60.0000000, say: start}
+    out: {possible: 3.1697468549523697, there: 1.9018481129714218, percent: 60.0000000, say: start}
   - in: {t: 10}
     out: {possible: 1.22818387, there: 1.22818387, percent: 100.0000000, say: drops}
   - in: {t: 17}
-    out: {possible: 1.93829088, there: 1.90184811, percent: 98.1198504, say: edge}
+    out: {possible: 1.93829088, there: 1.9018481129714218, percent: 98.1198504, say: edge}
   - in: {t: 35}
-    out: {possible: 5.62862014, there: 1.90184811, percent: 33.7888872, say: warmer}
+    out: {possible: 5.62862014, there: 1.9018481129714218, percent: 33.7888872, say: warmer}
   - in: {t: 20}
-    out: {possible: 2.33921477, there: 1.90184811, percent: 81.3028432, say: cooler}
+    out: {possible: 2.3392147667768968, there: 1.9018481129714218, percent: 81.3028432, say: cooler}
