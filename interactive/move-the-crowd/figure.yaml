@@ -8,7 +8,7 @@ inputs:
     step: 20
     start: 300
   - key: e
-    label: {en: "Limit, the least energy that reacts (kJ/mol)", vi: "Ngưỡng, năng lượng nhỏ nhất để phản ứng (kJ/mol)"}
+    label: {en: "Limit, the least energy that reacts (kJ/mol)", vi: "Giới hạn, năng lượng nhỏ nhất để phản ứng (kJ/mol)"}
     min: 5
     max: 25
     step: 1
@@ -18,21 +18,21 @@ readout:
     label: {en: "Mean of all (kJ/mol)", vi: "Trung bình của tất cả (kJ/mol)"}
     digits: 1
   - key: react
-    label: {en: "Mean of those that react (kJ/mol)", vi: "Trung bình của các phân tử phản ứng (kJ/mol)"}
+    label: {en: "Mean of those that react (kJ/mol)", vi: "Trung bình của các phân tử có phản ứng (kJ/mol)"}
     digits: 1
   - key: share
-    label: {en: "Share that is ready (%)", vi: "Tỉ lệ sẵn sàng (%)"}
+    label: {en: "Share that is ready (%)", vi: "Phần đã sẵn sàng (%)"}
     digits: 2
 say:
   few:
     en: "Only {share} percent are ready. The two means are {gap} kJ/mol apart."
-    vi: "Chỉ {share} phần trăm sẵn sàng. Hai giá trị trung bình cách nhau {gap} kJ/mol."
+    vi: "Chỉ {share} phần trăm đã sẵn sàng. Hai trung bình cách nhau {gap} kJ/mol."
   some:
     en: "Now {share} percent are ready. Both means have moved, and they are still {gap} kJ/mol apart."
-    vi: "Bây giờ {share} phần trăm sẵn sàng. Cả hai giá trị trung bình đã dịch chuyển, và chúng vẫn cách nhau {gap} kJ/mol."
+    vi: "Bây giờ {share} phần trăm đã sẵn sàng. Cả hai trung bình đã dời đi, và chúng vẫn cách nhau {gap} kJ/mol."
   many:
     en: "As many as {share} percent are ready. The distance of the means is {gap} kJ/mol, as before."
-    vi: "Có đến {share} phần trăm sẵn sàng. Khoảng cách giữa hai giá trị trung bình là {gap} kJ/mol, như trước."
+    vi: "Có đến {share} phần trăm đã sẵn sàng. Khoảng cách giữa hai trung bình là {gap} kJ/mol, như trước."
 # By hand at 600 K and 15 kJ/mol: RT = 4.98868, 15/4.98868 = 3.00681, and exp(-3.00681) = 0.04945.
 checks:
   - in: {t: 300, e: 15}

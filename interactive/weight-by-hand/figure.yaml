@@ -2,7 +2,7 @@
 # sees the constant move. The still picture is figs/P4/p4-03-weight-by-hand.py: the earned weight, power 2.
 inputs:
   - key: p
-    label: {en: "Power of <var>c</var> in the weight, <var>p</var>", vi: "Số mũ của <var>c</var> trong trọng số, <var>p</var>"}
+    label: {en: "Power of <var>c</var> in the weight, <var>p</var>", vi: "Luỹ thừa của <var>c</var> trong trọng số, <var>p</var>"}
     min: 0
     max: 4
     step: 0.5
@@ -17,13 +17,13 @@ readout:
 say:
   equal:
     en: "The late points count much more than they have earned. The constant is {k} per minute."
-    vi: "Các điểm muộn được tính nhiều hơn mức chúng đáng được. Hằng số là {k} mỗi phút."
+    vi: "Các điểm về sau có nhiều phiếu hơn mức chúng xứng đáng. Hằng số là {k} mỗi phút."
   earned:
     en: "This is close to the weight that an equal error of the pressure gives. The constant is {k} per minute, the same as for the curve."
-    vi: "Đây là gần trọng số mà một sai số áp suất đều nhau cho ta. Hằng số là {k} mỗi phút, giống như khi khớp đường cong."
+    vi: "Trọng số này gần với trọng số mà một sai số áp suất như nhau cho ra. Hằng số là {k} mỗi phút, giống như với đường cong."
   heavy:
     en: "The first six points have {six} percent of all the weight. You throw away what the middle of the run says."
-    vi: "Sáu điểm đầu giữ {six} phần trăm toàn bộ trọng số. Bạn bỏ phí những gì phần giữa của lần đo nói."
+    vi: "Sáu điểm đầu giữ {six} phần trăm toàn bộ trọng số. Bạn vứt bỏ những gì phần giữa của lần chạy nói."
 # The numbers come from polyfit of numpy with the roots of the weights, a second way to the same line.
 checks:
   - in: {p: 0}

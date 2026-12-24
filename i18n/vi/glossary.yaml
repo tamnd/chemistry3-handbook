@@ -3543,7 +3543,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: pre-equilibrium
-    vi: cân bằng nhanh ở bước đầu
+    vi: cân bằng nhanh đứng trước
     home: P4
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -3664,6 +3664,26 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: chord
     vi: cát tuyến
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pseudo-first-order
+    vi: giả bậc một
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crystal violet
+    vi: tím tinh thể
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: statistical weight of a point
+    vi: trọng số của một điểm
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlation of two fitted numbers
+    vi: độ tương quan của hai con số được khớp
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
