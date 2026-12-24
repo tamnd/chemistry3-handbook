@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Bent_bond
 accessed: 2026-12-24
 open: true
 note: "Read for the two pictures of the bonds in cyclopropane, the shares of s in its hybrids, the angle of 104°, and the density outside the line between the atoms."
+uses:
+  O3/02: "The bent bond, its density outside the line, and the two pictures of a double bond."

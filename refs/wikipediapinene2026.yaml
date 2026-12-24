@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Pinene
 accessed: 2026-12-24
 open: true
 note: "Read for the ring of four carbon atoms in alpha-pinene and for the conifers."
+uses:
+  O3/02: "A ring of four in a molecule of conifers."

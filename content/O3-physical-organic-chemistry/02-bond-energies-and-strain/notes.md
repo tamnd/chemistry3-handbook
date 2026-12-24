@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 Adolf von Baeyer thought about strained rings long before anybody could weigh the strain. His flat rings, Hermann Sachse's folded ones and Ernst Mohr's look at diamond are told in @sec:trn-old-theory.
 
-The price list has a birthday. In 1958 Sidney Benson and Jerry Buss asked how one can add up a property of a molecule. They put the answers in an order. The crudest way adds up *atoms*. The next one adds up *bonds*, the bag of @sec:str-which-number. After that come *groups* [@wikipediabenson2026]. Each step looks a little farther from each atom, and each needs a longer price list. You can see the trade. Few prices and large gaps, or many prices and small gaps.
+The price list has a birthday. In 1958 Sidney Benson and his co-author Buss asked how one can add up a property of a molecule. They put the answers in an order. The crudest way adds up *atoms*. The next one adds up *bonds*, the bag of @sec:str-which-number. After that come *groups* [@wikipediabenson2026]. Each step looks a little farther from each atom, and each needs a longer price list. You can see the trade. Few prices and large gaps, or many prices and small gaps.
 
 The story of the bent bond is one of two languages. In 1931 Linus Pauling made the double bond out of two equal bent bonds. About the same time Erich Hückel made it out of a σ and a π bond. Both have been used ever since, and a review of 1996 came to the view that one can go on treating them as equal for ethene [@wikipediabentbond2026].
 
@@ -16,7 +16,7 @@ We read the articles about these papers, and not the papers themselves.
 
 ## Where it is used today
 
-A flame needs grams of a pure substance, and most molecules have never been near one. For them the first estimate of a heat still comes from groups. The report of Benson and O'Neal that we used for our prices did more: it estimated hundreds of hills and rates of gases from such sums [@benson1970]. Computers now calculate the heat of a small molecule from its electrons, and the groups are a quick test of the result.
+A flame needs grams of a pure substance, and most molecules have never been near one. For them the first estimate of a heat still comes from groups. The report of Benson and O'Neal that we used for our prices did more: it went through many measured rates of gases and tested them with such sums [@benson1970]. Computers now calculate the heat of a small molecule from its electrons, and the groups are a quick test of the result.
 
 Small rings are not only a toy of chemists. Many plants build them.
 
@@ -24,7 +24,7 @@ Small rings are not only a toy of chemists. Many plants build them.
 Three hydrocarbons from plants, each with a small ring in it. α-Pinene has a ring of four, 3-carene and sabinene have a ring of three. The rings of six and five share a side with them.
 :::
 
-α-Pinene and 3-carene are part of the smell of conifers [@wikipediapinene2026; @wikipediacarene2026]. Sabinene is one of the substances that make black pepper taste as it does [@wikipediasabinene2026]. The pure liquids catch fire easily, irritate the skin, and can kill when they are swallowed and get into the lungs [@pubchem2026]. The tree makes them with a ring that costs it about 100 kJ/mol. Nobody told it that such rings are uncomfortable.
+α-Pinene is found in conifers [@wikipediapinene2026], and 3-carene smells of fir needles [@wikipediacarene2026]. Sabinene is one of the substances that make black pepper spicy [@wikipediasabinene2026]. The pure liquids catch fire easily, irritate the skin, and can kill when they are swallowed and get into the lungs [@pubchem2026]. The tree makes them with a ring that costs it about 100 kJ/mol. Nobody told it that such rings are uncomfortable.
 
 ## Where it goes
 

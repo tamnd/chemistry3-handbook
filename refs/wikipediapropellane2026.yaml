@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/1.1.1-Propellane
 accessed: 2026-12-24
 open: true
 note: "Read for the shape of the molecule, the length of its central bond, the two opinions on the strength of that bond, its strain energy and its half-life at 114 °C."
+uses:
+  O3/02: "Shape, strain and the one half-life of the propellane, and the opinions on its middle bond."

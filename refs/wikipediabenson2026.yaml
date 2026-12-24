@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Benson_group_increment_theory
 accessed: 2026-12-24
 open: true
 note: "Read for the history of the method and for its usual error."
+uses:
+  O3/02: "A second set of group values, the error of the method, and the paper of 1958."
