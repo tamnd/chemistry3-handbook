@@ -1,10 +1,10 @@
 /* S13, chapter 11: fluorine, chlorine, bromine and iodine at one temperature. */
 chbFigure("temperature-and-state", (function () {
   var W = 400, H = 220, SET = [
-    { en: "fluorine", vi: "fluor", m: -219.7, b: -188.2, gas: "#FEF9C3", full: "#FDE68A" },
-    { en: "chlorine", vi: "chlor", m: -101.0, b: -34.05, gas: "#D9F99D", full: "#BEF264" },
-    { en: "bromine", vi: "brom", m: -7.25, b: 59.35, gas: "#FDBA74", full: "#9A3412" },
-    { en: "iodine", vi: "iod", m: 113.65, b: 184.55, gas: "#D8B4FE", full: "#4B5563" }];
+    { en: "fluorine", vi: "fluorine", m: -219.7, b: -188.2, gas: "#FEF9C3", full: "#FDE68A" },
+    { en: "chlorine", vi: "chlorine", m: -101.0, b: -34.05, gas: "#D9F99D", full: "#BEF264" },
+    { en: "bromine", vi: "bromine", m: -7.25, b: 59.35, gas: "#FDBA74", full: "#9A3412" },
+    { en: "iodine", vi: "iodine", m: 113.65, b: 184.55, gas: "#D8B4FE", full: "#4B5563" }];
   var WORD = { en: ["solid", "liquid", "gas"], vi: ["rắn", "lỏng", "khí"] };
   var DOTS = [[-22, 18], [4, 34], [22, 12], [-10, 56], [18, 62], [-24, 80], [8, 84]], LUMPS = [[-28, 0], [-8, 0], [12, 0], [-18, 15], [2, 15]];
 

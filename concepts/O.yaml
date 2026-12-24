@@ -431,7 +431,7 @@
     vi: nhóm carbonyl
   forms:
     en: [carbonyl groups]
-  home: O2/01-one-group-four-moves
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
   prerequisites: [functional-group]
 - id: acyl-group
   term:
@@ -439,7 +439,7 @@
     vi: nhóm acyl
   forms:
     en: [acyl groups]
-  home: O2/01-one-group-four-moves
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
   prerequisites: [carbonyl-group]
 - id: hemiacetal
   term:
@@ -525,13 +525,13 @@
     vi: carbon alpha
   forms:
     en: [alpha carbons]
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
   prerequisites: [carbonyl-group]
 - id: tautomers
   term:
     en: tautomers
     vi: đồng phân hỗ biến
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/02-one-molecule-two-forms
   prerequisites: [enol]
 - id: enolate
   term:
@@ -539,7 +539,7 @@
     vi: enolate
   forms:
     en: [enolates]
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
   prerequisites: [alpha-carbon, carbanion]
 - id: aldol-reaction
   term:

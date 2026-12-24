@@ -20,6 +20,7 @@ Take twenty minutes and one other person. You need four paper cups, a pen, a she
 - **Cinnamon only as a stick:** no powder, because a powder that is breathed in hurts the lungs.
 - **Asthma:** a strong smell can start an attack. If you cough or your chest gets tight, stop and go to fresh air. If it does not get better soon, call the emergency number.
 - **Nothing else for the nose:** no bitter almonds and no kernels of apricots, because they give off a poison and can kill a person who eats them [@efsaapricot2016]. No bottle of aroma, no oil for perfume, no cleaner.
+- **Eyes:** four foods in cups need no safety glasses. They are for every lab in which something can splash or break.
 - **Knife:** an adult cuts the cucumber.
 - **Not food any more:** write "LAB, do not eat" on each cup. Nobody eats from the cups, not even afterwards.
 - **Throw away:** all four foods go into the bin for food, the cups into the waste. Wash your hands.
@@ -55,21 +56,7 @@ The table for the lab. The first row is an example that we made up. Write your o
 
 **Not yet tested by a person.** We have checked the sixteen answers by reading the mechanisms. No reader has sorted the frames yet.
 
-::: lab lab:mov-four-cards (Sixteen frames for four cards) {kind=home kit=kitchen materials=none}
-
-Take half an hour. You need two sheets of stiff paper, a pair of scissors, and pens in four colours.
-
-::: safety
-
-- **Scissors:** sit down while you cut, and keep the points away from you and from others.
-- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country.
-- **Throw away:** the snippets go into the waste paper.
-
-:::
-
-**The cards.** Cut four cards from the first sheet. Write one letter on each: A in blue, L in brown, H in purple, E in green. On the back, write the move in your own words and draw it with its arrows. Use @fig:mov-doors only when you are stuck.
-
-**The frames.** Cut sixteen slips from the second sheet. Copy one line of the table on each, without its number, and draw the start of it with a pencil.
+This is the list of the sixteen frames. They are words on paper, and nothing in them is a thing to do.
 
 | No. | What happens in the frame |
 | --- | ------------------------------------------------------ |
@@ -90,12 +77,29 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, and p
 | 15 | $\ce{CH3O-}$ comes to the C=O of benzoic anhydride |
 | 16 | $\ce{CH3C(OH)2(OCH3)}$ gets a proton on the oxygen atom of $\ce{OCH3}$ |
 
+::: lab lab:mov-four-cards (Sixteen frames for four cards) {kind=home kit=kitchen materials=none}
+
+Take half an hour. You need two sheets of stiff paper, a pair of scissors, and pens in four colours.
+
+::: safety
+
+- **Eyes:** paper and scissors need no safety glasses. They are for every lab in which something can splash or break.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child under six does not take part, and an adult helps younger children with the cutting.
+- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country.
+- **Throw away:** the snippets go into the waste paper.
+
+:::
+
+**The cards.** Cut four cards from the first sheet. Write one letter on each: A in blue, L in brown, H in purple, E in green. On the back, write the move in your own words and draw it with its arrows. Use @fig:mov-doors only when you are stuck.
+
+**The slips.** Cut sixteen slips from the second sheet. Copy one line of the list above on each, without its number, and draw the start of it with a pencil.
+
 **Your work.**
 
 1. Mix the slips. Lay each one on its card. Two of them belong to no card. Which ones, and why?
 2. Turn slip 11 round: which slip would be the way back, and on which card would it lie?
 3. Find two slips that follow each other in one reaction. Write the word of the reaction.
-4. Put a rubber band around the cards and the slips, and keep them in the book. In Chapter 2 you take the pile of A and add the protons.
+4. Put the cards and the slips into an envelope, and keep it in the book. In Chapter 2 you take the pile of A and add the protons.
 
 :::
 

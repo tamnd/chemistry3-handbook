@@ -1,0 +1,66 @@
+page,name_in_the_paper,state,litres,mu1,mu2,mean
+41,Luteokobaltbromid,,125,341.2,346.4,343.8
+41,Luteokobaltbromid,,250,373.2,382.9,378.0
+41,Luteokobaltbromid,,500,395.1,408.0,401.6
+41,Luteokobaltbromid,,1000,426.4,427.4,426.9
+41,Luteokobaltbromid,,2000,438.1,446.3,442.2
+42,Roseokobaltbromid,,125,,333.6,333.6
+42,Roseokobaltbromid,,250,368.2,362.6,365.4
+42,Roseokobaltbromid,,500,393.8,386.9,390.3
+42,Roseokobaltbromid,,1000,415.1,410.7,412.9
+42,Roseokobaltbromid,,2000,437.6,435.2,436.4
+42,Tetraminroseokobaltbromid,,125,326.0,325.0,325.5
+42,Tetraminroseokobaltbromid,,250,356.5,353.0,354.8
+42,Tetraminroseokobaltbromid,,500,381.5,378.1,379.8
+42,Tetraminroseokobaltbromid,,1000,400.3,398.7,399.5
+42,Tetraminroseokobaltbromid,,2000,417.4,417.4,417.4
+43,Bromopurpureokobaltbromid,,250,229.8,231.1,230.5
+43,Bromopurpureokobaltbromid,,500,244.7,244.7,244.7
+43,Bromopurpureokobaltbromid,,1000,257.6,257.6,257.6
+43,Bromopurpureokobaltbromid,,2000,266.5,269.7,268.1
+43,Xanthokobaltbromid,,250,205.6,206.0,205.8
+43,Xanthokobaltbromid,,500,223.5,225.8,224.6
+43,Xanthokobaltbromid,,1000,234.9,238.7,236.8
+43,Xanthokobaltbromid,,2000,246.5,247.7,247.1
+45,Bromotetraminpurpureobromid,end,125,320.0,320.8,320.4
+45,Bromotetraminpurpureobromid,end,250,350.3,348.4,349.4
+45,Bromotetraminpurpureobromid,end,500,375.3,379.2,377.3
+45,Bromotetraminpurpureobromid,end,1000,394.6,396.2,395.4
+45,Bromotetraminpurpureobromid,end,2000,412.5,414.7,413.6
+46,Karbonatotetraminkobaltbromid,,125,98.15,99.01,98.58
+46,Karbonatotetraminkobaltbromid,,250,100.9,101.7,101.3
+46,Karbonatotetraminkobaltbromid,,500,103.4,103.6,103.5
+46,Karbonatotetraminkobaltbromid,,1000,106.2,105.8,106.0
+46,Karbonatotetraminkobaltbromid,,2000,111.5,112.1,111.8
+47,Bromopraseokobaltbromid,end,500,379.0,380.2,379.6
+47,Bromopraseokobaltbromid,end,1000,401.6,403.9,402.7
+47,Bromopraseokobaltbromid,end,2000,416.8,415.0,415.9
+48,Hexaminkobaltnitrit,,250,6.68,6.73,6.71
+48,Hexaminkobaltnitrit,,500,7.43,7.43,7.43
+50,Platosamminchlorid,after long warming,500,22.61,,22.61
+50,Platosamminchlorid,after long warming,1000,22.68,22.16,22.42
+50,Platodiamminchlorid,,500,249.9,245.2,247.6
+50,Platodiamminchlorid,,1000,261.0,260.6,260.8
+50,Platodiamminchlorid,,2000,269.5,264.9,267.2
+53,Erdmannsches Salz,,250,92.77,92.66,92.71
+53,Erdmannsches Salz,,500,96.98,96.98,96.98
+53,Erdmannsches Salz,,1000,99.00,99.57,99.29
+53,Erdmannsches Salz,,2000,105.9,104.5,105.2
+53,Erstes Salz von Cossa,,125,96.36,96.88,96.62
+53,Erstes Salz von Cossa,,250,101.5,101.1,101.3
+53,Erstes Salz von Cossa,,500,103.1,103.5,103.3
+53,Erstes Salz von Cossa,,1000,106.5,107.1,106.8
+53,Erstes Salz von Cossa,,2000,110.7,111.7,111.2
+54,Chlorid der Base von Drechsel,,250,,432.5,432.5
+54,Chlorid der Base von Drechsel,,500,481.4,486.4,483.9
+54,Chlorid der Base von Drechsel,,1000,522.1,523.8,522.9
+54,Chlorid der Base von Drechsel,,2000,553.2,553.8,553.5
+55,Platinidiamminchlorid,,1000,226.3,231.4,228.9
+55,Platinidiamminchlorid,,2000,238.5,242.8,240.6
+55,Kaliumplatochlorid,,250,251.6,251.6,251.6
+55,Kaliumplatochlorid,,500,260.8,260.0,260.4
+55,Kaliumplatochlorid,,1000,268.0,267.2,267.6
+55,Kaliumplatochlorid,,2000,279.3,279.3,279.3
+55,Kaliumplatinchlorid,measured by Walden,256,,,245.4
+55,Kaliumplatinchlorid,measured by Walden,512,,,251.4
+55,Kaliumplatinchlorid,measured by Walden,1024,,,256.8

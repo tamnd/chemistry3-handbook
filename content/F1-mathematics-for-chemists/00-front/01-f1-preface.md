@@ -37,7 +37,7 @@ There are two. In Chapter 7 a substance A turns into B, and B turns into C. You 
 
 ::: example ex:f1-most-of-b (One line of Chapter 7)
 A reacts with $k_1 = \qty{0.20}{1/min}$, and B with $k_2 = \qty{0.05}{1/min}$. When is there most of B? The formula of Chapter 7 is $t_\mathrm{max} = \ln(k_2/k_1)/(k_2 - k_1)$. Here it gives
-$$ t_\mathrm{max} = \frac{\ln 0.25}{\qty{-0.15}{1/min}} = \qty{9.2}{min}. $$
+$$ t_\mathrm{max} = \frac{\ln \qty{0.25}{}}{\qty{-0.15}{1/min}} = \qty{9.2}{min}. $$
 A chemist who is after B stops the reaction after nine minutes. After an hour more than nine tenths of it is C, and little B is left to keep. If you cannot follow this line yet, that is as it should be. Come back after Chapter 7.
 :::
 

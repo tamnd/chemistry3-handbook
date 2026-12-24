@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure f5-09-problem-lemon from figs/F5/f5-09-doubt.py, function problem_lemon; fig:eqc-problem-lemon -->
-<metadata id="m3-figure">{"name": "f5-09-problem-lemon", "source": "figs/F5/f5-09-doubt.py", "function": "problem_lemon", "labels": ["fig:eqc-problem-lemon"], "sha256": "ba4ab7a84623d198976107841076085554ce76536e9ef536064c951ce57d5bf2", "kind": "drawing", "alt": "Four empty glasses with a scale from 0 to 100 percent and a question mark in each. They have no sodium, one, two and three sodium for each citric acid."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-problem-lemon", "source": "figs/F5/f5-09-doubt.py", "function": "problem_lemon", "labels": ["fig:eqc-problem-lemon"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "drawing", "alt": "Four empty glasses with a scale from 0 to 100 percent and a question mark in each. They have no sodium, one, two and three sodium for each citric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

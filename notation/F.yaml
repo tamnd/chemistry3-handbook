@@ -35,6 +35,15 @@ conventions:
   - "In F3, N counts readings, points or laboratories, and the word stands beside the number. The letter n stays the amount of substance."
   - "In F3, the middle panel of the three views shows particles when the idea is about matter, and the crowd of readings when the idea is about scatter. The caption then says that each dot is a reading and not a particle."
   - "A picture of chance has a fixed seed and the word \"simulated\" in its caption, and its program compares it with an exact or a printed result."
+  - "F7: a move (symmetry operation) is what is done, and an element is the line, the plane or the point where it is done. A row is an irreducible representation: one line of a table of characters."
+  - "F7: QR means first R, then Q. The axes and the elements stay in the room, and only the molecule moves. A turn is counter-clockwise when its axis points at the reader."
+  - "F7: a move is italic, as C_3, and a point group is upright, as \\mathrm{C_{3v}}. A row has an upright capital, as \\mathrm{T_{2g}}, and an orbital that belongs to it a small upright letter, as \\mathrm{t_{2g}}. The move E is italic and the row \\mathrm{E} is upright, and the text writes \"the move E\" and \"the row E\" until Chapter 8."
+  - "F7: h is the order of a group and R is a move. No energy has the letter E, and the volume uses no entropy, no constant of Planck and no gas constant, because S, h and R are taken."
+  - "F7: the axes are those of I2. In \\mathrm{C_{2v}} the molecule lies in the plane yz, so x is \\mathrm{B_1} and y is \\mathrm{B_2}. In \\mathrm{D_{4h}} and \\mathrm{O_h} the ligands stand on the axes x, y and z. In \\mathrm{D_{6h}} the axes C_2' go through atoms of benzene. Many books take other axes, and then \\mathrm{B_1} and \\mathrm{B_2} change places."
+  - "F7: the integral is zero unless the product under it contains the row that no move changes. If it does contain this row, symmetry says nothing on the size. Q1 and I2 use the same two sentences."
+  - "F7: \"proved\", \"checked\" and \"stated\" are three marks. A statement that a program or a sum by hand confirmed for some tables is checked, and it is not proved."
+  - "F7: no table of characters is typed. Each one is printed from figs/F7/_f7_groups.py, which runs its test first."
+  - "F7: in a picture of an orbital the two shades are the signs + and - of a function, and no charges."
 
 symbols:
   # F1 Mathematics for Chemists
@@ -993,3 +1002,82 @@ symbols:
     concept: ""
     volume: F6/13-new-matter
     local: true
+  # F7 Symmetry and Group Theory in Chemistry
+  - latex: 'E'
+    macro: ""
+    meaning: "the move that leaves all as it is"
+    concept: symmetry-operation
+    volume: F7/01-the-moves-that-change-nothing
+    local: false
+  - latex: 'C_n'
+    macro: ""
+    meaning: "turn by 360°/n around an axis"
+    concept: symmetry-operation
+    volume: F7/01-the-moves-that-change-nothing
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: "mirror as a move; the letters h, v and d say if it lies across the main axis, through it and through atoms, or through it and halfway between two-fold axes; where a group has both v and d, v goes through atoms"
+    concept: symmetry-operation
+    volume: F7/01-the-moves-that-change-nothing
+    local: false
+  - latex: 'i'
+    macro: ""
+    meaning: "inversion through a centre"
+    concept: inversion-centre
+    volume: F7/01-the-moves-that-change-nothing
+    local: false
+  - latex: 'S_n'
+    macro: ""
+    meaning: "turn by 360°/n and mirror across the axis, as one move"
+    concept: improper-rotation
+    volume: F7/01-the-moves-that-change-nothing
+    local: false
+  - latex: 'h'
+    macro: ""
+    meaning: "order of a group: how many moves it has"
+    concept: mathematical-group
+    volume: F7/04-multiplication-tables
+    local: false
+  - latex: 'R'
+    macro: ""
+    meaning: "any move of a group; Q is a second one"
+    concept: symmetry-operation
+    volume: F7/04-multiplication-tables
+    local: false
+  - latex: '\mathsf{D}(R)'
+    macro: ""
+    meaning: "matrix that stands for the move R"
+    concept: matrix-representation
+    volume: F7/05-moves-as-matrices
+    local: false
+  - latex: '\chi(R)'
+    macro: ""
+    meaning: "character of the move R: the sum of the diagonal of its matrix"
+    concept: character-of-a-move
+    volume: F7/05-moves-as-matrices
+    local: false
+  - latex: '\Gamma'
+    macro: ""
+    meaning: "a set of characters that is not yet taken apart"
+    concept: reduction-formula
+    volume: F7/06-the-character-table
+    local: false
+  - latex: 'n_i'
+    macro: ""
+    meaning: "how often row i is in a set of characters"
+    concept: reduction-formula
+    volume: F7/07-taking-apart
+    local: false
+  - latex: '\hat{P}_i'
+    macro: ""
+    meaning: "projection onto row i"
+    concept: projection-operator
+    volume: F7/10-combining-orbitals
+    local: false
+  - latex: '\mathbf{a}_1'
+    macro: ""
+    meaning: "first step of a plane lattice; the second one is a_2"
+    concept: plane-lattice
+    volume: F7/13-crystals
+    local: false

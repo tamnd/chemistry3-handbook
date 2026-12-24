@@ -5,7 +5,7 @@
 uses: space
 inputs:
   - key: fifth
-    label: {en: "A fifth molecule beside beryllium", vi: "Phân tử thứ năm cạnh beryli"}
+    label: {en: "A fifth molecule beside beryllium", vi: "Phân tử thứ năm cạnh beryllium"}
     min: 0
     max: 1
     step: 1
@@ -24,17 +24,17 @@ inputs:
     start: 16
 readout:
   - key: beryllium
-    label: {en: "Closest two oxygen atoms around beryllium", vi: "Hai nguyên tử oxy gần nhất quanh beryli"}
+    label: {en: "Closest two oxygen atoms around beryllium", vi: "Hai nguyên tử oxygen gần nhất quanh beryllium"}
     unit: "pm"
     digits: 0
   - key: magnesium
-    label: {en: "Closest two oxygen atoms around magnesium", vi: "Hai nguyên tử oxy gần nhất quanh magnesi"}
+    label: {en: "Closest two oxygen atoms around magnesium", vi: "Hai nguyên tử oxygen gần nhất quanh magnesium"}
     unit: "pm"
     digits: 0
 say:
   four:
     en: "Four molecules have room around the tiny ion. Magnesium keeps its six farther off."
-    vi: "Bốn phân tử có đủ chỗ quanh ion tí hon. Magnesi giữ sáu phân tử của nó ở xa hơn."
+    vi: "Bốn phân tử có đủ chỗ quanh ion tí hon. Magnesium giữ sáu phân tử của nó ở xa hơn."
   five:
     en: "The fifth one, in red, has the best place that is left, and it runs into three others. It has no room there."
     vi: "Phân tử thứ năm, màu đỏ, đứng ở chỗ trống tốt nhất, và nó va vào ba phân tử khác. Ở đó không đủ chỗ cho nó."

@@ -1280,6 +1280,7 @@
 - id: unit-test
   term:
     en: unit test
+    vi: bài kiểm thử đơn vị
   forms:
     en: [unit tests]
   home: F5/02-tests/01-eight-green-lamps
@@ -1287,6 +1288,7 @@
 - id: tolerance
   term:
     en: tolerance
+    vi: dung sai
   forms:
     en: [tolerances]
   home: F5/02-tests/02-nearly-the-same
@@ -1294,6 +1296,7 @@
 - id: rounding-error
   term:
     en: rounding error
+    vi: sai số làm tròn
   forms:
     en: [rounding errors]
   home: F5/02-tests/02-nearly-the-same
@@ -1301,21 +1304,25 @@
 - id: metadata
   term:
     en: metadata
+    vi: siêu dữ liệu
   home: F5/03-files-from-instruments/04-what-the-file-does-not-say
   prerequisites: [raw-data]
 - id: jcamp-dx
   term:
     en: JCAMP-DX
+    vi: JCAMP-DX
   home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
   term:
     en: lightness
+    vi: độ sáng
   home: F5/04-plots/05-colours-for-all-eyes
   prerequisites: []
 - id: nonlinear-fit
   term:
     en: non-linear fit
+    vi: phép khớp phi tuyến
   forms:
     en: [non-linear fits]
   home: F5/05-fitting/02-walk-downhill
@@ -1323,6 +1330,7 @@
 - id: starting-values
   term:
     en: starting value
+    vi: giá trị đầu
   forms:
     en: [starting values]
   home: F5/05-fitting/03-where-you-start
@@ -1330,6 +1338,7 @@
 - id: false-minimum
   term:
     en: false minimum
+    vi: cực tiểu giả
   forms:
     en: [false minima]
   home: F5/05-fitting/03-where-you-start
@@ -1337,11 +1346,13 @@
 - id: overfitting
   term:
     en: overfitting
+    vi: quá khớp
   home: F5/05-fitting/04-two-models-one-curve
   prerequisites: [least-squares, residual]
 - id: bootstrap
   term:
     en: bootstrap
+    vi: bootstrap
   home: F5/05-fitting/05-draw-from-your-own-runs
   prerequisites: [standard-uncertainty]
 - id: baseline
@@ -1409,6 +1420,7 @@
 - id: component
   term:
     en: component
+    vi: cấu tử
   forms:
     en: [components]
   home: F5/09-equilibrium-by-computer/01-building-stones
@@ -1666,3 +1678,229 @@
     en: survival of sources
   home: F6/14-who-is-missing
   prerequisites: [primary-source]
+- id: symmetry-operation
+  term:
+    en: symmetry operation
+    vi: phép đối xứng
+  forms:
+    en: [symmetry operations]
+  home: F7/01-the-moves-that-change-nothing/01-nobody-can-tell
+  prerequisites: []
+- id: symmetry-element
+  term:
+    en: symmetry element
+    vi: yếu tố đối xứng
+  forms:
+    en: [symmetry elements]
+  home: F7/01-the-moves-that-change-nothing/02-turns
+  prerequisites: [symmetry-operation]
+- id: inversion-centre
+  term:
+    en: inversion centre
+    vi: tâm đối xứng
+  forms:
+    en: [inversion centres]
+  home: F7/01-the-moves-that-change-nothing/04-through-the-middle
+  prerequisites: [symmetry-element]
+- id: improper-rotation
+  term:
+    en: improper rotation
+    vi: phép quay phản xạ
+  forms:
+    en: [improper rotations]
+  home: F7/01-the-moves-that-change-nothing/05-turn-and-mirror-in-one
+  prerequisites: [symmetry-element]
+- id: point-group
+  term:
+    en: point group
+    vi: nhóm điểm
+  forms:
+    en: [point groups]
+  home: F7/02-point-groups
+  prerequisites: [symmetry-operation]
+- id: principal-axis
+  term:
+    en: principal axis
+    vi: trục chính
+  forms:
+    en: [principal axes]
+  home: F7/02-point-groups
+  prerequisites: [symmetry-element]
+- id: piezoelectricity
+  term:
+    en: piezoelectricity
+    vi: hiện tượng áp điện
+  home: F7/03-what-symmetry-forbids-at-once
+  prerequisites: [inversion-centre, crystal]
+- id: mathematical-group
+  term:
+    en: mathematical group
+    vi: nhóm (toán học)
+  forms:
+    en: [mathematical groups]
+  home: F7/04-multiplication-tables
+  prerequisites: [symmetry-operation]
+- id: class-of-moves
+  term:
+    en: class of moves
+    vi: lớp các phép đối xứng
+  forms:
+    en: [classes of moves]
+  home: F7/04-multiplication-tables
+  prerequisites: [mathematical-group]
+- id: subgroup
+  term:
+    en: subgroup
+    vi: nhóm con
+  forms:
+    en: [subgroups]
+  home: F7/04-multiplication-tables
+  prerequisites: [mathematical-group]
+- id: matrix-representation
+  term:
+    en: matrix representation
+    vi: biểu diễn ma trận
+  forms:
+    en: [matrix representations]
+  home: F7/05-moves-as-matrices
+  prerequisites: [mathematical-group]
+- id: character-of-a-move
+  term:
+    en: character of a move
+    vi: đặc biểu
+  forms:
+    en: [characters of the moves]
+  home: F7/05-moves-as-matrices
+  prerequisites: [matrix-representation]
+- id: irreducible-representation
+  term:
+    en: irreducible representation
+    vi: biểu diễn bất khả quy
+  forms:
+    en: [irreducible representations]
+  home: F7/06-the-character-table
+  prerequisites: [matrix-representation]
+- id: character-table
+  term:
+    en: character table
+    vi: bảng đặc biểu
+  forms:
+    en: [character tables]
+  home: F7/06-the-character-table
+  prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
+- id: reduction-formula
+  term:
+    en: reduction formula
+    vi: công thức khai triển biểu diễn
+  home: F7/07-taking-apart
+  prerequisites: [character-table]
+- id: direct-product
+  term:
+    en: direct product
+    vi: tích trực tiếp
+  forms:
+    en: [direct products]
+  home: F7/07-taking-apart
+  prerequisites: [character-table]
+- id: degree-of-freedom
+  term:
+    en: degree of freedom of a molecule
+    vi: bậc tự do của phân tử
+  forms:
+    en: [degrees of freedom of a molecule]
+  home: F7/08-counting-wiggles
+  prerequisites: []
+- id: zero-integral-rule
+  term:
+    en: rule of the zero integral
+    vi: quy tắc tích phân bằng 0
+  home: F7/09-which-ones-light-can-see
+  prerequisites: [direct-product]
+- id: mutual-exclusion-rule
+  term:
+    en: rule of mutual exclusion
+    vi: quy tắc loại trừ lẫn nhau
+  home: F7/09-which-ones-light-can-see
+  prerequisites: [zero-integral-rule, inversion-centre]
+- id: projection-operator
+  term:
+    en: projection operator
+    vi: toán tử chiếu
+  forms:
+    en: [projection operators]
+  home: F7/10-combining-orbitals
+  prerequisites: [reduction-formula]
+- id: symmetry-adapted-combination
+  term:
+    en: symmetry-adapted combination
+    vi: tổ hợp thích ứng đối xứng
+  forms:
+    en: [symmetry-adapted combinations]
+  home: F7/10-combining-orbitals
+  prerequisites: [projection-operator]
+- id: ligand-group-orbital
+  term:
+    en: ligand group orbital
+    vi: orbital nhóm phối tử
+  forms:
+    en: [ligand group orbitals]
+  home: F7/11-octahedra
+  prerequisites: [symmetry-adapted-combination]
+- id: descent-in-symmetry
+  term:
+    en: descent in symmetry
+    vi: sự hạ bậc đối xứng
+  home: F7/12-symmetry-that-breaks
+  prerequisites: [subgroup, character-table]
+- id: jahn-teller-theorem
+  term:
+    en: Jahn-Teller theorem
+    vi: định lí Jahn-Teller
+  home: F7/12-symmetry-that-breaks
+  prerequisites: [descent-in-symmetry]
+- id: plane-lattice
+  term:
+    en: plane lattice
+    vi: mạng phẳng
+  forms:
+    en: [plane lattices]
+  home: F7/13-crystals
+  prerequisites: []
+- id: plane-group
+  term:
+    en: plane group
+    vi: nhóm phẳng
+  forms:
+    en: [plane groups]
+  home: F7/13-crystals
+  prerequisites: [plane-lattice, point-group]
+- id: crystallographic-restriction
+  term:
+    en: crystallographic restriction
+    vi: giới hạn tinh thể học
+  home: F7/13-crystals
+  prerequisites: [plane-lattice]
+- id: quasicrystal
+  term:
+    en: quasicrystal
+    vi: giả tinh thể
+  forms:
+    en: [quasicrystals]
+  home: F7/13-crystals
+  prerequisites: [crystallographic-restriction]
+- id: fluxional-molecule
+  term:
+    en: fluxional molecule
+    vi: phân tử linh động
+  forms:
+    en: [fluxional molecules]
+  home: F7/14-fluxional-molecules
+  prerequisites: [point-group]
+- id: permutation-group
+  term:
+    en: permutation group
+    vi: nhóm hoán vị
+  forms:
+    en: [permutation groups]
+  home: F7/14-fluxional-molecules
+  prerequisites: [mathematical-group]
