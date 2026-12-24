@@ -58,7 +58,7 @@ The measured line is at 5.45, a quarter of a ppm away. The two places themselves
 Now you have the ring at 7.36. What does a group on the ring do? Some groups pull electrons out of it, and others push electrons into it. O1 has the reason (@sec:whe-share-and-pull). On the map this is what you see:
 
 ::: figure fig:shi-pushes {fig=a2-07-ring-pushes-and-pulls width=1}
-4-Hydroxybenzaldehyde. The two hydrogens beside the CHO stand to the left of benzene, and the two beside the OH stand to the right of it. Shifts of record 582 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; benzene in DMSO from @fulmer2010.
+4-Hydroxybenzaldehyde. The two hydrogens beside the CHO stand to the left of benzene, and the two beside the OH stand to the right of it. Shifts of record 582 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; benzene in DMSO from the tables of Fulmer and others [@fulmer2010].
 :::
 
 - A C=O on the ring *pulls*. The hydrogens beside it move to the left. In this molecule they stand at 7.76 ppm.

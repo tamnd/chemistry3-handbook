@@ -1,0 +1,12 @@
+key: park2006
+type: article
+authors: ["Sam-Yong Park", "Takeshi Yokoyama", "Naoya Shibayama", "Yoshitsugu Shiro", "Jeremy R. H. Tame"]
+title: "1.25 Å resolution crystal structures of human haemoglobin in the oxy, deoxy and carbonmonoxy forms"
+journal: "Journal of Molecular Biology"
+volume: "360"
+year: 2006
+pages: "690-701"
+doi: 10.1016/j.jmb.2006.05.036
+note: "We read the entries 2DN1 and 2DN2 of the Protein Data Bank, not the article. The atoms are in data/B1/haemoglobin-two-shapes."
+uses:
+  B1/06: "The two shapes of haemoglobin."

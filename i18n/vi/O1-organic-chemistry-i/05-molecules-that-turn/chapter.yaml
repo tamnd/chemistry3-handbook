@@ -1,0 +1,11 @@
+title: Phân tử xoay được
+budget: 50   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
+concepts: [conformation, conformer, torsional-strain, steric-hindrance, ring-strain]
+figures: [o1-05-ethane-turns, o1-05-ethane-curve, o1-05-three-prices, o1-05-prices-of-propane, o1-05-why-a-barrier, o1-05-check-price-of-a-circle, o1-05-three-views-butane, o1-05-six-stops, o1-05-butane-curve-turning, o1-05-sum-of-prices, o1-05-gauche-close-look, o1-05-steric-as-overlap, o1-05-check-pentane-stops, o1-05-three-valley-shares, o1-05-shares-not-shapes, o1-05-shares-against-temperature, o1-05-never-one-hundred, o1-05-decane-ball, o1-05-check-anti-in-a-gas, o1-05-strain-by-a-loop, o1-05-strain-bars, o1-05-flat-angles, o1-05-half-the-old-theory, o1-05-bent-bonds, o1-05-ring-of-four-folds, o1-05-check-which-ring-gives-heat, o1-05-chair-hills, o1-05-flip-in-five-frames, o1-05-ring-flip-slider, o1-05-one-three-crowd, o1-05-nineteen-to-one, o1-05-a-value-bars, o1-05-share-against-energy, o1-05-check-which-chair, o1-05-two-groups-table, o1-05-agree-or-fight, o1-05-tert-butyl-lock, o1-05-two-rings-in-one, o1-05-cholesterol-frame, o1-05-check-lock-or-flip, o1-05-wire-chain-photo, o1-05-cold-signal, o1-05-error-frozen, o1-05-problem-read-a-curve, o1-05-problem-chairs-with-groups, o1-05-opening-lighter, o1-05-answer-sums, o1-05-summary-price-list]
+sources: [wikipediarotamer2026, cccbdbrotation2022, wikipedialighter2026, wikipediavdwradius2026, pophristic2001, mo2007, balabin2009, linstrom2026, wikipediaringstrain2026, wikipediacyclohexaneconformation2026, wikipediacyclopropane2026, wikipediacyclobutane2026, booth1976, wikipediaavalue2026, ubcavalues2012, wikipediacholesterol2026, boukhechem2011, nobel1969, nhseye2026]
+sims: []
+data: [gas-heats-o1, turning-curves, a-values]
+source: content/O1-organic-chemistry-i/05-molecules-that-turn/chapter.yaml
+source_hash: ecb878f1
+translator: agent:vi-2026-12
+reviewed_by: ""

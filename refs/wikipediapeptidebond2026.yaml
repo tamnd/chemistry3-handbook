@@ -1,0 +1,11 @@
+key: wikipediapeptidebond2026
+type: web
+title: "Peptide bond"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Peptide_bond"
+accessed: 2026-12-24
+open: true
+note: "The free energy of the cut in water, the half life of 350 to 600 years at 25 °C, the share of the cis form, and the barrier of about 80 kJ/mol."
+uses:
+  B1/04: "How long a link lasts, how it turns, and what its cut gives."

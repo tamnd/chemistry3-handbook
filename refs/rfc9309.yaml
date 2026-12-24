@@ -1,0 +1,12 @@
+key: rfc9309
+type: web
+authors: [Martijn Koster, Gary Illyes, Henner Zeller, Lizzi Sassman]
+title: "RFC 9309: Robots Exclusion Protocol"
+publisher: Internet Engineering Task Force
+year: 2022
+url: https://www.rfc-editor.org/rfc/rfc9309.txt
+accessed: 2026-12-24
+open: true
+note: "Read in full. A group of rules for each name, the longest rule that fits a path counts, a missing page allows everything, and a page that cannot be read closes everything. The method is from 1994. The rules are no form of access control."
+uses:
+  F5/12: "How a page of rules for programs is read."

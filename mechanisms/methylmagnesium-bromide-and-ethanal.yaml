@@ -1,0 +1,22 @@
+# Move A with a carbon partner. The pair of the bond C-Mg makes the new bond, and a pair of C=O goes to the oxygen atom.
+# Water comes in a second, separate step. The ether that holds the metal is left out.
+# Evidence: the general article on Grignard reagents (en.wikipedia.org/wiki/Grignard_reagent), read. The real step has more metal
+# atoms in it; the record is the usual short form.
+id: methylmagnesium-bromide-and-ethanal
+name: methylmagnesium bromide and ethanal
+states:
+  - smiles: "[CH3:1][Mg:2][Br:3].[CH3:4][CH:5]=[O:6]"
+    xy: {1: [-1.9, 0.2], 2: [-2.9, 0.2], 3: [-3.9, 0.2], 4: [0.5, -0.866], 5: [0, 0], 6: [0.5, 0.866]}
+    arrows:
+      - {from: 1-2, to: 1-5}
+      - {from: 5-6, to: 6}
+    then: "->"
+  - smiles: "[CH3:1][CH:5]([CH3:4])[O-:6].[Mg+:2][Br:3].[H:7][O:8][H:9]"
+    xy: {1: [-0.866, -0.5], 5: [0, 0], 4: [0.866, -0.5], 6: [0, 1], 2: [-2.6, 1.2], 3: [-3.6, 1.2], 7: [1.6, 1.0], 8: [2.5, 1.0], 9: [3.0, 0.134]}
+    enters: [7, 8, 9]
+    arrows:
+      - {from: 6, to: 6-7}
+      - {from: 7-8, to: 8}
+    then: "->"
+  - smiles: "[CH3:1][CH:5]([CH3:4])[O:6][H:7].[Mg+:2][Br:3].[O-:8][H:9]"
+    xy: {1: [-0.866, -0.5], 5: [0, 0], 4: [0.866, -0.5], 6: [0, 1], 7: [0.866, 1.5], 2: [-2.6, 1.2], 3: [-3.6, 1.2], 8: [2.4, 0.4], 9: [3.4, 0.4]}

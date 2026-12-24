@@ -40,11 +40,11 @@ At the lowest point the slope is zero, so the prices of A and B are equal there:
 $$ \mu^\circ_\mathrm{A} + RT\ln(1-x) = \mu^\circ_\mathrm{B} + RT\ln x. $$
 Bring the logarithms to one side:
 <!-- chb:allow N007 the energy is given in the question, and it belongs to no reaction of a table -->
-$$ \ln\frac{x}{1-x} = -\frac{\Delta G^\circ}{RT} = -\frac{5.00}{2.479} = -2.017, \qquad \frac{x}{1-x} = 0.133. $$
+$$ \ln\frac{x}{1-x} = -\frac{\Delta G^\circ}{RT} = -\frac{\qty{5.00}{}}{\qty{2.479}{}} = -\qty{2.017}{}, \qquad \frac{x}{1-x} = \qty{0.133}{}. $$
 Then $x = 0.133/1.133 = 0.117$. So 11.7 percent of A turns into B, uphill by the table and downhill in the cylinder.
 
 How far down? The line term is $0.117 \times 5.00 = \qty{+0.59}{kJ}$. The rope term is
-$$ 2.479 \times (0.117\ln 0.117 + 0.883\ln 0.883) = \qty{-0.90}{kJ}. $$
+$$ \qty{2.479}{} \times (\qty{0.117}{}\ln \qty{0.117}{} + \qty{0.883}{}\ln \qty{0.883}{}) = \qty{-0.90}{kJ}. $$
 The sum is −0.31 kJ. Mixing pays 0.90 and the uphill line takes 0.59.
 
 *Second way.* Test the neighbours. At $x = 0.10$ @eq:ext-valley gives $0.500 - 0.806 = \qty{-0.306}{kJ}$, and at $x = 0.20$ it gives $1.000 - 1.240 = \qty{-0.240}{kJ}$. Both are higher than −0.310 kJ, so the lowest point is between 0 and 0.20 and near 0.12.
@@ -76,7 +76,7 @@ Why is the first molecule so cheap? Remember what the logarithm counts. A molecu
 
 Between two valleys there can be a hill. A ball in the higher valley stays there, although a lower place exists. Could a gas mixture get caught like this?
 
-::: derivation der:ext-one-minimum (There is one lowest point) {lean="none: the sign of a second derivative"}
+::: derivation der:ext-one-minimum (There is one lowest point)
 *Step 1.* Take the slope, @eq:ext-slope-ab, and find how it changes with $x$. $\Delta G^\circ$ is a constant at this temperature. The derivative of $\ln x$ is $1/x$, and that of $-\ln(1-x)$ is $+1/(1-x)$:
 $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = RT\left(\frac{1}{x} + \frac{1}{1-x}\right). $$
 
@@ -86,6 +86,10 @@ $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = \frac{RT}{x\,(1-x)}. $$ {#eq:ext-c
 *Step 3.* For each $x$ between 0 and 1 all three factors are positive. So the slope climbs all the way from left to right.
 
 *Step 4.* At the left end the slope is minus infinity and at the right end plus infinity, and it has no jumps between. So it passes through zero at some place. Because it only climbs, it cannot come back and pass through zero again. There is one point with $\Delta G = 0$. To its left $G_\mathrm{sys}$ falls, and to its right it rises. It is the lowest point of the whole road.
+:::
+
+::: lean der:ext-one-minimum
+**A computer checked this.** Lean checked it for every $\Delta G^\circ$ and each temperature above zero. The lowest point lies at $x = K/(1 + K)$ with $K = \mathrm{e}^{-\Delta G^\circ/(RT)}$, never at an end, and every other share lies higher. The formula for the chemical potential of an ideal gas went in as it is.
 :::
 
 @fig:ext-one-bottom-only sets this curve beside one with a hill.
@@ -108,11 +112,11 @@ The system is the cylinder of @sec:ext-road: one mole of $\ce{CO}$ and one mole 
 
 Let the share $x$ of both have reacted. The amounts are $1-x$, $1-x$, $x$ and $x$ mol, 2 mol together. The partial pressures are $(1-x)/2$ and $x/2$ bar. The prices of both sides are equal when
 <!-- chb:allow N007 the values are those of the JANAF tables at 1000 K, printed in the chapter -->
-$$ \Delta G^\circ + 2RT\ln\frac{x/2}{(1-x)/2} = 0, \qquad \ln\frac{x}{1-x} = \frac{3.02}{2 \times 8.314} = 0.182. $$
+$$ \Delta G^\circ + 2RT\ln\frac{x/2}{(1-x)/2} = 0, \qquad \ln\frac{x}{1-x} = \frac{\qty{3.02}{}}{2 \times \qty{8.314}{}} = \qty{0.182}{}. $$
 Then $x/(1-x) = 1.199$ and $x = 0.545$. So 54.5 percent of the $\ce{CO}$ reacts.
 
 Now the depth, counted from the unmixed $\ce{CO}$ and steam, each at 1 bar. The line term is $0.545 \times (-3.02) = \qty{-1.65}{kJ}$. The rope term has the four logarithms,
-$$ 2 \times 8.314 \times \bigl(0.455\ln 0.227 + 0.545\ln 0.273\bigr) = \qty{-22.98}{kJ}. $$
+$$ 2 \times \qty{8.314}{} \times \bigl(\qty{0.455}{}\ln \qty{0.227}{} + \qty{0.545}{}\ln \qty{0.273}{}\bigr) = \qty{-22.98}{kJ}. $$
 Together −24.6 kJ. Only 1.65 of it comes from $\Delta G^\circ$.
 
 *Second way.* At the lowest point both sides cost the same, −417.5 kJ/mol, and there is one mole of pairs in the cylinder, either kind. So $G_\mathrm{sys} = \qty{-417.5}{kJ}$. The unmixed start has −392.9 kJ. The difference is −24.6 kJ.

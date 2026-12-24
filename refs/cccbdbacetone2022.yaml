@@ -1,0 +1,11 @@
+key: cccbdbacetone2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for CH3COCH3, acetone"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=67641&charge=0
+accessed: 2026-12-24
+open: true
+note: "The measured lengths, angles and dipole moment of acetone, each with its source."
+uses:
+  O2/01: "The angle between the two methyl groups, 116 degrees, and the C=O bond, 1.214 angstrom."

@@ -1,0 +1,55 @@
+# P6, chapter 5. The motions of carbon dioxide and the heat that each one takes. The still picture is figs/P6/p6-05-co2-shakes.py.
+inputs:
+  - key: motion
+    label: {en: "Motion: 1 bend, 2 slow stretch, 3 fast stretch", vi: "Chuyển động: 1 uốn cong, 2 kéo giãn chậm, 3 kéo giãn nhanh"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: moment
+    label: {en: "Moment of the swing, degrees", vi: "Thời điểm trong một dao động, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 90
+  - key: T
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 100
+    max: 3000
+    step: 10
+    start: 300
+readout:
+  - key: theta
+    label: {en: "Step of the motion", vi: "Bậc của chuyển động"}
+    unit: K
+    digits: 0
+  - key: heat
+    label: {en: "Heat capacity of one such motion", vi: "Nhiệt dung của một chuyển động như thế"}
+    unit: "R"
+    digits: 3
+  - key: rest
+    label: {en: "Molecules on the lowest rung", vi: "Phân tử ở bậc thấp nhất"}
+    unit: "%"
+    digits: 1
+say:
+  asleep:
+    en: "This motion sleeps. It takes less than a tenth of R."
+    vi: "Chuyển động này đang ngủ. Nó nhận ít hơn một phần mười của R."
+  waking:
+    en: "This motion is waking up. The warmer it gets, the more molecules swing on a higher rung."
+    vi: "Chuyển động này đang thức dậy. Thêm một ít nhiệt thì thêm một ít phân tử dao động mạnh hơn."
+  awake:
+    en: "This motion is awake. It takes nearly a full R, whatever its step is."
+    vi: "Chuyển động này đã thức. Nó nhận gần trọn một R, dù bậc của nó lớn hay nhỏ."
+# By hand: the bend has 1.438777 x 667 = 959.7 K. At 300 K x = 3.199, e^-x = 0.04081, x^2 e^-x/(1 - e^-x)^2 = 0.4539.
+checks:
+  - in: {motion: 1, moment: 90, T: 300}
+    out: {theta: 959.664177, heat: 0.4538670404, rest: 95.91921408, say: waking}
+  - in: {motion: 2, moment: 90, T: 300}
+    out: {theta: 1917.889577, heat: 0.06861669098, rest: 99.83267129, say: asleep}
+  - in: {motion: 3, moment: 90, T: 300}
+    out: {theta: 3379.686884, heat: 0.001625263062, rest: 99.99871943, say: asleep}
+  - in: {motion: 1, moment: 90, T: 3000}
+    out: {theta: 959.664177, heat: 0.9915160888, rest: 27.37696725, say: awake}
+  - in: {motion: 3, moment: 90, T: 1500}
+    out: {theta: 3379.686884, heat: 0.6659982712, rest: 89.49295908, say: waking}

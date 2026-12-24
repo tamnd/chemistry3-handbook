@@ -1,0 +1,54 @@
+# F7, chapter 5. Water with three arrows on each atom, under each of its four moves. The still picture is figs/F7/f7-05-arrows-on-each-atom.py.
+# The moves are 1 E, 2 C2, 3 the mirror xz and 4 the mirror yz. The arrows are counted from the matrices.
+uses: space
+inputs:
+  - key: move
+    label: {en: "Move (1 E, 2 C₂, 3 mirror xz, 4 mirror yz)", vi: "Phép (1 là E, 2 là C₂, 3 là gương xz, 4 là gương yz)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: keep
+    label: {en: "Arrows that are as before", vi: "Số mũi tên vẫn như trước"}
+    digits: 0
+  - key: opposite
+    label: {en: "Arrows on their atom, but turned round", vi: "Số mũi tên còn trên nguyên tử của nó nhưng quay ngược"}
+    digits: 0
+  - key: gone
+    label: {en: "Arrows that went to another atom", vi: "Số mũi tên đã sang nguyên tử khác"}
+    digits: 0
+say:
+  nothing:
+    en: "The start, and also the move E. Choose a move. Which arrows stay?"
+    vi: "Lúc bắt đầu, cũng là phép E. Hãy chọn một phép. Những mũi tên nào ở nguyên?"
+  turn:
+    en: "The two hydrogen atoms have changed places and took their arrows with them. On the oxygen atom only z is as before."
+    vi: "Hai nguyên tử hydrogen đã đổi chỗ và mang theo các mũi tên của mình. Trên nguyên tử oxygen chỉ có z vẫn như trước."
+  across:
+    en: "This mirror stands between the hydrogen atoms and exchanges them. On the oxygen atom only y has turned round."
+    vi: "Gương này đứng giữa hai nguyên tử hydrogen và đổi chỗ chúng. Trên nguyên tử oxygen chỉ có y quay ngược."
+  along:
+    en: "All three atoms lie in this mirror, so all stay. On each of them the arrow x has turned round."
+    vi: "Cả ba nguyên tử nằm trong gương này nên đều ở nguyên chỗ. Trên mỗi nguyên tử, mũi tên x đã quay ngược."
+checks:
+  - in: {move: 1, turn: 0, tilt: 0}
+    out: {keep: 9, opposite: 0, gone: 0, say: nothing}
+  - in: {move: 2, turn: 0, tilt: 0}
+    out: {keep: 1, opposite: 2, gone: 6, say: turn}
+  - in: {move: 3, turn: 0, tilt: 0}
+    out: {keep: 2, opposite: 1, gone: 6, say: across}
+  - in: {move: 4, turn: 0, tilt: 0}
+    out: {keep: 6, opposite: 3, gone: 0, say: along}

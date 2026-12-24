@@ -31,13 +31,13 @@ readout:
     unit: ""
     digits: 0
   - key: seen
-    label: {en: "Length of the row as you see it", vi: "Độ dài của dãy khi nhìn từ phía này"}
+    label: {en: "Length of the row as you see it", vi: "Chiều dài của dãy như bạn thấy"}
     unit: "Å"
     digits: 1
 say:
   front:
     en: "You see the chain from its flat side. Tilt it by 90° to look at the edge."
-    vi: "Bạn đang nhìn mặt phẳng của mạch. Hãy nghiêng 90° để nhìn từ cạnh."
+    vi: "Bạn đang nhìn mạch từ phía phẳng của nó. Hãy nghiêng 90° để nhìn từ cạnh."
   edge:
     en: "From the edge the chain is thin, and only the rings stand out of it."
     vi: "Nhìn từ cạnh thì mạch rất mỏng, chỉ có hai vòng nhô ra."
@@ -46,7 +46,7 @@ say:
     vi: "Dãy có 22 nguyên tử carbon và 11 liên kết đôi. Liên kết đầu và liên kết cuối nằm trong hai vòng."
   end:
     en: "You look along the rod. From here one ring hides the other one."
-    vi: "Bạn nhìn dọc theo thanh. Từ phía này, vòng này che vòng kia."
+    vi: "Bạn nhìn dọc theo cái que. Từ phía này, vòng này che vòng kia."
   turning:
     en: "Turn it slowly. Which part stays flat, and which part does not?"
     vi: "Hãy xoay chậm. Phần nào vẫn phẳng, và phần nào không?"

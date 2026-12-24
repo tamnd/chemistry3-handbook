@@ -1,0 +1,7 @@
+"measured shift in ppm": "độ chuyển dịch đo được, ppm"
+"computed shift in ppm": "độ chuyển dịch tính được, ppm"
+"suspect A": "nghi phạm A"
+"suspect B": "nghi phạm B"
+"largest error": "sai số lớn nhất"
+"in the test, 4 ppm": "khi thử, 4 ppm"
+"A square graph from 10 to 80 ppm on both axes. A line goes from corner to corner in a grey band of 4 ppm on each side. Eight filled circles of suspect A lie in the band. Of the eight open squares of suspect B, one at 31 lies above the band and one at 55 lies below it.": "Một đồ thị hình vuông từ 10 đến 80 ppm trên cả hai trục. Một đường thẳng đi từ góc này đến góc kia trong một dải xám rộng 4 ppm ở mỗi phía. Tám hình tròn tô kín của nghi phạm A nằm trong dải. Trong tám hình vuông rỗng của nghi phạm B, một hình ở 31 nằm phía trên dải và một hình ở 55 nằm phía dưới dải."

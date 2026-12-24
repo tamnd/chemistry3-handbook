@@ -1356,7 +1356,7 @@
     vi: độ linh động của ion
   forms:
     en: [ionic mobilities, mobility of an ion]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/04-how-fast-and-how-large
   prerequisites: [ion]
 - id: molar-conductivity
   term:
@@ -1364,7 +1364,7 @@
     vi: độ dẫn điện mol
   forms:
     en: [molar conductivities]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/02-from-a-resistance-to-one-mole
   prerequisites: [ion]
 - id: transport-number
   term:
@@ -1372,7 +1372,7 @@
     vi: số tải của ion
   forms:
     en: [transport numbers]
-  home: P7/01-can-water-carry-a-current
+  home: P7/01-can-water-carry-a-current/05-why-the-proton-wins
   prerequisites: [ionic-mobility]
 - id: electrochemical-potential
   term:
@@ -1380,7 +1380,7 @@
     vi: thế điện hoá
   forms:
     en: [electrochemical potentials]
-  home: P7/02-where-the-voltage-sits
+  home: P7/02-where-the-voltage-sits/03-electrochemical-potential
   prerequisites: [chemical-potential]
 - id: liquid-junction-potential
   term:
@@ -1388,7 +1388,7 @@
     vi: thế tiếp xúc lỏng
   forms:
     en: [liquid junction potentials]
-  home: P7/02-where-the-voltage-sits
+  home: P7/02-where-the-voltage-sits/06-where-two-waters-meet
   prerequisites: [transport-number, electrochemical-potential]
 - id: debye-huckel-theory
   term:
@@ -1396,16 +1396,16 @@
     vi: thuyết Debye-Hückel
   forms:
     en: [theory of Debye and Hückel]
-  home: P7/03-ions-are-never-alone
-  prerequisites: [ionic-atmosphere, activity-coefficient, ionic-strength]
+  home: P7/03-ions-are-never-alone/03-what-the-cloud-pays
+  prerequisites: [ionic-atmosphere, activity-coefficient, ionic-strength, debye-length]
 - id: debye-length
   term:
     en: Debye length
     vi: độ dài Debye
   forms:
     en: [Debye lengths]
-  home: P7/03-ions-are-never-alone
-  prerequisites: [debye-huckel-theory]
+  home: P7/03-ions-are-never-alone/02-how-thick-is-the-cloud
+  prerequisites: [ionic-atmosphere, ionic-strength]
 - id: double-layer
   term:
     en: double layer
@@ -1484,7 +1484,7 @@
   term:
     en: translational partition function
     vi: tổng thống kê tịnh tiến
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
   prerequisites: [partition-function]
 - id: thermal-wavelength
   term:
@@ -1492,13 +1492,13 @@
     vi: bước sóng nhiệt
   forms:
     en: [thermal wavelengths]
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
   prerequisites: [partition-function]
 - id: indistinguishable-particles
   term:
     en: indistinguishable particles
     vi: các hạt đồng nhất
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/03-atoms-have-no-names
   prerequisites: [microstate, antisymmetry]
 - id: characteristic-temperature
   term:
@@ -1506,13 +1506,13 @@
     vi: nhiệt độ đặc trưng
   forms:
     en: [characteristic temperatures]
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/01-the-staircase
   prerequisites: [partition-function, energy-level]
 - id: equipartition
   term:
     en: equipartition
     vi: sự phân bố đều năng lượng
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/04-a-molecule-that-shakes
   prerequisites: [heat-capacity, partition-function]
 - id: symmetry-number
   term:
@@ -1520,19 +1520,19 @@
     vi: số đối xứng
   forms:
     en: [symmetry numbers]
-  home: P6/05-spinning-and-shaking
+  home: P6/05-spinning-and-shaking/03-equal-ends
   prerequisites: [partition-function, rigid-rotor]
 - id: ortho-and-para-hydrogen
   term:
     en: ortho and para hydrogen
     vi: hydrogen ortho và hydrogen para
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [rigid-rotor, antisymmetry]
 - id: nuclear-spin-isomers
   term:
     en: nuclear spin isomers
     vi: đồng phân spin hạt nhân
-  home: P6/06-the-two-hydrogens
+  home: P6/06-the-two-hydrogens/02-spins-choose-the-turns
   prerequisites: [ortho-and-para-hydrogen]
 - id: einstein-model
   term:

@@ -38,4 +38,4 @@ The atoms have colours of their own, the ones of the whole series, where nitroge
 - **Food and kitchen:** Chapters 1, 2, 3, 5, 7, 10 and 11.
 - **The report from the clinic,** for readers who want to understand the words about blood, fats and medicines: Chapters 2, 3, 6, 7, 8, 9, 11 and 14.
 
-Chapters 1 to 5 stand on each other. Chapters 7, 8 and 9 are one line. Chapters 10, 11 and 12 need only Chapter 2, and you may read them in any order.
+Chapters 1 to 5 stand on each other. Chapters 7, 8 and 9 are one line. Chapters 10, 11 and 12 need only Chapter 2, and you may read them in any order. On a short path you meet the words helix, sheet and folding before their chapter. Then read only the summary of Chapter 4 or 5.

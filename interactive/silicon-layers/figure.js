@@ -42,7 +42,7 @@ chbFigure("silicon-layers", (function () {
         out += '<line class="ref" x1="' + t.f2(x0) + '" y1="28" x2="' + t.f2(x0) + '" y2="' + (H - 24) + '"/><line class="ref" x1="' + t.f2(x1) + '" y1="28" x2="' +
           t.f2(x1) + '" y2="' + (H - 24) + '"/><text class="lab" x="' + t.f2((x0 + x1) / 2) + '" y="' + (H - 8) + '" text-anchor="middle">' + (m.say === "layers" ? 192 : 136) + " pm</text>";
       }
-      return out + '<text class="lab" x="8" y="16" text-anchor="start">' + (vi ? "đỏ: 8 nguyên tử của một ô" : "red: the 8 atoms of one cell") + "</text>";
+      return out + '<text class="lab" x="8" y="16" text-anchor="start">' + (vi ? "đỏ: 8 nguyên tử của một ô mạng" : "red: the 8 atoms of one cell") + "</text>";
     },
   };
 })());

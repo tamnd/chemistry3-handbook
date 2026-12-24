@@ -34,9 +34,9 @@ In words: $-\Delta G$ is the most work that a change can give at constant temper
 **The border** runs around the cell with its gases. Everything starts and ends at 25 °C and 1 bar: $\ce{H2(g) + 1/2 O2(g) -> H2O(l)}$, for one mole of water.
 
 **The numbers** come from the CODATA table [@cox1989]. The enthalpy is $\Delta H^\circ = -285.83$ kJ. The entropy is
-$$ \Delta S^\circ = 69.95 - 130.68 - \tfrac12\times205.15 = \qty{-163.3}{J/K}. $$
+$$ \Delta S^\circ = \qty{69.95}{} - \qty{130.68}{} - \tfrac12\times\qty{205.15}{} = \qty{-163.3}{J/K}. $$
 So $T\,\Delta S^\circ = 298.15\times(-0.1633) = -48.69$ kJ, and
-$$ \Delta G^\circ = -285.83 + 48.69 = \qty{-237.14}{kJ}. $$
+$$ \Delta G^\circ = -\qty{285.83}{} + \qty{48.69}{} = \qty{-237.14}{kJ}. $$
 
 **In a flame.** The work is zero, and 285.8 kJ go to the room as heat.
 
@@ -83,7 +83,7 @@ This is the choice behind each battery: much work or fast work. Real cells lose 
 
 A muscle works at 37 °C all over. There is no hot side and no cold side worth the name, so it cannot be a heat engine. It is another kind of machine, one that lives on $\Delta G$. For one mole of glucose that burns to carbon dioxide and liquid water, $\Delta H^\circ = -2805.0$ kJ [@nistglucose2026]. The entropies of the tables give $\Delta S^\circ = +262.3$ J/K [@nistglucose2026; @cox1989], so at 25 °C
 
-$$ \Delta G^\circ = -2805.0 - 298.15\times0.2623 = \qty{-2883.2}{kJ}. $$
+$$ \Delta G^\circ = -\qty{2805.0}{} - \qty{298.15}{}\times\qty{0.2623}{} = \qty{-2883.2}{kJ}. $$
 
 For one gram it is $2883.2/180.16 = 16.0$ kJ. How much of it turns into work is a question for the muscle and not for the law. @fig:gib-muscle-account counts with a quarter, a round number of ours for a hard ride on a bicycle. Then 4.0 kJ lift you. The enthalpy of the gram falls by $2805.0/180.16 = 15.6$ kJ, so the other $15.6 - 4.0 = 11.6$ kJ warm you and the room. This is why you sweat.
 
