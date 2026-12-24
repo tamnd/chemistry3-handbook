@@ -90,7 +90,7 @@ chbFigure("halves-of-an-alcohol", (function () {
       skeleton(M[c[1]], 320, 48, 27, function () { return TAKE; });
       text(320, 92, c[1], "middle", 13);
       text(320, 116, "+", "middle", 17);
-      if (c[2] === "methyl") text(320, 152, "CH₃–MgBr", "middle", 15, GIVE);
+      if (c[2] === "methyl") text(320, 152, "CH₃-MgBr", "middle", 15, GIVE);
       else if (c[2] === "hydride") text(320, 152, ":H⁻", "middle", 16, GIVE);
       else skeleton(M[c[2]], 308, 146, 27, function () { return GIVE; });
       text(320, 180, c[2] === "hydride" ? (vi ? "một hydride nhẹ" : "a mild hydride") : vi ? "thuốc thử carbon-kim loại" : "a carbon-metal reagent", "middle", 13);
