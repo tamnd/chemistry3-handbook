@@ -55,7 +55,7 @@ chbFigure("two-ways-one-state", (function () {
       if (v.go >= 40 && v.way === 1) p.splice(Math.ceil(50 * 40 / v.go), 0, at({ v: V1, k: T2 }));
       if (v.go >= 60 && v.way === 2) p.splice(Math.ceil(50 * 60 / v.go), 0, at({ v: V2, k: T1 }));
       out.push('<polyline fill="none" stroke-width="2.6" ' + ink("stroke", hex) + ' points="' + p.join(" ") + '"/>');
-      [[V1, T1], [V2, T2]].forEach(function (e) { out.push('<circle class="dot-b" r="3.4" cx="' + t.f2(X(e[0])) + '" cy="' + t.f2(Y(bar(e[0], e[1]))) + '"/>'); });
+      [[V1, T1], [V2, T2]].forEach(function (e) { out.push('<circle class="dot" r="3.4" cx="' + t.f2(X(e[0])) + '" cy="' + t.f2(Y(bar(e[0], e[1]))) + '"/>'); });
       out.push('<circle class="dot-a" r="5" cx="' + t.f2(X(s.v)) + '" cy="' + t.f2(Y(bar(s.v, s.k))) + '"/>');
       out.push(text("lab", X(V1) - 8, Y(bar(V1, T1)) + 16, vi ? "đầu" : "start", "end"));
       if (-m.work > 600) out.push(text("lab", (X(V1) + X(s.v)) / 2, Y(0.55), Math.round(-m.work) + " J"));
