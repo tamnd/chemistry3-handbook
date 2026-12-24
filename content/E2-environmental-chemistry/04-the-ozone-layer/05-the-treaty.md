@@ -7,7 +7,7 @@ title: The Treaty
 Where did the chlorine come from? From one of the most useful groups of gases that people ever made. In a *chlorofluorocarbon*, or CFC, a carbon atom has only chlorine and fluorine round it (@fig:ozn-cfc). Such a gas does not burn, and it hardly reacts with anything. So it went into spray cans, refrigerators, air conditioners and foams.
 
 ::: figure fig:ozn-cfc {fig=e2-04-cfc-11-model width=1}
-CFC-11, $\ce{CCl3F}$, a gas of spray cans and foams. There is no hydrogen in it, so OH finds nothing to take. To the right, how long a molecule lasts in the light at four heights, computed from its measured cross section [@demore1997] and from the light that gets through the oxygen and the ozone above it.
+CFC-11, $\ce{CCl3F}$, a gas of spray cans and foams. There is no hydrogen in it, so OH finds nothing to take. To the right, how long a molecule lasts in the light at four heights, computed from its measured cross section [@demore1997] and from the light that gets through the oxygen and the ozone above it. The bars are on a scale of powers of ten.
 :::
 
 The bond between carbon and chlorine in CFC-11 needs 314 kJ/mol [@demore1997]. By energy, light of 381 nm would do. This light reaches the ground, and yet the molecule floats through a sunny garden unharmed. How can that be? *Enough energy is not enough. The molecule must also take the photon in.* CFC-11 takes in light only below about 230 nm. Of that nothing comes down to us, because oxygen and ozone stop it.
@@ -25,7 +25,7 @@ In 1974 Mario Molina and Sherwood Rowland wrote this down. These gases, they sai
 It took thirteen years from the calculation to the treaty (@fig:ozn-story). In between came something that no calculation had foreseen: the hole of 1985. It did not decide what its cause was. In 1986 there were still three explanations in the race, one with chlorine, one with the weather and one with the sun. The flights of 1987 (@sec:ozn-ice) came in the same weeks as the treaty.
 
 ::: figure fig:ozn-story {fig=e2-04-story-of-the-treaty width=1}
-Seventy years in ten stations, from the first measurement at Halley Bay to the assessment of 2022. The years and facts are from the Twenty Questions of the assessment [@wmo2022].
+Sixty-five years in ten stations, from the first measurement at Halley Bay to the assessment of 2022. The years and facts are from the Twenty Questions of the assessment [@wmo2022].
 :::
 
 So the states acted before all doubt was gone. On 16 September 1987 they signed the *Montreal Protocol*. In its first form it was modest: CFCs should fall to one half by 1998. That would not have been enough, and it was written so that it could be made stronger. This happened in London in 1990, in Copenhagen in 1992, and several times after. Since 2010 the production of CFCs is over in all countries, with small exceptions. The treaty has 198 parties, and since 2009 all states have been among them. No other treaty on the environment had reached that before.

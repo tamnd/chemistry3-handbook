@@ -19,7 +19,7 @@ In 1985 three of them published it all the same. The values of spring "have now 
 This chapter is about the gas in the notebook. You find out how thin the layer is, what makes it and what ends it. You see how one atom can destroy thousands of molecules and still be there afterwards. And you see what happened when nearly all countries of the world agreed on something.
 
 ::: figure fig:ozn-look-here {fig=e2-04-look-here-first width=1}
-Look here first. How many ozone molecules are in a cubic centimetre of air, from the ground up to 50 km. There is one hill. Why does ozone have a hill, and not a pile at the bottom like the air itself? A model of a mean day [@noaa1976].
+Look here first. How many ozone molecules are in a cubic centimetre of air, between 2 and 50 km. There is one hill. Why does ozone have a hill, and not a pile at the bottom like the air itself? A model of a mean day [@noaa1976].
 :::
 
 ## Goals

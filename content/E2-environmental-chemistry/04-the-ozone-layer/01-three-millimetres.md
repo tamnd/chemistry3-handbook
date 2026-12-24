@@ -50,7 +50,7 @@ The share of the sunlight that gets through 300 DU of ozone, and through 100 DU.
 | 294 to 298 nm (UV-B) | 0.7 percent | 19 percent |
 | 303 to 308 nm (UV-B) | 23 percent | 61 percent |
 | 313 to 317 nm (its border) | 67 percent | 87 percent |
-| 338 to 342 nm (UV-A) | 99 percent | 99.8 percent |
+| 338 to 342 nm (UV-A) | 99 percent | 99.7 percent |
 
 Read the first line again. For UV-C it makes no difference if a hole is over your head or not. A third of the ozone still stops all of it. And for UV-A it makes none either, because ozone hardly takes it. The whole quarrel is about the narrow band in the middle, a strip of thirty nanometres. There 3 mm of gas decide how fast skin burns.
 
