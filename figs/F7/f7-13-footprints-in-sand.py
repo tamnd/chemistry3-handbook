@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f7-13-footprints-in-sand", size=(FULL, 2.35), kind="drawing",
-        alt="Two trails of bare feet that go to the right. In the upper one the left and the right foot stand side by side. In the lower one they stand in turn. In both the line in the middle is drawn. An arrow in the lower trail shows a push by half a step.")
+        alt="Two trails of shoe prints that go to the right. In the upper one the left and the right shoe stand side by side. In the lower one they stand in turn. In both the line in the middle is drawn. An arrow in the lower trail shows a push by half a step.")
 def f(c):
     page(c, FULL, 2.35)
     for y, walk in ((4.35, False), (1.6, True)):

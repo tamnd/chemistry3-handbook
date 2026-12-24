@@ -248,11 +248,10 @@ def honey(box, a, origin=(0.0, 0.0)):
 
 
 def foot(c, at, side, size=0.95):
-    """A bare foot that points to the right. side is +1 for a left foot and -1 for a right one."""
-    sole = [(-0.46, 0.0), (-0.42, 0.12), (-0.3, 0.15), (-0.05, 0.14), (0.15, 0.17), (0.29, 0.15), (0.34, 0.02), (0.31, -0.13), (0.17, -0.19), (0.0, -0.12), (-0.2, -0.06), (-0.32, -0.12), (-0.42, -0.1)]
-    c.path([(at[0] + size * x, at[1] + size * side * y) for x, y in sole], closed=True, color=None, fill="#A16207")
-    for k, r in enumerate((0.065, 0.05, 0.045, 0.04, 0.034)):
-        c.circle((at[0] + size * (0.43 - 0.022 * k), at[1] - size * side * (-0.15 + 0.075 * k)), size * r, color=None, fill="#A16207")
+    """The print of a shoe that points to the right. side is +1 for a left shoe and -1 for a right one."""
+    for x0, a, b in ((0.13, 0.31, 0.165), (-0.34, 0.125, 0.125)):
+        oval = [(x0 + a * math.cos(math.radians(w)), b * math.sin(math.radians(w)) * (1 + 0.25 * math.cos(math.radians(w)))) for w in range(0, 360, 12)]
+        c.path([(at[0] + size * x, at[1] + size * side * (y - 0.45 * max(x, 0) ** 2)) for x, y in oval], closed=True, color=None, fill="#A16207")
 
 
 @functools.lru_cache(maxsize=None)

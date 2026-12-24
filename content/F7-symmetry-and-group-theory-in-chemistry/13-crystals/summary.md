@@ -5,7 +5,7 @@ title: Summary
 You began with a man who counted ten points and did not believe it. In between you found the reason for his doubt, and the one word that the reason had left out. @fig:wlp-summary puts the chapter on one page.
 
 ::: figure fig:wlp-summary {fig=f7-13-summary-crystals width=1}
-From one step to 230 names. On the right is the way that leaves the road: order without a step.
+From one step to 230 names. Below is the way that leaves the road: order without a step.
 :::
 
 1. *A pattern has steps, and the steps make its lattice* (@def:wlp-lattice). The lattice is the set of points, the crystal is what sits on it.
