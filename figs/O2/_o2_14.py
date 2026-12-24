@@ -114,7 +114,7 @@ def _general(c, mol, index, xy, at, names, colours, pairs, arrows, bond, letters
                 t, w = molecules._symbol(names[n].rstrip("'"))
                 t += "'" * names[n].count("'")
                 left = n in h and h[n] == "left" or n not in h and xy[n][0] < -0.1
-                first = names[n][-1:] if left else names[n][:1]
+                first = names[n].rstrip("'")[-1:] if left else names[n][:1]
                 shift = (w - molecules._symbol(first)[1]) / 2 * (-1 if left else 1)          # the bond goes to the letter beside it
                 d.boxes[i] = [molecules._write(c, d.at[i] + (shift, 0), t, w, colours.get(n, "ink"))]
         elif a.symbol != "C" or n in letters or a.charge:

@@ -1,6 +1,6 @@
 """O2, Chapter 14, fig:ser-check-holder. One acetyl group in four stations."""
 
-from _o2_14 import CENTRE, NOTE, floor, general, mark, page, serine, tag, words
+from _o2_14 import CENTRE, NOTE, floor, general, mark, page, serine, tag
 
 from chb.figlib import FULL, figure
 

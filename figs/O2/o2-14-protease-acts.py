@@ -1,6 +1,6 @@
 """O2, Chapter 14, fig:ser-protease-acts. The stops of a protease with a mark on the road of energy, the still picture of interactive/protease-acts."""
 
-from _o2_14 import CENTRE, ENZYME, IN, OUT, floor, general, mark, move, np, page, serine, words
+from _o2_14 import CENTRE, IN, OUT, floor, general, mark, move, np, page, serine, words
 
 from chb.figlib import FULL, figure
 
