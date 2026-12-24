@@ -33,7 +33,7 @@ chbFigure("read-too-seldom", (function () {
       out += '<rect class="grid" stroke="none" ' + ink("fill", blue) + ' fill-opacity="0.12" x="' + X0 + '" y="156" width="' + t.f2(fx(m.half) - X0) + '" height="' + (Y0 - 156) + '"/>';
       out += line("", fx(m.half), 148, fx(m.half), Y0, ' stroke-dasharray="4 3" stroke-width="1.3" ' + ink("stroke", blue));
       x = fx(m.half);
-      out += text("num", x, 143, vi ? "nửa tần số đọc" : "half the rate", x > 390 ? "end" : x < 70 ? "start" : "middle");
+      out += text("num", x, 143, vi ? "nửa nhịp đọc" : "half the rate", x > 390 ? "end" : x < 70 ? "start" : "middle");
       out += line("", fx(TRUE), 170, fx(TRUE), Y0, ' stroke-dasharray="2 3" stroke-width="2" ' + ink("stroke", grey));
       if (!lost) out += line("", fx(m.seen), 170, fx(m.seen), Y0, ' stroke-width="4" ' + ink("stroke", m.say === "right" ? blue : red));
       out += line("axis", X0, Y0, X1, Y0);

@@ -33,7 +33,7 @@ def usual(c):
                 c.segment((x, 2.95), beside((x, 2.95), a, 0.85), color=CHOSEN, width=2.0)
             c.circle((x, 2.95), 0.36, fill="white", color="ink", width=1.1)
             c.label((x, 2.95), rf"\mathrm{{{s}}}", pos="center", color=el.word_colour(s))
-        c.text((x, 0.95), STRUT + (" or ".join(str(n) for n in numbers) if len(numbers) < 3 else "2, 4 or 6"), size="large")
+        c.text((x, 0.95), STRUT + (" or ".join(str(n) for n in numbers) if len(numbers) < 3 else "2, 4 or 6"))
         c.text((x, 0.45), STRUT + ("bond" if numbers == (1,) else "bonds"), size=FINE, color=RAW)
 
 

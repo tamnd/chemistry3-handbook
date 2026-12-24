@@ -1,0 +1,11 @@
+key: njsulfuricacid2016
+type: web
+title: "Hazardous Substance Fact Sheet: Sulfuric Acid"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1761.pdf
+accessed: 2026-12-23
+open: true
+note: "Revision of March 2016. It burns the skin and the eyes."
+uses:
+  O2/10: "The hazard of the acid of the sulfonic step."

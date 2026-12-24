@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.99pt" height="190.87pt" viewBox="0 0 348.99 190.87">
 <!-- figure o2-02-lower-pass-same-valleys from figs/O2/o2-02-lower-pass-same-valleys.py, function lower_pass; fig:add-lower-pass -->
-<metadata id="m3-figure">{"name": "o2-02-lower-pass-same-valleys", "source": "figs/O2/o2-02-lower-pass-same-valleys.py", "function": "lower_pass", "labels": ["fig:add-lower-pass"], "sha256": "3b10c7a1b9d8c76705e6e9f4b8583e67e2f52e46bf876e96b39dc7f0f31cdbca", "kind": "energy-profile", "alt": "Two curves from ethanal and water on the left to the hydrate on the right. The high curve is the way without a catalyst and the low one is the way with a catalyst. Both begin and end at the same places. The hydrate lies 0.5 kJ/mol lower than ethanal. The heights of the two passes have no numbers."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-lower-pass-same-valleys", "source": "figs/O2/o2-02-lower-pass-same-valleys.py", "function": "lower_pass", "labels": ["fig:add-lower-pass"], "sha256": "4eb4a071712d0d74c4d3e27a583a35f0b587b4ff7d09ef09ae555627e55054df", "kind": "energy-profile", "alt": "Two curves from ethanal and water on the left to the hydrate on the right. The high curve is the way without a catalyst and the low one is the way with a catalyst. Both begin and end at the same places. The hydrate lies 0.5 kJ/mol lower than ethanal. The heights of the two passes have no numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

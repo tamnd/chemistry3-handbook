@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-11-answer-build-on-paper from figs/O1/o1-11-answer-build-on-paper.py, function cut; fig:cjg-answer-build -->
-<metadata id="m3-figure">{"name": "o1-11-answer-build-on-paper", "source": "figs/O1/o1-11-answer-build-on-paper.py", "function": "cut", "labels": ["fig:cjg-answer-build"], "sha256": "006de2826521b89de5ac35ec1fdb88b898afb05e4fbe611e0cfa5ebc7aaafe88", "kind": "structure", "sidecar": "ca05d5969d56246c0848f36ae28ec89cd198e9b79bab113cb0588fd9a5609146", "alt": "Backwards in three steps: (Z)-tricos-9-ene could be made from tricos-9-yne, this from dec-1-yne and 1-bromotridecane, and dec-1-yne from ethyne and 1-bromooctane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-answer-build-on-paper", "source": "figs/O1/o1-11-answer-build-on-paper.py", "function": "cut", "labels": ["fig:cjg-answer-build"], "sha256": "22f7e34af7396e22152588ef0c7e2efb8a8260441217d2eb401a12bf3423cd61", "kind": "structure", "sidecar": "ca05d5969d56246c0848f36ae28ec89cd198e9b79bab113cb0588fd9a5609146", "alt": "Backwards in three steps: (Z)-tricos-9-ene could be made from tricos-9-yne, this from dec-1-yne and 1-bromotridecane, and dec-1-yne from ethyne and 1-bromooctane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -57,7 +57,7 @@ The right answer is a question: *which height do you mean?* If 90 kJ/mol is $\De
 
 ::: example ex:pas-same-height (What does width bring?)
 Both steps have $\Delta H^\ddagger = \qty{90}{kJ/mol}$. The first has $\Delta S^\ddagger = \qty{-10}{J/(K.mol)}$ and the second $\qty{+10}{J/(K.mol)}$. The ratio of their constants is
-$$ \frac{k_2}{k_1} = \mathrm{e}^{20/8.3145} = 11. $$
+$$ \frac{k_2}{k_1} = \mathrm{e}^{20/\qty{8.3145}{}} = 11. $$
 There is no temperature in this number. Warm or cold, the second step is 11 times as fast. In the picture of Arrhenius the two are parallel lines. For a factor of ten you need $R\ln 10 = 19$ J/(K mol), and at 25 °C this is worth the same 5.7 kJ/mol as always: $298 \times 0.0191 = 5.7$.
 :::
 

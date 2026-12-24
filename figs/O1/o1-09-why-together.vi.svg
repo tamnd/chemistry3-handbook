@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.43pt" height="113.12pt" viewBox="0 0 358.43 113.12">
 <!-- figure o1-09-why-together from figs/O1/o1-09-why-together.py, function together; fig:eli-why-together -->
-<metadata id="m3-figure">{"name": "o1-09-why-together", "source": "figs/O1/o1-09-why-together.py", "function": "together", "labels": ["fig:eli-why-together"], "sha256": "e85d909fe9efc8a4a2fa06dcc5538b90f74a7069e366cdfa0849c52890535fbc", "kind": "drawing", "sidecar": "46f970524a2a597771ca1cb6294267e00320d7bf1caee6c21caec4dd09e1008e", "alt": "A table with the columns SN1 and E1. Slow step: the leaving group goes, in both. The rate grows with: the bromide only, in both. Second step: a partner joins carbon, or a base takes a proton. In the flask at the end: ether or alcohol, or alkene. The first two rows are joined as the same; the last two are different."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-why-together", "source": "figs/O1/o1-09-why-together.py", "function": "together", "labels": ["fig:eli-why-together"], "sha256": "53cc93dc141746c510b71d055808c56e99943a264ca6cd01762417ab012db7dd", "kind": "drawing", "sidecar": "46f970524a2a597771ca1cb6294267e00320d7bf1caee6c21caec4dd09e1008e", "alt": "A table with the columns SN1 and E1. Slow step: the leaving group goes, in both. The rate grows with: the bromide only, in both. Second step: a partner joins carbon, or a base takes a proton. In the flask at the end: ether or alcohol, or alkene. The first two rows are joined as the same; the last two are different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

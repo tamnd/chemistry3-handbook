@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-08-twenty-powers-of-ten from figs/F5/f5-08-air.py, function twenty; fig:mny-powers -->
-<metadata id="m3-figure">{"name": "f5-08-twenty-powers-of-ten", "source": "figs/F5/f5-08-air.py", "function": "twenty", "labels": ["fig:mny-powers"], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "graph", "alt": "Nineteen substances of the list at noon on one axis with powers of ten, from 0.03 particles in a cubic centimetre for O star to 5 times 10 to the 18 for oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-twenty-powers-of-ten", "source": "figs/F5/f5-08-air.py", "function": "twenty", "labels": ["fig:mny-powers"], "sha256": "f1d6e3a1350a2ebe6beba18da10ea94dce17b71451cd56ab01627dde4f15626e", "kind": "graph", "alt": "Nineteen substances of the list at noon on one axis with powers of ten, from 0.03 particles in a cubic centimetre for O star to 5 times 10 to the 18 for oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

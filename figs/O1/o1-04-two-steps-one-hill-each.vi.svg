@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-04-two-steps-one-hill-each from figs/O1/o1-04-two-steps-one-hill-each.py, function two_steps_one_hill_each; fig:psh-two-hills -->
-<metadata id="m3-figure">{"name": "o1-04-two-steps-one-hill-each", "source": "figs/O1/o1-04-two-steps-one-hill-each.py", "function": "two_steps_one_hill_each", "labels": ["fig:psh-two-hills"], "sha256": "7986e1925072c1a525277906fce6f1fe1a64eeac9967d025571b0e7e9aa3eea1", "kind": "energy-profile", "sidecar": "4c9c3480eed468526918919f7a2328ae8aa4c155e3f4e2fb1cec11f8c385f66f", "alt": "A curve of the energy that goes up to a first hill, down into a valley, up to a second hill and down to the end. The hills are marked: the arrows of step 1, the arrows of step 2. The valley between them is marked: between."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-two-steps-one-hill-each", "source": "figs/O1/o1-04-two-steps-one-hill-each.py", "function": "two_steps_one_hill_each", "labels": ["fig:psh-two-hills"], "sha256": "6a7cdbcc2b8eec872ddd1f90b28345db2c458b0391642bd55142f3bde1abb075", "kind": "energy-profile", "sidecar": "4c9c3480eed468526918919f7a2328ae8aa4c155e3f4e2fb1cec11f8c385f66f", "alt": "A curve of the energy that goes up to a first hill, down into a valley, up to a second hill and down to the end. The hills are marked: the arrows of step 1, the arrows of step 2. The valley between them is marked: between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
