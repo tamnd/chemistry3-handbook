@@ -1,7 +1,7 @@
 ---
 title: Ép một cái, có điện áp
 source: content/F7-symmetry-and-group-theory-in-chemistry/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage.md
-source_hash: a7b2ece1
+source_hash: f109d38d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Bản thân thạch anh có hai dạng, một dạng xoắn trái và một dạ
 
 ## Ba mươi hai ô {#sec:fbd-classes}
 
-Tinh thể lặp lại chính nó trong không gian, và vì thế chỉ còn các trục bậc 1, 2, 3, 4 và 6. Chương 13 chứng minh điều này. Với điều kiện ấy, số ô không còn là vô tận mà là 32. Chúng tôi đếm chúng bằng một chương trình (`data/F7/crystal-classes`).
+Tinh thể lặp lại chính nó trong không gian, và vì thế chỉ còn các trục bậc 1, 2, 3, 4 và 6. @sec:wlp-turned-step cho thấy vì sao. Với điều kiện ấy, số ô không còn là vô tận mà là 32. Chúng tôi đếm chúng bằng một chương trình (`data/F7/crystal-classes`).
 
 ::: figure fig:fbd-thirty-two {fig=f7-03-thirty-two-boxes width=1}
 32 lớp tinh thể với các tên của Chương 2. Có bốn dấu: có tâm, chỉ có phép quay, có mũi tên lúc nghỉ, cho điện áp khi bị ép.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-symmetry-and-group-theory-in-chemistry/04-multiplication-tables/notes.md
-source_hash: 2a9c0d3f
+source_hash: 3c971018
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu tiết học ngắn, hãy lấy @sec:mtb-first-box, @sec:mtb-table, @sec:m
 
 ## Chương này dẫn đến đâu
 
-Chương 5 thay mỗi phép bằng một ô vuông chứa số và tìm lại được đúng cái bảng ấy. Chương 6 treo các bảng của mình lên các lớp. Chương 7 đi xuống theo cái cây các nhóm con khi một phân tử mất đi một số phép. Chương 14 nhìn một nhóm lớn hơn: mọi cách đổi chỗ những nguyên tử giống nhau. Lí thuyết chung về nhóm, không có phân tử, nằm ở tập math3:A3.
+Chương 5 thay mỗi phép bằng một ô vuông chứa số và tìm lại được đúng cái bảng ấy. Chương 6 treo các bảng của mình lên các lớp. Chương 12 đi xuống theo cái cây các nhóm con khi một phân tử mất đi một số phép. Chương 14 nhìn một nhóm lớn hơn: mọi cách đổi chỗ những nguyên tử giống nhau. Lí thuyết chung về nhóm, không có phân tử, nằm ở tập math3:A3.
 
 ## Hãy trò chuyện
 
