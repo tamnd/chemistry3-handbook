@@ -12,7 +12,7 @@ Bạn đã bắt đầu bằng một trò chơi: có ai vừa xoay vật này kh
 Năm loại phép, mỗi loại một phân tử.
 :::
 
-1. *Phép đối xứng là việc bạn làm.* Nó giữ nguyên mọi khoảng cách, và làm xong thì vật trùng lên chính nó (@def:kal-move). Chỉ kết quả cuối cùng là đáng kể. "Không làm gì" cũng là một phép, vì thế vật không có phép nào khác thì có số 1.
+1. *Phép đối xứng là việc bạn làm.* Nó giữ nguyên mọi khoảng cách, và làm xong thì vật phủ kín chính nó (@def:kal-move). Chỉ kết quả cuối cùng là đáng kể. "Không làm gì" cũng là một phép, vì thế vật không có phép nào khác thì có số 1.
 2. *Yếu tố đối xứng là nơi bạn làm.* Trên một trục có thể có nhiều phép (@def:kal-element). Trục bậc $n$ có $n - 1$ phép quay.
 3. *Hai gương làm thành một phép quay, góc quay gấp đôi góc giữa hai gương* (@prop:kal-two-mirrors). Khi 360° chia cho góc của bản lề là số chẵn, bản lề khép kín với mọi vật. Khi đó là số lẻ, nó chỉ khép kín với vật có hai nửa như nhau. Khi đó không phải là số nguyên, nó không khép kín, kể cả với một nhánh sao (@prop:kal-hinge).
 4. *Phép nghịch đảo cần chiều thứ ba.* Nó đổi cả ba dấu. Trên mặt giấy phẳng, nó trông như phép quay nửa vòng (@sec:kal-inversion-or-turn).
@@ -48,5 +48,5 @@ Hãy gấp sách lại, và ngày mai trả lời các câu này. Trong ngoặc 
 2. Quanh một trục bậc sáu có mấy phép quay, và tên ngắn nhất của chúng là gì? (@sec:kal-one-axis)
 3. Phép gương làm gì với những nguyên tử nằm ngay trong gương? (@sec:kal-mirror)
 4. Hai gương làm thành góc 72°. Với những vật nào thì các ảnh khép kín? (@sec:kal-hinge)
-5. Một hình vẽ trùng lên chính nó sau khi quay nửa vòng. Phân tử có tâm không? (@sec:kal-inversion-or-turn)
+5. Một hình vẽ phủ kín chính nó sau khi quay nửa vòng. Phân tử có tâm không? (@sec:kal-inversion-or-turn)
 6. Methane không có phép quay một phần tư vòng. Làm sao nó có thể có $S_4$? (@sec:kal-s4)

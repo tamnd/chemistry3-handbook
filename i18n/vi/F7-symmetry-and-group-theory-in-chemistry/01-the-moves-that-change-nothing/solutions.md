@@ -52,7 +52,7 @@ reviewed_by: ""
 ::: solution exr:kal-twelve-letters
 Hãy xét từng chữ, và tìm gương dọc, gương ngang và phép quay nửa vòng. A, M và T có gương dọc. E có gương ngang. H, I và X có cả hai, và khi đó phép quay nửa vòng cũng có theo. N, S và Z có phép quay nửa vòng mà không có gương. G và P chỉ có $E$.
 
-Với cả một từ, phép quay nửa vòng làm hai việc: xoay ngược từng chữ, và đưa chữ cuối lên đầu. Trong NOON, chữ nào cũng trùng lên chính nó, và N, O, O, N đọc từ đầu nào cũng như nhau. Chữ M quay 180° thành chữ W, nên MOM thành WOW.
+Với cả một từ, phép quay nửa vòng làm hai việc: xoay ngược từng chữ, và đưa chữ cuối lên đầu. Trong NOON, chữ nào cũng phủ kín chính nó, và N, O, O, N đọc từ đầu nào cũng như nhau. Chữ M quay 180° thành chữ W, nên MOM thành WOW.
 :::
 
 ::: answer exr:kal-three-pencils
@@ -134,7 +134,7 @@ Có thể bạn hỏi: vậy đó là hai phép hay một phép? Là hai. Chúng
 ::: solution exr:kal-odd-improper
 (a) Có thể đếm riêng số lần quay và số lần gương, vì cái này không làm thay đổi cái kia. Năm lần cho phép quay 360°, tức là không gì cả, và năm lần gương, tức là một lần gương. Sáu lần cho 432°, tức là 72°, và sáu lần gương triệt tiêu nhau. Mười lần cho 720° và mười lần gương: không còn gì cả.
 
-(b) Sau mỗi $S_5$, vật trùng lên chính nó. Vậy sau năm lần cũng thế, và sau sáu lần cũng thế. Do đó hai kết quả $\sigma$ và $C_5$ đều là phép của vật.
+(b) Sau mỗi $S_5$, vật phủ kín chính nó. Vậy sau năm lần cũng thế, và sau sáu lần cũng thế. Do đó hai kết quả $\sigma$ và $C_5$ đều là phép của vật.
 
 (c) Với $n$ lẻ, làm $n$ lần: trọn vòng và một số lẻ lần gương, vậy là $\sigma$. Làm $n + 1$ lần: một bước và một số chẵn lần gương, vậy là $C_n$. Với $n = 4$, ta quay trọn vòng sau 4, 8, 12 lần. Lần nào số lần gương cũng chẵn. Vì thế không bao giờ quay trọn vòng mà còn dư một lần gương.
 :::
@@ -224,7 +224,7 @@ Những loại còn lại là $E$, $C_3$, ba phép quay nửa vòng và ba gươ
 ## Khó hơn
 
 ::: answer exr:kal-two-make-a-turn
-(a) Hai mặt phẳng cắt nhau theo một đường thẳng, dưới một góc $\alpha$ lớn hơn 0 và không quá 90°. Lần lượt gương này rồi gương kia là một phép quay $2\alpha$, và góc này khác 0. (b) Một bước dời sang bên, dài gấp đôi khoảng cách giữa hai mặt phẳng. Phân tử nào cũng có chỗ kết thúc, nên một bước dời không bao giờ đưa nó trùng lên chính nó. (c) Góc 90°.
+(a) Hai mặt phẳng cắt nhau theo một đường thẳng, dưới một góc $\alpha$ lớn hơn 0 và không quá 90°. Lần lượt gương này rồi gương kia là một phép quay $2\alpha$, và góc này khác 0. (b) Một bước dời sang bên, dài gấp đôi khoảng cách giữa hai mặt phẳng. Phân tử nào cũng có chỗ kết thúc, nên một bước dời không bao giờ đưa nó phủ kín chính nó. (c) Góc 90°.
 :::
 
 ::: hint exr:kal-two-make-a-turn

@@ -32,7 +32,7 @@ Hãy làm như thế với những đỉnh kia. (1; −1; −1) đến (1; 1; �
 :::
 
 ::: definition def:kal-improper (Phép quay phản xạ) {lean="none: một định nghĩa, không có gì để chứng minh"}
-Quay kèm gương, $S_n$, là một phép gồm hai phần: quay $360°/n$ quanh một trục, và soi qua tấm gương đi qua tâm, vuông góc với trục ấy. Vật phải phủ kín chính nó lúc *kết thúc*. Ở giữa chừng thì không cần. Tên trong sách là **phép quay phản xạ**.
+**Phép quay phản xạ**, $S_n$, là một phép gồm hai phần: quay $360°/n$ quanh một trục, và soi qua tấm gương đi qua tâm, vuông góc với trục ấy. Vật phải phủ kín chính nó lúc *kết thúc*. Ở giữa chừng thì không cần. Hãy nhớ nó là "quay kèm gương".
 :::
 
 Ở đây, làm phần nào trước cũng được. Soi gương trước rồi quay sau, bạn vẫn đến đúng chỗ ấy: phép quay chỉ đổi $x$ và $y$, còn phép gương chỉ đổi $z$.

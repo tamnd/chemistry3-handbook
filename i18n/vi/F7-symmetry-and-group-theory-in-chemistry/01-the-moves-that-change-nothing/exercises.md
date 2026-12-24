@@ -186,7 +186,7 @@ Một phân tử có hai mặt phẳng gương khác nhau.
 ::: exercise exr:kal-tennis-ball {level=3 kind=data}
 Hãy nhìn đường nối trên quả bóng quần vợt, hoặc vẽ một đường lượn sóng khép kín trên quả cam: đi hết một vòng, nó lên hai lần và xuống hai lần. Bỏ qua các chữ in trên bóng.
 
-(a) Hãy tìm mọi phép quay đưa đường nối trùng lên chính nó.
+(a) Hãy tìm mọi phép quay đưa đường nối phủ kín chính nó.
 
 (b) Hãy tìm các gương.
 

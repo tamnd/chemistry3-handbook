@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: note {for=teachers}
 Chương này dạy tốt nhất khi có đồ vật trên bàn. Chỉ cần một cái hộp có bốn đỉnh đánh dấu, một viên gạch hoặc hộp chè, và cứ hai học sinh một cặp gương nhựa, theo đúng khung an toàn của bài thực hành. Bài thực hành @lab:kal-two-mirrors chưa có người nào làm thử.
 
-Hãy chơi trò chơi ở đầu chương trước khi có ai nói chữ "đối xứng". Hãy để cả lớp viết cho mỗi vật một con số. Khi đó chính lớp sẽ hỏi "không làm gì có được tính không?", và @ex:kal-card trả lời dứt khoát: thiếu $E$ thì tấm thẻ chỉ còn ba cách vào khung.
+Hãy chơi trò chơi ở đầu chương trước khi có ai nói chữ "đối xứng". Hãy để cả lớp viết cho mỗi vật một con số. Khi đó chính lớp sẽ hỏi "không làm gì có được tính không?", và @ex:kal-card trả lời dứt khoát: thiếu $E$ thì tấm bìa chỉ còn ba cách vào khung.
 
 Khó khăn chính là học sinh tìm một tấm gương rồi dừng lại. Hãy bắt đầu bằng chong chóng, đừng bắt đầu bằng ngôi sao. Khó khăn thứ hai là phép quay phản xạ. Trong các cuộc phỏng vấn ở @mis:kal-each-step, năm trong bảy sinh viên không lần nào dùng tay để diễn tả phép này [@markut2024]. Người học nên làm phép ấy với cái hộp có dấu, và sau bước thứ nhất hãy nói to: "Sai rồi." Sau đó bước thứ hai sửa lại. Cũng nhóm tác giả ấy đã cho sinh viên lắp phân tử từ bộ mô hình và tìm các yếu tố ngay trên mô hình, không chỉ trên giấy [@markut2023].
 
