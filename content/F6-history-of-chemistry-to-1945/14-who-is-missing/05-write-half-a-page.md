@@ -6,7 +6,7 @@ title: Write Half a Page
 
 Now you write. Half a page is enough, about 150 words, on one person who stands in no chemistry book that you own. She may be from your town. He may be the great-uncle who mixed the colours in a dye works.
 
-It sounds small. It is the size in which most of the people of this volume have come to you, and you know by now how much can go wrong in it. So before the first sentence there are four lines, and only then the text.
+It sounds small, and you know by now how much can go wrong in it. So before the first sentence there are four lines, and only then the text.
 
 ::: figure fig:wim-half-page {fig=f6-14-half-a-page width=1}
 The form for half a page. The upper four lines are for you. The lower part is for the readers, and the last sentence of it is the gap.

@@ -71,8 +71,6 @@ Here are the dates, with their sources. As soon as you look closely you find tha
 
 *Japan.* On 21 August 1913 the university of Sendai let in three women. Two of them, Chika Kuroda and Ume Tange, studied chemistry. The ministry sent a letter and asked what this was supposed to mean, since it had never been done [@tohokuwomen2026]. The next women came in 1922.
 
-Look at Sendai once more. No law was changed there. A university had simply opened its examination, and a ministry pointed to the habit. The answer of the university was to go on.
-
 ::: figure fig:wim-check-forbidden {fig=f6-14-check-forbidden width=1}
 For @chk:wim-forbidden. Three kinds of doors, and the sentences that stand on them.
 :::

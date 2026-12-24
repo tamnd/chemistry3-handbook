@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-*What we have seen with our own eyes.* The preface of Mrs Fulhame we read as a machine text of the scan [@fulhame1810], and the German law of 1932 as a picture of the page [@reichsgesetz1932]. The words of the minister of 1946 are in the record of the parliament [@hansard1946]. The two Nobel lectures we read on the pages of the prize [@nobelrichards1914; @nobelsoddy1921]. The paper of Richards and Lembert we have only as an excerpt on the web. In *Nature* we read the lines of Lord Rayleigh, and the letter of Agnes Pockels we know from the quotations in an encyclopedia. The petition of 1904 we did not see. We follow the two historians who read it in the files of the society [@raynercanham2003], and an encyclopedia page.
+*What we have seen with our own eyes.* The preface of Mrs Fulhame we read as a machine text of the scan [@fulhame1810], and the German law of 1932 as a picture of the page [@reichsgesetz1932]. The words of the minister of 1946 are in the record of the parliament [@hansard1946]. The two Nobel lectures we read on the pages of the prize [@nobelrichards1914; @nobelsoddy1921]. The paper of Richards and Lembert we have only as an excerpt on the web. In *Nature* we read the lines of Lord Rayleigh, and the letter of Agnes Pockels we know from the quotations in an encyclopedia. The petition of 1904 we did not see. We follow the two historians who read it in the files of the society [@raynercanham2003], and an encyclopedia page. A page on the web that changes with time has the year in which we read it.
 :::
 
 ::: note {for=history}

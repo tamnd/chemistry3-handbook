@@ -70,8 +70,6 @@ In Germany there were 5058 researchers and 2007 technicians for each million peo
 *Check:* is a researcher in Japan four times as lonely? Be careful. Perhaps the two countries only draw the line at another place, and what is a technician here is a researcher there. A number about people is always a number about a definition as well.
 :::
 
-Four technicians beside ten researchers: this is what a room of today looks like. Now open any popular book on chemistry and look for the four.
-
 ## Before you blame the authors {#sec:wim-defend-authors}
 
 Here too we first defend. Why is not everybody who helped an author?
