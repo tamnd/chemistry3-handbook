@@ -30,7 +30,7 @@ The pH in a muscle falls from 7.4 to 7.2. How far does the half pressure move? W
 
 Why does a proton act on oxygen? They do not fight for the same seat. The proton sits far from the iron, at the end of the β chain, and it acts through the shape.
 
-The last residue of the β chain is a histidine, His 146. In the T shape its ring lies 2.6 Å from the negative side chain of Asp 94 in the same chain. A histidine with an extra proton has a positive charge, and next to a negative neighbour it is well off. In the R shape the end of the chain has moved, and the two are 12.3 Å apart. There the proton has no such partner (@fig:hbn-protons).
+The last residue of the β chain is a histidine, His 146. In the T shape its ring lies 2.6 Å from the negative side chain of Asp 94 in the same chain. A histidine with an extra proton has a positive charge, and next to a negative neighbour it is well off. In the R shape the end of the chain has moved, and the same two atoms are 12.3 Å apart. There the proton has no such partner (@fig:hbn-protons).
 
 ::: figure fig:hbn-protons {fig=b1-06-where-protons-sit width=1}
 The end of a β chain in the two shapes. On the left the histidine with its proton lies beside a negative side chain. On the right the partner is too far away, and the proton leaves at pH 7.4. The distances are those of 2DN2 and 2DN1.

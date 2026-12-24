@@ -12,10 +12,10 @@ K = 0.40                        # cm for 1 Å
 
 
 def pair(entry):
-    """The side chains of His 146 and Asp 94 of chain B, the nearest N and O, and their distance."""
+    """The side chains of His 146 and Asp 94 of chain B, the atoms NE2 and OD1 that touch in the T shape, and their distance."""
     his, asp = ([(a, p) for _, _, a, p in atoms("contacts", entry, "B", r, n) if a not in ("N", "C", "O", "OXT")] for r, n in (("HIS", 146), ("ASP", 94)))
-    d, n, o = min(((np.linalg.norm(p - q), p, q) for a, p in his for b, q in asp if a[0] == "N" and b[0] == "O"), key=lambda e: e[0])
-    return his, asp, n, o, d
+    n, o = dict(his)["NE2"], dict(asp)["OD1"]
+    return his, asp, n, o, np.linalg.norm(n - o)
 
 
 @figure("b1-06-where-protons-sit", size=(FULL, H), kind="molecule-3d",
@@ -42,7 +42,7 @@ def f(c):
         sticks(c, asp, at, "#374151", 2.0, 0.16)
         sticks(c, his, at, "#374151", 2.0, 0.16)
         words(c, at(mid)[:2], f"{d:.1f} Å", "above", "ink", gap=5)
-        for signs, q, colour in (("minus", at(o)[:2] + [-0.1, -0.7], MINUS), *((("plus", at(n)[:2] + [0.1, -0.7], PLUS),) if entry == "2DN2" else ())):
+        for signs, q, colour in (("minus", at(o)[:2] + [-0.1, -1.15], MINUS), *((("plus", at(n)[:2] + [0.1, -1.15], PLUS),) if entry == "2DN2" else ())):
             c.circle(q, 0.24, fill="white", color=colour, width=1.2)
             c.segment(q - [0.12, 0], q + [0.12, 0], color=colour, width=1.5)
             if signs == "plus":

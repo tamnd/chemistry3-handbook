@@ -23,7 +23,7 @@ def f(c):
         words(c, (x, 6.85), name, "center", "ink")
     for x in (4.15, 8.5):
         c.segment((x, 0.4), (x, 6.6), color="light", width=0.8)
-    for x, colour, name, place in ((1.1, BRIGHT, "bright", "from the lung"), (2.95, DARK, "dark", "from a muscle")):
+    for x, colour, name, place in ((1.05, BRIGHT, "bright", "from lung"), (3.05, DARK, "dark", "from muscle")):
         tube(c, x, colour)
         words(c, (x, 5.55), name, "center", colour)
         words(c, (x, 0.85), place, "center")
@@ -35,6 +35,7 @@ def f(c):
     curve(c, f)
     words(c, (9.35, 5.95), "taken seats", "center")
     words(c, (11.1, 0.45), "pressure in kPa", "center")
-    for p, colour, text, pos in ((LUNG, BRIGHT, "97 of 100", "below left"), (WORK, DARK, "32 of 100", "right")):
-        dot(c, f(p, load(p)), colour, 0.1)
-        words(c, f(p, load(p)), text, pos, colour, gap=5)
+    dot(c, f(LUNG, load(LUNG)), BRIGHT, 0.1)
+    words(c, f(13.9, 0.8), "97 of 100", "left", BRIGHT)
+    dot(c, f(WORK, load(WORK)), DARK, 0.1)
+    words(c, f(WORK, load(WORK)), "32 of 100", "right", DARK, gap=5)
