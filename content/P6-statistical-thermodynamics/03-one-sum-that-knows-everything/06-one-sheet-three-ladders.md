@@ -68,10 +68,10 @@ The result belongs to a temperature between the two. So there is a simple test. 
 
 The slopes from 1 to 1.5 steps should give 0.30, 0.50 and 0.78 steps. Each lies between its two neighbours in the table.
 
-How good can a ruler be? You read a pile to about half a millimetre, and that is 0.7 % of 7 cm. The slope lives from the *difference* of two piles, and there the same half millimetre is a tenth for two states and about 4 % for the ladder. So do not be sad about 0.33 in place of 0.30. It is the same trouble as with the sums at 299 and 301 K in @ex:prt-three-ways-to-one-energy.
+How good can a ruler be? You read a pile to about half a millimetre, and that is 0.7 % of 7 cm. The slope lives from the *difference* of two piles, and there the half millimetres of both piles are about 10 % for two states and 3 % for the ladder. So do not be sad about 0.33 in place of 0.30. It is the same trouble as with the sums at 299 and 301 K in @ex:prt-three-ways-to-one-energy.
 
 Look at your five piles once more. At $kT$ = 0.5 step the three marks lie nearly on one point. In the cold nobody asks what the ladder looks like further up. At $kT$ = 3 steps they are far apart: 1.7, 2.2 and 3.5 open states. A measurement in the heat can tell the three molecules from each other, and one in the cold cannot. Keep this in mind for the oxygen.
 
 ## Change one thing {#sec:prt-lab-change}
 
-Give the second molecule *three* states on its first step in place of one, and no other. How long is its pile at $kT$ = 1 step? You can say it without a new bar. Then find the temperature at which both levels are equally full.
+Give the second molecule *three* states on its first step in place of one, and no other. How long is its pile at $kT$ = 1 step? You can say it without a new bar. Then find the temperature at which both levels are equally full. (The pile has 10.5 cm. The levels are equally full when each upper state is open by a third, at $kT$ = 0.91 step.)

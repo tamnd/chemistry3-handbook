@@ -13,7 +13,7 @@ One sum and five questions: how many are up, how much energy, how much heat for 
 - *Energy.* The speed at which the doors open tells what they cost (@der:prt-energy).
 - *The hump.* Two states take heat only between too cold and too hot. The top is at 0.417 of the gap (@ex:prt-top-of-the-hump).
 - *A test.* The heat of oxygen climbs above $\tfrac72R$ as the step from its spectrum says (@fig:prt-oxygen).
-- *Ways.* The entropy is what the heat brought plus the logarithm of the open doors (@law:prt-entropy).
+- *Ways.* The entropy is what the store lost for the energy, $U/T$, plus the logarithm of the open doors (@law:prt-entropy).
 - *The whole sample.* $Q$ is the factor by which the ways of the world grow, and $-kT\ln Q$ is $A$ (@der:prt-big-helmholtz).
 - *Heat and work.* Heat changes the shares, and work moves the levels (@sec:prt-move-the-levels).
 
@@ -51,7 +51,7 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 
 1. What does $q = 1.67$ say in words? (@sec:prt-two-doors)
 2. Why does an upper level sometimes have more molecules than the lowest one? (@sec:prt-many-doors)
-3. Which door tells you more about the energy, one that opens fast or one that is open? (@sec:prt-from-slope)
+3. Which door tells you more about the energy, one that grows fast for its size, or one that is open already? (@sec:prt-from-slope)
 4. Why does the heat capacity of two states come down again? (@sec:prt-why-a-hump)
 5. What is the area under the whole hump of $C/T$? (@sec:prt-area)
 6. What changes in a ladder when heat comes in, and what when work is done? (@sec:prt-move-the-levels)

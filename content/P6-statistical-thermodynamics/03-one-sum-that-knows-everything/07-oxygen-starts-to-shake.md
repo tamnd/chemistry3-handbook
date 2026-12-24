@@ -49,7 +49,7 @@ $$ \frac{\varepsilon}{k} = 6.16\times\qty{363.15}{K} = \qty{2237}{K}. $$
 
 **Two states or a ladder?** The points cannot say it. At 363 K the two formulas differ by 0.0007 $R$, and the error is more than three times as large. This is the first pile of your paper lab: in the cold nobody can see the third step. To tell them apart you must go to a much higher temperature. There the ladder goes on to a full $R$, and the hump of two states never gets above 0.44.
 
-**The last line of the table.** The value from spectra at 90 °C is 7.1209, and this is 3.5835 $R$. Our ladder gives 3.5802. So the people who computed it had more in their sum than equal steps for the shaking and $\tfrac72R$ for the rest. We did not look up what they added. The heater lies 0.11 % below their value and 0.01 % below ours. That is no reason to be proud. The better calculation is theirs, and a part of our close agreement is luck.
+**The last line of the table.** The value from spectra at 90 °C is 7.1209, and this is 3.5835 $R$. Our ladder gives 3.5802. So the people who computed it had more in their sum than equal steps for the shaking and $\tfrac72R$ for the rest. We did not look up what they added. The mean of the two equations lies 0.10 % below their value and 0.01 % below ours. That is no reason to be proud. The better calculation is theirs, and a part of our close agreement is luck.
 
 **The best temperature.** The warmest one. In the cold the rest is small, and the same error is a large part of it. The heat at −30 °C can be measured as well as the others, and still it fixes the step five times less well.
 

@@ -49,7 +49,7 @@ The first four levels of a particle between two walls, before and after the box 
 So there are two ways to give energy to a crowd. Put them side by side.
 
 - *Heat.* The levels stay, and the shares change. More molecules sit higher.
-- *Work.* The shares stay, and the levels change. The same molecules sit in the same seats, and the seats are lifted.
+- *Work.* The wall moves slowly. The shares stay, and the levels change. The same molecules sit in the same seats, and the seats are lifted.
 
 For a small change of $U = N\sum p_i\varepsilon_i$ this is the rule for a product:
 $$ \mathrm{d}U = N\sum_i \varepsilon_i\,\mathrm{d}p_i + N\sum_i p_i\,\mathrm{d}\varepsilon_i. $$ {#eq:prt-heat-and-work}

@@ -5,15 +5,15 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:prt-count-the-doors
-The ladder with the step of three $kT$ has one open door and little more: 1.05. The endless ladder with a step of one $kT$ has 1.58. The one with three states on its first step has $1 + 3\times0.368 = 2.10$. The ladder with the short steps has many open doors: 5.5. The three states bring more than a whole endless ladder, because they all lie on the first step.
+Ladder B has a step of three $kT$, so it has one open door and little more: 1.05. Ladder A goes on without an end, and its step is one $kT$: 1.58. Ladder D has three states on its first step: $1 + 3\times0.368 = 2.10$. Ladder C has short steps and many open doors: 5.5. The three states bring more than a whole endless ladder, because they all lie on the first step.
 :::
 
 ::: answer chk:prt-hot-limit
-The lowest curve belongs to two states and ends at half a step. The middle one belongs to three states. In the heat all three are equally full, so the mean goes to $(0+1+2)/3 = 1$ step. The highest one is the endless ladder. It has no end and climbs with $kT$. In the cold all three curves are the same.
+Curve A is the lowest one. It belongs to two states and ends at half a step. Curve B belongs to three states. In the heat all three are equally full, so the mean goes to $(0+1+2)/3 = 1$ step. Curve C is the endless ladder. It has no end and climbs with $kT$. In the cold all three curves are the same.
 :::
 
 ::: answer chk:prt-which-gap
-The top is at 0.417 of the gap. One sample has it at 10 K, so its gap is 24 K. The other has it at 40 K, so its gap is 96 K. The hump at the higher temperature has the larger gap. Both humps are equally high, because the height does not depend on the gap.
+The top is at 0.417 of the gap. Sample A has it at 10 K, so its gap is 24 K. Sample B has it at 40 K, so its gap is 96 K. B has the larger gap. Both humps are equally high, because the height does not depend on the gap.
 :::
 
 ::: answer chk:prt-entropy-of-three
@@ -37,7 +37,7 @@ In the great heat all three states are equally full. The entropy of a mole goes 
 :::
 
 ::: solution exr:prt-limits
-*(a)* The curve that starts at 3 and does not move belongs to the three states with one energy. The one that goes from 1 to 2 has two states. The one that goes from 1 to 6 has one state below and five above. The one that climbs without an end is the ladder.
+*(a)* Curve A starts at 3 and does not move. It belongs to the three states with one energy. Curve B goes from 1 to 2 and has two states. Curve C goes from 1 to 6, with one state below and five above. Curve D climbs without an end and is the ladder.
 
 *(b)* Three curves start at 1: in the cold one door is open. The fourth starts at 3, because there the lowest *level* has three states.
 
@@ -197,9 +197,9 @@ For two states $q - 1$ is a Boltzmann factor. What is its logarithm?
 ::: answer exr:prt-wrong-row
 *(a)* $T\ln(q-1)$ must be the same for all, for it is the gap in kelvin with a minus.
 
-*(b)* The six values are $-200$, $-200$, $-152$, $-200$, $-200$ and $-200$ K. The row of 150 K is wrong. The gap is 200 K, so the number is $1 + \mathrm{e}^{-200/150} = 1.2636$, and two digits were exchanged.
+*(b)* The six values are $-200$, $-200$, $-152$, $-200$, $-200$ and $-200$ K. The row of 150 K is wrong. The gap is 200 K, so the number is $1 + \mathrm{e}^{-200/150} = 1.2636$, and a 2 and a 3 were exchanged.
 
-*(c)* From 100 to 150 K he finds $8.314\times125^2\times\frac{\ln1.3636 - \ln1.1353}{50} = 476$ J/mol. From 150 to 200 K he finds 16 J/mol. The energy would fall in the heat, and it never does. A slope makes a small error in a table large, so test the table first.
+*(c)* From 100 to 150 K he finds $8.314\times125^2\times\frac{\ln1.3626 - \ln1.1353}{50} = 474$ J/mol. From 150 to 200 K he finds 20 J/mol. The energy would fall in the heat, and it never does. A slope makes a small error in a table large, so test the table first.
 
 *(d)* $T\ln(q-1)$ would no longer be the same for all. It would stay at $-200$ K in the cold and climb in the heat, when the third door opens.
 :::

@@ -16,7 +16,7 @@ From this strip you will find the energy of a mole of these molecules at each te
 A sample with two states in three views. Left: it is warmed, and a thermometer shows the temperature. Middle: a hundred molecules sit on two levels. Right: the heat that one more kelvin takes, with a hump in the cold.
 :::
 
-@fig:prt-three-views shows the sample on a thermometer, on its ladder and on a graph. The graph has a hump. At 20 K the sample hardly takes heat, at 50 K it takes most, and at 300 K it has nearly stopped. The heat capacities of the crystals in P3 climbed when it got warmer. This one climbs and comes down again. At the end of the third section you can draw it by hand.
+@fig:prt-three-views shows the sample on a thermometer, on its ladder and on a graph. The graph has a hump. At 10 K the sample hardly takes heat, at 50 K it takes most, and at 300 K it has nearly stopped. The heat capacities of the crystals in P3 climbed when it got warmer. This one climbs and comes down again. At the end of the third section you can draw it by hand.
 
 The answer to the question is short. This sum is not one number. It is a number *for each temperature*, and what it knows is in the way it changes.
 

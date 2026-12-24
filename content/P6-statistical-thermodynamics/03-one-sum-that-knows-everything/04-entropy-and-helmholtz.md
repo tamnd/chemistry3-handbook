@@ -25,7 +25,7 @@ For $N$ marked molecules that do not feel each other
 $$ S = \frac{U}{T} + Nk\ln q. $$ {#eq:prt-entropy}
 :::
 
-The entropy has two parts. The first is what the heat brought in. The second is the logarithm of the open doors.
+The entropy has two parts. The store gave the energy $U$ at the temperature $T$, and $U/T$ is the entropy that this cost it. The second part is the logarithm of the open doors. So the sample has *more* entropy than the store has lost. (The entropy that the heat brought in is another number. The sample was colder on its way, and there the same heat brings more. You will see it in the next section.)
 
 ::: example ex:prt-entropy-300 (The entropy of two states)
 Again one mole, $1$ kJ/mol, 300 K. The energy is $U = \qty{401.1}{J/mol}$ and $q = 1.6697$.
@@ -35,7 +35,7 @@ Together these are 5.60 J/(K mol). The same for other temperatures:
 | Temperature in K | 50 | 100 | 200 | 300 | 1000 |
 | ----------------------- | -----: | -----: | -----: | -----: | -----: |
 | Entropy in J/(K mol) | 2.37 | 4.49 | 5.40 | 5.60 | 5.75 |
-| Entropy in $R$ | 0.286 | 0.541 | 0.650 | 0.673 | 0.691 |
+| Entropy in $R$ | 0.285 | 0.540 | 0.650 | 0.673 | 0.691 |
 
 *Look back.* The numbers climb to $R\ln2 = 5.76$. In the heat each molecule has two equal states, and a crowd of $N$ has $2^N$ ways. At the other end there is one way, and $S = 0$. This is the third law (@law:low-third-law).
 :::
@@ -44,7 +44,7 @@ Together these are 5.60 J/(K mol). The same for other temperatures:
 The entropy of two states against the temperature, from zero to $R\ln2$. The gap is 1 kJ/mol.
 :::
 
-## A test with a heater {#sec:prt-area}
+## The same number from an area {#sec:prt-area}
 
 In P3 you got an entropy in another way. You measured a heat capacity, divided it by $T$ and took the area under the curve (@eq:low-area). There was no counting in it. The hump gives us both, so let us compare. @fig:prt-area has the curve $C/T$ and its area in four slices.
 
@@ -52,7 +52,7 @@ In P3 you got an entropy in another way. You measured a heat capacity, divided i
 The heat capacity of two states divided by $T$. The area from zero to 300 K is the entropy, 5.60 J/(K mol). The first slice, up to 50 K, has more than two fifths of it.
 :::
 
-The four slices are 2.37, 2.12, 0.91 and 0.20 J/(K mol). Their sum is 5.60. The heater and the count agree. For the hump this has a use. *The whole area under it is $R\ln2$ for two states,* whatever the gap. A chemist who finds a hump of 5.76 J/(K mol) in a crystal knows that each molecule had two states to choose from.
+The four slices are 2.37, 2.12, 0.91 and 0.20 J/(K mol). Their sum is 5.60, the same number as before. This is no test of nature. The curve was computed from the same $q$, and no heater was there. It says that the two ways to an entropy are one. For the hump this has a use. *The whole area under $C/T$ is $R\ln2$ for two states,* whatever the gap. A chemist measures the hump of a crystal, divides by $T$ and finds the area 5.76 J/(K mol). Then she knows that each molecule had two states to choose from.
 
 ## The Helmholtz energy {#sec:prt-helmholtz}
 
@@ -129,7 +129,7 @@ One state below against five states above, at three temperatures. On the left pa
 
 The five states of @ex:prt-many-doors show it. Give each *level* its own Helmholtz energy, $\varepsilon - kT\ln g$. The lower one has 0. The upper one has $\varepsilon - kT\ln5$. In the cold this is positive, and most molecules are below. At $kT = 0.62\,\varepsilon$ it is zero, and both are equally full. Above that it is negative. Nothing in the molecule changed. Only the price of a packet did.
 
-Ice melts for this reason, a protein unfolds when you boil an egg, and a stretched rubber band pulls. In each case a state with a low energy and few ways stands against one with a high energy and many ways, and the temperature decides.
+Ice melts for this reason, and a protein unfolds when you boil an egg. In both cases a state with a low energy and few ways stands against one with a high energy and many ways, and the temperature decides.
 
 ::: check chk:prt-entropy-of-three
 @fig:prt-check-three shows a molecule with three states. Where does its entropy go in the great heat, and where in the great cold? What changes at the two ends if the two upper states come down to the lowest one?

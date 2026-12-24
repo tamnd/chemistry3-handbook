@@ -86,7 +86,7 @@ So the shaking adds 0.080 $R$. (The part $(1+\mathrm{e}^{-x})^2$ below the line 
 The part of the heat capacity of oxygen above $\tfrac72R$. Points: measured [@wacker1947], with their probable error. Line: two states with the gap of 2239 K from the spectrum. Nothing was fitted.
 :::
 
-How can so few molecules carry a tenth of an $R$? @fig:prt-few-are-enough gives the reason. Each of them carries a packet of 18.6 kJ/mol, which is six times $RT$. And their number grows fast. From 313 to 363 K it becomes nearly three times as large.
+How can so few molecules make a heat capacity of 0.08 $R$? @fig:prt-few-are-enough gives the reason. Each of them carries a packet of 18.6 kJ/mol, which is six times $RT$. And their number grows fast. From 313 to 363 K it becomes nearly three times as large.
 
 ::: figure fig:prt-few-are-enough {fig=p6-03-how-few-are-enough width=1}
 A thousand molecules of oxygen at 363 K, each drawn as a dot. Two of them shake. These two carry all the energy of shaking that the sample has.

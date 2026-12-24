@@ -37,7 +37,7 @@ For $N$ molecules that do not feel each other, at a fixed volume,
 $$ U = NkT^2\left(\frac{\partial \ln q}{\partial T}\right)_V. $$ {#eq:prt-energy}
 :::
 
-Look at step 1 again, for it is the whole secret. A door that costs a lot of energy opens *fast* when it gets warmer. A door that costs nothing is open already and does not move. So the speed at which the doors open tells you what they cost. The receipt with one number was hopeless. A receipt for each temperature is not.
+Look at step 1 again, for it is the whole secret. Take one door and look how wide it is open. When it gets a little warmer, by which *part of itself* does it grow? For a dear door this part is large, though the door may still be nearly shut. For a cheap door it is small. A door that costs nothing is open already and does not move. So the growth of the doors tells you what they cost. The receipt with one number was hopeless. A receipt for each temperature is not.
 
 You can say it with percents. When the sample gets one percent warmer, $q$ grows by $U/(NkT)$ percent. At 300 K our mole has $U = 401$ J and $RT = 2494$ J. So $q$ grows by 0.16 %.
 

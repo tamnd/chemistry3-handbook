@@ -51,7 +51,7 @@ A molecule of CO that turns has the levels $J(J+1)\times2.77$ K, with $J$ = 0, 1
 
 *(b)* How many states do these levels have together? Take this as an estimate of $q$.
 
-*(c)* The full sum is 108.8. Why does such a rough count come so near?
+*(c)* The full sum is 108.6. Why does such a rough count come so near?
 
 *(d)* The first step of the shaking is 3084 K. How many states of the shaking are open?
 :::
@@ -200,7 +200,7 @@ Somebody computed the sum of a molecule with two states, and typed it into a tab
 
 | $T$ in K | 50 | 100 | 150 | 200 | 300 | 400 |
 | ------------ | -----: | -----: | -----: | -----: | -----: | -----: |
-| $q$ | 1.0183 | 1.1353 | 1.3636 | 1.3679 | 1.5134 | 1.6065 |
+| $q$ | 1.0183 | 1.1353 | 1.3626 | 1.3679 | 1.5134 | 1.6065 |
 
 *(a)* You do not know the gap. Find a quantity that must be the same for all six, if they are right.
 
