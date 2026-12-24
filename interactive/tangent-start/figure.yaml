@@ -9,15 +9,15 @@ inputs:
     start: 0.5
 readout:
   - key: first
-    label: {en: "The first tangent lands at", vi: "Tiếp tuyến đầu tiên tới"}
+    label: {en: "The first tangent lands at", vi: "Tiếp tuyến đầu tiên đáp xuống"}
     unit: "mmol/L"
     digits: 2
   - key: steps
-    label: {en: "Steps until it stands still", vi: "Số bước đến khi đứng yên"}
+    label: {en: "Steps until it stands still", vi: "Số bước nhảy đến khi đứng yên"}
     unit: ""
     digits: 0
   - key: end
-    label: {en: "It stands still at", vi: "Dừng lại ở"}
+    label: {en: "It stands still at", vi: "Đứng yên ở"}
     unit: "mmol/L"
     digits: 3
 say:
@@ -26,7 +26,7 @@ say:
     vi: "Từ {start}, các tiếp tuyến dẫn tới nghiệm là một nồng độ."
   negative:
     en: "From {start} the tangents end at a negative number. It solves the equation, and no concentration is negative."
-    vi: "Từ {start}, các tiếp tuyến dẫn tới một số âm. Số này là nghiệm, nhưng nồng độ không thể âm."
+    vi: "Từ {start}, các tiếp tuyến dẫn tới một số âm. Số này cũng là nghiệm, nhưng nồng độ không thể âm."
   zero:
     en: "From {start} the tangents end just below zero, at the third root. No concentration is negative."
     vi: "Từ {start}, các tiếp tuyến dẫn tới nghiệm thứ ba, ngay dưới số không. Nồng độ không thể âm."

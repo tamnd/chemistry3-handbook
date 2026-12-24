@@ -1,0 +1,3 @@
+"square rows: 4 neighbours": "hàng vuông: 4 hàng xóm"
+"packed rows: 6 neighbours": "hàng khít: 6 hàng xóm"
+"Equal coins in two patterns with four rows of four. In square rows the marked coin touches four others, which have the numbers 1 to 4. In packed rows it touches six, with the numbers 1 to 6.": "Những đồng xu bằng nhau xếp theo hai cách, mỗi cách bốn hàng, mỗi hàng bốn đồng. Trong hàng vuông, đồng xu được đánh dấu chạm vào bốn đồng khác, mang số 1 đến 4. Trong hàng khít, nó chạm vào sáu đồng, mang số 1 đến 6."

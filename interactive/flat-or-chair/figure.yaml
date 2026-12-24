@@ -35,13 +35,13 @@ say:
     vi: "Vòng benzene. Hãy đặt độ nghiêng về 0 và nhìn vòng từ bên cạnh."
   flatside:
     en: "From the side the ring of benzene is one line. Turn it: it stays a line."
-    vi: "Nhìn từ bên cạnh, vòng benzene là một đường thẳng. Hãy xoay nó: nó vẫn là một đường thẳng."
+    vi: "Nhìn từ bên cạnh, vòng benzene là một đoạn thẳng. Hãy xoay nó: nó vẫn là một đoạn thẳng."
   chair:
     en: "The ring of cyclohexane. Every second atom stands higher. Set the tilt to 0 and look at it from the side."
     vi: "Vòng cyclohexane. Cứ cách một nguyên tử lại có một nguyên tử cao hơn. Hãy đặt độ nghiêng về 0 và nhìn vòng từ bên cạnh."
   chairside:
     en: "From the side the ring of cyclohexane has two levels, and no turn makes it a line."
-    vi: "Nhìn từ bên cạnh, vòng cyclohexane có hai mức, và không cách xoay nào làm nó thành một đường thẳng."
+    vi: "Nhìn từ bên cạnh, vòng cyclohexane có hai độ cao, và không cách xoay nào làm nó thành một đoạn thẳng."
 # From a second program (figs/S14/_s14_07.py): cyclohexane, side 153.0 pm and angle 111.28 degrees.
 checks:
   - in: {kind: 0, turn: 12, tilt: 28}
