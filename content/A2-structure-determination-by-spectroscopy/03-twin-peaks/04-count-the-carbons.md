@@ -9,7 +9,7 @@ The halogens shout. Carbon whispers. Beside each tall peak of an organic ion sta
 About one carbon atom of a hundred is ¹³C. In a molecule with one carbon atom, the heavy version is rare. In a molecule with twenty carbon atoms there are twenty places where it can sit, so a heavy version is twenty times as likely. F1 did this count for one substance (@ex:cha-carbon). Now it becomes a tool.
 
 Use @thm:twp-binomial with $n$ carbon atoms and $d = 1$. The first step is
-$$ \frac{\text{M+1}}{\text{M}} = n\,\frac{q}{p} = n \cdot \frac{0.0107}{0.9893} = 0.0108\,n. $$ {#eq:twp-carbon}
+$$ \frac{\text{M+1}}{\text{M}} = n\,\frac{q}{p} = n \cdot \frac{\qty{0.0107}{}}{\qty{0.9893}{}} = \qty{0.0108}{}\,n. $$ {#eq:twp-carbon}
 
 *Each carbon atom adds 1.08 percent to M+1.* Divide the height of M+1, in percent of M, by 1.08, and you have the number of carbon atoms (@fig:twp-m-plus-one).
 
@@ -65,7 +65,7 @@ Carbon oxide sulfide. Left: the three bars on the usual scale. Right: the two sm
 The gas is toxic to breathe and catches fire easily [@pubchem2026]. In a spectrum it is a good teacher, because its decimals tell the same story. The peak at 62 stands 1.9958 u above the peak at 60. The step from ³²S to ³⁴S is 1.9958 u. Two ¹³C would make 2.0067 u and one ¹⁸O would make 2.0042 u. A good instrument can see this difference, and then the height and the mass both say sulfur.
 
 But be careful with large molecules. Two ¹³C atoms give
-$$ \frac{\text{M+2}}{\text{M}} = \frac{n(n-1)}{2}\cdot 0.0108^2. $$ {#eq:twp-two-heavy}
+$$ \frac{\text{M+2}}{\text{M}} = \frac{n(n-1)}{2}\cdot \qty{0.0108}{}^2. $$ {#eq:twp-two-heavy}
 At 10 carbon atoms this is 0.5 percent, at 20 it is 2.2, and at 28 it is 4.4: as much as one sulfur atom. So you first read the carbon atoms from M+1. Then you compute what they give at M+2, and only what is left over may speak for sulfur.
 
 ::: check chk:twp-count-carbons
