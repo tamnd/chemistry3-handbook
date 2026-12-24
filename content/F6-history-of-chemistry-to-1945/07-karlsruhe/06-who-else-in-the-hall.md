@@ -14,7 +14,7 @@ The door of the hall from outside, and an empty chair. The letter invited "all c
 
 *Angelo Pavesi, 1830 to 1896.* He is remembered for one evening on which he handed out paper. He was born in Casalmaiocco and had a degree in law. He became a chemist all the same, and he worked with Bunsen in Heidelberg. There he got to know Meyer and Kekulé. So at the door stood a man who knew the author and some of the readers as well. It was he who sent Cannizzaro a plan for the way to Karlsruhe: leave Milan on the 22nd or 23rd of August, and be there three days before. Later he taught in Pavia and Milan, analysed the drinking water of whole towns, and told the city of Milan that water should not be left in the hands of a private company [@treccanipavesi2014].
 
-*The students of Genoa.* The *Sunto* is the plan of a course. When Cannizzaro came to the university of Genoa in 1855, there was no laboratory [@encyclopediacannizzaro2026]. So he thought about his lessons. Somebody sat on the benches and did not understand why the same metal had two weights, or the course would look different. We have no name of any of them.
+*The students of Genoa.* The *Sunto* is the plan of a course. When Cannizzaro came to the university of Genoa in 1855, there was no laboratory, as the encyclopedia page tells [@encyclopediacannizzaro2026]. So he thought about his lessons. Somebody sat on the benches and did not understand why the same metal had two weights, or the course would look different. We have no name of any of them.
 
 *Henrietta Withers.* She was the daughter of an English pastor, and she married Cannizzaro in Florence in 1856 or 1857 [@encyclopediacannizzaro2026]. The letter on the course is dated from Genoa in March 1858. We found no more on her than this one sentence.
 

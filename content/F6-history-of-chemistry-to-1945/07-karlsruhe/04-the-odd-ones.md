@@ -79,7 +79,7 @@ The last one is "electrised oxygen", the name of that time for ozone. The page g
 Three weights for the same gas: 128 as printed in 1858, 48 today, and 32 for ordinary oxygen beside them.
 :::
 
-The number is wrong. In 1865 Jacques-Louis Soret found the formula $\ce{O3}$, and so the molecule has 48 [@wikipediaozone2026]. Look at how quiet this error is. $128 = 8 \times 16$ is a whole multiple of the brick, so the test of the column does *not* catch it. The atom of oxygen stays 16, whether ozone has 3 or 8 of them. The method is hard to kill, because it does not need each line to be right. But the page gives us no sign that this line is weaker than the others.
+The number is wrong. In 1865, as the encyclopedia page tells, Jacques-Louis Soret found the formula $\ce{O3}$, and so the molecule has 48 [@wikipediaozone2026]. Look at how quiet this error is. $128 = 8 \times 16$ is a whole multiple of the brick, so the test of the column does *not* catch it. The atom of oxygen stays 16, whether ozone has 3 or 8 of them. The method is hard to kill, because it does not need each line to be right. But the page gives us no sign that this line is weaker than the others.
 
 So among the four odd ones there are three that were a discovery in the making, made with care: one, four, and six that become two. And one was a wrong density. How could a reader of 1858 tell the difference? By the page itself he could not. He had to wait until somebody weighed the gas again.
 
