@@ -1412,7 +1412,7 @@
     vi: lớp điện kép
   forms:
     en: [double layers, electric double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [debye-length, electrochemical-potential]
 - id: double-layer-capacitance
   term:
@@ -1420,7 +1420,7 @@
     vi: điện dung của lớp điện kép
   forms:
     en: [capacitance of the double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [double-layer]
 - id: nernst-equation
   term:

@@ -23,5 +23,6 @@ uses:
   P3/12: "The Gibbs energies of water vapour and liquid water, for the humidity over copper sulfate."
   P4/04: "The heats and the entropies of I2 and of I, for the constant of the splitting of iodine near 700 K."
   P7/02: "The Gibbs energies of ten couples, for the lab with the two rulers."
+  P7/04: "The Gibbs energy of water, for the 1.23 V at which it could split."
   S14/01: The heat of formation of methane, for the price of the bond C-H.
   S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."
