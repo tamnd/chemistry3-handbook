@@ -3,7 +3,7 @@
 # The still picture is figs/Q1/q1-08-push-from-a-cloud.py.
 inputs:
   - key: x
-    label: {en: "Distance from the nucleus, x = ζr", vi: "Khoảng cách tới hạt nhân, x = ζr"}
+    label: {en: "Distance from the nucleus, x = ζr", vi: "Khoảng cách đến hạt nhân, x = ζr"}
     min: 0
     max: 4
     step: 0.05
@@ -13,18 +13,18 @@ readout:
     label: {en: "Share of the cloud nearer to the nucleus", vi: "Phần đám mây nằm gần hạt nhân hơn"}
     digits: 2
   - key: energy
-    label: {en: "Energy in the cloud, compared with the middle", vi: "Năng lượng trong đám mây, so với ở chính giữa"}
+    label: {en: "Energy in the cloud, compared with the middle", vi: "Năng lượng trong đám mây, so với ở tâm"}
     digits: 2
 say:
   middle:
     en: "In the middle the pushes from all sides cancel. The energy is highest here, and there is no push."
-    vi: "Ở chính giữa, các lực đẩy từ mọi phía triệt tiêu nhau. Năng lượng cao nhất ở đây, và không có lực đẩy."
+    vi: "Ở tâm, các lực đẩy từ mọi phía khử nhau. Năng lượng cao nhất ở đây, và không có lực đẩy."
   inside:
     en: "Most of the cloud lies outside of the electron, and that part does not push at all."
-    vi: "Phần lớn đám mây nằm phía ngoài electron, và phần đó không đẩy chút nào."
+    vi: "Phần lớn đám mây nằm phía ngoài electron, và phần ấy không đẩy chút nào."
   half:
     en: "More than a third of the cloud is now behind the electron. The push gets weaker again, because the way to the middle is longer."
-    vi: "Giờ hơn một phần ba đám mây nằm phía sau electron. Lực đẩy lại yếu đi, vì đường tới chính giữa đã dài hơn."
+    vi: "Bây giờ hơn một phần ba đám mây nằm phía sau electron. Lực đẩy lại yếu đi, vì đường đến tâm đã dài hơn."
   outside:
     en: "Nearly the whole cloud is behind the electron. It pushes almost as if all of it sat in the nucleus."
     vi: "Gần như cả đám mây nằm phía sau electron. Nó đẩy gần như thể toàn bộ nằm ở hạt nhân."
