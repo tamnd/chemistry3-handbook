@@ -326,11 +326,11 @@
     vi: năng lượng tương quan
   forms:
     en: [correlation energies]
-  home: Q1/14-what-is-missing
+  home: Q1/14-what-is-missing/02-the-energy-that-is-left
   prerequisites: [hartree-fock-method]
 - id: static-correlation
   term:
     en: static correlation
     vi: tương quan tĩnh
-  home: Q1/14-what-is-missing
+  home: Q1/14-what-is-missing/03-two-kinds-of-missing
   prerequisites: [correlation-energy, configuration-interaction]
