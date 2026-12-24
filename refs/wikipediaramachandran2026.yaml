@@ -1,0 +1,11 @@
+key: wikipediaramachandran2026
+type: web
+title: "Ramachandran plot"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Ramachandran_plot"
+accessed: 2026-12-24
+open: true
+note: "The plot comes from 1963. It is a way to show the allowed pairs of the two angles."
+uses:
+  B1/04: "The name of the plot."
