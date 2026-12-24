@@ -2,8 +2,8 @@
    the old name beside it too. The still twin is figs/F4/f4-01-two-word-names.py. */
 chbFigure("name-builder-1787", (function () {
   var W = 400, H = 214, PLUS = "#1D4ED8", MINUS = "#BE123C";
-  var ACID = [["sulfate", "SO₄", 2, "sulfate", "sunfat"], ["muriate", "Cl", 1, "chloride", "clorua"], ["nitrate", "NO₃", 1, "nitrate", "nitrat"], ["carbonate", "CO₃", 2, "carbonate", "cacbonat"]];
-  var BASE = [["de soude", "Na", 1, "sodium", "natri"], ["de potasse", "K", 1, "potassium", "kali"], ["de chaux", "Ca", 2, "calcium", "canxi"], ["de zinc", "Zn", 2, "zinc", "kẽm"]];
+  var ACID = [["sulfate", "SO₄", 2, "sulfate", "sulfate"], ["muriate", "Cl", 1, "chloride", "chloride"], ["nitrate", "NO₃", 1, "nitrate", "nitrate"], ["carbonate", "CO₃", 2, "carbonate", "carbonate"]];
+  var BASE = [["de soude", "Na", 1, "sodium", "sodium"], ["de potasse", "K", 1, "potassium", "potassium"], ["de chaux", "Ca", 2, "calcium", "calcium"], ["de zinc", "Zn", 2, "zinc", "zinc"]];
   var OLD = [["sel de Glauber", "tartre vitriolé", "sélénite", "vitriol blanc"], ["sel marin", "sel fébrifuge de Sylvius", "huile de chaux", "beurre de zinc"],
     ["nitre cubique", "salpêtre", "nitre calcaire", "nitre de zinc"], ["cristaux de soude", "sel fixe de tartre", "craie", "craie de zinc"]];
   var SUB = ["", "", "₂"];
