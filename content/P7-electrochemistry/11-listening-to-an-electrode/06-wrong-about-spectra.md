@@ -22,7 +22,7 @@ There is a difference between the two, and it is one of *energy*. The share in s
 *"First comes the liquid, then the layer, and far on the right the wave has come to the middle of the glass."* Nothing moves along this curve but the finger of the person who changes the frequency. Each point is a whole measurement, and in each one the wave runs through all of the electrode. The axis is ohm and not a place (@sec:imp-the-curve).
 :::
 
-There is a true sentence near by. A slow wave *does* reach farther into the liquid than a fast one (@eq:imp-depth). But at 0.01 Hz that is still only the width of two hairs.
+There is a true sentence near by. A slow wave *does* reach farther into the liquid than a fast one, see @eq:imp-depth. But at 0.01 Hz that is still only the width of two hairs.
 
 ## A good fit shows what is inside {#sec:imp-fit-is-no-photo}
 

@@ -3,14 +3,14 @@ title: Listening to an Electrode
 ---
 
 ::: figure fig:imp-opening-spectrum {fig=p7-11-opening-spectrum width=1}
-Forty-four points that an instrument measured on a closed lithium-ion cell. From the left to the right, each point stands for a slower wave than the one before. Data from [@moertelmaier2025].
+Points that an instrument measured on a closed lithium-ion cell. There are thirty-nine here, and the five fastest lie below the picture. From the left to the right, each point stands for a slower wave than the one before. Data from [@moertelmaier2025].
 :::
 
 You tap on a wall. Here it sounds dull, there it sounds hollow, and you know where the pipe runs. You did not open the wall. You sent something small into it and listened to what came back.
 
 Can you tap on an electrode? You can give it a voltage that swings by a few millivolts, first a thousand times in a second and then once in twenty seconds. A current comes back, and it swings too. It has another size, and it is not in step with the voltage.
 
-In the picture above somebody has done it, with a lithium-ion cell in a steel can. First comes a flat arc, and then a line that climbs. Nobody opened the can. And there is something odd about the graph. It shows forty-four frequencies, but no axis of it is called frequency.
+In the picture above somebody has done it, with a lithium-ion cell in a steel can. First comes a flat arc, and then a line that climbs. Nobody opened the can. And there is something odd about the graph. It shows thirty-nine frequencies, but no axis of it is called frequency.
 
 What does this curve tell you about a layer that nobody can see? And how far may you trust the names that people write beside its parts?
 

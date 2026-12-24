@@ -42,7 +42,7 @@ From a tap on the electrode to the question which part is slow. The boxes at the
 | $R_\mathrm{s}$ | resistance of the liquid in front of the electrode, ohm m² | @sec:imp-the-curve |
 | $R_\mathrm{ct}$ | resistance of the step, ohm m² | @sec:imp-the-curve |
 | $C_\mathrm{d}$ | capacitance of the layer, F/m² | @sec:imp-three-parts |
-| $\sigma_\mathrm{w}$ | factor of the walk, ohm m² s^(−1/2) | @sec:imp-why-forty-five |
+| $\sigma_\mathrm{w}$ | factor of the walk, ohm m² $\text{s}^{-1/2}$ | @sec:imp-why-forty-five |
 | $\ell$ | depth that a wave of concentration reaches, m | @sec:imp-hollow |
 
 ## Numbers worth keeping

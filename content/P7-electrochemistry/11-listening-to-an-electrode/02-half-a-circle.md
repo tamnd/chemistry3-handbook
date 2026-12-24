@@ -37,7 +37,7 @@ $$ Z' = R_\mathrm{s} + \frac{R_\mathrm{ct}}{1+x^2}, \qquad -Z'' = \frac{R_\mathr
 $$ \omega_\text{top}\,R_\mathrm{ct}\,C_\mathrm{d} = 1. $$ {#eq:imp-top}
 :::
 
-You have met this curve before. The line of a fading tone in Volume F1 has the same two shadows (@eq:wav-two-parts). There, too, something died away with one time.
+You have met this curve before. The line of a fading tone in Volume F1 has the same two shadows, see @eq:wav-two-parts. There, too, something died away with one time.
 
 Do not believe that it is a circle because we say so. Take five frequencies and draw.
 

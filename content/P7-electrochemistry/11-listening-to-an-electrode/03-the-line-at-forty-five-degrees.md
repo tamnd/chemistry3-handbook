@@ -9,7 +9,7 @@ So far the partners were always there when an electron wanted to cross. But a pa
 Let the potential swing up and down. In one half of the swing the metal uses up some of the reduced partner, and in the other half it gives it back. So the concentration at the metal swings as well. This swing spreads into the liquid, but it does not get far. Before a hollow has walked away, a hill comes after it and fills it.
 
 ::: figure fig:imp-a-hollow-that-follows {fig=p7-11-a-hollow-that-follows width=1}
-How the concentration near the metal swings, at eight moments of one wave. Left: 100 Hz. Right: 1 Hz, with the same height of the current. The slow wave reaches ten times as far and swings ten times as high. Computed with $D = 7\times10^{-10}$ m²/s; the scale upward is the same on both sides.
+How the concentration near the metal swings, at eight moments of one wave. Left: 100 Hz. Right: 1 Hz, with the same current wave of 0.2 mA/cm². The slow wave reaches ten times as far and swings ten times as high. Computed with $D = 7\times10^{-10}$ m²/s; the scale upward is the same on both sides.
 :::
 
 How far does it get? In the time $t$ a walk gets about as far as $\sqrt{Dt}$. The time that a wave leaves is about $1/\omega$. The exact calculation gives the depth
@@ -73,7 +73,7 @@ The level part of $Z_\mathrm{w}$ equals $R_\mathrm{ct}$ when $\sqrt\omega = 142/
 They cannot always be told apart. Take a fast step or a thin solution, and the walk begins before the half circle is complete. Then you see a hump that leans over, or only a line.
 
 ::: figure fig:imp-turn-the-supply {fig=p7-11-turn-the-supply width=1 interactive=turn-the-supply}
-What the concentration and the exchange current do to the spectrum. Little supply makes the line begin early, and a quick step makes the arc small. Computed from @eq:imp-randles.
+What the concentration and the exchange current do to the spectrum. Little supply makes the line begin early, and a quick step makes the arc small. In a real liquid the concentration also changes the exchange current. Here you turn each of them on its own. Computed from @eq:imp-randles.
 :::
 
 ## Which part is slow? {#sec:imp-which-part}

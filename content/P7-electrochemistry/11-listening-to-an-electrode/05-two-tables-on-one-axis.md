@@ -44,7 +44,7 @@ Do your own work first. Step 6 is the one that counts.
 **The crossings.** The cell crosses at 13.96 mohm, near 1550 Hz. The capacitor crosses at 0.142 mohm, near 37 Hz. That is a hundredth of what the cell has.
 
 ::: figure fig:imp-data-two-spectra {fig=p7-11-data-two-spectra width=1}
-Both boxes on one axis. Seen with the eyes of the cell, the whole capacitor is a dot at the corner. The small picture makes this corner 20 times as large. Data from [@moertelmaier2025; @danzer2024].
+Both boxes on one axis. Seen with the eyes of the cell, the whole capacitor is a dot at the corner. The narrow graph makes this corner 20 times as large. Data from [@moertelmaier2025; @danzer2024].
 :::
 
 **The arc.** It is 4.2 wide and 1.39 high, so the height is two thirds of what a half circle would have.

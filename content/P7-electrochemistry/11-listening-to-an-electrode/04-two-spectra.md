@@ -9,7 +9,7 @@ It is time to go back to the can. We have a table of what a resistor, a layer an
 The cell is a cylinder with a diameter of 21 mm and a height of 70 mm. It held 30 percent of its charge. An instrument sent it 44 waves, from 10,000 Hz down to 0.05 Hz, and the authors gave the readings to everybody [@moertelmaier2025]. They measured 54 cells of one kind, and we take the first. Everything is in ohm for the whole cell, because nobody told us how large the electrodes inside are.
 
 ::: figure fig:imp-measured-cell-named {fig=p7-11-measured-cell-named width=1}
-The first cell of the set, with the names that fit. The points at the far left, below the axis, are from the fastest waves. Data from [@moertelmaier2025].
+The first cell of the set, with the names that fit. The ring marks the crossing. The points at the far left, below the axis, are from the fastest waves. Data from [@moertelmaier2025].
 :::
 
 *At the left* the curve starts *below* the axis. There the current is behind the voltage. No layer does that. A coil of wire does it, and so does any wire a little, because a magnetic field has to be built up and taken down. The part grows with the frequency. At 10,000 Hz it looks like $9\times10^{-8}$ henry, about what ten centimetres of wire have. So these points tell more about the wires than about the chemistry.

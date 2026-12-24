@@ -26,7 +26,7 @@ A wave of 5.0 mV with 310 swings in a second goes to an electrode. The current h
 
 ## One arrow for both {#sec:imp-one-arrow}
 
-Two numbers for each frequency, a length and an angle: that is an arrow. In Volume F1 a whole tone became one arrow that turns (@eq:wav-turning-tone). Here we have two tones, and both arrows turn at the same pace. So the picture of the two turns as a whole, and one thing in it stays the same: their *ratio*.
+Two numbers for each frequency, a length and an angle: that is an arrow. In Volume F1 a whole tone became one arrow that turns, see @eq:wav-turning-tone. Here we have two tones, and both arrows turn at the same pace. So the picture of the two turns as a whole, and one thing in it stays the same: their *ratio*.
 
 ::: definition def:imp-impedance (Impedance) {lean="none: a definition"}
 Write the small wave of the voltage and the wave of the current as turning arrows, $E_1\mathrm{e}^{\mathrm{i}\omega t}$ and $j_1\mathrm{e}^{\mathrm{i}(\omega t+\varphi)}$. Their ratio is the **electrochemical impedance** of the electrode at this frequency,

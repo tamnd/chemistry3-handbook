@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-You need $RT/F = \qty{25.69}{mV}$ at 25 °C and $\omega = 2\pi\nu$. If nothing else is said, a layer has 20 µF/cm², both partners give or take one electron, and $D = 7\times10^{-10}$ m²/s. The walk has $\sigma_\mathrm{w} = 142$ ohm cm² s^(−1/2) when both partners have 1.0 mmol/L. All work here is on paper.
+You need $RT/F = \qty{25.69}{mV}$ at 25 °C and $\omega = 2\pi\nu$. If nothing else is said, a layer has 20 µF/cm², both partners give or take one electron, and $D = 7\times10^{-10}$ m²/s. The walk has $\sigma_\mathrm{w} = 142$ ohm cm² $\text{s}^{-1/2}$ when both partners have 1.0 mmol/L. All work here is on paper.
 
 ## Short ones {#sec:imp-short-ones}
 
@@ -51,7 +51,7 @@ In the set of 54 cells the crossing has the mean 13.81 mohm with a standard devi
 ::: exercise exr:imp-which-part-is-slow {level=2 kind=computation}
 **Which part is slow?** Three electrodes stand in liquids with $R_\mathrm{s} = 5.0$ ohm cm².
 
-| | $R_\mathrm{ct}$, ohm cm² | $\sigma_\mathrm{w}$, ohm cm² s^(−1/2) |
+| | $R_\mathrm{ct}$, ohm cm² | $\sigma_\mathrm{w}$, ohm cm² $\text{s}^{-1/2}$ |
 | --- | --- | --- |
 | P | 25.7 | 142 |
 | Q | 2.57 | 142 |
