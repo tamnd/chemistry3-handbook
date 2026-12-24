@@ -1,0 +1,7 @@
+"$\\mathrm{share\\ left}$": "$\\text{phần còn lại}$"
+"the step: 5 min": "bước: 5 phút"
+"change: slope times step": "thay đổi: độ dốc nhân bước"
+"slope of the start": "độ dốc lúc đầu"
+"the miss: 0.088": "phần lệch: 0,088"
+"true curve": "~~đường đúng"
+"The share that is left, against the time from 0 to 8 minutes. The curve falls from 1 and bends upward. From its start a straight line with the slope of the start goes down for 5 minutes and lands at 0.55. The curve is at 0.638 there. The gap between them is marked as the miss of one step.": "Phần còn lại theo thời gian từ 0 đến 8 phút. Đường cong giảm từ 1 và cong lên trên. Từ điểm đầu, một đường thẳng có độ dốc lúc đầu đi xuống trong 5 phút và đáp xuống 0,55. Ở đó đường cong ở 0,638. Khoảng hở giữa chúng được đánh dấu là phần lệch của một bước."

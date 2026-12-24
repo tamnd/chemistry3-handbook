@@ -28,7 +28,7 @@ A sack of fertilizer has three numbers on it, such as 16-16-8. They stand for ni
 
 ::: example ex:pho-sack (From the label to the element)
 In $\ce{P2O5}$ the share of phosphorus is
-$$ \frac{2 \times 30.974}{2 \times 30.974 + 5 \times 15.999} = 0.436. $$
+$$ \frac{2 \times \qty{30.974}{}}{2 \times \qty{30.974}{} + 5 \times \qty{15.999}{}} = \qty{0.436}{}. $$
 A sack of 50 kg with 16 percent $\ce{P2O5}$ has $0.16 \times 50 = \qty{8.0}{kg}$ of $\ce{P2O5}$ on paper. That is $8.0 \times 0.436 = \qty{3.5}{kg}$ of phosphorus.
 
 The rock is counted the same way. A good rock has 30 percent $\ce{P2O5}$, and this is 13.1 percent P. So for one kilogram of phosphorus you dig 7.6 kg of rock.

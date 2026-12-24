@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: light
-    label: {en: "Light: 1 shared pairs, 2 hydrogen bonds", vi: "Bật sáng: 1 cặp dùng chung, 2 liên kết hydro"}
+    label: {en: "Light: 1 shared pairs, 2 hydrogen bonds", vi: "Bật sáng: 1 cặp dùng chung, 2 liên kết hydrogen"}
     min: 1
     max: 2
     step: 1
@@ -36,7 +36,7 @@ say:
     vi: "Mỗi phân tử có một cặp dùng chung, và nó ngắn. Nó vẫn còn khi chất sôi."
   bridge:
     en: "Each hydrogen bond leads to another molecule, and it is longer. Tilt the chain: it is flat."
-    vi: "Mỗi liên kết hydro dẫn sang một phân tử khác, và nó dài hơn. Hãy nghiêng chuỗi: nó phẳng."
+    vi: "Mỗi liên kết hydrogen dẫn sang một phân tử khác, và nó dài hơn. Hãy nghiêng chuỗi: nó phẳng."
   edge:
     en: "You look along the flat chain now, so the corners are gone. Turn it back."
     vi: "Bây giờ bạn nhìn dọc theo mặt phẳng của chuỗi, nên các góc biến mất. Hãy xoay lại."

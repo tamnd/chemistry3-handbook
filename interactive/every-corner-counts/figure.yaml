@@ -26,10 +26,10 @@ readout:
 say:
   all:
     en: "Each of the {atoms} atoms has its letter. Do the first step: leave out the hydrogens on carbon."
-    vi: "Mỗi nguyên tử trong {atoms} nguyên tử đều có chữ. Hãy làm bước một: bỏ các hydro gắn với carbon."
+    vi: "Mỗi nguyên tử trong {atoms} nguyên tử đều có chữ. Hãy làm bước một: bỏ các hydrogen gắn với carbon."
   carbons:
     en: "Now {letters} letters are left, and {hidden} hydrogens are hidden. Do the second step: leave out the letters C."
-    vi: "Còn lại {letters} chữ, và {hidden} hydro bị ẩn. Hãy làm bước hai: bỏ các chữ C."
+    vi: "Còn lại {letters} chữ, và {hidden} hydrogen bị ẩn. Hãy làm bước hai: bỏ các chữ C."
   bare:
     en: "This is the skeleton, with {letters} letters. The other {hidden} atoms are still in the molecule."
     vi: "Đây là khung phân tử, với {letters} chữ. {hidden} nguyên tử kia vẫn ở trong phân tử."

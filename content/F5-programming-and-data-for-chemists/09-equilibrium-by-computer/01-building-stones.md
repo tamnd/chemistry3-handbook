@@ -56,7 +56,7 @@ The whole bottle in one table. In the rows stand the species, in the columns the
 
 The last column of @fig:eqc-table is chemistry. It says how gladly the stones come together. Every species has *one* reaction, and it always goes the same way: from the stones to the species. For $\ce{HCO3-}$ the law of mass action (@law:far-mass-action) says
 
-$$ K = \frac{[\ce{HCO3-}]}{[\ce{H+}]\,[\ce{CO3^{2-}}]} = 10^{10.329}. $$
+$$ K = \frac{[\ce{HCO3-}]}{[\ce{H+}]\,[\ce{CO3^{2-}}]} = 10^{\qty{10.329}{}}. $$
 
 In other books you find the constant for the way back, $\ce{HCO3- <=> H+ + CO3^{2-}}$, with $\mathrm{p}K_\mathrm{a} = 10.329$. It is the same number. And how do you get the constant of $\ce{CO2}$, which takes two $\ce{H+}$? You go in two steps and add the logarithms.
 

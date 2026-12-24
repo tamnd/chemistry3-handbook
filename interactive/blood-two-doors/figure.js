@@ -71,7 +71,7 @@ chbFigure("blood-two-doors", (function () {
       }
       for (k = 0; k <= END; k += 10) out.push(line("tick", X(k), Y0, X(k), Y0 + 4), text("num", X(k).toFixed(1), Y0 + 16, k));
       out.push(line("axis", X0, Y0, X1 + 6, Y0), line("axis", X0, Y0, X0, Y1 - 6));
-      out.push(text("lab", X0, 14, "pH"), text("num", X1 + 8, Y0 + 32, vi ? "axit mạnh thêm vào (mmol/L)" : "strong acid added (mmol/L)", "end"));
+      out.push(text("lab", X0, 14, "pH"), text("num", X1 + 8, Y0 + 32, vi ? "acid mạnh thêm vào (mmol/L)" : "strong acid added (mmol/L)", "end"));
       var f = need(chbSim.blood.curve(v.base, v.kpa, END, COUNT), "the curves"), a = [], b = [];
       for (k = 0; k < COUNT; k++) {
         var x = X(END * k / (COUNT - 1)).toFixed(1);

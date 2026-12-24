@@ -1,0 +1,11 @@
+key: cod2106540
+type: web
+title: "Crystallography Open Database, entry 2106540: hexaamminecobalt(III) chloride"
+publisher: Crystallography Open Database
+year: 1978
+url: https://www.crystallography.net/cod/2106540.html
+accessed: 2026-12-24
+open: true
+note: "C 2/m, four different cobalt atoms in the cell; the entry gives no temperature. It takes the places of the atoms from G. J. Kruger and E. C. Reynhardt, Acta Crystallographica B 34, 1978, pages 915 to 917."
+uses:
+  I2/01: "The six distances from cobalt to nitrogen, computed from the cell and the symmetry, and the places of the atoms in the model that turns."

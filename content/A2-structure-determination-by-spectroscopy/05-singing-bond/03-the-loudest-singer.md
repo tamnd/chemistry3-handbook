@@ -11,7 +11,7 @@ First, why can you trust this band? Oxygen pulls the shared electrons to its sid
 ## Turn the note into a spring {#sec:ifr-back}
 
 The formula also runs backwards. Solve @eq:ifr-pencil for the spring:
-$$ k_\mathrm{f} = m_\mathrm{r} \left( \frac{\tilde{\nu}}{130.28\ \text{cm}^{-1}} \right)^2 . $$ {#eq:ifr-back}
+$$ k_\mathrm{f} = m_\mathrm{r} \left( \frac{\tilde{\nu}}{\qty{130.28}{}\ \text{cm}^{-1}} \right)^2 . $$ {#eq:ifr-back}
 
 ::: example ex:ifr-from-band-to-spring (A band, a wave, a spring)
 Propanone has its band at 1715 cm⁻¹ [@wikipediaacetonedata2026].

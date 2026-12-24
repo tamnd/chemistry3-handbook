@@ -2,7 +2,7 @@
 # The reader sees which way the measured line bends. The still picture is figs/P4/p4-05-bend-reader.py: 40 and 100 kJ/mol, both cases.
 inputs:
   - key: row
-    label: {en: "Side by side (0) or in a row (1)", vi: "Song song (0) hay nối tiếp (1)"}
+    label: {en: "Side by side (0) or in a row (1)", vi: "Song song (0) hay nối tiếp nhau (1)"}
     min: 0
     max: 1
     step: 1
@@ -21,7 +21,7 @@ inputs:
     start: 100
 readout:
   - key: warm
-    label: {en: "Slope in the warm, 400 K (kJ/mol)", vi: "Độ dốc khi nóng, 400 K (kJ/mol)"}
+    label: {en: "Slope in the warm, 400 K (kJ/mol)", vi: "Độ dốc khi ấm, 400 K (kJ/mol)"}
     digits: 0
   - key: cold
     label: {en: "Slope in the cold, 300 K (kJ/mol)", vi: "Độ dốc khi lạnh, 300 K (kJ/mol)"}
@@ -29,13 +29,13 @@ readout:
 say:
   up:
     en: "Side by side the faster way rules. Warm is at the left, and there the line is steeper: {warm} against {cold} kJ/mol. It bends up."
-    vi: "Khi song song, đường nhanh hơn quyết định. Phía nóng ở bên trái, và ở đó đường dốc hơn: {warm} so với {cold} kJ/mol. Đường cong lên."
+    vi: "Khi song song, con đường nhanh hơn quyết định. Phía ấm ở bên trái, và ở đó đường này dốc hơn: {warm} so với {cold} kJ/mol. Nó cong lên."
   down:
     en: "In a row the slower step rules. Toward the warm end the line gets flatter: {warm} against {cold} kJ/mol. It bends down."
-    vi: "Khi nối tiếp, bước chậm hơn quyết định. Về phía nóng đường thoải hơn: {warm} so với {cold} kJ/mol. Đường cong xuống."
+    vi: "Khi nối tiếp nhau, giai đoạn chậm hơn quyết định. Về phía ấm, đường này thoải hơn: {warm} so với {cold} kJ/mol. Nó cong xuống."
   straight:
     en: "Two equal slopes give no bend. From this line nobody can see that there are two."
-    vi: "Hai độ dốc bằng nhau không tạo ra chỗ cong. Nhìn đường này không ai thấy được có hai bước."
+    vi: "Hai độ dốc bằng nhau không tạo ra chỗ cong. Nhìn đường này, không ai thấy được rằng có hai độ dốc."
 # By hand, side by side at 400 K with 40 and 100: 60000/8.314463 x (1/350 - 1/400) = 2.57727, exp = 13.161, and
 # (40 + 100 x 13.161)/14.161 = 95.76.
 checks:

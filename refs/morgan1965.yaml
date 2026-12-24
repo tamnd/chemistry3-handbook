@@ -1,0 +1,15 @@
+key: morgan1965
+type: article
+authors: [H. L. Morgan]
+title: "The Generation of a Unique Machine Description for Chemical Structures-A Technique Developed at Chemical Abstracts Service."
+journal: Journal of Chemical Documentation
+volume: 5
+number: 2
+pages: 107-113
+year: 1965
+doi: 10.1021/c160017a018
+accessed: 2026-12-24
+open: false
+note: We read the title and the data of the paper in the record of Crossref, and not the paper.
+uses:
+  F5/11: "That the paper exists, its title and its year."

@@ -1,0 +1,2 @@
+- Added: Chapter 3 of I1, "Redox Maps of an Element", in Vietnamese, with the Vietnamese labels of 40 figures.
+- Changed: I1 Chapter 3, 12 displayed equations write their numbers with `\qty`. The values are the same.
