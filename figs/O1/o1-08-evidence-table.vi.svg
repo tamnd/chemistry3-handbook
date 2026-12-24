@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o1-08-evidence-table from figs/O1/o1-08-evidence-table.py, function evidence_table; fig:sub-evidence -->
-<metadata id="m3-figure">{"name": "o1-08-evidence-table", "source": "figs/O1/o1-08-evidence-table.py", "function": "evidence_table", "labels": ["fig:sub-evidence"], "sha256": "0e80d7e79e8980e7c4bae78297b011109a5983af673d57312d990422ddacda66", "kind": "drawing", "sidecar": "69d1a84ce76d5d05fbef77c28cd98b4fd29ec1def561e9aeb3ecc3e3ac8a64ea", "alt": "A table with five rows. Rate: with more partner SN2 is faster and SN1 does not change. Hand: all turned, or both hands with more of the turned one. Skeleton: never changes, or can change. Solvent: best without O-H, or much faster with more water. Branches at the carbon atom: slower, or faster."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-evidence-table", "source": "figs/O1/o1-08-evidence-table.py", "function": "evidence_table", "labels": ["fig:sub-evidence"], "sha256": "e63e95d4d75b8c7ef5947ec572d3654e8cb0c420cc6a40ca62deacde83050319", "kind": "drawing", "sidecar": "69d1a84ce76d5d05fbef77c28cd98b4fd29ec1def561e9aeb3ecc3e3ac8a64ea", "alt": "A table with five rows. Rate: with more partner SN2 is faster and SN1 does not change. Hand: all turned, or both hands with more of the turned one. Skeleton: never changes, or can change. Solvent: best without O-H, or much faster with more water. Branches at the carbon atom: slower, or faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediahumangenome2026
+type: web
+title: "Human genome"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Human_genome"
+accessed: 2026-12-24
+open: true
+note: "Read for the number of pairs: 3.1 billion in one set, and about twice as many in a cell."
+uses:
+  B1/12: "How long the DNA of a human cell is."

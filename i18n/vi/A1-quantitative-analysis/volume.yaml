@@ -1,0 +1,34 @@
+code: A1
+title: Phân tích định lượng
+description: >-
+  Trên nhãn ghi 500 mg vitamin C. Ai đã kiểm tra, và con số ấy có thể cách sự thật bao xa? Tập này đi theo một con số như thế từ câu hỏi đến câu trả lời: có người đã chọn một thìa, hoà tan nó, làm mất một phần, so phần còn lại với một chất rắn tinh khiết lấy từ một cái chai, rồi viết ra một kết quả có dấu cộng trừ. Bạn sẽ biết vì sao cái thìa quan trọng hơn cái máy. Bạn vẽ cả đường cong của một phép chuẩn độ từ một phép cân bằng điện tích, để một chất màu và một điện cực chỉ ra điểm cuối, và biến một chất bột trắng thành khối lượng của một nguyên tử. Rồi bạn học cách không vội tin một đường thẳng. Cuối cùng, bạn cầm trong tay mọi số chỉ của một viên thuốc, và bạn nói trong đó có gì và bạn chắc đến đâu.
+slug: quantitative-analysis
+level: undergraduate
+year: 2
+budget: 734                      # counted in the draft of the whole volume (docs/plan/volumes/A1.md, Section 2.3)
+prerequisites: [P2, F2, F3]
+math3: []
+phys3: []
+cas: [79]
+units: SI
+lean_lib: A1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-question-before-the-balance
+  - 02-from-the-sample-to-the-clear-solution
+  - 03-standards
+  - 04-speciation
+  - 05-acid-base-titration
+  - 06-activity
+  - 07-complexes-and-hard-water
+  - 08-redox-titration
+  - 09-precipitates-and-gravimetry
+  - 10-colour-and-concentration
+  - 11-calibration
+  - 12-electrodes-in-use
+  - 13-the-uncertainty-budget
+  - 14-quality
+source: content/A1-quantitative-analysis/volume.yaml
+source_hash: c90b1bf2
+translator: agent:vi-2026-12
+reviewed_by: ""

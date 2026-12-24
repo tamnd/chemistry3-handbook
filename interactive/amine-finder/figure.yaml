@@ -1,0 +1,72 @@
+# O2, chapter 12. Six molecules, and the reader goes from one nitrogen atom to the next. For each one a sentence says where its pair is. The drawings are those of
+# structures/, without the wedges of quinine. The still picture is figs/O2/o2-12-amine-finder.py.
+inputs:
+  - key: mol
+    label: {en: "Molecule", vi: "Phân tử"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: atom
+    label: {en: "Nitrogen atom", vi: "Nguyên tử nitrogen"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Nitrogen atoms in the molecule", vi: "Số nguyên tử nitrogen trong phân tử"}
+    digits: 0
+  - key: shown
+    label: {en: "The one in the ring of colour", vi: "Nguyên tử đang được khoanh màu"}
+    digits: 0
+say:
+  free:
+    en: "The pair is free. Three single bonds and no neighbour that borrows it: this atom takes a proton at pH 7."
+    vi: "Cặp electron tự do. Ba liên kết đơn và không có hàng xóm nào mượn nó: nguyên tử này nhận proton ở pH 7."
+  plane:
+    en: "The pair lies in the plane of the ring. No cloud needs it, but it is held tightly. At pH 7 most of these atoms have no proton."
+    vi: "Cặp electron nằm trong mặt phẳng của vòng. Không đám mây nào cần nó, nhưng nó bị giữ chặt. Ở pH 7, phần lớn các nguyên tử này không mang proton."
+  cloud:
+    en: "The pair is a part of the cloud of a ring. It is busy, and this atom is not the place for a proton."
+    vi: "Cặp electron là một phần đám mây của vòng. Nó đang bận, và nguyên tử này không phải chỗ cho proton."
+  lent:
+    en: "The pair is busy with the C=O beside it. This atom is a part of an amide and hardly a base."
+    vi: "Cặp electron đang bận với nhóm C=O bên cạnh. Nguyên tử này thuộc về một amide và hầu như không phải là base."
+checks:
+  - in: {mol: 1, atom: 1}
+    out: {count: 4, shown: 1, say: cloud}
+  - in: {mol: 1, atom: 2}
+    out: {count: 4, shown: 2, say: plane}
+  - in: {mol: 1, atom: 3}
+    out: {count: 4, shown: 3, say: lent}
+  - in: {mol: 1, atom: 4}
+    out: {count: 4, shown: 4, say: lent}
+  - in: {mol: 2, atom: 1}
+    out: {count: 3, shown: 1, say: free}
+  - in: {mol: 2, atom: 2}
+    out: {count: 3, shown: 2, say: cloud}
+  - in: {mol: 2, atom: 3}
+    out: {count: 3, shown: 3, say: plane}
+  - in: {mol: 3, atom: 1}
+    out: {count: 1, shown: 1, say: lent}
+  - in: {mol: 3, atom: 5}
+    out: {count: 1, shown: 1, say: lent}
+  - in: {mol: 4, atom: 1}
+    out: {count: 2, shown: 1, say: plane}
+  - in: {mol: 4, atom: 2}
+    out: {count: 2, shown: 2, say: free}
+  - in: {mol: 5, atom: 1}
+    out: {count: 2, shown: 1, say: free}
+  - in: {mol: 5, atom: 2}
+    out: {count: 2, shown: 2, say: lent}
+  - in: {mol: 6, atom: 1}
+    out: {count: 5, shown: 1, say: cloud}
+  - in: {mol: 6, atom: 2}
+    out: {count: 5, shown: 2, say: plane}
+  - in: {mol: 6, atom: 3}
+    out: {count: 5, shown: 3, say: plane}
+  - in: {mol: 6, atom: 4}
+    out: {count: 5, shown: 4, say: cloud}
+  - in: {mol: 6, atom: 5}
+    out: {count: 5, shown: 5, say: plane}

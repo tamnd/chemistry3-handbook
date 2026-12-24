@@ -63,7 +63,7 @@ chbFigure("fcm-zawar-retort", (function () {
       var edge = at([0, PLATE, 0]).y;
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/><rect x="0" y="0" width="330" height="' + t.f2(edge) + '" fill="' + FIRE + '" fill-opacity="0.1"/>' +
         '<rect x="0" y="' + t.f2(edge) + '" width="330" height="' + t.f2(H - edge) + '" fill="#1D4ED8" fill-opacity="0.07"/>' + S.paint(all);
-      out += '<text class="lab" x="10" y="22">' + (vi ? "phòng nóng" : "hot room") + '</text><text class="lab" x="10" y="' + (H - 12) + '">' + (vi ? "phòng mát" : "cool room") + "</text>";
+      out += '<text class="lab" x="10" y="22">' + (vi ? "gian nóng" : "hot room") + '</text><text class="lab" x="10" y="' + (H - 12) + '">' + (vi ? "gian mát" : "cool room") + "</text>";
       [[STONE, vi ? "quặng" : "ore"], [COAL, vi ? "than củi" : "charcoal"], [FIRE, vi ? "hơi" : "vapour"], [METAL, vi ? "kim loại" : "metal"]].forEach(function (e, i) {
         out += '<circle cx="350" cy="' + (26 + 24 * i) + '" r="6.5" fill="' + e[0] + '" stroke="' + LINE + '" stroke-width="0.7"/><text class="lab" x="364" y="' + (30 + 24 * i) + '">' + e[1] + "</text>";
       });

@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and nobody who teaches in Vietnamese has checked these words. A word that you do not find here is in the index, or it belongs to Volume P2, F1 or F3.
+Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Nobody who teaches in Vietnamese has checked these words yet. A word that you do not find here is in the index, or it belongs to Volume P2, F1 or F3.
 
 ## From a signal to a law {#sec:p4-words-law}
 

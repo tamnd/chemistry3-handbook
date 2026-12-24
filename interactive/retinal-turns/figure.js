@@ -49,7 +49,7 @@ chbFigure("retinal-turns", (function () {
         out += '<line x1="' + t.f2(p[13].x) + '" y1="' + t.f2(p[13].y) + '" x2="' + t.f2(p[14].x) + '" y2="' + t.f2(p[14].y) + '" style="stroke:#B45309;stroke-opacity:0.4;stroke-width:17"/>';
         out += '<line x1="' + t.f2(p[2].x) + '" y1="' + t.f2(p[2].y) + '" x2="' + t.f2(p[17].x) + '" y2="' + t.f2(p[17].y) + '" style="stroke:#1D4ED8;stroke-width:1.4;stroke-dasharray:5 4"/>';
         out += S.paint(S.molecule({ atoms: ATOMS.map(function (a, i) { return [a[0]].concat(q[i]); }), bonds: BONDS }, o, t.f2));
-        [row[2], (vi ? "góc ở 11-12: " : "angle at 11-12: ") + row[1] + "°", (vi ? "vòng đến cuối: " : "ring to end: ") + t.num(length(q), 1) + " Å"].forEach(function (s, k) {
+        [row[2], (vi ? "góc ở 11-12: " : "angle at 11-12: ") + row[1] + "°", (vi ? "vòng đến đầu mút: " : "ring to end: ") + t.num(length(q), 1) + " Å"].forEach(function (s, k) {
           out += '<text class="lab" x="284" y="' + (row[0] - 16 + 17 * k) + '">' + s + "</text>";
         });
       });
