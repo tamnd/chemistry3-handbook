@@ -10,7 +10,7 @@ Three yellow pieces lie on a table (@fig:alc-yellow). One is gold. One is brass,
 Three yellow things and what one can find out about them. Hardness: a higher number scratches a lower one. The values for gold and pyrite are from a handbook of minerals [@handbookgold; @handbookpyrite], the density of brass is from a list of the year 1121 [@khanikoff1860].
 :::
 
-Your eye can go wrong. The colour of gold changes with what is in it: with silver it gets paler, with copper it gets redder [@handbookgold]. Your tooth is a better tool, and people did bite on coins, because gold is soft. But lead is soft as well. The balance and the water do more. A cube of gold with a side of 1 cm has a mass of 19.3 g. The same cube of pyrite has 5.0 g, and one of brass 8.6 g. No polish and no colour changes this number.
+Your eye can go wrong. The colour of gold changes with what is in it: with silver it gets paler, with copper it gets redder [@handbookgold]. People used to bite on coins, because gold is soft. But lead is soft as well, and it is a poison. The balance and the water do more. A cube of gold with a side of 1 cm has a mass of 19.3 g. The same cube of pyrite has 5.0 g, and one of brass 8.6 g. No polish and no colour changes this number.
 
 And this brings us to the great claim.
 

@@ -40,7 +40,7 @@ What strikes us in Zhao Yi's report is how much they *knew*.
 - Xuanzong, the last of them, had asked the learned Wei Ao for advice. The answer was: the makers are not to be listened to; metals and stones are poisonous and should not be taken. He took them.
 
 ::: remark rem:alc-no-medicine (No medicine here)
-This is a report of harm. Nothing in this section is a medicine. Metals and minerals from old recipes are poisons, also when somebody sells them today as "old wisdom".
+This is a report of harm. Nothing in this chapter is a medicine. Metals and minerals from old recipes are poisons, also when somebody sells them today as "old wisdom". Somebody who has taken such a thing calls the poison centre, also when nothing hurts yet.
 :::
 
 Zhao Yi asks our question himself. Some of the six were weak rulers, he says. But Taizong, Xianzong, Wuzong and Xuanzong were able men. Why did they do it? His answer is short: their greed for life was too great, and so they only hastened their death [@zhaoyi].
@@ -55,7 +55,7 @@ It is a good sentence. But is it enough? It makes a mistake in thinking into a f
 Two kinds of harm, as an idea and without any numbers. The hot pan answers at once. The slow poison answers late, and by then many other things have happened. The lower picture has no units on purpose.
 :::
 
-*Poison and medicine were not two separate boxes.* In Chinese medicine, as in our own today, much depends on how a thing is prepared and used. So a maker could say: yes, it is poisonous, and I am the one who knows how to tame it. That was not a stupid sentence. For some medicines it was true.
+*Poison and medicine were not two separate boxes.* In Chinese medicine, as in our own today, much depends on how a thing is prepared and used. So a maker could say: yes, it is poisonous, and I am the one who knows how to tame it. The people who listened could not test that sentence. For mercury it was false. No way of preparing it made it a medicine for a long life.
 
 *Death could be read as a success.* A cicada leaves its empty shell on the tree and flies away. In the same way, some teachings said, a person who has reached the goal leaves the body behind. People said of Ge Hong himself that his body looked alive after his death and was as light as empty clothes [@liukuriyama2020]. Whoever thinks like this sees no failure when a master dies.
 

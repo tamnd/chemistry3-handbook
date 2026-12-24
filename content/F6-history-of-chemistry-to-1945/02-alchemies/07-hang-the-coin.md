@@ -18,7 +18,7 @@ You need about 40 minutes. You need ten coins of one kind, a piece of wool yarn 
 - **Water and scale:** the scale runs on a battery and never on a cable. It stands on the dry cloth. If water runs over it, stop, and an adult dries it.
 - **Eyes:** you need no safety glasses here, because there is only cold water in the cup and nothing flies.
 - **Count:** there are ten coins. Count them before you start and again at the end.
-- **Who:** a reader under 14 does this with an adult beside. The adult cuts the yarn and ties the loop.
+- **Who:** a reader under 14 does this with an adult beside. The adult cuts the yarn, ties the loop and puts the rest of the ball away. Somebody whose skin itches from wool does not touch the yarn.
 - **Other people's things:** take only your own coins. The ring of another person is not used without asking, and it is not worth a quarrel.
 - **Afterwards:** pour the water into the sink, wipe the table, and wash your hands with soap, because coins have been in many hands.
 - **Throw away:** the yarn goes into the waste bin, and the cup goes back into the recycling box. The coins go back into the purse.
