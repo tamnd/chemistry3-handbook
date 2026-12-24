@@ -13,7 +13,7 @@ No. If this were true, glutathione would never catch propenal at its far end. In
 ::: misconception mis:mic-fast-is-stable (The fast product is not the stable one)
 A product that forms fast has a low hill in front of it. So must it lie low too?
 
-No. The hill and the valley are two numbers, and one does not follow from the other. In a study with energy diagrams, 36 students were asked. They mixed up the tops and the valleys, although they could say what both words mean [@popova2018]. In @fig:mic-two-hills the near product has the lower hill and the higher valley. Cover the hills with your hand, and you see what the flask holds at the end. Cover the valleys, and you see what it holds first.
+No. The hill and the valley are two numbers, and one does not follow from the other. In a study with energy diagrams, 36 students were asked. They mixed up the tops and the valleys, although they could say what both words mean [@popova2018]. In @fig:mic-two-hills (@sec:mic-which-lower) the near product has the lower hill and the higher valley. Cover the hills with your hand, and you see what the flask holds at the end. Cover the valleys, and you see what it holds first.
 :::
 
 ::: misconception mis:mic-new-name (A new name is not a new reaction)

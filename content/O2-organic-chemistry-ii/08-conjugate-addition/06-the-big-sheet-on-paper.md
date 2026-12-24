@@ -12,24 +12,24 @@ There is a reason for three evenings and not one long one. What you have called 
 
 ::: lab lab:mic-the-big-sheet (The big sheet in three rounds) {kind=activity materials=none}
 
-You need one sheet of A3 paper or four sheets of A4 for each round, a pencil, four coloured pens and a die. Take one colour for each letter: A, L, H and E.
+You need one sheet of A3 paper or four sheets of A4 for each round, a pencil, four coloured pens and four small slips of paper. Take one colour for each letter: A, L, H and E.
 
 **Round 1, one evening: the words.** Copy the lines of @fig:mic-sheet-empty, with start and product. Then close the book. Write the word at the end of each line, each letter in its colour. A star goes to the letter that is stretched.
 
 **Round 2, the next day: the products.** Copy only the left half of each line, the start and the partner. Close the book. Write the product and the word.
 
-**Round 3, after a week: all of it.** Write only the numbers from 1 to 24 and the names of the next table. Now draw start, partner, product and word for all of them. Then throw the die six times. The first throw picks one of the places 1 to 4, the second one of 5 to 8, and so on up to 21 to 24. Throw again when the die shows 5 or 6. For these six places draw all arrows, frame after frame.
+**Round 3, after a week: all of it.** Write only the numbers from 1 to 24 and the names of the next table. Now draw start, partner, product and word for all of them. Then write 1, 2, 3 and 4 on the four slips, turn them over and mix them. Draw a slip six times, and put it back each time. The first draw picks one of the places 1 to 4, the second one of 5 to 8, and so on up to 21 to 24. For these six places draw all arrows, frame after frame.
 
 | No. | Name | No. | Name |
 | -- | ------------------------------ | -- | ------------------------------ |
-| 1 | aldehyde and water | 13 | acid and alcohol, with acid |
+| 1 | aldehyde and $\ce{H2O}$ | 13 | acid and alcohol, with acid |
 | 2 | aldehyde and alcohol | 14 | ester and hydroxide |
 | 3 | hemiacetal and alcohol | 15 | ester and amine |
-| 4 | acetal and water | 16 | amide and water |
+| 4 | acetal and $\ce{H2O}$ | 16 | amide and $\ce{H2O}$ |
 | 5 | aldehyde and primary amine | 17 | ketone and its enol |
 | 6 | ketone and secondary amine | 18 | ketone, base and haloalkane |
-| 7 | imine and water | 19 | two aldehydes |
-| 8 | hydride and ketone | 20 | aldol without its water |
+| 7 | imine and $\ce{H2O}$ | 19 | two aldehydes |
+| 8 | hydride and ketone | 20 | aldol that loses $\ce{H2O}$ |
 | 9 | carbon-metal and aldehyde | 21 | two esters and a base |
 | 10 | carbon-metal and ester | 22 | the joining step of fat |
 | 11 | ylide and aldehyde | 23 | thiol and enone |
