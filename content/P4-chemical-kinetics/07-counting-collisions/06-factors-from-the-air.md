@@ -33,7 +33,7 @@ All $A$ are in $\mathrm{cm^3}$ per molecule and second.
 1. **All meetings.** Compute $m_\mathrm{r}$, $\bar v_\mathrm{r}$ at 298 K and $\sigma\bar v_\mathrm{r}$ for each pair, with $\sigma = 0.35\ \mathrm{nm}^2$ for all. Take care with the units: 0.35 nm² are $3.5 \times 10^{-15}\ \mathrm{cm}^2$, and the speed must be in cm/s.
 2. **The factor.** Compute $P = A/(\sqrt{\mathrm{e}}\,\sigma\bar v_\mathrm{r})$.
 3. **Its uncertainty.** $A$ is not measured. It comes from $k$ at 298 K and from the slope, $\ln A = \ln k + B/T$. So the uncertainty of $\ln A$ is
-$$ u_{\ln A} = \sqrt{(2.303\,\Delta\log k)^2 + (\Delta B/298\ \mathrm{K})^2}. $$ {#eq:hit-air-uncertainty}
+$$ u_{\ln A} = \sqrt{(\qty{2.303}{}\,\Delta\log k)^2 + (\Delta B/298\ \mathrm{K})^2}. $$ {#eq:hit-air-uncertainty}
 Compute $\mathrm{e}^{u}$, the factor by which $A$ can be too large or too small.
 4. **Change the choice.** Double the cross section. Which of your sentences stay true?
 

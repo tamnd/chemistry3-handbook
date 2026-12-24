@@ -2,7 +2,7 @@
 # countries in 2024 (data/I1/industry-2024), the other two are the marks of the chapter. The still picture is make-your-own-list in figs/I1/i1-14-critical.py.
 inputs:
   - key: few
-    label: {en: "Weight of: few countries dig it", vi: "Trọng số: ít nước khai thác"}
+    label: {en: "Weight of: few countries dig it", vi: "Trọng số: ít nước đào nó"}
     min: 0
     max: 3
     step: 1
@@ -24,10 +24,10 @@ readout:
     label: {en: "Highest mark", vi: "Điểm cao nhất"}
     digits: 1
   - key: sulfur
-    label: {en: "Place of sulfur", vi: "Thứ hạng của sulfur"}
+    label: {en: "Place of sulfur", vi: "Thứ hạng của lưu huỳnh"}
     digits: 0
   - key: aluminium
-    label: {en: "Place of aluminium", vi: "Thứ hạng của aluminium"}
+    label: {en: "Place of aluminium", vi: "Thứ hạng của nhôm"}
     digits: 0
 say:
   gallium:
@@ -35,16 +35,16 @@ say:
     vi: "Với các trọng số này, gallium đứng đầu."
   sulfur:
     en: "Sulfur stands first with these weights. By concentration it was the last one."
-    vi: "Với các trọng số này, sulfur đứng đầu. Xét riêng độ tập trung thì nó đứng cuối."
+    vi: "Với các trọng số này, lưu huỳnh đứng đầu. Nếu chỉ tính độ tập trung thì nó đứng cuối."
   iodine:
     en: "Iodine stands first with these weights."
     vi: "Với các trọng số này, iodine đứng đầu."
   tie:
     en: "Several elements share the first place. One measure is not enough to put them in order."
-    vi: "Nhiều nguyên tố cùng đứng đầu. Một thước đo không đủ để xếp thứ tự."
+    vi: "Nhiều nguyên tố cùng đứng đầu. Một phép đo không đủ để xếp thứ tự."
   none:
     en: "Nothing counts, so there is no order. A list needs somebody who chooses."
-    vi: "Không thước đo nào được tính nên không có thứ tự. Danh sách cần một người lựa chọn."
+    vi: "Không phép đo nào được tính, nên không có thứ tự. Một danh sách cần có người chọn."
 # From a second program (Python). By hand for 1, 1, 1: gallium (9.688 + 10 + 6.667)/3 = 8.785.
 checks:
   - in: {few: 1, along: 1, hard: 1}

@@ -176,7 +176,7 @@
 - id: critical-element
   term:
     en: critical element
-    vi: nguyên tố thiết yếu có rủi ro nguồn cung
+    vi: nguyên tố trọng yếu
   forms:
     en: [critical elements]
   home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
