@@ -36,7 +36,7 @@ The voltage lies somewhere between the two marks. Where, depends on how easily e
 ::: definition def:wal-permeability (Permeability) {lean="none: a definition"}
 An ion or a molecule crosses a wall with no voltage on it. Its net flux goes with the difference of the two concentrations:
 $$ J_\mathrm{B} = P_\mathrm{B}\,(c_\mathrm{B}^\mathrm{in} - c_\mathrm{B}^\mathrm{out}). $$ {#eq:wal-permeability}
-The factor $P_\mathrm{B}$ is the [[membrane-permeability|permeability]] of the wall for B, in m/s.
+The factor $P_\mathrm{B}$ is the [[membrane-permeability>|permeability]] of the wall for B, in m/s.
 :::
 
 A permeability belongs to the ion *and* to the wall. It counts how many doors are open and how well the ion fits. If a cell opens more doors for sodium, $P_{\ce{Na}}$ grows, and the sodium itself has not changed.

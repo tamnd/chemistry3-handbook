@@ -135,6 +135,10 @@ Potassium counts most in the first wall: 18.5 mV, 26.73 times ln 2. Sodium count
 (d) Almost nothing. The direct part of the pump goes away in some milliseconds, and that is a few millivolts. The slow part is the store, a million times slower than the wall. So the voltage follows each change of the doors at once, and the concentrations look on.
 :::
 
+::: hint exr:wal-flux-in-a-field
+The equation has the form "slope = number times $c$, minus a number". Look for a constant $c$ that solves it, and add an exponential. The two ends give two equations for the two unknown numbers, $A$ and $J$.
+:::
+
 ::: solution exr:wal-flux-in-a-field
 (a) $\frac{\mathrm{d}c}{\mathrm{d}x} = \frac{u}{d}c - \frac{J}{D}$. The solution is $c(x) = A\,\mathrm{e}^{ux/d} + \frac{Jd}{Du}$, with one free number $A$. Put it in to check.
 
@@ -146,12 +150,20 @@ $$ J = \frac{D\beta}{d}\,u\,\frac{c^\mathrm{in}\mathrm{e}^{u} - c^\mathrm{out}}{
 (d) For $u \to 0$ the factor $u/(1-\mathrm{e}^{-u})$ goes to 1, and $J = P(c^\mathrm{in} - c^\mathrm{out})$: only the difference of the concentrations works. For large $u$ the exponential goes to zero, and $J = Puc^\mathrm{in}$. The field pushes so strongly outward that nothing comes in from outside. The flux goes with the field and with the ions inside, as in the water of Chapter 1.
 :::
 
+::: hint exr:wal-donnan-with-calcium
+Use the same $y$ for both ions, but calcium feels the voltage with two charges. In (b) begin with $y = 0.9$ and $y = 0.4$, and make the difference of the two sides smaller step by step.
+:::
+
 ::: solution exr:wal-donnan-with-calcium
 (a) $\ce{Ca^2+}$ has two charges, so $c_{\ce{Ca}}^\mathrm{in} = c\,\mathrm{e}^{-2u} = c\,y^{-2}$. Outside there is $2c$ of chloride, so $c_{\ce{Cl}}^\mathrm{in} = 2c\,y$. Neutral means $2c_{\ce{Ca}}^\mathrm{in} - c_{\ce{Cl}}^\mathrm{in} = c_\mathrm{X}$, and that is $2c\,(y^{-2} - y) = c_\mathrm{X}$.
 
 (b) For $c = 0.10$: $y = 0.858$, so $\Delta\varphi = 25.69\times\ln0.858 = \qty{-3.9}{mV}$, with 0.136 mol/L of $\ce{Ca^2+}$ and 0.172 of $\ce{Cl-}$ in the gel. Check: $2\times0.136 - 0.172 = 0.100$. For $c = 0.010$: $y = 0.429$, $\Delta\varphi = \qty{-21.7}{mV}$, with 0.0543 and 0.0086 mol/L.
 
 (c) With 0.20 and 0.020 mol/L of potassium chloride @eq:wal-donnan gives −6.4 and −42.3 mV. Calcium makes about half of that. It feels the voltage with both of its charges, so half of the voltage crowds it as much. And one calcium ion is a partner for two fixed charges.
+:::
+
+::: hint exr:wal-goldman-to-nernst
+Take $c_{\ce{K}}^\mathrm{out}/c_{\ce{K}}^\mathrm{in}$ out of the fraction. For a small $x$ use $\ln(1+x) \approx x$.
 :::
 
 ::: solution exr:wal-goldman-to-nernst
@@ -162,6 +174,10 @@ $$ J = \frac{D\beta}{d}\,u\,\frac{c^\mathrm{in}\mathrm{e}^{u} - c^\mathrm{out}}{
 (c) Up to about $p = 0.001$. The factor 36 makes the condition much harder than "small against 1".
 
 (d) From @eq:wal-batteries with $E_{\ce{K}} = -86.0$ and $E_{\ce{Na}} = +66.6$ mV: $g_{\ce{Na}}/g_{\ce{K}} = (-77.8 + 86.0)/(66.6 + 77.8) = 0.057$. A conductance counts the doors *and* the ions that are there to go through them. There is much sodium outside and little potassium, so sodium gets a larger weight than its ease by itself would give.
+:::
+
+::: hint exr:wal-energy-of-leaks
+10 W are 10 J in each second. For (d) add two parts for each ion: the work against the concentrations and the work against the voltage. Three $\ce{Na+}$ go out and two $\ce{K+}$ go in.
 :::
 
 ::: solution exr:wal-energy-of-leaks

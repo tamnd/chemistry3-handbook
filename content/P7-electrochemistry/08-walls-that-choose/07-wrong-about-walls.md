@@ -27,7 +27,7 @@ A test: stop the pump in your thoughts. If the pump made the voltage itself, it 
 ## The empty cell {#sec:wal-empty-cell}
 
 ::: misconception mis:wal-no-plus-inside (Sodium comes in because the cell has no plus charges)
-*"The inside is negative, so it lacks plus ions, and sodium wants to fill the gap."* The inside has as many plus as minus charges, except for one in some tens of thousands. Two things pull sodium in, and neither is a wish. There are more sodium ions outside, so more of them reach a door from there. And the field in the wall pushes a plus charge inward.
+*"The inside is negative, so it lacks plus ions, and sodium wants to fill the gap."* The inside has as many plus as minus charges, except for one in some tens of thousands (@sec:wal-size). Two things pull sodium in, and neither is a wish. There are more sodium ions outside, so more of them reach a door from there. And the field in the wall pushes a plus charge inward.
 :::
 
 At the top of a signal the inside is positive, and sodium still comes in, although the field now pushes it out. Potassium stops only at −90 mV. A sentence about a "gap" cannot explain this. The two pushes can.
@@ -35,7 +35,7 @@ At the top of a signal the inside is positive, and sodium still comes in, althou
 ## The gel without a wall {#sec:wal-needs-no-wall}
 
 ::: misconception mis:wal-needs-a-wall (No membrane, no membrane potential)
-*"A gel has no skin, so there cannot be a voltage between the gel and the water."* What is needed is an ion that cannot cross, and not a wall. In a gel the threads hold it (@def:wal-donnan-equilibrium). The step of the potential sits at the edge, where the fixed charges end.
+*"A gel has no skin, so there cannot be a voltage between the gel and the water."* What is needed is an ion that cannot cross, and not a wall. In a gel the threads hold it (@def:wal-donnan-equilibrium). The step of the potential sits at the edge, where the fixed charges end (@sec:wal-equal-products).
 :::
 
 ## Two smaller traps
