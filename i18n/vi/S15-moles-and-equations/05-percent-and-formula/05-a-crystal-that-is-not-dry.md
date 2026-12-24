@@ -37,7 +37,7 @@ Lần nào cũng có một người lớn ở bên cạnh bạn, dù bạn bao n
 **Trên bàn.** @fig:pct-lab-soda-crystals cho thấy các thứ ấy.
 
 - Không quá 10 g soda giặt dạng *tinh thể trong suốt*, lấy từ một gói có nhãn. Bột trắng thì đã mất nước rồi, và khi ấy bài này không làm được.
-- Một cái đĩa cũ, phẳng, mà cái cân chịu được, một cái nhãn, một cái thìa cũ, một cây bút chì và trang sách này.
+- Một cái đĩa phẳng, loại cũ, mà cái cân chịu được, một cái nhãn, một cái thìa cũ, một cây bút chì và trang sách này.
 - Cân bỏ túi có độ chia 0,01 g.
 
 ::: figure fig:pct-lab-soda-crystals {fig=s15-05-lab-soda-crystals width=1}

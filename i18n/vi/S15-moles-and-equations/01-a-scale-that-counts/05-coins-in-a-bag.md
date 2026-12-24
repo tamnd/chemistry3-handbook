@@ -29,13 +29,13 @@ Bạn cần một người giúp, một cái cân bỏ túi có độ chia 0,01 
 - **Cái túi.** Hãy lấy túi giấy, không lấy túi nhựa, vì trẻ nhỏ có thể trùm túi nhựa lên đầu.
 - **Mặc và đeo:** không cần gì đặc biệt. Không cần kính bảo hộ, vì không có gì bắn ra hay bay lên. Làm xong thì rửa tay, vì đồng xu đã qua tay nhiều người.
 - **Vứt bỏ:** đậu cho vào thùng rác, còn túi thì cho vào chỗ giấy bỏ đi. Đồng xu trở về ví.
-- **Nếu có chuyện không ổn:** khi có người không thở được, bị mắc vật gì trong cổ họng, hoặc có thể đã nuốt pin, hãy gọi ngay số cấp cứu của nước bạn. Đừng gây nôn cho người đó. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số cấp cứu vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** khi có người không thở được, bị mắc vật gì trong cổ họng, hoặc có thể đã nuốt pin, hãy gọi ngay số cấp cứu ở nơi bạn sống. Đừng gây nôn cho người đó. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số cấp cứu vào đây trước khi bắt đầu: ______
 
 :::
 
 **Trên bàn.** @fig:gra-lab-coins-setup vẽ những thứ này.
 
-- Hai mươi đồng xu cùng một loại, không nhiều hơn. Nếu nước bạn không dùng đồng xu, hãy chỉ làm phần thứ hai.
+- Hai mươi đồng xu cùng một loại, không nhiều hơn. Nếu nơi bạn sống không dùng đồng xu, hãy chỉ làm phần thứ hai.
 - Một túi giấy.
 - Nhiều nhất 100 hạt đậu khô, tất cả từ một gói. Cả chỗ ấy có chưa đến 100 g.
 - Cái cân bỏ túi, một cây bút chì và trang này.
