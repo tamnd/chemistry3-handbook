@@ -32,10 +32,10 @@ readout:
 say:
   cis:
     en: "Br is upright. Two hydrogen atoms stand opposite to it, one on each side, and E2 is fast."
-    vi: "Br ở vị trí đứng. Có hai nguyên tử H đối diện nó, mỗi bên một nguyên tử, và E2 nhanh."
+    vi: "Br đứng thẳng. Có hai nguyên tử H đối diện nó, mỗi bên một nguyên tử, và E2 nhanh."
   trans:
     en: "Br is flat. No hydrogen atom stands opposite to it, and the ring cannot flip."
-    vi: "Br ở vị trí hướng ra. Không có nguyên tử H nào đối diện nó, và vòng không lật được."
+    vi: "Br hướng ra. Không có nguyên tử H nào đối diện nó, và vòng không đảo được."
 # A second program in Python built the same chair and took the four angles with atan2: 180, 60, 180, -60 for cis and 60, -60, -60, 60 for trans.
 checks:
   - in: {form: 1, turn: 0, tilt: 0}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.42pt" height="212.47pt" viewBox="0 0 373.42 212.47">
 <!-- figure a1-09-silver-step from figs/A1/a1-09-silver-step.py, function moments; fig:grv-silver-step -->
-<metadata id="m3-figure">{"name": "a1-09-silver-step", "source": "figs/A1/a1-09-silver-step.py", "function": "moments", "labels": ["fig:grv-silver-step"], "sha256": "a535acf5a3876cc3907ac0c9bd9d0e7b05c98e052b538c6189df8096cf00c079", "kind": "particles", "alt": "Four glasses. At 0 mL: 20 chloride ions in the water, no solid. At 12.5 mL: 10 chloride ions in the water, 10 pairs in the solid. At 25.0 mL: 20 pairs in the solid, no free ion drawn. At 30.0 mL: the solid is the same, and 4 silver ions swim. Under the glasses: solid 0, 179, 358, 358 milligrams, and pCl 1.30, 1.70, 4.87, 7.54."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-silver-step", "source": "figs/A1/a1-09-silver-step.py", "function": "moments", "labels": ["fig:grv-silver-step"], "sha256": "b337cfca7f583fa1e25184b9e5902d12047d7afb9cb0839556cf2aefd42eb546", "kind": "particles", "alt": "Four glasses. At 0 mL: 20 chloride ions in the water, no solid. At 12.5 mL: 10 chloride ions in the water, 10 pairs in the solid. At 25.0 mL: 20 pairs in the solid, no free ion drawn. At 30.0 mL: the solid is the same, and 4 silver ions swim. Under the glasses: solid 0, 179, 358, 358 milligrams, and pCl 1.30, 1.70, 4.87, 7.54."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

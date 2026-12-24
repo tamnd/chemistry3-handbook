@@ -1,0 +1,7 @@
+"part of the rotation that is left": "phần góc quay còn lại"
+"acts for each molecule": "số lượt cho mỗi phân tử"
+"no act turns: 1": "không lượt nào lật: 1"
+"half and half: $\\mathrm{e}^{-x}$": "một nửa số lượt lật: $\\mathrm{e}^{-x}$"
+"each act turns: $\\mathrm{e}^{-2x}$": "lượt nào cũng lật: $\\mathrm{e}^{-2x}$"
+"points: angles of 1935": "các điểm: góc đo năm 1935"
+"A graph of the part of the rotation that is left against the acts for each molecule, from 0 to 1.4. The upper line stays at 1: no act turns. The middle curve falls to 0.25: half and half. The lowest curve falls to 0.06: each act turns. Nine measured points lie on the lowest curve.": "Đồ thị của phần góc quay còn lại theo số lượt cho mỗi phân tử, từ 0 đến 1,4. Đường trên cùng giữ nguyên ở 1: không lượt nào lật. Đường giữa giảm xuống 0,25: một nửa số lượt lật. Đường thấp nhất giảm xuống 0,06: lượt nào cũng lật. Chín điểm đo nằm trên đường thấp nhất."

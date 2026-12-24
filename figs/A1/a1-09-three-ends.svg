@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure a1-09-three-ends from figs/A1/a1-09-three-ends.py, function ends; fig:grv-three-ends -->
-<metadata id="m3-figure">{"name": "a1-09-three-ends", "source": "figs/A1/a1-09-three-ends.py", "function": "ends", "labels": ["fig:grv-three-ends"], "sha256": "7a6d64148731da270e936db8821198ccf692f9ec24a95f32fff67484196a1f2d", "kind": "drawing", "alt": "Three pairs of glasses, before the end and after it. With chromate the liquid is yellow over a white solid, and then red-brown shows in it. With a dye the liquid is yellow-green over a white solid, and then the solid is pink. With a silver wire nothing changes to the eye, but the meter goes from low to high."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-three-ends", "source": "figs/A1/a1-09-three-ends.py", "function": "ends", "labels": ["fig:grv-three-ends"], "sha256": "ed744d4197783cdf022b6c12eaf946b5bfde8cadc1f33773c5245be420363f44", "kind": "drawing", "alt": "Three pairs of glasses, before the end and after it. With chromate the liquid is yellow over a white solid, and then red-brown shows in it. With a dye the liquid is yellow-green over a white solid, and then the solid is pink. With a silver wire nothing changes to the eye, but the meter goes from low to high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

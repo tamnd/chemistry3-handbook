@@ -51,7 +51,7 @@ It sounds like bookkeeping. It is more than that. It says that nature makes the 
 A laboratory takes 250.0 mL of a mineral water and brings all of its sulfate into barium sulfate. The dry solid weighs 0.2453 g. How much sulfate is in a litre?
 
 One unit of $\ce{BaSO4}$ holds one sulfate ion. With $M(\ce{SO4}) = 96.06$ g/mol and $M(\ce{BaSO4}) = 233.38$ g/mol the factor is
-$$ F = \frac{96.06}{233.38} = 0.4116 . $$
+$$ F = \frac{\qty{96.06}{}}{\qty{233.38}{}} = \qty{0.4116}{} . $$
 So the solid holds $0.4116 \times \qty{245.3}{mg} = \qty{101.0}{mg}$ of sulfate. This came from a quarter of a litre, and one litre holds
 $$ \frac{\qty{101.0}{mg}}{\qty{0.2500}{L}} = \qty{404}{mg/L} . $$
 *Look back.* A little less than half of the solid is sulfate, because the barium atom is heavy. That fits.

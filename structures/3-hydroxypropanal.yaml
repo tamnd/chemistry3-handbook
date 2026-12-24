@@ -1,0 +1,13 @@
+id: 3-hydroxypropanal
+name: 3-hydroxypropanal
+formula: C3H6O2
+charge: 0
+smiles: "OCCC=O"
+layout:
+  by: hand
+  xy:
+    - [0, 0]
+    - [0.866, 0.5]
+    - [1.732, 0]
+    - [2.598, 0.5]
+    - [3.464, 0]

@@ -19,34 +19,34 @@ readout:
     unit: ""
     digits: 0
   - key: last
-    label: {en: "Particles from the burette", vi: "Số hạt từ buret"}
+    label: {en: "Particles from the burette", vi: "Số hạt từ burette"}
     unit: ""
     digits: 0
 say:
   ask:
     en: "One particle stands at the left. How many particles from the burette will stand for it? Say a number before you go on."
-    vi: "Bên trái có một hạt. Bao nhiêu hạt từ buret sẽ ứng với hạt này? Hãy nói một con số trước khi đi tiếp."
+    vi: "Một hạt đứng ở bên trái. Bao nhiêu hạt từ burette sẽ ứng với nó? Hãy nói một con số trước khi bạn đi tiếp."
   first:
     en: "Now you see its electrons. An empty ring is a place for one, and a full dot is one that it can give."
-    vi: "Bây giờ ta thấy các electron của nó. Vòng rỗng là chỗ cho một electron, chấm đầy là electron mà nó có thể cho."
+    vi: "Bây giờ bạn thấy các electron của nó. Vòng tròn trống là chỗ cho một electron, và chấm đầy là một electron mà nó có thể nhường."
   middle:
     en: "The middlemen take as many as they give. So they change nothing in the count."
-    vi: "Các chất trung gian nhận bao nhiêu thì cho bấy nhiêu. Vì vậy chúng không làm thay đổi số đếm."
+    vi: "Những người trung gian lấy bao nhiêu thì nhường bấy nhiêu. Vì vậy họ không làm số đếm thay đổi."
   nobody:
     en: "Nobody stands in the middle here. The vitamin meets the iodine directly."
-    vi: "Ở đây không có chất trung gian. Vitamin gặp iodine trực tiếp."
+    vi: "Ở đây không ai đứng ở giữa. Vitamin gặp thẳng iodine."
   oxygen:
     en: "Four places need four thiosulfates. The factor is 4."
     vi: "Bốn chỗ trống cần bốn thiosulfate. Hệ số là 4."
   dichromate:
     en: "Six places need six thiosulfates. The factor is 6, and not the 2 of the last equation."
-    vi: "Sáu chỗ trống cần sáu thiosulfate. Hệ số là 6, không phải số 2 của phương trình cuối."
+    vi: "Sáu chỗ trống cần sáu thiosulfate. Hệ số là 6, chứ không phải số 2 của phương trình cuối cùng."
   permanganate:
     en: "Five places need five thiosulfates. The factor is 5."
     vi: "Năm chỗ trống cần năm thiosulfate. Hệ số là 5."
   vitamin:
     en: "One iodine takes both electrons. The factor is 1."
-    vi: "Một iodine nhận cả hai electron. Hệ số là 1."
+    vi: "Một iodine lấy cả hai electron. Hệ số là 1."
 # By hand: 4/1 = 4, 6/1 = 6, 5/1 = 5, and 2/2 = 1.
 checks:
   - in: {which: 1, stage: 0}

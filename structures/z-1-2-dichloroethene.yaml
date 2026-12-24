@@ -10,3 +10,12 @@ layout:
     - [-0.217, 0.625]
     - [0.65, 0.125]
     - [0.65, -0.875]
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Landolt-Börnstein, Group II, volume 21, 1992'
+  xyz:
+    - [0, 1.6244, -0.4525]
+    - [0, 0.6587, 0.9674]
+    - [0, -0.6587, 0.9674]
+    - [0, -1.6244, -0.4525]
+    - [0, 1.261, 1.8886]
+    - [0, -1.261, 1.8886]

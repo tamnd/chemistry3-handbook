@@ -203,7 +203,7 @@
   term:
     en: crystal field splitting
     vi: sự tách mức trong trường tinh thể
-  home: I2/04-the-crystal-field
+  home: I2/04-the-crystal-field/03-the-middle-does-not-move
   prerequisites: [coordination-complex, orbital]
 - id: spectrochemical-series
   term:
