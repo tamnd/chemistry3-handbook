@@ -15,7 +15,7 @@ def repair(c):
     for t in (0, 120, 240):
         p = np.array((0.9377 * math.cos(math.radians(t)), 0.9377 * math.sin(math.radians(t)), -0.3816))
         for way in np.eye(3):
-            more += dart(c, v, p + 0.27 * way, p + 0.78 * way, DARK, 1.6, lift=0.3)
+            more += dart(c, v, p + 0.27 * way, p + 0.78 * way, DARK, 1.6, lift=3)
     ammonia3(c, v, more)
     square(c, (5.0, 0.5), (10.6, 5.1), color=DARK, fill=PAPER, width=1.1)
     three(c, 6.4, 4.1, (9, 1, 1), cell=(1.1, 0.7), size="large")
