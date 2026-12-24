@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.59pt" height="133.27pt" viewBox="0 0 373.59 133.27">
 <!-- figure f6-10-check-machine from figs/F6/f6-10-check-machine.py, function door; fig:dye-check-machine -->
-<metadata id="m3-figure">{"name": "f6-10-check-machine", "source": "figs/F6/f6-10-check-machine.py", "function": "door", "labels": ["fig:dye-check-machine"], "sha256": "65baadaa119725bebc3c127726c40caf61cacd180f589797b55a1f102efe6c6e", "kind": "story", "alt": "On the left a door with the word research laboratory. On the right five things with letters: a, a sack, a ton of blue powder; b, a sheet, these forty do not hold; c, a sheet with a seal, a patent; d, a glass, a test of a delivery; e, two sacks with an arrow, the same blue for half the price."}</metadata>
+<metadata id="m3-figure">{"name": "f6-10-check-machine", "source": "figs/F6/f6-10-check-machine.py", "function": "door", "labels": ["fig:dye-check-machine"], "sha256": "e333584184c31e16a7b72146ad8fcd4d2368901fe6aca06400a9f4ccc2da37a5", "kind": "story", "alt": "On the left a door with the word research laboratory. On the right five things with letters: a, a sack, a ton of blue powder; b, a sheet, these forty do not hold; c, a sheet with a seal, a patent; d, a glass, a test of a delivery; e, two sacks with an arrow, the same blue for half the price."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -356,24 +356,19 @@
 <use xlink:href="#glyph-1-2" x="341.667" y="19.918"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="313.558" y="101.817"/>
-<use xlink:href="#glyph-0-5" x="316.376" y="101.817"/>
-<use xlink:href="#glyph-0-1" x="321.174" y="101.817"/>
+<use xlink:href="#glyph-0-2" x="320.474" y="101.817"/>
+<use xlink:href="#glyph-0-3" x="323.952" y="101.817"/>
+<use xlink:href="#glyph-0-21" x="328.027" y="101.817"/>
+<use xlink:href="#glyph-0-1" x="335.072" y="101.817"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="327.389" y="101.817"/>
-<use xlink:href="#glyph-0-3" x="330.867" y="101.817"/>
-<use xlink:href="#glyph-0-21" x="334.943" y="101.817"/>
-<use xlink:href="#glyph-0-1" x="341.987" y="101.817"/>
+<use xlink:href="#glyph-0-7" x="341.287" y="101.817"/>
+<use xlink:href="#glyph-0-6" x="345.684" y="101.817"/>
+<use xlink:href="#glyph-0-13" x="348.038" y="101.817"/>
+<use xlink:href="#glyph-0-1" x="352.773" y="101.817"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="348.203" y="101.817"/>
-<use xlink:href="#glyph-0-6" x="352.599" y="101.817"/>
-<use xlink:href="#glyph-0-13" x="354.953" y="101.817"/>
-<use xlink:href="#glyph-0-1" x="359.689" y="101.817"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="363.595" y="101.817"/>
+<use xlink:href="#glyph-0-22" x="356.679" y="101.817"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="315.444" y="112.896"/>

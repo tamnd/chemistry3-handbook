@@ -3,7 +3,7 @@
 from _f6_10 import FULL, GREY, INK, SLIP, SOURCE, TODAY, bold, box, figure, page, rect, say, tint
 
 LEFT = (100, 80, 30, 10, 4, 2)                          # what is left before the first question and after each of the five
-ASK = (["Is it new, and", "do we know it?"], ["Does it stain", "a fibre?"], ["Does it hold in", "washing and light?"], ["Can the works", "make it, always", "the same?"], ["Will a dyer", "buy it?"])
+ASK = (["Is it new, and", "do we know it?"], ["Does it stain", "a fibre?"], ["Does it hold in", "washing and light?"], ["Can the works", "make it at", "a price?"], ["Will a dyer", "buy it?"])
 
 
 @figure("f6-10-laboratory-as-a-machine", size=(FULL, 3.1), aspect="auto", kind="story",

@@ -2,7 +2,7 @@
 
 from _f6_10 import BLUE, FULL, GREY, INK, SOFT, WOOD, bold, box, figure, page, rect, sack, say, tint
 
-THINGS = (("a", ["a ton of", "blue powder"]), ("b", ["``these forty", "do not hold''"]), ("c", ["a patent"]), ("d", ["a test of", "a delivery"]), ("e", ["the same blue,", "half the price"]))
+THINGS = (("a", ["a ton of", "blue powder"]), ("b", ["``these forty", "do not hold''"]), ("c", ["a patent"]), ("d", ["a test of", "a delivery"]), ("e", ["same blue,", "half the price"]))
 
 
 def sheet(c, x, y, seal=False, tick=False):

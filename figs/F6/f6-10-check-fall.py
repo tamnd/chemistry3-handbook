@@ -16,6 +16,6 @@ def fall(c):
     c.path(pts, color="#9AA5B4", width=1.2)
     for y, p in zip(YEARS, pts, strict=True):
         c.circle(p, 0.09, n=24, color=SOURCE, fill=SOURCE, width=0.4)
-        say(c, p[0] + 0.05, p[1] + 0.28, f"{YEAR[y][0] / 1000:.0f}", color=SOURCE)
+        say(c, p[0] + 0.05, p[1] + (0.36 if y == 1895 else 0.28), f"{YEAR[y][0] / 1000:.0f}", color=SOURCE)
         say(c, p[0], 0.63, short(y), color=GREY)
     say(c, 7.3, 0.18, "season; land in thousand acres", color=GREY)

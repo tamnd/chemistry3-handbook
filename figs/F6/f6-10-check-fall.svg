@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="155.07pt" viewBox="0 0 377.9 155.07">
 <!-- figure f6-10-check-fall from figs/F6/f6-10-check-fall.py, function fall; fig:dye-check-fall -->
-<metadata id="m3-figure">{"name": "f6-10-check-fall", "source": "figs/F6/f6-10-check-fall.py", "function": "fall", "labels": ["fig:dye-check-fall"], "sha256": "de23c01acf7811e695d0c6c6af133c87f0d1873f9c2721c0a001bcf69aab4192", "kind": "graph", "alt": "A line with 14 dots, land in thousand acres by season: 1688, 1414, 1609, 1339, 1010, 1027, 990, 791, 646, 707, 477, 384, 421 and 394 in 1907-08."}</metadata>
+<metadata id="m3-figure">{"name": "f6-10-check-fall", "source": "figs/F6/f6-10-check-fall.py", "function": "fall", "labels": ["fig:dye-check-fall"], "sha256": "5e89de0683edf6ea630c7bd0679a6f6b05293be43671f7151af63870d82cfa5a", "kind": "graph", "alt": "A line with 14 dots, land in thousand acres by season: 1688, 1414, 1609, 1339, 1010, 1027, 990, 791, 646, 707, 477, 384, 421 and 394 in 1907-08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,10 +152,10 @@
 <use xlink:href="#glyph-0-8" x="56.864" y="135.55"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-3" x="67.89" y="33.293"/>
-<use xlink:href="#glyph-0-1" x="72.034" y="33.293"/>
-<use xlink:href="#glyph-0-3" x="76.179" y="33.293"/>
-<use xlink:href="#glyph-0-1" x="80.323" y="33.293"/>
+<use xlink:href="#glyph-0-3" x="67.89" y="31.18"/>
+<use xlink:href="#glyph-0-1" x="72.034" y="31.18"/>
+<use xlink:href="#glyph-0-3" x="76.179" y="31.18"/>
+<use xlink:href="#glyph-0-1" x="80.323" y="31.18"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-6" x="65.002" y="135.55"/>
