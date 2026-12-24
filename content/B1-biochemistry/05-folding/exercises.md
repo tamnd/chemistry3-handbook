@@ -137,8 +137,8 @@ A person has a fever, and the body is at 39 °C in place of 37 °C.
 A program foretells the structure of a protein with 260 residues. Its scores (invented) are: residues 1 to 110, above 90; residues 111 to 150, near 35; residues 151 to 260, above 85. In the picture the two good parts touch each other, and the middle part lies around them like a scarf.
 
 - *(a)* What do you take from the picture, and what not?
-- *(b)* Give two very different reasons for the low score of the middle part.
-- *(c)* The program is sure of each half. Does it follow that the two halves really touch as in the picture?
+- *(b)* Give two different reasons for the low score of the middle part.
+- *(c)* The program is sure of each half. Does it follow that the two halves touch in the protein as in the picture?
 - *(d)* What would you ask next, and which experiment could answer it? Use what you know from this chapter and from Chapter 4.
 :::
 

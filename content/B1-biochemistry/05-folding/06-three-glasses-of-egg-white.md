@@ -33,7 +33,7 @@ You need four clear glasses, four teaspoons, a cup, a pencil and paper. A teaspo
 5. Put one teaspoon of raw egg white into each of the first three glasses, with a new spoon for each glass. Stir slowly five times.
 6. Look through each glass at a page with print. Can you read it? Write down what you see after 5 minutes and after one hour (@fig:fld-lab-glasses).
 7. Now fill all four glasses halfway with water and stir. Wait for ten minutes. In which glass has the white gone away?
-8. Throw everything away, as the box says. Wash up. Glasses off at the very end.
+8. Throw everything away, as the box says. Wash up. Take the safety glasses off last.
 
 :::
 

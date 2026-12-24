@@ -22,11 +22,11 @@ And real chains? Many small proteins fold in some thousandths of a second, and t
 The time to try all shapes of a chain at $10^{13}$ tries in a second, for two and for three windows at each residue. The band at the bottom shows how fast real small proteins fold.
 :::
 
-When a sum is so wrong, an idea in it must be wrong. Which one? Levinthal did not believe that proteins do magic. He wanted to show that *a chain does not try all shapes* [@wikipedialevinthal2026].
+When a sum is so wrong, an idea in it must be wrong. Which one? Levinthal did not doubt that proteins fold. He wanted to show that *a chain does not try all shapes* [@wikipedialevinthal2026].
 
 ## Downhill {#sec:fld-funnel}
 
-Think of a lock with a hundred wheels, and each wheel has three letters. If only the whole word opens it, you must try $3^{100}$ words. Now change one thing: a wheel clicks when it stands right, and then you leave it alone. You need at most three tries for each wheel, and 300 tries for the lock. The number of words is the same as before. What has changed is that a *partly right* answer is already better than a wrong one.
+Think of a lock with a hundred wheels, and each wheel has three letters. If only the whole word opens it, you must try $3^{100}$ words. Now change one thing: a wheel clicks when it stands right, and then you do not touch it again. You need at most three tries for each wheel, and 300 tries for the lock. The number of words is the same as before. What has changed is that a *partly right* answer is already better than a wrong one.
 
 A chain has something like this click. A turn of a helix is made of neighbours, so it can form at once, in about a ten-millionth of a second [@wikipediafolding2026]. It is not firm, and it opens again. But when two such pieces touch with their oily faces, both last longer. Each right contact makes the next one easier. The click is soft, and a right wheel can slip back. Even so, the search is no longer blind.
 
@@ -67,7 +67,7 @@ Note what the barrel does *not* do. It holds no mould and no plan, and the same 
 And if nobody helps? At the end of @sec:pep-sheet a question was left open. A sheet has two edges that can still bond, and another strand can always come. If the strands of many opened chains lie down on each other, edge on edge, nothing ends the row. Long, thin fibres form, and they do not dissolve. They are called *amyloid*, and they are found in some diseases of the brain and of other organs [@wikipediafolding2026]. How these diseases begin is still being studied. For questions about them a doctor is the right person, and not a book on proteins.
 
 ::: check chk:not-all-shapes
-1. What is wrong in the sentence "The chain tries all shapes, but it does so very fast"?
+1. What is wrong in the sentence "The chain tries all shapes, but it does so in a flash"?
 2. In the funnel, what do the width, the depth and a pit at the side stand for?
 3. The toy chain has one shape with two contacts and 35 others. Why is the share of the best shape smaller at 100 °C?
 4. A barrel helps a protein to fold. Somebody says: "So the shape comes from the barrel." What do you answer?

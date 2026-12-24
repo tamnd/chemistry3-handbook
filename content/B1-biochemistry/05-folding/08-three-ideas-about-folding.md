@@ -15,7 +15,7 @@ There is a simple test for a sentence about denaturation. Ask: does the molecule
 ::: misconception mis:fld-solid (A folded protein stays folded for its whole life)
 In a book a protein is a firm body with a name. Once it has come out of the cell's machine and has folded, it stays like that until it is taken apart. Robic writes that many students come to this conclusion [@robic2010]. What does the balance of 42 kJ/mol say about it?
 
-It says that at each moment some molecules are open, one in 27 million for ribonuclease at 25 °C. No molecule is open for long, and none is safe. If the balance is −20 kJ/mol, one in 3200 is open at any time. And even a folded protein shakes and bends, and parts of it open for a moment while the rest stays (@fig:fld-solid). *Native state* is a name for a crowd of similar shapes (@def:fld-native-state).
+It says that at each moment some molecules are open, one in 27 million for ribonuclease at 25 °C. No molecule is open for long, and none is safe. If the balance is −20 kJ/mol, one in 3200 is open at any time (@sec:fld-share). And even a folded protein shakes and bends, and parts of it open for a moment while the rest stays (@fig:fld-solid). *Native state* is a name for a crowd of similar shapes (@def:fld-native-state).
 :::
 
 ::: figure fig:fld-solid {fig=b1-05-error-solid-thing width=1}
@@ -27,7 +27,7 @@ S-S bridges are the strongest bonds between distant parts of a chain. So they mu
 
 Two of them do. Ribonuclease that had closed in urea had four S-S bridges, as many as before, and it had the wrong shape. And each form with one bridge missing still found the right one (@lab:fld-ribonuclease). Many proteins have no bridge at all, and they fold as well.
 
-What gives the shape is a very long list of small things: oily area out of the water, atoms that fit side by side, and hydrogen bonds that all have a partner. Each one is weak. Only the native shape has nearly all of them at once.
+What gives the shape is a long list of small things: oily area out of the water, atoms that fit side by side, and hydrogen bonds that all have a partner. Each one is weak. Only the native shape has nearly all of them at once.
 :::
 
 The three ideas have one root. We think of a protein as a thing that somebody built. Think of it as a shape to which a moving chain returns.

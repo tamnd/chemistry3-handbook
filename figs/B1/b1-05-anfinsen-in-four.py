@@ -2,7 +2,7 @@
 
 import numpy as np
 from _b1 import STRUT, page
-from _b1_05 import BRIDGES, PALE, SULFUR, coil, ribonuclease, tube
+from _b1_05 import BRIDGES, PALE, SULFUR, coil, ribonuclease, tube, turned
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
@@ -14,7 +14,6 @@ assert sorted(CYS) == sorted(k for b in WRONG for k in b) and not set(WRONG) & s
 
 def state(c, ca, x, y, turn, tilt, pairs, width=2.2):
     """One chain with its sulfur atoms as yellow balls and its bridges as yellow bars."""
-    from _b1_05 import turned
     parts = []
 
     def on(k):

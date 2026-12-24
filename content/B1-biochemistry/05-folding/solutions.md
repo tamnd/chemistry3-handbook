@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:shapes-from-letters
-1. From about 100,000 measured structures and from the sequences of very many proteins.
+1. From about 100,000 measured structures and from the sequences of billions of proteins.
 2. Nothing about its shape. It may have no fixed shape at all, or the program may have failed.
 3. For example how firm it is, how it moves, how it folds, or how fast. The shape does not say either whether the program was right.
 :::

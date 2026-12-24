@@ -13,7 +13,7 @@ Warm the white. Everything in it shakes more, the chains too. The holds inside a
 Two words are needed here. They say nothing about a pan, because heat is only one way to do it.
 
 ::: definition def:fld-native-state (Native state) {lean="none: a definition"}
-The *native state* of a protein is the group of very similar folded shapes that its chain has under the conditions in which it works, for example in the cell.
+The *native state* of a protein is the group of closely similar folded shapes that its chain has under the conditions in which it works, for example in the cell.
 :::
 
 ::: definition def:fld-denaturation (Denaturation) {lean="none: a definition"}
