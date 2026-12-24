@@ -10,7 +10,7 @@ You have defended a substance that does not exist, and you have won for ten page
 - *The gain.* Tin 27.0 percent, lead 7.7 percent, iron 43.0 percent, if all has changed. The tin of Brun gained 18.4 percent, so about two thirds had changed.
 - *What must be weighed.* The closed vessel, before it is opened. If fire has weight, it must show itself there. It does not.
 - *Four ways to save a theory.* Fire has weight: closed by the closed glass. The calx is denser: closed by thinking. Phlogiston lifts like a cork: closed by a sum, 180 litres in a glass of tin. One goes out and one comes in: open in 1774.
-- *A crucial experiment* decides only between the theories on the table. In 1772 and in 1774 nearly the same glass spoke for two different sides.
+- *A test at the crossroads* decides only between the theories on the table. In 1772 and in 1774 nearly the same glass spoke for two different sides.
 - *Who changed, and when.* Guyton over some years, Kirwan in 1791, Priestley never. Elizabeth Fulhame, in 1794, found both sides wrong and put the water into the middle.
 
 ::: figure fig:phg-summary {fig=f6-04-summary-phlogiston width=1}

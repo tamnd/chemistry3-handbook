@@ -60,7 +60,7 @@ It worked. Some of the tin became calx behind glass. Then he opened the vessel, 
 
 Two ounces had gone in. He had closed the glass, and still there were twelve grains too much. So, says Boyle, this weight was gained "by the Operation of the Fire on the Metal". Fire has gone through the glass, and it has weight.
 
-Read the quotation once more. Do you see the slip? "I heard the outward *Fire* rush in": it is of course the outward *air*. The printer or the pen has put the wrong word, and it is a strange piece of luck, for this word is the whole mistake in small. Boyle heard it with his own ears. Air went *into* the glass. He gave a good reason for it, too: he himself had made the air in it thin. He asked no further. And he put the tin on the scales *after* the air had come in.
+Read the quotation once more. Do you see the slip? "I heard the outward *Fire* rush in": it must be the outward *air*. The printer or the pen has put the wrong word, and it is a strange piece of luck, for this word is the whole mistake in small. Boyle heard it with his own ears. Air went *into* the glass. He gave a good reason for it, too: he himself had made the air in it thin. He asked no further. And he put the tin on the scales *after* the air had come in.
 
 What should he have done? You can find it by yourself. He had weighed the tin before, and he weighed the tin after. He never weighed the closed glass with everything in it.
 
@@ -72,6 +72,7 @@ One closed glass, weighed at three moments. If fire comes in through the glass, 
 
 Saint Petersburg, 1756. Mikhail Lomonosov, the son of a man who fished and traded on the White Sea, is a professor of chemistry, and also a poet. He has read Boyle and does not believe him. He says that he repeated the experiment, and in the notes that are ascribed to him it sounds like this:
 
+<!-- chb:allow W002 the words of the source -->
 > Today I made an experiment in hermetic glass vessels in order to determine whether the mass of metals increases from the action of pure heat. The experiments ... demonstrated that the famous Robert Boyle was deluded, for without access of air from outside the mass of the burnt metal remains the same. [@wikipedialomonosov2026]
 
 We have these words only from an encyclopedia, in English, and not from a page of Lomonosov that we have seen. A historian of our time tells that the work went into a report to the Academy in 1756 and that it was never printed in his lifetime [@shiltsev2024, pages 21 and 22]. He also tells of doubts. With the air pump of those days, could anybody see such a small difference? No numbers have come down to us, so nobody can check it.
@@ -95,9 +96,9 @@ But Boyle stood in his way. A man as careful as Boyle had closed the glass, and 
 
 This is the best page of the chapter. Two theories, one experiment, and it is written down beforehand what each of them must see.
 
-In 1774 he had the numbers. The closed vessel weighed the same as before. When it was opened, the air whistled in, and vessel, tin and powder together were 9.87 grains heavier. The tin alone had gained 10.00 grains [@lavoisier1862, pages 117 and 118]. What had come in was what the tin had taken. The gain comes neither from the matter of fire, he writes, nor from anything outside the vessel. And at once he adds that these experiments still leave much to be desired [@lavoisier1862, page 119].
+In 1774 he had the numbers. The closed vessel weighed the same as before. When it was opened, the air whistled in, and vessel, tin and powder together were 9.87 grains heavier. The tin by itself had gained 10.00 grains [@lavoisier1862, pages 117 and 118]. What had come in was what the tin had taken. The gain comes neither from the matter of fire, he writes, nor from anything outside the vessel. And at once he adds that these experiments still leave much to be desired [@lavoisier1862, page 119].
 
-He was right to be careful. Look at the size of it. The glass with everything in it weighed nearly 12,000 grains, about 640 g, and he was looking for ten grains, about half a gram. That is less than one part in a thousand. And the tin did not use up all the air. Only between an eighth and a ninth part of it was missing, and then it stopped. Why does a metal leave eight parts of the air alone? In 1774 he did not know. It is the question of Chapter 5.
+He was right to be careful. Look at the size of it. The glass with everything in it weighed nearly 12,000 grains, about 640 g, and he was looking for ten grains, about half a gram. That is less than one part in a thousand. And the tin did not use up all the air. Only between an eighth and a ninth part of it was missing, and then it stopped. Why does a metal leave eight parts of the air where they are? In 1774 he did not know. It is the question of Chapter 5.
 
 ::: check chk:phg-lomonosov
 Three weighings are on offer. (a) The tin before, and the tin with its powder afterwards. (b) The closed vessel before the fire, and the closed vessel after the fire. (c) The closed vessel after the fire, and the same vessel after it was opened. Which one answers Boyle, and what does (c) tell you?

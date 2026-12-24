@@ -93,7 +93,7 @@ Read the quotation in @sec:phg-priestley-1796 once more, from "The phlogistic th
 :::
 
 ::: exercise exr:phg-tutenag (The metal without a name) {level=2 kind=data}
-Boyle got a metal from the East Indies that was called *Tutenag*. Two drachms of its filings, which are 120 grains, gained 28 1/4 grains in the open fire. A second time the gain was "the like", less by not quite one grain [@boyle1673, pages 19 and 20]. The calx was partly white and partly red.
+Boyle got a metal from the East Indies that was called *Tutenag*. Two drachms of its filings, which are 120 grains, gained 28 1/4 grains in the open fire. A second time the gain was "the like", smaller by less than one grain [@boyle1673, pages 19 and 20]. The calx was partly white and partly red.
 
 1. Compute the gain of the first try in percent, and the lowest gain that the second one can have had.
 2. The full gains are: lead 7.7 percent (yellow) and 10.3 percent (red), zinc 24.5 percent, tin 27.0 percent, iron 43.0 percent. Which metal can it not have been, and why is this so certain?
@@ -141,7 +141,7 @@ It is the year 1775, and you hold the theory of phlogiston. Lavoisier's closed g
 2. Draw three boxes with particles: the glass before the fire, after the fire and after it was opened. Take one sign for phlogiston.
 3. Write the weights as an equation: metal, phlogiston, calx, air. Why does the closed glass not change its weight in your theory?
 4. Why does air rush in? You may borrow from Priestley.
-5. The tin alone had gained 10.00 grains, and the opened glass 9.87. Is it a law or an accident in your theory that the two numbers are nearly equal? And what does the theory foretell for a calx that is heated without charcoal?
+5. The tin by itself had gained 10.00 grains, and the opened glass 9.87. Is it a law or an accident in your theory that the two numbers are nearly equal? And what does the theory foretell for a calx that is heated without charcoal?
 :::
 
 ::: exercise exr:phg-weakest (Which way is the weakest?) {level=3 kind=data}

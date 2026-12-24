@@ -28,13 +28,17 @@ On whether the chemists of his time gave up phlogiston quickly, the witness is L
 Two recent papers on this chapter's people are worth a visit. One prints the letter of Kirwan in English [@folk2024]. The other one asks what Fulhame wanted to say, and we read only its abstract [@fisher2024].
 :::
 
+::: note {for=history}
+The four answers in @fig:phg-left-to-explain have four sources. The gas from charcoal and iron: Cruickshank in 1800 [@wikipediacarbonmonoxide2026]. The oxygen that nobody could find in the acid of common salt: Davy, who in 1810 took the green gas for an element [@davychlorine1902, pages 21 to 40]. Heat as a substance: the falling weights of Joule [@joule1850]. The shine that all metals share: Paul Drude, who in 1900 let electrons move freely through a metal [@wikipediadrude2026]. The year is in each case that of a paper on the matter, and not the day on which everybody agreed.
+:::
+
 ## Where it is used today
 
 A sample that hangs on a balance in a hot oven is an ordinary instrument now, and it still shows the two signs of this chapter: up, when a metal takes oxygen, and down, when something flies away. And whoever keeps old iron in a museum meets the question of Fulhame each day: iron needs water to rust, so the air around it is kept dry.
 
 ## Where it goes
 
-Chapter 5 opens with the gas that everybody needed here, and with three people who had it. The names of 1787 are in volume F4. What *does* go out of the metal is told in volume S20. Why a candle burns at all, step by step, is in volume P11. And in Chapter 6 a teacher uses the gains of metals to give each element a weight.
+Chapter 5 opens with the gas that everybody needed here, and with three people who had it. The names of 1787 are in volume F4. What *does* go out of the metal is told in volume S20. Why a candle burns at all, step by step, is in volume P11. And in Chapter 6 a teacher gives each element a weight.
 
 ## Read on
 

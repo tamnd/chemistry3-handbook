@@ -86,7 +86,7 @@ For the solution of @exr:phg-magnesium. The full gain of five metals. The lighte
 
 ::: solution exr:phg-priestley-page
 1. Nobody can say how much phlogiston weighs.
-2. Only in part. The gas that joined with the tin had been weighed: 10.00 grains in the tin, 9.87 grains at the opening. But Lavoisier himself said that the gas is made of the oxygen principle *and* the matter of heat, and that the principle never comes alone. So Priestley could say that nobody had weighed the principle by itself. If heat weighs nothing, the two weights are the same, and this is what the closed glass says.
+2. Only in part. The gas that joined with the tin had been weighed: 10.00 grains in the tin, 9.87 grains at the opening. But Lavoisier himself said that the gas is made of the oxygen principle *and* the matter of heat, and that the principle never comes by itself. So Priestley could say that nobody had weighed the principle by itself. If heat weighs nothing, the two weights are the same, and this is what the closed glass says.
 3. With light and heat. Lavoisier had put both of them into his own table of elements in 1789.
 4. It is no argument for phlogiston. It only takes away an argument *against* it: "not weighed" is not the same as "not there". For this it is good.
 5. "Neither do any of us pretend", "we do not doubt". *Us* means both camps.
@@ -162,7 +162,7 @@ Ask in each field: could a follower of this way have written the fact down *befo
 
 2. The second way. It has no answer to anything, because it does not speak about weight at all.
 3. The fourth way. It lives because it has *two* unknown numbers, what goes out and what comes in. With two free numbers one can fit each gain. It was wise to keep it in 1774, and it was wise to ask it for one of the two numbers.
-4. Fact D. In 1774 Lavoisier could not say why the tin leaves most of the air alone. Nor could he say why each metal takes a different share (C). He only knew that it does.
+4. Fact D. In 1774 Lavoisier could not say why the tin leaves most of the air where it is. Nor could he say why each metal takes a different share (C). He only knew that it does.
 5. No. It is the best that lies on the table. Somebody can always put a new one there. You may have other words in some of the fields. What counts is that you can say why.
 :::
 

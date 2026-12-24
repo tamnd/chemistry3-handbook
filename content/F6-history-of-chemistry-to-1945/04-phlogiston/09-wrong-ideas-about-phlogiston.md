@@ -5,7 +5,7 @@ title: Wrong Ideas about Phlogiston
 For the first and the third idea we looked for studies and found none that we could use. So they are ideas that we *expect*, and we have met both in schoolbooks. For the second one there are numbers.
 
 ::: misconception mis:phg-silly-idea (Phlogiston was a silly idea)
-"People believed in a magic stuff that nobody had ever seen, until one of them used his eyes." Is this what happened?
+"People believed in a stuff out of a fairy tale that nobody had ever seen, until one of them used his eyes." Is this what happened?
 
 They used their eyes, and they saw eight facts that belonged together (@sec:phg-metals-burn). Nobody before them had seen that a burning log, a rusting nail and a breathing mouse are one thing. And the nail does give something away: the first language only had the wrong thing in mind (@sec:phg-two-languages). The idea was false, and it was not silly.
 

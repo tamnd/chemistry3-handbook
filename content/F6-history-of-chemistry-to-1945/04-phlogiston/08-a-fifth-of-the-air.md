@@ -65,14 +65,14 @@ How the water may rise in a jar of 12 cm. The points are invented. The dashed li
 
 Two things are worth a second look. The water *stops*, and it stops with much grey wool left. In a glass of 0.3 litres there is oxygen for only about 0.2 g of iron. So what ran out was not the metal. And the water stops near a *fifth* and not near the whole. Four fifths of the air want nothing to do with iron.
 
-**Now be honest.** You have seen that there is less gas in the jar than before. Has the wool taken something, then? Give the speaker of the lecture the floor. She would say: "Of course it is less. The iron gave its phlogiston to the air. Air that is full of phlogiston takes less room. Mr Priestley has measured it. Over charcoal the air shrinks by about a fifth, and over lead by a quarter." He had. In 1772 he printed this very thing as his reason *for* phlogiston in the metals [@priestley1772, pages 225 and 228].
+**Now be honest.** You have seen that there is less gas in the jar than before. Has the wool taken something, then? Give the speaker of the lecture the floor. She would say: "Yes, it is less. The iron gave its phlogiston to the air. Air that is full of phlogiston takes less room. Mr Priestley has measured it. Over charcoal the air shrinks by about a fifth, and over lead by a quarter." He had. In 1772 he printed exactly this as his reason *for* phlogiston in the metals [@priestley1772, pages 225 and 228].
 
 So the jar does not decide. It shows a fifth, and both can live with it. Write two lines on your sheet:
 
 - What I say about the water: ______
 - What a follower of phlogiston says about it: ______
 
-Which measurement would part the two? You know it from @sec:phg-lomonosov: the wool on a balance. But the gain in this jar is less than a tenth of a gram, and the wool is wet. No kitchen scale will show it. This is why the question needed 140 years and a very good balance.
+Which measurement would part the two? You know it from @sec:phg-lomonosov: the wool on a balance. But the gain in this jar is less than a tenth of a gram, and the wool is wet. No kitchen scale will show it. This is why the question needed 140 years and a good balance.
 
 ## It did not work?
 

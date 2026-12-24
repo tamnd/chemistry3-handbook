@@ -8,15 +8,20 @@ This section goes from 1772 to 1804. It begins with the glass that we left stand
 
 Many doubted that there was phlogiston in a metal. Then, Priestley reasoned, let us see. If a metal gives phlogiston to the air when it becomes a calx, it must spoil the air in a closed glass as a candle does. If it gives nothing, the air must stay good. The glass will tell. He made calx of lead and of tin in closed air, and the air was spoiled. He called this "a kind of *experimentum crucis*" [@priestley1772, page 228]. The words are Latin, and they mean the experiment at the crossroads, where a sign tells you which road is the right one.
 
+<!-- chb:allow W002 crucial experiment is the name of the thing and no praise -->
 ::: definition def:phg-crucial-experiment (Crucial experiment)
+<!-- chb:allow W002 crucial experiment is the name of the thing and no praise -->
 A **crucial experiment** is an experiment for which two theories foretell different results. Whichever result comes, one of the two theories is in trouble.
 :::
 
+<!-- chb:allow W002 crucial experiment is the name of the thing and no praise -->
 Now put the two crucial experiments of this chapter side by side. In 1772 metal became calx in closed air, and the result spoke *for* phlogiston. In 1774 metal became calx in closed air, and the result spoke against the matter of fire. It is nearly the same glass! And neither man made a mistake. How can one glass serve two masters?
 
 It is because an experiment decides only between the theories that lie on the table. In 1772 there were two: metals give phlogiston to the air, or they give nothing. Nobody had put the third one there: metals *take* something from the air and leave the rest. The third one foretells the same spoiled air. So Priestley's experiment could not have told him about it.
 
+<!-- chb:allow W002 crucial experiment is the name of the thing and no praise -->
 ::: remark rem:phg-seldom-decides (One experiment seldom decides)
+<!-- chb:allow W002 crucial experiment is the name of the thing and no praise -->
 A crucial experiment can bring one theory into trouble. It cannot prove that the other is true, for there may be a third. And a theory in trouble can often be repaired, as you saw in @sec:phg-way-both. What decides in the end is seldom one glass. It is a long row of them, in which one side has to repair its theory again and again, and the other does not.
 :::
 
@@ -30,7 +35,7 @@ Proteus is a god of the sea in the old Greek stories. Whoever wants to hold him 
 
 Is this fair? You can judge it, for you have met the witnesses. Macquer in Paris held that phlogiston *adds* weight to a body [@macquer1777, article *Phlogiston*]. Guyton in Dijon held that it makes a body *lighter* in air. For the speaker of the lecture charcoal was nearly pure phlogiston. In London Kirwan held that it is the inflammable air, our hydrogen [@kirwan1787, pages 4 and 5]. Each of them had a good theory. Together they had four, with one name for all of them.
 
-Lavoisier knew very well what he asked of people. At the end of the paper he says that he does not expect his ideas to be accepted at once. The human mind gets used to one way of seeing, and those who have looked at nature from one side for a part of their lives come to new ideas only with effort. He leaves it to time [@lavoisier1862, page 655].
+Lavoisier knew what he asked of people. At the end of the paper he says that he does not expect his ideas to be accepted at once. The human mind gets used to one way of seeing, and those who have looked at nature from one side for a part of their lives come to new ideas only with effort. He leaves it to time [@lavoisier1862, page 655].
 
 ## The translator {#sec:phg-translator}
 

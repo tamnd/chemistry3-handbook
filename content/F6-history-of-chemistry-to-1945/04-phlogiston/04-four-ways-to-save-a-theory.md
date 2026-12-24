@@ -32,7 +32,7 @@ It is not even true for tin. The calx takes up more room than the metal that it 
 
 *Phlogiston makes a body lighter, as a cork makes a swimmer lighter.* This is the way of Guyton, and it is the best of the first three. He has a picture for it that you should enjoy [@guyton1772].
 
-Two lead cubes hang on each side of a balance. Each of them weighs 573 grains. Now he puts a strip of cork of 6 grains between the two cubes on the left. In air the left side goes down, of course: he has added something. Then both sides are let down into water. And the left side goes *up*. He must add 28 grains until the balance is at rest again. He has added cork, and the whole has become lighter. When the cork is taken out again, it becomes heavier.
+Two lead cubes hang on each side of a balance. Each of them weighs 573 grains. Now he puts a strip of cork of 6 grains between the two cubes on the left. In air the left side goes down, for he has added something. Then both sides are let down into water. And the left side goes *up*. He must add 28 grains until the balance is at rest again. He has added cork, and the whole has become lighter. When the cork is taken out again, it becomes heavier.
 
 ::: figure fig:phg-cork {fig=f6-04-cork-and-lead width=1}
 The balance of Guyton, on the left in air and on the right in water. In both pictures the cork is on the left side. Only the water has been added.

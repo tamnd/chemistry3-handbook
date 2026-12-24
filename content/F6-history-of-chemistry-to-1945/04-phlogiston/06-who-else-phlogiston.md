@@ -14,7 +14,7 @@ Go back to @fig:phg-two-camps and count the names. Then look at this list. Most 
 
 *Jean Pierre Chardenon, at Dijon.* As the encyclopedia page on Guyton tells, he had worked on the gain of metals before Guyton did, he had thought that phlogiston makes a body lighter in air, and he died in 1769 [@encyclopediaguyton2026]. The cork belongs to Guyton. The sea of air was there before him.
 
-*Mikhail Lomonosov, 1711 to 1765, in Saint Petersburg.* He asked the right question of the closed glass and told his Academy, and the world did not hear of it (@sec:phg-lomonosov). For a long time he was left out of the story in the west of Europe. In other books he was made the man who did everything before Lavoisier. Both are easy to write. It is harder to say what the few pages show that we really have.
+*Mikhail Lomonosov, 1711 to 1765, in Saint Petersburg.* He asked the right question of the closed glass and told his Academy, and the world did not hear of it (@sec:phg-lomonosov). For a long time he was left out of the story in the west of Europe. In other books he was made the man who did everything before Lavoisier. Both are easy to write. It is harder to say what the few pages show that we have in our hands.
 
 *Marie-Anne Paulze Lavoisier, 1758 to 1836, in Paris.* The book of 1788 does not have her name on the title page. And who wrote the three notes under the text? For her second translation of Kirwan the handwritten pages have been kept, and there the notes are in the hand of her husband. For the first one no such pages have been found. A historian who has looked into it calls the true author a mystery, and adds that the learned men of Europe believed her able to have written them [@encyclopediapaulze2026]. We leave it there.
 
