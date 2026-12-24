@@ -1,5 +1,5 @@
 ---
-title: A ring of four
+title: Four squares in a ring
 ---
 
 Begin with four squares of paper. Each is dark on one side and light on the other. Lay them in a ring, so that each square has two neighbours. That is small enough to count everything.

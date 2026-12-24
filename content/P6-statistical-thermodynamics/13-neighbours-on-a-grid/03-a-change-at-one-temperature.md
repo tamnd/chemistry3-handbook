@@ -25,10 +25,10 @@ Read @fig:nei-size-sharp on both sides. At 2.0 all grids from 4 on a side upward
 A number that is zero on one side of a change and not zero on the other side is called an **order parameter**. Here it is the mean mark of a sheet without end. It says two things at once: if there is agreement, and how much.
 
 ::: figure fig:nei-heat {fig=p6-13-heat-at-the-change width=1}
-The heat capacity for each square, for sheets with 4, 8, 16 and 32 squares on a side. The highest points are 0.82, 1.18, 1.54 and 1.90 $k$.
+The heat capacity for each square, for sheets with 4, 8, 16 and 32 squares on a side. The highest points are 0.82, 1.19, 1.55 and 1.90 $k$.
 :::
 
-The heat tells the same story. Near 2.3 a little more warmth breaks many pairs, and the heat capacity has a peak. Each time the side is doubled, the peak grows by the same 0.36. So in a sheet without end it has no upper limit, but it grows slowly. A sharp corner needs endlessly many squares. In a drop of water there are $10^{21}$ molecules, and for each instrument this is enough.
+The heat tells the same story. Near 2.3 a little more warmth breaks many pairs, and the heat capacity has a peak. Each time the side is doubled, the peak grows by nearly the same step, between 0.35 and 0.38. So in a sheet without end it has no upper limit, but it grows slowly. A sharp corner needs endlessly many squares. In a drop of water there are $10^{21}$ molecules, and for each instrument this is enough.
 
 ## Nobody gives an order {#sec:nei-nobody}
 

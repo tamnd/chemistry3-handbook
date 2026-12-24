@@ -16,7 +16,7 @@ You need two sheets of paper, a pencil, a ruler, scissors with round ends, and o
 - **Scissors cut fingers too.** Cut at a table, sitting, and keep the other hand behind the blades. A child cuts only beside an adult. Put the scissors away before the first throw.
 - **The floor:** throw from a hand's width above the table. Pick up the die and each square that falls down at once, so that nobody steps on it.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
-- **Count at the end:** one die and 16 squares. The die goes back into its box, and the paper goes to the waste paper.
+- **Count at the end:** one die and 16 squares. The die goes back into its box. The paper goes into the waste bin or to the waste paper.
 - **Help:** call the emergency number at once when somebody has swallowed something, chokes or cannot breathe, or bleeds and it does not stop. Write the number here before you begin: ____________.
 
 :::

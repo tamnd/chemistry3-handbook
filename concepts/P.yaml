@@ -1610,7 +1610,7 @@
   term:
     en: Ising model
     vi: mô hình Ising
-  home: P6/13-neighbours-on-a-grid/01-a-ring-of-four
+  home: P6/13-neighbours-on-a-grid/01-four-squares-in-a-ring
   prerequisites: [boltzmann-factor, partition-function]
 - id: lattice-gas
   term:

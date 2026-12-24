@@ -11,8 +11,8 @@ title: Solutions
 :::
 
 ::: answer chk:nei-which-step
-1. P has four neighbours that agree, and its turn costs 8. Q has three, so 4. R has two, so 0. S has four again, two of them over the joined edges, so 8.
-2. For P, Q and S. Q needs one six, and P and S need two. R turns without a die.
+1. P is light among four dark neighbours. None agrees, so its turn gives energy away: $-8$. Q has three that agree, so 4. R has two, so 0. S has four, one of them over the joined edge, so 8.
+2. For Q and S. Q needs one six, and S needs two. P and R turn without a die.
 :::
 
 ::: answer chk:nei-row-or-sheet
@@ -22,7 +22,7 @@ title: Solutions
 
 ::: answer chk:nei-bonus-or-price
 1. The steepest curve is the ring with the pull, $b = 9$. The middle one has $b = 1$. The one with two steps has the push, $b = 1/9$.
-2. Two places are full, and they lie across the ring. So no full place has a full neighbour. Three quarters of the rings have two full places there. To put in the next molecule the gas must pay for two pushes, and that needs a much higher pressure.
+2. Two places are full, and they lie across the ring. So no full place has a full neighbour. Nearly three quarters of the rings have two full places there. To put in the next molecule the gas must pay for two pushes, and that needs a much higher pressure.
 :::
 
 ::: answer chk:nei-which-power
