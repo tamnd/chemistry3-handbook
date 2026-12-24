@@ -1672,7 +1672,7 @@
     vi: phép đối xứng
   forms:
     en: [symmetry operations]
-  home: F7/01-the-moves-that-change-nothing
+  home: F7/01-the-moves-that-change-nothing/01-nobody-can-tell
   prerequisites: []
 - id: symmetry-element
   term:
@@ -1680,7 +1680,7 @@
     vi: yếu tố đối xứng
   forms:
     en: [symmetry elements]
-  home: F7/01-the-moves-that-change-nothing
+  home: F7/01-the-moves-that-change-nothing/02-turns
   prerequisites: [symmetry-operation]
 - id: inversion-centre
   term:
@@ -1688,7 +1688,7 @@
     vi: tâm đối xứng
   forms:
     en: [inversion centres]
-  home: F7/01-the-moves-that-change-nothing
+  home: F7/01-the-moves-that-change-nothing/04-through-the-middle
   prerequisites: [symmetry-element]
 - id: improper-rotation
   term:
@@ -1696,7 +1696,7 @@
     vi: phép quay phản xạ
   forms:
     en: [improper rotations]
-  home: F7/01-the-moves-that-change-nothing
+  home: F7/01-the-moves-that-change-nothing/05-turn-and-mirror-in-one
   prerequisites: [symmetry-element]
 - id: point-group
   term:
