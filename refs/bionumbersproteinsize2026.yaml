@@ -1,0 +1,11 @@
+key: bionumbersproteinsize2026
+type: web
+title: "Cell Biology by the Numbers: How big is the \"average\" protein?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/how-big-is-the-average-protein/
+accessed: 2026-12-24
+open: true
+note: "Most proteins are 3 to 6 nm wide."
+uses:
+  B1/01: "The width of a protein."

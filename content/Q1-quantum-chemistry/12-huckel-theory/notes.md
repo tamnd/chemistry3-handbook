@@ -19,4 +19,4 @@ Cyclobutadiene falls into a rectangle, and there are two rectangles: the long si
 - Chapter 13 puts the push between the electrons in. You will see how $\alpha$ then depends on where the electrons are.
 - O1 has the heats and the reactions of chains with two double bonds (@def:cjg-conjugation).
 - The page on graphene has the same model for an endless sheet of carbon, where the levels lie so close that they make bands [@wikipediagraphene2026].
-- @atkins2016 is a second voice on orbitals that belong to a whole molecule.
+- The book of Atkins, Jones and Laverman [@atkins2016] is a second voice on orbitals that belong to a whole molecule.

@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: gone
-    label: {en: "Layers that are taken away", vi: "Số lớp được bỏ đi"}
+    label: {en: "Layers that are taken away", vi: "Số lớp được lấy bớt"}
     min: 0
     max: 2
     step: 1
@@ -30,13 +30,13 @@ readout:
 say:
   hidden:
     en: "The guest is inside, and no wash water reaches it. Take layers away to find it."
-    vi: "Ion lạ nằm bên trong, và nước rửa không chạm tới nó. Hãy bỏ bớt các lớp để tìm nó."
+    vi: "Người khách ở bên trong, và nước rửa không đến được chỗ nó. Hãy lấy bớt từng lớp để tìm nó."
   open:
     en: "There it is, violet, on a place for chloride. It has the same charge and is a little larger."
-    vi: "Nó đây, màu tím, ở một chỗ của chloride. Nó có cùng điện tích và lớn hơn một chút."
+    vi: "Nó đây, màu tím, ở một chỗ dành cho chloride. Nó có cùng điện tích và lớn hơn một chút."
   behind:
     en: "The crystal is open now, but the open side is turned away. Turn it back."
-    vi: "Tinh thể đã được mở, nhưng mặt mở quay ra xa. Hãy xoay nó lại."
+    vi: "Bây giờ tinh thể đã mở, nhưng mặt mở quay đi chỗ khác. Hãy xoay nó lại."
 checks:
   - in: {gone: 0, turn: 30, tilt: 20}
     out: {cl: 62, ag: 62, say: hidden}

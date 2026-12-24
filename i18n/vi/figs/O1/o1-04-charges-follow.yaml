@@ -1,0 +1,8 @@
+"gives: up by 1": "cho: tăng 1"
+"gets: down by 1": "nhận: giảm 1"
+"Cl: $-1$ to 0": "Cl: từ $-1$ lên 0"
+"C: $+1$ to 0": "C: từ $+1$ xuống 0"
+"C: 0 to $+1$": "C: từ 0 lên $+1$"
+"Cl: 0 to $-1$": "Cl: từ 0 xuống $-1$"
+"O: 0 to $+1$": "O: từ 0 lên $+1$"
+"Three steps with one arrow each, and a table. Chloride and a carbon atom with a plus sign: chlorine goes from minus 1 to 0, carbon from plus 1 to 0. A bond from carbon to chlorine breaks: carbon goes from 0 to plus 1, chlorine from 0 to minus 1. A lone pair of oxygen becomes a second line: oxygen goes from 0 to plus 1, carbon from plus 1 to 0.": "Ba giai đoạn, mỗi giai đoạn một mũi tên, và một bảng. Chloride và một nguyên tử carbon có dấu cộng: chlorine đi từ trừ 1 lên 0, carbon từ cộng 1 xuống 0. Một liên kết giữa carbon và chlorine đứt: carbon đi từ 0 lên cộng 1, chlorine từ 0 xuống trừ 1. Một cặp electron riêng của oxygen thành vạch thứ hai: oxygen đi từ 0 lên cộng 1, carbon từ cộng 1 xuống 0."

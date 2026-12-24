@@ -45,9 +45,9 @@ That these readings are the slopes of @def:pot-partial-molar takes one page of c
 The system is the mixture of 500 mL of water and 500 mL of alcohol at 20 °C, 27.71 mol and 8.57 mol. The border is closed. Whose room is smaller now?
 
 The mole fraction of alcohol is $8.57/36.28 = 0.236$. Take two rows of the table near this point, 40 and 48 percent. The one has $x_\mathrm{B} = 0.2068$ and $V_\mathrm{m} = \qty{25.467}{cm^3/mol}$, the other 0.2652 and 27.723. The slope between them is
-$$ \frac{27.723 - 25.467}{0.2652 - 0.2068} = \qty{38.6}{cm^3/mol}. $$
+$$ \frac{\qty{27.723}{} - \qty{25.467}{}}{\qty{0.2652}{} - \qty{0.2068}{}} = \qty{38.6}{cm^3/mol}. $$
 Halfway, at 0.2360, the chord has the height 26.595. With @eq:pot-tangent
-$$ V_\mathrm{B} = 26.595 + 0.764 \times 38.6 = \qty{56.1}{cm^3/mol}, \qquad V_\mathrm{A} = 26.595 - 0.236 \times 38.6 = \qty{17.5}{cm^3/mol}. $$
+$$ V_\mathrm{B} = \qty{26.595}{} + \qty{0.764}{} \times \qty{38.6}{} = \qty{56.1}{cm^3/mol}, \qquad V_\mathrm{A} = \qty{26.595}{} - \qty{0.236}{} \times \qty{38.6}{} = \qty{17.5}{cm^3/mol}. $$
 The pure liquids have 58.36 and 18.05 cm³/mol. So each mole of alcohol takes 2.3 cm³ less room than it did, and each mole of water about 0.6 cm³ less. Multiply by the amounts. The alcohol lost $8.57 \times 2.28 = \qty{19}{mL}$ and the water lost $27.71 \times 0.57 = \qty{16}{mL}$.
 
 *Second way.* The sum of the rooms must be the volume that the density gives. The amounts times the rooms are $8.567 \times 56.10 + 27.706 \times 17.47 = \qty{964.7}{mL}$, and the density of the mixture gives $893.8/0.92652 = \qty{964.7}{mL}$.
@@ -67,9 +67,9 @@ The two partial molar volumes in mixtures of alcohol and water at 20 °C, found 
 How much room does a mole of alcohol take in water that has next to no alcohol in it, and how much where the hollow is lowest? The system is a large pool of mixture at 20 °C, and one mole of alcohol crosses its border.
 
 *Nearly pure water.* The rows for 0 and 2 percent have $x_\mathrm{B} = 0$ and 0.00792, with $V_\mathrm{m} = 18.047$ and $\qty{18.337}{cm^3/mol}$. The slope is $0.290/0.00792 = \qty{36.7}{cm^3/mol}$, and the chord halfway has 18.192:
-$$ V_\mathrm{B} = 18.192 + 0.996 \times 36.7 = \qty{54.7}{cm^3/mol}. $$
+$$ V_\mathrm{B} = \qty{18.192}{} + \qty{0.996}{} \times \qty{36.7}{} = \qty{54.7}{cm^3/mol}. $$
 *In the hollow.* The rows for 10 and 20 percent have 0.0416 and 0.0891, with 19.537 and $\qty{21.177}{cm^3/mol}$. The slope is $\qty{34.6}{cm^3/mol}$, halfway the height is 20.357 and $x_\mathrm{B}$ is 0.065:
-$$ V_\mathrm{B} = 20.357 + 0.935 \times 34.6 = \qty{52.7}{cm^3/mol}. $$
+$$ V_\mathrm{B} = \qty{20.357}{} + \qty{0.935}{} \times \qty{34.6}{} = \qty{52.7}{cm^3/mol}. $$
 Pure alcohol takes 58.4 cm³. So a mole of alcohol in such a mixture has nearly 6 cm³ less than at home. At the same place the water has $20.357 - 0.065 \times 34.6 = \qty{18.1}{cm^3/mol}$, a little *more* than at home.
 :::
 
@@ -89,7 +89,7 @@ What one mole of a salt adds to the volume of a large amount of water at 25 °C,
 
 Look once more at @fig:pot-two-partial-volumes. Where the alcohol goes down, the water goes up. Where the alcohol hardly moves, the water falls fast. Is this chance? The next lines say no, and they hold for each quantity that is a plain sum.
 
-::: derivation der:pot-gibbs-duhem (The law of Gibbs and Duhem) {lean="none: two forms of one small change, compared term by term"}
+::: derivation der:pot-gibbs-duhem (The law of Gibbs and Duhem)
 The plain sum is $G = \sum_\mathrm{B} n_\mathrm{B}\mu_\mathrm{B}$. Change the state a little, in any way. Both factors can change, so by the product rule
 $$ \mathrm{d}G = \sum_\mathrm{B}\mu_\mathrm{B}\,\mathrm{d}n_\mathrm{B} + \sum_\mathrm{B}n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B}. $$
 The same small change is @eq:pot-dg:
@@ -101,10 +101,14 @@ $$ n_\mathrm{A}\,\mathrm{d}\mu_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{
 For the volume the steps are the same with $V_\mathrm{B}$ in the place of $\mu_\mathrm{B}$. At constant $T$ and $p$, $\mathrm{d}V = \sum V_\mathrm{B}\,\mathrm{d}n_\mathrm{B}$, and so $n_\mathrm{A}\,\mathrm{d}V_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}V_\mathrm{B} = 0$.
 :::
 
+::: lean der:pot-gibbs-duhem
+**A computer checked this.** Lean checked @eq:pot-gibbs-duhem for any number of substances. Temperature, pressure and all amounts may change at the same time. It used the plain sum and @eq:pot-dg, and nothing else about the substances.
+:::
+
 In words: at constant temperature and pressure the prices in a mixture cannot all move as they please. If one goes up, another must go down, and the substance that there is less of has to move further. Each $\mathrm{d}\mu$ is weighted with the amount.
 
 Try it on the volumes. From 40 to 50 percent by weight, $V_\mathrm{B}$ rises from 55.68 to 56.53 and $V_\mathrm{A}$ falls from 17.59 to 17.32 cm³/mol. The mean mole fractions are 0.756 for water and 0.244 for alcohol:
-$$ 0.756 \times (-0.27) + 0.244 \times 0.85 = -0.204 + 0.207 = 0.003. $$
+$$ \qty{0.756}{} \times (\qty{-0.27}{}) + \qty{0.244}{} \times \qty{0.85}{} = -\qty{0.204}{} + \qty{0.207}{} = \qty{0.003}{}. $$
 That is zero within the last digit. @fig:pot-one-up-one-down has this sum for the whole table.
 
 ::: figure fig:pot-one-up-one-down {fig=p3-07-one-up-one-down width=1}

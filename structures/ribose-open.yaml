@@ -1,0 +1,18 @@
+id: ribose-open
+name: D-ribose, the open chain
+formula: C5H10O5
+charge: 0
+smiles: "C([C@H]([C@H]([C@H](C=O)O)O)O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.4]
+    - [-0.866, 0.1]
+    - [0, -0.4]
+    - [0.866, 0.1]
+    - [1.732, -0.4]
+    - [2.598, 0.1]
+    - [0.866, 1.1]
+    - [0, -1.4]
+    - [-0.866, 1.1]
+    - [-2.598, 0.1]

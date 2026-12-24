@@ -1,0 +1,12 @@
+key: seiyama2006
+type: article
+authors: ["Akitoshi Seiyama"]
+title: "Virtual cooperativity in myoglobin oxygen saturation curve in skeletal muscle in vivo"
+journal: "Dynamic Medicine"
+volume: "5"
+year: 2006
+pages: "3"
+doi: 10.1186/1476-5918-5-3
+note: "Open. Read in part: the half pressure of myoglobin, 2.3 mmHg, and its curve with one seat."
+uses:
+  B1/06: "The half pressure of myoglobin."

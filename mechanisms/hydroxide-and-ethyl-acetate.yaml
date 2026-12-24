@@ -1,0 +1,27 @@
+# An ester with base, three steps, and the last one goes one way only. The pair of hydroxide comes in at the carbon atom of C=O
+# (move A), a pair of the oxygen comes back and ethoxide leaves (move L), and then the acid gives its proton to ethoxide.
+# Evidence: Columbia University, a set of problems on acyl substitution with heavy oxygen in ethyl propanoate (refs/columbiaacyl2026.yaml),
+# read; the numbers of the atoms go through all states.
+id: hydroxide-and-ethyl-acetate
+name: the hydroxide ion and ethyl acetate
+states:
+  - smiles: "[H:1][O-:2].[CH3:3][C:4](=[O:5])[O:6][CH2:7][CH3:8]"
+    xy: {1: [-2.75, 1.1], 2: [-1.95, 0.75], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [0.866, -0.5], 7: [1.732, 0], 8: [2.598, -0.5]}
+    arrows:
+      - {from: 2, to: 2-4}
+      - {from: 4-5, to: 5}
+    then: "<=>"
+  - smiles: "[H:1][O:2][C:4]([CH3:3])([O-:5])[O:6][CH2:7][CH3:8]"
+    xy: {1: [-1.5, 0.866], 2: [-1, 0], 3: [0, -1], 4: [0, 0], 5: [0, 1], 6: [1, 0], 7: [1.5, 0.866], 8: [2.5, 0.866]}
+    arrows:
+      - {from: 5, to: 4-5}
+      - {from: 4-6, to: 6}
+    then: "<=>"
+  - smiles: "[H:1][O:2][C:4]([CH3:3])=[O:5].[O-:6][CH2:7][CH3:8]"
+    xy: {1: [1.732, 0], 2: [0.866, -0.5], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [3.1, 0.1], 7: [4.0, 0.55], 8: [4.866, 0.05]}
+    arrows:
+      - {from: 6, to: 6-1}
+      - {from: 1-2, to: 2}
+    then: "->"
+  - smiles: "[O-:2][C:4]([CH3:3])=[O:5].[H:1][O:6][CH2:7][CH3:8]"
+    xy: {2: [0.866, -0.5], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 1: [2.0, -0.4], 6: [2.866, 0.1], 7: [3.73, -0.4], 8: [4.6, 0.1]}

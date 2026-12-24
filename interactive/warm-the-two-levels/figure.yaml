@@ -3,14 +3,14 @@
 # figs/F5/f5-10-warm-the-two-levels.py.
 inputs:
   - key: t
-    label: {en: "Temperature (kT in units of the gap)", vi: "Nhiệt độ (kT tính theo khoảng cách mức)"}
+    label: {en: "Temperature (kT in units of the gap)", vi: "Nhiệt độ (kT tính theo khoảng cách)"}
     min: 0.1
     max: 5
     step: 0.1
     start: 1
 readout:
   - key: q
-    label: {en: "Share on the upper level", vi: "Phần ở mức trên"}
+    label: {en: "Share on the upper level", vi: "Tỉ lệ của mức trên"}
     digits: 3
   - key: climb
     label: {en: "Chance that a move up is kept", vi: "Xác suất để một bước đi lên được giữ"}
@@ -27,7 +27,7 @@ say:
     vi: "Trong 100 lần thử đi lên, khoảng {tries} lần được giữ. Đi xuống thì luôn được giữ."
   hot:
     en: "Hot. The share comes near to one half, and it does not go beyond it, however hot it gets."
-    vi: "Nóng. Phần ở mức trên tiến gần đến một nửa, và không vượt qua, dù nóng đến đâu."
+    vi: "Nóng. Tỉ lệ của mức trên tiến gần đến một nửa, và không vượt qua, dù nóng đến đâu."
 # By hand: the chance to climb is e to the power -1/t, and the share is that chance divided by one plus that chance.
 checks:
   - in: {t: 0.1}

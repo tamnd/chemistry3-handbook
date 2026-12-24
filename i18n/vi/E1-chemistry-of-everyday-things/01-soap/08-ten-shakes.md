@@ -1,7 +1,7 @@
 ---
 title: Mười lần lắc
 source: content/E1-chemistry-of-everyday-things/01-soap/08-ten-shakes.md
-source_hash: 4cfe37fd
+source_hash: 028d3ea3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hình đồ cảnh báo là dấu chấm than. Nó dành cho soda giặt, chất
 
 :::
 
-**Những thứ cần có.** Ba chiếc lọ giống nhau bằng nhựa trong, có nắp vặn, mỗi lọ từ 200 mL trở lên. Trước đó chúng đựng đồ ăn hoặc đồ uống, và chúng sạch. Một cốc nhựa, một cái chậu cho nước ấm, một cái thìa, một cây bút và một chiếc đồng hồ. Hai ống tiêm không kim: một ống 1 hoặc 2 mL cho xà phòng, và một ống 10 hoặc 20 mL cho nước. Viết XÀ PHÒNG và NƯỚC lên hai ống. Soda giặt nguyên chất (sodium carbonate), không phải bột giặt. Nửa lít nước mềm: nước mưa sạch, hoặc nước đóng chai không có ga mà nhãn ghi dưới 5 mg/L calcium. Chọn bánh xà phòng mà nhãn bắt đầu bằng một chất sodium làm từ chất béo, như *sodium palmate* hay *sodium tallowate*. @fig:soa-shakes-frames vẽ các bước.
+**Những thứ cần có.** Ba chiếc lọ giống nhau bằng nhựa trong, có nắp vặn, mỗi lọ từ 200 mL trở lên. Trước đó chúng đựng đồ ăn hoặc đồ uống, và chúng sạch. Một cốc nhựa, một cái chậu cho nước ấm, một cái thìa, một cây bút và một chiếc đồng hồ. Hai ống tiêm không kim: một ống 1 hoặc 2 mL cho xà phòng, và một ống 10 hoặc 20 mL cho nước. Viết XÀ PHÒNG và NƯỚC lên hai ống. Soda giặt nguyên chất (sodium carbonate), không phải bột giặt. Nửa lít nước mềm: nước đóng chai không có ga mà nhãn ghi dưới 5 mg/L calcium. Chọn bánh xà phòng mà nhãn bắt đầu bằng một chất sodium làm từ chất béo, như *sodium palmate* hay *sodium tallowate*. @fig:soa-shakes-frames vẽ các bước.
 
 ::: figure fig:soa-shakes-frames {fig=e1-01-lab-shakes-frames width=1}
 Bài thực hành trong bốn khung. Khung 3 và khung 4 lặp đi lặp lại, cho đến khi bọt đứng được 30 giây.
@@ -104,7 +104,7 @@ Một phần ứng với độ cứng 16,3 mg/L, và 15,0 phần ứng với 245
 - **Xà phòng nguội đông lại như thạch.** Một số bánh là như vậy. Người lớn đặt cốc trở lại vào nước ấm, nhiều nhất 50 °C, và bạn khuấy cho đến khi xà phòng lỏng ra. Để nguội rồi mới đậy lọ, và dùng trước khi nó đông.
 - **Lần nào số đếm cũng quá cao.** Bạn có hoà các mảnh xà phòng vào nước máy không? Với nước ở thành phố của chúng tôi, calcium trong cốc lấy mất 0,31 g trong số 2,0 g trước khi đến chiếc lọ đầu tiên. Khi đó phần nào cũng yếu hơn, và số đếm cao hơn gần một phần năm.
 - **Lọ nào cũng có bọt sau hai phần.** Có thể nước nhà bạn mềm, hoặc bánh của bạn không phải xà phòng mà là loại dùng chất hoạt động bề mặt khác (@sec:soa-bar-liquid). Hãy đọc nhãn thì biết.
-- **Lọ S cần đến mười phần.** Nước mưa từ mái nhà có thể mang theo bụi và vôi. Hãy dùng nước đóng chai.
+- **Lọ S cần đến mười phần.** Hãy đọc lại nhãn chai nước. Với 5 mg/L calcium, lọ S chỉ cần thêm chưa đến một phần so với khi nước không có calcium. Magnesium cũng lấy mất xà phòng, vì vậy hãy tìm cả nó trên nhãn. Nếu cả hai đều thấp thì nước cứng còn sót trong lọ hoặc trong ống tiêm.
 - **Không lọ nào có bọt.** Trước đó có giấm hay chanh trong lọ nào không? Acid lấy mất điện tích ở đầu xà phòng. Hãy lấy lọ khác, loại chưa từng đựng giấm hay chanh.
 
 ## Thay đổi một điều

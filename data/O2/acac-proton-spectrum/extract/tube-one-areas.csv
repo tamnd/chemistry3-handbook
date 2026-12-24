@@ -1,0 +1,8 @@
+shift_ppm,from_ppm,to_ppm,which_h,form,h_atoms,area
+12.12,12.00,12.30,OH,enol,1,0.0657
+4.98,4.90,5.05,CH at C=C,enol,1,0.0644
+4.21,4.10,4.30,OCH2,both,2,2.0772
+3.46,3.40,3.52,CH2 between two C=O,keto,2,2.0000
+2.28,2.20,2.35,CH3 beside C=O,keto,3,2.7909
+1.96,1.90,2.00,CH3 at C=C,enol,3,0.2691
+1.29,1.20,1.40,CH3 of the ethyl group,both,3,3.4638

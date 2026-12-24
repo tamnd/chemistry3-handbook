@@ -53,7 +53,7 @@ NIST tested the dichromate of its bottle in two ways [@srm136f]. In one, a curre
 :::
 
 **Compare.** With six electrons the charge is
-$$ \frac{0.2500 \times 0.999954}{294.1846} \times 6 \times 96485.336 = \qty{491.9}{C}. $$
+$$ \frac{\qty{0.2500}{} \times \qty{0.999954}{}}{\qty{294.1846}{}} \times 6 \times \qty{96485.336}{} = \qty{491.9}{C}. $$
 With five the same charge would need 120.0 percent of dichromate in the bottle, and with three 200.0 percent. No bottle holds more than itself, so all numbers below six are out. With seven the salt would be 85.7 percent pure. That is possible in principle. But then a seventh of a salt that crystallises well and meets all tests of purity would have to be something else that takes no electrons at all.
 
 Now the second method. It has no ammeter and no clock. It weighs a different substance and counts with another one. Two ways that share only the law of the account agree so well that NIST puts an uncertainty of 0.0044 percent on their mean. This is what a good test of @law:rdx-electron-count looks like.
