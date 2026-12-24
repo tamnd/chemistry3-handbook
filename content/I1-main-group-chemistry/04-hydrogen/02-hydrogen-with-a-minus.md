@@ -23,7 +23,7 @@ Four steps lead up.
 4. The electron into hydrogen: −78.98 kJ/mol.
 
 The sum is 824.77 kJ/mol. The crystal lies 90.54 kJ/mol *below* the elements. So its lattice enthalpy (@eq:cyc-ladder) is
-$$ 824.77 + 90.54 = \qty{915.31}{kJ/mol}. $$
+$$ \qty{824.77}{} + \qty{90.54}{} = \qty{915.31}{kJ/mol}. $$
 Is this a reasonable size? Lithium fluoride has 1046.4 from the same table, and sodium chloride has 787.4. The hydride stands between them.
 :::
 
@@ -36,7 +36,7 @@ With larger metal ions the crystal pays less. The metal is cheaper too, and the 
 ## How large is it? {#sec:hyd-how-large}
 
 Now back to your prediction. In a crystal of $\ce{NaH}$ the ions sit in the pattern of rock salt. The edge of the cell is 488 pm, so two neighbours are 244 pm apart [@cod9008680]. In Chapter 2 the sodium ion had 98.7 pm. So the hydrogen has
-$$ 244 - 98.7 \approx \qty{145}{pm}. $$
+$$ 244 - \qty{98.7}{} \approx \qty{145}{pm}. $$
 
 The *hydrogen* is the larger one. It has a radius one and a half times that of sodium, and it is larger than a fluoride ion with 133 pm. @fig:hyd-size-of-h-minus puts the two crystals side by side. The hydrogen atom of the first section has become a wide, soft ball.
 
@@ -89,7 +89,7 @@ A hydride ion meets a water molecule. The ion brings the pair, the water brings 
 $$ \ce{H- + H2O -> H2 + OH-} $$
 
 The two hydrogens in the new molecule come from two sides, one as a minus and one as a plus. In the middle they share, and the energy goes down. For solid sodium hydride with liquid water the table gives
-$$ -425.61 - (-56.28) - (-285.83) = \qty{-83.50}{kJ/mol}, $$
+$$ \qty{-425.61}{} - (\qty{-56.28}{}) - (\qty{-285.83}{}) = \qty{-83.50}{kJ/mol}, $$
 if the hydroxide stays behind as a solid. A gas and heat at the same moment: that is the reason why these solids are dangerous. The gas is hydrogen, and it catches fire easily in air. The liquid that is left burns skin.
 
 So the industry ships such a solid in a closed, dry tin with warning signs, as in @fig:hyd-stored-dry. People at home and at school have nothing to do with it. And if a store of it ever burns, water is the wrong answer. It would feed the fire with more hydrogen. The fire service brings a dry powder made for burning metals.

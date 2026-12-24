@@ -1,0 +1,54 @@
+# F5, chapter 7. A bell of height 1 and width 4 with noise, and its mean over a point and its neighbours.
+# Height and width belong to the bell without noise. The still picture is figs/F5/f5-07-smooth.py.
+inputs:
+  - key: side
+    label: {en: "Neighbours on each side", vi: "Số điểm lân cận ở mỗi bên"}
+    min: 0
+    max: 20
+    step: 1
+    start: 5
+readout:
+  - key: points
+    label: {en: "Points in the mean", vi: "Số điểm lấy trung bình"}
+    unit: ""
+    digits: 0
+  - key: noise
+    label: {en: "Part of the noise that is left", vi: "Phần nhiễu còn lại"}
+    unit: ""
+    digits: 2
+  - key: height
+    label: {en: "Height of the peak", vi: "Chiều cao của đỉnh"}
+    unit: ""
+    digits: 2
+  - key: width
+    label: {en: "Width, compared with the true peak", vi: "Độ rộng, so với đỉnh thật"}
+    unit: ""
+    digits: 2
+say:
+  raw:
+    en: "Nothing is smoothed. All the noise is there."
+    vi: "Chưa làm trơn. Nhiễu còn nguyên."
+  good:
+    en: "Less noise, and the peak has lost less than a tenth of its height."
+    vi: "Ít nhiễu hơn, và đỉnh mất chưa tới một phần mười chiều cao."
+  lower:
+    en: "The noise goes down, but now the peak goes down with it."
+    vi: "Nhiễu giảm, nhưng bây giờ đỉnh cũng thấp xuống theo."
+  flat:
+    en: "Too much. The peak has lost more than half of its height, and it is wide."
+    vi: "Quá nhiều. Đỉnh mất hơn một nửa chiều cao và rộng ra."
+checks:
+  - in: {side: 0}
+    out: {points: 1, noise: 1.0, height: 1.0, width: 1.0, say: raw}
+  - in: {side: 1}
+    out: {points: 3, noise: 0.57735026919, height: 0.979488822984, width: 1.021115626397, say: good}
+  - in: {side: 2}
+    out: {points: 5, noise: 0.4472135955, height: 0.940692054824, width: 1.064383715175, say: good}
+  - in: {side: 3}
+    out: {points: 7, noise: 0.377964473009, height: 0.887591354014, width: 1.131591891151, say: lower}
+  - in: {side: 5}
+    out: {points: 11, noise: 0.301511344578, height: 0.758351592824, width: 1.344259903107, say: lower}
+  - in: {side: 10}
+    out: {points: 21, noise: 0.218217890236, height: 0.47339839241, width: 2.238485781038, say: flat}
+  - in: {side: 20}
+    out: {points: 41, noise: 0.156173761889, height: 0.244549032144, width: 4.352774520912, say: flat}

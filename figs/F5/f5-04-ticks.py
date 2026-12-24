@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f5-04-good-ticks", size=(FULL, 2.25), kind="graph",
-        alt="The same two readings on two axes. On the left the ticks stand at 0, 7.3, 14.6 and so on, on the right at 0, 10, 20 and so on. Beside both axes the reader is asked for the time of a point at 35 seconds.")
+        alt="The same twelve readings on two pairs of axes. On the left the ticks stand at 0, 7.3, 14.6 and so on, on the right at 0, 10, 20 and so on. One reading is blue, and a dashed line goes from it down to the time axis, at 35 seconds.")
 def good(c):
     page(c, FULL, 2.25)
     for x0, step, digits, colour in ((0.9, 7.3, 1, LOST), (7.6, 10, 0, GOOD)):

@@ -1,0 +1,33 @@
+code: F1
+title: Toán học cho người học hoá
+description: >-
+  Có thể bạn đã học giải tích và ghét nó, hoặc đã qua được môn ấy rồi quên. Có khi ai đó từng bảo bạn rằng bạn không học được toán. Tập này đi từ đầu bên kia: một tách trà nguội dần, một viên thuốc tan ra, một đường cong trên màn hình, và đúng một mẩu toán mà mỗi thứ ấy cần. Kí hiệu nào cũng có tên bằng lời, bước nào cũng nằm trên trang giấy, và kết quả nào bạn cũng thử lại được bằng một con số. Đọc xong, bạn đọc được một phương trình của những năm đầu học hoá như một câu nói về vật chất, và giải được những phương trình mà bạn cần.
+slug: mathematics-for-chemists
+level: undergraduate
+year: 1
+budget: 756
+prerequisites: [S17]
+math3: [N1, A1]
+phys3: []
+cas: [65]
+units: SI
+lean_lib: F1
+status: draft                    # not every chapter is complete; remove this line for the release
+chapters:
+  - 01-numbers-with-units
+  - 02-powers-and-logarithms
+  - 03-balancing-as-algebra
+  - 04-slopes
+  - 05-areas
+  - 06-many-variables
+  - 07-rate-equations
+  - 08-vectors
+  - 09-matrices-and-eigenvalues
+  - 10-waves-and-complex-numbers
+  - 11-counting-and-chance
+  - 12-approximation
+  - 13-when-algebra-fails
+source: content/F1-mathematics-for-chemists/volume.yaml
+source_hash: 39465289
+translator: agent:vi-2026-12
+reviewed_by: ""
