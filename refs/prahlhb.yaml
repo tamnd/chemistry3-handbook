@@ -1,0 +1,12 @@
+key: prahlhb
+type: web
+authors: ["Scott Prahl"]
+title: "Tabulated Molar Extinction Coefficient for Hemoglobin in Water"
+publisher: "Oregon Medical Laser Center"
+year: 1998
+url: "https://omlc.org/spectra/hemoglobin/summary.html"
+accessed: 2026-12-24
+open: true
+note: "A table from 250 to 1000 nm, compiled from data of W. B. Gratzer and N. Kollias. The values that we use are in data/B1/blood-colour."
+uses:
+  B1/06: "The colour of blood with and without oxygen."

@@ -1,0 +1,7 @@
+"bromomethane": "bromomethane"
+"bromoethane": "bromoethane"
+"2-bromopropane": "2-bromopropane"
+"2-bromo-2-methylpropane": "2-bromo-2-methylpropane"
+"base in mol/L": "base, mol/L"
+"share of the stream with the base in \\%": "phần của dòng có base, \\%"
+"The share of the stream with the base against the amount of base on an axis with powers of ten. Three curves rise from 0 to 100 percent: bromomethane passes 50 percent at 0.00016 mol/L, bromoethane at 0.0008 and 2-bromopropane at 0.05. The line of 2-bromo-2-methylpropane stays at 0.": "Phần của dòng có base theo lượng base, trên một trục theo luỹ thừa của mười. Ba đường cong đi lên từ 0 đến 100 phần trăm: bromomethane qua 50 phần trăm ở 0,00016 mol/L, bromoethane ở 0,0008 và 2-bromopropane ở 0,05. Đường của 2-bromo-2-methylpropane nằm yên ở 0."

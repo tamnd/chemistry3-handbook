@@ -1,0 +1,65 @@
+# F7, chapter 2. The two forms of 1,2-dichloroethene, with a half turn about the line across the plane, a flat mirror and an inversion. The still picture is figs/F7/f7-02-box-c-n-h.py.
+# The places are those of the two records, with the molecule in the plane y = 0.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Chlorine atoms (1 on opposite sides, 2 on the same side)", vi: "Nguyên tử chlorine (1 khác phía, 2 cùng phía)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: do
+    label: {en: "Do (0 nothing, 1 half turn, 2 flat mirror, 3 inversion)", vi: "Làm (0 không làm gì, 1 quay nửa vòng, 2 gương nằm ngang, 3 nghịch đảo)"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 22
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The start. The red dot follows one chlorine atom. Try the three moves one after the other."
+    vi: "Lúc bắt đầu. Chấm đỏ đi theo một nguyên tử chlorine. Hãy thử lần lượt ba phép."
+  turn:
+    en: "The half turn about the upright axis fits. The chlorine atoms have changed places."
+    vi: "Quay nửa vòng quanh trục đứng thì khớp. Hai nguyên tử chlorine đã đổi chỗ."
+  mirror:
+    en: "Every atom lies in the mirror, so every atom stays. This is a move of each flat molecule."
+    vi: "Mọi nguyên tử đều nằm trong gương nên đều đứng yên. Mọi phân tử phẳng đều có phép này."
+  centre:
+    en: "The inversion fits as well. It takes each atom to the same place as the half turn does."
+    vi: "Phép nghịch đảo cũng khớp. Nó đưa mỗi nguyên tử tới đúng chỗ mà phép quay nửa vòng đưa tới."
+  wrong:
+    en: "Some atoms stand outside the rings, or in a ring of another kind. This is no move of this form."
+    vi: "Có nguyên tử nằm ngoài các vòng, hoặc trong vòng của loại khác. Đây không phải là phép đối xứng của dạng này."
+checks:
+  - in: {pick: 1, do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 1, do: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {pick: 1, do: 2, turn: 0, tilt: 0}
+    out: {miss: 0, say: mirror}
+  - in: {pick: 1, do: 3, turn: 0, tilt: 0}
+    out: {miss: 0, say: centre}
+  - in: {pick: 2, do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 2, do: 1, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {pick: 2, do: 2, turn: 0, tilt: 0}
+    out: {miss: 0, say: mirror}
+  - in: {pick: 2, do: 3, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}

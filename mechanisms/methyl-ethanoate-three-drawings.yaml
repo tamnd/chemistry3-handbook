@@ -1,0 +1,16 @@
+# The double bond of C=O gives a second drawing, and a lone pair of the other oxygen atom gives a third one.
+id: methyl-ethanoate-three-drawings
+name: methyl ethanoate in three drawings
+states:
+  - smiles: "[CH3:1][C:2](=[O:3])[O:4][CH3:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [1.732, 0]}
+    arrows:
+      - {from: 2-3, to: 3}
+    then: "<->"
+  - smiles: "[CH3:1][C+:2]([O-:3])[O:4][CH3:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [1.732, 0]}
+    arrows:
+      - {from: 4, to: 2-4}
+    then: "<->"
+  - smiles: "[CH3:1][C:2]([O-:3])=[O+:4][CH3:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [1.732, 0]}

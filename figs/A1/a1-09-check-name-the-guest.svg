@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure a1-09-check-name-the-guest from figs/A1/a1-09-check-name-the-guest.py, function grains; fig:grv-check-guests -->
-<metadata id="m3-figure">{"name": "a1-09-check-name-the-guest", "source": "figs/A1/a1-09-check-name-the-guest.py", "function": "grains", "labels": ["fig:grv-check-guests"], "sha256": "ac9e76329494d175fbf2b3a8f91f9fa70e051b62eb00bd7c758d8f6af42efdd8", "kind": "particles", "alt": "Three grains, cut open. In grain A two violet ions lie in a gap of water inside the grain. In grain B violet ions lie along the outer edge. In grain C two violet ions stand in the rows of the other ions."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-check-name-the-guest", "source": "figs/A1/a1-09-check-name-the-guest.py", "function": "grains", "labels": ["fig:grv-check-guests"], "sha256": "a1af04343d7f51a73f3ee4fbcffb49e637bb780d4dc848c503246317cd985cb0", "kind": "particles", "alt": "Three grains, cut open. In grain A two violet ions lie in a gap of water inside the grain. In grain B violet ions lie along the outer edge. In grain C two violet ions stand in the rows of the other ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

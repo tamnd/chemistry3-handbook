@@ -1,0 +1,17 @@
+id: glutamate-5-semialdehyde-l
+name: L-glutamate 5-semialdehyde ion
+formula: C5H8NO3
+charge: -1
+smiles: "[NH2][C@@H](CCC=O)C(=O)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.577, 1.222]
+    - [-0.577, 0.222]
+    - [0.289, -0.278]
+    - [1.155, 0.222]
+    - [2.021, -0.278]
+    - [2.887, 0.222]
+    - [-1.443, -0.278]
+    - [-1.443, -1.278]
+    - [-2.309, 0.222]

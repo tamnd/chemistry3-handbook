@@ -1,0 +1,18 @@
+id: imine-acetone-aniline
+name: N-phenylpropan-2-imine
+formula: C9H11N
+charge: 0
+smiles: "CC(C)=Nc1ccccc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.425, -0.8]
+    - [-1.559, -0.3]
+    - [-1.559, 0.7]
+    - [-0.693, -0.8]
+    - [0.173, -0.3]
+    - [1.039, -0.8]
+    - [1.905, -0.3]
+    - [1.905, 0.7]
+    - [1.039, 1.2]
+    - [0.173, 0.7]

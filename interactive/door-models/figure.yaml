@@ -29,13 +29,13 @@ inputs:
     start: 0
 readout:
   - key: open
-    label: {en: "Part of the green atom that you see from here", vi: "Phần nguyên tử xanh nhìn thấy từ phía này"}
+    label: {en: "Part of the green atom that you see from here", vi: "Phần nguyên tử xanh lục nhìn thấy từ phía này"}
     unit: "%"
     digits: 0
 say:
   s1:
     en: "Bromomethane. Three small hydrogen atoms stand round the green carbon atom, and the door is open."
-    vi: "Bromomethane. Ba nguyên tử hydrogen nhỏ đứng quanh nguyên tử carbon xanh, và cửa để mở."
+    vi: "Bromomethane. Ba nguyên tử hydrogen nhỏ đứng quanh nguyên tử carbon xanh lục, và cửa để mở."
   s2:
     en: "Bromoethane. One group stands at the side of the door."
     vi: "Bromoethane. Một nhóm đứng ở bên cửa."

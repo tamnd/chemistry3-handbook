@@ -1,0 +1,13 @@
+# The pair of hydroxide comes to the carbon atom of C=O (move A of O2).
+# Evidence: the general article on nucleophilic addition (en.wikipedia.org/wiki/Nucleophilic_addition), read.
+id: hydroxide-adds-to-ethanal
+name: the hydroxide ion adds to ethanal
+states:
+  - smiles: "[H:1][O-:2].[CH3:4][C:3]([H:5])=[O:6]"
+    xy: {1: [-2.75, 1.1], 2: [-1.95, 0.75], 4: [-0.866, -0.5], 3: [0, 0], 5: [0.866, -0.5], 6: [0, 1]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-6, to: 6}
+    then: "<=>"
+  - smiles: "[H:1][O:2][C:3]([CH3:4])([H:5])[O-:6]"
+    xy: {1: [-1.5, 0.866], 2: [-1, 0], 3: [0, 0], 4: [0, -1], 5: [1, 0], 6: [0, 1]}

@@ -1,0 +1,48 @@
+# T1, chapter 2. A mixture of helium (4.0026 g/mol) and neon (20.180 g/mol): share of the atoms and share of the mass. The still picture is figs/T1/t1-02-heavy-few.py.
+inputs:
+  - key: he
+    label: {en: "Atoms of helium", vi: "Số nguyên tử helium"}
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+  - key: ne
+    label: {en: "Atoms of neon", vi: "Số nguyên tử neon"}
+    min: 0
+    max: 10
+    step: 1
+    start: 2
+readout:
+  - key: atoms
+    label: {en: "Neon, percent of the atoms", vi: "Neon, phần trăm số nguyên tử"}
+    digits: 1
+  - key: mass
+    label: {en: "Neon, percent of the mass", vi: "Neon, phần trăm khối lượng"}
+    digits: 1
+  - key: mean
+    label: {en: "Mean molar mass", vi: "Khối lượng mol trung bình"}
+    unit: "g/mol"
+    digits: 2
+say:
+  none:
+    en: "Only helium. Both bars say the same, because there is one kind of atom."
+    vi: "Chỉ có helium. Hai thanh giống hệt nhau, vì chỉ có một loại nguyên tử."
+  light:
+    en: "The helium has more atoms and more mass. Still, the neon has a larger share of the mass than of the atoms."
+    vi: "Helium nhiều nguyên tử hơn và nặng hơn. Dù vậy, phần khối lượng của neon vẫn lớn hơn phần số nguyên tử của nó."
+  few:
+    en: "The neon has at most half of the atoms, and at least half of the mass. A few heavy ones weigh as much as many light ones."
+    vi: "Neon chiếm nhiều nhất một nửa số nguyên tử nhưng ít nhất một nửa khối lượng. Vài nguyên tử nặng cân bằng với nhiều nguyên tử nhẹ."
+  heavy:
+    en: "The neon leads in both bars now. Its share of the mass is still the larger one."
+    vi: "Giờ neon dẫn đầu ở cả hai thanh. Phần khối lượng của nó vẫn là phần lớn hơn."
+# By hand: 2 of 12 atoms are 16.67 percent; 40.360 g of 80.386 g are 50.21 percent; 80.386 / 12 = 6.699.
+checks:
+  - in: {he: 10, ne: 2}
+    out: {atoms: 16.66666667, mass: 50.20774762, mean: 6.69883333, say: few}
+  - in: {he: 10, ne: 0}
+    out: {atoms: 0, mass: 0, mean: 4.0026, say: none}
+  - in: {he: 20, ne: 1}
+    out: {atoms: 4.76190476, mass: 20.133290765424217, mean: 4.77295238, say: light}
+  - in: {he: 1, ne: 10}
+    out: {atoms: 90.90909091, mass: 98.05512661161714, mean: 18.70932727, say: heavy}

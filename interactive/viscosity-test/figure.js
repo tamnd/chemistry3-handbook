@@ -31,7 +31,7 @@ chbFigure("viscosity-test", (function () {
       out.push('<line stroke-width="6" ' + ink("stroke", "#86198F") + ' x1="' + t.f2(X(v.eta)) + '" x2="' + t.f2(X(v.eta)) + '" y1="' + B + '" y2="' + t.f2(Y(act)) + '"/>');
       out.push('<line stroke-width="6" ' + ink("stroke", "#0F6868") + ' x1="' + t.f2(X(v.eta)) + '" x2="' + t.f2(X(v.eta)) + '" y1="' + t.f2(Y(act)) + '" y2="' + t.f2(Y(act + SLOPE * v.eta)) + '"/>');
       out.push(text("lab", L + 6, Y0 - 10, (vi ? "1/k theo 10" : "1/k in 10") + '<tspan dy="-5" font-size="80%">−10</tspan><tspan dy="5">&#160;L</tspan><tspan dy="-5" font-size="80%">−1</tspan><tspan dy="5">&#160;mol s</tspan>', "start"), text("lab", X1 + 8, B + 32, vi ? "độ nhớt, mPa s" : "viscosity, mPa s", "end"));
-      out.push(text("lab", L + 4, B + 32, vi ? "tím: phản ứng" : "violet: the act", "start", ' style="fill:#86198F"'), text("lab", L + 120, B + 32, vi ? "xanh: quãng đường" : "teal: the way", "start", ' style="fill:#0F6868"'));
+      out.push(text("lab", L + 4, B + 32, vi ? "tím: hành động" : "violet: the act", "start", ' style="fill:#86198F"'), text("lab", L + 120, B + 32, vi ? "xanh: đường đi" : "teal: the way", "start", ' style="fill:#0F6868"'));
       return out.join("");
     },
   };

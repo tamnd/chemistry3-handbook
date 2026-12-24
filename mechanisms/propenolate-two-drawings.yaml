@@ -1,0 +1,13 @@
+# The enolate of propanone: the pair on the alpha carbon moves in, and the pi pair goes to oxygen. One ion, two drawings.
+# Evidence: the general article on enolates (en.wikipedia.org/wiki/Enolate), read.
+id: propenolate-two-drawings
+name: two drawings of the enolate of propanone
+states:
+  - smiles: "[CH2-:1][C:2]([CH3:3])=[O:4]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [0, 1]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-4, to: 4}
+    then: "<->"
+  - smiles: "[CH2:1]=[C:2]([CH3:3])[O-:4]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [0, 1]}
