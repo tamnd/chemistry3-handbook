@@ -117,7 +117,7 @@ Look at the list of the nineteen again. Mildred Gostling taught at a college nea
 In some countries it was not left to a dean. It stood in the rules of the state.
 
 ::: figure fig:wim-marriage {fig=f6-14-marriage-and-work width=1}
-Married women in the service of the state: where a law or a rule let them go, or made them go, and for how long. The sources of the years are a study for five of the countries [@moscawright2021], the text of the law for Germany [@reichsgesetz1932], the record of the parliament for Britain [@hansard1946] and a book for the United States [@howard2020].
+Married women in the service of the state: where a law or a rule let them go, or made them go, and for how long. The sources of the years are a study for five of the countries [@moscawright2021], the text of the law for Germany [@reichsgesetz1932], the record of the parliament for Britain [@hansard1946] and an article of a presidential library for the United States [@howard2020].
 :::
 
 A laboratory of the state, a public school and a university in many countries were all in the service of the state. So this table is about chemistry too. When the rule fell in Britain, on 15 October 1946, a minister told the parliament that this "will not give any right of reinstatement to women who have in the past been required to resign" [@hansard1946]. The door opened, but not backwards.
