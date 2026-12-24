@@ -8,7 +8,7 @@ title: Two walkers
 
 Two partners stand side by side in a crowd. How often do they touch before they part? A guess first: ______ touches.
 
-::: lab lab:cro-two-walkers (Two walkers on squared paper) {kind=activity materials=none}
+::: lab lab:cro-two-walkers (Two walkers on squared paper) {kind=activity kit=kitchen materials="dice 2 pieces"}
 
 You need squared paper, a pencil and a phone that throws dice. An hour is enough for twenty games. With real dice, no child under six is in the room, because a small child can choke on one, and you count the dice at the end.
 
