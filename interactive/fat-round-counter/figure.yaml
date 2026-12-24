@@ -1,0 +1,47 @@
+# O2, chapter 7. The number of rounds in the fat factory, the chain that grows and the carbon dioxide that leaves. The still picture is
+# figs/O2/o2-07-fat-grows-by-two.py.
+inputs:
+  - key: rounds
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: chain
+    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong mạch"}
+    digits: 0
+  - key: brought
+    label: {en: "Carbon atoms brought in", vi: "Số nguyên tử carbon đã đưa vào"}
+    digits: 0
+  - key: lost
+    label: {en: "Carbon atoms lost as CO₂", vi: "Số nguyên tử carbon mất đi dưới dạng CO₂"}
+    digits: 0
+say:
+  start:
+    en: "The start: one acetyl group with two carbon atoms."
+    vi: "Khởi đầu: một nhóm acetyl có hai nguyên tử carbon."
+  round:
+    en: "Three carbon atoms came in and one left as carbon dioxide. The chain grew by two."
+    vi: "Ba nguyên tử carbon đi vào và một nguyên tử rời đi dưới dạng carbon dioxide. Mạch dài thêm hai."
+  end:
+    en: "Seven rounds give sixteen carbon atoms, as many as in palmitic acid. The number is always even."
+    vi: "Bảy vòng cho mười sáu nguyên tử carbon, bằng số nguyên tử carbon của palmitic acid. Con số này luôn chẵn."
+# By hand: the chain has 2 + 2n atoms, 2 + 3n came in, and n left, so 2 + 3n - n = 2 + 2n.
+checks:
+  - in: {rounds: 0}
+    out: {chain: 2, brought: 2, lost: 0, say: start}
+  - in: {rounds: 1}
+    out: {chain: 4, brought: 5, lost: 1, say: round}
+  - in: {rounds: 2}
+    out: {chain: 6, brought: 8, lost: 2, say: round}
+  - in: {rounds: 3}
+    out: {chain: 8, brought: 11, lost: 3, say: round}
+  - in: {rounds: 4}
+    out: {chain: 10, brought: 14, lost: 4, say: round}
+  - in: {rounds: 5}
+    out: {chain: 12, brought: 17, lost: 5, say: round}
+  - in: {rounds: 6}
+    out: {chain: 14, brought: 20, lost: 6, say: round}
+  - in: {rounds: 7}
+    out: {chain: 16, brought: 23, lost: 7, say: end}
