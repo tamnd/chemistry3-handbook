@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-05-london-1952 from figs/E2/e2-05-air.py, function london; fig:smg-london -->
-<metadata id="m3-figure">{"name": "e2-05-london-1952", "source": "figs/E2/e2-05-air.py", "function": "london", "labels": ["fig:smg-london"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Two graphs under each other for 1 to 15 December 1952. Above, deaths a day: about 300 on the first four days, 410 on the 5th, 590, 900, 915 on the 8th, 795 on the 9th, and still 430 on the 15th. Below, sulfur dioxide rises from 0.14 to 0.70 ppm and smoke from 0.35 to 1.65 mg in a cubic metre during the fog, and both fall within one day."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-london-1952", "source": "figs/E2/e2-05-air.py", "function": "london", "labels": ["fig:smg-london"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Two graphs under each other for 1 to 15 December 1952. Above, deaths a day: about 300 on the first four days, 410 on the 5th, 590, 900, 915 on the 8th, 795 on the 9th, and still 430 on the 15th. Below, sulfur dioxide rises from 0.14 to 0.70 ppm and smoke from 0.35 to 1.65 mg in a cubic metre during the fog, and both fall within one day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

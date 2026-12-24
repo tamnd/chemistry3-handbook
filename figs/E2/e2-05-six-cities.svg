@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-05-six-cities from figs/E2/e2-05-air.py, function cities; fig:smg-six-cities -->
-<metadata id="m3-figure">{"name": "e2-05-six-cities", "source": "figs/E2/e2-05-air.py", "function": "cities", "labels": ["fig:smg-six-cities"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "The ratio of the death rate to that of Portage against fine dust, for 1974 to 1989. Portage 11.4 and 1.00, Topeka 12.4 and 1.06, Watertown 15.4 and 1.06, St. Louis 19.2 and 1.15, Harriman 20.9 and 1.19, Steubenville 29.0 and 1.31. Upright bars show the ranges; only that of Steubenville stays above 1.00."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-six-cities", "source": "figs/E2/e2-05-air.py", "function": "cities", "labels": ["fig:smg-six-cities"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "The ratio of the death rate to that of Portage against fine dust, for 1974 to 1989. Portage 11.4 and 1.00, Topeka 12.4 and 1.06, Watertown 15.4 and 1.06, St. Louis 19.2 and 1.15, Harriman 20.9 and 1.19, Steubenville 29.0 and 1.31. Upright bars show the ranges; only that of Steubenville stays above 1.00."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-05-air-got-better from figs/E2/e2-05-air.py, function better; fig:smg-better -->
-<metadata id="m3-figure">{"name": "e2-05-air-got-better", "source": "figs/E2/e2-05-air.py", "function": "better", "labels": ["fig:smg-better"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Arrows from the values of 1974 to 1989 to those of 1990 to 1998. Steubenville goes from 29.0 and 1.31 to 22.0 and 1.06, St. Louis from 19.2 and 1.15 to 13.4 and 0.96, Harriman from 20.9 and 1.19 to 18.1 and 1.10, Watertown from 15.4 and 1.06 to 12.1 and 0.82. Topeka goes a little to the right, from 12.4 to 13.1, and down from 1.06 to 1.01."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-air-got-better", "source": "figs/E2/e2-05-air.py", "function": "better", "labels": ["fig:smg-better"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Arrows from the values of 1974 to 1989 to those of 1990 to 1998. Steubenville goes from 29.0 and 1.31 to 22.0 and 1.06, St. Louis from 19.2 and 1.15 to 13.4 and 0.96, Harriman from 20.9 and 1.19 to 18.1 and 1.10, Watertown from 15.4 and 1.06 to 12.1 and 0.82. Topeka goes a little to the right, from 12.4 to 13.1, and down from 1.06 to 1.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

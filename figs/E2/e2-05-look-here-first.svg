@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-05-look-here-first from figs/E2/e2-05-street.py, function look; fig:smg-look-here -->
-<metadata id="m3-figure">{"name": "e2-05-look-here-first", "source": "figs/E2/e2-05-street.py", "function": "look", "labels": ["fig:smg-look-here"], "sha256": "cd8a7397e7ad838871b34cacb90b3ecbfa283a1015f4f0dbc05bc4c64d44187a", "kind": "graph", "alt": "Three curves over the 24 hours of a mean summer day, without names for the gases that make them: A has its hill of 10 ppb at 6 in the morning, B one of 17 ppb at 7, and C stays low until 8, then rises to 60 ppb at 13 h and sinks in the evening."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-look-here-first", "source": "figs/E2/e2-05-street.py", "function": "look", "labels": ["fig:smg-look-here"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Three curves over the 24 hours of a mean summer day, without names for the gases that make them: A has its hill of 10 ppb at 6 in the morning, B one of 17 ppb at 7, and C stays low until 8, then rises to 60 ppb at 13 h and sinks in the evening."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

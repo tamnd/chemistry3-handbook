@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-05-ozone-against-ratio from figs/E2/e2-05-street.py, function ratio; fig:smg-ratio -->
-<metadata id="m3-figure">{"name": "e2-05-ozone-against-ratio", "source": "figs/E2/e2-05-street.py", "function": "ratio", "labels": ["fig:smg-ratio"], "sha256": "cd8a7397e7ad838871b34cacb90b3ecbfa283a1015f4f0dbc05bc4c64d44187a", "kind": "graph", "alt": "Ozone against the ratio of nitrogen dioxide to NO. A steep line for a high sun reaches 100 ppb at a ratio of 5.3, a flatter one for a sun 30 degrees high reaches 60. Seven dots for the hours from 7 to 13: at 7, 8 and 9 h they lie close to the lines, at 12 and 13 h far below them, near 60 ppb."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-ozone-against-ratio", "source": "figs/E2/e2-05-street.py", "function": "ratio", "labels": ["fig:smg-ratio"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Ozone against the ratio of nitrogen dioxide to NO. A steep line for a high sun reaches 100 ppb at a ratio of 5.3, a flatter one for a sun 30 degrees high reaches 60. Seven dots for the hours from 7 to 13: at 7, 8 and 9 h they lie close to the lines, at 12 and 13 h far below them, near 60 ppb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

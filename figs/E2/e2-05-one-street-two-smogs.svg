@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure e2-05-one-street-two-smogs from figs/E2/e2-05-street.py, function one_street; fig:smg-one-street -->
-<metadata id="m3-figure">{"name": "e2-05-one-street-two-smogs", "source": "figs/E2/e2-05-street.py", "function": "one_street", "labels": ["fig:smg-one-street"], "sha256": "cd8a7397e7ad838871b34cacb90b3ecbfa283a1015f4f0dbc05bc4c64d44187a", "kind": "graph", "alt": "Two graphs with the same scale for a street in Salt Lake City. December: NO climbs to 60 ppb at 8 h and again to 32 in the evening, while ozone stays between 6 and 24. July: NO is near zero all day, and ozone rises from 33 ppb in the early morning to 66 at 13 h."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-one-street-two-smogs", "source": "figs/E2/e2-05-street.py", "function": "one_street", "labels": ["fig:smg-one-street"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Two graphs with the same scale for a street in Salt Lake City. December: NO climbs to 60 ppb at 8 h and again to 32 in the evening, while ozone stays between 6 and 24. July: NO is near zero all day, and ozone rises from 33 ppb in the early morning to 66 at 13 h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

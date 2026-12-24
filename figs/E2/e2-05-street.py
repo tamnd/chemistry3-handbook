@@ -3,7 +3,6 @@
 from _e2_05 import (
     BACK,
     COMPUTED,
-    DUST,
     FINE,
     FULL,
     GASES,
@@ -16,7 +15,6 @@ from _e2_05 import (
     day_line,
     figure,
     hours,
-    math,
     mean_day,
     np,
     page,

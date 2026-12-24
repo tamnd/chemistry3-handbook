@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.07pt" height="234.07pt" viewBox="0 0 373.07 234.07">
 <!-- figure e2-05-sunday from figs/E2/e2-05-street.py, function sunday; fig:smg-sunday -->
-<metadata id="m3-figure">{"name": "e2-05-sunday", "source": "figs/E2/e2-05-street.py", "function": "sunday", "labels": ["fig:smg-sunday"], "sha256": "cd8a7397e7ad838871b34cacb90b3ecbfa283a1015f4f0dbc05bc4c64d44187a", "kind": "graph", "alt": "Left, two stacked columns for the morning from 6 to 10 h in Los Angeles. Tuesday to Friday: 19.3 ppb of ozone and 19.4 of nitrogen dioxide, together 38.7. Sunday: 28.4 and 10.6, together 39.0. Right, ozone over the day. In Los Angeles the two lines meet at 13 h near 60 ppb, and Sunday is higher in the morning. In Riverside Sunday reaches 71 and the working days 90 ppb."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-sunday", "source": "figs/E2/e2-05-street.py", "function": "sunday", "labels": ["fig:smg-sunday"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Left, two stacked columns for the morning from 6 to 10 h in Los Angeles. Tuesday to Friday: 19.3 ppb of ozone and 19.4 of nitrogen dioxide, together 38.7. Sunday: 28.4 and 10.6, together 39.0. Right, ozone over the day. In Los Angeles the two lines meet at 13 h near 60 ppb, and Sunday is higher in the morning. In Riverside Sunday reaches 71 and the working days 90 ppb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

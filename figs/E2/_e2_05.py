@@ -23,8 +23,8 @@ from _e2_04 import (
     WATER,
     Ladder,
     Plot,
-    ball,
     card,
+    ch,
     cloud,
     figure,
     flow,
@@ -46,6 +46,8 @@ from _e2_04 import (
     way,
     words,
 )
+from _e2_04 import SHAPES as SHAPES_04
+from _e2_04 import TEX as TEX_04
 
 COLOURS = "real"
 NO, NO2, O3 = "#1D4ED8", "#B8720B", STUFF
@@ -108,6 +110,45 @@ def day_line(p, values, color, width=1.9, r=0.0):
         p.dots(x, values, r, color)
 
 
+# ------------------------------------------------------------------------------------------------ molecules
+SHAPES = SHAPES_04 | {"CO": [("C", -0.39, 0), ("O", 0.39, 0)]}
+TEX = TEX_04 | {"H2O": "H$_2$O", "SO2": "SO$_2$", "SO4^2-": "SO$_4^{2-}$", "H+": "H$^+$", "NH3": "NH$_3$", "NH4+": "NH$_4^+$", "NO3-": "NO$_3^-$", "N2": "N$_2$",
+                "CO": "CO", "CO2": "CO$_2$"}
+
+
+def ball(c, x, y, species, r=0.26, turn=0.0, name=False, down=0.72, color=INK, size=None):
+    """One molecule at (x, y), as balls, with its formula under it. M is a grey ball with its letter, H+ a small ball with a plus."""
+    if species == "M":
+        c.circle((x, y), 1.25 * r, fill="#D1D5DB", color=INK, width=0.8)
+        words(c, x, y, "M", size=FINE)
+    elif species == "H+":
+        c.circle((x, y), 0.72 * r, fill="white", color=INK, width=0.8)
+        c.segment((x - 0.36 * r, y), (x + 0.36 * r, y), color=INK, width=0.8)
+        c.segment((x, y - 0.36 * r), (x, y + 0.36 * r), color=INK, width=0.8)
+    else:
+        ch.molecule(c, (x, y), species, r=r, turn=turn, show="none", shapes=SHAPES)
+    if name and species != "M":
+        words(c, x, y - down, TEX[species], color, **({"size": size} if size else {}))
+
+
+def plus(c, x, y, r=0.13, color=INK):
+    c.segment((x - r, y), (x + r, y), color=color, width=1.4)
+    c.segment((x, y - r), (x, y + r), color=color, width=1.4)
+
+
+def pass_by(c, p, m, q, color=INK, width=1.3):
+    """A curved arrow that comes from p, touches m and goes to q."""
+    t = np.linspace(0, 1, 40)[:, None]
+    p, m, q = (np.array(v, float) for v in (p, m, q))
+    k = 2 * m - (p + q) / 2
+    pts = (1 - t) ** 2 * p + 2 * t * (1 - t) * k + t**2 * q
+    d = (pts[-1] - pts[-5]) / math.hypot(*(pts[-1] - pts[-5]))
+    n = np.array([-d[1], d[0]])
+    back = pts[-1] - 0.24 * d
+    c.path([tuple(v) for v in pts if math.hypot(*(v - pts[-1])) > 0.2], color=color, width=width)
+    c.polygon([tuple(pts[-1]), tuple(back + 0.1 * n), tuple(back - 0.1 * n)], color=color, fill=color, width=0.6)
+
+
 # ------------------------------------------------------------------------------------------------ a city in lines
 def smoke(c, x, y, long=1.0, high=0.8, wide=0.5, color=DUST, k=0.55, lean=0.4, n=7):
     """A plume of puffs that leaves the mouth (x, y) and gets wider and paler on its way."""
@@ -150,7 +191,7 @@ def fade(c, x0, x1, y0, y1, low, high, n=40, layer=BACK):
         c.polygon([(x0, u), (x1, u), (x1, y1), (x0, y1)], fill=colour, color=None, layer=layer)
 
 
-__all__ = ["AIR", "BACK", "BLUE", "COMPUTED", "DUST", "FILL", "FINE", "FULL", "GASES", "GREY", "HAZE", "INK", "K18", "LIFE", "NO", "NO2", "O3", "SOIL", "STUFF",
-           "VIOLET", "WATER", "Ladder", "Plot", "ball", "card", "chimney", "cloud", "datetime", "day_line", "day_means", "fade", "figure", "flow", "ground",
-           "half_ring", "hills", "hollow_way", "hours", "house", "lines", "math", "mean_day", "mix", "np", "page", "person", "photon", "ring", "room", "rows",
+__all__ = ["AIR", "BACK", "BLUE", "COMPUTED", "DUST", "FILL", "FINE", "FULL", "GASES", "GREY", "HAZE", "INK", "K18", "LIFE", "NO", "NO2", "O3", "SHAPES", "SOIL", "STUFF",
+           "TEX", "VIOLET", "WATER", "Ladder", "Plot", "ball", "card", "ch", "chimney", "cloud", "datetime", "day_line", "day_means", "fade", "figure", "flow", "ground",
+           "half_ring", "hills", "hollow_way", "hours", "house", "lines", "math", "mean_day", "mix", "np", "page", "pass_by", "person", "photon", "plus", "ring", "room", "rows",
            "smoke", "street", "sun", "tint", "tower", "way", "words"]

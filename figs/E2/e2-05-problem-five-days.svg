@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-05-problem-five-days from figs/E2/e2-05-air.py, function five; fig:smg-problem-five-days -->
-<metadata id="m3-figure">{"name": "e2-05-problem-five-days", "source": "figs/E2/e2-05-air.py", "function": "five", "labels": ["fig:smg-problem-five-days"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Sulfur dioxide in milligrams in a cubic metre from 1 to 11 December 1952. The dots stay near 0.4 until the 4th, rise to 1.1 on the 5th, 1.5, 1.9 and 2.0 at the beginning of the 8th, and fall to 0.3 at the beginning of the 10th. A straight dashed line starts at 0.4 at the beginning of the 4th and passes 2.0 before the end of the 5th."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-problem-five-days", "source": "figs/E2/e2-05-air.py", "function": "five", "labels": ["fig:smg-problem-five-days"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Sulfur dioxide in milligrams in a cubic metre from 1 to 11 December 1952. The dots stay near 0.4 until the 4th, rise to 1.1 on the 5th, 1.5, 1.9 and 2.0 at the beginning of the 8th, and fall to 0.3 at the beginning of the 10th. A straight dashed line starts at 0.4 at the beginning of the 4th and passes 2.0 before the end of the 5th."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

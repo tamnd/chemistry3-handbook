@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-05-a-lid-of-eight-days from figs/E2/e2-05-air.py, function eight; fig:smg-eight-days -->
-<metadata id="m3-figure">{"name": "e2-05-a-lid-of-eight-days", "source": "figs/E2/e2-05-air.py", "function": "eight", "labels": ["fig:smg-eight-days"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Fine dust in Salt Lake City, one dot a day. About 8 micrograms in a cubic metre until 30 November, 18.9 on 1 December, then up to 34.1 on the 5th, 31.9 on the 7th, 21.2 on the 8th, and 3.7 on the 9th. A straight line goes through the days from the first to the fifth with a slope of 3.8 a day."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-a-lid-of-eight-days", "source": "figs/E2/e2-05-air.py", "function": "eight", "labels": ["fig:smg-eight-days"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Fine dust in Salt Lake City, one dot a day. About 8 micrograms in a cubic metre until 30 November, 18.9 on 1 December, then up to 34.1 on the 5th, 31.9 on the 7th, 21.2 on the 8th, and 3.7 on the 9th. A straight line goes through the days from the first to the fifth with a slope of 3.8 a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

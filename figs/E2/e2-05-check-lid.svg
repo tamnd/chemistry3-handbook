@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-05-check-lid from figs/E2/e2-05-air.py, function three_mornings; fig:smg-check-lid -->
-<metadata id="m3-figure">{"name": "e2-05-check-lid", "source": "figs/E2/e2-05-air.py", "function": "three_mornings", "labels": ["fig:smg-check-lid"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Three small graphs of height against temperature. A: 1 degree colder up to 150 m, then warmer up to 500 m, then colder. B: colder with height all the way to 1200 m. C: colder up to 900 m, then warmer, then colder again."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-check-lid", "source": "figs/E2/e2-05-air.py", "function": "three_mornings", "labels": ["fig:smg-check-lid"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Three small graphs of height against temperature. A: 1 degree colder up to 150 m, then warmer up to 500 m, then colder. B: colder with height all the way to 1200 m. C: colder up to 900 m, then warmer, then colder again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

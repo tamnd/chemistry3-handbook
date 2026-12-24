@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure e2-05-problem-which-smog from figs/E2/e2-05-street.py, function which; fig:smg-problem-which -->
-<metadata id="m3-figure">{"name": "e2-05-problem-which-smog", "source": "figs/E2/e2-05-street.py", "function": "which", "labels": ["fig:smg-problem-which"], "sha256": "cd8a7397e7ad838871b34cacb90b3ecbfa283a1015f4f0dbc05bc4c64d44187a", "kind": "graph", "alt": "Two graphs, A and B, of a mean day of one town. In A NO is 72 ppb at 7 h and falls to under 3 after 13 h, while ozone stays under 45. In B there is little NO, and ozone rises from about 11 ppb at 5 h to 94 at 13 h."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-problem-which-smog", "source": "figs/E2/e2-05-street.py", "function": "which", "labels": ["fig:smg-problem-which"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Two graphs, A and B, of a mean day of one town. In A NO is 72 ppb at 7 h and falls to under 3 after 13 h, while ozone stays under 45. In B there is little NO, and ozone rises from about 11 ppb at 5 h to 94 at 13 h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-05-check-loop from figs/E2/e2-05-air.py, function loop_check; fig:smg-check-loop -->
-<metadata id="m3-figure">{"name": "e2-05-check-loop", "source": "figs/E2/e2-05-air.py", "function": "loop_check", "labels": ["fig:smg-check-loop"], "sha256": "249a8e7d2d5a4944b43480bb7e5a5b9e52549b588b121c4316dac28f2aa364c3", "kind": "graph", "alt": "Columns for two moments. Moment 1: NO 3 ppb, nitrogen dioxide 9, ozone 50. Moment 2: NO 0, nitrogen dioxide 22, ozone 35."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-check-loop", "source": "figs/E2/e2-05-air.py", "function": "loop_check", "labels": ["fig:smg-check-loop"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "alt": "Columns for two moments. Moment 1: NO 3 ppb, nitrogen dioxide 9, ozone 50. Moment 2: NO 0, nitrogen dioxide 22, ozone 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
