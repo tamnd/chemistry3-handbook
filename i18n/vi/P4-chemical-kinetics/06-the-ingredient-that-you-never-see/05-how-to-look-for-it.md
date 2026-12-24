@@ -81,7 +81,7 @@ Có chứng minh nào rằng một chất nấp bên trong tồn tại không? V
 
 ::: check chk:how-to-look-for-it
 1. Bạn thêm một chất bắt. Tốc độ tăng gấp đôi. Bạn thêm gấp mười lần chừng ấy, và tốc độ vẫn như với lượng đầu. Bạn kết luận gì?
-2. Một dải hấp thụ hiện ra sau một tia chớp và mất đi trong vòng một micro giây. Sản phẩm tăng lên trong một mili giây. Dải ấy có phải là chất nấp bên trong nằm trên đường đi không?
+2. Một dải hấp thụ hiện ra sau một tia chớp và mất đi trong vòng một micrô giây. Sản phẩm tăng lên trong một mili giây. Dải ấy có phải là chất nấp bên trong nằm trên đường đi không?
 3. Vì sao chúng ta cần nitơ nặng để thấy rằng $\ce{N2O5}$ mở ra rồi đóng lại, khi chúng ta đã có tốc độ?
 4. @fig:nev-check-search có ba câu chuyện và ba phép thử. Phép thử nào nói nhiều nhất trong câu chuyện nào?
 :::
