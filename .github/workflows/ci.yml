@@ -21,7 +21,7 @@ jobs:
   check:
     # The roadmap checks, the dash check, the Go tests of sims/ and examples/ and chb check on every pull request and push. The workflow Books builds the volumes of main.
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90 # 17 minutes for v0.1.14
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

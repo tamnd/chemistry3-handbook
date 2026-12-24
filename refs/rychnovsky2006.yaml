@@ -1,0 +1,16 @@
+key: rychnovsky2006
+type: article
+authors: [Scott D. Rychnovsky]
+title: "Predicting NMR Spectra by Computational Methods: Structure Revision of Hexacyclinol"
+journal: Organic Letters
+volume: 8
+number: 13
+pages: "2895-2898"
+year: 2006
+doi: 10.1021/ol0611346
+url: https://doi.org/10.1021/ol0611346
+open: false
+accessed: 2026-12-23
+note: "Known only from the abstract. The paper was not opened."
+uses:
+  A2/13: "The computed carbon spectrum and the new structure."

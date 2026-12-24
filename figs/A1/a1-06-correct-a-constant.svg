@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-06-correct-a-constant from figs/A1/a1-06-correct-a-constant.py, function stations; fig:act-correct -->
-<metadata id="m3-figure">{"name": "a1-06-correct-a-constant", "source": "figs/A1/a1-06-correct-a-constant.py", "function": "stations", "labels": ["fig:act-correct"], "sha256": "0de4be42c68ce56de638cd96076b07d3012fe4a2dda9a08b58dd9efdae872b2b", "kind": "map", "alt": "Four boxes joined by arrows. The table gives 5.41 for no ions. The squared charges are 1 and 4, so three steps. The ionic strength is 0.100 mol/L, so one step is 0.107. The meter will say 5.41 minus 3 times 0.107, which is 5.09."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-correct-a-constant", "source": "figs/A1/a1-06-correct-a-constant.py", "function": "stations", "labels": ["fig:act-correct"], "sha256": "ce7d0e98b5766ce7988eeddbc33a8552612b44a21127b4e855b0f1b26fdcb535", "kind": "map", "alt": "Four boxes joined by arrows. The table gives 5.41 for no ions. The squared charges are 1 and 4, so three steps. The ionic strength is 0.100 mol/L, so one step is 0.107. The meter will say 5.41 minus 3 times 0.107, which is 5.09."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

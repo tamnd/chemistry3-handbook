@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-06-salt-turns-round from figs/A1/a1-06-salt-turns-round.py, function turns; fig:act-turns -->
-<metadata id="m3-figure">{"name": "a1-06-salt-turns-round", "source": "figs/A1/a1-06-salt-turns-round.py", "function": "turns", "labels": ["fig:act-turns"], "sha256": "85e56dddd1d33da81537d92492eeb323a923650468f9cc644a91a53f86dcdcbe", "kind": "graph", "alt": "The mean activity coefficient against the molality from 0 to 6.1 mol/kg. Thirty dots for table salt fall from 1 to 0.655 at 1.2 mol/kg and rise to 1.0. The thin line of hydrochloric acid turns earlier and leaves the picture, the thin line of potassium nitrate only falls."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-salt-turns-round", "source": "figs/A1/a1-06-salt-turns-round.py", "function": "turns", "labels": ["fig:act-turns"], "sha256": "a8afce6dddbcc91874c630990a36223dc8dbb485edabeb8951cfd55bb64630f3", "kind": "graph", "alt": "The mean activity coefficient against the molality from 0 to 6.1 mol/kg. Thirty dots for table salt fall from 1 to 0.655 at 1.2 mol/kg and rise to 1.0. The thin line of hydrochloric acid turns earlier and leaves the picture, the thin line of potassium nitrate only falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

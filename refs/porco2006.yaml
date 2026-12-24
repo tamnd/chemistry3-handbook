@@ -1,0 +1,16 @@
+key: porco2006
+type: article
+authors: [John A. Porco Jr., Shun Su, Xiaoguang Lei, Sujata Bardhan, Scott D. Rychnovsky]
+title: "Total Synthesis and Structure Assignment of (+)-Hexacyclinol"
+journal: Angewandte Chemie International Edition
+volume: 45
+number: 35
+pages: "5790-5792"
+year: 2006
+doi: 10.1002/anie.200602854
+url: https://doi.org/10.1002/anie.200602854
+open: false
+accessed: 2026-12-23
+note: "Known only from the abstract. The paper was not opened."
+uses:
+  A2/13: "The synthesis that confirmed the new structure."

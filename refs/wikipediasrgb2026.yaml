@@ -1,0 +1,11 @@
+key: wikipediasrgb2026
+type: web
+title: "sRGB"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/SRGB
+accessed: 2026-12-23
+open: true
+note: "The bent rule from the number of a screen to the share of light, and the weights of red, green and blue. The standard that the page cites was not opened."
+uses:
+  F5/04: "From the three numbers of a colour to its share of light."

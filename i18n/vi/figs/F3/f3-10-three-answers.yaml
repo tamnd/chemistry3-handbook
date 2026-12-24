@@ -1,0 +1,7 @@
+"0.87 mean of all three": "0,87 trung bình của cả ba"
+"0.88 mean of the closest two": "0,88 hai số gần nhau nhất"
+"0.77 median": "0,77 trung vị"
+"all honest": "mọi số đều tốt"
+"1 run in 20 goes wrong": "1 trên 20 lần bị hỏng"
+"scatter around the truth": "độ phân tán quanh giá trị thật"
+"Three lines from left, all readings honest, to right, one run in 20 goes wrong. The mean of all three climbs steeply from 0.58 to 0.87. The mean of the closest two goes from 0.80 to 0.88. The median goes from 0.67 to 0.77 and is the lowest on the right.": "Ba đường đi từ trái, mọi số đọc đều tốt, sang phải, 1 trên 20 lần làm bị hỏng. Trung bình của cả ba dốc lên từ 0,58 đến 0,87. Trung bình của hai số gần nhau nhất đi từ 0,80 đến 0,88. Trung vị đi từ 0,67 đến 0,77 và thấp nhất ở bên phải."

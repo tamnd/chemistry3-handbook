@@ -10,7 +10,7 @@ inputs:
     start: 31
 readout:
   - key: mean
-    label: {en: "Balance point", vi: "Điểm cân bằng"}
+    label: {en: "Balance point", vi: "Điểm thăng bằng"}
     unit: "u"
     digits: 2
   - key: left
@@ -24,19 +24,19 @@ readout:
 say:
   start:
     en: "About the copper of a wire. The balance point is at 63.55 u. Change the number of heavy atoms."
-    vi: "Gần như đồng trong dây điện. Điểm cân bằng ở 63,55 u. Hãy đổi số nguyên tử nặng."
+    vi: "Gần như đồng trong dây điện. Điểm thăng bằng ở 63,55 u. Hãy đổi số nguyên tử nặng."
   light:
     en: "{light} light atoms against {n} heavy ones. The balance point is nearer to the light pile."
-    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm cân bằng gần chồng nhẹ hơn."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm thăng bằng gần chồng nhẹ hơn."
   heavy:
     en: "{light} light atoms against {n} heavy ones. The balance point is nearer to the heavy pile."
-    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm cân bằng gần chồng nặng hơn."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm thăng bằng gần chồng nặng hơn."
   even:
     en: "Fifty against fifty. Only now is the balance point halfway between the two masses."
-    vi: "Năm mươi và năm mươi. Chỉ lúc này điểm cân bằng mới nằm giữa hai khối lượng."
+    vi: "Năm mươi và năm mươi. Chỉ lúc này điểm thăng bằng mới nằm giữa hai khối lượng."
   one:
     en: "One kind of atom is left, and the balance point is its mass."
-    vi: "Chỉ còn một loại nguyên tử, và điểm cân bằng là khối lượng của nó."
+    vi: "Chỉ còn một loại nguyên tử, và điểm thăng bằng là khối lượng của nó."
 # By hand: 0.69 * 62.92960 + 0.31 * 64.92779 = 63.54904, and 63.54904 - 62.92960 = 0.61944. With 50 the mean is 63.92869.
 checks:
   - in: {n: 31}
