@@ -14,7 +14,6 @@ The four colours mean groups of side chains and nothing else. Each has a sign th
 import math
 
 import numpy as np
-
 from chb.figlib import tint
 
 OILY, POLAR, PLUS, MINUS, NONE = "#B45309", "#4D7C0F", "#1D4ED8", "#BE123C", "#6B7280"

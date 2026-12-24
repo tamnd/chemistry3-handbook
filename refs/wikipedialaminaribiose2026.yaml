@@ -1,0 +1,11 @@
+key: wikipedialaminaribiose2026
+type: web
+title: "Laminaribiose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Laminaribiose"
+accessed: 2026-12-24
+open: true
+note: "It comes from long chains of plants, by cutting. The page does not say the link in words."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."
