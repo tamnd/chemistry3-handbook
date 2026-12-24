@@ -7,7 +7,7 @@ We found no study that asked learners about the way to an electrode. The five id
 ## The electrode that calls from far away {#sec:way-calls}
 
 ::: misconception mis:way-pulls-from-afar (The electrode pulls its partners from far away)
-*"The metal is negative, so it pulls the silver ions out of the whole glass."* With much extra salt the field in the liquid is weak, and in @ex:way-one-second it moved an ion by 0.2 µm in a second. An ion in the middle of the glass knows nothing of the metal. It comes because random steps lead from a crowded place to an empty one (@sec:way-one-rule), or because the water takes it along.
+*"The metal is negative, so it pulls the silver ions out of the whole glass."* With much extra salt the field in the liquid is weak, and in @ex:way-one-second it moved an ion by 0.2 µm in a second. The way of an ion in the middle of the glass does not depend on the metal. It comes because random steps lead from a crowded place to an empty one (@sec:way-one-rule), or because the water takes it along.
 :::
 
 A test: a partner without a charge, such as oxygen, reaches the metal just as well. No field pulls it.
