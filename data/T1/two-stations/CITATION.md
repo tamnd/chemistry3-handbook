@@ -25,4 +25,4 @@ We looked for a summer day on which the relative humidity inland falls to a thir
 
 - Each row has the quality mark 3, which means "automatic control and correction". The service writes that the control of the recent values is not finished, so a number can still change.
 - The numbers have one decimal. The vapour pressure is rounded to 0.1 hPa, which is about 0.06 g of water for each kilogram of dry air.
-- The folder `recent` keeps about 500 days. Later the same day is in the folder `historical` beside it, and the archives there have other names. For this reason `SHA256SUMS` has only our own table and not the archives, which change each day.
+- The folder `recent` keeps about 500 days. Later the same day is in the folder `historical` beside it, and the archives there have other names. The archives of `recent` change each day. `SHA256SUMS` has the two that we read, as they were on 2026-12-24, so a later download has another checksum. `fetch.py` compares the numbers of the day and not the archives.

@@ -29,7 +29,7 @@ What people do to air is a road on this chart (@fig:vap-roads-on-the-chart).
 
 - *Warming* goes to the right. The water stays, so the height stays. The lines of percent fall away under your finger.
 - *Cooling* goes to the left. When you touch the line of 100 percent, you turn and slide down along it. The height that you lose is the water that drips.
-- *Drying* goes down, when somebody keeps the temperature the same. A bed of dry grains catches water in this way. Without cooling the road also goes to the right, because the water gives its heat back when the grains catch it. That is at least 2.5 degrees for each gram taken from a kilogram of dry air.
+- *Drying* goes down, when somebody keeps the temperature the same. A bed of dry grains catches water in this way. Without cooling the road also goes to the right, because the water gives its heat back when the grains catch it. That is about 2.5 degrees or more for each gram taken from a kilogram of dry air.
 - *Wetting* with steam goes up. If you spray cold *water* into the air, the road goes up and to the left, because the water takes heat from the air when it evaporates. That is why a wet towel feels cool in the wind.
 
 ::: figure fig:vap-roads-on-the-chart {fig=t1-06-roads-on-the-chart width=1}
