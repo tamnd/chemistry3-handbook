@@ -1,0 +1,6 @@
+"branches": "nhánh"
+"ends": "kết thúc"
+"the level is 1": "mức là 1"
+"the level is 10": "mức là 10"
+"there is no level": "không có mức nào"
+"Three settings. Branches 1 and ends 2: the difference is minus 1 and the level is 1. Branches 1.9 and ends 2: the difference is minus 0.1 and the level is 10. Branches 2.1 and ends 2: the difference is 0.1 and there is no level.": "Ba cách đặt. Số nhánh 1 và số lần kết thúc 2: hiệu là âm 1 và mức là 1. Số nhánh 1,9 và số lần kết thúc 2: hiệu là âm 0,1 và mức là 10. Số nhánh 2,1 và số lần kết thúc 2: hiệu là 0,1 và không có mức nào."
