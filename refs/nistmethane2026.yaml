@@ -1,0 +1,11 @@
+key: nistmethane2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Methane"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C74828&Units=SI&Mask=1
+accessed: 2026-12-24
+open: true
+note: "Enthalpy of formation of the gas, -74.87 kJ/mol (Chase, 1998), and the Shomate equation of its heat capacity. The year is the year of reading."
+uses:
+  T1/09: "Heat of burning of methane, and what it takes to warm it."
