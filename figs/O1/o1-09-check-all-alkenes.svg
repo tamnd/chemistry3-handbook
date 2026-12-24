@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="98.72pt" viewBox="0 0 386.72 98.72">
 <!-- figure o1-09-check-all-alkenes from figs/O1/o1-09-check-all-alkenes.py, function check_alkenes; fig:eli-check-alkenes -->
-<metadata id="m3-figure">{"name": "o1-09-check-all-alkenes", "source": "figs/O1/o1-09-check-all-alkenes.py", "function": "check_alkenes", "labels": ["fig:eli-check-alkenes"], "sha256": "31a4cb9c67cf4fd3e8a41e75177409374ecec74267eab10acc0012e323a4b887", "kind": "structure", "alt": "Three skeletal formulas. A is 2-bromopentane, a chain of five carbon atoms with bromine on the second one. B is 1-bromo-1-methylcyclohexane, a ring of six with bromine and a methyl group on one atom. C is bromocyclohexane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-check-all-alkenes", "source": "figs/O1/o1-09-check-all-alkenes.py", "function": "check_alkenes", "labels": ["fig:eli-check-alkenes"], "sha256": "250003e44a52193d528ef371b0f97d89f2c2406123e636b68260d1f452da8d2f", "kind": "structure", "alt": "Three skeletal formulas. A is 2-bromopentane, a chain of five carbon atoms with bromine on the second one. B is 1-bromo-1-methylcyclohexane, a ring of six with bromine and a methyl group on one atom. C is bromocyclohexane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: bionumbersgenomes2026
+type: web
+title: "How big are genomes?"
+publisher: "Cell Biology by the Numbers, Ron Milo and Rob Phillips"
+year: 2026
+url: "https://book.bionumbers.org/how-big-are-genomes/"
+accessed: 2026-12-24
+open: true
+note: "Read for the length of the DNA of a human cell, about 2 m in a nucleus with a radius of a few micrometres."
+uses:
+  B1/12: "A check of the length of the DNA in a human cell."

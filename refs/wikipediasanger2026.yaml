@@ -6,6 +6,8 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Frederick_Sanger"
 accessed: 2026-12-24
 open: true
-note: "The two chains of insulin were read in 1951 and 1952, and the bridges in 1955."
+note: "The two chains of insulin were read in 1951 and 1952, and the bridges in 1955. Chapters 11 and 14 of O2 were written on 23 December 2026 with the version number 1379442193."
 uses:
   B1/04: "The history of the sequence of insulin."
+  O2/11: "The mark on the first amino acid, the order of insulin, the prize of 1958."
+  O2/14: "The mark on the first unit, and the two prizes."

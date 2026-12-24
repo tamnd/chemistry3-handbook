@@ -30,7 +30,7 @@ readout:
     unit: "pm"
     digits: 0
   - key: bend
-    label: {en: "Bend of the row, degrees", vi: "Độ gập của hàng, độ"}
+    label: {en: "Bend of the row, degrees", vi: "Độ uốn của hàng, độ"}
     digits: 0
 say:
   rest:
@@ -41,10 +41,10 @@ say:
     vi: "Hai nguyên tử ngoài cùng ra và vào với nhau. Năng lượng tăng ở cả hai phía, nên hàng dao động trở lại."
   bend:
     en: "The row bends by {bend} degrees. The energy rises, and the row swings back. There is a second bend, forward and back."
-    vi: "Hàng gập {bend} độ. Năng lượng tăng, và hàng dao động trở lại. Còn một kiểu gập thứ hai, ra trước và ra sau."
+    vi: "Hàng uốn {bend} độ. Năng lượng tăng, và hàng dao động trở lại. Còn một kiểu uốn thứ hai, ra trước và ra sau."
   over:
     en: "The middle atom goes from one partner to the other. The energy falls on both sides: this is the way over."
-    vi: "Nguyên tử ở giữa đi từ bạn này sang bạn kia. Năng lượng giảm ở cả hai phía: đây là đường qua đèo."
+    vi: "Nguyên tử ở giữa đi từ hạt này sang hạt kia. Năng lượng giảm ở cả hai phía: đây là con đường qua đèo."
 checks:
   - in: {kind: 1, go: 0, turn: 0}
     out: {a: 93, b: 93, bend: 0, e: 0, say: rest}

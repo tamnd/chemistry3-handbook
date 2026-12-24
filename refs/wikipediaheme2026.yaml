@@ -1,0 +1,11 @@
+key: wikipediaheme2026
+type: web
+title: "Heme"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Heme
+accessed: 2026-12-24
+open: true
+note: "The iron atom in the middle of a large ring with four nitrogen atoms. The papers that the page cites were not opened."
+uses:
+  O2/12: "The iron atom and the four nitrogen atoms that hold it."

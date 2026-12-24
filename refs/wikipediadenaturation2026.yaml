@@ -1,0 +1,11 @@
+key: wikipediadenaturation2026
+type: web
+title: "Denaturation (biochemistry)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Denaturation_(biochemistry)
+accessed: 2026-12-24
+open: true
+note: "Read for heat, acid and salts."
+uses:
+  B1/05: "The range of pH in which many proteins open."
