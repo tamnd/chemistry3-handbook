@@ -6,7 +6,7 @@ Why does a watched pot never boil? One answer is that you are impatient. The oth
 
 ## Heat has an account, too {#sec:tim-energy-account}
 
-In Chapter 8 a flow of energy went into a box, and the same flow came out again. In a kettle this is not so. Energy goes in, little comes out, and the difference stays inside. We see it as temperature.
+In @sec:enf-steady-account a flow of energy went into a box, and the same flow came out again. In a kettle this is not so. Energy goes in, little comes out, and the difference stays inside. We see it as temperature.
 
 ::: theorem thm:tim-energy (A temperature that changes)
 A box holds the mass $m$ of a liquid with the specific heat $c_p$. It is stirred well and has the temperature $T$ everywhere. Nothing flows in or out, nothing reacts, and nothing boils. The pressure is constant. Then
@@ -101,7 +101,7 @@ A start is also a time of danger. The report on Texas City quotes a guide for pl
 
 ## Heat in, and no way out {#sec:tim-closed}
 
-A last case has no crossing. In Chapter 8 there was a heat exchanger in Houston, in 2008. One side of it was closed off by valves, and there was liquid in it. On the other side steam went on heating. In the steady state it had carried away as much heat as came in. Now nothing carried it away.
+A last case has no crossing. In @sec:enf-houston there was a heat exchanger in Houston, in 2008. One side of it was closed off by valves, and there was liquid in it. On the other side steam went on heating. In the steady state it had carried away as much heat as came in. Now nothing carried it away.
 
 ::: figure fig:tim-closed-exchanger {fig=t1-10-closed-exchanger width=1}
 On the left the exchanger with its two flows: in is out. On the right the cold side is closed. The account of heat has an arrow in, no arrow out, and no end.

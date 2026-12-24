@@ -20,7 +20,7 @@ $$ \frac{\mathrm{d}m}{\mathrm{d}t} = \dot m_\mathrm{in} - \dot m_\mathrm{out} . 
 Here $\dot m_\mathrm{in}$ is the sum of all flows that go in, and $\dot m_\mathrm{out}$ is the sum of all flows that go out.
 :::
 
-Where does this come from? Take the account of Chapter 3 for a short time $\Delta t$. In come $\dot m_\mathrm{in}\,\Delta t$, and out go $\dot m_\mathrm{out}\,\Delta t$. The difference is stored. Divide it by $\Delta t$, and let the time get shorter and shorter. That is all.
+Where does this come from? Take the account of @sec:mbl-store for a short time $\Delta t$. In come $\dot m_\mathrm{in}\,\Delta t$, and out go $\dot m_\mathrm{out}\,\Delta t$. The difference is stored. Divide it by $\Delta t$, and let the time get shorter and shorter. That is all.
 
 Be careful with two signs that look alike. The $\dot m$ with its dot is a *flow*, something that crosses the line. The $\mathrm{d}m/\mathrm{d}t$ is a *change*, something that happens inside. They have the same unit, kilograms per hour, and still they are not the same thing. In a steady box the flows can be huge, and the change is zero.
 
@@ -41,7 +41,7 @@ Did you let the level fall from the first minute on, "because the tap brings les
 Three rules are enough for any such drawing:
 
 - *Inflow above outflow:* the level rises, however the inflow itself may move.
-- *The curves cross:* the level has a top or a bottom there.
+- *The curves cross:* the level has a top or a bottom there. You know this from the water tower of @sec:mbl-store.
 - *The area between the curves* is the water that is stored. In @fig:tim-flow-above-level-below the triangle has a height of 6 L/min and a length of 10 min, so $\frac{1}{2}\times 6 \times 10 = 30$ L. The content goes from 20 to 50 L.
 
 Now to your bath from the beginning of the chapter. You turned the tap down to half. *You cannot say what the level does.* If the drain takes 8 L/min and the tap goes from 20 to 10 L/min, the bath still fills. If the drain takes 12 L/min, it empties. The change in the inflow says nothing. You have to compare the inflow with the *outflow*.

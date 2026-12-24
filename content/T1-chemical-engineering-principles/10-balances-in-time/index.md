@@ -37,7 +37,7 @@ After this chapter you can:
 
 These are the answers. In question 1 it is nothing. Steady means that the content does not change, however much runs through. In question 2 it is 0.37 and 0.050. In question 3 it is a curve that falls fast at first and then more and more slowly. In equal times it loses equal *shares*: $y = y_0\,\mathrm{e}^{-kt}$ (@eq:req-exp).
 
-> **Stored is in minus out.** Chapter 3 has the whole line: what is stored is what goes in, minus what goes out, plus what is made, minus what is used up. In this chapter nothing reacts, except in the lungs of some people who sit in a room.
+> **Stored is in minus out.** The four terms of @sec:mbl-four-terms are the whole line: what is stored is what goes in, minus what goes out, plus what is made, minus what is used up. In this chapter nothing reacts, except in the lungs of some people who sit in a room.
 
 > **The slope.** $\mathrm{d}m/\mathrm{d}t$ says how fast $m$ changes at one moment, for example in kilograms per hour. In a drawing it is how steep the curve is at this place.
 
