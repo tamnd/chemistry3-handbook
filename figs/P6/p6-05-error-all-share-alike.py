@@ -27,10 +27,12 @@ def f(c):
             x += k * v
         words(c, x + 0.2, y, note, pos="right")
         if shake == R:
-            c.segment((x - k * R, y - 0.45), (x, y + 0.45), color="ink", width=1.6)
-            c.segment((x - k * R, y + 0.45), (x, y - 0.45), color="ink", width=1.6)
+            for u in (0, 1):                                 # a cross with a gap in the middle, where the word stands
+                for v in (-1, 1):
+                    p = (x - k * R * u, y + 0.45 * v)
+                    c.segment(p, (p[0] + 0.27 * k * R * (2 * u - 1), p[1] - 0.27 * 0.9 * v), color="ink", width=1.6)
         else:
-            words(c, x + 1.15, y, "the shaking sleeps: 0.01", pos="right", size=SMALL, color=ENERGY)
+            words(c, x + 1.05, y, "the shaking: 0.01", pos="right", size=SMALL, color=ENERGY)
     a = x0 + k * 20.81
     c.segment((a, 1.2), (a, 5.5), color=STORE, width=1.0, dash="dashed")
     words(c, a, 0.85, "the table: 20.8", size=SMALL, color=STORE)
