@@ -1,0 +1,12 @@
+key: galilei1898
+type: web
+authors: [Galileo Galilei]
+title: "Concerning an investigation on dice (Sopra le scoperte dei dadi)"
+publisher: Opere, volume 8, Barbera, Florence, pages 591-594
+year: 1898
+url: https://www.york.ac.uk/depts/maths/histstat/galileo.pdf
+accessed: 2026-12-24
+open: true
+note: English translation by E. H. Thorne, read in the copy of the University of York. It counts the 216 ways of three dice and finds 27 for the sum 10 and 25 for the sum 9. The year is that of the Italian edition, and the text does not say when it was written.
+uses:
+  P6/01: "The count of the ways of three dice for the sums 9 and 10, and the reason why somebody asked."
