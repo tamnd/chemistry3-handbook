@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure o2-07-malonyl-round from figs/O2/o2-07-malonyl-round.py, function way; fig:ald-malonyl -->
-<metadata id="m3-figure">{"name": "o2-07-malonyl-round", "source": "figs/O2/o2-07-malonyl-round.py", "function": "way", "labels": ["fig:ald-malonyl"], "sha256": "9053277edce7596789b7ea6e7576925345b05620b12eac150a10a1de4d429374", "kind": "mechanism", "alt": "Four fields. 1: a malonyl thioester with COO minus at its left end; the pair of O minus goes to a new C=O, the bond to the orange CH2 opens, and its pair goes to the C=C of an enolate. 2: the orange enolate attacks the blue C=O carbon of a chain on sulfur, S-Enz. 3: the pair of O minus comes back and S-Enz leaves. 4: the chain has a new C=O and two more carbon atoms, both orange, and hangs on S-R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-malonyl-round", "source": "figs/O2/o2-07-malonyl-round.py", "function": "way", "labels": ["fig:ald-malonyl"], "sha256": "be37f72a247eb1686636b1e76543e45faf34df05a3c2118f4232da14e4644497", "kind": "mechanism", "alt": "Four fields. 1: a malonyl thioester with COO minus at its left end; the pair of O minus goes to a new C=O, the bond to the orange CH2 opens, and its pair goes to the C=C of an enolate. 2: the orange enolate attacks the blue C=O carbon of a chain on sulfur, S-Enz. 3: the pair of O minus comes back and S-Enz leaves. 4: the chain has a new C=O and two more carbon atoms, both orange, and hangs on S-R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

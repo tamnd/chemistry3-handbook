@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-07-aldol-beside-claisen from figs/O2/o2-07-aldol-beside-claisen.py, function beside; fig:ald-beside -->
-<metadata id="m3-figure">{"name": "o2-07-aldol-beside-claisen", "source": "figs/O2/o2-07-aldol-beside-claisen.py", "function": "beside", "labels": ["fig:ald-beside"], "sha256": "398fbf1847cd47ef2dde9abbd9de8ea49c098a23ed5e0eba6c3cc017168bd295", "kind": "mechanism", "alt": "Two rows of three fields. Upper row, aldol: a base takes a proton, the enolate attacks the C=O of an aldehyde, and O minus takes a proton from water, so an OH stays. Lower row, Claisen: a base takes a proton, the enolate attacks the C=O of an ester, and the pair of O minus comes down while OEt leaves, so a C=O stays. The first two fields of both rows have the same moves, H and E."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-aldol-beside-claisen", "source": "figs/O2/o2-07-aldol-beside-claisen.py", "function": "beside", "labels": ["fig:ald-beside"], "sha256": "791dedd1745071ee1586c9ad9fa44e181938af97a74ee34a45eeea2a312aca74", "kind": "mechanism", "alt": "Two rows of three fields. Upper row, aldol: a base takes a proton, the enolate attacks the C=O of an aldehyde, and O minus takes a proton from water, so an OH stays. Lower row, Claisen: a base takes a proton, the enolate attacks the C=O of an ester, and the pair of O minus comes down while OEt leaves, so a C=O stays. The first two fields of both rows have the same moves, H and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

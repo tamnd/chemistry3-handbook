@@ -146,6 +146,23 @@ def piece(c, record, k, x, y, change=(), names=None, shade=(), new=(), bond=0.8,
     return d, at
 
 
+def phenyl(c, x, y, b, tail=1, colour=None, r=0.25, h=None):
+    """A benzene ring with its middle at (x, y) and CHO (tail = 1) or CH=CH-CHO (tail = 3). The atoms are 1 to 6, with 1 at the tail, then 7 and so on;
+    the O atom is 20. Gives the drawing and the place of an atom."""
+    xy = {j + 1: (np.cos(np.pi * (j / 3 + 1 / 6)), np.sin(np.pi * (j / 3 + 1 / 6))) for j in range(6)}
+    q = np.array(xy[1])
+    for k in range(tail):
+        q = q + (S, 0.5 if k % 2 == 0 else -0.5)
+        xy[7 + k] = tuple(q)
+    xy[20] = (q[0], q[1] + 1)
+    chainpart = "[CH:7](=[O:20])" if tail == 1 else "[CH:7]=[CH:8][CH:9](=[O:20])"
+    d, at = general(c, f"[C:1]1({chainpart})=[CH:2][CH:3]=[CH:4][CH:5]=[CH:6]1", x + b * S, y + b / 2, xy=xy, bond=b, letters=[6 + tail], anchor=1)
+    if colour:
+        for u, v in ((1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 1), (1, 7)):
+            band(c, [at(u), at(v)], colour, r)
+    return d, at
+
+
 ET = [("[CH2:22][CH3:23]", "[CH3:22]"), ("[CH2:24][CH3:25]", "[CH3:24]"), ("[CH3:20][CH2:21]", "[CH3:21]"), ("[CH3:25][CH2:24]", "[CH3:24]")]
 ETS = {21: "Et", 22: "Et", 24: "Et"}
 
@@ -172,5 +189,5 @@ def roles(c, x, y, gap=0.0):
 
 
 __all__ = ["CENTRE", "ET", "ETS", "FULL", "GIVE", "RIGHT", "RT10", "S", "TAKE", "WRONG", "alpha", "axis", "backward", "band", "bent", "both", "chain", "cross", "cutline", "fields", "figure",
-           "frame", "general", "hook", "lettered", "molecules", "move", "np", "page", "panel", "piece", "roles", "say", "scene", "shades", "smooth", "step", "tag",
+           "frame", "general", "hook", "lettered", "molecules", "move", "np", "page", "panel", "phenyl", "piece", "roles", "say", "scene", "shades", "smooth", "step", "tag",
            "tint", "word"]
