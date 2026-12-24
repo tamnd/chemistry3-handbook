@@ -88,7 +88,9 @@ With −72 mV one gets 0.019, and with −68 mV 0.027. Two millivolts move the a
 | 0.01 | −77.8 | −63.1 | −71.5 |
 | 0.04 | −62.2 | −53.1 | −49.8 |
 
-Potassium counts most in the first wall: 18.5 mV, 26.73 times ln 2. Sodium counts most in the last one. The numerator is $4 + 145p$. For $p = 0.01$ the two terms are 4 and 1.45, and for 0.04 they are 4 and 5.8. The larger term is the one whose doubling you feel.
+Potassium counts most in the first wall: 18.5 mV, 26.73 times ln 2. Sodium counts most in the last one. The numerator is $4 + 145p$. For $p = 0.01$ the two terms are 4 and 1.45, and for 0.04 they are 4 and 5.8. The larger term is the one whose doubling the voltage follows most.
+
+This is a computation for one wall, and no harmless change for a person. The normal range in the blood is 3.7 to 5.2 mmol/L [@medlinepluspotassiumtest2025]. A value of 8 mmol/L is far above it. This is an emergency, because the heartbeat can become too slow or stop [@medlinepluspotassium2025].
 :::
 
 ::: solution exr:wal-strong-salt
