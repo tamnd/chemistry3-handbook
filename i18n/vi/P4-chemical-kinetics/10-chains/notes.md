@@ -22,7 +22,7 @@ Làm sao bạn biết rằng một danh sách giai đoạn đã đủ? Với hyd
 
 ## Từ đây đi tiếp
 
-Ở Chương 11, người giúp việc trở về sau mỗi vòng, và điều đó làm nó thành một chất xúc tác. Chương 14 có những phản ứng mà một sản phẩm tạo ra thêm chính nó, và chúng dao động qua lại. O1 quay cũng cái bánh xe ấy trên carbon (@sec:rad-rest). M1 dùng nó để làm chất dẻo, và ở đó một dây chuyền dài là một phân tử dài. E5 có những ngọn lửa như một môn khoa học. S13 có dây chuyền mà các hạt mang là neutron.
+Ở Chương 11, chất giúp việc trở về sau mỗi vòng, và điều đó làm nó thành một chất xúc tác. Chương 14 có những phản ứng mà một sản phẩm tạo ra thêm chính nó, và chúng dao động qua lại. O1 quay cũng cái bánh xe ấy trên carbon (@sec:rad-rest). M1 dùng nó để làm chất dẻo, và ở đó một dây chuyền dài là một phân tử dài. E5 có những ngọn lửa như một môn khoa học. S13 có dây chuyền mà các hạt mang là neutron.
 
 ## Những cuốn sách khác
 
