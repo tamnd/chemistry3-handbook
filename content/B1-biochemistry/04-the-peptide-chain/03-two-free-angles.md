@@ -15,7 +15,7 @@ A chain as a row of stiff cards. Each card is one link with six atoms. At each c
 At a corner two bonds can turn, and no more. One goes from N to the α carbon and lies in the card before. The other goes from the α carbon to C and lies in the card after. Tell me the two angles at each corner, and I can build the whole backbone.
 
 ::: definition def:pep-backbone-angles (The angles φ and ψ) {lean="none: a definition"}
-For one residue, **φ** is the dihedral angle of the four atoms C (of the residue before), N, α carbon, C. It belongs to the bond N to α carbon. **ψ** is the dihedral angle of N, α carbon, C, N (of the residue after). It belongs to the bond α carbon to C. Both go from $-180°$ to $+180°$, with the sign of @def:vec-dihedral: look along the middle bond, and clockwise is plus.
+For one residue, *φ* is the dihedral angle of the four atoms C (of the residue before), N, α carbon, C. It belongs to the bond N to α carbon. *ψ* is the dihedral angle of N, α carbon, C, N (of the residue after). It belongs to the bond α carbon to C. Both go from $-180°$ to $+180°$, with the sign of @def:vec-dihedral: look along the middle bond, and clockwise is plus.
 :::
 
 A chain of 76 residues has 227 bonds in its backbone, and still you need only about 150 angles for its shape. The third kind of bond is always near 180°.
@@ -35,7 +35,7 @@ In the crystal the first and the last α carbon of ubiquitin are 37 Å apart. Ho
 Two free angles, each with 360°: is each pair possible? Try it (@fig:pep-turn). Take a residue in the middle of a chain and turn φ and ψ in steps. At most settings an O runs into another O, or an H into a carbon. Two atoms without a bond cannot come as close as they like. For each pair of elements there is a distance at which they push each other away.
 
 ::: figure fig:pep-turn {fig=b1-04-turn-phi-psi interactive=b1-04-turn-phi-psi width=0.9}
-An alanine between two links. Step through the two angles. Where atoms come too close, a line joins them. Computed with the limits of @tbl:pep-limits.
+An alanine between two links. Step through the two angles. Where atoms come too close, a line joins them. Computed with the limits of the table in @sec:pep-bumps.
 :::
 
 In 1963 Ramachandran, Ramakrishnan and Sasisekharan in Madras, now Chennai, made a list of the smallest distances that they had found in crystals of small molecules [@ramachandran1963]. It has two columns. The first is the distance that atoms keep in most crystals. The second is the closest that is seen now and then.
@@ -53,12 +53,12 @@ In 1963 Ramachandran, Ramakrishnan and Sasisekharan in Madras, now Chennai, made
 | N and H | 2.40 | 2.20 |
 | H and H | 2.00 | 1.90 |
 
-Table: The smallest distances between atoms without a bond, in Å [@ramachandran1963]. {#tbl:pep-limits}
+Table: The smallest distances between atoms without a bond, in Å [@ramachandran1963].
 
 Now you can do what they did, and a computer does it in a second. Build two links with an α carbon between them. Set φ and ψ. Measure all distances between atoms that are four or more bonds apart. If one is below the outer limit, the pair of angles is out. Then take the next pair. @fig:pep-bump-map is the result.
 
 ::: figure fig:pep-bump-map {fig=b1-04-bump-map width=1}
-Which pairs of angles fit. *Left:* a residue with a carbon as its side chain. *Right:* glycine. Dark areas fit with the usual limits, light areas only with the outer ones. The white rest is closed. Computed in steps of 2° with @tbl:pep-limits.
+Which pairs of angles fit. *Left:* a residue with a carbon as its side chain. *Right:* glycine. Dark areas fit with the usual limits, light areas only with the outer ones. The white rest is closed. Computed in steps of 2° with the table of smallest distances.
 :::
 
 For a residue with a side chain 31 % of all pairs fit, and with the usual limits it is only 12 %. The windows are where the two cards turn their edges away from each other *and* from the side chain. It is a map of a country in which most of the land is under water.

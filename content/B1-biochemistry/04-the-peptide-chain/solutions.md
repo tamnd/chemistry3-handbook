@@ -132,7 +132,7 @@ P is in the crowd of the helix. Any residue may stand there.
 
 Q is closed for a side chain and open for glycine. If the letter there is G, all is well. If it is not, you need a good reason.
 
-R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The first suspect is the model: at a place where the measured picture is blurred, somebody has put the chain in wrongly. So go back to the data. It can still be real. A protein can hold one residue in a bad shape if the rest of the fold pays for it. But then the measured picture must show it clearly.
+R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The first suspect is the model: at a place where the measured picture is blurred, somebody has put the chain in wrongly. So go back to the data. It can still be real. A protein can hold one residue in a bad shape if the rest of the fold pays for it. But then the measured picture must show it without doubt.
 :::
 
 ::: answer exr:pep-pairings
@@ -161,13 +161,15 @@ R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The
 (c) Water attacks the carbon of a C=O. There is no C=O any more, and a bond C-N next to two H does not react with water in this way. The link would last much longer.
 :::
 
+::: hint exr:pep-one-day
+For a short time the share that is cut is $k\,t$, or $0.693\,t/t_{1/2}$.
+:::
+
 ::: answer exr:pep-one-day
 (a) $9 \times 10^{8}$. (b) About 4000. (c) One protein of 700; nothing. (d) With enzymes.
 :::
 
 ::: solution exr:pep-one-day
-*Hint: for a short time the share that is cut is $k\,t$, or $0.693\,t/t_{1/2}$.*
-
 (a) $3.0 \times 10^{6} \times 299 = 9.0 \times 10^{8}$.
 
 (b) One day is $1/(400 \times 365.25) = 6.8 \times 10^{-6}$ of the half life. The share is $0.693 \times 6.8 \times 10^{-6} = 4.7 \times 10^{-6}$. So about 4300 links are cut.
@@ -177,13 +179,15 @@ R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The
 (d) It has enzymes that make the cut faster, and it uses them only where it has to. If the bond were quick to break without them, no cell could choose.
 :::
 
+::: hint exr:pep-screw-distances
+Look down the axis for one part of the distance, and from the side for the other.
+:::
+
 ::: answer exr:pep-screw-distances
 (a) 1.5 Å and 100°. (c) 3.83, 5.43, 5.05 and 6.20 Å.
 :::
 
 ::: solution exr:pep-screw-distances
-*Hint: look down the axis for one part of the distance, and from the side for the other.*
-
 (a) $h = 5.4/3.6 = 1.5$ Å and $\theta = 360°/3.6 = 100°$.
 
 (b) Look down the axis. The two α carbons are two points on a circle, and the angle between them is $k\theta$. Their distance in this view is the chord $2r\sin(k\theta/2)$. Along the axis they are $kh$ apart. The two parts are at right angles, so you add the squares.
@@ -193,13 +197,15 @@ R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The
 (d) After two steps of 100° the chain is on the other side of the cylinder. After three steps it has come most of the way round, to 300°, and stands above the start again.
 :::
 
+::: hint exr:pep-open-edges
+In an antiparallel pair every second residue of a strand has both its bonds with this neighbour.
+:::
+
 ::: answer exr:pep-open-edges
 (a) About eight for each pair of neighbours, and about 16 groups without a partner. (b) They can join and go on as one sheet.
 :::
 
 ::: solution exr:pep-open-edges
-*Hint: in an antiparallel pair every second residue of a strand has both its bonds with this neighbour.*
-
 (a) In each strand half of the residues point their N-H and C=O to the one side, and the other half to the other side. So four residues of a strand face its neighbour with two bonds each, about 8 bonds for a pair. An edge strand has four residues with nobody beside them, that is 4 N-H and 4 C=O. With two edges, 16 groups are open.
 
 (b) The two edges can bond with each other, and one long sheet goes through both proteins. A cell can use this to join two proteins on purpose. When proteins that should stay apart do it again and again, they form fibres that do not dissolve, and that is a danger. Chapter 5 comes back to it.
@@ -207,13 +213,15 @@ R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The
 (c) Three of many: a proline on the edge strand, which has no H to give. A charged side chain such as Lys in the edge strand, so that two edges with plus charges push each other away. Or no edge at all: the sheet is rolled into a barrel, and the last strand bonds with the first one. A helix or a loop that lies over the edge is also good.
 :::
 
+::: hint exr:pep-two-windows
+The choices multiply, as in @eq:pep-chain-count.
+:::
+
 ::: answer exr:pep-two-windows
 (a) $1.9 \times 10^{22}$. (b) About 600 years. (c) $2 \times 10^{35}$ shapes, about $6 \times 10^{15}$ years. (d) The chain does *not* try them all.
 :::
 
 ::: solution exr:pep-two-windows
-*Hint: the choices multiply, as in @eq:pep-chain-count.*
-
 (a) $2^{74} = 1.9 \times 10^{22}$.
 
 (b) $1.9 \times 10^{22}/10^{12} = 1.9 \times 10^{10}$ s. A year has $3.16 \times 10^{7}$ s, so it is 600 years.
@@ -223,13 +231,15 @@ R is closed for both. Two atoms would be 0.5 Å closer than the outer limit. The
 (d) "The chain tries all of them." A small change in the number of places changes the time by a factor of $10^{13}$, so no exact number can save the idea. The chain must have a way that leads downhill, and Chapter 5 is about this way.
 :::
 
+::: hint exr:pep-hair-and-silk
+Cut the thread in your mind into the part that changes and the part that does not.
+:::
+
 ::: answer exr:pep-hair-and-silk
 (a) $f = 0.15$ and $f = 0.25$. (b) By 10 % at most. (c) Bridges between the chains. (d) It is the strongest of the four rows.
 :::
 
 ::: solution exr:pep-hair-and-silk
-*Hint: cut the thread in your mind into the part that changes and the part that does not.*
-
 (a) The part $1 - f$ keeps its length. The part $f$ gets longer by $3.3/1.5 = 2.2$. The new length is $(1 - f) + 2.2f = 1 + 1.2f$. For 1.18 this gives $f = 0.15$, and for 1.30 it gives $f = 0.25$. A real hair has more helix than this, and not all of it opens.
 
 (b) $3.64/3.3 = 1.10$, so 10 % at most, and that would need a large force. Silk gets 20 % longer before it breaks. So at least half of this comes from the parts *between* the sheets, which have no regular shape.

@@ -52,7 +52,7 @@ And proline breaks the pattern. Its N has no H, so it gives no hydrogen bond. It
 
 ## The sheet {#sec:pep-sheet}
 
-The other crowd on the map is near $-110°$ and $+135°$. With this pair the screw is pulled out so far that it is nearly flat. It is a zigzag with about 3.3 Å for each residue, and it is called a *β strand*. One strand alone has no partners: its N-H and C=O point sideways, to the left and to the right in turn. But put a second strand beside it, and they meet.
+The other crowd on the map is near $-110°$ and $+135°$. With this pair the screw is pulled out so far that it is nearly flat. It is a zigzag with about 3.3 Å for each residue, and it is called a *β strand*. One strand by itself has no partners: its N-H and C=O point sideways, to the left and to the right in turn. But put a second strand beside it, and they meet.
 
 ::: definition def:pep-beta-sheet (β sheet) {lean="none: a definition"}
 A **β sheet** is made of two or more stretched parts of a chain, or of several chains, side by side, with hydrogen bonds from the N-H of one strand to the C=O of its neighbour. The strands can run in opposite directions (*antiparallel*) or in the same direction (*parallel*).

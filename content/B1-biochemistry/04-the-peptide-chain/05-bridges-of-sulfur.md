@@ -45,7 +45,7 @@ Keratin in human hair has much cysteine, about 14 %, and most of it is in bridge
 
 Nails and hooves have even more bridges, and they are hard. The keratin of a feather is built from β sheets, and it has bridges too. A hairdresser who makes a lasting wave has the bridges opened, winds the hair, and has them closed again in new places. This is a chemical reaction on a person, and it is work for somebody who has learned it.
 
-Silk has nearly no cysteine. It is held by its sheets alone.
+Silk has nearly no cysteine. Only its sheets hold it.
 
 Inside a cell you find few of these bridges. The cell keeps a stock of small thiols there, and they give electrons to every S-S that appears. Cysteine stays as SH. Bridges belong to proteins that leave the cell: to insulin in the blood, to lysozyme in the white of an egg, to hair. Outside it can be dry, warm or sour, and there is no cell to help. There a strong bridge is worth its price.
 

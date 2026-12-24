@@ -8,7 +8,7 @@ Look at a hair, a feather and a thread of silk (@fig:pep-opening). All three are
 A hair, a feather and a thread of silk from a cocoon, as a drawing after what a lens shows. The three scales are not the same.
 :::
 
-You can feel the first half of this. A hair that has come out in the comb is enough. Hold it at both ends and pull slowly: it gives a little, like a very hard spring. Now make it wet and pull again. It gives sooner. Here is what people measured with instruments [@paquin2006; @plaza2008].
+You can feel the first half of this. A hair that has come out in the comb is enough. Hold it at both ends and pull slowly: it gives a little, like a hard spring. Now make it wet and pull again. It gives sooner. Here is what people measured with instruments [@paquin2006; @plaza2008].
 
 | Thread | Stiffness, GPa | It breaks at a load of, MPa | What happens when it gets longer |
 | ---------------- | ------ | ------ | ------------------------------------------ |

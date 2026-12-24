@@ -75,7 +75,7 @@ Take 400 years for the half life of one link. What is the rate constant? How man
 A long chain has many links, and *one* cut makes two pieces of it. With $n$ links the whole chain has $n$ chances, so its half life is $n$ times shorter. A chain with the 75 links of ubiquitin would have a half life of $400/75 = 5.3$ years in plain water (@fig:pep-life).
 
 ::: figure fig:pep-life {fig=b1-04-how-long-it-lasts width=0.9}
-How long a whole chain lasts in water at 25 °C before half of all chains have a first cut. Computed as 400 years divided by the number of links. Water alone is meant, without an enzyme.
+How long a whole chain lasts in water at 25 °C before half of all chains have a first cut. Computed as 400 years divided by the number of links. Plain water is meant, without an enzyme.
 :::
 
 This slowness is a gift. A protein stays whole for as long as a cell needs it, and nobody has to repair it each hour. But a stomach has to take proteins apart in a few hours. It has *enzymes* for this, and they make the same reaction faster by a factor of many billions. Chapter 7 opens with this number.

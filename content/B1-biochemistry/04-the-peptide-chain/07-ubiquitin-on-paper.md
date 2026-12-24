@@ -36,7 +36,7 @@ The angles are computed from the places of the atoms in the file 1UBQ and rounde
 | Asn 25 | −65 | −44 | Leu 50 | −80 | 138 | Gly 75 | 120 | 126 |
 | Val 26 | −58 | −46 | Glu 51 | −102 | 140 |  | |  |
 
-Table: The angles φ and ψ of ubiquitin, in degrees. {#tbl:pep-angles}
+Table: The angles φ and ψ of ubiquitin, in degrees.
 
 1. *The axes.* Draw a square of 18 cm by 18 cm. One centimetre is 20°. φ goes from $-180°$ at the left to $+180°$ at the right, and ψ from $-180°$ at the bottom to $+180°$ at the top (@fig:pep-lab-plot).
 2. *Residues 2 to 17.* Put a blue cross for each. Most of them lie together. Which three do not? Where in the chain are they?

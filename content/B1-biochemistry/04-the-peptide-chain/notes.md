@@ -14,7 +14,7 @@ In the same years Sanger read the letters of insulin. Before him it was usual to
 
 ## One open question
 
-What is a hydrogen bond inside a protein worth? In the folded chain an N-H holds a C=O. In the open chain both hold water. What counts is the difference of two large numbers that are nearly equal. A small error in one of them can change even the sign. You will meet this difference again in Chapter 5, and it is one reason why it is hard to compute from the letters alone how firmly a protein is folded.
+What is a hydrogen bond inside a protein worth? In the folded chain an N-H holds a C=O. In the open chain both hold water. What counts is the difference of two large numbers that are nearly equal. A small error in one of them can change even the sign. You will meet this difference again in Chapter 5, and it is one reason why it is hard to compute from nothing but the letters how firmly a protein is folded.
 
 ## Where it goes
 
