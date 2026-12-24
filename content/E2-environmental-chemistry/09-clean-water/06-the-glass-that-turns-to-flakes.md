@@ -51,14 +51,14 @@ The row of five cups at the start, and how you read a line of print through a cu
 
 | | A nothing | B 1 g | C 3 g | D 10 g | S salt |
 | --- | --- | --- | --- | --- | --- |
-| Computed pH | that of your tap | 5.1 to 6.0 | 4.3 to 4.8 | 3.8 to 4.1 | that of your tap |
+| Computed pH | that of your tap | 4.7 to 5.8 | 4.1 to 4.6 | 3.5 to 3.9 | that of your tap |
 | after 1 minute | | | | | |
 | after 10 minutes | | | | | |
 | after 60 minutes | | | | | |
 
 :::
 
-We computed the pH for tap waters with 2 to 5 mmol of hydrogencarbonate in a litre, with vinegar of 5 percent and without the milk. Soft water falls lower, and then even cup B may show flakes.
+We computed the pH for tap waters with 2 to 5 mmol of hydrogencarbonate in a litre, with vinegar of 5 percent and without the milk. Milk takes up some of the acid too, so your cups lie a little higher. Soft water falls lowest, and then even cup B may show flakes.
 
 ## What you see, what the particles do, what the symbols say
 

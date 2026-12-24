@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure e2-09-four-ways-to-kill-a-germ from figs/E2/e2-09-works.py, function ways; fig:tap-four-ways -->
-<metadata id="m3-figure">{"name": "e2-09-four-ways-to-kill-a-germ", "source": "figs/E2/e2-09-works.py", "function": "ways", "labels": ["fig:tap-four-ways"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "A table of marks for four ways. Strong against bacteria: chlorine yes, chloramine partly, ozone yes, ultraviolet light yes. Against parasites in a shell: no, no, yes, yes. Something is left for the pipe: yes, yes, no, no. By-products: yes, partly, partly, no."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-four-ways-to-kill-a-germ", "source": "figs/E2/e2-09-works.py", "function": "ways", "labels": ["fig:tap-four-ways"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "alt": "A table of marks for four ways. Strong against bacteria: chlorine yes, chloramine partly, ozone yes, ultraviolet light yes. Against parasites in a shell: no, no, yes, yes. Something is left for the pipe: yes, yes, no, no. By-products: yes, partly, partly, no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

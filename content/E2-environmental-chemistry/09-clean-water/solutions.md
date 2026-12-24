@@ -103,13 +103,13 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 :::
 
 ::: answer exr:tap-hot-stones
-1. The leaf and the grain of sand. 2. 20 kWh. 3. 990,000 kWh, twice as much as a house uses, and that for each person. 4. Nothing. 5. Your own sentence.
+1. The leaf and the grain of sand. 2. 20 kWh. 3. 990,000 kWh in a day. For each person this is 20 kWh, twice what a whole house uses for electricity. 4. Nothing. 5. Your own sentence.
 :::
 
 ::: solution exr:tap-hot-stones
 1. The leaf and the grain of sand. Clay and germ are a hundred times smaller than the gap.
 2. $200 \times 4186 \times 85 = 7.1\times 10^{7}$ J, or 20 kWh.
-3. 990,000 kWh in a day. It is twice the electricity of a house for each *person*.
+3. 990,000 kWh in a day. For each person this is 20 kWh, twice what a whole house uses for electricity.
 4. Nothing does. The next dirty cup brings new germs.
 5. For example: "It takes the germs out of the water of all, also of those who have no wood and no time, and it guards the water on its way."
 :::

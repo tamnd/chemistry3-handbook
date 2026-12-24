@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure e2-09-check-step from figs/E2/e2-09-works.py, function missing; fig:tap-check-step -->
-<metadata id="m3-figure">{"name": "e2-09-check-step", "source": "figs/E2/e2-09-works.py", "function": "missing", "labels": ["fig:tap-check-step"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "A works with six places in a row: a grid, salt, settling, an empty dashed box with a question mark, chlorine, and a covered tank."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-check-step", "source": "figs/E2/e2-09-works.py", "function": "missing", "labels": ["fig:tap-check-step"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "alt": "A works with six places in a row: a grid, salt, settling, an empty dashed box with a question mark, chlorine, and a covered tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,7 @@ Read the figure with three questions.
 
 *What does New York say?* It had 17 deaths in a mean year of the same period, long before chlorine. Its water came out of hills with few people. The best filter is a river that nobody has used before you.
 
-There was no day on which typhoid ended. The first week without a death from it came, and then a second one, and at the end a whole year with two. No bell rang for it.
+There was no day on which typhoid ended. Look at the weeks instead. In 1906 only 2 of 52 weeks passed without a death from it in Cincinnati. In 1908 it was 18 weeks, in 1915 it was 29, in 1923 it was 42, and in 1931 it was 50 [@phillips2020]. A week without typhoid was rare at first, and at the end it was the rule. No bell rang for it.
 
 ## The strong form and the weak form {#sec:tap-hocl}
 
@@ -94,7 +94,7 @@ Mark Anderson, Kerwin Charles and Daniel Rees did the sum again in 2022, with 25
 
 What do the two *agree* on? That filters saved infants. What they quarrel about is how many, and how much is left for chlorine. On typhoid by itself the paper with our data found a clear direction: the more a city had spent on water and sewers, the less typhoid spread in it [@phillips2020].
 
-Keep the two questions apart. "Does chlorine stop typhoid bacteria?" is a question for a laboratory, and it is answered. "How many of the lives saved between 1900 and 1940 were saved by water?" is a question for a statistician. That one is open.
+Keep the two questions apart. "Does chlorine stop a germ, and how fast?" is a question for a laboratory, and there it has an answer for each germ. "How many of the lives saved between 1900 and 1940 were saved by water?" is a question for a statistician. That one is open.
 
 ::: check chk:tap-chlorine
 @fig:tap-check-chlorine shows two works with the same amount of chlorine in each litre.

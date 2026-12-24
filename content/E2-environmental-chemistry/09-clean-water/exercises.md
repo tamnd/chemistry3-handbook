@@ -127,7 +127,7 @@ How large must a settling tank be for a town? @fig:tap-problem-tank shows one fr
 
 1. Estimate the water of a town of 50,000 people in a day, and turn it into m³/s.
 2. A floc starts at the upper left corner. The tank has the depth $h$ and the area $A$, and the flow is $Q$. How long is the floc in the tank? How fast must it sink so that it just reaches the ground?
-3. The depth has dropped out of your result. What does that mean? Allen Hazen saw it in 1904.
+3. The depth has dropped out of your result. What does that mean?
 4. Which area do you need for the floc of @ex:tap-clay, with 1.4 mm/s?
 5. Which area would you need for a grain of clay of 1 µm without any salt? A football field has about 7000 m².
 6. Real works take a larger area than question 4 says. Give two reasons.

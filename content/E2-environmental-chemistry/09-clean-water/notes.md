@@ -21,7 +21,7 @@ The first people who had chlorine in their tap water got it in an emergency. Mai
 - **p$K_\mathrm{a}$ of HOCl, 7.55.** We computed it from the free energies in the table of Wagman and colleagues, for 25 °C. Other books print 7.53 or 7.54. At pH 8 this changes the share from 26.2 to 25.3 percent. In cold water it is a little higher.
 - **Stokes.** We used a density of 2650 kg/m³ for the rock, 1000 for the water and 1.0 mPa s. Real clay is flat and not round, so it sinks more slowly still. The floc with 10 kg/m³ is our example and no measurement.
 - **Heat motion.** $D = k_\mathrm{B}T/(3\pi\eta d)$ gives $4.3\times 10^{-12}$ m²/s for 0.1 µm at 20 °C.
-- **Typhoid.** The deaths and the people are from the files of Phillips and colleagues. A few weeks were missing in the old reports, and the authors filled them with a model. The dates are from their table.
+- **Typhoid.** The deaths and the people are from the files of Phillips and colleagues. A few weeks were missing in the old reports, and the authors filled them with a model. We counted the weeks without a death only in years in which every number is whole, so nothing was filled in there. The dates are from their table.
 - **Rennes.** All numbers come from the service Hub'Eau, read on 24 December 2026. The service can correct its data later.
 - **The two dangers.** 43.4 is the mean of the yearly rates from 1889 to 1907. 1.6 is 6561 cases divided by 404.7 million people over 20. The authors give a range from 3389 to 9537, so from 0.8 to 2.4.
 - **Kill by ozone and by chlorine.** The numbers are read from the summary of a paper of 1990 on one parasite, for 90 percent. The products of concentration and time are ours. The law with the plain product is a rough rule.

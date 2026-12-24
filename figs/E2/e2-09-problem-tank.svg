@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e2-09-problem-tank from figs/E2/e2-09-works.py, function tank; fig:tap-problem-tank -->
-<metadata id="m3-figure">{"name": "e2-09-problem-tank", "source": "figs/E2/e2-09-works.py", "function": "tank", "labels": ["fig:tap-problem-tank"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "A long tank from the side, full of water. The water comes in on the left with the flow Q and flows off over the edge on the right. The depth is h. The way of one floc runs as a slanting line from the upper left corner to the ground at the far end."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-problem-tank", "source": "figs/E2/e2-09-works.py", "function": "tank", "labels": ["fig:tap-problem-tank"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "alt": "A long tank from the side, full of water. The water comes in on the left with the flow Q and flows off over the edge on the right. The depth is h. The way of one floc runs as a slanting line from the upper left corner to the ground at the far end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

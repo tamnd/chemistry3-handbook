@@ -50,8 +50,8 @@ Each chapter of this volume closes with its account. What was measured, what was
 
 | Question | Measured | Calculated | Still argued about |
 | --- | --- | --- | --- |
-| Does chlorine stop typhoid bacteria? | yes, in laboratories, and typhoid fell from 43 to 7 deaths for 100,000 people a year in Cincinnati | the share of HOCl from the pH | no |
-| What did clean water do for whole towns? | the deaths of each year and the dates of the works | nearly half of the fall of all deaths [@cutler2005], or a part of that of the infants only [@anderson2022] | the two answers stand side by side; it is a question of history |
+| Does chlorine stop germs? | the same share of them in each stretch of time, but the parasite with the shell needs about 7200 units of concentration times minutes [@korich1990] | the share of HOCl from the pH | no |
+| What did clean water do for whole towns? | the deaths of each year and the dates of the works; in Cincinnati from 43 for 100,000 people a year before 1908 to 7 after it | nearly half of the fall of all deaths [@cutler2005], or a part of that of the infants only [@anderson2022] | the two answers stand side by side; it is a question of history |
 | Does chlorine make new substances? | yes, 17.6 µg/L of trihalomethanes as the middle value in Rennes in 2025 | about 60 mg in a year at the limit of the United States | no |
 | Do these by-products harm people? | a ratio of 1.24 in men and 0.95 in women [@villanueva2004] | 6561 cases a year in Europe, if the link is a cause [@evlampidou2020] | **how much risk the by-products of chlorine carry** |
 

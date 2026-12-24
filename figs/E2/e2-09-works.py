@@ -251,7 +251,7 @@ def smooth(points, n=14):
 
 
 @figure("e2-09-membrane", size=(FULL, 2.7), kind="drawing",
-        alt="Three walls beside each other. Sand with gaps of ten to the minus four metres holds large flocs. A membrane with openings of ten to the minus eight metres holds a germ, and ions pass. A membrane with openings of ten to the minus nine metres holds ions, and only water passes.")
+        alt="Three walls beside each other. Sand with gaps of ten to the minus four metres holds large flocs. A membrane with openings of ten to the minus eight metres holds a germ, and ions pass. A membrane with openings of ten to the minus nine metres holds ions, and water passes with few ions.")
 def membrane(c):
     page(c, FULL, 2.7)
     names = (("sand", -4, "holds what sticks"), ("membrane for germs", -8, "holds germs"), ("membrane for salt", -9, "holds nearly all ions"))
@@ -282,7 +282,7 @@ def membrane(c):
                 ion(c, x0 + a, b, 0.11)
         for a in (0.83, 3.29) if k == 0 else (0.6, 3.4):
             c.arrow((x0 + a, 3.35 if k == 0 else 3.6), (x0 + a, 2.2), color=WATER, width=1.6)
-    words(c, 11.15, 2.55, "only water", WATER, size=FINE)
+    words(c, 11.15, 2.55, "water", WATER, size=FINE)
 
 
 @figure("e2-09-carbon-pore", size=(FULL, 2.6), kind="drawing",

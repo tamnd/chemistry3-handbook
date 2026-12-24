@@ -12,7 +12,7 @@ The files are in the folder of the authors, <https://github.com/mailephillips/Hi
 
 ## Uncertainty
 
-- **Filled gaps.** Some weeks were missing in the old reports, and the authors filled them with a model. We took the filled series, as they did.
+- **Filled gaps.** Some weeks were missing in the old reports, and the authors filled them with a model. We took the filled series, as they did. The weeks without a death in Cincinnati that the book names (1906: 2, 1908: 18, 1915: 29, 1923: 42, 1931: 50) are counted in `cincinnatiimputed13.csv`, in years without a filled week.
 - **What was called typhoid.** The authors say that the counts suffer from wrong diagnoses in both directions. These are deaths, and the number of all cases is not here.
 - **The people** of each year are estimates from the census office. New York grew by a union of five parts in 1898. The authors corrected both the people and the deaths for it, and for the deaths they had numbers from Brooklyn only and multiplied them by 1.28.
 - **Philadelphia is left out.** Its file has 16,080 deaths and the table of the paper 13,927. We do not know why.

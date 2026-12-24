@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-09-sand-from-inside from figs/E2/e2-09-works.py, function sand; fig:tap-sand -->
-<metadata id="m3-figure">{"name": "e2-09-sand-from-inside", "source": "figs/E2/e2-09-works.py", "function": "sand", "labels": ["fig:tap-sand"], "sha256": "bc42672e06457382a66a43f2bd270f1f5d4472d10d9a884f84496bb5ebf15175", "kind": "drawing", "alt": "Many round grains of sand with wide gaps. A blue line winds down between them. Small flocs and a green germ sit on the upper sides of the grains, and three words name a gap, a grain and a floc that sticks."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-sand-from-inside", "source": "figs/E2/e2-09-works.py", "function": "sand", "labels": ["fig:tap-sand"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "alt": "Many round grains of sand with wide gaps. A blue line winds down between them. Small flocs and a green germ sit on the upper sides of the grains, and three words name a gap, a grain and a floc that sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
