@@ -28,7 +28,7 @@ Bạn cần khoảng một giờ, hai đến bốn người, một bản chép c
 1. Cắt các lá bài và trộn lên. Mỗi lá có một kí hiệu, trọng lượng năm 1869, công thức của oxide cao nhất như người ta viết với trọng lượng ấy, và một hai từ nói nó giống thứ gì. Vài lá có chữ H kèm một con số: bấy nhiêu nguyên tử hydrogen đi với một nguyên tử của nguyên tố ấy.
 2. Để hydrogen sang một bên. Đặt các lá còn lại thành một hàng dài, từ lá nhẹ đến lá nặng.
 3. Ngắt hàng ra. Một người là *người đặt*. Người đặt bắt đầu một hàng mới mỗi khi tin rằng một người bạn cũ đã trở lại, và đặt bạn dưới bạn. Người đặt được để chỗ trống, và được lấy một lá bài ra khỏi thứ tự trọng lượng.
-4. Những người kia là *người hỏi*. Sau mỗi nước đi, họ được hỏi một câu: "Vì sao ở đó?" Người đặt nêu lí do bằng một điều có ghi trên lá bài. "Vì tôi học ở trường" thì không tính. Ai không có lí do thì lấy lá bài lại.
+4. Những người kia là *người hỏi*. Sau mỗi lượt, họ được hỏi một câu: "Vì sao ở đó?" Người đặt nêu lí do bằng một điều có ghi trên lá bài. "Vì tôi học ở trường" thì không tính. Ai không có lí do thì lấy lá bài lại.
 5. Lá bài nào không khớp ở đâu cả thì đặt lên tờ giấy có chữ *nghi ngờ*. Chơi tiếp. Cứ sau 15 lá thì đổi người đặt.
 6. Khi mọi lá đã nằm xuống, mỗi người viết kín tên *ba trọng lượng mà mình không tin*, và chúng sai ở chỗ nào. Rồi cùng lật các danh sách lên.
 7. Đếm: bao nhiêu hàng, bao nhiêu chỗ trống, bao nhiêu lá trên tờ nghi ngờ.
@@ -53,7 +53,7 @@ Bạn cần khoảng một giờ, hai đến bốn người, một bản chép c
 ## So sánh {#sec:crd-cards-compare}
 
 ::: figure fig:crd-first-moves {fig=f6-09-lab-first-moves width=1}
-Ba nước đi đầu. Bên trái: một hàng. Ở giữa: chỗ ngắt đầu tiên, khi natri đến dưới lithium. Bên phải: hàng dài đầu tiên, trong đó sau calcium là những lá bài không có bạn ở phía trên.
+Ba lượt đầu. Bên trái: một hàng. Ở giữa: chỗ ngắt đầu tiên, khi natri đến dưới lithium. Bên phải: hàng dài đầu tiên, trong đó sau calcium là những lá bài không có bạn ở phía trên.
 :::
 
 *Lúc đầu.* Chúng tôi chờ đợi rằng 16 lá đầu sẽ đi nhanh. Hãy nhìn các oxide: một hàng chạy $\ce{Li2O}$, $\ce{BeO}$, $\ce{B2O3}$, $\ce{CO2}$, $\ce{N2O5}$, và hàng sau chạy $\ce{Na2O}$, $\ce{MgO}$, $\ce{Al2O3}$, $\ce{SiO2}$, $\ce{P2O5}$, $\ce{SO3}$, $\ce{Cl2O7}$. Mỗi bước, oxygen leo thêm nửa nguyên tử. Từ carbon trở đi, hydrogen cùng lúc đi xuống: 4, 3, 2, 1. Ai thấy điều này thì đã tìm được một người dẫn đường mạnh hơn trọng lượng.

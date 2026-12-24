@@ -24,7 +24,7 @@ Chỗ trống dưới nhôm và các lá bài quanh nó. Chỗ tiếp theo trong
 
 Bạn sẽ nói được gì về một người mình chưa từng gặp, nếu bạn biết cha mẹ và hai hàng xóm của người ấy? Không nhiều, và phần lớn sẽ sai. Với các nguyên tố thì dễ hơn. Đi dọc theo các cột và các hàng của bảng, các tính chất thay đổi từng bước một, và một bước còn thiếu thì nằm đâu đó giữa các bước ở bên cạnh.
 
-::: definition def:crd-forecast-by-neighbours (Dự báo theo hàng xóm) {lean="không có: một quy tắc kinh nghiệm cho dữ liệu, không phải một mệnh đề toán học"}
+::: definition def:crd-forecast-by-neighbours (Dự báo theo hàng xóm) {lean="none: một quy tắc kinh nghiệm cho dữ liệu, không phải một mệnh đề toán học"}
 **Dự báo theo hàng xóm** cho một tính chất chưa biết của một nguyên tố dưới dạng một con số nằm giữa các giá trị của những hàng xóm trong cột và trong hàng của bảng. Mỗi con đường cho một con số. Điểm giữa của hai con số là lời dự báo, và khoảng cách giữa chúng là dải hẹp nhất mà bạn phải chấp nhận.
 :::
 

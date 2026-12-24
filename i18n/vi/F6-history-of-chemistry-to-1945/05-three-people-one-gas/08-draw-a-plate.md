@@ -21,7 +21,7 @@ Bạn cần khoảng 40 phút, giấy và một cây bút chì.
 - **Ai làm:** bạn đọc dưới 14 tuổi hỏi người lớn trước xem món nào được lấy khỏi kệ. Đồ bằng thuỷ tinh thì để nguyên trên kệ, và bạn vẽ nó tại đó, vì thuỷ tinh vỡ làm đứt tay. Với đồ còn nguyên, không vỡ, bạn không cần kính bảo hộ.
 - **Đồ để nguyên:** không tháo rời thứ gì mà khi rửa vẫn để nguyên khối. Bơm hay còi có thể có lò xo hoặc bộ phận nhỏ, và một bộ phận nhỏ có thể làm tắc họng trẻ em.
 - **Trẻ nhỏ:** không có em nào dưới sáu tuổi trong phòng.
-- **Sau đó:** rửa món đồ và cất về chỗ cũ. Bạn không bỏ đi thứ gì ngoài giấy, và giấy thì vào thùng giấy.
+- **Sau đó:** rửa món đồ và cất về chỗ cũ. Bạn không vứt đi thứ gì ngoài giấy, và giấy thì vào thùng gom giấy.
 - **Nếu có chuyện không ổn:** nếu có người không thở được, hãy gọi số cấp cứu ở nước bạn. Nếu có người đã nuốt phải thứ gì, hãy gọi trung tâm chống độc và hỏi phải làm gì. Hãy ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
 :::
 

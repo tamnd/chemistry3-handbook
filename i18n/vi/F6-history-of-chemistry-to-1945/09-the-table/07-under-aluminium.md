@@ -20,7 +20,7 @@ Bạn cần khoảng 40 phút, hai người, năm mảnh giấy nhỏ, hai cây 
 2. *Sửa một lá bài trước.* Hai người cùng làm việc này. Trong oxide của indium, 37,8 phần kim loại đi với 8 phần oxygen. Oxide là $\ce{In2O3}$. Indium có trọng lượng bao nhiêu? Viết nó lên lá bài thay cho 75,6.
 3. *Chia.* Người chơi A lấy nhôm và indium. Người chơi B lấy kẽm và arsenic. Mỗi người chia trọng lượng cho khối lượng riêng và viết thể tích lên lá bài. Từ đây không nói chuyện nữa.
 4. *Người chơi A, theo cột.* Chỗ trống nằm chính giữa hai lá bài của bạn. Lấy trung bình của hai trọng lượng và trung bình của hai thể tích, rồi chia.
-5. *Người chơi B, theo hàng.* Chỗ trống nằm ở một phần ba đường từ kẽm đến arsenic. Đi một phần ba đường với trọng lượng và với thể tích, rồi chia.
+5. *Người chơi B, theo hàng.* Chỗ trống nằm ở một phần ba quãng từ kẽm đến arsenic. Đi một phần ba quãng với trọng lượng và với thể tích, rồi chia.
 6. *Niêm phong.* Mỗi người viết một khối lượng riêng lên một mảnh giấy, kèm ngày và tên, rồi úp mảnh giấy xuống. Bây giờ lật cả hai mảnh lên. Thoả thuận *một* con số và một dải chứa cả hai số của hai người. Ghi lại: ______ g/cm³, dải từ ______ đến ______.
 7. *Lật trang.* Đọc xem Mendeleev đã viết gì và người ta đã tìm thấy gì, ở phần "So sánh".
 
@@ -33,7 +33,7 @@ Bạn cần khoảng 40 phút, hai người, năm mảnh giấy nhỏ, hai cây 
 :::
 
 ::: figure fig:crd-board {fig=f6-09-milestone-board width=0.9}
-Bàn chơi. Hai chỗ trống trong hàng rộng bằng nhau. Dấu hỏi nằm ở chỗ thứ nhất. Người chơi A nhìn dọc theo đường màu lam, còn người chơi B nhìn dọc theo đường màu đen.
+Bàn chơi. Hai chỗ trống trong hàng rộng bằng nhau. Dấu hỏi nằm ở chỗ thứ nhất. Người chơi A nhìn dọc theo nét màu lam, còn người chơi B nhìn dọc theo nét màu đen.
 :::
 
 ## So sánh {#sec:crd-gap-compare}
@@ -42,7 +42,7 @@ Bàn chơi. Hai chỗ trống trong hàng rộng bằng nhau. Dấu hỏi nằm 
 
 *Người chơi A.* Các thể tích là 10,5 và 15,3 cm³, và trung bình là 12,9 cm³. Trọng lượng là 70,4. Khối lượng riêng là $70{,}4/12{,}9 = 5{,}4$ g/cm³.
 
-*Người chơi B.* Các thể tích là 9,2 và 13,3 cm³, và một phần ba đường là 10,5 cm³. Trọng lượng là 68,5. Khối lượng riêng là $68{,}5/10{,}5 = 6{,}5$ g/cm³.
+*Người chơi B.* Các thể tích là 9,2 và 13,3 cm³, và một phần ba quãng là 10,5 cm³. Trọng lượng là 68,5. Khối lượng riêng là $68{,}5/10{,}5 = 6{,}5$ g/cm³.
 
 *Cùng nhau.* Hai người chênh nhau hơn một gam trong một xentimét khối một chút, khoảng một phần năm của toàn bộ. Với trung bình của hai trọng lượng, 69,4, và trung bình của hai thể tích, 11,7 cm³, khối lượng riêng là 5,9 g/cm³. Một câu trả lời công bằng là: 5,9, dải từ 5,4 đến 6,5. Ở @sec:crd-density-of-the-gap, cột cho 5,3, vì ở đó cả hai con đường dùng cùng một trọng lượng, 69. Bạn thấy đấy, ngay cả cách tính cũng dời mép của dải đi một chút.
 
@@ -50,7 +50,7 @@ Mendeleev viết 5,9. Kim loại có 5,9 [@mendeleev1897, page 90].
 
 *Đó là giỏi hay may?* Cả hai. Dải của bạn trung thực, và kim loại nằm trong đó. Lời dự báo là như thế. Còn việc kim loại nằm gần chính giữa đến vậy thì là một món quà. Nếu nó ra 5,6 hay 6,3 thì lời dự báo của bạn cũng vẫn tốt như thế. Trúng một lần là trúng một lần. @lab:crd-the-score hỏi nhiều lần trúng thì đáng giá bao nhiêu.
 
-*Nếu các con số của bạn khác thì sao?* Trước hết hãy nhìn các thể tích. Lỗi thường gặp là chia khối lượng riêng cho trọng lượng. Lỗi thứ hai là trong hàng thì đi một nửa đường chứ không phải một phần ba. Với một nửa đường, bạn được 6,2.
+*Nếu các con số của bạn khác thì sao?* Trước hết hãy nhìn các thể tích. Lỗi thường gặp là chia khối lượng riêng cho trọng lượng. Lỗi thứ hai là trong hàng thì đi một nửa quãng chứ không phải một phần ba. Với một nửa quãng, bạn được 6,2.
 
 ## Thay đổi một điều {#sec:crd-gap-change}
 

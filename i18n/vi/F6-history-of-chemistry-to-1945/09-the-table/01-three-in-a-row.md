@@ -14,7 +14,7 @@ Con số ấy là trọng lượng nguyên tử của bromine (brom), do Jöns J
 
 Trong bài báo này có hai thang đo cạnh nhau. Với vôi, soda và các kim loại, ông tính theo oxygen là 100, như Berzelius. Với chlorine, lưu huỳnh (sulfur) và các chất khí thì oxygen là 16,026, và ở đó chlorine có 35,470 còn iodine có 126,470. Điều này không gây hại gì, chừng nào ba nguyên tố của một gia đình còn đứng trên cùng một thang. Trung bình không xa con số 78,383 mà Berzelius đã tìm thấy. Rồi Döbereiner thử với những gia đình khác, và với một trong số đó ông đã bắt đầu từ mười hai năm trước. Vôi, strontia và baryta. Lithia, soda và potash. Lưu huỳnh, selenium (selen) và tellurium (telu). Lần nào nguyên tố ở giữa cũng gần như là trung bình.
 
-::: definition def:crd-triad (Bộ ba) {lean="không có: một định nghĩa có độ dung sai do con người chọn"}
+::: definition def:crd-triad (Bộ ba) {lean="none: một định nghĩa có độ dung sai do con người chọn"}
 **Bộ ba** là một nhóm gồm ba nguyên tố giống nhau về hoá học, trong đó trọng lượng nguyên tử của nguyên tố ở giữa gần bằng trung bình của hai nguyên tố kia.
 :::
 
