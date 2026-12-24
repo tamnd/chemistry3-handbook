@@ -5923,6 +5923,187 @@ entries:
     home: O2
     source: choice of this project
     note: "a plan in which branches are made apart and meet late. No textbook was opened for this term yet"
+  # O3 Physical Organic Chemistry
+  - en: isotopic labelling
+    vi: phương pháp đánh dấu đồng vị
+    home: O3
+    source: choice of this project
+    note: "a heavy atom in a known place shows where this atom goes. No textbook was opened for this term yet"
+  - en: crossover experiment
+    vi: thí nghiệm trao đổi chéo
+    home: O3
+    source: choice of this project
+    note: "two marked partners react in one flask, and mixed products show that the parts came free. No textbook was opened for this term yet"
+  - en: microscopic reversibility
+    vi: tính thuận nghịch vi mô
+    home: O3
+    source: choice of this project
+    note: "at equilibrium the way back goes over the same pass as the way there. No textbook was opened for this term yet"
+  - en: bond dissociation energy
+    vi: năng lượng phân li liên kết
+    home: O3
+    source: choice of this project
+    note: "the energy to break one named bond of one molecule in the gas; the bond energy is a mean. No textbook was opened for this term yet"
+  - en: group additivity
+    vi: tính cộng tính theo nhóm
+    home: O3
+    source: choice of this project
+    note: "a heat of formation as a sum of the values of its groups. No textbook was opened for this term yet"
+  - en: stereoelectronic effect
+    vi: hiệu ứng lập thể electron
+    home: O3
+    source: choice of this project
+    note: "an effect that depends on how orbitals stand to each other in space. No textbook was opened for this term yet"
+  - en: levelling effect
+    vi: hiệu ứng san bằng của dung môi
+    home: O3
+    source: choice of this project
+    note: "a solvent makes all acids equal that are stronger than its own ion with a proton. No textbook was opened for this term yet"
+  - en: acidity function
+    vi: hàm acid
+    home: O3
+    source: choice of this project
+    note: "a scale that goes on where pH stops, from coloured bases with a proton. No textbook was opened for this term yet"
+  - en: superacid
+    vi: siêu acid
+    home: O3
+    source: choice of this project
+    note: "an acid stronger than pure sulfuric acid on the scale of H0. No textbook was opened for this term yet"
+  - en: gas-phase acidity
+    vi: độ acid trong pha khí
+    home: O3
+    source: choice of this project
+    note: "the heat of HA to a proton and A- in the gas. No textbook was opened for this term yet"
+  - en: saturation kinetics
+    vi: động học bão hoà
+    home: O3
+    source: choice of this project
+    note: "a rate that reaches a ceiling when one partner grows. No textbook was opened for this term yet"
+  - en: common ion rate depression
+    vi: sự giảm tốc độ do ion chung
+    home: O3
+    source: choice of this project
+    note: "the ion that leaves slows the reaction when more of it is added. No textbook was opened for this term yet"
+  - en: volume of activation
+    vi: thể tích hoạt hoá
+    home: O3
+    source: choice of this project
+    note: "how the volume changes on the way to the pass, read from rates under pressure. No textbook was opened for this term yet"
+  - en: "More O'Ferrall-Jencks diagram"
+    vi: "giản đồ More O'Ferrall-Jencks"
+    home: O3
+    source: choice of this project
+    note: "a map with one bond on each axis. No textbook was opened for this term yet"
+  - en: linear free-energy relation
+    vi: quan hệ tuyến tính năng lượng tự do
+    home: O3
+    source: choice of this project
+    note: "the changes of two series of Gibbs energies stand on one line. No textbook was opened for this term yet"
+  - en: Hammett equation
+    vi: phương trình Hammett
+    home: O3
+    source: choice of this project
+    note: "lg(k/k0) is a constant of the group times a constant of the reaction. No textbook was opened for this term yet"
+  - en: substituent constant
+    vi: hằng số nhóm thế
+    home: O3
+    source: choice of this project
+    note: "sigma; one number for a group in one place of a ring. No textbook was opened for this term yet"
+  - en: reaction constant
+    vi: hằng số phản ứng
+    home: O3
+    source: choice of this project
+    note: "rho, the slope of the line; it is not a rate constant and not an equilibrium constant. No textbook was opened for this term yet"
+  - en: primary isotope effect
+    vi: hiệu ứng đồng vị bậc một
+    home: O3
+    source: choice of this project
+    note: "the bond to the marked atom breaks or forms at the pass. No textbook was opened for this term yet"
+  - en: secondary isotope effect
+    vi: hiệu ứng đồng vị bậc hai
+    home: O3
+    source: choice of this project
+    note: "the bond to the marked atom stays whole. No textbook was opened for this term yet"
+  - en: solvent isotope effect
+    vi: hiệu ứng đồng vị của dung môi
+    home: O3
+    source: choice of this project
+    note: "the rate in light water beside the rate in heavy water. No textbook was opened for this term yet"
+  - en: isotope effect at natural abundance
+    vi: hiệu ứng đồng vị ở độ phổ biến tự nhiên
+    home: O3
+    source: choice of this project
+    note: "read from the heavy atoms that nature put there. No textbook was opened for this term yet"
+  - en: Curtin-Hammett principle
+    vi: nguyên lí Curtin-Hammett
+    home: O3
+    source: choice of this project
+    note: "fast exchange of two shapes: the difference of the passes gives the ratio of the products. No textbook was opened for this term yet"
+  - en: nucleophilicity
+    vi: tính nucleophile
+    home: O3
+    source: choice of this project
+    note: "how fast, and not how strong a base; measured against one partner. No textbook was opened for this term yet"
+  - en: electrophilicity
+    vi: tính electrophile
+    home: O3
+    source: choice of this project
+    note: "how fast an electrophile takes a pair, measured against one partner. No textbook was opened for this term yet"
+  - en: Mayr equation
+    vi: phương trình Mayr
+    home: O3
+    source: choice of this project
+    note: "lg k = s(N + E) at 20 degrees Celsius. No textbook was opened for this term yet"
+  - en: ionising power
+    vi: khả năng ion hoá của dung môi
+    home: O3
+    source: choice of this project
+    note: "Y, how much a solvent helps a molecule to part into ions. No textbook was opened for this term yet"
+  - en: specific acid catalysis
+    vi: xúc tác acid đặc trưng
+    home: O3
+    source: choice of this project
+    note: "the rate depends on the pH and not on the acid that sets it. No textbook was opened for this term yet"
+  - en: general acid catalysis
+    vi: xúc tác acid tổng quát
+    home: O3
+    source: choice of this project
+    note: "each acid in the solution helps. No textbook was opened for this term yet"
+  - en: Brønsted relation
+    vi: hệ thức Brønsted
+    home: O3
+    source: choice of this project
+    note: "the rate constant of a catalyst against its strength as an acid or base, both as logarithms. No textbook was opened for this term yet"
+  - en: effective molarity
+    vi: nồng độ mol hiệu dụng
+    home: O3
+    source: choice of this project
+    note: "the concentration that a free partner would need to be as fast as the joined one. No textbook was opened for this term yet"
+  - en: neighbouring group participation
+    vi: sự tham gia của nhóm lân cận
+    home: O3
+    source: choice of this project
+    note: "a group of the same molecule gives its pair to the carbon that loses its group. No textbook was opened for this term yet"
+  - en: potential energy surface
+    vi: bề mặt thế năng
+    home: O3
+    source: choice of this project
+    note: "the energy of a group of atoms over all their places. No textbook was opened for this term yet"
+  - en: trajectory of a reaction
+    vi: quỹ đạo của phản ứng
+    home: O3
+    source: choice of this project
+    note: "the way that the atoms of one collision take on the surface. No textbook was opened for this term yet"
+  - en: bifurcation of a reaction path
+    vi: sự phân nhánh của đường phản ứng
+    home: O3
+    source: choice of this project
+    note: "one pass and two valleys behind it, with no second pass between. No textbook was opened for this term yet"
+  - en: nonclassical ion
+    vi: ion phi cổ điển
+    home: O3
+    source: choice of this project
+    note: "one pair of electrons holds three carbon atoms. No textbook was opened for this term yet"
   # B1 Biochemistry
   - en: amino acid
     vi: amino acid
