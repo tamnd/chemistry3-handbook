@@ -45,7 +45,7 @@ From other alkanes come nearly the same numbers, and one textbook gives 3.8 for 
 
 *Solution.* The products are $9 \times 1 = 9$ and $1 \times 5 = 5$, with the sum 14. This gives $9/14 = 64\ \%$ 1-chloro-2-methylpropane and $5/14 = 36\ \%$ 2-chloro-2-methylpropane.
 
-*Check.* A lecture at Yale gives 64 and 36 as the yields [@mcbride2011]. It does not name the experiment. The tertiary hydrogen is the one that goes most easily, and still the *primary* chloride is the main product. Nine slow ones win against one fast one.
+*Check.* A lecture at Yale gives 64 and 36 as the yields [@mcbride2011]. It names no experiment, so its numbers can come from the same count as ours. The tertiary hydrogen is the one that goes most easily, and still the *primary* chloride is the main product. Nine slow ones win against one fast one.
 :::
 
 @fig:rad-share-area shows such a sum as a picture. The width of a block is the number of hydrogens, its height is the rate for each, and its area is the share.

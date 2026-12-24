@@ -20,8 +20,8 @@ We saved the text of each page on 2026-12-23, and the transcript of the lecture 
 
 ## Uncertainty
 
-- Neither the pages nor the lecture name the paper or the error of a percentage. The two pairs for propane, 45 and 55 against 43 and 57, show how far two sources differ: the factor is 3.7 or 4.0.
-- The pair 36 and 64 is just what the rates 1 and 5 give. The lecture calls the numbers yields. It does not say that they were measured, and so they can come from a count.
+- Neither the pages nor the lecture name the paper or the error of a percentage. The two pairs for propane are 45 and 55 against 43 and 57, and the factor is 3.7 or 4.0.
+- The pair 43 and 57 is what the rates 1 and 4 give, and the pair 36 and 64 is what the rates 1 and 5 give. The lecture calls the numbers yields. It does not say that they were measured, and so they can come from a count. Do not take them as a test of the rule.
 - The first measurements are from the 1930s to the 1950s. We have not read those papers.
 - Products with two or more halogen atoms are left out of the shares.
 - For bromine and 2-methylpropane the page prints "99 percent" for the tertiary bromide. The 1 percent of the other product is the rest to 100, and nobody measured it to one digit.
