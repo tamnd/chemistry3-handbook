@@ -3,7 +3,7 @@
 chbFigure("gas-chooser", (function () {
   var W = 400, H = 225, X0 = 40, X1 = 256, Y0 = 178, Y1 = 30, TEAL = "#0F6868", INK = "#5A6470", BLUE = "#1D4ED8", RED = "#BE123C";
   var SODA = 84.007, TARTAR = 188.177, MOLAR = 24.46540369658722;
-  var WORDS = { en: ["cream of tartar, g", "gas, L", "left over, g", "baking soda", "acid"], vi: ["cream of tartar, g", "khí, L", "còn thừa, g", "baking soda", "axit"] };
+  var WORDS = { en: ["cream of tartar, g", "gas, L", "left over, g", "baking soda", "acid"], vi: ["cream of tartar, g", "khí, L", "còn thừa, g", "baking soda", "acid"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   function gas(soda, acid) { return MOLAR * Math.min(soda / SODA, acid / TARTAR); }

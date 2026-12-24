@@ -38,7 +38,7 @@ inputs:
     start: 0
 readout:
   - key: kinds
-    label: {en: "Kinds of ring atoms", vi: "Số loại nguyên tử trong vòng"}
+    label: {en: "Kinds of ring atoms", vi: "Số loại nguyên tử của vòng"}
     digits: 0
   - key: moves
     label: {en: "Turns and mirrors that change nothing, of 12", vi: "Số phép quay và phép gương không làm đổi hình, trong 12"}

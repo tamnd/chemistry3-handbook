@@ -48,7 +48,7 @@ chbFigure("titration-particles", (function () {
       }
       for (k = 0; k < v.b; k++) { p = place(12 + k); out.push(sodium(p[0], p[1])); }
       /* the names */
-      var row = [[118, acid(0, 0, 5.5), vi ? "axit" : "acid"], [178, ethanoate(0, 0), "ethanoate"],
+      var row = [[118, acid(0, 0, 5.5), "acid"], [178, ethanoate(0, 0), "ethanoate"],
         [274, sodium(0, 0), "Na⁺"], [344, hydroxide(0, 0, 5.5), "OH⁻"]];
       row.forEach(function (r) {
         out.push('<g transform="translate(' + r[0] + ' 226)">' + r[1] + '</g><text class="lab" x="' + (r[0] + 19) + '" y="230">' + r[2] + "</text>");

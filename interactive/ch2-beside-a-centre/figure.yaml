@@ -24,13 +24,13 @@ readout:
 say:
   ha:
     en: "H<sub>a</sub> is in the gap between Br and CH<sub>3</sub>. The front CH<sub>3</sub> stands between H and Br."
-    vi: "H<sub>a</sub> nằm trong khoảng giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa H và Br."
+    vi: "H<sub>a</sub> ở trong khe giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa H và Br."
   hb:
     en: "H<sub>b</sub> is in the gap between Br and CH<sub>3</sub>. The front CH<sub>3</sub> stands between CH<sub>3</sub> and H: other company."
-    vi: "H<sub>b</sub> nằm trong khoảng giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa CH<sub>3</sub> và H: xung quanh đã khác."
+    vi: "H<sub>b</sub> ở trong khe giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa CH<sub>3</sub> và H: bạn đồng hành đã khác."
   me:
     en: "The front CH<sub>3</sub> is in the gap between Br and CH<sub>3</sub>."
-    vi: "Nhóm CH<sub>3</sub> phía trước nằm trong khoảng giữa Br và CH<sub>3</sub>."
+    vi: "Nhóm CH<sub>3</sub> phía trước ở trong khe giữa Br và CH<sub>3</sub>."
   over:
     en: "Each group of the front covers one behind it. The molecule stays here for a short time only."
     vi: "Mỗi nhóm phía trước che một nhóm phía sau. Phân tử chỉ ở vị trí này trong thời gian ngắn."

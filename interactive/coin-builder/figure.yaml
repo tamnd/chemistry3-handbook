@@ -3,7 +3,7 @@
 # The still picture is figs/A2/a2-08-coin-builder.py.
 inputs:
   - key: neighbours
-    label: {en: "Equal neighbours", vi: "Số hàng xóm giống nhau"}
+    label: {en: "Equal neighbours", vi: "Số láng giềng giống nhau"}
     min: 0
     max: 6
     step: 1
@@ -14,7 +14,7 @@ readout:
     unit: ""
     digits: 0
   - key: width
-    label: {en: "From the first line to the last", vi: "Từ vạch đầu tới vạch cuối"}
+    label: {en: "From the first line to the last", vi: "Từ vạch đầu đến vạch cuối"}
     unit: "Hz"
     digits: 0
   - key: outer
@@ -24,10 +24,10 @@ readout:
 say:
   silent:
     en: "Nobody lives next door. One line. Add a neighbour."
-    vi: "Không có ai ở bên cạnh. Chỉ có một vạch. Hãy thêm một hàng xóm."
+    vi: "Nhà bên cạnh không có ai. Chỉ có một vạch. Hãy thêm một láng giềng."
   clear:
     en: "Each neighbour splits all lines into two, and lines that meet add up. You can count them all."
-    vi: "Mỗi hàng xóm tách mọi vạch thành hai, và các vạch trùng nhau thì cộng lại. Bạn đếm được hết."
+    vi: "Mỗi láng giềng tách mọi vạch làm hai, và những vạch gặp nhau thì cộng lại. Bạn đếm được hết."
   low:
     en: "The outer lines are low now. In a weak spectrum you would miss them."
     vi: "Các vạch ngoài bây giờ đã thấp. Trong một phổ yếu, bạn sẽ bỏ sót chúng."
