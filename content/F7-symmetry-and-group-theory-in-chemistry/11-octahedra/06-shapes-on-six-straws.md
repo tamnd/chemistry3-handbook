@@ -31,7 +31,7 @@ A young reader does this lab with an adult.
 2. Press the six halves into the ball, each about 1 cm deep: up and down, left and right, front and back. Any two neighbors stand at a right angle. The six free ends are the corners of an octahedron.
 3. Tape a flag of paper to each end. Up is $z$ and down is $-z$. Toward you is $x$ and away from you is $-x$. Right is $y$ and left is $-y$.
 4. Cut five squares of 9.5 cm from the firm paper. Fold each one in the middle and cut a half circle from the fold, so that a hole of about 3.5 cm is left in the middle.
-5. Draw the five shapes of @fig:oct-lab-cards on the five cards. Write the letters at the middles of the sides, as in the drawing, and shade each lobe that has a minus.
+5. Draw the five shapes of @fig:oct-lab-cards on the five cards. Write the letters at the four sides, as in the drawing, and shade each lobe that has a minus.
 
 **Which ones point at a corner?**
 
