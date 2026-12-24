@@ -68,7 +68,7 @@ One half is left where $\mathrm{e}^{-z/H} = \tfrac12$, at $z = 0.693 \times 7.5 
 :::
 
 ::: figure fig:atm-pressure-height {fig=e2-03-pressure-with-height width=1}
-Pressure against height. The line is @eq:atm-barometer with $H = 7.5$ km, computed. The open rings are the standard atmosphere, a model of a mean day in which the air gets colder on the way up [@noaa1976]. Up to 12 km the two differ by 6 percent at most.
+Pressure against height. The line is @eq:atm-barometer with $H = 7.5$ km, computed. The small crosses are the standard atmosphere, a model of a mean day in which the air gets colder on the way up [@noaa1976]. Up to 12 km the two differ by 6 percent at most.
 :::
 
 *How good is it?* The law has one temperature, and the real air has many. The standard atmosphere takes the cooling into account, and puts the half at 5.5 km and not at 5.2 (@fig:atm-pressure-height). On 30 June 2026 a balloon went up at Hilo in Hawaii, where the air is warm. It met half of the pressure of the ground at 5.8 km [@igra2026]. So the law with one number is right within about ten percent there, and you can do it in your head.

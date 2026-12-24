@@ -12,7 +12,7 @@ Now go outside, far from any kitchen. The air has oxygen in it, one fifth of all
 
 So why is there still methane?
 
-"There is too little of it for a flame," you may say. That is right, and it does not answer the question. A flame is a fast way. The slow way is open all the time, and it had millions of years. If you leave a room with these two gases alone for long enough, one of them must be gone at the end.
+"There is too little of it for a flame," you may say. That is right, and it does not answer the question. A flame is a fast way. The slow way is open all the time, and it had millions of years. If you leave a room with these two gases to itself for long enough, one of them must be gone at the end.
 
 Perhaps you think of the air as a mixture that somebody filled in, long ago, and that has stayed the same since. Then methane is a riddle, and so is oxygen. In this chapter you weigh the air, you climb up through it, and then you look at it as you looked at the tub in Chapter 1. Somebody has left the taps open. One of them is the grass in front of your house (@fig:atm-opening).
 

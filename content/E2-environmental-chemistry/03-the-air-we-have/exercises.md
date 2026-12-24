@@ -96,7 +96,7 @@ The formula $H = RT/(Mg)$ has the molar mass in it. So argon ($M = 40$ g/mol) sh
 2. If each gas had its own height, how much less argon would there be, beside nitrogen, at 10 km than at the ground?
 3. The measured share of argon is the same at the ground and at 10 km. Which of the two pictures in @fig:atm-problem-two-gases is right?
 4. Draw five molecules of argon and what happens to them in an hour, once in still air and once in air that turns over. Use arrows.
-5. Very high up, above about 100 km, nothing stirs the air any more. Which gas do you expect to find furthest out?
+5. High up, above about 100 km, nothing stirs the air any more. Which gas do you expect to find furthest out?
 :::
 
 ::: figure fig:atm-problem-two-gases {fig=e2-03-problem-two-gases width=1}

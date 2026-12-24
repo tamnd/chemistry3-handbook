@@ -24,7 +24,7 @@ title: Answers
 
 ::: answer chk:atm-source
 1. Argon. It has no drain.
-2. The water falls first. It stays for nine days only. Methane comes next. Oxygen and nitrogen fall last, after millions of years.
+2. The water falls first. It stays for nine days only. Methane comes next. Oxygen falls last, after millions of years, and it takes a tenth of the nitrogen with it.
 3. The potassium in the rocks, from which the argon comes, would have to be used up. Or there would have to be a drain that takes as much argon as comes in. Nobody knows such a drain.
 :::
 
@@ -143,7 +143,7 @@ For sentence 6 one multiplies the number of OH in 1 cm³ by the volume of the lo
 ## Three ideas, and one evening
 
 ::: hint exr:atm-height-from-readings
-In $\ln p = \ln p_0 - z/H$ the height stands alone with a factor. Which one?
+In $\ln p = \ln p_0 - z/H$ the height stands beside one factor. Which one?
 :::
 
 ::: answer exr:atm-height-from-readings
@@ -177,7 +177,7 @@ The integral from 0 to $z$ is $\ln\dfrac{p}{p_0} = \dfrac{Mg}{R\Gamma}\,\ln\dfra
 :::
 
 ::: hint exr:atm-old-breath
-The share of the old breath in all the air is a very small number. The number of molecules in your breath is a very large one. Multiply.
+The share of the old breath in all the air is a tiny number. The number of molecules in your breath is a huge one. Multiply.
 :::
 
 ::: answer exr:atm-old-breath

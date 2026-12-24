@@ -1,6 +1,6 @@
 # Licence
 
-The numbers are work of the government of the United States (National Oceanic and Atmospheric Administration), which has no copyright in the United States. The two stations belong to its National Weather Service. We ask you to name the source as `CITATION.md` does. Read on 24 December 2026.
+The numbers are work of the government of the United States (National Oceanic and Atmospheric Administration), which has no copyright in the United States. The two stations belong to its National Weather Service. We ask you to name the source as `CITATION.md` does. Read on 2026-12-24.
 
 Changes: from the two files we took one ascent each, pressures in hPa and temperatures in degrees Celsius.
 

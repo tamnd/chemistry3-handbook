@@ -21,9 +21,11 @@ You need half an hour and a stair that you use anyway. No phone with a sensor, o
 - **One hand for the rail.** Going down, the phone is in a pocket. Wear shoes, and not only socks.
 - **Only inside, and only the usual way.** You stay on a stair with a rail and with light, in your own house or in one where you may be. No ladder, no roof, no window, no balcony, and nobody leans over a rail to measure a height.
 - **Not in a hurry.** Rest when you are out of breath. A person with a sick heart or sick lungs, or with bad knees, takes the lift or takes the readings on the page.
+- **Eyes:** safety glasses are not needed, because nothing splashes or flies. You need to see each step.
+- **Throw away:** there is nothing to throw away. The sheet with your table is for your notebook.
 - **The app:** one that shows the pressure does not need your name, your place or money. If it asks for them, take another one.
-- **Small children** do not run ahead on the stairs.
-- **If somebody falls** and cannot get up, or was hit on the head, do not move the person. Call the emergency number at once. Write the number here before you start: ______
+- *Small children* do not run ahead on the stairs.
+- *If somebody falls* and cannot get up, or was hit on the head, do not move the person. Call the emergency number at once. Write the number here before you start: ______
 
 :::
 

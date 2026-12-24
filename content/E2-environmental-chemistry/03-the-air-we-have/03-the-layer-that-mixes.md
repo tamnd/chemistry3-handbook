@@ -55,7 +55,7 @@ What does this do to a gas? A gas that is set free at the ground gets into the w
 So there are two boxes and not one, and rain falls in only one of them. This matters for each gas that lives longer than a year or so. It gets into the stratosphere in the end, and there the light is much harder. Keep it in mind for the next chapter.
 
 ::: figure fig:atm-anvil {fig=e2-03-a-thunder-cloud-with-a-flat-top width=1}
-A thunder cloud over western Africa on 5 February 2008, photographed from the space station at a height of about 330 km. The air in it rushed up, and at the tropopause it could not go on. So the cloud spread to the side and got a flat top. One bump pushes through a little. It will sink back. Photograph: NASA.
+A thunder cloud over western Africa on 5 February 2008, photographed from the space station at a height of about 330 km. The air in it rushed up, and at the tropopause it could not go on. So the cloud spread to the side and got a flat top. One bump pushes through a little. It will sink back. Photograph: Earth Science and Remote Sensing Unit, NASA Johnson Space Center, public domain.
 :::
 
 @fig:atm-anvil shows the border as nature draws it. The cloud has the form of an anvil, the iron block of a smith. Next time you see such a cloud from far away, you see where the troposphere ends.

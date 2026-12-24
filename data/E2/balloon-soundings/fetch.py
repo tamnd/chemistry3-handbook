@@ -14,6 +14,7 @@ the whole file changes, and only the lines of this one moment are compared.
 
 import csv
 import io
+import itertools
 import math
 import os
 import sys
@@ -59,11 +60,11 @@ def check():
     for name in STATIONS:
         rows = read(name)
         high = [r for r in rows if not math.isnan(r[2])]
-        if any(a[1] < b[1] for a, b in zip(high, high[1:])):
+        if any(a[1] < b[1] for a, b in itertools.pairwise(high)):
             fault(name + ": the pressure rises somewhere")
         z = high[0][2]
         worst = 0.0
-        for a, b in zip(high, high[1:]):
+        for a, b in itertools.pairwise(high):
             z += 29.27 * ((a[3] + b[3]) / 2 + 273.15) * math.log(a[1] / b[1])   # R/(M g) = 29.27 m/K for dry air
             worst = max(worst, abs(z / b[2] - 1) if b[2] > 1000 else 0)
         print(f"{name}: {len(rows)} levels, up to {high[-1][2]:.0f} m; heights computed again differ by at most {100 * worst:.1f} percent")

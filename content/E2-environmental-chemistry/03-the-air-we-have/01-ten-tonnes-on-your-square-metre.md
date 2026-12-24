@@ -34,7 +34,7 @@ The air does not lie on you like a sack. It is a crowd of molecules that fly in 
 
 ## All the air of the earth {#sec:atm-all-the-air}
 
-What works for one square metre works for all of them. The earth has $5.1\times 10^{14}$ of them. Can you take 1013 hPa for each? Not quite. Much of the land is high, and the column on a mountain is shorter. The mean pressure at the *ground*, mountains included, is 985.5 hPa. Trenberth and Smith found it from the pressures that weather stations measured and from the height of the land [@trenberthsmith2005].
+What works for one square metre works for all of them. The earth has $5.1\times 10^{14}$ of them. Can you take 1013 hPa for each? No. Much of the land is high, and the column on a mountain is shorter. The mean pressure at the *ground*, mountains included, is 985.5 hPa. Trenberth and Smith found it from the pressures that weather stations measured and from the height of the land [@trenberthsmith2005].
 
 ::: example ex:atm-all (Weigh the air of the earth)
 How much does all the air weigh? Of the 985.5 hPa about 2.4 are the weight of the water in the air, the 24 mm of Chapter 1. For the dry air 983 hPa are left.
@@ -50,7 +50,7 @@ A mole of air has 28.97 g. So there are $5.1\times 10^{18}/0.02897 = 1.8\times 1
 :::
 
 ::: figure fig:atm-weigh {fig=e2-03-weigh-the-earth-s-air width=1}
-Weigh the air of the earth in three steps. A pressure becomes a mass on one square metre, the area makes it a mass for the earth, and the molar mass makes it a number of moles. Computed.
+Weigh the air of the earth in three steps. A pressure becomes a mass on one square metre, the area makes it a mass for the earth, and the molar mass turns it into moles. Computed.
 :::
 
 In Chapter 1 we used $1.77\times 10^{20}$ mol to turn a ppb of a gas into tonnes (@sec:wdg-ppb-to-tonnes). This is where that number comes from. It is worth a second look, because each budget in this volume rests on it. What is measured in it? The pressure at many places, the height of the land, and the pull of the earth. What is calculated? Everything after that.

@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-For a long time nobody looked for OH in the lower air. In 1971 Hiram Levy wrote a model on paper of clean air near the ground [@levy1971]. It said that by day there must be many radicals in it, OH and two others, and that they take carbon monoxide out of the air in as little as 0.2 years. His radicals came to about $5\times 10^{8}$ in a cubic centimetre, all kinds together. Today's mean for OH is about a million, by day and by night over the whole lower air. The two numbers do not count the same thing. The idea stayed, and the number got better. We read the summary of the paper only.
+For a long time nobody looked for OH in the lower air. In 1971 Hiram Levy wrote a model on paper of clean air near the ground [@levy1971]. It said that by day there must be many radicals in it, OH and two others, and that they take carbon monoxide out of the air in as little as 0.2 years. His radicals came to about $5\times 10^{8}$ in a cubic centimetre, all kinds together. The mean of the models for OH in the year 2000 is about a million, by day and by night over the whole lower air. The two numbers do not count the same thing. The idea stayed, and the number got better. We read the summary of the paper only.
 :::
 
 ::: note {for=history}

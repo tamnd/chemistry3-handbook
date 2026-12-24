@@ -32,7 +32,7 @@ It does the same with nearly every molecule that has a hydrogen atom to give: wi
 
 Where does OH come from? It is a tub again, so look for the tap. The tap has two steps [@naik2013].
 
-1. Ultraviolet light hits a molecule of ozone and breaks off an oxygen atom that has extra energy: $\ce{O3 + light -> O^* + O2}$.
+1. Ultraviolet light hits a molecule of ozone and breaks off an oxygen atom that has extra energy: $\ce{O3 ->[\text{light}] O^* + O2}$.
 2. If this atom meets a molecule of water before it has lost its extra energy, two radicals come out: $\ce{O^* + H2O -> 2 ^{.}OH}$.
 
 So it needs sun, a little ozone and moist air. That is why there is most of it in the warm and wet air of the tropics, and hardly any at night. F5 follows it through a day with a program (@sec:mny-air-day).
@@ -42,7 +42,7 @@ The drain is wide open, because OH reacts with so much. In less than a second it
 How much is there? Sixteen models of the air that were compared for the year 2000 give a mean of $11.1\times 10^5$ in each cubic centimetre, with a scatter of $1.6\times 10^5$ between the models [@naik2013]. That is a million of them in a sugar cube of air. It sounds like many. But the same cube at the ground has $2.5\times 10^{19}$ molecules of air. For one OH there are about twenty trillion others, $2\times 10^{13}$ (@fig:atm-so-few).
 
 ::: figure fig:atm-so-few {fig=e2-03-so-few width=1}
-How rare is one in twenty trillion? Each step from left to right is a thousand times as many molecules. In a cube with an edge of 100 molecules you find 9300 of argon and about two of methane. To find one OH you need twenty million such cubes. Computed.
+How rare is one in twenty trillion? Each of the first steps is a thousand times as many molecules, and the last one is twenty times as many. In a cube with an edge of 100 molecules you find 9300 of argon and about two of methane. To find one OH you need twenty million such cubes. Computed.
 :::
 
 ## Why so little is enough {#sec:atm-so-little}
@@ -64,7 +64,7 @@ A guess first: methane lasts about nine years. Ammonia reacts 25 times as fast, 
 
 The sum: $k[\mathrm{OH}] = 1.6\times 10^{-13} \times 10^6 = 1.6\times 10^{-7}$ per second. Its inverse is $6.3\times 10^{6}$ s, and that is 72 days.
 
-*What this means:* OH alone would take ten weeks. But ammonia dissolves in rain and in the wet soil, and that takes days (@sec:mvl-cloud). The rates add up, and the fastest one wins. For ammonia OH is the slow way out. For methane it is nearly the only one.
+*What this means:* With OH as the only way out it would take ten weeks. But ammonia dissolves in rain and in the wet soil, and that takes days (@sec:mvl-cloud). The rates add up, and the fastest one wins. For ammonia OH is the slow way out. For methane it is nearly the only one.
 :::
 
 ## A clock for each gas {#sec:atm-clock}

@@ -1,0 +1,59 @@
+# E2, chapter 3. The pressure at a height, eq:atm-barometer: p = p0 exp(-z/H) with H = RT/(Mg), p0 = 1013.25 hPa, M = 0.02897 kg/mol and
+# g = 9.81 N/kg, for air with one temperature from the ground to the top. The sixty molecules stand for sixty equal parts of the mass.
+# The still picture is figs/E2/e2-03-height.py (climb).
+inputs:
+  - key: z
+    label: {en: "Height", vi: "Độ cao"}
+    unit: km
+    min: 0
+    max: 20
+    step: 0.5
+    start: 5
+  - key: kelvin
+    label: {en: "Temperature of the air", vi: "Nhiệt độ của không khí"}
+    unit: K
+    min: 200
+    max: 300
+    step: 5
+    start: 255
+readout:
+  - key: pressure
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: hPa
+    digits: 0
+  - key: above
+    label: {en: "Share of the air that is above you", vi: "Phần không khí ở phía trên bạn"}
+    unit: "%"
+    digits: 1
+  - key: scale
+    label: {en: "Scale height", vi: "Độ cao đặc trưng"}
+    unit: km
+    digits: 2
+say:
+  ground:
+    en: "You stand at the ground, and all of the air is above you."
+    vi: "Bạn đứng ở mặt đất, và toàn bộ không khí ở phía trên bạn."
+  low:
+    en: "More than half of the air is still above you. Make the air colder and watch the red molecules."
+    vi: "Hơn một nửa không khí vẫn ở phía trên bạn. Hãy làm không khí lạnh hơn và nhìn các phân tử màu đỏ."
+  half:
+    en: "About one half is above you and one half below. The next half of the rest is as far up again."
+    vi: "Khoảng một nửa ở trên và một nửa ở dưới. Muốn còn lại một nửa của phần đó, bạn phải lên thêm một đoạn dài như vậy."
+  high:
+    en: "Most of the air is below you. A breath here holds fewer molecules."
+    vi: "Phần lớn không khí ở phía dưới bạn. Một hơi thở ở đây có ít phân tử hơn."
+  top:
+    en: "Only a small rest is above you. It is thin, and it has no edge."
+    vi: "Chỉ còn một phần nhỏ ở phía trên bạn. Không khí ở đó loãng, và không có mép."
+# The numbers were computed a second time with law and scale_height of figs/E2/_e2_03.py.
+checks:
+  - in: {z: 0, kelvin: 255}
+    out: {pressure: 1013.25, above: 100.0, scale: 7.459894713396438, say: ground}
+  - in: {z: 5, kelvin: 220}
+    out: {pressure: 465.9306104857182, above: 45.983776016355115, scale: 6.4359875958714365, say: half}
+  - in: {z: 5, kelvin: 300}
+    out: {pressure: 573.1830536397567, above: 56.56876917244084, scale: 8.776346721642867, say: low}
+  - in: {z: 8, kelvin: 255}
+    out: {pressure: 346.71983822748285, above: 34.218587537871485, scale: 7.459894713396438, say: high}
+  - in: {z: 20, kelvin: 200}
+    out: {pressure: 33.2029742806571, above: 3.2768787841753864, scale: 5.850897814428579, say: top}
