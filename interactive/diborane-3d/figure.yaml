@@ -23,11 +23,11 @@ inputs:
     start: 16
 readout:
   - key: end
-    label: {en: "Link at an end", vi: "Liên kết ở đầu"}
+    label: {en: "Link at an end", vi: "Mối nối ở đầu"}
     unit: "pm"
     digits: 1
   - key: middle
-    label: {en: "Link in the middle", vi: "Liên kết ở giữa"}
+    label: {en: "Link in the middle", vi: "Mối nối ở giữa"}
     unit: "pm"
     digits: 1
   - key: between
@@ -37,10 +37,10 @@ readout:
 say:
   ethane:
     en: "Ethane: seven links. The middle one joins the two carbon atoms directly."
-    vi: "Ethane: bảy liên kết. Liên kết ở giữa nối thẳng hai nguyên tử carbon."
+    vi: "Ethane: bảy mối nối. Mối nối ở giữa đi thẳng từ carbon này sang carbon kia."
   diborane:
     en: "Diborane: eight links. No link joins the two boron atoms directly. Two hydrogens stand between them."
-    vi: "Diborane: tám liên kết. Không có liên kết nào nối thẳng hai nguyên tử boron. Đứng giữa chúng là hai hydrogen."
+    vi: "Diborane: tám mối nối. Không có mối nối nào đi thẳng từ boron này sang boron kia. Đứng giữa chúng là hai hydrogen."
   along:
     en: "You look along the line of the two boron atoms. The bridges lie in one plane, the ends in the other, and the planes cross at a right angle."
     vi: "Bạn đang nhìn dọc theo đường nối hai boron. Cầu nằm trong một mặt phẳng, các đầu nằm trong mặt phẳng kia, và hai mặt phẳng vuông góc."

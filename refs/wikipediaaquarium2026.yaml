@@ -1,0 +1,11 @@
+key: wikipediaaquarium2026
+type: web
+title: "Aquarium"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Aquarium
+accessed: 2026-12-24
+open: true
+note: "Version 1382507344, read in passages. Bacteria in the filter turn ammonia into nitrite and then into nitrate. The keeper takes water out, or grows plants."
+uses:
+  T1/05: "What a filter in a fish tank cannot take out."
