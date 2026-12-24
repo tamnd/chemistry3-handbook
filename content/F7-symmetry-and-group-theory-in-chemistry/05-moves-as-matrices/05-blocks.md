@@ -22,7 +22,7 @@ In water each of the three arrows is a family of its own. This is what @fig:mtx-
 
 ## The atoms apart {#sec:mtx-atoms-apart}
 
-Now take the set of the three hydrogen atoms. Its matrix for $C_3$ has a 1 in three corners that have nothing to do with a small square on the diagonal. No block in sight. Does this set hold together?
+Now take the set of the three hydrogen atoms. Its matrix for $C_3$ has a 1 in three places off the diagonal, and they form no small square on it. No block in sight. Does this set hold together?
 
 Do not look at one atom. Look at a *pattern* on all three. Give each atom a number, for instance how high it is lifted out of the plane or how much charge it carries. A move carries the numbers along with the atoms. Is there a pattern that no move changes?
 

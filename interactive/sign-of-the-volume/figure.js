@@ -48,7 +48,7 @@ chbFigure("sign-of-the-volume", (function () {
       return { volume: d, say: d === 0 ? "flat" : Math.abs(d - 1) < 1e-9 ? "right" : Math.abs(d + 1) < 1e-9 ? "left" : "squeezed" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 175, scale: 92 }, k = square(v), pieces = arrows([0, 0, 0], k, 1, o, t, true), i, a, b, bow = [], p, g;
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 168, scale: 89 }, k = square(v), pieces = arrows([0, 0, 0], k, 1, o, t, true), i, a, b, bow = [], p, g;
       function spot(x, y, z) { return room(k.map(function (r) { return r[0] * x + r[1] * y + r[2] * z; })); }
       for (a = 0; a < 2; a++) {
         for (b = 0; b < 2; b++) {

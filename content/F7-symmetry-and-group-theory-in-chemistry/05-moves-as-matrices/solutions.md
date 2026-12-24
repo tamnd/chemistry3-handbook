@@ -206,7 +206,7 @@ A mirror $\sigma_\mathrm{h}$ holds two of the axes and so four fluorine atoms an
 
 (c) A turn by 60° carries $a$ to $a + b$, and $b$ to $-a$. So the columns are (1, 1) and (−1, 0). The product with itself has the rows (0, −1) and (1, −1). This is $C_3$.
 
-(d) The sum of the diagonal is a whole number, and it is $2\cos\theta$. So $2\cos\theta$ is −2, −1, 0, 1 or 2, and $\theta$ is 180°, 120°, 90°, 60° or 0°. For $C_5$ it would be $2\cos 72° = 0.618$, which is not whole. This is why you find flat tiles with three, four or six sides that fill a floor by simple steps, and none with five equal sides. A single molecule has no such steps, and it may have a $C_5$.
+(d) The sum of the diagonal is a whole number, and it is $2\cos\theta$. So $2\cos\theta$ is −2, −1, 0, 1 or 2, and $\theta$ is 180°, 120°, 90°, 60° or 0°. For $C_5$ it would be $2\cos 72° = 0.618$, which is not whole. This is why you find flat tiles with three, four or six sides that fill a floor by simple steps, and no regular tile with five sides. A single molecule has no such steps, and it may have a $C_5$.
 :::
 
 ## Harder
