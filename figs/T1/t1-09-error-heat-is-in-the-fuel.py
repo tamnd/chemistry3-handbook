@@ -15,10 +15,9 @@ def way(c):
     assert round(atoms) == 2660 and round(atoms + LOW) == 3462
     panel(c, 0.1, 0.1, 4.6, 6.85, "the wrong idea")
     c.circle((2.35, 3.4), 1.45, color=ENERGY, width=1.4, fill=tint(ENERGY, 0.75))
-    pt.molecule(c, (2.35, 3.75), "CH4", r=0.36)
-    words(c, 2.35, 2.55, "802 kJ inside", colour=ENERGY)
+    pt.molecule(c, (2.35, 3.4), "CH4", r=0.36)
     cross(c, 0.75, 1.75, 3.95, 5.05)
-    words(c, 2.35, 0.75, "a store of heat")
+    words(c, 2.35, 0.95, ["a store with", "802 kJ inside"], colour=ENERGY)
     y = scale(1.15, 5.7, -802.3, 2660)
     c.segment((5.0, y(0)), (13.3, y(0)), color=GREY, width=0.6, dash="dashed")
     level(c, 5.1, 7.2, y(0))

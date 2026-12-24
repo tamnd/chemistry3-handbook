@@ -39,7 +39,7 @@ The lines in @fig:enr-chimney-loss-lines are nearly straight. So a short rule is
 $$ \text{loss in percent} \approx (0.041 + 0.035\,e)\,(t - \qty{25}{\degree C}) , $$ {#eq:enr-loss-rule}
 with $t$ in °C and without its unit. The first part is the smoke of the exact air. The second part is the air that nobody needed. @exr:enr-straight-loss asks you to find both numbers.
 
-What does this say to the owner of a boiler? With 4 percent oxygen each degree in the chimney costs about 0.05 percent of the gas. That is little. But a boiler that is dirty inside has smoke that is 50 degrees warmer, and this is 2.4 percent in every hour of the winter.
+What does this say to the owner of a boiler? With 4 percent oxygen each degree in the chimney costs about 0.05 percent of the gas. That is little. But suppose the smoke of a boiler that is dirty inside is 50 degrees warmer. This is 2.4 percent in every hour of the winter.
 
 ::: figure fig:enr-chimney-slider {fig=t1-09-chimney-slider width=1 interactive=enr-chimney-slider}
 The same bands for two boilers. More air and a higher temperature both make the band of the smoke wider. In the moving version you set the oxygen and the temperature.
@@ -105,7 +105,7 @@ Vapour, drops, vapour again. The cloud begins where the smoke has mixed with eno
 
 Look at the two ends of a cloud (@fig:enr-cloud-is-not-smoke). Often there is a gap between the chimney and the cloud. In the gap the water is still a vapour. And at the far end the cloud does not blow away like smoke. It *disappears*, because its drops evaporate in fresh air. Real smoke, made of soot, gets thinner and thinner and never does this.
 
-Why is the cloud of the good boiler so thick? Its smoke leaves with 45 °C, and at this temperature it is full of vapour to the last place. A little cold air is enough, and drops form at the mouth of the chimney. The smoke of the old boiler is hot, 170 °C, and it has 8 percent of oxygen, so the water in it is thinned by a lot of air. By the time it is cold enough for drops, it has mixed with about seven times as much winter air, and hardly any vapour is left for a cloud.
+Why is the cloud of the good boiler so thick? Its smoke leaves with 45 °C, and at this temperature it is full of vapour to the last place. A little cold air is enough, and drops form at the mouth of the chimney. The smoke of the old boiler is hot, 170 °C, and it has 8 percent of oxygen, so the water in it is thinned by a lot of air. By the time it is cold enough for drops, it has mixed with seven or eight times as much winter air, and hardly any vapour is left for a cloud.
 
 And now the money. The new boiler takes 5.0 percent of the lower value from the drops at 45 °C and loses 0.9 percent with the warm smoke, so the water gets about 104 percent. The old one loses $(0.041 + 0.035 \times 0.551) \times 145 = 8.7$ percent, so its water gets 91.3. For the same warmth it needs $104.0/91.3 = 1.14$ times as much gas. *The thick cloud stands over the house that burns less.*
 
