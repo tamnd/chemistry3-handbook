@@ -4,13 +4,13 @@
 sim: P2
 inputs:
   - key: acid
-    label: {en: "Strong acid added (mmol/L)", vi: "Axit mạnh thêm vào (mmol/L)"}
+    label: {en: "Strong acid added (mmol/L)", vi: "Acid mạnh thêm vào (mmol/L)"}
     min: 0
     max: 30
     step: 0.5
     start: 10
   - key: kpa
-    label: {en: "Pressure of CO₂ before the acid (kPa)", vi: "Áp suất CO₂ trước khi thêm axit (kPa)"}
+    label: {en: "Pressure of CO₂ before the acid (kPa)", vi: "Áp suất CO₂ trước khi thêm acid (kPa)"}
     min: 1.33
     max: 10.33
     step: 0.1
@@ -31,7 +31,7 @@ readout:
 say:
   start:
     en: "No acid yet, and the two vessels are the same. Add some acid."
-    vi: "Chưa có axit, và hai bình giống nhau. Hãy thêm axit."
+    vi: "Chưa có acid, và hai bình giống nhau. Hãy thêm acid."
   healthy:
     en: "The open blood is between 7.35 and 7.45, as in a healthy person. What does the bottle say?"
     vi: "Máu mở nằm giữa 7,35 và 7,45, như ở người khoẻ mạnh. Còn trong bình có nắp thì sao?"
@@ -40,7 +40,7 @@ say:
     vi: "Mỗi proton đã biến một HCO₃⁻ thành CO₂. Bình có nắp giữ khí này lại, còn máu mở để nó thoát ra."
   used:
     en: "There is as much acid as base, or more. The store is empty, and no open door helps."
-    vi: "Axit đã bằng hoặc nhiều hơn bazơ. Kho dự trữ đã cạn, và mở cửa cũng không giúp được nữa."
+    vi: "Acid đã bằng hoặc nhiều hơn base. Kho dự trữ đã cạn, và mở cửa cũng không giúp được nữa."
 # By another way: the balance of the charges halved on the pH, in Python, with the constants of the section.
 checks:
   - in: {acid: 0, kpa: 5.33, base: 24}

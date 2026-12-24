@@ -30,7 +30,7 @@ chbFigure("dept-switch", (function () {
       if (v.guess >= 0) out.push(sign(v.guess, x, ZERO - UP - 18));
       out.push('<path class="axis" d="M' + X0 + " " + RULER + "H" + X1 + '"/>');
       for (k = 0; k <= 150; k += 50) out.push('<path class="tick" d="M' + t.f2(X(k)) + " " + RULER + 'v4"/><text class="num" x="' + t.f2(X(k)) + '" y="' + (RULER + 16) + '" text-anchor="middle">' + k + "</text>");
-      out.push('<text class="lab" x="' + W / 2 + '" y="' + (RULER + 32) + '" text-anchor="middle">' + (vi ? "độ dịch chuyển của carbon, ppm" : "shift of the carbon in ppm") + "</text>");
+      out.push('<text class="lab" x="' + W / 2 + '" y="' + (RULER + 32) + '" text-anchor="middle">' + (vi ? "độ chuyển dịch của carbon, ppm" : "shift of the carbon in ppm") + "</text>");
       return out.join("");
     },
   };

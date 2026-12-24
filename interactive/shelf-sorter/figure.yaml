@@ -2,43 +2,43 @@
 # The rule is the table fig:was-matrix. The figure names no effect of a pair. The still picture is figs/F2/f2-13-storage-map.py.
 inputs:
   - key: acetic
-    label: {en: "Acetic acid: place", vi: "Axit axetic: chỗ"}
+    label: {en: "Acetic acid: place", vi: "Acetic acid: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 1
   - key: acetone
-    label: {en: "Acetone: place", vi: "Axeton: chỗ"}
+    label: {en: "Acetone: place", vi: "Acetone: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 1
   - key: ammonia
-    label: {en: "Ammonia solution: place", vi: "Dung dịch amoniac: chỗ"}
+    label: {en: "Ammonia solution: place", vi: "Dung dịch ammonia: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 2
   - key: copper
-    label: {en: "Copper sulfate: place", vi: "Đồng sunfat: chỗ"}
+    label: {en: "Copper sulfate: place", vi: "Copper sulfate: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 2
   - key: peroxide
-    label: {en: "Hydrogen peroxide: place", vi: "Hydro peroxit: chỗ"}
+    label: {en: "Hydrogen peroxide: place", vi: "Hydrogen peroxide: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 3
   - key: nitric
-    label: {en: "Nitric acid: place", vi: "Axit nitric: chỗ"}
+    label: {en: "Nitric acid: place", vi: "Nitric acid: chỗ"}
     min: 1
     max: 5
     step: 1
     start: 3
   - key: salt
-    label: {en: "Sodium chloride: place", vi: "Natri clorua: chỗ"}
+    label: {en: "Sodium chloride: place", vi: "Sodium chloride: chỗ"}
     min: 1
     max: 5
     step: 1

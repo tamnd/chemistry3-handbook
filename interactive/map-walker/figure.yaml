@@ -18,7 +18,7 @@ inputs:
     start: 3
 readout:
   - key: c
-    label: {en: "Carbon groups on the carbon atom with bromine", vi: "Số nhóm carbon gắn vào nguyên tử C mang brom"}
+    label: {en: "Carbon groups on the carbon atom with bromine", vi: "Số nhóm carbon gắn vào nguyên tử C mang bromine"}
     unit: ""
     digits: 0
   - key: h
@@ -32,7 +32,7 @@ readout:
 say:
   none:
     en: "No carbon atom stands beside the one with bromine. So no alkene can form, with any partner."
-    vi: "Không có nguyên tử carbon nào bên cạnh nguyên tử C mang brom. Vì vậy không thể tạo alkene, với bất kì đối tác nào."
+    vi: "Không có nguyên tử carbon nào bên cạnh nguyên tử C mang bromine. Vì vậy không thể tạo alkene, với bất kì đối tác nào."
   measured:
     en: "Of 100 molecules, {x} become an alkene. This was measured at {t} °C. Change one thing, foretell the bar, and then look."
     vi: "Trong 100 phân tử, {x} phân tử thành alkene. Số này đo ở {t} °C. Hãy đổi một yếu tố, dự đoán thanh màu, rồi nhìn."

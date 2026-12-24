@@ -48,7 +48,7 @@ def one_after_another(c):
 
 
 @figure("f5-09-where-is-the-calcium", size=(FULL, 1.8), kind="graph",
-        alt="A long bar for 2.0 mmol/L of calcium, divided into four parts: 1.845 free, 0.091 in the pair with hydrogencarbonate, 0.022 with carbonate and 0.042 with hydrogenphosphate. The last three parts are drawn again below, ten times longer.")
+        alt="A long bar for 2.0 mmol/L of calcium, divided into four parts: 1.845 free, 0.091 in the pair with hydrogencarbonate, 0.022 with carbonate and 0.042 with hydrogenphosphate. The last three parts are drawn again below, six times as long.")
 def calcium(c):
     page(c, FULL, 1.8)
     parts = [("Ca+2", tint(CHOSEN, 0.7)), ("CaHCO3+", tint(LOST, 0.6)), ("CaCO3", tint(LOST, 0.8)), ("CaHPO4", tint(LOST, 0.35))]
@@ -133,7 +133,7 @@ def count(c):
 
 
 @figure("f5-09-charge-as-a-check", size=(FULL, 2.3), kind="graph",
-        alt="Two pairs of bars. For the whole recipe the plus charges and the minus charges are both 4.4 mmol/L. For the recipe without the ammonium the plus charges end 0.2 mmol/L lower than the minus charges, and the gap is marked.")
+        alt="Two pairs of bars. For the whole recipe the plus charges and the minus charges are both 3.98 mmol/L. Without the ammonium the plus charges are only 3.78 mmol/L, and the gap of 0.2 is marked.")
 def charge(c):
     page(c, FULL, 2.3)
     z = {r[0]: sum(n * q for n, q in zip(r[3], CHARGE, strict=True)) for r in WELL}

@@ -1,0 +1,11 @@
+key: wikipediaftir2026
+type: web
+title: "Fourier-transform infrared spectroscopy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Fourier-transform_infrared_spectroscopy
+accessed: 2026-12-24
+open: true
+note: "Read for the interferogram with its high middle, the laser that gives one reading for each of its waves, aliasing, resolution as one over the largest path difference (0.25 cm for 4 per centimetre, 10 m for 0.001), zero filling, and the advantages named after Fellgett, Jacquinot and Connes. It also has the spectra of Venus of 1966 by Janine Connes and the Infracord of 1957 with a prism."
+uses:
+  F5/07: "How the instrument works, the laser that gives the marks, resolution and path difference."

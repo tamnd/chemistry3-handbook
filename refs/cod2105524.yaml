@@ -1,0 +1,11 @@
+key: cod2105524
+type: web
+title: "Crystallography Open Database, entry 2105524: potassium hexachloridoplatinate(IV)"
+publisher: Crystallography Open Database
+year: 1998
+url: https://www.crystallography.net/cod/2105524.html
+accessed: 2026-12-24
+open: true
+note: "F m -3 m, 293 K. The entry takes the places of the atoms from J. Schefer and others, Acta Crystallographica B 54, 1998, pages 121 to 128, 10.1107/S0108768197011956."
+uses:
+  I2/01: "Six chlorine atoms at 231.3 pm from platinum, computed from the cell."
