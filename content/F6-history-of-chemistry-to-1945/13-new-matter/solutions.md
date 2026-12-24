@@ -58,10 +58,10 @@ About 38,300, 36,400 and 33,200 g/mol. At strength zero about 40,000 g/mol, and 
 2. The stronger the solution, the smaller the mass seems. The chains are in each other's way, and so they push more than single particles would.
 3. 6.60, 6.95 and 7.63 mm for each gram in a litre. They lie nearly on a line, which meets strength zero at about 6.26. See @fig:nmt-answer-pipe.
 4. $M = 1000 \times 8.314 \times 298/(6.26 \times 9.8) = 40{,}400$, so about 40,000 g/mol. Divided by 68.1 this is about 590 pieces. This way back to zero is one of the reasons why a single measurement convinced nobody.
-:::
 
 ::: figure fig:nmt-answer-pipe {fig=f6-13-answer-units width=0.85}
 For @exr:nmt-mass-from-pressure. Height divided by strength, and the line back to a solution that is infinitely thin.
+:::
 :::
 
 ::: answer exr:nmt-gram-end-to-end
