@@ -73,14 +73,14 @@ Nhà máy thường được tả bằng lời. Việc của bạn là biến l�
 
 *Bây giờ đánh số.* 1 nước sông, 2 dung dịch muối, 3 nước đục, 4 bùn, 5 nước đã lắng, 6 bông cặn rửa ra, 7 nước trong. Sơ đồ đã xong (@fig:pla-text-to-drawing).
 
-*Nhìn lại.* Hãy đọc to hình vẽ lên, không nhìn vào bài văn. "Một và hai trộn lại thành ba. Ba lắng thành bốn và năm." Nếu lời bạn đọc kể lại đúng câu chuyện thì sơ đồ tốt. Còn một điều có thể bạn thấy thiếu: nhà máy nước thật còn làm cho nước sạch mầm bệnh. Bài văn không nói tới, nên hình vẽ cũng không có.
+*Nhìn lại.* Hãy đọc to hình vẽ lên, không nhìn vào bài văn. "Một và hai trộn lại thành ba. Ba lắng thành bốn và năm." Nếu lời bạn đọc kể lại đúng câu chuyện thì sơ đồ tốt. Còn một điều có thể bạn thấy thiếu: nhà máy nước thật còn xử lí nước thêm một bước nữa rồi mới đưa đi. Bài văn không nói tới, nên hình vẽ cũng không có.
 :::
 
 ::: figure fig:pla-text-to-drawing {fig=t1-01-text-to-drawing width=1 interactive=pla-text-to-drawing}
 Bài văn về nhà máy nước rút lại còn bốn câu ngắn, cùng với sơ đồ của nó. Trong bản chuyển động, mỗi bước lấy một câu rồi vẽ điều câu ấy nói.
 :::
 
-Các bước của nhà máy nước này là những bước thường dùng cho nước lấy từ sông: tạo bông cặn, lắng, lọc, rồi một bước diệt mầm bệnh [@wikipediawaterpurification2026].
+Các bước của nhà máy nước này là những bước thường dùng cho nước lấy từ sông: tạo bông cặn, lắng, lọc, rồi thêm một bước xử lí cuối cùng [@wikipediawaterpurification2026].
 
 ## Một sơ đồ tốt và một sơ đồ dở {#sec:pla-good-and-bad}
 
