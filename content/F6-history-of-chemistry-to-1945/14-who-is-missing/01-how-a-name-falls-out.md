@@ -35,7 +35,7 @@ Watch her name now, and not her chemistry.
 
 *Print.* She had printed before. In 1914 her name stood beside that of a teacher in the journal of the American society of chemists. The work on the oil she could not print any more. **No.**
 
-*Citation.* The president of her college, Arthur Dean, who was a chemist too, went on with the work and published it with others from 1920 to 1922. These papers give her no credit [@parascandola2003, page 13; @caldbick2026]. In 1922 Hollmann published a paper of his own, and he does. **No, and then once.**
+*Citation.* The president of her college, Arthur Dean, who was a chemist too, went on with the work and published it with others from 1920 to 1922. These papers give her no credit [@parascandola2003, page 13] [@caldbick2026]. In 1922 Hollmann published a paper of his own, and he does. **No, and then once.**
 
 *Schoolbook.* In 2000 the university fixed a plaque to a tree. In 2007 came a medal, and in 2026 the American society of chemists made the method a landmark [@caldbick2026]. Is she in your book? **You must look.**
 

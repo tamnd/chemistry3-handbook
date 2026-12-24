@@ -16,45 +16,27 @@ You need about 45 minutes, a pencil and squared paper.
 
 The table has everybody with a Nobel Prize in Chemistry from 1901 to 1945, and the country in which they worked at that time [@nobelapi2026]. When several people stand in one line, they shared the prize.
 
-| Year | Name and country of work |
-| --- | --- |
-| 1901 | Jacobus H. van 't Hoff (Germany) |
-| 1902 | Emil Fischer (Germany) |
-| 1903 | Svante Arrhenius (Sweden) |
-| 1904 | William Ramsay (UK) |
-| 1905 | Adolf von Baeyer (Germany) |
-| 1906 | Henri Moissan (France) |
-| 1907 | Eduard Buchner (Germany) |
-| 1908 | Ernest Rutherford (UK) |
-| 1909 | Wilhelm Ostwald (Germany) |
-| 1910 | Otto Wallach (Germany) |
-| 1911 | Marie Curie (France) |
-| 1912 | Paul Sabatier, Victor Grignard (France) |
-| 1913 | Alfred Werner (Switzerland) |
-| 1914 | Theodore W. Richards (USA) |
-| 1915 | Richard Willstätter (Germany) |
-| 1918 | Fritz Haber (Germany) |
-| 1920 | Walther Nernst (Germany) |
-| 1921 | Frederick Soddy (UK) |
-| 1922 | Francis W. Aston (UK) |
-| 1923 | Fritz Pregl (Austria) |
-| 1925 | Richard Zsigmondy (Germany) |
-| 1926 | The Svedberg (Sweden) |
-| 1927 | Heinrich Wieland (Germany) |
-| 1928 | Adolf Windaus (Germany) |
-| 1929 | Arthur Harden (UK), Hans von Euler-Chelpin (Sweden) |
-| 1930 | Hans Fischer (Germany) |
-| 1931 | Carl Bosch, Friedrich Bergius (Germany) |
-| 1932 | Irving Langmuir (USA) |
-| 1934 | Harold C. Urey (USA) |
-| 1935 | Frédéric Joliot, Irène Joliot-Curie (France) |
-| 1936 | Peter Debye (Germany) |
-| 1937 | Norman Haworth (UK), Paul Karrer (Switzerland) |
-| 1938 | Richard Kuhn (Germany) |
-| 1939 | Adolf Butenandt (Germany), Leopold Ruzicka (Switzerland) |
-| 1943 | George de Hevesy (Sweden) |
-| 1944 | Otto Hahn (Germany) |
-| 1945 | Artturi Virtanen (Finland) |
+| Year | Name and country of work | Year | Name and country of work |
+| --- | --- | --- | --- |
+| 1901 | Jacobus H. van 't Hoff (Germany) | 1923 | Fritz Pregl (Austria) |
+| 1902 | Emil Fischer (Germany) | 1925 | Richard Zsigmondy (Germany) |
+| 1903 | Svante Arrhenius (Sweden) | 1926 | The Svedberg (Sweden) |
+| 1904 | William Ramsay (UK) | 1927 | Heinrich Wieland (Germany) |
+| 1905 | Adolf von Baeyer (Germany) | 1928 | Adolf Windaus (Germany) |
+| 1906 | Henri Moissan (France) | 1929 | Arthur Harden (UK), Hans von Euler-Chelpin (Sweden) |
+| 1907 | Eduard Buchner (Germany) | 1930 | Hans Fischer (Germany) |
+| 1908 | Ernest Rutherford (UK) | 1931 | Carl Bosch, Friedrich Bergius (Germany) |
+| 1909 | Wilhelm Ostwald (Germany) | 1932 | Irving Langmuir (USA) |
+| 1910 | Otto Wallach (Germany) | 1934 | Harold C. Urey (USA) |
+| 1911 | Marie Curie (France) | 1935 | Frédéric Joliot, Irène Joliot-Curie (France) |
+| 1912 | Paul Sabatier, Victor Grignard (France) | 1936 | Peter Debye (Germany) |
+| 1913 | Alfred Werner (Switzerland) | 1937 | Norman Haworth (UK), Paul Karrer (Switzerland) |
+| 1914 | Theodore W. Richards (USA) | 1938 | Richard Kuhn (Germany) |
+| 1915 | Richard Willstätter (Germany) | 1939 | Adolf Butenandt (Germany), Leopold Ruzicka (Switzerland) |
+| 1918 | Fritz Haber (Germany) | 1943 | George de Hevesy (Sweden) |
+| 1920 | Walther Nernst (Germany) | 1944 | Otto Hahn (Germany) |
+| 1921 | Frederick Soddy (UK) | 1945 | Artturi Virtanen (Finland) |
+| 1922 | Francis W. Aston (UK) |  |  |
 
 1. *The gaps.* Which years are missing? Write them down, and put a mark behind each year in which there was a world war.
 2. *By decade.* How many people got the prize from 1901 to 1910, from 1911 to 1920, and so on? The last group has only five years.

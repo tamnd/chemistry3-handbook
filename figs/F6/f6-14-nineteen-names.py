@@ -12,11 +12,11 @@ NAMES = ("Lucy Boole", "Katherine Alice Burke*", "Clare de Brereton Evans", "Eli
 def nineteen(c):
     page(c, FULL, 1.6)
     for k, name in enumerate(NAMES):
-        x, y = (0.4, 4.4, 9.05)[k // 7], 3.75 - 0.46 * (k % 7)
+        x, y = (0.2, 4.45, 9.2)[k // 7], 3.75 - 0.46 * (k % 7)
         if name.endswith("*"):
             dot(c, x, y, r=0.1)
         else:
             c.circle((x, y), 0.1, color=GREY, fill="white", width=0.9)
         say(c, x + 0.25, y, name.rstrip("*"), pos="right")
-    dot(c, 0.4, 0.3, r=0.1)
-    say(c, 0.65, 0.3, "known to have become a fellow of the society", pos="right", color=GREY)
+    dot(c, 0.2, 0.3, r=0.1)
+    say(c, 0.45, 0.3, "known to have become a fellow of the society", pos="right", color=GREY)
