@@ -30,7 +30,7 @@ For the pentoxide the slope is $-0.0900\,y$, so $y'' = 0.0900^2\,y$. A first ste
 
 ::: example ex:num-euler (Ten minutes on foot)
 Take five steps of 2 minutes. In each of them the share $2 \times 0.0900 = 0.18$ of what is there disappears, so the calculator has to multiply by 0.82 each time. After two steps you have
-$$ 1 \to 0.820 \to 0.672. $$
+$$ 1 \to \qty{0.820}{} \to \qty{0.672}{}. $$
 Do the last three steps yourself. You should end at 0.371.
 
 Then do it all again with half the step. In 1 minute 0.09 disappears, and ten factors of 0.91 give 0.389. The table goes on.

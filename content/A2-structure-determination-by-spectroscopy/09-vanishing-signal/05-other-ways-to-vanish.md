@@ -53,7 +53,7 @@ So the instrument made the $\ce{CH2}$ tired in place of the water, and there was
 | 602 | 4.70 | OH at 4.76 | 31 Hz | 0.2 of 1 |
 | 612 | no waves | OH at 4.77 | | 0.9 of 1 |
 
-Table: Signals near the radio waves. The three alcohols of the last three rows were measured in DMSO. The areas are ours, with the $\ce{CH2}$ beside the OH set to 2 [@bmrb2026]. {#tbl:exh-killed}
+Table: Signals near the radio waves. The three alcohols of the last three rows were measured in DMSO. The areas are ours, with the $\ce{CH2}$ beside the OH set to 2 [@bmrb2026].
 
 The nearer to the waves, the less is left. Without the waves the signal is there. Four sheets are no proof, but the guess has had its chance to fail, and it did not.
 

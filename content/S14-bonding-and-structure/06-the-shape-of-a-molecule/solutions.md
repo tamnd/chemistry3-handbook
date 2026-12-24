@@ -167,7 +167,7 @@ In methane it is 178 pm. On a flat cross it would be 154 pm. So the H have more 
 
 ::: solution exr:shp-from-h-to-h
 In the cube with edge 1 the carbon is 0.866 from each H, and two H are 1.414 apart. In methane the first length is 109 pm. So multiply both by the same number:
-$$ \text{distance H to H} = 109\ \mathrm{pm} \times \frac{1.414}{0.866} = 178\ \mathrm{pm} . $$
+$$ \text{distance H to H} = 109\ \mathrm{pm} \times \frac{\qty{1.414}{}}{\qty{0.866}{}} = 178\ \mathrm{pm} . $$
 
 On a flat cross two neighbours make a right angle at C. The distance is the long side of a triangle with two sides of 109 pm: $109\ \mathrm{pm} \times 1.414 = 154\ \mathrm{pm}$.
 

@@ -2,7 +2,7 @@
 # two molecules of water swap with each other. The partners come from a fixed row of numbers for each lot. The still picture is figs/A2/a2-09-who-swaps.py.
 inputs:
   - key: step
-    label: {en: "Swaps done", vi: "Số lần đổi đã xảy ra"}
+    label: {en: "Swaps done", vi: "Số lần đổi chỗ đã xảy ra"}
     min: 0
     max: 40
     step: 1
@@ -15,7 +15,7 @@ inputs:
     start: 1
 readout:
   - key: own
-    label: {en: "Swaps in which the ethanol took part", vi: "Số lần đổi có ethanol tham gia"}
+    label: {en: "Swaps in which the ethanol took part", vi: "Số lần đổi chỗ có ethanol tham gia"}
     digits: 0
   - key: silent
     label: {en: "Looks at which the ethanol held a D", vi: "Số lần nhìn thấy ethanol đang giữ D"}
@@ -23,7 +23,7 @@ readout:
 say:
   start:
     en: "The H with the ring sits on the ethanol. The instrument hears it as OH. Take the first swap."
-    vi: "Nguyên tử H có vòng đang ở trên ethanol. Máy nghe thấy nó là OH. Hãy cho đổi lần đầu tiên."
+    vi: "Nguyên tử H có vòng đang ở trên ethanol. Máy nghe thấy nó là OH. Hãy cho đổi chỗ lần đầu tiên."
   water:
     en: "The H with the ring is in HOD now. The oxygen atom of the ethanol holds a D and is silent."
     vi: "Nguyên tử H có vòng giờ nằm trong HOD. Nguyên tử oxygen của ethanol giữ D nên im lặng."

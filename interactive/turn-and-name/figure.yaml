@@ -40,10 +40,10 @@ say:
     vi: "Tứ diện. Nhìn từ phía trước nó giống một chữ thập phẳng, nhưng hai nguyên tử ở gần bạn và hai nguyên tử ở xa."
   pyramid:
     en: "A low pyramid, as ammonia. From the front it looks like the flat triangle. From the side you see that the middle atom is not in the plane."
-    vi: "Hình tháp thấp, như ammonia. Nhìn từ phía trước nó giống tam giác phẳng. Nhìn từ bên cạnh, bạn thấy nguyên tử giữa không nằm trong mặt phẳng."
+    vi: "Hình chóp thấp, như ammonia. Nhìn từ phía trước nó giống tam giác phẳng. Nhìn từ bên cạnh, bạn thấy nguyên tử giữa không nằm trong mặt phẳng."
   bent:
     en: "A bent molecule, as water. You looked at it along its plane, so it seemed straight."
-    vi: "Phân tử gấp khúc, như nước. Bạn đã nhìn dọc theo mặt phẳng của nó, nên nó có vẻ thẳng."
+    vi: "Phân tử gãy khúc, như nước. Bạn đã nhìn dọc theo mặt phẳng của nó, nên nó có vẻ thẳng."
   octahedron:
     en: "An octahedron, as sulfur hexafluoride. One atom hides behind the middle atom, and one stands in front of it."
     vi: "Bát diện, như sulfur hexafluoride. Một nguyên tử nấp sau nguyên tử giữa, và một nguyên tử đứng trước nó."
@@ -55,7 +55,7 @@ say:
     vi: "Phân tử thẳng, như carbon dioxide. Nhìn từ đầu mút, ba nguyên tử che khuất nhau."
   double:
     en: "A double pyramid, as phosphorus pentafluoride. Three atoms make a triangle, one stands on top and one below."
-    vi: "Lưỡng tháp, như phosphorus pentafluoride. Ba nguyên tử tạo thành tam giác, một ở trên và một ở dưới."
+    vi: "Chóp đôi, như phosphorus pentafluoride. Ba nguyên tử tạo thành tam giác, một ở trên và một ở dưới."
 # Counted by hand.
 checks:
   - in: {n: 1, show: 0}

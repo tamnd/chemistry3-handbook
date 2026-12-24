@@ -1,0 +1,56 @@
+# F6, chapter 5. Seven moments of the story of one gas, and what each of the three desks knew at each of them.
+# The dates are those of the chapter. The still picture is figs/F6/f6-05-who-knew-what-when.py.
+inputs:
+  - key: step
+    label: {en: "Moment", vi: "Thời điểm"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: had
+    label: {en: "Desks that have had the gas", vi: "Số bàn làm việc đã có khí này"}
+    unit: ""
+    digits: 0
+  - key: print
+    label: {en: "Desks whose own report was read out or printed", vi: "Số bàn đã có báo cáo riêng được đọc hoặc in"}
+    unit: ""
+    digits: 0
+say:
+  s0:
+    en: "Before 1773. Scheele has the gas in Uppsala, and it stands in his notes. We know of nobody else who had it."
+    vi: "Trước năm 1773. Scheele đã có khí này ở Uppsala, và nó nằm trong sổ ghi chép của ông. Chúng ta không biết còn ai khác đã có khí này."
+  s1:
+    en: "1 August 1774. Priestley has the gas in England. He does not know what he has."
+    vi: "Ngày 1 tháng 8 năm 1774. Priestley có khí này ở Anh. Ông không biết mình đang có gì."
+  s2:
+    en: "October 1774. A letter from Scheele is on its way to Paris or has come, and Priestley tells of the gas at dinner in Paris."
+    vi: "Tháng 10 năm 1774. Thư của Scheele đang trên đường tới Paris hoặc đã tới, và Priestley kể về khí này trong một bữa tối ở Paris."
+  s3:
+    en: "March 1775. Priestley knows now that this air is better than common air. His letters go to London."
+    vi: "Tháng 3 năm 1775. Giờ Priestley biết không khí này tốt hơn không khí thường. Thư của ông gửi tới London."
+  s4:
+    en: "April 1775. Lavoisier has the gas and reads a paper on it. He does not say who had told him."
+    vi: "Tháng 4 năm 1775. Lavoisier có khí này và đọc một báo cáo về nó. Ông không nói ai đã kể cho mình."
+  s5:
+    en: "1777. The book of Scheele is printed at last. For many readers he comes third."
+    vi: "Năm 1777. Cuối cùng cuốn sách của Scheele được in. Với nhiều độc giả, ông là người thứ ba."
+  s6:
+    en: "1778. Lavoisier says in print that the gas is one part of the air and goes into the thing that burns."
+    vi: "Năm 1778. Lavoisier viết trong bản in rằng khí này là một phần của không khí và đi vào vật đang cháy."
+# Counted by hand from the dates in the chapter.
+checks:
+  - in: {step: 0}
+    out: {had: 1, print: 0, say: s0}
+  - in: {step: 1}
+    out: {had: 2, print: 0, say: s1}
+  - in: {step: 2}
+    out: {had: 2, print: 0, say: s2}
+  - in: {step: 3}
+    out: {had: 2, print: 1, say: s3}
+  - in: {step: 4}
+    out: {had: 3, print: 2, say: s4}
+  - in: {step: 5}
+    out: {had: 3, print: 3, say: s5}
+  - in: {step: 6}
+    out: {had: 3, print: 3, say: s6}

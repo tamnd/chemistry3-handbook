@@ -28,7 +28,7 @@ chbFigure("resolve-slider", (function () {
       for (k = 1; k < N; k++) if (y[k] > y[k - 1] && y[k] >= y[k + 1] && y[k] > 0.01) n++;
       return { width: 44 / v.power, n: n, say: ["one", "one", "two", "three", "four"][n] };
     },
-    draw: function (v) {
+    draw: function (v, model, t) {
       var out = ['<rect class="bg" x="0" y="0" width="540" height="290"/>'], y = curve(v.power), most = Math.max.apply(null, y), d = [], k;
       for (k = 0; k <= N; k++) d.push((X0 + (X1 - X0) * k / N).toFixed(1) + " " + (FOOT - (FOOT - TOP) * y[k] / most).toFixed(1));
       out.push('<path d="M' + X0 + " " + FOOT + "L" + d.join("L") + "L" + X1 + " " + FOOT + 'Z" stroke="none" fill-opacity="0.16" ' + ink("fill", MASS) + "/>");
@@ -36,7 +36,7 @@ chbFigure("resolve-slider", (function () {
       out.push(line(X0, FOOT, X1, FOOT, INK, 1.2));
       for (k = 0; k < 4; k++) {
         var m = 43.96 + 0.04 * k;
-        out.push(line(px(m), FOOT, px(m), FOOT + 5, INK, 1.2), text(px(m), FOOT + 19, m.toFixed(2), INK, "middle"));
+        out.push(line(px(m), FOOT, px(m), FOOT + 5, INK, 1.2), text(px(m), FOOT + 19, t.num(m, 2), INK, "middle"));
       }
       // the true places of the four ions, below the numbers
       IONS.forEach(function (p, i) {
