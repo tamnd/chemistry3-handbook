@@ -1685,7 +1685,7 @@
   term:
     en: Donnan equilibrium
     vi: cân bằng Donnan
-  home: P7/08-walls-that-choose
+  home: P7/08-walls-that-choose/02-the-ion-that-cannot-cross
   prerequisites: [electrochemical-potential]
 - id: membrane-potential
   term:
@@ -1693,7 +1693,7 @@
     vi: thế màng
   forms:
     en: [membrane potentials]
-  home: P7/08-walls-that-choose
+  home: P7/08-walls-that-choose/01-so-few-ions
   prerequisites: [electrochemical-potential]
 - id: limiting-current
   term:
