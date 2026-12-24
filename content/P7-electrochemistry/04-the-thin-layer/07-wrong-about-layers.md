@@ -14,7 +14,7 @@ Three wrong ideas sit at this border. We looked for studies that count how often
 Left, wrong: each electron in the wire goes over to an ion. Right: the electrons stop at the skin of the metal, and ions stand in front of them. Below: one test that tells the two apart.
 :::
 
-The mistake has a good father. In P2 you computed grams from amperes, and it worked, because the currents there ran for hours. A layer is full after a millisecond, and in an hour nobody notices it. In a measurement that is fast, or at a surface that is large, it is the larger part of the current. The test is easy: wait, or change the speed.
+The mistake has a good father. In Volume P2 you computed grams from amperes, and it worked, because the currents there ran for hours. A layer is full after a millisecond, and in an hour nobody notices it. In a measurement that is fast, or at a surface that is large, it is the larger part of the current. The test is easy: wait, or change the speed.
 
 ## A capacitor needs a gap {#sec:lay-needs-a-gap}
 
