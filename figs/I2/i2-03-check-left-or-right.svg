@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-03-check-left-or-right from figs/I2/i2-03-check-left-or-right.py, function check_left_or_right; fig:cis-check-left-right -->
-<metadata id="m3-figure">{"name": "i2-03-check-left-or-right", "source": "figs/I2/i2-03-check-left-or-right.py", "function": "check_left_or_right", "labels": ["fig:cis-check-left-right"], "sha256": "09cb98e3a994692a79a6a98473ab07450f7f5c87e1335063a288d770347d4db8", "kind": "molecule-3d", "text": "ticks", "alt": "Three propellers P, Q and R seen along the axis, all in one grey colour. Strong discs are near and pale discs are far. In P and R the blades run against the clock from near to far, and in Q with the clock. The three start at different places."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-left-or-right", "source": "figs/I2/i2-03-check-left-or-right.py", "function": "check_left_or_right", "labels": ["fig:cis-check-left-right"], "sha256": "27a732da8a5d466eb7e9048cf870cc3422c85c3a3a7f21641a0169cf1de0f41a", "kind": "molecule-3d", "text": "ticks", "alt": "Three propellers P, Q and R seen along the axis, all in one grey colour. Strong discs are near and pale discs are far. In P and R the blades run against the clock from near to far, and in Q with the clock. The three start at different places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

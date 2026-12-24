@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="234.07pt" viewBox="0 0 372.09 234.07">
 <!-- figure i2-03-clay-and-cord from figs/I2/i2-03-clay-and-cord.py, function clay_and_cord; fig:cis-clay -->
-<metadata id="m3-figure">{"name": "i2-03-clay-and-cord", "source": "figs/I2/i2-03-clay-and-cord.py", "function": "clay_and_cord", "labels": ["fig:cis-clay"], "sha256": "b50dca02fab7fcd7eca00725e45e15dccc6233a6a0ce40668cf47bcdf7ff4ea8", "kind": "drawing", "alt": "Four panels. One: a toothpick with a small ball at one end and a pen mark 4.5 centimetres from the other end. Two: a large ball with six arms at right angles, and the marks are 5 centimetres from the middle. Three: one wire goes as a bow from a mark to the mark of a neighbour. Four: the model along a face with three wires, all against the clock."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-clay-and-cord", "source": "figs/I2/i2-03-clay-and-cord.py", "function": "clay_and_cord", "labels": ["fig:cis-clay"], "sha256": "ca6b7b6607005cf8db54aa845f218ca7766aa77ec6ad3e5100b54d50379e3ac0", "kind": "drawing", "alt": "Four panels. One: a toothpick with a small ball at one end and a pen mark 4.5 centimetres from the other end. Two: a large ball with six arms at right angles, and the marks are 5 centimetres from the middle. Three: one wire goes as a bow from a mark to the mark of a neighbour. Four: the model along a face with three wires, all against the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

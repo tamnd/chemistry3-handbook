@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-03-yellow-and-red from figs/I2/i2-03-yellow-and-red.py, function yellow_and_red; fig:cis-yellow-red -->
-<metadata id="m3-figure">{"name": "i2-03-yellow-and-red", "source": "figs/I2/i2-03-yellow-and-red.py", "function": "yellow_and_red", "labels": ["fig:cis-yellow-red"], "sha256": "53c1d4c41caa65f9e7b9db5bc35604bd57b2c68578d495f2d157dd4b56f30f0d", "kind": "three-views", "alt": "Two panels. On the left a tube with yellow crystals, and a cobalt that holds the nitrogen of the group; two oxygen atoms stand on the far side. On the right a tube with red crystals, and a cobalt that holds one oxygen; the nitrogen and the second oxygen come after it."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-yellow-and-red", "source": "figs/I2/i2-03-yellow-and-red.py", "function": "yellow_and_red", "labels": ["fig:cis-yellow-red"], "sha256": "81c1e97477fa762575da0d401508ceb50842cd83d42171aea642aaf5b98effe7", "kind": "three-views", "alt": "Two panels. On the left a tube with yellow crystals, and a cobalt that holds the nitrogen of the group; two oxygen atoms stand on the far side. On the right a tube with red crystals, and a cobalt that holds one oxygen; the nitrogen and the second oxygen come after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

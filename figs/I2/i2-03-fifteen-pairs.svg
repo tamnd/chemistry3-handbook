@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="223.27pt" viewBox="0 0 372.83 223.27">
 <!-- figure i2-03-fifteen-pairs from figs/I2/i2-03-fifteen-pairs.py, function fifteen_pairs; fig:cis-fifteen -->
-<metadata id="m3-figure">{"name": "i2-03-fifteen-pairs", "source": "figs/I2/i2-03-fifteen-pairs.py", "function": "fifteen_pairs", "labels": ["fig:cis-fifteen"], "sha256": "68fed5f13ff776fd1de41b60f1f7f94d81ea0a540bfbd06d3df42b50bf6602bf", "kind": "structure", "alt": "Fifteen small octahedra, each with two marked corners. In twelve of them the two marks are neighbours. The last three stand in a box of their own, and their marks are across from each other: left and right in two ways, and above and below."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-fifteen-pairs", "source": "figs/I2/i2-03-fifteen-pairs.py", "function": "fifteen_pairs", "labels": ["fig:cis-fifteen"], "sha256": "b18d84d5b70419ceac117de967dbefe3b09cab827abf4e0f49118d459f74bcbe", "kind": "structure", "alt": "Fifteen small octahedra, each with two marked corners. In twelve of them the two marks are neighbours. The last three stand in a box of their own, and their marks are across from each other: left and right in two ways, and above and below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

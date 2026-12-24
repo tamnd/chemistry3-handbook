@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i2-03-hexagon-gives-three from figs/I2/i2-03-hexagon-gives-three.py, function hexagon_gives_three; fig:cis-hexagon-three -->
-<metadata id="m3-figure">{"name": "i2-03-hexagon-gives-three", "source": "figs/I2/i2-03-hexagon-gives-three.py", "function": "hexagon_gives_three", "labels": ["fig:cis-hexagon-three"], "sha256": "76425a0853232e3a4620b57453479230e8e9da09568737bedfe524d969f7fbab", "kind": "structure", "alt": "Three flat hexagons with a metal in the middle, four A and two B. The B are next to each other, 6 pairs; with one place between them, 6 pairs; across from each other, 3 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-hexagon-gives-three", "source": "figs/I2/i2-03-hexagon-gives-three.py", "function": "hexagon_gives_three", "labels": ["fig:cis-hexagon-three"], "sha256": "458376aaba037e15a1a92267933eda48971d3266c0a05f173db3dcd4fe9c42f0", "kind": "structure", "alt": "Three flat hexagons with a metal in the middle, four A and two B. The B are next to each other, 6 pairs; with one place between them, 6 pairs; across from each other, 3 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

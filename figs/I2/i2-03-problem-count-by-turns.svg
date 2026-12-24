@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-03-problem-count-by-turns from figs/I2/i2-03-problem-count-by-turns.py, function problem_count_by_turns; fig:cis-turns -->
-<metadata id="m3-figure">{"name": "i2-03-problem-count-by-turns", "source": "figs/I2/i2-03-problem-count-by-turns.py", "function": "problem_count_by_turns", "labels": ["fig:cis-turns"], "sha256": "295caf3e123a37d78e44fea21504e50d19da69787cc085fd3f7efe0d3d4eb777", "kind": "structure", "alt": "Five small octahedra. No turn, 1. A quarter of a turn about an axis through two corners, 6. A half turn about the same axis, 3. A third of a turn about an axis through the middles of two faces, 8. A half turn about an axis through the middles of two edges, 6. Together 24."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-problem-count-by-turns", "source": "figs/I2/i2-03-problem-count-by-turns.py", "function": "problem_count_by_turns", "labels": ["fig:cis-turns"], "sha256": "af028f1e58da0b9e25b818a0d06f77fd450559eade1ce70187d2ac388eab0dbd", "kind": "structure", "alt": "Five small octahedra. No turn, 1. A quarter of a turn about an axis through two corners, 6. A half turn about the same axis, 3. A third of a turn about an axis through the middles of two faces, 8. A half turn about an axis through the middles of two edges, 6. Together 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

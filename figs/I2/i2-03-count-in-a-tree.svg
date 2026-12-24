@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure i2-03-count-in-a-tree from figs/I2/i2-03-count-in-a-tree.py, function count_in_a_tree; fig:cis-tree -->
-<metadata id="m3-figure">{"name": "i2-03-count-in-a-tree", "source": "figs/I2/i2-03-count-in-a-tree.py", "function": "count_in_a_tree", "labels": ["fig:cis-tree"], "sha256": "606ba7ef30145c56a35f81ae11e82aaa1b7b7f6e5a3894aee1c888077cb351ca", "kind": "drawing", "alt": "A tree. The first question is whether the two A are across from each other. If yes, the next question is whether the two B are across, and there are two ends. If no, the tree asks the same for the B and then for the C, and there are four ends. The last two ends are mirror images. Under the ends stand 6, 12, 12, 12, 24 and 24 drawings."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-count-in-a-tree", "source": "figs/I2/i2-03-count-in-a-tree.py", "function": "count_in_a_tree", "labels": ["fig:cis-tree"], "sha256": "7b72f0429caddcd9e114dfc4d897a517be14f1ad35b2c209d074fa6ad487e2ac", "kind": "drawing", "alt": "A tree. The first question is whether the two A are across from each other. If yes, the next question is whether the two B are across, and there are two ends. If no, the tree asks the same for the B and then for the C, and there are four ends. The last two ends are mirror images. Under the ends stand 6, 12, 12, 12, 24 and 24 drawings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

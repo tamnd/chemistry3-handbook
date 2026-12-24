@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-03-light-moves-the-ligand from figs/I2/i2-03-light-moves-the-ligand.py, function light_moves_the_ligand; fig:cis-light-moves -->
-<metadata id="m3-figure">{"name": "i2-03-light-moves-the-ligand", "source": "figs/I2/i2-03-light-moves-the-ligand.py", "function": "light_moves_the_ligand", "labels": ["fig:cis-light-moves"], "sha256": "ef9923abe5fd240dafa5dd902e254733ad715e56088703a22758f41e2fba3679", "kind": "crystal", "alt": "Two panels. Before the lamp there is a cobalt with a nitrogen above it and two oxygen atoms further up, left and right. After 40 minutes the same picture stands there, and on top of it a second one in broken lines: an oxygen at the place of the nitrogen, a nitrogen bent to the left, and an oxygen high above."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-light-moves-the-ligand", "source": "figs/I2/i2-03-light-moves-the-ligand.py", "function": "light_moves_the_ligand", "labels": ["fig:cis-light-moves"], "sha256": "1d0ce586c14d4af45852681a210948f15ba61c07c6aea4d6b8ad05b9792ced05", "kind": "crystal", "alt": "Two panels. Before the lamp there is a cobalt with a nitrogen above it and two oxygen atoms further up, left and right. After 40 minutes the same picture stands there, and on top of it a second one in broken lines: an oxygen at the place of the nitrogen, a nitrogen bent to the left, and an oxygen high above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

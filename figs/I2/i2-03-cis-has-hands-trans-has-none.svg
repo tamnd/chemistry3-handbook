@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-03-cis-has-hands-trans-has-none from figs/I2/i2-03-cis-has-hands-trans-has-none.py, function cis_has_hands_trans_has_none; fig:cis-cis-hands -->
-<metadata id="m3-figure">{"name": "i2-03-cis-has-hands-trans-has-none", "source": "figs/I2/i2-03-cis-has-hands-trans-has-none.py", "function": "cis_has_hands_trans_has_none", "labels": ["fig:cis-cis-hands"], "sha256": "94c6ad66b6aaaee9f9655dd0b032fb139999138dd2ac570593341196ec3130a1", "kind": "molecule-3d", "alt": "On the left the ion with two chlorides side by side and its mirror image, with a dashed mirror line between them. They are two hands. On the right the ion with the chlorides above and below. A green plane through all four nitrogen atoms is its mirror, so it has no hands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-cis-has-hands-trans-has-none", "source": "figs/I2/i2-03-cis-has-hands-trans-has-none.py", "function": "cis_has_hands_trans_has_none", "labels": ["fig:cis-cis-hands"], "sha256": "ff42f61a7484390c98efa560f7bdfcdeaca75121ed1783a22781c973bffe673a", "kind": "molecule-3d", "alt": "On the left the ion with two chlorides side by side and its mirror image, with a dashed mirror line between them. They are two hands. On the right the ion with the chlorides above and below. A green plane through all four nitrogen atoms is its mirror, so it has no hands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
