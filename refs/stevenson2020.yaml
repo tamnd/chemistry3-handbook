@@ -1,0 +1,20 @@
+key: stevenson2020
+type: article
+authors:
+  - "David S. Stevenson"
+  - "Alcide Zhao"
+  - "Vaishali Naik"
+  - "Fiona M. O'Connor"
+  - "Simone Tilmes"
+  - "Guang Zeng"
+  - "others"
+title: "Trends in global tropospheric hydroxyl radical and methane lifetime since 1850 from AerChemMIP"
+journal: "Atmospheric Chemistry and Physics"
+volume: "20"
+year: 2020
+pages: "12905-12920"
+doi: "10.5194/acp-20-12905-2020"
+open: true
+note: "Free to read, licence CC BY 4.0. Read in parts: the abstract, the introduction, and the comparison with the studies that go backwards from the measurements."
+uses:
+  E2/03: "OH lives for less than a second; it rose by about 9 percent from 1980 to 2014 in three models, and most studies from the measurements find a fall since 2005."

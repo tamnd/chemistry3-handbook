@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-05-heavy-oxygen-comes-back from figs/O2/o2-05-heavy-oxygen-comes-back.py, function back; fig:acy-heavy-oxygen -->
-<metadata id="m3-figure">{"name": "o2-05-heavy-oxygen-comes-back", "source": "figs/O2/o2-05-heavy-oxygen-comes-back.py", "function": "back", "labels": ["fig:acy-heavy-oxygen"], "sha256": "f333b0b52b17623a7bd614b669bf10d8365383af3c3dd32336fbde0085c0dc8d", "kind": "particles", "alt": "Left: eight esters, each with a filled dot for heavy oxygen. They go to a middle, drawn with four single bonds and with two OH groups, one with the dot and one without. From the middle an arrow leads right to four molecules of acid, all with the dot. Another arrow leads back to four esters: two of them have the dot, and two have lost it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-heavy-oxygen-comes-back", "source": "figs/O2/o2-05-heavy-oxygen-comes-back.py", "function": "back", "labels": ["fig:acy-heavy-oxygen"], "sha256": "75e845c49c3c4a0fca57a3769435558ca43c5dd69190a20068750bc03601f820", "kind": "particles", "alt": "Left: eight esters, each with a filled dot for heavy oxygen. They go to a middle, drawn with four single bonds and with two OH groups, one with the dot and one without. From the middle an arrow leads right to four molecules of acid, all with the dot. Another arrow leads back to four esters: two of them have the dot, and two have lost it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

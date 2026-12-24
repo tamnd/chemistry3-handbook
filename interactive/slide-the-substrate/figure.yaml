@@ -1,0 +1,46 @@
+# B1, chapter 8. One enzyme during the time of 24 acts, with mean times: it waits K_M/[S] acts for a substrate and then works for one act. The substrate never leaves
+# unchanged. The still picture is figs/B1/b1-08-slide-the-substrate.py.
+inputs:
+  - key: s
+    label: {en: "Substrate, in multiples of the Michaelis constant", vi: "Cơ chất, tính theo số lần hằng số Michaelis"}
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+readout:
+  - key: full
+    label: {en: "Time at work, which is also the rate in percent of the highest", vi: "Thời gian làm việc, cũng là tốc độ theo phần trăm của mức cao nhất"}
+    unit: "%"
+    digits: 1
+  - key: acts
+    label: {en: "Acts in this time (24 without any waiting)", vi: "Số lần phản ứng trong thời gian này (24 nếu không phải chờ)"}
+    digits: 1
+  - key: wait
+    label: {en: "Length of one gap, in acts", vi: "Độ dài một khoảng chờ, tính theo số lần phản ứng"}
+    digits: 2
+say:
+  low:
+    en: "Most of the time is waiting. Twice the substrate brings nearly twice the rate."
+    vi: "Phần lớn thời gian là chờ. Gấp đôi cơ chất thì tốc độ tăng gần gấp đôi."
+  half:
+    en: "Waiting and working take about the same share. At one times the constant the two are equal."
+    vi: "Chờ và làm việc chiếm phần gần như nhau. Khi cơ chất bằng đúng hằng số, hai phần bằng nhau."
+  high:
+    en: "The gaps are short. More substrate can only take away what is left of them."
+    vi: "Các khoảng chờ đã ngắn. Thêm cơ chất chỉ có thể bớt đi phần chờ còn lại."
+# By another way: the turns of one wait and one act that fit into the time, counted (Python).
+checks:
+  - in: {s: 1}
+    out: {full: 50, acts: 12, wait: 1, say: half}
+  - in: {s: 0.1}
+    out: {full: 9.09090909091, acts: 2.18181818182, wait: 10, say: low}
+  - in: {s: 0.3}
+    out: {full: 23.0769230769, acts: 5.53846153846, wait: 3.33333333333, say: low}
+  - in: {s: 0.5}
+    out: {full: 33.3333333333, acts: 8, wait: 2, say: half}
+  - in: {s: 2}
+    out: {full: 66.6666666667, acts: 16, wait: 0.5, say: half}
+  - in: {s: 5}
+    out: {full: 83.3333333333, acts: 20, wait: 0.2, say: high}
+  - in: {s: 10}
+    out: {full: 90.9090909091, acts: 21.8181818182, wait: 0.1, say: high}

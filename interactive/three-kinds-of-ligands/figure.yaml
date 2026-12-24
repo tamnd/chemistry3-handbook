@@ -1,0 +1,38 @@
+# I2, chapter 8. One number says what a ligand does beside the bond: e_pi. The push along the bond is held at e_sigma = 7200 per centimetre, near the value of
+# ammonia on chromium(III), so that only one thing changes. The upper shelf stands at 3 x 7200 = 21,600; the lower one at 4 e_pi. By hand: e_pi 0 gives a
+# gap of 21,600; e_pi 2000 gives 21,600 - 8000 = 13,600; e_pi -900 gives 21,600 + 3600 = 25,200. One per centimetre is 0.0119627 kJ/mol.
+inputs:
+  - key: pi
+    label: {en: "Beside the bond: number e(π), per centimetre", vi: "Bên cạnh liên kết: số e(π), cm⁻¹"}
+    min: -1200
+    max: 2200
+    step: 100
+    start: 0
+readout:
+  - key: gap
+    label: {en: "Gap", vi: "Độ tách mức"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: kj
+    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  donor:
+    en: "The ligand has full clouds beside the bond. They push the lower shelf up, and the gap is smaller."
+    vi: "Phối tử có những đám mây đầy bên cạnh liên kết. Chúng đẩy mức dưới lên, và độ tách nhỏ đi."
+  none:
+    en: "Nothing beside the bond. Only the push along the bond makes the gap, as with ammonia."
+    vi: "Không có gì bên cạnh liên kết. Chỉ lực đẩy dọc liên kết tạo ra độ tách, như với amoniac."
+  acceptor:
+    en: "The ligand has empty clouds beside the bond. They pull the lower shelf down, and the gap is larger."
+    vi: "Phối tử có những đám mây trống bên cạnh liên kết. Chúng kéo mức dưới xuống, và độ tách lớn hơn."
+checks:
+  - in: {pi: 0}
+    out: {gap: 21600, kj: 258, say: none}
+  - in: {pi: 2000}
+    out: {gap: 13600, kj: 163, say: donor}
+  - in: {pi: -900}
+    out: {gap: 25200, kj: 301, say: acceptor}
+  - in: {pi: 100}
+    out: {gap: 21200, kj: 254, say: donor}

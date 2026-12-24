@@ -199,7 +199,7 @@ Put $Gm_\mathrm{e}m_\mathrm{p}$ in the place of $e^2/(4\pi\varepsilon_0)$ in @eq
 
 ::: solution exr:col-gravity-atom
 The size is
-$$ r = \frac{\hbar^2}{Gm_\mathrm{e}^2m_\mathrm{p}} = \frac{(1.055 \times 10^{-34})^2}{6.674 \times 10^{-11} \times (9.109 \times 10^{-31})^2 \times 1.673 \times 10^{-27}} = \qty{1.2e29}{m}. $$
+$$ r = \frac{\hbar^2}{Gm_\mathrm{e}^2m_\mathrm{p}} = \frac{(\qty{1.055}{} \times 10^{-34})^2}{\qty{6.674}{} \times 10^{-11} \times (\qty{9.109}{} \times 10^{-31})^2 \times \qty{1.673}{} \times 10^{-27}} = \qty{1.2e29}{m}. $$
 This is $8 \times 10^{17}$ times the distance to the Sun, and $1.3 \times 10^{13}$ light years. The energy is $-Gm_\mathrm{e}m_\mathrm{p}/(2r) = \qty{-4.2e-97}{J}$, or $\qty{-2.6e-78}{eV}$. The same two lines gave a chair in one case and nothing at all in the other. So gravity has no part in chemistry between two atoms.
 :::
 

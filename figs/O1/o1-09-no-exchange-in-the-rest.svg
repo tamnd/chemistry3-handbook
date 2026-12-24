@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o1-09-no-exchange-in-the-rest from figs/O1/o1-09-no-exchange-in-the-rest.py, function no_exchange; fig:eli-no-exchange -->
-<metadata id="m3-figure">{"name": "o1-09-no-exchange-in-the-rest", "source": "figs/O1/o1-09-no-exchange-in-the-rest.py", "function": "no_exchange", "labels": ["fig:eli-no-exchange"], "sha256": "fc6ed534f583a6601a82723212670bb52534995078b4bc34b87d889f1f49fdd9", "kind": "drawing", "alt": "Three boxes. Left: at the start, three molecules of (2-bromoethyl)benzene in alcohol with D on the oxygen. Upper right: if the proton came back, two of the bromide molecules that are left would carry a D; this box has a cross. Lower right: found, the bromide that is left carries no D; this box has a check mark."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-no-exchange-in-the-rest", "source": "figs/O1/o1-09-no-exchange-in-the-rest.py", "function": "no_exchange", "labels": ["fig:eli-no-exchange"], "sha256": "317787314b618b15bcd727719745a45107cab4e152d31220d9f858da231b69cb", "kind": "drawing", "alt": "Three boxes. Left: at the start, three molecules of (2-bromoethyl)benzene in alcohol with D on the oxygen. Upper right: if the proton came back, two of the bromide molecules that are left would carry a D; this box has a cross. Lower right: found, the bromide that is left carries no D; this box has a check mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

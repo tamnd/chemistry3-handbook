@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o2-05-why-the-flask-loses-water from figs/O2/o2-05-why-the-flask-loses-water.py, function two_ways; fig:acy-water-leaves -->
-<metadata id="m3-figure">{"name": "o2-05-why-the-flask-loses-water", "source": "figs/O2/o2-05-why-the-flask-loses-water.py", "function": "two_ways", "labels": ["fig:acy-water-leaves"], "sha256": "706ade7cf6ea8491f7df84eb720d00051c5e256edb1e5b756877870c358035dd", "kind": "graph", "alt": "Three groups of blocks for acid, alcohol, ester and water. In the middle the start: one part of acid and one part of alcohol. Left, all stays together: 0.33, 0.33, 0.67 and 0.67. Right, the water goes out: 0.05 of acid, 0.05 of alcohol, 0.95 of ester and 0.01 of water in the mixture."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-why-the-flask-loses-water", "source": "figs/O2/o2-05-why-the-flask-loses-water.py", "function": "two_ways", "labels": ["fig:acy-water-leaves"], "sha256": "c01570238f0d793fd689cbe673e1a497ee135c6cd03a85c9007664f67811eb15", "kind": "graph", "alt": "Three groups of blocks for acid, alcohol, ester and water. In the middle the start: one part of acid and one part of alcohol. Left, all stays together: 0.33, 0.33, 0.67 and 0.67. Right, the water goes out: 0.05 of acid, 0.05 of alcohol, 0.95 of ester and 0.01 of water in the mixture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

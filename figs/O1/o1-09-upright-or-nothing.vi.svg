@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure o1-09-upright-or-nothing from figs/O1/o1-09-upright-or-nothing.py, function upright; fig:eli-upright -->
-<metadata id="m3-figure">{"name": "o1-09-upright-or-nothing", "source": "figs/O1/o1-09-upright-or-nothing.py", "function": "upright", "labels": ["fig:eli-upright"], "sha256": "89d37f65add5f538780d0e59d944d4a845cf3ad98e29758c7c14bc5b1efb40e3", "kind": "structure", "sidecar": "0f87ddb2d1702d6d0cde57c48164b45196b21b9b894e2974098b895e556ac21f", "alt": "Two chairs of a ring of six with a large group in a flat place at the left end. Left, cis: Br stands straight up at the right end, and a hydrogen atom points straight down on each neighbour, with a green hook. Right, trans: Br lies flat at the right end; the hydrogen atoms of the neighbours point down, none opposite to Br, with a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-upright-or-nothing", "source": "figs/O1/o1-09-upright-or-nothing.py", "function": "upright", "labels": ["fig:eli-upright"], "sha256": "0e025be824238342869e228de76632e8848fa7616785c013cf0b8d0fdd7ed37c", "kind": "structure", "sidecar": "0f87ddb2d1702d6d0cde57c48164b45196b21b9b894e2974098b895e556ac21f", "alt": "Two chairs of a ring of six with a large group in a flat place at the left end. Left, cis: Br stands straight up at the right end, and a hydrogen atom points straight down on each neighbour, with a green hook. Right, trans: Br lies flat at the right end; the hydrogen atoms of the neighbours point down, none opposite to Br, with a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

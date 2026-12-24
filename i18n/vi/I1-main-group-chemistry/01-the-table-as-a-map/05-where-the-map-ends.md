@@ -96,7 +96,7 @@ Vậy có ba loại câu hỏi. Hỏi về *công thức* thì bản đồ tốt
 
 ::: check chk:where-the-map-ends
 1. Trong các phân tử này, bạn không chờ gặp phân tử nào, và vì sao: $\ce{PF5}$, $\ce{NF5}$, $\ce{SF6}$, $\ce{OF6}$?
-2. Một liên kết đôi giữa hai nguyên tử lưu huỳnh đem lại 429 kJ/mol, một liên kết đơn đem lại 266. Hãy chỉ ra rằng lưu huỳnh chuộng những vòng và những chuỗi có liên kết đơn hơn.
+2. Một liên kết đôi giữa hai nguyên tử lưu huỳnh đem lại 429 kJ/mol, một liên kết đơn đem lại 266. Hãy chỉ ra rằng lưu huỳnh chuộng những vòng và những mạch có liên kết đơn hơn.
 3. Trong @fig:trd-guess-and-measure, dự báo cho silicon cao quá 18 phần trăm. Láng giềng nào có lỗi?
 4. Một trang mạng ghi nhiệt độ nóng chảy của tennessine, nguyên tố số 117, mà không nói một lời nào về nguồn gốc con số. Bạn sẽ hỏi gì?
 :::
