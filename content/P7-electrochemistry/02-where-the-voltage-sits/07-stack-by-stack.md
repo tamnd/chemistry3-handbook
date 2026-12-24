@@ -28,7 +28,7 @@ An adult stays at the table from the first step to the last. Table salt needs no
 - **An open window and no flame.** Wet zinc can make a trace of hydrogen, and hydrogen burns. Nobody wraps the pile up or puts it into a closed box.
 - **The meter stays on volts of direct current.** Never turn it to amperes or to ohms in this lab. The lid of its battery stays closed.
 - **Not for food.** Nobody tastes the salt water after the metals were in it. The spoon and the plate do not go back to the kitchen.
-- **No child under six and no animal in the room.** The resistor and the clips are small enough to swallow. Count them before the lab and after it.
+- **No child under six and no animal in the room.** The resistor and the clips are small enough to swallow. If somebody swallows one, call a doctor at once, and do not make the person vomit. Count them before the lab and after it.
 - **A spill:** wipe it up with a wet cloth.
 - **A cut:** rinse it with clean water and cover it.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody else calls the poison centre during this time [@poisoncontrol2026].

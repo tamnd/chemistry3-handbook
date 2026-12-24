@@ -1428,6 +1428,14 @@
     vi: phương trình Nernst
   home: P7/05-the-nernst-equation/01-from-one-border
   prerequisites: [galvanic-cell, chemical-potential]
+- id: thermoneutral-voltage
+  term:
+    en: thermoneutral voltage
+    vi: điện áp trung hoà nhiệt
+  forms:
+    en: [thermoneutral voltages]
+  home: P7/06-a-voltmeter-that-measures-entropy/03-cells-that-take-heat
+  prerequisites: [galvanic-cell, enthalpy]
 
 # P6 Statistical Thermodynamics
 - id: microstate
