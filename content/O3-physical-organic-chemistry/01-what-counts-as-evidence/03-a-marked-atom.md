@@ -8,7 +8,7 @@ The oxygen atoms of ethyl ethanoate and of hydroxide are such coats. After the r
 
 ## An atom with two neutrons more {#sec:evi-two-neutrons}
 
-Most oxygen atoms have the mass number 16. About one of 500 has 18, two neutrons more [@nistisotopes2015]. *Heavy oxygen* has the same electrons, so it makes the same bonds and goes the same ways. A balance for molecules can tell it from the rest. You can buy water in which much more of the oxygen is heavy, and make hydroxide from it.
+Most oxygen atoms have the mass number 16. About one of 500 has 18, two neutrons more [@nistisotopes2015]. *Heavy oxygen* has the same electrons, so it makes the same bonds and goes the same ways. A balance for molecules can tell it from the rest. There is water in which much more of the oxygen is heavy, and hydroxide with the heavy atom too.
 
 ::: definition def:evi-labelling (Isotopic labelling) {lean="none: a definition, with nothing to prove"}
 In **isotopic labelling** one atom of a known place in a reactant is replaced by another isotope of the same element. After the reaction one looks for the place of this isotope in the products.
@@ -38,7 +38,7 @@ How a balance for molecules shows the answer. Computed for water in which half o
 
 ## How much of a mark? {#sec:evi-how-much}
 
-Water with all of its oxygen marked is expensive. You can work with a small share, if you know what to expect.
+Not every oxygen atom of the water has to be marked. A small share will do, if you know what to expect.
 
 ::: example ex:evi-half-marked (Ten percent in the water, how much in the acid?)
 *The question.* In your water 10 percent of the oxygen is heavy. An ester is cut on way A, and the ester itself has common oxygen. What is the share of heavy oxygen in the ethanoic acid? (Leave out the 0.2 percent that is heavy everywhere.)

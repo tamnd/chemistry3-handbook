@@ -42,9 +42,9 @@ And why in *one* flask? In two flasks nobody could meet a stranger, so the answe
 What each model foretells for equal amounts of the two reactants. The mixed bar in the middle decides. Computed from chance alone.
 :::
 
-A real case. Ethers of phenol with an allyl group, $\ce{CH2=CHCH2}$, change when they are warm: the allyl group moves from the oxygen atom to the ring. Does it swim? Two such ethers, each with a small sign on the ring and another one on the allyl group, were warmed together. Only the products without mixing were found [@wikipediacrossover2026]. The way with two free parts is ruled out.
+A real case. In some ethers of phenol an allyl group, $\ce{CH2=CHCH2}$, moves from the oxygen atom to the ring. Does it swim? Two such ethers with different halves were together in one flask, and only the products without mixing were found [@wikipediacrossover2026]. The way with two free parts is ruled out.
 
-The sign was a methyl group at a place that does not take part. That is a larger change than a heavier isotope, so it needs a good word for it: does the methyl group leave the reaction as it was? Somebody has to compare the rates of the two reactants. If one is much faster, its halves are gone before the others come, and few can mix even if all of them swim.
+In such a test the sign is often a small group at a place that does not take part, and not a heavier isotope. That is a larger change, so it needs a control: does the small group leave the reaction as it was? Somebody has to compare the rates of the two reactants. If one is much faster, its halves are gone before the others come, and few can mix even if all of them swim.
 
 ## Neither fifty nor zero {#sec:evi-in-between}
 

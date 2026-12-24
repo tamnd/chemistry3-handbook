@@ -10,6 +10,8 @@ Three textbooks lie open at the same reaction. An ester meets hydroxide in water
 
 In the first book the hydroxide ion comes to the carbon atom of the C=O. In the second one it goes to the other end and pushes the alcohol part away from behind. In the third it does not touch a carbon atom at all. It takes a proton, and the molecule falls apart by itself. Under each row stands the same rate law, and beside it the same two products. No page has a word of doubt.
 
+Hydroxide burns the skin and the eyes [@pubchem2026]. In this chapter it stays on paper, and so does everything else.
+
 Which book is right? You could take the thickest one. You could ask three teachers and count the hands. Or you could ask a better question, and it is the question of this whole volume: *what would you have to see to throw one of these books away?*
 
 Nobody has seen an arrow. In Volume O1 you learned to draw them, and in Volume O2 you learned to say what they foretell. Now you learn to put them on trial.
