@@ -68,7 +68,7 @@ Muối mỏ từ mỏ Wieliczka ở Ba Lan, rộng 16 cm. Nhiều khối lập p
 
 Người ta coi những mặt phẳng ấy là một dấu hiệu. Một bức tường xây bằng những viên gạch bằng nhau thì có thể phẳng, và một chồng nguyên tử bằng nhau cũng vậy. Đó là nhìn bên ngoài mà đoán bên trong. Ngày nay ta làm ngược lại, và dựa vào bên trong để nói tinh thể là gì.
 
-::: definition def:brg-crystal (Tinh thể) {lean="none: a definition, with nothing to prove"}
+::: definition def:brg-crystal (Tinh thể) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Tinh thể** là một chất rắn có các nguyên tử, ion hoặc phân tử đứng theo một trật tự lặp đi lặp lại theo mọi hướng.
 :::
 

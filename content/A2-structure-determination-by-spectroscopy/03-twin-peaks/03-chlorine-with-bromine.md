@@ -58,7 +58,7 @@ And back from a pattern to the atoms? Two rules do most of the work.
 
 1. *Count the peaks* that are two units apart. With $a$ chlorine and $b$ bromine atoms there are $a + b + 1$. The last one can be too small to see, so this is the least number of halogen atoms.
 2. *Look at the first step.* M+2 has the height
-$$ 32.0\,a + 97.3\,b \quad\text{in percent of M}. $$ {#eq:twp-first-step}
+$$ \qty{32.0}{}\,a + \qty{97.3}{}\,b \quad\text{in percent of M}. $$ {#eq:twp-first-step}
 
 The second rule is exact, and you can see why. To get from the lightest ion to M+2, *one* atom must be heavy. Any one of the $a$ chlorine atoms can do it, or any one of the $b$ bromine atoms, and the ways add. Take the measured group 77 : 100 : 24. The step is $100/77.3 = 1.294$, or 129 percent. The formula gives $32.0 + 97.3 = 129.3$ for one of each. But four chlorine atoms give 128.0! Count the peaks: three visible peaks here, and five for $\ce{Cl4}$, of which four are easy to see. So use *both* rules, and you are safe.
 

@@ -1,0 +1,16 @@
+key: girolami2019
+type: article
+authors: [Gregory S. Girolami]
+title: "A Book Collector's View of the Periodic Table: Key Documents before Mendeleev's Contributions of 1869"
+journal: "Substantia"
+volume: 3
+number: "2, supplement 5"
+year: 2019
+pages: "109-124"
+doi: "10.13128/Substantia-592"
+url: "https://doi.org/10.13128/Substantia-592"
+accessed: 2026-12-24
+open: true
+note: "Under the licence CC BY 4.0. It has pictures of the printed pages of Döbereiner, Chancourtois, Newlands, Odling and Meyer. It says that Meyer's table of 1864 implies a weight for the gap but does not state it."
+uses:
+  F6/09: "Chancourtois, Odling and Meyer before 1869."

@@ -26,13 +26,13 @@ readout:
 say:
   start:
     en: "Nothing has happened yet, and all of the promise is there. Go one step down."
-    vi: "Chưa có gì xảy ra, còn nguyên lượng tính được. Hãy đi xuống một bước."
+    vi: "Chưa có gì xảy ra, còn nguyên lời hứa. Hãy đi xuống một bước."
   down:
     en: "Before the next step: will it lose as much as this one, or less?"
     vi: "Trước khi làm bước tiếp theo: bước đó sẽ mất nhiều như bước này hay ít hơn?"
   end:
     en: "The lost parts have become smaller from step to step, because less was there to lose from. Now change how much each step keeps."
-    vi: "Phần mất nhỏ dần qua từng bước, vì còn ít hơn để mất. Bây giờ hãy đổi phần mà mỗi bước giữ lại."
+    vi: "Phần mất nhỏ dần qua từng bước, vì thứ để mất cũng còn ít dần. Bây giờ hãy đổi phần mà mỗi bước giữ lại."
 # By hand: 0.9 five times is 0.59049, and 0.65610 - 0.59049 = 0.06561. 0.8 five times is 0.32768, and 0.4096 - 0.32768 = 0.08192.
 checks:
   - in: {k: 0, q: 90}
