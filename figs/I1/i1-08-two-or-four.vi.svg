@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.71pt" height="162.07pt" viewBox="0 0 348.71 162.07">
 <!-- figure i1-08-two-or-four from figs/I1/i1-08-lead.py, function two_or_four; fig:sil-two-or-four -->
-<metadata id="m3-figure">{"name": "i1-08-two-or-four", "source": "figs/I1/i1-08-lead.py", "function": "two_or_four", "labels": ["fig:sil-two-or-four"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "energy-profile", "sidecar": "311e7427833439c163b4cd03f234f67b99927d07c64c3927ef43692efcdf70eb", "alt": "Three steps up on one scale, from the dioxide to the monoxide and half a molecule of oxygen. Germanium 339 kJ/mol, tin 295, lead only 58."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-two-or-four", "source": "figs/I1/i1-08-lead.py", "function": "two_or_four", "labels": ["fig:sil-two-or-four"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "energy-profile", "sidecar": "bdf683f3e5f966ed22eae58061a4b688cfd0254e31767b965b43622b394d4636", "alt": "Three steps up on one scale, from the dioxide to the monoxide and half a molecule of oxygen. Germanium 339 kJ/mol, tin 295, lead only 58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

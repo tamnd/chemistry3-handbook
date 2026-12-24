@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.72pt" height="195.74pt" viewBox="0 0 364.72 195.74">
 <!-- figure i1-08-lead-in-blood-over-time from figs/I1/i1-08-lead.py, function blood_curve; fig:sil-blood -->
-<metadata id="m3-figure">{"name": "i1-08-lead-in-blood-over-time", "source": "figs/I1/i1-08-lead.py", "function": "blood_curve", "labels": ["fig:sil-blood"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "graph", "sidecar": "311e7427833439c163b4cd03f234f67b99927d07c64c3927ef43692efcdf70eb", "alt": "A graph of the lead in the blood of children in the United States in micrograms in a decilitre over the years 1976 to 2020. The median falls from 15 around 1978 to 3.5 around 1990 and to 0.6 around 2018. The 95th percentile falls from 29 to 12 and to 2.1. Both lines are broken between surveys that lie far apart."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-lead-in-blood-over-time", "source": "figs/I1/i1-08-lead.py", "function": "blood_curve", "labels": ["fig:sil-blood"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "graph", "sidecar": "bdf683f3e5f966ed22eae58061a4b688cfd0254e31767b965b43622b394d4636", "alt": "A graph of the lead in the blood of children in the United States in micrograms in a decilitre over the years 1976 to 2020. The median falls from 15 around 1978 to 3.5 around 1990 and to 0.6 around 2018. The 95th percentile falls from 29 to 12 and to 2.1. Both lines are broken between surveys that lie far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

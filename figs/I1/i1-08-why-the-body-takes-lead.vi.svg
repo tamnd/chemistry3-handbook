@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure i1-08-why-the-body-takes-lead from figs/I1/i1-08-lead.py, function beside_calcium; fig:sil-pb-ca -->
-<metadata id="m3-figure">{"name": "i1-08-why-the-body-takes-lead", "source": "figs/I1/i1-08-lead.py", "function": "beside_calcium", "labels": ["fig:sil-pb-ca"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "crystal", "sidecar": "311e7427833439c163b4cd03f234f67b99927d07c64c3927ef43692efcdf70eb", "alt": "Two square layers of ions at one scale. Left, calcium sulfide: from a calcium ion to the next sulfide ion 285 pm. Right, lead sulfide with the same pattern: 297 pm. The sulfide ions are equally large in both; the lead ion is a little larger than the calcium ion."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-why-the-body-takes-lead", "source": "figs/I1/i1-08-lead.py", "function": "beside_calcium", "labels": ["fig:sil-pb-ca"], "sha256": "cc0ba04ac116e0a0a7d760abef4f28a8c125bcf0a8b16a5bb76ee88d3d5053ad", "kind": "crystal", "sidecar": "bdf683f3e5f966ed22eae58061a4b688cfd0254e31767b965b43622b394d4636", "alt": "Two square layers of ions at one scale. Left, calcium sulfide: from a calcium ion to the next sulfide ion 285 pm. Right, lead sulfide with the same pattern: 297 pm. The sulfide ions are equally large in both; the lead ion is a little larger than the calcium ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
