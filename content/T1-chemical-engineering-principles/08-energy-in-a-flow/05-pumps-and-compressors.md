@@ -62,7 +62,7 @@ Air of 20 °C is pressed together without heat leaving it, in the model without 
 
 Now you can answer the question of the beginning. *Where does the work go?* In the water pump there is hardly any work for one kilogram, so there is hardly anything to find. In the air pump the work is in the air: the wall that comes nearer has made the molecules faster (@fig:enf-squeeze-gas-or-water). The hot air warms the pump from the inside, and the pump warms your hand. A part of the warmth at a bicycle pump also comes from friction, because the piston rubs in its tube. Our model does not have this part.
 
-What about a slow hand? If you pump slowly, the heat has time to leave through the wall, and the air stays cooler. This is why the model with "no heat" gives the highest temperature for a pump without friction, and a real one lies below it.
+What about a slow hand? If you pump slowly, the heat has time to leave through the wall, and the air stays cooler. This is why the model with "no heat" gives the highest temperature for a pump without friction. A real pump has friction, and friction makes the air hotter. The heat that leaves makes it cooler. Which one wins depends on the pump.
 
 ## Press, cool, press again {#sec:enf-in-steps}
 

@@ -58,7 +58,7 @@ The curve of the boiling water, with both pans on it. Between them lie 40 K. Thi
 *First book,* round both pans:
 $$ m_1 + m_2 = 769.2 . $$
 
-*Second book,* round the juice in the second pan. The steam of the first pan turns into water there and gives $2256.5\,m_1$. The juice that comes over has $1000 - m_1$ kilograms, and it cools from 100 to 60 °C. This also gives heat, $3.8 \times 40 = 152$ kJ for each kilogram. Both together boil off $m_2$ at 60 °C:
+*Second book,* round the juice in the second pan. The steam of the first pan turns into water there and gives $2256.5\,m_1$. The juice that comes over has $1000 - m_1$ kilograms, and it cools from 100 to 60 °C. This also gives heat, $3.8 \times 40 = 152$ kJ for each kilogram. (We keep 3.8 for the thicker juice, too. In truth it has a little less.) Both together boil off $m_2$ at 60 °C:
 $$ 2256.5\,m_1 + 152\,(1000 - m_1) = 2357.7\,m_2 . $$
 
 *Solve.* Put $m_2 = 769.2 - m_1$ into it:
@@ -87,7 +87,7 @@ Why not a hundred pans? Go on with the same sum:
 
 The second pan saves 407 kg, the third one 136 and the fourth one only 70. Each pan costs as much as the last one. And there is a second reason. Between the hottest and the coldest pan lie only some 40 K, and all pans have to share them. With many pans each wall has a small step, and a small step drives little heat. So each wall has to be larger. Where one stops is a question of money, and Chapter 12 answers it.
 
-Is energy *saved* in the second pan? Be careful with the word. 936 MJ still leave with the last steam, and it has 60 °C now. The heat was used twice, once at 100 °C and once at 60 °C. Each time it came out a little colder on the other side. You can use heat again only as long as there is still a way downwards.
+Is energy *saved* in the second pan? Be careful with the word. 1035 MJ still leave with the last steam, and it has 60 °C now. (That is $396.8 \times 2608.8$ kJ, counted from 0 °C as in @fig:enf-evaporator-widths.) The heat was used twice, once at 100 °C and once at 60 °C. Each time it came out a little colder on the other side. You can use heat again only as long as there is still a way downwards.
 
 ## The man who had the idea {#sec:enf-rillieux}
 

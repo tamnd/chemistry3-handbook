@@ -2,7 +2,7 @@
 title: A wall and a valve
 ---
 
-Two things stand in each plant and look as if they did nothing. One is a wall with a stream on each side. The other is a valve: a pipe that is a little narrower at one place. The first one saves more energy than any other machine in the plant. The second one changes a stream completely, and its second book is empty.
+Two things stand in each plant and look as if they did nothing. One is a wall with a stream on each side. The other is a valve: a pipe that is a little narrower at one place. The first one can save more energy than most machines in the plant. The second one changes a stream completely, and its second book is empty.
 
 ## Two streams that never touch {#sec:enf-exchanger}
 
@@ -87,7 +87,7 @@ So 15 percent of the water turns into steam at once, and the rest is water of 10
 :::
 
 ::: figure fig:enf-valve-on-the-steam-picture {fig=t1-08-valve-on-the-steam-picture width=1}
-Both ways through the valve run straight along the axis of enthalpy, because $h$ does not change. The steam lands to the right of the edge and is dry and hot. The water lands between the two edges and is a mixture.
+Both ways through the valve run straight down, along the axis of temperature, because $h$ does not change. The steam lands to the right of the edge and is dry and hot. The water lands between the two edges and is a mixture.
 :::
 
 The second case is the tank of Chapter 7, in which a part of the liquid turns into vapour. It is also the reason why hot water under pressure is dangerous. If a vessel with water of 180 °C breaks, a seventh of the water becomes steam in a moment, and the steam needs more than a thousand times as much room.

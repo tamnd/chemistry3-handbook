@@ -61,7 +61,7 @@ These are twelve rows out of 43. The whole table is in the data of this book, un
 
 ## What came out for us
 
-**Part 1.** The line is nearly straight, but it bends a little: 13.9 K in the first 30 seconds, and 13.6 K from 150 to 180 s. The hotter the kettle, the more it loses. It boils after about 187 s. Until then $2.20 \times 187 = 411$ kJ came through the cable. The water needed $4.19 \times 84.9 = 356$ kJ. That is 86 percent. The rest has warmed the kettle itself, and the air.
+**Part 1.** The line is nearly straight, but it bends a little: 13.9 K in the first 30 seconds, and 13.6 K from 150 to 180 s. The hotter the kettle, the more it loses. It boils after about 187 s. Until then $2.20 \times 187 = 411$ kJ came through the cable. The water needed $4.19 \times 84.9 = 356$ kJ. That is between 86 and 87 percent. The rest has warmed the kettle itself, and the air.
 
 **Part 2.** $997 - 785 = 212$ g leave in 230 s, so 0.92 g in each second. Through the cable came $2.20 \times 230 = 506$ kJ. That makes 2390 J for one gram. The table says 2257 J. So the difference of 130 J for each gram went into the air. In each second that is $0.92 \times 130 = 120$ J, or 0.12 kW.
 

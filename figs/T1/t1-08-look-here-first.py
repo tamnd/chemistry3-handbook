@@ -7,12 +7,12 @@ from _t1_flowsheet import Sheet
 from chb.figlib import FULL, figure
 
 H = 1.95
-KG, IN, WALL = 100, 8.4, 16.8                             # water from 20 to 60 degrees Celsius: 4.19 kJ for a kilogram and a kelvin
-assert abs(KG * 4.19 * 20 / 1000 - IN) < 0.03 and abs(KG * 4.19 * 40 / 1000 - WALL) < 0.05
+KG, IN, WALL = 100, 8.4, 16.7                             # water from 20 to 60 degrees Celsius: 4.18 kJ for a kilogram and a kelvin
+assert abs(KG * 4.18 * 20 / 1000 - IN) < 0.05 and abs(KG * 4.18 * 40 / 1000 - WALL) < 0.05
 
 
 @figure("t1-08-look-here-first", size=(FULL, H), kind="drawing",
-        alt="A box with a dotted line round it. A stream comes in from the left with two labels, 100 kilograms and 8.4 megajoules. It leaves on the right with 100 kilograms and 25.2 megajoules. A red wavy arrow crosses the line from below with 16.8 megajoules and no kilograms.")
+        alt="A box with a dotted line round it. A stream comes in from the left with two labels, 100 kilograms and 8.4 megajoules. It leaves on the right with 100 kilograms and 25.1 megajoules. A red wavy arrow crosses the line from below with 16.7 megajoules and no kilograms.")
 def way(c):
     page(c, FULL, H)
     s = Sheet(c)

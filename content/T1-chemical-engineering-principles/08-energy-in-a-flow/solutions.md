@@ -43,7 +43,7 @@ title: Answers
 1. It does not boil. In an open pan the juice boils at 100 °C, and the steam has 100 °C, too. Without a difference of temperature no heat goes through the wall, except while the juice is still colder.
 2. $1735.7/2.2021 = 788$ kg. That is 1.02 kg for each kilogram of water.
 3. The juice comes over with 100 °C and cools to 60 °C. This gives heat for about 40 kg. The steam of the first pan makes 356 kg.
-4. Less energy goes in, and less goes out: 936 MJ leave with the last steam, where it was 2058 MJ. Nothing was made. One arrow was used that went into the sky before.
+4. Less energy goes in, and less goes out: 1035 MJ leave with the last steam, where it was 2058 MJ. Nothing was made. One arrow was used that went into the sky before.
 :::
 
 ## First steps
@@ -188,7 +188,7 @@ $$ 400 \times 2777.2 + 83.9\,w = 2705.9\,(400 + w) , \qquad w = \frac{400 \times
 
 *(d)* The machine runs for this tenth, too: $0.75 \times 8760 = 6570$ kWh in a year. It is worth going round with an open ear.
 
-*(e)* It could lead the warm air of the cooler into the workshop. 7.3 kW are as much as three strong kettles, and they heat a hall. The heat has been paid for already.
+*(e)* It could lead the warm air of the cooler into the workshop. 7.3 kW are as much as three strong kettles, and they heat a large room. The heat has been paid for already.
 :::
 
 ::: answer exr:enf-two-kettles
