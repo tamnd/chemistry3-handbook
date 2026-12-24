@@ -2,7 +2,7 @@
 # in, so that one millilitre brings one millimole. The still picture is figs/P2/p2-09-duel-curves.py.
 inputs:
   - key: n
-    label: {en: "Strong acid added, mmol", vi: "Lượng axit mạnh thêm vào, mmol"}
+    label: {en: "Strong acid added, mmol", vi: "Lượng acid mạnh thêm vào, mmol"}
     min: 0
     max: 16
     step: 0.1
@@ -14,7 +14,7 @@ inputs:
     step: 1
     start: 10
   - key: acid
-    label: {en: "Ethanoic acid at the start, mmol", vi: "Lượng axit ethanoic lúc đầu, mmol"}
+    label: {en: "Ethanoic acid at the start, mmol", vi: "Lượng acetic acid lúc đầu, mmol"}
     min: 0
     max: 12
     step: 1
@@ -25,7 +25,7 @@ readout:
     unit: ""
     digits: 2
   - key: water
-    label: {en: "pH of water with the same acid", vi: "pH của nước với cùng lượng axit"}
+    label: {en: "pH of water with the same acid", vi: "pH của nước với cùng lượng acid"}
     unit: ""
     digits: 2
   - key: left
@@ -35,19 +35,19 @@ readout:
 say:
   start:
     en: "No strong acid yet. The dashed upright line marks the amount of base that waits for it."
-    vi: "Chưa có axit mạnh. Đường thẳng đứng nét đứt cho biết lượng bazơ đang chờ nó."
+    vi: "Chưa có acid mạnh. Đường thẳng đứng nét đứt cho biết lượng base đang chờ nó."
   holds:
     en: "Nearly all of the new protons sit on the base partner. The ratio changes, and the pH leans."
-    vi: "Gần như mọi proton mới đều gắn vào bazơ của cặp. Tỉ số thay đổi, và pH giảm dần."
+    vi: "Gần như mọi proton mới đều gắn vào base của cặp. Tỉ số thay đổi, và pH giảm dần."
   near:
     en: "About a fifth of the base is left, or less. The same portion of acid now changes the ratio by a larger factor."
-    vi: "Chỉ còn khoảng một phần năm lượng bazơ, hoặc ít hơn. Cùng một lượng axit giờ làm tỉ số thay đổi nhiều lần hơn."
+    vi: "Chỉ còn khoảng một phần năm lượng base, hoặc ít hơn. Cùng một lượng acid giờ làm tỉ số thay đổi nhiều lần hơn."
   broken:
     en: "The strong acid is as much as the base was, or more. Nobody is left to take the next protons. They stay free, as they do in water."
-    vi: "Lượng axit mạnh đã bằng hoặc vượt lượng bazơ ban đầu. Không còn gì nhận các proton tiếp theo, nên chúng ở dạng tự do, như trong nước."
+    vi: "Lượng acid mạnh đã bằng hoặc vượt lượng base ban đầu. Không còn gì nhận các proton tiếp theo, nên chúng ở dạng tự do, như trong nước."
   nobody:
     en: "There is no base partner here, so there is nothing to catch a strong acid. More of the weak acid does not help."
-    vi: "Ở đây không có bazơ của cặp, nên không có gì giữ lại axit mạnh. Thêm axit yếu cũng không giúp được."
+    vi: "Ở đây không có base của cặp, nên không có gì giữ lại acid mạnh. Thêm acid yếu cũng không giúp được."
 # By another way: the positive root of the cubic of the balance, with 50 digits (pH of water: the quadratic).
 checks:
   - in: {n: 0, base: 10, acid: 10}

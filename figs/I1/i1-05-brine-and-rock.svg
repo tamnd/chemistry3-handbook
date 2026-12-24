@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="242.72pt" viewBox="0 0 348.56 242.72">
 <!-- figure i1-05-brine-and-rock from figs/I1/i1-05-a-ring-that-chooses.py, function brine; fig:alm-brine -->
-<metadata id="m3-figure">{"name": "i1-05-brine-and-rock", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "brine", "labels": ["fig:alm-brine"], "sha256": "9d299b1bcd64261202d33f8328233fed6f4a74ee3fb79227366a6d418e3ab428", "kind": "photograph", "alt": "A picture from a satellite. In a brown desert lie three groups of ponds with straight edges, white, pale blue, green and yellow. A bar shows five kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-brine-and-rock", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "brine", "labels": ["fig:alm-brine"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "photograph", "alt": "A picture from a satellite. In a brown desert lie three groups of ponds with straight edges, white, pale blue, green and yellow. A bar shows ten kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

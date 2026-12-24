@@ -32,13 +32,13 @@ readout:
     unit: "%"
     digits: 1
   - key: base
-    label: {en: "Share of the base partner", vi: "Phần bazơ trong cặp"}
+    label: {en: "Share of the base partner", vi: "Phần base trong cặp"}
     unit: "%"
     digits: 1
 say:
   top:
     en: "The top of the hill. The two partners are nearly equal, so both an acid and a base find somebody."
-    vi: "Đỉnh đồi. Hai thành phần của cặp gần bằng nhau, nên cả axit lẫn bazơ thêm vào đều gặp chất nhận."
+    vi: "Đỉnh đồi. Hai thành phần của cặp gần bằng nhau, nên cả acid lẫn base thêm vào đều gặp chất nhận."
   side:
     en: "Within one step of the p<var>K</var><sub>a</sub>. About a third of the best is left, or more."
     vi: "Cách p<var>K</var><sub>a</sub> không quá một đơn vị. Còn lại khoảng một phần ba so với chỗ tốt nhất, hoặc nhiều hơn."
@@ -47,7 +47,7 @@ say:
     vi: "Cách p<var>K</var><sub>a</sub> hơn một đơn vị. Một thành phần gần như đã hết, và còn chưa đến một phần ba."
   wall:
     en: "This is a wall of water. The solution resists because it already holds much H₃O⁺ or OH⁻. The pair gives less than half of the capacity here."
-    vi: "Đây là bức tường của nước. Dung dịch chống lại sự thay đổi vì đã có nhiều H₃O⁺ hoặc OH⁻. Cặp axit bazơ góp chưa đến một nửa dung lượng ở đây."
+    vi: "Đây là bức tường của nước. Dung dịch chống lại sự thay đổi vì đã có nhiều H₃O⁺ hoặc OH⁻. Cặp acid base góp chưa đến một nửa dung lượng ở đây."
 # By another way: the slope of the strong base against the pH, as a difference over 0.00002 of pH with 50 digits.
 checks:
   - in: {ph: 4.76, c: 0.20, pka: 4.76}

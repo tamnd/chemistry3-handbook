@@ -1,0 +1,11 @@
+key: wikipediaexgaussian2026
+type: web
+title: Exponentially modified Gaussian distribution
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Exponentially_modified_Gaussian_distribution
+accessed: 2026-12-24
+open: true
+note: Read for the formula of the bell with a tail, its use for peaks in chromatography, and the place of its top on the old bell.
+uses:
+  F5/06: The formula of a bell with an exponential tail, and the paper of 1972 behind it.

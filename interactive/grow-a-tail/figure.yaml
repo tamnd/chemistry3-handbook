@@ -1,0 +1,50 @@
+# F5, chapter 6. A bell of the area 100 and the width 1 in which each part comes later by a waiting time. The number of the waits falls
+# to 1/e in the time tau. The area is 100 for each tau, since nothing gets lost. The still picture is figs/F5/f5-06-tail.py,
+# f5-06-grow-a-tail.
+inputs:
+  - key: tau
+    label: {en: "Length of the tail τ, in σ", vi: "Độ dài của đuôi τ, theo σ"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+readout:
+  - key: top
+    label: {en: "Top at, in σ", vi: "Đỉnh tại, theo σ"}
+    digits: 2
+  - key: height
+    label: {en: "Height", vi: "Chiều cao"}
+    digits: 1
+  - key: asym
+    label: {en: "Asymmetry", vi: "Độ bất đối xứng"}
+    digits: 2
+  - key: area
+    label: {en: "Area", vi: "Diện tích"}
+    digits: 0
+say:
+  bell:
+    en: "No tail. The two halves are the same, and the asymmetry is 1."
+    vi: "Không có đuôi. Hai nửa giống nhau và độ bất đối xứng là 1."
+  little:
+    en: "By eye this is still a bell, and the top has moved already."
+    vi: "Nhìn bằng mắt thì vẫn là hình chuông, nhưng đỉnh đã dời chỗ."
+  some:
+    en: "The top is lower and later. It lies on the back of the old bell. The area has not changed."
+    vi: "Đỉnh thấp hơn và đến muộn hơn. Nó nằm trên sườn sau của hình chuông cũ. Diện tích không đổi."
+  long:
+    en: "The back half is about twice as long as the front half, or longer. Limits that fit a bell now cut the tail off."
+    vi: "Nửa sau dài khoảng gấp đôi nửa trước hoặc hơn. Giới hạn vừa cho hình chuông nay cắt mất đuôi."
+# From math.erfc and halving in Python. For tau = 0 by hand: the height is 100 over the root of 2 pi, 39.894.
+checks:
+  - in: {tau: 0}
+    out: {top: 0, height: 39.89422804014, asym: 1, area: 100, say: bell}
+  - in: {tau: 0.25}
+    out: {top: 0.237202398435, height: 38.78754398882, asym: 1.017630112264, area: 100, say: little}
+  - in: {tau: 0.5}
+    out: {top: 0.4281423116229, height: 36.40036249629, asym: 1.092878514956, area: 100, say: little}
+  - in: {tau: 1}
+    out: {top: 0.6973691592884, height: 31.28284238455, asym: 1.362180074808, area: 100, say: some}
+  - in: {tau: 2}
+    out: {top: 1.017912715992, height: 23.76368331356, asym: 2.055600314449, area: 100, say: long}
+  - in: {tau: 3}
+    out: {top: 1.215383841777, height: 19.06115913353, asym: 2.766002600606, area: 100, say: long}

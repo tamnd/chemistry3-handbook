@@ -77,7 +77,7 @@ An X-ray picture of a small bowel with barium sulfate in it. The white loops are
 
 ::: example ex:ear-barium-meal (How much barium is in the water?)
 For $\ce{BaSO4}$ the table gives $K_\mathrm{sp} = 1.1\times10^{-10}$. One barium ion goes with one sulfate ion, so in pure water
-$$ [\ce{Ba^2+}] = \sqrt{1.1\times10^{-10}} = \qty{1.0e-5}{mol/L}. $$
+$$ [\ce{Ba^2+}] = \sqrt{\qty{1.1e-10}{}} = \qty{1.0e-5}{mol/L}. $$
 With 137.3 g/mol these are 1.4 mg of barium in a litre. It does not matter if there are 87 or 435 g at the bottom of the cup. A full litre holds the same 1.4 mg.
 
 Compare this with drinking water. The law of the United States allows 2 mg of barium in a litre, and the reason it gives is the blood pressure [@epadrinkingwater2026].

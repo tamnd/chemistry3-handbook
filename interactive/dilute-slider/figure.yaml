@@ -2,7 +2,7 @@
 # x = 100/n when the alcohol is n times thinner. The light goes through n times more liquid. The still picture is figs/A2/a2-05-dilute-slider.py.
 inputs:
   - key: thin
-    label: {en: "Thin the alcohol: 0 is not thinned, 3 is a thousand times", vi: "Pha loãng rượu: 0 là chưa pha, 3 là một nghìn lần"}
+    label: {en: "Thin the alcohol: 0 is not thinned, 3 is a thousand times", vi: "Pha loãng alcohol: 0 là chưa pha loãng, 3 là một nghìn lần"}
     min: 0
     max: 3
     step: 0.1
@@ -21,10 +21,10 @@ say:
     vi: "Trong đám đông, gần như O-H nào cũng có láng giềng. Vùng lõm rộng, vì mỗi láng giềng kéo theo một kiểu."
   both:
     en: "Free and bound molecules are there at the same time. You see the needle and the wide valley."
-    vi: "Phân tử tự do và phân tử có liên kết cùng có mặt. Ta thấy cả vạch hẹp lẫn vùng lõm rộng."
+    vi: "Phân tử tự do và phân tử có láng giềng cùng có mặt. Bạn thấy cả cây kim lẫn vùng lõm rộng."
   free:
     en: "Most molecules have no neighbour now. The needle at 3640 grows, and the wide valley goes."
-    vi: "Bây giờ đa số phân tử không có láng giềng. Vạch hẹp ở 3640 lớn lên, còn vùng lõm rộng mất dần."
+    vi: "Bây giờ đa số phân tử không có láng giềng. Cây kim ở 3640 lớn lên, còn vùng lõm rộng mất dần."
 checks:
   - in: {thin: 0}
     out: {times: 1.00000000, free: 9.51249220, say: crowd}

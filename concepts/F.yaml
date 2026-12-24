@@ -1280,6 +1280,7 @@
 - id: unit-test
   term:
     en: unit test
+    vi: bài kiểm thử đơn vị
   forms:
     en: [unit tests]
   home: F5/02-tests/01-eight-green-lamps
@@ -1287,6 +1288,7 @@
 - id: tolerance
   term:
     en: tolerance
+    vi: dung sai
   forms:
     en: [tolerances]
   home: F5/02-tests/02-nearly-the-same
@@ -1294,6 +1296,7 @@
 - id: rounding-error
   term:
     en: rounding error
+    vi: sai số làm tròn
   forms:
     en: [rounding errors]
   home: F5/02-tests/02-nearly-the-same
@@ -1301,21 +1304,25 @@
 - id: metadata
   term:
     en: metadata
+    vi: siêu dữ liệu
   home: F5/03-files-from-instruments/04-what-the-file-does-not-say
   prerequisites: [raw-data]
 - id: jcamp-dx
   term:
     en: JCAMP-DX
+    vi: JCAMP-DX
   home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
   term:
     en: lightness
+    vi: độ sáng
   home: F5/04-plots/05-colours-for-all-eyes
   prerequisites: []
 - id: nonlinear-fit
   term:
     en: non-linear fit
+    vi: phép khớp phi tuyến
   forms:
     en: [non-linear fits]
   home: F5/05-fitting/02-walk-downhill
@@ -1323,6 +1330,7 @@
 - id: starting-values
   term:
     en: starting value
+    vi: giá trị đầu
   forms:
     en: [starting values]
   home: F5/05-fitting/03-where-you-start
@@ -1330,6 +1338,7 @@
 - id: false-minimum
   term:
     en: false minimum
+    vi: cực tiểu giả
   forms:
     en: [false minima]
   home: F5/05-fitting/03-where-you-start
@@ -1337,11 +1346,13 @@
 - id: overfitting
   term:
     en: overfitting
+    vi: quá khớp
   home: F5/05-fitting/04-two-models-one-curve
   prerequisites: [least-squares, residual]
 - id: bootstrap
   term:
     en: bootstrap
+    vi: bootstrap
   home: F5/05-fitting/05-draw-from-your-own-runs
   prerequisites: [standard-uncertainty]
 - id: baseline
@@ -1409,6 +1420,7 @@
 - id: component
   term:
     en: component
+    vi: cấu tử
   forms:
     en: [components]
   home: F5/09-equilibrium-by-computer/01-building-stones
@@ -1553,12 +1565,12 @@
 - id: priority
   term:
     en: priority
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/01-who-was-first
   prerequisites: [primary-source]
 - id: caloric
   term:
     en: caloric
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/04-the-ice-and-the-guinea-pig
   prerequisites: []
 - id: equivalent-weight
   term:
@@ -1600,14 +1612,14 @@
     vi: bộ ba nguyên tố
   forms:
     en: [triads]
-  home: F6/09-the-table
+  home: F6/09-the-table/01-three-in-a-row
   prerequisites: [relative-atomic-mass]
 - id: forecast-by-neighbours
   term:
     en: forecast by neighbours
   forms:
     en: [forecasts by neighbours]
-  home: F6/09-the-table
+  home: F6/09-the-table/04-the-gap-under-aluminium
   prerequisites: [periodic-law]
 - id: synthetic-dye
   term:

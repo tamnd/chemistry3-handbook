@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-05-mix-two-decays from figs/F5/f5-05-models.py, function mix; fig:cur-mix -->
-<metadata id="m3-figure">{"name": "f5-05-mix-two-decays", "source": "figs/F5/f5-05-models.py", "function": "mix", "labels": ["fig:cur-mix"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "alt": "The difference between the best sum of the decays 1.2 and 2.8 and the points of the decays 1 and 2. The curve begins at minus 0.0044, rises to plus 0.004 and sinks back near zero. It stays inside a grey band from minus 0.01 to 0.01. A dashed curve for the pair 1.4 and 5 leaves the band at the start."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-mix-two-decays", "source": "figs/F5/f5-05-models.py", "function": "mix", "labels": ["fig:cur-mix"], "sha256": "0ec9754973f2a7b88ef977c3a347e9f698f64faba5b5e5ffc52eb93dd6eae133", "kind": "graph", "alt": "The difference between the best sum of the decays 1.2 and 2.8 and the points of the decays 1 and 2. The curve begins close to zero, rises to plus 0.0025 at about 0.8 and sinks to minus 0.0044 at about 2.7. It stays inside a grey band from minus 0.01 to 0.01. A dashed curve for the pair 1.4 and 5 leaves the band: soon after the start a little above it, and around 2 far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

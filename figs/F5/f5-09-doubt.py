@@ -138,13 +138,13 @@ def found(c):
     tick(c, 6.75, 5.1)
     say(c, 7.15, 5.1, "it shares out", color=GOOD)
     for x0, into, out in ((0.1, ["the water"], ["names", "and amounts"]), (6.5, ["your names,", "your totals"], ["amounts for", "your names"])):
-        card(c, x0 + 2.05, 2.1, x0 + 3.8, 3.5, color="ink", fill="white", width=1.4)
+        card(c, x0 + 1.85, 2.1, x0 + 4.0, 3.5, color="ink", fill="white", width=1.4)
         c.text((x0 + 2.92, 2.8), STRUT + "program")
         for k, words in enumerate(into):
             c.text((x0 + 1.0, 4.15 - 0.45 * k + (0 if len(into) == 2 else -0.2)), STRUT + words, size=FINE)
         c.path([(x0 + 1.0, 3.4), (x0 + 1.0, 2.8)], color="ink", width=1.5)
-        c.arrow((x0 + 1.0, 2.8), (x0 + 1.95, 2.8), color="ink", width=1.5)
-        c.path([(x0 + 3.85, 2.8), (x0 + 4.85, 2.8)], color="ink", width=1.5)
+        c.arrow((x0 + 1.0, 2.8), (x0 + 1.8, 2.8), color="ink", width=1.5)
+        c.path([(x0 + 4.0, 2.8), (x0 + 4.85, 2.8)], color="ink", width=1.5)
         c.arrow((x0 + 4.85, 2.8), (x0 + 4.85, 2.05), color="ink", width=1.5)
         for k, words in enumerate(out):
             c.text((x0 + 4.75, 1.75 - 0.42 * k), STRUT + words, size=FINE)
