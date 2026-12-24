@@ -1,0 +1,29 @@
+code: I2
+title: Coordination Chemistry
+description: >-
+  A yellow salt of cobalt gives up all its three chloride ions in water at once. A purple salt with one ammonia less gives up only two. Where is the third? In 1893 a man of 26 said that the metal holds six neighbours round itself, and that the rest of the salt stands outside. This volume follows his idea. You count forms with paper models, you read a gap between two shelves of electrons out of a colour, you find with a magnet how the electrons sit, and you compute who can take a metal away from whom. At the end you look at an ink, a stone or a medicine and ask four questions in the same order: how many neighbours, how large is the gap, how do the electrons sit, and who could take the metal away?
+slug: coordination-chemistry
+level: undergraduate
+year: 3
+budget: 440                      # the plan counts 646; Chapters 4 and 10 are counted first (docs/plan/volumes/I2.md, Section 2.3)
+prerequisites: [I1, F7]
+math3: []
+phys3: []
+cas: [78]
+units: SI
+lean_lib: I2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-werner-against-jorgensen
+  - 02-ligands-and-names
+  - 03-isomers
+  - 04-the-crystal-field
+  - 05-colour
+  - 06-high-spin-and-low-spin
+  - 07-the-energy-colour-leaves
+  - 08-from-charges-to-orbitals
+  - 09-hard-and-soft
+  - 10-stability-constants
+  - 11-the-chelate-effect
+  - 12-ligands-that-come-and-go
+  - 13-complexes-at-work
