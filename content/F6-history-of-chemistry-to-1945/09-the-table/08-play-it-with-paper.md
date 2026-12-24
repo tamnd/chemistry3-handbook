@@ -54,7 +54,7 @@ Three first moves. On the left: one line. In the middle: the first break, when s
 
 *The start.* We expect that the first 16 cards go fast. Look at the oxides: one line runs $\ce{Li2O}$, $\ce{BeO}$, $\ce{B2O3}$, $\ce{CO2}$, $\ce{N2O5}$, and the next one runs $\ce{Na2O}$, $\ce{MgO}$, $\ce{Al2O3}$, $\ce{SiO2}$, $\ce{P2O5}$, $\ce{SO3}$, $\ce{Cl2O7}$. The oxygen climbs by half an atom with each step. From carbon on, the hydrogen comes down at the same time: 4, 3, 2, 1. Whoever sees this has found a stronger guide than the weight.
 
-*The middle.* Behind calcium you have to decide. You can leave the eleven cards from titanium to zinc under nobody, erbium and yttrium among them,, or you can squeeze them in. Both have been done in print. Our table of today does the first.
+*The middle.* Behind calcium you have to decide. You can leave the eleven cards from titanium to zinc under nobody, erbium and yttrium among them, or you can squeeze them in. Both have been done in print. Our table of today does the first.
 
 *The rare earths.* Erbium, yttrium, cerium, lanthanum and didymium will be on the sheet of doubt. They are a good example of a card that you should *not* force. Four of the five weights were wrong by the same factor, three halves (@sec:crd-mend-indium), and nobody could see it from one card.
 
