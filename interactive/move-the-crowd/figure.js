@@ -38,16 +38,16 @@ chbFigure("move-the-crowd", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", f, i, e, pts, y = 0.2;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      f = plane(out, [38, 26, 286, 184], [0, 10, 20, 30, 40], [0, 0.1, 0.2, 0.3, 0.4], (vi ? "năng lượng" : "energy") + " (kJ/mol)", vi ? "tỉ lệ trên mỗi kJ/mol" : "share per kJ/mol", t, 1);
+      f = plane(out, [38, 26, 286, 184], [0, 10, 20, 30, 40], [0, 0.1, 0.2, 0.3, 0.4], (vi ? "năng lượng" : "energy") + " (kJ/mol)", vi ? "phần trên mỗi kJ/mol" : "share per kJ/mol", t, 1);
       pts = [f.X(v.e).toFixed(1) + "," + f.Y(0).toFixed(1)];
       for (i = 0; i <= 80; i++) { e = v.e + (40 - v.e) * i / 80; pts.push(f.X(e).toFixed(1) + "," + f.Y(p(e, m.all)).toFixed(1)); }
       pts.push(f.X(40).toFixed(1) + "," + f.Y(0).toFixed(1));
       out.push('<polygon fill="#86198F" fill-opacity="0.45" points="' + pts.join(" ") + '"/>');
       out.push(f.curve(function (u) { return p(u, R * 0.3); }, 0, 40, "#1D4ED8", 0.9), f.curve(function (u) { return p(u, m.all); }, 0, 40, "#BE123C", 1.9));
-      out.push(line("ref", f.X(v.e), f.Y(0), f.X(v.e), f.Y(0.13)), text("num", f.X(v.e) + 4, f.Y(0.12), vi ? "ngưỡng" : "limit", "start"));
+      out.push(line("ref", f.X(v.e), f.Y(0), f.X(v.e), f.Y(0.13)), text("num", f.X(v.e) + 4, f.Y(0.12), vi ? "giới hạn" : "limit", "start"));
       out.push(line("", f.X(m.all), f.Y(0), f.X(m.all), f.Y(y), ' stroke-width="1.2" ' + ink("stroke", "#BE123C")), line("", f.X(m.react), f.Y(0), f.X(m.react), f.Y(y), ' stroke-width="1.2" ' + ink("stroke", "#86198F")));
       out.push(line("", f.X(m.all), f.Y(y), f.X(m.react), f.Y(y), ' stroke-width="1.4" ' + ink("stroke", "#334155")), text("lab", (f.X(m.all) + f.X(m.react)) / 2, f.Y(y) - 5, t.num(m.gap, 0) + " kJ/mol"));
-      [[60, vi ? "trung bình của tất cả" : "mean of all", t.num(m.all, 1) + " kJ/mol"], [106, vi ? "trung bình của phân tử phản ứng" : "mean of those that react", t.num(m.react, 1) + " kJ/mol"], [152, vi ? "tỉ lệ sẵn sàng" : "share that is ready", t.num(m.share, m.share < 0.1 ? 3 : m.share < 1 ? 2 : 1) + " %"]].forEach(function (b) {
+      [[60, vi ? "trung bình của tất cả" : "mean of all", t.num(m.all, 1) + " kJ/mol"], [106, vi ? "trung bình của phần phản ứng" : "mean of those that react", t.num(m.react, 1) + " kJ/mol"], [152, vi ? "phần đã sẵn sàng" : "share that is ready", t.num(m.share, m.share < 0.1 ? 3 : m.share < 1 ? 2 : 1) + " %"]].forEach(function (b) {
         out.push(text("num", 306, b[0], b[1], "start"), text("lab", 306, b[0] + 17, b[2], "start"));
       });
       return out.join("");

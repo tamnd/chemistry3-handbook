@@ -1,0 +1,16 @@
+key: fourches2010
+type: article
+authors: [Denis Fourches, Eugene Muratov, Alexander Tropsha]
+title: "Trust, but verify: on the importance of chemical structure curation in cheminformatics and QSAR modeling research"
+journal: Journal of Chemical Information and Modeling
+volume: 50
+number: 7
+pages: 1189-1204
+year: 2010
+doi: 10.1021/ci100176x
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2989419/
+accessed: 2026-12-24
+open: true
+note: "Read for the shares of wrong structures in databases, 0.1 to 3.4 percent and up to 8 percent, which the paper takes from other authors, and for the two errors in an average paper of medicinal chemistry."
+uses:
+  F5/12: "How often a structure in a database is wrong."

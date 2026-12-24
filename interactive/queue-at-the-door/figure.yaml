@@ -1,0 +1,41 @@
+# F5, chapter 12. The reader chooses how often each of ten programs asks, and sees the queue of a service that gives two answers in a second. The
+# dashed lines are for 5 s and 4 s. The still picture is figs/F5/f5-12-manners.py (f5-12-queue-at-the-door). Nothing moves by itself.
+inputs:
+  - key: every
+    label: {en: "Each program asks once in, s", vi: "Mỗi chương trình hỏi một lần trong, s"}
+    min: 2
+    max: 10
+    step: 0.5
+    start: 2
+readout:
+  - key: rate
+    label: {en: "Questions that come in a second", vi: "Số câu hỏi đến trong một giây"}
+    digits: 2
+  - key: queue
+    label: {en: "Questions in the queue after a minute", vi: "Số câu hỏi trong hàng sau một phút"}
+    digits: 0
+  - key: late
+    label: {en: "The last one in the queue waits, s", vi: "Câu cuối hàng phải chờ, s"}
+    digits: 0
+say:
+  calm:
+    en: "The service has time to spare. Nobody waits."
+    vi: "Dịch vụ còn dư sức. Không ai phải chờ."
+  edge:
+    en: "Two come and two go in each second. One program more, and the queue begins to grow."
+    vi: "Mỗi giây hai câu đến và hai câu đi. Thêm một chương trình nữa là hàng bắt đầu dài ra."
+  grows:
+    en: "More come than go, so the queue grows as long as the programs run."
+    vi: "Số đến nhiều hơn số đi, nên hàng cứ dài ra chừng nào các chương trình còn chạy."
+# By hand: 10 / 2 = 5 in a second, 3 too many, 180 after 60 s, and 180 / 2 = 90 s to wait. 10 / 4 = 2.5: 30 and 15 s. 10 / 2.5 = 4: 120 and 60 s.
+checks:
+  - in: {every: 2}
+    out: {rate: 5, queue: 180, late: 90, say: grows}
+  - in: {every: 2.5}
+    out: {rate: 4, queue: 120, late: 60, say: grows}
+  - in: {every: 4}
+    out: {rate: 2.5, queue: 30, late: 15, say: grows}
+  - in: {every: 5}
+    out: {rate: 2, queue: 0, late: 0, say: edge}
+  - in: {every: 10}
+    out: {rate: 1, queue: 0, late: 0, say: calm}

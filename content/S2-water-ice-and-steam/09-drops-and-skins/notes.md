@@ -15,5 +15,5 @@ title: For the adult
 
 **Soap.** Dish soap stings in the eyes and can make a child sick who swallows it. Never mix it with another cleaner, because dangerous fumes can form. If somebody swallows it, rinse the mouth with water, give small sips of water, and ask the poison centre at once [@poisoncontroldishsoap2026].
 
-**What comes next.** Chapter 10 looks for water where nobody sees a drop: in an apple, in a stone and in you. Soap has a volume of its own, S20.
+**What comes next.** Chapter 10 looks for water where nobody sees a drop: in an apple, in a stone and in you. Soap comes back in S22, with the fats.
 :::

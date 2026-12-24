@@ -10,3 +10,12 @@ layout:
     - [-0.433, 0.25]
     - [0.433, -0.25]
     - [1.299, 0.25]
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Landolt-Börnstein, Group II, volume 7, 1976. The page has the lengths and the angle C=C-Cl, and no places. The places are computed from them, with the C-H bond in the plane and in the middle of the outer angle'
+  xyz:
+    - [-1.6327, 1.4276, 0]
+    - [-0.677, 0, 0]
+    - [0.677, 0, 0]
+    - [1.6327, -1.4276, 0]
+    - [-1.1833, -0.9483, 0]
+    - [1.1833, 0.9483, 0]

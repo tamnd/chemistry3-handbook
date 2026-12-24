@@ -39,9 +39,9 @@ Do we know this from anywhere else? Take an ideal gas. Its pressure is $nRT/V$, 
 **The border** runs around one mole of liquid water in a bath of 25 °C. The pressure goes from 1 to 100 bar.
 
 **From the volume.** One mole has 18.07 cm³, and it swells by the part $2.6\times10^{-4}$ for each kelvin [@nistfluid2026]. So
-$$ \left(\frac{\partial V}{\partial T}\right)_p = 18.07\times2.6\times10^{-4} = \qty{4.7e-3}{cm^3/K}. $$
+$$ \left(\frac{\partial V}{\partial T}\right)_p = \qty{18.07}{}\times\qty{2.6e-4}{} = \qty{4.7e-3}{cm^3/K}. $$
 The slope hardly changes up to 100 bar. A pressure of 1 Pa times 1 m³ is 1 J, so 1 bar times 1 cm³ is 0.1 J. For the 99 bar
-$$ \Delta S = -4.7\times10^{-3}\times99\times0.1 = \qty{-0.047}{J/K}. $$
+$$ \Delta S = -\qty{4.7e-3}{}\times99\times\qty{0.1}{} = \qty{-0.047}{J/K}. $$
 
 **From the table.** The steam table of NIST lists the entropy itself. It falls by 0.0469 J/K. The volumes have told the truth.
 
@@ -98,7 +98,7 @@ There is more in his paper. He also stretched the same piece quickly, with a the
 **The border** runs around the rubber between the two pins. Its mass was 31.4 g, and Joule found that it takes 1.74 J to warm 1 g by 1 °C. That makes 54.5 J/K.
 
 **From the ruler.** The slopes of the six lines, in thousandths of an inch for each degree, are $-1.3$, $-1.7$, $-2.6$, $-6.5$, $-11.0$ and $-13.9$ for 7, 14, 21, 28, 35 and 42 pounds. By @eq:gib-maxwell-rubber the entropy falls by the area under these slopes. From 14 to 42 pounds, in steps of 7,
-$$ -7\times(0.85+2.6+6.5+11.0+6.95)\times10^{-3} = -0.195, $$
+$$ -7\times(\qty{0.85}{}+\qty{2.6}{}+\qty{6.5}{}+\qty{11.0}{}+\qty{6.95}{})\times10^{-3} = -\qty{0.195}{}, $$
 in pounds times inches for each kelvin. A pound times an inch is 0.113 J, so $\Delta S = \qty{-0.0220}{J/K}$. At 7.8 °C, slowly and in a bath, the rubber would give away $280.95\times0.0220 = 6.2$ J.
 
 **From the thermometer.** Joule was quick, so the 6.2 J stayed in the rubber and warmed it: $6.2/54.5 = 0.11$ °C. He read 0.138 °C between 14 and 42 pounds.

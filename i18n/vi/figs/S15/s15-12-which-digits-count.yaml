@@ -1,0 +1,5 @@
+"2 digits": "2 chữ số"
+"3 digits": "3 chữ số"
+"1 digit": "1 chữ số"
+"Four numbers with a box round the digits that count. In 0.0050 the box holds the last two digits, 5 and 0. In 5.0 it holds two digits, in 5.00 three digits, and in 5 times ten squared only the 5.": "Bốn con số với một ô quanh các chữ số được tính. Trong 0,0050, ô chứa hai chữ số cuối, 5 và 0. Trong 5,0 ô chứa hai chữ số, trong 5,00 ba chữ số, và trong 5 nhân mười bình phương chỉ có số 5."
+".": ","

@@ -1,0 +1,56 @@
+# F7, chapter 5. One mirror that stands still, and a pair of axes that you turn. The still picture is figs/F7/f7-05-turn-your-own-axes.py.
+# The mirror stands at 65 degrees. The checks are turn back, mirror, turn, as matrices.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn your axes by, degrees", vi: "Quay hệ trục của bạn một góc, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+readout:
+  - key: a
+    label: {en: "Upper left number", vi: "Số ở góc trên bên trái"}
+    digits: 2
+  - key: b
+    label: {en: "The two numbers beside the diagonal", vi: "Hai số nằm ngoài đường chéo"}
+    digits: 2
+  - key: d
+    label: {en: "Lower right number", vi: "Số ở góc dưới bên phải"}
+    digits: 2
+  - key: sum
+    label: {en: "Sum of the diagonal", vi: "Tổng đường chéo"}
+    digits: 2
+say:
+  other:
+    en: "The mirror has not moved, but the four numbers have. Which number does not change?"
+    vi: "Gương không hề động, nhưng bốn số thì có. Con số nào không đổi?"
+  along:
+    en: "One of your axes lies in the mirror. The square is as simple as it can be: 1 and −1."
+    vi: "Một trục của bạn nằm trong gương. Bảng số đơn giản hết mức: 1 và −1."
+  between:
+    en: "The mirror stands just between your axes or just across. The diagonal has two zeros, and the sum is still 0."
+    vi: "Gương đứng đúng giữa hai trục hoặc vuông góc với chỗ đó. Đường chéo có hai số 0, và tổng vẫn là 0."
+checks:
+  - in: {by: 0}
+    out: {a: -0.642787609687, b: 0.766044443119, d: 0.642787609687, sum: 0, say: other}
+  - in: {by: 10}
+    out: {a: -0.342020143326, b: 0.939692620786, d: 0.342020143326, sum: 0, say: other}
+  - in: {by: 20}
+    out: {a: 0, b: 1, d: 0, sum: 0, say: between}
+  - in: {by: 50}
+    out: {a: 0.866025403784, b: 0.5, d: -0.866025403784, sum: 0, say: other}
+  - in: {by: 65}
+    out: {a: 1, b: 0, d: -1, sum: 0, say: along}
+  - in: {by: 90}
+    out: {a: 0.642787609687, b: -0.766044443119, d: -0.642787609687, sum: 0, say: other}
+  - in: {by: 110}
+    out: {a: 0, b: -1, d: 0, sum: 0, say: between}
+  - in: {by: 130}
+    out: {a: -0.642787609687, b: -0.766044443119, d: 0.642787609687, sum: 0, say: other}
+  - in: {by: 155}
+    out: {a: -1, b: 0, d: 1, sum: 0, say: along}
+  - in: {by: 175}
+    out: {a: -0.766044443119, b: 0.642787609687, d: 0.766044443119, sum: 0, say: other}
+  - in: {by: 180}
+    out: {a: -0.642787609687, b: 0.766044443119, d: 0.642787609687, sum: 0, say: other}
