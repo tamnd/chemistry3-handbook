@@ -18,7 +18,9 @@ uses:
   I1/12: "The ionization energy of the oxygen molecule, 12.0697 eV, give or take 0.0002 (Tonkyn and co-authors 1989). Read on 2026-12-23."
   O1/02: The boiling points of the alkanes C1 to C12, the alcohols C1 to C10 and the acids C1 to C6, the melting points of the alkanes C5 to C12, of stearic acid and of oleic acid, the boiling points of the molecules of its problems, and the heats of formation of ethanol and methoxymethane as gases. The table is in data/O1/families-nist. Read on 2026-12-23.
   O1/05: The heats of formation of 27 gases from ethane to ethanol and of liquid cyclobutane and cycloheptane, which are in data/O1/gas-heats-o1. Read on 2026-12-23.
+  O2/09: "The heats of twelve molecules with hydrogen and the heats of formation of six gases, for the gap of benzene. Read on 2026-12-24."
   O2/10: "The hydrogen ion affinities of benzene and cyclohexene, the heats of formation of the four substances of the bromination, of chlorobenzene, iodobenzene, hydrogen iodide and iodine gas, and the heats for the first hydrogen on benzene and on cyclohexene. Read on 2026-12-23."
+  O2/12: "The boiling points of butane, pentane, two amines, two alcohols and trimethylamine, the energies that a proton sets free with ammonia and the butylamines as gases, and the constant of trimethylamine over water. Read on 2026-12-24."
   P1/05: The heats of formation of the atoms Cl and O at 298 K.
   P1/08: The electron affinities of B, C, O, F, Al, Si, P, S, Br and Ca.
   P1/09: The bond lengths of eleven molecules of two atoms from the constants of diatomic molecules by K. P. Huber and G. Herzberg, and the temperature at which the table of liquid sodium chloride starts, 1074 K. Also the electron affinities of chlorine (3.6127 eV) and of sodium (0.5480 eV, Patterson and co-authors 1974).
@@ -37,4 +39,3 @@ uses:
   S14/09: "The boiling points of neon, ethene, 2-methylpropane, 2,2-dimethylbutane, decane, undecane and 2-propanol (neon from the equation of Antoine of Stull 1947), the melting points of fluorine and chlorine, the heat of boiling of 2-propanol (45 kJ/mol, give or take 3) and the melting points of eicosane and 2,2-dimethylpropane. Read on 2026-12-23."
   S14/10: "The boiling point of methanethiol, 279.1 K, and the heat capacities of liquid ethanol (112.4 J/(mol K)) and octane (255.68). Read on 2026-12-23."
   S14/11: "The heat that solid carbon dioxide takes when it turns into a gas, 25.2 kJ/mol (Giauque and Egan 1937), and the heats of formation of SiO2 as a gas and of the atoms Si and O (Chase 1998). Read on 2026-12-23."
-  O2/09: "The heats of twelve molecules with hydrogen and the heats of formation of six gases, for the gap of benzene. Read on 2026-12-24."
