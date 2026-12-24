@@ -65,7 +65,7 @@ For @exr:swe-five-doubles. Five double sugars, drawn as flat plates. A carbon at
 1. How many moles of lactose are in one litre at the start?
 2. How many grams of glucose are in the litre when all lactose is cut?
 3. How much lactose is left after 8 hours, in grams per litre?
-4. A label wants less than 0.1 g/L. How long does it take?
+4. Let us set a goal of 0.1 g/L. This number is ours. How long does it take?
 5. The milk is sweeter afterwards, and nobody has put sugar into it. Explain this in two sentences.
 :::
 
@@ -110,7 +110,7 @@ Four white powders lie on a table, and a drop of iodine falls on each. The table
 ::: exercise exr:swe-honey {level=2 kind=estimation}
 A model honey has 40 g of fructose, 35 g of glucose and 17 g of water in 100 g. The rest does not matter here.
 
-1. **How many** molecules of water are there for each molecule of sugar?
+1. How many molecules of water are there for each molecule of sugar?
 2. Glucose is less soluble than fructose, and in old honey it comes out as crystals. Each glucose takes one water molecule with it into the crystal [@wikipediahoney2026]. Suppose that all glucose does this. How many water molecules are there now for each sugar in the liquid?
 3. Has the liquid between the crystals become thinner or thicker with sugar?
 4. Honey can stay liquid for a long time before that. In a solution glucose is α, β and a little open chain. Why does this slow down the growth of a crystal of α-glucose?

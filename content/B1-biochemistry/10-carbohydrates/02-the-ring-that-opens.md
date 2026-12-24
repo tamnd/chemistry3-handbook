@@ -54,7 +54,7 @@ $$ 112.2\,x + 18.7\,(1 - x) = 52.6 . $$
 
 *Solve.* $x = (52.6 - 18.7)/(112.2 - 18.7) = 33.9/93.5 = 0.363$. So 36.3 percent is α and 63.7 percent is β. The flat form wins, with about two thirds.
 
-*As an energy.* The ratio is $K = [\beta]/[\alpha] = 0.637/0.363 = 1.76$. At 25 °C this belongs to $\Delta G^\circ = -RT\ln K = -2.479 \times 0.564 = -1.40$ kJ/mol. (The light was read at 20 °C, and the shares change little over five degrees.)
+*As an energy.* The ratio of β to α is $0.637/0.363 = 1.76$, and its logarithm is 0.564. Times $RT$ at 25 °C, 2.479 kJ/mol, this gives 1.40 kJ/mol. By so much the β form lies lower. (The light was read at 20 °C, and the shares change little over five degrees.)
 
 *Check.* If all were α, the formula gives $x = 1$, and for β it gives 0. The mean of the starts, 65.5, would belong to equal shares. The end is below it, so β must be more than half. It is.
 :::

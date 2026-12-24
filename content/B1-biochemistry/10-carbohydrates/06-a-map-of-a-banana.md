@@ -6,13 +6,13 @@ title: A map of a banana
 
 ::: lab lab:swe-banana-map (A map of a banana) {kind=home kit=kitchen,pharmacy adult=true materials="banana 3 pieces, iodine-tincture 0.2 mL 2 %, vitamin-c 1 tablet, water 100 mL, paper 4 pieces, gloves 2 pieces, safety-glasses 2 pieces"}
 
-**The question.** Where does the starch of a banana go when the fruit gets ripe? Guess first. The slice of the green banana gets ______ , the yellow one ______ , the one with brown spots ______ . In the ripe slice the last blue will be in the ______ (middle, flesh, edge).
+**The question.** Iodine makes a dark blue on a slice of banana. What happens to the blue when the banana gets ripe? Guess first. The slice of the green banana gets ______ , the yellow one ______ , the one with brown spots ______ . In the ripe slice the last blue will be in the ______ (middle, flesh, edge).
 
 ::: safety {ghs=GHS02,GHS07,GHS09}
 An adult does all steps with the knife and with the bottle. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
 - *Allergy.* A person with an allergy to iodine, banana or latex does not do this lab and does not sit at its table. This holds for the adult too.
-- *Glasses* for everybody at the table. *Gloves* and an old shirt for the adult, because iodine stains skin and cloth.
+- *Safety glasses* for everybody at the table. *Gloves* and an old shirt for the adult, because iodine stains skin and cloth.
 - *No flame* and no smoking in the room, for the tincture has alcohol in it. Open a window, and close the bottle after the last drop.
 - *Never with a cleaning product.* The tincture does not meet ammonia, bleach or anything else for cleaning.
 - *Not for food.* Write "LAB, do not eat" on a slip of paper and lay it beside the plate. Nobody tastes a slice or the rest of the three bananas, also not the pieces without iodine.
@@ -29,9 +29,9 @@ You need three bananas: one that is still green, a yellow one and one with brown
 **The steps.**
 
 1. Stir the crushed tablet into the water. This water takes the colour of iodine away.
-2. The adult cuts one slice from the middle of each banana, about 5 mm thick, and lays the three on the plate. Write "green", "yellow" and "spotted" on a paper beside them.
+2. The adult cuts one slice from the middle of each banana, about 5 mm thick, and lays the three on the plate. The plate stands on old newspaper, because iodine stains. Write "green", "yellow" and "spotted" on a paper beside them.
 3. Look at the slices before the drop. Draw three circles, each as large as a cup. Draw what you see: the edge, the flesh, and the middle with its three parts.
-4. The adult puts on gloves and lets *one* drop of tincture fall on the middle of each slice, and closes the bottle.
+4. All put on safety glasses, and the adult puts on gloves. The adult lets *one* drop of tincture fall on the middle of each slice, and closes the bottle.
 5. Lift the plate a little to each side, so that the drop runs over the slice. Wait for two minutes.
 6. Colour your three circles. Use dark blue where the slice is blue or black, and brown where the drop has kept its colour. Take a photograph too, in daylight.
 7. Give each slice a number: how many tenths of its face are blue?
