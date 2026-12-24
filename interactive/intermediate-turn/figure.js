@@ -1,7 +1,7 @@
 /* O2, chapter 5: a C=O with its three neighbours, and a partner that comes from above. Step 0 is flat, step 1 is the tetrahedral middle, step 2 is flat
    again without the old group. The directions between the steps are drawn, not calculated. The still twin is figs/O2/o2-05-intermediate-turn.py. */
 chbFigure("intermediate-turn", (function () {
-  var S = chbSpace, W = 420, H = 280, SCALE = 46, RAD = Math.PI / 180, TETRA = Math.acos(-1 / 3) / RAD;
+  var S = chbSpace, W = 420, H = 290, SCALE = 46, RAD = Math.PI / 180, TETRA = Math.acos(-1 / 3) / RAD;
   var INK = { O: "#B91C1C", R: "#4B5563", Z: "#B45309", N: "#1D4ED8", C: "#0F6868" };
   function dot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
   function size(a) { return Math.sqrt(dot(a, a)); }
@@ -34,7 +34,7 @@ chbFigure("intermediate-turn", (function () {
         say: v.step < 0.05 ? "flat" : v.step < 0.95 ? "comes" : v.step < 1.05 ? "middle" : v.step < 1.95 ? "goes" : "again" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 22, scale: SCALE }, q = places(v.step), out = [];
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 17, scale: SCALE }, q = places(v.step), out = [];
       var pair = v.step < 0.5 || v.step > 1.5, name = { O: pair ? "O" : "O⁻", R: "R", Z: "OR", N: "OH", C: "C" };
       var mid = S.place([0, 0, 0], o), at = { C: mid };
       ["O", "R", "Z", "N"].forEach(function (k) {

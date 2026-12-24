@@ -45,7 +45,7 @@ It needs the pattern, the charges, one distance and the exponent $n$.
 
 ::: example ex:cyc-born-lande (Salt from one length)
 The pattern is rock salt, $M_\mathrm{A} = 1.7476$, and $r_0 = \qty{282.0}{pm}$ [@swanson1953]. The pull is 861.0 kJ/mol. For the exponent take $n = 8$; the next section says why. Then
-$$ E_\mathrm{latt} = 861.0 \times \left(1 - \tfrac18\right) = \qty{753}{kJ/mol}. $$
+$$ E_\mathrm{latt} = \qty{861.0}{} \times \left(1 - \tfrac18\right) = \qty{753}{kJ/mol}. $$
 The ladder gives 787.4. We are 4.3 percent below it, with one length from an X-ray photograph and no heat at all.
 :::
 

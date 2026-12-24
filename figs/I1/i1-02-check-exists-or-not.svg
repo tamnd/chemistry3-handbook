@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
 <!-- figure i1-02-check-exists-or-not from figs/I1/i1-02-the-salt-that-is-not-there.py, function check_exists_or_not; fig:cyc-check-exists-or-not -->
-<metadata id="m3-figure">{"name": "i1-02-check-exists-or-not", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "check_exists_or_not", "labels": ["fig:cyc-check-exists-or-not"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "drawing", "alt": "Four cards. KCl2: ions at 3106, loan of CaCl2 2255. LiF2: ions at 7479, loan of MgF2 2961. CaCl: ions at 541, loan of KCl 718. ArCl: ions at 1294, loan of KCl 718."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-check-exists-or-not", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "check_exists_or_not", "labels": ["fig:cyc-check-exists-or-not"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "drawing", "alt": "Four cards. KCl2: ions at 3106, loan of CaCl2 2255. LiF2: ions at 7479, loan of MgF2 2961. CaCl: ions at 541, loan of KCl 718. ArCl: ions at 1294, loan of KCl 718."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

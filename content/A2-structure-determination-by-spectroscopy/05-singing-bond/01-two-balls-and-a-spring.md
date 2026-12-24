@@ -55,12 +55,12 @@ In the last step we used that $1/m_1 + 1/m_2 = (m_1 + m_2)/(m_1 m_2)$, and this 
 Test it at its ends before you trust it. If both atoms are the same, $m_\mathrm{r}$ is half of one mass. That is right: the middle of the spring stands still, and each atom hangs on half a spring, which is twice as stiff. If one atom is far heavier than the other, $m_\mathrm{r}$ is the mass of the light one. The heavy atom is a wall.
 
 For work with a pencil, put all the units into one number. With $k_\mathrm{f}$ in N/m and $m_\mathrm{r}$ in atomic mass units,
-$$ \tilde{\nu} = 130.28\ \text{cm}^{-1} \times \sqrt{\frac{k_\mathrm{f}}{m_\mathrm{r}}} . $$ {#eq:ifr-pencil}
+$$ \tilde{\nu} = \qty{130.28}{}\ \text{cm}^{-1} \times \sqrt{\frac{k_\mathrm{f}}{m_\mathrm{r}}} . $$ {#eq:ifr-pencil}
 The number is $\sqrt{1/(1.66054 \times 10^{-27})}$ divided by $2\pi \times 2.99792 \times 10^{10}$, the speed of light in centimetres per second.
 
 ::: example ex:ifr-c-o (One, two and three)
 Carbon and oxygen can be joined by one, two or three pairs of electrons. The masses are 12.000 and 15.995 u each time, so
-$$ m_\mathrm{r} = \frac{12.000 \times 15.995}{27.995} = \qty{6.856}{u}. $$
+$$ m_\mathrm{r} = \frac{\qty{12.000}{} \times \qty{15.995}{}}{\qty{27.995}{}} = \qty{6.856}{u}. $$
 
 *C-O* with 500 N/m: $130.28 \times \sqrt{500/6.856} = 130.28 \times 8.540 = 1113$ cm⁻¹.
 
@@ -73,10 +73,10 @@ $$ m_\mathrm{r} = \frac{12.000 \times 15.995}{27.995} = \qty{6.856}{u}. $$
 
 ::: example ex:ifr-ch-and-cd (The same spring, another ball)
 A C-H bond has about 500 N/m, as much as C-O. Why does it not sing at the same place? Its reduced mass is $12.000 \times 1.0078/13.0078 = 0.9297$ u. That is seven times less, so
-$$ \tilde{\nu} = 130.28 \times \sqrt{\frac{500}{0.9297}} = 130.28 \times 23.19 = 3021\ \text{cm}^{-1}. $$
+$$ \tilde{\nu} = \qty{130.28}{} \times \sqrt{\frac{500}{\qty{0.9297}{}}} = \qty{130.28}{} \times \qty{23.19}{} = 3021\ \text{cm}^{-1}. $$
 
 Now take heavy hydrogen, with 2.0141 u. The electrons do not feel the extra neutron, so the spring is the same. Only the ball changes: $m_\mathrm{r} = 12.000 \times 2.0141/14.0141 = 1.7246$ u, and
-$$ \tilde{\nu} = 130.28 \times \sqrt{\frac{500}{1.7246}} = 130.28 \times 17.027 = 2218\ \text{cm}^{-1}. $$
+$$ \tilde{\nu} = \qty{130.28}{} \times \sqrt{\frac{500}{\qty{1.7246}{}}} = \qty{130.28}{} \times \qty{17.027}{} = 2218\ \text{cm}^{-1}. $$
 
 *Check.* The ratio must be the root of the two reduced masses, $\sqrt{1.7246/0.9297} = 1.362$. And $3021/2218 = 1.362$.
 :::
