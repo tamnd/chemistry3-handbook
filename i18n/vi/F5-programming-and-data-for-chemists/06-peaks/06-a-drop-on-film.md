@@ -28,7 +28,7 @@ Bài này dành cho mọi người từ mười tuổi trở lên, tốt nhất 
 - **Trẻ nhỏ:** không có trẻ dưới sáu tuổi trong phòng, trừ khi có một người lớn chỉ lo trông em. Lọ màu có nắp nhỏ, nhỏ giọt xong thì đậy lại ngay và để ngoài tầm với của trẻ nhỏ.
 - **Đổ bỏ:** nước đổ vào bồn rửa, rồi xả thêm nước. Rửa đĩa và cốc bằng nước rửa bát.
 - **Màu vào mắt:** rửa ngay dưới vòi nước chảy, rửa thật nhiều nước, vừa rửa vừa gọi số cấp cứu hoặc trung tâm chống độc, và không dừng cho đến khi họ bảo dừng.
-- **Nếu có chuyện gì không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn.** Ghi số ấy ra trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
 
