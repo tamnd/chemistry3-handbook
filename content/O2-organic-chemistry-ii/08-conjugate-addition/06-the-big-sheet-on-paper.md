@@ -63,3 +63,11 @@ Did your guess hold? Most guesses of this sort are wrong by a good deal, and it 
 **What it does not tell.** A right word is not yet a reaction that goes. The sheet says what *can* happen. How fast it goes, which partner wins, and what pays for it are questions of energy and of time, and they are in the chapters.
 
 **Change one thing.** Choose ten lines from places 1 to 16 whose word has no H, and read them backwards. Each A becomes an L, and each L becomes an A. Which of the ten backward reactions have you met in this volume?
+
+## The sheet, filled
+
+This is the page to compare with after each round of @lab:mic-the-big-sheet. Cover it while you fill your own.
+
+::: figure fig:mic-sheet-full {fig=o2-08-sheet-full width=1}
+The big sheet with all twenty-four products and words. A star marks a letter that is stretched a little.
+:::

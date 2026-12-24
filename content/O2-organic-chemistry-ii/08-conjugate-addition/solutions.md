@@ -179,17 +179,17 @@ The carbon atom with the $\ce{CH3}$ group on the C=C was once a C=O. Write it as
 Pentane-2,4-dione and but-3-en-2-one. The word is "H, E, H, E, H, L".
 :::
 
-::: solution exr:mic-ring-backwards
+:::: solution exr:mic-ring-backwards
 1. The C=C stands between C2 and C3 of the ring, and C3 has the $\ce{CH3}$. C3 was the C=O carbon, and C2 was a $\ce{CH3}$ group. With the ring open this is 3-acetylheptane-2,6-dione, $\ce{(CH3CO)2CH-CH2-CH2-CO-CH3}$ (@fig:mic-answer-ring).
 2. The C=O at the end of the chain stands 1,5 to each of the two acetyl groups. The middle carbon is the $\ce{CH2}$ beside the CH. Cut between it and the CH. This gives a giver with a $\ce{CH2}$ between two C=O groups.
 3. Pentane-2,4-dione has five carbon atoms and but-3-en-2-one has four. The ring with its two side groups has $6 + 1 + 2 = 9$.
 4. "H, E" for the Michael, "H, E" for the aldol, "H, L" for the water.
 5. The $\ce{CH3}$ of an acetyl group and the C=O at the other end of the chain. From one to the other there are six atoms too. A drawing on paper does not say which ring forms more, and we have no number for it.
-:::
 
 ::: figure fig:mic-answer-ring {fig=o2-08-answer-ring-backwards width=1}
 For @exr:mic-ring-backwards. First the C=C is cut, and then the chain between its third and its fourth atom.
 :::
+::::
 
 ::: hint exr:mic-store
 Go from grams to moles, then to molecules, and then divide by the cells. Round as you go.
@@ -258,19 +258,17 @@ Three carbon atoms between two C=O groups, so 1,5. One acid molecule for the who
 
 ## Mixed problems of Part I
 
-@fig:mic-mixed-map has the ten words and the chapters that they come from.
-
-::: figure fig:mic-mixed-map {fig=o2-08-mixed-page-map width=1}
-The ten rows of the mixed page, their words and their chapters. Look at it only after your own try.
-:::
-
 ::: answer exr:mic-mix-words
 a "A, L"; b "H" for each D atom; c "A"; d "A, L"; e "H, E, H, L*"; f "H, E, H, E, H, L*"; g "L, A, L"; h "H, E, L, H"; i "H, L*"; j "A, L" for each link.
 :::
 
-::: solution exr:mic-mix-words
-The star marks a group that leaves from the beta carbon and not from the carbon atom of C=O. In row b the D atom comes back to the enolate from the water. This is traffic of a sort, and the letter belongs to the step that takes H from carbon. In row g the first L opens the acetal, water attacks, and the second L sets the aldehyde free. In row i the sulfur group leaves as hydroxide does from an aldol.
+:::: solution exr:mic-mix-words
+@fig:mic-mixed-map has the ten words and the chapters that they come from. The star marks a group that leaves from the beta carbon and not from the carbon atom of C=O. In row b the D atom comes back to the enolate from the water. This is traffic of a sort, and the letter belongs to the step that takes H from carbon. In row g the first L opens the acetal, water attacks, and the second L sets the aldehyde free. In row i the sulfur group leaves as hydroxide does from an aldol.
+
+::: figure fig:mic-mixed-map {fig=o2-08-mixed-page-map width=1}
+The ten rows of the mixed page, their words and their chapters.
 :::
+::::
 
 ::: answer exr:mic-mix-arrows
 One frame in row c, four in row e and two in row i.
@@ -294,12 +292,4 @@ a: a weaker base is set free. b: plenty of heavy water. f: new single bonds, and
 1. Row a: a carboxylate or an acid is a better leaving group and a weaker base than an alkoxide. Row b: there is much more D than H. Row f: two π pairs have become two single bonds between carbon atoms, and water has left. Row h: the proton between two C=O groups goes over to ethoxide. $K$ is about $10^5$ for ethyl 3-oxobutanoate, which has no $\ce{CH3}$ group on that carbon atom, and a little less with one. Row j: the amine that is set free takes a proton from the acid at once and can attack no more.
 2. Row g: with plenty of water the aldehyde wins, and when water is taken away the acetal wins. Row d too: an imine forms and falls apart with the amount of water. The rows e and f have a loss of water as well, but in base the new C=C stays.
 3. Row h uses up one ethoxide for each molecule of product. Row j uses up one acid proton for each link that is cut, because the amine keeps it.
-:::
-
-## The sheet, filled
-
-This is the page to compare with after each round of @lab:mic-the-big-sheet.
-
-::: figure fig:mic-sheet-full {fig=o2-08-sheet-full width=1}
-The big sheet with all twenty-four products and words. A star marks a letter that is stretched a little.
 :::
