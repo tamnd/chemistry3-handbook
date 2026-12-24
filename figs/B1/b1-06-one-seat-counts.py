@@ -5,7 +5,7 @@ from _b1_06 import BRIGHT, STORE, words
 from chb.figlib import FULL, figure
 
 H = 2.05
-PANELS = ((4, "half of it", (1, 4, 6, 11)), (6, "the half pressure", (0, 3, 5, 6, 8, 10)), (8, "two times", (0, 1, 3, 4, 6, 7, 9, 10)))
+PANELS = ((4, "half as much", (1, 4, 6, 11)), (6, "the half pressure", (0, 3, 5, 6, 8, 10)), (8, "two times as much", (0, 1, 3, 4, 6, 7, 9, 10)))
 FREE = ((1.09, 1.27), (2.83, 2.42), (1.96, 2.44), (3.7, 1.28), (0.22, 2.4), (2.8, 1.24), (1.12, 3.56), (3.68, 3.57))   # between the molecules
 for _n, _, _taken in PANELS:
     assert len(_taken) == _n

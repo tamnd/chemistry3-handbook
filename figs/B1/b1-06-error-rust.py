@@ -14,7 +14,7 @@ def molecule(c, x, y):
 
 
 @figure("b1-06-error-rust", size=(FULL, H), kind="mechanism",
-        alt="Above: a haem with iron(II) and an oxygen molecule, a double arrow, and the haem with the molecule on its iron, still able to give it back. Below: iron(II) and an oxygen molecule, a single arrow with electrons that go over, and iron(III) with separate oxygen atoms round it, which is rust.")
+        alt="Above: a haem with iron(II) and an oxygen molecule, a double arrow, and the haem with the molecule on its iron, still able to give it back. Below: four atoms of iron metal and three oxygen molecules, a single arrow with electrons that go over, and four iron(III) with six separate oxygen atoms between them, which is rust.")
 def f(c):
     page(c, FULL, H)
     words(c, (0.2, 6.65), "to bind", "right", "#0F6868")
@@ -28,17 +28,19 @@ def f(c):
     words(c, (8.4, 4.15), "ready again", "center", IRON)
     c.segment((0.2, 3.5), (13.2, 3.5), color="light", width=0.8)
     words(c, (0.2, 3.1), "to rust", "right", "#BE123C")
-    for x in (2.6, 3.4):
-        c.circle((x, 1.85), 0.3, fill=IRON, color="white", width=0.7)
-    c.text((4.4, 1.85), "+", pos="center")
-    molecule(c, 5.2, 1.85)
+    for x, y in ((2.2, 1.5), (3.0, 1.5), (2.2, 2.25), (3.0, 2.25)):
+        c.circle((x, y), 0.3, fill=IRON, color="white", width=0.7)
+    c.text((3.85, 1.85), "+", pos="center")
+    for y in (1.3, 1.87, 2.44):
+        molecule(c, 4.95, y)
     c.arrow((6.2, 1.85), (8.0, 1.85), width=1.3, color="#BE123C")
     words(c, (7.1, 1.95), "electrons go over", "above", "#BE123C")
-    for i, x in enumerate((9.0, 9.65, 10.3, 10.95)):
-        for j, y in enumerate((1.45, 2.1)):
-            if (i + j) % 2:
-                c.circle((x, y), 0.3, fill="#7C2D12", color="white", width=0.7)
-            else:
-                c.circle((x, y), 0.27, fill=BRIGHT, color="white", width=0.7)
-    words(c, (3.0, 0.75), "iron(II)", "center", IRON)
+    left = 4 * 1 + 3 * 2          # four atoms of iron and three molecules of oxygen
+    row = ("OFOFO", "FOFOO")
+    assert len("".join(row)) == left and "".join(row).count("F") == 4
+    for j, y in enumerate((2.15, 1.55)):
+        for i, kind in enumerate(row[j]):
+            iron = kind == "F"
+            c.circle((8.75 + 0.62 * i, y), 0.3 if iron else 0.27, fill="#7C2D12" if iron else BRIGHT, color="white", width=0.7)
+    words(c, (2.6, 0.75), "iron metal", "center", IRON)
     words(c, (10.0, 0.75), "iron(III) and oxygen atoms: rust", "center", "#7C2D12")
