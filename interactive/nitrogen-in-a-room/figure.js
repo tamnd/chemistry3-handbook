@@ -34,7 +34,7 @@ chbFigure("nitrogen-in-a-room", (function () {
       [[20.9, vi ? "không khí" : "air"], [14, vi ? "mau mệt" : "tired"], [10, vi ? "ngất" : "faint"], [0, ""]].forEach(function (a) {
         out.push('<path d="M' + (TX + 26) + " " + t.f2(ty(a[0])) + 'h6" stroke="#1a1a1a"/><text class="tick" x="' + (TX + 36) + '" y="' + t.f2(ty(a[0]) + 4) + '">' + t.num(a[0], a[0] === 20.9 ? 1 : 0) + " " + a[1] + "</text>");
       });
-      out.push('<text class="lab" x="' + (TX + 13) + '" y="284" text-anchor="middle">' + (vi ? "% oxy" : "% oxygen") + "</text>");
+      out.push('<text class="lab" x="' + (TX + 13) + '" y="284" text-anchor="middle">' + (vi ? "% oxygen" : "% oxygen") + "</text>");
       return out.join("");
     },
   };

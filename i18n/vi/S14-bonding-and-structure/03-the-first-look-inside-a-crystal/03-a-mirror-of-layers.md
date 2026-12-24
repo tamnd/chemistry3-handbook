@@ -80,7 +80,7 @@ Ba góc, ba giá trị sin. Hãy so giá trị thứ hai và thứ ba với giá
 
 Các góc không tăng đều, nhưng các giá trị sin thì có: 0,194; 0,391; 0,585. Chúng có tỉ lệ 1 : 2 : 3. Với Bragg, đó là dấu hiệu cho thấy ông có hình ảnh đúng. Lí do rất đơn giản. Trong @fig:brg-the-longer-way, mỗi đoạn được đánh dấu là cạnh đối diện với góc $\theta$ trong một tam giác vuông. (Chữ cái Hi Lạp này tên là theta.) Cạnh dài nhất của tam giác ấy là khoảng cách $d$ giữa các lớp. Vậy mỗi đoạn dài $d \sin\theta$, và có hai đoạn.
 
-::: law law:brg-bragg (Quy tắc Bragg) {evidence=xp:brg-one-distance lean="none: an empirical law"}
+::: law law:brg-bragg (Quy tắc Bragg) {evidence=xp:brg-one-distance lean="none: một định luật thực nghiệm"}
 Một chồng lớp cách nhau khoảng $d$ chỉ phản xạ sóng có bước sóng $\lambda$ ở những góc $\theta$ thoả mãn
 $$ n\lambda = 2d\sin\theta, \qquad n = 1, 2, 3, \dots $$ {#eq:brg-bragg}
 Góc được đo từ mặt lớp. Số $n$ cho biết mỗi lớp trễ bao nhiêu sóng nguyên.

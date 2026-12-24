@@ -66,7 +66,7 @@ Simulated readings of the two cups and their difference. Nobody measured these p
 :::
 
 1. How much gas should come? If 95 percent of 2.00 g is calcium carbonate, that is
-$$ 1.90 \times \frac{44.01}{100.09} = \qty{0.835}{g}. $$
+$$ \qty{1.90}{} \times \frac{\qty{44.01}{}}{\qty{100.09}{}} = \qty{0.835}{g}. $$
 2. The simulated difference ends at 0.75 g. Turn it back into carbonate: $0.75 \times 100.09/44.01 = \qty{1.71}{g}$, or 85 percent of the shell.
 3. That is less than 95. Where is the rest? Vinegar holds some of the gas. Under 1 bar of carbon dioxide 100 mL of water can keep nearly 0.15 g. So the true value lies between 0.75 and 0.90 g, and 0.835 fits into it.
 

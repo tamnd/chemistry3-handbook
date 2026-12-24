@@ -292,6 +292,31 @@ constant of an inhibitor: hằng số của chất ức chế
 permeability of a membrane: độ thấm của màng
 specific activity: hoạt độ riêng
 
+# T1 Chemical Engineering Principles
+
+mass flow: lưu lượng khối lượng
+molar flow: lưu lượng mol
+volume flow: lưu lượng thể tích
+numbers that are still free: số ẩn còn tự do
+extent of reaction for each second: độ tiến triển của phản ứng trong mỗi giây
+conversion: độ chuyển hoá
+selectivity: độ chọn lọc
+yield: hiệu suất
+pressure of the water in moist air: áp suất riêng phần của hơi nước trong không khí ẩm
+relative humidity: độ ẩm tương đối
+compression factor: hệ số nén
+mole fraction in the feed of a tank with two phases: phần mol trong dòng vào của bình hai pha
+ratio of the mole fractions in vapour and liquid: tỉ số phần mol giữa pha hơi và pha lỏng
+share of the feed that is vapour: phần dòng vào đã hoá hơi
+enthalpy of one kilogram: enthalpy của một kilôgam
+heat capacity of one kilogram: nhiệt dung riêng
+flow of enthalpy: dòng enthalpy
+flow of heat into the box: dòng nhiệt đi vào hộp
+shaft work for each second: công suất trên trục
+mean time in a tank: thời gian lưu trung bình
+level in a tank: mực chất lỏng trong bình
+what one round of the loop makes of a guess: kết quả của một vòng lặp từ giá trị đoán
+
 # I2 Coordination Chemistry
 
 molar conductivity: độ dẫn điện mol
@@ -308,3 +333,15 @@ constant for several ligands together: hằng số bền chung cho nhiều phố
 mean number of ligands on a metal: số phối tử trung bình trên một kim loại
 share of the metal that carries a number of ligands: phần kim loại mang một số phối tử nhất định
 mean time that one ligand stays: thời gian lưu trung bình của một phối tử
+
+hydration constant: hằng số hydrate hoá
+enol constant: hằng số enol hoá
+rate constant of hydrolysis at a fixed pH: hằng số tốc độ thuỷ phân ở pH cố định
+rate constant of hydrolysis with acid: hằng số tốc độ thuỷ phân có acid
+rate constant of hydrolysis with water: hằng số tốc độ thuỷ phân bằng nước
+rate constant of hydrolysis with base: hằng số tốc độ thuỷ phân có base
+chemical shift: độ dịch chuyển hoá học
+yield of one step: hiệu suất của một bước
+number of steps: số bước
+length of a bond: độ dài liên kết
+charge at one end of a dipole: điện tích ở một đầu lưỡng cực

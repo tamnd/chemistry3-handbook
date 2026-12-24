@@ -14,7 +14,7 @@ Hãy đem bốn bước đến với khí oxygen mà bạn hít thở. *Đếm:*
 Oxygen, $\ce{O2}$. Với một cặp chung, một trong hai nguyên tử chỉ có sáu electron. Một cặp riêng chuyển vào giữa hai nguyên tử, và cả hai đều có tám.
 :::
 
-::: definition def:shr-double-triple (Liên kết đôi và liên kết ba) {lean="none: a definition, with nothing to prove"}
+::: definition def:shr-double-triple (Liên kết đôi và liên kết ba) {lean="none: một định nghĩa, không có gì để chứng minh"}
 Hai nguyên tử dùng chung hai cặp electron thì nối với nhau bằng một **liên kết đôi**. Hai nguyên tử dùng chung ba cặp thì nối với nhau bằng một **liên kết ba**. Một cặp chung là một liên kết đơn.
 :::
 

@@ -18,7 +18,7 @@ readout:
     label: {en: "Of the first gas is left: one part in", vi: "Khí ban đầu còn lại: một phần trong"}
     digits: 0
   - key: left
-    label: {en: "Oxygen left from one litre of air", vi: "Oxy còn lại từ một lít không khí"}
+    label: {en: "Oxygen left from one litre of air", vi: "Oxygen còn lại từ một lít không khí"}
     unit: "nmol"
     digits: 1
 say:
@@ -27,7 +27,7 @@ say:
     vi: "Chưa làm gì cả. Bình vẫn đầy không khí."
   some:
     en: "More than one part in a thousand is left. For a substance that reacts with each trace this can be too much."
-    vi: "Còn hơn một phần nghìn. Với chất phản ứng với từng vết oxy, chừng ấy có thể vẫn là quá nhiều."
+    vi: "Còn hơn một phần nghìn. Với chất phản ứng với từng vết oxygen, chừng ấy có thể vẫn là quá nhiều."
   little:
     en: "Less than one part in a thousand is left. Each new step multiplies by the same share."
     vi: "Còn chưa đến một phần nghìn. Mỗi lần làm thêm lại nhân với đúng tỉ lệ ấy."
