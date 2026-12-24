@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: bonds
-    label: {en: "What the new bonds pay, percent of the measured", vi: "Số mà các liên kết mới trả, phần trăm của số đo được"}
+    label: {en: "What the new bonds pay, percent of the measured", vi: "Phần các liên kết mới trả lại, phần trăm giá trị đo"}
     min: 50
     max: 130
     step: 5
@@ -24,16 +24,16 @@ readout:
     unit: "kJ/mol"
     digits: 0
   - key: left
-    label: {en: "Left over", vi: "Còn lại"}
+    label: {en: "Left over", vi: "Còn dư"}
     unit: "kJ/mol"
     digits: 0
 say:
   stays:
     en: "The bonds pay more than the step up costs. The higher chloride lies below the start and is the lower one in energy."
-    vi: "Các liên kết trả nhiều hơn cái giá của bước lên. Chloride cao nằm dưới chỗ xuất phát, tức là có năng lượng thấp hơn."
+    vi: "Các liên kết trả lại nhiều hơn giá của bước lên. Chloride có số oxi hoá cao hơn nằm dưới điểm xuất phát, tức là có năng lượng thấp hơn."
   breaks:
     en: "The bonds do not cover the step up. The higher chloride lies above the start, and it falls apart. The metal keeps its pair."
-    vi: "Các liên kết không bù được bước lên. Chloride cao nằm trên chỗ xuất phát, và nó rã ra. Kim loại giữ cặp electron của mình."
+    vi: "Các liên kết không bù được bước lên. Chloride có số oxi hoá cao hơn nằm phía trên điểm xuất phát và bị phân huỷ. Kim loại giữ lại cặp electron."
 # By hand for tin: 2 x 121.679 = 243.358; -325.097 + 243.358 + 511.285 = 429.546; the difference is 186.188.
 checks:
   - in: {metal: 1, bonds: 100}
