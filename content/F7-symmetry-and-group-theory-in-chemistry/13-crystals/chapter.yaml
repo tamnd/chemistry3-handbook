@@ -1,0 +1,42 @@
+title: "Crystals"
+budget: 42
+concepts: [plane-lattice, plane-group, crystallographic-restriction, quasicrystal]
+figures:
+  - f7-13-opening-ten-points
+  - f7-13-three-views-ice-crystal
+  - f7-13-walls-and-floors
+  - f7-13-find-the-step
+  - f7-13-two-steps-make-all
+  - f7-13-many-pairs-one-lattice
+  - f7-13-motif-or-lattice
+  - f7-13-error-lattice-is-atoms
+  - f7-13-five-plane-lattices
+  - f7-13-check-which-lattice
+  - f7-13-shortest-step-turned
+  - f7-13-order-against-length
+  - f7-13-whole-numbers-in-the-matrix
+  - f7-13-pentagons-leave-gaps
+  - f7-13-check-order-eight
+  - f7-13-footprints-in-sand
+  - f7-13-glide-is-not-two-moves
+  - f7-13-key-of-seventeen
+  - f7-13-seventeen-names
+  - f7-13-seventeen-in-one-page
+  - f7-13-moving-pattern-maker
+  - f7-13-check-brick-wall
+  - f7-13-fourteen-lattices
+  - f7-13-screw-in-a-crystal
+  - f7-13-thirty-two-classes
+  - f7-13-from-class-to-space-group
+  - f7-13-ice-and-its-moves
+  - f7-13-check-read-the-name
+  - f7-13-long-and-short-row
+  - f7-13-two-tiles-no-step
+  - f7-13-copy-that-never-fits
+  - f7-13-points-from-a-row
+  - f7-13-lab-ten-wallpapers
+  - f7-13-problem-manhole-covers
+  - f7-13-summary-crystals
+sims: []
+data: [F7/patterns, F7/crystal-classes, F1/cod-1538173-ice]
+sources: [nobel2011chemistry, bodner2013, goto1990, wikipediawallpapergroup2026, wikipediaspacegroup2026]
