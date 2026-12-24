@@ -1,0 +1,11 @@
+key: usgsnickel2025
+type: report
+title: "Mineral Commodity Summaries 2025: Nickel"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf
+accessed: 2026-12-24
+open: true
+note: "Two pages on the year 2024. Of the known nickel, 54% lies in laterites and 35% in magmatic sulfides."
+uses:
+  I2/09: "Nickel is found with oxygen and with sulfur."

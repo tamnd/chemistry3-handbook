@@ -381,7 +381,7 @@
   term:
     en: hard and soft acids and bases
     vi: acid và base cứng, mềm
-  home: I2/09-hard-and-soft
+  home: I2/09-hard-and-soft-ions/02-a-map-of-metals-and-atoms
   prerequisites: [donor-atom]
 - id: stepwise-constant
   term:
