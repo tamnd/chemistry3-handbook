@@ -47,7 +47,7 @@ A được ở lại: nhiều người đã thử và không ai tách được. 
 ::: solution exr:tpo-wax-and-oil
 1. Sáp: $133{,}2 \times 334 = 44\,500$ J/g, tức là 44,5 kJ/g. Dầu: $148{,}9 \times 334 = 49\,700$ J/g, tức là 49,7 kJ/g.
 2. Than củi 32,2; sáp 44,5; dầu 49,7; hydrogen 98,7.
-3. Cả hai nằm giữa carbon và hydrogen thì không đáng ngạc nhiên. Dầu nằm trên sáp thì đáng ngạc nhiên, vì oxygen trong nhiên liệu làm nhiệt của nó nhỏ đi, do một phần nhiên liệu coi như đã cháy rồi. Một trong hai con số hẳn là kém. Từ những con số này thì chúng ta không nói được là số nào.
+3. Cả hai nằm giữa carbon và hydrogen thì không đáng ngạc nhiên. Dầu cho nhiều nhiệt hơn sáp thì đáng ngạc nhiên, vì oxygen trong nhiên liệu làm nhiệt của nó nhỏ đi, do một phần nhiên liệu coi như đã cháy rồi. Một trong hai con số hẳn là kém. Từ những con số này thì chúng ta không nói được là số nào.
 4. Nước đá và nhiên liệu được cân bằng cùng một đơn vị, và nó biến mất trong tỉ số.
 :::
 

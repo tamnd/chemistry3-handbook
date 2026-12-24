@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure f6-09-lab-cards-sheet from figs/F6/f6-09-lab-cards-sheet.py, function cards; fig:crd-cards-sheet -->
-<metadata id="m3-figure">{"name": "f6-09-lab-cards-sheet", "source": "figs/F6/f6-09-lab-cards-sheet.py", "function": "cards", "labels": ["fig:crd-cards-sheet"], "sha256": "30e9bd69227d646d2a216efccd41314eb63b495d4ff4b2cffa44d0f129dc3795", "kind": "periodic-table", "sidecar": "7a4aa75c06c7f1d15873f217852af2e83edd10d6df0452d18207f264a095c463", "alt": "The first 32 cards of the game, from hydrogen 1 to bromine 80, in rows of eight with dashed lines between them. Each card has the symbol, the weight of 1869, the highest oxide, the number of hydrogen atoms where there is one, and one or two words."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-lab-cards-sheet", "source": "figs/F6/f6-09-lab-cards-sheet.py", "function": "cards", "labels": ["fig:crd-cards-sheet"], "sha256": "30e9bd69227d646d2a216efccd41314eb63b495d4ff4b2cffa44d0f129dc3795", "kind": "periodic-table", "sidecar": "cb5d822675e50cb47196753259b993787c3cbb3327536b2242378dacca23a85d", "alt": "The first 32 cards of the game, from hydrogen 1 to bromine 80, in rows of eight with dashed lines between them. Each card has the symbol, the weight of 1869, the highest oxide, the number of hydrogen atoms where there is one, and one or two words."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -796,13 +796,10 @@
 <use xlink:href="#glyph-1-27" x="225.115" y="102.337"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-42" x="202.388" y="113.803"/>
-<use xlink:href="#glyph-1-2" x="206.211" y="113.803"/>
-<use xlink:href="#glyph-1-49" x="211.017" y="113.803"/>
-<use xlink:href="#glyph-1-51" x="215.1" y="113.803"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-1-14" x="219.183" y="113.803"/>
+<use xlink:href="#glyph-1-42" x="203.107" y="113.803"/>
+<use xlink:href="#glyph-1-2" x="206.93" y="113.803"/>
+<use xlink:href="#glyph-1-49" x="211.737" y="113.803"/>
+<use xlink:href="#glyph-1-51" x="215.819" y="113.803"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="255.636" y="77.71"/>

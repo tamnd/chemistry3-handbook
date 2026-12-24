@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure f6-05-four-names-one-gas from figs/F6/f6-05-four-names-one-gas.py, function four_names_one_gas; fig:tpo-four-names -->
-<metadata id="m3-figure">{"name": "f6-05-four-names-one-gas", "source": "figs/F6/f6-05-four-names-one-gas.py", "function": "four_names_one_gas", "labels": ["fig:tpo-four-names"], "sha256": "47f27c907a091cd2167c480a394ed7c4ed90cf4fc6f3145f6c72aaf2d05a668b", "kind": "drawing", "sidecar": "559f7062f601d20abd31aa78910c73e471e323025aa04e5dc2581370affffff6", "alt": "Four cards. Fire air, used by Scheele: things burn well in it; this is still true. Vital air, used in Paris: animals live in it; still true. Dephlogisticated air, used by Priestley: it has lost its phlogiston; there is no phlogiston. Oxygen, used by Lavoisier: it makes acids; many acids have none."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-four-names-one-gas", "source": "figs/F6/f6-05-four-names-one-gas.py", "function": "four_names_one_gas", "labels": ["fig:tpo-four-names"], "sha256": "47f27c907a091cd2167c480a394ed7c4ed90cf4fc6f3145f6c72aaf2d05a668b", "kind": "drawing", "sidecar": "303c91e8752cdd6f0088b53e32ac0c6b5ab5f8217f2c4a7167b95ec9ecb703dc", "alt": "Four cards. Fire air, used by Scheele: things burn well in it; this is still true. Vital air, used in Paris: animals live in it; still true. Dephlogisticated air, used by Priestley: it has lost its phlogiston; there is no phlogiston. Oxygen, used by Lavoisier: it makes acids; many acids have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -577,29 +577,27 @@
 <use xlink:href="#glyph-1-8" x="342.924" y="102.551"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-32" x="290.11" y="140.742"/>
-<use xlink:href="#glyph-1-2" x="294.674" y="140.742"/>
-<use xlink:href="#glyph-1-33" x="299.471" y="140.742"/>
-<use xlink:href="#glyph-1-5" x="303.964" y="140.742"/>
-<use xlink:href="#glyph-1-12" x="308.796" y="140.742"/>
+<use xlink:href="#glyph-1-32" x="289.878" y="140.742"/>
+<use xlink:href="#glyph-1-2" x="294.443" y="140.742"/>
+<use xlink:href="#glyph-1-33" x="299.239" y="140.742"/>
+<use xlink:href="#glyph-1-5" x="303.732" y="140.742"/>
+<use xlink:href="#glyph-1-12" x="308.564" y="140.742"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-31" x="315.482" y="140.742"/>
-<use xlink:href="#glyph-1-2" x="320.109" y="140.742"/>
-<use xlink:href="#glyph-1-36" x="324.906" y="140.742"/>
-<use xlink:href="#glyph-1-7" x="328.98" y="140.742"/>
+<use xlink:href="#glyph-1-31" x="315.251" y="140.742"/>
+<use xlink:href="#glyph-1-2" x="319.878" y="140.742"/>
+<use xlink:href="#glyph-1-36" x="324.674" y="140.742"/>
+<use xlink:href="#glyph-1-7" x="328.748" y="140.742"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-20" x="333.625" y="140.742"/>
-<use xlink:href="#glyph-1-1" x="337.699" y="140.742"/>
-<use xlink:href="#glyph-1-7" x="341.515" y="140.742"/>
-<use xlink:href="#glyph-1-35" x="343.931" y="140.742"/>
+<use xlink:href="#glyph-1-13" x="333.393" y="140.742"/>
+<use xlink:href="#glyph-1-14" x="340.436" y="140.742"/>
+<use xlink:href="#glyph-1-7" x="344.929" y="140.742"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-5" x="350.671" y="140.742"/>
-<use xlink:href="#glyph-1-19" x="355.503" y="140.742"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-1-11" x="359.666" y="140.742"/>
+<use xlink:href="#glyph-1-20" x="349.574" y="140.742"/>
+<use xlink:href="#glyph-1-1" x="353.649" y="140.742"/>
+<use xlink:href="#glyph-1-7" x="357.464" y="140.742"/>
+<use xlink:href="#glyph-1-35" x="359.88" y="140.742"/>
 </g>
 </svg>
