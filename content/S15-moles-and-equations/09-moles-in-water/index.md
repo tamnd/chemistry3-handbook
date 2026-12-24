@@ -31,7 +31,7 @@ After this chapter you can:
 3. How many millilitres are 0.250 L?
 4. Which ions are in $\ce{CaCl2}$, and how many of each for one unit?
 
-The answers are 10 g, 0.100 mol, 250 mL, and one $\ce{Ca^2+}$ with two $\ce{Cl-}$. If question 2 was hard, walk the map of Chapter 3 once more. If question 4 was hard, look at the ions in *The Language of Chemistry*.
+The answers are 10 g, 0.100 mol, 250 mL, and one $\ce{Ca^2+}$ with two $\ce{Cl-}$. If question 2 was hard, walk the map of Chapter 3 once more. If question 4 was hard, look at the ions in *Bonding and Structure*, S14.
 
 ## Predict
 

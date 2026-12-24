@@ -65,7 +65,7 @@ A slip is a list of all the parts. @fig:pct-three-slips-made has the slips of th
 From three formulas to three slips. In each line the parts make 100 %.
 :::
 
-Chalk is a good one to do by hand. Its formula is $\ce{CaCO3}$, so one mole has 40.08 g of calcium, 12.01 g of carbon and 48.00 g of oxygen, together 100.09 g. You can almost read the percents without a sum. @fig:pct-three-views-chalk puts them beside the lump and its ions.
+Chalk is a good one to do by hand. Its formula is $\ce{CaCO3}$, so one mole has 40.08 g of calcium, 12.01 g of carbon and 48.00 g of oxygen, together 100.09 g. You can almost read the percents without a sum: 40.0, 12.0 and 48.0. This is the slip of dish C. @fig:pct-three-views-chalk puts them beside the lump and its ions.
 
 ::: figure fig:pct-three-views-chalk {fig=s15-05-three-views-chalk width=1}
 Chalk in three views. The slip on the right is true for the lump, and it is true for each small part of the crystal.
