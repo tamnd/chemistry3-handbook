@@ -1,0 +1,4 @@
+"brake": "cái phanh"
+"signal": "tín hiệu"
+"helper": "chất tiếp sức"
+"Three curves on a scale of powers of ten against the time. The helper sits near 0.001 and jumps up to nearly 1 every 5.76 units. The brake jumps to nearly 200 right after it and then falls along a straight line; when it falls below 1 the next jump of the helper starts. The signal goes up and down by a factor of about 80 between them.": "Ba đường cong trên thang luỹ thừa của mười theo thời gian. Chất tiếp sức nằm gần 0,001 và cứ 5,76 đơn vị lại nhảy lên gần 1. Ngay sau đó cái phanh nhảy lên gần 200 rồi giảm theo một đường thẳng; khi nó xuống dưới 1 thì cú nhảy tiếp theo của chất tiếp sức bắt đầu. Giữa hai chất ấy, tín hiệu lên xuống khoảng 80 lần."

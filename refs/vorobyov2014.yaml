@@ -1,0 +1,14 @@
+key: vorobyov2014
+type: article
+authors: [Igor Vorobyov, Timothy E. Olson, Jung H. Kim, Roger E. Koeppe, Olaf S. Andersen, Toby W. Allen]
+title: "Ion-Induced Defect Permeation of Lipid Membranes"
+journal: "Biophysical Journal"
+volume: 106
+number: 3
+year: 2014
+pages: "586-597"
+doi: 10.1016/j.bpj.2013.12.027
+open: false
+note: "The paper was not opened. We read its Table 3 and some of its sentences on BioNumbers, BNID 112546 and 112548. The computed barriers are 24.1 to 25.8 kcal/mol, that is 101 to 108 kJ/mol."
+uses:
+  B1/11: "The permeabilities of ions, and the dent that an ion makes."

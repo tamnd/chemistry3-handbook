@@ -46,7 +46,7 @@ Eight sizes in one house. From one line to the next it is ten times as far.
 A hair is 0.070 mm thick, and a ball of soap tails in water is 3.0 nm wide (@ex:soa-size). How many of the balls lie side by side across one hair?
 
 Write both in nanometres: 0.070 mm are 70,000 nm. Then
-$$ \frac{\qty{70000}{nm}}{\qty{3.0}{nm}} = 23{,}000 $$
+$$ \frac{\qty{70{,}000}{nm}}{\qty{3.0}{nm}} = 23{,}000 $$
 balls. This is why you see a hair, and why soapy water looks clear.
 :::
 
