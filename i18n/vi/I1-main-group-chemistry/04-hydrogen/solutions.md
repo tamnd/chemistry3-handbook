@@ -290,7 +290,7 @@ Hãy lấy các thẻ 1, 6 và 8 của @lab:hyd-court-of-three. Với mỗi lờ
 :::
 
 ::: solution exr:hyd-lawyer-of-carbon
-*Lí lẽ thứ nhất.* "Lớp ngoài của cả hai đều đầy một nửa, 1 trên 2 và 4 trên 8." Phản đối: một nửa của hai nghĩa là một liên kết, một nửa của tám nghĩa là bốn. Carbon dựng nên những chuỗi và những mạng, còn hydrogen thì kết thúc chúng.
+*Lí lẽ thứ nhất.* "Lớp ngoài của cả hai đều đầy một nửa, 1 trên 2 và 4 trên 8." Phản đối: một nửa của hai nghĩa là một liên kết, một nửa của tám nghĩa là bốn. Carbon dựng nên những mạch và những mạng, còn hydrogen thì kết thúc chúng.
 
 *Lí lẽ thứ hai.* "Độ âm điện chỉ khác nhau 0,35. Lithium cách 1,22 và fluorine cách 1,78." Phản đối: boron còn gần hơn, với 0,16, và phosphorus có gần như cùng một con số, 2,19. Không ai đặt hydrogen lên trên phosphorus.
 

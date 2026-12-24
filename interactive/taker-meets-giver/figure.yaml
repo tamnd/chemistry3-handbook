@@ -17,13 +17,13 @@ readout:
 say:
   apart:
     en: "Two molecules, and the taker is still nearly flat. The lone pair of nitrogen points at the empty place."
-    vi: "Hai phân tử riêng, và bên nhận còn gần như phẳng. Cặp electron riêng của nitơ hướng vào chỗ trống."
+    vi: "Hai phân tử riêng, và kẻ nhận còn gần như phẳng. Cặp electron riêng của nitơ hướng vào chỗ trống."
   near:
     en: "The pair comes near, and the umbrella turns. Some givers stop about here by themselves."
-    vi: "Cặp electron đến gần, và chiếc ô bắt đầu lật. Có những chất cho tự dừng lại ở khoảng này."
+    vi: "Cặp electron đến gần, và chiếc ô bắt đầu lật. Có những kẻ cho tự dừng lại ở khoảng này."
   joined:
     en: "The pair sits in the empty place. This is one molecule, and boron has four neighbours."
-    vi: "Cặp electron đã vào chỗ trống. Giờ đây là một phân tử, và boron có bốn hàng xóm."
+    vi: "Cặp electron đã vào chỗ trống. Giờ đây là một phân tử, và boron có bốn láng giềng."
 checks:
   - in: {distance: 290}
     out: {fold: 0.6087106609265458, say: apart}

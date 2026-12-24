@@ -14,7 +14,7 @@ cas: []
 units: SI
 lean_lib: S15
 chapters:
-  - 01-counting-by-weighing
+  - 01-a-scale-that-counts
   - 02-the-chemists-dozen
   - 03-from-table-to-balance
   - 04-the-quarrel-at-karlsruhe

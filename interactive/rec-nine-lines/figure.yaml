@@ -1,0 +1,68 @@
+# T1, chapter 5. The ammonia loop opens line by line: 100 mol of fresh gas, 1 percent argon, 20 percent in each pass, 10 percent argon in the purge. The still picture is figs/T1/t1-05-loop-table.py.
+inputs:
+  - key: line
+    label: {en: "Line", vi: "Dòng tính"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: known
+    label: {en: "Streams whose size is known, of 7", vi: "Số dòng đã biết độ lớn, trên 7"}
+say:
+  l0:
+    en: "Only the fresh gas is known: 24.75 mol of nitrogen, 74.25 mol of hydrogen and 1.00 mol of argon. Where do you begin?"
+    vi: "Mới chỉ biết dòng khí mới: 24,75 mol nitơ, 74,25 mol hiđro và 1,00 mol argon. Bạn bắt đầu từ đâu?"
+  l1:
+    en: "Round the whole plant. The argon leaves only with stream 6, and there it is 10 percent."
+    vi: "Đường bao quanh cả nhà máy. Argon chỉ ra theo dòng 6, và ở đó nó chiếm 10 phần trăm."
+  l2:
+    en: "What is not argon in stream 6 is nitrogen and hydrogen."
+    vi: "Phần không phải argon trong dòng 6 là nitơ và hiđro."
+  l3:
+    en: "The feed brought 99 mol of them, and 9 mol leave. The rest has reacted."
+    vi: "Khí mới mang vào 99 mol hai khí này, và 9 mol đi ra. Phần còn lại đã phản ứng."
+  l4:
+    en: "Four moles of nitrogen and hydrogen give two moles of ammonia. The plant is solved, and nobody has asked for the recycle."
+    vi: "Bốn mol nitơ và hiđro cho hai mol amoniac. Cả nhà máy đã giải xong, mà chưa cần đến dòng tuần hoàn."
+  l5:
+    en: "Now round the reactor. The 90 mol are a fifth of what enters."
+    vi: "Giờ đến đường bao quanh thiết bị phản ứng. 90 mol là một phần năm lượng đi vào."
+  l6:
+    en: "Four fifths of the nitrogen and the hydrogen come out again."
+    vi: "Bốn phần năm lượng nitơ và hiđro lại đi ra."
+  l7:
+    en: "The ammonia is parted from the rest. The split does not change the composition, so in stream 5 the argon is 10 percent too."
+    vi: "Amoniac được tách ra. Chỗ chia không làm đổi thành phần, nên trong dòng 5 argon cũng chiếm 10 phần trăm."
+  l8:
+    en: "At the split 10 mol leave, and the rest goes back. The largest stream comes nearly last."
+    vi: "Tại chỗ chia, 10 mol đi ra, phần còn lại quay về. Dòng lớn nhất lại đến gần cuối cùng."
+  l9:
+    en: "One pass uses a fifth, and the whole plant uses nine tenths."
+    vi: "Một lượt chỉ dùng một phần năm, còn cả nhà máy dùng chín phần mười."
+  l10:
+    en: "The mixing point has not been used yet. Fresh gas and recycle together give what enters the reactor, for the reactants and for the argon. It agrees."
+    vi: "Điểm trộn chưa được dùng đến. Khí mới và dòng tuần hoàn cộng lại đúng bằng lượng đi vào thiết bị phản ứng, cả với chất phản ứng lẫn argon. Kết quả khớp."
+checks:
+  - in: {line: 0}
+    out: {known: 1, say: l0}
+  - in: {line: 1}
+    out: {known: 2, say: l1}
+  - in: {line: 2}
+    out: {known: 2, say: l2}
+  - in: {line: 3}
+    out: {known: 2, say: l3}
+  - in: {line: 4}
+    out: {known: 3, say: l4}
+  - in: {line: 5}
+    out: {known: 3, say: l5}
+  - in: {line: 6}
+    out: {known: 3, say: l6}
+  - in: {line: 7}
+    out: {known: 4, say: l7}
+  - in: {line: 8}
+    out: {known: 5, say: l8}
+  - in: {line: 9}
+    out: {known: 5, say: l9}
+  - in: {line: 10}
+    out: {known: 7, say: l10}
