@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Sáu người đi sang phải. Dòng là $6 \times 1{,}5/30 = 0{,}3$ trong một giây, 18 trong một phút.
 2. Số đếm lớn gấp đôi, còn dòng vẫn như cũ (@fig:pas-short-strip).
 3. $\qty{5.69e12}{1/s}$ và $\qty{7.78e12}{1/s}$. Chỉ gấp 1,37 lần. Thứ làm phản ứng nhanh hơn khi ấm là hàm mũ.
-4. A (cân bằng), B (không ai quay lại) và D (đi bộ thông thường) là các giả định. C là một kết quả: khối lượng tự triệt tiêu trong @der:pas-count-at-the-top.
+4. A (cân bằng), B (không ai quay lại) và D (một chuyến đi bình thường) là các giả định. C là một kết quả: khối lượng tự triệt tiêu trong @der:pas-count-at-the-top.
 :::
 
 ::: answer chk:the-height-that-belongs-to-a-constant
