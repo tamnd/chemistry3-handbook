@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure o1-11-gap-against-length from figs/O1/o1-11-gap-against-length.py, function gap; fig:cjg-gap -->
-<metadata id="m3-figure">{"name": "o1-11-gap-against-length", "source": "figs/O1/o1-11-gap-against-length.py", "function": "gap", "labels": ["fig:cjg-gap"], "sha256": "9fe1622bd0e86e593d8a09723e158c08f6dbea94cd6b03d8d954d9f784ac32e9", "kind": "graph", "sidecar": "a06654383f76540a859bb3fdd064a998e22a7851ea05083ed82f39946d17cb18", "alt": "Wavelength in nanometres from 200 to 500 against the number of double bonds from 1 to 12. Three points at 217, 258 and 304 for two to four, four points from 310 to 397 for four to seven, and beta-carotene at 451 for eleven. A line through the four points comes to 456 at eleven."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-gap-against-length", "source": "figs/O1/o1-11-gap-against-length.py", "function": "gap", "labels": ["fig:cjg-gap"], "sha256": "8c46414e48771ad2e0c82df6effde47c7fe80dd9ab86671243f0d52a6695a5fd", "kind": "graph", "sidecar": "a06654383f76540a859bb3fdd064a998e22a7851ea05083ed82f39946d17cb18", "alt": "Wavelength in nanometres from 200 to 500 against the number of double bonds from 1 to 12. Three points at 217, 258 and 304 for two to four, four points from 310 to 397 for four to seven, and beta-carotene at 451 for eleven. A line through the four points comes to 456 at eleven."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

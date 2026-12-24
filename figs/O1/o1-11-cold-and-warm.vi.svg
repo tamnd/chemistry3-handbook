@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o1-11-cold-and-warm from figs/O1/o1-11-cold-and-warm.py, function shares; fig:cjg-cold-and-warm -->
-<metadata id="m3-figure">{"name": "o1-11-cold-and-warm", "source": "figs/O1/o1-11-cold-and-warm.py", "function": "shares", "labels": ["fig:cjg-cold-and-warm"], "sha256": "f067097750d3a4ea0847aba9adbea04c4eca0aa0a9e8801e6a54e3c595a7a15c", "kind": "graph", "sidecar": "e1d1f12ecf814e2f3aceb16842b369a45bb38b67a05040138826c9a1a646f142", "alt": "Five bars, each cut into the share of the near product and that of the far product. Minus 15 degrees: 70 and 30. 0 degrees: 71 and 29 in one book, 60 and 40 in the other. 40 degrees: 15 and 85 in both. 60 degrees: 10 and 90."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-cold-and-warm", "source": "figs/O1/o1-11-cold-and-warm.py", "function": "shares", "labels": ["fig:cjg-cold-and-warm"], "sha256": "736ece862dcbf58e127fb5f5de7b5145a52351c7db53a2e9f95235f97452bcf6", "kind": "graph", "sidecar": "e1d1f12ecf814e2f3aceb16842b369a45bb38b67a05040138826c9a1a646f142", "alt": "Five bars, each cut into the share of the near product and that of the far product. Minus 15 degrees: 70 and 30. 0 degrees: 71 and 29 in one book, 60 and 40 in the other. 40 degrees: 15 and 85 in both. 60 degrees: 10 and 90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

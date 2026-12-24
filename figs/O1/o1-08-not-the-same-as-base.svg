@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o1-08-not-the-same-as-base from figs/O1/o1-08-not-the-same-as-base.py, function not_the_same; fig:sub-not-the-same -->
-<metadata id="m3-figure">{"name": "o1-08-not-the-same-as-base", "source": "figs/O1/o1-08-not-the-same-as-base.py", "function": "not_the_same", "labels": ["fig:sub-not-the-same"], "sha256": "6fdec4420b5b56a7f5d476a235c419e769c48fddc84af8eb2d6e2808d0a4934a", "kind": "graph", "alt": "Two columns with the same eight partners, joined by lines. Left, by the rate with bromomethane, from the top: cyanide, iodide, methoxide, hydroxide, chloride, ammonia, ethanoate, water. Right, by the pKa of the acid that they make: methoxide 15.5, hydroxide 14.00, ammonia 9.25, cyanide 9.21, ethanoate 4.76, water 0, chloride minus 7, iodide minus 9. The line of iodide falls from the second place to the last."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-not-the-same-as-base", "source": "figs/O1/o1-08-not-the-same-as-base.py", "function": "not_the_same", "labels": ["fig:sub-not-the-same"], "sha256": "86905896eeb4f2356af7f624d19bc88b51c8a59b2002c8e5a51659a3678ac2f7", "kind": "graph", "alt": "Two columns with the same eight partners, joined by lines. Left, by the rate with bromomethane, from the top: cyanide, iodide, methoxide, hydroxide, chloride, ammonia, ethanoate, water. Right, by the pKa of the acid that they make: methoxide 15.5, hydroxide 14.00, ammonia 9.25, cyanide 9.21, ethanoate 4.76, water 0, chloride minus 7, iodide minus 9. The line of iodide falls from the second place to the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
