@@ -32,7 +32,7 @@ People tell it like this. The boss was out one afternoon. Hill and his friends w
 >
 > [@shipspolymers2026]
 
-It is a lovely story, and half of the title of this section comes from it. May we believe it? The page that tells it was written for teachers, many years later. It names no letter, no notebook and nobody who was there. In another line it says that nylon was never patented, and other pages on the same thread have the patent. We found no source from the laboratory itself that has the corridor in it. So we put it on the shelf "people tell". That Hill pulled the thread stands in sources that do not copy each other [@wolfe2008; @shicarothers2026; @latimeshill1996]. Where he stood while he pulled it, we do not know.
+It is a lovely story, and the title of this page comes from it. May we believe it? The page that tells it was written for teachers, many years later. It names no letter, no notebook and nobody who was there. In another line it says that nylon was never patented, and other pages on the same thread have the patent. We found no source from the laboratory itself that has the corridor in it. So we put it on the shelf "people tell". That Hill pulled the thread stands in sources that do not copy each other [@wolfe2008; @shicarothers2026; @latimeshill1996]. Where he stood while he pulled it, we do not know.
 
 What happens in a thread when you pull it?
 
@@ -94,4 +94,4 @@ Then the war swallowed the new thread too. From November 1941 it went to the arm
 Where the thread went, 1940 to 1946. The same factory and the same molecule, and a different answer to the question what it is good for.
 :::
 
-Wallace Carothers saw none of this. He had been ill with depression for years, and in April 1937 he died by suicide [@shicarothers2026]. He was forty-one, and nylon had not been shown to anybody yet. If somebody is in danger now, call the emergency number. If you think of suicide, or if you fear for somebody, there are people who listen today: [findahelpline.com](https://findahelpline.com) names a helpline in your country [@findahelpline2026].
+Wallace Carothers saw none of this. He had been ill with depression for years. In April 1937 he died by suicide [@shicarothers2026]. He was forty-one, and nylon had not been shown to anybody yet. If somebody is in danger now, call the emergency number. If you think of suicide, or if you fear for somebody, there are people who listen today: [findahelpline.com](https://findahelpline.com) names a helpline in your country [@findahelpline2026].

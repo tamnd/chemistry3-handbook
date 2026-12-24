@@ -19,4 +19,4 @@ def opening(c):
     c.path(smooth([(6.1, 1.6), (6.45, 1.8), (6.9, 1.78)]), color=tint(PIECE, 0.7), width=1.6)
     say(c, 6.73, 3.2, bold("?"), size="Large")
     say(c, 6.73, 2.6, "rubber", color=GREY)
-    say(c, 6.73, 0.28, "Zurich, 1920", color=GREY)
+    say(c, 6.73, 0.28, "on one desk", color=GREY)

@@ -57,7 +57,7 @@ Count particles, in millimoles. The 990 mg of chains with 100,000 g/mol give $99
 
 $$M = \frac{1000 \text{ mg}}{0.11 \text{ mmol}} = 9100 \text{ g/mol}.$$
 
-*Check:* one percent of dirt has made eleven out of twelve particles. The true chains are ten times as heavy as the answer. A measured molecular weight of this kind is a *mean*, and in this mean each particle has one vote. The small ones are many, and so they win every vote.
+*Check:* one percent of dirt has made ten out of eleven particles. The true chains are eleven times as heavy as the answer. A measured molecular weight of this kind is a *mean*, and in this mean each particle has one vote. The small ones are many, and so they win every vote.
 :::
 
 "Purify your products" is not a stubborn word any more, is it? A small value could come from small molecules or from a little dirt. And a huge value? A critic could say that there was a mistake in the pipe, because he had never seen such a number. There is a way out, and it takes patience. Use a wall that lets the *dirt* through as well, because what goes through does not push. Then measure in several solvents and at several strengths. And above all, find a second road to the same number.

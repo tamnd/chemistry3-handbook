@@ -69,7 +69,7 @@ Now to 1922, still in Zurich. What are the weak forces that hold the clump? The 
 
 This is a gift, because now the picture forbids something. Take the double bonds away. Then the crowd must fall apart, and you must get small molecules that boil off easily.
 
-Staudinger and J. Fritschi took them away. They let the rubber react with hydrogen until each piece had been changed. What came out? No liquid that boils off. It was a stuff with large particles, like before [@percec2020, page 2857]. The force that was supposed to hold the crowd was gone, and there was no crowd that fell apart.
+Staudinger and J. Fritschi took them away [@staudinger1953]. They let the rubber react with hydrogen until each piece had been changed. What came out? No liquid that boils off. It was a stuff with large particles, like before [@percec2020, page 2857]. The force that was supposed to hold the crowd was gone, and there was no crowd that fell apart.
 
 ::: figure fig:nmt-changed {fig=f6-13-changed-and-still-long width=1}
 Every piece is changed, and nothing falls apart. Above: what the clump must do when its force is taken away. Below: what a chain must do. The picture shows the idea and no conditions.

@@ -18,7 +18,7 @@ You need about an hour and a half, because 60 rings are many rings. With two peo
 
 ::: safety
 - **Eyes:** wear safety glasses from your lab kit while strips are cut and rings are pulled, because the end of a strip can jump into an eye.
-- **Cutting:** an adult cuts the paper before you start, because scissors are sharp, and puts the scissors away. The edge of paper can cut a finger too, so nobody pulls a strip through the hand.
+- **Cutting:** an adult cuts the paper before you start, because scissors are sharp, and puts the scissors away. The edge of paper can cut a finger too, so nobody pulls a strip through the hand. The adult also tears off the pieces of tape, because the teeth of a tape holder are sharp.
 - **Small children:** from the first step until all is put away, no child under six is in the room, and no pet. A ring of paper or a ball of tape can choke somebody who puts it into the mouth.
 - **Neck and face:** no chain goes around a neck, and nobody wears one.
 - **Only paper:** no bag and no film of plastic is used in place of the paper, because such a film can close a nose and a mouth.
@@ -30,10 +30,10 @@ You need about an hour and a half, because 60 rings are many rings. With two peo
 :::
 
 1. The adult cuts 60 strips, each 1 cm wide and 10 cm long. They fit on the two sheets.
-2. Make 60 loose rings. Lay the ends 1 cm over each other and tape them.
+2. Make 60 loose rings. Lay the ends 1 cm over each other and tape them. The adult hands you the tape piece by piece.
 3. *The clump.* Put the rings into the box in four heaps of fifteen. How many *large things* lie in the box? Four. Write it down. Now shake the box gently, ten times to and fro. Count the large things again.
 4. *Lift.* Look away, take one ring and lift it slowly. How many rings leave the bottom? Put them back, shake, and do it again, ten times in all.
-5. *Chains of three.* Open every third ring, put it through its two neighbours and tape it again. Now you have 20 chains. Lift ten times.
+5. *Chains of three.* Open every third ring by hand, where the tape is, without scissors. Put it through its two neighbours and tape it again. Now you have 20 chains. Lift ten times.
 6. *Chains of fifteen.* Join five short chains to a long one, and do this four times. Put the four chains into the box in four heaps. Shake as in step 3, and count the large things. Then lift ten times.
 
 | | Separate pieces | Large things before shaking | after shaking | Rings that came up, ten numbers | Mean |

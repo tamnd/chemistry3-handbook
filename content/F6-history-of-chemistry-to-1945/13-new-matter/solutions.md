@@ -112,7 +112,7 @@ Part 4: 7 of 210, which is one in thirty. Part 5: once in 2100 times.
 2. $10 \times 9 \times 8 \times 7/24 = 210$.
 3. All six must come from the seven, so you leave out one of the seven: 7 ways.
 4. $7/210 = 1/30$. This is weaker than one in seventy, although there were more mice. One survivor without the powder has done it.
-5. $70 \times 30 = 2100$, so once in 2100 times. Two results that are not perfect say more than one perfect result. This holds only when the two days have nothing to do with each other.
+5. $70 \times 30 = 2100$, so once in 2100 times. The perfect Saturday and the Monday with its flaw say more than the Saturday by itself. This holds only when the two days have nothing to do with each other.
 :::
 
 ## Harder ones
@@ -153,14 +153,14 @@ The pressure counts particles. If a chain is cut once, how many particles are th
 :::
 
 ::: answer exr:nmt-old-rubber
-A: two cuts for each chain in the mean, beside 2 of 1470 pieces. B: 2.5 chains in each particle.
+A: two cuts for each chain in the mean, 2 of 1469 joins. B: 2.5 chains in each particle.
 :::
 
 ::: solution exr:nmt-old-rubber
 1. In A the number of particles rises, so the chains break. In B it falls, so chains are tied together.
-2. $75/25 = 3$ particles for each old chain. One chain in three parts has two cuts. This is one cut for 735 pieces. A change that no analysis of the substance would notice turns 99,000 g/mol into 33,000.
+2. $75/25 = 3$ particles for each old chain. One chain in three parts has two cuts. 1470 pieces in a row have 1469 joins, one fewer than pieces, and 2 of them are cut. A change that no analysis of the substance would notice turns 99,000 g/mol into 33,000.
 3. $25/10 = 2.5$ chains.
-4. He will say: "The clump falls apart, as I told you." Ask him for the end of it. A clump of small rings goes on until 36,400 Pa. Ask also for the same solution without air. If it stays at 25 Pa there, then the oxygen has cut something, and it was not the warmth that has undone a crowd.
+4. He will say: "The clump falls apart, as I told you." Ask him for the end of it. A clump of small rings that falls apart goes on to thousands of pascals. Ask also for the same solution without air. If it stays at 25 Pa there, then the oxygen has cut something, and it was not the warmth that has undone a crowd.
 5. Only that the *number* has not changed. The large ones may have become larger and the small ones smaller. A mean can stand still while everything moves.
 :::
 

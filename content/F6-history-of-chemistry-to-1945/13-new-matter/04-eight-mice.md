@@ -6,7 +6,7 @@ title: Eight Mice
 
 This section stands on one day, and its place is Oxford. Europe is at war. In a laboratory of the university somebody makes eight mice ill on purpose. All eight get the same bacteria, and so many of them that a mouse dies of it within a day [@shiflorey2026].
 
-Later four of the mice get something else as well. It is a brown powder in water, and it comes from a mould. Alexander Fleming in London had seen in 1928 that this mould keeps bacteria away, and he had called the active stuff *penicillin*. Others had tried to get it out of the liquid, and it had always slipped through their fingers. Since 1938 a group around Howard Florey and Ernst Chain had tried again. Now they have a little powder. By far the largest part of it is not penicillin. If we take the numbers from the speech for the prize, 40 to 50 units in a milligram against 1650 for the pure stuff, then less than three percent was [@liljestrand1945].
+Later four of the mice get something else as well. It is a brown powder in water, and it comes from a mould. Alexander Fleming in London had seen in 1928 that this mould keeps bacteria away, and he had called the active stuff *penicillin*. Others had tried to get it out of the liquid, and it had always slipped through their fingers. Since 1938 a group around Howard Florey and Ernst Chain had tried again. Now they have a little powder. By far the largest part of it is not penicillin. If we take the numbers from the speech for the prize, 40 to 50 units in a milligram against 1650 for the pure stuff, then it is about three percent at most [@liljestrand1945].
 
 Four mice get it, and four do not. Then people wait.
 
@@ -17,7 +17,7 @@ One of those who waited was Norman Heatley, 29 years old, a biochemist. He had s
 >
 > [@uarpenicillin2026]
 
-The four that had got the powder were alive.
+He writes of two treated mice, because only two of the four got powder again that evening. All four that had got it were alive.
 
 ::: figure fig:nmt-mice {fig=f6-13-eight-mice width=1}
 One night in Oxford, from Saturday to Sunday. The upper four mice were treated, the lower four were not.

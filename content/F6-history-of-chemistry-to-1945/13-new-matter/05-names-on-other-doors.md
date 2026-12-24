@@ -4,7 +4,7 @@ title: Names on Other Doors
 
 ## Three questions at a door {#sec:nmt-three-questions}
 
-Now we leave Europe and walk backwards and forwards between 1896 and 1922. We stop in Honolulu, Tokyo and Calcutta. New matter is made there as well, by people whose schoolbook had other people in it.
+Now we leave Europe and walk backwards and forwards between 1889 and 1929. We stop in Honolulu, Tokyo and Calcutta. New matter is made there as well, by people whose schoolbook had other people in it.
 
 At each door we ask three questions. *Who did it? Who printed it? Whose name did it get?* You would expect the same answer three times. Let us see.
 
@@ -17,7 +17,7 @@ The places of this chapter. Blue: rubber, thread and mould. Orange: the doors of
 It is 1915, and there is an illness that people fear more than death. It is leprosy. Whoever has it in Hawaii is taken away from the family to a place from which nobody comes back. There is one old remedy, an oil from the seeds of a tree in India and Burma. It seems to help a little. But you cannot drink it without being sick, and it is so thick that a needle hurts terribly.
 
 <!-- chb:allow W002 a quotation, word for word -->
-The doctor Harry Hollmann wants the active part of this oil in a form that a body can take up. He needs a chemist, and he asks a young woman at the College of Hawaii. Alice Ball is 23. She comes from Seattle and has two degrees from there. In June 1915 she became the first woman with a master's degree in science from this college [@parascandola2003, page 12; @caldbick2026]. In her thesis she took apart the root of a plant from the Pacific, and the note in front says that it "clearly demonstrates her ability to do original work" [@ball1915].
+The doctor Harry Hollmann wants the active part of this oil in a form that a body can take up. He needs a chemist, and he asks a young woman at the College of Hawaii. Alice Ball is 23. She comes from Seattle and has two degrees from there. In June 1915 she became the first woman with a master's degree in science from this college [@parascandola2003, page 12] [@caldbick2026]. In her thesis she took apart the root of a plant from the Pacific, and the note in front says that it "clearly demonstrates her ability to do original work" [@ball1915].
 
 She solves the problem. In the next year she falls ill, and on 31 December 1916 she dies. She is 24, and nothing of this work is printed.
 
@@ -51,7 +51,7 @@ A bowl, a question, a crystal. What the question adds: everybody knew the taste,
 
 Who did it? Ikeda. Who printed it? Ikeda, in a Japanese journal in 1909. Whose name did it get? It got a Japanese word that now stands in dictionaries of many languages. Here the three answers agree. But two things should make you careful. Our two pages come from people who sell or praise the seasoning. And one of them adds: "It is said that" Tei chopped the kelp for the experiments [@umamiikeda2026]. It is a small line about work that nobody has written down.
 
-In the same city, a few years later, it goes differently. Umetaro Suzuki, professor of agricultural chemistry, works on rice. People who live on white rice get ill with beriberi, and the brown skin of the rice, which the mill throws away, protects them. What is in it? In 1911 he and T. Shimamura print, in Japanese, that they have got an active substance out of it [@suzuki1911]. In December of the same year Casimir Funk in London prints his first paper on the same hunt [@hopkins1929]. From Funk the world got the word *vitamine*, and with the word it kept his name.
+In the same city, a few years later, it goes differently. Umetaro Suzuki, professor of agricultural chemistry, works on rice. People who live on white rice get ill with beriberi, and the brown skin of the rice, which the mill throws away, protects them. What is in it? In 1911 he and T. Shimamura print, in Japanese, that they have got an active substance out of it [@suzuki1911; @wikipediasuzuki2026]. In December of the same year Casimir Funk in London prints his first paper on the same hunt [@hopkins1929]. From Funk the world got the word *vitamine*, and with the word it kept his name.
 
 Why not Suzuki's? An encyclopedia page tells that a summary went out in German, and that it left out one thing: that this was a *new* kind of food substance. We have not found a second source for it, so take it as a hint and not as a fact [@wikipediasuzuki2026]. What we can say is simpler. A paper in Japanese was read in Japan.
 
@@ -81,7 +81,7 @@ The last door is in Calcutta, and we go there twice, in 1889 and in the 1890s. P
 >
 > [@ray1932, page 80]
 
-At last he becomes "temporary assistant Professor". So what does a chemist do when there is no place for him? He builds one. He starts in his own rented house to make medicines. It becomes the Bengal Chemical and Pharmaceutical Works, and when he writes his memoirs in 1932, the firm "at present employs 2000 hands" [@ray1932, page 111]. In the laboratory he finds in 1896 a salt of mercury that no table has, mercurous nitrite. He writes that it "opened a new chapter in my life" [@vigyanray2026]. Students come, and out of a room at a college grows a school of chemists. London printed his paper [@ashworthray2019].
+At last he becomes "temporary assistant Professor". So what does a chemist do when there is no place for him? He builds one. He starts in his own rented house to make medicines. It becomes the Bengal Chemical and Pharmaceutical Works, and when he writes his memoirs in 1932, the firm "at present employs 2000 hands" [@ray1932, page 111]. In the laboratory he finds in 1896 a salt of mercury that no table has, mercurous nitrite. He writes that it "opened a new chapter in my life" [@vigyanray2026]. Salts of mercury are poisonous: they harm the gut, the nerves and the kidneys [@epamercuryhealth2026]. Students come, and out of a room at a college grows a school of chemists. London printed his paper [@ashworthray2019].
 
 ::: figure fig:nmt-ray {fig=f6-13-two-services width=1}
 The wall of paper, as Ray describes it on page 80 of his memoirs, and what he put up beside it.

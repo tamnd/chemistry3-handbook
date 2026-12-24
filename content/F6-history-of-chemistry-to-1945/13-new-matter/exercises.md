@@ -98,7 +98,7 @@ A thread before the pull and after it. Three rows: what you see, what the chains
 1. Draw the chains after the pull. Which way do they lie?
 2. The number of chains in the thread, the length of one chain and the formula of the piece: which of the three has the pull changed?
 3. The thread has become four times as long. By what factor has its cross-section changed, if the volume stays the same?
-4. In a rubber band the chains go back into the tangle when you let go. In a pulled nylon thread they stay side by side. Which of the two forces from @sec:nmt-corridor makes the difference?
+4. In a rubber band the chains go back into the tangle when nothing pulls any more. In a pulled nylon thread they stay side by side. Which of the two forces from @sec:nmt-corridor makes the difference?
 :::
 
 ::: exercise exr:nmt-purify-it (In praise of a clean flask) {level=2 kind=context}
@@ -125,8 +125,8 @@ On the Monday after the first night there were ten mice, as an encyclopedia page
 ::: exercise exr:nmt-n-of-2n (Two more mice) {level=3 kind=derivation}
 You give the powder to $n$ of $2n$ mice. There are $W(n)$ ways to pick them, and $W(1) = 2$.
 
-1. Show that $W(n) = \dfrac{(2n)!}{n!\,n!}$. The sign $n!$ is the product of all whole numbers from 1 to $n$.
-2. Show that $\dfrac{W(n+1)}{W(n)} = \dfrac{2(2n+1)}{n+1}$.
+1. Show that $W(n) = (2n)!/(n!\,n!)$. The sign $n!$ is the product of all whole numbers from 1 to $n$.
+2. Show that $W(n+1)/W(n) = 2(2n+1)/(n+1)$.
 3. Compute $W(1)$ to $W(6)$ with this rule, each from the one before.
 4. What does the factor go to for large $n$? Say in words what two more mice are worth.
 5. How many mice do you need so that chance does it less than once in a million times?
@@ -135,7 +135,7 @@ You give the powder to $n$ of $2n$ mice. There are $W(n)$ ways to pick them, and
 ::: exercise exr:nmt-small-rule-mean (Why the small ones rule) {level=3 kind=derivation}
 A sample has the mass fraction $w$ of something small with the molar mass $m$. The rest are chains with the molar mass $M$. The pipe gives the mean $\bar M$, which is the whole mass divided by the number of all moles.
 
-1. Show that $\dfrac{1}{\bar M} = \dfrac{w}{m} + \dfrac{1-w}{M}$.
+1. Show that $1/\bar M = w/m + (1-w)/M$.
 2. Put in $w = 0.01$, $m = 100$ g/mol and $M = 100{,}000$ g/mol, and compare with @ex:nmt-one-percent.
 3. Which $w$ cuts the mean to one half of $M$? Derive a formula and compute it for the same $m$ and $M$.
 4. Now let $M$ grow without end, with $w = 0.01$. Which value can $\bar M$ never pass? What does this say about the search for a giant molecule with this instrument?
@@ -154,7 +154,7 @@ The pressure of two rubber solutions at 25 °C over twenty days.
 | Glass B, Pa | 25 | 20 | 15 | 10 |
 
 1. What happens in A, and what in B? Think of the number of particles.
-2. For A: how many times has a chain been cut in the mean after 20 days? How many of its 1470 pieces have a cut beside them?
+2. For A: how many times has a chain been cut in the mean after 20 days? How many of the joins between its 1470 pieces are cut?
 3. For B: how many of the old chains hang together in the mean after 20 days?
 4. A critic in 1925 has only glass A. Which story will he tell about it? And which measurement would you ask for, to answer him?
 5. In a third glass both happen at the same time, and the pressure stays at 25 Pa. What do you learn?

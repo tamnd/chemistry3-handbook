@@ -36,7 +36,7 @@ The seventy ways, sorted by the number of tough mice that got the powder. Your t
 
 **The seventy ways** are $1 + 16 + 36 + 16 + 1$. For the middle one you had $6 \times 6 = 36$. For the one beside it, $4 \times 4 = 16$.
 
-**Twenty deals.** You may expect 0.3 times no red card, 4.6 times one, 10.3 times two, 4.6 times three and 0.3 times four. Nobody can deal 0.3 times. It means that about one table in four sees a perfect result in twenty deals. Compute it: the chance of *no* perfect result in twenty deals is $(69/70)^{20} = 0.75$. If it was yours, you know now how the seventy-first laboratory feels.
+**Twenty deals.** You may expect 0.3 times no red card, 4.6 times one, 10.3 times two, 4.6 times three and 0.3 times four. Nobody can deal 0.3 times. It means that about one table in four sees a perfect result in twenty deals. Compute it: the chance of *no* perfect result in twenty deals is $(69/70)^{20} = 0.75$. If it was yours, you know now how the lucky one of the seventy laboratories feels.
 
 **Your line for cheering.** If you wrote 4, chance fools you once in 70 times. If you wrote "3 or 4", it fools you 17 times in 70, that is nearly one time in four. The line must be drawn *before* you turn the cards. Whoever draws it afterwards always cheers.
 

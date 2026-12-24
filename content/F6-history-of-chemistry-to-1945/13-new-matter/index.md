@@ -6,11 +6,11 @@ title: New Matter
 One desk, one lump of rubber, two opinions. The two sheets are drawn by us. The words on them stand in the sources of this chapter.
 :::
 
-Take a rubber band and pull it. It gets several times as long, and when you let go, it jumps back. What is in there that can do this?
+A rubber band gets several times as long when somebody pulls it, and it jumps back when it is let go. What is in there that can do this?
 
 It is 1920, and we are in Zurich. Hermann Staudinger is 39 years old and professor at the Federal Institute of Technology. He is a chemist of the good school. He has found new kinds of small molecules and new reactions, and his colleagues respect him. This year he prints a paper about rubber, starch and other things that stick to the flask. In them, he says, thousands of atoms hang together by *ordinary* bonds, the same bonds as in sugar. One molecule, and as long as you please.
 
-His colleagues do not like it. Why does a man with such clean hands go to such dirty stuff? Later he told in his memoirs what they called it: grease chemistry [@percec2020, page 2856]. And one of the best of them gave him this advice, as a paper of our day quotes it:
+His colleagues do not like it. Why does a man with such clean hands go to such dirty stuff? Later he told in his memoirs what they called it: grease chemistry [@percec2020, page 2856]. And one of the best of them gave him this advice, in 1926, as a paper of our day tells it:
 
 > Dear colleague, abandon your ideas of large molecules; organic molecules with molecular weight exceeding 5,000 do not exist. Purify your products such as rubber, they will crystallize and turn out to be low molecular weight compounds.
 >
