@@ -2,7 +2,7 @@
 # 4.95 g to 5.05 g, and this is 2.593 g to 2.646 g of gas. The still picture is figs/S15/s15-12-cut-the-tail.py, for ten digits, three and two.
 inputs:
   - key: d
-    label: {en: "Digits that you write", vi: "Số chữ số em viết"}
+    label: {en: "Digits that you write", vi: "Số chữ số bạn viết"}
     unit: ""
     min: 1
     max: 10
@@ -29,7 +29,7 @@ say:
     vi: "Thanh xanh chứa trọn thanh cam và không dài hơn nhiều. Đây là các chữ số trung thực."
   waste:
     en: "This is right, but it gives away what the scale has told you."
-    vi: "Viết thế này vẫn đúng, nhưng bỏ phí điều cái cân đã cho em biết."
+    vi: "Viết thế này vẫn đúng, nhưng bỏ phí điều cái cân đã cho bạn biết."
 # By hand: two digits give 2.6, and half of the last place is 0.05: 2.55 to 2.65. One digit gives 3: 2.5 to 3.5. Three digits give 2.62: 2.615 to 2.625.
 checks:
   - in: {d: 10}

@@ -1,0 +1,3 @@
+"bicyclo[2.2.0]hexane": "bicyclo[2{.}2{.}0]hexane"
+"bicyclo[2.1.1]hexane": "bicyclo[2{.}1{.}1]hexane"
+"Two skeletal formulas without numbers. Left, bicyclo[2.2.0]hexane: two squares that share one side. Right, bicyclo[2.1.1]hexane: a square whose opposite corners are joined by a bridge of two carbon atoms.": "Hai công thức khung phân tử không có số. Bên trái, bicyclo[2.2.0]hexane: hai hình vuông có chung một cạnh. Bên phải, bicyclo[2.1.1]hexane: một hình vuông có hai đỉnh đối diện được nối bằng một cây cầu gồm hai nguyên tử carbon."

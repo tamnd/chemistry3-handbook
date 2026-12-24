@@ -24,7 +24,7 @@ inputs:
     start: 10
 readout:
   - key: all
-    label: {en: "Doubt of the grams of gas", vi: "Độ không chắc chắn của số gam khí"}
+    label: {en: "Doubt of the grams of gas", vi: "Chỗ chưa chắc của số gam khí"}
     unit: "%"
     digits: 3
   - key: scale
@@ -38,7 +38,7 @@ readout:
 say:
   scale:
     en: "The scale has the longest bar. A finer scale helps most."
-    vi: "Cái cân có thanh dài nhất. Cân chính xác hơn sẽ giúp nhiều nhất."
+    vi: "Cái cân có thanh dài nhất. Cân có độ chia nhỏ hơn sẽ giúp nhiều nhất."
   molar:
     en: "Now the molar masses have the longest bar. Their next digit helps most."
     vi: "Bây giờ khối lượng mol có thanh dài nhất. Thêm một chữ số ở đó sẽ giúp nhiều nhất."
