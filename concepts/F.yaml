@@ -1578,18 +1578,18 @@
     vi: đương lượng
   forms:
     en: [equivalent weights]
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/03-dalton-or-the-balance
   prerequisites: []
 - id: rule-of-simplicity
   term:
     en: rule of greatest simplicity
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/02-one-to-one
   prerequisites: [chemical-formula]
 - id: law-of-dulong-and-petit
   term:
     en: law of Dulong and Petit
     vi: định luật Dulong-Petit
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/05-warm-metal-weighs-atoms
   prerequisites: [relative-atomic-mass]
 - id: vapour-density-method
   term:

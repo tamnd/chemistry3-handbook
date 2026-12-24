@@ -1,0 +1,51 @@
+# F6, chapter 6. The fifteen compounds of the table of 1803, as sums of simple weights, while the weight of oxygen changes.
+# The simple weights are those of the table (H 1, azote 4.2, carbone 4.3, P 7.2, S 14.4). The still picture is figs/F6/f6-06-rebuild-the-table.py.
+inputs:
+  - key: oxygen
+    label: {en: "Weight of an atom of oxygen, hydrogen = 1", vi: "Khối lượng một nguyên tử oxygen, hydrogen = 1"}
+    min: 5
+    max: 8
+    step: 0.1
+    start: 5.5
+readout:
+  - key: water
+    label: {en: "Water, HO", vi: "Nước, HO"}
+    unit: ""
+    digits: 1
+  - key: acid
+    label: {en: "Carbonic acid, CO2", vi: "Khí carbonic, CO2"}
+    unit: ""
+    digits: 1
+say:
+  low:
+    en: "Oxygen is lighter than in the table of 1803. Nine of the fifteen sums are now too small, and six have not moved."
+    vi: "Oxygen nhẹ hơn trong bảng năm 1803. Chín trong mười lăm tổng giờ quá nhỏ, còn sáu tổng không đổi."
+  old:
+    en: "This is the table of 1803, with oxygen 5.5. All dots stand on their rings."
+    vi: "Đây là bảng năm 1803, với oxygen là 5,5. Mọi chấm đều nằm trên vòng tròn của mình."
+  between:
+    en: "One oxygen in the formula, one step. Two oxygens, two steps. No oxygen, no step."
+    vi: "Công thức có một oxygen thì đi một bước. Có hai thì đi hai bước. Không có thì đứng yên."
+  new:
+    en: "Oxygen 7 is the number of 1808. One better analysis of water has changed nine lines of the table."
+    vi: "Oxygen 7 là con số của năm 1808. Một phép phân tích nước tốt hơn đã đổi chín dòng của bảng."
+  high:
+    en: "Better analyses still push the number up a little. But no analysis pushes it to 16."
+    vi: "Phép phân tích tốt hơn nữa còn đẩy con số lên chút ít. Nhưng không phép phân tích nào đẩy nó tới 16."
+  today:
+    en: "With HO as the formula, the best analysis gives 7.94, nearly this 8. For 16 you must change the formula."
+    vi: "Với công thức HO, phép phân tích tốt nhất cho 7,94, gần bằng số 8 này. Muốn có 16 bạn phải đổi công thức."
+# Added by a short Python script from the simple weights, and the first and the third line also by hand.
+checks:
+  - in: {oxygen: 5}
+    out: {water: 6.0, acid: 14.3, say: low}
+  - in: {oxygen: 5.5}
+    out: {water: 6.5, acid: 15.3, say: old}
+  - in: {oxygen: 6.2}
+    out: {water: 7.2, acid: 16.7, say: between}
+  - in: {oxygen: 7}
+    out: {water: 8.0, acid: 18.3, say: new}
+  - in: {oxygen: 7.6}
+    out: {water: 8.6, acid: 19.5, say: high}
+  - in: {oxygen: 8}
+    out: {water: 9.0, acid: 20.3, say: today}
