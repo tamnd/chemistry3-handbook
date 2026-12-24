@@ -1,0 +1,11 @@
+key: wikipediaeggcell2026
+type: web
+title: "Egg cell"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Egg_cell
+accessed: 2026-12-24
+open: true
+note: "A human ovum is about 120 micrometres wide."
+uses:
+  B1/01: "The width of an egg cell."

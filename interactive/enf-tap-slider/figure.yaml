@@ -1,0 +1,50 @@
+# T1, chapter 8. A tap with two handles. The still picture is figs/T1/t1-08-tap-slider.py.
+inputs:
+  - key: hot
+    label: {en: "Hot water, 60 °C", vi: "Nước nóng, 60 °C"}
+    unit: "kg/min"
+    min: 0
+    max: 8
+    step: 0.5
+    start: 3
+  - key: cold
+    label: {en: "Cold water, 10 °C", vi: "Nước lạnh, 10 °C"}
+    unit: "kg/min"
+    min: 1
+    max: 8
+    step: 0.5
+    start: 5
+readout:
+  - key: flow
+    label: {en: "What comes out", vi: "Nước chảy ra"}
+    unit: "kg/min"
+    digits: 1
+  - key: share
+    label: {en: "Share of the hot water, percent", vi: "Phần nước nóng, phần trăm"}
+    digits: 1
+  - key: temp
+    label: {en: "Its temperature", vi: "Nhiệt độ của nước chảy ra"}
+    unit: "°C"
+    digits: 1
+say:
+  cool:
+    en: "The cold water has more to say. The point lies nearer to the cold end."
+    vi: "Nước lạnh góp phần lớn hơn. Điểm nằm gần đầu lạnh hơn."
+  good:
+    en: "Between 34 and 41 °C, like most showers. With twice as much of both, the temperature would be the same."
+    vi: "Từ 34 đến 41 °C, như phần lớn vòi hoa sen. Nếu cả hai dòng tăng gấp đôi, nhiệt độ vẫn vậy."
+  hot:
+    en: "Above 41 °C. In a real shower this is too hot for the skin, and water near 50 °C and more scalds."
+    vi: "Trên 41 °C. Ở vòi hoa sen thật, nước này quá nóng cho da, và nước từ gần 50 °C trở lên gây bỏng."
+# By hand: (3 x 60 + 5 x 10)/8 = 230/8 = 28.75; (5 x 60 + 5 x 10)/10 = 35; (8 x 60 + 1 x 10)/9 = 490/9 = 54.4444.
+checks:
+  - in: {hot: 3, cold: 5}
+    out: {flow: 8, share: 37.5, temp: 28.75, say: cool}
+  - in: {hot: 5, cold: 5}
+    out: {flow: 10, share: 50, temp: 35, say: good}
+  - in: {hot: 0, cold: 1}
+    out: {flow: 1, share: 0, temp: 10, say: cool}
+  - in: {hot: 8, cold: 1}
+    out: {flow: 9, share: 88.8888888889, temp: 54.4444444444, say: hot}
+  - in: {hot: 8, cold: 8}
+    out: {flow: 16, share: 50, temp: 35, say: good}

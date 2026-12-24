@@ -1,4 +1,7 @@
 6e664221dd6b14b1d6c47bbee34ebc04ca33cb9ef56b3ae5edfee99151fbff90  fetch.py
 0f3de3dc5722e4bf89d71331372b1f3445eed3a35090722da3921ebe59d619ff  extract/01-fire-clay-and-metal.csv
 4fb92d2b54fb39a0a376cb3e10b8cbfd9603215d2b95170725fa3c13b8a86cd1  extract/02-alchemies.csv
+3f33212776eb6efec28facb06496b608c42d734226953f8b4a4786f560119211  extract/03-the-sceptic.csv
 473d9f9faf40b7cc02b02261b6efdc6bf22d6896f286a524a74f5d27c9027a76  extract/05-three-people-one-gas.csv
+950b7f7565accdc48b4f04bf9bc073d734c21ef689ff7a4f8a49dabeaea3bb1b  extract/09-the-table.csv
+93ed481902562d158b658e18e4960d962ae63b49bc9198e3719dc80ee14bf823  extract/10-colour-and-money.csv

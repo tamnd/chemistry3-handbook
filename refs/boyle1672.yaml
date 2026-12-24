@@ -1,0 +1,12 @@
+key: boyle1672
+type: web
+authors: [Robert Boyle]
+title: "Tracts Containing New Experiments, Touching the Relation Between Flame and Air (extracts)"
+publisher: "Classic Chemistry, Le Moyne College"
+year: 1672
+url: https://web.lemoyne.edu/giunta/boyle.html
+accessed: 2026-12-24
+open: true
+note: "An extract from the book of 1672, typed for the web after the Source Book in Chemistry of Leicester and Klickstein, 1952. It has no page numbers of the first edition. We did not see a picture of the printed pages."
+uses:
+  F6/03: "The flame that went out in the emptied glass, the little flashes, and the words on those who managed the pump."

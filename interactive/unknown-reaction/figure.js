@@ -42,7 +42,7 @@ chbFigure("unknown-reaction", (function () {
       var f, i, cols = { a: "#1D4ED8", b: "#B45309", h: "#86198F", n: "#0F6868", o: "#BE123C" };
       function say(x, y, s, hex, anchor) { out.push(text("lab", x, y, s, anchor || "start", hex ? " " + ink("fill", hex) : "")); }
       function ring(x, y) { return '<circle r="3.6" stroke-width="1.4" ' + ink("stroke", cols.a) + ' fill-opacity="0" cx="' + x.toFixed(2) + '" cy="' + y.toFixed(2) + '"/>'; }
-      say(16, 18, (vi ? "Câu hỏi " : "Question ") + v.step + (vi ? " trong 6 (phản ứng tưởng tượng)" : " of 6 (an invented reaction)"), cols.h);
+      say(16, 18, (vi ? "Câu hỏi " : "Question ") + v.step + (vi ? " trong 6 (phản ứng đặt ra)" : " of 6 (an invented reaction)"), cols.h);
       if (v.step === 1) {
         f = plane(out, [60, 44, 300, 184], [0, 0.5, 1], [0, 0.4, 0.8], "[A], mmol/L", vi ? "độ hấp thụ" : "absorbance", t, 1, function (x) { return t.num(x, 1); });
         out.push(f.curve(function (x) { return 0.8 * x; }, 0, 1, cols.a, 1.4));

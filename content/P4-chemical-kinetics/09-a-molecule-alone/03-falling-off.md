@@ -58,7 +58,7 @@ Now a chemist measures the gas and does not know that there are two sorts. The l
 
 Real molecules have all energies from the threshold up, so there are as many sorts as you like. The true curve is lower than the law in the middle, and it needs more steps on the pressure axis to come from one limit to the other. This is what "lower and wider" means.
 
-The tables describe this with one more number. $F_\mathrm{c}$ is the factor at the centre by which the constant is below the law. The group of @atkinson2004 [page 1469] uses
+The tables describe this with one more number. $F_\mathrm{c}$ is the factor at the centre by which the constant is below the law. The group of Atkinson [@atkinson2004, page 1469] uses
 $$ \frac{k}{k_\infty} = \frac{x}{1 + x}\,F, \qquad \log F = \frac{\log F_\mathrm{c}}{1 + (\log x/N)^2}, \qquad N = 0.75 - 1.27\log F_\mathrm{c}, $$ {#eq:alo-broad}
 with logarithms to the base of ten. For $\ce{N2O5}$ it takes $F_\mathrm{c} = 0.35$. The formula is a description that fits both theory and measurements. It is not a law, and the ends do not depend on it: far from the centre $F$ goes to one.
 
