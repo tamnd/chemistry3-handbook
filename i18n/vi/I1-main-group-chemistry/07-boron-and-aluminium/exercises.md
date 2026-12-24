@@ -55,7 +55,7 @@ Trong base mạnh, nhôm thành $\ce{Al(OH)4-}$. Các bảng cho $\Delta_\mathrm
 :::
 
 ::: exercise exr:bor-foil-and-tomato {level=2 kind=context}
-Một cái khay thép đựng xốt cà chua để qua đêm dưới một tờ giấy nhôm. Đến sáng, trên giấy nhôm có những lỗ nhỏ, đúng ở những chỗ nó chạm vào xốt (@fig:bor-problem-foil). (a) Xốt thì chua và mặn, còn giấy nhôm chạm vào vành khay. Kim loại nào cho electron, và electron đi lối nào? (b) Một lỗ 1 cm² trên tờ giấy nhôm dày 0,015 mm ứng với 4,05 mg nhôm. Bao nhiêu coulomb đã đi qua, và dòng điện trung bình trong 12 giờ là bao nhiêu? (c) Chuyện ấy có xảy ra trong khay thuỷ tinh đậy bằng giấy nhôm không? (d) Lần sau bạn làm thế nào?
+Một cái khay thép đựng xốt cà chua để qua đêm dưới một tờ giấy nhôm. Đến sáng, trên giấy nhôm có những lỗ nhỏ, đúng ở những chỗ nó chạm vào xốt (@fig:bor-problem-foil). (a) Xốt thì chua và mặn, còn giấy nhôm chạm vào vành khay. Kim loại nào cho electron, và electron đi lối nào? (b) Một lỗ 1 cm² trên tờ giấy nhôm dày 0,015 mm ứng với 4,05 mg nhôm. Bao nhiêu culông đã đi qua, và dòng điện trung bình trong 12 giờ là bao nhiêu? (c) Chuyện ấy có xảy ra trong khay thuỷ tinh đậy bằng giấy nhôm không? (d) Lần sau bạn làm thế nào?
 :::
 
 ::: figure fig:bor-problem-foil {fig=i1-07-problem-foil-and-tomato width=0.9}
