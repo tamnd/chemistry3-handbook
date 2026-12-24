@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.46pt" height="183.42pt" viewBox="0 0 325.46 183.42">
 <!-- figure o1-03-error-weak-bond-strong-acid from figs/O1/o1-03-error-weak-bond-strong-acid.py, function weak; fig:whe-weak-bond -->
-<metadata id="m3-figure">{"name": "o1-03-error-weak-bond-strong-acid", "source": "figs/O1/o1-03-error-weak-bond-strong-acid.py", "function": "weak", "labels": ["fig:whe-weak-bond"], "sha256": "87ec7f727962d345b39db6ce9adcc482193119f32ab329975f62ddb75d45d3a8", "kind": "graph", "sidecar": "32e694850ebf80d7b7f6c852fa336e421812f5cf9f5136460343c3b5971115f8", "alt": "Bars for the energy that tears off one hydrogen atom. Above: methane 439, ethene 463, ethyne 558 kJ/mol, and beside them the pKa falls: 56, 44, 25. The strongest bond has the strongest acid. Below: HF 571 with pKa 3.16, and HI 298 with a pKa below 0. Here the weak bond has the strong acid."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-error-weak-bond-strong-acid", "source": "figs/O1/o1-03-error-weak-bond-strong-acid.py", "function": "weak", "labels": ["fig:whe-weak-bond"], "sha256": "87ec7f727962d345b39db6ce9adcc482193119f32ab329975f62ddb75d45d3a8", "kind": "graph", "sidecar": "6f7693640c2dde1442399f1a07c69af8a0484e2cbad9e351ff598bf35ecf8930", "alt": "Bars for the energy that tears off one hydrogen atom. Above: methane 439, ethene 463, ethyne 558 kJ/mol, and beside them the pKa falls: 56, 44, 25. The strongest bond has the strongest acid. Below: HF 571 with pKa 3.16, and HI 298 with a pKa below 0. Here the weak bond has the strong acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,20 @@
+id: keto-alcohol-with-a-coat
+name: 4-(hydroxymethyl)cyclohexan-1-one with its ketone as a ring acetal
+formula: C9H16O3
+charge: 0
+smiles: "O1CCOC12CCC(CC2)CO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.545, -0.126]
+    - [2.214, 0.618]
+    - [1.714, 1.484]
+    - [0.736, 1.276]
+    - [0.631, 0.281]
+    - [-0.235, 0.781]
+    - [-1.101, 0.281]
+    - [-1.101, -0.719]
+    - [-0.235, -1.219]
+    - [0.631, -0.719]
+    - [-1.967, -1.219]
+    - [-2.833, -0.719]

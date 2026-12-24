@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o1-08-ladder-of-leavers from figs/O1/o1-08-ladder-of-leavers.py, function leavers; fig:sub-leavers -->
-<metadata id="m3-figure">{"name": "o1-08-ladder-of-leavers", "source": "figs/O1/o1-08-ladder-of-leavers.py", "function": "leavers", "labels": ["fig:sub-leavers"], "sha256": "a928be384710ccfb468739ee0b9c4278e670d55e39b0318c42b476bba251ae7e", "kind": "graph", "alt": "A scale of the pKa of the acid from minus 10 to 60. Iodide at minus 9, chloride at minus 7 and water at 0 stand in a dark zone: they leave in many reactions. Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 56 have an empty zone: not by themselves."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-ladder-of-leavers", "source": "figs/O1/o1-08-ladder-of-leavers.py", "function": "leavers", "labels": ["fig:sub-leavers"], "sha256": "3965db064c9a512cd1fe65fce9d148d0c8fa3360374ff16cb3c290852cec3f5d", "kind": "graph", "alt": "A scale of the pKa of the acid from minus 10 to 60. Iodide at minus 9, chloride at minus 7 and water at 0 stand in a dark zone: they leave in many reactions. Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 56 have an empty zone: not by themselves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

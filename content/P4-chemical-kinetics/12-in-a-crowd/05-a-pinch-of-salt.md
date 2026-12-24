@@ -23,12 +23,12 @@ How much salt is there? The measure is the *ionic strength* $I$ (@def:act-ionic-
 There is a short way to the number, and it goes over the pass. By @law:pas-eyring the rate follows the number of pairs at the pass, and these are in balance with the partners. A balance in a salt solution counts with activities and not with concentrations. For A, for B and for the pair at the pass the activity coefficients are $\gamma_\mathrm{A}$, $\gamma_\mathrm{B}$ and $\gamma_\ddagger$. So
 $$ k = k_0\,\frac{\gamma_\mathrm{A}\gamma_\mathrm{B}}{\gamma_\ddagger}, $$ {#eq:cro-gammas}
 where $k_0$ is the constant without salt. What is the charge of the pair at the pass? Both partners are in it, so it is $z_\mathrm{A} + z_\mathrm{B}$. We do not have to know anything else about the pass. Now use the law of Debye and Hückel in the form with a divisor, $\lg\gamma = -0.509\,z^2 s$ with $s = \sqrt I/(1 + \sqrt I)$, three times:
-$$ \lg\frac{k}{k_0} = -0.509\,s\left[z_\mathrm{A}^2 + z_\mathrm{B}^2 - (z_\mathrm{A} + z_\mathrm{B})^2\right] = +0.509\,s \cdot 2z_\mathrm{A}z_\mathrm{B}. $$
+$$ \lg\frac{k}{k_0} = -\qty{0.509}{}\,s\left[z_\mathrm{A}^2 + z_\mathrm{B}^2 - (z_\mathrm{A} + z_\mathrm{B})^2\right] = +\qty{0.509}{}\,s \cdot 2z_\mathrm{A}z_\mathrm{B}. $$
 The squares are gone, and the product of the charges is left.
 
 ::: law law:cro-salt (The kinetic salt effect) {lean="none: a law of nature for thin solutions"}
 In water at 25 °C the rate constant of a step between two ions changes with the ionic strength $I$ in mol/L as
-$$ \lg k = \lg k_0 + 1.02\,z_\mathrm{A}z_\mathrm{B}\,\frac{\sqrt I}{1 + \sqrt I}, $$ {#eq:cro-salt}
+$$ \lg k = \lg k_0 + \qty{1.02}{}\,z_\mathrm{A}z_\mathrm{B}\,\frac{\sqrt I}{1 + \sqrt I}, $$ {#eq:cro-salt}
 up to about 0.1 mol/L. This is the **kinetic salt effect**. Below 0.001 mol/L the divisor is close to 1, and $\sqrt I$ by itself is enough.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-03-base-chooser from figs/O1/o1-03-base-chooser.py, function chooser; fig:whe-base-chooser -->
-<metadata id="m3-figure">{"name": "o1-03-base-chooser", "source": "figs/O1/o1-03-base-chooser.py", "function": "chooser", "labels": ["fig:whe-base-chooser"], "sha256": "95bfb3e9f2295067ae3cabaeea4c4b65d81ef53a189223255371a1d98d1edd1f", "kind": "graph", "sidecar": "8b86f03581c9b7ef0d1cb7b88c360e791c9a60de3762092810da944f44eacecc", "alt": "Six bars for the values of the acids of six bases: ethanoate 4.76, ammonia 9.25, hydroxide 14.00, ethoxide 15.9, amide 35, methanide about 56. A line stands at 25, the value of ethyne. The first four bars end below it, with constants of ten to the power of -20, -16, -11 and -9. The last two pass it, with 10 and 31."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-base-chooser", "source": "figs/O1/o1-03-base-chooser.py", "function": "chooser", "labels": ["fig:whe-base-chooser"], "sha256": "95bfb3e9f2295067ae3cabaeea4c4b65d81ef53a189223255371a1d98d1edd1f", "kind": "graph", "sidecar": "a134bda90f0f555f8bd6cb264805e2302c6db54e2fe9e6da4cdc5b382acf4f5f", "alt": "Six bars for the values of the acids of six bases: ethanoate 4.76, ammonia 9.25, hydroxide 14.00, ethoxide 15.9, amide 35, methanide about 56. A line stands at 25, the value of ethyne. The first four bars end below it, with constants of ten to the power of -20, -16, -11 and -9. The last two pass it, with 10 and 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

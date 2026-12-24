@@ -1,0 +1,15 @@
+key: burgi1973
+type: article
+title: "Geometrical reaction coordinates. II. Nucleophilic addition to a carbonyl group"
+authors: [Hans-Beat Bürgi, Jack D. Dunitz, Eli Shefter]
+journal: Journal of the American Chemical Society
+volume: "95"
+number: "15"
+pages: 5065-5067
+year: 1973
+doi: 10.1021/ja00796a058
+accessed: 2026-12-24
+open: false
+note: "Only the title and the record of the paper were read. The numbers come from a general article."
+uses:
+  O2/01: "Named as the paper that read a path from distances in crystals."

@@ -1,0 +1,52 @@
+title: Ngọn đồi năng lượng
+budget: 46   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
+concepts: [energy-profile, carbocation, carbanion, hyperconjugation, hammond-postulate]
+figures:
+  - o1-07-opening-glow-sticks
+  - o1-07-three-views-hill
+  - o1-07-progress-is-not-time
+  - o1-07-profile-with-names
+  - o1-07-there-and-back
+  - o1-07-far-and-fast
+  - o1-07-check-read-three-numbers
+  - o1-07-factor-ten-rule
+  - o1-07-ladder-of-half-lives
+  - o1-07-who-has-enough
+  - o1-07-higher-gains-more
+  - o1-07-two-sticks
+  - o1-07-ratio-from-two-hills
+  - o1-07-check-ratio
+  - o1-07-pass-and-valley
+  - o1-07-pass-drawn-with-dots
+  - o1-07-two-steps
+  - o1-07-a-cation-in-a-crystal
+  - o1-07-can-you-bottle-it
+  - o1-07-slow-step-counts
+  - o1-07-landscape-two-valleys
+  - o1-07-check-pass-or-valley
+  - o1-07-cation-is-flat
+  - o1-07-cation-ladder
+  - o1-07-neighbour-bond-helps
+  - o1-07-spread-by-resonance
+  - o1-07-radical-and-anion-ladders
+  - o1-07-check-lowest-valley
+  - o1-07-early-and-late
+  - o1-07-guess-from-the-intermediate
+  - o1-07-where-the-guess-is-weak
+  - o1-07-check-early-or-late
+  - o1-07-error-hill-is-the-reaction-heat
+  - o1-07-error-intermediate
+  - o1-07-bean-box
+  - o1-07-lab-1935-line
+  - o1-07-summary-five-questions
+  - o1-07-problem-match-profiles
+  - o1-07-problem-ratio-changes
+  - o1-07-problem-judge-profile
+  - o1-07-answer-judge-profile
+sims: []
+data: [O1/hughes-1935]
+sources: [hughes1935, bateman1940, dostrovsky1946, hammond1955, marcus1968, kresge1974, kato2004, li2017, popova2018, popova2018c, blanksby2003, depuy1989, linstrom2026, libretextsacetylide2026, wikipediacarbanion2026, reich2024, weijers2003, masson1976, natzle1985, poisoncontrolglow2026]
+source: content/O1-organic-chemistry-i/07-the-energy-hill/chapter.yaml
+source_hash: df82afd1
+translator: agent:vi-2026-12
+reviewed_by: ""

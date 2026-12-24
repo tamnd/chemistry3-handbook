@@ -62,7 +62,7 @@ Each wash takes the solution out of the film. It also dissolves a little of the 
 A chemist washes silver chloride with 200 mL of pure water. How much of the solid can this water dissolve, at most?
 
 The solubility is $\sqrt{1.8 \times 10^{-10}} = 1.34 \times 10^{-5}$ mol/L. With $M(\ce{AgCl}) = 143.32$ g/mol this is 1.92 mg/L, and in 200 mL
-$$ 0.200 \times \qty{1.92}{mg} = \qty{0.38}{mg}. $$
+$$ \qty{0.200}{} \times \qty{1.92}{mg} = \qty{0.38}{mg}. $$
 *Look back.* For 500 mg of solid this is less than a part in a thousand. For 50 mg it is nearly one percent, and the balance would see it easily.
 :::
 
