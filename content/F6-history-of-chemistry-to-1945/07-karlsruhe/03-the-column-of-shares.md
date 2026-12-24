@@ -27,7 +27,7 @@ Given: the shares of oxygen are 32 in the free gas, 16 in water, 16 in carbonic 
 So here is the step from 8 to 16 at which all balances had failed. Not one of the numbers in the example is new. What is new is that somebody reads the column from top to bottom and not line by line.
 
 ::: law law:krl-smallest-share (The smallest share)
-The **atomic weight** of an element is the largest number of which its shares in *all* known molecules are whole multiples. *It holds* for elements that have several gases or vapours whose molecules stay whole. *It cannot show* that no smaller share exists.
+The *atomic weight* of an element is the largest number of which its shares in *all* known molecules are whole multiples. *It holds* for elements that have several gases or vapours whose molecules stay whole. *It cannot show* that no smaller share exists.
 :::
 
 Cannizzaro calls it the law of atoms. His own sentence is in S15, and it speaks of whole multiples of one and the same quantity. In the class it is often said in a shorter way: "take the smallest share". That is good enough most of the time, and it can go wrong.
