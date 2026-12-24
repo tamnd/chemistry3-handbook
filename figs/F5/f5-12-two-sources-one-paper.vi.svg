@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-12-two-sources-one-paper from figs/F5/f5-12-two.py, function sources; fig:dbs-two-sources -->
-<metadata id="m3-figure">{"name": "f5-12-two-sources-one-paper", "source": "figs/F5/f5-12-two.py", "function": "sources", "labels": ["fig:dbs-two-sources"], "sha256": "935d7389e789c286d5cb74567af7297835e9f6fe4492d8a0aa43235e54d8a97d", "kind": "drawing", "sidecar": "3d9762a57fdabee35c9e1dcb6675e33d5fa4d30651a7e75e2609514ecec04a0f", "alt": "Two cases. At the left one paper, with arrows to two databases: one witness. At the right two papers, each with an arrow to its own database: two witnesses."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-two-sources-one-paper", "source": "figs/F5/f5-12-two.py", "function": "sources", "labels": ["fig:dbs-two-sources"], "sha256": "9063b6c44c5181bc5cc6c036102dbdf55db429b485e0d0d5c5e4c8e95800b757", "kind": "drawing", "sidecar": "6e8e54a190617859d38f0ef90dc94c22ff7a5c2afd43ab0833679db85d589655", "alt": "Two cases. At the left one paper, with arrows to two databases: one witness. At the right two papers, each with an arrow to its own database: two witnesses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

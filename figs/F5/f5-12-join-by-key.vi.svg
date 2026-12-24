@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure f5-12-join-by-key from figs/F5/f5-12-two.py, function join; fig:dbs-join -->
-<metadata id="m3-figure">{"name": "f5-12-join-by-key", "source": "figs/F5/f5-12-two.py", "function": "join", "labels": ["fig:dbs-join"], "sha256": "935d7389e789c286d5cb74567af7297835e9f6fe4492d8a0aa43235e54d8a97d", "kind": "drawing", "sidecar": "3d9762a57fdabee35c9e1dcb6675e33d5fa4d30651a7e75e2609514ecec04a0f", "alt": "Two short lists joined in two ways. Each list has the samples W-02 and W-05, both from the bridge: chloride 33 and 27, temperature 11.9 and 10.8. Joined by the place, each line goes to both lines of the other list: four pairs, and two of them are false. Joined by the number, each line goes to one: two pairs."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-join-by-key", "source": "figs/F5/f5-12-two.py", "function": "join", "labels": ["fig:dbs-join"], "sha256": "9063b6c44c5181bc5cc6c036102dbdf55db429b485e0d0d5c5e4c8e95800b757", "kind": "drawing", "sidecar": "6e8e54a190617859d38f0ef90dc94c22ff7a5c2afd43ab0833679db85d589655", "alt": "Two short lists joined in two ways. Each list has the samples W-02 and W-05, both from the bridge: chloride 33 and 27, temperature 11.9 and 10.8. Joined by the place, each line goes to both lines of the other list: four pairs, and two of them are false. Joined by the number, each line goes to one: two pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
