@@ -48,12 +48,12 @@ The coefficient says how far the measured curve is from the line that you chose:
 At $x_\mathrm{B} = 0.4934$ and $T = \qty{308.32}{K}$ chloroform in acetone has the pressure $p_\mathrm{B} = \qty{111.6}{mmHg}$. Pure chloroform has $p_\mathrm{B}^* = \qty{293.1}{mmHg}$, and Henry's constant is $K_\mathrm{H} = \qty{148}{mmHg}$.
 
 *From Raoult's line:*
-$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{111.6}{293.1} = 0.381, $$
-$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = \frac{0.381}{0.4934} = 0.77. $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{\qty{111.6}{}}{\qty{293.1}{}} = \qty{0.381}{}, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = \frac{\qty{0.381}{}}{\qty{0.4934}{}} = \qty{0.77}{}. $$
 
 *From Henry's line,* with the index H for "counted from the line of Henry":
-$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = \frac{111.6}{148} = 0.754, $$
-$$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = \frac{0.754}{0.4934} = 1.53. $$
+$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = \frac{\qty{111.6}{}}{148} = \qty{0.754}{}, $$
+$$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = \frac{\qty{0.754}{}}{\qty{0.4934}{}} = \qty{1.53}{}. $$
 
 *Which one is right?* Both. The two standard states are apart by
 $$ RT\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \const{R}\,T\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \qty{1.75}{kJ/mol}, $$
@@ -116,7 +116,7 @@ $$ \ln a = \frac{V_\mathrm{m}\,(p - p^\circ)}{RT}. $$ {#eq:mix-solid-activity}
 
 ::: example ex:mix-ice-under-load (Water under a high pressure)
 Liquid water has the molar volume $V_\mathrm{m} = \qty{18.07}{cm^3/mol}$ at $T = \qty{298.15}{K}$. How large is its activity at 100 bar, that is $\Delta p = \qty{99}{bar}$ above the standard pressure?
-$$ \ln a = \frac{V_\mathrm{m}\,\Delta p}{\const{R}\,T} = 0.0722, \qquad a = e^{0.0722} = 1.07. $$
+$$ \ln a = \frac{V_\mathrm{m}\,\Delta p}{\const{R}\,T} = \qty{0.0722}{}, \qquad a = e^{\qty{0.0722}{}} = \qty{1.07}{}. $$
 
 *So* a hundred atmospheres move the activity of water by 7 %, and one atmosphere moves it by 0.07 %. The liquids of Zawidzki have about four times this molar volume. For them one atmosphere makes 0.3 %, and some hundred mmHg make less than 0.2 %. This is why we could forget the pressure over the liquids of Zawidzki, and why a solid in a beaker has the activity 1.
 :::

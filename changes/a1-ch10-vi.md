@@ -1,0 +1,3 @@
+- Added: A1 Chapter 10, "Colour and Concentration", in Vietnamese, with its 40 figures.
+- Changed: A1 Chapter 10, displayed equations write their decimals with `\qty`. The values are the same.
+- Changed: the Vietnamese words of the three moving figures of A1 Chapter 10 are the words of the chapter.
