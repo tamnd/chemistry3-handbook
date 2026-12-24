@@ -79,7 +79,7 @@ On 21 July 1860 Ashley Eden gives the commission seven reasons for his belief th
 ::: exercise exr:dye-cotton-1857 (On that day) {level=2 kind=context}
 It is February 1857. You dye and print cotton in Manchester. On your table lie a letter and two patterns of a new violet: a deep one on silk and a pale one on cotton. The sender is not yet nineteen, his works is not yet built, and the price is high. A rival in France, people say, is already trying the colour.
 
-1. Which three tests do you make in your own house before you answer? Say for each one what result would make you say no.
+1. Which three tests are made in your works of 1857 before you answer? Say for each one what result would make you say no.
 2. Which question do you ask about the *next* year, and not about the pattern?
 3. Write the answer in three sentences. One of them must begin with "If".
 4. What may *not* stand in your answer, although you know it from this chapter?

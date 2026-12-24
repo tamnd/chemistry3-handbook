@@ -14,16 +14,17 @@ You need about two and a half hours, and for most of it you only wait. You need 
 
 ::: safety
 - **Warm water:** water from the tap, never above 50 °C, because hotter water burns the skin. An adult measures it and pours it. This lab has no kettle, no pan and no stove.
-- **Eyes:** wear safety glasses while you pour, press and rinse, because tea and water splash.
-- **Small children:** no child under six is in the room, and no pet, because the box looks like a drink.
+- **Eyes:** wear safety glasses while you pour, press and rinse, because tea and water splash. If tea gets into an eye, rinse it with much water from the tap.
+- **Small children:** from the first step until all is put away, no child under six is in the room, and no pet, because the box looks like a drink.
+- **Thermometer:** never take an old one with a grey metal in the glass. One with a display can have a button battery in it. The lid of the battery stays closed, and afterwards it goes where no small child can reach it, because a swallowed button battery can do severe damage in two hours [@poisoncontrolbattery2026]. If somebody has swallowed one, call the emergency number at once.
 - **Who:** a reader under 14 does this with an adult beside.
 - **Cutting:** the adult cuts the squares before you start and puts the scissors away, because they are sharp. No long strip and no loose thread, and no cloth goes around a neck or over a face. If wool makes your skin itch, somebody else holds it.
 - **Nothing else goes in:** the old dyers added salts of metals. You do not, because some of them are poisonous. Add no cleaning product either.
-- **Not for food:** nobody drinks from a lab. Write "lab, do not drink" on the box and on the jug. They do not go back to the kitchen.
+- **Not for food:** nobody drinks from a lab. Write "lab, do not drink" on the box, the jug, the bowl, the spoon and the tray. None of them goes back to the kitchen.
 - **Stains:** tea stains, so take an old shirt and work on the tray. Wipe up water on the floor at once, because people slip on it.
 - **Afterwards:** wash your hands with soap at the end.
 - **Throw away:** the tea goes into the sink with water. The bags, the filters and the squares go into the waste bin.
-- **If something goes wrong:** cool a burn under running water of room temperature, and call the emergency number of your country if somebody is badly hurt or cannot breathe. If somebody has swallowed something, call the poison centre and ask what to do. Write both numbers here before you start. Emergency: ______ Poison centre: ______
+- **If something goes wrong:** cool a burn under cool running water for 20 minutes [@nhsburns2026], and call the emergency number of your country if somebody is badly hurt or cannot breathe. If somebody has swallowed something, call the poison centre and ask what to do. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
 1. Lay one square of wool, one of cotton and one filter aside. They stay dry and white, and you will need them for the comparison.
