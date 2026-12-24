@@ -1,0 +1,46 @@
+# O2, chapter 12. A model on paper: ammonia and a haloalkane, all four steps equally fast. The reader chooses how many molecules of ammonia there are for
+# each haloalkane, and the bars show in which product the chains end. The still picture, figs/O2/o2-12-mixture-of-four.py, has the shares of the nitrogen.
+inputs:
+  - key: x
+    label: {en: "Molecules of ammonia for each haloalkane", vi: "Số phân tử ammonia cho mỗi haloalkane"}
+    min: 1
+    max: 50
+    step: 1
+    start: 1
+readout:
+  - key: one
+    label: {en: "Chains in the first product", vi: "Số mạch nằm trong sản phẩm thứ nhất"}
+    unit: "%"
+    digits: 1
+  - key: more
+    label: {en: "Chains in the other three", vi: "Số mạch nằm trong ba sản phẩm còn lại"}
+    unit: "%"
+    digits: 1
+  - key: left
+    label: {en: "Ammonia left over", vi: "Ammonia còn thừa"}
+    unit: "%"
+    digits: 1
+say:
+  equal:
+    en: "One for each. The chains fall on the nitrogen atoms like rain, and nearly two thirds of them end in the wrong product."
+    vi: "Mỗi bên một phân tử. Các mạch rơi xuống những nguyên tử nitrogen như mưa, và gần hai phần ba rơi vào sản phẩm không mong muốn."
+  some:
+    en: "More ammonia helps. But the second product goes away slowly, and more and more ammonia is left over."
+    vi: "Nhiều ammonia hơn thì tốt hơn. Nhưng sản phẩm thứ hai giảm chậm, còn ammonia thừa thì ngày càng nhiều."
+  crowd:
+    en: "In such a crowd a haloalkane meets nearly only ammonia. The price is that nearly all of the ammonia is waste."
+    vi: "Giữa đám đông như vậy, haloalkane hầu như chỉ gặp ammonia. Cái giá phải trả là gần như toàn bộ ammonia bị bỏ phí."
+# Computed in Python: the shares are those of random drops on stones, and a stone with four drops takes no fifth.
+checks:
+  - in: {x: 1}
+    out: {one: 36.7875836239, more: 63.2124163761, left: 36.6252036204, say: equal}
+  - in: {x: 2}
+    out: {one: 60.6644459963, more: 39.3355540037, left: 60.6416838102, say: some}
+  - in: {x: 5}
+    out: {one: 81.8738401374, more: 18.1261598626, left: 81.8728841001, say: some}
+  - in: {x: 10}
+    out: {one: 90.4838053001, more: 9.51619469993, left: 90.4837347484, say: crowd}
+  - in: {x: 20}
+    out: {one: 95.1229470026, more: 4.87705299744, left: 95.1229422105, say: crowd}
+  - in: {x: 50}
+    out: {one: 98.0198674571, more: 1.98013254294, left: 98.0198673281, say: crowd}

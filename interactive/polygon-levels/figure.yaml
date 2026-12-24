@@ -1,0 +1,82 @@
+# O2, chapter 9. A ring with 3 to 8 atoms: the circle gives its levels, and the reader puts in the electrons. Beside it stands the energy of the cloud in
+# units of beta, and that of the same electrons in double bonds that never met (an odd ring has one p orbital more, at the centre). The still picture is
+# figs/O2/o2-09-polygon-levels.py.
+inputs:
+  - key: n
+    label: {en: "Atoms of the ring", vi: "Số nguyên tử của vòng"}
+    min: 3
+    max: 8
+    step: 1
+    start: 6
+  - key: e
+    label: {en: "Electrons", vi: "Số electron"}
+    min: 0
+    max: 16
+    step: 1
+    start: 6
+readout:
+  - key: ring
+    label: {en: "Energy of the ring, in units of β", vi: "Năng lượng của vòng, tính theo β"}
+    digits: 2
+  - key: pairs
+    label: {en: "The same electrons in separate double bonds", vi: "Cùng số electron ấy trong các liên kết đôi riêng rẽ"}
+    digits: 0
+say:
+  none:
+    en: "The ring is empty. Put in the first electron."
+    vi: "Vòng còn trống. Hãy cho electron đầu tiên vào."
+  one:
+    en: "One electron stands without a partner. Add one or take one away."
+    vi: "Còn một electron chưa ghép đôi. Hãy thêm vào hoặc bớt đi một electron."
+  pair:
+    en: "Two levels are half full. A ring like this is ready to react, and it changes its shape when it can."
+    vi: "Có hai mức mới đầy một nửa. Vòng như thế này sẵn sàng phản ứng, và nó đổi hình dạng khi có thể."
+  closed:
+    en: "All levels below the centre are full and none is half full. This is the good case, a number of the form 4<var>n</var> + 2."
+    vi: "Mọi mức nằm dưới tâm đều đầy và không mức nào đầy một nửa. Đây là trường hợp tốt, một số có dạng 4<var>n</var> + 2."
+  room:
+    en: "No level is half full, but a level below the centre is still empty. Two or more electrons would find a low place."
+    vi: "Không mức nào đầy một nửa, nhưng vẫn còn mức trống nằm dưới tâm. Thêm electron vào thì chúng sẽ có chỗ thấp."
+  high:
+    en: "Nothing is half full, but electrons sit above the centre now. Each of them takes back a part of the gain."
+    vi: "Không mức nào đầy một nửa, nhưng đã có electron nằm trên tâm. Mỗi electron ấy lấy lại một phần năng lượng đã được."
+  brim:
+    en: "All levels are full. The upper ones lose what the lower ones gain, and nothing is left."
+    vi: "Tất cả các mức đều đầy. Các mức trên mất đúng bằng phần các mức dưới được, và không còn lại gì."
+  over:
+    en: "So many electrons do not fit into this ring. The picture shows it full."
+    vi: "Vòng này không chứa được ngần ấy electron. Hình vẽ cho thấy vòng đã đầy."
+# Computed in Python from 2 cos(2 pi j/n), with the electrons from below.
+checks:
+  - in: {n: 6, e: 6}
+    out: {ring: 8, pairs: 6, say: closed}
+  - in: {n: 6, e: 0}
+    out: {ring: 0, pairs: 0, say: none}
+  - in: {n: 4, e: 4}
+    out: {ring: 4, pairs: 4, say: pair}
+  - in: {n: 5, e: 6}
+    out: {ring: 6.472135955, pairs: 4, say: closed}
+  - in: {n: 7, e: 6}
+    out: {ring: 8.98791841487, pairs: 6, say: closed}
+  - in: {n: 8, e: 8}
+    out: {ring: 9.65685424949, pairs: 8, say: pair}
+  - in: {n: 8, e: 10}
+    out: {ring: 9.65685424949, pairs: 6, say: closed}
+  - in: {n: 3, e: 2}
+    out: {ring: 4, pairs: 2, say: closed}
+  - in: {n: 5, e: 5}
+    out: {ring: 5.85410196625, pairs: 4, say: one}
+  - in: {n: 6, e: 10}
+    out: {ring: 4, pairs: 2, say: high}
+  - in: {n: 6, e: 12}
+    out: {ring: 0, pairs: 0, say: brim}
+  - in: {n: 7, e: 8}
+    out: {ring: 8.09783467904, pairs: 6, say: pair}
+  - in: {n: 3, e: 16}
+    out: {ring: 0, pairs: 0, say: over}
+  - in: {n: 6, e: 2}
+    out: {ring: 4, pairs: 2, say: room}
+  - in: {n: 8, e: 6}
+    out: {ring: 9.65685424949, pairs: 6, say: closed}
+  - in: {n: 4, e: 6}
+    out: {ring: 4, pairs: 2, say: closed}

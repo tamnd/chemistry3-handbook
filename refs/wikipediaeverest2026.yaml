@@ -1,0 +1,11 @@
+key: wikipediaeverest2026
+type: web
+title: "Mount Everest"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Mount_Everest"
+accessed: 2026-12-23
+open: true
+note: "The height of the highest mountain, 8,848.86 m. The papers that the page cites were not opened."
+uses:
+  S15/01: "The height of the highest mountain, for the line of lengths."

@@ -12,3 +12,4 @@ uses:
   P4/12: "The viscosity and the relative permittivity of water."
   P7/01: "The viscosity of water from 0 to 100 °C."
   P7/03: "The viscosity and the relative permittivity of water at 18 °C and at 25 °C."
+  P7/05: "The permittivity and the density of water from 0 to 90 °C, for the two constants of the cloud."

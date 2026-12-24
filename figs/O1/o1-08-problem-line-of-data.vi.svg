@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure o1-08-problem-line-of-data from figs/O1/o1-08-problem-line-of-data.py, function line_of_data; fig:sub-problem-line -->
-<metadata id="m3-figure">{"name": "o1-08-problem-line-of-data", "source": "figs/O1/o1-08-problem-line-of-data.py", "function": "line_of_data", "labels": ["fig:sub-problem-line"], "sha256": "5a53f9f99606c447ae38b0072388a0fc5f135ee640ad9454d3a7f6d0ce749b16", "kind": "graph", "sidecar": "d7c64c1eaf40a6addc672b373a1ef5d9350dfa0467876e3c40a02c8b67c19ee6", "alt": "A graph of a rate constant in 10 to the minus 5 per second against the amount of the partner in mol/L. Five points rise almost on a line, from 2.8 at 0.05 to 8.1 at 0.40. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-problem-line-of-data", "source": "figs/O1/o1-08-problem-line-of-data.py", "function": "line_of_data", "labels": ["fig:sub-problem-line"], "sha256": "5c67ea95e9754c1ea6ba0c93da7a03b9711006badfa93cdc517eb16e1aec31bc", "kind": "graph", "sidecar": "d7c64c1eaf40a6addc672b373a1ef5d9350dfa0467876e3c40a02c8b67c19ee6", "alt": "A graph of a rate constant in 10 to the minus 5 per second against the amount of the partner in mol/L. Five points rise almost on a line, from 2.8 at 0.05 to 8.1 at 0.40. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

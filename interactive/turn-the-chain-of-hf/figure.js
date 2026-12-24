@@ -8,6 +8,16 @@ chbFigure("turn-the-chain-of-hf", (function () {
     HY.push([x + PAIR * Math.sqrt(0.75), y + PAIR * up, 0]);
   }
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -17,6 +27,7 @@ chbFigure("turn-the-chain-of-hf", (function () {
     },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 37 }, parts = [], pair = v.light === 1;
+      fit(F.map(function (p) { return p.concat(0.42); }).concat(HY.map(function (p) { return p.concat(0.27); })), o, [2, W - 2, 2, H - 2]);
       function part(p, q, s) { return [0, 1, 2].map(function (k) { return p[k] + s * (q[k] - p[k]); }); }
       function line(p, q, r, s, lit, colour, dash) {                   // from the skin of a ball with radius r to one with radius s
         var d = Math.hypot(q[0] - p[0], q[1] - p[1]), a = S.place(part(p, q, r / d), o), b = S.place(part(p, q, 1 - s / d), o);

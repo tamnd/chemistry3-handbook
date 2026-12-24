@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure t1-01-dotted-line from figs/T1/t1-01-dotted-line.py, function way; fig:pla-dotted-line -->
-<metadata id="m3-figure">{"name": "t1-01-dotted-line", "source": "figs/T1/t1-01-dotted-line.py", "function": "way", "labels": ["fig:pla-dotted-line"], "sha256": "ff0d12558a1ea7a421162cc5f833bb80a3906c3ca77564b0720b07ae659c5606", "kind": "drawing", "alt": "Two boxes, warm and settle, inside a dotted orange line. Cloudy juice, stream 1, and lime, stream 2, come in across the line. Mud, stream 4, and clear juice, stream 5, go out across it. Stream 3 runs from the first box to the second and does not reach the line. A small ring marks each of the four crossings."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-dotted-line", "source": "figs/T1/t1-01-dotted-line.py", "function": "way", "labels": ["fig:pla-dotted-line"], "sha256": "0744fe320d77e3a48008eab5708100cc06d022452cae0f39c7fe6be47e74fe75", "kind": "drawing", "alt": "Two boxes, warm and settle, inside a dotted orange line. Cloudy juice, stream 1, and lime, stream 2, come in across the line. Mud, stream 4, and clear juice, stream 5, go out across it. Stream 3 runs from the first box to the second and does not reach the line. A small ring marks each of the four crossings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,18 +151,18 @@
 <use xlink:href="#glyph-0-19" x="304.87" y="82.471"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="287.613" y="67.292"/>
-<use xlink:href="#glyph-0-7" x="291.428" y="67.292"/>
-<use xlink:href="#glyph-0-5" x="293.782" y="67.292"/>
-<use xlink:href="#glyph-0-1" x="297.767" y="67.292"/>
-<use xlink:href="#glyph-0-2" x="301.841" y="67.292"/>
+<use xlink:href="#glyph-0-9" x="307.652" y="67.292"/>
+<use xlink:href="#glyph-0-7" x="311.468" y="67.292"/>
+<use xlink:href="#glyph-0-5" x="313.822" y="67.292"/>
+<use xlink:href="#glyph-0-1" x="317.807" y="67.292"/>
+<use xlink:href="#glyph-0-2" x="321.881" y="67.292"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="307.387" y="67.292"/>
-<use xlink:href="#glyph-0-11" x="309.812" y="67.292"/>
-<use xlink:href="#glyph-0-15" x="314.546" y="67.292"/>
-<use xlink:href="#glyph-0-9" x="316.962" y="67.292"/>
-<use xlink:href="#glyph-0-5" x="320.777" y="67.292"/>
+<use xlink:href="#glyph-0-14" x="327.426" y="67.292"/>
+<use xlink:href="#glyph-0-11" x="329.851" y="67.292"/>
+<use xlink:href="#glyph-0-15" x="334.585" y="67.292"/>
+<use xlink:href="#glyph-0-9" x="337.001" y="67.292"/>
+<use xlink:href="#glyph-0-5" x="340.817" y="67.292"/>
 </g>
 <g fill="#d9480f">
 <use xlink:href="#glyph-0-6" x="98.197" y="122.704"/>

@@ -71,7 +71,7 @@ chbFigure("tpo-ice-machine", (function () {
       rod(turn(1.35, 1.0, 130), turn(1.35, 0.75, 130), shade(TIN, 0.75), 4.5);
       rod([-0.28, 0.55, 0], [0.28, 0.55, 0], LINE, 2.6);                                  // the tap of the inner ice
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
-      [[WIRE, vi ? "cái lồng" : "cage"], [BLUE, vi ? "băng trong" : "inner ice"], [GREY, vi ? "băng ngoài" : "outer ice"], [shade(TIN, 0.85), vi ? "thành bình" : "wall"], [WOOD, vi ? "chân" : "leg"]].forEach(function (e, i) {
+      [[WIRE, vi ? "cái lồng" : "cage"], [BLUE, vi ? "nước đá trong" : "inner ice"], [GREY, vi ? "nước đá ngoài" : "outer ice"], [shade(TIN, 0.85), vi ? "vách" : "wall"], [WOOD, vi ? "chân" : "leg"]].forEach(function (e, i) {
         out += '<circle cx="330" cy="' + (26 + 24 * i) + '" r="6.5" fill="' + e[0] + '" stroke="' + LINE + '" stroke-width="0.7"/><text class="lab" x="344" y="' + (30 + 24 * i) + '">' + e[1] + "</text>";
       });
       return out;
