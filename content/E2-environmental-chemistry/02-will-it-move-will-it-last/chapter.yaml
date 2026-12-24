@@ -1,0 +1,6 @@
+title: Will It Move, Will It Last?
+budget: 40
+concepts: [partition-coefficient, octanol-water-ratio, sorption, persistence]
+figures: [e2-02-opening-penguin-map, e2-02-look-here-first, e2-02-equal-traffic, e2-02-three-views-between-two-boxes, e2-02-ratio-ten, e2-02-bottle-of-benzene, e2-02-check-ratio, e2-02-kaw-ladder, e2-02-cloud-washes-some, e2-02-size-of-the-boxes, e2-02-octanol-molecule, e2-02-fat-and-octanol, e2-02-two-layers, e2-02-kow-ladder, e2-02-check-kow, e2-02-soil-grain, e2-02-held-and-free, e2-02-more-carbon-holds-more, e2-02-charge-changes-all, e2-02-four-ends, e2-02-range-of-a-half-life, e2-02-ten-half-lives, e2-02-check-last, e2-02-small-world, e2-02-where-does-it-end, e2-02-small-share-large-road, e2-02-lab-cloth-holds-back, e2-02-error-heavy-stays, e2-02-summary-four-constants, e2-02-problem-three-molecules]
+data: [henry-constants, ddt-numbers]
+sources: [atsdracetone2022, atsdrbenzene2024, atsdrddt2022, atsdrhexachlorobenzene2015, atsdrnaphthalene2025, atsdrphenol2008, atsdrtetrachloroethylene2019, bettinetti2008, chiou1979, droge2013, geisz2008, hull2026, khawar2022, pala2025, poisoncontrolbattery2026, sander2023, scheringer2004, schwarzenbach2006, sladen1966, tekin2006, vandenbrink2011, waniasu2004]

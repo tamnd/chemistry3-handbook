@@ -1,0 +1,16 @@
+key: sterman2007
+type: article
+authors:
+  - "John D. Sterman"
+  - "Linda Booth Sweeney"
+title: "Understanding public complacency about climate change: adults' mental models of climate change violate conservation of matter"
+journal: "Climatic Change"
+volume: "80"
+number: "3-4"
+year: 2007
+pages: "213-238"
+doi: "10.1007/s10584-006-9107-5"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/01: "Graduate students drew the flow of carbon dioxide for an amount that stays steady; most let more flow in than out. The abstract only."
