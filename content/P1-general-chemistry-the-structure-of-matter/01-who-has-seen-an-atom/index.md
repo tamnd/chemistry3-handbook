@@ -39,10 +39,10 @@ Chemists jump between the three views all day and seldom say when they jump. Tha
 
 ## Are you ready?
 
-1. A block of metal is 2 cm by 3 cm by 5 cm and weighs 81 g. What is its density? Volume S15 has the density.
-2. Which of these are elements, and which are compounds: oxygen, water, copper, black copper oxide? Volume S13 has both words.
+1. A block of metal is 2 cm by 3 cm by 5 cm and weighs 81 g. What is its density? Volume physics3:S9 has the density.
+2. Which of these are elements, and which are compounds: oxygen, water, copper, black copper oxide? Volume S8 has both words.
 3. Write 0.39 mm in metres with a power of ten, and in micrometres (µm).
-4. What is $\ln\frac{50}{100}$? And what is $\ln\frac{25}{100}$? Volume S18 has the logarithm.
+4. What is $\ln\frac{50}{100}$? And what is $\ln\frac{25}{100}$? Volume math3:S18 has the logarithm.
 5. A straight line goes through the points (0, 4) and (10, 1). What is its slope?
 
 The answers are 2.7 g/cm³; oxygen and copper are elements, water and copper oxide are compounds; $3.9\times10^{-4}$ m and 390 µm; $-0.69$ and $-1.39$; $-0.3$.

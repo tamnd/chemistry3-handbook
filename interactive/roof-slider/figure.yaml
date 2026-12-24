@@ -2,13 +2,13 @@
 # inner ones at (D - J)/2 with 1 + J/D. "outer" is the height of an outer line for one inner line. Each line is 1 Hz wide. The still picture is figs/A2/a2-08-roof-slider.py.
 inputs:
   - key: distance
-    label: {en: "Distance of the two shifts, Hz", vi: "Khoảng cách hai độ dịch, Hz"}
+    label: {en: "Distance of the two shifts, Hz", vi: "Khoảng cách của hai độ chuyển dịch, Hz"}
     min: 0
     max: 200
     step: 2
     start: 200
   - key: step
-    label: {en: "Step between the partners, Hz", vi: "Bước giữa hai hạt nhân, Hz"}
+    label: {en: "Step between the partners, Hz", vi: "Bước giữa hai bạn cặp, Hz"}
     min: 1
     max: 16
     step: 1
@@ -25,7 +25,7 @@ readout:
 say:
   count:
     en: "Two clean doublets. Here you may count and measure. Bring them closer."
-    vi: "Hai vạch đôi rõ ràng. Ở đây bạn được phép đếm và đo. Hãy đưa chúng lại gần nhau."
+    vi: "Hai vạch đôi gọn gàng. Ở đây bạn được đếm và đo. Hãy đưa chúng lại gần nhau."
   care:
     en: "The roof is steep now. The step is still right, but count with care."
     vi: "Mái nhà bây giờ đã dốc. Bước vẫn đúng, nhưng hãy đếm cẩn thận."
@@ -34,7 +34,7 @@ say:
     vi: "Đừng đếm ở đây. Có bốn vạch, hoặc trông như một vạch, và không quy tắc đơn giản nào dùng được."
   one:
     en: "The shifts are equal. The outer lines are gone, and one line is left. The step is still there, and you cannot see it."
-    vi: "Hai độ dịch bằng nhau. Các vạch ngoài đã mất, chỉ còn một vạch. Bước vẫn có đó, nhưng bạn không thấy được."
+    vi: "Hai độ chuyển dịch bằng nhau. Các vạch ngoài đã mất, và còn lại một vạch. Bước vẫn có đó, nhưng bạn không thấy được."
 checks:
   - in: {distance: 200, step: 8}
     out: {ratio: 25, outer: 0.92313602558, say: count}

@@ -32,11 +32,11 @@ So aluminium hydroxide dissolves on the left of the pH scale and on the right. S
 
 <!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *In acid.* $\Delta G^\circ = -485.3 - 3 \times 237.2 + 1143.7 = \qty{-53.2}{kJ/mol}$. At 25 °C one power of ten in $K$ costs 5.708 kJ/mol. So $\log K = 53.2/5.708 = 9.32$, and
-$$ [\ce{Al^3+}] = 10^{9.32}\,[\ce{H+}]^3. $$
+$$ [\ce{Al^3+}] = 10^{\qty{9.32}{}}\,[\ce{H+}]^3. $$
 
 <!-- chb:allow N007 the values are from Technical Note 270-3, in data/I1/group-13, and the volume names no table -->
 *In base.* We write the second reaction with water, $\ce{Al(OH)3 + H2O <=> Al(OH)4^- + H+}$, so that both lines have the same $[\ce{H+}]$. Here $\Delta G^\circ = -1297.9 + 1143.7 + 237.2 = \qty{+83.0}{kJ/mol}$, $\log K = -14.54$, and
-$$ [\ce{Al(OH)4-}] = 10^{-14.54}/[\ce{H+}]. $$
+$$ [\ce{Al(OH)4-}] = 10^{\qty{-14.54}{}}/[\ce{H+}]. $$
 
 *The numbers.* One step of pH to the right divides the first by 1000 and multiplies the second by 10.
 
