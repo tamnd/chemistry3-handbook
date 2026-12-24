@@ -20,7 +20,7 @@ This is the *vapour pressure* of water, $p^*$. Volume P3 has its own chapter on 
 | 35 | 5.63 | 120 | 198.7 |
 
 ::: figure fig:vap-vapour-pressure-of-water {fig=t1-06-vapour-pressure-of-water width=1}
-The numbers of the table as a line. Near 20 °C it takes about eleven degrees to double. Computed with the formulas of the international association for water and steam [@iapws2012], which were fitted to measurements.
+The numbers of the table as a line. From 20 °C on it takes about twelve degrees to double. Computed with the formulas of the international association for water and steam [@iapws2012], which were fitted to measurements.
 :::
 
 The line in @fig:vap-vapour-pressure-of-water is flat on the left and steep on the right. Do not draw a straight line in your head between far points. From 20 to 32 °C the pressure doubles, and from 32 to 44 °C it nearly doubles again. So ten degrees on a summer day are worth much more water than ten degrees in winter. Half of this chapter follows from this bend.

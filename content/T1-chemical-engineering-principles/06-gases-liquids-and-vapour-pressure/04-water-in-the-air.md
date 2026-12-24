@@ -2,7 +2,7 @@
 title: Water in the air
 ---
 
-The radio says: "Humidity 60 percent." Sixty percent of *what*? If the air had 60 percent of water, you would drown in it. In Chapter 2 a percentage was worth nothing without its whole (@sec:ucf-wet-and-dry). Here the whole is a strange one. It is something that is not there. It is what *could* be there.
+The radio says: "Humidity 60 percent." Sixty percent of *what*? If 60 percent of the air were water, it would have more water than nitrogen and oxygen together, and you could not live in it. In Chapter 2 a percentage was worth nothing without its whole (@sec:ucf-wet-and-dry). Here the whole is a strange one. It is something that is not there. It is what *could* be there.
 
 ::: definition def:vap-relative-humidity (Relative humidity) {lean="none: a definition, with nothing to prove"}
 Air of the temperature $T$ has water vapour with the partial pressure $p_\mathrm{w}$. Its **relative humidity** is
@@ -75,7 +75,7 @@ $$ p_\mathrm{w} = 0.80 \times \qty{0.611}{kPa} = \qty{0.489}{kPa}, \qquad \varph
 
 *The answer is no.* Not half of the water finds a place, even in air that was dry before. With 50 percent at the start only $17.3 - 8.6 = 8.7$ g for each cubic metre are free, or 430 g in the whole room. After that the clothes stay wet, and the walls get wet, too.
 
-*Look back.* A window that stands open changes the air again and again, and each room full carries its part away. It is not the warmth that dries clothes. It is the *way out* for the water.
+*Look back.* A window that stands open changes the air again and again, and each room full carries its part away. Warmth without fresh air does not dry clothes. The water needs a *way out*.
 :::
 
 ## A day in one room {#sec:vap-day-in-a-room}
@@ -86,7 +86,7 @@ $$ p_\mathrm{w} = 0.80 \times \qty{0.611}{kPa} = \qty{0.489}{kPa}, \qquad \varph
 A day in a room, with numbers that we invented and computed. At the top the temperature, in the middle the grams of water for each kilogram of dry air, at the bottom the relative humidity.
 :::
 
-Water vapour also takes a place that belongs to others. In saturated air of 30 °C it has 4.2 percent of the molecules, and oxygen goes from 20.9 to 20.1 percent. You do not notice it. With another gas that streams into a room it can be a matter of life, because nobody smells or sees that oxygen is missing: @ex:air-nitrogen-in-a-room has the sum for nitrogen.
+Water vapour also takes a place that belongs to others. In saturated air of 30 °C it has 4.2 percent of the molecules, and oxygen goes from 20.95 to 20.1 percent. You do not notice it. With another gas that streams into a room it can be a matter of life, because nobody smells or sees that oxygen is missing: @ex:air-nitrogen-in-a-room has the sum for nitrogen.
 
 ::: figure fig:vap-check-which-is-wetter {fig=t1-06-check-which-is-wetter width=1}
 For question 1 below. A desert at noon with 35 °C and 20 percent, and a field in winter with fog, 0 °C and 100 percent.

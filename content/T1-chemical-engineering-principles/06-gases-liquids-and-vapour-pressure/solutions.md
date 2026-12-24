@@ -186,7 +186,7 @@ From the chart you should come within one degree of this.
 
 *(d)* From 6 to 14 hours the arrow goes to the right. Then it goes steeply up and a little to the left, and at last down and to the left.
 
-*(e)* Of each 1000 molecules, 11 are water at 14 hours and 17 at 19 hours. The molecules of air are nearly as many as before.
+*(e)* Of each 1000 molecules, 11 are water at 14 hours and 18 at 19 hours. The molecules of air are nearly as many as before.
 :::
 
 ## Three stars
@@ -246,7 +246,7 @@ For (a) you need $\omega$ before and after the coil. For (c) compare the grams i
 ::: solution exr:vap-damp-cellar
 *(a)* Before the coil $\omega = 10.3$ g/kg, after it 5.4 g/kg. With $150 \times 1.19 = 179$ kg of dry air in an hour this is 0.88 kg of water.
 
-*(b)* If the cellar stayed at 80 percent, it would be 21 kg in a day. So the label is right for a cellar in which water comes in all the time.
+*(b)* No. If the cellar stayed at 80 percent, it would be 21 kg in a day. But this cellar has less than a kilogram of water in its air, as (c) shows, and it dries in the first hour. The label can be right only for a cellar in which water comes in all the time.
 
 *(c)* At the start $60 \times 12.3 = 740$ g, at 50 percent 460 g. The difference of 280 g is gone after about half an hour. From then on the machine can take only what comes out of the walls and through the gaps.
 

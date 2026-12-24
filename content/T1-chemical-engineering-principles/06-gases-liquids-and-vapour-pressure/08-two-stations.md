@@ -46,7 +46,7 @@ The day at both places. At the top the relative humidity, at the bottom the wate
 
 In Potsdam the percentage falls to a third, and the water changes by a quarter only. So nearly the whole swing is the *frame*. The night was cold, the frame was small, and 7 grams filled it. In the afternoon the frame was more than two and a half times as large.
 
-At the coast the temperature moves by 5 degrees and not by 15, because the sea warms and cools slowly. So the frame stays nearly the same. There is also a little more water in the air of the coast in nearly every hour. Two stations and one day cannot show why, but you can ask a good question: from where does the wind come?
+At the coast the temperature moves by 5 degrees and not by 15, because the sea warms and cools slowly. So the frame stays nearly the same. There is also a little more water in the air of the coast in every hour. Two stations and one day cannot show why, but you can ask a good question: from where does the wind come?
 
 ## How sure is it?
 

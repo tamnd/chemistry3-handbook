@@ -36,7 +36,7 @@ $$ \varphi = \frac{1.60}{2.65} = 0.60 . $$
 
 ## Where it gets wet {#sec:vap-where-wet}
 
-The same comparison explains many wet things (@fig:vap-where-it-gets-wet). A window in winter is the coldest wall of the room, so it is the first to get wet. A pipe with cold water drips in summer, although it has no leak. You come from the cold street into a warm room, and your spectacles go white. A bridge loses its heat to the sky from above and below, so it is wet or icy in the morning when the road beside it is still dry.
+The same comparison explains many wet things (@fig:vap-where-it-gets-wet). A window in winter is the coldest wall of the room, so it is the first to get wet. A pipe with cold water drips in summer, although it has no leak. You come from the cold street into a warm room, and your spectacles go white. A bridge loses heat on both sides, and no warm ground lies under it, so it is wet or icy in the morning when the road beside it is still dry.
 
 ::: figure fig:vap-where-it-gets-wet {fig=t1-06-where-it-gets-wet width=1}
 Four cold walls: a window, a pipe with cold water, spectacles in winter, a bridge in the morning. In each case the wall is colder than the dew point of the air beside it.

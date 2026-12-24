@@ -2,7 +2,7 @@
 title: One chart for all
 ---
 
-You have now four numbers for one and the same air: its temperature, its relative humidity, its grams for each kilogram, its dew point. If you know two of them, you can compute the other two. Engineers did this sum so often that they drew it once and for all. The drawing needs one page, and you read it with two fingers.
+You have now four numbers for one and the same air: its temperature, its relative humidity, its grams for each kilogram, its dew point. Two of them give you the other two, if one of the two is the temperature or the percentage. The grams and the dew point together do not help: they say the same thing twice. Engineers did this sum so often that they drew it once and for all. The drawing needs one page, and you read it with two fingers.
 
 ## The chart in four steps {#sec:vap-chart-steps}
 
@@ -29,7 +29,7 @@ What people do to air is a road on this chart (@fig:vap-roads-on-the-chart).
 
 - *Warming* goes to the right. The water stays, so the height stays. The lines of percent fall away under your finger.
 - *Cooling* goes to the left. When you touch the line of 100 percent, you turn and slide down along it. The height that you lose is the water that drips.
-- *Drying* without cooling goes down. A bed of dry grains that catches water does this. In truth the air also gets a little warmer.
+- *Drying* goes down, when somebody keeps the temperature the same. A bed of dry grains catches water in this way. Without cooling the road also goes to the right, because the water gives its heat back when the grains catch it. That is at least 2.5 degrees for each gram taken from a kilogram of dry air.
 - *Wetting* with steam goes up. If you spray cold *water* into the air, the road goes up and to the left, because the water takes heat from the air when it evaporates. That is why a wet towel feels cool in the wind.
 
 ::: figure fig:vap-roads-on-the-chart {fig=t1-06-roads-on-the-chart width=1}
