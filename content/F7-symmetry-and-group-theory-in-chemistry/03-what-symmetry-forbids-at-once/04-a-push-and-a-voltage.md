@@ -55,7 +55,7 @@ Quartz is $\ce{SiO2}$. Each silicon atom sits between four oxygen atoms, and eac
 A spiral has a hand, so quartz has no mirror and no centre. Its class is $\mathrm{D_3}$: one threefold axis and three half turns across, six moves in all. Here a small difference to molecules appears. A turn by 120° of the spiral brings the crystal onto itself only together with a shift along the axis, by one step of the stair. For the sum of charges in a large piece such a shift, smaller than a nanometre, makes no difference. So for all questions of this section we forget the shifts. The list of moves that is left is called the *crystal class*.
 
 ::: figure fig:fbd-quartz {fig=f7-03-quartz-without-a-centre width=1 interactive=quartz-without-a-centre}
-Quartz, seen along its main axis and from the side. The numbers show the height of the silicon atoms in thirds of a step. The right picture shows what the inversion makes of the left one: the spiral climbs the other way round.
+Quartz, seen along its main axis and from the side. The numbers count the height of the silicon atoms in steps of the stair. After three steps the pattern begins again. The right picture shows what the inversion makes of the left one: the spiral climbs the other way round.
 :::
 
 Quartz itself comes in two forms, with a left and with a right spiral. In nature both are found.
@@ -76,7 +76,7 @@ Quartz itself comes in two forms, with a left and with a right spiral. In nature
 
 ## Thirty-two boxes {#sec:fbd-classes}
 
-A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. Chapter 13 proves it. With this condition there are not endlessly many boxes, but 32. We count them with a program [@data:F7/crystal-classes].
+A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. Chapter 13 proves it. With this condition there are not endlessly many boxes, but 32. We count them with a program (`data/F7/crystal-classes`).
 
 ::: figure fig:fbd-thirty-two {fig=f7-03-thirty-two-boxes width=1}
 The 32 crystal classes with the names of Chapter 2. Four marks: a centre, only turns, a direction at rest, a voltage from a push.
@@ -103,7 +103,7 @@ How many of the 32 classes have which property. The three smaller bars are parts
 Ten of the 20 can do more. Their boxes are those of @der:fbd-dipole-groups, so such a crystal may have an arrow at rest, without a push. Tourmaline is one of them, with the class $\mathrm{C_{3v}}$ [@handbookelbaite]. You do not notice the arrow, because dust and charges from the air cover it. But warm the crystal, and the arrow changes a little. For a moment charge shows at its two ends. This is called *pyroelectricity*. The Greek word means fire.
 
 ::: figure fig:fbd-will-it-click {fig=f7-03-check-will-it-click width=1}
-For the check: four crystals and their classes [@handbookfluorite; @handbooksphalerite; @handbookzincite; @handbookepsomite].
+For the check: four crystals and their classes. Each body is drawn so that it has the moves of its class [@handbookfluorite; @handbooksphalerite; @handbookzincite; @handbookepsomite].
 :::
 
 ## A lighter and a watch {#sec:fbd-watch}

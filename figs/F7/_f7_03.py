@@ -47,6 +47,15 @@ def pointing(name, symbol, up=True):
     return mol, upright(xyz, way if up else -way)
 
 
+def level(model):
+    """The same molecule with its long way along x and its thin way toward the reader. Its hand stays."""
+    mol, xyz = model
+    xyz = xyz - xyz.mean(axis=0)
+    axes = np.linalg.svd(xyz, full_matrices=False)[2]
+    axes[2] *= np.linalg.det(axes)
+    return mol, xyz @ axes.T
+
+
 FOOT = {"right": (1.0, 0.38), "left": (-1.0, -0.38), "middle": (0.31, -0.31)}
 ALTERNATE = (1, -1, 1, -1)
 
@@ -113,6 +122,95 @@ def top(c, at, r, signs=ALTERNATE, end="right", turn=0.0, dot=None, words=True):
             c.circle(lay(0.75, (lo + hi) / 2), 0.09, fill=RED, color=None)
 
 
+def around_y(way, n, flip=False):
+    """The n ways that come from one by turns about the upright axis, and with flip the same after the half turn about x."""
+    out = [spin(360 * k / n) @ np.asarray(way, float) for k in range(n)]
+    return out + ([spin(180, (1, 0, 0)) @ w for w in out] if flip else [])
+
+
+# shapes of crystals: for each face the way across it and its distance from the middle, with the main axis upright
+_CUBE = [tuple(s * e) for e in np.eye(3) for s in (1, -1)]
+_FOUR = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+SHAPES = {
+    "fluorite": [(w, 1.0) for w in _CUBE] + [((x, y, z), 1.38) for x in (1, -1) for y in (1, -1) for z in (1, -1)],
+    "salt": [(w, 1.0) for w in _CUBE],
+    "sphalerite": [(w, 0.72) for w in _FOUR] + [(tuple(-np.array(w)), 1.55) for w in _FOUR],
+    "zincite": [(w, 0.85) for w in around_y((1, 0.5, 0), 6)] + [(w, 0.95) for w in around_y((1, 0, 0), 6)] + [((0, -1, 0), 0.75)],
+    "epsomite": [((x, 0, z), 0.75) for x in (1, -1) for z in (1.1, -1.1)] + [(w, 1.02) for w in _FOUR],
+    "quartz": [(w, 0.72) for w in around_y((1, 0, 0), 6)] + [(w, 1.18) for w in around_y((1, 0.79, 0), 3)] + [(w, 1.18) for w in around_y((-1, -0.79, 0), 3)]
+              + [(w, 1.27) for w in around_y((-1, 0.79, 0), 3)] + [(w, 1.27) for w in around_y((1, -0.79, 0), 3)] + [(w, 1.08) for w in around_y((1, 0.32, 0.38), 3, True)],
+    "calcite": [(w, 0.95) for w in around_y((1, 0.95, 0), 3)] + [(tuple(-w), 0.95) for w in around_y((1, 0.95, 0), 3)],
+    "tourmaline": [(w, 0.62) for w in around_y((1, 0, 0), 3)] + [(w, 0.85) for w in around_y((-1, 0, 0), 3)] + [(w, 1.05) for w in around_y((-1, 1.7, 0), 3)] + [((0, -1, 0), 1.25)],
+    "sugar": [((1, 0, 0.35), 0.85), ((-1, 0, -0.35), 0.85), ((0, 0, 1), 0.6), ((0, 0, -1), 0.6), ((0.9, 1, 0), 1.1), ((-0.9, 1, 0), 1.1), ((0, -1, 0), 1.0)],
+}
+
+
+def covered(name, m):
+    """Whether the move m carries the crystal shape onto itself."""
+    own = [(np.asarray(w, float) / np.linalg.norm(w), d) for w, d in SHAPES[name]]
+    return all(any(np.linalg.norm(m @ w - u) < 1e-6 and abs(d - e) < 1e-9 for u, e in own) for w, d in own)
+
+
+def gem(c, name, v, fill=PAPER):
+    """A crystal as a body with flat faces: the hidden edges thin and broken, the faces that you see in two shades."""
+    own = [(np.asarray(w, float) / np.linalg.norm(w), d) for w, d in SHAPES[name]]
+    corners = []
+    for i in range(len(own)):
+        for j in range(i):
+            for k in range(j):
+                m = np.array([own[i][0], own[j][0], own[k][0]])
+                if abs(np.linalg.det(m)) > 1e-6:
+                    p = np.linalg.solve(m, [own[i][1], own[j][1], own[k][1]])
+                    if all(w @ p < d + 1e-7 for w, d in own) and all(np.linalg.norm(p - q) > 1e-6 for q in corners):
+                        corners.append(p)
+    back, front = [], []
+    for w, d in own:
+        face = [p for p in corners if abs(w @ p - d) < 1e-6]
+        if len(face) < 3:
+            continue
+        mid = sum(face) / len(face)
+        a = (face[0] - mid) / np.linalg.norm(face[0] - mid)
+        face.sort(key=lambda p, a=a, b=np.cross(w, a), mid=mid: math.atan2((p - mid) @ b, (p - mid) @ a))
+        slope = _spot(w, v[0], v[1], 1, (0, 0))
+        (front if slope[1] > 1e-6 else back).append(([_spot(p, *v)[0] for p in face], slope[0][0]))
+    for pts, _ in front:
+        c.path(pts, closed=True, color=None, fill=fill)
+    for pts, _ in back:
+        c.path(pts, closed=True, color="light", width=0.8, dash="dashed")
+    for pts, x in front:
+        c.path(pts, closed=True, color=DARK, fill=SHADE if x > 0.15 else None, width=1.2)
+
+
+def charge(c, at, sign, r=0.2):
+    """A small ball with its sign: blue for plus and red for minus, as in the whole handbook."""
+    c.circle(at, r, color=None, fill="#1D4ED8" if sign > 0 else "#BE123C")
+    c.segment((at[0] - 0.5 * r, at[1]), (at[0] + 0.5 * r, at[1]), color="white", width=1.3)
+    if sign > 0:
+        c.segment((at[0], at[1] - 0.5 * r), (at[0], at[1] + 0.5 * r), color="white", width=1.3)
+
+
+def honeycomb(alpha, keep=None, size=2.6):
+    """The plus and the minus places of a honeycomb with bonds of length 1: one bond up, and two at the angle alpha from the line down.
+    keep is a list of numbers (i, j, sign); without it all places near the middle are taken. Gives {(i, j, sign): place}."""
+    a = math.radians(alpha)
+    out = {}
+    for i in range(-6, 7):
+        for j in range(-4, 5):
+            x, y = 2 * i * math.sin(a) + j * math.sin(a), j * (1 + math.cos(a))
+            for sign, p in ((1, (x, y)), (-1, (x, y + 1))):
+                if (keep is None and abs(p[0]) < size and abs(p[1]) < 0.77 * size) or (keep is not None and (i, j, sign) in keep):
+                    out[i, j, sign] = p
+    return out
+
+
+def pressed(c, x, low, high, wide=0.0):
+    """Two broad grey arrows that press from above and from below, at x."""
+    for y, d in ((high, -0.7), (low, 0.7)):
+        c.arrow((x - wide, y), (x - wide, y + d), color="muted", width=4)
+        if wide:
+            c.arrow((x + wide, y), (x + wide, y + d), color="muted", width=4)
+
+
 A, C = 4.913437, 5.405118                                          # quartz: the edges of the cell in angstroms, entry cod9013321
 SI, OX = (0.47, 0.0, 2 / 3), (0.41460, 0.26780, 0.78543)
 OPS = [lambda x, y, z: (x, y, z), lambda x, y, z: (-y, x - y, z + 2 / 3), lambda x, y, z: (-x + y, -x, z + 1 / 3),
@@ -146,5 +244,5 @@ def tag(c, at, yes, s=0.2):
     (hook if yes else cross)(c, at, s) if yes else cross(c, at, 0.85 * s)
 
 
-__all__ = ["ALTERNATE", "C", "DARK", "E3", "FLAT", "GHOST", "IMPROPER", "INVERSION", "MIRROR", "PAPER", "RED", "RIGHT", "SAME", "SHADE", "TURN", "WRONG", "cross", "dart", "flaps", "hook",
-           "lost", "page", "pointing", "quartz", "sheet", "shown", "spin", "symbols", "tag", "top"]
+__all__ = ["ALTERNATE", "C", "DARK", "SHAPES", "E3", "FLAT", "FOOT", "GHOST", "IMPROPER", "INVERSION", "MIRROR", "PAPER", "RED", "RIGHT", "SAME", "SHADE", "TURN", "WRONG", "charge", "covered", "cross", "dart", "flaps", "gem", "honeycomb", "hook", "level",
+           "lost", "page", "pointing", "pressed", "quartz", "sheet", "shown", "spin", "symbols", "tag", "top"]

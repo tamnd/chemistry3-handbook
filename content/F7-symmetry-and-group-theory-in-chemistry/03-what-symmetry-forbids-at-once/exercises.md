@@ -39,7 +39,7 @@ On a table lie a smooth nail with a round head, a screw, a plain nut without a t
 :::
 
 ::: figure fig:fbd-sweet {fig=f7-03-problem-sweet-crystals width=1}
-For the problem: five crystals and their classes [@cod2300557; @handbookhalite; @handbookquartz; @handbookcalcite; @handbookelbaite].
+For the problem: five crystals and their classes. Each body is drawn so that it has the moves of its class [@cod2300557; @handbookhalite; @handbookquartz; @handbookcalcite; @handbookelbaite].
 :::
 
 ::: exercise exr:fbd-sweet {level=1 kind=data}
