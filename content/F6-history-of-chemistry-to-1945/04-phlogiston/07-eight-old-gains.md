@@ -12,6 +12,8 @@ One man finds that tin gains 18 percent, another finds 1 percent, and a third fi
 
 The first three rows stand in the book of Rey, and in two of them he passes on what others had found [@rey1895, pages 36 to 39 and 54]. The next four are Boyle's [@boyle1673, pages 18, 19, 46 to 48, 51 and 52], and the last is the larger glass of Lavoisier [@lavoisier1862, page 117]. In the last column you see what the witness tells of the vessel.
 
+This is a lab with numbers only. Nobody heats a metal, because lead and its calxes are poisons, and nobody puts water on quicklime, because it gets hot and burns the skin.
+
 | | Who | What | Before | Change | Vessel |
 | --- | --- | --- | --- | --- | --- |
 | A | Brun | tin | 38 ounces | + 7 ounces | open iron vessel |

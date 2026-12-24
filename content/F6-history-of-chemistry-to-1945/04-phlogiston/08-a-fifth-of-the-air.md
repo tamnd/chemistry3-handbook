@@ -20,15 +20,15 @@ An adult is at the table when the jars are set up and when they are taken apart.
 - **No flame, no battery:** steel wool can catch fire at a flame, and also at the poles of a battery. So there is no candle, no stove and no loose battery near it. Do not put a candle under the jar either. The water rises there as well, but for other reasons (@exr:phg-candle).
 - **Only plain wool:** wool with soap in it is not for this lab. Nothing but water comes into the dish, and no cleaning product.
 - **Glass:** use two thick jars without a crack, because a thin glass breaks in the hand. Hold a wet jar with two hands. An adult picks up broken glass with thick gloves or with a brush and a pan, and nobody walks there with bare feet.
-- **Small children:** no child under six and no pet is in the room, because splinters and glass are no toys. For the whole week the tray stands where neither can reach it.
+- **Small children:** no child under six and no pet is in the room, because splinters and glass are no toys. For the whole week the tray stands where neither can reach it, and it has the label "LAB, do not drink".
 - **Not for food:** the jars and the dish do not go back to the kitchen, and nobody drinks the water.
 - **Afterwards:** put the wool into the waste bin when it is cold and still damp, in a closed bag, because dry fine wool burns easily. Pour the water into the sink. Wipe the table with a damp paper, and put the paper into the same bag. Wash your hands.
-- **In an eye:** rinse at once with running water for at least 15 minutes and call the poison centre [@poisoncontrol2026]. With a splinter in the eye, do not rub, and go to a doctor.
-- **If something goes wrong:** call the poison centre, or the emergency number if somebody is badly hurt. Write both numbers here before you start. Emergency: ______ Poison centre: ______
+- **In an eye:** rinse at once with running water for at least 15 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. With a splinter in the eye, do not rub and do not pull it out, and go to an emergency department [@nhseye2026].
+- **If something goes wrong:** call the emergency number at once if somebody chokes, cannot breathe, has a seizure or cannot be awakened. For the rest call the poison centre. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 
-**On the table.** Fine steel wool without soap, one loose piece as large as a walnut (about 3 g); two equal straight jars of thick glass, about 12 cm high; a flat dish on a tray; water; four matches or flat sticks of wood; a ruler; a pen for glass or a strip of tape.
+**On the table.** Fine steel wool without soap, one loose piece as large as a walnut (about 3 g); two equal straight jars of thick glass, about 12 cm high; a flat dish on a tray; water; four flat sticks of wood; a ruler; a pen for glass or a strip of tape; a label with the words "LAB, do not drink" for the tray.
 
 1. Measure the height of a jar from the inside, from the rim to the bottom. Call it $H$.
 2. Put on the glasses and the gloves. Rinse the wool under the tap, so that it is wet everywhere, and shake it.
