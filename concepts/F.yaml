@@ -1558,14 +1558,14 @@
     en: primary source
   forms:
     en: [primary sources]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/01-read-the-page
   prerequisites: []
 - id: principle-of-bodies
   term:
     en: principle of bodies
   forms:
     en: [principles of bodies]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/02-three-or-four-or-none
   prerequisites: []
 - id: phlogiston
   term:
