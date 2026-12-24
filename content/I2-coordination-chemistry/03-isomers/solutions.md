@@ -102,10 +102,10 @@ title: Answers and Solutions
 2. Nobody is across on a tetrahedron. All corners are neighbours. The 24 arrangements fall under 12 turns: $24/12 = 2$, and the two are mirror images of each other. It is the carbon atom of O1 with four different neighbours.
 3. Three are more than one, or two. So the tetrahedron is ruled out, if the forms differ only in places.
 4. A tetrahedron allows one form, a square two. One was found. It fits the tetrahedron, and it does not rule out the square, because the second form may be missing for another reason.
-:::
 
 ::: figure fig:cis-answer-square {fig=i2-03-answer-count-a-square width=1}
 The answer to @exr:cis-square-or-tetrahedron. Above, three forms on a square, named by what is across from A. Below, two hands on a tetrahedron.
+:::
 :::
 
 ::: answer exr:cis-ma3b3

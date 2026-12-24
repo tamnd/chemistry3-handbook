@@ -2,7 +2,7 @@
 
 import math
 
-from _i2_03 import metal, page, panel, polar
+from _i2_03 import BACK, metal, page, panel, polar
 
 from chb.figlib import FULL, figure
 
@@ -16,7 +16,7 @@ def check_which_atom_holds(c):
     page(c, FULL, 2.15)
 
     def line(p, q, pm, side):
-        c.segment(p, q, color="ink", width=1.8, layer=-1)
+        c.segment(p, q, color="ink", width=1.8, layer=BACK)
         m, d = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2), math.dist(p, q)
         v = (-(q[1] - p[1]) / d, (q[0] - p[0]) / d)
         c.text((m[0] + side * 0.36 * v[0], m[1] + side * 0.3 * v[1]), rf"\strut {pm}", gap=0)

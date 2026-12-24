@@ -1,6 +1,6 @@
 """I2, Chapter 3, fig:cis-cis-hands. The violet ion and its mirror image, and the green ion with a mirror plane."""
 
-from _i2_03 import LEFT, RIGHTHAND, green, page, panel, tint, violet
+from _i2_03 import BACK, LEFT, RIGHTHAND, green, page, panel, tint, violet
 
 from chb.figlib import FULL, figure
 
@@ -20,6 +20,6 @@ def cis_has_hands_trans_has_none(c):
     c.text((4.38, 0.55), r"\strut neighbours: two hands", gap=0)
     x, y, s = 11.13, 3.6, 1.45
     c.polygon([(x + a * 1.33 * s, y + b * 0.72 * s) for a, b in ((-1.02, -0.86), (1.02, -0.86), (1.02, 0.86), (-1.02, 0.86))], fill=tint("#0F766E", 0.8),
-              color="accent", width=0.8, layer=-1)
+              color="accent", width=0.8, layer=BACK)
     green(c, x, y, s=s, r=0.32)
     c.text((x, 0.55), r"\strut across: a mirror", gap=0)

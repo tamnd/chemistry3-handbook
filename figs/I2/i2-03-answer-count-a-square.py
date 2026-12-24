@@ -1,6 +1,7 @@
 """I2, Chapter 3, fig:cis-answer-square. Three forms on a square and two hands on a tetrahedron."""
 
 from _i2_03 import page, panel, square, tetrahedron
+from _i2_complex import TETRA, ball, centre, hashed, plain, wedge
 
 from chb.figlib import FULL, figure
 
@@ -27,7 +28,6 @@ def answer_count_a_square(c):
 
 def turned_over(c, x, y, s=1.35, r=0.32, m=0.3):
     """The picture in a mirror: left and right change places, and near and far stay."""
-    from _i2_complex import TETRA, ball, centre, hashed, plain, wedge
     at = [(x - s * u, y + s * v) for u, v in TETRA]
     hashed(c, (x, y), at[3], m, r)
     ball(c, at[3], "D", r)

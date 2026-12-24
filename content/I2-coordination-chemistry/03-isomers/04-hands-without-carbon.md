@@ -25,7 +25,7 @@ And here somebody comes in whom you know from Chapter 2. The hexol ion (@fig:lig
 Look at it from the middle cobalt. It has six oxygen neighbours, in three pairs. Each pair is tied together by an outer cobalt with its four ammonia. So $\ce{Co(OH)2(NH3)4}$ is a ligand with two hands. It does what en does, and there are three of them.
 
 ::: figure fig:cis-hexol {fig=i2-03-hexol-and-mirror width=1 interactive=hexol-and-mirror}
-The hexol ion and its mirror image. The places are from a crystal, and the second ion is computed with a mirror. The six oxygen atoms round the middle carry the blades, and an outer cobalt sits in each blade. Hydrogen atoms are left out. On the web page you turn the one on the right.
+The hexol ion and its mirror image. The places are from a crystal, and the second ion is computed with a mirror. The six oxygen atoms round the middle carry the blades, and an outer cobalt sits in each blade. The blue balls are the nitrogen atoms of the ammonia. Hydrogen atoms are left out. On the web page you turn the one on the right.
 :::
 
 Three blades on an octahedron: that is a propeller, and it must have two hands. The ion had been known since Jørgensen. In 1914 Werner took its salt apart into the two hands, and the title of his paper says why he did it: "on optical activity in compounds free of carbon" [@werner1914; @wikipediahexol2026]. It is known as the first compound with hands that was made without carbon [@wikipediaalfredwerner2026].

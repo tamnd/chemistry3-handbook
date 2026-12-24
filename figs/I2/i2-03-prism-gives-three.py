@@ -1,6 +1,6 @@
 """I2, Chapter 3, fig:cis-prism-three. Two B on a prism: on a triangle, on an upright edge, and slanted to the left or to the right."""
 
-from _i2_03 import forms, page, panel, prism
+from _i2_03 import BACK, forms, page, panel, prism
 
 from chb.figlib import FULL, figure
 
@@ -18,7 +18,7 @@ def prism_gives_three(c):
         if k < 2:
             panel(c, x - 1.6, 0.1, x + 1.6, 5.85)
         at = prism(c, x + 0.05, 3.25, "M", ["B" if i in pair else "A" for i in range(6)], s=1.1, r=0.32)
-        c.segment(at[pair[0]], at[pair[1]], color="#B45309", width=1.6, dash="dashed", layer=-1) if k > 1 else None
+        c.segment(at[pair[0]], at[pair[1]], color="#B45309", width=1.8, dash="dashed", layer=BACK) if k > 1 else None
         c.text((x, 1.0), r"\strut " + words, gap=0)
         c.text((x, 0.5), rf"\strut {n} pairs", gap=0, color="mutedtext")
     panel(c, 6.78, 0.1, 13.31, 5.85)

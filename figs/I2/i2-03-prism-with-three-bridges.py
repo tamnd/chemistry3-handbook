@@ -1,6 +1,6 @@
 """I2, Chapter 3, fig:cis-prism-bridges. Three blades on a prism in two ways, each with a mirror plane."""
 
-from _i2_03 import LEFT, bow, page, panel, prism, tint
+from _i2_03 import BACK, LEFT, bow, page, panel, prism, tint
 
 from chb.figlib import FULL, figure
 
@@ -30,7 +30,7 @@ def prism_with_three_bridges(c):
             top, bottom = mean(at[1], at[2]), mean(at[4], at[5])
             zone = [mean(top, at[0], 1.25), mean(at[0], top, 1.3), mean(at[3], bottom, 1.3), mean(bottom, at[3], 1.25)]
             zone = [(zone[0][0], zone[0][1] + 0.35), (zone[1][0], zone[1][1] + 0.35), (zone[2][0], zone[2][1] - 0.35), (zone[3][0], zone[3][1] - 0.35)]
-        c.polygon(zone, fill=PLANE, color="accent", width=0.8, layer=-1)
+        c.polygon(zone, fill=PLANE, color="accent", width=0.8, layer=BACK)
         for p, q in pairs:
             bow(c, at[p], at[q], (x, y), out=0.3, colour=LEFT, a=0.3, b=0.3, width=2.6)
         c.text((x + 0.1, 0.5), r"\strut the green plane is a mirror", gap=0, color="mutedtext")

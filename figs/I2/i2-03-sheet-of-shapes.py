@@ -2,7 +2,7 @@
 
 import math
 
-from _i2_03 import ACROSS, page, tint
+from _i2_03 import BACK, ACROSS, page, tint
 
 from chb.figlib import FULL, figure
 
@@ -14,12 +14,12 @@ def net(c, x, y, corners, faces, title, tx):
     """Full lines are cut, broken lines are folded. corners: name -> (place, number)."""
     count = {}
     for face in faces:
-        c.polygon([(x + corners[k][0][0], y + corners[k][0][1]) for k in face], fill=tint("#0F766E", 0.9), color=None, layer=-1)
+        c.polygon([(x + corners[k][0][0], y + corners[k][0][1]) for k in face], fill=tint("#0F766E", 0.9), color=None, layer=BACK)
         for p, q in zip(face, face[1:] + face[:1], strict=True):
             count[frozenset((p, q))] = count.get(frozenset((p, q)), 0) + 1
     for edge, n in count.items():
         p, q = (corners[k][0] for k in edge)
-        c.segment((x + p[0], y + p[1]), (x + q[0], y + q[1]), color="ink" if n == 1 else "mutedtext", width=1.5 if n == 1 else 1.0,
+        c.segment((x + p[0], y + p[1]), (x + q[0], y + q[1]), color="ink" if n == 1 else "mutedtext", width=1.5 if n == 1 else 1.2,
                   dash="solid" if n == 1 else "dashed")
     for (px, py), k in corners.values():
         c.circle((x + px, y + py), 0.21, fill="white", color="#475569", width=0.9)

@@ -23,9 +23,9 @@ def problem_count_by_turns(c):
             m = [sum(SMALL[i][z] for i in through) for z in (0, 1)]
             d = math.hypot(*m)
             u = (m[0] / d, m[1] / d)
-            c.segment((x - 1.18 * u[0], y - 1.18 * u[1]), (x + 1.18 * u[0], y + 1.18 * u[1]), color=HUE, width=1.8, dash="dashed")
+            c.segment((x - 1.1 * u[0], y - 1.1 * u[1]), (x + 1.1 * u[0], y + 1.1 * u[1]), color=HUE, width=1.8, dash="dashed")
             a = math.degrees(math.atan2(u[1], u[0]))
-            tip = (x + 1.18 * u[0], y + 1.18 * u[1])
+            tip = (x + 1.1 * u[0], y + 1.1 * u[1])
             sweep(c, tip, 0.22, a - part / 2, a + part / 2, colour=HUE, width=1.4)
         mini(c, x, y, ["A"] * 6, s=0.72, r=0.14)
         c.text((x, 1.05), r"\strut " + words, gap=0)
