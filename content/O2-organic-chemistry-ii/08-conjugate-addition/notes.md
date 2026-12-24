@@ -16,6 +16,10 @@ Many clear plastics, and the binder in many wall paints, are long chains of este
 
 The end product of propenal and glutathione can be measured in urine. People who smoke pass more of it than people who do not. But it is found in people who do not smoke as well, for food, air and the body itself bring some propenal [@stevens2008]. So the number speaks of the air, of the kitchen and of the body at once, and it takes care to tell them apart.
 
+## Where the charge maps come from
+
+The two maps of @fig:mic-plus-moves are calculated with the free program PySCF [@sun2026], in the way of volume O1. It gives the pull that a charge would feel on the skin of the molecule. The places of the atoms of propenal are measured [@cccbdbpropenal2022]. In the calculation the dipole moment of propenal is DDD D, and the measured one is 3.12 D. So the map is near the truth, but it belongs to a molecule that is far from all others.
+
 ## Where it goes
 
 Chapter 9 turns to a ring that has three C=C bonds and does not take a partner at any of them. In Chapter 14 the far end comes back in one line, and in Chapter 15 the pattern 1,5 is one of the cuts with which you plan a molecule. The chains that grow by the far end belong to volume M1. What decides which hand of a molecule forms is a matter of volume O5, and hard and soft get numbers in the Q volumes.

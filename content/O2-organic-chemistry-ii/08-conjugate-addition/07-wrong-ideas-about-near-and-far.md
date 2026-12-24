@@ -19,7 +19,7 @@ No. The hill and the valley are two numbers, and one does not follow from the ot
 ::: misconception mis:mic-new-name (A new name is not a new reaction)
 Michael, Robinson, Gilman, 1,4-addition: how many new reactions are there in this chapter?
 
-One. A pair goes to a poor carbon atom that lies two places further out. The rest is what you knew before. In a study, students who had to sort cards with reactions often put together what *looked* alike, and not what moves alike [@graulich2017]. The remedy is the word. Write it under the drawing before you read the name, and the ring of Robinson is a Michael addition and an aldol (@sec:mic-three-acts).
+One. A pair goes to a poor carbon atom that lies two places further out. The rest is what you knew before. In a study, students who were asked to sort mechanisms often did it by what the drawings *look* like [@graulich2017]. The remedy is the word. Write it under the drawing before you read the name, and the ring of Robinson is a Michael addition and an aldol (@sec:mic-three-acts).
 :::
 
 ::: misconception mis:mic-middle-carbon (There is no door in the middle)

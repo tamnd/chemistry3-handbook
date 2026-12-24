@@ -23,7 +23,7 @@ Three views of one event. The sting stops. A sulfur atom has made a bond to the 
 Take propenal and draw what you know about C=O (@fig:mic-plus-moves).
 
 ::: figure fig:mic-plus-moves {fig=o2-08-plus-moves-two-carbons width=1 interactive=enone-map-turn}
-One molecule, three drawings. In the second one the π pair of C=O has gone to oxygen. In the third one the pair of C=C has moved over, and now the plus stands at the beta carbon. Turn the molecule and compare its cloud with that of propene.
+One molecule, three drawings. In the second one the π pair of C=O has gone to oxygen. In the third one the pair of C=C has moved over, and now the plus stands at the beta carbon. Below are the calculated charge maps of propene and propenal, with the C=C at the left in both. Turn them and compare the left ends.
 :::
 
 1. The first drawing is the usual one.
