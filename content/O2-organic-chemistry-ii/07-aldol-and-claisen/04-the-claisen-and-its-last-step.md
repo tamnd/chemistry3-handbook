@@ -59,7 +59,7 @@ The energy is $-RT \ln K = -2.479 \times 11.97 = \qty{-29.7}{kJ/mol}$.
 
 So the last proton pulls all the others behind it. Each molecule of product that forms is caught as its enolate, and the balance before it has to make a new one. It is the trick of @sec:acy-with-base: there the proton of the acid ended the reaction, and here a proton on carbon does.
 
-This has a price. The last step uses up the base. In the aldol a little base goes round and round. In the Claisen each new molecule of product keeps one ethoxide, so there must be *one ethoxide for each molecule of product*. At the very end somebody adds a weak acid, and the enolate gets its proton back.
+This has a price. The last step uses up the base. In the aldol a little base goes round and round. In the Claisen each new molecule of product keeps one ethoxide, so there must be *one ethoxide for each molecule of product*. At the end somebody adds a weak acid, and the enolate gets its proton back.
 
 Why ethoxide, and not hydroxide, which is cheaper? Hydroxide would add to the ester itself, and the ester would become a carboxylate (@sec:acy-with-base). Ethoxide can do the same thing, but then an ethoxide leaves and an ethoxide has come, and nothing has changed. For this reason the base and the ester carry the same alcohol.
 

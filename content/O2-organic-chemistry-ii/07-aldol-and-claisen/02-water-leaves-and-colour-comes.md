@@ -54,7 +54,7 @@ When water has left, there is no OH to show you the place of the new bond. But t
 Ethanal has a single C=O. Its strong band lies far in the ultraviolet, below 200 nm, where the air itself takes the light. The eye sees nothing. In O1 and A2 you learned a rule: each double bond that joins the row moves the band to longer waves (@sec:cjg-step). The aldol reaction with loss of water does just this. Each time it adds a C=C to a row.
 
 ::: figure fig:ald-colour {fig=o2-07-longer-chain-more-colour width=1}
-Three rows and their strong bands. One C=O alone lies below 200 nm. A C=C beside it brings the band to about 210 nm. The dienone with a benzene ring at each end has it at 327 nm, and its right flank runs into the violet. The places are measured, and the shapes are drawn.
+Three rows and their strong bands. One C=O by itself lies below 200 nm. A C=C beside it brings the band to about 210 nm. The dienone with a benzene ring at each end has it at 327 nm, and its right flank runs into the violet. The places are measured, and the shapes are drawn.
 :::
 
 The smallest enone, but-3-en-2-one, has its band at 210 nm [@pubchem2026]. This is still far from visible light. But the enal has a $\ce{CH3}$ group at the end of its row, and the H atoms of this group are acids as well, for the row carries the pull of the C=O to them. So the next molecule of ethanal comes in there, and one more after it. The row grows. Long rows take violet and blue light, and the liquid looks yellow. This is the yellow of @fig:ald-three-views.

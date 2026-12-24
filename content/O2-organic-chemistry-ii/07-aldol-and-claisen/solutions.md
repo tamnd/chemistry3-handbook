@@ -126,7 +126,7 @@ B is right.
 
 ::: solution exr:ald-four-spots
 1. 88.1 is 3-hydroxybutanal, $\ce{C4H8O2}$. 116.2 is 3-hydroxy-2-methylpentanal, $\ce{C6H12O2}$. The two with 102.1, $\ce{C5H10O2}$, are 3-hydroxypentanal and 3-hydroxy-2-methylbutanal.
-2. The H atom of CHO sees the H atoms at the alpha carbon. In 3-hydroxypentanal there are two, so its line is split into three. In 3-hydroxy-2-methylbutanal there is one, so its line is split into two. (In the first one the two H atoms are not quite equal, and a good instrument shows more lines.)
+2. The H atom of CHO sees the H atoms at the alpha carbon. In 3-hydroxypentanal there are two, so its line is split into three. In 3-hydroxy-2-methylbutanal there is one, so its line is split into two. (In the first one the two H atoms are not fully equal, and a good instrument shows more lines.)
 3. 3-Hydroxybutanal has one such carbon atom, C3, and two forms. 3-Hydroxypentanal has one and two forms. 3-Hydroxy-2-methylbutanal has two, C2 and C3, and four forms. 3-Hydroxy-2-methylpentanal has two and four forms. Together $2 + 2 + 4 + 4 = 12$. For the drawing take 3-hydroxybutanal, once with the OH on a wedge and once with it on dashes.
 4. Mirror images go together. This makes $1 + 1 + 2 + 2 = 6$ spots at most.
 :::

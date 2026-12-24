@@ -97,6 +97,6 @@ Three aldehydes for @chk:ald-draw. Each of them meets a second molecule of its o
 1. Draw the aldol of each aldehyde in @fig:ald-check-draw with itself. How many carbon atoms does each product have?
 2. In which of the three products does the alpha carbon have no H left?
 3. Mark in $\ce{CH3CH(OH)CH2CHO}$ the carbon atoms of the giver and those of the taker.
-4. A friend says: "The OH of the aldol comes from the hydroxide, for that is what I put in." Which atom of which molecule is it really?
+4. A friend says: "The OH of the aldol comes from the hydroxide, for that is what I put in." Which atom of which molecule is it?
 5. A solution of the aldol of ethanal in water gets a little base. What do you find in it after a day, besides the aldol?
 :::
