@@ -103,14 +103,14 @@ def beads(c, at, kinds=SMALL, r=0.2, line=PROTEIN, width=2.0, bridges=((5, 13),)
     return at
 
 
-def ball(c, x, y, step=0.55, turn=0.0, r=None, cloud=True, line=PROTEIN):
+def ball(c, x, y, step=0.55, turn=0.0, r=None, cloud=True, line=PROTEIN, kinds=SMALL, bridges=((5, 13),)):
     """The folded chain on the ground of its outline."""
     at = places(x, y, step, turn)
     if cloud:
         t = np.linspace(0, 2 * math.pi, 7)[:6] + math.radians(turn)
         edge = np.array([(x + 2 * step * math.cos(a), y + 2 * step * math.sin(a)) for a in t])
         c.path(np.vstack([edge, edge[:1]]), color=tint(PROTEIN, 0.85), width=1.55 * step / (2.54 / 72.27), closed=True, fill=tint(PROTEIN, 0.85))
-    return beads(c, at, r=r or 0.36 * step, line=line)
+    return beads(c, at, kinds, r or 0.36 * step, line, bridges=bridges)
 
 
 def thread(c, points, colour=PROTEIN, width=2.0, halo=1.6, n=10):
@@ -166,7 +166,7 @@ def tube(c, ca, x, y, turn=0.0, tilt=0.0, scale=0.1, colour=PROTEIN, width=3.0, 
     for k in range(len(p) - 1):
         z = (p[k, 2] + p[k + 1, 2]) / 2
         t = (z - low) / (high - low)
-        shade = _mix("#FFFFFF", each[min(int(k / n + 0.5), len(ca) - 1)] if each else colour, 0.4 + 0.6 * t)
+        shade = _mix("#FFFFFF", each[min(int(k / n + 0.5), len(ca) - 1)] if each else colour, 0.72 + 0.28 * t if each else 0.4 + 0.6 * t)
         w = width * (0.75 + 0.5 * t)
 
         def piece(k=k, shade=shade, w=w):
@@ -177,6 +177,40 @@ def tube(c, ca, x, y, turn=0.0, tilt=0.0, scale=0.1, colour=PROTEIN, width=3.0, 
     for _, do in sorted([*parts, *extra], key=lambda q: q[0]):
         do()
     return on
+
+
+def coil(seed, n=124, pairs=()):
+    """A loose chain of n residues in space (Å), made by a small simulation with springs: neighbours stand 3.8 Å apart, no two come nearer than 5 Å, and the
+    pairs stand 5.5 Å apart. For drawings of open chains. The same seed gives the same chain."""
+    rng = np.random.default_rng(seed)
+    d = rng.normal(size=(n, 3))
+    for k in range(1, n):
+        d[k] = d[k] + 0.6 * d[k - 1]
+        d[k] /= np.linalg.norm(d[k])
+    p = 3.8 * np.cumsum(d, axis=0)
+    i, j = np.triu_indices(n, 2)
+    pi, pj = np.array([a - 1 for a, _ in pairs], int), np.array([b - 1 for _, b in pairs], int)
+    for step in range(900):
+        f = np.zeros_like(p)
+
+        def pull(a, b, length, strength, only=False):
+            v = p[b] - p[a]
+            r = np.linalg.norm(v, axis=1) + 1e-9
+            g = strength * (r - length) / r
+            if only:
+                g = np.where(r < length, g, 0)
+            np.add.at(f, a, g[:, None] * v)
+            np.add.at(f, b, -g[:, None] * v)
+        pull(np.arange(n - 1), np.arange(1, n), 3.8, 0.35)
+        pull(i, j, 5.0, 0.2, only=True)
+        if len(pi):
+            pull(pi, pj, 5.5, 0.05 + 0.2 * min(1, step / 500))
+        p += np.clip(f, -1.5, 1.5) + (0.25 * (1 - step / 700) if step < 700 else 0) * rng.normal(size=p.shape)
+    p -= p.mean(axis=0)
+    _, _, axes = np.linalg.svd(p, full_matrices=False)
+    if np.linalg.det(axes) < 0:
+        axes[2] *= -1
+    return p @ axes.T
 
 
 def energy(t, heat=HEAT, middle=MIDDLE):
@@ -195,5 +229,5 @@ def share(t, heat=HEAT, middle=MIDDLE):
 
 assert abs(share(335) - 0.5) < 1e-9 and round(100 * share(330), 1) == 7.0 and round(100 * share(340), 1) == 92.5
 
-__all__ = ["BRIDGES", "COLD", "DATA", "HEAT", "HOT", "MIDDLE", "OILY", "PALE", "PATH", "SMALL", "SULFUR", "along", "ball", "bead", "beads", "bridge", "energy", "open_share", "opened", "places", "ribonuclease", "rows",
+__all__ = ["BRIDGES", "COLD", "DATA", "HEAT", "HOT", "MIDDLE", "OILY", "PALE", "PATH", "SMALL", "SULFUR", "along", "ball", "bead", "beads", "bridge", "coil", "energy", "open_share", "opened", "places", "ribonuclease", "rows",
            "share", "spline", "thread", "tube", "turned", "ubiquitin"]
