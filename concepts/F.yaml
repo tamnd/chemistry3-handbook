@@ -1500,6 +1500,7 @@
 - id: checksum
   term:
     en: checksum
+    vi: tổng kiểm tra
   forms:
     en: [checksums]
   home: F5/13-one-command/03-a-number-for-a-file
@@ -1507,11 +1508,13 @@
 - id: version-control
   term:
     en: version control
+    vi: quản lí phiên bản
   home: F5/13-one-command/02-a-history-that-nobody-has-to-remember
   prerequisites: []
 - id: provenance
   term:
     en: provenance
+    vi: lai lịch
   home: F5/13-one-command/01-a-folder-that-explains-itself
   prerequisites: [raw-data, metadata]
 
