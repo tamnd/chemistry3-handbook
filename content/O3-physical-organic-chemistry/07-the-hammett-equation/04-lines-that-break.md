@@ -49,8 +49,8 @@ The bend opens downwards, like a hill or a frown (@fig:ham-in-a-row). You have m
 ::: law law:ham-bends (Two bends) {lean="none: a rule for two model cases, with its exceptions in the text"}
 Let a Hammett plot be made with the right ruler, and with *meta* and *para* guests only.
 
-- If it bends *upwards*, two ways compete, and the faster one wins at each end: the **mechanism** changes.
-- If it bends *downwards*, two steps stand in a row, and the slower one holds the rate at each end: the **slow step** changes, and the mechanism can be the same.
+- If it bends *upwards*, two ways compete, and the faster one wins at each end: the *mechanism* changes.
+- If it bends *downwards*, two steps stand in a row, and the slower one holds the rate at each end: the *slow step* changes, and the mechanism can be the same.
 :::
 
 You do not have to learn this by heart. Ask "do rates add, or do times add?", and draw two crossing lines. Side by side: go along the top. In a row: go along the bottom.

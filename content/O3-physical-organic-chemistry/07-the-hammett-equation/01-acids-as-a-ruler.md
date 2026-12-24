@@ -22,10 +22,10 @@ Here are the constants of ten such acids in water at 25 °C [@roberts1977]. They
 The strongest acid of the table is eleven times as strong as the weakest. All of them are weak acids, and all of them do the same thing. The guests decide only how much.
 
 ::: figure fig:ham-ten-acids {fig=o3-07-ten-acids-in-order width=1}
-The acids of the table on one line. Each large mark is a factor of ten. The tick in the middle is benzoic acid itself.
+The acids of the table on one line. The same distance is the same factor everywhere. The tall mark is benzoic acid itself.
 :::
 
-@fig:ham-ten-acids has them on a line in powers of ten. Look at the methoxy group, $\ce{OCH3}$. In the *meta* place it makes the acid stronger, and in the *para* place it makes it weaker. The same guest pulls from one chair and pushes from the next. We come back to this.
+@fig:ham-ten-acids has them on one line. Look at the methoxy group, $\ce{OCH3}$. In the *meta* place it makes the acid stronger, and in the *para* place it makes it weaker. The same guest pulls from one chair and pushes from the next. We come back to this.
 
 ## A number for a guest {#sec:ham-sigma}
 
@@ -61,12 +61,12 @@ The tables of the textbooks have more guests than ours, and their numbers can di
 | $\ce{H}$ | 0 | 0 | $\ce{NO2}$ | +0.71 | +0.78 |
 
 ::: figure fig:ham-sigma-ruler {fig=o3-07-sigma-ruler width=1}
-The ruler. *Meta* guests stand above the line and *para* guests below it. A thin line joins the two places of one guest.
+The ruler. *Meta* guests stand above the line and *para* guests below it. A thin line leads from each guest to its place.
 :::
 
 ## The same guest in two chairs {#sec:ham-two-chairs}
 
-@fig:ham-sigma-ruler shows it in one look: many guests have two places that lie far apart. For methoxy the thin line even crosses the zero. How can one group pull from *meta* and push from *para*?
+@fig:ham-sigma-ruler shows it in one look: many guests have two places that lie far apart. The two places of methoxy even lie on the two sides of zero. How can one group pull from *meta* and push from *para*?
 
 ::: figure fig:ham-meta-para {fig=o3-07-why-meta-and-para-differ width=1}
 Two roads from a guest to the acid group. Above, the pull along the bonds and through the space: it works from both places. Below, a pair of the oxygen atom spreads over the ring: it makes the carbon atoms *ortho* and *para* to the guest richer, and the *meta* atoms not.

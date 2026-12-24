@@ -138,9 +138,11 @@ The distance of each *ortho* ester from the line. To the left it is slower than 
 
 ## Longer ones
 
-::: solution exr:ham-derive-line
-*Hint.* Write the two energies below each other, start and pass, and take the difference before you put in any logarithm.
+::: hint exr:ham-derive-line
+Write the two energies below each other, start and pass, and take the difference before you put in any logarithm.
+:::
 
+::: solution exr:ham-derive-line
 *(a)* A pulling guest has $\sigma > 0$, and a minus is $q < 0$. Then $-c\sigma q$ is positive, so the energy would go *up*. This is wrong. The formula must be $\delta G = +c\,\sigma q$.
 
 *(b)* Start: $c\sigma q_\mathrm{start} + b$. Pass: $c\sigma q_\ddagger + b$. The difference is $\delta\Delta G^\ddagger = c\sigma\,\Delta q$ with $\Delta q = q_\ddagger - q_\mathrm{start}$, and $b$ is gone. With $\delta\Delta G^\ddagger = -RT\ln(k/k_0)$ you get
@@ -152,9 +154,11 @@ At $\sigma = 0$ it is zero, and it is proportional to σ.
 *(d)* For example the distance between the charge and the ring, and the solvent, both hidden in $c$. Also the way in which the charge spreads into the ring, for which one number σ is not enough. And a guest can shift the pass itself.
 :::
 
-::: solution exr:ham-derive-u
-*Hint.* For (b) the derivative of $10^{a\sigma}$ is $a\ln 10 \cdot 10^{a\sigma}$. For (c) write $\lg(1/x)$.
+::: hint exr:ham-derive-u
+For (b) the derivative of $10^{a\sigma}$ is $a\ln 10 \cdot 10^{a\sigma}$. For (c) write $\lg(1/x)$.
+:::
 
+::: solution exr:ham-derive-u
 *(a)* At zero both powers are 1, and $\tfrac12(1 + 1) = 1$. Far to the left $10^{-2\sigma}$ is much the larger one, and the slope is −2. Far to the right it is +1.
 
 *(b)* The derivative is zero when $2 \times 10^{-2\sigma} = 10^{\sigma}$, so $10^{3\sigma} = 2$ and $\sigma = \tfrac13\lg 2 = 0.100$. There $k/k_0 = \tfrac12(0.630 + 1.260) = 0.945$.
@@ -164,9 +168,11 @@ At $\sigma = 0$ it is zero, and it is proportional to σ.
 *(d)* No. The model never goes below 0.945, because the plain chloride is already near the bottom of the valley. To reach 0.54 at 0.39 the first way would have to do most of the work for the plain chloride. Put a share $a$ for it: $a\,10^{-2\sigma} + (1 - a)10^{\sigma}$. With $a = 0.5$ you get 1.3 at $\sigma = 0.39$, and with $a = 1$ you get 0.17. So the two ways are not equally wide at $\sigma = 0$. And *para* bromo with 1.10 at 0.23 does not fit any smooth curve through the others. These seven points hold more than a model of two lines.
 :::
 
-::: solution exr:ham-two-ch2-away
-*Hint.* One $\ce{CH2}$ takes a certain *share* away, not a certain amount.
+::: hint exr:ham-two-ch2-away
+One $\ce{CH2}$ takes a certain *share* away, not a certain amount.
+:::
 
+::: solution exr:ham-two-ch2-away
 *(a)* If each $\ce{CH2}$ lets the same share through, the slope is $0.49^2 = 0.24$. This is a guess, not a measurement.
 
 *(b)* $10^{0.78} = 6.0$ times, $10^{0.49 \times 0.78} = 2.4$ times, and $10^{0.24 \times 0.78} = 1.5$ times.
@@ -176,9 +182,11 @@ At $\sigma = 0$ it is zero, and it is proportional to σ.
 *(d)* Larger. The road through space gets longer with each group, but a chain bends, and it can bring the acid group back towards the ring. A share that goes past the bonds is not halved by each bond.
 :::
 
-::: solution exr:ham-second-parameter
-*Hint.* Count what the fit may choose: with one slope two numbers, with two slopes three.
+::: hint exr:ham-second-parameter
+Count what the fit may choose: with one slope two numbers, with two slopes three.
+:::
 
+::: solution exr:ham-second-parameter
 *(a)* With one slope and one height, $6 - 2 = 4$ points are free. The rest is 0.074, so a useless list takes away about $0.074/4 = 0.019$ on average. The second slope took away $0.074 - 0.061 = 0.013$. A list of random numbers would have done as well.
 
 *(b)* $0.074/4 = 0.019$ and $0.061/3 = 0.020$. In this measure the simple fit is a little better.
@@ -188,9 +196,11 @@ At $\sigma = 0$ it is zero, and it is proportional to σ.
 *(d)* Guests with much of one road and little of the other. *Meta* guests have the pull with hardly any spread, the trimethylammonium group has a pull and no spread, and *para* amino has a large spread and a small pull. In the table of six the two columns grow together, so the fit can hardly tell them apart.
 :::
 
-::: solution exr:ham-sentence-in-a-paper
-*Hint.* Take σ = −0.17, 0 and 0.23.
+::: hint exr:ham-sentence-in-a-paper
+Take σ = −0.17, 0 and 0.23.
+:::
 
+::: solution exr:ham-sentence-in-a-paper
 *(a)* $\rho = -0.94 \pm 0.14$ (three points, $R^2 = 0.98$).
 
 *(b)* $12.7 \times 0.139 = 1.8$, so the range goes from −2.7 to +0.8. Not even the sign is certain. The large $R^2$ means little with three points.
