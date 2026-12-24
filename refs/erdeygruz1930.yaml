@@ -1,0 +1,14 @@
+key: erdeygruz1930
+type: article
+authors: [T. Erdey-Grúz, M. Volmer]
+title: "Zur Theorie der Wasserstoff Überspannung"
+journal: Zeitschrift für Physikalische Chemie
+volume: 150A
+number: 1
+year: 1930
+pages: "203-213"
+doi: 10.1515/zpch-1930-15020
+open: false
+note: Only the title and the place were read, at Crossref.
+uses:
+  P7/07: "The date and the title of the paper on hydrogen, in the notes. No statement rests on it."
