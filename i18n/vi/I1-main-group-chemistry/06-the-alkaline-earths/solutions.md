@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-odd-one
-1. Các câu 1, 3 và 4: bốn phân tử nước, một oxide phản ứng với acid *và* với base mạnh, và một chloride gồm các chuỗi. Hai câu còn lại đúng với cả nhóm.
+1. Các câu 1, 3 và 4: bốn phân tử nước, một oxide phản ứng với acid *và* với base mạnh, và một chloride gồm các mạch. Hai câu còn lại đúng với cả nhóm.
 2. Ví dụ: nó có bốn láng giềng chứ không phải sáu, và nước quanh nó có tính acid vì lực hút lên electron mạnh như thế. Electron dùng chung trong chloride là sự thật thứ ba.
 3. Người ta đã đổi việc hoặc đổi chỗ ở. Không ai nối căn bệnh với thứ bụi ngày xưa, trừ khi có người giữ danh sách công nhân suốt hàng chục năm.
 4. Beryllium làm cửa sổ: nó có 4 electron và để tia đi qua. Barium cho thức uống: nó có 56 electron và chặn tia, và sulfate của nó không tan.

@@ -1,0 +1,78 @@
+# F7, chapter 7. Bromine pentafluoride and allene after one of their eight moves. The still picture is figs/F7/f7-07-square-and-allene.py.
+# The broken rings show the old places, and the red dot shows where one atom went. The eight moves have the same order for both molecules.
+uses: space
+inputs:
+  - key: thing
+    label: {en: "Molecule (1 pyramid on a square, 2 allene)", vi: "Phân tử (1 hình chóp trên hình vuông, 2 allene)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: do
+    label: {en: "Move (0 none, 1 and 2 quarter, 3 half turn, 4 to 7 the others)", vi: "Phép (0 không, 1 và 2 góc vuông, 3 nửa vòng, 4 đến 7 các phép khác)"}
+    min: 0
+    max: 7
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: pair
+    label: {en: "Number for the pair x and y", vi: "Con số của cặp x và y"}
+    digits: 0
+  - key: up
+    label: {en: "Number for the upright arrow z", vi: "Con số của mũi tên thẳng đứng z"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is done yet. Choose the seven moves in turn, first for the pyramid and then for allene."
+    vi: "Chưa làm gì cả. Hãy lần lượt chọn bảy phép, trước hết cho hình chóp, sau đó cho allene."
+  stays:
+    en: "The upright arrow stands as before. The pair x and y has the same number for both molecules."
+    vi: "Mũi tên thẳng đứng vẫn như trước. Cặp x và y có cùng con số ở cả hai phân tử."
+  over:
+    en: "This move exchanges the two ends of allene, so the upright arrow gets −1. The pair x and y has the same number as in the pyramid."
+    vi: "Phép này đổi chỗ hai đầu của allene, nên mũi tên thẳng đứng nhận −1. Cặp x và y có cùng con số như ở hình chóp."
+checks:
+  - in: {thing: 1, do: 0, turn: 0, tilt: 0}
+    out: {pair: 2, up: 1, say: start}
+  - in: {thing: 1, do: 1, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 1, do: 2, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 1, do: 3, turn: 0, tilt: 0}
+    out: {pair: -2, up: 1, say: stays}
+  - in: {thing: 1, do: 4, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 1, do: 5, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 1, do: 6, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 1, do: 7, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 2, do: 0, turn: 0, tilt: 0}
+    out: {pair: 2, up: 1, say: start}
+  - in: {thing: 2, do: 1, turn: 0, tilt: 0}
+    out: {pair: 0, up: -1, say: over}
+  - in: {thing: 2, do: 2, turn: 0, tilt: 0}
+    out: {pair: 0, up: -1, say: over}
+  - in: {thing: 2, do: 3, turn: 0, tilt: 0}
+    out: {pair: -2, up: 1, say: stays}
+  - in: {thing: 2, do: 4, turn: 0, tilt: 0}
+    out: {pair: 0, up: -1, say: over}
+  - in: {thing: 2, do: 5, turn: 0, tilt: 0}
+    out: {pair: 0, up: -1, say: over}
+  - in: {thing: 2, do: 6, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}
+  - in: {thing: 2, do: 7, turn: 0, tilt: 0}
+    out: {pair: 0, up: 1, say: stays}

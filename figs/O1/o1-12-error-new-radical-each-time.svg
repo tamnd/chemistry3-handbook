@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-12-error-new-radical-each-time from figs/O1/o1-12-error-new-radical-each-time.py, function error_new; fig:rad-error-new -->
-<metadata id="m3-figure">{"name": "o1-12-error-new-radical-each-time", "source": "figs/O1/o1-12-error-new-radical-each-time.py", "function": "error_new", "labels": ["fig:rad-error-new"], "sha256": "d0055520195aa82e662e63939d090321a5a0ee6cc26144378924f5ceef5fc8af", "kind": "drawing", "alt": "Above, a wrong picture: three times a photon makes a chlorine atom, the atom turns into a methyl radical, and behind each methyl radical stands a question mark. Below, one photon makes one chlorine atom. A line goes on from the chlorine atom to a methyl radical, to a chlorine atom, to a methyl radical and to a chlorine atom, and on to thousands of turns."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-error-new-radical-each-time", "source": "figs/O1/o1-12-error-new-radical-each-time.py", "function": "error_new", "labels": ["fig:rad-error-new"], "sha256": "fc4bf770bac3fb09e5659232ed47a7b8204055231a9b6b82658f60666b193be8", "kind": "drawing", "alt": "Above, a wrong picture: three times a photon makes a chlorine atom, the atom turns into a methyl radical, and behind each methyl radical stands a question mark. Below, one photon makes one chlorine atom. A line goes on from the chlorine atom to a methyl radical, to a chlorine atom, to a methyl radical and to a chlorine atom, and on to thousands of turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

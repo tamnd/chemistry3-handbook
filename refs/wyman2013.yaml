@@ -1,0 +1,15 @@
+key: wyman2013
+type: article
+authors: [Chris Wyman, Peter-Pike Sloan, Peter Shirley]
+title: Simple Analytic Approximations to the CIE XYZ Color Matching Functions
+journal: Journal of Computer Graphics Techniques
+year: 2013
+volume: "2"
+issue: "2"
+pages: 1-11
+url: https://jcgt.org/published/0002/02/01/
+accessed: 2026-12-24
+open: true
+note: "Short formulas for the three curves that say how much each wavelength counts for the eye. Licence CC BY-ND 3.0, so the book uses the numbers of the formulas and copies no picture. We compared the formulas with the table of the CIE: the largest difference is 0.024."
+uses:
+  I2/05: "The formulas with which every colour in the chapter is computed from a spectrum."

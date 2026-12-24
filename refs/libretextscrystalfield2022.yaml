@@ -10,3 +10,5 @@ open: true
 note: "Table 22.5 has the gaps of many complexes in cm-1. The page takes them from Shriver, Atkins and Langford, Inorganic Chemistry, second edition, 1994, which nobody has opened for this book. The foot of the page says that its licence is not declared, so the book cites single values and copies no table, sentence or drawing."
 uses:
   I2/04: "The gaps of titanium, vanadium, chromium, iron, cobalt and nickel with water and other ligands."
+  I2/05: "The gaps of complexes with other ligands, other charges and heavier metals."
+  I2/08: "The gaps of chromium with eight ligands, of cobalt with ammonia, cyanide and fluoride, and of vanadium with water."
