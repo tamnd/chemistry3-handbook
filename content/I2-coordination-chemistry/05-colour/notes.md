@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The first row of ligands was made with cobalt. In 1938 Ryutaro Tsuchida published the first of his papers on the light that complexes take, in English, in the journal of the Chemical Society of Japan [@tsuchida1938]. We have read only its title and the record of the publisher. So we do not tell you here which ligands he had, or what he thought about the reason.
+The first row of ligands was made with cobalt. In 1938 Ryutaro Tsuchida published the first of his papers on the light that complexes take, in the journal of the Chemical Society of Japan [@tsuchida1938]. We have read only its title and the record of the publisher. So we do not tell you here which ligands he had, or what he thought about the reason.
 
 Notice the year. Hans Bethe's paper on ions in crystals was nine years old by then (@sec:cfs-alone and the notes of Chapter 4 tell of it). The row was found as a row, from spectra, and it is still used in this way: first the list, and then the reason.
 :::

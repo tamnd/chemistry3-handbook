@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure i2-05-check-what-colour from figs/I2/i2-05-check-what-colour.py, function check_what_colour; no label -->
-<metadata id="m3-figure">{"name": "i2-05-check-what-colour", "source": "figs/I2/i2-05-check-what-colour.py", "function": "check_what_colour", "labels": [], "sha256": "e27384808b94ab33f2f0706b832f786c86254972403aba484a4949d0eadf4c01", "kind": "spectrum", "alt": "Three spectra from 400 to 700 nm with the rainbow below. A: one band with its top at 450 nm. B: one band with its top at 540 nm. C: two bands, with their tops at 430 and at 640 nm."}</metadata>
+<!-- figure i2-05-check-what-colour from figs/I2/i2-05-check-what-colour.py, function check_what_colour; fig:hue-check-colour -->
+<metadata id="m3-figure">{"name": "i2-05-check-what-colour", "source": "figs/I2/i2-05-check-what-colour.py", "function": "check_what_colour", "labels": ["fig:hue-check-colour"], "sha256": "e27384808b94ab33f2f0706b832f786c86254972403aba484a4949d0eadf4c01", "kind": "spectrum", "alt": "Three spectra from 400 to 700 nm with the rainbow below. A: one band with its top at 450 nm. B: one band with its top at 540 nm. C: two bands, with their tops at 430 and at 640 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

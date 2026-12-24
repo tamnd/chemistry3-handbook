@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
-<!-- figure i2-05-series-is-not-charge from figs/I2/i2-05-series-is-not-charge.py, function series_is_not_charge; no label -->
-<metadata id="m3-figure">{"name": "i2-05-series-is-not-charge", "source": "figs/I2/i2-05-series-is-not-charge.py", "function": "series_is_not_charge", "labels": [], "sha256": "326667112775604e307b14b0383dbb79c542986188780d97088f1cf176070aa4", "kind": "drawing", "alt": "A table with seven ligands in the order of the gap on chromium. Chloride, charge 1 minus, 13,000. Fluoride, 1 minus, 16,050. Water, 0, 17,400. Oxalate, 2 minus, 17,544. Ammonia, 0, 21,500. Cyanide, 1 minus, 26,600. Carbon monoxide, 0, 34,150, with chromium(0)."}</metadata>
+<!-- figure i2-05-series-is-not-charge from figs/I2/i2-05-series-is-not-charge.py, function series_is_not_charge; fig:hue-charge-table -->
+<metadata id="m3-figure">{"name": "i2-05-series-is-not-charge", "source": "figs/I2/i2-05-series-is-not-charge.py", "function": "series_is_not_charge", "labels": ["fig:hue-charge-table"], "sha256": "326667112775604e307b14b0383dbb79c542986188780d97088f1cf176070aa4", "kind": "drawing", "alt": "A table with seven ligands in the order of the gap on chromium. Chloride, charge 1 minus, 13,000. Fluoride, 1 minus, 16,050. Water, 0, 17,400. Oxalate, 2 minus, 17,544. Ammonia, 0, 21,500. Cyanide, 1 minus, 26,600. Carbon monoxide, 0, 34,150, with chromium(0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

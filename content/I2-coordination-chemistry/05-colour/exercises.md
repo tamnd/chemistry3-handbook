@@ -100,7 +100,7 @@ In a museum hangs an old card, behind glass. A picture on it was printed with co
 1. Which complex of @fig:hue-cobalt-two fits the pink, and which the blue? What did the damp air bring?
 2. The blue looks much stronger than the pink, and the card holds the same amount of cobalt. Why?
 3. Which gap is larger, that of the pink ion or that of the blue one? The gaps are 9300 and 3300. Why does it make no sense to say "blue light has more energy, so the blue ion has the larger gap"?
-4. The card stays behind its glass, and the museum tells nobody to rub on it. Read the lines on cobalt(II) chloride in @sec:hue-hazards and give the reason.
+4. The card stays behind its glass, and nobody touches it. The notes of this chapter have the hazard lines of cobalt(II) chloride (@sec:hue-hazards). Read them and give the reason.
 :::
 
 ::: exercise exr:hue-photons {level=2 kind=estimation}

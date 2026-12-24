@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.22pt" height="198.07pt" viewBox="0 0 370.22 198.07">
-<!-- figure i2-05-mix-of-ligands from figs/I2/i2-05-mix-of-ligands.py, function mix_of_ligands; no label -->
-<metadata id="m3-figure">{"name": "i2-05-mix-of-ligands", "source": "figs/I2/i2-05-mix-of-ligands.py", "function": "mix_of_ligands", "labels": [], "sha256": "7d9f333c0c78a0d5c11339e7e6b7c8e0c5cc7f461ec33420e36a740d13ffea50", "kind": "graph", "alt": "A straight line for the gap of nickel(II) against the number of ammonia, from 0 to 6. It goes from 8500 per centimetre for six water to 10,750 for six ammonia. The two ends are full points, measured. The five points between are open, a guess. Below stand small drawings of the complexes with 0, 2, 4 and 6 ammonia."}</metadata>
+<!-- figure i2-05-mix-of-ligands from figs/I2/i2-05-mix-of-ligands.py, function mix_of_ligands; fig:hue-mix -->
+<metadata id="m3-figure">{"name": "i2-05-mix-of-ligands", "source": "figs/I2/i2-05-mix-of-ligands.py", "function": "mix_of_ligands", "labels": ["fig:hue-mix"], "sha256": "7d9f333c0c78a0d5c11339e7e6b7c8e0c5cc7f461ec33420e36a740d13ffea50", "kind": "graph", "alt": "A straight line for the gap of nickel(II) against the number of ammonia, from 0 to 6. It goes from 8500 per centimetre for six water to 10,750 for six ammonia. The two ends are full points, measured. The five points between are open, a guess. Below stand small drawings of the complexes with 0, 2, 4 and 6 ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

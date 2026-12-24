@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
-<!-- figure i2-05-permanganate-has-no-d from figs/I2/i2-05-permanganate-has-no-d.py, function permanganate_has_no_d; no label -->
-<metadata id="m3-figure">{"name": "i2-05-permanganate-has-no-d", "source": "figs/I2/i2-05-permanganate-has-no-d.py", "function": "permanganate_has_no_d", "labels": [], "sha256": "1e25512a59297401cb5c4aac661de2c1b75b091d86d52364052b8b913b3624ab", "kind": "drawing", "alt": "A table with six ions. Titanium(III) with water: one d electron, pale violet, a jump inside the d shelves. Manganese(II) with water: five, nearly no colour, a spin must turn. Zinc(II) with water: ten, no colour, no free place. Aluminium(III) with water: none, no colour, no electron to lift. Chromate: no d electron, strong yellow, an electron comes from oxygen. Permanganate: no d electron, strong violet, an electron comes from oxygen."}</metadata>
+<!-- figure i2-05-permanganate-has-no-d from figs/I2/i2-05-permanganate-has-no-d.py, function permanganate_has_no_d; fig:hue-no-d -->
+<metadata id="m3-figure">{"name": "i2-05-permanganate-has-no-d", "source": "figs/I2/i2-05-permanganate-has-no-d.py", "function": "permanganate_has_no_d", "labels": ["fig:hue-no-d"], "sha256": "1e25512a59297401cb5c4aac661de2c1b75b091d86d52364052b8b913b3624ab", "kind": "drawing", "alt": "A table with six ions. Titanium(III) with water: one d electron, pale violet, a jump inside the d shelves. Manganese(II) with water: five, nearly no colour, a spin must turn. Zinc(II) with water: ten, no colour, no free place. Aluminium(III) with water: none, no colour, no electron to lift. Chromate: no d electron, strong yellow, an electron comes from oxygen. Permanganate: no d electron, strong violet, an electron comes from oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

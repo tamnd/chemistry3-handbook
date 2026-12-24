@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure i2-05-warm-ruby from figs/I2/i2-05-warm-ruby.py, function warm_ruby; no label -->
-<metadata id="m3-figure">{"name": "i2-05-warm-ruby", "source": "figs/I2/i2-05-warm-ruby.py", "function": "warm_ruby", "labels": [], "sha256": "a647a569fed0f2e74ef7b3b40a183c70ec8ee21b92f22b48446f80dbe82a0bf1", "kind": "spectrum", "alt": "Three measured curves of one ruby from 400 to 700 nm at 27, 300 and 600 degrees Celsius. The top of the first band moves from 562 over 568 to 578 nm and the bands become wider. On the right three squares with the computed colour of a thick layer: red at 27 degrees, grey-brown at 300, greenish grey at 600."}</metadata>
+<!-- figure i2-05-warm-ruby from figs/I2/i2-05-warm-ruby.py, function warm_ruby; fig:hue-warm -->
+<metadata id="m3-figure">{"name": "i2-05-warm-ruby", "source": "figs/I2/i2-05-warm-ruby.py", "function": "warm_ruby", "labels": ["fig:hue-warm"], "sha256": "a647a569fed0f2e74ef7b3b40a183c70ec8ee21b92f22b48446f80dbe82a0bf1", "kind": "spectrum", "alt": "Three measured curves of one ruby from 400 to 700 nm at 27, 300 and 600 degrees Celsius. The top of the first band moves from 562 over 568 to 578 nm and the bands become wider. On the right three squares with the computed colour of a thick layer: red at 27 degrees, grey-brown at 300, greenish grey at 600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

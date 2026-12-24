@@ -14,7 +14,7 @@ The light of a screen, drawn as a model, and which of its three lights are on fo
 
 Write a prediction first, and do it before you read on. You look through blue water at a red, a green, a blue and a white square. The square that gets darkest will be the ______ one, because ______. The white square will look ______.
 
-::: lab lab:hue-water-before-screen (Coloured water before four squares) {kind=home kit=kitchen,pharmacy materials="food-colour 1 mL, water"}
+::: lab lab:hue-water-before-screen (Coloured water before four squares) {kind=home kit=kitchen,pharmacy materials="food-colour 1 mL, water, safety-glasses"}
 
 The lab takes about 20 minutes, by yourself or with a second person. You need safety glasses, a clear glass with straight walls, a tray, a phone, a pen and paper for a label, water, and a small bottle of blue food colour.
 

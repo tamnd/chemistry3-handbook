@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
-<!-- figure i2-05-titanium-band from figs/I2/i2-05-titanium-band.py, function titanium_band; no label -->
-<metadata id="m3-figure">{"name": "i2-05-titanium-band", "source": "figs/I2/i2-05-titanium-band.py", "function": "titanium_band", "labels": [], "sha256": "389a232848edbc8b8a64bbfa7312ee2e7aba8b6c2acc3c5e40426f0aa08694bc", "kind": "spectrum", "alt": "Left: a broad hill above the axis from 400 to 700 nm, with its top at 493 nm, and below it the rainbow behind such a solution: violet and red are left. Below it two pink squares, computed for a thin and a thick layer. Right: a photograph of a test tube with a deep blue-violet solution."}</metadata>
+<!-- figure i2-05-titanium-band from figs/I2/i2-05-titanium-band.py, function titanium_band; fig:hue-titanium -->
+<metadata id="m3-figure">{"name": "i2-05-titanium-band", "source": "figs/I2/i2-05-titanium-band.py", "function": "titanium_band", "labels": ["fig:hue-titanium"], "sha256": "389a232848edbc8b8a64bbfa7312ee2e7aba8b6c2acc3c5e40426f0aa08694bc", "kind": "spectrum", "alt": "Left: a broad hill above the axis from 400 to 700 nm, with its top at 493 nm, and below it the rainbow behind such a solution: violet and red are left. Below it two pink squares, computed for a thin and a thick layer. Right: a photograph of a test tube with a deep blue-violet solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

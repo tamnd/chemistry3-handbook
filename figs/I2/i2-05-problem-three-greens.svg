@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure i2-05-problem-three-greens from figs/I2/i2-05-problem-three-greens.py, function problem_three_greens; no label -->
-<metadata id="m3-figure">{"name": "i2-05-problem-three-greens", "source": "figs/I2/i2-05-problem-three-greens.py", "function": "problem_three_greens", "labels": [], "sha256": "566f35ea4bf3845f848526c803c005050a3bd91032ae52e50d1927f4bbbbe232", "kind": "spectrum", "alt": "Three drawings from 400 to 700 nm with the rainbow below. J: one hill at 520 nm, the upright axis says light taken away. K: two hills, at 430 and at 640 nm, the axis says light taken away. L: the same hill as in J, but the axis says light that is left."}</metadata>
+<!-- figure i2-05-problem-three-greens from figs/I2/i2-05-problem-three-greens.py, function problem_three_greens; fig:hue-three-greens -->
+<metadata id="m3-figure">{"name": "i2-05-problem-three-greens", "source": "figs/I2/i2-05-problem-three-greens.py", "function": "problem_three_greens", "labels": ["fig:hue-three-greens"], "sha256": "566f35ea4bf3845f848526c803c005050a3bd91032ae52e50d1927f4bbbbe232", "kind": "spectrum", "alt": "Three drawings from 400 to 700 nm with the rainbow below. J: one hill at 520 nm, the upright axis says light taken away. K: two hills, at 430 and at 640 nm, the axis says light taken away. L: the same hill as in J, but the axis says light that is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

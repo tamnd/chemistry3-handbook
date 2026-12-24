@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
-<!-- figure i2-05-seven-tubes from figs/I2/i2-05-seven-tubes.py, function seven_tubes; no label -->
-<metadata id="m3-figure">{"name": "i2-05-seven-tubes", "source": "figs/I2/i2-05-seven-tubes.py", "function": "seven_tubes", "labels": [], "sha256": "4b718200a1b7d59122c0ea952b4bcb08019c67ca1c1de342c6749122535f70cb", "kind": "photograph", "alt": "Above: a photograph of seven test tubes with cobalt(II) chloride in water, from pale pink on the left to a dark red that is nearly black on the right. Below: seven squares, computed from one measured spectrum for thicker and thicker layers, from pale pink to dark red."}</metadata>
+<!-- figure i2-05-seven-tubes from figs/I2/i2-05-seven-tubes.py, function seven_tubes; fig:hue-tubes -->
+<metadata id="m3-figure">{"name": "i2-05-seven-tubes", "source": "figs/I2/i2-05-seven-tubes.py", "function": "seven_tubes", "labels": ["fig:hue-tubes"], "sha256": "4b718200a1b7d59122c0ea952b4bcb08019c67ca1c1de342c6749122535f70cb", "kind": "photograph", "alt": "Above: a photograph of seven test tubes with cobalt(II) chloride in water, from pale pink on the left to a dark red that is nearly black on the right. Below: seven squares, computed from one measured spectrum for thicker and thicker layers, from pale pink to dark red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

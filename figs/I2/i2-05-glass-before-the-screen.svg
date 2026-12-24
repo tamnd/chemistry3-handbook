@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure i2-05-glass-before-the-screen from figs/I2/i2-05-glass-before-the-screen.py, function glass_before_the_screen; no label -->
-<metadata id="m3-figure">{"name": "i2-05-glass-before-the-screen", "source": "figs/I2/i2-05-glass-before-the-screen.py", "function": "glass_before_the_screen", "labels": [], "sha256": "8c3c65b5b159d6723da362ad5532943c565d070648068e8320104c4e2a8ce2c2", "kind": "apparatus", "alt": "From left to right: a phone that stands upright on the table and shows a red, a green, a blue and a white square; before it, on a tray, a glass with light coloured water and a label with the words LAB, do not drink; on the right an eye that looks through the glass. The phone has no cable and stands beside the tray, not on it."}</metadata>
+<!-- figure i2-05-glass-before-the-screen from figs/I2/i2-05-glass-before-the-screen.py, function glass_before_the_screen; fig:hue-glass -->
+<metadata id="m3-figure">{"name": "i2-05-glass-before-the-screen", "source": "figs/I2/i2-05-glass-before-the-screen.py", "function": "glass_before_the_screen", "labels": ["fig:hue-glass"], "sha256": "8c3c65b5b159d6723da362ad5532943c565d070648068e8320104c4e2a8ce2c2", "kind": "apparatus", "alt": "From left to right: a phone that stands upright on the table and shows a red, a green, a blue and a white square; before it, on a tray, a glass with light coloured water and a label with the words LAB, do not drink; on the right an eye that looks through the glass. The phone has no cable and stands beside the tray, not on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure i2-05-six-chromium-ions from figs/I2/i2-05-six-chromium-ions.py, function six_chromium_ions; no label -->
-<metadata id="m3-figure">{"name": "i2-05-six-chromium-ions", "source": "figs/I2/i2-05-six-chromium-ions.py", "function": "six_chromium_ions", "labels": [], "sha256": "14906609a691354397176760eec30744a37d5ee5254a6db89532816b0f475942", "kind": "spectrum", "alt": "Six rows above one axis from 10,000 to 30,000 per centimetre, with the rainbow under it from red to violet. Each row has one hill, the first band of a complex of chromium(III): chloride at 13,000, fluoride at 16,050, water at 17,400, ammonia at 21,500, en at 21,600 and cyanide at 26,600."}</metadata>
+<!-- figure i2-05-six-chromium-ions from figs/I2/i2-05-six-chromium-ions.py, function six_chromium_ions; fig:hue-six-chromium -->
+<metadata id="m3-figure">{"name": "i2-05-six-chromium-ions", "source": "figs/I2/i2-05-six-chromium-ions.py", "function": "six_chromium_ions", "labels": ["fig:hue-six-chromium"], "sha256": "14906609a691354397176760eec30744a37d5ee5254a6db89532816b0f475942", "kind": "spectrum", "alt": "Six rows above one axis from 10,000 to 30,000 per centimetre, with the rainbow under it from red to violet. Each row has one hill, the first band of a complex of chromium(III): chloride at 13,000, fluoride at 16,050, water at 17,400, ammonia at 21,500, en at 21,600 and cyanide at 26,600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

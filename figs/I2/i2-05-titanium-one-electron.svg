@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure i2-05-titanium-one-electron from figs/I2/i2-05-titanium-one-electron.py, function titanium_one_electron; no label -->
-<metadata id="m3-figure">{"name": "i2-05-titanium-one-electron", "source": "figs/I2/i2-05-titanium-one-electron.py", "function": "titanium_one_electron", "labels": [], "sha256": "8e2ec47e236236b9a4b78a9a8b3ed9ebded29e0753e2eab839a85ac2fae62812", "kind": "energy-profile", "alt": "Two pictures of the shelves of titanium(III). Left: one electron on the lower shelf of three, the upper shelf of two is empty, and an arrow of blue-green light comes. Right: the electron stands on the upper shelf and the light is gone. The gap is 20,300 per centimetre."}</metadata>
+<!-- figure i2-05-titanium-one-electron from figs/I2/i2-05-titanium-one-electron.py, function titanium_one_electron; fig:hue-one-electron -->
+<metadata id="m3-figure">{"name": "i2-05-titanium-one-electron", "source": "figs/I2/i2-05-titanium-one-electron.py", "function": "titanium_one_electron", "labels": ["fig:hue-one-electron"], "sha256": "8e2ec47e236236b9a4b78a9a8b3ed9ebded29e0753e2eab839a85ac2fae62812", "kind": "energy-profile", "alt": "Two pictures of the shelves of titanium(III). Left: one electron on the lower shelf of three, the upper shelf of two is empty, and an arrow of blue-green light comes. Right: the electron stands on the upper shelf and the light is gone. The gap is 20,300 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

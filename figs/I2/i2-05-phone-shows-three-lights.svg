@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i2-05-phone-shows-three-lights from figs/I2/i2-05-phone-shows-three-lights.py, function phone_shows_three_lights; no label -->
-<metadata id="m3-figure">{"name": "i2-05-phone-shows-three-lights", "source": "figs/I2/i2-05-phone-shows-three-lights.py", "function": "phone_shows_three_lights", "labels": [], "sha256": "b0791266ab187bdd9f989805ced8e36e391dea7bbbd1e45f95f7e664ce094a60", "kind": "spectrum", "alt": "Left: a model of the light of a screen: three hills, a blue one near 455 nm, a green one near 530 nm and a red one near 625 nm, with little light between. Right: which hills are on for four squares: red has only red; green only green; yellow has red and green; white has all three."}</metadata>
+<!-- figure i2-05-phone-shows-three-lights from figs/I2/i2-05-phone-shows-three-lights.py, function phone_shows_three_lights; fig:hue-screen -->
+<metadata id="m3-figure">{"name": "i2-05-phone-shows-three-lights", "source": "figs/I2/i2-05-phone-shows-three-lights.py", "function": "phone_shows_three_lights", "labels": ["fig:hue-screen"], "sha256": "b0791266ab187bdd9f989805ced8e36e391dea7bbbd1e45f95f7e664ce094a60", "kind": "spectrum", "alt": "Left: a model of the light of a screen: three hills, a blue one near 455 nm, a green one near 530 nm and a red one near 625 nm, with little light between. Right: which hills are on for four squares: red has only red; green only green; yellow has red and green; white has all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

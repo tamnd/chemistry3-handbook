@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
-<!-- figure i2-05-check-fourth-stone from figs/I2/i2-05-check-fourth-stone.py, function check_fourth_stone; no label -->
-<metadata id="m3-figure">{"name": "i2-05-check-fourth-stone", "source": "figs/I2/i2-05-check-fourth-stone.py", "function": "check_fourth_stone", "labels": [], "sha256": "fc56ed9928c6300c61dd969e2a0dbd5ad338d59b5be1805c6027cc5f7531b6e0", "kind": "spectrum", "alt": "A measured spectrum from 400 to 700 nm with two broad hills. The first has its top at 414 nm, the second at 596 nm. Between them, near 490 nm, little is taken, and at 700 nm also little."}</metadata>
+<!-- figure i2-05-check-fourth-stone from figs/I2/i2-05-check-fourth-stone.py, function check_fourth_stone; fig:hue-check-stone -->
+<metadata id="m3-figure">{"name": "i2-05-check-fourth-stone", "source": "figs/I2/i2-05-check-fourth-stone.py", "function": "check_fourth_stone", "labels": ["fig:hue-check-stone"], "sha256": "fc56ed9928c6300c61dd969e2a0dbd5ad338d59b5be1805c6027cc5f7531b6e0", "kind": "spectrum", "alt": "A measured spectrum from 400 to 700 nm with two broad hills. The first has its top at 414 nm, the second at 596 nm. Between them, near 490 nm, little is taken, and at 700 nm also little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

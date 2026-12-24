@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
-<!-- figure i2-05-tetrahedron-has-no-centre from figs/I2/i2-05-tetrahedron-has-no-centre.py, function tetrahedron_has_no_centre; no label -->
-<metadata id="m3-figure">{"name": "i2-05-tetrahedron-has-no-centre", "source": "figs/I2/i2-05-tetrahedron-has-no-centre.py", "function": "tetrahedron_has_no_centre", "labels": [], "sha256": "fd3a83aca2be0030282df8ef99cd1d7faf0b66f082728a6d5cf1366cfb4e391e", "kind": "three-views", "alt": "Three views of two solutions of cobalt(II). What you see: a pink liquid and a deep blue liquid in closed vessels. What the particles do: a cobalt with six water, each across from another one, and a cobalt with four chloride, where nothing stands across. What the symbols say: the formulas with six water and with four chloride, and the strengths 5 and several hundred."}</metadata>
+<!-- figure i2-05-tetrahedron-has-no-centre from figs/I2/i2-05-tetrahedron-has-no-centre.py, function tetrahedron_has_no_centre; fig:hue-cobalt-two -->
+<metadata id="m3-figure">{"name": "i2-05-tetrahedron-has-no-centre", "source": "figs/I2/i2-05-tetrahedron-has-no-centre.py", "function": "tetrahedron_has_no_centre", "labels": ["fig:hue-cobalt-two"], "sha256": "fd3a83aca2be0030282df8ef99cd1d7faf0b66f082728a6d5cf1366cfb4e391e", "kind": "three-views", "alt": "Three views of two solutions of cobalt(II). What you see: a pink liquid and a deep blue liquid in closed vessels. What the particles do: a cobalt with six water, each across from another one, and a cobalt with four chloride, where nothing stands across. What the symbols say: the formulas with six water and with four chloride, and the strengths 5 and several hundred."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

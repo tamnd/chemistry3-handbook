@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure i2-05-error-colour-taken from figs/I2/i2-05-error-colour-taken.py, function error_colour_taken; no label -->
-<metadata id="m3-figure">{"name": "i2-05-error-colour-taken", "source": "figs/I2/i2-05-error-colour-taken.py", "function": "error_colour_taken", "labels": [], "sha256": "027240cb3039d0b92fe795288fa342b4eed01794bd6d5e76ead0f48c2e6e37ab", "kind": "drawing", "alt": "Two boxes with the same purple glass. Left, with a cross: a purple arrow ends in the glass, and the words are: it takes purple light. Right, with a hook: a green arrow ends in the glass, and a red and a blue arrow come out; the words are: it takes green light, and the rest looks purple."}</metadata>
+<!-- figure i2-05-error-colour-taken from figs/I2/i2-05-error-colour-taken.py, function error_colour_taken; fig:hue-error -->
+<metadata id="m3-figure">{"name": "i2-05-error-colour-taken", "source": "figs/I2/i2-05-error-colour-taken.py", "function": "error_colour_taken", "labels": ["fig:hue-error"], "sha256": "027240cb3039d0b92fe795288fa342b4eed01794bd6d5e76ead0f48c2e6e37ab", "kind": "drawing", "alt": "Two boxes with the same purple glass. Left, with a cross: a purple arrow ends in the glass, and the words are: it takes purple light. Right, with a hook: a green arrow ends in the glass, and a red and a blue arrow come out; the words are: it takes green light, and the rest looks purple."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

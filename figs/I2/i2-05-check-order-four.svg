@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure i2-05-check-order-four from figs/I2/i2-05-check-order-four.py, function check_order_four; no label -->
-<metadata id="m3-figure">{"name": "i2-05-check-order-four", "source": "figs/I2/i2-05-check-order-four.py", "function": "check_order_four", "labels": [], "sha256": "edb020a4910b7f917898cc650dca919c01cf4c723277a2c82385ebc0816f9ae8", "kind": "drawing", "alt": "Two columns of four cards. Left: 1, chromium with three en. 2, chromium with six fluoride. 3, chromium with six cyanide. 4, chromium with six water. Right: A, first band at 376 nm. B, 463 nm. C, 575 nm. D, 623 nm."}</metadata>
+<!-- figure i2-05-check-order-four from figs/I2/i2-05-check-order-four.py, function check_order_four; fig:hue-check-order -->
+<metadata id="m3-figure">{"name": "i2-05-check-order-four", "source": "figs/I2/i2-05-check-order-four.py", "function": "check_order_four", "labels": ["fig:hue-check-order"], "sha256": "edb020a4910b7f917898cc650dca919c01cf4c723277a2c82385ebc0816f9ae8", "kind": "drawing", "alt": "Two columns of four cards. Left: 1, chromium with three en. 2, chromium with six fluoride. 3, chromium with six cyanide. 4, chromium with six water. Right: A, first band at 376 nm. B, 463 nm. C, 575 nm. D, 623 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

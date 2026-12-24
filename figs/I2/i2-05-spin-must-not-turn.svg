@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure i2-05-spin-must-not-turn from figs/I2/i2-05-spin-must-not-turn.py, function spin_must_not_turn; no label -->
-<metadata id="m3-figure">{"name": "i2-05-spin-must-not-turn", "source": "figs/I2/i2-05-spin-must-not-turn.py", "function": "spin_must_not_turn", "labels": [], "sha256": "fb2b60983f067ac46f512610cf487b8f6a03fad87b9ca87ac97dcc056ab54891", "kind": "energy-profile", "alt": "Left: manganese(II), five electrons, one in each of the five orbitals, all arrows up. Right: one electron went from the lower shelf to the upper one. All upper places have an arrow up already, so it stands there as an arrow down, in red: its spin has turned. A cross stands on the way."}</metadata>
+<!-- figure i2-05-spin-must-not-turn from figs/I2/i2-05-spin-must-not-turn.py, function spin_must_not_turn; fig:hue-spin -->
+<metadata id="m3-figure">{"name": "i2-05-spin-must-not-turn", "source": "figs/I2/i2-05-spin-must-not-turn.py", "function": "spin_must_not_turn", "labels": ["fig:hue-spin"], "sha256": "fb2b60983f067ac46f512610cf487b8f6a03fad87b9ca87ac97dcc056ab54891", "kind": "energy-profile", "alt": "Left: manganese(II), five electrons, one in each of the five orbitals, all arrows up. Right: one electron went from the lower shelf to the upper one. All upper places have an arrow up already, so it stands there as an arrow down, in red: its spin has turned. A cross stands on the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

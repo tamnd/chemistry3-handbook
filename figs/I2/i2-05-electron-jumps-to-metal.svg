@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i2-05-electron-jumps-to-metal from figs/I2/i2-05-electron-jumps-to-metal.py, function electron_jumps_to_metal; no label -->
-<metadata id="m3-figure">{"name": "i2-05-electron-jumps-to-metal", "source": "figs/I2/i2-05-electron-jumps-to-metal.py", "function": "electron_jumps_to_metal", "labels": [], "sha256": "48db17c14e26059f4383fdf7a9e7584194cbbd91ef4eeadced4da671bc801e65", "kind": "energy-profile", "alt": "Two boxes. Left, inside the metal: one electron goes from the lower d shelf to the upper d shelf by a short arrow. Right, from ligand to metal: the full shelf of the ligands lies lower, both d shelves are empty, and a long arrow goes from the ligand shelf to the lower d shelf."}</metadata>
+<!-- figure i2-05-electron-jumps-to-metal from figs/I2/i2-05-electron-jumps-to-metal.py, function electron_jumps_to_metal; fig:hue-jump -->
+<metadata id="m3-figure">{"name": "i2-05-electron-jumps-to-metal", "source": "figs/I2/i2-05-electron-jumps-to-metal.py", "function": "electron_jumps_to_metal", "labels": ["fig:hue-jump"], "sha256": "48db17c14e26059f4383fdf7a9e7584194cbbd91ef4eeadced4da671bc801e65", "kind": "energy-profile", "alt": "Two boxes. Left, inside the metal: one electron goes from the lower d shelf to the upper d shelf by a short arrow. Right, from ligand to metal: the full shelf of the ligands lies lower, both d shelves are empty, and a long arrow goes from the ligand shelf to the lower d shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

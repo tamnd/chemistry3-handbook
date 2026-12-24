@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure i2-05-sheet-titanium from figs/I2/i2-05-sheet-titanium.py, function sheet_titanium; no label -->
-<metadata id="m3-figure">{"name": "i2-05-sheet-titanium", "source": "figs/I2/i2-05-sheet-titanium.py", "function": "sheet_titanium", "labels": [], "sha256": "d4cf4f2a94124175bc431d73ecffb532f01590c9538deade43df728f6526aabb", "kind": "spectrum", "alt": "A sheet to fill in. Left: the model band of titanium(III) with six water above a rainbow from 400 to 700 nm, with thin lines at each 20 nm and no number at the top. Right: five empty lines: top in nm, gap per centimetre, gap in kJ per mole, colour that is taken, colour that is left."}</metadata>
+<!-- figure i2-05-sheet-titanium from figs/I2/i2-05-sheet-titanium.py, function sheet_titanium; fig:hue-sheet-titanium -->
+<metadata id="m3-figure">{"name": "i2-05-sheet-titanium", "source": "figs/I2/i2-05-sheet-titanium.py", "function": "sheet_titanium", "labels": ["fig:hue-sheet-titanium"], "sha256": "d4cf4f2a94124175bc431d73ecffb532f01590c9538deade43df728f6526aabb", "kind": "spectrum", "alt": "A sheet to fill in. Left: the model band of titanium(III) with six water above a rainbow from 400 to 700 nm, with thin lines at each 20 nm and no number at the top. Right: five empty lines: top in nm, gap per centimetre, gap in kJ per mole, colour that is taken, colour that is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure i2-05-problem-three-solutions from figs/I2/i2-05-problem-three-solutions.py, function problem_three_solutions; no label -->
-<metadata id="m3-figure">{"name": "i2-05-problem-three-solutions", "source": "figs/I2/i2-05-problem-three-solutions.py", "function": "problem_three_solutions", "labels": [], "sha256": "1c19c55fa09b5523bd5f2ad15eee3e6214139ee27cb25f37bd6117592e536cb3", "kind": "spectrum", "alt": "Three measured spectra from 350 to 750 nm, each drawn to its own height. 1: one hill with its top at 510 nm. 2: a high hill at 375 nm that has nearly ended at 500 nm. 3: nearly nothing up to 600 nm, then a rise up to the end of the axis at 750 nm."}</metadata>
+<!-- figure i2-05-problem-three-solutions from figs/I2/i2-05-problem-three-solutions.py, function problem_three_solutions; fig:hue-three-solutions -->
+<metadata id="m3-figure">{"name": "i2-05-problem-three-solutions", "source": "figs/I2/i2-05-problem-three-solutions.py", "function": "problem_three_solutions", "labels": ["fig:hue-three-solutions"], "sha256": "1c19c55fa09b5523bd5f2ad15eee3e6214139ee27cb25f37bd6117592e536cb3", "kind": "spectrum", "alt": "Three measured spectra from 350 to 750 nm, each drawn to its own height. 1: one hill with its top at 510 nm. 2: a high hill at 375 nm that has nearly ended at 500 nm. 3: nearly nothing up to 600 nm, then a rise up to the end of the axis at 750 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

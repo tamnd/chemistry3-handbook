@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i2-05-row-of-metals from figs/I2/i2-05-row-of-metals.py, function row_of_metals; no label -->
-<metadata id="m3-figure">{"name": "i2-05-row-of-metals", "source": "figs/I2/i2-05-row-of-metals.py", "function": "row_of_metals", "labels": [], "sha256": "3c6f5b3ee52ecb8d5434ecadc7ff0f34d2e394c91dfc81081257bfa93b689fef", "kind": "graph", "alt": "Bars for the gap with six water. Ions with 2+: vanadium 12,600, chromium 13,900, manganese 8500, iron 10,400, cobalt 9300, nickel 8500, copper 12,400. Ions with 3+: titanium 20,300, vanadium 18,900, chromium 17,400, manganese 21,000, iron 14,300. Chromium 2+, copper 2+ and manganese 3+ are only outlined, because their octahedron is stretched."}</metadata>
+<!-- figure i2-05-row-of-metals from figs/I2/i2-05-row-of-metals.py, function row_of_metals; fig:hue-metals -->
+<metadata id="m3-figure">{"name": "i2-05-row-of-metals", "source": "figs/I2/i2-05-row-of-metals.py", "function": "row_of_metals", "labels": ["fig:hue-metals"], "sha256": "3c6f5b3ee52ecb8d5434ecadc7ff0f34d2e394c91dfc81081257bfa93b689fef", "kind": "graph", "alt": "Bars for the gap with six water. Ions with 2+: vanadium 12,600, chromium 13,900, manganese 8500, iron 10,400, cobalt 9300, nickel 8500, copper 12,400. Ions with 3+: titanium 20,300, vanadium 18,900, chromium 17,400, manganese 21,000, iron 14,300. Chromium 2+, copper 2+ and manganese 3+ are only outlined, because their octahedron is stretched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

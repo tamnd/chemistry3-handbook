@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure i2-05-from-nm-to-kj from figs/I2/i2-05-from-nm-to-kj.py, function from_nm_to_kj; no label -->
-<metadata id="m3-figure">{"name": "i2-05-from-nm-to-kj", "source": "figs/I2/i2-05-from-nm-to-kj.py", "function": "from_nm_to_kj", "labels": [], "sha256": "f44f8d4bec9759564c92eb83895d5259b2b0f43111c2f0a5999c5ec999fd0b81", "kind": "graph", "alt": "Three scales under one another, with the energy growing to the right. Above: the wavelength from 800 to 350 nm, with a rainbow under it. Middle: the wavenumber from 12,000 to 28,000 per centimetre. Below: the energy from 150 to 325 kJ per mole. One upright line goes through 493 nm, 20,300 per centimetre and 243 kJ per mole."}</metadata>
+<!-- figure i2-05-from-nm-to-kj from figs/I2/i2-05-from-nm-to-kj.py, function from_nm_to_kj; fig:hue-three-scales -->
+<metadata id="m3-figure">{"name": "i2-05-from-nm-to-kj", "source": "figs/I2/i2-05-from-nm-to-kj.py", "function": "from_nm_to_kj", "labels": ["fig:hue-three-scales"], "sha256": "f44f8d4bec9759564c92eb83895d5259b2b0f43111c2f0a5999c5ec999fd0b81", "kind": "graph", "alt": "Three scales under one another, with the energy growing to the right. Above: the wavelength from 800 to 350 nm, with a rainbow under it. Middle: the wavenumber from 12,000 to 28,000 per centimetre. Below: the energy from 150 to 325 kJ per mole. One upright line goes through 493 nm, 20,300 per centimetre and 243 kJ per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
