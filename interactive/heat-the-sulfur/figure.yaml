@@ -19,22 +19,22 @@ readout:
     unit: "%"
     digits: 0
   - key: chains
-    label: {en: "Sulfur in chains", vi: "Lưu huỳnh ở dạng chuỗi"}
+    label: {en: "Sulfur in chains", vi: "Lưu huỳnh ở dạng mạch"}
     unit: "%"
     digits: 0
 say:
   below:
     en: "Below the floor of 159 °C all is rings in this model. The liquid is yellow and flows well."
-    vi: "Theo mô hình này, dưới ngưỡng 159 °C tất cả đều là vòng. Chất lỏng có màu vàng và dễ chảy."
+    vi: "Theo mô hình này, dưới nhiệt độ sàn 159 °C tất cả đều là vòng. Chất lỏng có màu vàng và dễ chảy."
   stiff:
     en: "A few rings have opened and taken in others. The chains are long, and the liquid is stiff."
-    vi: "Một vài vòng đã mở ra và nối thêm các vòng khác. Các chuỗi dài, và chất lỏng trở nên đặc quánh."
+    vi: "Một vài vòng đã mở ra và nối thêm các vòng khác. Các mạch dài, và chất lỏng trở nên đặc quánh."
   more:
     en: "More of the sulfur is in chains now, but each chain is shorter."
-    vi: "Bây giờ có nhiều lưu huỳnh ở dạng chuỗi hơn, nhưng mỗi chuỗi lại ngắn hơn."
+    vi: "Bây giờ có nhiều lưu huỳnh ở dạng mạch hơn, nhưng mỗi mạch lại ngắn hơn."
   hot:
     en: "The chains are much shorter than at 190 °C, and the liquid is thin again. It is dark red."
-    vi: "Các chuỗi ngắn hơn nhiều so với ở 190 °C, và chất lỏng lại loãng ra. Nó có màu đỏ sẫm."
+    vi: "Các mạch ngắn hơn nhiều so với ở 190 °C, và chất lỏng lại loãng ra. Nó có màu đỏ sẫm."
 # From a second program (Python). By hand at 200 degrees Celsius, as in the example of the chapter: 68 percent in rings and 32 percent in chains.
 checks:
   - in: {t: 140}

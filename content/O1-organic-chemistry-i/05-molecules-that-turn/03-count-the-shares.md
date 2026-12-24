@@ -8,13 +8,17 @@ Back to the ten photographs. You know the valleys of butane now, a low one and t
 
 You have the tool already. In @der:cha-boltzmann the chance to find a molecule in one arrangement falls with its energy, by the factor $\mathrm{e}^{-E/(RT)}$ for one mole. We call this factor the *weight* of the shape.
 
-::: derivation der:trn-share-of-a-shape (The share of a shape) {lean="none: a rule for a crowd of molecules, from the law of Boltzmann"}
+::: derivation der:trn-share-of-a-shape (The share of a shape)
 1. A molecule has some conformers, numbered 1, 2, 3 and so on. Give the lowest one the energy 0, and call the energies of the others $E_1, E_2, \ldots$ above it, for one mole.
 2. We take all valleys as equally wide. Then each conformer counts as one arrangement, and the chance to find a molecule in conformer $i$ goes as its weight
 <!-- chb:allow U004 the energy is given for one mole of molecules -->
 $$ w_i = \mathrm{e}^{-E_i/(RT)}. $$
 3. Each molecule is in one of the valleys, so all chances together are 1. We get this when we divide by the sum of all weights. The share of conformer $i$ is
 $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
+:::
+
+::: lean der:trn-share-of-a-shape
+**A computer checked this.** Lean checked @eq:trn-share for any number of conformers. The shares add up to 1, and the lower of two conformers always has the larger share. It also checked that the ratio of two shares needs only the difference of their energies. So you may count the energy from any zero you like. Two things went in as they are: the law of Boltzmann, and that all valleys are equally wide.
 :::
 
 If several conformers have the same energy, each of them stands in the sum by itself. Butane has two gauche forms, a left one and a right one, so the weight of gauche stands there twice. To forget the second one is the most common mistake in this sum.

@@ -1,0 +1,11 @@
+key: cccbdbcarbon2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for carbon dioxide"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=124389&charge=0
+accessed: 2026-12-24
+open: true
+note: The wave numbers of the motions of carbon dioxide, 1333, 2349 and 667 (the last one twice), from Herzberg 1945, and its constant of turning, 0.39021 per centimetre, from Herzberg 1966.
+uses:
+  P6/05: "The three steps of the shaking of carbon dioxide and its constant of turning."
