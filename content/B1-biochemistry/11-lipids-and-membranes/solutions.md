@@ -99,11 +99,11 @@ A thing that swells in water needs a wall that holds something back. It need not
 :::
 
 ::: answer exr:lip-one-double-bond
-Four H atoms less, −4.03 g/mol. 1 °C. Up. Smaller.
+Four H atoms less, −4.03 g/mol. −17 °C, 72 degrees lower. Up. Smaller.
 :::
 
 ::: solution exr:lip-one-double-bond
-*(1)* Each double bond costs two hydrogen atoms. Two tails lose four, $4 \times 1.008 = 4.03$ g/mol. The signs have a bend in each line. *(2)* 1 °C, 54 degrees lower. *(3)* It goes up again, to a value between 1 °C and 55 °C. A *trans* double bond keeps the chain nearly straight, and the chain packs better than a bent one. *(4)* Smaller. A bend in the middle leaves two short straight pieces of nine carbon atoms. A bend near the end leaves one long straight piece, and this can pack almost as before.
+*(1)* Each double bond costs two hydrogen atoms. Two tails lose four, $4 \times 1.008 = 4.03$ g/mol. The signs have a bend in each line. *(2)* −17 °C, and this is $55 + 17 = 72$ degrees lower. *(3)* It goes up again, to a value between −17 °C and 55 °C. A *trans* double bond keeps the chain nearly straight, and the chain packs better than a bent one. *(4)* Smaller. A bend in the middle leaves two short straight pieces of nine carbon atoms. A bend near the end leaves one long straight piece, and this can pack almost as before.
 
 We give the reason from the shape. We did not look up values for part 4.
 :::

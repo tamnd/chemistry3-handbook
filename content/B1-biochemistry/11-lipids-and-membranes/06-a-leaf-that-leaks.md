@@ -22,13 +22,13 @@ An adult cuts the cabbage and pours the warm water. The adult washes the knife a
 - *Safety glasses* for everybody at the table, because salt water burns in an eye. Wear old clothes or an apron, because the dye leaves stains.
 - *Frozen piece.* Take it with a spoon, and not with wet fingers.
 - *No child under six years and no pet* is in the room until all is put away.
-- *Clear up.* The pieces go into the bin for food, and the water goes into the sink. Wash the cups, the spoon, the sieve and the plate with soap. Wipe the floor if it is wet. Wash your hands.
+- *Throw away and wash.* The pieces go into the bin for food, and the water goes into the sink. Wash the cups, the jug, the spoon, the sieve and the plate with soap. Wipe the floor if it is wet. Wash your hands.
 - *In an eye:* rinse at once with running water, and somebody else calls while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
 - *Call the emergency number at once* when somebody chokes, cannot breathe, has a swollen face or a seizure, cannot be awakened, or may have swallowed a battery.
 - Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
-You need two leaves of red cabbage, a ruler, a knife, five small clear cups of plastic, a tablespoon, a sieve, salt, a thermometer and white paper. The evening before takes 10 minutes, and the day itself takes one hour.
+You need two leaves of red cabbage, a ruler, a knife, five small clear cups of plastic, a jug with a scale in mL, a tablespoon, a sieve, salt, a thermometer and white paper. The evening before takes 10 minutes, and the day itself takes one hour.
 
 **The evening before.**
 
@@ -39,8 +39,8 @@ You need two leaves of red cabbage, a ruler, a knife, five small clear cups of p
 **The day.**
 
 4. Rinse the 30 squares once more. Put ten squares into each of three cups. Mark the cups "cold", "warm" and "salt".
-5. Stir 10 g of salt, about half a tablespoon, into 100 mL of cold water, until it is gone.
-6. All put on safety glasses. Put the frozen squares into the last clean cup and mark it "frozen". Pour 100 mL of cold water into "cold" and into "frozen", and the salt water into "salt". The adult pours 100 mL of warm water into "warm" and measures its temperature.
+5. All put on safety glasses. Measure 100 mL of cold water in the jug. Stir 10 g of salt, about half a tablespoon, into it, until the salt is gone. Pour this salt water into "salt" and rinse the jug.
+6. Put the frozen squares into the last clean cup and mark it "frozen". Pour 100 mL of cold water into "cold" and 100 mL into "frozen". The adult pours 100 mL of warm water into "warm" and measures its temperature.
 7. Look at the clock. Put white paper behind the cups. Take a photograph after 5, 15 and 30 minutes, each time from the same place.
 8. After 30 minutes take the squares out. Stir each water once. Order the cups from pale to strong, and write the order down. Feel a cold square and a thawed one: which is stiff?
 9. Clear up as the box says.

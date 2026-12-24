@@ -97,7 +97,7 @@ For @exr:lip-raisin. Three glasses with one raisin each, at the start. Nobody me
 **Change one bond, on paper.** A phospholipid has two straight tails with 18 carbon atoms. Its sheet turns stiff at 55 °C (the table in @sec:lip-cold).
 
 1. Put a *cis* double bond into the middle of each tail. Draw both molecules as signs. How many hydrogen atoms are missing, and by how much does the molar mass change?
-2. At which temperature does the new sheet turn stiff, by the table?
+2. At which temperature does the new sheet turn stiff, by the table, and how many degrees lower is this?
 3. Now make the double bonds *trans*. In which direction does the temperature go, compared with part 2? Give a reason from the shape.
 4. Put the bend close to the end of the tail, not in the middle. Do you expect a larger or a smaller effect? Say why.
 :::

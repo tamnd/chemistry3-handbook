@@ -15,7 +15,7 @@ In @fig:lip-atoms no tail is straight and no two are alike. Heads stand higher a
 In a liquid the molecules change their places. A lipid changes places with a neighbour some millions of times in a second [@wikipediabilayer2026]. It stays in its layer and wanders (@fig:lip-sea).
 
 ::: figure fig:lip-sea {fig=b1-11-sea-of-two-layers width=1}
-One marked lipid at five moments. The sheet looks the same each time, and the marked molecule is always somewhere else, but in the same layer. Drawn from the side. The path is invented for this page.
+One marked lipid at five moments. The sheet looks the same each time, and the marked molecule is always somewhere else, but in the same layer. Drawn from the side. Only the upper layer has a marked lipid here. The path is invented for this page.
 :::
 
 How far does it get? A wandering molecule covers a mean distance $L$ on a surface in the time $t = L^2/(4D)$. In a fluid sheet $D$ is about 1 µm²/s [@bionumberslateral2026]. For $L = 2$ µm, the length of our bacterium, this gives $t = 1$ s. From one end of the cell to the other in the time of one word!
@@ -34,7 +34,7 @@ How far does it get? A wandering molecule covers a mean distance $L$ on a surfac
 Times of one lipid on a scale of powers of ten. Each line on the scale is a factor of ten. For the change of the layer the measured values run from hours to more than a month.
 :::
 
-Why is it so slow across? The head must go through the oil. A head has two charges and its water, and the oil has nothing to offer for them. You will meet the same reason in @sec:lip-ions. The numbers depend on the lipid and on the method. For one lipid two groups found 8.5 hours and 140 hours, and for the lipid of @fig:lip-phospholipid one group found more than 1000 hours [@nguyen2019].
+Why is it so slow across? The head must go through the oil. A head has two charges and its water, and the oil has nothing to offer for them. You will meet the same reason in @sec:lip-ions. A small molecule can slip through a gap between the tails, but a whole lipid must push the tails away. The numbers depend on the lipid and on the method. For one lipid two groups found 8.5 hours and 140 hours, and for the lipid of @fig:lip-phospholipid one group found more than 1000 hours [@nguyen2019].
 
 This slowness is useful. The two layers of a cell can have different lipids, and it stays so for a long time. In a human red cell the inner and the outer layer are different [@wikipediabilayer2026].
 
@@ -62,12 +62,12 @@ Cool a sheet of one pure lipid. At a certain temperature the tails line up, and 
 | 14 carbon atoms, straight | 23 °C |
 | 16 carbon atoms, straight | 41 °C |
 | 18 carbon atoms, straight | 55 °C |
-| 18 carbon atoms, one *cis* double bond | 1 °C |
-| 18 carbon atoms, two *cis* double bonds | −53 °C |
+| 18 carbon atoms, one *cis* double bond in the middle | −17 °C |
+| 18 carbon atoms, two *cis* double bonds | about −53 °C |
 
-Table: Where a sheet of one lipid changes from fluid to stiff [@wikipediabilayerphase2026].
+Table: Where a sheet of one lipid changes from fluid to stiff. The row with one double bond is measured in [@fosella2025], the others are from [@wikipediabilayerphase2026].
 
-Two more carbon atoms are worth 14 to 18 degrees. One bend is worth 54 degrees in the other direction, nearly the same number as for the free acids in @fig:lip-fats. The first bend does most of the work, again.
+Two more carbon atoms are worth 14 to 18 degrees. One bend in the middle is worth 72 degrees in the other direction, and the second only about 36 more. The first bend does most of the work.
 
 ::: figure fig:lip-stiff {fig=b1-11-stiff-in-the-cold width=1}
 Order of the tails against temperature, a sketch for this page. The curve with a jump belongs to a sheet of one lipid. The curve without a jump belongs to a mixed sheet with cholesterol. Only the temperature of the jump, 41 °C, is measured.
