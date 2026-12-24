@@ -1,0 +1,11 @@
+key: eastour2018
+type: web
+title: "Hydrology Data Service, station E02254A, River Stour at Bures Mill"
+publisher: "Environment Agency, England"
+year: 2018
+url: "https://environment.data.gov.uk/hydrology/"
+accessed: 2026-12-24
+open: true
+note: "Contains public sector information licensed under the Open Government Licence v3.0. Oxygen, temperature and chlorophyll each half hour. The service marks the values as unchecked. The year is the year of the values."
+uses:
+  E2/08: "Three weeks of oxygen in one river, for the day curve and for the data lab."
