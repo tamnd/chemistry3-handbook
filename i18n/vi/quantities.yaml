@@ -274,6 +274,48 @@ resonance integral between two neighbours: tích phân cộng hưởng giữa ha
 bond order between two atoms: bậc liên kết giữa hai nguyên tử
 number of electrons at an atom: số electron tại một nguyên tử
 energy of an orbital: năng lượng của một orbital
+diffusion coefficient: hệ số khuếch tán
+distance between two neighbours in a cell: khoảng cách giữa hai phân tử cạnh nhau trong tế bào
+distance that a molecule goes: quãng đường mà một phân tử đi được
+mean charge of a molecule in charges of a proton: điện tích trung bình của một phân tử, tính theo điện tích proton
+isoelectric point: điểm đẳng điện
+melting temperature of a protein or of a double helix: nhiệt độ nóng chảy của protein hoặc chuỗi xoắn kép
+partial pressure of oxygen: áp suất riêng phần của oxygen
+pressure at which half of the seats are taken: áp suất tại đó một nửa số chỗ đã có oxygen
+share of the seats that are taken: tỉ lệ số chỗ đã có phân tử gắn vào
+Hill number: hệ số Hill
+rate constant without the enzyme: hằng số tốc độ khi không có enzyme
+turnover number: số vòng xúc tác
+rate constant for joining: hằng số tốc độ của bước gắn vào
+rate constant for parting: hằng số tốc độ của bước tách ra
+constant of an inhibitor: hằng số của chất ức chế
+permeability of a membrane: độ thấm của màng
+specific activity: hoạt độ riêng
+
+# T1 Chemical Engineering Principles
+
+mass flow: lưu lượng khối lượng
+molar flow: lưu lượng mol
+volume flow: lưu lượng thể tích
+numbers that are still free: số ẩn còn tự do
+extent of reaction for each second: độ tiến triển của phản ứng trong mỗi giây
+conversion: độ chuyển hoá
+selectivity: độ chọn lọc
+yield: hiệu suất
+pressure of the water in moist air: áp suất riêng phần của hơi nước trong không khí ẩm
+relative humidity: độ ẩm tương đối
+compression factor: hệ số nén
+mole fraction in the feed of a tank with two phases: phần mol trong dòng vào của bình hai pha
+ratio of the mole fractions in vapour and liquid: tỉ số phần mol giữa pha hơi và pha lỏng
+share of the feed that is vapour: phần dòng vào đã hoá hơi
+enthalpy of one kilogram: enthalpy của một kilôgam
+heat capacity of one kilogram: nhiệt dung riêng
+flow of enthalpy: dòng enthalpy
+flow of heat into the box: dòng nhiệt đi vào hộp
+shaft work for each second: công suất trên trục
+mean time in a tank: thời gian lưu trung bình
+level in a tank: mực chất lỏng trong bình
+what one round of the loop makes of a guess: kết quả của một vòng lặp từ giá trị đoán
 
 # I2 Coordination Chemistry
 
