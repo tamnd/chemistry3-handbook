@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f6-08-what-pasteur-cannot-say from figs/F6/f6-08-what-pasteur-cannot-say.py, function three; fig:smo-pasteur-list -->
-<metadata id="m3-figure">{"name": "f6-08-what-pasteur-cannot-say", "source": "figs/F6/f6-08-what-pasteur-cannot-say.py", "function": "three", "labels": ["fig:smo-pasteur-list"], "sha256": "1db9b533f6fb82f69a41ca99d741ea94f6b3e477458ad1874fd24c18256bdddc", "kind": "drawing", "alt": "Three frames. The first shows a right-handed spiral with atoms along it. The second shows an irregular tetrahedron, with six edges of unlike length. The third is empty with a question mark: some other group without an equal in the mirror."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-what-pasteur-cannot-say", "source": "figs/F6/f6-08-what-pasteur-cannot-say.py", "function": "three", "labels": ["fig:smo-pasteur-list"], "sha256": "2d9f46a327f9ae48785aff04e94e867ba1f8754b8a9f514ea1b3b69ebe457e68", "kind": "drawing", "alt": "Three frames. The first shows a right-handed spiral with atoms along it. The second shows an irregular tetrahedron, with six edges of unlike length. The third is empty with a question mark: some other group without an equal in the mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -116,16 +116,16 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 83.82 -15.05 C 83.82 -13 82.08 -11.34 79.94 -11.34 C 77.79 -11.34 76.05 -13 76.05 -15.05 C 76.05 -17.1 77.79 -18.76 79.94 -18.76 C 82.08 -18.76 83.82 -17.1 83.82 -15.05 Z M 83.82 -15.05 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 </g>
 <path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 195.11 -17.66 L 211.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
-<path fill="#ffffff" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 215.41 -53.35 C 215.41 -51.24 213.62 -49.52 211.41 -49.52 C 209.2 -49.52 207.41 -51.24 207.41 -53.35 C 207.41 -55.46 209.2 -57.18 211.41 -57.18 C 213.62 -57.18 215.41 -55.46 215.41 -53.35 Z M 215.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
-<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 217.59 -92.55 L 211.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 163.02 -78.24 L 211.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
-<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 195.11 -17.66 L 217.59 -92.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
+<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 217.59 -92.55 L 211.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
+<path fill="#ffffff" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 215.41 -53.35 C 215.41 -51.24 213.62 -49.52 211.41 -49.52 C 209.2 -49.52 207.41 -51.24 207.41 -53.35 C 207.41 -55.46 209.2 -57.18 211.41 -57.18 C 213.62 -57.18 215.41 -55.46 215.41 -53.35 Z M 215.41 -53.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 195.11 -17.66 L 163.02 -78.24 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
-<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 163.02 -78.24 L 217.59 -92.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
+<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 195.11 -17.66 L 217.59 -92.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="#ffffff" d="M 197.46 20.27 C 197.46 17.86 195.42 15.91 192.9 15.91 C 190.39 15.91 188.35 17.86 188.35 20.27 C 188.35 22.67 190.39 24.62 192.9 24.62 C 195.42 24.62 197.46 22.67 197.46 20.27 Z M 197.46 20.27 "/>
 <g clip-path="url(#clip-5)">
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 199.68 -17.66 C 199.68 -15.25 197.63 -13.29 195.11 -13.29 C 192.59 -13.29 190.55 -15.25 190.55 -17.66 C 190.55 -20.07 192.59 -22.03 195.11 -22.03 C 197.63 -22.03 199.68 -20.07 199.68 -17.66 Z M 199.68 -17.66 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 </g>
+<path fill="none" stroke-width="0.897" stroke="#9aa5b1" stroke-miterlimit="10" d="M 163.02 -78.24 L 217.59 -92.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="#ffffff" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 222.32 -92.55 C 222.32 -90.05 220.21 -88.02 217.59 -88.02 C 214.97 -88.02 212.86 -90.05 212.86 -92.55 C 212.86 -95.06 214.97 -97.09 217.59 -97.09 C 220.21 -97.09 222.32 -95.06 222.32 -92.55 Z M 222.32 -92.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="#ffffff" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 167.84 -78.24 C 167.84 -75.68 165.69 -73.62 163.02 -73.62 C 160.36 -73.62 158.2 -75.68 158.2 -78.24 C 158.2 -80.79 160.36 -82.86 163.02 -82.86 C 165.69 -82.86 167.84 -80.79 167.84 -78.24 Z M 167.84 -78.24 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <g fill="#1f2328">

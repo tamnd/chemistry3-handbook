@@ -164,7 +164,7 @@ def solid(c, x, y, s, places, kinds, turn=25.0, tilt=20.0, r=0.2, edges=(), lett
     parts = []
     for i, j in edges:
         a, b = seen[i], seen[j]
-        parts.append(((a[2] + b[2]) / 2 - 0.6, "edge", a, b))
+        parts.append((min(a[2], b[2]) - 0.3, "edge", a, b))
     for q, kind in zip(seen, kinds, strict=True):
         if sticks:
             parts.append(((q[2] + mid_[2]) / 2 - 0.05, "stick", mid_, q))
@@ -175,8 +175,12 @@ def solid(c, x, y, s, places, kinds, turn=25.0, tilt=20.0, r=0.2, edges=(), lett
         if what == "edge":
             c.segment(on(a), on(b), color="#9AA5B1", width=0.9)
         elif what == "stick":
-            c.segment(on(a), on(b), color=INK, width=3.4)
-            c.segment(on(a), on(b), color="#D5DAE0", width=2.0)
+            far = math.dist(a[:2], b[:2]) * s                    # the stick ends at the rim of both discs, so that it crosses no letter
+            if far > 1.7 * r:
+                p, q = on(a), on(b)
+                at = lambda t: (p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t)
+                c.segment(at(0.92 * r / far), at(1 - 0.92 * r / far), color=INK, width=3.4)
+                c.segment(at(0.92 * r / far), at(1 - 0.92 * r / far), color="#D5DAE0", width=2.0)
         elif what == "ball":
             mark(c, *on(a), b, r * (1 + 0.12 * a[2]), letter=letter)
         else:
