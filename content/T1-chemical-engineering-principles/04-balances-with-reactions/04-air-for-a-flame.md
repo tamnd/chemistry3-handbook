@@ -89,7 +89,7 @@ $$ e = 0.895\, \frac{y}{0.21 - y} . $$ {#eq:rxb-excess-from-oxygen}
 
 *Why many people say "less".* They think: the oxygen was not used, so the flame got less of it. But the flame took what it needed, 2 mol for each mole of methane, on both days. The oxygen in the chimney is what was *left over*. If more is left over, more was brought.
 
-*Look back.* The meter cannot tell *where* the air came in. Air that leaks into the chimney behind the flame gives the same reading, and the flame never saw it.
+*Look back.* The meter cannot tell *where* the air came in. Air that leaks into the chimney behind the flame gives the same reading, and the flame never saw it. And a meter for oxygen does not see carbon monoxide. A good number here does not say that the gas is free of it, and an alarm for carbon monoxide is another instrument.
 :::
 
 There is a second way which needs no formula and no knowledge of the fuel. It uses the nitrogen. Nitrogen goes through the flame, and as good as none of it reacts. So the nitrogen of the chimney tells you how much air came in.

@@ -42,4 +42,4 @@ Take any text on material and energy balances, and look for its chapter on react
 2. A chemist is proud of a high conversion, and the person who buys the raw material is not. Who is right?
 3. Lavoisier's total was perfect and his parts were wrong. Where in daily life do you trust a total?
 
-And one thing to show, without a flame. Take bread for sandwiches: two slices of bread and one slice of cheese make one sandwich. Let a friend tell you how many "things" go in and come out for ten sandwiches. Then ask what stays the same. Eat the proof.
+And one thing to show, without a flame. Take bread for sandwiches: two slices of bread and one slice of cheese make one sandwich. Let a friend tell you how many "things" go in and come out for ten sandwiches. Then ask what stays the same. At a kitchen table, with clean hands, you may eat the proof. In a laboratory nobody eats, so take paper slices there.
