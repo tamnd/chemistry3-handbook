@@ -59,7 +59,7 @@ Write down before you start: at which hour do you expect the lowest value? And i
 
 *The danger.* On 19 September, with 5.35 mg/L and 55 percent. This is not in the green week. It comes six days after its end, when the green is nearly gone.
 
-Were you right? Many people expect the lowest nights in the greenest week. In this river it was the other way round. The green week had so much oxygen in the evening that the night could not use it up.
+Were you right? If you expected the lowest nights in the greenest week, this river did the opposite. The green week had so much oxygen in the evening that the night could not use it up.
 
 **What your result rules out.** "More algae mean less oxygen, at once." In these three weeks the greenest days have the most oxygen, by day and by night. "The warmth does it." The mean temperature of the three weeks was 16.8, 16.4 and 16.5 °C.
 

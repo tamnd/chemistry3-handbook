@@ -1,5 +1,5 @@
 ---
-title: Wrong Ideas, and the Ledger
+title: Wrong Ideas about Dead Water, and the Ledger
 ---
 
 ## Four wrong ideas {#sec:bod-wrong-ideas}

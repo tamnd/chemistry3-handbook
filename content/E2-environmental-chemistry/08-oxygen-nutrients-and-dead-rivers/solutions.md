@@ -120,7 +120,7 @@ What could make sentence 2 wrong: phosphorus is not the shortest board, the alga
 ::: solution exr:bod-low-number
 1. $8.9 - 5.6 = 3.3$, $8.9 - 8.6 = 0.3$ and $8.9 - 8.5 = 0.4$ mg/L.
 2. Yes, 0.3 is below 2. The second sentence does not follow from it.
-3. The sugar alone would have used 3.3 mg/L or more. In the water of the works it used hardly anything. So nobody was there to eat it, or nobody was able to.
+3. The sugar by itself would have used 3.3 mg/L or more. In the water of the works it used hardly anything. So nobody was there to eat it, or nobody was able to.
 4. Chlorine, or salts of some metals.
 5. It shows that this sugar *is* eaten when the water is good. Without it one could say that the sugar was the problem, or the warmth. It is the comparison.
 :::

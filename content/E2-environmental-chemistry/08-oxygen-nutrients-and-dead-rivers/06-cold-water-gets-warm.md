@@ -29,7 +29,7 @@ The only substance here is tap water. The lab takes about an hour and a half. Th
 
 :::
 
-**What you need.** Two clear plastic cups of one kind, new and smooth. A measuring jug. A small bowl in which one cup can stand. A thermometer without mercury, a pen, dark paper, a clock, and safety glasses for everybody. @fig:bod-lab shows the table.
+**What you need.** Two clear plastic cups of one kind, new and smooth. A measuring jug. A small bowl in which one cup can stand. A bath thermometer, a pen, dark paper, a clock, and safety glasses for everybody. @fig:bod-lab shows the table.
 
 ::: figure fig:bod-lab {fig=e2-08-lab-bubbles width=1}
 Two cups after an hour, as we expect them. Left: the cup that stayed cold. Right: the cup in the warm bowl. The number of the bubbles is a guess. A drawing and no photograph.

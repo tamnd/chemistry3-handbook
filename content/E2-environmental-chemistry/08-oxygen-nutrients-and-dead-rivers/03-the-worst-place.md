@@ -26,7 +26,7 @@ Now sit in a boat that drifts with the water. Around you is always the same wate
 
 The first hand *takes*. The microbes use oxygen as fast as the waste decays. The more waste there is, the more they take in a day: $k_\mathrm{d}L$.
 
-The second hand *gives*. The air brings oxygen in through the surface. How much? That depends on what is missing. Water that is saturated takes nothing. The emptier it is, the more goes in. Let us call the missing part the **deficit**, $D$. It is the saturation minus what is there. Then the air gives $k_\mathrm{r}D$ in a day.
+The second hand *gives*. The air brings oxygen in through the surface. How much? That depends on what is missing. Water that is saturated takes nothing. The emptier it is, the more goes in. Let us call the missing part the *deficit*, $D$. It is the saturation minus what is there. Then the air gives $k_\mathrm{r}D$ in a day.
 
 ::: figure fig:bod-two-hands {fig=e2-08-two-hands-on-one-level width=1}
 The level is the oxygen in the water. The tap at the top gives more when the level is low. The tap below takes less when the waste gets less. The broken line is the saturation. A drawing.

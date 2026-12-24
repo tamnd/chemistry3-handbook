@@ -1,0 +1,71 @@
+# E2, chapter 8. The oxygen of a river below a pipe: the deficit D of law:bod-sag with 1 mg/L missing at the pipe.
+# At T degrees C: k_d = 0.3 x 1.047^(T - 20) a day (4.7 percent for each degree: Streeter and Phelps 1925), k_r = air x 1.024^(T - 20) (the 2.4
+# percent are our assumption). The saturation is data/A1/oxygen-in-water at 1013 hPa. The lowest point is where the slope of D is zero, or at the
+# pipe when k_d L0 is not larger than k_r D0. Where the formula goes below zero oxygen the figure shows zero, and the formula is not valid any more.
+# The checks were computed by halving the interval of the slope and by small steps. The still picture is figs/E2/e2-08-sag.py (sag).
+inputs:
+  - key: demand
+    label: {en: "Oxygen demand below the pipe, mg/L", vi: "Nhu cầu oxy ngay sau ống xả, mg/L"}
+    min: 0
+    max: 40
+    step: 5
+    start: 20
+  - key: air
+    label: {en: "New air at 20 °C, part of the deficit each day", vi: "Oxy mới từ không khí ở 20 °C, phần của độ thiếu hụt mỗi ngày"}
+    min: 0.2
+    max: 2
+    step: 0.1
+    start: 0.6
+  - key: warmth
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 5
+    max: 30
+    step: 5
+    start: 20
+readout:
+  - key: day
+    label: {en: "Lowest after, days", vi: "Thấp nhất sau, ngày"}
+    unit: ""
+    digits: 1
+  - key: oxygen
+    label: {en: "Oxygen there, mg/L", vi: "Oxy ở đó, mg/L"}
+    unit: ""
+    digits: 1
+  - key: left
+    label: {en: "Demand still left there, mg/L", vi: "Nhu cầu còn lại ở đó, mg/L"}
+    unit: ""
+    digits: 1
+say:
+  gone:
+    en: "The oxygen is gone. Here the formula is no longer valid."
+    vi: "Oxy đã hết. Ở đây công thức không còn đúng nữa."
+  pipe:
+    en: "The air is faster than the waste. The oxygen rises from the pipe on."
+    vi: "Không khí nhanh hơn chất thải. Oxy tăng ngay từ ống xả."
+  low:
+    en: "At the worst place there is less than 5 mg/L."
+    vi: "Ở chỗ tệ nhất, oxy ít hơn 5 mg/L."
+  enough:
+    en: "At the worst place there is still 5 mg/L or more."
+    vi: "Ở chỗ tệ nhất vẫn còn từ 5 mg/L trở lên."
+checks:
+  - in: {demand: 20, air: 0.6, warmth: 20}
+    out: {day: 2.13951295391, oxygen: 3.82684210526, left: 10.5263157895, say: low}
+  - in: {demand: 10, air: 0.6, warmth: 20}
+    out: {day: 1.95928888301, oxygen: 6.31222222222, left: 5.55555555556, say: enough}
+  - in: {demand: 30, air: 0.6, warmth: 20}
+    out: {day: 2.19748542961, oxygen: 1.33137931034, left: 15.5172413793, say: low}
+  - in: {demand: 20, air: 1.2, warmth: 20}
+    out: {day: 1.35975047958, oxygen: 5.76485670786, left: 13.3005731686, say: enough}
+  - in: {demand: 20, air: 0.6, warmth: 25}
+    out: {day: 1.81753358239, oxygen: 2.63271775568, left: 10.0715211441, say: low}
+  - in: {demand: 20, air: 0.6, warmth: 10}
+    out: {day: 2.95086961852, oxygen: 6.71222526007, left: 11.432775208, say: enough}
+  - in: {demand: 20, air: 0.3, warmth: 20}
+    out: {day: 3.16666666667, oxygen: 1.35517953091, left: 7.73482046909, say: low}
+  - in: {demand: 0, air: 0.6, warmth: 20}
+    out: {day: 0, oxygen: 8.09, left: 0, say: pipe}
+  - in: {demand: 40, air: 0.2, warmth: 30}
+    out: {day: 2.78288251955, oxygen: 0, left: 10.6688837744, say: gone}
+  - in: {demand: 5, air: 2, warmth: 5}
+    out: {day: 0, oxygen: 11.77, left: 5, say: pipe}

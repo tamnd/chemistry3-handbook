@@ -12,7 +12,7 @@ In the air every fifth molecule is oxygen. A litre of air at 20 °C has 279 mg o
 The oxygen in a litre of air and in a litre of water at 20 °C. Each dot stands for 1 mg. All other molecules are left out. Computed for the air, and measured for the water [@rounds2020].
 :::
 
-The amount in the water is the end of the traffic between two boxes, as in Chapter 2. Oxygen goes in and comes out all the time, and Henry's law says where the two are equal (@law:mvl-henry). We call this amount the **saturation**. Water that has just this much is saturated, and we write what it has as a share: 7.1 mg/L at 15 °C are $7.1/10.08 = 70$ percent.
+The amount in the water is the end of the traffic between two boxes, as in Chapter 2. Oxygen goes in and comes out all the time, and Henry's law says where the two are equal (@law:mvl-henry). We call this amount the *saturation*. Water that has just this much is saturated, and we write what it has as a share: 7.1 mg/L at 15 °C are $7.1/10.08 = 70$ percent.
 
 This oxygen is $\ce{O2}$, two atoms with a double bond, and it swims between the water molecules. It is *not* the O of $\ce{H2O}$. That one holds on to two hydrogen atoms, and no gill can take it off. A litre of water has about 890 g of such oxygen in it, and a fish in it can still suffocate (@fig:bod-three-views).
 

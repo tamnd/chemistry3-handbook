@@ -70,7 +70,7 @@ Because the giving and the taking happen in two places. Look at a deep lake in s
 A lake in summer. Above: light, warm water, algae and much oxygen. Below: dark, cold water in which the dead algae rot. Between them lies the border where the warmth jumps, and hardly any oxygen passes it. A drawing.
 :::
 
-The sun warms the upper water. Warm water is lighter, so it floats on the cold water like oil, and the wind stirs only the upper layer. It is the picture of the stratosphere from Chapter 3, upside down: a warm layer lies on a cold one, and nothing turns over (@sec:atm-turns-over).
+The sun warms the upper water. Warm water is lighter, so it floats on the cold water like oil, and the wind stirs only the upper layer. It is the picture of the stratosphere from Chapter 3 again: a warm layer lies on a cold one, and nothing turns over (@sec:atm-turns-over).
 
 Above, the algae give off oxygen. The water there is soon full, and the rest goes to the air. Then the algae die and sink. Below there is no light. The dead cells rot, and this uses the oxygen that the deep water got in spring. No new oxygen comes before the storms of autumn stir the lake.
 
@@ -88,8 +88,8 @@ How do nitrogen and phosphorus get from a field into a lake? They take different
 Two roads from the field to the water. Nitrate is dissolved, and it goes down with the rain and arrives under the ground. Phosphate sits on grains of soil, and it arrives with the mud after a storm. The town has a pipe for both. A drawing.
 :::
 
-**Nitrogen** goes as nitrate, $\ce{NO3-}$. Most grains of soil have a negative charge, so they do not hold it (@sec:mvl-charge). The rain washes it down into the ground water, and it comes out in a brook, a month or many years later. Nobody sees it go.
+Nitrogen goes as nitrate, $\ce{NO3-}$. Most grains of soil have a negative charge, so they do not hold it (@sec:mvl-charge). The rain washes it down into the ground water, and it comes out in a brook, a month or many years later. Nobody sees it go.
 
-**Phosphorus** goes as phosphate, and the soil holds it fast. It comes when a storm carries the soil off with it. A survey for the United States found that in general less than 5 percent of the phosphorus that is put on the fields reaches the streams [@litke1999]. This sounds good. But the fields got 1.8 million tonnes in a year of the 1980s, and all treatment plants together gave 0.26 million tonnes to the water. Then 5 percent of the first, 0.09 million tonnes, is no small thing beside the second. And in a lake a little is enough.
+Phosphorus goes as phosphate, and the soil holds it fast. It comes when a storm carries the soil off with it. A survey for the United States found that in general less than 5 percent of the phosphorus that is put on the fields reaches the streams [@litke1999]. This sounds good. But the fields got 1.8 million tonnes in a year of the 1980s, and all treatment plants together gave 0.26 million tonnes to the water. Then 5 percent of the first, 0.09 million tonnes, is no small thing beside the second. And in a lake a little is enough.
 
 A pipe has an address. You can go there, build something, and measure if it helps. A thousand fields have no address. Remember this for the end of the chapter.

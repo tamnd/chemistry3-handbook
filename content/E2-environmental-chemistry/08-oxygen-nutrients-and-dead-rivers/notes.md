@@ -19,15 +19,15 @@ The water of the Delaware near Philadelphia was already bad when the measurement
 ## Our numbers
 
 - **The saturation** comes from Table 6.2-2 of the USGS [@rounds2020], which rests on a fit to measurements by others. The rows are in `data/A1/oxygen-in-water`.
-- **279 mg in a litre of air** is computed for dry air of 20 °C and 1013 hPa with 20.95 percent of oxygen.
+- **279 mg in a litre of air** is computed for dry air of 20 °C and 1013 hPa with 20.95 percent of oxygen. In water of 20 °C there is then one $\ce{O2}$ for about 195,000 molecules of water. The picture rounds this to 200,000.
 - **The river of the examples** is invented. We chose $k_\mathrm{d} = 0.3$ and $k_\mathrm{r} = 0.6$ per day because the numbers come out round. The curve was computed twice, once by the formula and once by steps of ten seconds. The two agree to three digits.
 - **The new air and the warmth.** The 2.4 percent for each degree is our assumption. The rows for 25 °C and 10 °C in @sec:bod-change change if you take another number.
 - **The alga** $\ce{C106H263O110N16P}$ is a formula for the arithmetic. No alga has it. The ratio of C, N and P is a mean of the ocean. The hydrogen and the oxygen are chosen so that the algae are made of water, carbon dioxide, ammonia and phosphoric acid. Real algae have more fat and less water in them, so their oxygen need is another one by some percent.
-- **2.7 g of phosphorus** for a person and day is from a table of the EPA of 2002, as quoted in a paper of the University of Florida [@lusk2011]. In countries with other food and other soap it is another number.
-- **The Stour** was measured by one instrument at one place. The values are marked as unchecked by the agency.
+- **The phosphorus of a person,** 2.7 g in a day, is from a table of the EPA of 2002, as quoted in a paper of the University of Florida [@lusk2011]. In countries with other food and other soap it is another number.
+- **The Stour** was measured by one instrument at one place. The values are marked as unchecked by the agency. The pages of the service do not name the time zone. We took Greenwich time, the usual one for such records, when we computed the sunrise and the sunset of the grey stripes. If it was the clock time of England, the stripes lie one hour too early.
 - **The Delaware.** We read the medians of each year from a figure of the report. A value can be wrong by about 0.1 mg/L. The dots are not a table of the commission.
 - **The Gulf.** The areas were read from the chart of the group that measures them. For 1989 and 2016 there is no value. The mean of 13,600 km² has 38 years in it.
-- **0.09 million tonnes** of phosphorus from fertilizer in the streams is our own sum, 5 percent of 1.8 million. The report says "less than 5 percent, in general".
+- **The phosphorus from the fields,** 0.09 million tonnes from fertilizer in the streams, is our own sum, 5 percent of 1.8 million. The report says "less than 5 percent, in general".
 
 ## One open question
 
@@ -41,6 +41,6 @@ What microbes do when the oxygen is gone is told in E6, where the mud gets black
 
 1. Two towns share a river, and each keeps its own rule. Who should pay, if the river is dead between them?
 2. A town has money for one thing: to take the ammonia out of its waste water, or to pay the farmers on the brook for a strip of grass beside the water. What would you want to know before you vote?
-3. Washing powder without phosphate was at first said to wash less well. How large must a benefit for a lake be, so that you accept a grey shirt? Who may decide this?
+3. Suppose that a washing powder without phosphate washes a little less well. How large must a benefit for a lake be, so that you accept a grey shirt? Who may decide this?
 
 And one thing to show. Ask a friend to draw the oxygen of a river below a town. Do not say what is right. Then ask: "At which place does the water take in the most air?" Watch where the finger goes.

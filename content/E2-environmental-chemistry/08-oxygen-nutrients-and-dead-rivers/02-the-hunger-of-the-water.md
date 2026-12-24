@@ -26,7 +26,7 @@ The sum: one mole of glucose has a mass of 180.2 g. It needs 6 moles of oxygen, 
 *What this means:* one gram of sugar can use up all the oxygen of $1066/9.09 = 117$ litres of water at 20 °C. That is a bath tub that is nearly full. The sugar does no harm to the fish. What it makes the microbes do harms it.
 :::
 
-It works for each substance whose equation you can write. One gram of ethanol needs 2.1 g of oxygen and one gram of methane 4.0 g, because their carbon starts at a lower oxidation number and has more electrons to give. So we can compare quite different waste with one number. We do not ask what it is. We ask how much oxygen it will take.
+It works for each substance whose equation you can write. One gram of ethanol needs 2.1 g of oxygen and one gram of methane 4.0 g, because their carbon starts at a lower oxidation number and has more electrons to give. So we can compare waste of many kinds with one number. We do not ask what it is. We ask how much oxygen it will take.
 
 ::: definition def:bod-oxygen-demand (Oxygen demand) {lean="none: a definition"}
 The **oxygen demand** of a substance is the mass of oxygen that is used when 1 g of it is oxidized completely, to $\ce{CO2}$ and $\ce{H2O}$ where it is made of C, H and O. The oxygen demand of a water, in mg/L, is the oxygen that all the substances in one litre of it would use.
