@@ -31,7 +31,7 @@ readout:
     unit: "pm"
     digits: 0
   - key: energy
-    label: {en: "Energy to break all of it", vi: "Năng lượng để phá vỡ hoàn toàn"}
+    label: {en: "Energy to break all of it", vi: "Năng lượng làm đứt toàn bộ liên kết"}
     unit: "kJ/mol"
     digits: 0
 say:
@@ -40,13 +40,13 @@ say:
     vi: "Ethane. Một cặp electron giữ hai nguyên tử carbon, và không có đám mây pi."
   one:
     en: "Ethene. One cloud lies above and below the flat molecule. Turn it: there is a front and an edge."
-    vi: "Ethene. Một đám mây nằm phía trên và phía dưới phân tử phẳng. Hãy xoay: có mặt trước và có cạnh."
+    vi: "Ethene. Một đám mây nằm ở trên và ở dưới phân tử phẳng. Hãy xoay: có mặt trước và có cạnh."
   two:
     en: "Ethyne. Two clouds, one across the other, lie round a straight rod. Turn it until you look along the rod."
-    vi: "Ethyne. Hai đám mây vuông góc với nhau, bao quanh một thanh thẳng. Hãy xoay cho đến khi nhìn dọc theo thanh."
+    vi: "Ethyne. Hai đám mây đứng ngang nhau, bao quanh một cái que thẳng. Hãy xoay cho đến khi bạn nhìn dọc theo que."
   end:
     en: "Now you look along the rod of ethyne. The two clouds close it in on all sides."
-    vi: "Bây giờ bạn nhìn dọc theo thanh ethyne. Hai đám mây bao kín nó ở mọi phía."
+    vi: "Bây giờ bạn nhìn dọc theo cái que của ethyne. Hai đám mây bao kín nó ở mọi phía."
 # By hand: the values of the text, 153, 134 and 120 pm and 377, 728 and 965 kJ/mol.
 checks:
   - in: {pick: 1}
