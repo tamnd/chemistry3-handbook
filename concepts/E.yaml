@@ -205,7 +205,7 @@
   term:
     en: greenhouse effect
     vi: hiệu ứng nhà kính
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/01-minus-eighteen
   prerequisites: [molecule]
   first_met: S12
 - id: risk
@@ -340,7 +340,7 @@
     vi: cưỡng bức bức xạ
   forms:
     en: [radiative forcings]
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/04-watts-for-each-square-metre
   prerequisites: [greenhouse-effect]
 - id: carbon-budget
   term:
@@ -348,13 +348,13 @@
     vi: ngân sách carbon
   forms:
     en: [carbon budgets]
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/05-the-account-of-carbon
   prerequisites: [box-model]
 - id: climate-sensitivity
   term:
     en: climate sensitivity
     vi: độ nhạy khí hậu
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/06-how-much-warmer
   prerequisites: [radiative-forcing]
 - id: weathering
   term:
@@ -402,7 +402,7 @@
   term:
     en: flocculation
     vi: sự tạo bông
-  home: E2/09-clean-water
+  home: E2/09-clean-water/02-grains-that-will-not-sink
   prerequisites: [ion]
 - id: disinfection-by-product
   term:
@@ -410,7 +410,7 @@
     vi: sản phẩm phụ của quá trình khử trùng
   forms:
     en: [by-products of disinfection, disinfection by-product, disinfection by-products]
-  home: E2/09-clean-water
+  home: E2/09-clean-water/04-the-price-of-chlorine
   prerequisites: [chemical-reaction]
 - id: metal-speciation
   term:

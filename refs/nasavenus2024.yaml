@@ -9,3 +9,4 @@ open: true
 note: "The gases, the pressure and the temperature of Venus, page of 11 January 2024."
 uses:
   E2/03: "The air of Venus, beside the earth and Mars."
+  E2/06: "The light, the albedo and the temperature of Venus, for a problem."
