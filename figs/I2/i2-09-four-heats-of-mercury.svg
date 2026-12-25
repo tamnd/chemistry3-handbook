@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-09-four-heats-of-mercury from figs/I2/i2-09-four-heats-of-mercury.py, function heats; fig:hsb-four-heats -->
-<metadata id="m3-figure">{"name": "i2-09-four-heats-of-mercury", "source": "figs/I2/i2-09-four-heats-of-mercury.py", "function": "heats", "labels": ["fig:hsb-four-heats"], "sha256": "61a3dcded4a67c547f20928379f753e5a1fa96dbd30b1601702aa72b2287fcfa", "kind": "graph", "alt": "Groups of three bars for fluoride, chloride, bromide and iodide. The push is 9.0, 41.7, 54.9, 76.5. The heat is minus 4.0, 23.0, 42.2, 71.5. The freedom is 13.0, 18.7, 12.7, 5.0 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-four-heats-of-mercury", "source": "figs/I2/i2-09-four-heats-of-mercury.py", "function": "heats", "labels": ["fig:hsb-four-heats"], "sha256": "c4455937f421ee89c9dc4d503be30378ba912c7be7a644f95d7280c7838de6ca", "kind": "graph", "alt": "Groups of three bars for fluoride, chloride, bromide and iodide. The push is 9.0, 41.7, 54.9, 76.5. The heat is minus 4.0, 23.0, 42.2, 71.5. The freedom is 13.0, 18.7, 12.7, 5.0 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

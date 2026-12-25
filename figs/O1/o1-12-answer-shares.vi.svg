@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure o1-12-answer-shares from figs/O1/o1-12-answer-shares.py, function answer_shares; fig:rad-answer-shares -->
-<metadata id="m3-figure">{"name": "o1-12-answer-shares", "source": "figs/O1/o1-12-answer-shares.py", "function": "answer_shares", "labels": ["fig:rad-answer-shares"], "sha256": "8c8b5e65201dd4d5d0edd7d18fdaf0c6e605866b26219d9d71a5e4d66d274a4a", "kind": "graph", "sidecar": "4f2972ef0c3da470635378a40ca88424efd92c5d2e879dfe55b55a6d99c6667d", "alt": "Four bars. Place a, 1-chloro-2-methylbutane, 28 percent. Place d, 1-chloro-3-methylbutane, 14 percent. Place c, 2-chloro-3-methylbutane, 35 percent. Place b, 2-chloro-2-methylbutane, 23 percent. a and d are primary, c is secondary, b is tertiary."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-answer-shares", "source": "figs/O1/o1-12-answer-shares.py", "function": "answer_shares", "labels": ["fig:rad-answer-shares"], "sha256": "e484f9c277d883fcc05627ba49017ec59ecc0e67085618b176c586e6c26ddb89", "kind": "graph", "sidecar": "4f2972ef0c3da470635378a40ca88424efd92c5d2e879dfe55b55a6d99c6667d", "alt": "Four bars. Place a, 1-chloro-2-methylbutane, 28 percent. Place d, 1-chloro-3-methylbutane, 14 percent. Place c, 2-chloro-3-methylbutane, 35 percent. Place b, 2-chloro-2-methylbutane, 23 percent. a and d are primary, c is secondary, b is tertiary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

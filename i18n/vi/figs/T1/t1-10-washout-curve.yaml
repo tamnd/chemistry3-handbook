@@ -1,0 +1,7 @@
+"Time, min": "Thời gian, phút"
+"Salt, percent of the start": "Muối, phần trăm so với lúc đầu"
+"37 \\% after one mean time": "37 \\% sau một lần thời gian lưu trung bình"
+"14 \\% after two": "14 \\% sau hai lần"
+"5 \\% after three": "5 \\% sau ba lần"
+"if it went on like in the first moment": "nếu cứ giảm như ở phút đầu tiên"
+"The salt in the tank in percent of the start against the time from 0 to 80 minutes. The curve falls from 100 percent to 37 percent at 20 minutes, one mean time, to 14 percent at 40 and to 5 percent at 60 minutes. A dashed straight line with the slope of the first moment reaches zero at 20 minutes.": "Đồ thị muối trong bể, tính bằng phần trăm so với lúc đầu, theo thời gian từ 0 đến 80 phút. Đường cong giảm từ 100 phần trăm xuống 37 phần trăm lúc 20 phút, tức là một lần thời gian lưu trung bình, 14 phần trăm lúc 40 phút và 5 phần trăm lúc 60 phút. Một đường thẳng nét đứt, có độ dốc của lúc bắt đầu, xuống đến 0 lúc 20 phút."

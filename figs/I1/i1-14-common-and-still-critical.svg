@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="248.47pt" viewBox="0 0 373.65 248.47">
 <!-- figure i1-14-common-and-still-critical from figs/I1/i1-14-critical.py, function common; fig:cri-common -->
-<metadata id="m3-figure">{"name": "i1-14-common-and-still-critical", "source": "figs/I1/i1-14-critical.py", "function": "common", "labels": ["fig:cri-common"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "graph", "alt": "Twelve elements as points. To the right, grams in a tonne of rock, from 0.1 to 100,000. Upward, tonnes made in a year, from 100 to 100 million. Gallium, 15 g and 760 t, stands far below lead, 12.5 g and 4.3 million t. Sulfur, with 260 g, is made nearly as much as aluminium with 82,300 g."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-common-and-still-critical", "source": "figs/I1/i1-14-critical.py", "function": "common", "labels": ["fig:cri-common"], "sha256": "190014f1685d001e57c3221c0051e0f2d1d6cf635dc1c29ed5eefbe8a9befb90", "kind": "graph", "alt": "Twelve elements as points. To the right, grams in a tonne of rock, from 0.1 to 100,000. Upward, tonnes made in a year, from 100 to 100 million. Gallium, 15 g and 760 t, stands far below lead, 12.5 g and 4.3 million t. Sulfur, with 260 g, is made nearly as much as aluminium with 82,300 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

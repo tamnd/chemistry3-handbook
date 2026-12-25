@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o2-07-ring-of-five-or-six from figs/O2/o2-07-ring-of-five-or-six.py, function draw; fig:ald-ring -->
-<metadata id="m3-figure">{"name": "o2-07-ring-of-five-or-six", "source": "figs/O2/o2-07-ring-of-five-or-six.py", "function": "draw", "labels": ["fig:ald-ring"], "sha256": "d246391b26a898ddbffb2bc3b680dbd28c9a695074b242539d7d8faa2b01af9c", "kind": "structure", "alt": "Above, hexane-2,5-dione with its carbon atoms numbered 1 to 6 and the C=O groups at 2 and 5. Below left, the way from C1 to C5: a ring of five atoms, 1, 2, 3, 4 and 5, and the product 3-methylcyclopent-2-en-1-one; a hook. Below right, the way from C3 to C5: a ring of three atoms, 3, 4 and 5, drawn as a triangle; a cross."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-ring-of-five-or-six", "source": "figs/O2/o2-07-ring-of-five-or-six.py", "function": "draw", "labels": ["fig:ald-ring"], "sha256": "99ed96574cc8cb34e59a77ba3709dd6267b2d294ebcfbf10bd66c2996def3186", "kind": "structure", "alt": "Above, hexane-2,5-dione with its carbon atoms numbered 1 to 6 and the C=O groups at 2 and 5. Below left, the way from C1 to C5: a ring of five atoms, 1, 2, 3, 4 and 5, and the product 3-methylcyclopent-2-en-1-one; a hook. Below right, the way from C3 to C5: a ring of three atoms, 3, 4 and 5, drawn as a triangle; a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

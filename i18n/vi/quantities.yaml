@@ -645,6 +645,17 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
+sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng trên các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
+mean energy of one mole above its lowest level: năng lượng trung bình của một mol tính từ mức thấp nhất
+share of the molecules that have changed: tỉ phần phân tử đã biến đổi
+temperature of the one step of a crystal: nhiệt độ ứng với bậc duy nhất của tinh thể
+highest frequency of the count: tần số cao nhất trong phép đếm
+number of the tones up to a frequency: số dao động riêng tính đến một tần số
+mean speed of sound in a crystal: tốc độ âm trung bình trong tinh thể
+factor of the heat of the electrons: hệ số nhiệt dung của electron
+number of half waves along one edge: số nửa sóng dọc theo một cạnh
+heat capacity of one gram of the salt water: nhiệt dung của một gam nước muối
+heat capacity of one gram of the salt: nhiệt dung của một gam muối
 sum over the levels with even J: tổng trên các mức có J chẵn
 sum over the levels with odd J: tổng trên các mức có J lẻ
 share of the para molecules: tỉ phần phân tử para
@@ -796,6 +807,10 @@ rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid
 slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
 slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
 effective molarity: nồng độ mol hiệu dụng
+rate constant from the common shape to its product: hằng số tốc độ từ dạng phổ biến tới sản phẩm của nó
+rate constant from the rare shape to its product: hằng số tốc độ từ dạng hiếm tới sản phẩm của nó
+rate constant from the rare shape to the common one: hằng số tốc độ từ dạng hiếm sang dạng phổ biến
+rate constant of the loss of all shapes together: hằng số tốc độ mất đi của mọi dạng cộng lại
 
 # P6 Chapter 13
 
@@ -832,6 +847,10 @@ rate constant of two growing chains that end: hằng số tốc độ tắt mạ
 rate constant of the transfer of a chain: hằng số tốc độ chuyển mạch
 share of the small radicals that start a chain: tỉ lệ gốc tự do nhỏ khơi mào được một mạch
 units that join for each start: số đơn vị nối vào cho mỗi lần khơi mào
+mean life of a growing chain: thời gian sống trung bình của một mạch đang phát triển
+transfer constant: hằng số chuyển mạch
+share of the ends that hand over a hydrogen atom: tỉ lệ lần tắt mạch có trao một nguyên tử hydrogen
+chance that a growing chain takes one more unit: xác suất một mạch đang phát triển nối thêm một đơn vị
 ceiling temperature: nhiệt độ trần
 reactivity ratio of an end of the first kind: tỉ số hoạt tính của đầu mạch loại một
 reactivity ratio of an end of the second kind: tỉ số hoạt tính của đầu mạch loại hai
@@ -857,3 +876,20 @@ number of teeth of the ring: số răng của vòng quay
 P/O ratio: tỉ số P/O
 flux of a pathway: thông lượng của con đường chuyển hoá
 flux control coefficient: hệ số kiểm soát thông lượng
+
+rate constant of a unit that leaves the living end of a chain: hằng số tốc độ một mắt xích rời khỏi đầu sống của mạch
+concentration of the pure liquid monomer: nồng độ của monomer lỏng nguyên chất
+
+# T1 Chapter 12
+
+interest rate for one year: lãi suất một năm
+number of years of a loan: số năm của một khoản vay
+exponent of the cost of a size: số mũ của chi phí theo cỡ
+good gas lost with the purge for each mole of argon: lượng khí tốt mất theo dòng xả cho mỗi mol argon
+price of pumping divided by the price of gas: giá bơm chia cho giá khí
+sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mol khí
+# B1 Biochemistry
+
+energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
+energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs

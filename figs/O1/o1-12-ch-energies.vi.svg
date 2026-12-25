@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.08pt" height="205.27pt" viewBox="0 0 374.08 205.27">
 <!-- figure o1-12-ch-energies from figs/O1/o1-12-ch-energies.py, function ch_energies; fig:rad-ch-energies -->
-<metadata id="m3-figure">{"name": "o1-12-ch-energies", "source": "figs/O1/o1-12-ch-energies.py", "function": "ch_energies", "labels": ["fig:rad-ch-energies"], "sha256": "49580b9cd38b4056fb23a148a9778e337cfa0f1125e9d55c94025b73b3300052", "kind": "graph", "sidecar": "445bf92396ac2122a15aab6cf1728af5209a7fa2525885cf198ac9d18d3a27d8", "alt": "Seven bars from zero for the energy of a C-H bond in kilojoules per mole: 463 on a carbon of a double bond, 439 in methane, 423 primary, 413 secondary, 404 tertiary, 376 beside a benzene ring, 372 beside a double bond."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-ch-energies", "source": "figs/O1/o1-12-ch-energies.py", "function": "ch_energies", "labels": ["fig:rad-ch-energies"], "sha256": "b1de67ec1da282c391e4f19c9ffe6004af0458defac1bc64519965ba1f0c88a5", "kind": "graph", "sidecar": "445bf92396ac2122a15aab6cf1728af5209a7fa2525885cf198ac9d18d3a27d8", "alt": "Seven bars from zero for the energy of a C-H bond in kilojoules per mole: 463 on a carbon of a double bond, 439 in methane, 423 primary, 413 secondary, 404 tertiary, 376 beside a benzene ring, 372 beside a double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
