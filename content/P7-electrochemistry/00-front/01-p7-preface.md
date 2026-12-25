@@ -7,7 +7,7 @@ Hydrogen and the oxygen of the air should give 1.18 V at 70 °C. A table says so
 Where are they? That is a question for a chemist. The volts did not leak out of a wire. Some were the price of getting an electron over a border. Some pushed ions through a wet sheet. Some are missing because the oxygen did not come fast enough.
 
 ::: figure fig:p7-one-cell {fig=p7-00-one-cell width=1}
-Left: a cell at rest. The voltage sits in steps at the borders, and the heights are invented. Right: the fuel cell at work. The dots are measured, and the space above them is what this book is about. Data: Fensterle and others, 2026, CC BY 4.0 [@fensterle2026]; the means are ours.
+Left: a cell at rest. The voltage sits in steps at the borders, and the heights are invented. Right: the fuel cell at work. The dots are measured. So is the open square, the reading with no current. The space above the dots is what this book is about. Data: Fensterle and others, 2026, CC BY 4.0 [@fensterle2026]; the means are ours.
 :::
 
 The left side of @fig:p7-one-cell is the first half of the book. Nothing flows there, and a voltage is a way to read chemistry. From one number you get an amount, an entropy, or the concentration on the far side of a wall. The right side is the second half. A current flows, and each part of the cell asks for its share. In the end you can take a curve like this one apart and say which part you would repair first.

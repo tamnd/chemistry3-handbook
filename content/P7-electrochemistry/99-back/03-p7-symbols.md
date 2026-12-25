@@ -9,7 +9,7 @@ The table lists the quantities of the volume with their symbols and their SI uni
 
 ## Which way is plus? {#sec:p7-signs-again}
 
-Three choices of this volume are not the same in all books. @sec:p7-signs has them with a picture.
+Three choices of this volume are not the same in all books. The first one also stands in @sec:p7-signs.
 
 - A current is positive when the electrode takes electrons from the solution: an oxidation. Many older curves have it the other way.
 - The anode is where the oxidation is, and the cathode is where the reduction is. When you charge a battery, the two change places.

@@ -24,7 +24,7 @@ What the home labs need. The numbers on top are the chapters, and a large dot sa
 @fig:p7-safety-page is the short form. Read the rules once with the person who will sit at the table with you. The safety box of each lab adds its own.
 
 ::: figure fig:p7-safety-page {fig=p7-00-safety-page width=1}
-The rules in ten pictures.
+The rules in short, in ten pictures. The full list is below.
 :::
 
 1. **An adult is at the table** from the first step to the last rinse. Nobody does a lab with nobody else in the room.
@@ -50,6 +50,7 @@ The lab with the clips takes a week. Its glasses stand behind a closed door wher
 - **A liquid is swallowed:** rinse the mouth and call the poison centre at once.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody else calls the poison centre during this time [@poisoncontrol2026].
 - **On the skin:** wash it off with much water.
+- **A burn:** hold it under cool running water for 20 minutes. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
 - **A cut:** rinse it with clean water and cover it.
 - **If you are not sure, call.**
 
@@ -61,7 +62,7 @@ The lab with the clips takes a week. Its glasses stand behind a closed door wher
 - **An old battery** gets tape on both ends and goes to a place that collects them, not into the bin [@epabattery2026].
 - **Wash your hands.**
 
-A pack with lithium in a telephone or a bicycle is no part of this kit. If one is swollen, hot or damaged, do not charge it, press it or open it [@usfabattery2026].
+A pack with lithium in a telephone or a bicycle is no part of this kit. If one is swollen, hot or damaged, do not charge it, press it or open it [@usfabattery2026]. If it smokes or burns, leave the room and call the fire service.
 
 ## The pages that are only for reading {#sec:p7-supervised-pages}
 

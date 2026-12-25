@@ -160,7 +160,7 @@ The numbers of the middle three hold for full solutions at 25 °C, and a junctio
 | William Schwerdtfeger | 1971, pipes that lay in soil since 1960 | Chapter 12 |
 | William Grove and Christian Friedrich Schönbein | about 1838, a current from hydrogen and oxygen | Chapter 13 |
 | Stanley Whittingham, John Goodenough, Akira Yoshino | 1970s, 1980 and 1985, the lithium-ion cell | Chapter 13 |
-| Trasatti | an electron at rest outside the water as the zero, and 4.44 V | Chapter 14 |
+| Sergio Trasatti | 1986, an electron at rest outside the water as the zero, and 4.44 V | Chapter 14 |
 
 The stories and their sources are in the notes of the chapters. Of many of these people we have read only a title or what others wrote about them. The notes say where this is so.
 
