@@ -60,7 +60,7 @@ Hãy tự làm phần của bạn trước.
 
 Đây là bài học của bài thực hành. *Chỗ trống có đó, nhưng nó nằm thành từng mẩu nhỏ.* Cũng một tờ giấy ấy mở 77 phần trăm cho nước, mở 30 phần trăm cho một protein và đóng cửa với ribosome.
 
-*Bước 7.* Khi ribosome đã nằm trên giấy, còn 345 cm² cho các vòng tròn, và chúng vào vừa một cách dễ dàng. Vậy một tế bào có ribosome bên trong là chuyện có thể. Chỉ khó khi muốn đưa ribosome vào *sau*, lúc mọi thứ khác đã yên chỗ. Trong tế bào thật, các hàng xóm di chuyển, và thỉnh thoảng một lỗ trống mở ra.
+*Bước 7.* Khi ribosome đã nằm trên giấy, còn 345 cm² cho các vòng tròn, và chúng vào vừa thật dễ dàng. Vậy một tế bào có ribosome bên trong là chuyện có thể. Chỉ khó khi muốn đưa ribosome vào *sau*, lúc mọi thứ khác đã yên chỗ. Trong tế bào thật, các hàng xóm di chuyển, và thỉnh thoảng một lỗ trống mở ra.
 
 *Nước.* Trên tờ giấy này, một phân tử nước là một chấm 1,1 mm (@fig:cel-lab-water). Trong lát cắt thật sẽ có khoảng 300 000 phân tử nước. Nếu mỗi giây vẽ một chấm, bạn cần ba ngày rưỡi.
 

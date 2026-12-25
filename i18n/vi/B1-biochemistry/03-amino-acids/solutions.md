@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-biochemistry/03-amino-acids/solutions.md
-source_hash: 2ebf8455
+source_hash: c49640c5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -209,7 +209,7 @@ Một đơn vị $\mathrm{p}K_\mathrm{a}$ là $RT \ln 10$. Với câu (c), hãy 
 :::
 
 ::: answer exr:ami-moved-value
-(a) 32 phần trăm, gấp khoảng 680 lần. (b) 17 kJ/mol. (c) Xung quanh như dầu, hoặc một điện tích âm khác. (d) 1,0 Å trong nước, 4,1 Å với 20. (e) Xuống thấp hơn.
+(a) 32 phần trăm, gấp khoảng 680 lần. (b) 17 kJ/mol. (c) Xung quanh như dầu, hoặc một điện tích âm khác. (d) 1,0 Å trong nước, 4,1 Å với 20. (e) Xuống ở chỗ như dầu, lên khi ở cạnh một điện tích âm.
 :::
 
 ::: solution exr:ami-moved-value

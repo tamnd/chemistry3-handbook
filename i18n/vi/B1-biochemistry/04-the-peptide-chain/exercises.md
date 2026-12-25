@@ -127,7 +127,7 @@ Giả sử mỗi cặp góc trong 74 cặp của ubiquitin chỉ có hai chỗ c
 ::: exercise exr:pep-hair-and-silk {level=3 kind=context}
 Hãy quay lại hai sợi ở trang đầu.
 
-- *(a)* Phần $f$ của độ dài một sợi là xoắn α. Tất cả phần ấy chuyển thành dải. Hãy chứng tỏ rằng sợi dài ra theo hệ số $1 + 1{,}2f$. Với $f$ nào thì có một sợi tóc dài thêm 18 %? Với $f$ nào thì có một sợi tóc dài thêm 30 %?
+- *(a)* Phần $f$ của độ dài một sợi là xoắn α. Tất cả phần ấy chuyển thành dải. Hãy chứng tỏ rằng sợi dài ra theo hệ số $1 + 1{,}2f$. Muốn một sợi tóc dài thêm 18 %, $f$ phải bằng bao nhiêu? Còn muốn dài thêm 30 %?
 - *(b)* Trong phiến, mỗi gốc có 3,3 Å, và một chuỗi có thể kéo đến nhiều nhất là 3,64 Å. Các phiến của tơ tằm có thể dài thêm bao nhiêu? Tơ đứt ở mức 20 %. Từ đó suy ra điều gì về các phần nằm giữa các phiến?
 - *(c)* Trong nước, tóc co lại được còn tơ thì không. Hãy nêu một lí do liên quan đến lưu huỳnh.
 - *(d)* Một người bạn nói: "Vậy là tơ yếu." Hãy dùng bảng ở trang đầu để trả lời.

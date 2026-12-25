@@ -66,7 +66,7 @@ Hai carbon α cũng có thể nằm ở *cùng* một phía. Nhà hoá học g�
 
 Nước có thể cắt lại mối nối, và khi ấy năng lượng toả ra. Da của bạn đầy những mối nối và đầy nước. Sao bạn không tan ra?
 
-Vì phản ứng ấy chậm ngoài mọi sức kiên nhẫn. Trong nước ở 25 °C và pH 7, chu kì bán huỷ của một liên kết peptide nằm đâu đó giữa 350 và 600 năm [@wikipediapeptidebond2026]. "Xuống dốc" cho biết phản ứng đi về đâu. Nó không nói gì về chuyện khi nào.
+Vì phản ứng ấy chậm đến mức không ai đủ kiên nhẫn mà chờ. Trong nước ở 25 °C và pH 7, chu kì bán huỷ của một liên kết peptide nằm đâu đó giữa 350 và 600 năm [@wikipediapeptidebond2026]. "Xuống dốc" cho biết phản ứng đi về đâu. Nó không nói gì về chuyện khi nào.
 
 ::: example ex:pep-slow-water (Một năm trong nước)
 Lấy 400 năm làm chu kì bán huỷ của một mối nối. Hằng số tốc độ là bao nhiêu? Trong một năm, bao nhiêu mối trong 1000 mối bị cắt?

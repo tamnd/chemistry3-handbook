@@ -1,7 +1,7 @@
 ---
 title: Điện tích và pH
 source: content/B1-biochemistry/03-amino-acids/04-charge-and-ph.md
-source_hash: 1d607b71
+source_hash: 24be7464
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Bạn đặt $\mathrm{p}K_\mathrm{a}$ nào vào? Đây là cái bẫy mà nhiề
 
 Các giá trị cho chuỗi được đo ở 25 °C, trong những chuỗi alanine ngắn có gắn thêm một nhóm khác [@thurlkill2006]. Chỉ có arginine là lấy từ một bảng khác [@wikipediaproteinogenic2026]. Các giá trị tự do lấy từ hai bảng [@nkuaminoacids2026; @wikipediaproteinogenic2026]. Trong một protein *đã cuộn gấp*, một nhóm lại có thể ở chỗ khác nữa, và cuối mục này bạn sẽ thấy.
 
-::: example ex:ami-little-chain (Bốn nhóm trong một chuỗi)
+::: example ex:ami-little-chain (Năm nhóm trong một chuỗi)
 Chuỗi His-Glu-Lys-Ala có một đầu amino, một đầu acid và ba mạch bên mang điện. Ở pH 7,0, điện tích trung bình của nó là bao nhiêu?
 
 *Lời giải.* Lấy từng nhóm với giá trị của nó khi ở trong chuỗi.
