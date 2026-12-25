@@ -14,7 +14,7 @@ A molecule in a gas, and below it the swing of its charge. Each meeting throws t
 
 How short are the pieces? That depends on how often molecules meet, and this goes with their number. With twice the gas a molecule meets twice as many others in the same time, the pieces are half as long, and the line is twice as wide.
 
-::: law law:wid-pressure (Width and pressure) {evidence=data:co-widths-2002 lean="none: a rule from measurement; the reason is a count of meetings"}
+::: law law:wid-pressure (Width and pressure) {evidence=xp:wid-fourteen-lines lean="none: a rule from measurement; the reason is a count of meetings"}
 At one temperature the width that comes from meetings grows in step with the pressure:
 $$ \Gamma_\text{meet} = \gamma_1 p_1 + \gamma_2 p_2 + \dots $$ {#eq:wid-pressure}
 Each kind of gas in the tube has its own pressure $p_i$ and its own number $\gamma_i$, the width for each unit of pressure. This is **pressure broadening**.
@@ -24,7 +24,13 @@ The rule holds as long as a meeting is short against the time between two meetin
 
 ## Fourteen measured lines {#sec:wid-fourteen-lines}
 
-This is what the measurement of 2002 was for. Two people followed each line from about a tenth of the normal pressure to a bit more than the normal one, and the widths went up along a straight line [@swann2002]. For the line of the opening they found 0.315 pm for each kilopascal. In our units this is 0.00128 cm⁻¹, and at normal pressure it makes 0.130 cm⁻¹.
+This is what the measurement of 2002 was for.
+
+::: experiment xp:wid-fourteen-lines (Fourteen lines and a narrow laser)
+Two people at the national laboratory of the United States sent the light of a laser through carbon monoxide. The laser was far narrower than the lines. They followed each of fourteen lines from about a tenth of the normal pressure to a bit more than the normal one, and the widths went up along a straight line [@swann2002].
+:::
+
+For the line of the opening they found 0.315 pm for each kilopascal. In our units this is 0.00128 cm⁻¹, and at normal pressure it makes 0.130 cm⁻¹.
 
 ::: figure fig:wid-against-pressure {fig=p5-10-width-against-pressure width=1}
 The width of the line at 6377.4 cm⁻¹ against the pressure, on logarithmic scales. The rising line is the measured growth, 0.00128 cm⁻¹ for each kilopascal. The level line is the width by motion, calculated from the mass. The curve is both together.

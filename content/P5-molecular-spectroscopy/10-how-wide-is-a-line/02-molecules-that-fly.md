@@ -30,7 +30,7 @@ Each speed takes its own colour. So you can read the bell a second time: write w
 One bell with two scales. Above: how 1000 molecules of carbon monoxide at 298 K share the speeds along the beam. Below: which wavenumber each group takes, near 2143 cm⁻¹. Calculated.
 :::
 
-::: law law:wid-doppler (The width that motion gives) {evidence=ex:wid-moving-co lean="none: the width of an exponential of a square, two lines of algebra"}
+::: law law:wid-doppler (The width that motion gives) {evidence=xp:gas-stern lean="none: the width of an exponential of a square, two lines of algebra"}
 In a gas at the temperature $T$ molecules of the mass $m$ give a line at $\tilde\nu$ the width
 $$ \Gamma_\mathrm{D} = \tilde\nu\sqrt{\frac{8\ln2\;kT}{mc^2}} = 7.162\times10^{-7}\;\tilde\nu\sqrt{\frac{T/\mathrm K}{M/(\mathrm{g/mol})}} . $$ {#eq:wid-doppler}
 The line has the shape of the bell of Gauss. This is **Doppler broadening**, after Christian Doppler.
