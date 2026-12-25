@@ -31,7 +31,7 @@ The data sheet of a diode often gives amperes for each watt of light in place of
 ## Talk about it
 
 1. A shop sells a "professional" thermometer with two digits after the point. What would you ask before you pay more for it?
-2. A phone makes pictures more beautiful by itself. In which cases is this a gift, and in which is it a lie?
+2. A phone makes pictures brighter and more colourful by itself. In which cases is this a gift, and in which is it a lie?
 3. Someone shows you a result that was never compared with a blank, and it agrees with what you hoped. What do you do?
 
 And one thing to show, with nothing but paper: write 0.2134 on one card and 0.2 on another, and ask your friends which laboratory they would believe. Then turn the cards round. On the back of the first stands "empty bottle: 0.1747" and on the back of the second "empty bottle: 0.2". Let them talk first.
