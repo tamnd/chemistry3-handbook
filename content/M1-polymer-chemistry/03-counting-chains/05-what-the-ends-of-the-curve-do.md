@@ -30,7 +30,7 @@ The clean sample has $M_\mathrm{n} = 18{,}310$ and $M_\mathrm{w} = 53{,}070$ g/m
 *Dirt with 1,000,000 g/mol.* The sum of the inverses is $5.41\times10^{-5} + 0.00001\times10^{-3} = 5.41\times10^{-5}$ mol/g, and $M_\mathrm{n} = 18{,}500$ g/mol. The mass average is $0.99 \times 53{,}070 + 0.01 \times 1{,}000{,}000 = 62{,}500$ g/mol.
 :::
 
-::: figure fig:avg-dirt {fig=m1-03-one-percent-of-dirt width=0.95}
+::: figure fig:avg-dirt {fig=m1-03-one-percent-of-dirt width=1}
 One percent of the mass is replaced by tiny or by giant chains. Each dirt hurts one of the averages and leaves the other nearly in peace. Computed.
 :::
 
@@ -54,7 +54,7 @@ This trouble belongs to every number average from a gel. The osmometer has the s
 
 The bottle of polyethylene was measured by light and by gel. The light gave 52,000 with a standard deviation of 2000. The gel gave 53,070 with 620. The distance is 1070, half of what the two scatters allow together (@fig:avg-light-gel). They agree.
 
-::: figure fig:avg-light-gel {fig=m1-03-light-against-gel width=0.95}
+::: figure fig:avg-light-gel {fig=m1-03-light-against-gel width=1}
 The mass average of one bottle by two methods, and of another bottle by two methods. The bars show one standard deviation of the mean on each side. Measured, from the certificates of SRM 1475 and SRM 706.
 :::
 

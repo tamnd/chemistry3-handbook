@@ -106,7 +106,7 @@ About 74,000 and 16,200 g/mol, with a dispersity of 4.6. Only 2 percent of the c
 4. Somebody has poured two batches together. Or the chains grew at two sorts of places, or in two periods, with different rules. Chapters 7, 8 and 11 have such cases. The curve cannot tell you which story is true.
 :::
 
-::: figure fig:avg-answer-two-peaks {fig=m1-03-answer-two-peaks width=0.95}
+::: figure fig:avg-answer-two-peaks {fig=m1-03-answer-two-peaks width=1}
 The two samples in one bottle. The mass average stands in the valley between them.
 :::
 

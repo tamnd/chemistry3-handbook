@@ -10,7 +10,7 @@ Take a tube and fill it with small beads of a gel. The beads are full of holes o
 
 In a good solvent a chain is no straight rod. It is a loose coil, as if somebody had dropped a thread. A long chain makes a wide coil, a short chain a small one (@fig:avg-bead).
 
-::: figure fig:avg-bead {fig=m1-03-bead-with-holes width=0.95}
+::: figure fig:avg-bead {fig=m1-03-bead-with-holes width=1}
 One bead of the gel, cut open. The small coil finds many holes that it can enter. The large coil fits into none and is carried past. Drawn, not to scale.
 :::
 
@@ -64,7 +64,7 @@ The curve is steep, and this has a price. Near count 36 one count more divides t
 
 What about a chain that comes at count 28, before every known substance? You could put 28 into @eq:avg-calibration, and out comes a number. But nobody has tested the curve there. The first known chains, with 688,000 g/mol, come near count 31. Left of them the curve is a hope and no measurement (@fig:avg-outside). The same is true on the right of count 42.
 
-::: figure fig:avg-outside {fig=m1-03-outside-the-calibration width=0.95}
+::: figure fig:avg-outside {fig=m1-03-outside-the-calibration width=1}
 Between the known substances the line is a bridge. Outside them it hangs in the air. Computed from the same three constants.
 :::
 
@@ -72,7 +72,7 @@ Between the known substances the line is a bridge. Outside them it hangs in the 
 
 There is a trap in the name of the method. It sorts by *size*. We want the *mass*. For chains of one kind the two go together, because a longer thread makes a wider coil. But take two chains with the same mass, one straight and one with many branches (@fig:avg-size-not-mass). The branched one is more compact, like a bush beside a vine. It finds more holes, it comes later, and the calibration of the straight chains reads it as *lighter* than it is.
 
-::: figure fig:avg-size-not-mass {fig=m1-03-size-not-mass width=0.95}
+::: figure fig:avg-size-not-mass {fig=m1-03-size-not-mass width=1}
 Two chains with the same number of units. The branched one fills less space, and so it leaves the column later. Drawn.
 :::
 
@@ -90,6 +90,6 @@ Why the coils grow with their length as they do, and how one computes the holes,
 3. The first top is lower. Does this mean that there are fewer long chains than short ones, or less mass in them, or both?
 :::
 
-::: figure fig:avg-check-first {fig=m1-03-check-who-comes-first width=0.95}
+::: figure fig:avg-check-first {fig=m1-03-check-who-comes-first width=1}
 What the detector drew. The sample is invented, and the axis is that of the old instrument.
 :::

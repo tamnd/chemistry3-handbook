@@ -2,7 +2,7 @@
 title: Three Wrong Ideas
 ---
 
-We looked for studies on what learners think about the averages of polymers, and we found none. So the ideas below are not counted by anybody. They are the traps that this chapter itself lays. The study on the mean of ordinary numbers is in Volume F3.
+We looked for studies on what learners think about the averages of polymers, and we found none. So the ideas below are not counted by anybody. They are the traps that this chapter itself lays.
 
 ::: misconception mis:avg-all-the-same (All chains in a sample have the same length)
 "Polyethylene with 20,000 g/mol" sounds like "water with 18 g/mol". So one thinks of a box of equal threads (@fig:avg-error-same).
@@ -10,7 +10,7 @@ We looked for studies on what learners think about the averages of polymers, and
 But the label gives an average of a crowd. In the bottle of this chapter a tenth of the mass has chains below 8000 g/mol, and a tenth has chains above 110,000 (@sec:avg-fifty-seven). If you want to say something true with one number, say which average it is. If you want to say something about the crowd, give two.
 :::
 
-::: figure fig:avg-error-same {fig=m1-03-error-all-the-same width=0.95}
+::: figure fig:avg-error-same {fig=m1-03-error-all-the-same width=1}
 What the label seems to say, struck out, and what is in the bottle. Drawn.
 :::
 

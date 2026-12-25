@@ -80,7 +80,7 @@ With 4 strips the mass average is 56,500, with 8 it is 51,600, and with 20 it is
 
 When a number does not agree, first look at what you have assumed. We put all chains of a strip into its middle. What if we put them at the upper edge, or at the lower one? @fig:avg-middle-edge has the answer.
 
-::: figure fig:avg-middle-edge {fig=m1-03-middle-or-edge width=0.95}
+::: figure fig:avg-middle-edge {fig=m1-03-middle-or-edge width=1}
 The same 56 strips, summed three times. If each strip is represented by its lower edge, its middle or its upper edge, both averages move together. The line shows the certificate. Computed.
 :::
 
@@ -98,6 +98,6 @@ Which value is the true one? We can say what is *not* a good answer: the one wit
 3. The strips above and below hold the same share. Which of the three gives most to $1/M_\mathrm{n}$?
 :::
 
-::: figure fig:avg-check-strip {fig=m1-03-check-one-strip width=0.9}
+::: figure fig:avg-check-strip {fig=m1-03-check-one-strip width=1}
 Four lines, three strips. The lines are invented, with easy numbers.
 :::

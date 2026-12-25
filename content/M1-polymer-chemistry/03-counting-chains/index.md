@@ -19,7 +19,7 @@ Has somebody made a mistake? You look for the certificate, and it is a serious p
 With water such a thing cannot happen. Each molecule in a glass of water has the same mass, give or take an isotope, so there is one molar mass and no question. A sample of a plastic is another kind of thing. It is a crowd. Some of its chains have fifty units and some have twenty thousand, and all of them lie in the same pellet (@fig:avg-three-views). If you want one number for a crowd, you have to say what you mean by it.
 
 ::: figure fig:avg-three-views {fig=m1-03-three-views-of-a-sample width=1}
-One sample in three views: the pellets that you see, forty chains out of the crowd, and the curve that says how the mass is shared among the lengths. The curve is measured. The forty chains were drawn by lot from this curve by a program, so they are simulated.
+One sample in three views: the pellets that you see, forty chains out of the crowd, and the curve that says how the mass is shared among the lengths. The curve is measured. The forty chains were drawn by lot from this curve by a program, so they are simulated. Their averages are 12,300 and 32,100 g/mol, far below those of the label: forty chains are too few to know a crowd.
 :::
 
 This chapter asks how one powder can have two molar masses, and what each of them is good for. The answer is a question back: *who is asked?* You can ask each chain how heavy it is, or you can ask each gram in what kind of chain it lives. The chains and the grams do not give the same answer. Once you see this, a good part of polymer chemistry opens, because each method of measuring asks one of the two, and most of them do not tell you which.

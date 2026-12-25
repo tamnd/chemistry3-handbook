@@ -8,8 +8,8 @@ A chain is too small for a ruler and too light for a balance. So nobody looks at
 
 A wall lets the solvent through and holds the chains back. Pure solvent stands on one side, the solution on the other. Solvent moves into the solution until the pressure there is high enough to stop it. This is the [[osmotic-pressure]] (@sec:osm-wall). In a thin solution it follows the rule of @eq:osm-van-t-hoff, $\Pi = cRT$, and $c$ counts *particles*. It does not ask how long they are (@fig:avg-osmometer).
 
-::: figure fig:avg-osmometer {fig=m1-03-osmometer-counts width=0.95}
-The same mass of chains in two tubes, on the left in many short chains and on the right in a few long ones. More particles lift the liquid higher. The chains and the heights are drawn, and the right column is still much too high for its few chains.
+::: figure fig:avg-osmometer {fig=m1-03-osmometer-counts width=1}
+The same mass of chains in two tubes, on the left in many short chains and on the right in a few long ones. More particles lift the liquid higher. The picture is drawn, but the two heights stand in the ratio of the numbers of chains, four to one.
 :::
 
 If you know the mass $\rho$ of polymer in a litre of solution, then the amount of chains in this litre is $\rho/M_\mathrm{n}$, whatever the mixture is. So
@@ -34,7 +34,7 @@ The example shows where the method ends. For chains of 500,000 g/mol the same gr
 
 There is an even simpler way to count chains: count their ends and divide by two (@fig:avg-ends). It works as soon as an end looks different from the middle.
 
-::: figure fig:avg-ends {fig=m1-03-ends-count-too width=0.95}
+::: figure fig:avg-ends {fig=m1-03-ends-count-too width=1}
 However long it is, a chain without branches has two ends. So the number of ends counts the chains.
 :::
 
@@ -78,7 +78,7 @@ with an exponent $a$ that lies between about 0.5 and 0.8 for most flexible chain
 
 What molar mass do you read from it? You look which *single* length would give this number. Call it $M_v$. If $a$ were 1, the formula would be the first one of @eq:avg-from-shares, and you would get the mass average. For a smaller $a$ the long chains count a little less, and $M_v$ lies lower. @fig:avg-viscosity shows it for the 57 lines of our bottle. Computed from them, $M_v$ is 38,400 at $a = 0.5$ and 42,700 at $a = 0.7$. The mass average of the same strips is 50,000, and the number average is 16,800.
 
-::: figure fig:avg-viscosity {fig=m1-03-viscosity-lies-between width=0.95}
+::: figure fig:avg-viscosity {fig=m1-03-viscosity-lies-between width=1}
 The average that a thick solution gives, computed from the measured curve of SRM 1475 for each exponent $a$. It lies between the two averages, and always nearer to the mass average.
 :::
 
@@ -100,6 +100,6 @@ First a small riddle, with real numbers. In 1972 one narrow fraction of polyethy
 *Which average?* For each line of @fig:avg-check-which say: number, mass, or in between. Give the reason in three words.
 :::
 
-::: figure fig:avg-check-which {fig=m1-03-check-which-average width=0.95}
+::: figure fig:avg-check-which {fig=m1-03-check-which-average width=1}
 Five measurements. What does the signal grow with?
 :::

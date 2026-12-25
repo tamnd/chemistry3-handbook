@@ -6,7 +6,7 @@ title: Three Chains
 
 Take the smallest crowd that can teach us something: three chains on a table (@fig:avg-three-chains). Two of them have a molar mass of 10 kg/mol. The third has 40 kg/mol, four times as much.
 
-::: figure fig:avg-three-chains {fig=m1-03-three-chains-on-a-table width=0.95}
+::: figure fig:avg-three-chains {fig=m1-03-three-chains-on-a-table width=1}
 The smallest crowd: two short chains and a long one. Each bead stands for the same mass of 5 kg/mol. Drawn, not to scale.
 :::
 
@@ -64,7 +64,7 @@ The table has two chains of 10 kg/mol and one of 40 kg/mol.
 
 There is a picture for the two averages. Put the chains as small weights on a ruler, each at the place of its molar mass, and look for the point where the ruler balances (@fig:avg-seesaw). When all weights are equal, it balances at $M_\mathrm{n}$. When each weight is as heavy as its chain, the balance point runs to the right, to $M_\mathrm{w}$.
 
-::: figure fig:avg-seesaw {fig=m1-03-seesaw-of-two-averages width=0.95}
+::: figure fig:avg-seesaw {fig=m1-03-seesaw-of-two-averages width=1}
 The ruler balances at 20 when each chain counts the same, and at 30 when each chain counts with its mass.
 :::
 
@@ -76,7 +76,7 @@ Four chains lie on the table: 10, 10, 10 and 50 kg/mol (@fig:avg-check-two-avera
 3. A friend says: "Your sample has a molar mass of 20." What do you ask back?
 :::
 
-::: figure fig:avg-check-two-averages {fig=m1-03-check-two-averages width=0.9}
+::: figure fig:avg-check-two-averages {fig=m1-03-check-two-averages width=1}
 A table for the check. Fill the empty fields first, then divide the sums.
 :::
 
@@ -108,7 +108,7 @@ The reason is short. A gram keeps its chain when it is poured, so the answers of
 
 Play with it in @fig:avg-mix-moves. Start with long chains only and add a few short ones. Which average drops first? Write down your guess before you move anything.
 
-::: figure fig:avg-mix-moves {fig=m1-03-mix-two-samples interactive=mix-two-samples width=0.95}
+::: figure fig:avg-mix-moves {fig=m1-03-mix-two-samples interactive=mix-two-samples width=1}
 Both averages of a mixture of chains of 10,000 and of 100,000 g/mol, computed. The number average falls steeply at the first few percent of short chains. The mass average walks down on a straight line.
 :::
 
@@ -158,6 +158,6 @@ Four crowds with the same number average of 20,000 g/mol and the dispersities 1.
 Three people report a dispersity (@fig:avg-check-can-it-be). Which report do you believe, and what do you ask the others?
 :::
 
-::: figure fig:avg-check-can-it-be {fig=m1-03-check-can-it-be-0-9 width=0.95}
+::: figure fig:avg-check-can-it-be {fig=m1-03-check-can-it-be-0-9 width=1}
 Three claims. The numbers of the second are real: they come from a table of 1972.
 :::

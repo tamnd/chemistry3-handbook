@@ -9,7 +9,7 @@ One star is a first step. Two stars need two ideas, or a picture that you have t
 ::: exercise exr:avg-five-chains (Five chains) {level=1 kind=computation views=true}
 @fig:avg-problem-five shows a tiny sample. Each bead stands for 10 kg/mol.
 
-::: figure fig:avg-problem-five {fig=m1-03-problem-five-chains width=0.9}
+::: figure fig:avg-problem-five {fig=m1-03-problem-five-chains width=1}
 Five chains. The beads can be counted.
 :::
 
@@ -32,7 +32,7 @@ Four people have a number for the same sample. Which average does each of them h
 ::: exercise exr:avg-read-the-calibration (Three peaks on old paper) {level=1 kind=data}
 A laboratory sends a mixture of three narrow samples through the column of 1972. @fig:avg-problem-three-peaks is the paper of the recorder. The sample is invented. The calibration is the real one, @eq:avg-calibration.
 
-::: figure fig:avg-problem-three-peaks {fig=m1-03-problem-three-peaks width=0.95}
+::: figure fig:avg-problem-three-peaks {fig=m1-03-problem-three-peaks width=1}
 Three peaks. One count is 5 mL.
 :::
 
@@ -68,7 +68,7 @@ Three crowds. Count the chains, and then count the beads.
 ::: exercise exr:avg-two-peaks (Two hills) {level=2 kind=data}
 A sample gives the hill of @fig:avg-problem-two-peaks. The sample is invented. The left part of the area is 30 percent of the whole.
 
-::: figure fig:avg-problem-two-peaks {fig=m1-03-problem-two-peaks width=0.95}
+::: figure fig:avg-problem-two-peaks {fig=m1-03-problem-two-peaks width=1}
 One sample, one run, two tops.
 :::
 
@@ -81,7 +81,7 @@ One sample, one run, two tops.
 ::: exercise exr:avg-lost-tail (The filter) {level=2 kind=context}
 Before a solution runs into a column, it goes through a fine filter. One day the holes of the filter were too fine, and the longest coils of our bottle stayed in it. @fig:avg-problem-lost-tail shows the two curves. The loss is invented: all chains above 145,000 g/mol are gone, and these are 6.3 percent of the mass.
 
-::: figure fig:avg-problem-lost-tail {fig=m1-03-problem-lost-tail width=0.95}
+::: figure fig:avg-problem-lost-tail {fig=m1-03-problem-lost-tail width=1}
 The measured curve of SRM 1475, and the same curve after a bad filter. The loss is invented, and the rest is measured.
 :::
 
@@ -178,7 +178,7 @@ A supplier sends a sheet for a polymer. It has two numbers: "$M_\mathrm{w} = 210
 ::: exercise exr:avg-check-a-column (Monday morning) {level=3 kind=data}
 A laboratory sends the same bottle, SRM 1475, through its column every Monday. For a year both averages came out the same, 16,800 and 50,000 g/mol with 56 strips. This Monday the whole trace has moved to the right by one millilitre, that is 0.2 counts (@fig:avg-problem-column). Nobody has changed the calibration in the computer. The story is invented, with the real curve and the real calibration.
 
-::: figure fig:avg-problem-column {fig=m1-03-problem-check-a-column width=0.95}
+::: figure fig:avg-problem-column {fig=m1-03-problem-check-a-column width=1}
 The trace of the bottle on two Mondays, computed from the certificate and from the calibration of 1972.
 :::
 
