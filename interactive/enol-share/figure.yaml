@@ -3,14 +3,14 @@
 # is figs/O2/o2-06-enol-share.py.
 inputs:
   - key: pick
-    label: {en: "Pentane-2,4-dione 1 in cyclohexane, 2 as a gas, 3 in toluene, 4 in tetrahydrofuran, 5 in deuterated chloroform, 6 in dimethyl sulfoxide, 7 in water; 8 ethanal in water", vi: "Pentane-2,4-dione 1 trong cyclohexane, 2 ở thể khí, 3 trong toluene, 4 trong tetrahydrofuran, 5 trong chloroform chứa deuterium, 6 trong dimethyl sulfoxide, 7 trong nước; 8 ethanal trong nước"}
+    label: {en: "Pentane-2,4-dione 1 in cyclohexane, 2 as a gas, 3 in toluene, 4 in tetrahydrofuran, 5 in deuterated chloroform, 6 in dimethyl sulfoxide, 7 in water; 8 ethanal in water", vi: "Pentane-2,4-dione 1 trong cyclohexane, 2 ở thể khí, 3 trong toluene, 4 trong tetrahydrofuran, 5 trong chloroform có deuterium, 6 trong dimethyl sulfoxide, 7 trong nước; 8 ethanal trong nước"}
     min: 1
     max: 8
     step: 1
     start: 5
 readout:
   - key: enol
-    label: {en: "Share of enol", vi: "Tỉ lệ enol"}
+    label: {en: "Share of enol", vi: "Phần enol"}
     unit: "%"
     digits: 5
   - key: energy

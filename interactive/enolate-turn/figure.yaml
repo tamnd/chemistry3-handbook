@@ -15,7 +15,7 @@ inputs:
     step: 5
     start: 25
   - key: show
-    label: {en: "Show: 1 the extra charge, 2 the highest filled cloud", vi: "Hiện: 1 điện tích thêm vào, 2 đám mây electron cao nhất có electron"}
+    label: {en: "Show: 1 the extra charge, 2 the highest filled cloud", vi: "Hiện: 1 điện tích thừa, 2 đám mây cao nhất đã đầy"}
     min: 1
     max: 2
     step: 1
@@ -33,7 +33,7 @@ readout:
 say:
   charge:
     en: "The charge, in units of one electron. Oxygen has most of it. A partner with a full plus goes there."
-    vi: "Điện tích, tính theo điện tích của một electron. Oxygen mang phần lớn nhất. Một tiểu phân mang trọn một điện tích dương sẽ đi về phía đó."
+    vi: "Điện tích, tính theo điện tích của một electron. Oxygen mang phần lớn nhất. Một hạt mang trọn một điện tích dương sẽ đi về phía đó."
   above:
     en: "The cloud from above. The largest part lies at the alpha carbon, and the way to it is free."
     vi: "Đám mây nhìn từ trên xuống. Phần lớn nhất nằm ở carbon alpha, và đường tới đó không bị cản."
