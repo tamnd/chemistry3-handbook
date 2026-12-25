@@ -13,7 +13,7 @@ and the plan in the same pull request. The map is a sketch: one arrow stands for
 
 import math
 
-from _b2 import CARBON, ELECTRON, GIBBS, GREY, PROTON, STRUT, WRONG, adp, atp, proton, tint, tray
+from _b2 import CARBON, ELECTRON, GIBBS, PROTON, STRUT, WRONG, adp, atp, proton, tint, tray
 
 WIDTH, HEIGHT = 5.35, 3.5                # inches: the size that the map needs
 NITROGEN, LEAF = "#0E7490", "#4D7C0F"  # no colour of a book: nitrogen, and the frame of the leaf
