@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="156.07pt" viewBox="0 0 378.1 156.07">
 <!-- figure m1-07-check-slower-or-shorter from figs/M1/m1-07-check-slower-or-shorter.py, function slower_check; fig:rdc-check-slower -->
-<metadata id="m3-figure">{"name": "m1-07-check-slower-or-shorter", "source": "figs/M1/m1-07-check-slower-or-shorter.py", "function": "slower_check", "labels": ["fig:rdc-check-slower"], "sha256": "c7fa0872a11a195fca80acb648b1e4b87ab43dda8fe2c41d3b131b28fc039c55", "kind": "graph", "alt": "Left: conversion against time. The curve of flask P lies on the grey one. The curve of flask Q starts late and is then parallel to the grey one. Right: the shares of the lengths. The hump of P lies at smaller lengths than the grey hump."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-slower-or-shorter", "source": "figs/M1/m1-07-check-slower-or-shorter.py", "function": "slower_check", "labels": ["fig:rdc-check-slower"], "sha256": "db07575d0feff6c6c70b76de7958f7ffe093c8e4485efd2ea61495861f7789c3", "kind": "graph", "alt": "Left: conversion against time. The curve of flask P lies on the grey one. The curve of flask Q starts late and is then parallel to the grey one. Right: the shares of the lengths. The hump of P lies at smaller lengths than the grey hump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -304,24 +304,24 @@
 <use xlink:href="#glyph-1-19" x="133.684" y="82.588"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-18" x="250.753" y="39.558"/>
+<use xlink:href="#glyph-1-18" x="262.447" y="74.359"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-4" x="273.034" y="48.491"/>
-<use xlink:href="#glyph-1-6" x="277.864" y="48.491"/>
-<use xlink:href="#glyph-1-0" x="282.357" y="48.491"/>
-<use xlink:href="#glyph-1-5" x="285.173" y="48.491"/>
-<use xlink:href="#glyph-1-1" x="289.969" y="48.491"/>
-<use xlink:href="#glyph-1-4" x="292.384" y="48.491"/>
-<use xlink:href="#glyph-1-14" x="297.215" y="48.491"/>
+<use xlink:href="#glyph-1-4" x="287.197" y="36.881"/>
+<use xlink:href="#glyph-1-6" x="292.028" y="36.881"/>
+<use xlink:href="#glyph-1-0" x="296.52" y="36.881"/>
+<use xlink:href="#glyph-1-5" x="299.336" y="36.881"/>
+<use xlink:href="#glyph-1-1" x="304.132" y="36.881"/>
+<use xlink:href="#glyph-1-4" x="306.547" y="36.881"/>
+<use xlink:href="#glyph-1-14" x="311.378" y="36.881"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-15" x="303.9" y="48.491"/>
-<use xlink:href="#glyph-1-16" x="307.973" y="48.491"/>
-<use xlink:href="#glyph-1-16" x="312.484" y="48.491"/>
-<use xlink:href="#glyph-1-3" x="316.994" y="48.491"/>
+<use xlink:href="#glyph-1-15" x="318.063" y="36.881"/>
+<use xlink:href="#glyph-1-16" x="322.137" y="36.881"/>
+<use xlink:href="#glyph-1-16" x="326.647" y="36.881"/>
+<use xlink:href="#glyph-1-3" x="331.157" y="36.881"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-16" x="321.04" y="48.491"/>
+<use xlink:href="#glyph-1-16" x="335.203" y="36.881"/>
 </g>
 </svg>

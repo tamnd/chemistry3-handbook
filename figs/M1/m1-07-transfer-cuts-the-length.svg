@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="161.51pt" viewBox="0 0 378.1 161.51">
 <!-- figure m1-07-transfer-cuts-the-length from figs/M1/m1-07-transfer-cuts-the-length.py, function mayo; fig:rdc-mayo-line -->
-<metadata id="m3-figure">{"name": "m1-07-transfer-cuts-the-length", "source": "figs/M1/m1-07-transfer-cuts-the-length.py", "function": "mayo", "labels": ["fig:rdc-mayo-line"], "sha256": "bbe4cb3112f368ab860be0bd67b4a7e000573fea78eb34d8b78dc7814523b1af", "kind": "graph", "alt": "One over the mean length against the ratio of T to monomer. Three straight lines leave the height 0.002 and climb with the slopes 0.1, 0.5 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-transfer-cuts-the-length", "source": "figs/M1/m1-07-transfer-cuts-the-length.py", "function": "mayo", "labels": ["fig:rdc-mayo-line"], "sha256": "f5e7716e15daca974c1c303a48ce215e5752131c64b027b87ffafdaf3794b020", "kind": "graph", "alt": "One over the mean length against the ratio of T to monomer. Three straight lines leave the height 0.002 and climb with the slopes 0.1, 0.5 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

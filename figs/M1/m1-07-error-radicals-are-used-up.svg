@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-07-error-radicals-are-used-up from figs/M1/m1-07-error-radicals-are-used-up.py, function used_up; fig:rdc-error-used-up -->
-<metadata id="m3-figure">{"name": "m1-07-error-radicals-are-used-up", "source": "figs/M1/m1-07-error-radicals-are-used-up.py", "function": "used_up", "labels": ["fig:rdc-error-used-up"], "sha256": "5bd5343bdb23d637bc48b3b6d99a9b64d309e13d9ac87853fccd8a5858eec072", "kind": "graph", "alt": "Two graphs of the starter that is left in percent against time in hours. Left, crossed out: a flat line at 100, with the word catalyst. Right, with a hook: a curve that falls to 50 at 17.5 hours and to 25 at 35 hours."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-error-radicals-are-used-up", "source": "figs/M1/m1-07-error-radicals-are-used-up.py", "function": "used_up", "labels": ["fig:rdc-error-used-up"], "sha256": "038bfce6470d9b0c249a2bb18c6cad6bd005072eeb220e04784a4c72a2e2d6b6", "kind": "graph", "alt": "Two graphs of the starter that is left in percent against time in hours. Left, crossed out: a flat line at 100, with the word catalyst. Right, with a hook: a curve that falls to 50 at 17.5 hours and to 25 at 35 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

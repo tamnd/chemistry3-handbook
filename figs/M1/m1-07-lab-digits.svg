@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.07pt" height="136.76pt" viewBox="0 0 360.07 136.76">
 <!-- figure m1-07-lab-digits from figs/M1/m1-07-lab-digits.py, function digits; fig:rdc-lab-digits -->
-<metadata id="m3-figure">{"name": "m1-07-lab-digits", "source": "figs/M1/m1-07-lab-digits.py", "function": "digits", "labels": ["fig:rdc-lab-digits"], "sha256": "eb3ab4bfcced1fa98f9fbb266a5a037209cbbf215fe8a8eaf55eedcbe3532053", "kind": "drawing", "alt": "A list of 241 digits from 1 to 6 in seven rows, in groups of five. Row 1 begins with 2 5 1 3 1, 4 4 4 6 4."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-lab-digits", "source": "figs/M1/m1-07-lab-digits.py", "function": "digits", "labels": ["fig:rdc-lab-digits"], "sha256": "ec0052036eb8a3ae828b4b0e62377700946c28b7c26494fea12c4122c37c6ff8", "kind": "drawing", "alt": "A list of 241 digits from 1 to 6 in seven rows, in groups of five. Row 1 begins with 2 5 1 3 1, 4 4 4 6 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

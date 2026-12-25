@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure m1-07-problem-name-the-arrows from figs/M1/m1-07-problem-name-the-arrows.py, function problem; fig:rdc-problem-arrows -->
-<metadata id="m3-figure">{"name": "m1-07-problem-name-the-arrows", "source": "figs/M1/m1-07-problem-name-the-arrows.py", "function": "problem", "labels": ["fig:rdc-problem-arrows"], "sha256": "7e6505d4ed2da55034767222ec3223840e4ea075841fd3124341abadb793c219", "kind": "mechanism", "alt": "Three steps, 1 to 3. In 1, the bond between two groups R breaks with one full arrow to one of them, and two radicals come out. In 2, a radical adds to styrene, and in the product the dot stands on a CH2 group. In 3, two chain ends join, and the product has a dot."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-problem-name-the-arrows", "source": "figs/M1/m1-07-problem-name-the-arrows.py", "function": "problem", "labels": ["fig:rdc-problem-arrows"], "sha256": "fb838570aa1f0cd883804a4584acec747ddf643fca9767d998d8523b007ea4a9", "kind": "mechanism", "alt": "Three steps, 1 to 3. In 1, the bond between two groups R breaks with one full arrow to one of them, and two radicals come out. In 2, a radical adds to styrene, and in the product the dot stands on a CH2 group. In 3, two chain ends join, and the product has a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

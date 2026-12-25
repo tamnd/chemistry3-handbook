@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure m1-07-check-hotter from figs/M1/m1-07-check-hotter.py, function hotter; fig:rdc-check-hotter -->
-<metadata id="m3-figure">{"name": "m1-07-check-hotter", "source": "figs/M1/m1-07-check-hotter.py", "function": "hotter", "labels": ["fig:rdc-check-hotter"], "sha256": "7cf6d306cb79eb7997c983402734313e709a00a52af4094add71081f163844d5", "kind": "drawing", "alt": "A table with the columns change, speed and length. The changes are warmer, colder, more starter and more monomer. The other two columns are empty."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-hotter", "source": "figs/M1/m1-07-check-hotter.py", "function": "hotter", "labels": ["fig:rdc-check-hotter"], "sha256": "5fc8ffdb2418dd00c3f6534ea850fd3081cc421878fcf83d3b0e2c085340c4b6", "kind": "drawing", "alt": "A table with the columns change, speed and length. The changes are warmer, colder, more starter and more monomer. The other two columns are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

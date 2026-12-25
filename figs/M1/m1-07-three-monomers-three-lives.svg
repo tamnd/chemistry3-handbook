@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.33pt" height="129.67pt" viewBox="0 0 353.33 129.67">
 <!-- figure m1-07-three-monomers-three-lives from figs/M1/m1-07-three-monomers-three-lives.py, function three_lives; fig:rdc-three-lives -->
-<metadata id="m3-figure">{"name": "m1-07-three-monomers-three-lives", "source": "figs/M1/m1-07-three-monomers-three-lives.py", "function": "three_lives", "labels": ["fig:rdc-three-lives"], "sha256": "716bd8c578fe6453983cfc42250d85b1cc0038d2947a69126b2fbab2717b9c37", "kind": "graph", "alt": "Three groups of bars for three monomers. The life: 0.042, 0.086 and 0.19 seconds. The units in each second: 228, 559 and 858. The units for each start: 9.7, 48 and 163."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-three-monomers-three-lives", "source": "figs/M1/m1-07-three-monomers-three-lives.py", "function": "three_lives", "labels": ["fig:rdc-three-lives"], "sha256": "dac019b763c60ba57076f36e643ecf49e94a58b27b1e0f61fc0c6870eb48c72a", "kind": "graph", "alt": "Three groups of bars for three monomers. The life: 0.042, 0.086 and 0.19 seconds. The units in each second: 228, 559 and 858. The units for each start: 9.7, 48 and 163."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

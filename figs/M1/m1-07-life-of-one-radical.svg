@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-07-life-of-one-radical from figs/M1/m1-07-life-of-one-radical.py, function life_steps; fig:rdc-life-steps -->
-<metadata id="m3-figure">{"name": "m1-07-life-of-one-radical", "source": "figs/M1/m1-07-life-of-one-radical.py", "function": "life_steps", "labels": ["fig:rdc-life-steps"], "sha256": "d69dfe51c69a5e3e5b6a16a52c76b0ffe02c5e57bc187cfa2f64460764b467a2", "kind": "story", "alt": "Five rows, one for each moment of a life. At 0 thousandths of a second a grey square with a red dot, then the same with one, four and nine blue beads at 4, 18 and 39 thousandths, and at 42 thousandths it meets a second chain. A round clock at each row shows how much of the life has gone."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-life-of-one-radical", "source": "figs/M1/m1-07-life-of-one-radical.py", "function": "life_steps", "labels": ["fig:rdc-life-steps"], "sha256": "bd45748765016f80aa47549223beb90e9ef2de3d9bad0526535e6c823b26dc88", "kind": "story", "alt": "Five rows, one for each moment of a life. At 0 thousandths of a second a grey square with a red dot, then the same with one, four and nine blue beads at 4, 18 and 39 thousandths, and at 42 thousandths it meets a second chain. A round clock at each row shows how much of the life has gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

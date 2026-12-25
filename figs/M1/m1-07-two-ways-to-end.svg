@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure m1-07-two-ways-to-end from figs/M1/m1-07-two-ways-to-end.py, function two_ways; fig:rdc-two-ends -->
-<metadata id="m3-figure">{"name": "m1-07-two-ways-to-end", "source": "figs/M1/m1-07-two-ways-to-end.py", "function": "two_ways", "labels": ["fig:rdc-two-ends"], "sha256": "38f6f574fe87d3b8e3991ef109ff192cc42db339fd4395142ed341012d9f18ed", "kind": "mechanism", "alt": "Upper row: two chain ends, each with a ring and a dot, face each other. Two half arrows meet between them, and one long chain comes out. Lower row: the left chain end takes a hydrogen atom from the carbon atom beside the dot of the other chain, shown by four half arrows. Out come two chains: the left one has the hydrogen atom, the right one ends in a double bond."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-two-ways-to-end", "source": "figs/M1/m1-07-two-ways-to-end.py", "function": "two_ways", "labels": ["fig:rdc-two-ends"], "sha256": "17745d8e3db0d3a23e924c8941cf82299498b566e3aa0974448efc2aa66bdf8f", "kind": "mechanism", "alt": "Upper row: two chain ends, each with a ring and a dot, face each other. Two half arrows meet between them, and one long chain comes out. Lower row: the left chain end takes a hydrogen atom from the carbon atom beside the dot of the other chain, shown by four half arrows. Out come two chains: the left one has the hydrogen atom, the right one ends in a double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

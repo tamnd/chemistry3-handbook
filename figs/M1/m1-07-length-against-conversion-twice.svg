@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="177.67pt" viewBox="0 0 378.1 177.67">
 <!-- figure m1-07-length-against-conversion-twice from figs/M1/m1-07-length-against-conversion-twice.py, function twice; fig:rdc-two-histories -->
-<metadata id="m3-figure">{"name": "m1-07-length-against-conversion-twice", "source": "figs/M1/m1-07-length-against-conversion-twice.py", "function": "twice", "labels": ["fig:rdc-two-histories"], "sha256": "bbf338ddd5bb0b069cc71e4a8d4a29aa84a4925e3b50046a21a5e87a1f29fcc6", "kind": "graph", "alt": "Mean length against the share that has reacted. The dashed curve of step growth stays near 1 to 3 until the share is 0.7 and then shoots up to 20 at 0.95. The solid curve of chain growth begins at 17.6 and falls slowly to about 6."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-length-against-conversion-twice", "source": "figs/M1/m1-07-length-against-conversion-twice.py", "function": "twice", "labels": ["fig:rdc-two-histories"], "sha256": "f9beac60b2cd3dda90b88082491eac4ee78370b03c3dd7ba37e15fa9c3078f1d", "kind": "graph", "alt": "Mean length against the share that has reacted. The dashed curve of step growth stays near 1 to 3 until the share is 0.7 and then shoots up to 20 at 0.95. The solid curve of chain growth begins at 17.6 and falls slowly to about 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

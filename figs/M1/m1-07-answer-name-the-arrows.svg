@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure m1-07-answer-name-the-arrows from figs/M1/m1-07-answer-name-the-arrows.py, function answer; fig:rdc-answer-arrows -->
-<metadata id="m3-figure">{"name": "m1-07-answer-name-the-arrows", "source": "figs/M1/m1-07-answer-name-the-arrows.py", "function": "answer", "labels": ["fig:rdc-answer-arrows"], "sha256": "7407e68a52727e56299f57728f7e3c6380b8520bd6216f4454311be98a475826", "kind": "mechanism", "alt": "The three steps repaired. In 1, two half arrows leave the bond, one to each side. In 2, the dot stands at the carbon atom beside the ring. In 3, the product of two chain ends has no dot."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-answer-name-the-arrows", "source": "figs/M1/m1-07-answer-name-the-arrows.py", "function": "answer", "labels": ["fig:rdc-answer-arrows"], "sha256": "bbc4d4ca14eb9ba51ee6aee2790d811128c542c5b283de0f308178a5eec646be", "kind": "mechanism", "alt": "The three steps repaired. In 1, two half arrows leave the bond, one to each side. In 2, the dot stands at the carbon atom beside the ring. In 3, the product of two chain ends has no dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

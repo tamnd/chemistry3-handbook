@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure m1-07-the-start from figs/M1/m1-07-the-start.py, function the_start; fig:rdc-start -->
-<metadata id="m3-figure">{"name": "m1-07-the-start", "source": "figs/M1/m1-07-the-start.py", "function": "the_start", "labels": ["fig:rdc-start"], "sha256": "177c16005ae6745dd99499743aa7a9f9af92310acde8a6121593ac8bbb9d5178", "kind": "mechanism", "alt": "The radical of AIBN and a molecule of styrene. One half arrow goes from the dot of the radical to the gap between the two, one from the double bond to the same gap, and one from the double bond to the carbon atom with the ring. Right: the two are joined, and the dot stands at the carbon atom beside the ring."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-the-start", "source": "figs/M1/m1-07-the-start.py", "function": "the_start", "labels": ["fig:rdc-start"], "sha256": "c3784ffaa9710ba6a12902a029faac4c22bcbbe7442e0e8f317925a3ef5d7953", "kind": "mechanism", "alt": "The radical of AIBN and a molecule of styrene. One half arrow goes from the dot of the radical to the gap between the two, one from the double bond to the same gap, and one from the double bond to the carbon atom with the ring. Right: the two are joined, and the dot stands at the carbon atom beside the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

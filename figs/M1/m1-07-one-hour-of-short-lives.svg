@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.3pt" height="176.47pt" viewBox="0 0 374.3 176.47">
 <!-- figure m1-07-one-hour-of-short-lives from figs/M1/m1-07-one-hour-of-short-lives.py, function one_hour; fig:rdc-one-hour -->
-<metadata id="m3-figure">{"name": "m1-07-one-hour-of-short-lives", "source": "figs/M1/m1-07-one-hour-of-short-lives.py", "function": "one_hour", "labels": ["fig:rdc-one-hour"], "sha256": "8d32ab705a1c2e6a1e4b6a7a8a9614fff9eef1a5a14620ec30394d0c35ab43b9", "kind": "graph", "alt": "Forty rows under each other over an axis of 60 minutes. In each row lies one small red dot, and the dots are spread over the whole hour without any order."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-one-hour-of-short-lives", "source": "figs/M1/m1-07-one-hour-of-short-lives.py", "function": "one_hour", "labels": ["fig:rdc-one-hour"], "sha256": "40ca4cc10568bc50ff3c10d1db525c4efd6d3551c5b1fb40d1c32a3af5e9f87c", "kind": "graph", "alt": "Forty rows under each other over an axis of 60 minutes. In each row lies one small red dot, and the dots are spread over the whole hour without any order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

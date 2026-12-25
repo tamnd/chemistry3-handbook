@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure m1-07-head-to-tail from figs/M1/m1-07-head-to-tail.py, function head_to_tail; fig:rdc-head-to-tail -->
-<metadata id="m3-figure">{"name": "m1-07-head-to-tail", "source": "figs/M1/m1-07-head-to-tail.py", "function": "head_to_tail", "labels": ["fig:rdc-head-to-tail"], "sha256": "743c3b186d1bbb17ae07607cae8ea2f4e26360c8615d012e1198ed79b2c566f7", "kind": "mechanism", "alt": "Left: a chain whose dot stands at the carbon atom that carries a ring; the words say that the electron can spread into the ring. Right, crossed out: a chain whose dot stands on a CH2 group, and the last two rings are neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-head-to-tail", "source": "figs/M1/m1-07-head-to-tail.py", "function": "head_to_tail", "labels": ["fig:rdc-head-to-tail"], "sha256": "6ed53e37a36095b4f8d609b130beb73c6de7d006d1b7bfb8de4c7414b8f853cb", "kind": "mechanism", "alt": "Left: a chain whose dot stands at the carbon atom that carries a ring; the words say that the electron can spread into the ring. Right, crossed out: a chain whose dot stands on a CH2 group, and the last two rings are neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure m1-07-one-more-unit from figs/M1/m1-07-one-more-unit.py, function one_more; fig:rdc-one-more -->
-<metadata id="m3-figure">{"name": "m1-07-one-more-unit", "source": "figs/M1/m1-07-one-more-unit.py", "function": "one_more", "labels": ["fig:rdc-one-more"], "sha256": "854d0142950c6dd5bd308669eb05f551bf7ed54bd102c7378116ef1ddd2aa437", "kind": "mechanism", "alt": "A chain that begins with a wavy line and ends in a carbon atom with a ring and a dot, and beside it styrene. Three half arrows make the new bond and leave one electron beside the ring of the new unit. Right: the same chain with two rings, and the dot again at its end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-one-more-unit", "source": "figs/M1/m1-07-one-more-unit.py", "function": "one_more", "labels": ["fig:rdc-one-more"], "sha256": "1db5c4bf972f22d39d18d8c13d519d00ac4c506a698f3598cb30967f2a173fa8", "kind": "mechanism", "alt": "A chain that begins with a wavy line and ends in a carbon atom with a ring and a dot, and beside it styrene. Three half arrows make the new bond and leave one electron beside the ring of the new unit. Right: the same chain with two rings, and the dot again at its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

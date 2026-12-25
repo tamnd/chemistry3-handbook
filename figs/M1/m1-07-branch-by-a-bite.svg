@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure m1-07-branch-by-a-bite from figs/M1/m1-07-branch-by-a-bite.py, function bite; fig:rdc-bite -->
-<metadata id="m3-figure">{"name": "m1-07-branch-by-a-bite", "source": "figs/M1/m1-07-branch-by-a-bite.py", "function": "bite", "labels": ["fig:rdc-bite"], "sha256": "8253a2646fea54d4357ada7f4e9a805ba37896161bbb8fdaf023e65cafb95154", "kind": "mechanism", "alt": "Left: the end of a chain is bent to a ring, and its first carbon atom with a dot takes a hydrogen atom from the fifth one. Middle: the dot is at the fifth carbon atom, and the four others hang there as a short branch. Right: the chain has gone on from the fifth carbon atom, with the branch of four carbon atoms on its back."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-branch-by-a-bite", "source": "figs/M1/m1-07-branch-by-a-bite.py", "function": "bite", "labels": ["fig:rdc-bite"], "sha256": "0d36d3e5bed165f402d906b39cc2cca96aa663c8a10c188910f648f7aa7173b8", "kind": "mechanism", "alt": "Left: the end of a chain is bent to a ring, and its first carbon atom with a dot takes a hydrogen atom from the fifth one. Middle: the dot is at the fifth carbon atom, and the four others hang there as a short branch. Right: the chain has gone on from the fifth carbon atom, with the branch of four carbon atoms on its back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

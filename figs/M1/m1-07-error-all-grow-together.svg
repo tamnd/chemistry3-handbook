@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-07-error-all-grow-together from figs/M1/m1-07-error-all-grow-together.py, function together; fig:rdc-error-together -->
-<metadata id="m3-figure">{"name": "m1-07-error-all-grow-together", "source": "figs/M1/m1-07-error-all-grow-together.py", "function": "together", "labels": ["fig:rdc-error-together"], "sha256": "4fc8eb86f2f7879df0a625b895a80772249bd523a1054aa344f5a4d1b7092423", "kind": "particles", "alt": "Two boxes with the same number of units. Left, crossed out: many short pieces of three units and no single units. Right, with a hook: three long chains among many single units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-error-all-grow-together", "source": "figs/M1/m1-07-error-all-grow-together.py", "function": "together", "labels": ["fig:rdc-error-together"], "sha256": "c242e42f8455322010ebdb93187c12a9003ab2925199a0d71e50f4490bd282fd", "kind": "particles", "alt": "Two boxes with the same number of units. Left, crossed out: many short pieces of three units and no single units. Right, with a hook: three long chains among many single units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

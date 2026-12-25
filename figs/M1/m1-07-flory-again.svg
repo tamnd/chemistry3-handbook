@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="155.39pt" viewBox="0 0 377.62 155.39">
 <!-- figure m1-07-flory-again from figs/M1/m1-07-flory-again.py, function flory_again; fig:rdc-flory-again -->
-<metadata id="m3-figure">{"name": "m1-07-flory-again", "source": "figs/M1/m1-07-flory-again.py", "function": "flory_again", "labels": ["fig:rdc-flory-again"], "sha256": "1ff62e83458f068faaa01b32882d242537843993034331e88581432552c3fe36", "kind": "graph", "alt": "Share of the mass in percent against the length. The curve climbs to a top of 0.74 percent at about 50 units and falls slowly. The mean by number, 50, and the mean by mass, 99, are marked."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-flory-again", "source": "figs/M1/m1-07-flory-again.py", "function": "flory_again", "labels": ["fig:rdc-flory-again"], "sha256": "a3fe8082d956eba73cd8f96f4886a65ef6d94fa7c609a8b5567e639a51075d12", "kind": "graph", "alt": "Share of the mass in percent against the length. The curve climbs to a top of 0.74 percent at about 50 units and falls slowly. The mean by number, 50, and the mean by mass, 99, are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

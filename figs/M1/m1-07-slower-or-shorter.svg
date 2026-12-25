@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="122.47pt" viewBox="0 0 377.9 122.47">
 <!-- figure m1-07-slower-or-shorter from figs/M1/m1-07-slower-or-shorter.py, function slower; fig:rdc-slower-or-shorter -->
-<metadata id="m3-figure">{"name": "m1-07-slower-or-shorter", "source": "figs/M1/m1-07-slower-or-shorter.py", "function": "slower", "labels": ["fig:rdc-slower-or-shorter"], "sha256": "de527ea6fc8a552d92608865542c9ae1ac0b3eff66e8efc68733f75e161af0b7", "kind": "drawing", "alt": "A table with four rows. A thiol leaves the speed as it is and makes shorter chains. An inhibitor makes a pause. A retarder makes it slower and shorter. More initiator makes it faster and shorter."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-slower-or-shorter", "source": "figs/M1/m1-07-slower-or-shorter.py", "function": "slower", "labels": ["fig:rdc-slower-or-shorter"], "sha256": "1373e43dd6b79b2b2ae9bbf0b1f01aa463600a14e1f4b5d116ec88854031b964", "kind": "drawing", "alt": "A table with four rows. A thiol leaves the speed as it is and makes shorter chains. An inhibitor makes a pause. A retarder makes it slower and shorter. More initiator makes it faster and shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

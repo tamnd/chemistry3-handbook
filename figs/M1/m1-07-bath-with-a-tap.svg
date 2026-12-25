@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.95pt" height="165.67pt" viewBox="0 0 346.95 165.67">
 <!-- figure m1-07-bath-with-a-tap from figs/M1/m1-07-bath-with-a-tap.py, function bath; fig:rdc-bath -->
-<metadata id="m3-figure">{"name": "m1-07-bath-with-a-tap", "source": "figs/M1/m1-07-bath-with-a-tap.py", "function": "bath", "labels": ["fig:rdc-bath"], "sha256": "83c53d1e0b88b552a15f422c6f5091db185f69791ca79fefd88f978da595304b", "kind": "drawing", "alt": "Two baths with the same drain. In the left one a tap runs, the water stands at one mark, and one arrow leaves at the drain. In the right one the tap runs four times as strong, the water stands at two marks, and four arrows leave at the drain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-bath-with-a-tap", "source": "figs/M1/m1-07-bath-with-a-tap.py", "function": "bath", "labels": ["fig:rdc-bath"], "sha256": "93e437e9c06cf1c0bab3a65b44e2e9b63db4d2e5c9555a77913357b0baa859f9", "kind": "drawing", "alt": "Two baths with the same drain. In the left one a tap runs, the water stands at one mark, and one arrow leaves at the drain. In the right one the tap runs four times as strong, the water stands at two marks, and four arrows leave at the drain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

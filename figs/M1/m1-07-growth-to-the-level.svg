@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="163.27pt" viewBox="0 0 367.27 163.27">
 <!-- figure m1-07-growth-to-the-level from figs/M1/m1-07-growth-to-the-level.py, function to_the_level; fig:rdc-level -->
-<metadata id="m3-figure">{"name": "m1-07-growth-to-the-level", "source": "figs/M1/m1-07-growth-to-the-level.py", "function": "to_the_level", "labels": ["fig:rdc-level"], "sha256": "eefaace0a57d7bc46d98a8f2ad6f34c0a653148dd3d5ec31f3db750fb9c80b10", "kind": "graph", "alt": "Three curves climb from zero to the final level. Styrene is there after about one tenth of a second, methyl methacrylate after two tenths, and dodecyl methacrylate needs almost half a second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-growth-to-the-level", "source": "figs/M1/m1-07-growth-to-the-level.py", "function": "to_the_level", "labels": ["fig:rdc-level"], "sha256": "cbf228781264ad1e9afd96e186dd5641bfbe96835aba76ae5a7d8332447bc621", "kind": "graph", "alt": "Three curves climb from zero to the final level. Styrene is there after about one tenth of a second, methyl methacrylate after two tenths, and dodecyl methacrylate needs almost half a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

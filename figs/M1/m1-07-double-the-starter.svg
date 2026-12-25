@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-07-double-the-starter from figs/M1/m1-07-double-the-starter.py, function double; fig:rdc-double -->
-<metadata id="m3-figure">{"name": "m1-07-double-the-starter", "source": "figs/M1/m1-07-double-the-starter.py", "function": "double", "labels": ["fig:rdc-double"], "sha256": "04a28bb3371f666eed30c2596622650970d301650064335bf82d5ab337dd8f14", "kind": "graph", "alt": "Five bars for a flask with twice the initiator, against a dashed line for the first flask. Births 2, living chains 1.41, speed 1.41, life 0.71 and length 0.71."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-double-the-starter", "source": "figs/M1/m1-07-double-the-starter.py", "function": "double", "labels": ["fig:rdc-double"], "sha256": "6ce81b3cad9e6d70079d10a437cbb1c3deacc45bd74ff79399794fe6041cc204", "kind": "graph", "alt": "Five bars for a flask with twice the initiator, against a dashed line for the first flask. Births 2, living chains 1.41, speed 1.41, life 0.71 and length 0.71."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

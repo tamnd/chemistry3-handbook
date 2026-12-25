@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure m1-07-dice-life from figs/M1/m1-07-dice-life.py, function dice_life; fig:rdc-dice-life -->
-<metadata id="m3-figure">{"name": "m1-07-dice-life", "source": "figs/M1/m1-07-dice-life.py", "function": "dice_life", "labels": ["fig:rdc-dice-life"], "sha256": "56ecfa3f1946ea8cebfc900505b7ed8fa6693faeea8eb0048d3aa5ee7a576844", "kind": "drawing", "alt": "Five rows of squares with digits from 1 to 6. The rows have 9, 10, 3, 8 and 4 squares, and the last square of each row is a 6 on a red ground."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-dice-life", "source": "figs/M1/m1-07-dice-life.py", "function": "dice_life", "labels": ["fig:rdc-dice-life"], "sha256": "fd71ef254e9a2ab3cab4385ad167eb38f8d7be8c6b4b8bb644f880e12037d4d1", "kind": "drawing", "alt": "Five rows of squares with digits from 1 to 6. The rows have 9, 10, 3, 8 and 4 squares, and the last square of each row is a 6 on a red ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

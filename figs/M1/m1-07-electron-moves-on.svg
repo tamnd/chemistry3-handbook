@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure m1-07-electron-moves-on from figs/M1/m1-07-electron-moves-on.py, function moves_on; fig:rdc-moves-on -->
-<metadata id="m3-figure">{"name": "m1-07-electron-moves-on", "source": "figs/M1/m1-07-electron-moves-on.py", "function": "moves_on", "labels": ["fig:rdc-moves-on"], "sha256": "78eeafbfa01f6b43aecfa6678d374c0d8136812cf71f086a58fb309195be459b", "kind": "mechanism", "alt": "Upper row: a living chain end and a thiol, R, S and H. Three half arrows move the hydrogen atom to the chain and leave one electron on the sulfur atom. The chain has no dot now, and the sulfur atom has one. Lower row: the sulfur radical adds to styrene, and a new chain with one unit and one dot is there."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-electron-moves-on", "source": "figs/M1/m1-07-electron-moves-on.py", "function": "moves_on", "labels": ["fig:rdc-moves-on"], "sha256": "39cc1c5528f5c1c0f1bae45bf5f0831941dea22182fbe46a0874b50b5ba487a3", "kind": "mechanism", "alt": "Upper row: a living chain end and a thiol, R, S and H. Three half arrows move the hydrogen atom to the chain and leave one electron on the sulfur atom. The chain has no dot now, and the sulfur atom has one. Lower row: the sulfur radical adds to styrene, and a new chain with one unit and one dot is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

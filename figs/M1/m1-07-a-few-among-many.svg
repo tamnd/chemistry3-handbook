@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure m1-07-a-few-among-many from figs/M1/m1-07-a-few-among-many.py, function few; fig:rdc-few -->
-<metadata id="m3-figure">{"name": "m1-07-a-few-among-many", "source": "figs/M1/m1-07-a-few-among-many.py", "function": "few", "labels": ["fig:rdc-few"], "sha256": "1e5137570a5d9e94ec54397ff3ac9b4546a85689d527815bba29da928c775cd0", "kind": "graph", "alt": "Left a cube with an edge of 1 millimetre. Right three bars on an axis in steps of ten: 4.0 times ten to the 17 monomers, 3.0 times ten to the 16 molecules of the initiator, and 1.8 times ten to the 10 living chains."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-a-few-among-many", "source": "figs/M1/m1-07-a-few-among-many.py", "function": "few", "labels": ["fig:rdc-few"], "sha256": "986003d4d8d36900dc557ee6e3d18c5c9a1213189534f4bb8690b61a7dccf0fb", "kind": "graph", "alt": "Left a cube with an edge of 1 millimetre. Right three bars on an axis in steps of ten: 4.0 times ten to the 17 monomers, 3.0 times ten to the 16 molecules of the initiator, and 1.8 times ten to the 10 living chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

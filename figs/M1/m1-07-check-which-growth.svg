@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="148.87pt" viewBox="0 0 320.84 148.87">
 <!-- figure m1-07-check-which-growth from figs/M1/m1-07-check-which-growth.py, function growth; fig:rdc-check-growth -->
-<metadata id="m3-figure">{"name": "m1-07-check-which-growth", "source": "figs/M1/m1-07-check-which-growth.py", "function": "growth", "labels": ["fig:rdc-check-growth"], "sha256": "6d7e8be360c77606c0bac3cdafad0a7a6560d2a342a5cb3895db69c0c0cfc3a9", "kind": "graph", "alt": "Mean length against conversion in percent for the samples 1, 2 and 3. Sample 1 stays low and shoots up at the end. Sample 2 is high at once and falls a little. Sample 3 is a straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-which-growth", "source": "figs/M1/m1-07-check-which-growth.py", "function": "growth", "labels": ["fig:rdc-check-growth"], "sha256": "73e48f0192d80379f0bdfa6997c2fb370ac4ee6e95f3f78ed95003cfd33ae8b2", "kind": "graph", "alt": "Mean length against conversion in percent for the samples 1, 2 and 3. Sample 1 stays low and shoots up at the end. Sample 2 is high at once and falls a little. Sample 3 is a straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

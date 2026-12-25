@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="141.67pt" viewBox="0 0 301.76 141.67">
 <!-- figure m1-07-check-how-many-alive from figs/M1/m1-07-check-how-many-alive.py, function alive; fig:rdc-check-alive -->
-<metadata id="m3-figure">{"name": "m1-07-check-how-many-alive", "source": "figs/M1/m1-07-check-how-many-alive.py", "function": "alive", "labels": ["fig:rdc-check-alive"], "sha256": "9878cf24bb98ff2cfa2398b64249d5f442a1f20abedb854b6bb44a5a4cb95efa", "kind": "graph", "alt": "Level of the living chains against time. A climbs fast to the level 2. B climbs slowly and comes to the same level. C climbs to half of it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-how-many-alive", "source": "figs/M1/m1-07-check-how-many-alive.py", "function": "alive", "labels": ["fig:rdc-check-alive"], "sha256": "82badf788b25e28fc96df337e4bef742475f8c40a66817f9265ed3f42511625d", "kind": "graph", "alt": "Level of the living chains against time. A climbs fast to the level 2. B climbs slowly and comes to the same level. C climbs to half of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

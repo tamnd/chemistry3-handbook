@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-07-problem-pause from figs/M1/m1-07-problem-pause.py, function pause; fig:rdc-problem-pause -->
-<metadata id="m3-figure">{"name": "m1-07-problem-pause", "source": "figs/M1/m1-07-problem-pause.py", "function": "pause", "labels": ["fig:rdc-problem-pause"], "sha256": "def9da1e5b244a1958e96bfaca4c54856a5854bd063f2e69354a1ed23e2555be", "kind": "graph", "alt": "Conversion in percent against time in minutes. The grey curve climbs from zero at once. The blue one lies at zero until 40 minutes and then climbs beside it with the same slope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-problem-pause", "source": "figs/M1/m1-07-problem-pause.py", "function": "pause", "labels": ["fig:rdc-problem-pause"], "sha256": "1988dcd6d159f26c5189b942de53c9d51b0259589be8d7e610b39af32f5cee9a", "kind": "graph", "alt": "Conversion in percent against time in minutes. The grey curve climbs from zero at once. The blue one lies at zero until 40 minutes and then climbs beside it with the same slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

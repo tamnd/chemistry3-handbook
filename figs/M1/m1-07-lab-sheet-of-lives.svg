@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure m1-07-lab-sheet-of-lives from figs/M1/m1-07-lab-sheet-of-lives.py, function lab_sheet; fig:rdc-lab-sheet -->
-<metadata id="m3-figure">{"name": "m1-07-lab-sheet-of-lives", "source": "figs/M1/m1-07-lab-sheet-of-lives.py", "function": "lab_sheet", "labels": ["fig:rdc-lab-sheet"], "sha256": "6030e28c22f6d86b002b084331138df7d2db820bda2cd10bf68f9a4fc84618aa", "kind": "drawing", "alt": "Two empty tables side by side with ten rows each and the columns pair, first life, second life and sum. The pairs have the numbers 1 to 20."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-lab-sheet-of-lives", "source": "figs/M1/m1-07-lab-sheet-of-lives.py", "function": "lab_sheet", "labels": ["fig:rdc-lab-sheet"], "sha256": "24ad88a58cc1e226b0486829ae9b34d9a9779f12c32a186313fbc355e82551b5", "kind": "drawing", "alt": "Two empty tables side by side with ten rows each and the columns pair, first life, second life and sum. The pairs have the numbers 1 to 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

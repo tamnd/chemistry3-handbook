@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="169.5pt" viewBox="0 0 368.18 169.5">
 <!-- figure m1-07-inhibitor-waits from figs/M1/m1-07-inhibitor-waits.py, function waits; fig:rdc-pause -->
-<metadata id="m3-figure">{"name": "m1-07-inhibitor-waits", "source": "figs/M1/m1-07-inhibitor-waits.py", "function": "waits", "labels": ["fig:rdc-pause"], "sha256": "f4e95a85794b00a1e3b10ec42da58362a616bd57b77905a7f3336475428dfe6c", "kind": "graph", "alt": "Conversion in percent against time in hours. With nothing added the curve climbs at once. With a good inhibitor it lies at zero for two hours and then climbs like the first. With a retarder it climbs from the start, but more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-inhibitor-waits", "source": "figs/M1/m1-07-inhibitor-waits.py", "function": "waits", "labels": ["fig:rdc-pause"], "sha256": "3df71c12dd6a6bb9cc085552ca128c08d9b83e147c52878e8f20435c5b61f800", "kind": "graph", "alt": "Conversion in percent against time in hours. With nothing added the curve climbs at once. With a good inhibitor it lies at zero for two hours and then climbs like the first. With a retarder it climbs from the start, but more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

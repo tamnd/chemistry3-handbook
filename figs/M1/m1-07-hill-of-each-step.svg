@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="156.07pt" viewBox="0 0 378.1 156.07">
 <!-- figure m1-07-hill-of-each-step from figs/M1/m1-07-hill-of-each-step.py, function hills; fig:rdc-hills -->
-<metadata id="m3-figure">{"name": "m1-07-hill-of-each-step", "source": "figs/M1/m1-07-hill-of-each-step.py", "function": "hills", "labels": ["fig:rdc-hills"], "sha256": "5eac028d82883afc90e9a1333bef6dc28fce04a6c838a91a1ea02a7986a5c409", "kind": "energy-profile", "alt": "Three hills on one axis of energy. The birth climbs 130 kilojoules per mole, the growth 32.5 and the end 25."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-hill-of-each-step", "source": "figs/M1/m1-07-hill-of-each-step.py", "function": "hills", "labels": ["fig:rdc-hills"], "sha256": "f02eef1fb76643061e9de8cc5a367652b49ff4d1a37dd2ae55c84cc80ca4a5c6", "kind": "energy-profile", "alt": "Three hills on one axis of energy. The birth climbs 130 kilojoules per mole, the growth 32.5 and the end 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

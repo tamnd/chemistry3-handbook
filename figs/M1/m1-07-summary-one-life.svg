@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m1-07-summary-one-life from figs/M1/m1-07-summary-one-life.py, function summary; fig:rdc-summary -->
-<metadata id="m3-figure">{"name": "m1-07-summary-one-life", "source": "figs/M1/m1-07-summary-one-life.py", "function": "summary", "labels": ["fig:rdc-summary"], "sha256": "ac7bbc3f3030408b21615dac4f67e302377f3475e5bac3533b5481df97cae890", "kind": "drawing", "alt": "A table of the four steps with what happens and the constant, and three boxes under it for one life of styrene: life 0.042 seconds, 228 units in each second, 9.7 units for each start."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-summary-one-life", "source": "figs/M1/m1-07-summary-one-life.py", "function": "summary", "labels": ["fig:rdc-summary"], "sha256": "32554ad670652372a9f04da6ad912680517f2499966e089f60f073b7c80d5477", "kind": "drawing", "alt": "A table of the four steps with what happens and the constant, and three boxes under it for one life of styrene: life 0.042 seconds, 228 units in each second, 9.7 units for each start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

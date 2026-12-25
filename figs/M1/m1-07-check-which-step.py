@@ -15,8 +15,8 @@ SMALL = 0.5
             "chain end with a dot and a molecule with a double bond. In 3, two chain ends with dots, and a hydrogen atom between them.")
 def which_step(c):
     page(c, FULL, H)
-    for k, (name, x, w, rest) in enumerate((("aibn-breaks", 0.25, 4.5, ()), ("polystyrene-end-and-styrene", 5.05, 3.7, (1,)),
-                                            ("polystyrene-end-takes-a-hydrogen-atom", 9.1, 4.25, (1, 39)))):
+    for k, (name, x, w, rest) in enumerate((("aibn-breaks", 0.2, 4.1, ()), ("polystyrene-end-and-styrene", 4.5, 3.6, (1,)),
+                                            ("polystyrene-end-takes-a-hydrogen-atom", 8.3, 5.1, (1, 39)))):
         panel(c, x, 0.15, x + w, 3.9)
         wide = _wide(name)
         d, _ = scheme(c, name, 1, x + (w - wide) / 2, 1.75, bond=SMALL, rest=rest)

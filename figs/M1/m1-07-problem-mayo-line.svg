@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-07-problem-mayo-line from figs/M1/m1-07-problem-mayo-line.py, function mayo_line; fig:rdc-problem-mayo -->
-<metadata id="m3-figure">{"name": "m1-07-problem-mayo-line", "source": "figs/M1/m1-07-problem-mayo-line.py", "function": "mayo_line", "labels": ["fig:rdc-problem-mayo"], "sha256": "ad027eaccb3fb86f21395dcd689cafaef5865345f50f90ed286c378a96d8625b", "kind": "graph", "alt": "A straight line of one over the mean length against the ratio of T to monomer. It starts at 0.0025 and comes to 0.0085 at the ratio 0.010. Five points lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-problem-mayo-line", "source": "figs/M1/m1-07-problem-mayo-line.py", "function": "mayo_line", "labels": ["fig:rdc-problem-mayo"], "sha256": "b97d37d59a3b20211032fbd0d0fd5e1c00fb64cb89b32251c097fa6285d93b5e", "kind": "graph", "alt": "A straight line of one over the mean length against the ratio of T to monomer. It starts at 0.0025 and comes to 0.0085 at the ratio 0.010. Five points lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

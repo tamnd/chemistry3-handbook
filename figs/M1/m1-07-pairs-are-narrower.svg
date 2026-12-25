@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.24pt" height="155.39pt" viewBox="0 0 368.24 155.39">
 <!-- figure m1-07-pairs-are-narrower from figs/M1/m1-07-pairs-are-narrower.py, function pairs; fig:rdc-pairs-narrower -->
-<metadata id="m3-figure">{"name": "m1-07-pairs-are-narrower", "source": "figs/M1/m1-07-pairs-are-narrower.py", "function": "pairs", "labels": ["fig:rdc-pairs-narrower"], "sha256": "a5ea719bcb561451924c988783dbdd4dc006a30dee2b6caad1a13a68ebbc66fa", "kind": "graph", "alt": "The dispersity climbs from 1.5 at the left, where all chains join in pairs, to 2 at the right, where each hands over a hydrogen atom. Styrene is marked at 0.1 with 1.60 and methyl methacrylate at 0.63 with 1.93."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-pairs-are-narrower", "source": "figs/M1/m1-07-pairs-are-narrower.py", "function": "pairs", "labels": ["fig:rdc-pairs-narrower"], "sha256": "f3dbfe2068d6754eb95104d666403ae55f7104c636ec981fa91b154de18bddd0", "kind": "graph", "alt": "The dispersity climbs from 1.5 at the left, where all chains join in pairs, to 2 at the right, where each hands over a hydrogen atom. Styrene is marked at 0.1 with 1.60 and methyl methacrylate at 0.63 with 1.93."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -303,37 +303,37 @@
 <use xlink:href="#glyph-2-21" x="114.439" y="101.447"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-14" x="122.988" y="63.865"/>
-<use xlink:href="#glyph-2-5" x="130.044" y="63.865"/>
-<use xlink:href="#glyph-2-8" x="134.036" y="63.865"/>
-<use xlink:href="#glyph-2-2" x="136.859" y="63.865"/>
-<use xlink:href="#glyph-2-12" x="141.664" y="63.865"/>
-<use xlink:href="#glyph-2-22" x="146.263" y="63.865"/>
+<use xlink:href="#glyph-2-14" x="135.565" y="74.99"/>
+<use xlink:href="#glyph-2-5" x="142.621" y="74.99"/>
+<use xlink:href="#glyph-2-8" x="146.613" y="74.99"/>
+<use xlink:href="#glyph-2-2" x="149.435" y="74.99"/>
+<use xlink:href="#glyph-2-12" x="154.24" y="74.99"/>
+<use xlink:href="#glyph-2-22" x="158.84" y="74.99"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-14" x="150.854" y="63.865"/>
-<use xlink:href="#glyph-2-5" x="157.91" y="63.865"/>
-<use xlink:href="#glyph-2-8" x="161.902" y="63.865"/>
-<use xlink:href="#glyph-2-2" x="164.724" y="63.865"/>
-<use xlink:href="#glyph-2-3" x="169.529" y="63.865"/>
-<use xlink:href="#glyph-2-23" x="173.611" y="63.865"/>
-<use xlink:href="#glyph-2-4" x="177.434" y="63.865"/>
+<use xlink:href="#glyph-2-14" x="163.431" y="74.99"/>
+<use xlink:href="#glyph-2-5" x="170.486" y="74.99"/>
+<use xlink:href="#glyph-2-8" x="174.479" y="74.99"/>
+<use xlink:href="#glyph-2-2" x="177.301" y="74.99"/>
+<use xlink:href="#glyph-2-3" x="182.106" y="74.99"/>
+<use xlink:href="#glyph-2-23" x="186.188" y="74.99"/>
+<use xlink:href="#glyph-2-4" x="190.01" y="74.99"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-12" x="180.89" y="63.865"/>
-<use xlink:href="#glyph-2-22" x="185.49" y="63.865"/>
-<use xlink:href="#glyph-2-3" x="187.847" y="63.865"/>
-<use xlink:href="#glyph-2-8" x="191.929" y="63.865"/>
-<use xlink:href="#glyph-2-5" x="194.751" y="63.865"/>
+<use xlink:href="#glyph-2-12" x="193.467" y="74.99"/>
+<use xlink:href="#glyph-2-22" x="198.066" y="74.99"/>
+<use xlink:href="#glyph-2-3" x="200.424" y="74.99"/>
+<use xlink:href="#glyph-2-8" x="204.506" y="74.99"/>
+<use xlink:href="#glyph-2-5" x="207.328" y="74.99"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="198.663" y="63.865"/>
+<use xlink:href="#glyph-2-0" x="211.24" y="74.99"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-18" x="202.852" y="63.865"/>
-<use xlink:href="#glyph-2-19" x="207.005" y="63.865"/>
-<use xlink:href="#glyph-2-24" x="208.97" y="63.865"/>
-<use xlink:href="#glyph-2-25" x="213.123" y="63.865"/>
+<use xlink:href="#glyph-2-18" x="215.429" y="74.99"/>
+<use xlink:href="#glyph-2-19" x="219.582" y="74.99"/>
+<use xlink:href="#glyph-2-24" x="221.547" y="74.99"/>
+<use xlink:href="#glyph-2-25" x="225.7" y="74.99"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-22" x="254.467" y="109.805"/>
