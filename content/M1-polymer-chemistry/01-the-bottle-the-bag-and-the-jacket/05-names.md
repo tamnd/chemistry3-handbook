@@ -40,7 +40,7 @@ The table has the eight plastics that you meet most often in this volume. Cover 
 | polypropylene | PP | $\ce{-CH2-CH(CH3)}{-}$ | propene | 42.08 |
 | poly(vinyl chloride) | PVC | $\ce{-CH2-CHCl}{-}$ | chloroethene | 62.50 |
 | polystyrene | PS | $\ce{-CH2-CH(C6H5)}{-}$ | styrene | 104.15 |
-| poly(ethylene terephthalate) | PET | $\ce{-O-CH2-CH2-O-CO-C6H4-CO}{-}$ | a diol and a diacid | 192.17 |
+| poly(ethylene terephthalate) | PET | see @fig:btl-six-units | a diol and a diacid | 192.17 |
 | polycarbonate | PC | see @fig:btl-six-units | a diphenol and a carbonate group | 254.28 |
 | poly(methyl methacrylate) | PMMA | $\ce{-CH2-C(CH3)(COOCH3)}{-}$ | methyl methacrylate | 100.12 |
 | polylactide | PLA | $\ce{-O-CH(CH3)-CO}{-}$ | lactide | 72.06 |
