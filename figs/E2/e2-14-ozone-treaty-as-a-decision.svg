@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-14-ozone-treaty-as-a-decision from figs/E2/e2-14-choices.py, function treaty; fig:jdg-ozone -->
-<metadata id="m3-figure">{"name": "e2-14-ozone-treaty-as-a-decision", "source": "figs/E2/e2-14-choices.py", "function": "treaty", "labels": ["fig:jdg-ozone"], "sha256": "513c527dc224780bc65dcc7cab8df8a8ba283d3b36b10ee4360748531c56fd1a", "kind": "story", "alt": "A page of a ledger with the date 16 September 1987. Three columns: measured, calculated, still argued about. Below stands a line for what the states did and a line for when they look again."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-ozone-treaty-as-a-decision", "source": "figs/E2/e2-14-choices.py", "function": "treaty", "labels": ["fig:jdg-ozone"], "sha256": "2b213ea9be485f5e66fc2b34706c5bfd6c6444f6b9d72d30ee9cf6fe4da294a7", "kind": "story", "alt": "A page of a ledger with the date 16 September 1987. Three columns: measured, calculated, still argued about. Below stands a line for what the states did and a line for when they look again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -155,8 +155,7 @@ If you find no number in the sentence, ask which number would have to stand ther
 There is no answer here, because we do not know your sentence. You can check your sheet with three questions. Does each number have a unit, a year and a source? Is there an entry in the third column? Would the person who wrote the sentence say about your version: "Yes, that is what I meant"? If not, you have made another sentence and not a better one.
 :::
 
-## The milestone
-
+::: answer lab:jdg-check-a-sentence
 The word that carries too much is *completely* in the first sentence, *anything* in the second, *equally* in the third, and *so* in the fourth.
 
 **The first sentence.** At 28 km the formula gives $8.1\times 10^{12}$ in a cubic centimetre, and at 20 km $8.2\times 10^{12}$. The ten slices are 6, 20, 50, 95, 120, 131, 122, 77, 29 and 2 DU. Together they make 652 DU, against the 257 that are measured. The hill is at about the right height, and the amount is more than twice too large. So oxygen and light make the layer, and something else takes a part of it away (@sec:ozn-twice). *Ledger:* measured are 257 DU and the constants of the reactions; calculated are the 652 DU and the values of $J$; still argued about is how the height of the hill comes about. *Better:* "Sunlight and oxygen make the ozone layer, and other substances and the wind decide how thick it is."
@@ -166,3 +165,4 @@ The word that carries too much is *completely* in the first sentence, *anything*
 **The third sentence.** Methane stays for $5324/575 = 9.3$ years. After ten days $\mathrm{e}^{-10/4} = 8$ percent of the sulfate is left. After ten years $\mathrm{e}^{-10/9.3} = 34$ percent of the methane is left. *Ledger:* measured are the amounts in the air; calculated are the two times; still argued about is how much warming the haze of sulfate has been hiding. *Better:* "Cutting sulfur clears the air within weeks, and cutting methane acts over ten to twenty years."
 
 **The fourth sentence.** $[\ce{H+}] = \sqrt{4.45\times 10^{-7}\times 0.0345\times 425.6\times 10^{-6}} = 2.56\times 10^{-6}$ mol/L, so the pH is 5.59. Clean rain has 5.6. *Ledger:* measured is the pH of the rain, and the amount of the gas; calculated is the 5.59; still argued about is what else was in this rain, such as ammonia that hides an acid. *Better:* "The rain here has pH 5.6, as clean rain has; whether the air is dirty this number cannot say."
+:::

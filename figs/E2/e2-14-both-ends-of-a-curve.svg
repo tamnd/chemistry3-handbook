@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-14-both-ends-of-a-curve from figs/E2/e2-14-graphs.py, function both_ends; fig:jdg-both-ends -->
-<metadata id="m3-figure">{"name": "e2-14-both-ends-of-a-curve", "source": "figs/E2/e2-14-graphs.py", "function": "both_ends", "labels": ["fig:jdg-both-ends"], "sha256": "84d672107c08e42068125b4e54c445937e145bec7fd03d9a01e05187dfa127b1", "kind": "graph", "alt": "A curve like a wide valley. On the left, with too little, the harm is high. In the middle it is low. On the right, with too much, it is high again. The names below are: too little, enough, too much."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-both-ends-of-a-curve", "source": "figs/E2/e2-14-graphs.py", "function": "both_ends", "labels": ["fig:jdg-both-ends"], "sha256": "b2bf9df1817c8f15a950ec4428ea2a99de488ed78f8bf37013802d3aae55b2bf", "kind": "graph", "alt": "A curve like a wide valley. On the left, with too little, the harm is high. In the middle it is low. On the right, with too much, it is high again. The names below are: too little, enough, too much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

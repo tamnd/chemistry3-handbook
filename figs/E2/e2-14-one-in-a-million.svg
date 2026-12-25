@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-14-one-in-a-million from figs/E2/e2-14-drawings.py, function million; fig:jdg-million -->
-<metadata id="m3-figure">{"name": "e2-14-one-in-a-million", "source": "figs/E2/e2-14-drawings.py", "function": "million", "labels": ["fig:jdg-million"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "particles", "alt": "A square that stands for a thousand by a thousand places. One row of it is dark, which is a thousand. Ten small points, each in a grey ring, are strewn in the square. One single point stands in the lower part, with an arrow to it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-one-in-a-million", "source": "figs/E2/e2-14-drawings.py", "function": "million", "labels": ["fig:jdg-million"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "particles", "alt": "A square that stands for a thousand by a thousand places. One row of it is dark, which is a thousand. Ten small points, each in a grey ring, are strewn in the square. One single point stands in the lower part, with an arrow to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

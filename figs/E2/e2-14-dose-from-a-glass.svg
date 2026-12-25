@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-14-dose-from-a-glass from figs/E2/e2-14-drawings.py, function two_glasses; fig:jdg-glasses -->
-<metadata id="m3-figure">{"name": "e2-14-dose-from-a-glass", "source": "figs/E2/e2-14-drawings.py", "function": "two_glasses", "labels": ["fig:jdg-glasses"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "drawing", "alt": "On the left a woman with eleven red drops, on the right her son with five and a half. Below the two bars of the dose: 0.37 for the woman and 0.73 for the son."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-dose-from-a-glass", "source": "figs/E2/e2-14-drawings.py", "function": "two_glasses", "labels": ["fig:jdg-glasses"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "drawing", "alt": "On the left a woman with eleven red drops, on the right her son with five and a half. Below the two bars of the dose: 0.37 for the woman and 0.73 for the son."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

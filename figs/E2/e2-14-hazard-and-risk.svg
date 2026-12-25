@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-14-hazard-and-risk from figs/E2/e2-14-drawings.py, function hazard; fig:jdg-hazard -->
-<metadata id="m3-figure">{"name": "e2-14-hazard-and-risk", "source": "figs/E2/e2-14-drawings.py", "function": "hazard", "labels": ["fig:jdg-hazard"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "drawing", "alt": "Two axes without numbers. Upwards: what it can do. To the right: how often you meet it. A lion in a cage stands high on the left. A small dog on a road stands low on the right. The field gets darker towards the upper right corner."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-hazard-and-risk", "source": "figs/E2/e2-14-drawings.py", "function": "hazard", "labels": ["fig:jdg-hazard"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "drawing", "alt": "Two axes without numbers. Upwards: what it can do. To the right: how often you meet it. A lion in a cage stands high on the left. A small dog on a road stands low on the right. The field gets darker towards the upper right corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

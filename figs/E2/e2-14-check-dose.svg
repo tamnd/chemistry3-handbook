@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-14-check-dose from figs/E2/e2-14-drawings.py, function check_dose; fig:jdg-check-dose -->
-<metadata id="m3-figure">{"name": "e2-14-check-dose", "source": "figs/E2/e2-14-drawings.py", "function": "check_dose", "labels": ["fig:jdg-check-dose"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "drawing", "alt": "Three cards. A woman of 60 kilograms drinks 2.0 litres with 10 micrograms in a litre. A child of 20 kilograms drinks 1.0 litre with 10 micrograms in a litre. A man of 80 kilograms drinks 1.5 litres with 20 micrograms in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-check-dose", "source": "figs/E2/e2-14-drawings.py", "function": "check_dose", "labels": ["fig:jdg-check-dose"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "drawing", "alt": "Three cards. A woman of 60 kilograms drinks 2.0 litres with 10 micrograms in a litre. A child of 20 kilograms drinks 1.0 litre with 10 micrograms in a litre. A man of 80 kilograms drinks 1.5 litres with 20 micrograms in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

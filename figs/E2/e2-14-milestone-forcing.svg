@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-14-milestone-forcing from figs/E2/e2-14-choices.py, function forcing; fig:jdg-forcing -->
-<metadata id="m3-figure">{"name": "e2-14-milestone-forcing", "source": "figs/E2/e2-14-choices.py", "function": "forcing", "labels": ["fig:jdg-forcing"], "sha256": "513c527dc224780bc65dcc7cab8df8a8ba283d3b36b10ee4360748531c56fd1a", "kind": "graph", "alt": "The push in watts for each square metre against the carbon dioxide in the air from 200 to 800 ppm. The curve starts below zero, crosses zero at 278 and bends. An open ring stands on the curve at 425.6 ppm with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-milestone-forcing", "source": "figs/E2/e2-14-choices.py", "function": "forcing", "labels": ["fig:jdg-forcing"], "sha256": "2b213ea9be485f5e66fc2b34706c5bfd6c6444f6b9d72d30ee9cf6fe4da294a7", "kind": "graph", "alt": "The push in watts for each square metre against the carbon dioxide in the air from 200 to 800 ppm. The curve starts below zero, crosses zero at 278 and bends. An open ring stands on the curve at 425.6 ppm with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-14-lead-without-a-line from figs/E2/e2-14-graphs.py, function lead; fig:jdg-lead -->
-<metadata id="m3-figure">{"name": "e2-14-lead-without-a-line", "source": "figs/E2/e2-14-graphs.py", "function": "lead", "labels": ["fig:jdg-lead"], "sha256": "84d672107c08e42068125b4e54c445937e145bec7fd03d9a01e05187dfa127b1", "kind": "graph", "alt": "Three bars side by side on a scale of lead in the blood, from 2.4 to 10, from 10 to 20 and from 20 to 30 micrograms in a decilitre. Their heights are 0.51, 0.19 and 0.11 points for each microgram, with thin lines for the ranges."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-lead-without-a-line", "source": "figs/E2/e2-14-graphs.py", "function": "lead", "labels": ["fig:jdg-lead"], "sha256": "b2bf9df1817c8f15a950ec4428ea2a99de488ed78f8bf37013802d3aae55b2bf", "kind": "graph", "alt": "Three bars side by side on a scale of lead in the blood, from 2.4 to 10, from 10 to 20 and from 20 to 30 micrograms in a decilitre. Their heights are 0.51, 0.19 and 0.11 points for each microgram, with thin lines for the ranges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-14-move-the-money from figs/E2/e2-14-graphs.py, function move; fig:jdg-move -->
-<metadata id="m3-figure">{"name": "e2-14-move-the-money", "source": "figs/E2/e2-14-graphs.py", "function": "move", "labels": ["fig:jdg-move"], "sha256": "84d672107c08e42068125b4e54c445937e145bec7fd03d9a01e05187dfa127b1", "kind": "graph", "alt": "A curve like a hill. To the right goes the money for measure A, from 0 to 10 million; the rest goes to B. The curve starts at 20 lives, reaches 47 at 5.7 million and ends at 39."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-move-the-money", "source": "figs/E2/e2-14-graphs.py", "function": "move", "labels": ["fig:jdg-move"], "sha256": "b2bf9df1817c8f15a950ec4428ea2a99de488ed78f8bf37013802d3aae55b2bf", "kind": "graph", "alt": "A curve like a hill. To the right goes the money for measure A, from 0 to 10 million; the rest goes to B. The curve starts at 20 lives, reaches 47 at 5.7 million and ends at 39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

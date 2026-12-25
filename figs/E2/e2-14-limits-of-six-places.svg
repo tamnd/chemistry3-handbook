@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-14-limits-of-six-places from figs/E2/e2-14-graphs.py, function six; fig:jdg-six-numbers -->
-<metadata id="m3-figure">{"name": "e2-14-limits-of-six-places", "source": "figs/E2/e2-14-graphs.py", "function": "six", "labels": ["fig:jdg-six-numbers"], "sha256": "84d672107c08e42068125b4e54c445937e145bec7fd03d9a01e05187dfa127b1", "kind": "graph", "alt": "A scale from a thousandth to a hundred micrograms in a litre. Marks: Bangladesh 50, World Health Organization 10, Germany and the United States 10, Denmark 5, the water companies of the Netherlands below 1, the health goal of California 0.004."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-limits-of-six-places", "source": "figs/E2/e2-14-graphs.py", "function": "six", "labels": ["fig:jdg-six-numbers"], "sha256": "b2bf9df1817c8f15a950ec4428ea2a99de488ed78f8bf37013802d3aae55b2bf", "kind": "graph", "alt": "A scale from a thousandth to a hundred micrograms in a litre. Marks: Bangladesh 50, World Health Organization 10, Germany and the United States 10, Denmark 5, the water companies of the Netherlands below 1, the health goal of California 0.004."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

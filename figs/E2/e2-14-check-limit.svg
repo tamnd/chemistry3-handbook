@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-14-check-limit from figs/E2/e2-14-drawings.py, function check_limit; fig:jdg-check-limit -->
-<metadata id="m3-figure">{"name": "e2-14-check-limit", "source": "figs/E2/e2-14-drawings.py", "function": "check_limit", "labels": ["fig:jdg-check-limit"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "drawing", "alt": "A scale of powers of ten in milligrams for each kilogram. At 2 stands the level at which rats showed no harm. One factor of ten leads to 0.2, a second one to 0.02. A card gives the limit: 0.14 milligrams in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-check-limit", "source": "figs/E2/e2-14-drawings.py", "function": "check_limit", "labels": ["fig:jdg-check-limit"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "drawing", "alt": "A scale of powers of ten in milligrams for each kilogram. At 2 stands the level at which rats showed no harm. One factor of ten leads to 0.2, a second one to 0.02. A card gives the limit: 0.14 milligrams in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

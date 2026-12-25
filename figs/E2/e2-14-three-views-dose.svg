@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-14-three-views-dose from figs/E2/e2-14-drawings.py, function dose_views; fig:jdg-three-views -->
-<metadata id="m3-figure">{"name": "e2-14-three-views-dose", "source": "figs/E2/e2-14-drawings.py", "function": "dose_views", "labels": ["fig:jdg-three-views"], "sha256": "bdbcdd270b5735a902341d366c9dcec1fd6c45925f57f890d320bbfd1fffbb2c", "kind": "three-views", "alt": "Three cards. What you see: a glass of clear water. The particles: many water molecules and three red dots among them. The symbols: 11 micrograms in a litre times 2 litres, divided by 60 kilograms, is 0.37 micrograms for each kilogram in a day."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-three-views-dose", "source": "figs/E2/e2-14-drawings.py", "function": "dose_views", "labels": ["fig:jdg-three-views"], "sha256": "c72a9d0481cb481a0afdb4828ecf2466b8464d7098af087b642fdd2b4712296e", "kind": "three-views", "alt": "Three cards. What you see: a glass of clear water. The particles: many water molecules and three red dots among them. The symbols: 11 micrograms in a litre times 2 litres, divided by 60 kilograms, is 0.37 micrograms for each kilogram in a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-14-two-ways-to-be-wrong from figs/E2/e2-14-choices.py, function two_ways; fig:jdg-two-ways -->
-<metadata id="m3-figure">{"name": "e2-14-two-ways-to-be-wrong", "source": "figs/E2/e2-14-choices.py", "function": "two_ways", "labels": ["fig:jdg-two-ways"], "sha256": "513c527dc224780bc65dcc7cab8df8a8ba283d3b36b10ee4360748531c56fd1a", "kind": "drawing", "alt": "A table of four fields. Columns: the danger is real, the danger is not there. Rows: we act, we wait. Act and real: right. Act and not there: money spent for nothing. Wait and real: people become ill. Wait and not there: right."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-two-ways-to-be-wrong", "source": "figs/E2/e2-14-choices.py", "function": "two_ways", "labels": ["fig:jdg-two-ways"], "sha256": "2b213ea9be485f5e66fc2b34706c5bfd6c6444f6b9d72d30ee9cf6fe4da294a7", "kind": "drawing", "alt": "A table of four fields. Columns: the danger is real, the danger is not there. Rows: we act, we wait. Act and real: right. Act and not there: money spent for nothing. Wait and real: people become ill. Wait and not there: right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
