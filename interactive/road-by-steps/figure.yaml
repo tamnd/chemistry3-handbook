@@ -1,0 +1,42 @@
+# B2, chapter 1. One mole of glucose burns in n steps. The step k has the height 2805/n (1 + u (g_k - mean of g)), so the sum is 2805 kJ for each n and
+# each u. The pattern g is invented and stands in figure.js. The still picture is figs/B2/b2-01-roads.py (b2-01-many-small-steps).
+inputs:
+  - key: n
+    label: {en: "Number of steps", vi: "Số bậc"}
+    min: 1
+    max: 24
+    step: 1
+    start: 12
+  - key: u
+    label: {en: "How unequal the steps are", vi: "Các bậc khác nhau nhiều hay ít"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 10
+    start: 0
+readout:
+  - key: big
+    label: {en: "Largest step down", vi: "Bậc đi xuống lớn nhất"}
+    unit: "kJ"
+    digits: 0
+  - key: sum
+    label: {en: "Sum of all the steps", vi: "Tổng của tất cả các bậc"}
+    unit: "kJ"
+    digits: 0
+say:
+  one:
+    en: "One leap, as in the bomb. All the heat comes at once."
+    vi: "Một cú nhảy, như trong bom. Toàn bộ nhiệt đến cùng một lúc."
+  down:
+    en: "Each step is smaller than the leap, and the sum stays."
+    vi: "Mỗi bậc đều nhỏ hơn cú nhảy, còn tổng vẫn giữ nguyên."
+  up:
+    en: "Some steps go up now. The sum does not care about them."
+    vi: "Bây giờ có vài bậc đi lên. Tổng không hề thay đổi vì chúng."
+checks:
+  - in: {n: 1, u: 0}
+    out: {big: 2805, sum: 2805, say: one}
+  - in: {n: 12, u: 0}
+    out: {big: 233.75, sum: 2805, say: down}
+  - in: {n: 3, u: 100}
+    out: {big: 1870, sum: 2805, say: up}

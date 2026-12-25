@@ -1,0 +1,50 @@
+# B2, chapter 1. The day of an invented person: 8 h asleep, 13 h awake, 3 h moving. The area is 8 a + 13 b + 3 c in Wh, times 0.0036 in MJ; the mean is
+# the area over 24 h. All powers are invented. The still picture is figs/B2/b2-01-day.py (b2-01-walk-through-a-day).
+inputs:
+  - key: a
+    label: {en: "Power for 8 hours asleep", vi: "Công suất trong 8 giờ ngủ"}
+    unit: "W"
+    min: 60
+    max: 120
+    step: 5
+    start: 80
+  - key: b
+    label: {en: "Power for 13 hours awake", vi: "Công suất trong 13 giờ thức"}
+    unit: "W"
+    min: 80
+    max: 200
+    step: 5
+    start: 110
+  - key: c
+    label: {en: "Power for 3 hours moving", vi: "Công suất trong 3 giờ vận động"}
+    unit: "W"
+    min: 100
+    max: 500
+    step: 4
+    start: 236
+readout:
+  - key: area
+    label: {en: "Area: energy of the day", vi: "Diện tích: năng lượng của một ngày"}
+    unit: "MJ"
+    digits: 1
+  - key: mean
+    label: {en: "Mean power", vi: "Công suất trung bình"}
+    unit: "W"
+    digits: 0
+say:
+  low:
+    en: "The mean has gone down. The 13 long hours move it most."
+    vi: "Trung bình đã giảm. 13 giờ dài kéo nó đi nhiều nhất."
+  same:
+    en: "Near 10 MJ. A mean says nothing about how a day was."
+    vi: "Gần 10 MJ. Số trung bình không cho biết ngày hôm đó ra sao."
+  high:
+    en: "The mean has gone up. Three hours count only an eighth of the day."
+    vi: "Trung bình đã tăng. Ba giờ chỉ tính là một phần tám của ngày."
+checks:
+  - in: {a: 80, b: 110, c: 236}
+    out: {area: 10.0008, mean: 115.75, say: same}
+  - in: {a: 60, b: 80, c: 100}
+    out: {area: 6.552, mean: 75.83333333, say: low}
+  - in: {a: 80, b: 110, c: 500}
+    out: {area: 12.852, mean: 148.75, say: high}
