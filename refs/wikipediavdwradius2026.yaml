@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Van_der_Waals_radius
 accessed: 2026-12-23
 open: true
 note: "Read for the radius of hydrogen: 1.20 Å in the table of Bondi 1964, and 1.09 Å after Rowland and Taylor 1996. Both papers were not opened."
+uses:
+  O3/03: "The radius of hydrogen of 1964, 1.20 angstroms, and the newer one, 1.09."

@@ -93,7 +93,9 @@ The four parts of the hill of ethane, computed by a program of this book. Left, 
 
 Look at the second line. Whoever only turns the molecule reports: "On top the nuclei hold the electrons *better*, by 96. So this is not the reason." Whoever lets it find its shape reports: "On top the nuclei hold the electrons *worse*, by 871. This is the reason!" Between the two reports lies a change of one percent in one bond, and it moves the height of the hill by half a unit.
 
-Our program used one simple method, and a small one. A paper of 2025 has collected about a dozen computations with better methods, and its parts are −69 and +864 for the pull [@schwarz2025]. Its authors go further than we do. To call one single part *the cause*, they say, is an error of thought, whichever part it is.
+Our program used one simple method, and a small one. So we asked it to use a second method too. The hill is then 11.2 instead of 12.7, and the pull changes by −83 when the molecule only turns and by +842 when it finds its new shape. The same surprise, twice.
+
+A paper of 2025 has collected about a dozen computations with better methods, and its parts are −69 and +864 for the pull [@schwarz2025]. Its authors go further than we do. To call one single part *the cause*, they say, is an error of thought, whichever part it is.
 
 ## Papers in a row {#sec:eth-papers}
 

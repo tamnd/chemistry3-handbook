@@ -62,7 +62,7 @@ Frank Weinhold is one of the friends of this picture. He has put numbers on it w
 
 Six loans of 10.7 make 64 kJ/mol. On top six loans of 4.1 make 25. The gap form gains 39 kJ/mol more!
 
-Wait. The whole hill has only 12.5 kJ/mol. The loan explains *three times too much*. Is the picture wrong? No, but it is not the whole bill. Something else must cost about 27 kJ/mol in the gap form, or be missing in our sum. One such thing you can find yourself. Each bond has not one partner at the other end but three. On top the two others stand at 120°, and @fig:eth-by-angle shows that they lend quite well there. We have counted only the best pair.
+Wait. The whole hill has only 12.5 kJ/mol. The loan explains *three times too much*. Is the picture wrong? No, but it is not the whole bill. Something else must cost about 27 kJ/mol in the gap form, or be missing in our sum. One such thing you can find yourself. Each bond has not one partner at the other end but three. On top the two others stand at 120°, and @fig:eth-by-angle shows that they still lend there, and not badly. We have counted only the best pair.
 
 So we got a number from this picture, and a warning with it. As soon as you name one part of an energy, you must ask for all the others.
 

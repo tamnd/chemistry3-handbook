@@ -22,7 +22,7 @@ You may want to know who was right. We will not hand you a name. But at the end 
 
 After this chapter you can:
 
-- turn 12.5 kJ/mol into a share of molecules and into a number of turns in one second;
+- turn 12.5 kJ/mol into a share of molecules and into turns in one second;
 - draw a full σ bond and the empty σ* next to it, and say in which form they overlap;
 - tell both explanations in such a way that their friends would nod;
 - show with numbers that a split of an energy needs a rule;
