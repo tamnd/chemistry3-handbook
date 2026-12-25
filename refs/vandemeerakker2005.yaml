@@ -1,0 +1,16 @@
+key: vandemeerakker2005
+type: article
+title: Direct Measurement of the Radiative Lifetime of Vibrationally Excited OH Radicals
+authors: [Sebastiaan Y. T. van de Meerakker, Nicolas Vanhaecke, Mark P. J. van der Loo, Gerrit C. Groenenboom, Gerard Meijer]
+journal: Physical Review Letters
+volume: 95
+number: 1
+pages: "013003"
+year: 2005
+doi: 10.1103/PhysRevLett.95.013003
+url: https://arxiv.org/abs/physics/0505097
+accessed: 2026-12-25
+open: true
+note: "The arXiv version of 13 May 2005 was read. OH in v = 1, J = 3/2 (upper component) in an electrostatic trap: 59.0 +- 2.0 ms measured, 57.7 +- 1.0 ms calculated from its dipole function; a search result with the summary of the printed version gives 58.0 for the second number."
+uses:
+  P5/02: "The life of OH in its first shaking state, measured in a trap and calculated from the dipole."
