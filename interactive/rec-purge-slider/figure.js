@@ -29,8 +29,8 @@ chbFigure("rec-purge-slider", (function () {
       out += band("M372 78V32H92V78", BACK, m.back) + band("M10 78H92", BLUE, 100) + band("M92 78H190", BLUE, m.back + 100) + band("M190 78H280", BLUE, m.back + 100 - m.ammonia) + band("M280 78H372", BLUE, m.back + p) + band("M372 78H470", OUT, p) + band("M280 78V116", GREEN, m.ammonia);
       [[160, vi ? "p.ứng" : "react"], [280, vi ? "tách" : "part"]].forEach(function (b) { out += '<rect class="bg" x="' + (b[0] - 28) + '" y="60" width="56" height="36"/><rect class="axis" x="' + (b[0] - 28) + '" y="60" width="56" height="36"/>' + text(b[0], 82, b[1]); });
       out += text(8, 62, vi ? "khí mới 100" : "fresh gas 100", "start") + text(226, 16, (vi ? "tuần hoàn " : "recycle ") + n(m.back, 0) + " mol", "middle", ";fill:" + BACK) + text(474, 62, (vi ? "xả " : "purge ") + n(p, 1) + " mol", "end", ";fill:" + OUT);
-      out += text(292, 114, (vi ? "amoniac " : "ammonia ") + n(m.ammonia, 1) + " mol", "start", ";fill:" + GREEN) + text(8, 114, (vi ? "argon trước p.ứng " : "argon before the reactor ") + n(m.argon, 1) + (vi ? " %" : " percent"), "start");
-      out += graph(46, vi ? "amoniac, mol" : "ammonia, mol", GREEN, function (s) { return s.ammonia; }, 50, m.ammonia, p) + graph(290, vi ? "dòng tuần hoàn, mol" : "recycle, mol", BACK, function (s) { return s.back; }, 800, m.back, p);
+      out += text(292, 114, (vi ? "ammonia " : "ammonia ") + n(m.ammonia, 1) + " mol", "start", ";fill:" + GREEN) + text(8, 114, (vi ? "argon trước p.ứng " : "argon before the reactor ") + n(m.argon, 1) + (vi ? " %" : " percent"), "start");
+      out += graph(46, vi ? "ammonia, mol" : "ammonia, mol", GREEN, function (s) { return s.ammonia; }, 50, m.ammonia, p) + graph(290, vi ? "dòng tuần hoàn, mol" : "recycle, mol", BACK, function (s) { return s.back; }, 800, m.back, p);
       return out + text(240, 286, vi ? "dòng xả, mol cho 100 mol khí mới" : "purge, mol for 100 mol of fresh gas");
     },
   };
