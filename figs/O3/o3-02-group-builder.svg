@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure o3-02-group-builder from figs/O3/o3-02-group-builder.py, function group_builder; fig:str-builder -->
-<metadata id="m3-figure">{"name": "o3-02-group-builder", "source": "figs/O3/o3-02-group-builder.py", "function": "group_builder", "labels": ["fig:str-builder"], "sha256": "f51e151d975b3c4e8060c5ae3ef231551bda851de9f731e5f078b5f13e87d7cf", "kind": "structure", "alt": "Twelve alkanes as plain lines in three rows and four columns. The rows are no branch, one branch and two branches at one carbon atom, the columns are none to three CH2 groups. Under each molecule stand the sum of its bill and the measured heat of formation. The two differ by less than 1 kilojoule per mole in the first row, by at most 2 in the second, and by at most 5 in the third."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-group-builder", "source": "figs/O3/o3-02-group-builder.py", "function": "group_builder", "labels": ["fig:str-builder"], "sha256": "ec9dc44f16eb6314be370452e6d8de37aefc56b5ab46fb4ed143b93d03608de0", "kind": "structure", "alt": "Twelve alkanes as plain lines in three rows and four columns. The rows are no branch, one branch and two branches at one carbon atom, the columns are none to three CH2 groups. Under each molecule stand the sum of its bill and the measured heat of formation. The two differ by less than 1 kilojoule per mole in the first row, by at most 2 in the second, and by at most 5 in the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o3-02-data-lab-strain-plot from figs/O3/o3-02-data-lab-strain-plot.py, function data_lab_strain_plot; fig:str-data-plot -->
-<metadata id="m3-figure">{"name": "o3-02-data-lab-strain-plot", "source": "figs/O3/o3-02-data-lab-strain-plot.py", "function": "data_lab_strain_plot", "labels": ["fig:str-data-plot"], "sha256": "13ce1c37e04366f563e3d1c80c8cb66ccd767fe7ea25174a1580a8c9738d5305", "kind": "graph", "alt": "Left, the strain of the rings from three to eight, with three marks for three steps of the chain. At each ring the three marks lie nearly on top of each other: about 115, 109, 27, 1, 27 and 40 kilojoules per mole. Right, only the ring of six on a scale from 0 to 3: 1.1, 1.3 and 1.7, with a bar for the error of the flame, 0.8 up and down."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-data-lab-strain-plot", "source": "figs/O3/o3-02-data-lab-strain-plot.py", "function": "data_lab_strain_plot", "labels": ["fig:str-data-plot"], "sha256": "f10df8d96999169f8f21ef2cdfe4b14793699af89a576860f6d3edacbdb53aaa", "kind": "graph", "alt": "Left, the strain of the rings from three to eight, with three marks for three steps of the chain. At each ring the three marks lie nearly on top of each other: about 115, 109, 27, 1, 27 and 40 kilojoules per mole. Right, only the ring of six on a scale from 0 to 3: 1.1, 1.3 and 1.7, with a bar for the error of the flame, 0.8 up and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

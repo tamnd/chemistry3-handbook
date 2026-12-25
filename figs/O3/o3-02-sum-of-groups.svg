@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o3-02-sum-of-groups from figs/O3/o3-02-sum-of-groups.py, function sum_of_groups; fig:str-sum -->
-<metadata id="m3-figure">{"name": "o3-02-sum-of-groups", "source": "figs/O3/o3-02-sum-of-groups.py", "function": "sum_of_groups", "labels": ["fig:str-sum"], "sha256": "aaf0d3382deb60d596c6113ec528908588a343a0efc5a77f1e4da07c5a0d15f5", "kind": "drawing", "alt": "A bill for 2-methylbutane in kilojoules per mole: three CH3 at minus 42.17 give minus 126.51, one CH2 minus 20.71, one CH minus 7.95, one close pair plus 3.35, sum minus 151.8. On a scale at the right stand the sum with the pair, minus 151.8, the measured heat, minus 153.7, and the sum without the pair, minus 155.2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-sum-of-groups", "source": "figs/O3/o3-02-sum-of-groups.py", "function": "sum_of_groups", "labels": ["fig:str-sum"], "sha256": "b703b5d3f998997deecbf6138bf5ac5baab9ddbc197c1c21641233753ce6243b", "kind": "drawing", "alt": "A bill for 2-methylbutane in kilojoules per mole: three CH3 at minus 42.17 give minus 126.51, one CH2 minus 20.71, one CH minus 7.95, one close pair plus 3.35, sum minus 151.8. On a scale at the right stand the sum with the pair, minus 151.8, the measured heat, minus 153.7, and the sum without the pair, minus 155.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

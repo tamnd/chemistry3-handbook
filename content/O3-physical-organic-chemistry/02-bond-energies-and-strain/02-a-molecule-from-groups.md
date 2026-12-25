@@ -90,7 +90,7 @@ So the correction is needed. Is it also *right*? Here be careful. In 2-methylbut
 Take all fourteen alkanes of this section. The gaps are between −5.0 and +2.9 kJ/mol, and their root mean square is 2.3. So for a new alkane, write "within 5 kJ/mol", not "within 0.1", although the prices have two decimals. When the bill of a molecule is off by 20, then something is in the molecule that no group knows about. A ring, for example.
 :::
 
-This is the real use of the bill. It is not there to replace the flame. Its job is to say what a molecule would cost if there were *nothing special* about it. Then you light the flame, and the gap is what is special.
+This is the real use of the bill. It is not there to replace the flame. Its job is to say what a molecule would cost if there were *nothing special* about it. Then somebody burns the substance and measures the heat, and the gap is what is special.
 
 ::: figure fig:str-check-bill {fig=o3-02-check-the-bill width=1}
 For @chk:str-bill. Somebody made this bill for 2,3-dimethylbutane, and it does not fit the measured heat.

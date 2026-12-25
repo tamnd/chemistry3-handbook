@@ -137,7 +137,7 @@ $t_{1/2} = 0.693/k$ and $k = (k_\text{B}T/h)\,e^{-\Delta G^\ddagger/RT}$. For qu
 ::: solution exr:str-clock
 1. At 0 °C $1.3\times10^9$ s, or 41 years. At 100 °C 1190 s, or 20 minutes. At 150 °C 13 s.
 2. By 4.0, for only 14 degrees.
-3. $387 \times 151/115 = 508$ K is a first guess. By trying you find about 502 K, or 230 °C.
+3. $387 \times 151/115 = 508$ K is a first guess. By trying you find about 504 K, or 230 °C.
 4. For example: "The propellane has about twice the strain of bicyclo[2.2.0]hexane and turns into something else at a temperature that is lower by about 115 degrees; the numbers do not say that the one is the reason for the other."
 :::
 

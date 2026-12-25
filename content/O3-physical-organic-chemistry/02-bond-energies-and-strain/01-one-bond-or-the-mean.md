@@ -67,7 +67,7 @@ $$ D = 48.0 + 218.0 - (-134.2) = \qty{400.2}{kJ/mol}. $$
 The first C−H bond of six molecules in two ways: full marks from the heats of the WebBook [@linstrom2026], open marks from a review [@blanksby2003]. The two ways never differ by more than 4 kJ/mol. The broken line is the mean of the four bonds of methane.
 :::
 
-The ladder of @fig:str-ladder goes from 375 kJ/mol to 474. The low end is toluene, where the hydrogen comes from the $\ce{CH3}$ group. The high end is benzene, a liquid that can cause cancer [@pubchem2026]. A single "energy of the C−H bond" would be wrong by up to 60 kJ/mol. For a rate at room temperature that is a factor of ten billion.
+The ladder of @fig:str-ladder goes from 375 kJ/mol to 474. The low end is toluene, a liquid that catches fire easily and may harm an unborn child [@pubchem2026]. Its hydrogen comes from the $\ce{CH3}$ group. The high end is benzene, a liquid that can cause cancer [@pubchem2026]. A single "energy of the C−H bond" would be wrong by up to 60 kJ/mol. For a rate at room temperature that is a factor of ten billion.
 
 Why does it cost so little at the middle carbon atom of 2-methylpropane? The usual answer is that the bond is weak. But a bond energy is a difference of two levels, so there are always two answers. Perhaps the molecule stands high. Or the pieces stand low. When the hydrogen atom has left, the rest does not stay as it was: the carbon atom becomes nearly flat, and the electrons of its neighbours lend it a little density (@sec:rad-weakest). All that relaxing is in the number. It is paid out by the *pieces*, after the bond is gone.
 

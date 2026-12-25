@@ -763,6 +763,26 @@ number of neighbours up to the distance R: số phân tử lân cận trong kho�
 energy of all pairs of a liquid: năng lượng của mọi cặp trong chất lỏng
 potential of mean force: thế của lực trung bình
 
+# O3 Physical Organic Chemistry
+
+acidity function: hàm acid
+observed rate constant with one partner in excess: hằng số tốc độ quan sát khi một chất rất dư
+substituent constant: hằng số nhóm thế
+reaction constant: hằng số phản ứng
+rate constant with light hydrogen: hằng số tốc độ với hydrogen nhẹ
+rate constant with heavy hydrogen: hằng số tốc độ với hydrogen nặng
+wavenumber: số sóng
+nucleophilicity: tính nucleophile
+slope of a nucleophile: độ dốc của tác nhân nucleophile
+electrophilicity: tính electrophile
+rate constant at the limit of diffusion: hằng số tốc độ ở giới hạn khuếch tán
+ionising power of a solvent: khả năng ion hoá của dung môi
+response of a substrate to the ionising power: độ nhạy của chất phản ứng với khả năng ion hoá
+rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid yếu làm xúc tác
+slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
+slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
+effective molarity: nồng độ mol hiệu dụng
+
 # M1 Polymer Chemistry
 
 mean molar mass of one unit: khối lượng mol trung bình của một đơn vị
@@ -794,22 +814,3 @@ share of monomer 1 in the chain that forms now: tỉ lệ monomer 1 trong đoạ
 chance of the hand that the catalyst prefers: xác suất một đơn vị có chiều mà chất xúc tác ưu tiên
 glass transition temperature: nhiệt độ chuyển thuỷ tinh
 melting temperature of the crystals in a polymer: nhiệt độ nóng chảy của các tinh thể trong polymer
-
-# O3 Physical Organic Chemistry
-
-acidity function: hàm acid
-observed rate constant with one partner in excess: hằng số tốc độ quan sát khi một chất rất dư
-substituent constant: hằng số nhóm thế
-reaction constant: hằng số phản ứng
-rate constant with light hydrogen: hằng số tốc độ với hydrogen nhẹ
-rate constant with heavy hydrogen: hằng số tốc độ với hydrogen nặng
-nucleophilicity: tính nucleophile
-slope of a nucleophile: độ dốc của tác nhân nucleophile
-electrophilicity: tính electrophile
-rate constant at the limit of diffusion: hằng số tốc độ ở giới hạn khuếch tán
-ionising power of a solvent: khả năng ion hoá của dung môi
-response of a substrate to the ionising power: độ nhạy của chất phản ứng với khả năng ion hoá
-rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid yếu làm xúc tác
-slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
-slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
-effective molarity: nồng độ mol hiệu dụng

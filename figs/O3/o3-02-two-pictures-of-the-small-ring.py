@@ -12,7 +12,8 @@ def oval(o, angle, a, b, n=48):
 @figure("o3-02-two-pictures-of-the-small-ring", size=(FULL, 2.75), aspect="auto", kind="orbital",
         alt="Two pictures of one ring of three carbon atoms, with the word model over each. Left, three bonds that bow "
             "outward along the sides of the triangle. Right, three orbitals that meet in the middle of the triangle, and "
-            "three p orbitals that lie along its edge, each with a plus lobe and a minus lobe.")
+            "three p orbitals that lie along its edge, each with a plus lobe "
+            "and a minus lobe. At two sides the lobes that touch have the same sign, at the lowest side they do not.")
 def two_pictures_of_the_small_ring(c):
     page(c, FULL, 2.75)
     for x in (3.0, 10.2):
@@ -32,7 +33,7 @@ def two_pictures_of_the_small_ring(c):
                 u = (mid - p[k]) / np.linalg.norm(mid - p[k])
                 w = math.degrees(math.atan2(*u[::-1]))
                 c.polygon(oval(p[k] + 0.62 * u, w, 0.6, 0.3), fill=tint(CENTRE, 0.6), color=CENTRE, width=1.3)
-                v = np.array([-u[1], u[0]])
+                v = np.array([-u[1], u[0]]) * (-1 if k == 1 else 1)      # the top one round, so that two sides agree
                 for s, ink, sign in ((1, "#BE123C", "+"), (-1, IN, "$-$")):
                     o = p[k] + s * 0.52 * v - 0.08 * u
                     c.polygon(oval(o, w + 90, 0.45, 0.27), fill=tint(ink, 0.7), color=ink, width=1.1)

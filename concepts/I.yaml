@@ -217,7 +217,7 @@
     vi: hằng số bền
   forms:
     en: [stability constants]
-  home: I2/10-stability-constants
+  home: I2/10-stability-constants/01-one-hand-after-the-other
   prerequisites: [coordination-complex, equilibrium-constant]
 - id: chelate-effect
   term:
@@ -381,7 +381,7 @@
   term:
     en: hard and soft acids and bases
     vi: acid và base cứng, mềm
-  home: I2/09-hard-and-soft
+  home: I2/09-hard-and-soft-ions/02-a-map-of-metals-and-atoms
   prerequisites: [donor-atom]
 - id: stepwise-constant
   term:
@@ -389,13 +389,29 @@
     vi: hằng số bền từng nấc
   forms:
     en: [stepwise constants]
-  home: I2/10-stability-constants
+  home: I2/10-stability-constants/01-one-hand-after-the-other
   prerequisites: [stability-constant]
+- id: overall-constant
+  term:
+    en: overall constant
+    vi: hằng số bền tổng cộng
+  forms:
+    en: [overall constants]
+  home: I2/10-stability-constants/01-one-hand-after-the-other
+  prerequisites: [stepwise-constant]
+- id: mean-ligand-number
+  term:
+    en: mean ligand number
+    vi: số phối tử trung bình
+  forms:
+    en: [mean ligand numbers]
+  home: I2/10-stability-constants/03-who-is-in-the-glass
+  prerequisites: [overall-constant]
 - id: irving-williams-series
   term:
     en: Irving-Williams series
     vi: dãy Irving-Williams
-  home: I2/10-stability-constants
+  home: I2/10-stability-constants/05-a-row-that-is-always-the-same
   prerequisites: [stability-constant]
 - id: macrocyclic-effect
   term:

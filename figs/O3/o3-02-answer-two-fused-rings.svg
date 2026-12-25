@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o3-02-answer-two-fused-rings from figs/O3/o3-02-answer-two-fused-rings.py, function answer_two_fused_rings; fig:str-answer-fused -->
-<metadata id="m3-figure">{"name": "o3-02-answer-two-fused-rings", "source": "figs/O3/o3-02-answer-two-fused-rings.py", "function": "answer_two_fused_rings", "labels": ["fig:str-answer-fused"], "sha256": "f8c41e67c3366287d0c3fa33c7a95544523eaf746a1126861e31db5ff62b0371", "kind": "graph", "alt": "Pairs of bars, strain of the molecule beside the sum of its two single rings, in kilojoules per mole. Rings of three and four: 236.0 beside 224.8. Three and five: 137.7 beside 142.5. Three and six: 121.5 beside 116.5, with a dashed mark at 130.5. Three and three with one corner: 265.9 beside 230.8."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-answer-two-fused-rings", "source": "figs/O3/o3-02-answer-two-fused-rings.py", "function": "answer_two_fused_rings", "labels": ["fig:str-answer-fused"], "sha256": "d346c1fcecc5c749a131c41fe059653980da571861eece09e19ca17ea154e71f", "kind": "graph", "alt": "Pairs of bars, strain of the molecule beside the sum of its two single rings, in kilojoules per mole. Rings of three and four: 236.0 beside 224.8. Three and five: 137.7 beside 142.5. Three and six: 121.5 beside 116.5, with a dashed mark at 130.5. Three and three with one corner: 265.9 beside 230.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

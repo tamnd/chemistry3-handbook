@@ -14,10 +14,10 @@ The real gas does. Its heat is $+53.3$.
 *Solution.*
 $$ 53.3 - 3 \times (-20.7) = 53.3 + 62.1 = \qty{115.4}{kJ/mol}. $$
 
-*Check.* A second value in the same table, from 1950, is 39.3 kJ/mol. It would give a strain of 101. Which one is right? Look for a witness who never burned cyclopropane. Bicyclo[3.1.0]hexane is a ring of three and a ring of five with one side in common. Its own heat, by other authors, is 137.7 kJ/mol above its bill. If the two rings simply added up, the price would be $115.4 + 27.1 = 142.5$ with the first value, and 128.5 with the second. The first one is nearer.
+*Check.* A second value in the same table, from 1950, is 39.3 kJ/mol. It would give a strain of 101. Which one is right? Look for a witness who never burned cyclopropane. Bicyclo[3.1.0]hexane is a ring of three and a ring of five with one side in common. Its own heat, by other authors, is 137.7 kJ/mol above its bill. If the two rings simply added up, the price would be $115.4 + 27.1 = 142.5$ with the first value, and 128.5 with the second. The first one is nearer. Bicyclo[4.1.0]heptane, with a ring of six in place of the ring of five, has two values in the table, 121.5 and 130.5 kJ/mol above its bill. The sums are 116.5 and 102.5. Both values stand nearer to the first sum.
 :::
 
-So the bending costs about 115 kJ for a mole of rings, or 38 for each corner. It is as much as a quarter of the energy to break a C−H bond. And now the second question of the first page. Who pays? Whoever made the ring paid. The energy came in from outside when the ring was closed, and it has been in the molecule since. Every flame gives it back.
+So the bending costs about 115 kJ for a mole of rings, or 38 for each corner. The 115 kJ are as much as a quarter of the energy to break a C−H bond. And now the second question of the first page. Who pays? Whoever made the ring paid. The energy came in from outside when the ring was closed, and it has been in the molecule since. Every flame gives it back.
 
 ## The same bill at the flame {#sec:str-flame}
 
