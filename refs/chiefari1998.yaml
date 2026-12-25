@@ -1,0 +1,16 @@
+key: chiefari1998
+type: article
+authors: [J. Chiefari, Y. K. Chong, F. Ercole, J. Krstina, J. Jeffery, T. P. T. Le, R. T. A. Mayadunne, G. F. Meijs, C. L. Moad, G. Moad, E. Rizzardo, S. H. Thang]
+title: "Living Free-Radical Polymerization by Reversible Addition-Fragmentation Chain Transfer: The RAFT Process"
+journal: Macromolecules
+year: 1998
+volume: 31
+number: 16
+pages: "5559-5562"
+doi: 10.1021/ma9804951
+url: https://doi.org/10.1021/ma9804951
+accessed: 2026-12-25
+open: false
+note: "Title and data of the journal only. The paper is not open, and we have not read it."
+uses:
+  M1/10: "The date of the sulfur relay."

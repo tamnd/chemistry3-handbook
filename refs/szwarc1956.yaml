@@ -1,0 +1,16 @@
+key: szwarc1956
+type: article
+authors: [M. Szwarc]
+title: "'Living' Polymers"
+journal: Nature
+year: 1956
+volume: 178
+number: 4543
+pages: "1168-1169"
+doi: 10.1038/1781168a0
+url: https://doi.org/10.1038/1781168a0
+accessed: 2026-12-25
+open: false
+note: "Title and data of the journal only. The paper is not open, and we have not read it."
+uses:
+  M1/10: "The first paper with the word living."
