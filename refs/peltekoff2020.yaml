@@ -1,0 +1,13 @@
+key: peltekoff2020
+type: article
+authors: [A. J. Peltekoff, M. N. Tousignant, V. E. Hiller, O. A. Melville, B. H. Lessard]
+title: "Controlled Synthesis of Poly(pentafluorostyrene-ran-methyl methacrylate) Copolymers by Nitroxide Mediated Polymerization and Their Use as Dielectric Layers in Organic Thin-film Transistors"
+journal: "Polymers"
+volume: "12"
+pages: "1231"
+year: 2020
+doi: "10.3390/polym12061231"
+open: true
+note: "Read in part: the seven points of Table 1, the two ratios with their errors and Figure 4. CC BY 4.0."
+uses:
+  M1/09: "The seven points of the data lab, and a ratio with an error as large as itself."
