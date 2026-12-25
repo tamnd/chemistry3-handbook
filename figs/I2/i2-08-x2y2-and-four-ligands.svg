@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="163.41pt" viewBox="0 0 378.1 163.41">
 <!-- figure i2-08-x2y2-and-four-ligands from figs/I2/i2-08-x2y2-and-four-ligands.py, function x2y2_and_four_ligands; fig:mlo-x2y2 -->
-<metadata id="m3-figure">{"name": "i2-08-x2y2-and-four-ligands", "source": "figs/I2/i2-08-x2y2-and-four-ligands.py", "function": "x2y2_and_four_ligands", "labels": ["fig:mlo-x2y2"], "sha256": "7e3e91b435c869385bba114dc1c7cc5ae638e71b9033ebc1d3c47917a45a6de9", "kind": "orbital", "alt": "The clover leaf x squared minus y squared from above, with four round clouds at the ends of its lobes. Left: the clouds on x are plus, those on y are minus, each meets its own sign, the four overlaps add. Right: all four clouds are plus, two overlaps are plus and two are minus, the sum is zero."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-x2y2-and-four-ligands", "source": "figs/I2/i2-08-x2y2-and-four-ligands.py", "function": "x2y2_and_four_ligands", "labels": ["fig:mlo-x2y2"], "sha256": "ebd163a954034b53bfde631261732eea5375653f1483504dea4372c14d7a4aae", "kind": "orbital", "alt": "The clover leaf x squared minus y squared from above, with four round clouds at the ends of its lobes. Left: the clouds on x are plus, those on y are minus, each meets its own sign, the four overlaps add. Right: all four clouds are plus, two overlaps are plus and two are minus, the sum is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

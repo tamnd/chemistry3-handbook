@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure i2-04-why-z-squared-counts-too from figs/I2/i2-04-why-z-squared-counts-too.py, function why_z_squared_counts_too; fig:cfs-z-squared -->
-<metadata id="m3-figure">{"name": "i2-04-why-z-squared-counts-too", "source": "figs/I2/i2-04-why-z-squared-counts-too.py", "function": "why_z_squared_counts_too", "labels": ["fig:cfs-z-squared"], "sha256": "f8fba76fec0d5b38ad010cbc0d9d84ca073fd7bd8c62ebe2753fe3b6c29ddd6d", "kind": "orbital", "alt": "A sum in pictures. A clover leaf with its lobes on the axes z and x, plus a clover leaf with its lobes on z and y, gives the cloud with two long lobes on z and a ring in the plane of x and y."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-why-z-squared-counts-too", "source": "figs/I2/i2-04-why-z-squared-counts-too.py", "function": "why_z_squared_counts_too", "labels": ["fig:cfs-z-squared"], "sha256": "0e777efc265e513d13ad3b6e0fde7cf58e25e2ed3b15f6be41cf5fc491579498", "kind": "orbital", "alt": "A sum in pictures. A clover leaf with its lobes on the axes z and x, plus a clover leaf with its lobes on z and y, gives the cloud with two long lobes on z and a ring in the plane of x and y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

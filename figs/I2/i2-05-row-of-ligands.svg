@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="226.87pt" viewBox="0 0 374.67 226.87">
 <!-- figure i2-05-row-of-ligands from figs/I2/i2-05-row-of-ligands.py, function row_of_ligands; fig:hue-row -->
-<metadata id="m3-figure">{"name": "i2-05-row-of-ligands", "source": "figs/I2/i2-05-row-of-ligands.py", "function": "row_of_ligands", "labels": ["fig:hue-row"], "sha256": "9fefcaca4657caa407668a339c50f6f99e76033ba303cb8d58fef5098056a395", "kind": "graph", "alt": "Four lines above one axis of the gap from 0 to 36,000 per centimetre. Chromium(III): chloride 13,000, fluoride 16,050, water 17,400, ammonia 21,500, en 21,600, cyanide 26,600. Cobalt(III): fluoride 13,000, ammonia 22,900, cyanide 34,800. Nickel(II): water 8500, ammonia 10,750, en 11,200. Cobalt(II) with four ligands: iodide 2700, bromide 2900, chloride 3300."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-row-of-ligands", "source": "figs/I2/i2-05-row-of-ligands.py", "function": "row_of_ligands", "labels": ["fig:hue-row"], "sha256": "f48ade0ceb0cd6627dacc7707dd392da17a5980260a84214d92d8cdbf2bb3791", "kind": "graph", "alt": "Four lines above one axis of the gap from 0 to 36,000 per centimetre. Chromium(III): chloride 13,000, fluoride 16,050, water 17,400, ammonia 21,500, en 21,600, cyanide 26,600. Cobalt(III): fluoride 13,000, ammonia 22,900, cyanide 34,800. Nickel(II): water 8500, ammonia 10,750, en 11,200. Cobalt(II) with four ligands: iodide 2700, bromide 2900, chloride 3300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,67 @@
+# F6, chapter 7. Twelve gases of page 9 of the print of 1858: the weight of one molecule, and the shares of the elements in it.
+# The numbers are those of data/F6/sunto-1858/extract/shares-page-9.csv. The still picture is figs/F6/f6-07-half-of-hydrogen.py.
+inputs:
+  - key: gas
+    label: {en: "Gas, 0 to 11", vi: "Chất khí, 0 đến 11"}
+    min: 0
+    max: 11
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "0 whole bar, 1 its shares, 2 cut into bricks", vi: "0 cả thanh, 1 các phần, 2 cắt thành viên gạch"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: weight
+    label: {en: "Weight of a molecule, hydrogen = 2", vi: "Khối lượng một phân tử, hydrogen = 2"}
+    unit: ""
+    digits: 1
+  - key: times
+    label: {en: "Times as heavy as hydrogen gas", vi: "Nặng gấp mấy lần khí hydrogen"}
+    unit: ""
+    digits: 2
+  - key: hydrogen
+    label: {en: "Hydrogen in one molecule", vi: "Hydrogen trong một phân tử"}
+    unit: ""
+    digits: 0
+say:
+  ruler:
+    en: "This is the ruler. The free gas has 2 of hydrogen in one molecule."
+    vi: "Đây là cây thước. Khí tự do có 2 phần hydrogen trong một phân tử."
+  one:
+    en: "Only 1 of hydrogen. That is half of what the free gas has, so a molecule of hydrogen has been cut."
+    vi: "Chỉ có 1 phần hydrogen. Đó là một nửa của khí tự do, vậy phân tử hydrogen đã bị cắt đôi."
+  more:
+    en: "The share of hydrogen is a whole number of ones. Compare it with other gases."
+    vi: "Phần hydrogen là một số nguyên lần của 1. Hãy so với các khí khác."
+  none:
+    en: "No hydrogen in it. This gas says nothing about hydrogen. Look at the other shares."
+    vi: "Không có hydrogen. Khí này không nói gì về hydrogen. Hãy nhìn các phần khác."
+# Added from the table of the print by a short Python script; the lines of hydrogen chloride and ether also by hand.
+checks:
+  - in: {gas: 0, step: 0}
+    out: {weight: 2.0, times: 1.0, hydrogen: 2.0, say: ruler}
+  - in: {gas: 1, step: 1}
+    out: {weight: 36.5, times: 18.25, hydrogen: 1.0, say: one}
+  - in: {gas: 2, step: 2}
+    out: {weight: 18.0, times: 9.0, hydrogen: 2.0, say: more}
+  - in: {gas: 3, step: 0}
+    out: {weight: 17.0, times: 8.5, hydrogen: 3.0, say: more}
+  - in: {gas: 4, step: 1}
+    out: {weight: 32.0, times: 16.0, hydrogen: 0.0, say: none}
+  - in: {gas: 5, step: 2}
+    out: {weight: 28.0, times: 14.0, hydrogen: 0.0, say: none}
+  - in: {gas: 6, step: 0}
+    out: {weight: 71.0, times: 35.5, hydrogen: 0.0, say: none}
+  - in: {gas: 7, step: 1}
+    out: {weight: 28.0, times: 14.0, hydrogen: 0.0, say: none}
+  - in: {gas: 8, step: 2}
+    out: {weight: 44.0, times: 22.0, hydrogen: 0.0, say: none}
+  - in: {gas: 9, step: 0}
+    out: {weight: 28.0, times: 14.0, hydrogen: 4.0, say: more}
+  - in: {gas: 10, step: 1}
+    out: {weight: 46.0, times: 23.0, hydrogen: 6.0, say: more}
+  - in: {gas: 11, step: 2}
+    out: {weight: 74.0, times: 37.0, hydrogen: 10.0, say: more}
