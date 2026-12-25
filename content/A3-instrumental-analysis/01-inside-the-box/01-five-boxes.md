@@ -92,7 +92,7 @@ A spectrophotometer reads 0.412 for one and the same cup in the morning. After l
 1. @fig:ins-check-boxes has five complaints about one colour meter. Give each of them to one box.
 2. A microphone is held to a loudspeaker. Which of them is a detector? Which are transducers?
 3. A camera in the street reads the number plates of cars at night. Name its five boxes.
-4. A pregnant pause: a balance shows \qty{0.003}{g} with nothing on it and all windows open. Which box is missing, and who does its work today?
+4. A balance shows \qty{0.003}{g} with nothing on it and all windows open. Which box is missing, and who does its work today?
 :::
 
 ::: figure fig:ins-check-boxes {fig=a3-01-check-which-box width=1}
