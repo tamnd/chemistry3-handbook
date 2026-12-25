@@ -26,7 +26,7 @@ title: Answers
 :::
 
 ::: answer chk:not-yet-free
-1. In ethanol $1389/(24.3 \times 7) = 8.2$ kJ/mol, and in water $1389/(78.4 \times 7) = 2.5$ kJ/mol. In water that is just $RT$.
+1. In ethanol $1389/(24.3 \times 7) = 8.2$ kJ/mol, and in water $1389/(78.4 \times 7) = 2.5$ kJ/mol. In water that is equal to $RT$.
 2. The first is a contact pair, the second free ions, the third a separated pair. With the free cation the exchange is easy. The next section shows that a separated pair can be caught, too.
 3. $6.0/9.0 = 2/3$ go on, so at least one third comes home.
 4. The anion turns more easily than the cation, or the bond closes before the cation has turned completely.
@@ -96,7 +96,7 @@ Step 1 gets much faster. Steps 2 and 4 get a little slower. Step 3 slows most.
 :::
 
 ::: solution exr:ipr-two-substrates
-*(a)* The pass of S has nearly full charges, so its line should be steep. On the pass of T the charge is shared with the molecule that pushes, so its line should be flatter. A T that is just as steep would speak against the guess.
+*(a)* The pass of S has nearly full charges, so its line should be steep. On the pass of T the charge is shared with the molecule that pushes, so its line should be flatter. A T that is as steep as S would speak against the guess.
 
 *(b)* S goes from −6.90 at $Y = -2$ to −2.15 at $Y = 3$, which is a slope of 0.95. T goes from −4.90 to −3.15, a slope of 0.35.
 
@@ -260,7 +260,7 @@ The means of both rows are nearly zero, which saves you work. The slope is the s
 :::
 
 ::: answer exr:ipr-slope-with-error
-*(a)* 0.65 and 0.00. *(b)* 0.014. *(c)* Just about. *(d)* $m$ stays, and the intercept moves.
+*(a)* 0.65 and 0.00. *(b)* 0.014. *(c)* Nearly. *(d)* $m$ stays, and the intercept moves.
 :::
 
 ::: solution exr:ipr-slope-with-error

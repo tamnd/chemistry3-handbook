@@ -35,7 +35,7 @@ Here are four steps.
 Two opposite single charges stand 4 Å apart. Acetic acid has $\varepsilon$ = 6.25 and water 78.4.
 
 - *(a)* What does it cost to part them in each liquid?
-- *(b)* At which distance is the pull in acetic acid worth just $RT$ = 2.48 kJ/mol?
+- *(b)* At which distance is the pull in acetic acid equal to $RT$ = 2.48 kJ/mol?
 - *(c)* Acetic acid opens *tert*-butyl chloride faster than ethanol. Will you find more *free* ions in it than in ethanol, too?
 :::
 
@@ -123,7 +123,7 @@ The permittivity of water falls when water gets warmer, by 0.46 % for each kelvi
 An ion is only free if its neighbours are farther away than the distance at which the pull is worth $RT$.
 
 - *(a)* Compute this distance for ethanol and for water at 25 °C.
-- *(b)* Estimate the concentration of a salt of single charges at which the mean distance between two ions is just as large. Do it for both liquids.
+- *(b)* Estimate the concentration of a salt of single charges at which the mean distance between two ions is as large as that. Do it for both liquids.
 - *(c)* In which of the two liquids would you worry about pairs at 0.1 mol/L?
 :::
 

@@ -49,7 +49,7 @@ The glass with its two layers. Drops of food colour fall through the oil. The pa
 1. Lay the paper. Pour the water into the glass, and then let the oil run slowly down the side. Wait until there are two layers.
 2. Put on the safety glasses. Let five drops of food colour fall on the oil, one after the other. Watch one drop on its way. Which shape does it keep, and does it colour the oil?
 3. Wait until a drop has reached the water. What happens there?
-4. Take one pinch of paprika with the dry spoon. Lower the spoon to just over the oil and let the powder slide off.
+4. Take one pinch of paprika with the dry spoon. Lower the spoon to a finger above the oil and let the powder slide off.
 5. Stir only the oil layer, slowly, with the tip of the spoon, for one minute. Do not splash.
 6. Wait for ten minutes. Hold a white sheet behind the glass and write down the colour of each layer.
 

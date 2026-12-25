@@ -925,7 +925,7 @@
     vi: cặp ion
   forms:
     en: [ion pairs]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/04-not-yet-free
   prerequisites: [carbocation]
 - id: ionizing-power
   term:
@@ -933,7 +933,7 @@
     vi: khả năng ion hoá của dung môi
   forms:
     en: [ionising power of a solvent]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/02-a-number-for-a-solvent
   prerequisites: [solvolysis]
 - id: specific-acid-catalysis
   term:

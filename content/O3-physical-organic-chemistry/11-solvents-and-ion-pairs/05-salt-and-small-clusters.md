@@ -39,7 +39,7 @@ Model. The rate, divided by the rate without salt, for three salts. Z takes no p
 
 Chemists have such curves in their papers under the names normal salt effect, common ion rate depression and special salt effect. We saw only the titles of these papers of the 1950s, and no numbers of theirs stand here. So @fig:ipr-three-salts-three-curves is a model with all that this means: it shows what you would look for.
 
-There is a beautiful trick in the third curve. A salt that catches separated pairs takes out *one* of the ways home. If the rate of the product rises, and still stays lower than the rate at which the turning fades, a second way home must be left. Then the contact pair is the one that closes. So a salt can count the stops.
+The third curve can do one thing more. A salt that catches separated pairs takes out *one* of the ways home. If the rate of the product rises, and still stays lower than the rate at which the turning fades, a second way home must be left. Then the contact pair is the one that closes. So a salt can count the stops.
 
 ## A crowd of one {#sec:ipr-clusters}
 

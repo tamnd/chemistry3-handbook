@@ -42,7 +42,7 @@ $$ \lg\frac{k}{k_0} = mY. $$ {#eq:ipr-winstein}
 $k_0$ is the constant in 80 % ethanol. The slope $m$ belongs to the substance and to the temperature. For *tert*-butyl chloride at 25 °C it is 1, because the scale was made with it.
 :::
 
-The slope asks how much charge the pass has, compared with the judge. A substance with $m = 1$ answers to a solvent just as strongly. A substance with $m = 0.3$ hardly cares. In this chapter $m$ is a slope, and it has nothing to do with a mass.
+The slope asks how much charge the pass has, compared with the judge. A substance with $m = 1$ answers to a solvent as strongly as the judge. A substance with $m = 0.3$ hardly cares. In this chapter $m$ is a slope, and it has nothing to do with a mass.
 
 ::: example ex:ipr-m (Two bromides)
 *tert*-Butyl bromide, also a liquid that catches fire easily [@pubchemtertbutylbromide2026], has the constants $0.45\times 10^{-5}$ in ethanol and $37.0\times 10^{-5}$ per second in 80 % ethanol, at 25 °C [@cooper1948]. Find $m$.
