@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:lactide
-1. The bond a, between the C=O carbon and the oxygen of the ring. The chain is R–O–CO–CH(CH₃)–O–CO–CH(CH₃)–OH. It has an OH group at its end again.
+1. The bond a, between the C=O carbon and the oxygen of the ring. The chain is $\ce{R-O-CO-CH(CH3)-O-CO-CH(CH3)-OH}$. It has an OH group at its end again.
 2. It has two flat ester groups on opposite sides. In a chair no bond of the ring has its neighbours in one plane. In a boat two opposite bonds have.
 3. $50 \times 0.80 \times 2 = 80$ units.
 4. It falls to one half. The same rings are shared by two times as many chains.
@@ -101,10 +101,10 @@ $\Delta H = \qty{-22}{kJ/mol}$, $\Delta S = -55$ J/(mol K), and a ceiling of abo
 The logarithms are −1.83, −1.31, −0.87, −0.48 and −0.12, and the values of $1000/T$ are 3.193, 3.002, 2.832, 2.680 and 2.544. From the first to the last point the slope is $-1.71/0.649 = -2.64$, in thousands of kelvin. Times 8.314 this is −22 kJ/mol. With the last point $-0.12 = -22000/(8.314 \times 393.15) - \Delta S/R$, so $\Delta S = -55$ J/(mol K). Then $22000/55 = \qty{400}{K}$ (@fig:rop-answer-line).
 
 For styrene the heat is three times as large and the loss of freedom two times. This ring stands between the two, but both of its numbers are small, as they are for a ring. The ceiling lies only seven degrees above the last point, so you may trust it.
-:::
 
 ::: figure fig:rop-answer-line {fig=m1-12-answer-line-of-a-ring width=1}
 For @exr:rop-line-of-a-ring. The line through the five invented points, and where it meets 1 mol/L.
+:::
 :::
 
 ::: answer exr:rop-ring-with-two
@@ -115,10 +115,10 @@ ${=}\ce{CH-CH2-CH2-CH}{=}$, four carbon atoms, two times in each ring. Butadiene
 Cut both double bonds. The ring falls into two equal pieces, each with two CH₂ groups in the middle. In the chain the smallest unit is ${-}\ce{CH2-CH=CH-CH2}{-}$ (@fig:rop-answer-new-ring).
 
 This is the chain from butadiene of Chapter 7, joined at its first and its fourth carbon atom. By that road two double bonds go in for each unit and one is left. By the road of the ring one goes in for each unit and one is left. So butadiene gives off much heat, and the ring only its strain.
-:::
 
 ::: figure fig:rop-answer-new-ring {fig=m1-12-answer-new-ring width=1}
 For @exr:rop-ring-with-two. The ring, the two pieces and the chain.
+:::
 :::
 
 ::: answer exr:rop-more-starter
@@ -149,16 +149,22 @@ About 1110 units in place of 2000. 125 mg of water would halve the length.
 The length is halved when there is as much water as starter, 6.94 mmol, or 125 mg. This is one part in 8000 of the lactide. Now you see why a plant dries its rings, although no water is formed and none is wanted.
 :::
 
+::: hint exr:rop-half-in-chains
+How much ring is left when half of it is in chains?
+:::
+
 ::: answer exr:rop-half-in-chains
 $T_{1/2} = \Delta H/(\Delta S + R\ln([\mathrm{M}]_0/2))$. It is lower than the ceiling. For δ-valerolactone at 1 mol/L it is 82 °C against 153 °C.
 :::
 
 ::: solution exr:rop-half-in-chains
-*Hint: how much ring is left when half of it is in chains?*
-
-Then $[\mathrm{M}]_\mathrm{eq} = [\mathrm{M}]_0/2$. Put this into @eq:rop-ring-left and solve for $T$:
+When half of the ring is in chains, $[\mathrm{M}]_\mathrm{eq} = [\mathrm{M}]_0/2$. Put this into @eq:rop-ring-left and solve for $T$:
 $$ T_{1/2} = \frac{\Delta H}{\Delta S + R\ln([\mathrm{M}]_0/2)}. $$
 The ceiling has the same formula without the 2. The 2 makes the denominator more negative by $R\ln 2 = 5.76$ J/(mol K), so $T_{1/2}$ is lower. When $\Delta S$ itself is small, 5.76 is a large part of it and the distance is long. For δ-valerolactone $12200/(28.6 + 5.76) = \qty{355}{K}$. For a double bond with 122 J/(mol K) at 1 mol/L the same 5.76 matters much less. So rings go over slowly from all chain to no chain, and one ceiling does not tell you the whole story.
+:::
+
+::: hint exr:rop-ring-for-100-degrees
+At the ceiling $\Delta H = T_\mathrm{c}\,\Delta S$. For the pure ring, the loss of freedom gets smaller by $R\ln 8$.
 :::
 
 ::: answer exr:rop-ring-for-100-degrees
@@ -166,11 +172,13 @@ The ceiling has the same formula without the 2. The 2 makes the denominator more
 :::
 
 ::: solution exr:rop-ring-for-100-degrees
-*Hint: at the ceiling $\Delta H = T_\mathrm{c}\,\Delta S$. For the pure ring, the loss of freedom gets smaller by $R\ln 8$.*
-
 $\Delta H = 373.15 \times (-40) = \qty{-14.9}{kJ/mol}$, a little more than for δ-valerolactone. At 298 K $\ln[\mathrm{M}]_\mathrm{eq} = -6.02 + 4.81 = -1.21$, so 0.30 mol/L are left. For the pure ring $40 - 8.314 \times \ln 8 = 22.7$ J/(mol K), and $14930/22.7 = \qty{657}{K}$.
 
 In your drawing the line rises from −1.21 at 25 °C through 0 at 100 °C to 2.08, which is $\ln 8$, at 384 °C. The plastic is made far below the line of the pure ring, where little ring is left. It is used as a solid, without a living end, so the line does not matter for it. It is undone in a thin solution above 100 °C, with a catalyst. If you get 100 °C for the pure ring, too, you forgot that a ceiling belongs to a concentration.
+:::
+
+::: hint exr:rop-how-many-rings
+Write the hands as pairs of letters, and ask which pairs are the same ring turned round.
 :::
 
 ::: answer exr:rop-how-many-rings
@@ -178,9 +186,11 @@ In your drawing the line rises from −1.21 at 25 °C through 0 at 100 °C to 2.
 :::
 
 ::: solution exr:rop-how-many-rings
-*Hint: write the hands as pairs of letters, and ask which pairs are the same ring turned round.*
-
 (a) The pairs are LL, DD, LD and DL. The last two are the same ring, for you can turn it by half a turn. So there are three. LL and DD are mirror images of each other. LD is its own mirror image, and this is *meso*. (b) Only one place has a hand, so there are two: the ring with L and the ring with D, mirror images of each other. (c) Now the two places are different, and LD and DL are not the same any more. There are four, in two pairs of mirror images, and none is its own mirror image. If you got 4 in (a), you counted one ring from both sides.
+:::
+
+::: hint exr:rop-one-solvent-only
+At 1 mol/L the ceiling is $\Delta H/\Delta S$ in each solvent.
 :::
 
 ::: answer exr:rop-one-solvent-only
@@ -188,8 +198,6 @@ In your drawing the line rises from −1.21 at 25 °C through 0 at 100 °C to 2.
 :::
 
 ::: solution exr:rop-one-solvent-only
-*Hint: at 1 mol/L the ceiling is $\Delta H/\Delta S$ in each solvent.*
-
 $20000/75 = \qty{267}{K}$ and $30000/75 = \qty{400}{K}$. At 25 °C the solvent A is above the ceiling and B is below. The report is true for A only, and it should name the solvent.
 
 The plan: make the chain in B at 25 °C, take B away, add A and a living end, and get the ring back at the same temperature. Between the steps the solvent must be changed. To take B away from the chain and A away from the ring costs work, for both are held by the solvent. This is the bill, and you cannot escape it. If you could go round for nothing, you would have a machine that gives work for ever.

@@ -31,7 +31,7 @@ After this chapter you can:
 3. A growth has $\Delta H = \qty{-12}{kJ/mol}$ and $\Delta S = \qty{-30}{}\ \text{J/(mol K)}$ at 1 mol/L. At which temperature does it stop?
 4. In a flask all chains start at the same time and none of them dies. There are 200 monomers for each chain. How long is a chain when all monomers are used?
 
-The answers are these. In question 1 it is the energy by which the ring stands above an open chain of the same groups (@def:trn-ring-strain in O1, Chapter 5). In question 2 the new alcohol comes in, and the old alcohol of the ester goes out (@def:acy-acyl-substitution in O2, Chapter 5). In question 3 the ceiling is $\Delta H/\Delta S = 12000/30 = \qty{400}{K}$, or 127 °C (@def:cei-ceiling-temperature). In question 4 it has 200 units. This is the living growth of Chapter 10. If question 3 was hard, read @sec:the-ceiling again before Section 4 of this chapter.
+The answers are these. In question 1 it is the energy by which the ring stands above an open chain of the same groups (@def:trn-ring-strain). In question 2 the new alcohol comes in, and the old alcohol of the ester goes out (@def:acy-acyl-substitution). In question 3 the ceiling is $\Delta H/\Delta S = 12000/30 = \qty{400}{K}$, or 127 °C (@def:cei-ceiling-temperature). In question 4 it has 200 units. This is the living growth of Chapter 10. If question 3 was hard, read @sec:the-ceiling again before Section 4 of this chapter.
 
 ## Predict
 

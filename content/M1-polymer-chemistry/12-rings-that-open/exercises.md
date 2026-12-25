@@ -23,7 +23,7 @@ Find the unit of the chain from cyclopentene with @law:rop-cut-and-swap. Write i
 :::
 
 ::: exercise exr:rop-water-of-the-step-route {level=1 kind=computation}
-How much water leaves when a tonne of polylactide is made from lactic acid by the step route? How much leaves in the ring route, if you count from the lactic acid as well? What has the ring route really won?
+How much water leaves when a tonne of polylactide is made from lactic acid by the step route? How much leaves in the ring route, if you count from the lactic acid as well? What has the ring route won?
 :::
 
 ::: exercise exr:rop-rope {level=1 kind=estimation}
@@ -84,7 +84,7 @@ You design a plastic that goes back to its ring in a solution of 1 mol/L at 100 
 @fig:rop-problem-rings shows the ring from two acids as a drawing with four places. Lactic acid has a CH₃ group and two hands. Glycolic acid has an H atom in place of the CH₃ group and no hand. An acid X has a larger group and two hands. How many different rings can you make from (a) two lactic acids, (b) one lactic and one glycolic acid, (c) one lactic acid and one acid X? How many of the rings in (a) are the mirror image of themselves?
 :::
 
-::: figure fig:rop-problem-rings {fig=m1-12-problem-how-many-rings width=0.6}
+::: figure fig:rop-problem-rings {fig=m1-12-problem-how-many-rings width=0.62}
 For @exr:rop-how-many-rings. The ring from two acids. The groups R and R′ can lie above or below the ring.
 :::
 

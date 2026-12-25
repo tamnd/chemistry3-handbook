@@ -26,7 +26,7 @@ Before you begin, write down a guess. Which of the rings has the highest ceiling
 
 **Your work.**
 
-1. **Look at the heat alone.** Plot the ceiling of the four lactones with a ring of six against $-\Delta H$ in @fig:rop-lab. Is there a rule?
+1. **Look at the heat only.** Plot the ceiling of the four lactones with a ring of six against $-\Delta H$ in @fig:rop-lab. Is there a rule?
 2. **Compute.** Find $T_\mathrm{c} = \Delta H/\Delta S$ for the three rings that have both numbers. Do you get the ceilings of the table?
 3. **The missing entropy.** Which $\Delta S$ must β-methyl-δ-valerolactone have?
 4. **The missing ceiling.** Where is the ceiling of γ-butyrolactone at 1 mol/L?
@@ -43,7 +43,7 @@ The paper for your points. The heat stands below and the ceiling at the left.
 
 Do your own work first. These are our numbers.
 
-- **The heat alone.** There is no rule. The ring with the least heat has the highest ceiling. The ring with the most heat has one of the lowest.
+- **Only the heat.** There is no rule. The ring with the least heat has the highest ceiling. The ring with the most heat has one of the lowest.
 - **Compute.** 427, 334 and 320 K, or 153, 61 and 47 °C. The table has 155, 62 and 46 °C. The small differences come from rounded numbers.
 - **The missing entropy.** $13800/307.15 = 44.9$ J/(mol K), with a minus sign. This is a little more than for its sister with the CH₃ group beside the oxygen atom.
 - **The missing ceiling.** $5400/39.6 = \qty{136}{K}$, or −137 °C. Nothing would move at this temperature. So nobody grows this ring from a solution of 1 mol/L. One takes it nearly pure.
@@ -53,7 +53,7 @@ Do your own work first. These are our numbers.
 Why should a tail cost freedom? In the free ring the tail can swing in all directions. In the chain it stands beside other units and is in their way, and they are in its way. The authors of the review say it in this manner: the higher order in the chain finally outweighs the strain.
 
 ::: pitfall pit:rop-two-numbers (Two rings of eight)
-The same thing happens with the cyclooctenes of @sec:double-bonds-change-partners. With a fused ring of four atoms the strain is 20.5 kJ/mol and the ceiling is 335 °C. With one of five atoms it is 22.2 kJ/mol and 614 °C. If strain were the whole heat, and the entropy were equal, then 8 percent more strain would give 8 percent more ceiling in kelvin. It is 46 percent. So never compute a ceiling from a strain alone.
+The same thing happens with the cyclooctenes of @sec:double-bonds-change-partners. With a fused ring of four atoms the strain is 20.5 kJ/mol and the ceiling is 335 °C. With one of five atoms it is 22.2 kJ/mol and 614 °C. If strain were the whole heat, and the entropy were equal, then 8 percent more strain would give 8 percent more ceiling in kelvin. It is 46 percent. So never compute a ceiling from nothing but a strain.
 :::
 
 **What the data rule out.** That the strain orders the ceilings, even within one family of rings.

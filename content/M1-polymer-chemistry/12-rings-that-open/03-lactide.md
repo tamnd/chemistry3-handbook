@@ -6,7 +6,7 @@ Now to the cup. Lactic acid has an acid group and an OH group on neighbouring ca
 
 ## A ring from two acids {#sec:rop-ring-from-acids}
 
-One lactic acid alone cannot close, for a ring of three atoms would be much too tight. Two of them can. The OH of the first joins the acid of the second, and the OH of the second joins the acid of the first. Two molecules of water leave, and a ring of six atoms is there: four carbon atoms and two oxygen atoms. This is *lactide*.
+One lactic acid by itself cannot close, for a ring of three atoms would be much too tight. Two of them can. The OH of the first joins the acid of the second, and the OH of the second joins the acid of the first. Two molecules of water leave, and a ring of six atoms is there: four carbon atoms and two oxygen atoms. This is *lactide*.
 
 ::: figure fig:rop-two-acids {fig=m1-12-two-acids-one-ring width=1}
 Two molecules of lactic acid form one ring of lactide, and two molecules of water leave. The oxygen atoms of the ring are coloured by the acid that brought them.
@@ -22,13 +22,13 @@ So the ring of lactide is held in the shape that cyclohexane avoids. In the chai
 
 ## Three molecules with one name {#sec:rop-three-lactides}
 
-The carbon atom with the CH₃ group has four different neighbours, so lactic acid has two hands (@def:mir-chirality in O1). A ring has two such carbon atoms. This gives L,L, D,D and the mixed ring, which has the name *meso*. You have seen in Chapter 11 what hands do to a chain.
+The carbon atom with the CH₃ group has four different neighbours, so lactic acid has two hands (@def:mir-chirality). A ring has two such carbon atoms. This gives L,L, D,D and the mixed ring, which has the name *meso*. You have seen in Chapter 11 what hands do to a chain.
 
 ::: figure fig:rop-hands {fig=m1-12-hands-of-lactide width=1}
 The three lactides, and the row of hands that each of them brings into a chain.
 :::
 
-A chain from L,L-lactide alone has one hand everywhere, and its pieces fit into crystals. Such a sample melts between 130 and 180 °C, and it melts lower the more wrong hands are in it. A chain from an equal mixture of L and D stays a glass and forms no crystals [@wikipediapolylacticacid2026]. The maker of a cup chooses the mixture for the use.
+A chain from only L,L-lactide has one hand everywhere, and its pieces fit into crystals. Such a sample melts between 130 and 180 °C, and it melts lower the more wrong hands are in it. A chain from an equal mixture of L and D stays a glass and forms no crystals [@wikipediapolylacticacid2026]. The maker of a cup chooses the mixture for the use.
 
 ## The ring opens {#sec:rop-the-ring-opens}
 
@@ -78,7 +78,7 @@ With 95 rings it is 190 units, and 13,692 g/mol.
 Now you can explain the detour. A ring is more work than an acid. But with the ring nobody has to fight for the last trace of water, and the length is set at the start, on a balance.
 
 ::: check chk:lactide
-1. @fig:rop-check-end shows the starter R–OH and one ring of lactide. Which of the bonds a, b and c goes? Draw the chain after the step. Which end has it?
+1. @fig:rop-check-end shows the starter $\ce{R-OH}$ and one ring of lactide. Which of the bonds a, b and c goes? Draw the chain after the step. Which end has it?
 2. Why is the ring of lactide no chair?
 3. A flask has 50 rings of lactide for each starter, and 80 percent of the rings are used. How many units has a chain?
 4. Somebody takes two times as much starter with the same lactide. What happens to the length?

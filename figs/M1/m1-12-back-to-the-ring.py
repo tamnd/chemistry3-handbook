@@ -19,9 +19,9 @@ def f(c):
         dot(c, p(t, s))
     for t, s in MESO:
         dot(c, p(t, s), "open", TWO)
-    words(c, *p(1, 86), "96", ONE)
+    words(c, *p(1.06, 85), "96", ONE, "right")
     words(c, *p(2, 88), "98", ONE)
-    words(c, *p(2.25, 98), "polylactide that is a ring again", ONE, "right")
+    words(c, *p(2.2, 88), "polylactide that is a ring again", ONE, "right")
     words(c, *p(1, 10.5), "0.7", TWO)
     words(c, *p(5, 13.5), "3.6", TWO)
     words(c, *p(3, 13.5), "rings that are now " + r"\textit{meso}", TWO)

@@ -43,7 +43,7 @@ What would you say? In the rings with only CH₂ groups the ring of five has 27 
 It is the other way round. The ring of six gives off 12.2 kJ/mol when it opens, and at 1 mol/L it grows up to a ceiling of about 155 °C [@olsen2016thermodynamic]. The ring of five gives off 5.4 kJ/mol [@monomerdesign2025], and for a long time it was called a ring that cannot be polymerized. In the cold and at a high concentration it does open [@plummer2023depolymerization].
 
 ::: figure fig:rop-strain-is-not-all {fig=m1-12-strain-is-not-all width=1}
-Six rings and what they do. The third column has the strain, or the heat that the opening gives off. The number of atoms alone foretells nothing.
+Six rings and what they do. The third column has the strain, or the heat that the opening gives off. The number of atoms by itself foretells nothing.
 :::
 
 What has happened? An ester group is flat. The carbon atom of the C=O group, its two oxygen atoms and its neighbours like to lie in one plane. In a ring of five this costs little, for that ring is nearly flat anyway. In our computed model the ester bond is turned by only 2° out of the plane. In a ring of six the same demand spoils the comfortable chair, and the ester bond is still turned by 24°. So the famous "ring of six has no strain" is a sentence about cyclohexane and not about the number six.

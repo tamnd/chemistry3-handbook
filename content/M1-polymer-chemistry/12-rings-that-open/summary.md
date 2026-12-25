@@ -9,7 +9,7 @@ Three rings that open. The bond that goes is different, and the balance behind i
 :::
 
 - *Two roads.* Nylon 6 and nylon 6,6 have the same formula for the same mass (@ex:rop-two-nylons). One comes from a ring and gives off nothing (@def:rop-ring-opening).
-- *The strain.* The rings of 3, 4, 5, 6 and 8 carbon atoms with one double bond have 228, 128, 28.5, 10.5 and 31.0 kJ/mol. Strain is the fuel, and it does not decide alone (@law:rop-strain).
+- *The strain.* The rings of 3, 4, 5, 6 and 8 carbon atoms with one double bond have 228, 128, 28.5, 10.5 and 31.0 kJ/mol. Strain is the fuel, and it does not decide by itself (@law:rop-strain).
 - *The number six.* Cyclohexane has nearly no strain. Lactide and δ-valerolactone are rings of six, too, and they open, for flat ester groups do not fit into a chair.
 - *The step.* The end of a chain attacks the C=O group of the ring, a bond of the ring breaks, and the chain has an end of the same kind again.
 - *The length.* Rings divided by starters, and for lactide two times that number of units (@eq:rop-length).

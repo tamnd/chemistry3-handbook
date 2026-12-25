@@ -17,7 +17,7 @@ The repeat units of nylon 6 and nylon 6,6. Each arrow goes over one link, from i
 ::: example ex:rop-two-nylons (The same formula, twice)
 **Two units on the balance.** *Find the formula and the molar mass of the repeat unit of nylon 6 and of nylon 6,6. How much of the mass of the monomers leaves as water in each route?*
 
-*Solution.* Nylon 6 has five CH₂ groups, one C=O and one NH. This is C₆H₁₁NO, with 113.16 g/mol. Nylon 6,6 has the half of the diamine, NH–(CH₂)₆–NH, and the half of the diacid, CO–(CH₂)₄–CO. This is C₁₂H₂₂N₂O₂, with 226.32 g/mol. The second formula is exactly two times the first one.
+*Solution.* Nylon 6 has five CH₂ groups, one C=O and one NH. This is C₆H₁₁NO, with 113.16 g/mol. Nylon 6,6 has the half of the diamine, ${-}\ce{NH-(CH2)6-NH}{-}$, and the half of the diacid, ${-}\ce{CO-(CH2)4-CO}{-}$. This is C₁₂H₂₂N₂O₂, with 226.32 g/mol. The second formula is exactly two times the first one.
 
 The unit of nylon 6,6 has two links, so two molecules of water left, 36.03 g for each mole of units. The monomers had $226.32 + 36.03 = 262.35$ g. The water is
 $$ \frac{36.03}{262.35} = 0.137, $$
@@ -49,7 +49,7 @@ This has three consequences, and you can find them yourself. Think back to Chapt
 **Growth goes at the ends of a few chains.** A ring does not join another ring. It opens at the active end of a chain. So long chains and untouched rings lie side by side from the beginning. In the step route the monomer is gone early and the chains are short nearly to the end.
 
 ::: pitfall pit:rop-water-can-start (Nothing leaves, but something must begin)
-"No water leaves" does not mean "water does not matter". A ring needs something that opens the first bond, and a molecule of water can do it. Each molecule of water then starts one chain. A plant can use this on purpose. If it happens by accident, there are more chains than planned, and each of them is shorter. Problem @exr:rop-trace-of-water has the numbers.
+"No water leaves" does not mean "water does not matter". A ring needs something that opens the first bond, and a molecule of water can do it. Each molecule of water then starts one chain. A plant can use this on purpose. If it happens by accident, there are more chains than planned, and each of them is shorter. @exr:rop-trace-of-water has the numbers.
 :::
 
 ::: figure fig:rop-three-views {fig=m1-12-three-views-polylactide width=1}

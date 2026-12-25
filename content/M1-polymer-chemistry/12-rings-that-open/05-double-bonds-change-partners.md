@@ -6,7 +6,7 @@ In lactide and in caprolactam the ring opens beside a C=O group. The rings of @s
 
 ## A dance with four hands {#sec:rop-dance}
 
-Imagine two pairs who dance. In each pair the two hold each other with both hands. When the music changes, the pairs come together, let go, and each dancer goes on with a new partner. There are still two pairs. Nobody has got lost, and nobody dances alone.
+Imagine two pairs who dance. In each pair the two hold each other with both hands. When the music changes, the pairs come together, let go, and each dancer goes on with a new partner. There are still two pairs. Nobody has got lost, and nobody is without a partner.
 
 ::: figure fig:rop-pairs {fig=m1-12-pairs-change-partners width=1}
 Two double bonds change their partners. Each colour is one half of a molecule. Four halves before, four halves after.
@@ -18,13 +18,13 @@ This reaction is called *metathesis*, the Greek word for a change of places. The
 Metathesis with a ring. A metal M is bound to a carbon atom by a double bond. It meets the double bond of the ring, and for a moment four atoms form a square. The square opens the other way. Now the ring is open, and the metal sits at its new end. P is the rest of the chain.
 :::
 
-Follow the metal in @fig:rop-metathesis. At the start it has a double bond to the end of the chain. At the end it has a double bond to the end of the chain, too, and the chain has one ring more. This is again the picture of a growth at a living end. Yves Chauvin proposed this way through a square with the metal in 1970, when others still thought of quite different pictures [@nobelchemistry2005popular]. How the electrons of the metal do it is a subject of I3, Chapter 9.
+Follow the metal in @fig:rop-metathesis. At the start it has a double bond to the end of the chain. At the end it has a double bond to the end of the chain, too, and the chain has one ring more. This is again the picture of a growth at a living end. Yves Chauvin proposed this way through a square with the metal in 1970, when others still thought of other pictures [@nobelchemistry2005popular]. How the electrons of the metal do it is a subject of I3, Chapter 9.
 
 ::: figure fig:rop-story {fig=m1-12-chauvin-grubbs-schrock width=1}
 Thirty-five years from an idea to a prize: Chauvin explained the dance, and Schrock and Grubbs made metals that lead it well [@nobelchemistry2005popular].
 :::
 
-The idea alone was not enough. The first catalysts were mixtures, and they were sensitive to air and to many groups in a molecule. Richard Schrock made a well-defined one in 1990 with molybdenum. Robert Grubbs followed in 1992 with one of ruthenium that stays whole in air [@nobelchemistry2005popular]. The three shared the prize of 2005.
+The idea was not enough. The first catalysts were mixtures, and they were sensitive to air and to many groups in a molecule. Richard Schrock made a well-defined one in 1990 with molybdenum. Robert Grubbs followed in 1992 with one of ruthenium that stays whole in air [@nobelchemistry2005popular]. The three shared the prize of 2005.
 
 ## Cut and swap {#sec:rop-cut-and-swap}
 
