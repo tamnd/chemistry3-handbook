@@ -1,0 +1,62 @@
+# F7, chapter 14. The ten carbon atoms of bullvalene in one of the three steps. The still picture is figs/F7/f7-14-bullvalene-one-step.py.
+# The checks: two distances between atoms, computed in Python from the model of the cage. The way between the two shapes is drawn straight.
+uses: space
+inputs:
+  - key: bond
+    label: {en: "Which bond of the small ring opens", vi: "Liên kết nào của vòng nhỏ mở ra"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "How far, percent", vi: "Đi bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 5
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: open
+    label: {en: "Red bond that opens, Å", vi: "Liên kết đỏ mở ra, Å"}
+    digits: 2
+  - key: close
+    label: {en: "Green bond that closes, Å", vi: "Liên kết xanh lục đóng lại, Å"}
+    digits: 2
+say:
+  rest:
+    en: "Before the step. The orange atoms 8, 9 and 10 make the ring of three."
+    vi: "Trước bước này. Ba nguyên tử cam 8, 9 và 10 tạo thành vòng ba."
+  way:
+    en: "Each atom moves only a little. The way is drawn straight here, and the real one is not known from this picture."
+    vi: "Mỗi nguyên tử chỉ đi một chút. Ở đây quãng đường được vẽ thẳng, và hình này không cho biết đường đi thật."
+  end:
+    en: "The same cage again, with other atoms in the ring of three. The atom at the top has a new role too."
+    vi: "Lại đúng cái lồng ấy, với những nguyên tử khác trong vòng ba. Nguyên tử ở đỉnh cũng có vai trò mới."
+checks:
+  - in: {bond: 1, step: 0, turn: 5, tilt: 15}
+    out: {open: 1.529920478326, close: 2.471116887159, say: rest}
+  - in: {bond: 1, step: 40, turn: 5, tilt: 15}
+    out: {open: 1.906399041859, close: 2.094638323625, say: way}
+  - in: {bond: 1, step: 100, turn: 5, tilt: 15}
+    out: {open: 2.471116887159, close: 1.529920478326, say: end}
+  - in: {bond: 2, step: 0, turn: 5, tilt: 15}
+    out: {open: 1.529920478326, close: 2.471116887159, say: rest}
+  - in: {bond: 2, step: 50, turn: 5, tilt: 15}
+    out: {open: 2.000518682742, close: 2.000518682742, say: way}
+  - in: {bond: 2, step: 100, turn: 5, tilt: 15}
+    out: {open: 2.471116887159, close: 1.529920478326, say: end}
+  - in: {bond: 3, step: 75, turn: 5, tilt: 15}
+    out: {open: 2.23581778495, close: 1.765219580534, say: way}
+  - in: {bond: 3, step: 100, turn: 5, tilt: 15}
+    out: {open: 2.471116887159, close: 1.529920478326, say: end}
