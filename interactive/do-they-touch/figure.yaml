@@ -1,0 +1,43 @@
+# O3, chapter 3. Ethane in its measured shape (Herzberg 1966: C-C 1.536, C-H 1.091 angstroms, H-C-H 108.0 degrees; data/O3/turn-barriers),
+# with pale balls of the radius 1.20 angstroms on the hydrogen atoms. The still picture is figs/O3/o3-03-do-they-touch.py.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Turn of the right end, degrees", vi: "Góc xoay của đầu bên phải, độ"}
+    min: 0
+    max: 120
+    step: 5
+    start: 60
+  - key: turn
+    label: {en: "Turn the picture, degrees", vi: "Xoay hình, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt the picture, degrees", vi: "Nghiêng hình, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: near
+    label: {en: "Shortest distance between hydrogen atoms of different ends", vi: "Khoảng cách ngắn nhất giữa hai nguyên tử hydrogen ở hai đầu khác nhau"}
+    unit: "Å"
+    digits: 2
+say:
+  free:
+    en: "The distance is more than 2.40 Å. The balls of the two ends do not touch."
+    vi: "Khoảng cách lớn hơn 2,40 Å. Các quả cầu ở hai đầu không chạm nhau."
+  cut:
+    en: "The distance is less than 2.40 Å. Three pairs of balls overlap a little (dashed red lines)."
+    vi: "Khoảng cách nhỏ hơn 2,40 Å. Ba cặp quả cầu lấn vào nhau một chút (các đường đỏ nét đứt)."
+# By hand: a C-H bond makes 69.10 degrees with the line C-C, so an H stands 1.0192 from the line and 1.1573 from the middle, and two ends
+# that hide each other are 2.3146 apart. In the gap form the root of 2.3146^2 + 1.0192^2 is 2.529.
+checks:
+  - in: {angle: 0, turn: 0, tilt: 0}
+    out: {near: 2.3145, say: cut}
+  - in: {angle: 60, turn: 0, tilt: 0}
+    out: {near: 2.5290, say: free}
+  - in: {angle: 120, turn: 0, tilt: 0}
+    out: {near: 2.3145, say: cut}

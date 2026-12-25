@@ -12,7 +12,7 @@ How large is a hydrogen atom? The usual radius is 1.20 Å, and you have used it 
 
 The distances in ethane are measured. The C−C bond has 1.536 Å and the C−H bonds have 1.091 Å [@nistgeometry2022]. The rest is geometry.
 
-::: figure fig:eth-touch {fig=o3-03-do-they-touch width=1}
+::: figure fig:eth-touch {fig=o3-03-do-they-touch width=1 interactive=do-they-touch}
 Ethane with balls of the radius 1.20 Å on its hydrogen atoms, in the gap form and on top. The number is the shortest distance between two hydrogen atoms of different ends. In the moving figure you turn one end.
 :::
 

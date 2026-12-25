@@ -36,7 +36,7 @@ And here the counting rule of @ex:eth-three-pairs turns up again, with a joke in
 
 Do not think that the push is an idea for beginners. Turn butane about its middle bond, a gas that catches fire extremely easily [@pubchem2026]. In both valleys, anti and gauche, all bonds stand in gaps. The count of hidden pairs is zero in both. And yet gauche lies higher (@sec:trn-butane). The two methyl groups are too close there, by half an ångström (@sec:trn-steric).
 
-::: figure fig:eth-butane {fig=o3-03-butane-forms-turn width=1}
+::: figure fig:eth-butane {fig=o3-03-butane-forms-turn width=1 interactive=butane-forms-turn}
 Butane from the end of its middle bond: anti, with the methyl groups at 180°, and gauche, with 62°. The curve below is the one that chemists fitted to measurements on the gas [@cccbdbrotation2022]. In the moving figure you turn the back end.
 :::
 

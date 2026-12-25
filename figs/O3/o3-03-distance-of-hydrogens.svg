@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-03-distance-of-hydrogens from figs/O3/o3-03-distance-of-hydrogens.py, function distance_of_hydrogens; fig:eth-distance -->
-<metadata id="m3-figure">{"name": "o3-03-distance-of-hydrogens", "source": "figs/O3/o3-03-distance-of-hydrogens.py", "function": "distance_of_hydrogens", "labels": ["fig:eth-distance"], "sha256": "60147c158efec3523c1f063d2243fe3a329f09168c7c6987ce7c4ed9d7082a8c", "kind": "graph", "alt": "The shortest distance between hydrogen atoms of the two ends against the angle from 0 to 120 degrees. It rises from 2.32 angstroms on top to 2.53 at 60 degrees and falls again. A dashed line stands at 2.40, which the curve crosses at 36 degrees, and one at 2.18, far below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-distance-of-hydrogens", "source": "figs/O3/o3-03-distance-of-hydrogens.py", "function": "distance_of_hydrogens", "labels": ["fig:eth-distance"], "sha256": "96f8ec7beba58e369fca63c54e77a404efe55c34df1d440436ab1638c075f3fa", "kind": "graph", "alt": "The shortest distance between hydrogen atoms of the two ends against the angle from 0 to 120 degrees. It rises from 2.32 angstroms on top to 2.53 at 60 degrees and falls again. A dashed line stands at 2.40, which the curve crosses at 36 degrees, and one at 2.18, far below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

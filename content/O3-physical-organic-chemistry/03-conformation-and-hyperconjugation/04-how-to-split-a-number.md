@@ -67,7 +67,7 @@ $$ p' = p + (d_1 - d_0), \qquad l' = l - (d_1 - d_0). $$
 *Check.* $-8 + 20.5 = 12.5$ and $9 + 3.5 = 12.5$. A friend of rule A will write: "The hill is a lost loan. The push even speaks for the top." A friend of rule B will write: "Nearly three quarters of the hill are push." Both have computed correctly, and both have the measured hill on their side.
 :::
 
-::: figure fig:eth-chooser {fig=o3-03-middle-step-chooser width=1}
+::: figure fig:eth-chooser {fig=o3-03-middle-step-chooser width=1 interactive=middle-step-chooser}
 The model of @ex:eth-two-splits. The two thick levels are real. The dashed ones are the ethane that does not lend, by two rules. In the moving figure you push the dashed levels and see the two parts change, while their sum stays.
 :::
 

@@ -1,0 +1,42 @@
+# O3, chapter 3. The overlap of one full C-H bond with one empty partner at the other end of ethane, against the angle between them. The
+# numbers are data/O3/turn-barriers/computed/overlap.csv (overlap.py: model orbitals of Slater, the shape of Herzberg 1966); the first check
+# keeps them equal. The still picture is figs/O3/o3-03-lending-by-angle.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between the two bonds, degrees", vi: "Góc giữa hai liên kết, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 60
+readout:
+  - key: overlap
+    label: {en: "Overlap", vi: "Độ xen phủ"}
+    unit: ""
+    digits: 3
+  - key: square
+    label: {en: "Its square, with 100 at 180°", vi: "Bình phương của nó, lấy giá trị ở 180° là 100"}
+    unit: ""
+    digits: 0
+say:
+  anti:
+    en: "Anti: the overlap has its largest size. Here a bond can lend best."
+    vi: "Vị trí anti: độ xen phủ có độ lớn lớn nhất. Ở đây một liên kết cho mượn electron tốt nhất."
+  zero:
+    en: "Near zero: a plus part and a minus part cancel, though the two bonds are close."
+    vi: "Gần bằng không: phần dương và phần âm triệt tiêu nhau, dù hai liên kết ở gần nhau."
+  small:
+    en: "The overlap is there, but it is small."
+    vi: "Có xen phủ, nhưng nhỏ."
+  large:
+    en: "The overlap grows on the way to 180°."
+    vi: "Độ xen phủ lớn dần khi tiến về 180°."
+# By hand from the table: (0.02602 / 0.08078)^2 = 0.104 at 0 degrees.
+checks:
+  - in: {angle: 0}
+    out: {overlap: 0.02602, square: 10.362616518717898, say: small}
+  - in: {angle: 65}
+    out: {overlap: 0.00156, square: 0.03724809266914037, say: zero}
+  - in: {angle: 120}
+    out: {overlap: -0.04963, square: 37.700177312614706, say: large}
+  - in: {angle: 180}
+    out: {overlap: -0.08083, square: 100, say: anti}

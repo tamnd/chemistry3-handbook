@@ -28,4 +28,4 @@ def misconception_hard_balls(c):
     words(c, 10.0, 5.35, "on top, to scale: radius 1.20 Å")
     words(c, 3.4, 0.6, "what people imagine", "mutedtext")
     words(c, 10.0, 1.2, "the balls would touch at 2.40 Å:", "mutedtext")
-    words(c, 10.0, 0.6, "a thin lens, 0.08 Å wide", "mutedtext")
+    words(c, 10.0, 0.6, "a thin lens, 0.09 Å wide", "mutedtext")

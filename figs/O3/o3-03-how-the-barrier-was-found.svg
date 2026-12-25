@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-how-the-barrier-was-found from figs/O3/o3-03-how-the-barrier-was-found.py, function how_the_barrier_was_found; fig:eth-found -->
-<metadata id="m3-figure">{"name": "o3-03-how-the-barrier-was-found", "source": "figs/O3/o3-03-how-the-barrier-was-found.py", "function": "how_the_barrier_was_found", "labels": ["fig:eth-found"], "sha256": "c4d777cbef8d51c22b60ec99e712fef5d55ec6c7dbbdb9c43125fd7a060e680b", "kind": "graph", "alt": "Five open points: the computed entropy of ethane at 184.1 kelvin for hills of 0, 4, 8, 12 and 16 kilojoules per mole. It falls from 213.7 to 206.0 joules per kelvin and mole. A band at 207.4 plus or minus 0.6 is the measured value. Only the point at 12 lies in the band."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-how-the-barrier-was-found", "source": "figs/O3/o3-03-how-the-barrier-was-found.py", "function": "how_the_barrier_was_found", "labels": ["fig:eth-found"], "sha256": "ffa5679c32b468146a072bc052e888f52db546843754a7bcf4d5192b572add1c", "kind": "graph", "alt": "Five open points: the computed entropy of ethane at 184.1 kelvin for hills of 0, 4, 8, 12 and 16 kilojoules per mole. It falls from 213.7 to 206.0 joules per kelvin and mole. A band at 207.4 plus or minus 0.6 is the measured value. Only the point at 12 lies in the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

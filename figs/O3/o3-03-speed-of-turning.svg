@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.38pt" height="183.67pt" viewBox="0 0 368.38 183.67">
 <!-- figure o3-03-speed-of-turning from figs/O3/o3-03-speed-of-turning.py, function speed_of_turning; fig:eth-speed -->
-<metadata id="m3-figure">{"name": "o3-03-speed-of-turning", "source": "figs/O3/o3-03-speed-of-turning.py", "function": "speed_of_turning", "labels": ["fig:eth-speed"], "sha256": "8caa0805aa33d9fcf4e21dc815c3065495acea4787cd85e516b3c48758620e24", "kind": "graph", "alt": "The logarithm of the number of passages in one second against the temperature from 50 to 400 kelvin. The curve climbs steeply at first: 0.1 at 50 kelvin, 620 thousand at 100 kelvin, 2.3 thousand million at 200 kelvin and forty thousand million at 298 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-speed-of-turning", "source": "figs/O3/o3-03-speed-of-turning.py", "function": "speed_of_turning", "labels": ["fig:eth-speed"], "sha256": "5a0a6ccf9769feb801ffd3856d27a63b04ea882392a926115d9dbd1d580591a1", "kind": "graph", "alt": "The logarithm of the number of passages in one second against the temperature from 50 to 400 kelvin. The curve climbs steeply at first: 0.1 at 50 kelvin, 620 thousand at 100 kelvin, 2.3 thousand million at 200 kelvin and forty thousand million at 298 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

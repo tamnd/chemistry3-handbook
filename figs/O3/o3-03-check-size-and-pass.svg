@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-check-size-and-pass from figs/O3/o3-03-check-size-and-pass.py, function check_size_and_pass; fig:eth-check-size -->
-<metadata id="m3-figure">{"name": "o3-03-check-size-and-pass", "source": "figs/O3/o3-03-check-size-and-pass.py", "function": "check_size_and_pass", "labels": ["fig:eth-check-size"], "sha256": "b67c692b26aa2baa9c4eebe250b1d045f11573b80ec9fb446f3790cdd02157a5", "kind": "graph", "alt": "Five points. Across, the overlap on top in angstroms, upwards, the price for one hidden pair in kilojoules per mole. A at 0.09 and 4.1, B at 0.26 and 4.5, C at 0.29 and 4.5, D at 0.34 and 7.7, E at 0.50 and 5.5."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-check-size-and-pass", "source": "figs/O3/o3-03-check-size-and-pass.py", "function": "check_size_and_pass", "labels": ["fig:eth-check-size"], "sha256": "566d5026f3f78226d0bb85c91003525f6e0e62c2ead4ea4ec2be0cbf27414a11", "kind": "graph", "alt": "Five points. Across, the overlap on top in angstroms, upwards, the price for one hidden pair in kilojoules per mole. A at 0.09 and 4.1, B at 0.26 and 4.5, C at 0.29 and 4.5, D at 0.34 and 7.7, E at 0.50 and 5.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

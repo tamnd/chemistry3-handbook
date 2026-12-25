@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-03-check-share-on-top from figs/O3/o3-03-check-share-on-top.py, function check_share_on_top; fig:eth-check-share -->
-<metadata id="m3-figure">{"name": "o3-03-check-share-on-top", "source": "figs/O3/o3-03-check-share-on-top.py", "function": "check_share_on_top", "labels": ["fig:eth-check-share"], "sha256": "d4d1b5da5cf7f03f5108552e3ab599f05d052d98e97b4a54d57e7ea64ed99591", "kind": "graph", "alt": "Three strips A, B and C with two hundred dots each over the angle from 0 to 360 degrees. In A the dots gather loosely at 60, 180 and 300 degrees. In B they stand in three narrow groups. In C they are spread evenly."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-check-share-on-top", "source": "figs/O3/o3-03-check-share-on-top.py", "function": "check_share_on_top", "labels": ["fig:eth-check-share"], "sha256": "549486c8697e2d5367742ca0ab4bf70309ce427cf4c066370c26553dedc0b520", "kind": "graph", "alt": "Three strips A, B and C with two hundred dots each over the angle from 0 to 360 degrees. In A the dots gather loosely at 60, 180 and 300 degrees. In B they stand in three narrow groups. In C they are spread evenly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

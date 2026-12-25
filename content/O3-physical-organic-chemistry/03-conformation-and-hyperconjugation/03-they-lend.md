@@ -38,7 +38,7 @@ The same two orbitals in both forms, drawn with the same size. Left, the gap for
 
 How large is the difference? We can compute it with simple model orbitals. Take a full bond at one end, the empty partner of a bond at the other end, turn, and add up the overlap.
 
-::: figure fig:eth-by-angle {fig=o3-03-lending-by-angle width=1}
+::: figure fig:eth-by-angle {fig=o3-03-lending-by-angle width=1 interactive=lending-by-angle}
 The overlap of one full C−H bond with one empty σ* at the other end, against the angle between them. It is computed by a program of this book from model orbitals and the measured shape. In the moving figure you turn the back end.
 :::
 
