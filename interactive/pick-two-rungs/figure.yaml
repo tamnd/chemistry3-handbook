@@ -1,0 +1,51 @@
+# B2, chapter 4, section 1. The ladder of potentials at pH 7. The reader chooses who gives electrons and who takes them, and reads the distance in
+# volts and in kJ/mol for two electrons. The potentials are Table D of figs/B2/_b2_numbers.py. The still picture is figs/B2/b2-04-ladder.py.
+inputs:
+  - key: giver
+    label: {en: "Who gives, counted from the top", vi: "Chất cho, đếm từ trên"}
+    min: 1
+    max: 11
+    step: 1
+    start: 3
+  - key: taker
+    label: {en: "Who takes, counted from the top", vi: "Chất nhận, đếm từ trên"}
+    min: 1
+    max: 11
+    step: 1
+    start: 11
+readout:
+  - key: volt
+    label: {en: "Fall, taker minus giver", vi: "Độ rơi, chất nhận trừ chất cho"}
+    unit: "V"
+    digits: 2
+  - key: gibbs
+    label: {en: "Standard Gibbs energy for two electrons", vi: "Năng lượng Gibbs chuẩn cho hai electron"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  start:
+    en: "From NADH down to oxygen: the big fall of this volume. Choose other rungs and watch the distance."
+    vi: "Từ NADH xuống đến oxygen: cú rơi lớn của tập sách này. Hãy chọn các bậc khác và xem khoảng cách."
+  down:
+    en: "Downhill. With all substances in their standard states the electrons go this way by themselves."
+    vi: "Xuống dốc. Khi mọi chất ở trạng thái chuẩn, electron tự đi theo chiều này."
+  level:
+    en: "Almost level. Here the amounts in the cell decide who gives and who takes."
+    vi: "Gần như ngang nhau. Ở đây lượng chất trong tế bào quyết định chất nào cho và chất nào nhận."
+  up:
+    en: "Uphill. In the standard states the electrons go the other way."
+    vi: "Lên dốc. Ở trạng thái chuẩn, electron đi theo chiều ngược lại."
+  same:
+    en: "One and the same rung. Nothing falls."
+    vi: "Cùng một bậc. Không có gì rơi."
+# By hand: 0.82 + 0.32 = 1.14 V, and 2 × 96.48533212 × 1.14 = 219.98655723. Lactate to NAD+: -0.32 + 0.19 = -0.13 V.
+# Succinate to ubiquinone: 0.07 - 0.03 = 0.04 V.
+checks:
+  - in: {giver: 3, taker: 11}
+    out: {volt: 1.14, gibbs: -219.98655723, say: start}
+  - in: {giver: 5, taker: 3}
+    out: {volt: -0.13, gibbs: 25.08618635, say: up}
+  - in: {giver: 7, taker: 8}
+    out: {volt: 0.04, gibbs: -7.71882657, say: level}
+  - in: {giver: 9, taker: 9}
+    out: {volt: 0, gibbs: 0, say: same}

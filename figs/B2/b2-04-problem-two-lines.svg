@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-problem-two-lines from figs/B2/b2-04-problem-two-lines.py, function draw; fig:nad-two-lines -->
-<metadata id="m3-figure">{"name": "b2-04-problem-two-lines", "source": "figs/B2/b2-04-problem-two-lines.py", "function": "draw", "labels": ["fig:nad-two-lines"], "sha256": "e511c4768ccc6d713563c76c34db236e53498d37903e2b514fb5c4833dda190e", "kind": "graph", "alt": "Two lines over eight minutes. The line of box A starts at 0.62 and falls evenly to 0.31 in two minutes, then more and more slowly towards zero. The line of box B starts at 0.05, rises, and is flat at 0.36 from about six minutes on."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-problem-two-lines", "source": "figs/B2/b2-04-problem-two-lines.py", "function": "draw", "labels": ["fig:nad-two-lines"], "sha256": "a76fd9135124a79148973f484d7617938ab90a53cfcf819c61bf4eaefc80e5c7", "kind": "graph", "alt": "Two lines over eight minutes. The line of box A starts at 0.62 and falls evenly to 0.31 in two minutes, then more and more slowly towards zero. The line of box B starts at 0.05, rises, and is flat at 0.36 from about six minutes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

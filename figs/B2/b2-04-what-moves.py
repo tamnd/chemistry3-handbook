@@ -3,7 +3,7 @@
 from _b2_04 import ELECTRON, molecules, np, page, rest, say, state
 from chb.figlib import FULL, figure
 
-H = 3.5
+H = 3.6
 
 
 @figure("b2-04-what-moves", size=(FULL, H), kind="mechanism",
@@ -13,7 +13,7 @@ H = 3.5
 def draw(c):
     page(c, FULL, H)
     m = molecules.mechanism("mechanisms/nad-model-and-lactate.yaml")
-    for k, y, (a, b) in ((1, 6.55, (14, 11)), (2, 2.2, (4, 11))):
+    for k, y, (a, b) in ((1, 6.0, (14, 11)), (2, 2.2, (4, 11))):
         d, at = state(c, m, k, 1.6, y, bond=0.8)
         p, q = np.asarray(at(a)), np.asarray(at(b))
         c.segment(tuple(p), tuple(p + 0.75 * (q - p)), color=ELECTRON, width=2.8)

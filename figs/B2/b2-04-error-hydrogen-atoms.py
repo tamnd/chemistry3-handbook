@@ -35,4 +35,4 @@ def draw(c):
     c.path([(9.9 + 0.1 * k, 1.75 + 0.08 * math.sin(k * 0.9)) for k in range(31)], color="#0E7490", width=1.5)
     say(c, 11.4, 1.35, "water", color="#0E7490")
     hook(c, 7.6, 5.4, 0.3)
-    say(c, 8.6, 0.8, "one H with both")
+    say(c, 10.1, 0.8, "one hydrogen with both electrons")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-04-follow-the-line from figs/B2/b2-04-follow-the-line.py, function draw; fig:nad-follow -->
-<metadata id="m3-figure">{"name": "b2-04-follow-the-line", "source": "figs/B2/b2-04-follow-the-line.py", "function": "draw", "labels": ["fig:nad-follow"], "sha256": "35dd5832091be5ecf7cea9dcabd57ff422dae05373565ff1f910d2f35cb21f43", "kind": "graph", "alt": "Two graphs over the same ten minutes. Left, the absorbance at 340 nanometres is flat at 0.62, then falls after the enzyme is added at one minute, quickly at first, and ends near zero. Right, the amount that has reacted starts at zero and rises to 0.10 millimoles per litre. Half of the way is marked in both, at 0.31 and at 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-follow-the-line", "source": "figs/B2/b2-04-follow-the-line.py", "function": "draw", "labels": ["fig:nad-follow"], "sha256": "4681332b8b03b1c7ef0be6919d6b9f5793c175bfc0d3dbb7946d01d427b25dfd", "kind": "graph", "alt": "Two graphs over the same ten minutes. Left, the absorbance at 340 nanometres is flat at 0.62, then falls after the enzyme is added at one minute, quickly at first, and ends near zero. Right, the amount that has reacted starts at zero and rises to 0.10 millimoles per litre. Half of the way is marked in both, at 0.31 and at 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-04-light-at-340 from figs/B2/b2-04-light-at-340.py, function draw; fig:nad-light-340 -->
-<metadata id="m3-figure">{"name": "b2-04-light-at-340", "source": "figs/B2/b2-04-light-at-340.py", "function": "draw", "labels": ["fig:nad-light-340"], "sha256": "56dd2eb51648f8a38ada1767b22b94fb2a30b382e58fc8070c4334e62f8e30d6", "kind": "spectrum", "alt": "The coefficient of absorption against the wavelength from 290 to 420 nanometres. NADH has a round band with its top at 340 nanometres and 6220. Half of the height is 60 nanometres wide, from 310 to 370. The line of NAD plus runs along the bottom. To the right of 400 nanometres the eye can see."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-light-at-340", "source": "figs/B2/b2-04-light-at-340.py", "function": "draw", "labels": ["fig:nad-light-340"], "sha256": "7661e3a91527523761760a3e005e91997db9e889cb3428e561e9e1d7a7a0c650", "kind": "spectrum", "alt": "The coefficient of absorption against the wavelength from 290 to 420 nanometres. NADH has a round band with its top at 340 nanometres and 6220. Half of the height is 60 nanometres wide, from 310 to 370. The line of NAD plus runs along the bottom. To the right of 400 nanometres the eye can see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -248,12 +248,12 @@
 <use xlink:href="#glyph-1-16" x="99.96" y="21.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="130.103" y="90.873"/>
-<use xlink:href="#glyph-1-18" x="134.262" y="90.873"/>
+<use xlink:href="#glyph-1-17" x="162.65" y="90.873"/>
+<use xlink:href="#glyph-1-18" x="166.809" y="90.873"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="140.657" y="90.873"/>
-<use xlink:href="#glyph-1-10" x="145.505" y="90.873"/>
+<use xlink:href="#glyph-1-5" x="173.204" y="90.873"/>
+<use xlink:href="#glyph-1-10" x="178.052" y="90.873"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-19" x="170.908" y="37.938"/>
@@ -281,24 +281,24 @@
 <use xlink:href="#glyph-1-10" x="243.303" y="37.938"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-19" x="226.698" y="144.543"/>
-<use xlink:href="#glyph-1-20" x="232.951" y="144.543"/>
-<use xlink:href="#glyph-1-21" x="239.167" y="144.543"/>
+<use xlink:href="#glyph-1-19" x="150.011" y="144.543"/>
+<use xlink:href="#glyph-1-20" x="156.263" y="144.543"/>
+<use xlink:href="#glyph-1-21" x="162.48" y="144.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-0" x="245.437" y="141.189"/>
+<use xlink:href="#glyph-3-0" x="168.75" y="141.189"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-27" x="249.798" y="144.543"/>
+<use xlink:href="#glyph-1-27" x="173.11" y="144.543"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-5" x="254.887" y="144.543"/>
-<use xlink:href="#glyph-1-14" x="259.735" y="144.543"/>
-<use xlink:href="#glyph-1-7" x="264.243" y="144.543"/>
-<use xlink:href="#glyph-1-8" x="267.069" y="144.543"/>
-<use xlink:href="#glyph-1-9" x="271.881" y="144.543"/>
-<use xlink:href="#glyph-1-5" x="274.305" y="144.543"/>
-<use xlink:href="#glyph-1-6" x="279.153" y="144.543"/>
+<use xlink:href="#glyph-1-5" x="178.2" y="144.543"/>
+<use xlink:href="#glyph-1-14" x="183.048" y="144.543"/>
+<use xlink:href="#glyph-1-7" x="187.556" y="144.543"/>
+<use xlink:href="#glyph-1-8" x="190.382" y="144.543"/>
+<use xlink:href="#glyph-1-9" x="195.194" y="144.543"/>
+<use xlink:href="#glyph-1-5" x="197.618" y="144.543"/>
+<use xlink:href="#glyph-1-6" x="202.466" y="144.543"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-28" x="297.981" y="69.495"/>

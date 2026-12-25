@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-04-lab-strips from figs/B2/b2-04-lab-strips.py, function draw; fig:nad-lab-strips -->
-<metadata id="m3-figure">{"name": "b2-04-lab-strips", "source": "figs/B2/b2-04-lab-strips.py", "function": "draw", "labels": ["fig:nad-lab-strips"], "sha256": "44a6659385632d4f92984f93510cacb1cff1cc76bdf1cf5e121f6a27a697d90c", "kind": "drawing", "alt": "A line from minus 0.60 to plus 0.90 volt with a mark at each centimetre. Ten thin strokes are on it: acetate, hydrogen, NADH, FAD, lactate, malate, succinate, ubiquinone, cytochrome c and oxygen. Below lie three paper strips end to end, from NADH to ubiquinone, 3.9 centimetres, from there to cytochrome c, 1.8, and from there to oxygen, 5.7."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-lab-strips", "source": "figs/B2/b2-04-lab-strips.py", "function": "draw", "labels": ["fig:nad-lab-strips"], "sha256": "5aef3ba3ab6030ad1258a2d9b93d7d33e1e0e4b55e971dcb2b24cc43a216eb46", "kind": "drawing", "alt": "A line from minus 0.60 to plus 0.90 volt with a mark at each centimetre. Ten thin strokes are on it: acetate, hydrogen, NADH, FAD, lactate, malate, succinate, ubiquinone, cytochrome c and oxygen. Below lie three paper strips end to end, from NADH to ubiquinone, 3.9 centimetres, from there to cytochrome c, 1.8, and from there to oxygen, 5.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

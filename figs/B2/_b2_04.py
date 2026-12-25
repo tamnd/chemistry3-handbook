@@ -130,10 +130,10 @@ def cubane(c, x, y, a=1.5, r=0.24, outer=True):
         for other in ((1 - i, j, k), (i, 1 - j, k), (i, j, 1 - k)):
             if other > (i, j, k):
                 c.segment(p, at[other], color=GREY, width=1.4 if front else 0.9)
-    for p, iron, _, (i, j, k) in sorted(pts, key=lambda q: q[2]):
+    for p, iron, front, (i, j, k) in sorted(pts, key=lambda q: q[2]):
         if iron and outer:
             u = np.array([(i - 0.5) * a + (k - 0.5) * 0.41 * a, (j - 0.5) * a + (k - 0.5) * 0.28 * a])
-            u /= np.linalg.norm(u)
+            u = np.array([0.1, 1.0]) if front and i and j else u / np.linalg.norm(u)      # else it would hide the corner behind it
             q = np.asarray(p) + 0.62 * a * u
             c.segment(p, tuple(q), color=GREY, width=1.2)
             ball(c, *q, SULFUR, 0.8 * r)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-04-problem-missing-rung from figs/B2/b2-04-problem-missing-rung.py, function draw; fig:nad-missing-rung -->
-<metadata id="m3-figure">{"name": "b2-04-problem-missing-rung", "source": "figs/B2/b2-04-problem-missing-rung.py", "function": "draw", "labels": ["fig:nad-missing-rung"], "sha256": "354046f2e0424e6c6bc6d9d5f8fbcfd8b70feb908d2ab9c28354922a6bedb32e", "kind": "graph", "alt": "Three rungs, the most negative one at the top. The top rung is NAD plus and NADH at minus 0.32 volt, the bottom one is pyruvate and lactate at minus 0.19 volt. Between them is a dashed rung with X and XH2 and a question mark. An arrow points up from it with K prime 0.0020, and another one points down with K prime 60."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-problem-missing-rung", "source": "figs/B2/b2-04-problem-missing-rung.py", "function": "draw", "labels": ["fig:nad-missing-rung"], "sha256": "b5067e269f2c6aeebb62c5e9948fc91a0b090a92fe86cccf8b34ce800e5aa62d", "kind": "graph", "alt": "Three rungs, the most negative one at the top. The top rung is NAD plus and NADH at minus 0.32 volt, the bottom one is pyruvate and lactate at minus 0.19 volt. Between them is a dashed rung with X and XH2 and a question mark. An arrow points up from it with K prime 0.0020, and another one points down with K prime 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

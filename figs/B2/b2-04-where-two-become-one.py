@@ -7,7 +7,7 @@ H = 2.3
 
 
 @figure("b2-04-where-two-become-one", size=(FULL, H), kind="drawing",
-        alt="From left to right. A round tray NADH with two blue dots gives both at once to a square tray, the flavin. From there a row of six "
+        alt="From left to right. A round tray NADH with two blue dots gives both at once to a square tray, the flavin. From there a row of seven "
             "diamonds leads on, the clusters. One dot is on the third diamond and one still on the flavin, and thin arrows go from diamond to "
             "diamond. At the end is the next carrier.")
 def draw(c):
@@ -19,16 +19,16 @@ def draw(c):
     say(c, 2.2, 3.35, "2 together", color=ELECTRON)
     tray(c, 3.85, 2.9, False, True, 0.5, "flavin")
     electron(c, 3.85, 2.9)
-    xs = [5.45 + 1.15 * k for k in range(6)]
+    xs = [5.35 + 1.0 * k for k in range(7)]
     for k, x in enumerate(xs):
         y = 2.9 + (0.25 if k % 2 else -0.05)
         c.polygon([(x + 0.33 * u, y + 0.33 * v) for u, v in ((0, 1), (1, 0), (0, -1), (-1, 0))], fill="#FFEDD5", color=IRON, width=1.3)
         if k == 2:
             electron(c, x, y)
-        a = 4.35 if k == 0 else xs[k - 1] + 0.3
+        a = 4.3 if k == 0 else xs[k - 1] + 0.3
         bend(c, (a, 3.15), (x - 0.25, y + 0.32), 0.16, ELECTRON, 1.0)
     bend(c, (xs[-1] + 0.3, 3.3), (12.25, 3.05), 0.16, ELECTRON, 1.0)
-    say(c, (xs[1] + xs[3]) / 2, 3.95, "one after the other", color=ELECTRON)
-    say(c, (xs[1] + xs[4]) / 2, 2.1, "clusters")
+    say(c, xs[3], 3.95, "one after the other", color=ELECTRON)
+    say(c, xs[3], 2.1, "clusters")
     c.circle((12.65, 2.9), 0.36, fill="white", color=ELECTRON, width=1.3, dash="dashed")
     say(c, 12.65, 2.2, "next")
