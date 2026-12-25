@@ -13,7 +13,7 @@ Get your sheet with the prediction. Here are the numbers, for each million peopl
 | cancer of the bladder from the by-products of chlorine, 28 countries | 6561 cases | 13 | calculated [@evlampidou2020] |
 | lightning, United States, mean of 2009 to 2018 | 27 deaths | 0.08 | counted [@nwslightningodds2026] |
 
-The first is 12 times the second, the second between three and four times the third, and the third 160 times the fourth. The order is worth something. But look at the last column as well. A death on the road has a place, a time and a policeman who writes it down. Nobody's death certificate says "fine dust". The 239,000 come from a curve like the ones in @sec:smg-six-cities, from the air of each region, and from the choice to count only the dust above 5 µg/m³. And the third line counts illnesses, not deaths. A list with counted and calculated numbers in one column is useful. A list that does not say so is not honest.
+The first is 12 times the second, the second between three and four times the third, and the third 160 times the fourth. The order is worth something. But look at the last column as well. A death on the road has a place, a time and a policeman who writes it down. Almost no death certificate says "fine dust". The 239,000 come from a curve like the ones in @sec:smg-six-cities, from the air of each region, and from the choice to count only the dust above 5 µg/m³. And the third line counts illnesses, not deaths. A list with counted and calculated numbers in one column is useful. A list that does not say so is not honest.
 
 One more trap: the third line is the price of something. The same chlorine ended typhoid in the towns, and the two dangers stand side by side in @sec:tap-two-dangers.
 

@@ -86,11 +86,11 @@ The table for @lab:jdg-town-meeting. Six cards lie around the number. In the mid
 
 | Card | Who | What this person knows, and what counts for him or her |
 | ---: | --- | --- |
-| 1 | the head of the water works | The well has 11 µg/L, four samples in a row. A filter costs 600,000 and then 40,000 a year. It takes two years to build. |
-| 2 | a mother | Her child is three months old, and the milk is made with this water. She wants to know what she shall do tomorrow, not in two years. |
+| 1 | the head of the works | The well has 11 µg/L, four samples in a row. A filter costs 600,000 and then 40,000 a year. It takes two years to build. |
+| 2 | a mother | Her child is three months old, and its bottle is made with what comes out of the tap. She wants to know what she shall do tomorrow, not in two years. |
 | 3 | the chemist of the laboratory | The next result can be 10 or 12 without any change in the well. For the lifelong risk she can give a range and no number. |
 | 4 | the mayor | The town has 700,000 for this year. The roof of the school needs 300,000 of it. |
-| 5 | a farmer | His own well stands outside the town, and nobody has ever measured it. If the price of water goes up, he will use that one. |
+| 5 | a farmer | His own well stands outside the town, and nobody has ever measured it. If the price goes up in the town, he will use that one. |
 | 6 | a doctor | She has seen no case in twenty years, and she says that this shows nothing, because one would not expect to see any. |
 
 **The steps.**
@@ -101,7 +101,7 @@ The table for @lab:jdg-town-meeting. Six cards lie around the number. In the mid
 4. Choose one, and fill in the six lines. The fifth line must not be empty.
 5. Now change *one* number: the well has 45 µg/L, or a second well with 2 µg/L is found one kilometre away, or the town has 60 people. Which lines change, and which stay?
 
-**What you should see.** In step 5 the danger for one person and the best decision do not move together. If the town becomes small, the danger for each person stays the same, and the cost for each household becomes several times larger.
+**What you should see.** In step 5 the danger for one person and the best decision do not move together. If the town becomes small, the danger for each person stays the same, and the cost for each household jumps. With the numbers of card 1 it is 125 a year for each of the 800 households in the first ten years. Sixty people live in about 24 households, and there the same filter would cost about 4200 a year, 33 times as much. A small town would buy a smaller filter, and each household would still pay more than in a large one (@sec:jdg-who-pays).
 
 **What it does not show.** No real town decides in an hour. And your six people are polite.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-14-cost-against-lives from figs/E2/e2-14-graphs.py, function cost; fig:jdg-cost -->
-<metadata id="m3-figure">{"name": "e2-14-cost-against-lives", "source": "figs/E2/e2-14-graphs.py", "function": "cost", "labels": ["fig:jdg-cost"], "sha256": "b2bf9df1817c8f15a950ec4428ea2a99de488ed78f8bf37013802d3aae55b2bf", "kind": "graph", "alt": "To the right the deaths avoided in a year, upwards the cost in a year. Four level bars for the limits 20, 10, 5 and 3 micrograms in a litre. The bars get longer and stand higher, and a dashed line through their middles gets steeper."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-cost-against-lives", "source": "figs/E2/e2-14-graphs.py", "function": "cost", "labels": ["fig:jdg-cost"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "alt": "To the right the deaths avoided in a year, upwards the cost in a year. Four level bars for the limits 20, 10, 5 and 3 micrograms in a litre. The bars get longer and stand higher, and a dashed line through their middles gets steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

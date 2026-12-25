@@ -22,9 +22,9 @@ The treaty of Montreal was not the first text that asks for precaution. But it i
 
 ## Our numbers
 
-- **Upper and Lower Linden** are invented, with all their people, costs and wells.
-- **Per million people:** for the 27 states of the European Union we divided by 446 million, the people on 1 January 2022. For the traffic we took the deaths of the same year [@eurostatroad2026]. For lightning we took 27 deaths a year from 2009 to 2018 and 330 million people, as the weather service does [@nwslightningodds2026].
-- **Fine dust** is 239,000 deaths in 2022, for the dust above the guideline of 5 µg/m³ [@eeaharm2024]. This is calculated, with a curve like the one in @sec:smg-six-cities. Nobody has counted these people one by one.
+- *Upper and Lower Linden* are invented, with all their people, costs and wells.
+- **Per million people:** for the 27 states of the European Union we divided by 446 million, the people on 1 January 2022. For the traffic we took the deaths of the same year [@eurostatroad2026]. For the by-products of chlorine we divided by 509 million, the people of the 28 countries on 1 January 2016 in the tables of Eurostat. For lightning we took 27 deaths a year from 2009 to 2018 and 330 million people, as the weather service does [@nwslightningodds2026].
+- *Fine dust* is 239,000 deaths in 2022, for the dust above the guideline of 5 µg/m³ [@eeaharm2024]. This is calculated, with a curve like the one in @sec:smg-six-cities. Nobody has counted these people one by one.
 - **The guesses** in @fig:jdg-guess are geometric means, typed from the table of the paper [@lichtenstein1978]. The true numbers are those that the authors used, for the United States of that time.
 - **Lead:** the points that children lose, and their ranges, are printed in the paper [@lanphear2005]. The loss for each microgram is our division.
 - **The four limits of EPA:** costs with an interest rate of 3 percent a year, in dollars of 1999. The cost of a step, and the cost for each life, are our own subtraction and division. EPA prints ranges for lives because it used two ways to estimate the risk [@epaarsenicrule2001].

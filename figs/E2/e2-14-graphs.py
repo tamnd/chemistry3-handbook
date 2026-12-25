@@ -163,7 +163,7 @@ def who_pays(c):
         words(c, 4.35, y, t, pos="left")
         x = s.x(v)
         c.polygon([(4.6, y - 0.2), (x, y - 0.2), (x, y + 0.2), (4.6, y + 0.2)], fill=tint(MONEY, 0.45), color=MONEY, width=0.8)
-        words(c, x + 0.14, y, f"{v:.0f}" if v > 1 else f"{v:.2f}", pos="right", size=FINE)
+        words(c, x + 0.14, y, f"{int(v + 0.5)}" if v > 1 else f"{v:.2f}", pos="right", size=FINE)
 
 
 @figure("e2-14-move-the-money", size=(FULL, 3.1), kind="graph",

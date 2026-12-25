@@ -21,7 +21,7 @@ A guess first. Some milligrams in a litre?
 
 The sum. The two factors give $5/10/10 = 0.05$ mg for each kilogram in a day. A person of 60 kg may have 3 mg of it in a day. Not all of it comes with water. Say that food brings the most of it and water one tenth, so 0.3 mg are left for the water. In 2 L they make 0.15 mg/L.
 
-*What this means:* between the animals and the glass lie three tens, a factor of 1000. Two of them stand for what nobody has measured, and the third for the food. A glass with 0.16 mg/L is above the limit. For this person it is still more than 900 times below the dose at which nobody found anything.
+*What this means:* between the animals and the glass lie three tens, a factor of 1000. Two of them stand for what nobody has measured, and the third for the food. A glass with 0.16 mg/L is above the limit. For this person the water by itself is still more than 900 times below the dose at which nobody found anything.
 :::
 
 The tens are not measured. They are round because they are a habit, a good one. Where more is known they can become smaller, and where less is known a third or a fourth is added.
@@ -42,7 +42,7 @@ From 2.4 to 10 µg of lead in a decilitre of blood the result fell by 3.9 points
 Points lost in the test for each further microgram of lead in a decilitre of blood. The first step costs the most. The thin lines are the ranges of 95 percent. Numbers from [@lanphear2005].
 :::
 
-For each microgram this is about 0.5 points at the start, 0.2 in the middle and 0.1 above. The curve is steep first. So halving a high value helps less than halving a middle one, and there is no place on it where one could write "from here on it begins". One group like this cannot rule out that something else runs along with the lead. Seven groups that agree make this harder to believe.
+For each microgram this is about 0.5 points at the start, 0.2 in the middle and 0.1 above. The curve is steep first. So one microgram less helps more at a low value than at a high one, and there is no place on it where one could write "from here on it begins". One group like this cannot rule out that something else runs along with the lead. Seven groups that agree make this harder to believe.
 
 What does a law do with such a curve? You saw it in Chapter 10. The goal for lead in American drinking water is zero, and beside it stands a second number that tells a water works when to act (@ex:hgm-two-numbers-for-lead). One number says what we wish. The other says what we can do by next year.
 

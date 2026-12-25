@@ -79,13 +79,20 @@ At 25 °C, $K_\mathrm{H}$ is 0.0345 mol/(L atm), and the first $K_\mathrm{a}$ of
 | a ledger without an empty column | 1 | the last page of any chapter |
 | the better sentence | 1 | @sec:trc-sentence |
 
-**What you should see.** No sentence is wrong in all its parts, and in each one a single small word carries the error. Find the four words first, and then turn to the answers.
+**What you should see.** No sentence is wrong in all its parts, and in each one a single small word carries the error. Find the four words first (@chk:jdg-four-words), and then turn to the answers.
 
 **What it does not show.** The sentences were chosen so that a calculation helps. Many sentences in a newspaper are about what somebody *wants*, and there you calculate in vain.
 
 **Which wrong idea it ends.** "I would have to be an expert to check this." For four sentences you needed four lines each.
 
 Nobody has tried this page yet. Ten readers will do it with a clock before the volume comes out, and then the page will say how long it took them, and where they slipped.
+:::
+
+::: check chk:jdg-four-words
+Take your sheet for @lab:jdg-check-a-sentence.
+
+1. Which word in each of the four sentences says more than your number allows?
+2. Compare your four numbers, your ledgers and your better sentences with the answers.
 :::
 
 ::: figure fig:jdg-chapman {fig=e2-14-milestone-chapman width=1}

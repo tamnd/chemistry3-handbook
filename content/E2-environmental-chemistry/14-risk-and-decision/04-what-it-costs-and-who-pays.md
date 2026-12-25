@@ -45,7 +45,7 @@ You may still find it wrong to calculate in this way. Then you need another way 
 
 How far apart the prices are was shown in 1995. A group collected 587 measures that save lives in the United States. For one *year* of life the middle price was 42,000 dollars. In medicine it was 19,000, and for the control of poisons 2.8 million. A few measures saved more money than they cost, and the dearest cost more than 10 billion ($10^{10}$) for a year [@tengs1995]. The numbers are old, and they come from studies of many kinds. But nobody has *chosen* such an order. It happens when each table looks only at its own purse.
 
-## The same litre for 327 dollars and for 86 cents {#sec:jdg-who-pays}
+## The same limit for 327 dollars and for 86 cents {#sec:jdg-who-pays}
 
 A sum for a whole country hides the people in it. Who pays for the filter?
 

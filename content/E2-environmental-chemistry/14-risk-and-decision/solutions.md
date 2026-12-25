@@ -73,7 +73,7 @@ At the best point the two dangers are *not* equally large. What is equal is how 
 ::: solution exr:jdg-forty-years
 1. The chance that it does not happen in one year is $1 - r$. In $n$ years without a link between them it is $(1-r)^n$. So it happens at least once with the chance $1 - (1-r)^n$.
 2. $1 - 0.9999^{40} = 0.00399$, or 0.40 percent. The easy way gives 0.0040. The two agree to within a fifth of a percent.
-3. $1 - 0.99^{70} = 0.50$, and the easy way gives 0.70. It counts people twice whom it could hit twice. With 150 years the easy way would even give more than one, and a chance cannot do that.
+3. $1 - 0.99^{70} = 0.505$, and the easy way gives 0.70. It counts people twice whom it could hit twice. With 150 years the easy way would even give more than one, and a chance cannot do that.
 4. The easy way is too large by about $nr/2$ of its value. For less than 5 percent $n r$ must be below about 0.1.
 :::
 
@@ -110,7 +110,7 @@ Eight steps of 1 µg/m³ are 0.8 of a step of 10, and factors are multiplied: $1
 ::: answer exr:jdg-dust-in-a-town
 1. $1.08^{0.8} = 1.064$, with the range $1.06^{0.8} = 1.048$ to $1.09^{0.8} = 1.071$.
 2. The share is $1 - 1/1.064 = 0.060$. Of 2000 deaths this is about 120 a year [91 to 133], if all of them breathe the same mean.
-3. No. The dust is not on any death certificate. 2000 people died of hearts, lungs and other causes, and without the dust it would have been about 1880. One can count how many are missing, and one cannot say who.
+3. No. The dust stands on almost no death certificate. 2000 people died of hearts, lungs and other causes, and without the dust it would have been about 1880. One can count how many are missing, and one cannot say who.
 4. For example: whether this town is like the towns of the study; whether all kinds of dust act alike; whether the mean of one station is what people breathe; and whether the straight line goes on down to 5.
 :::
 
@@ -155,10 +155,10 @@ If you find no number in the sentence, ask which number would have to stand ther
 There is no answer here, because we do not know your sentence. You can check your sheet with three questions. Does each number have a unit, a year and a source? Is there an entry in the third column? Would the person who wrote the sentence say about your version: "Yes, that is what I meant"? If not, you have made another sentence and not a better one.
 :::
 
-::: answer lab:jdg-check-a-sentence
+::: answer chk:jdg-four-words
 The word that carries too much is *completely* in the first sentence, *anything* in the second, *equally* in the third, and *so* in the fourth.
 
-**The first sentence.** At 28 km the formula gives $8.1\times 10^{12}$ in a cubic centimetre, and at 20 km $8.2\times 10^{12}$. The ten slices are 6, 20, 50, 95, 120, 131, 122, 77, 29 and 2 DU. Together they make 652 DU, against the 257 that are measured. The hill is at about the right height, and the amount is more than twice too large. So oxygen and light make the layer, and something else takes a part of it away (@sec:ozn-twice). *Ledger:* measured are 257 DU and the constants of the reactions; calculated are the 652 DU and the values of $J$; still argued about is how the height of the hill comes about. *Better:* "Sunlight and oxygen make the ozone layer, and other substances and the wind decide how thick it is."
+**The first sentence.** At 28 km the formula gives $8.1\times 10^{12}$ in a cubic centimetre, and at 20 km $8.2\times 10^{12}$. With these rounded values the ten slices are 6, 19, 49, 95, 121, 131, 122, 77, 30 and 2 DU. Together they make 652 DU, against the 257 that are measured. The hill is at about the right height, and the amount is more than twice too large. So oxygen and light make the layer, and something else takes a part of it away (@sec:ozn-twice). *Ledger:* measured are 257 DU and the constants of the reactions; calculated are the 652 DU and the values of $J$; still argued about is how the height of the hill comes about. *Better:* "Sunlight and oxygen make the ozone layer, and other substances and the wind decide how thick it is."
 
 **The second sentence.** $5.35\times\ln(425.6/278) = 2.28$ W/m². The index has 2.37, and that is 4 percent more, because it uses a longer formula. It is about one percent of the 240 W/m². *Ledger:* measured are the amounts in the air and in the ice; calculated is the push; still argued about is how many degrees follow from it in the end. *Better:* "The carbon dioxide added since 1750 gives the earth about one percent more than the sunlight does."
 
