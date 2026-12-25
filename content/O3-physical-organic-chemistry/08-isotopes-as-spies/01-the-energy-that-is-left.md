@@ -11,7 +11,7 @@ The valley of a bond is made by the electrons. They do not feel the neutron, so 
 A heavy ball on a spring swings more slowly. How much more slowly depends on both ends of the spring. For a bond between the masses $m_1$ and $m_2$ the wavenumber goes with one over the root of the reduced mass, $\mu = m_1 m_2/(m_1 + m_2)$.
 
 ::: example ex:kie-from-mass
-**From the masses alone.** *A C−H bond has the wavenumber 2,900 cm⁻¹. Where do you expect C−D, if the spring is the same?*
+**From nothing but the masses.** *A C−H bond has the wavenumber 2,900 cm⁻¹. Where do you expect C−D, if the spring is the same?*
 
 *Solution.* For C−H, $\mu = 12.00 \times 1.008/13.01 = 0.930$. For C−D, $\mu = 12.00 \times 2.014/14.01 = 1.725$. So
 $$\frac{\tilde\nu_\mathrm{D}}{\tilde\nu_\mathrm{H}} = \sqrt{\frac{0.930}{1.725}} = 0.734, \qquad \tilde\nu_\mathrm{D} = 0.734 \times 2{,}900 = 2{,}129\ \text{cm}^{-1}.$$
@@ -51,7 +51,7 @@ The height of the pass has gone out of the equation. We do not have to know it.
 
 *The rates.* A difference $\Delta E$ between two climbs gives the factor $e^{\Delta E/RT}$ (@eq:hil-ratio). This is @eq:kie-zero-point.
 
-*Two tests.* If the two wavenumbers are equal, the factor is 1. If the temperature is very high, the exponent goes to zero and the factor goes to 1: when there is plenty of energy, a small difference in the start counts for nothing.
+*Two tests.* If the two wavenumbers are equal, the factor is 1. If the temperature grows without end, the exponent goes to zero and the factor goes to 1: when there is plenty of energy, a small difference in the start counts for nothing.
 :::
 
 ::: example ex:kie-one-bond

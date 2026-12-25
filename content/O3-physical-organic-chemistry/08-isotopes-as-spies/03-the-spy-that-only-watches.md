@@ -42,7 +42,7 @@ So a heavy molecule can be the faster one. No story about slow atoms can tell yo
 
 Does a real molecule do what the model says? Take glucose in water. Its ring opens and closes all the time, and one form of the ring turns into the other through an open chain. When the ring opens, the first carbon atom loses one of its two oxygen neighbours. So C1 goes from four neighbours to three.
 
-A group in the United States made glucose with deuterium in one place after the other, and measured the speed of the change with each of them at 25 °C [@lewis2006]. No C−H bond breaks in this reaction. All these hydrogen atoms are watchers.
+A group in the United States and Canada made glucose with deuterium in one place after the other, and measured the speed of the change with each of them at 25 °C [@lewis2006]. No C−H bond breaks in this reaction. All these hydrogen atoms are watchers.
 
 | Deuterium on | C1 | C2 | C3 | C4 | C5 | C6 (two) |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |

@@ -867,7 +867,7 @@
     vi: hiệu ứng đồng vị bậc một
   forms:
     en: [primary isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/01-the-energy-that-is-left
   prerequisites: [isotope-effect, zero-point-energy]
 - id: secondary-isotope-effect
   term:
@@ -875,7 +875,7 @@
     vi: hiệu ứng đồng vị bậc hai
   forms:
     en: [secondary isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/03-the-spy-that-only-watches
   prerequisites: [isotope-effect]
 - id: solvent-isotope-effect
   term:
@@ -883,7 +883,7 @@
     vi: hiệu ứng đồng vị của dung môi
   forms:
     en: [solvent isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/04-heavy-water
   prerequisites: [isotope-effect]
 - id: natural-abundance-isotope-effect
   term:
@@ -891,7 +891,7 @@
     vi: hiệu ứng đồng vị ở độ phổ biến tự nhiên
   forms:
     en: [isotope effects at natural abundance]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/05-one-in-ninety
   prerequisites: [isotope-effect, isotopic-abundance]
 - id: curtin-hammett-principle
   term:

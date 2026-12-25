@@ -63,7 +63,7 @@ One needs a line to compare with, because no two spectra have the same height. S
 
 ## Isoprene, carbon by carbon {#sec:kie-isoprene}
 
-*Isoprene* is a small molecule with five carbon atoms and two double bonds. It catches fire very easily, and it may cause cancer. *Maleic anhydride* burns the skin and the eyes, and its dust can cause asthma [@pubchem2026]. We use both only on paper. Together they make a ring of six: the two *ends* of isoprene, C1 and C4, each make a new bond to maleic anhydride.
+*Isoprene* is a small molecule with five carbon atoms and two double bonds. It catches fire at the smallest spark, and it may cause cancer. *Maleic anhydride* burns the skin and the eyes, and its dust can cause asthma [@pubchem2026]. We use both only on paper. Together they make a ring of six: the two *ends* of isoprene, C1 and C4, each make a new bond to maleic anhydride.
 
 A group at Harvard measured the effects at 25 °C in an ordinary sample [@kwan2017]. The numbers are relative to the methyl group.
 
@@ -83,7 +83,7 @@ What each mechanism foretells for C1, C3 and C4, and what was found.
 
 With two steps only one end is busy on the slow pass, and the other end would show 1.00. This does not agree with the measurement. With one step both ends are busy, and both show. The authors write that their numbers "strongly support the canonical view of a concerted cycloaddition" [@kwan2017]. In our words: the bonds are made together.
 
-But perhaps not quite equally. C1 has a bit more than C4 in three of the four runs. The difference is about 0.004, and the error of each number is 0.002 to 0.005, so be careful. A computation with quantum mechanics has the same order, 1.023 and 1.018. This is a hint that the bond at C1 is a bit more ready on the pass.
+But perhaps not equally far. C1 has a bit more than C4 in three of the four runs. The difference is about 0.004, and the error of each number is 0.002 to 0.005, so be careful. A computation with quantum mechanics has the same order, 1.023 and 1.018. This is a hint that the bond at C1 is a bit more ready on the pass.
 
 No other method of this volume can say that much about two bonds that are made in the same instant. And nobody had to mark a molecule.
 

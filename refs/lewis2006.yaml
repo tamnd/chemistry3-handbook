@@ -1,11 +1,15 @@
 key: lewis2006
 type: article
 authors: [Brett E. Lewis, Nankishoresing Choytun, Vern L. Schramm, Andrew J. Bennet]
-title: "Transition States for Glucopyranose Interconversion"
+title: "Transition states for glucopyranose interconversion"
 journal: "Journal of the American Chemical Society"
 volume: 128
 year: 2006
-pages: 5049-5058
+pages: "5049-5058"
 doi: 10.1021/ja0573054
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2527694/
+accessed: 2026-12-25
 open: true
-note: "The share of the open form of glucose in water, and the ring that closes on both sides. Read in PubMed Central, PMC2527694."
+note: "The manuscript of the authors at PubMed Central. We read the abstract, Table 1 and the text around it."
+uses:
+  O3/08: "Table 1: the effect of heavy hydrogen at each place of glucose while the ring opens, and the effect of heavy water."

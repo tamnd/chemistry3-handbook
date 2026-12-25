@@ -9,4 +9,5 @@ accessed: 2026-12-23
 open: true
 note: Read as the list of the common isotopes of all elements, with the mass of each isotope, its share of the atoms, and the standard atomic weight. The page says that its atomic weights are those of the review of 2013 by Meija and others. The last update was in January 2015, so some atomic weights are older than those of the tables of today.
 uses:
+  O3/08: "The masses of hydrogen, deuterium, carbon-12 and carbon-13, and the share of carbon-13."
   Q1/04: "The masses of the isotopes in nine molecules."

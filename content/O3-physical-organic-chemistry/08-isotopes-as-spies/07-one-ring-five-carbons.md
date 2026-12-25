@@ -2,7 +2,7 @@
 title: One Ring and Five Carbon Atoms
 ---
 
-**A lab on paper.** You need a pencil and a calculator. The numbers were typed two times from the paper, and the two copies were compared. No person has tested these pages yet. The second part is the second half of the milestone that began in Chapter 7.
+**A lab on paper.** You need a pencil and a calculator. The numbers were typed from the open paper, taken out of its text once more by a program, and the two copies were compared. No person has tested these pages yet. The second part is the second half of the milestone that began in Chapter 7.
 
 :::: lab lab:kie-carbon-by-carbon (Which bonds are made on the pass?) {kind=data data=isoprene-kie}
 
@@ -24,7 +24,7 @@ All the work here is with numbers. Do not prepare this mixture.
 2. **The mean.** Compute the mean of the four runs for each carbon atom.
 3. **The scatter.** What is the difference between the largest and the smallest value in each column? Compare it with the errors in brackets.
 4. **Decide.** Which rows of your table are still possible?
-5. **Do not go too far.** Is C1 really larger than C4? Compute the difference in each run. Write what you may say and what you may not.
+5. **Do not go too far.** Is C1 larger than C4? Compute the difference in each run. Write what you may say and what you may not.
 6. **The rest.** The older set was measured on the isoprene that was left over near the end. Suppose that 98 percent had reacted. How much richer in carbon-13 is C1 in the rest (@eq:kie-what-is-left)? And C3?
 
 **Part two: one bond on paper.**
