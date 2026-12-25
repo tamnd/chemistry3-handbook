@@ -62,7 +62,7 @@ For ethane they did not. The sum took for granted that the two halves turn freel
 The entropy of ethane gas at 184.1 K, computed for five heights of the hill. The band is the measured value with its error [@chao1973]. A free turn is ruled out. A hill of about 12 kJ/mol agrees with the band.
 :::
 
-Where had the ways gone? Put a hill into the turn, and the halves can no longer stand at every angle. They are caught in the valleys and rock there. This costs entropy, and the higher the hill, the more. In @fig:eth-found you see five sums, made with a program of this book. Only hills between about 9 and 13 kJ/mol reach the band.
+Where had the ways gone? Put a hill into the turn, and the halves can no longer stand at every angle. They are caught in the valleys and rock there. This costs entropy, and the higher the hill, the more. In @fig:eth-found you see five sums, made with a program of this book. Only hills between about 9.5 and 12.8 kJ/mol reach the band.
 
 Now you see what kind of evidence this is. The heat does not *show* a hill. It rules out all molecules without one. In 1937 J. D. Kemp and Kenneth Pitzer reported 3.15 kcal/mol, that is 13.2 kJ/mol, and Pitzer was still a student at the time [@chao1973; @wikipediapitzer2026]. The value before them, of 1932, was 1.5 kJ/mol, and many people took the turn for free.
 

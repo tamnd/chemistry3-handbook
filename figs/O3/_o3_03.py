@@ -27,9 +27,10 @@ RADIUS, SMALL_RADIUS = 1.20, 1.09                    # the usual radius of hydro
 STIFF = {"total": 12.5, "motion": 25.5, "pull": -69, "electrons push": 34, "nuclei push": 22}
 RELAXED = {"total": 12, "motion": -12, "pull": 864, "electrons push": -400, "nuclei push": -440}
 LOAN_GAP, LOAN_TOP = 2.56 * CAL, 0.99 * CAL          # one loan from C-H to the empty partner of C-H (Weinhold 2023)
-MODEL = {"A": (-8.0, 20.5), "B": (9.0, 3.5), "C": (3.0, 9.5)}      # invented parts of 12.5: the loan first, the push first, a third path
+MODEL = {"A": (64, 56), "B": (30, 39), "C": (45, 48)}              # invented: the ethane without loans above the real gap form, in the gap form and on top
 BUTANE = {1: 242, 2: 43, 3: 1146, 4: 40, 5: -6, 6: -36}            # terms of the measured curve, per cm
 GAUCHE = 3.8                                         # the price of the crowded form of butane in O1
+TOWER = (10.5, 5.5)                                  # the lab: the height between the two clay forks, and the reach of a tooth, in cm
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -101,10 +102,46 @@ def levels(barrier):
     return e - e[0]
 
 
-def computed(name):
-    """The rows of our own computation: turn or corners."""
+def table(name):
+    """The rows of our own computation: turn, corners or overlap."""
     with open(os.path.join(HERE, "..", "..", "data", "O3", "turn-barriers", "computed", name + ".csv"), newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
+
+
+def parts(rule):
+    """The two parts of the hill by a rule: the push (the change of the ethane without loans) and the loan that is lost on top."""
+    gap, top = MODEL[rule] if isinstance(rule, str) else rule
+    return top - gap, gap - (top - BARRIER)
+
+
+def lending(angle, column="full_with_empty"):
+    """The overlap of two model orbitals at the two ends of ethane against the angle between their bonds, from the table."""
+    rows = table("overlap")
+    a = abs((np.asarray(angle, float) + 180) % 360 - 180)
+    return np.interp(a, [float(r["angle_deg"]) for r in rows], [float(r[column]) for r in rows])
+
+
+def squares(turn, column):
+    """The squares of the overlaps of all nine pairs of bonds, added up. For a loan each pair counts both ways."""
+    return float((2 if column == "full_with_empty" else 1) * sum(lending(turn + 120 * k, column) ** 2 for k in range(3)) * 3)
+
+
+def tower(turn):
+    """The shortest distance between a tooth of the upper clay fork and one of the lower, in cm."""
+    high, reach = TOWER
+    a = math.radians((turn + 60) % 120 - 60)
+    return math.sqrt(high ** 2 + 2 * reach ** 2 * (1 - math.cos(a)))
+
+
+def dots(barrier, n, seed, kelvin=ROOM):
+    """n turns between 0 and 360 with the shares of a hill of this height, always the same ones for a seed."""
+    rng = np.random.default_rng(seed)
+    out = []
+    while len(out) < n:
+        t = rng.uniform(0, 360)
+        if rng.uniform() < math.exp(-float(height(t, barrier)) / (R * kelvin)):
+            out.append(t)
+    return np.array(out)
 
 
 def reported(molecule):
@@ -130,7 +167,13 @@ if __name__ == "__main__":
     print("reaches 2.40 at", min(t for t in np.arange(0, 60, 0.1) if distances(t)[0] >= 2.40))
     print("stiff", sum(v for k, v in STIFF.items() if k != "total"), "relaxed", sum(v for k, v in RELAXED.items() if k != "total"))
     print("one loan", round(LOAN_GAP, 1), round(LOAN_TOP, 1), "six", round(6 * LOAN_GAP, 1), round(6 * LOAN_TOP, 1), round(6 * (LOAN_GAP - LOAN_TOP), 1))
-    print("model", {k: sum(v) for k, v in MODEL.items()})
+    print("model", {k: (parts(k), sum(parts(k))) for k in MODEL})
+    for k in ("full_with_full", "full_with_empty"):
+        print(k, "gap", round(squares(60, k), 5), "top", round(squares(0, k), 5), "ratio", round(100 * squares(0, k) / squares(60, k)))
+    print("tower", [round(tower(t), 2) for t in (0, 30, 60)], round(100 - 100 * tower(0) / tower(60), 1),
+          "ethane", round(100 - 100 * distances(0)[0] / distances(60)[0], 1))
+    print("within 30 of a top", {v: round(1 - 3 * share(30, 90, lambda t, v=v: height(t, v)), 3) for v in (0, 4.5, 12.5)})
+    print("hills whose entropy is in the band", [v for v in range(0, 21) if abs(entropy(v) - 49.57 * CAL) <= 0.15 * CAL])
     for t in (0, 60, 65, 120, 180):
         print("butane", t, round(float(butane(t)), 2))
     print("butane shares", [(t, round(two_forms(GAUCHE, t), 3)) for t in (150, 200, 250, ROOM, 400, 600)])
