@@ -38,22 +38,20 @@ Do the same for γ-butyrolactone, with −5.4 kJ/mol and −39.6 J/(mol K), and 
 
 ## The solvent takes sides {#sec:rop-solvent}
 
-In Chapter 8 a solvent did only one thing: it made the monomer thinner. In 2022 a group in Stockholm measured the ceiling of lactide in several solvents, at the same concentration of 0.5 mol/L in each [@cederholm2022lactide]. If a solvent only took up room, all ceilings would have to be equal.
+In Chapter 8 a solvent did only one thing: it made the monomer thinner. In 2022 a group in Stockholm found the ceiling of lactide in five solvents, at the same concentration of 0.5 mol/L in each [@cederholm2022lactide]. If a solvent only took up room, all ceilings would have to be equal.
 
 ::: figure fig:rop-solvent {fig=m1-12-solvent-moves-the-ceiling width=1}
-Measured ceilings of L-lactide at 0.5 mol/L in three solvents [@cederholm2022lactide].
+Ceilings of L-lactide at 0.5 mol/L in three solvents, from lines through measured points [@cederholm2022lactide].
 :::
 
 They lie more than 200 degrees apart.
 
 ::: example ex:rop-solvent (What the solvent pays)
-**From two ceilings to two heats.** *In dimethylformamide the ceiling is 119 °C, in chlorobenzene 343 °C, both at 0.5 mol/L. The paper finds that the loss of freedom is nearly the same in all the solvents. By how much do the heats of growth differ?*
+**Two lines, two ceilings.** *The group kept living chains at four temperatures and measured the ring that was left. The slope of the line gives the heat, as in Chapter 8. In dimethylformamide it is −17 kJ/mol, with −43 J/(mol K) for the freedom. In chlorobenzene it is −21 kJ/mol, with −34. Both entropies belong to 0.5 mol/L. Compute the two ceilings. Is it the heat or the freedom that makes the difference?*
 
-*Solution.* At the ceiling $\Delta H = T_\mathrm{c}\,\Delta S$, with the $\Delta S$ that belongs to 0.5 mol/L. If $\Delta S$ is the same, the heats go like the ceilings in kelvin:
-$$ \frac{\Delta H_\text{chlorobenzene}}{\Delta H_\text{DMF}} = \frac{616}{392} = 1.57. $$
-In chlorobenzene the growth gives off 57 percent more heat than in dimethylformamide.
+*Solution.* $17000/43 = \qty{395}{K}$ and $21000/34 = \qty{618}{K}$, or 122 and 345 °C. The paper has 119 and 343 °C from unrounded numbers. The second ceiling is 1.56 times the first one in kelvin. The heats give a factor of $21/17 = 1.24$, and the losses of freedom give $43/34 = 1.26$. Each does a half.
 
-*Check.* Why should this be? Dimethylformamide is a polar solvent with a C=O group. It surrounds the free ring and holds it well, better than it holds the chain. This bond must be given up when the ring goes into the chain, and it is missing in the heat. Chlorobenzene has no such preference.
+*Check.* Why should the heat be smaller in dimethylformamide? It is a polar solvent with a C=O group. It holds the free ring well, better than it holds the chain. This bond must be given up when the ring goes into the chain, and the price is missing in the heat. But be careful with the share of the freedom. The authors find with a computer model that it should be nearly the same in all the solvents. And in chlorobenzene the warmest flask was near 125 °C. The ceiling lies more than 200 degrees above it, where the line was only drawn longer.
 :::
 
 The authors say it in three words: like recycles like. A solvent that is similar to the ring calls the ring back out of the chain.

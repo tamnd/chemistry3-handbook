@@ -1,20 +1,20 @@
 ---
-title: Five rings of six
+title: Five lactones and their ceilings
 ---
 
 **A lab on paper.** You need this page, squared paper and a calculator. The numbers are from two reviews that everybody can read. A program copied them from the text of the pages and not from a picture.
 
 ## The question
 
-A ring with more strain has a higher ceiling. This sounds right, and for rings with only carbon atoms it was a good rule. Is it a law? Take five rings of the same size and of the same kind and look.
+A ring with more strain has a higher ceiling. This sounds right, and for rings with only carbon atoms it was a good rule. Is it a law? Take four rings of the same size and of the same kind and look.
 
-All five are lactones with a ring of six. They differ only in what hangs on the ring: nothing, one CH₃ group in one of two places, or a tail of five carbon atoms. A lactone with a ring of five stands beside them for comparison.
+All four are lactones with a ring of six. They differ only in what hangs on the ring: nothing, one CH₃ group in one of two places, or a tail of five carbon atoms. A fifth lactone, with a ring of five, stands beside them for comparison.
 
 Before you begin, write down a guess. Which of the rings has the highest ceiling, the one that gives off the least heat or the one that gives off the most?
 
-::: lab lab:rop-strain-and-ceiling (Five rings of six and their ceilings) {kind=data data=rings-and-ceilings}
+::: lab lab:rop-strain-and-ceiling (Five lactones and their ceilings) {kind=data data=rings-and-ceilings}
 
-**The numbers.** All of them are for 1 mol/L. The first five rows are from a review of 2016 [@olsen2016thermodynamic], the last one from a review of 2025 [@monomerdesign2025].
+**The numbers.** All of them are for 1 mol/L. The first four rows are from a review of 2016 [@olsen2016thermodynamic], the last one from a review of 2025 [@monomerdesign2025].
 
 | Lactone | On the ring | $-\Delta H$, kJ/mol | $-\Delta S$, J/(mol K) | ceiling, °C |
 | ------------------------ | ------------ | ------------ | ------------ | ------------ |

@@ -15,7 +15,7 @@ Three rings that open. The bond that goes is different, and the balance behind i
 - *The length.* Rings divided by starters, and for lactide two times that number of units (@eq:rop-length).
 - *What is left.* Some of the ring always stays, and more of it when it is warm (@der:rop-ring-left). The solvent can move the ceiling by more than 200 degrees (@ex:rop-solvent).
 - *Double bonds.* With a metal two double bonds change their partners. Cut each double bond of the ring, straighten, and join (@law:rop-cut-and-swap).
-- *The lab.* Among five rings of six the one with the least heat has the highest ceiling. A tail on the ring costs more freedom than it gives heat (@lab:rop-strain-and-ceiling).
+- *The lab.* Among four lactones with a ring of six the one with the least heat has the highest ceiling. A tail on the ring costs more freedom than it gives heat (@lab:rop-strain-and-ceiling).
 
 ## The formulas and their limits
 
