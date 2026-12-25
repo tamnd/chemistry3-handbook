@@ -8,3 +8,5 @@ url: http://opensmiles.org/opensmiles.html
 accessed: 2026-12-23
 open: true
 note: The parts on atoms, brackets, hydrogen, bonds, branches, rings, disconnected structures, chirality and canonical SMILES were read. The licence is the GNU Free Documentation License 1.2. The book has its own words and examples.
+uses:
+  F5/11: "The rules for the text of a molecule, and the signs that our reader does not know."
