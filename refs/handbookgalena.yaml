@@ -1,0 +1,11 @@
+key: handbookgalena
+type: web
+title: "Galena (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/galena.pdf
+accessed: 2026-12-24
+open: true
+note: "Lead sulfide, the most important ore mineral of lead."
+uses:
+  I2/09: "The main ore of lead."

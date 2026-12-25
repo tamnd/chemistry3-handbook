@@ -1,0 +1,103 @@
+# F7, chapter 12. The energy over the plane of the two ways to change the form, from above. The still picture is figs/F7/f7-12-hat-with-three-dips.py.
+# The darker, the lower. The octahedron on the left has the shape of the red point.
+uses: space
+inputs:
+  - key: r
+    label: {en: "Distance from the middle", vi: "Khoảng cách từ điểm giữa"}
+    min: 0
+    max: 1.7
+    step: 0.1
+    start: 1
+  - key: t
+    label: {en: "Direction in the plane, degrees", vi: "Hướng trong mặt phẳng, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: b
+    label: {en: "Size of the small terms", vi: "Độ lớn của các số hạng nhỏ"}
+    min: 0
+    max: 0.1
+    step: 0.02
+    start: 0.1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: energy
+    label: {en: "Energy", vi: "Năng lượng"}
+    digits: 3
+say:
+  peak:
+    en: "This is the regular octahedron, on the peak."
+    vi: "Đây là hình bát diện đều, ở trên đỉnh."
+  ring:
+    en: "Without the small terms the energy is the same in all directions."
+    vi: "Khi không có các số hạng nhỏ, năng lượng như nhau theo mọi hướng."
+  long:
+    en: "In this direction the octahedron is long along one axis. Here lie the dips."
+    vi: "Theo hướng này hình bát diện dài theo một trục. Các chỗ trũng nằm ở đây."
+  flat:
+    en: "In this direction the octahedron is flat along one axis. Here lie the passes."
+    vi: "Theo hướng này hình bát diện dẹt theo một trục. Các đèo nằm ở đây."
+  between:
+    en: "The three axes of the octahedron are all different here."
+    vi: "Ở đây ba trục của hình bát diện đều khác nhau."
+checks:
+  - in: {r: 0, t: 0, b: 0, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 0, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 60, b: 0, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 60, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 90, b: 0, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 90, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 240, b: 0, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 0, t: 240, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: 0, say: peak}
+  - in: {r: 1, t: 0, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.5, say: ring}
+  - in: {r: 1, t: 0, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.6, say: long}
+  - in: {r: 1, t: 60, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.5, say: ring}
+  - in: {r: 1, t: 60, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.4, say: flat}
+  - in: {r: 1, t: 90, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.5, say: ring}
+  - in: {r: 1, t: 90, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.5, say: between}
+  - in: {r: 1, t: 240, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.5, say: ring}
+  - in: {r: 1, t: 240, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.6, say: long}
+  - in: {r: 1.3, t: 0, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.455, say: ring}
+  - in: {r: 1.3, t: 0, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.624, say: long}
+  - in: {r: 1.3, t: 60, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.455, say: ring}
+  - in: {r: 1.3, t: 60, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.286, say: flat}
+  - in: {r: 1.3, t: 90, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.455, say: ring}
+  - in: {r: 1.3, t: 90, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.455, say: between}
+  - in: {r: 1.3, t: 240, b: 0, turn: 0, tilt: 0}
+    out: {energy: -0.455, say: ring}
+  - in: {r: 1.3, t: 240, b: 0.1, turn: 0, tilt: 0}
+    out: {energy: -0.624, say: long}
