@@ -1,0 +1,15 @@
+key: ferretti2022
+type: article
+authors: ["Adele Ferretti", "Francesca Sabatini", "Ilaria Degano"]
+title: "A Model Iron Gall Ink: An In-Depth Study of Ageing Processes Involving Gallic Acid"
+journal: "Molecules"
+volume: "27"
+number: 23
+year: 2022
+pages: "8603"
+doi: "10.3390/molecules27238603"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC9735674)."
+uses:
+  I2/13: "Gallic acid in the ink is itself changed by air in the course of time."
