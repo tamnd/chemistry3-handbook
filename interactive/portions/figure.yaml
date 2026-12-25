@@ -1,0 +1,41 @@
+# A3, chapter 12. A guest X in 50 mL of water, taken out with 15 mL of a second liquid B in n equal portions. What stays is (50 / (50 + D 15/n))^n, and with
+# more and more portions it comes near exp(-0.3 D). Computed and not measured. The still picture is figs/A3/a3-12-two-liquids.py.
+inputs:
+  - key: much
+    label: {en: "D: how much better X likes liquid B", vi: "D: X thích chất lỏng B hơn nước bao nhiêu lần"}
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+  - key: n
+    label: {en: "Number of portions, with together 15 mL", vi: "Số phần, tổng cộng 15 mL"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Left in the water", vi: "Còn lại trong nước"}
+    unit: "%"
+    digits: 1
+  - key: floor
+    label: {en: "The floor", vi: "Mức sàn"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "One large portion. Now cut it into two or three and watch the blue dots."
+    vi: "Một phần lớn. Hãy chia nó thành hai hoặc ba phần và nhìn các chấm xanh."
+  few:
+    en: "The first cuts help most. The volume of B is the same all the time."
+    vi: "Những lần chia đầu giúp nhiều nhất. Thể tích của B lúc nào cũng như nhau."
+  many:
+    en: "Each new cut helps less. No number of portions gets below the floor."
+    vi: "Mỗi lần chia thêm lại giúp ít hơn. Dù chia bao nhiêu phần, cũng không xuống dưới mức sàn được."
+checks:
+  - in: {much: 5, n: 1}
+    out: {left: 40.0, floor: 22.31301601, say: one}
+  - in: {much: 5, n: 3}
+    out: {left: 29.62962963, floor: 22.31301601, say: few}
+  - in: {much: 12, n: 10}
+    out: {left: 4.61966961, floor: 2.73237224, say: many}
