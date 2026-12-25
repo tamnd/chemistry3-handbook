@@ -27,7 +27,7 @@ It is like a blurred photograph. You can print it as large as a house, and the f
 
 In a review of spectrometers on phones the authors warn of this. Many articles give the number of nanometres for one pixel, and this number does not say which two lines the instrument can part [@mcgonigle2018].
 
-*A better sentence:* "The slit, the length and the film decide what I can see apart. The points only have to be finer than that."
+*A better sentence:* "The slit, the length and the film decide what I can see apart (@sec:grt-two-lines-or-one). The points only have to be finer than that."
 :::
 
 ::: figure fig:grt-pixels {fig=a3-04-misconception-more-pixels width=1}

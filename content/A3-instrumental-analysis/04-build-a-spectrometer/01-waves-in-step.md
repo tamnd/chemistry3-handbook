@@ -97,7 +97,7 @@ Two waves cancel fully only in one direction. A little to the side of it they ar
 Now take fifty slits, and go a little to the side of the bright direction. Neighbours are still nearly in step. But the mistakes add up along the row. If each wave is a fiftieth of a wavelength too late, then slit 26 is half a wavelength behind slit 1, and these two cancel. Slit 27 cancels slit 2, and so on, until nothing is left. A tiny step to the side is enough for darkness.
 
 ::: figure fig:grt-one-angle {fig=a3-04-one-colour-one-angle width=1}
-Brightness against the direction, for light of 550 nm and slits 2,000 nm apart. With 2 slits the stripes are broad. With 5 they are narrower, and with 50 they are lines. Each curve is drawn with its highest point at 1. Computed for very narrow slits.
+Brightness against the direction, for light of 550 nm and slits 2,000 nm apart. With 2 slits the stripes are broad. With 5 they are narrower, and with 50 they are lines. Each curve is drawn with its highest point at 1. Computed for slits that are much narrower than the wavelength.
 :::
 
 ::: figure fig:grt-dozen {fig=a3-04-slits-by-the-dozen interactive=slits-by-the-dozen width=1}
