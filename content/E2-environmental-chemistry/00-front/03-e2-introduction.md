@@ -35,7 +35,7 @@ All fourteen chapters lean on one line. What a box holds changes by what comes i
 This book stops at some borders, and it says so when it comes to one.
 
 - **The weather and the currents** belong to physics. We take the wind as given. Where it decides the answer, as over the Antarctic, the chapter says it.
-- **How rocks and seas came to be** is the subject of Volume E5.
-- **How a factory could work with less waste** is the subject of Volume E6.
-- **Fuels, batteries and hydrogen** are in Volume E7.
+- **All the reactions of the air** are in Volume E5, **all the equations of a water** and the works that clean it in Volume E6, and **the soil of a field** in Volume E7. Here you meet the first of each.
+- **How rocks came to be** is the subject of Volume E4.
+- **How a factory could work with less waste** is the subject of Volume T3.
 - **What a dose does in a body** is a matter of medicine. We tell what was counted, and not what to do with an illness.

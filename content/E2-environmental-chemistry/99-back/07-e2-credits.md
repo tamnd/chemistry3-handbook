@@ -63,9 +63,10 @@ No person has compared these files with their sources yet. The number of a cell 
 
 ## Where to go next
 
-- Volume E5 goes further back, to the rocks, the seas and the first air of the earth.
-- Volume E6 asks how to make a substance so that no chapter of this book has to be written about it.
-- Volume E7 is about fuels, batteries and hydrogen.
+- Volume E5 stays in the air: all the reactions of the radical that cleans it, and the ozone hole day by day.
+- Volume E6 stays in the water: every ion of a ground water, and the works that make it clean.
+- Volume E7 goes into the soil of a field.
+- Volume T3 asks how to make a substance so that no chapter of this book has to be written about it.
 - Volume A1 measures. It is the book for you if the plus-minus in the second column was the best part.
 - Volume F3 is about the doubt behind a number.
 - The water report of your own town. You can read it now, and you know which column to ask about.

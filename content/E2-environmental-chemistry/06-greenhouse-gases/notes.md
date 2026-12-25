@@ -32,7 +32,7 @@ What will the low clouds over the sea do? They are thin, and they cover much of 
 
 ## Where it goes
 
-Chapter 7 follows the CO₂ into rain and rock, and Chapter 8 into the sea. Chapter 13 opens the haze and asks what it hides. Chapter 16 has the ways to take CO₂ back out of the air. Why a colder layer sends less light, line by line, stands in the physics handbook. T1 has the engines and the power stations, and T1 Chapter 9 asks what one unit of heat costs in carbon. What a tonne *should* cost is asked in Chapter 14.
+Chapter 7 follows the CO₂ into rain and rock, and Volume E8 into the sea. E13 opens the haze and asks what it hides. E16 has the ways to take CO₂ back out of the air. Why a colder layer sends less light, line by line, stands in the physics handbook. T1 has the engines and the power stations, and T1 Chapter 9 asks what one unit of heat costs in carbon. What a tonne *should* cost is asked in Chapter 14.
 
 ## Talk about it
 
