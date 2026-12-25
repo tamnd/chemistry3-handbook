@@ -14,7 +14,7 @@ Lead in one core of ice from the south of Greenland, 1772 to 2002. Each dot is t
 
 Read it from the left. Until 1860 the ice has about 10 nanograms in a kilogram. Then it goes up, and around 1910 it has 128. What stood in the towns then? Chimneys with coal. Coal has traces of lead, and it was burned without any filter. The authors found the marks of coal in the same layers [@mcconnell2008]. So the first large lead of modern times came before petrol had any.
 
-In the 1920s the line goes down a little, and then it climbs to the second hill, 238 ng/kg in the years 1965 to 1969. These are the years of leaded petrol. After 1970 country after country took the lead out, and the line falls. In 1990 to 1994 there were 21 ng/kg. It is an eleventh of the top, and still more than twice the amount of 1800.
+In the early 1920s the line falls to less than a half of this, 52 ng/kg. Later it climbs to the second hill, 238 ng/kg in the years 1965 to 1969. These are the years of leaded petrol. After 1970 country after country took the lead out, and the line falls. In 1990 to 1994 there were 21 ng/kg. It is an eleventh of the top, and still more than twice the amount of 1800.
 
 What the wind did with the lead of a motor road in Ohio, it had done with the smoke of the Romans.
 

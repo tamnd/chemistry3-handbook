@@ -32,7 +32,7 @@ Since 1967 Flint had bought its water from Detroit. It came from Lake Huron, and
 - *More chloride.* The new water had 62 to 95 mg/L of it. The river brought half to three quarters of this, and the rest was the iron chloride that the works added to make flocs.
 - *A pH that moved.* In the first three months it lay anywhere between 7.0 and 8.5.
 
-Chloride and sulfate pull in opposite directions where lead touches copper, in the solder for example. Sulfate makes a lead salt that sticks, and chloride does not. So people look at the ratio of the two masses. For works whose water had a ratio below 0.58, one study found that all of them stayed under the limit for lead. Above it, 36 percent did. In Flint the ratio was 2.9, and later 3.8 [@masten2016].
+Chloride and sulfate pull in opposite directions where lead touches copper, in the solder for example. Sulfate makes a lead salt that sticks, and chloride does not. So people look at the ratio of the two masses. For works whose water had a ratio below 0.58, one study found that all of them stayed under the limit for lead. Above it, 36 percent did. In Flint the ratio lay between 2.8 and 3.8 in 2014 and 2015 [@masten2016].
 
 ::: figure fig:hgm-skin-goes {fig=e2-10-skin-goes width=1 interactive=skin-goes}
 The wall of the pipe in four steps: with phosphate, after the switch, half a year later, and with phosphate again. Move the step. The skin gets thin and breaks, and it does not come back in a day. A drawing of the idea, without a scale for time.

@@ -59,13 +59,15 @@ The sum: $2 \times 10 = 20$ µg a day, and per kilogram of her body $20/60 = 0.3
 Large groups exist. In one district people were followed for years, and somebody had measured the arsenic in the well of each. More arsenic went with more deaths. If you carry this over to the whole country, you get a number (@ex:hgm-ranges).
 
 ::: example ex:hgm-ranges (How many deaths, and how sure?)
-Flanagan and colleagues computed that in one year 23,577 adult deaths go back to water above 50 µg/L, and 19,140 to water between 10 and 50. They took how much the risk grows from one long study. With the numbers of a second study they get nearly twice as many [@flanagan2012]. How large is the risk for one person, and what is sure?
+Flanagan and colleagues computed that in one year 23,577 adult deaths go back to water above 50 µg/L, and 19,140 to water between 10 and 50. They took how much the risk grows from one long study. With the numbers of a second study the total is 56,425 [@flanagan2012]. How large is the risk for one person, and what is sure?
 
 A guess first: with so many deaths everybody in a village would know of one.
 
 The sum: $23\,577 / 20\times 10^6 = 1.2$ in 1000 people in a year. For the group between 10 and 50 it is $19\,140 / 25\times 10^6 = 0.8$ in 1000. Together they are 42,717 deaths, and the paper gives this as 5.6 percent of all adult deaths.
 
-*What this means:* in a village of 1000 people it is about one death a year among many others, and none of them has the name "arsenic" on it. The harm is measured in the studies. The number for the country is calculated. It could be 40,000 or 80,000, and no choice of study makes it zero.
+*What this means:* in a village of 1000 people it is about one death a year among many others, and none of them has the name "arsenic" on it. The harm is measured in the studies. The number for the country is calculated. It is 43,000 with one study and 56,000 with the other, and neither choice makes it zero.
+
+*Why the first study?* In the second one, water between 10 and 50 µg/L looks more dangerous than water with more arsenic, and it alone gives 35,210 deaths. The authors do not believe this, so they work with the first study.
 :::
 
 Look at the two groups once more. Nearly half of the computed deaths come from people who drink water *below* the limit of the country. Some of them may have had worse water before, and the authors say so. But a smaller risk for more people can weigh as much as a large risk for few.

@@ -149,7 +149,7 @@ Go back to @ex:hgm-ranges. How sure is the number for a whole country?
 
 1. Which share of the 42,717 deaths belongs to people who drank water below the limit of the country?
 2. Of 14,442 samples 13.3 percent were above 50 µg/L. How many samples were these? A count of $N$ has a random error of about $\sqrt{N}$. How many percent is this?
-3. Another study of the risk gives nearly twice as many deaths. Compare this step with your result of question 2. Which of the two makes the total unsure?
+3. With another study of the risk the total is 56,425 deaths. By how many percent is this more? Compare this step with your result of question 2. Which of the two makes the total unsure?
 4. Write the result in one sentence for a newspaper, with a range and without false digits.
 5. A programme gave clean water for 11 dollars a person. What would it cost for the 5 million people above 200 µg/L? Why can nobody promise fewer deaths in the *next* year?
 :::

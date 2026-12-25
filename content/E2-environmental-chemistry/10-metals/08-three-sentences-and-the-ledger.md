@@ -43,7 +43,7 @@ Each chapter of this volume closes with its account. What was measured, what was
 | Which form made people ill in Minamata? | methylmercury in the waste, the mud and the shellfish [@minamata2002] | | no |
 | Did the change of water bring lead to the children of Flint? | the share above 5 µg/dL from 2.4 to 4.9 percent, and outside the town no sure change [@hannaattisha2016] | 65 million dollars of harm [@zahran2017] | no |
 | Why is there arsenic in the wells? | arsenic beside iron(II) and phosphate, in water without oxygen [@mcarthur2001] | | no |
-| How many people does it harm? | 13 percent of 14,442 samples above 50 µg/L in 2009 | 43,000 deaths in a year, or nearly twice as many with another study [@flanagan2012] | no; the range is wide |
+| How many people does it harm? | 13 percent of 14,442 samples above 50 µg/L in 2009 | 43,000 deaths in a year, or 56,000 with another study [@flanagan2012] | no; it depends on the study of the risk |
 | How much lead can a child have without harm? | in seven groups of children together: more lead, lower scores, also below 10 µg/dL [@lanphear2005] | 0.1 to 1.0 µg/dL for the loss of one point [@budtzjorgensen2013] | **how low a level of lead must be before no harm is found** |
 
 **The quarrel, in short.** For decades the line for lead in blood has moved down, because studies kept finding something below it. In 2005 Bruce Lanphear and colleagues put the data of 1333 children together. From 2.4 to 30 µg/dL the score in a test of intelligence was 6.9 points lower. More than half of this, 3.9 points, came between 2.4 and 10. So the *first* micrograms seemed to weigh most [@lanphear2005].

@@ -196,20 +196,20 @@ title: Solutions
 ::: hint exr:hgm-deaths-and-range
 1. Divide.
 2. First the count, then its root, then the root over the count.
-3. Compare 2 percent with a factor of two.
+3. Divide the second total by the first one.
 4. How many digits do you believe?
 5. When did the arsenic do its work that shows today?
 :::
 
 ::: answer exr:hgm-deaths-and-range
-1. 45 percent. 2. 1921 samples, ±2.3 percent. 3. The study of the risk. 4. Between 40,000 and 80,000 deaths a year. 5. 55 million dollars.
+1. 45 percent. 2. 1921 samples, ±2.3 percent. 3. 32 percent; the study of the risk. 4. Between 43,000 and 56,000 deaths a year. 5. 55 million dollars.
 :::
 
 ::: solution exr:hgm-deaths-and-range
 1. $19\,140/42\,717 = 0.45$.
 2. $0.133 \times 14\,442 = 1921$, and $\sqrt{1921} = 44$. This is 2.3 percent of the count. A real survey takes several homes in each village, so its error is somewhat larger.
-3. A factor of nearly two is a change of nearly 100 percent, forty times more than 2.3 percent. Ten times more samples would make the total hardly any surer. Better studies of the risk would.
-4. For example: "In Bangladesh some 40,000 to 80,000 adults a year died early because of arsenic in their water, by the measurements of 2009."
+3. $56\,425/42\,717 = 1.32$, so 32 percent more. This is 14 times as much as 2.3 percent. Ten times more samples would make the total hardly any surer. Better studies of the risk would.
+4. For example: "In Bangladesh some 43,000 to 56,000 adults a year died early because of arsenic in their water, by the measurements of 2009."
 5. $5\times 10^{6} \times 11 = 55$ million dollars. The harm grows over many years of drinking. Whoever falls ill next year has it from the years before. So clean water pays late, and that makes it hard for a government to choose.
 :::
 

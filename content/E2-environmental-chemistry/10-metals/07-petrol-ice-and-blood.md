@@ -34,13 +34,14 @@ Here is the part that you need. For petrol there are two printed values: 200,000
 | 1975 to 1979 | 183.0 | | | |
 | 1985 to 1989 | 45.9 | | | |
 | 1990 to 1994 | 21.1 | | | |
+| 1995 to 1999 | 31.6 | | | |
 | 2000 to 2002 | 22.9 | | | |
 
 **What to do.**
 
 1. *Draw the ice.* Put the year across and the lead up, as dots. Take the middle of each stretch of years. How many hills do you see?
 2. *The first hill.* Leaded petrol came in the early 1920s. Which dots cannot have to do with it? What burned in those years?
-3. *Count in halves.* A number that falls from $a$ to $b$ has $\log_2(a/b)$ halvings behind it. Compute it for petrol from 1973 to 1995. Then for the ice from 1965 to 1969 to 1990 to 1994, and for the blood from the first survey to the third.
+3. *Count in halves.* A number that falls from $a$ to $b$ has $\log_2(a/b)$ halvings behind it. Compute it for petrol from 1973 to 1995. Do the same for the ice, from the years 1965 to 1969 to the years 1990 to 1994. Then for the blood, from the first survey to the third.
 4. *The time for one half.* Divide the years by the number of halvings, for all three. Take the middle of each stretch.
 5. *Order them.* Which one falls fastest, and which one slowest? Give one reason for the blood and one for the ice.
 6. *The end of the ice.* Look at the last three values. Does the ice go on falling? Compare them with 1800.
@@ -65,4 +66,4 @@ Here is the part that you need. For petrol there are two printed values: 200,000
 
 **What it does not say.** Three lines that fall together are no proof that one makes the others fall. In the same years the lead left the solder of cans and the paint, and works got filters. The petrol has two points only, so nobody can see its curve between them. And one core of ice is one place. In a year with little snow or another wind it can tell a different story, and this is why we took means.
 
-**Change one thing.** Take the single years from the file and not the means. How much do two neighbouring years differ? Would you still have seen the first hill in the year 1920, if you had only the last ten layers?
+**Change one thing.** The table has 13 of the 47 means of the file. Draw all of them. By how much do two neighbours differ at most? Now keep only one mean in each 20 years: 1800, 1820, 1840 and so on. Do you still see two hills, and how high are they?
