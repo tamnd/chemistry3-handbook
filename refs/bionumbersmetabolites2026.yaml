@@ -9,3 +9,4 @@ open: true
 note: "Glutamate about 100 mM and potassium about 200 mM in E. coli."
 uses:
   B1/01: "Glutamate and potassium in the bacterium."
+  B1/14: "ATP, ADP and NAD in the bacterium."

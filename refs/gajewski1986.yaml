@@ -12,3 +12,4 @@ open: true
 note: The heat of the reaction of ATP with water, measured with an enzyme in a sensitive calorimeter and corrected to the ions of the equation. We read only the abstract, which has the value and its uncertainty.
 uses:
   I1/09: "The heat of ATP with water, beside the heat of the acids."
+  B1/14: "The measured heat of ATP with water."
