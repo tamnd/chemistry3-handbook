@@ -1,0 +1,11 @@
+key: wikipediateslamodel32026
+type: web
+title: "Tesla Model 3"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Tesla_Model_3
+accessed: 2026-12-24
+open: true
+note: "Read for the mass and the energy of the battery pack, and for the energy per 100 km."
+uses:
+  P7/13: "The mass and the energy of the pack of a car, and its use per 100 km."

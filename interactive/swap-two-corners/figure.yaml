@@ -1,0 +1,58 @@
+# F6, chapter 8. A carbon atom with the neighbours R, B, Y and G at the corners of a regular tetrahedron. A swap lets two letters change their places. The
+# form is the sign of the volume that R, B and Y span, so it does not change with a turn. The still picture is figs/F6/f6-08-swap-two-corners.py.
+uses: space
+inputs:
+  - key: one
+    label: {en: "First swap (0 none, 1 RB, 2 RY, 3 RG, 4 BY, 5 BG, 6 YG)", vi: "Lần đổi chỗ thứ nhất (0 không, 1 RB, 2 RY, 3 RG, 4 BY, 5 BG, 6 YG)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 6
+  - key: two
+    label: {en: "Second swap (0 none, 1 RB, 2 RY, 3 RG, 4 BY, 5 BG, 6 YG)", vi: "Lần đổi chỗ thứ hai (0 không, 1 RB, 2 RY, 3 RG, 4 BY, 5 BG, 6 YG)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn the result, degrees", vi: "Xoay kết quả, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt the result, degrees", vi: "Nghiêng kết quả, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: swaps
+    label: {en: "Swaps", vi: "Số lần đổi chỗ"}
+    digits: 0
+  - key: moved
+    label: {en: "Corners with another letter than before", vi: "Số đỉnh có chữ khác lúc đầu"}
+    digits: 0
+say:
+  first:
+    en: "No swap yet: the first form."
+    vi: "Chưa đổi chỗ lần nào: dạng đầu."
+  mirror:
+    en: "One swap: the mirror form. No turn brings it back to the form at the left."
+    vi: "Một lần đổi chỗ: dạng trong gương. Xoay kiểu nào cũng không trở lại được dạng bên trái."
+  again:
+    en: "Two swaps: the first form again. A turn brings it to the form at the left."
+    vi: "Hai lần đổi chỗ: lại là dạng đầu. Xoay một chút là được dạng bên trái."
+checks:
+  - in: {one: 0, two: 0, turn: 20, tilt: 15}
+    out: {swaps: 0, moved: 0, say: first}
+  - in: {one: 6, two: 0, turn: 20, tilt: 15}
+    out: {swaps: 1, moved: 2, say: mirror}
+  - in: {one: 0, two: 3, turn: -90, tilt: 90}
+    out: {swaps: 1, moved: 2, say: mirror}
+  - in: {one: 6, two: 6, turn: 0, tilt: 0}
+    out: {swaps: 2, moved: 0, say: again}
+  - in: {one: 6, two: 1, turn: 0, tilt: 0}
+    out: {swaps: 2, moved: 4, say: again}
+  - in: {one: 1, two: 2, turn: 100, tilt: -40}
+    out: {swaps: 2, moved: 3, say: again}

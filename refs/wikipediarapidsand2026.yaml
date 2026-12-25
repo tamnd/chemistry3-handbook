@@ -1,0 +1,11 @@
+key: wikipediarapidsand2026
+type: web
+title: "Rapid sand filter"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Rapid_sand_filter
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/09: "The depth and the grains of a bed of sand, and how it is washed."

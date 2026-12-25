@@ -2,7 +2,7 @@
 #
 # The letters of P3 and Q1 hold here too, but two of them change: q and Q are sums over states in P6 and never a heat or a reaction quotient. A heat is written T \Delta S, \Delta H or in words. Each sum over states is a pure number. The writer of a chapter adds its own rows.
 # p_n and n_n hold for each index that is a number, as p_0 and n_2. An index that is a letter, as p_J, needs its own row. \Delta E_0 is read from E_0, and q^\ddagger from q.
-# Still to add by the writers: the reduced mass \mu in Chapter 5 (it is the chemical potential elsewhere), and \sigma_\mathrm{p} as a length in Chapter 10. In Chapter 14 the sums are for one unit of volume, and the rate constant is k_\mathrm{r}, never k(T).
+# Still to add by the writers: the reduced mass \mu in Chapter 5 (it is the chemical potential elsewhere). In Chapter 14 the sums are for one unit of volume, and the rate constant is k_\mathrm{r}, never k(T).
 
 - symbol: W
   name: number of ways
@@ -224,3 +224,58 @@
   dim: 1
   unit: 1
   home: P6/01-why-do-big-numbers-behave
+- symbol: Z
+  name: sum over the places of all atoms, for one atom
+  dim: L^3
+  unit: m^3
+  home: P6/10-when-molecules-feel-each-other
+- symbol: f
+  name: factor of a place less one
+  dim: 1
+  unit: 1
+  home: P6/10-when-molecules-feel-each-other
+- symbol: v_\mathrm{x}
+  name: extra room of a pair
+  dim: L^3
+  unit: m^3
+  home: P6/10-when-molecules-feel-each-other
+- symbol: v
+  name: room that one ball closes to the centre of another
+  dim: L^3
+  unit: m^3
+  home: P6/10-when-molecules-feel-each-other
+- symbol: \lambda
+  name: reach of a valley over the diameter
+  dim: 1
+  unit: 1
+  home: P6/10-when-molecules-feel-each-other
+- symbol: a
+  name: pull in the equation of van der Waals
+  dim: M L^5 T^-2 N^-2
+  unit: Pa m^6/mol^2
+  home: P6/10-when-molecules-feel-each-other
+- symbol: b
+  name: size in the equation of van der Waals
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P6/10-when-molecules-feel-each-other
+- symbol: V_\mathrm{m}
+  name: volume of one mole
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P6/10-when-molecules-feel-each-other
+- symbol: \varepsilon_\mathrm{p}
+  name: depth of the smooth pair curve
+  dim: M L^2 T^-2
+  unit: J
+  home: P6/10-when-molecules-feel-each-other
+- symbol: \sigma_\mathrm{p}
+  name: distance where the smooth pair curve is zero
+  dim: L
+  unit: m
+  home: P6/10-when-molecules-feel-each-other
+- symbol: r
+  name: distance of two centres
+  dim: L
+  unit: m
+  home: P6/10-when-molecules-feel-each-other

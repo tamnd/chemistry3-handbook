@@ -1,0 +1,11 @@
+key: metoffice2026smog
+type: web
+title: "The Great Smog of 1952"
+year: 2026
+publisher: "Met Office"
+url: https://www.metoffice.gov.uk/weather/learn-about/weather/case-studies/great-smog
+accessed: 2026-12-24
+open: true
+note: "The weather of 5 to 9 December 1952, what the chimneys gave off each day, and the Clean Air Acts of 1956 and 1968."
+uses:
+  E2/05: "The days, the layer of fog, the amounts of each day and the laws."
