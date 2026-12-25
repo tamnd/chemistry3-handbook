@@ -23,7 +23,7 @@ The trace is a kitchen colour in tap water. It takes an hour, and an hour before
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **Cups:** take clear plastic ones, because wet hands drop things. If a glass breaks, an adult picks up the pieces, with shoes on and with a thick cloth.
-- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse.
+- **In an eye:** rinse at once with running water, and take out contact lenses. Call the poison centre while you rinse. If nobody can call, rinse for 15 to 20 minutes first.
 - **Throw away:** the water goes into the sink. The cabbage goes to the food waste.
 - **If something goes wrong, call the poison centre.** If somebody chokes, cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
