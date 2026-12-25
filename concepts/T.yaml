@@ -247,7 +247,7 @@
     vi: dòng cắt
   forms:
     en: [tear streams]
-  home: T1/11-the-whole-flow-sheet
+  home: T1/11-the-whole-flow-sheet/01-an-order-for-the-boxes
   prerequisites: [recycle]
 - id: fixed-point-iteration
   term:
@@ -255,7 +255,7 @@
     vi: phép lặp điểm bất động
   forms:
     en: [fixed-point iterations]
-  home: T1/11-the-whole-flow-sheet
+  home: T1/11-the-whole-flow-sheet/02-cut-guess-go-round
   prerequisites: [tear-stream]
 - id: capital-cost
   term:
