@@ -23,7 +23,7 @@ In the band of hydrogen fluoride R(0) stands at 3998.08 and P(2) at 3874.74 cm‚Å
 :::
 
 ::: exercise exr:hcl-who-has-a-needle {level=1 kind=context}
-Seven dances: the stretch of $\ce{CO}$; the bend of $\ce{CO2}$; the stretch of $\ce{CO2}$ in which both oxygen atoms move the same way; the bend of $\ce{HCN}$; the stretch of $\ce{HBr}$; the stretch of $\ce{NO}$, which has a single electron; and the umbrella of $\ce{NH3}$.
+Seven dances: the stretch of $\ce{CO}$; the bend of $\ce{CO2}$; the stretch of $\ce{CO2}$ in which both oxygen atoms move the same way; the bend of $\ce{HCN}$; the stretch of $\ce{HBr}$; the stretch of $\ce{NO}$, which has a single electron; and the umbrella of $\ce{NH3}$. (Hydrogen cyanide, carbon monoxide and nitric oxide are poisons. Here they are only words and drawings.)
 
 - *(a)* Which bands have a needle in the middle?
 - *(b)* For each of them, give the reason in five words.
@@ -88,8 +88,8 @@ In the band of the stretch of $\ce{CO2}$ the teeth of the lower ladder give $4 \
 - *(d)* A bond of carbon and oxygen is between 113 and 143 pm long. Could he have noticed his mistake?
 :::
 
-::: exercise exr:hcl-more-pressure {level=2 kind=context}
-One looks at the band of the same gas, first thin, and then with much more of another gas pressed in, so that the molecules are hit much more often. A hit cuts the turning short, and the line gets wider (Chapter 10).
+::: exercise exr:hcl-more-pressure {level=2 kind=context views=true}
+**From the molecules to the picture.** A chemist looks at the same band twice: first when the molecules are seldom hit by others, and then when they are hit much more often. A hit cuts the turning short, and the line gets wider (Chapter 10).
 
 - *(a)* Describe the picture when the lines are as wide as their distance.
 - *(b)* What is still to be seen of the two hills, and of the hole?

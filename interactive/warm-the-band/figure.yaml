@@ -1,0 +1,49 @@
+# P5, chapter 5. The calculated band of hydrogen chloride at a temperature that the reader chooses. The still picture is figs/P5/p5-05-warm-the-band.py.
+inputs:
+  - key: k
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 100
+    max: 2300
+    step: 1
+    start: 298
+readout:
+  - key: apart
+    label: {en: "From top to top", vi: "Từ đỉnh này đến đỉnh kia"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: tooth
+    label: {en: "The tallest tooth on the right starts from <var>J</var>", vi: "Vạch cao nhất bên phải đi từ <var>J</var>"}
+    digits: 0
+  - key: high
+    label: {en: "Its height, compared with 298 K", vi: "Chiều cao của nó so với ở 298 K"}
+    unit: "%"
+    digits: 0
+  - key: far
+    label: {en: "R(8), compared with the tallest tooth", vi: "R(8) so với vạch cao nhất"}
+    unit: "%"
+    digits: 1
+say:
+  cold:
+    en: "Cold gas: a few tall teeth close to the hole. R(8) is nearly nothing."
+    vi: "Khí lạnh: vài vạch cao sát khoảng trống. R(8) gần như không có."
+  room:
+    en: "At 298 K the fullest level is J = 3, but the tallest tooth on the right is R(2). The height counts the open directions as well."
+    vi: "Ở 298 K mức đông nhất là J = 3, nhưng vạch cao nhất bên phải là R(2). Chiều cao còn tính cả số hướng được phép."
+  hot:
+    en: "The hills are lower and wider, and their tops stand farther apart. The hole stays where it was."
+    vi: "Hai ngọn đồi thấp và rộng hơn, hai đỉnh xa nhau hơn. Khoảng trống vẫn ở chỗ cũ."
+  flame:
+    en: "As hot as a flame. A few molecules shake already before the photon comes, at 2300 K about one in six. Their own bands are not drawn."
+    vi: "Nóng như ngọn lửa. Một số phân tử đã rung trước khi photon đến, ở 2300 K khoảng một phần sáu. Các dải riêng của chúng không được vẽ."
+# From a second program in Python with a sum over 60 levels.
+checks:
+  - in: {k: 100}
+    out: {apart: 82.27665919999981, tooth: 1, high: 191.5103519985725, far: 0.01321203414713532, say: cold}
+  - in: {k: 298}
+    out: {apart: 123.35172480000028, tooth: 2, high: 100.0, far: 11.284212818685843, say: room}
+  - in: {k: 600}
+    out: {apart: 182.0692368, tooth: 4, high: 69.19315718253493, far: 50.31958132103596, say: hot}
+  - in: {k: 1000}
+    out: {apart: 222.29709920000005, tooth: 5, high: 52.716451131342566, far: 81.33156534007126, say: hot}
+  - in: {k: 2300}
+    out: {apart: 342.04437919999964, tooth: 8, high: 34.05688491480343, far: 100.0, say: flame}

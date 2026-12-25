@@ -24,8 +24,8 @@ The table of the chances. The first die is the row, the second die is the column
 4. **The chlorine.** Throw the other two coins together. Two heads are a molecule with ³⁷Cl, which happens one time in four. All else is ³⁵Cl.
 5. **The cross.** Put a cross over the mark of the line, one on top of the other. For heavy chlorine draw a small ring in place of the cross.
 6. **Look early.** Stop after 20 molecules. Do you see two hills? Would you say so to somebody who does not know what must come out?
-7. **Go on** to 100 molecules. Look again after 50.
-8. **Count** the crosses and rings over each line, all signs of the R side, all of the P side, and all rings.
+7. **Go on.** Make it 100 molecules. Look again after 50.
+8. **Count.** Look at the crosses and rings over each line, all signs of the R side, all of the P side, and all rings.
 
 :::
 
