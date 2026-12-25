@@ -33,7 +33,7 @@ The lowest level of hydrogen against the field. Twice the field, four times the 
 ## How soft is hydrogen? {#sec:nud-how-soft}
 
 Now we need the numerators and the gaps. For the field along $z$ the 1s function is coupled only to p functions that point along $z$, and not to s or d. (An s function is as round as 1s, and a d function has the same value at two opposite points of the atom. Between these two points $z$ times 1s changes its sign, so the parts cancel.) Begin with the nearest neighbour, 2p. The area is $\int\psi_{1\mathrm{s}}\,z\,\psi_{2\mathrm{p}}\,\mathrm{d}\tau = 0.7449\,a_0$, and the gap is $\tfrac12 - \tfrac18 = \tfrac38$ hartree. With @eq:nud-second-order and @eq:nud-polarizability this neighbour gives
-$$ \frac{\alpha_\mathrm{p}}{4\pi\varepsilon_0} = 2\times\frac{0.7449^2}{3/8}\,a_0^3 = 2.96\,a_0^3. $$
+$$ \frac{\alpha_\mathrm{p}}{4\pi\varepsilon_0} = 2\times\frac{\qty{0.7449}{}^2}{3/8}\,a_0^3 = \qty{2.96}{}\,a_0^3. $$
 
 Now the others. State 3p adds 0.40 and 4p adds 0.13. All the bound p states together give 3.66. Is this the end? No. An electron in a hydrogen atom can also have an energy above zero, and then it is free. These states belong to the complete set as well. They add another 0.84. Together it makes 4.50.
 
@@ -56,7 +56,7 @@ With $f = z$ the first term is zero and the second is $z/r$. So we get $\frac{z}
 $$ \chi = -F\,z\left(1 + \frac{r}{2}\right)\psi_0. $$ {#eq:nud-new-cloud}
 
 *Step 4. The energy.* The second order is the area $\int\psi_0\,Fz\,\chi\,\mathrm{d}\tau$. In a round cloud the average of $z^2$ is a third of the average of $r^2$. For 1s the averages of $r^2$ and $r^3$ are 3 and 7.5. So
-$$ E^{(2)} = -F^2\left(\frac{3}{3} + \frac12\cdot\frac{7.5}{3}\right) = -\frac94F^2. $$ {#eq:nud-nine-quarters}
+$$ E^{(2)} = -F^2\left(\frac{3}{3} + \frac12\cdot\frac{\qty{7.5}{}}{3}\right) = -\frac94F^2. $$ {#eq:nud-nine-quarters}
 :::
 
 Compare with $-\tfrac12\alpha_\mathrm{p}\mathcal{E}^2$, and you have the result

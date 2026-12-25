@@ -18,7 +18,7 @@ def way(c):
     f = ph.Frame(c, (-20, 100), (0, 14), box=(1.5, 1.2, 10.6, 7.4))
     f.axes("e", r"\text{share of the dry gas}", r"\%", r"\%", xticks=range(-20, 101, 20), yticks=range(0, 15, 2))
     c.path([f(-20, 0), f(0, 0), f(0, 14), f(-20, 14)], closed=True, color=GREY, width=0.6, fill=tint(GREY, 0.75), layer=BACK)
-    words(c, *f(-10, 7), ["too little", "air:", "carbon", "monoxide"])
+    words(c, *f(-10, 7), ["too little", "air:", "carbon", "monoxide"], size="small")
     es = [k / 50 for k in range(51)]
     for j, colour in ((0, SUGAR), (1, COAL)):
         c.path([f(100 * e, 100 * flue(e)[j]) for e in es], color=colour, width=2.0, dash="solid" if j == 0 else "dashed")
