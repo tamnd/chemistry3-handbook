@@ -59,13 +59,13 @@ Each set stands in the folder `data/E2` with its source, its licence and a note 
 
 Two sets live with other volumes. The lead in the blood of children, for Chapter 10, is in `data/I1/blood-lead`. The oxygen on Mauna Loa, for Chapters 3 and 6, is in `scripps-o2-mlo`.
 
-Programs compared these files with the pages they come from. No person has done it yet. The number of a cell can be wrong, and then we want to know it.
+No person has compared these files with their sources yet. The number of a cell can be wrong, and then we want to know it.
 
 ## Where to go next
 
-- Volume E5 follows the energy: what a kilowatt-hour costs in carbon, and what stores it.
+- Volume E5 goes further back, to the rocks, the seas and the first air of the earth.
 - Volume E6 asks how to make a substance so that no chapter of this book has to be written about it.
-- Volume E7 goes further back, to the rocks and to the first air of the earth.
+- Volume E7 is about fuels, batteries and hydrogen.
 - Volume A1 measures. It is the book for you if the plus-minus in the second column was the best part.
 - Volume F3 is about the doubt behind a number.
 - The water report of your own town. You can read it now, and you know which column to ask about.
