@@ -40,8 +40,10 @@ Counting is cheap. Is it true? The free energy has two parts, and one of them ca
 
 *The heats.* Six ammonia on nickel give off 88.0 kJ/mol [@phreeqcllnl2026]. Three en give off 117.2 kJ/mol [@phreeqcminteq2024].
 
+<!-- chb:allow N007 the two heats are those of the two tables cited in the paragraph above -->
 *The exchange.* $\Delta\Delta H^\circ = -117.2 - (-88.0) = -29.2$ kJ/mol. It gives off heat.
 
+<!-- chb:allow N007 the heat is the difference of the two cited heats above, and 50.6 is computed in this chapter from the cited constants -->
 *What is left.* $-T\Delta\Delta S^\circ = -50.6 - (-29.2) = -21.4$ kJ/mol.
 
 *Another table.* Take the constant and the heat of the ammonia ion from the tables of 1982. Then the whole is −49.4 kJ/mol, and the parts are −22.8 and −26.6 [@wagman1982].

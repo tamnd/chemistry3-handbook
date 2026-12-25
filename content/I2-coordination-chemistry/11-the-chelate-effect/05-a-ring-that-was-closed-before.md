@@ -80,10 +80,12 @@ Left, the crown 18-crown-6, a ring in two dimensions. Right, the cage [2.2.2], a
 :::
 
 ::: example ex:che-crown-potassium (A ring that is held by heat)
+<!-- chb:allow N007 the constant and the heat are those of the paper cited in the same sentence -->
 *The question.* Potassium and 18-crown-6 in water: $\log K = 2.04$ and $\Delta H^\circ = -26.6$ kJ/mol at 25 °C [@darnell2021]. What does the freedom do?
 
 *The free energy.* $-5.708 \times 2.04 = -11.6$ kJ/mol.
 
+<!-- chb:allow N007 both numbers come from the paper cited in the question above -->
 *The freedom.* $-T\Delta S^\circ = -11.6 + 26.6 = +15.0$ kJ/mol. It works against the crown.
 
 *In words.* $K$ is 110. In a solution with 0.01 mol/L of free crown, about half of the potassium is in a crown.
