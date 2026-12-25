@@ -44,7 +44,7 @@ The fair comparison is not a hydrogen atom. The electron of $\ce{H2+}$ belongs t
 
 ::: example ex:ion-density-at-the-nucleus (Where did it come from?)
 *At a proton* the density of a normal hydrogen atom is $1/\pi = 0.318$. Half of it is 0.159, and the tail of the other half adds 0.001. The sum has
-$$ \psi_+^2 = \frac{(1 + \mathrm{e}^{-R})^2}{2\pi\,(1 + S)} = \frac{1.0827^2}{2\pi \times 1.4597} = \qty{0.128}{}. $$
+$$ \psi_+^2 = \frac{(1 + \mathrm{e}^{-R})^2}{2\pi\,(1 + S)} = \frac{\qty{1.0827}{}^2}{2\pi \times \qty{1.4597}{}} = \qty{0.128}{}. $$
 
 So the density at each proton has *fallen* by a fifth. The area under the square must stay one. What the middle gets, the other places have to give. They are the places near the protons and the places behind them.
 :::
