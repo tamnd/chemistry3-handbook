@@ -16,7 +16,7 @@ def f(c):
     first, last = IODIDE[-1], IODIDE[0]
     assert f"{first[1]:.2g} {last[1]:.2g}" == "1.8e-07 0.02"
     x, y = g(283, log10(first[1]))
-    words(c, x + 0.3, y + 0.24, "$1.8\\times10^{-7}$ at 283 °C", pos="right")
+    words(c, x + 1.15, y + 0.12, "$1.8\\times10^{-7}$ at 283 °C", pos="right")
     x, y = g(508, log10(last[1]))
     words(c, x - 0.3, y + 0.05, "0.020 at 508 °C", pos="left")
     words(c, *g(425, -5.6), "110{,}000 times faster", pos="right", color=ENERGY)

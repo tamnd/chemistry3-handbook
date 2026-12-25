@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p6-14-where-to-put-the-line from figs/P6/p6-14-where-to-put-the-line.py, function f; fig:top-where-line -->
-<metadata id="m3-figure">{"name": "p6-14-where-to-put-the-line", "source": "figs/P6/p6-14-where-to-put-the-line.py", "function": "f", "labels": ["fig:top-where-line"], "sha256": "3496492fcce4ac24a6b611edbb6377dc97aafd322d16cd0a6b26a19a9941547c", "kind": "graph", "alt": "Two graphs over the same path. Above, a smooth hill of 8 kT with its top at 0. Below, on powers of ten, the counted crossings divided by the arrivals: 1 at the top and growing to both sides, 2.7 where the hill is 1 kT lower."}</metadata>
+<metadata id="m3-figure">{"name": "p6-14-where-to-put-the-line", "source": "figs/P6/p6-14-where-to-put-the-line.py", "function": "f", "labels": ["fig:top-where-line"], "sha256": "14206b61f2914cac00f4140592fcbb493ab1d02c1864f60f5344b36e91cab4ab", "kind": "graph", "alt": "Two graphs over the same path. Above, a smooth hill of 8 kT with its top at 0. Below, on powers of ten, the counted crossings divided by the arrivals: 1 at the top and growing to both sides, 2.7 where the hill is 1 kT lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -308,9 +308,9 @@
 <use xlink:href="#glyph-1-0" x="254.038" y="148.081"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-19" x="150.516" y="174.355"/>
-<use xlink:href="#glyph-1-20" x="154.669" y="174.355"/>
-<use xlink:href="#glyph-1-21" x="156.634" y="174.355"/>
+<use xlink:href="#glyph-1-19" x="175.314" y="175.231"/>
+<use xlink:href="#glyph-1-20" x="179.467" y="175.231"/>
+<use xlink:href="#glyph-1-21" x="181.431" y="175.231"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-5" x="292.381" y="40.334"/>

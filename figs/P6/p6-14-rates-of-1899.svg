@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-14-rates-of-1899 from figs/P6/p6-14-rates-of-1899.py, function f; fig:top-rates-1899 -->
-<metadata id="m3-figure">{"name": "p6-14-rates-of-1899", "source": "figs/P6/p6-14-rates-of-1899.py", "function": "f", "labels": ["fig:top-rates-1899"], "sha256": "3a7b7beaee5fb0cac90429392ccd24adbde9bfaabe6399c76fa76e208a883b54", "kind": "graph", "alt": "Nine filled dots on a scale of powers of ten from a tenth of a millionth to a tenth, against the temperature from 280 to 510 degrees. They rise from 0.00000018 to 0.020 litres per mole and second."}</metadata>
+<metadata id="m3-figure">{"name": "p6-14-rates-of-1899", "source": "figs/P6/p6-14-rates-of-1899.py", "function": "f", "labels": ["fig:top-rates-1899"], "sha256": "43de1471b3b809c1e63453720f85092676d1891fbc19c952323b4454096152f8", "kind": "graph", "alt": "Nine filled dots on a scale of powers of ten from a tenth of a millionth to a tenth, against the temperature from 280 to 510 degrees. They rise from 0.00000018 to 0.020 litres per mole and second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -313,33 +313,33 @@
 <use xlink:href="#glyph-2-17" x="94.292" y="19.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="78.858" y="149.865"/>
-<use xlink:href="#glyph-3-2" x="83.007" y="149.865"/>
-<use xlink:href="#glyph-3-3" x="84.971" y="149.865"/>
+<use xlink:href="#glyph-3-1" x="101.824" y="153.109"/>
+<use xlink:href="#glyph-3-2" x="105.974" y="153.109"/>
+<use xlink:href="#glyph-3-3" x="107.938" y="153.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="91.102" y="149.865"/>
+<use xlink:href="#glyph-3-4" x="114.069" y="153.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="97.635" y="149.865"/>
-<use xlink:href="#glyph-3-5" x="101.785" y="149.865"/>
+<use xlink:href="#glyph-3-1" x="120.601" y="153.109"/>
+<use xlink:href="#glyph-3-5" x="124.751" y="153.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="105.939" y="146.518"/>
-<use xlink:href="#glyph-1-1" x="109.794" y="146.518"/>
+<use xlink:href="#glyph-1-0" x="128.906" y="149.762"/>
+<use xlink:href="#glyph-1-1" x="132.761" y="149.762"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="115.288" y="149.865"/>
-<use xlink:href="#glyph-2-0" x="119.366" y="149.865"/>
+<use xlink:href="#glyph-2-5" x="138.254" y="153.109"/>
+<use xlink:href="#glyph-2-0" x="142.333" y="153.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-18" x="124.417" y="149.865"/>
-<use xlink:href="#glyph-2-19" x="128.567" y="149.865"/>
-<use xlink:href="#glyph-2-20" x="132.717" y="149.865"/>
+<use xlink:href="#glyph-2-18" x="147.384" y="153.109"/>
+<use xlink:href="#glyph-2-19" x="151.534" y="153.109"/>
+<use xlink:href="#glyph-2-20" x="155.684" y="153.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="139.098" y="149.865"/>
-<use xlink:href="#glyph-2-10" x="141.481" y="149.865"/>
+<use xlink:href="#glyph-2-9" x="162.065" y="153.109"/>
+<use xlink:href="#glyph-2-10" x="164.448" y="153.109"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-21" x="264.671" y="46.455"/>
