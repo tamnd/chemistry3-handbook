@@ -740,13 +740,13 @@
     vi: phép đo phổ hấp thụ nguyên tử
   forms:
     en: [atomic absorption]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb
   prerequisites: [energy-level, beer-lambert-law]
 - id: atomic-emission
   term:
     en: atomic emission
     vi: sự phát xạ nguyên tử
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb
   prerequisites: [energy-level, emission-spectrum]
 - id: hollow-cathode-lamp
   term:
@@ -754,7 +754,7 @@
     vi: đèn cathode rỗng
   forms:
     en: [hollow cathode lamps]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/03-a-lamp-made-of-the-same-element
   prerequisites: [atomic-absorption-spectrometry]
 - id: inductively-coupled-plasma
   term:
@@ -762,7 +762,7 @@
     vi: plasma cặp cảm ứng
   forms:
     en: [inductively coupled plasmas]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/04-the-plasma
   prerequisites: [atomic-emission]
 - id: spectral-interference
   term:
@@ -770,7 +770,7 @@
     vi: sự cản trở phổ
   forms:
     en: [spectral interferences]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [interference, atomic-emission]
 - id: ionization-interference
   term:
@@ -778,13 +778,13 @@
     vi: sự cản trở do ion hoá
   forms:
     en: [ionization interferences]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [interference, ionization-energy]
 - id: self-absorption
   term:
     en: self-absorption
     vi: sự tự hấp thụ
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [atomic-emission]
 - id: interferometer
   term:

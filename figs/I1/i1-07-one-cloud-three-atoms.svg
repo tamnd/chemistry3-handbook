@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.83pt" height="154.87pt" viewBox="0 0 329.83 154.87">
 <!-- figure i1-07-one-cloud-three-atoms from figs/I1/i1-07-a-bond-over-three-atoms.py, function cloud; fig:bor-one-cloud -->
-<metadata id="m3-figure">{"name": "i1-07-one-cloud-three-atoms", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "cloud", "labels": ["fig:bor-one-cloud"], "sha256": "899070e4a741be5f0fac9117fe76e995c81b32412158155f8308693d02e747d1", "kind": "orbital", "alt": "One cloud of an electron pair over boron, hydrogen and boron, drawn in five steps of blue. The darkest part lies round the hydrogen and runs without a break along both links to the two boron atoms, like an arch."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-one-cloud-three-atoms", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "cloud", "labels": ["fig:bor-one-cloud"], "sha256": "806d34a20335da0a0f7db0d9241581f6b2626a6577ea512d5705f40471ecfcbd", "kind": "orbital", "alt": "One cloud of an electron pair over boron, hydrogen and boron, drawn in five steps of blue. The darkest part lies round the hydrogen and runs without a break along both links to the two boron atoms, like an arch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
