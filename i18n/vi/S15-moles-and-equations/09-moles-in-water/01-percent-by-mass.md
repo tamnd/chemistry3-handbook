@@ -1,7 +1,7 @@
 ---
 title: Nồng độ phần trăm
 source: content/S15-moles-and-equations/09-moles-in-water/01-percent-by-mass.md
-source_hash: 758282e5
+source_hash: 5ac442ac
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Hãy nhìn cột cuối. Cột này cho số gam trong 200 g, tức khoảng m�
 
 Trong bếp cũng có một cái bẫy nhỏ. Có nhãn tính theo số gam trong 100 g, có nhãn tính theo số gam trong 100 mL. Với giấm, hai con số này lệch nhau chưa đến một phần trăm, vì 100 mL giấm nặng gần 100 g. Với một thứ siro đặc thì chúng lệch nhau nhiều hơn hẳn. Nếu nhãn không nói rõ, hãy hỏi.
 
-Có thể cho thêm muối mãi không? Không. Ở 25 °C, 100 g nước chỉ hoà tan được khoảng 36 g muối ăn [@wikipediasodiumchloride2026]. Phần muối thêm nữa nằm lại dưới đáy. Tập *Khi nào thì điều gì đó xảy ra?* hỏi vì sao có giới hạn ấy.
+Có thể cho thêm muối mãi không? Không. Ở 25 °C, 100 g nước chỉ hoà tan được khoảng 36 g muối ăn [@wikipediasodiumchloride2026]. Phần muối thêm nữa nằm lại dưới đáy. Tập S16, *Chất khí, dung dịch và các trạng thái của vật chất*, hỏi vì sao có giới hạn ấy.
 
 ::: check chk:percent-by-mass
 1. @fig:mlr-check-percent có ba cái cốc. Cốc nào có nồng độ phần trăm của đường lớn nhất, và cốc nào nhỏ nhất?
