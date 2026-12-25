@@ -17,7 +17,7 @@ chbFigure("rxb-x-s-y-slider", (function () {
       out += '<line class="axis" x1="' + X + '" x2="' + t.f2(X + w) + '" y1="' + t.f2(Y - h) + '" y2="' + t.f2(Y - h) + '" style="stroke-width:1.6"/>';
       out += '<rect class="axis" x="' + X + '" y="' + (Y - A) + '" width="' + A + '" height="' + A + '" style="fill:none;stroke-width:1.8"/>';
       out += text(X + w / 2, Y + 18, "X = " + t.num(v.x / 100, 2)) + text(X - 4, Y - h / 2 + 4, "S = " + t.num(v.s / 100, 2), "end");
-      [[GREEN, 0.5, vi ? "hiệu suất" : "the yield", m.y], [BAD, 0.42, vi ? "mất đi" : "lost", m.lost], [GREY, 0.14, vi ? "đi qua, không đổi" : "came through", m.left]].forEach(function (r, k) {
+      [[GREEN, 0.5, vi ? "hiệu suất" : "the yield", m.y], [BAD, 0.42, vi ? "bị mất" : "lost", m.lost], [GREY, 0.14, vi ? "không thay đổi" : "came through", m.left]].forEach(function (r, k) {
         var y = 78 + 44 * k;
         out += box(272, y - 11, 14, 14, r[0], r[1], t) + '<rect x="272" y="' + (y - 11) + '" width="14" height="14" fill="none" stroke="' + r[0] + '" stroke-width="1"/>';
         out += text(294, y, r[2], "start") + text(294, y + 16, t.num(r[3], 1) + (vi ? "%" : " %"), "start");

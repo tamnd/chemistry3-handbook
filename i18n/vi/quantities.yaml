@@ -386,6 +386,33 @@ number of equal neighbours: số hạt nhân láng giềng tương đương
 rate constant of an exchange: hằng số tốc độ của sự trao đổi
 temperature: nhiệt độ
 
+# A3 Instrumental Analysis
+
+signal-to-noise ratio: tỉ số tín hiệu trên nhiễu
+frequency of a disturbance: tần số của nhiễu
+width of the band of frequencies: bề rộng dải tần số
+share of stray light in the light of the detector: phần ánh sáng lạc trong ánh sáng tới đầu dò
+distance of two slits of a grating: khoảng cách hai khe của cách tử
+order of a grating: bậc của cách tử
+length of the box of a spectrometer: chiều dài hộp của máy đo phổ
+place on the scale of a spectrometer: vị trí trên thang của máy đo phổ
+width of a slit: bề rộng của khe
+band of wavelengths of a slit: dải bước sóng đi qua khe
+quantum yield: hiệu suất lượng tử
+glow that a detector sees: huỳnh quang mà đầu dò nhận được
+difference of the ways of two beams: hiệu quang trình của hai chùm sáng
+retention time: thời gian lưu
+time of a substance that does not wait: thời gian của chất không bị lưu giữ
+width of a peak at its foot: bề rộng chân pic
+width of a peak at half its height: bề rộng pic ở nửa chiều cao
+height of one theoretical plate: chiều cao của một đĩa lí thuyết
+steady voltage of a quadrupole: điện áp không đổi của bộ lọc tứ cực
+swinging voltage of a quadrupole: điện áp dao động của bộ lọc tứ cực
+number of the steady voltage of a quadrupole: thông số điện áp không đổi của bộ lọc tứ cực
+number of the swinging voltage of a quadrupole: thông số điện áp dao động của bộ lọc tứ cực
+selectivity coefficient of an electrode: hệ số chọn lọc của điện cực
+distribution ratio between two liquids: tỉ số phân bố giữa hai chất lỏng
+
 # I1 Main Group Chemistry
 
 gas constant: hằng số khí
@@ -532,6 +559,17 @@ speed of light: tốc độ ánh sáng
 standard deviation of the energy: độ lệch chuẩn của năng lượng
 sum over the states of one molecule for one unit of volume: tổng thống kê của một phân tử tính cho một đơn vị thể tích
 rate constant for one pair of molecules: hằng số tốc độ cho một cặp phân tử
+sum over the places of all atoms, for one atom: tổng trên các vị trí của mọi nguyên tử, tính cho một nguyên tử
+factor of a place less one: thừa số của một vị trí trừ đi một
+extra room of a pair: phần chỗ dôi ra của một cặp
+room that one ball closes to the centre of another: phần chỗ một quả cầu chặn tâm của quả cầu khác
+reach of a valley over the diameter: tầm với của thung lũng so với đường kính
+pull in the equation of van der Waals: hệ số lực hút trong phương trình van der Waals
+size in the equation of van der Waals: hệ số kích thước trong phương trình van der Waals
+volume of one mole: thể tích của một mol
+depth of the smooth pair curve: độ sâu của đường cong cặp trơn
+distance where the smooth pair curve is zero: khoảng cách mà đường cong cặp trơn bằng không
+distance of two centres: khoảng cách giữa hai tâm
 gap between a share and one half: độ lệch giữa một tỉ phần và một nửa
 # I2 Coordination Chemistry
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure i2-08-check-place-the-ligand from figs/I2/i2-08-check-place-the-ligand.py, function check_place_the_ligand; fig:mlo-check-place -->
-<metadata id="m3-figure">{"name": "i2-08-check-place-the-ligand", "source": "figs/I2/i2-08-check-place-the-ligand.py", "function": "check_place_the_ligand", "labels": ["fig:mlo-check-place"], "sha256": "e7856b669c5dbabbd72f231e124e9b90f713a42447caa493ce1c435c309de342", "kind": "drawing", "alt": "A table with four ligands. P: no charge, no full cloud beside the bond, no low empty one. Q: charge 1 minus, a full cloud beside the bond, no low empty one. R: no charge, a full cloud that lies very low, and a low empty one. S: charge 2 minus, two full clouds beside the bond, no low empty one."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-check-place-the-ligand", "source": "figs/I2/i2-08-check-place-the-ligand.py", "function": "check_place_the_ligand", "labels": ["fig:mlo-check-place"], "sha256": "c54486ac217ac50ca41aaa73368dd2afc39920d845d9af9de90214bc6c30584d", "kind": "drawing", "alt": "A table with four ligands. P: no charge, no full cloud beside the bond, no low empty one. Q: charge 1 minus, a full cloud beside the bond, no low empty one. R: no charge, a full cloud that lies very low, and a low empty one. S: charge 2 minus, two full clouds beside the bond, no low empty one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

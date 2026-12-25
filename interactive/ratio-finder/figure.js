@@ -5,7 +5,7 @@ chbFigure("ratio-finder", (function () {
   var SLIPS = [
     { en: "dish A", vi: "đĩa A", parts: [["C", 40.0, 12.01], ["H", 6.7, 1.008], ["O", 53.3, 16.00]], formula: [1, 2, 1] },
     { en: "rust", vi: "gỉ sắt", parts: [["Fe", 69.9, 55.85], ["O", 30.1, 16.00]], formula: [2, 3] },
-    { en: "black iron oxide", vi: "oxit sắt đen", parts: [["Fe", 72.4, 55.85], ["O", 27.6, 16.00]], formula: [3, 4] },
+    { en: "black iron oxide", vi: "oxide sắt đen", parts: [["Fe", 72.4, 55.85], ["O", 27.6, 16.00]], formula: [3, 4] },
     { en: "hard white powder", vi: "bột trắng cứng", parts: [["Al", 52.9, 26.98], ["O", 47.1, 16.00]], formula: [2, 3] },
   ];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }

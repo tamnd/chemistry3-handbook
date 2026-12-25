@@ -12,3 +12,4 @@ note: "Table 4, page 9, has the conductivity of three solutions of potassium chl
 uses:
   P7/01: "The known liquids; the values are in data/P7/kcl-standard."
   P7/09: "The conductivity of potassium chloride with 0.1 mol/kg, 1.28 S/m at 25 °C."
+  P7/10: "The same number, for the loss of voltage in a problem."
