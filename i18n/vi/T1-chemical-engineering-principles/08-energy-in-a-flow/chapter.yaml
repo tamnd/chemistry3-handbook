@@ -1,0 +1,11 @@
+title: Năng lượng trong một dòng
+budget: 44
+concepts: [energy-balance, specific-enthalpy, sensible-heat, latent-heat, shaft-work]
+figures: [t1-08-opening-two-pumps, t1-08-three-views-steam, t1-08-look-here-first, t1-08-two-books, t1-08-what-carries-energy, t1-08-pushing-in-pushing-out, t1-08-small-terms, t1-08-check-which-terms, t1-08-the-zero-does-not-matter, t1-08-mix-two-streams, t1-08-tap-slider, t1-08-shower-as-a-box, t1-08-check-mixture, t1-08-heating-curve-in-kilojoules, t1-08-table-of-steam-as-a-picture, t1-08-steam-meets-cold-pipe, t1-08-why-steam, t1-08-check-steam-or-water, t1-08-two-streams-one-wall, t1-08-enthalpy-handed-over, t1-08-milk-warms-milk, t1-08-valve-does-nothing, t1-08-valve-on-the-steam-picture, t1-08-check-valve, t1-08-squeeze-gas-or-water, t1-08-end-temperature-of-air, t1-08-compress-in-steps, t1-08-check-two-pumps, t1-08-evaporator-with-energy, t1-08-evaporator-widths, t1-08-one-pan-or-two, t1-08-why-the-second-boils-colder, t1-08-rillieux-drawing, t1-08-route-does-not-matter, t1-08-check-second-pan, t1-08-exchanger-with-closed-doors, t1-08-error-heat-is-temperature, t1-08-error-cold-goes-in, t1-08-lab-two-waters, t1-08-data-kettle, t1-08-problem-heat-from-the-drain, t1-08-problem-steam-net, t1-08-summary-two-books]
+sims: []
+data: [water-steam, kettle]
+sources: [csbgoodyear2011, iapws2012, inventrillieux2026, jasien2018, loverude2002, nhsburns2026, osborne1939, parishesrillieux2026, poisoncontrolbattery2026, prince2012]
+source: content/T1-chemical-engineering-principles/08-energy-in-a-flow/chapter.yaml
+source_hash: 017bf74c
+translator: agent:vi-2026-12
+reviewed_by: ""
