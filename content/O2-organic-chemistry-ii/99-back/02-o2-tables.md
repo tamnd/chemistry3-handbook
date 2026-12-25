@@ -78,6 +78,39 @@ $K_\mathrm{E}$ is the ratio of the enol to the C=O form.
 | pentane-2,4-dione | $\ce{CDCl3}$ | 5.7 | 85 % | @sec:alp-ring-of-hydrogen |
 | pentane-2,4-dione | cyclohexane | 42 | 98 % | @sec:alp-ring-of-hydrogen |
 
+## Three heats, and the step that is missing
+
+The heat that hydrogen gives with three rings of six, as gases at 82 °C, corrected values of the measurements of 1936 [@linstrom2026].
+
+| Ring | Double bonds in the drawing | Heat, kJ/mol |
+| ------------------------ | -------------------------- | -------------- |
+| cyclohexene | 1 | 118.6 |
+| cyclohexa-1,3-diene | 2 | 229.6 |
+| benzene | 3 | 205.3 |
+
+Three times 118.6 is 355.8, and 355.8 − 205.3 is 150.5: the resonance energy of benzene against cyclohexene (@sec:bnz-which-ruler).
+
+## Where a guest sends the next one
+
+The question behind the table is @mod:dir-look-under-the-guest. How fast the ring reacts is another question (@sec:dir-halogen).
+
+| Atom at the ring | Guests | The next one goes to |
+| -------------------------- | ---------------------------------- | -------------------- |
+| N or O with a lone pair | $\ce{NH2}$, OH, $\ce{OCH3}$ | *ortho*, *para* |
+| C with four single bonds | $\ce{CH3}$, $\ce{C(CH3)3}$ | *ortho*, *para* |
+| a halogen | Cl, Br | *ortho*, *para* |
+| C, S or N that is poor | $\ce{CO2CH3}$, $\ce{SO3H}$, $\ce{N(CH3)3+}$ | *meta* |
+
+## Glucose on the dial
+
+The specific rotation in water at 20 °C, in the usual unit, and the share at the end [@isbell1937]. The half-life of the change is 48 minutes (@sec:sug-one-end).
+
+| Form | Turn | Share at the end |
+| -------------------- | ---------- | ------------------ |
+| α, fresh | +112.2 | 36 % |
+| β, fresh | +18.7 | 64 % |
+| both, at the end | +52.7 |  |
+
 ## From a difference to a ratio
 
 At 25 °C an energy difference of 5.71 kJ/mol stands for each factor of ten. A difference of acid numbers gives the constant of a proton exchange at once: it is ten to the power of the difference.
@@ -127,8 +160,8 @@ An order is a summary of measurements. It holds for like cases, and the section 
 | acyl compounds react | acyl chloride, anhydride, thioester, ester, amide, carboxylate | @sec:acy-ladder |
 | a group leaves the middle | chloride, carboxylate, thiolate, alkoxide; an amide ion hardly ever | @sec:acy-who-leaves |
 | a proton leaves beside C=O | between two C=O groups; then aldehyde, ketone, ester, amide | @sec:alp-ladder |
-| a halide leaves a poor ring | fluoride; then chloride and bromide; iodide | Chapter 11 |
-| a nitrogen atom takes a proton | alkyl amine, ammonia, imidazole, pyridine, aniline, amide | Chapter 12 |
+| a halide leaves a poor ring | fluoride; then chloride and bromide; iodide | @sec:dzn-fluorine-first |
+| a nitrogen atom takes a proton | alkyl amine, ammonia, imidazole, pyridine, aniline, amide | @sec:amn-is-it-busy |
 | a partner goes to the far end | one that can fall off again and has a soft pair; carbon with lithium stays near | @sec:mic-three-questions |
 
 ## Five wrong arrows of this volume
@@ -179,6 +212,24 @@ Each sentence stands here as people say it, so none of them is true. The box in 
 |  | What forms fast is what lasts. | @mis:mic-fast-is-stable |
 |  | Michael and Robinson are new reactions. | @mis:mic-new-name |
 |  | The partner can go to the middle as well. | @mis:mic-middle-carbon |
+| 9 | The double bonds of benzene jump back and forth. | @mis:bnz-jump |
+|  | Each ring with double bonds in turn is aromatic. | @mis:bnz-every-ring |
+|  | Aromatic means that it smells. | @mis:bnz-smell |
+| 10 | An ester group attracts the newcomer to *meta*. | @mis:dir-meta-is-attracted |
+|  | Rings that react slowly always send to *meta*. | @mis:dir-fast-means-para |
+|  | The arenium ion is the transition state. | @mis:dir-ion-is-the-top |
+| 11 | The best leaving group on a chain is the best on a ring too. | @mis:dzn-best-leaver-always-best |
+|  | A colour from a plant is safe, and one from a factory is not. | @mis:dzn-natural-is-safe |
+| 12 | A large acid number is strong in everything. | @mis:amn-large-number |
+|  | The plus makes nitrogen attack better. | @mis:amn-plus-attacks |
+|  | The salt is another medicine. | @mis:amn-another-medicine |
+|  | Lemon juice destroys the molecule that smells. | @mis:amn-smell-destroyed |
+| 13 | There are two kinds of glucose in the bottle. | @mis:sug-two-sugars |
+|  | The sugar of honey is another substance. | @mis:sug-natural-sugar |
+|  | Starch and cellulose have different units. | @mis:sug-two-units |
+| 14 | An enzyme tears the chain by force. | @mis:ser-force |
+|  | A medicine is the name on the packet. | @mis:ser-brand |
+|  | My body is resistant to penicillin. | @mis:ser-resistant-person |
 
 ## People and what they found
 
@@ -186,16 +237,33 @@ The names stand in the order of the years. These are the people that this volume
 
 | Year | Who | What | Read |
 | ------ | -------------------------- | ---------------------------------------- | ------------------ |
+| 1825 | Michael Faraday | found benzene in the oily rest of the lamp gas | @sec:bnz-lamp-gas |
 | 1838 | Robert Kane | met a reaction of the aldol type before anybody could draw it | notes of Chapter 7 |
+| 1850 | Ludwig Wilhelmy | followed the cut of sucrose with light and a clock | @sec:sug-invert |
+| 1856 | William Perkin | made a purple dye | notes of Chapter 11 |
+| 1858 | Peter Griess | found the diazonium ions | @sec:dzn-other-use |
+| 1865 | August Kekulé | closed the chain of benzene into a ring | @sec:bnz-dibromides |
+| 1869 | Albert Ladenburg | asked why there is only one 1,2-dibromide | @sec:bnz-dibromides |
 | 1869 | Alexander Borodin | worked on aldehydes that join, and wrote music in his free time | notes of Chapter 7 |
 | 1872 | Charles Wurtz | published his papers on the aldol | notes of Chapter 7 |
+| 1877 | Charles Friedel and James Crafts | put alkyl and acyl groups on a ring | @sec:dir-acyl |
 | 1887 | Arthur Michael | added the enolate of a diester to a C=C bond beside an ester group | @sec:mic-michael |
+| 1892 | Alexander Crum Brown and John Gibson | wrote a rule for the places on a ring | notes of Chapter 10 |
 | 1895 | Emil Fischer and Arthur Speier | showed how a little acid helps an acid and an alcohol to an ester | notes of Chapter 5 |
 | 1900 | Victor Grignard | made the reagent of carbon and magnesium | @sec:gri-story |
+| 1902 | Jakob Meisenheimer | wrote about ring ions with a minus | notes of Chapter 11 |
 | 1903 | Arthur Lapworth | found that an ion attacks the C=O group first | @sec:add-lapworth |
 | 1912 | Louis Camille Maillard | described how sugars and amino acids turn brown | @sec:imi-brown |
+| 1929 | Kathleen Lonsdale | showed that the ring is flat, with six equal corners | @sec:bnz-flat-ring |
+| 1931 | Erich Hückel | gave the count of electrons for a closed ring | @sec:bnz-four-questions |
 | 1935 | William Rapson and Robert Robinson | closed a ring from a ketone and an enone | @sec:mic-three-acts |
+| 1936 | George Kistiakowsky and co-workers | measured the three heats | @sec:bnz-three-heats |
+| 1937 | Horace Isbell and William Pigman | read the dial for fresh solutions of sugars | @sec:sug-one-end |
+| 1945 | Frederick Sanger | marked the first amino acid of a chain | @sec:dzn-sanger |
+| 1949 | Lars Melander | showed with heavy hydrogen that the first step is the slow one | @sec:dir-slow |
 | 1951 | Myron Bender | looked for the middle of an acyl substitution with heavy oxygen | @sec:acy-heavy-oxygen |
 | 1953 | John Hodge | put the ways of the browning in one scheme | @sec:imi-brown |
 | 1956 | the laboratory of George Wald | found which bent form of retinal the eye uses | notes of Chapter 3 |
+| 1962 | Bruce Merrifield | grew a chain on a bead | @sec:ser-bead |
+| 1965 | Donald Tipper and Jack Strominger | said why penicillin stops the wall enzyme | @sec:ser-four-ring |
 | 1973 | Hans-Beat Bürgi, Jack Dunitz and co-workers | found the direction from which a pair comes to C=O | @sec:mov-approach |

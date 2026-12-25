@@ -27,10 +27,18 @@ The data labs and many figures use measurements of other people. Each set stands
 | `acac-proton-spectrum` | the peaks of pentane-2,4-dione, a list and a picture | [@bmrb2026; @commonsacac2020] |
 | `acyl-half-lives` | how fast water cuts esters and amides | [@mabey1978] |
 | `aldolase-2quu` | the place of the atoms where an enzyme holds a half of a sugar | [@stjean2007] |
+| `anilinium` | the acid numbers of rings with an $\ce{NH3+}$ group | [@iupac2026] |
 | `browning-ph` | how a sugar and an amino acid turn brown at several pH values | [@liu2018browning] |
 | `calculated-gri` | **computed**: the charges of a carbon-metal reagent and its relatives | a calculation of this book with free programs, among them PySCF [@sun2026] |
+| `chain-yields` | how much of a chain is left after many steps | [@mitchell2007; @purduepeptide2026] |
+| `colour-and-length` | the colour of molecules with more and more double bonds | [@rodriguezamaya2004] and three pages of Wikipedia |
 | `dienone-bands` | where chains of double bonds with a C=O group take up light | [@vasconcelos2025] |
+| `glucose-dial` | the turn of light by fresh glucose, minute by minute | [@isbell1937] |
+| `heats-of-hydrogenation-steps` | the heat that hydrogen gives with rings of six | [@linstrom2026] |
 | `hydration-constants` | how much hydrate is in water | [@doussin2013] |
+| `propenal-charges` | **computed**: the charge map of propenal | a calculation of this book with PySCF [@sun2026]; places of the atoms from [@cccbdbpropenal2022] |
+| `ring-shares` | where the second group goes on a ring | [@taylor1968] |
+| `serines-at-work` | the place of the atoms in four enzymes | four entries of the Protein Data Bank, named in Chapter 14 |
 
 Some charge maps come from volume O1, from the folder `data/O1/charges-o1`.
 
