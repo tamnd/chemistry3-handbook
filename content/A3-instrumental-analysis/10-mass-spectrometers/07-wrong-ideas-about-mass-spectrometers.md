@@ -17,5 +17,5 @@ It found ions at 195, and perhaps some of them gave a piece of 138. The word "ca
 ::: misconception mis:msp-heavy-ions-fall (Heavy ions fall down in the tube)
 "The heavy ions fall down earlier, and so the instrument can tell them apart." Is this so?
 
-Try it with numbers. The flight of caffeine takes 7 µs. In this time everything falls by the same way, a quarter of a nanometre, the width of one or two atoms (@exr:msp-how-far-does-it-fall in the problems). And heavy things do not fall faster than light ones, as you know from the stone and the feather in an empty tube. The idea comes from the balance, where the heavy side goes down. In this instrument mass is something else: it says how *slowly* an ion reacts to a pull (@sec:msp-one-push).
+Try it with numbers. The flight of caffeine takes 7 µs. In this time everything falls by the same way, a quarter of a nanometre, the width of one or two atoms (@exr:msp-how-far-does-it-fall). And heavy things do not fall faster than light ones, as you know from the stone and the feather in an empty tube. The idea comes from the balance, where the heavy side goes down. In this instrument mass is something else: it says how *slowly* an ion reacts to a pull (@sec:msp-one-push).
 :::

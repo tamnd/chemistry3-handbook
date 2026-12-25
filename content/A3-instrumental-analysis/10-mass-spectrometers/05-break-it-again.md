@@ -25,7 +25,7 @@ In the middle record there are 195.0877, 138.0662 and 110.0712. Which atoms have
 
 *The first step.* $195.0877 - 138.0662 = 57.0215$. The parts $\ce{C2H3NO}$ make $24 + 3.0235 + 14.0031 + 15.9949 = 57.0215$. All four decimals fit.
 
-*The second step.* $138.0662 - 110.0712 = 27.9950$. Carbon monoxide, $\ce{CO}$, has 27.9949. The two others of @sec:frg-28 with 28 are $\ce{C2H4}$ with 28.0313 and $\ce{N2}$ with 28.0061. They are out.
+*The second step.* $138.0662 - 110.0712 = 27.9950$. The formula $\ce{CO}$ has 27.9949. The two others of @sec:frg-28 with 28 are $\ce{C2H4}$ with 28.0313 and $\ce{N2}$ with 28.0061. They are out.
 
 *What does this say?* The masses tell what has left. That 110 came from 138, and not directly from 195, is a guess here. To test it, one has to choose 138 in the first set and look if 110 comes out.
 :::
