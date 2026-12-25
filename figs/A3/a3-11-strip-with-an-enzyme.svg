@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-strip-with-an-enzyme from figs/A3/a3-11-strip-with-an-enzyme.py, function strip_with_an_enzyme; fig:sen-strip-with-an-enzyme -->
-<metadata id="m3-figure">{"name": "a3-11-strip-with-an-enzyme", "source": "figs/A3/a3-11-strip-with-an-enzyme.py", "function": "strip_with_an_enzyme", "labels": ["fig:sen-strip-with-an-enzyme"], "sha256": "67fcb9eccbe9555e0a6aa9c68c6139e181bba69dceec23ca76843b36448f9b8a", "kind": "drawing", "alt": "A strip cut along its length. Above the electrode there is a layer with three enzymes, each with a pocket. A blue six- sided glucose sits in one pocket. A square, the other sugar, stays outside. A round helper carries two electrons from an enzyme to the electrode, and a wire goes to a meter."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-strip-with-an-enzyme", "source": "figs/A3/a3-11-strip-with-an-enzyme.py", "function": "strip_with_an_enzyme", "labels": ["fig:sen-strip-with-an-enzyme"], "sha256": "86626a10791ddc93c51b7341a8f889a026718aebeecf412dae76f2c887d3da27", "kind": "drawing", "alt": "A strip cut along its length. Above the electrode there is a layer with three enzymes, each with a pocket. A blue six- sided glucose sits in one pocket. A square, the other sugar, stays outside. A round helper carries two electrons from an enzyme to the electrode, and a wire goes to a meter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

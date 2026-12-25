@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a3-11-inside-an-electrode from figs/A3/a3-11-inside-an-electrode.py, function inside_an_electrode; fig:sen-inside-an-electrode -->
-<metadata id="m3-figure">{"name": "a3-11-inside-an-electrode", "source": "figs/A3/a3-11-inside-an-electrode.py", "function": "inside_an_electrode", "labels": ["fig:sen-inside-an-electrode"], "sha256": "5368aadeebb494e16570123119dbad9b96d5d0da333c05791043e4fa3d66a262", "kind": "drawing", "alt": "A stick cut along its length, standing in a sample. The inner tube ends in a bulb of thin glass, holds a liquid with constant pH and a silver wire. Around it is a second tube with a strong salt solution, a second silver wire and a small opening to the sample. Two wires go up to a box with a number."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-inside-an-electrode", "source": "figs/A3/a3-11-inside-an-electrode.py", "function": "inside_an_electrode", "labels": ["fig:sen-inside-an-electrode"], "sha256": "01435f90c969c3a26fbbe3653385bcf2c86f92b247e2b96bd9903f420f9e4afb", "kind": "drawing", "alt": "A stick cut along its length, standing in a sample. The inner tube ends in a bulb of thin glass, holds a liquid with constant pH and a silver wire. Around it is a second tube with a strong salt solution, a second silver wire and a small opening to the sample. Two wires go up to a box with a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

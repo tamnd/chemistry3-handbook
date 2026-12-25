@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.26pt" height="198.07pt" viewBox="0 0 376.26 198.07">
 <!-- figure a3-11-slope-of-three-ions from figs/A3/a3-11-slope-of-three-ions.py, function slope_of_three_ions; fig:sen-slope-of-three-ions -->
-<metadata id="m3-figure">{"name": "a3-11-slope-of-three-ions", "source": "figs/A3/a3-11-slope-of-three-ions.py", "function": "slope_of_three_ions", "labels": ["fig:sen-slope-of-three-ions"], "sha256": "7694edbef1848a926534bf83f965a9320e024bc0653c7443ed29fefe05b152e4", "kind": "graph", "alt": "Voltage against activity from a hundred thousandth to a tenth, in steps of ten. The line for potassium rises by 59 millivolts for each step, the line for calcium by 30, and the line for fluoride falls by 59. All meet at one thousandth."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-slope-of-three-ions", "source": "figs/A3/a3-11-slope-of-three-ions.py", "function": "slope_of_three_ions", "labels": ["fig:sen-slope-of-three-ions"], "sha256": "df3cbe0331945c3b6320af140df2495d5470ad44f19494591ac9eb914c25f909", "kind": "graph", "alt": "Voltage against activity from a hundred thousandth to a tenth, in steps of ten. The line for potassium rises by 59 millivolts for each step, the line for calcium by 30, and the line for fluoride falls by 59. All meet at one thousandth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

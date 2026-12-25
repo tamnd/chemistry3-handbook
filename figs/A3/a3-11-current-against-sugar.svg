@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-current-against-sugar from figs/A3/a3-11-current-against-sugar.py, function current_against_sugar; fig:sen-current-against-sugar -->
-<metadata id="m3-figure">{"name": "a3-11-current-against-sugar", "source": "figs/A3/a3-11-current-against-sugar.py", "function": "current_against_sugar", "labels": ["fig:sen-current-against-sugar"], "sha256": "034d96798995d91c2c20924db255d3b95fc41c20b313303b6c08c0f5aa7bbb41", "kind": "graph", "alt": "The current as a share of its largest value against the sugar in multiples of K. The curve starts nearly straight, reaches 50 percent at 1 K and 83 percent at 5 K. A dashed straight line leaves the curve early. The part below 0.1 K is marked as nearly a line."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-current-against-sugar", "source": "figs/A3/a3-11-current-against-sugar.py", "function": "current_against_sugar", "labels": ["fig:sen-current-against-sugar"], "sha256": "9f356fd42ded1e4965113a606f09db45780b4524d920546a6be519c590eb5f36", "kind": "graph", "alt": "The current as a share of its largest value against the sugar in multiples of K. The curve starts nearly straight, reaches 50 percent at 1 K and 83 percent at 5 K. A dashed straight line leaves the curve early. The part below 0.1 K is marked as nearly a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

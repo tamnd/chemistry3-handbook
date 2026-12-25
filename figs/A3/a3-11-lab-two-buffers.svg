@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a3-11-lab-two-buffers from figs/A3/a3-11-lab-two-buffers.py, function lab_two_buffers; fig:sen-lab-two-buffers -->
-<metadata id="m3-figure">{"name": "a3-11-lab-two-buffers", "source": "figs/A3/a3-11-lab-two-buffers.py", "function": "lab_two_buffers", "labels": ["fig:sen-lab-two-buffers"], "sha256": "fb0a0a0bd627f31599f445c22d900656f2839dc7a96c5f3cf71f82fe5c1c90b0", "kind": "graph", "alt": "An empty graph with squares: voltage from minus 120 to 260 millivolts against pH from 2 to 10. Nothing is drawn in it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-lab-two-buffers", "source": "figs/A3/a3-11-lab-two-buffers.py", "function": "lab_two_buffers", "labels": ["fig:sen-lab-two-buffers"], "sha256": "20dc6b7f8988a0f25d415f24d79ccd074c953b732c63336c0a617143b305b11a", "kind": "graph", "alt": "An empty graph with squares: voltage from minus 120 to 260 millivolts against pH from 2 to 10. Nothing is drawn in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-shake-the-cable from figs/A3/a3-11-shake-the-cable.py, function shake_the_cable; fig:sen-shake-the-cable -->
-<metadata id="m3-figure">{"name": "a3-11-shake-the-cable", "source": "figs/A3/a3-11-shake-the-cable.py", "function": "shake_the_cable", "labels": ["fig:sen-shake-the-cable"], "sha256": "94adf0d23e26f6fe8017a3c125f295796169028e71bcf41a32832ac6010565a5", "kind": "graph", "alt": "Two traces of voltage against time. The upper one, with a bare wire, trembles and has three large jumps where a hand moves. The lower one, with a net of metal around the wire, trembles a little at the same mean value."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-shake-the-cable", "source": "figs/A3/a3-11-shake-the-cable.py", "function": "shake_the_cable", "labels": ["fig:sen-shake-the-cable"], "sha256": "4f2aabb655821fb75c46bd68030567d876d5f7cd44de218ff14ee323b073e276", "kind": "graph", "alt": "Two traces of voltage against time. The upper one, with a bare wire, trembles and has three large jumps where a hand moves. The lower one, with a net of metal around the wire, trembles a little at the same mean value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

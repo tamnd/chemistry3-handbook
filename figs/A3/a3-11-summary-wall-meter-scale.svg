@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-summary-wall-meter-scale from figs/A3/a3-11-summary-wall-meter-scale.py, function summary_wall_meter_scale; fig:sen-summary-wall-meter-scale -->
-<metadata id="m3-figure">{"name": "a3-11-summary-wall-meter-scale", "source": "figs/A3/a3-11-summary-wall-meter-scale.py", "function": "summary_wall_meter_scale", "labels": ["fig:sen-summary-wall-meter-scale"], "sha256": "2fe2d1f03810de009615264bf5d9dad77a0885a866b7744a2e49d8c217298f93", "kind": "drawing", "alt": "Three boxes in a row with arrows. The wall, with a bulb of glass: a rival is counted too. The meter, with a box: a poor one loses a part of the voltage. The scale, with a line through two points: it is only tested between the buffers."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-summary-wall-meter-scale", "source": "figs/A3/a3-11-summary-wall-meter-scale.py", "function": "summary_wall_meter_scale", "labels": ["fig:sen-summary-wall-meter-scale"], "sha256": "b16470483116efd7e5c661e3c9266cabde90a27322c17587cc741ea5925578fe", "kind": "drawing", "alt": "Three boxes in a row with arrows. The wall, with a bulb of glass: a rival is counted too. The meter, with a box: a poor one loses a part of the voltage. The scale, with a line through two points: it is only tested between the buffers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

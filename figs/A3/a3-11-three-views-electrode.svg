@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-11-three-views-electrode from figs/A3/a3-11-three-views-electrode.py, function three_views_electrode; fig:sen-three-views-electrode -->
-<metadata id="m3-figure">{"name": "a3-11-three-views-electrode", "source": "figs/A3/a3-11-three-views-electrode.py", "function": "three_views_electrode", "labels": ["fig:sen-three-views-electrode"], "sha256": "87c0a545c2bf20a3fb4b2a22518984f2c40bce389efab5fea30ed8b408179716", "kind": "three-views", "alt": "Three frames. (a) On the table: a stick stands in a cup, and a box shows a number. (b) At the glass: a wall with three ions on its left and nine on its right. (c) On paper: a falling line of millivolts against pH with one marked point."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-three-views-electrode", "source": "figs/A3/a3-11-three-views-electrode.py", "function": "three_views_electrode", "labels": ["fig:sen-three-views-electrode"], "sha256": "ea4dc267af40d895fd25fde79f9752bfc78b0a0f29af40df9eb84f74dc9e20f2", "kind": "three-views", "alt": "Three frames. (a) On the table: a stick stands in a cup, and a box shows a number. (b) At the glass: a wall with three ions on its left and nine on its right. (c) On paper: a falling line of millivolts against pH with one marked point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

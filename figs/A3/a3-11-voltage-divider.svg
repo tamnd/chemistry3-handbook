@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.25pt" height="190.87pt" viewBox="0 0 374.25 190.87">
 <!-- figure a3-11-voltage-divider from figs/A3/a3-11-voltage-divider.py, function voltage_divider; fig:sen-voltage-divider -->
-<metadata id="m3-figure">{"name": "a3-11-voltage-divider", "source": "figs/A3/a3-11-voltage-divider.py", "function": "voltage_divider", "labels": ["fig:sen-voltage-divider"], "sha256": "612e24c21b8dfef3d75336c420ceeae71e10b9c5edcbec7f4eadfce23b778386", "kind": "drawing", "alt": "A circle of wire. On the left the voltage E that the ions make at the glass. At the top the resistance of the glass with a hundred million ohms. On the right the resistance of the meter, with a box that reads the voltage over it. An arrow shows one current that goes around."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-voltage-divider", "source": "figs/A3/a3-11-voltage-divider.py", "function": "voltage_divider", "labels": ["fig:sen-voltage-divider"], "sha256": "5ba7c3eb44889f0927c1dda4f60f4e07959999ac861ede6b9e8d527b82a0f9b2", "kind": "drawing", "alt": "A circle of wire. On the left the voltage E that the ions make at the glass. At the top the resistance of the glass with a hundred million ohms. On the right the resistance of the meter, with a box that reads the voltage over it. An arrow shows one current that goes around."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

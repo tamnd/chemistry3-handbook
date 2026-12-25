@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a3-11-lab-readings-in-time from figs/A3/a3-11-lab-readings-in-time.py, function lab_readings_in_time; fig:sen-lab-readings-in-time -->
-<metadata id="m3-figure">{"name": "a3-11-lab-readings-in-time", "source": "figs/A3/a3-11-lab-readings-in-time.py", "function": "lab_readings_in_time", "labels": ["fig:sen-lab-readings-in-time"], "sha256": "de13839c7fed643f01a09e55e26412c9bb483c0885a8e0a89c44259b8ea7cb7e", "kind": "graph", "alt": "A graph with squares: voltage from 60 to 240 millivolts against the time from 0 to 80 seconds. Two points are drawn, 227.7 millivolts at the start and 131.1 after 10 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-lab-readings-in-time", "source": "figs/A3/a3-11-lab-readings-in-time.py", "function": "lab_readings_in_time", "labels": ["fig:sen-lab-readings-in-time"], "sha256": "73f3622578fcf0ac1dd7ea0c54b4ff9486935d12534e55b590377f377ae0d74f", "kind": "graph", "alt": "A graph with squares: voltage from 60 to 240 millivolts against the time from 0 to 80 seconds. Two points are drawn, 227.7 millivolts at the start and 131.1 after 10 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

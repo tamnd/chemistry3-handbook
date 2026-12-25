@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-check-poor-meter from figs/A3/a3-11-check-poor-meter.py, function check_poor_meter; fig:sen-check-poor-meter -->
-<metadata id="m3-figure">{"name": "a3-11-check-poor-meter", "source": "figs/A3/a3-11-check-poor-meter.py", "function": "check_poor_meter", "labels": ["fig:sen-check-poor-meter"], "sha256": "600ec5f9d82b5f12d0c5cc8817cd055d6d206c8d382d995ae3d5653fc47affab", "kind": "graph", "alt": "Four lines of voltage against pH. A and B are steep and meet at pH 7 and 0 millivolts, and B is a little flatter. C is nearly flat. D is parallel to A and lies 40 millivolts higher."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-check-poor-meter", "source": "figs/A3/a3-11-check-poor-meter.py", "function": "check_poor_meter", "labels": ["fig:sen-check-poor-meter"], "sha256": "e0780904f06eb4afea14829821082a1e3ab48e1ed5bdd5d638f2b2a6666133a5", "kind": "graph", "alt": "Four lines of voltage against pH. A and B are steep and meet at pH 7 and 0 millivolts, and B is a little flatter. C is nearly flat. D is parallel to A and lies 40 millivolts higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

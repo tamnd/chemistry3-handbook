@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a3-11-oxygen-through-a-skin from figs/A3/a3-11-oxygen-through-a-skin.py, function oxygen_through_a_skin; fig:sen-oxygen-through-a-skin -->
-<metadata id="m3-figure">{"name": "a3-11-oxygen-through-a-skin", "source": "figs/A3/a3-11-oxygen-through-a-skin.py", "function": "oxygen_through_a_skin", "labels": ["fig:sen-oxygen-through-a-skin"], "sha256": "a5436b15fec356a7baff5b94b0f8d7efabe1d6ea2e4e44d79d781efb72f7019b", "kind": "drawing", "alt": "From left to right a river with many oxygen molecules, a thin film, a narrow layer of salt solution and a platinum wire. Two oxygen molecules are on their way through the film. A falling line above shows much oxygen outside and none at the wire. A source of voltage and a meter for the current are joined to the wire and to a silver ring."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-oxygen-through-a-skin", "source": "figs/A3/a3-11-oxygen-through-a-skin.py", "function": "oxygen_through_a_skin", "labels": ["fig:sen-oxygen-through-a-skin"], "sha256": "5e1a06df8a35da47971078a7225d201277c48c5ec420997d6ad6f7feaafcad3f", "kind": "drawing", "alt": "From left to right a river with many oxygen molecules, a thin film, a narrow layer of salt solution and a platinum wire. Two oxygen molecules are on their way through the film. A falling line above shows much oxygen outside and none at the wire. A source of voltage and a meter for the current are joined to the wire and to a silver ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

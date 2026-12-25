@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-check-volts-or-amperes from figs/A3/a3-11-check-volts-or-amperes.py, function check_volts_or_amperes; fig:sen-check-volts-or-amperes -->
-<metadata id="m3-figure">{"name": "a3-11-check-volts-or-amperes", "source": "figs/A3/a3-11-check-volts-or-amperes.py", "function": "check_volts_or_amperes", "labels": ["fig:sen-check-volts-or-amperes"], "sha256": "db1a9c27025052de63a50522f3f02fd5afca409f38f846029d8253de13837a0b", "kind": "drawing", "alt": "Four panels. A, a stick for the pH of a pool: a wall of glass and a second electrode. B, a probe in a fish tank: a thin film and a platinum wire. C, a strip for the sugar in juice: an enzyme and a helper. D, a stick for hard water: a plastic skin with an oily liquid that takes calcium."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-check-volts-or-amperes", "source": "figs/A3/a3-11-check-volts-or-amperes.py", "function": "check_volts_or_amperes", "labels": ["fig:sen-check-volts-or-amperes"], "sha256": "9d04180bd4fd7dde9a841d749651c14395d685dad142eb976841672d7c37f137", "kind": "drawing", "alt": "Four panels. A, a stick for the pH of a pool: a wall of glass and a second electrode. B, a probe in a fish tank: a thin film and a platinum wire. C, a strip for the sugar in juice: an enzyme and a helper. D, a stick for hard water: a plastic skin with an oily liquid that takes calcium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

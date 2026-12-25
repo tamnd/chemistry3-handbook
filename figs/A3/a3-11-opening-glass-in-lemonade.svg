@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-opening-glass-in-lemonade from figs/A3/a3-11-opening-glass-in-lemonade.py, function opening_glass_in_lemonade; fig:sen-opening-glass-in-lemonade -->
-<metadata id="m3-figure">{"name": "a3-11-opening-glass-in-lemonade", "source": "figs/A3/a3-11-opening-glass-in-lemonade.py", "function": "opening_glass_in_lemonade", "labels": ["fig:sen-opening-glass-in-lemonade"], "sha256": "39d4883ae8aeda4a9a76b0fd300efbba4cdd2fa44e2ae665a7a74547357a7b99", "kind": "drawing", "alt": "A cup of yellow lemonade with a slice of lemon on its rim. A stick with a round bulb of thin glass stands in it. A wire goes from the stick to a small box that shows 3.10. A question asks how the wall can know what is outside."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-opening-glass-in-lemonade", "source": "figs/A3/a3-11-opening-glass-in-lemonade.py", "function": "opening_glass_in_lemonade", "labels": ["fig:sen-opening-glass-in-lemonade"], "sha256": "4ea74ba9b4f0c9bcadef7835dd389e5a14cb68568381800135ca9b5ec3a8c6d9", "kind": "drawing", "alt": "A cup of yellow lemonade with a slice of lemon on its rim. A stick with a round bulb of thin glass stands in it. A wire goes from the stick to a small box that shows 3.10. A question asks how the wall can know what is outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

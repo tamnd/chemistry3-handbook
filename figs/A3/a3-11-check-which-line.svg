@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-11-check-which-line from figs/A3/a3-11-check-which-line.py, function check_which_line; fig:sen-check-which-line -->
-<metadata id="m3-figure">{"name": "a3-11-check-which-line", "source": "figs/A3/a3-11-check-which-line.py", "function": "check_which_line", "labels": ["fig:sen-check-which-line"], "sha256": "391f596a546ed8af8f04c26479588d10d99f769ad15b13b5ed8cf0599a95bd99", "kind": "graph", "alt": "Three lines, voltage against activity. A rises by 59 millivolts for each step of ten, B rises by about 30, and C falls by 59."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-check-which-line", "source": "figs/A3/a3-11-check-which-line.py", "function": "check_which_line", "labels": ["fig:sen-check-which-line"], "sha256": "eeea9bc1f7ae9262ed642890719e6155bd12b3340467331749a4a960374fa854", "kind": "graph", "alt": "Three lines, voltage against activity. A rises by 59 millivolts for each step of ten, B rises by about 30, and C falls by 59."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

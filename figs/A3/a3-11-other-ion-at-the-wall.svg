@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-other-ion-at-the-wall from figs/A3/a3-11-other-ion-at-the-wall.py, function other_ion_at_the_wall; fig:sen-other-ion-at-the-wall -->
-<metadata id="m3-figure">{"name": "a3-11-other-ion-at-the-wall", "source": "figs/A3/a3-11-other-ion-at-the-wall.py", "function": "other_ion_at_the_wall", "labels": ["fig:sen-other-ion-at-the-wall"], "sha256": "773015c80205baa9fa88317079068c6c8fd121f94da907a4a8ef4c1991971007", "kind": "particles", "alt": "The skin of the glass with ten places in a row. Eight hold a blue hydrogen ion, one is empty, and one holds an orange sodium ion with hatching that is too large for it. Above it is the solution with many sodium ions and few hydrogen ions. Below it the glass and a wire that reads one charge like the other."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-other-ion-at-the-wall", "source": "figs/A3/a3-11-other-ion-at-the-wall.py", "function": "other_ion_at_the_wall", "labels": ["fig:sen-other-ion-at-the-wall"], "sha256": "e0691019b2742d8833ecf1edaac03ad0c77c40399a96f9bf4a0f9f7d5b54b100", "kind": "particles", "alt": "The skin of the glass with ten places in a row. Eight hold a blue hydrogen ion, one is empty, and one holds an orange sodium ion with hatching that is too large for it. Above it is the solution with many sodium ions and few hydrogen ions. Below it the glass and a wire that reads one charge like the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

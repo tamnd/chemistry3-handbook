@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a3-11-history-glass from figs/A3/a3-11-history-glass.py, function history_glass; fig:sen-history-glass -->
-<metadata id="m3-figure">{"name": "a3-11-history-glass", "source": "figs/A3/a3-11-history-glass.py", "function": "history_glass", "labels": ["fig:sen-history-glass"], "sha256": "e07182aec85d7d1402d411848698f2962001bb3b58cd67c18b03a2d2f2341234", "kind": "story", "alt": "A line of time from 1900 to 1970. 1906: Cremer sees a voltage at a thin wall of glass. 1909: Haber and Klemensiewicz show a glass electrode, and Sørensen proposes the pH. 1925: Kerridge builds a small one for blood. 1934: Beckman asks for a patent on an acidimeter. 1956: Clark tells of an oxygen electrode. 1962: Clark and Lyons add an enzyme."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-history-glass", "source": "figs/A3/a3-11-history-glass.py", "function": "history_glass", "labels": ["fig:sen-history-glass"], "sha256": "7770357fbd17457b6e4627e3a96933449f8a87decc3ca19237ab1548ad3732ea", "kind": "story", "alt": "A line of time from 1900 to 1970. 1906: Cremer sees a voltage at a thin wall of glass. 1909: Haber and Klemensiewicz show a glass electrode, and Sørensen proposes the pH. 1925: Kerridge builds a small one for blood. 1934: Beckman asks for a patent on an acidimeter. 1956: Clark tells of an oxygen electrode. 1962: Clark and Lyons add an enzyme."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

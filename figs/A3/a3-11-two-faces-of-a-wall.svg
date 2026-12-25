@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-11-two-faces-of-a-wall from figs/A3/a3-11-two-faces-of-a-wall.py, function two_faces_of_a_wall; fig:sen-two-faces-of-a-wall -->
-<metadata id="m3-figure">{"name": "a3-11-two-faces-of-a-wall", "source": "figs/A3/a3-11-two-faces-of-a-wall.py", "function": "two_faces_of_a_wall", "labels": ["fig:sen-two-faces-of-a-wall"], "sha256": "769e6c757186268d24dcbf122a617b4515183c73d9fcd64c442dbe9d2d60bfc6", "kind": "particles", "alt": "A wall between two liquids. On the left there are ten blue positive ions with ten open partners, on the right there is one of each. Close to the wall there are minus signs on the left face and plus signs on the right face. An arrow for the push of the crowd points to the right, an arrow for the push of the voltage points to the left, and both have the same length."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-two-faces-of-a-wall", "source": "figs/A3/a3-11-two-faces-of-a-wall.py", "function": "two_faces_of_a_wall", "labels": ["fig:sen-two-faces-of-a-wall"], "sha256": "f9a58404f96853f906628a471245607d015281fa1068907408c60e79d01f6bae", "kind": "particles", "alt": "A wall between two liquids. On the left there are ten blue positive ions with ten open partners, on the right there is one of each. Close to the wall there are minus signs on the left face and plus signs on the right face. An arrow for the push of the crowd points to the right, an arrow for the push of the voltage points to the left, and both have the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

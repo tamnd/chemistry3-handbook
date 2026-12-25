@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-problem-calcium-water from figs/A3/a3-11-problem-calcium-water.py, function problem_calcium_water; fig:sen-problem-calcium-water -->
-<metadata id="m3-figure">{"name": "a3-11-problem-calcium-water", "source": "figs/A3/a3-11-problem-calcium-water.py", "function": "problem_calcium_water", "labels": ["fig:sen-problem-calcium-water"], "sha256": "c6bde4a1a0cfa4a822ddf1696a55e764e6fb583fc46a603ba6d198407b3e0888", "kind": "graph", "alt": "Voltage against the activity of calcium in steps of ten. Three dots lie on a line: minus 38 millivolts at ten to the minus 4, minus 9 at ten to the minus 3 and 20 at ten to the minus 2. Two dashed lines across the graph mark hard water at minus 2.5 and soft water at minus 25.2 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-problem-calcium-water", "source": "figs/A3/a3-11-problem-calcium-water.py", "function": "problem_calcium_water", "labels": ["fig:sen-problem-calcium-water"], "sha256": "cf1e0dc8f4ed0921ff198027a878954038c7e4da7e5a0049063afdcf7ccfd103", "kind": "graph", "alt": "Voltage against the activity of calcium in steps of ten. Three dots lie on a line: minus 38 millivolts at ten to the minus 4, minus 9 at ten to the minus 3 and 20 at ten to the minus 2. Two dashed lines across the graph mark hard water at minus 2.5 and soft water at minus 25.2 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

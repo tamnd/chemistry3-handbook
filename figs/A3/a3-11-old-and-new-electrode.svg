@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-old-and-new-electrode from figs/A3/a3-11-old-and-new-electrode.py, function old_and_new_electrode; fig:sen-old-and-new-electrode -->
-<metadata id="m3-figure">{"name": "a3-11-old-and-new-electrode", "source": "figs/A3/a3-11-old-and-new-electrode.py", "function": "old_and_new_electrode", "labels": ["fig:sen-old-and-new-electrode"], "sha256": "5c9bd9be2622331060152e8720a3617df2fb83143d1ca745b88b2f86bd242a77", "kind": "graph", "alt": "Three lines of voltage against pH that meet at pH 7. The new stick has the steepest line, one with 95 percent lies a little below it, and one with 85 percent is flatter. At pH 3.1 they give 231, 219 and 196 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-old-and-new-electrode", "source": "figs/A3/a3-11-old-and-new-electrode.py", "function": "old_and_new_electrode", "labels": ["fig:sen-old-and-new-electrode"], "sha256": "2bafa5b98fe5e56c899dff779c61f58595671f2830b65d510be1252ddf61d5cc", "kind": "graph", "alt": "Three lines of voltage against pH that meet at pH 7. The new stick has the steepest line, one with 95 percent lies a little below it, and one with 85 percent is flatter. At pH 3.1 they give 231, 219 and 196 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

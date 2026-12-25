@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-meter-against-glass from figs/A3/a3-11-meter-against-glass.py, function meter_against_glass; fig:sen-meter-against-glass -->
-<metadata id="m3-figure">{"name": "a3-11-meter-against-glass", "source": "figs/A3/a3-11-meter-against-glass.py", "function": "meter_against_glass", "labels": ["fig:sen-meter-against-glass"], "sha256": "8bcba1a687cb58eb72fc2cdcc4c4888b58ece42a27a4b504a922889017937a8e", "kind": "graph", "alt": "The share of the voltage that is read against the resistance of the meter, from ten million to ten million million ohms. The curve goes through 9 percent, 50 percent, 91 percent and 99 percent and then stays at the top."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-meter-against-glass", "source": "figs/A3/a3-11-meter-against-glass.py", "function": "meter_against_glass", "labels": ["fig:sen-meter-against-glass"], "sha256": "0cf5e308662d12422e2933035d3389a2e017fd122f2abd50ab89b95f14434e0c", "kind": "graph", "alt": "The share of the voltage that is read against the resistance of the meter, from ten million to ten million million ohms. The curve goes through 9 percent, 50 percent, 91 percent and 99 percent and then stays at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

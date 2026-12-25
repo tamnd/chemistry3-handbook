@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-problem-swimming-pool from figs/A3/a3-11-problem-swimming-pool.py, function problem_swimming_pool; fig:sen-problem-swimming-pool -->
-<metadata id="m3-figure">{"name": "a3-11-problem-swimming-pool", "source": "figs/A3/a3-11-problem-swimming-pool.py", "function": "problem_swimming_pool", "labels": ["fig:sen-problem-swimming-pool"], "sha256": "79d476c8c45d5f78189b08fbd418abd489059f092f5c176adf719e2a8ff01708", "kind": "graph", "alt": "Voltage against pH. Two dots, 138 millivolts at pH 4 and minus 12 at pH 7, are joined by a line. A dashed steeper line with the perfect slope goes through the dot at pH 7. A line across the graph at minus 32 millivolts is the pool."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-problem-swimming-pool", "source": "figs/A3/a3-11-problem-swimming-pool.py", "function": "problem_swimming_pool", "labels": ["fig:sen-problem-swimming-pool"], "sha256": "4ca17b41fa1f425c69bf6738755c83a22bc33e3691cabd6da43e40774855f1e3", "kind": "graph", "alt": "Voltage against pH. Two dots, 138 millivolts at pH 4 and minus 12 at pH 7, are joined by a line. A dashed steeper line with the perfect slope goes through the dot at pH 7. A line across the graph at minus 32 millivolts is the pool."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

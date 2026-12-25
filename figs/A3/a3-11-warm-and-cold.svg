@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-warm-and-cold from figs/A3/a3-11-warm-and-cold.py, function warm_and_cold; fig:sen-warm-and-cold -->
-<metadata id="m3-figure">{"name": "a3-11-warm-and-cold", "source": "figs/A3/a3-11-warm-and-cold.py", "function": "warm_and_cold", "labels": ["fig:sen-warm-and-cold"], "sha256": "173aa5247c9aa3f47eebed02a5b82443db0a6e4e50e842d998a56b997301236b", "kind": "graph", "alt": "Voltage against pH at 5, 25 and 37 degrees. All three lines meet at pH 7 and 0 millivolts. At pH 1 they give 331, 355 and 369 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-warm-and-cold", "source": "figs/A3/a3-11-warm-and-cold.py", "function": "warm_and_cold", "labels": ["fig:sen-warm-and-cold"], "sha256": "19888799bda35aeb04bcf06be850b83d0d8a8914348d6a04ddfadd46b8182667", "kind": "graph", "alt": "Voltage against pH at 5, 25 and 37 degrees. All three lines meet at pH 7 and 0 millivolts. At pH 1 they give 331, 355 and 369 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

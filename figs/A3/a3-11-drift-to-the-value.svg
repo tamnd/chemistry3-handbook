@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-drift-to-the-value from figs/A3/a3-11-drift-to-the-value.py, function drift_to_the_value; fig:sen-drift-to-the-value -->
-<metadata id="m3-figure">{"name": "a3-11-drift-to-the-value", "source": "figs/A3/a3-11-drift-to-the-value.py", "function": "drift_to_the_value", "labels": ["fig:sen-drift-to-the-value"], "sha256": "8af69811773ec16305132f216981d8b6727a953cf0c6161778b0f701a967f4b6", "kind": "graph", "alt": "The pH on the screen against the time. The curve starts at 4.00, rises quickly, gets slower and comes near to a dashed line at 7.00. Three marks show a reading of 6.14 after 10 seconds, 6.75 after 20 seconds and 6.98 after 40 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-drift-to-the-value", "source": "figs/A3/a3-11-drift-to-the-value.py", "function": "drift_to_the_value", "labels": ["fig:sen-drift-to-the-value"], "sha256": "6320bd7b098b510f02ff31c663325b5527c69bc8a338a3613f6182b2367aeeb4", "kind": "graph", "alt": "The pH on the screen against the time. The curve starts at 4.00, rises quickly, gets slower and comes near to a dashed line at 7.00. Three marks show a reading of 6.14 after 10 seconds, 6.75 after 20 seconds and 6.98 after 40 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-sodium-error from figs/A3/a3-11-sodium-error.py, function sodium_error; fig:sen-sodium-error -->
-<metadata id="m3-figure">{"name": "a3-11-sodium-error", "source": "figs/A3/a3-11-sodium-error.py", "function": "sodium_error", "labels": ["fig:sen-sodium-error"], "sha256": "d8b6bef623daec96ce32e4bc2596d8406299d7f97843baa20bd685fa8702cb7f", "kind": "graph", "alt": "The pH that is read against the true pH from 8 to 14. The line for a solution without sodium is dashed and straight. The line with one mole of sodium in a litre leaves it above pH 11 and comes to rest near 12. A mark at pH 13 shows a reading of 11.96."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-sodium-error", "source": "figs/A3/a3-11-sodium-error.py", "function": "sodium_error", "labels": ["fig:sen-sodium-error"], "sha256": "2e2e85bdeaaaadd1101e595c47d5caf666a5340f24d2315b324ce1447d5ed97a", "kind": "graph", "alt": "The pH that is read against the true pH from 8 to 14. The line for a solution without sodium is dashed and straight. The line with one mole of sodium in a litre leaves it above pH 11 and comes to rest near 12. A mark at pH 13 shows a reading of 11.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-11-river-for-a-day from figs/A3/a3-11-river-for-a-day.py, function river_for_a_day; fig:sen-river-for-a-day -->
-<metadata id="m3-figure">{"name": "a3-11-river-for-a-day", "source": "figs/A3/a3-11-river-for-a-day.py", "function": "river_for_a_day", "labels": ["fig:sen-river-for-a-day"], "sha256": "a6a3b126bbc4503a0d1b6110ad48890584e2bddd382c6a002958934bd1b0b5d4", "kind": "graph", "alt": "Oxygen in milligrams in a litre from 6 in the morning to 6 in the next morning. The curve rises from 6 to about 12 in the afternoon and falls in the night. A dashed line of a dirty sensor has the same form and lies a tenth lower. Five dots of titrated samples lie on the upper curve. A line at 9.1 marks the balance with air."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-river-for-a-day", "source": "figs/A3/a3-11-river-for-a-day.py", "function": "river_for_a_day", "labels": ["fig:sen-river-for-a-day"], "sha256": "d37b90c90e5477aa9b8c317e7d17e091884b0a98801c77c45a29ba2ab966b82d", "kind": "graph", "alt": "Oxygen in milligrams in a litre from 6 in the morning to 6 in the next morning. The curve rises from 6 to about 12 in the afternoon and falls in the night. A dashed line of a dirty sensor has the same form and lies a tenth lower. Five dots of titrated samples lie on the upper curve. A line at 9.1 marks the balance with air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

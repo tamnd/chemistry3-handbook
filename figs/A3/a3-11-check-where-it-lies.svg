@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure a3-11-check-where-it-lies from figs/A3/a3-11-check-where-it-lies.py, function check_where_it_lies; fig:sen-check-where-it-lies -->
-<metadata id="m3-figure">{"name": "a3-11-check-where-it-lies", "source": "figs/A3/a3-11-check-where-it-lies.py", "function": "check_where_it_lies", "labels": ["fig:sen-check-where-it-lies"], "sha256": "d829bc03cc62af870f02e77304af767d225b525e922cc12962fabf79a68f8318", "kind": "graph", "alt": "A table of four cups. Cup 1 has pH 6.00 and 1 mole of sodium in a litre, cup 2 pH 10.00 and 0.01, cup 3 pH 12.50 and 0.001, cup 4 pH 13.00 and 1. The column for the pH on the screen is empty."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-check-where-it-lies", "source": "figs/A3/a3-11-check-where-it-lies.py", "function": "check_where_it_lies", "labels": ["fig:sen-check-where-it-lies"], "sha256": "6edd86ee4ce92944902067b5f6bea2df4857e2a52a9917111da3566b67a489aa", "kind": "graph", "alt": "A table of four cups. Cup 1 has pH 6.00 and 1 mole of sodium in a litre, cup 2 pH 10.00 and 0.01, cup 3 pH 12.50 and 0.001, cup 4 pH 13.00 and 1. The column for the pH on the screen is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

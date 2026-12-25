@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-11-misconception-counting from figs/A3/a3-11-misconception-counting.py, function misconception_counting; fig:sen-misconception-counting -->
-<metadata id="m3-figure">{"name": "a3-11-misconception-counting", "source": "figs/A3/a3-11-misconception-counting.py", "function": "misconception_counting", "labels": ["fig:sen-misconception-counting"], "sha256": "83465e318659e6195106f2ed5725a0855624c01eb87898434f0a467065dbfd2f", "kind": "drawing", "alt": "On the left a gate with a counter that shows 12, and guests who walk through it. On the right a balance with two bowls: ten balls on one side and one on the other, and a pointer that shows the difference. Under it stands that a hundred against ten gives the same pointer."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-misconception-counting", "source": "figs/A3/a3-11-misconception-counting.py", "function": "misconception_counting", "labels": ["fig:sen-misconception-counting"], "sha256": "34ea366fe1c62197676c0923eff54dfa453642f983f4c349ea569c4d0cf57ee3", "kind": "drawing", "alt": "On the left a gate with a counter that shows 12, and guests who walk through it. On the right a balance with two bowls: ten balls on one side and one on the other, and a pointer that shows the difference. Under it stands that a hundred against ten gives the same pointer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

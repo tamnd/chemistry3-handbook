@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-11-check-which-buffers from figs/A3/a3-11-check-which-buffers.py, function check_which_buffers; fig:sen-check-which-buffers -->
-<metadata id="m3-figure">{"name": "a3-11-check-which-buffers", "source": "figs/A3/a3-11-check-which-buffers.py", "function": "check_which_buffers", "labels": ["fig:sen-check-which-buffers"], "sha256": "bd52a0ff3d8f885ac289e0356cd686f9593bc4619fc88c9f62c27894f9705638", "kind": "graph", "alt": "Voltage against pH with two buffers, 177.5 millivolts at pH 4 and 0 at pH 7, joined by a line. Beyond pH 7 the line is dashed. A cup gives minus 120 millivolts and is marked with a dashed line across the graph."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-check-which-buffers", "source": "figs/A3/a3-11-check-which-buffers.py", "function": "check_which_buffers", "labels": ["fig:sen-check-which-buffers"], "sha256": "69338f613e41d9799025cf9c85661381a6c82bd50683b529f32e08f51a056789", "kind": "graph", "alt": "Voltage against pH with two buffers, 177.5 millivolts at pH 4 and 0 at pH 7, joined by a line. Beyond pH 7 the line is dashed. A cup gives minus 120 millivolts and is marked with a dashed line across the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

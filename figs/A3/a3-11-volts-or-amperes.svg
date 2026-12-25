@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a3-11-volts-or-amperes from figs/A3/a3-11-volts-or-amperes.py, function volts_or_amperes; fig:sen-volts-or-amperes -->
-<metadata id="m3-figure">{"name": "a3-11-volts-or-amperes", "source": "figs/A3/a3-11-volts-or-amperes.py", "function": "volts_or_amperes", "labels": ["fig:sen-volts-or-amperes"], "sha256": "f355430cf4a53758f354a6c8ed03d34c2eb7162331b81a455369583478e2fab2", "kind": "graph", "alt": "A table. A sensor of voltage compares two sides, takes nearly nothing, covers many powers of ten, turns 1 millivolt into 4 percent, has no zero, and is disturbed by a rival ion. A sensor of current counts what arrives, uses up a little, has a line over two or three powers of ten, turns 1 percent into 1 percent, has a zero, and is disturbed by still water and dirt on its film."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-volts-or-amperes", "source": "figs/A3/a3-11-volts-or-amperes.py", "function": "volts_or_amperes", "labels": ["fig:sen-volts-or-amperes"], "sha256": "6138c3f05be560320b996e802bb827409b4b5c36477f4b3e7042624ba488c171", "kind": "graph", "alt": "A table. A sensor of voltage compares two sides, takes nearly nothing, covers many powers of ten, turns 1 millivolt into 4 percent, has no zero, and is disturbed by a rival ion. A sensor of current counts what arrives, uses up a little, has a line over two or three powers of ten, turns 1 percent into 1 percent, has a zero, and is disturbed by still water and dirt on its film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

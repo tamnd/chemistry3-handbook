@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure a3-11-why-two-electrodes from figs/A3/a3-11-why-two-electrodes.py, function why_two_electrodes; fig:sen-why-two-electrodes -->
-<metadata id="m3-figure">{"name": "a3-11-why-two-electrodes", "source": "figs/A3/a3-11-why-two-electrodes.py", "function": "why_two_electrodes", "labels": ["fig:sen-why-two-electrodes"], "sha256": "6d63e070d4eba7387b93d21b279400bd7fe678011b1d97e1bf4fd618d26ee800", "kind": "drawing", "alt": "Two pictures of the same hill. On the left the floor is at the usual place and the height is 5 steps. On the right the floor has sunk by one step, and the same hill now has a height of 6 steps."}</metadata>
+<metadata id="m3-figure">{"name": "a3-11-why-two-electrodes", "source": "figs/A3/a3-11-why-two-electrodes.py", "function": "why_two_electrodes", "labels": ["fig:sen-why-two-electrodes"], "sha256": "3beadb2a0c026f843fd26ead4c9b27a8c79f8b4880e3ea1bee8868f37fe91f7d", "kind": "drawing", "alt": "Two pictures of the same hill. On the left the floor is at the usual place and the height is 5 steps. On the right the floor has sunk by one step, and the same hill now has a height of 6 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
