@@ -10,7 +10,11 @@ You need no kit that is to buy. Three chapters have a home lab, and each uses fo
 | 12 | a fish and a lemon | a small piece of raw fish, lemon juice, water |
 | 13 | two saucers | honey, sugar, warm water from the tap |
 
-These rules hold in all three.
+These rules hold in all three, and @fig:o2-safety-page has them as pictures.
+
+::: figure fig:o2-safety-page {fig=o2-00-safety-page width=1}
+Six rules for the kitchen table. The numbers are those of the list below, and the list gives the reasons.
+:::
 
 1. **Ask about allergies first.** Nuts, fish, honey, spices and cucumber make some people ill, and for some of them the smell in the room is enough. If a person at the table or in the home is allergic to one of the foods, that food stays out of the room.
 2. **Nothing from a lab is food.** What was in a lab is not eaten afterwards. The cups and saucers get a label: "LAB, do not eat".
