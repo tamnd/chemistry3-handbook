@@ -9,4 +9,5 @@ open: true
 note: Volumes of one mole of helium, hydrogen, nitrogen, oxygen, argon, methane, carbon dioxide, ammonia and water at chosen temperatures and pressures up to 1000 bar, the volumes at 1 bar with the change of temperature behind a throttle, the boiling line of carbon dioxide and the critical points (data/P3/real-gases). The values come from equations fitted to measurements, so the book calls them measured values, smoothed. At 13.1 °C carbon dioxide boils at 48.58 bar. The critical point of carbon dioxide is at 304.1282 K, 73.773 bar and 0.094118 L/mol. The year is the year of reading.
 uses:
   P6/10: "Volumes of argon and nine other gases at 0.1 to 0.5 bar, from which data/P6/argon-second-virial has the second virial coefficients, argon at 300 K up to 1000 bar, and the energies of argon at 300 K. Read on 2026-12-24."
+  P6/11: "Densities of liquid argon beside its vapour from 85 to 140 K and its energy, and the critical temperature of argon. Read on 2026-12-24."
   P6/13: "The densities of carbon dioxide on both sides of the boiling line, up to the critical point."
