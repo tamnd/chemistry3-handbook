@@ -6,8 +6,8 @@ Two guests and one chair. If both are in the room, who sits? It depends on two t
 
 ## Count the seats again {#sec:inh-count-again}
 
-::: definition def:inh-competitive (Competitive inhibitor) {lean="none: a definition"}
-An inhibitor is **competitive** when the enzyme can hold the inhibitor or the substrate, and never both at once. Its strength is told by the *inhibition constant* $K_\mathrm{I}$. This is the concentration at which it takes half of the pockets when there is no substrate.
+::: definition def:inh-competitive (Competitive inhibition) {lean="none: a definition"}
+In **competitive inhibition** the enzyme can hold the inhibitor or the substrate, and never both at once. The strength of the inhibitor is told by the *inhibition constant* $K_\mathrm{I}$. This is the concentration at which it takes half of the pockets when there is no substrate.
 :::
 
 A small $K_\mathrm{I}$ means a guest that sits firmly: little of it is enough. Its unit is that of a concentration, like the unit of $K_\mathrm{M}$.

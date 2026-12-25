@@ -17,7 +17,7 @@ The tube without a brake runs ahead from the first sample on (@fig:inh-runs). Af
 A substance that does this needs a name.
 
 ::: definition def:inh-inhibitor (Inhibitor) {lean="none: a definition"}
-An **enzyme inhibitor** is a substance that makes an enzyme slower by binding to it.
+An **inhibitor** of an enzyme is a substance that makes the enzyme slower by binding to it.
 :::
 
 The last three words matter. Cold water slows an enzyme too, and so does a wrong pH. They are no inhibitors, because nothing sits down on the enzyme. We often say *brake* for short. That is a picture, and like every picture it limps: the brake of a car rubs on the wheel all the time, while a molecule of fructose is on a pocket or it is not.

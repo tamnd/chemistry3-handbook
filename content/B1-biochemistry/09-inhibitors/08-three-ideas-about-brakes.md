@@ -25,7 +25,7 @@ One dot, two enzymes. *Left:* the idea that each brake sits in the pocket. *Righ
 ::: misconception mis:inh-two-names (Noncompetitive and uncompetitive mean the same)
 Both words say "not competitive". An inhibitor fits only on an enzyme that already holds its substrate. Which of the two names is it, and what does more substrate do?
 
-It is *uncompetitive*. More substrate makes more of the state that the brake needs, so the brake gets *stronger* and not weaker. A *noncompetitive* one does not care about the substrate. In a study with interviews many students knew a rule for each name and had no picture behind it [@rodriguez2019a]. If you forget the names, nothing is lost. Draw both cases of @fig:inh-other-place, and the curves follow from the drawing.
+It is *uncompetitive*. More substrate makes more of the state that the brake needs, so the brake gets *stronger* and not weaker. A *noncompetitive* one does not care about the substrate. In a study with interviews many students knew a rule for each name and had no picture behind it [@rodriguez2019a]. If you forget the names, nothing is lost. Go back to @sec:another-seat and draw both cases of @fig:inh-other-place. The curves follow from the drawing.
 :::
 
 One habit helps with all three. Before you name a brake, say where it sits and when it leaves.

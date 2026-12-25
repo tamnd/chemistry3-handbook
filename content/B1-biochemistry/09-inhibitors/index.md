@@ -6,6 +6,8 @@ In 1971 it was found that aspirin stops one enzyme [@vane1971]. That enzyme make
 
 So a piece of a small molecule had moved to a large one. Thousands of other molecules bump into this enzyme all day, and nothing happens. *How does one molecule stop another for good?*
 
+This is history and chemistry. Questions about a medicine belong to a doctor or a pharmacist.
+
 ::: figure fig:inh-opening {fig=b1-09-opening-where-the-label-went width=0.97}
 Where did the label go? *Left:* with the label on the small piece of two carbons, the protein carries it afterwards. *Middle:* with the label on the ring, the protein that matters stays without one. *Right:* what this means. Only the small piece has moved.
 :::
@@ -34,7 +36,7 @@ After this chapter you can:
 3. Half of a substance is lost in every 7 minutes. What is left after 21 minutes? What is the rate constant?
 4. The products of invertase make its $K_\mathrm{M}$ look larger. What do they do to $r_\mathrm{max}$?
 
-In question 1 it is $4/5$, or 80 percent (@ex:mmk-multiples). In question 2 they are aspartate, histidine and *serine*, and the serine takes the piece. That was the main scene of Chapter 7 of this volume. In question 3 one eighth is left, and the rate constant is $\ln 2/7 = 0.099$ per minute. In question 4 they do nothing to it (@eq:mmk-with-products). If question 4 was hard, read @sec:mmk-products again, because the next section starts from there.
+In question 1 it is $4/5$, or 80 percent (@ex:mmk-multiples). In question 2 they are aspartate, histidine and *serine*, and the serine takes the piece. That was the main scene of Chapter 7 of this volume. In question 3 one eighth is left, and the rate constant is $\ln 2/7 = 0.099$ per minute. In question 4 they do nothing to it, as @eq:mmk-with-products shows. If question 4 was hard, read @sec:mmk-products again, because the next section starts from there.
 
 ## Predict
 

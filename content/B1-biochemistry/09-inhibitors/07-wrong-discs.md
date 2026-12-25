@@ -28,8 +28,8 @@ Take fifty minutes. You need another person as helper, thick card, scissors, a p
 
 1. An adult cuts 60 discs, 2 to 3 cm wide, out of thick card, all of the same size. If you still have the 40 from Chapter 8, only 20 are missing. Draw a cross on 20 of them with the pen, and do not press hard, so that a finger cannot feel it.
 2. The helper spreads 5 plain discs and the 20 with a cross over the whole tray, flat, with none on top of another, cross down.
-3. Close your eyes and lay one finger on the middle of the tray. At "go" move it over the tray until you feel a disc. Pick it up, drop it into the bowl, and come back to the middle. Take one at a time, with one hand. Do not ask which kind it was.
-4. The helper looks at each disc in the bowl, says nothing, makes a stroke on paper if it is plain, and lays the disc back on the tray, near the edge that is farthest from the finger.
+3. Close your eyes and lay one finger on the middle of the tray. At "go" move it over the tray until you feel one. Pick it up, drop it into the bowl, and come back to the middle. Take one at a time, with one hand. Do not ask which kind it was.
+4. The helper looks at each one in the bowl, says nothing, makes a stroke on paper if it is plain, and lays it back on the tray, near the edge that is farthest from the finger.
 5. After 30 seconds the helper says "stop". The count is the number of *plain* discs.
 6. Do this three times. Then do it with 10, 20 and 40 plain discs, always with the 20 wrong ones. Do each of the four also *without* the wrong ones. Mix the order.
 7. Plot both rows of means against the number of plain discs.

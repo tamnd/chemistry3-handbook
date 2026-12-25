@@ -8,8 +8,8 @@ This is history and chemistry. Questions about a medicine belong to a doctor or 
 
 ## A piece of aspirin on a serine {#sec:inh-one-acetyl}
 
-::: definition def:inh-irreversible (Irreversible inhibitor) {lean="none: a definition"}
-An inhibitor is **irreversible** when it forms a bond with the enzyme that does not open again while one watches. Each such event takes one enzyme molecule out of the work.
+::: definition def:inh-irreversible (Irreversible inhibition) {lean="none: a definition"}
+In **irreversible inhibition** the inhibitor forms a bond with the enzyme that does not open again while one watches. Each such event takes one enzyme molecule out of the work.
 :::
 
 Aspirin is an ester. A group of two carbons, the *acetyl group*, hangs on an oxygen of the ring. The enzyme that it stops is called *cyclooxygenase*. In the pocket of this enzyme stands a serine, number 530 in the chain, and its side chain ends in an OH group. You know from Chapter 7 what such an oxygen can do. In chymotrypsin it takes a piece of the substrate and gives it to water a moment later. Here it takes the acetyl group, and no water comes to fetch it (@fig:inh-acetyl).

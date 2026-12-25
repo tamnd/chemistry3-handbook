@@ -41,8 +41,6 @@ title: Solutions
 
 ## Problems
 
-This is history and chemistry. Questions about a medicine belong to a doctor or a pharmacist.
-
 ::: answer exr:inh-apparent-km
 (a) 8.0 mmol/L. (b) 72 and 45 µmol/(L min). (c) 32 mmol/L. (d) 18 µmol/(L min).
 :::

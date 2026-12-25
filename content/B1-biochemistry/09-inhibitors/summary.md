@@ -10,8 +10,8 @@ The chapter on one card: three kinds of brakes, the curve of each, and the test 
 
 - *Inhibitor.* It makes an enzyme slower by binding to it, and one sees it only in a comparison (@def:inh-inhibitor, @sec:inh-what-not).
 - *The same seat.* The apparent $K_\mathrm{M}$ grows and the highest rate stays. Much substrate pushes the brake out (@der:inh-same-seat, @fig:inh-more-wins).
-- *The constant.* At $[\mathrm{I}] = K_\mathrm{I}$ you need twice as much substrate for the same rate (@eq:inh-apparent-km).
-- *Another seat.* The highest rate falls and more substrate does not help (@eq:inh-other-seat).
+- *The constant.* At $[\mathrm{I}] = K_\mathrm{I}$ you need twice as much substrate for the same rate, as @eq:inh-apparent-km says.
+- *Another seat.* The highest rate falls and more substrate does not help, as @eq:inh-other-seat says.
 - *Both ends.* To tell the two kinds apart, measure at little and at much substrate (@ex:inh-two-kinds).
 - *Products are brakes.* They have the shape of a part of the substrate, and in invertase they sit on its seat (@fig:inh-runs, @lab:inh-two-products).
 - *A fit is no witness.* The whole runs of 1913 fit both laws. The tubes with added product decide (@sec:inh-lab-compare).
