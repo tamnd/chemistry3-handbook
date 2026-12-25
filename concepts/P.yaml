@@ -1384,7 +1384,7 @@
     vi: moment lưỡng cực chuyển mức
   forms:
     en: [transition dipoles, transition dipole moment]
-  home: P5/02-who-may-jump
+  home: P5/02-who-may-jump/03-the-transition-dipole
   prerequisites: [dipole-moment, wave-function, superposition]
 - id: selection-rule
   term:
@@ -1392,7 +1392,7 @@
     vi: quy tắc chọn lọc
   forms:
     en: [selection rules]
-  home: P5/02-who-may-jump
+  home: P5/02-who-may-jump/04-rules-are-zeros
   prerequisites: [transition-dipole]
 - id: rotational-constant
   term:
