@@ -11,7 +11,7 @@ Small things run fast and heavy things lag behind. Is it not the same on the str
 A large molecule in front of a small one. The small one has found a seat, and the large one has not.
 :::
 
-On its way each molecule goes as fast as the water, large or small (@sec:ppr-diary). What counts is how long it sits. A large molecule with nothing to hold on to flies past a small one with three OH groups. You can test the idea with one strip: if mass decided, the *order* of the colours would be the same in each liquid. @fig:ppr-change shows how the order can turn round. Mass has a small say behind the scenes, because large molecules wander more slowly between the liquid and the fibre. That changes how *wide* a spot gets, and hardly where it stands.
+On its way each molecule goes as fast as the water, large or small (@sec:ppr-diary). What counts is how long it sits. A large molecule with nothing to hold on to flies past a small one with three OH groups. The lab of this chapter tests the idea (@lab:ppr-three-waters): if mass decided, the *order* of the colours would be the same in each liquid. @fig:ppr-change shows how the order can turn round. Mass has a small say behind the scenes, because large molecules wander more slowly between the liquid and the fibre. That changes how *wide* a spot gets, and hardly where it stands.
 ::::
 
 ::: misconception mis:ppr-stays-gone (A spot that stays is not there)

@@ -14,7 +14,7 @@ Paper is made of cellulose, a long chain of sugar rings with OH groups all along
 
 What can hold a colour there? The OH groups can hold it with hydrogen bonds, if the colour has places for them. A flat molecule can lie down on a chain and touch it in many places. And a substance that likes the water of the gaps better hardly sits down at all.
 
-Then there is silica, the white powder of the thin layers in a laboratory. F2 has shown its wall of OH groups (@sec:tlc-wall-of-oh). How dense is this wall? On one square nanometre stand about five OH groups [@valletregi2022]. A molecule of caffeine that lies flat covers about 0.6 square nanometres, as we computed from its shape. So it lies on about three of them at once.
+Then there is silica, the white powder of the thin layers. Such plates stay in a laboratory. F2 has shown its wall of OH groups (@sec:tlc-wall-of-oh). How dense is this wall? On one square nanometre stand about five OH groups [@valletregi2022]. A molecule of caffeine that lies flat covers about 0.6 square nanometres, as we computed from its shape. So it lies on about three of them at once.
 
 ::: figure fig:ppr-silica {fig=a3-08-silica-from-near width=1}
 Grains of silica with their OH groups, a model. The guest with polar groups sits, and the less polar one passes by.

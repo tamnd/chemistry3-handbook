@@ -29,7 +29,7 @@ Would a longer strip help? Yes. With a front at 120 mm the same ruler gives half
 
 ## Three strips instead of one {#sec:ppr-three-strips}
 
-A ruler knows nothing about paper. So do what you learned in Chapter 2, and make three strips.
+A ruler knows nothing about paper. So one does what you learned in Chapter 2, and measures three strips instead of one.
 
 ::: figure fig:ppr-bars {fig=a3-08-rf-with-error width=1}
 Two spots from three strips each, a model. The thin bars are the errors of the ruler, and the grey bands show the scatter of the three strips.

@@ -10,7 +10,7 @@ A brown drop of food colour stands on a strip of coffee filter. The lower end of
 
 No. The bottle had them all the time, and they were mixed. But something on this strip told them apart, and it is worth a second look. There is no lamp, no wire and no screen. There is a piece of kitchen paper and tap water, and together they do what a thousand hands could not do: they sort molecules by kind.
 
-Now take a second strip of the same filter, and dissolve some salt in the water before you begin. The same three colours come out. They stop in *other places*. So the place of a colour does not belong to the colour. What does it belong to?
+Now think of a second strip of the same filter that hangs in water with some salt. Will the three colours stop in the *same places*? If they do not, then the place of a colour does not belong to the colour. What does it belong to?
 
 This strip is an instrument. The drop is the sample, the paper with its water is the selector, and your eye with a ruler makes the number. In this chapter you find out how the number comes about, how good it is, and why a small spot has to become a wide one. You need one picture for all of it, and it is a walk with many stops.
 
