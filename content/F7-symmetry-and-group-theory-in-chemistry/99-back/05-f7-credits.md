@@ -29,6 +29,7 @@ The other sets are measurements of other people.
 | --- | --- | --- |
 | `fundamentals` | the vibrations of twenty molecules, and the strength of the bands of six | [@cccbdbfundamentals2022] |
 | `two-lights` | ten molecules in infrared and in Raman light | [@shimanouchi1972] |
+| `chloromethane-bands` | the vibrations of chloromethane, for Chapter 12 | [@cccbdbchloromethane2022] |
 | `platinum-chlorine` | the bands of platinum complexes that are cis or trans | [@regiec2025; @gwee2019] |
 | `six-distances` | seven crystals with six oxygen atoms around a metal | [@cod2310445; @cod2310448; @cod2204139; @cod2009678; @cod2019135; @cod7231661; @cod7061270] |
 
