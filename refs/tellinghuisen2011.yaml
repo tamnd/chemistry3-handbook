@@ -1,0 +1,14 @@
+key: tellinghuisen2011
+type: article
+authors: [Joel Tellinghuisen]
+title: "Least-squares analysis of overlapped bound-free absorption spectra and predissociation data in diatomics: The C(1Πu) state of I2"
+journal: The Journal of Chemical Physics
+volume: 135
+number: 5
+year: 2011
+pages: "054301"
+doi: 10.1063/1.3616039
+open: false
+note: "Only the summary was read. It says that three jumps to different upper states overlap in the visible light that iodine takes."
+uses:
+  P5/08: "Two more upper states add a smooth part to the spectrum of iodine vapour."
