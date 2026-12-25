@@ -10,7 +10,7 @@ A leaf lies in white light. It looks green. What has it done with the light?
 A leaf in three views. Left, white light goes in and the rest comes out. In the middle, what a dye does: it takes a photon and gives nothing back. Right, two jumps of a green dye of the leaf, one for blue light and one for red. For green light there is no level at the right height.
 :::
 
-Put the leaf between a white lamp and a prism. The light that has passed is spread out into a strip. The strip is not green from one end to the other. It has two dark pieces. The blue is gone, and most of the red is gone. Green, yellow and a very dark red are still there.
+Put the leaf between a white lamp and a prism. The light that has passed is spread out into a strip. The strip is not green from one end to the other. It has two dark pieces. The blue is gone, and most of the red is gone. Green, yellow and a dark red are still there.
 
 So the leaf has not added anything. It has taken two pieces away, and what you call green is the rest. The green light is the light with which the leaf does *least*.
 
@@ -26,10 +26,10 @@ Which light can be missing? A photon of 700 nm has 1.77 eV, and one of 400 nm ha
 
 ## Three dyes in one leaf {#sec:cfl-three-dyes}
 
-The leaf has more than one dye. Two of them are green and are called chlorophyll a and chlorophyll b. Others are yellow and orange, and one of these is beta-carotene, the dye of the carrot. Their spectra have been measured for each dye alone, in a clear solution. They are open to everybody [@dixon2005].
+The leaf has more than one dye. Two of them are green and are called chlorophyll a and chlorophyll b. Others are yellow and orange, and one of these is beta-carotene, the dye of the carrot. Their spectra have been measured for each dye by itself, in a clear solution. They are open to everybody [@dixon2005].
 
 ::: figure fig:cfl-leaf-spectrum {fig=p5-09-spectrum-of-a-leaf width=1}
-Three dyes of a leaf, each one alone in a solution. The height is the absorbance of one mole in a litre in a layer of 1 cm, divided by 1000. Measured [@omlcchlorophylla2026; @omlcchlorophyllb2026; @omlccarotene2026]. The strip below shows which light the wavelengths are.
+Three dyes of a leaf, each one by itself in a solution. The height is the absorbance of one mole in a litre in a layer of 1 cm, divided by 1000. Measured [@omlcchlorophylla2026; @omlcchlorophyllb2026; @omlccarotene2026]. The strip below shows which light the wavelengths are.
 :::
 
 @fig:cfl-leaf-spectrum answers the question of the leaf. Each green dye has *two* bands, one in the blue and one in the red. Chlorophyll a takes most at 428 nm and at 662 nm, chlorophyll b at 453 and at 643 nm. Beta-carotene has its only visible band in the blue. Between 520 and 580 nm all three leave a gap, and there the green light passes.

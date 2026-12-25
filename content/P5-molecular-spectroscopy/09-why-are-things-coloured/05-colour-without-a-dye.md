@@ -39,7 +39,7 @@ The law ends when the thing gets as large as the wave. A drop of fat in milk is 
 
 ## Why salt is white and not a lamp {#sec:cfl-salt}
 
-Now we can finish the first picture of this chapter. Salt needs two things in order to be white, and both are missing in the leaf.
+Now we can finish the first picture of this chapter. Salt needs two things before it is white, and both are missing in the leaf.
 
 ::: figure fig:cfl-salt {fig=p5-09-why-salt-is-white width=1}
 The first jump of salt and of two dyes. The coloured field is the light that we see. For salt a photon needs 8.5 eV.
@@ -51,7 +51,7 @@ The first jump of salt and of two dyes. The coloured field is the light that we 
 
 Grind a coloured glass, and it gets pale, because the light turns back before it has gone through much glass. Wet a heap of salt or a white cloth, and it gets darker, because water fills the gaps and the faces turn less light back.
 
-And a crystal can get a colour without a dye molecule. If a chloride ion is missing in the crystal of salt, an electron can sit in the empty place, as in a small box. Its first jump takes light of 465 nm [@chen2010], and the crystal looks yellow. One missing ion among many thousands is enough. So a colour can also come from a *fault*. Solids have a volume of their own for this, M2.
+And a crystal can get a colour without a dye molecule. If a chloride ion is missing in the crystal of salt, an electron can sit in the empty place, as in a small box. Its first jump takes light of 465 nm [@chen2010], and the crystal looks yellow. So a colour can also come from a *fault*. Solids have a volume of their own for this, M2.
 
 ## Two mirrors in a film of soap {#sec:cfl-film}
 
@@ -85,7 +85,7 @@ What a strip of paper shows when it has sorted the dyes of a leaf. A drawing to 
 
 We have spoken of the green of a leaf as if it were one thing. If one lets the dyes of a leaf wander over a strip of paper, they come apart: chlorophyll b, a blue-green chlorophyll a, a yellow one, and at the top the orange carrot dye. How this sorting works, F2 tells in its Chapter 9, and there is a lab with felt pens for it. For a leaf one needs liquids that burn, so nobody does it for this chapter at home.
 
-The strip explains an old wonder. In autumn a leaf breaks down its green dyes. The yellow ones were there all summer, and their bands lay hidden under the green ones. When the green goes, the rest is seen. Nobody has painted the leaf yellow.
+The strip explains an old wonder. In autumn a leaf breaks down its green dyes [@wikipediachlorophyll2026]. The yellow ones were there all summer, and their bands lay hidden under the green ones. When the green goes, the rest is seen. Nobody has painted the leaf yellow.
 
 Is a leaf made to be green? One could ask why it lets the green light go and does not take all of it. A black leaf would catch more photons.
 

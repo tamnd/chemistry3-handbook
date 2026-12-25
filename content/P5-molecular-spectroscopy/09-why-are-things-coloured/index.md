@@ -8,7 +8,7 @@ Three things from a kitchen in the same white light. Each strip shows the light 
 
 On the table lie a carrot, a leaf of spinach and a heap of salt. The lamp above them is white. The carrot is orange, the leaf is green, and the salt has no colour at all.
 
-All three are full of electrons. A grain of salt has as many electrons in each gram as the leaf, or nearly so. So electrons alone do not make a colour. What must an electron have before it can make one?
+All three are full of electrons. A grain of salt has as many electrons in each gram as the leaf, or nearly so. So electrons by themselves do not make a colour. What must an electron have before it can make one?
 
 The first answer is short. It must have a jump that fits. The light that we see has photons between 1.8 and 3.1 eV, and only a jump of this size can take one of them away. Most electrons in most things have no such jump. They sit in bonds, and the next free place is 6 eV higher or more. That is why water, salt, sugar and glass look white or clear.
 

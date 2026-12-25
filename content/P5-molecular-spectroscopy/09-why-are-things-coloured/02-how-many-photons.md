@@ -18,7 +18,7 @@ Here ε is in L/(mol cm), and the 1000 is the number of cubic centimetres in a l
 
 Beta-carotene has $\varepsilon = 139{,}500$ at 451 nm [@omlccarotene2026]. So its shadow is $5.3 \times 10^{-16}$ cm², or 0.053 nm². The molecule itself covers more than 1 nm² when it lies flat. So it is a dark net with holes: about one photon in twenty that comes through the molecule is caught, if the energy fits.
 
-One in twenty is a *very strong* catch. We shall soon meet molecules that catch one in a million.
+One in twenty is a *strong* catch. We shall soon meet molecules that catch one in a million.
 
 ::: example ex:cfl-how-dilute (How little dye makes a glass dark?)
 *How much beta-carotene gives an absorbance of 1 in a glass of 1 cm?*
@@ -46,7 +46,7 @@ Two model bands with the same area. The narrow one is three times as high as the
 
 For the area we need an axis on which the same area always means the same thing. This is the wavenumber $\tilde\nu$ and not the wavelength. Now we need something to compare with. What would be a perfect catcher?
 
-Physics has one: a single electron that hangs on a spring and can swing in each direction. Light shakes it, and it takes energy when the light has its own frequency. One can compute the area of its band from the charge and the mass of the electron alone, without a word about chemistry. This electron gets the number 1.
+Physics has one: a single electron that hangs on a spring and can swing in each direction. Light shakes it, and it takes energy when the light has its own frequency. One can compute the area of its band from the charge and the mass of the electron, without a word about chemistry. This electron gets the number 1.
 
 ::: definition def:cfl-oscillator-strength (Oscillator strength) {lean="none: a name for a measured area, divided by a fixed one"}
 The **oscillator strength** $f$ of a band is its area divided by the area that one free electron on a spring would have. With ε in L/(mol cm) and $\tilde\nu$ in cm⁻¹,

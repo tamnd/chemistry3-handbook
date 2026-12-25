@@ -13,3 +13,4 @@ open: true
 note: "Short formulas for the three curves that say how much each wavelength counts for the eye. Licence CC BY-ND 3.0, so the book uses the numbers of the formulas and copies no picture. We compared the formulas with the table of the CIE: the largest difference is 0.024."
 uses:
   I2/05: "The formulas with which every colour in the chapter is computed from a spectrum."
+  P5/09: "The three answers of the eye, for all computed colours of the chapter."

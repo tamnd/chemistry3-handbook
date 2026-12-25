@@ -10,3 +10,5 @@ pages: 212-213
 doi: 10.1111/j.1751-1097.2005.tb01544.x
 open: false
 note: "The collection to which the spectrum of beta-carotene belongs. We read the page of the spectrum and not the paper."
+uses:
+  P5/09: "The collection to which the spectra of the three dyes of a leaf belong."

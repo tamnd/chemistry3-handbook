@@ -2,7 +2,7 @@
 title: Boxes That Are Not Free
 ---
 
-Where does a dye get a jump of 2 to 3 eV from? A single bond has nothing of this kind to offer, and one double bond alone has not either. It takes a long row.
+Where does a dye get a jump of 2 to 3 eV from? A single bond has nothing of this kind to offer, and a single double bond has not either. It takes a long row.
 
 ## Who has a jump that fits? {#sec:cfl-who-has-a-jump}
 

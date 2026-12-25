@@ -10,3 +10,4 @@ open: true
 note: "The rule of the spin, the rule of the centre, why both are broken a little, and a table with the usual strength of four kinds of bands. Licence CC BY 4.0. The table gives the strength in m2/mol: multiply by 10 for L/(mol cm)."
 uses:
   I2/05: "The usual strength of forbidden, half allowed and allowed bands, and what breaks the two rules."
+  P5/09: "The usual strength of a charge-transfer band."

@@ -53,7 +53,7 @@ A dye has a band at 18,000 cm⁻¹ with $f = 0.90$.
 ::: exercise exr:cfl-two-dyes-one-glass {level=2 kind=data}
 @fig:cfl-mixture shows a glass with two dyes, the carrot dye and chlorophyll a. The table has the part that passes, for a glass with only one of them.
 
-| Light | carrot dye alone | chlorophyll a alone |
+| Light | only carrot dye | only chlorophyll a |
 | --- | ---: | ---: |
 | 450 nm | 0.10 | 0.94 |
 | 550 nm | 0.98 | 0.94 |
@@ -138,7 +138,7 @@ A dye has a band with $f = 1$ at 20,000 cm⁻¹, with the shape of a bell.
 :::
 
 ::: exercise exr:cfl-eye-cannot-tell {level=3 kind=computation}
-The table has the weights of the three receivers of the standard eye at three wavelengths, from the formula of @wyman2013. The three answers of the eye are called X, Y and Z.
+The table has the weights of the three receivers of the standard eye at three wavelengths, from an open formula [@wyman2013]. The three answers of the eye are called X, Y and Z.
 
 | | X | Y | Z |
 | --- | ---: | ---: | ---: |

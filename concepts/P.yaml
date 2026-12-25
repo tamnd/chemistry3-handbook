@@ -1512,7 +1512,7 @@
     vi: lực dao động tử
   forms:
     en: [oscillator strengths]
-  home: P5/09-why-are-things-coloured
+  home: P5/09-why-are-things-coloured/02-how-many-photons
   prerequisites: [transition-dipole]
 - id: n-pi-star-transition
   term:
@@ -1520,7 +1520,7 @@
     vi: bước chuyển n → π*
   forms:
     en: [n to π* transitions]
-  home: P5/09-why-are-things-coloured
+  home: P5/09-why-are-things-coloured/04-weak-colours-and-strong-ones
   prerequisites: [lone-pair, chromophore]
 - id: line-width
   term:

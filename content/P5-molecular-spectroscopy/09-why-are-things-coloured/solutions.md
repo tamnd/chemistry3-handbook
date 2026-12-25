@@ -48,7 +48,7 @@ title: Solutions
 :::
 
 ::: solution exr:cfl-who-is-coloured
-Water: no, it has only strong bonds and lone pairs, and its first jump lies far in the ultraviolet. Oil: no, it has single bonds and a few double bonds that stand alone. Three double bonds in a row: no, 260 nm. Thirteen in a row: *yes*, the band lies between 475 and 504 nm. Salt: no, 146 nm. Thirteen double bonds with three single bonds between them: no, each one stands alone. Permanganate: *yes*, charge moves from oxygen to manganese. Propanone: no, its weak band is at 280 nm.
+Water: no, it has only strong bonds and lone pairs, and its first jump lies far in the ultraviolet. Oil: no, it has single bonds and a few double bonds that stand apart. Three double bonds in a row: no, 260 nm. Thirteen in a row: *yes*, the band lies between 475 and 504 nm. Salt: no, 146 nm. Thirteen double bonds with three single bonds between them: no, each one stands apart. Permanganate: *yes*, charge moves from oxygen to manganese. Propanone: no, its weak band is at 280 nm.
 :::
 
 ::: solution exr:cfl-shadow-of-green
@@ -168,7 +168,7 @@ A photon of λ nm has 1239.84/λ in eV. For the line through many points you can
 
 *(c)* For a small absorbance the part that is taken is $1 - 10^{-A} \approx 2.303A$. So the number of photons goes with $\int A\,\mathrm{d}\tilde\nu = c\ell\int\varepsilon\,\mathrm{d}\tilde\nu$. The area is the same for all four, and so is the number. The error of this step is less than 6 percent at 0.05.
 
-*(d)* At the top the four absorbances are 3, 1.5, 0.75 and 0.375. The narrow band takes 99.9 percent at its top, and it cannot take more than all. Its high middle is wasted. The broad band still has light everywhere that it can take. Adding up gives the photons of a strip of 1840, 3010, 4380 and 5550 cm⁻¹. So in a thick layer the *broadest* band takes the most. This is why good paints for black have broad bands.
+*(d)* At the top the four absorbances are 3, 1.5, 0.75 and 0.375. The narrow band takes 99.9 percent at its top, and it cannot take more than all. Its high middle is wasted. The broad band still has light everywhere that it can take. Adding up gives the photons of a strip of 1840, 3010, 4380 and 5550 cm⁻¹. So in a thick layer the *broadest* band takes the most. A good black needs a broad band.
 :::
 
 ::: hint exr:cfl-width-and-height

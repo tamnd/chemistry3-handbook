@@ -7,3 +7,5 @@ year: 2013
 url: https://www.lakeheadu.ca/sites/default/files/uploads/31/CHEM_3451_lab_manual_F2013_UV-Vis.pdf
 accessed: 2026-12-22
 note: Table 7.1 gives the wavelength of the strongest absorption of four thiacyanine dyes, 423, 557, 650 and 758 nm, taken from the encyclopedia of Kirk and Othmer. The text treats the chain as a box, as Kuhn did in 1949.
+uses:
+  P5/09: "The bands of dyes with equal bonds, beside the chains with bonds that take turns."

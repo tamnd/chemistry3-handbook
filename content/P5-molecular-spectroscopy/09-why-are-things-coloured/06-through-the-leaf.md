@@ -37,7 +37,7 @@ No chemical is used here, so there is no pictogram. The danger is strong light.
 The table, seen from above and not to scale. The lamp with its white cover, half a metre of air, the leaf before the slit, the box, and the phone behind the film.
 :::
 
-1. **The lamp alone.** Leave one weak lamp on beside the box, so that you can read the scale. Point the line on the lid at the covered lamp. Look through the film. The colours stand to the right, under the scale.
+1. **Only the lamp.** Leave one weak lamp on beside the box, so that you can read the scale. Point the line on the lid at the covered lamp. Look through the film. The colours stand to the right, under the scale.
 2. **Take a picture** through the film with the phone. Write down where the blue is brightest, where the dark place after it is, and where the red ends.
 3. **One leaf.** Dry the leaf with the paper towel. Fix it with two small pieces of tape, flat before the slit, so that no thick rib lies there. All the light must go through the leaf. Move nothing else.
 4. **Look, and take a second picture.** It is much darker. Let the camera take its time, and lay the phone against the box so that it does not shake.
@@ -54,7 +54,7 @@ The table, seen from above and not to scale. The lamp with its white cover, half
 Do your own work first. The places are for a film with 500 slits in a millimetre and a length $L = 300$ mm. For another length use @eq:lin-box.
 
 ::: figure fig:cfl-lab-strip {fig=p5-09-lab-strip-with-and-without width=1}
-What the scale should show: the lamp alone, behind one layer and behind two layers of the model leaf. A computed drawing and not a photograph, because nobody has taken a picture for us yet. The light of the lamp is a model as well.
+What the scale should show: the lamp without a leaf, behind one layer and behind two layers of the model leaf. A computed drawing and not a photograph, because nobody has taken a picture for us yet. The light of the lamp is a model as well.
 :::
 
 | Light | Wavelength | Place | Passes one layer | Passes two layers |

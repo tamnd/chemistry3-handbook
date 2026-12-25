@@ -1,0 +1,11 @@
+key: omlcchlorophyllb2026
+type: web
+title: "Chlorophyll b"
+publisher: "Oregon Medical Laser Center, PhotochemCAD spectra"
+year: 2026
+url: "https://omlc.org/spectra/PhotochemCAD/html/125.html"
+accessed: 2026-12-25
+open: true
+note: "The uptake of light by chlorophyll b in diethyl ether, measured by M. Taniguchi in 2001, with 159,100 L/(mol cm) at 453 nm."
+uses:
+  P5/09: "The spectrum of chlorophyll b, its two strong bands, their areas and the colours that are computed from it."
