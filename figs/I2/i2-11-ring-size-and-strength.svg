@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="193.39pt" viewBox="0 0 378.1 193.39">
 <!-- figure i2-11-ring-size-and-strength from figs/I2/i2-11-hand.py, function ring_size; fig:che-ring-size -->
-<metadata id="m3-figure">{"name": "i2-11-ring-size-and-strength", "source": "figs/I2/i2-11-hand.py", "function": "ring_size", "labels": ["fig:che-ring-size"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "graph", "alt": "Logarithm of the constant against the atoms in the ring. Nickel: 5.19 at five, 4.39 at six. Magnesium: 3.56, 2.86, 2.27 at five, six, seven. Calcium: 3.19, 2.43, 2.34 and 2.19 at five, six, seven and nine. Acetate without a ring lies between 1.18 and 1.37."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-ring-size-and-strength", "source": "figs/I2/i2-11-hand.py", "function": "ring_size", "labels": ["fig:che-ring-size"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "alt": "Logarithm of the constant against the atoms in the ring. Nickel: 5.19 at five, 4.39 at six. Magnesium: 3.56, 2.86, 2.27 at five, six, seven. Calcium: 3.19, 2.43, 2.34 and 2.19 at five, six, seven and nine. Acetate without a ring lies between 1.18 and 1.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,34 +174,34 @@
 <use xlink:href="#glyph-2-0" x="50.355" y="9.716"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-1-12" x="180.826" y="56.66"/>
-<use xlink:href="#glyph-1-5" x="187.074" y="56.66"/>
+<use xlink:href="#glyph-1-12" x="180.007" y="56.66"/>
+<use xlink:href="#glyph-1-5" x="186.255" y="56.66"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-3-0" x="189.496" y="53.308"/>
+<use xlink:href="#glyph-3-0" x="188.677" y="53.308"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-4-0" x="192.267" y="53.308"/>
+<use xlink:href="#glyph-4-0" x="191.448" y="53.308"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-1-13" x="226.293" y="105.205"/>
-<use xlink:href="#glyph-1-10" x="233.792" y="105.205"/>
+<use xlink:href="#glyph-1-13" x="180.007" y="84.012"/>
+<use xlink:href="#glyph-1-10" x="187.506" y="84.012"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-3-0" x="238.261" y="101.853"/>
+<use xlink:href="#glyph-3-0" x="191.975" y="80.66"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-4-0" x="241.032" y="101.853"/>
+<use xlink:href="#glyph-4-0" x="194.746" y="80.66"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-14" x="317.226" y="102.805"/>
-<use xlink:href="#glyph-1-0" x="323.001" y="102.805"/>
+<use xlink:href="#glyph-1-14" x="316.407" y="102.805"/>
+<use xlink:href="#glyph-1-0" x="322.181" y="102.805"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="327.085" y="99.453"/>
+<use xlink:href="#glyph-3-0" x="326.266" y="99.453"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="329.856" y="99.453"/>
+<use xlink:href="#glyph-4-0" x="329.036" y="99.453"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-0" x="45.774" y="145.171"/>

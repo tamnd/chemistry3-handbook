@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-11-tie-it-longer from figs/I2/i2-11-hand.py, function longer; fig:che-tie-longer -->
-<metadata id="m3-figure">{"name": "i2-11-tie-it-longer", "source": "figs/I2/i2-11-hand.py", "function": "longer", "labels": ["fig:che-tie-longer"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "graph", "alt": "Seven dots on a scale in powers of ten. Two carbon atoms: 7.8 mol/L, three: 3.7, four: 1.5, five: 0.7, six: 0.3, seven and eight: 0.2. A dashed line marks a free ligand at 1 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-tie-it-longer", "source": "figs/I2/i2-11-hand.py", "function": "longer", "labels": ["fig:che-tie-longer"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "alt": "Seven dots on a scale in powers of ten. Two carbon atoms: 7.8 mol/L, three: 3.7, four: 1.5, five: 0.7, six: 0.3, seven and eight: 0.2. A dashed line marks a free ligand at 1 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,7 +40,7 @@ $$c = \frac{1}{N_\mathrm{A}\,\tfrac43\pi r^3} = \frac{1}{6.022 \times 10^{23} \t
 
 <!-- chb:allow N007 computed here from the radius and the constant of Avogadro -->
 
-So a ruler gives about 10, and the constants gave about 200. A better picture does not change that much. We let a program throw the chain 60,000 times. It knows only the measured lengths, angles of 109.5°, and that a chain can stand in three positions at each bond. It throws away each form in which two atoms sit in each other. Then it counts how often the second nitrogen is at the free place of the metal.
+So a ruler gives about 10, and the constants gave about 200. A better picture does not change that much. We let a program throw the chain 600,000 times, and then once more. It knows only the measured lengths, angles of 109.5°, and that a chain can stand in three positions at each bond. It throws away each form in which two atoms sit in each other. Then it counts how often the second nitrogen is at the free place of the metal.
 
 ::: figure fig:che-where-hand {fig=i2-11-where-can-the-hand-be width=1}
 How far from the metal the second nitrogen is, for chains of two, four and six carbon atoms. The grey band is where it must be to hold. Computed from a model with lengths and angles only, no measurement.
@@ -124,7 +124,7 @@ $$\frac{[\ce{Ni(en)3}]}{[\ce{Ni(NH3)6}]} = 10^{8.87}\,\frac{c^3}{c^6} = \frac{10
 
 with $c$ in mol/L. The two are equal when $c^3 = 7.3 \times 10^8$, so $c = 900$ mol/L. This number is the same whatever unit you count in, and no solution on earth is so strong. In each glass that one can fill the chelate wins.
 
-And look at the $c^3$ below the line. When you thin the solution ten times, the chelate wins a thousand times more clearly. At 1 mol/L of each the ratio is 700 million, and at 0.01 mol/L it is $7 \times 10^{14}$. The effect is not a trick of the unit. *Its size at 1 mol/L is a choice, and its growth in thin solutions is a fact.*
+And look at the $c^3$ below the line. When you thin the solution ten times, the lead of the chelate grows a thousand times. At 1 mol/L of each the ratio is 700 million, and at 0.01 mol/L it is $7 \times 10^{14}$. The effect is not a trick of the unit. *Its size at 1 mol/L is a choice, and its growth in thin solutions is a fact.*
 
 That is why it matters for a plant root, for blood and for a washing powder. There all ligands are thin, and a single hand holds nothing.
 

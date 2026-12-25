@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="203.89pt" viewBox="0 0 378.1 203.89">
 <!-- figure i2-11-trap-of-the-unit from figs/I2/i2-11-hand.py, function trap; fig:che-trap-unit -->
-<metadata id="m3-figure">{"name": "i2-11-trap-of-the-unit", "source": "figs/I2/i2-11-hand.py", "function": "trap", "labels": ["fig:che-trap-unit"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "graph", "alt": "The whole gain climbs in a straight line with the logarithm of the concentration that counts as 1: 50.6 kJ/mol below zero at 1 mol/L, 20.7 below zero at 55.5, zero at 902. The heat is a flat line at 29.2 below zero."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-trap-of-the-unit", "source": "figs/I2/i2-11-hand.py", "function": "trap", "labels": ["fig:che-trap-unit"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "alt": "The whole gain climbs in a straight line with the logarithm of the concentration that counts as 1: 50.6 kJ/mol below zero at 1 mol/L, 20.7 below zero at 55.5, zero at 902. The heat is a flat line at 29.2 below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,17 +255,17 @@
 <use xlink:href="#glyph-0-2" x="334.406" y="177.408"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-2-0" x="337.168" y="100.073"/>
-<use xlink:href="#glyph-2-1" x="342.965" y="100.073"/>
-<use xlink:href="#glyph-2-2" x="347.124" y="100.073"/>
-<use xlink:href="#glyph-2-3" x="351.284" y="100.073"/>
-<use xlink:href="#glyph-2-1" x="353.252" y="100.073"/>
+<use xlink:href="#glyph-1-1" x="54.015" y="83.465"/>
+<use xlink:href="#glyph-1-2" x="58.827" y="83.465"/>
+<use xlink:href="#glyph-1-7" x="62.826" y="83.465"/>
+<use xlink:href="#glyph-1-0" x="66.914" y="83.465"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-1" x="308.514" y="99.585"/>
-<use xlink:href="#glyph-1-2" x="313.327" y="99.585"/>
-<use xlink:href="#glyph-1-7" x="317.325" y="99.585"/>
-<use xlink:href="#glyph-1-0" x="321.413" y="99.585"/>
+<use xlink:href="#glyph-2-0" x="83.03" y="83.953"/>
+<use xlink:href="#glyph-2-1" x="88.826" y="83.953"/>
+<use xlink:href="#glyph-2-2" x="92.986" y="83.953"/>
+<use xlink:href="#glyph-2-3" x="97.145" y="83.953"/>
+<use xlink:href="#glyph-2-1" x="99.113" y="83.953"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 111.06 118.63 L 89.82 118.63 C 89.27 118.63 88.83 119.08 88.83 119.63 L 88.83 126.18 C 88.83 126.73 89.27 127.18 89.82 127.18 L 111.06 127.18 C 111.61 127.18 112.05 126.73 112.05 126.18 L 112.05 119.63 C 112.05 119.08 111.61 118.63 111.06 118.63 Z M 111.06 118.63 "/>
 <g fill="#1f2328">

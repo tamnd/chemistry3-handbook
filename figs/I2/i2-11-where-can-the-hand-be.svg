@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-11-where-can-the-hand-be from figs/I2/i2-11-hand.py, function where; fig:che-where-hand -->
-<metadata id="m3-figure">{"name": "i2-11-where-can-the-hand-be", "source": "figs/I2/i2-11-hand.py", "function": "where", "labels": ["fig:che-where-hand"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "graph", "alt": "Three curves of how often the second nitrogen is at a distance from the metal, for chains of two, four and six carbon atoms. A grey band marks 183 to 243 pm. The longer the chain, the wider the curve, and the smaller the part of it in the band."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-where-can-the-hand-be", "source": "figs/I2/i2-11-hand.py", "function": "where", "labels": ["fig:che-where-hand"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "alt": "Three curves of how often the second nitrogen is at a distance from the metal, for chains of two, four and six carbon atoms. A grey band marks 183 to 243 pm. The longer the chain, the wider the curve, and the smaller the part of it in the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

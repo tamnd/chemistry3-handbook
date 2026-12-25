@@ -4,7 +4,7 @@ fig:che-soap, and fig:che-check-count of Section 2, which has the same claw."""
 import math
 
 from _i2 import STRUT, page
-from _i2_02 import molecule, put
+from _i2_02 import discs, molecule, put
 from _i2_11 import ENN, POWER, ROWS
 from _i2_11_draw import ACID, EDGE, SHORE, WATER_HUE, arrow, dot, panel, seat
 
@@ -135,7 +135,6 @@ def loose(c, x, y, s):
         alt="Left: a nickel ion with six water molecules. Right: three ligands with their hands marked by discs. Ammonia has one, glycinate has two, "
             "nitrilotriacetate has four.")
 def freed(c):
-    from _i2_02 import discs
     page(c, FULL, 2.1)
     panel(c, 0.15, 0.2, 3.5, 5.1)
     for k in range(6):

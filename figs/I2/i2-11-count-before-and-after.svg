@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i2-11-count-before-and-after from figs/I2/i2-11-counting.py, function count; fig:che-count -->
-<metadata id="m3-figure">{"name": "i2-11-count-before-and-after", "source": "figs/I2/i2-11-counting.py", "function": "count", "labels": ["fig:che-count"], "sha256": "117142f5a1220741cbbfda8eb4dc6c721a2cc02ba51ebf6a25e9e61c1245c8f7", "kind": "particles", "alt": "Left: a nickel ion with six single dots, and three free bows with two dots each: four particles. Right: a nickel ion held by three bows, and six free single dots: seven particles."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-count-before-and-after", "source": "figs/I2/i2-11-counting.py", "function": "count", "labels": ["fig:che-count"], "sha256": "3d4e5315db9814d5e4189608cf78d905b5de9775674a9360b1c2d60db86785f4", "kind": "particles", "alt": "Left: a nickel ion with six single dots, and three free bows with two dots each: four particles. Right: a nickel ion held by three bows, and six free single dots: seven particles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

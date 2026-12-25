@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-11-heat-of-the-ring from figs/I2/i2-11-counting.py, function ring_bars; fig:che-heat-of-ring -->
-<metadata id="m3-figure">{"name": "i2-11-heat-of-the-ring", "source": "figs/I2/i2-11-counting.py", "function": "ring_bars", "labels": ["fig:che-heat-of-ring"], "sha256": "117142f5a1220741cbbfda8eb4dc6c721a2cc02ba51ebf6a25e9e61c1245c8f7", "kind": "graph", "alt": "Two pairs of bars in kJ/mol for the step from an open chain to a ring with the same four nitrogen atoms. Nickel: heat 59 helps, freedom 14.5 works against it. Copper: heat 14 works against it, freedom 40 helps."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-heat-of-the-ring", "source": "figs/I2/i2-11-counting.py", "function": "ring_bars", "labels": ["fig:che-heat-of-ring"], "sha256": "3d4e5315db9814d5e4189608cf78d905b5de9775674a9360b1c2d60db86785f4", "kind": "graph", "alt": "Two pairs of bars in kJ/mol for the step from an open chain to a ring with the same four nitrogen atoms. Nickel: heat 59 helps, freedom 14.5 works against it. Copper: heat 14 works against it, freedom 40 helps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

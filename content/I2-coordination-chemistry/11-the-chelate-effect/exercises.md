@@ -174,7 +174,7 @@ A solution of nickel(II) has 0.10 mol/L of *free* ammonia. En is added little by
 :::
 
 ::: exercise exr:che-ball-and-chain {level=3 kind=estimation}
-In the model of @sec:che-where the mean distance between the two nitrogen atoms is 316 pm for a chain of two carbon atoms, 466 pm for four and 710 pm for eight. The model gives 8.0, 1.65 and 0.23 mol/L at the place of the metal.
+In the model of @sec:che-where the mean distance between the two nitrogen atoms is 316 pm for a chain of two carbon atoms, 465 pm for four and 710 pm for eight. The model gives 7.8, 1.5 and 0.17 mol/L at the place of the metal.
 
 1. Forget the model. Put one hand in a ball whose radius is the mean distance, as in the first estimate of the section. What does the ball give for the three chains?
 2. By which factor does the ball fall from two to eight carbon atoms, and by which factor does the model fall?

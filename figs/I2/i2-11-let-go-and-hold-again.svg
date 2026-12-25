@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-11-let-go-and-hold-again from figs/I2/i2-11-hand.py, function let_go; fig:che-let-go -->
-<metadata id="m3-figure">{"name": "i2-11-let-go-and-hold-again", "source": "figs/I2/i2-11-hand.py", "function": "let_go", "labels": ["fig:che-let-go"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "drawing", "alt": "Two rows of three frames. Above: two ammonia hold, one lets go, it is gone and the place is empty. Below: en holds with two hands, one hand lets go and stays near, it holds again."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-let-go-and-hold-again", "source": "figs/I2/i2-11-hand.py", "function": "let_go", "labels": ["fig:che-let-go"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "drawing", "alt": "Two rows of three frames. Above: two ammonia hold, one lets go, it is gone and the place is empty. Below: en holds with two hands, one hand lets go and stays near, it holds again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

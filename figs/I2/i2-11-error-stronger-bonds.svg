@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure i2-11-error-stronger-bonds from figs/I2/i2-11-counting.py, function error; fig:che-error-bonds -->
-<metadata id="m3-figure">{"name": "i2-11-error-stronger-bonds", "source": "figs/I2/i2-11-counting.py", "function": "error", "labels": ["fig:che-error-bonds"], "sha256": "117142f5a1220741cbbfda8eb4dc6c721a2cc02ba51ebf6a25e9e61c1245c8f7", "kind": "drawing", "alt": "With a cross: the chelate is more stable because its bonds are stronger. With a hook: the bonds are as long, 212.6 and 213.2 pm. More particles go free, and for some metals more heat."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-error-stronger-bonds", "source": "figs/I2/i2-11-counting.py", "function": "error", "labels": ["fig:che-error-bonds"], "sha256": "3d4e5315db9814d5e4189608cf78d905b5de9775674a9360b1c2d60db86785f4", "kind": "drawing", "alt": "With a cross: the chelate is more stable because its bonds are stronger. With a hook: the bonds are as long, 212.6 and 213.2 pm. More particles go free, and for some metals more heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -137,9 +137,9 @@ One picometre is $10^{-11}$ dm, and a cubic decimetre is a litre. The ball holds
 
 ::: answer exr:che-ball-and-chain
 1. 12.6, 3.9 and 1.1 mol/L.
-2. The ball falls by a factor of 11, which is $(710/316)^3$. The model falls by a factor of 35.
+2. The ball falls by a factor of 11, which is $(710/316)^3$. The model falls by a factor of about 45.
 3. For example: the hand must *point* to the metal, and not only be near it. Two atoms of the chain cannot be at the same place. The chain can turn only into three positions at each bond. The metal stands beside the first nitrogen and not in the middle of the ball.
-4. Only for the size of a number. For two carbon atoms it is right within a factor of two, for eight it is wrong by a factor of five, so a comparison of chains would be misleading.
+4. Only for the size of a number. For two carbon atoms it is right within a factor of two, for eight it is wrong by a factor of six, so a comparison of chains would be misleading.
 :::
 
 ::: hint exr:che-three-arms

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-11-problem-three-bars from figs/I2/i2-11-counting.py, function three_bars; fig:che-three-bars -->
-<metadata id="m3-figure">{"name": "i2-11-problem-three-bars", "source": "figs/I2/i2-11-counting.py", "function": "three_bars", "labels": ["fig:che-three-bars"], "sha256": "117142f5a1220741cbbfda8eb4dc6c721a2cc02ba51ebf6a25e9e61c1245c8f7", "kind": "graph", "alt": "Three pairs of bars in kJ/mol. S: heat 3.0 against, freedom 22.1. T: heat 29.2, freedom 21.4. U: heat 58.6, freedom 19.8 against."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-problem-three-bars", "source": "figs/I2/i2-11-counting.py", "function": "three_bars", "labels": ["fig:che-three-bars"], "sha256": "3d4e5315db9814d5e4189608cf78d905b5de9775674a9360b1c2d60db86785f4", "kind": "graph", "alt": "Three pairs of bars in kJ/mol. S: heat 3.0 against, freedom 22.1. T: heat 29.2, freedom 21.4. U: heat 58.6, freedom 19.8 against."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

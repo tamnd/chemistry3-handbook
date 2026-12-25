@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-11-tied-arm from figs/I2/i2-11-hand.py, function tied; fig:che-tied-arm -->
-<metadata id="m3-figure">{"name": "i2-11-tied-arm", "source": "figs/I2/i2-11-hand.py", "function": "tied", "labels": ["fig:che-tied-arm"], "sha256": "380a5537f96e0305f53944014c226d6170d79ebe45fd4eceeafa2adbc6abd5cc", "kind": "drawing", "alt": "Left: nickel with one ammonia and an empty place, and one free ammonia far away in the box. Right: nickel with one hand of en, and the second hand hangs on a chain close to the empty place, inside a shaded round space."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-tied-arm", "source": "figs/I2/i2-11-hand.py", "function": "tied", "labels": ["fig:che-tied-arm"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "drawing", "alt": "Left: nickel with one ammonia and an empty place, and one free ammonia far away in the box. Right: nickel with one hand of en, and the second hand hangs on a chain close to the empty place, inside a shaded round space."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

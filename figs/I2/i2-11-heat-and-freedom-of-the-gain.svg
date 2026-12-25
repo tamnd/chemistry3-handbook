@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.67pt" viewBox="0 0 378.1 212.67">
 <!-- figure i2-11-heat-and-freedom-of-the-gain from figs/I2/i2-11-counting.py, function split_bars; fig:che-heat-and-freedom -->
-<metadata id="m3-figure">{"name": "i2-11-heat-and-freedom-of-the-gain", "source": "figs/I2/i2-11-counting.py", "function": "split_bars", "labels": ["fig:che-heat-and-freedom"], "sha256": "117142f5a1220741cbbfda8eb4dc6c721a2cc02ba51ebf6a25e9e61c1245c8f7", "kind": "graph", "alt": "Five exchanges with two bars each, in kJ/mol. Nickel: heat 29.2, freedom 21.4. Copper: heat 13.3, freedom 28.0. Zinc: heat 6.8 against, freedom 19.5. Cadmium: heat 6.5, freedom 8.4. Cadmium against methylamine: heat 3.0 against, freedom 22.1."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-heat-and-freedom-of-the-gain", "source": "figs/I2/i2-11-counting.py", "function": "split_bars", "labels": ["fig:che-heat-and-freedom"], "sha256": "3d4e5315db9814d5e4189608cf78d905b5de9775674a9360b1c2d60db86785f4", "kind": "graph", "alt": "Five exchanges with two bars each, in kJ/mol. Nickel: heat 29.2, freedom 21.4. Copper: heat 13.3, freedom 28.0. Zinc: heat 6.8 against, freedom 19.5. Cadmium: heat 6.5, freedom 8.4. Cadmium against methylamine: heat 3.0 against, freedom 22.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
