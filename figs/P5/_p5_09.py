@@ -39,8 +39,8 @@ def say(c, x, y, words, pos="right", color="ink", size="small", gap=0):
 
 
 def num(x):
-    """A number with a comma between the thousands."""
-    return f"{round(x):,}"
+    """A number with a comma between the thousands, from 10,000 on."""
+    return f"{round(x):,}" if abs(x) >= 9999.5 else str(round(x))
 
 
 # ---------------------------------------------------------------------------------------------- the dyes

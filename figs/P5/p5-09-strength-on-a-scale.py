@@ -8,8 +8,8 @@ H = 2.95
 F = 4.319e-9
 DOTS = ((F * area("beta_carotene", 380, 556), "carrot dye", CAROTENE, 1), (F * area("chlorophyll_a", 600, 700), "chlorophyll, red", GREEN_A, 0),
         (12.4 * 6000 * 1.0645 * F, "propanone", SHAKE, 1), (4.8 / 72500, "cobalt(II)", JUMP, 0), (5e-7, "manganese(II)", LOST, 0))
-WHY = ((-1.2, 0.9, ("nothing stands", "in the way"), CAROTENE), (-3.95, -2.65, ("two clouds stand", "across each other"), SHAKE),
-       (-5.55, -4.1, ("the same sign on", "both sides"), JUMP), (-7.6, -5.7, ("the spin must turn", "as well"), LOST))
+WHY = ((-1.2, 0.9, ("nothing", "stands in", "the way"), CAROTENE), (-3.95, -2.35, ("two clouds", "stand across", "each other"), SHAKE),
+       (-5.75, -4.1, ("the same", "sign on", "both sides"), JUMP), (-7.5, -5.9, ("the spin", "must turn", "as well"), LOST))
 
 
 @figure("p5-09-strength-on-a-scale", size=(FULL, H), kind="graph",
@@ -36,9 +36,9 @@ def draw(c):
         c.segment((x, y + 0.12), (x, h - 0.2), color=colour, width=0.6)
         say(c, x, h, name, pos="center", color=colour)
     for a, b, words, colour in WHY:
-        c.polygon([(at(a), 1.05), (at(b), 1.05), (at(b), 2.35), (at(a), 2.35)], color=None, width=0, fill=tint(colour, 0.88), layer=1)
+        c.polygon([(at(a), 0.98), (at(b), 0.98), (at(b), 2.35), (at(a), 2.35)], color=None, width=0, fill=tint(colour, 0.88), layer=1)
         c.segment((at(a), 2.35), (at(b), 2.35), color=colour, width=1.4)
         for k, t in enumerate(words):
-            say(c, at((a + b) / 2), 1.93 - 0.42 * k, t, pos="center", size="footnotesize")
-    say(c, x0, 0.45, "oscillator strength $f$", color="mutedtext")
-    says(c, W - 0.3, 0.45, "computed from measured bands")
+            say(c, at((a + b) / 2), 2.07 - 0.4 * k, t, pos="center", size="footnotesize")
+    say(c, x0, 0.4, "oscillator strength $f$", color="mutedtext")
+    says(c, W - 0.3, 0.4, "computed from measured bands")

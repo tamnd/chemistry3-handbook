@@ -17,7 +17,7 @@ def draw(c):
     axes(c, f, range(2, 17, 2), range(200, 1001, 200), y="wavelength of the band, nm")
     q = np.linspace(2, 16.4, 200)
     box = EV_NM / np.array([free_box(2 * v, 2 * v - 1) for v in q])
-    keep = box < 1000
+    keep = (box < 1000) & (box > 150)
     curve(c, f, q[keep], box[keep], "ink", 1.2, "dashed")
     a, b = line_of_chains()
     keep = q >= 2.6

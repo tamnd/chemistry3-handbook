@@ -22,8 +22,8 @@ def draw(c):
         c.segment(f(0, h), f(one, h), width=0.7, dash="dashed")
         c.circle(f(one, h), 0.07, color="ink", fill="ink", width=0.5)
         say(c, *f(one + 0.4, h - 0.1 if k == 0 else 0.17), "3.8 mg/L")
-    for v in (0, 1, 3.8, 9):
-        square(c, f(v, 0)[0] + (0.25 if v == 0 else 0), 6.35, colour(10 ** (-PER * v * dye("beta_carotene") / dye("beta_carotene").max())), 0.55)
+    for v in (0, 1.5, 3.8, 9):
+        square(c, f(v, 0)[0] + (-0.2 if v == 0 else 0), 6.35, colour(10 ** (-PER * v * dye("beta_carotene") / dye("beta_carotene").max())), 0.55)
     say(c, 0.95, 6.35, "squares: the light that you see", color="mutedtext")
     c.arrow((5.95, 6.35), (7.2, 6.35), color="mutedtext", width=0.6)
     say(c, 0.95, 0.5, "beta-carotene, mg in one litre", color="mutedtext")
