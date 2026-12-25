@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-05-sites-of-ruby-and-emerald from figs/I2/i2-05-sites-of-ruby-and-emerald.py, function sites_of_ruby_and_emerald; fig:hue-sites -->
-<metadata id="m3-figure">{"name": "i2-05-sites-of-ruby-and-emerald", "source": "figs/I2/i2-05-sites-of-ruby-and-emerald.py", "function": "sites_of_ruby_and_emerald", "labels": ["fig:hue-sites"], "sha256": "93386b36ead8b824486c70148dd6bfe32a0f9a1d2e37a917cf7031b3323f6981", "kind": "molecule-3d", "alt": "Two models from crystal structures, seen from the side and a little from above. Left, ruby: chromium with six oxygen atoms, three nearer above and three further away below, and the nearest aluminium straight below them. Right, emerald: chromium with six oxygen atoms at one distance, and three beryllium atoms in the plane round it."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-sites-of-ruby-and-emerald", "source": "figs/I2/i2-05-sites-of-ruby-and-emerald.py", "function": "sites_of_ruby_and_emerald", "labels": ["fig:hue-sites"], "sha256": "a4474b6e41d4f3ccc4f8f3c05b257f7d730be6f927feb6a5a43cb5e8e2714afe", "kind": "molecule-3d", "alt": "Two models from crystal structures, seen from the side and a little from above. Left, ruby: chromium with six oxygen atoms, three nearer above and three further away below, and the nearest aluminium straight below them. Right, emerald: chromium with six oxygen atoms at one distance, and three beryllium atoms in the plane round it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

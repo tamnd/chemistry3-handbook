@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-05-centre-forbids from figs/I2/i2-05-centre-forbids.py, function centre_forbids; fig:hue-centre -->
-<metadata id="m3-figure">{"name": "i2-05-centre-forbids", "source": "figs/I2/i2-05-centre-forbids.py", "function": "centre_forbids", "labels": ["fig:hue-centre"], "sha256": "af1925901e95d673a2e4ded2088d392c8217f43de7f1262f62e92008dd91eb6a", "kind": "orbital", "alt": "Three boxes. First: a clover leaf, a d cloud; the lobes across from each other have the same sign, plus and plus, minus and minus. Second: a p cloud; its two lobes have different signs. Third: from d to d the light does nearly nothing, with a cross; from d to p or from p to d it does, with a hook."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-centre-forbids", "source": "figs/I2/i2-05-centre-forbids.py", "function": "centre_forbids", "labels": ["fig:hue-centre"], "sha256": "944448a2da04f76fb13ceb52b503516ceff9e7dd2b18ad6dc05c964e06769e87", "kind": "orbital", "alt": "Three boxes. First: a clover leaf, a d cloud; the lobes across from each other have the same sign, plus and plus, minus and minus. Second: a p cloud; its two lobes have different signs. Third: from d to d the light does nearly nothing, with a cross; from d to p or from p to d it does, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-08-e-g-is-pushed-up from figs/I2/i2-08-e-g-is-pushed-up.py, function e_g_is_pushed_up; fig:mlo-eg-pushed -->
-<metadata id="m3-figure">{"name": "i2-08-e-g-is-pushed-up", "source": "figs/I2/i2-08-e-g-is-pushed-up.py", "function": "e_g_is_pushed_up", "labels": ["fig:mlo-eg-pushed"], "sha256": "8e2e574a5ccbf8d1274d608b4c7ce754e3679c2787c88cf4a07b06fdccea6696", "kind": "orbital", "alt": "Two drawings of the clover leaf on the axes with four ligand clouds, from above. Left, the lower one: each ligand cloud has the sign of the lobe that it meets, the ligand clouds are large and the lobes of the metal small, two electrons of a ligand pair. Right, the upper one: each ligand cloud has the opposite sign, there is a node in front of each ligand, the lobes of the metal are large. This is the upper shelf."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-e-g-is-pushed-up", "source": "figs/I2/i2-08-e-g-is-pushed-up.py", "function": "e_g_is_pushed_up", "labels": ["fig:mlo-eg-pushed"], "sha256": "4b44b7abc6da4df139065fbffc7ca9d174107149f9e59461026d51d362497889", "kind": "orbital", "alt": "Two drawings of the clover leaf on the axes with four ligand clouds, from above. Left, the lower one: each ligand cloud has the sign of the lobe that it meets, the ligand clouds are large and the lobes of the metal small, two electrons of a ligand pair. Right, the upper one: each ligand cloud has the opposite sign, there is a node in front of each ligand, the lobes of the metal are large. This is the upper shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
