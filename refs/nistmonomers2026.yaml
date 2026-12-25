@@ -1,0 +1,11 @@
+key: nistmonomers2026
+type: web
+title: "Styrene, methyl methacrylate, alpha-methylstyrene and isoprene, NIST Chemistry WebBook, Standard Reference Database 69"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C100425&Units=SI&Mask=2
+accessed: 2026-12-25
+open: true
+note: "The entropies of four liquids at 298.15 K, one page for each substance."
+uses:
+  M1/08: "The entropy of four liquid monomers, and the heat capacity of liquid styrene."

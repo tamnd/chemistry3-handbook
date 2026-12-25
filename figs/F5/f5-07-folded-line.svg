@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.54pt" height="138.49pt" viewBox="0 0 358.54 138.49">
 <!-- figure f5-07-folded-line from figs/F5/f5-07-length.py, function folded; fig:fou-folded -->
-<metadata id="m3-figure">{"name": "f5-07-folded-line", "source": "figs/F5/f5-07-length.py", "function": "folded", "labels": ["fig:fou-folded"], "sha256": "1edf9ac1fc10241482d09e28613af37fb79e6ccf965458fff712945bb43d713f", "kind": "graph", "alt": "An axis of waves per centimetre from 0 to 3000. At 1975 stands a dashed line, the fold. Beyond it, dashed and pale, a line at 2350. An arrow over the fold leads to an orange line at 1601, as far inside the fold as the other is outside."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-folded-line", "source": "figs/F5/f5-07-length.py", "function": "folded", "labels": ["fig:fou-folded"], "sha256": "c1e6a1956006e57fdede67258f11a270fcfb9f09d4b3ed5fd6cc8cc8635c0154", "kind": "graph", "alt": "An axis of waves per centimetre from 0 to 3000. At 1975 stands a dashed line, the fold. Beyond it, dashed and pale, a line at 2350. An arrow over the fold leads to an orange line at 1601, as far inside the fold as the other is outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

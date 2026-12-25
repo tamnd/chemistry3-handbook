@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure p3-06-slopes-as-instruments from figs/P3/p3-06-slopes-as-instruments.py, function rows; fig:gib-slopes-as-instruments -->
-<metadata id="m3-figure">{"name": "p3-06-slopes-as-instruments", "source": "figs/P3/p3-06-slopes-as-instruments.py", "function": "rows", "labels": ["fig:gib-slopes-as-instruments"], "sha256": "34fa89ae466a646a79237e3f67d1fb6969b0170476e5192eeee266b6a9908baf", "kind": "drawing", "alt": "A table with four rows and small sketches of a line with a tangent. G, turn T, hold p: minus the entropy. G, turn p, hold T: the volume. A, turn T, hold V: minus the entropy. A, turn V, hold T: minus the pressure."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-slopes-as-instruments", "source": "figs/P3/p3-06-slopes-as-instruments.py", "function": "rows", "labels": ["fig:gib-slopes-as-instruments"], "sha256": "bec5bc7ce230c36e60938d61586899594b5116ed8d985662b439af558b129f7f", "kind": "drawing", "alt": "A table with four rows and small sketches of a line with a tangent. G, turn T, hold p: minus the entropy. G, turn p, hold T: the volume. A, turn T, hold V: minus the entropy. A, turn V, hold T: minus the pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

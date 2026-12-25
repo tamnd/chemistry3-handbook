@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure a2-05-forest-compared from figs/A2/a2-05-forest-compared.py, function forest; fig:ifr-forest-compared -->
-<metadata id="m3-figure">{"name": "a2-05-forest-compared", "source": "figs/A2/a2-05-forest-compared.py", "function": "forest", "labels": ["fig:ifr-forest-compared"], "sha256": "907f1dacd3b1520ff98f5991aea2f4a7848edb96343ad7e76565cfb26e4ffbc4", "kind": "spectrum", "alt": "Three measured curves from 1500 to 600. The first two have their deep valleys at the same places, 1293, 1014 and 752, and differ near 1100. The third one has another pattern."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-forest-compared", "source": "figs/A2/a2-05-forest-compared.py", "function": "forest", "labels": ["fig:ifr-forest-compared"], "sha256": "6d6406decc3d3d12045a61e826da2aaf951bd98983ade39e941239d1075af8e9", "kind": "spectrum", "alt": "Three measured curves from 1500 to 600. The first two have their deep valleys at the same places, 1293, 1014 and 752, and differ near 1100. The third one has another pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

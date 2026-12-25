@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-11-two-heats-of-ethyne from figs/O1/o1-11-two-heats-of-ethyne.py, function heats; fig:cjg-two-heats -->
-<metadata id="m3-figure">{"name": "o1-11-two-heats-of-ethyne", "source": "figs/O1/o1-11-two-heats-of-ethyne.py", "function": "heats", "labels": ["fig:cjg-two-heats"], "sha256": "d01f2caeb66f6e2150b49f0a4afe8484f666b7f68933f9ea8460b3f38a481f55", "kind": "energy-profile", "sidecar": "5e0e8fb82cc7af59514d95878e653bb1fedbe4050452fb0817c72aa04ece5443", "alt": "Levels of energy. Ethyne with two molecules of hydrogen at the top, ethene with one 175.0 kilojoules per mole lower, ethane another 136.4 lower. Beside it but-1-ene falls by 125.0 to butane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-two-heats-of-ethyne", "source": "figs/O1/o1-11-two-heats-of-ethyne.py", "function": "heats", "labels": ["fig:cjg-two-heats"], "sha256": "6a812a7a3d71b9fb36f719b034d4b36dbeebcf48a42cea351d06bf6673eac384", "kind": "energy-profile", "sidecar": "5e0e8fb82cc7af59514d95878e653bb1fedbe4050452fb0817c72aa04ece5443", "alt": "Levels of energy. Ethyne with two molecules of hydrogen at the top, ethene with one 175.0 kilojoules per mole lower, ethane another 136.4 lower. Beside it but-1-ene falls by 125.0 to butane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

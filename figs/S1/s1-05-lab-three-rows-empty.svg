@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-05-lab-three-rows-empty from figs/S1/s1-05-lab-three-rows-empty.py, function lab_three_rows_empty; fig:clr-your-table -->
-<metadata id="m3-figure">{"name": "s1-05-lab-three-rows-empty", "source": "figs/S1/s1-05-lab-three-rows-empty.py", "function": "lab_three_rows_empty", "labels": ["fig:clr-your-table"], "sha256": "32b878a1a56e415f85362519b7a94558c7d83dc93b3141ccfeecdaa00e0c935d", "kind": "drawing", "alt": "An empty list. Its six rows are baking paper, kitchen paper, writing paper, cotton, card and plastic. Its three columns are clear, cloudy and dark, each with a small picture of a cat: bright, pale, and none."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-lab-three-rows-empty", "source": "figs/S1/s1-05-lab-three-rows-empty.py", "function": "lab_three_rows_empty", "labels": ["fig:clr-your-table"], "sha256": "5396feccfb7037e2a60ea77b9bb20cf2cf0ccccc4b13bf5a8bd56468decd2bbd", "kind": "drawing", "alt": "An empty list. Its six rows are baking paper, kitchen paper, writing paper, cotton, card and plastic. Its three columns are clear, cloudy and dark, each with a small picture of a cat: bright, pale, and none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
