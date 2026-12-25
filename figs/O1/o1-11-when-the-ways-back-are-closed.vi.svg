@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-11-when-the-ways-back-are-closed from figs/O1/o1-11-when-the-ways-back-are-closed.py, function closed; fig:cjg-closed -->
-<metadata id="m3-figure">{"name": "o1-11-when-the-ways-back-are-closed", "source": "figs/O1/o1-11-when-the-ways-back-are-closed.py", "function": "closed", "labels": ["fig:cjg-closed"], "sha256": "ef6e9bb5680a386e7051c862ec674849578062d750777441c49f1e0995bbe618", "kind": "energy-profile", "sidecar": "18fb898bbecb0cb8f59c479de7244642fbdf4b9a753183b0754c2a4587a00283", "alt": "Two pictures with the same middle valley and the same two hills. Left, the valleys of the products are not much below the middle, and arrows lead back over the hills. Right, the valleys are very deep, and no arrow leads back."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-when-the-ways-back-are-closed", "source": "figs/O1/o1-11-when-the-ways-back-are-closed.py", "function": "closed", "labels": ["fig:cjg-closed"], "sha256": "62857b87771aaf01b3c4042c629dd75c290b8fd9828932ad08870fa885c964f8", "kind": "energy-profile", "sidecar": "18fb898bbecb0cb8f59c479de7244642fbdf4b9a753183b0754c2a4587a00283", "alt": "Two pictures with the same middle valley and the same two hills. Left, the valleys of the products are not much below the middle, and arrows lead back over the hills. Right, the valleys are very deep, and no arrow leads back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.01pt" height="194.47pt" viewBox="0 0 372.01 194.47">
 <!-- figure o1-14-what-comes-next from figs/O1/o1-14-what-comes-next.py, function doors; fig:map-doors -->
-<metadata id="m3-figure">{"name": "o1-14-what-comes-next", "source": "figs/O1/o1-14-what-comes-next.py", "function": "doors", "labels": ["fig:map-doors"], "sha256": "1aa7e015e2fe86a96c4dac6f2c9963278da4fde7727a4de5b47a3573ae1b7940", "kind": "drawing", "sidecar": "3c1b99a54be22f7a27b935112206175d80f5c0144ec06cf802f00dca69eb9bb7", "alt": "Four open doors with the names of volumes and a question under each. O2, C=O and benzene: what if the poor place is the carbon atom of C=O? O3, tests of mechanisms: which story is dead, and by which number? A2, spectra: how do you see what is in the flask? B1, the molecules of life: how does an enzyme choose one hand?"}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-what-comes-next", "source": "figs/O1/o1-14-what-comes-next.py", "function": "doors", "labels": ["fig:map-doors"], "sha256": "066fd2ae39169f5b4bac5a4073b2719545f9d27ffeced1444bb84fa745218d41", "kind": "drawing", "sidecar": "3c1b99a54be22f7a27b935112206175d80f5c0144ec06cf802f00dca69eb9bb7", "alt": "Four open doors with the names of volumes and a question under each. O2, C=O and benzene: what if the poor place is the carbon atom of C=O? O3, tests of mechanisms: which story is dead, and by which number? A2, spectra: how do you see what is in the flask? B1, the molecules of life: how does an enzyme choose one hand?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

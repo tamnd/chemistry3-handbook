@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure o1-14-map-full from figs/O1/o1-14-map-full.py, function map_full; fig:map-full -->
-<metadata id="m3-figure">{"name": "o1-14-map-full", "source": "figs/O1/o1-14-map-full.py", "function": "map_full", "labels": ["fig:map-full"], "sha256": "a296a823a66cb5a114b9adb1f4ad53c7054b6555ba146e2033e0cb516480cb46", "kind": "drawing", "alt": "The map with 21 arrows and 26 numbers. Alkane to haloalkane 1. Alkene to haloalkane 2, 3 and 4, to alcohol 5, 6 and 7, to epoxide 8, to alkane 9, to C=O 10. Haloalkane to alkene 11, to alcohol 12, to ether 13, to N, S or CN 14, to another haloalkane 15. Alkyne to alkene 16 and 17, to alkane 18, to C=O 19, to a longer alkyne 20. Diene to haloalkane 21. Alcohol to haloalkane 22, to alkene 23, to C=O 24, to ether 25. Epoxide to alcohol 26."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-map-full", "source": "figs/O1/o1-14-map-full.py", "function": "map_full", "labels": ["fig:map-full"], "sha256": "b712bae3ca7104640102b2444cf6c7b73af5d297a2e198b427ac2b3860b5a718", "kind": "drawing", "alt": "The map with 21 arrows and 26 numbers. Alkane to haloalkane 1. Alkene to haloalkane 2, 3 and 4, to alcohol 5, 6 and 7, to epoxide 8, to alkane 9, to C=O 10. Haloalkane to alkene 11, to alcohol 12, to ether 13, to N, S or CN 14, to another haloalkane 15. Alkyne to alkene 16 and 17, to alkane 18, to C=O 19, to a longer alkyne 20. Diene to haloalkane 21. Alcohol to haloalkane 22, to alkene 23, to C=O 24, to ether 25. Epoxide to alcohol 26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

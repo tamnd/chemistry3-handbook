@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-14-three-views-of-a-guess from figs/O1/o1-14-three-views-of-a-guess.py, function three_views; fig:map-guess -->
-<metadata id="m3-figure">{"name": "o1-14-three-views-of-a-guess", "source": "figs/O1/o1-14-three-views-of-a-guess.py", "function": "three_views", "labels": ["fig:map-guess"], "sha256": "8fa886972dd538fa82122c8cbbb758e19b726ec66d04444faa4d8f96e7d1642c", "kind": "three-views", "alt": "Three views of a guess. What you see: two closed bottles with clear liquids, which tell you nothing. What the particles do: above, a chain of an oxygen atom, four carbon atoms and a bromine atom, and a hydroxide ion; below, a ring of an oxygen atom and four carbon atoms, a bromide ion and a molecule of water. What the symbols say: a page with five lines, one for each gate, and no name."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-three-views-of-a-guess", "source": "figs/O1/o1-14-three-views-of-a-guess.py", "function": "three_views", "labels": ["fig:map-guess"], "sha256": "5fb54ca43d386969ccdc0e2aa47301503a5d79133e21936c0ceaf5598b00c5ac", "kind": "three-views", "alt": "Three views of a guess. What you see: two closed bottles with clear liquids, which tell you nothing. What the particles do: above, a chain of an oxygen atom, four carbon atoms and a bromine atom, and a hydroxide ion; below, a ring of an oxygen atom and four carbon atoms, a bromide ion and a molecule of water. What the symbols say: a page with five lines, one for each gate, and no name."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

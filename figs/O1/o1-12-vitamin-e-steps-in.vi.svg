@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure o1-12-vitamin-e-steps-in from figs/O1/o1-12-vitamin-e-steps-in.py, function vitamin_e; fig:rad-vitamin-e -->
-<metadata id="m3-figure">{"name": "o1-12-vitamin-e-steps-in", "source": "figs/O1/o1-12-vitamin-e-steps-in.py", "function": "vitamin_e", "labels": ["fig:rad-vitamin-e"], "sha256": "983dbc69f712bb72356c1b143fc0068de1bd9dde6e1bf0153766d562fdd10567", "kind": "mechanism", "sidecar": "a188559cb4bfdf65575a2725505aa037f3053141f27f2024f7a627f740d5e1c7", "alt": "Above, a peroxyl radical and the ring part of vitamin E, whose O-H group points to it, with three hooks. Below, the peroxide has the hydrogen, and the single electron is on the oxygen atom at the ring. This radical waits for a second one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-vitamin-e-steps-in", "source": "figs/O1/o1-12-vitamin-e-steps-in.py", "function": "vitamin_e", "labels": ["fig:rad-vitamin-e"], "sha256": "86f2226591acadc3898a2b5836749079698fe197b450c8924883deead0c6ee9c", "kind": "mechanism", "sidecar": "a188559cb4bfdf65575a2725505aa037f3053141f27f2024f7a627f740d5e1c7", "alt": "Above, a peroxyl radical and the ring part of vitamin E, whose O-H group points to it, with three hooks. Below, the peroxide has the hydrogen, and the single electron is on the oxygen atom at the ring. This radical waits for a second one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

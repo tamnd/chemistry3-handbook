@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-12-turn-the-wheel from figs/O1/o1-12-turn-the-wheel.py, function turn_the_wheel; fig:rad-turns -->
-<metadata id="m3-figure">{"name": "o1-12-turn-the-wheel", "source": "figs/O1/o1-12-turn-the-wheel.py", "function": "turn_the_wheel", "labels": ["fig:rad-turns"], "sha256": "d4149b18da990899bd8d8fedd8262f79c33e65dd41f9b1650eaf63f01ef37385", "kind": "drawing", "sidecar": "7e79db306b0f6ee8076917445fdca17769b77024a7576b20839000ed675efe4a", "alt": "Four boxes, after 0, 1, 2 and 3 turns. The first holds three molecules of methane, three of chlorine and one chlorine atom. With each turn one methane and one chlorine go and one hydrogen chloride and one chloromethane come. In every box there is one chlorine atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-turn-the-wheel", "source": "figs/O1/o1-12-turn-the-wheel.py", "function": "turn_the_wheel", "labels": ["fig:rad-turns"], "sha256": "961cdb7b5d90bb3151a77a66ea3deba5f6f00aae970e0ec39cd267721dfc12ef", "kind": "drawing", "sidecar": "7e79db306b0f6ee8076917445fdca17769b77024a7576b20839000ed675efe4a", "alt": "Four boxes, after 0, 1, 2 and 3 turns. The first holds three molecules of methane, three of chlorine and one chlorine atom. With each turn one methane and one chlorine go and one hydrogen chloride and one chloromethane come. In every box there is one chlorine atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

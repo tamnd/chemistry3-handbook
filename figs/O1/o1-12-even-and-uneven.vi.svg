@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-12-even-and-uneven from figs/O1/o1-12-even-and-uneven.py, function even_and_uneven; fig:rad-even-uneven -->
-<metadata id="m3-figure">{"name": "o1-12-even-and-uneven", "source": "figs/O1/o1-12-even-and-uneven.py", "function": "even_and_uneven", "labels": ["fig:rad-even-uneven"], "sha256": "1b01ddfc5640add1549922e585411c0446138310c383d351be60b80e9acf22d2", "kind": "mechanism", "sidecar": "3123ead6280bcc37147e375a2299102332fa2a00925ec14d149f93021e32cc91", "alt": "Two rows with hydrogen chloride. Above, two hooks leave the bond, one to H and one to Cl: a hydrogen atom and a chlorine atom, with one single electron each. Below, one full arrow goes from the bond to Cl: a hydrogen ion with a plus and a chloride ion with a minus and four pairs."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-even-and-uneven", "source": "figs/O1/o1-12-even-and-uneven.py", "function": "even_and_uneven", "labels": ["fig:rad-even-uneven"], "sha256": "bd66a2712f41add7f5a2d320ee1a129c7698f00ad5addb0707f8c04b74afdbb0", "kind": "mechanism", "sidecar": "3123ead6280bcc37147e375a2299102332fa2a00925ec14d149f93021e32cc91", "alt": "Two rows with hydrogen chloride. Above, two hooks leave the bond, one to H and one to Cl: a hydrogen atom and a chlorine atom, with one single electron each. Below, one full arrow goes from the bond to Cl: a hydrogen ion with a plus and a chloride ion with a minus and four pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

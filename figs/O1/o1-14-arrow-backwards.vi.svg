@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-14-arrow-backwards from figs/O1/o1-14-arrow-backwards.py, function arrow_backwards; fig:map-arrow-back -->
-<metadata id="m3-figure">{"name": "o1-14-arrow-backwards", "source": "figs/O1/o1-14-arrow-backwards.py", "function": "arrow_backwards", "labels": ["fig:map-arrow-back"], "sha256": "9cbf5b67e7d812c9129a081736d3e5a49ec9833d71ca9a88c00f10c141c19cb2", "kind": "drawing", "sidecar": "6575c67114e3b46ee1ee00acecd26eae966e9bd49569fc7947cc1b5ba05823c1", "alt": "Four rows. A simple arrow from A to B: A becomes B. Two half arrows: A becomes B, and B becomes A. An arrow with two heads: two drawings of one particle. An open double arrow from B to A: B could be made from A."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-arrow-backwards", "source": "figs/O1/o1-14-arrow-backwards.py", "function": "arrow_backwards", "labels": ["fig:map-arrow-back"], "sha256": "ed1cd61c06ea91754e33d659c1d7c7f94535c379d2bcd547549437d0f02f932f", "kind": "drawing", "sidecar": "6575c67114e3b46ee1ee00acecd26eae966e9bd49569fc7947cc1b5ba05823c1", "alt": "Four rows. A simple arrow from A to B: A becomes B. Two half arrows: A becomes B, and B becomes A. An arrow with two heads: two drawings of one particle. An open double arrow from B to A: B could be made from A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

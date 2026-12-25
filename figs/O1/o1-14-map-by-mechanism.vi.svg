@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.02pt" height="252.07pt" viewBox="0 0 356.02 252.07">
 <!-- figure o1-14-map-by-mechanism from figs/O1/o1-14-map-by-mechanism.py, function map_by_mechanism; fig:map-by-mechanism -->
-<metadata id="m3-figure">{"name": "o1-14-map-by-mechanism", "source": "figs/O1/o1-14-map-by-mechanism.py", "function": "map_by_mechanism", "labels": ["fig:map-by-mechanism"], "sha256": "9cbd848c861212f1865b858dc3c186f82ec269d7f8f6bc014d199c653763fa2d", "kind": "drawing", "sidecar": "db44ec5bc439485d9b918009b95c044319519a771b89f7a74a7ef94ac014da1b", "alt": "The same map, coloured by six kinds of steps, with a key. A pair comes and a group goes: 8, 12, 13, 14, 15, 20, 22, 25, 26. A hydrogen and a group go: 11, 23, 24. A cloud takes a proton or bromine: 2, 4, 5, 19, 21. One electron at a time: 1, 3, 17. One partner makes both bonds: 6, 7, 10. On a metal: 9, 16, 18."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-map-by-mechanism", "source": "figs/O1/o1-14-map-by-mechanism.py", "function": "map_by_mechanism", "labels": ["fig:map-by-mechanism"], "sha256": "724ea19ffdb6efa682a2871103e0cc7f498612b1c1ab0bcecc8b3c4f43106190", "kind": "drawing", "sidecar": "db44ec5bc439485d9b918009b95c044319519a771b89f7a74a7ef94ac014da1b", "alt": "The same map, coloured by six kinds of steps, with a key. A pair comes and a group goes: 8, 12, 13, 14, 15, 20, 22, 25, 26. A hydrogen and a group go: 11, 23, 24. A cloud takes a proton or bromine: 2, 4, 5, 19, 21. One electron at a time: 1, 3, 17. One partner makes both bonds: 6, 7, 10. On a metal: 9, 16, 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
