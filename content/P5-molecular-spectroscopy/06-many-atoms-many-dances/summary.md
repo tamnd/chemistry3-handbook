@@ -57,6 +57,6 @@ Three numbers are worth knowing by heart. Water has its lines near 1595, 3657 an
 1. Water has two equal O-H bonds and two lines for them. Say why in one sentence without a formula.
 2. What do the springs of a molecule not notice when H becomes D?
 3. A model fits all lines that it was made from. What do you ask next?
-4. When do two dances mix strongly, and when do they leave each other alone?
+4. When do two dances mix strongly, and when does each keep its form?
 5. A line has fallen by the factor 1.5 after an exchange of H for D. What do you say about its name?
 6. Why is the right half of a spectrum good for a comparison and bad for names?

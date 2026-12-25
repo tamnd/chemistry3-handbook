@@ -40,7 +40,9 @@ Now ask for a dance. In a dance each atom swings with the same $\omega$. So the 
 The dances $\mathbf u$ of a molecule and their frequencies $\omega$ are the solutions of
 $$ \mathbf F\,\mathbf u = \omega^2\,\mathbf M\,\mathbf u, \qquad \text{so}\qquad \det(\mathbf F - \omega^2\mathbf M) = 0. $$ {#eq:nmd-secular}
 $\mathbf F$ is the table of the springs and $\mathbf M$ the table of the masses.
+
 *Limits:* the displacements are small, so each spring pulls in proportion to its stretching.
+
 *Evidence:* three springs from three lines foretell six other lines within 1.4 percent (@lab:nmd-foretell-light-water).
 :::
 
@@ -98,7 +100,7 @@ Two equal balls on equal springs. To the right the middle spring gets stronger. 
 This is the reason for the two lines of water. Two bonds that are equal and strangers to each other would have *one* line. The distance between the two lines tells you how much they feel each other.
 
 ::: figure fig:nmd-check-co2 {fig=p5-06-check-which-dance-is-lower width=1}
-For the check: two dances of one molecule. The arrows are drawn about ten times too long.
+For the check: two dances of one molecule. The arrows are drawn thirty times too long.
 :::
 
 ::: check chk:nmd-springs (Check yourself)

@@ -34,7 +34,7 @@ A straight molecule has three *equal* atoms, and its two bonds are equal springs
 ::: exercise exr:nmd-c-h-and-c-d {level=1 kind=computation}
 Methane has the lines 2917, 1534, 3019 and 1306 cm⁻¹. In $\ce{CD4}$ they are at 2109, 1092, 2259 and 996 [@nistvibtables2026].
 
-- *(a)* By what factor should the line of a C-H bond fall when H becomes D? Take the two atoms alone.
+- *(a)* By what factor should the line of a C-H bond fall when H becomes D? Think only of the two atoms of the bond.
 - *(b)* Compute the four measured factors.
 - *(c)* In two of the four dances the carbon atom cannot move, because all four H atoms pull at it evenly. Which factor do you expect for them, and which lines are they?
 - *(d)* Even these two do not reach the expected factor. Give the reason.
@@ -77,7 +77,7 @@ The pair of carbon dioxide stands at 1285.40 and 1388.15 cm⁻¹. Somebody has f
 - *(a)* How far apart are the two states without the coupling?
 - *(b)* Where do they stand?
 - *(c)* The upper line has the share $\tfrac12(1 + \Delta/d)$ of the upper state. Compute both shares.
-- *(d)* A colleague asks which of the two lines is "really" the stretching. What do you answer?
+- *(d)* A colleague asks which of the two lines is "the true" stretching. What do you answer?
 :::
 
 ::: exercise exr:nmd-three-waters {level=2 kind=context}

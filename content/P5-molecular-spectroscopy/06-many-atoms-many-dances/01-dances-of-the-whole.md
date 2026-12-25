@@ -10,10 +10,10 @@ Atoms in a molecule hold hands all the time. Think of a molecule that has got a 
 
 What makes a dance special? It keeps its form. Water in the dance at 1595 cm⁻¹ opens and closes its angle, and the bonds have almost nothing to do. If nothing disturbs the molecule, it will still do only this after a million swings. A single bond that you have pulled out does not keep its form. Soon the other bond moves, too.
 
-You can see the sum in @fig:nmd-by-hand. One H atom of water is pulled away from its place, and then it is left to itself. The curve of this atom looks wild. But it is the sum of three regular curves, one for each dance.
+You can see the sum in @fig:nmd-by-hand. One H atom of water is pulled away from its place, and then it is left to itself. The swing of this bond grows weak, nearly stops and comes back, although nothing touches the molecule. That looks strange. But the curve is the sum of three regular curves, one for each dance, and the two large ones have nearly the same beat. The bend has nearly no part in it, because the atom was pulled along its bond.
 
 ::: figure fig:nmd-by-hand {fig=p5-06-normal-modes-by-hand width=1 interactive=normal-modes-by-hand}
-One H atom of water was pulled out along its bond. Top: how far this bond is stretched in the first 60 fs. The three lower curves are the parts of the three dances. All is computed from the springs of @sec:nmd-three-springs. In the moving picture you choose how the atom is pulled.
+One H atom of water was pulled out along its bond. Top: how far this bond is stretched in the first 340 fs. The three lower curves are the parts of the three dances. All is computed from the springs of @sec:nmd-three-springs. In the moving picture you choose how the atom is pulled.
 :::
 
 This is why the light knows the dances and not the bonds. A wave with one frequency pushes in one beat. A motion that has *one* beat can answer it. A bond has two beats mixed together, so it is no partner for this wave.
@@ -21,7 +21,7 @@ This is why the light knows the dances and not the bonds. A wave with one freque
 @fig:nmd-dances has the dances of two molecules. The arrows show where each atom goes. In the next half of the swing all arrows turn round. Look at the oxygen in water: it moves, too, but little, because it is heavy.
 
 ::: figure fig:nmd-dances {fig=p5-06-dances-of-water-and-co2 width=1 interactive=dances-of-water-and-co2}
-The three dances of water and the four of carbon dioxide, computed from the masses and the springs of @sec:nmd-tables and @sec:nmd-three-springs. The arrows are drawn about ten times too long. The places in cm⁻¹ are measured [@nistwatervib2026] [@nistco2vib2026]. In the moving picture you turn the molecule.
+The three dances of water and the four of carbon dioxide, computed from the masses and the springs of @sec:nmd-tables and @sec:nmd-three-springs. The arrows are too long: ten times for water, thirty times for the stretching of carbon dioxide and fifteen times for its bend. The places in cm⁻¹ are measured [@nistwatervib2026] [@nistco2vib2026]. In the moving picture you turn the molecule.
 :::
 
 The names in the tables come from these pictures. In $\nu_1$ of water both bonds get longer together, "in step". In $\nu_2$ the angle opens and closes. In $\nu_3$ one bond gets longer while the other gets shorter, "against each other". The numbers 1, 2 and 3 are only names, and a table does not sort them by energy.
@@ -42,6 +42,7 @@ Three atoms have nine arrows. Three of them carry the whole molecule away, three
 A molecule with $N$ atoms has
 $$ 3N - 6 \ \text{dances, or}\ 3N - 5\ \text{when all atoms lie on one line.} $$ {#eq:nmd-count}
 Each dance is counted once. When two dances have the same frequency because of the shape, the table prints one number for them, but they are two.
+
 *Evidence:* the derivation in F7, and the measured spectra of thousands of small gases.
 :::
 

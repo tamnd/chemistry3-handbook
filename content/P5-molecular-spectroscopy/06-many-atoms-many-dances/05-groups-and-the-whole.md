@@ -11,7 +11,7 @@ Remember half heavy water. There each bond had a line of its own, because the tw
 Let us see this in numbers. Take a chain of five atoms, H-C-C-O-H, as in ethanol without its other H atoms, and give each bond its spring. The chain is a model. It moves only along its line, and its springs are round numbers.
 
 ::: figure fig:nmd-mixed {fig=p5-06-from-alone-to-mixed width=1}
-Four dances of the chain H-C-C-O-H, and how much of the stretching each bond has in each dance. Computed for a straight chain with springs of 480, 450, 500 and 760 N/m. A model, no measurement.
+Four dances of the chain H-C-C-O-H, and how much of the stretching each bond has in each dance. Computed for a straight chain with invented springs of 480, 450, 500 and 760 N/m. A model, no measurement.
 :::
 
 @fig:nmd-mixed has two kinds of dances. The two fast ones are pure. One is 99.7 percent O-H, and the other is 99 percent C-H. The two slow ones are not. In both of them the C-C bond and the C-O bond have one half each. It makes no sense to ask which of the two is "the C-O line".
@@ -61,7 +61,7 @@ Here is a ladder of trust. A name is
 
 ## More atoms, more lines {#sec:nmd-more-atoms}
 
-With each atom come three more dances. @fig:nmd-more-lines has four small gases. Methane has 9 dances, but only four different places, because its shape is so even that some dances share a place. Ethane has 18 dances at twelve places. Ethene has 12 and propane has 27, and in these two no two dances share a place.
+With each atom come three more dances. @fig:nmd-more-lines has four small gases. Methane has 9 dances, but only four different places, because its shape is so even that some dances share a place. Ethane has 18 dances at twelve places. Ethene has 12 and propane has 27. In these two no dances share a place because of the shape, but in propane two pairs stand so close that the table prints the same number.
 
 ::: figure fig:nmd-more-lines {fig=p5-06-more-atoms-more-lines width=1}
 The places of all dances of four gases [@nistvibtables2026]. Not all of them can be seen in infrared light. All four have a group at the C-H place near 3000 and a gap from 1650 to 2850 cm⁻¹.

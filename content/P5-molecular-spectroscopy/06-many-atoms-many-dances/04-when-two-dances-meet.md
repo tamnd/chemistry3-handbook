@@ -12,7 +12,9 @@ In F1 you had two states, each with its own level, and a coupling between them (
 Two levels stand at the distance $\Delta$, and the coupling between them is $w$. Then the levels that you find stand at the distance
 $$ d = \sqrt{\Delta^2 + 4w^2}, $$ {#eq:nmd-push}
 and their middle has not moved.
+
 *Limits:* there are only these two. A third level near them pushes, too.
+
 *Evidence:* the two lines of water become the two lines of half heavy water when $\Delta$ is made large (@sec:nmd-hod).
 :::
 
@@ -67,10 +69,10 @@ The valley of the umbrella with its hill in the middle, drawn by hand and not to
 In the lowest state the pair is only 0.79 cm⁻¹ wide. One step higher it is 36 cm⁻¹ wide, since there the hill is thinner. Light takes the molecule from the lower half of one pair to the upper half of the other, or from the upper half to the lower one. So there are two lines:
 $$ 968.3 - 0 = 968.3, \qquad 932.5 - 0.8 = 931.7\ \text{cm}^{-1}. $$
 
-A dance that should give one line gives two. You see both without any calculation, like two needles in a forest of finer lines (@fig:nmd-needles).
+A dance that should give one line gives two. You see both without any calculation. They are the two broad, deep places in a forest of thin lines (@fig:nmd-needles). With less gas in the way of the light they would be two sharp needles, and we call them so.
 
 ::: figure fig:nmd-needles {fig=p5-06-ammonia-has-two-needles width=1}
-The band of the umbrella in the gas ammonia. Read by us from the printed curve of a report of 1960 [@plyler1960], so the places are good to about 2 cm⁻¹. The two needles stand near 931 and 965 cm⁻¹.
+The band of the umbrella in the gas ammonia. Read by us from the printed curve of a report of 1960 [@plyler1960], so the places are good to about 2 cm⁻¹. The two needles stand near 931 and 965 cm⁻¹. So much light was taken there that the curve is flat at its lowest place.
 :::
 
 The needles stand a little to the right of the two numbers that we have just computed, the upper one by 3 cm⁻¹. Each needle is a crowd of lines from molecules that turn at different speeds. The number 968.3 is for a molecule that does not turn. It is the edge of the crowd, and not its top.

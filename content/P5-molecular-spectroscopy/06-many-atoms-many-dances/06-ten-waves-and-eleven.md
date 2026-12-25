@@ -6,7 +6,7 @@ title: Ten Waves and Eleven
 
 ## The question
 
-Two dances go on at the same time, and each of them is quite regular. What does *one* bond do? You find out by adding two waves by hand. In water about 37 swings of the slower stretching fit into the time of 38 swings of the faster one. That is a long table. We take ten and eleven.
+Two dances go on at the same time, and each of them is regular. What does *one* bond do? You find out by adding two waves by hand. In water about 37 swings of the slower stretching fit into the time of 38 swings of the faster one. That is a long table. We take ten and eleven.
 
 The strip of paper has 42 squares. Write two predictions before you start. The first bond stands still near square ______. At this moment the second bond ______.
 
