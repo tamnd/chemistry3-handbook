@@ -601,3 +601,87 @@ symbols:
     concept: recovery
     volume: A3/12-sample-preparation
     local: false
+  - latex: 'y_0'
+    macro: ""
+    meaning: "reading in the dark"
+    concept: signal
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: 'q'
+    macro: ""
+    meaning: "yield of a detector, the share of the photons that it counts"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "photons in one second"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'i'
+    macro: ""
+    meaning: "electric current of a detector"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "number of bits of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'U'
+    macro: ""
+    meaning: "range of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: '\Delta U'
+    macro: ""
+    meaning: "step of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'V'
+    macro: ""
+    meaning: "value in a picture, from 0 to 255"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: "share of the largest amount of light that the file can show"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: "white share of the width of a field with stripes"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "share of the light that printed ink gives back"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "share of light that a field with stripes sends, against the white field"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: "length by which ink runs over an edge"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: "length after which the stripes repeat"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
