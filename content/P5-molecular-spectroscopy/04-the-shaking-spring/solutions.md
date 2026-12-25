@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:shk-three-bonds
-1. The softest bond has the lowest line: 1189 cm⁻¹ for 500 N/m, 1682 for 1000 and 2060 for 1500. The masses are the same in all three.
+1. The softest bond has the lowest line. Y stands at 1189 cm⁻¹ and is the single bond with 500 N/m. X at 1682 is the double bond with 1000, and Z at 2060 is the triple bond with 1500. The masses are the same in all three.
 2. The line goes with the root of the stiffness. The root of three is 1.73, and $1189 \cdot 1.73 = 2060$.
 3. Its reduced mass is 0.93 u in place of 6 u. The light atom counts for more here than three times the stiffness.
 :::
