@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b1-07-triad-in-place from figs/B1/b1-07-triad-in-place.py, function draw; fig:enz-triad -->
-<metadata id="m3-figure">{"name": "b1-07-triad-in-place", "source": "figs/B1/b1-07-triad-in-place.py", "function": "draw", "labels": ["fig:enz-triad"], "sha256": "25b420d9d1ecc9341a1e714e74f6a4c8b6434e3bae2a0bf130066607460ed3ee", "kind": "mechanism", "alt": "The pocket of chymotrypsin at pH 7.4. From left to right: the amide R-CO-NH-R' with the oxygen of its C=O under two N-H groups of the backbone, the OH of Ser 195, the five-membered ring of His 57 with a free pair towards this OH, and the negative acid group of Asp 102 on the other side of the ring. Dotted lines from the OH to the ring and from the ring to the acid group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-triad-in-place", "source": "figs/B1/b1-07-triad-in-place.py", "function": "draw", "labels": ["fig:enz-triad"], "sha256": "f8fa7c9279386bd241179b9ac0e7bdd7325ca684a0a1291bed6053ba2edd80cf", "kind": "mechanism", "alt": "The pocket of chymotrypsin at pH 7.4. From left to right: the amide R-CO-NH-R' with the oxygen of its C=O under two N-H groups of the backbone, the OH of Ser 195, the five-membered ring of His 57 with a free pair towards this OH, and the negative acid group of Asp 102 on the other side of the ring. Dotted lines from the OH to the ring and from the ring to the acid group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

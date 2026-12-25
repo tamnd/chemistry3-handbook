@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="203.15pt" viewBox="0 0 370.11 203.15">
 <!-- figure a2-05-opening-choir from figs/A2/a2-05-opening-choir.py, function choir; fig:ifr-opening -->
-<metadata id="m3-figure">{"name": "a2-05-opening-choir", "source": "figs/A2/a2-05-opening-choir.py", "function": "choir", "labels": ["fig:ifr-opening"], "sha256": "02afd58c76e026ea183d5c3974ffa2d12fc0497d693da03201c46d5b4882c2e7", "kind": "drawing", "alt": "Six singers on a line that goes from 4000 at the left to 600 at the right. Each is a bond with a face: O-H at 3713, C-H at 3021, a triple bond at 2121, C=O by itself in the middle at 1724, and C-O at 1113 close to C-C at 995."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-opening-choir", "source": "figs/A2/a2-05-opening-choir.py", "function": "choir", "labels": ["fig:ifr-opening"], "sha256": "ad24743cb2315ef1ce44f6c359886abc25d04ccaec55143fd9731f07331ccc3e", "kind": "drawing", "alt": "Six singers on a line that goes from 4000 at the left to 600 at the right. Each is a bond with a face: O-H at 3713, C-H at 3021, a triple bond at 2121, C=O by itself in the middle at 1724, and C-O at 1113 close to C-C at 995."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

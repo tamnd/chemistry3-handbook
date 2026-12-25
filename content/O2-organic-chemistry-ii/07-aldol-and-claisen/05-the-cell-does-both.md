@@ -60,7 +60,7 @@ A **decarboxylation** is a reaction in which a molecule loses $\ce{CO2}$ from a 
 
 You saw one in @sec:alp-co2-out, where a proton came to the empty place. Here a C=O comes. The word of the step is "E, L", with a star on the E: the enolate does not come from a base that took a proton. It comes from the loss of $\ce{CO2}$.
 
-After the joining the new C=O is still in the chain, and fat has none there. Three more steps take it out: a hydride comes as in Chapter 4, water leaves, and a second hydride comes. Look at the middle one. The OH sits at beta, next to an alpha hydrogen, beside a C=O. It is the loss of water from Section 7.2 once more.
+After the joining the new C=O is still in the chain, and fat has none there. Three more steps take it out: a hydride comes as in Chapter 4, water leaves, and a second hydride comes. Look at the middle one. The OH sits at beta, next to an alpha hydrogen, beside a C=O. It is the loss of water from the aldol once more (@sec:ald-why-oh-leaves).
 
 ## Sixteen, and hardly ever fifteen {#sec:ald-sixteen}
 

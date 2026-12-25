@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.54pt" height="158.47pt" viewBox="0 0 368.54 158.47">
 <!-- figure b1-07-triad-first-leaves from figs/B1/b1-07-triad-first-leaves.py, function draw; fig:enz-first-leaves -->
-<metadata id="m3-figure">{"name": "b1-07-triad-first-leaves", "source": "figs/B1/b1-07-triad-first-leaves.py", "function": "draw", "labels": ["fig:enz-first-leaves"], "sha256": "b850f8df9a651f56c7e3c7369038acff908961e9bdf4efc262e27c7b85f3e010", "kind": "mechanism", "alt": "Two drawings of the pocket. Left: the carbon with four single bonds, with four curved arrows: from a pair of the negative oxygen down to the C-O bond, from the C-N bond to the nitrogen, from the pair of the nitrogen to the H on histidine, and from this N-H bond to the ring nitrogen. Right: the carbon is double bonded to its oxygen again and stays on the oxygen of serine, histidine is without charge, and the piece H2N-R' leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-triad-first-leaves", "source": "figs/B1/b1-07-triad-first-leaves.py", "function": "draw", "labels": ["fig:enz-first-leaves"], "sha256": "243cf187c316c2bb7e64d3a58791e8ad10a9642e9e9c87fd660e30bf9e9a8632", "kind": "mechanism", "alt": "Two drawings of the pocket. Left: the carbon with four single bonds, with four curved arrows: from a pair of the negative oxygen down to the C-O bond, from the C-N bond to the nitrogen, from the pair of the nitrogen to the H on histidine, and from this N-H bond to the ring nitrogen. Right: the carbon is double bonded to its oxygen again and stays on the oxygen of serine, histidine is without charge, and the piece H2N-R' leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

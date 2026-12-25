@@ -9,3 +9,4 @@ open: true
 note: "Public domain. NO, NO2, ozone and fine particles of three stations are in data/E2/street-hours."
 uses:
   E2/05: "The air of Salt Lake City, Los Angeles and Riverside in each hour of 2024."
+  E2/13: "One year of fine particles in one street, and what a sample on every sixth day sees of it."
