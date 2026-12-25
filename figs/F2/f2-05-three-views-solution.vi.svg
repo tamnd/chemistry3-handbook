@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.32pt" viewBox="0 0 378.07 125.32">
 <!-- figure f2-05-three-views-solution from figs/F2/f2-05-three-views-solution.py, function views; fig:mak-three-views -->
-<metadata id="m3-figure">{"name": "f2-05-three-views-solution", "source": "figs/F2/f2-05-three-views-solution.py", "function": "views", "labels": ["fig:mak-three-views"], "sha256": "5d123bf9019920ba8fb530e039563145b395c8d5352393bd004bb7ed3b01f03b", "kind": "three-views", "sidecar": "16e3b10f37a733e30ee3e344f7290f3b13a6dbe53387f045f90e476ea94dbbf1", "alt": "Three views of salt water. What you see: a bottle with a clear liquid. What the particles do: sodium ions and chloride ions, three of each, move apart from each other between a few molecules of water. What the symbols say: c is n over V, 0.0375 moles over 0.250 litres, 0.150 moles per litre."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-three-views-solution", "source": "figs/F2/f2-05-three-views-solution.py", "function": "views", "labels": ["fig:mak-three-views"], "sha256": "5d123bf9019920ba8fb530e039563145b395c8d5352393bd004bb7ed3b01f03b", "kind": "three-views", "sidecar": "fb9181d1213141ce57bc72f81e97ef67f21a6341c877486f21d1cfbbdcdf201a", "alt": "Three views of salt water. What you see: a bottle with a clear liquid. What the particles do: sodium ions and chloride ions, three of each, move apart from each other between a few molecules of water. What the symbols say: c is n over V, 0.0375 moles over 0.250 litres, 0.150 moles per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
