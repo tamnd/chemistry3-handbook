@@ -6,7 +6,7 @@ chbFigure("heat-until-it-lets-go", (function () {
   function text(c, x, y, s, a) { return '<text class="' + c + '" x="' + x + '" y="' + y + '" text-anchor="' + (a || "middle") + '">' + s + "</text>"; }
   function part(t) { return Math.min(1, Math.exp(-70000 / (R * (t + 273.15)) + 104 / R)); }
   function up(t) { return 186 - (146 * (t - 25)) / 400; }
-  var SPOTS = [[176, 60], [232, 88], [268, 48], [204, 128], [262, 140], [180, 168], [236, 172], [276, 104], [218, 46]];
+  var SPOTS = [[176, 60], [232, 88], [258, 48], [204, 128], [262, 140], [180, 168], [236, 172], [258, 114], [218, 46]];
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
