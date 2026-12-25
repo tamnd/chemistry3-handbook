@@ -50,7 +50,7 @@ The factor of Student against the number of blanks, for 5 percent and for 1 perc
 :::
 
 ::: example ex:det-seven-blanks (Seven repeats)
-A laboratory measures seven times a water with a small known amount of manganese. The seven results scatter with a standard deviation of 0.8 µg/L. How high must a result be, so that with 99 percent certainty it does not come from a blank?
+A laboratory measures seven times a water with a small known amount of manganese. The seven results scatter with a standard deviation of 0.8 µg/L. How high must a result be, so that a blank gives such a result in only 1 of 100 cases?
 
 For seven repeats and 99 percent the factor is 3.143:
 $$ 3.143 \times 0.8\ \text{µg/L} = 2.5\ \text{µg/L} . $$
