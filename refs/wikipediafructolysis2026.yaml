@@ -1,0 +1,11 @@
+key: wikipediafructolysis2026
+type: web
+title: "Fructolysis"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Fructolysis"
+accessed: 2026-12-25
+open: true
+note: "Read: fructose gets a phosphate on carbon 1 in the liver, the product is cut into dihydroxyacetone phosphate and glyceraldehyde, and the glyceraldehyde gets a phosphate afterwards. CC BY-SA 4.0."
+uses:
+  B2/05: "Fructose comes into the path below step 3."
