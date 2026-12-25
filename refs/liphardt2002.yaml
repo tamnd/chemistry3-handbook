@@ -1,0 +1,15 @@
+key: liphardt2002
+type: article
+authors: [J. Liphardt, S. Dumont, S. B. Smith, I. Tinoco Jr, C. Bustamante]
+title: "Equilibrium Information from Nonequilibrium Measurements in an Experimental Test of Jarzynski's Equality"
+journal: Science
+volume: 296
+number: 5574
+pages: 1832-1835
+year: 2002
+doi: 10.1126/science.1071152
+accessed: 2026-12-24
+open: false
+note: We read only the abstract.
+uses:
+  P6/12: "One RNA molecule was opened again and again; the mean of the factor gave the free energy to within kT/2."

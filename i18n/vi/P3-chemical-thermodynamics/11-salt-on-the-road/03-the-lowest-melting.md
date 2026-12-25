@@ -1,7 +1,7 @@
 ---
 title: Điểm nóng chảy thấp nhất
 source: content/P3-chemical-thermodynamics/11-salt-on-the-road/03-the-lowest-melting.md
-source_hash: a91e209b
+source_hash: 08d3c132
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

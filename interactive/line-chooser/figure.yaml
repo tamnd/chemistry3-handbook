@@ -1,0 +1,72 @@
+# A3, chapter 6. The line of zinc at 213.856 nm and one neighbour in the band of one slit, and the second line of zinc at 206.200 nm.
+# The places of the lines are from sources: copper 213.853 nm (Method 200.7), nickel 213.8582 nm and iron 213.8592 nm (NIST).
+# The heights and the width of 10 pm that the instrument gives to each line are invented. The heights are not amounts of a metal in a water.
+# Still picture: figs/A3/a3-06-two-lines-on-one-place.py.
+inputs:
+  - key: neighbour
+    label: {en: "Neighbour (1 copper, 2 nickel, 3 iron)", vi: "Vạch bên cạnh (1 đồng, 2 niken, 3 sắt)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: strength
+    label: {en: "Height of the neighbour, zinc is 1", vi: "Độ cao của vạch bên cạnh, kẽm là 1"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 0.8
+readout:
+  - key: one
+    label: {en: "Read at 213.856 nm", vi: "Đọc ở 213,856 nm"}
+    digits: 1
+  - key: two
+    label: {en: "Read at 206.200 nm", vi: "Đọc ở 206,200 nm"}
+    digits: 1
+  - key: peak
+    label: {en: "Top of the sum, pm from the line of zinc", vi: "Đỉnh của tổng, cách vạch của kẽm bao nhiêu pm"}
+    digits: 1
+say:
+  alone:
+    en: "Zinc is there without a neighbour. Both lines tell the same."
+    vi: "Chỉ có kẽm, không có vạch bên cạnh. Hai vạch cho cùng một số."
+  hidden:
+    en: "You see one single peak. Only the second line of zinc shows that something is added."
+    vi: "Bạn chỉ thấy một đỉnh. Chỉ vạch thứ hai của kẽm cho thấy có gì đó được cộng thêm."
+# The numbers under checks are computed with python from the same model, and the top is searched in steps of 0.001 pm.
+checks:
+  - in: {neighbour: 1, strength: 0}
+    out: {one: 1, two: 1, peak: 0.0, say: alone}
+  - in: {neighbour: 1, strength: 0.4}
+    out: {one: 1.4, two: 1, peak: -0.8, say: hidden}
+  - in: {neighbour: 1, strength: 0.8}
+    out: {one: 1.8, two: 1, peak: -1.3, say: hidden}
+  - in: {neighbour: 1, strength: 1}
+    out: {one: 2, two: 1, peak: -1.5, say: hidden}
+  - in: {neighbour: 1, strength: 2}
+    out: {one: 3, two: 1, peak: -2.1, say: hidden}
+  - in: {neighbour: 1, strength: 3}
+    out: {one: 4, two: 1, peak: -2.3, say: hidden}
+  - in: {neighbour: 2, strength: 0}
+    out: {one: 1, two: 1, peak: 0.0, say: alone}
+  - in: {neighbour: 2, strength: 0.4}
+    out: {one: 1.4, two: 1, peak: 0.6, say: hidden}
+  - in: {neighbour: 2, strength: 0.8}
+    out: {one: 1.8, two: 1, peak: 0.9, say: hidden}
+  - in: {neighbour: 2, strength: 1}
+    out: {one: 2, two: 1, peak: 1.0, say: hidden}
+  - in: {neighbour: 2, strength: 2}
+    out: {one: 3, two: 1, peak: 1.4, say: hidden}
+  - in: {neighbour: 2, strength: 3}
+    out: {one: 4, two: 1, peak: 1.5, say: hidden}
+  - in: {neighbour: 3, strength: 0}
+    out: {one: 1, two: 1, peak: 0.0, say: alone}
+  - in: {neighbour: 3, strength: 0.4}
+    out: {one: 1.4, two: 1, peak: 0.8, say: hidden}
+  - in: {neighbour: 3, strength: 0.8}
+    out: {one: 1.8, two: 1, peak: 1.3, say: hidden}
+  - in: {neighbour: 3, strength: 1}
+    out: {one: 2, two: 1, peak: 1.5, say: hidden}
+  - in: {neighbour: 3, strength: 2}
+    out: {one: 3, two: 1, peak: 2.1, say: hidden}
+  - in: {neighbour: 3, strength: 3}
+    out: {one: 4, two: 1, peak: 2.3, say: hidden}
