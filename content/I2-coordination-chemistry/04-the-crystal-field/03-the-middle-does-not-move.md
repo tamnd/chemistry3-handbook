@@ -54,7 +54,7 @@ You could also have guessed it from the beam. The side with fewer orbitals has t
 ::: law law:cfs-mean-stays (The mean stays) {lean="none: a sum of five known functions, see the derivation"}
 When charges at a fixed distance are gathered from a ball into points, the five d levels go apart and their mean does not move. For six charges on the axes:
 
-$$2 \times (+0.6\,\Delta_\mathrm{o}) + 3 \times (-0.4\,\Delta_\mathrm{o}) = 0.$$
+$$2 \times (+\qty{0.6}{}\,\Delta_\mathrm{o}) + 3 \times (\qty{-0.4}{}\,\Delta_\mathrm{o}) = 0.$$
 :::
 
 ::: definition def:cfs-crystal-field-splitting (Crystal field splitting) {lean="none: a name for a measured energy difference"}

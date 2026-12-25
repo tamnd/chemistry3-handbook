@@ -1,7 +1,7 @@
 ---
 title: Cùng một phối tử, nguyên tử khác
 source: content/I2-coordination-chemistry/03-isomers/05-same-ligand-other-atom.md
-source_hash: 4b868629
+source_hash: fe664c62
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Trong tinh thể của muối vàng, cobalt có sáu láng giềng nitơ ở cá
 *Các nguyên tử oxygen có xa quá, không giữ được không?* Biết hai cạnh và góc xen giữa thì tính được cạnh thứ ba:
 
 $$
-d^2 = 192.5^2 + 123.1^2 - 2 \times 192.5 \times 123.1 \times \cos 120.2^\circ
+d^2 = \qty{192.5}{}^2 + \qty{123.1}{}^2 - 2 \times \qty{192.5}{} \times \qty{123.1}{} \times \cos \qty{120.2}{}^\circ
 $$
 
 Kết quả là $37056 + 15154 + 23840 = 76050$, vậy $d = 275{,}8$ pm. Xa hơn nitơ 83 pm. Các nguyên tử oxygen chỉ đứng nhìn.

@@ -5513,6 +5513,11 @@ entries:
     home: I2
     source: choice of this project
     note: "the d orbitals of a metal ion do not have one energy when ligands stand round it. No textbook was opened for this term yet"
+  - en: propeller chirality
+    vi: tính chiral kiểu chong chóng
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron
