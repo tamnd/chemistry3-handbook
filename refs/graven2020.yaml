@@ -1,0 +1,17 @@
+key: graven2020
+type: article
+authors:
+  - "Heather Graven"
+  - "Ralph F. Keeling"
+  - "Joeri Rogelj"
+title: "Changes to Carbon Isotopes in Atmospheric CO2 Over the Industrial Era and Into the Future"
+journal: "Global Biogeochemical Cycles"
+volume: "34"
+number: "11"
+year: 2020
+pages: "e2019GB006170"
+doi: "10.1029/2019GB006170"
+open: true
+note: "Free to read. Read: the parts on the past, for carbon-13 and carbon-14."
+uses:
+  E2/06: "How carbon-13 and carbon-14 in the air fell, and the carbon-13 of coal, oil and gas."

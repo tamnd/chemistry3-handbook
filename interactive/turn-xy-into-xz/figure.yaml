@@ -1,0 +1,178 @@
+# F7, chapter 11. One of the five d orbitals, turned about the x, y or z axis. The still picture is figs/F7/f7-11-turn-xy-into-xz.py.
+# The readout is the part of the old orbital in the turned one: 1 for the same, -1 for the opposite and 0 for nothing.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: about
+    label: {en: "Axis of the turn (1 x, 2 y, 3 z)", vi: "Trục quay (1 x, 2 y, 3 z)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: keep
+    label: {en: "Part of the old orbital in the turned one", vi: "Phần của orbital cũ trong orbital đã quay"}
+    digits: 2
+say:
+  start:
+    en: "Nothing is done yet. Make a quarter turn."
+    vi: "Chưa làm gì cả. Hãy quay một phần tư vòng."
+  way:
+    en: "This is no move of the cube. Turn on to a multiple of 90 degrees."
+    vi: "Đây không phải là phép của hình lập phương. Hãy quay tiếp đến một bội của 90 độ."
+  same:
+    en: "Each lobe stands where a lobe with the same sign stood. The number is 1."
+    vi: "Mỗi thùy nằm ở chỗ của một thùy cùng dấu. Con số là 1."
+  opposite:
+    en: "Each lobe stands where a lobe with the other sign stood. The number is −1."
+    vi: "Mỗi thùy nằm ở chỗ của một thùy trái dấu. Con số là −1."
+  other:
+    en: "The orbital has become another one of the five, with the same or the opposite sign. The number is 0."
+    vi: "Orbital đã trở thành một orbital khác trong năm orbital, cùng dấu hoặc trái dấu. Con số là 0."
+  mix:
+    en: "The turned orbital is a mixture of x² − y² and z²."
+    vi: "Orbital đã quay là một hỗn hợp của x² − y² và z²."
+checks:
+  - in: {shape: 1, about: 1, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 1, about: 1, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 1, about: 1, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 1, about: 1, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 1, about: 2, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 1, about: 2, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 1, about: 2, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 1, about: 2, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 1, about: 3, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 1, about: 3, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0, say: way}
+  - in: {shape: 1, about: 3, go: 90, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 1, about: 3, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 2, about: 1, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 2, about: 1, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 2, about: 1, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 2, about: 1, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 2, about: 2, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 2, about: 2, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0, say: way}
+  - in: {shape: 2, about: 2, go: 90, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 2, about: 2, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 2, about: 3, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 2, about: 3, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 2, about: 3, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 2, about: 3, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 3, about: 1, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 3, about: 1, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0, say: way}
+  - in: {shape: 3, about: 1, go: 90, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 3, about: 1, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 3, about: 2, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 3, about: 2, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 3, about: 2, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 3, about: 2, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 3, about: 3, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 3, about: 3, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.707106781187, say: way}
+  - in: {shape: 3, about: 3, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0, say: other}
+  - in: {shape: 3, about: 3, go: 180, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 4, about: 1, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 4, about: 1, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.75, say: way}
+  - in: {shape: 4, about: 1, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0.5, say: mix}
+  - in: {shape: 4, about: 1, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 4, about: 2, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 4, about: 2, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.75, say: way}
+  - in: {shape: 4, about: 2, go: 90, turn: 0, tilt: 0}
+    out: {keep: 0.5, say: mix}
+  - in: {shape: 4, about: 2, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 4, about: 3, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 4, about: 3, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0, say: way}
+  - in: {shape: 4, about: 3, go: 90, turn: 0, tilt: 0}
+    out: {keep: -1, say: opposite}
+  - in: {shape: 4, about: 3, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 5, about: 1, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 5, about: 1, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.25, say: way}
+  - in: {shape: 5, about: 1, go: 90, turn: 0, tilt: 0}
+    out: {keep: -0.5, say: mix}
+  - in: {shape: 5, about: 1, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 5, about: 2, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 5, about: 2, go: 45, turn: 0, tilt: 0}
+    out: {keep: 0.25, say: way}
+  - in: {shape: 5, about: 2, go: 90, turn: 0, tilt: 0}
+    out: {keep: -0.5, say: mix}
+  - in: {shape: 5, about: 2, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 5, about: 3, go: 0, turn: 0, tilt: 0}
+    out: {keep: 1, say: start}
+  - in: {shape: 5, about: 3, go: 45, turn: 0, tilt: 0}
+    out: {keep: 1, say: way}
+  - in: {shape: 5, about: 3, go: 90, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}
+  - in: {shape: 5, about: 3, go: 180, turn: 0, tilt: 0}
+    out: {keep: 1, say: same}

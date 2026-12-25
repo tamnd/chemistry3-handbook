@@ -1,0 +1,17 @@
+key: romps2022
+type: article
+authors:
+  - "David M. Romps"
+  - "Jacob T. Seeley"
+  - "Jacob P. Edman"
+title: "Why the Forcing from Carbon Dioxide Scales as the Logarithm of Its Concentration"
+journal: "Journal of Climate"
+volume: "35"
+number: "13"
+year: 2022
+pages: "4027-4047"
+doi: "10.1175/JCLI-D-21-0275.1"
+open: true
+note: "Read in the open copy that the authors keep at the OSTI of the US Department of Energy."
+uses:
+  E2/06: "Why each doubling adds the same: the wings of the band fall like a power. The sizes of our small model of the band."
