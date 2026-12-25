@@ -1,0 +1,13 @@
+key: chenhoek2020
+type: article
+authors: ["Jie Chen", "Gerard Hoek"]
+title: "Long-term exposure to PM and all-cause and cause-specific mortality: A systematic review and meta-analysis"
+journal: "Environment International"
+volume: 143
+year: 2020
+pages: "105974"
+doi: 10.1016/j.envint.2020.105974
+open: true
+note: "The abstract was read. 1.08 times the death rate for each 10 micrograms of PM2.5 in a cubic metre (95 percent interval 1.06 to 1.09)."
+uses:
+  E2/05: "The result of all studies of this kind together."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure i2-02-en-bites-nickel from figs/I2/i2-02-en-bites-nickel.py, function en_bites_nickel; fig:lig-en-bites -->
-<metadata id="m3-figure">{"name": "i2-02-en-bites-nickel", "source": "figs/I2/i2-02-en-bites-nickel.py", "function": "en_bites_nickel", "labels": ["fig:lig-en-bites"], "sha256": "9922a15dc41223ec744dac9a963da326adf9f77da5216647b31f453bccf2a8cd", "kind": "molecule-3d", "alt": "A nickel ion with six nitrogen atoms, held by three ligands of two nitrogen and two carbon atoms each. One ligand is blue, with a broken line between its two nitrogen atoms. A table beside it: nickel to nitrogen 213.2 pm, nitrogen to nitrogen 279.6 pm, the bite 81.9 degrees, nickel to the next carbon 294 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-en-bites-nickel", "source": "figs/I2/i2-02-en-bites-nickel.py", "function": "en_bites_nickel", "labels": ["fig:lig-en-bites"], "sha256": "4abd126556665b27d6fca1b896d5f0e13b46e8c1bb397a94fd6d3eb9c25eebc7", "kind": "molecule-3d", "alt": "A nickel ion with six nitrogen atoms, held by three ligands of two nitrogen and two carbon atoms each. One ligand is blue, with a broken line between its two nitrogen atoms. A table beside it: nickel to nitrogen 213.2 pm, nitrogen to nitrogen 279.6 pm, the bite 81.9 degrees, nickel to the next carbon 294 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
