@@ -22,7 +22,7 @@ Follow the drop, and you walk through the book.
 - *What does the drop take from the stone?* It dissolves a little lime, or a little granite, and the river carries it to the sea (Chapter 7).
 - *Who breathes in the river?* Bacteria and fish share one small store of oxygen (Chapter 8).
 - *How does the river become a glass of water?* In five steps, and none of them can do all the work (Chapter 9).
-- *What does not fall apart?* A metal cannot (Chapter 10). Some molecules can, and need centuries for it (Chapter 11). What lies in the ground must be brought to rest there or be fetched (Chapter 12).
+- *What does not fall apart?* A metal cannot (Chapter 10). Some molecules can, and need decades for it (Chapter 11). What lies in the ground must be brought to rest there or be fetched (Chapter 12).
 - *How does anybody know?* By measuring one part in a trillion, and by saying where the instrument goes blind (Chapter 13).
 - *And what do we do now?* This is the only question of the list that chemistry cannot answer. It can say what the answers will cost (Chapter 14).
 
