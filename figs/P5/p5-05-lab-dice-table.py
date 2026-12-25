@@ -15,7 +15,8 @@ def draw(c):
     assert all(abs(every.count(str(j)) - 36 * n[j]) < 0.75 for j in range(9))
     x0, y0, w, h = 1.7, 6.55, 1.02, 0.86
     say(c, x0 + 3 * w, y0 + 1.25, "second die", pos="center", color="mutedtext")
-    c.text((0.45, y0 - 3 * h), r"first die", pos="center", rotate=90, color="mutedtext")
+    say(c, 0.15, y0 - 3 * h + 0.2, "first", color="mutedtext")
+    say(c, 0.15, y0 - 3 * h - 0.2, "die", color="mutedtext")
     for k in range(6):
         say(c, x0 + (k + 0.5) * w, y0 + 0.35, f"{k + 1}", pos="center")
         say(c, x0 - 0.35, y0 - (k + 0.5) * h, f"{k + 1}", pos="center")

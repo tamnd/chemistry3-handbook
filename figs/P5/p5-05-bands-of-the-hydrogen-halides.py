@@ -1,8 +1,10 @@
 """P5, Chapter 5, fig:hcl-halides. The first bands of four hydrogen halides on one axis, without names, for a problem."""
 
-from _p5_05 import FULL, PAIRS, Frame, band, base, figure, page, says, teeth
+from _p5_05 import FULL, Frame, band, base, figure, page, says, teeth
 
 H = 2.4
+ALL = ((2309.014, 39.6435, 6.4263650, 0.16886), (2648.975, 45.2175, 8.464884, 0.23328), (2990.9463, 52.8186, 10.59341, 0.30718),
+       (4138.32, 89.88, 20.9557, 0.798))                             # huberherzberg2026: the iodide, the bromide, the chloride, the fluoride
 
 
 @figure("p5-05-bands-of-the-hydrogen-halides", size=(FULL, H), kind="spectrum",
@@ -10,9 +12,7 @@ H = 2.4
 def draw(c):
     page(c, FULL, H)
     f = Frame(c, (2000, 4400), (0, 1), (0.5, 1.25, 12.8, 4.9))
-    for name, middle in (("HI", 2230), ("HBr", 2559), ("HCl", 2886), ("HF", 3959)):
-        one = PAIRS[name]
-        assert abs(one.step() - middle) < 1.5, one.step()
-        teeth(c, band(one.step(), one.b(0), one.b(1), 298, one.d), f, "ink", 0.8, 0.03)
+    for we, wexe, be, alpha in ALL:
+        teeth(c, band(we - 2 * wexe, be - alpha / 2, be - 1.5 * alpha, 298, 4 * be ** 3 / we ** 2), f, "ink", 0.8, 0.03)
     base(c, f, "place, cm⁻¹", range(2000, 4201, 400))
     says(c, 0.5, 0.35, "calculated from the constants for 298 K", pos="right")

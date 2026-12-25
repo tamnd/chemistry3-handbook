@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p5-05-one-band-five-answers from figs/P5/p5-05-one-band-five-answers.py, function draw; fig:hcl-five -->
-<metadata id="m3-figure">{"name": "p5-05-one-band-five-answers", "source": "figs/P5/p5-05-one-band-five-answers.py", "function": "draw", "labels": ["fig:hcl-five"], "sha256": "85cf286fb169e6cab82a433423289d55fb7c1c2709b9c6a3b2919b87787fd04f", "kind": "spectrum", "alt": "The band of hydrogen chloride with its twin teeth. Five signs point at it. One, the middle at 2886: how stiff the bond is. Two, the distance of two teeth: how long the bond is. Three, the small twin beside a tooth: which isotopes there are. Four, the shape of the hills: how warm the gas is. Five, the hole without a needle: the dipole swings along the axis."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-one-band-five-answers", "source": "figs/P5/p5-05-one-band-five-answers.py", "function": "draw", "labels": ["fig:hcl-five"], "sha256": "26bf3ee4b9b118a0158c4e3147b4a0a1556ac9e1214c65def279f7c17339edcc", "kind": "spectrum", "alt": "The band of hydrogen chloride with its twin teeth. Five signs point at it. One, the middle at 2886: how stiff the bond is. Two, the distance of two teeth: how long the bond is. Three, the small twin beside a tooth: which isotopes there are. Four, the shape of the hills: how warm the gas is. Five, the hole without a needle: the dipole swings along the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,9 +143,9 @@
 <path fill="#be123c" stroke-width="0.921" stroke="#be123c" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.998, 0, 0, -0.998, 267.591, 115.895)"/>
 <path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 284.12 -149.13 L 287.16 -187.04 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
 <path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.08, 0.995, 0.995, -0.08, 282.605, 187.111)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 69.17 -185.47 L 97.57 -162.2 L 126 -135.87 L 150.86 -125.72 L 172.18 -135.87 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
-<path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 148.88 -90.06 L 193.26 -198.74 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
-<path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.377, 0.924, 0.924, -0.377, 188.285, 198.94)"/>
+<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 49.78 -195.79 L 67.75 -191.09 L 85.35 -182.81 L 102.59 -170.25 L 119.45 -154.49 L 135.92 -139.41 L 151.99 -131.53 L 167.67 -137.74 L 182.92 -161.49 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
+<path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 191.74 -106.47 L 191.74 -199.53 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
+<path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.998, 0.998, 0, 187.558, 199.568)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.6 -209.26 L 65.6 -206.28 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 101.14 -209.26 L 101.14 -206.28 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 136.66 -209.26 L 136.66 -206.28 " transform="matrix(0.998, 0, 0, -0.998, -3.772, 2.551)"/>
@@ -505,7 +505,7 @@
 <use xlink:href="#glyph-0-16" x="91.51" y="149.395"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-3" x="139.993" y="87.787"/>
+<use xlink:href="#glyph-0-3" x="185.478" y="104.165"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-10" x="20.83" y="238.016"/>
