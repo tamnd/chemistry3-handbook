@@ -1,0 +1,6 @@
+title: The Structure of a Liquid
+budget: 40
+concepts: [pair-distribution-function, potential-of-mean-force]
+figures: [p6-11-opening-crowd-from-a-roof, p6-11-three-views-liquid, p6-11-crystal-liquid-gas, p6-11-rings-on-a-photograph, p6-11-chance-in-a-ring, p6-11-many-centres, p6-11-move-the-ring, p6-11-check-count-a-ring, p6-11-rods-all-35, p6-11-gap-counts, p6-11-push-from-behind, p6-11-fuller-line-higher-peak, p6-11-thin-line-is-flat, p6-11-check-more-rods, p6-11-parts-of-the-curve, p6-11-order-that-fades, p6-11-count-the-first-shell, p6-11-not-all-have-twelve, p6-11-shells-in-colour, p6-11-model-against-measurement, p6-11-water-is-different, p6-11-heat-the-liquid, p6-11-check-read-g, p6-11-rings-on-a-screen, p6-11-waves-from-two-atoms, p6-11-one-distance-one-ring, p6-11-from-rings-to-g, p6-11-check-soft-ring, p6-11-energy-from-shells, p6-11-neighbours-in-the-well, p6-11-thin-gas-gives-the-pair, p6-11-two-curves-that-differ, p6-11-gap-in-a-tray, p6-11-lab-tray, p6-11-lab-paper, p6-11-lab-result, p6-11-error-liquid-is-a-gas, p6-11-problem-three-trays, p6-11-problem-two-liquids, p6-11-summary-count-divide]
+data: [P6/counted-liquids, P6/liquid-argon-85k, P6/water-oo-2019]
+sources: [benmorewater2019, gosman1969, nistgas2026, sullivan2025, wikipedianeutrondiffraction2026, yarnell1973]
