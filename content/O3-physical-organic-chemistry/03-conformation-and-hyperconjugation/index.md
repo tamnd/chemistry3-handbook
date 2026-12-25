@@ -6,7 +6,7 @@ title: Conformation and Hyperconjugation
 Two pairs of forks, seen from the end. On the left the teeth of the back fork stand in the gaps of the front fork. On the right they hide behind its teeth. The forks here have three teeth each, as each end of ethane has three hydrogen atoms. The drawing is computed and is not a photograph.
 :::
 
-Hold two forks back to back and look at them from the end. You can turn the back one until its teeth stand in the gaps of the front one. Or you can turn it until the teeth hide behind each other. To the forks it makes no difference.
+Look at the two pairs of forks in @fig:eth-opening. On the left the back fork is turned until its teeth stand in the gaps of the front one. On the right the teeth hide behind each other. To the forks it makes no difference.
 
 To ethane it does. A molecule of ethane has two ends with three hydrogen atoms each, and it spends nearly all its time with the hydrogen atoms in the gaps. Ethane is a gas that catches fire extremely easily [@pubchem2026], and nothing in this chapter asks you to have any. We only ask why it stands as it stands.
 

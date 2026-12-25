@@ -14,7 +14,7 @@ Write a prediction first. When the teeth go from the gaps to the place above eac
 
 ::: lab lab:eth-two-forks (Two forks with three teeth) {kind=home kit=models,pharmacy adult=true materials="clay 40 g, cork 2 pieces, blunt-stick 6 pieces, safety-glasses 2 pieces"}
 
-You do this with an adult at the table. It takes about half an hour. You need 40 g of modelling clay, 2 corks that can stand on their flat ends, 6 blunt sticks of 5 cm, a ruler, a protractor, a pen and a sheet of paper.
+You do this with an adult at the table. It takes about half an hour. You need 40 g of modelling clay, 2 corks that can stand on their flat ends, 6 blunt sticks that you buy in the length of 5 cm, a ruler, a protractor, a pen and a sheet of paper.
 
 ::: safety
 
@@ -55,9 +55,11 @@ The lab in three steps: the star with one fork on it, the tower from the side, a
 | 30° | | |
 | in the gaps, 60° | | |
 
+9. Turn the upper fork once all the way round, slowly. Do you feel valleys? Write down what you feel.
+
 **At the end.**
 
-9. Take the tower down from the top, with the glasses still on. Pull the sticks out along their own line. Count 6 sticks and 2 corks.
+10. Take the tower down from the top, with the glasses still on. Pull the sticks out along their own line. Count 6 sticks and 2 corks.
 
 :::
 
@@ -71,4 +73,4 @@ The page for your results, to copy. Across, the angle. Upwards, the shortest dis
 
 So the ends come nearer by 11 percent. In ethane it is 8.5 percent, from 2.53 to 2.32 Å. Put your three points into @fig:eth-count. Is it more or less than you wrote down?
 
-Now say what this model can tell you and what it cannot. It has the right geometry, and it shows how little the distance changes. But turn the upper fork once more, slowly. Do you feel three valleys? You feel nothing at all! The clay has no hill. Everything that makes ethane stop in the gaps is missing here, for the clay has neither full clouds nor empty places. A model that has no hill cannot tell you the reason for the hill. It has only taken one reason away from you, namely "you can *see* that it is crowded".
+Now say what this model can tell you and what it cannot. It has the right geometry, and it shows how little the distance changes. But what did you feel in step 9? Hardly three valleys, for the clay has no hill. Everything that makes ethane stop in the gaps is missing here, for the clay has neither full clouds nor empty places. A model that has no hill cannot tell you the reason for the hill. It has only taken one reason away from you, namely "you can *see* that it is crowded".
