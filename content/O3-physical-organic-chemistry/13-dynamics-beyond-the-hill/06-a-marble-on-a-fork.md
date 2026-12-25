@@ -10,17 +10,17 @@ Can you change the ratio of two products and change no height? With a marble you
 
 **The question.** Twenty runs start straight, and twenty start with a slant. Your guess for the number that goes left: ______ of 20 straight, ______ of 20 with a slant.
 
-::: lab lab:dyn-marble-on-a-fork (A marble on a fork) {kind=home kit=models adult=true materials="marble 1 piece"}
+::: lab lab:dyn-marble-on-a-fork (A marble on a fork) {kind=home kit=models adult=true materials="glass marble 1 piece"}
 
 You need one glass marble, a sheet of thin cardboard as large as this open book, a ruler, an empty ball pen, a pencil, a book as thick as two fingers, sticky tape, a piece of stiff paper and a towel. The lab takes about 40 minutes.
 
 ::: safety
 
-- **Small part:** a marble can choke a child. No child under six years takes part or is in the room, and no animal. The marble never goes into the mouth.
-- **Floor:** a marble on the floor makes people fall. Roll the towel up and lay it round the lower end before the first run. One marble only. If it falls down, pick it up before you go on.
+- **Small part:** a glass marble can choke a child. No child under six years takes part or is in the room, and no animal. The marble never goes into the mouth.
+- **Floor:** a glass marble on the floor makes people fall. Roll the towel up and lay it round the lower end before the first run. One marble only. If it falls down, pick it up before you go on.
 - **Eyes:** the marble rolls and is never thrown. Nothing splashes or breaks here, so you need no safety glasses.
 - **Throw away:** the cardboard goes into the waste paper, or into the waste bin if there is tape on it. The marble goes back into its box, and you look over the floor at the end.
-- **Help:** if somebody cannot breathe, call the emergency number at once. If a marble was swallowed, call the poison centre or a doctor. Write both numbers here before you start: ______.
+- **Help:** if somebody cannot breathe, call the emergency number at once. If a glass marble was swallowed, call the poison centre or a doctor. Write both numbers here before you start: ______.
 
 :::
 
