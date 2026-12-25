@@ -7,7 +7,7 @@ from _m1_13 import COLD, HOT, minus, page, panel, plate, tangle, words
 from chb.figlib import FULL, figure
 
 
-STEPS = [(25, 0.5, "soft"), (0, 0.4, "soft"), (-25, 0.25, "crystals in hours"), (-60, 0.12, "slow"), (-72, 0.0, "stopped")]
+STEPS = [(25, 0.55, "soft"), (0, 0.45, "soft"), (-25, 0.34, "crystals in hours"), (-60, 0.2, "slow"), (-72, 0.0, "stopped")]
 
 
 @figure("m1-13-cool-the-chain", size=(FULL, 2.2), kind="particles",

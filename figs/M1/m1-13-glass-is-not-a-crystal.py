@@ -24,7 +24,7 @@ def glass(c):
         tangle(c, (x + 0.2, 1.2, x + 4.05, 4.8), 7, 62, seed=8, colour=LOOSE)
         for a, b, w in ((1.0, 2.0, 25), (2.9, 1.7, 110), (1.2, 3.8, -40), (3.2, 3.6, 200), (2.1, 2.9, 70)):
             u, v = math.cos(math.radians(w)), math.sin(math.radians(w))
-            r = 0.38 if k == 0 else 0.1
+            r = 0.45 if k == 0 else 0.17
             c.arrow((x + a, b), (x + a + r * u, b + r * v), color=HOT if k == 0 else COLD, width=1.6 if k == 0 else 1.0)
             if k == 1:
                 c.arrow((x + a, b), (x + a - r * u, b - r * v), color=COLD, width=1.0)
