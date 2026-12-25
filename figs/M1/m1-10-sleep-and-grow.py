@@ -9,7 +9,7 @@ H = 2.5
 
 
 @figure("m1-10-sleep-and-grow", size=(FULL, H), aspect="auto", kind="particles",
-        alt="Six chains at three moments. At the start each has two units and a cap. After four steps four of them have grown and two have not. After twelve steps they have six, six, seven or eight units.")
+        alt="Six chains at three moments. At the start each has two units and a cap. After four steps four of them have grown and two have not. After twelve steps four of them have six units and two have five.")
 def turns(c):
     page(c, FULL, H)
     for k, step in enumerate((0, 4, 12)):
@@ -17,4 +17,4 @@ def turns(c):
         words(c, x, 5.85, f"step {step}", pos="right")
         for j, n in enumerate(after(step)):
             strand(c, x + 0.1, 5.05 - 0.8 * j, n, "cap", step=0.3, r=0.11)
-            words(c, x + (2.75, 3.85, 4.9)[k], 5.05 - 0.8 * j, str(n), "mutedtext", "left")
+            words(c, x + (1.35, 2.25, 2.75)[k], 5.05 - 0.8 * j, str(n), "mutedtext", "left")

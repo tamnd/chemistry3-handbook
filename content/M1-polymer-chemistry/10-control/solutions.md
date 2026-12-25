@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:ctl-blocks
-1. In P. Each chain has both blocks.
+1. In P. Each chain has both blocks, and no end is black. In S it was so too.
 2. In Q. Some chains have only the first block and a black end.
 3. In R. There are chains of the first unit only and chains of the second one only, and no chain has both.
 4. It must have started chains that grow at both ends. The first monomer was used up in the middle, and the second one went on both sides.

@@ -48,7 +48,7 @@ The dispersity of a crowd of equal age against its mean length, @eq:ctl-width. T
 The spread grows with the *root* of the length, and the length itself grows faster. So the longer the chains are, the more alike they are in comparison with their length. At 20 units Đ is 1.05, at 500 units it is 1.002. No gel column can see the difference between 1.002 and 1.01, because the column itself makes each peak a little wider.
 
 ::: figure fig:ctl-living-or-dying {fig=m1-10-living-or-dying interactive=living-or-dying width=1}
-**Step through ten steps of two flasks.** On the left forty chains begin together, and in each step forty units are given out by lot. On the right four chains are born in each step. They grow to their full length at once and die. Both sides use up the same number of units. Watch the mean and the Đ of each side.
+**Step through ten steps of two flasks.** On the left forty chains begin together, and in each step forty units are given out by lot. On the right four chains are born in each step. They grow to their full length at once and die. At the end both sides have used up the same number of units. Watch the mean and the Đ of each side.
 :::
 
 Move @fig:ctl-living-or-dying to step 1 and stop there. The left side has forty tiny chains, and the right side has four finished ones. This picture is the whole difference. On the left the reaction makes chains *longer*, and on the right it makes *more* chains.

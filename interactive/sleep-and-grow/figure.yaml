@@ -1,0 +1,39 @@
+# M1, chapter 10. Six chains with a cap. In each step one of them wakes, takes up one to three units and sleeps again. The turns were drawn once by lot (TURNS in
+# figs/M1/_m1_10.py) and chosen so that each chain has two turns and the last picture is typical. The still picture is figs/M1/m1-10-sleep-and-grow.py.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: mean
+    label: {en: "Mean length", vi: "Độ dài trung bình"}
+    digits: 2
+  - key: width
+    label: {en: "Đ", vi: "Đ"}
+    digits: 2
+say:
+  start:
+    en: "All six chains sleep. Each one has two units."
+    vi: "Cả sáu mạch đều đang ngủ. Mỗi mạch có hai mắt xích."
+  apart:
+    en: "Some chains had a turn and some had none yet. The lengths go apart."
+    vi: "Có mạch đã đến lượt, có mạch thì chưa. Các độ dài tách xa nhau."
+  closer:
+    en: "Each chain gets its turns. The lengths come together again."
+    vi: "Mạch nào rồi cũng đến lượt. Các độ dài lại gần nhau."
+  end:
+    en: "Each chain was awake twice. Now they are nearly equal."
+    vi: "Mỗi mạch đã thức hai lần. Bây giờ chúng gần bằng nhau."
+# By hand: 2, 2, 5, 2, 2, 2 has the mean 15/6 and 6 x 45/225 = 1.2; 6, 6, 6, 5, 6, 5 has 34/6 and 6 x 194/1156 = 1.007.
+checks:
+  - in: {n: 0}
+    out: {mean: 2, width: 1, say: start}
+  - in: {n: 1}
+    out: {mean: 2.5, width: 1.2, say: apart}
+  - in: {n: 4}
+    out: {mean: 3.333, width: 1.11, say: apart}
+  - in: {n: 12}
+    out: {mean: 5.667, width: 1.007, say: end}

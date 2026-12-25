@@ -1,0 +1,42 @@
+# M1, chapter 10. Two flasks in ten steps of forty units. Left: forty chains that began together, each unit goes to one of them by lot. Right: four chains are
+# born in each step and finish at once; their ends lie by lot. The lots were drawn once, by two_flasks() in figs/M1/_m1_10.py. The seed was chosen so that the last
+# step is typical: 1.10 for a crowd of equal age and 1.92 for ends by chance.
+# The still picture is figs/M1/m1-10-living-or-dying.py.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: leftmean
+    label: {en: "Left: mean length", vi: "Trái: độ dài trung bình"}
+    digits: 1
+  - key: leftwidth
+    label: {en: "Left: Đ", vi: "Trái: Đ"}
+    digits: 2
+  - key: rightmean
+    label: {en: "Right: mean length", vi: "Phải: độ dài trung bình"}
+    digits: 1
+  - key: rightwidth
+    label: {en: "Right: Đ", vi: "Phải: Đ"}
+    digits: 2
+say:
+  first:
+    en: "On the left forty units were given out by lot among forty chains. On the right four chains are born and finished."
+    vi: "Bên trái, bốn mươi mắt xích được rút thăm chia cho bốn mươi mạch. Bên phải, bốn mạch đã ra đời và đã xong."
+  way:
+    en: "On the left all chains get longer. On the right the old chains stay as they are, and new ones stand beside them."
+    vi: "Bên trái mọi mạch đều dài ra. Bên phải các mạch cũ giữ nguyên, và các mạch mới đứng thêm bên cạnh."
+  last:
+    en: "Both sides have used four hundred units for forty chains. The mean is the same, and the crowds are not."
+    vi: "Mỗi bên đã dùng bốn trăm mắt xích cho bốn mươi mạch. Trung bình thì như nhau, nhưng hai đám mạch thì khác hẳn."
+# From the lists of the program two_flasks().
+checks:
+  - in: {n: 1}
+    out: {leftmean: 1, leftwidth: 1.65, rightmean: 9, rightwidth: 1.833, say: first}
+  - in: {n: 5}
+    out: {leftmean: 5, leftwidth: 1.234, rightmean: 10.3, rightwidth: 1.769, say: way}
+  - in: {n: 10}
+    out: {leftmean: 10, leftwidth: 1.1, rightmean: 10, rightwidth: 1.921, say: last}

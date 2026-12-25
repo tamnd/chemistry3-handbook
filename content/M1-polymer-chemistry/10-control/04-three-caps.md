@@ -5,7 +5,7 @@ title: Three Caps
 What can be a cap? It must hold the end of the chain, but not too well. It must come off, and what comes off must not start chains of its own. Between 1993 and 1998 three answers became known, and today each of them has its own books. On one drawing they are the same thing.
 
 ::: figure fig:ctl-three-caps {fig=m1-10-three-caps-one-pattern width=1}
-Three caps on one pattern: what sleeps, what opens it, what goes away with the cap, and what is left in the product.
+Three caps on one pattern: what sleeps, what opens it, where the cap goes, and what is left in the product.
 :::
 
 ## A nitroxide {#sec:ctl-nitroxide}
@@ -33,7 +33,7 @@ In 1995 two groups found this independently, the one of Mitsuo Sawamoto with rut
 ## A relay with sulfur {#sec:ctl-relay}
 
 ::: figure fig:ctl-relay {fig=m1-10-sulfur-relay width=1}
-The relay. A growing chain adds to the sulfur end of a sleeping one. For a moment the radical sits in the middle. Then it lets one of the two chains go, and this can be the other one. R and Z are other groups.
+The relay. A growing chain adds to the sulfur end of a sleeping one. For a moment the radical sits in the middle. Then it lets one of the two chains go, and this can be the other one. Z is another group. The groups at the ends of the two chains are left out.
 :::
 
 The third way has another logic. Here a chain does not wake up by itself. It is *woken by another chain*, and that one falls asleep (@fig:ctl-relay). The electron moves from chain to chain like the stick in a relay race. This is a chain transfer (@def:rdc-transfer) that can go backwards, again and again. It was found at the CSIRO in Australia, and the paper came out in 1998 [@chiefari1998]. The name is RAFT, from the English words for a reversible transfer by adding and falling apart.
@@ -72,7 +72,7 @@ Look at the Đ. The law of equal age wants 1.007 for the first sample. They foun
 And look at the ratio. It is not scattered around 1. It *falls*, step by step, as the chains become longer. Such a tilt always has a reason, and there is more than one candidate (@fig:ctl-why-below).
 
 ::: figure fig:ctl-why-below {fig=m1-10-why-below-the-line width=1}
-What two reasons would do. If each starter molecule made as many chains as it can, the points would lie on the lower line, and the longest chains would lose the most. If the column read each mass a tenth too low, all of them would lose the same share. Computed, the first with the constants of Chapter 7.
+What two reasons would do. If each starter molecule made as many chains as it can, the points would lie on the lower line, and the longest chains would lose the most. If the column read each mass a tenth too low, all of them would lose the same share. The two lines are computed, the first with the constants of Chapter 7. The dots are the four samples of the table, as measured.
 :::
 
 *Chains from the starter.* The four samples had the same amount of starter, and the first one had the least agent. So there the extra chains weigh most. This reason gives the tilt.
