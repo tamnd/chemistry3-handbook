@@ -1,11 +1,11 @@
 title: Ướt và khô
-budget: 18
+budget: 24
 concepts: [fair-test]
 figures: [s1-04-wet-teddy, s1-04-drop-on-top-drop-in, s1-04-cloth-holes, s1-04-what-soaks-up, s1-04-not-fair, s1-04-same-same-different, s1-04-spot-the-unfair, s1-04-spoons-graph, s1-04-first-drip, s1-04-stiff-coat, s1-04-coat-two-reasons, s1-04-dry-teddy, s1-04-lab-teddy-steps-1, s1-04-lab-teddy-steps-2, s1-04-lab-teddy-chart, s1-04-problem-six-things, s1-04-problem-umbrella, s1-04-problem-which-graph]
 sims: []
 data: []
 sources: [mcguigan2018, dfescience2013]
 source: content/S1-what-things-are-made-of/04-wet-and-dry/chapter.yaml
-source_hash: 1166ad4a
+source_hash: 7433a4dc
 translator: agent:vi-2026-12
 reviewed_by: ""

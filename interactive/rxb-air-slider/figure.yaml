@@ -9,7 +9,7 @@ inputs:
     start: 20
 readout:
   - key: o2
-    label: {en: "The meter: oxygen in the dry gas, percent", vi: "Máy đo: oxy trong khí khô, phần trăm"}
+    label: {en: "The meter: oxygen in the dry gas, percent", vi: "Máy đo: oxygen trong khí khô, phần trăm"}
     digits: 1
   - key: co2
     label: {en: "Carbon dioxide in the dry gas, percent", vi: "Carbon dioxide trong khí khô, phần trăm"}
@@ -17,16 +17,16 @@ readout:
 say:
   poison:
     en: "Too little air. The flame makes carbon monoxide, a poisonous gas that nobody can see or smell, and the oxygen meter shows zero. Never close an opening for air."
-    vi: "Quá ít không khí. Ngọn lửa sinh ra carbon monoxide, một khí độc không ai nhìn thấy hay ngửi thấy, còn máy đo oxy chỉ số không. Đừng bao giờ bịt lỗ cho không khí vào."
+    vi: "Quá ít không khí. Ngọn lửa sinh ra carbon monoxide, một khí độc không ai nhìn thấy hay ngửi thấy, còn máy đo oxygen chỉ số không. Đừng bao giờ bịt lối vào của không khí."
   exact:
     en: "Exactly the needed air. No oxygen is left over. A real flame never mixes so well, so it gets a little more."
-    vi: "Vừa đúng lượng không khí cần. Không còn thừa oxy. Ngọn lửa thật không bao giờ trộn đều đến thế, nên người ta cho thêm một ít."
+    vi: "Vừa đúng lượng không khí cần thiết. Không còn thừa oxygen. Ngọn lửa thật không bao giờ trộn đều đến thế, nên người ta cho thêm một ít."
   usual:
     en: "A little more air than needed. The oxygen in the chimney is what was left over."
-    vi: "Nhiều không khí hơn lượng cần một chút. Oxy trong ống khói là phần còn thừa."
+    vi: "Nhiều hơn lượng không khí cần thiết một chút. Oxygen trong ống khói là phần còn thừa."
   much:
     en: "Much more air than needed. It goes in cold and leaves hot, and nothing burns better for it."
-    vi: "Nhiều không khí hơn hẳn lượng cần. Nó đi vào lạnh, đi ra nóng, mà chẳng có gì cháy tốt hơn."
+    vi: "Nhiều hơn hẳn lượng không khí cần thiết. Không khí dư đi vào thì lạnh, đi ra thì nóng, mà chẳng có gì cháy tốt hơn."
 # By hand for 20 percent: O2 0.40, CO2 1.00, N2 2.4 x 79 / 21 = 9.0286, together 10.4286 mol; 0.40 / 10.4286 = 3.84 percent.
 checks:
   - in: {e: 0}
