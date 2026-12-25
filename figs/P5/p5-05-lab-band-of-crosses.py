@@ -33,7 +33,7 @@ def draw(c):
         x = x0 + (k + 0.5) * w
         mean = 0 if p is None else 100 * SHARE[p[1]] / 36 / (1 if p[1] == 0 else 2)
         steps += [(x - w / 2, y0 + h * mean), (x + w / 2, y0 + h * mean)]
-        say(c, x, y0 - 0.3, "–" if p is None else f"{p[0]}{p[1]}", pos="center", size="footnotesize")
+        say(c, x, y0 - 0.3, "−" if p is None else f"{p[0]}{p[1]}", pos="center", size="footnotesize")
         if p:
             light, heavy = n[p]
             for m in range(light + heavy):
