@@ -1,0 +1,14 @@
+key: likens1974
+type: article
+authors: ["Gene E. Likens", "F. Herbert Bormann"]
+title: "Acid Rain: A Serious Regional Environmental Problem"
+journal: "Science"
+volume: "184"
+number: "4142"
+year: 1974
+pages: "1176-1179"
+doi: "10.1126/science.184.4142.1176"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/07: "The rain of the north-east of the United States had a yearly mean of about pH 4."

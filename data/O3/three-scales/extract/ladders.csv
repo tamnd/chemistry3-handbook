@@ -1,0 +1,6 @@
+paper,quantity,methanol,ethanol,propan-2-ol,2-methylpropan-2-ol
+"Bartmess, Scott, et al., 1979",heat,1590,1579,1571,1567
+"Haas and Harrison, 1993",heat,1595,1582,1572,1566
+"DeTuri and Ervin, 1999",heat,1599.1,1586.2,1576,1573.2
+"Bartmess, Scott, et al., 1979",Gibbs,1565,1551,1543,1540
+"Haas and Harrison, 1993",Gibbs,1567,1554,1544,1538
