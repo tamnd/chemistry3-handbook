@@ -24,7 +24,7 @@ A drop has a volume of about 0.05 mL [@wikipediadrop2026]. It falls into a tub w
 *Guess.* Is it nearer to a thousandth or to a millionth?
 
 *Solve.* Bring both to the same unit. 50 L are 50,000 mL. Then
-$$ \frac{0.05\ \text{mL}}{50{,}000\ \text{mL}} = 0.000001 = \frac{1}{1{,}000{,}000}. $$
+$$ \frac{\qty{0.05}{}\ \text{mL}}{\qty{50000}{}\ \text{mL}} = \qty{0.000001}{} = \frac{1}{\qty{1000000}{}}. $$
 This is 1 ppm.
 
 *Look back.* A millilitre has 20 drops, so the tub has $20 \times 50{,}000 = 1{,}000{,}000$ drops. One of them is your drop. (Here we compare volumes and not masses. For a colour in water both give nearly the same.)
@@ -58,11 +58,11 @@ How many atoms of lead are in one litre at the action level?
 *Guess.* A hundred? A million? More?
 
 *Grams to moles.* 0.015 mg is $1.5 \times 10^{-5}$ g, and lead has 207.2 g/mol:
-$$ n = \frac{1.5 \times 10^{-5}\ \text{g}}{207.2\ \text{g/mol}} = 7.24 \times 10^{-8}\ \text{mol}. $$
+$$ n = \frac{\qty{1.5e-5}{}\ \text{g}}{\qty{207.2}{}\ \text{g/mol}} = \qty{7.24e-8}{}\ \text{mol}. $$
 So the concentration is $7.24 \times 10^{-8}$ mol/L. For such numbers people take a smaller unit. One millionth of a mole is 1 µmol, and this is 0.0724 µmol/L.
 
 *Moles to atoms.*
-$$ 7.24 \times 10^{-8} \times 6.02 \times 10^{23} = 4.4 \times 10^{16}. $$
+$$ \qty{7.24e-8}{} \times \qty{6.02e23}{} = \qty{4.4e16}{}. $$
 Each litre has about 40 million billion atoms of lead.
 
 *Look back.* A small mass is still a huge number of particles, because one particle is so light. @fig:mlr-small-is-not-zero shows it for one glass.
