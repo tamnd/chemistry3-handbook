@@ -11,7 +11,7 @@ Volume P4 has drawn the line of Eyring for a gas (@eq:pas-line). Plot $\ln(k/T)$
 ::: example ex:tsx-chloride (*tert*-Butyl chloride in ethanol with water)
 *What we want.* The enthalpy and the entropy of the pass, on the way to the cation. (*tert*-Butyl chloride and ethanol are liquids that catch fire easily [@pubchem2026]. We only read a table.)
 
-*What we have.* Five constants in ethanol with water, 80 percent ethanol [@nbs1951].
+*What we have.* Five constants in ethanol with water, 80 percent ethanol [@nbs1951]. The one at 25 °C stands on another page and comes from another paper.
 
 | $t$, °C | 8 | 16 | 25 | 35 | 45 |
 | --- | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Volume P4 has drawn the line of Eyring for a gas (@eq:pas-line). Plot $\ln(k/T)$
 :::
 
 ::: figure fig:tsx-eyring-line-of-the-chloride {fig=o3-06-eyring-line-of-the-chloride width=1}
-Five constants of *tert*-butyl chloride and their line. The slope gives the enthalpy. The entropy sits far outside the picture on the left, at $1/T = 0$. Data from the Bureau of Standards [@nbs1951], our fit.
+Five constants of *tert*-butyl chloride and their line. The slope gives the enthalpy. The entropy comes from the height at $1/T = 0$, far outside the picture on the left and high above it. Data from the Bureau of Standards [@nbs1951], our fit.
 :::
 
 ## Tight and loose {#sec:tsx-loose-tight}
@@ -44,7 +44,7 @@ Ethyl benzoate reacts with hydroxide in acetone with water. (Sodium hydroxide bu
 
 *The line* gives $\Delta H^\ddagger = 58.8 \pm 0.6$ kJ/mol and $\Delta S^\ddagger = -96 \pm 2$ J/(mol K), with 1 mol/L as the standard.
 
-*What does −96 mean?* In the rate constant the entropy stands as a factor $\mathrm{e}^{\Delta S^\ddagger/R} = \mathrm{e}^{-96.2/8.314} = 9.5 \times 10^{-6}$. Of a hundred thousand meetings with enough energy, about one has the partners as the pass wants them.
+*What does −96 mean?* In the rate constant the entropy stands as a factor $\mathrm{e}^{\Delta S^\ddagger/R} = \mathrm{e}^{-96.2/8.314} = 9.5 \times 10^{-6}$. A step with the same enthalpy and no loss of entropy, counted at 1 mol/L, would be about 100,000 times faster.
 
 *In the height.* At 25 °C the entropy adds $298 \times 0.0962 = \qty{28.7}{kJ/mol}$ to the 58.8. The pass is 87.5 kJ/mol high, and a third of this is order.
 :::
@@ -109,7 +109,7 @@ Here are ten esters that we have invented. All ten have the *same* true enthalpy
 Ten invented esters. Left: enthalpy against entropy. A line, and it comes from the errors. Right: the same ten against the height at the middle temperature. Now the pattern is gone.
 :::
 
-The left picture looks like chemistry, and it is noise. The errors of both numbers come from one slope, so they walk hand in hand. The right picture is the test that three statisticians proposed in 1976 [@krug1976]: plot the enthalpy against the height *in the middle of the temperatures*, for these two do not share an error. If a pattern is left there, it has a cause in the molecules.
+The left picture looks like chemistry, and it is noise. The errors of both numbers come from one slope, so they walk hand in hand. The right picture is the test that Krug, Hunter and Grieger proposed in 1976 [@krug1976]: plot the enthalpy against the height *in the middle of the temperatures*, for these two do not share an error. If a pattern is left there, it has a cause in the molecules.
 
 > **Before you believe a compensation.** Ask three things. How wide was the range of temperatures? How large is the error of one constant? And does the pattern live on in the picture on the right?
 

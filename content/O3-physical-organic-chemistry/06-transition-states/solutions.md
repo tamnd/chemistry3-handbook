@@ -119,13 +119,13 @@ The range of 15 degrees is the real trouble. With the same care in each point, a
 :::
 
 ::: answer exr:tsx-better-leaving-group
-*(a)* The two upper corners. *(b)* Along the road toward the product, and across it away from the cation. Together: C-H is much more broken, C-X is nearly as before. *(e)* With the slider of the leaving group.
+*(a)* The two upper corners. *(b)* Along the road toward the product, and across it away from the cation. Together: C-H is much more broken, C-X a little less. *(e)* With the slider of the leaving group.
 :::
 
 ::: solution exr:tsx-better-leaving-group
 *(b)* The alkene is higher, so the pass goes toward it: to the right and up. The cation is higher, so the pass goes away from it: to the right and down. Both say "right". About "up" they quarrel.
 
-*(c)* The dotted bond C-H is longer than before, and the new double bond is a little further on. The carbon atom that loses the proton carries more δ−. The bond C-X has nearly its old length.
+*(c)* The dotted bond C-H is longer than before, and the new double bond is a little further on. The carbon atom that loses the proton carries more δ−. The bond C-X is a little shorter than before.
 
 *(d)* The profile has a higher end and a higher and later top. A profile cannot show the shift across the road. That is why you need the map.
 

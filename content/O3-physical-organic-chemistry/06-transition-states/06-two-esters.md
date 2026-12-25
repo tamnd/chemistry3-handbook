@@ -42,7 +42,7 @@ Do not read on before you have a sentence.
 Left: the two lines of Eyring. They look parallel, and one cannot see that they are not. Right: the logarithm of the ratio, much enlarged. Data from the Bureau of Standards [@nbs1951], our fits.
 :::
 
-**You see:** the ratio falls from 119 to 72 while it gets warmer. So the enthalpy is different, and that is the slope. And the four points lie much closer to their line than before. In the separate lines they scatter by about 2 percent. In the ratio it is 0.8 percent.
+**You see:** if only the entropy had changed, $q$ would be the same at all four temperatures. But the ratio falls from 119 to 72 while it gets warmer. So the enthalpy is different, and that is the slope. And the four points lie much closer to their line than before. In the separate lines they scatter by about 2 percent. In the ratio it is 0.8 percent.
 
 **The numbers:** the slope is 1066 K, so $\Delta\Delta H^\ddagger = -8.9 \pm 0.2$ kJ/mol. The height at $1/T = 0$ is 0.866, so $\Delta\Delta S^\ddagger = +7.2 \pm 0.7$ J/(mol K). If you leave out one point, the entropy moves between 6.5 and 8.5. It never comes near to zero.
 

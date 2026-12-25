@@ -67,7 +67,7 @@ Here comes the use of it all. You change a group in the molecule. One corner of 
 **Slide the two corners.** A better leaving group lowers the upper edge of the map, and a stronger base lowers the right edge. First guess where the ring will go. Then slide.
 :::
 
-You may have found something odd. Make the leaving group better, step by step. The bond C-X is the one that you helped. But on the map it is hardly ahead of its old place, while the bond C-H is much *less* broken than before. Why does the other bond answer?
+You may have found something odd. Make the leaving group better, step by step. The bond C-X is the one that you helped. But on the map it is only a little ahead of its old place, while the bond C-H is much *less* broken than before. Why does the other bond answer?
 
 The upper edge has two corners, and both of them went down. The alkene is lower now, and this pulls the pass *back* toward the start. The cation is lower too, and this pulls the pass *toward* the cation. Back is to the left and down. Toward the cation is to the left and up. The two pulls agree about "left". About "up" they quarrel.
 

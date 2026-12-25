@@ -10,7 +10,7 @@ What you change, what you read, and what it says. The last column is the one tha
 
 - *A pass has one direction in which nothing holds it.* An intermediate has none, even if its life is short (@sec:tsx-one-direction).
 - *One line gives two numbers.* The slope is the enthalpy, and the height at $1/T = 0$ is the entropy (@ex:tsx-chloride).
-- *Tight and loose:* two that become one pay with entropy, for ethyl benzoate a factor of $10^{-5}$ (@ex:tsx-ester).
+- *Tight and loose:* two that become one pay with entropy, for ethyl benzoate a factor of $10^{-5}$ at 1 mol/L (@ex:tsx-ester).
 - *The solvent counts too.* Growing charges put water in order (@sec:tsx-sign-with-care).
 - *The two errors go together.* Look at the ellipse and not at the box (@fig:tsx-errors-lean-together).
 - *Measure in pairs.* The ratio of two constants forgets the errors that they share (@sec:tsx-why-the-ratio).

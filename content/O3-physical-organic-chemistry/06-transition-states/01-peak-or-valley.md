@@ -26,21 +26,23 @@ The bond between C and H swings about 90 times in a picosecond (a millionth of a
 Times on a ladder of tens. Below are the swing of a C-H bond and the stay on a pass. Above them are species that sit in a valley: a cation in water with an alcohol [@li2017], and molecules behind walls of 22, 50 and 100 kJ/mol, computed for 25 °C.
 :::
 
-Look at the tertiary cation in @fig:tsx-one-swing-of-a-bond. In a mixture of water and trifluoroethanol it lives from 1 to 7 ps [@li2017]. (Trifluoroethanol is poisonous and can damage the eyes for good [@pubchem2026].) That is only ten times as long as the stay on a pass, and yet the two are different in kind. If you could cool the liquid without a limit, the cation would live longer and longer. The stay on the pass has no wall that cold could help.
+Look at the tertiary cation in @fig:tsx-one-swing-of-a-bond. In a mixture of water and trifluoroethanol it lives from 1 to 7 ps [@li2017]. (Trifluoroethanol is poisonous and can damage the eyes for good [@pubchem2026].) That is between six and forty times as long as the stay on a pass, and yet the two are different in kind. If you could cool the liquid without a limit, the cation would live longer and longer. The stay on the pass has no wall that cold could help.
 
 > **A question that parts them.** Ask: "Is there a small push after which it comes back, for *each* direction?" If yes, it is a valley. If there is one direction in which it does not come back, it is a pass.
 
 ## Sort the ten {#sec:tsx-sort}
 
-Ten species stand in @fig:tsx-sort-the-ten. Cover the two columns on the right with your hand, and sort them yourself.
+Ten species stand in @fig:tsx-sort-the-ten. Which of them are passes? Write down their numbers before you read on.
 
 ::: figure fig:tsx-sort-the-ten {fig=o3-06-sort-the-ten width=1}
-Ten arrangements of atoms. Six of them are valleys, and four are passes. You have met all of them in Volumes O1, O2 and P4.
+Ten arrangements of atoms. Some are valleys, and some are passes. You have met all of them in Volumes O1, O2 and P4.
 :::
 
-Two of them are traps. Ethane with its hydrogen atoms one behind the other is a pass, although no bond breaks. A turn about a bond is a step too, with a small hill. And ammonia with its four atoms in one plane is a pass between two valleys that are mirror images. Nobody would call either of them "unstable", and nobody can keep them either.
+The passes are 2, 5, 7 and 10. The six others are valleys.
 
-The methyl radical is the trap in the other direction. It reacts with nearly all that it meets, and it is a valley all the same. "It reacts fast" is a word about the *neighbours*. "It is a pass" is a word about the molecule.
+Two of the passes are traps. Ethane with its hydrogen atoms one behind the other is a pass, although no bond breaks. A turn about a bond is a step too, with a small hill. And ammonia with its four atoms in one plane is a pass between two valleys that are mirror images. Nobody would call either of them "unstable", and nobody can keep them either.
+
+The methyl radical (9) is the trap in the other direction. It reacts with nearly all that it meets, and it is a valley all the same. "It reacts fast" is a word about the *neighbours*. "It is a pass" is a word about the molecule.
 
 ## Three questions to something that is not there {#sec:tsx-three-questions}
 

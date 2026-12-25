@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
 def slide_across_the_road(c):
     page(c, FULL, 2.75)
     old = Land().top()
-    for x0, land, name in ((0.95, Land(), "before"), (7.75, Land(60, 0), "the cation is better")):
+    for x0, land, name in ((0.95, Land(), "before"), (7.75, Land(cation=90), "the cation is better")):
         at = the_map(c, x0, 0.95, 5.05, land)
         words(c, x0 + 2.3, 6.35, name, OUT if land.up < 150 else "ink")
         if land.up < 150:
