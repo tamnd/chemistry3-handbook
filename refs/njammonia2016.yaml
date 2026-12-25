@@ -1,0 +1,11 @@
+key: njammonia2016
+type: web
+title: "Hazardous Substance Fact Sheet: Ammonia"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/0084.pdf
+accessed: 2026-12-25
+open: true
+note: "Revision of February 2016. Contact burns the skin and the eyes."
+uses:
+  P5/06: "The hazard of ammonia gas."

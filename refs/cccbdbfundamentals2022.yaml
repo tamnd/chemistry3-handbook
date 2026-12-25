@@ -8,3 +8,5 @@ url: https://cccbdb.nist.gov/
 accessed: 2026-12-24
 open: true
 note: The measured vibrations of water, ammonia, methane, CO2, BF3, SF6, formaldehyde, ethene, PF5, XeF4, CCl4, N2O, nitrogen, oxygen, HCl, CO, CHCl3, the two 1,2-dichloroethenes and benzene, each with its row and with the paper that it comes from. For six of them also the measured strengths of the infrared bands.
+uses:
+  P5/06: "The strengths of the three infrared bands of water."
