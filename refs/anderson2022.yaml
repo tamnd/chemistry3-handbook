@@ -1,0 +1,15 @@
+key: anderson2022
+type: article
+authors: [D. Mark Anderson, Kerwin Kofi Charles, Daniel I. Rees]
+title: "Reexamining the contribution of public health efforts to the decline in urban mortality"
+journal: "American Economic Journal: Applied Economics"
+volume: 14
+number: 2
+year: 2022
+pages: "126-157"
+doi: 10.1257/app.20190034
+accessed: 2026-12-24
+open: false
+note: "We read the summary on the page of the journal, not the paper."
+uses:
+  E2/09: "The smaller answer to the question what filters and chlorine did for the towns."
