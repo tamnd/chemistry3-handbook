@@ -10,7 +10,7 @@ The table lists the quantities of the book with their symbols and their SI units
 ## One letter, more than one job
 
 | Letter | Its jobs | Where |
-| --- | ------------------------------------ | ------------ |
+| -------------------- | ------------------------------------ | -------------- |
 | α, β, beside a carbon atom | the first and the second carbon atom beside C=O | from Chapter 6 on |
 | α, β, before the name of a sugar | the two forms at C1 | Chapter 13 |
 | $\alpha$, $\beta$, in an energy | the two energies of the Hückel model | Chapter 9 |
@@ -26,7 +26,7 @@ The table lists the quantities of the book with their symbols and their SI units
 ## Arrows
 
 | Sign | Its meaning |
-| --- | ------------------------------------ |
+| ---------- | ------------------------------------ |
 | curved arrow | a pair of electrons moves |
 | → | a reaction |
 | ⇌ | a reaction that goes both ways |

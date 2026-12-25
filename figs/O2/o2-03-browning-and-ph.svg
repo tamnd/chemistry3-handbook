@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o2-03-browning-and-ph from figs/O2/o2-03-browning-and-ph.py, function browning; fig:imi-lab-brown -->
-<metadata id="m3-figure">{"name": "o2-03-browning-and-ph", "source": "figs/O2/o2-03-browning-and-ph.py", "function": "browning", "labels": ["fig:imi-lab-brown"], "sha256": "e63dc0e051e8612eacfdc54b0e944b8b02f334bb4b135bae3460e5b04acb618f", "kind": "graph", "alt": "Two graphs against the pH from 3 to 10. Left: eight measured points of the absorbance with their error bars. They rise from 0.15 to 0.71, and no point is lower than the one before it. Right, on a scale of powers of ten: the free part of the amine is a straight line that climbs by one power of ten for each step of the pH and bends near 9; the rate of the model is flat from 4 to 8 and falls after that."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-browning-and-ph", "source": "figs/O2/o2-03-browning-and-ph.py", "function": "browning", "labels": ["fig:imi-lab-brown"], "sha256": "4dadc750db1eb132d4b35a952f28091e74a8bf47c2a7ae77cf2c49483af82bed", "kind": "graph", "alt": "Two graphs against the pH from 3 to 10. Left: eight measured points of the absorbance with their error bars. They rise from 0.15 to 0.71, and no point is lower than the one before it. Right, on a scale of powers of ten: the free part of the amine is a straight line that climbs by one power of ten for each step of the pH and bends near 9; the rate of the model is flat from 4 to 8 and falls after that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o1-13-three-brothers-of-c4h9oh from figs/O1/o1-13-three-brothers-of-c4h9oh.py, function three_brothers; fig:oxy-brothers -->
-<metadata id="m3-figure">{"name": "o1-13-three-brothers-of-c4h9oh", "source": "figs/O1/o1-13-three-brothers-of-c4h9oh.py", "function": "three_brothers", "labels": ["fig:oxy-brothers"], "sha256": "83b01cbbc92f0e192526cc5c0d81bb4b5bf0b50d9f4b5810c31e26cef7dc7a99", "kind": "drawing", "alt": "Three columns. Butan-1-ol, a primary alcohol, goes in one step to 1-bromobutane, slowly and with heat. Butan-2-ol, a secondary one, goes both ways to 2-bromobutane, with a speed in between. 2-Methylpropan-2-ol, a tertiary one, goes over a cation in two steps to 2-bromo-2-methylpropane, fast."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-three-brothers-of-c4h9oh", "source": "figs/O1/o1-13-three-brothers-of-c4h9oh.py", "function": "three_brothers", "labels": ["fig:oxy-brothers"], "sha256": "d6a370ee234db58725d542b05383747e3f823a54f0db788c00db60fb07eb271a", "kind": "drawing", "alt": "Three columns. Butan-1-ol, a primary alcohol, goes in one step to 1-bromobutane, slowly and with heat. Butan-2-ol, a secondary one, goes both ways to 2-bromobutane, with a speed in between. 2-Methylpropan-2-ol, a tertiary one, goes over a cation in two steps to 2-bromo-2-methylpropane, fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-10-no-pure-three from figs/I2/i2-10-no-pure-three.py, function pure; fig:stb-no-pure -->
-<metadata id="m3-figure">{"name": "i2-10-no-pure-three", "source": "figs/I2/i2-10-no-pure-three.py", "function": "pure", "labels": ["fig:stb-no-pure"], "sha256": "844f85983964b2c005e0365c318524df9231fbd2ae5f6e5816ce39a2025f0dfc", "kind": "graph", "alt": "Seven bars for 0 to 6 ammonia. The bars for 1 to 5 end between 42 and 52 percent. The bars for 0 and 6 go up to 100 percent and have a dashed edge at the top."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-no-pure-three", "source": "figs/I2/i2-10-no-pure-three.py", "function": "pure", "labels": ["fig:stb-no-pure"], "sha256": "d75743949c1b9dd20a4ee019a00f795c085a9fcd48490f8606afd1158d9fe54d", "kind": "graph", "alt": "Seven bars for 0 to 6 ammonia. The bars for 1 to 5 end between 42 and 52 percent. The bars for 0 and 6 go up to 100 percent and have a dashed edge at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

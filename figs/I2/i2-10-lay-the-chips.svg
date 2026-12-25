@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-10-lay-the-chips from figs/I2/i2-10-lay-the-chips.py, function chips; fig:stb-lay-the-chips -->
-<metadata id="m3-figure">{"name": "i2-10-lay-the-chips", "source": "figs/I2/i2-10-lay-the-chips.py", "function": "chips", "labels": ["fig:stb-lay-the-chips"], "sha256": "33f7ab67b3bfa307491276780cc33f4c408f4fba7fc32e485a86683b20338520", "kind": "drawing", "alt": "Six discs with the numbers 1 to 6, each with six numbered fields round it. Some fields hold a chip. On the right two dice show 4 and 2, and an orange chip lies on field 2 of metal 4."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-lay-the-chips", "source": "figs/I2/i2-10-lay-the-chips.py", "function": "chips", "labels": ["fig:stb-lay-the-chips"], "sha256": "69e81d4115d78ec2dfd91a75a08704e3d912474438a41c53d57ba2d86d60b46e", "kind": "drawing", "alt": "Six discs with the numbers 1 to 6, each with six numbered fields round it. Some fields hold a chip. On the right two dice show 4 and 2, and an orange chip lies on field 2 of metal 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: velapoldi1980
+type: report
+title: "A Fluorescence Standard Reference Material: Quinine Sulfate Dihydrate"
+authors: [R. A. Velapoldi, K. D. Mielenz]
+publisher: National Bureau of Standards, Special Publication 260-64
+year: 1980
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication260-64.pdf
+accessed: 2026-12-24
+open: true
+note: "Report and certificate of the standard 936, in the public domain in the United States. Read in parts: the tables of the absorbance, of the band of the light that comes out, of the quantum yield and of the lifetime, and the certificate. The machine text of the tables has faults, so the band was typed from pictures of the pages."
+uses:
+  A3/05: "The molar absorbance at four wavelengths, the band of the glow, the quantum yield and the lifetime of quinine in dilute acid."
