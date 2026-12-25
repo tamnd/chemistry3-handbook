@@ -40,7 +40,7 @@ Here is the reason why the pile works and a ring of two metals does not. In a pu
 ## Why it stops {#sec:sit-why-it-stops}
 
 Put numbers on the zinc. Say that a zinc ion is lower by 40 kJ/mol in this water than in the metal, by its chemical part. The number is invented, because the true one is unknown, and you will see why. At the start the metal has no charge, and ions leave. The metal gets negative. Its potential sinks below the water, and now the charge part of an ion in the *water* is the higher one. It has to climb out. The step grows until the climb is 40 kJ/mol:
-$$ 2F\,\Delta\varphi = \qty{40}{kJ/mol}, \qquad \Delta\varphi = \frac{40{,}000}{2 \times 96{,}485} = \qty{0.21}{V}. $$
+$$ 2F\,\Delta\varphi = \qty{40}{kJ/mol}, \qquad \Delta\varphi = \frac{\qty{40000}{}}{2 \times \qty{96485}{}} = \qty{0.21}{V}. $$
 
 ::: figure fig:sit-two-parts-one-sum {fig=p7-02-two-parts-one-sum width=1}
 One mole of zinc ions in the metal and in the water, before and after. The chemical part does not change. The charge part grows until the two sums are level. The 40 kJ/mol are invented.
