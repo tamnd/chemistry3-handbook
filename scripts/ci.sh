@@ -23,7 +23,7 @@
 # Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, the data folders and
 # elements.yaml, check the roadmap (roadmap.yaml is current, catalogue.py check and coverage, regen.py --check), check the text for
 # em and en dashes, run
-# gofmt, go vet and go test in sims/ and examples/, run `chb check` for the English and
+# gofmt, go vet and go test in sims/ and examples/, and again in the unpacked archive of the programs, run `chb check` for the English and
 # the Vietnamese text, and on request `chb build --all --draft`. The Go tests and the two runs of `chb check` run side by side.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -216,6 +216,8 @@ go_part() {
     "$go" test ./...
     cd ..
   done
+  step "scripts/examples-zip.sh --test: the archive of the programs, unpacked in an empty folder"
+  GO="$go" scripts/examples-zip.sh --test
 }
 
 english_part() {
