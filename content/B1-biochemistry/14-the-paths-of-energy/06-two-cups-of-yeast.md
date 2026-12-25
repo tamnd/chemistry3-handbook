@@ -52,7 +52,7 @@ Left, the empty graph for your heights. Right, the most that is possible: 20 g o
 
 Say that S has lost 2.6 g and the other one 0.8 g. Both numbers are invented for this page. Then 1.8 g of CO₂ have gone, from a possible 10.3 g, and that is 17 percent. This gas would fill one litre, and with it came 1.9 g of ethanol. Do the same sum with your own numbers.
 
-*What do we expect?* Much foam with sugar and little without. The second glass need not be quite still, because the cells carry some food of their own. How much gas comes in 45 minutes, we do not know. It depends on the yeast, on its age and on how fast the water cools.
+*What do we expect?* Much foam with sugar and little without. The second glass need not be still, because the cells carry some food of their own. How much gas comes in 45 minutes, we do not know. It depends on the yeast, on its age and on how fast the water cools.
 
 *Could the yeast have burnt the sugar with oxygen?* That gives CO₂ too, so the foam does not tell you. But a sum does. A litre of water in air holds 8.3 mg of oxygen at 25 °C (@fig:mix-problem-river), and warm water holds less. So your 150 mL had about 1 mg of it at the start, enough for less than 2 mg of CO₂. If your scale has lost a gram, then new oxygen from the air would have had to come through the foam, while the gas streamed out. Most of your CO₂ has come without it.
 

@@ -44,7 +44,7 @@ These ranges are our own choice. The energy is a mean of grown people for a sum 
 
 Do your own twenty first. These are the results from the printed digits, in kilograms: 30, 61, 43, 49, 43, 43, 27, 27, 30, 61, 30, 49, 39, 34, 22, 27, 37, 30, 30, 53. Eleven of the twenty lie between 30 and 43. The smallest is 22 and the largest 61.
 
-With dice there are only $3 \times 3 \times 3 = 27$ different results, and one can compute them all. They go from 19 to 61 kg, and 24 of the 27 lie between 20 and 50. So a careful person writes: "Some 35 kg, and quite surely between 20 and 60." The first digit is hardly known, and the *power of ten* is sure. Nothing you can put in with good conscience gives a gram, and nothing gives a ton.
+With dice there are only $3 \times 3 \times 3 = 27$ different results, and one can compute them all. They go from 19 to 61 kg, and 24 of the 27 lie between 20 and 50. So a careful person writes: "Some 35 kg, and almost surely between 20 and 60." The first digit is hardly known, and the *power of ten* is sure. Nothing you can put in with good conscience gives a gram, and nothing gives a ton.
 
 *Which doubt is the worst?* Go through the table with one die at a time and leave the other two in the middle. A moves the result from 27 to 43, B does the same, and C only from 30 to 39. If you could look up one number better, take A or B and not C.
 

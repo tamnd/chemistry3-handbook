@@ -83,7 +83,7 @@ Now you are back in Chapter 11. A sheet with more H⁺ outside than inside, and 
 
 $$ F \times \qty{0.16}{V} = 96.5 \times 0.16 = \qty{15}{kJ/mol}. $$ {#eq:nrg-proton}
 
-ATP costs about 48. So three H⁺, with 46, are not quite enough, and four, with 62, are. And about four it is [@bionumbersvoltage2026]. A large protein in the membrane is the gate. It lets H⁺ through and puts a phosphate onto ADP for it. Volume B2 opens this machine and lets it turn.
+ATP costs about 48. So three H⁺, with 46, are a little too few, and four, with 62, are. And about four it is [@bionumbersvoltage2026]. A large protein in the membrane is the gate. It lets H⁺ through and puts a phosphate onto ADP for it. Volume B2 opens this machine and lets it turn.
 
 Here no phosphate goes from molecule to molecule before the ATP is there. The shared piece is the gate itself: no H⁺ gets through without work done. It is the second way to join two things, and P3 has it with sodium and sugar (@sec:cou-ion-gradient).
 

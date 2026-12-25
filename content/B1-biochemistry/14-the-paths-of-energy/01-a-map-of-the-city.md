@@ -84,7 +84,7 @@ Why in halves? In the middle of the ring there is a station that is the same fro
 In this count nothing gets off at a station on the way. In a real cell something does, all the time: ketoglutarate leaves the ring to become glutamate, for example. Then the ring has too few molecules, and other steps fill it up again. So a marked atom of your bread can end in a protein of yours, and it can stay there for days.
 :::
 
-People really did this with marked atoms, and this is how the ring was tested. You need a carbon atom that a counter can see among all the others. What a map says about each atom is then no longer a matter of belief.
+People have done this with marked atoms, and this is how the ring was tested. You need a carbon atom that a counter can see among all the others. What a map says about each atom is then no longer a matter of belief.
 
 ::: check chk:a-map-of-the-city
 1. On the map of @fig:nrg-check-map a cell uses only fat. Which stations have no traffic, or none that you can foretell? How many CO₂ come from one acid with 16 carbon atoms?
