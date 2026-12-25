@@ -13,6 +13,8 @@ The rotational constant B of five kinds of the straight molecule O-C-S in the lo
 | `extract/ocs-constants.csv` | The mass numbers of oxygen, carbon and sulfur, the constant B in megahertz, and its uncertainty in megahertz |
 | `extract/masses.csv` | The masses of the seven atoms in u |
 
+The checksum of `OCS.html` in `SHA256SUMS` is the one of our own copy of the page, from which we took the numbers. The server writes a few other characters into the page at each visit, so a new copy has another checksum and the same table.
+
 We changed nothing in the numbers. The table of the institute has more isotopes and more constants, which we left out.
 
 ## Uncertainty
