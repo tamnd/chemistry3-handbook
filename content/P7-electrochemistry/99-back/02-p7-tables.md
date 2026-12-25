@@ -74,7 +74,7 @@ Three more bridges between volts and the rest of chemistry:
 
 ## The cloud in water {#sec:p7-table-cloud}
 
-For a salt of two ions with one charge each. The lengths are from @eq:com-length, and the last line is the cloud beside a sheet without charge (@eq:lay-cloud-capacitance).
+For a salt of two ions with one charge each. The lengths are from @eq:com-length, and the last line is the cloud beside a sheet without charge @eq:lay-cloud-capacitance.
 
 | Molality, mol/kg | 0.0001 | 0.001 | 0.01 | 0.1 | 1 |
 | --- | --: | --: | --: | --: | --: |
@@ -97,7 +97,7 @@ One of the two short forms is always near the whole curve, except between about 
 
 ## The walk to an electrode {#sec:p7-table-walk}
 
-A partner with 1 mmol/L and $D = 7.0\times10^{-10}$ m²/s gives one electron. The voltage steps so far that all of it reacts at the metal (@eq:way-cottrell).
+A partner with 1 mmol/L and $D = 7.0\times10^{-10}$ m²/s gives one electron. The voltage steps so far that all of it reacts at the metal @eq:way-cottrell.
 
 | Time after the step, s | 0.01 | 0.1 | 1 | 10 | 100 |
 | --- | --: | --: | --: | --: | --: |
@@ -108,7 +108,7 @@ In a real beaker the last column is too small. After some tens of seconds the li
 
 ## Many zeros, one scale {#sec:p7-table-zeros}
 
-A potential needs its zero beside it. Add the number of the last column to change a potential against this electrode into one against the standard hydrogen electrode (@eq:sit-ruler).
+A potential needs its zero beside it. Add the number of the last column to change a potential against this electrode into one against the standard hydrogen electrode @eq:sit-ruler.
 
 | Measured against | Read | Add, V |
 | ---------------------------------------------- | -------------------- | ---------------- |

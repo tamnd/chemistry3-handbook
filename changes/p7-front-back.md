@@ -1,3 +1,3 @@
 - Added: The front pages of P7 with five sections and six figures, and the back pages with the answers of the test, the tables, the symbols, the words, and the pictures and data.
-- Fixed: Two sentences in P7 (what Chapter 9 computes for the plate, and the words that a reader should avoid at the end of Chapter 10), and one sign for a concentration in Chapter 9.
+- Fixed: Two sentences in P7 (what Chapter 9 computes for the plate, and the words that a reader should avoid at the end of Chapter 10), one sign for a concentration in Chapter 9, and the double brackets around 16 numbers of equations.
 - Safety: The lab of P7 Chapter 13 that measures inside a battery has the safety glasses in its list of materials and the pharmacy in its kit line.
