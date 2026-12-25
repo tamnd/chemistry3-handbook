@@ -1,0 +1,40 @@
+title: "Symmetry That Breaks"
+budget: 40
+concepts: [descent-in-symmetry, jahn-teller-theorem]
+figures:
+  - f7-12-opening-pencil-on-its-tip
+  - f7-12-three-views-blue-solution
+  - f7-12-bag-on-one-swing
+  - f7-12-octahedron-gets-long
+  - f7-12-cross-out-the-moves
+  - f7-12-table-j-column-by-hand
+  - f7-12-family-tree-of-groups
+  - f7-12-many-ways-down
+  - f7-12-check-which-group-is-left
+  - f7-12-five-levels-on-the-way
+  - f7-12-one-band-becomes-two
+  - f7-12-silent-becomes-seen
+  - f7-12-check-how-many-levels
+  - f7-12-one-electron-two-places
+  - f7-12-error-symmetry-holds
+  - f7-12-slope-at-the-start
+  - f7-12-why-not-straight-ones
+  - f7-12-slope-and-spring
+  - f7-12-three-ways-to-get-long
+  - f7-12-hat-with-three-dips
+  - f7-12-check-which-filling
+  - f7-12-fillings-in-a-row
+  - f7-12-long-and-short-bonds
+  - f7-12-mean-over-directions
+  - f7-12-error-theorem-says-how-far
+  - f7-12-top-or-valley
+  - f7-12-two-levels-that-help-each-other
+  - f7-12-square-or-rectangle
+  - f7-12-benzene-stays
+  - f7-12-crystal-that-leans
+  - f7-12-lab-soft-octahedron
+  - f7-12-problem-triangle-of-hydrogen
+  - f7-12-summary-breaks
+sims: []
+data: [F7/character-tables, F7/six-distances, F7/chloromethane-bands, F7/fundamentals]
+sources: [cccbdbchloromethane2022, cccbdbfundamentals2022, ceulemans2023, cod2009678, cod2019135, cod2204139, cod2310445, cod2310448, cod7061270, cod7231661, jahnteller1937, poisoncontrolfirstaid2026, tscheuschner1997, wikipediabariumtitanate2026, wikipediacyclobutadiene2026, wikipediajahnteller2026, wikipediametalaquo2026]
