@@ -1,0 +1,65 @@
+# P5, chapter 2. An electron in a box of 1 nm in an equal mixture of two states. The density is half the sum of the two squares, plus the product of
+# the two states times the cosine of the time. One swing takes h/(E2 - E1). The largest distance of the mean place from the middle is the
+# transition dipole, taken as a length: 8ab/(pi^2 (b^2 - a^2)^2) for one even and one odd state, else zero. The still picture is figs/P5/p5-02-mixture-sloshes.py.
+inputs:
+  - key: low
+    label: {en: "Lower state", vi: "Trạng thái thấp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: up
+    label: {en: "Levels up to the other state", vi: "Trạng thái kia cao hơn bao nhiêu mức"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Time, as a part of one swing", vi: "Thời gian, tính theo phần của một chu kì"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: swing
+    label: {en: "One swing", vi: "Một chu kì"}
+    unit: "fs"
+    digits: 2
+  - key: now
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "fs"
+    digits: 2
+  - key: place
+    label: {en: "Mean place", vi: "Vị trí trung bình"}
+    unit: "nm"
+    digits: 3
+  - key: far
+    label: {en: "Largest distance from the middle", vi: "Độ lệch lớn nhất so với điểm giữa"}
+    unit: "nm"
+    digits: 3
+say:
+  grip:
+    en: "The mean place swings. Light at this pace has a strong grip: the door is open."
+    vi: "Vị trí trung bình đung đưa. Ánh sáng có đúng nhịp này bám rất chắc: cửa mở."
+  weak:
+    en: "The mean place swings a little. The door is open, but only by a crack."
+    vi: "Vị trí trung bình chỉ đung đưa một chút. Cửa có mở, nhưng chỉ hé ra."
+  none:
+    en: "The cloud moves, but its mean place stays in the middle at each moment. Light finds no grip: the door is closed."
+    vi: "Đám mây có chuyển động, nhưng lúc nào vị trí trung bình cũng ở chính giữa. Ánh sáng không bám được: cửa đóng."
+checks:
+  - in: {low: 1, up: 1, time: 0}
+    out: {swing: 3.6660780000, now: 0.0000000000, place: 0.3198734513, far: 0.1801265487, say: grip}
+  - in: {low: 1, up: 1, time: 50}
+    out: {swing: 3.6660780000, now: 1.8330390000, place: 0.6801265487, far: 0.1801265487, say: grip}
+  - in: {low: 1, up: 2, time: 30}
+    out: {swing: 1.3747792500, now: 0.4124337750, place: 0.5000000000, far: 0.0000000000, say: none}
+  - in: {low: 1, up: 3, time: 0}
+    out: {swing: 0.7332156000, now: 0.0000000000, place: 0.4855898761, far: 0.0144101239, say: weak}
+  - in: {low: 2, up: 1, time: 25}
+    out: {swing: 2.1996468000, now: 0.5499117000, place: 0.5000000000, far: 0.1945366726, say: grip}
+  - in: {low: 3, up: 3, time: 50}
+    out: {swing: 0.4073420000, now: 0.2036710000, place: 0.5200140610, far: 0.0200140610, say: weak}
+  - in: {low: 2, up: 2, time: 10}
+    out: {swing: 0.9165195000, now: 0.0916519500, place: 0.5000000000, far: 0.0000000000, say: none}
