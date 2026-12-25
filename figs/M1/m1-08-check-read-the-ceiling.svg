@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.33pt" height="184.87pt" viewBox="0 0 309.33 184.87">
 <!-- figure m1-08-check-read-the-ceiling from figs/M1/m1-08-check-read-the-ceiling.py, function f; fig:cei-check-read -->
-<metadata id="m3-figure">{"name": "m1-08-check-read-the-ceiling", "source": "figs/M1/m1-08-check-read-the-ceiling.py", "function": "f", "labels": ["fig:cei-check-read"], "sha256": "4f66fb5f7867cbbab3deef8c20189bd9caa60af124c8e9a42539caf5e88a4a3b", "kind": "graph", "alt": "Free monomer in moles per litre, in steps of ten, against temperature from 0 to 300 degrees Celsius. The line climbs from about one ten-thousandth at 10 degrees over 0.01 at 82 degrees and 0.1 at 134 degrees to 9 at 272 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-check-read-the-ceiling", "source": "figs/M1/m1-08-check-read-the-ceiling.py", "function": "f", "labels": ["fig:cei-check-read"], "sha256": "b8d8aff408fd45993d1a8fbfe327743c7df26aee05cb2e142466e146ec27cbef", "kind": "graph", "alt": "Free monomer in moles per litre, in steps of ten, against temperature from 0 to 300 degrees Celsius. The line climbs from about one ten-thousandth at 20 degrees over 0.01 at 87 degrees and 0.1 at 134 degrees to 9 at 272 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
