@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-08-donor-lifts-the-lower-shelf from figs/I2/i2-08-donor-lifts-the-lower-shelf.py, function donor_lifts_the_lower_shelf; fig:mlo-donor -->
-<metadata id="m3-figure">{"name": "i2-08-donor-lifts-the-lower-shelf", "source": "figs/I2/i2-08-donor-lifts-the-lower-shelf.py", "function": "donor_lifts_the_lower_shelf", "labels": ["fig:mlo-donor"], "sha256": "39d0fed140335d790f2e336e5cc95ade134a5f3e773ba489fd079af8aa7cf287", "kind": "energy-profile", "alt": "Left, bonds along the line only: t2g below and e g star above, with a wide gap. Right, the full p levels of fluoride, lower than t2g. In the middle the result: a lower level near fluoride, full, and t2g pushed up. The gap to e g star is smaller. e g star has not moved."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-donor-lifts-the-lower-shelf", "source": "figs/I2/i2-08-donor-lifts-the-lower-shelf.py", "function": "donor_lifts_the_lower_shelf", "labels": ["fig:mlo-donor"], "sha256": "0922012fc27037b192743cf8b0b1ca04c3d3de91477c83706af5bcaf54622e81", "kind": "energy-profile", "alt": "Left, bonds along the line only: t2g below and e g star above, with a wide gap. Right, the full p levels of fluoride, lower than t2g. In the middle the result: a lower level near fluoride, full, and t2g pushed up. The gap to e g star is smaller. e g star has not moved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

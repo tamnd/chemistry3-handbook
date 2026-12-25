@@ -9,29 +9,29 @@ inputs:
     start: 0
 readout:
   - key: left
-    label: {en: "Steps to the left of 1", vi: "Số bước sang trái, tính từ 1"}
+    label: {en: "Steps to the left of 1", vi: "Số bậc sang trái, tính từ 1"}
     unit: ""
     digits: 0
   - key: right
-    label: {en: "Steps to the right of 1", vi: "Số bước sang phải, tính từ 1"}
+    label: {en: "Steps to the right of 1", vi: "Số bậc sang phải, tính từ 1"}
     unit: ""
     digits: 0
 say:
   atom:
     en: "An atom. A hair is six steps away, and each step makes things ten times as large."
-    vi: "Một nguyên tử. Sợi tóc cách đây sáu bước, và mỗi bước làm mọi thứ lớn gấp mười."
+    vi: "Một nguyên tử. Sợi tóc cách đây sáu bậc, và mỗi bậc làm mọi thứ lớn gấp mười."
   virus:
     en: "A virus. It is about a thousand atoms wide: three steps."
-    vi: "Một con virus. Bề ngang của nó bằng khoảng một nghìn nguyên tử: ba bước."
+    vi: "Một con virus. Bề ngang của nó bằng khoảng một nghìn nguyên tử: ba bậc."
   hair:
     en: "The width of a hair. From here to the atom there are six steps, and to the football field six again."
-    vi: "Bề dày sợi tóc. Từ đây đến nguyên tử là sáu bước, và đến sân bóng đá cũng sáu bước."
+    vi: "Bề dày sợi tóc. Từ đây đến nguyên tử là sáu bậc, và đến sân bóng đá cũng sáu bậc."
   rice:
     en: "The length of a grain of rice, nearest to a hundredth of a metre."
     vi: "Chiều dài hạt gạo, gần một phần trăm mét nhất."
   child:
     en: "One metre, a small child. No step to the left and none to the right."
-    vi: "Một mét, một em bé. Không bước nào sang trái, không bước nào sang phải."
+    vi: "Một mét, một em bé. Không bậc nào sang trái, không bậc nào sang phải."
   field:
     en: "The length of a football field, about a hundred metres."
     vi: "Chiều dài sân bóng đá, khoảng một trăm mét."

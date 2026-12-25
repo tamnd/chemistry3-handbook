@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure i2-02-cannot-reach from figs/I2/i2-02-cannot-reach.py, function cannot_reach; fig:lig-cannot-reach -->
-<metadata id="m3-figure">{"name": "i2-02-cannot-reach", "source": "figs/I2/i2-02-cannot-reach.py", "function": "cannot_reach", "labels": ["fig:lig-cannot-reach"], "sha256": "3146a9d276ae25a7dd18fa93f112abb753b722b201b1588579081d4352a03cfb", "kind": "structure", "alt": "Above, ethane-1,2-diamine on nickel: arrows from both nitrogen atoms meet at the metal, and the nitrogen atoms are 280 pm apart. Below, pyrazine, a ring of six atoms with nitrogen on the left and on the right, 278 pm apart: the arrow of each nitrogen looks outward to a metal of its own."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-cannot-reach", "source": "figs/I2/i2-02-cannot-reach.py", "function": "cannot_reach", "labels": ["fig:lig-cannot-reach"], "sha256": "d05ef2d2804c8cfe5f821371bd6df94affa459b0456272487c2b68b7b599616f", "kind": "structure", "alt": "Above, ethane-1,2-diamine on nickel: arrows from both nitrogen atoms meet at the metal, and the nitrogen atoms are 280 pm apart. Below, pyrazine, a ring of six atoms with nitrogen on the left and on the right, 278 pm apart: the arrow of each nitrogen looks outward to a metal of its own."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

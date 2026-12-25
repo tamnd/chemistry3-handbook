@@ -9,3 +9,5 @@ pages: "094304"
 doi: 10.1063/1.3478513
 open: false
 note: Only the abstract was read. The computed valley of two argon atoms has its lowest point at 3.762 Å and a depth of 99.351 cm⁻¹, which is 1.1885 kJ/mol.
+uses:
+  P6/10: "The distance and the depth of the lowest point of the pair curve of argon, from the abstract."
