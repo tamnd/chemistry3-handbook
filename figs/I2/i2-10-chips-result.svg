@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-10-chips-result from figs/I2/i2-10-chips-result.py, function result; fig:stb-chips-result -->
-<metadata id="m3-figure">{"name": "i2-10-chips-result", "source": "figs/I2/i2-10-chips-result.py", "function": "result", "labels": ["fig:stb-chips-result"], "sha256": "6591c6637fdf7692b390c9a6b17cb337fd075071a245bf29c924634a09ac1c61", "kind": "graph", "alt": "Bars for the metals with 0 to 6 chips, out of 100: about 2, 9, 23, 31, 23, 9 and 2. A dot on each bar shows the count of ways, which is nearly the same."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-chips-result", "source": "figs/I2/i2-10-chips-result.py", "function": "result", "labels": ["fig:stb-chips-result"], "sha256": "04e6fb87287fb520e4feb393bf0fe71e672f009395824022ba38ada3f4b06655", "kind": "graph", "alt": "Bars for the metals with 0 to 6 chips, out of 100: about 2, 9, 23, 31, 23, 9 and 2. A dot on each bar shows the count of ways, which is nearly the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

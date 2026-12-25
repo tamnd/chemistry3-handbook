@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-06-three-views-enol from figs/O2/o2-06-three-views-enol.py, function views; fig:alp-three-views -->
-<metadata id="m3-figure">{"name": "o2-06-three-views-enol", "source": "figs/O2/o2-06-three-views-enol.py", "function": "views", "labels": ["fig:alp-three-views"], "sha256": "4cd8147668e4fc0e974e35e6812dfdb59156bd02868d8350052a5b20db8afb35", "kind": "three-views", "alt": "Three fields. What you see: a glass with a clear liquid at rest. What the molecules do: many small keto forms of ethanal and one enol form with a red mark; an arrow says that they change. What we write: the keto form, a sign of a balance that is short to the right, and the enol form. The H atom that moves is marked in both."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-three-views-enol", "source": "figs/O2/o2-06-three-views-enol.py", "function": "views", "labels": ["fig:alp-three-views"], "sha256": "a7f23d7a9acdd00b2b3fbb033ea006c9a84facbc61cb6337643fad7c383dcc72", "kind": "three-views", "alt": "Three fields. What you see: a glass with a clear liquid at rest. What the molecules do: many small keto forms of ethanal and one enol form with a red mark; an arrow says that they change. What we write: the keto form, a sign of a balance that is short to the right, and the enol form. The H atom that moves is marked in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

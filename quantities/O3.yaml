@@ -42,6 +42,26 @@
   dim: L^-1
   unit: m^-1
   home: O3/08-isotopes-as-spies
+- symbol: k_\mathrm{A}
+  name: rate constant from the common shape to its product
+  dim: T^-1
+  unit: 1/s
+  home: O3/09-the-curtin-hammett-principle
+- symbol: k_\mathrm{B}
+  name: rate constant from the rare shape to its product
+  dim: T^-1
+  unit: 1/s
+  home: O3/09-the-curtin-hammett-principle
+- symbol: k_\mathrm{d}
+  name: rate constant from the rare shape to the common one
+  dim: T^-1
+  unit: 1/s
+  home: O3/09-the-curtin-hammett-principle
+- symbol: k_\mathrm{total}
+  name: rate constant of the loss of all shapes together
+  dim: T^-1
+  unit: 1/s
+  home: O3/09-the-curtin-hammett-principle
 - symbol: N
   name: nucleophilicity
   dim: 1

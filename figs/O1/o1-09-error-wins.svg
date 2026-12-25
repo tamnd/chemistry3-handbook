@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o1-09-error-wins from figs/O1/o1-09-error-wins.py, function wins; fig:eli-wins -->
-<metadata id="m3-figure">{"name": "o1-09-error-wins", "source": "figs/O1/o1-09-error-wins.py", "function": "wins", "labels": ["fig:eli-wins"], "sha256": "11e6e5179ae71aafdbfce61c38f57bffd025d25cb294f0cc1e499d9703933135", "kind": "particles", "alt": "Two fields of 100 dots. Left, under the words E2 wins, all 100 dots are alkene; a red cross stands beside them. Right, found: 79 dots are alkene and 21 are ether; a green hook."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-error-wins", "source": "figs/O1/o1-09-error-wins.py", "function": "wins", "labels": ["fig:eli-wins"], "sha256": "c04cb1102005e575ffce38aa9a6c6bc12d0b533ea55996dd2631c366510b1353", "kind": "particles", "alt": "Two fields of 100 dots. Left, under the words E2 wins, all 100 dots are alkene; a red cross stands beside them. Right, found: 79 dots are alkene and 21 are ether; a green hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

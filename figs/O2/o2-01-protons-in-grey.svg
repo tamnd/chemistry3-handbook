@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.78pt" height="203.12pt" viewBox="0 0 386.78 203.12">
 <!-- figure o2-01-protons-in-grey from figs/O2/o2-01-protons-in-grey.py, function grey; fig:mov-grey -->
-<metadata id="m3-figure">{"name": "o2-01-protons-in-grey", "source": "figs/O2/o2-01-protons-in-grey.py", "function": "grey", "labels": ["fig:mov-grey"], "sha256": "d45d6a852e00acb5e3dd704d82c85fad320d74517685710d1b24539fc91de86b", "kind": "mechanism", "alt": "Two rows with the same seven drawings. In the upper row each arrow has its words: an ester takes a proton, water adds, a proton goes away, a proton comes to the OCH3 group, methanol leaves, a proton goes away, and an acid is left. In the lower row the four steps of protons and the drawings between them are grey. The second arrow has the letter A and the fifth one the letter L."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-protons-in-grey", "source": "figs/O2/o2-01-protons-in-grey.py", "function": "grey", "labels": ["fig:mov-grey"], "sha256": "bbaee4357db5213a9307841372c75fd237ba6d98cfb8515fb2ecda70d42ec6b5", "kind": "mechanism", "alt": "Two rows with the same seven drawings. In the upper row each arrow has its words: an ester takes a proton, water adds, a proton goes away, a proton comes to the OCH3 group, methanol leaves, a proton goes away, and an acid is left. In the lower row the four steps of protons and the drawings between them are grey. The second arrow has the letter A and the fifth one the letter L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediabradfordassay2026
+type: web
+title: "Bradford protein assay"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Bradford_protein_assay"
+accessed: 2026-12-24
+open: true
+note: "The dye Coomassie Brilliant Blue G-250 moves its band from 465 to 595 nm when it sits on protein."
+uses:
+  B1/13: "The dye that turns blue on protein."

@@ -1,0 +1,12 @@
+key: nrc1978
+type: report
+authors: [National Research Council]
+title: "A Century of Doctorates: Data Analyses of Growth and Change"
+publisher: "National Academy of Sciences, Washington"
+year: 1978
+url: "https://files.eric.ed.gov/fulltext/ED156064.pdf"
+accessed: 2026-12-24
+open: true
+note: "Table 4 on page 17 and Figure 15 on page 19. One digit of the row for 1940 to 1944 is smudged in the scan."
+uses:
+  F6/14: "The share of women among the doctorates of the United States."
