@@ -42,8 +42,8 @@ chbFigure("melting-range", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", y = 178 - 130 * (v.t - 75) / 55, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
-      out.push('<rect class="line" fill="none" x="52" y="34" width="12" height="146" rx="6"/>', '<circle class="fill-b" cx="58" cy="184" r="11"/>');
-      out.push('<rect class="fill-b" x="56" y="' + t.f2(y) + '" width="4" height="' + t.f2(184 - y) + '"/>', text("num", 72, t.f2(y + 4), t.num(v.t, 1) + " °C", "start"));
+      out.push('<rect class="line" fill="none" x="52" y="34" width="12" height="146" rx="6"/>', '<circle class="fill-ink" cx="58" cy="184" r="11"/>');
+      out.push('<rect class="fill-ink" x="56" y="' + t.f2(y) + '" width="4" height="' + t.f2(184 - y) + '"/>', text("num", 72, t.f2(y + 4), t.num(v.t, 1) + " °C", "start"));
       [m.a, m.b, m.c].forEach(function (left, i) {
         out.push(tube(MID[i], 1 - left / 100), text("num", MID[i], 200, t.num(100 * X[i], 0) + " %"));
       });

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-08-answer-tetrahedron-sigma from figs/I2/i2-08-answer-tetrahedron-sigma.py, function answer_tetrahedron_sigma; fig:mlo-answer-tetrahedron -->
-<metadata id="m3-figure">{"name": "i2-08-answer-tetrahedron-sigma", "source": "figs/I2/i2-08-answer-tetrahedron-sigma.py", "function": "answer_tetrahedron_sigma", "labels": ["fig:mlo-answer-tetrahedron"], "sha256": "2b8c636a82894844927f3628dcabc8fc0b2bae5fa6156ac33635330545d2a412", "kind": "energy-profile", "alt": "Two columns on one scale in units of e sigma. Octahedron: three levels at 0 and two at 3. Tetrahedron: two levels at 0 and three at four thirds. The second gap is four ninths of the first."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-answer-tetrahedron-sigma", "source": "figs/I2/i2-08-answer-tetrahedron-sigma.py", "function": "answer_tetrahedron_sigma", "labels": ["fig:mlo-answer-tetrahedron"], "sha256": "57d632f9decaf56ae4cf07caa413ef05b990694f13887697e7ea05f9b14eab39", "kind": "energy-profile", "alt": "Two columns on one scale in units of e sigma. Octahedron: three levels at 0 and two at 3. Tetrahedron: two levels at 0 and three at four thirds. The second gap is four ninths of the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
