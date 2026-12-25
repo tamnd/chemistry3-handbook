@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-07-sixteen-scans from figs/F5/f5-07-smooth.py, function scans; fig:fou-sixteen-scans -->
-<metadata id="m3-figure">{"name": "f5-07-sixteen-scans", "source": "figs/F5/f5-07-smooth.py", "function": "scans", "labels": ["fig:fou-sixteen-scans"], "sha256": "5e92db2d9f0a4d501e097c0cddb5ed81a5e6bdf093bfdc371862329bd6787acc", "kind": "graph", "alt": "Three records of one weak peak. After 1 scan noise twice as high as the peak hides it. After 16 scans the noise is half as high, and the peak shows. After 256 scans it is an eighth, and the peak is clean."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-sixteen-scans", "source": "figs/F5/f5-07-smooth.py", "function": "scans", "labels": ["fig:fou-sixteen-scans"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "alt": "Three records of one weak peak. After 1 scan noise twice as high as the peak hides it. After 16 scans the noise is half as high, and the peak shows. After 256 scans it is an eighth, and the peak is clean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

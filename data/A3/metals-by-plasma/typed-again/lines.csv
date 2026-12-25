@@ -1,0 +1,9 @@
+element,line_nm,comes_from,limit_ug_per_L,guide_value_ug_per_L,interferents_in_order
+Ca,315.887,ion,30,,Co Mo Ce
+Cu,324.754,atom,5.4,1000,Mo Ti
+Fe,259.940,ion,6.2,300,none
+Mg,279.079,ion,30,,Ce
+Mn,257.610,ion,1.4,50,Ce
+Na,588.995,atom,29,,none
+Ni,231.604,ion,15,,Co Tl
+Zn,213.856,atom,1.8,5000,Ni Cu Fe
