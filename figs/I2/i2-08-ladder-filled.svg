@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-08-ladder-filled from figs/I2/i2-08-ladder-filled.py, function ladder_filled; fig:mlo-filled -->
-<metadata id="m3-figure">{"name": "i2-08-ladder-filled", "source": "figs/I2/i2-08-ladder-filled.py", "function": "ladder_filled", "labels": ["fig:mlo-filled"], "sha256": "ba00417f45c628d8c0b9263b0c85b69c404a895885cc6c883c127d589daabb16", "kind": "energy-profile", "alt": "Four ladders with electrons. Chromium(III) with six ammonia: 12 and 3, three single. Cobalt(III) with six ammonia: 12 and 6, all in t2g, none single. Cobalt(III) with six fluoride: 12 and 6, four single, with a smaller gap. Nickel(II) with six ammonia: 12 and 8, two single."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-ladder-filled", "source": "figs/I2/i2-08-ladder-filled.py", "function": "ladder_filled", "labels": ["fig:mlo-filled"], "sha256": "dbf9d460f96b98156ec0f836726b9c3111cc7b38b679212426ce07f67887fa41", "kind": "energy-profile", "alt": "Four ladders with electrons. Chromium(III) with six ammonia: 12 and 3, three single. Cobalt(III) with six ammonia: 12 and 6, all in t2g, none single. Cobalt(III) with six fluoride: 12 and 6, four single, with a smaller gap. Nickel(II) with six ammonia: 12 and 8, two single."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
