@@ -6,7 +6,7 @@ How many drops of food colour in a litre can your phone tell from plain water? N
 
 **Write down a guess.** A drop of food colour falls into a litre of water. Is one drop enough? Is half a drop?
 
-:::: lab lab:det-twenty-blanks (The smallest number of drops that your phone can see) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, safety-glasses 2 pieces, paper 2 pieces"}
+:::: lab lab:det-twenty-blanks (The smallest number of drops that your phone can see) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, safety-glasses 2 pieces, paper 2 pieces, measuring-jug 1 piece"}
 
 ::: safety {}
 
@@ -14,7 +14,7 @@ How many drops of food colour in a litre can your phone tell from plain water? N
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. What to do is in @sec:a3-first-aid.
 - **Two people, and one of them is an adult.** No child under six and no animal is in the room until all things are put away. Coloured water in a cup looks like a drink.
-- **Safety glasses** are on for both of you, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
+- **Safety glasses:** both of you wear them, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
 - **Nothing is drunk and nothing is eaten** at the table. Each cup has a label with the words "LAB, do not drink". The dropper is no toy.
 - **An old shirt:** food colour stains cloth and skin.
 - **The sun:** choose a window with no direct sun on it and no sun in sight. The camera points into the room, away from the window. Nobody looks toward the sun (@sec:a3-light).
@@ -22,7 +22,7 @@ How many drops of food colour in a litre can your phone tell from plain water? N
 - **Water and power:** the cups stand on a tray. No lamp, no plug and no cable is on the tray or beside it.
 - **The phone** runs on its battery, without a cable. It stands on something firm that cannot tip, in front of the tray and never over the water (@sec:a3-phone).
 - **A wet floor** is slippery. Wipe up each spill at once.
-- **Afterwards:** all the coloured water goes into the sink with water. Cups, jug and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
+- **Afterwards:** pour all the coloured water down the sink and rinse with water. The paper goes into the waste bin. Cups, jug and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
 
 :::
 
