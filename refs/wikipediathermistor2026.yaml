@@ -1,0 +1,11 @@
+key: wikipediathermistor2026
+type: web
+title: "Thermistor"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Thermistor
+accessed: 2026-12-24
+open: true
+note: "A resistance that falls when it gets warm."
+uses:
+  A3/01: "The bead in the tip of a kitchen thermometer."
