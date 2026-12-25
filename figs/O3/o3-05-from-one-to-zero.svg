@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-from-one-to-zero from figs/O3/o3-05-from-one-to-zero.py, function views; fig:hid-from-one-to-zero -->
-<metadata id="m3-figure">{"name": "o3-05-from-one-to-zero", "source": "figs/O3/o3-05-from-one-to-zero.py", "function": "views", "labels": ["fig:hid-from-one-to-zero"], "sha256": "3eda0723408ec405ae8a195dc0020f7bdeb6c6a4df6812b4275e3b91d9b2a50b", "kind": "graph", "alt": "A curve of the rate constant against the concentration of B. It rises, bends and comes near a ceiling at 2.0 per second. Two thin lines, one through zero and one level, cross at 0.050 mol per litre."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-from-one-to-zero", "source": "figs/O3/o3-05-from-one-to-zero.py", "function": "views", "labels": ["fig:hid-from-one-to-zero"], "sha256": "5445d44937e49fd2b99b6ba1dc56a8ee3463b2b067f13ad12536a9f30d3faa57", "kind": "graph", "alt": "A curve of the rate constant against the concentration of B. It rises, bends and comes near a ceiling at 2.0 per second. Two thin lines, one through zero and one level, cross at 0.050 mol per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.83pt" height="146.34pt" viewBox="0 0 350.83 146.34">
 <!-- figure o3-05-stopped-flow-machine from figs/O3/o3-05-stopped-flow-machine.py, function views; fig:hid-stopped-flow-machine -->
-<metadata id="m3-figure">{"name": "o3-05-stopped-flow-machine", "source": "figs/O3/o3-05-stopped-flow-machine.py", "function": "views", "labels": ["fig:hid-stopped-flow-machine"], "sha256": "b10442179100475d5cd12972dc04c28ef6a974ddf0f13bf41cec52ef71f6b385", "kind": "apparatus", "alt": "A sketch from left to right: a plate pushes two syringes, two thin pipes lead to a mixer, a channel leads through a cell with a beam of light across it, and a stop syringe ends the flow."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-stopped-flow-machine", "source": "figs/O3/o3-05-stopped-flow-machine.py", "function": "views", "labels": ["fig:hid-stopped-flow-machine"], "sha256": "45a203ee02de27526727c4d1cdbaadf21beaad859402adf2d33c98c6aebd6554", "kind": "apparatus", "alt": "A sketch from left to right: a plate pushes two syringes, two thin pipes lead to a mixer, a channel leads through a cell with a beam of light across it, and a stop syringe ends the flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

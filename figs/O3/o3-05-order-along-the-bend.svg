@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-05-order-along-the-bend from figs/O3/o3-05-order-along-the-bend.py, function views; fig:hid-order-along-the-bend -->
-<metadata id="m3-figure">{"name": "o3-05-order-along-the-bend", "source": "figs/O3/o3-05-order-along-the-bend.py", "function": "views", "labels": ["fig:hid-order-along-the-bend"], "sha256": "770689a1f96a54c12950d1b1e1c6cf819c0f2b66bb267dfb83ce2a9967341132", "kind": "graph", "alt": "A curve that falls from 1 to near 0 against the concentration of B on a logarithmic axis. It is 0.5 at 0.050 mol per litre."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-order-along-the-bend", "source": "figs/O3/o3-05-order-along-the-bend.py", "function": "views", "labels": ["fig:hid-order-along-the-bend"], "sha256": "64f8799217ebdcafd8d0e7a1d62c981a9a55fff334e1d6483b094d7b46532e10", "kind": "graph", "alt": "A curve that falls from 1 to near 0 against the concentration of B on a logarithmic axis. It is 0.5 at 0.050 mol per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

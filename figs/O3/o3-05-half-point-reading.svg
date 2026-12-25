@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure o3-05-half-point-reading from figs/O3/o3-05-half-point-reading.py, function views; fig:hid-half-point-reading -->
-<metadata id="m3-figure">{"name": "o3-05-half-point-reading", "source": "figs/O3/o3-05-half-point-reading.py", "function": "views", "labels": ["fig:hid-half-point-reading"], "sha256": "02970e67943e2a54683b8a6dbcb748eae8250779cd3f1564f7e18d48ba0c7ff0", "kind": "graph", "alt": "The bent curve with four numbered steps: up to the ceiling, down to half of it, across to the curve, and down to 0.050 mol per litre on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-half-point-reading", "source": "figs/O3/o3-05-half-point-reading.py", "function": "views", "labels": ["fig:hid-half-point-reading"], "sha256": "e40dc3857567ac43b02d591b9361a5173857e58b3ee6220296baa62f9a85112e", "kind": "graph", "alt": "The bent curve with four numbered steps: up to the ceiling, down to half of it, across to the curve, and down to 0.050 mol per litre on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

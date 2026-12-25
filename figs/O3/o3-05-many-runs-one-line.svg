@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.84pt" height="162.27pt" viewBox="0 0 364.84 162.27">
 <!-- figure o3-05-many-runs-one-line from figs/O3/o3-05-many-runs-one-line.py, function views; fig:hid-many-runs -->
-<metadata id="m3-figure">{"name": "o3-05-many-runs-one-line", "source": "figs/O3/o3-05-many-runs-one-line.py", "function": "views", "labels": ["fig:hid-many-runs"], "sha256": "d8860e6028d7306a92663e4c65a40e94534d78ec608878d86305dcb5276cc52c", "kind": "graph", "alt": "Two graphs. Left: three falling straight lines on a logarithmic scale for 0.040, 0.080 and 0.120 mol per litre of B. Right: six points on a line through zero with the slope 0.040."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-many-runs-one-line", "source": "figs/O3/o3-05-many-runs-one-line.py", "function": "views", "labels": ["fig:hid-many-runs"], "sha256": "96b131da629908544a8b4156c8189fe4b2a9c328ea2f809c152bbc508c1df9cb", "kind": "graph", "alt": "Two graphs. Left: three falling straight lines on a logarithmic scale for 0.040, 0.080 and 0.120 mol per litre of B. Right: six points on a line through zero with the slope 0.040."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

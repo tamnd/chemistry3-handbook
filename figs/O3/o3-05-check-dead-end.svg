@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure o3-05-check-dead-end from figs/O3/o3-05-check-dead-end.py, function views; fig:hid-check-dead-end -->
-<metadata id="m3-figure">{"name": "o3-05-check-dead-end", "source": "figs/O3/o3-05-check-dead-end.py", "function": "views", "labels": ["fig:hid-check-dead-end"], "sha256": "c562c44394d71029c97623fc29aa6860f38128ed176eea3f7f2da15564ec6430", "kind": "map", "alt": "Three maps. Map 1: A plus B in balance with X, and X leads to P. Map 2: X in balance with A plus B, and A plus B leads to P. Map 3: A in balance with X, and X plus B leads to P."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-check-dead-end", "source": "figs/O3/o3-05-check-dead-end.py", "function": "views", "labels": ["fig:hid-check-dead-end"], "sha256": "5d041e4f8ff0715ddd9adc6eb539264bc35fff2f5e140dd3d1a26614a23f137e", "kind": "map", "alt": "Three maps. Map 1: A plus B in balance with X, and X leads to P. Map 2: X in balance with A plus B, and A plus B leads to P. Map 3: A in balance with X, and X plus B leads to P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure o3-05-check-which-in-excess from figs/O3/o3-05-check-which-in-excess.py, function views; fig:hid-check-which -->
-<metadata id="m3-figure">{"name": "o3-05-check-which-in-excess", "source": "figs/O3/o3-05-check-which-in-excess.py", "function": "views", "labels": ["fig:hid-check-which"], "sha256": "ac24b871bd3faa0136d71c09da9abae2097d053adec63430ea431732a6ec2173", "kind": "graph", "alt": "Two runs on a logarithmic scale. Run 1 falls on a straight line. Run 2 starts in the same way and then bends upwards."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-check-which-in-excess", "source": "figs/O3/o3-05-check-which-in-excess.py", "function": "views", "labels": ["fig:hid-check-which"], "sha256": "9e37d15eca91b23d083921b9daa7bd3ce0d076b587dd9a51b82be33aa5baff56", "kind": "graph", "alt": "Two runs on a logarithmic scale. Run 1 falls on a straight line. Run 2 starts in the same way and then bends upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

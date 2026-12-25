@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure o3-05-opening-ticket-window from figs/O3/o3-05-opening-ticket-window.py, function views; fig:hid-opening-ticket-window -->
-<metadata id="m3-figure">{"name": "o3-05-opening-ticket-window", "source": "figs/O3/o3-05-opening-ticket-window.py", "function": "views", "labels": ["fig:hid-opening-ticket-window"], "sha256": "0d10feef05b48f335d65f9ae7e3427d3440d539955330bfca75fecf01068c0f0", "kind": "drawing", "alt": "A drawing in two parts. On the left one person stands at a ticket window and the clerk waits. On the right a long row of people stands at the same window."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-opening-ticket-window", "source": "figs/O3/o3-05-opening-ticket-window.py", "function": "views", "labels": ["fig:hid-opening-ticket-window"], "sha256": "95fab1ae35378e6363b43cc2dba8c3c0c69933db25765a95e9a2c042f31c811c", "kind": "drawing", "alt": "A drawing in two parts. On the left one person stands at a ticket window and the clerk waits. On the right a long row of people stands at the same window."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure o3-05-product-as-a-brake from figs/O3/o3-05-product-as-a-brake.py, function views; fig:hid-product-as-a-brake -->
-<metadata id="m3-figure">{"name": "o3-05-product-as-a-brake", "source": "figs/O3/o3-05-product-as-a-brake.py", "function": "views", "labels": ["fig:hid-product-as-a-brake"], "sha256": "480bae0c47b4bbb3c6841f32fc0beb57478105362c9135abae2d697a50f157ff", "kind": "graph", "alt": "What is left against k1 times time. A dashed straight line is a plain first-order run. The full curve starts with the same slope and then bends upwards."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-product-as-a-brake", "source": "figs/O3/o3-05-product-as-a-brake.py", "function": "views", "labels": ["fig:hid-product-as-a-brake"], "sha256": "72aaccb612cdfcdf0cbd2544ac3629dec86d19772ca25140f2acc0d409ea6f76", "kind": "graph", "alt": "What is left against k1 times time. A dashed straight line is a plain first-order run. The full curve starts with the same slope and then bends upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

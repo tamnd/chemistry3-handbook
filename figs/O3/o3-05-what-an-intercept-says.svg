@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-05-what-an-intercept-says from figs/O3/o3-05-what-an-intercept-says.py, function views; fig:hid-intercept -->
-<metadata id="m3-figure">{"name": "o3-05-what-an-intercept-says", "source": "figs/O3/o3-05-what-an-intercept-says.py", "function": "views", "labels": ["fig:hid-intercept"], "sha256": "54d8f515795534d7dd8c0fb23b43dd33f4f0f1831a73d69b3760549799def09b", "kind": "graph", "alt": "Points with a rising straight line that meets the vertical axis at 1.5 times ten to the minus three per second. The part under this height belongs to a second way without B."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-what-an-intercept-says", "source": "figs/O3/o3-05-what-an-intercept-says.py", "function": "views", "labels": ["fig:hid-intercept"], "sha256": "1115d9a85ef18a14381cb433c5e9404f959135e46c1bb0871afcb5fbb923bd4f", "kind": "graph", "alt": "Points with a rising straight line that meets the vertical axis at 1.5 times ten to the minus three per second. The part under this height belongs to a second way without B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

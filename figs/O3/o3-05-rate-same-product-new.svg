@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o3-05-rate-same-product-new from figs/O3/o3-05-rate-same-product-new.py, function views; fig:hid-rate-same-product-new -->
-<metadata id="m3-figure">{"name": "o3-05-rate-same-product-new", "source": "figs/O3/o3-05-rate-same-product-new.py", "function": "views", "labels": ["fig:hid-rate-same-product-new"], "sha256": "f0fe7c4c2836cdd0b3b98f2b01d54142061f7230ad4f7689c84188a12f462561", "kind": "graph", "alt": "Two lines against the chloride concentration from 0 to 0.050 mol per litre. The rate stays level at 100 percent. The share of the product with chloride rises from 0 over 50 percent at 0.0076 to 87 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-rate-same-product-new", "source": "figs/O3/o3-05-rate-same-product-new.py", "function": "views", "labels": ["fig:hid-rate-same-product-new"], "sha256": "782ad60c9fdea9cdba6fa5b4819c31d04deee1ae971c8e03af21f2d3891eb2c1", "kind": "graph", "alt": "Two lines against the chloride concentration from 0 to 0.050 mol per litre. The rate stays level at 100 percent. The share of the product with chloride rises from 0 over 50 percent at 0.0076 to 87 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

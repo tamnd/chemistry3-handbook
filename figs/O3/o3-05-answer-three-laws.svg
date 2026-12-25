@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.73pt" height="142.94pt" viewBox="0 0 345.73 142.94">
 <!-- figure o3-05-answer-three-laws from figs/O3/o3-05-answer-three-laws.py, function views; fig:hid-answer-three-laws -->
-<metadata id="m3-figure">{"name": "o3-05-answer-three-laws", "source": "figs/O3/o3-05-answer-three-laws.py", "function": "views", "labels": ["fig:hid-answer-three-laws"], "sha256": "3249e3318542c15d8e0265706b34846b311c39a91614cf17d1a1b9cf0de1e780", "kind": "graph", "alt": "The same three sets with their curves: a level line for U, a bend with the ceiling 4.0 for V, and a line through zero for W."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-answer-three-laws", "source": "figs/O3/o3-05-answer-three-laws.py", "function": "views", "labels": ["fig:hid-answer-three-laws"], "sha256": "ec88c3e5c5d68a001e900463a32a3cf2febc62637b72185c7556897a669d2693", "kind": "graph", "alt": "The same three sets with their curves: a level line for U, a bend with the ceiling 4.0 for V, and a line through zero for W."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

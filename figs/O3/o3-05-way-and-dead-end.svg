@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-05-way-and-dead-end from figs/O3/o3-05-way-and-dead-end.py, function views; fig:hid-way-and-dead-end -->
-<metadata id="m3-figure">{"name": "o3-05-way-and-dead-end", "source": "figs/O3/o3-05-way-and-dead-end.py", "function": "views", "labels": ["fig:hid-way-and-dead-end"], "sha256": "2c7412bfe8fa9ecb66d92d699fc1dabca5f5b668e7bac48d6b92808c3e3552e4", "kind": "map", "alt": "Two maps. In model A the pair AB stands between A plus B and the product P. In model B the pair stands beside the way, and P comes from A plus B in one step."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-way-and-dead-end", "source": "figs/O3/o3-05-way-and-dead-end.py", "function": "views", "labels": ["fig:hid-way-and-dead-end"], "sha256": "999d1a3efdfbb8ae72af70ace06929b0ad9d03536b8c8b654ddc574d0d15ee57", "kind": "map", "alt": "Two maps. In model A the pair AB stands between A plus B and the product P. In model B the pair stands beside the way, and P comes from A plus B in one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

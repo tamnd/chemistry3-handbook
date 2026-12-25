@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure o3-05-when-nothing-slows from figs/O3/o3-05-when-nothing-slows.py, function views; fig:hid-when-nothing-slows -->
-<metadata id="m3-figure">{"name": "o3-05-when-nothing-slows", "source": "figs/O3/o3-05-when-nothing-slows.py", "function": "views", "labels": ["fig:hid-when-nothing-slows"], "sha256": "25f8c9bfbe83213fcbedf3ecb5c4bf2b6576b915bee8386263e38a33714b040a", "kind": "particles", "alt": "Two pictures of one flask with added chloride. On the left the bond opens and closes in one step with a solvent molecule, and no cation is there. On the right a cation has a solvent molecule at its side, and the chlorides are far away."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-when-nothing-slows", "source": "figs/O3/o3-05-when-nothing-slows.py", "function": "views", "labels": ["fig:hid-when-nothing-slows"], "sha256": "19b06ebd0320a95cf82dd0bff7c370c8318031240f3e570f6e87ff603de4bdaf", "kind": "particles", "alt": "Two pictures of one flask with added chloride. On the left the bond opens and closes in one step with a solvent molecule, and no cation is there. On the right a cation has a solvent molecule at its side, and the chlorides are far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.43pt" height="140.67pt" viewBox="0 0 361.43 140.67">
 <!-- figure o3-05-full-and-empty from figs/O3/o3-05-full-and-empty.py, function views; fig:hid-full-and-empty -->
-<metadata id="m3-figure">{"name": "o3-05-full-and-empty", "source": "figs/O3/o3-05-full-and-empty.py", "function": "views", "labels": ["fig:hid-full-and-empty"], "sha256": "a104101b1eeb1ca412b09fbdfb3d5ac55854337708def0d74b83497972bca543", "kind": "particles", "alt": "Three boxes with twelve dark circles A each. In the first two of them carry an open circle B, in the second six, in the third ten."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-full-and-empty", "source": "figs/O3/o3-05-full-and-empty.py", "function": "views", "labels": ["fig:hid-full-and-empty"], "sha256": "c86317fff667dc177b18e8afc8c96e5d1d835f16da6a6b33853bba0e2c75d2f3", "kind": "particles", "alt": "Three boxes with twelve dark circles A each. In the first two of them carry an open circle B, in the second six, in the third ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

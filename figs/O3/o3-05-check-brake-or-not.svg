@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-05-check-brake-or-not from figs/O3/o3-05-check-brake-or-not.py, function views; fig:hid-check-brake -->
-<metadata id="m3-figure">{"name": "o3-05-check-brake-or-not", "source": "figs/O3/o3-05-check-brake-or-not.py", "function": "views", "labels": ["fig:hid-check-brake"], "sha256": "dcafdb9132ab6486c7027adb92b1518b7a73d5ba3c784d2fe546035ae1c0dbf6", "kind": "graph", "alt": "Three sets of points against added chloride from 0 to 0.050 mol per litre. Compound 1 falls to about a third. Compound 2 stays at 1. Compound 3 rises by a few percent."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-check-brake-or-not", "source": "figs/O3/o3-05-check-brake-or-not.py", "function": "views", "labels": ["fig:hid-check-brake"], "sha256": "9abb9d0355c92e7ec0281eae4bdf8acf3e9b132b924d5608f834b5c0909a198c", "kind": "graph", "alt": "Three sets of points against added chloride from 0 to 0.050 mol per litre. Compound 1 falls to about a third. Compound 2 stays at 1. Compound 3 rises by a few percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

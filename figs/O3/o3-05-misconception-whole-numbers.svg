@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-misconception-whole-numbers from figs/O3/o3-05-misconception-whole-numbers.py, function views; fig:hid-misconception-whole-numbers -->
-<metadata id="m3-figure">{"name": "o3-05-misconception-whole-numbers", "source": "figs/O3/o3-05-misconception-whole-numbers.py", "function": "views", "labels": ["fig:hid-misconception-whole-numbers"], "sha256": "cf7f235704f56d383a9b16f3f1bc2ed893844804a8196b7ff0d2a7005b392dd4", "kind": "graph", "alt": "A bent curve on two logarithmic axes with three small triangles. Their slopes are 0.8, 0.6 and 0.3 from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-misconception-whole-numbers", "source": "figs/O3/o3-05-misconception-whole-numbers.py", "function": "views", "labels": ["fig:hid-misconception-whole-numbers"], "sha256": "fdb520075a2b9953a39dc7f79eb847c06718b2930b09c2097dc3d48f1bafee6e", "kind": "graph", "alt": "A bent curve on two logarithmic axes with three small triangles. Their slopes are 0.8, 0.6 and 0.3 from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

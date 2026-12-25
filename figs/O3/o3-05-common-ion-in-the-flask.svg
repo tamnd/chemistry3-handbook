@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-common-ion-in-the-flask from figs/O3/o3-05-common-ion-in-the-flask.py, function views; fig:hid-common-ion-in-the-flask -->
-<metadata id="m3-figure">{"name": "o3-05-common-ion-in-the-flask", "source": "figs/O3/o3-05-common-ion-in-the-flask.py", "function": "views", "labels": ["fig:hid-common-ion-in-the-flask"], "sha256": "cdf1ea745cd72af9cf90b3825f65556f3b10a4d5a69002d8a2bdfd5e7ffe23aa", "kind": "particles", "alt": "In the middle a cation R plus. On its left four chloride ions and an arrow back to R-Cl. On its right many small solvent molecules and an arrow on to the product."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-common-ion-in-the-flask", "source": "figs/O3/o3-05-common-ion-in-the-flask.py", "function": "views", "labels": ["fig:hid-common-ion-in-the-flask"], "sha256": "40f9f56d951ff98f39a8bb4a89b7d8e69986542b1f13483c10ddb857f25ac045", "kind": "particles", "alt": "In the middle a cation R plus. On its left four chloride ions and an arrow back to R-Cl. On its right many small solvent molecules and an arrow on to the product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
