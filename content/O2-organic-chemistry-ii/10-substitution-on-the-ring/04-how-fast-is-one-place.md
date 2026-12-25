@@ -60,7 +60,7 @@ $$ r = \frac{2 f_o + 2 f_m + f_p}{6}. $$ {#eq:dir-speed}
 **The factors of toluene.** *Toluene exchanges hydrogen 150 times as fast as benzene. The shares are 48.7 % ortho, 1.36 % meta and 50.0 % para. What is the factor of each place?*
 
 *Solution.* With @eq:dir-factor,
-$$ f_o = \frac{6 \times 150 \times 0.487}{2} = 219, \qquad f_m = \frac{6 \times 150 \times 0.0136}{2} = 6.1, \qquad f_p = 6 \times 150 \times 0.500 = 450. $$
+$$ f_o = \frac{6 \times 150 \times \qty{0.487}{}}{2} = 219, \qquad f_m = \frac{6 \times 150 \times \qty{0.0136}{}}{2} = \qty{6.1}{}, \qquad f_p = 6 \times 150 \times \qty{0.500}{} = 450. $$
 
 *Check.* These are the numbers of Taylor's table: 219, 6.1 and 450 [@taylor1968]. In truth he measured them directly, one place after the other, and we worked out the shares and the 150 from them with @eq:dir-speed. So the check shows only that our two equations fit together.
 :::
@@ -76,7 +76,7 @@ And here is a small thing that our nine drawings did not promise. Why does methy
 Anisole has a larger surprise at the same place. Oxygen pulls, and no drawing lets its pair reach the plus from *meta*. From the pull by itself you would expect a factor below 1. But 3.3 was measured. So even there a little of the pair must arrive, more than the pull takes away. This is a guess with a reason, and not a proof.
 
 A factor can be turned into a height. You did it in O1 with two rates (@der:hil-ratio-from-difference). The factors were measured at 70 °C, so the sum needs this temperature. A factor of 450 means a pass that is
-$$ RT \ln 450 = 2.853 \times 6.11 = 17.4 \text{ kJ/mol} $$
+$$ RT \ln 450 = \qty{2.853}{} \times \qty{6.11}{} = \qty{17.4}{kJ/mol} $$
 lower than for one place of benzene. For *ortho* it is 15.4, and for *meta* 5.2. For anisole the *para* pass is lower by 34.7 kJ/mol. For chlorobenzene *para* is higher by 5.2 and *meta* by 19.7. These few kilojoules make all the difference between one product and another.
 
 ::: figure fig:dir-slider {fig=o2-10-factor-slider width=1 interactive=factor-slider}

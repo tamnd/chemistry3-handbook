@@ -70,7 +70,7 @@ In Chapter 9 the calm of benzene was worth about 150 kJ/mol. In step one the rin
 **The bill of step one.** *A hydrogen ion comes to cyclohexene in the gas and gives a cation. This sets 784.5 kJ/mol free. With benzene it is 750.4 kJ/mol [@linstrom2026]. What does the ring lose, and what does it get back?*
 
 *Solution.* Suppose for a moment that benzene had no calm. Then it would start about 150 kJ/mol higher. The ion at the end is the same, so the step would set free
-$$ 750.4 + 150 = 900 \text{ kJ/mol}. $$
+$$ \qty{750.4}{} + 150 = \qty{900}{kJ/mol}. $$
 This is 116 kJ/mol more than cyclohexene gives, for $900 - 784.5 = 116$. Where does this come from? The cation from cyclohexene has its plus on one carbon atom. The ion of the ring shares it among three. So the sharing is worth about 116 kJ/mol.
 
 The bill is then: 150 lost, 116 gained, and $150 - 116 = 34$ kJ/mol to pay.
@@ -91,10 +91,10 @@ The way over two passes. The first is the high one, because the calm is lost the
 In the valley the ion has a choice. A bromide ion could come and bind to one of the poor carbon atoms. That would be the second half of an addition, as with an alkene (@sec:alk-bridge). Why does it lose H instead?
 
 Let us count both ways to the end, for the gases. The heats of formation of the four substances of our equation are +82.9 for benzene, +30.9 for bromine gas, +105.4 for bromobenzene and −36.3 for hydrogen bromide, all in kJ/mol [@linstrom2026; @cccbdbbromobenzene2022]. So the substitution has
-$$ \Delta H = (105.4 - 36.3) - (82.9 + 30.9) = -44.7 \text{ kJ/mol}. $$
+$$ \Delta H = (\qty{105.4}{} - \qty{36.3}{}) - (\qty{82.9}{} + \qty{30.9}{}) = \qty{-44.7}{kJ/mol}. $$
 
 For the addition there is no measured number, and we have to estimate. From the heats of formation, the first $\ce{H2}$ on benzene costs 21.7 kJ/mol, while on cyclohexene it sets 118.8 free. Bromine on cyclohexene sets 140.7 free [@linstrom2026]. This is 21.9 more than $\ce{H2}$ gives. If the same holds on the ring, the addition of one $\ce{Br2}$ to benzene has
-$$ \Delta H \approx +21.7 - 21.9 = -0.2 \text{ kJ/mol}, $$
+$$ \Delta H \approx +\qty{21.7}{} - \qty{21.9}{} = \qty{-0.2}{kJ/mol}, $$
 which is nothing. All that a new pair of C−Br bonds brings is used up to pay for the calm.
 
 ::: figure fig:dir-add-or-replace {fig=o2-10-add-or-replace width=1}
