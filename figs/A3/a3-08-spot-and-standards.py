@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-row. Four standards and an unknown on one plate."""
 
 from _a3_08 import FIRST, GREY, PAPER, PENCIL, model, oval, page, words
-
 from chb.figlib import FULL, figure
 
 H = 2.9

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-08-one-molecule-diary from figs/A3/a3-08-one-molecule-diary.py, function one; fig:ppr-diary -->
-<metadata id="m3-figure">{"name": "a3-08-one-molecule-diary", "source": "figs/A3/a3-08-one-molecule-diary.py", "function": "one", "labels": ["fig:ppr-diary"], "sha256": "d14429a036a575d328487f335b29ec4fd09cd8aacc476d972dbd6f481c9c27cc", "kind": "graph", "alt": "Way against time for 15 minutes. A dashed line for the water rises evenly to 60 mm. The way of one molecule is a staircase below it: its rising pieces are parallel to the dashed line, and its twelve level pieces have very different lengths. It ends at 24 mm."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-one-molecule-diary", "source": "figs/A3/a3-08-one-molecule-diary.py", "function": "one", "labels": ["fig:ppr-diary"], "sha256": "a12058143fa0eac6fd254d85412a53f198d1462c0bd614bc69403752aa80905c", "kind": "graph", "alt": "Way against time for 15 minutes. A dashed line for the water rises evenly to 60 mm. The way of one molecule is a staircase below it: its rising pieces are parallel to the dashed line, and its twelve level pieces have very different lengths. It ends at 24 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

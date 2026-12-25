@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-change. The shares of two substances against the share of water, crossing at one half."""
 
 from _a3_08 import FIRST, GREY, SECOND, math, model, np, oval, page, plot, spot, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 3.3
@@ -19,10 +18,9 @@ def change(c):
     words(c, 5.5, 0.8, "in the liquid")
     for k, ink, dash in ((6, FIRST, "solid"), (2, SECOND, "densely dashed")):
         c.path([spot(f, x, share(x, k)) for x in np.linspace(0, 1, 80)], color=ink, width=2.0, dash=dash)
-    words(c, *spot(f, 0.98, 0.90), "1", FIRST, "left")
     p = spot(f, 0.72, 0.9)
     words(c, p[0], p[1], "substance 1", FIRST, "left")
-    p = spot(f, 0.98, 0.62)
+    p = spot(f, 0.83, 0.42)
     words(c, p[0], p[1], "substance 2", SECOND, "left")
     for j, (x, t) in enumerate(((0.15, "A"), (0.5, "B"), (0.85, "C"))):
         c.segment(spot(f, x, 0), spot(f, x, 1), color=GREY, width=0.9, dash="dashed")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-08-problem-spot-with-tail from figs/A3/a3-08-problem-spot-with-tail.py, function comet; fig:ppr-comet -->
-<metadata id="m3-figure">{"name": "a3-08-problem-spot-with-tail", "source": "figs/A3/a3-08-problem-spot-with-tail.py", "function": "comet", "labels": ["fig:ppr-comet"], "sha256": "271ef5759cb901bd95db05264b2101a78a90e7520556753cc484098f9626f04e", "kind": "drawing", "alt": "A plate with three lanes, with the amounts 1, 3 and 30. The spots of 1 and 3 are round and stand at 0.40. The spot of 30 is a comet: its dark round head is at 0.62, and a pale tail reaches down to 0.40."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-problem-spot-with-tail", "source": "figs/A3/a3-08-problem-spot-with-tail.py", "function": "comet", "labels": ["fig:ppr-comet"], "sha256": "972102ae040dac365d9f1d946e0eb755b74ce4de5a20a08db9b03a91655bdaa4", "kind": "drawing", "alt": "A plate with three lanes, with the amounts 1, 3 and 30. The spots of 1 and 3 are round and stand at 0.40. The spot of 30 is a comet: its dark round head is at 0.62, and a pale tail reaches down to 0.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

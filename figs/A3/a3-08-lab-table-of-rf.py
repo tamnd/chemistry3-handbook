@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-lab-sheet. The empty sheet for one person."""
 
 from _a3_08 import GREY, field, lines, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.3

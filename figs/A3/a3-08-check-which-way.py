@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-check-way. A plate of silica with three substances of different polarity."""
 
 from _a3_08 import FIRST, SECOND, THIRD, lines, model, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 2.9

@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-diary. A way of twelve stops with chance lengths, and the way of the water."""
 
 from _a3_08 import FIRST, WATER, diary, model, page, plot, spot, words
-
 from chb.figlib import FULL, figure
 
 H = 3.4

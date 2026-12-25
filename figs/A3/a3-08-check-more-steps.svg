@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-08-check-more-steps from figs/A3/a3-08-check-more-steps.py, function steps; fig:ppr-check-steps -->
-<metadata id="m3-figure">{"name": "a3-08-check-more-steps", "source": "figs/A3/a3-08-check-more-steps.py", "function": "steps", "labels": ["fig:ppr-check-steps"], "sha256": "bf4a48e89802190f0d52b53050e3c96f897d65dc47054ba9b0cc23239b814ef9", "kind": "drawing", "alt": "Two strips of 60 mm. On both the blue spot is at 24 mm and the ochre one at 36 mm. On strip A the spots are high and nearly touch each other. On strip B they are flat and have a wide gap."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-check-more-steps", "source": "figs/A3/a3-08-check-more-steps.py", "function": "steps", "labels": ["fig:ppr-check-steps"], "sha256": "c61020bac4e3bd8bf59690233bb519a1222cfdf467188d143621bdb666e2dd3c", "kind": "drawing", "alt": "Two strips of 60 mm. On both the blue spot is at 24 mm and the ochre one at 36 mm. On strip A the spots are high and nearly touch each other. On strip B they are flat and have a wide gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

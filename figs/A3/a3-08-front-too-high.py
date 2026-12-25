@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-late. Two marks for the front, 60 and 63 mm."""
 
 from _a3_08 import FIRST, GREY, PENCIL, RIGHT, SECOND, WATER, WRONG, measure, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 3.3

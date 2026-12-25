@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-lab-strip. A strip of the lab before and after the run."""
 
 from _a3_08 import BROWN, FIRST, PENCIL, SECOND, measure, oval, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 3.4

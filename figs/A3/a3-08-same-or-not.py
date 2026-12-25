@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-same. The hill of the differences for two people with 0.02 each."""
 
 from _a3_08 import FIRST, GREY, UNDER, WRONG, bell, math, np, page, plot, spot, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.0

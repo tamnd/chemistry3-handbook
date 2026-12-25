@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.44pt" height="241.27pt" viewBox="0 0 356.44 241.27">
 <!-- figure a3-08-lab-strip-with-marks from figs/A3/a3-08-lab-strip-with-marks.py, function two; fig:ppr-lab-strip -->
-<metadata id="m3-figure">{"name": "a3-08-lab-strip-with-marks", "source": "figs/A3/a3-08-lab-strip-with-marks.py", "function": "two", "labels": ["fig:ppr-lab-strip"], "sha256": "6ef50c816b5667e0274b1d2c0ee4a4656ecd682c65276b1f4c0f00b42218b504", "kind": "drawing", "alt": "Two strips, 2 cm wide and 10 cm long. The left one has the words salt 1 at its upper end, a pencil line 2 cm above its lower end, and a brown spot on it. The right one has a pencil mark for the front and two example spots, with arrows from the line to the middle of each and to the front."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-lab-strip-with-marks", "source": "figs/A3/a3-08-lab-strip-with-marks.py", "function": "two", "labels": ["fig:ppr-lab-strip"], "sha256": "608e211d396830f612197a9ebf3a16a6e739d57246c77b9df8c12216a28faac6", "kind": "drawing", "alt": "Two strips, 2 cm wide and 10 cm long. The left one has the words salt 1 at its upper end, a pencil line 2 cm above its lower end, and a brown spot on it. The right one has a pencil mark for the front and two example spots, with arrows from the line to the middle of each and to the front."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

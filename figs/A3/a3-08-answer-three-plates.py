@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-answer-plates. The same plates with the three substances in colours and joined by lines."""
 
 from _a3_08 import FIRST, SECOND, THIRD, model, oval, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 2.8

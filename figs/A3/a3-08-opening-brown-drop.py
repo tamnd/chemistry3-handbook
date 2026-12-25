@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-opening. One strip at four times: the front follows the square root of the time, and each colour its share."""
 
 from _a3_08 import BROWN, FIRST, SECOND, THIRD, WATER, field, math, model, oval, page, strip, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.6

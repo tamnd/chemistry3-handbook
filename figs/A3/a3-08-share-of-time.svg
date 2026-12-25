@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a3-08-share-of-time from figs/A3/a3-08-share-of-time.py, function share; fig:ppr-share -->
-<metadata id="m3-figure">{"name": "a3-08-share-of-time", "source": "figs/A3/a3-08-share-of-time.py", "function": "share", "labels": ["fig:ppr-share"], "sha256": "88ba27ca52de11c2e3ae655074947a0ba5e21e7903831d9020aad2accdd47bd7", "kind": "particles", "alt": "Left: two gaps between fibres. In the upper one eight of ten ochre molecules are in the moving water and two sit on the fibres. In the lower one four of ten blue molecules are in the water and six sit. Right: a strip with the front at 1, the ochre spot at 0.8 and the blue spot at 0.4 of the way."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-share-of-time", "source": "figs/A3/a3-08-share-of-time.py", "function": "share", "labels": ["fig:ppr-share"], "sha256": "1e0caa7cd44efa8feff47ec2bbd13c56f88eac9d029d3e1d5aecdb6c43e155eb", "kind": "particles", "alt": "Left: two gaps between fibres. In the upper one eight of ten ochre molecules are in the moving water and two sit on the fibres. In the lower one four of ten blue molecules are in the water and six sit. Right: a strip with the front at 1, the ochre spot at 0.8 and the blue spot at 0.4 of the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

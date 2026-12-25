@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-silica. A wall of silica with OH groups, a guest that sits and one that passes."""
 
 from _a3_08 import FIRST, SECOND, WATER, math, model, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.1

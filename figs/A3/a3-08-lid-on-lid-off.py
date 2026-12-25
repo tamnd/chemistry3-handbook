@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-lid. A closed and an open cup with their strips."""
 
 from _a3_08 import FIRST, SECOND, WATER, cup, model, page, strip, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.5

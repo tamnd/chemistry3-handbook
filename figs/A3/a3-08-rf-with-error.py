@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-bars. Three strips with the bars of the ruler and the scatter of the three."""
 
 from _a3_08 import FIRST, GREY, SECOND, field, lines, math, model, np, page, plot, spot, tint
-
 from chb.figlib import FULL, figure
 
 H = 3.1

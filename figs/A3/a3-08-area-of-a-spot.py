@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-bend. Darkness 1 - R against the amount, from Kubelka and Munk with K/S = 0.2 for one unit."""
 
 from _a3_08 import FIRST, GREY, math, model, np, oval, page, plot, spot, words
-
 from chb.figlib import FULL, figure
 
 H = 3.2

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-08-misconception-light-goes-far from figs/A3/a3-08-misconception-light-goes-far.py, function wrong; fig:ppr-wrong-light -->
-<metadata id="m3-figure">{"name": "a3-08-misconception-light-goes-far", "source": "figs/A3/a3-08-misconception-light-goes-far.py", "function": "wrong", "labels": ["fig:ppr-wrong-light"], "sha256": "2c20b4b9da2142d229be5f6f2947118b1a376f875d2d87778a827f731f1bd268", "kind": "particles", "alt": "A fibre with OH groups at the bottom. A small blue molecule with three OH groups is bound to it by three dashed bonds and is far behind. A large ochre molecule without polar groups floats far ahead with an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-misconception-light-goes-far", "source": "figs/A3/a3-08-misconception-light-goes-far.py", "function": "wrong", "labels": ["fig:ppr-wrong-light"], "sha256": "ec4c195a706d5ff4a68e6769831187afe3a0332a41f5ae1fb9c358bf98d5e5a8", "kind": "particles", "alt": "A fibre with OH groups at the bottom. A small blue molecule with three OH groups is bound to it by three dashed bonds and is far behind. A large ochre molecule without polar groups floats far ahead with an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

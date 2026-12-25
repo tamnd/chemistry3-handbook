@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-08-check-same-spot from figs/A3/a3-08-check-same-spot.py, function pairs; fig:ppr-check-same -->
-<metadata id="m3-figure">{"name": "a3-08-check-same-spot", "source": "figs/A3/a3-08-check-same-spot.py", "function": "pairs", "labels": ["fig:ppr-check-same"], "sha256": "a24bf2f1b5517773d0ec65cf1253ffea75accd3d08def6a5d456413c046e7dd1", "kind": "graph", "alt": "Three rows on a ruler of R_f from 0.36 to 0.56. Row A: 0.42 and 0.46, each with a standard deviation of 0.02. Row B: 0.42 and 0.50, each with 0.02. Row C: 0.42 and 0.50, each with 0.03."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-check-same-spot", "source": "figs/A3/a3-08-check-same-spot.py", "function": "pairs", "labels": ["fig:ppr-check-same"], "sha256": "18db0be9bd1679769854e75713390d18b475f18e08e73d07b799d6460a680e9f", "kind": "graph", "alt": "Three rows on a ruler of R_f from 0.36 to 0.56. Row A: 0.42 and 0.46, each with a standard deviation of 0.02. Row B: 0.42 and 0.50, each with 0.02. Row C: 0.42 and 0.50, each with 0.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a3-08-front-too-high from figs/A3/a3-08-front-too-high.py, function late; fig:ppr-late -->
-<metadata id="m3-figure">{"name": "a3-08-front-too-high", "source": "figs/A3/a3-08-front-too-high.py", "function": "late", "labels": ["fig:ppr-late"], "sha256": "7771566acf40eda666af86701ea313cbf744eabcb873a0169c12b3e348435015", "kind": "drawing", "alt": "One strip twice. Left, the front is marked at 60 mm at once, and the spot at 24 mm gives 0.400. Right, the water has crept on, the dashed mark stands at 63 mm, and the same spot gives 0.381."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-front-too-high", "source": "figs/A3/a3-08-front-too-high.py", "function": "late", "labels": ["fig:ppr-late"], "sha256": "697d681d3f1cb9e18f577063a8fbde64750686b43c1d9a23a533a34a1c2b79e8", "kind": "drawing", "alt": "One strip twice. Left, the front is marked at 60 mm at once, and the spot at 24 mm gives 0.400. Right, the water has crept on, the dashed mark stands at 63 mm, and the same spot gives 0.381."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

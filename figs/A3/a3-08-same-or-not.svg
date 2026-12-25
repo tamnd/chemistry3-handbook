@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-08-same-or-not from figs/A3/a3-08-same-or-not.py, function same; fig:ppr-same -->
-<metadata id="m3-figure">{"name": "a3-08-same-or-not", "source": "figs/A3/a3-08-same-or-not.py", "function": "same", "labels": ["fig:ppr-same"], "sha256": "a73a9dd436149d2913d610220c3faf656cda988cad3abdea9952acdaa21e2073", "kind": "graph", "alt": "A bell curve of the difference of two values, with its middle at 0 and a standard deviation of 0.028. The part between -0.055 and 0.055 is grey and holds 95 percent. An arrow marks the difference 0.04 inside it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-same-or-not", "source": "figs/A3/a3-08-same-or-not.py", "function": "same", "labels": ["fig:ppr-same"], "sha256": "f91a019038e8794e3082005d90befc1a09b0f944db04b900b07ee27648f88c1d", "kind": "graph", "alt": "A bell curve of the difference of two values, with its middle at 0 and a standard deviation of 0.028. The part between -0.055 and 0.055 is grey and holds 95 percent. An arrow marks the difference 0.04 inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

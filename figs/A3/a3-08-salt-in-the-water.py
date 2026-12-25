@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-salt. Three strips with a front and empty places for the guess."""
 
 from _a3_08 import GREY, math, np, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 3.0

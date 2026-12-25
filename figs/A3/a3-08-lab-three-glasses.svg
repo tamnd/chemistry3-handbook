@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-08-lab-three-glasses from figs/A3/a3-08-lab-three-glasses.py, function cups; fig:ppr-lab-cups -->
-<metadata id="m3-figure">{"name": "a3-08-lab-three-glasses", "source": "figs/A3/a3-08-lab-three-glasses.py", "function": "cups", "labels": ["fig:ppr-lab-cups"], "sha256": "16cad7f98c3f49c8aa97615cc11a9c294d124613d0e9a33ee55629664c43c6c0", "kind": "apparatus", "alt": "Three clear cups on a tray, with the labels plain, salt and sugar, and below that: LAB, do not drink. Two strips hang in each cup from a pencil. Their ends are in 1 cm of water, and the brown spots stand above it. A piece of card lies on top."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-lab-three-glasses", "source": "figs/A3/a3-08-lab-three-glasses.py", "function": "cups", "labels": ["fig:ppr-lab-cups"], "sha256": "d8155a31331c40aba63e88dd8c5274e648312f9cc124678b62681d894dc46019", "kind": "apparatus", "alt": "Three clear cups on a tray, with the labels plain, salt and sugar, and below that: LAB, do not drink. Two strips hang in each cup from a pencil. Their ends are in 1 cm of water, and the brown spots stand above it. A piece of card lies on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

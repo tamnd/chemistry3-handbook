@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-story. The years of the papers and the prize, true to scale."""
 
 from _a3_08 import FIRST, GREY, SECOND, box, lines, page, words
-
 from chb.figlib import FULL, figure
 
 H = 2.8
@@ -30,5 +29,3 @@ def story(c):
         box(c, x - 1.7, low, x + 1.7, high, ink, 0.93)
         words(c, x, high - 0.32, str(year), ink)
         lines(c, x, high - 0.78, t)
-    c.arrow((at(1908), 1.7), (at(1928), 1.7), color=GREY, width=0.9, both=True)
-    words(c, at(1918), 2.05, "hardly used", "mutedtext")

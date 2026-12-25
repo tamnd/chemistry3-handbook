@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-share. Ten molecules of each colour at one moment, and the places on the strip."""
 
 from _a3_08 import FIRST, SECOND, WATER, field, page, strip, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.3

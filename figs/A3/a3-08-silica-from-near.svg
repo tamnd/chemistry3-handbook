@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-08-silica-from-near from figs/A3/a3-08-silica-from-near.py, function silica; fig:ppr-silica -->
-<metadata id="m3-figure">{"name": "a3-08-silica-from-near", "source": "figs/A3/a3-08-silica-from-near.py", "function": "silica", "labels": ["fig:ppr-silica"], "sha256": "457d6959478cc61ed280fddcbf94e018685dbd9ba10c5971800f1ad55300ef21", "kind": "drawing", "alt": "Below, a wall of silica grains with OH groups standing on it. A flat blue guest lies on the wall with three dashed bonds to the OH groups. An ochre guest with one polar group swims above with an arrow to the right. A scale of 1 nanometre is at the side."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-silica-from-near", "source": "figs/A3/a3-08-silica-from-near.py", "function": "silica", "labels": ["fig:ppr-silica"], "sha256": "10b6d2ab331a8c5f14143448b1ce1cb9fc1fd4846341852cffb30109f2548f52", "kind": "drawing", "alt": "Below, a wall of silica grains with OH groups standing on it. A flat blue guest lies on the wall with three dashed bonds to the OH groups. An ochre guest with one polar group swims above with an arrow to the right. A scale of 1 nanometre is at the side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

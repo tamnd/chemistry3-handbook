@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-check-faster. Two diaries with the shares 0.7 and 0.3."""
 
 from _a3_08 import FIRST, SECOND, WATER, diary, model, page, plot, spot, words
-
 from chb.figlib import FULL, figure
 
 H = 3.3

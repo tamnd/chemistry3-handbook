@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-08-answer-three-plates from figs/A3/a3-08-answer-three-plates.py, function answer; fig:ppr-answer-plates -->
-<metadata id="m3-figure">{"name": "a3-08-answer-three-plates", "source": "figs/A3/a3-08-answer-three-plates.py", "function": "answer", "labels": ["fig:ppr-answer-plates"], "sha256": "51ae24a6b477f6cbb2f70d423e3f5d5ac166972812460cad2ccd839e5f1dd1f5", "kind": "drawing", "alt": "The three plates again, now with a colour for each substance. On plate 1 all three lie over each other near the start line. On plate 2 they stand apart. On plate 3 two of them lie in the upper spot and one just below it. Dashed lines join the same substance from plate to plate."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-answer-three-plates", "source": "figs/A3/a3-08-answer-three-plates.py", "function": "answer", "labels": ["fig:ppr-answer-plates"], "sha256": "845d07cb1526248e8816f61d70b768c50880e4ff47d39f11713784de5f528c56", "kind": "drawing", "alt": "The three plates again, now with a colour for each substance. On plate 1 all three lie over each other near the start line. On plate 2 they stand apart. On plate 3 two of them lie in the upper spot and one just below it. Dashed lines join the same substance from plate to plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

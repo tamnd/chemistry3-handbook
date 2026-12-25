@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-far. np and the root of np(1-p) for 0 to 100 steps, p = 0.5."""
 
 from _a3_08 import FIRST, UNDER, WRONG, lines, math, np, page, plot, spot, tint
-
 from chb.figlib import FULL, figure
 
 H = 3.1

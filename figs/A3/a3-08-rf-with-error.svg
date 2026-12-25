@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-08-rf-with-error from figs/A3/a3-08-rf-with-error.py, function bars; fig:ppr-bars -->
-<metadata id="m3-figure">{"name": "a3-08-rf-with-error", "source": "figs/A3/a3-08-rf-with-error.py", "function": "bars", "labels": ["fig:ppr-bars"], "sha256": "044d9dd5adad4ac2ac9cf0aaa09dc2381d61eb188b081cffd68d28ea27b5c270", "kind": "graph", "alt": "R_f of two spots on three strips. The lower spot has 0.41, 0.38 and 0.43 with thin bars of about 0.018 and a grey band of 0.025 around the mean 0.41. The upper one has 0.80, 0.77 and 0.82 with bars of 0.021 and a band of the same width around 0.80."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-rf-with-error", "source": "figs/A3/a3-08-rf-with-error.py", "function": "bars", "labels": ["fig:ppr-bars"], "sha256": "08e38d6b9d4e27843fa5f0760fd3f20b99d1b234b52ba84b5d67df30a644efc6", "kind": "graph", "alt": "R_f of two spots on three strips. The lower spot has 0.41, 0.38 and 0.43 with thin bars of about 0.018 and a grey band of 0.025 around the mean 0.41. The upper one has 0.80, 0.77 and 0.82 with bars of 0.021 and a band of the same width around 0.80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-wrong-light. A small guest that is held and a large one that is not."""
 
 from _a3_08 import FIRST, SECOND, THIRD, WATER, field, oval, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 2.7

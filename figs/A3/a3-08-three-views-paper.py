@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-three-views. The strip, the molecules at the fibres, and the shares of time."""
 
 from _a3_08 import FIRST, GREY, SECOND, WATER, box, field, page, strip, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.0

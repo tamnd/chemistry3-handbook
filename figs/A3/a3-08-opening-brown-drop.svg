@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure a3-08-opening-brown-drop from figs/A3/a3-08-opening-brown-drop.py, function opening; fig:ppr-opening -->
-<metadata id="m3-figure">{"name": "a3-08-opening-brown-drop", "source": "figs/A3/a3-08-opening-brown-drop.py", "function": "opening", "labels": ["fig:ppr-opening"], "sha256": "dfe2c5cd668692fba7b02e12261aab8231714193009051f2d593426183959fb0", "kind": "particles", "alt": "Four drawings of one paper strip whose lower end is in water. At the start a brown drop is on the line above the water. After 1 minute it is a brown streak behind the climbing water. After 5 minutes a blue, a red and an ochre spot stand close together. After 15 minutes the water is 60 mm above the line, and the three spots are far apart."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-opening-brown-drop", "source": "figs/A3/a3-08-opening-brown-drop.py", "function": "opening", "labels": ["fig:ppr-opening"], "sha256": "4378a08296d77448f70b72675dd1d5e9516c8e3969bb712e4ecd2e7b9b87a62d", "kind": "particles", "alt": "Four drawings of one paper strip whose lower end is in water. At the start a brown drop is on the line above the water. After 1 minute it is a brown streak behind the climbing water. After 5 minutes a blue, a red and an ochre spot stand close together. After 15 minutes the water is 60 mm above the line, and the three spots are far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

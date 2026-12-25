@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-half. Eight molecules in five cups, after no, one, two and three steps."""
 
 from _a3_08 import FIRST, GREY, WATER, field, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.2

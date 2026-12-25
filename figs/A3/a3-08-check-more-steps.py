@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-check-steps. Two strips with the same shares and different widths."""
 
 from _a3_08 import FIRST, SECOND, model, oval, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 3.0

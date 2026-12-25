@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-08-measure-a-strip from figs/A3/a3-08-measure-a-strip.py, function ruler_strip; fig:ppr-ruler -->
-<metadata id="m3-figure">{"name": "a3-08-measure-a-strip", "source": "figs/A3/a3-08-measure-a-strip.py", "function": "ruler_strip", "labels": ["fig:ppr-ruler"], "sha256": "8e95ef1d287c3468af1b7388808d5cfc2b0f43b4d76cf627dd547993f42d2ec5", "kind": "drawing", "alt": "A strip lies on its side over a ruler in millimetres. From the start line at 0 one arrow goes 24 mm to the middle of the blue spot, one 48 mm to the middle of the ochre spot, and one 60 mm to the front."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-measure-a-strip", "source": "figs/A3/a3-08-measure-a-strip.py", "function": "ruler_strip", "labels": ["fig:ppr-ruler"], "sha256": "a6b5bc3a396caf14ba3550e1fedfeecc2c823e6f6922c50b93800c2801ed5529", "kind": "drawing", "alt": "A strip lies on its side over a ruler in millimetres. From the start line at 0 one arrow goes 24 mm to the middle of the blue spot, one 48 mm to the middle of the ochre spot, and one 60 mm to the front."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

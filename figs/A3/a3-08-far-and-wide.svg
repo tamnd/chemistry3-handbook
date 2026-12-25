@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-08-far-and-wide from figs/A3/a3-08-far-and-wide.py, function far; fig:ppr-far -->
-<metadata id="m3-figure">{"name": "a3-08-far-and-wide", "source": "figs/A3/a3-08-far-and-wide.py", "function": "far", "labels": ["fig:ppr-far"], "sha256": "3ba4db238b1a24d5817c1137f0cbe7a245c29804dc9a30c27173efe9698c57c5", "kind": "graph", "alt": "Two lines against the number of steps from 0 to 100. The way of the hill rises evenly to 50 cups. Its scatter rises like a root to 5 cups. A band around the way shows the width of the hill."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-far-and-wide", "source": "figs/A3/a3-08-far-and-wide.py", "function": "far", "labels": ["fig:ppr-far"], "sha256": "c5fd3198162ddba24074cc53c923e22f58c1ac3539ea62fdf1b912a37a0b460d", "kind": "graph", "alt": "Two lines against the number of steps from 0 to 100. The way of the hill rises evenly to 50 cups. Its scatter rises like a root to 5 cups. A band around the way shows the width of the hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

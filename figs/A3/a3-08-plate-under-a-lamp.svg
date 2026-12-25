@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure a3-08-plate-under-a-lamp from figs/A3/a3-08-plate-under-a-lamp.py, function lamp; fig:ppr-lamp -->
-<metadata id="m3-figure">{"name": "a3-08-plate-under-a-lamp", "source": "figs/A3/a3-08-plate-under-a-lamp.py", "function": "lamp", "labels": ["fig:ppr-lamp"], "sha256": "d9839989232964d0261e03b879a93f6dda0d843b4f70c2830bee45d6b19f3ee5", "kind": "apparatus", "alt": "A closed box in section. A lamp at the top left sends violet arrows to a plate on the floor. Its layer glows green and sends green arrows up to a window. One dark spot on the plate sends nothing. An eye looks from outside through the window, which stops the light of the lamp."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-plate-under-a-lamp", "source": "figs/A3/a3-08-plate-under-a-lamp.py", "function": "lamp", "labels": ["fig:ppr-lamp"], "sha256": "9e9a24378e5b941fb0762dda912ccbeff416f1a46ff9a288f63005ce2f281f04", "kind": "apparatus", "alt": "A closed box in section. A lamp at the top left sends violet arrows to a plate on the floor. Its layer glows green and sends green arrows up to a window. One dark spot on the plate sends nothing. An eye looks from outside through the window, which stops the light of the lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,10 +72,10 @@
 <path clip-rule="nonzero" d="M 154 1.98 L 232 1.98 L 232 52 L 154 52 Z M 154 1.98 "/>
 </clipPath>
 </defs>
+<path fill="#d4d5d8" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 21.06 -195.48 L 277.2 -195.48 L 277.2 -45.61 L 21.06 -45.61 Z M 21.06 -195.48 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="#67ac81" d="M 46.34 185.51 L 253.13 185.51 L 253.13 175.97 L 46.34 175.97 Z M 46.34 185.51 "/>
 <path fill="#a6aab3" d="M 46.34 190.95 L 253.13 190.95 L 253.13 185.51 L 46.34 185.51 Z M 46.34 190.95 "/>
 <path fill="#1f2937" d="M 138.84 185.51 L 166.07 185.51 L 166.07 175.97 L 138.84 175.97 Z M 138.84 185.51 "/>
-<path fill="#d4d5d8" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 21.06 -195.48 L 277.2 -195.48 L 277.2 -45.61 L 21.06 -45.61 Z M 21.06 -195.48 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="none" stroke-width="4.981" stroke="#0f6868" stroke-miterlimit="10" d="M 146.38 -45.61 L 244.49 -45.61 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="#c5a9f0" stroke-width="1.395" stroke="#6d28d9" stroke-miterlimit="10" d="M 89.18 -72.85 L 90.59 -72.68 L 91.9 -72.14 L 93.04 -71.27 L 93.89 -70.13 L 94.42 -68.82 L 94.62 -67.41 L 94.62 -64.69 L 94.42 -63.27 L 93.89 -61.97 L 93.04 -60.83 L 91.9 -59.96 L 90.59 -59.42 L 89.18 -59.24 L 40.11 -59.24 L 38.72 -59.42 L 37.39 -59.96 L 36.28 -60.83 L 35.41 -61.97 L 34.87 -63.27 L 34.67 -64.69 L 34.67 -67.41 L 34.87 -68.82 L 35.41 -70.13 L 36.28 -71.27 L 37.39 -72.14 L 38.72 -72.68 L 40.11 -72.85 Z M 89.18 -72.85 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="none" stroke-width="1.096" stroke="#6d28d9" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 75.89 -75.57 L 75.56 -166.42 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
@@ -88,8 +88,6 @@
 <path fill="#6d28d9" stroke-width="0.889" stroke="#6d28d9" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.744, 0.665, 0.665, -0.744, 189.346, 168.39)"/>
 <path fill="none" stroke-width="1.096" stroke="#6d28d9" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 94.2 -75.57 L 225.53 -167.77 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="#6d28d9" stroke-width="0.889" stroke="#6d28d9" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.817, 0.574, 0.574, -0.817, 221.597, 168.874)"/>
-<path fill="none" stroke-width="1.295" stroke="#15803d" stroke-miterlimit="10" d="M 97.34 -170.96 L 120.67 -108.76 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
-<path fill="#15803d" stroke-width="0.953" stroke="#15803d" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.351, -0.935, -0.935, -0.351, 117.811, 113.239)"/>
 <path fill="none" stroke-width="1.295" stroke="#15803d" stroke-miterlimit="10" d="M 130.06 -170.96 L 169.55 -55.64 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>
 <path fill="#15803d" stroke-width="0.953" stroke="#15803d" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.323, -0.945, -0.945, -0.323, 166.676, 60.223)"/>
 <path fill="none" stroke-width="1.295" stroke="#15803d" stroke-miterlimit="10" d="M 184.54 -170.96 L 194.86 -55.81 " transform="matrix(0.999, 0, 0, -0.999, -1.889, 2.552)"/>

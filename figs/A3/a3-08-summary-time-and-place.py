@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-summary. A strip on its side with the hill over it."""
 
 from _a3_08 import FIRST, GREY, PAPER, PENCIL, RIGHT, UNDER, WATER, WRONG, field, lines, math, np, oval, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.0

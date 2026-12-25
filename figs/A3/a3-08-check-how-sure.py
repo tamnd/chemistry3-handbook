@@ -1,7 +1,6 @@
-"""A3, Chapter 8, fig:ppr-check-sure. Three rows of standards with a scatter of 0.40, 0.04 and 0.004 units."""
+"""A3, Chapter 8, fig:ppr-check-sure. Three rows of standards with a large, a small and no scatter."""
 
 from _a3_08 import FIRST, GREY, WRONG, line_of, model, page, plot, spot, words
-
 from chb.figlib import FULL, figure
 
 H = 3.2

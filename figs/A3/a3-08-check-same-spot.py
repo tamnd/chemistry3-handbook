@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-check-same. Three pairs of values with bars."""
 
 from _a3_08 import FIRST, SECOND, page, plot, spot, words
-
 from chb.figlib import FULL, figure
 
 H = 2.6

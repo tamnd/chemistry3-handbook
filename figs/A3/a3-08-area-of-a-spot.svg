@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-08-area-of-a-spot from figs/A3/a3-08-area-of-a-spot.py, function bend; fig:ppr-bend -->
-<metadata id="m3-figure">{"name": "a3-08-area-of-a-spot", "source": "figs/A3/a3-08-area-of-a-spot.py", "function": "bend", "labels": ["fig:ppr-bend"], "sha256": "b547cbcfaa7c8056dcd574e001b807290eb136f7d1be22fdf940fac67707d07d", "kind": "graph", "alt": "Darkness 1 - R from 0 to 1 against the amount from 0 to 8. The curve rises steeply and bends: 0.46 at 1, 0.58 at 2, 0.70 at 4 and 0.80 at 8. A dashed straight line through 0 and the point at 1 leaves the picture at 2."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-area-of-a-spot", "source": "figs/A3/a3-08-area-of-a-spot.py", "function": "bend", "labels": ["fig:ppr-bend"], "sha256": "726ee414ea4469febfd00048495f1b6c6746043cc9dbc547df5a8fcd7d5af34d", "kind": "graph", "alt": "Darkness 1 - R from 0 to 1 against the amount from 0 to 8. The curve rises steeply and bends: 0.46 at 1, 0.58 at 2, 0.70 at 4 and 0.80 at 8. A dashed straight line through 0 and the point at 1 leaves the picture at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

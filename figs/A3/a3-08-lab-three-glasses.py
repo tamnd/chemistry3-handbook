@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-lab-cups. Three cups with labels, strips over pencils and lids, on a tray."""
 
 from _a3_08 import BROWN, GREY, SECOND, WRONG, cup, lines, oval, page, strip, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.4

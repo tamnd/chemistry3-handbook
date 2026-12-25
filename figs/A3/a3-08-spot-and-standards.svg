@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-08-spot-and-standards from figs/A3/a3-08-spot-and-standards.py, function row; fig:ppr-row -->
-<metadata id="m3-figure">{"name": "a3-08-spot-and-standards", "source": "figs/A3/a3-08-spot-and-standards.py", "function": "row", "labels": ["fig:ppr-row"], "sha256": "c24957a8a61329640d073ec8d9331fefd90cc2bbe1eaaf56c67c0f46c48f6e6f", "kind": "drawing", "alt": "One plate with five spots at the same height. The standards 2, 4, 6 and 8 get darker from left to right. The unknown, marked with a question mark, stands apart and is as dark as something between 4 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-spot-and-standards", "source": "figs/A3/a3-08-spot-and-standards.py", "function": "row", "labels": ["fig:ppr-row"], "sha256": "0cc54f14446c6a5b7cf20157c8cc099ba513b2bf619ac31dca26339221dad4af", "kind": "drawing", "alt": "One plate with five spots at the same height. The standards 2, 4, 6 and 8 get darker from left to right. The unknown, marked with a question mark, stands apart and is as dark as something between 4 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

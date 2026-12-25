@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-three-plates. One mixture in three liquids."""
 
 from _a3_08 import BROWN, model, oval, page, strip, words
-
 from chb.figlib import FULL, figure
 
 H = 2.8

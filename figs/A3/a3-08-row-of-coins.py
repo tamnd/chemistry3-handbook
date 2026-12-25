@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-hill. The hills after 5, 20 and 100 steps for the share 0.5."""
 
 from _a3_08 import FIRST, RIGHT, SECOND, hill, page, plot, spot, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.2

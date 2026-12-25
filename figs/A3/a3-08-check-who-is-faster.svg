@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a3-08-check-who-is-faster from figs/A3/a3-08-check-who-is-faster.py, function faster; fig:ppr-check-faster -->
-<metadata id="m3-figure">{"name": "a3-08-check-who-is-faster", "source": "figs/A3/a3-08-check-who-is-faster.py", "function": "faster", "labels": ["fig:ppr-check-faster"], "sha256": "7f9a87506eb0491eb135fe1270879bd083920b0dcb39110d2ed1fc7f7c0c23b7", "kind": "graph", "alt": "Way against time, both as parts of the whole. A dashed line for the water rises to 1. Molecule 1 climbs in steps to 0.7 and molecule 2 to 0.3. All rising pieces are parallel to the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-check-who-is-faster", "source": "figs/A3/a3-08-check-who-is-faster.py", "function": "faster", "labels": ["fig:ppr-check-faster"], "sha256": "c471e1758f9ed3c0aec42bcf63f6ed0c41727d4548f7ecd30d323d12c6380611", "kind": "graph", "alt": "Way against time, both as parts of the whole. A dashed line for the water rises to 1. Molecule 1 climbs in steps to 0.7 and molecule 2 to 0.3. All rising pieces are parallel to the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

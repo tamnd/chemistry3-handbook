@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-08-check-how-sure from figs/A3/a3-08-check-how-sure.py, function sure; fig:ppr-check-sure -->
-<metadata id="m3-figure">{"name": "a3-08-check-how-sure", "source": "figs/A3/a3-08-check-how-sure.py", "function": "sure", "labels": ["fig:ppr-check-sure"], "sha256": "c098879c261c7d7b85020bb914505ebd7e38e3491f532d0c868878dfdba86102", "kind": "graph", "alt": "Three small graphs of signal against amount, each with four standards and a line, and a dashed way from the signal of the unknown to the amount 5. In graph A the points lie far from the line, in graph B close to it, and in graph C on it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-check-how-sure", "source": "figs/A3/a3-08-check-how-sure.py", "function": "sure", "labels": ["fig:ppr-check-sure"], "sha256": "6c5a29dcc6ae54830087168be6f67df5904cac5f3eeb522de3e2a06b469a5951", "kind": "graph", "alt": "Three small graphs of signal against amount, each with four standards and a line, and a dashed way from the signal of the unknown to the amount 5. In graph A the points lie far from the line, in graph B close to it, and in graph C on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

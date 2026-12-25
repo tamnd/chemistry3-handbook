@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-comet. Three amounts of one substance, the largest with a tail."""
 
 from _a3_08 import FIRST, PENCIL, WATER, field, model, oval, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 2.8

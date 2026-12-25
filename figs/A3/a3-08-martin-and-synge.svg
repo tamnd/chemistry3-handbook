@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-08-martin-and-synge from figs/A3/a3-08-martin-and-synge.py, function story; fig:ppr-story -->
-<metadata id="m3-figure">{"name": "a3-08-martin-and-synge", "source": "figs/A3/a3-08-martin-and-synge.py", "function": "story", "labels": ["fig:ppr-story"], "sha256": "f6d2ce922877588f0516216997c1c4de47a02989fbe9f0da57e4db6ffe987783", "kind": "story", "alt": "A line of time from 1900 to 1960 with four cards: 1906 Tsvet, the word chromatography in print; 1941 Martin and Synge, two liquids, one held fast; 1944 Consden, Gordon and Martin, a strip of filter paper; 1952 the Nobel Prize for Martin and Synge."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-martin-and-synge", "source": "figs/A3/a3-08-martin-and-synge.py", "function": "story", "labels": ["fig:ppr-story"], "sha256": "8c84a1b4ee817f972daa475abdd30bd22c8fa95699edaddbf493cacc435ec686", "kind": "story", "alt": "A line of time from 1900 to 1960 with four cards: 1906 Tsvet, the word chromatography in print; 1941 Martin and Synge, two liquids, one held fast; 1944 Consden, Gordon and Martin, a strip of filter paper; 1952 the Nobel Prize for Martin and Synge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,9 +167,6 @@
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.797" stroke="#a16207" stroke-miterlimit="10" d="M 360.34 -176.68 L 361.2 -176.57 L 361.99 -176.23 L 362.64 -175.72 L 363.18 -175.04 L 363.49 -174.28 L 363.61 -173.43 L 363.61 -122.97 L 363.49 -122.12 L 363.18 -121.32 L 362.64 -120.64 L 361.99 -120.13 L 361.2 -119.82 L 360.34 -119.71 L 274.62 -119.71 L 273.77 -119.82 L 272.98 -120.13 L 272.3 -120.64 L 271.79 -121.32 L 271.48 -122.12 L 271.36 -122.97 L 271.36 -173.43 L 271.48 -174.28 L 271.79 -175.04 L 272.3 -175.72 L 272.98 -176.23 L 273.77 -176.57 L 274.62 -176.68 Z M 360.34 -176.68 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 </g>
-<path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 71.55 -146.84 L 175.97 -146.84 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
-<path fill="#6b7280" stroke-width="0.825" stroke="#6b7280" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.84 L 2.15 0 L 1.37 -0.85 Z M 3.68 0 " transform="matrix(-0.995, 0, 0, 0.995, 68.131, 148.695)"/>
-<path fill="#6b7280" stroke-width="0.825" stroke="#6b7280" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.67 0 " transform="matrix(0.995, 0, 0, -0.995, 168.204, 148.695)"/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="65.938" y="110.643"/>
 <use xlink:href="#glyph-0-1" x="70.088" y="110.643"/>
@@ -439,23 +436,5 @@
 <use xlink:href="#glyph-0-25" x="308.802" y="168.708"/>
 <use xlink:href="#glyph-0-21" x="313.639" y="168.708"/>
 <use xlink:href="#glyph-0-10" x="318.101" y="168.708"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="96.86" y="141.424"/>
-<use xlink:href="#glyph-0-20" x="101.661" y="141.424"/>
-<use xlink:href="#glyph-0-16" x="105.74" y="141.424"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="108.997" y="141.424"/>
-<use xlink:href="#glyph-0-29" x="113.513" y="141.424"/>
-<use xlink:href="#glyph-0-23" x="115.869" y="141.424"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-31" x="122.687" y="141.424"/>
-<use xlink:href="#glyph-0-8" x="127.426" y="141.424"/>
-<use xlink:href="#glyph-0-10" x="130.907" y="141.424"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="134.958" y="141.424"/>
 </g>
 </svg>

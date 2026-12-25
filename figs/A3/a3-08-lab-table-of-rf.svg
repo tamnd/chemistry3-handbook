@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a3-08-lab-table-of-rf from figs/A3/a3-08-lab-table-of-rf.py, function sheet; fig:ppr-lab-sheet -->
-<metadata id="m3-figure">{"name": "a3-08-lab-table-of-rf", "source": "figs/A3/a3-08-lab-table-of-rf.py", "function": "sheet", "labels": ["fig:ppr-lab-sheet"], "sha256": "62383aa7d8cc14e81ef684666cc7105b76a581d95755906059650932f26b25fe", "kind": "drawing", "alt": "An empty table with six rows, for plain 1 and 2, salt 1 and 2, sugar 1 and 2. The columns are: front in mm, lower colour in mm, its R_f, upper colour in mm, its R_f. Above it stand: name, date, paper and colour."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-lab-table-of-rf", "source": "figs/A3/a3-08-lab-table-of-rf.py", "function": "sheet", "labels": ["fig:ppr-lab-sheet"], "sha256": "e6664eee375bdd109679a3e9994e6541f75614c63cf4d35f55e3ed120faf03b1", "kind": "drawing", "alt": "An empty table with six rows, for plain 1 and 2, salt 1 and 2, sugar 1 and 2. The columns are: front in mm, lower colour in mm, its R_f, upper colour in mm, its R_f. Above it stand: name, date, paper and colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

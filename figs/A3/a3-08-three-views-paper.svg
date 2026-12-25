@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-08-three-views-paper from figs/A3/a3-08-three-views-paper.py, function views; fig:ppr-three-views -->
-<metadata id="m3-figure">{"name": "a3-08-three-views-paper", "source": "figs/A3/a3-08-three-views-paper.py", "function": "views", "labels": ["fig:ppr-three-views"], "sha256": "918046112d4d768dae7880c2b9f5236c2b3e4138da8fb9ad5266ca66a5ff3b87", "kind": "three-views", "alt": "Three frames. What you see: a strip with a blue spot low and an ochre spot high. What the particles do: fibres with a layer of water; four of ten blue molecules float with arrows, eight of ten ochre ones do, and all arrows have the same length. What the symbols say: way = share of time times way of the front, 24 = 0.40 times 60 and 48 = 0.80 times 60."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-three-views-paper", "source": "figs/A3/a3-08-three-views-paper.py", "function": "views", "labels": ["fig:ppr-three-views"], "sha256": "8f33c358ed1b68fde251857b80c2869fd766ada79a0a87fb4873797aac90c06a", "kind": "three-views", "alt": "Three frames. What you see: a strip with a blue spot low and an ochre spot high. What the particles do: fibres with a layer of water; four of ten blue molecules float with arrows, eight of ten ochre ones do, and all arrows have the same length. What the symbols say: way = share of time times way of the front, 24 = 0.40 times 60 and 48 = 0.80 times 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

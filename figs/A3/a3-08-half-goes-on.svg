@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-08-half-goes-on from figs/A3/a3-08-half-goes-on.py, function half; fig:ppr-half -->
-<metadata id="m3-figure">{"name": "a3-08-half-goes-on", "source": "figs/A3/a3-08-half-goes-on.py", "function": "half", "labels": ["fig:ppr-half"], "sha256": "b6b506906a6fadcbfd52e76fe8bfb8e455f633b0658740aa678a6e0221db2432", "kind": "particles", "alt": "Four rows of five cups, numbered 0 to 4. At the start eight balls are in cup 0. After one step four and four are in cups 0 and 1. After two steps the numbers are 2, 4 and 2. After three steps they are 1, 3, 3 and 1. Arrows show that half of each cup goes on."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-half-goes-on", "source": "figs/A3/a3-08-half-goes-on.py", "function": "half", "labels": ["fig:ppr-half"], "sha256": "a238be6e0872a1988433527e07e16b508c2ad70f344abf9d1ab245c97ab1539e", "kind": "particles", "alt": "Four rows of five cups, numbered 0 to 4. At the start eight balls are in cup 0. After one step four and four are in cups 0 and 1. After two steps the numbers are 2, 4 and 2. After three steps they are 1, 3, 3 and 1. Arrows show that half of each cup goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

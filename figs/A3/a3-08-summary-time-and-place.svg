@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-08-summary-time-and-place from figs/A3/a3-08-summary-time-and-place.py, function summary; fig:ppr-summary -->
-<metadata id="m3-figure">{"name": "a3-08-summary-time-and-place", "source": "figs/A3/a3-08-summary-time-and-place.py", "function": "summary", "labels": ["fig:ppr-summary"], "sha256": "40999a3553a05a9bb92cc575d07445bf0a6164bc6abc73bc6dea92bcff0519af", "kind": "graph", "alt": "A strip lies on its side, with the start line at 0 and the front at 1. A spot stands at p = 0.6. Over it rises a hill whose middle is at p, marked place = share of time, and whose width is marked: the number of steps."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-summary-time-and-place", "source": "figs/A3/a3-08-summary-time-and-place.py", "function": "summary", "labels": ["fig:ppr-summary"], "sha256": "f5813aa4b9adc072d58b266f34f38d3f4361011501aac26c4725a3bf9432e745", "kind": "graph", "alt": "A strip lies on its side, with the start line at 0 and the front at 1. A spot stands at p = 0.6. Over it rises a hill whose middle is at p, marked place = share of time, and whose width is marked: the number of steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

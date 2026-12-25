@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure a3-08-lid-on-lid-off from figs/A3/a3-08-lid-on-lid-off.py, function lid; fig:ppr-lid -->
-<metadata id="m3-figure">{"name": "a3-08-lid-on-lid-off", "source": "figs/A3/a3-08-lid-on-lid-off.py", "function": "lid", "labels": ["fig:ppr-lid"], "sha256": "d1ee4355e3eef31fbb52a867112494ff86b486e62cfded7b53e517a8341a3375", "kind": "apparatus", "alt": "Two cups with a strip each. Under a lid of card the air is moist, the front is at 60 mm, and the spots are at 24 and 48 mm. In the open cup small arrows show water that leaves the strip; the front is at the same height, but the spots stand at 29 and 52 mm."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-lid-on-lid-off", "source": "figs/A3/a3-08-lid-on-lid-off.py", "function": "lid", "labels": ["fig:ppr-lid"], "sha256": "20a23fccf1e1edc32a3967a6ec2a178172bdb24fa02d07fffa7c363bb509fc5c", "kind": "apparatus", "alt": "Two cups with a strip each. Under a lid of card the air is moist, the front is at 60 mm, and the spots are at 24 and 48 mm. In the open cup small arrows show water that leaves the strip; the front is at the same height, but the spots stand at 29 and 52 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-08-salt-in-the-water from figs/A3/a3-08-salt-in-the-water.py, function salt; fig:ppr-salt -->
-<metadata id="m3-figure">{"name": "a3-08-salt-in-the-water", "source": "figs/A3/a3-08-salt-in-the-water.py", "function": "salt", "labels": ["fig:ppr-salt"], "sha256": "581ddeb5933212e953b4d265c11fd4bd7257baddd4e5948d512c7cfb72a4aa80", "kind": "drawing", "alt": "Three strips, named plain, salt and sugar, each with a start line and a front. On each strip are two dashed empty rings with question marks. Beside them a line reads: my guess and my reason."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-salt-in-the-water", "source": "figs/A3/a3-08-salt-in-the-water.py", "function": "salt", "labels": ["fig:ppr-salt"], "sha256": "701e33783ee6502d8b534b60cc11eca0a327a707d8378a796b4224481ce9c0e2", "kind": "drawing", "alt": "Three strips, named plain, salt and sugar, each with a start line and a front. On each strip are two dashed empty rings with question marks. Beside them a line reads: my guess and my reason."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

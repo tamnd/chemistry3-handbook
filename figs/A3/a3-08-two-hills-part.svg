@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure a3-08-two-hills-part from figs/A3/a3-08-two-hills-part.py, function part; fig:ppr-two-hills -->
-<metadata id="m3-figure">{"name": "a3-08-two-hills-part", "source": "figs/A3/a3-08-two-hills-part.py", "function": "part", "labels": ["fig:ppr-two-hills"], "sha256": "388d01c45e59358b93c2e8c434b71017c2c7ecb8ca4199c6a44c91a608eb7632", "kind": "graph", "alt": "Three rows with two hills each, against the cup. After 50 steps the hills at 20 and 25 lie over each other. After 100 steps, at 40 and 50, they still overlap. After 390 steps, at 156 and 195, there is a clean gap between them, although both are wider."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-two-hills-part", "source": "figs/A3/a3-08-two-hills-part.py", "function": "part", "labels": ["fig:ppr-two-hills"], "sha256": "7cac82c7a1272aa98be53bbfbe43be79f3ab218051b032fe2fcb52af46e57e5b", "kind": "graph", "alt": "Three rows with two hills each, against the cup. After 50 steps the hills at 20 and 25 lie over each other. After 100 steps, at 40 and 50, they still overlap. After 390 steps, at 156 and 195, there is a clean gap between them, although both are wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-08-row-of-coins from figs/A3/a3-08-row-of-coins.py, function rows; fig:ppr-hill -->
-<metadata id="m3-figure">{"name": "a3-08-row-of-coins", "source": "figs/A3/a3-08-row-of-coins.py", "function": "rows", "labels": ["fig:ppr-hill"], "sha256": "c911acf84ea6c77da0d316141a5590313b0879d98a4d2fe75820fa49e4ded81b", "kind": "graph", "alt": "Three bar charts of the share of the crowd in each cup, from cup 0 to 60. After 5 steps the hill is at 2.5 and reaches 0.31. After 20 steps it is at 10 and reaches 0.18. After 100 steps it is at 50 and reaches 0.08, and it is much wider."}</metadata>
+<metadata id="m3-figure">{"name": "a3-08-row-of-coins", "source": "figs/A3/a3-08-row-of-coins.py", "function": "rows", "labels": ["fig:ppr-hill"], "sha256": "a0e0adc644a51ef9632854764fd5ed8297b9807cbb94d813da85225d4b59629a", "kind": "graph", "alt": "Three bar charts of the share of the crowd in each cup, from cup 0 to 60. After 5 steps the hill is at 2.5 and reaches 0.31. After 20 steps it is at 10 and reaches 0.18. After 100 steps it is at 50 and reaches 0.08, and it is much wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

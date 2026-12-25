@@ -1,7 +1,6 @@
 """A3, Chapter 8, fig:ppr-paper. Fibres with their own water, the gaps with the climbing water, and the guests."""
 
 from _a3_08 import FIRST, SECOND, THIRD, UNDER, WATER, field, math, np, page, tint, words
-
 from chb.figlib import FULL, figure
 
 H = 3.2
