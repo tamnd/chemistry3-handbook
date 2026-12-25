@@ -6,7 +6,7 @@ title: Inside the Instrument
 This is what a machine for infrared light writes down when hydrogen chloride stands in its beam. The upper line is the whole signal, and in the lower one the same signal is enlarged a thousand times. Calculated from the measured places of the lines [@plyler1960, Table 9] and from a glowing rod. No machine wrote it.
 :::
 
-In Chapter 5 you read the band of hydrogen chloride: two rows of thin lines, a gap in the middle, and a small twin beside each line. You measured a bond with it.
+In Chapter 5 you read the band of hydrogen chloride: two rows of thin lines, a gap in the middle, and a small twin beside each line. You measured a bond with it. (The gas bites the eyes and the lungs. In this chapter it is only numbers.)
 
 Now look at the figure. That is the same gas in the same light. But this time you see what the detector sees, before any computer has touched it. There is one high spike. Beside it the line lies nearly flat, and only when we enlarge it a thousand times do you see small, untidy waves. Where are the lines? Where are the twins? Nothing in it looks like a spectrum.
 

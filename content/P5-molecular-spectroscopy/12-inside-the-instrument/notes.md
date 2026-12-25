@@ -50,4 +50,4 @@ F5 Chapter 7 has a program that does the way back for sixty thousand points at o
 2. Two laboratories measure the same gas, one with a slit and one with a mirror. Their spectra differ a little. How would you find out who is right?
 3. Someone says: "The computer makes the spectrum, so I do not trust it." What would you show this person?
 
-And one thing to listen to. Put two tones that are nearly the same on a telephone, 440 and 441 Hz. For the first tenth of a second nobody can hear that there are two. How long do you have to wait?
+And one thing to listen to. Put two tones that are nearly the same on a telephone, 440 and 441 Hz, with the sound turned low. For the first tenth of a second nobody can hear that there are two. How long do you have to wait?
