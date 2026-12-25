@@ -21,7 +21,7 @@ Light knocks one electron out of a small molecule, and an ion is left. The files
 
 `fetch.py` reads the states from six pages of the WebBook, so nobody typed them. The WebBook has no table for CO+. Its three rows, and the five lines of water, were typed two times by the same AI agent. The lines are computed from the states and from two ionization energies, 15.581 eV for nitrogen and 14.0142 eV for carbon monoxide, which are on the pages "Gas phase ion energetics data" of the WebBook.
 
-The table for CO+ is from 1966. Later work changed the last digits. No line of `lines.csv` moves by more than 0.01 eV through this.
+The table for CO+ is from 1966. Its last digits may have been improved since then.
 
 ## Uncertainty
 
