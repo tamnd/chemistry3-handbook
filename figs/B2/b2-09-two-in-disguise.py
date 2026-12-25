@@ -1,6 +1,6 @@
 """B2, Chapter 9: two in disguise."""
 
-from _b2_09 import BOOKS, GREY, INK, NITROGEN, ball, carbon, lines, page, tint, words
+from _b2_09 import BOOKS, GREY, INK, NITROGEN, ball, lines, page, tint, words
 from chb.figlib import FULL, figure
 
 

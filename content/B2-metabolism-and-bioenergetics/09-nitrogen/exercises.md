@@ -26,7 +26,7 @@ Leucine, and an empty frame for its twin.
 
 1. Compute the mass of N in 50 g of protein with 16 percent N.
 2. How many moles of urea can this N make, and which mass is that?
-3. Can the sentence be true? How much urea could 50 g of protein give at the very most, if it had no other N than this?
+3. Can the sentence be true? How much urea could 50 g of protein give at the most, if it had no other N than this?
 4. Another person eats 50 g and keeps 10 g of it as new muscle. How much urea does this person make?
 :::
 
@@ -155,7 +155,7 @@ Two curves of a model, in percent of the value before the meal. The names are mi
 :::
 
 ::: exercise exr:ure-one-way {level=3 kind=context}
-**Why pay two ATP at the first step?** The first step takes ammonium from a very thin solution. It is nearly one-way.
+**Why pay two ATP at the first step?** The first step takes ammonium from a thin solution. It is nearly one-way.
 
 1. Suppose that this step had an equilibrium constant near 1 and used no ATP. What would happen to it when the level of ammonium falls?
 2. The hydrolysis of ATP in the cell brings about −50 kJ/mol. By which factor does one ATP push the ratio of products to reactants at equilibrium, at 37 °C? Use $\Delta G = -RT\ln(\text{factor})$.

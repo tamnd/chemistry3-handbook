@@ -18,18 +18,19 @@ Which packet of your kitchen shelf holds the most nitrogen in 100 g? Guess befor
 
 - *Closed packets stay closed.* You only read what is printed on the outside. Nobody opens, tastes or eats anything for this lab, and nobody buys anything for it.
 - *Nobody is an instrument.* Nobody measures blood, urine or weight. This is a sum about a packet and not about a person (@sec:b2-rules).
+- *Eyes:* paper needs no safety glasses. They are for every lab in which something can splash, spring or break.
 - *Heavy tins and glass jars* stay on the shelf. Take light packets, and let an adult reach for the high ones.
 - *No child under six years and no pet* is at the table. A packet can tear, and dry peas or nuts can choke a small child. A person with an allergy to a food does not touch its packet.
 - *A packet has torn:* an adult sweeps up what fell out and throws it away. Nobody eats it.
 - *Somebody chokes or cannot breathe:* call the emergency number at once. Emergency: ______ Poison centre: ______
-- *Afterwards:* the packets go back to the shelf, and the paper goes to the waste paper.
+- *Throw away:* the paper goes into the bin for waste paper. The packets go back to the shelf.
 :::
 
 It takes about 20 minutes.
 
 **The steps.**
 
-1. Choose three packets that seem different to you, for example pasta, dried peas and sugar. Lay them in the order of your guess, most nitrogen first.
+1. Choose three packets that seem different to you, for example pasta, dried peas and rice. Lay them in the order of your guess, most nitrogen first.
 2. Draw the table of @fig:ure-lab-nitrogen-table on your paper. Write the three names into it.
 3. Find the table with the nutrition facts on each packet. Copy the grams of protein *in 100 g*. Some packets have also a column for one portion; this is not the one that you need.
 4. Divide by 6.25. This is the mass of nitrogen.
@@ -65,4 +66,4 @@ This tells you two things about each label.
 - *The factor is a rule and not a law of nature.* It says that protein has $1/6.25 = 16$ percent N. A protein with more N in its side chains gives a number that is too high, and one with less N gives a number that is too low.
 - *Nitrogen that is not in protein counts too.* Anything in the food with an N in it looks like protein to this method.
 
-**Change one thing.** Take your packet with the most protein. Suppose that its protein had 17.5 percent N, and that the laboratory measured the same nitrogen. How much protein is really in it, and by how much is the label wrong? You need one line of computation. The answer: $16/17.5 = 0.91$, so the true mass is 9 percent smaller than the printed one.
+**Change one thing.** Take your packet with the most protein. Suppose that its protein had 17.5 percent N, and that the laboratory measured the same nitrogen. How much protein is in it, and by how much is the label wrong? You need one line of computation. The answer: $16/17.5 = 0.91$, so the true mass is 9 percent smaller than the printed one.

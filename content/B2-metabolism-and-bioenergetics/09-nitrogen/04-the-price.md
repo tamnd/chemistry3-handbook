@@ -21,7 +21,7 @@ Take the 0.40 mol of urea of @ex:ure-seventy-grams. What does it cost?
 
 *Bonds.* $0.40 \times 4 = 1.6$ mol of phosphate bonds in a day.
 
-*Energy.* In a cell $\ce{ATP + H2O -> ADP + P_i}$ gives about −50 kJ/mol; it depends on the cell (Chapter 2). So the price is about $1.6 \times 50 = 80$ kJ.
+*Energy.* In a cell $\text{ATP} + \ce{H2O} \to \text{ADP} + \mathrm{P_i}$ gives about −50 kJ/mol; it depends on the cell (Chapter 2). So the price is about $1.6 \times 50 = 80$ kJ.
 
 *Compare.* The example day of this volume has 10 MJ. The price is 0.8 percent of it. It is a small bill for getting rid of a dangerous thing.
 
@@ -69,7 +69,7 @@ Because ammonia must stay thin. The level in the body has to be low, so the liqu
 Water that leaves with one gram of N. The scale goes in steps of ten. The two rules are from an encyclopedia, the bar of the cow is computed from measured urine, and uric acid leaves as a solid.
 :::
 
-With @ex:ure-seventy-grams you can see what the rule means. A person with 11.2 g of N would need 5.6 L of water each day for ammonia alone. In the desert, and in most kitchens, this is a bad plan.
+With @ex:ure-seventy-grams you can see what the rule means. A person with 11.2 g of N would need 5.6 L of water each day if it left as ammonia. In the desert, and in most kitchens, this is a bad plan.
 
 For urea there is a measurement that we can use. The urine of ten dairy cows had between 6.8 and 21.6 g of N in a litre, most of it as urea [@bristow1992]. So one gram of N took $1000/21.6 = 46$ mL to $1000/6.8 = 147$ mL. The rule of 50 mL lies at the edge of what these cows do.
 

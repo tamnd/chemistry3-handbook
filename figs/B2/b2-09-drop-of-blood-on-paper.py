@@ -1,7 +1,7 @@
 """B2, Chapter 9: drop of blood on paper."""
 
-from _b2_09 import GREY, INK, METAL, NITROGEN, WRONG, level, page, step, tint, words
-from chb.figlib import FULL, figure, molecules
+from _b2_09 import GREY, INK, METAL, NITROGEN, WRONG, page, tint, words
+from chb.figlib import FULL, figure
 
 
 @figure("b2-09-drop-of-blood-on-paper", size=(FULL, 2.3), aspect="auto", kind="drawing",

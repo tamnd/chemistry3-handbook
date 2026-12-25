@@ -1,6 +1,6 @@
 """B2, Chapter 9: check price."""
 
-from _b2_09 import PHOSPHATE, books, carbon, page, phosphate, words
+from _b2_09 import PHOSPHATE, books, page, words
 from chb.figlib import FULL, figure
 
 

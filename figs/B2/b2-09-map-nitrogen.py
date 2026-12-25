@@ -1,6 +1,6 @@
 """B2, Chapter 9: map nitrogen."""
 
-from _b2_09 import amino, carbon, page
+from _b2_09 import page
 from _b2_map import Map
 from chb.figlib import FULL, figure
 

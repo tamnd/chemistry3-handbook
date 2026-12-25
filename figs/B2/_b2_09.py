@@ -10,7 +10,25 @@ All lengths are centimetres on the page. The hand of the molecules is left out. 
 
 import math
 
-from _b2 import BOOKS, GREY, PHOSPHATE, RIGHT, STRUT, WRONG, adp, atp, books, carbon, cross, hook, note, page, phosphate, tint, tray
+from _b2 import (
+    BOOKS,
+    GREY,
+    PHOSPHATE,
+    RIGHT,
+    STRUT,
+    WRONG,
+    adp,
+    atp,
+    books,
+    carbon,
+    cross,
+    hook,
+    note,
+    page,
+    phosphate,
+    tint,
+    tray,
+)
 from _b2_map import NITROGEN
 from chb.figlib import molecules
 from chb.molecule import read

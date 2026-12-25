@@ -24,19 +24,19 @@ Look at the pairs in @fig:ure-pairs-of-partners. On the left is an amino acid, o
 Three pairs. Pyruvate is known from glycolysis, 2-oxoglutarate and oxaloacetate from the citric acid cycle. Each amino group is one step away from a main road.
 :::
 
-You can find the twin of any amino acid with a pencil. Look for the carbon atom that has both $\ce{-COO-}$ and $\ce{-NH3+}$. Rub out the $\ce{-NH3+}$ and the H of this carbon atom. Write =O. The side chain stays as it is.
+You can find the twin of any amino acid with a pencil. Look for the carbon atom that has both $\ce{-COO^-}$ and $\ce{-NH3+}$. Rub out the $\ce{-NH3+}$ and the H of this carbon atom. Write =O. The side chain stays as it is.
 
 Now put two pairs beside each other. Alanine gives its group away and becomes pyruvate. 2-Oxoglutarate takes the group and becomes glutamate:
 
-$$ \text{alanine} + \text{2-oxoglutarate} \;\ce{<=>}\; \text{pyruvate} + \text{glutamate} $$ {#eq:ure-swap}
+$$ \text{alanine} + \text{2-oxoglutarate} \rightleftharpoons \text{pyruvate} + \text{glutamate} $$ {#eq:ure-swap}
 
 ::: definition def:ure-transamination (Transamination) {lean="none: the name of a reaction"}
 In a **transamination** an amino group goes from an amino acid to an oxo acid. The amino acid becomes an oxo acid, and the oxo acid becomes an amino acid. No free ammonia is made.
 :::
 
-An enzyme that does this is called an *aminotransferase*. A cell has a number of them, for different amino acids [@wikipediatransaminase2026].
+An enzyme that does this is called an *aminotransferase*. A cell has several of them, for different amino acids [@wikipediatransaminase2026].
 
-Is there a fall in energy that drives the exchange? Count the bonds. On both sides of @eq:ure-swap there are one C=O and one C–N at the same kind of carbon atom. Nothing strong is made and nothing weak is lost. So we expect a small $\Delta G^{\circ\prime}$, and the exchange runs in both directions. Which one it takes is decided by the four concentrations, as with every reaction near equilibrium (Chapter 2). This is useful. If the cell has much glutamate and needs alanine, the same enzyme works backwards.
+Is there a fall in energy that drives the exchange? Count the bonds. On both sides of @eq:ure-swap there are one C=O and one C-N bond at the same kind of carbon atom. Nothing strong is made and nothing weak is lost. So we expect a small $\Delta G^{\circ\prime}$, and the exchange runs in both directions. Which one it takes is decided by the four concentrations, as with every reaction near equilibrium (Chapter 2). This is useful. If the cell has much glutamate and needs alanine, the same enzyme works backwards.
 
 ::: figure fig:ure-check-who-is-the-twin {fig=b2-09-check-who-is-the-twin width=1}
 For the question below. One amino acid and four oxo acids.
@@ -58,7 +58,7 @@ How does an NH₂ jump from one molecule to another? It does not jump. The two p
 The helper is a small molecule that sits in the enzyme: pyridoxal phosphate. Our body makes it from vitamin B₆. Its tool is an aldehyde, a C=O at the edge of a ring.
 
 ::: figure fig:ure-helper-with-an-aldehyde {fig=b2-09-helper-with-an-aldehyde width=1 interactive=change-hands}
-The helper with an empty hand and with a full one. Only one place changes: C=O on the left, C–NH₃⁺ on the right. On the web page you go through the exchange step by step.
+The helper with an empty hand and with a full one. Only one place changes: C=O on the left, $\ce{-CH2-NH3+}$ on the right. On the web page you go through the exchange step by step.
 :::
 
 You know what an aldehyde and an amine do. They lose water and make C=N. The enzyme brings the amino acid beside the helper, and then four things happen:
@@ -76,7 +76,7 @@ The exchange in two halves. The first partner leaves before the second one comes
 
 Before the amino acid comes, the helper is not free either. It is tied to the enzyme itself, to the amino group at the end of a lysine, and this is a C=N too [@wikipediapyridoxalphosphate2026]. So the first step of the exchange is a change of partners at a C=N, and this is faster than to begin with the bare aldehyde.
 
-The ring takes the electrons of a bond that would never open alone. You have met such a place in O2: a group beside a carbon atom that spreads a negative charge. Here a whole ring does it.
+The ring takes the electrons of a bond that would never open by itself. You have met such a place in O2: a group beside a carbon atom that spreads a negative charge. Here a whole ring does it.
 
 ## A swap sets nothing free {#sec:ure-only-a-swap}
 
@@ -104,13 +104,13 @@ $$ \ce{C3H7NO2 + 3 O2 -> 5/2 CO2 + 5/2 H2O + 1/2 CO(NH2)2} $$ {#eq:ure-alanine}
 
 Somewhere the group must come off. The main place is an enzyme in the mitochondria of the liver, glutamate dehydrogenase:
 
-$$ \text{glutamate} + \ce{NAD+} + \ce{H2O} \;\ce{<=>}\; \text{2-oxoglutarate} + \ce{NH4+} + \text{NADH} + \ce{H+} $$ {#eq:ure-set-free}
+$$ \text{glutamate} + \ce{NAD+} + \ce{H2O} \rightleftharpoons \text{2-oxoglutarate} + \ce{NH4+} + \text{NADH} + \ce{H+} $$ {#eq:ure-set-free}
 
 ::: figure fig:ure-ammonia-set-free {fig=b2-09-ammonia-set-free width=1}
-Glutamate loses two electrons to a tray, and its C–N becomes C=N. Then water opens it. The collector 2-oxoglutarate is free for the next group.
+Glutamate loses two electrons to a tray, and its bond C-N becomes C=N. Then water opens it. The collector 2-oxoglutarate is free for the next group.
 :::
 
-This is no swap. Two electrons leave the carbon atom and ride on NAD⁺, and here is the sixth pair of @ex:ure-alanine-books. First C–N becomes C=N, and then water makes C=O from it. It is the same imine as before, and this time the N comes off as ammonium. In mammals the reaction runs mostly in this direction [@wikipediaglutamatedehydrogenase2026].
+This is no swap. Two electrons leave the carbon atom and ride on NAD⁺, and here is the sixth pair of @ex:ure-alanine-books. First C-N becomes C=N, and then water makes C=O from it. It is the same imine as before, and this time the N comes off as ammonium. In mammals the reaction runs mostly in this direction [@wikipediaglutamatedehydrogenase2026].
 
 Look at the sum of the two reactions. A swap and a release together turn alanine into pyruvate and ammonium, and 2-oxoglutarate comes back each time. It works like a small shuttle. A few molecules of it can serve all the nitrogen of a day.
 

@@ -1,6 +1,6 @@
 """B2, Chapter 9: lab nitrogen table."""
 
-from _b2_09 import NITROGEN, page, phosphate, table, words
+from _b2_09 import NITROGEN, page, table, words
 from chb.figlib import FULL, figure
 
 

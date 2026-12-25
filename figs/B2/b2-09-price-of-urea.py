@@ -1,6 +1,6 @@
 """B2, Chapter 9: price of urea."""
 
-from _b2_09 import PHOSPHATE, page, phosphate, step, table
+from _b2_09 import PHOSPHATE, page, phosphate, table
 from chb.figlib import FULL, figure
 
 

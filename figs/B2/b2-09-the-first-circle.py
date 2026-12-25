@@ -1,6 +1,17 @@
 """B2, Chapter 9: the first circle."""
 
-from _b2_09 import INK, METAL, NITROGEN, SECOND, lines, molecule, page, phosphate, step, tail, words
+from _b2_09 import (
+    INK,
+    METAL,
+    NITROGEN,
+    SECOND,
+    lines,
+    molecule,
+    page,
+    step,
+    tail,
+    words,
+)
 from chb.figlib import FULL, figure
 
 
@@ -12,7 +23,7 @@ from chb.figlib import FULL, figure
 def the_first_circle(c):
     page(c, FULL, 3.6)
     B = 0.62
-    p = molecule(c, (4.9, 7.75), "NC(=O)OP(=O)([O-])[O-]", [(0, 0), (1, 0.5), (1, 1.5), (2, 0), (3, 0.5), (3, 1.5), (4.1, 0.5), (3, -0.55)], B, [(1, NITROGEN)])
+    molecule(c, (4.9, 7.75), "NC(=O)OP(=O)([O-])[O-]", [(0, 0), (1, 0.5), (1, 1.5), (2, 0), (3, 0.5), (3, 1.5), (4.1, 0.5), (3, -0.55)], B, [(1, NITROGEN)])
     lines(c, 1.95, 8.3, [r"$\mathrm{NH_4^+ + HCO_3^-}$", r"2 ATP $\to$ 2 ADP + P$_\mathrm{i}$"])
     c.arrow((3.75, 8.05), (4.5, 8.05), color=INK, width=1.1)
     step(c, 4.1, 8.45, 1)

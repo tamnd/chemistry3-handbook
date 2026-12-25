@@ -25,10 +25,10 @@ The table has the share of the nitrogen, in percent, that leaves in each form. E
 
 **Your work.**
 
-1. **Order the animals by water.** Use only what you know of their life: always in water, on land and in water, on land. Write the six names in this order.
-2. **Circle the largest number** of each row. Write its form beside the name: ammonia, urea or uric acid.
-3. **Compare.** Which animals follow the rule? Which one breaks it?
-4. **Add up each row.** Which rows do not come near 100? What could the rest be?
+1. *Order the animals by water.* Use only what you know of their life: always in water, on land and in water, on land. Write the six names in this order.
+2. *Circle the largest number* of each row. Write its form beside the name: ammonia, urea or uric acid.
+3. *Compare.* Which animals follow the rule? Which one breaks it?
+4. *Add up each row.* Which rows do not come near 100? What could the rest be?
 5. **Look at the last column.** Which rows can you compare with each other, and which ones not?
 
 :::

@@ -76,11 +76,11 @@ In @fig:ure-check-urea-atoms the end of arginine has three N and one C, with let
 
 Add all five steps, and add the small circle that makes aspartate again. All molecules that are made and used cancel. What is left is
 
-$$ \ce{2 NH3 + CO2 + 3 ATP + 3 H2O -> CO(NH2)2 + 2 ADP + AMP + 4 P_i} $$ {#eq:ure-urea}
+$$ \ce{2 NH3} + \ce{CO2} + \text{3 ATP} + \ce{3 H2O} \to \ce{CO(NH2)2} + \text{2 ADP} + \text{AMP} + 4\,\mathrm{P_i} $$ {#eq:ure-urea}
 
 This is no law of its own. It is the sum of the steps, as the bill at the end of a meal is the sum of the plates. It does not tell you the order, and it does not show that one N came on aspartate.
 
-> **The same with charges.** The molecules are ions at pH 7.4. Then the sum is $\ce{2 NH4+ + HCO3- + 3 ATP^4- + 2 H2O -> CO(NH2)2 + 2 ADP^3- + AMP^2- + 4 HPO4^2- + 5 H+}$. Count the charge: $2 - 1 - 12 = -11$ on the left and $-6 - 2 - 8 + 5 = -11$ on the right. We have left out Mg²⁺, which sits on most of the ATP, and we have written only one form of the phosphate.
+> **The same with charges.** The molecules are ions at pH 7.4. Then the sum is $\ce{2 NH4+} + \ce{HCO3-} + \ce{3 ATP^4-} + \ce{2 H2O} \to \ce{CO(NH2)2} + \ce{2 ADP^3-} + \ce{AMP^2-} + \ce{4 HPO4^2-} + \ce{5 H+}$. Count the charge: $2 - 1 - 12 = -11$ on the left and $-6 - 2 - 8 + 5 = -11$ on the right. We have left out Mg²⁺, which sits on most of the ATP, and we have written only one form of the phosphate.
 
 ::: example ex:ure-seventy-grams (Seventy grams of protein)
 A person eats 70 g of protein in a day and keeps none of it. How much urea is made?

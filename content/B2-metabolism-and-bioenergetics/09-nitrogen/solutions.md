@@ -120,7 +120,7 @@ Yes, if they are mirror images: L-alanine and D-alanine both have pyruvate as th
 :::
 
 ::: solution exr:ure-one-twin
-*(1)* Different side chains stay different. So these two amino acids have different twins. *(2)* In alanine the four partners are H, $\ce{-NH3+}$, $\ce{-COO-}$ and $\ce{-CH3}$. In pyruvate the carbon atom has only three partners, and all lie in one plane. The left hand and the right hand are gone. *(3)* L-alanine and D-alanine have the same side chain and differ only in the hand. Both have pyruvate as their twin. *(4)* The enzyme. It holds the flat C=N from one side, and the proton can come only from the side where the enzyme has a group that gives it.
+*(1)* Different side chains stay different. So these two amino acids have different twins. *(2)* In alanine the four partners are H, $\ce{-NH3+}$, $\ce{-COO^-}$ and $\ce{-CH3}$. In pyruvate the carbon atom has only three partners, and all lie in one plane. The left hand and the right hand are gone. *(3)* L-alanine and D-alanine have the same side chain and differ only in the hand. Both have pyruvate as their twin. *(4)* The enzyme. It holds the flat C=N from one side, and the proton can come only from the side where the enzyme has a group that gives it.
 :::
 
 ::: answer exr:ure-after-a-meal

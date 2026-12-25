@@ -15,5 +15,5 @@ def problem_after_a_meal(c):
     q = Graph(c, (0, 10), (0, 200), (1.6, 1.35, 11.3, 4.4), [0, 2, 4, 6, 8, 10], [0, 50, 100, 150, 200], "hours after the meal", "percent of the value before")
     c.segment(q(0, 100), q(10, 100), color=GREY, width=0.9, dash="dashed")
     for top, peak, ink, t, at in ((50, 0.9, INK, "P", (1.45, 160)), (80, 4.0, SECOND, "Q", (5.0, 190))):
-        c.curve([q(h, y) for h, y in many(lambda h: 100 + top * (h / peak) ** 1.5 * math.exp(1.5 * (1 - h / peak)), 0, 10)], color=ink, width=2.0)
+        c.curve([q(h, y) for h, y in many(lambda h, top=top, peak=peak: 100 + top * (h / peak) ** 1.5 * math.exp(1.5 * (1 - h / peak)), 0, 10)], color=ink, width=2.0)
         c.text(q(*at), rf"\textbf{{{t}}}", gap=0, color=ink)

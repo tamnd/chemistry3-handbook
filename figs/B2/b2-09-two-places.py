@@ -1,6 +1,6 @@
 """B2, Chapter 9: two places."""
 
-from _b2_09 import GREY, INK, NITROGEN, OXYGEN, SECOND, page, phosphate, step, tint, words
+from _b2_09 import GREY, INK, NITROGEN, OXYGEN, SECOND, page, step, tint, words
 from _b2_ideas import box, link
 from chb.figlib import FULL, figure
 

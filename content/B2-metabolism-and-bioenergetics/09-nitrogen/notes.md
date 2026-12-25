@@ -29,7 +29,7 @@ The idea in it was new. Until then a path was a road with a beginning and an end
 ::: note {for=teachers}
 An *aminotransferase* is also called a *transaminase*. The two halves of the exchange are a *ping-pong mechanism*: one partner leaves before the next one comes. The exchange itself goes through an *aldimine* and a *ketimine*, and the proton shift between them is a *tautomerization*. The first enzyme of the circle is *carbamoyl phosphate synthetase I*. The way of alanine from muscle to liver and of glucose back is the *glucose-alanine cycle* or *Cahill cycle*. An animal that gives off mostly ammonia is *ammonotelic*, one with urea *ureotelic*, and one with uric acid *uricotelic*. An amino acid is *glucogenic* or *ketogenic* after the place where its carbon enters the main roads.
 
-The best question of this chapter costs nothing. Write $\ce{C3H7NO2 + 3 O2 ->}$ on the board, and let the class finish it. Most will write three CO₂ and water. Wait until somebody counts the N.
+The best question of this chapter costs nothing. Write $\ce{C3H7NO2 + 3 O2} \to$ on the board, and let the class finish it. Most will write three CO₂ and water. Wait until somebody counts the N.
 
 A second good question: "Is ammonia or ammonium the harmful one?" Let two groups defend one each. Both need the same picture, @fig:ure-ammonia-and-ammonium. In the end they find that the two cannot be had one without the other.
 

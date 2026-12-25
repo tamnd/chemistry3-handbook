@@ -2,7 +2,20 @@
 
 import math
 
-from _b2_09 import GREY, INK, METAL, NITROGEN, RIGHT, SECOND, WATER, disc, molecule, page, tint, words
+from _b2_09 import (
+    GREY,
+    INK,
+    METAL,
+    NITROGEN,
+    RIGHT,
+    SECOND,
+    WATER,
+    disc,
+    molecule,
+    page,
+    tint,
+    words,
+)
 from chb.figlib import FULL, figure
 
 

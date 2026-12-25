@@ -1,6 +1,6 @@
 """B2, Chapter 9: helper with an aldehyde."""
 
-from _b2_09 import hand, helper, lines, page, phosphate
+from _b2_09 import helper, lines, page
 from chb.figlib import FULL, figure, molecules
 
 

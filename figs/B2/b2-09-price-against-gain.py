@@ -1,6 +1,6 @@
 """B2, Chapter 9: price against gain."""
 
-from _b2_09 import BOOKS, INK, NITROGEN, amino, carbon, page, tint, tray, words
+from _b2_09 import BOOKS, INK, NITROGEN, page, tint, words
 from chb.figlib import FULL, figure
 
 

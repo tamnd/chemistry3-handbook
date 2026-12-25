@@ -1,6 +1,6 @@
 """B2, Chapter 9: change hands."""
 
-from _b2_09 import INK, amino, hand, helper, page, words
+from _b2_09 import INK, amino, hand, page, words
 from chb.figlib import FULL, figure, molecules
 
 

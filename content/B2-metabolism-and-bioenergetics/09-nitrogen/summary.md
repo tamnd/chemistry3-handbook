@@ -23,7 +23,7 @@ Four words for one group of atoms: hands, disguise, circle, price.
 | Formula | Meaning | Where |
 | ---------------------------------------- | ------------------------------------------ | ---------------- |
 | amino acid + 2-oxoglutarate ⇌ oxo acid + glutamate | the swap | @eq:ure-swap |
-| $\ce{2 NH3 + CO2 + 3 ATP + 3 H2O -> CO(NH2)2 + 2 ADP + AMP + 4 P_i}$ | the sum of the urea cycle | @eq:ure-urea |
+| $\ce{2 NH3} + \ce{CO2} + \text{3 ATP} + \ce{3 H2O} \to \ce{CO(NH2)2} + \text{2 ADP} + \text{AMP} + 4\,\mathrm{P_i}$ | the sum of the urea cycle | @eq:ure-urea |
 | mass of N = mass of protein / 6.25 | protein has 16 percent N | @ex:ure-seventy-grams |
 | mass of urea = 2.14 × mass of N | two N in 60.06 g/mol | @ex:ure-seventy-grams |
 | $[\mathrm{S}] = JK_\mathrm{m}/(fV_\mathrm{max} - J)$ | level before a slow step | @eq:ure-level |

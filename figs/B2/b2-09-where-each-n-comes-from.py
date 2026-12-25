@@ -1,6 +1,6 @@
 """B2, Chapter 9: where each n comes from."""
 
-from _b2_09 import GREY, INK, NITROGEN, OXYGEN, SECOND, ball, lines, page, phosphate, words
+from _b2_09 import GREY, INK, NITROGEN, OXYGEN, SECOND, ball, lines, page, words
 from _b2_ideas import box, link
 from chb.figlib import FULL, figure
 

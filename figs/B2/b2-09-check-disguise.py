@@ -1,6 +1,6 @@
 """B2, Chapter 9: check disguise."""
 
-from _b2_09 import BOOKS, GREY, METAL, NITROGEN, carbon, page, tint, words
+from _b2_09 import BOOKS, GREY, METAL, NITROGEN, page, tint, words
 from _b2_ideas import box, link
 from chb.figlib import FULL, figure
 

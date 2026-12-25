@@ -2,7 +2,7 @@
 
 import math
 
-from _b2_09 import INK, METAL, NITROGEN, amino, ball, hand, page, phosphate, tint, words
+from _b2_09 import INK, METAL, NITROGEN, ball, hand, page, phosphate, tint, words
 from chb.figlib import FULL, figure
 
 
