@@ -1,0 +1,1 @@
+- Added: O1 in Vietnamese has the six boxes "Máy tính đã kiểm tra điều này" of Chapters 5 to 8 that the English book got with the Lean proofs.
