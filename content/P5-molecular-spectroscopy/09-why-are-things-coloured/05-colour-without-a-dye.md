@@ -49,7 +49,7 @@ The first jump of salt and of two dyes. The coloured field is the light that we 
 
 *Second, everything is thrown about.* A heap has thousands of small faces. At each face a part of the light turns back. After many faces the light comes out in all directions, still with all its colours. That is white.
 
-Grind a coloured glass, and it gets pale, because the light turns back before it has gone through much glass. Wet a heap of salt or a white cloth, and it gets darker, because water fills the gaps and the faces turn less light back.
+Powder of coloured glass is pale, because the light turns back before it has gone through much glass. A wet cloth is darker than a dry one, because water fills the gaps and the faces turn less light back.
 
 And a crystal can get a colour without a dye molecule. If a chloride ion is missing in the crystal of salt, an electron can sit in the empty place, as in a small box. Its first jump takes light of 465 nm [@chen2010], and the crystal looks yellow. So a colour can also come from a *fault*. Solids have a volume of their own for this, M2.
 
@@ -73,7 +73,7 @@ $2nd = 2 \times 1.33 \times 300 = 798$ nm. The film is dark at 798 and at 399 nm
 *Look back.* Now look at it from the side, at 45°. The formula then has $\sqrt{n^2 - \sin^2\theta}$ in place of $n$, and the bright place moves to 451 nm. The film looks blue. The same water, the same soap, and another colour, only because you have moved your head.
 :::
 
-Here is the test that we need. *A dye does not care from where you look. A structure does.* A drop of a solution of the carrot dye is orange from each side. The film of soap changes its colours when you move, or when it gets thinner. There is a second test. Grind the thing, or press it, or fill its gaps with water. The molecules of a dye stay what they are. A structure is broken or changed, and its colour is gone.
+Here is the test that we need. *A dye does not care from where you look. A structure does.* A drop of a solution of the carrot dye is orange from each side. The film of soap changes its colours when you move, or when it gets thinner. There is a second test. When a thing is ground or pressed, or when water fills its gaps, the molecules of a dye stay what they are. A structure is broken or changed, and its colour is gone.
 
 The tests have limits. A structure without order, such as the small grains in a blue sky, has the same colour from many directions. And many things have both, a dye and a structure.
 

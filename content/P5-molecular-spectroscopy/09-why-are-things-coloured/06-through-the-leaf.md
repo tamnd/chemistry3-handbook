@@ -23,7 +23,7 @@ No chemical is used here, so there is no pictogram. The danger is strong light.
 - **One light only:** a room lamp with LEDs, of low power, behind its white cover. A white screen can take its place. No candle, no street lamp, no disc, no bare LED, no torch of a phone, no ultraviolet lamp, no tube and no lamp for welding.
 - **The lamp stands half a metre or more from the slit.** Nobody opens it, touches its wires or takes off its cover. It must be a lamp that stays cool.
 - **The leaf lies at the slit and never on the lamp.** It is a leaf of lettuce or spinach from the kitchen. No other plant is used, and nobody makes juice from it. No alcohol comes to this table.
-- **You stand or sit on the floor**, and not on a chair to reach the lamp.
+- **You stand or sit on the floor**, and not on a chair to reach the lamp. The room is dim, so nothing lies on the floor between the lamp and the box.
 - **Wear safety glasses when the box is cut or repaired.** An adult does this work. For the look through the film you do not need them.
 - **No child under six years and no animal** is in the room until all is put away.
 - **Afterwards** the leaf goes to the food waste, and nobody eats it. The tape and the paper towel go into the waste bin.
@@ -38,8 +38,8 @@ No chemical is used here, so there is no pictogram. The danger is strong light.
 The table, seen from above and not to scale. The lamp with its white cover, half a metre of air, the leaf before the slit, the box, and the phone behind the film.
 :::
 
-1. **Only the lamp.** Leave one weak lamp on beside the box, so that you can read the scale. Point the line on the lid at the covered lamp. Look through the film. The colours stand to the right, under the scale.
-2. Take a picture through the film with the phone. Write down where the blue is brightest, where the dark place after it is, and where the red ends.
+1. **Only the lamp.** Leave one weak lamp on beside the box, also with its white cover, so that you can read the scale. Point the line on the lid at the covered lamp. Look through the film. The colours stand to the right, under the scale.
+2. Take a picture through the film with the phone, with its flash off. Write down where the blue is brightest, where the dark place after it is, and where the red ends.
 3. **One leaf.** Dry the leaf with the paper towel. Fix it with two small pieces of tape, flat before the slit, so that no thick rib lies there. All the light must go through the leaf. Move nothing else.
 4. **Look, and take a second picture.** It is much darker. Let the camera take its time, and lay the phone against the box so that it does not shake.
 5. **Two leaves.** Fix the second one over the first. Look again, and take the third picture.

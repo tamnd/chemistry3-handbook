@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:cfl-dye-or-structure
-1. The orange juice and the green glass have dyes or ions that take light: their colours are the same from each side. The spot of oil, the feather and the shining disc have structures.
+1. The orange juice and the green glass have dyes or ions that take light: their colours are the same from each side. The spot of oil, the feather and the shining disc have structures. (Such a disc is a mirror. It is looked at under a room lamp, never in the sun.)
 2. How thick it is. Each colour belongs to one thickness, as in @eq:cfl-film. The rings are lines of equal thickness, like the lines on a map of a hill.
 3. The blue came from a structure, and grinding broke it. The brown is a dye that was there all the time.
 :::

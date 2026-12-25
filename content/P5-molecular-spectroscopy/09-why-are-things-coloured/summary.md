@@ -16,7 +16,7 @@ From the structure to the jump, from the jump to the band, and from the band to 
 - *The row.* The more double bonds in one unbroken row, the smaller is the jump (@fig:cfl-longer-row).
 - *The gap.* Bonds that take turns keep a gap, and so a carrot is orange and not black or clear (@prop:cfl-gap-stays).
 - *Four kinds.* The jump of a row is strong. The jump from a lone pair is weak, and water moves it to the blue. A jump between d clouds is weak. A jump that moves charge is strong (@sec:cfl-four-kinds).
-- *No dye.* The sky, a film of soap and a heap of salt have their look from their structure. Turn it, grind it or press it, and see whether the colour stays (@sec:cfl-film).
+- *No dye.* The sky, a film of soap and a heap of salt have their look from their structure. The colour of a structure can change when a thing is turned, ground or pressed. The colour of a dye stays (@sec:cfl-film).
 
 ## The formulas and their limits
 

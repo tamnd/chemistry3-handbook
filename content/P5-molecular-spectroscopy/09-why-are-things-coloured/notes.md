@@ -18,7 +18,7 @@ The spectra of the carrot dye and of the two chlorophylls are measured in hexane
 
 All colours were computed with the weights of the eye from an open formula [@wyman2013]. A screen or a printer can change them. The leaf is a model: three measured dyes in shares that we have invented. In a real leaf the dyes sit in proteins, the light goes in zigzag, and the bands lie some nanometres further to the red. The spectra in @fig:cfl-check-colour, @fig:cfl-check-kind and in some problems are invented, too, and each of them says so.
 
-The seven chains and the line with the gap are from the paper of Kuhn [@kuhn1949]. We fitted the line again. The bands of mesityl oxide come from notes for a course that do not name their source [@adpcollege2026].
+The seven chains and the line with the gap are from the paper of Kuhn [@kuhn1949]. We fitted the line again. The band of propanone in five solvents comes from notes for a course that do not name their source [@adpcollege2026].
 
 Of the talks with eight students we read the whole paper [@viennot2011]. No person has done the two labs. An AI agent made the safety reading, no person.
 
