@@ -48,7 +48,7 @@ Stay exact here. It was seen in relatives of cyclopropane, larger molecules that
 
 ## A second picture {#sec:str-second-picture}
 
-Arthur Walsh drew the same ring in another way. Give each carbon atom three orbitals of the kind that ethene has, sp². Two of them hold the hydrogen atoms. The third points to the *middle* of the ring, where three of them meet. And each atom has one p orbital left. It lies in the plane of the ring and touches its neighbours sideways, half as a π bond does.
+Arthur Walsh drew the same ring in another way. Give each carbon atom three orbitals of the kind that ethene has, sp². Two of them hold the hydrogen atoms. The third points to the *middle* of the ring, where three of them meet. And each atom has one p orbital left. It lies in the plane of the ring and touches its neighbours sideways, half as a π bond does. Look at the signs. At two sides of the triangle the lobes that touch have the same sign, and at the third side they do not. Turn any of the three round, and there is still a side that does not agree.
 
 ::: figure fig:str-two-pictures {fig=o3-02-two-pictures-of-the-small-ring width=1}
 Two pictures of one ring. Left, three bent bonds. Right, three orbitals that meet in the middle and three p orbitals along the edge. Both are models.
