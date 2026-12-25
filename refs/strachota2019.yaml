@@ -1,0 +1,14 @@
+key: strachota2019
+type: article
+authors: [Beata Strachota, Adama Morand, Jiří Dybal, Libor Matějka]
+title: "Control of Gelation and Properties of Reversible Diels-Alder Networks: Design of a Self-Healing Network"
+journal: Polymers
+volume: 11
+number: 6
+pages: "930"
+year: 2019
+doi: 10.3390/polym11060930
+open: true
+note: "Open under CC BY 4.0. The full text was read on 2026-12-25, without the supplement. The gel point is the crossing of the two moduli at 1 Hz. 0.66 and 111 min stand in Section 3.3, and 0.59 and 0.65 for the two partners in the text on Figure 9."
+uses:
+  M1/06: "The measured gel point, the arms of the monomer, and the comparison of a stiff and a flexible partner."

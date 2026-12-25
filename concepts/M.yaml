@@ -105,7 +105,7 @@
     vi: độ chức
   forms:
     en: [functionalities]
-  home: M1/06-networks-and-gels
+  home: M1/06-networks-and-gels/01-the-third-arm
   prerequisites: [monomer, functional-group]
 - id: polymer-network
   term:
@@ -113,7 +113,7 @@
     vi: mạng lưới polymer
   forms:
     en: [polymer networks]
-  home: M1/06-networks-and-gels
+  home: M1/06-networks-and-gels/01-the-third-arm
   prerequisites: [polymer, functionality]
 - id: gel-point
   term:
@@ -121,7 +121,7 @@
     vi: điểm gel
   forms:
     en: [gel points]
-  home: M1/06-networks-and-gels
+  home: M1/06-networks-and-gels/02-a-tree-that-does-not-end
   prerequisites: [polymer-network, flory-distribution]
 - id: chain-growth-polymerization
   term:
