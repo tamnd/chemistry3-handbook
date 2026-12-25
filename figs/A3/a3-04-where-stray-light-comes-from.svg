@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-04-where-stray-light-comes-from from figs/A3/a3-04-astray.py, function five_ways; fig:grt-lost -->
-<metadata id="m3-figure">{"name": "a3-04-where-stray-light-comes-from", "source": "figs/A3/a3-04-astray.py", "function": "five_ways", "labels": ["fig:grt-lost"], "sha256": "458024f2a0e5ed84038140e9ebf0b8718d467d6e6e0926faa69a92f22b0aa2b9", "kind": "apparatus", "alt": "The box from the side with its lid a little open, a cup of red water before the slit, the film and the camera. Five broken lines with numbers show light that lost its way. 1 comes in under the lid. 2 goes over the cup. 3 is thrown back by the wall inside the box. 4 is spread by a scratch on the film. 5 is spread by the edge of the slit."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-where-stray-light-comes-from", "source": "figs/A3/a3-04-astray.py", "function": "five_ways", "labels": ["fig:grt-lost"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "apparatus", "alt": "The box from the side with its lid a little open, a cup of red water before the slit, the film and the camera. Five broken lines with numbers show light that lost its way. 1 comes in under the lid. 2 goes over the cup. 3 is thrown back by the wall inside the box. 4 is spread by a scratch on the film. 5 is spread by the edge of the slit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

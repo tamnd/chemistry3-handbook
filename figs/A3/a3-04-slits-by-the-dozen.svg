@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.95pt" height="205.47pt" viewBox="0 0 367.95 205.47">
 <!-- figure a3-04-slits-by-the-dozen from figs/A3/a3-04-waves.py, function dozen; fig:grt-dozen -->
-<metadata id="m3-figure">{"name": "a3-04-slits-by-the-dozen", "source": "figs/A3/a3-04-waves.py", "function": "dozen", "labels": ["fig:grt-dozen"], "sha256": "d2bf4faba95bd4b13833d44b6d37903a8c071ca88399cdeda283e0d6ffab2d18", "kind": "graph", "alt": "Four curves near the first order of green light at 16 degrees, with 2, 4, 10 and 30 slits. The hill gets narrower each time the number of slits grows, and its middle stays at 16 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-slits-by-the-dozen", "source": "figs/A3/a3-04-waves.py", "function": "dozen", "labels": ["fig:grt-dozen"], "sha256": "e387e7a3b9a54a5b4cb0ffa354ce46bb88165b1752971a610bf5fb4061b747c9", "kind": "graph", "alt": "Four curves near the first order of green light at 16 degrees, with 2, 4, 10 and 30 slits. The hill gets narrower each time the number of slits grows, and its middle stays at 16 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

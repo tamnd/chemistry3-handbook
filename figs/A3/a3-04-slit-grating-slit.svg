@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-04-slit-grating-slit from figs/A3/a3-04-machine.py, function mono; fig:grt-slit-grating-slit -->
-<metadata id="m3-figure">{"name": "a3-04-slit-grating-slit", "source": "figs/A3/a3-04-machine.py", "function": "mono", "labels": ["fig:grt-slit-grating-slit"], "sha256": "04f011aa999552fba2ae97d50eb8fd5a5f423eda801ec76bce1d3bb499010130", "kind": "apparatus", "alt": "A box with two slits in its left wall and two curved mirrors at its right end. White light comes in through the lower slit, spreads to the lower mirror, and goes as parallel rays to a grating on the left. Blue, green and red leave the grating in three directions. The upper mirror throws each colour on its own place of the left wall. Green meets the upper slit and goes out."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-slit-grating-slit", "source": "figs/A3/a3-04-machine.py", "function": "mono", "labels": ["fig:grt-slit-grating-slit"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "apparatus", "alt": "A box with two slits in its left wall and two curved mirrors at its right end. White light comes in through the lower slit, spreads to the lower mirror, and goes as parallel rays to a grating on the left. Blue, green and red leave the grating in three directions. The upper mirror throws each colour on its own place of the left wall. Green meets the upper slit and goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

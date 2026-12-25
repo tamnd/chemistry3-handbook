@@ -4,7 +4,7 @@ title: Waves in Step
 
 ## What the film does {#sec:grt-what-the-film-does}
 
-Look at the film under a strong microscope. You find what @fig:grt-film shows: straight lines, one beside the other, 500 in each millimetre. Between two lines light goes through. So the film is a row of slits, and from the middle of one slit to the middle of the next one there are 2,000 nm.
+Look at the film under a strong microscope. You find what @fig:grt-film shows: straight lines, one beside the other, 500 in each millimetre. We draw it as if light went only between two lines, so the film is a row of slits. The real film is clear everywhere, and its ridges only hold the light back a little. This changes how bright each colour is, but not where it goes. In both cases, from the middle of one slit to the middle of the next one there are 2,000 nm.
 
 ::: figure fig:grt-film {fig=a3-04-film-under-a-lens width=0.9}
 A piece of the film, a bacterium and a part of a hair, all to one scale. The bacterium is as long as the distance between two slits. The sizes of the hair and of the bacterium are typical values [@bionumbershair2026; @bionumbersecoli2026].

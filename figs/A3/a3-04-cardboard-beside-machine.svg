@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-04-cardboard-beside-machine from figs/A3/a3-04-machine.py, function beside; fig:grt-cardboard -->
-<metadata id="m3-figure">{"name": "a3-04-cardboard-beside-machine", "source": "figs/A3/a3-04-machine.py", "function": "beside", "labels": ["fig:grt-cardboard"], "sha256": "04f011aa999552fba2ae97d50eb8fd5a5f423eda801ec76bce1d3bb499010130", "kind": "apparatus", "alt": "Two rows of five coloured boxes. The box of cardboard has a lamp behind paper, a cup, a gap and a film, a phone, and a ruler with a rule. The machine has a steady lamp, then slits and a turning grating, then the sample and beside it the blank, then a tube or a chip, then a program with a tested scale."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-cardboard-beside-machine", "source": "figs/A3/a3-04-machine.py", "function": "beside", "labels": ["fig:grt-cardboard"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "apparatus", "alt": "Two rows of five coloured boxes. The box of cardboard has a lamp behind paper, a cup, a gap and a film, a phone, and a ruler with a rule. The machine has a steady lamp, then slits and a turning grating, then the sample and beside it the blank, then a tube or a chip, then a program with a tested scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

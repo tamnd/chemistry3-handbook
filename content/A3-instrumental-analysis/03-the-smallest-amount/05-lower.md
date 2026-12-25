@@ -28,7 +28,7 @@ So before you buy, do a small experiment. Take half of the light away, for examp
 
 Now to a case in which none of the five boxes is guilty.
 
-The method of the United States for metals in water has two tables of limits [@epamethod2001]. The first one has estimated limits of the *instrument*, a plasma of hot argon. They are three times the scatter. The second table has the limits of the whole *method*. Here the water first goes through beakers, acid and a hot plate, and on this way it is made twice as strong.
+The method of the United States for metals in water has two tables of limits [@epamethod2001]. The first one has estimated limits of the *instrument*, a plasma of hot argon. They are three times the scatter. The second table has the limits of the whole *method*. Here the water first goes through beakers, acid and a hot plate, and on this way it is made twice as strong. These limits follow the rule for repeats of @ex:det-seven-blanks and not the factor three, so the two columns were not made in exactly the same way.
 
 | Metal | Instrument, µg/L | Whole method, µg/L |
 | --- | ---: | ---: |

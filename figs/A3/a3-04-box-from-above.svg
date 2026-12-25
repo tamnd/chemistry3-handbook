@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.66pt" height="168.39pt" viewBox="0 0 365.66 168.39">
 <!-- figure a3-04-box-from-above from figs/A3/a3-04-box.py, function above; fig:grt-box -->
-<metadata id="m3-figure">{"name": "a3-04-box-from-above", "source": "figs/A3/a3-04-box.py", "function": "above", "labels": ["fig:grt-box"], "sha256": "d4a2a590e88c9b635ead1da1daaf77b6be781df81291749e02d303451831ea1c", "kind": "apparatus", "alt": "From above: a lamp, a white paper before it, half a metre of air, and a box of 300 millimetres. In the wall of the box towards the lamp is a slit, and beside the slit a scale. At the other end is the film, and behind it a camera. White light goes straight from the slit to the camera. Broken lines show that the camera sees blue, green and red beside the slit on the scale, blue nearest to it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-box-from-above", "source": "figs/A3/a3-04-box.py", "function": "above", "labels": ["fig:grt-box"], "sha256": "fa7c404d32e568a02fcea95402da4641704620f6d7b10815d4b118039ef6df3b", "kind": "apparatus", "alt": "From above: a lamp, a white paper before it, half a metre of air, and a box of 300 millimetres. In the wall of the box towards the lamp is a slit, and beside the slit a scale. At the other end is the film, and behind it a camera. White light goes straight from the slit to the camera. Broken lines show that the camera sees blue, green and red beside the slit on the scale, blue nearest to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

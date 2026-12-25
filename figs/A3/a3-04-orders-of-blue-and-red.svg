@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-04-orders-of-blue-and-red from figs/A3/a3-04-waves.py, function fans; fig:grt-orders -->
-<metadata id="m3-figure">{"name": "a3-04-orders-of-blue-and-red", "source": "figs/A3/a3-04-waves.py", "function": "fans", "labels": ["fig:grt-orders"], "sha256": "f1a8465a6e28e358b0cc45ec8d2ef5e062d122737db551863d6b57ccee9cf7e4", "kind": "drawing", "alt": "Two fans of rays behind a film. Blue light of 450 nanometres has four orders, at 13.0, 26.7, 42.5 and 64.2 degrees. Red light of 650 nanometres has three orders, at 19.0, 40.5 and 77.2 degrees. In both fans the order zero goes straight on."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-orders-of-blue-and-red", "source": "figs/A3/a3-04-waves.py", "function": "fans", "labels": ["fig:grt-orders"], "sha256": "e387e7a3b9a54a5b4cb0ffa354ce46bb88165b1752971a610bf5fb4061b747c9", "kind": "drawing", "alt": "Two fans of rays behind a film. Blue light of 450 nanometres has four orders, at 13.0, 26.7, 42.5 and 64.2 degrees. Red light of 650 nanometres has three orders, at 19.0, 40.5 and 77.2 degrees. In both fans the order zero goes straight on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

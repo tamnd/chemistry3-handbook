@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-slit-makes-the-line from figs/A3/a3-04-slit.py, function makes; fig:grt-slit-line -->
-<metadata id="m3-figure">{"name": "a3-04-slit-makes-the-line", "source": "figs/A3/a3-04-slit.py", "function": "makes", "labels": ["fig:grt-slit-line"], "sha256": "9c405c12f03f5e1ecec2b6763f625cbf72263d3c07245fcdeede82190f0e5032", "kind": "graph", "alt": "Three slits of 0.2, 0.5 and 1 millimetre, and under each the green line that it makes. The lines are fields with straight sides, 1.2, 3.0 and 5.9 nanometres wide, all with their middle at 546 nanometres and all equally high."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-slit-makes-the-line", "source": "figs/A3/a3-04-slit.py", "function": "makes", "labels": ["fig:grt-slit-line"], "sha256": "da93bb8b117010b5175f55c07697bacf0111403477c298880206904294524487", "kind": "graph", "alt": "Three slits of 0.2, 0.5 and 1 millimetre, and under each the green line that it makes. The lines are fields with straight sides, 1.2, 3.0 and 5.9 nanometres wide, all with their middle at 546 nanometres and all equally high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

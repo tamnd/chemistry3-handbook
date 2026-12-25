@@ -25,7 +25,7 @@ That is the whole scale of your instrument. On its right side stand three length
 | Wavelength, nm | 400 | 450 | 500 | 550 | 600 | 650 | 700 |
 | --- | --: | --: | --: | --: | --: | --: | --: |
 | Place $x$, mm | 61.2 | 69.3 | 77.5 | 85.8 | 94.3 | 103.1 | 112.1 |
-| 1 mm is, nm | 6.3 | 6.2 | 6.0 | 5.9 | 5.8 | 5.6 | 5.5 |
+| 1 mm is, nm | 6.3 | 6.2 | 6.1 | 5.9 | 5.8 | 5.6 | 5.5 |
 
 The table is for $L = 300$ mm and 500 slits in a millimetre. The whole spectrum that you can see fits on 51 mm of paper, about the width of three fingers.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-04-ruler-and-colours from figs/A3/a3-04-box.py, function ruler; fig:grt-ruler -->
-<metadata id="m3-figure">{"name": "a3-04-ruler-and-colours", "source": "figs/A3/a3-04-box.py", "function": "ruler", "labels": ["fig:grt-ruler"], "sha256": "d4a2a590e88c9b635ead1da1daaf77b6be781df81291749e02d303451831ea1c", "kind": "graph", "alt": "Wavelength from 400 to 700 nanometres against the place on the scale from 0 to 300 millimetres, for three boxes. For 300 millimetres and 500 slits the colours stand between 61 and 112 millimetres, and the curve is nearly straight. For 600 millimetres they stand between 122 and 224. For 1,000 slits they stand between 131 and 294, and this curve bends."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-ruler-and-colours", "source": "figs/A3/a3-04-box.py", "function": "ruler", "labels": ["fig:grt-ruler"], "sha256": "fa7c404d32e568a02fcea95402da4641704620f6d7b10815d4b118039ef6df3b", "kind": "graph", "alt": "Wavelength from 400 to 700 nanometres against the place on the scale from 0 to 300 millimetres, for three boxes. For 300 millimetres and 500 slits the colours stand between 61 and 112 millimetres, and the curve is nearly straight. For 600 millimetres they stand between 122 and 224. For 1,000 slits they stand between 131 and 294, and this curve bends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

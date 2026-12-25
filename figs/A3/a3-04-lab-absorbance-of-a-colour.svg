@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-04-lab-absorbance-of-a-colour from figs/A3/a3-04-lab.py, function empty; fig:grt-lab-graph -->
-<metadata id="m3-figure">{"name": "a3-04-lab-absorbance-of-a-colour", "source": "figs/A3/a3-04-lab.py", "function": "empty", "labels": ["fig:grt-lab-graph"], "sha256": "6380ef174deb950a7361dd7a98ae3148eaa3fd948e4eadc1c77c45f8fb7f8c30", "kind": "graph", "alt": "An empty graph with squares. Along the bottom the wavelength from 440 to 660 nanometres with a line for each 20 nanometres, upwards the absorbance from 0 to 1.2. A faint curve of a model colour has its top at 505 nanometres and 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-lab-absorbance-of-a-colour", "source": "figs/A3/a3-04-lab.py", "function": "empty", "labels": ["fig:grt-lab-graph"], "sha256": "e742d888c739cc16a4056094d854cb5f52260887941aee0a0df91400023d6c45", "kind": "graph", "alt": "An empty graph with squares. Along the bottom the wavelength from 440 to 660 nanometres with a line for each 20 nanometres, upwards the absorbance from 0 to 1.2. A faint curve of a model colour has its top at 505 nanometres and 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

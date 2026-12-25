@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.74pt" height="183.87pt" viewBox="0 0 365.74 183.87">
 <!-- figure a3-04-box-builder from figs/A3/a3-04-box.py, function builder; fig:grt-builder -->
-<metadata id="m3-figure">{"name": "a3-04-box-builder", "source": "figs/A3/a3-04-box.py", "function": "builder", "labels": ["fig:grt-builder"], "sha256": "6f7f34c1669848024c5031f426e0e9c5839cf7ebb57b12094b0130421c9696c9", "kind": "graph", "alt": "Three rows, each with a scale in millimetres and a band of colours from 400 to 700 nanometres. In a box of 300 millimetres with 500 slits the colours stand from 61 to 112 millimetres and fit. With 450 millimetres they stand from 92 to 168, and the scale ends at 130 in the green. In a box of 200 millimetres with 1,000 slits they stand from 87 to 196, and only blue and green fit."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-box-builder", "source": "figs/A3/a3-04-box.py", "function": "builder", "labels": ["fig:grt-builder"], "sha256": "fa7c404d32e568a02fcea95402da4641704620f6d7b10815d4b118039ef6df3b", "kind": "graph", "alt": "Three rows, each with a scale in millimetres and a band of colours from 400 to 700 nanometres. In a box of 300 millimetres with 500 slits the colours stand from 61 to 112 millimetres and fit. With 450 millimetres they stand from 92 to 168, and the scale ends at 130 in the green. In a box of 200 millimetres with 1,000 slits they stand from 87 to 196, and only blue and green fit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

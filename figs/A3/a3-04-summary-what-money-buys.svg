@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-04-summary-what-money-buys from figs/A3/a3-04-rest.py, function money; fig:grt-summary -->
-<metadata id="m3-figure">{"name": "a3-04-summary-what-money-buys", "source": "figs/A3/a3-04-rest.py", "function": "money", "labels": ["fig:grt-summary"], "sha256": "05c9e3fc37395211beea29ceba6270965ab6f2966b3a1f786d53cd7f22b2560c", "kind": "drawing", "alt": "Four cards. Slit: decides how fine the picture is and how much light comes in; in the box 0.5 millimetres give 3 nanometres. Grating: decides how far the colours go apart; in the box 1 millimetre is worth 6 nanometres. Darkness: decides how high the roof of the absorbance is; in the box tape and black paper. Scale: decides how true a wavelength is; in the box plus or minus 7 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-summary-what-money-buys", "source": "figs/A3/a3-04-rest.py", "function": "money", "labels": ["fig:grt-summary"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "drawing", "alt": "Four cards. Slit: decides how fine the picture is and how much light comes in; in the box 0.5 millimetres give 3 nanometres. Grating: decides how far the colours go apart; in the box 1 millimetre is worth 6 nanometres. Darkness: decides how high the roof of the absorbance is; in the box tape and black paper. Scale: decides how true a wavelength is; in the box plus or minus 7 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

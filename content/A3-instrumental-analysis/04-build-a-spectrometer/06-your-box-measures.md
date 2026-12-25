@@ -18,7 +18,7 @@ Which light does a food colour take out of white light, and how few drops of it 
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. What to do is in @sec:a3-first-aid.
 - **Light that harms:** never the sun, never a laser and never a reflection of them. Not with your eye, not with the film and not with the camera. Such light can harm your eyes for life. A laser pointer stays out of the room.
-- **After sunset:** the film comes out after sunset only, so that no sun can fall into the box.
+- **After sunset:** nobody looks through the film before sunset, so that no sun can fall into the box. The box of Volume P1 has its film already. By day a piece of card is taped over the hole with the film, and nobody looks through the box.
 - **The lamp:** the white screen of a computer or of a second phone, or a room lamp with an LED that stays cool, behind white paper. The paper does not touch the lamp and does not lie on it. The light is half a metre from the slit. Nobody looks through the film at a bare LED, at the light of a phone or at a torch.
 - **Nobody opens a lamp,** and nobody touches its socket or its wires. No fluorescent tube and no old energy saving lamp: a broken one lets out a poisonous metal vapour. No candle.
 - **Water and power:** the cup stands on a tray. The lamp stands higher than the cup and to the side, never over it. No plug and no cable is on the tray or beside it. The screen and the phone run on their batteries, without a cable.
@@ -40,13 +40,13 @@ The table from the side. The lamp stands behind white paper, half a metre from t
 
 **By day, without the film in your hand**
 
-1. **Measure the box.** Line it inside with black paper and tape every gap. Measure the length $L$ from the scale to the film three times. Then measure the slit. Fold strips of the same paper until the stack just fits into the gap. One sheet is about a tenth of a millimetre thick. Measure it yourself, with a stack of many sheets. Write both down with their uncertainties.
+1. **Measure the box.** Tape a piece of card over the hole with the film. Line the box inside with black paper and tape every gap. Measure the length $L$ from the scale to the film three times. Then measure the slit. Fold strips of the same paper until the stack just fits into the gap. One sheet is about a tenth of a millimetre thick. Measure it yourself, with a stack of many sheets. Write both down with their uncertainties.
 2. **Compute three places.** Where should 450, 550 and 650 nm stand in *your* box? Use @eq:grt-scale and mark the three places on the scale with a pencil.
 3. **Mix the water.** Fill the jug with tap water to half a litre, let 12 drops of food colour fall in, and stir. This is the strong water, 24 drops in a litre. Keep one cup of it, with a label. Rinse the jug three times. Then make a litre with 4 drops, keep a cup of it, pour half of the jug away, fill up to a litre, and you have 2 drops in a litre. Keep a cup of that one, too. A last cup gets plain water.
 
-**After sunset, with the film**
+*After sunset, with the film*
 
-4. **Set up.** Put the cup of plain water on the tray, close before the slit. Pour water in or out with the spoon until its surface stands at half the height of the slit. So the lower half of the slit gets light through the water, and the upper half gets light through the empty part of the cup. Mark the place of the cup, and mark the height of the water on its side. All the cups are filled to this mark.
+4. **Set up.** Take the card off the film. Put the cup of plain water on the tray, close before the slit. Pour water in or out with the spoon until its surface stands at half the height of the slit. So the lower half of the slit gets light through the water, and the upper half gets light through the empty part of the cup. Mark the place of the cup, and mark the height of the water on its side. All the cups are filled to this mark.
 5. **One picture with everything in it.** Hold the camera against the film. In the picture you see two bands of colour, one above the other, and the scale (@fig:grt-lab-picture). The brightness must stay under 250. Fix the focus and the brightness if your phone can do it. Take three pictures of the plain water, and three of the strong water in the same place.
 6. **Twenty blanks.** Take twenty pictures of the plain water. Between two pictures one of you lifts the cup out, sets it on the tray and puts it back on its mark. Then take three pictures of the water with 2 drops and three of the water with 4 drops in a litre.
 
@@ -81,7 +81,7 @@ Your twelve points go here. The faint curve is a computed model colour and not y
 
 **The first number** is the wavelength at the top of the hill. Lay a smooth curve by hand through the points and read the top. Its uncertainty has two parts: the scale, which is about 7 nm if you have not checked your film (@ex:grt-own-error), and the top itself, which you find to 10 nm or so on a broad hill. Add the squares.
 
-**The second number** is the bandwidth of your slit: its width in millimetres times the nanometres that a millimetre is worth at your top. For 0.5 mm at 500 nm it is $0.5 \times 6.0 = 3.0$ nm. The uncertainty is the one of the slit. If you know the slit to 0.1 mm, it is 0.6 nm.
+**The second number** is the bandwidth of your slit: its width in millimetres times the nanometres that a millimetre is worth at your top. For 0.5 mm at 500 nm it is $0.5 \times 6.1 = 3.0$ nm. The uncertainty is the one of the slit. If you know the slit to 0.1 mm, it is 0.6 nm.
 
 **The third number** is the scatter of the twenty blanks. Go to the place of your top. In each of the twenty pictures divide the lower band by the upper one, and divide all by their mean. The standard deviation, in percent, is $s_\mathrm{B}$. Its uncertainty with twenty blanks is about a sixth of it.
 

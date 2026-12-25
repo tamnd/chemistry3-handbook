@@ -71,10 +71,10 @@ It did not buy more pixels. @sec:grt-more-pixels says why this would not have he
 
 Is a machine with a finer slit always right? Here is one that you can look into, because its builders opened everything.
 
-A group in Hanoi built a spectrometer for a small telescope [@phanthanh2025]. Its walls come out of a 3D printer. It has a slit of 0.025 mm, a grating with 1,200 lines in a millimetre, lenses, and a camera. The builders published the drawings, and they published the pictures and the files, too [@nguyenlamp2025]. One of the files is the spectrum of a fluorescent lamp in front of the telescope. We redraw it in @fig:grt-mercury.
+A group of astronomers, most of them in Vietnam, built a spectrometer for a small telescope [@phanthanh2025]. Its walls come out of a 3D printer. It has a slit of 0.025 mm, a grating with 1,200 lines in a millimetre, lenses, and a camera. The builders published the drawings, and they published the pictures and the files, too [@nguyenlamp2025]. One of the files is the spectrum of a fluorescent lamp in front of the telescope. We redraw it in @fig:grt-mercury.
 
 ::: figure fig:grt-mercury {fig=a3-04-spectrum-of-mercury width=1}
-The spectrum of a fluorescent lamp in the open file, from 409.6 to 646.7 nm. The marks show where four lines of mercury should stand [@barreto2019]. The coat of the lamp makes the broad hills. The small line near 615 nm is not in our table, and we do not name it. Two pictures were joined near 475 nm. The last point of the file, a jump at its edge, is left out. Data of [@nguyenlamp2025], redrawn.
+The spectrum of a fluorescent lamp in the open file, from 409.6 to 646.7 nm. The marks show where four lines of mercury should stand [@barreto2019]. The coat of the lamp makes the broad hills. The small line near 615 nm is not in our table, and we do not name it. The builders joined the pictures by hand, with one seam near 475 nm, and they fitted the brightness of each piece to its neighbour by eye. So places can be compared here, but not the heights of lines that stand far apart. The last point of the file, a jump at its edge, is left out. Data of [@nguyenlamp2025], redrawn.
 :::
 
 There is mercury in such a lamp, and its lines have been measured so well that they are used as marks. So nobody has to believe the scale of the instrument. The lamp tests it.

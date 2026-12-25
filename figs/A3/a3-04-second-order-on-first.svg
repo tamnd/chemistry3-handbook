@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-04-second-order-on-first from figs/A3/a3-04-astray.py, function guest; fig:grt-second-order -->
-<metadata id="m3-figure">{"name": "a3-04-second-order-on-first", "source": "figs/A3/a3-04-astray.py", "function": "guest", "labels": ["fig:grt-second-order"], "sha256": "65387d1d816fc34575cbb31f65073508cf37d50d4bf8feb593c15b17fc7b537b", "kind": "drawing", "alt": "Two drawings of light that falls on a film. Above: infrared light of 800 nanometres leaves at 23.6 degrees in its first order, and blue light of 400 nanometres leaves in the same direction in its second order. Below: an orange filter stands before the film, the blue light ends at it, and only the light of 800 nanometres leaves at 23.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-second-order-on-first", "source": "figs/A3/a3-04-astray.py", "function": "guest", "labels": ["fig:grt-second-order"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "drawing", "alt": "Two drawings of light that falls on a film. Above: infrared light of 800 nanometres leaves at 23.6 degrees in its first order, and blue light of 400 nanometres leaves in the same direction in its second order. Below: an orange filter stands before the film, the blue light ends at it, and only the light of 800 nanometres leaves at 23.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

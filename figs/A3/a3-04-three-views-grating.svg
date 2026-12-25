@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-04-three-views-grating from figs/A3/a3-04-rest.py, function views; fig:grt-three-views -->
-<metadata id="m3-figure">{"name": "a3-04-three-views-grating", "source": "figs/A3/a3-04-rest.py", "function": "views", "labels": ["fig:grt-three-views"], "sha256": "2e9751313f784c4f706d641db71c539b41d69b6d882f4d3b172788c66afff061", "kind": "three-views", "alt": "Three views. Left: a white lamp in the dark with a band of colours at its side. Middle: a wall with five slits, circles of waves around each slit, and one direction in which a straight line touches waves from all the slits. Right: a triangle with the long side d, the angle theta and the short side lambda, and the rule d sin theta equals lambda."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-three-views-grating", "source": "figs/A3/a3-04-rest.py", "function": "views", "labels": ["fig:grt-three-views"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "three-views", "alt": "Three views. Left: a white lamp in the dark with a band of colours at its side. Middle: a wall with five slits, circles of waves around each slit, and one direction in which a straight line touches waves from all the slits. Right: a triangle with the long side d, the angle theta and the short side lambda, and the rule d sin theta equals lambda."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

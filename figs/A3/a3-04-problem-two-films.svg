@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure a3-04-problem-two-films from figs/A3/a3-04-rest.py, function films; fig:grt-problem-films -->
-<metadata id="m3-figure">{"name": "a3-04-problem-two-films", "source": "figs/A3/a3-04-rest.py", "function": "films", "labels": ["fig:grt-problem-films"], "sha256": "05c9e3fc37395211beea29ceba6270965ab6f2966b3a1f786d53cd7f22b2560c", "kind": "apparatus", "alt": "The box from above, 300 millimetres long and 170 millimetres wide. The slit is at the lower end of the left wall, and a scale goes up from it to 170 millimetres. The film is at the right end, straight opposite the slit. Its number of slits is left open, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-problem-two-films", "source": "figs/A3/a3-04-rest.py", "function": "films", "labels": ["fig:grt-problem-films"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "apparatus", "alt": "The box from above, 300 millimetres long and 170 millimetres wide. The slit is at the lower end of the left wall, and a scale goes up from it to 170 millimetres. The film is at the right end, straight opposite the slit. Its number of slits is left open, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -189,7 +189,7 @@ Use the rule for the slope with $d = 1000$ nm and $L = 60$ mm. The sine at 550 n
 ::: solution exr:grt-advert
 1. $\cos\theta = 0.835$, and $(1000/60) \times 0.835^3 = 9.7$ nm for a millimetre.
 2. $0.1 \times 9.7 = 0.97$ nm, about 1 nm.
-3. Yes. The slit is ten times narrower, and the bandwidth is five to ten times smaller. A good thing can have a bad advertisement.
+3. Yes. It is five to ten times smaller, if the slit is as narrow as the small print says. A good thing can have a bad advertisement.
 4. Five points lie on each line. Two lines that are 0.4 nm apart are two pixels apart, and still they are one line in the picture.
 5. A spectrum in the visible has a few broad bands. If two substances have equal bands, no bandwidth can part them. One must part the substances first, or ask another question of the molecule.
 6. For example: How large is the bandwidth, measured with one sharp line? How large is the stray light, and at which wavelength? With which lamp was the scale checked?

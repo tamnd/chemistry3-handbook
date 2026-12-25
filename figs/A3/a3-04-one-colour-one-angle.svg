@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="219.87pt" viewBox="0 0 370.62 219.87">
 <!-- figure a3-04-one-colour-one-angle from figs/A3/a3-04-waves.py, function sharp; fig:grt-one-angle -->
-<metadata id="m3-figure">{"name": "a3-04-one-colour-one-angle", "source": "figs/A3/a3-04-waves.py", "function": "sharp", "labels": ["fig:grt-one-angle"], "sha256": "d2bf4faba95bd4b13833d44b6d37903a8c071ca88399cdeda283e0d6ffab2d18", "kind": "graph", "alt": "Three curves of brightness against direction, from minus 5 to 40 degrees. All have their high points at 0, 16.0 and 33.4 degrees. With 2 slits the hills are as broad as the valleys. With 5 slits they are narrower, with small hills between them. With 50 slits they are thin lines."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-one-colour-one-angle", "source": "figs/A3/a3-04-waves.py", "function": "sharp", "labels": ["fig:grt-one-angle"], "sha256": "e387e7a3b9a54a5b4cb0ffa354ce46bb88165b1752971a610bf5fb4061b747c9", "kind": "graph", "alt": "Three curves of brightness against direction, from minus 5 to 40 degrees. All have their high points at 0, 16.0 and 33.4 degrees. With 2 slits the hills are as broad as the valleys. With 5 slits they are narrower, with small hills between them. With 50 slits they are thin lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
