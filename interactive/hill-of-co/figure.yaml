@@ -1,0 +1,46 @@
+# P5, chapter 3. The crowd of carbon monoxide in its turning levels, and the lines that start from them. The still picture is figs/P5/p5-03-hill-of-co.py.
+inputs:
+  - key: k
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 10
+    max: 1000
+    step: 1
+    start: 100
+readout:
+  - key: hill
+    label: {en: "Most crowded level, <var>J</var>", vi: "Mức đông nhất, <var>J</var>"}
+    digits: 0
+  - key: share
+    label: {en: "Its share", vi: "Tỉ lệ của mức này"}
+    unit: "%"
+    digits: 1
+  - key: tooth
+    label: {en: "The strongest line starts from <var>J</var>", vi: "Vạch mạnh nhất xuất phát từ <var>J</var>"}
+    digits: 0
+  - key: low
+    label: {en: "Share of <var>J</var> = 0", vi: "Tỉ lệ của mức <var>J</var> = 0"}
+    unit: "%"
+    digits: 1
+say:
+  cloud:
+    en: "As cold as a cloud between the stars: a few levels are in use, and the comb is short."
+    vi: "Lạnh như một đám mây giữa các vì sao: chỉ vài mức có phân tử, và chiếc lược rất ngắn."
+  cool:
+    en: "Look at the two dark marks. The strongest line starts from a higher level than the most crowded one."
+    vi: "Hãy nhìn hai dấu đậm. Vạch mạnh nhất xuất phát từ một mức cao hơn mức đông nhất."
+  room:
+    en: "Near room temperature the crowd has its top at J = 7, and the strongest line starts five levels higher or so."
+    vi: "Gần nhiệt độ phòng, mức đông nhất là J = 7, còn vạch mạnh nhất xuất phát từ mức cao hơn khoảng năm bậc."
+  hot:
+    en: "The hill is low and wide. The first teeth are nearly gone, and the far end of the comb has grown."
+    vi: "Ngọn đồi thấp và rộng. Các vạch đầu gần như biến mất, còn đầu xa của chiếc lược đã mọc cao."
+# From a second program in Python with a sum over 110 levels.
+checks:
+  - in: {k: 10}
+    out: {hill: 1, share: 43.478945267359634, tooth: 1, low: 25.200883004037664, say: cloud}
+  - in: {k: 100}
+    out: {hill: 4, share: 14.182652148600898, tooth: 6, low: 2.7400544076242555, say: cool}
+  - in: {k: 298}
+    out: {hill: 7, share: 8.248836766980963, tooth: 12, low: 0.9247161125788547, say: room}
+  - in: {k: 1000}
+    out: {hill: 13, share: 4.501067687399145, tooth: 22, low: 0.27571556378104356, say: hot}

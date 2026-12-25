@@ -1,0 +1,6 @@
+title: Measuring a Trace
+budget: 38
+concepts: [censored-data]
+figures: [e2-13-opening-not-detected, e2-13-look-here-first, e2-13-way-of-a-bottle, e2-13-patterson-room, e2-13-three-blanks, e2-13-check-blank, e2-13-three-hills, e2-13-seven-blanks, e2-13-two-limits, e2-13-three-views-trace, e2-13-limit-of-two-rounds, e2-13-what-to-write, e2-13-check-limit, e2-13-one-gram-of-a-hill, e2-13-grains-in-a-spoon, e2-13-six-starts, e2-13-check-samples, e2-13-list-with-gaps, e2-13-trend-that-is-none, e2-13-red-beam, e2-13-sensor-against-station, e2-13-humid-days, e2-13-many-wrong, e2-13-lab-row-of-glasses, e2-13-thirty-results, e2-13-error-nothing-there, e2-13-summary-trace, e2-13-problem-report, e2-13-problem-two-labs, e2-13-problem-sensor, e2-13-problem-grid, e2-13-problem-one-week, e2-13-problem-map]
+data: [cheap-sensor, street-hours, two-rounds]
+sources: [barkjohn2021, caltechlead2015, cfr50appendixl2023, epaairdata2026, epaclean1996, epamdl2016, epamethod16312002, epamethod16691996, epamethod5332019, epapfasrule2024, epaucmr2026, helsel2006, settle1980, usgsstatistics2020]
