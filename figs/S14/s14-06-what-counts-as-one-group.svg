@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.15pt" height="108.07pt" viewBox="0 0 357.15 108.07">
 <!-- figure s14-06-what-counts-as-one-group from figs/S14/s14-06-what-counts-as-one-group.py, function one_group; fig:shp-what-counts-as-one-group -->
-<metadata id="m3-figure">{"name": "s14-06-what-counts-as-one-group", "source": "figs/S14/s14-06-what-counts-as-one-group.py", "function": "one_group", "labels": ["fig:shp-what-counts-as-one-group"], "sha256": "d7be390f4640da619c621c5b3f9a9d3c9d9f5279c7d72919918710c39c99a57a", "kind": "structure", "alt": "Four small Lewis structures, each with one pale band. In methane the band lies on one single bond, 2 electrons. In methanal it lies on the double bond, 4 electrons. In hydrogen cyanide it lies on the triple bond, 6 electrons. In ammonia it lies on the lone pair at N, 2 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-what-counts-as-one-group", "source": "figs/S14/s14-06-what-counts-as-one-group.py", "function": "one_group", "labels": ["fig:shp-what-counts-as-one-group"], "sha256": "af58a4066b98816e967c0c0534536e6834c291654108db92fac14df2a7131812", "kind": "structure", "alt": "Four small Lewis structures, each with one pale band. In methane the band lies on one single bond, 2 electrons. In methanal it lies on the double bond, 4 electrons. In hydrogen cyanide it lies on the triple bond, 6 electrons. In ammonia it lies on the lone pair at N, 2 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a2-10-four-cards from figs/A2/a2-10-four-cards.py, function cards; fig:crs-four-cards -->
-<metadata id="m3-figure">{"name": "a2-10-four-cards", "source": "figs/A2/a2-10-four-cards.py", "function": "cards", "labels": ["fig:crs-four-cards"], "sha256": "7c04b0e51dd177adbbcfbb0fdd92ca2c29668a5277b86f7822331a9c625deffa", "kind": "drawing", "alt": "Four cards in a row on the board. CH2=CH has one ring, at its right edge. C with CH3 and OH has a ring at the left and one at the right. CH2-CH2 has a ring at both sides too. CH=C with two CH3 has one ring, at its left edge. Below stands: 1 + 2 + 2 + 1 = 6 free ends, so three joints."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-four-cards", "source": "figs/A2/a2-10-four-cards.py", "function": "cards", "labels": ["fig:crs-four-cards"], "sha256": "66e5627e1e254169fab47fd48cd8a44bd283a7817a258cf376e0fdf440412b92", "kind": "drawing", "alt": "Four cards in a row on the board. CH2=CH has one ring, at its right edge. C with CH3 and OH has a ring at the left and one at the right. CH2-CH2 has a ring at both sides too. CH=C with two CH3 has one ring, at its left edge. Below stands: 1 + 2 + 2 + 1 = 6 free ends, so three joints."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

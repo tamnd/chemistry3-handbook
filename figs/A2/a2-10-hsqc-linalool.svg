@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a2-10-hsqc-linalool from figs/A2/a2-10-hsqc-linalool.py, function hsqc; fig:crs-hsqc-linalool -->
-<metadata id="m3-figure">{"name": "a2-10-hsqc-linalool", "source": "figs/A2/a2-10-hsqc-linalool.py", "function": "hsqc", "labels": ["fig:crs-hsqc-linalool"], "sha256": "3fef0073de1b84a9a29a0aed90f8dea34f9f59c18293d3199d6d51f7922b86d9", "kind": "spectrum", "alt": "The measured HSQC map of linalool. Across the proton shift in two pieces, from 6.1 to 4.9 and from 2.2 to 1.1, with the proton spectrum and the letters a to i on top. Down the carbon shift in three pieces with the letters A to J at the left. Nine spots: a at A, b and d at D, c at C, e at I, f at H, g at J, h at F, i at G. Dashed lines run at B and at E, and no spot stands on them."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-hsqc-linalool", "source": "figs/A2/a2-10-hsqc-linalool.py", "function": "hsqc", "labels": ["fig:crs-hsqc-linalool"], "sha256": "c0fe2e537e6c1c8aaf068e0d4cfa595e81f42e976e53797c81f105b70c853f25", "kind": "spectrum", "alt": "The measured HSQC map of linalool. Across the proton shift in two pieces, from 6.1 to 4.9 and from 2.2 to 1.1, with the proton spectrum and the letters a to i on top. Down the carbon shift in three pieces with the letters A to J at the left. Nine spots: a at A, b and d at D, c at C, e at I, f at H, g at J, h at F, i at G. Dashed lines run at B and at E, and no spot stands on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

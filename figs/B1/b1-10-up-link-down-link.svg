@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b1-10-up-link-down-link from figs/B1/b1-10-up-link-down-link.py, function f; fig:swe-up-down -->
-<metadata id="m3-figure">{"name": "b1-10-up-link-down-link", "source": "figs/B1/b1-10-up-link-down-link.py", "function": "f", "labels": ["fig:swe-up-down"], "sha256": "0d8eb1ff5103c58fcc2f0628f2c40825db730b28b2d16af7930bca26ad1ade20", "kind": "molecule-3d", "alt": "Above, three glucose rings with beta links in a straight line, as sticks. The middle ring is turned over: its CH2OH group is on the other side. Three blue arrows from link to link point nearly the same way. Below, three glucose rings with alpha links, seen along the axis of the coil. They stand on a part of a circle, and each of the three brown arrows is turned by 60 degrees against the one before."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-up-link-down-link", "source": "figs/B1/b1-10-up-link-down-link.py", "function": "f", "labels": ["fig:swe-up-down"], "sha256": "f24306f3be0c02a96a379376659de8f60f441e49d237313093dca022c5807c86", "kind": "molecule-3d", "alt": "Above, three glucose rings with beta links in a straight line, as sticks. The middle ring is turned over: its CH2OH group is on the other side. Three blue arrows from link to link point nearly the same way. Below, three glucose rings with alpha links, seen along the axis of the coil. They stand on a part of a circle, and each of the three brown arrows is turned by 60 degrees against the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure a2-14-case-sheet from figs/A2/a2-14-case-sheet.py, function case_sheet; fig:cld-case-sheet -->
-<metadata id="m3-figure">{"name": "a2-14-case-sheet", "source": "figs/A2/a2-14-case-sheet.py", "function": "case_sheet", "labels": ["fig:cld-case-sheet"], "sha256": "ce36fdb5ea5a4f564088c2a31d4ad7506e853e6ee9002068c8ddfd7122f3808c", "kind": "spectrum", "sidecar": "23c3912ebfbaa830c2efe6bbc9651d07693b33c8d07175d336d06272c0c2305e", "alt": "The sheet of the first case. Mass: peaks at 166 and 124. Infrared: a wide band at 3357 and strong bands at 1725 and 1604. Carbon: nine lines at 170.3, 156.5, 151.3, 140.8, 114.4, 114.1, 106.4, 21.5 and 21.3 ppm. Proton: signals at 6.47, 6.36, 5.65, 2.28 and 2.27 ppm; the comb at 6.36 has steps of 1.7 Hz."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-case-sheet", "source": "figs/A2/a2-14-case-sheet.py", "function": "case_sheet", "labels": ["fig:cld-case-sheet"], "sha256": "e7d67a799ca1011e379ce1a32f1553cd4f91c1cb41133bb05ddb0d7e99663822", "kind": "spectrum", "sidecar": "23c3912ebfbaa830c2efe6bbc9651d07693b33c8d07175d336d06272c0c2305e", "alt": "The sheet of the first case. Mass: peaks at 166 and 124. Infrared: a wide band at 3357 and strong bands at 1725 and 1604. Carbon: nine lines at 170.3, 156.5, 151.3, 140.8, 114.4, 114.1, 106.4, 21.5 and 21.3 ppm. Proton: signals at 6.47, 6.36, 5.65, 2.28 and 2.27 ppm; the comb at 6.36 has steps of 1.7 Hz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-03-lab-hundred-draws from figs/A2/a2-03-lab-hundred-draws.py, function lab_hundred_draws; fig:twp-lab-hundred -->
-<metadata id="m3-figure">{"name": "a2-03-lab-hundred-draws", "source": "figs/A2/a2-03-lab-hundred-draws.py", "function": "lab_hundred_draws", "labels": ["fig:twp-lab-hundred"], "sha256": "97994e7981b1092c119db9ab112e9c8f5356dd4913db9587c020b360d357fc2d", "kind": "graph", "alt": "Three bars for 70, 72 and 74 with 56, 38 and 6 pairs. A line on each bar goes 5, 5 and 2.4 up and down. A filled dot for one simulated game and a cross for real chlorine at 57, 37 and 6 lie near the top of each bar."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-lab-hundred-draws", "source": "figs/A2/a2-03-lab-hundred-draws.py", "function": "lab_hundred_draws", "labels": ["fig:twp-lab-hundred"], "sha256": "d3ad965e4b9bbffc1745dd8bf3b15440dcf180877d1a90d744041fc2df49faae", "kind": "graph", "alt": "Three bars for 70, 72 and 74 with 56, 38 and 6 pairs. A line on each bar goes 5, 5 and 2.4 up and down. A filled dot for one simulated game and a cross for real chlorine at 57, 37 and 6 lie near the top of each bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

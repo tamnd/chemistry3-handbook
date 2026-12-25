@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b1-10-three-ways-to-draw from figs/B1/b1-10-three-ways-to-draw.py, function f; fig:swe-three-ways -->
-<metadata id="m3-figure">{"name": "b1-10-three-ways-to-draw", "source": "figs/B1/b1-10-three-ways-to-draw.py", "function": "f", "labels": ["fig:swe-three-ways"], "sha256": "da8b328fe1f50e8484d3ea3ab287c4198c9679b7b209037feb737dcaaabf142f", "kind": "structure", "alt": "Glucose three times. Left: the open chain of Fischer with the numbers 1 to 6, CHO above, and the OH groups of carbon 2, 3, 4 and 5 right, left, right, right. Middle: the flat ring of Haworth with the same numbers. The OH groups of carbon 2 and 4 are down, that of carbon 3 is up, and the OH group of carbon 1 is up, in blue. Right: the chair with the same groups, all pointing outward."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-three-ways-to-draw", "source": "figs/B1/b1-10-three-ways-to-draw.py", "function": "f", "labels": ["fig:swe-three-ways"], "sha256": "a16a9768d8c1abcb62b54eba9e12cc9cbd7d53917180c0fc5d8180bff0d0a34d", "kind": "structure", "alt": "Glucose three times. Left: the open chain of Fischer with the numbers 1 to 6, CHO above, and the OH groups of carbon 2, 3, 4 and 5 right, left, right, right. Middle: the flat ring of Haworth with the same numbers. The OH groups of carbon 2 and 4 are down, that of carbon 3 is up, and the OH group of carbon 1 is up, in blue. Right: the chair with the same groups, all pointing outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

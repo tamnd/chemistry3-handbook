@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.27pt" viewBox="0 0 378.1 252.27">
 <!-- figure a2-07-lab-sheets-pure from figs/A2/a2-07-lab-sheets-pure.py, function pure; fig:shi-lab-sheets-a -->
-<metadata id="m3-figure">{"name": "a2-07-lab-sheets-pure", "source": "figs/A2/a2-07-lab-sheets-pure.py", "function": "pure", "labels": ["fig:shi-lab-sheets-a"], "sha256": "0e68616383b2b8ad02282ebd71d3e3bf0bd4e357647c386908743089e0d00a3d", "kind": "spectrum", "alt": "Two sheets on squared paper with an axis from 8 to 0 ppm. Sheet A has a triangle at 7.07 with 16 squares and one at 2.31 with 24 squares. Sheet B has one wide triangle at 1.43 with 36 squares."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-lab-sheets-pure", "source": "figs/A2/a2-07-lab-sheets-pure.py", "function": "pure", "labels": ["fig:shi-lab-sheets-a"], "sha256": "3271d7af4a85fa3756693db93ee9f3b82470a36fd889db30a5fb5d7f148f392f", "kind": "spectrum", "alt": "Two sheets on squared paper with an axis from 8 to 0 ppm. Sheet A has a triangle at 7.07 with 16 squares and one at 2.31 with 24 squares. Sheet B has one wide triangle at 1.43 with 36 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure b1-10-glucose-ring-in-space from figs/B1/b1-10-glucose-ring-in-space.py, function f; fig:swe-ring-space -->
-<metadata id="m3-figure">{"name": "b1-10-glucose-ring-in-space", "source": "figs/B1/b1-10-glucose-ring-in-space.py", "function": "f", "labels": ["fig:swe-ring-space"], "sha256": "3733526a41d2edaf7259f95dbbf7684abb8c4b66bcf6711a8f02b5639ed36b6a", "kind": "molecule-3d", "alt": "Two models of a glucose ring with balls and sticks, seen from the side and a little from above. Carbon 1 is green and stands in front on the right. On the left, beta: all OH groups and the CH2OH group point away to the sides, and only small hydrogen atoms stand up or down. On the right, alpha: the same ring, but the OH group of carbon 1 points straight down, and an arrow marks it."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-glucose-ring-in-space", "source": "figs/B1/b1-10-glucose-ring-in-space.py", "function": "f", "labels": ["fig:swe-ring-space"], "sha256": "6594e3fc623e180dd30fdb13023545a3f67b69cd8dbee466d32a7d28233e6998", "kind": "molecule-3d", "alt": "Two models of a glucose ring with balls and sticks, seen from the side and a little from above. Carbon 1 is green and stands in front on the right. On the left, beta: all OH groups and the CH2OH group point away to the sides, and only small hydrogen atoms stand up or down. On the right, alpha: the same ring, but the OH group of carbon 1 points straight down, and an arrow marks it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

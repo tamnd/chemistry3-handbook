@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure a2-14-sealed-sheet from figs/A2/a2-14-sealed-sheet.py, function sealed_sheet; fig:cld-sealed -->
-<metadata id="m3-figure">{"name": "a2-14-sealed-sheet", "source": "figs/A2/a2-14-sealed-sheet.py", "function": "sealed_sheet", "labels": ["fig:cld-sealed"], "sha256": "e177c62c076ebfe37b5fb0df14c5c6018d77ee72d0fea126cf30115188cec062", "kind": "spectrum", "alt": "The sheet of the sealed case. Mass: peaks at 236, 194, 152 and 137. Infrared: no wide band above 3100, strong bands at 1765 and 1684. Carbon: eleven lines at 196.4, 169.1, 168.4, 154.1, 150.2, 131.5, 128.2, 119.2, 117.5, 29.5 and 21.2 ppm. Proton: 7.84, 7.09, 6.95, 2.53, 2.33 and 2.29 ppm, with combs of 8.6 and 2.1 Hz."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sealed-sheet", "source": "figs/A2/a2-14-sealed-sheet.py", "function": "sealed_sheet", "labels": ["fig:cld-sealed"], "sha256": "59fb9c9f24f2606212636a6553916ae6dad0ac442bd8fd73f33188041a8d2552", "kind": "spectrum", "alt": "The sheet of the sealed case. Mass: peaks at 236, 194, 152 and 137. Infrared: no wide band above 3100, strong bands at 1765 and 1684. Carbon: eleven lines at 196.4, 169.1, 168.4, 154.1, 150.2, 131.5, 128.2, 119.2, 117.5, 29.5 and 21.2 ppm. Proton: 7.84, 7.09, 6.95, 2.53, 2.33 and 2.29 ppm, with combs of 8.6 and 2.1 Hz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a2-03-summary-patterns from figs/A2/a2-03-summary-patterns.py, function summary_patterns; fig:twp-summary -->
-<metadata id="m3-figure">{"name": "a2-03-summary-patterns", "source": "figs/A2/a2-03-summary-patterns.py", "function": "summary_patterns", "labels": ["fig:twp-summary"], "sha256": "5c2dcccce4cf2939a81eb0bb462f60e684130daf66505f09656bf78c1ebd7750", "kind": "spectrum", "alt": "Eight fields with patterns and their heights. Cl: 100, 32. Cl2: 100, 64, 10. Cl3: 100, 96, 31, 3. Cl4: 78, 100, 48, 10, 1. Br: 100, 97. Br2: 51, 100, 49. Br3: 34, 100, 97, 32. BrCl: 77, 100, 24."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-summary-patterns", "source": "figs/A2/a2-03-summary-patterns.py", "function": "summary_patterns", "labels": ["fig:twp-summary"], "sha256": "2fc46a75d192a6398a5264d5c9013a6ba74c698390b295a9183e4b443fd9c51e", "kind": "spectrum", "alt": "Eight fields with patterns and their heights. Cl: 100, 32. Cl2: 100, 64, 10. Cl3: 100, 96, 31, 3. Cl4: 78, 100, 48, 10, 1. Br: 100, 97. Br2: 51, 100, 49. Br3: 34, 100, 97, 32. BrCl: 77, 100, 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

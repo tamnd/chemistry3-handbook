@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="109.52pt" viewBox="0 0 311.12 109.52">
 <!-- figure s14-06-turn-and-name from figs/S14/s14-06-turn-and-name.py, function turned; fig:shp-turn-and-name -->
-<metadata id="m3-figure">{"name": "s14-06-turn-and-name", "source": "figs/S14/s14-06-turn-and-name.py", "function": "turned", "labels": ["fig:shp-turn-and-name"], "sha256": "1192297f4bc8a8f87fcde38fba2d9850aa0f91c23742af95a4a26959210124aa", "kind": "molecule-3d", "sidecar": "d7f76704cf9a793154df77681af888febd86b747e79bb5fd9820aa459ddd4955", "alt": "A grey molecule with four outer balls from three sides. From the first side it looks like a flat cross. In the two other views the balls stand in front of the middle and behind it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-turn-and-name", "source": "figs/S14/s14-06-turn-and-name.py", "function": "turned", "labels": ["fig:shp-turn-and-name"], "sha256": "12692dd6c49455f9fb3b688b08f437559ecf7b573359ad289b83ad80e6067214", "kind": "molecule-3d", "sidecar": "d7f76704cf9a793154df77681af888febd86b747e79bb5fd9820aa459ddd4955", "alt": "A grey molecule with four outer balls from three sides. From the first side it looks like a flat cross. In the two other views the balls stand in front of the middle and behind it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-problem-overlap from figs/A2/a2-03-problem-overlap.py, function problem_overlap; fig:twp-overlap -->
-<metadata id="m3-figure">{"name": "a2-03-problem-overlap", "source": "figs/A2/a2-03-problem-overlap.py", "function": "problem_overlap", "labels": ["fig:twp-overlap"], "sha256": "c319d33e3af9c837d37d1140bf59e79dc866d2bcaf7ea9fc33b8c13795eac132", "kind": "spectrum", "sidecar": "5b6b38e1227b82866bc0e719ddcb1db6b44e22a4d75211504220387af746af68", "alt": "Six small bars from 117 to 122 with the heights 1.10, 1.75, 1.29, 1.77, 0.27 and 0.51 on a scale from 0 to 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-problem-overlap", "source": "figs/A2/a2-03-problem-overlap.py", "function": "problem_overlap", "labels": ["fig:twp-overlap"], "sha256": "6c187b0b94bd4697cfa0cb181aaea25fb3d86d24f99d705fa3173181a902855d", "kind": "spectrum", "sidecar": "5b6b38e1227b82866bc0e719ddcb1db6b44e22a4d75211504220387af746af68", "alt": "Six small bars from 117 to 122 with the heights 1.10, 1.75, 1.29, 1.77, 0.27 and 0.51 on a scale from 0 to 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure s14-06-name-from-atoms from figs/S14/s14-06-name-from-atoms.py, function names; fig:shp-name-from-atoms -->
-<metadata id="m3-figure">{"name": "s14-06-name-from-atoms", "source": "figs/S14/s14-06-name-from-atoms.py", "function": "names", "labels": ["fig:shp-name-from-atoms"], "sha256": "8a46fc6ef136f0ae2c30ac120ac85a17ef1b12c0e627b26f936f04d7113fe314", "kind": "molecule-3d", "alt": "A table with three rows. Methane: four groups, none of them a lone pair, name tetrahedron. Ammonia: four groups, one a lone pair, name low pyramid. Water: four groups, two of them lone pairs, name bent. Each row has a model with all groups and one with only the atoms."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-name-from-atoms", "source": "figs/S14/s14-06-name-from-atoms.py", "function": "names", "labels": ["fig:shp-name-from-atoms"], "sha256": "3462c8160d0b0660d19c09e4e200651d97abc2561d9c468c358b5d9da6b97d21", "kind": "molecule-3d", "alt": "A table with three rows. Methane: four groups, none of them a lone pair, name tetrahedron. Ammonia: four groups, one a lone pair, name low pyramid. Water: four groups, two of them lone pairs, name bent. Each row has a model with all groups and one with only the atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

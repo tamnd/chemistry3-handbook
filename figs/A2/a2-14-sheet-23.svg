@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a2-14-sheet-23 from figs/A2/a2-14-sheet-23.py, function sheet; fig:cld-sheet-23 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-23", "source": "figs/A2/a2-14-sheet-23.py", "function": "sheet", "labels": ["fig:cld-sheet-23"], "sha256": "5df334db45236e51b5d4c3e0e8afcd25d3b12cb2af3c9b930e413e04cf9a62cd", "kind": "spectrum", "alt": "A sheet with the carbon lines and an HMBC map above and the proton lines below. File 23: 8 carbon lines at 175.8, 159.7, 145.5, 130.5,  120.4, 116.5, 115.3, 20.8 ppm; 4 proton signals at 7.69, 6.79, 6.76, 2.31 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-23", "source": "figs/A2/a2-14-sheet-23.py", "function": "sheet", "labels": ["fig:cld-sheet-23"], "sha256": "4460fec331021bf53e32b7691223aa0732fedefe8669bfc304c0c25a7d910c3e", "kind": "spectrum", "alt": "A sheet with the carbon lines and an HMBC map above and the proton lines below. File 23: 8 carbon lines at 175.8, 159.7, 145.5, 130.5,  120.4, 116.5, 115.3, 20.8 ppm; 4 proton signals at 7.69, 6.79, 6.76, 2.31 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

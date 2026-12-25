@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="205.27pt" viewBox="0 0 374.02 205.27">
 <!-- figure a2-07-two-neighbours-add from figs/A2/a2-07-two-neighbours-add.py, function add; fig:shi-two-neighbours-add -->
-<metadata id="m3-figure">{"name": "a2-07-two-neighbours-add", "source": "figs/A2/a2-07-two-neighbours-add.py", "function": "add", "labels": ["fig:shi-two-neighbours-add"], "sha256": "3fa64177d6ae8ee0e2d5f20e2affec77021cae9aea9e0edbe4b08e8db76d7983", "kind": "graph", "sidecar": "6c237367dc052a9a27568c2abc490aa1f6e13b38bd06a0cf80414c1eaae6d206", "alt": "A graph of the shift against the number of chlorine atoms on one carbon atom. The points are methane 0.22, chloromethane 3.0, dichloromethane 5.30 and trichloromethane 7.26. A dashed line with equal steps goes above them and reaches 8.6."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-two-neighbours-add", "source": "figs/A2/a2-07-two-neighbours-add.py", "function": "add", "labels": ["fig:shi-two-neighbours-add"], "sha256": "b4d13acaabb01b95e2158813e8f04a0dbd8b5960fda5fbccc1062af933010a36", "kind": "graph", "sidecar": "6c237367dc052a9a27568c2abc490aa1f6e13b38bd06a0cf80414c1eaae6d206", "alt": "A graph of the shift against the number of chlorine atoms on one carbon atom. The points are methane 0.22, chloromethane 3.0, dichloromethane 5.30 and trichloromethane 7.26. A dashed line with equal steps goes above them and reaches 8.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

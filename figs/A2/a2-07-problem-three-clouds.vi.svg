@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure a2-07-problem-three-clouds from figs/A2/a2-07-problem-three-clouds.py, function clouds; fig:shi-problem-clouds -->
-<metadata id="m3-figure">{"name": "a2-07-problem-three-clouds", "source": "figs/A2/a2-07-problem-three-clouds.py", "function": "clouds", "labels": ["fig:shi-problem-clouds"], "sha256": "a43757bca56e81b67deaa209512251a0bb99fe369e114ef48d99ae79b6bbf255", "kind": "particles", "sidecar": "e5ee8860f3576b36718db9bf8c708cc639adfad9f50c5c64362f5772ac7512e5", "alt": "Above, three protons in clouds: cloud 1 of middle thickness, cloud 2 thick and dark, cloud 3 thin and pale. Below, an axis from 4 to 0 ppm with signal A at 3.0, B at 2.36 and C at 0.22."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-three-clouds", "source": "figs/A2/a2-07-problem-three-clouds.py", "function": "clouds", "labels": ["fig:shi-problem-clouds"], "sha256": "d47cd54f48680e5b61b8e6bf7313abf706b8452db8cf6ac5c923cc1919b669f1", "kind": "particles", "sidecar": "e5ee8860f3576b36718db9bf8c708cc639adfad9f50c5c64362f5772ac7512e5", "alt": "Above, three protons in clouds: cloud 1 of middle thickness, cloud 2 thick and dark, cloud 3 thin and pale. Below, an axis from 4 to 0 ppm with signal A at 3.0, B at 2.36 and C at 0.22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure s14-06-problem-methanol from figs/S14/s14-06-problem-methanol.py, function methanol; fig:shp-problem-methanol -->
-<metadata id="m3-figure">{"name": "s14-06-problem-methanol", "source": "figs/S14/s14-06-problem-methanol.py", "function": "methanol", "labels": ["fig:shp-problem-methanol"], "sha256": "95d94cf1f8775d337ac00158193565d257645173f4f4b14777b04e899f361b0d", "kind": "structure", "alt": "Three drawings, A to C, of methanol. A: a flat cross at C with three H and an O on plain lines, and a bend at O. B: at C two plain lines, to O and to H, and a wedge and dashes on the other side; C, O and H stand on one line. C: at C two plain lines, and the wedge and the dashes lie between them; there is a bend at O."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-problem-methanol", "source": "figs/S14/s14-06-problem-methanol.py", "function": "methanol", "labels": ["fig:shp-problem-methanol"], "sha256": "7e7ba58737aa0fe5bd3c79e9a90f0b499c5aff7a6568de9873dc807b0a2a8dff", "kind": "structure", "alt": "Three drawings, A to C, of methanol. A: a flat cross at C with three H and an O on plain lines, and a bend at O. B: at C two plain lines, to O and to H, and a wedge and dashes on the other side; C, O and H stand on one line. C: at C two plain lines, and the wedge and the dashes lie between them; there is a bend at O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

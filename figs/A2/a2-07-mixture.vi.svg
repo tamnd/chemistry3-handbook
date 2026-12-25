@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-07-mixture from figs/A2/a2-07-mixture.py, function mixture; fig:shi-mixture -->
-<metadata id="m3-figure">{"name": "a2-07-mixture", "source": "figs/A2/a2-07-mixture.py", "function": "mixture", "labels": ["fig:shi-mixture"], "sha256": "9329cd8afae9e6e010df8940bbab17f1b45fa6f935eb394ae0976b39ce5c9ebc", "kind": "spectrum", "sidecar": "f1959b4081dbea2cda125615602c61ab1d87ccae8806fbd0f7336502590bfb45", "alt": "Above, a sheet with two signals: at 2.1 ppm the first substance with an area of 30, made by 3 protons, and at 1.2 ppm the second with an area of 45, made by 9 protons. Below, two bars of blocks: 30 divided by 3 is 10, and 45 divided by 9 is 5."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-mixture", "source": "figs/A2/a2-07-mixture.py", "function": "mixture", "labels": ["fig:shi-mixture"], "sha256": "4c185575beebd5550664930cfa1446f5565454424073e5b2e96e07a8d051dfcb", "kind": "spectrum", "sidecar": "f1959b4081dbea2cda125615602c61ab1d87ccae8806fbd0f7336502590bfb45", "alt": "Above, a sheet with two signals: at 2.1 ppm the first substance with an area of 30, made by 3 protons, and at 1.2 ppm the second with an area of 45, made by 9 protons. Below, two bars of blocks: 30 divided by 3 is 10, and 45 divided by 9 is 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

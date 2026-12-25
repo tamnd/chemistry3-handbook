@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-check-count-carbons from figs/A2/a2-03-check-count-carbons.py, function check_count_carbons; fig:twp-check-carbons -->
-<metadata id="m3-figure">{"name": "a2-03-check-count-carbons", "source": "figs/A2/a2-03-check-count-carbons.py", "function": "check_count_carbons", "labels": ["fig:twp-check-carbons"], "sha256": "95dabecf6f9a7b2c86a26b972ba2d5adff6c566da0296078dfa5750151ecbdc6", "kind": "spectrum", "sidecar": "5d4e05262189c4c802d5841f5171e83e1d779a98ec37b0fe755d64bf1f2d5999", "alt": "Group A has a bar of 100 at 78 and 6.58 at 79. Group B has a bar of 100 at 226, 17.2 at 227 and 5.9 at 228. The small bars are drawn again, open and ten times as high, beside the numbers."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-check-count-carbons", "source": "figs/A2/a2-03-check-count-carbons.py", "function": "check_count_carbons", "labels": ["fig:twp-check-carbons"], "sha256": "8d33f1fb2a970f9eb9e797fcaa4f22834a3d849c63d53462426cba8541db23b0", "kind": "spectrum", "sidecar": "5d4e05262189c4c802d5841f5171e83e1d779a98ec37b0fe755d64bf1f2d5999", "alt": "Group A has a bar of 100 at 78 and 6.58 at 79. Group B has a bar of 100 at 226, 17.2 at 227 and 5.9 at 228. The small bars are drawn again, open and ten times as high, beside the numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

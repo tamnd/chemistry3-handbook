@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure s14-07-cloud-over-and-under from figs/S14/s14-07-cloud-over-and-under.py, function cloud; fig:rng-cloud -->
-<metadata id="m3-figure">{"name": "s14-07-cloud-over-and-under", "source": "figs/S14/s14-07-cloud-over-and-under.py", "function": "cloud", "labels": ["fig:rng-cloud"], "sha256": "6a3bcba3691f7b4fcd9f582884d85ba050bc63b70e8189590a761955ee88a03d", "kind": "orbital", "alt": "The flat ring of benzene with six carbon and six hydrogen atoms, seen a little from above. A pale cloud with the form of a ring lies above it, and a second one lies below it. Words beside them say: cloud above, plane of the ring, cloud below."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-cloud-over-and-under", "source": "figs/S14/s14-07-cloud-over-and-under.py", "function": "cloud", "labels": ["fig:rng-cloud"], "sha256": "1db0a4ee2e4e5313daaf5af31febe870fe0df922a05ba22ab7c89e2833f87854", "kind": "orbital", "alt": "The flat ring of benzene with six carbon and six hydrogen atoms, seen a little from above. A pale cloud with the form of a ring lies above it, and a second one lies below it. Words beside them say: cloud above, plane of the ring, cloud below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

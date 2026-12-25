@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="123.92pt" viewBox="0 0 311.12 123.92">
 <!-- figure s14-09-check-order-three from figs/S14/s14-09-check-order-three.py, function three; fig:gec-check-order-three -->
-<metadata id="m3-figure">{"name": "s14-09-check-order-three", "source": "figs/S14/s14-09-check-order-three.py", "function": "three", "labels": ["fig:gec-check-order-three"], "sha256": "0a1cb049d4630e680e47935392eb51d867dbf9b85edea2c518c42da149673fdc", "kind": "molecule-3d", "sidecar": "611d01a20068adbe05e726c8bfe9b322d67f53e7788736f56dcf849c4334a0a0", "alt": "Three models of molecules with the shape of a tetrahedron, silane, methane and germane. Each has one atom in the middle and four hydrogen atoms around it. Methane is the smallest of the three."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-check-order-three", "source": "figs/S14/s14-09-check-order-three.py", "function": "three", "labels": ["fig:gec-check-order-three"], "sha256": "af2680a94706b55f31d4496107ffb7da0aaf025c20a9a714b1419974c4d31476", "kind": "molecule-3d", "sidecar": "611d01a20068adbe05e726c8bfe9b322d67f53e7788736f56dcf849c4334a0a0", "alt": "Three models of molecules with the shape of a tetrahedron, silane, methane and germane. Each has one atom in the middle and four hydrogen atoms around it. Methane is the smallest of the three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-10-light-turns-less from figs/B1/b1-10-light-turns-less.py, function f; fig:swe-light -->
-<metadata id="m3-figure">{"name": "b1-10-light-turns-less", "source": "figs/B1/b1-10-light-turns-less.py", "function": "f", "labels": ["fig:swe-light"], "sha256": "9e0255920b57f4e1cc32a74f6e6c2fdb4c96afa144834a0faebf597be08d6494", "kind": "graph", "alt": "A graph of the turn of light against the time from 0 to 300 minutes. The brown curve of the pure alpha form begins at 112.2 and falls. The blue curve of the pure beta form begins at 18.7 and rises. Both go to the dashed line at 52.6. After 48 minutes each has gone half of its way."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-light-turns-less", "source": "figs/B1/b1-10-light-turns-less.py", "function": "f", "labels": ["fig:swe-light"], "sha256": "9a10d141e33cfc3ff6fb08b21407f473f3a1900d27acdb204aa3254626eb6da4", "kind": "graph", "alt": "A graph of the turn of light against the time from 0 to 300 minutes. The brown curve of the pure alpha form begins at 112.2 and falls. The blue curve of the pure beta form begins at 18.7 and rises. Both go to the dashed line at 52.6. After 48 minutes each has gone half of its way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

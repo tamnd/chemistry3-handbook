@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.28pt" height="129.67pt" viewBox="0 0 291.28 129.67">
 <!-- figure s14-06-cube-with-four-corners from figs/S14/s14-06-cube-with-four-corners.py, function corners; fig:shp-cube-with-four-corners -->
-<metadata id="m3-figure">{"name": "s14-06-cube-with-four-corners", "source": "figs/S14/s14-06-cube-with-four-corners.py", "function": "corners", "labels": ["fig:shp-cube-with-four-corners"], "sha256": "63a4b0336269e787bc72ab8c0616e5c53f40bce7317b48264a92815514e41f73", "kind": "molecule-3d", "alt": "Left, a cube as a frame of lines with dots at four of its eight corners, and no two dots share an edge. Right, the same cube with six lines between the dots, which make a tetrahedron with four equal triangles."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-cube-with-four-corners", "source": "figs/S14/s14-06-cube-with-four-corners.py", "function": "corners", "labels": ["fig:shp-cube-with-four-corners"], "sha256": "79be567b54e8a0f5a18ef614093a6dd1ff06f5c6f0dd292fefd6378ea21ac2d5", "kind": "molecule-3d", "alt": "Left, a cube as a frame of lines with dots at four of its eight corners, and no two dots share an edge. Right, the same cube with six lines between the dots, which make a tetrahedron with four equal triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure s14-06-table-of-shapes from figs/S14/s14-06-table-of-shapes.py, function table_of; fig:shp-table-of-shapes -->
-<metadata id="m3-figure">{"name": "s14-06-table-of-shapes", "source": "figs/S14/s14-06-table-of-shapes.py", "function": "table_of", "labels": ["fig:shp-table-of-shapes"], "sha256": "362e03c50f468512cd4c55577ed1f400238ba680788e5b67fdf201ff07104065", "kind": "molecule-3d", "alt": "Two tables side by side with eight rows. 2 groups, no lone pair: 180 degrees, straight. 3 and 0: 120, flat triangle. 3 and 1: 120, bent. 4 and 0: 109.5, tetrahedron. 4 and 1: 109.5, low pyramid. 4 and 2: 109.5, bent. 5 and 0: 120 and 90, double pyramid. 6 and 0: 90, octahedron. Each row has a grey model with orange drops for the lone pairs."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-table-of-shapes", "source": "figs/S14/s14-06-table-of-shapes.py", "function": "table_of", "labels": ["fig:shp-table-of-shapes"], "sha256": "9d44ea0e6e905773d61d26bfb6e983c63924f200632759ef961b7dfb6f64ebd5", "kind": "molecule-3d", "alt": "Two tables side by side with eight rows. 2 groups, no lone pair: 180 degrees, straight. 3 and 0: 120, flat triangle. 3 and 1: 120, bent. 4 and 0: 109.5, tetrahedron. 4 and 1: 109.5, low pyramid. 4 and 2: 109.5, bent. 5 and 0: 120 and 90, double pyramid. 6 and 0: 90, octahedron. Each row has a grey model with orange drops for the lone pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

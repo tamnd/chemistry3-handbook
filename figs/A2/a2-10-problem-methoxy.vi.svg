@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure a2-10-problem-methoxy from figs/A2/a2-10-problem-methoxy.py, function methoxy; fig:crs-methoxy -->
-<metadata id="m3-figure">{"name": "a2-10-problem-methoxy", "source": "figs/A2/a2-10-problem-methoxy.py", "function": "methoxy", "labels": ["fig:crs-methoxy"], "sha256": "ec4310db1c8f915bbbe4cfba7d3c968be10cf4b7bf2c4532bdaa89b7340150fc", "kind": "structure", "sidecar": "6e7ff0f0de4c3054b05ef00a944e2dd72689c7288d4f38b7e22c574f963ab0e4", "alt": "Three cards. In 1-methoxy-2-methylbenzene the OCH3 and the CH3 are at neighbouring corners of the ring, in 1-methoxy-3-methylbenzene one corner is between them, and in 1-methoxy-4-methylbenzene they are at opposite corners."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-methoxy", "source": "figs/A2/a2-10-problem-methoxy.py", "function": "methoxy", "labels": ["fig:crs-methoxy"], "sha256": "336a9ca1ad6f517c3ebd9924f739a390b5ae4c2aad0e042a9bec19f12b2aca00", "kind": "structure", "sidecar": "6e7ff0f0de4c3054b05ef00a944e2dd72689c7288d4f38b7e22c574f963ab0e4", "alt": "Three cards. In 1-methoxy-2-methylbenzene the OCH3 and the CH3 are at neighbouring corners of the ring, in 1-methoxy-3-methylbenzene one corner is between them, and in 1-methoxy-4-methylbenzene they are at opposite corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

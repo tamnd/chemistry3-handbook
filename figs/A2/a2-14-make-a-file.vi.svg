@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a2-14-make-a-file from figs/A2/a2-14-make-a-file.py, function make_a_file; fig:cld-make-a-file -->
-<metadata id="m3-figure">{"name": "a2-14-make-a-file", "source": "figs/A2/a2-14-make-a-file.py", "function": "make_a_file", "labels": ["fig:cld-make-a-file"], "sha256": "1db00873a2729dd75b05d0afe24c3941e7e1dadd4fdbf2ef2a297999acf14c4e", "kind": "drawing", "sidecar": "b1ba789ddbbaabb895076dcf4a9d19acab6f5998d5654fa966ee3920b5008e81", "alt": "A card with a record on the left: name, number, people, formula, solvent and lines. Three arrows lead from it: to a closed envelope with the name and the number, to a sheet with the formula and the lines, and to a page with three hints."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-make-a-file", "source": "figs/A2/a2-14-make-a-file.py", "function": "make_a_file", "labels": ["fig:cld-make-a-file"], "sha256": "461f35ea4f8b22f6ab47fb4b9de69db9f6a08085adb6cc9ec3fab0e59a79ebb8", "kind": "drawing", "sidecar": "b1ba789ddbbaabb895076dcf4a9d19acab6f5998d5654fa966ee3920b5008e81", "alt": "A card with a record on the left: name, number, people, formula, solvent and lines. Three arrows lead from it: to a closed envelope with the name and the number, to a sheet with the formula and the lines, and to a page with three hints."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

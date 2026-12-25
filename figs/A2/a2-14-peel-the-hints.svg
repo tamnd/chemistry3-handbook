@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a2-14-peel-the-hints from figs/A2/a2-14-peel-the-hints.py, function peel_the_hints; fig:cld-peel -->
-<metadata id="m3-figure">{"name": "a2-14-peel-the-hints", "source": "figs/A2/a2-14-peel-the-hints.py", "function": "peel_the_hints", "labels": ["fig:cld-peel"], "sha256": "dbfa6cf890c7eef52dd14f40ba352cb858875373ab7fbe95f5163b81b4363a96", "kind": "drawing", "alt": "Three slips of paper, one behind the other, for the first case. First, where to look: does the ring have a comb with 8 hertz? Second, what it means: no two hydrogen atoms of the ring are neighbours. Third, how it joins: the three groups sit in 1, 3 and 5. Below each slip stands what is left to do."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-peel-the-hints", "source": "figs/A2/a2-14-peel-the-hints.py", "function": "peel_the_hints", "labels": ["fig:cld-peel"], "sha256": "a3a4cc63aa0e3c0cae22b012083e7570c36d45c35efb3894a7abc284d3751b1e", "kind": "drawing", "alt": "Three slips of paper, one behind the other, for the first case. First, where to look: does the ring have a comb with 8 hertz? Second, what it means: no two hydrogen atoms of the ring are neighbours. Third, how it joins: the three groups sit in 1, 3 and 5. Below each slip stands what is left to do."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

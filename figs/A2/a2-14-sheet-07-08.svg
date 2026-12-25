@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a2-14-sheet-07-08 from figs/A2/a2-14-sheet-07-08.py, function sheet; fig:cld-sheet-07-08 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-07-08", "source": "figs/A2/a2-14-sheet-07-08.py", "function": "sheet", "labels": ["fig:cld-sheet-07-08"], "sha256": "f453d4bdd7b95ec3cd3df58a90a726eccfc8e4207689c1bf0d99b1b4a2a61823", "kind": "spectrum", "alt": "Two sheets with the carbon lines on the left and the proton lines on the right. File 7: 5 carbon lines at 155.7, 133.02, 132.97, 118.0, 22.2  ppm; 3 proton signals at 7.13, 6.82, 2.25 ppm. File 8: 7 carbon lines at 156.3, 134.0, 130.0, 127.7, 123.5, 117.9, 17.9 ppm; 5 proton  signals at 7.21, 7.15, 6.91, 6.89, 2.20 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-07-08", "source": "figs/A2/a2-14-sheet-07-08.py", "function": "sheet", "labels": ["fig:cld-sheet-07-08"], "sha256": "09ecd736ef191945d0f3ecbeb3fada6858c794c04bd4f54b0e8f155b1584d678", "kind": "spectrum", "alt": "Two sheets with the carbon lines on the left and the proton lines on the right. File 7: 5 carbon lines at 155.7, 133.02, 132.97, 118.0, 22.2  ppm; 3 proton signals at 7.13, 6.82, 2.25 ppm. File 8: 7 carbon lines at 156.3, 134.0, 130.0, 127.7, 123.5, 117.9, 17.9 ppm; 5 proton  signals at 7.21, 7.15, 6.91, 6.89, 2.20 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

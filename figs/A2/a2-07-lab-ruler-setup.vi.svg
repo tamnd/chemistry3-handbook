@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a2-07-lab-ruler-setup from figs/A2/a2-07-lab-ruler-setup.py, function setup; fig:shi-lab-setup -->
-<metadata id="m3-figure">{"name": "a2-07-lab-ruler-setup", "source": "figs/A2/a2-07-lab-ruler-setup.py", "function": "setup", "labels": ["fig:shi-lab-setup"], "sha256": "99138f1a3e69df5e238ef1f0cbe7cc2721ffc7d4eacf590e5bd626f951dcb4e6", "kind": "drawing", "sidecar": "4177d7277abe1caf36ebae22f06b6f407541a0bca165f1f00bcc4fc195e9a644", "alt": "On the left a sheet with an axis from 4 to 0 ppm and one triangle. A ruler lies under the axis, turned round, so that its zero is at 0 ppm and its numbers grow to the left. A dashed line goes from the middle of the triangle to the ruler. On the right lies a note sheet with the columns signal, millimetres, ppm and squares."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-lab-ruler-setup", "source": "figs/A2/a2-07-lab-ruler-setup.py", "function": "setup", "labels": ["fig:shi-lab-setup"], "sha256": "9f0144f563a6e2326d26ec771e0d7c1268e3ec263f947ed6fbd380e036a3d6f0", "kind": "drawing", "sidecar": "4177d7277abe1caf36ebae22f06b6f407541a0bca165f1f00bcc4fc195e9a644", "alt": "On the left a sheet with an axis from 4 to 0 ppm and one triangle. A ruler lies under the axis, turned round, so that its zero is at 0 ppm and its numbers grow to the left. A dashed line goes from the middle of the triangle to the ruler. On the right lies a note sheet with the columns signal, millimetres, ppm and squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

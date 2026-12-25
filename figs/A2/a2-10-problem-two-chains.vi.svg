@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a2-10-problem-two-chains from figs/A2/a2-10-problem-two-chains.py, function chains; fig:crs-two-chains -->
-<metadata id="m3-figure">{"name": "a2-10-problem-two-chains", "source": "figs/A2/a2-10-problem-two-chains.py", "function": "chains", "labels": ["fig:crs-two-chains"], "sha256": "d4e0acfe7d89253b0af87201783ecd7e910007380d40905eb69584d7a861abb2", "kind": "spectrum", "sidecar": "d4af2b0531db10b04ce781bcd0caf8ba2507240299e61d3630da324bcb9dd437", "alt": "A computed COSY map with the signals a 4.12, b 2.28, c 1.65, d 1.25 and e 0.95 on the diagonal. Spots join a with d, b with c and c with e, on both sides of the diagonal. At the right stands the list of the five signals."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-two-chains", "source": "figs/A2/a2-10-problem-two-chains.py", "function": "chains", "labels": ["fig:crs-two-chains"], "sha256": "20a92a77cb56400c0d9ef71f3de690ea39fc0e41ee68972227205eabbc30d817", "kind": "spectrum", "sidecar": "d4af2b0531db10b04ce781bcd0caf8ba2507240299e61d3630da324bcb9dd437", "alt": "A computed COSY map with the signals a 4.12, b 2.28, c 1.65, d 1.25 and e 0.95 on the diagonal. Spots join a with d, b with c and c with e, on both sides of the diagonal. At the right stands the list of the five signals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

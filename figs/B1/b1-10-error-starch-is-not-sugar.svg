@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-10-error-starch-is-not-sugar from figs/B1/b1-10-error-starch-is-not-sugar.py, function f; fig:swe-error -->
-<metadata id="m3-figure">{"name": "b1-10-error-starch-is-not-sugar", "source": "figs/B1/b1-10-error-starch-is-not-sugar.py", "function": "f", "labels": ["fig:swe-error"], "sha256": "17398c274c819530b74edb1471771d785b4d9c7da478dbf0057b77da87899a9a", "kind": "drawing", "alt": "Above, the wrong idea: two boxes with a gap between them. One says sugar: sweet, dissolves. The other says starch: not sweet, a powder. Below, the right idea: a chain of six hexagons with an oxygen atom between each two. Five drops of water, one for each link, stand above. An arrow leads to six separate hexagons with the word glucose."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-error-starch-is-not-sugar", "source": "figs/B1/b1-10-error-starch-is-not-sugar.py", "function": "f", "labels": ["fig:swe-error"], "sha256": "11e6e4a7f360aabb28b87f079ff6e06ce37fe0c6fab1574e4145f6fa423dd15f", "kind": "drawing", "alt": "Above, the wrong idea: two boxes with a gap between them. One says sugar: sweet, dissolves. The other says starch: not sweet, a powder. Below, the right idea: a chain of six hexagons with an oxygen atom between each two. Five drops of water, one for each link, stand above. An arrow leads to six separate hexagons with the word glucose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

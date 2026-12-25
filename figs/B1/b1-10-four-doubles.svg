@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-10-four-doubles from figs/B1/b1-10-four-doubles.py, function f; fig:swe-four -->
-<metadata id="m3-figure">{"name": "b1-10-four-doubles", "source": "figs/B1/b1-10-four-doubles.py", "function": "f", "labels": ["fig:swe-four"], "sha256": "eb4a210728f9b384638e5487aeda3e5cd92ba48c01a1d6f96d7ad06245965968", "kind": "structure", "alt": "Four double sugars as pairs of flat rings. Maltose: two glucose rings with the link down, alpha-1,4, in brown. Cellobiose: two glucose rings with the link up, beta-1,4, in blue, and the second ring turned over. Lactose: as cellobiose, but the OH group at carbon 4 of the first ring is up, in red violet. Sucrose: a glucose ring and a ring of five, joined by carbon 1 and carbon 2."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-four-doubles", "source": "figs/B1/b1-10-four-doubles.py", "function": "f", "labels": ["fig:swe-four"], "sha256": "88ea2bee05f43b135b659569a9c9617769be397d7f56ba2a7f60ae6487ce81eb", "kind": "structure", "alt": "Four double sugars as pairs of flat rings. Maltose: two glucose rings with the link down, alpha-1,4, in brown. Cellobiose: two glucose rings with the link up, beta-1,4, in blue, and the second ring turned over. Lactose: as cellobiose, but the OH group at carbon 4 of the first ring is up, in red violet. Sucrose: a glucose ring and a ring of five, joined by carbon 1 and carbon 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
