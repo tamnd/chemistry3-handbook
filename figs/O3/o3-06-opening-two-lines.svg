@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o3-06-opening-two-lines from figs/O3/o3-06-opening-two-lines.py, function opening_two_lines; fig:tsx-opening-two-lines -->
-<metadata id="m3-figure">{"name": "o3-06-opening-two-lines", "source": "figs/O3/o3-06-opening-two-lines.py", "function": "opening_two_lines", "labels": ["fig:tsx-opening-two-lines"], "sha256": "abb3346911224ccb1ce5c37dacd51eafc7e6520cca85fef76189263caffc2eae", "kind": "graph", "alt": "Two graphs of one reaction with a rate constant on an axis of powers. Left: three points at 15, 25 and 40 degrees Celsius rise from 0.011 to 0.041, nearly on a line. Right: eight points between the pressure of the air and 260 megapascal rise from 0.019 to 0.2, nearly on a line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-opening-two-lines", "source": "figs/O3/o3-06-opening-two-lines.py", "function": "opening_two_lines", "labels": ["fig:tsx-opening-two-lines"], "sha256": "e7fd36a6ca7b948ac55139cdb570eb66af2d876cbe45fe786a6241aafb1c5354", "kind": "graph", "alt": "Two graphs of one reaction with a rate constant on an axis of powers. Left: three points at 15, 25 and 40 degrees Celsius rise from 0.011 to 0.041, nearly on a line. Right: eight points between the pressure of the air and 260 megapascal rise from 0.019 to 0.2, nearly on a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

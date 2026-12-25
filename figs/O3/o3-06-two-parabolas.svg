@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-06-two-parabolas from figs/O3/o3-06-two-parabolas.py, function two_parabolas; fig:tsx-two-parabolas -->
-<metadata id="m3-figure">{"name": "o3-06-two-parabolas", "source": "figs/O3/o3-06-two-parabolas.py", "function": "two_parabolas", "labels": ["fig:tsx-two-parabolas"], "sha256": "d44aefc2a33226a131affc0e1a10caac38f00ffff21abbbe8880286b29108b19", "kind": "graph", "alt": "Two pictures. Left, along the road: a hill, dashed, and the same hill tilted down to the right, whose top lies further left. Right, across the road: a valley, dashed, and the same valley tilted down to the right, whose bottom lies further right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-two-parabolas", "source": "figs/O3/o3-06-two-parabolas.py", "function": "two_parabolas", "labels": ["fig:tsx-two-parabolas"], "sha256": "fade8d7ff359106a5b25a949540d761d2430baa95ab0cae061032d410dccffa9", "kind": "graph", "alt": "Two pictures. Left, along the road: a hill, dashed, and the same hill tilted down to the right, whose top lies further left. Right, across the road: a valley, dashed, and the same valley tilted down to the right, whose bottom lies further right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

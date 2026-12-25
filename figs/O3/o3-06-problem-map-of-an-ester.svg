@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-06-problem-map-of-an-ester from figs/O3/o3-06-problem-map-of-an-ester.py, function problem_map_of_an_ester; fig:tsx-problem-map-of-an-ester -->
-<metadata id="m3-figure">{"name": "o3-06-problem-map-of-an-ester", "source": "figs/O3/o3-06-problem-map-of-an-ester.py", "function": "problem_map_of_an_ester", "labels": ["fig:tsx-problem-map-of-an-ester"], "sha256": "84768f410277e2448dd77767429b4b5248f172f58a39aeb2f9bfef5b89793f76", "kind": "phase-map", "alt": "An empty square map. To the right the new bond between C and the O of hydroxide forms, upward the bond between C and OR breaks. The start is below left. The three other corners have question marks."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-problem-map-of-an-ester", "source": "figs/O3/o3-06-problem-map-of-an-ester.py", "function": "problem_map_of_an_ester", "labels": ["fig:tsx-problem-map-of-an-ester"], "sha256": "7a31896cc90623295dd54341d6c4d99c550d0ac3196e8dd99e1eb4cb87f7991d", "kind": "phase-map", "alt": "An empty square map. To the right the new bond between C and the O of hydroxide forms, upward the bond between C and OR breaks. The start is below left. The three other corners have question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

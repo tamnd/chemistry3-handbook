@@ -35,7 +35,7 @@ $$ \left(\frac{\partial \Delta G^\ddagger}{\partial p}\right)_T = \Delta V^\ddag
 
 *For a finite pressure.* If $\Delta V^\ddagger$ does not change with the pressure, then
 $$ \ln\frac{k(p)}{k(0)} = -\frac{\Delta V^\ddagger\,p}{RT}. $$ {#eq:tsx-factor}
-*Where did we assume something?* Three times. The pass is treated as a substance in balance with the start. $\Delta V^\ddagger$ is taken as constant. And the concentrations are taken as if pressing did not change them. The last one is not quite true for a liquid, as you will see.
+*Where did we assume something?* Three times. The pass is treated as a substance in balance with the start. $\Delta V^\ddagger$ is taken as constant. And the concentrations are taken as if pressing did not change them. The last one is not exactly true for a liquid, as you will see.
 :::
 
 ::: example ex:tsx-pressure (How much is a hundred megapascal?)
@@ -64,7 +64,7 @@ Maleic anhydride joins 9,10-dimethylanthracene in toluene, and two molecules bec
 
 *The reaction is ten times faster.* The law says "smaller at the pass", and it says how much.
 
-Did you choose "many times faster" on the first page? Then you may also know why. The two molecules move together, and the pass is smaller. From these two points alone
+Did you choose "many times faster" on the first page? Then you may also know why. The two molecules move together, and the pass is smaller. With only these two points
 $$ \Delta V^\ddagger \approx -2479 \times \frac{\ln(0.199/0.0192)}{260} = \qty{-22.3}{cm^3/mol}. $$
 The paper takes the slope at the start of the curve and gives $-23.9 \pm 1.0$ cm³/mol.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-06-answer-map-of-an-ester from figs/O3/o3-06-answer-map-of-an-ester.py, function answer_map_of_an_ester; fig:tsx-answer-map-of-an-ester -->
-<metadata id="m3-figure">{"name": "o3-06-answer-map-of-an-ester", "source": "figs/O3/o3-06-answer-map-of-an-ester.py", "function": "answer_map_of_an_ester", "labels": ["fig:tsx-answer-map-of-an-ester"], "sha256": "a907e2b2d2ec151c794fe53ac3a09f73356d914f2889baebeb6c60a4cf492190", "kind": "phase-map", "alt": "The map of an ester with hydroxide. Below left the start, below right the tetrahedral intermediate, above right the acid and the ion of the alcohol, above left an acyl cation with two anions. A full road goes along the lower and the right edge. A dashed road cuts the corner."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-answer-map-of-an-ester", "source": "figs/O3/o3-06-answer-map-of-an-ester.py", "function": "answer_map_of_an_ester", "labels": ["fig:tsx-answer-map-of-an-ester"], "sha256": "0129e99b2dd79844722e004e79b70da0a951f9bcdcd91eb2cee23de1d073cc0c", "kind": "phase-map", "alt": "The map of an ester with hydroxide. Below left the start, below right the tetrahedral intermediate, above right the acid and the ion of the alcohol, above left an acyl cation with two anions. A full road goes along the lower and the right edge. A dashed road cuts the corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

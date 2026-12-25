@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.66pt" height="190.87pt" viewBox="0 0 368.66 190.87">
 <!-- figure o3-06-road-e1cb from figs/O3/o3-06-road-e1cb.py, function road_e1cb; fig:tsx-road-e1cb -->
-<metadata id="m3-figure">{"name": "o3-06-road-e1cb", "source": "figs/O3/o3-06-road-e1cb.py", "function": "road_e1cb", "labels": ["fig:tsx-road-e1cb"], "sha256": "20dca9dd4aab45eabd752185846fefb0bc89a11020cb253f9bbc154cf7ef9269", "kind": "phase-map", "alt": "Left: the map with a low corner for the carbanion. The road goes right along the lower edge over a ring, rests in the corner and goes up over a second ring to the alkene. Right: the height along this road: a pass at 45, a valley at 40, a low pass at 41 and the end at minus 20 kilojoule per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-road-e1cb", "source": "figs/O3/o3-06-road-e1cb.py", "function": "road_e1cb", "labels": ["fig:tsx-road-e1cb"], "sha256": "1aa534c0c4223ae1ae5a2ef79ba125182e58f1fd477edc5eb0ed425a56810c51", "kind": "phase-map", "alt": "Left: the map with a low corner for the carbanion. The road goes right along the lower edge over a ring, rests in the corner and goes up over a second ring to the alkene. Right: the height along this road: a pass at 45, a valley at 40, a low pass at 41 and the end at minus 20 kilojoule per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

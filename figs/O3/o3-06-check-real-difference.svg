@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.12pt" height="147.67pt" viewBox="0 0 368.12 147.67">
 <!-- figure o3-06-check-real-difference from figs/O3/o3-06-check-real-difference.py, function check_real_difference; fig:tsx-check-real-difference -->
-<metadata id="m3-figure">{"name": "o3-06-check-real-difference", "source": "figs/O3/o3-06-check-real-difference.py", "function": "check_real_difference", "labels": ["fig:tsx-check-real-difference"], "sha256": "dea0064da1f319332e1ffa4b3aa9617176120a2340b7db591e043fb349aa7c4c", "kind": "graph", "alt": "Two pictures of a plane of enthalpy and entropy, each with two thin leaning ellipses in dashed boxes. In picture A the two ellipses cross each other. In picture B they lie side by side and do not touch. In both pictures the boxes overlap."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-check-real-difference", "source": "figs/O3/o3-06-check-real-difference.py", "function": "check_real_difference", "labels": ["fig:tsx-check-real-difference"], "sha256": "a651fdf1861d854e3911a038722c7bacd92caee412e0863ecc9e49e86892dca9", "kind": "graph", "alt": "Two pictures of a plane of enthalpy and entropy, each with two thin leaning ellipses in dashed boxes. In picture A the two ellipses cross each other. In picture B they lie side by side and do not touch. In both pictures the boxes overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

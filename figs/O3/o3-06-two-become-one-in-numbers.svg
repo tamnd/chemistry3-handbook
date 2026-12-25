@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.04pt" height="165.07pt" viewBox="0 0 371.04 165.07">
 <!-- figure o3-06-two-become-one-in-numbers from figs/O3/o3-06-two-become-one-in-numbers.py, function two_become_one_in_numbers; fig:tsx-two-become-one-in-numbers -->
-<metadata id="m3-figure">{"name": "o3-06-two-become-one-in-numbers", "source": "figs/O3/o3-06-two-become-one-in-numbers.py", "function": "two_become_one_in_numbers", "labels": ["fig:tsx-two-become-one-in-numbers"], "sha256": "8daa53dec46610b34d3fc4bbe230cff24a47fca264883a010ec44d04b831ef50", "kind": "graph", "alt": "Six rows with entropies of activation in joule per mole and kelvin. tert-Butyl chloride in water, minus 27. Then hydroxide with the nitro ester, minus 89, hydroxide with the plain ester, minus 96, and water with acid and the plain ester, minus 107. Two Diels-Alder reactions, minus 142 and minus 153, stand farthest on the left."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-two-become-one-in-numbers", "source": "figs/O3/o3-06-two-become-one-in-numbers.py", "function": "two_become_one_in_numbers", "labels": ["fig:tsx-two-become-one-in-numbers"], "sha256": "9f8fbce0ab57151b91bbd663b80260f72af28d612cc254800736e29e7bb43923", "kind": "graph", "alt": "Six rows with entropies of activation in joule per mole and kelvin. tert-Butyl chloride in water, minus 27. Then hydroxide with the nitro ester, minus 89, hydroxide with the plain ester, minus 96, and water with acid and the plain ester, minus 107. Two Diels-Alder reactions, minus 142 and minus 153, stand farthest on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

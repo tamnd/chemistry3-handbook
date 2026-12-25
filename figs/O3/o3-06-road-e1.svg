@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.66pt" height="190.87pt" viewBox="0 0 368.66 190.87">
 <!-- figure o3-06-road-e1 from figs/O3/o3-06-road-e1.py, function road_e1; fig:tsx-road-e1 -->
-<metadata id="m3-figure">{"name": "o3-06-road-e1", "source": "figs/O3/o3-06-road-e1.py", "function": "road_e1", "labels": ["fig:tsx-road-e1"], "sha256": "f154011c9551a144219ffdce62c1e3050fd22d3df57e816eae5a784cc051464b", "kind": "phase-map", "alt": "Left: the map with a low corner for the cation. The road goes up along the left edge over a ring, rests in the corner and goes right over a second ring to the alkene. Right: the height along this road: a pass at 45, a valley at 40, a low pass at 41 and the end at minus 20 kilojoule per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-road-e1", "source": "figs/O3/o3-06-road-e1.py", "function": "road_e1", "labels": ["fig:tsx-road-e1"], "sha256": "7ee26e32654fed1d5a9bb6b33e57e87ffe6a02efdf332c85caaf0c6603f6bd59", "kind": "phase-map", "alt": "Left: the map with a low corner for the cation. The road goes up along the left edge over a ring, rests in the corner and goes right over a second ring to the alkene. Right: the height along this road: a pass at 45, a valley at 40, a low pass at 41 and the end at minus 20 kilojoule per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

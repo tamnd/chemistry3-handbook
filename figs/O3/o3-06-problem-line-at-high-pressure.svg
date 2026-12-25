@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-06-problem-line-at-high-pressure from figs/O3/o3-06-problem-line-at-high-pressure.py, function problem_line_at_high_pressure; fig:tsx-problem-line-at-high-pressure -->
-<metadata id="m3-figure">{"name": "o3-06-problem-line-at-high-pressure", "source": "figs/O3/o3-06-problem-line-at-high-pressure.py", "function": "problem_line_at_high_pressure", "labels": ["fig:tsx-problem-line-at-high-pressure"], "sha256": "47e2b8b235b3c7934389fd592ca51161b81a81cad975900c26e14c436c40c95f", "kind": "graph", "alt": "A graph of ln of k over k at 0 against pressure with a grid. Five points at 0, 50, 100, 150 and 200 megapascal: 0, 0.29, 0.62, 0.90 and 1.22. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-problem-line-at-high-pressure", "source": "figs/O3/o3-06-problem-line-at-high-pressure.py", "function": "problem_line_at_high_pressure", "labels": ["fig:tsx-problem-line-at-high-pressure"], "sha256": "092c41fda1264cf148965b6aa67066897ec8410e333b6163fc6cde268f2edd88", "kind": "graph", "alt": "A graph of ln of k over k at 0 against pressure with a grid. Five points at 0, 50, 100, 150 and 200 megapascal: 0, 0.29, 0.62, 0.90 and 1.22. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

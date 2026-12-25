@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o3-06-check-place-on-the-map from figs/O3/o3-06-check-place-on-the-map.py, function check_place_on_the_map; fig:tsx-check-place-on-the-map -->
-<metadata id="m3-figure">{"name": "o3-06-check-place-on-the-map", "source": "figs/O3/o3-06-check-place-on-the-map.py", "function": "check_place_on_the_map", "labels": ["fig:tsx-check-place-on-the-map"], "sha256": "b1a8a1931b9c8c840bc13e2cf6ff03ec547babc86f6906fe1311bd00ae47385a", "kind": "phase-map", "alt": "An empty map with C-H breaking to the right and C-X breaking upward. Three rings. P is at the left and above the middle, Q in the middle, S at the right and below the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-check-place-on-the-map", "source": "figs/O3/o3-06-check-place-on-the-map.py", "function": "check_place_on_the_map", "labels": ["fig:tsx-check-place-on-the-map"], "sha256": "ef886fc5aad90574dec2d68cd5310e3026d3b03e2ca3c1d138febec90decf539", "kind": "phase-map", "alt": "An empty map with C-H breaking to the right and C-X breaking upward. Three rings. P is at the left and above the middle, Q in the middle, S at the right and below the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
