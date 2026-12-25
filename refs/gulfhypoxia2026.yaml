@@ -1,0 +1,14 @@
+key: gulfhypoxia2026
+type: web
+authors:
+  - "Nancy N. Rabalais"
+  - "R. Eugene Turner"
+title: "Shelfwide Cruises"
+publisher: "Gulf Hypoxia, Louisiana Universities Marine Consortium"
+year: 2026
+url: "https://gulfhypoxia.net/research/shelfwide-cruises/"
+accessed: 2026-12-24
+open: true
+note: "The area with less than 2 mg/L of oxygen at the bottom of the northern Gulf, from one cruise each summer since 1985."
+uses:
+  E2/08: "The area of the dead zone, summer by summer."
