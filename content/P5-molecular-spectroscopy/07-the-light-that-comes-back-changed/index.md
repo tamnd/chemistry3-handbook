@@ -3,7 +3,7 @@ title: The Light That Comes Back Changed
 ---
 
 ::: figure fig:ram-opening {fig=p5-07-opening-plate-of-1929 width=1}
-Two strips of light behind a tube with nitrogen. The lines are drawn by us from the numbers of a paper of 1929 [@rasetti1929]. The strong line belongs to the lamp. The faint one came out after two days, and no lamp has it.
+Two strips of light behind a tube with nitrogen. The lines are drawn by us from the numbers of a paper of 1929 [@rasetti1929]. Above stands the lamp itself, of which only the violet line is drawn. Below stands the light at the side of the nitrogen. The strong line belongs to the lamp. The faint one came out after two days, and no lamp has it.
 :::
 
 Nitrogen lets all infrared light pass. The four gaps of carbon dioxide, the comb of hydrogen chloride, the forest of steam: nitrogen has nothing of this kind. For the last six chapters it was the gas that we could not speak about.

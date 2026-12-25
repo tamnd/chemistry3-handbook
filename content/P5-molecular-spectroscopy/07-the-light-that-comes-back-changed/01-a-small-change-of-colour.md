@@ -36,7 +36,7 @@ $$ \Delta\tilde\nu = \tilde\nu_0 - \tilde\nu_\mathrm{out}. $$ {#eq:ram-shift}
 It is the energy that the light has left in the molecule, written as a wavenumber. It is positive when the light lost energy, and negative when it gained some.
 :::
 
-::: figure fig:ram-shift-stays {fig=p5-07-shift-stays-when-the-lamp-changes width=1}
+::: figure fig:ram-shift-stays {fig=p5-07-shift-stays-when-the-lamp-changes width=1 interactive=shift-stays-when-the-lamp-changes}
 Nitrogen with two lamps, computed for a step of 2330 cm⁻¹. The upper scale goes in wavenumbers: both arrows have the same length. The lower scale goes in nanometres: the same two arrows are 42 and 49 nm long.
 :::
 
@@ -69,7 +69,7 @@ Most photons just pass. Some go to the side and keep their colour. This is the l
 How few? In a clear solid or a liquid, between one photon in a thousand and one in ten thousand is thrown to the side. Only about one in a *million* comes out changed [@wikipediaramanscattering2026].
 
 ::: figure fig:ram-one-in-a-million {fig=p5-07-one-in-many-millions width=1}
-A million photons as a square, drawn to scale. The small grey corner is the part that is thrown to the side with its own colour, here one in a thousand. The changed photon is the single dot beside it.
+On the left a million photons as a square, drawn to scale, and on the right its corner, 18 times larger. The small grey corner is the part that is thrown to the side with its own colour, here one in a thousand. The changed photon is the single dot.
 :::
 
 This number explains the two days of Rasetti, for in a gas there are hundreds of times fewer molecules in the way than in a liquid. It also explains why the method slept for a long time, until there were lamps of one pure colour that are strong enough, the lasers. Such lamps belong in a closed machine, and we come to it in @sec:ram-machine.

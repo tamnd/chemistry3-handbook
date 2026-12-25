@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Two groups found the new light in 1928, in the same weeks. In Calcutta Raman and Krishnan looked for it in liquids. In Moscow Landsberg and Mandelstam looked at crystals of quartz and saw the same effect [@wikipediaramanscattering2026]. The Nobel Prize of 1930 went to Raman alone [@nobelraman1930].
+Two groups found the new light in 1928, in the same weeks. In Calcutta Raman and Krishnan looked for it in liquids. In Moscow Landsberg and Mandelstam looked at crystals of quartz and saw the same effect [@wikipediaramanscattering2026]. The Nobel Prize of 1930 went only to Raman [@nobelraman1930].
 :::
 
 ::: note {for=history}

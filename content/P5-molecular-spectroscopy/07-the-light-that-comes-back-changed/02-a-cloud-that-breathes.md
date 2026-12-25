@@ -8,7 +8,7 @@ A magnet can pull a nail that is no magnet. It makes one of it first. Light does
 
 The field of light pulls the electrons to one side, and half a swing later to the other side. The heavy nuclei stay. So a molecule in light has a dipole that swings, even if it had none before:
 $$ \mu = \alpha_\mathrm{p}\,\mathcal{E}. $$ {#eq:ram-dipole}
-The number $\alpha_\mathrm{p}$ says how soft the cloud is. You know it from Q1 as the [[polarizability]].
+The number $\alpha_\mathrm{p}$ says how soft the cloud is. You know it from Q1 as the polarizability (@def:nud-polarizability).
 
 ::: figure fig:ram-makes-a-dipole {fig=p5-07-light-makes-a-dipole width=1}
 Three moments of one swing of the light, drawn by hand and not to scale. The field pulls the cloud up, lets it go, and pulls it down. The molecule has equal ends, and still it has a dipole twice in each swing.
@@ -28,7 +28,7 @@ Look at the numbers in @fig:ram-long-and-short. The two electrons are the same i
 
 Now put the two motions together. The light swings fast, and the molecule dances slowly. For nitrogen in violet light the light swings about 11 times while the molecule dances once. What does the dipole do?
 
-::: figure fig:ram-three-notes {fig=p5-07-three-notes-from-one-swing width=1}
+::: figure fig:ram-three-notes {fig=p5-07-three-notes-from-one-swing width=1 interactive=three-notes-from-one-swing}
 Computed curves. Top: a dipole that swings with the light, while its height breathes with the dance. Bottom: the same curve taken apart into three waves of steady height. One has the beat of the light, one is slower, and one is faster. The breathing is much exaggerated.
 :::
 

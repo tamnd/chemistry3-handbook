@@ -33,7 +33,7 @@ The table has the distance between the two teeth of a pair, the left one and the
 | 9 | | 167.1 |
 | 10 | | 183.8 |
 
-1. **A vibration first.** The new line of nitrogen stood at 22,374 cm⁻¹ with the violet line of the lamp, which has 24,705. With the blue line, 22,938, it stood at 20,598 [@rasetti1929]. Compute both shifts. Do they agree within the ten cm⁻¹ of the author?
+1. **A vibration first.** The new line of nitrogen stood at 22,374 cm⁻¹ with the violet line of the lamp, which has 24,705. (Section 1 said 24,712. That number comes from the wavelength in air, and this one is right for empty space.) With the blue line, 22,938, it stood at 20,598 [@rasetti1929]. Compute both shifts. Do they agree within the ten cm⁻¹ of the author?
 2. **Steps.** For each gas compute the mean step from one pair to the next: last minus first, divided by the number of steps.
 3. **The first gap in steps.** Divide the first distance by the mean step. You need no scale for this.
 4. **Which numbers?** The law @eq:ram-turning-lines says that the line $J$ stands at $(J + \frac32)$ steps of the *full* comb. If only every second tooth is seen, this is $(J + \frac32)/2$ steps of the comb that you see. Make a list for $J$ = 4 to 8, and find the $J$ of the first pair for both gases.
@@ -68,7 +68,7 @@ The five strong teeth of nitrogen, measured on the print, against $J + \frac32$.
 *Task 5.* We get $\tilde B$ = 1.977 cm⁻¹ for nitrogen, and no point is more than 0.4 cm⁻¹ from the line. For oxygen we get 1.433, and the worst point is 1.3 cm⁻¹ away. Rasetti has 1.975 and 1.430.
 
 ::: figure fig:ram-lab-odd-even {fig=p5-07-data-odd-and-even width=1}
-The ten teeth of oxygen with three different sets of numbers. The points are always the same ones, only shifted to the side. With odd numbers from 5 on the line goes through zero. With the even numbers it cannot.
+The ten teeth of oxygen with three different sets of numbers, which begin with $J = 4$, 5 and 6. The points are always the same ones, only shifted to the side. With odd numbers from 5 on the line goes through zero. With the even numbers it cannot.
 :::
 
 *Task 6.* This is the heart of the lab. With the first $J$ = 6 the points still lie on a straight line, as good as before. But this line does not go through zero. It misses by 5 cm⁻¹. And if you force it through zero, the points leave it by up to 3 cm⁻¹, on one side at the beginning and on the other side at the end.

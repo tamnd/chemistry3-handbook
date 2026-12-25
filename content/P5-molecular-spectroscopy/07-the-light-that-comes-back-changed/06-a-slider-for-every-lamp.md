@@ -1,5 +1,5 @@
 ---
-title: A Ruler That Slides
+title: A Slider for Every Lamp
 ---
 
 **Not yet tested by a person.** We planned this lab on paper. All numbers in it are computed, and no reader has done it for us yet.
@@ -15,7 +15,7 @@ Write a prediction before you start. The three gases are oxygen, carbon monoxide
 You need squared paper, a pencil and a ruler. The work takes about 30 minutes. @fig:ram-ruler shows how to lay out both strips. The slider is small enough to be swallowed, so no child under six and no animal is at the table. Count the two strips before you start and when you put them away.
 
 ::: figure fig:ram-ruler {fig=p5-07-lab-shift-ruler width=1}
-The long strip with its two scales, and the slider with its four marks. The zero of the slider stands here on the green lamp. One centimetre is 500 cm⁻¹.
+The long strip with its two scales, and the slider with its four marks. The zero of the slider stands here on the green lamp. The drawing has 0.6 of the size of the paper. One centimetre on the paper is 500 cm⁻¹.
 :::
 
 1. **The long strip.** Draw a line of 20 cm. The left end is 25,000 cm⁻¹, and the right end is 15,000. So 1 cm is 500 cm⁻¹. Write the numbers below the line.

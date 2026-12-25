@@ -9,7 +9,7 @@ You can read the temperature of a gas from the side, without touching it. You ne
 In Raman light two photons take part, one that comes and one that goes. Books draw this with two arrows. The first one goes up from the lowest state to a dashed line. The second one goes down from the dashed line, and it ends one step higher than the first one began.
 
 ::: figure fig:ram-no-level {fig=p5-07-no-level-in-the-middle width=1}
-Nitrogen in violet light and in blue light, with the energies to scale. The dashed lines are not levels of the molecule. They only say how much energy the light and the molecule have together. The next real level of the electrons is far above the picture.
+Nitrogen in violet light and in blue light, with the energies to scale. The dashed lines are not levels of the molecule. They only say how much energy the light and the molecule have together. The next real level of the electrons is far above the picture, and the higher steps of the dance are left out.
 :::
 
 What is this dashed line? It is *not* a state. No molecule ever stands there. It is a help for the drawing, and its name is a virtual state. We put it where the arrow of the lamp ends, and that is all.

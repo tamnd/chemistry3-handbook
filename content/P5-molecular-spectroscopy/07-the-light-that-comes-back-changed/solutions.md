@@ -82,7 +82,7 @@ title: Solutions
 - *(a)* $3\cdot6-6 = 12$. The rows have 5 and 6 lines, so one dance is in neither.
 - *(b)* No. The law speaks of one *dance* and not of one place. 949 and 943 are two dances with nearly the same energy. The same holds for 3106 and 3103. In F7 the count by rows shows it: without these pairs two dances would be missing.
 - *(c)* 1623, a typical place for a double bond. When the C=C bond gets longer, both halves of the molecule stay equal at each moment. So there is no dipole.
-- *(d)* Exchange H for D and look at both lines. Two different dances move the atoms in different ways, so their lines fall by different amounts and come apart. (A sharper machine alone only shows that the numbers differ.)
+- *(d)* Exchange H for D and look at both lines. Two different dances move the atoms in different ways, so their lines fall by different amounts and come apart. (A sharper machine only shows that the numbers differ.)
 :::
 
 ::: solution exr:ram-equal-within-a-tenth
