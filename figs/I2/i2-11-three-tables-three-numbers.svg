@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.67pt" viewBox="0 0 378.1 140.67">
 <!-- figure i2-11-three-tables-three-numbers from figs/I2/i2-11-opening.py, function tables; fig:che-three-tables -->
-<metadata id="m3-figure">{"name": "i2-11-three-tables-three-numbers", "source": "figs/I2/i2-11-opening.py", "function": "tables", "labels": ["fig:che-three-tables"], "sha256": "40d57f88dd5ade0aec5e7c66ae6e2e6c635253e7d03a9e981e6f90b7862bb730", "kind": "graph", "alt": "Three bars for the gain of nickel in powers of ten: 8.87 from two files of one program, 8.65 with the ammonia of the tables of 1982, and 9.87, marked with a cross, from two different waters."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-three-tables-three-numbers", "source": "figs/I2/i2-11-opening.py", "function": "tables", "labels": ["fig:che-three-tables"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "graph", "alt": "Three bars for the gain of nickel in powers of ten: 8.87 from two files of one program, 8.65 with the ammonia of the tables of 1982, and 9.87, marked with a cross, from two different waters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,7 +126,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 333 65 L 375.22 65 L 375.22 120 L 333 120 Z M 333 65 "/>
+<path clip-rule="nonzero" d="M 339 65 L 375.22 65 L 375.22 120 L 339 120 Z M 339 65 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 173.31 -106.67 L 173.31 -8.73 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
@@ -140,8 +140,8 @@
 <path fill="#abcaca" stroke-width="0.996" stroke="#0f6868" stroke-miterlimit="10" d="M 321.03 -64.83 L 321.25 -64.8 L 321.45 -64.74 L 321.62 -64.6 L 321.76 -64.43 L 321.82 -64.26 L 321.85 -64.04 L 321.85 -51.33 L 321.82 -51.14 L 321.76 -50.94 L 321.62 -50.77 L 321.45 -50.66 L 321.25 -50.57 L 321.03 -50.54 L 174.16 -50.54 L 173.94 -50.57 L 173.74 -50.66 L 173.57 -50.77 L 173.43 -50.94 L 173.34 -51.14 L 173.31 -51.33 L 173.31 -64.04 L 173.34 -64.26 L 173.43 -64.43 L 173.57 -64.6 L 173.74 -64.74 L 173.94 -64.8 L 174.16 -64.83 Z M 321.03 -64.83 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
 <path fill="#e8acbb" stroke-width="0.996" stroke="#be123c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 342.03 -97.48 L 342.23 -97.46 L 342.43 -97.37 L 342.63 -97.26 L 342.74 -97.09 L 342.82 -96.89 L 342.86 -96.69 L 342.86 -83.99 L 342.82 -83.76 L 342.74 -83.59 L 342.63 -83.43 L 342.43 -83.28 L 342.23 -83.23 L 342.03 -83.2 L 174.16 -83.2 L 173.94 -83.23 L 173.74 -83.28 L 173.57 -83.43 L 173.43 -83.59 L 173.34 -83.76 L 173.31 -83.99 L 173.31 -96.69 L 173.34 -96.89 L 173.43 -97.09 L 173.57 -97.26 L 173.74 -97.37 L 173.94 -97.46 L 174.16 -97.48 Z M 342.03 -97.48 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 358.67 -94.57 L 367.54 -86.09 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
-<path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 358.67 -86.09 L 367.54 -94.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
+<path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 364.2 -94.57 L 373.07 -86.09 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
+<path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 364.2 -86.09 L 373.07 -94.57 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.554)"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="169.307" y="120.175"/>
@@ -211,6 +211,7 @@
 <use xlink:href="#glyph-1-15" x="157.17" y="29.739"/>
 <use xlink:href="#glyph-1-16" x="159.558" y="29.739"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 343.86 23.26 L 328.42 23.26 C 327.88 23.26 327.43 23.7 327.43 24.25 L 327.43 30.86 C 327.43 31.4 327.88 31.85 328.42 31.85 L 343.86 31.85 C 344.41 31.85 344.86 31.4 344.86 30.86 L 344.86 24.25 C 344.86 23.7 344.41 23.26 343.86 23.26 Z M 343.86 23.26 "/>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-0" x="328.92" y="30.24"/>
 <use xlink:href="#glyph-2-1" x="333.079" y="30.24"/>
@@ -266,6 +267,7 @@
 <use xlink:href="#glyph-1-15" x="157.17" y="62.289"/>
 <use xlink:href="#glyph-1-16" x="159.558" y="62.289"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 340.13 55.83 L 324.69 55.83 C 324.14 55.83 323.7 56.27 323.7 56.82 L 323.7 63.38 C 323.7 63.93 324.14 64.38 324.69 64.38 L 340.13 64.38 C 340.68 64.38 341.12 63.93 341.12 63.38 L 341.12 56.82 C 341.12 56.27 340.68 55.83 340.13 55.83 Z M 340.13 55.83 "/>
 <g fill="#0f6868">
 <use xlink:href="#glyph-2-0" x="325.187" y="62.786"/>
 <use xlink:href="#glyph-2-1" x="329.347" y="62.786"/>
@@ -321,6 +323,7 @@
 <use xlink:href="#glyph-1-5" x="158.01" y="94.867"/>
 <use xlink:href="#glyph-1-4" x="162.009" y="94.867"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 361.09 88.39 L 345.64 88.39 C 345.1 88.39 344.65 88.83 344.65 89.38 L 344.65 95.98 C 344.65 96.53 345.1 96.98 345.64 96.98 L 361.09 96.98 C 361.63 96.98 362.08 96.53 362.08 95.98 L 362.08 89.38 C 362.08 88.83 361.63 88.39 361.09 88.39 Z M 361.09 88.39 "/>
 <g fill="#be123c">
 <use xlink:href="#glyph-2-5" x="346.142" y="95.368"/>
 <use xlink:href="#glyph-2-1" x="350.302" y="95.368"/>

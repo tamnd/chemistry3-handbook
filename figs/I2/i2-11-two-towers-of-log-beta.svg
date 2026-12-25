@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-11-two-towers-of-log-beta from figs/I2/i2-11-opening.py, function towers; fig:che-towers -->
-<metadata id="m3-figure">{"name": "i2-11-two-towers-of-log-beta", "source": "figs/I2/i2-11-opening.py", "function": "towers", "labels": ["fig:che-towers"], "sha256": "40d57f88dd5ade0aec5e7c66ae6e2e6c635253e7d03a9e981e6f90b7862bb730", "kind": "graph", "alt": "Two stairs of the logarithm of the constant. With ammonia one stair at 5.06 for two molecules and one at 8.73 for six. With en stairs at 7.32, 13.50 and 17.60 for one, two and three molecules. The gap between the tops is 8.87."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-two-towers-of-log-beta", "source": "figs/I2/i2-11-opening.py", "function": "towers", "labels": ["fig:che-towers"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "graph", "alt": "Two stairs of the logarithm of the constant. With ammonia one stair at 5.06 for two molecules and one at 8.73 for six. With en stairs at 7.32, 13.50 and 17.60 for one, two and three molecules. The gap between the tops is 8.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,6 +152,7 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-0" x="109.914" y="168.149"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 147.45 141.16 L 133.61 141.16 C 133.06 141.16 132.62 141.6 132.62 142.15 L 132.62 148.09 C 132.62 148.64 133.06 149.08 133.61 149.08 L 147.45 149.08 C 148 149.08 148.44 148.64 148.44 148.09 L 148.44 142.15 C 148.44 141.6 148 141.16 147.45 141.16 Z M 147.45 141.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="134.109" y="147.504"/>
 <use xlink:href="#glyph-0-4" x="137.806" y="147.504"/>
@@ -168,6 +169,7 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-0" x="109.914" y="132.606"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 147.45 111.22 L 133.61 111.22 C 133.06 111.22 132.62 111.66 132.62 112.21 L 132.62 118.19 C 132.62 118.74 133.06 119.19 133.61 119.19 L 147.45 119.19 C 148 119.19 148.44 118.74 148.44 118.19 L 148.44 112.21 C 148.44 111.66 148 111.22 147.45 111.22 Z M 147.45 111.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="134.109" y="117.592"/>
 <use xlink:href="#glyph-0-4" x="137.806" y="117.592"/>
@@ -190,6 +192,7 @@
 <use xlink:href="#glyph-1-9" x="233.04" y="157.831"/>
 <use xlink:href="#glyph-1-7" x="237.038" y="157.831"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 279.78 122.73 L 265.95 122.73 C 265.39 122.73 264.95 123.17 264.95 123.72 L 264.95 129.7 C 264.95 130.25 265.39 130.7 265.95 130.7 L 279.78 130.7 C 280.33 130.7 280.77 130.25 280.77 129.7 L 280.77 123.72 C 280.77 123.17 280.33 122.73 279.78 122.73 Z M 279.78 122.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="266.442" y="129.1"/>
 <use xlink:href="#glyph-0-4" x="270.138" y="129.1"/>
@@ -203,6 +206,7 @@
 <use xlink:href="#glyph-1-9" x="233.04" y="102.871"/>
 <use xlink:href="#glyph-1-7" x="237.038" y="102.871"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 283.48 72.42 L 265.95 72.42 C 265.39 72.42 264.95 72.86 264.95 73.41 L 264.95 79.35 C 264.95 79.9 265.39 80.34 265.95 80.34 L 283.48 80.34 C 284.02 80.34 284.47 79.9 284.47 79.35 L 284.47 73.41 C 284.47 72.86 284.02 72.42 283.48 72.42 Z M 283.48 72.42 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="266.442" y="78.764"/>
 <use xlink:href="#glyph-0-8" x="270.138" y="78.764"/>
@@ -217,6 +221,7 @@
 <use xlink:href="#glyph-1-9" x="233.04" y="61.022"/>
 <use xlink:href="#glyph-1-7" x="237.038" y="61.022"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 283.48 39 L 265.95 39 C 265.39 39 264.95 39.45 264.95 40 L 264.95 45.97 C 264.95 46.52 265.39 46.97 265.95 46.97 L 283.48 46.97 C 284.02 46.97 284.47 46.52 284.47 45.97 L 284.47 40 C 284.47 39.45 284.02 39 283.48 39 Z M 283.48 39 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="266.442" y="45.374"/>
 <use xlink:href="#glyph-0-7" x="270.138" y="45.374"/>

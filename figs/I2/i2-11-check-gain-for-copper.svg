@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure i2-11-check-gain-for-copper from figs/I2/i2-11-opening.py, function cards; fig:che-check-copper -->
-<metadata id="m3-figure">{"name": "i2-11-check-gain-for-copper", "source": "figs/I2/i2-11-opening.py", "function": "cards", "labels": ["fig:che-check-copper"], "sha256": "40d57f88dd5ade0aec5e7c66ae6e2e6c635253e7d03a9e981e6f90b7862bb730", "kind": "drawing", "alt": "Four cards for copper(II). A: four ammonia, 12.4, no other ions. B: two en, 19.6, no other ions. C: four ammonia, 13.3, in 2 mol/L of an ammonium salt. D: one en, 10.5, no other ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-check-gain-for-copper", "source": "figs/I2/i2-11-opening.py", "function": "cards", "labels": ["fig:che-check-copper"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "drawing", "alt": "Four cards for copper(II). A: four ammonia, 12.4, no other ions. B: two en, 19.6, no other ions. C: four ammonia, 13.3, in 2 mol/L of an ammonium salt. D: one en, 10.5, no other ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

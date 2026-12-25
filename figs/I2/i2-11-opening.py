@@ -39,7 +39,7 @@ def opening(c):
     space(c, (3.4, 3.75), [((0, 0, 0), "Ni", NICKEL_HUE, 0.42)] + [(p, "N", AMM, 0.32) for p in corners], [(0, k, "ink") for k in range(1, 7)], TURN, TILT, SCALE)
     atoms, sticks = en_parts()
     assert len(sticks) == 6 + 9
-    space(c, (10.0, 3.75), atoms, sticks, TURN, TILT, SCALE)
+    space(c, (10.0, 3.85), atoms, sticks, TURN, 55, SCALE)
     for x, words, n, hue in ((3.4, "six ammonia, one hand each", 212.6, AMM), (10.0, "three en, two hands each", 213.2, ENN)):
         c.text((x, 6.65), STRUT + words, gap=0, color=hue)
         c.text((x, 0.75), STRUT + f"nickel to nitrogen {n} pm", gap=0)
@@ -48,7 +48,7 @@ def opening(c):
 
 
 @figure("i2-11-same-atoms-same-length", size=(FULL, 1.75), aspect="auto", kind="graph",
-        alt="Two bars of nearly the same length on an axis from 200 to 220 pm. Six ammonia: 212.6 pm. Three en: 213.2 pm.")
+        alt="Two marks at nearly the same place on an axis from 200 to 220 pm. Six ammonia: 212.6 pm. Three en: 213.2 pm.")
 def lengths(c):
     page(c, FULL, 1.75)
     f = Frame(c, 3.1, 1.15, 12.6, 4.0, (200, 220), (0, 2))
@@ -57,9 +57,10 @@ def lengths(c):
         c.label((f.x(v), f.low - 0.14), str(v), pos="below", gap=1, size="footnotesize", tick=True)
     c.segment((f.left, f.low), (f.right, f.low), color="ink", width=1.0)
     for y, words, n, hue in ((1.45, "six ammonia", 212.6, AMM), (0.5, "three en", bites(2300357)[0], ENN)):
-        c.rounded_rect(f.left, f.y(y) - 0.32, f.x(n), f.y(y) + 0.32, 0.03, fill=tint(hue, 0.6), color=hue, width=1.0)
+        c.segment((f.left, f.y(y)), (f.x(n), f.y(y)), color=hue, width=0.9, dash="dotted")
+        c.circle((f.x(n), f.y(y)), 0.17, fill=tint(hue, 0.4), color=hue, width=1.1)
         c.text((f.left - 0.2, f.y(y)), STRUT + words, pos="left", gap=0, color=hue)
-        c.label((f.x(n) + 0.15, f.y(y)), f"{n:.1f}", pos="right", gap=0, color=hue)
+        c.label((f.x(n) + 0.3, f.y(y)), f"{n:.1f}", pos="right", gap=0, color=hue, halo=True)
     c.text((f.right, 0.25), STRUT + "nickel to nitrogen, pm", pos="left", gap=0)
 
 
@@ -79,7 +80,7 @@ def towers(c):
         for v, name in marks:
             c.rounded_rect(f.x(x0), f.y(low), f.x(x0 + 1.7), f.y(v), 0.02, fill=tint(hue, 0.72), color=hue, width=1.1)
             c.label((f.x(x0 + 0.85), f.y((low + v) / 2)), name, pos="center", gap=0, color=hue)
-            c.label((f.x(x0 + 1.7) + 0.12, f.y(v) - 0.05), f"{v:.2f}", pos="right", gap=0, size="footnotesize", tick=True)
+            c.label((f.x(x0 + 1.7) + 0.12, f.y(v) - 0.05), f"{v:.2f}", pos="right", gap=0, size="footnotesize", tick=True, halo=True)
             low = v
         c.text((f.x(x0 + 0.85), 0.45), STRUT + words, gap=0, color=hue)
     x = f.x(8.2)
@@ -129,6 +130,6 @@ def tables(c):
         c.rounded_rect(f.left, y - 0.27, f.x(v), y + 0.27, 0.03, fill=tint(hue, 0.65), color=hue, width=1.0, dash="dashed" if hue == BAD else "solid")
         c.text((0.25, y), STRUT + one, pos="right", gap=0)
         c.text((5.95, y), STRUT + two, pos="left", gap=0, color="mutedtext")
-        c.label((f.x(v) + 0.15, y), f"{v:.2f}", pos="right", gap=0, color=hue)
-    cross(c, 12.95, f.y(0.5), colour=BAD)
+        c.label((f.x(v) + 0.15, y), f"{v:.2f}", pos="right", gap=0, color=hue, halo=True)
+    cross(c, 13.15, f.y(0.5), colour=BAD)
     c.text((f.right, 0.2), STRUT + "gain in powers of ten", pos="left", gap=0)

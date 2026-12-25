@@ -1,9 +1,9 @@
 """I2, Chapter 11, Section 2: what goes free. fig:che-count, fig:che-box, fig:che-heat-and-freedom, fig:che-where-heat, fig:che-error-bonds,
-fig:che-check-count, and the cards of fig:che-three-bars and fig:che-heat-of-ring, which have the same bars."""
+and the cards of fig:che-three-bars and fig:che-heat-of-ring, which have the same bars."""
 
 from _i2 import STRUT, cross, hook, page
 from _i2_11 import AMM, BAD, CADMIUM, CADMIUM_METHYL, COPPER, ENN, FREE_HUE, GOOD, HEAT_HUE, NICKEL, ZINC, heat
-from _i2_11_draw import ACID, SHORE, WATER_HUE, arrow, bars, dot, en, flat, key, panel, six
+from _i2_11_draw import SHORE, WATER_HUE, arrow, bars, dot, en, key, panel, six
 
 from chb.figlib import FULL, figure
 
@@ -73,7 +73,7 @@ def zero(c, x, low, high, left, right):
             "freedom 19.5. Cadmium: heat 6.5, freedom 8.4. Cadmium against methylamine: heat 3.0 against, freedom 22.1.")
 def split_bars(c):
     page(c, FULL, 3.0)
-    x0, scale = 7.3, 0.155
+    x0, scale = 6.5, 0.155
     zero(c, x0, 0.55, 6.6, "works against it", "helps the chelate")
     for k, (metal, words, (_, whole, h, free)) in enumerate(FIVE):
         y = 6.0 - 1.2 * k
@@ -95,7 +95,7 @@ def where_heat(c):
     more = heat("Cd2+", "NH3", 4, "llnl") - heat("Cd2+", "CH3NH2", 4)
     assert abs(more - 9.5) < 0.05
     rows = (("a carbon atom at the nitrogen", "A nitrogen with a carbon beside it can hold better.", "9.5 kJ/mol for four, on cadmium", GOOD),
-            ("hands that push each other", "Two ammonia side by side repel each other. In en the chain has them close already.", "we found no number", SHORE),
+            ("hands that push each other", "Free, they push each other away. In en the chain has them close already.", "we found no number", SHORE),
             ("water at the free hands", "Before a hand can hold, the water on it must go.", "we found no number", SHORE))
     for k, (head, words, number, hue) in enumerate(rows):
         y = 6.45 - 2.15 * k
@@ -134,36 +134,6 @@ def error(c):
     c.text((1.2, 0.6), STRUT + "More particles go free, and with some metals more heat is given off.", pos="right", gap=0)
 
 
-def claw(c, x, y, s, free=True):
-    """EDTA as a chain with six hands: two of nitrogen in the middle, four acid groups at the ends."""
-    n1, n2 = (x - 0.4 * s, y), (x + 0.4 * s, y)
-    c.segment(n1, n2, color=ENN, width=1.8)
-    ends = [(x - 1.1 * s, y + 0.55 * s), (x - 1.1 * s, y - 0.55 * s), (x + 1.1 * s, y + 0.55 * s), (x + 1.1 * s, y - 0.55 * s)]
-    for k, p in enumerate(ends):
-        c.segment(n1 if k < 2 else n2, p, color=ENN, width=1.8)
-        dot(c, p, ACID, 0.17 * s)
-    dot(c, n1, ENN, 0.17 * s)
-    dot(c, n2, ENN, 0.17 * s)
-
-
-@figure("i2-11-check-count-the-free", size=(FULL, 1.9), aspect="auto", kind="drawing",
-        alt="Left: a calcium ion with six water molecules and one EDTA with six hands. Right: a calcium ion held by all six hands of EDTA, and an empty "
-            "box with a question mark for the water.")
-def check(c):
-    page(c, FULL, 1.9)
-    panel(c, 0.15, 0.75, 6.3, 4.65)
-    panel(c, 7.55, 0.75, 13.3, 4.65)
-    six(c, 1.75, 2.7, 1.15, "H2O", word="Ca")
-    claw(c, 4.7, 2.7, 1.0)
-    arrow(c, 6.4, 7.45, 2.7)
-    flat(c, 9.2, 2.7, 1.15, [ENN, ACID, ACID, ENN, ACID, ACID], chains=[(0, 1, ENN), (0, 5, ENN), (3, 2, ENN), (3, 4, ENN)], word="Ca", bulge=0.6)
-    c.rounded_rect(11.0, 1.5, 12.9, 3.9, 0.12, fill="white", color="mutedtext", width=1.0, dash="dashed")
-    c.label((11.95, 2.95), r"\mathbf{?}", pos="center", gap=0)
-    c.text((11.95, 2.05), STRUT + "water", gap=0, color=WATER_HUE)
-    c.text((3.2, 0.35), STRUT + "before", gap=0, color="mutedtext")
-    c.text((10.4, 0.35), STRUT + "after", gap=0, color="mutedtext")
-
-
 @figure("i2-11-problem-three-bars", size=(FULL, 2.1), aspect="auto", kind="graph",
         alt="Three pairs of bars in kJ/mol. S: heat 3.0 against, freedom 22.1. T: heat 29.2, freedom 21.4. U: heat 58.6, freedom 19.8 against.")
 def three_bars(c):
@@ -176,7 +146,7 @@ def three_bars(c):
         y = 3.85 - 1.2 * k
         c.text((0.5, y), STRUT + rf"\textbf{{{name}}}", gap=0)
         bars(c, x0, scale, y, -h, -free)
-    key(c, 9.0, 0.3, 1.9)
+    key(c, 7.6, 0.3, 1.9)
     c.text((13.25, 0.3), STRUT + "kJ/mol", pos="left", gap=0, color="mutedtext")
 
 
@@ -191,6 +161,6 @@ def ring_bars(c):
         y = 2.95 - 1.3 * k
         c.text((0.2, y), STRUT + name, pos="right", gap=0)
         bars(c, x0, scale, y, h, free)
-    key(c, 9.0, 0.3, 1.9)
+    key(c, 7.6, 0.3, 1.9)
     c.text((13.25, 0.3), STRUT + "kJ/mol", pos="left", gap=0, color="mutedtext")
     assert HEAT_HUE != FREE_HUE
