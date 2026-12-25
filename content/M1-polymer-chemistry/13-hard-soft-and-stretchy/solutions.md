@@ -113,14 +113,14 @@ The mass of the water that is pushed away gives you the volume.
 :::
 
 ::: solution exr:hrd-two-bottles
-*A.* It pushes $8.400 - 2.290 = 6.110$ g of water away, which is $6.110/0.998 = 6.122$ cm³. The density is $8.400/6.122 = 1.372$ g/cm³, and
-$$ w_\mathrm{c} = \frac{1.455}{1.372}\cdot\frac{0.002}{0.085} = 0.025. $$
+*A.* It pushes $8.400 - 2.135 = 6.265$ g of water away, which is $6.265/0.998 = 6.278$ cm³. The density is $8.400/6.278 = 1.338$ g/cm³, and
+$$ w_\mathrm{c} = \frac{1.455}{1.338}\cdot\frac{0.003}{0.120} = 0.027. $$
 
-*B.* The volume is $6.986/0.998 = 7.000$ cm³ and the density 1.400 g/cm³. The share is $\frac{1.455}{1.400}\cdot\frac{0.030}{0.085} = 0.37$.
+*B.* The volume is $6.986/0.998 = 7.000$ cm³ and the density 1.400 g/cm³. The share is $\frac{1.455}{1.400}\cdot\frac{0.065}{0.120} = 0.56$.
 
 A has nearly no crystals, so it is the clear jar. B is the white tray. At 90 °C both tangles are above their transition. The crystals of B hold it in shape, and A sinks together.
 
-*The error.* An error of 0.001 in the density moves the share by more than one percentage point. So for A say "nearly none" and not "2.5 percent".
+*The error.* An error of 0.001 in the density moves the share by nearly one percentage point. So for A say "nearly none" and not "2.7 percent".
 :::
 
 ::: hint exr:hrd-raincoat
@@ -208,13 +208,13 @@ Compute the share twice, with the density and with 0.001 more.
 :::
 
 ::: solution exr:hrd-small-difference
-*PET.* 1.380 gives 0.1240 and 1.381 gives 0.1363. The error is 1.2 percentage points.
+*PET.* 1.380 gives 0.3954 and 1.381 gives 0.4039. The error is 0.85 percentage points.
 
-*Polyethylene.* 0.954 gives 0.7157 and 0.955 gives 0.7221. The error is 0.65 points, about half as much.
+*Polyethylene.* 0.954 gives 0.7157 and 0.955 gives 0.7221. The error is 0.65 points, about three quarters of that.
 
-*For 2 points* the density must be good to 0.0016 for PET and to 0.0031 for polyethylene.
+*For 2 points* the density must be good to 0.0024 for PET and to 0.0031 for polyethylene.
 
-The crystal and the tangle of PET differ by only 0.085 g/cm³ and those of polyethylene by 0.145, so the same error covers a larger part of the scale.
+The crystal and the tangle of PET differ by 0.120 g/cm³ and those of polyethylene by 0.145, so the same error covers a larger part of the scale.
 :::
 
 ::: hint exr:hrd-white-neck

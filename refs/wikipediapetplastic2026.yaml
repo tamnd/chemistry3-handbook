@@ -6,6 +6,6 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
 accessed: 2026-12-25
 open: true
-note: "The densities of the crystal, of the glass without crystals and of common PET, and when PET is clear. The sources of the page were not opened."
+note: "The density of common PET, and when PET is clear. The page gives 1.370 g/cm³ for the glass without crystals; this number is not used, since a review with a source gives 1.335 (dilorenzo2024). The sources of the page were not opened."
 uses:
-  M1/13: "The densities in the example of the bottle, and why the wall of a bottle is clear."
+  M1/13: "The density of common PET in the example of the bottle, and why the wall of a bottle is clear."

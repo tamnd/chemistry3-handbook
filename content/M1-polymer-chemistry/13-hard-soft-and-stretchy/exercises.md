@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Unless the text says something else, a room has 20 °C, and a plastic has only crystals and tangle in it, no air and no powder. The densities of the pure crystal and the pure tangle in g/cm³ are 1.000 and 0.855 for polyethylene, 0.946 and 0.855 for polypropylene [@wikipediapolypropylene2026], and 1.455 and 1.370 for PET. All work here is on paper.
+Unless the text says something else, a room has 20 °C, and a plastic has only crystals and tangle in it, no air and no powder. The densities of the pure crystal and the pure tangle in g/cm³ are 1.000 and 0.855 for polyethylene, 0.946 and 0.855 for polypropylene [@wikipediapolypropylene2026], and 1.455 and 1.335 for PET [@dilorenzo2024]. All work here is on paper.
 
 ## Short ones {#sec:hrd-short-ones}
 
@@ -71,7 +71,7 @@ Let $\varphi$ be the share of the *volume* that is crystal. Start from the masse
 :::
 
 ::: exercise exr:hrd-small-difference {level=3 kind=computation}
-Your density of a plastic has an error of 0.001 g/cm³. By how many percentage points can the share of crystals be wrong for PET of 1.380 and for polyethylene of 0.954? How good must the density be if the share should be right to 2 points? Say in one sentence why PET is the harder case.
+Your density of a plastic has an error of 0.001 g/cm³. By how many percentage points can the share of crystals be wrong for PET of 1.380 and for polyethylene of 0.954? How good must the density be if the share should be right to 2 points? Say in one sentence why PET is a little harder.
 :::
 
 ::: exercise exr:hrd-white-neck {level=3 kind=context}

@@ -61,7 +61,7 @@ So a kink means glass transition, and a jump means crystals. The heat-flow curve
 ::: example ex:hrd-expansion (One litre of rubber goes into the cold)
 One litre of rubber is cooled from 25 °C to −72 °C and then by the same number of degrees again. How much does it shrink each time?
 
-Both parts are 97 degrees. Above the transition the rubber loses $97 \times 0.00067 = 0.065$ of its volume, about 65 mL. Below it the loss is $97 \times 0.00020 = 0.019$, about 19 mL.
+Both parts are 97 degrees. Above the transition the rubber loses $97 \times 0.00067 = 0.065$ of its volume, about 65 mL. A little below it the number is 0.00020, and in greater cold it is somewhat smaller. So the loss is at most $97 \times 0.00020 = 0.019$, about 19 mL.
 
 The same rubber, the same number of degrees, and less than a third of the change.
 :::

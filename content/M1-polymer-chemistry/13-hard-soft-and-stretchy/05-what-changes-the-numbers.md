@@ -2,7 +2,7 @@
 title: What changes the numbers
 ---
 
-The two temperatures belong to a plastic, but somebody can move them. Whoever makes a plastic has five handles. For each one you can foretell the direction with one question: *does it make it easier or harder for a piece of the chain to move?*
+The two temperatures belong to a plastic, but somebody can move them. Whoever makes a plastic has six handles. For each one you can foretell the direction with one question: *does it make it easier or harder for a piece of the chain to move?*
 
 ## Groups at the side {#sec:hrd-side-groups}
 

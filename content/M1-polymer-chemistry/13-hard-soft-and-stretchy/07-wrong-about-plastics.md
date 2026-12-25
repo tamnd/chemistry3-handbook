@@ -27,7 +27,7 @@ In both the chain is made of single bonds between carbon atoms, and these bonds 
 :::
 
 ::: figure fig:hrd-error-strong-bonds {fig=m1-13-error-strong-bonds width=1}
-The same question for a cup, a bag and a band. The bonds along the chain are of the same kind three times. What is different stands in the last two rows.
+The same question for a cup, a bag and a band. Along the chain there are single bonds between carbon atoms three times. In the rubber one bond of four is a double bond, which is stronger, and the band is still soft. What is different stands in the last two rows.
 :::
 
 ::: misconception mis:hrd-only-window-glass (Glass is what windows are made of)

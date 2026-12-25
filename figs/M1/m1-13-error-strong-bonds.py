@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-13-error-strong-bonds", size=(FULL, 2.7), kind="drawing",
-        alt="A table with the columns cup, bag and band. Bonds along the chain: single bonds of carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? "
+        alt="A table with the columns cup, bag and band. Bonds along the chain: carbon to carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? "
             "The stopped tangle, crystals, ties.")
 def bonds(c):
     page(c, FULL, 2.7)

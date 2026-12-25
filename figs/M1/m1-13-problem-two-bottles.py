@@ -14,10 +14,10 @@ def scale(c, x, y, reading):
 
 
 @figure("m1-13-problem-two-bottles", size=(FULL * 0.95, 2.4), kind="apparatus",
-        alt="Four scales. Piece A: 8.400 grams in air and 2.290 grams in water. Piece B: 9.800 grams in air and 2.814 grams in water. In water the piece lies in a small basket under the surface.")
+        alt="Four scales. Piece A: 8.400 grams in air and 2.135 grams in water. Piece B: 9.800 grams in air and 2.814 grams in water. In water the piece lies in a small basket under the surface.")
 def two(c):
     page(c, FULL * 0.95, 2.4)
-    for x0, name, air, wet, colour in ((0.3, "A", "8.400 g", "2.290 g", "#DCEBFA"), (6.75, "B", "9.800 g", "2.814 g", "#FFFFFF")):
+    for x0, name, air, wet, colour in ((0.3, "A", "8.400 g", "2.135 g", "#DCEBFA"), (6.75, "B", "9.800 g", "2.814 g", "#FFFFFF")):
         panel(c, x0, 0.75, x0 + 5.95, 5.8, k=0.98)
         words(c, x0 + 0.4, 5.4, name)
         a, b = x0 + 1.55, x0 + 4.35
