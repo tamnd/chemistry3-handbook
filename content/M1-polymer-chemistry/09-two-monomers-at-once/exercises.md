@@ -35,7 +35,7 @@ Use @fig:cop-three-pairs, and no equation.
 Methyl methacrylate and dibutyl itaconate have the ratios 3.53 and 0.38. The mixture has 0.60 of the first.
 
 1. How long is the mean run of each kind?
-2. Get the composition of the chain from these two numbers alone.
+2. Get the composition of the chain from these two numbers and nothing else.
 3. Check it with @eq:cop-mayo-lewis.
 4. The mixture drifts to 0.30. Which of the two runs becomes longer?
 :::
