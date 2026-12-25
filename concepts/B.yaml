@@ -481,13 +481,13 @@
     vi: sự chuyển nhóm amino
   forms:
     en: [transaminations]
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/01-an-amino-group-changes-hands
   prerequisites: [amino-acid]
 - id: urea-cycle
   term:
     en: urea cycle
     vi: chu trình urea
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/03-the-first-circle
   prerequisites: [transamination]
 - id: mitochondrion
   term:

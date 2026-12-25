@@ -51,6 +51,10 @@ No. One came as free ammonium in step 1. The other one came on aspartate in step
 - glutamate $\to$ free ammonium $\to$ carbamoyl phosphate $\to$ urea;
 - glutamate $\to$ aspartate $\to$ argininosuccinate $\to$ arginine $\to$ urea.
 
+::: figure fig:ure-where-each-n {fig=b2-09-where-each-n-comes-from width=1}
+One collector, two roads, one urea. The upper road goes through free ammonium. The lower one does not.
+:::
+
 The second road never has a free ammonia on it. Half of the nitrogen of urea was at no time dangerous.
 
 And the fumarate that is left over in step 4? It is a molecule of the citric acid cycle. It takes up water and becomes malate, gives two electrons to NAD⁺ and becomes oxaloacetate, takes a group from glutamate and is aspartate again. A second small circle hangs on the first one, like two gears.
