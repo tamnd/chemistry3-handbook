@@ -38,7 +38,7 @@ chbFigure("wfs-staircase-slider", (function () {
       out += text(8, 16, vi ? "quay về, mol" : "comes back, mol", "start") + text(px(200), Y0 + 34, vi ? "lần đoán, mol" : "guess, mol");
       out += text(326, 62, vi ? "đường của nhà máy" : "the plant's line", "start", ";fill:" + BLUE) + text(326, 80, "g(x) = " + t.num(b, 0) + (q < 0 ? " − " : " + ") + t.num(Math.abs(q), 2) + " x", "start", ";fill:" + BLUE);
       out += text(326, 118, vi ? "đường hai số bằng nhau" : "equal numbers", "start") + text(326, 156, vi ? "các vòng, từ" : "the rounds, from", "start", ";fill:" + STEP) + text(326, 174, t.num(v.first, 0) + " mol", "start", ";fill:" + STEP);
-      var where = m.end === null ? (vi ? ["hai đường", "không cắt nhau"] : ["the lines", "never cross"]) : m.end < 0 ? (vi ? ["cắt nhau ở chỗ", "nhỏ hơn không"] : ["they cross below", "zero"]) : [(vi ? "cắt nhau tại" : "they cross at"), t.num(m.end, 0) + " mol" + (m.end > TOP ? (vi ? ", ngoài hình" : ", outside") : "")];
+      var where = m.end === null ? (vi ? ["hai đường", "không cắt nhau"] : ["the lines", "never cross"]) : m.end < 0 ? (vi ? ["cắt nhau ở chỗ", "nhỏ hơn 0"] : ["they cross below", "zero"]) : [(vi ? "cắt nhau tại" : "they cross at"), t.num(m.end, 0) + " mol" + (m.end > TOP ? (vi ? ", ngoài hình" : ", outside") : "")];
       return out + text(326, 212, where[0], "start", ";fill:" + RED) + text(326, 230, where[1], "start", ";fill:" + RED);
     },
   };
