@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure b1-10-one-ring-to-learn from figs/B1/b1-10-one-ring-to-learn.py, function f; fig:swe-one-ring -->
-<metadata id="m3-figure">{"name": "b1-10-one-ring-to-learn", "source": "figs/B1/b1-10-one-ring-to-learn.py", "function": "f", "labels": ["fig:swe-one-ring"], "sha256": "3d9768c44d43b8aa160ad0b07a46b79c55dd12dd2c882f02c0cb1fc76383af63", "kind": "structure", "alt": "Two drawings of the same six-ring of glucose as a chair. On the left the corners have the numbers 1 to 5, with the ring oxygen atom between 1 and 5, and carbon 6 outside. All four OH groups and the CH2OH group point outward, flat. On the right the hydrogen atoms are added: at each carbon atom of the ring one H stands upright, two up and three down."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-one-ring-to-learn", "source": "figs/B1/b1-10-one-ring-to-learn.py", "function": "f", "labels": ["fig:swe-one-ring"], "sha256": "808ce6a2f3aa0ae7afea36529e699a0965e59c46af3c736aef4a71d673301589", "kind": "structure", "alt": "Two drawings of the same six-ring of glucose as a chair. On the left the corners have the numbers 1 to 5, with the ring oxygen atom between 1 and 5, and carbon 6 outside. All four OH groups and the CH2OH group point outward, flat. On the right the hydrogen atoms are added: at each carbon atom of the ring one H stands upright, two up and three down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.5pt" height="186.2pt" viewBox="0 0 368.5 186.2">
 <!-- figure i1-11-by-products from figs/I1/i1-11-chlorine-in-water.py, function by_products; fig:hal-by-products -->
-<metadata id="m3-figure">{"name": "i1-11-by-products", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "by_products", "labels": ["fig:hal-by-products"], "sha256": "ab779e944e3a052b426d9d387e85b1ac85b53b6964d3c660e3069fc976406abc", "kind": "particles", "alt": "One small molecule, hypochlorous acid, goes two ways. Above, it meets a germ: its wall has holes, and the germ is dead. Below, it meets brown matter from old leaves: small molecules with chlorine on carbon come off, the by-products."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-by-products", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "by_products", "labels": ["fig:hal-by-products"], "sha256": "9f29997198212040c6971858677a07f45b6b767471a746f9dfbaba6d9b28c186", "kind": "particles", "alt": "One small molecule, hypochlorous acid, goes two ways. Above, it meets a germ: its wall has holes, and the germ is dead. Below, it meets brown matter from old leaves: small molecules with chlorine on carbon come off, the by-products."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
