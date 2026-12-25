@@ -1,0 +1,46 @@
+# P6, chapter 10. The hole and the hill of argon at a temperature, from the smooth pair curve of the chapter with 0.3486 nm and
+# 118 K, which is our own fit. The two bars are the areas times 2 pi N_A, and B(T) is the hole less the hill. The still picture
+# is figs/P6/p6-10-warm-the-pair.py.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 100
+    max: 700
+    step: 1
+    start: 200
+readout:
+  - key: hole
+    label: {en: "Hole", vi: "Hố"}
+    unit: "cm³/mol"
+    digits: 1
+  - key: hill
+    label: {en: "Hill", vi: "Đồi"}
+    unit: "cm³/mol"
+    digits: 1
+  - key: b
+    label: {en: "B(T), the hole less the hill", vi: "B(T), hố trừ đồi"}
+    unit: "cm³/mol"
+    digits: 1
+say:
+  hill:
+    en: "The hill is larger than the hole. The pull wins, and B(T) is negative. Make the gas warmer."
+    vi: "Đồi lớn hơn hố. Lực hút thắng và B(T) âm. Hãy làm khí nóng lên."
+  equal:
+    en: "The hole and the hill are equal here. Both are still there, and only their difference is zero."
+    vi: "Ở đây hố và đồi bằng nhau. Cả hai vẫn còn đó, chỉ có hiệu của chúng bằng không."
+  hole:
+    en: "The hole is larger than the hill. The size of the atoms wins, and B(T) is positive."
+    vi: "Hố lớn hơn đồi. Kích thước nguyên tử thắng và B(T) dương."
+# By hand at 700 K: a hole of a ball with the radius 0.33 nm is 2/3 pi N_A (0.33 nm)^3 = 45 cm3/mol, near the 42.0 of the soft
+# wall. Another sum with a finer step up to 6 nm gives the same areas to 0.01.
+checks:
+  - in: {T: 100}
+    out: {hole: 49.73607390126714, hill: 230.36148658287422, b: -180.6254126816071, say: hill}
+  - in: {T: 200}
+    out: {hole: 47.56513349024419, hill: 97.24014966275675, b: -49.67501617251256, say: hill}
+  - in: {T: 300}
+    out: {hole: 45.979584578057434, hill: 61.60303466432192, b: -15.623450086264484, say: hill}
+  - in: {T: 405}
+    out: {hole: 44.66531143721626, hill: 44.48514097262715, b: 0.18017046458911068, say: equal}
+  - in: {T: 700}
+    out: {hole: 42.000865823778, hill: 24.98282090590688, b: 17.01804491787112, say: hole}

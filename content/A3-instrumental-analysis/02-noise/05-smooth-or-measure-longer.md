@@ -56,10 +56,10 @@ What stays is the noise of the count. It has all frequencies in it, and no wheel
 
 You have met many tricks. Here they are in the order in which they are worth trying.
 
-1. **Look at the record**, in the order of time. Is it fur, waves or a walk?
-2. **More light**, or more sample. It is the only thing that lifts the signal out of the rain.
-3. **A blank near the sample**: before and after, or beside it in a second beam.
-4. **Repeats**, up to the best number, and then a new blank.
-5. **A narrow band or a filter**, as long as nothing narrow is lost.
+1. **Look at the record,** in the order of time. Is it fur, waves or a walk?
+2. **More light,** or more sample. It is the only thing that lifts the signal out of the rain.
+3. **A blank near the sample:** before and after, or beside it in a second beam.
+4. **Repeats,** up to the best number, and then a new blank.
+5. **A narrow band or a filter,** as long as nothing narrow is lost.
 
 Steps 2 and 4 look alike, and they are not. Suppose that a detector gets 100 electrons per second from the light and 900 from the dark. In ten seconds this makes a signal of 1,000 on a noise of $\sqrt{10\,000} = 100$, so $S/N = 10$. Twice the *time* gives $S/N = 14$. Twice the *light* gives $2000/\sqrt{11\,000} = 19$. If the dark is the enemy, a photon more is worth more than a second more. Without the dark current the two are worth the same.

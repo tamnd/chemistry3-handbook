@@ -24,7 +24,7 @@ The difference of our two roofs was 11. Two counts scatter, so their difference 
 
 Why 10, for a mean of 100? Cut the minute into many moments, so short that in none of them two drops fall. Take 60,000 moments. In each one there is a drop with the chance $p = 1/600$, and the mean is $60\,000/600 = 100$. This is the bag with beans of two colours from A1. The scatter of such a count is $\sqrt{np(1-p)}$ (@der:qst-count). Here $1 - p$ is so near to 1 that it drops out, and $np$ is the mean itself.
 
-::: law law:noi-count (The scatter of a count) {evidence=fig:noi-bars lean="none: an empirical law for real events; its mathematics is the scatter of a count in der:qst-count with a small chance"}
+::: law law:noi-count (The scatter of a count) {evidence=lab:qst-two-colours lean="none: an empirical law for real events; its mathematics is the scatter of a count in der:qst-count with a small chance"}
 Count events that come one by one, at a steady mean rate, and that know nothing of each other. If the mean count is $N$, then the counts scatter with the standard deviation
 $$ s = \sqrt{N}. $$ {#eq:noi-count}
 :::
