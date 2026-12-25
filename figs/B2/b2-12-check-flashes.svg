@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b2-12-check-flashes from figs/B2/b2-12-check-flashes.py, function pattern; fig:psn-check-flashes -->
-<metadata id="m3-figure">{"name": "b2-12-check-flashes", "source": "figs/B2/b2-12-check-flashes.py", "function": "pattern", "labels": ["fig:psn-check-flashes"], "sha256": "93aef19edf010fc3909ff2978507e476b8940e7a0d0e54785b4aaa4d0d435d44", "kind": "graph", "alt": "Bars for the oxygen of eight flashes. The first three are zero. The tallest is flash 4, and the second top is flash 8."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-check-flashes", "source": "figs/B2/b2-12-check-flashes.py", "function": "pattern", "labels": ["fig:psn-check-flashes"], "sha256": "6e52532e3159e3c71e6b08a688db4239883150953cdaae8f8fbe37c98737192d", "kind": "graph", "alt": "Bars for the oxygen of eight flashes. The first three are zero. The tallest is flash 4, and the second top is flash 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

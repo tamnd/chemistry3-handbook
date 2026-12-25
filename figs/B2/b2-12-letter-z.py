@@ -31,6 +31,6 @@ def z(c):
     words(c, p["plastocyanin"][0] - 0.38, p["plastocyanin"][1] - 0.12, "plastocyanin", pos="left")
     words(c, p["hole1"][0] + 0.42, p["hole1"][1], "the hole in P700", pos="right")
     words(c, p["hole1"][0] + 0.15, 0.5 * (p["hole1"][1] + p["lifted1"][1]) - 0.6, "second photon", RED, "right")
-    words(c, p["ferredoxin"][0], p["ferredoxin"][1] + 0.35, "ferredoxin")
+    words(c, p["ferredoxin"][0] + 0.05, p["ferredoxin"][1] + 0.35, "ferredoxin", pos="right")
     words(c, p["nadph"][0], p["nadph"][1] - 0.35, "NADPH")
     lines(c, 9.6, 1.2, ["one electron, two lifts"], "mutedtext")

@@ -28,7 +28,7 @@ def cluster(c):
         a, b = place(p[1:]), place(q[1:])
         long = math.dist(p[1:], q[1:]) > 2.6
         z = (p[3] + q[3]) / 2
-        todo.append((z - 0.4, lambda a=a, b=b, z=z, long=long: c.segment(a[:2], b[:2], color="#6B7280" if z > 0 else "#A5ACB6", width=3.6 if z > 0 else 2.4,
+        todo.append((min(p[3], q[3]) - 0.01, lambda a=a, b=b, z=z, long=long: c.segment(a[:2], b[:2], color="#6B7280" if z > 0 else "#A5ACB6", width=3.6 if z > 0 else 2.4,
                                                                         dash="dashed" if long else "solid")))
     for name, *p in CLUSTER:
         kind = name.rstrip("12345")

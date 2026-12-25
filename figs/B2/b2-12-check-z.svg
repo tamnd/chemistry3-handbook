@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.3pt" height="234.16pt" viewBox="0 0 375.3 234.16">
 <!-- figure b2-12-check-z from figs/B2/b2-12-check-z.py, function check; fig:psn-check-z -->
-<metadata id="m3-figure">{"name": "b2-12-check-z", "source": "figs/B2/b2-12-check-z.py", "function": "check", "labels": ["fig:psn-check-z"], "sha256": "395199f6e3a91b524038d654d1daac7c29300623fa065e16d37be35853bf88f8", "kind": "graph", "alt": "The Z with a grey dashed line in place of its first lift. Only the second lift has light. Four steps have numbers: 1 water is split, 2 H+ is lifted into the sac, 3 NADPH is made, 4 the wheel makes ATP. An arrow leads from ferredoxin back to plastoquinone."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-check-z", "source": "figs/B2/b2-12-check-z.py", "function": "check", "labels": ["fig:psn-check-z"], "sha256": "c818248aea2c601755e3359cf9f4d94bb9861d664cb938da3a6437d6cdda8901", "kind": "graph", "alt": "The Z with a grey dashed line in place of its first lift. Only the second lift has light. Four steps have numbers: 1 water is split, 2 H+ is lifted into the sac, 3 NADPH is made, 4 the wheel makes ATP. An arrow leads from ferredoxin back to plastoquinone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

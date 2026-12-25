@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b2-12-five-threes-three-fives from figs/B2/b2-12-five-threes-three-fives.py, function dealing; fig:psn-dealing -->
-<metadata id="m3-figure">{"name": "b2-12-five-threes-three-fives", "source": "figs/B2/b2-12-five-threes-three-fives.py", "function": "dealing", "labels": ["fig:psn-dealing"], "sha256": "74a4172b66e9b1c50fd1b7076ad80e0bcbfad6e246062d78cce3158c2a04e0d2", "kind": "drawing", "alt": "Rows of beads in five columns. Two threes join to a six. The six hands two beads to a three, which gives a four and a five. The four and a three join to a seven. The seven hands two beads to the last three, which gives two fives. In the end there are three fives."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-five-threes-three-fives", "source": "figs/B2/b2-12-five-threes-three-fives.py", "function": "dealing", "labels": ["fig:psn-dealing"], "sha256": "cce6d31532a90a56f43cc5390705838e4f94b0ac8b274bcad514c00e373ebb7b", "kind": "drawing", "alt": "Rows of beads in five columns. Two threes join to a six. The six hands two beads to a three, which gives a four and a five. The four and a three join to a seven. The seven hands two beads to the last three, which gives two fives. In the end there are three fives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

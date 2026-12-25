@@ -34,7 +34,8 @@ def night(c):
     for t in (ZERO, 24 - ZERO):
         c.circle(f(t, 0), 0.1, fill="white", color="ink", width=1.4)
     words(c, *f(12, 54), "taken in", LEAF)
-    words(c, *f(12, 34), "what a meter sees")
+    words(c, *f(12, 30), "what a")
+    words(c, *f(12, 26), "meter sees")
     words(c, *f(12, -10), "breathing", GREY)
     words(c, *f(3, 50), "night", "mutedtext")
     words(c, *f(21, 50), "night", "mutedtext")

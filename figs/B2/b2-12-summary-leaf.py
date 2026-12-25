@@ -17,7 +17,7 @@ def summary(c):
     lines(c, 3.7, 3.4, ["light workshop:", "4 electrons,", "8 + 1 lifts"])
     lines(c, 9.9, 3.4, ["carbon workshop:", "1 C atom", "gets 4 electrons"])
     photon(c, (0.6, 6.3), (2.35, 5.05), SUN)
-    words(c, 0.35, 5.3, "9 photons", SUN, "right")
+    words(c, 0.2, 5.05, "9 photons", SUN, "right")
     arrow(c, (0.35, 3.4), (2.1, 3.4), width=1.6)
     words(c, 1.15, 3.75, "2 H₂O")
     arrow(c, (2.1, 2.0), (0.35, 2.0), width=1.6)

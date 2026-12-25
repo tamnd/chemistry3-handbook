@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b2-12-photon-and-its-price from figs/B2/b2-12-photon-and-its-price.py, function price; fig:psn-photon-price -->
-<metadata id="m3-figure">{"name": "b2-12-photon-and-its-price", "source": "figs/B2/b2-12-photon-and-its-price.py", "function": "price", "labels": ["fig:psn-photon-price"], "sha256": "6a3f6cf3d4f55b58bbb6a95de065a4372837471cbace465d26057a48e8f40c46", "kind": "graph", "alt": "Energy of a mole of photons against the wavelength. The curve falls from 299 kJ at 400 nm to 160 kJ at 750 nm. Eight dots stand on it at every 50 nm. The axis on the right gives the same as volts for one electron, from 1.5 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-photon-and-its-price", "source": "figs/B2/b2-12-photon-and-its-price.py", "function": "price", "labels": ["fig:psn-photon-price"], "sha256": "802519fa6cfa9d662b77ba5311535ce96b85a587c24ee7c1b6991ba42335c3ed", "kind": "graph", "alt": "Energy of a mole of photons against the wavelength. The curve falls from 299 kJ at 400 nm to 160 kJ at 750 nm. Eight dots stand on it at every 50 nm. The axis on the right gives the same as volts for one electron, from 1.5 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="147.67pt" viewBox="0 0 377.96 147.67">
 <!-- figure b2-12-parted-before-lost from figs/B2/b2-12-parted-before-lost.py, function race; fig:psn-parted -->
-<metadata id="m3-figure">{"name": "b2-12-parted-before-lost", "source": "figs/B2/b2-12-parted-before-lost.py", "function": "race", "labels": ["fig:psn-parted"], "sha256": "54f7eea4945255108e5fa6cc398185212ddb42c3d7191dec51c2a1fca3872ff3", "kind": "graph", "alt": "A line of time in powers of ten, from one picosecond to one microsecond. The first station has the electron at 3 picoseconds, the third one at 250 picoseconds. Glow and heat of a lonely chlorophyll come after some nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-parted-before-lost", "source": "figs/B2/b2-12-parted-before-lost.py", "function": "race", "labels": ["fig:psn-parted"], "sha256": "6cf09195f84ae1fd9dfe8fe79763ae583544674177486bacbef0c7f201b7ae22", "kind": "graph", "alt": "A line of time in powers of ten, from one picosecond to one microsecond. The first station has the electron at 3 picoseconds, the third one at 250 picoseconds. Glow and heat of a lonely chlorophyll come after some nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

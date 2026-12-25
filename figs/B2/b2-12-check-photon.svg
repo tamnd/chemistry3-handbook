@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b2-12-check-photon from figs/B2/b2-12-check-photon.py, function guesses; fig:psn-check-photon -->
-<metadata id="m3-figure">{"name": "b2-12-check-photon", "source": "figs/B2/b2-12-check-photon.py", "function": "guesses", "labels": ["fig:psn-check-photon"], "sha256": "f704d153897e0b8c26439ab8e54caad30a66b0e8cd13e9362562097777bac023", "kind": "graph", "alt": "Three panels with two pairs of bars each, red and blue. Guess 1: energy equal, electrons equal. Guess 2: the blue bar for the energy is higher, the electrons are equal. Guess 3: the blue bar is higher in both pairs."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-check-photon", "source": "figs/B2/b2-12-check-photon.py", "function": "guesses", "labels": ["fig:psn-check-photon"], "sha256": "0a09905a7e78ae21cef1d446e209630dbaace8d4194df0717c361183be5d6853", "kind": "graph", "alt": "Three panels with two pairs of bars each, red and blue. Guess 1: energy equal, electrons equal. Guess 2: the blue bar for the energy is higher, the electrons are equal. Guess 3: the blue bar is higher in both pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

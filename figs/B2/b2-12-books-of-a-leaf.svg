@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure b2-12-books-of-a-leaf from figs/B2/b2-12-books-of-a-leaf.py, function books; fig:psn-books-of-a-leaf -->
-<metadata id="m3-figure">{"name": "b2-12-books-of-a-leaf", "source": "figs/B2/b2-12-books-of-a-leaf.py", "function": "books", "labels": ["fig:psn-books-of-a-leaf"], "sha256": "279b2eca943e26a62b70b86813ca494d71033801c902019ccf1e3ae9d911e465", "kind": "particles", "alt": "One molecule of carbon dioxide and two of water on the left, whose oxygen atoms have a ring. On the right a unit CH2O, one molecule of oxygen in which both atoms have a ring, and one new water whose oxygen atom has no ring."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-books-of-a-leaf", "source": "figs/B2/b2-12-books-of-a-leaf.py", "function": "books", "labels": ["fig:psn-books-of-a-leaf"], "sha256": "c46ff58ee205772423151b5041344fb5ab0ec113a0aec660a27d48fe1b479092", "kind": "particles", "alt": "One molecule of carbon dioxide and two of water on the left, whose oxygen atoms have a ring. On the right a unit CH2O, one molecule of oxygen in which both atoms have a ring, and one new water whose oxygen atom has no ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

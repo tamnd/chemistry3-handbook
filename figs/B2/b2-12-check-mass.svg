@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure b2-12-check-mass from figs/B2/b2-12-check-mass.py, function statements; fig:psn-check-mass -->
-<metadata id="m3-figure">{"name": "b2-12-check-mass", "source": "figs/B2/b2-12-check-mass.py", "function": "statements", "labels": ["fig:psn-check-mass"], "sha256": "8110f5a791adf94ef0df6ff9dcda80f4ef7815dae8b71a60c3bedb483cb75f15", "kind": "particles", "alt": "Four rows. A: both atoms of O2 come from two waters. B: one atom of O2 comes from carbon dioxide and one from water. C: the two hydrogen atoms of CH2O come from water. D: the oxygen atom of the new water comes from carbon dioxide. Rings mark the atoms that are meant."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-check-mass", "source": "figs/B2/b2-12-check-mass.py", "function": "statements", "labels": ["fig:psn-check-mass"], "sha256": "f047f20c4d2f9288bcc9f4acbf889af6b81813e4da18965be73cb1c046fe03c2", "kind": "particles", "alt": "Four rows. A: both atoms of O2 come from two waters. B: one atom of O2 comes from carbon dioxide and one from water. C: the two hydrogen atoms of CH2O come from water. D: the oxygen atom of the new water comes from carbon dioxide. Rings mark the atoms that are meant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

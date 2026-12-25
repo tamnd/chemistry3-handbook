@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-12-antenna-to-centre from figs/B2/b2-12-antenna-to-centre.py, function antenna; fig:psn-antenna -->
-<metadata id="m3-figure">{"name": "b2-12-antenna-to-centre", "source": "figs/B2/b2-12-antenna-to-centre.py", "function": "antenna", "labels": ["fig:psn-antenna"], "sha256": "1f130ab2a64c33677486c8fadc99036c36d1b1b712191fb0ef48d71043c1bc7b", "kind": "drawing", "alt": "A field of green discs. A photon meets a disc at the left. Arrows go from disc to disc to a dark disc in the middle, the centre. From there an electron goes to the right to a neighbour."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-antenna-to-centre", "source": "figs/B2/b2-12-antenna-to-centre.py", "function": "antenna", "labels": ["fig:psn-antenna"], "sha256": "f72853169a6a6de74062c7a76748d0c6b740fd8cbd166845db473624f8ccf035", "kind": "drawing", "alt": "A field of green discs. A photon meets a disc at the left. Arrows go from disc to disc to a dark disc in the middle, the centre. From there an electron goes to the right to a neighbour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

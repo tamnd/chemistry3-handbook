@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-12-why-green from figs/B2/b2-12-why-green.py, function green; fig:psn-why-green -->
-<metadata id="m3-figure">{"name": "b2-12-why-green", "source": "figs/B2/b2-12-why-green.py", "function": "green", "labels": ["fig:psn-why-green"], "sha256": "6f84c66ebeb3043d115cc4482153c4d64dc93bf262f2c749168b5a07b3a0380b", "kind": "spectrum", "alt": "Uptake of light against the wavelength from 380 to 720 nm. Chlorophyll a has a high hill at 430 nm and one at 662 nm. Chlorophyll b has a hill at 453 nm and a lower one at 642 nm. Between 500 and 570 nm both are close to zero, and this band is shaded green."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-why-green", "source": "figs/B2/b2-12-why-green.py", "function": "green", "labels": ["fig:psn-why-green"], "sha256": "ce0ea9ebebad06adf19e83200e3907a3bc42287383c5a124173173310210c6fc", "kind": "spectrum", "alt": "Uptake of light against the wavelength from 380 to 720 nm. Chlorophyll a has a high hill at 430 nm and one at 662 nm. Chlorophyll b has a hill at 453 nm and a lower one at 642 nm. Between 500 and 570 nm both are close to zero, and this band is shaded green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

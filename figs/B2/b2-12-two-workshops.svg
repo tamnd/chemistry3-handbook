@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="190.87pt" viewBox="0 0 376.74 190.87">
 <!-- figure b2-12-two-workshops from figs/B2/b2-12-two-workshops.py, function workshops; fig:psn-two-workshops -->
-<metadata id="m3-figure">{"name": "b2-12-two-workshops", "source": "figs/B2/b2-12-two-workshops.py", "function": "workshops", "labels": ["fig:psn-two-workshops"], "sha256": "cacbb5882d79f6395f1c9d273edb8a30b6f9d4f55fb81d9c6efaa7ce2d57dbba", "kind": "drawing", "alt": "Two boxes. Light and water go into the left one, the light workshop, and oxygen comes out. Carbon dioxide goes into the right one, the carbon workshop, and sugar comes out. Between them full ATP and NADPH go to the right, and ADP and NADP plus come back to the left."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-two-workshops", "source": "figs/B2/b2-12-two-workshops.py", "function": "workshops", "labels": ["fig:psn-two-workshops"], "sha256": "789605db4656428250dcc3876bab2056f8ce00ad8f82d21fc8b1c5b7a573fcb5", "kind": "drawing", "alt": "Two boxes. Light and water go into the left one, the light workshop, and oxygen comes out. Carbon dioxide goes into the right one, the carbon workshop, and sugar comes out. Between them full ATP and NADPH go to the right, and ADP and NADP plus come back to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

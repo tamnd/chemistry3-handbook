@@ -4,15 +4,16 @@ rows of carbon beads, chains of a sugar, tables and graphs.
     water(c, 2.0, 3.0, mark=True); co2(c, 4.0, 3.0)
     photon(c, (1.0, 4.0), (2.0, 3.0), RED)
     beads(c, 1.0, 2.0, 5, labelled=(2,))
-    z = letter(c, (1.2, 0.8, 12.9, 7.0))                          # the ladder with its stations; gives the places by their names
+    at = ladder(c, (1.35, 0.35, 13.2, 8.3)); station(c, at("water"))     # the ladder in volts; at(name) is the place of a station
 """
 
+# The figures take the names of _b2 from here.
+# ruff: noqa: F401
 import math
 
 import numpy as np
 from _b2 import (CARBON, ELECTRON, GIBBS, GREY, LABEL, PHOSPHATE, PROTON, RIGHT, STRUT, WRONG, adp, atp, carbon, cross, hook, page,
                  phosphate, proton, sign, tint, tray)
-from _b2_ideas import box, link
 
 from chb.figlib import BACK, MARK
 from chb.figlib import physics as ph
@@ -172,9 +173,9 @@ def stem(c, x, y, rows, bonds, high=0.56, wide=0.0, labelled=()):
             c.circle((x, v), 0.23, fill="white", color=LABEL, width=1.4)
         words(c, x, v, "C", LABEL if k in labelled else "ink")
         if a:
-            words(c, x - 0.12, v, a, pos="left")
+            words(c, x - 0.1, v, a, pos="left")
         if b:
-            words(c, x + 0.1, v, b, pos="right")
+            words(c, x + 0.07, v, b, pos="right")
     for k, b in enumerate(bonds):
         p, q = y - k * high - 0.2, y - (k + 1) * high + 0.2
         for s in ((0,) if b == 1 else (-0.045, 0.045)):

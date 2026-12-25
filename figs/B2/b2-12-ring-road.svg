@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure b2-12-ring-road from figs/B2/b2-12-ring-road.py, function road; fig:psn-ring-road -->
-<metadata id="m3-figure">{"name": "b2-12-ring-road", "source": "figs/B2/b2-12-ring-road.py", "function": "road", "labels": ["fig:psn-ring-road"], "sha256": "4dc5864488f4d1c5d3aba9580ba20f00063d1390240b8a1f6e5a84c5ff788cf9", "kind": "graph", "alt": "The upper right part of the Z. A photon lifts an electron at photosystem I to -1.2 V. It falls to ferredoxin, and from there back to plastoquinone, over plastocyanin and into the hole again. On the way down two H+ go into the sac."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-ring-road", "source": "figs/B2/b2-12-ring-road.py", "function": "road", "labels": ["fig:psn-ring-road"], "sha256": "8e25dd214638bf809e235926d23757cb30df13b721f7383a9cfc7bc90c4a8132", "kind": "graph", "alt": "The upper right part of the Z. A photon lifts an electron at photosystem I to -1.2 V. It falls to ferredoxin, and from there back to plastoquinone, over plastocyanin and into the hole again. On the way down two H+ go into the sac."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -208,37 +208,37 @@
 <use xlink:href="#glyph-1-5" x="59.771" y="15.235"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="53.32" y="127.024"/>
-<use xlink:href="#glyph-1-3" x="57.962" y="127.024"/>
-<use xlink:href="#glyph-1-7" x="60.324" y="127.024"/>
-<use xlink:href="#glyph-1-5" x="64.412" y="127.024"/>
-<use xlink:href="#glyph-1-4" x="67.9" y="127.024"/>
-<use xlink:href="#glyph-1-2" x="70.727" y="127.024"/>
+<use xlink:href="#glyph-1-6" x="28.445" y="137.911"/>
+<use xlink:href="#glyph-1-3" x="33.088" y="137.911"/>
+<use xlink:href="#glyph-1-7" x="35.449" y="137.911"/>
+<use xlink:href="#glyph-1-5" x="39.537" y="137.911"/>
+<use xlink:href="#glyph-1-4" x="43.026" y="137.911"/>
+<use xlink:href="#glyph-1-2" x="45.853" y="137.911"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="75.298" y="127.024"/>
-<use xlink:href="#glyph-1-9" x="79.797" y="127.024"/>
-<use xlink:href="#glyph-1-10" x="84.547" y="127.024"/>
-<use xlink:href="#glyph-1-11" x="86.971" y="127.024"/>
-<use xlink:href="#glyph-1-2" x="91.819" y="127.024"/>
-<use xlink:href="#glyph-1-11" x="96.328" y="127.024"/>
-<use xlink:href="#glyph-1-12" x="101.176" y="127.024"/>
+<use xlink:href="#glyph-1-8" x="50.423" y="137.911"/>
+<use xlink:href="#glyph-1-9" x="54.923" y="137.911"/>
+<use xlink:href="#glyph-1-10" x="59.673" y="137.911"/>
+<use xlink:href="#glyph-1-11" x="62.097" y="137.911"/>
+<use xlink:href="#glyph-1-2" x="66.945" y="137.911"/>
+<use xlink:href="#glyph-1-11" x="71.453" y="137.911"/>
+<use xlink:href="#glyph-1-12" x="76.302" y="137.911"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="92.671" y="153.889"/>
-<use xlink:href="#glyph-1-3" x="97.314" y="153.889"/>
-<use xlink:href="#glyph-1-7" x="99.675" y="153.889"/>
-<use xlink:href="#glyph-1-5" x="103.763" y="153.889"/>
-<use xlink:href="#glyph-1-4" x="107.252" y="153.889"/>
-<use xlink:href="#glyph-1-2" x="110.078" y="153.889"/>
+<use xlink:href="#glyph-1-6" x="89.928" y="153.889"/>
+<use xlink:href="#glyph-1-3" x="94.57" y="153.889"/>
+<use xlink:href="#glyph-1-7" x="96.932" y="153.889"/>
+<use xlink:href="#glyph-1-5" x="101.02" y="153.889"/>
+<use xlink:href="#glyph-1-4" x="104.508" y="153.889"/>
+<use xlink:href="#glyph-1-2" x="107.335" y="153.889"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="114.649" y="153.889"/>
-<use xlink:href="#glyph-1-14" x="118.478" y="153.889"/>
-<use xlink:href="#glyph-1-7" x="123.084" y="153.889"/>
-<use xlink:href="#glyph-1-11" x="127.172" y="153.889"/>
-<use xlink:href="#glyph-1-10" x="132.02" y="153.889"/>
-<use xlink:href="#glyph-1-11" x="134.445" y="153.889"/>
+<use xlink:href="#glyph-1-13" x="111.906" y="153.889"/>
+<use xlink:href="#glyph-1-14" x="115.734" y="153.889"/>
+<use xlink:href="#glyph-1-7" x="120.341" y="153.889"/>
+<use xlink:href="#glyph-1-11" x="124.429" y="153.889"/>
+<use xlink:href="#glyph-1-10" x="129.277" y="153.889"/>
+<use xlink:href="#glyph-1-11" x="131.701" y="153.889"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="132.455" y="166.672"/>
@@ -270,22 +270,22 @@
 <use xlink:href="#glyph-1-11" x="146.207" y="71.172"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-18" x="203.998" y="84.294"/>
-<use xlink:href="#glyph-1-12" x="206.771" y="84.294"/>
-<use xlink:href="#glyph-1-19" x="210.77" y="84.294"/>
-<use xlink:href="#glyph-1-19" x="214.097" y="84.294"/>
+<use xlink:href="#glyph-1-18" x="195.712" y="104.711"/>
+<use xlink:href="#glyph-1-12" x="198.485" y="104.711"/>
+<use xlink:href="#glyph-1-19" x="202.484" y="104.711"/>
+<use xlink:href="#glyph-1-19" x="205.811" y="104.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="217.362" y="84.294"/>
+<use xlink:href="#glyph-1-12" x="209.076" y="104.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="221.414" y="84.294"/>
-<use xlink:href="#glyph-1-2" x="225.941" y="84.294"/>
+<use xlink:href="#glyph-1-20" x="213.128" y="104.711"/>
+<use xlink:href="#glyph-1-2" x="217.655" y="104.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="230.395" y="84.294"/>
-<use xlink:href="#glyph-1-10" x="234.778" y="84.294"/>
-<use xlink:href="#glyph-1-11" x="237.202" y="84.294"/>
+<use xlink:href="#glyph-1-21" x="222.109" y="104.711"/>
+<use xlink:href="#glyph-1-10" x="226.492" y="104.711"/>
+<use xlink:href="#glyph-1-11" x="228.917" y="104.711"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-4" x="66.815" y="83.276"/>

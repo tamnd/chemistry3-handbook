@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b2-12-three-views-leaf from figs/B2/b2-12-three-views-leaf.py, function views; fig:psn-three-views -->
-<metadata id="m3-figure">{"name": "b2-12-three-views-leaf", "source": "figs/B2/b2-12-three-views-leaf.py", "function": "views", "labels": ["fig:psn-three-views"], "sha256": "0f625cbb1e683a1a015f587432f76267a8da5a504c785cb8d01987351b192d00", "kind": "three-views", "alt": "Three pictures side by side. Left: a green leaf with veins in the light. Middle: a green oval body with flat sacs that lie in stacks. Right: a ladder of potentials on which an electron goes up twice and falls twice, in the shape of a Z on its side."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-three-views-leaf", "source": "figs/B2/b2-12-three-views-leaf.py", "function": "views", "labels": ["fig:psn-three-views"], "sha256": "919a0adf97dc4d7d0a55fa1d8af90f3223010d8bbba95f890c58fb32b311721c", "kind": "three-views", "alt": "Three pictures side by side. Left: a green leaf with veins in the light. Middle: a green oval body with flat sacs that lie in stacks. Right: a ladder of potentials on which an electron goes up twice and falls twice, in the shape of a Z on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

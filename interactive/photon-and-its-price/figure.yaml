@@ -36,12 +36,12 @@ say:
     vi: "Quá vùng đỏ. Gần như toàn bộ ánh sáng này đi xuyên qua lá hoặc bị hắt trở lại."
 checks:
   - in: {n: 0}
-    out: {nm: 400, energy: 299.07, volts: 3.10, say: blue}
+    out: {nm: 400, energy: 299.066425, volts: 3.09961574338, say: blue}
   - in: {n: 1}
-    out: {nm: 450, energy: 265.84, volts: 2.755, say: blue}
+    out: {nm: 450, energy: 265.836822222, volts: 2.75521399412, say: blue}
   - in: {n: 4}
-    out: {nm: 600, energy: 199.38, volts: 2.066, say: green}
+    out: {nm: 600, energy: 199.377616667, volts: 2.06641049559, say: green}
   - in: {n: 6}
-    out: {nm: 700, energy: 170.9, volts: 1.771, say: red}
+    out: {nm: 700, energy: 170.8951, volts: 1.77120899622, say: red}
   - in: {n: 7}
-    out: {nm: 750, energy: 159.5, volts: 1.653, say: beyond}
+    out: {nm: 750, energy: 159.502093333, volts: 1.65312839647, say: beyond}

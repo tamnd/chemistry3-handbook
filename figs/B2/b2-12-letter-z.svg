@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b2-12-letter-z from figs/B2/b2-12-letter-z.py, function z; fig:psn-letter-z -->
-<metadata id="m3-figure">{"name": "b2-12-letter-z", "source": "figs/B2/b2-12-letter-z.py", "function": "z", "labels": ["fig:psn-letter-z"], "sha256": "b0146c35365b98bb122f15ec9f78c21c10e1acc9c8044a8aaa261240f62d4e51", "kind": "graph", "alt": "A ladder of potentials in volts with the negative end above. From water at +0.82 V an electron falls to a hole at +1.25 V. A photon lifts it to -0.57 V. It falls over plastoquinone and plastocyanin to a second hole at +0.57 V. A second photon lifts it to -1.2 V. It falls over ferredoxin to NADPH at -0.32 V."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-letter-z", "source": "figs/B2/b2-12-letter-z.py", "function": "z", "labels": ["fig:psn-letter-z"], "sha256": "8086b77ed9886892caa5de74fd06a7799351b54446bf19f8b475a6bca781f774", "kind": "graph", "alt": "A ladder of potentials in volts with the negative end above. From water at +0.82 V an electron falls to a hole at +1.25 V. A photon lifts it to -0.57 V. It falls over plastoquinone and plastocyanin to a second hole at +0.57 V. A second photon lifts it to -1.2 V. It falls over ferredoxin to NADPH at -0.32 V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -363,22 +363,22 @@
 <use xlink:href="#glyph-1-12" x="297.43" y="126.343"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-27" x="276.223" y="92.848"/>
-<use xlink:href="#glyph-1-8" x="278.993" y="92.848"/>
-<use xlink:href="#glyph-1-11" x="282.986" y="92.848"/>
-<use xlink:href="#glyph-1-11" x="286.309" y="92.848"/>
+<use xlink:href="#glyph-1-27" x="298.264" y="92.848"/>
+<use xlink:href="#glyph-1-8" x="301.033" y="92.848"/>
+<use xlink:href="#glyph-1-11" x="305.026" y="92.848"/>
+<use xlink:href="#glyph-1-11" x="308.349" y="92.848"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="289.57" y="92.848"/>
+<use xlink:href="#glyph-1-8" x="311.61" y="92.848"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-26" x="293.617" y="92.848"/>
-<use xlink:href="#glyph-1-2" x="298.137" y="92.848"/>
+<use xlink:href="#glyph-1-26" x="315.657" y="92.848"/>
+<use xlink:href="#glyph-1-2" x="320.177" y="92.848"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-28" x="302.586" y="92.848"/>
-<use xlink:href="#glyph-1-10" x="306.963" y="92.848"/>
-<use xlink:href="#glyph-1-12" x="309.384" y="92.848"/>
+<use xlink:href="#glyph-1-28" x="324.626" y="92.848"/>
+<use xlink:href="#glyph-1-10" x="329.004" y="92.848"/>
+<use xlink:href="#glyph-1-12" x="331.425" y="92.848"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-29" x="329.243" y="119.169"/>

@@ -40,10 +40,10 @@ say:
 # The distances come from the places in the entry, computed by another program before the turn.
 checks:
   - in: {pair: 1, turn: 0, tilt: 0}
-    out: {distance: 2.87, say: cube}
+    out: {distance: 2.86904356886, say: cube}
   - in: {pair: 2, turn: 45, tilt: 30}
-    out: {distance: 2.88, say: cube}
+    out: {distance: 2.87736302889, say: cube}
   - in: {pair: 3, turn: -90, tilt: 0}
-    out: {distance: 2.97, say: outside}
+    out: {distance: 2.9732588182, say: outside}
   - in: {pair: 4, turn: 180, tilt: 90}
-    out: {distance: 3.28, say: far}
+    out: {distance: 3.28129867583, say: far}

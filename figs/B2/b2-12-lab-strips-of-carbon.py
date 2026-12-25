@@ -10,7 +10,7 @@ S = 0.42
 
 def row(c, x, y, n, fill="white"):
     for k in range(n):
-        c.rect((x + k * S, y), (x + (k + 1) * S, y + S), fill=fill, color="ink", width=1.0)
+        c.polygon([(x + k * S, y), (x + (k + 1) * S, y), (x + (k + 1) * S, y + S), (x + k * S, y + S)], fill=fill, color="ink", width=1.0)
 
 
 @figure("b2-12-lab-strips-of-carbon", size=(FULL, H), aspect="auto", kind="drawing",

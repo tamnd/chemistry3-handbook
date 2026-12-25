@@ -53,6 +53,6 @@ def adds(c):
     c.circle((3.27, y), 0.23, color=LABEL, width=1.4)
     c.segment((3.5, y), (3.74, y), color="ink", width=1.0)
     words(c, 3.77, y, "CH(OH)", pos="right")
-    c.segment((4.87, y), (5.11, y), color="ink", width=1.0)
-    words(c, 5.14, y, "CH₂" + P, pos="right")
+    c.segment((4.95, y), (5.17, y), color="ink", width=1.0)
+    words(c, 5.19, y, "CH₂" + P, pos="right")
     words(c, 7.2, y, "and the same one without a ring", "mutedtext", "right")
