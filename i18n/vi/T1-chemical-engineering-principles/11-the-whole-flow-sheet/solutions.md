@@ -170,7 +170,7 @@ reviewed_by: ""
 
 *(c)* $10/(1 - 0{,}5) = 20$ và $2/(1 - 0{,}9) = 20$. A cần 7 vòng để sai số còn 1 phần trăm, còn B cần 44.
 
-*(d)* $2/(1 - 1{,}25) = -8$. Hai đường cắt nhau ở một chỗ mà dòng chảy còn ít hơn số không. Với nhà máy, điều đó nghĩa là nó không có trạng thái dừng: vòng nào số quay về cũng nhiều hơn số đi vào, và nó cứ đầy lên mãi. Cầu thang cũng nói như thế.
+*(d)* $2/(1 - 1{,}25) = -8$. Hai đường cắt nhau ở một chỗ mà dòng chảy nhỏ hơn 0. Với nhà máy, điều đó nghĩa là nó không có trạng thái dừng: vòng nào số quay về cũng nhiều hơn số đi vào, và nó cứ đầy lên mãi. Cầu thang cũng nói như thế.
 :::
 
 ::: answer exr:wfs-solvent-loop

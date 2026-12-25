@@ -37,9 +37,9 @@ chbFigure("cos-wall", (function () {
       for (i = 0; i < n; i++) for (j = 0; j < n; j++) for (k = 0; k < n; k++) list.push([i, j, k].map(function (q) { return (1 + GAP) * (q - (n - 1) / 2); }));
       list.sort(function (p, q) { return seen(p, a)[2] - seen(q, a)[2]; });
       list.forEach(function (p) { out += box(345, 116, p, 1, a); });
-      out += text(42, 232, vi ? "bể nhỏ" : "small") + text(42, 251, sheets(6));
-      out += text(155, 232, vi ? "bể lớn" : "large") + text(155, 251, sheets(m.large));
-      return out + text(345, 232, m.count + (vi ? " bể nhỏ" : m.count === 1 ? " small one" : " small ones")) + text(345, 251, sheets(m.small));
+      out += text(42, 232, vi ? "bồn nhỏ" : "small") + text(42, 251, sheets(6));
+      out += text(155, 232, vi ? "bồn lớn" : "large") + text(155, 251, sheets(m.large));
+      return out + text(345, 232, m.count + (vi ? " bồn nhỏ" : m.count === 1 ? " small one" : " small ones")) + text(345, 251, sheets(m.small));
     },
   };
 })());

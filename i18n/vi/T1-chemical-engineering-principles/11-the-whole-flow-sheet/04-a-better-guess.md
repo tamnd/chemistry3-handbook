@@ -110,7 +110,7 @@ Vậy bước nhảy có hỏng không? Trước khi nhảy còn thiếu 198 mol
 
 Có hai chuyện có thể hỏng, và nên biết trước khi gặp.
 
-- *Bước nhảy rơi vào chỗ vô lí.* Nếu độ dốc gần 1 thì bước nhảy dài, và có thể rơi xuống dưới 0. Không ống nào chở ít hơn số không. Những người đầu tiên dùng phương pháp này đã gặp chuyện ấy trong chương trình của mình, và họ đặt giới hạn cho bước nhảy [@barchers1975]. Khi bạn gặp, hãy đi thêm hai vòng thông thường rồi thử lại.
+- *Bước nhảy rơi vào chỗ vô lí.* Nếu độ dốc gần 1 thì bước nhảy dài, và có thể rơi xuống dưới 0. Không ống nào có dòng nhỏ hơn 0. Những người đầu tiên dùng phương pháp này đã gặp chuyện ấy trong chương trình của mình, và họ đặt giới hạn cho bước nhảy [@barchers1975]. Khi bạn gặp, hãy đi thêm hai vòng thông thường rồi thử lại.
 - *Các dòng ảnh hưởng lẫn nhau.* Nếu argon làm thay đổi phần hydrogen phản ứng, thì đường của hydrogen dịch chuyển trong lúc bạn đang leo. Chỉ nhảy khi tỉ số của các mức thay đổi đã ổn định.
 
 Sau mỗi lần nhảy, hãy đi một vòng. Chỉ mất một phút, và bạn biết mình đã đáp đúng chỗ chưa.

@@ -40,7 +40,7 @@ chbFigure("wfs-go-round-by-hand", (function () {
         out += text(cols[0], y, k ? String(k) : (vi ? "đoán" : "guess")) + text(cols[1], y, f(w.r[k], 2)) + text(cols[3], y, f(w.a[k], 2));
         if (k) out += text(cols[2], y, t.num(w.r[k] - w.r[k - 1], 2), "middle", ";fill:" + BLUE) + text(cols[4], y, t.num(w.a[k] - w.a[k - 1], 2), "middle", ";fill:" + OUT);
       }
-      return out + text(240, 296, vi ? "mol; xanh: nitơ và hydrogen, nâu: argon" : "mol; blue: nitrogen and hydrogen, ochre: argon");
+      return out + text(240, 296, vi ? "mol; xanh: nitơ và hydrogen, vàng đất: argon" : "mol; blue: nitrogen and hydrogen, ochre: argon");
     },
   };
 })());
