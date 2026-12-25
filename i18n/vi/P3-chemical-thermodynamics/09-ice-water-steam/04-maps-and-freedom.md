@@ -1,7 +1,7 @@
 ---
 title: Bản đồ và bậc tự do
 source: content/P3-chemical-thermodynamics/09-ice-water-steam/04-maps-and-freedom.md
-source_hash: 393a6e04
+source_hash: d76bebc6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,10 @@ $$ \boxed{\mathcal{F} = C - P + 2} $$ {#eq:ice-phase-rule}
 *Nhưng khoan.* Không phải cấu tử nào cũng có mặt trong mọi pha. Trong hơi nước không có muối. Khi đó ở bước 1 thiếu một phần mol của hơi nước, và ở bước 2 thiếu một dấu bằng. Cả hai số đếm đều giảm một, và kết quả giữ nguyên.
 
 *Hai phép thử.* Nước tinh khiết, một pha: $1 - 1 + 2 = 2$, và đó là một vùng. Ba pha: $1 - 3 + 2 = 0$, và đó là một góc.
+:::
+
+::: lean der:ice-phase-rule
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra phép đếm với số cấu tử và số pha bất kì. Nó xét các bước nhỏ của mọi ẩn số, và coi mỗi điều kiện là tuyến tính, đúng như với một bước nhỏ. Có một giả định mà bài chỉ nói bằng vài lời: mỗi điều kiện dùng hết một ẩn số, tức là không điều kiện nào suy ra được từ các điều kiện khác. Không có giả định này, số bậc tự do có thể lớn hơn con số trong @eq:ice-phase-rule, và không bao giờ nhỏ hơn. Có nó thì không bao giờ có quá $C + 2$ pha. Lean coi cấu tử nào cũng có mặt trong mọi pha.
 :::
 
 Đây là **quy tắc pha**. Nó trả lời câu hỏi của ba phòng thí nghiệm. Với một cấu tử và ba pha, chẳng còn gì để chọn. Nó cũng cấm một điều. $\mathcal{F}$ không thể âm, nên *bốn* pha của một chất tinh khiết không bao giờ ở cạnh nhau trong trạng thái cân bằng. Lưu huỳnh có bốn pha, và không góc nào trên bản đồ của nó có đủ cả bốn.

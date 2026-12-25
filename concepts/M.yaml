@@ -81,7 +81,7 @@
   term:
     en: step-growth polymerization
     vi: sự polymer hoá từng bước
-  home: M1/04-joining-by-steps
+  home: M1/04-joining-by-steps/01-count-the-molecules
   prerequisites: [polymer, monomer]
 - id: carothers-equation
   term:
@@ -89,7 +89,7 @@
     vi: phương trình Carothers
   forms:
     en: [equation of Carothers]
-  home: M1/04-joining-by-steps
+  home: M1/04-joining-by-steps/01-count-the-molecules
   prerequisites: [step-growth-polymerization, number-average-molar-mass]
 - id: flory-distribution
   term:

@@ -1,7 +1,7 @@
 ---
 title: Nhiệt không vào được
 source: content/P3-chemical-thermodynamics/02-where-did-the-energy-go/05-no-heat-gets-in.md
-source_hash: 4f2ec9b6
+source_hash: 3e02bb9c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ $$ C_{V,\mathrm{m}} \ln\frac{T_2}{T_1} = -R \ln\frac{V_2}{V_1}. $$
 $$ T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1}. $$ {#eq:acc-adiabat-tv}
 5. Thay các thể tích bằng $V = nRT/p$, và thay $T$ bằng $pV/(nR)$, ta được hai dạng nữa:
 $$ \frac{T_2}{T_1} = \left(\frac{p_2}{p_1}\right)^{(\gamma-1)/\gamma} \qquad\text{và}\qquad p_1V_1^{\gamma} = p_2V_2^{\gamma}. $$ {#eq:acc-adiabat-tp}
+:::
+
+::: lean der:acc-adiabat
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:acc-adiabat-tv và phương trình thứ hai trong @eq:acc-adiabat-tp, cho khí nở ra và cho khí co lại. Nó coi bốn điều là đã cho. Khí là khí lí tưởng, dọc đường không có nhiệt đi vào, áp suất bên ngoài đi theo khí, và $C_{V,\mathrm{m}}$ không đổi. Điều cuối cùng đủ tốt cho vài trăm kelvin, và không chứng minh nào làm nó tốt hơn được.
 :::
 
 Con số $\gamma$ là 1,67 với helium, 1,40 với nitơ và không khí, và 1,29 với carbon dioxide. Bạn tìm ra nó từ các cột trong @fig:acc-cv-cp. Một chất khí có nhiệt dung nhỏ thì không có chỗ nào để cất công ngoài tốc độ của các phân tử. Vì thế nó nóng hơn.

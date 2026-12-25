@@ -1,0 +1,76 @@
+# F7, chapter 12. An octahedron that is long along x, y or z, turned about a corner of the cube. The still picture is figs/F7/f7-12-three-ways-to-get-long.py.
+# The rings mark the two far ligands.
+uses: space
+inputs:
+  - key: way
+    label: {en: "Long axis at the start (1 x, 2 y, 3 z)", vi: "Trục dài lúc đầu (1 x, 2 y, 3 z)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: go
+    label: {en: "Turn about the corner, degrees", vi: "Quay quanh đỉnh, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: togo
+    label: {en: "Degrees to the next long shape", vi: "Số độ đến hình dài kế tiếp"}
+    digits: 0
+say:
+  way:
+    en: "The far ligands lie on no axis. Turn on."
+    vi: "Các phối tử xa không nằm trên trục nào. Hãy quay tiếp."
+  x:
+    en: "The octahedron is long along x."
+    vi: "Hình bát diện dài theo x."
+  y:
+    en: "The octahedron is long along y."
+    vi: "Hình bát diện dài theo y."
+  z:
+    en: "The octahedron is long along z."
+    vi: "Hình bát diện dài theo z."
+checks:
+  - in: {way: 1, go: 0, turn: 0, tilt: 0}
+    out: {togo: 0, say: x}
+  - in: {way: 1, go: 30, turn: 0, tilt: 0}
+    out: {togo: 90, say: way}
+  - in: {way: 1, go: 120, turn: 0, tilt: 0}
+    out: {togo: 0, say: y}
+  - in: {way: 1, go: 240, turn: 0, tilt: 0}
+    out: {togo: 0, say: z}
+  - in: {way: 1, go: 360, turn: 0, tilt: 0}
+    out: {togo: 0, say: x}
+  - in: {way: 2, go: 0, turn: 0, tilt: 0}
+    out: {togo: 0, say: y}
+  - in: {way: 2, go: 30, turn: 0, tilt: 0}
+    out: {togo: 90, say: way}
+  - in: {way: 2, go: 120, turn: 0, tilt: 0}
+    out: {togo: 0, say: z}
+  - in: {way: 2, go: 240, turn: 0, tilt: 0}
+    out: {togo: 0, say: x}
+  - in: {way: 2, go: 360, turn: 0, tilt: 0}
+    out: {togo: 0, say: y}
+  - in: {way: 3, go: 0, turn: 0, tilt: 0}
+    out: {togo: 0, say: z}
+  - in: {way: 3, go: 30, turn: 0, tilt: 0}
+    out: {togo: 90, say: way}
+  - in: {way: 3, go: 120, turn: 0, tilt: 0}
+    out: {togo: 0, say: x}
+  - in: {way: 3, go: 240, turn: 0, tilt: 0}
+    out: {togo: 0, say: y}
+  - in: {way: 3, go: 360, turn: 0, tilt: 0}
+    out: {togo: 0, say: z}

@@ -1,0 +1,69 @@
+# I2, chapter 9. Sixteen metal ions: the first constants from minteq.v4.dat at 25 degrees and ionic strength 0 (iron(II): wateq4f.dat), as in
+# data/I2/halide-constants/extract/halides.csv, and what holds the metal in its main ore, as the chapter tells it with its sources. The list is
+# closed: a new ion or a new partner needs a new look at its safety first. The class was fixed after the lists in books.
+inputs:
+  - key: ion
+    label: {en: "Metal ion, 1 to 16", vi: "Ion kim loại, 1 đến 16"}
+    min: 1
+    max: 16
+    step: 1
+    start: 1
+  - key: guess
+    label: {en: "Your guess: 0 not yet, 1 oxygen, 2 cannot say, 3 sulfur", vi: "Bạn đoán: 0 chưa đoán, 1 oxi, 2 không biết, 3 lưu huỳnh"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: charge
+    label: {en: "Charge of the ion", vi: "Điện tích của ion"}
+    unit: ""
+    digits: 0
+  - key: done
+    label: {en: "Uncovered (1 yes, 0 no)", vi: "Đã mở (1 có, 0 chưa)"}
+    unit: ""
+    digits: 0
+say:
+  covered:
+    en: "Guess first. Which partner holds this metal in the ground?"
+    vi: "Bạn hãy đoán trước. Trong lòng đất, nguyên tố nào giữ kim loại này?"
+  hit:
+    en: "You guessed as the rule does, and the ground agrees."
+    vi: "Bạn đoán giống quy tắc, và lòng đất cũng cho kết quả đó."
+  open:
+    en: "A fair answer. This ion stands in the middle, and the rule has no guess for it."
+    vi: "Câu trả lời hợp lý. Ion này nằm ở giữa, và quy tắc không đoán được gì về nó."
+  shy:
+    en: "Here the rule dares a guess, and it is right. Look at the charge, or at the place in the periodic table."
+    vi: "Ở đây quy tắc dám đoán, và đoán đúng. Bạn hãy nhìn điện tích, hoặc nhìn vị trí trong bảng tuần hoàn."
+  miss:
+    en: "The ground says something else, and so does the rule."
+    vi: "Lòng đất nói khác, và quy tắc cũng nói khác."
+  luck:
+    en: "Right. But the rule did not help you: this ion stands in the middle. What did you go by?"
+    vi: "Đúng. Nhưng quy tắc không giúp được bạn: ion này nằm ở giữa. Bạn đã dựa vào đâu?"
+  middle:
+    en: "Not this one. The ion stands in the middle, where a guess is no better than a coin."
+    vi: "Không phải. Ion này nằm ở giữa, đoán ở đây không hơn gì tung đồng xu."
+  both:
+    en: "Half of it. This metal is found with both."
+    vi: "Đúng một nửa. Kim loại này được tìm thấy với cả hai."
+checks:
+  - in: {ion: 1, guess: 0}
+    out: {charge: 2, done: 0, say: covered}
+  - in: {ion: 3, guess: 1}
+    out: {charge: 3, done: 1, say: hit}
+  - in: {ion: 4, guess: 2}
+    out: {charge: 3, done: 1, say: shy}
+  - in: {ion: 9, guess: 1}
+    out: {charge: 2, done: 1, say: both}
+  - in: {ion: 10, guess: 1}
+    out: {charge: 2, done: 1, say: middle}
+  - in: {ion: 11, guess: 3}
+    out: {charge: 2, done: 1, say: luck}
+  - in: {ion: 12, guess: 1}
+    out: {charge: 1, done: 1, say: miss}
+  - in: {ion: 14, guess: 3}
+    out: {charge: 2, done: 1, say: hit}
+  - in: {ion: 16, guess: 2}
+    out: {charge: 2, done: 1, say: open}

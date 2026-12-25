@@ -1,7 +1,7 @@
 ---
 title: Mol trong nước
 source: content/S15-moles-and-equations/09-moles-in-water/index.md
-source_hash: b6f6b59b
+source_hash: cc08d9e9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Sau chương này, bạn có thể:
 3. 0,250 L là bao nhiêu mililít?
 4. Trong $\ce{CaCl2}$ có những ion nào, và mỗi đơn vị có bao nhiêu ion mỗi loại?
 
-Đáp án là 10 g; 0,100 mol; 250 mL; và một $\ce{Ca^2+}$ với hai $\ce{Cl-}$. Nếu câu 2 khó, hãy đi lại một lần trên tấm bản đồ của Chương 3. Nếu câu 4 khó, hãy xem phần về ion trong tập *Ngôn ngữ của hoá học*.
+Đáp án là 10 g; 0,100 mol; 250 mL; và một $\ce{Ca^2+}$ với hai $\ce{Cl-}$. Nếu câu 2 khó, hãy đi lại một lần trên tấm bản đồ của Chương 3. Nếu câu 4 khó, hãy xem phần về ion trong Tập S14, *Liên kết và cấu trúc*.
 
 ## Dự đoán
 

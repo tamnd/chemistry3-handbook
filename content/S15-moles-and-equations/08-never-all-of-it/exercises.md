@@ -81,7 +81,7 @@ A plan has five steps with the same yield. At the end half of the promise is lef
 :::
 
 ::: exercise exr:yld-round-numbers {level=3 kind=data}
-In the 2,333 yields of @lab:yld-thousand-yields there are 1,918 whole numbers from 0 to 100. Of these, 350 end with 0, and 272 end with 5.
+In the 2333 yields of @lab:yld-thousand-yields there are 1918 whole numbers from 0 to 100. Of these, 350 end with 0, and 272 end with 5.
 
 (a) How many would end with 0 if each last digit came equally often? (b) Why do the digits 0 and 5 come so often? (c) The number 70 comes 70 times, and 69 comes only 31 times. What does this say about the width that you should choose for a bar?
 :::
