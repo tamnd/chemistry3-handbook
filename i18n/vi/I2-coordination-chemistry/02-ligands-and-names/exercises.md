@@ -59,12 +59,12 @@ Chất nào dưới đây giữ được một kim loại bằng cả hai nguyê
 5. 1,10-phenanthroline: ba vòng phẳng nằm cạnh nhau, hai nguyên tử nitơ cùng nằm trong một chỗ lõm, và có hai nguyên tử carbon ở giữa chúng
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:lig-passport {level=2 kind=context}
-*Điền tấm hộ chiếu* của ion $\ce{[Ni(en)3]^2+}$. Hộ chiếu có tám dòng: công thức; láng giềng và hình dạng; số oxi hoá của kim loại; số electron d; khe năng lượng; spin; hằng số lớn nhất; thời gian một phối tử ở lại.
+*Điền hộ chiếu* của ion $\ce{[Ni(en)3]^2+}$. Hộ chiếu có tám dòng: công thức; láng giềng và hình dạng; số oxi hoá của kim loại; số electron d; khe năng lượng; spin; hằng số mạnh nhất; thời gian trao đổi.
 
-1. Điền những gì chương này đã cho bạn. Các dòng còn lại ghi "còn ngỏ".
+1. Điền những gì chương này đã cho bạn. Ở các dòng còn lại, viết "còn ngỏ".
 2. Bạn sẽ ghi hai con số nào của tinh thể bên cạnh hình dạng, để người đọc thấy rằng đó không phải một hình bát diện hoàn hảo?
 3. Một bạn ghi "láng giềng: 3". Bạn chỉ cho bạn ấy xem điều gì?
 :::

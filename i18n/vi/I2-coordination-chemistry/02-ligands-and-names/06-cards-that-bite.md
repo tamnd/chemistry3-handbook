@@ -28,7 +28,7 @@ Bài này mất khoảng 30 phút, làm một mình hoặc cùng một người 
 
 :::
 
-**Kim loại.** Vẽ một dấu cộng ở giữa tờ giấy, bằng hai đường vuông góc với nhau. Chấm một điểm ở tâm và viết M bên cạnh. Rồi đánh dấu trên mỗi nhánh trong bốn nhánh, cách tâm đúng 4,0 cm. Đây là một hình bát diện nhìn từ trên xuống. Hai chỗ ở phía trên và phía dưới tờ giấy thì không vẽ.
+**Kim loại.** Vẽ một dấu cộng ở giữa tờ giấy, bằng hai vạch vuông góc với nhau. Chấm một điểm ở tâm và viết M bên cạnh. Rồi đánh dấu trên mỗi nhánh trong bốn nhánh, cách tâm đúng 4,0 cm. Đây là một hình bát diện nhìn từ trên xuống. Hai chỗ ở phía trên và phía dưới tờ giấy thì không vẽ.
 
 **Các phối tử.** Cắt ba dải giấy, mỗi dải rộng khoảng 1 cm và dài 8 cm. Trên mỗi dải, chấm hai điểm gần hai đầu. Hai điểm ấy là các nguyên tử cho. Hãy đo khoảng cách giữa chúng thật cẩn thận: sai 1 mm thì góc lệch khoảng 2 độ.
 
@@ -40,7 +40,7 @@ Bài này mất khoảng 30 phút, làm một mình hoặc cùng một người 
 
 **Lần thứ nhất: kim loại cứng.** Đặt từng dải lên dấu cộng. Một chấm nằm đúng một dấu, còn chấm kia thì phải đến được dấu của nhánh bên cạnh. Đừng gấp giấy. Nó lệch bao nhiêu, và về phía nào? Sau đó thử với tới dấu ở phía *đối diện*.
 
-**Lần thứ hai: kim loại chịu nhường.** Lấy một dấu cộng mới. Đặt một chấm của dải giấy lên một dấu. Xoay dải quanh chấm ấy cho đến khi chấm kia cách tâm đúng 4,0 cm. Đánh dấu chỗ đó, lấy dải giấy ra, và kẻ một đường từ tâm đến chỗ vừa đánh dấu. Đo góc ở tâm.
+**Lần thứ hai: kim loại chịu nhường.** Lấy một dấu cộng mới. Đặt một chấm của dải giấy lên một dấu. Xoay dải quanh chấm ấy cho đến khi chấm kia cách tâm đúng 4,0 cm. Đánh dấu chỗ đó, lấy dải giấy ra, và kẻ một vạch từ tâm đến chỗ vừa đánh dấu. Đo góc ở tâm.
 
 | Dải giấy | Lệch khỏi dấu bên cạnh | Góc ở tâm |
 | --- | --- | --- |
