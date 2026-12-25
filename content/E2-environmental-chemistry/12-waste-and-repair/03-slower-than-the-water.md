@@ -42,7 +42,7 @@ A guess first: three thousand times 1.85, divided by 0.3. Almost not at all.
 
 The sum: $R_\mathrm{f} = 1 + 1.85\times3000/0.30 = 18{,}500$. In a year $53/18{,}500$ m, which is 3 mm. In fifty years it is 14 cm.
 
-*What this means:* with DDT there is no plume to speak of. It stays where it fell, and digging it out is a sensible thought. For the solvent, digging at the source in the year 2020 comes 1.6 km too late.
+*What this means:* with DDT there is no plume to speak of. It stays where it fell, and digging it out is a sensible thought. For the solvent, a hole at the source catches only what still lies there. The front is 1.6 km away.
 :::
 
 ::: figure fig:wst-three-fronts {fig=e2-12-three-fronts width=1}

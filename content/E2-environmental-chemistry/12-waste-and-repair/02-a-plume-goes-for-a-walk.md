@@ -12,7 +12,7 @@ Austrian researchers asked 177 pupils of about 13 years to do this, and 73 stude
 Left: a handful of wet sand, enlarged. The water fills the gaps, and it has to go around every grain. Right: the picture that many people have in mind. A drawing.
 :::
 
-Below a certain depth all the gaps of the ground are full of water. That is ground water, and there is nothing more to it (@fig:wst-between-grains). In sand the gaps are about 30 percent of the room. There is a lot of water, in some hills as much as in a lake. But it is a lake that is full of stones.
+Below a certain depth all the gaps of the ground are full of water. That is ground water, and there is nothing more to it (@fig:wst-between-grains). In sand the gaps are about 30 percent of the room. So one cubic metre of this ground holds 300 litres of water. If it is a lake, it is one that is full of stones.
 
 This is why it is slow. The Geological Survey of the United States calls 1 foot in a day, or 30 cm, a high speed for ground water, and at the slow end it names 1 foot in ten years. Rivers go about 1 foot in a *second* [@usgsgroundwater1998].
 
@@ -34,7 +34,7 @@ A guess first: slower than a snail, surely. But by how much?
 
 The sum: $v = 1.0\times10^{-4} \times 0.005 / 0.30 = 1.67\times10^{-6}$ m/s. A day has 86,400 s, so it is 0.144 m in a day. In 365 days it is 53 m.
 
-*What this means:* 6 mm in an hour, half the speed of the hour hand's tip on a church clock... on a small church. You could sit beside it for an afternoon and see nothing. But it goes on day and night, and in fifty years it is 2.6 km. Between our yard and the well of the next village there may be less.
+*What this means:* 6 mm in an hour. The tip of the hour hand on a wristwatch goes about as fast. You could sit beside it for an afternoon and see nothing. But it goes on day and night, and in fifty years it is 2.6 km. Between our yard and the well of the next village there may be less.
 :::
 
 ::: figure fig:wst-plume-years {fig=e2-12-plume-in-years width=1 interactive=walk-the-plume}
