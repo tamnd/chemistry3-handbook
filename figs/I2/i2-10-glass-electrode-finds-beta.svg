@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-glass-electrode-finds-beta from figs/I2/i2-10-glass-electrode-finds-beta.py, function electrode; fig:stb-glass-electrode -->
-<metadata id="m3-figure">{"name": "i2-10-glass-electrode-finds-beta", "source": "figs/I2/i2-10-glass-electrode-finds-beta.py", "function": "electrode", "labels": ["fig:stb-glass-electrode"], "sha256": "72ed00686c64df692e7fa06ed30476769657db86ae8a996dcfdeefbdb6eceba9", "kind": "graph", "alt": "Fifteen points and a curve for the mean number of en on zinc. The curve climbs from 0 to 2 between 10 to the power of minus 7 and minus 4, stays near 2 as far as minus 3, and climbs towards 3 at minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-glass-electrode-finds-beta", "source": "figs/I2/i2-10-glass-electrode-finds-beta.py", "function": "electrode", "labels": ["fig:stb-glass-electrode"], "sha256": "0bd98f9803b7d3817e5cc898f5790f2ffe9d239fb9fea5b6175cee5088b41ff6", "kind": "graph", "alt": "Fifteen points and a curve for the mean number of en on zinc. The curve climbs from 0 to 2 between 10 to the power of minus 7 and minus 4, stays near 2 as far as minus 3, and climbs towards 3 at minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

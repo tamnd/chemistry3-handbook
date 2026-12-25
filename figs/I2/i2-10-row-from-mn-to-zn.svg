@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-row-from-mn-to-zn from figs/I2/i2-10-row-from-mn-to-zn.py, function row; fig:stb-row -->
-<metadata id="m3-figure">{"name": "i2-10-row-from-mn-to-zn", "source": "figs/I2/i2-10-row-from-mn-to-zn.py", "function": "row", "labels": ["fig:stb-row"], "sha256": "7d8c39a84d82669314688bf9f7e86b1771c2b5ad1289ed7e045e0afd530fd52d", "kind": "graph", "alt": "Two curves over manganese, iron, cobalt, nickel, copper and zinc. The one for en climbs from 2.74 to 10.5 at copper and falls to 5.66 at zinc. The one for EDTA lies about 10 to 13 higher, climbs from 15.6 to 20.5 and falls to 18.0."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-row-from-mn-to-zn", "source": "figs/I2/i2-10-row-from-mn-to-zn.py", "function": "row", "labels": ["fig:stb-row"], "sha256": "9c521bedd2fca5dc42f5d191feae94d8c40857d71e8557d588726837c0bd3bba", "kind": "graph", "alt": "Two curves over manganese, iron, cobalt, nickel, copper and zinc. The one for en climbs from 2.74 to 10.5 at copper and falls to 5.66 at zinc. The one for EDTA lies about 10 to 13 higher, climbs from 15.6 to 20.5 and falls to 18.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

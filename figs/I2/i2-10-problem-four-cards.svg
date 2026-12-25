@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i2-10-problem-four-cards from figs/I2/i2-10-problem-four-cards.py, function cards; fig:stb-four-cards -->
-<metadata id="m3-figure">{"name": "i2-10-problem-four-cards", "source": "figs/I2/i2-10-problem-four-cards.py", "function": "cards", "labels": ["fig:stb-four-cards"], "sha256": "26c3a4a8880f830fc6d4bef9ff5fdc27b7dada81740dbf39bf2b8c374a7149a6", "kind": "drawing", "alt": "Four cards. A: one ammonia, log K 2.795, 2 mol/L of an ammonium salt, 30 degrees, 1945. B: one en, 7.66, 1 mol/L of a potassium salt, 30 degrees, 1945. C: one ammonia, 2.73, ionic strength 0, 25 degrees. D: one en, 7.32, ionic strength 0, 25 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-problem-four-cards", "source": "figs/I2/i2-10-problem-four-cards.py", "function": "cards", "labels": ["fig:stb-four-cards"], "sha256": "411dff7cbaf620ae90d483442a292cbafe95eacad80109575993530520a33ddb", "kind": "drawing", "alt": "Four cards. A: one ammonia, log K 2.795, 2 mol/L of an ammonium salt, 30 degrees, 1945. B: one en, 7.66, 1 mol/L of a potassium salt, 30 degrees, 1945. C: one ammonia, 2.73, ionic strength 0, 25 degrees. D: one en, 7.32, ionic strength 0, 25 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

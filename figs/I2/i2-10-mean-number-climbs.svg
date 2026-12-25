@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure i2-10-mean-number-climbs from figs/I2/i2-10-mean-number-climbs.py, function climb; fig:stb-mean-climbs -->
-<metadata id="m3-figure">{"name": "i2-10-mean-number-climbs", "source": "figs/I2/i2-10-mean-number-climbs.py", "function": "climb", "labels": ["fig:stb-mean-climbs"], "sha256": "d0b463a46990260585b324c2715719ba0f721bd8d3369979f8498493f69a3c38", "kind": "graph", "alt": "Four curves that climb from left to right without steps. Copper climbs first and stays at four for a while. Nickel, cobalt and zinc follow a hundredfold later. Nickel comes near six, zinc stops at four."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-mean-number-climbs", "source": "figs/I2/i2-10-mean-number-climbs.py", "function": "climb", "labels": ["fig:stb-mean-climbs"], "sha256": "a1565b16731cf05222c32da92b56a7f9785012b612efa57747cf6460235d8a2e", "kind": "graph", "alt": "Four curves that climb from left to right without steps. Copper climbs first and stays at four for a while. Nickel, cobalt and zinc follow a hundredfold later. Nickel comes near six, zinc stops at four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -314,29 +314,29 @@
 <use xlink:href="#glyph-2-17" x="308.705" y="35.773"/>
 <use xlink:href="#glyph-2-18" x="311.355" y="35.773"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 342.75 63.04 L 309.16 63.04 C 308.61 63.04 308.17 63.48 308.17 64.03 L 308.17 73.16 C 308.17 73.71 308.61 74.15 309.16 74.15 L 342.75 74.15 C 343.29 74.15 343.73 73.71 343.73 73.16 L 343.73 64.03 C 343.73 63.48 343.29 63.04 342.75 63.04 Z M 342.75 63.04 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 309.79 107.16 L 276.21 107.16 C 275.66 107.16 275.21 107.61 275.21 108.16 L 275.21 117.29 C 275.21 117.84 275.66 118.28 276.21 118.28 L 309.79 118.28 C 310.34 118.28 310.78 117.84 310.78 117.29 L 310.78 108.16 C 310.78 107.61 310.34 107.16 309.79 107.16 Z M 309.79 107.16 "/>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-14" x="309.656" y="70.843"/>
-<use xlink:href="#glyph-2-5" x="313.476" y="70.843"/>
-<use xlink:href="#glyph-2-19" x="317.974" y="70.843"/>
-<use xlink:href="#glyph-2-3" x="322.374" y="70.843"/>
-<use xlink:href="#glyph-2-8" x="326.452" y="70.843"/>
-<use xlink:href="#glyph-2-12" x="328.808" y="70.843"/>
-<use xlink:href="#glyph-2-16" x="331.628" y="70.843"/>
-<use xlink:href="#glyph-2-17" x="334.288" y="70.843"/>
-<use xlink:href="#glyph-2-17" x="336.938" y="70.843"/>
-<use xlink:href="#glyph-2-18" x="339.589" y="70.843"/>
+<use xlink:href="#glyph-2-14" x="276.702" y="114.97"/>
+<use xlink:href="#glyph-2-5" x="280.522" y="114.97"/>
+<use xlink:href="#glyph-2-19" x="285.019" y="114.97"/>
+<use xlink:href="#glyph-2-3" x="289.419" y="114.97"/>
+<use xlink:href="#glyph-2-8" x="293.498" y="114.97"/>
+<use xlink:href="#glyph-2-12" x="295.854" y="114.97"/>
+<use xlink:href="#glyph-2-16" x="298.674" y="114.97"/>
+<use xlink:href="#glyph-2-17" x="301.333" y="114.97"/>
+<use xlink:href="#glyph-2-17" x="303.984" y="114.97"/>
+<use xlink:href="#glyph-2-18" x="306.635" y="114.97"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 169.68 157.75 L 143.21 157.75 C 142.66 157.75 142.21 158.2 142.21 158.75 L 142.21 167.88 C 142.21 168.42 142.66 168.87 143.21 168.87 L 169.68 168.87 C 170.22 168.87 170.67 168.42 170.67 167.88 L 170.67 158.75 C 170.67 158.2 170.22 157.75 169.68 157.75 Z M 169.68 157.75 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 201.22 120.29 L 174.75 120.29 C 174.2 120.29 173.76 120.73 173.76 121.28 L 173.76 130.41 C 173.76 130.95 174.2 131.4 174.75 131.4 L 201.22 131.4 C 201.77 131.4 202.21 130.95 202.21 130.41 L 202.21 121.28 C 202.21 120.73 201.77 120.29 201.22 120.29 Z M 201.22 120.29 "/>
 <g fill="#92400e">
-<use xlink:href="#glyph-2-20" x="143.701" y="165.559"/>
-<use xlink:href="#glyph-2-7" x="147.485" y="165.559"/>
-<use xlink:href="#glyph-2-6" x="149.904" y="165.559"/>
-<use xlink:href="#glyph-2-14" x="154.741" y="165.559"/>
-<use xlink:href="#glyph-2-16" x="158.56" y="165.559"/>
-<use xlink:href="#glyph-2-17" x="161.22" y="165.559"/>
-<use xlink:href="#glyph-2-17" x="163.87" y="165.559"/>
-<use xlink:href="#glyph-2-18" x="166.521" y="165.559"/>
+<use xlink:href="#glyph-2-20" x="175.245" y="128.09"/>
+<use xlink:href="#glyph-2-7" x="179.029" y="128.09"/>
+<use xlink:href="#glyph-2-6" x="181.447" y="128.09"/>
+<use xlink:href="#glyph-2-14" x="186.284" y="128.09"/>
+<use xlink:href="#glyph-2-16" x="190.104" y="128.09"/>
+<use xlink:href="#glyph-2-17" x="192.763" y="128.09"/>
+<use xlink:href="#glyph-2-17" x="195.414" y="128.09"/>
+<use xlink:href="#glyph-2-18" x="198.064" y="128.09"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 121.51 120.15 L 84.95 120.15 C 84.4 120.15 83.95 120.59 83.95 121.14 L 83.95 130.54 C 83.95 131.09 84.4 131.53 84.95 131.53 L 121.51 131.53 C 122.06 131.53 122.5 131.09 122.5 130.54 L 122.5 121.14 C 122.5 120.59 122.06 120.15 121.51 120.15 Z M 121.51 120.15 "/>
 <g fill="#0f6868">

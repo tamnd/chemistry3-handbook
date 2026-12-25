@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.87pt" height="226.87pt" viewBox="0 0 370.87 226.87">
 <!-- figure i2-10-halve-the-gap from figs/I2/i2-10-halve-the-gap.py, function halve; fig:stb-halve -->
-<metadata id="m3-figure">{"name": "i2-10-halve-the-gap", "source": "figs/I2/i2-10-halve-the-gap.py", "function": "halve", "labels": ["fig:stb-halve"], "sha256": "484d5c8f56fab57a0405f7c904cdcc5b7204001d1ec56ea3cbe0f05c372fd15b", "kind": "graph", "alt": "Eight rows. In each a bar shows where the answer can lie, and a mark in its middle is the try. The bars become half as long each time and close in on 0.0646. On the right stands if the try was too small or too large."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-halve-the-gap", "source": "figs/I2/i2-10-halve-the-gap.py", "function": "halve", "labels": ["fig:stb-halve"], "sha256": "3fe514f84f1f3381e3c7c7099b38b427aebb0fd61902e8a95c49ee7d243b7dae", "kind": "graph", "alt": "Eight rows. In each a bar shows where the answer can lie, and a mark in its middle is the try. The bars become half as long each time and close in on 0.0646. On the right stands if the try was too small or too large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

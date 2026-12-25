@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.79pt" viewBox="0 0 378.1 146.79">
 <!-- figure i2-10-check-order-the-metals from figs/I2/i2-10-check-order-the-metals.py, function order; fig:stb-check-order -->
-<metadata id="m3-figure">{"name": "i2-10-check-order-the-metals", "source": "figs/I2/i2-10-check-order-the-metals.py", "function": "order", "labels": ["fig:stb-check-order"], "sha256": "a05f8349c5928494c1b7e292c9fffa198afbb3b56b4ba627d6b018a0d4e205db", "kind": "graph", "alt": "Four bars. A is 11.95 long, B 8.57, C 14.4 and D 12.79."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-check-order-the-metals", "source": "figs/I2/i2-10-check-order-the-metals.py", "function": "order", "labels": ["fig:stb-check-order"], "sha256": "ee4290973dcd53e421588ab9cdce73bc372fa4f4159df7dcd78f45c2868d0072", "kind": "graph", "alt": "Four bars. A is 11.95 long, B 8.57, C 14.4 and D 12.79."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

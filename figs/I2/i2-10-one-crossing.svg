@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-10-one-crossing from figs/I2/i2-10-one-crossing.py, function crossing; fig:stb-one-crossing -->
-<metadata id="m3-figure">{"name": "i2-10-one-crossing", "source": "figs/I2/i2-10-one-crossing.py", "function": "crossing", "labels": ["fig:stb-one-crossing"], "sha256": "9e7ff2ad15b6f98de968388f4533ea66f44d737267fb1a3ec612f88ccab2a119", "kind": "graph", "alt": "Two layers over the free ammonia from 0 to 0.10 mol/L. The lower one, free, climbs as a straight line. The upper one, held, lies on it. The upper edge crosses the level line of 0.10 once, at 0.0646."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-one-crossing", "source": "figs/I2/i2-10-one-crossing.py", "function": "crossing", "labels": ["fig:stb-one-crossing"], "sha256": "0beb66a3602037cecb91dc8f6b35a794ad55a40edc0169a7e0d23bb458d162bb", "kind": "graph", "alt": "Two layers over the free ammonia from 0 to 0.10 mol/L. The lower one, free, climbs as a straight line. The upper one, held, lies on it. The upper edge crosses the level line of 0.10 once, at 0.0646."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

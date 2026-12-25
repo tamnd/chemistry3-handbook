@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-10-summary-stability from figs/I2/i2-10-summary-stability.py, function summary; fig:stb-summary -->
-<metadata id="m3-figure">{"name": "i2-10-summary-stability", "source": "figs/I2/i2-10-summary-stability.py", "function": "summary", "labels": ["fig:stb-summary"], "sha256": "54101f47ce0c820872c49746fbb8b858d4d8e95f3e7af3b728a48fd1c4550761", "kind": "drawing", "alt": "Four boxes with arrows between them. The steps give the sums, the sums and the free ligand give the shares, the shares give the mean number, and the mean number together with the amounts gives the free ligand back."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-summary-stability", "source": "figs/I2/i2-10-summary-stability.py", "function": "summary", "labels": ["fig:stb-summary"], "sha256": "9d47530933b151dc6d57744e8ec4b8b261e6e1218428f5253e88964ec4102301", "kind": "drawing", "alt": "Four boxes with arrows between them. The steps give the sums, the sums and the free ligand give the shares, the shares give the mean number, and the mean number together with the amounts gives the free ligand back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,9 +146,6 @@
 <clipPath id="clip-3">
 <path clip-rule="nonzero" d="M 1.99 86 L 179 86 L 179 184 L 1.99 184 Z M 1.99 86 "/>
 </clipPath>
-<clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 62 146 L 311 146 L 311 217.26 L 62 217.26 Z M 62 146 "/>
-</clipPath>
 </defs>
 <path fill="#eff3fc" d="M 156.25 71.25 L 157.24 71.14 L 158.18 70.74 L 158.97 70.15 L 159.59 69.36 L 159.98 68.43 L 160.1 67.46 L 160.1 15.26 L 159.98 14.27 L 159.59 13.36 L 158.97 12.57 L 158.18 11.95 L 157.24 11.58 L 156.25 11.44 L 11.97 11.44 L 10.95 11.58 L 10.02 11.95 L 9.23 12.57 L 8.61 13.36 L 8.24 14.27 L 8.1 15.26 L 8.1 67.46 L 8.24 68.43 L 8.61 69.36 L 9.23 70.15 L 10.02 70.74 L 10.95 71.14 L 11.97 71.25 Z M 156.25 71.25 "/>
 <g clip-path="url(#clip-0)">
@@ -172,10 +169,8 @@
 <path fill="#1f2328" stroke-width="1.017" stroke="#1f2328" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0, 0.998, 0.998, 0, 292.786, 97.054)"/>
 <path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 216.26 -132.81 L 168.65 -132.81 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="#1f2328" stroke-width="1.017" stroke="#1f2328" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(-0.998, 0, 0, 0.998, 168.883, 135.136)"/>
-<g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 86.06 -164.95 L 95.75 -181.84 L 120.67 -191.4 L 189.95 -194.12 L 259.2 -191.4 L 284.15 -181.84 L 291.99 -168.64 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
-</g>
-<path fill="#1f2328" stroke-width="1.017" stroke="#1f2328" stroke-miterlimit="10" d="M 4.53 0 L 1.69 1.04 L 2.64 0 L 1.69 -1.04 Z M 4.53 0 " transform="matrix(0.509, -0.858, -0.858, -0.509, 288.33, 172.941)"/>
+<path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 86.06 -164.95 L 86.37 -167.22 L 87.34 -169.43 L 88.95 -171.64 L 91.16 -173.79 L 94 -175.92 L 97.46 -177.96 L 101.45 -179.92 L 106.02 -181.79 L 111.12 -183.55 L 116.67 -185.19 L 122.71 -186.72 L 129.15 -188.11 L 135.98 -189.36 L 143.15 -190.46 L 150.61 -191.4 L 158.32 -192.16 L 166.23 -192.79 L 174.28 -193.21 L 182.44 -193.5 L 190.63 -193.58 L 198.85 -193.5 L 206.99 -193.21 L 215.04 -192.79 L 222.95 -192.16 L 230.66 -191.4 L 238.11 -190.46 L 245.28 -189.36 L 252.12 -188.11 L 258.55 -186.72 L 264.59 -185.19 L 270.17 -183.55 L 275.25 -181.79 L 279.81 -179.92 L 283.84 -177.96 L 287.27 -175.92 L 290.1 -173.79 L 292.34 -171.64 L 293.93 -169.43 L 294.89 -167.22 L 294.69 -168.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
+<path fill="#1f2328" stroke-width="1.017" stroke="#1f2328" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0.148, -0.987, -0.987, -0.148, 291.894, 173.151)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="68.837" y="23.978"/>
 <use xlink:href="#glyph-0-1" x="73.346" y="23.978"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-size-line-and-humps from figs/I2/i2-10-size-line-and-humps.py, function humps; fig:stb-humps -->
-<metadata id="m3-figure">{"name": "i2-10-size-line-and-humps", "source": "figs/I2/i2-10-size-line-and-humps.py", "function": "humps", "labels": ["fig:stb-humps"], "sha256": "9bb48169d7d5d8a56fe1b0ca2e521ab719db7be5ea9955dd405a9846ddba555c", "kind": "graph", "alt": "Points for manganese 5.67, iron 9.52, cobalt 13.82, nickel 18.61 and zinc 12.93. A straight line joins manganese and zinc. Upright bars show that iron lies 2.4 above it, cobalt 5.2 and nickel 8.6. Copper has no point."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-size-line-and-humps", "source": "figs/I2/i2-10-size-line-and-humps.py", "function": "humps", "labels": ["fig:stb-humps"], "sha256": "b237137ba98f55ebf6bda93c5b5faa5800e4020f256c1f4df418b3285dcd1d0e", "kind": "graph", "alt": "Points for manganese 5.67, iron 9.52, cobalt 13.82, nickel 18.61 and zinc 12.93. A straight line joins manganese and zinc. Upright bars show that iron lies 2.4 above it, cobalt 5.2 and nickel 8.6. Copper has no point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,27 +257,27 @@
 <use xlink:href="#glyph-5-7" x="247.961" y="72.879"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-4-3" x="246.68" y="105.881"/>
-<use xlink:href="#glyph-4-4" x="250.164" y="105.881"/>
-<use xlink:href="#glyph-4-5" x="257.223" y="105.881"/>
-<use xlink:href="#glyph-4-0" x="261.306" y="105.881"/>
-<use xlink:href="#glyph-4-0" x="263.664" y="105.881"/>
-<use xlink:href="#glyph-4-6" x="266.023" y="105.881"/>
-<use xlink:href="#glyph-4-7" x="270.017" y="105.881"/>
+<use xlink:href="#glyph-4-3" x="246.68" y="120.23"/>
+<use xlink:href="#glyph-4-4" x="250.164" y="120.23"/>
+<use xlink:href="#glyph-4-5" x="257.223" y="120.23"/>
+<use xlink:href="#glyph-4-0" x="261.306" y="120.23"/>
+<use xlink:href="#glyph-4-0" x="263.664" y="120.23"/>
+<use xlink:href="#glyph-4-6" x="266.023" y="120.23"/>
+<use xlink:href="#glyph-4-7" x="270.017" y="120.23"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-4-5" x="275.574" y="105.881"/>
-<use xlink:href="#glyph-4-8" x="279.657" y="105.881"/>
-<use xlink:href="#glyph-4-9" x="284.5" y="105.881"/>
+<use xlink:href="#glyph-4-5" x="275.574" y="120.23"/>
+<use xlink:href="#glyph-4-8" x="279.657" y="120.23"/>
+<use xlink:href="#glyph-4-9" x="284.5" y="120.23"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-4-3" x="291.254" y="105.881"/>
-<use xlink:href="#glyph-4-4" x="294.739" y="105.881"/>
-<use xlink:href="#glyph-4-5" x="301.797" y="105.881"/>
-<use xlink:href="#glyph-4-0" x="305.88" y="105.881"/>
-<use xlink:href="#glyph-4-0" x="308.239" y="105.881"/>
-<use xlink:href="#glyph-4-6" x="310.598" y="105.881"/>
-<use xlink:href="#glyph-4-7" x="314.592" y="105.881"/>
+<use xlink:href="#glyph-4-3" x="291.254" y="120.23"/>
+<use xlink:href="#glyph-4-4" x="294.739" y="120.23"/>
+<use xlink:href="#glyph-4-5" x="301.797" y="120.23"/>
+<use xlink:href="#glyph-4-0" x="305.88" y="120.23"/>
+<use xlink:href="#glyph-4-0" x="308.239" y="120.23"/>
+<use xlink:href="#glyph-4-6" x="310.598" y="120.23"/>
+<use xlink:href="#glyph-4-7" x="314.592" y="120.23"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-4-8" x="262.061" y="174.407"/>

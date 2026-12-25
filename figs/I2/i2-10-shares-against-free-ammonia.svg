@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-10-shares-against-free-ammonia from figs/I2/i2-10-shares-against-free-ammonia.py, function curves; fig:stb-shares -->
-<metadata id="m3-figure">{"name": "i2-10-shares-against-free-ammonia", "source": "figs/I2/i2-10-shares-against-free-ammonia.py", "function": "curves", "labels": ["fig:stb-shares"], "sha256": "45ccd5dab4ceb169d7f39e62d8ba78771bf7e1ef3959255eafeaf44782e79429", "kind": "graph", "alt": "Seven curves over a lower axis from 10 to the power of minus 5 to 10. The curve for no ammonia falls from 100 percent on the left. Then come five overlapping hills for one to five ammonia, each about 45 to 52 percent high. The curve for six climbs on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-shares-against-free-ammonia", "source": "figs/I2/i2-10-shares-against-free-ammonia.py", "function": "curves", "labels": ["fig:stb-shares"], "sha256": "565b6a378c4aef71763b571272313c04c9725259c53a3d98ef7294befb7a0047", "kind": "graph", "alt": "Seven curves over a lower axis from 10 to the power of minus 5 to 10. The curve for no ammonia falls from 100 percent on the left. Then come five overlapping hills for one to five ammonia, each about 45 to 52 percent high. The curve for six climbs on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,25 +296,25 @@
 <use xlink:href="#glyph-2-15" x="101.743" y="21.449"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-3-0" x="63.106" y="30.201"/>
+<use xlink:href="#glyph-3-0" x="63.106" y="44.113"/>
 </g>
 <g fill="#0e7490">
-<use xlink:href="#glyph-3-1" x="134.164" y="96.771"/>
+<use xlink:href="#glyph-3-1" x="171.319" y="104.519"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-3-2" x="168.916" y="104.528"/>
+<use xlink:href="#glyph-3-2" x="202.564" y="109.165"/>
 </g>
 <g fill="#a16207">
-<use xlink:href="#glyph-3-3" x="202.027" y="104.483"/>
+<use xlink:href="#glyph-3-3" x="230.502" y="109.12"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-3-4" x="239.437" y="104.519"/>
+<use xlink:href="#glyph-3-4" x="258.127" y="112.238"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-5" x="291.267" y="96.749"/>
+<use xlink:href="#glyph-3-5" x="291.041" y="96.749"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 354.04 37.17 L 348.45 37.17 C 347.91 37.17 347.46 37.61 347.46 38.16 L 347.46 44.7 C 347.46 45.25 347.91 45.69 348.45 45.69 L 354.04 45.69 C 354.59 45.69 355.04 45.25 355.04 44.7 L 355.04 38.16 C 355.04 37.61 354.59 37.17 354.04 37.17 Z M 354.04 37.17 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 347.12 37.17 L 341.53 37.17 C 340.98 37.17 340.53 37.61 340.53 38.16 L 340.53 44.7 C 340.53 45.25 340.98 45.69 341.53 45.69 L 347.12 45.69 C 347.67 45.69 348.11 45.25 348.11 44.7 L 348.11 38.16 C 348.11 37.61 347.67 37.17 347.12 37.17 Z M 347.12 37.17 "/>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-3-6" x="348.951" y="44.113"/>
+<use xlink:href="#glyph-3-6" x="342.023" y="44.113"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-10-problem-zinc-climbs from figs/I2/i2-10-problem-zinc-climbs.py, function zinc; fig:stb-zinc-climbs -->
-<metadata id="m3-figure">{"name": "i2-10-problem-zinc-climbs", "source": "figs/I2/i2-10-problem-zinc-climbs.py", "function": "zinc", "labels": ["fig:stb-zinc-climbs"], "sha256": "199006ba2677ee3e3a7cad84c790234cfe76776cacb5234797dc2246817e1b67", "kind": "graph", "alt": "Two rows of four points. Zinc: 2.37, 2.44, 2.50 and 2.15, nearly level and with its top at the third. Counting: 2.97, 2.54, 2.19 and 1.76, a steady fall."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-problem-zinc-climbs", "source": "figs/I2/i2-10-problem-zinc-climbs.py", "function": "zinc", "labels": ["fig:stb-zinc-climbs"], "sha256": "8ea07c0cb1253f530b0c94b9f736f8a5d8a780e32a12f001cec91a0c83826766", "kind": "graph", "alt": "Two rows of four points. Zinc: 2.37, 2.44, 2.50 and 2.15, nearly level and with its top at the third. Counting: 2.97, 2.54, 2.19 and 1.76, a steady fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i2-10-ten-nickel-in-a-box from figs/I2/i2-10-ten-nickel-in-a-box.py, function box; fig:stb-ten-nickel -->
-<metadata id="m3-figure">{"name": "i2-10-ten-nickel-in-a-box", "source": "figs/I2/i2-10-ten-nickel-in-a-box.py", "function": "box", "labels": ["fig:stb-ten-nickel"], "sha256": "a59ef1d39b8baad3f9aa5db55020fc54bedb933718fb1f303d9c3c0a53580d16", "kind": "particles", "alt": "Ten nickel ions in two rows, each with six places round it. One ion has one ammonia, two have two, four have three, two have four and one has five. A line of numbers below says this again."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-ten-nickel-in-a-box", "source": "figs/I2/i2-10-ten-nickel-in-a-box.py", "function": "box", "labels": ["fig:stb-ten-nickel"], "sha256": "3a75b6f274d8659b742e0d1b2cb3a533ea8087507a5a6bbc1a0a4cf127a267d8", "kind": "particles", "alt": "Ten nickel ions in two rows, each with six places round it. One ion has one ammonia, two have two, four have three, two have four and one has five. A line of numbers below says this again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
