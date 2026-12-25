@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.9pt" height="140.47pt" viewBox="0 0 345.9 140.47">
 <!-- figure m1-13-check-foretell from figs/M1/m1-13-check-foretell.py, function foretell; fig:hrd-check-foretell -->
-<metadata id="m3-figure">{"name": "m1-13-check-foretell", "source": "figs/M1/m1-13-check-foretell.py", "function": "foretell", "labels": ["fig:hrd-check-foretell"], "sha256": "e7a420a3dff648901672114f8b746ea405a6a1728d17beaad3db4e58b2b610fc", "kind": "phase-map", "alt": "Four rows on a scale from minus 100 to 250 degrees Celsius. E has only a glass transition at 110. F has its marks at minus 60 and 150. G has 60 and 220. H has minus 70 and 12. A dashed line stands at 20 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-check-foretell", "source": "figs/M1/m1-13-check-foretell.py", "function": "foretell", "labels": ["fig:hrd-check-foretell"], "sha256": "6dd2ce7fd7e3eb4b814b93ee56a8d0ddf173e211b7b09035873d3f7d6ff14f08", "kind": "phase-map", "alt": "Four rows on a scale from minus 100 to 250 degrees Celsius. E has only a glass transition at 110. F has its marks at minus 60 and 150. G has 60 and 220. H has minus 70 and 12. A dashed line stands at 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

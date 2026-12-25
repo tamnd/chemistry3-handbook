@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m1-13-share-from-density from figs/M1/m1-13-share-from-density.py, function density; fig:hrd-share-from-density -->
-<metadata id="m3-figure">{"name": "m1-13-share-from-density", "source": "figs/M1/m1-13-share-from-density.py", "function": "density", "labels": ["fig:hrd-share-from-density"], "sha256": "a9054b21b04bcb339bf2685e04930717b7d244f1bec9f9d8082cb56df544d879", "kind": "graph", "alt": "The share of crystals from 0 to 100 percent against the density from 0.855 to 1.000 grams per cubic centimetre. The line rises and is nearly straight. Circles at 0.954 with 72 percent and at 0.978 with 87 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-share-from-density", "source": "figs/M1/m1-13-share-from-density.py", "function": "density", "labels": ["fig:hrd-share-from-density"], "sha256": "ec8527b73dbd88e826a952071d26d4fa42f141ea3a3a493d3d9e662dfc294a39", "kind": "graph", "alt": "The share of crystals from 0 to 100 percent against the density from 0.855 to 1.000 grams per cubic centimetre. The line rises and is nearly straight. Circles at 0.954 with 72 percent and at 0.978 with 87 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-13-strength-with-length from figs/M1/m1-13-strength-with-length.py, function strength; fig:hrd-strength-with-length -->
-<metadata id="m3-figure">{"name": "m1-13-strength-with-length", "source": "figs/M1/m1-13-strength-with-length.py", "function": "strength", "labels": ["fig:hrd-strength-with-length"], "sha256": "72cdbf8fef83d8ca860388f093bbff13989b99a7ef204e6c0119d7f8d901cdd6", "kind": "graph", "alt": "Work to break in megajoules per cubic metre against the share of short chains. Measured: 3.7 at 0 percent, 2.0 at 10, 2.2 at 30, and 1.1 at 50. Each point has a bar for its scatter, 0.1 to 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-strength-with-length", "source": "figs/M1/m1-13-strength-with-length.py", "function": "strength", "labels": ["fig:hrd-strength-with-length"], "sha256": "3a49775b894932034474519fd748a2195b983b7f935e9f8e219343cfb3fe79b2", "kind": "graph", "alt": "Work to break in megajoules per cubic metre against the share of short chains. Measured: 3.7 at 0 percent, 2.0 at 10, 2.2 at 30, and 1.1 at 50. Each point has a bar for its scatter, 0.1 to 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

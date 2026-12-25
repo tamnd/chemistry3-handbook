@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure m1-13-map-of-two-temperatures from figs/M1/m1-13-map-of-two-temperatures.py, function ten; fig:hrd-map-of-two-temperatures -->
-<metadata id="m3-figure">{"name": "m1-13-map-of-two-temperatures", "source": "figs/M1/m1-13-map-of-two-temperatures.py", "function": "ten", "labels": ["fig:hrd-map-of-two-temperatures"], "sha256": "2d58b160fb7dcc575463aa598611153cdec95812cd4df232d73f631bb5bcd8f3", "kind": "phase-map", "alt": "Ten rows on a scale from minus 120 to 260 degrees Celsius. Polyethylene minus 100 and 132, natural rubber minus 72 and 6 to 16, polypropylene 0 and 160 to 166, nylon 6 47 and 215 to 218, PLA 60 to 65 and 150 to 160, PET 70 and 248 to 250, PVC 80, polystyrene 95, acrylic glass 105, polycarbonate 145. The last four have no melting mark. A dashed line stands at 20 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-map-of-two-temperatures", "source": "figs/M1/m1-13-map-of-two-temperatures.py", "function": "ten", "labels": ["fig:hrd-map-of-two-temperatures"], "sha256": "2e8c2773686a501415bd11620011a8d67000f1e728d94a263e47925ef1711742", "kind": "phase-map", "alt": "Ten rows on a scale from minus 120 to 260 degrees Celsius. Polyethylene minus 100 and 132, natural rubber minus 72 and 6 to 16, polypropylene 0 and 160 to 166, nylon 6 47 and 215 to 218, PLA 60 to 65 and 150 to 160, PET 70 and 248 to 250, PVC 80, polystyrene 95, acrylic glass 105, polycarbonate 145. The last four have no melting mark. A dashed line stands at 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

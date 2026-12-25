@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-13-chains-in-the-crystal from figs/M1/m1-13-chains-in-the-crystal.py, function crystal; fig:hrd-chains-in-the-crystal -->
-<metadata id="m3-figure">{"name": "m1-13-chains-in-the-crystal", "source": "figs/M1/m1-13-chains-in-the-crystal.py", "function": "crystal", "labels": ["fig:hrd-chains-in-the-crystal"], "sha256": "84510a04ffb7d1148f5e42da6fd793046e60233e7c06188672c3d97070b1dabf", "kind": "crystal", "alt": "Left: four zigzag chains of carbon atoms side by side, with 0.25 nanometres marked from one carbon atom to the next but one. Right: the same chains seen from their ends as short strokes in a regular pattern, with one place of 0.185 square nanometres shaded."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-chains-in-the-crystal", "source": "figs/M1/m1-13-chains-in-the-crystal.py", "function": "crystal", "labels": ["fig:hrd-chains-in-the-crystal"], "sha256": "7d0ebdc3ff7adc04638c98323eaad5835859dca3835b026cf189430d366c42d7", "kind": "crystal", "alt": "Left: four zigzag chains of carbon atoms side by side, with 0.25 nanometres marked from one carbon atom to the next but one. Right: the same chains seen from their ends as short strokes in a regular pattern, with one place of 0.185 square nanometres shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

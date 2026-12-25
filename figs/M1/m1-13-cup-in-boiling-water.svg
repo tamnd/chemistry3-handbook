@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure m1-13-cup-in-boiling-water from figs/M1/m1-13-cup-in-boiling-water.py, function hot; fig:hrd-cup-in-boiling-water -->
-<metadata id="m3-figure">{"name": "m1-13-cup-in-boiling-water", "source": "figs/M1/m1-13-cup-in-boiling-water.py", "function": "hot", "labels": ["fig:hrd-cup-in-boiling-water"], "sha256": "e7a60bea7308d4acf67645ca55ef219efaeea8b5fbc1f3eb59ce3f69f02561db", "kind": "drawing", "alt": "Five columns. Polypropylene, nylon 6 and PET with many crystals pass their glass transition, but their crystals last, and the cup keeps its shape. Polystyrene and PET with few crystals pass their transition and have no crystals that hold them, and the cup has sunk together."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-cup-in-boiling-water", "source": "figs/M1/m1-13-cup-in-boiling-water.py", "function": "hot", "labels": ["fig:hrd-cup-in-boiling-water"], "sha256": "615f22d763172c938cd95b6bcee02915e5e138aeaad46ca93e9ae4065bef6cd0", "kind": "drawing", "alt": "Five columns. Polypropylene, nylon 6 and PET with many crystals pass their glass transition, but their crystals last, and the cup keeps its shape. Polystyrene and PET with few crystals pass their transition and have no crystals that hold them, and the cup has sunk together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

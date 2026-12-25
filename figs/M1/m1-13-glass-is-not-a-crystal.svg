@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-13-glass-is-not-a-crystal from figs/M1/m1-13-glass-is-not-a-crystal.py, function glass; fig:hrd-glass-is-not-a-crystal -->
-<metadata id="m3-figure">{"name": "m1-13-glass-is-not-a-crystal", "source": "figs/M1/m1-13-glass-is-not-a-crystal.py", "function": "glass", "labels": ["fig:hrd-glass-is-not-a-crystal"], "sha256": "bc1592b2e3c004ca919be7ee1386a7853aac67f10962a1bd7ea012ca76c5fd20", "kind": "particles", "alt": "Three panels. Left: a melt, bent chains in disorder with long arrows at some places. Middle: a glass, the same bent chains at the same places with tiny double arrows. Right: a crystal, straight chains side by side."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-glass-is-not-a-crystal", "source": "figs/M1/m1-13-glass-is-not-a-crystal.py", "function": "glass", "labels": ["fig:hrd-glass-is-not-a-crystal"], "sha256": "bc1b65afb8ebca69656ddea0eeec89782134c7c80eb42609380a8359912163c7", "kind": "particles", "alt": "Three panels. Left: a melt, bent chains in disorder with long arrows at some places. Middle: a glass, the same bent chains at the same places with tiny double arrows. Right: a crystal, straight chains side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

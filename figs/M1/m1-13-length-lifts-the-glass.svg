@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-13-length-lifts-the-glass from figs/M1/m1-13-length-lifts-the-glass.py, function lifts; fig:hrd-length-lifts-the-glass -->
-<metadata id="m3-figure">{"name": "m1-13-length-lifts-the-glass", "source": "figs/M1/m1-13-length-lifts-the-glass.py", "function": "lifts", "labels": ["fig:hrd-length-lifts-the-glass"], "sha256": "26626cf502c432b67c1372e7c7ec85fc5d7fec2eb59ded368fabea3f5db26d7c", "kind": "graph", "alt": "Glass transition against the number average up to 85 kilograms per mole. Four measured points: 81, 82, 86 and 87 degrees Celsius at 9.3, 16, 37 and 76. A curve rises fast at first and then comes close to a dashed line at 87.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-length-lifts-the-glass", "source": "figs/M1/m1-13-length-lifts-the-glass.py", "function": "lifts", "labels": ["fig:hrd-length-lifts-the-glass"], "sha256": "ce98ce964907e1e38e9e7aff4dd5e1cf05827dd0da010f9212799db0b76ed53e", "kind": "graph", "alt": "Glass transition against the number average up to 85 kilograms per mole. Four measured points: 81, 82, 86 and 87 degrees Celsius at 9.3, 16, 37 and 76. A curve rises fast at first and then comes close to a dashed line at 87.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

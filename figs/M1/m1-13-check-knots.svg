@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="141.92pt" viewBox="0 0 367.64 141.92">
 <!-- figure m1-13-check-knots from figs/M1/m1-13-check-knots.py, function knots; fig:hrd-check-knots -->
-<metadata id="m3-figure">{"name": "m1-13-check-knots", "source": "figs/M1/m1-13-check-knots.py", "function": "knots", "labels": ["fig:hrd-check-knots"], "sha256": "24d639c2b5b7b7aeb997835aed4ada845dd234d687717f0f2555c283d659c96f", "kind": "drawing", "alt": "Four rows. P: above the glass transition, 150 units between two ties. Q: above, 2 units. R: below the glass transition, 150 units. S: above, no ties."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-check-knots", "source": "figs/M1/m1-13-check-knots.py", "function": "knots", "labels": ["fig:hrd-check-knots"], "sha256": "b6508746857cde6eb33d2c16df8c84632fb08a8774f36d49843d8739bf825744", "kind": "drawing", "alt": "Four rows. P: above the glass transition, 150 units between two ties. Q: above, 2 units. R: below the glass transition, 150 units. S: above, no ties."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

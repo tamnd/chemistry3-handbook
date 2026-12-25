@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-13-problem-three-drawings from figs/M1/m1-13-problem-three-drawings.py, function three; fig:hrd-problem-three-drawings -->
-<metadata id="m3-figure">{"name": "m1-13-problem-three-drawings", "source": "figs/M1/m1-13-problem-three-drawings.py", "function": "three", "labels": ["fig:hrd-problem-three-drawings"], "sha256": "3ea68ffbc68c4330d593936d8204dcb554280860fb2ff725977dd6c67cb5c1ef", "kind": "particles", "alt": "1: many straight lines side by side that run from one edge to the other. 2: folded plates, a tangle between them, and lines that go from one plate through the tangle to the next. 3: plates of short lines, a tangle of short lines between them, and no line that joins two plates."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-problem-three-drawings", "source": "figs/M1/m1-13-problem-three-drawings.py", "function": "three", "labels": ["fig:hrd-problem-three-drawings"], "sha256": "ef6258698bce50683b3dc8d6f53a52cd48b25b8b1fd8f039140c95466f5875a0", "kind": "particles", "alt": "1: many straight lines side by side that run from one edge to the other. 2: folded plates, a tangle between them, and lines that go from one plate through the tangle to the next. 3: plates of short lines, a tangle of short lines between them, and no line that joins two plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

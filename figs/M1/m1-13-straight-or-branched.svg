@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-13-straight-or-branched from figs/M1/m1-13-straight-or-branched.py, function sorts; fig:hrd-straight-or-branched -->
-<metadata id="m3-figure">{"name": "m1-13-straight-or-branched", "source": "figs/M1/m1-13-straight-or-branched.py", "function": "sorts", "labels": ["fig:hrd-straight-or-branched"], "sha256": "264bcd9de3fa9bd11361a2b5d6ff71c97df8798ab7b7f4cd68234ce59155b12a", "kind": "structure", "alt": "Left: a long line with many side arms, code 4, at 0.92 grams per cubic centimetre and 49 percent of crystal. Right: lines without arms side by side, code 2, from 0.93 to 0.97. Below, a scale of the density and beneath it the shares 34, 49, 62, 75 and 88 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-straight-or-branched", "source": "figs/M1/m1-13-straight-or-branched.py", "function": "sorts", "labels": ["fig:hrd-straight-or-branched"], "sha256": "77abd71d56086c8c57346aebe0d0ed2bb00e296a568d8a1dce2e5da0c8554906", "kind": "structure", "alt": "Left: a long line with many side arms, code 4, at 0.92 grams per cubic centimetre and 49 percent of crystal. Right: lines without arms side by side, code 2, from 0.93 to 0.97. Below, a scale of the density and beneath it the shares 34, 49, 62, 75 and 88 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

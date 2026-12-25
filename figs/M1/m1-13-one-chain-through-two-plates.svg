@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-13-one-chain-through-two-plates from figs/M1/m1-13-one-chain-through-two-plates.py, function one; fig:hrd-one-chain-through-two-plates -->
-<metadata id="m3-figure">{"name": "m1-13-one-chain-through-two-plates", "source": "figs/M1/m1-13-one-chain-through-two-plates.py", "function": "one", "labels": ["fig:hrd-one-chain-through-two-plates"], "sha256": "3bcea50a9054ca2463511fe8d7d8c518aae91c4ec3e47fefffbf49b0c35aa162", "kind": "particles", "alt": "Two upright plates with pale stripes. One thick chain comes from the left, goes through the first plate three times with two folds, runs through the tangle, goes through the second plate twice with one fold, and ends between the plates."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-one-chain-through-two-plates", "source": "figs/M1/m1-13-one-chain-through-two-plates.py", "function": "one", "labels": ["fig:hrd-one-chain-through-two-plates"], "sha256": "cac6498b5325b0602d77574e52a48a2da66fd513130b7dca0b9ecc7cd50d22c5", "kind": "particles", "alt": "Two upright plates with pale stripes. One thick chain comes from the left, goes through the first plate three times with two folds, runs through the tangle, goes through the second plate twice with one fold, and ends between the plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

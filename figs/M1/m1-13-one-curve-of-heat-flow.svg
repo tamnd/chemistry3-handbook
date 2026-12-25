@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-13-one-curve-of-heat-flow from figs/M1/m1-13-one-curve-of-heat-flow.py, function one; fig:hrd-one-curve-of-heat-flow -->
-<metadata id="m3-figure">{"name": "m1-13-one-curve-of-heat-flow", "source": "figs/M1/m1-13-one-curve-of-heat-flow.py", "function": "one", "labels": ["fig:hrd-one-curve-of-heat-flow"], "sha256": "74e99bb2522b630a1d1a0db917f919045e3a56b527250e2fa6e36de3591e7d2a", "kind": "graph", "alt": "Heat flow against the temperature from 40 to 280 degrees Celsius. The line is level, goes up a small step at 75, has a peak downwards at 133 with the area 27.6 joules per gram, and a peak upwards at 248 with the area 31.8 joules per gram."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-one-curve-of-heat-flow", "source": "figs/M1/m1-13-one-curve-of-heat-flow.py", "function": "one", "labels": ["fig:hrd-one-curve-of-heat-flow"], "sha256": "f11f436613bd5b24605b292c0e04d924abd05efae4a04fa1fb0ac5bfa25f42f4", "kind": "graph", "alt": "Heat flow against the temperature from 40 to 280 degrees Celsius. The line is level, goes up a small step at 75, has a peak downwards at 133 with the area 27.6 joules per gram, and a peak upwards at 248 with the area 31.8 joules per gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

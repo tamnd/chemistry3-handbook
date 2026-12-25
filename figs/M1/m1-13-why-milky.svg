@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m1-13-why-milky from figs/M1/m1-13-why-milky.py, function milky; fig:hrd-why-milky -->
-<metadata id="m3-figure">{"name": "m1-13-why-milky", "source": "figs/M1/m1-13-why-milky.py", "function": "milky", "labels": ["fig:hrd-why-milky"], "sha256": "15096dfee72bb85a946cf1370337d2bd4f8276a1ae8dcb0481ed8d01a1807b53", "kind": "particles", "alt": "Three slabs with light rays from the left. In the first one, with bent chains only, the rays go straight through. In the second one round groups with plates like spokes throw the rays to all sides. In the third one many tiny plates lie in the tangle, and the rays go straight through."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-why-milky", "source": "figs/M1/m1-13-why-milky.py", "function": "milky", "labels": ["fig:hrd-why-milky"], "sha256": "124a08656c6382f081db223d1ffdca718fe723e8c87ebede4722068d99da28de", "kind": "particles", "alt": "Three slabs with light rays from the left. In the first one, with bent chains only, the rays go straight through. In the second one round groups with plates like spokes throw the rays to all sides. In the third one many tiny plates lie in the tangle, and the rays go straight through."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
