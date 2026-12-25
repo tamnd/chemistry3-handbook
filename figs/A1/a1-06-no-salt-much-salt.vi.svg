@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-06-no-salt-much-salt from figs/A1/a1-06-no-salt-much-salt.py, function salts; fig:act-crowd -->
-<metadata id="m3-figure">{"name": "a1-06-no-salt-much-salt", "source": "figs/A1/a1-06-no-salt-much-salt.py", "function": "salts", "labels": ["fig:act-crowd"], "sha256": "31638ae657b644a69d5da415ed3a8df1c6a2fa252c4abc4f3fddd82b39957774", "kind": "particles", "sidecar": "de6c7dd197d2fbe86b82bb155f29002b51ccda4203efcd5afd12bd9c50a683b6", "alt": "Two square windows of ten nanometres with a plus ion in the middle. At 0.01 mol/L there are a few ions and a wide dashed ring at 3.0 nm, at 0.1 mol/L there are ten times more ions and a narrow ring at 0.96 nm."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-no-salt-much-salt", "source": "figs/A1/a1-06-no-salt-much-salt.py", "function": "salts", "labels": ["fig:act-crowd"], "sha256": "31638ae657b644a69d5da415ed3a8df1c6a2fa252c4abc4f3fddd82b39957774", "kind": "particles", "sidecar": "7ff4af1f396bbe6d2ab54ecaa7460dfec485344ac8dd94bbaaa895aa799e6aa7", "alt": "Two square windows of ten nanometres with a plus ion in the middle. At 0.01 mol/L there are a few ions and a wide dashed ring at 3.0 nm, at 0.1 mol/L there are ten times more ions and a narrow ring at 0.96 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

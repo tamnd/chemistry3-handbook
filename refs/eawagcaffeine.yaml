@@ -9,4 +9,5 @@ accessed: 2026-12-23
 open: true
 note: "Three mass spectra of one substance at three energies of the collision, from the folder Eawag of the repository, state a35b0885ace0b48a497650695c31893d10a3b032. Each record has CC BY in its head. The records give the first names as initials."
 uses:
+  A3/10: "The three records as the measured example of the chapter, and the data lab."
   F5/03: "Three records that differ in one setting, and the list of peaks for a problem."

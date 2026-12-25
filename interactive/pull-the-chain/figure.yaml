@@ -1,0 +1,48 @@
+# P6, chapter 12. An ideal chain of 20 links of 1 nm on a line. The pull f and the temperature give y = fb/(kT); the mean share of the links that
+# point right is 1/(1 + exp(-2y)). The drawing shows the whole number of links nearest to that share, in one order drawn by chance; the readout
+# has the mean. The still picture is figs/P6/p6-12-pull-the-chain.py.
+inputs:
+  - key: pull
+    label: {en: "Pull, pN", vi: "Lực kéo, pN"}
+    min: 0
+    max: 10
+    step: 0.5
+    start: 2
+  - key: temperature
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 250
+    max: 400
+    step: 10
+    start: 300
+readout:
+  - key: y
+    label: {en: "Work of the pull on one link, in kT", vi: "Công của lực kéo trên một mắt xích, tính bằng kT"}
+    digits: 2
+  - key: end
+    label: {en: "Mean place of the free end, in links", vi: "Vị trí trung bình của đầu tự do, tính bằng mắt xích"}
+    digits: 1
+say:
+  none:
+    en: "No pull: right and left are equally frequent, and the mean place of the end is the start. One single chain can still be longer."
+    vi: "Không kéo: phải và trái hay gặp như nhau, và vị trí trung bình của đầu tự do là điểm giữ. Một chuỗi riêng lẻ vẫn có thể dài hơn."
+  soft:
+    en: "A soft spring: twice the pull gives nearly twice the length. Now raise the temperature. Does the chain get longer or shorter?"
+    vi: "Một lò xo mềm: lực gấp đôi cho độ dài gần gấp đôi. Bây giờ hãy tăng nhiệt độ. Chuỗi dài ra hay ngắn lại?"
+  middle:
+    en: "Most links point along the pull. Each further link costs more force than the one before."
+    vi: "Phần lớn mắt xích đã hướng theo lực kéo. Mỗi mắt xích tiếp theo cần thêm nhiều lực hơn mắt xích trước."
+  straight:
+    en: "The chain is almost straight. More pull brings almost nothing, because hardly any link is left to turn."
+    vi: "Chuỗi gần như thẳng. Kéo thêm hầu như không được gì, vì gần như không còn mắt xích nào để quay."
+# By hand: 2 pN times 1 nm is 2e-21 J, and kT at 300 K is 4.142e-21 J: the quotient is 0.483, and 20 tanh(0.483) = 8.97.
+checks:
+  - in: {pull: 0, temperature: 300}
+    out: {y: 0, end: 0, say: none}
+  - in: {pull: 2, temperature: 300}
+    out: {y: 0.482864701069, end: 8.97069836795, say: soft}
+  - in: {pull: 2, temperature: 400}
+    out: {y: 0.362148525802, end: 6.94210217463, say: soft}
+  - in: {pull: 5, temperature: 300}
+    out: {y: 1.20716175267, end: 16.7165216604, say: middle}
+  - in: {pull: 10, temperature: 250}
+    out: {y: 2.89718820642, end: 19.878584528, say: straight}

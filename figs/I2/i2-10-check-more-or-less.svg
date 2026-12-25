@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-10-check-more-or-less from figs/I2/i2-10-check-more-or-less.py, function claims; fig:stb-check-totals -->
-<metadata id="m3-figure">{"name": "i2-10-check-more-or-less", "source": "figs/I2/i2-10-check-more-or-less.py", "function": "claims", "labels": ["fig:stb-check-totals"], "sha256": "2aa74429379b7df508973a7c4ec50fe847bad947adfbc9e64d9baf9229f7a40c", "kind": "drawing", "alt": "A table with four lines. A: nickel 0.0010, ammonia 0.10, claim: nearly all ammonia stays free. B: 0.10 and 0.10, each ion has one ammonia. C: 0.010 and 0.060, each has six, and nothing is free. D: 0.010 and 0.030, the mean number is below three."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-check-more-or-less", "source": "figs/I2/i2-10-check-more-or-less.py", "function": "claims", "labels": ["fig:stb-check-totals"], "sha256": "54b4dbfe273efeac59c462b8a3cb0f2909221f38c03e1e8bc607cdaa9e96cff2", "kind": "drawing", "alt": "A table with four lines. A: nickel 0.0010, ammonia 0.10, claim: nearly all ammonia stays free. B: 0.10 and 0.10, each ion has one ammonia. C: 0.010 and 0.060, each has six, and nothing is free. D: 0.010 and 0.030, the mean number is below three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

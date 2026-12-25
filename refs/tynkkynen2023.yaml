@@ -1,0 +1,15 @@
+key: tynkkynen2023
+type: article
+authors: [Tuulia Tynkkynen, Maria Vassaki, Tommi E. Tiihonen, Vesa-Pekka Lehto, Konstantinos D. Demadis, Petri A. Turhanen]
+title: "Simple and User-Friendly Methodology for Crystal Water Determination by Quantitative Proton NMR Spectroscopy in Deuterium Oxide"
+journal: "Analytical Chemistry"
+volume: "95"
+pages: "17020-17027"
+year: 2023
+doi: "10.1021/acs.analchem.3c03689"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10666084/
+accessed: 2026-12-25
+open: true
+note: "Licence CC BY 4.0, read as PMC10666084. Read for the recovery times of about 9 s for water and 11 s for formic acid, the wait of 60 s, and the water counts of 1.02 to 1.04 and 3.01 to 3.05."
+uses:
+  A3/07: "Two recovery times in one tube, the wait between two pushes, and two counts of crystal water."

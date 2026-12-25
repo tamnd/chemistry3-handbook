@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.28pt" height="129.67pt" viewBox="0 0 291.28 129.67">
 <!-- figure s14-06-shape-fits-a-pocket from figs/S14/s14-06-shape-fits-a-pocket.py, function pocket; fig:shp-shape-fits-a-pocket -->
-<metadata id="m3-figure">{"name": "s14-06-shape-fits-a-pocket", "source": "figs/S14/s14-06-shape-fits-a-pocket.py", "function": "pocket", "labels": ["fig:shp-shape-fits-a-pocket"], "sha256": "5e96273f67e5f1138dd8424fe2266b2862fc8bb6d22c091c5cb8607e255187c2", "kind": "drawing", "sidecar": "b1d3c599a1e3d9273d47e84b0a8136603511dfc6270bda7ad6894629325939bf", "alt": "Two times the same grey block with a hollow that has a round, a square and a three-cornered end. Left, a small molecule with these three ends lies in the hollow: it fits. Right, its mirror image lies there: the square and the three-cornered end are exchanged and lie on the wall. It does not fit."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-shape-fits-a-pocket", "source": "figs/S14/s14-06-shape-fits-a-pocket.py", "function": "pocket", "labels": ["fig:shp-shape-fits-a-pocket"], "sha256": "4e30563089813dcdac50a134a342b329f9fa9c945f2ca24db619a6473d0331e4", "kind": "drawing", "sidecar": "b1d3c599a1e3d9273d47e84b0a8136603511dfc6270bda7ad6894629325939bf", "alt": "Two times the same grey block with a hollow that has a round, a square and a three-cornered end. Left, a small molecule with these three ends lies in the hollow: it fits. Right, its mirror image lies there: the square and the three-cornered end are exchanged and lie on the wall. It does not fit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
