@@ -1,0 +1,11 @@
+title: Ion phân tử hydrogen
+budget: 42
+concepts: [born-oppenheimer-approximation, potential-energy-curve, virial-theorem]
+figures: [q1-10-opening-three-particles, q1-10-three-views-ion, q1-10-fast-and-slow, q1-10-curve-from-many-problems, q1-10-two-atoms-two-functions, q1-10-three-areas, q1-10-move-the-atoms, q1-10-why-the-sum-is-lower, q1-10-check-overlap, q1-10-contour-map-explained, q1-10-maps-of-sum-and-difference, q1-10-difference-map, q1-10-cut-through-the-map, q1-10-check-map, q1-10-weigh-the-two-costs, q1-10-three-steps-of-a-bond, q1-10-bond-in-three-steps, q1-10-half-rule-at-the-lowest-point, q1-10-two-stories, q1-10-check-costs, q1-10-curve-that-only-rises, q1-10-more-up-than-down, q1-10-what-the-guess-misses, q1-10-one-electron-between-carbons, q1-10-check-exact, q1-10-lab-contour-sheet, q1-10-lab-count-table, q1-10-data-lab-two-curves, q1-10-error-glue-in-the-middle, q1-10-error-only-potential, q1-10-problem-heh-two-plus, q1-10-problem-triangle-of-protons, q1-10-problem-lithium-dimer-ion, q1-10-summary-ion]
+sims: []
+data: [h2plus-exact]
+sources: [linstrom2026, codata2022, burrau1927, nordholm2020, levine2020, shimajiri2024, handbookgraphite, dunning2024, atkins2016]
+source: content/Q1-quantum-chemistry/10-the-hydrogen-molecule-ion/chapter.yaml
+source_hash: 29d00718
+translator: agent:vi-2026-12
+reviewed_by: ""

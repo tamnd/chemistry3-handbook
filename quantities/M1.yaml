@@ -1,0 +1,154 @@
+# M1 Polymer Chemistry (quantities/README.md)
+#
+# M1 takes the molar mass from P1, the osmotic pressure and the Gibbs energy from P3 and the rate laws from P4. The entries here are the signs that are new in M1 or that have another meaning than in those volumes (docs/plan/volumes/M1.md, Section 1). The pages give a molar mass in g/mol, a limiting viscosity number in mL/g and a rate constant of two partners in L/(mol s). The writer of a chapter adds its own.
+
+- symbol: x
+  name: number of units in a chain
+  dim: 1
+  unit: 1
+  home: M1/02-the-fight-over-giant-molecules
+- symbol: M_0
+  name: mean molar mass of one unit
+  dim: M N^-1
+  unit: kg/mol
+  home: M1/02-the-fight-over-giant-molecules
+- symbol: \eta
+  name: limiting viscosity number (the sign stands in square brackets)
+  dim: M^-1 L^3
+  unit: m^3/kg
+  home: M1/02-the-fight-over-giant-molecules
+- symbol: N_x
+  name: share of the chains with x units
+  dim: 1
+  unit: 1
+  home: M1/03-counting-chains
+- symbol: w_x
+  name: share of the mass in chains with x units
+  dim: 1
+  unit: 1
+  home: M1/03-counting-chains
+- symbol: M_\mathrm{n}
+  name: number-average molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: M1/03-counting-chains
+- symbol: M_\mathrm{w}
+  name: mass-average molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: M1/03-counting-chains
+- symbol: M_z
+  name: next average of the molar mass after the mass average
+  dim: M N^-1
+  unit: kg/mol
+  home: M1/03-counting-chains
+- symbol: X_\mathrm{n}
+  name: number average of the units in a chain
+  dim: 1
+  unit: 1
+  home: M1/03-counting-chains
+- symbol: X_\mathrm{w}
+  name: mass average of the units in a chain
+  dim: 1
+  unit: 1
+  home: M1/03-counting-chains
+- symbol: Đ
+  name: dispersity
+  dim: 1
+  unit: 1
+  home: M1/03-counting-chains
+- symbol: p
+  name: share of the end groups that have reacted
+  dim: 1
+  unit: 1
+  home: M1/04-joining-by-steps
+- symbol: s
+  name: balance of the two sorts of ends
+  dim: 1
+  unit: 1
+  home: M1/04-joining-by-steps
+- symbol: f
+  name: number of arms of a unit that can join
+  dim: 1
+  unit: 1
+  home: M1/06-networks-and-gels
+- symbol: f_\mathrm{av}
+  name: mean number of arms of a mixture
+  dim: 1
+  unit: 1
+  home: M1/06-networks-and-gels
+- symbol: p_\mathrm{c}
+  name: conversion at the gel point
+  dim: 1
+  unit: 1
+  home: M1/06-networks-and-gels
+- symbol: k_\mathrm{d}
+  name: rate constant of an initiator that breaks
+  dim: T^-1
+  unit: 1/s
+  home: M1/07-joining-by-chains
+- symbol: k_\mathrm{p}
+  name: rate constant of the growth of a chain
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: M1/07-joining-by-chains
+- symbol: k_\mathrm{t}
+  name: rate constant of two growing chains that end
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: M1/07-joining-by-chains
+- symbol: k_\mathrm{tr}
+  name: rate constant of the transfer of a chain
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: M1/07-joining-by-chains
+- symbol: e
+  name: share of the small radicals that start a chain
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: \nu
+  name: units that join for each start
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: T_\mathrm{c}
+  name: ceiling temperature
+  dim: Θ
+  unit: K
+  home: M1/08-heat-and-the-ceiling
+- symbol: r_1
+  name: reactivity ratio of an end of the first kind
+  dim: 1
+  unit: 1
+  home: M1/09-two-monomers-at-once
+- symbol: r_2
+  name: reactivity ratio of an end of the second kind
+  dim: 1
+  unit: 1
+  home: M1/09-two-monomers-at-once
+- symbol: f_1
+  name: share of monomer 1 in the mixture
+  dim: 1
+  unit: 1
+  home: M1/09-two-monomers-at-once
+- symbol: F_1
+  name: share of monomer 1 in the chain that forms now
+  dim: 1
+  unit: 1
+  home: M1/09-two-monomers-at-once
+- symbol: \sigma
+  name: chance of the hand that the catalyst prefers
+  dim: 1
+  unit: 1
+  home: M1/11-metals-that-knit
+- symbol: T_\mathrm{g}
+  name: glass transition temperature
+  dim: Θ
+  unit: K
+  home: M1/13-hard-soft-and-stretchy
+- symbol: T_\mathrm{m}
+  name: melting temperature of the crystals in a polymer
+  dim: Θ
+  unit: K
+  home: M1/13-hard-soft-and-stretchy

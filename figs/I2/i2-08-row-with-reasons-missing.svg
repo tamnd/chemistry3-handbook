@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure i2-08-row-with-reasons-missing from figs/I2/i2-08-row-with-reasons-missing.py, function row_with_reasons_missing; fig:mlo-reasons-missing -->
-<metadata id="m3-figure">{"name": "i2-08-row-with-reasons-missing", "source": "figs/I2/i2-08-row-with-reasons-missing.py", "function": "row_with_reasons_missing", "labels": ["fig:mlo-reasons-missing"], "sha256": "44650d0c517457eb7c8bddfa55e162cc7889cffcc911964b5296c0c4ce85121e", "kind": "drawing", "alt": "A table with eight ligands in the order of the gap on chromium: chloride, fluoride, water, oxalate, ammonia, en, cyanide and carbon monoxide. Columns: the atom that holds, Cl, F, O, O, N, N, C, C; the charge, 1 minus, 1 minus, 0, 2 minus, 0, 0, 1 minus, 0; the gap from 13,000 to 34,150; and a column for the reason with a question mark in each row."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-row-with-reasons-missing", "source": "figs/I2/i2-08-row-with-reasons-missing.py", "function": "row_with_reasons_missing", "labels": ["fig:mlo-reasons-missing"], "sha256": "4ee6c9117d41c534e85743e02f1ae547e3697c288bbc9703c9505a35caa1b1f8", "kind": "drawing", "alt": "A table with eight ligands in the order of the gap on chromium: chloride, fluoride, water, oxalate, ammonia, en, cyanide and carbon monoxide. Columns: the atom that holds, Cl, F, O, O, N, N, C, C; the charge, 1 minus, 1 minus, 0, 2 minus, 0, 0, 1 minus, 0; the gap from 13,000 to 34,150; and a column for the reason with a question mark in each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
