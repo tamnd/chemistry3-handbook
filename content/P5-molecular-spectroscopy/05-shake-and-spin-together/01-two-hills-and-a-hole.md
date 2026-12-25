@@ -21,7 +21,7 @@ So the energy of the photon is used twice. The large part pays for the shaking. 
 ## Letters for the lines {#sec:hcl-letters}
 
 ::: definition def:hcl-branch (Branch) {lean="none: a definition"}
-A **branch of a band** is the set of all lines in which $J$ changes in the same way. In the **R branch** it grows by one. In the **P branch** it falls by one. In the **Q branch** it stays the same.
+A **branch of a band** is the set of all lines in which $J$ changes in the same way. In the *R branch* it grows by one. In the *P branch* it falls by one. In the *Q branch* it stays the same.
 :::
 
 The letters are three neighbours of the alphabet, P, Q, R, for minus one, zero, plus one [@wikipediarovib2026]. In brackets behind the letter stands the $J$ of the *lower* state, from which the molecule starts. So R(2) goes from $J$ = 2 to $J$ = 3, and P(2) goes from $J$ = 2 to $J$ = 1.
@@ -50,7 +50,7 @@ Remember the words "along the line". In @sec:hcl-needle-rule you meet molecules 
 
 ## Where the lines stand {#sec:hcl-places}
 
-Now the sum. Both ladders are ladders of a stick, but the sticks are not equal. In $v$ = 1 the bond is a little longer in the mean, so the upper constant $\tilde B_1$ is a little smaller than $\tilde B_0$. Call the distance between the two lowest rungs $\tilde\nu_0$, the **middle of the band**.
+Now the sum. Both ladders are ladders of a stick, but the sticks are not equal. In $v$ = 1 the bond is a little longer in the mean, so the upper constant $\tilde B_1$ is a little smaller than $\tilde B_0$. Call the distance between the two lowest rungs $\tilde\nu_0$, the *middle of the band*.
 
 ::: law law:hcl-branches (The two branches of a band) {evidence=lab:hcl-one-hundred-twenty-seven lean="none: the derivation is in the text"}
 For a stiff straight molecule that shakes along its axis, the lines stand at
