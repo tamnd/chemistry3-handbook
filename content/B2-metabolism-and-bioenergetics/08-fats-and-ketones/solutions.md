@@ -162,7 +162,7 @@ Acetone. It is small and has no charge. It leaves with the breath, and its energ
 ::: solution exr:ket-which-leaves
 - *(a)* Acetoacetate −1, 3-hydroxybutyrate −1, acetone 0.
 - *(b)* Acetone. An ion is held by the water around it and does not go into the air. Acetone has no charge and no OH, so few and weak bonds hold it in the water.
-- *(c)* In the lungs, on a surface that is very large and very thin.
+- *(c)* In the lungs, on a wet surface that is large and thin.
 - *(d)* Its three carbon atoms leave without having been burned. With them go 16 electrons, as much as in two acetyl groups.
 :::
 

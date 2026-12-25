@@ -10,7 +10,7 @@ On 13 October 2022 a young bird left Alaska. It carried a small transmitter, and
 
 What did it live on? There is no food over the open ocean, and there is no water to drink. All of it had to be on board. Before such a flight, 55 percent of the mass of these birds is fat [@wikipediabirdmigration2026].
 
-Nobody would build an aeroplane like this unless the fuel was very good. And it is. One gram of fat holds more than twice the energy of one gram of sugar, and it brings no water with it. But look at the molecule, and you see a problem. It is a long row of $\ce{CH2}$ groups, all alike, with nothing that a reaction could take hold of. How do you cut a chain that has no handle?
+Nobody would build an aeroplane like this unless the fuel was worth it. And it is. One gram of fat holds more than twice the energy of one gram of sugar, and it brings no water with it. But look at the molecule, and you see a problem. It is a long row of $\ce{CH2}$ groups, all alike, with nothing that a reaction could take hold of. How do you cut a chain that has no handle?
 
 ## Goals
 

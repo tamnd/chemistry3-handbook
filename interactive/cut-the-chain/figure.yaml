@@ -1,0 +1,60 @@
+# B2, chapter 8. A chain of n carbon atoms on coenzyme A, n even. Each round has four acts: two H to FAD, water, two H to NAD+, cut. After r = a/4 whole rounds
+# the chain has n - 2r carbon atoms; the chain of two that is left at the end is an acetyl group too. The still picture is figs/B2/b2-08-acts.py (b2-08-four-acts).
+inputs:
+  - key: n
+    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong mạch"}
+    min: 4
+    max: 24
+    step: 2
+    start: 16
+  - key: a
+    label: {en: "Acts done", vi: "Số bước đã làm"}
+    min: 0
+    max: 44
+    step: 1
+    start: 0
+readout:
+  - key: c
+    label: {en: "Carbon atoms still in the chain", vi: "Nguyên tử carbon còn trong mạch"}
+    digits: 0
+  - key: p
+    label: {en: "Acetyl groups", vi: "Nhóm acetyl"}
+    digits: 0
+  - key: s
+    label: {en: "Square trays filled", vi: "Khay vuông đã đầy"}
+    digits: 0
+  - key: o
+    label: {en: "Round trays filled", vi: "Khay tròn đã đầy"}
+    digits: 0
+say:
+  start:
+    en: "The chain sits on its handle. Four acts make one round."
+    vi: "Mạch đã nằm trên tay cầm. Bốn bước làm thành một vòng."
+  one:
+    en: "Act 1. Two H went to FAD, a square tray. C2 and C3 have a double bond."
+    vi: "Bước 1. Hai H sang FAD, một khay vuông. Giữa C2 và C3 có liên kết đôi."
+  two:
+    en: "Act 2. Water came. The OH sits on C3."
+    vi: "Bước 2. Nước vào. Nhóm OH nằm ở C3."
+  three:
+    en: "Act 3. Two H went to NAD⁺, a round tray. C3 is a C=O now, and the chain can be cut beside it."
+    vi: "Bước 3. Hai H sang NAD⁺, một khay tròn. C3 bây giờ là C=O, và mạch có thể bị cắt ngay bên cạnh."
+  cut:
+    en: "Act 4. An acetyl group is off. The shorter chain has a new handle, and act 1 can begin again."
+    vi: "Bước 4. Một nhóm acetyl đã rời ra. Mạch ngắn hơn có tay cầm mới, và bước 1 lại bắt đầu được."
+  end:
+    en: "Done. The last cut made two acetyl groups at one time, so there is one round less than there are pairs."
+    vi: "Xong. Lần cắt cuối cho hai nhóm acetyl cùng lúc, nên số vòng ít hơn số cặp một."
+checks:
+  - in: {n: 16, a: 0}
+    out: {c: 16.0, s: 0.0, o: 0.0, p: 0.0, say: start}
+  - in: {n: 16, a: 3}
+    out: {c: 16.0, s: 1.0, o: 1.0, p: 0.0, say: three}
+  - in: {n: 16, a: 28}
+    out: {c: 2.0, s: 7.0, o: 7.0, p: 8.0, say: end}
+  - in: {n: 4, a: 44}
+    out: {c: 2.0, s: 1.0, o: 1.0, p: 2.0, say: end}
+  - in: {n: 24, a: 44}
+    out: {c: 2.0, s: 11.0, o: 11.0, p: 12.0, say: end}
+  - in: {n: 18, a: 13}
+    out: {c: 12.0, s: 4.0, o: 3.0, p: 3.0, say: one}

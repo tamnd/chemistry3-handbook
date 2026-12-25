@@ -57,7 +57,7 @@ A rule is worth more when you know its edges.
 - *Plants, fungi and many bacteria.* They have two more enzymes and with them a short cut in the circle. It goes past both places where $\ce{CO2}$ leaves. A seed makes sugar from its oil in this way, until it has green leaves. You met the short cut in @exr:cit-short-cut.
 - *Acetone.* A small road leads from acetone to pyruvate. Computer models say that it could carry some carbon from fat to glucose in a long fast. If this matters in a human body, nobody has shown to the satisfaction of all [@wikipediagluconeogenesis2026].
 
-So the careful sentence is: *animals cannot make a net amount of glucose from the common, even chains of fat, or at the most very little.* Short sentences are easier to remember. This one is easier to defend.
+So the careful sentence is: *animals cannot make a net amount of glucose from the common, even chains of fat, or at the most a small amount.* Short sentences are easier to remember. This one is easier to defend.
 
 And where does the glucose of the early morning come from? From glycogen first. After that it comes from lactate, from glycerol and from amino acids. The last ones are protein, and with them comes nitrogen. That is Chapter 9.
 

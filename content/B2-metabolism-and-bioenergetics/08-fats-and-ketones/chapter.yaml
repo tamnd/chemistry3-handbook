@@ -1,0 +1,55 @@
+title: "Fats and Ketones"
+budget: 40
+concepts: [beta-oxidation, ketone-body]
+figures:
+  - b2-08-opening-bird
+  - b2-08-three-views-fat
+  - b2-08-two-stores
+  - b2-08-electrons-per-carbon
+  - b2-08-check-which-store
+  - b2-08-door-of-the-mitochondrion
+  - b2-08-four-acts
+  - b2-08-same-three-acts
+  - b2-08-mark-at-the-end
+  - b2-08-check-next-cut
+  - b2-08-harvest-of-palmitate
+  - b2-08-atp-against-length
+  - b2-08-bent-chain
+  - b2-08-check-harvest
+  - b2-08-crowded-circle
+  - b2-08-three-small-travellers
+  - b2-08-liver-makes-brain-uses
+  - b2-08-ratio-shows-the-tray
+  - b2-08-check-travellers
+  - b2-08-no-net-road
+  - b2-08-glycerol-can
+  - b2-08-map-fats
+  - b2-08-check-no-road
+  - b2-08-lab-paper-strip
+  - b2-08-lab-count-line
+  - b2-08-two-ways-to-count
+  - b2-08-error-fat-becomes-sugar
+  - b2-08-problem-mark
+  - b2-08-problem-oxygen
+  - b2-08-problem-mixed-chain
+  - b2-08-problem-ratios
+  - b2-08-summary-fats
+sims: []
+data: [fatty-acids-burned]
+sources:
+  - medlineplusketoacidosis2026
+  - nistfattyacids2026
+  - nistpalmitic2026
+  - wikipediaadipose2026
+  - wikipediabetaoxidation2026
+  - wikipediabirdmigration2026
+  - wikipediacamel2026
+  - wikipediafoodenergy2026
+  - wikipediagluconeogenesis2026
+  - wikipediaglycogen2026
+  - wikipediagodwit2026
+  - wikipediahummingbird2026
+  - wikipediaketogenesis2026
+  - wikipediaketonebodies2026
+  - wikipediaknoop2026
+  - wikipediametabolicwater2026

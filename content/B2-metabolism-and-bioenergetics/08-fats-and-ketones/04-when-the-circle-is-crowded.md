@@ -53,10 +53,10 @@ How many ATP does a brain cell get from one 3-hydroxybutyrate?
 
 *Together:* $20 + 2.5 - 1 = 21.5$ ATP. For acetoacetate it is $20 - 1 = 19$.
 
-*Is it sensible?* Half an acetoacetate stands for one acetyl group and gives 9.5 instead of 10 ATP. The journey costs 5 percent.
+*Is it sensible?* Half an acetoacetate stands for one acetyl group and gives 9.5 instead of 10 ATP. The detour costs 5 percent.
 :::
 
-What does the journey cost a whole palmitic acid? Its eight acetyl groups make four acetoacetates. Each of them costs one ATP at the other end. So 102 ATP arrive and not 106.
+What does the detour cost a whole palmitic acid? Its eight acetyl groups make four acetoacetates. Each of them costs one ATP at the other end. So 102 ATP arrive and not 106.
 
 ## Ketone bodies in health and in illness {#sec:ket-health}
 

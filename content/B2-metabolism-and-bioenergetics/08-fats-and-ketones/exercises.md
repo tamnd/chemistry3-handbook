@@ -137,7 +137,7 @@ For @exr:ket-two-ratios. Two acids at two times. All numbers are invented.
 - *(a)* Derive a formula for the ATP.
 - *(b)* Derive the number of $\ce{O2}$ that the acid needs, from its formula.
 - *(c)* Show that the electrons on all trays agree with (b). Count the NADPH that is spent.
-- *(d)* What is the ATP for each $\ce{O2}$ when $n$ becomes very large and there is no double bond?
+- *(d)* What is the ATP for each $\ce{O2}$ when $n$ becomes larger and larger and there is no double bond?
 :::
 
 ::: exercise exr:ket-odd-sugar {level=3 kind=derivation}
