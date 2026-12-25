@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure i1-07-data-aluminium-ph from figs/I1/i1-07-labs.py, function five; fig:bor-data-valley -->
-<metadata id="m3-figure">{"name": "i1-07-data-aluminium-ph", "source": "figs/I1/i1-07-labs.py", "function": "five", "labels": ["fig:bor-data-valley"], "sha256": "2ea3fb3f141f125ec09893eadb0fc08e274f9ab5c1975b7239fc8a9259577144", "kind": "graph", "alt": "A graph of the logarithm of the dissolved aluminium against pH from 3 to 12. Five straight coloured lines, each with its species: slopes minus 3, minus 2, minus 1, zero and plus 1. Black points for the sum of all five lie on the highest line at pH 4 and 9 and above it between. Two broken grey lines, slopes minus 3 and plus 1, belong to the first source."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-data-aluminium-ph", "source": "figs/I1/i1-07-labs.py", "function": "five", "labels": ["fig:bor-data-valley"], "sha256": "c1d3dda2e16d2f8b747ad8ca7a897baedc16a767640c41be494ad70238147455", "kind": "graph", "alt": "A graph of the logarithm of the dissolved aluminium against pH from 3 to 12. Five straight coloured lines, each with its species: slopes minus 3, minus 2, minus 1, zero and plus 1. Black points for the sum of all five lie on the highest line at pH 4 and 9 and above it between. Two broken grey lines, slopes minus 3 and plus 1, belong to the first source."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

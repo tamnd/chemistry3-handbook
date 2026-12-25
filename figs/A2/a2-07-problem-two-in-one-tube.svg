@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.07pt" viewBox="0 0 378.1 155.07">
 <!-- figure a2-07-problem-two-in-one-tube from figs/A2/a2-07-problem-two-in-one-tube.py, function tube; fig:shi-washed-flask -->
-<metadata id="m3-figure">{"name": "a2-07-problem-two-in-one-tube", "source": "figs/A2/a2-07-problem-two-in-one-tube.py", "function": "tube", "labels": ["fig:shi-washed-flask"], "sha256": "6960307d32c35911c4aec5b8c73245bf5a683c10336087d6ba9b8ef2e5a83222", "kind": "spectrum", "alt": "A proton spectrum from 5 to 0.5 ppm with areas above the signals: 10 at 4.12, 18 at 2.17, 15 at 2.05 and 15 at 1.26 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-two-in-one-tube", "source": "figs/A2/a2-07-problem-two-in-one-tube.py", "function": "tube", "labels": ["fig:shi-washed-flask"], "sha256": "2a563d5670e0b163adc537b4f3416f0b6678ab1a7720e63eeca1b7c8335a3353", "kind": "spectrum", "alt": "A proton spectrum from 5 to 0.5 ppm with areas above the signals: 10 at 4.12, 18 at 2.17, 15 at 2.05 and 15 at 1.26 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

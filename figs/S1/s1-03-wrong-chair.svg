@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-03-wrong-chair from figs/S1/s1-03-wrong-chair.py, function wrong_chair; fig:fee-wrong-chair -->
-<metadata id="m3-figure">{"name": "s1-03-wrong-chair", "source": "figs/S1/s1-03-wrong-chair.py", "function": "wrong_chair", "labels": ["fig:fee-wrong-chair"], "sha256": "74ebd04176c215d8f2b93a34ee88e8612f17422b5cafb0ae43ba358c2de6a27a", "kind": "story", "alt": "Two pictures. One: Teddy stands beside a chair that he has made of four cushions, and Mai looks at it. Two: Teddy sits on the chair. The cushions are flat, the back has folded down, and Teddy has both arms in the air. Mai is surprised."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-wrong-chair", "source": "figs/S1/s1-03-wrong-chair.py", "function": "wrong_chair", "labels": ["fig:fee-wrong-chair"], "sha256": "d951da3f0b6366f8c33886cc7fe9e090d7dee60cfe90428c1fcfb28fa4262423", "kind": "story", "alt": "Two pictures. One: Teddy stands beside a chair that he has made of four cushions, and Mai looks at it. Two: Teddy sits on the chair. The cushions are flat, the back has folded down, and Teddy has both arms in the air. Mai is surprised."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
