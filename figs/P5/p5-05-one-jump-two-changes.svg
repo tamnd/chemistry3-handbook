@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-05-one-jump-two-changes from figs/P5/p5-05-one-jump-two-changes.py, function draw; fig:hcl-two-changes -->
-<metadata id="m3-figure">{"name": "p5-05-one-jump-two-changes", "source": "figs/P5/p5-05-one-jump-two-changes.py", "function": "draw", "labels": ["fig:hcl-two-changes"], "sha256": "78dd8dc14a7dab612b1e11e6c329255293b1b6ef2542a032c6a8f9d437b340e4", "kind": "three-views", "alt": "Left, the band with two hills of thin lines, and the third line to the right of the hole is marked R(2). Middle, a molecule of hydrogen chloride below, which turns, and above, the same molecule, which turns faster and shakes. Right, two ladders of levels. A single arrow goes from J = 2 of the lower one to J = 3 of the upper one."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-one-jump-two-changes", "source": "figs/P5/p5-05-one-jump-two-changes.py", "function": "draw", "labels": ["fig:hcl-two-changes"], "sha256": "53c4080d6ff2943a9d9185cf9de3841ac9d97d8b4309535cfeb7c71c1ecf202e", "kind": "three-views", "alt": "Left, the band with two hills of thin lines, and the third line to the right of the hole is marked R(2). Middle, a molecule of hydrogen chloride below, which turns, and above, the same molecule, which turns faster and shakes. Right, two ladders of levels. A single arrow goes from J = 2 of the lower one to J = 3 of the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

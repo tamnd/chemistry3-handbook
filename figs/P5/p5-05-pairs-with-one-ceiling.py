@@ -18,7 +18,7 @@ def draw(c):
     jump(c, 6.6, low(0), up(1), "R")
     say(c, 3.55, 4.2, f"P(2): {at['P', 2]:.2f}")
     say(c, 6.75, 4.2, f"R(0): {at['R', 0]:.2f}")
-    c.segment((9.3, low(0)), (11.0, low(0)), color="light", width=0.8, dash="dotted")
+    c.segment((10.45, low(0)), (11.0, low(0)), color="light", width=0.8, dash="dotted")
     c.arrow((10.75, low(0) + 0.03), (10.75, low(2) - 0.03), color=TURN, width=1.6, both=True)
     d = at["R", 0] - at["P", 2]
     assert f"{d:.2f}" == "62.62"

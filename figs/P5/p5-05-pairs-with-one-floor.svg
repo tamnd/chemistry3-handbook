@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-05-pairs-with-one-floor from figs/P5/p5-05-pairs-with-one-floor.py, function draw; fig:hcl-floor -->
-<metadata id="m3-figure">{"name": "p5-05-pairs-with-one-floor", "source": "figs/P5/p5-05-pairs-with-one-floor.py", "function": "draw", "labels": ["fig:hcl-floor"], "sha256": "ea72da43f7f24331959f6c14e078776cfbabd62d743cd9619a4501d65afb3f81", "kind": "energy-profile", "alt": "Two arrows start from the level J = 1 of the lower ladder. P(1) with 2865.10 ends on J = 0 of the upper ladder and R(1) with 2925.91 on J = 2. A double arrow between the upper levels 0 and 2 says: the difference, 60.81."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-pairs-with-one-floor", "source": "figs/P5/p5-05-pairs-with-one-floor.py", "function": "draw", "labels": ["fig:hcl-floor"], "sha256": "31bb4d3890cf284388228b0978540def5659012bc7a52de5571bdf7e353996b7", "kind": "energy-profile", "alt": "Two arrows start from the level J = 1 of the lower ladder. P(1) with 2865.10 ends on J = 0 of the upper ladder and R(1) with 2925.91 on J = 2. A double arrow between the upper levels 0 and 2 says: the difference, 60.81."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

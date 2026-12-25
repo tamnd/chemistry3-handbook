@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p5-05-check-name-the-line from figs/P5/p5-05-check-name-the-line.py, function draw; fig:hcl-check-name -->
-<metadata id="m3-figure">{"name": "p5-05-check-name-the-line", "source": "figs/P5/p5-05-check-name-the-line.py", "function": "draw", "labels": ["fig:hcl-check-name"], "sha256": "525ce7130dc2f74c3904642fbfde49215b788250bfadb202a9b4901488eaeb44", "kind": "spectrum", "alt": "An invented band between 1850 and 2150 waves in a centimetre, two hills of thin lines and a hole at 2000. Above the third line to the right of the hole is an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-check-name-the-line", "source": "figs/P5/p5-05-check-name-the-line.py", "function": "draw", "labels": ["fig:hcl-check-name"], "sha256": "3b01f5a2dd2655893e5dc3508a651d03461a154d5e40b8c10f6b8feb49da944a", "kind": "spectrum", "alt": "An invented band between 1850 and 2150 waves in a centimetre, two hills of thin lines and a hole at 2000. Above the third line to the right of the hole is an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

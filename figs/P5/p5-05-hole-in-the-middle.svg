@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p5-05-hole-in-the-middle from figs/P5/p5-05-hole-in-the-middle.py, function draw; fig:hcl-hole -->
-<metadata id="m3-figure">{"name": "p5-05-hole-in-the-middle", "source": "figs/P5/p5-05-hole-in-the-middle.py", "function": "draw", "labels": ["fig:hcl-hole"], "sha256": "31de729fef3f1cc12ea93ec9f001d27d3e84ac49a0cf1767a4d31ea0c208b7a6", "kind": "energy-profile", "alt": "Left, a photon with a small round arrow, one packet of turn, comes to a molecule of hydrogen chloride. Right, the level J = 1 of the lower ladder and the levels 0, 1 and 2 of the upper one. A dashed arrow goes to J = 0: the packet turns the other way. A solid arrow goes to J = 2: the packet is added. A grey arrow to J = 1 is crossed out: the packet would be left over."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-hole-in-the-middle", "source": "figs/P5/p5-05-hole-in-the-middle.py", "function": "draw", "labels": ["fig:hcl-hole"], "sha256": "fcca14b36acf96ca01dbea1abcfb1d44a910e7c158f963dd95f0e3cef2370720", "kind": "energy-profile", "alt": "Left, a photon with a small round arrow, one packet of turn, comes to a molecule of hydrogen chloride. Right, the level J = 1 of the lower ladder and the levels 0, 1 and 2 of the upper one. A dashed arrow goes to J = 0: the packet turns the other way. A solid arrow goes to J = 2: the packet is added. A grey arrow to J = 1 is crossed out: the packet would be left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

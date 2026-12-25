@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-05-slopes-that-bend from figs/P5/p5-05-slopes-that-bend.py, function draw; fig:hcl-bend -->
-<metadata id="m3-figure">{"name": "p5-05-slopes-that-bend", "source": "figs/P5/p5-05-slopes-that-bend.py", "function": "draw", "labels": ["fig:hcl-bend"], "sha256": "612671293c99fad6852379697c1dcb97779179a6abb19e95fc341fd4d3b3fbd9", "kind": "graph", "alt": "The rest of the differences after the straight line is taken away, against J plus one half. Nine points lie at zero first and then fall faster and faster, down to minus 3.6 at 9.5. A curve goes through them. A dashed line at zero is marked: a stiff molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-slopes-that-bend", "source": "figs/P5/p5-05-slopes-that-bend.py", "function": "draw", "labels": ["fig:hcl-bend"], "sha256": "05db7a98eb27aaf38acf6ad2f74eb6077f51ad9daa39845589227b22abf92a26", "kind": "graph", "alt": "The rest of the differences after the straight line is taken away, against J plus one half. Nine points lie at zero first and then fall faster and faster, down to minus 3.6 at 9.5. A curve goes through them. A dashed line at zero is marked: a stiff molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

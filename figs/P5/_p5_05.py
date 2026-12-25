@@ -9,7 +9,7 @@ import math
 
 from _p5 import GREY, JUMP, LOST, RIGHT, SHAKE, STRUT, TURN, WRONG, cross, molecule, page, says, tint
 from _p5_band import curve, line, merged, name, seen, teeth
-from _p5_numbers import HCL_P, HCL_R, MASS, PAIRS, band, crowd, from_lines, heat, length
+from _p5_numbers import HCL_P, HCL_R, MASS, PAIRS, band, crowd, from_lines, gauss, heat, length
 
 from chb.figlib import FULL, MARK, figure
 from chb.figlib.physics import Frame
@@ -90,6 +90,49 @@ def branches(c, lines, to, width=1.5, least=0.004):
         c.segment(to(p, 0), to(p, s), color=P_COLOUR, width=width, dash="densely dashed")
 
 
+def gauss_line(c, f, peaks, width, line_width=1.5, colour="ink", steps=700):
+    """A curve of peaks (place, height), each with the full width `width` at half its height."""
+    (a, b), out = f.xr, []
+    for k in range(steps + 1):
+        x = a + (b - a) * k / steps
+        out.append(f(x, sum(h * gauss(x, p, width) for p, h in peaks)))
+    c.path(out, color=colour, width=line_width)
+
+
+CO2_B = 0.39021                                                      # cccbdbcarbondioxide2022
+
+
+def straight(kind, T, origin, b0, b1, every=1):
+    """The band of a straight molecule: (letter, J, place, strength), the largest tooth of the two hills 1. In a `stretch` the
+    dipole swings along the axis, in a `bend` across it, and then the lines Q have half of everything. every=2 leaves out
+    the odd states, as for carbon dioxide."""
+    js = range(0, 160, every)
+    n = {j: (2 * j + 1) * math.exp(-b0 * j * (j + 1) / heat(T)) for j in js}
+    out = []
+    for j in js:
+        share = {"R": (j + 1) / (2 * j + 1), "P": j / (2 * j + 1)} if kind == "stretch" else {"R": (j + 2) / (4 * j + 2), "P": (j - 1) / (4 * j + 2), "Q": 0.5}
+        if kind == "bend" and j == 0:
+            share = {"R": 1.0}
+        for letter, part in share.items():
+            up = j + {"R": 1, "P": -1, "Q": 0}[letter]
+            place = origin + b1 * up * (up + 1) - b0 * j * (j + 1)
+            if part > 0 and up >= 0:
+                out.append((letter, j, place, n[j] * part * place))
+    most = max(s for a, *_, s in out if a != "Q")
+    return [(a, j, p, s / most) for a, j, p, s in out]
+
+
+def dioxide(kind, T, origin, b1=CO2_B):
+    """The stretch or the bend of carbon dioxide: only even states exist in the lowest state of the shaking."""
+    return straight(kind, T, origin, CO2_B, b1, 2)
+
+
+def atom(c, x, y, name, r=0.3):
+    """An atom as a disc with its letter."""
+    c.circle((x, y), r, color=GREY, width=1.0, fill="white" if name in ("H", "C") else tint("#BE123C", 0.8), layer=MARK)
+    c.text((x, y), name, size="small", pos="center")
+
+
 def check():
     for got, want, by in ((LIGHT[0], 2885.98, 0.005), (LIGHT[1], 10.4405, 6e-5), (LIGHT[2], 10.1371, 6e-5), (HEAVY[1], 10.4246, 6e-5), (HEAVY[2], 10.1218, 6e-5)):
         assert abs(got - want) < by, (got, want)
@@ -100,6 +143,6 @@ def check():
 if __name__ == "__main__":
     check()
 
-__all__ = ["FULL", "Frame", "GREY", "HCL_P", "HCL_R", "HEAVY", "JUMP", "LIGHT", "LOST", "MARK", "MARKED", "MASS", "MR", "PAIRS", "P_COLOUR", "RIGHT", "R_COLOUR",
-           "SHAKE", "SHARE37", "STATE0", "STATE1", "STRUT", "TURN", "W", "WRONG", "band", "base", "branches", "cross", "crowd", "curve", "figure", "hcl", "heat",
-           "jump", "ladder", "length", "line", "math", "measured_places", "merged", "molecule", "name", "page", "say", "says", "seen", "side", "teeth", "tint"]
+__all__ = ["CO2_B", "FULL", "Frame", "GREY", "HCL_P", "HCL_R", "HEAVY", "JUMP", "LIGHT", "LOST", "MARK", "MARKED", "MASS", "MR", "PAIRS", "P_COLOUR", "RIGHT", "R_COLOUR",
+           "SHAKE", "SHARE37", "STATE0", "STATE1", "STRUT", "TURN", "W", "WRONG", "atom", "band", "base", "branches", "cross", "crowd", "curve", "dioxide", "figure", "gauss", "gauss_line", "hcl", "heat",
+           "jump", "ladder", "length", "line", "math", "measured_places", "merged", "molecule", "name", "page", "say", "says", "seen", "side", "straight", "teeth", "tint"]

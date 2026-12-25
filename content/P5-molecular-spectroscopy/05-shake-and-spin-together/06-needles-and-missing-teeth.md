@@ -6,10 +6,10 @@ Hydrogen chloride has two hills and a hole. Other gases have two hills and a sha
 
 ## A needle in the hole {#sec:hcl-needle-rule}
 
-Look at the bend of carbon dioxide at 668 cm⁻¹ (@fig:hcl-needle). The hills are there, one on each side. But the middle is not empty. Out of it grows the strongest thing in the whole band, ten times as high as any tooth.
+Look at the bend of carbon dioxide at 668 cm⁻¹ (@fig:hcl-needle). The hills are there, one on each side. But the middle is not empty. Out of it grows the strongest thing in the whole band, more than twenty times as high as any tooth.
 
 ::: figure fig:hcl-needle {fig=p5-05-needle-of-a-bend width=1}
-The bend of carbon dioxide with its needle at 668 cm⁻¹. Calculated for 298 K with one constant for both states, and drawn as a machine with a window of 0.4 cm⁻¹ would show it. The thin lines around the needle are the teeth of the two hills. Chapter 1 has a measured record of this band.
+The bend of carbon dioxide with its needle at 668 cm⁻¹. Calculated for 298 K with one constant for both states, and drawn as a machine with a window of 0.4 cm⁻¹ would show it. Below stands the same band, twenty times higher, so that the teeth of the two hills can be seen. Chapter 1 has a measured record of this band.
 :::
 
 What is different? The packet of turn is the same. But now the molecule *bends*. The carbon atom goes to one side and the oxygen atoms to the other, across the axis. Such a bend can go up and down, or left and right, and both together make a circle, like a rope that two children swing. A circle has a turn in it. So the bend itself can take the packet of the photon, and the end-over-end turning stays as it was (@fig:hcl-along-across).

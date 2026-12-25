@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure p5-05-check-which-pair from figs/P5/p5-05-check-which-pair.py, function draw; fig:hcl-check-pair -->
-<metadata id="m3-figure">{"name": "p5-05-check-which-pair", "source": "figs/P5/p5-05-check-which-pair.py", "function": "draw", "labels": ["fig:hcl-check-pair"], "sha256": "c4d35b9ce109e1c58e27f560e34f7efd11d1b0929a0faf920d3a5d8df26a492b", "kind": "drawing", "alt": "A table with three pairs of lines. R(3) at 2963.30 and P(4) at 2798.95, difference 164.35. R(3) and P(5) at 2775.77, difference 187.53. R(3) and R(4) at 2981.02, difference 17.72."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-check-which-pair", "source": "figs/P5/p5-05-check-which-pair.py", "function": "draw", "labels": ["fig:hcl-check-pair"], "sha256": "ff8efa7bba8376897c215de6ef89f273ab4d525f8f468a0956bac5d025331547", "kind": "drawing", "alt": "A table with three pairs of lines. R(3) at 2963.30 and P(4) at 2798.95, difference 164.35. R(3) and P(5) at 2775.77, difference 187.53. R(3) and R(4) at 2981.02, difference 17.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

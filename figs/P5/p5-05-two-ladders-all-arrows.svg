@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.57pt" height="252.27pt" viewBox="0 0 373.57 252.27">
 <!-- figure p5-05-two-ladders-all-arrows from figs/P5/p5-05-two-ladders-all-arrows.py, function draw; fig:hcl-all-arrows -->
-<metadata id="m3-figure">{"name": "p5-05-two-ladders-all-arrows", "source": "figs/P5/p5-05-two-ladders-all-arrows.py", "function": "draw", "labels": ["fig:hcl-all-arrows"], "sha256": "4c06518317d75a85d74a7be2d7602e7b905e6ad5f6a8ed6327ddd87dfd6084c0", "kind": "energy-profile", "alt": "Two ladders of turning levels with growing distances, one above the other, with J = 0 to 4. On the left four dashed arrows P(4) to P(1), each to a level with J smaller by one. On the right four solid arrows R(0) to R(3), each to a level with J larger by one. In the middle there is no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-two-ladders-all-arrows", "source": "figs/P5/p5-05-two-ladders-all-arrows.py", "function": "draw", "labels": ["fig:hcl-all-arrows"], "sha256": "d83a3c8f72131d4c457724046cbb452f0a32da57f37621ba867d6e05747ba7d1", "kind": "energy-profile", "alt": "Two ladders of turning levels with growing distances, one above the other, with J = 0 to 4. On the left four dashed arrows P(4) to P(1), each to a level with J smaller by one. On the right four solid arrows R(0) to R(3), each to a level with J larger by one. In the middle there is no arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

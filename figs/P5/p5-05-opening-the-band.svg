@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p5-05-opening-the-band from figs/P5/p5-05-opening-the-band.py, function draw; fig:hcl-opening -->
-<metadata id="m3-figure">{"name": "p5-05-opening-the-band", "source": "figs/P5/p5-05-opening-the-band.py", "function": "draw", "labels": ["fig:hcl-opening"], "sha256": "bfd486bef05317cfcba3b870463758a1c039d9a2e349f53406a2f14a8bba6547", "kind": "spectrum", "alt": "A pen curve from 2656 to 3127 waves in a centimetre that hangs down in many narrow gaps. The gaps stand in pairs, a deep one and a less deep one to its left. They form two hills that hang down, with an empty place near 2886 between them."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-opening-the-band", "source": "figs/P5/p5-05-opening-the-band.py", "function": "draw", "labels": ["fig:hcl-opening"], "sha256": "20b8575d16b83746161d976559cf4cf2c291a6605c0390148809e6f921e2aa8b", "kind": "spectrum", "alt": "A pen curve from 2656 to 3127 waves in a centimetre that hangs down in many narrow gaps. The gaps stand in pairs, a deep one and a less deep one to its left. They form two hills that hang down, with an empty place near 2886 between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

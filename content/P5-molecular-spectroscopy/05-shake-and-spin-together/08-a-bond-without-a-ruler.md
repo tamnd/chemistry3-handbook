@@ -73,7 +73,7 @@ The table of Huber and Herzberg gives the constants of the valley, and the numbe
 The largest difference is in the middle of the band. The table lists only two terms of the shaking, and a third one makes up for the rest (Chapter 4). In the length you should be within 0.1 pm with a computer. With a ruler on the printed band of @fig:hcl-opening, 1 pm is a good result.
 
 ::: figure fig:hcl-data-rest {fig=p5-05-data-fit-and-rest width=1}
-What is left of each light line when one takes away the place from a fit with four constants. All rests are smaller than 0.007 cm⁻¹. The band is 393 cm⁻¹ wide, so on this scale it would need a sheet of three kilometres.
+What is left of each light line when one takes away the place from a fit with four constants. All rests are smaller than 0.007 cm⁻¹. The band is 393 cm⁻¹ wide, so in this scale it would need a sheet of paper nearly 800 metres high.
 :::
 
 **What the data say.** The bond at the floor of the valley is 127.47 pm long. The heavy twins give 127.47 as well.

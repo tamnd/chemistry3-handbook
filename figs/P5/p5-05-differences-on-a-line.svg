@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p5-05-differences-on-a-line from figs/P5/p5-05-differences-on-a-line.py, function draw; fig:hcl-straight -->
-<metadata id="m3-figure">{"name": "p5-05-differences-on-a-line", "source": "figs/P5/p5-05-differences-on-a-line.py", "function": "draw", "labels": ["fig:hcl-straight"], "sha256": "77400ed2611429e92127af86613aaa1b5e66920fd3c261be7b6946de17a6239c", "kind": "graph", "alt": "The differences of pairs of lines against J plus one half, from 0 to 10. Nine filled points of the lower ladder rise from 63 to 393 on a line. Eight open rings of the upper ladder rise from 61 to 342 on a line that is a little less steep."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-differences-on-a-line", "source": "figs/P5/p5-05-differences-on-a-line.py", "function": "draw", "labels": ["fig:hcl-straight"], "sha256": "6b4ba3898b6ad861df2a25b81d305060e512e0b09e37e2a7957726723f5ddd73", "kind": "graph", "alt": "The differences of pairs of lines against J plus one half, from 0 to 10. Nine filled points of the lower ladder rise from 63 to 393 on a line. Eight open rings of the upper ladder rise from 61 to 342 on a line that is a little less steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

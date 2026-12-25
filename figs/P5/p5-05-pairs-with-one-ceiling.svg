@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-05-pairs-with-one-ceiling from figs/P5/p5-05-pairs-with-one-ceiling.py, function draw; fig:hcl-ceiling -->
-<metadata id="m3-figure">{"name": "p5-05-pairs-with-one-ceiling", "source": "figs/P5/p5-05-pairs-with-one-ceiling.py", "function": "draw", "labels": ["fig:hcl-ceiling"], "sha256": "a1cedf06e648981064392a6a1a621dfebdbe7a54ee24f72a337d0af6793f628f", "kind": "energy-profile", "alt": "Two arrows end on the level J = 1 of the upper ladder. R(0) with 2906.25 starts from J = 0 of the lower ladder and P(2) with 2843.63 from J = 2. A double arrow between the lower levels 0 and 2 says: the difference, 62.62."}</metadata>
+<metadata id="m3-figure">{"name": "p5-05-pairs-with-one-ceiling", "source": "figs/P5/p5-05-pairs-with-one-ceiling.py", "function": "draw", "labels": ["fig:hcl-ceiling"], "sha256": "be2276aa27bf56a073466b61cac16ab2f95012fa914cb65c3c39bace48308bb3", "kind": "energy-profile", "alt": "Two arrows end on the level J = 1 of the upper ladder. R(0) with 2906.25 starts from J = 0 of the lower ladder and P(2) with 2843.63 from J = 2. A double arrow between the lower levels 0 and 2 says: the difference, 62.62."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,7 +148,7 @@
 <path fill="#9a3412" stroke-width="1.017" stroke="#9a3412" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0, -0.998, -0.998, 0, 95.045, 52.532)"/>
 <path fill="none" stroke-width="1.494" stroke="#1d4ed8" stroke-miterlimit="10" d="M 187.23 -182.87 L 187.23 -47.72 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="#1d4ed8" stroke-width="1.017" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0, -0.998, -0.998, 0, 181.91, 52.532)"/>
-<path fill="none" stroke-width="0.797" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 260.71 -182.87 L 306.97 -182.87 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
+<path fill="none" stroke-width="0.797" stroke="#c9ced6" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 292 -182.87 L 306.97 -182.87 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="1.594" stroke="#0f766e" stroke-miterlimit="10" d="M 300.16 -178.29 L 300.16 -136.81 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="#0f766e" stroke-width="1.049" stroke="#0f766e" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0, 0.998, 0.998, 0, 294.562, 177.939)"/>
 <path fill="#0f766e" stroke-width="1.049" stroke="#0f766e" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0, -0.998, -0.998, 0, 294.562, 141.48)"/>
