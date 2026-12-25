@@ -1,0 +1,11 @@
+key: wikipediaphotodiode2026
+type: web
+title: "Photodiode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Photodiode
+accessed: 2026-12-24
+open: true
+note: "The pair of electron and hole, the field that parts them, the dark current, and the range of silicon from 190 to 1100 nm."
+uses:
+  A3/01: "The range of silicon."
