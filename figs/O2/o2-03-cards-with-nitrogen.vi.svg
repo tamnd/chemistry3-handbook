@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-03-cards-with-nitrogen from figs/O2/o2-03-cards-with-nitrogen.py, function slips; fig:imi-cards -->
-<metadata id="m3-figure">{"name": "o2-03-cards-with-nitrogen", "source": "figs/O2/o2-03-cards-with-nitrogen.py", "function": "slips", "labels": ["fig:imi-cards"], "sha256": "9b9667011dc621024733979c93f866fce3c8caff4dd2d6a8b13be04670a37841", "kind": "drawing", "sidecar": "ca462347a853a03bc33088dab6c360f36a0076e19efa3aded75cde42b9804ddc", "alt": "Slips of paper. First set: CH3-CH with two ticks, O with two ticks, CH3CH2CH2-N with two ticks, and two slips H with one tick each. Second set: CH3-C-CH3 with two ticks, and a ring piece of morpholine with N and one tick."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-cards-with-nitrogen", "source": "figs/O2/o2-03-cards-with-nitrogen.py", "function": "slips", "labels": ["fig:imi-cards"], "sha256": "61e6df61d9f0fefdc25b9c2ee3904d347454f8b94db54be0de4c4ef6cc70cd88", "kind": "drawing", "sidecar": "ca462347a853a03bc33088dab6c360f36a0076e19efa3aded75cde42b9804ddc", "alt": "Slips of paper. First set: CH3-CH with two ticks, O with two ticks, CH3CH2CH2-N with two ticks, and two slips H with one tick each. Second set: CH3-C-CH3 with two ticks, and a ring piece of morpholine with N and one tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

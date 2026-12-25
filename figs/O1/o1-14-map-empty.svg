@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure o1-14-map-empty from figs/O1/o1-14-map-empty.py, function map_empty; fig:map-empty -->
-<metadata id="m3-figure">{"name": "o1-14-map-empty", "source": "figs/O1/o1-14-map-empty.py", "function": "map_empty", "labels": ["fig:map-empty"], "sha256": "c631b341692369d74cb456843459716a2e677dad0f898f54b00c0c973a47ee54", "kind": "drawing", "alt": "Ten boxes with no arrows between them. On top stands alkyne. In the middle row stand alkane, alkene and the family with C=O, and epoxide a little lower. Below stand the leaf with N, S or CN, haloalkane and alcohol. At the foot stand diene and ether."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-map-empty", "source": "figs/O1/o1-14-map-empty.py", "function": "map_empty", "labels": ["fig:map-empty"], "sha256": "d16de07ffe51000e7a6b7efca262014c2a6a71662d2e5cb2ecca99c8f3840b11", "kind": "drawing", "alt": "Ten boxes with no arrows between them. On top stands alkyne. In the middle row stand alkane, alkene and the family with C=O, and epoxide a little lower. Below stand the leaf with N, S or CN, haloalkane and alcohol. At the foot stand diene and ether."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

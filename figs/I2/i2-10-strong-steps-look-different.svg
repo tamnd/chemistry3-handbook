@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-10-strong-steps-look-different from figs/I2/i2-10-strong-steps-look-different.py, function strong; fig:stb-strong-steps -->
-<metadata id="m3-figure">{"name": "i2-10-strong-steps-look-different", "source": "figs/I2/i2-10-strong-steps-look-different.py", "function": "strong", "labels": ["fig:stb-strong-steps"], "sha256": "97556c5b2c977ca2cd35762a99ec6a685665fbfbaae333079fe6913be0ad95a8", "kind": "graph", "alt": "Four curves over a lower axis from 10 to the power of minus 10 to minus 2. The hill for one en is 67 percent high and the hill for two 81 percent. They stand almost beside each other."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-strong-steps-look-different", "source": "figs/I2/i2-10-strong-steps-look-different.py", "function": "strong", "labels": ["fig:stb-strong-steps"], "sha256": "e9ccc5f501008b694aea8a0fb78bf0a4ca652ec35ec12ba87550583cd569164a", "kind": "graph", "alt": "Four curves over a lower axis from 10 to the power of minus 10 to minus 2. The hill for one en is 67 percent high and the hill for two 81 percent. They stand almost beside each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

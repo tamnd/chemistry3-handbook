@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o2-03-retinal-turns from figs/O2/o2-03-retinal-turns.py, function turns; fig:imi-retinal-turns -->
-<metadata id="m3-figure">{"name": "o2-03-retinal-turns", "source": "figs/O2/o2-03-retinal-turns.py", "function": "turns", "labels": ["fig:imi-retinal-turns"], "sha256": "f372b0ed5943466bd512a545d4b62c98814183a94ccf071b58e5a06a1709f5aa", "kind": "molecule-3d", "alt": "Two models of the chain of retinal, one above the other, with the ring at the same place on the left. Above: the bent form of the crystal, with an angle of 41 degrees at the bond 11-12, and 10.0 angstroms from the ring to the end of the chain. Below: the stretched form, with 180 degrees and 11.1 angstroms. The bond 11-12 has a coloured band behind it, and the end of the chain is at another place."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-retinal-turns", "source": "figs/O2/o2-03-retinal-turns.py", "function": "turns", "labels": ["fig:imi-retinal-turns"], "sha256": "8b663ad0bdf43d701885d9efc823b4239847bc6e777369ef27a89238d5a29858", "kind": "molecule-3d", "alt": "Two models of the chain of retinal, one above the other, with the ring at the same place on the left. Above: the bent form of the crystal, with an angle of 41 degrees at the bond 11-12, and 10.0 angstroms from the ring to the end of the chain. Below: the stretched form, with 180 degrees and 11.1 angstroms. The bond 11-12 has a coloured band behind it, and the end of the chain is at another place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
