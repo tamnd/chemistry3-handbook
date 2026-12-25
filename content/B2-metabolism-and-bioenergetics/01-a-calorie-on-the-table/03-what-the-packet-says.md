@@ -67,7 +67,7 @@ The flame and the body have the same start here and not the same end. This is no
 
 A label has limits, and they are of two kinds. The first one is rounding. "Fat 6 g" can be anything between 5.5 and 6.5 g. The factors are round, too, and they stand for whole families of substances. A good label and a good measurement may differ by some percent, and nobody has made a mistake.
 
-The second one is what kind of number it is. It says how much heat belongs to the way from this food and oxygen to carbon dioxide, water and urea. It does not say if a food is good for anybody, and this book does not say it either. A wooden spoon would get a large number as well, because wood is mostly made of cousins of starch, and it burns well. A number of kilojoules is a number of physics.
+The second one is what kind of number it is. It says how much heat belongs to the way from this food and oxygen to carbon dioxide, water and urea. It does not say if a food is good for anybody, and this book does not say it either. A wooden spoon would get a large number as well, because wood is mostly made of cousins of starch, and it burns well. Kilojoules belong to physics.
 
 ::: check chk:nut-label
 @fig:nut-check-label has the labels of three invented foods. One of the three energies is wrong.

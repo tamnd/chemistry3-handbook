@@ -76,7 +76,7 @@ The seven differences are, from top to bottom, −0.4, −1.1, +0.8, +1.7, −0.
 
 The two largest misses, −1.1 and +1.7 percent, belong to 3 and to 4 days. The line with 46 days does not miss at all. Single days are much worse. For one of the men, the report has days that miss by 6.5 percent on one side and by 9.1 percent on the other. A man does not close his books at midnight. He may be a little warmer in the evening than in the morning, and he can use today what he ate yesterday.
 
-The 41 days of rest have a mean of 2246 kcal, or 9.40 MJ in a day. Divided by 86 400 s this is 109 W.
+The 41 days of rest have a mean of 2247 kcal, or 9.40 MJ in a day. Divided by 86 400 s this is 109 W.
 
 ## What your result rules out
 

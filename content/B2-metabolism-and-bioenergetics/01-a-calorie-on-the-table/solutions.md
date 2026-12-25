@@ -166,7 +166,7 @@ Write the equation for one $\ce{CH2}$: it takes 1.5 molecules of $\ce{O2}$ and g
 :::
 
 ::: solution exr:nut-why-the-same
-1. $\ce{CH2 + 1.5 O2 -> CO2 + H2O}$. Each link has two C–H pairs of its own. It has a neighbour on each side and shares each of these two pairs with it, so one C–C pair falls to each link.
+1. $\ce{CH2 + 1.5 O2 -> CO2 + H2O}$. Each link has two $\ce{C-H}$ pairs of its own. It has a neighbour on each side and shares each of these two pairs with it, so one $\ce{C-C}$ pair falls to each link.
 2. For a link it is 3 pairs in the oxygen, 3 in the fuel, and $4 + 2 = 6$ in the products. Divided by 1.5 this is 2, 2 and 4.
 3. The two pairs of the fuel cost $2 \times (2 \times 416 + 346)/3 = 785$ kJ. So the heat is $4 \times 433 - 2 \times 249 - 785 = 449$ kJ.
 4. $(9978 - 16 \times 44)/23 = 9274/23 = 403$ kJ. The estimate is too high by 11 percent. Mean energies of pairs in gases can do no better for a solid with an acid group.

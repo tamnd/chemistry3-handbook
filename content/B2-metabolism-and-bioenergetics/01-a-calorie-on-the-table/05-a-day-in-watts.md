@@ -55,12 +55,12 @@ $$ \Delta T = \frac{10\,000\ \mathrm{kJ}}{70\ \mathrm{kg} \times 3.5\ \mathrm{kJ
 :::
 
 ::: figure fig:nut-heat-must-leave {fig=b2-01-heat-must-leave width=1}
-A computed curve: 70 kg with 116 W and no way out for the heat. The line has no person in it, only a number of kilograms.
+A computed curve: 70 kg with 116 W and no way out for the heat. The line has no person in it, only kilograms.
 :::
 
 In an hour the line of @fig:nut-heat-must-leave climbs by 1.7 K. So the skin, the breath and the water of the skin are no detail. They carry 116 joules away in each second. An animal that is large has little skin for its mass, and one that is small has much. This is why an elephant and a mouse have different troubles, and B15 will ask them both.
 
-There is one more thing in this heat. It cannot be used again. Heat at 37 °C in a room at 20 °C can drive only a very poor engine, and a body has no such engine at all. The stairs of @fig:nut-many-steps have to be used *before* the energy has become heat. How does a cell hold on to a part of a step? This is the question of Chapter 2.
+There is one more thing in this heat. It cannot be used again. Heat at 37 °C in a room at 20 °C can drive only a poor engine, and a body has no such engine at all. The stairs of @fig:nut-many-steps have to be used *before* the energy has become heat. How does a cell hold on to a part of a step? This is the question of Chapter 2.
 
 ## In front of the door {#sec:nut-map}
 
