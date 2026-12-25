@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-02-lab-one-red-lamp from figs/F5/f5-02-break.py, function one_red; fig:tst-lab-red -->
-<metadata id="m3-figure">{"name": "f5-02-lab-one-red-lamp", "source": "figs/F5/f5-02-break.py", "function": "one_red", "labels": ["fig:tst-lab-red"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "The first red lamp of the laboratory. It belongs to the copy d. Its line has three marked parts: the input NaCl, what came, 26.018 with one C and one N, and what was wanted, 58.440 with one Cl and one Na."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-lab-one-red-lamp", "source": "figs/F5/f5-02-break.py", "function": "one_red", "labels": ["fig:tst-lab-red"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "alt": "The first red lamp of the laboratory. It belongs to the copy d. Its line has three marked parts: the input NaCl, what came, 26.018 with one C and one N, and what was wanted, 58.440 with one Cl and one Na."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

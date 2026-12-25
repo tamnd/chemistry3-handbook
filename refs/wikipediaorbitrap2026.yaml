@@ -1,0 +1,11 @@
+key: wikipediaorbitrap2026
+type: web
+title: "Orbitrap"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Orbitrap
+accessed: 2026-12-25
+open: true
+note: "Read in part. Resolving powers between 60,000 and 280,000 at 400, the time of 768 ms, and how the resolution grows with the time. The papers that the page cites were not opened."
+uses:
+  A3/10: "What a trap reaches, and what it costs in time."

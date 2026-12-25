@@ -1,0 +1,14 @@
+key: erisman2008
+type: article
+title: "How a century of ammonia synthesis changed the world"
+authors: [Jan Willem Erisman, Mark A. Sutton, James Galloway, Zbigniew Klimont, Wilfried Winiwarter]
+journal: "Nature Geoscience"
+volume: 1
+pages: 636-639
+year: 2008
+doi: 10.1038/ngeo325
+accessed: 2026-12-24
+open: false
+note: "The paper itself was not opened. Its number was read on the page of Our World in Data (ritchie2017)."
+uses:
+  F6/12: "The share of people who were fed by nitrogen from ammonia works in 2008."

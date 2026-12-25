@@ -10,7 +10,7 @@ pages: "894-899"
 doi: 10.1289/ehp.7688
 accessed: 2026-12-24
 open: true
-note: "For Chapter 10 we read the summary, for Chapter 14 also parts of the text."
+note: "We read the summary, not the paper."
 uses:
   E2/10: "Seven studies with 1333 children: lead in the blood and the results of tests."
   E2/14: "The points that children lose between three pairs of values, with their ranges."

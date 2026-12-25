@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-07-laser-as-a-ruler from figs/F5/f5-07-mirror.py, function ruler; fig:fou-laser -->
-<metadata id="m3-figure">{"name": "f5-07-laser-as-a-ruler", "source": "figs/F5/f5-07-mirror.py", "function": "ruler", "labels": ["fig:fou-laser"], "sha256": "1240af893c2c9f7966cd31d63decad72dfc366bd0b1d57d2e5c21da3ffb14486", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Two records against time. Above, a red wave whose swings get longer in the middle, because the mirror goes slower there. At each upward passage through zero stands a mark. Below, the infrared record, read with a dot at each mark. The marks are unevenly spaced in time."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-laser-as-a-ruler", "source": "figs/F5/f5-07-mirror.py", "function": "ruler", "labels": ["fig:fou-laser"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Two records against time. Above, a red wave whose swings get longer in the middle, because the mirror goes slower there. At each upward passage through zero stands a mark. Below, the infrared record, read with a dot at each mark. The marks are unevenly spaced in time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
