@@ -1,0 +1,48 @@
+# O3, chapter 8. How much richer in carbon-13 the rest is: R/R0 = (1 - f)^(1/KIE - 1), eq:kie-what-is-left. At the start 1,070 of 100,000 carbon atoms of
+# a place are carbon-13. The still picture is figs/O3/o3-08-the-rest-gets-richer.py.
+inputs:
+  - key: kie
+    label: {en: "Effect of carbon-13 at the busy place", vi: "Hiệu ứng của carbon-13 tại vị trí phản ứng"}
+    min: 1
+    max: 1.05
+    step: 0.001
+    start: 1.022
+  - key: part
+    label: {en: "Part that has reacted, percent", vi: "Phần đã phản ứng, phần trăm"}
+    min: 0
+    max: 99
+    step: 1
+    start: 50
+readout:
+  - key: rich
+    label: {en: "R/R₀ in the rest", vi: "R/R₀ trong phần còn lại"}
+    digits: 3
+  - key: count
+    label: {en: "Carbon-13 at this place, in 100,000 molecules of the rest", vi: "Carbon-13 tại vị trí này, trong 100.000 phân tử còn lại"}
+    digits: 0
+say:
+  none:
+    en: "Without an effect the rest stays as it was, also at the end."
+    vi: "Không có hiệu ứng thì phần còn lại vẫn như cũ, kể cả lúc cuối."
+  start:
+    en: "Nothing has reacted. The two lines have the same height."
+    vi: "Chưa có gì phản ứng. Hai vạch cao bằng nhau."
+  half:
+    en: "The rest is a bit richer. In a spectrum the difference would be hard to see."
+    vi: "Phần còn lại giàu hơn một chút. Trong một phổ sự khác nhau này khó thấy."
+  end:
+    en: "Only a small rest is left. Now the heavy isotope has gathered there, and the curve goes up steeply."
+    vi: "Chỉ còn lại một phần nhỏ. Lúc này đồng vị nặng đã dồn lại ở đó, và đường cong đi lên dốc."
+checks:
+  - in: {kie: 1.022, part: 50}
+    out: {rich: 1.01503285, count: 1085.910479163, say: half}
+  - in: {kie: 1.022, part: 0}
+    out: {rich: 1, count: 1070.0, say: start}
+  - in: {kie: 1.022, part: 98}
+    out: {rich: 1.087859328, count: 1162.916228944, say: end}
+  - in: {kie: 1, part: 99}
+    out: {rich: 1, count: 1070.0, say: none}
+  - in: {kie: 1.05, part: 99}
+    out: {rich: 1.245197085, count: 1328.874433998, say: end}
+  - in: {kie: 1.019, part: 98}
+    out: {rich: 1.075668715, count: 1150.034394126, say: end}

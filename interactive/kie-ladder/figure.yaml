@@ -1,0 +1,68 @@
+# O3, chapter 8. The lowest floors of C-H and C-D at the start and on the pass. The gap is half the difference of the two wavenumbers, and 1 cm⁻¹ is
+# 0.01196266 kJ/mol. All other vibrations are left out, as in eq:kie-zero-point; the height of the hill is a model. The still picture is
+# figs/O3/o3-08-gap-gone-at-the-pass.py.
+inputs:
+  - key: high
+    label: {en: "Wavenumber of the stretch with H, cm⁻¹", vi: "Số sóng của dao động giãn với H, cm⁻¹"}
+    min: 2000
+    max: 3600
+    step: 50
+    start: 2900
+  - key: low
+    label: {en: "Wavenumber of the stretch with D, cm⁻¹", vi: "Số sóng của dao động giãn với D, cm⁻¹"}
+    min: 1600
+    max: 2700
+    step: 50
+    start: 2100
+  - key: temp
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -50
+    max: 200
+    step: 25
+    start: 25
+  - key: left
+    label: {en: "Share of the gap that is still there on the pass, percent", vi: "Phần của khoảng cách còn lại trên đèo, phần trăm"}
+    min: 0
+    max: 100
+    step: 10
+    start: 0
+readout:
+  - key: gap
+    label: {en: "Gap at the start", vi: "Khoảng cách lúc đầu"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: more
+    label: {en: "The climb of D is longer by", vi: "Quãng leo của D dài hơn"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: ratio
+    label: {en: "H is faster than D by the factor", vi: "H nhanh hơn D theo hệ số"}
+    digits: 2
+say:
+  odd:
+    en: "These two numbers do not fit to one bond. With H and D on the same spring the second number is 0.70 to 0.80 of the first."
+    vi: "Hai số này không hợp với cùng một liên kết. Với H và D trên cùng một lò xo, số thứ hai bằng 0,70 đến 0,80 số thứ nhất."
+  full:
+    en: "The gap is gone on the pass. This is the largest effect that the simple law allows."
+    vi: "Trên đèo khoảng cách đã mất. Đây là hiệu ứng lớn nhất mà định luật đơn giản cho phép."
+  part:
+    en: "A part of the gap is still there on the pass. The two climbs come nearer to each other, and the effect gets smaller."
+    vi: "Một phần khoảng cách vẫn còn trên đèo. Hai quãng leo gần bằng nhau hơn, và hiệu ứng nhỏ đi."
+  none:
+    en: "The gap is the same at the start and on the pass. Both climbs are equal, and there is no effect."
+    vi: "Khoảng cách lúc đầu và trên đèo bằng nhau. Hai quãng leo bằng nhau, và không có hiệu ứng."
+checks:
+  - in: {high: 2900, low: 2100, temp: 25, left: 0}
+    out: {gap: 4.785064, more: 4.785064, ratio: 6.891391829, say: full}
+  - in: {high: 2900, low: 2100, temp: -50, left: 0}
+    out: {gap: 4.785064, more: 4.785064, ratio: 13.18436511, say: full}
+  - in: {high: 2900, low: 2100, temp: 25, left: 100}
+    out: {gap: 4.785064, more: 0, ratio: 1, say: none}
+  - in: {high: 2900, low: 2100, temp: 200, left: 50}
+    out: {gap: 4.785064, more: 2.392532, ratio: 1.837065801, say: part}
+  - in: {high: 3600, low: 2650, temp: 25, left: 0}
+    out: {gap: 5.6822635, more: 5.6822635, ratio: 9.89667926, say: full}
+  - in: {high: 2000, low: 2700, temp: 25, left: 0}
+    out: {gap: -4.186931, more: -4.186931, ratio: 0.184706179, say: odd}
+  - in: {high: 3600, low: 1600, temp: -50, left: 0}
+    out: {gap: 11.96266, more: 11.96266, ratio: 631.172477794, say: odd}
