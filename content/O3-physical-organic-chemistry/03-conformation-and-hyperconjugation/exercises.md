@@ -74,7 +74,7 @@ For @exr:eth-shares-from-a-mean. All numbers are a model.
 :::
 
 ::: exercise exr:eth-third-rule {level=2 kind=derivation}
-@fig:eth-problem-three shows the two rules of @ex:eth-two-splits and a third one, C. All ethanes without loans are a model.
+@fig:eth-problem-three shows the two rules of @ex:eth-two-splits and a third one, C. The levels of the ethane without loans are a model.
 
 1. Read the levels of rule C, and compute the push and the lost loan.
 2. Make up a rule D by which push and lost loan are equal. How many such rules are there?
