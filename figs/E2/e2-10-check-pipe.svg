@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e2-10-check-pipe from figs/E2/e2-10-pipes.py, function check; fig:hgm-check-pipe -->
-<metadata id="m3-figure">{"name": "e2-10-check-pipe", "source": "figs/E2/e2-10-pipes.py", "function": "check", "labels": ["fig:hgm-check-pipe"], "sha256": "5e7c4ef3903b398e548a4df15291c515fc4cd83fb0edb946eb4ea3cc8001c0f1", "kind": "drawing", "alt": "Two pictures of the same wall of a lead pipe. Left: a thick skin on the metal, triangles in the water and one red dot. Right: the skin has gaps, there are no triangles, and 13 red dots are in the water."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-check-pipe", "source": "figs/E2/e2-10-pipes.py", "function": "check", "labels": ["fig:hgm-check-pipe"], "sha256": "76973a2bdc2a2d3e7e96e51cc0a4c43e06180079f5f08f250e3dc3a8392cba8e", "kind": "drawing", "alt": "Two pictures of the same wall of a lead pipe. Left: a thick skin on the metal, triangles in the water and one red dot. Right: the skin has gaps, there are no triangles, and 13 red dots are in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-10-metals-on-the-table from figs/E2/e2-10-places.py, function metals; fig:hgm-table -->
-<metadata id="m3-figure">{"name": "e2-10-metals-on-the-table", "source": "figs/E2/e2-10-places.py", "function": "metals", "labels": ["fig:hgm-table"], "sha256": "9fe0d38a99782a9dfa352e1396baa19ed6829f5541951541b036882a72f2c82f", "kind": "drawing", "alt": "A small periodic table with four coloured cells: iron in group 8, arsenic in group 15 below phosphorus, mercury in group 12 and lead in group 14 of the sixth row. Below, four rows with the forms: iron as rust or as the ion with two charges; arsenic as arsenate or arsenite; mercury as sulfide, as metal, as ion and with a methyl group; lead as carbonate or phosphate and as ion."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-metals-on-the-table", "source": "figs/E2/e2-10-places.py", "function": "metals", "labels": ["fig:hgm-table"], "sha256": "fc73ee363519330c871c279d4c33c7d884bbc92706d285dc9e1577c9e8951a67", "kind": "drawing", "alt": "A small periodic table with four coloured cells: iron in group 8, arsenic in group 15 below phosphorus, mercury in group 12 and lead in group 14 of the sixth row. Below, four rows with the forms: iron as rust or as the ion with two charges; arsenic as arsenate or arsenite; mercury as sulfide, as metal, as ion and with a methyl group; lead as carbonate or phosphate and as ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

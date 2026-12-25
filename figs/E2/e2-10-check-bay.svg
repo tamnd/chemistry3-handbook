@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure e2-10-check-bay from figs/E2/e2-10-places.py, function bay; fig:hgm-check-bay -->
-<metadata id="m3-figure">{"name": "e2-10-check-bay", "source": "figs/E2/e2-10-places.py", "function": "bay", "labels": ["fig:hgm-check-bay"], "sha256": "9fe0d38a99782a9dfa352e1396baa19ed6829f5541951541b036882a72f2c82f", "kind": "drawing", "alt": "A bay from above with a factory on its shore and four places. A, close to the factory, 900 milligrams per kilogram. B, a little further, 300. C, further out, 60. D, at the mouth of the bay, 8. The numbers are invented."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-check-bay", "source": "figs/E2/e2-10-places.py", "function": "bay", "labels": ["fig:hgm-check-bay"], "sha256": "a4033a44093ba7822174f89dbe5be226f2e7f29cc69ee2f08f6e79f0c6706b6d", "kind": "drawing", "alt": "A bay from above with a factory on its shore and four places. A, close to the factory, 900 milligrams per kilogram. B, a little further, 300. C, further out, 60. D, at the mouth of the bay, 8. The numbers are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,15 +114,15 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#be123c" stroke-miterlimit="10" d="M 217.8 -81.72 C 217.8 -80.07 216.46 -78.73 214.81 -78.73 C 213.16 -78.73 211.82 -80.07 211.82 -81.72 C 211.82 -83.37 213.16 -84.71 214.81 -84.71 C 216.46 -84.71 217.8 -83.37 217.8 -81.72 Z M 217.8 -81.72 " transform="matrix(0.995, 0, 0, -0.995, -5.455, 2.544)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#be123c" stroke-miterlimit="10" d="M 326.31 -106.13 C 326.31 -104.48 324.97 -103.14 323.32 -103.14 C 321.67 -103.14 320.33 -104.48 320.33 -106.13 C 320.33 -107.78 321.67 -109.12 323.32 -109.12 C 324.97 -109.12 326.31 -107.78 326.31 -106.13 Z M 326.31 -106.13 " transform="matrix(0.995, 0, 0, -0.995, -5.455, 2.544)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="10.336" y="117.103"/>
-<use xlink:href="#glyph-0-1" x="13.102" y="117.103"/>
-<use xlink:href="#glyph-0-2" x="17.181" y="117.103"/>
-<use xlink:href="#glyph-0-3" x="21" y="117.103"/>
-<use xlink:href="#glyph-0-4" x="23.821" y="117.103"/>
-<use xlink:href="#glyph-0-5" x="28.318" y="117.103"/>
+<use xlink:href="#glyph-0-0" x="10.336" y="148.167"/>
+<use xlink:href="#glyph-0-1" x="13.102" y="148.167"/>
+<use xlink:href="#glyph-0-2" x="17.181" y="148.167"/>
+<use xlink:href="#glyph-0-3" x="21" y="148.167"/>
+<use xlink:href="#glyph-0-4" x="23.821" y="148.167"/>
+<use xlink:href="#glyph-0-5" x="28.318" y="148.167"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="31.772" y="117.103"/>
+<use xlink:href="#glyph-0-6" x="31.772" y="148.167"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="70.219" y="83.359"/>

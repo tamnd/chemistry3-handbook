@@ -11,7 +11,6 @@ When you know the end of a story, each step looks plain. But the people in Minam
 The cards tell what happened, in the order in which it happened. What they say is short, and behind each line there are people who lost much. Read them in this way, and make no game of winners out of it. Somebody who does not want to go on can stop at any card.
 
 <!-- chb:allow H003 the metals are named here only in the text of the cards; the lab uses two sheets of paper and no substance -->
-<!-- chb:allow H004 the water is the waste water of the story on the cards; nobody uses water in this lab -->
 ::: lab lab:hgm-what-was-known (Twelve cards) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 **Before you start.** Lay one sheet over the table so that you see only card 1. On the other sheet draw four columns: card, what I know, what I would do, what it costs if I am wrong.
@@ -33,13 +32,13 @@ The cards tell what happened, in the order in which it happened. What they say i
 | 3 | end of May 1956 | The town forms a committee. The first idea is an infection. The homes of the ill are disinfected. |
 | 4 | summer 1956 | People say that the cats near these homes have been ill for years. |
 | 5 | 4 November 1956 | The group of the university says: rather a poisoning by a heavy metal, and it comes mainly with fish and shellfish. It does not know which metal. |
-| 6 | 1957 | The waste water of the factory has many metals in it. Manganese, thallium and selenium are proposed, one after the other. |
+| 6 | 1957 | What the factory sends out through its pipe has many metals in it. Manganese, thallium and selenium are proposed, one after the other. |
 | 7 | March 1958 | A doctor from Britain on a visit says that the signs are like those of organic mercury. |
-| 8 | September 1958 | The factory leads its waste water into the river, and no longer into the harbour. Later people fall ill in other villages along the coast. |
+| 8 | September 1958 | The factory leads its waste into the river, and no longer into the harbour. Later people fall ill in other villages along the coast. |
 | 9 | February 1959 | There is much mercury in fish, shellfish and mud. At the mouth of the canal it is 2 kg in a tonne of mud, and less with the distance. |
-| 10 | October 1959 | A doctor of the factory has a test of his own that points at the waste water. The firm tells nobody and ends his work. *You know this card only if you are the manager.* |
+| 10 | October 1959 | A doctor of the factory has a test of his own that points at the waste of the factory. The firm tells nobody and ends his work. *You know this card only if you are the manager.* |
 | 11 | 12 November 1959 | A committee of the ministry says: some organic compound of mercury, eaten with fish and shellfish. It names no factory. |
-| 12 | 19 December 1959 | The factory opens a plant for its waste water with a ceremony. Most people believe that the matter is closed. |
+| 12 | 19 December 1959 | The factory opens a plant that cleans its waste with a ceremony. Most people believe that the matter is closed. |
 
 The dates are from [@minamata2002] and [@wikipediaminamatadisease2026].
 

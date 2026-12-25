@@ -157,7 +157,7 @@ def check(c):
 def model(c):
     page(c, FULL, 2.6)
     mol, xyz = level()
-    s, at, turn, tilt = 1.12, (6.73, 3.7), 20, 10
+    s, at, turn, tilt = 1.12, (6.73, 3.95), 20, -40
     models.molecule(c, mol, turn=turn, tilt=tilt, scale=s, at=at, xyz=xyz)
 
     def spot(i):

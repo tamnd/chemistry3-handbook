@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e2-10-check-form from figs/E2/e2-10-molecules.py, function check; fig:hgm-check-form -->
-<metadata id="m3-figure">{"name": "e2-10-check-form", "source": "figs/E2/e2-10-molecules.py", "function": "check", "labels": ["fig:hgm-check-form"], "sha256": "12bdf5b0768cdb5c7d3a39231aeebd8a0ce5366165e9aa29189d1c6cb19c7ecb", "kind": "particles", "alt": "Three samples. A: six mercury atoms in a lattice, with sulfur atoms on all sides. B: six mercury atoms, each with a carbon atom on one side and a sulfur atom on the other, on a wavy band. C: six single mercury atoms, far apart."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-check-form", "source": "figs/E2/e2-10-molecules.py", "function": "check", "labels": ["fig:hgm-check-form"], "sha256": "640c1b94dad94c1e352c51f0d834ea85d0640e10551607b8d216d25bb5701f05", "kind": "particles", "alt": "Three samples. A: six mercury atoms in a lattice, with sulfur atoms on all sides. B: six mercury atoms, each with a carbon atom on one side and a sulfur atom on the other, on a wavy band. C: six single mercury atoms, far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

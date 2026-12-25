@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-10-problem-two-sources from figs/E2/e2-10-places.py, function two; fig:hgm-problem-two-sources -->
-<metadata id="m3-figure">{"name": "e2-10-problem-two-sources", "source": "figs/E2/e2-10-places.py", "function": "two", "labels": ["fig:hgm-problem-two-sources"], "sha256": "9fe0d38a99782a9dfa352e1396baa19ed6829f5541951541b036882a72f2c82f", "kind": "drawing", "alt": "A lake from the side. From a chimney an arrow A, 60 grams a year, leads into the water. From old mud at the ground an arrow R0, 40 grams a year, leads up. On the right the water flows out. In the lake stands S, with a residence time of 0.25 years. The numbers are invented."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-problem-two-sources", "source": "figs/E2/e2-10-places.py", "function": "two", "labels": ["fig:hgm-problem-two-sources"], "sha256": "fc73ee363519330c871c279d4c33c7d884bbc92706d285dc9e1577c9e8951a67", "kind": "drawing", "alt": "A lake from the side. From a chimney an arrow A, 60 grams a year, leads into the water. From old mud at the ground an arrow R0, 40 grams a year, leads up. On the right the water flows out. In the lake stands S, with a residence time of 0.25 years. The numbers are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

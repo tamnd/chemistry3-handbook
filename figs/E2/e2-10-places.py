@@ -261,7 +261,7 @@ def bay(c):
     c.polygon(coast, color=None, fill=WET, layer=FILL)
     c.path(coast[1:], color=WATER, width=1.2)
     works(c, 0.95, 3.4, 0.6)
-    words(c, 0.8, 2.3, "factory", size=FINE)
+    words(c, 0.75, 1.8, "factory", size=FINE)
     for name, x, y, v in (("A", 2.6, 3.7, 900), ("B", 4.6, 2.6, 300), ("C", 7.6, 4.1, 60), ("D", 11.6, 3.2, 8)):
         c.point((x, y), color=STUFF, r=3.0, hollow=True)
         words(c, x, y + 0.5, name)

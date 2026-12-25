@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure e2-10-rust-lets-go from figs/E2/e2-10-pipes.py, function rust; fig:hgm-rust-lets-go -->
-<metadata id="m3-figure">{"name": "e2-10-rust-lets-go", "source": "figs/E2/e2-10-pipes.py", "function": "rust", "labels": ["fig:hgm-rust-lets-go"], "sha256": "5e7c4ef3903b398e548a4df15291c515fc4cd83fb0edb946eb4ea3cc8001c0f1", "kind": "drawing", "alt": "Three panels with a brown grain of rust in water. First: a large grain with nine red dots of arsenic on its surface, a leaf beside it. Second: microbes sit on a smaller grain, iron ions are in the water, and four red dots are free. Third: a small rest of the grain, more iron ions, and eight of the nine red dots are free."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-rust-lets-go", "source": "figs/E2/e2-10-pipes.py", "function": "rust", "labels": ["fig:hgm-rust-lets-go"], "sha256": "76973a2bdc2a2d3e7e96e51cc0a4c43e06180079f5f08f250e3dc3a8392cba8e", "kind": "drawing", "alt": "Three panels with a brown grain of rust in water. First: a large grain with nine red dots of arsenic on its surface, a leaf beside it. Second: microbes sit on a smaller grain, iron ions are in the water, and four red dots are free. Third: a small rest of the grain, more iron ions, and eight of the nine red dots are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
