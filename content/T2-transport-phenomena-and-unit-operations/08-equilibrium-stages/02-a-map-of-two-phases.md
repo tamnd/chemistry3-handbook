@@ -2,7 +2,7 @@
 title: A map of two phases
 ---
 
-To compute a stage you need to know what liquid and vapour agree on. For two liquids whose molecules are alike you can find it from two numbers in a table. Let us do it for benzene and toluene.
+To compute a stage you need to know what liquid and vapour agree on. For two liquids whose molecules are alike you can find it from two numbers in a table. Let us do it for benzene and toluene. These two boil here only on paper. Benzene burns easily, it can cause cancer, and over a long time it raises the risk of leukemia [@pubchem2026; @ncibenzene2024]. Nobody works with it at home or at school, and nobody boils any liquid that burns in a kitchen.
 
 ## Two pressures that add up {#sec:eqs-two-pressures}
 
