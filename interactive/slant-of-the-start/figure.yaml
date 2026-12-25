@@ -1,0 +1,38 @@
+# O3, chapter 13. Fifty balls leave one pass and end in one of two valleys. The land and the starts are a model with chosen numbers, the ones of figs/O3/_o3_13_model.py.
+# The still picture is figs/O3/o3-13-many-balls-at-the-fork.py.
+inputs:
+  - key: slant
+    label: {en: "Slant of the crowd, a positive number is to the left", vi: "Độ nghiêng của cả nhóm, số dương là về bên trái"}
+    unit: "°"
+    min: -60
+    max: 60
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Balls of 50 in the left valley", vi: "Số bi trong 50 viên ở thung lũng trái"}
+    digits: 0
+say:
+  even:
+    en: "The land and the crowd are mirror images of themselves. One half goes left and one half goes right."
+    vi: "Địa hình và cả nhóm bi đều đối xứng gương. Một nửa đi sang trái và một nửa đi sang phải."
+  toleft:
+    en: "More balls go left. No height on the map has changed, only the direction of the crowd at the pass."
+    vi: "Nhiều bi hơn đi sang trái. Không độ cao nào trên bản đồ thay đổi, chỉ có hướng của nhóm bi ở đèo."
+  toright:
+    en: "More balls go right. No height on the map has changed, only the direction of the crowd at the pass."
+    vi: "Nhiều bi hơn đi sang phải. Không độ cao nào trên bản đồ thay đổi, chỉ có hướng của nhóm bi ở đèo."
+# From the Python program of the still pictures, with the same steps of 0.001 ps and the same fifty starts.
+checks:
+  - in: {slant: -60}
+    out: {left: 3, say: toright}
+  - in: {slant: -38}
+    out: {left: 10, say: toright}
+  - in: {slant: 0}
+    out: {left: 25, say: even}
+  - in: {slant: 20}
+    out: {left: 35, say: toleft}
+  - in: {slant: 38}
+    out: {left: 39, say: toleft}
+  - in: {slant: 60}
+    out: {left: 49, say: toleft}

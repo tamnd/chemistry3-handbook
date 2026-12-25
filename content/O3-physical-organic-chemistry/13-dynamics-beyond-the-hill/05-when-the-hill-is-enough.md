@@ -29,7 +29,7 @@ The time that a species stays in a valley at 25 °C, against the height of the l
 | 20 kJ/mol | 0.5 ns | forgotten |
 | 40 kJ/mol | 1.6 µs | forgotten long ago |
 
-The line is honest at its right end only. In the band the formula computes a time with the very assumption that is in doubt there. Take it as a warning light, not as a clock.
+The line is honest at its right end only. In the band the formula computes a time with the same assumption that is in doubt there. Take it as a warning light, not as a clock.
 
 *You can use it like this.* An ordinary carbocation or carbanion that stands in a valley of 30 kJ/mol lives for tens of nanoseconds. Draw your profile, and do not worry. A species that a computer finds in a hollow of 4 kJ/mol is another thing. It is hardly a stop on the way.
 

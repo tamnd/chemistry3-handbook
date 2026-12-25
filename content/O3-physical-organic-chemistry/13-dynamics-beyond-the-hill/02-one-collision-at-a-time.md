@@ -2,7 +2,7 @@
 title: One collision at a time
 ---
 
-In a flask each molecule meets others all the time, and at the end you know the mean of a very large number of meetings. If you want to see one trajectory, you have to take the crowd away.
+In a flask each molecule meets others all the time, and at the end you know the mean of a great many meetings. If you want to see one trajectory, you have to take the crowd away.
 
 ## An empty chamber {#sec:dyn-empty-chamber}
 
@@ -94,7 +94,7 @@ A slow chloride falls into the first valley and gives a part of its speed to the
 
 And the slow ions in the middle of the fast picture? They lie on both sides of the centre, forward and back. They are too slow for a straight hit. Are they sticky pairs? At 1.90 eV a pair should hardly stay together.
 
-Nobody can see that in the picture. So a computer rolled the balls: it placed the six atoms on their surface, gave them speeds as in the beams, and followed them. Most trajectories were straight hits (@fig:dyn-straight-hit). But in about one of ten there was a new way. The molecule turned round once by 360 degrees, about an axis that stands across the C–I bond. Then the exchange took place, and the iodide left slowly, because much energy had gone into the turning and swinging of the chloromethane [@mikosch2010].
+Nobody can see that in the picture. So a computer rolled the balls: it placed the six atoms on their surface, gave them speeds as in the beams, and followed them. Most trajectories were straight hits (@fig:dyn-straight-hit). But in about one of ten there was a new way. The molecule turned round once by 360 degrees, about an axis that stands across the bond between carbon and iodine. Then the exchange took place, and the iodide left slowly, because much energy had gone into the turning and swinging of the chloromethane [@mikosch2010].
 
 ::: figure fig:dyn-straight-hit {fig=o3-13-straight-hit width=1}
 The straight hit in five frames, a drawing and no computed film. Chloride moves into the umbrella of the three H atoms, the umbrella turns over, and iodide goes on in the same direction.

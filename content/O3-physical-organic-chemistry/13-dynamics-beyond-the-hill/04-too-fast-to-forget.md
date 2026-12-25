@@ -30,7 +30,7 @@ Here is the finest test that we know. In a vacuum an ion is made that has the sk
 
 So the model "it has forgotten" is ruled out for this ion. The energy was set free at the new methyl group, and a part of the ions broke before it had gone elsewhere.
 
-The new group also has another advantage: it is already swinging. In the same ion the angle C–C–O swings when it is born, and this swing goes on into the breaking of the bond [@nummela2002]. A molecule can remember a *motion*, too. In one family of rings, two starting molecules differ only in the side on which one group stands. On paper both go through the same middle. Still each of them gives its own ratio of products [@hare2016]. Jerome Berson called this a memory effect.
+The new group also has another advantage: it is already swinging. In the same ion the angle between the new group and the oxygen atom swings when it is born, and this swing goes on into the breaking of the bond [@nummela2002]. A molecule can remember a *motion*, too. In one family of rings, two starting molecules differ only in the side on which one group stands. On paper both go through the same middle. Still each of them gives its own ratio of products [@hare2016]. Jerome Berson called this a memory effect.
 
 ## How to test a memory {#sec:dyn-memory-test}
 

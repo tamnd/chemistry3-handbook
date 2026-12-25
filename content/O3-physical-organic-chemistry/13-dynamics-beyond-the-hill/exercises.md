@@ -66,7 +66,7 @@ For @exr:dyn-three-rings. Three model pictures of the speed of X. The dashed cir
 Here are three iodide ions from the fast meeting: 260, 515 and 1,000 m/s. The largest speed is 1,030 m/s, and the whole energy is 2.45 eV.
 
 - *(a)* How much energy stays in the chloromethane in each case, in eV and in kJ/mol?
-- *(b)* The bond C–Cl in chloromethane costs about 350 kJ/mol. Can the molecule break again by itself in one of the three cases?
+- *(b)* The bond of carbon and chlorine in chloromethane costs about 350 kJ/mol. Can the molecule break again by itself in one of the three cases?
 - *(c)* The chloromethane flies too. How fast is it when the iodide has 1,000 m/s?
 - *(d)* A friend says: "The slow ions come from slow chloride." How do you know that this is not so?
 :::
@@ -91,7 +91,7 @@ Here are three iodide ions from the fast meeting: 260, 515 and 1,000 m/s. The la
 :::
 
 ::: figure fig:dyn-problem-fork-on-paper {fig=o3-13-problem-fork-on-paper width=1}
-For @exr:dyn-fork-on-paper. A model: four starts at the same pass. A starts in the middle and flies straight on. B starts on the left side and flies straight on. C starts on the right side and flies to the left. D starts in the middle and flies to the right.
+For @exr:dyn-fork-on-paper. A model: four starts at the same pass. A starts in the middle and flies straight on. B starts on the left side and flies straight on. C starts on the right side and flies to the left. D starts in the middle and flies to the right. The box shows the pass larger.
 :::
 
 ::: exercise exr:dyn-fork-with-isotopes {level=2 kind=data}

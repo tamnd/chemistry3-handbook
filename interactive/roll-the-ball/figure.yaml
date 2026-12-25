@@ -1,0 +1,44 @@
+# O3, chapter 13. A ball on the model map of three equal atoms. The formula of the energy is the one of London, Eyring, Polanyi and Sato.
+# All numbers are chosen and belong to no substance; they are the ones of figs/O3/_o3_13_model.py. The still picture is figs/O3/o3-13-ball-on-the-map.py.
+inputs:
+  - key: energy
+    label: {en: "Energy of the ball", vi: "Năng lượng của viên bi"}
+    unit: "kJ/mol"
+    min: 20
+    max: 100
+    step: 1
+    start: 36
+  - key: angle
+    label: {en: "Direction of the start, 0 is along the valley", vi: "Hướng xuất phát, 0 là dọc theo thung lũng"}
+    unit: "°"
+    min: -40
+    max: 40
+    step: 1
+    start: 0
+readout:
+  - key: swing
+    label: {en: "Part of the energy across the valley", vi: "Phần năng lượng theo hướng ngang thung lũng"}
+    unit: "%"
+    digits: 0
+say:
+  through:
+    en: "The ball crosses. The pair AB is made, and the ball swings from side to side in the new valley."
+    vi: "Viên bi đi qua. Cặp AB được tạo thành, và viên bi lắc qua lại trong thung lũng mới."
+  low:
+    en: "The ball turns back. The pass is 33 kJ/mol high, and the ball has less."
+    vi: "Viên bi quay lại. Đèo cao 33 kJ/mol, và viên bi có ít hơn."
+  back:
+    en: "The ball has enough energy for the pass, and it turns back all the same. Its motion did not fit the bend."
+    vi: "Viên bi có đủ năng lượng để qua đèo, nhưng vẫn quay lại. Chuyển động của nó không hợp với khúc cong."
+# From the Python program of the still pictures, with the same steps of 0.0005 ps; the swing by hand, 100 sin² of the direction.
+checks:
+  - in: {energy: 36, angle: 0}
+    out: {swing: 0.0000000000, say: through}
+  - in: {energy: 36, angle: 35}
+    out: {swing: 32.8989928337, say: back}
+  - in: {energy: 80, angle: 0}
+    out: {swing: 0.0000000000, say: through}
+  - in: {energy: 30, angle: 0}
+    out: {swing: 0.0000000000, say: low}
+  - in: {energy: 60, angle: 12}
+    out: {swing: 4.3227271179, say: through}

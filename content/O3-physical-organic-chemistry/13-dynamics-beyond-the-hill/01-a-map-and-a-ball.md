@@ -47,12 +47,12 @@ The **trajectory of a reaction** is the way of one group of atoms on its surface
 A profile belongs to a reaction. A trajectory belongs to one single meeting, and each meeting has its own.
 
 ::: figure fig:dyn-ball-on-the-map {fig=o3-13-ball-on-the-map width=1 interactive=roll-the-ball}
-Three balls on the model map. Ball 1 comes with 36 kJ/mol, straight along the valley, and it crosses. Ball 2 has the same energy, but a third of it is in a swing across the valley, and the ball turns back. Ball 3 has 80 kJ/mol. It runs up the wall in the bend, and it turns back too.
+Three balls on the model map. Ball 1 comes with 36 kJ/mol, straight along the valley, and it crosses. Ball 2 has the same energy, but a third of it is in a swing across the valley, and the ball turns back. Ball 3 has 80 kJ/mol, an eighth of it in the swing. It runs up the wall in the bend, and it turns back too.
 :::
 
 Look at ball 1 and ball 2 in @fig:dyn-ball-on-the-map. The pass is 33 kJ/mol high, and both balls have 36. For a profile the two are the same. But ball 2 has a part of its energy in the wrong motion. When it stands before the pass, too little is left in the direction that counts.
 
-Ball 3 is a surprise. It has more than twice the energy that it needs, and it fails. The valley makes a bend, the ball is too fast for it, and it runs up the wall like a bobsleigh that misses the curve. More energy does not always help.
+Ball 3 is a surprise. It has more than twice the energy that it needs, and it fails. With the same small swing, a ball of 36 kJ/mol crosses. The valley makes a bend, the ball is too fast for it, and it runs up the wall like a bobsleigh that misses the curve. More energy does not always help.
 
 Compare the drawings of ball 1 before and after the pass. It comes in along the middle of the valley, and it goes out in waves. In the language of atoms: the bond that was made is swinging. That is where a part of the energy goes, and an instrument can see it.
 

@@ -9,7 +9,7 @@ Map 2, "the fork": a pass at x = 0 and a ridge behind it. x is the way over the 
 `python3 _o3_13_model.py` prints the numbers that the chapter uses.
 """
 
-from math import asin, atan2, cos, degrees, exp, hypot, pi, radians, sin, sqrt, tanh
+from math import cos, exp, pi, radians, sin, sqrt, tanh
 
 UNIT = 0.01                                   # kJ/mol for one g/mol (A/ps)^2
 R = 8.314462618e-3                            # kJ/(mol K)

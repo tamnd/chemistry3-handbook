@@ -33,7 +33,7 @@ After this chapter you can:
 ## Are you ready?
 
 1. What do the lines on the map of a mountain have in common with each other? What does it mean when they lie close together?
-2. From which side does the partner come in an $\ce{S_{N}2}$ reaction?
+2. From which side does the partner come in an SN2 reaction?
 3. What do you need to know about a reaction to compute its rate with a hill?
 4. A ball of 2 kg rolls with 3 m/s. How large is its energy of motion?
 

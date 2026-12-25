@@ -977,7 +977,7 @@
     vi: bề mặt thế năng
   forms:
     en: [potential energy surfaces]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
   prerequisites: [potential-energy-curve, transition-state]
 - id: reaction-trajectory
   term:
@@ -985,7 +985,7 @@
     vi: quỹ đạo của phản ứng
   forms:
     en: [trajectories of a reaction]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
   prerequisites: [potential-energy-surface]
 - id: reaction-path-bifurcation
   term:
@@ -993,7 +993,7 @@
     vi: sự phân nhánh của đường phản ứng
   forms:
     en: [fork after the pass]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/03-a-fork-after-the-pass
   prerequisites: [reaction-trajectory]
 - id: nonclassical-ion
   term:
