@@ -8,7 +8,7 @@ You stand in a dark room full of ropes. You cannot see how long they are. But yo
 
 Half of the ends is the number of ropes, and the total mass divided by this number is the mass of one rope. That is the whole method. It works when the ends of a chain differ from its middle *in a chemical way*, so that some reaction finds them and passes the middle by.
 
-In cellulose one end of each chain is special. The rings are linked so that the last ring at one side keeps a group that all the others have used up. In a polyester an end may be an acid group, and you can count acid groups by titration: drip in a base until all the acid is used up, and read the volume.
+In cellulose one end of each chain is special. The rings are linked so that the last ring at one side keeps a group that all the others have used up. In a polyester an end may be an acid group, and you can count acid groups by titration: a base drips in until all the acid is used up, and its volume gives the count.
 
 ::: figure fig:gnt-ends {fig=m1-02-ends-on-a-chain width=1}
 The same 200 units, once as ten chains of 20 and once as one chain of 200. The ends are red. Twenty red ends against two.
