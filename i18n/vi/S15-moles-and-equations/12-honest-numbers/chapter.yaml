@@ -1,5 +1,5 @@
 title: Con số trung thực
-budget: 34
+budget: 30
 concepts: []
 figures:
   - s15-12-ten-digits-two-digits
@@ -40,6 +40,6 @@ sims: []
 data: [A1/richards-1905]
 sources: [kok2019, wan2021, nist2019gmp10, stump2020, ligerbelair2021, poisoncontrolbattery2026, richards1905, ellison2012]
 source: content/S15-moles-and-equations/12-honest-numbers/chapter.yaml
-source_hash: 23eb194d
+source_hash: 62ce6465
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -11,3 +11,4 @@ open: true
 note: "The data file of the program PHREEQC with the constants of the report of Ball and Nordstrom, as it stood on 23 December 2026. A work of the US government."
 uses:
   F5/09: "The constants of nine of the ten species that are made from the stones of the well water."
+  I2/09: "A second set of constants, to see how far tables differ."
