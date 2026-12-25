@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o2-02-acid-route from figs/O2/o2-02-acid-route.py, function acid_route; fig:add-acid-route -->
-<metadata id="m3-figure">{"name": "o2-02-acid-route", "source": "figs/O2/o2-02-acid-route.py", "function": "acid_route", "labels": ["fig:add-acid-route"], "sha256": "41121612fb560c0719ef7a024f3d0b52fe5dfaa1a79de1a84d1fe50fbb70afa0", "kind": "mechanism", "alt": "Four states in two rows with the word acid in the corner. The oxygen atom of ethanal takes a proton from an oxonium ion. Then a lone pair of water goes to the carbon atom and the second line of C=O goes to oxygen: move A. Then a second water molecule takes a proton away. The hydrate and an oxonium ion are left. Each field says: whole charge +1."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-acid-route", "source": "figs/O2/o2-02-acid-route.py", "function": "acid_route", "labels": ["fig:add-acid-route"], "sha256": "51b6fe4e7e95401975d11c3f2dbb242795a72506d9638701ac3e5c32fce62782", "kind": "mechanism", "alt": "Four states in two rows with the word acid in the corner. The oxygen atom of ethanal takes a proton from an oxonium ion. Then a lone pair of water goes to the carbon atom and the second line of C=O goes to oxygen: move A. Then a second water molecule takes a proton away. The hydrate and an oxonium ion are left. Each field says: whole charge +1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

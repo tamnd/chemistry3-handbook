@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-10-copper-in-soil from figs/I2/i2-10-copper-in-soil.py, function soil; fig:stb-copper-soil -->
-<metadata id="m3-figure">{"name": "i2-10-copper-in-soil", "source": "figs/I2/i2-10-copper-in-soil.py", "function": "soil", "labels": ["fig:stb-copper-soil"], "sha256": "2f8fe53cbb4b29d4d8680edc0fbcb75b80ba2a433b1de0af7f01a1e045c674d6", "kind": "drawing", "alt": "In the middle an open claw, the molecule of the grass. On its left stands an iron(III) ion. On its right stands a copper(II) ion, and smaller behind it nickel(II), zinc(II), cobalt(II) and manganese(II)."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-copper-in-soil", "source": "figs/I2/i2-10-copper-in-soil.py", "function": "soil", "labels": ["fig:stb-copper-soil"], "sha256": "d663bb960f288d04ce469c4e3498604015d81794beab3d20f76a44878d862c6b", "kind": "drawing", "alt": "In the middle an open claw, the molecule of the grass. On its left stands an iron(III) ion. On its right stands a copper(II) ion, and smaller behind it nickel(II), zinc(II), cobalt(II) and manganese(II)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

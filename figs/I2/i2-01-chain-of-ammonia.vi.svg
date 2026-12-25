@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i2-01-chain-of-ammonia from figs/I2/i2-01-chain-of-ammonia.py, function chain_of_ammonia; fig:wer-yellow-chain -->
-<metadata id="m3-figure">{"name": "i2-01-chain-of-ammonia", "source": "figs/I2/i2-01-chain-of-ammonia.py", "function": "chain_of_ammonia", "labels": ["fig:wer-yellow-chain"], "sha256": "c5dfb590a4a61311d53a6e2a2aa800f4568426f10b3723e0dc16adbd8a0e20ea", "kind": "structure", "sidecar": "89b25e7eb048f8b2262c21bed1ade21d3dcd878a69453654fe80534ec67963a7", "alt": "A cobalt with three arms. The arm up has one ammonia and then a chlorine, the arm down has one ammonia and then a chlorine, and the arm to the right has four ammonia in a row and then a chlorine. The four are marked: the group of four."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-chain-of-ammonia", "source": "figs/I2/i2-01-chain-of-ammonia.py", "function": "chain_of_ammonia", "labels": ["fig:wer-yellow-chain"], "sha256": "39d9a2e809af23897a14d14c7cf31552d3fa5fd2afaa4261c8f6a10f2b60cb18", "kind": "structure", "sidecar": "89b25e7eb048f8b2262c21bed1ade21d3dcd878a69453654fe80534ec67963a7", "alt": "A cobalt with three arms. The arm up has one ammonia and then a chlorine, the arm down has one ammonia and then a chlorine, and the arm to the right has four ammonia in a row and then a chlorine. The four are marked: the group of four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

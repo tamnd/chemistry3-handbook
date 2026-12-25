@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure i2-09-problem-cycle from figs/I2/i2-09-problem-cycle.py, function cycle; fig:hsb-cycle -->
-<metadata id="m3-figure">{"name": "i2-09-problem-cycle", "source": "figs/I2/i2-09-problem-cycle.py", "function": "cycle", "labels": ["fig:hsb-cycle"], "sha256": "50db4bdea34cf2d327f7e2c4a3707fa6ffdf89cfcafc6057afd33a48d80e9391", "kind": "drawing", "alt": "A square of four boxes. Above, in water: zinc and iodide on the left, zinc iodide ion on the right, an arrow from left to right with log K1 minus 1.52. Below, in acetonitrile, the same with 4.5. Arrows go down on both sides, with question marks."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-problem-cycle", "source": "figs/I2/i2-09-problem-cycle.py", "function": "cycle", "labels": ["fig:hsb-cycle"], "sha256": "7d2c1555ace312446ededef8d1adbbbc7bdda103e22728b977f43744511f098f", "kind": "drawing", "alt": "A square of four boxes. Above, in water: zinc and iodide on the left, zinc iodide ion on the right, an arrow from left to right with log K1 minus 1.52. Below, in acetonitrile, the same with 4.5. Arrows go down on both sides, with question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
