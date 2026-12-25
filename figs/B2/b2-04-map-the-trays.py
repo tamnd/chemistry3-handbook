@@ -14,7 +14,7 @@ def draw(c):
     page(c, FULL, H)
     m = Map(c, lit=("trays",), seen=(1, 2, 3))
     m.mark("glycolysis", "nadh", part=1, at=0.5, off=0.32)
-    m.mark("to-acetyl", "nadh", at=0.35, off=0.5)
+    m.mark("to-acetyl", "nadh", at=0.68, off=0.42)
     tray(c, 5.95, 2.75, True, False, 0.17, "")
     tray(c, 5.95, 2.32, True, True, 0.17, "")
     m.mark("fats", "nadh", at=0.79, off=-0.34)
