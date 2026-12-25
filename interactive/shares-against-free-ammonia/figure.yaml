@@ -1,0 +1,68 @@
+# I2, chapter 10. The shares of the ions with 0 to 6 ammonia at a free concentration of ammonia, for nickel(II), cobalt(II) and zinc(II) (Bjerrum
+# 1945) and copper(II) (Bjerrum 1931), all in 2 mol/L of an ammonium salt. Data to read, no solution to make. The list is closed: another metal or
+# another ligand needs a new look at its safety first. The still picture is figs/I2/i2-10-shares-against-free-ammonia.py.
+inputs:
+  - key: metal
+    label: {en: "Metal: 1 nickel, 2 cobalt, 3 copper, 4 zinc", vi: "Kim loại: 1 niken, 2 coban, 3 đồng, 4 kẽm"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: x
+    label: {en: "Logarithm of the free ammonia", vi: "Logarit của nồng độ ammonia tự do"}
+    min: -6
+    max: 1
+    step: 0.1
+    start: -2
+readout:
+  - key: free
+    label: {en: "Free ammonia", vi: "Ammonia tự do"}
+    unit: "mol/L"
+    digits: 6
+  - key: mean
+    label: {en: "Mean number on one ion", vi: "Số ammonia trung bình trên một ion"}
+    unit: ""
+    digits: 2
+  - key: which
+    label: {en: "The most common ion holds", vi: "Loại ion nhiều nhất giữ"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Its share", vi: "Phần của nó"}
+    unit: "%"
+    digits: 1
+say:
+  bare:
+    en: "Nearly all ions hold only water here."
+    vi: "Ở đây gần như mọi ion chỉ giữ nước."
+  mixed:
+    en: "No ion has more than 60 percent. Add up the points on the dashed line: they make 100."
+    vi: "Không loại ion nào vượt quá 60 phần trăm. Bạn hãy cộng các điểm trên đường đứt nét: tổng là 100."
+  main:
+    en: "One ion is ahead, and others stand beside it."
+    vi: "Một loại ion dẫn đầu, và vẫn có loại khác bên cạnh."
+  full:
+    en: "One ion with ammonia has more than 90 percent. Which numbers can do this, and with which metal?"
+    vi: "Một loại ion giữ ammonia chiếm hơn 90 phần trăm. Những số nào làm được như vậy, và với kim loại nào?"
+# Computed in Python with figs/I2/_i2_10.py.
+checks:
+  - in: {metal: 1, x: -2}
+    out: {free: 0.01, mean: 1.9815333949, which: 2, share: 43.6179763848, say: mixed}
+  - in: {metal: 1, x: -6}
+    out: {free: 1.0e-06, mean: 0.0006235626, which: 0, share: 99.9376545704, say: bare}
+  - in: {metal: 2, x: -1}
+    out: {free: 0.1, mean: 2.7835819214, which: 3, share: 35.9579749052, say: mixed}
+  - in: {metal: 3, x: -3}
+    out: {free: 0.001, mean: 2.5130737583, which: 3, share: 43.1676384898, say: mixed}
+  - in: {metal: 3, x: -1}
+    out: {free: 0.1, mean: 3.9851473438, which: 4, share: 92.1951787453, say: full}
+  - in: {metal: 3, x: 1}
+    out: {free: 10, mean: 4.7750826127, which: 5, share: 77.5194309993, say: main}
+  - in: {metal: 4, x: -2.5}
+    out: {free: 0.0031622777, mean: 1.5426559112, which: 0, share: 30.1112141161, say: mixed}
+  - in: {metal: 4, x: 1}
+    out: {free: 10, mean: 3.9992921075, which: 4, share: 99.9292331412, say: full}
+  - in: {metal: 1, x: 1}
+    out: {free: 10, mean: 5.9117103156, which: 6, share: 91.3245551904, say: full}
+  - in: {metal: 2, x: 0.2}
+    out: {free: 1.5848931925, mean: 4.92632298, which: 5, share: 54.189492645, say: mixed}
