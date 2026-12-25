@@ -52,7 +52,7 @@ Some pages tell what happens in a laboratory or in a course, with an infrared ma
 ## If something goes wrong {#sec:p5-first-aid}
 
 - **Call the emergency number at once** if somebody chokes, has trouble breathing, does not wake up or has a fit. If somebody has swallowed a thing from a lab, call the poison centre at once, and do not make the person vomit [@poisoncontrolfirstaid2026].
-- **A cut:** look first whether glass is in it. If not, press a clean cloth on it until the bleeding stops, rinse it with clean water and cover it. If glass is in the cut, leave it there, do not press on it, and get medical help at once. If the bleeding does not stop, or if the cut is large or deep, get medical help at once too, and somebody keeps pressing on the cloth until help is there [@nhscuts2026].
+- **A cut:** look first whether glass is in it. If not, press a clean cloth on it until the bleeding stops, rinse it with clean water and cover it. If glass is in the cut, leave it there, do not press on it, and get medical help at once. If the bleeding does not stop, or if the cut is large or deep, get medical help at once too, and if no glass is in it, somebody keeps pressing on the cloth until help is there [@nhscuts2026].
 - **Glass has come into an eye:** nobody rubs the eye or takes out a piece that sticks in it. Get medical help at once [@nhseye2026].
 - **Somebody has looked into strong light** and sees a spot that stays, or sees worse than before: get medical help at once, also when nothing hurts. Any change of the sight after an injury of the eye needs it [@nhseye2026].
 - **If you are not sure, call.**
