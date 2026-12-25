@@ -1,0 +1,13 @@
+key: wagman1971
+type: report
+authors: [D. D. Wagman, W. H. Evans, V. B. Parker, I. Halow, S. M. Bailey, R. H. Schumm, K. L. Churney]
+title: "Selected Values of Chemical Thermodynamic Properties: Tables for Elements 54 Through 61 in the Standard Order of Arrangement"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Technical Note 270-5
+year: 1971
+doi: 10.6028/NBS.TN.270-5
+url: https://doi.org/10.6028/NBS.TN.270-5
+open: true
+note: "Heats of formation at 298.15 K. Read on page images: titanium and vanadium."
+uses:
+  I2/07: "The heats of formation of titanium(II) and vanadium(II) in the gas, and of their chlorides."

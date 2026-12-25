@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a2-10-problem-partners from figs/A2/a2-10-problem-partners.py, function partners; fig:crs-partners -->
-<metadata id="m3-figure">{"name": "a2-10-problem-partners", "source": "figs/A2/a2-10-problem-partners.py", "function": "partners", "labels": ["fig:crs-partners"], "sha256": "16d9f6a45d0367d66803983055d260c0ba387ae8a2b26be09111f0ffc17c0e90", "kind": "spectrum", "sidecar": "66f94c8cf0ee5713f549e89dae95d05871c5463b4dcfcfa0b8fc17eb0bd487c2", "alt": "A computed COSY map with the signals a 4.02, b 2.04, c 1.65 and d 0.94 on the diagonal. Spots join a with c and c with d, on both sides of the diagonal. At the right stands the list of the four signals."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-partners", "source": "figs/A2/a2-10-problem-partners.py", "function": "partners", "labels": ["fig:crs-partners"], "sha256": "506d20dc73937a030cb7a89e31839a07899860942e24d9b1b80aebfdfc887a6b", "kind": "spectrum", "sidecar": "66f94c8cf0ee5713f549e89dae95d05871c5463b4dcfcfa0b8fc17eb0bd487c2", "alt": "A computed COSY map with the signals a 4.02, b 2.04, c 1.65 and d 0.94 on the diagonal. Spots join a with c and c with d, on both sides of the diagonal. At the right stands the list of the four signals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
