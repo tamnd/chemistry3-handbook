@@ -2,7 +2,7 @@
 title: Groups That Swing Nearly Alone
 ---
 
-A molecule of ethanol has nine atoms. When it shakes, all nine can move, and in principle each dance belongs to the whole molecule. Yet chemists point at a band near 3340 cm⁻¹ and say "this is the O-H". They point at one near 1700 and say "this is a C=O", in a molecule with ten atoms or with a hundred. Why does this work? And when does it not?
+A molecule of ethanol has nine atoms. When it shakes, all nine can move, and in principle each dance belongs to the whole molecule. Yet chemists point at a band near 3340 cm⁻¹ [@myers2018] and say "this is the O-H". They point at one near 1700 and say "this is a C=O", in a molecule with ten atoms or with a hundred. Why does this work? And when does it not?
 
 ## A light atom on a heavy wall {#sec:shk-heavy-wall}
 
@@ -29,7 +29,7 @@ A hydrogen atom on three partners. The arrows show how far each atom moves, twen
 C=O and C≡N have no light atom. They have a stiff spring, and the bonds around them are soft. Think of two people who jump up and down fast, with a slack rope to a third person. The rope moves a little, and it does not change their pace much.
 
 ::: example ex:shk-carbonyl-alone (Does the C=O feel the rest of the molecule?)
-Take three balls in a row: a rest R, a carbon atom and an oxygen atom. The spring between C and O has 1020 N/m, the usual spring between R and C has 450 N/m. Newton's law for the three balls gives the fast dance. (Computed for this book. The bends are left out.)
+Take three balls in a row: a rest R, a carbon atom and an oxygen atom. The spring between C and O has 1020 N/m, and the spring between R and C has 450 N/m. Newton's law for the three balls gives the fast dance. (Computed for this book. The bends are left out.)
 
 *Without R* the pair C=O swings at 1589 cm⁻¹.
 
@@ -48,10 +48,10 @@ The map of groups. Under each field stands the reason. The borders are rounded, 
 
 ## Five molecules, one group {#sec:shk-five-carbonyls}
 
-Is it true in the laboratory? @fig:shk-five shows the C=O bands of five substances, measured in Karlsruhe and open for everybody [@chemotionir2026]. The substances have between nine and eighteen carbon, nitrogen and oxygen atoms, and they have not much in common but this group. The bands stand between 1664 and 1762 cm⁻¹. This is a strip of 100 in a spectrum of 3500.
+Is it true in the laboratory? @fig:shk-five shows the C=O bands of five substances, measured in Karlsruhe and open for everybody [@chemotionir2026]. The substances have between eight and eleven carbon atoms, and they have not much in common but this group. The bands stand between 1669 and 1762 cm⁻¹. This is a strip of less than 100 in a spectrum of 3500.
 
 ::: figure fig:shk-five {fig=p5-04-same-group-five-molecules width=1}
-The C=O bands of five substances between 1600 and 1850 cm⁻¹. Each curve is one measured spectrum, moved upwards. Measured: Chemotion, records by S. Gräßle, N. Jung, S. Bräse, J. Haug, C. Röttger and A. Vranic, CC BY 4.0; we cut the range and moved the curves.
+The C=O bands of five substances between 1600 and 1850 cm⁻¹. Each curve is one measured spectrum, moved upwards. Measured: Chemotion, records by S. Gräßle, N. Jung, S. Bräse, J. Haug and C. Röttger, CC BY 4.0; we cut the range and moved the curves.
 :::
 
 They are not all at *one* place, and this is good news. The differences are larger than the error of an instrument, which is a few cm⁻¹. By @eq:shk-stiffness the wavenumber goes with the root of the spring, so 100 cm⁻¹ out of 1700 mean a spring that differs by 12 %. The neighbours of the group push electrons into this bond or take them away. The volume about finding structures (A2) reads such small shifts like a script. Here it is enough to know why there is something to read.
@@ -60,7 +60,7 @@ They are not all at *one* place, and this is good news. The differences are larg
 
 Now take two C=O bonds on the *same* carbon atom. This is carbon dioxide. Both springs are equal, and the carbon between them is light. If each bond had a place of its own, there would be one place for both, near 1700. In truth the two stretches of the molecule stand at 1333 and 2349 cm⁻¹ [@nistco2vib2026]. That is a thousand apart!
 
-Two equal pendulums with a spring between them do the same. When one swings, it pulls at the other, and soon the other swings and the first one rests. A steady dance needs both. In one dance they go together, in the other against each other, and the two have different paces (F1 has done the sum for this molecule).
+Two equal pendulums with a spring between them do the same. When one swings, it pulls at the other, and soon the other swings and the first one rests. A steady dance needs both. In one dance they go together, in the other against each other, and the two have different paces (@sec:eig-infrared has the sum for this molecule).
 
 ::: figure fig:shk-not-alone {fig=p5-04-when-a-group-is-not-alone width=1}
 Two equal springs. Left, on one light carbon atom: the places move far apart. Right, on one heavy oxygen atom and at a right angle nearly: they stay close together. The levels of a single bond stand beside them.

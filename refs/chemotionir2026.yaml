@@ -9,3 +9,4 @@ open: true
 note: "Records by S. Gräßle, N. Jung, S. Bräse, J. Haug, C. Röttger, A. Vranic, J. Barylko, T. Sehn and H. Mutlu, each with its own DOI and the licence CC BY 4.0. The list stands in data/A2/chemotion-ir. The year is the year of reading."
 uses:
   A2/05: "The measured spectra of the sections and problems, and the bands of the data lab."
+  P5/04: "Five measured bands of C=O."
