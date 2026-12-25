@@ -212,7 +212,7 @@ The sum of the products is 0 for $k \ne m$ and $N/2$ for $k = m$.
 :::
 
 ::: answer exr:ift-weigh-with-errors
-$\qty{14.4 \pm 0.2}{mg}$. The right mass is 15.1 mg.
+$14.4 \pm 0.2$ mg. The right mass is 15.1 mg.
 :::
 
 ::: solution exr:ift-weigh-with-errors

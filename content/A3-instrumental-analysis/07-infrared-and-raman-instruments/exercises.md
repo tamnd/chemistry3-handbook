@@ -133,7 +133,7 @@ An instrument with two mirrors measures a gas from 4000 to $\qty{400}{cm^-1}$ wi
 :::
 
 ::: exercise exr:ift-weigh-with-errors {level=3 kind=data}
-In @ex:ift-area-weighs we found 14.4 mg. How well do we know it? The two areas are each good to 1.0 %. The mass of the standard is $\qty{10.00 \pm 0.05}{mg}$. The molar masses have no error worth naming.
+In @ex:ift-area-weighs we found 14.4 mg. How well do we know it? The two areas are each good to 1.0 %. The mass of the standard is $10.00 \pm 0.05$ mg. The molar masses have no error worth naming.
 
 1. Compute the error of the result. Which part matters most?
 2. You measure the areas four times and take the means. What is the error now?
