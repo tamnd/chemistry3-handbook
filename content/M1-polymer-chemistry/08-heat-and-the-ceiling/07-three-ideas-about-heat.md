@@ -1,5 +1,5 @@
 ---
-title: Three ideas that lead astray
+title: Three ideas about heat
 ---
 
 We looked for studies that test these ideas with learners of polymer chemistry, and we found none. They come from our own list of what is easy to believe. In each box, stop after the question and answer it before you read on.
