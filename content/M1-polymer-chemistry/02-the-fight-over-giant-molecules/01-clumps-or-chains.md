@@ -71,7 +71,7 @@ Was the clump dead in 1922? No, and that was not mere stubbornness. A follower c
 The word that he took for his giants was *macromolecule*. He began in Zurich in 1920 and went on in Freiburg from 1926. In that year the German chemists met in Düsseldorf over this question, and they went home without an agreement [@shistaudinger2026]. The advice that he remembered best came from a friend: purify your products, then they will crystallise and turn out to be small [@percec2020].
 
 ::: figure fig:gnt-one-man {fig=m1-02-a-word-with-one-man width=1}
-What he said and what he heard. The sentences are ours, in the sense of the sources named in the text. They are no quotations.
+What he said and what he heard. The sentences are ours, and no quotations. The second answer is what a follower could have said.
 :::
 
 The friend was wrong about rubber and right about nearly all the rest of chemistry. Remember this when somebody tells you that a great discovery was laughed at. Most ideas that are laughed at are wrong. The question is always what would show it.
