@@ -111,7 +111,7 @@ Far away the proton is a small charge for the atom. Chapter 9 finds that an atom
 
 ::: exercise exr:ion-let-them-lean {level=3 kind=computation}
 Give each atom of the pair, besides its function $\mathrm{e}^{-\zeta r}$, one p function along the line. By symmetry two functions are left, the sum of the round ones (1) and the pair of the p functions that lean inwards (2). At 2 bohr, with sizes that a program chose, the areas are
-$$ H_{11} = -0.58651, \quad H_{12} = -0.35751, \quad H_{22} = 0.34020, \quad S_{12} = 0.40549, \quad S_{11} = S_{22} = 1. $$
+$$ H_{11} = -\qty{0.58651}{}, \quad H_{12} = -\qty{0.35751}{}, \quad H_{22} = \qty{0.34020}{}, \quad S_{12} = \qty{0.40549}{}, \quad S_{11} = S_{22} = 1. $$
 
 1. Write down the 2×2 problem of Chapter 7 and find the lower energy.
 2. How deep is the valley now, in electronvolts? How much came from leaning?

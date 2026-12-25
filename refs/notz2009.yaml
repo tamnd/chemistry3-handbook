@@ -1,0 +1,13 @@
+key: notz2009
+type: article
+authors: [Dirk Notz, M. Grae Worster]
+title: "Desalination processes of sea ice revisited"
+journal: Journal of Geophysical Research
+volume: 114
+year: 2009
+pages: C05006
+doi: 10.1029/2008JC004885
+open: true
+note: "Read in part, in the open copy of the repository of the Max Planck Society: how brine leaves the ice, and the fit for the salt of the brine that is in balance with ice at a temperature."
+uses:
+  T1/07: "The salt of the brine between the crystals of sea ice from -2 to -10 degrees Celsius, and that heavy brine drains out of the ice."

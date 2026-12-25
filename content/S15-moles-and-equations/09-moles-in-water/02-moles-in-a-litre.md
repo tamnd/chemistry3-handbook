@@ -26,9 +26,9 @@ Linh weighs 5.85 g of table salt and makes 250 mL of a solution. What is its con
 *Guess.* Is it more or less than 1 mol/L?
 
 *Solve.* First go from grams to moles:
-$$ n = \frac{5.85\ \text{g}}{58.44\ \text{g/mol}} = 0.100\ \text{mol}. $$
+$$ n = \frac{\qty{5.85}{}\ \text{g}}{\qty{58.44}{}\ \text{g/mol}} = \qty{0.100}{}\ \text{mol}. $$
 Then divide by the volume in litres:
-$$ c = \frac{0.100\ \text{mol}}{0.250\ \text{L}} = 0.400\ \text{mol/L}. $$
+$$ c = \frac{\qty{0.100}{}\ \text{mol}}{\qty{0.250}{}\ \text{L}} = \qty{0.400}{}\ \text{mol/L}. $$
 
 *Look back.* A quarter of a litre has 0.1 mol. So a whole litre has four times as much, 0.4 mol. You could have done it in your head.
 :::
@@ -66,7 +66,7 @@ Nam needs 1 L of sugar water with 1.00 mol/L. One mole of sugar, $\ce{C12H22O11}
 *Look at the jug.* Sugar needs room, also when you no longer see it. From the measured densities of sugar water you can work out that the jug has 1.21 L now.
 
 *Work out the concentration.*
-$$ c = \frac{1.00\ \text{mol}}{1.21\ \text{L}} = 0.83\ \text{mol/L}. $$
+$$ c = \frac{\qty{1.00}{}\ \text{mol}}{\qty{1.21}{}\ \text{L}} = \qty{0.83}{}\ \text{mol/L}. $$
 
 *The rule.* The litre in "moles for each litre" is a litre of the solution. Put the sugar in first, and fill up after that. About 0.79 L of water is enough.
 :::
@@ -86,7 +86,7 @@ The map with its new road. From the litres of a solution you come to moles, and 
 :::
 
 Try the road with the sea. One litre of the sea has a mass of about 1.025 kg [@wikipediaseawater2026], so it has $1.025 \times 35 = 35.9$ g of salts. If all of it were table salt, there would be
-$$ \frac{35.9\ \text{g}}{58.44\ \text{g/mol}} = 0.61\ \text{mol} $$
+$$ \frac{\qty{35.9}{}\ \text{g}}{\qty{58.44}{}\ \text{g/mol}} = \qty{0.61}{}\ \text{mol} $$
 in each litre. This is the second answer to the question from the beginning. In grams the sea has 3.5 %. In moles it has about 0.6 mol/L.
 
 The road goes backwards as well. How do you make 100 mL with 0.50 mol/L of salt? You need $0.100\ \text{L} \times 0.50\ \text{mol/L} = 0.050$ mol. That is $0.050 \times 58.44 = 2.9$ g. Weigh this much, dissolve it in some water, and fill up to 100 mL.
