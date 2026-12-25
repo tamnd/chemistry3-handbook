@@ -54,7 +54,7 @@ So what can help? The way through a column (Chapter 9), because the two leave it
 Fill in @fig:msp-check-what-mass-tells. For each line say what you know at the end: a name, a formula, or neither.
 
 1. A line at 195 from rods.
-2. A hill at 195.0877 ± 0.0004, alone.
+2. A hill at 195.0877 ± 0.0004, and nothing else.
 3. The same hill, and pure caffeine leaves the column at the same time.
 4. A hill at 195.0877 that is twice as wide as all others.
 :::
@@ -65,7 +65,7 @@ For @chk:msp-tells. Copy the table and fill in the last column.
 
 ## Rods, tube or trap {#sec:msp-analysers}
 
-There is a third kind of analyser that you will meet often. It is a trap. The ions circle around a spindle and swing along it, many thousand times. Their charge makes a tiny current in the wall, and the instrument reads the *frequency* of the swing from it. A frequency can be counted very exactly if you wait long enough. The records of our caffeine come from such a trap.
+There is a third kind of analyser that you will meet often. It is a trap. The ions circle around a spindle and swing along it, many thousand times. Their charge makes a tiny current in the wall, and the instrument reads the *frequency* of the swing from it. A frequency can be counted exactly if you wait long enough. The records of our caffeine come from such a trap.
 
 ::: figure fig:msp-analysers-side-by-side {fig=a3-10-analysers-side-by-side width=1}
 Three analysers side by side. The numbers are typical values from general pages [@wikipediamassspectrometry2026; @wikipediaorbitrap2026] and from this chapter, and a single instrument can be far away from them.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a3-10-crowded-and-empty from figs/A3/a3-10-crowded-and-empty.py, function crowded_and_empty; fig:msp-crowded-and-empty -->
-<metadata id="m3-figure">{"name": "a3-10-crowded-and-empty", "source": "figs/A3/a3-10-crowded-and-empty.py", "function": "crowded_and_empty", "labels": ["fig:msp-crowded-and-empty"], "sha256": "58950e7ac12a8dded026ec711b2a65eb23aa937ab810615136a3462d565f22e7", "kind": "particles", "alt": "Two boxes. Left, air: many grey balls, and one blue ion that goes a zigzag way and stays near its start. Right, a vacuum: one single grey ball, and the blue ion flies straight from side to side."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-crowded-and-empty", "source": "figs/A3/a3-10-crowded-and-empty.py", "function": "crowded_and_empty", "labels": ["fig:msp-crowded-and-empty"], "sha256": "f38f0c9bcc7a82994fa2903cfa6238db8c292d79004fb2cbcef84266efb930d2", "kind": "particles", "alt": "Two boxes. Left, air: many grey balls, and one blue ion that goes a zigzag way and stays near its start. Right, a vacuum: one single grey ball, and the blue ion flies straight from side to side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

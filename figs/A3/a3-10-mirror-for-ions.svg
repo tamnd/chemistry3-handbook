@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.7pt" height="169.27pt" viewBox="0 0 370.7 169.27">
 <!-- figure a3-10-mirror-for-ions from figs/A3/a3-10-mirror-for-ions.py, function mirror_for_ions; fig:msp-mirror-for-ions -->
-<metadata id="m3-figure">{"name": "a3-10-mirror-for-ions", "source": "figs/A3/a3-10-mirror-for-ions.py", "function": "mirror_for_ions", "labels": ["fig:msp-mirror-for-ions"], "sha256": "385bef61e7d14fb96b3076b34ddc55a9e00ce867dae760faa4e5a14de1872425", "kind": "apparatus", "alt": "A tube with a source and a detector at the left and a mirror of seven plates at the right. Two ions fly to the right, turn round between the plates and come back. The faster one turns deeper in the mirror. Both reach the detector together."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-mirror-for-ions", "source": "figs/A3/a3-10-mirror-for-ions.py", "function": "mirror_for_ions", "labels": ["fig:msp-mirror-for-ions"], "sha256": "4a00f090024fd6943436a6cbbef90508d35ceceeef0fb9f2231aae060b152973", "kind": "apparatus", "alt": "A tube with a source and a detector at the left and a mirror of seven plates at the right. Two ions fly to the right, turn round between the plates and come back. The faster one turns deeper in the mirror. Both reach the detector together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

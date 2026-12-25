@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-10-check-which-ion-passes from figs/A3/a3-10-check-which-ion-passes.py, function check_which_ion_passes; fig:msp-check-which-ion-passes -->
-<metadata id="m3-figure">{"name": "a3-10-check-which-ion-passes", "source": "figs/A3/a3-10-check-which-ion-passes.py", "function": "check_which_ion_passes", "labels": ["fig:msp-check-which-ion-passes"], "sha256": "5483f6e97789bbc7d5c0cebe25517ff4db9c5057f49afeb74b22aa578031d4c6", "kind": "graph", "alt": "The upper part of the region with three corners and the line of the scan just below its tip. Three points lie on the line. The one with 214.6 is to the left of the left edge, the one with 195.1 is just inside at the tip, and the one with 177.4 is to the right of the right edge."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-check-which-ion-passes", "source": "figs/A3/a3-10-check-which-ion-passes.py", "function": "check_which_ion_passes", "labels": ["fig:msp-check-which-ion-passes"], "sha256": "a90816032259da2224d2e9df1c2a1818a7ceba77b9ca5906ec8a881b18cdf668", "kind": "graph", "alt": "The upper part of the region with three corners and the line of the scan just below its tip. Three points lie on the line. The one with 214.6 is to the left of the left edge, the one with 195.1 is just inside at the tip, and the one with 177.4 is to the right of the right edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

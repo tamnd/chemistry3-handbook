@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a3-10-tip-of-the-triangle from figs/A3/a3-10-tip-of-the-triangle.py, function tip_of_the_triangle; fig:msp-tip-of-the-triangle -->
-<metadata id="m3-figure">{"name": "a3-10-tip-of-the-triangle", "source": "figs/A3/a3-10-tip-of-the-triangle.py", "function": "tip_of_the_triangle", "labels": ["fig:msp-tip-of-the-triangle"], "sha256": "820f2d19e5a2f82dba5ae0fe0aa4fc18c34ad27a3176936e0a97196e3e2d2631", "kind": "graph", "alt": "A region with three corners in a graph of a against q. Its left edge rises from zero to a tip at q 0.706 and a 0.237, and its right edge falls to q 0.908 on the axis. A straight line from zero runs just below the tip. On it lie the points of the ions with 250, 195 and 138. Only the point of 195 is inside."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-tip-of-the-triangle", "source": "figs/A3/a3-10-tip-of-the-triangle.py", "function": "tip_of_the_triangle", "labels": ["fig:msp-tip-of-the-triangle"], "sha256": "01ddad09f6c580ff50eddf6b975ae7fc964b1cfb5c390386e7b2828cd9f60823", "kind": "graph", "alt": "A region with three corners in a graph of a against q. Its left edge rises from zero to a tip at q 0.706 and a 0.237, and its right edge falls to q 0.908 on the axis. A straight line from zero runs just below the tip. On it lie the points of the ions with 250, 195 and 138. Only the point of 195 is inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -308,38 +308,38 @@
 <use xlink:href="#glyph-0-16" x="193.459" y="146.57"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="86.453" y="122.818"/>
-<use xlink:href="#glyph-0-18" x="91.265" y="122.818"/>
-<use xlink:href="#glyph-0-13" x="93.689" y="122.818"/>
-<use xlink:href="#glyph-0-16" x="96.515" y="122.818"/>
+<use xlink:href="#glyph-0-14" x="62.842" y="97.058"/>
+<use xlink:href="#glyph-0-18" x="67.654" y="97.058"/>
+<use xlink:href="#glyph-0-13" x="70.078" y="97.058"/>
+<use xlink:href="#glyph-0-16" x="72.904" y="97.058"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="102.239" y="122.818"/>
-<use xlink:href="#glyph-0-30" x="106.327" y="122.818"/>
+<use xlink:href="#glyph-0-23" x="78.628" y="97.058"/>
+<use xlink:href="#glyph-0-30" x="82.716" y="97.058"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="110.825" y="122.818"/>
+<use xlink:href="#glyph-0-11" x="87.215" y="97.058"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-21" x="115.28" y="122.818"/>
+<use xlink:href="#glyph-0-21" x="91.669" y="97.058"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="119.653" y="122.818"/>
+<use xlink:href="#glyph-0-15" x="96.042" y="97.058"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="89.02" y="134.213"/>
-<use xlink:href="#glyph-0-10" x="93.528" y="134.213"/>
+<use xlink:href="#glyph-0-11" x="65.409" y="108.453"/>
+<use xlink:href="#glyph-0-10" x="69.917" y="108.453"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-30" x="99.091" y="134.213"/>
+<use xlink:href="#glyph-0-30" x="75.48" y="108.453"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="103.59" y="134.213"/>
-<use xlink:href="#glyph-0-22" x="107.588" y="134.213"/>
-<use xlink:href="#glyph-0-11" x="109.949" y="134.213"/>
+<use xlink:href="#glyph-0-15" x="79.979" y="108.453"/>
+<use xlink:href="#glyph-0-22" x="83.977" y="108.453"/>
+<use xlink:href="#glyph-0-11" x="86.338" y="108.453"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="114.403" y="134.213"/>
+<use xlink:href="#glyph-0-17" x="90.792" y="108.453"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-14" x="260.155" y="108.934"/>

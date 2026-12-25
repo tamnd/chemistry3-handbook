@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a3-10-race-of-ions from figs/A3/a3-10-race-of-ions.py, function race_of_ions; fig:msp-race-of-ions -->
-<metadata id="m3-figure">{"name": "a3-10-race-of-ions", "source": "figs/A3/a3-10-race-of-ions.py", "function": "race_of_ions", "labels": ["fig:msp-race-of-ions"], "sha256": "7e392ba2208be693ce84e4755262dc5e6019b0d352fc087f02398c61e7e4eda6", "kind": "drawing", "alt": "Five tracks of one metre, at 0, 1.4, 2.8, 4.2 and 5.6 microseconds. The ion with 69 is always ahead and is at the end at 4.2 microseconds. The ion with 138 is at 94 centimetres at the last moment, and the ion with 195 at 79 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-race-of-ions", "source": "figs/A3/a3-10-race-of-ions.py", "function": "race_of_ions", "labels": ["fig:msp-race-of-ions"], "sha256": "ed528bbe4dd8c34ede04de69ed8435859f14fee6a4ec2ed46ba279292aea86e4", "kind": "drawing", "alt": "Five tracks of one metre, at 0, 1.4, 2.8, 4.2 and 5.6 microseconds. The ion with 69 is always ahead and is at the end at 4.2 microseconds. The ion with 138 is at 94 centimetres at the last moment, and the ion with 195 at 79 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,9 +18,9 @@ def answer_flight_page(c):
     for t, m, s in ((7.460, 110.0712, "110.0712"), (9.912, 195.0877, "195.0877")):
         x, y = g(t, math.sqrt(m))
         ion(c, x, y, 0.12)
-        words(c, x - 0.25, y + 0.2, s, ANALYTE, "left")
+        words(c, x + (0.2 if t < 9 else 0), y + (-0.28 if t < 9 else 0.65), s, ANALYTE, "right" if t < 9 else "left")
     x, y = g(10.111, k * (10.111 - t0))
     c.path([g(10.111, 9.5), (x, y), g(7, k * (10.111 - t0))], color=WRONG, width=0.9, dash="dashed")
     other(c, x, y, 0.12, WRONG)
     lines(c, x - 0.25, y - 1.4, ["$14.249^2 = 203.05$", "10.111 µs"], WRONG, "left")
-    words(c, *g(7.75, 10.05), "one step of 1 µs is 1.4176", "mutedtext", "right")
+    words(c, *g(8.5, 10.6), "one step of 1 µs is 1.4176", "mutedtext", "right")

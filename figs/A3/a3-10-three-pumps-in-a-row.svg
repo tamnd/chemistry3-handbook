@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-10-three-pumps-in-a-row from figs/A3/a3-10-three-pumps-in-a-row.py, function three_pumps_in_a_row; fig:msp-three-pumps-in-a-row -->
-<metadata id="m3-figure">{"name": "a3-10-three-pumps-in-a-row", "source": "figs/A3/a3-10-three-pumps-in-a-row.py", "function": "three_pumps_in_a_row", "labels": ["fig:msp-three-pumps-in-a-row"], "sha256": "c9e4a6b08a9292d01f883ccc1d69ec2f5c59e3c9c06b9bc2d55b67d73b01b408", "kind": "apparatus", "alt": "Four rooms in a row from left to right, joined by small holes. The air of the room has 100,000 pascal and a mean way of 58 nanometres. The first room has 100 pascal and 58 micrometres. The second has 0.1 pascal and 5.8 centimetres. The analyser has 0.001 pascal and 5.8 metres. A pump sits below each of the three rooms."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-three-pumps-in-a-row", "source": "figs/A3/a3-10-three-pumps-in-a-row.py", "function": "three_pumps_in_a_row", "labels": ["fig:msp-three-pumps-in-a-row"], "sha256": "bd719f260f2d3f17f315f183fbd303fbd2552a30e13a8e95322834740111fcee", "kind": "apparatus", "alt": "Four rooms in a row from left to right, joined by small holes. The air of the room has 100,000 pascal and a mean way of 58 nanometres. The first room has 100 pascal and 58 micrometres. The second has 0.1 pascal and 5.8 centimetres. The analyser has 0.001 pascal and 5.8 metres. A pump sits below each of the three rooms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

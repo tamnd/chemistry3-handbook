@@ -10,5 +10,5 @@ from chb.figlib import FULL, figure
             "others.")
 def check_what_mass_tells(c):
     page(c, FULL, 2.3)
-    table(c, 0.25, 5.55, [0.7, 7.9, 4.35], [["", "what you see", "what you know"], ["1", "a line at 195, from rods", ""], ["2", "a hill at $195.0877 \\pm 0.0004$, alone", ""],
+    table(c, 0.25, 5.55, [0.7, 7.9, 4.35], [["", "what you see", "what you know"], ["1", "a line at 195, from rods", ""], ["2", "a hill at $195.0877 \\pm 0.0004$, nothing else", ""],
           ["3", "the same hill, at the time of pure caffeine", ""], ["4", "a hill at 195.0877, twice as wide as all others", ""]], row=0.98)

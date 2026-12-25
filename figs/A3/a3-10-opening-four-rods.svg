@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a3-10-opening-four-rods from figs/A3/a3-10-opening-four-rods.py, function opening_four_rods; fig:msp-opening-four-rods -->
-<metadata id="m3-figure">{"name": "a3-10-opening-four-rods", "source": "figs/A3/a3-10-opening-four-rods.py", "function": "opening_four_rods", "labels": ["fig:msp-opening-four-rods"], "sha256": "4981d0391ee60a48c330f859ec17be983222c5cae40c19dd91ea0e0df16c23dc", "kind": "drawing", "alt": "Four metal rods lie side by side in an empty glass tube. A crowd of ions of many sizes and marks comes from the left. Only blue ions of one kind leave at the right."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-opening-four-rods", "source": "figs/A3/a3-10-opening-four-rods.py", "function": "opening_four_rods", "labels": ["fig:msp-opening-four-rods"], "sha256": "313b0e9ef08343dcfc7eae2db74ec22928b14bb1185880f0c5b46dad700accc4", "kind": "drawing", "alt": "Four metal rods lie side by side in an empty glass tube. A crowd of ions of many sizes and marks comes from the left. Only blue ions of one kind leave at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

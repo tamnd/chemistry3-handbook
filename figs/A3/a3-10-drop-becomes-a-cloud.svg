@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-10-drop-becomes-a-cloud from figs/A3/a3-10-drop-becomes-a-cloud.py, function drop_becomes_a_cloud; fig:msp-drop-becomes-a-cloud -->
-<metadata id="m3-figure">{"name": "a3-10-drop-becomes-a-cloud", "source": "figs/A3/a3-10-drop-becomes-a-cloud.py", "function": "drop_becomes_a_cloud", "labels": ["fig:msp-drop-becomes-a-cloud"], "sha256": "b6a2856cf88917f3c7edcef0d0423d5860e8a5a7696757767198b66a3e438933", "kind": "drawing", "alt": "A tiny blue drop beside a large pale ball. The large ball has eleven times the width of the drop."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-drop-becomes-a-cloud", "source": "figs/A3/a3-10-drop-becomes-a-cloud.py", "function": "drop_becomes_a_cloud", "labels": ["fig:msp-drop-becomes-a-cloud"], "sha256": "3dc119ea64bf39be2b5030b8f810408da9d87cd18ca512bedd22e12ea4cb6944", "kind": "drawing", "alt": "A tiny blue drop beside a large pale ball. The large ball has eleven times the width of the drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ def analysers_side_by_side(c):
     wide = [2.75, 3.3, 3.5, 3.4]
     table(c, 0.25, 5.95, wide, [["", "rods", "tube with a mirror", "trap"], ["it reads", "a stable way", "the time of a flight", ["the frequency", "of a swing"]],
           ["resolution", ["whole units,", "about 1000 at 200"], "several thousand", ["60,000", "to 280,000"]], ["it sees", ["one mass", "at a time"], "all ions of a push", "all ions in the trap"],
-          ["one look takes", ["thousandths", "of a second"], ["some 10 millionths", "of a second"], "up to 0.8 s"], ["you pay with", "the names you miss", "a long, clean tube", "time and money"]], row=0.58)
+          ["one look takes", ["thousandths", "of a second"], ["millionths", "of a second"], "up to 0.8 s"], ["you pay with", "the names you miss", "a long, clean tube", "time and money"]], row=0.58)
     for s in (0.42, -0.42):
         rod(c, 3.55, 5.75, 7.05 + s, 0.24)
     c.path([(3.4 + 2.5 * t / 60, 7.05 + 0.14 * math.sin(t / 3.2)) for t in range(61)], color=ANALYTE, width=1.4)

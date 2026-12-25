@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-10-check-how-empty from figs/A3/a3-10-check-how-empty.py, function check_how_empty; fig:msp-check-how-empty -->
-<metadata id="m3-figure">{"name": "a3-10-check-how-empty", "source": "figs/A3/a3-10-check-how-empty.py", "function": "check_how_empty", "labels": ["fig:msp-check-how-empty"], "sha256": "dd46f8e92877848a7a67f234efe8f6b6ef28bc04788415ddfdd6a71daaadaf82", "kind": "graph", "alt": "The line of the mean way against the pressure, with three marked points. P is at 10 pascal, Q at a tenth of a pascal, and R at a thousandth of a pascal. Dashed lines mark a metre and a centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-check-how-empty", "source": "figs/A3/a3-10-check-how-empty.py", "function": "check_how_empty", "labels": ["fig:msp-check-how-empty"], "sha256": "a5e25ade27839afe50cbf7b27a835f97a2b194c2b5499ca1bc39db09a1411571", "kind": "graph", "alt": "The line of the mean way against the pressure, with three marked points. P is at 10 pascal, Q at a tenth of a pascal, and R at a thousandth of a pascal. Dashed lines mark a metre and a centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

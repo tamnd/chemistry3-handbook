@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.71pt" height="244.87pt" viewBox="0 0 369.71 244.87">
 <!-- figure a3-10-three-ions-three-paths from figs/A3/a3-10-three-ions-three-paths.py, function three_ions_three_paths; fig:msp-three-ions-three-paths -->
-<metadata id="m3-figure">{"name": "a3-10-three-ions-three-paths", "source": "figs/A3/a3-10-three-ions-three-paths.py", "function": "three_ions_three_paths", "labels": ["fig:msp-three-ions-three-paths"], "sha256": "549e276d41527505dcd379c0ab25f59aee9c390976be4d2d4d2a3c5b1b9a1262", "kind": "graph", "alt": "Two graphs against the number of swings, with the rods as grey bands above and below. In the upper one, left and right, the ion with 138 swings wider and wider and hits a rod after two swings. In the lower one, up and down, the ion with 250 drifts away and hits a rod after less than four swings. The ion with 195 trembles in both graphs and stays for all twelve swings."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-three-ions-three-paths", "source": "figs/A3/a3-10-three-ions-three-paths.py", "function": "three_ions_three_paths", "labels": ["fig:msp-three-ions-three-paths"], "sha256": "99b7f57734a69d8566f7444cc02400704715e6c79f11304e2e1465c1e114a977", "kind": "graph", "alt": "Two graphs against the number of swings, with the rods as grey bands above and below. In the upper one, left and right, the ion with 138 swings wider and wider and hits a rod after two swings. In the lower one, up and down, the ion with 250 drifts away and hits a rod after less than four swings. The ion with 195 trembles in both graphs and stays for all twelve swings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

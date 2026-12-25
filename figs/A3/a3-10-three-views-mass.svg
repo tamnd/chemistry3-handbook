@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-10-three-views-mass from figs/A3/a3-10-three-views-mass.py, function three_views_mass; fig:msp-three-views-mass -->
-<metadata id="m3-figure">{"name": "a3-10-three-views-mass", "source": "figs/A3/a3-10-three-views-mass.py", "function": "three_views_mass", "labels": ["fig:msp-three-views-mass"], "sha256": "7932f1d514f754237f5ac8a3e8fba58ce32d4d76acade73fec2b73377035e78f", "kind": "three-views", "alt": "Three frames. (a) In the laboratory: a grey box with a small screen that prints a list. (b) What the particles do: ions fly through an empty tube, one goes on and two hit the wall. (c) On paper: one tall line at 195 on an axis of mass over charge."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-three-views-mass", "source": "figs/A3/a3-10-three-views-mass.py", "function": "three_views_mass", "labels": ["fig:msp-three-views-mass"], "sha256": "4edfd2cc07eda03abfd38a8da0e274034bb405c12defd59121de712aa3170cd6", "kind": "three-views", "alt": "Three frames. (a) In the laboratory: a grey box with a small screen that prints a list. (b) What the particles do: ions fly through an empty tube, one goes on and two hit the wall. (c) On paper: one tall line at 195 on an axis of mass over charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

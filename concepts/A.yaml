@@ -860,19 +860,19 @@
     vi: máy đo phổ khối lượng
   forms:
     en: [mass spectrometers]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [molecular-ion, mass-resolving-power]
 - id: electron-ionization
   term:
     en: electron ionization
     vi: ion hoá bằng electron
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer, molecular-ion]
 - id: electrospray
   term:
     en: electrospray
     vi: phun điện tích
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: quadrupole
   term:
@@ -880,7 +880,7 @@
     vi: bộ lọc tứ cực
   forms:
     en: [quadrupoles]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/02-the-saddle-that-turns
   prerequisites: [mass-spectrometer]
 - id: time-of-flight
   term:
@@ -888,13 +888,13 @@
     vi: thời gian bay
   forms:
     en: [times of flight]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/03-a-race
   prerequisites: [mass-spectrometer]
 - id: vacuum
   term:
     en: vacuum
     vi: chân không
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: ion-selective-electrode
   term:

@@ -12,4 +12,4 @@ def summary_which_proves_what(c):
     page(c, FULL, 2.5)
     table(c, 0.25, 5.9, [3.3, 4.6, 5.05], [["you have", "it can say", "what could still be behind it"], ["the time", "it comes like caffeine", "all that comes at this time"],
           ["the mass, 195", "one of many formulas", "all with this whole number"], ["the exact mass, 195.0877", ["one formula,", "in good conditions"], "all with the same atoms"],
-          ["the pair 195 and 138,", "a strong hint", ["a near relative,", "or the sample before"]]], row=0.78)
+          [["the pair 195 and 138,", "at the right time"], "a strong hint", ["a near relative,", "or the sample before"]]], row=0.78)

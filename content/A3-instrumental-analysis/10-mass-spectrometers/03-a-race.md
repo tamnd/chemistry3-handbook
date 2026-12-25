@@ -69,7 +69,7 @@ The roots are 11.7502 and 13.9674. So $k = (13.9674 - 11.7502)/(7.160 - 6.031) =
 
 For the unknown one $\sqrt{m/z} = 1.9639 \times (5.390 - 0.048) = 10.491$, and so $m/z = 110.07$.
 
-*How good is it?* The time has an error of 0.001 µs. This makes 0.04 in $m/z$. It fits 110.0712, an ion that caffeine really gives. To say more you need a better clock.
+*How good is it?* The time has an error of 0.001 µs. This makes 0.04 in $m/z$. It fits 110.0712, an ion that caffeine gives. To say more you need a better clock.
 :::
 
 ::: figure fig:msp-clock-from-two-masses {fig=a3-10-clock-from-two-masses width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="212.47pt" viewBox="0 0 373.99 212.47">
 <!-- figure a3-10-ramp-both-voltages from figs/A3/a3-10-ramp-both-voltages.py, function ramp_both_voltages; fig:msp-ramp-both-voltages -->
-<metadata id="m3-figure">{"name": "a3-10-ramp-both-voltages", "source": "figs/A3/a3-10-ramp-both-voltages.py", "function": "ramp_both_voltages", "labels": ["fig:msp-ramp-both-voltages"], "sha256": "e5a13e548bbfa9beac8ddc1c68fd8eaefa0e33ac17c195e317dc6637fa901b0a", "kind": "graph", "alt": "Two lines rise from zero against the height of the swinging voltage, the swinging one steep and the steady one flat. Below, on the same axis, three bars stand at 286, 359 and 507 volts, for the ions 110, 138 and 195. The bar of 138 is the tallest."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-ramp-both-voltages", "source": "figs/A3/a3-10-ramp-both-voltages.py", "function": "ramp_both_voltages", "labels": ["fig:msp-ramp-both-voltages"], "sha256": "a2c100169a31b18d5aca22b11ae8ae80e8487292ddcf32a49cee38c96b852499", "kind": "graph", "alt": "Two lines rise from zero against the height of the swinging voltage, the swinging one steep and the steady one flat. Below, on the same axis, three bars stand at 286, 359 and 507 volts, for the ions 110, 138 and 195. The bar of 138 is the tallest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

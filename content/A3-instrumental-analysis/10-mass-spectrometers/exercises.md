@@ -127,7 +127,7 @@ Do heavy ions fall down on their way?
 - *(a)* How far does an ion fall in 7.11 µs? Compare it with the size of an atom.
 - *(b)* Does the answer depend on the mass?
 - *(c)* How long would the tube have to be for a fall of 1 mm, at the speed of 141,000 m/s?
-- *(d)* An ion does not start quite at rest. Estimate how far the heat motion at 25 °C carries it to the side in the same time. The mean square speed in one direction is $k_\mathrm{B}T/m$. Compare it with (a).
+- *(d)* An ion does not start fully at rest. Estimate how far the heat motion at 25 °C carries it to the side in the same time. The mean square speed in one direction is $k_\mathrm{B}T/m$. Compare it with (a).
 - *(e)* What should the builder of a tube worry about?
 :::
 
@@ -175,7 +175,7 @@ A laboratory watches two pairs, 195 to 138 and 195 to 110. In the standard the s
 ::: exercise exr:msp-banana-and-pear {level=3 kind=context views=true}
 Two esters, both $\ce{C7H14O2}$, smell of banana and of pear drops. The first is made of acetic acid and an alcohol with five carbon atoms. The second is made of propanoic acid and butanol.
 
-- *(a)* Draw both molecules. What does an instrument with a very high resolution say about them, before anything breaks?
+- *(a)* Draw both molecules. What does an instrument with a high resolution say about them, before anything breaks?
 - *(b)* An ester often breaks beside the C=O, and the part with the C=O keeps the charge (@sec:frg-oxygen). Which $m/z$ do you expect for each?
 - *(c)* The ion $\ce{C4H9+}$ has 57.0699. Which instrument tells it from the piece in (b)? Give the resolution.
 - *(d)* Name a second proof that needs no mass at all.

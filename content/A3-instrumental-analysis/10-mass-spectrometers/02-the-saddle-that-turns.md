@@ -34,7 +34,7 @@ A **quadrupole** is a set of four rods side by side. Rods that face each other h
 
 What is the steady voltage good for? Take the pair on the left and right first. There $U$ is positive. It pushes the ion back to the middle, and only the swing can drive it out. Light ions follow the swing with large steps and hit these rods. So this pair throws out what is *too light*.
 
-Now take the pair above and below. There the steady voltage is negative, and it pulls the ion outwards all the time. Only the swing can bring it back. A heavy ion follows the swing with very small steps, and these are too weak to hold it. So this pair catches what is *too heavy*.
+Now take the pair above and below. There the steady voltage is negative, and it pulls the ion outwards all the time. Only the swing can bring it back. A heavy ion follows the swing with small steps, and these are too weak to hold it. So this pair catches what is *too heavy*.
 
 Between the two there is a narrow gap for one kind.
 

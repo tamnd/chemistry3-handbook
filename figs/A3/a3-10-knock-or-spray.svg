@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a3-10-knock-or-spray from figs/A3/a3-10-knock-or-spray.py, function knock_or_spray; fig:msp-knock-or-spray -->
-<metadata id="m3-figure">{"name": "a3-10-knock-or-spray", "source": "figs/A3/a3-10-knock-or-spray.py", "function": "knock_or_spray", "labels": ["fig:msp-knock-or-spray"], "sha256": "573517ff4d8e76e57d85b87f61b2afb938a3ea447cd54f8e0dba1993c0beaff8", "kind": "drawing", "alt": "Two sources. Left, in the empty room: a fast electron flies past a molecule, and afterwards the molecule is an ion with a plus and two electrons fly away. Right, at the door: a needle sprays drops with many plus signs; each next drop is smaller, and at the end single ions fly through a small hole."}</metadata>
+<metadata id="m3-figure">{"name": "a3-10-knock-or-spray", "source": "figs/A3/a3-10-knock-or-spray.py", "function": "knock_or_spray", "labels": ["fig:msp-knock-or-spray"], "sha256": "06684a57dda6e528127938359641e94f856027579e5208298a3162e4a7e8ab79", "kind": "drawing", "alt": "Two sources. Left, in the empty room: a fast electron flies past a molecule, and afterwards the molecule is an ion with a plus and two electrons fly away. Right, at the door: a needle sprays drops with many plus signs; each next drop is smaller, and at the end single ions fly through a small hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

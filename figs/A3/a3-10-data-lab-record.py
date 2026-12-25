@@ -11,7 +11,7 @@ def data_lab_record(c):
     page(c, FULL, 3.55)
     for k, (e, t) in enumerate(((30, "soft"), (60, "middle"), (90, "strong"))):
         x = 0.25 + 4.45 * k
-        rows = [[t + ": $m/z$", "height"]] + [[f"{m:.4f}", str(h)] for m, h in sorted(RECORD[e], reverse=True) if h >= 10]
+        rows = [[t + ": $m/z$", "height"]] + [[str(m), str(h)] for m, h in sorted(RECORD[e], reverse=True) if h >= 10]
         table(c, x, 8.85, [2.5, 1.6], rows, row=0.44)
     for k, t in enumerate(("from 195 to 138", "from 138 to 110", "from 138 to 123")):
         y = 1.95 - 0.62 * k
