@@ -1,0 +1,13 @@
+key: mendeleev1889
+type: article
+authors: [Dmitri Mendeléeff]
+title: "The periodic law of the chemical elements (the Faraday Lecture)"
+journal: Journal of the Chemical Society
+year: 1889
+volume: 55
+pages: 634-656
+url: https://web.lemoyne.edu/giunta/mendel.html
+open: true
+note: "The lecture of 4 June 1889 in English. Read in the transcription of C. Giunta, the part on the meeting of 1860. The printed pages were not seen."
+uses:
+  F6/07: "What Mendeleev remembered of the speeches of Cannizzaro."

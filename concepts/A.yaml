@@ -555,3 +555,412 @@
     en: [revisions of structures]
   home: A2/13-wrong-verdicts/01-the-hexacyclinol-affair
   prerequisites: [nmr-spectrum]
+- id: signal
+  term:
+    en: signal
+    vi: tín hiệu
+  forms:
+    en: [signals]
+  home: A3/01-inside-the-box
+- id: detector
+  term:
+    en: detector
+    vi: đầu dò
+  forms:
+    en: [detectors]
+  home: A3/01-inside-the-box
+  prerequisites: [signal]
+- id: transducer
+  term:
+    en: transducer
+    vi: bộ chuyển đổi tín hiệu
+  forms:
+    en: [transducers]
+  home: A3/01-inside-the-box
+  prerequisites: [detector]
+- id: sensitivity
+  term:
+    en: sensitivity
+    vi: độ nhạy
+  home: A3/01-inside-the-box
+  prerequisites: [signal, calibration-line]
+- id: dynamic-range
+  term:
+    en: dynamic range
+    vi: khoảng động
+  forms:
+    en: [dynamic ranges]
+  home: A3/01-inside-the-box
+  prerequisites: [sensitivity]
+- id: linear-range
+  term:
+    en: linear range
+    vi: khoảng tuyến tính
+  forms:
+    en: [linear ranges]
+  home: A3/01-inside-the-box
+  prerequisites: [sensitivity]
+- id: photodiode
+  term:
+    en: photodiode
+    vi: điốt quang
+  forms:
+    en: [photodiodes]
+  home: A3/01-inside-the-box
+  prerequisites: [photon, detector]
+- id: photomultiplier
+  term:
+    en: photomultiplier
+    vi: ống nhân quang
+  forms:
+    en: [photomultipliers, photomultiplier tube]
+  home: A3/01-inside-the-box
+  prerequisites: [photon, detector]
+- id: noise
+  term:
+    en: noise
+    vi: nhiễu
+  home: A3/02-noise
+  prerequisites: [signal, standard-deviation]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  forms:
+    en: [signal-to-noise ratios]
+  home: A3/02-noise
+  prerequisites: [noise]
+- id: shot-noise
+  term:
+    en: shot noise
+    vi: nhiễu hạt
+  home: A3/02-noise
+  prerequisites: [noise, photon]
+- id: flicker-noise
+  term:
+    en: flicker noise
+    vi: nhiễu nhấp nháy
+  home: A3/02-noise
+  prerequisites: [noise]
+- id: dark-current
+  term:
+    en: dark current
+    vi: dòng tối
+  forms:
+    en: [dark currents]
+  home: A3/02-noise
+  prerequisites: [detector]
+- id: drift
+  term:
+    en: drift
+    vi: sự trôi
+  home: A3/02-noise
+  prerequisites: [noise]
+- id: averaging
+  term:
+    en: averaging
+    vi: phép lấy trung bình
+  forms:
+    en: [averaging of repeats]
+  home: A3/02-noise
+  prerequisites: [noise]
+- id: limit-of-quantification
+  term:
+    en: limit of quantification
+    vi: giới hạn định lượng
+  forms:
+    en: [limits of quantification]
+  home: A3/03-the-smallest-amount
+  prerequisites: [detection-limit]
+- id: diffraction-grating
+  term:
+    en: diffraction grating
+    vi: cách tử
+  forms:
+    en: [diffraction gratings, grating, gratings]
+  home: A3/04-build-a-spectrometer
+  prerequisites: [photon]
+- id: slit
+  term:
+    en: slit
+    vi: khe
+  forms:
+    en: [slits]
+  home: A3/04-build-a-spectrometer
+  prerequisites: [diffraction-grating]
+- id: spectral-bandwidth
+  term:
+    en: spectral bandwidth
+    vi: bề rộng dải phổ
+  forms:
+    en: [spectral bandwidths]
+  home: A3/04-build-a-spectrometer
+  prerequisites: [slit, diffraction-grating]
+- id: monochromator
+  term:
+    en: monochromator
+    vi: bộ đơn sắc
+  forms:
+    en: [monochromators]
+  home: A3/04-build-a-spectrometer
+  prerequisites: [diffraction-grating, slit]
+- id: spectrometer
+  term:
+    en: spectrometer
+    vi: máy đo phổ
+  forms:
+    en: [spectrometers]
+  home: A3/04-build-a-spectrometer
+  prerequisites: [diffraction-grating, slit, detector]
+- id: quantum-yield
+  term:
+    en: quantum yield
+    vi: hiệu suất lượng tử
+  forms:
+    en: [quantum yields]
+  home: A3/05-molecules-that-absorb-and-glow
+  prerequisites: [fluorescence, photon]
+- id: quenching
+  term:
+    en: quenching
+    vi: sự dập tắt huỳnh quang
+  home: A3/05-molecules-that-absorb-and-glow
+  prerequisites: [fluorescence, quantum-yield]
+- id: inner-filter-effect
+  term:
+    en: inner filter effect
+    vi: hiệu ứng lọc nội
+  forms:
+    en: [inner filter effects]
+  home: A3/05-molecules-that-absorb-and-glow
+  prerequisites: [fluorescence, beer-lambert-law]
+- id: atomic-absorption-spectrometry
+  term:
+    en: atomic absorption spectrometry
+    vi: phép đo phổ hấp thụ nguyên tử
+  forms:
+    en: [atomic absorption]
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [energy-level, beer-lambert-law]
+- id: atomic-emission
+  term:
+    en: atomic emission
+    vi: sự phát xạ nguyên tử
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [energy-level, emission-spectrum]
+- id: hollow-cathode-lamp
+  term:
+    en: hollow cathode lamp
+    vi: đèn cathode rỗng
+  forms:
+    en: [hollow cathode lamps]
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [atomic-absorption-spectrometry]
+- id: inductively-coupled-plasma
+  term:
+    en: inductively coupled plasma
+    vi: plasma cặp cảm ứng
+  forms:
+    en: [inductively coupled plasmas]
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [atomic-emission]
+- id: spectral-interference
+  term:
+    en: spectral interference
+    vi: sự cản trở phổ
+  forms:
+    en: [spectral interferences]
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [interference, atomic-emission]
+- id: ionization-interference
+  term:
+    en: ionization interference
+    vi: sự cản trở do ion hoá
+  forms:
+    en: [ionization interferences]
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [interference, ionization-energy]
+- id: self-absorption
+  term:
+    en: self-absorption
+    vi: sự tự hấp thụ
+  home: A3/06-atoms-in-flames-and-plasmas
+  prerequisites: [atomic-emission]
+- id: interferometer
+  term:
+    en: interferometer
+    vi: giao thoa kế
+  forms:
+    en: [interferometers]
+  home: A3/07-infrared-and-raman-instruments
+  prerequisites: [interferogram]
+- id: raman-scattering
+  term:
+    en: Raman scattering
+    vi: sự tán xạ Raman
+  home: A3/07-infrared-and-raman-instruments
+  prerequisites: [infrared-spectrum, photon]
+- id: eluent
+  term:
+    en: eluent
+    vi: dung môi rửa giải
+  forms:
+    en: [eluents]
+  home: A3/08-paper-and-thin-layers
+  prerequisites: [mobile-phase]
+- id: gas-chromatography
+  term:
+    en: gas chromatography
+    vi: sắc kí khí
+  forms:
+    en: [gas chromatograph, gas chromatographs]
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [chromatography, mobile-phase]
+- id: liquid-chromatography
+  term:
+    en: liquid chromatography
+    vi: sắc kí lỏng
+  forms:
+    en: [liquid chromatograph, liquid chromatographs]
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [chromatography, mobile-phase]
+- id: retention-time
+  term:
+    en: retention time
+    vi: thời gian lưu
+  forms:
+    en: [retention times]
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [chromatography]
+- id: theoretical-plate
+  term:
+    en: theoretical plate
+    vi: đĩa lí thuyết
+  forms:
+    en: [theoretical plates]
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [partition-coefficient, retention-time]
+- id: plate-number
+  term:
+    en: plate number
+    vi: số đĩa
+  forms:
+    en: [plate numbers]
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [theoretical-plate]
+- id: peak-resolution
+  term:
+    en: resolution of two peaks
+    vi: độ phân giải của hai pic
+  home: A3/09-gas-and-liquid-chromatography
+  prerequisites: [retention-time]
+- id: mass-spectrometer
+  term:
+    en: mass spectrometer
+    vi: máy đo phổ khối lượng
+  forms:
+    en: [mass spectrometers]
+  home: A3/10-mass-spectrometers
+  prerequisites: [molecular-ion, mass-resolving-power]
+- id: electron-ionization
+  term:
+    en: electron ionization
+    vi: ion hoá bằng electron
+  home: A3/10-mass-spectrometers
+  prerequisites: [mass-spectrometer, molecular-ion]
+- id: electrospray
+  term:
+    en: electrospray
+    vi: phun điện tích
+  home: A3/10-mass-spectrometers
+  prerequisites: [mass-spectrometer]
+- id: quadrupole
+  term:
+    en: quadrupole
+    vi: bộ lọc tứ cực
+  forms:
+    en: [quadrupoles]
+  home: A3/10-mass-spectrometers
+  prerequisites: [mass-spectrometer]
+- id: time-of-flight
+  term:
+    en: time of flight
+    vi: thời gian bay
+  forms:
+    en: [times of flight]
+  home: A3/10-mass-spectrometers
+  prerequisites: [mass-spectrometer]
+- id: vacuum
+  term:
+    en: vacuum
+    vi: chân không
+  home: A3/10-mass-spectrometers
+  prerequisites: [mass-spectrometer]
+- id: ion-selective-electrode
+  term:
+    en: ion-selective electrode
+    vi: điện cực chọn lọc ion
+  forms:
+    en: [ion-selective electrodes]
+  home: A3/11-electrodes-and-sensors
+  prerequisites: [nernst-equation, membrane-potential]
+- id: selectivity-coefficient
+  term:
+    en: selectivity coefficient
+    vi: hệ số chọn lọc
+  forms:
+    en: [selectivity coefficients]
+  home: A3/11-electrodes-and-sensors
+  prerequisites: [ion-selective-electrode]
+- id: sample-preparation
+  term:
+    en: sample preparation
+    vi: sự chuẩn bị mẫu
+  forms:
+    en: [preparation of a sample]
+  home: A3/12-sample-preparation
+  prerequisites: [analyte, matrix-of-a-sample]
+- id: liquid-liquid-extraction
+  term:
+    en: liquid-liquid extraction
+    vi: chiết lỏng-lỏng
+  forms:
+    en: [liquid-liquid extractions]
+  home: A3/12-sample-preparation
+  prerequisites: [partition-coefficient, extraction]
+- id: distribution-ratio
+  term:
+    en: distribution ratio
+    vi: tỉ số phân bố
+  forms:
+    en: [distribution ratios]
+  home: A3/12-sample-preparation
+  prerequisites: [partition-coefficient]
+- id: solid-phase-extraction
+  term:
+    en: solid-phase extraction
+    vi: chiết pha rắn
+  forms:
+    en: [solid-phase extractions]
+  home: A3/12-sample-preparation
+  prerequisites: [stationary-phase, sample-preparation]
+- id: sample-contamination
+  term:
+    en: contamination of a sample
+    vi: sự nhiễm bẩn mẫu
+  forms:
+    en: [contaminated sample, contaminated samples]
+  home: A3/12-sample-preparation
+  prerequisites: [sample-preparation, blank]
+- id: robustness
+  term:
+    en: robustness
+    vi: độ vững của phương pháp
+  home: A3/13-validation
+  prerequisites: [method-validation]
+- id: differential-scanning-calorimetry
+  term:
+    en: differential scanning calorimetry
+    vi: phép đo nhiệt lượng quét vi sai
+  home: A3/14-choose-your-instrument
+  prerequisites: [calorimetry]

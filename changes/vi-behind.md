@@ -1,0 +1,2 @@
+- Changed: in Vietnamese, two derivations of Chapter 4 of volume A1 (the shares of an acid, and the one pH of a mixture) have the box that says what Lean checked, as in English.
+- Changed: in Vietnamese, the notes of Chapter 12 of volume F2 name the volumes that the English notes name now, and fourteen files of A1, F2, F5, F6, P4, S1 and S2 follow the newest English file again.

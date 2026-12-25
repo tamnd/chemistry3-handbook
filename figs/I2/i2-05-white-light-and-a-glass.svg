@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure i2-05-white-light-and-a-glass from figs/I2/i2-05-white-light-and-a-glass.py, function white_light_and_a_glass; fig:hue-three-views -->
-<metadata id="m3-figure">{"name": "i2-05-white-light-and-a-glass", "source": "figs/I2/i2-05-white-light-and-a-glass.py", "function": "white_light_and_a_glass", "labels": ["fig:hue-three-views"], "sha256": "ba159b3ccfb2cf86db844d2fc35779dee639df9553c6cde796dd454049f35b8f", "kind": "three-views", "alt": "Three views of light and a coloured solution. What you see: seven coloured arrows go into a glass and five come out, and the glass is pink. What the particles do: complexes in water; light of one colour ends at one of them and the others go past. What the symbols say: the energy of one light packet is h c divided by the wavelength, and it is equal to the gap."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-white-light-and-a-glass", "source": "figs/I2/i2-05-white-light-and-a-glass.py", "function": "white_light_and_a_glass", "labels": ["fig:hue-three-views"], "sha256": "c25f505eaed9ab4f2bf97ed2bf318dbd010881e40b0c4d20b0e8095829f7e4fc", "kind": "three-views", "alt": "Three views of light and a coloured solution. What you see: seven coloured arrows go into a glass and five come out, and the glass is pink. What the particles do: complexes in water; light of one colour ends at one of them and the others go past. What the symbols say: the energy of one light packet is h c divided by the wavelength, and it is equal to the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

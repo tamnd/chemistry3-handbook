@@ -8,42 +8,42 @@ inputs:
     step: 1
     start: 0
   - key: avg
-    label: {en: "Average over the small hills (1 = yes)", vi: "Lấy trung bình qua các đỉnh nhỏ (1 = có)"}
+    label: {en: "Average over the small hills (1 = yes)", vi: "Lấy trung bình trên các ngọn đồi nhỏ (1 = có)"}
     min: 0
     max: 1
     step: 1
     start: 0
 readout:
   - key: hills
-    label: {en: "Hills", vi: "Số đỉnh"}
+    label: {en: "Hills", vi: "Số ngọn đồi"}
     digits: 0
   - key: middle
-    label: {en: "In the middle half of the swing (ball: 33.3 %)", vi: "Trong nửa giữa của dao động (quả cầu: 33,3 %)"}
+    label: {en: "In the middle half of the swing (ball: 33.3 %)", vi: "Trong nửa giữa của lượt dao động (quả bóng: 33,3 %)"}
     unit: "%"
     digits: 1
   - key: beyond
-    label: {en: "Beyond the turning points (ball: 0)", vi: "Ngoài hai điểm quay lại (quả cầu: 0)"}
+    label: {en: "Beyond the turning points (ball: 0)", vi: "Ngoài hai điểm đổi chiều (quả bóng: 0)"}
     unit: "%"
     digits: 1
 say:
   bottom:
     en: "The lowest level has one hill in the middle. There the ball is fastest and is seen least often."
-    vi: "Mức thấp nhất có một đỉnh ở giữa. Ở đó quả cầu chạy nhanh nhất và ít khi được nhìn thấy nhất."
+    vi: "Mức thấp nhất có một ngọn đồi ở giữa. Ở đó quả bóng đi nhanh nhất và ta ít khi thấy nó nhất."
   low:
     en: "One hill more for each step. The ball is still a poor picture."
-    vi: "Mỗi bậc thêm một đỉnh. Quả cầu vẫn là một hình ảnh kém chính xác."
+    vi: "Mỗi bước thêm một ngọn đồi. Quả bóng vẫn là một bức tranh kém."
   many:
     en: "The outer hills are the highest, and all hills lie around the grey curve of the ball. Now average over them."
-    vi: "Các đỉnh ngoài cùng cao nhất, và mọi đỉnh nằm quanh đường xám của quả cầu. Bây giờ hãy lấy trung bình."
+    vi: "Các ngọn đồi ngoài cùng cao nhất, và mọi ngọn đồi nằm quanh đường xám của quả bóng. Bây giờ hãy lấy trung bình trên chúng."
   same:
     en: "The average follows the ball nearly everywhere. The two differ only near the turning points."
-    vi: "Đường trung bình đi theo quả cầu ở hầu hết mọi chỗ. Hai đường chỉ khác nhau gần hai điểm quay lại."
+    vi: "Đường trung bình đi theo quả bóng ở hầu hết mọi chỗ. Hai đường chỉ khác nhau ở gần các điểm đổi chiều."
   wider:
     en: "In the middle the average follows the ball already. Climb, and the part where they agree gets wider."
-    vi: "Ở giữa, đường trung bình đã đi theo quả cầu. Hãy lên cao hơn, và phần trùng nhau sẽ rộng ra."
+    vi: "Ở giữa, đường trung bình đã đi theo quả bóng. Hãy lên cao hơn, và phần trùng nhau sẽ rộng ra."
   few:
     en: "Here are too few hills for an average. Climb to level 3 or higher."
-    vi: "Ở đây có quá ít đỉnh để lấy trung bình. Hãy lên mức 3 hoặc cao hơn."
+    vi: "Ở đây có quá ít ngọn đồi để lấy trung bình. Hãy lên mức 3 hoặc cao hơn."
 # From a second program: Hermite polynomials with 400 Gauss points. For level 0 the two numbers are erf(1/2) and 1 - erf(1).
 checks:
   - in: {n: 0, avg: 0}

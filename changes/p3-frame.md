@@ -1,1 +1,0 @@
-- Added: The frame of volume P3, Chemical Thermodynamics: the notation and the quantities of the volume, 33 new concepts with Vietnamese terms for most of them, and the first helpers for its figures: a system with its border and its account, and the shared numbers.

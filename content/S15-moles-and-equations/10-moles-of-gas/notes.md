@@ -34,7 +34,7 @@ The page @sec:lit-school has no amounts and no steps, because these belong to th
 
 ## Where it goes
 
-Volume S16 tells why warm gas needs more room, and how temperature, pressure and volume belong together. Chapter 11 of this volume comes back to the eggshell. Chapter 12 asks how large the doubt of such a lab is. Volume P1 has the same cube with more digits, and it tells of the new gas that Rayleigh found.
+Volume S16 tells why warm gas needs more room, and how temperature, pressure and volume belong together. Chapter 12 asks how large the doubt of such a lab is. Volume P1 has the same cube with more digits, and it tells of the new gas that Rayleigh found.
 
 ## Talk about it
 
