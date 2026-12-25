@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b2-02-summary-q-and-k from figs/B2/b2-02-true.py, function summary; fig:fre-summary -->
-<metadata id="m3-figure">{"name": "b2-02-summary-q-and-k", "source": "figs/B2/b2-02-true.py", "function": "summary", "labels": ["fig:fre-summary"], "sha256": "18afdd8b587024eafa43c5a1792747fade082a2288a62cf3440034742407fa59", "kind": "drawing", "alt": "Four panels. The distance: a disc Q and a bar K prime on one line, with an arrow from Q to K prime. A partner: X with a phosphate goes on to Y. A pull: one molecule of B, and an arrow that takes it to C. A flow: a tub with water that comes in and goes out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-summary-q-and-k", "source": "figs/B2/b2-02-true.py", "function": "summary", "labels": ["fig:fre-summary"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "drawing", "alt": "Four panels. The distance: a disc Q and a bar K prime on one line, with an arrow from Q to K prime. A partner: X with a phosphate goes on to Y. A pull: one molecule of B, and an arrow that takes it to C. A flow: a tub with water that comes in and goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

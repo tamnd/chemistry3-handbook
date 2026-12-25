@@ -27,7 +27,7 @@ readout:
     unit: "kJ/mol"
     digits: 1
 say:
-  on:
+  forward:
     en: "Q is smaller than K′. The step runs forward and makes product."
     vi: "Q nhỏ hơn K′. Bước này chạy theo chiều thuận và tạo ra sản phẩm."
   rest:

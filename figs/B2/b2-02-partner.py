@@ -65,15 +65,15 @@ def shared(c):
     for n, (a, b) in enumerate(((6.7, 5.5), (3.4, 2.4))):
         c.arrow((6.3, a), (6.3, b), color=INK, width=2.0)
         words(c, 6.55, (a + b) / 2, f"step {n + 1}", pos="right")
-        m = (a + b) / 2
+        m = (a + b) / 2 - 0.28 * n                  # below the frame
         c.path([(3.0 + 3.25 * math.sin(math.radians(t)), m + 0.62 * math.cos(math.radians(t))) for t in range(0, 171, 5)], color=GREY, width=1.3)
         t0, t1 = math.radians(168), math.radians(180)
         c.arrow((3.0 + 3.25 * math.sin(t0), m + 0.62 * math.cos(t0)), (3.0 + 3.25 * math.sin(t1), m + 0.62 * math.cos(t1)), color=GREY, width=1.3)
     atp(c, 2.4, 6.85, 0.34)
     adp(c, 2.4, 5.5, 0.34)
-    words(c, 2.85, 3.52, r"ammonia, $\mathrm{NH_3}$", PRODUCT, pos="left")
-    phosphate(c, 2.55, 2.28, 0.14, "")
-    words(c, 2.3, 2.28, "phosphate", PHOSPHATE, pos="left")
+    words(c, 2.85, 3.24, r"ammonia, $\mathrm{NH_3}$", PRODUCT, pos="left")
+    phosphate(c, 2.55, 2.0, 0.14, "")
+    words(c, 2.3, 2.0, "phosphate", PHOSPHATE, pos="left")
 
 
 @figure("b2-02-neighbour-pulls", size=(FULL, 3.1), kind="particles",

@@ -80,7 +80,7 @@ def where(c):
 
 
 @figure("b2-02-error-sign-decides", size=(FULL, 3.2), kind="graph",
-        alt="Ten numbered points. To the right the standard value from minus 35 to 30, upward the real value from minus 40 to 10 kilojoules per mole. Two fields are shaded, left below and right above. Steps 1, 3, 5, 8, 9 and 10 lie in them. Steps 2, 4, 6 and 7 lie outside.")
+        alt="Ten numbered points. To the right the standard value from minus 35 to 30, upward the real value from minus 40 to 10 kilojoules per mole. Two fields are shaded, left below and right above. Steps 1, 3 and 10 are full grey points inside them. Steps 2, 4 and 6 are full red points outside. Steps 5, 7, 8 and 9 are empty circles a little above zero.")
 def wrong(c):
     page(c, FULL, 3.2)
     p = Plot(c, (1.5, 1.25, 12.9, 7.3), (-35, 30), (-40, 10))
@@ -90,16 +90,19 @@ def wrong(c):
     p.level(0, dash="solid", width=0.7)
     p.upright(0, dash="solid", width=0.7)
     side = {1: (0, 1), 2: (0, -1), 3: (0, 1), 4: (0, -1), 5: (0, 1), 6: (0, -1), 7: (0, 1), 8: (0, 1), 9: (0, 1), 10: (0, 1)}
-    out = set()
+    out, unsure = set(), set()
     for n, (a, b) in enumerate(zip(TABLE, CELL, strict=True), 1):
-        bad = (a > 0) != (b > 0)
+        open_sign = b > 0                       # the path runs, so no real value can be above zero: this sign is false or not sure
+        bad = not open_sign and a > 0
         out |= {n} if bad else set()
+        unsure |= {n} if open_sign else set()
         x, y = p.at(a, b)
-        c.circle((x, y), 0.11, fill=WRONG if bad else GREY, color=WRONG if bad else GREY, width=1.0)
+        c.circle((x, y), 0.11, fill="white" if open_sign else WRONG if bad else GREY, color=WRONG if bad else GREY, width=1.0)
         words(c, x + 0.36 * side[n][0], y + 0.36 * side[n][1], str(n), WRONG if bad else GREY)
-    assert out == {2, 4, 6, 7}
+    assert (out, unsure) == ({2, 4, 6}, {5, 7, 8, 9})
     p.text(-34, -37, "the rule is right here", GREY, pos="right")
     p.text(2, -20, "outside: the rule is wrong", WRONG, pos="right")
+    p.text(2, -26, "empty circle: sign not sure", GREY, pos="right")
 
 
 @figure("b2-02-problem-three-in-a-row", size=(4.2, 2.4), kind="graph",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure b2-02-check-liar from figs/B2/b2-02-true.py, function liar; fig:fre-check-liar -->
-<metadata id="m3-figure">{"name": "b2-02-check-liar", "source": "figs/B2/b2-02-true.py", "function": "liar", "labels": ["fig:fre-check-liar"], "sha256": "18afdd8b587024eafa43c5a1792747fade082a2288a62cf3440034742407fa59", "kind": "drawing", "alt": "Four circles in a row. A 1.0, B 0.50, C 0.90, D 0.20 millimoles per litre. The arrows between them have the constants 2.0, 0.50 and 4.0."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-check-liar", "source": "figs/B2/b2-02-true.py", "function": "liar", "labels": ["fig:fre-check-liar"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "drawing", "alt": "Four circles in a row. A 1.0, B 0.50, C 0.90, D 0.20 millimoles per litre. The arrows between them have the constants 2.0, 0.50 and 4.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

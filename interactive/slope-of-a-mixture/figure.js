@@ -16,7 +16,7 @@ chbFigure("slope-of-a-mixture", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var q = v.s / (100 - v.s), d = v.g + RT * Math.log(q);
-      return { q: q, k: Math.exp(-v.g / RT), d: d, say: Math.abs(d) < 0.15 ? "rest" : d < 0 ? "on" : "back" };
+      return { q: q, k: Math.exp(-v.g / RT), d: d, say: Math.abs(d) < 0.15 ? "rest" : d < 0 ? "forward" : "back" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k, n, full, y = MID - 3 * m.d, base = 212;

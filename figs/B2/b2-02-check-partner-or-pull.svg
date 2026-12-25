@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-02-check-partner-or-pull from figs/B2/b2-02-partner.py, function stories; fig:fre-check-partner -->
-<metadata id="m3-figure">{"name": "b2-02-check-partner-or-pull", "source": "figs/B2/b2-02-partner.py", "function": "stories", "labels": ["fig:fre-check-partner"], "sha256": "de566a0cf7a79ccf61c3f0e0f9552d48d577a212d692c57fae245addba06942d", "kind": "drawing", "alt": "Four cards. One: X and ATP give X-P and ADP, then X-P gives Y and phosphate. Two: X turns into Y, and the next enzyme turns Y into Z at once. Three: X turns into Y, and beside it ATP reacts with water. Four: W-Z and X give XZ and W, then XZ gives Y and Z."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-check-partner-or-pull", "source": "figs/B2/b2-02-partner.py", "function": "stories", "labels": ["fig:fre-check-partner"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "drawing", "alt": "Four cards. One: X and ATP give X-P and ADP, then X-P gives Y and phosphate. Two: X turns into Y, and the next enzyme turns Y into Z at once. Three: X turns into Y, and beside it ATP reacts with water. Four: W-Z and X give XZ and W, then XZ gives Y and Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-02-two-side-by-side from figs/B2/b2-02-partner.py, function beside; fig:fre-side-by-side -->
-<metadata id="m3-figure">{"name": "b2-02-two-side-by-side", "source": "figs/B2/b2-02-partner.py", "function": "beside", "labels": ["fig:fre-side-by-side"], "sha256": "de566a0cf7a79ccf61c3f0e0f9552d48d577a212d692c57fae245addba06942d", "kind": "drawing", "alt": "A beaker with two reactions. Left: ATP and water turn into ADP and phosphate, and three wavy lines of heat go up. Right: glutamate and ammonia with an arrow to glutamine that is crossed out. Between them is a dashed line and the words: no shared molecule."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-two-side-by-side", "source": "figs/B2/b2-02-partner.py", "function": "beside", "labels": ["fig:fre-side-by-side"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "drawing", "alt": "A beaker with two reactions. Left: ATP and water turn into ADP and phosphate, and three wavy lines of heat go up. Right: glutamate and ammonia with an arrow to glutamine that is crossed out. Between them is a dashed line and the words: no shared molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

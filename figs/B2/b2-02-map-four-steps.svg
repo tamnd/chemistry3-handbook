@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="248.47pt" viewBox="0 0 377.11 248.47">
 <!-- figure b2-02-map-four-steps from figs/B2/b2-02-true.py, function where; fig:fre-map -->
-<metadata id="m3-figure">{"name": "b2-02-map-four-steps", "source": "figs/B2/b2-02-true.py", "function": "where", "labels": ["fig:fre-map"], "sha256": "18afdd8b587024eafa43c5a1792747fade082a2288a62cf3440034742407fa59", "kind": "drawing", "alt": "The map of this volume. The street from glucose 6-phosphate over two trioses to pyruvate is dark. Beside it stand four numbers: 2 and 5 on its upper part, 8 and 10 on its lower part. All the other streets are pale."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-map-four-steps", "source": "figs/B2/b2-02-true.py", "function": "where", "labels": ["fig:fre-map"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "drawing", "alt": "The map of this volume. The street from glucose 6-phosphate over two trioses to pyruvate is dark. Beside it stand four numbers: 2 and 5 on its upper part, 8 and 10 on its lower part. All the other streets are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

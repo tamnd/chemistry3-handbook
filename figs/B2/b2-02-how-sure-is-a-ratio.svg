@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-02-how-sure-is-a-ratio from figs/B2/b2-02-true.py, function sure; fig:fre-how-sure -->
-<metadata id="m3-figure">{"name": "b2-02-how-sure-is-a-ratio", "source": "figs/B2/b2-02-true.py", "function": "sure", "labels": ["fig:fre-how-sure"], "sha256": "18afdd8b587024eafa43c5a1792747fade082a2288a62cf3440034742407fa59", "kind": "graph", "alt": "The delta G of step 5, plus 2.4 kilojoules per mole, with four bars of doubt. For 10 percent on each concentration the bar goes from 1.9 to 2.9, for 20 percent from 1.4 to 3.5, for a factor of 1.5 from 0.3 to 4.5, for a factor of 2 from minus 1.2 to 6.0."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-how-sure-is-a-ratio", "source": "figs/B2/b2-02-true.py", "function": "sure", "labels": ["fig:fre-how-sure"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "graph", "alt": "The delta G of step 5, plus 2.4 kilojoules per mole, with four bars of doubt. For 10 percent on each concentration the bar goes from 1.9 to 2.9, for 20 percent from 1.4 to 3.5, for a factor of 1.5 from 0.3 to 4.5, for a factor of 2 from minus 1.2 to 6.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

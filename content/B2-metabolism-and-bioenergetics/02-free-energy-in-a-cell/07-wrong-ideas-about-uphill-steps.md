@@ -15,7 +15,7 @@ But for step 2 it is wrong (@sec:fre-two-numbers). The sign in the table answers
 :::
 
 ::: figure fig:fre-error-sign {fig=b2-02-error-sign-decides width=1}
-The ten steps of glycolysis, with the standard value from left to right and the real value upward. The wrong rule expects all the points in the two shaded fields. Steps 2, 4, 6 and 7 are outside. Data as in @fig:fre-ten-bars.
+The ten steps of glycolysis, with the standard value from left to right and the real value upward. The wrong rule expects all the points in the two shaded fields. Steps 2, 4 and 6 are outside, and there the rule is wrong. The empty circles are steps 5, 7, 8 and 9. Their real values come out a little above zero, and this cannot be true on a path that runs (@sec:fre-true-numbers). So their signs are not sure, and we do not count them. Data as in @fig:fre-ten-bars.
 :::
 
 ::: misconception mis:fre-body-in-equilibrium (A living thing is at equilibrium)

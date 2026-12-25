@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-02-pull-and-push from figs/B2/b2-02-partner.py, function pull; fig:fre-pull-and-push -->
-<metadata id="m3-figure">{"name": "b2-02-pull-and-push", "source": "figs/B2/b2-02-partner.py", "function": "pull", "labels": ["fig:fre-pull-and-push"], "sha256": "de566a0cf7a79ccf61c3f0e0f9552d48d577a212d692c57fae245addba06942d", "kind": "graph", "alt": "Two plots under each other for A, B, C and D. Above, the standard values: minus 4 to B, plus 12 to C, minus 14 to D. Below, on a scale of logarithms from 0.001 to 10 millimoles per litre, the concentrations: A 1, B 1.5, C 0.0044, D 0.31. Each step has minus 3 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-pull-and-push", "source": "figs/B2/b2-02-partner.py", "function": "pull", "labels": ["fig:fre-pull-and-push"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "graph", "alt": "Two plots under each other for A, B, C and D. Above, the standard values: minus 4 to B, plus 12 to C, minus 14 to D. Below, on a scale of logarithms from 0.001 to 10 millimoles per litre, the concentrations: A 1, B 1.5, C 0.0044, D 0.31. Each step has minus 3 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

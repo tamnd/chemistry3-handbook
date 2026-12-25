@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-02-partner-or-pull from figs/B2/b2-02-partner.py, function two; fig:fre-partner-or-pull -->
-<metadata id="m3-figure">{"name": "b2-02-partner-or-pull", "source": "figs/B2/b2-02-partner.py", "function": "two", "labels": ["fig:fre-partner-or-pull"], "sha256": "de566a0cf7a79ccf61c3f0e0f9552d48d577a212d692c57fae245addba06942d", "kind": "drawing", "alt": "Two columns. Partner: X with a phosphate goes on to Y. The reaction changes, the constant is another one, both steps share a molecule, and ATP is one example. Pull: X goes to Y, and Y is carried off to Z. The mixture changes, the constant is the same, nothing is given, and step 4 of glycolysis is an example."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-partner-or-pull", "source": "figs/B2/b2-02-partner.py", "function": "two", "labels": ["fig:fre-partner-or-pull"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "drawing", "alt": "Two columns. Partner: X with a phosphate goes on to Y. The reaction changes, the constant is another one, both steps share a molecule, and ATP is one example. Pull: X goes to Y, and Y is carried off to Z. The mixture changes, the constant is the same, nothing is given, and step 4 of glycolysis is an example."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

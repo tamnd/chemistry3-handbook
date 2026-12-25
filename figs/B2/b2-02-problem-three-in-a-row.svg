@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.38pt" height="169.27pt" viewBox="0 0 292.38 169.27">
 <!-- figure b2-02-problem-three-in-a-row from figs/B2/b2-02-true.py, function row; fig:fre-problem-row -->
-<metadata id="m3-figure">{"name": "b2-02-problem-three-in-a-row", "source": "figs/B2/b2-02-true.py", "function": "row", "labels": ["fig:fre-problem-row"], "sha256": "18afdd8b587024eafa43c5a1792747fade082a2288a62cf3440034742407fa59", "kind": "graph", "alt": "Three bars on a scale from 0 to 1 millimole per litre with a mark at each tenth. A is 0.8, B is 0.1, C is 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-problem-three-in-a-row", "source": "figs/B2/b2-02-true.py", "function": "row", "labels": ["fig:fre-problem-row"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "graph", "alt": "Three bars on a scale from 0 to 1 millimole per litre with a mark at each tenth. A is 0.8, B is 0.1, C is 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b2-02-neighbour-pulls from figs/B2/b2-02-partner.py, function neighbour; fig:fre-neighbour, fig:fre-pull-moves -->
-<metadata id="m3-figure">{"name": "b2-02-neighbour-pulls", "source": "figs/B2/b2-02-partner.py", "function": "neighbour", "labels": ["fig:fre-neighbour", "fig:fre-pull-moves"], "sha256": "de566a0cf7a79ccf61c3f0e0f9552d48d577a212d692c57fae245addba06942d", "kind": "particles", "alt": "Two rows. Above, without the neighbour: nine molecules of A, three of B, and arrows of the same length in both directions. The way to C is closed. Below, with the neighbour: nine of A, one of B, five of C. A long arrow goes from A to B, a tiny one goes back, and a long one goes from B to C."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-neighbour-pulls", "source": "figs/B2/b2-02-partner.py", "function": "neighbour", "labels": ["fig:fre-neighbour", "fig:fre-pull-moves"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "particles", "alt": "Two rows. Above, without the neighbour: nine molecules of A, three of B, and arrows of the same length in both directions. The way to C is closed. Below, with the neighbour: nine of A, one of B, five of C. A long arrow goes from A to B, a tiny one goes back, and a long one goes from B to C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

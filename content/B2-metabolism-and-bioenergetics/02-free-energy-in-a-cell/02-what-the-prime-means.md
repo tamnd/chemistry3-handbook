@@ -32,7 +32,7 @@ What a table holds fixed, and what you still have to bring yourself. The upper r
 The standard value of a step that gives off one hydrogen ion, against the pH, at 25 °C. At pH 7 it is the 6.30 kJ/mol of the table, and above pH 8.1 it is negative. Computed; that phosphate also changes its charges with the pH is left out.
 :::
 
-*Magnesium and salt.* A magnesium ion has two positive charges, and it likes to sit on the phosphate groups of ATP. It holds ATP more strongly than ADP, so it is a help for the side of ATP. The people who run a large free table of such values, eQuilibrator, say what this does. For ATP and water at pH 7 they give about −28 kJ/mol with the magnesium of a normal cell, and about −31 without any [@equilibratorfaq2026]. All other salts change the value a little too, because charged particles feel their neighbours. The table on your desk has *one* choice for all of this [@beber2022].
+*Magnesium and salt.* A magnesium ion has two positive charges, and it sits on the phosphate groups of ATP. It holds ATP more strongly than ADP, so it is a help for the side of ATP. The people who run a large free table of such values, eQuilibrator, say what this does. For ATP and water at pH 7 they give about −28 kJ/mol with the magnesium of a normal cell, and about −31 without any [@equilibratorfaq2026]. All other salts change the value a little too, because charged particles feel their neighbours. The table on your desk has *one* choice for all of this [@beber2022].
 
 *The temperature.* Almost all tables are for 25 °C, and you are at 37 °C. For most steps this moves the standard value by a few kilojoules at most. But the factor $RT$ in front of the logarithm is known exactly, so we always use the $RT$ of 37 °C for a warm cell.
 

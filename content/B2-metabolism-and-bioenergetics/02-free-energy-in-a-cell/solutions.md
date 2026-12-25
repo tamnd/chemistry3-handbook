@@ -12,7 +12,7 @@ title: Answers
 
 ::: answer chk:fre-prime
 1. Only the card with 37 °C. The pH of 7.4 belongs to another mixture, and the table for pH 7 stays what it is. For this cell you would need the value for pH 7.4.
-2. The cards with the product, with the pH and with the temperature. Twice as much enzyme changes the speed, and not $\Delta G$.
+2. The cards with the product and with the temperature. The card with the pH too, if the step takes or gives a hydrogen ion. For other steps the pH changes nothing. Twice as much enzyme changes the speed, and not $\Delta G$.
 3. $3 - 5.7 = -2.7$ kJ/mol.
 :::
 
@@ -210,7 +210,7 @@ At rest each step is at rest. Write C/A as a product of two ratios.
 1. On the first road $\mathrm{B}/\mathrm{A} = K_1$ and $\mathrm{C}/\mathrm{B} = K_2$ at rest. So $\mathrm{C}/\mathrm{A} = K_1K_2 = 10$. On the second road the equation is A → C. Its standard value is the sum of the two, because the Gibbs energy forgets the path. So its constant is the product, 10 again.
 2. $\mathrm{A}(1 + 0.020 + 10) = 1.0$, so A = 0.091 mmol/L. Then B = 0.0018 mmol/L and C = 0.907 mmol/L.
 3. The ratio of C to A is the same, and B is on the enzyme only. The solution holds as much A and C as before, up to the two thousandths of B.
-4. When a free B would get lost: if it reacts with water, if it does harm, or if another enzyme likes it too. Also when B would be so thin that the next enzyme would hardly ever meet one. If B is safe and plenty, the first road is simpler.
+4. When a free B would get lost: if it reacts with water, if it does harm, or if another enzyme uses it too. Also when B would be so thin that the next enzyme would hardly ever meet one. If B is safe and plenty, the first road is simpler.
 :::
 
 ::: hint exr:fre-measure-first
