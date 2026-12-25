@@ -6,7 +6,7 @@ title: Far from rest
 
 ## The question {#sec:trf-lab-question}
 
-Somebody gives you the amounts of all substances of glycolysis in a red blood cell. He does not tell you which enzymes are gates. Can you find the places where a gate could stand from the numbers?
+Somebody gives you the amounts of all substances of glycolysis in a red blood cell, but not which enzymes are gates. Can you find the places where a gate could stand from the numbers?
 
 ::: lab lab:trf-far-from-rest (Ten steps on one scale) {kind=data data=B2/red-cell-steps materials=none}
 

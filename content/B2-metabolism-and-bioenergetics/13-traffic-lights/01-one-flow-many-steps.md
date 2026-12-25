@@ -53,7 +53,7 @@ So $Q/K' = 0.168/246 = 6.8 \times 10^{-4}$, about 1/1500.
 $Q/K'$ for the ten steps of glycolysis in a red blood cell. The axis goes in powers of ten. Three steps stand far to the left, and seven stand near 1. Computed from the data of `red-cell-steps`.
 :::
 
-@fig:trf-far-and-near shows all ten steps. Steps 1, 3 and 10 are far from rest: their quotient would have to grow by a factor of 1000 or more. The other seven stand near 1. Four of them even stand a little above 1, step 5 at 2.5. That cannot be true for a road that runs forward. The amounts were measured in many laboratories and by different methods, and some of them are not well known. The page of the lab @lab:trf-far-from-rest asks how large the doubt must be.
+@fig:trf-far-and-near shows all ten steps. Steps 1, 3 and 10 are far from rest: their quotient would have to grow by a factor of 1000 or more. The other seven stand near 1. Four of them even stand a little above 1, step 5 at 2.5. That cannot be true for a road that runs forward. The amounts were measured in many laboratories and by different methods, and some of them are not well known. @lab:trf-far-from-rest asks how large the doubt must be.
 
 ## A step on a leash {#sec:trf-leash}
 

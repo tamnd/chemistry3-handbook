@@ -93,5 +93,5 @@ Four lines about the way up from two pyruvate to one glucose. One of them is wro
 :::
 
 ::: check chk:trf-way-up
-(a) Which line in @fig:trf-check-way-up is wrong, and what must it say? (b) Why does a muscle not give glucose to the blood, although it has much glucose 6-phosphate? (c) A friend says: "The way up runs, so the way down must have a positive $\Delta G$ at this moment." What is wrong?
+Look at @fig:trf-check-way-up. (a) Which line is wrong, and what must it say? (b) Why does a muscle not give glucose to the blood, although it has much glucose 6-phosphate? (c) A friend says: "The way up runs, so the way down must have a positive $\Delta G$ at this moment." What is wrong?
 :::

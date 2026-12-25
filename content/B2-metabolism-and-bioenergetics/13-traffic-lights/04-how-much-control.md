@@ -70,7 +70,7 @@ You cannot always count enzymes. But you can look at the amounts between the gat
 The amounts between the gates before and after gate 2 closes to a quarter of its width. Before the gate they rise, and after it they fall. Computed from the row of gates.
 :::
 
-This is how a chemist finds the gate that moved. He compares the amounts in two states of a cell and looks for the place where the sign of the change turns round. A rise of the flux with *less* in front of a gate means that this gate has opened.
+This is how a chemist finds the gate that moved: compare the amounts in two states of a cell, and look for the place where the sign of the change turns round. A rise of the flux with *less* in front of a gate means that this gate has opened.
 
 ## What was measured {#sec:trf-measured}
 
