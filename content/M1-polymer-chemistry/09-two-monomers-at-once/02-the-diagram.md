@@ -99,12 +99,12 @@ Put in whatever you like, the chain comes out half and half. The curve is a plat
 ## Do real points lie on it? {#sec:cop-real-points}
 
 ::: figure fig:cop-points-of-one-paper {fig=m1-09-points-of-one-paper width=1}
-Ten runs of styrene with methyl methacrylate at 90 °C, from a paper of 2026. The points are our own sums from its table of masses. The curve has the two ratios that the authors give.
+Ten runs of styrene with methyl methacrylate at 90 °C, from a paper of 2026. The points are our own sums from its table of masses. Each point is the mean of the chains made up to 10 to 34 percent. The curve has the two ratios that the authors give, and it stands for the first chains.
 :::
 
-A curve is a promise. @fig:cop-points-of-one-paper is a look at the facts [@wakiuchi2026]. The authors let the two liquids flow through a warm tube and changed the mixture on the way, so that one run after the other came out. Their table has the masses of what went in and what came out, and from these masses we worked out the shares.
+A curve is a promise. @fig:cop-points-of-one-paper is a look at the facts [@wakiuchi2026]. The authors let the two liquids flow through a warm tube and changed the mixture on the way, so that one run after the other came out. Their table has the masses of what went in and what came out, and from these masses we worked out the shares. One warning: between 10 and 34 percent of the monomers had reacted. So a point is the mean of all chains up to there, and not the first chains, for which the curve is drawn.
 
-The points follow the curve. They also scatter, by a few hundredths. The authors smooth their data before they look for the ratios, and we did not. If you search for the best pair with our raw points, you get 0.52 and 0.60 instead of their 0.485 and 0.418. Keep this in mind for @sec:cop-large-error. The points look good, and still the second ratio moves by a third.
+The points follow the curve. They also scatter, by a few hundredths. If you search for the best pair with these ten points and @eq:cop-mayo-lewis, you get 0.54 and 0.62. If you also count how the mixture changes on the way (@sec:cop-goes-first), you get 0.51 and 0.59. The authors count this change too, but they rebuilt many more points from infrared spectra, and they got 0.485 and 0.418. Keep this in mind for @sec:cop-large-error. The points look good, and still the second ratio is not the same.
 
 ## Where the curve crosses {#sec:cop-crossing}
 

@@ -78,16 +78,20 @@ Dibutyl itaconate with two partners. Each cross is one work, and its arms are th
 ## A step that goes back {#sec:cop-step-back}
 
 ::: figure fig:cop-itaconate {fig=m1-09-itaconate-2025 width=1}
-Methyl methacrylate with dibutyl itaconate. Two published pairs of ratios, two curves.
+Methyl methacrylate with dibutyl itaconate. Two published pairs of ratios, put into the simple equation, give two curves.
 :::
 
 Look at the two curves for methyl methacrylate and the itaconate (@fig:cop-itaconate). At half and half one says 0.77 and the other one says 0.58. Which is right?
 
-The authors of 2025 have an idea why such numbers differ so much from work to work [@gupta2025]. An end with an itaconate can *lose* its last unit again. Its growth runs backwards a little, as in Chapter 8. If you do not count this step, the itaconate looks as if the ends did not take it. What the ratios then show is not the choice of the end, but the choice and the loss together.
+Here is something that looks like an explanation. An end with an itaconate can *lose* its last unit again [@gupta2025]. Its growth runs backwards a little, as in Chapter 8. If you do not count this step, the itaconate looks as if the ends did not take it, and its ratio can come out too small. What the ratio then shows is not only the choice of the end, but the choice and the loss together. (With the step in the sum, a pair has no single curve any more. The curve then depends a little on how much monomer is in the solution. Our 0.77 is from the simple equation, without it.)
 
-So they put the step back into the sum, with a constant for it. And then something happened that every reader of a table should know. For butyl acrylate with the itaconate there are two published constants for the step back. With one of them they got 0.68 and 0.68 for the two ratios. With the other one they got 0.71 and 1.36. Both fits, they write, are reasonably good. The points could not tell the two apart.
+Does it fit? Take butyl acrylate with the itaconate, the pair on the left of @fig:cop-check-is-it-different. A work at 50 °C did not count the step and gave the itaconate a ratio of 0.76. Another work, at 60 and 80 °C, counted it and gave 1.26. That is the right direction.
 
-A ratio is not a property that sits in a molecule, like its mass. It is what comes out when *points* are put through a *picture*. Change the picture, and the number changes, although not one point has moved.
+Now our two curves. The work without the step gives the itaconate 0.71. The work with the step gives it 0.38. That is the *wrong* direction. The step back should make the number larger, and it is smaller. So it does not explain this gap. The authors looked at the warmth and at the amount of monomer too, and these do not explain it either. They write only that the ratios differ, while the mixture drifts in much the same way in both works. As far as we have read, nobody has explained it yet.
+
+And there is one more thing that every reader of a table should know. For the step back you need a constant, and there are two published ones. With one of them the authors got 0.68 and 0.68 for butyl acrylate and the itaconate. With the other one they got 0.71 and 1.36. Both fits, they write, are reasonably good. The points could not tell the two apart.
+
+So the same points gave two pairs of numbers, and much the same drift in two laboratories gave two pairs as well. A ratio is not a property that sits in a molecule, like its mass. It is what comes out when *points* are put through a *picture*. Change the picture, and the number changes, although not one point has moved.
 
 ## What to write down {#sec:cop-what-to-write}
 

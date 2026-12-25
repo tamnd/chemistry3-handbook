@@ -12,7 +12,7 @@ In 1944 three papers came out within one year, all with the same thought of two 
 
 ## Where it is used today
 
-Rubber of tyres, soles of shoes, toy bricks, clear bottles, the binder in many paints: many plastics that you touch have a second monomer in them. The sources are named in @sec:cop-why-two. Which one is in a thing in *your* hand, its label seldom says.
+Rubber of tyres, soles of shoes, toy bricks, clear bottles: many plastics that you touch have a second monomer in them. The sources are named in @sec:cop-why-two. Which one is in a thing in *your* hand, its label seldom says.
 
 ## Loose ends
 

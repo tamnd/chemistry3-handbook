@@ -32,7 +32,7 @@ title: Answers and Solutions
 ::: answer chk:cop-is-it-different
 1. No. The two crosses lie over each other in both directions.
 2. Yes. The gaps are much larger than the arms.
-3. Hardly. For styrene, 20 degrees moved the ratios by 0.15 and less. Here one of them falls from 3.5 to 1.3. The older work did not count a step that goes back, and the newer one did. And its authors write that the drift in both works looks much the same, although the ratios do not. So a part of the gap comes from the way in which points are turned into ratios (@sec:cop-step-back).
+3. Hardly. For styrene, 20 degrees moved the ratios by 0.15 and less. Here one of them falls from 3.5 to 1.3. The authors of the newer work write that the drift in both works looks much the same, although the ratios do not. So a part of the gap may come from the way in which points are turned into ratios. Nobody has shown it (@sec:cop-step-back).
 :::
 
 ## First steps

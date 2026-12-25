@@ -82,7 +82,7 @@ Take the clear bottle. Its polyester is made by step growth (Chapter 4), so our 
 | what you buy | the units | what the second one does |
 | --- | --- | --- |
 | rubber of car tyres | butadiene, styrene | more styrene makes it harder [@wikipediasbr2026] |
-| soft soles and foam mats | ethylene, 1 to 40 % vinyl acetate | more of it makes the plastic softer [@wikipediaeva2026] |
+| soft soles and foam mats | ethylene, 1 to 40 % vinyl acetate by mass | more of it makes the plastic softer [@wikipediaeva2026] |
 | toy bricks and cases | styrene, acrylonitrile, butadiene | three units, clear jobs: hard, resistant, tough [@wikipediaabs2026] |
 
 A word about the monomers in this table, from the records of PubChem [@pubchem2026]. Butadiene is a gas that burns easily and can cause cancer. Acrylonitrile is a poison through the skin, through the mouth and through the air, and can cause cancer. Vinyl acetate catches fire easily and is suspected of causing cancer. These are poisons in the plant. In the finished plastic their double bonds are gone, and it is another substance.
