@@ -21,7 +21,7 @@ The numbers are. This is a good thing to learn early: a table can be judged by s
 ::: example ex:fre-a-number-that-lies (A number that cannot be true)
 Step 5 turns dihydroxyacetone phosphate into glyceraldehyde 3-phosphate. It has $\Delta G^{\circ\prime} = +7.56$ kJ/mol. The table of the cell gives 0.14 mmol/L of the first and 0.019 mmol/L of the second. By how much must the ratio be wrong?
 
-*Where it would rest:* $K' = e^{-7.56/2.579} = 0.053$.
+*Where it would rest:* the constant is $e^{-7.56/2.579} = 0.053$.
 
 *Where it is said to be:* $Q = 0.019/0.14 = 0.136$. This is above $K'$, and $\Delta G = 2.579 \times \ln(0.136/0.053) = +2.4$ kJ/mol. With these numbers the step runs backward.
 

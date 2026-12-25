@@ -43,7 +43,7 @@ This is the form to keep in your head. If $Q$ is smaller than $K'$, the logarith
 ::: example ex:fre-one-third (One third in the flask, one seventh in the cell)
 The step from glucose 6-phosphate to fructose 6-phosphate has $\Delta G^{\circ\prime} = +1.67$ kJ/mol. Where does it rest in a flask at 25 °C? How large is $\Delta G$ in the red blood cell at 37 °C?
 
-*In the flask.* $RT = 2.479$ kJ/mol, so $K' = e^{-1.67/2.479} = 0.51$. With $x$ for the share of the product, $x/(1-x) = 0.51$, and this gives $x = 0.51/1.51 = 0.34$. It is one third.
+*In the flask.* $RT = 2.479$ kJ/mol, so the constant is $e^{-1.67/2.479} = 0.51$. With $x$ for the share of the product, $x/(1-x) = 0.51$, and this gives $x = 0.51/1.51 = 0.34$. It is one third.
 
 *In the cell.* $RT = 2.579$ kJ/mol at 37 °C, and
 $$ \Delta G = 1.67 + 2.579 \times \ln 0.169 = 1.67 - 4.59 = -2.9\ \text{kJ/mol}. $$
