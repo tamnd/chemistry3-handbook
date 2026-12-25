@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p5-04-heavy-water-is-clear from figs/P5/p5-04-heavy-water-is-clear.py, function draw; fig:shk-heavy -->
-<metadata id="m3-figure">{"name": "p5-04-heavy-water-is-clear", "source": "figs/P5/p5-04-heavy-water-is-clear.py", "function": "draw", "labels": ["fig:shk-heavy"], "sha256": "bebb50ec7fe7111ff238721c261b6452858625a4e4427af0c7483f014a2f8601", "kind": "spectrum", "alt": "Two rows of lines over one axis of the wavelength from 400 to 1500 nanometres. A strip of colours marks the visible light from 400 to 750. In the row O-H the lines for 6, 5 and 4 steps stand at 514, 607 and 747, inside the strip. In the row O-D the lines for 5, 4 and 3 steps stand at 813, 1005 and 1325, outside. Only 7 and 6 steps, at 594 and 685, stand inside."}</metadata>
+<metadata id="m3-figure">{"name": "p5-04-heavy-water-is-clear", "source": "figs/P5/p5-04-heavy-water-is-clear.py", "function": "draw", "labels": ["fig:shk-heavy"], "sha256": "f19e25bf6a5e904b18fcf597b32dbc8aae54ee825feeb4b4c80aab17cb8d9a4c", "kind": "spectrum", "alt": "Two rows of lines over one axis of the wavelength from 400 to 1500 nanometres. A strip of colours marks the visible light from 400 to 750. In the row O-H the lines for 6, 5 and 4 steps stand at 514, 607 and 747, inside the strip. In the row O-D the lines for 5, 4 and 3 steps stand at 813, 1005 and 1325, outside. Only 7 and 6 steps, at 594 and 685, stand inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -287,13 +287,13 @@
 <use xlink:href="#glyph-0-4" x="211.141" y="32.272"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="128.537" y="32.272"/>
-<use xlink:href="#glyph-0-24" x="132.698" y="32.272"/>
+<use xlink:href="#glyph-0-0" x="117.279" y="32.272"/>
+<use xlink:href="#glyph-0-24" x="121.439" y="32.272"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="137.789" y="32.272"/>
-<use xlink:href="#glyph-0-0" x="141.949" y="32.272"/>
-<use xlink:href="#glyph-0-26" x="146.11" y="32.272"/>
+<use xlink:href="#glyph-0-26" x="126.53" y="32.272"/>
+<use xlink:href="#glyph-0-0" x="130.691" y="32.272"/>
+<use xlink:href="#glyph-0-26" x="134.851" y="32.272"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-27" x="89.614" y="32.272"/>

@@ -21,7 +21,7 @@ The hydrogen atom is such a ball. In the reduced mass the light partner decides:
 From a carbon atom to a wall the line moves by 4 %, although the mass of the partner grows without a limit. So it does not matter for the hydrogen atom what else hangs on its carbon. *The mass has no say. Only the spring speaks.* And the spring of an X-H bond is stiffer for oxygen than for nitrogen, and stiffer for nitrogen than for carbon in most molecules. So O-H, N-H and C-H have three places, one beside the other, far above all other bonds.
 
 ::: figure fig:shk-light-atom {fig=p5-04-light-atom-on-a-heavy-wall width=1}
-A hydrogen atom on three partners. The arrows show how far each atom moves, twenty times too large for the drawing. With a heavy partner nearly all of the motion is in the hydrogen.
+A hydrogen atom on three partners. The bars under the atoms show how far each one moves in its lowest state, twenty times larger than the scale of the bonds. With a heavy partner nearly all of the motion is in the hydrogen.
 :::
 
 ## A stiff spring between soft ones {#sec:shk-stiff-spring}

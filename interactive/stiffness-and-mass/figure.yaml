@@ -1,0 +1,47 @@
+# P5, chapter 4. The place of the strong line of a perfect spring, 130.2791 cm-1 times the root of the stiffness in N/m over the reduced mass in u.
+# The reduced masses are those of H-35Cl, C-O and I-I. The points are the measured steps: 2885.98 and 2143.27 from the lists of ExoMol, 213.3 for
+# iodine from Huber and Herzberg. The still picture is figs/P5/p5-04-stiffness-and-mass.py.
+inputs:
+  - key: stiff
+    label: {en: "Stiffness of the bond", vi: "Độ cứng của liên kết"}
+    unit: "N/m"
+    min: 100
+    max: 2400
+    step: 20
+    start: 480
+  - key: pair
+    label: {en: "Pair of atoms: 1 is H and Cl, 2 is C and O, 3 is I and I", vi: "Cặp nguyên tử: 1 là H và Cl, 2 là C và O, 3 là I và I"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: mass
+    label: {en: "Reduced mass", vi: "Khối lượng rút gọn"}
+    unit: "u"
+    digits: 2
+  - key: place
+    label: {en: "Place of the line", vi: "Vị trí của vạch"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  light:
+    en: "One atom is light, so the pair is fast. A soft spring is enough for a high line."
+    vi: "Một nguyên tử nhẹ nên cặp này dao động nhanh. Lò xo mềm cũng đủ cho một vạch ở cao."
+  middle:
+    en: "Both atoms are of middle mass. Only a stiff spring brings the line above 2000."
+    vi: "Cả hai nguyên tử đều nặng vừa. Chỉ lò xo cứng mới đưa vạch lên trên 2000."
+  heavy:
+    en: "Both atoms are heavy. Even with a stiff spring the line stays low."
+    vi: "Cả hai nguyên tử đều nặng. Dù lò xo cứng, vạch vẫn ở thấp."
+checks:
+  - in: {stiff: 480, pair: 1}
+    out: {mass: 0.97959, place: 2883.8535162318, say: light}
+  - in: {stiff: 2400, pair: 1}
+    out: {mass: 0.97959, place: 6448.4924994462, say: light}
+  - in: {stiff: 1860, pair: 2}
+    out: {mass: 6.85621, place: 2145.7996306472, say: middle}
+  - in: {stiff: 100, pair: 3}
+    out: {mass: 63.4522, place: 163.5503234909, say: heavy}
+  - in: {stiff: 480, pair: 3}
+    out: {mass: 63.4522, place: 358.3208058530, say: heavy}

@@ -1,0 +1,61 @@
+# P5, chapter 4. The curve of Morse from two lines, for the reduced mass of H-35Cl, 0.97959 u, and the length 127.46 pm. The reader moves the first line and
+# the distance g of the second line from twice the first. Then we = first + g, wexe = g/2, depth = we^2/(2 g), and the energy to break from the lowest
+# rung is depth - we/2 + wexe/4, times 0.011962657 kJ/mol. The start, 2886 and 104, is hydrogen chloride from the list of ExoMol, rounded.
+# The still picture is figs/P5/p5-04-two-lines-draw-a-valley.py.
+inputs:
+  - key: one
+    label: {en: "First line", vi: "Vạch thứ nhất"}
+    unit: "cm⁻¹"
+    min: 2000
+    max: 3400
+    step: 2
+    start: 2886
+  - key: gap
+    label: {en: "Second line below twice the first by", vi: "Vạch thứ hai thấp hơn hai lần vạch thứ nhất"}
+    unit: "cm⁻¹"
+    min: 60
+    max: 300
+    step: 4
+    start: 104
+readout:
+  - key: two
+    label: {en: "Second line", vi: "Vạch thứ hai"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: depth
+    label: {en: "Depth of the valley", vi: "Độ sâu của giếng"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: energy
+    label: {en: "Energy to break the bond, by this curve", vi: "Năng lượng phá vỡ liên kết theo đường cong này"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: rungs
+    label: {en: "Number of rungs", vi: "Số mức năng lượng"}
+    digits: 0
+say:
+  measured:
+    en: "These are the lines of hydrogen chloride. The curve gives nearly 500 kJ/mol, and heats give 428. Two lines are a guess, not a measurement of the depth."
+    vi: "Đây là các vạch của hydrogen chloride. Đường cong cho gần 500 kJ/mol, còn phép đo nhiệt cho 428. Hai vạch chỉ cho một ước đoán, không phải phép đo độ sâu."
+  deep:
+    en: "The second line is close to twice the first. The steps shrink slowly, and the valley is deep."
+    vi: "Vạch thứ hai gần hai lần vạch thứ nhất. Các bậc co lại chậm, và giếng sâu."
+  shallow:
+    en: "The second line is far below twice the first. The steps shrink fast, and the molecule breaks early."
+    vi: "Vạch thứ hai thấp hơn nhiều so với hai lần vạch thứ nhất. Các bậc co lại nhanh, và phân tử sớm bị phá vỡ."
+  moved:
+    en: "The steps shrink as in hydrogen chloride, but the first step has another size. A larger first step gives a deeper valley."
+    vi: "Các bậc co lại như ở hydrogen chloride, nhưng bậc thứ nhất có độ lớn khác. Bậc thứ nhất lớn hơn thì giếng sâu hơn."
+checks:
+  - in: {one: 2886, gap: 104}
+    out: {two: 5668, depth: 42981.2500000000, energy: 496.4412935073, rungs: 29, say: measured}
+  - in: {one: 2886, gap: 60}
+    out: {two: 5712, depth: 72324.3000000000, energy: 847.6595198316, rungs: 50, say: deep}
+  - in: {one: 2886, gap: 300}
+    out: {two: 5472, depth: 16917.6600000000, energy: 183.7722508591, rungs: 11, say: shallow}
+  - in: {one: 2000, gap: 300}
+    out: {two: 3700, depth: 8816.6666666667, energy: 92.1623033042, rungs: 8, say: shallow}
+  - in: {one: 3400, gap: 60}
+    out: {two: 6740, depth: 99763.3333333333, energy: 1172.8288611608, rungs: 58, say: deep}
+  - in: {one: 2400, gap: 104}
+    out: {two: 4696, depth: 30144.3076923077, energy: 345.7842814025, rungs: 25, say: moved}

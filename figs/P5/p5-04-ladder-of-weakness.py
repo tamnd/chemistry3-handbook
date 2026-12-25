@@ -27,7 +27,7 @@ H = 2.8
 def draw(c):
     page(c, FULL, H)
     area, place = areas("HCl"), places("HCl")
-    f = Frame(c, (0.6, 4.9), (-24.4, -16.6), (1.9, 1.2, 12.9, 6.2))
+    f = Frame(c, (0.6, 4.9), (-24.4, -16.3), (1.9, 1.2, 12.9, 6.2))
     across(c, f, (1, 2, 3, 4), "steps at once")
     c.segment(f(0.6, -24.4), f(0.6, -16.6), width=0.9)
     for t in range(-24, -16, 2):
@@ -44,5 +44,6 @@ def draw(c):
     for p, w in zip(pts, place, strict=True):
         c.circle(f(*p), 0.11, color=SHAKE, width=0.5, fill=SHAKE, layer=MARK)
         text = f"{w:,.0f} cm⁻¹" if w > 9999 else f"{w:.0f} cm⁻¹"
-        say(c, *(f(*p) - (0.2, 0.34)), text, pos="left" if p[0] > 1 else "center", color=SHAKE)
+        at = f(*p) - (0.2, 0.34) if p[0] > 1 else f(*p) + (0, 0.34)
+        say(c, *at, text, pos="left" if p[0] > 1 else "center", color=SHAKE)
     says(c, 6.4, 0.25, "calculated from the list of ExoMol")

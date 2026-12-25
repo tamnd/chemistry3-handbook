@@ -20,13 +20,13 @@ H = 2.35
 
 
 @figure("p5-04-forecast-and-finding", size=(FULL, H), kind="drawing",
-        alt="A table for hydrogen chloride and carbon monoxide. The lines for one and two steps are taken. The forecasts for three and four steps are 8346.0 and 10,920.1 for hydrogen chloride and 6350.4 and 8414.2 for carbon monoxide. The lines are found at 8346.8 and 10,922.8, and at 6350.4 and 8414.5.")
+        alt="A table for hydrogen chloride and carbon monoxide. The lines for one and two steps are taken. The forecasts for three and four steps are 8346.0 and 10,920.0 for hydrogen chloride and 6350.4 and 8414.2 for carbon monoxide. The lines are found at 8346.8 and 10,922.8, and at 6350.4 and 8414.5.")
 def draw(c):
     page(c, FULL, H)
     for k, (gas, name, colour) in enumerate((("HCl", "hydrogen chloride", TURN), ("CO", "carbon monoxide", SHAKE))):
         x = 1.35 + 6.2 * k
         found = places(gas)
-        w, a = two_lines(*found[:2])
+        w, a = two_lines(*(round(p, 2) for p in found[:2]))
         say(c, x + 2.6, 5.55, name, pos="center", size="normalsize", color=colour)
         for dx, head in ((0.75, "taken"), (2.6, "forecast"), (4.5, "found")):
             say(c, x + dx, 4.95, head, pos="center", color="mutedtext")

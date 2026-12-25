@@ -37,6 +37,7 @@ def draw(c):
         for n in steps:
             nm = 1e7 / line(W0 * k, X0 * k * k, n)
             c.segment(f(nm, low), f(nm, low + 1.3), color=colour, width=2.0, dash=dash)
-            say(c, *(f(nm, low + 1.3) + (0, 0.24)), f"{n}: {nm:.0f}", pos="center")
+            left = -0.42 if round(nm) == 747 else 0
+            say(c, *(f(nm, low + 1.3) + (left, 0.24)), f"{n}: {nm:.0f}", pos="center")
     assert [round(1e7 / line(W0, X0, n)) for n in (3, 4, 5, 6)] == [981, 747, 607, 514]
     says(c, 6.6, 0.25, "calculated")

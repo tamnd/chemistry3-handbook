@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p5-04-forecast-and-finding from figs/P5/p5-04-forecast-and-finding.py, function draw; fig:shk-forecast -->
-<metadata id="m3-figure">{"name": "p5-04-forecast-and-finding", "source": "figs/P5/p5-04-forecast-and-finding.py", "function": "draw", "labels": ["fig:shk-forecast"], "sha256": "bc9824642135666ab0a873e8d509c5e74cd5db03371dca16d0c0451d7e7fa642", "kind": "drawing", "alt": "A table for hydrogen chloride and carbon monoxide. The lines for one and two steps are taken. The forecasts for three and four steps are 8346.0 and 10,920.1 for hydrogen chloride and 6350.4 and 8414.2 for carbon monoxide. The lines are found at 8346.8 and 10,922.8, and at 6350.4 and 8414.5."}</metadata>
+<metadata id="m3-figure">{"name": "p5-04-forecast-and-finding", "source": "figs/P5/p5-04-forecast-and-finding.py", "function": "draw", "labels": ["fig:shk-forecast"], "sha256": "fa6966aab2f87cb172b31aeb7582cdcd9cb3aae6a888746d725d672f5de2c42f", "kind": "drawing", "alt": "A table for hydrogen chloride and carbon monoxide. The lines for one and two steps are taken. The forecasts for three and four steps are 8346.0 and 10,920.0 for hydrogen chloride and 6350.4 and 8414.2 for carbon monoxide. The lines are found at 8346.8 and 10,922.8, and at 6350.4 and 8414.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -321,7 +321,7 @@
 <use xlink:href="#glyph-0-11" x="108.572" y="111.476"/>
 <use xlink:href="#glyph-0-16" x="113.195" y="111.476"/>
 <use xlink:href="#glyph-0-15" x="117.818" y="111.476"/>
-<use xlink:href="#glyph-0-20" x="120.005" y="111.476"/>
+<use xlink:href="#glyph-0-16" x="120.005" y="111.476"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="143.518" y="111.476"/>
