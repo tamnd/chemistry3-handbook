@@ -15,6 +15,7 @@ uses:
   P3/12: "The Gibbs energies of formation of CO, CO2 and H2O from 298 to 1500 K, in data/P3/water-gas."
   P3/13: "The heats, entropies and constants of formation behind the ammonia constant from 298 to 800 K, and the map of sulfur trioxide in a problem."
   P6/04: "The entropy of argon at 25 °C, 154.845 J/(K mol), and how it was computed."
+  P6/09: "The entropy of steam at 25 degrees Celsius, 188.83 J/(K mol)."
   S14/12: A second value for the melting and the boiling point of silicon.
   P6/05: "The heat capacities and entropies of nine gases in the tables. The gas of the problem without a name is fluorine."
   P6/08: "The heat capacities and entropies of eleven solids at 100, 200 and 298.15 K, in data/P6/heats-of-solids."
