@@ -36,12 +36,12 @@ The two tables for carbon dioxide along its row. $k$ is the spring of a bond, an
 
 Now ask for a dance. In a dance each atom swings with the same $\omega$. So the force on atom $i$ must be $-\omega^2 m_i u_i$. This is Newton's law for something that swings. The table of springs says what the force *is*, and the table of masses says what it *must be*. Both agree only for special motions.
 
-::: law law:nmd-secular (Springs against masses) {evidence=lab:nmd-foretell-heavy-water lean="none: Newton's law for small displacements; the algebra is in F1"}
+::: law law:nmd-secular (Springs against masses) {evidence=lab:nmd-foretell-light-water lean="none: Newton's law for small displacements; the algebra is in F1"}
 The dances $\mathbf u$ of a molecule and their frequencies $\omega$ are the solutions of
 $$ \mathbf F\,\mathbf u = \omega^2\,\mathbf M\,\mathbf u, \qquad \text{so}\qquad \det(\mathbf F - \omega^2\mathbf M) = 0. $$ {#eq:nmd-secular}
 $\mathbf F$ is the table of the springs and $\mathbf M$ the table of the masses.
 *Limits:* the displacements are small, so each spring pulls in proportion to its stretching.
-*Evidence:* three springs from three lines foretell six other lines within 1.4 percent (@lab:nmd-foretell-heavy-water).
+*Evidence:* three springs from three lines foretell six other lines within 1.4 percent (@lab:nmd-foretell-light-water).
 :::
 
 In words: find the motions for which the springs give each atom just the force that it needs for one common beat. There are as many solutions as there are columns. Some have $\omega = 0$. In these the molecule only moves away or turns, and no spring is stretched.

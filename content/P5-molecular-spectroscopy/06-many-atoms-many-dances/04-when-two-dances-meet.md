@@ -8,7 +8,7 @@ Two radio stations on nearly the same frequency disturb each other. Two dances w
 
 In F1 you had two states, each with its own level, and a coupling between them (@eq:eig-levels). The result is short enough to know by heart, and it is good for dances as well.
 
-::: law law:nmd-two-that-meet (Two that meet) {evidence=lab:nmd-foretell-heavy-water lean="none: recalled from F1, the eigenvalues of a matrix of two rows"}
+::: law law:nmd-two-that-meet (Two that meet) {evidence=lab:nmd-foretell-light-water lean="none: recalled from F1, the eigenvalues of a matrix of two rows"}
 Two levels stand at the distance $\Delta$, and the coupling between them is $w$. Then the levels that you find stand at the distance
 $$ d = \sqrt{\Delta^2 + 4w^2}, $$ {#eq:nmd-push}
 and their middle has not moved.
@@ -26,7 +26,7 @@ The two sides of water are the first case. The two bonds have the same tone, $\D
 
 ## One line too many {#sec:nmd-fermi}
 
-Carbon dioxide has *one* dance in which both bonds get longer together. We have put it at 1337 cm⁻¹. It is dark in infrared light, but there is another kind of light that shows it (Chapter 7). In 1928 and in all years since then one saw the same thing there: *two* strong lines, at 1285 and at 1388 cm⁻¹ [@nistco2vib2026]. No line stands at 1337.
+Carbon dioxide has *one* dance in which both bonds get longer together. We have put it at 1337 cm⁻¹. It is dark in infrared light, but there is another kind of light that shows it (Chapter 7). And there one sees *two* strong lines, at 1285 and at 1388 cm⁻¹ [@nistco2vib2026]. No line stands at 1337.
 
 Has somebody counted wrong? No. Look at the bend. One step of it takes 667.4 cm⁻¹. *Two* steps take 1334.8. By pure chance this is almost the same energy as one step of the stretching. So two states stand at nearly one level: one step of the stretching, and two steps of the bend. They push each other.
 
@@ -38,7 +38,7 @@ Left: what you expect, a single line. Right: the two lines that were measured [@
 A **Fermi resonance** is the coupling of a single step of one dance with a state in which another dance has made two steps, or two others have made one step each, at nearly the same energy. The two lines that come out are called a *Fermi pair*.
 :::
 
-Enrico Fermi found this explanation in 1931 for just this gas. For the coupling, springs that pull in proportion are not enough. They keep each dance to itself for ever. But when a molecule of carbon dioxide bends far, its bonds feel it, and this small part of the forces joins the two states.
+Enrico Fermi found this explanation in 1931 for just this gas [@fermi1931] [@wikipediafermiresonance2026]. For the coupling, springs that pull in proportion are not enough. They keep each dance to itself for ever. But when a molecule of carbon dioxide bends far, its bonds feel it, and this small part of the forces joins the two states.
 
 ::: example ex:nmd-one-line-too-many (How strong is the push?)
 The lines stand at 1285.40 and 1388.15 cm⁻¹. What can you learn from these two numbers?
