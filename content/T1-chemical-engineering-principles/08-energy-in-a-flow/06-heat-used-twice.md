@@ -56,13 +56,13 @@ The curve of the boiling water, with both pans on it. Between them lie 40 K. Thi
 *Unknown* are the steam of the first pan, $m_1$, and that of the second pan, $m_2$, in kg for an hour.
 
 *First book,* round both pans:
-$$ m_1 + m_2 = 769.2 . $$
+$$ m_1 + m_2 = \qty{769.2}{} . $$
 
 *Second book,* round the juice in the second pan. The steam of the first pan turns into water there and gives $2256.5\,m_1$. The juice that comes over has $1000 - m_1$ kilograms, and it cools from 100 to 60 °C. This also gives heat, $3.8 \times 40 = 152$ kJ for each kilogram. (We keep 3.8 for the thicker juice, too. In truth it has a little less.) Both together boil off $m_2$ at 60 °C:
-$$ 2256.5\,m_1 + 152\,(1000 - m_1) = 2357.7\,m_2 . $$
+$$ \qty{2256.5}{}\,m_1 + 152\,(1000 - m_1) = \qty{2357.7}{}\,m_2 . $$
 
 *Solve.* Put $m_2 = 769.2 - m_1$ into it:
-$$ m_1 = \frac{2357.7 \times \qty{769.2}{} - 152 \times 1000}{2256.5 - 152 + 2357.7} = \qty{372.4}{kg} , \qquad m_2 = \qty{396.8}{kg} . $$
+$$ m_1 = \frac{\qty{2357.7}{} \times \qty{769.2}{} - 152 \times 1000}{\qty{2256.5}{} - 152 + \qty{2357.7}{}} = \qty{372.4}{kg} , \qquad m_2 = \qty{396.8}{kg} . $$
 
 *The fresh steam* has to warm the juice to 100 °C and to boil off $m_1$:
 $$ \frac{\qty{76.0}{MJ} + \qty{372.4}{kg} \times \qty{2.2565}{MJ/kg}}{\qty{2.2021}{MJ/kg}} = \qty{416.1}{kg} . $$

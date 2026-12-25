@@ -1,0 +1,6 @@
+"size of the tank": "cỡ của bồn"
+"cost": "chi phí"
+"double size,": "cỡ gấp đôi,"
+"double cost": "tiền gấp đôi"
+"the rule of 0.6": "quy tắc 0,6"
+"A graph of the cost of a tank against its size, from 0 to 10 times. A straight grey line, crossed out, says double size, double cost, and reaches 10 at the size 10. Below it the curve of the rule of 0.6 passes 1.52 at the size 2 and 3.98 at the size 10.": "Một đồ thị của chi phí một cái bồn theo cỡ của nó, từ 0 đến 10 lần. Một đường thẳng màu xám bị gạch bỏ, ghi cỡ gấp đôi, tiền gấp đôi, lên đến 10 ở cỡ 10. Bên dưới, đường cong của quy tắc 0,6 đi qua 1,52 ở cỡ 2 và 3,98 ở cỡ 10."
