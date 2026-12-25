@@ -9,7 +9,7 @@ title: Light through Copper, 1932
 **What it shows.** Copper(II) in water is a pale blue. With ammonia the blue becomes deep and turns towards violet. Between the two there is no moment at which one colour goes out and the other comes on. The colour slides.
 
 ::: figure fig:stb-supervised-glasses {fig=i2-10-seven-colours-of-copper width=1}
-Seven solutions with the same amount of copper and more and more ammonia, behind each other in the thickness that one sees below. The colours are computed from the light that was measured in 1932. Below 520 nm nothing was measured, and there we let the band end as a bell curve does [@bjerrum1932].
+Seven solutions with the same amount of copper and more and more ammonia, each in a thin layer and in one three times as thick. The colours are computed from the light that was measured in 1932. Below 520 nm nothing was measured, and there we let the band end as a bell curve does [@bjerrum1932].
 :::
 
 **The idea.** Jannik Bjerrum wanted a second witness for his steps. The first was the free ammonia of @sec:stb-glasses-question. The second was light. He sent the light of a strong lamp through copper solutions in glass tubes and compared, colour by colour, how much came out. He set his instrument about 36 times for each number, and he gives half a percent as the usual uncertainty. For a deep blue solution the layer had to be thin, and one of his tubes left less than one millimetre for the solution [@bjerrum1932].

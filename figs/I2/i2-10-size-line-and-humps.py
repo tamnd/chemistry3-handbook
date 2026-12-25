@@ -12,7 +12,7 @@ D = {"Mn": 5, "Fe": 6, "Co": 7, "Ni": 8, "Zn": 10}
 
 @figure("i2-10-size-line-and-humps", size=(FULL, H), aspect="auto", kind="graph",
         alt="Points for manganese 5.67, iron 9.52, cobalt 13.82, nickel 18.61 and zinc 12.93. A straight line joins manganese and zinc. Upright bars "
-            "show that iron lies 2.4 above it, cobalt 5.3 and nickel 8.6. Copper has no point.")
+            "show that iron lies 2.4 above it, cobalt 5.2 and nickel 8.6. Copper has no point.")
 def humps(c):
     page(c, FULL, H)
     f = Frame(c, 1.5, 0.75, 13.0, 6.5, (4.5, 10.5), (0, 20))
@@ -24,7 +24,7 @@ def humps(c):
     for m, d in D.items():
         up = top[m] - base(d)
         if m in ("Fe", "Co", "Ni"):
-            assert round(up, 1) == {"Fe": 2.4, "Co": 5.3, "Ni": 8.6}[m]
+            assert round(up, 1) == {"Fe": 2.4, "Co": 5.2, "Ni": 8.6}[m]
             c.arrow(f.at(d, base(d)), (f.x(d), f.y(top[m]) - 0.1), color=HUMP, width=2.2)
             c.label((f.x(d) + 0.18, (f.y(base(d)) + f.y(top[m])) / 2), f"+{up:.1f}", pos="right", gap=0, color=HUMP)
         c.circle(f.at(d, top[m]), 0.11, fill="#475569", color="white", width=0.8)

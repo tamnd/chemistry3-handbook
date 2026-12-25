@@ -9,7 +9,7 @@ H = 3.0
 SET = ((0.001, "0.001", HUE[1], (0.108, 0.128)), (0.010, "0.010", HUE[2], (0.150, 0.098)), (0.050, "0.050", HUE[4], (0.165, 0.010)))
 
 
-@figure("i2-10-free-against-total", size=(FULL, H), aspect="auto", kind="graph", interactive="free-against-total",
+@figure("i2-10-free-against-total", size=(FULL, H), aspect="auto", kind="graph",
         alt="Three curves of the free ammonia over all ammonia, from 0 to 0.20 mol/L. With 0.001 mol/L of nickel the curve lies almost on the thin "
             "line where all is free. With 0.010 it lies lower, and with 0.050 it stays near zero for a long way.")
 def free(c):

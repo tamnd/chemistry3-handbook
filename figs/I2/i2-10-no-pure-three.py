@@ -8,14 +8,14 @@ H = 2.5
 
 
 @figure("i2-10-no-pure-three", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Seven bars for 0 to 6 ammonia. The bars for 1 to 5 end between 43 and 52 percent. The bars for 0 and 6 go up to 100 percent and have a "
+        alt="Seven bars for 0 to 6 ammonia. The bars for 1 to 5 end between 42 and 52 percent. The bars for 0 and 6 go up to 100 percent and have a "
             "dashed edge at the top.")
 def pure(c):
     page(c, FULL, H)
     f = Frame(c, 1.5, 0.95, 12.9, 5.4, (-0.6, 6.6), (0, 100))
     f.axes(range(7), [0, 25, 50, 75, 100], xname="ammonia on the ion", yname="highest share in percent")
     best = [max(100 * shares(AMMONIA["Ni"], 10 ** (-5 + 0.002 * k))[n] for k in range(3500)) for n in range(1, 6)]
-    assert max(best) < 52 and min(best) > 43, best
+    assert max(best) < 52 and 41.9 < min(best) < 42.1, best
     for n, v in enumerate([100, *best, 100]):
         p, q, hue = f.x(n - 0.32), f.x(n + 0.32), HUE[n]
         c.polygon([(p, f.low), (q, f.low), (q, f.y(v)), (p, f.y(v))], fill=tint(hue, 0.75), color=None, width=0)

@@ -32,7 +32,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:stb-order-metals
-1. Manganese 8.57, zinc 11.95, nickel 12.79, copper 14.4. Copper at the top and manganese at the bottom are the safest. Nickel above zinc is what the rule would make you guess, but the rule itself only says that zinc is below copper.
+1. B is manganese with 8.57, A is zinc with 11.95, D is nickel with 12.79 and C is copper with 14.4. Copper at the top and manganese at the bottom are the safest. Nickel above zinc is what the rule would make you guess, but the rule itself only says that zinc is below copper.
 2. Between manganese and nickel. Zinc is near, and the rule does not tell you on which side.
 3. The mean of manganese and cobalt is 10.12. The guesses for cobalt in @sec:stb-foretell were off by up to 0.3, and manganese and cobalt are not closer relatives than iron and nickel. So 10.1, give or take 0.3 or a little more. The table has 10.19.
 :::

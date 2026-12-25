@@ -9,7 +9,7 @@ H = 3.0
 TOP = {0: (-4.6, 100), 1: (-3.27, 57), 2: (-2.62, 52), 3: (-2.0, 52), 4: (-1.3, 52), 5: (-0.33, 57), 6: (0.75, 91)}
 
 
-@figure("i2-10-shares-against-free-ammonia", size=(FULL, H), aspect="auto", kind="graph", interactive="shares-against-free-ammonia",
+@figure("i2-10-shares-against-free-ammonia", size=(FULL, H), aspect="auto", kind="graph",
         alt="Seven curves over a lower axis from 10 to the power of minus 5 to 10. The curve for no ammonia falls from 100 percent on the left. Then "
             "come five overlapping hills for one to five ammonia, each about 45 to 52 percent high. The curve for six climbs on the right.")
 def curves(c):

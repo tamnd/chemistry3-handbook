@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 H = 2.0
 
 
-@figure("i2-10-ten-nickel-in-a-box", size=(FULL, H), aspect="auto", kind="particles", interactive="ten-nickel-in-a-box",
+@figure("i2-10-ten-nickel-in-a-box", size=(FULL, H), aspect="auto", kind="particles",
         alt="Ten nickel ions in two rows, each with six places round it. One ion has one ammonia, two have two, four have three, two have four and "
             "one has five. A line of numbers below says this again.")
 def box(c):

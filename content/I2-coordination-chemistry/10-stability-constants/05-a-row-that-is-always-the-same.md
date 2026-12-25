@@ -56,7 +56,7 @@ It does not. So draw the line from manganese to zinc, and look at what stands ab
 Three en together, $\log\beta_3$, from Bjerrum's table. The line from manganese to zinc stands for the size. The bars show how far iron, cobalt and nickel lie above it. Zinc was measured at 25 °C and the others at 30 °C [@bjerrum1945].
 :::
 
-*The shelves.* Iron lies 2.4 powers of ten above the line, cobalt 5.3 and nickel 8.6. That is nearly 1 to 2 to 3. Do you know a count that goes like this?
+*The shelves.* Iron lies 2.4 powers of ten above the line, cobalt 5.2 and nickel 8.6. That is about 1 to 2 to 3, with nickel a bit too high. Do you know a count that goes like this?
 
 | | Mn | Fe | Co | Ni | Zn |
 | --- | --- | --- | --- | --- | --- |
