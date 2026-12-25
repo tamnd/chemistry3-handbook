@@ -26,7 +26,7 @@ readout:
 say:
   face:
     en: "You look at the face of the card. The two α carbons sit at opposite corners, and O and H point to opposite sides."
-    vi: "Bạn đang nhìn thẳng vào mặt tấm thẻ. Hai cacbon α nằm ở hai góc đối nhau, còn O và H hướng về hai phía ngược nhau."
+    vi: "Bạn đang nhìn thẳng vào mặt tấm thẻ. Hai carbon α nằm ở hai góc đối nhau, còn O và H hướng về hai phía ngược nhau."
   between:
     en: "Turn on until the card becomes a line."
     vi: "Xoay tiếp cho đến khi tấm thẻ chỉ còn là một đường."

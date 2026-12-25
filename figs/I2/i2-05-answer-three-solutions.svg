@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure i2-05-answer-three-solutions from figs/I2/i2-05-answer-three-solutions.py, function answer_three_solutions; fig:hue-answer-solutions -->
-<metadata id="m3-figure">{"name": "i2-05-answer-three-solutions", "source": "figs/I2/i2-05-answer-three-solutions.py", "function": "answer_three_solutions", "labels": ["fig:hue-answer-solutions"], "sha256": "9e43304f2fece7198443381ee4e14fd36a016831b870d3325ca0fab558ab4f84", "kind": "spectrum", "alt": "Three boxes with the rainbow behind each solution from 400 to 700 nm and the computed colour as a square. 1, cobalt(II): dark near 510 nm, the square is pink. 2, chromate: the blue and violet end is dark, the square is yellow. 3, copper(II): the red end is dark, the square is light blue."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-answer-three-solutions", "source": "figs/I2/i2-05-answer-three-solutions.py", "function": "answer_three_solutions", "labels": ["fig:hue-answer-solutions"], "sha256": "5f2d8555983e68e6807ff5d74f18ba7131661b524ae4009cd8bbfaae3e2eaf49", "kind": "spectrum", "alt": "Three boxes with the rainbow behind each solution from 400 to 700 nm and the computed colour as a square. 1, cobalt(II): dark near 510 nm, the square is pink. 2, chromate: the blue and violet end is dark, the square is yellow. 3, copper(II): the red end is dark, the square is light blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

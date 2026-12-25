@@ -1,0 +1,14 @@
+key: wolff2013
+type: article
+authors: ["George T. Wolff", "Dennis F. Kahlbaum", "Jon M. Heuss"]
+title: "The vanishing ozone weekday/weekend effect"
+journal: "Journal of the Air & Waste Management Association"
+volume: 63
+number: 3
+year: 2013
+pages: "292-299"
+doi: 10.1080/10962247.2012.749312
+open: false
+note: "The abstract was read. Sites in the United States with at least 5 percent more ozone at the weekend: about 35 percent in 1997 to 1999, less than 5 percent in 2008 to 2010."
+uses:
+  E2/05: "How the effect of the Sunday went away in the United States."

@@ -1,0 +1,17 @@
+key: wagoner2010
+type: article
+authors:
+  - "Paul Wagoner"
+  - "Chunhua Liu"
+  - "R. G. Tobin"
+title: "Climate change in a shoebox: Right result, wrong physics"
+journal: "American Journal of Physics"
+volume: "78"
+number: "5"
+year: 2010
+pages: "536-540"
+doi: "10.1119/1.3322738"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/06: "Why the show with two boxes under a lamp is not in this chapter."
