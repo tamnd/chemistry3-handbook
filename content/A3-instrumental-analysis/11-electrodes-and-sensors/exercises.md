@@ -129,7 +129,7 @@ A glass has the selectivity coefficient $K$ for sodium, and the solution has the
 
 - *(a)* Derive the pH at which the reading is too low by $\delta$.
 - *(b)* Find it for $K = 10^{-12}$ and $\delta = 0.1$, with 1 mol/L and with 0.1 mol/L of sodium.
-- *(c)* To which value does the reading go when the pH gets very high?
+- *(c)* To which value does the reading go when the pH gets as high as it can?
 - *(d)* A salesman offers a glass with $K = 10^{-13}$. How far does the limit move?
 :::
 

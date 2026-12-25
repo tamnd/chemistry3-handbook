@@ -6,7 +6,7 @@ title: A Meter That Takes Nothing
 
 Take an ordinary voltmeter from a drawer and join it to a perfect pH stick. In the buffer with pH 4 it should read 177.5 mV. It reads 16. Is the stick broken?
 
-No. Glass is a very bad conductor, also when it is thin. The wall of a bulb has between 50 and 500 million ohms [@wikipediaglasselectrode2026]. We take 100 million, $10^8$ Ω, for our examples. And a voltmeter needs a little current to read anything at all. This current must go through the glass, and there it uses up voltage.
+No. Glass is a bad conductor, also when it is thin. The wall of a bulb has between 50 and 500 million ohms [@wikipediaglasselectrode2026]. We take 100 million, $10^8$ Ω, for our examples. And a voltmeter needs a little current to read anything at all. This current must go through the glass, and there it uses up voltage.
 
 ::: figure fig:sen-voltage-divider {fig=a3-11-voltage-divider width=1}
 One voltage and two resistances in one circle. The current is the same everywhere, so each resistance takes its share. The meter shows only the share that lies over itself.

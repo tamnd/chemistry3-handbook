@@ -27,7 +27,7 @@ $$ a_i + K_{ij}\,a_j^{\,z_i/z_j} . $$ {#eq:sen-other-ion}
 
 The power looks strange, and most of the time it is 1. It is there for ions with different charges. For a calcium electrode with sodium as the rival it is $2/1$: ten times more sodium disturbs a hundred times more.
 
-P7 has a reason for this rule at the glass, with places that are all alike (@law:wal-selectivity). For real membranes it is a rule that fits roughly. The numbers in tables were found by measuring, and David Harvey warns that your own electrode can have quite another one [@harveyacpotentiometry2026].
+P7 has a reason for this rule at the glass, with places that are all alike (@law:wal-selectivity). For real membranes it is a rule that fits roughly. The numbers in tables were found by measuring, and David Harvey warns that your own electrode can have another one [@harveyacpotentiometry2026].
 
 ::: example ex:sen-sodium-error (Sodium in a strong base)
 A glass has $K = 10^{-12}$ for sodium. A solution of lye has pH 13 and 1 mol/L of sodium ions. What does the meter show? Take activities equal to concentrations.
