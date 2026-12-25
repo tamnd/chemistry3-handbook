@@ -37,8 +37,8 @@ chbFigure("ring-or-sleep", (function () {
       out.push(tick(LEFT, TOP - 6, LEFT, LOW), tick(LEFT, LOW, RIGHT + 6, LOW));
       for (k = 0; k <= 4; k++) out.push(tick(LEFT - 4, Y(k), LEFT, Y(k)), word(LEFT - 8, Y(k) + 4, String(Math.pow(10, k)), "end"));
       for (k = 1.5; k <= 4; k += 0.5) out.push(tick(X(k), LOW, X(k), LOW + 4), word(X(k), LOW + 18, t.num(k, 1)));
-      out.push(word(LEFT + 6, 16, vi ? "số ngày đến khi báo động, trung bình" : "days until it rings, on average", "start"));
-      out.push(word(RIGHT, LOW + 38, vi ? "giới hạn cách đường giữa mấy s" : "limits at so many s from the middle", "end"));
+      out.push(word(LEFT + 6, 16, vi ? "số ngày đến lúc báo động, trung bình" : "days until it rings, on average", "start"));
+      out.push(word(RIGHT, LOW + 38, vi ? "giới hạn cách đường giữa bao nhiêu s" : "limits at so many s from the middle", "end"));
       for (k = 0; k <= 50; k++) {
         calm.push([1.5 + k / 20, Math.log(days(1.5 + k / 20, 0)) / Math.LN10]);
         bad.push([1.5 + k / 20, Math.log(days(1.5 + k / 20, v.shift)) / Math.LN10]);
@@ -48,7 +48,7 @@ chbFigure("ring-or-sleep", (function () {
       out.push(spot(v.limit, Math.log(m.rest) / Math.LN10, FALSE), spot(v.limit, Math.log(m.fault) / Math.LN10, TRUE));
       var a = Y(calm[50][1]) + 4, b = Math.max(Y(bad[50][1]) + 4, a + 36);
       out.push(word(RIGHT + 10, a, vi ? "báo động giả" : "false alarm", "start", FALSE));
-      out.push(word(RIGHT + 10, b, vi ? "có sai lệch thật" : "true shift", "start", TRUE));
+      out.push(word(RIGHT + 10, b, vi ? "độ dịch thật" : "true shift", "start", TRUE));
       return out.join("");
     },
   };

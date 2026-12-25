@@ -1,0 +1,35 @@
+code: Q1
+title: Hoá học lượng tử
+description: >-
+  Cái ghế đỡ được bạn, nhưng các nguyên tử của nó gần như trống rỗng, và lí thuyết đầu tiên về electron nói rằng nguyên tử nào cũng sụp vào trong sau chưa đầy một phần tỉ giây. Tập này bắt đầu từ câu đố ấy và dùng một cây bút chì để tìm ra kích thước của nguyên tử. Rồi bốn chất màu của P1 trở lại, cùng một cái đèn hydrogen và một mẩu lithium, và mỗi thứ cần thêm một quy tắc. Quy tắc nào cũng đến sau thứ cần nó, và tích phân nào cũng có lai lịch: nó là một diện tích, và bạn nhìn thấy diện tích ấy. Bạn học orbital là gì và không phải là gì, vì sao một hàm số sai vẫn cho năng lượng tốt, và vì sao một electron giữa hai proton làm nên một liên kết. Ở các chương cuối, bạn tự tay tính năng lượng của hai phân tử, hết vòng này đến vòng khác, cho đến khi không còn gì thay đổi. Và rồi bạn nói xem còn thiếu điều gì.
+slug: quantum-chemistry
+level: undergraduate
+year: 3
+budget: 500                      # the number of the roadmap; the plan counts more, and the budget is set when Chapters 1 and 7 are built and counted (plan, Section 2.3)
+prerequisites: [P2, F1]
+math3: [A2, N4]
+phys3: [Q1]
+cas: [65]
+units: SI
+lean_lib: Q1
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-atoms-do-not-collapse
+  - 02-waves-in-boxes
+  - 03-states-and-operators
+  - 04-molecules-that-vibrate-and-turn
+  - 05-the-hydrogen-atom
+  - 06-spin-and-pauli
+  - 07-the-variational-principle
+  - 08-helium
+  - 09-small-disturbances
+  - 10-the-hydrogen-molecule-ion
+  - 11-two-pictures-of-h2
+  - 12-huckel-theory
+  - 13-the-hartree-fock-method
+  - 14-what-is-missing
+source: content/Q1-quantum-chemistry/volume.yaml
+source_hash: 527838b6
+translator: agent:vi-2026-12
+reviewed_by: ""

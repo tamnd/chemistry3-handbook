@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure i2-08-diagram-in-three-steps from figs/I2/i2-08-diagram-in-three-steps.py, function diagram_in_three_steps; fig:mlo-three-steps -->
-<metadata id="m3-figure">{"name": "i2-08-diagram-in-three-steps", "source": "figs/I2/i2-08-diagram-in-three-steps.py", "function": "diagram_in_three_steps", "labels": ["fig:mlo-three-steps"], "sha256": "6fd2c4b79eb7051956f95b8d121f621955032f64816e957f62428fa3089b47ac", "kind": "energy-profile", "alt": "Three columns of levels. Left the metal: five 3d levels, above them one 4s and three 4p. Right the ligands: six levels, lower than those of the metal. In the middle the complex, from below: a1g one, t1u three, e g two, t2g three, e g star two, a1g star one, t1u star three. Broken lines join each level with the levels it comes from. The three t2g levels have the height of 3d."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-diagram-in-three-steps", "source": "figs/I2/i2-08-diagram-in-three-steps.py", "function": "diagram_in_three_steps", "labels": ["fig:mlo-three-steps"], "sha256": "6b8e9994dcae22fa76be5d2ff4a8b435fbb4e42350df6d56ffa9fe1a667b1747", "kind": "energy-profile", "alt": "Three columns of levels. Left the metal: five 3d levels, above them one 4s and three 4p. Right the ligands: six levels, lower than those of the metal. In the middle the complex, from below: a1g one, t1u three, e g two, t2g three, e g star two, a1g star one, t1u star three. Broken lines join each level with the levels it comes from. The three t2g levels have the height of 3d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

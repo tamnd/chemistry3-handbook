@@ -33,7 +33,7 @@ This is no longer a product. If you find one electron close to the nucleus, the 
 
 ::: example ex:hli-split (The third step)
 The three bills of this function can still be done by hand, with the integrals of @sec:hli-cloud, but they fill a page. We give the result. For helium the best pair is $a = 2.183$ and $b = 1.189$, and
-$$ E = -2.8757\ E_\mathrm{h} = -\qty{78.25}{eV}. $$
+$$ E = -\qty{2.8757}{}\ E_\mathrm{h} = -\qty{78.25}{eV}. $$
 Of the 1.52 eV half is found, and 0.75 eV are left.
 
 The two sizes lie far apart, one above the charge of the nucleus and one near 1. Read them with care. It is one state of two electrons, and it is not an inner electron with an outer one.
@@ -63,7 +63,7 @@ is a *Hylleraas function* with one term. The number $b$ says how fast the functi
 
 ::: example ex:hli-with-the-distance (The fourth step)
 *Two knobs: the size $\zeta$ and the number $b$.* The best values for helium are $\zeta = 1.850$ and $b = 0.366$, and
-$$ E = -2.8911\ E_\mathrm{h} = -\qty{78.67}{eV}. $$
+$$ E = -\qty{2.8911}{}\ E_\mathrm{h} = -\qty{78.67}{eV}. $$
 Only 0.33 eV are left. The first electron costs 24.25 eV, and the table says 24.59 eV.
 
 *Is $b$ large?* Put both electrons 0.593 bohr from the nucleus, where the cloud of @ex:hli-second-step has its hill. If they stand at the same place, then $r_{12} = 0$, and the bracket is 1. If they stand on opposite sides, then $r_{12} = 1.19$, and the bracket is 1.43. The chance goes with the square. So the place beside the first electron has 0.49 of the chance of the place opposite to it.

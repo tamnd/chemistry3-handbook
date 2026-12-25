@@ -1,0 +1,7 @@
+"$\\mathrm{error}$": "$\\text{sai số}$"
+"number of functions": "số hàm"
+"sines": "hàm sin"
+"bells": "chuông"
+"number of sines": "số hàm sin"
+"slope $-3$": "độ dốc $-3$"
+"Left: errors against the number of functions. The points of the bells fall on a nearly straight line, from 0.08 to 0.00005 for six bells. The points of the sines fall fast to two and then in pairs, more and more slowly. Right: the sines against the logarithm of the number, nearly straight, beside a dashed line with the slope minus 3.": "Trái: các sai số theo số hàm. Các điểm của hình chuông đi xuống trên một đường gần như thẳng, từ 0,08 đến 0,00005 khi có sáu hình chuông. Các điểm của hàm sin giảm nhanh cho đến hai hàm, sau đó giảm theo từng cặp, ngày càng chậm. Phải: các hàm sin theo logarit của số hàm, gần như thẳng, bên cạnh một đường nét đứt có độ dốc âm 3."

@@ -1,0 +1,68 @@
+# T1, chapter 11. The ammonia loop cut open at the recycle. The reader sets a first guess (nine parts of ten are nitrogen and hydrogen, one is argon) and goes round. The still picture is figs/T1/t1-11-cut-and-guess.py.
+inputs:
+  - key: first
+    label: {en: "First guess for the recycle", vi: "Lần đoán đầu cho dòng tuần hoàn"}
+    unit: "mol"
+    min: 0
+    max: 900
+    step: 10
+    start: 0
+  - key: round
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 200
+    step: 1
+    start: 0
+readout:
+  - key: react
+    label: {en: "Nitrogen and hydrogen that come back", vi: "Nitơ và hiđro quay về"}
+    unit: "mol"
+    digits: 1
+  - key: left
+    label: {en: "Still missing", vi: "Còn thiếu"}
+    unit: "mol"
+    digits: 1
+  - key: argon
+    label: {en: "Argon that comes back", vi: "Argon quay về"}
+    unit: "mol"
+    digits: 1
+  - key: leftA
+    label: {en: "Still missing", vi: "Còn thiếu"}
+    unit: "mol"
+    digits: 1
+say:
+  guess:
+    en: "This is your guess. The right end of the cut shows what the plant makes of it. Are the two the same? Go one round."
+    vi: "Đây là số bạn đoán. Đầu bên phải của chỗ cắt cho biết nhà máy trả lại bao nhiêu. Hai số có bằng nhau không? Hãy đi một vòng."
+  first:
+    en: "What came back is your next guess. Look at the change: each one is 0.78 of the one before it."
+    vi: "Số vừa quay về là lần đoán tiếp theo. Hãy nhìn cột thay đổi: mỗi số bằng 0,78 lần số ngay trước nó."
+  "on":
+    en: "The nitrogen and the hydrogen are on their way. Which of the two columns gets quiet first?"
+    vi: "Nitơ và hiđro vẫn đang tiến dần về đích. Cột nào sẽ lặng trước?"
+  half:
+    en: "The nitrogen and the hydrogen have arrived, to 1 percent. The argon has not: its steps are small, and they shrink slowly."
+    vi: "Nitơ và hiđro đã tới nơi, sai không quá 1 phần trăm. Argon thì chưa: mỗi bước của nó nhỏ và giảm rất chậm."
+  end:
+    en: "Both stand within 1 percent of the end: 351 and 39 mol. The two ends of the cut agree."
+    vi: "Cả hai cách đích không quá 1 phần trăm: 351 và 39 mol. Hai đầu của chỗ cắt đã khớp nhau."
+# The numbers of the checks come from the closed formula end + (start - end) times factor to the power of the round, not from rounds.
+checks:
+  - in: {first: 0, round: 1}
+    out: {react: 77.22, argon: 0.975, change: 77.22, changeA: 0.975, left: 273.78, leftA: 38.025, say: first}
+  - in: {first: 0, round: 2}
+    out: {react: 137.4516, argon: 1.925625, change: 60.2316, changeA: 0.950625, left: 213.5484, leftA: 37.074375, say: first}
+  - in: {first: 0, round: 20}
+    out: {react: 348.5610709293, argon: 15.49518047146, change: 0.6879030712154, changeA: 0.6026876802191, left: 2.438929070673, leftA: 23.50481952854, say: half}
+  - in: {first: 0, round: 60}
+    out: {react: 350.9998822439, argon: 30.46228705352, change: 3.321324862782e-05, changeA: 0.2189157165764, left: 0.0001177560631618, leftA: 8.537712946478, say: half}
+  - in: {first: 900, round: 0}
+    out: {react: 810, argon: 90, left: -459, leftA: -51, say: guess}
+  - in: {first: 900, round: 5}
+    out: {react: 483.5213034912, argon: 83.93588036133, change: -37.3778035488, changeA: -1.152202060547, left: -132.5213034912, leftA: -44.93588036133, say: "on"}
+  - in: {first: 390, round: 3}
+    out: {react: 351, argon: 39, change: 0, changeA: 0, left: 0, leftA: 0, say: end}
+  - in: {first: 0, round: 200}
+    out: {react: 351, argon: 38.75340302391, change: 0, changeA: 0.006322999386967, left: 0, leftA: 0.2465969760919, say: end}
+  - in: {first: 900, round: 200}
+    out: {react: 351, argon: 39.32247296874, change: 0, changeA: -0.008268537659887, left: 0, leftA: -0.3224729687355, say: end}

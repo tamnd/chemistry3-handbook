@@ -269,12 +269,12 @@
   term:
     en: linkage isomers
     vi: đồng phân liên kết
-  home: I2/03-isomers
+  home: I2/03-isomers/05-same-ligand-other-atom
   prerequisites: [donor-atom]
 - id: propeller-chirality
   term:
     en: propeller chirality
-  home: I2/03-isomers
+  home: I2/03-isomers/03-two-hands-of-a-propeller
   prerequisites: [denticity, chirality]
 - id: complementary-colour
   term:
@@ -305,19 +305,19 @@
     vi: năng lượng ghép đôi
   forms:
     en: [pairing energies]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [electron-spin]
 - id: high-spin
   term:
     en: high spin
     vi: spin cao
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: low-spin
   term:
     en: low spin
     vi: spin thấp
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: magnetic-susceptibility
   term:
@@ -325,19 +325,19 @@
     vi: độ cảm từ
   forms:
     en: [magnetic susceptibilities]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/01-two-irons-on-a-balance
   prerequisites: [paramagnetism]
 - id: spin-only-moment
   term:
     en: spin-only moment
   forms:
     en: [spin-only moments]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/03-from-grams-to-electrons
   prerequisites: [magnetic-susceptibility, electron-spin]
 - id: spin-crossover
   term:
     en: spin crossover
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/05-a-solid-that-changes-its-mind
   prerequisites: [high-spin, low-spin]
 - id: crystal-field-stabilization
   term:

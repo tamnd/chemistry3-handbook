@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure i2-08-density-on-the-ligand from figs/I2/i2-08-density-on-the-ligand.py, function density_on_the_ligand; fig:mlo-density -->
-<metadata id="m3-figure">{"name": "i2-08-density-on-the-ligand", "source": "figs/I2/i2-08-density-on-the-ligand.py", "function": "density_on_the_ligand", "labels": ["fig:mlo-density"], "sha256": "08b9463fee26b3fad4b061c1c0ecea02c9d15383caa86381c9f15c642f27a8c2", "kind": "graph", "alt": "Bars for four orbitals of the hexacyanidoferrate(II) ion: the share of iron d in percent from two computations. Lower e g: 33 and 33. t two g: 98.5 and 77. Upper e g: 35 and 57. The empty pi star level: about 55 and 16. The rest up to 100 is on the ligands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-density-on-the-ligand", "source": "figs/I2/i2-08-density-on-the-ligand.py", "function": "density_on_the_ligand", "labels": ["fig:mlo-density"], "sha256": "0c3a0a6445c57f3079f0d62eaf74be376bcb616b03854f4803b3f73c6178518a", "kind": "graph", "alt": "Bars for four orbitals of the hexacyanidoferrate(II) ion: the share of iron d in percent from two computations. Lower e g: 33 and 33. t two g: 98.5 and 77. Upper e g: 35 and 57. The empty pi star level: about 55 and 16. The rest up to 100 is on the ligands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
