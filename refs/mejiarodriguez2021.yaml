@@ -1,0 +1,15 @@
+key: mejiarodriguez2021
+type: article
+authors: [Daniel Mejia-Rodriguez, Alexander Kunitsa, Edoardo Aprà, Niranjan Govind]
+title: "Scalable Molecular GW Calculations: Valence and Core Spectra"
+journal: Journal of Chemical Theory and Computation
+volume: 17
+number: 12
+pages: 7504-7517
+year: 2021
+doi: 10.1021/acs.jctc.1c00738
+url: https://arxiv.org/abs/2107.10423
+open: true
+note: "Read in the version of arXiv: Table 1 and the text around it. It gives the measured prices of the four 1s electrons of carbon in ethyl trifluoroacetate as 291.47, 293.19, 295.80 and 298.93 eV, with the free electron as zero. The measurement is by O. Travnikova and others; their paper was not read."
+uses:
+  P5/11: "The four measured prices of the deep electrons of carbon in ethyl trifluoroacetate."

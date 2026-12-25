@@ -1,0 +1,15 @@
+key: engin2019
+type: article
+authors: [Selma Engin, Jesús González-Vázquez, Gianluigi Grimaldi Maliyar, Aleksandar R. Milosavljević, Taishi Ono, Saikat Nandi, Denys Iablonskyi, Kuno Kooser, John D. Bozek, Piero Decleva, Edwin Kukk, Kiyoshi Ueda, Fernando Martín]
+title: "Full-dimensional theoretical description of vibrationally resolved valence-shell photoionization of H2O"
+journal: Structural Dynamics
+volume: 6
+number: 5
+pages: "054101"
+year: 2019
+doi: 10.1063/1.5106431
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6739208/
+open: true
+note: "Licence CC BY 4.0. Read: the abstract and Tables I to III. Table II has the measured places of the lines in the first band of water, 174.4, 397.4, 569.5 and 778.6 meV after the first line, and Table I the computed forms of the ion: 109.5 degrees in its lowest state and 180 degrees in the next one, against 104.5 degrees in water."
+uses:
+  P5/11: "The places of the lines in the first band of water, and the form of the ion in its first two states."

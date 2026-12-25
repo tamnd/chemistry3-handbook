@@ -1,0 +1,12 @@
+key: krupenie1966
+type: report
+authors: [Paul H. Krupenie]
+title: The Band Spectrum of Carbon Monoxide
+publisher: National Bureau of Standards, National Standard Reference Data Series, NSRDS-NBS 5
+year: 1966
+doi: 10.6028/NBS.NSRDS.5
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds5.pdf
+open: true
+note: "A report of the government of the United States, 104 pages of the scan. Read: the rows of CO+ in Table 1 (page 38a) in the picture of the page, and Table 72 with the shares of the lines for the three bands of CO+, which are computed there (data of Wacks). The rest was not read."
+uses:
+  P5/11: "The lengths, the vibrations and the heights of three states of CO+, and the computed shares of the lines, 0.964, 0.079 and 0.689 for the first line of each band."
