@@ -24,7 +24,7 @@ So the energy of the photon is used twice. The large part pays for the shaking. 
 A **branch of a band** is the set of all lines in which $J$ changes in the same way. In the **R branch** it grows by one. In the **P branch** it falls by one. In the **Q branch** it stays the same.
 :::
 
-The letters are three neighbours of the alphabet, P, Q, R, for minus one, zero, plus one. In brackets behind the letter stands the $J$ of the *lower* state, from which the molecule starts. So R(2) goes from $J$ = 2 to $J$ = 3, and P(2) goes from $J$ = 2 to $J$ = 1.
+The letters are three neighbours of the alphabet, P, Q, R, for minus one, zero, plus one [@wikipediarovib2026]. In brackets behind the letter stands the $J$ of the *lower* state, from which the molecule starts. So R(2) goes from $J$ = 2 to $J$ = 3, and P(2) goes from $J$ = 2 to $J$ = 1.
 
 Try the ends of this rule. There is a line R(0): a molecule that does not turn begins to turn. There is no line P(0), because a molecule that does not turn cannot turn slower. The P branch begins with P(1).
 
