@@ -5,7 +5,7 @@ description: >-
 slug: symmetry-and-group-theory-in-chemistry
 level: undergraduate
 year: 3
-budget: 380
+budget: 655
 prerequisites: [F1, P1]
 math3: [A3]
 phys3: []
@@ -29,6 +29,6 @@ chapters:
   - 13-crystals
   - 14-fluxional-molecules
 source: content/F7-symmetry-and-group-theory-in-chemistry/volume.yaml
-source_hash: 31f08b0e
+source_hash: faa657ad
 translator: agent:vi-2026-12
 reviewed_by: ""
