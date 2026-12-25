@@ -1,0 +1,7 @@
+title: "Traffic Lights"
+budget: 40
+concepts: [metabolic-flux, flux-control-coefficient, gluconeogenesis]
+figures: []
+sims: []
+data: [red-cell-steps, liver-start-values, phosphofructokinase-two-places]
+sources: [wikipediaglycolysis2026, konig2012, evans1981, morenosanchez2008, wikipediagluconeogenesis2026, wikipediametaboliccontrol2026, wikipediapfk2026, wikipediaadenylatekinase2026, beardqian2007, conley1997, torres1986, tanner2018, wikipediaglycogenphosphorylase2026, wikipediaglycogensynthase2026, wikipediapyruvatecarboxylase2026, wikipediafutilecycle2026, loertscher2014, booth2021]

@@ -595,13 +595,13 @@
     vi: thông lượng của con đường chuyển hoá
   forms:
     en: [fluxes of a pathway, fluxes of pathways]
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/01-one-flow-many-steps
   prerequisites: [metabolic-pathway, steady-state]
 - id: gluconeogenesis
   term:
     en: gluconeogenesis
     vi: sự tân tạo glucose
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/03-the-way-back-up
   prerequisites: [glycolysis]
 - id: flux-control-coefficient
   term:
@@ -609,7 +609,7 @@
     vi: hệ số kiểm soát thông lượng
   forms:
     en: [flux control coefficients]
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/04-how-much-control
   prerequisites: [metabolic-flux]
 - id: insulin-action
   term:
