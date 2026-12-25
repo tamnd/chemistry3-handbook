@@ -1,0 +1,54 @@
+# O2, chapter 8. The shares of the near and the far product of an enone against time, for a way back from the near product that the reader sets. The
+# other three constants stay: 1.0 to the near product, 0.10 to the far product and 0.0002 back from it. All four are invented, and the unit of time
+# is left open. The still picture is figs/O2/o2-08-two-counts-in-time.py.
+inputs:
+  - key: back
+    label: {en: "Constant of the way back from the near product", vi: "Hằng số của đường quay lại từ sản phẩm gần"}
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.1
+  - key: time
+    label: {en: "Time, as a power of ten", vi: "Thời gian, dưới dạng luỹ thừa của mười"}
+    min: -1
+    max: 3.5
+    step: 0.1
+    start: 0
+readout:
+  - key: near
+    label: {en: "Near product", vi: "Sản phẩm gần"}
+    unit: "%"
+    digits: 1
+  - key: far
+    label: {en: "Far product", vi: "Sản phẩm xa"}
+    unit: "%"
+    digits: 1
+say:
+  early:
+    en: "Both products grow, and the near one is ahead: its way is ten times as fast."
+    vi: "Cả hai sản phẩm đều tăng, và sản phẩm gần dẫn trước: con đường của nó nhanh gấp mười lần."
+  back:
+    en: "The near product has passed its top. Its molecules fall apart again, and now and then one goes to the far end."
+    vi: "Sản phẩm gần đã qua đỉnh. Các phân tử của nó lại tách ra, và thỉnh thoảng một phân tử đi tới đầu xa."
+  far:
+    en: "Behind the crossing. The far product is ahead, for hardly anything comes back from there."
+    vi: "Đã qua điểm cắt. Sản phẩm xa dẫn trước, vì hầu như không có gì quay lại từ đó."
+  stay:
+    en: "No way back from the near product: what is near stays near, and the lines do not cross in this picture."
+    vi: "Không có đường quay lại từ sản phẩm gần: cái gì ở gần thì ở lại gần, và hai đường không cắt nhau trong hình này."
+# From a second program in Python, which multiplies the matrix of the four constants instead of solving for its roots.
+checks:
+  - in: {back: 0.1, time: -1}
+    out: {near: 9.423140238577513, far: 0.9471101991133312, say: early}
+  - in: {back: 0.1, time: 1}
+    out: {near: 77.7274058718864, far: 15.149033515944849, say: back}
+  - in: {back: 0.1, time: 2}
+    out: {near: 36.97374269636977, far: 59.62920579594958, say: far}
+  - in: {back: 0.1, time: 3.5}
+    out: {near: 1.9569471625009938, far: 97.84735811788575, say: far}
+  - in: {back: 0, time: 3}
+    out: {near: 92.41789902513398, far: 7.580722433942501, say: stay}
+  - in: {back: 1, time: 1}
+    out: {near: 30.686746453876218, far: 40.11873993384914, say: far}
+  - in: {back: 0.02, time: 2}
+    out: {near: 75.16937523699966, far: 23.457508696054685, say: back}

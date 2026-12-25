@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-14-check-why-it-fails from figs/O2/o2-14-check-why-it-fails.py, function changes; fig:ser-check-fails -->
-<metadata id="m3-figure">{"name": "o2-14-check-why-it-fails", "source": "figs/O2/o2-14-check-why-it-fails.py", "function": "changes", "labels": ["fig:ser-check-fails"], "sha256": "4817737e5c7a7c9b272dc076735ecbdb498edf722e378dadf1245471540f7c9a", "kind": "structure", "alt": "Four fields. Field 0: penicillin with its ring of four, over the enzyme of the wall with its serine. Field 1: the same molecule with its ring of four opened, with an acid group and an N-H group. Field 2: the same molecule with its ring of four, and another group in the place of R. Field 3: penicillin over the enzyme of the wall, with a CH3 group where the OH group of the serine was."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-check-why-it-fails", "source": "figs/O2/o2-14-check-why-it-fails.py", "function": "changes", "labels": ["fig:ser-check-fails"], "sha256": "2126c114a76db896238594468cf17730174af74587c5a6182496763aae547fb8", "kind": "structure", "alt": "Four fields. Field 0: penicillin with its ring of four, over the enzyme of the wall with its serine. Field 1: the same molecule with its ring of four opened, with an acid group and an N-H group. Field 2: the same molecule with its ring of four, and another group in the place of R. Field 3: penicillin over the enzyme of the wall, with a CH3 group where the OH group of the serine was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

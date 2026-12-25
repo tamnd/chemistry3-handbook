@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="98.72pt" viewBox="0 0 386.72 98.72">
 <!-- figure o1-09-check-main-alkene from figs/O1/o1-09-check-main-alkene.py, function check_main; fig:eli-check-main -->
-<metadata id="m3-figure">{"name": "o1-09-check-main-alkene", "source": "figs/O1/o1-09-check-main-alkene.py", "function": "check_main", "labels": ["fig:eli-check-main"], "sha256": "a56ca1721d5fbcd81de8ae79f7eea80a8b8a3243d9084039d33c3ba26df566b8", "kind": "structure", "sidecar": "7a2bb2b5a7a17f92683a5c1dfc6cc73240e0b9ad905715be2b1ca7d707ee4d39", "alt": "Four skeletal formulas. A is 2-bromo-2,3-dimethylbutane. B is 1-bromo-1-methylcyclohexane. C is bromocyclohexane. D is 2-bromopentane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-check-main-alkene", "source": "figs/O1/o1-09-check-main-alkene.py", "function": "check_main", "labels": ["fig:eli-check-main"], "sha256": "a6840b3a8ce3f29a3ce7b8f008e4b8040a0ca9c5b671ea11fef2f1be33b68b90", "kind": "structure", "sidecar": "7a2bb2b5a7a17f92683a5c1dfc6cc73240e0b9ad905715be2b1ca7d707ee4d39", "alt": "Four skeletal formulas. A is 2-bromo-2,3-dimethylbutane. B is 1-bromo-1-methylcyclohexane. C is bromocyclohexane. D is 2-bromopentane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ inputs:
     start: 0
 readout:
   - key: react
-    label: {en: "Nitrogen and hydrogen that come back", vi: "Nitơ và hiđro quay về"}
+    label: {en: "Nitrogen and hydrogen that come back", vi: "Nitơ và hydrogen quay về"}
     unit: "mol"
     digits: 1
   - key: left
@@ -39,10 +39,10 @@ say:
     vi: "Số vừa quay về là lần đoán tiếp theo. Hãy nhìn cột thay đổi: mỗi số bằng 0,78 lần số ngay trước nó."
   "on":
     en: "The nitrogen and the hydrogen are on their way. Which of the two columns gets quiet first?"
-    vi: "Nitơ và hiđro vẫn đang tiến dần về đích. Cột nào sẽ lặng trước?"
+    vi: "Nitơ và hydrogen vẫn đang tiến dần về đích. Cột nào sẽ lặng trước?"
   half:
     en: "The nitrogen and the hydrogen have arrived, to 1 percent. The argon has not: its steps are small, and they shrink slowly."
-    vi: "Nitơ và hiđro đã tới nơi, sai không quá 1 phần trăm. Argon thì chưa: mỗi bước của nó nhỏ và giảm rất chậm."
+    vi: "Nitơ và hydrogen đã tới nơi, sai không quá 1 phần trăm. Argon thì chưa: mỗi bước của nó nhỏ và giảm rất chậm."
   end:
     en: "Both stand within 1 percent of the end: 351 and 39 mol. The two ends of the cut agree."
     vi: "Cả hai cách đích không quá 1 phần trăm: 351 và 39 mol. Hai đầu của chỗ cắt đã khớp nhau."

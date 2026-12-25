@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-12-check-main-bromide from figs/O1/o1-12-check-main-bromide.py, function check_main_bromide; fig:rad-check-bromide -->
-<metadata id="m3-figure">{"name": "o1-12-check-main-bromide", "source": "figs/O1/o1-12-check-main-bromide.py", "function": "check_main_bromide", "labels": ["fig:rad-check-bromide"], "sha256": "8f23472e8ede5e3a4b7bcef0bd3d5598b8cec37afa13cedd5c3bc70d454f7f03", "kind": "drawing", "sidecar": "489ac6de0d7acc02a5f89135706fe1760a22096b9a7d153d0c9ec0f295cad994", "alt": "Four skeletal formulas. A: butane. B: 2-methylbutane. C: 2,2-dimethylpropane. D: ethylbenzene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-check-main-bromide", "source": "figs/O1/o1-12-check-main-bromide.py", "function": "check_main_bromide", "labels": ["fig:rad-check-bromide"], "sha256": "797b12c84ac902049c9945d3a643707f87d94ab6edf6a6d48b504610aea35c8f", "kind": "drawing", "sidecar": "489ac6de0d7acc02a5f89135706fe1760a22096b9a7d153d0c9ec0f295cad994", "alt": "Four skeletal formulas. A: butane. B: 2-methylbutane. C: 2,2-dimethylpropane. D: ethylbenzene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

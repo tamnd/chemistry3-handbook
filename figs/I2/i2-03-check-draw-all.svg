@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-03-check-draw-all from figs/I2/i2-03-check-draw-all.py, function check_draw_all; fig:cis-check-draw-all -->
-<metadata id="m3-figure">{"name": "i2-03-check-draw-all", "source": "figs/I2/i2-03-check-draw-all.py", "function": "check_draw_all", "labels": ["fig:cis-check-draw-all"], "sha256": "65e91a815022913594398df07a8220f94a153ad6500c0574fcbce2d46d014985", "kind": "structure", "text": "ticks", "alt": "Three octahedra with three A, two B and one C. In the first one C is above, A below, and both B in front. In the second one the two B are above and below, and C is in front on the left. In the third one B is above, C in front on the right and the other B behind on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-draw-all", "source": "figs/I2/i2-03-check-draw-all.py", "function": "check_draw_all", "labels": ["fig:cis-check-draw-all"], "sha256": "8fe8b8d6a36e2f0fc537a9841fe9c1f27ba2686d40b5ef20b06b440d670aa38d", "kind": "structure", "text": "ticks", "alt": "Three octahedra with three A, two B and one C. In the first one C is above, A below, and both B in front. In the second one the two B are above and below, and C is in front on the left. In the third one B is above, C in front on the right and the other B behind on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
