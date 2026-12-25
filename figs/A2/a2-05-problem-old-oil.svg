@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="226.87pt" viewBox="0 0 372.58 226.87">
 <!-- figure a2-05-problem-old-oil from figs/A2/a2-05-problem-old-oil.py, function oil; fig:ifr-problem-old-oil -->
-<metadata id="m3-figure">{"name": "a2-05-problem-old-oil", "source": "figs/A2/a2-05-problem-old-oil.py", "function": "oil", "labels": ["fig:ifr-problem-old-oil"], "sha256": "a12738f1fd95246c65bd0ade5169d6935838e15170abad0a37c3df5fe5abe225", "kind": "spectrum", "alt": "Two curves. In spring there are valleys at 3008, 2925, 2854 and 1745, and the left end is flat. After the summer a wide shallow valley stands near 3430, the valley at 3008 is smaller, and the deep one at 1745 has a shoulder at its right side."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-problem-old-oil", "source": "figs/A2/a2-05-problem-old-oil.py", "function": "oil", "labels": ["fig:ifr-problem-old-oil"], "sha256": "d34a2ecb1b00eeecef49074e8f3c45df482c4a4419f5d787a80d5f5e4821ae43", "kind": "spectrum", "alt": "Two curves. In spring there are valleys at 3008, 2925, 2854 and 1745, and the left end is flat. After the summer a wide shallow valley stands near 3430, the valley at 3008 is smaller, and the deep one at 1745 has a shoulder at its right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
