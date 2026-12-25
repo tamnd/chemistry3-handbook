@@ -16,7 +16,11 @@ All numbers are measured, or computed by the author from measured ones. The visc
 - The heading of the viscosity column in Table 5 says $10^3$. With $10^3$ the constant comes out ten times smaller than the column beside it, and a sample with 54 units would be thinner than the line of Table 6 by a factor of ten. With $10^2$ everything fits. The file keeps the numbers as they stand under the printed heading.
 - In Table 6 the sample with 145 units has a viscosity number of 0.0665. Divided by 145 this is $4.6\times10^{-4}$, and the page has $6.6\times10^{-4}$. One of the two numbers must hold a slip, and we do not know which. A value of 0.0957 would fit.
 - The sample with 170 units has the lowest printed constant, 5.8, and it does come out of its row.
-- The lecture gives no temperature, no concentration and no uncertainty for these tables.
+- The lecture gives no temperature and no concentration for these tables.
+
+## Uncertainty
+
+The lecture gives no uncertainty for these tables. The eight printed constants of Table 6 lie between 5.8 and 6.7, with a mean of 6.5 and a standard deviation of 0.3. So a single constant is good to about 5 percent at best, and the row with 170 units lies 11 percent below the mean. The two rows with a slip, named above, are not mended in the files.
 
 ## Two typings
 
