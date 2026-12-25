@@ -30,7 +30,7 @@ readout:
 say:
   together:
     en: "Pull them farther apart. The energy still falls, because the two electrons meet less often."
-    vi: "Hãy tách xa hơn nữa. Năng lượng vẫn còn giảm, vì hai electron ít gặp nhau hơn."
+    vi: "Hãy kéo chúng ra xa nhau hơn nữa. Năng lượng vẫn còn giảm, vì hai electron ít gặp nhau hơn."
   best:
     en: "This is about the best split for helium. One electron is closer to the nucleus, and the other one is farther out."
     vi: "Đây gần như là độ tách tốt nhất cho helium. Một electron ở gần hạt nhân hơn, electron kia ở xa hơn."
@@ -39,10 +39,10 @@ say:
     vi: "Thế này là quá xa. Đám mây chặt tốn nhiều năng lượng chuyển động, còn đám mây lỏng mất lực hút."
   apart:
     en: "The energy lies above the dashed line. With this function the ion falls apart into an atom and an electron."
-    vi: "Năng lượng nằm trên đường đứt. Với hàm này, ion tách thành một nguyên tử và một electron."
+    vi: "Năng lượng nằm trên đường nét đứt. Với hàm này, ion tan rã thành một nguyên tử và một electron."
   holds:
     en: "The energy lies below the dashed line. The ion holds, with one electron near the proton and the other one far out."
-    vi: "Năng lượng nằm dưới đường đứt. Ion giữ được, với một electron ở gần proton và electron kia ở xa."
+    vi: "Năng lượng nằm dưới đường nét đứt. Ion giữ được, với một electron ở gần proton và electron kia ở xa."
 checks:
   - in: {protons: 2, split: 0}
     out: {energy: -2.84765625, tight: 1.6875, loose: 1.6875, say: together}
