@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:ctl-dispersity
 1. The narrow hill has 1.02, the broad hill 1.5, and the slope that falls from the first unit on has 2.0.
 2. The broad hill. When two chains join by lot, the sums are more alike than the parts (@sec:rdc-lab-found).
-3. It would mean that all chains are equal. Chance alone gives $1 + 1/50 = 1.02$. Only living cells and machines that add unit after unit in a fixed order come nearer to 1.
+3. It would mean that all chains are equal. Pure chance gives $1 + 1/50 = 1.02$. Only living cells and machines that add unit after unit in a fixed order come nearer to 1.
 :::
 
 ::: answer chk:ctl-who-is-awake
@@ -50,7 +50,7 @@ Living: ten bars at each time, with about 2, 10 and 20 units, never exactly equa
 :::
 
 ::: solution exr:ctl-draw-a-sleeper
-Asleep: the last unit is $\ce{-CH2-CH(C6H5)-O-N}$ with the two bulky groups at N, and no electron is without a partner. Awake: $\ce{-CH2-CH^.(C6H5)}$ with one single electron at the carbon atom, and $\ce{^.O-N}$ with one at the oxygen atom. Asleep again: one unit $\ce{-CH2-CH(C6H5)-}$ more, and the cap at its end. In beads: four beads and a grey cap, four beads with a bright end and a cap beside it, five beads and a cap. The new unit always comes *between* the chain and the cap.
+Asleep: the last unit is $\ce{-CH2-CH(C6H5)-O-N}$ with the two bulky groups at N, and no electron is without a partner. Awake: $\ce{-CH2-CH^.(C6H5)}$ with one single electron at the carbon atom, and $\ce{^.O-N}$ with one at the oxygen atom. Asleep again: one unit CH~2~ and CH(C~6~H~5~) more, and the cap at its end. In beads: four beads and a grey cap, four beads with a bright end and a cap beside it, five beads and a cap. The new unit always comes *between* the chain and the cap.
 :::
 
 ## Two ideas at once

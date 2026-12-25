@@ -14,7 +14,7 @@ A **block copolymer** is a polymer whose chains have a long piece of one unit, j
 The first monomer is used up, and the ends are still alive. The second monomer comes in, and each chain goes on with it. One dead chain stays as it was.
 :::
 
-Let the first monomer be used up, and give the second one. The living ends do not ask who comes (@fig:ctl-block-by-block). In the flask of Chapter 7 you cannot do this. There the chains of the first monomer are dead when the second one arrives, and you get a mixture of two polymers. Most pairs of polymers do not mix. They part like oil and water, into drops that you can see. But two blocks of one chain *cannot* part, for a bond holds them together. They have to find another way, and what they find is one of the most beautiful things in this volume. Chapters M4 and M6 wait with it.
+Let the first monomer be used up, and give the second one. The living ends do not ask who comes (@fig:ctl-block-by-block). In the flask of Chapter 7 you cannot do this. There the chains of the first monomer are dead when the second one arrives, and you get a mixture of two polymers. Most pairs of polymers do not mix. They part like oil and water, into drops that you can see. But two blocks of one chain *cannot* part, for a bond holds them together. They have to find another way, and the patterns that they find are the subject of Volumes M4 and M6.
 
 The bookkeeping is the one of this chapter. If a sample of polystyrene has 20,000 g/mol, and after the second step 50,000 g/mol, the second block has 30,000 g/mol. And if some chains have died before the second monomer came, they stay behind at 20,000. The gel column shows them as a small hump at the old place. So a second block is the best test for a living end. The dead do not grow.
 
