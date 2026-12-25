@@ -2,7 +2,7 @@
 title: Where the Loan Shows
 ---
 
-You cannot measure a part of an energy. But a loan leaves marks. If a bond lends some of its electrons, it is no longer quite the same bond, and *that* you can measure: its length, its angle, the speed at which it vibrates. So go and look for a fact that one picture foretells and the other one does not.
+You cannot measure a part of an energy. But a loan leaves marks. If a bond lends some of its electrons, it is no longer the same bond, and *that* you can measure: its length, its angle, the speed at which it vibrates. So go and look for a fact that one picture foretells and the other one does not.
 
 ## A length that goes the other way {#sec:eth-lengths}
 
@@ -14,9 +14,9 @@ Now the C−H bonds. By the loan each C−H bond of the gap form gives away a bi
 The lengths of the two kinds of bonds in ethane against the angle, computed by a program of this book. The C−C bond is longest on top, the C−H bonds are longest in the gap form. The scales are different.
 :::
 
-Our computation agrees with the loan: 108.48 pm in the gap form and 108.36 on top. Four people from another group found the same direction and nearly the same size with other methods [@quijano2012]. It is a thousandth part of the length. Do not laugh. The sign is what counts here, and it could have come out the other way.
+Our computation agrees with the loan: 108.48 pm in the gap form and 108.36 on top. Four authors of another group found the same direction and nearly the same size with other methods [@quijano2012]. It is a thousandth part of the length. Do not laugh. The sign is what counts here, and it could have come out the other way.
 
-Is the loan proved, then? You know the answer by now. A fact agrees with it, and the push alone did not foretell the fact. This is what a good picture is for. It says nothing about how many kilojoules of the hill are loan.
+Is the case closed, then? You know the answer by now. A fact agrees with it, and the push by itself did not foretell the fact. This is what a good picture is for. It says nothing about how many kilojoules of the hill are loan.
 
 ## One long bond in methylamine {#sec:eth-amine}
 
@@ -56,7 +56,7 @@ The share of anti butane against the temperature, for the two gaps of @ex:eth-bu
 
 ## Two halogens side by side {#sec:eth-halogens}
 
-After butane you have a rule in your head: large groups sit far apart. So where do the fluorine atoms of 1,2-difluoroethane sit? It is a very poisonous substance [@wikipediadifluoroethane2026], and we look at its shape only. Each fluorine atom is larger than a hydrogen atom, and each carries a negative charge. Size and charge both say anti.
+After butane you have a rule in your head: large groups sit far apart. So where do the fluorine atoms of 1,2-difluoroethane sit? It is a highly poisonous substance [@wikipediadifluoroethane2026], and we look at its shape only. Each fluorine atom is larger than a hydrogen atom, and each carries a negative charge. Size and charge both say anti.
 
 The molecule says gauche. In the gas most molecules have their fluorine atoms side by side [@wikipediadifluoroethane2026], with an angle of 71° between the C−F bonds [@rodrigues2021].
 
@@ -68,7 +68,7 @@ The loan explains it. The σ* of a C−F bond lies low, so it is a good place to
 
 A clear win? A group of theoreticians asked the next question. If you replace fluorine by chlorine, bromine and iodine, the σ* gets lower still and the loan gets larger. They computed all four molecules. The loan speaks for gauche *every time*. But only the molecule with fluorine stands gauche. In the three others anti wins, because the large halogen atoms push each other more, and this decides the row [@rodrigues2021].
 
-Read this twice, for the whole chapter is in it. The loan alone foretells the first molecule and fails at the three others. The push alone foretells the three and fails at the first. With both you get all four.
+Read this twice, for the whole chapter is in it. The loan by itself foretells the first molecule and fails at the three others. The push by itself foretells the three and fails at the first. With both you get all four.
 
 ## A ring with an oxygen atom {#sec:eth-ring}
 
@@ -90,5 +90,5 @@ Three pictures of methylamine from the end, with the nitrogen atom at the back. 
 1. In which of the three pictures of @fig:eth-check-shape does one C−H bond stand anti to the lone pair, and which one is it?
 2. After a third of a turn the molecule has again the same energy. Which bond is the long one now?
 3. A measurement shows that one C−H bond of methylamine vibrates more slowly than the two others. Someone writes: "So the hill of ethane is a lost loan." Which two steps are missing?
-4. Which fact of this section would you show to a friend who believes in the push alone? And which one to a friend who believes in the loan alone?
+4. Which fact of this section would you show to a friend who believes in the push by itself? And which one to a friend who believes in the loan by itself?
 :::

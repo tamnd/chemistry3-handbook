@@ -16,7 +16,7 @@ But an empty orbital is a place, and electrons go where they find a lower energy
 The full σ of one C−H bond, and the empty σ* of a C−H bond at the other carbon atom. The large part of σ* does not lie between the atoms. It points away, behind the carbon atom. The clouds are drawn as a model.
 :::
 
-Look closely at @fig:eth-sigma, for the whole answer hangs on one detail. *Where* is the empty place? The σ has its cloud between carbon and hydrogen. The σ* has a node there, a wall where nothing is. A good part of it sticks out on the back of the carbon atom, on the side away from its hydrogen. So a neighbour that wants to lend should come from behind.
+Look closely at @fig:eth-sigma, for the whole answer hangs on one detail. *Where* is the empty place? The σ has its cloud between carbon and hydrogen. The σ* has a node there, a wall where nothing is. A good part of it sticks out on the back of the carbon atom, on the side away from its hydrogen. So a neighbour that is to lend should come from behind.
 
 And what does "a loan" do to the energy?
 
@@ -48,7 +48,7 @@ At 180° the overlap is −0.081 and at 0° it is +0.026. The sign has no meanin
 If the energy or the speed of a molecule depends on how well a full orbital and an empty one *lie* for each other in space, we call this a **stereoelectronic effect**.
 :::
 
-The word looks long, but it has only two halves. *Stereo* is the place in space, and *electronic* is the loan. A loan alone does not earn the name. The angle must have a say in it.
+The word looks long, but it has only two halves. *Stereo* is the place in space, and *electronic* is the loan. A loan by itself does not earn the name. The angle must have a say in it.
 
 ## Six loans {#sec:eth-six}
 
@@ -72,7 +72,7 @@ Weinhold did another test, and it is a strong one. He told the program to comput
 The serious form of the second answer is this. *Each full bond can spread into the empty partner of a bond at the other end. It does so best when the two bonds stand anti. Only the gap form has anti pairs, and it has six. So the molecule rests there.* Someone who answers "but nobody lives in σ*" has not touched it. In the real molecule the loan puts a little bit of an electron there.
 :::
 
-And the counting rule, one, two, three? In methanol the methyl group turns against a single O−H bond, and the good anti pairs grow in number from methanol to ethane as the hidden pairs do. So the loan agrees with the rule as well as the full clouds do. The list of the hills cannot choose between them.
+And the counting rule, one, two, three? Count the good pairs of bonds in the gap form. Methanol has two, methylamine four and ethane six. So the loan agrees with the rule as well as the full clouds do. The list of the hills cannot choose between them.
 
 ## Before you go on {#sec:eth-check-three}
 

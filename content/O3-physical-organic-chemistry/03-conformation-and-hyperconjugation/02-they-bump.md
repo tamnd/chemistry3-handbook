@@ -24,7 +24,7 @@ The shortest distance between hydrogen atoms of the two ends against the angle, 
 
 Now look at the second dashed line of @fig:eth-distance. The number 1.20 Å is from 1964. In 1996 two authors went through a large collection of crystals and found 1.09 Å [@wikipediavdwradius2026]. With this radius the hydrogen atoms of ethane never touch, not at any angle. Yet the hill is there, with every radius.
 
-You could of course say: then the radius of 1996 is wrong. But think about what you have done. You used the hill to choose the radius. After that the radius cannot explain the hill any more.
+You could say: then the radius of 1996 is wrong. But think about what you have done. You used the hill to choose the radius. After that the radius cannot explain the hill any more.
 
 ## A list to test it on {#sec:eth-list}
 
@@ -62,11 +62,11 @@ Methanol has a strange hill for the balls, but look at its shape. The oxygen ato
 *Check.* Take only ethane, 4.08 for one pair, and foretell the other two: 4.1 and 8.2. The measured values lie 0.4 and 0.1 above. This is a test that could have failed, for the bonds are not the same. In methanol a C−H bond hides an O−H bond, and in methylamine an N−H bond.
 :::
 
-This is a beautifully simple rule, and it is not about balls. It is about pairs of *bonds*. So let us now give the word to the better version of the picture.
+Such a simple rule, and it is not about balls. It is about pairs of *bonds*. So let us now give the word to the better version of the picture.
 
 ## The better version: full clouds {#sec:eth-clouds}
 
-A bond is a cloud with two electrons in it. Two electrons fill an orbital. When two full orbitals come into the same space, the electrons of the one cannot simply join the other, because all places there are taken. The clouds have to change their form to make room, and that costs energy. We say that the clouds *repel* each other. The charges have a share in it too, but the main thing is the full house.
+A bond is a cloud with two electrons in it. Two electrons fill an orbital. When two full orbitals come into the same space, the electrons of the one cannot join the other, because all places there are taken. The clouds have to change their form to make room, and that costs energy. We say that the clouds *repel* each other. The charges have a share in it too, but the main thing is the full house.
 
 ::: figure fig:eth-clouds {fig=o3-03-clouds-of-two-bonds width=1}
 Two full clouds, one at each carbon atom, drawn as a model. When the bonds hide each other, the clouds overlap most. In the gap form each cloud lies between two others.

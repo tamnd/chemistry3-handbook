@@ -16,7 +16,7 @@ Nobody has to be wrong, then. But one question stays open, and it sounds so harm
 
 Ada and Bo share a large pizza. The receipt says 24 euros. What is Ada's part?
 
-A small pizza costs 14. Suppose that Ada had come alone. She would have paid 14. Then Bo joins, and they take the large one for 10 more. So Ada pays 14 and Bo pays 10.
+A small pizza costs 14. Suppose that Ada had come without Bo. She would have paid 14. Then Bo joins, and they take the large one for 10 more. So Ada pays 14 and Bo pays 10.
 
 But suppose that Bo had come first. Then Bo pays 14 and Ada pays 10.
 
@@ -85,10 +85,10 @@ The four parts of the hill of ethane, computed by a program of this book. Left, 
 
 | Part, in kJ/mol | Only turned | Turned, with a new shape |
 | --- | --- | --- |
-| motion of the electrons | +39 | −12 |
-| pull of the nuclei on the electrons | −96 | +871 |
-| push between the electrons | +54 | −402 |
-| push between the nuclei | +17 | −444 |
+| motion of the electrons | +38.9 | −12.3 |
+| pull of the nuclei on the electrons | −95.8 | +870.9 |
+| push between the electrons | +53.5 | −401.9 |
+| push between the nuclei | +16.6 | −444.0 |
 | *sum* | +13.3 | +12.7 |
 
 Look at the second line. Whoever only turns the molecule reports: "On top the nuclei hold the electrons *better*, by 96. So this is not the reason." Whoever lets it find its shape reports: "On top the nuclei hold the electrons *worse*, by 871. This is the reason!" Between the two reports lies a change of one percent in one bond, and it moves the height of the hill by half a unit.

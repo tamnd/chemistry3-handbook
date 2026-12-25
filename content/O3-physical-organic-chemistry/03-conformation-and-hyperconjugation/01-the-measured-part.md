@@ -8,7 +8,7 @@ Before two people can quarrel about the reason for a number, they need the numbe
 Ethane in three views: what you would see, a model of the molecule on its way over the top, and the curve of the energy. The curve has the height 12.5 kJ/mol.
 :::
 
-The curve of @fig:eth-three-views is the one of @sec:trn-ethane, and you can read it in two ways. It tells you where the molecules *are*, and it tells you how often they *go*.
+We call the two shapes the *gap form* and the form *on top*. Other books say *staggered* and *eclipsed*. The curve of @fig:eth-three-views is the one of @sec:trn-ethane, and you can read it in two ways. It tells you where the molecules *are*, and it tells you how often they *go*.
 
 ## Where they are {#sec:eth-where}
 
@@ -80,7 +80,7 @@ In @sec:trn-prices you made a price list: 4.17 kJ/mol for a pair of hydrogen ato
 The hills of ethane and propane that chemists reported from 1932 to 1970, all in one report [@chao1973]. The two empty points are computed from electrons and not measured. An arrow means "at least this much". The lines are the values that the report took.
 :::
 
-The report collects eleven measured values without the sign "more than" for propane, from 12.3 to 15.4 kJ/mol. It takes 13.8. Our 14.3 lies inside the crowd, half a unit too high. The list has passed a test that it could have failed.
+Leave out one value that is only "more than" and one that was computed. Eleven values for propane remain, from 12.3 to 15.4 kJ/mol. The report takes 13.8. Our 14.3 lies inside the crowd, half a unit too high. The list has passed a test that it could have failed.
 
 But see how far the points of @fig:eth-years lie apart! Two values of one year, 1970, differ by 3 kJ/mol. So the honest sentence is: the price list agrees with propane *within the spread of the measurements*. A better list would not be noticed here.
 
