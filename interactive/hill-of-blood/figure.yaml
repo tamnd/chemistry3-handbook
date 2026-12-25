@@ -2,7 +2,7 @@
 # (13.3 kPa) and a working muscle (2.7 kPa, the model of the chapter). The still picture is figs/B1/b1-06-slide-hill.py.
 inputs:
   - key: n
-    label: {en: "Hill number", vi: "Số Hill"}
+    label: {en: "Hill number", vi: "Hệ số Hill"}
     min: 1
     max: 4
     step: 1
@@ -20,7 +20,7 @@ readout:
 say:
   one:
     en: "Each seat acts by itself. The curve is bent from the start, and most of the oxygen stays on the carrier."
-    vi: "Mỗi chỗ hoạt động riêng. Đường cong uốn ngay từ đầu, và phần lớn oxygen ở lại trên chất mang."
+    vi: "Mỗi chỗ hoạt động riêng. Đường cong uốn ngay từ đầu, và phần lớn oxygen ở lại trên chất chở."
   some:
     en: "The seats work together. The curve is an S. The value of human blood, 2.7, lies between 2 and 3."
     vi: "Các chỗ phối hợp với nhau. Đường cong có dạng chữ S. Giá trị của máu người, 2,7, nằm giữa 2 và 3."
