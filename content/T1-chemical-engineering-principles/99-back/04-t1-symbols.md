@@ -36,8 +36,10 @@ There are more things to name in this volume than there are letters. This list h
 | $h$ | the enthalpy of one kilogram | Chapter 8 |
 | | the enthalpy of one mole of a gas above 25 °C | Chapter 9 |
 | | the level in a tank | Chapter 10 |
-| $k$ | how fast a leak or a reaction goes | Chapter 10 |
+| $k$ | how many times saltier the brine is than the water that comes in | a problem of Chapter 5 |
+| | how fast a leak or a reaction goes | Chapter 10 |
 | | the number of a round | Chapter 11 |
+| | the height of a tank, divided by its diameter | a problem of Chapter 12 |
 | $q$ | how steep the line of the rounds is | Chapter 11 |
 | | the good gas that is lost with each mole of argon | Chapter 12 |
 | $r$ | the number of equations that say something new | Chapter 4 |

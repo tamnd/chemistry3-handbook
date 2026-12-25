@@ -26,7 +26,7 @@ The twelve chapters and three ways through them. A grey line on the left goes fr
 :::
 
 - **The whole book:** Chapters 1 to 12, in this order. Chapter 11 puts everything together, and Chapter 12 asks what it costs.
-- **I read reports.** You are no engineer. You read about plants, claims and prices, and you want to know what can be true. Take Chapters 1, 2 and 3, Section 6.3 for the word humid, and Chapter 8. Then read Chapter 12 and leave out Section 12.4. In the other chapters do the problem "Can it be true?".
+- **I read reports.** You are no engineer. You read about plants, claims and prices, and you want to know what can be true. Take Chapters 1, 2 and 3, @sec:vap-pressure-table and @def:vap-relative-humidity for the word humid, and Chapter 8. Then read Chapter 12 and leave out Section 12.4. In the other chapters do the problem "Can it be true?".
 - **Air, water and soil.** You want to go on to Volumes E1, E2 and E6, where the tank is a lake or the air over a city. Read Section 1.4 about the dotted line, and then Chapters 2, 3, 4, 6 and 10.
 
 ## How a chapter goes

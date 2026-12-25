@@ -26,7 +26,7 @@ It does not tell you how to build a plant or how to run one. Where a real proces
 
 It does not open the boxes either. How large must the wall be through which the heat goes? Why does the liquid stick to the pipe? Volume T2 opens them one by one. Here a box is a verb with streams, and it is a surprise how far you get with that.
 
-And it is not the last word on a price. Chapter 12 gives you an estimate that can be wrong by a third, and it tells you so. An estimate with its error is a tool. A price without one is a rumour.
+And it is not the last word on a price. Chapter 12 gives you a first guess, and it says how far off such a guess can be (@sec:cos-how-good). An estimate with its error is a tool. A price without one is a rumour.
 
 ## One piece of advice
 

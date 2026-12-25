@@ -29,9 +29,9 @@ A chemical plant is no harder than this day. It has more boxes, more lines and l
 
 ## The milestone
 
-The volume holds together if you can do one piece of work at its end. You get one sentence about a plant for ammonia. From it you make the flow sheet, all its streams, its heat and the first lines of its bill (@lab:wfs-ammonia-loop). The sheet of points is in @sec:wfs-milestone: six answers and twenty points. You need an evening or two, and a program that has cells in rows and columns.
+The volume holds together if you can do one piece of work at its end. You get one sentence about a plant for ammonia. From it you make the flow sheet, all its streams, its heat and the first lines of its bill (@lab:wfs-ammonia-loop). The sheet of points is in @sec:wfs-milestone: six answers and twenty points. You need paper, a pencil, a pocket calculator and an evening.
 
-You compute that plant, and you do not learn how to run one. The page gives no temperature, no pressure and no catalyst for it. The plants of this book are models with round numbers, and each page says where a number is our own.
+You compute that plant, and you do not learn how to run one. The page gives no temperature and no pressure of the reactor, and it names no catalyst. The plants of this book are models with round numbers, and each page says where a number is our own.
 
 ## What you need
 
