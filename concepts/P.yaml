@@ -1804,7 +1804,7 @@
     vi: thế tương tác cặp
   forms:
     en: [pair potentials]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [virial-coefficient]
 - id: configurational-integral
   term:
@@ -1812,7 +1812,7 @@
     vi: tích phân cấu hình
   forms:
     en: [configurational integrals]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [partition-function, pair-potential]
 - id: pair-distribution-function
   term:
