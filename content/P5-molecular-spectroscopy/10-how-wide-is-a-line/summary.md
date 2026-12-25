@@ -9,7 +9,7 @@ Four reasons for a width. For each one: what does it, what it grows with, which 
 :::
 
 - *No line without a width.* A wave that lasts for a short time has no exact colour. The width is one divided by $\pi$ times the life of the swing (@law:wid-life-and-width).
-- *Two lives.* The swing lives twice as long as the energy, when nothing else disturbs it. Each formula has to say which one it means (@rule:wid-swing-lives-twice).
+- *Two lives.* The swing lives twice as long as the energy, when nothing else disturbs it. Each formula has to say which one it means (@law:wid-swing-lives-twice).
 - *Flying.* Molecules that come and go take slightly different colours. The width is a fixed share of the wavenumber, and it grows with the root of the temperature and falls with the root of the mass (@law:wid-doppler).
 - *Meeting.* Each meeting throws the swing out of step. The width grows in step with the pressure (@law:wid-pressure).
 - *The middle stays.* More of the same gas makes a line wider and not deeper, once the meetings have won (@sec:wid-middle-stays).

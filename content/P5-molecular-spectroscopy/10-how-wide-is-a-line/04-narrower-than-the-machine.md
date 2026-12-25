@@ -43,7 +43,7 @@ The height that a machine shows, against the true height. The line is 0.13 cm⁻
 Take a perfect machine now. Is there still a way to be fooled? Yes. Put more and more molecules in the way, without changing the width. The middle gets darker, until no light is left there. After that it cannot get any darker (@fig:wid-black).
 
 ::: definition def:wid-saturated-line (Saturated line)
-A line is **saturated** when its middle takes practically all the light. More molecules then change its sides only.
+A **saturated line** is a line whose middle takes practically all the light. More molecules then change its sides only.
 :::
 
 ::: figure fig:wid-black {fig=p5-10-black-in-the-middle width=1}
@@ -66,7 +66,7 @@ In a laboratory there is a better way out: *take a weaker line*. Carbon monoxide
 
 Four numbers can be read from a line: its place, its height, its width and its area. Which of them can you trust?
 
-::: rule rule:wid-what-survives (What survives)
+::: remark rem:wid-what-survives (What survives)
 The place of a line survives nearly everything. The area of a *weak* line counts the molecules, with a sharp and with a blunt machine, in a pure gas and in a mixture. The height counts them only when neither the width nor the window changes. In a saturated line no simple number counts them any more.
 :::
 

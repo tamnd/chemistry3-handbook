@@ -10,9 +10,9 @@ You tap a glass, and an app on a telephone shows which tones are in the sound. T
 
 Write your forecast before you start: the peak moves by ______ Hz, and it gets ______ times as wide.
 
-::: lab lab:wid-ring-and-touch (Ring and touch) {kind=home kit=kitchen adult=true materials="paper 1 piece"}
+::: lab lab:wid-ring-and-touch (Ring and touch) {kind=home kit=kitchen,pharmacy adult=true materials="paper 1 piece, safety-glasses 2 pieces"}
 
-You need a plain drinking glass with a thick wall, a wooden spoon, a towel, paper and a pencil. You also need a telephone with a free app that shows the spectrum of a sound. The app must have a scale in hertz, and it is best if it can hold the picture still. It needs the microphone and nothing else, so say no when it asks for more. The work takes half an hour.
+You need a plain drinking glass with a thick wall, a wooden spoon, a towel, safety glasses, paper and a pencil. You also need a telephone with a free app that shows the spectrum of a sound. The app must have a scale in hertz, and it is best if it can hold the picture still. It needs the microphone and nothing else, so say no when it asks for more. The work takes half an hour.
 
 ::: safety
 
@@ -24,11 +24,13 @@ Read this first, with everybody who is in the room. The danger is broken glass.
 - **The tap:** only with the wooden spoon, softly, on the side of the glass. No tap is harder than the first one.
 - **The finger:** it touches the outside, near the rim. It never touches the edge itself.
 - **A dull or rattling sound ends the lab.** The glass may have a crack then, and nobody uses it again. An adult wraps it in paper and puts it into the household waste.
+- **Safety glasses:** everybody at the table wears safety glasses, from the first tap to the last.
 - **Shoes:** nobody in the room is barefoot.
 - **If the glass breaks,** everybody steps back. An adult with shoes and thick gloves takes the pieces up, wraps them in paper and puts them into the household waste.
 - **A cut:** look first whether glass is in it. If not, press a clean cloth on it until the bleeding stops. If glass is in it, leave it there, do not press on it, and get medical help at once. A large or deep cut, or one that does not stop bleeding, needs medical help at once too [@nhscuts2026].
 - **Glass in an eye:** nobody rubs, and nobody takes out a piece that sticks. Get medical help at once [@nhseye2026].
 - **The sound stays low.** The telephone lies on the table beside the glass, and nobody holds it to the ear while the glass rings.
+- **Throw away:** nothing is left over when the glass stays whole. A cracked or broken glass goes into the household waste, wrapped in paper, and never into the glass bank or loose into the bag.
 - **Two numbers:** write them here before you start. Emergency: ______ Poison centre: ______
 
 :::

@@ -32,7 +32,7 @@ In empty space, far from all others, a molecule in an upper state falls by itsel
 
 The swing has another life. The energy of a swing goes with the *square* of its size. That is so for a glass, for a spring and for a wave. If the energy has fallen to a quarter, the swing is still at one half. So the swing dies more slowly than the energy.
 
-::: rule rule:wid-swing-lives-twice (The swing lives twice as long)
+::: law law:wid-swing-lives-twice (The swing lives twice as long) {evidence=lab:wid-ring-and-touch lean="none: the square of an exponential, one line of algebra"}
 When nothing but the loss of energy disturbs it, the swing falls to 1/e in the time
 $$ \tau_\mathrm{s} = 2\tau, $$ {#eq:wid-twice}
 where $\tau$ is the life of the energy.
@@ -68,7 +68,7 @@ Is there a deeper reason for the law? You know it from Q1. A state that lives fo
 
 The law works in both directions, and backwards it is a stopwatch for things that no clock can follow. A line has a width of 53 cm⁻¹. If the life is the only reason, the state lives 0.1 ps, and that is about the time in which a bond of hydrogen chloride shakes nine times.
 
-The words *if the life is the only reason* carry the weight. Each other reason adds width. So a width always gives you a **shortest** life: the state lives at least so long. You can never read from a wide line that a state must be short-lived, before you have looked at the other three.
+The words *if the life is the only reason* carry the weight. Each other reason adds width. So a width always gives you a *shortest* life: the state lives at least so long. You can never read from a wide line that a state must be short-lived, before you have looked at the other three.
 
 ::: check chk:wid-which-lives-longer
 Two lines of one gas are drawn on one scale (@fig:wid-check-lives). Nothing but the life makes them wide. Which state lives longer, and by what factor?
