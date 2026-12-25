@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-04-length-against-conversion from figs/M1/m1-04-length-against-conversion.py, function wall; fig:stg-length-against-conversion -->
-<metadata id="m3-figure">{"name": "m1-04-length-against-conversion", "source": "figs/M1/m1-04-length-against-conversion.py", "function": "wall", "labels": ["fig:stg-length-against-conversion"], "sha256": "fe5ebb675086108b2480e9503f2f53b49f9f83a4b71709541562b053222d8a1c", "kind": "graph", "alt": "The mean number of units in a chain, from 0 to 120, against the conversion from 0 to 100 percent. The curve stays near the bottom until about 80 percent and then turns up like a wall. Four marks: 10 units at 90 percent, 20 at 95, 50 at 98 and 100 at 99 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-length-against-conversion", "source": "figs/M1/m1-04-length-against-conversion.py", "function": "wall", "labels": ["fig:stg-length-against-conversion"], "sha256": "4d79a92ee8fa23ac69e89630b7fdb56e94148051ada7c72805282de34b4110b5", "kind": "graph", "alt": "The mean number of units in a chain, from 0 to 120, against the conversion from 0 to 100 percent. The curve stays near the bottom until about 80 percent and then turns up like a wall. Four marks: 10 units at 90 percent, 20 at 95, 50 at 98 and 100 at 99 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
