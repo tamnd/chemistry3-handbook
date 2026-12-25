@@ -33,7 +33,7 @@ The equation CO₂ + H₂O → CH₂O + O₂ closes the books, but it hides some
 Chemists can mark atoms. Nearly all oxygen in nature has the mass 16. A small part has the mass 18. It reacts in the same way, and a mass spectrometer tells the two apart.
 
 ::: experiment xp:psn-labelled-water (Water with a mark)
-In 1941 Samuel Ruben, Merle Randall, Martin Kamen and James Hyde gave green algae water that had more ¹⁸O in it than usual [@ruben1941]. The algae stood in the light. The O₂ that came off had the share of ¹⁸O of the *water*. When the mark was in the CO₂ and its salts, and not in the water, the O₂ did not follow it.
+In 1941 Samuel Ruben, Merle Randall, Martin Kamen and James Hyde published an experiment with water that had more ¹⁸O in it than usual [@ruben1941]. The O₂ that came off in photosynthesis had the mark. So it comes from the *water* [@wikipediaruben2026].
 :::
 
 ::: law law:psn-oxygen-from-water (The oxygen of the air was water) {evidence=xp:psn-labelled-water lean="none: a result of experiments"}

@@ -18,9 +18,9 @@ In @fig:psn-rubisco there is nothing that you do not know from the chemistry of 
 
 $$ \text{five carbons} + \text{one carbon} \longrightarrow 2 \times \text{three carbons} $$
 
-This step goes downhill by itself. Its standard Gibbs energy is $-\qty{52}{kJ/mol}$ [@wikipediarubisco2026]. No ATP and no NADPH take part. The price has been paid before, when the five was made.
+This step goes downhill by itself. Its standard Gibbs energy is $-\qty{52}{kJ/mol}$ [@johnson2016photosynthesis]. No ATP and no NADPH take part. The price has been paid before, when the five was made.
 
-But RuBisCO is slow. One active site catches only about three CO₂ in a second [@wikipediarubisco2026]. Many enzymes do a thousand turns in this time. So a leaf needs a great amount of it.
+But RuBisCO is slow. One active site catches only about three CO₂ in a second [@johnson2016photosynthesis]. Many enzymes do a thousand turns in this time. So a leaf needs a great amount of it.
 
 ::: example ex:psn-leaf (One square metre)
 *The question.* A leaf in good light takes up 20 µmol of CO₂ on a square metre in a second. How much glucose is this in an hour? How many sites of RuBisCO does it need, and how much protein is that?

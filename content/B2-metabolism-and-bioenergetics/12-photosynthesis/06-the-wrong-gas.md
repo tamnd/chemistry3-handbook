@@ -12,7 +12,7 @@ Look at @fig:psn-rubisco again. The double bond that is rich in electrons waits 
 The same double bond with two guests. With CO₂ the five becomes two threes. With O₂ it becomes one three and one piece with two carbon atoms, and this piece does not fit into the round.
 :::
 
-How often does it happen? In the water of a leaf there is about 250 µmol/L of O₂ and only 10 µmol/L of CO₂ [@wikipediarubisco2026]. If the enzyme were blind, 25 of 26 guests would be O₂. In truth it takes CO₂ three or four times for each O₂. So at equal concentrations it would like CO₂ 75 to 100 times better. This is no bad enzyme. It is a good enzyme in a bad crowd.
+How often does it happen? In the water of a leaf there is about 250 µmol/L of O₂ and only 10 µmol/L of CO₂ [@johnson2016photosynthesis]. If the enzyme were blind, 25 of 26 guests would be O₂. In truth it takes CO₂ three or four times for each O₂. So at equal concentrations it would like CO₂ 75 to 100 times better. This is no bad enzyme. It is a good enzyme in a bad crowd.
 
 When the leaf gets warm, things get worse. CO₂ leaves the water faster than O₂ does, and the enzyme gets less choosy [@wikipediaphotorespiration2026]. When it is dry, the leaf shuts its small openings to save water. Then CO₂ runs out inside, and O₂ piles up.
 
@@ -56,7 +56,7 @@ Two ways to store CO₂ first. Maize parts the work between two rooms. A cactus 
 
 *Two times.* A cactus opens its pores at night, when it is cool and little water is lost. It catches CO₂ and stores it as malic acid. In the morning its tissue is sour. By day the pores are shut, the acid gives the CO₂ back, and the light workshop runs behind closed doors. Pineapple does it too. This way is called CAM [@wikipediacam2026].
 
-Is the pump worth two ATP? That depends on how many mistakes there are. If nearly all steps are right, the pump is money thrown away. If many go wrong, it is cheap. The sum says that the two are equal at about one mistake for three and a half right steps. In warm, bright and dry places maize wins. In cool places wheat, rice and potatoes do well without a pump. There is a second gain. At 30 °C a usual grass gives off 833 molecules of water for each CO₂, and a C₄ grass only 277 [@wikipediac4carbon2026].
+Is the pump worth two ATP? That depends on how many mistakes there are. If nearly all steps are right, the pump is money thrown away. If many go wrong, it is cheap. The sum says that the two are equal at about one mistake for three and a half right steps, if you count in photons. In warm, bright and dry places maize wins. In cool places wheat, rice and potatoes do well without a pump. There is a second gain. At 30 °C a usual grass gives off 833 molecules of water for each CO₂, and a C₄ grass only 277 [@wikipediac4carbon2026].
 
 Only about 3 percent of the plant species on land have the pump with two rooms. But it was invented again and again, more than sixty times. When so many families find the same way out, the trouble must be real.
 
