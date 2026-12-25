@@ -49,7 +49,7 @@ The paths that take apart set energy free, and those that build use it. The two 
 The names of the stations are hard to keep. The numbers of their carbon atoms are easy, and they tell nearly the whole story (@fig:nrg-carbon).
 
 ::: figure fig:nrg-carbon {fig=b1-14-field-carbon-on-the-map width=1 interactive=follow-one-carbon}
-The map with the number of carbon atoms at each station. The fat in it has three acids with 16 of them, and 3 in its glycerol. At each of the three doors one carbon leaves as CO₂. In the reader you can mark one atom of glucose and go with it, step by step.
+The map with the number of carbon atoms at each station. The fat in it has three acids with 16 of them, and 3 in its glycerol. At each of the three doors one carbon leaves as CO₂. In the reader you mark one atom of glucose and go with it, step by step. The beads there show which atoms carry the mark, not the shape of the molecule.
 :::
 
 Six becomes twice three. Three becomes two, and one goes out: this is the first door. Now two carbon atoms meet a molecule with *four*, the oxaloacetate, and together they are six again, the citrate. The six lose one and are five, the ketoglutarate. The five lose one and are four. After a few more steps this four *is* oxaloacetate, and it can take the next two. So the path is a ring.

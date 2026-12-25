@@ -58,7 +58,7 @@ $$ \Delta G = -30.5 + 2.579 \times \ln(1.15 \times 10^{-3}) = -30.5 - 17.5 = \qt
 More than a third of the payment is not in the table. The cell makes it, by keeping much ATP and little ADP. In a resting muscle there is still less ADP, and the payment is above 60 kJ/mol. @fig:nrg-ratio shows how it goes.
 
 ::: figure fig:nrg-ratio {fig=b1-14-standard-and-real width=1 interactive=slide-the-ratio}
-What ATP pays at 37 °C against the ratio of ATP to ADP, for 20 mmol/L phosphate. The dashed line is the standard value. Each factor of ten in the ratio is worth 5.9 kJ/mol. In the reader you change three concentrations and see all parts of the sum.
+What ATP pays at 37 °C against the ratio of ATP to ADP, for 20 mmol/L phosphate. The dashed line is the standard value. Each factor of ten in the ratio is worth 5.9 kJ/mol. In the reader you change the ratio and the phosphate in a model of a cell.
 :::
 
 Go to the left in the figure, in your mind and past the edge of the paper. At some ratio ATP would pay nothing. With 20 mmol/L phosphate this is at one ATP for seven *million* ADP. A cell in which the paths stand still slides towards this place. The molecules of ATP that are left in it are the same as before, with the same bonds. They pay nothing, because there is no distance left to the balance.
