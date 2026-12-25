@@ -19,7 +19,7 @@ def slit(c, x, y, angle, half=0.75, gap=0.1):
 
 @figure("a3-01-open-spectrophotometer", size=(FULL, 2.75), kind="apparatus",
         alt="An open box from above. A lamp at the lower left sends white light through a first slit to a grating at the upper right. The grating sends "
-            "violet, green and red light back to the left and down in three directions. Only the green one goes through a second slit, then through a cup and "
+            "red, green and violet light down to the right in three directions, with violet the farthest to the right. Only the green one goes through a second slit, then through a cup and "
             "into a detector at the lower right. A round arrow at the grating shows that it can turn.")
 def inside(c):
     page(c, FULL, 2.75)
@@ -39,7 +39,7 @@ def inside(c):
     c.arrow((g[0] + 1.3 * math.cos(math.radians(22)), g[1] + 0.05 + 1.3 * math.sin(math.radians(22))), (g[0] + 1.32, g[1] + 0.28), color=BODY, width=1.0)
     c.text((7.75, 5.9), STRUT + "grating, it can turn", pos="right", gap=0)
     s = (8.3, 2.9)
-    for ink, end in ((VIOLET, (7.25, 2.35)), (RED, (9.13, 3.72))):
+    for ink, end in ((VIOLET, (8.63, 3.22)), (RED, (7.54, 2.37))):
         c.segment((g[0], g[1] - 0.1), end, color=ink, width=1.8)
     c.segment((g[0], g[1] - 0.1), s, color=GREEN, width=2.2)
     a = math.degrees(math.atan2(s[1] - g[1] + 0.1, s[0] - g[0]))

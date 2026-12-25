@@ -41,7 +41,7 @@ A converter has 10 bits and a range from 0 to \qty{5}{V}. The band that you care
 :::
 
 ::: figure fig:ins-few-steps {fig=a3-01-small-signal-few-steps width=1}
-The same small band, twice. On the left it uses 20 of 1024 steps. On the right an amplifier has made it 50 times larger before the converter. A model.
+The same small band, twice. On the left the band has 20 of the 1024 steps. On the right an amplifier has made it 50 times larger before the converter. A model.
 :::
 
 This is the first case in which the *order* of two acts decides, and you will meet it again and again. What was lost at one box cannot be brought back at a later one. Turn the picture of a phone bright on its screen, and the shadows become grey blocks and not details.

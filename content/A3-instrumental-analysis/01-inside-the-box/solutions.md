@@ -198,7 +198,7 @@ Cut a piece of the field that is one repeat wide, and add up the light from its 
 :::
 
 ::: answer exr:ins-grey-ink
-(b) Largest in the field with the least white: 35 percent for 1/8 and 1.7 percent for 3/4. (c) $w - 2\delta/p$, so 0.100 and 0.475. (d) The points of the fields no longer lie on one smooth curve with the white field.
+(b) Largest in the field with the least white: 35 percent for 1/8 and 1.7 percent for 3/4. (c) $w - 2\delta/p$, so 0.100 and 0.475. (d) The light of the fields 1/4 and 3/4 together falls from $1 + k$ to about 0.05 less, and the points no longer lie on one smooth curve with the white field.
 :::
 
 ::: solution exr:ins-grey-ink
@@ -208,7 +208,7 @@ Cut a piece of the field that is one repeat wide, and add up the light from its 
 
 *(c)* Each repeat has one white stripe with two edges, and it loses $\delta$ at each of them. The width of white falls from $wp$ to $wp - 2\delta$, and the share to $w' = w - 2\delta/p$. With $2\delta/p = 0.10/4 = 0.025$ one gets $0.125 - 0.025 = 0.100$ and 0.475. The *same* length takes a fifth of the thinnest white and a twentieth of the half.
 
-*(d)* All striped fields become darker by the same share 0.025, but the white field and the black one do not, since they have no edges. If you draw the curve with the shares from the ruler, the striped fields lie a little too low, and near white there is a jump. A second card with stripes twice as wide would settle it. Its loss is only half as large, so the same field would look brighter there.
+*(d)* The fields 1/4 and 3/4 together send $\frac14 + \frac34 k + \frac34 + \frac14 k = 1 + k$ when the ink stays in its place. When it runs, each of them loses 0.025 of white, and the sum falls by about 0.05. All striped fields become darker by the same share 0.025, but the white field and the black one do not, since they have no edges. If you draw the curve with the shares from the ruler, the striped fields lie a little too low, and near white there is a jump. A second card with stripes twice as wide would settle it. Its loss is only half as large, so the same field would look brighter there.
 :::
 
 ::: hint exr:ins-photons-in-the-eye

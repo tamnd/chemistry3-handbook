@@ -9,7 +9,7 @@ Hold on to one photon of green light. It has left the lamp, it went through the 
 In a crystal of silicon each electron sits in a bond between two atoms. A photon with enough energy can lift one electron out of its place. The electron can then move through the crystal, and the empty place, which one calls a *hole*, can move too. Left to themselves the two would soon find each other again, and nothing would be seen outside. So the crystal is built with an electric field in it. The field pulls the electron to one side and the hole to the other side, and through the wire outside runs one charge (@fig:ins-photon-electron).
 
 ::: figure fig:ins-photon-electron {fig=a3-01-one-photon-one-electron width=1}
-What happens in a photodiode, in three moments. A photon arrives. It lifts one electron out of a bond and leaves a hole. The field parts the two, and one charge has gone round the outer wire. A drawing; a real crystal has about a thousand million atoms in the thickness of this page.
+What happens in a photodiode, in three moments. A photon arrives. It lifts one electron out of a bond and leaves a hole. The field parts the two, and one charge has gone round the outer wire. A drawing; in a real crystal as thick as this page, some four hundred thousand atoms lie one behind the other.
 :::
 
 A **photodiode** is a crystal built in this way. It is the detector in most of the instruments of this volume, and millions of them sit side by side in the camera of a phone.

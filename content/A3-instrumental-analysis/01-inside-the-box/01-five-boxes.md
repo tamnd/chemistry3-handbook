@@ -55,7 +55,7 @@ The pull of the Earth differs a little from place to place. So a good balance th
 @fig:ins-open shows the instrument that stands in nearly every chemical laboratory, with its lid off. Follow the band of light with a pencil. Do this only on paper: nobody takes the lid off a real one. Under it are the voltage of the socket, a hot lamp and, in many instruments, ultraviolet light that harms the eyes.
 
 ::: figure fig:ins-open {fig=a3-01-open-spectrophotometer width=1}
-A spectrophotometer without its lid, seen from above. White light comes from the lamp through a first slit. A grating spreads its colours, and a second slit cuts out one of them. This one goes through the cup and falls on the detector. A drawing and not a plan to build from.
+A spectrophotometer without its lid, seen from above. White light comes from the lamp through a first slit. A grating spreads its colours, and a second slit cuts out one of them. This one goes through the cup and falls on the detector. The angles between the colours are drawn too wide. A drawing and not a plan to build from.
 :::
 
 Here the selector has three parts: a slit, a grating and one more slit. A grating is a mirror with many fine lines, and it sends each wavelength in its own direction (@sec:lin-a-row-of-slits). When the grating turns, another colour falls on the second slit. In Chapter 4 of this volume you build a small one out of a box.

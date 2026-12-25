@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-01-open-spectrophotometer from figs/A3/a3-01-open-spectrophotometer.py, function inside; fig:ins-open -->
-<metadata id="m3-figure">{"name": "a3-01-open-spectrophotometer", "source": "figs/A3/a3-01-open-spectrophotometer.py", "function": "inside", "labels": ["fig:ins-open"], "sha256": "7b6a65b74b72ee1a24c6eacc0706a335f1edb017915f660fa8e218836baf185c", "kind": "apparatus", "alt": "An open box from above. A lamp at the lower left sends white light through a first slit to a grating at the upper right. The grating sends violet, green and red light back to the left and down in three directions. Only the green one goes through a second slit, then through a cup and into a detector at the lower right. A round arrow at the grating shows that it can turn."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-open-spectrophotometer", "source": "figs/A3/a3-01-open-spectrophotometer.py", "function": "inside", "labels": ["fig:ins-open"], "sha256": "883e67d0328dfaa35f1674fde28ce7009e7de44fdeba83b7f3fc609dd8ce56b1", "kind": "apparatus", "alt": "An open box from above. A lamp at the lower left sends white light through a first slit to a grating at the upper right. The grating sends red, green and violet light down to the right in three directions, with violet the farthest to the right. Only the green one goes through a second slit, then through a cup and into a detector at the lower right. A round arrow at the grating shows that it can turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,8 +114,8 @@
 </g>
 <path fill="none" stroke-width="0.996" stroke="#374151" stroke-miterlimit="10" d="M 211.81 -24.35 L 213.65 -28.49 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="#374151" stroke-width="0.857" stroke="#374151" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0.405, 0.911, 0.911, -0.405, 206.524, 29.129)"/>
-<path fill="none" stroke-width="1.793" stroke="#7c3aed" stroke-miterlimit="10" d="M 179.12 -41.61 L 204.86 -125.66 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.793" stroke="#dc2626" stroke-miterlimit="10" d="M 179.12 -41.61 L 255.83 -88.5 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.793" stroke="#7c3aed" stroke-miterlimit="10" d="M 179.12 -41.61 L 242.28 -102.08 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.793" stroke="#dc2626" stroke-miterlimit="10" d="M 179.12 -41.61 L 212.74 -125.1 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="2.192" stroke="#16a34a" stroke-miterlimit="10" d="M 179.12 -41.61 L 233.35 -110.75 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="2.989" stroke="#374151" stroke-miterlimit="10" d="M 231.2 -112.42 L 206.68 -131.64 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="2.989" stroke="#374151" stroke-miterlimit="10" d="M 235.48 -109.08 L 260 -89.83 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
