@@ -42,7 +42,7 @@ So why is the flame so bright? Because the ones that shine do it again and again
 :::
 
 ::: figure fig:flm-crowd {fig=a3-06-misconception-glowing-crowd width=1}
-The wrong picture and a better one. The right field has 10,000 points, and two of them are bright.
+The wrong picture and a better one. The right field has 10,000 small squares, and two of them are bright.
 :::
 
 ## Zinc does not glow {#sec:flm-zinc}
