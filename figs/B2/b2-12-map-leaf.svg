@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b2-12-map-leaf from figs/B2/b2-12-map-leaf.py, function leaf; fig:psn-map -->
-<metadata id="m3-figure">{"name": "b2-12-map-leaf", "source": "figs/B2/b2-12-map-leaf.py", "function": "leaf", "labels": ["fig:psn-map"], "sha256": "64a696381bdb5395b23c24637818fd2321b1dc50841e87d8dd61e6f9b720f9ab", "kind": "story", "alt": "The map of metabolism. The streets of the leaf are lit: from light and water down to the Calvin cycle, from CO2 to the Calvin cycle, and from there up to sugar and starch. The streets of the earlier chapters are dark. A red pin stands at the Calvin cycle."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-map-leaf", "source": "figs/B2/b2-12-map-leaf.py", "function": "leaf", "labels": ["fig:psn-map"], "sha256": "c0336d29bfc75e8280ea41314c89369e59acbf70474b9c34a34ad8133af80bc3", "kind": "story", "alt": "The map of metabolism. The streets of the leaf are lit: from light and water down to the Calvin cycle, from CO2 to the Calvin cycle, and from there up to sugar and starch. The streets of the earlier chapters are dark. A red pin stands at the Calvin cycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
