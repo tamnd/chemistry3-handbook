@@ -36,7 +36,7 @@ You have 20 mL of a solution with 0.50 mol/L. You fill it up with water to 100 m
 *Guess.* The volume becomes five times as large.
 
 *In words.* Moles before: $0.020\ \text{L} \times 0.50\ \text{mol/L} = 0.010$ mol. Moles after: 0.010 mol, too. Now they are in 0.100 L:
-$$ c = \frac{0.010\ \text{mol}}{0.100\ \text{L}} = 0.10\ \text{mol/L}. $$
+$$ c = \frac{\qty{0.010}{}\ \text{mol}}{\qty{0.100}{}\ \text{L}} = \qty{0.10}{}\ \text{mol/L}. $$
 
 *Look back.* Five times the room, a fifth of the crowd. $0.50/5 = 0.10$. It fits.
 :::

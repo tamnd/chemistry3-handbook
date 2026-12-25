@@ -17,7 +17,7 @@ Màn hình hiện 5,0 g không có nghĩa là khối lượng bằng đúng 5 g,
 Bây giờ bạn đi qua mười chữ số từ bên phải sang, và hỏi từng chữ số cùng một câu: cái cân có biết bạn không?
 
 ::: figure fig:sig-cut-the-tail {fig=s15-12-cut-the-tail width=1 interactive=cut-the-tail}
-Cùng một kết quả với mười chữ số, với ba và với hai. Thanh màu cam là điều cái cân cho phép, từ 2,59 g đến 2,65 g. Thanh màu xanh là điều con số viết ra khẳng định.
+Cùng một kết quả với mười chữ số, với ba và với hai. Thanh màu cam là điều cái cân cho phép, từ 2,59 g đến 2,65 g. Thanh màu xanh lam là điều con số viết ra khẳng định.
 :::
 
 Hãy nhìn hai thanh trong @fig:sig-cut-the-tail. Ai viết 2,62 g là khẳng định rằng lượng khí nằm giữa 2,615 g và 2,625 g. Cái cân không bảo vệ nổi lời ấy. Ai viết 2,6 g là khẳng định một khối lượng giữa 2,55 g và 2,65 g, và đó đúng là điều cái cân biết. Ai viết 3 g cũng đúng, nhưng bỏ phí một thứ đã phải trả tiền mới có.
@@ -48,7 +48,7 @@ Một sợi xích chắc bằng cái mắt yếu nhất của nó. Phép tính c
 Phép tính vẽ thành một sợi xích. Mắt xích mảnh là con số có ít chữ số nhất.
 :::
 
-::: law law:sig-weakest (Con số yếu nhất quyết định) {lean="none: a rule of thumb for writing numbers, with nothing to prove"}
+::: law law:sig-weakest (Con số yếu nhất quyết định) {lean="none: một quy tắc tiện dùng để viết số, không có gì để chứng minh"}
 1. *Nhân hay chia:* kết quả có số chữ số bằng số chữ số của con số có ít chữ số nhất.
 2. *Cộng hay trừ:* hãy nhìn các hàng, không nhìn số chữ số. Kết quả dừng ở hàng cuối cùng mà mọi con số đều có.
 3. Những con số do đếm hoặc do quy định thì không giới hạn kết quả.
