@@ -444,6 +444,20 @@ number of the steady voltage of a quadrupole: thông số điện áp không đ�
 number of the swinging voltage of a quadrupole: thông số điện áp dao động của bộ lọc tứ cực
 selectivity coefficient of an electrode: hệ số chọn lọc của điện cực
 distribution ratio between two liquids: tỉ số phân bố giữa hai chất lỏng
+reading in the dark: số đọc trong bóng tối
+yield of a detector, the share of the photons that it counts: hiệu suất của đầu dò, phần photon mà đầu dò đếm được
+photons in one second: số photon trong một giây
+electric current of a detector: cường độ dòng điện của đầu dò
+number of bits of a converter: số bit của bộ chuyển đổi
+range of a converter: khoảng đo của bộ chuyển đổi
+step of a converter: bậc của bộ chuyển đổi
+value in a picture, from 0 to 255: giá trị trong ảnh, từ 0 đến 255
+share of the largest amount of light that the file can show: phần của lượng ánh sáng lớn nhất mà tệp ảnh có thể ghi
+white share of the width of a field with stripes: phần trắng trong bề rộng của một ô kẻ sọc
+share of the light that printed ink gives back: phần ánh sáng mà mực in phản xạ lại
+share of light that a field with stripes sends, against the white field: phần ánh sáng mà một ô kẻ sọc gửi đi so với ô trắng
+length by which ink runs over an edge: độ dài mà mực lem qua mép
+length after which the stripes repeat: độ dài mà sau đó các sọc lặp lại
 
 # I1 Main Group Chemistry
 
@@ -635,6 +649,7 @@ sum over the levels with even J: tổng trên các mức có J chẵn
 sum over the levels with odd J: tổng trên các mức có J lẻ
 share of the para molecules: tỉ phần phân tử para
 spin of a nucleus: spin của hạt nhân
+ways for each molecule of a crystal: số cách cho mỗi phân tử trong tinh thể
 
 # F6 History of Chemistry to 1945
 

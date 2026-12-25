@@ -47,8 +47,8 @@ They hold for each page that has the film in it, and above all for Chapter 4.
 
 - **Never the sun, never a laser and never a reflection of them.** Not with your eye, not with the film and not with the camera. Such light can harm your eyes for life.
 - **The film comes out after sunset only,** so that no sun can fall into the box. Labs without the film need daylight from a window that gets no direct sun. There the camera looks at a card or at cups, and nobody looks toward the sun.
-- **The light is a white screen** of a phone or a computer, or a room lamp behind white paper. It is half a metre away from the slit. Nobody looks through the film at a bare LED, at the light of a phone or at a torch.
-- **The lamp** is an LED lamp that stays cool. The paper stands in front of it, does not touch it and does not lie on it. Nobody opens a lamp, and nobody touches its socket or its wires.
+- **The light is a white screen** of a phone or a computer, or a room lamp with a white cover of its own. It is half a metre away from the slit. Nobody looks through the film at a bare LED, at the light of a phone or at a torch.
+- **The lamp** is an LED lamp that stays cool. No paper is put on it or in front of it, because paper burns. Nobody opens a lamp, and nobody touches its socket or its wires.
 - **No fluorescent tube and no old energy saving lamp.** A broken one lets out mercury [@epacflmercury2026].
 - **The cup with water** stands on its tray, and the lamp stands to the side of the tray and never over a cup.
 
@@ -68,7 +68,7 @@ The phone runs on its battery, and no cable is on it while water stands on the t
 
 ## If something goes wrong {#sec:a3-first-aid}
 
-- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the emergency number at once** if somebody chokes, has trouble breathing, does not wake up or has a fit. Do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Somebody has swallowed something from a lab:** call the poison centre at once, and do not make the person vomit.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If you are not sure, call.**
