@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-biochemistry/09-inhibitors/solutions.md
-source_hash: f09df52c
+source_hash: aa8b1cba
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -245,7 +245,7 @@ Gọi $P$ là lượng sucrose đã bị cắt, và $T$ là lượng có lúc b�
 (a) và (b) 240 g là $240/342 = 0{,}70$ mol, và trong 0,3 L thì đó là 2,34 mol/L, gấp 140 lần $K_\mathrm{M}$.
 
 (c) Điều kiện là $T - P = K_\mathrm{M}(1 + aP)$. Với $aK_\mathrm{M} = 0{,}46$, nó cho
-$$ P = \frac{T - K_\mathrm{M}}{1 + aK_\mathrm{M}} = \frac{2340 - 16}{1{,}46} = \qty{1590}{mmol/L}. $$
+$$ P = \frac{T - K_\mathrm{M}}{1 + aK_\mathrm{M}} = \frac{2340 - 16}{\qty{1.46}{}} = \qty{1590}{mmol/L}. $$
 Còn lại khoảng 750 mmol/L sucrose. Mỗi phân tử bị cắt cho *hai* phân tử, nên có 3180 mmol/L sản phẩm, tức 4,3 cho mỗi sucrose. "Năm" là lời đoán tốt. Hãy xem con số này tuỳ vào điều gì: chừng nào $T$ còn lớn, số sản phẩm cho mỗi sucrose là $2/(aK_\mathrm{M})$, và lượng đường biến mất khỏi công thức.
 
 (d) Không có phanh thì tốc độ còn một nửa khi còn lại 16,4 mmol/L, chưa đến một phần trăm của lúc đầu. Các sản phẩm làm cho đoạn chậm của lần đo đến sớm hơn rất nhiều.

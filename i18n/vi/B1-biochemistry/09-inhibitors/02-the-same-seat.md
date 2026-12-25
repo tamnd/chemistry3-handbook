@@ -1,7 +1,7 @@
 ---
 title: Cùng một chỗ
 source: content/B1-biochemistry/09-inhibitors/02-the-same-seat.md
-source_hash: 1baa8ad0
+source_hash: 8d6ecfda
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Tốc độ cao nhất thì không hề đổi. Với các sản phẩm của in
 Invertase có $K_\mathrm{M}$ = 16,7 mmol/L, và với fructose thì $K_\mathrm{I}$ = 58,8 mmol/L. Một ống có 83,3 mmol/L sucrose. Nếu trong ống có thêm 83,3 mmol/L fructose thì lúc đầu nó chậm hơn bao nhiêu?
 
 *Lời giải.* Khi không có fructose, tốc độ bằng $83{,}3/(83{,}3 + 16{,}7) = 0{,}833$ của tốc độ cao nhất. Khi có, hằng số biểu kiến là
-$$ K_\mathrm{M,app} = 16{,}7 \times \left(1 + \frac{83{,}3}{58{,}8}\right) = \qty{40.4}{mmol/L}, $$
+$$ K_\mathrm{M,app} = \qty{16.7}{} \times \left(1 + \frac{\qty{83.3}{}}{\qty{58.8}{}}\right) = \qty{40.4}{mmol/L}, $$
 và phần ấy là $83{,}3/(83{,}3 + 40{,}4) = 0{,}673$. Vậy ống không có fructose bắt đầu nhanh gấp $0{,}833/0{,}673 = 1{,}24$ lần.
 
 *Kiểm tra.* Bằng một cái thước đặt lên các đường cong của mình, hai tác giả tìm ra 1,26. Hằng số 58,8 là trung bình từ vài ống như thế, nên 1,24 và 1,26 gần nhau đến mức ta có thể mong. Cũng phép tính ấy cho glucose, với 91 mmol/L, cho 1,15, và họ tìm ra 1,18.

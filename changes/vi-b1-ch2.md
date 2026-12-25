@@ -1,4 +1,4 @@
-- Added: the Vietnamese text of B1 Chapter 2, "Water, Weak Bonds and pH", with the words of its 31 figures.
-- Changed: numbers in some displayed equations of B1 Chapter 2 stand in `\qty`, so that the Vietnamese page shows them with a comma. The English page looks the same.
+- Added: the Vietnamese text of B1 Chapter 2, "Water, Weak Bonds and pH", with the words of its 31 figures, and of Chapter 9, "Inhibitors", with the words of its 29 figures.
+- Changed: numbers in some displayed equations of B1 Chapters 2 and 9 stand in `\qty`, so that the Vietnamese page shows them with a comma. The English page looks the same.
 - Fixed: the line under the figure of the surface that vanishes (B1 Chapter 2) says what the curve is. Two descriptions of figures for readers who do not see them now name the right number (25 percent) and the right marks (squares).
 - Changed: small words in the Vietnamese text of B1 Chapters 1, 3, 4, 5, 8, 10, 11 and 12, after the second reading, and in two moving figures of Chapter 2.
