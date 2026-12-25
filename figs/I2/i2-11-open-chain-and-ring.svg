@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure i2-11-open-chain-and-ring from figs/I2/i2-11-ring.py, function chain_and_ring; fig:che-chain-ring -->
-<metadata id="m3-figure">{"name": "i2-11-open-chain-and-ring", "source": "figs/I2/i2-11-ring.py", "function": "chain_and_ring", "labels": ["fig:che-chain-ring"], "sha256": "1962eb9782efde9b812b26aa6c5804c8641d3928e7a9036d47a6c6242bcbd937", "kind": "structure", "alt": "Left: an open chain with four nitrogen atoms, and 2, 3 and 2 carbon atoms between them. Right: cyclam, a closed ring with four nitrogen atoms, and 2, 3, 2 and 3 carbon atoms between them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-open-chain-and-ring", "source": "figs/I2/i2-11-ring.py", "function": "chain_and_ring", "labels": ["fig:che-chain-ring"], "sha256": "1c752e2e647a6f7ffb65209e01cc1103d609930e60c2d885176a3bcca028d7f4", "kind": "structure", "alt": "Left: an open chain with four nitrogen atoms, and 2, 3 and 2 carbon atoms between them. Right: cyclam, a closed ring with four nitrogen atoms, and 2, 3, 2 and 3 carbon atoms between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

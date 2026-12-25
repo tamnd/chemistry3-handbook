@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-11-game-result from figs/I2/i2-11-lab.py, function result; fig:che-game-result -->
-<metadata id="m3-figure">{"name": "i2-11-game-result", "source": "figs/I2/i2-11-lab.py", "function": "result", "labels": ["fig:che-game-result"], "sha256": "027a8d724afe0c5f5179e997e21df1178032e8227dfd529cf58e124573c38c8d", "kind": "graph", "alt": "Bars for the chance of each number of visits in 60 throws. The free hand: 37 per cent for no visit, falling fast, mean 1.9. The tied hand: a hill between 3 and 11 with its top at 6 or 7, mean 6.8."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-game-result", "source": "figs/I2/i2-11-lab.py", "function": "result", "labels": ["fig:che-game-result"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "graph", "alt": "Bars for the chance of each number of visits in 60 throws. The free hand: 37 per cent for no visit, falling fast, mean 1.9. The tied hand: a hill between 3 and 11 with its top at 6 or 7, mean 6.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

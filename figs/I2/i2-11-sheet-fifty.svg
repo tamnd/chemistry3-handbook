@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure i2-11-sheet-fifty from figs/I2/i2-11-lab.py, function sheet; fig:che-sheet -->
-<metadata id="m3-figure">{"name": "i2-11-sheet-fifty", "source": "figs/I2/i2-11-lab.py", "function": "sheet", "labels": ["fig:che-sheet"], "sha256": "027a8d724afe0c5f5179e997e21df1178032e8227dfd529cf58e124573c38c8d", "kind": "drawing", "alt": "An empty sheet. Above, a table with the columns pair, powers of ten, gain, heat and freedom, and three empty lines. Below, an empty scale from minus 60 to plus 20 kJ/mol with a line at zero."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-sheet-fifty", "source": "figs/I2/i2-11-lab.py", "function": "sheet", "labels": ["fig:che-sheet"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "drawing", "alt": "An empty sheet. Above, a table with the columns pair, powers of ten, gain, heat and freedom, and three empty lines. Below, an empty scale from minus 60 to plus 20 kJ/mol with a line at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

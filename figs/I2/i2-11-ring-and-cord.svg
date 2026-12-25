@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-11-ring-and-cord from figs/I2/i2-11-lab.py, function cord; fig:che-ring-cord -->
-<metadata id="m3-figure">{"name": "i2-11-ring-and-cord", "source": "figs/I2/i2-11-lab.py", "function": "cord", "labels": ["fig:che-ring-cord"], "sha256": "027a8d724afe0c5f5179e997e21df1178032e8227dfd529cf58e124573c38c8d", "kind": "drawing", "alt": "A sheet of seven times seven fields with M on the middle field. A thick line goes round the three times three fields in the middle. The field right of M has the letters F and T. Beside it the moves: 1 up, 2 right, 3 down, 4 left, 5 and 6 stay."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-ring-and-cord", "source": "figs/I2/i2-11-lab.py", "function": "cord", "labels": ["fig:che-ring-cord"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "drawing", "alt": "A sheet of seven times seven fields with M on the middle field. A thick line goes round the three times three fields in the middle. The field right of M has the letters F and T. Beside it the moves: 1 up, 2 right, 3 down, 4 left, 5 and 6 stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure i2-11-crown-and-cryptand from figs/I2/i2-11-ring.py, function crown; fig:che-crown -->
-<metadata id="m3-figure">{"name": "i2-11-crown-and-cryptand", "source": "figs/I2/i2-11-ring.py", "function": "crown", "labels": ["fig:che-crown"], "sha256": "1962eb9782efde9b812b26aa6c5804c8641d3928e7a9036d47a6c6242bcbd937", "kind": "structure", "alt": "Left: a flat ring with six oxygen atoms and pairs of carbon atoms between them. Right: a cage with a nitrogen atom at each end, and three bridges between them, each with two oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-crown-and-cryptand", "source": "figs/I2/i2-11-ring.py", "function": "crown", "labels": ["fig:che-crown"], "sha256": "1c752e2e647a6f7ffb65209e01cc1103d609930e60c2d885176a3bcca028d7f4", "kind": "structure", "alt": "Left: a flat ring with six oxygen atoms and pairs of carbon atoms between them. Right: a cage with a nitrogen atom at each end, and three bridges between them, each with two oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

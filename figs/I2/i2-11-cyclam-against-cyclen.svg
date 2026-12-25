@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure i2-11-cyclam-against-cyclen from figs/I2/i2-11-ring.py, function rings; fig:che-two-rings -->
-<metadata id="m3-figure">{"name": "i2-11-cyclam-against-cyclen", "source": "figs/I2/i2-11-ring.py", "function": "rings", "labels": ["fig:che-two-rings"], "sha256": "1962eb9782efde9b812b26aa6c5804c8641d3928e7a9036d47a6c6242bcbd937", "kind": "graph", "alt": "For five metals the logarithm of the constant with the ring of twelve and the ring of fourteen. Nickel climbs from 16.4 to 22.2, copper from 23.3 to 27.2. Zinc falls from 16.2 to 15.5, cadmium from 14.3 to 11.2, lead from 15.9 to 10.8."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-cyclam-against-cyclen", "source": "figs/I2/i2-11-ring.py", "function": "rings", "labels": ["fig:che-two-rings"], "sha256": "1c752e2e647a6f7ffb65209e01cc1103d609930e60c2d885176a3bcca028d7f4", "kind": "graph", "alt": "For five metals the logarithm of the constant with the ring of twelve and the ring of fourteen. Nickel climbs from 16.4 to 22.2, copper from 23.3 to 27.2. Zinc falls from 16.2 to 15.5, cadmium from 14.3 to 11.2, lead from 15.9 to 10.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

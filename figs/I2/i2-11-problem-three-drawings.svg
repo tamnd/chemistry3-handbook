@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure i2-11-problem-three-drawings from figs/I2/i2-11-lab.py, function drawings; fig:che-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-11-problem-three-drawings", "source": "figs/I2/i2-11-lab.py", "function": "drawings", "labels": ["fig:che-three-drawings"], "sha256": "027a8d724afe0c5f5179e997e21df1178032e8227dfd529cf58e124573c38c8d", "kind": "particles", "alt": "Three rows. P: six ammonia at nickel and three en before; after it, one en stretches across the metal to two opposite places, and six ammonia are free. Q: after it three en hold, and only three ammonia are free. R: after it three en hold neighbouring places, and six are free."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-problem-three-drawings", "source": "figs/I2/i2-11-lab.py", "function": "drawings", "labels": ["fig:che-three-drawings"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "particles", "alt": "Three rows. P: six ammonia at nickel and three en before; after it, one en stretches across the metal to two opposite places, and six ammonia are free. Q: after it three en hold, and only three ammonia are free. R: after it three en hold neighbouring places, and six are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
