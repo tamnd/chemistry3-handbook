@@ -1,7 +1,7 @@
 ---
 title: Từ một con số đến một vị trí
 source: content/F5-programming-and-data-for-chemists/04-plots/01-from-a-number-to-a-place.md
-source_hash: 4210ac64
+source_hash: a595e83f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Một trục đi từ số $\text{lo}$ đến số $\text{hi}$. Trên trang gi�
 
 1. Phần đường mà $v$ đã đi là $(v - \text{lo})/(\text{hi} - \text{lo})$. Nó bằng 0 tại $\text{lo}$ và bằng 1 tại $\text{hi}$.
 2. Vị trí $p$ đã đi cùng một phần đường như thế từ $a$ đến $b$:
-$$ p = a + \frac{v - lo}{hi - lo}\,(b - a). $$ {#eq:plt-scale}
+$$ p = a + \frac{v - \text{lo}}{\text{hi} - \text{lo}}\,(b - a). $$ {#eq:plt-scale}
 3. Muốn đi ngược lại, hãy giải ra $v$. Các chữ đổi chỗ cho nhau theo từng cặp:
 $$ v = \text{lo} + \frac{p - a}{b - a}\,(\text{hi} - \text{lo}). $$ {#eq:plt-back}
 :::

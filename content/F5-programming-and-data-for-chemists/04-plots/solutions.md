@@ -104,7 +104,7 @@ For example: "temperature in °C"; "$c$ in mol/L" or "$c$ in mmol/L" with the ri
 :::
 
 ::: solution exr:plt-inverse
-(a) Subtract $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Divide by $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. This line says that the shares are the same. Multiply by $\text{hi} - \text{lo}$ and add $\text{lo}$. The result has the form of @eq:plt-scale, with $a$ and $b$ in the places of $\text{lo}$ and $\text{hi}$, and the other way round.
+(a) Subtract $a$: $p - a = \dfrac{v - \text{lo}}{\text{hi} - \text{lo}}(b - a)$. Divide by $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - \text{lo}}{\text{hi} - \text{lo}}$. This line says that the shares are the same. Multiply by $\text{hi} - \text{lo}$ and add $\text{lo}$. The result has the form of @eq:plt-scale, with $a$ and $b$ in the places of $\text{lo}$ and $\text{hi}$, and the other way round.
 
 (b) $0 + (333 - 60)/400 \times 60 = 40.95$ s. $(155 - 320)/(20 - 320) = 0.55$, and $0.55 \times 0.25 = 0.1375$.
 

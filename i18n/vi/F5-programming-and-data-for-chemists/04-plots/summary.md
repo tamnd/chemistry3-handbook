@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-programming-and-data-for-chemists/04-plots/summary.md
-source_hash: 520721d2
+source_hash: fcb1a5e2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Tám dòng để đi qua trước khi bạn gửi một đồ thị. Chương tr
 
 | Công thức | Dùng để làm gì | Khi nào không dùng được |
 | ------------------------ | ------------------------ | ------------------------ |
-| $p = a + \dfrac{v - lo}{hi - lo}(b - a)$ | đi từ một con số đến vị trí của nó trên trang | khi $\text{lo} = \text{hi}$; trên trục logarit, hãy lấy các logarit |
+| $p = a + \dfrac{v - \text{lo}}{\text{hi} - \text{lo}}(b - a)$ | đi từ một con số đến vị trí của nó trên trang | khi $\text{lo} = \text{hi}$; trên trục logarit, hãy lấy các logarit |
 | $v = \text{lo} + \dfrac{p - a}{b - a}(\text{hi} - \text{lo})$ | đi từ một vị trí về lại con số, để đọc một đồ thị cũ | ở mức nhỏ hơn một điểm ảnh, nó không nói gì |
 | $\dfrac{h - f}{l - f}$ | cột của $h$ dài gấp mấy lần cột kia, khi trục bắt đầu ở $f$ | nó chỉ là tỉ số thật khi $f = 0$ |
 | $s$, $\ s/\sqrt{n}$, $\ t\,s/\sqrt{n}$ | ba thanh ở trung bình của $n$ số đo | với hai hoặc ba số đo; khi ấy hãy vẽ các điểm |

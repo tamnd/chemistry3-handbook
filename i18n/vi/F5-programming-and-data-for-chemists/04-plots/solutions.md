@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-programming-and-data-for-chemists/04-plots/solutions.md
-source_hash: d6852be8
+source_hash: 89a98324
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Chẳng hạn: "nhiệt độ theo °C"; "$c$ theo mol/L" hoặc "$c$ theo mmol/
 :::
 
 ::: solution exr:plt-inverse
-(a) Trừ $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Chia cho $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. Dòng này nói rằng hai phần đường bằng nhau. Nhân với $\text{hi} - \text{lo}$ rồi cộng $\text{lo}$. Kết quả có dạng của @eq:plt-scale, với $a$ và $b$ ở chỗ của $\text{lo}$ và $\text{hi}$, và ngược lại.
+(a) Trừ $a$: $p - a = \dfrac{v - \text{lo}}{\text{hi} - \text{lo}}(b - a)$. Chia cho $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - \text{lo}}{\text{hi} - \text{lo}}$. Dòng này nói rằng hai phần đường bằng nhau. Nhân với $\text{hi} - \text{lo}$ rồi cộng $\text{lo}$. Kết quả có dạng của @eq:plt-scale, với $a$ và $b$ ở chỗ của $\text{lo}$ và $\text{hi}$, và ngược lại.
 
 (b) $0 + (333 - 60)/400 \times 60 = 40{,}95$ s. $(155 - 320)/(20 - 320) = 0{,}55$, và $0{,}55 \times 0{,}25 = 0{,}1375$.
 

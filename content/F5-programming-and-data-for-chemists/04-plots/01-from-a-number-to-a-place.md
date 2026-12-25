@@ -19,7 +19,7 @@ An axis goes from the number $\text{lo}$ to the number $\text{hi}$. On the page 
 
 1. The share of the way that $v$ has gone is $(v - \text{lo})/(\text{hi} - \text{lo})$. It is 0 at $\text{lo}$ and 1 at $\text{hi}$.
 2. The place $p$ has gone the same share of the way from $a$ to $b$:
-$$ p = a + \frac{v - lo}{hi - lo}\,(b - a). $$ {#eq:plt-scale}
+$$ p = a + \frac{v - \text{lo}}{\text{hi} - \text{lo}}\,(b - a). $$ {#eq:plt-scale}
 3. To go back, solve for $v$. The letters change places in pairs:
 $$ v = \text{lo} + \frac{p - a}{b - a}\,(\text{hi} - \text{lo}). $$ {#eq:plt-back}
 :::
