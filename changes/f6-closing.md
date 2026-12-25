@@ -1,0 +1,1 @@
+- Changed: F6 has been looked through as one volume. Fourteen pointers to other volumes named the wrong volume and are repaired, and numbers of four digits are printed in one way. Its page budget is counted in the draft of the fourteen chapters: 650 pages, with 66 pages of solutions, 1 of index, 10 of front matter and 23 for pages that are still to be written, 750 in all.

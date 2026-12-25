@@ -5,7 +5,7 @@ description: >-
 slug: history-of-chemistry-to-1945
 level: undergraduate
 year: 2
-budget: 745                      # 14 chapters 659, solutions 50, index 3, front and back matter 32; from Chapters 5 and 9, which are built and counted (docs/plan/volumes/F6.md, Section 2.3)
+budget: 750                      # counted in the built draft: chapters 650, solutions 66, index 1, front matter 10; 23 stand for the pages that are not written yet (docs/plan/volumes/F6.md, Section 2.3)
 prerequisites: [S20, S21]
 math3: []
 phys3: [F7]
@@ -29,6 +29,6 @@ chapters:
   - 13-new-matter
   - 14-who-is-missing
 source: content/F6-history-of-chemistry-to-1945/volume.yaml
-source_hash: 51e35fd4
+source_hash: ff97ba7b
 translator: agent:vi-2026-12
 reviewed_by: ""

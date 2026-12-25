@@ -21,7 +21,7 @@ F15 follows the hazard policy (../52-hazard-policy.md) line by line. It teaches 
 | F3 | Measurement and Statistics for Chemists | undergraduate | 1 | S23 | 698 | The density of water with an uncertainty budget, and Rayleigh's argon gap |
 | F4 | The Language of Chemistry: Names, Formulas and Structures | undergraduate | 1 | S21 | 300 | Name to structure to InChIKey and back for 60 substances |
 | F5 | Programming and Data for Chemists | undergraduate | 2 | F1, F3 | 720 | A published result rebuilt from raw data with one command |
-| F6 | History of Chemistry to 1945 | undergraduate | 2 | S20, S21 | 400 | Atomic weights rebuilt from the data of Cannizzaro and Mendeleev |
+| F6 | History of Chemistry to 1945 | undergraduate | 2 | S20, S21 | 750 | Atomic weights rebuilt from the data of Cannizzaro and Mendeleev |
 | F7 | Symmetry and Group Theory in Chemistry | undergraduate | 3 | F1, P1 | 380 | Infrared and Raman bands of a molecule counted from its shape alone |
 | F8 | Chemometrics and Experimental Design | graduate | | F5, A3 | 400 | A validated spectral calibration and an optimum found in few runs |
 | F9 | Cheminformatics | graduate | | F5, O2 | 420 | A working structure search engine over an open database |
@@ -233,7 +233,7 @@ prereqs: [S20, S21]
 math3: []
 phys3: [physics3:F7]
 cas: [20]
-pages: 745
+pages: 750
 status: planned
 ```
 
