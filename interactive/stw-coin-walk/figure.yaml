@@ -1,0 +1,45 @@
+# T2, chapter 1. Ten walkers with a fair coin. The coin is a small generator of whole numbers (mulberry32) with a fixed start for each crowd, so the same crowd
+# always walks the same way. `typical` is the root of the mean square of the ten places, and `root` is the square root of the number of throws, the theorem
+# for a large crowd. Ten walkers are few, so the two numbers differ. The still picture is figs/T2/t2-01-coin-walk.py, which has its own ten walks.
+inputs:
+  - key: throws
+    label: {en: "Throws of the coin", vi: "Số lần tung đồng xu"}
+    min: 0
+    max: 100
+    step: 1
+    start: 20
+  - key: crowd
+    label: {en: "Number of the crowd", vi: "Đám đông số"}
+    min: 1
+    max: 50
+    step: 1
+    start: 1
+readout:
+  - key: typical
+    label: {en: "Typical distance of these ten, in steps", vi: "Khoảng cách điển hình của mười người này, tính bằng bước"}
+    digits: 1
+  - key: root
+    label: {en: "Root of the number of throws", vi: "Căn bậc hai của số lần tung"}
+    digits: 1
+  - key: middle
+    label: {en: "Mean place of the ten, in steps", vi: "Vị trí trung bình của mười người, tính bằng bước"}
+    digits: 1
+say:
+  start:
+    en: "Nobody has thrown yet, and all ten stand at the start."
+    vi: "Chưa ai tung, và cả mười người đứng ở chỗ xuất phát."
+  near:
+    en: "The ten are about as far out as the root says."
+    vi: "Mười người ở xa gần đúng như căn bậc hai cho biết."
+  off:
+    en: "This crowd is off the root. Ten walkers are few, so try other crowds."
+    vi: "Đám đông này lệch khỏi căn bậc hai. Mười người là ít, nên hãy thử đám đông khác."
+checks:
+  - in: {throws: 100, crowd: 1}
+    out: {typical: 7.18331399843, root: 10, middle: -2.2, say: off}
+  - in: {throws: 20, crowd: 2}
+    out: {typical: 4.19523539268, root: 4.472135955, middle: 0, say: near}
+  - in: {throws: 0, crowd: 50}
+    out: {typical: 0, root: 0, middle: 0, say: start}
+  - in: {throws: 64, crowd: 7}
+    out: {typical: 7.53657747257, root: 8, middle: -1.6, say: near}

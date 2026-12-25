@@ -37,8 +37,8 @@ def words(c, x, y, lines, pos="center", colour="ink", line=0.4, **kw):
 
 def says(c, x, y, what, pos="left"):
     """Where the points of a figure come from, with the right end of the words at (x, y)."""
-    if what.split()[0] not in ("measured", "computed", "invented", "counted"):
-        raise ValueError(f"{what}: the first word is measured, computed, counted or invented")
+    if what.split()[0] not in ("measured", "computed", "invented", "counted", "simulated"):
+        raise ValueError(f"{what}: the first word is measured, computed, simulated, counted or invented")
     c.text((x, y), STRUT + what, pos=pos, color="mutedtext", gap=0)
 
 
@@ -108,7 +108,7 @@ def slice_(c, x, y, w, h, kind, profile=((0, 1), (1, 0.2)), names=("", ""), axis
     flux(c, (x + 0.07 * w, m), (a - 0.04, m), kind)
     flux(c, (b + 0.04, m), (x + 0.93 * w, m), kind)
     if stays:
-        words(c, (a + b) / 2, m, stays, layer=LABEL)
+        words(c, (a + b) / 2, m, stays)
     if dx:
         c.arrow((a, y - 0.16), (b, y - 0.16), color="ink", width=0.7, both=True)
         c.text(((a + b) / 2, y - 0.16), r"$\Delta x$", pos="below", gap=3)
@@ -138,7 +138,7 @@ def stage(c, x, y, w, h, name="", share=0.45, upper=WATER, lower=STILL, k=0.8):
     c.segment((x, m), (x + w, m), color=GREY, width=0.7, dash="dashed")
     c.polygon([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], fill=None, color="ink", width=1.0, layer=MAIN)
     if name:
-        words(c, x + w / 2, y + h / 2, name, layer=LABEL)
+        words(c, x + w / 2, y + h / 2, name)
 
 
 def pile(c, x, y, n, w=1.6, h=0.7, gap=0.45, first=1, up=WATER, down=STILL, names=True):

@@ -1,0 +1,44 @@
+# T2, chapter 1. Ten boxes, five of them with 64 at the start. In one step a quarter of each box goes to each neighbour, and half stays. What would go through
+# the wall stays in the box. `flux` is what goes over the middle line in the next step, a quarter of the difference between the boxes 5 and 6.
+# The still picture is figs/T2/t2-01-spread-by-hand.py.
+inputs:
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 100
+    step: 1
+    start: 3
+readout:
+  - key: first
+    label: {en: "In the first box", vi: "Trong ô thứ nhất"}
+    digits: 1
+  - key: last
+    label: {en: "In the last box", vi: "Trong ô cuối"}
+    digits: 1
+  - key: flux
+    label: {en: "Goes over the middle line in the next step", vi: "Đi qua đường giữa ở bước tiếp theo"}
+    digits: 2
+say:
+  edge:
+    en: "A sharp edge. The flux over the middle line is as large as it can be."
+    vi: "Một mép dốc đứng. Dòng qua đường giữa lớn nhất có thể."
+  soft:
+    en: "The edge melts. The walls have hardly noticed."
+    vi: "Mép đang nhòe đi. Hai vách hầu như chưa bị ảnh hưởng."
+  slope:
+    en: "The slope reaches both walls, and the flux gets small."
+    vi: "Dốc đã tới cả hai vách, và dòng nhỏ dần."
+  even:
+    en: "Nearly even. The coins go on, and nobody sees it."
+    vi: "Gần như đều. Các đồng xu vẫn được tung, mà không ai thấy."
+checks:
+  - in: {steps: 3}
+    out: {first: 64, last: 0, flux: 5, say: soft}
+  - in: {steps: 12}
+    out: {first: 61.2297439575, last: 2.77025604248, flux: 2.57835769653, say: soft}
+  - in: {steps: 0}
+    out: {first: 64, last: 0, flux: 16, say: edge}
+  - in: {steps: 48}
+    out: {first: 44.3019402328, last: 19.6980597672, flux: 0.974282713378, say: slope}
+  - in: {steps: 100}
+    out: {first: 35.3919767952, last: 28.6080232048, flux: 0.26861817355, say: even}
