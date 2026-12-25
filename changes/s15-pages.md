@@ -1,0 +1,2 @@
+- Added: S15 has its milestone page, "A number before the foam", its front matter (preface, how to use the book, kit and safety rules, ten questions, a page for teachers and parents) and its back matter (answers, the map and the tables, the words with their Vietnamese form, pictures and data), with 7 figures.
+- Changed: the page budget of S15 is 465, counted in the draft of the whole volume: front matter 16, chapters 388, back matter with the index 19, solutions 42.
