@@ -1,0 +1,11 @@
+key: wikipediamethylmercury2026
+type: web
+title: "Methylmercury"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Methylmercury
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/10: "Half of the methylmercury in the blood is gone after about 50 days."

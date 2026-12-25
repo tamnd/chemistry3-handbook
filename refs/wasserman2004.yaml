@@ -1,0 +1,15 @@
+key: wasserman2004
+type: article
+authors: [Gail A. Wasserman, Xinhua Liu, Faruque Parvez, Habibul Ahsan, Pam Factor-Litvak, Alexander van Geen, Vesna Slavkovich, Nancy J. LoIacono, Zhongqi Cheng, Iftikhar Hussain, Hassina Momotaj, Joseph H. Graziano]
+title: "Water arsenic exposure and children's intellectual function in Araihazar, Bangladesh"
+journal: "Environmental Health Perspectives"
+volume: 112
+number: 13
+year: 2004
+pages: "1329-1333"
+doi: 10.1289/ehp.6964
+accessed: 2026-12-24
+open: true
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "Children who drank more arsenic did worse in tests."
