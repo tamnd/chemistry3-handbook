@@ -16,6 +16,6 @@ def f(c):
         def g(x, s=s):
             return 1 / (1 - s + s / x) if s else 1.0
         curve(c, f, g, 0.02, 5, ink, width=2.0)
-        words(c, 12.1, f(5, g(5))[1], name, ink, pos="right")
+        words(c, 12.1, f(5, g(5))[1] + {"p": 0, "q": 0.1, "r": -0.12}[name], name, ink, pos="right")
     dot(c, f(1, 1), "ink", 0.12)
     words(c, f(1.1, 0)[0], f(0, 0.72)[1], "now", pos="right")

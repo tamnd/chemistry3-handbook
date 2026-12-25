@@ -21,7 +21,7 @@ def f(c):
                 q = 0.95 if not on else 0.6
             pts.append((x + 1.15 * q * math.cos(t), 3.1 + q * math.sin(t)))
         c.polygon(pts, fill=tint(ENZYME, 0.8), color=ENZYME, width=1.4)
-        words(c, x, 3.1, "enzyme")
+        words(c, x - 0.25 if on else x + 0.15, 3.1, "enzyme")
         c.segment((x, 4.35), (x, 4.75), color="ink", width=1.4)
         words(c, x, 4.98, "O" if on else "OH")
         if on:

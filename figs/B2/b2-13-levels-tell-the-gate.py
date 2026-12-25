@@ -21,9 +21,11 @@ def f(c):
     for v, ink, wide in ((a, GREY, 1.8), (b, CLOSED, 2.4)):
         for k, h in enumerate(v):
             c.segment(f(k + 0.04, h), f(k + 0.96, h), color=ink, width=wide)
+    c.arrow(f(1.5, 64), f(1.5, 98), color=CLOSED, width=1.6)
+    c.arrow(f(2.3, 56), f(2.3, 33), color=CLOSED, width=1.6)
     for k, up in ((1, 1), (2, -1)):
-        c.arrow(f(k + 0.5, a[k] + 4 * up), f(k + 0.5, b[k] - 2 * up), color=CLOSED, width=1.6)
         words(c, f(k + 0.75, 0)[0], f(0, a[k] - 11 * up)[1], f"{a[k]:.0f}", GREY)
         words(c, f(k + 0.75, 0)[0], f(0, b[k] + 11 * up if up > 0 else b[k] - 10)[1], f"{b[k]:.0f}", CLOSED)
     words(c, f(0.5, 0)[0], f(0, 191)[1], "180 stays")
+    c.polygon([f(3.12, 128), f(3.9, 128), f(3.9, 155), f(3.12, 155)], fill="white", color=None)
     lines(c, f(3.5, 0)[0], f(0, 140)[1], ["flux 10 before", "flux 6.7 after"])

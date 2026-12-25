@@ -10,7 +10,7 @@ Somebody gives you the amounts of all substances of glycolysis in a red blood ce
 
 ::: lab lab:trf-far-from-rest (Ten steps on one scale) {kind=data data=B2/red-cell-steps materials=none}
 
-The amounts in mmol/L are from @wikipediaglycolysis2026:
+The amounts in mmol/L are from a page on glycolysis [@wikipediaglycolysis2026]:
 
 | Substance | mmol/L | Substance | mmol/L |
 | --- | --- | --- | --- |

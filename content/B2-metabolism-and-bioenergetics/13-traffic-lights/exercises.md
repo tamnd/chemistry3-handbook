@@ -65,7 +65,7 @@ At which step did a gate change from state 1 to state 2? And from state 1 to sta
 :::
 
 ::: exercise exr:trf-no-double-bond {level=2 kind=context views=true}
-**Change one atom group.** Draw pyruvate, $\ce{CH3-CO-COO-}$, and propanoate, $\ce{CH3-CH2-COO-}$. An enzyme joins CO₂ to the $\ce{CH3}$ of pyruvate. Show with arrows where a pair of electrons of a C–H bond of this $\ce{CH3}$ can go in pyruvate. Why does the same idea fail for propanoate? And why could propanoate not become a partner with a phosphate on an enol?
+**Change one atom group.** Draw pyruvate, $\ce{CH3-CO-COO-}$, and propanoate, $\ce{CH3-CH2-COO-}$. An enzyme joins CO₂ to the $\ce{CH3}$ of pyruvate. Show with arrows where a pair of electrons of a bond from C to H in this $\ce{CH3}$ can go in pyruvate. Why does the same idea fail for propanoate? And why could propanoate not become a partner with a phosphate on an enol?
 :::
 
 ::: exercise exr:trf-can-both-be-true {level=2 kind=data}

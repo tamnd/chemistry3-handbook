@@ -79,9 +79,9 @@ A day has 1440 minutes, so 1.44 mol of glucose go round. Each round splits 4 pho
 :::
 
 ::: solution exr:trf-no-double-bond
-In pyruvate the $\ce{CH3}$ stands beside the C=O. When a base takes one of its protons, the pair of the C–H bond moves in and makes a C=C bond, and the pair of the C=O bond moves out to the oxygen. This is the enolate, and its $\ce{CH2}$ end can take a CO₂.
+In pyruvate the $\ce{CH3}$ stands beside the C=O. When a base takes one of its protons, the pair of the bond from C to H moves in and makes a C=C bond, and the pair of the C=O bond moves out to the oxygen. This is the enolate, and its $\ce{CH2}$ end can take a CO₂.
 
-In propanoate the $\ce{CH3}$ stands beside a $\ce{CH2}$. A pair from its C–H bond would have no place to go: the $\ce{CH2}$ carbon has four bonds already and no C=O. So the proton stays. The phosphate of phosphoenolpyruvate sits on the oxygen of the enol, and that is the oxygen of the C=O. Propanoate has no oxygen at this carbon, so there is no enol and no place for the phosphate.
+In propanoate the $\ce{CH3}$ stands beside a $\ce{CH2}$. A pair from its bond to H would have no place to go: the $\ce{CH2}$ carbon has four bonds already and no C=O. So the proton stays. The phosphate of phosphoenolpyruvate sits on the oxygen of the enol, and that is the oxygen of the C=O. Propanoate has no oxygen at this carbon, so there is no enol and no place for the phosphate.
 :::
 
 ::: solution exr:trf-can-both-be-true

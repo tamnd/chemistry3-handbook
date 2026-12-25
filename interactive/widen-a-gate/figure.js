@@ -31,7 +31,7 @@ chbFigure("widen-a-gate", (function () {
         out.push('<path d="M' + x + " " + TOP + "V" + f2(u - gap / 2) + "M" + x + " " + f2(u + gap / 2) + "V" + Y0 + '" fill="none" stroke-width="4.5" style="' + ink("stroke", INKS[k]) + '"/>');
       }
       x = X0;
-      out.push('<text class="lab" x="10" y="232">' + (vi ? "chia phần điều khiển" : "the shares of control") + "</text>");
+      out.push('<text class="lab" x="10" y="232">' + (vi ? "các phần của quyền điều khiển" : "the shares of control") + "</text>");
       for (k = 0; k < 3; k++) {
         h = 4 * ROOM * q.share[k];
         out.push('<rect x="' + f2(x) + '" y="242" width="' + f2(h) + '" height="28" stroke-width="1.2" style="' + ink("fill", INKS[k]) + ";fill-opacity:0.45;" + ink("stroke", INKS[k]) + '"/>');

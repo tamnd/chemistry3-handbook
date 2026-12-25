@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-13-leash-of-a-step from figs/B2/b2-13-leash-of-a-step.py, function f; fig:trf-leash-of-a-step -->
-<metadata id="m3-figure">{"name": "b2-13-leash-of-a-step", "source": "figs/B2/b2-13-leash-of-a-step.py", "function": "f", "labels": ["fig:trf-leash-of-a-step"], "sha256": "b0889ff4fbdc6cfe1b2757f810aa0cf5133b205f401470e609ce4fa31dacaa44", "kind": "graph", "alt": "Left: a straight line that falls from 1 to 0 while Q over K prime grows from 0 to 1. Step 3 has a point at the upper left end, step 4 one near the lower right end. Right: for step 3 a long arrow forward and a tiny one back, for step 4 two arrows of nearly the same length."}</metadata>
+<metadata id="m3-figure">{"name": "b2-13-leash-of-a-step", "source": "figs/B2/b2-13-leash-of-a-step.py", "function": "f", "labels": ["fig:trf-leash-of-a-step"], "sha256": "3fc5dc5dee9f746ac242e68e281c5026809cf14f626854f50dc94cd4654fa323", "kind": "graph", "alt": "Left: a straight line that falls from 1 to 0 while Q over K prime grows from 0 to 1. Step 3 has a point at the upper left end, step 4 one near the lower right end. Right: for step 3 a long arrow forward and a tiny one back, for step 4 two arrows of nearly the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,6 +130,7 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.993" stroke="#15803d" stroke-miterlimit="10" d="M 41.24 -27.13 L 114.27 -85.27 L 187.26 -143.41 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 </g>
+<path fill="#ffffff" d="M 53.85 38.38 L 81.53 38.38 L 81.53 30.83 L 53.85 30.83 Z M 53.85 38.38 "/>
 <path fill="none" stroke-width="2.192" stroke="#b45309" stroke-miterlimit="10" d="M 216.99 -50.12 L 304.49 -50.12 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#b45309" stroke-width="1.241" stroke="#b45309" stroke-miterlimit="10" d="M 5.52 0 L 2.06 1.26 L 3.22 0 L 2.06 -1.27 Z M 5.52 0 " transform="matrix(0.998, 0, 0, -0.998, 294.588, 52.605)"/>
 <path fill="none" stroke-width="1.594" stroke="#6b7280" stroke-miterlimit="10" d="M 308.92 -65 L 308.92 -59.59 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
@@ -248,13 +249,13 @@
 <use xlink:href="#glyph-3-1" x="112.866" y="16.616"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-11" x="55.537" y="35.931"/>
-<use xlink:href="#glyph-3-2" x="59.026" y="35.931"/>
-<use xlink:href="#glyph-3-1" x="61.852" y="35.931"/>
-<use xlink:href="#glyph-3-12" x="65.85" y="35.931"/>
+<use xlink:href="#glyph-3-11" x="55.537" y="37.09"/>
+<use xlink:href="#glyph-3-2" x="59.026" y="37.09"/>
+<use xlink:href="#glyph-3-1" x="61.852" y="37.09"/>
+<use xlink:href="#glyph-3-12" x="65.85" y="37.09"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-13" x="72.728" y="35.931"/>
+<use xlink:href="#glyph-3-13" x="72.728" y="37.09"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-11" x="158.232" y="116.549"/>

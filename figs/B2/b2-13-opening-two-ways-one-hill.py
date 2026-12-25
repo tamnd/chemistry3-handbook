@@ -9,6 +9,13 @@ from chb.figlib import FULL, figure
 H = 2.8
 
 
+def at(xs, ys, y):
+    """Where the road, a Bezier curve, crosses the height y."""
+    def b(p, t):
+        return sum(math.comb(3, i) * t ** i * (1 - t) ** (3 - i) * p[i] for i in range(4))
+    return b(xs, min((k / 500 for k in range(501)), key=lambda t: abs(b(ys, t) - y)))
+
+
 @figure("b2-13-opening-two-ways-one-hill", size=(FULL, H), kind="drawing",
         alt="A hill with a sugar as a hexagon at the top and two half hexagons, pyruvate, at the bottom. A steep brown road leads down on the left side and gives 2 ATP. A longer blue road leads up on the right side and costs 6 phosphates. A gate stands on each road.")
 def f(c):
@@ -24,7 +31,7 @@ def f(c):
     bend(c, [(9.0, 0.45), (12.2, 0.7), (9.2, 4.2), (6.55, 5.5)], UP, 2.4)
     lines(c, 1.9, 4.3, ["down:", "makes 2 ATP"], DOWN)
     lines(c, 11.0, 4.3, ["up:", "costs 6 phosphates"], UP)
-    for x, y, ink in ((4.03, 3.0, DOWN), (9.95, 2.2, UP)):
-        c.segment((x - 0.42, y), (x - 0.13, y), color=GATE, width=3.4)
-        c.segment((x + 0.13, y), (x + 0.42, y), color=GATE, width=3.4)
+    for x, y in ((at([5.6, 4.2, 3.6, 4.9], [5.55, 5.2, 1.2, 0.5], 3.0), 3.0), (at([9.0, 12.2, 9.2, 6.55], [0.45, 0.7, 4.2, 5.5], 2.2), 2.2)):
+        c.segment((x - 0.45, y), (x - 0.15, y), color=GATE, width=3.4)
+        c.segment((x + 0.15, y), (x + 0.45, y), color=GATE, width=3.4)
     words(c, 6.6, 2.3, "which one is open?")

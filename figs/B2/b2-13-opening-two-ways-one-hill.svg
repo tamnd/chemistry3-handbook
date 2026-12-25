@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-13-opening-two-ways-one-hill from figs/B2/b2-13-opening-two-ways-one-hill.py, function f; fig:trf-opening -->
-<metadata id="m3-figure">{"name": "b2-13-opening-two-ways-one-hill", "source": "figs/B2/b2-13-opening-two-ways-one-hill.py", "function": "f", "labels": ["fig:trf-opening"], "sha256": "ad65a206d0ad273e860d98d1f8f17869923ce631403ea52dc47bc1de6c42d57b", "kind": "drawing", "alt": "A hill with a sugar as a hexagon at the top and two half hexagons, pyruvate, at the bottom. A steep brown road leads down on the left side and gives 2 ATP. A longer blue road leads up on the right side and costs 6 phosphates. A gate stands on each road."}</metadata>
+<metadata id="m3-figure">{"name": "b2-13-opening-two-ways-one-hill", "source": "figs/B2/b2-13-opening-two-ways-one-hill.py", "function": "f", "labels": ["fig:trf-opening"], "sha256": "a2bea13a0cdd653430a10257b653ad88584979416a29e8d80cd8eca08b960402", "kind": "drawing", "alt": "A hill with a sugar as a hexagon at the top and two half hexagons, pyruvate, at the bottom. A steep brown road leads down on the left side and gives 2 ATP. A longer blue road leads up on the right side and costs 6 phosphates. A gate stands on each road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,10 +136,10 @@
 </g>
 <path fill="none" stroke-width="2.391" stroke="#1d4ed8" stroke-miterlimit="10" d="M 203.95 -53.72 L 189.98 -46 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="#1d4ed8" stroke-width="1.305" stroke="#1d4ed8" stroke-miterlimit="10" d="M 5.81 0 L 2.16 1.33 L 3.39 0 L 2.16 -1.33 Z M 5.81 0 " transform="matrix(-0.871, -0.481, -0.481, 0.871, 186.748, 49.8)"/>
-<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 106.13 -111.58 L 113.98 -111.58 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
-<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 121.04 -111.58 L 128.92 -111.58 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
-<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 266.74 -133.26 L 274.62 -133.26 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
-<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 281.65 -133.26 L 289.53 -133.26 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
+<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 110.41 -111.58 L 118.55 -111.58 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
+<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 126.68 -111.58 L 134.82 -111.58 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
+<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 272.19 -133.26 L 280.35 -133.26 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
+<path fill="none" stroke-width="3.387" stroke="#15803d" stroke-miterlimit="10" d="M 288.49 -133.26 L 296.62 -133.26 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="183.053" y="36.1"/>
 <use xlink:href="#glyph-0-1" x="187.516" y="36.1"/>

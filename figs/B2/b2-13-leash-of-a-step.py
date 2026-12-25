@@ -20,7 +20,8 @@ def f(c):
     assert round(q4, 2) == 0.91 and 1 / q3 > 1400
     dot(c, f(q3, 1 - q3), DOWN, 0.13)
     dot(c, f(q4, 1 - q4), UP, 0.13)
-    words(c, f(0.13, 0)[0], f(0, 0.965)[1], "step 3", DOWN, pos="right")
+    c.polygon([f(0.13, 0.925), f(0.32, 0.925), f(0.32, 0.99), f(0.13, 0.99)], fill="white", color=None)
+    words(c, f(0.13, 0)[0], f(0, 0.955)[1], "step 3", DOWN, pos="right")
     words(c, f(0.92, 0)[0], f(0, 0.27)[1], "step 4", UP)
     for y, n, q, ink in ((4.3, 3, q3, DOWN), (1.9, 4, q4, UP)):
         words(c, 7.6, y + 1.05, f"step {n}", ink, pos="right")
