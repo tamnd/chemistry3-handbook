@@ -1,0 +1,15 @@
+key: nyquist1928
+type: article
+authors:
+  - "Harry Nyquist"
+title: "Thermal Agitation of Electric Charge in Conductors"
+journal: "Physical Review"
+volume: "32"
+number: "1"
+year: 1928
+pages: "110-113"
+doi: "10.1103/PhysRev.32.110"
+open: false
+note: "We read the summary in the register OpenAlex, and not the paper."
+uses:
+  A3/02: "Who computed the noise of a warm conductor from the theory of heat."

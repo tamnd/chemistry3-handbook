@@ -14,6 +14,7 @@ uses:
   A2/12: "Trouble with breathing needs the emergency number at once, in the lab with gloves."
   B1/02: "Rinse an eye for 15 to 20 minutes and then call, in the lab with drops of vinegar."
   B1/08: "A child who chokes needs the emergency number at once, in the lab with a blind hand."
+  B1/09: "A child who chokes needs the emergency number at once, in the lab with wrong discs."
   F5/00: "When to call the emergency number at once, on the page with the rules."
   F5/10: "A child who chokes needs the emergency number at once, in the lab with thirty cards."
   F6/00: "When to call the emergency number at once, on the safety page."
@@ -21,10 +22,12 @@ uses:
   F7/03: "When a child chokes or has swallowed a thing, in the lab with the paper that has four flaps."
   F7/07: "When a child chokes or has swallowed a thing, in the lab with the four octahedra."
   F7/10: "A child who chokes needs the emergency number at once, in the lab with round paper cards."
+  F7/11: A child who chokes needs the emergency number at once, in the lab with clouds on a model.
   F7/12: "When a person chokes or has swallowed a thing, in the lab with beads on six straws."
   F7/13: "When a person chokes or has swallowed a thing, in the lab with ten wallpapers."
-  F7/11: A child who chokes needs the emergency number at once, in the lab with clouds on a model.
+  F7/14: "The line about choking in the lab with clay and toothpicks."
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
+  P5/00: "When to call the emergency number at once, and no vomiting after something was swallowed, on the kit page."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S15/05: "What to do when washing soda is swallowed, and when to call the emergency number."
@@ -42,6 +45,4 @@ uses:
   S2/08: A child who chokes needs the emergency number at once, in the lab with folded paper.
   S2/09: A child who chokes needs the emergency number at once, in the lab with drops of water.
   S2/10: A child who chokes needs the emergency number at once, in the lab with the slice that shrinks.
-  F7/14: "The line about choking in the lab with clay and toothpicks."
   T1/05: "When to call the emergency number at once, in the lab with salt and sand."
-  P5/00: "When to call the emergency number at once, and no vomiting after something was swallowed, on the kit page."
