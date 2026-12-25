@@ -414,8 +414,6 @@
   term:
     en: equilibrium at the boundary
     vi: cân bằng tại mặt phân cách
-  forms:
-    en: [balance at the boundary]
   home: T2/04-ficks-law
   prerequisites: [henry-law, stagnant-film]
 - id: heat-transfer-coefficient
@@ -451,7 +449,7 @@
 - id: dimensionless-number
   term:
     en: dimensionless number
-    vi: số không thứ nguyên
+    vi: chuẩn số không thứ nguyên
   forms:
     en: [dimensionless numbers, pure number, pure numbers]
   home: T2/05-convection-and-dimensionless-numbers
