@@ -6,7 +6,7 @@ How clean does a cup get with the same water, in one portion or in three? You ha
 
 **Write down two guesses.** How much water stays in a plastic cup that you have turned over for three seconds: a tenth of a millilitre, one, or five? And which rinse water will be the last one in which your phone sees any colour?
 
-:::: lab lab:pre-coloured-rinse (One large rinse against three small ones) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, safety-glasses 2 pieces, paper 2 pieces"}
+:::: lab lab:pre-coloured-rinse (One large rinse against three small ones) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="food-colour 1 mL, water, measuring-jug 1 piece, safety-glasses 2 pieces, paper 2 pieces"}
 
 ::: safety {}
 
@@ -14,7 +14,7 @@ How clean does a cup get with the same water, in one portion or in three? You ha
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. What to do is in @sec:a3-first-aid.
 - **Two people, and one of them is an adult.** No child under six and no animal is in the room until all things are put away. Coloured water in a cup looks like a drink.
-- **Safety glasses** are on for both of you, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
+- **Safety glasses:** they are on for both of you, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
 - **Nothing is drunk and nothing is eaten** at the table. Each cup has a label with the words "LAB, do not drink". The dropper is no toy.
 - **An old shirt:** food colour stains cloth and skin, and the first water of this lab is strong.
 - **The sun:** choose a window with no direct sun on it and no sun in sight. The camera points into the room, away from the window. Nobody looks toward the sun (@sec:a3-light).
@@ -22,7 +22,7 @@ How clean does a cup get with the same water, in one portion or in three? You ha
 - **Water and power:** the cups stand on a tray. No lamp, no plug and no cable is on the tray or beside it.
 - **The phone** runs on its battery, without a cable. It stands on something firm that cannot tip, in front of the tray and never over the water (@sec:a3-phone).
 - **A wet floor** is slippery, and in this lab you carry open cups to the sink many times. Go slowly, and wipe up each spill at once.
-- **Afterwards:** all the coloured water goes into the sink with water. Cups, jug and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
+- **Afterwards:** all the coloured water goes into the sink with water. Cups, jug and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children. Throw away the labels and the paper in the waste bin (@sec:a3-after).
 
 :::
 
@@ -39,7 +39,7 @@ The plan of the lab. Above: cup A gets one large rinse, and cup B gets three sma
 5. **Pour them out,** always in the same way: turn the cup over above the sink, count slowly to three, and set it upright. Do not shake it and do not wipe it.
 6. **Rinse A once.** Pour 150 mL of clean water into it, stir with the clean spoon and set it on the tray.
 7. **Rinse B for the first time.** Pour 50 mL of clean water into it, stir and set it beside A.
-8. **Take the first picture** with A, B and the whole row of known cups in it, before the white paper. The phone stands on books in front of the tray. No zoom, no flash, no filter. Take three pictures.
+8. **Take the first picture.** A, B and the whole row of known cups are in it, before the white paper. The phone stands on books in front of the tray. No zoom, no flash, no filter. Take three pictures.
 9. **Rinse B for the second time.** Pour it out as in step 5, pour 50 mL of clean water in, stir, and take three pictures with the same row. Then do it a third time.
 10. **Read the pictures.** In each cup read one square at the same height above the tray, about a finger wide. If the program shows red, green and blue apart, take the one that changes most.
 

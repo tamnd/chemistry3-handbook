@@ -47,7 +47,7 @@ Now three offers are on the table, and each of them costs the same.
 2. *A better preparation* with half of its error. Then $s = \sqrt{25 + 1 + 0.29} = 5.13$ percent.
 3. *A better sampling* with half of its error. Then $s = \sqrt{6.25 + 4 + 0.29} = 3.25$ percent.
 
-*Is it sensible?* The largest part alone is 5 percent. As long as it stays, nothing can bring the sum below 5.
+*Is it sensible?* The largest part by itself is 5 percent. As long as it stays, nothing can bring the sum below 5.
 :::
 
 ::: figure fig:pre-errors {fig=a3-12-error-of-each-step width=1}
@@ -73,7 +73,7 @@ Nobody hands you the four numbers. You find them with repeats, and the art is to
 ::: example ex:pre-three-rows (Three rows of repeats)
 The three rows scatter by 0.5, 2.1 and 5.4 percent. How large is each part?
 
-The second row holds the preparation and the instrument, and its square is the sum of theirs. So the preparation alone has $\sqrt{2.1^2 - 0.5^2} = 2.04$ percent. In the same way the sampling alone has $\sqrt{5.4^2 - 2.1^2} = 4.97$ percent.
+The second row holds the preparation and the instrument, and its square is the sum of theirs. So the preparation by itself has $\sqrt{2.1^2 - 0.5^2} = 2.04$ percent. In the same way the sampling has $\sqrt{5.4^2 - 2.1^2} = 4.97$ percent.
 
 *Is it sensible?* Both numbers are only a little smaller than those of their rows. This is the largest part at work again.
 :::

@@ -52,7 +52,7 @@ The same share of dark matter, coarse on the left and ground on the right. The r
 From a well mixed powder the error of a portion falls as one over the root of the number of grains in it. A grain that is ten times narrower gives a thousand times as many grains. So for the same error a thousandth of the mass is enough.
 :::
 
-This is why a mill stands at the beginning of so many methods. It is also why the order counts: grind first, then take the spoon. A spoon that is taken before the mill has made its error already, and the mill grinds it very fine.
+This is why a mill stands at the beginning of so many methods. It is also why the order counts: grind first, then take the spoon. A spoon that is taken before the mill has made its error already, and the mill only makes the error finer.
 
 What does the mill cost? It gets warm, and what evaporates easily goes away. It opens the inside of each grain to the air. It gives a little of its own steel to the powder. Soft parts become dust, and dust is lost first [@harveyac21prep]. So people grind as fine as the question asks for, and no finer.
 

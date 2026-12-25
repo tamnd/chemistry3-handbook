@@ -24,7 +24,7 @@ After this chapter you can:
 
 - follow a sample from the field to the vial, and name what may happen at each step;
 - find the step that rules the error of a result, and say which one is worth money;
-- say why a finer powder needs a smaller portion, and what a very small portion costs;
+- say why a finer powder needs a smaller portion, and what a tiny portion costs;
 - compute what several small portions do better than a large one, and where this ends;
 - compute what is left of a substance after a chain of steps, and how much stronger the solution has become;
 - find the source of a blank.

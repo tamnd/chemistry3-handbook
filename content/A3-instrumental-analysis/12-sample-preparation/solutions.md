@@ -246,5 +246,5 @@ How many spoons are in the bag? And once a spoon was taken out, it does not go b
 2. The spoons do not go back into the bag. So the chance is the share of the bag that was tested, and 95 percent need 95 spoons.
 3. 20 mg spread over 100 spoons are 0.2 mg in each, 40 mg in each kilogram. A test that sees 40 mg/kg finds it in *every* spoon. This is why a laboratory grinds first.
 4. "In one spoon of 5 g we found no nut, and our test would have seen so and so much. About the other 99 spoons we know nothing."
-5. The sum of part 1 answers it. The test would miss the piece in 99 of 100 cases, and very small amounts can matter to somebody with an allergy. So no test at home may decide whether such a person eats something. What counts there is what is printed on the bag, and what the person's doctor has said.
+5. The sum of part 1 answers it. The test would miss the piece in 99 of 100 cases, and tiny amounts can matter to somebody with an allergy. So no test at home may decide whether such a person eats something. What counts there is what is printed on the bag, and what the person's doctor has said.
 :::

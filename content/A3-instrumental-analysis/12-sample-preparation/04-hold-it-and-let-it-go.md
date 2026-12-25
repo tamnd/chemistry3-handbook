@@ -63,7 +63,7 @@ What is left of X after each step. The wash costs most. A model.
 
 Where would you work? On the wash. If it kept 98 percent and not 90, the chain would have 0.912. And the same work on the last step could only bring it from 0.838 to 0.855, even if that step became perfect.
 
-A1 showed how one finds $R$: a known amount goes in at the start and is looked for at the end. For instruments there is a more elegant witness. Before the first step the chemist adds a substance that behaves nearly like X but that the instrument can tell from it. It is an [[internal-standard]] (@def:cal-internal-standard). It walks beside X, is lost where X is lost, and at the end its own number says how much came through. It works for each sample, and not only on the average.
+A1 showed how one finds $R$: a known amount goes in at the start and is looked for at the end. For instruments there is a witness that walks along. Before the first step the chemist adds a substance that behaves nearly like X but that the instrument can tell from it. It is an [[internal-standard]] (@def:cal-internal-standard). It walks beside X, is lost where X is lost, and at the end its own number says how much came through. It works for each sample, and not only on the average.
 
 *When does it lie?* Whenever it walks another way than X. X may sit inside a crumb of a leaf, while the witness was only poured over it (@sec:sep-witness).
 

@@ -48,7 +48,7 @@ You have met this blank in A1 (@sec:sep-blank). What is new is that you can use 
 Iron in blanks that went a longer and longer part of the way. A model, read with an instrument that sees 0.1 µg/L.
 :::
 
-In @fig:pre-blank-steps the pure water alone has 0.2 µg/L. After a week in the bottle it is 0.4, and with the cap turned on it is 2.4. The filter makes it 2.9 and the vial 3.0. So two thirds of the iron came from one step, the cap. The laboratory could now buy purer water for much money and gain 0.2. Or it could wash the caps.
+In @fig:pre-blank-steps the pure water has 0.2 µg/L. After a week in the bottle it is 0.4, and with the cap turned on it is 2.4. The filter makes it 2.9 and the vial 3.0. So two thirds of the iron came from one step, the cap. The laboratory could now buy purer water for much money and gain 0.2. Or it could wash the caps.
 
 *May one subtract the blank?* Yes, if it is always the same. A blank that is 3.0 each time is a nuisance and no more. But suppose that the blanks are 2.1, 4.4, 2.6 and 2.9, because one cap is dirtier than the next. Their mean is 3.0 again, and the scatter is 1.0. What remains after the subtraction is this scatter, and with 3.3 times the scatter it sets a detection limit of 3.3 µg/L (Chapter 3). Whatever the instrument can do below this does not matter any more.
 

@@ -1,5 +1,5 @@
 ---
-title: Wrong Ideas about Samples
+title: Wrong Ideas about the Way
 ---
 
 ## Two wrong ideas {#sec:pre-wrong-ideas}

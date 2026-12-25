@@ -19,15 +19,15 @@ A1 has the mean, the spoon and the recovery as single ideas. This chapter puts t
 ## Our numbers
 
 - **The sack of tea** and its four errors are a model. We chose the numbers so that the largest part is ten times the instrument. Real numbers can lie on either side.
-- **X and B** do not exist. $D = 5$ was chosen because the sums are easy. For a real substance somebody has to measure $D$, and it changes with the temperature, with the salt in the water, and sometimes with the amount.
+- **X and B.** They do not exist. $D = 5$ was chosen because the sums are easy. For a real substance somebody has to measure $D$, and it changes with the temperature, with the salt in the water, and sometimes with the amount.
 - **The grains** in the figures were placed by a program that draws lots, with a fixed seed. For @fig:pre-three-spoons we looked for a draw in which the three spoons differ, because the text is about this. Three equal spoons do occur.
-- **The detection limits** of 1.4 µg/L for manganese, 6.2 for iron and 5.4 for copper are those of Method 200.7, which stand in Chapter 6. They hold for pure water and for one kind of instrument.
+- **The detection limits.** Those of 1.4 µg/L for manganese, 6.2 for iron and 5.4 for copper come from Method 200.7 and stand in Chapter 6. They hold for pure water and for one kind of instrument.
 - **The blanks** of @fig:pre-blank-steps, of the problems and of the checks are invented.
 - **The lab** is a computation with one invented number, the water that a cup keeps. No person has done the lab.
 
 ## Why there is no recipe here
 
-This chapter has no table that says which liquid and which grains fit which substance. A laboratory finds them in the method that it follows, together with the rules for its rooms and its waste. The liquids that take a substance out of water are mostly not harmless, and some of them burn. What you need in order to *judge* a number is the sum and the witness. Both work without a recipe.
+This chapter has no table that says which liquid and which grains fit which substance. A laboratory finds them in the method that it follows, together with the rules for its rooms and its waste. The liquids that take a substance out of water are mostly not harmless, and some of them burn. What you need to *judge* a number is the sum and the witness. Both work without a recipe.
 
 ## One open question
 

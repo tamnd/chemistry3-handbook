@@ -16,7 +16,7 @@ In a **liquid-liquid extraction** a substance goes from one liquid into a second
 X likes B five times as much as water. In each square of the same size there are five times as many particles above the border as below it. X goes on crossing the border in both ways, and the numbers stay. A model.
 :::
 
-In E2 the ratio of the two concentrations got its name, the [[partition-coefficient]] $K$ (@def:mvl-partition-coefficient). It speaks about *one* kind of particle. But an analyst has a problem that $K$ does not solve. In water, X may not stay X.
+In E2 the ratio of the two concentrations got its name, the partition coefficient $K$ (@def:mvl-partition-coefficient). It speaks about *one* kind of particle. But an analyst has a problem that $K$ does not solve. In water, X may not stay X.
 
 ## A door that you can open and close {#sec:pre-door}
 
@@ -47,7 +47,7 @@ So the pH is a door. In sour water X moves over to B, and all things that like w
 
 Now the numbers. Water with the volume $V_1$ holds X. You have the volume $V_2$ of B, and you cut it into $n$ equal portions. After each shaking you take B away and pour the next portion in. F2 has found the law for this (@law:dis-many-portions). We write it with $D$, because now all forms count.
 
-::: law law:pre-left-behind (What portions leave behind) {evidence=xp:dis-partage lean="see @law:dis-many-portions, where the same formula with K was checked"}
+::: law law:pre-left-behind (What portions leave behind) {evidence=xp:dis-partage lean="none: it is the law of F2 with D in the place of K"}
 If $D$ is the same in each step, then after $n$ portions with together the volume $V_2$ the share
 $$ \left( \frac{V_1}{V_1 + D V_2/n} \right)^{n} $$ {#eq:pre-left-behind}
 of the substance is still in the first liquid.
@@ -77,7 +77,7 @@ What is left in 50 mL of water after 15 mL of B, against the number of portions.
 
 From one portion to three we gain 10 percent, and from three to five not even 3. What if somebody had endless patience and used a thousand tiny portions?
 
-::: derivation der:pre-limit-of-portions (Endless patience) {lean="see @law:dis-many-portions"}
+::: derivation der:pre-limit-of-portions (Endless patience) {lean="none: the limit is worked out in the text, and the exponential function is not defined here"}
 Take one over the share of @eq:pre-left-behind and write $x = D V_2/V_1$ for the only number that counts:
 $$ \frac{1}{\text{share}} = \left( 1 + \frac{x}{n} \right)^{n} . $$
 The bracket is a growth by a small step, done $n$ times. It is the interest of a bank that pays a year's interest $x$ in $n$ parts. With more and more parts it does not grow without end, but comes near to $e^{x}$. So the share that is left comes near to
@@ -124,7 +124,7 @@ How near was your guess? Most people say 3 times, because there are three rinses
 
 *And when is the cup clean?* Never completely. After each rinse there is a sixth of what there was. The better question is: *clean for what?* For drinking, one wash is plenty. For a needle that has just touched a strong sample and will touch a weak one next, it is not (@sec:pre-last-sample).
 
-This sum has a condition, and it is the word "mixes". If the clean water runs down in the middle and leaves the film on the wall alone, then nothing in the formula is right. Letting the tap run for a minute is not a rinse with a minute of water. It is one rinse, and a bad one.
+This sum has a condition, and it is the word "mixes". If the clean water runs down in the middle and does not touch the film on the wall, then nothing in the formula is right. Letting the tap run for a minute is not a rinse with a minute of water. It is one rinse, and a bad one.
 
 ::: check chk:pre-left-behind
 1. @fig:pre-check-left shows three curves for 50 mL of water and portions of 10 mL each. Which one belongs to $D = 5$?
