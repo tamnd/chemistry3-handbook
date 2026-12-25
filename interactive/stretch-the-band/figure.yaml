@@ -1,0 +1,35 @@
+# M1, chapter 13. A drawn net of 16 ties. Each strand is 2.9 times as long as the way between two ties at rest, and it keeps this length. The net gets
+# thinner by the root of the stretch, so its volume stays. It is a model and no measured band. The still picture is figs/M1/m1-13-stretch-a-net.py.
+inputs:
+  - key: pull
+    label: {en: "Length, times the length at rest", vi: "Chiều dài, so với lúc nghỉ"}
+    min: 1
+    max: 2.8
+    step: 0.1
+    start: 1
+readout:
+  - key: thick
+    label: {en: "Thickness, percent of that at rest", vi: "Bề dày, phần trăm so với lúc nghỉ"}
+    digits: 0
+  - key: straight
+    label: {en: "Way between two ties, percent of the strand", vi: "Khoảng cách hai nút, phần trăm đoạn mạch"}
+    digits: 0
+say:
+  rest:
+    en: "Between two ties each strand is a loose coil."
+    vi: "Giữa hai nút, mỗi đoạn mạch là một cuộn lỏng."
+  open:
+    en: "The coils open. No bond gets longer, and each tie keeps its neighbours."
+    vi: "Các cuộn mở ra. Không liên kết nào dài thêm, và mỗi nút giữ nguyên láng giềng."
+  taut:
+    en: "The strands along the pull are nearly straight. A net like this gets stiff here."
+    vi: "Các đoạn mạch dọc theo lực kéo gần như thẳng. Lưới như thế này đến đây thì cứng lại."
+checks:
+  - in: {pull: 1}
+    out: {thick: 100, straight: 34, say: rest}
+  - in: {pull: 2}
+    out: {thick: 71, straight: 69, say: open}
+  - in: {pull: 2.2}
+    out: {thick: 67, straight: 76, say: open}
+  - in: {pull: 2.8}
+    out: {thick: 60, straight: 97, say: taut}

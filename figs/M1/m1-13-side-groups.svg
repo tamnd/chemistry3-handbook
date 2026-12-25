@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure m1-13-side-groups from figs/M1/m1-13-side-groups.py, function groups; fig:hrd-side-groups -->
-<metadata id="m3-figure">{"name": "m1-13-side-groups", "source": "figs/M1/m1-13-side-groups.py", "function": "groups", "labels": ["fig:hrd-side-groups"], "sha256": "c1928cf4c8dbc24b8242f12afe37008790d5499014e31f01d5f97c8ab4de9d1c", "kind": "structure", "alt": "Four repeat units between brackets. Polyethylene without a side group, minus 100 degrees Celsius. Polypropylene with a methyl group, 0. Polystyrene with a ring, 95. Acrylic glass with a methyl group and an ester group on the same carbon atom, 105."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-side-groups", "source": "figs/M1/m1-13-side-groups.py", "function": "groups", "labels": ["fig:hrd-side-groups"], "sha256": "2265529d91ec7b11052c7e1791444d9d7d87dce418fd0ed6339dadd9f157cd5c", "kind": "structure", "alt": "Four repeat units between brackets. Polyethylene without a side group, minus 100 degrees Celsius. Polypropylene with a methyl group, 0. Polystyrene with a ring, 95. Acrylic glass with a methyl group and an ester group on the same carbon atom, 105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,7 +75,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 337 109 L 383.69 109 L 383.69 148 L 337 148 Z M 337 109 "/>
+<path clip-rule="nonzero" d="M 337 109 L 383.69 109 L 383.69 146 L 337 146 Z M 337 109 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 39.85 -112.53 L 56.52 -102.9 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
@@ -114,7 +114,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 303.48 -112.53 L 276.44 -96.92 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 320.15 -102.9 L 347.19 -118.52 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 347.19 -118.52 L 374.12 -134.05 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 347.19 -118.52 L 371 -132.27 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 </g>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 292.03 -136.06 L 288.34 -136.06 L 288.34 -58.11 L 292.03 -58.11 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 363.35 -136.06 L 367.03 -136.06 L 367.03 -58.11 L 363.35 -58.11 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>

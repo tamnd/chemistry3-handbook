@@ -1,0 +1,34 @@
+# M1, chapter 13. A piece of rubber gets cold, fast enough that no crystals form. The volume follows the slopes of Bekkedahl (1934): 0.00067 per degree above
+# the glass transition at -72 degrees Celsius and 0.00020 below it. The arrows are a drawing. The still picture is figs/M1/m1-13-volume-against-temperature.py.
+inputs:
+  - key: cold
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -110
+    max: 25
+    step: 1
+    start: 25
+readout:
+  - key: volume
+    label: {en: "Volume, with 1 at 0 °C", vi: "Thể tích, lấy 1 ở 0 °C"}
+    digits: 3
+say:
+  soft:
+    en: "The pieces of the chains move. The rubber is soft."
+    vi: "Các đoạn mạch còn chuyển động. Cao su mềm."
+  slow:
+    en: "The pieces of the chains are slow, and the rubber gets stiffer."
+    vi: "Các đoạn mạch chậm lại, và cao su cứng dần."
+  still:
+    en: "The pieces of the chains have stopped. The rubber is a glass, and the line of the volume is flatter."
+    vi: "Các đoạn mạch đã dừng. Cao su thành thuỷ tinh, và đường thể tích thoải hơn."
+checks:
+  - in: {cold: 25}
+    out: {volume: 1.017, say: soft}
+  - in: {cold: 0}
+    out: {volume: 1, say: soft}
+  - in: {cold: -60}
+    out: {volume: 0.96, say: slow}
+  - in: {cold: -72}
+    out: {volume: 0.952, say: still}
+  - in: {cold: -110}
+    out: {volume: 0.944, say: still}

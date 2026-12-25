@@ -20,7 +20,7 @@ def groups(c):
         wide = name == "methyl-methacrylate"
         left, right = unit(c, molecules.structure(f"structures/{name}.yaml"), (x, 2.55), bond=0.68, n="" if wide else "n")
         if wide:                                             # the ester group reaches far to the right, and so does the bond that leaves the unit
-            c.segment(right, (right[0] + 0.95, right[1] - 0.95 * math.tan(math.pi / 6)), color="ink", width=0.8)
+            c.segment(right, (right[0] + 0.84, right[1] - 0.84 * math.tan(math.pi / 6)), color="ink", width=0.8)
             brackets(c, left[0] + 0.42, 1.55, right[0] + 0.7, 4.3)
             x += 0.5
         words(c, x, 1.05, plastic)
