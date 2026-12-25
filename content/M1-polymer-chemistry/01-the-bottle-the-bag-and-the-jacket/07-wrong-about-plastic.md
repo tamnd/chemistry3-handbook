@@ -21,7 +21,7 @@ Left: one bucket for all, struck out. Right: the same six pieces in their three 
 ::: misconception mis:btl-triangle-promise (The triangle is a promise)
 *"There is a triangle on it, so it is made from old plastic, or it will be made into new plastic."*
 
-This belief has been counted, with the older sign, the one with three arrows. Of 808 people in the United States 81.3 percent said that a thing with the sign can definitely be recycled, and 16.3 percent said probably [@latkin2022]. The number is the name of a plastic. What happens to the thing depends on your town and on somebody who wants to buy the flakes (@fig:btl-error-recyclable). Volume E1 has the same idea in @mis:glu-triangle-promises.
+This belief has been counted, with the older sign, the one with three arrows. Of 808 people in the United States 81.3 percent said that a thing with the sign can definitely be recycled, and 16.3 percent said probably [@latkin2022]. The number is the name of a plastic. What happens to the thing depends on your town and on somebody who wants to buy the flakes (@sec:btl-what-it-leaves-out and @fig:btl-error-recyclable). Volume E1 has the same idea in @mis:glu-triangle-promises.
 
 *Better:* read the number as a name, and ask your town for the rest.
 :::
@@ -33,7 +33,7 @@ The same number, read twice. Left: as a promise, struck out. Right: as a name.
 ::: misconception mis:btl-pile (A polymer is a pile of small molecules)
 *"Polyethylene consists of many ethylenes that sit together."*
 
-In a study from Sweden learners aged 17 to 20 spoke in this way of "several monomers sitting together" [@widing2022]. In a pile each molecule can leave by itself. In a chain it cannot, because real bonds go from one unit to the next. And the unit is no longer the small molecule: in polyethylene the double bond has gone.
+In a study from Sweden learners aged 17 to 20 spoke in this way of "several monomers sitting together" [@widing2022]. In a pile each molecule can leave by itself. In a chain it cannot, because real bonds go from one unit to the next. And the unit is no longer the small molecule: in polyethylene the double bond has gone (@sec:btl-look-for-the-repeat).
 
 *Better:* one chain is one molecule. If you pull at one end, the other end comes too.
 :::

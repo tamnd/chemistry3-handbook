@@ -14,7 +14,7 @@ Write your guess before you start. Take the codes of your packages and sort them
 The table before the start: a bowl of tap water, a bowl of salt water with its label, the counted pieces on a tray, a spoon and a towel.
 :::
 
-::: lab lab:btl-one-bowl-three-groups (One bowl, three groups) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces"}
+::: lab lab:btl-one-bowl-three-groups (One bowl, three groups) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces, measuring-jug 1 piece"}
 
 The lab takes half an hour. An adult cuts the pieces, and an adult stays until the salt water is down the sink.
 
