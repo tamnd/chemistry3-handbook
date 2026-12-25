@@ -12,7 +12,7 @@ In Vietnamese a titration is *chuẩn độ*, the end point is *điểm cuối*,
 
 H⁺ does not swim about by itself. In water it sits on a water molecule, and chemists write H₃O⁺ for this. Volume S14 tells more. For counting it makes no difference.
 
-Hydrochloric acid gives all of its H⁺ to the water at once. Acetic acid keeps most of it, and gives it away only when an OH⁻ comes. So at the start there are few H⁺ in vinegar and many molecules CH₃COOH. The titration counts both together, because in the end the OH⁻ take them all. Volume S17 asks what this means for the taste.
+Hydrochloric acid gives all of its H⁺ to the water at once. Acetic acid keeps most of it, and gives it away only when an OH⁻ comes. So at the start there are few H⁺ in vinegar and many molecules CH₃COOH. The titration counts both together, because in the end the OH⁻ take them all. Volume S18 asks what this means for the taste.
 
 The molar masses come from the table of the commission for isotopes and atomic weights, in four digits [@ciaaw2026].
 
@@ -34,7 +34,7 @@ The readings in @lab:bur-vinegar are simulated, and the page says so in its firs
 
 ## Where it goes
 
-Chapter 12 asks how good one drop is, and it counts a hundred of them. Volume A1 draws the curve of a titration and chooses the dye. The acids themselves come in Volume S17.
+Chapter 12 asks how good one drop is, and it counts a hundred of them. Volume A1 draws the curve of a titration and chooses the dye. The acids themselves come in Volume S18.
 
 ## Talk about it
 

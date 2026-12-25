@@ -1,0 +1,16 @@
+key: sullivan2025
+type: article
+authors: [Harry W. Sullivan, Matej Cervenka, Brennon L. Shanks, Michael P. Hoepfner]
+title: Physics-Informed Gaussian Process Inference of Liquid Structure from Scattering Data
+journal: Journal of Physical Chemistry B
+volume: 129
+issue: 45
+year: 2025
+pages: "11802-11815"
+doi: 10.1021/acs.jpcb.5c05024
+url: https://www.osti.gov/servlets/purl/3005005
+accessed: 2026-12-24
+open: true
+note: Licence CC BY 4.0; the numbers have the MIT licence. We read the parts on argon (pages 11808 to 11810) and the file of results. The authors take the structure factor of liquid argon at 85 K that Yarnell and others measured with neutrons in 1973, and compute the pair distribution function again, with an error for each distance. They find nearly the same curve as the old paper.
+uses:
+  P6/11: "The measured pair distribution function and structure factor of liquid argon at 85 K with their errors (data/P6/liquid-argon-85k), and that the old and the new way from the rings to the distances give nearly the same curve."

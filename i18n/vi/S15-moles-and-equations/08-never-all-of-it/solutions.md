@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-moles-and-equations/08-never-all-of-it/solutions.md
-source_hash: 8367c87d
+source_hash: e2e33fe5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

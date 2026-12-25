@@ -1,0 +1,76 @@
+# F7, chapter 12. The five d levels while two ligands go away or come nearer. The still picture is figs/F7/f7-12-five-levels-on-the-way.py.
+# The weight w multiplies the push of the two ligands on z. The distances in the picture are a sketch.
+uses: space
+inputs:
+  - key: w
+    label: {en: "Weight w of the two ligands on z", vi: "Trọng số w của hai phối tử trên z"}
+    min: 0
+    max: 1.4
+    step: 0.1
+    start: 1
+  - key: side
+    label: {en: "Push from the side, in units of the push from the front", vi: "Lực đẩy từ bên, theo đơn vị của lực đẩy từ phía trước"}
+    min: 0
+    max: 0.4
+    step: 0.05
+    start: 0.25
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: xx
+    label: {en: "Level x² − y²", vi: "Mức x² − y²"}
+    digits: 1
+  - key: zz
+    label: {en: "Level z²", vi: "Mức z²"}
+    digits: 1
+  - key: xy
+    label: {en: "Level xy", vi: "Mức xy"}
+    digits: 2
+  - key: xz
+    label: {en: "Levels xz and yz", vi: "Mức xz và yz"}
+    digits: 2
+say:
+  regular:
+    en: "The octahedron is regular: a pair above and a set of three under it."
+    vi: "Hình bát diện đều: một cặp ở trên và một bộ ba ở dưới."
+  away:
+    en: "The two ligands on z push less. The pair falls apart, and z² comes down. Of the three, xz and yz come down together."
+    vi: "Hai phối tử trên z đẩy yếu hơn. Cặp mức tách ra, và z² hạ xuống. Trong bộ ba, xz và yz cùng hạ xuống."
+  near:
+    en: "The two ligands on z push more. Now z² lies over x² − y², and xz and yz lie over xy."
+    vi: "Hai phối tử trên z đẩy mạnh hơn. Bây giờ z² nằm trên x² − y², còn xz và yz nằm trên xy."
+checks:
+  - in: {w: 0, side: 0, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 1, xy: 0, xz: 0, say: away}
+  - in: {w: 0, side: 0.25, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 1, xy: 1, xz: 0.5, say: away}
+  - in: {w: 0, side: 0.4, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 1, xy: 1.6, xz: 0.8, say: away}
+  - in: {w: 0.5, side: 0, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 2, xy: 0, xz: 0, say: away}
+  - in: {w: 0.5, side: 0.25, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 2, xy: 1, xz: 0.75, say: away}
+  - in: {w: 0.5, side: 0.4, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 2, xy: 1.6, xz: 1.2, say: away}
+  - in: {w: 1, side: 0, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3, xy: 0, xz: 0, say: regular}
+  - in: {w: 1, side: 0.25, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3, xy: 1, xz: 1, say: regular}
+  - in: {w: 1, side: 0.4, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3, xy: 1.6, xz: 1.6, say: regular}
+  - in: {w: 1.4, side: 0, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3.8, xy: 0, xz: 0, say: near}
+  - in: {w: 1.4, side: 0.25, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3.8, xy: 1, xz: 1.2, say: near}
+  - in: {w: 1.4, side: 0.4, turn: 0, tilt: 0}
+    out: {xx: 3, zz: 3.8, xy: 1.6, xz: 1.92, say: near}
