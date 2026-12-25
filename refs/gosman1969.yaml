@@ -11,3 +11,4 @@ open: true
 note: Tables of argon as a liquid and as a gas, with a comparison of the measured heats of vaporization in Table 11 on page 19. We read this page and the summary.
 uses:
   P6/04: "The heat of vaporization of argon at its boiling point as Flubacher and others measured it, 1555.0 with an error of 4.6 cal/mol."
+  P6/11: "The heat of vaporization of argon, 6.51 kJ/mol, on page 19."

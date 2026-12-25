@@ -1,0 +1,11 @@
+key: cod2009678
+type: web
+title: "Crystallography Open Database, entry 2009678: ammonium nickel(II) sulfate hexahydrate"
+publisher: Crystallography Open Database
+year: 1994
+url: https://www.crystallography.net/cod/2009678.html
+accessed: 2026-12-24
+open: true
+note: "298 K. It takes the places of the atoms from T. H. Tahirov, T.-H. Lu, C.-C. Huang and C.-S. Chung, Acta Crystallographica C 50, 1994, pages 668 and 669, doi:10.1107/S0108270193010492. The paper was not opened."
+uses:
+  F7/12: "The distances from nickel to its six water molecules."
