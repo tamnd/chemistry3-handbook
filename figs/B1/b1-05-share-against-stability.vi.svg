@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b1-05-share-against-stability from figs/B1/b1-05-share-against-stability.py, function draw; fig:fld-share-curve -->
-<metadata id="m3-figure">{"name": "b1-05-share-against-stability", "source": "figs/B1/b1-05-share-against-stability.py", "function": "draw", "labels": ["fig:fld-share-curve"], "sha256": "7acf54d42497bd3bf1161f2c26ea5723fffdd11d3b20547588d930ff12b2c23d", "kind": "graph", "sidecar": "073179ffe76b6929a713dae4ac2805e5df5248580148136b8316d1e6bb786d2c", "alt": "A graph of the share of open chains, on a scale of powers of ten from 1 down to 10 to the minus 8, against the balance of folding from 0 to minus 45 kilojoules per mole. The line begins at one half, bends and then falls straight: 1.7 percent at minus 10, 310 in a million at minus 20, 5.5 in a million at minus 30. A dot at minus 42.4 marks ribonuclease, one in 27 million."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-share-against-stability", "source": "figs/B1/b1-05-share-against-stability.py", "function": "draw", "labels": ["fig:fld-share-curve"], "sha256": "7acf54d42497bd3bf1161f2c26ea5723fffdd11d3b20547588d930ff12b2c23d", "kind": "graph", "sidecar": "2107a18a7a472e958f556bd39055b574b4f4548e8feb23ba825267f9ef5519be", "alt": "A graph of the share of open chains, on a scale of powers of ten from 1 down to 10 to the minus 8, against the balance of folding from 0 to minus 45 kilojoules per mole. The line begins at one half, bends and then falls straight: 1.7 percent at minus 10, 310 in a million at minus 20, 5.5 in a million at minus 30. A dot at minus 42.4 marks ribonuclease, one in 27 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -381,14 +381,9 @@
 <use xlink:href="#glyph-2-4" x="331.927" y="125.459"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="56.735" y="52.235"/>
-<use xlink:href="#glyph-2-5" x="63.808" y="52.235"/>
-<use xlink:href="#glyph-2-27" x="68.321" y="52.235"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="73.388" y="52.235"/>
-<use xlink:href="#glyph-2-36" x="78.24" y="52.235"/>
-<use xlink:href="#glyph-2-23" x="82.994" y="52.235"/>
+<use xlink:href="#glyph-2-2" x="56.735" y="52.235"/>
+<use xlink:href="#glyph-2-36" x="61.588" y="52.235"/>
+<use xlink:href="#glyph-2-23" x="66.342" y="52.235"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-28" x="221.632" y="174.821"/>
