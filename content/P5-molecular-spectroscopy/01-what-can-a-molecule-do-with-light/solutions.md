@@ -56,10 +56,10 @@ title: Solutions
     | red photon | 14,286 | 20.6 | rest |
     | green photon | 18,182 | 21.0 | rest |
     | ultraviolet photon | 33,333 | 22.1 | rest |
-    | first lifted electron of CO | 64,766 | 23.2 | electrons |
-    | lost electron of CO | 112,998 | 24.2 | electrons |
+    | first lifted electron of CO | 64,770 | 23.2 | electrons |
+    | lost electron of CO | 113,000 | 24.2 | electrons |
 
-2. 10.0 cm, and that is two and a half parts of the strip. The factor is $10^{10.0/4} \approx 312$.
+2. 10.0 cm, and that is two and a half parts of the strip. The factor is $10^{10.0/4} \approx 316$. The two numbers themselves give $64{,}770/207 = 313$, and so near you can read a ruler.
 3. A red photon brings about as much energy as one bond of iodine needs, even a little more. It does not say that iodine takes red light, and it does not say that the bond breaks when a photon was taken.
 :::
 
@@ -196,5 +196,5 @@ By the law $A = 10^5 \times 10^{-6} \times 1 = 0.10$, and $10^{-0.10} = 0.794$ p
 ::: solution exr:wlt-how-long-a-lamp
 The gas takes $0.60 \times 1.0\times10^{-3}/4.316\times10^{-20} = 1.39\times10^{16}$ photons each second. So the lamp needs $10^{18}/1.39\times10^{16} = 72$ s, a little more than a minute.
 
-In 0.03 s the lamp lifts $1.39\times10^{16} \times 0.03 = 4\times10^{14}$ molecules. The others have come down already. So at most 4 of 10,000 molecules are upstairs at one moment. The lower state stays full, and the gas goes on to take 60 percent as long as the lamp burns. That is why no lamp makes this gas clear.
+In 0.03 s the lamp lifts $1.39\times10^{16} \times 0.03 = 4\times10^{14}$ molecules. The others have come down already. So at most 4 of 10,000 molecules are upstairs at one moment. The lower state stays full, and the gas goes on to take 60 percent as long as the lamp burns. That is why such a lamp does not make this gas clear. Only about 8 of 100 molecules stand on the turning step where this line begins. But meetings fill this step again at once, so the count holds for the whole crowd.
 :::

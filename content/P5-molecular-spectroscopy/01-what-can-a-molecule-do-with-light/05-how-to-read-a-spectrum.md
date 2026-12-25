@@ -47,7 +47,7 @@ A strong dye has $\varepsilon = 10^5$ L/(mol cm) at the top of its band. How lar
 *The same number a second way.* Take a layer with 0.916 for $n\sigma l$, which is $-\ln 0.40$. It lets 40 percent through. Its absorbance is $0.916/2.303 = 0.398$, and $-\log_{10} 0.40 = 0.398$. The two laws agree.
 :::
 
-The disc is only a picture. The wave of green light is a thousand times longer than the molecule, and nothing about the light is as sharp as the edge of a disc. Also, the shadow has no fixed size. It is large at one wavenumber, and one hundredth of a wavenumber beside a sharp line it can be nearly zero. For a narrow line in a thin gas the shadow at the top can be larger than the molecule itself. Chapter 2 asks what the *area below* the whole curve says, and that is the better question.
+The disc is only a picture. The wave of green light is some hundred times longer than the molecule, and nothing about the light is as sharp as the edge of a disc. Also, the shadow has no fixed size. It is large at one wavenumber, and one hundredth of a wavenumber beside a sharp line it can be nearly zero. For a narrow line in a thin gas the shadow at the top can be larger than the molecule itself. Chapter 2 asks what the *area below* the whole curve says, and that is the better question.
 
 ## Left or right? {#sec:wlt-left-or-right}
 
@@ -55,7 +55,7 @@ Now the axis that lies. It may have nanometres, micrometres, wavenumbers, gigahe
 
 - On an axis with wavelengths, rich photons are at the *small* numbers, so on the left.
 - On an axis with frequencies, wavenumbers or energies, rich photons are at the *large* numbers.
-- In an infrared spectrum of practice the wavenumbers run from right to left, from 4000 on the left to 400 on the right. So rich photons are on the left here too. The first machines had a scale of wavelengths, and nobody wanted to turn the old pictures round.
+- In an infrared spectrum of practice the wavenumbers run from right to left, from 4000 on the left to 400 on the right. So rich photons are on the left here too. The first machines had a scale of wavelengths, and the habit stayed.
 
 ::: figure fig:wlt-axis-that-runs-backwards {fig=p5-01-axis-that-runs-backwards width=1}
 The comb of carbon monoxide on three axes, with an arrow that points to more energy. Above, over the wavelength. In the middle, over the wavenumber from right to left, as in practice. Below, over the wavenumber from left to right, as in the pictures of this volume that explain a law. The places are measured [@plyler1960], and the depths and nine places that the table leaves out are calculated.

@@ -49,7 +49,7 @@ The strip with its seven parts, and one part of it enlarged with the small marks
 4. Tear the second sheet into sixteen pieces: fold it four times in the middle, open it, and tear along the folds. Put two pieces into the waste paper. Copy one line of @fig:wlt-lab-cards-on-the-stick onto each of the others.
 
 ::: figure fig:wlt-lab-cards-on-the-stick {fig=p5-01-lab-cards-on-the-stick width=1}
-The fourteen cards. The energies of molecules are those of this chapter, and the O-H stretch is a value for water [@nistwatervib2026]. The two heats are $kT$ for one mole and for one molecule.
+The fourteen cards. The energies of molecules are those of this chapter, and the O-H stretch is a value for water [@nistwatervib2026]. The three heats are $kT$: for one mole at a room and in a flame, and for one molecule at 10 K.
 :::
 
 5. Compute the wavenumber of each card and write it on its back. @eq:wlt-ten-thousand does the micrometres, and a nanometre is a thousandth of one. For gigahertz divide by 29.98. For the others use 8066 cm⁻¹ for each electronvolt and 83.59 cm⁻¹ for each kJ/mol.
@@ -67,7 +67,7 @@ The fourteen cards. The energies of molecules are those of this chapter, and the
 ## What to expect
 
 - The card with the small energy lies near 3.6 cm, and the last one near 24.2 cm. So the first three and a half centimetres of the strip stay empty.
-- Six cards are heats or free photons. They are no job of a molecule but your measuring marks. The pair of ammonia belongs to no heap either: there the nitrogen passes between the three hydrogens (@sec:box-two-wells).
+- Six cards are heats or free photons. They are no job of a molecule but your measuring marks. The bond of iodine is no single job of light either: it is the price of two free atoms. The pair of ammonia belongs to no heap as well: there the nitrogen passes between the three hydrogens (@sec:box-two-wells).
 - The answers for all cards are in the solutions, under @chk:wlt-lab-stick.
 
 ::: check chk:wlt-lab-stick
