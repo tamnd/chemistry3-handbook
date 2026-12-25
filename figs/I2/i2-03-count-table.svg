@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure i2-03-count-table from figs/I2/i2-03-count-table.py, function count_table; fig:cis-count-table -->
-<metadata id="m3-figure">{"name": "i2-03-count-table", "source": "figs/I2/i2-03-count-table.py", "function": "count_table", "labels": ["fig:cis-count-table"], "sha256": "2679a6a788503c89a03023662b1ea2e889e3b834ce9219d1797cd6cf2dfa714f", "kind": "structure", "alt": "A table with five formulas. Beside each one its forms stand as small octahedra, with the number of drawings: four A and two B have 3 and 12, together 15; four A, one B and one C have 6 and 24, together 30; three and three have 8 and 12, together 20; three, two and one have 12, 24 and 24, together 60; two of each have 6, 12, 12, 12, 24 and 24, together 90."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-count-table", "source": "figs/I2/i2-03-count-table.py", "function": "count_table", "labels": ["fig:cis-count-table"], "sha256": "175424f761b0c802c1426ccfeb1b407985c99c50c2aca7f20387386aa6e86df9", "kind": "structure", "alt": "A table with five formulas. Beside each one its forms stand as small octahedra, with the number of drawings: four A and two B have 3 and 12, together 15; four A, one B and one C have 6 and 24, together 30; three and three have 8 and 12, together 20; three, two and one have 12, 24 and 24, together 60; two of each have 6, 12, 12, 12, 24 and 24, together 90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,34 @@
+title: "Finding and Weighing Biomolecules"
+budget: 38
+concepts: [specific-activity, sds-page, peptide-mass-map]
+figures:
+  - b1-13-opening-six-proteins
+  - b1-13-three-views-a-band
+  - b1-13-one-property-one-sieve
+  - b1-13-field-column
+  - b1-13-small-ones-take-longer
+  - b1-13-held-by-charge
+  - b1-13-soup-after-each-sieve
+  - b1-13-check-first-out
+  - b1-13-light-at-280
+  - b1-13-dye-and-line
+  - b1-13-books-of-a-purification
+  - b1-13-check-books
+  - b1-13-soap-makes-rods
+  - b1-13-ladder-line
+  - b1-13-check-read-band
+  - b1-13-spray-of-drops
+  - b1-13-family-of-peaks
+  - b1-13-cut-into-pieces
+  - b1-13-list-against-list
+  - b1-13-check-which-protein
+  - b1-13-what-two-angstrom-means
+  - b1-13-what-a-file-leaves-out
+  - b1-13-room-of-the-gel
+  - b1-13-error-one-band-is-pure
+  - b1-13-problem-lost-activity
+  - b1-13-problem-mixed-family
+  - b1-13-summary-tools
+sims: []
+data: [invented-gel, lysozyme-peaks, ubiquitin-pieces]
+sources: [aebersold2018, fenn1989, guan2015, iarc1994acrylamide, nobelchemistry2002, nobelchemistry2024, omlctryptophan2026, pace1995, pdb101resolution2026, pdb1ubq, uniprotlysozyme2026, uniprotubiquitin2026, wikipediabradfordassay2026, wikipediaenzymeunit2026, wikipedialysozyme2026, wikipedianucleicacidquantitation2026, wikipediapeptidemassfingerprinting2026, wikipediasdspage2026, wikipediasizeexclusion2026, wikipediatrypsin2026]

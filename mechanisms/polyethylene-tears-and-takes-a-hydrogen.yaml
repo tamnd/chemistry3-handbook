@@ -1,0 +1,18 @@
+# A bond in a chain of polyethylene tears, and one of the two new ends takes a hydrogen atom from the middle of a chain nearby.
+# Only a short piece of each chain is drawn.
+id: polyethylene-tears-and-takes-a-hydrogen
+name: a chain of polyethylene tears, and an end takes a hydrogen atom from a chain nearby
+states:
+  - smiles: "[CH3:1][CH2:2][CH2:3][CH2:4][CH2:5][CH3:6].[CH3:7][CH:8]([CH3:9])[H:10]"
+    xy: {1: [0, 0], 2: [0.87, 0.5], 3: [1.73, 0], 4: [2.6, 0.5], 5: [3.46, 0], 6: [4.33, 0.5], 7: [0.87, -3.1], 8: [1.73, -2.6], 9: [2.6, -3.1], 10: [1.73, -1.6]}
+    arrows:
+      - {from: 3-4, to: 3, electrons: 1}
+      - {from: 3-4, to: 4, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][CH2:3].[CH2:4][CH2:5][CH3:6].[CH3:7][CH:8]([CH3:9])[H:10]"
+    xy: {1: [0, 0], 2: [0.87, 0.5], 3: [1.73, 0], 4: [3.2, 0.5], 5: [4.06, 0], 6: [4.93, 0.5], 7: [0.87, -3.1], 8: [1.73, -2.6], 9: [2.6, -3.1], 10: [1.73, -1.6]}
+    arrows:
+      - {from: 3, to: 3-10, electrons: 1}
+      - {from: 8-10, to: 3-10, electrons: 1}
+      - {from: 8-10, to: 8, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][CH2:3][H:10].[CH2:4][CH2:5][CH3:6].[CH3:7][CH:8][CH3:9]"
+    xy: {1: [0, 0], 2: [0.87, 0.5], 3: [1.73, 0], 10: [1.73, -1.0], 4: [3.2, 0.5], 5: [4.06, 0], 6: [4.93, 0.5], 7: [0.87, -3.1], 8: [1.73, -2.6], 9: [2.6, -3.1]}

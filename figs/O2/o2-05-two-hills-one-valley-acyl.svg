@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-05-two-hills-one-valley-acyl from figs/O2/o2-05-two-hills-one-valley-acyl.py, function hills; fig:acy-two-hills -->
-<metadata id="m3-figure">{"name": "o2-05-two-hills-one-valley-acyl", "source": "figs/O2/o2-05-two-hills-one-valley-acyl.py", "function": "hills", "labels": ["fig:acy-two-hills"], "sha256": "953f5e7ee29e5bb66cc646eb0158ab7f0848607e17181f0a6df504283e2dab2f", "kind": "energy-profile", "alt": "Two energy profiles side by side, drawn and not measured. Both start at the same height and have the same first hill, move A, and a valley called middle. Left: the second hill, move L, is lower than the first; a thick arrow leads forward and a thin one back. Right: the second hill is higher than the first; a thick arrow leads back and a thin one forward."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-two-hills-one-valley-acyl", "source": "figs/O2/o2-05-two-hills-one-valley-acyl.py", "function": "hills", "labels": ["fig:acy-two-hills"], "sha256": "36a922961d7cd4ff55662919fd17904be81d90a5ee4227d303dcc085aaf8ef2b", "kind": "energy-profile", "alt": "Two energy profiles side by side, drawn and not measured. Both start at the same height and have the same first hill, move A, and a valley called middle. Left: the second hill, move L, is lower than the first; a thick arrow leads forward and a thin one back. Right: the second hill is higher than the first; a thick arrow leads back and a thin one forward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

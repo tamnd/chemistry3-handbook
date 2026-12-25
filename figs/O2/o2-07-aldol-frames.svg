@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-07-aldol-frames from figs/O2/o2-07-aldol-frames.py, function frames; fig:ald-frames -->
-<metadata id="m3-figure">{"name": "o2-07-aldol-frames", "source": "figs/O2/o2-07-aldol-frames.py", "function": "frames", "labels": ["fig:ald-frames"], "sha256": "55b04eb02e4e931fe0a57f52a93a62e39e8939993548c3ba0e183ce87a0870b3", "kind": "mechanism", "alt": "Four fields. 1: hydroxide takes a proton from the alpha carbon of an orange ethanal, and the C-H pair goes to a C=C bond. 2: the pair comes back from O minus, and the C=C pair of the orange enolate reaches the C=O carbon of a blue ethanal; the pair of that C=O goes to oxygen. 3: a thick new bond joins blue and orange, and O minus takes a proton from water. 4: 3-hydroxybutanal, two blue carbon atoms and two orange ones, and hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-aldol-frames", "source": "figs/O2/o2-07-aldol-frames.py", "function": "frames", "labels": ["fig:ald-frames"], "sha256": "db180edae08304252110ad91997af90b5879e71cffcb296dc8d2403d29f2fd8f", "kind": "mechanism", "alt": "Four fields. 1: hydroxide takes a proton from the alpha carbon of an orange ethanal, and the C-H pair goes to a C=C bond. 2: the pair comes back from O minus, and the C=C pair of the orange enolate reaches the C=O carbon of a blue ethanal; the pair of that C=O goes to oxygen. 3: a thick new bond joins blue and orange, and O minus takes a proton from water. 4: 3-hydroxybutanal, two blue carbon atoms and two orange ones, and hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

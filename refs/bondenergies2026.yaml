@@ -6,3 +6,5 @@ url: https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/
 accessed: 2026-12-23
 open: true
 note: "For the energy of a single bond between two carbon atoms, 347 kJ/mol. The page gives no year. Licence CC BY-NC-SA 4.0."
+uses:
+  M1/08: "The mean bond energies of the double and the single bond between two carbon atoms, for the first guess of the heat of growth, and the bonds of nitrogen, carbon dioxide and ethyne in a problem."
