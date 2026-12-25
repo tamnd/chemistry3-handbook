@@ -101,11 +101,11 @@ $1 + \sqrt K = 12$, so $K = 121$.
 
 With $w_0$ molecules of water for each unit at the start, the water is $p + w_0$ at equilibrium:
 $$ K = \frac{p\,(p + w_0)}{(1-p)^2}. $$
-For $w_0 = 0$ this is @eq:stg-closed. With $K = 121$ and $w_0 = 1$ it becomes $120p^2 - 243p + 121 = 0$. The solution below 1 is $p = 0.883$, and the mean length is 8.5 units. The water has cost a third of the length.
+For $w_0 = 0$ this is @eq:stg-closed. With $K = 121$ and $w_0 = 1$ it becomes $120p^2 - 243p + 121 = 0$. The solution below 1 is $p = 0.883$, and the mean length is 8.5 units. The water has cost more than a quarter of the length.
 :::
 
 ::: solution exr:stg-name-the-moves
-First comes the addition: the oxygen with the minus charge attacks the carbon atom of the last C=O of the right chain. The two electrons of the C=O go to its oxygen. Now this carbon has four partners. Then comes the leaving: the C=O forms again, and the end with the two carbon atoms goes out as $\ce{HOCH2CH2O-}$. It takes a proton and is ethane-1,2-diol.
+First comes the addition: the oxygen with the minus charge attacks the carbon atom of the last C=O of the left chain. The two electrons of the C=O go to its oxygen. Now this carbon has four partners. Then comes the leaving: the C=O forms again, and the end with the two carbon atoms goes out as $\ce{HOCH2CH2O-}$. It takes a proton and is ethane-1,2-diol.
 
 In the second step the attacker itself can leave again. Then nothing has changed. The attack can also go to a C=O in the middle of the other chain. Then a long piece leaves, and two chains have exchanged their tails. The number of molecules stays the same, and so does the mean length.
 :::
@@ -127,7 +127,7 @@ To the buyer: "These 12 ends made the chains twice as long. You do not buy react
 | 3.5 | 135.9 | 7.4 |
 | 5 | 139.9 | 7.1 |
 
-At the start this batch has the longer chains, 81 units against 57. At the end the batch of the lab has them, 144 against 140. The difference at the end is less than two steps of the reading. In five hours the batch of the lab closed $17.7 - 7.0 = 10.7$ links for 1000 units, and this one 5.2.
+At the start this batch has the longer chains, 81 units against 57. At the end the batch of the lab has them, 144 against 140. The two last masses, 13,103 and 12,737 g/mol, are neighbours on the ladder of the readings. In five hours the batch of the lab closed $17.7 - 7.0 = 10.7$ links for 1000 units, and this one 5.1.
 
 The numbers do not settle the question. The two batches started with different lengths, so one of them had more free ends to work with. A fair test starts both from the same sample, or compares them at the same length.
 :::
