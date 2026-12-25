@@ -1,0 +1,57 @@
+# E2, chapter 9. Twelve grains of clay meet one after the other, first without the salt and then with it. The places and the order of the
+# meetings are invented. The still picture is figs/E2/e2-09-grains.py (salt_makes_them_meet).
+inputs:
+  - key: salt
+    label: {en: "Salt: 0 none, 1 added", vi: "Muối: 0 không có, 1 đã thêm"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: n
+    label: {en: "Meetings so far", vi: "Số lần gặp nhau"}
+    min: 0
+    max: 11
+    step: 1
+    start: 1
+readout:
+  - key: pieces
+    label: {en: "Pieces in the water", vi: "Số mảnh trong nước"}
+    unit: ""
+    digits: 0
+  - key: most
+    label: {en: "Grains in the largest piece", vi: "Số hạt trong mảnh lớn nhất"}
+    unit: ""
+    digits: 0
+say:
+  still:
+    en: "Twelve grains, each with a cloud of positive ions around it. Let two of them meet."
+    vi: "Mười hai hạt, quanh mỗi hạt là một đám ion dương. Hãy cho hai hạt gặp nhau."
+  part:
+    en: "Their clouds touch first, and the two grains part. After all these meetings there are still twelve pieces."
+    vi: "Hai đám ion chạm nhau trước, và hai hạt tách ra. Sau tất cả các lần gặp này vẫn còn mười hai mảnh."
+  ready:
+    en: "The ions of the salt sit on the grains, and the clouds are gone. Now let them meet."
+    vi: "Các ion của muối bám trên hạt, và các đám ion đã mất. Bây giờ hãy cho chúng gặp nhau."
+  grow:
+    en: "Two pieces that meet stay together. Each meeting leaves one piece less."
+    vi: "Hai mảnh gặp nhau thì dính lại. Mỗi lần gặp làm bớt đi một mảnh."
+  one:
+    en: "One loose floc with water in its gaps. Eleven meetings were enough for twelve grains."
+    vi: "Một bông cặn xốp có nước trong các khe. Mười một lần gặp là đủ cho mười hai hạt."
+# By hand: each meeting joins two pieces to one, so 12 - n are left. Six pairs form first; three meetings of pairs give fours, so after
+# 7 meetings the largest piece has 4 grains; the tenth meeting joins two fours to 8, and the last one gives 12.
+checks:
+  - in: {salt: 0, n: 0}
+    out: {pieces: 12, most: 1, say: still}
+  - in: {salt: 0, n: 11}
+    out: {pieces: 12, most: 1, say: part}
+  - in: {salt: 1, n: 0}
+    out: {pieces: 12, most: 1, say: ready}
+  - in: {salt: 1, n: 6}
+    out: {pieces: 6, most: 2, say: grow}
+  - in: {salt: 1, n: 7}
+    out: {pieces: 5, most: 4, say: grow}
+  - in: {salt: 1, n: 10}
+    out: {pieces: 2, most: 8, say: grow}
+  - in: {salt: 1, n: 11}
+    out: {pieces: 1, most: 12, say: one}

@@ -1,0 +1,68 @@
+# F7, chapter 14. Iodine heptafluoride, two turns, and the places of the atoms at the start. The still picture is figs/F7/f7-14-problem-seven-fluorines.py.
+# The checks: the turns are matrices in Python, and the number is the distance of the worst atom from the nearest place.
+uses: space
+inputs:
+  - key: spin
+    label: {en: "Turn about the upright axis, degrees", vi: "Quay quanh trục đứng, độ"}
+    min: 0
+    max: 360
+    step: 12
+    start: 0
+  - key: fold
+    label: {en: "Before it: turn about the bond to atom 3, degrees", vi: "Trước đó: quay quanh liên kết tới nguyên tử 3, độ"}
+    min: 0
+    max: 360
+    step: 30
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 22
+readout:
+  - key: gap
+    label: {en: "Worst atom from the nearest place, Å", vi: "Nguyên tử tệ nhất cách chỗ gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start. Broken circles mark the seven places. Look for the turns that fit, and count them."
+    vi: "Lúc đầu. Các vòng tròn nét đứt đánh dấu bảy chỗ. Hãy tìm những phép quay khớp và đếm chúng."
+  round:
+    en: "It fits. The five atoms of the belt have moved on."
+    vi: "Khớp rồi. Năm nguyên tử của vành đai đã dời chỗ."
+  over:
+    en: "It fits, and the two atoms on the axis have changed places."
+    vi: "Khớp rồi, và hai nguyên tử trên trục đã đổi chỗ."
+  wrong:
+    en: "Not every atom lies on a place. This turn is no move."
+    vi: "Không phải mọi nguyên tử đều nằm ở một chỗ. Phép quay này không phải là một phép dời."
+checks:
+  - in: {spin: 0, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
+  - in: {spin: 72, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: round}
+  - in: {spin: 36, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 1.143362879187, say: wrong}
+  - in: {spin: 144, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}
+  - in: {spin: 36, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 1.143362879187, say: wrong}
+  - in: {spin: 0, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}
+  - in: {spin: 288, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: round}
+  - in: {spin: 120, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0.769273256026, say: wrong}
+  - in: {spin: 0, fold: 90, turn: 24, tilt: 16}
+    out: {gap: 1.537819669777, say: wrong}
+  - in: {spin: 360, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
+  - in: {spin: 216, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}

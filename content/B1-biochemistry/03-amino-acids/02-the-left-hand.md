@@ -49,7 +49,7 @@ L-serine and L-cysteine have the same shape. The numbers are the ranks of the *R
 A chain can be made of L or of D. The energy is the same for a molecule and for its mirror image. So why not both, as they come?
 
 Count what would happen. Lysozyme has 129 amino acids, and 12 of them are glycine. That leaves 117 centres with a choice. If each of them could be L or D by chance, the same list of side chains would give
-$$ 2^{117} = 1.7 \times 10^{35} $$
+$$ 2^{117} = \qty{1.7}{} \times 10^{35} $$
 different molecules. (Isoleucine and threonine have a second centre in the side chain, which makes it even more.) One gram of lysozyme has only about $4 \times 10^{19}$ molecules. No two of them would be the same, and no two would fold in the same way.
 
 *With one hand, one list gives one molecule.* That is the reason to use only one. It is not a reason to use the left one. Why life took L and not D is an open question, and the notes of this chapter come back to it.

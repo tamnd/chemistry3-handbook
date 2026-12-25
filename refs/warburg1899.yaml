@@ -1,0 +1,12 @@
+key: warburg1899
+type: article
+authors: [Emil Warburg]
+title: "Ueber das Verhalten sogenannter unpolarisirbarer Elektroden gegen Wechselstrom"
+journal: "Annalen der Physik"
+year: 1899
+doi: 10.1002/andp.18993030302
+accessed: 2026-12-24
+open: false
+note: "Only the title record was read. The book uses the title and the year."
+uses:
+  P7/11: "The origin of the name of the Warburg impedance."

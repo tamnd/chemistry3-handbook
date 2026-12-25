@@ -8,7 +8,6 @@ accessed: 2026-12-22
 open: true
 note: First aid for the eyes, with at least 15 to 20 minutes of water. The page has no date, so the year is the year of reading.
 uses:
-  B1/07: "First aid for vinegar in an eye, in the lab with an apple."
   A1/02: "First aid for sand or salt water in an eye, in the lab with salt and sand."
   A1/03: "First aid for the eye, in the lab with three saucers."
   A1/07: "First aid for the eye and the skin, on the supervised page."
@@ -20,6 +19,9 @@ uses:
   A2/05: "Rinse the eye at once and for at least 15 to 20 minutes, in the lab with red water."
   B1/03: "First aid for vinegar in an eye, in the lab with milk."
   B1/05: "First aid for the eye, in the lab with glasses of egg white."
+  B1/07: "First aid for vinegar in an eye, in the lab with an apple."
+  E2/09: "First aid for vinegar in an eye, in the lab with milk."
+  F5/00: "First aid for the eye, on the page with the rules."
   F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
   F6/00: "Water in the eye for 15 to 20 minutes and a call, on the safety page."
   F6/03: "First aid for the eye, in the lab with red cabbage."
@@ -33,6 +35,8 @@ uses:
   P7/01: "First aid for the eye in the home lab."
   P7/02: "First aid for salt water in an eye, in the lab with the stack of coins and foil."
   P7/07: "First aid for vinegar in an eye, in the home lab with seven resistors."
+  P7/12: "First aid for the eye, in the lab with four clips."
+  P7/13: "First aid for the liquid of a battery in an eye, in the lab with one AA cell."
   S1/09: First aid for a grain in an eye, in the lab with closed jars.
   S14/10: First aid when oil gets into an eye.
   S14/12: What to do when a grain or a drop gets into an eye in the home lab.
