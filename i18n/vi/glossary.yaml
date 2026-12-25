@@ -8339,3 +8339,228 @@ entries:
     home: Q1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: molar flux
+    vi: mật độ dòng mol
+    home: T2
+    source: choice of this project
+    note: "moles that cross one square metre in one second. No textbook was opened for this term yet"
+  - en: "Fick's law"
+    vi: định luật Fick
+    home: T2
+    source: choice of this project
+    note: "the flux goes down the slope of the concentration. No textbook was opened for this term yet"
+  - en: transport by flow
+    vi: sự mang đi theo dòng chảy
+    home: T2
+    source: choice of this project
+    note: "what a moving fluid takes along. No textbook was opened for this term yet"
+  - en: shear stress
+    vi: ứng suất cắt
+    home: T2
+    source: choice of this project
+    note: "the force of a layer on its neighbour, for each square metre; also the flux of momentum. No textbook was opened for this term yet"
+  - en: shell balance
+    vi: cân bằng trên lớp mỏng
+    home: T2
+    source: choice of this project
+    note: "an account for a layer as thin as you like. No textbook was opened for this term yet"
+  - en: laminar flow
+    vi: chảy tầng
+    home: T2
+    source: choice of this project
+    note: "layers slide over each other and do not mix. No textbook was opened for this term yet"
+  - en: settling velocity
+    vi: vận tốc lắng
+    home: T2
+    source: choice of this project
+    note: "the last, steady speed of a grain that sinks. No textbook was opened for this term yet"
+  - en: shear thinning
+    vi: loãng khi trượt
+    home: T2
+    source: choice of this project
+    note: "a fluid that runs more easily when it is pushed faster. No textbook was opened for this term yet"
+  - en: heat flux
+    vi: mật độ dòng nhiệt
+    home: T2
+    source: choice of this project
+    note: "heat that crosses one square metre in one second. No textbook was opened for this term yet"
+  - en: thermal conductivity
+    vi: độ dẫn nhiệt
+    home: T2
+    source: choice of this project
+    note: "the heat flux for a slope of one kelvin for each metre. No textbook was opened for this term yet"
+  - en: thermal resistance
+    vi: nhiệt trở
+    home: T2
+    source: choice of this project
+    note: "the difference of temperature for one watt on one square metre. No textbook was opened for this term yet"
+  - en: thermal diffusivity
+    vi: hệ số khuếch tán nhiệt
+    home: T2
+    source: choice of this project
+    note: "the partner of the diffusion coefficient for heat. No textbook was opened for this term yet"
+  - en: still film
+    vi: màng đứng yên
+    home: T2
+    source: choice of this project
+    note: "a layer as if at rest at a wall; a way to write a number. No textbook was opened for this term yet"
+  - en: Stefan flow
+    vi: dòng Stefan
+    home: T2
+    source: choice of this project
+    note: "the drift of a gas that one substance makes when it leaves alone. No textbook was opened for this term yet"
+  - en: equilibrium at the boundary
+    vi: cân bằng tại mặt phân cách
+    home: T2
+    source: choice of this project
+    note: "at the boundary itself the two phases are at rest with each other. No textbook was opened for this term yet"
+  - en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
+    home: T2
+    source: choice of this project
+    note: "the heat flux for one kelvin between a wall and a fluid. No textbook was opened for this term yet"
+  - en: mass transfer coefficient
+    vi: hệ số truyền khối
+    home: T2
+    source: choice of this project
+    note: "the molar flux for a difference of concentration of one. No textbook was opened for this term yet"
+  - en: Reynolds number
+    vi: số Reynolds
+    home: T2
+    source: choice of this project
+    note: "inertia against viscosity. No textbook was opened for this term yet"
+  - en: turbulent flow
+    vi: chảy rối
+    home: T2
+    source: choice of this project
+    note: "eddies of many sizes mix the fluid. No textbook was opened for this term yet"
+  - en: dimensionless number
+    vi: số không thứ nguyên
+    home: T2
+    source: choice of this project
+    note: "a number without a unit that two sizes of a thing can share. No textbook was opened for this term yet"
+  - en: analogy of the three fluxes
+    vi: sự tương tự của ba dòng truyền
+    home: T2
+    source: choice of this project
+    note: "momentum, heat and molecules follow one curve. No textbook was opened for this term yet"
+  - en: wet-bulb temperature
+    vi: nhiệt độ bầu ướt
+    home: T2
+    source: choice of this project
+    note: "the temperature of a wet cloth in a stream of air. No textbook was opened for this term yet"
+  - en: friction factor
+    vi: hệ số ma sát
+    home: T2
+    source: choice of this project
+    note: "the drop of pressure as a pure number. No textbook was opened for this term yet"
+  - en: pump curve
+    vi: đường đặc tính bơm
+    home: T2
+    source: choice of this project
+    note: "the head of a pump against its flow. No textbook was opened for this term yet"
+  - en: cavitation
+    vi: sự xâm thực
+    home: T2
+    source: choice of this project
+    note: "bubbles of vapour that form and fall in where the pressure is low. No textbook was opened for this term yet"
+  - en: packed bed
+    vi: tầng hạt cố định
+    home: T2
+    source: choice of this project
+    note: "grains that lie still in a vessel with a fluid between them. No textbook was opened for this term yet"
+  - en: fluidized bed
+    vi: tầng sôi
+    home: T2
+    source: choice of this project
+    note: "grains that a stream carries, so that they move like a liquid. No textbook was opened for this term yet"
+  - en: counter-current flow
+    vi: dòng ngược chiều
+    home: T2
+    source: choice of this project
+    note: "two streams that pass each other in opposite directions. No textbook was opened for this term yet"
+  - en: overall coefficient
+    vi: hệ số truyền nhiệt tổng
+    home: T2
+    source: choice of this project
+    note: "all resistances between two fluids in one number. No textbook was opened for this term yet"
+  - en: logarithmic mean difference
+    vi: hiệu nhiệt độ trung bình logarit
+    home: T2
+    source: choice of this project
+    note: "the right mean of the two differences at the ends. No textbook was opened for this term yet"
+  - en: transfer unit
+    vi: đơn vị truyền
+    home: T2
+    source: choice of this project
+    note: "a piece of a machine that uses up one mean difference. No textbook was opened for this term yet"
+  - en: fouling
+    vi: sự bám cặn
+    home: T2
+    source: choice of this project
+    note: "dirt that grows on a wall and holds heat back. No textbook was opened for this term yet"
+  - en: vapour-liquid diagram
+    vi: giản đồ hơi-lỏng
+    home: T2
+    source: choice of this project
+    note: "the share in the vapour against the share in the liquid. No textbook was opened for this term yet"
+  - en: relative volatility
+    vi: độ bay hơi tương đối
+    home: T2
+    source: choice of this project
+    note: "how much more of one substance than of the other goes into the vapour. No textbook was opened for this term yet"
+  - en: reflux ratio
+    vi: tỉ số hồi lưu
+    home: T2
+    source: choice of this project
+    note: "liquid that goes back divided by the product that leaves. No textbook was opened for this term yet"
+  - en: operating line
+    vi: đường làm việc
+    home: T2
+    source: choice of this project
+    note: "the account between two stages, drawn as a line. No textbook was opened for this term yet"
+  - en: minimum reflux
+    vi: hồi lưu tối thiểu
+    home: T2
+    source: choice of this project
+    note: "the reflux at which the column would need endless stages. No textbook was opened for this term yet"
+  - en: stage efficiency
+    vi: hiệu suất bậc
+    home: T2
+    source: choice of this project
+    note: "what a real tray does, as a share of an ideal stage. No textbook was opened for this term yet"
+  - en: absorption of a gas
+    vi: sự hấp thụ khí
+    home: T2
+    source: choice of this project
+    note: "a liquid takes a gas out of a mixture; hấp phụ is adsorption. No textbook was opened for this term yet"
+  - en: flooding
+    vi: sự sặc
+    home: T2
+    source: choice of this project
+    note: "the gas holds the liquid up, and the tower fills. No textbook was opened for this term yet"
+  - en: filter cake
+    vi: bánh lọc
+    home: T2
+    source: choice of this project
+    note: "the solid that lies on a filter. No textbook was opened for this term yet"
+  - en: drying curve
+    vi: đường cong sấy
+    home: T2
+    source: choice of this project
+    note: "the speed of drying against the water that is left. No textbook was opened for this term yet"
+  - en: least work of a separation
+    vi: công tách tối thiểu
+    home: T2
+    source: choice of this project
+    note: "what the second law asks for, whatever the machine. No textbook was opened for this term yet"
+  - en: concentration polarization
+    vi: phân cực nồng độ
+    home: T2
+    source: choice of this project
+    note: "salt that gathers before a membrane. No textbook was opened for this term yet"
+  - en: breakthrough curve
+    vi: đường cong thoát
+    home: T2
+    source: choice of this project
+    note: "what comes out of a bed against time. No textbook was opened for this term yet"
