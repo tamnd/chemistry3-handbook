@@ -1,0 +1,85 @@
+# P7, chapter 13. What does a faster step, another resistance or another ceiling do to the curve of the fuel cell? Fit of the chapter with three losses:
+# 1.18 V at rest, 0.7514 V at 1 A/cm² without the other losses, 84.3 mV for a factor of ten, 0.0343 ohm cm², ceiling 2.4 A/cm². The grey line is the
+# cell itself. The still picture is figs/P7/p7-13-fuel-cell-dial.py.
+inputs:
+  - key: fast
+    label: {en: "Faster step, as a power of ten", vi: "Bước phản ứng nhanh hơn, là luỹ thừa của mười"}
+    min: 0
+    max: 2
+    step: 0.25
+    start: 0
+  - key: res
+    label: {en: "Resistance, times the measured one", vi: "Điện trở, gấp mấy lần giá trị đo được"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+  - key: top
+    label: {en: "Ceiling of the current, A/cm²", vi: "Trần của dòng, A/cm²"}
+    min: 1.2
+    max: 4
+    step: 0.1
+    start: 2.4
+readout:
+  - key: volt
+    label: {en: "Voltage at 1 A/cm²", vi: "Điện áp ở 1 A/cm²"}
+    unit: V
+    digits: 3
+  - key: step
+    label: {en: "The step takes", vi: "Bước phản ứng lấy"}
+    unit: mV
+    digits: 0
+  - key: walk
+    label: {en: "The resistance takes", vi: "Điện trở lấy"}
+    unit: mV
+    digits: 0
+  - key: way
+    label: {en: "The way takes", vi: "Quãng đường tới lấy"}
+    unit: mV
+    digits: 0
+  - key: power
+    label: {en: "Largest power", vi: "Công suất lớn nhất"}
+    unit: "W/cm²"
+    digits: 2
+say:
+  same:
+    en: "This is the fuel cell of the text. Move one slider at a time."
+    vi: "Đây là pin nhiên liệu trong bài. Hãy kéo từng thanh trượt một."
+  step:
+    en: "A faster step lifts the whole line by the same amount. The shape stays."
+    vi: "Bước nhanh hơn nâng cả đường lên một lượng như nhau. Hình dạng giữ nguyên."
+  walk:
+    en: "Another resistance turns the line. Near zero current nothing changes."
+    vi: "Điện trở khác làm đường xoay đi. Gần dòng bằng không thì không có gì thay đổi."
+  way:
+    en: "Another ceiling moves the end of the line. The beginning stays where it was."
+    vi: "Trần khác làm dời phần cuối của đường. Phần đầu vẫn ở chỗ cũ."
+  more:
+    en: "Two or three changes at once. Could you still tell from the line which ones?"
+    vi: "Hai hay ba thay đổi cùng lúc. Nhìn đường này bạn còn nhận ra đó là những thay đổi nào không?"
+# By hand for the start: 1.18 - 0.7514 = 428.6 mV, 34.3 mV, and 84.3 mV times lg(2.4 / 1.4) = 84.3 times 0.2341 = 19.7 mV; 1.18 V less 482.6 mV is 0.697 V.
+checks:
+  - in: {fast: 0, res: 1, top: 2.4}
+    out: {volt: 0.697366785731387, step: 428.59999999999997, walk: 34.3, way: 19.733214268612922, power: 1.223746252285689, say: same}
+  - in: {fast: 1, res: 1, top: 2.4}
+    out: {volt: 0.7816667857313869, step: 344.3, walk: 34.3, way: 19.733214268612922, power: 1.4116445165081528, say: step}
+  - in: {fast: 0, res: 2, top: 2.4}
+    out: {volt: 0.663066785731387, step: 428.59999999999997, walk: 68.6, way: 19.733214268612922, power: 1.0601314419704304, say: walk}
+  - in: {fast: 0, res: 1, top: 1.2}
+    out: {volt: 0.6515018495926588, step: 428.59999999999997, walk: 34.3, way: 65.59815040734117, power: 0.6828850215342656, say: way}
+  - in: {fast: 2, res: 0, top: 4}
+    out: {volt: 0.9094676645039202, step: 260, walk: 0, way: 10.532335496079682, power: 2.8936073673877574, say: more}
+  - in: {fast: 2, res: 0, top: 1.2}
+    out: {volt: 0.8544018495926587, step: 260, walk: 0, way: 65.59815040734117, power: 0.9184954531020514, say: more}
+  - in: {fast: 0, res: 3, top: 1.2}
+    out: {volt: 0.5829018495926588, step: 428.59999999999997, walk: 102.89999999999999, way: 65.59815040734117, power: 0.5981278559063762, say: more}
+  - in: {fast: 0, res: 3, top: 4}
+    out: {volt: 0.6379676645039203, step: 428.59999999999997, walk: 102.89999999999999, way: 10.532335496079682, power: 1.0694024435953853, say: more}
+  - in: {fast: 2, res: 3, top: 4}
+    out: {volt: 0.8065676645039203, step: 260, walk: 102.89999999999999, way: 10.532335496079682, power: 1.5660349383612235, say: more}
+  - in: {fast: 0, res: 1.25, top: 2.4}
+    out: {volt: 0.688791785731387, step: 428.59999999999997, walk: 42.875, way: 19.733214268612922, power: 1.181916400683281, say: walk}
+  - in: {fast: 0, res: 1, top: 2.2}
+    out: {volt: 0.6949087470485027, step: 428.59999999999997, walk: 34.3, way: 22.191252951497212, power: 1.1411368003368403, say: way}
+  - in: {fast: 0.25, res: 3, top: 1.2}
+    out: {volt: 0.6039768495926588, step: 407.525, walk: 102.89999999999999, way: 65.59815040734117, power: 0.6213171786170183, say: more}
