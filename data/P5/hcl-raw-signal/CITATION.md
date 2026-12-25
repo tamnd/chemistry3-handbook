@@ -1,6 +1,6 @@
 # Citation
 
-Computed for this book with `fetch.py`. No machine wrote these signals, and there is no source to fetch.
+Computed for this book with `fetch.py`, with the standard library of Python only. No machine wrote these signals, and there is no source to fetch.
 
 ## What the numbers are
 
@@ -10,9 +10,10 @@ One reading is taken for each wave of a red line with 15,798 waves in a centimet
 
 | File | What it holds |
 | --- | --- |
+| `extract/lines.csv` | the 48 lines from which the signal is computed: P or R, the number J of the lower state, the kind of chlorine, the place in cm⁻¹ and the absorbance at the middle of the line; written with `figs/P5/_p5_12.py` |
 | `extract/raw.csv` | the number of the reading, the signal with the gas and the signal of the empty tube, in millionths of the spike of the empty tube, 65,536 rows |
 | `extract/spectra.csv` | the absorbance in thousandths at 22 places around 2925 cm⁻¹, from the first 8192, 16,384, 32,768 and 65,536 readings, with a soft end |
-| `extract/quiet.csv` | the absorbance in hundred-thousandths at 20 places without a line, from half of the readings, for one scan and for the mean of sixteen |
+| `extract/quiet.csv` | the absorbance in hundred-thousandths at 100 places without a line, from 2400 to 2499 cm⁻¹, from half of the readings, for one scan and for the mean of sixteen |
 
 ## Uncertainty
 

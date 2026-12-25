@@ -4,15 +4,20 @@ import csv
 import os
 
 from _p5_10 import FULL, GREY, INK, ROOT, SHAKE, Graph, W, figure, page, say, says
-from _p5_12 import STEP
+from _p5_12 import STEP, hcl
 
 H = 3.0
 with open(os.path.join(ROOT, "hcl-raw-signal", "extract", "raw.csv"), encoding="utf-8") as _f:
     GAS = [int(r["gas"]) for r in csv.DictReader(_f)]
+with open(os.path.join(ROOT, "hcl-raw-signal", "extract", "lines.csv"), encoding="utf-8") as _f:
+    LINES = [(float(r["wavenumber"]), float(r["absorbance"])) for r in csv.DictReader(_f)]
+# the data set has the same lines as the figures
+assert len(LINES) == len(hcl())
+assert all(abs(a - p) < 1e-4 and abs(b - h) < 1e-6 for (a, b), (*_, p, h) in zip(LINES, sorted(hcl(), key=lambda v: v[3]), strict=True))
 
 
 @figure("p5-12-data-raw-hcl", size=(FULL, H), kind="graph",
-        alt="Left of a break the spike of the signal with gas, 998,325 high. Right of it the rest, a thousand times finer: packets of waves that get lower and lower up to 4.15 centimetres. Marks show the four ways 0.52, 1.04, 2.07 and 4.15 centimetres.")
+        alt="Left of a break the spike of the signal with gas, 998,331 high. Right of it the rest, a thousand times finer: packets of waves that get lower and lower up to 4.15 centimetres. Marks show the four ways 0.52, 1.04, 2.07 and 4.15 centimetres.")
 def draw(c):
     page(c, FULL, H)
     a = Graph(c, (1.5, 1.1, 2.7, 5.9), (0, 12), (-600, 1040))
