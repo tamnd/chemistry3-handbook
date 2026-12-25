@@ -14,7 +14,7 @@ Left: two sentences that lean on each other. You can walk round for ever, and no
 
 You can hear this circle in many lessons, and in some books. Test a sentence with "because" in it like this. Take the word "soft" out and write the definition in its place. "Mercury holds iodide firmly because its constants rise from fluoride to iodide." Now you see it.
 
-There is a way out of the circle. Bring something from outside: the charge, the size, the loose cloud, the heat. Each of them can be measured or computed without one look at a halide in water. Then the sentence can be wrong, and that is what makes it worth something. In @fig:hsb-cloud it *was* wrong, for tin and lead.
+There is a way out of the circle. Bring something from outside: the charge, the size, the loose cloud. Each of them can be measured or computed without one look at a halide in water. Then the sentence can be wrong, and that is what makes it worth something. In @fig:hsb-cloud it *was* wrong, for tin and lead. (The heats of the last section do not help here. They are heats of steps with halides, so they stay inside the circle.)
 
 ## We count the guesses {#sec:hsb-count}
 
@@ -38,9 +38,9 @@ Remember what a constant asks. It asks how much better than *water* a halide is.
 The first constant of zinc(II) with iodide in eight liquids, collected in one paper of 2018 from older measurements. DMSO is dimethyl sulfoxide, DMA is dimethylacetamide and HMPA is hexamethylphosphoramide. The metal and the partner are the same in all eight.
 :::
 
-Zinc and iodide are the same everywhere, and the constant goes from 0.03 in water to 30,000 in acetonitrile, a factor of a million [@persson2018]. In water one would write "zinc does not care for iodide". In acetonitrile one would write the opposite.
+Zinc and iodide are the same everywhere, and the constant goes from 0.03 in water to 30,000 in acetonitrile, a factor of a million [@persson2018]. (The paper has $\log K_1 = -1.52$ for water, and our table in @sec:hsb-lab-question has $-2.04$. They are two different collections, and only ours was carried to an ionic strength of 0. In this figure all eight numbers come from the paper.) In water one would write "zinc does not care for iodide". In acetonitrile one would write the opposite.
 
-It can turn an order round as well. Cadmium counts as soft. In water it holds the heavier halides a little better, as you saw. A group in Tokyo measured cadmium in three other liquids, dimethyl sulfoxide, dimethylformamide and propylene carbonate. There the constants with four halides fall: chloride above bromide, bromide above iodide [@matsuura1976]. (We read the abstract only.) In these liquids cadmium behaves like a hard ion.
+It can turn an order round as well. Cadmium counts as soft. In water it holds the heavier halides a little better, as you saw. A group in Tokyo measured cadmium in three other liquids, dimethyl sulfoxide, dimethylformamide and propylene carbonate. They compared the constants for taking up three or four halide ions of one kind together. These fall from chloride to bromide to iodide [@matsuura1976]. In these liquids cadmium behaves like a hard ion. (Be careful with this comparison. Our numbers for water are for the first halide only. We read the abstract of the paper and not the paper, and the abstract says that in dimethyl sulfoxide it was hard to tell which complexes are there.)
 
 Why should this be? One part of the answer is again the water. It has hydrogen atoms that hold on to a small halide more firmly than to a large one. In water a chloride has to give up more than an iodide before it can come to the metal. In a liquid that has no such hydrogen atoms, chloride is freer to go. So a piece of the "softness" of cadmium was never in the cadmium. It was in the water.
 

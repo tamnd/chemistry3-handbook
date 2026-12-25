@@ -75,9 +75,9 @@ $$\ce{MO(s) + H+ + HS^- <=> MS(s) + H2O}$$
 | nickel(II) | 23.5 | silver(I) | 48.8 |
 | cobalt(II) | 24.7 | | |
 
-(These are our own sums from the same data file. Silver is counted for one sulfur, that is, two silver ions.)
+(These are our own sums from the same data file. Silver is counted for one sulfur, that is, two silver ions. For manganese and iron(II) the file has no simple oxide, so we took the hydroxide, $\ce{Mn(OH)2}$ or $\ce{Fe(OH)2}$. There two water molecules stand on the right instead of one.)
 
-All the numbers are positive. By themselves they would say "every metal takes sulfur". This is no news about metals. It says something about water, in which the oxygen ends up, and it is the same for all of them. Look at the *differences*. Between manganese and mercury there are 27 powers of ten. The order of the list is nearly the order that you know: tin and manganese at one end, mercury and silver at the other.
+All the numbers are positive. By themselves they would say "every metal takes sulfur". This is no news about metals. It says something about water, in which the oxygen ends up, and it is the same for all of them. Look at the *differences*, and only at the large ones. A sulfide can be a solid of more than one form, and each form has its own number. For the green and the pink form of manganese sulfide they lie 3 powers of ten apart, for three forms of nickel sulfide 7. So nobody should make a rule from nickel and cobalt in this list. But between manganese and mercury there are 27 powers of ten. The order of the list is nearly the order that you know: tin and manganese at one end, mercury and silver at the other.
 
 This also answers the breakfast. For silver we can compute how the two partners compare that both stand on the table: $\ce{2AgCl(s) + HS^- <=> Ag2S(s) + 2Cl^- + H+}$ has a constant of about $10^{16.7}$. A trace of sulfur is enough, and any amount of salt does not turn it back.
 

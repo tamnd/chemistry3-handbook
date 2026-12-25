@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. One power of ten in a constant is 5.71 kJ/mol at 25 °C. All constants are for an ionic strength of 0. The problems are for paper. None of them asks you to mix, heat or buy anything.
+One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. One power of ten in a constant is 5.71 kJ/mol at 25 °C. All constants are for an ionic strength of 0, if nothing else is said. The problems are for paper. None of them asks you to mix, heat or buy anything.
 
 ## First steps
 
@@ -152,7 +152,7 @@ Here are all our values for fluoride. Charge 1+: −0.20 and 0.40. Charge 2+: ma
 Zinc(II) and iodide meet in water, or they meet in acetonitrile. @fig:hsb-cycle shows a closed way: the two ions join in water; or they are carried into acetonitrile, join there, and the product is carried back.
 
 1. The Gibbs energy does not care for the way. Write the equation that follows.
-2. Compute both steps from $\log K_1 = -1.52$ in water and $4.5$ in acetonitrile. What is the sum of the carrying steps?
+2. Compute both steps from $\log K_1 = -1.52$ in water and $4.5$ in acetonitrile. (Both are from the paper behind @fig:hsb-solvent. The table of this chapter has $-2.04$ for water, because it was carried to an ionic strength of 0. For a difference take both numbers from one collection.) What is the sum of the carrying steps?
 3. Three things are carried. Name them. The sum of their energies follows from question 2. Do the single ones?
 4. **Which measurement would show that it is the liquid, and not the bond, that makes the difference?** Say what you would measure and which result would speak for it.
 :::

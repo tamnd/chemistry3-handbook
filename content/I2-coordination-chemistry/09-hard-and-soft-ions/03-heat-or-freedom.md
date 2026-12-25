@@ -104,7 +104,7 @@ From fluoride to iodide the push grows by 67.6 kJ/mol. The heat brings 75.5, and
 
 Two pairs, both strong, one by heat and one by freedom. Nobody who sees only the constants at 25 °C can tell them apart. Is there a way to see it from outside?
 
-There is, and it needs a heater. A step that gives heat becomes weaker in warm water, and a step that takes in heat becomes stronger. If the heat stays the same between 25 and 60 °C, the constants change like this:
+There is, and it needs a heater. A step that gives heat becomes weaker in warm water, and a step that takes in heat becomes stronger. If the heat stays the same between 0 and 60 °C, the constants change like this:
 
 | Pair | 0 °C | 25 °C | 60 °C |
 | --- | --- | --- | --- |
@@ -113,4 +113,4 @@ There is, and it needs a heater. A step that gives heat becomes weaker in warm w
 | mercury(II), chloride | 7.67 | 7.30 | 6.88 |
 | mercury(II), iodide | 14.56 | 13.41 | 12.09 |
 
-Hard pairs get a little better in the heat, soft pairs get worse. These are computed numbers. That the heat stays the same is an assumption, and over 35 degrees it is not a bad one.
+In this table the two hard pairs get a little better when it is warm, and the two soft pairs get worse. Four pairs are not a law. And these are computed numbers. That the heat stays the same is an assumption, and over 35 degrees it is not a bad one.
