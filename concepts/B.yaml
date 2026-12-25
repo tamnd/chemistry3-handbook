@@ -319,13 +319,13 @@
     vi: hoạt độ riêng
   forms:
     en: [specific activities]
-  home: B1/13-finding-and-weighing-biomolecules
+  home: B1/13-finding-and-weighing-biomolecules/02-keep-the-books
   prerequisites: [enzyme]
 - id: sds-page
   term:
     en: gel with detergent
     vi: điện di SDS-PAGE
-  home: B1/13-finding-and-weighing-biomolecules
+  home: B1/13-finding-and-weighing-biomolecules/03-a-ladder-of-lengths
   prerequisites: [protein]
 - id: peptide-mass-map
   term:
@@ -333,7 +333,7 @@
     vi: bản đồ khối lượng peptide
   forms:
     en: [lists of peptide masses]
-  home: B1/13-finding-and-weighing-biomolecules
+  home: B1/13-finding-and-weighing-biomolecules/04-weigh-it
   prerequisites: [peptide-bond]
 - id: metabolic-pathway
   term:
