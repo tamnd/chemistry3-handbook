@@ -1,0 +1,1 @@
+- Added: the frame of volume P5, Molecular Spectroscopy: its 33 new words, its signs and quantities, the shared numbers and helpers of its figures, and the page with the kit and the rules. The plan and the roadmap now give R(3) of hydrogen chloride 0.99 of the strength of R(2) at 298 K, and not 0.97.

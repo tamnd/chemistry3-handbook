@@ -34,6 +34,15 @@ conventions:
   - "O2: a frame of a mechanism has the word acid or base in its corner. In acid there is no strong base, and in base there is no OH2 with a plus."
   - "O2: the text says that a reaction goes to one side only with a constant or a share beside it, or it says that the number is open."
   - "O2: Z upright is the group on an acyl carbon atom that can leave, E+ upright is an electrophile, and Ar is a group with its free bond on an aromatic ring. The descriptors Z and E are italic."
+  - "O3: the volume never writes that data prove a mechanism. It writes which mechanism the data rule out, and which ones are left."
+  - "O3: before each set of data the page says what each mechanism would give. When two explanations compete, a figure shows both in the same frame, with the same size and with neutral colours. The helper figs/O3/_o3.py has them."
+  - "O3: a textbook case with invented numbers has the word \"model\" in the figure and in the first sentence. Real data have their source in the caption."
+  - "O3: each slope has its standard error and the number of its points. A temperature and a solvent stand with each rate constant."
+  - "O3: 80 percent ethanol means by volume before mixing, and the rest is water. A mixture by mass says so."
+  - "O3: H means the light hydrogen atom and D the heavy one. Another heavy atom has its mass number in a drawing."
+  - "O3: pK_a without a solvent is in water at 25 °C, and pK_a(DMSO) is in dimethyl sulfoxide."
+  - "O3: an ion pair has three drawings, the same in Chapters 11 and 14: contact pair, pair with solvent between, free ions."
+  - "O3: the slow step is said only when one step has nearly all the control of the rate (P4, Chapter 6)."
 
 symbols:
   # O1 Organic Chemistry I
@@ -242,3 +251,154 @@ symbols:
     concept: ""
     volume: O2/01-one-group-four-moves
     local: true
+  # O3 Physical Organic Chemistry
+  - latex: 'H_0'
+    macro: ""
+    meaning: "acidity function of Hammett; it is the pH in a dilute solution in water"
+    concept: acidity-function
+    volume: O3/04-acidity-in-any-solvent
+    local: false
+  - latex: '\Delta H_\mathrm{acid}'
+    macro: ""
+    meaning: "heat of HA to a proton and A- in the gas, in kJ/mol; a large number is a weak acid"
+    concept: gas-phase-acidity
+    volume: O3/04-acidity-in-any-solvent
+    local: false
+  - latex: 'k_\mathrm{obs}'
+    macro: ""
+    meaning: "rate constant that a run shows when all partners but one are in large excess, in 1/s"
+    concept: rate-constant
+    volume: O3/05-rate-laws-and-hidden-steps
+    local: false
+  - latex: '\Delta H^\ddagger'
+    macro: ""
+    meaning: "enthalpy of activation, in kJ/mol"
+    concept: eyring-equation
+    volume: O3/06-transition-states
+    local: false
+  - latex: '\Delta S^\ddagger'
+    macro: ""
+    meaning: "entropy of activation, in J/(mol K); an old paper has the unit 1 cal/(mol K), which is 4.184 J/(mol K)"
+    concept: entropy-of-activation
+    volume: O3/06-transition-states
+    local: false
+  - latex: '\Delta V^\ddagger'
+    macro: ""
+    meaning: "volume of activation, in cm^3/mol"
+    concept: volume-of-activation
+    volume: O3/06-transition-states
+    local: false
+  - latex: '\sigma_m'
+    macro: ""
+    meaning: "constant of a group in the meta place of a ring; a number. The letter is also a bond and an uncertainty, and the text says which"
+    concept: substituent-constant
+    volume: O3/07-the-hammett-equation
+    local: false
+  - latex: '\sigma_p'
+    macro: ""
+    meaning: "constant of a group in the para place of a ring; a number"
+    concept: substituent-constant
+    volume: O3/07-the-hammett-equation
+    local: false
+  - latex: '\sigma^+'
+    macro: ""
+    meaning: "constant of a group on a ring that is joined to a centre with a plus"
+    concept: substituent-constant
+    volume: O3/07-the-hammett-equation
+    local: false
+  - latex: '\sigma^-'
+    macro: ""
+    meaning: "constant of a group on a ring that is joined to a centre with a minus"
+    concept: substituent-constant
+    volume: O3/07-the-hammett-equation
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: "reaction constant, the slope of the line of Hammett; a number. In O3 the letter is never a density"
+    concept: reaction-constant
+    volume: O3/07-the-hammett-equation
+    local: false
+  - latex: 'k_\mathrm{H}'
+    macro: ""
+    meaning: "rate constant of the molecule with the light hydrogen atom"
+    concept: isotope-effect
+    volume: O3/08-isotopes-as-spies
+    local: false
+  - latex: 'k_\mathrm{D}'
+    macro: ""
+    meaning: "rate constant of the molecule with the heavy hydrogen atom. In P4 this sign is the limit of diffusion, which is k_dif in O3"
+    concept: isotope-effect
+    volume: O3/08-isotopes-as-spies
+    local: false
+  - latex: '\tilde\nu'
+    macro: ""
+    meaning: "wavenumber of a vibration, in 1/cm"
+    concept: ""
+    volume: O3/08-isotopes-as-spies
+    local: false
+  - latex: '\Delta\Delta G^\ddagger'
+    macro: ""
+    meaning: "difference of the heights of two passes, in kJ/mol"
+    concept: curtin-hammett-principle
+    volume: O3/09-the-curtin-hammett-principle
+    local: false
+  - latex: 'k_\mathrm{dif}'
+    macro: ""
+    meaning: "rate constant of two molecules that react at each meeting, the limit of diffusion, in L/(mol s)"
+    concept: diffusion-controlled-reaction
+    volume: O3/10-nucleophiles-on-one-scale
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: "Mayr's number of a nucleophile in one solvent"
+    concept: nucleophilicity
+    volume: O3/10-nucleophiles-on-one-scale
+    local: true
+  - latex: 's_\mathrm{N}'
+    macro: ""
+    meaning: "second number of Mayr for a nucleophile, a slope"
+    concept: nucleophilicity
+    volume: O3/10-nucleophiles-on-one-scale
+    local: false
+  - latex: 'E'
+    macro: ""
+    meaning: "Mayr's number of an electrophile; no energy in this chapter"
+    concept: electrophilicity
+    volume: O3/10-nucleophiles-on-one-scale
+    local: true
+  - latex: 'Y'
+    macro: ""
+    meaning: "ionising power of a solvent; 0 for 80 percent ethanol in water by volume"
+    concept: ionizing-power
+    volume: O3/11-solvents-and-ion-pairs
+    local: false
+  - latex: 'm'
+    macro: ""
+    meaning: "how much a substrate feels the ionising power; 1 for tert-butyl chloride"
+    concept: ionizing-power
+    volume: O3/11-solvents-and-ion-pairs
+    local: true
+  - latex: 'k_\mathrm{HA}'
+    macro: ""
+    meaning: "rate constant with a weak acid HA as the catalyst, in L/(mol s)"
+    concept: general-acid-catalysis
+    volume: O3/12-catalysis-by-acids-bases-and-neighbours
+    local: false
+  - latex: '\alpha'
+    macro: ""
+    meaning: "slope of the line of Brønsted for acids; a number"
+    concept: bronsted-relation
+    volume: O3/12-catalysis-by-acids-bases-and-neighbours
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "slope of the line of Brønsted for bases; a number"
+    concept: bronsted-relation
+    volume: O3/12-catalysis-by-acids-bases-and-neighbours
+    local: true
+  - latex: '\mathrm{EM}'
+    macro: ""
+    meaning: "effective molarity, in mol/L"
+    concept: effective-molarity
+    volume: O3/12-catalysis-by-acids-bases-and-neighbours
+    local: false
