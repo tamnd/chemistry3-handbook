@@ -10,3 +10,5 @@ pages: 281-292
 doi: 10.1039/c0rp90003f
 open: false
 note: "Sixteen graduate students thought aloud about mechanisms. Most looked for a case that they knew, and could write the steps without understanding them. We read the abstract only."
+uses:
+  O3/01: "Graduate students look for a case that they know."

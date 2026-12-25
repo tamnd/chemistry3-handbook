@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure m1-04-length-is-a-line-in-time from figs/M1/m1-04-length-is-a-line-in-time.py, function line; fig:stg-length-is-a-line-in-time -->
-<metadata id="m3-figure">{"name": "m1-04-length-is-a-line-in-time", "source": "figs/M1/m1-04-length-is-a-line-in-time.py", "function": "line", "labels": ["fig:stg-length-is-a-line-in-time"], "sha256": "7ed8ae724d4ab79ddcac2d6a40a735ee54161af56eb86f619ada51904cd80326", "kind": "graph", "alt": "Two graphs against the time from 0 to 20 halves of the first step. Left: the conversion rises to 50 percent at the time 1, to 80 percent at 4 and to 95 percent at 19; the curve creeps toward 100. Right: the mean length is a straight line from 1 to 21 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-length-is-a-line-in-time", "source": "figs/M1/m1-04-length-is-a-line-in-time.py", "function": "line", "labels": ["fig:stg-length-is-a-line-in-time"], "sha256": "e715cc0ec19fd12c12ed95ce4a419ca25cb645e92a1fa9ae422075f4a4764129", "kind": "graph", "alt": "Two graphs against the time from 0 to 20 halves of the first step. Left: the conversion rises to 50 percent at the time 1, to 80 percent at 4 and to 95 percent at 19; the curve creeps toward 100. Right: the mean length is a straight line from 1 to 21 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

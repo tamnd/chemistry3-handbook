@@ -1,0 +1,48 @@
+title: "Build a Spectrometer"
+budget: 46
+concepts: [diffraction-grating, slit, spectral-bandwidth, monochromator, spectrometer]
+figures:
+  - a3-04-opening-three-lamps
+  - a3-04-three-views-grating
+  - a3-04-two-slits-in-step
+  - a3-04-one-colour-one-angle
+  - a3-04-slits-by-the-dozen
+  - a3-04-orders-of-blue-and-red
+  - a3-04-film-under-a-lens
+  - a3-04-check-count-the-orders
+  - a3-04-box-from-above
+  - a3-04-ruler-and-colours
+  - a3-04-box-builder
+  - a3-04-three-errors-one-scale
+  - a3-04-one-known-line
+  - a3-04-check-read-the-place
+  - a3-04-slit-makes-the-line
+  - a3-04-band-through-a-slit
+  - a3-04-light-or-detail
+  - a3-04-how-wide-a-slit
+  - a3-04-check-one-line-or-two
+  - a3-04-where-stray-light-comes-from
+  - a3-04-roof-of-the-absorbance
+  - a3-04-second-order-on-first
+  - a3-04-test-with-a-dark-cup
+  - a3-04-check-dark-or-stray
+  - a3-04-slit-grating-slit
+  - a3-04-turn-the-grating
+  - a3-04-row-of-detectors
+  - a3-04-cardboard-beside-machine
+  - a3-04-spectrum-of-mercury
+  - a3-04-four-lines-four-errors
+  - a3-04-check-page-of-data
+  - a3-04-lab-box-and-phone
+  - a3-04-lab-one-picture
+  - a3-04-lab-four-numbers
+  - a3-04-lab-absorbance-of-a-colour
+  - a3-04-data-lab-line-by-eye
+  - a3-04-misconception-more-pixels
+  - a3-04-problem-two-films
+  - a3-04-problem-flat-bottom
+  - a3-04-answer-two-films
+  - a3-04-summary-what-money-buys
+sims: []
+data: [A3/mercury-lamp-open, A3/mercury-lines]
+sources: [barreto2019, bionumbersecoli2026, bionumbershair2026, harveyac21spec, ivanjek2015, mcgonigle2018, nguyenlamp2025, phanthanh2025, sansonetti2005]
