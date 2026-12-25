@@ -53,7 +53,7 @@ Six metals are few, so your sheet will look different from the next one. This is
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | of 100 metals | 1.7 | 10.0 | 24.2 | 31.2 | 22.7 | 8.8 | 1.4 |
 
-- *Exactly three.* Of six metals 1.9 in the mean. In a computed run of 20,000 games, 28 of 100 games had one such metal, 34 had two, 19 had three, and 11 had none at all. A game in which all six metals had three came up twice in a thousand.
+- *Exactly three.* Of six metals 1.9 in the mean. In a computed run of 300,000 games, 28 of 100 games had one such metal, 34 had two, 18 had three, and 11 had none at all. A game in which all six metals had three came up twice in a thousand.
 - *The largest number.* Four or five are common. If you found a six, you saw something that happens to about one metal in 70.
 - *All chips.* About 18, and exactly 18 in one game of four. The number is always even. If yours is odd, a throw was lost or counted twice. (Why? Each throw changes the number by one, up or down, and 72 is even.)
 

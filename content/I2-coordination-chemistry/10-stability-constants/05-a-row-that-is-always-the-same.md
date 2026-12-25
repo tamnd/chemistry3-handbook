@@ -53,7 +53,7 @@ Where does the climb come from? Two reasons can be told apart with a ruler.
 It does not. So draw the line from manganese to zinc, and look at what stands above it.
 
 ::: figure fig:stb-humps {fig=i2-10-size-line-and-humps width=1}
-Three en together, $\log\beta_3$, from Bjerrum's table. The line from manganese to zinc stands for the size. The bars show how far iron, cobalt and nickel lie above it. Zinc was measured at 25 °C and the others at 30 °C [@bjerrum1945].
+Three en together, $\log\beta_3$, from Bjerrum's table. The line from manganese to zinc stands for the size. The arrows show how far iron, cobalt and nickel lie above it. Zinc was measured at 25 °C and the others at 30 °C [@bjerrum1945].
 :::
 
 *The shelves.* Iron lies 2.4 powers of ten above the line, cobalt 5.2 and nickel 8.6. That is about 1 to 2 to 3, with nickel a bit too high. Do you know a count that goes like this?
@@ -83,7 +83,7 @@ The order of size is right, and the numbers from the shelves are too small, more
 
 From the shelves copper should win less than nickel, 0.6 gaps and not 1.2. It stands highest in every row.
 
-Look at the next en. For the second one the table has 9.1 for copper and 6.18 for nickel. For the third it has 4.1 for nickel, and for copper nothing at all. Bjerrum saw the same with ammonia: four are held well, the fifth hardly, and a sixth he did not find, not even in liquid ammonia [@bjerrum1934].
+Look at the next en. For the second one the table has 9.1 for copper and 6.18 for nickel. For the third it has 4.1 for nickel, and for copper nothing at all. Bjerrum saw the same with ammonia: four are held well, the fifth hardly, and a sixth he did not find, not even in liquid ammonia [@bjerrum1934]. (A *solid* salt of copper can have six ammonia for each copper ion. He says so too, and that two of the six leave easily.)
 
 ::: figure fig:stb-copper-high {fig=i2-10-copper-is-too-high width=1}
 Left: nickel with six equal neighbours. Right: copper(II) with four near ones and two far ones, above and below. Ideal, not measured. Two en find the four near places. A third would need a place that is not there.
@@ -126,7 +126,7 @@ For @chk:stb-order-metals. NTA is a ligand that holds with one nitrogen and thre
 
 Grasses have trouble with iron. In a soil with much lime nearly all of it lies fast in solid oxides. So a grass gives off a molecule that holds iron, lets it bring iron out of the solid, and takes the whole complex back in.
 
-Scientists in Austria followed this in a soil from Santomera in Spain, with a pH of 7.8 and half of it lime. They added the molecule and measured what it carried. For the first eight hours there was more and more iron in it. After a day it was all but gone. Other metals had taken the molecule, and the strongest rival of iron was copper [@schenkeveld2014].
+Scientists in Austria followed this in a soil from Santomera in Spain, with a pH of 7.8 and half of it lime. They added the molecule and measured what it carried. In one run a poison kept the microbes of the soil from eating the molecule. There the iron in it grew for a day, and after that it went down slowly, while copper went on growing. The authors say why: other metals took the molecule, and the strongest rival of iron was copper. After a week two of five molecules in the water held copper [@schenkeveld2014].
 
 ::: figure fig:stb-copper-soil {fig=i2-10-copper-in-soil width=1}
 One molecule and several metals. A grass gives it off to fetch iron, and in this soil copper is the strongest rival. Drawn as a model, without a scale.

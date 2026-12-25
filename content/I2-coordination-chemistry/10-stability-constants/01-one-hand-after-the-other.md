@@ -77,7 +77,7 @@ The same six steps as a stair of energy. $\Delta G^\circ$ of each step stands at
 :::
 
 ::: check chk:stb-beta-three
-Look at @fig:stb-check-beta. It has numbers for nickel(II) with ethane-1,2-diamine, "en" for short, which holds with two nitrogen atoms. Three en fill the six places. Two fields are empty.
+Look at @fig:stb-check-beta. It has numbers for nickel(II) with ethane-1,2-diamine, "en" for short, which holds with two nitrogen atoms. (On paper it is harmless. The liquid burns the skin and the eyes, see @sec:stb-hazards.) Three en fill the six places. Two fields are empty.
 
 1. Fill the empty fields.
 2. How much free en is needed so that as many ions have three en as have two?

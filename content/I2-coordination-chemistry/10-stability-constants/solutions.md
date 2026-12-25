@@ -73,7 +73,7 @@ title: Answers and Solutions
 ::: solution exr:stb-where-stands-zinc
 1. Between cobalt(II) and nickel(II), near cobalt.
 2. EDTA: zinc lies 0.17 *below* cobalt.
-3. In the other five lines zinc lies between 5 and 31 percent of the way from cobalt to nickel. That gives $8.0 + 0.05 \times 1.4$ to $8.0 + 0.31 \times 1.4$, so 8.1 to 8.4. With EDTA in mind a value a little below 8.0 would be no surprise. Six ligands are few, and this is a guess from a pattern and no law.
+3. In the other five lines zinc lies between 5 and 36 percent of the way from cobalt to nickel. That gives $8.0 + 0.05 \times 1.4$ to $8.0 + 0.36 \times 1.4$, so 8.1 to 8.5. With EDTA in mind a value a little below 8.0 would be no surprise. Six ligands are few, and this is a guess from a pattern and no law.
 :::
 
 ## Two ideas at once

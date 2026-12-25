@@ -9,7 +9,7 @@ We searched the open web in December 2026 for studies that asked learners what i
 
 The mean is three, and that is all you know. Of the ten about four have three, five have two or four, and one is further away (@sec:stb-ten-ions). A family has 1.5 children in the mean, and nobody looks for the half child. With molecules the same mistake looks less silly, because all nickel ions are equal. But "equal" means that each has the same *chances*. It does not mean that each has the same number at this moment.
 
-*Test it with numbers.* In the seven glasses of copper, no mixture of only two kinds of ion can give all the light that was measured (@sec:stb-colour-test).
+*Test it with numbers.* Take the glass of copper with 2.45 ammonia for each ion in the mean. Give the idea its mildest form: each ion has two or three, and nothing else is there. Then the ions with two take 6.8 of the green light at 546 nm, those with three 13.8, and the glass as a whole 9.95. The light meter showed 11.8. The shares from the constants, with ions of one, two, three and four ammonia, give 11.8 too (@sec:stb-colour-test).
 :::
 
 ::: misconception mis:stb-bad-last-place (The last place is a bad place)
