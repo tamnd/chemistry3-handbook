@@ -22,7 +22,7 @@ You know a case in which people decided before all was known. Let us read it onc
 The treaty of Montreal, 16 September 1987, as a page of a ledger. On the left what was measured on that day, then what was calculated, then what was still argued about. Below stands what the states did, and the date on which they wanted to look again.
 :::
 
-On that day it was measured that CFCs reach the stratosphere, and that ozone over Antarctica had fallen by half in spring. It was calculated since 1974 that chlorine from CFCs can destroy ozone. *Why* the hole was there was still argued about. The flights that showed it came in the same weeks (@sec:ozn-story). And still 24 states and the European Community signed on this day.
+On that day it was measured that CFCs reach the stratosphere, and that ozone over Antarctica had fallen by half in spring. It was calculated since 1974 that chlorine from CFCs can destroy ozone. *Why* the hole was there was still argued about. The flights that showed it came in the same weeks (@sec:ozn-story). And still the states signed.
 
 What did they do about the missing column? They did not wait for it. But they did not forbid everything either. They took a first step, one half by 1998. And they wrote into the treaty that they would meet again and look at the science (@sec:ozn-story). Three years later they met in London and made it stronger. The treaty itself gives the reason, in its first pages. The states are "determined to protect the ozone layer by taking precautionary measures" [@montrealprotocol1987].
 
@@ -34,9 +34,11 @@ This is our wording. States have written it in many forms. The best known one is
 
 ## Precaution can be wrong as well {#sec:jdg-precaution}
 
-In Bangladesh children died of what lived in ponds and rivers. So millions of wells were drilled, out of care for these children. The water was clear and free of germs. Nobody looked for arsenic, and it was there (@sec:hgm-people). In 2001 a doctor wrote with this example that precaution must be used on precaution too [@goldstein2001].
+In Bangladesh many children died of germs in ponds and rivers. So millions of wells were drilled, out of care for them. The water was clear. Nobody looked for arsenic, and it was there (@sec:hgm-people). In 2001 a doctor wrote with this example that precaution must be used on precaution too [@goldstein2001].
 
-So the rule cannot be "when in doubt, do something". The something is a decision as well, with its own ledger. What else can it do? What will people do instead? When HFCs came in place of CFCs, they left the ozone in peace, and they warmed the earth. When one PFAS was given up, another one took its place (@def:pop-pfas).
+So the rule cannot be "when in doubt, do something". The something is a decision as well, with its own ledger. What else can it do? What will people do instead? When HFCs came in place of CFCs, they left the ozone in peace, and they warmed the earth.
+
+And what if a group of substances has thousands of members, like the PFAS (@def:pop-pfas)? If each one must first be judged by itself, the list is never finished. If the whole group is forbidden at once, some harmless and useful ones go with it. Both are ways to be wrong. A middle way is to judge by what the members share: do they stay, do they travel, do they collect in living things (@sec:pop-weigh)?
 
 ::: misconception mis:jdg-no-proof (Nothing is shown, so nothing is there)
 "There is no evidence of harm." This sentence can mean two things. *First:* many people looked carefully and found nothing. *Second:* nobody looked. Before the first test the ground water of Bangladesh had "no evidence of arsenic" too.
@@ -49,10 +51,12 @@ So the rule cannot be "when in doubt, do something". The something is a decision
 ## How long did it take? {#sec:jdg-late}
 
 ::: figure fig:jdg-late {fig=e2-14-late-lessons width=1}
-Three stories from this volume, from the first public warning to the first act that ended or halved the source: mercury in Minamata, CFCs and ozone, lead in petrol in the United States. The years are in @sec:hgm-people, @sec:ozn-story and @sec:hgm-fell.
+Three stories from this volume, from the first public warning to the first act that ended or halved the source: mercury in Minamata, CFCs and ozone, DDT in the United States. The years are in @lab:hgm-what-was-known, @sec:ozn-story and @sec:pop-malaria.
 :::
 
-Such a figure is easy to misuse. Its warnings came true. For each of them there were others, forgotten since, that did not. If you look only at the warnings that came true, each delay looks like stupidity. The people of 1957 had no such selection. They had twenty suspicions, and one was right (@lab:hgm-what-was-known).
+Ten years, twelve, thirteen. Three countries, three substances, and nearly the same time. Does it have to be so?
+
+Be careful, because such a figure is easy to misuse. Its warnings came true. For each of them there were others, forgotten since, that did not. If you look only at the warnings that came true, each delay looks like stupidity. The people of 1957 had no such selection. They had many suspicions on the table, and one of them was right.
 
 So do not ask "why did they not listen?" Ask: *what would they have had to measure, and what would it have cost, to know it five years earlier?* That is a question with an answer, and it is the one that helps next time.
 
@@ -103,5 +107,5 @@ The table for @lab:jdg-town-meeting. Six cards lie around the number. In the mid
 
 **Which wrong idea it ends.** "If all had the same facts, they would all want the same." On the table all have the same facts.
 
-No person has tried this evening with a group yet. When we wrote it, it was tried only on paper.
+No person has tried this evening with a group yet.
 :::
