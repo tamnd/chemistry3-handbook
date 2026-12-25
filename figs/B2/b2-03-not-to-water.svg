@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-03-not-to-water from figs/B2/b2-03-transfer.py, function two_ways; fig:adp-not-to-water -->
-<metadata id="m3-figure">{"name": "b2-03-not-to-water", "source": "figs/B2/b2-03-transfer.py", "function": "two_ways", "labels": ["fig:adp-not-to-water"], "sha256": "53d6a6f85b2faa1920f13de2a09f4bff45227f1b911c94816f29307f1f5663da", "kind": "drawing", "alt": "Two rows. Above: ATP and a molecule of water give ADP and phosphate, and a bar shows that the whole 30.5 kilojoules for one mole become heat. Below: ATP and a sugar give ADP and the sugar with a phosphate. Its bar has 13.8 kept in the new molecule and 16.7 that become heat."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-not-to-water", "source": "figs/B2/b2-03-transfer.py", "function": "two_ways", "labels": ["fig:adp-not-to-water"], "sha256": "13bb56810754bec259d24c8f4ab759e9df3dca271864511d5e7306e180509d39", "kind": "drawing", "alt": "Two rows. Above: ATP and a molecule of water give ADP and phosphate, and a bar shows that the whole 30.5 kilojoules for one mole become heat. Below: ATP and a sugar give ADP and the sugar with a phosphate. Its bar has 13.8 kept in the new molecule and 16.7 that become heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

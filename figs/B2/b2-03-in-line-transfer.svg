@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.92pt" height="248.73pt" viewBox="0 0 361.92 248.73">
 <!-- figure b2-03-in-line-transfer from figs/B2/b2-03-transfer.py, function in_line; fig:adp-in-line -->
-<metadata id="m3-figure">{"name": "b2-03-in-line-transfer", "source": "figs/B2/b2-03-transfer.py", "function": "in_line", "labels": ["fig:adp-in-line"], "sha256": "53d6a6f85b2faa1920f13de2a09f4bff45227f1b911c94816f29307f1f5663da", "kind": "mechanism", "alt": "Three stages. Before: a base B, the partner R-O-H with a free pair, the last phosphate of ATP with a magnesium ion, and ADP at its right. One curved arrow goes from the free pair to phosphorus, one from the bond P-O to the oxygen of ADP, one from the base to the hydrogen. In the middle phosphorus has five partners, two of them on one line with dashed bonds. After: the partner has the phosphate, and ADP is alone."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-in-line-transfer", "source": "figs/B2/b2-03-transfer.py", "function": "in_line", "labels": ["fig:adp-in-line"], "sha256": "13bb56810754bec259d24c8f4ab759e9df3dca271864511d5e7306e180509d39", "kind": "mechanism", "alt": "Three stages. Before: a base B, the partner R-O-H with a free pair, the last phosphate of ATP with a magnesium ion, and ADP at its right. One curved arrow goes from the free pair to phosphorus, one from the bond P-O to the oxygen of ADP, one from the base to the hydrogen. In the middle phosphorus has five partners, two of them on one line with dashed bonds. After: the partner has the phosphate, and ADP is alone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

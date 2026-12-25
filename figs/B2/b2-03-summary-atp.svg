@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure b2-03-summary-atp from figs/B2/b2-03-transfer.py, function summary; fig:adp-summary -->
-<metadata id="m3-figure">{"name": "b2-03-summary-atp", "source": "figs/B2/b2-03-transfer.py", "function": "summary", "labels": ["fig:adp-summary"], "sha256": "53d6a6f85b2faa1920f13de2a09f4bff45227f1b911c94816f29307f1f5663da", "kind": "drawing", "alt": "Four fields. 1, why the products lie lower: charges get apart, electrons get more room, water holds two ions, a proton goes into water with nearly none. 2, how the group moves: from ATP to a partner, and not to water. 3, how far from rest: E. coli stands a factor of ten to the eight from rest. 4, the first seconds: phosphocreatine turns ADP into ATP."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-summary-atp", "source": "figs/B2/b2-03-transfer.py", "function": "summary", "labels": ["fig:adp-summary"], "sha256": "13bb56810754bec259d24c8f4ab759e9df3dca271864511d5e7306e180509d39", "kind": "drawing", "alt": "Four fields. 1, why the products lie lower: charges get apart, electrons get more room, water holds two ions, a proton goes into water with nearly none. 2, how the group moves: from ATP to a partner, and not to water. 3, how far from rest: E. coli stands a factor of ten to the eight from rest. 4, the first seconds: phosphocreatine turns ADP into ATP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

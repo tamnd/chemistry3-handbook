@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.11pt" height="213.52pt" viewBox="0 0 355.11 213.52">
 <!-- figure b2-03-price-list from figs/B2/b2-03-list.py, function prices; fig:adp-price-list -->
-<metadata id="m3-figure">{"name": "b2-03-price-list", "source": "figs/B2/b2-03-list.py", "function": "prices", "labels": ["fig:adp-price-list"], "sha256": "5380e5fff962c392eb68d28198105d4ec30a02ed819af0e13bea0e9a50d4b121", "kind": "graph", "alt": "An upright line from 0 to 70 kilojoules for one mole. Phosphoenolpyruvate stands at 61.9, 1,3-bisphosphoglycerate at 49.4, phosphocreatine at 43.1, ATP at 30.5, glucose 6-phosphate at 13.8 and glycerol 3-phosphate at 9.2. Arrows lead from the upper three to ATP and from ATP to the lower two."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-price-list", "source": "figs/B2/b2-03-list.py", "function": "prices", "labels": ["fig:adp-price-list"], "sha256": "6a66680743336a3d0ef6eb91f26937d95bb820da7556b0ccf0f528c1b60e15cc", "kind": "graph", "alt": "An upright line from 0 to 70 kilojoules for one mole. Phosphoenolpyruvate stands at 61.9, 1,3-bisphosphoglycerate at 49.4, phosphocreatine at 43.1, ATP at 30.5, glucose 6-phosphate at 13.8 and glycerol 3-phosphate at 9.2. Arrows lead from the upper three to ATP and from ATP to the lower two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

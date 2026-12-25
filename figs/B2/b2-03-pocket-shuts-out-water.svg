@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-03-pocket-shuts-out-water from figs/B2/b2-03-transfer.py, function pocket; fig:adp-pocket -->
-<metadata id="m3-figure">{"name": "b2-03-pocket-shuts-out-water", "source": "figs/B2/b2-03-transfer.py", "function": "pocket", "labels": ["fig:adp-pocket"], "sha256": "53d6a6f85b2faa1920f13de2a09f4bff45227f1b911c94816f29307f1f5663da", "kind": "drawing", "alt": "Left: an enzyme of two halves with an open cleft like a mouth. ATP sits at the upper half, and molecules of water stand in the cleft and around. Right: a sugar has come, the two halves are shut around ATP and the sugar, and all the water is outside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-pocket-shuts-out-water", "source": "figs/B2/b2-03-transfer.py", "function": "pocket", "labels": ["fig:adp-pocket"], "sha256": "13bb56810754bec259d24c8f4ab759e9df3dca271864511d5e7306e180509d39", "kind": "drawing", "alt": "Left: an enzyme of two halves with an open cleft like a mouth. ATP sits at the upper half, and molecules of water stand in the cleft and around. Right: a sugar has come, the two halves are shut around ATP and the sugar, and all the water is outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

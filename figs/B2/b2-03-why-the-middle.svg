@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-03-why-the-middle from figs/B2/b2-03-list.py, function coins; fig:adp-why-the-middle -->
-<metadata id="m3-figure">{"name": "b2-03-why-the-middle", "source": "figs/B2/b2-03-list.py", "function": "coins", "labels": ["fig:adp-why-the-middle"], "sha256": "5380e5fff962c392eb68d28198105d4ec30a02ed819af0e13bea0e9a50d4b121", "kind": "graph", "alt": "Three coins as bars: 80, 30.5 and 10 kilojoules for one mole. A line at 13.8 is what a phosphate on glucose costs. Of the first coin 66 become heat, of the second 16.7, and the third one does not reach the line."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-why-the-middle", "source": "figs/B2/b2-03-list.py", "function": "coins", "labels": ["fig:adp-why-the-middle"], "sha256": "6a66680743336a3d0ef6eb91f26937d95bb820da7556b0ccf0f528c1b60e15cc", "kind": "graph", "alt": "Three coins as bars: 80, 30.5 and 10 kilojoules for one mole. A line at 13.8 is what a phosphate on glucose costs. Of the first coin 66 become heat, of the second 16.7, and the third one does not reach the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

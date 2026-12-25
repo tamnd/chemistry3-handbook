@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure b2-03-problem-list-with-a-gap from figs/B2/b2-03-list.py, function gap; fig:adp-problem-gap -->
-<metadata id="m3-figure">{"name": "b2-03-problem-list-with-a-gap", "source": "figs/B2/b2-03-list.py", "function": "gap", "labels": ["fig:adp-problem-gap"], "sha256": "5380e5fff962c392eb68d28198105d4ec30a02ed819af0e13bea0e9a50d4b121", "kind": "graph", "alt": "A list with the largest fall on top. Phosphoenolpyruvate minus 61.9, 1,3-bisphosphoglycerate minus 49.4, a free box P, ATP minus 30.5, a free box Q, glucose 6-phosphate minus 13.8, glycerol 3-phosphate minus 9.2."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-problem-list-with-a-gap", "source": "figs/B2/b2-03-list.py", "function": "gap", "labels": ["fig:adp-problem-gap"], "sha256": "6a66680743336a3d0ef6eb91f26937d95bb820da7556b0ccf0f528c1b60e15cc", "kind": "graph", "alt": "A list with the largest fall on top. Phosphoenolpyruvate minus 61.9, 1,3-bisphosphoglycerate minus 49.4, a free box P, ATP minus 30.5, a free box Q, glucose 6-phosphate minus 13.8, glycerol 3-phosphate minus 9.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
