@@ -158,6 +158,10 @@ $mm = 3/8$, $mr = 1/4$, $rr = 3/8$. The tests give 3 and 9.
 
 ## An evening's work
 
+::: hint exr:tac-prove-the-coin
+Throw two letters one after the other. The pair $mr$ can come in two ways, and $mm$ and $rr$ only in one. Then put the three shares into the test and see what cancels.
+:::
+
 ::: answer exr:tac-prove-the-coin
 The test of the site gives $(1-P)/P$; the mean run is $1/(1-P)$; $rr$ would be 0.0045.
 :::
@@ -201,6 +205,10 @@ The dispersity is 6.05. The test of the site gives 1 and sees nothing. Foretold 
 5. $mm = 1 - 3x$ gives the *mean* of $x$. In $mmmm = 1 - 5x + 5x^2$ stands the mean of $x^2$, and this is never less than the square of the mean. So the mixture has more, or the same if all sites are alike. In @fig:tac-pentads the measured shares are *smaller* than the foretold ones. So a mixture is not the reason there.
 :::
 
+::: hint exr:tac-which-copolymer
+Ask of each plan two things: how long are the pieces without a foreign unit, and can two sorts of pieces lie in one crystal?
+:::
+
 ::: answer exr:tac-which-copolymer
 The first plan.
 :::
@@ -225,6 +233,10 @@ About $10^{50}$ atoms; 167 units; more than 4000 tonnes; no in the first kilogra
 2. $2^n = 1.4 \times 10^{50}$ gives $n = 50.16/0.301 = 167$ units. If you count each chain and its reading from the other end once, it is one unit more. A chain of 167 units is short.
 3. $2^{100} = 1.3 \times 10^{30}$, and half of this, since each chain can be read from two ends. One mole of such chains has 4208 g. So $6.3 \times 10^{29} \times 4208 / (6.0 \times 10^{23}) = 4.4 \times 10^9$ g, more than 4000 tonnes.
 4. A kilogram has $1000/42{,}080$ mol, or $1.4 \times 10^{22}$ chains. This makes $10^{44}$ pairs. By the coin two chains are equal with a chance of about $10^{-301}$. So no. In the other plastic a chain without any error has the chance $0.955^{1000} = 10^{-20}$. That is tiny, but there are $1.4 \times 10^{22}$ chains, so about 140 of them are perfect and equal to each other. Order makes equals.
+:::
+
+::: hint exr:tac-two-lectures
+Make a table with a line for each event and a column for each lecture. Write a date only where the lecture gives one.
 :::
 
 ::: answer exr:tac-two-lectures

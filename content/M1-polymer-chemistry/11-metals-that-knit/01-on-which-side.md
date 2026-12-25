@@ -29,7 +29,7 @@ No pattern. This chain is one of a huge crowd. Another one of the same length wo
 :::
 
 ::: definition def:tac-tacticity (Tacticity) {lean="none: a definition in words"}
-The [tacticity]{.idx} of a chain is the pattern of sides on which its units carry their groups. We draw the chain as a flat zigzag. If all groups stand on one side, the chain is **isotactic**. If they stand on the two sides in turn, it is **syndiotactic**. If there is no rule, it is **atactic**.
+The **tacticity** of a chain is the pattern of sides on which its units carry their groups. We draw the chain as a flat zigzag. If all groups stand on one side, the chain is *isotactic*. If they stand on the two sides in turn, it is *syndiotactic*. If there is no rule, it is *atactic*.
 :::
 
 A real chain is never exactly one of the three. "Isotactic polypropylene" means a plastic whose chains have *few* errors. How few? This will need numbers.
