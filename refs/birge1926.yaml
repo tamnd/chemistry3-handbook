@@ -1,0 +1,14 @@
+key: birge1926
+type: article
+authors: [R. T. Birge, H. Sponer]
+title: "The Heat of Dissociation of Non-Polar Molecules"
+journal: Physical Review
+volume: 28
+number: 2
+year: 1926
+pages: 259-283
+doi: 10.1103/PhysRev.28.259
+open: false
+note: "Only the title and the record were read."
+uses:
+  P5/08: "The first paper on the energy of a bond from the end of a row of steps."

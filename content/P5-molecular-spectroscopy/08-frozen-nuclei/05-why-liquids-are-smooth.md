@@ -22,7 +22,7 @@ Take a row with equal steps and let the bands get wider (@fig:fcp-melt). As long
 One row with a mean of three steps. The bands have the width of 0.2, 0.5, 1 and 1.5 steps, measured at half of their height. Computed for a model.
 :::
 
-The steps of iodine are between 95 and 31 cm⁻¹. A width of some hundred cm⁻¹ is far beyond them. So the comb of iodine cannot be seen in a solution at room temperature. Another molecule may keep its row. Rings such as that of benzene have steps near 1,000 cm⁻¹ in the upper state, and in an oily liquid their bands are still there, a little rounded.
+The steps of iodine are between 95 and 31 cm⁻¹. A width of some hundred cm⁻¹ is far beyond them. So the comb of iodine cannot be seen in a solution at room temperature. Another molecule may keep its row. If the steps are 1,000 cm⁻¹ or more, the bands are often still there in a liquid, a little rounded.
 
 @fig:fcp-gas-liquid shows iodine both ways. One curve is the measured vapour. The other one is *computed*: it is the row of this chapter with bands that are 400 cm⁻¹ wide. It is not a measurement in a liquid.
 
@@ -46,7 +46,7 @@ A steep wall makes a broad hill. For two equal springs the slope at the old rest
 The width of a smooth band at half of its height, against the change of the bond. Computed for two equal springs with a step of 200 cm⁻¹ and with a step of 1,500 cm⁻¹. The clouds have a $\sigma$ of 3.5 pm and of 4 pm.
 :::
 
-For iodine the wall at 267 pm goes up by 238 cm⁻¹ for each picometre. With $\sigma = 3.53$ pm the standard deviation is 840 cm⁻¹, and the width at half height is 2.355 times as much, about 1,980 cm⁻¹. This would be the hill of cold molecules. The hot ones have a wider cloud. With them the computed hill at 295 K has a width of about 2,500 cm⁻¹, and so has the measured spectrum.
+For iodine the wall at 267 pm goes up by 236 cm⁻¹ for each picometre. With $\sigma = 3.53$ pm the standard deviation is 830 cm⁻¹, and the width at half height is 2.355 times as much, about 1,960 cm⁻¹. This would be the hill of cold molecules. The hot ones have a wider cloud. With them the computed hill at 295 K is 2,700 cm⁻¹ wide. The measured vapour, smoothed by a computer until its bands are gone, gives 2,800.
 
 ## How good is our picture? {#sec:fcp-how-good}
 
@@ -54,14 +54,16 @@ Let us test the arrow with a number. *At which wavelength does iodine take the m
 
 *First try.* Take two curves with a simple formula, and draw the arrow from the middle of the cloud. It says 519 nm. That is 14 nm away, more than the pencil allows.
 
-*Second try.* The simple formula is not good so high on the wall. Compute the upper curve from all levels that were measured. Now the arrow says 526 nm.
+*Second try.* The simple formula is not good so high on the wall. Compute the upper curve from all levels that were measured. Now the arrow says 527 nm.
 
-*Third try.* One arrow is not the spectrum. Compute all weights, for the cold and the hot molecules, give each band its foot, and add up. The top of the sum is at 533 nm.
+*Third try.* One arrow is not the spectrum. Compute all weights, for the cold and the hot molecules, give each band its edge and its foot, and add up. The highest tooth of the computed comb stands at 533.0 nm.
 
-So the gap is closed, and each part of it had a reason: the shape of the wall, the hot molecules, and the bands that crowd together. Between 505 and 575 nm the computed curve then follows the measured one within 9 percent, with one factor for the height. Outside this part it does not. At 470 nm the measured vapour takes nearly twice as much light as our row can. Two other jumps of iodine lie there and at the red end, and they add a smooth part of their own [@tellinghuisen2011].
+So the question was not a good one for an arrow. An arrow points to the middle of the hill, and the highest *tooth* need not stand there. Between 505 and 575 nm the computed comb follows the measured one, with one factor for the height and with a typical error of 9 percent.
 
-::: pitfall
-"The arrow goes straight up, so the top of the band is the vertical distance of the two curves." It is a good first guess. For iodine it misses by 7 to 14 nm. Say which curve you used, and say that it is a guess.
+Two things stay open. If one smooths both curves, the tops of the hills are 3 nm apart. We took the strength $\mu$ of the jump as the same for all distances, and this may be the reason. And at 470 nm the measured vapour takes 1.7 times as much light as our row can. There and at the red end other jumps of iodine add a smooth part of their own [@tellinghuisen2011].
+
+::: pitfall pit:fcp-arrow-is-a-guess (The arrow and the top)
+The arrow goes straight up, so one takes the vertical distance of the two curves for the top of the band. It is a good first guess. For the highest tooth of iodine it misses by 6 to 14 nm. Say which curve you used, and say that it is a guess.
 :::
 
 ## The colour of iodine {#sec:fcp-colour}

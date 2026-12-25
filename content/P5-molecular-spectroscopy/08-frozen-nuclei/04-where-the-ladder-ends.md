@@ -14,7 +14,7 @@ The ladder of the upper valley of iodine, from $v' = 0$ to its end. Computed fro
 
 You know the reason (@law:vib-anharmonic). A real valley opens to the outside. High up, the bond swings far out, where the pull is weak, and the swing takes a longer time. A longer time means a smaller step. At the end the pull is gone. The swing out has no way back, and the step is zero.
 
-Q1 went to the end of a ladder once, for $\ce{H2}$, from two numbers near the bottom (@sec:vib-last-rung). The result was 4 percent too high. For iodine we have thirty numbers, and they are near the *top*. This is a much better place to begin.
+Q1 went to the end of a ladder once, for $\ce{H2}$, from two numbers near the bottom (@sec:vib-last-rung). The result was 4 percent too high. For iodine we have thirty numbers, and they are near the *top*. This is a much better place to begin. The way is as old as the arrow: Raymond Birge and Hertha Sponer wrote about it in 1926, for molecules like ours [@birge1926].
 
 ## A line and its area {#sec:fcp-line-and-area}
 
@@ -73,7 +73,7 @@ What happens to light with *more* energy than the end? The arrow goes up as befo
 Iodine vapour from 520 to 480 nm. Measured [@saizlopez2004]. The bands end near 500 nm, and the spectrum goes on without steps. The dashed line is the end of the ladder.
 :::
 
-The curve does not jump at the end. The weights go on smoothly from the last bands into the hill, because the wall of the upper valley goes on. For a cold iodine molecule our computation gives 85 percent of the weight to all the levels together, and 15 percent to the hill. So about one jump in seven breaks the molecule at once.
+The curve does not jump at the end. The weights go on smoothly from the last bands into the hill, because the wall of the upper valley goes on. For a cold iodine molecule our computation gives 87 percent of the weight to all the levels together, and 13 percent to the hill. So about one jump in eight breaks the molecule at once.
 
 This is a photochemical reaction, the shortest one that there is: one photon goes in, and two atoms come out. The bond is gone before it has made a single swing. P9 follows such molecules on their way.
 
