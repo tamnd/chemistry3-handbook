@@ -32,7 +32,7 @@ def way(c):
     c.circle((p, y), 0.1, fill="ink")
     for n, x, v in ((1, 0.75, y), (2, 4.1, y), (3, 6.2, low), (4, 8.2, y), (5, 6.2, 5.85), (6, 12.75, y)):
         diamond(c, x, v, n)
-    for x, v, up, down in ((1.2, y, "1000 kg", "12 percent"), (4.1, y, "876 kg", None), (8.2, y, "161.7 kg", "65 percent"), (12.35, y, "285.7 kg", "42 percent")):
+    for x, v, up, down in ((1.2, y, "1000 kg", "12 percent"), (4.1, y, "876 kg", None), (8.3, y, "161.7 kg", "65 percent"), (12.35, y, "285.7 kg", "42 percent")):
         words(c, x, v + 0.55, up)
         if down:
             words(c, x, v - 0.55, down)

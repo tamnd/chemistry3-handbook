@@ -37,7 +37,7 @@ Now the question from *Predict*. 1000 kg of juice have 15 percent of sugar, and 
 *5. Count.* There are two letters. There are two substances, sugar and water, so you can write two balances. It fits.
 
 *6. Solve.* Sugar is the tie, because it leaves by one arrow only: 150 kg come in, and 150 kg are in the syrup. That is 65.0 percent of it, so
-$$ m_2 = \frac{\qty{150}{kg}}{0.65} = \qty{230.8}{kg} . $$
+$$ m_2 = \frac{\qty{150}{kg}}{\qty{0.65}{}} = \qty{230.8}{kg} . $$
 The whole mass gives the steam:
 $$ m_3 = \qty{1000}{kg} - \qty{230.8}{kg} = \qty{769.2}{kg} . $$
 
@@ -79,7 +79,7 @@ The check is not a decoration. Look at this task, in which the check does real w
 *Missing:* the fresh water $m_2$ and the brine $m_3$. Two letters, two substances.
 
 *Solve.* No substance leaves by one arrow only, so there is no tie. We need both equations. The whole mass and the salt, in grams:
-$$ m_2 + m_3 = 1000 , \qquad 0.5\,m_2 + 65\,m_3 = 35{,}000 . $$
+$$ m_2 + m_3 = 1000 , \qquad \qty{0.5}{}\,m_2 + 65\,m_3 = \qty{35000}{} . $$
 The first one gives $m_3 = 1000 - m_2$. Put into the second one, this is $65{,}000 - 64.5\,m_2 = 35{,}000$. So
 $$ m_2 = \frac{\qty{30000}{g}}{\qty{64.5}{g/kg}} = \qty{465.1}{kg} , $$
 and the brine is 534.9 kg.

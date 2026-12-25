@@ -1,0 +1,52 @@
+# T1, chapter 9. Two readings give the loss of a chimney. The still picture is figs/T1/t1-09-chimney-slider.py.
+inputs:
+  - key: oxygen
+    label: {en: "Oxygen in the dry smoke, percent", vi: "Oxy trong khói khô, phần trăm"}
+    min: 2
+    max: 10
+    step: 0.5
+    start: 3
+  - key: smoke
+    label: {en: "Temperature of the smoke", vi: "Nhiệt độ của khói"}
+    unit: "°C"
+    min: 60
+    max: 250
+    step: 10
+    start: 100
+readout:
+  - key: excess
+    label: {en: "Excess air, percent", vi: "Không khí dư, phần trăm"}
+    digits: 0
+  - key: loss
+    label: {en: "The warm smoke takes, percent of the lower value", vi: "Khói ấm mang đi, phần trăm của nhiệt trị thấp"}
+    digits: 1
+  - key: water
+    label: {en: "The water gets, percent", vi: "Nước nhận được, phần trăm"}
+    digits: 1
+say:
+  little:
+    en: "There is little air to spare. In a corner of the flame carbon monoxide may be made. Only a trained person sets the air."
+    vi: "Không khí dư còn ít. Ở một góc của ngọn lửa có thể sinh ra carbon monoxide. Chỉ người được đào tạo mới chỉnh không khí."
+  usual:
+    en: "The warm smoke takes 8 percent or less."
+    vi: "Khói ấm mang đi 8 phần trăm hoặc ít hơn."
+  much:
+    en: "The warm smoke takes more than 8 percent. There is much air in it, or it is hot, or both."
+    vi: "Khói ấm mang đi hơn 8 phần trăm. Trong khói có nhiều không khí, hoặc khói nóng, hoặc cả hai."
+# From the program of the still pictures (_t1_09.py), which finds the excess by halving, not by the formula. By hand with the
+# table of the chapter: 3.8 percent and 150 °C give 6.0; the short rule gives (0.041 + 0.035 x 0.149) x 75 = 3.5 for the first row.
+checks:
+  - in: {oxygen: 3, smoke: 100}
+    out: {excess: 14.9166666667, loss: 3.43342768677, water: 95.5665723132, say: usual}
+  - in: {oxygen: 9, smoke: 220}
+    out: {excess: 67.125, loss: 12.5921429225, water: 86.4078570775, say: much}
+  - in: {oxygen: 2, smoke: 60}
+    out: {excess: 9.42105263158, loss: 1.52986870269, water: 97.4701312973, say: little}
+  - in: {oxygen: 2, smoke: 250}
+    out: {excess: 9.42105263158, loss: 10.0240397863, water: 88.9759602137, say: little}
+  - in: {oxygen: 10, smoke: 60}
+    out: {excess: 81.3636363636, loss: 2.40288531903, water: 96.597114681, say: usual}
+  - in: {oxygen: 10, smoke: 250}
+    out: {excess: 81.3636363636, loss: 15.6951227551, water: 83.3048772449, say: much}
+  - in: {oxygen: 4, smoke: 150}
+    out: {excess: 21.0588235294, loss: 6.01659020634, water: 92.9834097937, say: usual}

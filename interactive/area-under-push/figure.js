@@ -40,7 +40,7 @@ chbFigure("area-under-push", (function () {
       p = [];
       for (i = 0; i <= 60; i++) { a = L(3) + (L(1) - L(3)) * i / 60; p.push(t.f2(X(a)) + "," + t.f2(Y(RT / 100 / a))); }
       out.push('<polyline class="axis" fill="none" stroke-width="1.4" points="' + p.join(" ") + '"/>');
-      [3, 1].forEach(function (q) { out.push('<circle class="dot-b" r="3.6" cx="' + t.f2(X(L(q))) + '" cy="' + t.f2(Y(q)) + '"/>'); });
+      [3, 1].forEach(function (q) { out.push('<circle class="dot" r="3.6" cx="' + t.f2(X(L(q))) + '" cy="' + t.f2(Y(q)) + '"/>'); });
       out.push(line("axis", X0, Y0, X1 + 8, Y0), line("axis", X0, Y0, X0, Y1 - 8));
       out.push(text("lab", X0 + 8, Y1 - 10, vi ? "áp suất bên ngoài (bar)" : "pressure outside (bar)", "start"));
       out.push(text("lab", X1 + 8, Y0 + 32, vi ? "thể tích (L)" : "volume (L)", "end"));
