@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.82pt" height="205.58pt" viewBox="0 0 377.82 205.58">
 <!-- figure f2-05-not-mixed from figs/F2/f2-05-not-mixed.py, function not_mixed; fig:mak-not-mixed -->
-<metadata id="m3-figure">{"name": "f2-05-not-mixed", "source": "figs/F2/f2-05-not-mixed.py", "function": "not_mixed", "labels": ["fig:mak-not-mixed"], "sha256": "f7c1af47b8a1cbde901ed78e1dbab1f7e852d10ae80518adf834d0e5122bdd60", "kind": "particles", "sidecar": "f39b187361c6993b7ec15702a20833e934e6199d6a11137b749832e7d78015b7", "alt": "Two flasks filled to the ring, each with two boxes that show ions. Before the mixing the box from the neck is empty and the box from the belly has nine sodium ions and nine chloride ions. After it both boxes have six of each."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-not-mixed", "source": "figs/F2/f2-05-not-mixed.py", "function": "not_mixed", "labels": ["fig:mak-not-mixed"], "sha256": "f7c1af47b8a1cbde901ed78e1dbab1f7e852d10ae80518adf834d0e5122bdd60", "kind": "particles", "sidecar": "b1e9729dba698d08ffa03845c4bccf51a4b935186f4d2bfad46d60a052be5446", "alt": "Two flasks filled to the ring, each with two boxes that show ions. Before the mixing the box from the neck is empty and the box from the belly has nine sodium ions and nine chloride ions. After it both boxes have six of each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

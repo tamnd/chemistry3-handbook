@@ -1,0 +1,40 @@
+title: "Chuỗi peptide"
+budget: 38
+concepts: [peptide-bond, amino-acid-residue, ramachandran-plot, alpha-helix, beta-sheet, disulfide-bond]
+figures:
+  - b1-04-opening-hair-and-silk
+  - b1-04-three-views-silk
+  - b1-04-join-two
+  - b1-04-field-chain-of-four
+  - b1-04-count-of-chains
+  - b1-04-check-read-sequence
+  - b1-04-bond-length-ruler
+  - b1-04-two-drawings-one-bond
+  - b1-04-flat-six
+  - b1-04-how-long-it-lasts
+  - b1-04-check-which-turns
+  - b1-04-stiff-cards-chain
+  - b1-04-bump-map
+  - b1-04-turn-phi-psi
+  - b1-04-ramachandran-measured
+  - b1-04-glycine-goes-anywhere
+  - b1-04-check-place-a-residue
+  - b1-04-helix-ladder
+  - b1-04-helix-from-atoms
+  - b1-04-where-side-chains-go
+  - b1-04-sheet-two-ways
+  - b1-04-wool-stretches
+  - b1-04-check-find-errors
+  - b1-04-insulin-bridges
+  - b1-04-lab-strip-and-folds
+  - b1-04-lab-angles-on-plot
+  - b1-04-error-side-chain-bonds
+  - b1-04-problem-strange-region
+  - b1-04-summary-peptide
+sims: []
+data: [ubiquitin-backbone]
+sources: []
+source: content/B1-biochemistry/04-the-peptide-chain/chapter.yaml
+source_hash: 16f4517c
+translator: agent:vi-2026-12
+reviewed_by: ""
