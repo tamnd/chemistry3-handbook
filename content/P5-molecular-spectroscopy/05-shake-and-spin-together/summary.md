@@ -14,7 +14,7 @@ One band and the questions that it answers. On each arrow stands what you read.
 - *To the floor.* A shaking molecule is a little longer. From the two constants you go back to the bottom of the valley, 127.46 pm for hydrogen chloride (@def:hcl-coupling-constant).
 - *Twins.* The heavier chlorine shakes a little slower. Its lines stand 2 cm⁻¹ to the left, with one third of the height (@ex:hcl-twins).
 - *A thermometer.* The hills show the crowd over the turning states. Warm gas has flat hills that stand far apart. For a number, take areas, and divide by the directions (@eq:hcl-boltzmann-plot).
-- *A needle.* When the dipole swings across the axis, the turning may stay as it is, and all these lines fall together in the middle (@rule:hcl-needle).
+- *A needle.* When the dipole swings across the axis, the turning may stay as it is, and all these lines fall together in the middle (@law:hcl-needle).
 - *Missing teeth.* In $\ce{CO2}$ every second state is absent. The teeth stand twice as far apart as one expects (@sec:hcl-second-tooth).
 
 ## The formulas and their limits

@@ -18,7 +18,7 @@ What is different? The packet of turn is the same. But now the molecule *bends*.
 Two dances of carbon dioxide. Above, the atoms move along the axis, and the charge swings along the axis as well. Below, they move across it. The small circle shows two such bends together, a quarter of a swing apart: the dipole then goes round. The motion is drawn much too large.
 :::
 
-::: rule rule:hcl-needle (The needle) {evidence=lab:hcl-one-hundred-twenty-seven lean="none: from the angular momentum of the photon; told in the text"}
+::: law law:hcl-needle (The needle) {evidence=lab:hcl-one-hundred-twenty-seven lean="none: from the angular momentum of the photon; told in the text"}
 A straight molecule has no Q branch when the dipole of the dance swings *along* its axis. It has one when the dipole swings *across* the axis. A molecule that is not straight has a Q branch in nearly all of its bands.
 :::
 
