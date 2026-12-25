@@ -16,7 +16,7 @@ You need squared paper, a ruler and a calculator. The numbers are in the folder 
 | Drink B | 60.48 | 65.52 | 63.19 | 66.09 | 67.21 |
 
 1. **Draw the chart.** Use @fig:vad-lab-chart or your own square, with the same scale on both sides. Put in the five dots and write the numbers of the groups beside them.
-2. **Draw the two means** as lines, and the slanted line through their crossing.
+2. **Draw the two means.** They are two lines. Then draw the slanted line through their crossing.
 3. **Look before you compute.** Which dots lie along the slanted line? Which one lies off it?
 4. **Sums and differences.** Compute $T$ and $D$ for each group, and then their standard deviations.
 5. **The two kinds of scatter.** Use @eq:vad-two-samples.

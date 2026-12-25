@@ -81,7 +81,7 @@ And one more condition. The number $s$ must come from somewhere else, from repea
 Does anybody do this? A team in Brazil made a method for caffeine and two other substances in coffee, and tested seven changes in eight runs [@dasilva2025]. They changed the mixture of the solvent, the warmth of the column, the flow, the wavelength, the maker of a solvent, the acid and its amount.
 
 ::: experiment xp:vad-coffee (Seven changes and three substances)
-For each of the three substances they looked at two things: the time of the peak and its area. That makes $7 \times 6 = 42$ effects. For each one they computed a p-value (@def:two-p-value) and called the effect real if it was under 0.05.
+For each of the three substances they looked at two things: the time of the peak and its area [@dasilva2025]. That makes $7 \times 6 = 42$ effects. For each one they computed a p-value (@def:two-p-value) and called the effect real if it was under 0.05.
 
 Two of the 42 were under 0.05. Both belong to the wavelength: one for the *area* of caffeine, 0.013, and one for the *time* of 5-caffeoylquinic acid, 0.032. The authors conclude that the method is robust, except for the wavelength.
 :::
