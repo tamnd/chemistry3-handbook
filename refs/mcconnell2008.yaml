@@ -1,0 +1,15 @@
+key: mcconnell2008
+type: article
+authors: [Joseph R. McConnell, Ross Edwards]
+title: "Coal burning leaves toxic heavy metal legacy in the Arctic"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 105
+number: 34
+year: 2008
+pages: "12140-12144"
+doi: 10.1073/pnas.0803564105
+accessed: 2026-12-24
+open: true
+note: "We read the summary in the data file, and computed with the numbers of the file."
+uses:
+  E2/10: "Lead, cadmium and thallium in one core of ice from 1772 to 2002, and coal as a source before petrol."
