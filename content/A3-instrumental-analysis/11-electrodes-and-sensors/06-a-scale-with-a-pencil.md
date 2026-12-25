@@ -6,8 +6,6 @@ You need a pencil, a ruler and paper. A pH meter with its buffers is not a thing
 
 ## Two buffers and three cups {#sec:sen-pencil}
 
-::: lab lab:sen-two-buffers (A scale with a pencil) {kind=activity materials=none}
-
 All cups have 25 °C. Each reading is uncertain by 1 mV.
 
 | In the cup | pH | Reading in mV |
@@ -24,7 +22,9 @@ After the lemonade the stick was rinsed and put into the rain water. Somebody wr
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | mV | 227.7 | 131.1 | 99.3 | 88.8 | 85.4 | 84.3 | 83.9 | 83.8 | 83.7 |
 
-1. **Predict.** How many seconds after the change do you trust the reading of the rain water? Write a number down.
+::: lab lab:sen-two-buffers (A scale with a pencil) {kind=activity materials=none}
+
+1. **Predict.** How many seconds after the change of the cup do you trust the reading? Write a number down.
 2. **Wait.** Draw the nine readings against the time, as in @fig:sen-lab-readings-in-time. Use the rule of @sec:sen-wait: two readings with ten seconds between them differ by less than 0.5 mV. Which reading do you take?
 3. **The scale.** Draw both buffers into a graph like @fig:sen-lab-two-buffers, and draw the line. Find the slope from the numbers. How many percent of 59.16 mV is it?
 4. **The cups.** Read all three pH values from your line. Then compute them. How far is your pencil from your calculator?
