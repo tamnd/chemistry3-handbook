@@ -100,12 +100,12 @@ def pill(c, x, y, said, ink=GREY):
     return x + w
 
 
-@figure("b2-03-in-line-transfer", size=(FULL, 3.7), kind="mechanism",
+@figure("b2-03-in-line-transfer", size=(FULL, 3.6), kind="mechanism",
         alt="Three stages. Before: a base B, the partner R-O-H with a free pair, the last phosphate of ATP with a magnesium ion, and ADP at its right. One curved arrow goes from the "
             "free pair to phosphorus, one from the bond P-O to the oxygen of ADP, one from the base to the hydrogen. In the middle phosphorus has five partners, two of them on one "
             "line with dashed bonds. After: the partner has the phosphate, and ADP is alone.")
 def in_line(c):
-    page(c, FULL, 3.7)
+    page(c, FULL, 3.6)
     # before
     y = 7.0
     words(c, 0.2, 8.95, "before", GREY, pos="right")
@@ -223,14 +223,14 @@ def pocket(c):
     words(c, 13.2, 0.45, "ATP and sugar side by side", PARTNER, pos="left")
 
 
-@figure("b2-03-check-the-arrows", size=(FULL, 3.7), kind="mechanism",
+@figure("b2-03-check-the-arrows", size=(FULL, 3.6), kind="mechanism",
         alt="Four drawings, A to D, each with the partner R-O-H, a phosphate and ADP at the right. A: an arrow from phosphorus to the oxygen of the partner, and one from the bond to "
             "ADP to its oxygen. B: the partner stands above the bond to ADP, and its arrow ends at phosphorus. C: an arrow from the free pair of the partner at the left to "
             "phosphorus, and one from the bond to ADP to its oxygen. D: only the arrow from the free pair to phosphorus.")
 def four(c):
-    page(c, FULL, 3.7)
+    page(c, FULL, 3.6)
     for k, name in enumerate("ABCD"):
-        x0, y0 = 0.15 + 6.65 * (k % 2), 4.8 - 4.6 * (k // 2)
+        x0, y0 = 0.15 + 6.65 * (k % 2), 4.65 - 4.55 * (k // 2)
         card(c, x0, y0, x0 + 6.5, y0 + 4.4)
         words(c, x0 + 0.4, y0 + 4.0, name, HEAT)
         y = y0 + 1.75

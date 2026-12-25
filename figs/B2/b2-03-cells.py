@@ -44,7 +44,7 @@ def line(c):
     p.axes([10.0**k for k in range(-5, 7)], (), r"quotient $[\mathrm{ADP}]\,[\mathrm{P_i}]\,/\,[\mathrm{ATP}]$ in mol/L", left=False)
     p.room(1e-5, 1e-2, RIGHT, 0.9)
     words(c, p.u(3.2e-4), 5.3, "living cells", RIGHT)
-    for name, high in ((RED, 0.17), (COLI, 0.37), (TIRED, 0.57)):
+    for name, high in ((RED, 0.66), (COLI, 0.46), (TIRED, 0.15)):
         q = quotient(*CELLS[name])
         c.segment(p.at(q, 0), p.at(q, high), color=TINT[name], width=1.6)
         c.point(p.at(q, high), color=TINT[name], r=2.4)
@@ -56,8 +56,8 @@ def line(c):
     near(REST / quotient(*CELLS[COLI]) / 1e8, 1.2, 1)
     c.arrow(p.at(REST, 0.68), p.at(1.0, 0.68), color=GREY, both=True)
     words(c, p.u(math.sqrt(REST)), p.v(0.68) + 0.25, "30.5 kJ/mol", GREY)
-    c.arrow(p.at(REST, 0.2), p.at(quotient(*CELLS[COLI]), 0.2), color=RIGHT, both=True)
-    words(c, p.u(60), p.v(0.2) + 0.25, r"a factor of $10^8$, 48 kJ/mol", RIGHT)
+    c.arrow(p.at(REST, 0.31), p.at(quotient(*CELLS[COLI]), 0.31), color=RIGHT, both=True)
+    words(c, p.u(60), p.v(0.31) + 0.25, r"a factor of $10^8$, 48 kJ/mol", RIGHT)
 
 
 @figure("b2-03-three-cells", size=(FULL, 2.7), kind="graph",
@@ -66,7 +66,8 @@ def line(c):
 def cells(c):
     page(c, FULL, 2.7)
     p = Plot(c, (1.6, 0.5, 13.0, 5.75), (0, 3), (-60, 0))
-    p.axes((), range(-60, 1, 10), "", r"$\Delta G$, kJ/mol", grid=True, bottom=False)
+    p.axes((), range(-60, 1, 10), "", "", grid=True, bottom=False)
+    words(c, p.u(0) - 1.35, 6.55, r"$\Delta G$, kJ/mol", pos="right")
     p.level(0, color=INK, dash="solid", width=0.8)
     for k, name in enumerate((COLI, RED, TIRED)):
         u, w, g = p.u(k + 0.36), 0.8, fall(*CELLS[name])
@@ -75,7 +76,7 @@ def cells(c):
         words(c, u, p.v(STANDARD / 2), "30.5")
         words(c, u, p.v((g + STANDARD) / 2), f"{STANDARD - g:.1f}")
         words(c, u, p.v(g) - 0.27, f"$-${-g:.1f}")
-        words(c, u + 0.35, 6.15, NAME[name], TINT[name])
+        words(c, u + 0.35, 6.1, NAME[name], TINT[name])
         t, d, f = CELLS[name]
         for j, (said, v) in enumerate((("ATP", t), ("ADP", d), (r"$\mathrm{P_i}$", f))):
             words(c, u + w + 0.15, p.v(-6) - 0.5 * j, f"{said} {v:g}", GREY, pos="right")
@@ -140,8 +141,8 @@ def hill(c):
         pts = []
         for k in range(121):
             t = k / 120
-            s = t * t * (3 - 2 * t)
-            pts.append((x0 + t * (x1 - x0), high + (low - high) * s + (top - (high + low) / 2) * math.exp(-((t - 0.5) / 0.13) ** 2) * (1 - (2 * t - 1) ** 8)))
+            end = high if t < 0.5 else low
+            pts.append((x0 + t * (x1 - x0), end + (top - end) * (1 - (2 * t - 1) ** 2) ** 9))
         return pts
 
     c.arrow((0.7, 0.7), (0.7, 6.3), color=INK, width=0.8)
@@ -152,16 +153,16 @@ def hill(c):
     c.path(way(3.9), color=RIGHT, width=1.8)
     atp(c, x0 - 1.25, high + 0.5, 0.3, "")
     words(c, x0 - 0.85, high + 0.45, "and partner", pos="right")
-    adp(c, x1 + 0.5, low + 0.5, 0.3, "")
-    phosphate(c, x1 + 1.05, low + 0.45, 0.09, "")
-    words(c, x1 + 1.2, low + 0.45, "on partner", pos="right")
+    adp(c, x1 + 0.75, low + 0.5, 0.3, "")
+    phosphate(c, x1 + 1.3, low + 0.45, 0.09, "")
+    words(c, x1 + 1.45, low + 0.45, "on partner", pos="right")
     c.segment((x1, high), (x1 + 0.9, high), color=GREY, width=0.7, dash="dashed")
     c.arrow((x1 + 0.2, high), (x1 + 0.2, low), color=GIBBS, width=1.8)
     words(c, x1 + 0.35, high + 0.3, "the fall: how far", GIBBS)
     c.segment((x0, high), (mid, high), color=GREY, width=0.7, dash="dashed")
     c.arrow((mid, high), (mid, 5.93), color=HEAT, width=1.4)
     words(c, mid + 0.9, 5.9, "without an enzyme: it waits", GREY, pos="right")
-    words(c, mid + 0.95, 3.95, "with the enzyme", RIGHT, pos="right")
-    words(c, mid - 1.0, 5.0, "the hill: how fast", HEAT, pos="left")
+    words(c, mid + 1.45, 3.75, "with the enzyme", RIGHT, pos="right")
+    words(c, mid - 1.25, 5.0, "the hill: how fast", HEAT, pos="left")
     c.arrow((x0 - 1.7, 0.75), (x1 + 1.7, 0.75), color=GREY, width=0.8)
     words(c, mid, 0.42, "way of the reaction", GREY)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.72pt" height="168.25pt" viewBox="0 0 365.72 168.25">
 <!-- figure b2-03-data-doubts from figs/B2/b2-03-cells.py, function doubts; fig:adp-data-doubts -->
-<metadata id="m3-figure">{"name": "b2-03-data-doubts", "source": "figs/B2/b2-03-cells.py", "function": "doubts", "labels": ["fig:adp-data-doubts"], "sha256": "72d1c3b96a243a5586d977737834c4b714d03bf3a89477ee85945f134b5f5b86", "kind": "graph", "alt": "A line from minus 60 to minus 40 kilojoules for one mole. Three points with bars of plus and minus 1.8: the red blood cell at minus 55.0, E. coli at minus 47.9, the tired cell at minus 44.2. The bars of the first two are far apart; those of the last two nearly touch."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-data-doubts", "source": "figs/B2/b2-03-cells.py", "function": "doubts", "labels": ["fig:adp-data-doubts"], "sha256": "76587c06978402d61a5d3db892ba82fe3eaaf7b074179ab1649a835b5288a0a9", "kind": "graph", "alt": "A line from minus 60 to minus 40 kilojoules for one mole. Three points with bars of plus and minus 1.8: the red blood cell at minus 55.0, E. coli at minus 47.9, the tired cell at minus 44.2. The bars of the first two are far apart; those of the last two nearly touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

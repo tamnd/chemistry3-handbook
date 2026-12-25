@@ -66,8 +66,8 @@ def coins(c):
             rect(c, u - w, p.v(kept), u + w, p.v(coin), tint(HEAT, 0.8), HEAT, 0.9)
             words(c, u, p.v((kept + coin) / 2), f"{coin - need:.0f}" if coin == 80 else f"{coin - need:.1f}", HEAT)
             words(c, u + w + 0.12, p.v((kept + coin) / 2), "heat", HEAT, pos="right")
-        words(c, u, p.v(coin) + 0.25, f"{coin:g}")
-        words(c, p.u(k + 0.42), 0.5, said, PHOSPHATE if k == 1 else GREY)
+        words(c, u, p.v(coin) + (0.25 if coin > need else -0.3), f"{coin:g}")
+        words(c, u, 0.5, said, PHOSPHATE if k == 1 else GREY)
     near(80 - need, 66, 0)
     p.level(need, color=RIGHT, width=1.2)
     words(c, 12.9, p.v(need) + 0.27, "a phosphate on glucose: 13.8", RIGHT, pos="left")
@@ -82,7 +82,7 @@ def the_map(c):
     m = Map(c, seen=(1,))
     for street, part, at, off in (("glycolysis", 1, 0.45, -0.32), ("circle", 0, 0.45, 0.32), ("synthase", 1, 0.4, 0.32)):
         m.mark(street, "atp", part, at, off)
-    for street, part, at, off in (("glycolysis", 0, 0.5, -0.32), ("store", 0, 0.5, 0.32), ("nitrogen", 0, 0.5, 0.32), ("fats", 0, 0.45, 0.32), ("calvin", 0, 0.55, -0.32),
+    for street, part, at, off in (("glycolysis", 0, 0.5, -0.32), ("store", 0, 0.5, 0.32), ("nitrogen", 0, 0.5, 0.32), ("fats", 0, 0.45, 0.32), ("calvin", 0, 0.3, -0.3),
                                   ("back", 0, 0.5, -0.32)):
         m.mark(street, "adp", part, at, off)
     atp(c, 3.2, 0.92, 0.2, "")

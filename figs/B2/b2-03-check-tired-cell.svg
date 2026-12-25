@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-03-check-tired-cell from figs/B2/b2-03-cells.py, function check; fig:adp-check-cell -->
-<metadata id="m3-figure">{"name": "b2-03-check-tired-cell", "source": "figs/B2/b2-03-cells.py", "function": "check", "labels": ["fig:adp-check-cell"], "sha256": "0519fd533565723f11fa81d4aa3ff0c7018c64524830bbc899da78b084b16bbf", "kind": "graph", "alt": "Four groups of three marks on a scale of powers of ten in millimoles for one litre. A: ATP 5, ADP 0.5, phosphate 6. B: 5, 0.2, 2. C: 2, 0.1, 6. D: 3, 3, 8."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-check-tired-cell", "source": "figs/B2/b2-03-cells.py", "function": "check", "labels": ["fig:adp-check-cell"], "sha256": "76587c06978402d61a5d3db892ba82fe3eaaf7b074179ab1649a835b5288a0a9", "kind": "graph", "alt": "Four groups of three marks on a scale of powers of ten in millimoles for one litre. A: ATP 5, ADP 0.5, phosphate 6. B: 5, 0.2, 2. C: 2, 0.1, 6. D: 3, 3, 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
