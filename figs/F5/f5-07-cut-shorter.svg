@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-07-cut-shorter from figs/F5/f5-07-length.py, function cut; fig:fou-cut-shorter -->
-<metadata id="m3-figure">{"name": "f5-07-cut-shorter", "source": "figs/F5/f5-07-length.py", "function": "cut", "labels": ["fig:fou-cut-shorter"], "sha256": "1edf9ac1fc10241482d09e28613af37fb79e6ccf965458fff712945bb43d713f", "kind": "graph", "alt": "Three pairs. Left, how much of a record is kept: up to 1.2, 0.3 and 0.1 centimetres. Right, the spectrum from 980 to 1020 per centimetre. All of the record: seven sharp lines, 4 apart. A quarter: seven hills that touch. A twelfth: one broad hill."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-cut-shorter", "source": "figs/F5/f5-07-length.py", "function": "cut", "labels": ["fig:fou-cut-shorter"], "sha256": "c1e6a1956006e57fdede67258f11a270fcfb9f09d4b3ed5fd6cc8cc8635c0154", "kind": "graph", "alt": "Three pairs. Left, how much of a record is kept: up to 1.2, 0.3 and 0.1 centimetres. Right, the spectrum from 980 to 1020 per centimetre. All of the record: seven sharp lines, 4 apart. A quarter: seven hills that touch. A twelfth: one broad hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

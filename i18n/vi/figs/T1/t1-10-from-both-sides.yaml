@@ -1,0 +1,6 @@
+"Time, min": "Thời gian, phút"
+"Level, cm": "Mực nước, cm"
+"starts empty": "bắt đầu khi rỗng"
+"starts at 20 cm": "bắt đầu ở 20 cm"
+"11.25 cm": "11,25 cm"
+"The level in centimetres against the time from 0 to 60 minutes for two buckets. One starts empty: 6.5 centimetres after 10 minutes, 9 after 20 and 11.1 after 60. The other starts at 20 centimetres: 16.1 after 10 minutes, 13.9 after 20 and 11.4 after 60. Both bend toward a dashed line at 11.25 centimetres.": "Đồ thị mực nước, tính bằng xentimét, theo thời gian từ 0 đến 60 phút, cho hai cái xô. Một xô bắt đầu khi rỗng: 6,5 xentimét sau 10 phút, 9 sau 20 và 11,1 sau 60 phút. Xô kia bắt đầu ở 20 xentimét: 16,1 sau 10 phút, 13,9 sau 20 và 11,4 sau 60 phút. Cả hai cong về phía một đường nét đứt ở 11,25 xentimét."

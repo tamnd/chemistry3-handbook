@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-12-crowd-keeps-it-alive from figs/O1/o1-12-crowd-keeps-it-alive.py, function crowd; fig:rad-crowd -->
-<metadata id="m3-figure">{"name": "o1-12-crowd-keeps-it-alive", "source": "figs/O1/o1-12-crowd-keeps-it-alive.py", "function": "crowd", "labels": ["fig:rad-crowd"], "sha256": "7674ad6bb69a6705ee7f881ff3a6da2e3b1a6bbdf8c573c964916b4691978f43", "kind": "molecule-3d", "alt": "Two views of a model of the triphenylmethyl radical. From the front, three benzene rings stand round one carbon atom like the blades of a propeller. From the side, the three bonds of the middle carbon lie in one plane and every ring is turned out of it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-crowd-keeps-it-alive", "source": "figs/O1/o1-12-crowd-keeps-it-alive.py", "function": "crowd", "labels": ["fig:rad-crowd"], "sha256": "cda90e7c337bd2ae51fe0f7cbd10eca3c62b4da10c58ede8894e4482b2f1d63e", "kind": "molecule-3d", "alt": "Two views of a model of the triphenylmethyl radical. From the front, three benzene rings stand round one carbon atom like the blades of a propeller. From the side, the three bonds of the middle carbon lie in one plane and every ring is turned out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

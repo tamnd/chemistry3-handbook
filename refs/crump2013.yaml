@@ -1,0 +1,15 @@
+key: crump2013
+type: article
+authors: [Kenny S. Crump, Cynthia Van Landingham, Teresa S. Bowers, Dexter Cahoy, Juhi K. Chandalia]
+title: "A statistical reevaluation of the data used in the Lanphear et al. (2005) pooled-analysis that related low levels of blood lead to intellectual deficits in children"
+journal: "Critical Reviews in Toxicology"
+volume: 43
+number: 9
+year: 2013
+pages: "785-799"
+doi: 10.3109/10408444.2013.832726
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "The same children counted again by others: the link stands, the bend below 10 micrograms is weaker."

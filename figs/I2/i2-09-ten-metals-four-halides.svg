@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-09-ten-metals-four-halides from figs/I2/i2-09-ten-metals-four-halides.py, function ten; fig:hsb-ten -->
-<metadata id="m3-figure">{"name": "i2-09-ten-metals-four-halides", "source": "figs/I2/i2-09-ten-metals-four-halides.py", "function": "ten", "labels": ["fig:hsb-ten"], "sha256": "8fd3d1811bd575187cde9d34736ea9cdf4d6a7a3e194a4e84a4d29944213e44d", "kind": "graph", "alt": "A graph of log K1 with ten lines for fluoride, chloride, bromide and iodide. Seven lines are grey. Three are strong: iron(III) falls, zinc(II) falls a little, silver(I) rises."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-ten-metals-four-halides", "source": "figs/I2/i2-09-ten-metals-four-halides.py", "function": "ten", "labels": ["fig:hsb-ten"], "sha256": "5b84c9de5e6c3f5a03781d90bb38e493e96daad9d1c835940f07c264b0176da4", "kind": "graph", "alt": "A graph of log K1 with ten lines for fluoride, chloride, bromide and iodide. Seven lines are grey. Three are strong: iron(III) falls, zinc(II) falls a little, silver(I) rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

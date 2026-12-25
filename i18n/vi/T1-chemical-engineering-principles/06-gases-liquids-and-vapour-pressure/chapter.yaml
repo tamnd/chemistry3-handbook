@@ -1,0 +1,11 @@
+title: Chất khí, chất lỏng và áp suất hơi
+budget: 42
+concepts: [relative-humidity, dew-point, humidity-ratio]
+figures: [t1-06-opening-two-glasses, t1-06-look-here-first, t1-06-gas-pipe-two-states, t1-06-normal-litre, t1-06-check-which-pipe, t1-06-compression-factor, t1-06-cylinder-slider, t1-06-z-explained-by-two-pulls, t1-06-one-percent-map, t1-06-check-ideal-or-not, t1-06-vapour-pressure-of-water, t1-06-water-does-not-need-the-air, t1-06-boiling-is-a-crossing, t1-06-three-pots, t1-06-check-read-the-line, t1-06-two-bars-of-humidity, t1-06-same-water-other-percent, t1-06-grams-in-a-room, t1-06-day-in-a-room, t1-06-check-which-is-wetter, t1-06-cool-until-it-gives, t1-06-three-views-dew, t1-06-where-it-gets-wet, t1-06-wall-with-a-cold-spot, t1-06-coil-with-streams, t1-06-check-dew, t1-06-chart-in-four-steps, t1-06-moist-air-chart, t1-06-roads-on-the-chart, t1-06-walk-on-the-chart, t1-06-history-carrier, t1-06-check-road, t1-06-lab-cold-glass, t1-06-data-two-stations, t1-06-error-sponge, t1-06-error-humid-is-heavy, t1-06-summary-water-in-air, t1-06-problem-museum, t1-06-problem-chart-of-a-dryer]
+sims: []
+data: [T1/water-steam, T1/two-stations]
+sources: [carrier1911, dwdcdc2026, energyairconditioning2026, epamould2026, greenspan1977, iapws2012, nistgasesz2026, osborne1983, poisoncontrolbattery2026, wikipediacarrier2026, wikipediastp2026]
+source: content/T1-chemical-engineering-principles/06-gases-liquids-and-vapour-pressure/chapter.yaml
+source_hash: 948aaaef
+translator: agent:vi-2026-12
+reviewed_by: ""

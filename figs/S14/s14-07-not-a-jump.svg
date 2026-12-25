@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure s14-07-not-a-jump from figs/S14/s14-07-not-a-jump.py, function film; fig:rng-not-a-jump -->
-<metadata id="m3-figure">{"name": "s14-07-not-a-jump", "source": "figs/S14/s14-07-not-a-jump.py", "function": "film", "labels": ["fig:rng-not-a-jump"], "sha256": "afd55657560b5602e49e924c70d075de0c9293ce1e1c10ed5a69a640bcfaec8f", "kind": "structure", "alt": "Two strips of film with five pictures each. In the upper strip the ring changes from one drawing to the other and back, and a red cross stands beside it. In the lower strip all five pictures show the same ring with six equal sides, and a green tick stands beside it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-not-a-jump", "source": "figs/S14/s14-07-not-a-jump.py", "function": "film", "labels": ["fig:rng-not-a-jump"], "sha256": "2d6dd6a1526a3daf4811d4839e66dd96315c9de8f8e1663775a4d2ec4b74fca4", "kind": "structure", "alt": "Two strips of film with five pictures each. In the upper strip the ring changes from one drawing to the other and back, and a red cross stands beside it. In the lower strip all five pictures show the same ring with six equal sides, and a green tick stands beside it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 304 4 L 362.25 4 L 362.25 77 L 304 77 Z M 304 4 "/>

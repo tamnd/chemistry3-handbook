@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t1-09-elements-as-sea-level from figs/T1/t1-09-elements-as-sea-level.py, function way; fig:enr-elements-as-sea-level -->
-<metadata id="m3-figure">{"name": "t1-09-elements-as-sea-level", "source": "figs/T1/t1-09-elements-as-sea-level.py", "function": "way", "labels": ["fig:enr-elements-as-sea-level"], "sha256": "0f29a2b660b6d3c8a2a229adf05f4b277d90e3ed4cc6e8109eda78384b71a208", "kind": "energy-profile", "alt": "Heats of formation as heights in kilojoules per mole. The sea level at 0 is made of the elements: hydrogen, nitrogen, oxygen and graphite. Ethyne stands 227 above it. Below it lie ammonia at minus 46, methane at minus 75, propane at minus 105, carbon monoxide at minus 111, water vapour at minus 242, liquid water at minus 286 and carbon dioxide at minus 394."}</metadata>
+<metadata id="m3-figure">{"name": "t1-09-elements-as-sea-level", "source": "figs/T1/t1-09-elements-as-sea-level.py", "function": "way", "labels": ["fig:enr-elements-as-sea-level"], "sha256": "67b0a5d04f6c22ac02aa16eea46451b87b9c3d3e6ef94fa0674927b9c09e77a1", "kind": "energy-profile", "alt": "Heats of formation as heights in kilojoules per mole. The sea level at 0 is made of the elements: hydrogen, nitrogen, oxygen and graphite. Ethyne stands 227 above it. Below it lie ammonia at minus 46, methane at minus 75, propane at minus 105, carbon monoxide at minus 111, water vapour at minus 242, liquid water at minus 286 and carbon dioxide at minus 394."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

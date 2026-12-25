@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-03-retinal-bent-and-straight from figs/O2/o2-03-retinal-bent-and-straight.py, function bent_and_straight; fig:imi-bent-straight -->
-<metadata id="m3-figure">{"name": "o2-03-retinal-bent-and-straight", "source": "figs/O2/o2-03-retinal-bent-and-straight.py", "function": "bent_and_straight", "labels": ["fig:imi-bent-straight"], "sha256": "5b56769fbb72e0186bce837d5015cf1c3e44d202ec2cad2b9dd3a97deba007f8", "kind": "structure", "alt": "Two skeletal formulas of retinal, each with a ring on the left, a chain with four double bonds and a C=O at the right end. The double bond between the carbon atoms 11 and 12 is in colour. Left: the chain has a bend at this bond and goes down. Right: the chain is stretched."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-retinal-bent-and-straight", "source": "figs/O2/o2-03-retinal-bent-and-straight.py", "function": "bent_and_straight", "labels": ["fig:imi-bent-straight"], "sha256": "01d550e7e7b8a54e22f45d10ef0a91901516d186a892b6477c5c18cbbe313a89", "kind": "structure", "alt": "Two skeletal formulas of retinal, each with a ring on the left, a chain with four double bonds and a C=O at the right end. The double bond between the carbon atoms 11 and 12 is in colour. Left: the chain has a bend at this bond and goes down. Right: the chain is stretched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
