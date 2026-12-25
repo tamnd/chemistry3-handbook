@@ -1,0 +1,45 @@
+# P5, chapter 10. The line R(7) of the third step of carbon monoxide at 6377.4 1/cm, at 22 degrees Celsius on a way of 80 cm, in the pure gas.
+# The width by motion and the area are calculated, the growth of the width with the pressure is measured (data/P5/co-widths-2002).
+# The shape is that of Voigt, added up in steps. The width uses the short formula of Olivero and Longbothum, good to 0.02 percent for the shape.
+# The still picture is figs/P5/p5-10-more-of-the-same-gas.py.
+inputs:
+  - key: p
+    label: {en: "Pressure of the pure gas", vi: "Áp suất của khí nguyên chất"}
+    unit: "kPa"
+    min: 1
+    max: 133
+    step: 1
+    start: 5
+readout:
+  - key: lost
+    label: {en: "Light missing in the middle, percent", vi: "Ánh sáng bị mất ở giữa vạch, phần trăm"}
+    digits: 1
+  - key: width
+    label: {en: "Line width", vi: "Độ rộng vạch"}
+    unit: "cm⁻¹"
+    digits: 3
+say:
+  deeper:
+    en: "A thin gas. More molecules make the line deeper, just as you would expect."
+    vi: "Khí loãng. Thêm phân tử thì vạch sâu thêm, đúng như bạn nghĩ."
+  corner:
+    en: "The middle grows more and more slowly. Look at the sides instead."
+    vi: "Chỗ giữa lớn lên mỗi lúc một chậm. Hãy nhìn sang hai bên."
+  wider:
+    en: "The middle has nearly stopped. The new molecules all go into the sides."
+    vi: "Chỗ giữa gần như đứng lại. Các phân tử mới đều dồn sang hai bên."
+  end:
+    en: "About five times the gas of 27 kPa, and the middle went from 16 to 18 percent."
+    vi: "Gấp chừng năm lần lượng khí ở 27 kPa, mà chỗ giữa chỉ đi từ 16 lên 18 phần trăm."
+# Computed in Python from the same rules.
+checks:
+  - in: {p: 1}
+    out: {lost: 2.3192136739041413, width: 0.015526856643725544, say: deeper}
+  - in: {p: 5}
+    out: {lost: 8.453745034335336, width: 0.01855104851187501, say: deeper}
+  - in: {p: 27}
+    out: {lost: 16.43311688666137, width: 0.04037953600188185, say: corner}
+  - in: {p: 66}
+    out: {lost: 17.72589803553529, width: 0.08725456176502641, say: wider}
+  - in: {p: 133}
+    out: {lost: 17.979276475314233, width: 0.1717616211633116, say: end}
