@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-05-check-which-kind from figs/I2/i2-05-check-which-kind.py, function check_which_kind; fig:hue-check-kind -->
-<metadata id="m3-figure">{"name": "i2-05-check-which-kind", "source": "figs/I2/i2-05-check-which-kind.py", "function": "check_which_kind", "labels": ["fig:hue-check-kind"], "sha256": "2c0bdaa6b5b4c69e87e907cb59fa1f411ed9b08b1a2fe79f01de6af80d081142", "kind": "spectrum", "alt": "Four hills on one axis from 350 to 750 nm. The upright axis is the strength from 0.01 to 10,000 with a factor of ten from mark to mark. A: strength 0.03 at 420 nm, narrow. B: 12 at 600 nm, broad. C: 600 at 660 nm. D: 6000 at 380 nm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-check-which-kind", "source": "figs/I2/i2-05-check-which-kind.py", "function": "check_which_kind", "labels": ["fig:hue-check-kind"], "sha256": "73a7aba4a76d9b8e33675c85c0edc6f6163abe9eebced073e006e62fb114c3a1", "kind": "spectrum", "alt": "Four hills on one axis from 350 to 750 nm. The upright axis is the strength from 0.01 to 10,000 with a factor of ten from mark to mark. A: strength 0.03 at 420 nm, narrow. B: 12 at 600 nm, broad. C: 600 at 660 nm. D: 6000 at 380 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

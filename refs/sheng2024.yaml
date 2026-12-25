@@ -1,0 +1,14 @@
+key: sheng2024
+type: article
+authors: [Hongyuan Sheng, Jingwen Sun, Oliver Rodríguez, Benjamin B. Hoar, Weitong Zhang, Danlei Xiang, Tianhua Tang, Avijit Hazra, Daniel S. Min, Abigail G. Doyle, Matthew S. Sigman, Cyrille Costentin, Quanquan Gu, Joaquín Rodríguez-López, Chong Liu]
+title: "Autonomous closed-loop mechanistic investigation of molecular electrochemistry via automation"
+journal: Nature Communications
+volume: 15
+year: 2024
+pages: "2781"
+doi: 10.1038/s41467-024-47210-x
+open: true
+accessed: 2026-12-24
+note: "The paper was read in the open copy at Europe PMC (PMC10981680), licence CC BY."
+uses:
+  P7/10: "How the curves of the cobalt couple were measured, and what bromobutane does to the product."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="212.47pt" viewBox="0 0 369.88 212.47">
 <!-- figure i2-05-move-the-bite from figs/I2/i2-05-move-the-bite.py, function move_the_bite; fig:hue-move -->
-<metadata id="m3-figure">{"name": "i2-05-move-the-bite", "source": "figs/I2/i2-05-move-the-bite.py", "function": "move_the_bite", "labels": ["fig:hue-move"], "sha256": "2f29c9246d29b6faac86b1d8f19316429badf5ea149a2221b7bc64f32a9e1f23", "kind": "spectrum", "alt": "Ten rainbows side by side in columns. In each one a dark place marks one band, from 400 nm in the first to 690 nm in the last. Below each stand two squares, thin layer and thick layer. The colours go from pale yellow over yellow, orange, pink-red, magenta and violet to blue, blue-green and nearly white."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-move-the-bite", "source": "figs/I2/i2-05-move-the-bite.py", "function": "move_the_bite", "labels": ["fig:hue-move"], "sha256": "43b408bc825aa5e347112e6a96dd48e69110cdc712e9bdcec90ebe44968199c7", "kind": "spectrum", "alt": "Ten rainbows side by side in columns. In each one a dark place marks one band, from 400 nm in the first to 690 nm in the last. Below each stand two squares, thin layer and thick layer. The colours go from pale yellow over yellow, orange, pink-red, magenta and violet to blue, blue-green and nearly white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
