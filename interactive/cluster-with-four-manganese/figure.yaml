@@ -1,0 +1,49 @@
+# B2, chapter 12. The cluster of four manganese ions, one calcium ion and five oxygen atoms that splits water, from the entry 3WU2 of the Protein Data Bank (CC0): the first
+# copy of the residue OEX, 1.9 angstroms, moved to its middle and turned so that no atom hides another one. A stick joins an oxygen atom and a metal ion that are less than
+# 2.7 angstroms apart; the one that is longer than 2.6 is dashed. The X-rays may have changed the cluster a little. The still picture is
+# figs/B2/b2-12-cluster-with-four-manganese.py.
+uses: space
+inputs:
+  - key: pair
+    label: {en: "Which pair, 1 to 4", vi: "Cặp nào, từ 1 đến 4"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: distance
+    label: {en: "Distance of the pair", vi: "Khoảng cách của cặp này"}
+    unit: Å
+    digits: 2
+say:
+  cube:
+    en: "Two manganese ions of the cube, close neighbours. Two oxygen atoms stand between them."
+    vi: "Hai ion manganese của khối lập phương, đứng sát nhau. Giữa chúng có hai nguyên tử oxygen."
+  outside:
+    en: "One of the two is Mn4, which hangs outside the cube."
+    vi: "Một trong hai ion là Mn4, nó treo bên ngoài khối lập phương."
+  far:
+    en: "Both are in the cube, but they stand further apart. One oxygen atom between them is pulled away from Mn1."
+    vi: "Cả hai đều ở trong khối lập phương nhưng xa nhau hơn. Một nguyên tử oxygen giữa chúng bị kéo ra xa Mn1."
+# The distances come from the places in the entry, computed by another program before the turn.
+checks:
+  - in: {pair: 1, turn: 0, tilt: 0}
+    out: {distance: 2.87, say: cube}
+  - in: {pair: 2, turn: 45, tilt: 30}
+    out: {distance: 2.88, say: cube}
+  - in: {pair: 3, turn: -90, tilt: 0}
+    out: {distance: 2.97, say: outside}
+  - in: {pair: 4, turn: 180, tilt: 90}
+    out: {distance: 3.28, say: far}

@@ -7,7 +7,7 @@ One photon frees one electron at the centre. But one O₂ needs four, all from t
 ## Flash by flash {#sec:psn-flashes}
 
 ::: experiment xp:psn-flash-pattern (Oxygen for each flash)
-In 1969 Pierre Joliot and his colleagues kept the light workshop of cells in the dark. Then they gave short flashes, one after another. Each flash was so short that a centre could take up only one photon. They measured the O₂ of each single flash. The first flash gave none, the second hardly any. The third gave much. Then came a dip, and the next tops were at the flashes 7, 11 and 15, each one lower than the last. In the end all flashes gave the same [@shevela2023].
+In 1969 Pierre Joliot and his colleagues kept the light workshop of cells in the dark. Then they gave short flashes, one after another. Each flash was so short that hardly a centre could take up two photons. They measured the O₂ of each single flash. The first flash gave none, the second hardly any. The third gave much. Then came a dip, and the next tops were at the flashes 7, 11 and 15, each one lower than the last. In the end all flashes gave the same [@shevela2023].
 :::
 
 A step of *four* in the oxygen. Not two, not eight. This is the signature of a collector that needs four electrons taken away before it gives off one O₂.
@@ -16,7 +16,7 @@ Bessel Kok turned this into a small model in 1970. Give the collector a number, 
 
 But why is the first top at the third flash, and not at the fourth? Because in the dark most of the collectors do not rest at S₀. They rest at S₁, with one step saved already. Three more, and O₂ comes.
 
-And why do the tops get lower? Not every flash hits. In about one case of ten the electron goes back before the next station has taken it, and the collector stays where it was. Then it is one step behind the others. After some rounds they are no longer in step, like people who clap together and slowly lose the beat.
+And why do the tops get lower? Not every flash hits. In about one case of ten the electron goes back before the next station has taken it, and the collector stays where it was [@han2012]. Then it is one step behind the others. After some rounds they are no longer in step, like people who clap together and slowly lose the beat.
 
 ::: example ex:psn-kok (Ten percent miss)
 *The question.* All collectors begin in S₁. At each flash 90 percent move on by one step, and 10 percent stay. How much O₂ comes with flashes 1 to 4? We measure in O₂ for each centre.
@@ -33,8 +33,10 @@ And why do the tops get lower? Not every flash hits. In about one case of ten th
 :::
 
 ::: figure fig:psn-flash-pattern {fig=b2-12-flash-pattern width=1}
-O₂ for each flash in the model of @ex:psn-kok. The tops are at 3, 7, 11 and 15. The grey line is the level after many flashes. Computed. In real cells a few centres also begin in S₀, and some are hit twice.
+O₂ for each flash in the model of @ex:psn-kok. The bars count only the misses. Their tops are at 3 and 7, and then they slip to 12 and 16. For the open dots five of a hundred centres are hit twice by each flash, and the tops stay at 11 and 15. The grey line is the level after many flashes. Computed.
 :::
+
+Did you see the slip? Misses alone put the collectors behind the beat. In the measurement the tops stay at 11 and 15. So some centres must run ahead, because a flash that lasts too long hits them a second time [@han2012]. A model is useful here in the place where it fails.
 
 Here is the second proof for @law:psn-oxygen-from-water that we promised. No CO₂ is needed for these flashes. A light workshop that is cut off from the carbon workshop still gives O₂, if something else takes the electrons. This was shown in the 1930s already, by Robert Hill [@wikipediaphotosynthesis2026]. The oxygen comes from a place that has nothing to do with CO₂.
 

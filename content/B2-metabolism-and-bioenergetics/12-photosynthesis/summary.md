@@ -10,7 +10,7 @@ title: Summary
 - On the ladder the way from water to NADPH has two lifts and two falls. It looks like a Z.
 - One O₂ needs at least eight photons. It gives 2 NADPH and 12 H⁺ in the sac.
 - The ring has 14 teeth, so one ATP costs 4.67 H⁺. Two H⁺ are missing for three ATP, and an electron on the ring road brings them. This is the ninth photon.
-- A cluster with four manganese ions and a calcium ion saves four steps. That is why O₂ comes at the flashes 3, 7, 11 and 15.
+- A cluster with four manganese ions and a calcium ion saves four steps. That is why O₂ has its tops at the flashes 3, 7, 11 and 15.
 - One round of the Calvin cycle: 3 CO₂, 9 ATP and 6 NADPH give one sugar with three carbon atoms, and 15 carbon atoms come back.
 - RuBisCO is slow, and it takes O₂ too. Then the leaf pays and loses carbon.
 - Maize parts the catching and the round between two rooms, and a cactus parts them between night and day. The pump of maize costs two ATP for each CO₂.

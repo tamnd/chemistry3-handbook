@@ -172,14 +172,29 @@ def stem(c, x, y, rows, bonds, high=0.56, wide=0.0, labelled=()):
             c.circle((x, v), 0.23, fill="white", color=LABEL, width=1.4)
         words(c, x, v, "C", LABEL if k in labelled else "ink")
         if a:
-            words(c, x - 0.14, v, a, pos="left")
+            words(c, x - 0.12, v, a, pos="left")
         if b:
-            words(c, x + 0.14, v, b, pos="right")
+            words(c, x + 0.1, v, b, pos="right")
     for k, b in enumerate(bonds):
         p, q = y - k * high - 0.2, y - (k + 1) * high + 0.2
         for s in ((0,) if b == 1 else (-0.045, 0.045)):
             c.segment((x + s, p), (x + s, q), color="ink", width=1.0)
     return out
+
+
+def oxo(c, x, y):
+    """A =O to the right of the C at (x, y)."""
+    for s in (-0.045, 0.045):
+        c.segment((x + 0.2, y + s), (x + 0.48, y + s), color="ink", width=1.0)
+    words(c, x + 0.68, y, "O")
+
+
+# ------------------------------------------------------------------------------------------ the collector
+# The first copy of the residue OEX in the entry 3WU2 of the Protein Data Bank, in angstroms, moved to its middle and turned so that no atom hides another one.
+CLUSTER = (("O1", 2.183, -0.466, 0.460), ("Ca1", 0.662, 0.452, 2.054), ("Mn1", 1.470, -1.891, -0.485), ("O2", 0.096, 1.649, -0.102), ("Mn2", 1.857, 0.888, -1.084),
+           ("O3", 0.805, -0.813, -1.814), ("Mn3", -0.951, 0.273, -0.957), ("O4", -2.468, 1.329, -0.065), ("Mn4", -2.949, -0.285, 1.173), ("O5", -0.704, -1.136, 0.819))
+EDGES = tuple((i, j) for i in range(10) for j in range(10) if CLUSTER[i][0][0] == "O" and CLUSTER[j][0][0] != "O" and math.dist(CLUSTER[i][1:], CLUSTER[j][1:]) < 2.7)
+assert len(EDGES) == 15
 
 
 # ------------------------------------------------------------------------------------------ the ladder
@@ -213,14 +228,14 @@ def lift(c, p, q, colour=RED, on=True):
 
 
 # ------------------------------------------------------------------------------------------ the flashes
-def flashes(n, start=1, miss=0.10):
-    """O2 for each centre at the flashes 1 to n, and the shares of the states after each flash."""
+def flashes(n, start=1, miss=0.10, twice=0.0):
+    """O2 for each centre at the flashes 1 to n, and the shares of the states after each flash. twice is the share that one flash moves by two steps."""
     s = [0.0] * 4
     s[start] = 1.0
     gas, states = [], []
     for _ in range(n):
-        gas.append(s[3] * (1 - miss))
-        s = [s[k] * miss + s[k - 1] * (1 - miss) for k in range(4)]
+        gas.append(s[3] * (1 - miss) + s[2] * twice)
+        s = [s[k] * miss + s[k - 1] * (1 - miss - twice) + s[k - 2] * twice for k in range(4)]
         states.append(tuple(s))
     return gas, states
 

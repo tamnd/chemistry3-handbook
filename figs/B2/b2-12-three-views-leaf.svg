@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b2-12-three-views-leaf from figs/B2/b2-12-three-views-leaf.py, function views; fig:psn-three-views -->
-<metadata id="m3-figure">{"name": "b2-12-three-views-leaf", "source": "figs/B2/b2-12-three-views-leaf.py", "function": "views", "labels": ["fig:psn-three-views"], "sha256": "50b55c5c194780d93ed50ffb3bd6add864ae655b801789b7785da81ec2fa35f8", "kind": "three-views", "alt": "Three pictures side by side. Left: a green leaf with veins in the light. Middle: a green oval body with flat sacs that lie in stacks. Right: a ladder of potentials on which an electron goes up twice and falls twice, in the shape of a Z on its side."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-three-views-leaf", "source": "figs/B2/b2-12-three-views-leaf.py", "function": "views", "labels": ["fig:psn-three-views"], "sha256": "0f625cbb1e683a1a015f587432f76267a8da5a504c785cb8d01987351b192d00", "kind": "three-views", "alt": "Three pictures side by side. Left: a green leaf with veins in the light. Middle: a green oval body with flat sacs that lie in stacks. Right: a ladder of potentials on which an electron goes up twice and falls twice, in the shape of a Z on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -280,11 +280,11 @@
 <use xlink:href="#glyph-0-21" x="279.07" y="100.552"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="342.661" y="76.401"/>
-<use xlink:href="#glyph-0-23" x="348.913" y="76.401"/>
-<use xlink:href="#glyph-0-24" x="355.13" y="76.401"/>
-<use xlink:href="#glyph-0-25" x="361.401" y="76.401"/>
-<use xlink:href="#glyph-0-19" x="366.24" y="76.401"/>
+<use xlink:href="#glyph-0-22" x="335.76" y="77.73"/>
+<use xlink:href="#glyph-0-23" x="342.013" y="77.73"/>
+<use xlink:href="#glyph-0-24" x="348.23" y="77.73"/>
+<use xlink:href="#glyph-0-25" x="354.5" y="77.73"/>
+<use xlink:href="#glyph-0-19" x="359.34" y="77.73"/>
 </g>
 <g fill="#b91c1c">
 <use xlink:href="#glyph-0-9" x="295.394" y="48.206"/>

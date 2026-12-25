@@ -18,7 +18,10 @@ def price(c):
     for x, k in COLOURS.items():
         p = f(x, energy(x))
         c.circle(p, 0.13, fill=k, color=k, width=0.8, layer=MARK)
-        words(c, p[0] + 0.12, p[1] + 0.28, f"{energy(x):.0f}", pos="right")
+        if x == 750:
+            words(c, p[0] - 0.12, p[1] - 0.3, f"{energy(x):.0f}", pos="left")
+        else:
+            words(c, p[0] + 0.12, p[1] + 0.28, f"{energy(x):.0f}", pos="right")
     for v in (1.5, 2.0, 2.5, 3.0):
         x, y = f(760, v * FARADAY)
         c.segment((x, y), (x + 0.1, y), color="ink", width=0.8)

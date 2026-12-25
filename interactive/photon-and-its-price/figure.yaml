@@ -1,0 +1,47 @@
+# B2, chapter 12. The energy of a mole of photons is N h c divided by the wavelength, 119626.57 kJ/mol times nm. Divided by the Faraday constant, 96.485 kJ/mol for a
+# volt, it is the height in volts to which one photon could lift one electron at most. The still picture is figs/B2/b2-12-photon-and-its-price.py. The checks come from
+# the number script of the chapter.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 7
+    step: 1
+    start: 5
+readout:
+  - key: nm
+    label: {en: "Wavelength", vi: "Bước sóng"}
+    unit: nm
+    digits: 0
+  - key: energy
+    label: {en: "Energy", vi: "Năng lượng"}
+    unit: kJ/mol
+    digits: 0
+  - key: volts
+    label: {en: "One electron, at most", vi: "Một electron, nhiều nhất"}
+    unit: V
+    digits: 2
+say:
+  blue:
+    en: "Much energy. In a leaf the part above that of a red photon turns to heat at once."
+    vi: "Nhiều năng lượng. Trong lá, phần dư so với photon đỏ biến thành nhiệt ngay."
+  green:
+    en: "Enough for a lift, but chlorophyll takes up little of this light in one pass."
+    vi: "Đủ cho một lần nâng, nhưng mỗi lần ánh sáng này đi qua, chlorophyll chỉ hấp thụ một ít."
+  red:
+    en: "Red light. One photon, one lift. A blue photon does no more in a leaf."
+    vi: "Ánh sáng đỏ. Một photon, một lần nâng. Trong lá, photon xanh lam cũng không làm được hơn."
+  beyond:
+    en: "Beyond red. Nearly all of this light goes through the leaf or comes back from it."
+    vi: "Quá vùng đỏ. Gần như toàn bộ ánh sáng này đi xuyên qua lá hoặc bị hắt trở lại."
+checks:
+  - in: {n: 0}
+    out: {nm: 400, energy: 299.07, volts: 3.10, say: blue}
+  - in: {n: 1}
+    out: {nm: 450, energy: 265.84, volts: 2.755, say: blue}
+  - in: {n: 4}
+    out: {nm: 600, energy: 199.38, volts: 2.066, say: green}
+  - in: {n: 6}
+    out: {nm: 700, energy: 170.9, volts: 1.771, say: red}
+  - in: {n: 7}
+    out: {nm: 750, energy: 159.5, volts: 1.653, say: beyond}

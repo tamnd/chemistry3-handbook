@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b2-12-opening-tree-on-a-balance from figs/B2/b2-12-opening-tree-on-a-balance.py, function balance; fig:psn-opening -->
-<metadata id="m3-figure">{"name": "b2-12-opening-tree-on-a-balance", "source": "figs/B2/b2-12-opening-tree-on-a-balance.py", "function": "balance", "labels": ["fig:psn-opening"], "sha256": "bd8f72cdb355258c4a1132418e724709870e84843438581aedc4e4b2cce2d5f3", "kind": "drawing", "alt": "A balance with two pans at the same height. On the left pan are 1000 kg of dry wood, drawn as a trunk, and above it 1070 kg of oxygen gas that went off. On the right pan are 600 kg of water and above it 1470 kg of carbon dioxide. Both piles are equally high."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-opening-tree-on-a-balance", "source": "figs/B2/b2-12-opening-tree-on-a-balance.py", "function": "balance", "labels": ["fig:psn-opening"], "sha256": "65a1119d99bb459027504da7b50469f7dd4d4dd324df31c9cfa422fb2f59534f", "kind": "drawing", "alt": "A balance with two pans at the same height. On the left pan are 1000 kg of dry wood, drawn as a trunk, and above it 1070 kg of oxygen gas that went off. On the right pan are 600 kg of water and above it 1470 kg of carbon dioxide. Both piles are equally high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
