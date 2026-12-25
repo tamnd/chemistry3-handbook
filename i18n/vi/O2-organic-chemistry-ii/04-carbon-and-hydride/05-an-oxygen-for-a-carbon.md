@@ -40,7 +40,7 @@ Theo cách viết gọn của tập này, từ của phản ứng là A L\*. M�
 
 Trong sách có hai cách vẽ con đường này. Theo cách cũ hơn, ylide và aldehyde trước hết tạo ra một mạch có một dấu cộng và một dấu trừ, rồi mới đến vòng. Chính Wittig đã tìm thấy một mạch như thế với một aldehyde [@wittig1979]. Trong các công trình về sau, khi không có muối lithium, người ta tìm thấy vòng mà không tìm thấy mạch [@wikipediawittigreaction2026]. Vì vậy chúng ta vẽ ngay cái vòng.
 
-Làm sao người ta tìm ra điều này? Nhờ một bất ngờ. Wittig có một ylide với nitơ ở chỗ của phosphorus. Với một ketone, nó cho mạch có hai điện tích. Ông chờ đợi điều tương tự từ ylide có phosphorus. Trong bài diễn giảng của mình, ông nói rằng "thật đáng kinh ngạc", ông nhận được triphenylphosphine oxide và một alkene [@wittig1979]. Nhờ công trình này, ông cùng nhận giải Nobel Hoá học năm 1979 với một người khác.
+Làm sao người ta tìm ra điều này? Nhờ một bất ngờ. Wittig có một ylide với nitơ ở chỗ của phosphorus. Với một ketone, nó cho mạch có hai điện tích. Ông đoán sẽ gặp điều tương tự từ ylide có phosphorus. Trong bài diễn giảng của mình, ông nói rằng "thật đáng kinh ngạc", ông nhận được triphenylphosphine oxide và một alkene [@wittig1979]. Nhờ công trình này, ông cùng nhận giải Nobel Hoá học năm 1979 với một người khác.
 
 ## Ai trả giá? {#sec:gri-who-pays}
 

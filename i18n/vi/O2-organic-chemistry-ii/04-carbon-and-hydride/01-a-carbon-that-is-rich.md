@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hãy lấy bromomethane, $\ce{CH3Br}$. Bromine kéo cặp electron của liên kết về phía mình, và nguyên tử carbon còn lại hơi nghèo. Vì thế trong Chương 8 của Tập O1, một tác nhân nucleophile tìm đến carbon. Bây giờ hãy đặt một nguyên tử magnesium vào giữa hai nguyên tử ấy. Công thức là $\ce{CH3MgBr}$, và tên của nó là methylmagnesium bromide. Trên giấy, đó chỉ là thêm một nguyên tử. Với nguyên tử carbon, đó là một cuộc đời khác.
 
-*Các tác nhân này bốc cháy.* Khi gặp nước, các tác nhân có liên kết carbon-kim loại sinh ra một khí cháy được. Một số chất tự bắt lửa trong không khí. Chúng chỉ dành cho người đã qua đào tạo, trong phòng thí nghiệm. Chương này giải thích chúng trên giấy, và không chỉ cách tạo ra hay cách dùng chúng.
+*Các tác nhân này bốc cháy.* Khi gặp nước, các tác nhân có liên kết carbon-kim loại sinh ra một khí cháy được. Một số chất tự bắt lửa trong không khí. Chúng chỉ dành cho người đã qua đào tạo, trong phòng thí nghiệm. Chương này giải thích chúng trên giấy, và không hướng dẫn cách tạo ra hay cách dùng chúng.
 
 @fig:gri-three-views cho thấy tác nhân này qua ba cách nhìn mà bạn đã biết. Người ta thường giữ nó trong một chất lỏng không có nước, dưới một khí không có oxygen.
 

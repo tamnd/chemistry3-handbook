@@ -48,7 +48,7 @@ reviewed_by: ""
 ::: answer exr:gri-rich-end
 1. Giàu: C trong $\ce{CH3MgBr}$, H trong $\ce{BH4-}$, C trong ylide. Nghèo: C trong $\ce{CH3Br}$, H trong $\ce{H3O+}$, C của C=O trong acetone.
 2. Ylide có một cặp riêng trong hình vẽ bên trái của nó. Hai chất kia mang đến cặp electron của một liên kết.
-3. Mũi tên bắt đầu ở liên kết C-Mg, và ở liên kết B-H.
+3. Mũi tên bắt đầu ở liên kết C−Mg, và ở liên kết B-H.
 :::
 
 ::: solution exr:gri-rich-end
@@ -64,7 +64,7 @@ Sau đó hãy tìm các cặp riêng. Ở chỗ một nguyên tử giàu không 
 :::
 
 ::: solution exr:gri-six-additions
-Hãy vẽ hợp chất có C=O, đổi C=O thành C-OH, và thêm bên cho vào nguyên tử carbon này. Bên cho bằng carbon thêm một nhóm carbon, còn một hydride thêm H.
+Hãy vẽ hợp chất có C=O, đổi C=O thành C−OH, và thêm bên cho vào nguyên tử carbon này. Bên cho bằng carbon thêm một nhóm carbon, còn một hydride thêm H.
 
 Hãy đếm các nhóm carbon trên nguyên tử có OH: một nhóm là bậc một, hai nhóm là bậc hai, ba nhóm là bậc ba.
 

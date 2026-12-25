@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-04-deck-of-halves from figs/O2/o2-04-deck-of-halves.py, function deck; fig:gri-deck -->
-<metadata id="m3-figure">{"name": "o2-04-deck-of-halves", "source": "figs/O2/o2-04-deck-of-halves.py", "function": "deck", "labels": ["fig:gri-deck"], "sha256": "bf22da5bc9a3c389aa3e422c180714eb72e00aaf0e465e1d65dd89352ab0e451", "kind": "drawing", "sidecar": "9abd3ab6d844888c6f984a6720f8c682ad3bfd7445ded8190d07b9fda93230e6", "alt": "Twelve cards. Five givers in the upper row: the reagents with a methyl, a propyl and a pentyl group, a mild hydride, and a reagent with its own OH group and a question mark. Seven partners below: methanal, ethanal, butanal, hexanal, acetone, nonan-4-one, and 4-hydroxybutan-2-one with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-deck-of-halves", "source": "figs/O2/o2-04-deck-of-halves.py", "function": "deck", "labels": ["fig:gri-deck"], "sha256": "bf22da5bc9a3c389aa3e422c180714eb72e00aaf0e465e1d65dd89352ab0e451", "kind": "drawing", "sidecar": "5113363e61909e959c3f108face4ed762baf5b1253b2f7d96c83f01f9bfc5c8b", "alt": "Twelve cards. Five givers in the upper row: the reagents with a methyl, a propyl and a pentyl group, a mild hydride, and a reagent with its own OH group and a question mark. Seven partners below: methanal, ethanal, butanal, hexanal, acetone, nonan-4-one, and 4-hydroxybutan-2-one with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -439,39 +439,40 @@
 <use xlink:href="#glyph-0-27" x="318.235" y="213.762"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="141.351" y="233.582"/>
-<use xlink:href="#glyph-0-34" x="146.205" y="233.582"/>
-<use xlink:href="#glyph-0-35" x="150.961" y="233.582"/>
-<use xlink:href="#glyph-0-3" x="155.448" y="233.582"/>
+<use xlink:href="#glyph-0-2" x="140.59" y="233.582"/>
+<use xlink:href="#glyph-0-34" x="145.444" y="233.582"/>
+<use xlink:href="#glyph-0-35" x="150.199" y="233.582"/>
+<use xlink:href="#glyph-0-3" x="154.686" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-36" x="161.52" y="233.582"/>
-<use xlink:href="#glyph-0-37" x="166.052" y="233.582"/>
-<use xlink:href="#glyph-0-2" x="170.055" y="233.582"/>
+<use xlink:href="#glyph-0-36" x="160.759" y="233.582"/>
+<use xlink:href="#glyph-0-37" x="165.29" y="233.582"/>
+<use xlink:href="#glyph-0-2" x="169.294" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-29" x="177.148" y="233.582"/>
-<use xlink:href="#glyph-0-14" x="179.978" y="233.582"/>
+<use xlink:href="#glyph-0-29" x="176.387" y="233.582"/>
+<use xlink:href="#glyph-0-14" x="179.217" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="183.247" y="233.582"/>
-<use xlink:href="#glyph-0-2" x="187.761" y="233.582"/>
-<use xlink:href="#glyph-0-10" x="192.615" y="233.582"/>
+<use xlink:href="#glyph-0-5" x="182.486" y="233.582"/>
+<use xlink:href="#glyph-0-2" x="187" y="233.582"/>
+<use xlink:href="#glyph-0-10" x="191.854" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="199.323" y="233.582"/>
-<use xlink:href="#glyph-0-34" x="203.739" y="233.582"/>
-<use xlink:href="#glyph-0-35" x="208.494" y="233.582"/>
-<use xlink:href="#glyph-0-3" x="212.981" y="233.582"/>
+<use xlink:href="#glyph-0-10" x="198.562" y="233.582"/>
+<use xlink:href="#glyph-0-22" x="203.04" y="233.582"/>
+<use xlink:href="#glyph-0-16" x="205.467" y="233.582"/>
+<use xlink:href="#glyph-0-22" x="209.56" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-29" x="219.054" y="233.582"/>
-<use xlink:href="#glyph-0-4" x="221.884" y="233.582"/>
-<use xlink:href="#glyph-0-9" x="226.702" y="233.582"/>
+<use xlink:href="#glyph-0-36" x="214.226" y="233.582"/>
+<use xlink:href="#glyph-0-5" x="218.758" y="233.582"/>
+<use xlink:href="#glyph-0-6" x="223.272" y="233.582"/>
+<use xlink:href="#glyph-0-2" x="227.365" y="233.582"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="233.697" y="233.582"/>
-<use xlink:href="#glyph-0-16" x="238.515" y="233.582"/>
-<use xlink:href="#glyph-0-22" x="242.608" y="233.582"/>
+<use xlink:href="#glyph-0-4" x="234.458" y="233.582"/>
+<use xlink:href="#glyph-0-16" x="239.276" y="233.582"/>
+<use xlink:href="#glyph-0-22" x="243.369" y="233.582"/>
 </g>
 </svg>

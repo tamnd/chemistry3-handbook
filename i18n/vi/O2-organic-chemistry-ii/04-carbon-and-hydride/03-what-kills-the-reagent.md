@@ -25,7 +25,7 @@ $$ K = \frac{K_\mathrm{a}(\ce{H2O})}{K_\mathrm{a}(\ce{RH})} = 10^{\,\mathrm{p}K_
 :::
 
 ::: example ex:gri-water
-**Một con số có 42 chữ số không.** *Nước có p$K_\mathrm{a}$ là 14,00, và methane có khoảng 56 [@wikipediacarbanion2026]. Hằng số của nhóm methyl với nước lớn bao nhiêu?*
+**Một con số có 42 chữ số 0.** *Nước có p$K_\mathrm{a}$ là 14,00, và methane có khoảng 56 [@wikipediacarbanion2026]. Hằng số của nhóm methyl với nước lớn bao nhiêu?*
 
 *Lời giải.* Theo @eq:gri-dry-glass, đó là $K = 10^{56 - 14} = 10^{42}$.
 

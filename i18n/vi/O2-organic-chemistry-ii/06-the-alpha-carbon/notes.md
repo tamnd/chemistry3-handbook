@@ -16,7 +16,7 @@ Trong cùng bài báo ấy có các mũi tên cong. Chúng cho thấy một liê
 
 ## Ngày nay dùng ở đâu
 
-Các tế bào của bạn làm ra enolate và enol suốt ngày, bằng enzyme và không cần base mạnh. Trong quá trình phân giải đường, một enzyme biến một ketone thành một aldehyde: nó lấy một proton từ nguyên tử carbon cạnh C=O rồi trả lại ở nguyên tử kế bên, và ở giữa có một enol mang hai nhóm OH [@wikipediatim2026]. Vài bậc sau đó, một enzyme khác làm ra một enol mang một nhóm phosphate. Khi enol này được thả ra, nó rơi xuống dạng keto, và tế bào dùng năng lượng của cú rơi ấy [@wikipediaenol2026]. \qty{35.6}{kJ/mol} của chương này là một phần lí do khiến việc đó làm được.
+Các tế bào của bạn làm ra enolate và enol suốt ngày, bằng enzyme và không cần base mạnh. Trong quá trình phân giải đường, một enzyme biến một ketone thành một aldehyde: nó lấy một proton từ nguyên tử carbon cạnh C=O rồi trả lại ở nguyên tử kế bên, và ở giữa có một enol mang hai nhóm OH [@wikipediatim2026]. Vài giai đoạn sau đó, một enzyme khác làm ra một enol mang một nhóm phosphate. Khi enol này được thả ra, nó rơi xuống dạng keto, và tế bào dùng năng lượng của cú rơi ấy [@wikipediaenol2026]. \qty{35.6}{kJ/mol} của chương này là một phần lí do khiến việc đó làm được.
 
 Một cái tay mất dần có thể làm đồng hồ. Các amino acid của một cơ thể sống gần như đều có cùng một tay. Mỗi amino acid có tay ở một carbon alpha, nên sau khi cơ thể chết, tay ấy mất dần trong hàng nghìn năm. Từ phần của tay kia trong một vỏ sò hay một chiếc răng cổ, người ta ước lượng tuổi của nó [@wikipediaracemization2026].
 

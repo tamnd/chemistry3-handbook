@@ -24,7 +24,7 @@ In each of your cells hydride goes from molecule to molecule all day. The carrie
 
 ## Where it goes
 
-Chapter 5 makes a rich carbon atom in another way. The atom beside a C=O group can lose a proton, and no metal is bound to it. Such a carbon atom can be made in water and in a cell. Chapter 6 joins it to other molecules. Volume B2 follows lactate and NADH through the cell. Later volumes on organic chemistry have more metals, and there two carbon atoms meet that are both poor at the start.
+Chapter 6 makes a rich carbon atom in another way. The atom beside a C=O group can lose a proton, and no metal is bound to it. Such a carbon atom can be made in water and in a cell. Chapter 7 joins it to other molecules. Volume B2 follows lactate and NADH through the cell. Later volumes on organic chemistry have more metals, and there two carbon atoms meet that are both poor at the start.
 
 ## Other books
 

@@ -16,7 +16,7 @@ Hãy lấy một phân tử có C−H nằm giữa hai nhóm C=O, methyl 3-oxobu
 H, rồi E. Base lấy proton ở giữa hai nhóm C=O. Sau đó carbon alpha cho nguyên tử carbon của bromoethane một cặp electron, và bromide rời đi.
 :::
 
-Bậc thứ hai là một phản ứng SN2, với enolate làm tác nhân nucleophile. Vậy mọi điều bạn biết từ O1 cũng đúng ở đây. Bạn phản ứng nhận cặp electron từ phía sau (@sec:sub-from-behind). Một bromide chật chội ở nguyên tử carbon của nó thì phản ứng chậm, hoặc nó mất HBr thay vì chịu thế. Còn một nhóm rời nằm trên một C=C phẳng hay trên một vòng benzene thì không tham gia.
+Giai đoạn thứ hai là một phản ứng SN2, với enolate làm tác nhân nucleophile. Vậy mọi điều bạn biết từ O1 cũng đúng ở đây. Bạn phản ứng nhận cặp electron từ phía sau (@sec:sub-from-behind). Một bromide chật chội ở nguyên tử carbon của nó thì phản ứng chậm, hoặc nó mất HBr thay vì chịu thế. Còn một nhóm rời nằm trên một C=C phẳng hay trên một vòng benzene thì không tham gia.
 
 Ta được gì? Một liên kết C−C mới. Đến giờ bạn có ít cách tạo ra nó: các tác nhân Grignard của Chương 4 và gần như chỉ có thế. Ở đây bạn chọn được cả hai mảnh, và liên kết mới luôn ở cùng một chỗ, tại carbon alpha. Khi nhìn một phân tử chất đích, bạn có thể đọc ngược lại: tìm C=O, đi đến carbon alpha, và cắt một liên kết ở đó.
 
@@ -68,7 +68,7 @@ Cho đến giờ, một base lấy một *proton* khỏi carbon alpha. Còn mộ
 3-Oxobutanoic acid là một carboxylic acid có thêm một nhóm C=O ở carbon beta. Nó không sống lâu. Trong nước ở 37 °C, một nửa của nó tan rã sau 140 phút [@wikipediaacetoaceticacid2026]. Còn lại là acetone và $\ce{CO2}$. @fig:alp-co2 cho thấy cách nó xảy ra.
 
 ::: figure fig:alp-co2 {fig=o2-06-co2-goes-out width=1}
-Acid tự khép thành một vòng sáu nguyên tử. Trong một bước, proton đi đến oxygen của ketone, liên kết C−C mở ra, và $\ce{CO2}$ rời đi. Còn lại một enol, và nó trở thành một ketone.
+Acid tự khép thành một vòng sáu nguyên tử. Trong một giai đoạn, proton đi đến oxygen của ketone, liên kết C−C mở ra, và $\ce{CO2}$ rời đi. Còn lại một enol, và nó trở thành một ketone.
 :::
 
 Hãy theo cặp electron của liên kết C−C bị đứt. Nó vào giữa carbon alpha và nguyên tử carbon của ketone, còn cặp π của ketone nhận proton. Lại là bức tranh của @fig:alp-two-drawings: một cặp electron cạnh một C=O tìm được nhà ở oxygen. Butanoic acid, $\ce{CH3CH2CH2COOH}$, không có C=O ở chỗ này. Cặp electron của nó sẽ không có nhà, và acid ấy bền. Bạn giữ nó được hàng năm.

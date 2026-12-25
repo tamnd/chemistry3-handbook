@@ -78,7 +78,7 @@ Dây thừng thì lấy (b), vì amide chờ lâu nhất. Sợi chỉ phải t�
 :::: solution exr:acy-marked-oxygen
 @fig:acy-answer-mark có các hình vẽ.
 
-- *(a)* Điều mắt thấy: một chất lỏng trong suốt trước và sau, có thể cùng một giọt ester nhỏ dần. Không thấy được dấu. Ở mức hạt, một số ester có dấu và một số không. Trong các phương trình, động tác A đi cả hai chiều, động tác L đi cả hai chiều, còn bậc cuối, proton sang hydroxide, chỉ đi một chiều.
+- *(a)* Điều mắt thấy: một chất lỏng trong suốt trước và sau, có thể cùng một giọt ester nhỏ dần. Không thấy được dấu. Ở mức hạt, một số ester có dấu và một số không. Trong các phương trình, động tác A đi cả hai chiều, động tác L đi cả hai chiều, còn giai đoạn cuối, proton sang hydroxide, chỉ đi một chiều.
 - *(b)* Ở ba nơi. Trong một ester chưa bị chạm đến, hoặc đã quay lại mà vẫn còn dấu. Trong ion benzoate, ở một trong hai nguyên tử oxygen giống nhau. Và trong một ion hydroxide hay một phân tử nước, nếu chính nguyên tử oxygen có dấu đã rời đi.
 - *(c)* Không. Nguyên tử oxygen của methanol nằm trong nhóm $\ce{OCH3}$ ngay từ đầu. Liên kết của nó với $\ce{CH3}$ không bao giờ bị cắt, và nó không bao giờ trở thành nguyên tử oxygen của C=O.
 - *(d)* Có. Bạn phản ứng có dấu đi vào, một proton chuyển chỗ, và nguyên tử oxygen cũ rời đi. Bây giờ ester có dấu. Vẫn là thí nghiệm ấy, kể từ phía bên kia.
@@ -91,7 +91,7 @@ Câu trả lời cho @exr:acy-marked-oxygen. Chấm tô kín là oxygen nặng. 
 
 ::: solution exr:acy-judge
 - *(a)* Hình B đúng. Acid có một proton ở nguyên tử oxygen của C=O, và một phân tử ethanol trung hoà mang cặp electron đến. Mũi tên thứ hai đi từ C=O lên nguyên tử oxygen của nó. Trong hình A, bạn phản ứng là một ion ethoxide. Trong một acid mạnh không có ion nào như thế. Trong hình C, mũi tên bắt đầu ở nguyên tử carbon và kết thúc ở ethanol. Mũi tên bắt đầu ở nơi có cặp electron, mà cặp ấy ở nguyên tử oxygen của ethanol.
-- *(b)* Đó là hình A. Ethoxide quen sống trong một bình có base mạnh. Nhưng ở đó acetic acid đã cho proton đi từ lâu, và một ion carboxylate thì không nhận bạn phản ứng nào. Nếu thay acid bằng một ester thì bậc này xảy ra.
+- *(b)* Đó là hình A. Ethoxide quen sống trong một bình có base mạnh. Nhưng ở đó acetic acid đã cho proton đi từ lâu, và một ion carboxylate thì không nhận bạn phản ứng nào. Nếu thay acid bằng một ester thì giai đoạn này xảy ra.
 - *(c)* Sự đi lại. Nguyên tử oxygen của phần ethanol mang dấu cộng, và nó cho proton của mình đi. Một nhóm $\ce{OH}$ nhận một proton. Sau đó đến động tác L, và nước rời đi.
 :::
 

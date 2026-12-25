@@ -100,23 +100,23 @@ Phần ester khi có từ 0,5 đến 20 phần alcohol, với hằng số từ 0
 Bây giờ đến người anh em sinh đôi kia. Hydroxide không phải là một chất xúc tác gắn vào rồi lại rời ra. Nó là một bạn phản ứng, nó đi vào, và ở lại trong sản phẩm.
 
 ::: figure fig:acy-base-ends-it {fig=o2-05-base-ends-it width=1}
-Ethyl acetate và hydroxide. Hai bước đầu đi được cả hai chiều. Bước thứ ba chỉ đi một chiều, vì acid trao proton của nó cho một base mạnh. Không khung nào có dấu cộng ở nguyên tử oxygen, vì trong môi trường base không có gì giữ lại một proton thừa.
+Ethyl acetate và hydroxide. Hai giai đoạn đầu đi được cả hai chiều. Giai đoạn thứ ba chỉ đi một chiều, vì acid trao proton của nó cho một base mạnh. Không khung nào có dấu cộng ở nguyên tử oxygen, vì trong môi trường base không có gì giữ lại một proton thừa.
 :::
 
 Hai khung đầu của @fig:acy-base-ends-it là con đường bạn đã biết, A rồi L. Thứ đi ra từ động tác L là acetic acid, và đứng cạnh nó là một ion ethoxide, một base mạnh. Bạn không cần hỏi hai chất ấy sẽ làm gì. Proton chuyển sang, và không quay lại.
 
-"Không quay lại" chắc đến đâu? Hãy lấy các con số. Acetic acid có 4,76 và ethanol có 15,9, nên hằng số của bước thứ ba là $10^{11{,}1}$, một trăm nghìn triệu. Còn lại là một ion acetate. Nó đứng ở bậc thấp nhất của cái thang, và ethanol không có cơ hội nào với nó.
+"Không quay lại" chắc đến đâu? Hãy lấy các con số. Acetic acid có 4,76 và ethanol có 15,9, nên hằng số của giai đoạn thứ ba là $10^{11{,}1}$, một trăm nghìn triệu. Còn lại là một ion acetate. Nó đứng ở bậc thấp nhất của cái thang, và ethanol không có cơ hội nào với nó.
 
 Hãy nhớ lại câu hỏi còn bỏ ngỏ ở @sec:acy-two-hills. Trong phân tử ở giữa, hydroxide là nhóm rời tốt hơn, nên nhiều phân tử ở giữa quay lại. Việc đó tốn thời gian, ngoài ra không mất gì. Phân tử nào đi qua được đến acid thì bị giữ lại ngay và không bao giờ trở về. Sau một thời gian đủ dài, tất cả đều đã bị giữ lại.
 
 ::: example ex:acy-how-far-with-base (Với base thì phản ứng đi xa đến đâu?)
 *Hằng số của phản ứng ester + hydroxide cho acetate + ethanol là bao nhiêu? Hãy dùng $K = 4$ cho phản ứng tạo ester, và bảng các acid.*
 
-*Đi hai bước.* Trước hết ester nhận nước. Đó là phản ứng tạo ester đi ngược, nên hằng số của nó là $1/4$. Với 55 mol/L cho nước,
+*Đi qua hai giai đoạn.* Trước hết ester nhận nước. Đó là phản ứng tạo ester đi ngược, nên hằng số của nó là $1/4$. Với 55 mol/L cho nước,
 
 $$ \frac{[\text{acid}][\text{alcohol}]}{[\text{ester}]} = \frac{55}{4}\ \text{mol/L} \approx \qty{14}{mol/L} $$
 
-Rồi acid trao proton cho hydroxide. Hằng số của bước này là $K_\mathrm{a}/K_\mathrm{w} = 10^{14{,}00 - 4{,}76} = 10^{9{,}24}$, tính bằng L/mol.
+Rồi acid trao proton cho hydroxide. Hằng số của giai đoạn này là $K_\mathrm{a}/K_\mathrm{w} = 10^{14{,}00 - 4{,}76} = 10^{9{,}24}$, tính bằng L/mol.
 
 *Nhân lại.* $14 \times 1{,}7 \times 10^{9} = 2{,}4 \times 10^{10}$.
 

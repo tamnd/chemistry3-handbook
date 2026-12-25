@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nhát cắt thứ ba của pentan-2-ol vẫn còn bỏ ngỏ. Nó đi qua liên kết với hydrogen. Vậy phải có ai đó mang một nguyên tử hydrogen đến nguyên tử carbon của C=O, và phải mang theo cả cặp electron của liên kết.
 
-*Hydride mạnh bốc cháy.* Khi gặp nước, hydride của các kim loại sinh ra hydrogen, một khí cháy được. Hydride mạnh của mục này có thể bắt lửa trong không khí, và nó đã gây ra nhiều tai nạn trong phòng thí nghiệm [@wikipedialah2026]. Nó chỉ dành cho người đã qua đào tạo. Trang này giải thích nó trên giấy và không chỉ cách dùng nó.
+*Hydride mạnh bốc cháy.* Khi gặp nước, hydride của các kim loại sinh ra hydrogen, một khí cháy được. Hydride mạnh của mục này có thể bắt lửa trong không khí, và nó đã gây ra nhiều tai nạn trong phòng thí nghiệm [@wikipedialah2026]. Nó chỉ dành cho người đã qua đào tạo. Trang này giải thích nó trên giấy và không hướng dẫn cách dùng nó.
 
 ## Ba loại hydrogen {#sec:gri-three-hydrogens}
 
@@ -41,7 +41,7 @@ Lại là động tác A. Mũi tên bắt đầu ở giữa liên kết B−H, v
 Bây giờ hãy tính sổ bằng số oxi hoá. Nguyên tử carbon ở giữa của acetone có $+2$. Trong propan-2-ol, nó có 0. Con số giảm đi hai, và hydride đã mang đến hai electron. Đó là một [sự khử]{.idx}, và @der:oxy-electrons-of-a-step đếm những bậc như thế cho mọi alcohol.
 
 ::: example ex:gri-heat
-**Bạn chờ đợi liên kết nào dễ hơn?** *Với khí hydrogen, cả C=O lẫn C=C đều có thể trở thành liên kết đơn. Hãy tính nhiệt cho acetone và cho propene từ enthalpy tạo thành của các khí, tính bằng kJ/mol: acetone $-217{,}1$, propan-2-ol $-272{,}3$, propene $20{,}4$, propane $-104{,}7$ [@linstrom2026].*
+**Theo bạn, liên kết nào dễ hơn?** *Với khí hydrogen, cả C=O lẫn C=C đều có thể trở thành liên kết đơn. Hãy tính nhiệt cho acetone và cho propene từ enthalpy tạo thành của các khí, tính bằng kJ/mol: acetone $-217{,}1$, propan-2-ol $-272{,}3$, propene $20{,}4$, propane $-104{,}7$ [@linstrom2026].*
 
 *Lời giải.* Bản thân hydrogen có enthalpy tạo thành bằng 0. Vậy
 

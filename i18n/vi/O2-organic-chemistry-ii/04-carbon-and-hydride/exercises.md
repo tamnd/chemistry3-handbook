@@ -25,7 +25,7 @@ Cho @exr:gri-rich-end. Các nguyên tử được đánh dấu có một vòng t
 :::
 
 ::: exercise exr:gri-six-additions {level=1 kind=context}
-Hãy vẽ alcohol của mỗi dòng trong @fig:gri-problem-six. Lần nào nước cũng đến sau, trong một bước thứ hai.
+Hãy vẽ alcohol của mỗi dòng trong @fig:gri-problem-six. Lần nào nước cũng đến sau, trong một giai đoạn thứ hai.
 
 1. Gọi tên từng sản phẩm, và nói nó là alcohol bậc một, bậc hai hay bậc ba.
 2. Hai dòng nào cho cùng một alcohol?
@@ -37,7 +37,7 @@ Cho @exr:gri-six-additions. Sáu bên cho và sáu bạn phản ứng.
 :::
 
 ::: exercise exr:gri-halves-for-four {level=1 kind=context}
-Hãy tìm mọi cách chia thành hai nửa, với carbon và với hydride, cho bốn alcohol này: propan-1-ol, pentan-3-ol, 2-methylpentan-2-ol, cyclohexanol. Với cyclohexanol, hãy chỉ dùng nhát cắt qua C-H, và nói trong một câu các liên kết kia có gì đặc biệt.
+Hãy tìm mọi cách chia thành hai nửa, với carbon và với hydride, cho bốn alcohol này: propan-1-ol, pentan-3-ol, 2-methylpentan-2-ol, cyclohexanol. Với cyclohexanol, hãy chỉ dùng nhát cắt qua C−H, và nói trong một câu các liên kết kia có gì đặc biệt.
 :::
 
 ::: exercise exr:gri-hydride-or-not {level=1 kind=context}

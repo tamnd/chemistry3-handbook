@@ -60,7 +60,7 @@ Có ba điều ủng hộ carbon.
 2. *Đám đông quanh oxygen.* Trong nước hay trong alcohol, các phân tử dung môi bám vào nguyên tử oxygen bằng liên kết hydrogen. Ion kim loại của base cũng ở đó. Bạn phản ứng phải đẩy chúng ra trước. Ở carbon alpha thì không có ai đứng.
 3. *Kết cục.* Khi liên kết ở carbon, phân tử có lại nhóm C=O bền của mình. Với proton, điều này đáng giá \qty{35.6}{kJ/mol}, và với một nhóm carbon thì đó cũng là một cái lợi.
 
-Hai điều đầu là lí do về *tốc độ*, điều thứ ba là lí do về *kết cục*. Nếu bậc này không quay lại được, như với một haloalkane, thì chỉ có tốc độ quyết định. Bài viết về enolate nêu điện tích ở oxygen và dung môi quanh nó là hai lực kéo về hai hướng khác nhau [@wikipediaenolate2026].
+Hai điều đầu là lí do về *tốc độ*, điều thứ ba là lí do về *kết cục*. Nếu giai đoạn này không quay lại được, như với một haloalkane, thì chỉ có tốc độ quyết định. Bài viết về enolate nêu điện tích ở oxygen và dung môi quanh nó là hai lực kéo về hai hướng khác nhau [@wikipediaenolate2026].
 
 Vậy carbon thắng có phải là một định luật không? Không. Nếu không có gì giữ nguyên tử oxygen, và nếu bạn phản ứng có điện dương lớn, thì một phần sản phẩm có liên kết mới ở oxygen. Còn bạn phản ứng nào có nguyên tử liên kết mạnh với oxygen thì phần lớn đi đến đó. Silicon là một nguyên tử như thế [@wikipediaenolate2026]. Quy tắc cho cuốn sách này là: *một bạn phản ứng có nguyên tử carbon nghèo thì đến carbon alpha, nếu không có lời nào khác.*
 

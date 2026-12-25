@@ -61,7 +61,7 @@ Với mỗi mạch: liên kết nối là ester hay amide? Đơn vị là gì, h
 ::: exercise exr:acy-marked-oxygen {level=2 kind=context views=true}
 Trong methyl benzoate, nguyên tử oxygen của C=O là oxygen nặng (@fig:acy-problem-mark). Ester này nằm trong nước có hydroxide. Sau một thời gian người ta dừng lại, và còn một phần ester.
 
-- *(a)* Vẽ ba thứ cạnh nhau: điều mắt thấy trong bình, các hạt cùng dấu của chúng vào lúc dừng, và các phương trình với mọi bậc đi được cả hai chiều.
+- *(a)* Vẽ ba thứ cạnh nhau: điều mắt thấy trong bình, các hạt cùng dấu của chúng vào lúc dừng, và các phương trình với mọi giai đoạn đi được cả hai chiều.
 - *(b)* Lúc dừng, nguyên tử được đánh dấu có thể ở đâu? Nêu tên từng loại phân tử hoặc ion có thể mang nó.
 - *(c)* Methanol có mang dấu được không?
 - *(d)* Giả sử hydroxide mang dấu chứ không phải ester. Lúc này phần ester còn lại có mang dấu được không?
@@ -72,15 +72,15 @@ Cho @exr:acy-marked-oxygen. Chấm tô kín là oxygen nặng. Hai nhóm trong k
 :::
 
 ::: exercise exr:acy-judge {level=2 kind=context}
-**Chấm ba hình vẽ.** @fig:acy-problem-judge có ba hình vẽ của cùng một bậc. Ethanol đến với acetic acid, và trong bình có một acid mạnh. Có một hình đúng.
+**Chấm ba hình vẽ.** @fig:acy-problem-judge có ba hình vẽ của cùng một giai đoạn. Ethanol đến với acetic acid, và trong bình có một acid mạnh. Có một hình đúng.
 
 - *(a)* Hình nào? Với mỗi hình kia, hãy nói chỗ sai bằng một câu.
-- *(b)* Trong một hình sai, các mũi tên thì đúng, chỉ có cái bình là sai. Bạn phản ứng này quen sống trong loại bình nào? Vì sao trong bình ấy, bậc này vẫn không xảy ra với acetic acid, và với hợp chất nào thì có?
+- *(b)* Trong một hình sai, các mũi tên thì đúng, chỉ có cái bình là sai. Bạn phản ứng này quen sống trong loại bình nào? Vì sao trong bình ấy, giai đoạn này vẫn không xảy ra với acetic acid, và với hợp chất nào thì có?
 - *(c)* Sau hình đúng là gì: A, L, hay sự đi lại?
 :::
 
 ::: figure fig:acy-problem-judge {fig=o2-05-problem-three-drawings width=1}
-Cho @exr:acy-judge. Ba hình vẽ của cùng một bậc trong acid.
+Cho @exr:acy-judge. Ba hình vẽ của cùng một giai đoạn trong acid.
 :::
 
 ::: exercise exr:acy-three-from-a-curve {level=2 kind=data}
@@ -137,7 +137,7 @@ Hằng số $k_\mathrm{h}$ phụ thuộc vào pH theo @eq:acy-three-ways.
 Một ester có C=O được đánh dấu nằm trong rất nhiều nước không mang dấu. Mỗi lần một bạn phản ứng đã đi vào, chất trung gian có thể đi tới và mất alcohol, hoặc quay lại và mất một trong hai nguyên tử oxygen giống nhau của nó. Giả sử hai ngọn đồi cao bằng nhau, nên một nửa đi tới và một nửa quay lại. Cũng giả sử proton chuyển nhanh giữa hai nguyên tử oxygen.
 
 - *(a)* Trong 100 phân tử trung gian, bao nhiêu thành acid, bao nhiêu thành ester có dấu, và bao nhiêu thành ester không có dấu?
-- *(b)* Gọi $k_1$ là hằng số của bước đi vào. Tìm hằng số cho việc mất ester, và hằng số cho việc mất ester *có dấu*.
+- *(b)* Gọi $k_1$ là hằng số của giai đoạn đi vào. Tìm hằng số cho việc mất ester, và hằng số cho việc mất ester *có dấu*.
 - *(c)* Chứng tỏ rằng trong phần ester còn lại, tỉ lệ phân tử có dấu là $\sqrt f$, với $f$ là phần ester còn lại.
 - *(d)* Một nửa ester đã hết. Trong phần còn lại, bao nhiêu phần vẫn có dấu? Còn khi đã hết chín phần mười?
 - *(e)* Trong một thí nghiệm, người ta thấy có *nhiều* dấu hơn thế. Ngọn đồi nào cao hơn?

@@ -50,7 +50,7 @@ Bài này mất khoảng 40 phút. Bạn cần một tờ giấy dày, một câ
 :::
 
 ::: figure fig:gri-deck {fig=o2-04-deck-of-halves width=1}
-Mười hai tấm thẻ. Ở trên là năm bên cho có đánh dấu đầu giàu, và ở dưới là bảy bạn phản ứng với nhóm C=O của chúng. Sau mỗi phản ứng là nước, trong một bước thứ hai.
+Mười hai tấm thẻ. Ở trên là năm bên cho có đánh dấu đầu giàu, và ở dưới là bảy bạn phản ứng với nhóm C=O của chúng. Sau mỗi phản ứng là nước, trong một giai đoạn thứ hai.
 :::
 
 ## So sánh

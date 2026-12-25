@@ -13,8 +13,8 @@ Ba bên cho và một nhóm C=O. Hai bên cho đầu tạo ra alcohol bằng đ�
 :::
 
 - *Một nguyên tử carbon giàu.* Trong một liên kết với magnesium hay lithium, cặp electron nằm gần carbon (@def:gri-organometallic-reagent). Liên kết vẫn là một liên kết, và kim loại có nhiều láng giềng hơn công thức cho thấy.
-- *Động tác A với carbon.* Methanal cho một alcohol bậc một, mỗi aldehyde khác cho một alcohol bậc hai, và một ketone cho một alcohol bậc ba. Mũi tên bắt đầu ở liên kết C-Mg. Nước đến trong một bước thứ hai.
-- *Cắt cạnh nhóm OH.* Hãy đi đến nguyên tử carbon có OH và cắt từng liên kết khác nhau (@rem:gri-cut-beside-the-oh). Nhát cắt qua C-H là của một hydride.
+- *Động tác A với carbon.* Methanal cho một alcohol bậc một, mỗi aldehyde khác cho một alcohol bậc hai, và một ketone cho một alcohol bậc ba. Mũi tên bắt đầu ở liên kết C−Mg. Nước đến trong một giai đoạn thứ hai.
+- *Cắt cạnh nhóm OH.* Hãy đi đến nguyên tử carbon có OH và cắt từng liên kết khác nhau (@rem:gri-cut-beside-the-oh). Nhát cắt qua C−H là của một hydride.
 - *Một ester nhận hai lần.* Từ của phản ứng là A, L, A, vì ketone ở giữa đường là một bạn phản ứng tốt hơn ester. Alcohol có hai nhóm giống nhau.
 - *Khô.* Nước, alcohol, N-H và các acid đưa ra một proton, và tác nhân mất. Hằng số lớn đến mức nói gì chi tiết hơn "tất cả" cũng vô nghĩa (@der:gri-dry-glass). Việc proton đến *trước* là chuyện của ngọn đèo, không phải của độ sâu.
 - *Hydride.* Nó có hai electron và mang chúng đến. Hydride dịu thay đổi aldehyde và ketone. Hydride mạnh thay đổi cả ester, acid và amide. NADH làm cùng giai đoạn ấy trong tế bào, và ở đó chỉ một tay hình thành.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O2-organic-chemistry-ii/04-carbon-and-hydride/notes.md
-source_hash: 655eb8fe
+source_hash: 1b7080b5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Trong mỗi tế bào của bạn, hydride đi từ phân tử này sang phân t
 
 ## Chương này dẫn đến đâu
 
-Chương 5 tạo ra một nguyên tử carbon giàu theo một cách khác. Nguyên tử bên cạnh một nhóm C=O có thể mất một proton, và không kim loại nào liên kết với nó. Một nguyên tử carbon như thế có thể hình thành trong nước và trong tế bào. Chương 6 nối nó với các phân tử khác. Tập B2 theo dõi lactate và NADH đi khắp tế bào. Các tập sau về hoá học hữu cơ có nhiều kim loại hơn, và ở đó có hai nguyên tử carbon gặp nhau mà lúc đầu cả hai đều nghèo.
+Chương 6 tạo ra một nguyên tử carbon giàu theo một cách khác. Nguyên tử bên cạnh một nhóm C=O có thể mất một proton, và không kim loại nào liên kết với nó. Một nguyên tử carbon như thế có thể hình thành trong nước và trong tế bào. Chương 7 nối nó với các phân tử khác. Tập B2 theo dõi lactate và NADH đi khắp tế bào. Các tập sau về hoá học hữu cơ có nhiều kim loại hơn, và ở đó có hai nguyên tử carbon gặp nhau mà lúc đầu cả hai đều nghèo.
 
 ## Các sách khác
 
