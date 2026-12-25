@@ -9,7 +9,7 @@ A technician puts a thin tube into the chimney of a boiler and reads one number:
 Methane needs two molecules of oxygen:
 $$ \ce{CH4 + 2O2 -> CO2 + 2H2O} . $$
 Oxygen does not come by itself. It comes with nitrogen, and in this section we take air as 21 percent oxygen and 79 percent nitrogen, with the little argon counted as nitrogen. So with each mole of oxygen come $79/21 = 3.76$ mol of nitrogen, whether you want them or not. For one mole of methane you need
-$$ \frac{2}{0.21} = \qty{9.52}{mol} $$
+$$ \frac{2}{\qty{0.21}{}} = \qty{9.52}{mol} $$
 of air. At the same pressure and temperature equal amounts of gas have equal volumes. So one litre of gas needs almost ten litres of air. In mass, it is 17 kg of air for each kilogram of methane.
 
 ::: figure fig:rxb-air-exactly-enough {fig=t1-04-air-exactly-enough width=1}
@@ -79,7 +79,7 @@ Do the example again for other amounts of air, and draw the results. You get @fi
 | excess air, % | 0 | 9.4 | 14.9 | 21.1 | 35.8 | 55.1 |
 
 A reading of 4 percent means 21 percent excess, "about a fifth" (@fig:rxb-chimney-as-instrument). You can also use a formula. If $y$ is the share of oxygen in the dry gas, then for methane
-$$ e = 0.895\, \frac{y}{0.21 - y} . $$ {#eq:rxb-excess-from-oxygen}
+$$ e = \qty{0.895}{}\, \frac{y}{\qty{0.21}{} - y} . $$ {#eq:rxb-excess-from-oxygen}
 @exr:rxb-derive-excess asks you to find it. Look at the bottom: when the reading comes near 21 percent, the excess grows without end. This is a chimney that carries nothing but air.
 
 ::: example ex:rxb-from-oxygen-to-air (More oxygen in the chimney)
@@ -99,7 +99,7 @@ Nitrogen goes through unchanged. It ties the gas in the chimney to the air at th
 :::
 
 Take 100 mol of the dry gas of the example: 86.6 mol of nitrogen, 3.84 mol of oxygen, 9.59 mol of carbon dioxide. With 86.6 mol of nitrogen came $86.6 \times 21/79 = 23.0$ mol of oxygen. Of these, 3.84 mol are left over, so 19.2 mol were used. The excess is
-$$ e = \frac{3.84}{19.2} = 0.20 , $$
+$$ e = \frac{\qty{3.84}{}}{\qty{19.2}{}} = \qty{0.20}{} , $$
 as it must be. A substance that goes through a box without a change is called a *tie*, because it ties one stream to another (@fig:rxb-nitrogen-is-the-tie). Look for a tie first, whenever you meet a flame.
 
 One warning. This way holds if the fuel has no nitrogen of its own and burns completely. If there is carbon monoxide in the chimney, some of the needed oxygen was not used, and you must count it.
