@@ -16,7 +16,7 @@ A bond is worth what it costs to break it. So a picture of a bond must be right 
 *The first picture.* The program says −0.7125. That is 0.2875 hartree, or 7.8 eV, too high.
 
 *Check it by thinking.* Half of this function is two atoms, −1. The other half is $\ce{H+}$ and $\ce{H-}$. An $\ce{H-}$ with two unchanged clouds has $2 \times (-0.5) + 0.625 = -0.375$, for the two electrons in one atom push each other with $\frac58$ hartree (Chapter 8). At 20 bohr the two ions still pull each other with $1/20$. The mean is
-$$ \tfrac12(-1) + \tfrac12(-0.375 - 0.050) = -0.7125 . $$
+$$ \tfrac12(-1) + \tfrac12(\qty{-0.375}{} - \qty{0.050}{}) = -\qty{0.7125}{} . $$
 Fits.
 :::
 

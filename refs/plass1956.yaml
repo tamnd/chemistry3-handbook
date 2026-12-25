@@ -1,0 +1,15 @@
+key: plass1956
+type: article
+authors:
+  - "Gilbert N. Plass"
+title: "The Carbon Dioxide Theory of Climatic Change"
+journal: "Tellus"
+volume: "8"
+number: "2"
+year: 1956
+pages: "140-154"
+doi: "10.3402/tellusa.v8i2.8969"
+open: true
+note: "Only the abstract was read."
+uses:
+  E2/06: "3.6 degrees for a doubling, computed in 1956 if no other factor changes."
