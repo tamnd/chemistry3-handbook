@@ -1,0 +1,15 @@
+key: harris2003
+type: article
+authors: [Hugh H. Harris, Ingrid J. Pickering, Graham N. George]
+title: "The chemical form of mercury in fish"
+journal: "Science"
+volume: 301
+number: 5637
+year: 2003
+pages: "1203"
+doi: 10.1126/science.1085941
+accessed: 2026-12-24
+open: false
+note: "We read the first paragraph and what a later paper of two of the authors says about the result."
+uses:
+  E2/10: "In the muscle of fish methylmercury sits on sulfur."

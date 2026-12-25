@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-10-seats-and-guests from figs/I2/i2-10-seats-and-guests.py, function seats; fig:stb-seats -->
-<metadata id="m3-figure">{"name": "i2-10-seats-and-guests", "source": "figs/I2/i2-10-seats-and-guests.py", "function": "seats", "labels": ["fig:stb-seats"], "sha256": "819c6109317319673a23b416914a92eb976efd162ba940722a15cda6400fe5fd", "kind": "drawing", "alt": "Three rows of six chairs. First guest: all six chairs are free, six ways to come, one way to go. Third guest: four free chairs, four ways to come, three to go. Sixth guest: one free chair, one way to come, six to go."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-seats-and-guests", "source": "figs/I2/i2-10-seats-and-guests.py", "function": "seats", "labels": ["fig:stb-seats"], "sha256": "5ea88de24d2660697c3cc624cf0790963e8f61b7ed09403fedffb95be6ff197c", "kind": "drawing", "alt": "Three rows of six chairs. First guest: all six chairs are free, six ways to come, one way to go. Third guest: four free chairs, four ways to come, three to go. Sixth guest: one free chair, one way to come, six to go."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

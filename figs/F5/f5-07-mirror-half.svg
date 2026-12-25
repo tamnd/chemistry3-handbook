@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.89pt" height="133.27pt" viewBox="0 0 328.89 133.27">
 <!-- figure f5-07-mirror-half from figs/F5/f5-07-eight.py, function mirror; fig:fou-mirror-half -->
-<metadata id="m3-figure">{"name": "f5-07-mirror-half", "source": "figs/F5/f5-07-eight.py", "function": "mirror", "labels": ["fig:fou-mirror-half"], "sha256": "5704db191250f7f6c4dfbe5a3376d36e21a151189df622cb46b480f9b75d9e1d", "kind": "graph", "alt": "The lengths of the 32 numbers of an invented record. Two bars stand at 3 turns with 16 and at 8 turns with 8. The same two stand at 24 and 29 turns, pale, as in a mirror at 16."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-mirror-half", "source": "figs/F5/f5-07-eight.py", "function": "mirror", "labels": ["fig:fou-mirror-half"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "graph", "alt": "The lengths of the 32 numbers of an invented record. Two bars stand at 3 turns with 16 and at 8 turns with 8. The same two stand at 24 and 29 turns, pale, as in a mirror at 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

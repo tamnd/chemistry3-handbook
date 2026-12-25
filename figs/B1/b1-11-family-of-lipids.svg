@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.63pt" height="230.47pt" viewBox="0 0 372.63 230.47">
 <!-- figure b1-11-family-of-lipids from figs/B1/b1-11-family-of-lipids.py, function f; fig:lip-family -->
-<metadata id="m3-figure">{"name": "b1-11-family-of-lipids", "source": "figs/B1/b1-11-family-of-lipids.py", "function": "f", "labels": ["fig:lip-family"], "sha256": "ca22a6e72de272b297e75143831caae69ee57977d774fb0b5ddf7f86a265de89", "kind": "structure", "alt": "Three formulas. Left a fat: glycerol with three long ochre tails and no green part. Middle a phospholipid: a large green head at the top with a phosphate group and a nitrogen atom, and two ochre tails. Right cholesterol: four ochre rings that are joined, a short ochre tail, and one green OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-family-of-lipids", "source": "figs/B1/b1-11-family-of-lipids.py", "function": "f", "labels": ["fig:lip-family"], "sha256": "37fda42acce23aedc670660928331ac10efdab2258699cd4d87178f7dd79d193", "kind": "structure", "alt": "Three formulas. Left a fat: glycerol with three long ochre tails and no green part. Middle a phospholipid: a large green head at the top with a phosphate group and a nitrogen atom, and two ochre tails. Right cholesterol: four ochre rings that are joined, a short ochre tail, and one green OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

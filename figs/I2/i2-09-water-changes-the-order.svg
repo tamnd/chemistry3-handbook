@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-09-water-changes-the-order from figs/I2/i2-09-water-changes-the-order.py, function solvent; fig:hsb-solvent -->
-<metadata id="m3-figure">{"name": "i2-09-water-changes-the-order", "source": "figs/I2/i2-09-water-changes-the-order.py", "function": "solvent", "labels": ["fig:hsb-solvent"], "sha256": "949470b3e8b44353bf5652cac1cd9f202cea3cb0212d4146840c4f2821140b0d", "kind": "graph", "alt": "Eight marks on a scale of log K1 from minus 2 to 5: water minus 1.52, DMSO minus 0.70, ethylene glycol 2.36, pyridine 2.45, methanol 2.81, DMA 3.8, HMPA 4.06, acetonitrile 4.5."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-water-changes-the-order", "source": "figs/I2/i2-09-water-changes-the-order.py", "function": "solvent", "labels": ["fig:hsb-solvent"], "sha256": "2b6740529974f0f05d6929d0288594af90c0cc8092c117920aba4c54bb6c6451", "kind": "graph", "alt": "Eight marks on a scale of log K1 from minus 2 to 5: water minus 1.52, DMSO minus 0.70, ethylene glycol 2.36, pyridine 2.45, methanol 2.81, DMA 3.8, HMPA 4.06, acetonitrile 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
