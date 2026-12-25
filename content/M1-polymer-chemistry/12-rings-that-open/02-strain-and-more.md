@@ -46,7 +46,7 @@ It is the other way round. The ring of six gives off 12.2 kJ/mol when it opens, 
 Six rings and what they do. The third column has the strain, or the heat that the opening gives off. The number of atoms alone foretells nothing.
 :::
 
-What has happened? An ester group is flat. The carbon atom of the C=O group, its two oxygen atoms and its neighbours like to lie in one plane. In a ring of five this costs little, for that ring is nearly flat anyway. In a ring of six the same demand spoils the comfortable chair. So the famous "ring of six has no strain" is a sentence about cyclohexane and not about the number six.
+What has happened? An ester group is flat. The carbon atom of the C=O group, its two oxygen atoms and its neighbours like to lie in one plane. In a ring of five this costs little, for that ring is nearly flat anyway. In our computed model the ester bond is turned by only 2° out of the plane. In a ring of six the same demand spoils the comfortable chair, and the ester bond is still turned by 24°. So the famous "ring of six has no strain" is a sentence about cyclohexane and not about the number six.
 
 ## The rule, with both hands {#sec:rop-the-rule}
 

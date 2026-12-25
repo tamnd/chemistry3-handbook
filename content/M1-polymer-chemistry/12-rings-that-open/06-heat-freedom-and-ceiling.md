@@ -2,7 +2,7 @@
 title: Five lactones and their ceilings
 ---
 
-**A lab on paper.** You need this page, squared paper and a calculator. The numbers are from two reviews that everybody can read. A program copied them from the text of the pages and not from a picture.
+**A lab on paper.** You need this page, squared paper and a calculator. The numbers are from two reviews that everybody can read. A program has compared them with the text of the two reviews.
 
 ## The question
 

@@ -1,0 +1,92 @@
+"""Shared by the figures of M1, Chapter 12: rings from their records, pieces of chains with double bonds, models of rings in space,
+and the numbers of the rings from the reviews and from the data set rings-and-ceilings."""
+
+import csv
+import math
+
+import numpy as np
+from _m1 import box, link, row, says
+from _m1_04 import dots, piece
+from _m1_08 import (
+    CAP, FULL, GREY, HOT, MARK, ONE, RIGHT, THREE, TWO, WRONG, W, bead, brackets, chain, cross, dot, drops, figure, graph, hook, lines, molecules, page,
+    panel, shape, spots, tint, walk, words,
+)
+
+from chb import molecule as mole
+from chb.figlib import models
+
+R = 8.314462618
+KCAL = 4.184
+STRAIN = {3: 54.5, 4: 30.6, 5: 6.8, 6: 2.5, 8: 7.4}       # kcal/mol, rings with one double bond
+STRAIN = {n: KCAL * e for n, e in STRAIN.items()}
+CYCLENE = {3: "cyclopropene", 4: "cyclobutene", 5: "cyclopentene", 6: "cyclohexene", 8: "cyclooctene-cis"}
+
+
+def data():
+    """{name: (heat in kJ/mol, entropy in J/(mol K) or None, ceiling in degrees Celsius or None)}, each heat and entropy given off."""
+    with open("data/M1/rings-and-ceilings/extract/lactones.csv", newline="", encoding="utf-8") as f:
+        return {r["lactone"]: tuple(float(r[k]) if r[k] else None for k in ("heat", "entropy", "ceiling")) for r in csv.DictReader(f)}
+
+
+def stays(celsius, heat, entropy):
+    """The ring in balance with living chains in mol/L. heat in kJ/mol and entropy in J/(mol K) are given off and lost."""
+    return math.exp((-1000 * heat / (celsius + 273.15) + entropy) / R)
+
+
+def draw(c, smiles, xy, x, y, bond=0.6, **kw):
+    """A molecule from a SMILES with atom maps and a place for each map, in bonds. (x, y) is the place of the map 1.
+    Gives the drawing and the function that turns a map into a place."""
+    mol = mole.read(smiles)
+    mol.xy = [xy[a.map] for a in mol.atoms]
+    index = {a.map: i for i, a in enumerate(mol.atoms)}
+    first = np.subtract(mol.xy[0], xy[1])
+    d = molecules.skeletal(c, mol, at=tuple(np.array([x, y], float) + bond * first), bond=bond, **kw)
+    return d, lambda k: d.at[index[k]]
+
+
+def flat(angles, start=(0.0, 0.0)):
+    """The places 1, 2, 3 ... of a chain whose bonds have these directions in degrees."""
+    out = {1: tuple(start)}
+    for k, a in enumerate(angles):
+        x, y = out[k + 1]
+        out[k + 2] = (x + math.cos(math.radians(a)), y + math.sin(math.radians(a)))
+    return out
+
+
+def solid(name, turn=0.0):
+    """The record of a ring and its places, with the mean plane of the ring atoms lying across the page and the longest direction
+    from left to right. turn is in degrees in the page."""
+    mol = molecules.structure(f"structures/{name}.yaml")
+    full, xyz = mole.solid(mol)
+    xyz = np.array(xyz, float)
+    heavy = [i for i, a in enumerate(full.atoms) if a.symbol != "H"]
+    p = xyz - xyz[heavy].mean(axis=0)
+    _, _, axes = np.linalg.svd(p[heavy])
+    axes[2] = np.cross(axes[0], axes[1])
+    a = math.radians(turn)
+    spin = np.array([[math.cos(a), -math.sin(a), 0], [math.sin(a), math.cos(a), 0], [0, 0, 1]])
+    return mol, full, p @ axes.T @ spin.T
+
+
+def ring_angle(full, xyz):
+    """The mean angle of the ring at the carbon atoms of its C=C bond, in degrees."""
+    b = next(b for b in full.bonds if b.order == 2 and {full.atoms[b.a].symbol, full.atoms[b.b].symbol} == {"C"})
+    out = []
+    for i, j in ((b.a, b.b), (b.b, b.a)):
+        k = next(q for z in full.bonds if i in (z.a, z.b) for q in (z.a, z.b) if q not in (i, j) and full.atoms[q].symbol == "C")
+        u, v = xyz[j] - xyz[i], xyz[k] - xyz[i]
+        out.append(math.degrees(math.acos(u @ v / np.linalg.norm(u) / np.linalg.norm(v))))
+    return sum(out) / 2
+
+
+def ringlet(c, p, r=0.17, colour=ONE, gap=None):
+    """A closed ring as a small hoop, or an open one with a gap at the angle `gap`."""
+    if gap is None:
+        c.circle(p, r, color=colour, width=1.8)
+    else:
+        c.arc(p, r, gap + 40, gap + 320, color=colour, width=1.8)
+
+
+__all__ = ["CAP", "CYCLENE", "FULL", "GREY", "HOT", "KCAL", "MARK", "ONE", "R", "RIGHT", "STRAIN", "THREE", "TWO", "W", "WRONG", "bead", "box", "brackets",
+           "chain", "cross", "data", "dot", "dots", "draw", "drops", "figure", "flat", "graph", "hook", "lines", "link", "math", "models", "mole", "molecules",
+           "np", "page", "panel", "piece", "ring_angle", "ringlet", "row", "says", "shape", "solid", "spots", "stays", "tint", "walk", "words"]
