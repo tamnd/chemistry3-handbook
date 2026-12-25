@@ -21,7 +21,7 @@ Kí hiệu $\sum_R$ nói: hãy đi qua mọi phép $R$, và $E$ là một trong 
 
 *Bằng số.* Với $\alpha = 20°$, các phần dọc theo $x$ là $\cos 20° = 0{,}940$, $\cos 140° = -0{,}766$ và $\cos 260° = -0{,}174$. Tổng của chúng là 0,000. Các phần dọc theo $y$ là 0,342; 0,643 và −0,985, và tổng của chúng cũng là 0,000.
 
-*Bạn có đoán như thế không?* Nhiều người chờ đợi còn lại một mũi tên ngắn. Nhưng nó sẽ chỉ về đâu? Trong mặt phẳng, không hướng nào hơn hai hướng kia.
+*Bạn có đoán như thế không?* Nhiều người nghĩ sẽ còn lại một mũi tên ngắn. Nhưng nó sẽ chỉ về đâu? Trong mặt phẳng, không hướng nào hơn hai hướng kia.
 :::
 
 Câu hỏi cuối cùng ấy là toàn bộ ý tưởng. Nếu còn lại một thứ gì, thì phép quay 120° phải để yên nó. Trong mặt phẳng, không mũi tên nào làm được điều đó.

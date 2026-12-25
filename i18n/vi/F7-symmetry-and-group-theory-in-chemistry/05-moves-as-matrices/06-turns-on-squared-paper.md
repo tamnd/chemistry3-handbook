@@ -1,7 +1,7 @@
 ---
 title: Phép quay trên giấy kẻ ô
 source: content/F7-symmetry-and-group-theory-in-chemistry/05-moves-as-matrices/06-turns-on-squared-paper.md
-source_hash: e9503648
+source_hash: ae15a751
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bạn cần năm tờ giấy kẻ ô, bút chì, cục tẩy và thước kẻ. 
 **Người đọc thứ hai.**
 
 7. Đưa cho người thứ hai tờ đầu tiên và một trong bốn tờ kia. Đừng nói đó là ma trận nào. Câu hỏi là: *phép nào đưa tam giác thứ nhất đến tam giác này? Phép quay ư, vậy quay bao nhiêu độ? Hay phép gương, vậy cái gương nằm ở đâu?*
-8. Người thứ hai được dùng thước đo góc, và được áp hai tờ vào nhau rồi soi lên ánh sáng ban ngày. Ghi câu trả lời lại, rồi lật tờ giấy lên.
+8. Người thứ hai được dùng thước đo góc, và được áp hai tờ vào nhau rồi soi lên ánh sáng ban ngày, nhưng không hướng về phía Mặt Trời. Ghi câu trả lời lại, rồi lật tờ giấy lên.
 
 **Thêm một lần nữa.**
 

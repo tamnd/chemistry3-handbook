@@ -14,7 +14,7 @@ Những trang cuối của nhiều cuốn sách hoá học trông như thế nà
 
 Hãy đặt tay lên cái bảng. Trong chương này, bạn sẽ tự viết ra chín con số ấy. Bạn cần sáu phép của một hình tam giác bằng giấy, các tổng đường chéo của Chương 5, và khoảng một giờ. Không có phép đo nào cả. Khi bạn nhấc tay ra, các số in trong sách phải khớp với số của bạn. Nếu có số nào không khớp, thì sách in sai, và bạn chứng minh được điều đó.
 
-Chín con số mà phải bỏ nhiều công thế sao? Cái bảng trả lời một câu hỏi nghe quá lớn: *một thứ bất kì có thể xử sự theo bao nhiêu cách trong hình dạng của ammonia?* Không chỉ các nguyên tử của nó, mà cả một âm thanh chạy qua nó, một đám mây electron, một lực đẩy từ bên ngoài. Bạn chờ đợi một danh sách dài. Câu trả lời là ba.
+Chín con số mà phải bỏ nhiều công thế sao? Cái bảng trả lời một câu hỏi nghe quá lớn: *một thứ bất kì có thể xử sự theo bao nhiêu cách trong hình dạng của ammonia?* Không chỉ các nguyên tử của nó, mà cả một âm thanh chạy qua nó, một đám mây electron, một lực đẩy từ bên ngoài. Bạn nghĩ sẽ có một danh sách dài. Câu trả lời là ba.
 
 ::: figure fig:chr-three-views {fig=f7-06-three-views-ammonia-table width=1}
 Ammonia ba lần: một cái chai đậy kín trong phòng thí nghiệm, một phân tử, và chín con số. Cách nhìn thứ ba không cho biết chất khí này có mùi gì hay phân tử nặng bao nhiêu. Nó cho biết một thứ có hình dạng này có thể xử sự theo những cách nào.
