@@ -46,7 +46,7 @@ $$ \tilde\omega_\mathrm ex_\mathrm e = \tilde\nu_1 - \tfrac12\tilde\nu_2, \qquad
 Two lines are taken, and the next two are foretold. For hydrogen chloride and for carbon monoxide, in cm⁻¹. The places are from the lists of ExoMol.
 :::
 
-With the constant $\tilde\omega_\mathrm e$ in place of the first line the spring gets stiffer: $\ce{HCl}$ has 516 N/m at the bottom of the valley. Do the same for $\ce{DCl}$, and you get 516 again. The riddle of the last section but one is solved. There is one spring, and the line of the light atom had felt the tired part of it.
+With the constant $\tilde\omega_\mathrm e$ in place of the first line the spring gets stiffer: $\ce{HCl}$ has 516 N/m at the bottom of the valley. Do the same for $\ce{DCl}$, and you get 516 again. The riddle of @sec:shk-one-line-is-silent is solved. There is one spring, and the line of the light atom had felt the tired part of it.
 
 ## A valley with a formula {#sec:shk-morse}
 

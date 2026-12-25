@@ -68,7 +68,7 @@ Do your own work first. These are our numbers.
 What the strips build: the height of each rung against its number, the mark from the heats, and the first four rungs, which are measured.
 :::
 
-**What the ladder says.** Four measured rungs reach up to 437 mm. That is less than a third of the way to the red mark. All the rest you built from a rule. The rule is not bad: it gives the right order of size from the lowest part of the ladder alone. But it knows nothing of the end.
+**What the ladder says.** Four measured rungs reach up to 437 mm. That is less than a third of the way to the red mark. All the rest you built from a rule. The rule is not bad: it gives the right order of size from nothing but the lowest part of the ladder. But it knows nothing of the end.
 
 **What it does not say.** It does not tell where the real rungs are. Near the end the real steps shrink faster than by 4.2 mm, so there are other rungs than yours. How many there are cannot be read from this ladder. Measurements in Chapter 8 go up there.
 

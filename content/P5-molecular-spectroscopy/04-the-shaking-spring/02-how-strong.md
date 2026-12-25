@@ -2,7 +2,7 @@
 title: How Strong
 ---
 
-Why is the band of carbon monoxide stronger than the band of hydrogen chloride, although its dipole is ten times smaller? Chapter 2 gave the answer in words: the dipole must *change*. Now we make a number of it. Then a strange thing about carbon monoxide comes to light.
+Why is the band of carbon monoxide stronger than the band of hydrogen chloride, although its dipole is ten times smaller [@nelson1967]? Chapter 2 gave the answer in words: the dipole must *change*. Now we put a number on it. Then a strange thing about carbon monoxide comes to light.
 
 ## The slope {#sec:shk-slope}
 
@@ -42,7 +42,7 @@ The lists of ExoMol contain this answer. The lines of a turning molecule are the
 | $v = 2$ | 135.0 | 1.168 | 114.8 | 0.059 |
 | $v = 3$ | 138.0 | 1.196 | 115.6 | 0.033 |
 
-(The mean lengths are computed from the curve of @sec:shk-morse.) The dipole of hydrogen chloride grows with the length. The dipole of carbon monoxide *shrinks*. A calculation from the electrons alone gives 0.108, 0.083, 0.057 and 0.030 D for its four states [@koput2024]. For carbon monoxide the direction of the dipole is known, too, and it surprises most people. The *carbon* is the negative end, although oxygen is the atom that holds electrons more tightly (@sec:lew-formal-not-real). Follow the straight line, and the dipole is zero when the bond is about 3 % longer than at rest. Beyond this length the oxygen is the negative end.
+(The mean lengths are computed from the curve of @sec:shk-morse.) The dipole of hydrogen chloride grows with the length. The dipole of carbon monoxide *shrinks*. A calculation from nothing but the electrons gives 0.108, 0.083, 0.057 and 0.030 D for its four states [@koput2024]. For carbon monoxide the direction of the dipole is known, too, and it surprises most people. The *carbon* is the negative end, although oxygen is the atom that holds electrons more tightly (@sec:lew-formal-not-real). Follow the straight line, and the dipole is zero when the bond is about 3 % longer than at rest. Beyond this length the oxygen is the negative end.
 
 ::: figure fig:shk-dipole-length {fig=p5-04-dipole-against-length width=1}
 The dipole of the two molecules near their rest length. Points: the four shaking states, from the lists of ExoMol, at their mean lengths. Lines: straight, with the slopes that the areas of the bands give. The arrows point from the negative to the positive end.

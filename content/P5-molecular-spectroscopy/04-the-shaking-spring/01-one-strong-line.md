@@ -69,9 +69,9 @@ The table has four molecules from the earlier chapters. The numbers in the last 
 | $\ce{N2}$ | 2330 | 7.002 | 2239 |
 | $\ce{I2}$ | 213 | 63.45 | 170 |
 
-$\ce{HCl}$ has the largest wavenumber of the four and a weak spring. A high line alone does not mean a strong bond. It can also mean a light atom.
+$\ce{HCl}$ has the largest wavenumber of the four and a weak spring. A high line by itself does not mean a strong bond. It can also mean a light atom.
 
-(The steps of nitrogen and iodine are from the tables [@huberherzberg2026]. Nitrogen has no infrared line of its own. Its step is known from other light.)
+(The steps of nitrogen and iodine are from the tables [@huberherzberg2026]. Nitrogen has no infrared line of its own. Its step is known from other light. Iodine vapour is harmful to breathe [@pubchemiodine2026].)
 
 ## What one line does not say {#sec:shk-one-line-is-silent}
 

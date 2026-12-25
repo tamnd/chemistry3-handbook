@@ -1430,7 +1430,7 @@
     vi: dải hoạ âm
   forms:
     en: [overtones]
-  home: P5/04-the-shaking-spring
+  home: P5/04-the-shaking-spring/04-two-steps-at-once
   prerequisites: [harmonic-oscillator, selection-rule]
 - id: hot-band
   term:
@@ -1438,7 +1438,7 @@
     vi: dải nóng
   forms:
     en: [hot bands]
-  home: P5/04-the-shaking-spring
+  home: P5/04-the-shaking-spring/04-two-steps-at-once
   prerequisites: [harmonic-oscillator, boltzmann-distribution]
 - id: morse-curve
   term:
@@ -1446,7 +1446,7 @@
     vi: đường cong Morse
   forms:
     en: [Morse curves]
-  home: P5/04-the-shaking-spring
+  home: P5/04-the-shaking-spring/03-a-spring-that-gets-tired
   prerequisites: [potential-energy-curve, bond-energy]
 - id: band-branch
   term:

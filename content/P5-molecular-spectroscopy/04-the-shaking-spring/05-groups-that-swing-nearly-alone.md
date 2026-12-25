@@ -37,7 +37,7 @@ Take three balls in a row: a rest R, a carbon atom and an oxygen atom. The sprin
 
 *With a softer or stiffer spring beside it*, 300 or 600 N/m and 15 u, it swings at 1680 or at 1800.
 
-*Look back.* The mass of the rest counts for little. The spring next door counts for more, because the carbon atom is light and hangs on both springs. And the pair is *not* alone: the neighbour lifts its line by a tenth. This lift is nearly the same in each molecule, so the place is still a place.
+*Look back.* The mass of the rest counts for little. The spring next door counts for more, because the carbon atom is light and hangs on both springs. And the pair is *not* free: the neighbour lifts its line by a tenth. This lift is nearly the same in each molecule, so the place is still a place.
 :::
 
 So the place of a group stays because two things stay: its own spring, and its nearest neighbours. @fig:shk-places draws the map of places, with the reason under each field.
@@ -56,7 +56,7 @@ The C=O bands of five substances between 1600 and 1850 cm⁻¹. Each curve is on
 
 They are not all at *one* place, and this is good news. The differences are larger than the error of an instrument, which is a few cm⁻¹. By @eq:shk-stiffness the wavenumber goes with the root of the spring, so 100 cm⁻¹ out of 1700 mean a spring that differs by 12 %. The neighbours of the group push electrons into this bond or take them away. The volume about finding structures (A2) reads such small shifts like a script. Here it is enough to know why there is something to read.
 
-## When a group is not alone {#sec:shk-not-alone}
+## When a group swings with its neighbour {#sec:shk-not-alone}
 
 Now take two C=O bonds on the *same* carbon atom. This is carbon dioxide. Both springs are equal, and the carbon between them is light. If each bond had a place of its own, there would be one place for both, near 1700. In truth the two stretches of the molecule stand at 1333 and 2349 cm⁻¹ [@nistco2vib2026]. That is a thousand apart!
 
