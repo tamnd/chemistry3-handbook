@@ -41,7 +41,7 @@ After this chapter you can:
 
 You need three tools, and you have used all of them before.
 
-1. A sample has the values 10, 10 and 40. What is the mean, and how far from it is a typical value? (Chapter 3 of Volume F3 has the [[standard-deviation]].)
+1. A sample has the values 10, 10 and 40. What is the mean, and how far from it is a typical value? (Chapter 3 of Volume F3 has the standard deviation.)
 2. How many moles are 5 g of chains with 20,000 g/mol? (The [[molar-mass]] stands in Volume P1.)
 3. The decimal logarithm of a molar mass in g/mol is 4.0. What is the molar mass? And if the logarithm is 4.3?
 
