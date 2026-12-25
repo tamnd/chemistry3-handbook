@@ -27,7 +27,7 @@ chbFigure("foretell-the-next-one", (function () {
       }
       out.push('<path class="ref" d="M' + X(i - 1) + " " + t.f2(Y(M[i - 1])) + "L" + X(i) + " " + t.f2(Y(v.guess)) + '"/>');
       if (m.say === "near") out.push('<circle class="line" fill="none" r="8" cx="' + X(i) + '" cy="' + t.f2(Y(M[i])) + '"/>');
-      out.push('<circle class="fill-b" r="4.5" cx="' + X(i) + '" cy="' + t.f2(Y(v.guess)) + '"/>', text("lab", X(i), t.f2(Y(v.guess) - 13), t.num(v.guess, 0)));
+      out.push('<circle class="dot" r="4.5" cx="' + X(i) + '" cy="' + t.f2(Y(v.guess)) + '"/>', text("lab", X(i), t.f2(Y(v.guess) - 13), t.num(v.guess, 0)));
       return out.join("");
     },
   };
