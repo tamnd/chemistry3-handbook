@@ -1886,7 +1886,7 @@
     vi: orbital nhóm phối tử
   forms:
     en: [ligand group orbitals]
-  home: F7/11-octahedra
+  home: F7/11-octahedra/02-six-corners-six-combinations
   prerequisites: [symmetry-adapted-combination]
 - id: descent-in-symmetry
   term:

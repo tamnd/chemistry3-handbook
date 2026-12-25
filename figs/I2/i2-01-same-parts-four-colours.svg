@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-01-same-parts-four-colours from figs/I2/i2-01-same-parts-four-colours.py, function same_parts_four_colours; fig:wer-same-parts -->
-<metadata id="m3-figure">{"name": "i2-01-same-parts-four-colours", "source": "figs/I2/i2-01-same-parts-four-colours.py", "function": "same_parts_four_colours", "labels": ["fig:wer-same-parts"], "sha256": "1402614eb7682832146c9ce627ec92b7c04d4e48ffe754ba3200dbfe44efd705", "kind": "story", "alt": "Four boxes, one for each salt. Each has one cobalt and three chlorine. The box of the yellow salt has six ammonia, the rose one five ammonia and one water, the purple one five ammonia, and the green one four ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-same-parts-four-colours", "source": "figs/I2/i2-01-same-parts-four-colours.py", "function": "same_parts_four_colours", "labels": ["fig:wer-same-parts"], "sha256": "aa86956b74b24d82b8bab7a8360b077d04796a7fd558ce440840c18c149e3495", "kind": "story", "alt": "Four boxes, one for each salt. Each has one cobalt and three chlorine. The box of the yellow salt has six ammonia, the rose one five ammonia and one water, the purple one five ammonia, and the green one four ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

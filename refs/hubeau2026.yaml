@@ -1,0 +1,11 @@
+key: hubeau2026
+type: web
+title: "API Qualité de l'eau potable"
+publisher: "Hub'Eau, eaufrance"
+year: 2026
+url: https://hubeau.eaufrance.fr/page/api-qualite-eau-potable
+accessed: 2026-12-24
+open: true
+note: "The open door to the results of the health authority for each tap water of France. We asked for the net of Rennes and the year 2025. The conditions of use name the Licence Ouverte of Etalab."
+uses:
+  E2/09: "The samples of the tap water of Rennes in 2025."
