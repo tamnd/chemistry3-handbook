@@ -18,13 +18,13 @@ You need five closed packets of food from the shelf, each of another kind, and a
 - **The packets stay closed.** Nothing is opened, mixed or eaten for this lab, so you need no safety glasses.
 - **A number is no advice.** The lab does not say if a food is good for you, or how much of it anybody should eat. Such questions belong to a doctor.
 - **Throw away:** nothing. The packets go back to the shelf.
-- **If somebody has swallowed something that is not food,** call the poison centre or the emergency number of your country at once (@sec:b2-first-aid).
+- *If somebody has swallowed something that is not food,* call the poison centre or the emergency number of your country at once (@sec:b2-first-aid).
 
 :::
 
 1. **Guess first.** Look at the five packets without turning them round. Which one has the most energy in 100 g, and which one the least? Write down the order.
 2. **Copy.** Write down for each packet the energy in kilojoules, the fat, the carbohydrate and the protein, all for 100 g or for 100 mL. Leave out the lines that begin with "of which". Copy a line for fibre too, if there is one.
-3. **Compute** the energy with @eq:nut-label.
+3. *Compute* the energy with @eq:nut-label.
 4. **Compare.** Take the printed energy minus your energy, and divide by your energy. Write it in percent.
 5. **Search.** Take the packet with the largest miss. Read the list of what is in it. Can you find a reason?
 
@@ -52,10 +52,10 @@ We have not done this lab. The numbers in the next table are invented, and they 
 Printed against computed energy for the five foods of the table. The line is where both are equal. All the points are invented.
 :::
 
-- **Milk and sugar** sit on the line. Three masses are enough for them.
-- **Crisps** miss by one or two percent. Rounding does this, and a few grams of fibre.
-- **Oat flakes** have more than your sum. The missing part is fibre, with 8 kJ/g. Ten grams of it are the 80 kJ.
-- **The gum** has far less. Its carbohydrate is all sugar alcohol, with 10 kJ/g and not 17. A miss of this size always has a reason, and it stands in the list on the packet.
+- *Milk and sugar* sit on the line. Three masses are enough for them.
+- *Crisps* miss by one or two percent. Rounding does this, and a few grams of fibre.
+- *Oat flakes* have more than your sum. The missing part is fibre, with 8 kJ/g. Ten grams of it are the 80 kJ.
+- *The gum* has far less. Its carbohydrate is all sugar alcohol, with 10 kJ/g and not 17. A miss of this size always has a reason, and it stands in the list on the packet.
 
 ## What your result rules out
 
