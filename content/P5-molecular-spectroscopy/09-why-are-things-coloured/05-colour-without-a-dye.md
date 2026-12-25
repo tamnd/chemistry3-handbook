@@ -23,7 +23,7 @@ Where does a fourth power come from? The field that a swinging charge sends out 
 How strongly one molecule of oxygen scatters light. Dots: measured [@he2021]. Line: the fourth power, drawn through the dot at 532 nm. The numbers are in 10⁻²⁷ cm².
 :::
 
-@fig:cfl-sky puts the law to the test. In 2021 a group measured the scattering of single gases at five colours. From 404 to 660 nm it falls by a factor of 7.6, and the fourth power gives 7.1. The small rest has a reason, too. The electrons are a little softer for light of higher energy, and in the ultraviolet they follow more easily.
+@fig:cfl-sky puts the law to the test. In 2021 a group measured the scattering of single gases at five wavelengths. From 404 to 660 nm it falls by a factor of 7.6, and the fourth power gives 7.1. The small rest has a reason, too. The electrons are a little softer for light of higher energy, and in the ultraviolet they follow more easily.
 
 ::: example ex:cfl-sky (How much bluer is the light from the side?)
 *Compare light of 450 nm with light of 650 nm.* The law gives
@@ -33,7 +33,7 @@ Out of the same sunlight, the air throws more than four times as much of the blu
 *Look back.* Why is the sky not violet, then? The sun sends less violet, and our eye takes violet badly. The eye adds up everything that comes and says: a pale blue.
 :::
 
-And compare the size. The shadow of the carrot dye was $5 \times 10^{-16}$ cm². One molecule of oxygen scatters at 532 nm with $4.6 \times 10^{-27}$ cm². This is a hundred thousand million times less. You see the blue of the air only because there are many kilometres of it.
+And compare the size. The shadow of the carrot dye was $5 \times 10^{-16}$ cm². One molecule of oxygen scatters at 532 nm with $4.55 \times 10^{-27}$ cm². This is a hundred thousand million times less. You see the blue of the air only because there are many kilometres of it.
 
 The law ends when the thing gets as large as the wave. A drop of fat in milk is about as large as a wave of light or larger. Such drops throw all colours about, nearly to the same degree. Light goes in, meets hundreds of drops, and some of it comes back. It has lost no colour, so milk is white. A cloud and a heap of salt are white in the same way.
 

@@ -3,14 +3,14 @@
 import math
 
 from _p5 import atom
-from _p5_09 import FULL, JUMP, SHAKE, W, figure, page, say, says
+from _p5_09 import FULL, GREY, JUMP, SHAKE, W, figure, page, say, says, tint
 from _rows_09 import lobe
 
 H = 2.7
 
 
 @figure("p5-09-lone-pair-up", size=(FULL, H), kind="energy-profile",
-        alt="Three levels of a group C=O. The lowest is the filled pi cloud, with one half above both atoms and one half below. A little higher is the filled lone pair n at the oxygen alone. Far above is the empty pi-star cloud, with four separate halves. A long arrow goes from pi to pi-star, and a shorter one from n to pi-star.")
+        alt="Three levels of a group C=O. The lowest is the filled pi cloud, with one half above both atoms and one half below. A little higher is the filled lone pair n at the oxygen alone; it lies across the bond in the plane of the molecule, with one half to the front and one to the back. Far above is the empty pi-star cloud, with four separate halves. A long arrow goes from pi to pi-star, and a shorter one from n to pi-star.")
 def draw(c):
     page(c, FULL, H)
     levels = ((1.35, "π cloud, filled"), (2.65, "lone pair n, filled"), (5.7, "π* cloud, empty"))
@@ -32,8 +32,9 @@ def draw(c):
                 c.path([(x + 0.575 + 1.0 * _c(t), y + s * (0.18 + 0.5 * max(0.0, _s(t)))) for t in range(0, 181, 6)], closed=True, color=JUMP if s == 1 else "mutedtext", width=0.9, fill="#D3B1F0" if s == 1 else "#E3E6EA")
                 say(c, x + 0.575, y + s * 0.42, "$+$" if s == 1 else "$-$", pos="center", size="footnotesize")
         elif k == 1:
-            lobe(c, *b, 0, 1.05, 0.36, sign=False)
-            say(c, b[0] + 0.72, y, "$\\uparrow\\downarrow$", pos="center", size="footnotesize")
+            c.polygon([(x - 0.75, y - 0.62), (x + 1.75, y - 0.62), (x + 2.4, y + 0.62), (x - 0.1, y + 0.62)], color=GREY, width=0.5, fill=tint(GREY, 0.92), layer=0)
+            lobe(c, *b, 65, 0.8, 0.28, plus=False)
+            lobe(c, *b, 245, 0.8, 0.28)
         else:
             for p, d in ((a, 112), (a, 248), (b, 68), (b, 292)):
                 lobe(c, *p, d, 0.85, 0.3, plus=d in (112, 292))

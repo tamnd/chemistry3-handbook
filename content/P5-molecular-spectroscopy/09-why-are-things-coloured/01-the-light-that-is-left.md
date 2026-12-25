@@ -26,7 +26,7 @@ Which light can be missing? A photon of 700 nm has 1.77 eV, and one of 400 nm ha
 
 ## Three dyes in one leaf {#sec:cfl-three-dyes}
 
-The leaf has more than one dye. Two of them are green and are called chlorophyll a and chlorophyll b. Others are yellow and orange, and one of these is beta-carotene, the dye of the carrot. Their spectra have been measured for each dye by itself, in a clear solution. They are open to everybody [@dixon2005].
+The leaf has more than one dye. Two of them are green and are called chlorophyll a and chlorophyll b. Others are yellow and orange, and one of these is beta-carotene, the dye of the carrot. Their spectra have been measured for each dye by itself, in a clear solution. They are open to everybody [@omlcchlorophylla2026; @omlcchlorophyllb2026; @omlccarotene2026].
 
 ::: figure fig:cfl-leaf-spectrum {fig=p5-09-spectrum-of-a-leaf width=1}
 Three dyes of a leaf, each one by itself in a solution. The height is the absorbance of one mole in a litre in a layer of 1 cm, divided by 1000. Measured [@omlcchlorophylla2026; @omlcchlorophyllb2026; @omlccarotene2026]. The strip below shows which light the wavelengths are.

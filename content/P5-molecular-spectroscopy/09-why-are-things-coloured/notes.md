@@ -14,7 +14,7 @@ Spectra of dyes used to lie in the drawers of single laboratories. Our three cur
 
 ## Our numbers
 
-The spectra of the carrot dye and of the two chlorophylls are measured in hexane and in ether [@dixon2005]. The pages stretched each curve until its top had the height of an older paper. An error of this height goes into each strength in this chapter. We have taken a value every 2 nm, and the areas were added up by a program.
+The spectra of the carrot dye and of the two chlorophylls are measured in hexane and in ether [@omlccarotene2026; @omlcchlorophylla2026; @omlcchlorophyllb2026]. The pages stretched each curve until its top had the height of an older paper. An error of this height goes into each strength in this chapter. We have taken a value every 2 nm, and the areas were added up by a program.
 
 All colours were computed with the weights of the eye from an open formula [@wyman2013]. A screen or a printer can change them. The leaf is a model: three measured dyes in shares that we have invented. In a real leaf the dyes sit in proteins, the light goes in zigzag, and the bands lie some nanometres further to the red. The spectra in @fig:cfl-check-colour, @fig:cfl-check-kind and in some problems are invented, too, and each of them says so.
 
@@ -32,7 +32,7 @@ Chapter 10 asks how wide a line is and why. Chapter 11 throws the electron out o
 
 ## Other books
 
-The open pages of the Oregon Medical Laser Center have the spectra of more than a hundred dyes as tables [@dixon2005]. Take one, cut it into strips as in @lab:cfl-strength-of-a-carrot, and you know something that its page does not say.
+The open pages of the Oregon Medical Laser Center have the spectra of more than a hundred dyes as tables; the carrot dye is one of them [@omlccarotene2026]. A paper describes the collection [@dixon2005]. We have not opened it. Take one table, cut it into strips as in @lab:cfl-strength-of-a-carrot, and you know something that its page does not say.
 
 ## For teachers
 

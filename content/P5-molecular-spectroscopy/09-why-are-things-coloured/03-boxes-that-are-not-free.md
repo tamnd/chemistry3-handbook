@@ -19,7 +19,7 @@ So here is the first look at a structure: count how many double bonds stand in o
 ## The row grows {#sec:cfl-the-row-grows}
 
 ::: figure fig:cfl-longer-row {fig=p5-09-longer-row-redder width=1 interactive=longer-row-redder}
-Where chains with $q$ double bonds in a row take their light. Filled dots: measured, for chains in a solution [@kuhn1949]. The dashed curve is a free box with the same number of electrons. The coloured field is the light that we see. On the screen you can add double bonds and watch the colour of the solution.
+Where chains with $q$ double bonds in a row take their light. Filled dots: measured, for chains in a solution [@kuhn1949]. The dashed curve is a free box with the same number of electrons. The solid curve is a box with a gap, from @eq:cfl-gap-that-stays. The coloured field is the light that we see. On the screen you can add double bonds and watch the colour of the solution.
 :::
 
 @fig:cfl-longer-row has the measured chains. Kuhn collected them in 1949.

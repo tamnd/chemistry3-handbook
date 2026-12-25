@@ -59,7 +59,7 @@ The same band against the wavenumber, with the nine strips of the lab. In this p
 
 **Compare with the free box.** In a free box of the length 2583 pm the same jump would have a swing of 739 pm (@exr:cfl-lycopene-in-a-box asks for it). The measured one is less than half of it. This is the second sign that the row is no free box. The first one was the energy.
 
-**What the numbers do not say.** The band has no clean end. At 26,500 cm⁻¹ the height is still 29,800, and we have cut there. If you stop at 25,000 cm⁻¹, you get $f = 2.21$. If you go on, you add light that may belong to another jump. So the strength is known to about 10 to 15 percent, and no calculator makes it better. We also took ε from the solution as it is. A correction for the refractive index of the solvent would change μ by some percent more.
+**What the numbers do not say.** The band has no clean end. At 26,500 cm⁻¹ the height is still 29,800, and we have cut there. If you stop at 25,000 cm⁻¹, you get $f = 2.21$. If you go on, you add light that may belong to another jump. The file ends at 380 nm, a little before the end of our last strip. So all its points together give $f = 2.45$. So the strength is known to about 10 to 15 percent, and no calculator makes it better. We also took ε from the solution as it is. A correction for the refractive index of the solvent would change μ by some percent more.
 
 **If your numbers differ.** If your $f$ is near 0.05, you have added the strips in nanometres. If your μ is near 237 D, you have forgotten the square root. If the length comes out at 0.7 pm, you have multiplied by 0.0480 and not divided.
 

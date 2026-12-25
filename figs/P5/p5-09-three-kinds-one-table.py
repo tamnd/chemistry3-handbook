@@ -20,7 +20,8 @@ def draw(c):
     x, y = mid[1][0]
     row(c, x - 0.62, y, (2, 1, 2), 0.38, 0.46)
     x, y = mid[2][0]
-    lobe(c, x - 0.1, y, 0, 0.72, 0.24, sign=False)
+    lobe(c, x - 0.1, y, 25, 0.62, 0.2, sign=False)
+    lobe(c, x - 0.1, y, 205, 0.62, 0.2, sign=False, plus=False)
     lobe(c, x - 0.1, y, 90, 0.6, 0.22, sign=False, plus=False)
     lobe(c, x - 0.1, y, 270, 0.6, 0.22, sign=False)
     x, y = mid[3][0]

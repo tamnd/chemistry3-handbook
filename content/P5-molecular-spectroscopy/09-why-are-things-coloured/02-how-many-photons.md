@@ -96,7 +96,7 @@ The strength is $4.32 \times 10^{-9} \times 4.95 \times 10^7 = 0.214$. The middl
 $$ \mu = \sqrt{\frac{0.214}{4.70 \times 10^{-7} \times 15{,}400}} = \qty{5.4}{}\ \text{debye}. $$
 One electron that is moved by 100 pm makes 4.80 D. So the swing is as large as one full charge over 113 pm.
 
-*Look back.* The blue band has $f = 1.08$ and 9.7 D, or 203 pm. The molecule has a large flat ring. The charge does not run from one side of it to the other. It swings across a part of the ring.
+*Look back.* The blue band, between 380 and 480 nm, has $f = 1.06$ and 9.6 D, or 200 pm. The molecule has a large flat ring. The charge does not run from one side of it to the other. It swings across a part of the ring.
 :::
 
 There is a price for a strong catch. What catches well also gives back well. Chapter 2 of this volume has the law: the strength of the jump up fixes how fast the molecule could fall down again by sending light. For $f$ near 1 in the visible this takes some nanoseconds. Most dyes do not wait so long, because the energy gets lost as heat much earlier. The few that hold it are the ones that shine, and P9 tells their story.

@@ -1,15 +1,14 @@
 """P5, Chapter 9, fig:cfl-solvent. The weak jump of propanone in hexane and in water."""
 
-import math
-
 from _p5 import atom
-from _p5_09 import FULL, GREY, SHAKE, W, figure, page, say, says, tint
+from _p5_09 import FULL, GREY, SHAKE, W, figure, page, say, says
+from _rows_09 import lobe
 
 H = 2.9
 
 
 @figure("p5-09-solvent-moves-the-band", size=(FULL, H), kind="energy-profile",
-        alt="Two pairs of levels. In hexane the jump from the lone pair to pi-star needs 35,840 per centimetre. In water both levels are lower. The lower level goes down by much and the upper one by little, so the jump needs 37,810 per centimetre. A small drawing shows a water molecule that points with a hydrogen atom to the oxygen of the group C=O.")
+        alt="Two pairs of levels. In hexane the jump from the lone pair to pi-star needs 35,840 per centimetre. In water both levels are lower. The lower level goes down by much and the upper one by little, so the jump needs 37,810 per centimetre. A small drawing shows a water molecule that points with a hydrogen atom to the lone pair, which lies across the bond at the oxygen of the group C=O.")
 def draw(c):
     page(c, FULL, H)
     low, high = (2.5, 1.45), (5.7, 5.35)
@@ -33,25 +32,18 @@ def draw(c):
         c.segment((a[0], y - 0.06), (b[0], y - 0.06), color=GREY, width=1.6)
         for s in (1, -1):
             c.segment(a, (a[0] - 0.5, y + 0.5 * s), color=GREY, width=1.4)
-        c.path([(b[0] + 0.62 + 0.22 * _c(t), y + 0.17 * _s(t)) for t in range(0, 361, 12)], closed=True, color=SHAKE, width=1.0, dash="solid" if held else "dashed", fill=tint(SHAKE, 0.7) if held else "white")
+        for d in (90, 270):
+            lobe(c, *b, d, 0.78, 0.27, plus=d == 90, sign=False, dash="solid" if held else "dashed")
         atom(c, *a, "C", 0.24)
         atom(c, *b, "O", 0.24)
-        o = (12.35 if held else 12.65, y + 0.35)
-        h = (o[0] - 0.62, y + 0.12)
-        h2 = (o[0] + 0.25, o[1] + 0.6)
+        o = (11.75 if held else 12.1, y + 0.72)
+        h = (o[0] - 0.62, y + 0.6)
+        h2 = (o[0] + 0.32, o[1] - 0.56)
         c.segment(o, h, color=GREY, width=2.0)
         c.segment(o, h2, color=GREY, width=2.0)
         atom(c, *o, "O", 0.24)
         atom(c, *h, "H", 0.17)
         atom(c, *h2, "H", 0.17)
-        say(c, 8.75, y - 0.95, "water holds the lone pair" if held else "after the jump: less to hold", size="small")
+        say(c, 8.75, y - 1.05, "water holds the lone pair" if held else "after the jump: less to hold", size="small")
     say(c, 0.4, 0.45, "propanone, the steps are drawn too large", color="mutedtext")
     says(c, W - 0.3, 0.45, "measured energies")
-
-
-def _c(t):
-    return math.cos(math.radians(t))
-
-
-def _s(t):
-    return math.sin(math.radians(t))
