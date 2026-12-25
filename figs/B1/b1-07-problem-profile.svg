@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure b1-07-problem-profile from figs/B1/b1-07-problem-profile.py, function draw; fig:enz-problem-profile -->
-<metadata id="m3-figure">{"name": "b1-07-problem-profile", "source": "figs/B1/b1-07-problem-profile.py", "function": "draw", "labels": ["fig:enz-problem-profile"], "sha256": "ed461423626dc71df0920999f608410747449539bf1bd22ee2ec9a94bd01cf70", "kind": "graph", "alt": "Free energy in kilojoules per mole, from minus 40 to 100, against the way of the reaction. A grey curve goes from S at 0 over a top at 95 to P at minus 12. Three dotted columns with the names ES, top and EP wait for the values of the table."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-problem-profile", "source": "figs/B1/b1-07-problem-profile.py", "function": "draw", "labels": ["fig:enz-problem-profile"], "sha256": "6f8ace81d563cb5d2220b36107270176f573f7b602f808d2af1ddd1663f822df", "kind": "graph", "alt": "Free energy in kilojoules per mole, from minus 40 to 100, against the way of the reaction. A grey curve goes from S at 0 over a top at 95 to P at minus 12. Three dotted columns with the names ES, top and EP wait for the values of the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

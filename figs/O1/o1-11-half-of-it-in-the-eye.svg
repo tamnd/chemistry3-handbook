@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-11-half-of-it-in-the-eye from figs/O1/o1-11-half-of-it-in-the-eye.py, function half; fig:cjg-retinal -->
-<metadata id="m3-figure">{"name": "o1-11-half-of-it-in-the-eye", "source": "figs/O1/o1-11-half-of-it-in-the-eye.py", "function": "half", "labels": ["fig:cjg-retinal"], "sha256": "9c70f2fadc12911b9750c59a93b0568d0d2511919f808de9d414fef19db0a192", "kind": "structure", "alt": "Above, the skeleton of beta-carotene with a dashed line through the double bond in its middle. Below, retinal: one ring, half of the chain, and an oxygen atom at the end where the chain was cut."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-half-of-it-in-the-eye", "source": "figs/O1/o1-11-half-of-it-in-the-eye.py", "function": "half", "labels": ["fig:cjg-retinal"], "sha256": "62fc22e79bfc409d68d29c8dfbb5a53b485a137276d2dc5e9b778659861c84d5", "kind": "structure", "alt": "Above, the skeleton of beta-carotene with a dashed line through the double bond in its middle. Below, retinal: one ring, half of the chain, and an oxygen atom at the end where the chain was cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-09-two-orders-cross from figs/I2/i2-09-two-orders-cross.py, function cross; fig:hsb-cross -->
-<metadata id="m3-figure">{"name": "i2-09-two-orders-cross", "source": "figs/I2/i2-09-two-orders-cross.py", "function": "cross", "labels": ["fig:hsb-cross"], "sha256": "7f3215e6eebb094c3c6060532b8627c5d583ba67aee1d50df13dccc982addd2d", "kind": "graph", "alt": "A graph of log K1 for fluoride, chloride, bromide and iodide. The line of mercury(II) rises from 1.6 to 13.4. The lines of iron(III), from 6.0 to 1.5, and of chromium(III), from 5.2 to minus 4.7, fall. They cross the line of mercury between fluoride and chloride. Three marks of chromium are hollow."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-two-orders-cross", "source": "figs/I2/i2-09-two-orders-cross.py", "function": "cross", "labels": ["fig:hsb-cross"], "sha256": "531f14d70ec8bdf4401430dad3a11da46de5452478975767d6b7422674890d35", "kind": "graph", "alt": "A graph of log K1 for fluoride, chloride, bromide and iodide. The line of mercury(II) rises from 1.6 to 13.4. The lines of iron(III), from 6.0 to 1.5, and of chromium(III), from 5.2 to minus 4.7, fall. They cross the line of mercury between fluoride and chloride. Three marks of chromium are hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

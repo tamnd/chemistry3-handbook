@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-05-intermediate-turn from figs/O2/o2-05-intermediate-turn.py, function three; fig:acy-intermediate-turn -->
-<metadata id="m3-figure">{"name": "o2-05-intermediate-turn", "source": "figs/O2/o2-05-intermediate-turn.py", "function": "three", "labels": ["fig:acy-intermediate-turn"], "sha256": "8e7fb28800157df8568018ddc285649e165d9065f68e4d509dd1d91e3bcab45f", "kind": "molecule-3d", "alt": "Three drawings with balls, seen a little from above. Left: the carbon atom lies in one plane with O, R and OR, 120 degrees between them, and OH stands above it with a dashed line. Middle: four single bonds, the three old neighbours have bent down, 109.5 degrees. Right: O, R and OH lie in one plane with the carbon atom, 120 degrees, and OR is on its way out with a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-intermediate-turn", "source": "figs/O2/o2-05-intermediate-turn.py", "function": "three", "labels": ["fig:acy-intermediate-turn"], "sha256": "c1f771b9d7625181d50125f69b36f593f4fc72a064f2f43cd90fcae19bec761e", "kind": "molecule-3d", "alt": "Three drawings with balls, seen a little from above. Left: the carbon atom lies in one plane with O, R and OR, 120 degrees between them, and OH stands above it with a dashed line. Middle: four single bonds, the three old neighbours have bent down, 109.5 degrees. Right: O, R and OH lie in one plane with the carbon atom, 120 degrees, and OR is on its way out with a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
