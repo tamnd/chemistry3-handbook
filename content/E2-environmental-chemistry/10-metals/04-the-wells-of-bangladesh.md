@@ -67,7 +67,7 @@ The sum: $23\,577 / 20\times 10^6 = 1.2$ in 1000 people in a year. For the group
 
 *What this means:* in a village of 1000 people it is about one death a year among many others, and none of them has the name "arsenic" on it. The harm is measured in the studies. The number for the country is calculated. It is 43,000 with one study and 56,000 with the other, and neither choice makes it zero.
 
-*Why the first study?* In the second one, water between 10 and 50 µg/L looks more dangerous than water with more arsenic, and it alone gives 35,210 deaths. The authors do not believe this, so they work with the first study.
+*Why the first study?* In the second one, water between 10 and 50 µg/L looks more dangerous than water with more arsenic, and this group has 35,210 of the deaths. The authors do not believe this, so they work with the first study.
 :::
 
 Look at the two groups once more. Nearly half of the computed deaths come from people who drink water *below* the limit of the country. Some of them may have had worse water before, and the authors say so. But a smaller risk for more people can weigh as much as a large risk for few.
