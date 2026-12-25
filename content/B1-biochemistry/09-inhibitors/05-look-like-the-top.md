@@ -46,7 +46,7 @@ Statins come and go. They make no bond that stays, and in the tube more substrat
 Three enzymes, each with its own substrate ($K_\mathrm{M}$, circle) and one guest on the same seat ($K_\mathrm{I}$, square or bar). One step on this scale is a factor of ten. Compare only within a row: each guest belongs to its own enzyme. The bar covers the values of several statins in one paper.
 :::
 
-Go through the rows of @fig:inh-tight. Fructose is a *product*, and it sits on invertase more loosely than sucrose does, 58.8 against 16.7 mmol/L. An enzyme that held its product firmly could not work. Phosphoglycolate and its enzyme you have just seen. In the last row the $K_\mathrm{M}$ of the substrate is 0.014 mmol/L [@uniprothmgcoareductase2026]. The statins of one study had a $K_\mathrm{I}$ between 2 and 250 nmol/L [@carbonell2005].
+Go through the rows of @fig:inh-tight. Fructose is a *product*, and it sits on invertase more loosely than sucrose does, 58.8 against 16.7 mmol/L. An enzyme that held its product firmly would work badly. Phosphoglycolate and its enzyme you have just seen. In the last row the $K_\mathrm{M}$ of the substrate is 0.014 mmol/L [@uniprothmgcoareductase2026]. The statins of one study had a $K_\mathrm{I}$ between 2 and 250 nmol/L [@carbonell2005].
 
 What does a factor of ten in such a constant mean? With $\Delta G^\circ = RT\ln K$ it is $RT\ln 10$, 5.7 kJ/mol at 25 °C. This is one good hydrogen bond in water, or a few oily side chains that find a partner. No strange force is at work in a small $K_\mathrm{I}$, only ordinary contacts, added up.
 

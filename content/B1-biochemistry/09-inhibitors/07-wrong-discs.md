@@ -63,5 +63,5 @@ $$ r = \frac{30\,n}{n + 8 + m}\ \text{discs in 30 s}. $$
 
 ## Change one thing {#sec:inh-disc-change}
 
-- *A slippery disc.* Now you may open your eyes when you have a disc in the hand, and drop a wrong one at once on the tray. Is $K_\mathrm{I}$ larger or smaller now?
-- *Another seat.* The helper lays a hand on your wrist for one second after each plain disc. Which number changes, the end or the half, or both? Say it before you try it.
+- *A slippery disc.* Now you may open your eyes when you have a disc in the hand, and drop a wrong one at once on the tray. Is $K_\mathrm{I}$ larger or smaller now? (Larger. A wrong disc fills the hand for a shorter time, so more of them are needed for the same effect.)
+- *Another seat.* The helper lays a hand on your wrist for one second after each plain disc. Which number changes, the end or the half, or both? Say it before you try it. (Both fall. In the model without wrong discs each plain disc now costs two seconds, so the count is $30n/(2n + 8)$. The end is 15 and the half lies at 4 discs.)

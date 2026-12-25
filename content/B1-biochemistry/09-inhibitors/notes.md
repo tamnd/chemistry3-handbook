@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-That products slow an enzyme was known before 1913. Michaelis and Menten turned it into numbers, one constant for each sugar, with a few tubes to which they had added a product [@johnson2011]. The label on aspirin came sixty years later. In 1975 it showed which part of the molecule stays on the protein [@roth1975], and in the same year it showed how long blood platelets go without the enzyme [@rothmajerus1975].
+That products slow an enzyme was known before 1913. Michaelis and Menten turned it into numbers, one constant for each sugar, with a few tubes to which they had added a product [@johnson2011]. The label on aspirin came sixty years later. In 1975 it showed which part of the molecule stays on the protein [@roth1975; @rothmajerus1975], and in the same year it showed how long blood platelets go without the enzyme [@rothmajerus1975].
 :::
 
 Akira Endo searched through about 6000 substances before he found three that slow the enzyme [@wikipediaendo2026]. Think of this when you read a sentence such as "a molecule that copies the half finished stage was found". Nobody drew it first. A mould had made it, somebody looked for it for a long time, and the likeness was understood afterwards.

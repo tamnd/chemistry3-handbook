@@ -2,14 +2,14 @@
 title: Inhibitors
 ---
 
-In 1971 it was found that aspirin stops one enzyme [@vane1971]. That enzyme makes the first of a family of messenger molecules. Four years later people knew more. They had made aspirin with a label, a radioactive hydrogen in one small part of the molecule. They gave it to the enzyme and looked for the label. It was on the protein, and it stayed there [@roth1975]. The rest of the aspirin had gone.
+In 1971 it was found that aspirin stops one enzyme [@vane1971]. That enzyme makes the first of a family of messenger molecules. Four years later people knew more. They had made aspirin with a label, a radioactive hydrogen in one small part of the molecule. They gave it to the enzyme and looked for the label. It was on the protein, and it stayed there [@roth1975]. When the label sat on the ring of the aspirin, the protein stayed without one [@rothmajerus1975]. So the rest of the molecule had gone.
 
 So a piece of a small molecule had moved to a large one. Thousands of other molecules bump into this enzyme all day, and nothing happens. *How does one molecule stop another for good?*
 
 This is history and chemistry. Questions about a medicine belong to a doctor or a pharmacist.
 
 ::: figure fig:inh-opening {fig=b1-09-opening-where-the-label-went width=0.97}
-Where did the label go? *Left:* with the label on the small piece of two carbons, the protein carries it afterwards. *Middle:* with the label on the ring, the protein that matters stays without one. *Right:* what this means. Only the small piece has moved.
+Where did the label go? *Left:* with the label on the small piece of two carbons, the protein carries it afterwards [@roth1975]. *Middle:* with the label on the ring, the protein that matters stays without one [@rothmajerus1975]. *Right:* what this means. Only the small piece has moved.
 :::
 
 Most brakes are not of this sort. They come, they sit for a moment, and they go. In @sec:mmk-products you met two of them, glucose and fructose, which slow the same enzyme that makes them. We begin with these two, because you already have their numbers. Then a brake sits in another place. Then one stays for good, and in the end we ask why so many brakes look like something that is half finished.

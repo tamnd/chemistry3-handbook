@@ -62,7 +62,7 @@ Table: Two laws and the same 29 samples.
 
 - *The runs cannot decide.* The law with the *wrong* seat fits a little better. The difference is less than one part in ten of a small sum, and with 29 samples this means nothing. Each law bends its three numbers until it lies on the dots.
 - *Why not?* In these runs the product always comes at the cost of the sugar. When there is much product there is little sugar. So the runs never show the case that would part the laws: much product *and* much sugar.
-- *The added product decides.* The measured sums are 0.44 and 0.65. The same seat foretells 0.39 and 0.66. Another seat foretells 1.06 both times. That is wrong by more than a factor of two at 83.3 mmol/L, far more than a ruler on a curve can err.
+- *The added product decides.* The measured sums are 0.44 and 0.65. The same seat foretells 0.39 and 0.66. Another seat foretells 1.06 both times. That is wrong by more than a factor of two at 83.3 mmol/L, far more than a ruler on a curve can err. Could a weaker brake on the other seat save this law? Then the runs fit less well. When we fitted the samples and the two tubes together, the other seat left the larger sum.
 - *And the direction.* With less sugar the brake got stronger. A brake on another seat would not have noticed.
 
 A good fit is therefore no witness for a picture of molecules. Somebody has to change one thing by itself. The authors of 1913 did it, with a few extra tubes.

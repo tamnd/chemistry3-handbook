@@ -54,7 +54,7 @@ Look at the right side again. When the enzyme meets a real peptide, the last ala
 
 *Whether somebody takes an antibiotic, and for how long, is a question for the doctor.* Chemistry cannot answer it.
 
-How long does such a bond hold? On one enzyme of this family half of the bonds had opened after 9 minutes [@malhotra1992]; on others they hold for longer or go at once. Is this "for good"? Compare it with the usual work of an enzyme. Take an enzyme with ten acts in a second. Its bond to a real substrate lasts for a tenth of a second. The bond to penicillin lasts some thousand times longer. "Irreversible" is a word for a comparison and not for eternity: the bond outlives the thing that you are watching.
+How long does such a bond hold? On one enzyme of this family half of the bonds had opened after 9 minutes [@malhotra1992]; on others they hold for longer or go at once. Is this "for good"? Compare it with the usual work of an enzyme. Take an enzyme with ten acts in a second. Its bond to a real substrate lasts for a tenth of a second. The bond to penicillin lasts several thousand times longer. "Irreversible" is a word for a comparison and not for eternity: the bond outlives the thing that you are watching.
 
 ## Washing does not help {#sec:inh-washing}
 
@@ -74,7 +74,7 @@ This gives you a test. A brake that comes and goes sets the rate at once to a lo
 Two invented brakes, washed away at 20 minutes. The one that comes and goes gives everything back. The one that makes a bond leaves 14 percent.
 :::
 
-What about more substrate? A substrate in the pocket covers the serine. So it *slows down* the loss, and this has been seen: with its natural substrate in the tube, the enzyme takes up the label of aspirin more slowly [@roth1975]. That is how one knew that the serine stands near the pocket. But substrate that comes later saves nothing that is already lost.
+What about more substrate? A substrate in the pocket covers the serine. So it *slows down* the loss, and this has been seen: with its natural substrate in the tube, the enzyme takes up the label of aspirin more slowly [@roth1975]. That is how one knew that the place of the label is near the pocket. The serine got its name later. But substrate that comes later saves nothing that is already lost.
 
 There is an odd consequence. For such a brake the question "what is its $K_\mathrm{I}$?" has no good answer, since the rate depends on how long you wait. If somebody gives you a table with only one time in it, you cannot know which kind of brake you have.
 
@@ -90,7 +90,7 @@ All cells of a kind have lost an enzyme, and the inhibitor is gone. What share o
 *Check.* Both begin with 10 percent on the first day. By chance the last old cells take a long time to go, because some are lucky again and again. In a queue nobody is lucky.
 :::
 
-Which picture is right for platelets? In 1975 two researchers followed the question with the labelled aspirin. For two days there was no fresh enzyme at all, probably because the mother cells of the platelets had met the aspirin too [@burch1978]. Then the share rose, and it was complete after twelve days [@rothmajerus1975]. Ten days from nothing to all: this is the queue (@fig:inh-new).
+Which picture is right for platelets? In 1975 two researchers followed the question with the labelled aspirin. For two days there was no fresh enzyme at all, probably because the mother cells of the platelets had met the aspirin too [@burch1978]. Then the share rose, and it was complete after about twelve days [@rothmajerus1975]. Ten days from nothing to all: this is the queue (@fig:inh-new).
 
 ::: figure fig:inh-new {fig=b1-09-new-ones-come width=0.97}
 Working enzyme after the inhibitor has gone: the two pictures of @ex:inh-new-cells, both with a pause of two days (computed). The two rings are what the paper of 1975 says: nothing after two days, everything after twelve.

@@ -156,7 +156,7 @@ title: Solutions
 
 (c) If the two do not disturb each other, a pocket with G takes F as easily as an empty one. For each pocket with G there are $[\mathrm{F}]/K_\mathrm{I}'$ with both. This gives the product of the two terms.
 
-(d) $83.3/91 = 0.915$ and $83.3/58.8 = 1.417$. Without the extra state the factor is 3.33. The extra state adds $0.915 \times 1.417 = 1.30$, so it is 4.63. The tube to make has little sucrose and *both* products. The tubes of 1913 in our tables have one of the two at a time, and they cannot tell. In the whole runs both are there together. The law without the extra state fits these runs within their error, and that speaks against a strong effect.
+(d) $83.3/91 = 0.915$ and $83.3/58.8 = 1.417$. Without the extra state the factor is 3.33. The extra state adds $0.915 \times 1.417 = 1.30$, so it is 4.63. The tube to make has little sucrose and *both* products. The tubes of 1913 in our tables have one of the two at a time, and they cannot tell. In the whole runs both are there together. We fitted the 29 samples again with the extra state in the law. The sum of the squares grows from 0.0094 to 0.0113, about a fifth more. That is too little to decide. The question stays open until somebody makes the tube.
 :::
 
 ::: answer exr:inh-one-atom
