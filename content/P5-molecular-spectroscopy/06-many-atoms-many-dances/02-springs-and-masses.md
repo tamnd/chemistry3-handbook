@@ -80,7 +80,7 @@ The measured ratio is $2349/1337 = 1.757$. *No* spring can repair this. The mode
 
 Now let the bonds feel each other. The first line gives $k + k_{12} = 1684$ N/m, and the second gives $k - k_{12} = 1419$ N/m. So $k = 1551$ N/m and $k_{12} = 133$ N/m.
 
-*Look back.* What does the plus sign of $k_{12}$ say? When one bond gets longer, the other one wants to become shorter. Is this true? Take one oxygen atom away completely. Carbon monoxide is left, and its bond is 112.8 pm long. In carbon dioxide it is 116.2 pm [@nistgeometry2022]. The sign is right.
+*Look back.* What does the plus sign of $k_{12}$ say? When one bond gets longer, the other one wants to become shorter. Is this true? Take one oxygen atom away completely. On paper, carbon monoxide is left. This gas kills, and nobody can see or smell it [@epaco2026]; here it is only a length. Its bond is 112.8 pm long. In carbon dioxide it is 116.2 pm [@nistgeometry2022]. The sign is right.
 :::
 
 ::: figure fig:nmd-with-and-without {fig=p5-06-co2-with-and-without width=1}

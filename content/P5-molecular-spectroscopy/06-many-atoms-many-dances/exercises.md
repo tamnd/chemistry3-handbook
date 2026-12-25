@@ -52,7 +52,7 @@ A wall, a spring, a ball, a second equal spring, a second equal ball. Both balls
 :::
 
 ::: exercise exr:nmd-ocs {level=2 kind=computation}
-Carbonyl sulfide, $\ce{OCS}$, is straight. Its two stretching lines are at 2062 and 859 cm⁻¹ [@shimanouchi1972]. A model with two springs and no coupling has
+Carbonyl sulfide, $\ce{OCS}$, is a straight molecule. The gas burns and can kill if it is breathed in [@pubchemocs2026]; we need only two of its numbers. Its two stretching lines are at 2062 and 859 cm⁻¹ [@shimanouchi1972]. A model with two springs and no coupling has
 $$ \lambda_1 + \lambda_2 = k_\ce{CO}\,g_1 + k_\ce{CS}\,g_2, \qquad \lambda_1\lambda_2 = k_\ce{CO}k_\ce{CS}\left(g_1g_2 - \frac1{m_\ce{C}^2}\right), $$
 with $g_1 = 1/m_\ce{O} + 1/m_\ce{C}$ and $g_2 = 1/m_\ce{C} + 1/m_\ce{S}$.
 
