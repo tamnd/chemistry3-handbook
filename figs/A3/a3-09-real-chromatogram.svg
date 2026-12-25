@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure a3-09-real-chromatogram from figs/A3/a3-09-real-chromatogram.py, function draw; fig:clm-real -->
-<metadata id="m3-figure">{"name": "a3-09-real-chromatogram", "source": "figs/A3/a3-09-real-chromatogram.py", "function": "draw", "labels": ["fig:clm-real"], "sha256": "7a7e69c73fd2b1bbd0a67d168e414944da6583cf70e32cc9be8e726a841752e5", "kind": "graph", "alt": "Above: the whole record from 0 to 15 minutes, with a giant that rises at about 2.3 minutes and has a flat roof up to 2.9 minutes, at 3.8 million units. Nothing else is seen at this scale but small hills at its foot. Below: the part around 4.93 minutes, enlarged about thirty times, with one peak that stands 117 thousand units over its base line."}</metadata>
+<metadata id="m3-figure">{"name": "a3-09-real-chromatogram", "source": "figs/A3/a3-09-real-chromatogram.py", "function": "draw", "labels": ["fig:clm-real"], "sha256": "b018e11bc88d23cd05870d9b3145417d745136118b52fefb96429408b4ef24cd", "kind": "graph", "alt": "Above: the whole record from 0 to 15 minutes, with a giant that rises at about 2.3 minutes and has a flat roof up to 2.9 minutes, at 3.8 million units. Nothing else is seen at this scale but small hills at its foot. Below: the part around 4.93 minutes, enlarged about thirty times, with one peak that stands 117 thousand units over its base line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -377,35 +377,35 @@
 <use xlink:href="#glyph-1-0" x="347.222" y="163.26"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="206.223" y="172.958"/>
-<use xlink:href="#glyph-1-13" x="209.048" y="172.958"/>
-<use xlink:href="#glyph-1-14" x="213.86" y="172.958"/>
+<use xlink:href="#glyph-1-9" x="206.223" y="183.645"/>
+<use xlink:href="#glyph-1-13" x="209.048" y="183.645"/>
+<use xlink:href="#glyph-1-14" x="213.86" y="183.645"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-11" x="220.093" y="172.958"/>
-<use xlink:href="#glyph-1-17" x="222.865" y="172.958"/>
-<use xlink:href="#glyph-1-10" x="227.614" y="172.958"/>
-<use xlink:href="#glyph-1-4" x="230.941" y="172.958"/>
-<use xlink:href="#glyph-1-3" x="235.028" y="172.958"/>
-<use xlink:href="#glyph-1-18" x="239.875" y="172.958"/>
+<use xlink:href="#glyph-1-11" x="220.093" y="183.645"/>
+<use xlink:href="#glyph-1-17" x="222.865" y="183.645"/>
+<use xlink:href="#glyph-1-10" x="227.614" y="183.645"/>
+<use xlink:href="#glyph-1-4" x="230.941" y="183.645"/>
+<use xlink:href="#glyph-1-3" x="235.028" y="183.645"/>
+<use xlink:href="#glyph-1-18" x="239.875" y="183.645"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-4" x="244.078" y="172.958"/>
-<use xlink:href="#glyph-1-9" x="248.165" y="172.958"/>
+<use xlink:href="#glyph-1-4" x="244.078" y="183.645"/>
+<use xlink:href="#glyph-1-9" x="248.165" y="183.645"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-19" x="253.227" y="172.958"/>
-<use xlink:href="#glyph-1-20" x="257.385" y="172.958"/>
-<use xlink:href="#glyph-1-21" x="259.353" y="172.958"/>
-<use xlink:href="#glyph-1-22" x="263.511" y="172.958"/>
+<use xlink:href="#glyph-1-19" x="253.227" y="183.645"/>
+<use xlink:href="#glyph-1-20" x="257.385" y="183.645"/>
+<use xlink:href="#glyph-1-21" x="259.353" y="183.645"/>
+<use xlink:href="#glyph-1-22" x="263.511" y="183.645"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-6" x="269.905" y="172.958"/>
-<use xlink:href="#glyph-1-1" x="276.97" y="172.958"/>
-<use xlink:href="#glyph-1-3" x="279.394" y="172.958"/>
-<use xlink:href="#glyph-1-17" x="284.241" y="172.958"/>
-<use xlink:href="#glyph-1-9" x="288.989" y="172.958"/>
-<use xlink:href="#glyph-1-14" x="291.815" y="172.958"/>
-<use xlink:href="#glyph-1-0" x="295.813" y="172.958"/>
+<use xlink:href="#glyph-1-6" x="269.905" y="183.645"/>
+<use xlink:href="#glyph-1-1" x="276.97" y="183.645"/>
+<use xlink:href="#glyph-1-3" x="279.394" y="183.645"/>
+<use xlink:href="#glyph-1-17" x="284.241" y="183.645"/>
+<use xlink:href="#glyph-1-9" x="288.989" y="183.645"/>
+<use xlink:href="#glyph-1-14" x="291.815" y="183.645"/>
+<use xlink:href="#glyph-1-0" x="295.813" y="183.645"/>
 </g>
 </svg>

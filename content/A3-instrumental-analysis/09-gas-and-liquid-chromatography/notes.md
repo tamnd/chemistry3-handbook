@@ -48,6 +48,6 @@ David Harvey treats columns in Chapter 12 of his open book, with many real chrom
 
 ## Talk about it {#sec:clm-talk}
 
-1. A laboratory finds a peak at the time of a forbidden substance in the sample of an athlete. What has to be done before anybody says a name?
+1. A laboratory finds a peak at the time of a forbidden food colour in a sweet. What has to be done before anybody says a name?
 2. Would you rather have one excellent column or two mediocre ones with different fillings?
 3. Detectors get better, and traces are found today that nobody could see thirty years ago. Is the world getting dirtier?

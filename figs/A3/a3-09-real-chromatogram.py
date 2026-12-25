@@ -20,7 +20,7 @@ def draw(c):
     g = plot(c, (1.5, 1.35, 12.9, 3.7), (4.4, 5.6), (0, 150), (4.4, 4.6, 4.8, 5.0, 5.2, 5.4, 5.6), (0, 50, 100), x="minutes")
     words(c, 12.8, 3.35, "signal in thousands", pos="left")
     c.path([spot(g, a, b) for a, b in zip(t[m], v[m] / 1e3, strict=True)], color=FIRST, width=1.6)
-    words(c, *spot(g, 5.02, 105), "the furan, at 4.93 minutes", FIRST, "right")
+    words(c, *spot(g, 5.02, 80), "the furan, at 4.93 minutes", FIRST, "right")
     a, b = spot(f, 4.4, 0)[0], spot(f, 5.6, 0)[0]
     c.polygon([(a, 5.07), (b, 5.07), (b, 5.45), (a, 5.45)], color=FIRST, width=1.0)
     c.segment((a, 5.07), (1.5, 3.75), color=FIRST, width=0.6, dash="dotted")
