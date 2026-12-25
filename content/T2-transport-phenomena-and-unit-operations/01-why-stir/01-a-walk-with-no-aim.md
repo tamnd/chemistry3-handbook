@@ -42,7 +42,7 @@ Where the walkers are after 4, 16 and 64 steps. Counted from all ways of the coi
 
 @fig:stw-crowd-after-steps has a rule in it. From 4 to 16 steps the number of steps is four times as large, and the width doubles. From 16 to 64 it is the same again. So the width does not grow like the number of steps. It grows like its square root.
 
-We need a number for the width. The mean of the places is no use, since it stays zero. So take the *square* of each place, which is never negative, and then the mean of all squares. The root of this mean is the **typical distance** of the walkers from the start. You know it from F3 as the standard deviation.
+We need a number for the width. The mean of the places is no use, since it stays zero. So take the *square* of each place, which is never negative, and then the mean of all squares. The root of this mean is the *typical distance* of the walkers from the start. You know it from F3 as the standard deviation.
 
 ## Why a square root? {#sec:stw-squares}
 
