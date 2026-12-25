@@ -1,0 +1,16 @@
+key: johnson2016photosynthesis
+type: article
+authors: [Matthew P. Johnson]
+title: "Photosynthesis"
+journal: "Essays in Biochemistry"
+volume: 60
+number: 3
+year: 2016
+pages: "255-273"
+doi: 10.1042/EBC20160016
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5264509/
+accessed: 2026-12-25
+open: true
+note: "Read in the archive PMC. A review for students, licence CC BY 4.0."
+uses:
+  B2/12: "Potentials of water and NADPH, H⁺ for each O₂, the teeth of the ring, the way of the excitation, and the Gibbs energy for one CO₂."

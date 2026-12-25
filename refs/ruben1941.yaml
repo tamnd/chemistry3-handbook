@@ -1,0 +1,14 @@
+key: ruben1941
+type: article
+authors: [Samuel Ruben, Merle Randall, Martin Kamen, James Logan Hyde]
+title: "Heavy Oxygen (O18) as a Tracer in the Study of Photosynthesis"
+journal: "Journal of the American Chemical Society"
+volume: 63
+number: 3
+year: 1941
+pages: "877-879"
+doi: 10.1021/ja01848a512
+open: false
+note: "Only the title was read, in the record of Crossref, on 2026-12-25."
+uses:
+  B2/12: "The work with marked water, named by its title only."

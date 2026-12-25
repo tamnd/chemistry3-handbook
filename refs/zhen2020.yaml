@@ -1,0 +1,15 @@
+key: zhen2020
+type: article
+authors: [Shuyang Zhen, Bruce Bugbee]
+title: "Substituting Far-Red for Traditionally Defined Photosynthetic Photons Results in Equal Canopy Quantum Yield for CO2 Fixation and Increased Photon Capture During Long-Term Studies: Implications for Re-Defining PAR"
+journal: "Frontiers in Plant Science"
+volume: 11
+year: 2020
+pages: "581156"
+doi: 10.3389/fpls.2020.581156
+url: https://www.frontiersin.org/articles/10.3389/fpls.2020.581156/full
+accessed: 2026-12-25
+open: true
+note: "Read in the file of the publisher. Licence CC BY. Table 1 is typed in data/B2/photons-and-carbon."
+uses:
+  B2/12: "Lettuce under four lamps: dry mass, leaf area, and the carbon for each photon."

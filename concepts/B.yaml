@@ -555,7 +555,7 @@
     vi: chlorophyll
   forms:
     en: [chlorophylls]
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/01-a-tree-from-air
   prerequisites: [photon]
 - id: photosystem
   term:
@@ -563,31 +563,31 @@
     vi: quang hệ
   forms:
     en: [photosystems]
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/02-a-photon-lifts
   prerequisites: [chlorophyll]
 - id: z-scheme
   term:
     en: Z-scheme
     vi: sơ đồ Z
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/03-the-z
   prerequisites: [photosystem, electrode-potential]
 - id: carbon-fixation
   term:
     en: carbon fixation
     vi: sự cố định carbon
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/05-fifteen-carbons
   prerequisites: [metabolic-pathway]
 - id: calvin-cycle
   term:
     en: Calvin cycle
     vi: chu trình Calvin
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/05-fifteen-carbons
   prerequisites: [carbon-fixation]
 - id: photorespiration
   term:
     en: photorespiration
     vi: hô hấp sáng
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/06-the-wrong-gas
   prerequisites: [carbon-fixation]
 - id: metabolic-flux
   term:

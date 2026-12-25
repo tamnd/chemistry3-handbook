@@ -1,0 +1,5 @@
+lamp,shoot_dry_g,root_dry_g,leaf_area_cm2,leaf_mass_per_area_g_m2,leaf_absorption
+red and blue 350,8.6,1.61,3091,28.2,0.927
+red and blue 300 + far-red 50,11.3,1.85,4423,25.5,0.798
+white 350,8.5,1.61,3111,27.5,0.838
+white 300 + far-red 50,11.2,1.95,4228,26.5,0.686
