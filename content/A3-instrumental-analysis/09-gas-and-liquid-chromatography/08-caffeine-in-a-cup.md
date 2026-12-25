@@ -16,16 +16,16 @@ The way of a tea through the instrument, from the cup to the number.
 
 ::: safety {ghs=GHS02,GHS06,GHS08}
 
-- **Methanol** is in the liquid that the pump drives. It is toxic when it is swallowed, breathed in or on the skin, it damages organs, and it burns easily [@pubchem2026]. The bottles stand closed, in a place with an exhaust and without a flame. Whoever handles them wears gloves, a coat and safety glasses.
+- **Methanol:** it is in the liquid that the pump drives. It is toxic when it is swallowed, breathed in or on the skin, it damages organs, and it burns easily [@pubchem2026]. The bottles stand closed, in a place with an exhaust and without a flame. Whoever handles them wears gloves, a coat and safety glasses.
 - **High pressure:** between the pump and the column the liquid is under some hundred atmospheres. A fine jet can go through the skin into the body, and the wound looks harmless at first [@wikipediainjectioninjury2026]. Nobody feels for a leak with a hand, and nobody opens a joint while the pump runs. Such a wound is a case for a hospital at once.
-- **Ultraviolet light** in the detector harms the eyes. The housing stays closed.
+- **Ultraviolet light:** the lamp of the detector harms the eyes. The housing stays closed.
 - **The tea of the laboratory** is a sample. Nobody drinks it, and no cup from the kitchen comes into this room.
 - **Waste:** what leaves the detector still holds methanol. It is collected in a closed bottle with a label and never goes down the sink.
 - **When something is wrong:** visitors leave the room and call the person in charge.
 
 :::
 
-**What one sees.** You might expect the brown of the tea to do something. It does not. The liquid disappears into a steel box, and for more than a minute the screen shows a flat line. Then a crowd comes all at once near $t_0$: all that the filling did not want to hold. The line falls again. After it, small hills nobody has a name for. And then one that is higher than the rest and stands alone, at the time at which the known caffeine stood this morning.
+**What one sees.** You might expect the brown of the tea to do something. It does not. The liquid disappears into a steel box, and for more than a minute the screen shows a flat line. Then a crowd comes all at once near $t_0$: all that the filling did not want to hold. The line falls again. After it, small hills nobody has a name for. And then one that is higher than the rest and stands by itself, at the time at which the known caffeine stood this morning.
 
 A person looks at the flank of this hill for longer than at its number. Is it smooth? Is there a shoulder? Does the line come back to the base? Only then does the number count.
 

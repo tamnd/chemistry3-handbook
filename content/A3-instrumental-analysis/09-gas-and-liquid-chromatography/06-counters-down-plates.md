@@ -6,7 +6,7 @@ A plate is a step that nobody can see. So build ten of them on a table, and be t
 
 **Write down a guess.** Forty counters begin in box 0. In each round about half of the counters in every box go on by one box. After ten rounds the middle of the crowd stands at box ______ . The first one stands at box ______ , and the last one at box ______ .
 
-:::: lab lab:clm-coins-down-plates (Counters down ten plates) {kind=home kit=models adult=true materials="card-counter 40 pieces, paper 5 pieces"}
+:::: lab lab:clm-coins-down-plates (Counters down ten plates) {kind=home kit=models,kitchen adult=true materials="card-counter 40 pieces, paper 5 pieces"}
 
 ::: safety {}
 
@@ -18,7 +18,7 @@ A plate is a step that nobody can see. So build ten of them on a table, and be t
 - **Scissors:** an adult cuts the counters before the lab, on a table. A child cuts only beside an adult. The scissors are put away before the first round.
 - **The floor:** a piece of card on a smooth floor slips under a foot. Pick it up at once.
 - **Food:** nobody eats or drinks at this table during the lab. Safety glasses are not needed here, for nothing is heated and the counters fall from a hand's width only.
-- **Waste, and afterwards:** the counters go into a closed bag or box, out of the reach of small children, for the next time. Counters that nobody wants and the paper go to the waste paper. Wash your hands.
+- **Waste, and afterwards:** the counters go into a closed bag or box, out of the reach of small children, for the next time. Counters that nobody wants and the paper go into the waste bin. Wash your hands.
 
 :::
 
@@ -35,7 +35,7 @@ The road with its boxes after three rounds, an example. The counters with the do
 5. **Play ten rounds,** and make a mark on the notes after each one.
 6. **Write down the hill:** how many counters stand in each box from 0 to 10? The sum must be 40.
 7. **A second substance.** Put all counters back into box 0 and play ten rounds again with one new rule: a counter without a dot on top gets a *second* throw. It goes on if the dot is on top now.
-8. **Count the counters** and put them away.
+8. **Count the counters,** and put them away.
 
 ::::
 
