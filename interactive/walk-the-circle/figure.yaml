@@ -1,61 +1,59 @@
-# B2, chapter 7. One turn of the citric acid cycle, station by station, with its books. The still picture is figs/B2/b2-07-eight-stations.py.
+# Q1, chapter 13. The rounds for HeH+ at 1.4632 bohr with the card of data/Q1/integral-cards. The reader puts the two electrons somewhere and walks.
+# The still picture is figs/Q1/q1-13-walk-the-circle.py.
 inputs:
-  - key: step
-    label: {en: "Steps done", vi: "Số bước đã đi"}
+  - key: start
+    label: {en: "Electrons at the helium at the start", vi: "Số electron ở helium lúc bắt đầu"}
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: rounds
+    label: {en: "Rounds done", vi: "Số vòng đã đi"}
     min: 0
     max: 8
     step: 1
-    start: 1
+    start: 0
 readout:
-  - key: carbon
-    label: {en: "Carbon atoms in the molecule", vi: "Nguyên tử carbon trong phân tử"}
-    digits: 0
-  - key: gone
-    label: {en: "Molecules of CO₂ so far", vi: "Số phân tử CO₂ đến lúc này"}
-    digits: 0
-  - key: give
-    label: {en: "Electrons it can still give to oxygen", vi: "Electron nó còn cho oxygen được"}
-    digits: 0
-  - key: trays
-    label: {en: "Electrons on trays", vi: "Electron trên khay"}
-    digits: 0
+  - key: at
+    label: {en: "Electrons at the helium now", vi: "Số electron ở helium lúc này"}
+    digits: 4
+  - key: energy
+    label: {en: "Energy with the nuclei, in <var>E</var><sub>h</sub>", vi: "Năng lượng kể cả hạt nhân, theo <var>E</var><sub>h</sub>"}
+    digits: 5
 say:
-  s0:
-    en: "The helper waits: oxaloacetate, four carbon atoms. One of them is a C=O."
-    vi: "Chất giúp việc đang chờ: oxaloacetate, bốn nguyên tử carbon. Một trong số đó là C=O."
-  s1:
-    en: "Step 1. The acetyl group joins. Two and four are six."
-    vi: "Bước 1. Nhóm acetyl gắn vào. Hai với bốn là sáu."
-  s2:
-    en: "Step 2. The OH moves to a place where it can become a C=O. The books do not change."
-    vi: "Bước 2. Nhóm OH chuyển đến chỗ có thể thành C=O. Sổ sách không đổi."
-  s3:
-    en: "Step 3. The first CO₂ goes, and two electrons go on a tray. The carbon atom was an old one."
-    vi: "Bước 3. CO₂ đầu tiên ra, và hai electron lên khay. Nguyên tử carbon đó là nguyên tử cũ."
-  s4:
-    en: "Step 4. The second CO₂ goes, an old atom again. Sulfur takes the rest."
-    vi: "Bước 4. CO₂ thứ hai ra, lại là nguyên tử cũ. Lưu huỳnh giữ phần còn lại."
-  s5:
-    en: "Step 5. The thioester breaks and pays for one GTP."
-    vi: "Bước 5. Liên kết thioester đứt và trả cho một GTP."
-  s6:
-    en: "Step 6. Two H go to the square tray, FAD, and a C=C comes."
-    vi: "Bước 6. Hai H sang khay vuông, FAD, và có một C=C."
-  s7:
-    en: "Step 7. Water comes in and brings an OH. No electrons move to a tray."
-    vi: "Bước 7. Nước vào và mang theo một OH. Không có electron nào lên khay."
-  s8:
-    en: "Step 8. The OH becomes a C=O. The helper is back, and the two new carbon atoms are still in it."
-    vi: "Bước 8. OH thành C=O. Chất giúp việc đã trở lại, và hai nguyên tử carbon mới vẫn ở trong nó."
-# From a second program (Python): the electrons are twice the O atoms that the burning of the ion takes.
+  start:
+    en: "This is only a guess. Take the first round."
+    vi: "Đây mới chỉ là phỏng đoán. Hãy đi vòng đầu tiên."
+  far:
+    en: "The energy still changes by more than 0.0004. Take one more round."
+    vi: "Năng lượng còn thay đổi hơn 0,0004. Hãy đi thêm một vòng."
+  near:
+    en: "The energy is at rest to 0.0004, but the cloud still moves in the third decimal."
+    vi: "Năng lượng đã đứng yên đến mức 0,0004, nhưng đám mây còn thay đổi ở chữ số thập phân thứ ba."
+  rest:
+    en: "The orbital makes the push that makes the orbital. The cloud is self-consistent."
+    vi: "Orbital tạo ra lực đẩy, và lực đẩy ấy lại tạo ra chính orbital đó. Đám mây đã tự hợp."
+# From the rounds of figs/Q1/_q1_13.py in Python.
 checks:
-  - in: {step: 0}
-    out: {carbon: 4, gone: 0, give: 10, trays: 0, say: s0}
-  - in: {step: 1}
-    out: {carbon: 6, gone: 0, give: 18, trays: 0, say: s1}
-  - in: {step: 3}
-    out: {carbon: 5, gone: 1, give: 16, trays: 2, say: s3}
-  - in: {step: 6}
-    out: {carbon: 4, gone: 2, give: 12, trays: 6, say: s6}
-  - in: {step: 8}
-    out: {carbon: 4, gone: 2, give: 10, trays: 8, say: s8}
+  - in: {start: 0, rounds: 0}
+    out: {at: 0.0000000000, energy: -1.3221798036, say: start}
+  - in: {start: 0, rounds: 1}
+    out: {at: 1.6098549501, energy: -2.8558102488, say: far}
+  - in: {start: 0, rounds: 3}
+    out: {at: 1.5301439667, energy: -2.8606602770, say: rest}
+  - in: {start: 1, rounds: 0}
+    out: {at: 1.0000000000, energy: -2.6813123411, say: start}
+  - in: {start: 1, rounds: 2}
+    out: {at: 1.5283614520, energy: -2.8606592836, say: near}
+  - in: {start: 1.2, rounds: 5}
+    out: {at: 1.5296347668, energy: -2.8606604657, say: rest}
+  - in: {start: 1.5, rounds: 1}
+    out: {at: 1.5275020690, energy: -2.8606571516, say: near}
+  - in: {start: 2, rounds: 0}
+    out: {at: 2.0000000000, energy: -2.6314683566, say: start}
+  - in: {start: 2, rounds: 1}
+    out: {at: 1.6061993585, energy: -2.8562494903, say: far}
+  - in: {start: 2, rounds: 2}
+    out: {at: 1.5360184801, energy: -2.8606306925, say: near}
+  - in: {start: 2, rounds: 8}
+    out: {at: 1.5296352437, energy: -2.8606604657, say: rest}

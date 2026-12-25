@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-10-one-jump-or-four from figs/I2/i2-10-one-jump-or-four.py, function jump; fig:stb-one-jump -->
-<metadata id="m3-figure">{"name": "i2-10-one-jump-or-four", "source": "figs/I2/i2-10-one-jump-or-four.py", "function": "jump", "labels": ["fig:stb-one-jump"], "sha256": "2239a5998e394d670cc9eb08f03d75c8c7294a3e8a17efeac3e5f3ff74f64219", "kind": "graph", "alt": "Two curves that climb. The one for a single jump goes from near 0 to near 100 percent within one power of ten and lies further left. The one for the steps climbs slowly, reaches 92 percent and falls a little at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-one-jump-or-four", "source": "figs/I2/i2-10-one-jump-or-four.py", "function": "jump", "labels": ["fig:stb-one-jump"], "sha256": "6222e3dd574571cf59ff13bac3144ae2e2775690916e13e56a90807967e837c2", "kind": "graph", "alt": "Two curves that climb. The one for a single jump goes from near 0 to near 100 percent within one power of ten and lies further left. The one for the steps climbs slowly, reaches 92 percent and falls a little at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

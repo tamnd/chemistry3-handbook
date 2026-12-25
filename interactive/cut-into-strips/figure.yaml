@@ -1,0 +1,40 @@
+# M1, chapter 3. The measured curve of SRM 1475 is cut into equal strips of log M between 2.80 and 5.87, and both averages are summed. Between two
+# lines of the certificate the curve is taken as straight. The still picture is figs/M1/m1-03-cut-into-strips.py.
+inputs:
+  - key: n
+    label: {en: "How many strips", vi: "Số dải"}
+    min: 4
+    max: 56
+    step: 1
+    start: 4
+readout:
+  - key: mn
+    label: {en: "Number average", vi: "Trung bình theo số mạch"}
+    unit: "g/mol"
+    digits: 0
+  - key: mw
+    label: {en: "Mass average", vi: "Trung bình theo khối lượng"}
+    unit: "g/mol"
+    digits: 0
+say:
+  rough:
+    en: "Wide strips, rough numbers. Will more strips bring both averages to the dashed marks?"
+    vi: "Dải rộng thì số còn thô. Cắt thêm dải thì hai số trung bình có tới được vạch đứt không?"
+  better:
+    en: "The mass average falls, the number average climbs, and both slow down."
+    vi: "Trung bình theo khối lượng giảm, trung bình theo số mạch tăng, và cả hai chậm dần."
+  still:
+    en: "Now they hardly move, and both have settled below the values of the certificate. More strips do not help. What else could it be?"
+    vi: "Bây giờ chúng gần như đứng yên, và cả hai dừng ở dưới giá trị của giấy chứng nhận. Thêm dải không giúp được nữa. Vậy thì do đâu?"
+# Summed in Python from the same 57 lines.
+checks:
+  - in: {n: 4}
+    out: {mn: 14775.04732419684, mw: 56491.90775367262, say: rough}
+  - in: {n: 8}
+    out: {mn: 16216.10455851618, mw: 51644.82205169312, say: better}
+  - in: {n: 20}
+    out: {mn: 16714.587894220072, mw: 50207.98307185304, say: still}
+  - in: {n: 37}
+    out: {mn: 16765.807521600917, mw: 50057.49587731927, say: still}
+  - in: {n: 56}
+    out: {mn: 16780.13671031949, mw: 50015.90603850444, say: still}

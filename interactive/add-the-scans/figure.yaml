@@ -1,0 +1,60 @@
+# A3, chapter 2. A peak stays where it is and the noise does not: n scans raise the signal-to-noise ratio by the root of n (law:noi-mean).
+# The unit of the height is the noise of one point in one scan. The noise of the picture comes from one fixed seed.
+# The checks were computed with 40 digits, and the number of scans by counting up. The still picture is scans-add-up in figs/A3/a3-02-mean.py.
+inputs:
+  - key: scans
+    label: {en: "Number of scans", vi: "Số lần quét"}
+    min: 1
+    max: 100
+    step: 1
+    start: 1
+  - key: height
+    label: {en: "Height of the peak, in noises of one scan", vi: "Chiều cao của vạch, tính bằng nhiễu của một lần quét"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 1
+readout:
+  - key: noise
+    label: {en: "Noise of the mean", vi: "Nhiễu của trung bình"}
+    unit: ""
+    digits: 2
+  - key: ratio
+    label: {en: "Signal-to-noise ratio", vi: "Tỉ số tín hiệu trên nhiễu"}
+    unit: ""
+    digits: 1
+  - key: need
+    label: {en: "Scans for a ratio of 10", vi: "Số lần quét để tỉ số bằng 10"}
+    unit: ""
+    digits: 0
+say:
+  lost:
+    en: "The peak is less than three times the noise. Would you swear that it is there?"
+    vi: "Vạch chưa cao bằng ba lần nhiễu. Bạn có dám chắc là nó ở đó không?"
+  seen:
+    en: "The peak stands out. Its height is still uncertain."
+    vi: "Vạch đã nổi lên. Chiều cao của nó vẫn chưa chắc."
+  good:
+    en: "The peak is at least ten times as high as the noise."
+    vi: "Vạch cao ít nhất gấp mười lần nhiễu."
+checks:
+  - in: {scans: 1, height: 1}
+    out: {noise: 1, ratio: 1, need: 100, say: lost}
+  - in: {scans: 4, height: 1}
+    out: {noise: 0.5, ratio: 2, need: 100, say: lost}
+  - in: {scans: 16, height: 1}
+    out: {noise: 0.25, ratio: 4, need: 100, say: seen}
+  - in: {scans: 64, height: 1}
+    out: {noise: 0.125, ratio: 8, need: 100, say: seen}
+  - in: {scans: 100, height: 1}
+    out: {noise: 0.1, ratio: 10, need: 100, say: good}
+  - in: {scans: 1, height: 3}
+    out: {noise: 1, ratio: 3, need: 12, say: seen}
+  - in: {scans: 12, height: 3}
+    out: {noise: 0.2886751345948, ratio: 10.39230484541, need: 12, say: good}
+  - in: {scans: 100, height: 0.5}
+    out: {noise: 0.1, ratio: 5, need: 400, say: seen}
+  - in: {scans: 50, height: 2.5}
+    out: {noise: 0.1414213562373, ratio: 17.67766952966, need: 16, say: good}
+  - in: {scans: 45, height: 1.5}
+    out: {noise: 0.1490711985, ratio: 10.06230589875, need: 45, say: good}

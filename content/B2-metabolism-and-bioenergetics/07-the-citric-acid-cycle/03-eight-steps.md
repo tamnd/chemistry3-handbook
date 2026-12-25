@@ -12,7 +12,7 @@ The **citric acid cycle** is a closed path of eight reactions. In each turn an a
 
 It has other names: the *tricarboxylic acid cycle*, because citrate has three carboxylates, and the *Krebs cycle*. In our cells it runs in the matrix, the inner room of the mitochondrion [@wikipediacitricacidcycle2026].
 
-::: figure fig:cit-stations {fig=b2-07-eight-stations width=1 interactive=walk-the-circle}
+::: figure fig:cit-stations {fig=b2-07-eight-stations width=1 interactive=walk-the-eight-steps}
 The eight stations. The number on each arrow is the number of the step. Beside the arrow stands what goes in and what comes out.
 :::
 

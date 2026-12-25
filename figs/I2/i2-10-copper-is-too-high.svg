@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-copper-is-too-high from figs/I2/i2-10-copper-is-too-high.py, function high; fig:stb-copper-high -->
-<metadata id="m3-figure">{"name": "i2-10-copper-is-too-high", "source": "figs/I2/i2-10-copper-is-too-high.py", "function": "high", "labels": ["fig:stb-copper-high"], "sha256": "088b3ba020dd431e1160ffbbc9bd20b446368b37fd178a9fe05077b211a9f940", "kind": "structure", "alt": "Left: a nickel ion with six neighbours at equal distances. Right: a copper ion with four near neighbours in a plane, and one above and one below that stand further away, on dashed lines."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-copper-is-too-high", "source": "figs/I2/i2-10-copper-is-too-high.py", "function": "high", "labels": ["fig:stb-copper-high"], "sha256": "de8e89ed6d3a3a6c562bca1a624425273dd7907404c0569cb3adc369b38ec7d4", "kind": "structure", "alt": "Left: a nickel ion with six neighbours at equal distances. Right: a copper ion with four near neighbours in a plane, and one above and one below that stand further away, on dashed lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

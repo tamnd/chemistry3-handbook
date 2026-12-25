@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="241.14pt" viewBox="0 0 374.68 241.14">
 <!-- figure s2-99-numbers from figs/S2/s2-99-numbers.py, function numbers; fig:s2-numbers -->
-<metadata id="m3-figure">{"name": "s2-99-numbers", "source": "figs/S2/s2-99-numbers.py", "function": "numbers", "labels": ["fig:s2-numbers"], "sha256": "5de77d60290ea3129d5d08605588dda6bd9a24f4978ad1346bd69661b025a1cb", "kind": "drawing", "sidecar": "8ffd1f3e4b533186d3e786cc049cfca45c34e88c0c436e3b4b5bc7a6c006ff04", "alt": "Four pictures. One: a cup with water up to a line, an arrow, and the same cup with ice that stands over the line. Two: an iceberg with a small part over the water. Three: an apple beside ten boxes, and more than eight of them are blue. Four: forty small spoons in four rows, and one of them is blue."}</metadata>
+<metadata id="m3-figure">{"name": "s2-99-numbers", "source": "figs/S2/s2-99-numbers.py", "function": "numbers", "labels": ["fig:s2-numbers"], "sha256": "5de77d60290ea3129d5d08605588dda6bd9a24f4978ad1346bd69661b025a1cb", "kind": "drawing", "sidecar": "cac29552eb457f55929b6478c46b21101feaf8e37436b87028bba72461fd0259", "alt": "Four pictures. One: a cup with water up to a line, an arrow, and the same cup with ice that stands over the line. Two: an iceberg with a small part over the water. Three: an apple beside ten boxes, and more than eight of them are blue. Four: forty small spoons in four rows, and one of them is blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
