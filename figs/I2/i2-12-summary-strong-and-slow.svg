@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-12-summary-strong-and-slow from figs/I2/i2-12-lab.py, function summary; fig:exg-summary -->
-<metadata id="m3-figure">{"name": "i2-12-summary-strong-and-slow", "source": "figs/I2/i2-12-lab.py", "function": "summary", "labels": ["fig:exg-summary"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "drawing", "alt": "Three panels. 1, two axes: stable or not is a constant, inert or labile a time. 2, two shelves: three electrons below and none above is slow. 3, two ways: one out first through five, one in first through seven."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-summary-strong-and-slow", "source": "figs/I2/i2-12-lab.py", "function": "summary", "labels": ["fig:exg-summary"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "drawing", "alt": "Three panels. 1, two axes: stable or not is a constant, inert or labile a time. 2, two shelves: three electrons below and none above is slow. 3, two ways: one out first through five, one in first through seven."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

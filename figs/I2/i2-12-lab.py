@@ -63,13 +63,13 @@ def result(c):
 
 
 ROWS = (("formula", r"$\mathrm{[Co(NH_3)_5(H_2O)]^{3+}}$"), ("neighbours and shape", "6, octahedron"), ("spin", "low"), ("oxidation number", ""),
-        ("d electrons, unpaired", ""), ("half-life of the water", "24.5 hours at 27 °C"), ("mean stay of the water", ""), ("strongest constant", ""))
+        ("d electrons, unpaired", ""), ("half-life of the water", "24.5 hours at 27 °C"), ("mean stay of the water", ""), ("stability constant", ""))
 
 
 @figure("i2-12-problem-passport", size=(FULL, 2.6), aspect="auto", kind="structure",
         alt="Left: cobalt with five ammonia and one water at the corners of an octahedron, in brackets with the charge 3+. Right: a list. Formula, shape, "
             "low spin and the half-life of the water, 24.5 hours at 27 degrees, are filled in. Oxidation number, d electrons, mean stay and the "
-            "strongest constant are empty.")
+            "stability constant are empty.")
 def passport(c):
     page(c, FULL, 2.6)
     octahedron(c, 2.65, 3.3, "Co", ["H2O"] + ["NH3"] * 5, s=1.45, r=0.42)

@@ -6,7 +6,7 @@ There is a word that has made more trouble in this field than any other: *stable
 
 ## Put a mark on it {#sec:exg-mark}
 
-How can one measure a change that changes nothing? In a glass with $\ce{[Ni(CN)4]^2-}$ and free cyanide, one cyanide leaves the nickel and another comes. Before and after there is the same complex, the same colour, the same needle. The glass looks dead.
+How can one measure a change that changes nothing? In a glass with $\ce{[Ni(CN)4]^2-}$ and free cyanide, one cyanide leaves the nickel and another comes. (Free cyanide is a fast poison: sodium cyanide can kill if it is swallowed, breathed in or gets on the skin [@pubchem2026]. In the complexes it is a ligand. This page tells what was found, and nothing about how such a substance is handled.) Before and after there is the same complex, the same colour, the same needle. The glass looks dead.
 
 The trick is a mark. Suppose that the free ligands of a solution have another isotope in them than the bound ones. For chemistry they are the same ligand, but a counter or a spectrometer can tell the two apart. After some time one looks how many marks have got into the complex.
 
@@ -16,7 +16,7 @@ Four seats at each nickel, and free ligands. At the start only the free ones car
 
 Look at what has moved in the picture and what has not. No complex has fallen apart for good. No constant has changed: as many are bound as before. And yet all the ligands have changed their places. *At equilibrium* does not mean that nothing happens. It means that as much goes as comes (@def:far-equilibrium). The mark lets us see the going and the coming.
 
-In 1950 Adamson, Welker and Volpe did this with marked cyanide and a row of complexes [@adamson1950]. The mark was radioactive, so this was the work of a licensed laboratory. We know the paper from its title and from the report of Begun, who collected all exchange measurements of those years [@begun1959]. (Free cyanide is a fast poison: sodium cyanide can kill if it is swallowed, breathed in or gets on the skin [@pubchem2026]. In the complexes it is a ligand. This page tells what was found, and nothing about how such a substance is handled.)
+In 1950 Adamson, Welker and Volpe did this with marked cyanide and a row of complexes [@adamson1950]. The mark was radioactive, so this was the work of a licensed laboratory. We know the paper from its title and from the report of Begun, who collected all exchange measurements of those years [@begun1959].
 
 ::: figure fig:exg-strong-fast {fig=i2-12-strong-and-fast width=1}
 What the measurements with marked cyanide found [@begun1959]. The number is $\log\beta$ for all the ligands of the complex, where the free table that we use has it [@phreeqcminteq2024].
@@ -54,6 +54,8 @@ Six complexes on a map. To the right is stronger, upwards is slower. An arrow me
 :::
 
 All four corners are taken. If strong meant slow, the points would lie on a line from bottom left to top right. They do not.
+
+One point needs a word of its own. Cobalt with edta stands far up, although cobalt(II) changes a single water molecule in less than a microsecond. Here one ligand holds with six hands, and all of them have to let go before it can be exchanged. It was also measured in the cold, at 0 °C [@begun1959]. When this chapter later calls an ion fast or slow (@law:exg-inert-counts), it speaks of one single ligand with one hand, such as water.
 
 ::: misconception mis:exg-stable-means-slow (Stable means slow)
 "This complex has a large constant, so its ligands stay on it for a long time."

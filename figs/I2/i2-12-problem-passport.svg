@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-12-problem-passport from figs/I2/i2-12-lab.py, function passport; fig:exg-passport -->
-<metadata id="m3-figure">{"name": "i2-12-problem-passport", "source": "figs/I2/i2-12-lab.py", "function": "passport", "labels": ["fig:exg-passport"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "structure", "alt": "Left: cobalt with five ammonia and one water at the corners of an octahedron, in brackets with the charge 3+. Right: a list. Formula, shape, low spin and the half-life of the water, 24.5 hours at 27 degrees, are filled in. Oxidation number, d electrons, mean stay and the strongest constant are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-problem-passport", "source": "figs/I2/i2-12-lab.py", "function": "passport", "labels": ["fig:exg-passport"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "structure", "alt": "Left: cobalt with five ammonia and one water at the corners of an octahedron, in brackets with the charge 3+. Right: a list. Formula, shape, low spin and the half-life of the water, 24.5 hours at 27 degrees, are filled in. Oxidation number, d electrons, mean stay and the stability constant are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -506,24 +506,22 @@
 <g fill="#4b5563">
 <use xlink:href="#glyph-3-17" x="166.765" y="162.024"/>
 <use xlink:href="#glyph-3-23" x="170.254" y="162.024"/>
-<use xlink:href="#glyph-3-2" x="173.081" y="162.024"/>
+<use xlink:href="#glyph-3-6" x="173.081" y="162.024"/>
+<use xlink:href="#glyph-3-16" x="177.168" y="162.024"/>
+<use xlink:href="#glyph-3-13" x="181.578" y="162.024"/>
+<use xlink:href="#glyph-3-5" x="184.002" y="162.024"/>
+<use xlink:href="#glyph-3-13" x="186.364" y="162.024"/>
+<use xlink:href="#glyph-3-23" x="188.788" y="162.024"/>
+<use xlink:href="#glyph-3-33" x="191.615" y="162.024"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-1" x="176.345" y="162.024"/>
-<use xlink:href="#glyph-3-11" x="180.854" y="162.024"/>
-<use xlink:href="#glyph-3-14" x="185.702" y="162.024"/>
-<use xlink:href="#glyph-3-12" x="190.175" y="162.024"/>
-<use xlink:href="#glyph-3-17" x="194.173" y="162.024"/>
-<use xlink:href="#glyph-3-23" x="197.662" y="162.024"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-3-22" x="202.716" y="162.024"/>
-<use xlink:href="#glyph-3-1" x="206.544" y="162.024"/>
-<use xlink:href="#glyph-3-11" x="211.052" y="162.024"/>
-<use xlink:href="#glyph-3-17" x="215.901" y="162.024"/>
-<use xlink:href="#glyph-3-23" x="219.389" y="162.024"/>
-<use xlink:href="#glyph-3-6" x="222.216" y="162.024"/>
-<use xlink:href="#glyph-3-11" x="226.304" y="162.024"/>
-<use xlink:href="#glyph-3-23" x="231.152" y="162.024"/>
+<use xlink:href="#glyph-3-22" x="198.458" y="162.024"/>
+<use xlink:href="#glyph-3-1" x="202.286" y="162.024"/>
+<use xlink:href="#glyph-3-11" x="206.795" y="162.024"/>
+<use xlink:href="#glyph-3-17" x="211.643" y="162.024"/>
+<use xlink:href="#glyph-3-23" x="215.131" y="162.024"/>
+<use xlink:href="#glyph-3-6" x="217.958" y="162.024"/>
+<use xlink:href="#glyph-3-11" x="222.046" y="162.024"/>
+<use xlink:href="#glyph-3-23" x="226.894" y="162.024"/>
 </g>
 </svg>

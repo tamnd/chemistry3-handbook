@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure i2-12-card-exchange-result from figs/I2/i2-12-lab.py, function result; fig:exg-cards-result -->
-<metadata id="m3-figure">{"name": "i2-12-card-exchange-result", "source": "figs/I2/i2-12-lab.py", "function": "result", "labels": ["fig:exg-cards-result"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "graph", "alt": "The mean number of dots that are left against the turns from 0 to 40. F falls from 6 to 3 after four turns and to nearly 0 after 20. S falls slowly from 6 to 5.0 after 40 turns. Bands show where at least eight of ten games lie."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-card-exchange-result", "source": "figs/I2/i2-12-lab.py", "function": "result", "labels": ["fig:exg-cards-result"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "graph", "alt": "The mean number of dots that are left against the turns from 0 to 40. F falls from 6 to 3 after four turns and to nearly 0 after 20. S falls slowly from 6 to 5.0 after 40 turns. Bands show where at least eight of ten games lie."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

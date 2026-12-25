@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-12-answer-marked-share from figs/I2/i2-12-lab.py, function share; fig:exg-answer-share -->
-<metadata id="m3-figure">{"name": "i2-12-answer-marked-share", "source": "figs/I2/i2-12-lab.py", "function": "share", "labels": ["fig:exg-answer-share"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "graph", "alt": "Two curves of the share of marked seats against the time in half-lives of a seat. In a large glass it climbs to 1, with 0.5 after one half-life. With as many free ligands as seats it climbs to 0.5, with 0.25 after one half of a half-life."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-answer-marked-share", "source": "figs/I2/i2-12-lab.py", "function": "share", "labels": ["fig:exg-answer-share"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "graph", "alt": "Two curves of the share of marked seats against the time in half-lives of a seat. In a large glass it climbs to 1, with 0.5 after one half-life. With as many free ligands as seats it climbs to 0.5, with 0.25 after one half of a half-life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

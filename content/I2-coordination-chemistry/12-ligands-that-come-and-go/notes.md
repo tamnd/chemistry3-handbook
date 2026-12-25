@@ -45,7 +45,7 @@ This chapter needs no substance. The solutions are numbers from tables. Nothing 
 | copper(II) salts, here copper sulfate | harmful if swallowed (H302); irritates the skin (H315); serious damage to the eyes (H318); poisonous for life in water, with effects that last long (H410) [@pubchem2026] |
 | sodium cyanide, only as a line in the history | fatal if swallowed, on the skin or breathed in (H300, H310, H330) [@pubchem2026]; only trained people with a rescue plan work with it, and this book tells nothing else about it |
 
-The marks of 1950 were radioactive. Such work belongs into a licensed laboratory. The carbon-13 and the oxygen-17 of the later work are not radioactive.
+The marks of 1950 were radioactive. Such work belongs in a licensed laboratory. The carbon-13 and the oxygen-17 of the later work are not radioactive.
 
 ## Credits for the pictures and the data {#sec:exg-credits}
 

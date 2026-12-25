@@ -115,7 +115,7 @@ For @exr:exg-two-bottles. The same curves for a longer time.
 ::: solution exr:exg-press
 1. $\Delta V^\ddagger = -RT \ln 1.6/p = -2479 \times 0.470/(200 \times 10^6)\ \mathrm{m^3/mol} = -5.8 \times 10^{-6}\ \mathrm{m^3/mol}$, that is $-5.8$ cm³/mol.
 2. It shrinks on the way: nearer to one in first.
-3. It is about a third of 18. If a whole water molecule went in from the glass, one would expect a value of this size at the most. So one comes in a little ahead of the one that leaves. Most exchanges lie between the two ends.
+3. It is about a third of 18. If a whole water molecule went in from the glass, one would expect about −18 cm³/mol at the most. So one comes in a little ahead of the one that leaves. Most exchanges lie between the two ends.
 :::
 
 ::: solution exr:exg-three-rates

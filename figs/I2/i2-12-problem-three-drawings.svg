@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i2-12-problem-three-drawings from figs/I2/i2-12-lab.py, function drawings; fig:exg-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-12-problem-three-drawings", "source": "figs/I2/i2-12-lab.py", "function": "drawings", "labels": ["fig:exg-three-drawings"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "particles", "alt": "Three metals. A has five round ligands and one empty place, with a round ligand and a square one in the water. B has seven neighbours, six round and one square. C has four round ligands and two empty places, with two round ligands and a square one in the water."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-problem-three-drawings", "source": "figs/I2/i2-12-lab.py", "function": "drawings", "labels": ["fig:exg-three-drawings"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "particles", "alt": "Three metals. A has five round ligands and one empty place, with a round ligand and a square one in the water. B has seven neighbours, six round and one square. C has four round ligands and two empty places, with two round ligands and a square one in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

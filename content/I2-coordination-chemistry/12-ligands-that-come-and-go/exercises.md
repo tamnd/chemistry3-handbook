@@ -42,7 +42,7 @@ Put one of the words *stable*, *unstable*, *inert*, *labile* into each gap. In o
 1. Fill in the oxidation number, the number of d electrons and the number of unpaired ones. The ion has low spin.
 2. Labile or inert after the rule? Which number in the passport says the same?
 3. Compute $k$ and the mean stay from the half-life.
-4. The last line asks for the constant. What do you write?
+4. The last line asks for the stability constant. What do you write?
 
 ::: figure fig:exg-passport {fig=i2-12-problem-passport width=1}
 For @exr:exg-passport.
