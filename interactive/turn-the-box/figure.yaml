@@ -1,0 +1,46 @@
+# A3, chapter 1, section 1. The parts of a small spectrometer in space, which the reader turns. The places are those of the still picture
+# figs/A3/a3-01-turn-the-box.py, in centimetres of a model. A part counts as hidden when its middle lies less than 0.8 cm beside the middle
+# of a part that is nearer to the eye.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 30
+readout:
+  - key: hidden
+    label: {en: "Parts that stand behind another part", vi: "Số bộ phận đứng khuất sau bộ phận khác"}
+    digits: 0
+say:
+  open:
+    en: "You see all six parts. Turn until one hides another."
+    vi: "Bạn thấy cả sáu bộ phận. Hãy xoay đến khi bộ phận này che bộ phận kia."
+  some:
+    en: "One part stands behind another. Your eye is near the path of the light."
+    vi: "Có bộ phận đứng khuất sau bộ phận khác. Mắt bạn đang ở gần đường đi của ánh sáng."
+  green:
+    en: "The detector hides the cup, the slit and the grating. You look along the green light, against its direction."
+    vi: "Đầu dò che cốc, khe và cách tử. Bạn đang nhìn dọc theo ánh sáng xanh lá, ngược chiều của nó."
+  white:
+    en: "The lamp hides the slit and the grating. You look along the white light, in its direction."
+    vi: "Đèn che khe và cách tử. Bạn đang nhìn dọc theo ánh sáng trắng, cùng chiều với nó."
+  above:
+    en: "You look from above. The light makes one corner, and it is at the grating."
+    vi: "Bạn đang nhìn từ trên xuống. Ánh sáng chỉ gấp khúc một lần, và đó là ở cách tử."
+checks:
+  - in: {turn: 20, tilt: 30}
+    out: {hidden: 0, say: open}
+  - in: {turn: -26, tilt: 0}
+    out: {hidden: 3, say: green}
+  - in: {turn: 58, tilt: 0}
+    out: {hidden: 2, say: white}
+  - in: {turn: 0, tilt: 90}
+    out: {hidden: 0, say: above}

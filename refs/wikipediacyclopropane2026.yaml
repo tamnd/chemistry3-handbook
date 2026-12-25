@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Cyclopropane
 accessed: 2026-12-23
 open: true
 note: "Read for the bent bonds of the ring of three and for the angle of 104° between the clouds at one carbon atom."
+uses:
+  O3/02: "The angle of 104 degrees between the clouds, and lengths and angles beside those of propane."

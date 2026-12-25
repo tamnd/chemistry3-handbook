@@ -9,3 +9,5 @@ year: 2008
 doi: 10.1103/PhysRevSTPER.4.010108
 open: true
 note: A test of first-year students of physics before and after a laboratory course. We read the summary (the abstract) and not the paper itself. The article number is 010108.
+uses:
+  A3/01: "What students think about repeated readings (abstract read)."

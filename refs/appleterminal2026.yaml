@@ -1,0 +1,11 @@
+key: appleterminal2026
+type: web
+title: "Open or quit Terminal on Mac"
+publisher: Apple
+year: 2026
+url: https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac
+accessed: 2026-12-24
+open: true
+note: "How to open the window for commands on a Mac."
+uses:
+  F5/00: "Where to find the Terminal on a Mac."
