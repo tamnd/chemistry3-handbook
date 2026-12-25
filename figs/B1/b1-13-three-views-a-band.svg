@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
-<!-- figure b1-13-three-views-a-band from figs/B1/b1-13-gel.py, function views; no label -->
-<metadata id="m3-figure">{"name": "b1-13-three-views-a-band", "source": "figs/B1/b1-13-gel.py", "function": "views", "labels": [], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "three-views", "alt": "Three panels. Seen: a clear slab of gel with one blue band 34.0 millimetres below the start line. Molecules: a net of threads with long chains that are held near the top and six short chains of equal length side by side farther down. Counted: a straight falling line; 34.0 millimetres on it belong to 26.6 thousand grams per mole."}</metadata>
+<!-- figure b1-13-three-views-a-band from figs/B1/b1-13-gel.py, function views; fig:wgh-three-views -->
+<metadata id="m3-figure">{"name": "b1-13-three-views-a-band", "source": "figs/B1/b1-13-gel.py", "function": "views", "labels": ["fig:wgh-three-views"], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "three-views", "alt": "Three panels. Seen: a clear slab of gel with one blue band 34.0 millimetres below the start line. Molecules: a net of threads with long chains that are held near the top and six short chains of equal length side by side farther down. Counted: a straight falling line; 34.0 millimetres on it belong to 26.6 thousand grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

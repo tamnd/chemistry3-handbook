@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.83pt" height="154.87pt" viewBox="0 0 329.83 154.87">
-<!-- figure b1-13-check-first-out from figs/B1/b1-13-sieves.py, function first_out; no label -->
-<metadata id="m3-figure">{"name": "b1-13-check-first-out", "source": "figs/B1/b1-13-sieves.py", "function": "first_out", "labels": [], "sha256": "9686778768503007f1a47a40561c003df8f302de4967ea6c55df3a2801203bc5", "kind": "particles", "alt": "Left, a part of a bead with one tunnel, 0.9 units wide. Right, four proteins at the same scale: K is 1.6 wide, M 0.66, N 1.24 and L 0.4. K and N are wider than the tunnel, M and L are narrower."}</metadata>
+<!-- figure b1-13-check-first-out from figs/B1/b1-13-sieves.py, function first_out; fig:wgh-check-first-out -->
+<metadata id="m3-figure">{"name": "b1-13-check-first-out", "source": "figs/B1/b1-13-sieves.py", "function": "first_out", "labels": ["fig:wgh-check-first-out"], "sha256": "f51ff6c27335010448b72c29caa60cad0ef40e201ed996271f9f9183b892fb33", "kind": "particles", "alt": "Left, a part of a bead with one tunnel, 0.9 units wide. Right, four proteins at the same scale: K is 1.6 wide, M 0.66, N 1.24 and L 0.4. K and N are wider than the tunnel, M and L are narrower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure b1-13-what-two-angstrom-means from figs/B1/b1-13-shape.py, function maps; no label -->
-<metadata id="m3-figure">{"name": "b1-13-what-two-angstrom-means", "source": "figs/B1/b1-13-shape.py", "function": "maps", "labels": [], "sha256": "f91042b19cd049c5a00f9c24e437dd4dfdcf0b90e855f522cc2844ec230cfe4e", "kind": "structure", "alt": "Three maps of the electrons in one flat ring of six carbon atoms, as lines of equal height. At 1.0 angstrom there are six separate hills. At 2.0 angstrom there is a ring with a hole in the middle. At 3.5 angstrom there is one round hill without a hole."}</metadata>
+<!-- figure b1-13-what-two-angstrom-means from figs/B1/b1-13-shape.py, function maps; fig:wgh-two-angstrom -->
+<metadata id="m3-figure">{"name": "b1-13-what-two-angstrom-means", "source": "figs/B1/b1-13-shape.py", "function": "maps", "labels": ["fig:wgh-two-angstrom"], "sha256": "5de6ac924dd68e6cbc27b70e9c1d92577b8cbd7d1ab30c8c8ff3a8b86ddac834", "kind": "structure", "alt": "Three maps of the electrons in one flat ring of six carbon atoms, as lines of equal height. At 1.0 angstrom there are six separate hills. At 2.0 angstrom there is a ring with a hole in the middle. At 3.5 angstrom there is one round hill without a hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

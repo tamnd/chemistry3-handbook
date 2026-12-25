@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
-<!-- figure b1-13-ladder-line from figs/B1/b1-13-gel.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "b1-13-ladder-line", "source": "figs/B1/b1-13-gel.py", "function": "ladder", "labels": [], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "graph", "alt": "Left, a gel with six lanes. The ladder has ten bands from 250 to 10 kDa. The soup has a dark band near 150 and more at 110, 36, 30 and 26.6. After the sieve for charge the bands of 110 and 36 are dark, after oil that of 110, after the partner bands at 110 and 30 are left, and after size one at 30. Right, the logarithm of the mass against the distance: ten rungs on a falling straight line."}</metadata>
+<!-- figure b1-13-ladder-line from figs/B1/b1-13-gel.py, function ladder; fig:wgh-ladder -->
+<metadata id="m3-figure">{"name": "b1-13-ladder-line", "source": "figs/B1/b1-13-gel.py", "function": "ladder", "labels": ["fig:wgh-ladder"], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "graph", "alt": "Left, a gel with six lanes. The ladder has ten bands from 250 to 10 kDa. The soup has a dark band near 150 and more at 110, 36, 30 and 26.6. After the sieve for charge the bands of 110 and 36 are dark, after oil that of 110, after the partner bands at 110 and 30 are left, and after size one at 30. Right, the logarithm of the mass against the distance: ten rungs on a falling straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

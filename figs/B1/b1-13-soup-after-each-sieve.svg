@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure b1-13-soup-after-each-sieve from figs/B1/b1-13-books.py, function shares; no label -->
-<metadata id="m3-figure">{"name": "b1-13-soup-after-each-sieve", "source": "figs/B1/b1-13-books.py", "function": "shares", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "Five upright bars of equal height, each with the shares of the six proteins. In the soup T is 0.6 percent, after the sieve for charge 1.6, after oil 3.1, after the partner 59 and after size 90 percent. E, B and C fill most of the first bar, A most of the second and third, and D the rest of the last. Above the bars stands the amount: 5000, 1657, 742, 34.8 and 20.0 milligrams."}</metadata>
+<!-- figure b1-13-soup-after-each-sieve from figs/B1/b1-13-books.py, function shares; fig:wgh-order -->
+<metadata id="m3-figure">{"name": "b1-13-soup-after-each-sieve", "source": "figs/B1/b1-13-books.py", "function": "shares", "labels": ["fig:wgh-order"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "Five upright bars of equal height, each with the shares of the six proteins. In the soup T is 0.6 percent, after the sieve for charge 1.6, after oil 3.1, after the partner 59 and after size 90 percent. E, B and C fill most of the first bar, A most of the second and third, and D the rest of the last. Above the bars stands the amount: 5000, 1657, 742, 34.8 and 20.0 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

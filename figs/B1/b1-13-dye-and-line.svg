@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.39pt" height="201.67pt" viewBox="0 0 352.39 201.67">
-<!-- figure b1-13-dye-and-line from figs/B1/b1-13-books.py, function dye_line; no label -->
-<metadata id="m3-figure">{"name": "b1-13-dye-and-line", "source": "figs/B1/b1-13-books.py", "function": "dye_line", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "A graph of absorbance at 595 nanometres against protein in grams per litre from 0 to 1.6. A line through six open rings rises and bends. A cross at absorbance 0.45 leads down to 0.60 grams per litre. A second, lower line belongs to another protein. At the right are six small tubes, from pale to dark blue."}</metadata>
+<!-- figure b1-13-dye-and-line from figs/B1/b1-13-books.py, function dye_line; fig:wgh-dye-line -->
+<metadata id="m3-figure">{"name": "b1-13-dye-and-line", "source": "figs/B1/b1-13-books.py", "function": "dye_line", "labels": ["fig:wgh-dye-line"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "A graph of absorbance at 595 nanometres against protein in grams per litre from 0 to 1.6. A line through six open rings rises and bends. A cross at absorbance 0.45 leads down to 0.60 grams per litre. A second, lower line belongs to another protein. At the right are six small tubes, from pale to dark blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

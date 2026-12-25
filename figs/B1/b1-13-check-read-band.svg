@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.48pt" height="205.27pt" viewBox="0 0 279.48 205.27">
-<!-- figure b1-13-check-read-band from figs/B1/b1-13-gel.py, function read_band; no label -->
-<metadata id="m3-figure">{"name": "b1-13-check-read-band", "source": "figs/B1/b1-13-gel.py", "function": "read_band", "labels": [], "sha256": "d3e4feed10227294753267d5f266c23c97b0d097b44bd8be51ceb5393ff297b7", "kind": "graph", "alt": "A gel with two lanes and a ruler from 0 to 50 millimetres. The ladder has bands with their masses 250, 150, 100, 75, 50, 37, 25, 20, 15 and 10 kDa. The sample has one band beside the rung of 50 and one between those of 37 and 25, nearer to 25."}</metadata>
+<!-- figure b1-13-check-read-band from figs/B1/b1-13-gel.py, function read_band; fig:wgh-check-band -->
+<metadata id="m3-figure">{"name": "b1-13-check-read-band", "source": "figs/B1/b1-13-gel.py", "function": "read_band", "labels": ["fig:wgh-check-band"], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "graph", "alt": "A gel with two lanes and a ruler from 0 to 50 millimetres. The ladder has bands with their masses 250, 150, 100, 75, 50, 37, 25, 20, 15 and 10 kDa. The sample has one band beside the rung of 50 and one between those of 37 and 25, nearer to 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,18 +60,18 @@
 <path fill="#eef2f7" stroke-width="0.797" stroke="#94a3b8" stroke-miterlimit="10" d="M 46.69 -17.26 L 158.09 -17.26 L 158.09 -185.22 L 46.69 -185.22 Z M 46.69 -17.26 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 57.54 -22.17 L 90.17 -22.17 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 114.6 -22.17 L 147.23 -22.17 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>
-<path fill="#6d83cb" d="M 54.22 46.02 L 86.73 46.02 L 86.73 43.56 L 54.22 43.56 Z M 54.22 46.02 "/>
-<path fill="#6d83cb" d="M 54.22 66.61 L 86.73 66.61 L 86.73 64.15 L 54.22 64.15 Z M 54.22 66.61 "/>
-<path fill="#6d83cb" d="M 54.22 82.94 L 86.73 82.94 L 86.73 80.51 L 54.22 80.51 Z M 54.22 82.94 "/>
-<path fill="#6d83cb" d="M 54.22 94.55 L 86.73 94.55 L 86.73 92.12 L 54.22 92.12 Z M 54.22 94.55 "/>
-<path fill="#6d83cb" d="M 54.22 110.9 L 86.73 110.9 L 86.73 108.47 L 54.22 108.47 Z M 54.22 110.9 "/>
-<path fill="#6d83cb" d="M 54.22 123.05 L 86.73 123.05 L 86.73 120.59 L 54.22 120.59 Z M 54.22 123.05 "/>
-<path fill="#6d83cb" d="M 54.22 138.84 L 86.73 138.84 L 86.73 136.41 L 54.22 136.41 Z M 54.22 138.84 "/>
-<path fill="#6d83cb" d="M 54.22 147.85 L 86.73 147.85 L 86.73 145.42 L 54.22 145.42 Z M 54.22 147.85 "/>
-<path fill="#6d83cb" d="M 54.22 159.43 L 86.73 159.43 L 86.73 157 L 54.22 157 Z M 54.22 159.43 "/>
-<path fill="#6d83cb" d="M 54.22 175.78 L 86.73 175.78 L 86.73 173.35 L 54.22 173.35 Z M 54.22 175.78 "/>
-<path fill="#4360bc" d="M 111.08 110.98 L 143.59 110.98 L 143.59 108.55 L 111.08 108.55 Z M 111.08 110.98 "/>
-<path fill="#5872c4" d="M 111.08 133.07 L 143.59 133.07 L 143.59 130.64 L 111.08 130.64 Z M 111.08 133.07 "/>
+<path fill="#677ec8" d="M 54.22 46.02 L 86.73 46.02 L 86.73 43.56 L 54.22 43.56 Z M 54.22 46.02 "/>
+<path fill="#677ec8" d="M 54.22 66.61 L 86.73 66.61 L 86.73 64.15 L 54.22 64.15 Z M 54.22 66.61 "/>
+<path fill="#677ec8" d="M 54.22 82.94 L 86.73 82.94 L 86.73 80.51 L 54.22 80.51 Z M 54.22 82.94 "/>
+<path fill="#677ec8" d="M 54.22 94.55 L 86.73 94.55 L 86.73 92.12 L 54.22 92.12 Z M 54.22 94.55 "/>
+<path fill="#677ec8" d="M 54.22 110.9 L 86.73 110.9 L 86.73 108.47 L 54.22 108.47 Z M 54.22 110.9 "/>
+<path fill="#677ec8" d="M 54.22 123.05 L 86.73 123.05 L 86.73 120.59 L 54.22 120.59 Z M 54.22 123.05 "/>
+<path fill="#677ec8" d="M 54.22 138.84 L 86.73 138.84 L 86.73 136.41 L 54.22 136.41 Z M 54.22 138.84 "/>
+<path fill="#677ec8" d="M 54.22 147.85 L 86.73 147.85 L 86.73 145.42 L 54.22 145.42 Z M 54.22 147.85 "/>
+<path fill="#677ec8" d="M 54.22 159.43 L 86.73 159.43 L 86.73 157 L 54.22 157 Z M 54.22 159.43 "/>
+<path fill="#677ec8" d="M 54.22 175.78 L 86.73 175.78 L 86.73 173.35 L 54.22 173.35 Z M 54.22 175.78 "/>
+<path fill="#405dbb" d="M 111.08 110.98 L 143.59 110.98 L 143.59 108.55 L 111.08 108.55 Z M 111.08 110.98 "/>
+<path fill="#546ec2" d="M 111.08 133.07 L 143.59 133.07 L 143.59 130.64 L 111.08 130.64 Z M 111.08 133.07 "/>
 <path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 177.11 -22.17 L 177.11 -185.22 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 177.11 -22.17 L 182.55 -22.17 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 177.11 -54.77 L 182.55 -54.77 " transform="matrix(0.996, 0, 0, -0.996, -3.117, 2.547)"/>

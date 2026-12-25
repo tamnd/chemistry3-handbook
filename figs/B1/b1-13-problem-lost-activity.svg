@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
-<!-- figure b1-13-problem-lost-activity from figs/B1/b1-13-books.py, function lost; no label -->
-<metadata id="m3-figure">{"name": "b1-13-problem-lost-activity", "source": "figs/B1/b1-13-books.py", "function": "lost", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "Two rows of bars for the start and three steps. Protein: 600, 200, 150 and 30 milligrams. Activity: 3000, 2700, 900 and 800 units."}</metadata>
+<!-- figure b1-13-problem-lost-activity from figs/B1/b1-13-books.py, function lost; fig:wgh-problem-lost -->
+<metadata id="m3-figure">{"name": "b1-13-problem-lost-activity", "source": "figs/B1/b1-13-books.py", "function": "lost", "labels": ["fig:wgh-problem-lost"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "Two rows of bars for the start and three steps. Protein: 600, 200, 150 and 30 milligrams. Activity: 3000, 2700, 900 and 800 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

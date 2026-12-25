@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure b1-13-opening-six-proteins from figs/B1/b1-13-sieves.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "b1-13-opening-six-proteins", "source": "figs/B1/b1-13-sieves.py", "function": "opening", "labels": [], "sha256": "9686778768503007f1a47a40561c003df8f302de4967ea6c55df3a2801203bc5", "kind": "drawing", "alt": "Six proteins drawn to one scale, with four lines of facts below each. T: 30 milligrams, 30 kilograms per mole, positive, oily patches, holds the partner. A: 800 mg, 110, positive, oily. B: 1200 mg, 26.6, negative, oily. C: 900 mg, 36, positive, not oily. D: 80 mg, 31.2, positive, oily. E: 1990 mg, 150, negative, not oily. T alone holds the partner."}</metadata>
+<!-- figure b1-13-opening-six-proteins from figs/B1/b1-13-sieves.py, function opening; fig:wgh-opening -->
+<metadata id="m3-figure">{"name": "b1-13-opening-six-proteins", "source": "figs/B1/b1-13-sieves.py", "function": "opening", "labels": ["fig:wgh-opening"], "sha256": "f51ff6c27335010448b72c29caa60cad0ef40e201ed996271f9f9183b892fb33", "kind": "drawing", "alt": "Six proteins drawn to one scale, with four lines of facts below each. T: 30 milligrams, 30 kilograms per mole, positive, oily patches, holds the partner. A: 800 mg, 110, positive, oily. B: 1200 mg, 26.6, negative, oily. C: 900 mg, 36, positive, not oily. D: 80 mg, 31.2, positive, oily. E: 1990 mg, 150, negative, not oily. T alone holds the partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

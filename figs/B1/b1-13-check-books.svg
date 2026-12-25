@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
-<!-- figure b1-13-check-books from figs/B1/b1-13-books.py, function check; no label -->
-<metadata id="m3-figure">{"name": "b1-13-check-books", "source": "figs/B1/b1-13-books.py", "function": "check", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "Two rows of bars for the start and three steps. Protein: 400, 100, 90 and 10 milligrams. Activity: 2000, 1800, 1750 and 1000 units."}</metadata>
+<!-- figure b1-13-check-books from figs/B1/b1-13-books.py, function check; fig:wgh-check-books -->
+<metadata id="m3-figure">{"name": "b1-13-check-books", "source": "figs/B1/b1-13-books.py", "function": "check", "labels": ["fig:wgh-check-books"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "Two rows of bars for the start and three steps. Protein: 400, 100, 90 and 10 milligrams. Activity: 2000, 1800, 1750 and 1000 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

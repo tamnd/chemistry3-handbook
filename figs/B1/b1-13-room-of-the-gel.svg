@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure b1-13-room-of-the-gel from figs/B1/b1-13-gel.py, function room; no label -->
-<metadata id="m3-figure">{"name": "b1-13-room-of-the-gel", "source": "figs/B1/b1-13-gel.py", "function": "room", "labels": [], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "drawing", "alt": "A long bench in a laboratory, with six numbers. 1: the clear slab of gel, in gloves. 2: the tank with a closed lid, a lamp and two wires to a box. 3: a dye bath under a hood. 4: a jar with powder on a balance, under the same hood. 5: two containers for waste under the bench. 6: a wash basin beside the door. 7: the main switch on the wall."}</metadata>
+<!-- figure b1-13-room-of-the-gel from figs/B1/b1-13-gel.py, function room; fig:wgh-gel-room -->
+<metadata id="m3-figure">{"name": "b1-13-room-of-the-gel", "source": "figs/B1/b1-13-gel.py", "function": "room", "labels": ["fig:wgh-gel-room"], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "drawing", "alt": "A long bench in a laboratory, with six numbers. 1: the clear slab of gel, in gloves. 2: the tank with a closed lid, a lamp and two wires to a box. 3: a dye bath under a hood. 4: a jar with powder on a balance, under the same hood. 5: two containers for waste under the bench. 6: a wash basin beside the door. 7: the main switch on the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

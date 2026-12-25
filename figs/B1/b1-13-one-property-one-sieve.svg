@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="240.56pt" viewBox="0 0 366.82 240.56">
-<!-- figure b1-13-one-property-one-sieve from figs/B1/b1-13-sieves.py, function four; no label -->
-<metadata id="m3-figure">{"name": "b1-13-one-property-one-sieve", "source": "figs/B1/b1-13-sieves.py", "function": "four", "labels": [], "sha256": "9686778768503007f1a47a40561c003df8f302de4967ea6c55df3a2801203bc5", "kind": "drawing", "alt": "A table with four rows and drawings. Size: a bead with tunnels, a small protein in a tunnel and a large one outside; nothing holds, the small one comes out last. Charge: a bead with minus signs holds a positive protein; more salt takes it off. Oil: a bead with oily groups holds an oily patch; less salt takes it off. Partner: a bead with small molecules, one of them in the notch of T; free partner takes it off."}</metadata>
+<!-- figure b1-13-one-property-one-sieve from figs/B1/b1-13-sieves.py, function four; fig:wgh-property-sieve -->
+<metadata id="m3-figure">{"name": "b1-13-one-property-one-sieve", "source": "figs/B1/b1-13-sieves.py", "function": "four", "labels": ["fig:wgh-property-sieve"], "sha256": "f51ff6c27335010448b72c29caa60cad0ef40e201ed996271f9f9183b892fb33", "kind": "drawing", "alt": "A table with four rows and drawings. Size: a bead with tunnels, a small protein in a tunnel and a large one outside; nothing holds, the small one comes out last. Charge: a bead with minus signs holds a positive protein; more salt takes it off. Oil: a bead with oily groups holds an oily patch; less salt takes it off. Partner: a bead with small molecules, one of them in the notch of T; free partner takes it off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

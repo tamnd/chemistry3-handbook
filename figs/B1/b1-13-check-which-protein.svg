@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.2pt" height="212.67pt" viewBox="0 0 347.2 212.67">
-<!-- figure b1-13-check-which-protein from figs/B1/b1-13-mass.py, function which; no label -->
-<metadata id="m3-figure">{"name": "b1-13-check-which-protein", "source": "figs/B1/b1-13-mass.py", "function": "which", "labels": [], "sha256": "b53b24fe5e855c9be63d0e446b02361e5a017e004d0221b502597c236d426462", "kind": "spectrum", "alt": "Three rows of strokes. Protein P: 738.34, 741.39, 749.39, 805.46, 834.47, 888.46 and 957.43. Measured: 834.48, 836.44, 864.46, 912.40 and 1100.50. Protein Q: 832.43, 834.47, 836.45, 864.45, 868.46 and 1100.51."}</metadata>
+<!-- figure b1-13-check-which-protein from figs/B1/b1-13-mass.py, function which; fig:wgh-check-which -->
+<metadata id="m3-figure">{"name": "b1-13-check-which-protein", "source": "figs/B1/b1-13-mass.py", "function": "which", "labels": ["fig:wgh-check-which"], "sha256": "b4060ff9341a4d668f90966068a5a61e6596c5879e16e3cb530b0e2106848ea0", "kind": "spectrum", "alt": "Three rows of strokes. Protein P: 738.34, 741.39, 749.39, 805.46, 834.47, 888.46 and 957.43. Measured: 834.48, 836.44, 864.46, 912.40 and 1100.50. Protein Q: 832.43, 834.47, 836.45, 864.45, 868.46 and 1100.51."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

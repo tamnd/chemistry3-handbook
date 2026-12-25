@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure b1-13-books-of-a-purification from figs/B1/b1-13-books.py, function purification; no label -->
-<metadata id="m3-figure">{"name": "b1-13-books-of-a-purification", "source": "figs/B1/b1-13-books.py", "function": "purification", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "Two graphs with the soup and four steps. Left, bars of the units: 10,000, 8800, 7744, 6815 and 5997. Right, the units per milligram as dots on a scale of powers of ten: 2.0, 5.3, 10.4, 196 and 300, with a broken line at 333 for pure T."}</metadata>
+<!-- figure b1-13-books-of-a-purification from figs/B1/b1-13-books.py, function purification; fig:wgh-books -->
+<metadata id="m3-figure">{"name": "b1-13-books-of-a-purification", "source": "figs/B1/b1-13-books.py", "function": "purification", "labels": ["fig:wgh-books"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "Two graphs with the soup and four steps. Left, bars of the units: 10,000, 8800, 7744, 6815 and 5997. Right, the units per milligram as dots on a scale of powers of ten: 2.0, 5.3, 10.4, 196 and 300, with a broken line at 333 for pure T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure b1-13-soap-makes-rods from figs/B1/b1-13-gel.py, function rods; no label -->
-<metadata id="m3-figure">{"name": "b1-13-soap-makes-rods", "source": "figs/B1/b1-13-gel.py", "function": "rods", "labels": [], "sha256": "d3e4feed10227294753267d5f266c23c97b0d097b44bd8be51ceb5393ff297b7", "kind": "particles", "alt": "Left, a chain folded into a ball with three plus and two minus charges. An arrow with the word SDS. Right, the same chain stretched out, with short oily tails lying on it from both sides, each with a minus charge at its outer end, 22 in all."}</metadata>
+<!-- figure b1-13-soap-makes-rods from figs/B1/b1-13-gel.py, function rods; fig:wgh-soap -->
+<metadata id="m3-figure">{"name": "b1-13-soap-makes-rods", "source": "figs/B1/b1-13-gel.py", "function": "rods", "labels": ["fig:wgh-soap"], "sha256": "f0fd5fc566e60f72e4660b9c0a68bc932b4b6c82cc5b0fb5aa49d1d244edf6e8", "kind": "particles", "alt": "Left, a chain folded into a ball with three plus and two minus charges. An arrow with the word SDS. Right, the same chain stretched out, with short oily tails lying on it from both sides, each with a minus charge at its outer end, 22 in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.34pt" height="209.5pt" viewBox="0 0 366.34 209.5">
-<!-- figure b1-13-what-a-file-leaves-out from figs/B1/b1-13-shape.py, function file; no label -->
-<metadata id="m3-figure">{"name": "b1-13-what-a-file-leaves-out", "source": "figs/B1/b1-13-shape.py", "function": "file", "labels": [], "sha256": "5de6ac924dd68e6cbc27b70e9c1d92577b8cbd7d1ab30c8c8ff3a8b86ddac834", "kind": "structure", "alt": "Left, the chain of ubiquitin as a line through its 76 residues. Most of it is blue-green, two loops are a little orange, and the last four residues at the free end are orange. A scale shows the blur from 0.35 to 0.68 angstrom. Right, three lines of bars: 602 atoms in the file and 629 hydrogen atoms that are not in it."}</metadata>
+<!-- figure b1-13-what-a-file-leaves-out from figs/B1/b1-13-shape.py, function file; fig:wgh-file -->
+<metadata id="m3-figure">{"name": "b1-13-what-a-file-leaves-out", "source": "figs/B1/b1-13-shape.py", "function": "file", "labels": ["fig:wgh-file"], "sha256": "5de6ac924dd68e6cbc27b70e9c1d92577b8cbd7d1ab30c8c8ff3a8b86ddac834", "kind": "structure", "alt": "Left, the chain of ubiquitin as a line through its 76 residues. Most of it is blue-green, two loops are a little orange, and the last four residues at the free end are orange. A scale shows the blur from 0.35 to 0.68 angstrom. Right, three lines of bars: 602 atoms in the file and 629 hydrogen atoms that are not in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

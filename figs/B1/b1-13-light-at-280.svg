@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure b1-13-light-at-280 from figs/B1/b1-13-books.py, function light; no label -->
-<metadata id="m3-figure">{"name": "b1-13-light-at-280", "source": "figs/B1/b1-13-books.py", "function": "light", "labels": [], "sha256": "9d035e03e80e262a93f3473f811322c4e546964ef2cc5c0b84dfbe9136492b97", "kind": "graph", "alt": "Left, a curve of absorbance against wavelength from 240 to 310 nanometres. It rises from 0.8 to a top of 2.6 at 275 and falls to nearly zero at 305. Lines stand at 260 and 280. Right, pairs of bars at 260 and 280: protein with 1 gram per litre 1.8 and 2.5, DNA with 0.1 gram per litre 2.0 and 1.1."}</metadata>
+<!-- figure b1-13-light-at-280 from figs/B1/b1-13-books.py, function light; fig:wgh-light-280 -->
+<metadata id="m3-figure">{"name": "b1-13-light-at-280", "source": "figs/B1/b1-13-books.py", "function": "light", "labels": ["fig:wgh-light-280"], "sha256": "c4f92cff973189c236290fbdf825f3a3459600d1e5ecc4403f6ba4f5c15740fe", "kind": "graph", "alt": "Left, a curve of absorbance against wavelength from 240 to 310 nanometres. It rises from 0.8 to a top of 2.6 at 275 and falls to nearly zero at 305. Lines stand at 260 and 280. Right, pairs of bars at 260 and 280: protein with 1 gram per litre 1.8 and 2.5, DNA with 0.1 gram per litre 2.0 and 1.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

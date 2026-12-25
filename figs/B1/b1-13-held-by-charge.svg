@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure b1-13-held-by-charge from figs/B1/b1-13-sieves.py, function held; no label -->
-<metadata id="m3-figure">{"name": "b1-13-held-by-charge", "source": "figs/B1/b1-13-sieves.py", "function": "held", "labels": [], "sha256": "9686778768503007f1a47a40561c003df8f302de4967ea6c55df3a2801203bc5", "kind": "particles", "alt": "Two panels, each with the edge of a bead that has six minus charges. Left, little salt: a positive protein sits on the bead, its three plus charges beside minus charges, and few small ions are in the water. Right, much salt: small plus ions sit at all six minus charges, many ions are in the water, and the protein swims free."}</metadata>
+<!-- figure b1-13-held-by-charge from figs/B1/b1-13-sieves.py, function held; fig:wgh-held-by-charge -->
+<metadata id="m3-figure">{"name": "b1-13-held-by-charge", "source": "figs/B1/b1-13-sieves.py", "function": "held", "labels": ["fig:wgh-held-by-charge"], "sha256": "f51ff6c27335010448b72c29caa60cad0ef40e201ed996271f9f9183b892fb33", "kind": "particles", "alt": "Two panels, each with the edge of a bead that has six minus charges. Left, little salt: a positive protein sits on the bead, its three plus charges beside minus charges, and few small ions are in the water. Right, much salt: small plus ions sit at all six minus charges, many ions are in the water, and the protein swims free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
