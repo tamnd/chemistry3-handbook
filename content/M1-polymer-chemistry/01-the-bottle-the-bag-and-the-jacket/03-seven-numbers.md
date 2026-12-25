@@ -12,7 +12,7 @@ The numbers go from 1 to 7. Each of the first six stands for one plastic, and so
 The seven codes with their letters. The units are those of @fig:btl-six-units.
 :::
 
-Compare the 2 and the 4. Both have the same repeat unit, and still they have two numbers. The formula alone does not decide what a plastic is like. We come to the reason in @sec:btl-tidy-or-tangled.
+Compare the 2 and the 4. Both have the same repeat unit, and still they have two numbers. The formula does not decide by itself what a plastic is like. We come to the reason in @sec:btl-tidy-or-tangled.
 
 Volume F4 tells where the triangles come from (@sec:wor-triangles). In one line: a society of the plastics industry in the United States made them in 1988, so that people who sort waste can tell the plastics apart. In 2008 the American society for standards, ASTM, took the code over. In 2013 it changed the drawing. The three arrows that ran in a circle became a plain triangle with full lines [@wikipediaresincode2026]. Most packages on your shelf do not know this yet (@fig:btl-history-of-a-triangle).
 
@@ -24,14 +24,14 @@ Why did they take the arrows away? Because people read them. A circle of arrows 
 
 ## What the number leaves out {#sec:btl-what-it-leaves-out}
 
-A 5 tells you the unit, $\ce{-CH2-CH(CH3)-}$. That is a lot, and it is much less than the whole story (@fig:btl-what-the-code-hides).
+A 5 tells you the unit, $\ce{-CH2-CH(CH3)}{-}$. That is a lot, and it is much less than the whole story (@fig:btl-what-the-code-hides).
 
 ::: figure fig:btl-what-the-code-hides {fig=m1-01-what-the-code-hides width=1}
 Two packages with a 5. The upper part is what both have in common. The lower part is what you do not learn from the number.
 :::
 
 - **What else is in it.** Colour, chalk, a softener, a substance that keeps the light away. A plastic from a shop is nearly never only chains.
-- **How long the chains are.** The letter $n$ of the drawing is not on the package. A lid and a rope can have the same number and very different chains.
+- **How long the chains are.** The letter $n$ of the drawing is not on the package. A lid and a rope can have the same number and chains that differ a lot.
 - **How the chains lie.** This is the matter of the next section.
 - **How it was made.** One unit can be reached on several ways, and Part III of this volume has three of them.
 - **What happens to it afterwards.**

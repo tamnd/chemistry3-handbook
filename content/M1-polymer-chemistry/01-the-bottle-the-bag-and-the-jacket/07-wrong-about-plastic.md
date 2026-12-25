@@ -33,7 +33,7 @@ The same number, read twice. Left: as a promise, struck out. Right: as a name.
 ::: misconception mis:btl-pile (A polymer is a pile of small molecules)
 *"Polyethylene consists of many ethylenes that sit together."*
 
-In a study from Sweden learners aged 17 to 20 spoke in this way of "several monomers sitting together" [@widing2022]. In a pile each molecule can leave alone. In a chain it cannot, because real bonds go from one unit to the next. And the unit is no longer the small molecule: in polyethylene the double bond has gone.
+In a study from Sweden learners aged 17 to 20 spoke in this way of "several monomers sitting together" [@widing2022]. In a pile each molecule can leave by itself. In a chain it cannot, because real bonds go from one unit to the next. And the unit is no longer the small molecule: in polyethylene the double bond has gone.
 
 *Better:* one chain is one molecule. If you pull at one end, the other end comes too.
 :::

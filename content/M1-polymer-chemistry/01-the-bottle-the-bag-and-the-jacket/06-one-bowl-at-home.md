@@ -53,7 +53,7 @@ The table for your pieces. The last line has the three classes and the codes tha
 
 **The particles:** the chains of polyethylene and polypropylene have only carbon and hydrogen, and they do not pack closely. Polyester has oxygen atoms and PVC has chlorine atoms, which are heavy for the room that they take.
 
-**The symbols:** a piece that swims in salt water and sinks in tap water has $0.998 < \rho < \qty{1.148}{g/cm^3}$. This is @law:btl-between-two with your two liquids.
+**The symbols:** a piece that swims in salt water and sinks in tap water has $\qty{0.998}{g/cm^3} < \rho < \qty{1.148}{g/cm^3}$. This is @law:btl-between-two with your two liquids.
 
 A 7 can be anything. What does your bowl say about it?
 

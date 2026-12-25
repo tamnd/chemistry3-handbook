@@ -13,9 +13,9 @@ Four pieces go into tap water and into the salt water of the chapter. K floats i
 ::: exercise exr:btl-draw-from-chain {level=1 kind=derivation views=true}
 Here are pieces from the middle of three chains.
 
-- $\ce{-CH2-CF2-CH2-CF2-CH2-CF2-}$
-- $\ce{-O-CH2-CH2-O-CH2-CH2-O-CH2-CH2-}$
-- $\ce{-CH2-CH=CH-CH2-CH2-CH=CH-CH2-}$
+- $\ce{-CH2-CF2-CH2-CF2-CH2-CF2}{-}$
+- $\ce{-O-CH2-CH2-O-CH2-CH2-O-CH2-CH2}{-}$
+- $\ce{-CH2-CH=CH-CH2-CH2-CH=CH-CH2}{-}$
 
 Draw each as a zigzag line. Put the repeat unit between two brackets, and compute its molar mass. Then cut the first chain at another place and draw a second right answer.
 :::

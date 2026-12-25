@@ -2,7 +2,7 @@
 title: The unit that comes back
 ---
 
-The bowl said that there are different substances. It did not say what they are made of. So now we look at one molecule, and it is very long. How do you draw a thing that is too long for the page?
+The bowl said that there are different substances. It did not say what they are made of. So now we look at one molecule, and it is long. How do you draw a thing that is too long for the page?
 
 ## Look for the repeat {#sec:btl-look-for-the-repeat}
 
@@ -14,7 +14,7 @@ A piece of polypropylene with twelve carbon atoms in the chain. One window holds
 
 A wallpaper has the same trick. You need not print the whole wall in the catalogue. One square with the pattern is enough, and the words "and so on".
 
-What is the smallest piece here? One corner with a branch and one corner without it: $\ce{-CH2-CH(CH3)-}$. Copy this piece, push the copy along by its own length, and it lies exactly on the next one. If you make the window larger, you print the pattern twice. If you make it smaller, something is missing.
+What is the smallest piece here? One corner with a branch and one corner without it: $\ce{-CH2-CH(CH3)}{-}$. Copy this piece, push the copy along by its own length, and it lies exactly on the next one. If you make the window larger, you print the pattern twice. If you make it smaller, something is missing.
 
 ::: definition def:btl-repeat-unit (Repeat unit) {lean="none: a definition"}
 The **repeat unit** of a chain is the smallest piece from which you can build the whole chain by setting copies of it one behind the other, always in the same direction.
@@ -32,7 +32,7 @@ The chain of a drink bottle, cut at three different places. All three pieces are
 
 Now we can draw a molecule that is longer than the page. We draw one unit and leave a bond open on each side. We put brackets across the two open bonds, and a small $n$ behind them. This is the drawing on the stamp:
 
-$$ \ce{-[-CH2-CH(CH3)-]_{$n$}-} $$
+$$ \ce{[-CH2-CH(CH3)-]_n} $$
 
 ::: definition def:btl-bracket (What the brackets promise) {lean="none: a convention of drawing"}
 A piece between two brackets stands for a chain in which this piece comes $n$ times, end to end. The bond that leaves on the right goes to the left side of the next piece. The letter $n$ is a mean number, for the chains of a real sample do not all have the same length.
@@ -82,11 +82,11 @@ A chain is made from small molecules, and the unit still shows which ones. There
 Two ways from a small molecule to a unit. Top: the double bond of ethene opens, and nothing leaves. Bottom: an acid with two ends and an alcohol with two ends join, and water leaves at each link.
 :::
 
-*A double bond opens.* Ethene is $\ce{CH2=CH2}$. One of the two bonds between the carbon atoms opens and becomes two new bonds, one to the left neighbour and one to the right one. Not one atom is lost. So the unit $\ce{-CH2-CH2-}$ has the same formula as ethene, and to go back to the small molecule you close the bond again. Polypropylene, PVC and polystyrene are of this family. The side group hangs where it was: a $\ce{CH3}$, a chlorine atom, a ring.
+*A double bond opens.* Ethene is $\ce{CH2=CH2}$. One of the two bonds between the carbon atoms opens and becomes two new bonds, one to the left neighbour and one to the right one. Not one atom is lost. So the unit $\ce{-CH2-CH2}{-}$ has the same formula as ethene, and to go back to the small molecule you close the bond again. Polypropylene, PVC and polystyrene are of this family. The side group hangs where it was: a $\ce{CH3}$, a chlorine atom, a ring.
 
 *Two groups join, and water leaves.* The unit of PET has a part from an acid with two acid groups and a part from an alcohol with two alcohol groups. At each link an ester has formed (@sec:acy-bottle). To go back, put a water molecule on each link: $\ce{OH}$ to the $\ce{C=O}$, and $\ce{H}$ to the oxygen.
 
-The small molecule is called the [[monomer>|monomer]]. Here is an honest snag. In polyethylene the smallest piece that comes back is really a single $\ce{-CH2-}$. By @def:btl-repeat-unit this would be the repeat unit. Chemists still write $\ce{-CH2-CH2-}$, because it shows the ethene from which the chain was made. This book does so too.
+The small molecule is called the [[monomer>|monomer]]. Here is an honest snag. In polyethylene the smallest piece that comes back is a single $\ce{-CH2}{-}$. By @def:btl-repeat-unit this would be the repeat unit. Chemists still write $\ce{-CH2-CH2}{-}$, because it shows the ethene from which the chain was made. This book does so too.
 
 ::: figure fig:btl-six-units {fig=m1-01-six-units width=1}
 The repeat units of six plastics. The two bonds that go on are the ones that the brackets cut.
@@ -95,7 +95,7 @@ The repeat units of six plastics. The two bonds that go on are the ones that the
 @fig:btl-six-units has six units. You need not learn them now. Look for what is the same: four of them have a backbone of two carbon atoms and differ only in what hangs on it. That one side group decides whether the chain becomes a bag, a cap, a pipe or a clear cup.
 
 ::: example ex:btl-chlorine-in-pvc (More than half is chlorine)
-The unit of poly(vinyl chloride) is $\ce{-CH2-CHCl-}$. It has the mass $2 \times 12.011 + 3 \times 1.008 + 35.45 = \qty{62.50}{g/mol}$. The share of chlorine is
+The unit of poly(vinyl chloride) is $\ce{-CH2-CHCl}{-}$. It has the mass $2 \times 12.011 + 3 \times 1.008 + 35.45 = \qty{62.50}{g/mol}$. The share of chlorine is
 $$ \frac{\qty{35.45}{g/mol}}{\qty{62.50}{g/mol}} = 0.567. $$
 So 57 percent of this plastic did not come from oil. It came from salt. And you see at once why PVC is heavier than water when polypropylene is not: a chlorine atom is heavy for the room that it takes.
 :::
@@ -124,7 +124,7 @@ Four units for the first question.
 
 ::: check chk:btl-the-unit
 1. Find the small molecule or molecules for each unit of @fig:btl-check-find-the-monomer. In which of them did water leave?
-2. Somebody puts brackets round $\ce{-CH2-CH2-CH2-CH2-}$ and says that this is a unit of polyethylene. Is the chain that he describes wrong? What would you tell him?
+2. Somebody puts brackets round $\ce{-CH2-CH2-CH2-CH2}{-}$ and says that this is a unit of polyethylene. Is the chain that he describes wrong? What would you tell him?
 3. How many end groups are in one mole of chains with 104 units? How many with 1040 units?
 4. Two chains of PET have 50 and 500 units. You leave out the ends. How large is the mistake for each of them, in percent of the mass?
 :::

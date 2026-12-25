@@ -28,7 +28,7 @@ What makes a piece float? It is not its weight. A log of 100 kg floats, and a gr
 
 Cut a piece into halves. Each half has half of the mass and half of the volume, and the density is what it was. That is why the size of the pieces does not matter, and why answer C of the prediction falls.
 
-Most bottles for water have a cap and a ring from one shot of the same plastic, polyethylene or polypropylene. Both plastics are lighter than water. The bottle is of another plastic, and this one is heavier. So answer B is right. Answer A fails with the bottle. An empty bottle with its cap on floats very well, of course. But then the air inside is part of the thing, and the piece in our bowl has none.
+Most bottles for water have a cap and a ring from one shot of the same plastic, polyethylene or polypropylene. Both plastics are lighter than water. The bottle is of another plastic, and this one is heavier. So answer B is right. Answer A fails with the bottle. An empty bottle with its cap on floats well. But then the air inside is part of the thing, and the piece in our bowl has none.
 
 Air is the great liar in this test. A small bubble under a heavy piece can carry it to the top. So one wets each piece with a finger, pushes it under and looks if it comes up without a bubble.
 

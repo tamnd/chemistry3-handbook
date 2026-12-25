@@ -2,7 +2,7 @@
 title: Names
 ---
 
-One plastic can have four names on one day. The shop says *hard plastic* or *foam*, the package says PS, the chemist says polystyrene, and a very careful chemist says poly(1-phenylethylene). How do you get from any of them to a drawing?
+One plastic can have four names on one day. The shop says *hard plastic* or *foam*, the package says PS, the chemist says polystyrene, and a chemist with strict rules says poly(1-phenylethylene). How do you get from any of them to a drawing?
 
 ## Three sorts of names {#sec:btl-three-sorts}
 
@@ -36,14 +36,14 @@ The table has the eight plastics that you meet most often in this volume. Cover 
 
 | Name | Code | Repeat unit | Made from | g/mol |
 | ---------------------------- | ------ | ------------------------------------ | ------------------------ | ------ |
-| polyethylene | PE | $\ce{-CH2-CH2-}$ | ethene | 28.05 |
-| polypropylene | PP | $\ce{-CH2-CH(CH3)-}$ | propene | 42.08 |
-| poly(vinyl chloride) | PVC | $\ce{-CH2-CHCl-}$ | chloroethene | 62.50 |
-| polystyrene | PS | $\ce{-CH2-CH(C6H5)-}$ | styrene | 104.15 |
-| poly(ethylene terephthalate) | PET | $\ce{-O-CH2-CH2-O-CO-C6H4-CO-}$ | a diol and a diacid | 192.17 |
+| polyethylene | PE | $\ce{-CH2-CH2}{-}$ | ethene | 28.05 |
+| polypropylene | PP | $\ce{-CH2-CH(CH3)}{-}$ | propene | 42.08 |
+| poly(vinyl chloride) | PVC | $\ce{-CH2-CHCl}{-}$ | chloroethene | 62.50 |
+| polystyrene | PS | $\ce{-CH2-CH(C6H5)}{-}$ | styrene | 104.15 |
+| poly(ethylene terephthalate) | PET | $\ce{-O-CH2-CH2-O-CO-C6H4-CO}{-}$ | a diol and a diacid | 192.17 |
 | polycarbonate | PC | see @fig:btl-six-units | a diphenol and a carbonate group | 254.28 |
-| poly(methyl methacrylate) | PMMA | $\ce{-CH2-C(CH3)(COOCH3)-}$ | methyl methacrylate | 100.12 |
-| polylactide | PLA | $\ce{-O-CH(CH3)-CO-}$ | lactide | 72.06 |
+| poly(methyl methacrylate) | PMMA | $\ce{-CH2-C(CH3)(COOCH3)}{-}$ | methyl methacrylate | 100.12 |
+| polylactide | PLA | $\ce{-O-CH(CH3)-CO}{-}$ | lactide | 72.06 |
 
 Table: Eight plastics. The last column is the molar mass of one repeat unit.
 
@@ -57,5 +57,5 @@ Three names and three empty brackets.
 1. Fill the three brackets of @fig:btl-check-name-to-drawing.
 2. Chlorotrifluoroethene is $\ce{CF2=CFCl}$. Name its polymer after the monomer, and draw the unit.
 3. Which of these need round brackets after *poly*: propylene, vinyl acetate, isobutylene, 4-methylstyrene?
-4. A label says "100 % polyester". What do you know for sure, and what is only very probable?
+4. A label says "100 % polyester". What do you know for sure, and what is only probable?
 :::

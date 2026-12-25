@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:btl-read-a-package
-1. The 5 is polypropylene, $\ce{-CH2-CH(CH3)-}$. A piece of it floats in tap water.
+1. The 5 is polypropylene, $\ce{-CH2-CH(CH3)}{-}$. A piece of it floats in tap water.
 2. There can be chalk or another heavy powder in it. Or the tray has a second layer of a heavier plastic. A bubble is no reason here, for it makes a piece float and not sink.
 3. The triangle is the name of a plastic. Whether the tray is recycled does not follow from its name.
 4. Nothing, except that it is not one of the first six, or that it is a mixture of several plastics.
@@ -33,10 +33,10 @@ title: Solutions
 :::
 
 ::: answer chk:btl-names
-1. Polytetrafluoroethylene is $\ce{-CF2-CF2-}$. Polypropylene is $\ce{-CH2-CH(CH3)-}$. Poly(4-methylstyrene) is the unit of polystyrene with a $\ce{CH3}$ on the ring, across from the chain.
-2. Poly(chlorotrifluoroethylene), with the unit $\ce{-CF2-CFCl-}$.
+1. Polytetrafluoroethylene is $\ce{-CF2-CF2}{-}$. Polypropylene is $\ce{-CH2-CH(CH3)}{-}$. Poly(4-methylstyrene) is the unit of polystyrene with a $\ce{CH3}$ on the ring, across from the chain.
+2. Poly(chlorotrifluoroethylene), with the unit $\ce{-CF2-CFCl}{-}$.
 3. Vinyl acetate has two words, and 4-methylstyrene has a number. These two need brackets. Propylene and isobutylene do not.
-4. The jacket is of chains with ester groups; this is what the word says. That the chains are PET is very probable, and the word does not say it.
+4. The jacket is of chains with ester groups; this is what the word says. That the chains are PET is probable, and the word does not say it.
 :::
 
 ## Short ones
@@ -46,7 +46,7 @@ K is below 0.998 g/cm³: code 2, 4 or 5. L is above 1.148 g/cm³: code 1 or 3. M
 :::
 
 ::: solution exr:btl-draw-from-chain
-The units are $\ce{-CH2-CF2-}$ with 64.03 g/mol, $\ce{-O-CH2-CH2-}$ with 44.05 g/mol, and $\ce{-CH2-CH=CH-CH2-}$ with 54.09 g/mol. The third one is a trap: $\ce{-CH2-CH=}$ is no unit, because the next piece begins with another bond. For the first chain $\ce{-CF2-CH2-}$ is right too.
+The units are $\ce{-CH2-CF2}{-}$ with 64.03 g/mol, $\ce{-O-CH2-CH2}{-}$ with 44.05 g/mol, and $\ce{-CH2-CH=CH-CH2}{-}$ with 54.09 g/mol. The third one is a trap: $\ce{-CH2-CH}{=}$ is no unit, because the next piece begins with another bond. For the first chain $\ce{-CF2-CH2}{-}$ is right too.
 :::
 
 ::: solution exr:btl-chlorine-in-a-pipe
@@ -62,7 +62,7 @@ chains and $6.0 \times 10^{19}$ ends. When each chain is cut once, the mass stay
 :::
 
 ::: solution exr:btl-names-to-drawings
-$\ce{-CH2-C(CH3)2-}$, then $\ce{-CH2-CH(O-CO-CH3)-}$, then $\ce{-CH2-CH(CN)-}$, and last $\ce{-CH2-CH(C6H5)-}$. Each time the double bond opens and the side groups stay. The last one is polystyrene under its careful name. Vinyl acetate has two words, so *poly* needs a bracket to take hold of both.
+$\ce{-CH2-C(CH3)2}{-}$, then $\ce{-CH2-CH(O-CO-CH3)}{-}$, then $\ce{-CH2-CH(CN)}{-}$, and last $\ce{-CH2-CH(C6H5)}{-}$. Each time the double bond opens and the side groups stay. The last one is polystyrene under its careful name. Vinyl acetate has two words, so *poly* needs a bracket to take hold of both.
 :::
 
 ## Two ideas in each
@@ -82,13 +82,13 @@ E floats in 0.94, so its density is less than 0.94. Then it must float in 1.00 t
 :::
 
 ::: solution exr:btl-which-bracket
-R is wrong. It begins with an oxygen atom and also ends with one. Two copies side by side would have two oxygen atoms next to each other, $\ce{-O-O-}$, and there is no such bond in the chain. The count gives it away too: P and Q have $\ce{C10H8O4}$, and R has $\ce{C10H8O5}$. The two brackets of R cut two different bonds of the ester group (@fig:btl-answer-which-unit).
+R is wrong. It begins with an oxygen atom and also ends with one. Two copies side by side would have two oxygen atoms next to each other, $\ce{-O-O}{-}$, and there is no such bond in the chain. The count gives it away too: P and Q have $\ce{C10H8O4}$, and R has $\ce{C10H8O5}$. The two brackets of R cut two different bonds of the ester group (@fig:btl-answer-which-unit).
 
 ::: figure fig:btl-answer-which-unit {fig=m1-01-answer-which-unit width=1}
 Two copies of R side by side, and two copies of P. At the place where they meet, R makes a bond that the chain does not have.
 :::
 
-A right one that begins inside an ester group: cut the bond between $\ce{C=O}$ and oxygen on both sides, $\ce{-CO-C6H4-CO-O-CH2-CH2-O-}$.
+A right one that begins inside an ester group: cut the bond between $\ce{C=O}$ and oxygen on both sides, $\ce{-CO-C6H4-CO-O-CH2-CH2-O}{-}$.
 :::
 
 ::: solution exr:btl-film-of-two
@@ -130,7 +130,7 @@ A piece floats when the thing with *everything that sticks to it or in it* is li
 
 *The solid itself took up water or came apart.* Some plastics take up a few percent of water between their chains. Or a light layer came off and floats elsewhere. Test: look for a second piece, and measure length and thickness with the ruler before and after. If the explanation is wrong, there is one piece with the old size.
 
-The dry mass alone cannot decide between the first two, because air weighs nearly nothing. A change of the water itself is no good explanation: between 20 °C and 25 °C its density changes by only 0.001.
+The dry mass by itself cannot decide between the first two, because air weighs nearly nothing. A change of the water itself is no good explanation: between 20 °C and 25 °C its density changes by only 0.001.
 :::
 
 ::: hint exr:btl-when-ends-count
@@ -160,11 +160,11 @@ Which group is in one repeat unit and not in the other? What does the uncertaint
 :::
 
 ::: solution exr:btl-pet-or-pvc
-*The code* names the unit at once, if the flake really comes from this package. It misleads when the flakes were mixed, or when a bottle has a sleeve of another plastic.
+*The code* names the unit at once, if the flake comes from this package. It misleads when the flakes were mixed, or when a bottle has a sleeve of another plastic.
 
 *The density* decides nothing here. The two numbers differ by 0.02, and each is uncertain by 0.02. The denser flake may be either one. It is a true measurement and useless for this question.
 
-*The infrared spectrum* looks at the bonds. The unit of PET has two $\ce{C=O}$ groups, and they give a strong band near 1720 cm⁻¹. The unit of PVC, $\ce{-CH2-CHCl-}$, has none. So a strong band there speaks for PET. It can mislead too: many softeners in PVC are esters and have a $\ce{C=O}$ band of their own. Then one looks at the rest of the spectrum, for the bands of the ring in PET and of the bond $\ce{C-Cl}$ in PVC.
+*The infrared spectrum* looks at the bonds. The unit of PET has two $\ce{C=O}$ groups, and they give a strong band near 1720 cm⁻¹. The unit of PVC, $\ce{-CH2-CHCl}{-}$, has none. So a strong band there speaks for PET. It can mislead too: many softeners in PVC are esters and have a $\ce{C=O}$ band of their own. Then one looks at the rest of the spectrum, for the bands of the ring in PET and of the bond $\ce{C-Cl}$ in PVC.
 
 Trust the spectrum, because it asks for the unit itself. The code is a statement about the package, and the density is a property that two units can share.
 :::

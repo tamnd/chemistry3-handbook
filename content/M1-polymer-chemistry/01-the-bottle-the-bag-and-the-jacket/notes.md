@@ -15,7 +15,7 @@ The code of 1988 came from the Society of the Plastics Industry in the United St
 - *PVC in the shop.* Soft PVC holds a softener and is lighter than 1.4. It still sinks in tap water.
 - *Two shares.* The share of crystal in @ex:btl-how-much-crystal is a share of the volume. Papers often give the share of the mass. The two differ a little, because a crystal is denser.
 - *Folded rows.* The picture of chains that fold back and lie in rows is a model. Chapter 13 has the measurements behind it, and Volume M4 has the reasons.
-- *The unit of polyethylene.* Some books call the smallest piece the constitutional repeating unit and the piece from the monomer the monomer unit. For polyethylene the first is $\ce{-CH2-}$ and the second is $\ce{-CH2-CH2-}$. We use the second and say so.
+- *The unit of polyethylene.* Some books call the smallest piece the constitutional repeating unit and the piece from the monomer the monomer unit. For polyethylene the first is $\ce{-CH2}{-}$ and the second is $\ce{-CH2-CH2}{-}$. We use the second and say so.
 - *Straight chains of polyethylene are not without any branch.* They have few. "Straight" and "branched" are the two ends of a scale.
 
 ## The lab
