@@ -80,7 +80,7 @@ $$K = \frac{[\text{aldol}]}{[\text{ethanal}]^2} = \qty{4.0e2}{L/mol}.$$
 The energy that belongs to this constant is $-RT\ln 400 = \qty{-14.9}{kJ/mol}$ at \qty{1}{mol/L}. We read only the summary of this paper, and it does not say how the water that sits on a part of the ethanal was counted (@sec:add-share).
 
 Now acetone. It has six alpha hydrogens and could give and take as well. But in pure acetone at 0 °C with a base that does not dissolve, only 20 % of the ketone turns into its aldol, 4-hydroxy-4-methylpentan-2-one, and then the balance is reached [@eisenacher2022]. When it is warmer, it is even less. Pure acetone has about \qty{13.5}{mol/L}, so the constant is
-$$K = \frac{0.101 \times 13.5}{(0.798 \times 13.5)^2} \approx \qty{0.012}{L/mol},$$
+$$K = \frac{\qty{0.101}{} \times \qty{13.5}{}}{(\qty{0.798}{} \times \qty{13.5}{})^2} \approx \qty{0.012}{L/mol},$$
 about 30,000 times smaller than for ethanal (@fig:ald-up-down).
 
 ::: figure fig:ald-up-down {fig=o2-07-aldol-uphill-downhill width=1}

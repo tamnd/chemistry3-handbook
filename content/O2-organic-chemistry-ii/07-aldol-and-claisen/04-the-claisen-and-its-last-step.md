@@ -51,7 +51,7 @@ The way through the Claisen condensation as a line. Only the last step has a num
 **How far down is the last step?** *Ethyl 3-oxobutanoate has the acid number 10.7 and ethanol has 15.9. Compute the constant of the last step, and the energy at 25 °C.*
 
 *Solution.* The proton goes from the stronger acid to the base of the weaker one. By @eq:alp-constant
-$$K = 10^{15.9 - 10.7} = 10^{5.2} = 1.6 \times 10^{5}.$$
+$$K = 10^{\qty{15.9}{} - \qty{10.7}{}} = 10^{\qty{5.2}{}} = \qty{1.6e5}{}.$$
 The energy is $-RT \ln K = -2.479 \times 11.97 = \qty{-29.7}{kJ/mol}$.
 
 *Check.* One power of ten is worth \qty{5.71}{kJ/mol} at 25 °C, and $5.2 \times 5.71 = 29.7$. Good. Many books take 11 as the round number for all such esters. This gives $10^{4.9}$ and \qty{-28}{kJ/mol}, so nothing changes.
