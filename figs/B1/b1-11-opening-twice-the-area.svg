@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-11-opening-twice-the-area from figs/B1/b1-11-opening-twice-the-area.py, function f; fig:lip-opening -->
-<metadata id="m3-figure">{"name": "b1-11-opening-twice-the-area", "source": "figs/B1/b1-11-opening-twice-the-area.py", "function": "f", "labels": ["fig:lip-opening"], "sha256": "d35561a53a4d62360ebb1df1189557244c38484216e17df5a38ca0e1a3a5be49", "kind": "drawing", "alt": "Three steps from left to right. Four red blood cells. Then their skins laid out flat: a square of 16 tiles, marked area 1. Then the film that their fat-like molecules make on water: a rectangle of 32 tiles, marked area 2. Below the square is a box with a question mark: how many layers has the skin? Below the rectangle the film is seen from the side: one row of molecules with their heads in the water and their tails in the air."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-opening-twice-the-area", "source": "figs/B1/b1-11-opening-twice-the-area.py", "function": "f", "labels": ["fig:lip-opening"], "sha256": "92ca9c8a506ec4ca7feb06a1e13daedec7635c2e47d1d0e74b5bcc33b2e37486", "kind": "drawing", "alt": "Three steps from left to right. Four red blood cells. Then their skins laid out flat: a square of 16 tiles, marked area 1. Then the film that their fat-like molecules make on water: a rectangle of 32 tiles, marked area 2. Below the square is a box with a question mark: how many layers has the skin? Below the rectangle the film is seen from the side: one row of molecules with their heads in the water and their tails in the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-03-error-nitrogen-books from figs/O2/o2-03-error-nitrogen-books.py, function books; fig:imi-error-books -->
-<metadata id="m3-figure">{"name": "o2-03-error-nitrogen-books", "source": "figs/O2/o2-03-error-nitrogen-books.py", "function": "books", "labels": ["fig:imi-error-books"], "sha256": "a12d8c373c5ba6467ab86a89bd2278173d6863252773da1e8f9d35e715187a03", "kind": "mechanism", "alt": "Two rows with a wrong drawing on the left and the right one on the right. Above left, struck out: a nitrogen atom with a double bond, a bond to H and a bond to R, and no charge. Above right: the same ion with a plus sign on nitrogen. Below left, struck out: the pair of nitrogen comes down and OH minus leaves a neutral molecule. Below right: the OH has taken a proton, and H2O leaves."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-error-nitrogen-books", "source": "figs/O2/o2-03-error-nitrogen-books.py", "function": "books", "labels": ["fig:imi-error-books"], "sha256": "fefafbe6c0287252f64373b3288f3fa848ff2734da85b9b6521b42cba38e9a2b", "kind": "mechanism", "alt": "Two rows with a wrong drawing on the left and the right one on the right. Above left, struck out: a nitrogen atom with a double bond, a bond to H and a bond to R, and no charge. Above right: the same ion with a plus sign on nitrogen. Below left, struck out: the pair of nitrogen comes down and OH minus leaves a neutral molecule. Below right: the OH has taken a proton, and H2O leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
