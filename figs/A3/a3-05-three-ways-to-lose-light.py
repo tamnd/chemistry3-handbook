@@ -6,13 +6,13 @@ from chb.figlib import figure
 
 
 @figure("a3-05-three-ways-to-lose-light", size=(FULL, 3.5), kind="drawing",
-        alt="A table with three columns. Too much substance: the glow falls by less than half, or it rises; the absorbance is "
+        alt="A table with three columns. Too much of something that absorbs: the glow falls by less than half, or it rises; the absorbance is "
             "large; dilute more. A partner puts it out: the glow falls by less than half and never rises; the absorbance can "
             "be small; add a known amount. Light from elsewhere: a part of the glow stays; the blank glows too; take the "
             "blank away or change the pair of wavelengths.")
 def fig(c):
     page(c, FULL, 3.5)
-    heads = (("too much", "substance"), ("a partner", "puts it out"), ("light from", "elsewhere"))
+    heads = (("too much that", "absorbs"), ("a partner", "puts it out"), ("light from", "elsewhere"))
     inks = ("ink", DISTURB, "#86198F")
     cells = (
         (("falls by less", "than half, or", "it rises"), ("falls by less", "than half,", "never rises"), ("a part of it", "stays")),

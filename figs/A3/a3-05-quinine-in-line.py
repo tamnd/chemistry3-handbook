@@ -10,7 +10,7 @@ from chb.figlib import figure, models, molecules
 
 @figure("a3-05-quinine-in-line", size=(FULL, 3.0), kind="structure",
         alt="The skeletal formula of quinine with a proton on each of its two nitrogen atoms, each with a plus sign. The two "
-            "flat rings that share a side are marked in blue. They carry an oxygen atom with a methyl group. A carbon atom "
+            "flat rings that share a side are marked in green. They carry an oxygen atom with a methyl group. A carbon atom "
             "with an OH group joins them to a small cage that holds the second nitrogen atom and a double bond at one end.")
 def fig(c):
     page(c, FULL, 3.0)

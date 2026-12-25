@@ -8,11 +8,11 @@ from chb.figlib import figure
 @figure("a3-05-noise-of-two-ways", size=(FULL, 3.2), kind="graph",
         alt="A graph with both axes in powers of ten, the concentration of quinine from 0.001 to 50 milligrams in a litre and "
             "the error of one reading from 0.01 percent to 10,000 percent. The grey line for the colour falls from 1,300 "
-            "percent to 0.04 percent. The blue line for the glow lies far lower on the left, at 1 percent, and falls to 0.05 "
+            "percent to 0.04 percent. The blue line for the glow lies far lower on the left, at 2 percent, and falls to 0.05 "
             "percent. The two meet near 25 milligrams.")
 def fig(c):
     page(c, FULL, 3.2)
-    lamps, quiver, catch, blank = 1e11, 0.0005, 0.01, whole(absorbance(0.002))
+    lamps, quiver, catch, blank = 1e11, 0.0005, 0.01, whole(absorbance(0.01))
 
 
     def colour(x):

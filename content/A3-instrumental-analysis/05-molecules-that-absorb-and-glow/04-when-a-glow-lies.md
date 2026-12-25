@@ -21,7 +21,7 @@ $$ F = k\,\Phi\,P_0\,\bigl(1 - 10^{-A}\bigr) . $$ {#eq:glw-full}
 3. For a small $A$ we have $1 - 10^{-A} \approx 2.303\,A$, and $A = \varepsilon c l$ (@law:bee-beer-lambert).
 :::
 
-Look at $P_0$ in the formula. *A lamp of twice the strength gives twice the glow.* An absorbance does not do this, for it is a ratio. So a glow can be made easier to see with more light, and a colour cannot. But there is a price. The number on the display depends on this lamp, this cell and this detector. A glow has no scale of its own. Without standards of the same day it says nothing.
+Look at $P_0$ in the formula. *A lamp of twice the strength gives twice the glow.* An absorbance does not do this, for it is a ratio. So more light always gives more glow to count. For a colour more light helps only until the lamp trembles more than the count (@fig:glw-noise-two-ways). But there is a price. The number on the display depends on this lamp, this cell and this detector. A glow has no scale of its own. Without standards of the same day it says nothing.
 
 How long is "a little"? The straight line promises $2.303\,A$, and the cup gives $1 - 10^{-A}$. The next term of the series tells the difference. The glow falls short of the line by nearly
 $$ \frac{\text{line} - \text{glow}}{\text{line}} \approx \frac{2.303\,A}{2} = 1.15\,A . $$ {#eq:glw-short}
@@ -80,7 +80,7 @@ Stokes also added common salt to his solution, and the blue went away. With hydr
 Two molecules of quinine after they took a photon. The upper one meets nobody and gives its light. The lower one is hit by a chloride ion in time, and its energy goes away as heat. The ion goes on, unchanged, to the next one.
 :::
 
-The loan runs for about 19 nanoseconds. In this time a chloride ion of the salt may bump into the molecule. Then the energy goes off as heat, and no photon comes. It works at nearly each bump [@gutow2005].
+The loan runs for about 19 nanoseconds. In this time a chloride ion of the salt may bump into the molecule. Then the energy goes off as heat, and no photon comes. How fast this goes was measured with flashes of a laser [@gutow2005].
 
 ::: definition def:glw-quenching (Quenching) {lean="none: a definition, with nothing to prove"}
 **Quenching** is the loss of glow because another particle takes the energy from the excited molecule before it can shine. The substance that is measured is not used up.
@@ -98,7 +98,7 @@ Ask the sample one question. **Dilute it to the half, and look if the glow is ha
 Three ways in which a glow lies, and what a dilution to the half does to each.
 :::
 
-If the glow is halved, you are on the line, and there is no sign of a partner. If it falls, but not as far as the half, something is wrong, and @fig:glw-three-ways tells you how to go on. If it even *rises*, there is only one explanation: too much substance. Dilute until halving halves.
+If the glow is halved, you are on the line, and there is no sign of a partner. If it falls, but not as far as the half, something is wrong, and @fig:glw-three-ways tells you how to go on. If it even *rises*, something in the cup eats the light: too much of the substance, or of another one that absorbs. Dilute until halving halves.
 
 For the partner there is a second question: the known addition. Add a known amount of quinine to the sample. If a partner is at work, the added quinine glows weaker as well, and by the same factor. So the standard addition of A1 puts it right (@law:cal-additions-meet-the-axis). It does not help against too much substance, because then the points do not lie on a line. And it does not help against light from elsewhere, for this adds to each point (@def:cal-matrix-effect).
 

@@ -52,7 +52,7 @@ Night would help. So we need a cup in which the molecule does not take from a la
 Twelve! And before there were a million. How can twelve be better? Because beside them there is *nothing*. If the cup has only water in it, the detector counts about zero. Twelve against zero is a clear yes, and 997,700 against a million is a no, as soon as the lamp trembles by a quarter of a percent.
 
 ::: figure fig:glw-noise-two-ways {fig=a3-05-noise-of-two-ways width=1}
-How far one reading may be wrong, in percent of the amount, for a colour and for a glow. A model: $10^{11}$ photons of a lamp that trembles by 0.05 %; the detector of the glow catches one of a hundred, and the blank glows as much as 0.002 mg/L of quinine. Lower is better.
+How far one reading may be wrong, in percent of the amount, for a colour and for a glow. A model: $10^{11}$ photons of a lamp that trembles by 0.05 %; the detector of the glow catches one of a hundred, and the blank glows as much as 0.01 mg/L of quinine. Lower is better.
 :::
 
 @fig:glw-noise-two-ways has both ways over many concentrations. On the left, where little substance is, the glow wins by a factor of hundreds. On the right the colour is as good, and it is simpler. Note one more thing: the glow also has an end on the left. No water is dark in full. What gives light in a cup without quinine? We come to this in @sec:glw-blank.

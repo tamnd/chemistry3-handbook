@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:glw-brighter
-1. Less substance and more glow: this can only be too much substance. He should go on diluting, until a dilution to the half halves the glow.
+1. Less substance and more glow: something in the cup eats the light, too much of the substance or of another one that absorbs. He should go on diluting, until a dilution to the half halves the glow.
 2. Too much substance is not the reason, for the absorbance is small. A partner may be at work that is diluted too, or light that is not from the substance. A look at the blank and a known addition will tell.
 3. Yes. The wine takes the light of the lamp before the quinine gets it. It is an inner filter effect, though the quinine does nothing wrong.
 :::
@@ -109,7 +109,7 @@ The map with its pairs. The two spots in a line belong together, perhaps.
 
 *(b)* At 397 nm. The glow of a dirt would stay at its place, only weaker or stronger.
 
-*(c)* $(30 - 6)/12 = 2.0$ mg/L. Without the blank it would be $30/12 = 2.5$ mg/L, a quarter too much. For a sample ten times weaker the same mistake would be more than twice the truth.
+*(c)* $(30 - 6)/12 = 2.0$ mg/L. Without the blank it would be $30/12 = 2.5$ mg/L, a quarter too much. For a sample ten times weaker, with 0.20 mg/L, the same mistake gives $(6 + 2.4)/12 = 0.70$ mg/L, and this is 3.5 times the truth.
 :::
 
 ::: solution exr:glw-half-path

@@ -9,7 +9,7 @@ We have found no study that asked students about these two. That people think so
 ::: misconception mis:glw-glow-is-colour (A glow is a colour)
 The edge of the tonic water is blue, and copper water is blue. So both are blue liquids. But look *through* them at a white wall (@fig:glw-wrong-bottles). Copper water makes the wall blue. Tonic water leaves it white.
 
-*A colour is what is missing from the light that goes through.* The copper water has taken the red out, and blue is left over. *A glow is new light.* It was not in the lamp, it goes in all directions, and each of its photons is smaller than the one that was paid for it (@sec:glw-ladder). Take away the ultraviolet light and the shimmer is gone, though the room is still bright.
+*A colour is what is left when something has been taken from the light.* The copper water has taken the red out, and blue is left over. *A glow is new light.* It was not in the lamp, it goes in all directions, and each of its photons is smaller than the one that was paid for it (@sec:glw-ladder). Take away the ultraviolet light and the shimmer is gone, though the room is still bright.
 :::
 
 ::: figure fig:glw-wrong-bottles {fig=a3-05-misconception-glow-and-colour width=1}

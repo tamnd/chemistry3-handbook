@@ -39,13 +39,15 @@ Finish your own work before you read on.
 
 **The judgement.** 0.10 is far less than 2.80. *We cannot tell which drink has more.*
 
-Now be careful with the sentence. "Both have the same amount" is **not** what the numbers say. A could have 2 mg/L more than B, or B 2 more than A, and these five groups would not have seen it. A good sentence is: "If the two differ, then it is by less than about 3 mg/L, and five groups were too few to see it."
+Now be careful with the sentence. "Both have the same amount" is **not** what the numbers say. A could have 2 mg/L more than B, or B 2 more than A, and these five groups would not have seen it. A good sentence is: "If the two differ, then it is by less than about 4 mg/L, and five groups were too few to see it."
+
+Why 4 and not 2.8? The factor 2 of step 4 is a rough rule for many values. Five values say little about their own scatter, so a careful person takes 2.78, and with four values 3.18. Such factors stand in the tables of statistics under the letter $t$.
 
 Why did we take differences and not the scatter of A and of B? Because each group has its own ruler (@sec:glw-groups). A strong standard makes A and B wrong together. The difference takes this out. Here it did not help much, for group 2 differs from all others.
 
 ## Change one thing {#sec:glw-lab-groups-change}
 
-Leave group 2 out, and compute steps 2 to 4 once more. Now the mean difference is 1.45, and its uncertainty is 0.48. Suddenly A has more, by three times the uncertainty!
+Leave group 2 out, and compute steps 2 to 4 once more. Now the mean difference is 1.45, and its uncertainty is 0.48. Suddenly A seems to have more, by three times the uncertainty! But now there are only four values, and they want the factor 3.18. Even this is not clear.
 
 One group decides it. So who may take group 2 out? Nobody, unless there is a reason that was found in the notebook and not in the result. Chapter 13 comes back to these ten numbers, with better tools.
 
