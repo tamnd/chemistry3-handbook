@@ -99,7 +99,7 @@ The two shapes and their two products. A partner Z comes to the lone pair. Where
 :::
 
 ::: figure fig:cuh-amine-two-shapes {fig=o3-09-amine-two-shapes width=1 interactive=amine-two-shapes-turn}
-The same two shapes as balls and sticks. Left, the methyl group outward. Right, upright, close to two hydrogen atoms of the ring. In the moving figure you turn them. Computed shapes.
+The same two shapes as balls and sticks. Left, the methyl group outward. Right, upright, close to two hydrogen atoms of the ring. In the moving figure you turn them. Built by a program with the angles of a tetrahedron and round lengths.
 :::
 
 ::: example ex:cuh-methylpiperidine (The common one wins, but not by its share)

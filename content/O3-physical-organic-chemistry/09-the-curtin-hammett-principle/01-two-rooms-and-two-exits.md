@@ -17,7 +17,7 @@ And in the second minute? If the door is wide, the guests mix again before anybo
 Now you see that neither the many nor the fast must win. What counts is the product of both numbers.
 
 ::: figure fig:cuh-many-slow-few-fast {fig=o3-09-many-slow-few-fast width=1}
-Model. Four pairs of rooms with a wide door. The length of a bar is the share, its height is the speed, and its area is the traffic.
+Model. Four pairs of rooms with a wide door. The share times the speed of the exit gives the traffic.
 :::
 
 In the first row of @fig:cuh-many-slow-few-fast the two exits are equal, and the full room wins. In the second row the empty room is 99 times as fast, and it is a draw. In the third row it is a thousand times as fast, and it wins by ten to one. The fourth row is the hall from above.
