@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a2-05-carbonyl-ruler from figs/A2/a2-05-carbonyl-ruler.py, function ruler; fig:ifr-carbonyl-ruler -->
-<metadata id="m3-figure">{"name": "a2-05-carbonyl-ruler", "source": "figs/A2/a2-05-carbonyl-ruler.py", "function": "ruler", "labels": ["fig:ifr-carbonyl-ruler"], "sha256": "4fb23702f57a7464d47110ad798f9309463c7c663c9ee4ff57d7d8679f04cfd8", "kind": "graph", "alt": "A line from 1820 at the left to 1650 at the right with marks. Above it: ring of four 1775, ring of five 1750, aldehyde 1725, ketone 1715, ketone on a benzene ring 1685. Below it: anhydride 1820 and 1760, acyl halide 1800, ester of a phenol 1770 to 1780, ester 1735, acid 1710, amide 1650."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-carbonyl-ruler", "source": "figs/A2/a2-05-carbonyl-ruler.py", "function": "ruler", "labels": ["fig:ifr-carbonyl-ruler"], "sha256": "026f6772582f83bc5443a124732faee8cd43ca59d6cbc264b182310a8856a78a", "kind": "graph", "alt": "A line from 1820 at the left to 1650 at the right with marks. Above it: ring of four 1775, ring of five 1750, aldehyde 1725, ketone 1715, ketone on a benzene ring 1685. Below it: anhydride 1820 and 1760, acyl halide 1800, ester of a phenol 1770 to 1780, ester 1735, acid 1710, amide 1650."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
