@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-bridge-turn from figs/O1/o1-10-bridge-turn.py, function turn; fig:alk-bridge-turn -->
-<metadata id="m3-figure">{"name": "o1-10-bridge-turn", "source": "figs/O1/o1-10-bridge-turn.py", "function": "turn", "labels": ["fig:alk-bridge-turn"], "sha256": "cba91f3368cd95214b72854efa82123ea7c41dd0be6c43539b38da62a2d7c316", "kind": "molecule-3d", "sidecar": "b793844513dd4d94e6710fbe4c35936fe8d241c2c8ff24bbdf789ac0fe51b022", "alt": "Three ball models of the same ion with a bromide ion. From the side: bromine sits above the middle of the two carbon atoms, and the bromide ion comes from below. From the front, along the bond: one carbon atom hides the other, with bromine above. From above: the large bromine atom covers the bond between the carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-bridge-turn", "source": "figs/O1/o1-10-bridge-turn.py", "function": "turn", "labels": ["fig:alk-bridge-turn"], "sha256": "abd632d4f59c76524304a9c613c3b861cb7701011b106daa638afd991f0e1bef", "kind": "molecule-3d", "sidecar": "b793844513dd4d94e6710fbe4c35936fe8d241c2c8ff24bbdf789ac0fe51b022", "alt": "Three ball models of the same ion with a bromide ion. From the side: bromine sits above the middle of the two carbon atoms, and the bromide ion comes from below. From the front, along the bond: one carbon atom hides the other, with bromine above. From above: the large bromine atom covers the bond between the carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

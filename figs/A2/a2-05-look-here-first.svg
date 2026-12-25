@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure a2-05-look-here-first from figs/A2/a2-05-look-here-first.py, function look; fig:ifr-look-here -->
-<metadata id="m3-figure">{"name": "a2-05-look-here-first", "source": "figs/A2/a2-05-look-here-first.py", "function": "look", "labels": ["fig:ifr-look-here"], "sha256": "04cbfe67e7d5ae7cb78da8e5ccc5888c6b92229c45a1a9519cbeaeba3fca8dc7", "kind": "drawing", "alt": "Two balls, C and O, with a spring between them. An arrow at the spring says: stiffer, faster. An arrow at a ball says: heavier, slower."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-look-here-first", "source": "figs/A2/a2-05-look-here-first.py", "function": "look", "labels": ["fig:ifr-look-here"], "sha256": "1e5ff5f04586b9e63199367f15f3a4f22913ef997c03aad0819637d20ce9caa2", "kind": "drawing", "alt": "Two balls, C and O, with a spring between them. An arrow at the spring says: stiffer, faster. An arrow at a ball says: heavier, slower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

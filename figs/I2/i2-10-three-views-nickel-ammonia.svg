@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-10-three-views-nickel-ammonia from figs/I2/i2-10-three-views-nickel-ammonia.py, function views; fig:stb-three-views -->
-<metadata id="m3-figure">{"name": "i2-10-three-views-nickel-ammonia", "source": "figs/I2/i2-10-three-views-nickel-ammonia.py", "function": "views", "labels": ["fig:stb-three-views"], "sha256": "0ee07f435f7b9d0f7abf0e10b0608d55df50fbc4ef2126c784463c1d40cc67fc", "kind": "three-views", "alt": "Three panels. Left: a glass with one even colour. Middle: a circle with ten nickel ions that hold one to five dots. Right: the six steps in symbols, from nickel with one ammonia to nickel with six, each with its constant K1 to K6."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-three-views-nickel-ammonia", "source": "figs/I2/i2-10-three-views-nickel-ammonia.py", "function": "views", "labels": ["fig:stb-three-views"], "sha256": "d79c4c0f784f0e90c92376cb4acecbeff9485a578609c8eb0c0cca35359d5387", "kind": "three-views", "alt": "Three panels. Left: a glass with one even colour. Middle: a circle with ten nickel ions that hold one to five dots. Right: the six steps in symbols, from nickel with one ammonia to nickel with six, each with its constant K1 to K6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

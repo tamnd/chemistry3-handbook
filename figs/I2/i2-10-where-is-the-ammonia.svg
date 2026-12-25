@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-10-where-is-the-ammonia from figs/I2/i2-10-where-is-the-ammonia.py, function where; fig:stb-where -->
-<metadata id="m3-figure">{"name": "i2-10-where-is-the-ammonia", "source": "figs/I2/i2-10-where-is-the-ammonia.py", "function": "where", "labels": ["fig:stb-where"], "sha256": "e772f8564ee22ad704ec4969b85bf21c3ba86e002c069cc55d38cabc03bb9f9a", "kind": "drawing", "alt": "A long bar, all ammonia, cut into a longer free part and a shorter held part. Below it a circle of two boxes: free ammonia gives the mean number, and the mean number gives what is held and so what is free."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-where-is-the-ammonia", "source": "figs/I2/i2-10-where-is-the-ammonia.py", "function": "where", "labels": ["fig:stb-where"], "sha256": "5a40e028694a46fbc52b6417472f33f5a6bc1ec42a1b2b8dd70b42bad97f4d69", "kind": "drawing", "alt": "A long bar, all ammonia, cut into a longer free part and a shorter held part. Below it a circle of two boxes: free ammonia gives the mean number, and the mean number gives what is held and so what is free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
