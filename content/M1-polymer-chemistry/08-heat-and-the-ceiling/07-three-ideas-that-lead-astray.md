@@ -21,7 +21,7 @@ If no chain has a living end, nothing happens. The ceiling tells you the directi
 :::
 
 ::: figure fig:cei-error-melting {fig=m1-08-error-ceiling-is-melting width=1}
-Three temperatures that are easily mixed up, for three plastics. Softening and melting belong to the sample, and the ceiling belongs to the monomer. Glass transitions from @wikipediaglasstransition2026, the melting of polyethylene from @wikipediapolyethylene2026, ceilings for the pure monomers from @wikipediaceiling2026.
+Three temperatures that are easily mixed up, for three plastics. Softening and melting belong to the sample, and the ceiling belongs to the monomer. Three pages of an encyclopedia give the glass transitions [@wikipediaglasstransition2026], the melting of polyethylene [@wikipediapolyethylene2026] and the ceilings for the pure monomers [@wikipediaceiling2026].
 :::
 
 ::: misconception mis:cei-order-is-forbidden (Growth makes order, so it should not happen)

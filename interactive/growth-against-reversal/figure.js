@@ -29,7 +29,7 @@ chbFigure("growth-against-reversal", (function () {
       for (i = 0; i < Math.max(3, Math.round(n)); i++) out.push(ball(SPOTS[i][0], SPOTS[i][1], 7, false));
       out.push(stream(272, 80, -106, Math.max(1.5, come), BLUE), stream(166, 140, 106, Math.max(1.5, go), BROWN));
       out.push(text("lab", 219, 54, vi ? "đến" : "come"), text("lab", 219, 178, vi ? "rời đi" : "leave"));
-      out.push(text("num", 84, 140, vi ? "đầu còn sống" : "a living end"), text("num", 335, 198, vi ? "monome" : "monomer"));
+      out.push(text("num", 84, 140, vi ? "đầu còn sống" : "a living end"), text("num", 335, 198, vi ? "monomer" : "monomer"));
       out.push(text("num", 84, 32, v.t + " °C"), text("num", 335, 28, (vi ? "trần " : "ceiling ") + m.top + " °C"));
       return out.join("");
     },

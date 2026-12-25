@@ -25,7 +25,7 @@ readout:
 say:
   grows:
     en: "More units come than leave. The chain grows, and it uses up monomer until the two streams are equal."
-    vi: "Số mắt xích đến nhiều hơn số rời đi. Mạch dài ra, và nó dùng dần monome cho đến khi hai dòng bằng nhau."
+    vi: "Số mắt xích đến nhiều hơn số rời đi. Mạch dài ra, và nó dùng dần monomer cho đến khi hai dòng bằng nhau."
   holds:
     en: "The two streams are nearly equal. This is the ceiling: the end is busy, but the chain does not get longer."
     vi: "Hai dòng gần bằng nhau. Đây là trần: đầu mạch vẫn bận rộn, nhưng mạch không dài thêm."

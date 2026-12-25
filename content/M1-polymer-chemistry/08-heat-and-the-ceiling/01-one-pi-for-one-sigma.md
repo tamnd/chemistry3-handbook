@@ -2,9 +2,9 @@
 title: One pi for one sigma
 ---
 
-A tank of styrene that turns into polystyrene gets hot. Nobody has put this heat in. It comes from the growth itself: each unit that joins a chain gives off a little of it, and in a tank there are very many units.
+A tank of styrene that turns into polystyrene gets hot. Nobody has put this heat in. It comes from the growth itself: each unit that joins a chain gives off a little of it, and in a tank there are more units than anybody can count.
 
-You can see where it comes from when you compare the bonds before and after. The monomer has a double bond between two carbon atoms, a sigma bond and a pi bond. In the chain the pi bond is gone, and the two carbon atoms are joined by the sigma bond alone. In its place there is a new sigma bond, to the next unit.
+You can see where it comes from when you compare the bonds before and after. The monomer has a double bond between two carbon atoms, a sigma bond and a pi bond. In the chain the pi bond is gone, and the two carbon atoms are joined only by the sigma bond. In its place there is a new sigma bond, to the next unit.
 
 ::: figure fig:cei-three-views {fig=m1-08-three-views-acrylic width=1}
 Acrylic glass in three views. You see a clear block. You imagine a chain with two groups on each second carbon atom. You write the repeat unit between brackets. The balls of the chain stand for units and not for atoms.
@@ -45,7 +45,7 @@ Look at the lower end first. Styrene gives 69.9 kJ/mol and methyl methacrylate g
 The monomers stand here only as numbers in a table. Several of them are poisons, and only a plant works with them. The finished plastic is another substance.
 
 ::: figure fig:cei-estimate-and-measure {fig=m1-08-estimate-and-measure width=1}
-Guess and measurement side by side. The last column is the heat that the guess promises and that does not come. Measured values from @roberts1950heats, computed differences.
+Guess and measurement side by side. The last column is the heat that the guess promises and that does not come. The values are measured [@roberts1950heats], the differences are computed.
 :::
 
 For ethene the state matters. When the gas becomes the solid polymer, 106.3 kJ/mol come out [@roberts1950heats, page 222]. This is more than the guess. But a part of this heat has nothing to do with bonds: a gas that becomes a solid gives off heat too. If both are taken as gases, the same table has 93.3 kJ/mol, from a calculation. The mean energies of @eq:cei-heat-from-bonds were made for gases, and against this number the guess is 10 kJ/mol too low.

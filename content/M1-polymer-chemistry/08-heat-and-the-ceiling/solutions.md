@@ -62,7 +62,7 @@ Chains grow above $T = \Delta H/\Delta S$. For sulfur this is 432 K, or 159 °C.
 :::
 
 ::: solution exr:cei-sign-of-a-floor
-$\Delta G = \Delta H - T\Delta S$ is zero at $T = \Delta H/\Delta S$, the same formula as for a ceiling. Now $\Delta S$ is positive, so $\Delta G$ gets *smaller* when it gets warmer. It is negative above this temperature. For sulfur $16000/37.0 = 432$ K. The formula alone does not tell you if you have a floor or a ceiling. The signs do.
+$\Delta G = \Delta H - T\Delta S$ is zero at $T = \Delta H/\Delta S$, the same formula as for a ceiling. Now $\Delta S$ is positive, so $\Delta G$ gets *smaller* when it gets warmer. It is negative above this temperature. For sulfur $16000/37.0 = 432$ K. The formula does not tell you if you have a floor or a ceiling. The signs do.
 :::
 
 ::: answer exr:cei-left-in-a-cup
@@ -120,7 +120,7 @@ $1/T_\mathrm{c} = \Delta S/\Delta H + (\const{R}/\Delta H)\ln x$. For each facto
 ::: solution exr:cei-pump
 Turn @eq:cei-ceiling over: $1/T_\mathrm{c} = (\Delta S + \const{R}\ln x)/\Delta H$. This is a line in $\ln x$. As $\Delta H$ is negative and $\ln x$ is negative too, $1/T_\mathrm{c}$ grows when $x$ falls. A factor of ten gives $8.314 \times 2.303/70000 = 2.7 \times 10^{-4}$ 1/K.
 
-At 25 °C the first row of the table in @ex:cei-styrene-left has the limit, $1.5 \times 10^{-7}$ of the pure liquid. In a perfect vacuum $x$ is zero, and then every temperature lies above the ceiling. The review of 2024 says the same in its sentence about any temperature (@sec:cei-what-comes-back). The cup stays a cup, for its ends are closed. And even with living ends it would take long: at 25 °C a unit leaves very seldom, as @exr:cei-two-rates shows.
+At 25 °C the first row of the table in @ex:cei-styrene-left has the limit, $1.5 \times 10^{-7}$ of the pure liquid. In a perfect vacuum $x$ is zero, and then every temperature lies above the ceiling. The review of 2024 says the same in its sentence about any temperature (@sec:cei-what-comes-back). The cup stays a cup, for its ends are closed. And even with living ends it would take long: at 25 °C a unit seldom leaves, as @exr:cei-two-rates shows.
 :::
 
 ::: answer exr:cei-thin-solutions
@@ -152,7 +152,7 @@ $T_\mathrm{c} = (E_\mathrm{dp} - E_\mathrm{p})/(\const{R}\ln(A_\mathrm{dp}/(A_\m
 ::: solution exr:cei-two-rates
 From $k_\mathrm{p}[\mathrm{M}] = k_\mathrm{dp}$ follows $A_\mathrm{p}[\mathrm{M}]\,\mathrm{e}^{-E_\mathrm{p}/\const{R}T} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/\const{R}T}$. Take the logarithm:
 $$ \frac{E_\mathrm{dp} - E_\mathrm{p}}{\const{R}T_\mathrm{c}} = \ln\frac{A_\mathrm{dp}}{A_\mathrm{p}[\mathrm{M}]}. $$
-Compare: $\Delta H = E_\mathrm{p} - E_\mathrm{dp}$, and for 1 mol/L $\Delta S = \const{R}\ln(A_\mathrm{p}/A_\mathrm{dp})$, where the two $A$ are taken in L/(mol s) and 1/s. So the ceiling does not come from the energies alone. The way back has the higher mountain, 100 against 30 kJ/mol, but it has also a far larger number in front.
+Compare: $\Delta H = E_\mathrm{p} - E_\mathrm{dp}$, and for 1 mol/L $\Delta S = \const{R}\ln(A_\mathrm{p}/A_\mathrm{dp})$, where the two $A$ are taken in L/(mol s) and 1/s. So the ceiling does not come only from the energies. The way back has the higher mountain, 100 against 30 kJ/mol, but it has also a far larger number in front.
 
 With the numbers $\Delta H = -70$ kJ/mol, $\ln(2.4 \times 10^6) = 14.69$ and $T_\mathrm{c} = 70000/(8.314 \times 14.69) = 573$ K. There $k_\mathrm{dp} = 2.4 \times 10^{13} \times \mathrm{e}^{-20.99} = 1.8 \times 10^4$ per second, and just as many units come in. At 25 °C $k_\mathrm{dp} = 2.4 \times 10^{13} \times \mathrm{e}^{-40.34} = 7 \times 10^{-5}$ per second, which is one unit in 3.8 hours, while 55 come in during each second.
 :::
@@ -162,7 +162,7 @@ Move one number at a time to the end of its range. For the second part: what doe
 :::
 
 ::: answer exr:cei-error-of-a-ceiling
-The heat alone moves it to 381 or 419 °C, the entropy alone to 375 or 427 °C. The entropy does more harm. With the measured concentration only 382 to 403 °C are left.
+The error of the heat moves it to 381 or 419 °C, the error of the entropy to 375 or 427 °C. The entropy does more harm. With the measured concentration only 382 to 403 °C are left.
 :::
 
 ::: solution exr:cei-error-of-a-ceiling

@@ -51,7 +51,7 @@ For @exr:cei-three-tubes. Twenty units of one monomer. The first tube is drawn, 
 :::
 
 ::: exercise exr:cei-plastics-from-air {level=2 kind=estimation}
-Nitrogen and carbon dioxide have multiple bonds too. Could they grow into chains like ethene does? Estimate the heat from mean bond energies in kcal/mol [@bondenergies2026]: N≡N 226, N=N 109, N–N 38.4; in $\ce{CO2}$ each C=O 192, in a chain C=O 179 and C–O 85.5; C≡C 200, C=C 146, C–C 83. Do it for $\ce{N2}$, $\ce{CO2}$ and ethyne. Which of the three can have a ceiling?
+Nitrogen and carbon dioxide have multiple bonds too. Could they grow into chains like ethene does? Estimate the heat from mean bond energies in kcal/mol [@bondenergies2026]: $\ce{N#N}$ 226, $\ce{N=N}$ 109, $\ce{N-N}$ 38.4; in $\ce{CO2}$ each $\ce{C=O}$ 192, in a chain $\ce{C=O}$ 179 and $\ce{C-O}$ 85.5; $\ce{C#C}$ 200, $\ce{C=C}$ 146, $\ce{C-C}$ 83. Do it for $\ce{N2}$, $\ce{CO2}$ and ethyne. Which of the three can have a ceiling?
 :::
 
 ::: exercise exr:cei-pump {level=2 kind=derivation}

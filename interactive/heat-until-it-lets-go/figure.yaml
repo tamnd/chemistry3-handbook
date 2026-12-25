@@ -9,7 +9,7 @@ inputs:
     start: 200
 readout:
   - key: part
-    label: {en: "Free monomer in balance, as a part of the pure liquid", vi: "Monome tự do khi cân bằng, tính theo phần của chất lỏng tinh khiết"}
+    label: {en: "Free monomer in balance, as a part of the pure liquid", vi: "Monomer tự do khi cân bằng, tính theo phần của chất lỏng tinh khiết"}
     unit: "%"
     digits: 1
   - key: free
@@ -19,7 +19,7 @@ readout:
 say:
   whole:
     en: "The chain is whole. A little monomer is free, but it is less than half a unit of ten."
-    vi: "Mạch còn nguyên. Có một ít monome tự do, nhưng chưa tới nửa mắt xích trong mười."
+    vi: "Mạch còn nguyên. Có một ít monomer tự do, nhưng chưa tới nửa mắt xích trong mười."
   some:
     en: "A part of the units is free. The chain is shorter, and it stays so as long as the temperature stays."
     vi: "Một phần mắt xích đã tự do. Mạch ngắn hơn, và nó giữ như thế chừng nào nhiệt độ còn giữ."

@@ -25,7 +25,7 @@ It is the same story as with diamond and graphite, or with paper in air. Downhil
 ## How a unit leaves {#sec:cei-how-a-unit-leaves}
 
 ::: figure fig:cei-zip {fig=m1-08-zip-of-an-acrylic width=1}
-One unit leaves a living chain of acrylic glass. The bond after the end atom opens. One of its electrons makes the new pi bond together with the single electron of the end, and the other one stays with the chain, which is living again. Each half arrow moves one electron.
+One unit leaves a living chain of acrylic glass. The bond after the end atom opens. One of its electrons makes the new pi bond together with the single electron of the end, and the other one stays with the chain, which is living again. Each half arrow moves one electron. The methyl group at the far left stands for the rest of the chain.
 :::
 
 Read @fig:cei-zip from right to left, and you have a step of growth from Chapter 7. It is the same step. The end that is left looks just like the one before, only one unit shorter, so it can happen again and again. In acrylic glass the zip length is long, often as long as the chain itself, and the whole chain becomes monomer.
@@ -33,7 +33,7 @@ Read @fig:cei-zip from right to left, and you have a step of growth from Chapter
 But the living end has other things that it could do. It can meet a second living end, and both are dead. Or it can take a hydrogen atom from a chain nearby. Then this end is closed, and the *other* chain has a single electron in its middle. There it breaks in two.
 
 ::: figure fig:cei-torn {fig=m1-08-torn-polyethylene width=1}
-What happens in polyethylene. First, a bond somewhere in the chain tears, and two living ends appear. Then an end takes a hydrogen atom from a chain nearby, and it is closed. No monomer has left in these two steps. Each half arrow moves one electron.
+What happens in polyethylene. First, a bond somewhere in the chain tears, and two living ends appear. Then an end takes a hydrogen atom from a chain nearby, and it is closed. No monomer has left in these two steps. Only a short piece of each chain is drawn. Each half arrow moves one electron.
 :::
 
 What decides between the two ways is the backbone. In acrylic glass each second carbon atom of the chain has no hydrogen atom at all, and the living end is calm, because a group beside it shares the single electron. In polystyrene there are more hydrogen atoms on the chain, and reported zip lengths are much shorter. In polyethylene every atom of the chain has two. And polytetrafluoroethene, with no hydrogen at all, goes back to its monomer and to nothing else, although its ceiling lies highest of all [@lohmann2024]. A high ceiling does not make a bad zip. It only makes a hot one.
@@ -45,7 +45,7 @@ Two reasons to fall apart. They can happen in the same hot plastic at the same t
 ## What comes back {#sec:cei-what-comes-back}
 
 ::: figure fig:cei-share-back {fig=m1-08-share-of-monomer-back width=1}
-Four plastics when a plant heats them without air. What comes back is in words here, because the numbers depend on the plant. After @lohmann2024 and @deng2023; the hydrogen atoms are counted on the formulas.
+Four plastics when a plant heats them without air. What comes back is in words here, because the numbers depend on the plant. After two reviews [@lohmann2024] [@deng2023]; the hydrogen atoms are counted on the formulas.
 :::
 
 Hot plastic gives off vapour that is poisonous and that burns. The monomer of acrylic glass burns too. That is why the way back happens in closed plants, with people who watch over it, and why nobody heats plastic at home to try it. If you smell burning or melting plastic, go into the open air and call for help.
@@ -55,7 +55,7 @@ Now look at the two switches that a plant has. One is the ceiling. It comes down
 The second half of the sentence is the other switch, the living end. In an ordinary chain one has to tear a strong bond to get one, and this is what costs the great heat. Some chains are made in such a way that a weak bond sits at the end (Chapter 10). It opens in much less heat. Until now this works well for methacrylates only [@lohmann2024].
 
 ::: figure fig:cei-lohmann {fig=m1-08-lohmann-2024 width=1}
-Two switches for the way back. Only when both are set does a chain go back to its monomer without great heat. The idea after @lohmann2024.
+Two switches for the way back. Only when both are set does a chain go back to its monomer without great heat. The idea is from a review of 2024 [@lohmann2024].
 :::
 
 ::: check chk:zip-or-tear

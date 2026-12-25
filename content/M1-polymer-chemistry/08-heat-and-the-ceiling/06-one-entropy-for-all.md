@@ -6,7 +6,7 @@ title: One entropy for all
 
 ## The question
 
-@sec:freedom-lost says that all monomers lose nearly the same freedom. How far can you go with this? Take *one* entropy, the one of styrene, for five monomers. With their heats alone you can then foretell five ceilings, and look where it fails.
+@sec:freedom-lost says that all monomers lose nearly the same freedom. How far can you go with this? Take *one* entropy, the one of styrene, for five monomers. Then you need only their heats to foretell five ceilings. Look where it fails.
 
 Before you begin, write down a guess. For which of the five will the forecast be worst: styrene, methyl methacrylate, α-methylstyrene, 2-methylpropene or butadiene?
 
