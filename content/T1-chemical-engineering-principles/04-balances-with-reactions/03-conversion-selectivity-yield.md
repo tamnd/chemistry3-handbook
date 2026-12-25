@@ -36,7 +36,7 @@ $$ \ce{C3H8 -> C3H6 + H2} , \qquad \ce{C3H8 -> C2H4 + CH4} . $$
 Behind the box (@fig:rxb-propane-sheet) there are 60 mol of propane, 36 mol of propene $\ce{C3H6}$, 36 mol of hydrogen, 4 mol of ethene $\ce{C2H4}$ and 4 mol of methane. Find the three numbers, and check the account. The numbers are ours.
 
 *The three numbers.* $100 - 60 = 40$ mol have reacted, and 36 mol of them became propene.
-$$ X = \frac{40}{100} = 0.40 , \qquad S = \frac{36}{40} = 0.90 , \qquad Y = \frac{36}{100} = 0.36 . $$
+$$ X = \frac{40}{100} = \qty{0.40}{} , \qquad S = \frac{36}{40} = \qty{0.90}{} , \qquad Y = \frac{36}{100} = \qty{0.36}{} . $$
 
 *Check with the atoms.* Carbon in: $3 \times 100 = 300$. Carbon out: $3 \times 60 + 3 \times 36 + 2 \times 4 + 4 = 300$. Hydrogen in: 800. Hydrogen out: $8 \times 60 + 6 \times 36 + 2 \times 36 + 4 \times 4 + 4 \times 4 = 800$. Both close.
 
