@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-13-error-strong-bonds from figs/M1/m1-13-error-strong-bonds.py, function bonds; fig:hrd-error-strong-bonds -->
-<metadata id="m3-figure">{"name": "m1-13-error-strong-bonds", "source": "figs/M1/m1-13-error-strong-bonds.py", "function": "bonds", "labels": ["fig:hrd-error-strong-bonds"], "sha256": "0cdc700ff60589428d482eacaa451cb63e83a14955d6bce55b6dcf7c62748789", "kind": "drawing", "alt": "A table with the columns cup, bag and band. Bonds along the chain: carbon to carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? The stopped tangle, crystals, ties."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-error-strong-bonds", "source": "figs/M1/m1-13-error-strong-bonds.py", "function": "bonds", "labels": ["fig:hrd-error-strong-bonds"], "sha256": "868a216dc81e458646d83adac6f13f3236e076e44d6734b45f7575c7cf4d34ce", "kind": "drawing", "alt": "A table with the columns cup, bag and band. Bonds along the chain: carbon to carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? The stopped tangle, crystals, ties."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,7 +53,7 @@
 <path d="M 3.2 0.09 C 4.06 0.09 4.86 -0.33 5.47 -1.12 C 5.42 -1.2 5.36 -1.25 5.27 -1.25 C 4.62 -0.56 4.02 -0.28 3.19 -0.28 C 1.98 -0.28 1.14 -1.64 1.14 -2.95 C 1.14 -3.72 1.36 -4.36 1.67 -4.77 C 2.12 -5.31 2.64 -5.56 3.11 -5.56 C 4.34 -5.56 4.83 -4.83 5.06 -4.06 C 5.17 -4.02 5.27 -4.05 5.36 -4.09 C 5.31 -4.56 5.25 -5 5.17 -5.48 C 4.7 -5.53 4.31 -5.89 3.2 -5.89 C 2.44 -5.89 1.81 -5.61 1.28 -5.12 C 0.69 -4.58 0.33 -3.7 0.33 -2.78 C 0.33 -1.22 1.27 0.09 3.2 0.09 Z M 3.2 0.09 "/>
 </g>
 <g id="glyph-0-16">
-<path d="M 0.59 -2.12 L 4.2 -2.12 C 4.33 -2.12 4.44 -2.31 4.44 -2.42 C 4.44 -2.5 4.41 -2.56 4.31 -2.56 L 0.7 -2.56 C 0.59 -2.56 0.47 -2.39 0.47 -2.28 C 0.47 -2.22 0.5 -2.12 0.59 -2.12 Z M 0.59 -2.12 "/>
+<path d="M 2.42 -2 C 2.55 -2 2.67 -2.25 2.67 -2.36 C 2.67 -2.44 2.62 -2.53 2.55 -2.53 L 0.58 -2.53 C 0.47 -2.53 0.36 -2.33 0.36 -2.17 C 0.36 -2.08 0.41 -2 0.5 -2 Z M 2.42 -2 "/>
 </g>
 <g id="glyph-0-17">
 <path d="M 1.56 -1.09 L 1.56 -3.48 L 2.41 -3.48 C 2.48 -3.48 2.61 -3.53 2.61 -3.61 L 2.61 -3.78 C 2.61 -3.83 2.58 -3.84 2.53 -3.84 L 1.56 -3.84 L 1.56 -4.34 C 1.56 -5.73 1.98 -5.94 2.28 -5.94 C 2.55 -5.94 2.69 -5.84 2.81 -5.53 C 2.89 -5.36 2.98 -5.23 3.17 -5.23 C 3.33 -5.23 3.53 -5.42 3.53 -5.61 C 3.53 -5.75 3.44 -5.92 3.25 -6.06 C 3.02 -6.22 2.78 -6.25 2.44 -6.25 C 1.69 -6.25 0.86 -5.59 0.86 -4.2 L 0.86 -3.84 L 0.41 -3.84 C 0.23 -3.84 0.2 -3.73 0.2 -3.66 L 0.2 -3.55 C 0.2 -3.5 0.2 -3.48 0.23 -3.48 L 0.86 -3.48 L 0.86 -1.09 C 0.86 -0.34 0.72 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.55 0.02 0.86 0 1.22 0 C 1.58 0 2 0.02 2.31 0.02 C 2.38 -0.03 2.38 -0.22 2.31 -0.28 C 1.62 -0.31 1.56 -0.34 1.56 -1.09 Z M 1.56 -1.09 "/>
@@ -158,19 +158,19 @@
 <use xlink:href="#glyph-0-6" x="88.168" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="167.576" y="91.568"/>
-<use xlink:href="#glyph-0-16" x="173.364" y="91.568"/>
-<use xlink:href="#glyph-0-15" x="178.274" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="168.517" y="91.568"/>
+<use xlink:href="#glyph-0-16" x="174.305" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="177.334" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="243.352" y="91.568"/>
-<use xlink:href="#glyph-0-16" x="249.14" y="91.568"/>
-<use xlink:href="#glyph-0-15" x="254.051" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="244.293" y="91.568"/>
+<use xlink:href="#glyph-0-16" x="250.081" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="253.11" y="91.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="319.157" y="91.568"/>
-<use xlink:href="#glyph-0-16" x="324.945" y="91.568"/>
-<use xlink:href="#glyph-0-15" x="329.855" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="320.098" y="91.568"/>
+<use xlink:href="#glyph-0-16" x="325.886" y="91.568"/>
+<use xlink:href="#glyph-0-15" x="328.915" y="91.568"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="12.391" y="119.726"/>

@@ -16,7 +16,7 @@ def bonds(c):
     cup(c, x[0], 5.05, 1.1)
     bag(c, x[1], 5.05, 0.8, 0.32, wide=0.95)
     loop(c, x[2], 5.5, 0.75, 0.28)
-    rows = ((3.65, ["bonds along the chain"], ("C–C", "C–C", "C–C"), "ink"), (2.4, ["can pieces of the chain", "move at 20 °C?"], ("no", "in the tangle", "yes"), HOT),
+    rows = ((3.65, ["bonds along the chain"], ("C-C", "C-C", "C-C"), "ink"), (2.4, ["can pieces of the chain", "move at 20 °C?"], ("no", "in the tangle", "yes"), HOT),
             (1.0, ["what holds the piece", "together?"], ("a stopped tangle", "crystals", "ties"), CRYSTAL))
     for y, name, cells, colour in rows:
         c.segment((0.2, y + 0.62), (13.4, y + 0.62), color="light", width=0.7)

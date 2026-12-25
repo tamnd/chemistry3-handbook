@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-06-summary-water-in-air from figs/T1/t1-06-summary-water-in-air.py, function way; fig:vap-summary-water-in-air -->
-<metadata id="m3-figure">{"name": "t1-06-summary-water-in-air", "source": "figs/T1/t1-06-summary-water-in-air.py", "function": "way", "labels": ["fig:vap-summary-water-in-air"], "sha256": "94bc7ce008449a2579aebe43ce908d4032a3c27922a220a98c29940eb7269332", "kind": "graph", "alt": "The line of the vapour pressure of water against the temperature. At the temperature of the air a bar stands under the line. Its filled part shows how much water is there, and the whole bar up to the line shows how much could be there. A dashed line goes from the top of the filled part to the left and meets the line at the dew point."}</metadata>
+<metadata id="m3-figure">{"name": "t1-06-summary-water-in-air", "source": "figs/T1/t1-06-summary-water-in-air.py", "function": "way", "labels": ["fig:vap-summary-water-in-air"], "sha256": "f25c2395b85aa419755e44c67bd4ebde0dc2d727714a6dd4402a9ab7d0ffe939", "kind": "graph", "alt": "The line of the vapour pressure of water against the temperature. At the temperature of the air a bar stands under the line. Its filled part shows how much water is there, and the whole bar up to the line shows how much could be there. A dashed line goes from the top of the filled part to the left and meets the line at the dew point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,7 +80,7 @@
 <path fill="none" stroke-width="0.996" stroke="#1f6fb8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 151.15 -124.9 L 151.15 -192.08 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 307.42 -93.74 L 356.58 -93.74 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 219.52 -125.69 C 220.71 -126.29 221.51 -127.68 221.51 -129.67 L 221.51 -154.49 C 221.51 -156.48 222.31 -157.88 223.5 -158.47 C 222.31 -159.07 221.51 -160.46 221.51 -162.46 L 221.51 -187.27 C 221.51 -189.26 220.71 -190.66 219.52 -191.26 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 252.77 -80.08 C 253.96 -80.68 254.76 -82.07 254.76 -84.06 L 254.76 -131.68 C 254.76 -133.67 255.56 -135.07 256.75 -135.67 C 255.56 -136.27 254.76 -137.66 254.76 -139.65 L 254.76 -187.27 C 254.76 -189.26 253.96 -190.66 252.77 -191.26 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 259.6 -80.08 C 260.79 -80.68 261.59 -82.07 261.59 -84.06 L 261.59 -131.68 C 261.59 -133.67 262.39 -135.07 263.59 -135.67 C 262.39 -136.27 261.59 -137.66 261.59 -139.65 L 261.59 -187.27 C 261.59 -189.26 260.79 -190.66 259.6 -191.26 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#1f6fb8" stroke-miterlimit="10" d="M 154.15 -124.9 C 154.15 -123.23 152.8 -121.89 151.15 -121.89 C 149.49 -121.89 148.14 -123.23 148.14 -124.9 C 148.14 -126.56 149.49 -127.9 151.15 -127.9 C 152.8 -127.9 154.15 -126.56 154.15 -124.9 Z M 154.15 -124.9 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="119.562" y="217.816"/>
@@ -175,16 +175,16 @@
 <use xlink:href="#glyph-0-1" x="237.768" y="162.589"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="256.545" y="134.835"/>
+<use xlink:href="#glyph-0-3" x="263.349" y="134.835"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="261.242" y="134.835"/>
-<use xlink:href="#glyph-0-7" x="265.743" y="134.835"/>
-<use xlink:href="#glyph-0-7" x="269.227" y="134.835"/>
-<use xlink:href="#glyph-0-14" x="272.71" y="134.835"/>
-<use xlink:href="#glyph-0-16" x="275.13" y="134.835"/>
-<use xlink:href="#glyph-0-17" x="279.533" y="134.835"/>
-<use xlink:href="#glyph-0-1" x="281.891" y="134.835"/>
+<use xlink:href="#glyph-0-8" x="268.047" y="134.835"/>
+<use xlink:href="#glyph-0-7" x="272.548" y="134.835"/>
+<use xlink:href="#glyph-0-7" x="276.031" y="134.835"/>
+<use xlink:href="#glyph-0-14" x="279.514" y="134.835"/>
+<use xlink:href="#glyph-0-16" x="281.934" y="134.835"/>
+<use xlink:href="#glyph-0-17" x="286.337" y="134.835"/>
+<use xlink:href="#glyph-0-1" x="288.695" y="134.835"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="313.327" y="61.368"/>
