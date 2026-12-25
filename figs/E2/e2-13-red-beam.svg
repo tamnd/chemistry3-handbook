@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-13-red-beam from figs/E2/e2-13-sensor.py, function beam; fig:trc-beam -->
-<metadata id="m3-figure">{"name": "e2-13-red-beam", "source": "figs/E2/e2-13-sensor.py", "function": "beam", "labels": ["fig:trc-beam"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "drawing", "alt": "Left, a station: air with grains is drawn through a round filter, and the filter with its grey spot lies on a balance that reads 0.24 milligrams more than before. Right, a box: a fan draws grains through a red beam from a lamp, and an eye at the side sees the light that the grains throw to it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-red-beam", "source": "figs/E2/e2-13-sensor.py", "function": "beam", "labels": ["fig:trc-beam"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "drawing", "alt": "Left, a station: air with grains is drawn through a round filter, and the filter with its grey spot lies on a balance that reads 0.24 milligrams more than before. Right, a box: a fan draws grains through a red beam from a lamp, and an eye at the side sees the light that the grains throw to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

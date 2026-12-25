@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="204.28pt" viewBox="0 0 369.09 204.28">
 <!-- figure e2-13-humid-days from figs/E2/e2-13-sensor.py, function humid; fig:trc-humid -->
-<metadata id="m3-figure">{"name": "e2-13-humid-days", "source": "figs/E2/e2-13-sensor.py", "function": "humid", "labels": ["fig:trc-humid"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "Four columns for the ratio of box to station: 0.91 on days with less than 30 percent humidity, 1.45 from 30 to 50 percent, 1.76 from 50 to 70, and 2.11 from 70 percent on. A thin line marks 1. Open marks for the corrected box lie at 0.98 to 1.01 in all four."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-humid-days", "source": "figs/E2/e2-13-sensor.py", "function": "humid", "labels": ["fig:trc-humid"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "graph", "alt": "Four columns for the ratio of box to station: 0.91 on days with less than 30 percent humidity, 1.45 from 30 to 50 percent, 1.76 from 50 to 70, and 2.11 from 70 percent on. A thin line marks 1. Open marks for the corrected box lie at 0.98 to 1.01 in all four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

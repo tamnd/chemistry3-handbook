@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-13-problem-one-week from figs/E2/e2-13-sensor.py, function one_week; fig:trc-problem-one-week -->
-<metadata id="m3-figure">{"name": "e2-13-problem-one-week", "source": "figs/E2/e2-13-sensor.py", "function": "one_week", "labels": ["fig:trc-problem-one-week"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "Eight days from 3 to 10 March 2019 at one place. Station: 6.4, 6.2, 8.5, 9.2, 7.4, 8.0, 14.6, 14.1. Box: 6.7, 4.9, 5.8, 15.9, 11.8, 12.4, 30.9, 22.0. Below, the humidity in the box: 36, 26, 36, 61, 70, 69, 61 and 50 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-one-week", "source": "figs/E2/e2-13-sensor.py", "function": "one_week", "labels": ["fig:trc-problem-one-week"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "graph", "alt": "Eight days from 3 to 10 March 2019 at one place. Station: 6.4, 6.2, 8.5, 9.2, 7.4, 8.0, 14.6, 14.1. Box: 6.7, 4.9, 5.8, 15.9, 11.8, 12.4, 30.9, 22.0. Below, the humidity in the box: 36, 26, 36, 61, 70, 69, 61 and 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
