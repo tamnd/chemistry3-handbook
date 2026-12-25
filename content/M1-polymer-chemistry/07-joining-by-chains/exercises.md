@@ -6,7 +6,7 @@ Unless the text says something else, the flask is the one of this chapter: a thi
 
 ## First steps {#sec:rdc-first-steps}
 
-::: exercise exr:rdc-which-carbon {level=1 kind=mechanism views=true}
+::: exercise exr:rdc-which-carbon {level=1 kind=context views=true}
 **Draw the start.** Propene is $\ce{CH2=CH-CH3}$. A radical R• adds to it. Draw the two products that are possible, with their single electrons. Which one is formed, and why? Then draw a piece of the chain with four units, once as a line of beads with one small bead at each second place, and once with all carbon atoms.
 :::
 
@@ -44,7 +44,7 @@ A Mayo line. The numbers are invented.
 Conversion against time with and without an inhibitor. Computed with the births of the text.
 :::
 
-::: exercise exr:rdc-three-arrows {level=2 kind=mechanism}
+::: exercise exr:rdc-three-arrows {level=2 kind=context}
 **Judge.** A friend has drawn three steps of a chain growth (@fig:rdc-problem-arrows). In each of them one thing is wrong. Find it, and draw the step as it should be. Count the electrons before and after.
 :::
 
