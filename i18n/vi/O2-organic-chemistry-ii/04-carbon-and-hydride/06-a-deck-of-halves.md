@@ -14,6 +14,7 @@ Bạn có một hộp nhỏ đựng các nửa phân tử và một danh sách c
 
 Trước hết hãy viết ra một dự đoán. Bộ bài có bốn bên cho dùng được và sáu bạn phản ứng dùng được, vậy có 24 cặp tốt. Chúng tạo ra bao nhiêu alcohol *khác nhau*: 24, khoảng 20, hay khoảng 12? Tôi đoán là ______.
 
+<!-- chb:allow H003 hexan-1-ol is here only a name on a card of paper; the lab uses no solvent and no liquid -->
 ::: lab lab:gri-deck-of-halves (Mười hai tấm thẻ và tám alcohol) {kind=activity materials=none}
 
 Bài này mất khoảng 40 phút. Bạn cần một tờ giấy dày, một cây bút chì, một cái thước và một cái kéo.
