@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-05-check-where-is-the-mass from figs/M1/m1-05-check-where-is-the-mass.py, function where; fig:flr-check-where-is-the-mass -->
-<metadata id="m3-figure">{"name": "m1-05-check-where-is-the-mass", "source": "figs/M1/m1-05-check-where-is-the-mass.py", "function": "where", "labels": ["fig:flr-check-where-is-the-mass"], "sha256": "6c69c30009dc8f38c993cc5d48c243a305c7f3bfc14bc44b524504792342fc8f", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 300 units for three samples. U has its top of 1.9 percent at 20 units, V one of 0.9 percent at 40 units and W one of 0.4 percent at 100 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-check-where-is-the-mass", "source": "figs/M1/m1-05-check-where-is-the-mass.py", "function": "where", "labels": ["fig:flr-check-where-is-the-mass"], "sha256": "a282c1b2eca2a94a0cea3379d6e00dd614b48542ed8d9cb4b1031be2d064918e", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 300 units for three samples. U has its top of 1.9 percent at 20 units, V one of 0.9 percent at 40 units and W one of 0.4 percent at 100 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -311,6 +311,6 @@
 <use xlink:href="#glyph-1-18" x="91.797" y="94.203"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-19" x="146.008" y="124.74"/>
+<use xlink:href="#glyph-1-19" x="215.948" y="131.085"/>
 </g>
 </svg>

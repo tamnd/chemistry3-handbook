@@ -112,12 +112,20 @@ The number average is $2m$. The marked unit sits in a half whose mean length is 
 
 ## Longer ones
 
+::: hint exr:flr-staircase
+How many ways are there to write $x - 1$ as a sum of three numbers from 0 on? Try $x = 1$, 2 and 3 first, and look for 1, 3 and 6.
+:::
+
 ::: solution exr:flr-staircase
 A box has the volume $p^{i+j+k}$, with $i$, $j$ and $k$ from 0 on. The sum $i + j + k = x - 1$ can be made in $x(x+1)/2$ ways: for $k = 0$ there are $x$ ways, for $k = 1$ there are $x - 1$, and so on down to 1. The cube has the volume $1/(1-p)^3$.
 
 Since $x(x+1) - x = x^2$,
 $$ \sum_x x^2p^{x-1} = \frac{2}{(1-p)^3} - \frac{1}{(1-p)^2} = \frac{1+p}{(1-p)^3}. $$
 For $p = 0.9$ this is $1.9/0.001 = 1900$. The mass average is the sum of $x\,w_x$, so multiply by $(1-p)^2$: this is @eq:flr-mass-average.
+:::
+
+::: hint exr:flr-top-by-slope
+Write $p^{x-1}$ as $\mathrm{e}^{(x-1)\ln p}$ and set the slope to zero. For long chains use $-\ln p \approx (1-p) + (1-p)^2/2$.
 :::
 
 ::: solution exr:flr-top-by-slope
@@ -128,18 +136,34 @@ For small $u = 1 - p$ we have $-\ln p \approx u + u^2/2$. So $-1/\ln p \approx (
 On the logarithmic axis the height is $x\,w_x$, with $2\ln x$ in the place of $\ln x$. The slope $2/x + \ln p$ is zero at $-2/\ln p$.
 :::
 
+::: hint exr:flr-above-a-thousand
+The mass of one gram divided by the mean mass of a chain gives the amount of chains. Then @eq:flr-longer gives the share that is longer.
+:::
+
 ::: solution exr:flr-above-a-thousand
 The mean is 100 units, or 11,316 g/mol. So one gram has $6.022\times10^{23}/11{,}316 = 5.3\times10^{19}$ chains. Longer than 1000 units is $0.99^{1000} = 4.3\times10^{-5}$ of them, and this is $2.3\times10^{15}$ chains. Their share of the mass is $4.3\times10^{-5}\times(1 + 10) = 4.7\times10^{-4}$, or 0.5 mg. A chain of ten times the mean is rare, and still there are more of them in a gram than people on a hundred thousand Earths.
 
 *Test.* For $x = 1$ the formula says $p(2 - p) = 1 - (1-p)^2$. This is one minus the share of the single units.
 :::
 
+::: hint exr:flr-two-bottles
+Equal masses mean equal numbers of units. So each sample gives a number of chains that goes with one over its mean.
+:::
+
 ::: solution exr:flr-two-bottles
-At the start $X_\mathrm{n} = 2/(1/80 + 1/120) = 96$. The mass average is the mean of 159 and 239, that is 199, and Đ is 2.07. The exchange changes neither the number of units nor the number of chains. So the number average stays at 96. The mass average goes to $2\times96 - 1 = 191$. The better sentence is: "The number average does not change, and the mass average falls a little, until the mixture is one Flory crowd." If the chains really became shorter, something else would have cut them, for example water.
+At the start $X_\mathrm{n} = 2/(1/80 + 1/120) = 96$. The mass average is the mean of 159 and 239, that is 199, and Đ is 2.07. The exchange changes neither the number of units nor the number of chains. So the number average stays at 96. The mass average goes to $2\times96 - 1 = 191$. The better sentence is: "The number average does not change, and the mass average falls a little, until the mixture is one Flory crowd." If the chains became much shorter, something else would have cut them, for example water.
+:::
+
+::: hint exr:flr-half-above-hundred
+The most mass is near the number average. Try a mean of 50 units, and then a larger one.
 :::
 
 ::: solution exr:flr-half-above-hundred
 Trial: $p = 0.98$ gives 0.40, and $p = 0.99$ gives 0.73. With 0.985 we have 0.55, with 0.983 it is 0.49, and with 0.9834 it is 0.50. The averages are 60 and 120 units. The number average is a matter of all molecules, and the many short ones pull it down. They do not weigh much.
+:::
+
+::: hint exr:flr-how-many-digits
+The mean of $n$ chains scatters by about the mean divided by $\sqrt n$. One chain needs ten digits.
 :::
 
 ::: solution exr:flr-how-many-digits

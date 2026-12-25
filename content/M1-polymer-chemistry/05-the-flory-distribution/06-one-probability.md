@@ -14,7 +14,7 @@ Flory did not accept it. The *end* reacts, and the end of a long chain is the sa
 The step of thought: many chances, one for each length, or one chance for all. Two years from the arrival at DuPont to the paper with the distribution.
 :::
 
-In October 1936 the paper came out, with the title "Molecular Size Distribution in Linear Condensation Polymers" [@flory1936]. We cite its title and did not read it. The curve is also named after Günter Victor Schulz, and in some books it is the *Schulz–Flory distribution* [@wikipediafloryschulz2026].
+In October 1936 the paper came out, with the title "Molecular Size Distribution in Linear Condensation Polymers" [@flory1936]. We cite its title and did not read it. The curve is also named after Günter Victor Schulz, and in some books it is the *Schulz-Flory distribution* [@wikipediafloryschulz2026].
 
 After the death of Carothers in 1937 Flory worked for two years in Cincinnati. There he took molecules with *three* ends [@wikipediapaulflory2026]. That is the next chapter. In 1974 he received the Nobel Prize in Chemistry "for his fundamental achievements, both theoretical and experimental, in the physical chemistry of the macromolecules" [@nobelflory1974].
 

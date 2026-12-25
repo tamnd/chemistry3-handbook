@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m1-05-error-most-are-average from figs/M1/m1-05-error-most-are-average.py, function error; fig:flr-error-most-are-average -->
-<metadata id="m3-figure">{"name": "m1-05-error-most-are-average", "source": "figs/M1/m1-05-error-most-are-average.py", "function": "error", "labels": ["fig:flr-error-most-are-average"], "sha256": "6036a2f4e8b3c2f2a696132aea93acc8a20dec9bf25f62dc8b732c7ff6a469ba", "kind": "graph", "alt": "Two graphs of the share of the chains against the length from 0 to 150 units, both with a dashed line at the mean of 50. Left, with a cross: a hill with its top at the mean. Right: a curve that has its top at one unit and falls through the mean without a hill."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-error-most-are-average", "source": "figs/M1/m1-05-error-most-are-average.py", "function": "error", "labels": ["fig:flr-error-most-are-average"], "sha256": "aeda0f5f5d6a9f43d838051e3027843792de526d115db07688eb1e705f56e1ca", "kind": "graph", "alt": "Two graphs of the share of the chains against the length from 0 to 150 units, both with a dashed line at the mean of 50. Left, with a cross: a hill with its top at the mean. Right: a curve that has its top at one unit and falls through the mean without a hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,10 +249,10 @@
 <use xlink:href="#glyph-1-9" x="162.33" y="64.724"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-17" x="80.938" y="152.303"/>
-<use xlink:href="#glyph-1-1" x="88.002" y="152.303"/>
-<use xlink:href="#glyph-1-11" x="92" y="152.303"/>
-<use xlink:href="#glyph-1-2" x="96.086" y="152.303"/>
+<use xlink:href="#glyph-1-17" x="50.216" y="64.724"/>
+<use xlink:href="#glyph-1-1" x="57.28" y="64.724"/>
+<use xlink:href="#glyph-1-11" x="61.277" y="64.724"/>
+<use xlink:href="#glyph-1-2" x="65.363" y="64.724"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="208.912" y="166.719"/>

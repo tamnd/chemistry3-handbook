@@ -55,6 +55,6 @@ Forty digits from another page.
 ::: check chk:flr-cut-at-each-nine
 1. Cut the digits of @fig:flr-check-count-from-digits after each 9. Which lengths do you get? What is the mean of the complete chains?
 2. You want chains for a conversion of 80 percent. Which digits end a chain?
-3. The last chain was very long. Does this change the chance that the next one is short?
+3. The last chain had 60 units. Does this change the chance that the next one is short?
 4. Two friends each draw one chain. One has 3 units, and the other one has 41. Who made a mistake?
 :::

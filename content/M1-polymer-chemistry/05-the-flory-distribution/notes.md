@@ -5,7 +5,7 @@ title: Notes
 ## Three names for one curve
 
 ::: note {for=history}
-Books call the distribution of this chapter the *Flory distribution*, the *Schulz–Flory distribution* or the *most probable distribution*. In mathematics it is the geometric distribution, and it is much older than polymers. It counts the throws until the first six comes. The third name is the word of statistics for the state that can be reached in the largest number of ways. Volume P6 counts such ways for particles and their energies.
+Books call the distribution of this chapter the *Flory distribution*, the *Schulz-Flory distribution* or the *most probable distribution*. In mathematics it is the geometric distribution, and it is much older than polymers. It counts the throws until the first six comes. The third name is the word of statistics for the state that can be reached in the largest number of ways. Volume P6 counts such ways for particles and their energies.
 
 Flory's paper of 1936 is about chains that grow in steps [@flory1936]. The same curve comes out for chains that grow at one end, when each step has the same chance to be the last one. Then $p$ is not a conversion.
 :::
@@ -27,7 +27,7 @@ Flory's paper of 1936 is about chains that grow in steps [@flory1936]. The same 
 
 ## Other books
 
-Many books write $x$ or $i$ for the length, and $w_i$ and $n_i$ or $x_i$ for the shares. Our $N_x$ is a share and not a number of chains. Some books use $\alpha$ or $q$ for our $p$. The mass average is the *weight average* there. The dispersity had the name *polydispersity index*, PDI, for a long time.
+Many books write $x$ or $i$ for the length, and $w_i$ and $n_i$ or $x_i$ for the shares. Our $N_x$ is a share and not a count of chains. Some books use $\alpha$ or $q$ for our $p$. The mass average is the *weight average* there. The dispersity had the name *polydispersity index*, PDI, for a long time.
 
 ## Talk about it
 

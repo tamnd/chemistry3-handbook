@@ -10,8 +10,8 @@ from chb.figlib import FULL, figure
 def both(c):
     page(c, FULL, 3.6)
     p = 0.98
-    f = graph(c, (0, 300), (0, 2), (1.2, 5.2, 12.6, 8.4), range(0, 301, 50), [0, 1, 2], "", "share of the chains, percent")
-    g = graph(c, (0, 300), (0, 0.8), (1.2, 1.25, 12.6, 4.2), range(0, 301, 50), [0, 0.4, 0.8], "length, units", "share of the mass, percent")
+    f = graph(c, (0, 300), (0, 2), (1.2, 5.65, 12.6, 8.4), range(0, 301, 50), [0, 1, 2], "", "share of the chains, percent")
+    g = graph(c, (0, 300), (0, 0.8), (1.2, 1.25, 12.6, 3.95), range(0, 301, 50), [0, 0.4, 0.8], "length, units", "share of the mass, percent")
     c.path([f(x, 100 * num(p, x)) for x in range(1, 301)], color=ONE, width=1.9)
     c.path([g(x, 100 * share(p, x)) for x in range(1, 301)], color=TWO, width=1.9)
     c.segment(f(50, 0), f(50, 2), color=GREY, width=1.1, dash="dashed")

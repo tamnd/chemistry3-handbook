@@ -8,7 +8,7 @@ title: Chance with digits
 
 Can you make a sample of polymer chains with a page of digits? And how far is your sample from the law?
 
-::: lab lab:flr-chance-with-digits (Chance with digits) {kind=data materials=none}
+::: lab lab:flr-chance-with-digits (Chance with digits) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 @fig:flr-lab-digits-sheet has 1000 digits in 20 rows. Each digit is one unit. The rows belong together: the end of a row goes on in the next one.
 
