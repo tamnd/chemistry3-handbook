@@ -1,0 +1,11 @@
+key: goinstall2026
+type: web
+title: "Download and install"
+publisher: The Go Project
+year: 2026
+url: https://go.dev/doc/install
+accessed: 2026-12-24
+open: true
+note: "The steps to install Go on Linux, on a Mac and on Windows, and how to see that it works. The download page go.dev/dl gave the newest version and the oldest systems."
+uses:
+  F5/00: "The table of the first hour: which file, what to open, and the command go version."

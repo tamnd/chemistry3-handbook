@@ -1,0 +1,15 @@
+key: santoscarballal2015
+type: article
+authors: [David Santos-Carballal, Alberto Roldan, Ricardo Grau-Crespo, Nora H. de Leeuw]
+title: "First-principles study of the inversion thermodynamics and electronic structure of FeM2X4 (thio)spinels (M = Cr, Mn, Co, Ni; X = O, S)"
+journal: Physical Review B
+volume: 91
+pages: "195106"
+year: 2015
+doi: 10.1103/PhysRevB.91.195106
+url: https://arxiv.org/abs/1504.00268
+accessed: 2026-12-24
+open: true
+note: "Read as the accepted manuscript on arXiv. It lists the preference of ions for six oxygen, among them 195.4 kJ/mol for chromium(III) and 95.4 for nickel(II)."
+uses:
+  I2/07: "Values for the preference of an octahedral hole, and the sentence that no single factor accounts for the place of the ions."

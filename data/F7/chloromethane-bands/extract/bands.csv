@@ -1,0 +1,7 @@
+molecule,group,row,wavenumber_cm-1,motion
+CH3Cl,C3v,A1,2966,CH3 s-stretch
+CH3Cl,C3v,A1,1355,CH3 s-deform
+CH3Cl,C3v,A1,732,CCl stretch
+CH3Cl,C3v,E,3042,CH3 d-stretch
+CH3Cl,C3v,E,1455,CH3 d-deform
+CH3Cl,C3v,E,1015,CH3 rock

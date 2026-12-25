@@ -260,6 +260,38 @@ factor by which a true curve of fall-off lies below the law of Lindemann: hệ s
 the same factor at the centre of the fall-off: cũng hệ số ấy ở giữa vùng suy giảm
 swings of a spring in one second: số dao động của một lò xo trong một giây
 
+# P5 Molecular Spectroscopy
+
+wavenumber: số sóng
+energy of a shaking state divided by hc: năng lượng của một trạng thái dao động chia cho hc
+energy of a turning state divided by hc: năng lượng của một trạng thái quay chia cho hc
+brightness of a light: cường độ của một chùm sáng
+number of falls of a lifted molecule in one second: số lần một phân tử ở mức cao tự trở về mức thấp trong một giây
+cross section of a molecule for light: tiết diện của một phân tử đối với ánh sáng
+energy of one molecule: năng lượng của một phân tử
+life of a state: thời gian sống của một trạng thái
+bond length: độ dài liên kết
+number of the turning state: số thứ tự của trạng thái quay
+share of the turn around the axis: phần quay quanh trục
+rotational constant as a wavenumber: hằng số quay, viết dưới dạng số sóng
+stretching constant of a turning molecule: hằng số giãn của phân tử đang quay
+number of the shaking state: số thứ tự của trạng thái dao động
+speed of a molecule: tốc độ của một phân tử
+stiffness of a bond: độ cứng của liên kết
+first constant of a real spring: hằng số thứ nhất của lò xo thực
+second constant of a real spring: hằng số thứ hai của lò xo thực
+depth of a valley from its floor: độ sâu của giếng thế tính từ đáy
+depth of a valley from the lowest state: độ sâu của giếng thế tính từ trạng thái thấp nhất
+loss of the rotational constant in one step of the shaking: phần hằng số quay mất đi khi dao động lên một bậc
+coupling of two states as a wavenumber: độ ghép của hai trạng thái, viết dưới dạng số sóng
+mean number of steps after a vertical jump: số bậc trung bình sau một bước nhảy thẳng đứng
+oscillator strength: lực dao động tử
+full width of a line at half of its height: bề rộng toàn phần của vạch ở nửa chiều cao
+ionization energy of one molecule: năng lượng ion hoá của một phân tử
+energy of motion of an electron that leaves: động năng của electron bay ra
+difference of the two ways in the machine: hiệu hai quãng đường ánh sáng trong máy
+optical depth at one wavenumber: độ sâu quang học tại một số sóng
+
 # P7 Electrochemistry
 
 conductivity: độ dẫn điện
@@ -412,6 +444,20 @@ number of the steady voltage of a quadrupole: thông số điện áp không đ�
 number of the swinging voltage of a quadrupole: thông số điện áp dao động của bộ lọc tứ cực
 selectivity coefficient of an electrode: hệ số chọn lọc của điện cực
 distribution ratio between two liquids: tỉ số phân bố giữa hai chất lỏng
+reading in the dark: số đọc trong bóng tối
+yield of a detector, the share of the photons that it counts: hiệu suất của đầu dò, phần photon mà đầu dò đếm được
+photons in one second: số photon trong một giây
+electric current of a detector: cường độ dòng điện của đầu dò
+number of bits of a converter: số bit của bộ chuyển đổi
+range of a converter: khoảng đo của bộ chuyển đổi
+step of a converter: bậc của bộ chuyển đổi
+value in a picture, from 0 to 255: giá trị trong ảnh, từ 0 đến 255
+share of the largest amount of light that the file can show: phần của lượng ánh sáng lớn nhất mà tệp ảnh có thể ghi
+white share of the width of a field with stripes: phần trắng trong bề rộng của một ô kẻ sọc
+share of the light that printed ink gives back: phần ánh sáng mà mực in phản xạ lại
+share of light that a field with stripes sends, against the white field: phần ánh sáng mà một ô kẻ sọc gửi đi so với ô trắng
+length by which ink runs over an edge: độ dài mà mực lem qua mép
+length after which the stripes repeat: độ dài mà sau đó các sọc lặp lại
 
 # I1 Main Group Chemistry
 
@@ -599,10 +645,22 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
+sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng trên các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
+mean energy of one mole above its lowest level: năng lượng trung bình của một mol tính từ mức thấp nhất
+share of the molecules that have changed: tỉ phần phân tử đã biến đổi
+temperature of the one step of a crystal: nhiệt độ ứng với bậc duy nhất của tinh thể
+highest frequency of the count: tần số cao nhất trong phép đếm
+number of the tones up to a frequency: số dao động riêng tính đến một tần số
+mean speed of sound in a crystal: tốc độ âm trung bình trong tinh thể
+factor of the heat of the electrons: hệ số nhiệt dung của electron
+number of half waves along one edge: số nửa sóng dọc theo một cạnh
+heat capacity of one gram of the salt water: nhiệt dung của một gam nước muối
+heat capacity of one gram of the salt: nhiệt dung của một gam muối
 sum over the levels with even J: tổng trên các mức có J chẵn
 sum over the levels with odd J: tổng trên các mức có J lẻ
 share of the para molecules: tỉ phần phân tử para
 spin of a nucleus: spin của hạt nhân
+ways for each molecule of a crystal: số cách cho mỗi phân tử trong tinh thể
 
 # F6 History of Chemistry to 1945
 
@@ -724,6 +782,43 @@ number of atoms in a molecular graph: số nguyên tử trong một đồ thị 
 number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
 number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
 number of rings in a molecular graph: số vòng trong một đồ thị phân tử
+pair distribution function: hàm phân bố cặp
+size of the change of a wave at an atom: độ lớn của sự đổi sóng tại một nguyên tử
+structure factor of a liquid: thừa số cấu trúc của chất lỏng
+number of neighbours up to the distance R: số phân tử lân cận trong khoảng cách R
+energy of all pairs of a liquid: năng lượng của mọi cặp trong chất lỏng
+potential of mean force: thế của lực trung bình
+
+# O3 Physical Organic Chemistry
+
+acidity function: hàm acid
+observed rate constant with one partner in excess: hằng số tốc độ quan sát khi một chất rất dư
+substituent constant: hằng số nhóm thế
+reaction constant: hằng số phản ứng
+rate constant with light hydrogen: hằng số tốc độ với hydrogen nhẹ
+rate constant with heavy hydrogen: hằng số tốc độ với hydrogen nặng
+nucleophilicity: tính nucleophile
+slope of a nucleophile: độ dốc của tác nhân nucleophile
+electrophilicity: tính electrophile
+rate constant at the limit of diffusion: hằng số tốc độ ở giới hạn khuếch tán
+ionising power of a solvent: khả năng ion hoá của dung môi
+response of a substrate to the ionising power: độ nhạy của chất phản ứng với khả năng ion hoá
+rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid yếu làm xúc tác
+slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
+slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
+effective molarity: nồng độ mol hiệu dụng
+
+# P6 Chapter 13
+
+price of a pair of neighbours in units of kT: giá của một cặp láng giềng tính theo kT
+temperature of the change of a grid: nhiệt độ chuyển của mạng
+factor of a full place: thừa số của một chỗ đầy
+bonus of a pair of full neighbours: phần thưởng của một cặp láng giềng đầy
+factor for the start of a wound piece: thừa số cho chỗ bắt đầu một đoạn xoắn
+factor for one more wound link: thừa số cho thêm một mắt xoắn
+links in a wound piece: số mắt trong một đoạn xoắn
+links of a thread that can wind up: số mắt của sợi có thể xoắn
+number of squares of a grid: số ô của mạng
 
 # M1 Polymer Chemistry
 

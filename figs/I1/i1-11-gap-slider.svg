@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure i1-11-gap-slider from figs/I1/i1-11-colours-and-gaps.py, function gap_slider; fig:hal-gap-slider -->
-<metadata id="m3-figure">{"name": "i1-11-gap-slider", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "gap_slider", "labels": ["fig:hal-gap-slider"], "sha256": "25dd80bea47b21e5f8def1d41b79f752b809018675ababfc1d54d1598e89508f", "kind": "graph", "alt": "Four rows for gaps of 4.0, 3.1, 2.6 and 2.25 eV. In each row a hill over the strip of visible light shows which light is taken, and a bulb at the end of the row shows what is left: colourless, yellow, orange and violet."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-gap-slider", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "gap_slider", "labels": ["fig:hal-gap-slider"], "sha256": "d34e9e444124760326fbc2849d27ecb5df28470e10c548732a420c32e0a3b78b", "kind": "graph", "alt": "Four rows for gaps of 4.0, 3.1, 2.6 and 2.25 eV. In each row a hill over the strip of visible light shows which light is taken, and a bulb at the end of the row shows what is left: colourless, yellow, orange and violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
