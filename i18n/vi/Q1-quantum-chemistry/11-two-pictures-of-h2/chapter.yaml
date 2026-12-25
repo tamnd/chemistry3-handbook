@@ -1,0 +1,11 @@
+title: Hai bức tranh của H₂
+budget: 42
+concepts: [valence-bond-theory, configuration-interaction]
+figures: [q1-11-opening-two-books, q1-11-three-views-h2, q1-11-four-terms, q1-11-both-on-the-plane, q1-11-half-ionic-at-any-distance, q1-11-check-terms, q1-11-one-at-each-atom, q1-11-exchange-makes-the-depth, q1-11-what-changes-places, q1-11-curve-of-each-picture, q1-11-let-both-shrink, q1-11-check-which-picture, q1-11-apart-one-fails, q1-11-where-are-they-when-far, q1-11-the-price-of-an-ion, q1-11-check-far-apart, q1-11-second-function, q1-11-mixing-weights, q1-11-both-roads-meet, q1-11-mix-by-hand, q1-11-small-table-of-weights, q1-11-check-equal-functions, q1-11-five-curves, q1-11-what-is-still-missing, q1-11-triplet-only-rises, q1-11-hand-of-hydrogen, q1-11-check-depths, q1-11-data-lab-five-functions, q1-11-error-switching-electrons, q1-11-error-resonance-of-pictures, q1-11-error-one-picture-is-right, q1-11-problem-lih, q1-11-problem-hydrogen-of-two-kinds, q1-11-problem-dihydrogen-in-carbon, q1-11-summary-two-pictures]
+sims: []
+data: [h2-five-functions, pachucki-2010]
+sources: [shaik2021, heitler1927, sax2015, pachucki2010, jamescoolidge1933, linstrom2026, kramida2024, codata2022, xue2020, wikipediaspinisomers2026, atkins2016]
+source: content/Q1-quantum-chemistry/11-two-pictures-of-h2/chapter.yaml
+source_hash: f4ccd6e2
+translator: agent:vi-2026-12
+reviewed_by: ""

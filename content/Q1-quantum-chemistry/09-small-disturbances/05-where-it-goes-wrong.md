@@ -54,14 +54,14 @@ Is this bad luck with some coefficients? No. It tells the truth about the atom. 
 Chapter 8 had two electrons at one nucleus. Without the push between them each electron has $-Z^2/2$, and both together have $-Z^2$ hartree. Take the push as the disturbance. The first order is its average in the undisturbed state, and Chapter 8 computed it: $\tfrac58Z$.
 
 For helium the push is no small thing. It adds 1.25 hartree to −4. Is there a member of the family where it *is* small? The pull of the nucleus grows with $Z^2$ and the push with $Z$. So for a large charge the push matters less and less. All members of the family have one series,
-$$ \frac{E}{E_\mathrm{h}} = -Z^2 + \tfrac58Z - 0.1577 + \frac{0.0087}{Z} + \cdots $$ {#eq:nud-family}
+$$ \frac{E}{E_\mathrm{h}} = -Z^2 + \tfrac58Z - \qty{0.1577}{} + \frac{\qty{0.0087}{}}{Z} + \cdots $$ {#eq:nud-family}
 The third number is the second order. It does not depend on $Z$, because the square of the coupling and the gap both grow with $Z^2$. It takes a long sum to find it. We computed it with 50 functions.
 
 ::: example ex:nud-ions-of-helium (Three terms and a pencil)
 *How much energy takes the first electron out of helium, and out of the ions Li⁺ and Be²⁺?*
 
 *After the loss* one electron is left, with $-Z^2/2$. So the ionization energy is
-$$ E_\mathrm{i} = \tfrac12Z^2 - \tfrac58Z + 0.1577. $$
+$$ E_\mathrm{i} = \tfrac12Z^2 - \tfrac58Z + \qty{0.1577}{}. $$
 
 *Helium, $Z = 2$.* $2 - 1.25 + 0.1577 = 0.9077$ hartree, or 24.70 eV. Measured: 24.59 eV.
 

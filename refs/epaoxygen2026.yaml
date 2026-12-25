@@ -1,0 +1,11 @@
+key: epaoxygen2026
+type: web
+title: "Dissolved Oxygen"
+publisher: "U.S. Environmental Protection Agency, CADDIS"
+year: 2026
+url: "https://www.epa.gov/caddis/dissolved-oxygen"
+accessed: 2026-12-24
+open: true
+note: "When fish die for lack of oxygen, how they behave before it, and which species need more."
+uses:
+  E2/08: "Dead fish before sunrise, and fish that gulp at the surface."

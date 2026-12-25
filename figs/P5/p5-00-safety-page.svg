@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.91pt" viewBox="0 0 378.1 182.91">
-<!-- figure p5-00-safety-page from figs/P5/p5-00-safety-page.py, function eight; no label -->
-<metadata id="m3-figure">{"name": "p5-00-safety-page", "source": "figs/P5/p5-00-safety-page.py", "function": "eight", "labels": [], "sha256": "c3e9644b5b834f65d487066d1dd8081615c0dcaf0f783fa37676b44cada7e9db", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person behind a table. The sun and a pointer with a red beam, crossed out. A box with a slit, and a covered lamp half a metre away. A leaf that lies at the slit of the box. A thick glass on a folded towel, with a wooden spoon beside it. A steel bottle for gas, crossed out. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
+<!-- figure p5-00-safety-page from figs/P5/p5-00-safety-page.py, function eight; fig:p5-safety-page -->
+<metadata id="m3-figure">{"name": "p5-00-safety-page", "source": "figs/P5/p5-00-safety-page.py", "function": "eight", "labels": ["fig:p5-safety-page"], "sha256": "c3e9644b5b834f65d487066d1dd8081615c0dcaf0f783fa37676b44cada7e9db", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person behind a table. The sun and a pointer with a red beam, crossed out. A box with a slit, and a covered lamp half a metre away. A leaf that lies at the slit of the box. A thick glass on a folded towel, with a wooden spoon beside it. A steel bottle for gas, crossed out. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

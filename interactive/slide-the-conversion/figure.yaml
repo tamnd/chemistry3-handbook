@@ -1,0 +1,47 @@
+# M1, chapter 4. 200 units with two ends each. The slider sets the links; a fixed list of draws says which two chains join, so more links only add to the same
+# crowd. No rings. The mean is 200 divided by the molecules, and that is the Carothers equation. The still picture is figs/M1/m1-04-length-against-conversion.py.
+inputs:
+  - key: done
+    label: {en: "Conversion, percent of the ends", vi: "Độ chuyển hoá, phần trăm số đầu"}
+    min: 0
+    max: 99.5
+    step: 0.5
+    start: 80
+readout:
+  - key: left
+    label: {en: "Molecules left of 200", vi: "Số phân tử còn lại trong 200"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean length, units", vi: "Độ dài trung bình, mắt"}
+    digits: 1
+  - key: longest
+    label: {en: "Longest chain, units", vi: "Mạch dài nhất, mắt"}
+    digits: 0
+say:
+  start:
+    en: "No link yet. Each unit is a molecule of its own."
+    vi: "Chưa có liên kết nào. Mỗi mắt là một phân tử riêng."
+  short:
+    en: "Most ends have found a partner soon, and the chains are still short."
+    vi: "Nhiều đầu đã tìm được bạn, mà các mạch vẫn còn ngắn."
+  wall:
+    en: "Now each step of the slider removes few molecules and adds much length."
+    vi: "Giờ mỗi nấc trượt chỉ bớt vài phân tử mà mạch dài thêm nhiều."
+  one:
+    en: "One chain is left. This crowd is too small for a longer one."
+    vi: "Chỉ còn một mạch. Đám đông này quá nhỏ để có mạch dài hơn."
+checks:
+  - in: {done: 0}
+    out: {left: 200, mean: 1, longest: 1, say: start}
+  - in: {done: 50}
+    out: {left: 100, mean: 2, longest: 8, say: short}
+  - in: {done: 80}
+    out: {left: 40, mean: 5, longest: 16, say: short}
+  - in: {done: 90}
+    out: {left: 20, mean: 10, longest: 23, say: wall}
+  - in: {done: 95}
+    out: {left: 10, mean: 20, longest: 40, say: wall}
+  - in: {done: 97.5}
+    out: {left: 5, mean: 40, longest: 102, say: wall}
+  - in: {done: 99.5}
+    out: {left: 1, mean: 200, longest: 200, say: one}
