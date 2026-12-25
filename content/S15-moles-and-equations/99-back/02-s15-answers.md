@@ -8,7 +8,7 @@ Here are the answers to the ten questions of @sec:s15-are-you-ready and the solu
 
 1. Two carbon, four hydrogen and two oxygen atoms. The formula writes them in groups, and you add them up.
 2. One magnesium, two oxygen and two hydrogen atoms. The small 2 counts for all that is inside the bracket.
-3. One atom has 12.01 u in the mean. Natural carbon is a mixture: most atoms have the mass 12 u, and about one in a hundred has 13 u.
+3. One atom has 12.01 u on average. Natural carbon is a mixture: most atoms have the mass 12 u, and about one in a hundred has 13 u.
 4. Four, because $4 \times 4.00 = 16.00$.
 5. The ions $\ce{Na+}$ and $\ce{Cl-}$. There is no molecule: each ion has six neighbours of the other kind, and none of them belongs only to it.
 6. $2.5 \times 10^6$ and $4 \times 10^{-4}$.

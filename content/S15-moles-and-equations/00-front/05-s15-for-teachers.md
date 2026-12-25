@@ -12,7 +12,7 @@ Read the numbers as chapter and section: 4.2 is Section 2 of Chapter 4. For Viet
 | :-------------------------------------- | :-------- | :--------------- | :----------------- |
 | the mole, molar mass | lesson 3 | 4.3.2.1 | 2.1 to 3.3 |
 | density of a gas against another gas | lesson 3 | none | 4.2, 10.3 |
-| one mole of gas has 24.79 L | lesson 3 | 4.3.5 | 10.1, 10.2 |
+| the volume of one mole of gas | lesson 3 | 4.3.5 | 10.1, 10.2, 10.4 |
 | solutions, percent and moles in a litre | lesson 4 | 4.3.2.5, 4.3.4 | 9.1, 9.2 |
 | make a solution, dilute it | lesson 4 | 4.3.4 | 9.2, 9.3 |
 | solubility | lesson 4 | none | not here |
@@ -26,7 +26,9 @@ Read the numbers as chapter and section: 4.2 is Section 2 of Chapter 4. For Viet
 | atom economy | none | 4.3.3.2 | 8.4 |
 | sums of a titration | a later grade | 4.3.4 | 11.1 to 11.4 |
 
-"None" says that we did not find the topic in the pages that we read. We did not read part 4.3.5 of the English list, so the line on the volume of a gas names only its number. Solubility is left to Volume S16 on purpose.
+"None" says that we did not find the topic in the pages that we read. Solubility is left to Volume S16 on purpose.
+
+Take care with the volume of a gas. The lessons in Viet Nam and this book use 24.79 L, for 25 °C and 1 bar. The examination in England uses 24 dm³, for 20 °C and 1 atmosphere [@aqa2019]. It asks for this only in the higher tier of the course that has chemistry as its own subject. Both are right, each for its own state: with the rule of @sec:lit-three-numbers the second one is 24.05 L, and the examination rounds it. A class in England should compute with 24 dm³.
 
 ## A map and no triangle
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s15-99-map from figs/S15/s15-99-map.py, function draw; fig:s15-map -->
-<metadata id="m3-figure">{"name": "s15-99-map", "source": "figs/S15/s15-99-map.py", "function": "draw", "labels": ["fig:s15-map"], "sha256": "d354acac905b1b8282c35dfcecabf3332da932ed899675821e1e736dd4039da6", "kind": "map", "alt": "A card with a dashed border. On top the moles in the middle. To the left the mass: times M, divided by M. To the right the number of particles: times and divided by the Avogadro constant. Below on the left the volume of a gas: times and divided by the molar volume. Below on the right the volume of a solution: divided and times the concentration c. Under a line the way through an equation: grams of A, divided by M of A, moles of A, times the large number of B over the large number of A, moles of B, times M of B, grams of B."}</metadata>
+<metadata id="m3-figure">{"name": "s15-99-map", "source": "figs/S15/s15-99-map.py", "function": "draw", "labels": ["fig:s15-map"], "sha256": "6ad1c8a96c0e576c6c6b8ac1595571d7aed85fbe85c30a1bde5d32f837795f89", "kind": "map", "alt": "A card with a dashed border. On top the moles in the middle. To the left the mass: times M, divided by M. To the right the number of particles: times and divided by the Avogadro constant. Below on the left the volume of a gas: times and divided by the molar volume. Below on the right the volume of a solution: divided and times the concentration c. Under a line the way through an equation: grams of A, divided by M of A, moles of A, times the large number of B over the large number of A, moles of B, times M of B, grams of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -392,13 +392,13 @@
 <use xlink:href="#glyph-2-1" x="148.793" y="80.026"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-4" x="106.249" y="65.086"/>
+<use xlink:href="#glyph-1-4" x="100.284" y="65.086"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-6" x="113.529" y="65.086"/>
+<use xlink:href="#glyph-1-6" x="107.563" y="65.086"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-1" x="118.078" y="66.964"/>
+<use xlink:href="#glyph-2-1" x="112.112" y="66.964"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-4" x="248.943" y="65.227"/>

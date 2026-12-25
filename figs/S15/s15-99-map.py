@@ -31,7 +31,7 @@ def draw(c):
         c.arrow((p1[0] - u, p1[1] - v), (p0[0] - u, p0[1] - v), color=MARK, width=1.1)
         m = ((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2)
         for sign, t in ((1, there), (-1, back)):
-            c.label((m[0] + u * sign * 1.3, m[1] + v * sign * 1.3), t, pos="right" if u * sign > 0 else "left", gap=3, color=MARK)
+            c.label((m[0] + u * sign * 1.3, m[1] + v * sign * 1.3), t, pos="right" if u * sign > 0 else "left", gap=9 if "V_" in t and sign < 0 else 3, color=MARK)
     words(c, 3.2, y - 3.72, r"25 °C and 1 bar: $V_\mathrm{m} = 24.79$ L/mol", color="mutedtext")
     words(c, 10.2, y - 3.72, r"$c$ in mol/L", color="mutedtext")
     line = y - 4.1

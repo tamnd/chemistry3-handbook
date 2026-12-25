@@ -30,7 +30,7 @@ Three things decide if your result is good.
 - **A slow swirl.** It drives the gas out of the liquid, and no drop flies.
 - **Ten minutes of patience,** and a second cup with only vinegar in it. This blank tells you how much went away as vapour.
 
-If your scale carries only 100 g, take half of everything: 2.5 g of soda and 50 mL of vinegar. Then half of your number is the right promise.
+If your scale carries only 100 g, take half of everything: 2.5 g of soda, and 50 mL of vinegar in each cup. Then half of your number is the right promise.
 
 After step 3 of the lab you know the mass of your soda to 0.01 g. Do the sum once more with this mass and with three digits. Then weigh, take off what the blank has lost, and write the two numbers side by side.
 

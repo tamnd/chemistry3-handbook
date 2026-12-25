@@ -12,7 +12,7 @@ You can go through this book on a short way or on a long one. The short way has 
 One chapter with both ways. The short way takes the opening, the first part of each section, the home lab, the summary and the problems with one star. The long way takes everything. A part that belongs only to the long way has "One step further" in its head.
 :::
 
-"One step further" stands at the head of a part, of a section or of a whole chapter, as in @fig:s15-two-ways. When you see it, you may turn the pages to the next section. You lose no word that the short way uses later. Three places are for the long way as a whole: the last part of @sec:two-ways-to-iron, all of @sec:how-the-width-travels, and all of Chapter 11.
+"One step further" stands at the head of a part, of a section or of a whole chapter, as in @fig:s15-two-ways. When you see it, you may turn the pages to the next section. You lose no word that the short way uses later. Three places are for the long way as a whole: all of @sec:two-ways-to-iron, all of @sec:how-the-width-travels, and all of Chapter 11.
 
 ## The way through the book
 

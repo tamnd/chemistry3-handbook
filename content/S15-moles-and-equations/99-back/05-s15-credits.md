@@ -14,6 +14,8 @@ These pictures are not ours, and each keeps its own licence. We cut some of them
 | :---------------------------------- | :---------------------------------- | :------------ |
 | the ball of silicon | National Institute of Standards and Technology | public domain |
 | one mole in a beaker | GloriaBo | CC BY-SA 4.0 |
+| copper sulfate, blue, with its water | Benjah-bmm27 | public domain |
+| copper sulfate, white, without water | W. Oelen | CC BY-SA 3.0 |
 | the hall of the congress in Karlsruhe | unknown, from a book of Edmund Sander, 1911 | public domain |
 | Stanislao Cannizzaro | unknown, from a journal of 1906, scanned by Armin Kübelbeck | public domain |
 | the flask with one mark | Lucasbosch | CC BY-SA 3.0 |

@@ -19,7 +19,7 @@ def f(c):
     c.text((8.45, 5.2), STRUT + "then weigh", pos="right", gap=0)
     c.path([(0.6, 0.35), (5.3, 0.35), (5.3, 4.1), (4.75, 4.65), (0.6, 4.65)], closed=True, width=1.0, fill="white")
     c.path([(5.3, 4.1), (4.75, 4.1), (4.75, 4.65)], width=0.8)
-    c.text((0.85, 4.15), STRUT + "So much gas will go:", pos="right", gap=0)
+    c.text((0.85, 4.15), STRUT + "This much gas will leave:", pos="right", gap=0)
     for v, name, unit in ((3.2, "my number", "g"), (2.2, "the date", ""), (1.2, "my name", "")):
         c.text((0.85, v), STRUT + name, pos="right", gap=0, color="mutedtext")
         c.segment((2.75, v - 0.16), (4.6, v - 0.16), width=0.7)

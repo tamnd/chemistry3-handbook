@@ -48,4 +48,4 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | equivalence point | the moment when the two amounts fit each other as in the equation | @sec:count-one-thing-with-another | điểm tương đương |
 | end point | the moment when *you see* the colour change | @sec:the-burette | điểm cuối |
 | significant digits | the digits that the measurement gives you | @sec:how-many-digits | chữ số có nghĩa |
-| give or take | how far the true value may lie from your number | @sec:the-width-of-a-reading | |
+| give or take | how far the true value may lie from your number | @sec:the-width-of-a-reading | cộng trừ |
