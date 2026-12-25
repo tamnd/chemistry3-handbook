@@ -1,0 +1,15 @@
+key: schottky1918
+type: article
+authors:
+  - "Walter Schottky"
+title: "Über spontane Stromschwankungen in verschiedenen Elektrizitätsleitern"
+journal: "Annalen der Physik"
+volume: "362"
+number: "23"
+year: 1918
+pages: "541-567"
+doi: "10.1002/andp.19183622304"
+open: false
+note: "We saw the title, the author and the year in the register OpenAlex, and did not read the paper."
+uses:
+  A3/02: "Who described the shot noise first, and when."

@@ -1,0 +1,42 @@
+title: "Noise"
+budget: 42
+concepts: [noise, signal-to-noise-ratio, shot-noise, flicker-noise, dark-current, drift, averaging]
+figures:
+  - a3-02-opening-last-digit
+  - a3-02-look-here-first
+  - a3-02-rain-on-two-roofs
+  - a3-02-counts-as-bars
+  - a3-02-noise-against-count
+  - a3-02-picture-in-the-dark
+  - a3-02-three-views-noise
+  - a3-02-check-how-much-light
+  - a3-02-noise-in-each-box
+  - a3-02-dark-current-with-heat
+  - a3-02-electrons-in-a-warm-wire
+  - a3-02-three-records
+  - a3-02-mains-in-the-signal
+  - a3-02-noise-by-frequency
+  - a3-02-check-which-noise
+  - a3-02-mean-of-sixteen
+  - a3-02-why-the-root
+  - a3-02-scans-add-up
+  - a3-02-price-of-a-digit
+  - a3-02-check-mean-of-means
+  - a3-02-lamp-in-the-morning
+  - a3-02-two-errors-cross
+  - a3-02-blank-sample-blank
+  - a3-02-two-beams
+  - a3-02-real-baseline
+  - a3-02-check-a-chart
+  - a3-02-smoothing-eats-a-peak
+  - a3-02-chopped-light
+  - a3-02-lab-grey-card
+  - a3-02-lab-twenty-means
+  - a3-02-misconception-always-repeat
+  - a3-02-summary-shrinks-or-grows
+  - a3-02-problem-two-detectors
+  - a3-02-problem-drift-hour
+  - a3-02-answer-drift-hour
+sims: []
+data: [F5/liquid-chromatogram]
+sources: [buffler2001, fischer2023, hecht1942, imagej2026, johnson1928, nyquist1928, schottky1918, volkwyn2008, wikipediacandela2026, wikipediadarkcurrent2026, wikipediaflickernoise2026, wikipediajohnsonnoise2026, wikipedialockin2026, wikipediamagnitude2026, wikipediashotnoise2026]
