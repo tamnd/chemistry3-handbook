@@ -1,0 +1,16 @@
+key: stevens2008
+type: article
+authors: [Jan F. Stevens, Claudia S. Maier]
+title: "Acrolein: sources, metabolism, and biomolecular interactions relevant to human health and disease"
+journal: "Molecular Nutrition & Food Research"
+volume: 52
+number: 1
+year: 2008
+pages: "7-25"
+doi: 10.1002/mnfr.200700412
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2423340/
+accessed: 2026-12-24
+open: true
+note: "The end product of propenal and glutathione in urine: about 250 micrograms in 24 hours for people who do not smoke (the review cites Roethig and others, whom we did not read)."
+uses:
+  O2/08: "The problem on the store of a cell, and the notes."

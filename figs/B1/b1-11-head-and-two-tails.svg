@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-11-head-and-two-tails from figs/B1/b1-11-head-and-two-tails.py, function f; fig:lip-phospholipid -->
-<metadata id="m3-figure">{"name": "b1-11-head-and-two-tails", "source": "figs/B1/b1-11-head-and-two-tails.py", "function": "f", "labels": ["fig:lip-phospholipid"], "sha256": "b144718f83c9d950eb66090f0d733b7bd9a4d72f7630ae1d424b93b9ad96687c", "kind": "structure", "alt": "The formula of a phospholipid that lies on its side. Left, in green, the head: a nitrogen atom with a plus and three methyl groups, two carbon atoms and a phosphate group with a minus. In the middle glycerol with two ester groups. Right, in ochre, two tails: the upper one straight with 16 carbon atoms, the lower one with 18 and a bend at a double bond. Far right the sign: a green disc with two lines, one of them bent."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-head-and-two-tails", "source": "figs/B1/b1-11-head-and-two-tails.py", "function": "f", "labels": ["fig:lip-phospholipid"], "sha256": "595dc646b769548201cdbebbeac791c0b73aa6acb8f0bbea054bed7383896839", "kind": "structure", "alt": "The formula of a phospholipid that lies on its side. Left, in green, the head: a nitrogen atom with a plus and three methyl groups, two carbon atoms and a phosphate group with a minus. In the middle glycerol with two ester groups. Right, in ochre, two tails: the upper one straight with 16 carbon atoms, the lower one with 18 and a bend at a double bond. Far right the sign: a green disc with two lines, one of them bent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

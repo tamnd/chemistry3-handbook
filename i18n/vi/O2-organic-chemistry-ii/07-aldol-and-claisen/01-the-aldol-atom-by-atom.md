@@ -1,7 +1,7 @@
 ---
 title: Một bên cho, một bên nhận
 source: content/O2-organic-chemistry-ii/07-aldol-and-claisen/01-the-aldol-atom-by-atom.md
-source_hash: bcd013bc
+source_hash: 453e1895
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Năng lượng ứng với hằng số này là $-RT\ln 400 = \qty{-14.9}{kJ/mol
 
 Bây giờ đến acetone. Nó có sáu nguyên tử hydrogen alpha và cũng có thể cho và nhận. Nhưng trong acetone tinh khiết ở 0 °C với một base không tan, chỉ 20% ketone thành aldol của nó, 4-hydroxy-4-methylpentan-2-one, là đã đến cân bằng [@eisenacher2022]. Khi ấm hơn thì còn ít hơn nữa. Acetone tinh khiết có khoảng \qty{13.5}{mol/L}, nên hằng số là
 $$K = \frac{\qty{0.101}{} \times \qty{13.5}{}}{(\qty{0.798}{} \times \qty{13.5}{})^2} \approx \qty{0.012}{L/mol},$$
-nhỏ hơn của ethanal khoảng 30 000 lần (@fig:ald-up-down).
+nhỏ hơn của ethanal ở 25 °C ít nhất 30 000 lần (@fig:ald-up-down).
 
 ::: figure fig:ald-up-down {fig=o2-07-aldol-uphill-downhill width=1}
 Hai cân bằng. Với ethanal, aldol nằm thấp hơn các bạn phản ứng \qty{15}{kJ/mol}, với acetone thì cao hơn \qty{10}{kJ/mol}, cả hai tính cho \qty{1}{mol/L}. Ở đây không ai đo độ cao của ngọn đèo. Nó được vẽ bằng nét đứt.

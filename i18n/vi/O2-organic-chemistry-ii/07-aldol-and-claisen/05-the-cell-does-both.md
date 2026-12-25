@@ -1,7 +1,7 @@
 ---
 title: Tế bào làm cả hai
 source: content/O2-organic-chemistry-ii/07-aldol-and-claisen/05-the-cell-does-both.md
-source_hash: 17ca7e5d
+source_hash: a5690560
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Một lần nối trong nhà máy chất béo. Carbon dioxide rời bên cho, v�
 
 Bạn đã thấy một phản ứng như thế trong @sec:alp-co2-out, ở đó một proton đến chỗ trống. Ở đây, một C=O đến. Từ của phản ứng là "E, L", với một dấu sao ở chữ E: enolate không đến từ một base đã lấy proton. Nó đến từ việc mất $\ce{CO2}$.
 
-Nối xong, C=O mới vẫn còn trong mạch, mà chất béo thì không có C=O nào ở đó. Ba giai đoạn nữa đưa nó ra: một hydride đến như trong Chương 4, nước rời đi, rồi một hydride thứ hai đến. Hãy nhìn giai đoạn ở giữa. OH nằm ở beta, bên cạnh là một hydrogen alpha, và cạnh đó là một C=O. Đó lại là việc mất nước của Mục 7.2.
+Nối xong, C=O mới vẫn còn trong mạch, mà chất béo thì không có C=O nào ở đó. Ba giai đoạn nữa đưa nó ra: một hydride đến như trong Chương 4, nước rời đi, rồi một hydride thứ hai đến. Hãy nhìn giai đoạn ở giữa. OH nằm ở beta, bên cạnh là một hydrogen alpha, và cạnh đó là một C=O. Đó lại là việc mất nước của aldol (@sec:ald-why-oh-leaves).
 
 ## Mười sáu, và hầu như không bao giờ mười lăm {#sec:ald-sixteen}
 

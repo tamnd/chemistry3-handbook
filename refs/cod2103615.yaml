@@ -1,0 +1,11 @@
+key: cod2103615
+type: web
+title: "Crystallography Open Database, entry 2103615: zinc difluoride, ZnF2"
+publisher: Crystallography Open Database
+year: 2001
+url: https://www.crystallography.net/cod/2103615.html
+accessed: 2026-12-24
+open: true
+note: "Measured at 293 K. From N. J. O'Toole and V. A. Streltsov, Acta Crystallographica B 57, 2001, pages 128 to 135."
+uses:
+  I2/07: "Six fluoride round zinc: 2 at 201.9 and 4 at 204.0 pm, computed from the cell."

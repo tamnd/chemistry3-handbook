@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure a2-05-map-of-four-zones from figs/A2/a2-05-map-of-four-zones.py, function zones; fig:ifr-map-of-four-zones -->
-<metadata id="m3-figure">{"name": "a2-05-map-of-four-zones", "source": "figs/A2/a2-05-map-of-four-zones.py", "function": "zones", "labels": ["fig:ifr-map-of-four-zones"], "sha256": "10db1d1082a3b03ca093be9a5c7a084ecf40aec2a7c0c120382bf218d4033443", "kind": "spectrum", "alt": "An axis from 4000 at the left to 600 at the right with four zones. The number 1 stands on the narrow zone from 1820 to 1650, 2 on the left end from 4000 to 2500, 3 on the zone from 2300 to 2000, and 4 on the forest below 1500. Arrows go from 1 to 2, to 3 and to 4."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-map-of-four-zones", "source": "figs/A2/a2-05-map-of-four-zones.py", "function": "zones", "labels": ["fig:ifr-map-of-four-zones"], "sha256": "a432780891811ff6a175aeef35b19f09f38023f3108b66e140328e9175541332", "kind": "spectrum", "alt": "An axis from 4000 at the left to 600 at the right with four zones. The number 1 stands on the narrow zone from 1820 to 1650, 2 on the left end from 4000 to 2500, 3 on the zone from 2300 to 2000, and 4 on the forest below 1500. Arrows go from 1 to 2, to 3 and to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

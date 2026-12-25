@@ -1,7 +1,7 @@
 ---
 title: Ai với ai?
 source: content/O2-organic-chemistry-ii/07-aldol-and-claisen/03-who-with-whom.md
-source_hash: b5e41e15
+source_hash: 3aea2e20
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Một enone được tách ra. Nhát cắt đi qua liên kết đôi, và carbon
 *Kiểm tra.* $3 + 2 = 5$ nguyên tử carbon. Bây giờ đi xuôi: acetone cho, và ethanal nhận, việc mà nó làm giỏi hơn một ketone. Khi đã mất nước, liên kết đôi nằm ở C3. Tốt.
 :::
 
-Cách đọc ngược một phân tử như thế có tên là *tổng hợp ngược*, và Chương 15 sống nhờ nó. Aldol là người bạn tốt nhất của cách đọc này: hễ thấy một OH ở beta, hay một C=C cạnh một C=O, là bạn đã tìm được một chỗ để cắt.
+Cách đọc ngược một phân tử như thế có tên là *tổng hợp ngược*. Aldol là người bạn tốt nhất của cách đọc này: hễ thấy một OH ở beta, hay một C=C cạnh một C=O, là bạn đã tìm được một chỗ để cắt.
 
 ## Vòng năm và vòng sáu {#sec:ald-ring}
 

@@ -645,6 +645,17 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
+sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng trên các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
+mean energy of one mole above its lowest level: năng lượng trung bình của một mol tính từ mức thấp nhất
+share of the molecules that have changed: tỉ phần phân tử đã biến đổi
+temperature of the one step of a crystal: nhiệt độ ứng với bậc duy nhất của tinh thể
+highest frequency of the count: tần số cao nhất trong phép đếm
+number of the tones up to a frequency: số dao động riêng tính đến một tần số
+mean speed of sound in a crystal: tốc độ âm trung bình trong tinh thể
+factor of the heat of the electrons: hệ số nhiệt dung của electron
+number of half waves along one edge: số nửa sóng dọc theo một cạnh
+heat capacity of one gram of the salt water: nhiệt dung của một gam nước muối
+heat capacity of one gram of the salt: nhiệt dung của một gam muối
 sum over the levels with even J: tổng trên các mức có J chẵn
 sum over the levels with odd J: tổng trên các mức có J lẻ
 share of the para molecules: tỉ phần phân tử para
@@ -840,3 +851,5 @@ share of monomer 1 in the chain that forms now: tỉ lệ monomer 1 trong đoạ
 chance of the hand that the catalyst prefers: xác suất một đơn vị có chiều mà chất xúc tác ưu tiên
 glass transition temperature: nhiệt độ chuyển thuỷ tinh
 melting temperature of the crystals in a polymer: nhiệt độ nóng chảy của các tinh thể trong polymer
+rate constant of a unit that leaves the living end of a chain: hằng số tốc độ một mắt xích rời khỏi đầu sống của mạch
+concentration of the pure liquid monomer: nồng độ của monomer lỏng nguyên chất
