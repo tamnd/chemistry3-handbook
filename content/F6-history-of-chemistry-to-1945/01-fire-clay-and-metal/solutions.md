@@ -5,7 +5,7 @@ title: Answers
 ## The checks
 
 ::: answer chk:fcm-pot
-"There was barley in the pot" can stand on the crust, and so can "something with fat was in it". "The pot is 5,000 years old" needs another witness: the layer in which it lay, or a grain of charcoal beside it that can be dated. "It belonged to a rich woman" cannot stand on the crust at all. A grave with the pot in it, or a text, could say more.
+"There was barley in the pot" can stand on the crust, and so can "something with fat was in it". "The pot is 5000 years old" needs another witness: the layer in which it lay, or a grain of charcoal beside it that can be dated. "It belonged to a rich woman" cannot stand on the crust at all. A grave with the pot in it, or a text, could say more.
 :::
 
 ::: answer chk:fcm-sherd
@@ -89,7 +89,7 @@ All three move back into the past. A new find can only add something older, for 
 :::
 
 ::: solution exr:fcm-beer-before-bread
-1. Bread-like crumbs, 14,600 to 11,600 years; beer from rice, 9,000 years; beer with barley, 5,000 years. The oldest of the three is the bread. The finds do not support the sentence.
+1. Bread-like crumbs, 14,600 to 11,600 years; beer from rice, 9000 years; beer with barley, 5000 years. The oldest of the three is the bread. The finds do not support the sentence.
 2. No. Burnt bread is charcoal, and charcoal lasts. Beer leaves only a crust in a vessel, and before people had vessels of clay it left hardly anything. "No older beer found" is not "no older beer".
 3. "Before" is about a time, and finds can test it. "Because they wanted" is about a wish. A find can show what people did. A wish would need a text, and there is none from that time.
 4. The brewery, and everybody who sells a good story to thirsty visitors.
@@ -150,7 +150,7 @@ For part 2: what is cut in one year must stand there for each of the 50 years.
 :::
 
 ::: answer exr:fcm-forest
-33 tons or about 100 acacias a year; about 5,000 trees; about 500 square kilometres.
+33 tons or about 100 acacias a year; about 5000 trees; about 500 square kilometres.
 :::
 
 ::: solution exr:fcm-forest

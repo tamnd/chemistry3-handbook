@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-history-of-chemistry-to-1945/09-the-table/solutions.md
-source_hash: cb13efb0
+source_hash: 5c7d33c6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

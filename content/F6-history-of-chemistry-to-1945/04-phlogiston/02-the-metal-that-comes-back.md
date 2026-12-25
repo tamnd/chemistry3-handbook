@@ -68,7 +68,7 @@ A nail rusts. Later the rust is smelted with charcoal, and there is iron again. 
 Metal, calx, metal. The upper round is told with phlogiston, the lower round with oxygen. The arrows for the metal are the same. The small arrows at the side point the other way.
 :::
 
-This is why the theory worked so well. It is not a wild guess that was lucky eight times. It is a true pattern with the sign turned round. What the one side gives, the other side takes, and for each giver there must be a taker. Chemists still think in this way about burning, rust and batteries. They have put another thing into the place of phlogiston, and volume S20 tells you what it is that goes from one partner to the other. It does go *out* of the metal.
+This is why the theory worked so well. It is not a wild guess that was lucky eight times. It is a true pattern with the sign turned round. What the one side gives, the other side takes, and for each giver there must be a taker. Chemists still think in this way about burning, rust and batteries. They have put another thing into the place of phlogiston, and volume S19 tells you what it is that goes from one partner to the other. It does go *out* of the metal.
 
 A dictionary makes the pattern visible.
 

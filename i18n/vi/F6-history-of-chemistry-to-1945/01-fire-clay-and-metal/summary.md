@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/summary.md
-source_hash: ef8ffadd
+source_hash: 235e8905
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

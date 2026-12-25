@@ -15,7 +15,7 @@ If you want a test for a silly idea, take this one: can its friends say what wou
 :::
 
 ::: misconception mis:phg-rust-lighter (Rust makes the nail lighter)
-"Rust eats the iron, so a rusty nail weighs less." About 1,400 students at the start of a course at an American university were asked about a nail that has rusted through. All of them had had chemistry at school, and 47 percent said that the rust weighs less than the nail [@lewisclark2002]. In Turkey half of a group of eleventh-graders said the same, and only 21 percent said "more" [@belgecan2011].
+"Rust eats the iron, so a rusty nail weighs less." About 1400 students at the start of a course at an American university were asked about a nail that has rusted through. All of them had had chemistry at school, and 47 percent said that the rust weighs less than the nail [@lewisclark2002]. In Turkey half of a group of eleventh-graders said the same, and only 21 percent said "more" [@belgecan2011].
 
 They would have been good followers of phlogiston. And they have a good reason: rust falls off, a rusty gate gets thin, and what gets thin must get light. But thin is the *iron*. If you catch every crumb and weigh iron and rust together, there is more than before: 0.215 g more, when half of one gram has changed (@sec:phg-gain-today).
 

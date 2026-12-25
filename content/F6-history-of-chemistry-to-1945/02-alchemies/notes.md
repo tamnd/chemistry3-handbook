@@ -42,7 +42,7 @@ The method of @sec:alc-birthday is in daily use, too. When somebody asks whether
 
 ## Where it goes
 
-In Chapter 3 Boyle takes the "principles" of the makers apart, the common stuff of which all metals were to be made. In Chapter 11 one element does become another one, and nobody has lit a furnace for it. Distillation with all its parts is in volume F2, in the chapter of @def:dis-distillate, and the heating bath is there as @def:bat-heating-bath. What mercury and lead do in a body is told in E3, and how a nucleus changes in S13.
+In Chapter 3 Boyle takes the "principles" of the makers apart, the common stuff of which all metals were to be made. In Chapter 11 one element does become another one, and nobody has lit a furnace for it. Distillation with all its parts is in volume F2, in the chapter of @def:dis-distillate, and the heating bath is there as @def:bat-heating-bath. What mercury and lead do in a body is told in B11, and how a nucleus changes in S13.
 
 ## Read on
 

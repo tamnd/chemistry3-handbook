@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/exercises.md
-source_hash: 1b76443a
+source_hash: 4cfacf13
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

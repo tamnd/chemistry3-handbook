@@ -34,7 +34,7 @@ A dye that says "acid" or "not acid" is still the first quick test in many labor
 
 ## Where it goes
 
-In Chapter 4 somebody burns metals and weighs them, and the result is so strange that people give a substance a weight less than nothing. In Chapter 5 the third pan is at last there: three people have the air in their hands, and one of them makes a list of simple bodies. In Chapter 6 the guest arrives who was not to be found in the garden, the atom. The indicator has its home in S10, and the element in S8. How a leaf makes sugar is told in C12.
+In Chapter 4 somebody burns metals and weighs them, and the result is so strange that people give a substance a weight less than nothing. In Chapter 5 the third pan is at last there: three people have the air in their hands, and one of them makes a list of simple bodies. In Chapter 6 the guest arrives who was not to be found in the garden, the atom. The indicator has its home in S10, and the element in S8. How a leaf makes sugar is told in B2.
 
 ## Read on
 

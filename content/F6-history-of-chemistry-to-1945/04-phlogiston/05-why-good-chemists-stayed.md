@@ -104,7 +104,7 @@ For @chk:phg-stay-or-go. The scale is not at rest. Put your three cards where th
 :::
 
 ::: remark rem:phg-today-belief (What we know today)
-There is no phlogiston. What burns takes up oxygen, and the oxygen has weight: 214 g of it sat in the calx of Brun. Relative atomic mass, a number that nobody had in 1774, tells how much each metal can take. But three ideas of the old theory have stayed. Burning, breathing and rusting *are* one thing. Something does go out of the metal: electrons, and volume S20 is about them. And something does come out of the fire that was stored before: energy, which has no substance and which no balance of this chapter could ever show.
+There is no phlogiston. What burns takes up oxygen, and the oxygen has weight: 214 g of it sat in the calx of Brun. Relative atomic mass, a number that nobody had in 1774, tells how much each metal can take. But three ideas of the old theory have stayed. Burning, breathing and rusting *are* one thing. Something does go out of the metal: electrons, and volume S19 is about them. And something does come out of the fire that was stored before: energy, which has no substance and which no balance of this chapter could ever show.
 :::
 
 So who was right? The balance spoke for Lavoisier. But the people who stayed were not the stupid ones. They stayed because they had eight good reasons, and they could count. Ask of a theory what it explains. Then ask what would make its friends give it up. Kirwan had an answer to the second question, and this makes him the hero of the chapter for us. You may choose another one.

@@ -4,7 +4,7 @@ title: What the Pot Remembers
 
 ## Three kinds of crust {#sec:fcm-three-crusts}
 
-The first question about a crust is simple: what is it? A pot that stood in the ground for 5,000 years has had many visitors. Water ran through it, roots grew into it, and people touched it when they dug it out. So the chemist has to find something in the crust that came from the *use* of the pot and from nothing else.
+The first question about a crust is simple: what is it? A pot that stood in the ground for 5000 years has had many visitors. Water ran through it, roots grew into it, and people touched it when they dug it out. So the chemist has to find something in the crust that came from the *use* of the pot and from nothing else.
 
 The people who worked on the crusts of Mijiaya looked for three different things (@fig:fcm-crusts).
 
@@ -37,7 +37,7 @@ On what does each part of the sentence stand?
 
 *"It was brewed."* This stands on starch with holes, on the oxalate, and on the form of the vessels: a wide one, a narrow one and a funnel together. None of the three is enough by itself. Starch gets holes in a damp cellar, too. Some vegetables are rich in oxalate. A funnel is good for water. The three together are hard to explain in another way.
 
-*"About 5,000 years ago."* This stands on the age of the layer in which the pots lay.
+*"About 5000 years ago."* This stands on the age of the layer in which the pots lay.
 
 *"At their feasts."* This stands on nothing in the crust. It is a guess. It may be a good one, but no grain and no salt says it.
 
@@ -50,7 +50,7 @@ The method of this example is the whole method of this volume. You will use it o
 Questions that the crust does not answer. Who stirred the pot? For whom? Did it taste good? Was the person who made it allowed to drink it?
 :::
 
-The find also opened another question. Barley is at home in the west of Asia. In the part of China where Mijiaya lies it became an ordinary crop only about 3,000 years after this drink was made. Perhaps, the authors think, the wish for beer brought barley there, long before anybody grew it for bread [@wang2016mijiaya]. They say "may", and they are right to say it.
+The find also opened another question. Barley is at home in the west of Asia. In the part of China where Mijiaya lies it became an ordinary crop only about 3000 years after this drink was made. Perhaps, the authors think, the wish for beer brought barley there, long before anybody grew it for bread [@wang2016mijiaya]. They say "may", and they are right to say it.
 
 ::: check chk:fcm-pot
 @fig:fcm-check-pot has four sentences about a pot. Which of them can stand on a crust? Which of them needs another witness, and which one?
@@ -64,7 +64,7 @@ For @chk:fcm-pot. Four sentences about the same pot. The pot and the sentences a
 
 Was this the first beer in the world? Newspapers like this question. Look at what happened in only five years.
 
-In 2016 the paper on Mijiaya came out, with a drink about 5,000 years old. In 2021 another group reported beer from Qiaotou, in the south of China, from rice, Job's tears and roots. Those vessels are between 9,000 and 8,700 years old, and they were found with the dead [@wang2021qiaotou]. Did the people of Mijiaya lose something in 2021? They had been dead for 5,000 years. What moved was not the past. What moved was our list of finds.
+In 2016 the paper on Mijiaya came out, with a drink about 5000 years old. In 2021 another group reported beer from Qiaotou, in the south of China, from rice, Job's tears and roots. Those vessels are between 9000 and 8700 years old, and they were found with the dead [@wang2021qiaotou]. Did the people of Mijiaya lose something in 2021? They had been dead for 5000 years. What moved was not the past. What moved was our list of finds.
 
 ::: remark rem:fcm-oldest-found ("The first" means "the oldest that we have found")
 No find shows that something was the first of its kind. It shows that the thing existed *at the latest* at that time. The next digging can only push the date back. So when you read "the first beer", "the first metal" or "the first chemist", put in "the oldest that somebody has found, and told us about". If the sentence loses its shine by this, the shine was not from the find.

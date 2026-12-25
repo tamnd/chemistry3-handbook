@@ -8,7 +8,7 @@ A funnel and a wide pot, and the crust that was left in both. Drawn after the de
 
 Who washed the pot?
 
-About 5,000 years ago, at a place that is now called Mijiaya, in the north of China, somebody made a drink in clay vessels. There was a pit with stairs that went down into the ground. In the pit stood wide pots, narrow jars, a stove and a funnel. When the work was over, nobody scrubbed the vessels well. A thin crust stayed on the inner wall. Then the pit was given up and filled with earth, and the crust waited.
+About 5000 years ago, at a place that is now called Mijiaya, in the north of China, somebody made a drink in clay vessels. There was a pit with stairs that went down into the ground. In the pit stood wide pots, narrow jars, a stove and a funnel. When the work was over, nobody scrubbed the vessels well. A thin crust stayed on the inner wall. Then the pit was given up and filled with earth, and the crust waited.
 
 In the year 2015 the archaeologist Li Liu read the old report of the digging and wondered about the funnel [@wang2017mijiaya]. Her group took a little of the crust from the vessels and put it under a microscope. They saw grains of starch, and tiny glassy bodies that plants build in their leaves and husks. The plants were millet, barley, a grass called Job's tears, and some roots. Their paper calls the drink beer [@wang2016mijiaya].
 

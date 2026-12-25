@@ -36,7 +36,7 @@ Mines still speak of grade and recovery, with the same meaning as in @sec:fcm-wa
 
 ## Where it goes
 
-In Chapter 2 people do write down what they did, and some of them hide it on purpose. In Chapter 4 somebody puts the fire on a balance. Reduction and oxidation as a give and take of electrons are in volume S9, the furnaces of today in T3, and the colours of copper between its neighbours in the volumes on inorganic chemistry. In Chapter 14 we ask once more who was a chemist.
+In Chapter 2 people do write down what they did, and some of them hide it on purpose. In Chapter 4 somebody puts the fire on a balance. Reduction and oxidation as a give and take of electrons are in volume S19, the furnaces of today in T10, and the colours of copper between its neighbours in the volumes on inorganic chemistry. In Chapter 14 we ask once more who was a chemist.
 
 ## Read on
 

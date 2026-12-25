@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-history-of-chemistry-to-1945/09-the-table/notes.md
-source_hash: 3d37a3b2
+source_hash: 7688fe7a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 Nước đi của chương này được dùng ở bất cứ đâu có một cái bảng lớn với những chỗ trống. Máy tính dự báo khối lượng riêng hay nhiệt độ nóng chảy của một hợp chất chưa ai làm ra, dựa vào các hàng xóm của nó, và những người bán các lời dự báo ấy thích kể về những lần trúng. Hãy hỏi họ câu hỏi của @sec:crd-score-compare: xúc xắc sẽ đúng bao nhiêu lần?
 
-Ở hàng của những nguyên tố nặng nhất, ván bài vẫn còn tiếp tục. Người ta dự báo một nguyên tố sẽ như thế nào khi mới làm ra được vài nguyên tử của nó, hoặc chưa làm ra nguyên tử nào. Ở đó, trung bình đơn giản của các hàng xóm bắt đầu không dùng được nữa, và Tập F11 kể vì sao.
+Ở hàng của những nguyên tố nặng nhất, ván bài vẫn còn tiếp tục. Người ta dự báo một nguyên tố sẽ như thế nào khi mới làm ra được vài nguyên tử của nó, hoặc chưa làm ra nguyên tử nào. Ở đó, trung bình đơn giản của các hàng xóm bắt đầu không dùng được nữa, và Tập I12 kể vì sao.
 
 ## Chương này dẫn đến đâu
 
