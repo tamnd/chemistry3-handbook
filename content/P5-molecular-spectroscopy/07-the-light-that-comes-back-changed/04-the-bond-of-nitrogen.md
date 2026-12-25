@@ -35,7 +35,7 @@ on both sides of the lamp.
 
 *Limits:* a stiff stick. For high $J$ the bond gets longer, and the lines move together a little.
 
-*Evidence:* the measured teeth of nitrogen lie within 1 cm⁻¹ of this formula (@lab:ram-rasetti-1929).
+*Evidence:* the measured teeth of nitrogen lie within about 1 cm⁻¹ of this formula (@lab:ram-rasetti-1929).
 :::
 
 ::: figure fig:ram-steps-of-two {fig=p5-07-steps-of-two width=1}
@@ -65,7 +65,7 @@ $$ R = \frac{410.58\ \text{pm}}{\sqrt{m_\mathrm{r}\tilde B}} = \frac{410.58}{\sq
 *Look back.* The table of today has $\tilde B_0$ = 1.9896 cm⁻¹ for the same state [@huberherzberg2026], and this gives 110.0 pm. The plate of 1929 is wrong by 4 parts in a thousand. And how sure was Rasetti? His ± 0.01 is half a percent, so the length is good to a quarter of a percent, ± 0.3 pm. The true value lies just outside.
 :::
 
-This was one of the first times that somebody measured the bond of a molecule with two equal atoms from the way it turns in Raman light. The gas had not taken any light.
+So a gas that takes no infrared light has told us its length to one part in 250.
 
 ## The teeth that are missing {#sec:ram-teeth-oxygen}
 
