@@ -24,7 +24,7 @@ Write your predictions before you start. Of the 20 seeds in the salty sand that 
 - **Small children and pets:** no child under six years and no pet is in the room while you work. For the week, the saucers stand in a high place that no child and no pet can reach. Older children work beside an adult.
 - **A wet floor** is slippery, and sand on it is worse. Wipe up each spill at once.
 - **A broken cup:** an adult picks up the pieces, with shoes on and with a thick cloth. Plastic cups are the better choice.
-- **In an eye:** do not rub, because sand scratches. Rinse with running water, and take out contact lenses. Call the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
+- **In an eye:** do not rub, because sand scratches. Rinse at once with running water, and take out contact lenses. Call the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
 - **Mould ends the lab.** If you see fluff or a dark spot, do not lift, shake or smell the filter. Close it in a bag as it is, and put it in the waste bin. A person with a weak immune system or a lung disease leaves that to somebody else.
 - **Throw away:** sand, filters, seeds and seedlings go into the waste bin in a closed bag, and never into the sink, because sand blocks the pipe. The clear water in the cups goes into the sink. Wash your hands with soap after each time you touch the lab.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______

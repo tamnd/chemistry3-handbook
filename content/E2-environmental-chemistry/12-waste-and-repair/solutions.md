@@ -70,7 +70,7 @@ The rows: 3 chlorine atoms, 6 electrons, 3 iron atoms, 3 chloride ions; then 2, 
 ::: solution exr:wst-smell
 1. A trace. Of a million molecules 35 or 36 are hydrogen sulfide, and it is enough for a nose.
 2. It needs sulfur. Gypsum from building waste is a sulfate, and microbes without air use sulfate as we use oxygen. Eggs, meat and cabbage have sulfur in their proteins.
-3. "The two main gases have no smell. A nose is no guard here. Only an instrument can say it."
+3. "The two main gases have no smell. A nose is no guard here. Only an instrument can say it, and nobody looks for gas with a flame." Gas from an old landfill can also collect in a cellar near it, so the office measures there too.
 4. The one for the way up: the wells, the flame and the cover. If a smell worries people, the public health office or the office for the environment is the place to call.
 :::
 
