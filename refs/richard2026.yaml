@@ -1,0 +1,16 @@
+key: richard2026
+type: article
+authors: [John P. Richard]
+title: "Enzyme Catalysis: The Effective Molarity for Fragments of Enzyme-Bound Whole Substrates or Active-Site Amino Acid Side Chains"
+journal: Biochemistry
+volume: 65
+number: 19
+year: 2026
+pages: 3044-3056
+doi: 10.1021/acs.biochem.6c00503
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13648233/
+accessed: 2026-12-25
+open: true
+note: "A review of what is lost when a piece is no longer tied to the rest: effective molarities from 4 to 10^9 mol/L."
+uses:
+  O3/12: "The range of effective molarities in enzymes."

@@ -1,0 +1,16 @@
+key: richard2007
+type: article
+authors: [John P. Richard, Kathleen B. Williams]
+title: "A Marcus Treatment of Rate Constants for Protonation of Ring-Substituted α-Methoxystyrenes: Intrinsic Reaction Barriers and the Shape of the Reaction Coordinate"
+journal: Journal of the American Chemical Society
+volume: 129
+number: 21
+year: 2007
+pages: 6952-6961
+doi: 10.1021/ja071007k
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2615229/
+accessed: 2026-12-25
+open: true
+note: "We read the author manuscript and typed the rate constants of five acids with three compounds, 25 °C, 1.0 mol/L of ions."
+uses:
+  O3/12: "The rate constants in data/O3/methoxystyrene-acids, their slopes, and what the authors say about the meaning of the slope."

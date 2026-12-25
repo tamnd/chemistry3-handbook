@@ -1,0 +1,14 @@
+key: fersht1967
+type: article
+authors: [A. R. Fersht, A. J. Kirby]
+title: "Hydrolysis of aspirin. Intramolecular general base catalysis of ester hydrolysis"
+journal: Journal of the American Chemical Society
+volume: 89
+number: 19
+year: 1967
+pages: 4857-4863
+doi: 10.1021/ja00995a007
+open: false
+note: "Not read. We name it for the title, which gives the answer that the chapter needs."
+uses:
+  O3/12: "Which of two mechanisms aspirin takes in water."

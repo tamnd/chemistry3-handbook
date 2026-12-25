@@ -1,0 +1,14 @@
+key: jencks1974
+type: article
+authors: [William P. Jencks, Michael I. Page]
+title: "'Orbital steering', entropy, and rate accelerations"
+journal: Biochemical and Biophysical Research Communications
+volume: 57
+number: 3
+year: 1974
+pages: 887-892
+doi: 10.1016/0006-291x(74)90629-9
+open: false
+note: "Not read. Named for the quarrel in its title."
+uses:
+  O3/12: "The quarrel about how exactly two groups must point at each other."
