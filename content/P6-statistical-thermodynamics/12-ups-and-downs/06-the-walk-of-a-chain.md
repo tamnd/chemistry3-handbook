@@ -69,6 +69,6 @@ If your number is above 28 or below 4, look at your coin first. A coin that like
 
 ## Change one thing {#sec:ups-lab-change}
 
-Do it in two directions. Throw two coins for each link, or take two lines of digits. The first says right or left, the second says up or down. So a link runs along the diagonal of a square. Take chain 1 with chain 16, 2 with 17, and so on up to 15 with 30. What do you expect for the mean of the squares of the distance? Write it down first.
+Do it in two directions. Throw the coin two times for each link, or take two lines of digits. The first says right or left, the second says up or down. So a link runs along the diagonal of a square. Take chain 1 with chain 16, 2 with 17, and so on up to 15 with 30. What do you expect for the mean of the squares of the distance? Write it down first.
 
 The two directions do not know of each other, and the squares add: 16 + 16 = 32. The digits give 23.2 for 15 chains, and here the number strays by 8. The length of a link is now $\sqrt2$, and $Nb^2 = 16\times2$ is 32 too. The law does not care in how many directions the links can point.
