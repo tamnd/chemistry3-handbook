@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-03-problem-two-peaks from figs/M1/m1-03-problem-two-peaks.py, function two; fig:avg-problem-two-peaks -->
-<metadata id="m3-figure">{"name": "m1-03-problem-two-peaks", "source": "figs/M1/m1-03-problem-two-peaks.py", "function": "two", "labels": ["fig:avg-problem-two-peaks"], "sha256": "ca2d705ab2f91538c09a7a57e114ff706591f3ca96127fe126a171af79a5e673", "kind": "graph", "alt": "A recorder trace against the counts from 29 to 43. It has two hills: a lower one with its top at 33, marked 30 percent, and a higher one with its top at 38, marked 70 percent. Between them the trace comes down to the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-two-peaks", "source": "figs/M1/m1-03-problem-two-peaks.py", "function": "two", "labels": ["fig:avg-problem-two-peaks"], "sha256": "d4d73ecc94e99e36654a5df177bfd7dfa268761a0f133448c16d925d2db339c4", "kind": "graph", "alt": "A recorder trace against the counts from 29 to 43. It has two hills: a lower one with its top at 33, marked 30 percent, and a higher one with its top at 38, marked 70 percent. Between them the trace comes down to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,38 +117,38 @@
 <path fill="none" stroke-width="1.096" stroke="#6b7280" stroke-miterlimit="10" d="M 18.17 -139.44 L 364.48 -139.44 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <path fill="none" stroke-width="1.096" stroke="#6b7280" stroke-miterlimit="10" d="M 18.17 -139.44 L 18.17 -16.78 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.097" y="123.594"/>
-<use xlink:href="#glyph-0-1" x="100.257" y="123.594"/>
+<use xlink:href="#glyph-0-0" x="96.097" y="73.54"/>
+<use xlink:href="#glyph-0-1" x="100.257" y="73.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="106.652" y="123.594"/>
+<use xlink:href="#glyph-0-2" x="106.652" y="73.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="111.358" y="123.594"/>
-<use xlink:href="#glyph-0-4" x="115.356" y="123.594"/>
+<use xlink:href="#glyph-0-3" x="111.358" y="73.54"/>
+<use xlink:href="#glyph-0-4" x="115.356" y="73.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="118.621" y="123.594"/>
-<use xlink:href="#glyph-0-3" x="122.449" y="123.594"/>
-<use xlink:href="#glyph-0-6" x="126.448" y="123.594"/>
-<use xlink:href="#glyph-0-7" x="131.296" y="123.594"/>
+<use xlink:href="#glyph-0-5" x="118.621" y="73.54"/>
+<use xlink:href="#glyph-0-3" x="122.449" y="73.54"/>
+<use xlink:href="#glyph-0-6" x="126.448" y="73.54"/>
+<use xlink:href="#glyph-0-7" x="131.296" y="73.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="233.309" y="123.594"/>
-<use xlink:href="#glyph-0-1" x="237.469" y="123.594"/>
+<use xlink:href="#glyph-0-8" x="243.487" y="132.87"/>
+<use xlink:href="#glyph-0-1" x="247.647" y="132.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="243.864" y="123.594"/>
+<use xlink:href="#glyph-0-2" x="254.043" y="132.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="248.569" y="123.594"/>
-<use xlink:href="#glyph-0-4" x="252.568" y="123.594"/>
+<use xlink:href="#glyph-0-3" x="258.748" y="132.87"/>
+<use xlink:href="#glyph-0-4" x="262.746" y="132.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="255.833" y="123.594"/>
-<use xlink:href="#glyph-0-3" x="259.661" y="123.594"/>
-<use xlink:href="#glyph-0-6" x="263.66" y="123.594"/>
-<use xlink:href="#glyph-0-7" x="268.508" y="123.594"/>
+<use xlink:href="#glyph-0-5" x="266.011" y="132.87"/>
+<use xlink:href="#glyph-0-3" x="269.84" y="132.87"/>
+<use xlink:href="#glyph-0-6" x="273.838" y="132.87"/>
+<use xlink:href="#glyph-0-7" x="278.686" y="132.87"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-9" x="12.223" y="152.864"/>

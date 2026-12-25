@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-03-answer-two-peaks from figs/M1/m1-03-answer-two-peaks.py, function answer; fig:avg-answer-two-peaks -->
-<metadata id="m3-figure">{"name": "m1-03-answer-two-peaks", "source": "figs/M1/m1-03-answer-two-peaks.py", "function": "answer", "labels": ["fig:avg-answer-two-peaks"], "sha256": "f5547c4595e6af7ea1a9d8cc26447a1bbc9428d4568470718393e928d6cc046a", "kind": "graph", "alt": "The two hills over a logarithmic axis of the molar mass: a high one with its top near 11,600 and a low one with its top near 221,000 grams per mole. The number average, 16,200, stands on the slope of the left hill. The mass average, 74,000, stands in the valley."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-answer-two-peaks", "source": "figs/M1/m1-03-answer-two-peaks.py", "function": "answer", "labels": ["fig:avg-answer-two-peaks"], "sha256": "e7098937cbb65253a4718e36cd0d9d56433d7bfba089d4b55df820d0dce6e9c3", "kind": "graph", "alt": "The two hills over a logarithmic axis of the molar mass: a high one with its top near 11,600 and a low one with its top near 221,000 grams per mole. The number average, 16,200, stands on the slope of the left hill. The mass average, 74,000, stands in the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -157,7 +157,7 @@
 <path fill="none" stroke-width="1.096" stroke="#6b7280" stroke-miterlimit="10" d="M 18.17 -138.11 L 18.17 -19.47 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <path fill="none" stroke-width="1.893" stroke="#1d4ed8" stroke-miterlimit="10" d="M 163.33 -138.11 L 163.33 -26.9 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <path fill="#1d4ed8" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 166.11 -138.11 C 166.11 -136.62 164.87 -135.41 163.33 -135.41 C 161.8 -135.41 160.56 -136.62 160.56 -138.11 C 160.56 -139.59 161.8 -140.8 163.33 -140.8 C 164.87 -140.8 166.11 -139.59 166.11 -138.11 Z M 166.11 -138.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
-<path fill="none" stroke-width="1.893" stroke="#b45309" stroke-miterlimit="10" d="M 227.06 -138.11 L 227.06 -63.98 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
+<path fill="none" stroke-width="1.893" stroke="#b45309" stroke-miterlimit="10" d="M 227.06 -138.11 L 227.06 -47.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <path fill="#ffffff" stroke-width="1.534" stroke="#b45309" stroke-miterlimit="10" d="M 223.31 -138.11 L 227.06 -141.74 L 230.8 -138.11 L 227.06 -134.45 Z M 223.31 -138.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.691)"/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="36.851" y="151.535"/>
@@ -288,32 +288,32 @@
 <use xlink:href="#glyph-0-1" x="255.997" y="37.003"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="230.592" y="73.964"/>
-<use xlink:href="#glyph-1-6" x="238.688" y="73.964"/>
-<use xlink:href="#glyph-1-9" x="243.214" y="73.964"/>
-<use xlink:href="#glyph-1-9" x="247.033" y="73.964"/>
+<use xlink:href="#glyph-1-2" x="230.592" y="57.081"/>
+<use xlink:href="#glyph-1-6" x="238.688" y="57.081"/>
+<use xlink:href="#glyph-1-9" x="243.214" y="57.081"/>
+<use xlink:href="#glyph-1-9" x="247.033" y="57.081"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-6" x="253.089" y="73.964"/>
-<use xlink:href="#glyph-1-7" x="257.615" y="73.964"/>
+<use xlink:href="#glyph-1-6" x="253.089" y="57.081"/>
+<use xlink:href="#glyph-1-7" x="257.615" y="57.081"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="262.285" y="73.964"/>
-<use xlink:href="#glyph-1-5" x="266.659" y="73.964"/>
-<use xlink:href="#glyph-1-6" x="270.487" y="73.964"/>
-<use xlink:href="#glyph-1-8" x="275.014" y="73.964"/>
-<use xlink:href="#glyph-1-4" x="279.674" y="73.964"/>
+<use xlink:href="#glyph-1-4" x="262.285" y="57.081"/>
+<use xlink:href="#glyph-1-5" x="266.659" y="57.081"/>
+<use xlink:href="#glyph-1-6" x="270.487" y="57.081"/>
+<use xlink:href="#glyph-1-8" x="275.014" y="57.081"/>
+<use xlink:href="#glyph-1-4" x="279.674" y="57.081"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-18" x="284.039" y="73.964"/>
+<use xlink:href="#glyph-0-18" x="284.039" y="57.081"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-21" x="289.129" y="73.964"/>
-<use xlink:href="#glyph-0-22" x="293.288" y="73.964"/>
-<use xlink:href="#glyph-0-2" x="297.448" y="73.964"/>
-<use xlink:href="#glyph-0-1" x="299.416" y="73.964"/>
-<use xlink:href="#glyph-0-1" x="303.575" y="73.964"/>
-<use xlink:href="#glyph-0-1" x="307.735" y="73.964"/>
+<use xlink:href="#glyph-0-21" x="289.129" y="57.081"/>
+<use xlink:href="#glyph-0-22" x="293.288" y="57.081"/>
+<use xlink:href="#glyph-0-2" x="297.448" y="57.081"/>
+<use xlink:href="#glyph-0-1" x="299.416" y="57.081"/>
+<use xlink:href="#glyph-0-1" x="303.575" y="57.081"/>
+<use xlink:href="#glyph-0-1" x="307.735" y="57.081"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-15" x="323.973" y="16.245"/>
