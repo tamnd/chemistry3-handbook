@@ -1,0 +1,11 @@
+title: Phương trình Nernst
+budget: 40
+concepts: [nernst-equation]
+figures: [p7-05-opening-eleven, p7-05-tenth-of-the-ions, p7-05-path-to-the-law, p7-05-kinds-of-border, p7-05-check-sign, p7-05-heat-against-volts, p7-05-factor-with-temperature, p7-05-one-or-two, p7-05-where-it-comes-back, p7-05-two-borders, p7-05-prediction-first, p7-05-then-the-points, p7-05-choose-the-size, p7-05-check-how-steep, p7-05-line-to-zero, p7-05-five-values, p7-05-where-to-measure, p7-05-gamma-with-warmth, p7-05-silver-hub, p7-05-check-which-product, p7-05-ladder-that-moves, p7-05-formal-shift, p7-05-seventy-seven-errors, p7-05-budget-of-a-millivolt, p7-05-seven-ratios, p7-05-wrong-double-the-equation, p7-05-problem-two-strips, p7-05-time-line, p7-05-summary-map]
+sims: []
+data: [P2/bates-bower-1954, P2/nbs-270, A1/hamer-wu-nacl]
+sources: [bates1954, hamer1972, iapws2011, wagman1968, wagman1969, ozkaya2002, nernst1889, wikipediadebyehuckel2026, wikipediasubthreshold2026]
+source: content/P7-electrochemistry/05-the-nernst-equation/chapter.yaml
+source_hash: 106bb0aa
+translator: agent:vi-2026-12
+reviewed_by: ""
