@@ -73,7 +73,7 @@ chbFigure("ham-ruler-chooser", (function () {
       SETS[v.set].forEach(function (q) {
         var x = X(q[2][v.ruler]), y = Y(q[3]), far = q[0] === "p" && (v.set ? q[1] === "CN" || q[1] === "NO2" : q[1] === "CH3");
         out.push('<circle r="4.6" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" ' + (q[0] ? ink("fill", q[0] === "p" ? PARA : META) : 'class="dot"') + "/>");
-        if (far) out.push(text("num", x - 9, y - 3, guest(q[0], q[1]), "end"));
+        if (far) out.push(v.set ? text("num", x - 9, y - 3, guest(q[0], q[1]), "end") : text("num", x + 9, y - 3, guest(q[0], q[1]), "start"));
       });
       out.push('<circle r="4.6" cx="' + (X0 + 12) + '" cy="' + (H - 10) + '" ' + ink("fill", META) + '/><circle r="4.6" cx="' + (X0 + 92) + '" cy="' + (H - 10) + '" ' + ink("fill", PARA) + "/>");
       out.push(text("num", X0 + 22, H - 6, '<tspan class="it">meta</tspan>', "start"), text("num", X0 + 102, H - 6, '<tspan class="it">para</tspan>', "start"));
