@@ -982,3 +982,16 @@ card-counter:
   buy: {en: "cut from the thick card of an old box, or from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua ở cửa hàng đồ chơi"}
   disposal: {en: "keep them in a closed box for the next lab, or the waste bin", vi: "cất trong hộp đậy kín cho lần sau, hoặc bỏ vào thùng rác"}
   note: "Pieces of thick card, 2 cm wide or more, with no metal in them. An adult cuts them with scissors on a table before the lab. A small part that can choke: no child under six years and no animal is in the room, and a counter never goes into the mouth. They are counted before and after the game."
+
+# The lab of M1 Chapter 1: pieces of packaging in tap water and in salt water (docs/plan/volumes/M1.md, Section 7.3)
+
+shop-plastic:
+  name: {en: "piece of clean shop plastic", vi: "mẩu nhựa bao bì sạch"}
+  words: {en: ["shop plastic", "piece of shop plastic", "pieces of shop plastic"], vi: ["mẩu nhựa bao bì", "mẩu nhựa bao bì sạch"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 8 pieces}
+  adult: true
+  buy: {en: "an empty, washed package of food or water with a printed code", vi: "hộp hoặc chai đựng thức ăn hay nước đã hết, đã rửa sạch, có in mã số"}
+  disposal: {en: "the bin for plastic, or the household waste; never a drain", vi: "thùng rác nhựa, hoặc rác sinh hoạt; không bao giờ cho vào cống"}
+  note: "Only stiff packaging that held food or water and has a printed code. No bottle of a cleaner, a medicine or an oil. No foam, no film and no bag, because a film can close the mouth of a child. An adult cuts the pieces with scissors, never with a blade, about as large as a coin and with round corners. A stiff cup of polystyrene splinters, so the adult wears safety glasses and nobody else stands near. A piece with a sharp edge goes into the bin. A small part that can choke: no child under six years and no animal is in the room, no piece goes into a mouth, and the pieces are counted before and after. The pieces go into tap water or salt water only. They are never heated, melted or burned, and no other liquid touches them. The package is not used for food again."

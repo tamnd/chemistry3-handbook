@@ -11,7 +11,7 @@
     vi: mắt xích
   forms:
     en: [repeat units]
-  home: M1/01-the-bottle-the-bag-and-the-jacket
+  home: M1/01-the-bottle-the-bag-and-the-jacket/02-the-unit-that-comes-back
   prerequisites: [molecule, covalent-bond]
 - id: end-group
   term:
@@ -19,7 +19,7 @@
     vi: nhóm cuối mạch
   forms:
     en: [end groups]
-  home: M1/01-the-bottle-the-bag-and-the-jacket
+  home: M1/01-the-bottle-the-bag-and-the-jacket/02-the-unit-that-comes-back
   prerequisites: [repeat-unit]
 - id: polymer
   term:
