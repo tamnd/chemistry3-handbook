@@ -1466,7 +1466,7 @@
   term:
     en: vibrational coupling
     vi: sự ghép dao động
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/02-springs-and-masses
   prerequisites: [normal-mode]
 - id: fermi-resonance
   term:
@@ -1474,7 +1474,7 @@
     vi: cộng hưởng Fermi
   forms:
     en: [Fermi resonances]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/04-when-two-dances-meet
   prerequisites: [vibrational-coupling, overtone]
 - id: combination-band
   term:
@@ -1482,7 +1482,7 @@
     vi: dải tổ hợp
   forms:
     en: [combination bands]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/05-groups-and-the-whole
   prerequisites: [overtone, normal-mode]
 - id: raman-shift
   term:
