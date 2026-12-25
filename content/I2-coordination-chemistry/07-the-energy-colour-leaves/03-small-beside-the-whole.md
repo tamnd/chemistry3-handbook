@@ -42,7 +42,7 @@ The fourth point, magnesium, is there so that you do not become too sure of your
 Manganese(II) and its six water molecules. The heat bar is counted with the hydrogen ion as zero, so do not take its length as a share. Only this matters: one bar is long, and the other one is nothing.
 :::
 
-And how large is the hump beside the *whole*? With the heats of single ions one cannot say, because the hydrogen ion got its zero by agreement. One can say it for a neutral pair. In @fig:cfs-holds a nickel ion went into water together with two chloride ions. That heat is a real one, 2853 kJ/mol, and 122 of it come from the shelves. This is 4 percent.
+And how large is the hump beside the *whole*? With the heats of single ions one cannot say, because the hydrogen ion got its zero by agreement. One can say it for a neutral pair. In @fig:cfs-holds a nickel ion went into water together with two chloride ions. That heat is a real one, 2853 kJ/mol (from the later table of 1982 [@wagman1982]), and 122 of it come from the shelves. This is 4 percent.
 
 Manganese(II) says it even more shortly. It has a gap, its electrons sit on two shelves, and all in all they win nothing. Still it holds six water molecules, and it is not in danger of losing them all.
 

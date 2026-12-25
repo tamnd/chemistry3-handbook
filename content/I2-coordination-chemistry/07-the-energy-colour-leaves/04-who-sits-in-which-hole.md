@@ -80,7 +80,7 @@ The two kinds of manganese in $\ce{Mn3O4}$, from a natural crystal at 22 °C [@c
 
 It is tempting to stop here, with two good answers and a satisfied feeling. But a rule is worth what it does with *all* cases, and not with two that somebody picked.
 
-Hugh O'Neill and Alexandra Navrotsky went through the simple spinels in 1983. In about half of the cases where one can use this theory, they wrote, it does not foretell the right places [@oneill1983].
+Hugh O'Neill and Alexandra Navrotsky wrote about the simple spinels in 1983. In about half of the cases where one can use this theory, they say, it does not foretell the right places [@oneill1983]. For the count they point to a table that somebody else had made, Glidewell in 1976. We have not seen that table.
 
 Half! A coin would do as well. So what is going on?
 

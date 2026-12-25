@@ -92,7 +92,7 @@ From the green of nickel we got 122 kJ/mol. You want this number good to 5 kJ/mo
 1. How well must you know the gap, in $\unit{cm^-1}$?
 2. The band lies at $\qty{8500}{cm^-1}$. How many nanometres are that at this place?
 3. The band is more than $\qty{1000}{cm^-1}$ wide. Is it hopeless?
-4. For which ion does an error of the gap do the least harm? For which of the five ions with a hump does it do the most?
+4. For which of the ions from manganese to copper does an error of the gap do no harm at all? For which does it do the most?
 :::
 
 ::: exercise exr:hmp-one-or-two {level=2 kind=data views=true}
@@ -162,7 +162,7 @@ Water is not the only thing that surrounds an ion. @fig:hmp-lattice shows the he
 :::
 
 ::: figure fig:hmp-lattice {fig=i2-07-lattice-has-humps-too width=1}
-For @exr:hmp-lattice. Computed from [@wagman1968; @wagman1969; @wagman1971; @parker1971]. One line of the grid is one hundred.
+For @exr:hmp-lattice. Computed from [@wagman1968; @wagman1969; @wagman1971; @parker1971]. One line of the grid is one hundred. For the chloride ion in the gas this old table has a value about 13 kJ/mol lower than the edition of 1982 [@wagman1982], so a newer book has every heat about 26 kJ/mol lower. The humps stay as they are.
 :::
 
 ::: exercise exr:hmp-who-wins {level=3 kind=derivation views=true}

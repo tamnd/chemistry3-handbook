@@ -25,5 +25,5 @@ But the gap of manganese(II) with six water is $\qty{8500}{cm^-1}$, the same as 
 
 It sounds right, because one sees copper so often with four ligands in a square, and because the rule "twice the charge" happens to fit.
 
-But zinc(II), nickel(II) and manganese(II) have the same charge, and with water they have six neighbours at nearly equal distances. In the crystals of @sec:hmp-four-and-two copper has six neighbours as well. Four are near and two are far, and in a drawing the far ones are easily left out. What is special about copper(II) is its ninth d electron, and not its charge.
+But zinc(II), nickel(II) and manganese(II) have the same charge, and with water they have six neighbours at nearly equal distances. In the crystals of @sec:hmp-four-and-two copper has six neighbours as well. In copper sulfate four are near and two are far, and in a drawing the far ones are easily left out. What is special about copper(II) is its ninth d electron, and not its charge.
 :::

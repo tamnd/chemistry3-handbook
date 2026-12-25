@@ -16,7 +16,7 @@ From the number of d electrons with high spin to what follows from it.
 - *The line is drawn and not measured.* It goes through the three ions that win nothing. Another line gives other numbers, but still two humps.
 - *Small beside the whole.* Size and charge give nearly all of the heat. The hump decides between neighbours: it puts nickel before zinc.
 - *Spinels.* A metal ion sits in a hole with four or with six oxygen ions. Three and eight d electrons win the most with six. Where the advantage is small, the rule often fails.
-- *Copper stretches.* With one or three electrons on the two upper places, six equal distances cannot last. In crystals copper(II), chromium(II) and manganese(III) have four near neighbours and two far ones.
+- *Copper stretches.* With one or three electrons on the two upper places, six equal distances cannot last. In most of our crystals copper(II), chromium(II) and manganese(III) have four near neighbours and two far ones.
 - *Measured and concluded.* The distances in crystals are measured. The reason comes from a model. The shape of copper(II) in water is in dispute.
 
 ## What goes wrong, and what helps

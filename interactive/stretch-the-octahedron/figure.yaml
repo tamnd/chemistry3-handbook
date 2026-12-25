@@ -6,7 +6,9 @@
 #   x2 - y2 : 0.6 (2/21 a^-5 + 19/21 b^-5) - the same T part
 #   xy      : -0.4 (-1/7 a^-5 + 8/7 b^-5) - the same T part
 #   xz, yz  : -0.4 (4/7 a^-5 + 3/7 b^-5) + half of the T part
-# At a stretch of 12 percent the script gives -0.17, 1.49, 0.13 and -0.72, and nine electrons are 0.89 gaps lower than before.
+# At a stretch of 12 percent the script gives -0.17, 1.49, 0.12 and -0.72, and nine electrons are 0.89 gaps lower than before.
+# The electrons fill the places by height, with as many single ones as there can be: one into each of the five, then the others from the lowest up.
+# Near 9 percent z2 falls below xy, and for eight electrons the pair moves from xy to z2.
 inputs:
   - key: stretch
     label: {en: "Two neighbours farther away, percent", vi: "Hai láng giềng ra xa thêm, phần trăm"}
@@ -39,13 +41,20 @@ say:
   little:
     en: "The upper two are filled evenly. The stretch wins little or nothing."
     vi: "Hai mức trên được lấp đều. Kéo dài gần như không được lợi gì."
+  crossed:
+    en: "z² has fallen below xy. The pair now sits on z², and eight electrons win something too."
+    vi: "z² đã xuống thấp hơn xy. Cặp electron nay nằm ở z², nên tám electron cũng được lợi."
 checks:
   - in: {stretch: 0, n: 9}
     out: {apart: 0, gain: 0, say: equal}
   - in: {stretch: 12, n: 9}
     out: {apart: 1.66, gain: 0.89, say: wins}
+  - in: {stretch: 8, n: 9}
+    out: {apart: 1.13, gain: 0.59, say: wins}
+  - in: {stretch: 8, n: 8}
+    out: {apart: 1.13, gain: 0.05, say: little}
   - in: {stretch: 12, n: 8}
-    out: {apart: 1.66, gain: 0.12, say: little}
+    out: {apart: 1.66, gain: 0.41, say: crossed}
   - in: {stretch: 15, n: 9}
     out: {apart: 2.04, gain: 1.11, say: wins}
   - in: {stretch: 15, n: 10}

@@ -18,7 +18,7 @@ def foretold_and_read(c):
             say(c, a + 0.32, y + 0.27, f"{value:.0f}", bold=not light)
         say(c, x, 0.8, metal, bold=True, hue=HUE[metal])
     bar(c, 5.3, 5.7, 6.2, 6.5, GREY, 0.8)
-    say(c, 5.85, 6.35, "foretold from the first band", pos="right")
+    say(c, 5.85, 6.35, "foretold from the gap", pos="right")
     bar(c, 10.3, 10.7, 6.2, 6.5, GREY)
     say(c, 10.85, 6.35, "read from the line", pos="right")
     say(c, 0.1, 6.35, "kJ/mol", pos="right", hue="muted")

@@ -27,10 +27,12 @@ Could that be an accident of this one salt? In copper sulfate the four near oxyg
 Then let us take a row of salts in which everything is the same except the metal. There is such a family: ammonium, sulfate, a metal, and six water molecules around the metal and nothing else.
 
 ::: figure fig:hmp-hydrates {fig=i2-07-row-of-hydrates width=1}
-The three distances from the metal to its water molecules in five salts of one family, two water molecules at each distance. Computed from the records [@cod2310445; @cod2310448; @cod2204139; @cod2009678; @cod2019135].
+The three distances from the metal to its water molecules in five salts of one family, two water molecules at each distance. Cobalt and nickel were measured at 298 K and copper at 273 K. The records of manganese and iron give no temperature. Computed from the records [@cod2310445; @cod2310448; @cod2204139; @cod2009678; @cod2019135].
 :::
 
 Six times the same ligand, five times the same crystal. For manganese, iron, cobalt and nickel the six distances of one ion differ by 3 to 7 pm. For copper they differ by 23. The nearest two water molecules are at 196.6 pm and the farthest at 220.0.
+
+Look once more at copper. This is not four near and two far. The other two stand in the middle, at 208.6 pm, so it is two, two and two. This salt is not the clean case that copper sulfate is. What it shares with copper sulfate is that the six are *not equal*, and by much more than for the other four metals. Keep this in mind for the law below, because it asks for no more than that.
 
 And now take the mean of all six. It is 206 pm for nickel, 208 for copper and 209 for cobalt. Copper is not larger or smaller than its neighbours in the row. It has the same room, and it has divided it up differently.
 
@@ -67,9 +69,11 @@ The first point is why the lower shelf is quiet. Its places look past the ligand
 Six charges around a metal ion. Two of them go away and the four others come nearer by half as much, in percent. The five places come apart. In the moving figure you can also change the number of electrons.
 :::
 
-@fig:hmp-stretch is the model of Chapter 4 once more: point charges and five clouds. Slide the stretch to 12 percent. The two upper places are now 1.66 gaps apart, the lower three have moved too, and nine electrons together lie 0.89 gaps lower than before. Now take one electron away. With eight the whole prize shrinks to 0.12. With ten it is nothing.
+@fig:hmp-stretch is the model of Chapter 4 once more: point charges and five clouds. Slide the stretch to 8 percent. The two upper places are now 1.13 gaps apart, the lower three have moved too, and nine electrons together lie 0.59 gaps lower than before. Now take one electron away. With eight the whole prize shrinks to 0.05. With ten it is nothing.
 
-Why did we take 12? With 12 percent more above and below, and 6 percent less around the middle, the far distance is $1.12/0.94 = 1.19$ times the near one. In copper sulfate, on the left, it is $236.2/197.3 = 1.20$. So the picture has about the shape of a real copper ion.
+What if you pull further? Near 9 percent something happens to eight electrons. The place $\mathrm{d}_{z^2}$ has come down so far that it falls *below* $\mathrm{d}_{xy}$. From there on the pair sits on $\mathrm{d}_{z^2}$ and the single electron on $\mathrm{d}_{xy}$, and now eight win something too: 0.41 gaps at 12 percent. So why does nickel not stretch? Because of the first step. For nine electrons the first percent already brings 0.08 gaps. For eight it brings 0.001. Somebody would have to pull the two ligands a long way out before the prize begins, and pulling costs energy.
+
+With 12 percent the picture has about the shape of a real copper ion, and nine electrons win 0.89 gaps. How do we know the shape? With 12 percent more above and below, and 6 percent less around the middle, the far distance is $1.12/0.94 = 1.19$ times the near one. In copper sulfate, on the left, it is $236.2/197.3 = 1.20$. The two agree well.
 
 ::: pitfall pit:hmp-more-stretch-more-prize (The curve has no end)
 In the model the prize for nine electrons only grows with the stretch. If that were all, the two ligands would go away for good. They do not, because each of them is held by its attraction to the metal ion, and it costs energy to pull it off. The model of this figure counts the d electrons and leaves this cost out. So it can tell you *who* stretches. How far, it cannot tell.
@@ -110,7 +114,7 @@ The story of copper is so good that one tells it too smoothly. Let us take it ap
 
 *From a model* is the reason. Nobody has seen the pair sit in the place that points up and down. We have concluded it, because it fits the whole row: four, nine, and never eight.
 
-And then there is a sentence that stands in many books and also in some of our figures: copper(II) *in water* is $\ce{[Cu(H2O)6]^2+}$, with four water near and two far. This one is in dispute. A solution has no crystal, so the distances have to be read in another way, from the absorption of X-rays close to the copper atom. A team at Stanford and Frascati did this and published it in 2018. In the liquid they find mostly *five* water molecules: four at 195 pm around the middle, and one at 223 on one side [@frank2018]. They write that the picture of the stretched octahedron should be given up for the solution. Their pyramid does not break the law of Jahn and Teller. In it, too, the two upper places are no longer equal. But it is another shape.
+And then there is a sentence that stands in many books and also in some of our figures: copper(II) *in water* is $\ce{[Cu(H2O)6]^2+}$, with four water near and two far. This one is in dispute. A solution has no crystal, so the distances have to be read in another way, from the absorption of X-rays close to the copper atom. A team at Stanford and Frascati did this and published it in 2018. In the liquid they find mostly *five* water molecules: four at 195 pm around the middle, and one on one side at 223, which may be wrong by 11 [@frank2018]. Beside this shape they find a second one, with less room for a simple name. They write that the picture of the stretched octahedron should be given up for the solution. Their pyramid does not break the law of Jahn and Teller. In it, too, the two upper places are no longer equal. But it is another shape.
 
 We cannot settle this for you. So we say "copper(II) in water" in this chapter where we mean the ion in the solution, and we give six distances only for crystals.
 

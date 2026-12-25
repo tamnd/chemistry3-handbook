@@ -134,7 +134,7 @@ To about $\qty{350}{cm^-1}$, or 46 nm at this place.
 1. The hump is $1.2$ gaps. So the gap may be wrong by $5/1.2 = 4.2$ kJ/mol, and $4.2/11.96 \times 1000 = \qty{350}{cm^-1}$. That is 4 percent of 8500.
 2. $10^7/8500 = 1176$ nm and $10^7/8850 = 1130$ nm. They are 46 nm apart.
 3. No. The gap is read from the top of the band, and one can find the top of a smooth band much better than its width. But look at what is asked: 4 percent. If the band has a shoulder, the reading may well be off by that much.
-4. The error counts with the number in front of the gap. It does the least harm for iron, with 0.4, where $\qty{350}{cm^-1}$ are less than 2 kJ/mol. It does the most for nickel, with 1.2. So nickel is a good example only because its band is well known.
+4. The error counts with the number in front of the gap. For manganese this number is zero. It has a gap, and you may get it as wrong as you like, the stabilization stays zero. Of the ions with a hump iron suffers least, with 0.4, where $\qty{350}{cm^-1}$ are less than 2 kJ/mol. Nickel suffers most, with 1.2. So nickel is a good example only because its band is well known.
 :::
 
 ::: answer exr:hmp-one-or-two

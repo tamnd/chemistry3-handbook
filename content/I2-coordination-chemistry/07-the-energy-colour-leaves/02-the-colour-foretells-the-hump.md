@@ -116,10 +116,10 @@ Foretold from the colour, and read from the line, in kJ/mol.
 Five pairs of bars in @fig:hmp-compare, and nowhere are they more than 12 kJ/mol apart. That is good for a sum that fits on the edge of a newspaper. It is not perfect, and it should not be. The gap was measured in water at rest, the heat contains everything that happens when an ion goes into water, and the line is a pencil line. If all five had fitted to the last digit, we would have looked for a mistake.
 
 ::: figure fig:hmp-foretold {fig=i2-07-two-humps-foretold width=1}
-The whole row, foretold from the gaps. Below each bar stands the gap in $\unit{cm^-1}$. For scandium and titanium we have no gap with six water at the charge 2+.
+The whole row, foretold from the gaps. Below each point stands the gap in $\unit{cm^-1}$. For scandium and titanium we have no gap with six water at the charge 2+.
 :::
 
-@fig:hmp-foretold has something that the table of heats does not have: a bar for vanadium. Its gap with water is $\qty{12600}{cm^-1}$. It should have the tallest hump of all.
+@fig:hmp-foretold has something that the table of heats does not have: a point for vanadium. Its gap with water is $\qty{12600}{cm^-1}$. It should have the tallest hump of all.
 
 ::: figure fig:hmp-check-vanadium {fig=i2-07-check-hump-of-vanadium width=1}
 The left half of the row. The place of vanadium is empty.
