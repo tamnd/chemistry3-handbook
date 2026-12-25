@@ -1,0 +1,16 @@
+key: jeevanjee2020
+type: article
+authors:
+  - "Nadir Jeevanjee"
+  - "Stephan Fueglistaler"
+title: "Simple Spectral Models for Atmospheric Radiative Cooling"
+journal: "Journal of the Atmospheric Sciences"
+volume: "77"
+number: "2"
+year: 2020
+pages: "479-497"
+doi: "10.1175/JAS-D-18-0347.1"
+open: true
+note: "Read in an open copy: the parts on the band of CO2 and the table of its numbers."
+uses:
+  E2/06: "The strength of the middle of the CO2 band, and how fast it falls to the sides, for our small model of the last layer."

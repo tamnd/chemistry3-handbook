@@ -1,0 +1,53 @@
+# F7, chapter 11. The share of each ligand in the strength of a d orbital. The still picture is figs/F7/f7-11-two-shapes-one-strength.py.
+# The area of a ball follows its share, which is the square of the value of the orbital at its place.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: z
+    label: {en: "Share of the two ligands on z", vi: "Phần của hai phối tử trên z"}
+    digits: 2
+  - key: x
+    label: {en: "Share of the two ligands on x", vi: "Phần của hai phối tử trên x"}
+    digits: 2
+  - key: y
+    label: {en: "Share of the two ligands on y", vi: "Phần của hai phối tử trên y"}
+    digits: 2
+  - key: sum
+    label: {en: "Strength, the sum of all six", vi: "Độ mạnh, tổng của cả sáu"}
+    digits: 2
+say:
+  three:
+    en: "The shares are not equal, but they add up to 3."
+    vi: "Các phần không bằng nhau, nhưng cộng lại bằng 3."
+  zero:
+    en: "All six ligands stand where the orbital is zero. The strength is 0."
+    vi: "Cả sáu phối tử nằm ở chỗ orbital bằng không. Độ mạnh là 0."
+checks:
+  - in: {shape: 1, turn: 0, tilt: 0}
+    out: {z: 0, x: 0, y: 0, sum: 0, say: zero}
+  - in: {shape: 2, turn: 0, tilt: 0}
+    out: {z: 0, x: 0, y: 0, sum: 0, say: zero}
+  - in: {shape: 3, turn: 0, tilt: 0}
+    out: {z: 0, x: 0, y: 0, sum: 0, say: zero}
+  - in: {shape: 4, turn: 0, tilt: 0}
+    out: {z: 0, x: 1.5, y: 1.5, sum: 3, say: three}
+  - in: {shape: 5, turn: 0, tilt: 0}
+    out: {z: 2, x: 0.5, y: 0.5, sum: 3, say: three}
