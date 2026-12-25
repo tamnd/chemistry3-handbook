@@ -6,7 +6,7 @@ title: Electron Carriers
 Sugar on the left, oxygen on the right. Outside a cell they can meet in one step. Inside, the electrons go down a stairway, and somebody carries them from step to step.
 :::
 
-Sugar and oxygen could meet at once. Light a sugar cube with a bit of help, and they do: a flame, some smoke, a lot of heat, and nothing is left to work with. In you the same two substances are at work in this second, and there is no flame. In fact they never meet. On this road no molecule of the oxygen that you breathe in touches a piece of sugar.
+Sugar and oxygen could meet at once. A sugar cube that somebody lights with a bit of help burns: a flame, some smoke, a lot of heat, and nothing is left to work with. In you the same two substances are at work in this second, and there is no flame. In fact they never meet. On this road no molecule of the oxygen that you breathe in touches a piece of sugar.
 
 Something must travel between them, then. It is not heat and it is not light. It is electrons, 24 of them for each molecule of glucose. They leave the sugar two by two, they ride on small molecules, and only the last carrier hands them to oxygen.
 
