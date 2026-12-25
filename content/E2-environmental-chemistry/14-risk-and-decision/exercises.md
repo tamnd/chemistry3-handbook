@@ -135,7 +135,7 @@ Of 1000 wells ten have too much of a substance. A quick test is wrong in 5 perce
 1. How many wells get an alarm? How many of these are truly over the limit?
 2. Derive a formula for the share of true alarms, with the share $s$ of bad wells and the error $f$ of the test.
 3. All wells with an alarm are tested a second time. The second error does not depend on the first. What is the share now?
-4. For which $s$ is every second alarm a true one after one test? What does this say about a test for something very rare?
+4. For which $s$ is every second alarm a true one after one test? What does this say about a test for something rare?
 :::
 
 ::: exercise exr:jdg-ten-years-later {level=3 kind=computation}

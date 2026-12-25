@@ -35,7 +35,7 @@ title: Answers
 2. The road and the persons, and that is one half of a risk. The amount is missing: is there solvent in the well, and how much?
 3. A hazard, and only a word for it. Dangerous at which dose, and what happens then?
 4. This says that there is *no* way from the factory to these children. It lowers the risk, although the hazard is the same.
-5. A risk: a harm, a chance, a time and a number of people. The doubt is still missing.
+5. A risk: a harm, a chance, a time, and how many people. The doubt is still missing.
 6. A hazard on a road. To get a risk you need the number of lorries, how often one has an accident, and how near the stream is.
 :::
 
@@ -86,7 +86,7 @@ At the best point the two dangers are *not* equally large. What is equal is how 
 
 ::: solution exr:jdg-take-apart
 1. Example: Bangladesh with 50 and Denmark with 5. The costs can explain much of it, because millions of single wells cannot be given a filter in one year. The method explains nothing, because both numbers can be measured. For the Dutch companies with less than 1 the part "custom and trust" may count: a company can promise more than the law asks for. These are guesses, as long as you have not read the reasons in the laws.
-2. *What you see:* clear water. *The particles:* very few ions with arsenic among the water molecules, and many others from the rock. *The symbols:* $7\times 2/60 = 0.23$ µg/kg each day.
+2. *What you see:* clear water. *The particles:* a few ions with arsenic among the water molecules, and many others from the rock. *The symbols:* $7\times 2/60 = 0.23$ µg/kg each day.
 3. None. What changes is a line in a law, and it is in none of the three views.
 :::
 

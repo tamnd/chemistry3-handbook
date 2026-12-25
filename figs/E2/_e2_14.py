@@ -5,6 +5,7 @@ Money is violet, a measured value is a filled dot, a computed value a line, and 
 one figure draws stand here once.
 """
 
+import itertools
 import math
 
 import numpy as np
@@ -51,7 +52,7 @@ from _e2_02 import (
 MONEY = "#6D28D9"
 # 66 FR 6976, 22 January 2001: limit in ug/L, cost in million dollars of 1999 a year at 3 percent, deaths avoided a year (low, high)
 RULE = ((20, 66.8, 10.2, 11.3), (10, 180.4, 21.3, 29.8), (5, 414.8, 29.1, 53.7), (3, 697.8, 32.6, 74.1))
-_steps = [(b[1] - a[1], b[2] - a[2], b[3] - a[3]) for a, b in zip(RULE, RULE[1:], strict=False)]
+_steps = [(b[1] - a[1], b[2] - a[2], b[3] - a[3]) for a, b in itertools.pairwise(RULE)]
 assert [round(s[0]) for s in _steps] == [114, 234, 283]
 assert [(round(s[0] / s[2]), round(s[0] / s[1])) for s in _steps] == [(6, 10), (10, 30), (14, 81)]
 

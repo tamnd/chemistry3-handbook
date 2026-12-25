@@ -27,7 +27,7 @@ After this chapter you can:
 - say what the difference is between a [[hazard>|hazard]] and a risk;
 - turn a concentration and a glass into a dose;
 - take a limit apart, and find what is science in it and what is not;
-- turn "twice the risk" into a number of people;
+- turn "twice the risk" into people that you can count;
 - compute what the *next* life costs, and say who pays;
 - say what to do when nobody knows enough, and when to look again;
 - check a sentence from a newspaper, and write a better one.

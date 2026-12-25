@@ -9,7 +9,7 @@ Paracelsus, a physician of the sixteenth century, is quoted with the words that 
 :::
 
 ::: note {for=history}
-The people who guessed in 1978 were a group of 40 in a larger study, and they were told the number for road traffic, so that they had a scale [@lichtenstein1978]. They were not asked about numbers alone. The authors tried what could explain the errors. How often a cause stood in newspapers, and how many people die of it at once, both helped to forecast them. And they told one group about the error before it guessed. It did not help.
+The people who guessed in 1978 were a group of 40 in a larger study, and they were told the number for road traffic, so that they had a scale [@lichtenstein1978]. They were not asked only about numbers. The authors tried what could explain the errors. How often a cause stood in newspapers, and how many people die of it at once, both helped to forecast them. And they told one group about the error before it guessed. It did not help.
 :::
 
 ::: note {for=history}

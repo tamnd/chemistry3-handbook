@@ -27,7 +27,7 @@ For a substance in water the meeting has a number. It is called the *dose*: how 
 $$ \text{daily dose} = \frac{\text{concentration} \times \text{water drunk in a day}}{\text{body mass}} $$ {#eq:jdg-dose}
 
 ::: figure fig:jdg-three-views {fig=e2-14-three-views-dose width=1}
-Three views of one glass. What you see: clear water. The particles: among very many water molecules a few that carry arsenic, far more thinly spread than any drawing can show. The symbols: a concentration, a volume and a mass, and what follows.
+Three views of one glass. What you see: clear water. The particles: among countless water molecules a few that carry arsenic, far more thinly spread than any drawing can show. The symbols: a concentration, a volume and a mass, and what follows.
 :::
 
 ::: example ex:jdg-two-glasses (Two people at one table)
