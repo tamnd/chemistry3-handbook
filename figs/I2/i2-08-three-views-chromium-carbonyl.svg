@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.18pt" viewBox="0 0 378.07 127.18">
 <!-- figure i2-08-three-views-chromium-carbonyl from figs/I2/i2-08-three-views-chromium-carbonyl.py, function three_views_chromium_carbonyl; fig:mlo-three-views -->
-<metadata id="m3-figure">{"name": "i2-08-three-views-chromium-carbonyl", "source": "figs/I2/i2-08-three-views-chromium-carbonyl.py", "function": "three_views_chromium_carbonyl", "labels": ["fig:mlo-three-views"], "sha256": "f9c70ec4f56107f3c398ee7015aa5fdce9e1e28c29f846918ed061cd997e4c27", "kind": "three-views", "alt": "Three views of chromium hexacarbonyl. What you see: white crystals in a closed glass tube. What the particles do: one chromium atom with six carbon atoms round it and an oxygen atom behind each. What the symbols say: C r, C O six times, and the two distances, chromium to carbon 191 to 192 pm and carbon to oxygen 114 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-three-views-chromium-carbonyl", "source": "figs/I2/i2-08-three-views-chromium-carbonyl.py", "function": "three_views_chromium_carbonyl", "labels": ["fig:mlo-three-views"], "sha256": "d259cdc1dbd54b0f1330fb4ef117683d25871797080947796f88365679f0f751", "kind": "three-views", "alt": "Three views of chromium hexacarbonyl. What you see: white crystals in a closed glass tube. What the particles do: one chromium atom with six carbon atoms round it and an oxygen atom behind each. What the symbols say: C r, C O six times, and the two distances, chromium to carbon 191 to 192 pm and carbon to oxygen 114 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
