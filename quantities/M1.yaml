@@ -162,3 +162,8 @@
   dim: Θ
   unit: K
   home: M1/13-hard-soft-and-stretchy
+- symbol: q
+  name: mean number of cuts for each chain
+  dim: 1
+  unit: 1
+  home: M1/14-the-life-of-a-plastic

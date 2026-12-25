@@ -1,0 +1,14 @@
+key: strakova2026
+type: article
+authors: ["Mária Straková", "Slávka Hlaváčiková", "Jozef Feranc", "Henrieta Suchánková", "Zuzana Kramárová", "Michal Ďurfina", "Leona Omaníková", "Mohammadhassan Rahnama Hezaveh", "Katarína Tomanová", "Zuzana Vanovčanová", "Ján Kruželák", "Pavol Alexy", "Roderik Plavec"]
+title: "Effects of Repeated Thermo-Mechanical Processing on the Degradation Behavior of Bottle-Grade PET Under Controlled Conditions"
+journal: "Polymers"
+volume: 18
+number: 3
+year: 2026
+pages: "416"
+doi: 10.3390/polym18030416
+open: true
+note: "Read at PubMed Central, PMC12899093. Licence CC BY 4.0. Most values are given only in graphs, and we read them there."
+uses:
+  M1/14: "A PET that went through an extruder up to four times: molar masses, viscosity, crystals and colour, the data lab."

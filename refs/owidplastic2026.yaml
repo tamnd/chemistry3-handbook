@@ -1,0 +1,12 @@
+key: owidplastic2026
+type: web
+authors: ["Hannah Ritchie", "Veronika Samborska", "Max Roser"]
+title: "Plastic Pollution"
+publisher: "Our World in Data"
+year: 2023
+url: https://ourworldindata.org/plastic-pollution
+accessed: 2026-12-26
+open: true
+note: "The page and two of its tables: plastic production from 1950 to 2019, and what became of the waste of 2019. Licence CC BY 4.0. The numbers after 2015 go back to a report of the OECD of 2022, which we did not open."
+uses:
+  M1/14: "How much plastic was made in each year, and the fate of the waste of 2019."

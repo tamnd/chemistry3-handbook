@@ -299,3 +299,9 @@ symbols:
     concept: semicrystalline-polymer
     volume: M1/13-hard-soft-and-stretchy
     local: false
+  - latex: q
+    macro: ""
+    meaning: "mean number of cuts for each chain"
+    concept: chain-scission
+    volume: M1/14-the-life-of-a-plastic
+    local: true
