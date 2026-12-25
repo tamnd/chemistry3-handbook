@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-09-slope-sorts-the-metals from figs/I2/i2-09-slope-sorts-the-metals.py, function slope; fig:hsb-slope -->
-<metadata id="m3-figure">{"name": "i2-09-slope-sorts-the-metals", "source": "figs/I2/i2-09-slope-sorts-the-metals.py", "function": "slope", "labels": ["fig:hsb-slope"], "sha256": "95be5ee83492ff469f47f45d53705917d4b71c20ff300fc4a08716ec0d01b7b9", "kind": "graph", "alt": "A line from minus 6 to plus 7 with twelve marks: chromium minus 5.09, iron(III) minus 4.56, tin minus 2.85, copper minus 1.60, manganese minus 1.50, nickel minus 0.99, cobalt minus 0.96, zinc minus 0.90, lead minus 0.30, cadmium plus 0.78, silver plus 2.91, mercury plus 5.73."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-slope-sorts-the-metals", "source": "figs/I2/i2-09-slope-sorts-the-metals.py", "function": "slope", "labels": ["fig:hsb-slope"], "sha256": "5210cdad3049a14de8ab29065b549276822b25a9497b05e62b54552df70b8b8f", "kind": "graph", "alt": "A line from minus 6 to plus 7 with twelve marks: chromium minus 5.09, iron(III) minus 4.56, tin minus 2.85, copper minus 1.60, manganese minus 1.50, nickel minus 0.99, cobalt minus 0.96, zinc minus 0.90, lead minus 0.30, cadmium plus 0.78, silver plus 2.91, mercury plus 5.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

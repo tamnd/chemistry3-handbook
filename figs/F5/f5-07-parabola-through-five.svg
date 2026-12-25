@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.83pt" height="147.67pt" viewBox="0 0 303.83 147.67">
 <!-- figure f5-07-parabola-through-five from figs/F5/f5-07-smooth.py, function parabola; fig:fou-parabola -->
-<metadata id="m3-figure">{"name": "f5-07-parabola-through-five", "source": "figs/F5/f5-07-smooth.py", "function": "parabola", "labels": ["fig:fou-parabola"], "sha256": "5e92db2d9f0a4d501e097c0cddb5ed81a5e6bdf093bfdc371862329bd6787acc", "kind": "graph", "alt": "Five dots, 6, 9, 10, 9, 6, on a blue parabola with its top at 10. A dashed orange line at 8, their mean, passes two units below the top."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-parabola-through-five", "source": "figs/F5/f5-07-smooth.py", "function": "parabola", "labels": ["fig:fou-parabola"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "alt": "Five dots, 6, 9, 10, 9, 6, on a blue parabola with its top at 10. A dashed orange line at 8, their mean, passes two units below the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

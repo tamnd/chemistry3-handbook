@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-10-free-against-total from figs/I2/i2-10-free-against-total.py, function free; fig:stb-free-total -->
-<metadata id="m3-figure">{"name": "i2-10-free-against-total", "source": "figs/I2/i2-10-free-against-total.py", "function": "free", "labels": ["fig:stb-free-total"], "sha256": "4081a66321fd961f342f99fc15f43ea5900ae0733844dc6358319c4aede9ad27", "kind": "graph", "alt": "Three curves of the free ammonia over all ammonia, from 0 to 0.20 mol/L. With 0.001 mol/L of nickel the curve lies almost on the thin line where all is free. With 0.010 it lies lower, and with 0.050 it stays near zero for a long way."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-free-against-total", "source": "figs/I2/i2-10-free-against-total.py", "function": "free", "labels": ["fig:stb-free-total"], "sha256": "957ace6bd1249425a1135e8983beb7e91c07663e2176193a80537ebfa6f41c02", "kind": "graph", "alt": "Three curves of the free ammonia over all ammonia, from 0 to 0.20 mol/L. With 0.001 mol/L of nickel the curve lies almost on the thin line where all is free. With 0.010 it lies lower, and with 0.050 it stays near zero for a long way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

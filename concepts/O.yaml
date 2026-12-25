@@ -579,7 +579,7 @@
     vi: phản ứng cộng liên hợp
   forms:
     en: [conjugate additions]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/02-near-or-far
   prerequisites: [enone]
 - id: enone
   term:
@@ -587,7 +587,7 @@
     vi: enone
   forms:
     en: [enones]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/01-a-second-poor-carbon
   prerequisites: [conjugation, carbonyl-group]
 - id: electrophilic-aromatic-substitution
   term:
@@ -749,7 +749,7 @@
     vi: năng lượng phân li liên kết
   forms:
     en: [bond dissociation energies]
-  home: O3/02-bond-energies-and-strain
+  home: O3/02-bond-energies-and-strain/01-one-bond-or-the-mean
   prerequisites: [bond-energy]
 - id: group-additivity
   term:
@@ -757,7 +757,7 @@
     vi: tính cộng tính theo nhóm
   forms:
     en: [group values]
-  home: O3/02-bond-energies-and-strain
+  home: O3/02-bond-energies-and-strain/02-a-molecule-from-groups
   prerequisites: [enthalpy-of-formation]
 - id: stereoelectronic-effect
   term:
@@ -803,7 +803,7 @@
   term:
     en: saturation kinetics
     vi: động học bão hoà
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/02-the-bend
   prerequisites: [pre-equilibrium, rate-law]
 - id: common-ion-rate-depression
   term:
@@ -811,7 +811,7 @@
     vi: sự giảm tốc độ do ion chung
   forms:
     en: [common ion effect on the rate]
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/04-the-common-ion
   prerequisites: [steady-state-approximation, carbocation]
 - id: volume-of-activation
   term:

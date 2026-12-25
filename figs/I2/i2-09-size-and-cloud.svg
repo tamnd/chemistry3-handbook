@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-09-size-and-cloud from figs/I2/i2-09-size-and-cloud.py, function cloud; fig:hsb-cloud -->
-<metadata id="m3-figure">{"name": "i2-09-size-and-cloud", "source": "figs/I2/i2-09-size-and-cloud.py", "function": "cloud", "labels": ["fig:hsb-cloud"], "sha256": "309f18e112749d9f0c1c9edf128304c5a60d51c51413fa9531f386517001d558", "kind": "graph", "alt": "A graph with the polarizability from 1 to 16 to the right and the step from fluoride to chloride upwards. Ten ions rise from chromium and iron(III) at the lower left over cobalt, nickel, copper, zinc and manganese to cadmium, silver and mercury. Tin(II) and lead(II) lie far below at the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-size-and-cloud", "source": "figs/I2/i2-09-size-and-cloud.py", "function": "cloud", "labels": ["fig:hsb-cloud"], "sha256": "4afe90d406f9bb5bb1d1fe5def32cf498a4f0da39bc2b5ea51d3b3b8a56d8926", "kind": "graph", "alt": "A graph with the polarizability from 1 to 16 to the right and the step from fluoride to chloride upwards. Ten ions rise from chromium and iron(III) at the lower left over cobalt, nickel, copper, zinc and manganese to cadmium, silver and mercury. Tin(II) and lead(II) lie far below at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

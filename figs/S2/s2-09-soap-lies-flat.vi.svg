@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure s2-09-soap-lies-flat from figs/S2/s2-09-soap-lies-flat.py, function soap_lies_flat; fig:drp-soap-lies-flat -->
-<metadata id="m3-figure">{"name": "s2-09-soap-lies-flat", "source": "figs/S2/s2-09-soap-lies-flat.py", "function": "soap_lies_flat", "labels": ["fig:drp-soap-lies-flat"], "sha256": "af16c174c821bc916aa2749072722d2cc3f94ec15c24ecd3d0e5a12d632f1c21", "kind": "story", "sidecar": "2faa432c873b59e1fd404b54fe41372c10a7a10d473008d92125067dc17f6eb1", "alt": "Three pictures. One: a round hill of water stands on baking paper. Two: Grandfather's hand holds a small spoon over the hill, and one yellow drop of soap hangs on it. Three: the water lies flat and wide on the paper."}</metadata>
+<metadata id="m3-figure">{"name": "s2-09-soap-lies-flat", "source": "figs/S2/s2-09-soap-lies-flat.py", "function": "soap_lies_flat", "labels": ["fig:drp-soap-lies-flat"], "sha256": "af16c174c821bc916aa2749072722d2cc3f94ec15c24ecd3d0e5a12d632f1c21", "kind": "story", "sidecar": "8bf4401d435ef754b4c0009398e5c6caee56d7f971e2dae2b4c306b8768e008d", "alt": "Three pictures. One: a round hill of water stands on baking paper. Two: Grandfather's hand holds a small spoon over the hill, and one yellow drop of soap hangs on it. Three: the water lies flat and wide on the paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

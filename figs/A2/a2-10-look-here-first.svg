@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.58pt" height="194.47pt" viewBox="0 0 368.58 194.47">
 <!-- figure a2-10-look-here-first from figs/A2/a2-10-look-here-first.py, function look; fig:crs-look-here -->
-<metadata id="m3-figure">{"name": "a2-10-look-here-first", "source": "figs/A2/a2-10-look-here-first.py", "function": "look", "labels": ["fig:crs-look-here"], "sha256": "b01a3045014e6d7cdb016751fc59471398e165e45e3b078dc5134d3d028ee270", "kind": "drawing", "alt": "A sheet with one spot. Step 1 is at the spot. Step 2 is an arrow straight up to the proton signal e at 2.03 ppm. Step 3 is an arrow to the left to the carbon line I at 22.8 ppm. At the right stands the reading: e and I belong together, written 2.03/22.8, first across and then down."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-look-here-first", "source": "figs/A2/a2-10-look-here-first.py", "function": "look", "labels": ["fig:crs-look-here"], "sha256": "5947b9bf2e089f1da38c8f9652023e383f398dbb721bab3f399213d0b571486d", "kind": "drawing", "alt": "A sheet with one spot. Step 1 is at the spot. Step 2 is an arrow straight up to the proton signal e at 2.03 ppm. Step 3 is an arrow to the left to the carbon line I at 22.8 ppm. At the right stands the reading: e and I belong together, written 2.03/22.8, first across and then down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.3pt" height="131.12pt" viewBox="0 0 291.3 131.12">
+<!-- figure o2-08-problem-ring-backwards from figs/O2/o2-08-problem-ring-backwards.py, function ring; fig:mic-problem-ring -->
+<metadata id="m3-figure">{"name": "o2-08-problem-ring-backwards", "source": "figs/O2/o2-08-problem-ring-backwards.py", "function": "ring", "labels": ["fig:mic-problem-ring"], "sha256": "2d4e75fb2d42d7b0ba8ae924b4cd2097fc31080c5449027d4d6cccbcacffb638", "kind": "structure", "alt": "A ring of six carbon atoms with a C=O at the top. The C=C begins at the next carbon atom. The carbon atom at its other end has a CH3 group, and the one after it has the group CO-CH3."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 5.94 -2.94 C 5.94 -4.78 4.66 -5.86 3.06 -5.86 C 1.34 -5.86 0.33 -4.48 0.33 -2.77 C 0.33 -1 1.61 0.09 3.12 0.09 C 4.11 0.09 4.89 -0.34 5.38 -1.03 C 5.73 -1.55 5.94 -2.19 5.94 -2.94 Z M 2.95 -5.55 C 4.12 -5.55 5.08 -4.56 5.08 -2.77 C 5.08 -1.17 4.31 -0.23 3.3 -0.23 C 2.2 -0.23 1.19 -1.2 1.19 -2.91 C 1.19 -4.78 2.06 -5.55 2.95 -5.55 Z M 2.95 -5.55 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 121 101 L 162 101 L 162 128.27 L 121 128.27 Z M 121 101 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 124 97 L 165 97 L 165 128.27 L 124 128.27 Z M 124 97 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 100 99 L 146 99 L 146 128.27 L 100 128.27 Z M 100 99 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 134.02 -30.39 L 134.02 -8.96 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 129.6 -30.39 L 129.6 -8.96 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.81 -30.39 L 154.41 -43.43 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 154.41 -43.43 L 154.41 -69.51 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 149.95 -46.18 L 149.95 -66.78 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 154.41 -69.51 L 176.97 -82.55 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 154.41 -69.51 L 131.81 -82.55 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.81 -82.55 L 131.81 -108.63 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 130.71 -110.55 L 148.45 -120.81 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 132.92 -106.73 L 150.66 -116.96 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.81 -108.63 L 109.22 -121.69 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+</g>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.81 -82.55 L 109.22 -69.53 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 109.22 -69.53 L 109.22 -43.43 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 109.22 -43.43 L 131.81 -30.39 " transform="matrix(0.993, 0, 0, -0.993, 3.166, 2.543)"/>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-0" x="130.973" y="9.696"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-0" x="153.415" y="126.298"/>
+</g>
+</svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-02-check-back-to-start from figs/O2/o2-02-check-back-to-start.py, function back_to_start; fig:add-check-back -->
-<metadata id="m3-figure">{"name": "o2-02-check-back-to-start", "source": "figs/O2/o2-02-check-back-to-start.py", "function": "back_to_start", "labels": ["fig:add-check-back"], "sha256": "b7adbb031e69fcbb87af67b7386b805cd537eeaa6c657603a64922eb6bbbe021", "kind": "mechanism", "sidecar": "a9a1d41d0bc2c4f2db888e754351717cbfe76b9e095194e0655be84912aaa3ca", "alt": "Four frames. A: water gives a pair to the carbon atom of the cation with one OR group. B: an oxygen atom of the acetal takes a proton. C: the oxygen atom of the OH group gives a pair, and an ethanol molecule leaves. D: the oxygen atom of an OR group gives a pair, and an ethanol molecule leaves the acetal with a proton."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-check-back-to-start", "source": "figs/O2/o2-02-check-back-to-start.py", "function": "back_to_start", "labels": ["fig:add-check-back"], "sha256": "bbd4c952b386522e392c1e6c5e4a94d5dceb22d4d3f816e1bdd4ec374df5b988", "kind": "mechanism", "sidecar": "a9a1d41d0bc2c4f2db888e754351717cbfe76b9e095194e0655be84912aaa3ca", "alt": "Four frames. A: water gives a pair to the carbon atom of the cation with one OR group. B: an oxygen atom of the acetal takes a proton. C: the oxygen atom of the OH group gives a pair, and an ethanol molecule leaves. D: the oxygen atom of an OR group gives a pair, and an ethanol molecule leaves the acetal with a proton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
