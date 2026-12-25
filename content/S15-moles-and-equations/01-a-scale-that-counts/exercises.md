@@ -13,7 +13,7 @@ The empty box, five screws, and the full box.
 :::
 
 ::: exercise exr:gra-four-numbers {level=1 kind=computation}
-Write these numbers with a power of ten: (a) 3,000, (b) 45,000,000, (c) 0.02, (d) 0.00061. Then write these without one: (e) $7 \times 10^5$, (f) $2.5 \times 10^{-4}$.
+Write these numbers with a power of ten: (a) 3000, (b) 45,000,000, (c) 0.02, (d) 0.00061. Then write these without one: (e) $7 \times 10^5$, (f) $2.5 \times 10^{-4}$.
 :::
 
 ::: exercise exr:gra-on-the-line {level=1 kind=estimation}

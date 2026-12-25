@@ -12,3 +12,5 @@ url: "https://doi.org/10.3133/tm9A6.2"
 accessed: 2026-12-23
 open: true
 note: "Public domain in the United States. Table 6.2-2 has the solubility of oxygen in fresh water, computed with equations of Benson and Krause."
+uses:
+  E2/08: "The oxygen that clean water can hold, by temperature and pressure."
