@@ -25,7 +25,7 @@ No. The axis says how far the bonds have changed. A molecule may sit in its vall
 ::: misconception mis:tsx-counts-pieces (The entropy does not count pieces only)
 One molecule becomes two. Which sign has the entropy of activation?
 
-"Plus, because two pieces have more freedom than one." For *tert*-butyl chloride in ethanol with water it is $-27 \pm 1$ J/(mol K) (@ex:tsx-chloride). The pieces are charged, and they put the solvent in order (@fig:tsx-solvent-stands-in-line). Before you say a sign, ask two questions: how many partners, *and* which charges?
+"Plus, because two pieces have more freedom than one." For *tert*-butyl chloride in ethanol with water it is $-27 \pm 1$ J/(mol K) (@ex:tsx-chloride). The pieces are charged, and they put the solvent in order (@fig:tsx-solvent-stands-in-line). Before you say a sign, ask two questions: how many partners, *and* which charges? The reason is in @sec:tsx-sign-with-care.
 :::
 
 For the third idea we have not found a study. So we cannot say how common it is.

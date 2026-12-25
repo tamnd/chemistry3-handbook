@@ -24,14 +24,14 @@ These are rate constants for hydroxide with ethyl benzoate and with its relative
 
 **Your work.**
 
-1. **Look first.** Without a sum: if the nitro group changed *only* the entropy, how would the ratio $q$ go with the temperature?
-2. **Fill in** the two empty columns.
-3. **Find the law.** Write @eq:pas-line for both esters and subtract. Show that
+1. *Look first.* Without a sum: if the nitro group changed *only* the entropy, how would the ratio $q$ go with the temperature?
+2. *Fill in* the two empty columns.
+3. *Find the law.* Write @eq:pas-line for both esters and subtract. Show that
 $$ \ln q = -\frac{\Delta\Delta H^\ddagger}{R}\cdot\frac{1}{T} + \frac{\Delta\Delta S^\ddagger}{R}. $$ {#eq:tsx-ratio-line}
    Here $\Delta\Delta H^\ddagger$ is the enthalpy with the nitro group minus the one without it, and in the same way for the entropy.
-4. **Draw** $\ln q$ against $1/T$, and put the best line through the four points by eye. Read its slope, and compute its height at $1/T = 0$.
-5. **Test it.** Cover one of the points and draw the line again. Do this for each of the four. How far does $\Delta\Delta S^\ddagger$ move? Does it ever come to zero?
-6. **Write one sentence** as an answer to the question.
+4. *Draw* $\ln q$ against $1/T$, and put the best line through the four points by eye. Read its slope, and compute its height at $1/T = 0$.
+5. *Test it.* Cover one of the points and draw the line again. Do this for each of the four. How far does $\Delta\Delta S^\ddagger$ move? Does it ever come to zero?
+6. *Write one sentence* as an answer to the question.
 :::
 
 ## What came out {#sec:tsx-what-came-out}

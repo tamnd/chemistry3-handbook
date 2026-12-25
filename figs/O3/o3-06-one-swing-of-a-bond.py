@@ -18,10 +18,10 @@ def one_swing_of_a_bond(c):
         words(c, x(s), 2.2, name, "mutedtext")
     stay = lambda g: 1 / (OFTEN * 298.15 * math.exp(-1e3 * g / RT))
     assert round(stay(22) * 1e9, 1) == 1.2 and round(stay(50) * 1e6) == 93 and round(stay(100) / 3600) == 15 and round(stay(0) * 1e12, 2) == 0.16
-    for s, y, rows, colour, shift in ((11.5e-15, 1.35, ["one swing", "of C$-$H"], IN, -0.35), (0.16e-12, 0.75, ["the stay", "on a pass"], PASS, 0.75)):
-        c.segment((x(s), 2.6), (x(s), y + 0.45 if not shift else y), color=colour, width=0.9)
+    for s, y, rows, colour, shift in ((11.5e-15, 1.35, ["one swing", "of C$-$H"], IN, -0.2), (0.16e-12, 0.75, ["the stay", "on a pass"], PASS, 0.75)):
+        c.segment((x(s), 2.6), (x(s), y + 0.45 if shift < 0 else y), color=colour, width=0.9)
         c.circle((x(s), 2.6), 0.09, fill=colour, color=colour)
-        lines(c, x(s) + shift + (0.12 if shift else 0), y, rows, colour)
+        lines(c, x(s) + shift + (0.12 if shift > 0 else 0), y, rows, colour)
     c.segment((x(1e-12), 2.6), (x(7e-12), 2.6), color=OUT, width=4.5)
     up = (x(2.6e-12), 3.05)
     c.segment((up[0], 2.6), up, color=OUT, width=0.9)
