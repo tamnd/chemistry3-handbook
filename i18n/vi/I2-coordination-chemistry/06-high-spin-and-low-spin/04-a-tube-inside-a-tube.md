@@ -16,7 +16,7 @@ Trong NMR, mỗi hạt nhân hydrogen của phân tử trả lời ở một t�
 Một ống hẹp đứng trong một ống rộng. Trong cả hai ống là cùng một dung môi với cùng một chất đánh dấu. Chỉ ở ống ngoài mới có thêm phức.
 :::
 
-Dung dịch có electron độc thân trở thành một nam châm yếu trong từ trường của máy, đúng như chất bột trong ống của Gouy. Từ trường nhỏ của riêng nó cộng thêm vào từ trường lớn. Vậy một phân tử chất đánh dấu bơi trong ống ngoài chịu từ trường mạnh hơn một chút so với người chị em của nó ở ống trong. Hai chị em có cùng những nguyên tử ấy, cùng những liên kết ấy. Ta tưởng phổ của chất đánh dấu chỉ có một vạch, thế mà lại có hai.
+Dung dịch có electron độc thân trở thành một nam châm yếu trong từ trường của máy, đúng như chất bột trong ống của Gouy. Từ trường nhỏ của riêng nó cộng thêm vào từ trường lớn. Vậy một phân tử chất đánh dấu bơi trong ống ngoài chịu từ trường mạnh hơn một chút so với một phân tử y hệt ở ống trong. Hai phân tử có cùng những nguyên tử ấy, cùng những liên kết ấy. Ta tưởng phổ của chất đánh dấu chỉ có một vạch, thế mà lại có hai.
 
 ::: figure fig:spn-two-lines {fig=i2-06-two-lines-where-one-was width=1}
 Vạch của chất đánh dấu, tính ra bằng máy tính. Ở trên không có phức, hai ống cho cùng một vạch. Ở dưới, ống ngoài có nickel(II), và vạch của nó đã dời đi 0,37 ppm. Thang số tăng về bên trái, theo thói quen của NMR.

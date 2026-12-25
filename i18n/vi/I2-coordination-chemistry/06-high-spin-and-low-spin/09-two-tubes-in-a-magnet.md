@@ -41,6 +41,6 @@ reviewed_by: ""
 - *Nhiệt độ.* Momen tỉ lệ với căn bậc hai. $\sqrt{298/287} = 1{,}019$, vậy sai 2 %, tức là 0,06 trong một momen 3,18.
 - *Bột và dung dịch.* Trong dung dịch, một phối tử có thể rời đi, và dung môi vào thế chỗ. Khi đó ta đo một phức khác. Ngoài ra, chất rắn có sự chuyển spin thì đổi ở một nhiệt độ rõ rệt, còn trong dung dịch thì ion nào tự quyết cho ion ấy.
 
-**Bạn kết luận được gì?** Số electron độc thân không phụ thuộc vào cách bạn hỏi. Cân và máy phổ được làm ra cho những mục đích khác nhau, mà chúng nói giống nhau.
+**Bạn kết luận được gì?** Số electron độc thân không phụ thuộc vào cách bạn hỏi. Cân và máy phổ được làm ra cho những mục đích khác nhau, vậy mà cả hai cho cùng một câu trả lời.
 
 **Thay đổi một điều.** Hãy tưởng tượng trong ống ngoài là kẽm(II) chứ không phải nickel(II). Nó có mười electron d, tất cả đã ghép cặp. Hai vạch nhập làm một, chỉ còn lệch một chút xíu về phía *ngược lại*. Phía nào, và vì sao? (Các lớp đầy đẩy ra, nên từ trường ở ống ngoài yếu hơn một chút.)

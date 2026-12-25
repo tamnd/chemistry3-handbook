@@ -16,7 +16,7 @@ Từ số electron d đến momen.
 
 - *Hai cái giá.* Một bước lên giá bằng khe $\Delta_\mathrm{o}$, một cặp mới giá $P$. Khe nhỏ hơn thì spin cao thắng. Khe lớn hơn thì spin thấp thắng.
 - *Từ bốn đến bảy.* Chỉ những ion có từ bốn đến bảy electron d và sáu láng giềng mới được chọn. Spin cao để lại 4, 5, 4 và 3 electron độc thân, spin thấp để lại 2, 1, 0 và 1.
-- *Không được chọn.* Hình tứ diện gần như lúc nào cũng có spin cao. Sáu láng giềng quanh một kim loại ở dãy thứ hai hoặc thứ ba thì gần như lúc nào cũng cho spin thấp.
+- *Không được chọn.* Hình tứ diện gần như lúc nào cũng có spin cao. Sáu láng giềng quanh một kim loại ở hàng thứ hai hoặc thứ ba thì gần như lúc nào cũng cho spin thấp.
 - *Giá của một cặp.* Hai electron ở cùng một chỗ đẩy nhau, và chúng mất những bạn cùng spin.
 - *Momen.* $\mu_\mathrm{eff} = 2{,}828\sqrt{\chi_\mathrm{m}T}$, và nếu chỉ kể spin thì $\sqrt{n(n+2)}$: 1,73; 2,83; 3,87; 4,90; 5,92.
 - *Cao hơn một chút* nghĩa là có phần do orbital, chứ không phải có thêm một electron. Số electron lẻ thì để lại một số lẻ electron độc thân.

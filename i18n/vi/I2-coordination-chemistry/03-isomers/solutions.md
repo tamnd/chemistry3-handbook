@@ -165,7 +165,7 @@ Danh sách có sáu cách. Bốn dạng nếu tính hai tay là hai, ba dạng n
 1. Mỗi en có hai nguyên tử nitơ ở kim loại, nên hình nào cũng có sáu. Công thức, khối lượng và điện tích giống nhau, số ion cũng vậy.
 2. J phẳng, và chính mặt phẳng của nó là một tấm gương. K có một mặt phẳng gương nằm giữa hai tam giác. L thì không có, và ảnh của nó là tay kia.
 3. L. Hai hình kia không có tay, mà người ta đã tìm thấy hai tay.
-4. Không. Hễ hai tam giác xoay so với nhau, dù 20° hay 1°, là ion có tay. Vậy thí nghiệm năm 1911 cho hình này đi qua. Phép đo trong tinh thể cho 53,6° chứ không phải 20°.
+4. Không. Hễ hai tam giác xoay so với nhau, dù 20° hay 1°, là ion có tay. Vậy thí nghiệm năm 1911 để lọt hình này. Phép đo trong tinh thể cho 53,6° chứ không phải 20°.
 :::
 
 ::: answer exr:cis-which-experiment

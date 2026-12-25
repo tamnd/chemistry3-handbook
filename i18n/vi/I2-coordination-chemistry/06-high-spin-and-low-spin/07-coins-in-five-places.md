@@ -69,7 +69,7 @@ Sáu vòng chơi trên một bản đồ. Mỗi vòng là một điểm. Ở ph�
 - *Năm miếng* tốn 8 hoặc 14 ở vòng 1, và 24 hoặc 14 ở vòng 2. Ranh giới vẫn ở chỗ cũ.
 - *Ba miếng* không tốn gì ở vòng nào cả. Chúng không bao giờ phải chọn.
 
-Còn nếu cả hai giá cùng tăng một lượng như nhau? Vòng 1 và vòng 5 cho thấy điều đó. Ở cả hai vòng, một bước rẻ hơn một cặp 3 đồng, và ở cả hai vòng, các miếng toả ra và tiết kiệm được 6. Chỉ có hiệu số là đáng kể.
+Còn nếu cả hai giá cùng tăng một lượng như nhau? Vòng 1 và vòng 5 cho thấy điều đó. Ở cả hai vòng, một bước rẻ hơn một cặp 3 xu, và ở cả hai vòng, các miếng toả ra và tiết kiệm được 6. Chỉ có hiệu số là đáng kể.
 
 **Tờ giấy bỏ qua điều gì.** Các miếng giấy trả cùng một giá cho mọi cặp. Trong một ion thật, giá tuỳ vào chuyện mất đi bao nhiêu bạn cùng spin (@sec:spn-what-a-pair-costs). Còn cách ở giữa, với một electron ở trên và một tổng không bao giờ thấp nhất, thì trong tự nhiên chỉ có trong chốc lát, chẳng hạn sau khi ánh sáng đã nâng một electron lên.
 
