@@ -1,7 +1,7 @@
 ---
 title: Dành cho người lớn
 source: content/S2-water-ice-and-steam/09-drops-and-skins/notes.md
-source_hash: b6c453ce
+source_hash: cd3d1dd2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

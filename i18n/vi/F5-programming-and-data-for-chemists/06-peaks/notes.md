@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-programming-and-data-for-chemists/06-peaks/notes.md
-source_hash: 89976833
+source_hash: f2ffdcef
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
