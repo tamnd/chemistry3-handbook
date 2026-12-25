@@ -39,8 +39,8 @@ say:
     en: "The turning of light fades faster than the product forms. That is the first clue to a pair."
     vi: "Độ quay cực giảm nhanh hơn sản phẩm tạo thành. Đó là dấu hiệu đầu tiên của cặp ion."
   most:
-    en: "The turning of light fades more than twice as fast as the product forms. More bonds close again than the product shows."
-    vi: "Độ quay cực giảm nhanh gấp hơn hai lần sản phẩm tạo thành. Số liên kết đóng lại nhiều hơn điều sản phẩm cho thấy."
+    en: "The turning of light fades more than twice as fast as the product forms. More pairs come home without their hand than go on to the product."
+    vi: "Độ quay cực giảm nhanh gấp hơn hai lần sản phẩm tạo thành. Số cặp quay về và mất tính tay nhiều hơn số cặp đi tiếp thành sản phẩm."
 checks:
   - in: {home: 60, lost: 100}
     out: {kp: 2.0, kh: 5.0, ratio: 2.5, say: most}

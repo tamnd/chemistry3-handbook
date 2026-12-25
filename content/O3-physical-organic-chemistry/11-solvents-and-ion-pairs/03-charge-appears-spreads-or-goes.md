@@ -36,6 +36,8 @@ With 0, 20 and 40 % water the constant of the substitution is 0.60, 0.49 and 0.3
 
 Look at the sizes, too. The fall is a factor of 2.0, or 1.9 kJ/mol. The rise is a factor of 39. That is the pattern of the law: *made* charge counts for much, and *spread* charge for little. In both states there is one full minus charge. On the pass it sits on two partners, and water grips it a little less tightly than on the small oxygen atom.
 
+One warning belongs to this table. In ethanol a part of the hydroxide takes a proton from the alcohol. So the anion that attacks is a mixture of hydroxide and ethoxide, and this mixture changes with the share of water. That is a second reason for the small fall, and the three numbers cannot part it from the first one.
+
 If your answer in Predict was "faster", you are in good company. The idea behind it is that a polar solvent is good for everything. @mis:ipr-polar-is-faster comes back to it.
 
 ## A field, and more than a field {#sec:ipr-more-than-field}
@@ -59,7 +61,7 @@ If this were the whole story, a list of permittivities would be a list of $Y$. P
 $Y$ [@wikipediagrunwaldwinstein2026] against the relative permittivity [@wikipediapermittivity2026; @iapws2011] for four liquids. No rising curve goes through all of them.
 :::
 
-Acetic acid ruins the plan (@fig:ipr-more-than-permittivity). Its field is four times as weak as that of ethanol, and still *tert*-butyl chloride opens two and a half times as fast in it. What does acetic acid have? A hydrogen atom that it offers eagerly. It takes hold of the chloride with a contact. That is the second of the two ways in @sec:ipr-who-pays, and $\varepsilon$ knows nothing about it.
+Acetic acid ruins the plan (@fig:ipr-more-than-permittivity). Its permittivity is a quarter of that of ethanol, so the pull between two ions stays four times as strong in it. And still *tert*-butyl chloride opens two and a half times as fast in it. What does acetic acid have? A hydrogen atom that it offers eagerly. It takes hold of the chloride with a contact. That is the second of the two ways in @sec:ipr-who-pays, and $\varepsilon$ knows nothing about it.
 
 So "polar" is not one property. $\varepsilon$ belongs to the crowd at a distance. Hydrogen bonds belong to the first neighbours. $Y$ has both in one number, mixed as the chloride ion of the judge likes it. A bromide or a large anion may need another mixture.
 

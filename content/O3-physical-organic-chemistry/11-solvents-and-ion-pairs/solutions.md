@@ -84,9 +84,9 @@ Step 1 gets much faster. Steps 2 and 4 get a little slower. Step 3 slows most.
 ::: solution exr:ipr-pair-in-acetic-acid
 *(a)* $1389/(6.25 \times 4) = 55.6$ kJ/mol, and $1389/(78.4 \times 4) = 4.4$ kJ/mol.
 
-*(b)* $r = 1389/(6.25 \times 2.48) = 90$ Å. That is about thirty molecules in a row.
+*(b)* $r = 1389/(6.25 \times 2.48) = 90$ Å. A molecule of the liquid takes about 4.6 Å, so that is about twenty molecules in a row.
 
-*(c)* No. To *open* the bond needs a good hold on the chloride at the first contact, and acetic acid has it. To *part* the ions needs a weak field over a long way, and that is the permittivity. So acetic acid is good at the first step and bad at the second. Its ions stay in pairs. This is the liquid in which you would look for a pair.
+*(c)* No. To *open* the bond needs a good hold on the chloride at the first contact, and acetic acid has it. To *part* the ions needs a solvent that weakens the pull over a long way, and that is the permittivity. So acetic acid is good at the first step and bad at the second. Its ions stay in pairs. This is the liquid in which you would look for a pair.
 :::
 
 ## Two ideas at once

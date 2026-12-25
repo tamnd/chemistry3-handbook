@@ -13,7 +13,7 @@ The chapter on one card. Above: what more ionising power does to four kinds of s
 - *$Y$ is a scale made from one reaction* (@def:ipr-ionizing-power). A slope $m$ says how strongly another substance answers (@law:ipr-winstein).
 - *A slope below one* means less charge or a push from behind. A line that splits decides (@sec:ipr-below-one).
 - *Charge that appears likes such a solvent, charge that spreads or goes does not* (@law:ipr-charge-types). Made charge counts for much, spread charge for little.
-- *The permittivity is only half of the story.* Acetic acid has a weak field and a good hydrogen bond (@sec:ipr-more-than-field).
+- *The permittivity is only half of the story.* Acetic acid weakens the pull between ions only a little, but it gives a good hydrogen bond (@sec:ipr-more-than-field).
 - *Ions are not free at once.* First comes a contact pair, then a separated pair, then free ions (@def:ipr-ion-pair).
 - *A pair that returns* loses its hand and mixes its oxygens before any product comes (@sec:ipr-first-clue, @sec:ipr-second-clue).
 - *One clue can fool you.* In one ester the oxygens change places without a pair (@sec:ipr-second-clue).
