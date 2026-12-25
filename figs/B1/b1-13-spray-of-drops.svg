@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b1-13-spray-of-drops from figs/B1/b1-13-mass.py, function spray; fig:wgh-spray -->
-<metadata id="m3-figure">{"name": "b1-13-spray-of-drops", "source": "figs/B1/b1-13-mass.py", "function": "spray", "labels": ["fig:wgh-spray"], "sha256": "b4060ff9341a4d668f90966068a5a61e6596c5879e16e3cb530b0e2106848ea0", "kind": "particles", "alt": "From left to right. A fine needle with liquid, marked high voltage. A drop with eight plus charges and one protein in it. A smaller drop with the same eight charges, close together. Four small drops, one of them with the protein. Last, the protein by itself with four protons."}</metadata>
+<metadata id="m3-figure">{"name": "b1-13-spray-of-drops", "source": "figs/B1/b1-13-mass.py", "function": "spray", "labels": ["fig:wgh-spray"], "sha256": "8af2d7e0503f22b067421f950590638dd80d01024fdc8eb0c040ebcac6e356b1", "kind": "particles", "alt": "From left to right. A fine needle with liquid, marked high voltage. A drop with eight plus charges and one protein in it. A smaller drop with the same eight charges, close together. Four small drops, one of them with the protein. Last, the protein by itself with four protons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

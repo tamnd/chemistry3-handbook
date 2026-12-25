@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="220.84pt" viewBox="0 0 366.48 220.84">
 <!-- figure b1-13-field-column from figs/B1/b1-13-sieves.py, function column; fig:wgh-column -->
-<metadata id="m3-figure">{"name": "b1-13-field-column", "source": "figs/B1/b1-13-sieves.py", "function": "column", "labels": ["fig:wgh-column"], "sha256": "f51ff6c27335010448b72c29caa60cad0ef40e201ed996271f9f9183b892fb33", "kind": "apparatus", "alt": "The same glass column with beads three times. First, a mixed band stands at the top. Then, two bands stand apart, the grey one lower. Last, the grey one has left the column and lies in the second of five small tubes, and the green one stands near the end of the column."}</metadata>
+<metadata id="m3-figure">{"name": "b1-13-field-column", "source": "figs/B1/b1-13-sieves.py", "function": "column", "labels": ["fig:wgh-column"], "sha256": "51088b23a63ff8d7d1c06d354babe81789a8f7fcc1cfd0c7329ed10a931d7084", "kind": "apparatus", "alt": "The same glass column with beads three times. First, a mixed band stands at the top. Then, two bands stand apart, the grey one lower. Last, the grey one has left the column and lies in the second of five small tubes, and the green one stands near the end of the column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

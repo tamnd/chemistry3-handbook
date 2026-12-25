@@ -2,18 +2,18 @@
 # ones to the left get one more each. The mass of a peak is its charge times (m/z - 1.0073). The still picture is figs/B1/b1-13-mass.py, family-of-peaks.
 inputs:
   - key: charge
-    label: {en: "Protons on the peak at 1590.46", vi: "Số proton của đỉnh ở 1590,46"}
+    label: {en: "Protons on the peak at 1590.46", vi: "Số proton của pic ở 1590,46"}
     min: 5
     max: 13
     step: 1
     start: 8
 readout:
   - key: first
-    label: {en: "Mass from the peak on the right", vi: "Khối lượng tính từ đỉnh bên phải"}
+    label: {en: "Mass from the peak on the right", vi: "Khối lượng tính từ pic bên phải"}
     unit: "g/mol"
     digits: 0
   - key: last
-    label: {en: "Mass from the peak on the left", vi: "Khối lượng tính từ đỉnh bên trái"}
+    label: {en: "Mass from the peak on the left", vi: "Khối lượng tính từ pic bên trái"}
     unit: "g/mol"
     digits: 0
   - key: spread
@@ -23,13 +23,13 @@ readout:
 say:
   low:
     en: "The four masses do not agree. The peaks with more protons give the larger mass, so the charge is too small."
-    vi: "Bốn khối lượng không khớp nhau. Đỉnh có nhiều proton hơn cho khối lượng lớn hơn, vậy điện tích đang quá nhỏ."
+    vi: "Bốn khối lượng không khớp nhau. Pic có nhiều proton hơn cho khối lượng lớn hơn, vậy điện tích đang quá nhỏ."
   right:
     en: "All four peaks give one mass. With 9 protons on this peak the family fits."
-    vi: "Cả bốn đỉnh cho cùng một khối lượng. Với 9 proton ở đỉnh này, cả họ khớp nhau."
+    vi: "Cả bốn pic cho cùng một khối lượng. Với 9 proton ở pic này, cả họ khớp nhau."
   high:
     en: "The four masses do not agree. The peaks with more protons give the smaller mass, so the charge is too large."
-    vi: "Bốn khối lượng không khớp nhau. Đỉnh có nhiều proton hơn cho khối lượng nhỏ hơn, vậy điện tích đang quá lớn."
+    vi: "Bốn khối lượng không khớp nhau. Pic có nhiều proton hơn cho khối lượng nhỏ hơn, vậy điện tích đang quá lớn."
 # By another way: Python with its own model of the page.
 checks:
   - in: {charge: 5}

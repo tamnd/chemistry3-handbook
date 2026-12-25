@@ -2,25 +2,25 @@
 # its property and 2 % of one that is not. Volumes, salt and days follow the rules of the page. The still picture is figs/B1/b1-13-sieves.py, soup-after-each-sieve.
 inputs:
   - key: first
-    label: {en: "First sieve", vi: "Sàng thứ nhất"}
+    label: {en: "First sieve", vi: "Cái rây thứ nhất"}
     min: 1
     max: 4
     step: 1
     start: 1
   - key: second
-    label: {en: "Second sieve", vi: "Sàng thứ hai"}
+    label: {en: "Second sieve", vi: "Cái rây thứ hai"}
     min: 1
     max: 4
     step: 1
     start: 2
   - key: third
-    label: {en: "Third sieve", vi: "Sàng thứ ba"}
+    label: {en: "Third sieve", vi: "Cái rây thứ ba"}
     min: 1
     max: 4
     step: 1
     start: 3
   - key: step
-    label: {en: "Sieves done", vi: "Số sàng đã qua"}
+    label: {en: "Sieves done", vi: "Số cái rây đã qua"}
     min: 0
     max: 4
     step: 1
@@ -50,10 +50,10 @@ say:
     vi: "Bây giờ T đã chiếm ít nhất một nửa lượng protein."
   done:
     en: "Each order of the four sieves ends with the same 20 mg. The days are not the same. Invented rules, no real protein."
-    vi: "Thứ tự nào của bốn sàng cũng cho 20 mg như nhau ở cuối. Số ngày thì khác. Các quy tắc là nghĩ ra, không phải protein thật."
+    vi: "Thứ tự nào của bốn cái rây cũng cho 20 mg như nhau ở cuối. Số ngày thì khác. Các quy tắc là nghĩ ra, không phải protein thật."
   twice:
     en: "You have used one sieve twice. Choose three different numbers. The figure stops before the second use."
-    vi: "Bạn đã dùng một sàng hai lần. Hãy chọn ba số khác nhau. Hình dừng lại trước lần dùng thứ hai."
+    vi: "Bạn đã dùng một cái rây hai lần. Hãy chọn ba số khác nhau. Hình dừng lại trước lần dùng thứ hai."
 # By another way: Python with its own model of the page.
 checks:
   - in: {first: 1, second: 2, third: 3, step: 0}

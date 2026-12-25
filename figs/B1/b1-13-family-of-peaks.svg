@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-13-family-of-peaks from figs/B1/b1-13-mass.py, function family; fig:wgh-family -->
-<metadata id="m3-figure">{"name": "b1-13-family-of-peaks", "source": "figs/B1/b1-13-mass.py", "function": "family", "labels": ["fig:wgh-family"], "sha256": "b4060ff9341a4d668f90966068a5a61e6596c5879e16e3cb530b0e2106848ea0", "kind": "spectrum", "alt": "A spectrum with m/z from 1000 to 1900. Six narrow peaks: 13 protons at 1101.40, 12 at 1193.10, 11 at 1301.47, 10 at 1431.52, 9 at 1590.46 and 8 at 1789.15. The peaks with 10 and 11 protons are the highest. The distances grow from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "b1-13-family-of-peaks", "source": "figs/B1/b1-13-mass.py", "function": "family", "labels": ["fig:wgh-family"], "sha256": "8af2d7e0503f22b067421f950590638dd80d01024fdc8eb0c040ebcac6e356b1", "kind": "spectrum", "alt": "A spectrum with m/z from 1000 to 1900. Six narrow peaks: 13 protons at 1101.40, 12 at 1193.10, 11 at 1301.47, 10 at 1431.52, 9 at 1590.46 and 8 at 1789.15. The peaks with 10 and 11 protons are the highest. The distances grow from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
