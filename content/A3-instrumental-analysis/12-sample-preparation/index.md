@@ -8,7 +8,7 @@ A laboratory has bought a new instrument. The old one was right to one percent, 
 From the sack to the report in five links. The last one is new and shiny. The numbers are a model, invented for this chapter.
 :::
 
-*Where does the rest come from? And why will a still better instrument not find it?* Somebody in the laboratory says: "We should have bought the expensive one." You will be able to answer him at the end of @sec:pre-which-step, and with numbers.
+*Where does the rest come from? And why will a still better instrument not find it?* Somebody in the laboratory says: "We should have bought the expensive one." You will be able to answer him at the end of @sec:pre-squares, and with numbers.
 
 An instrument is honest in a narrow way. It tells you what is in the drop that you gave it. It cannot know that the drop came from the dusty corner of the sack. It cannot know that a tenth of the caffeine is still in the wet leaves, or that the cap of the bottle has added a little iron. All this happened before the drop arrived, and the drop does not remember it. In most analyses more goes wrong on the way to the instrument than inside it.
 

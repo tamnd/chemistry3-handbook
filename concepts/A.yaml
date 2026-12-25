@@ -918,7 +918,7 @@
     vi: sự chuẩn bị mẫu
   forms:
     en: [preparation of a sample]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/01-the-long-way-to-the-vial
   prerequisites: [analyte, matrix-of-a-sample]
 - id: liquid-liquid-extraction
   term:
@@ -926,7 +926,7 @@
     vi: chiết lỏng-lỏng
   forms:
     en: [liquid-liquid extractions]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/03-one-large-or-three-small
   prerequisites: [partition-coefficient, extraction]
 - id: distribution-ratio
   term:
@@ -934,7 +934,7 @@
     vi: tỉ số phân bố
   forms:
     en: [distribution ratios]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/03-one-large-or-three-small
   prerequisites: [partition-coefficient]
 - id: solid-phase-extraction
   term:
@@ -942,7 +942,7 @@
     vi: chiết pha rắn
   forms:
     en: [solid-phase extractions]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/04-hold-it-and-let-it-go
   prerequisites: [stationary-phase, sample-preparation]
 - id: sample-contamination
   term:
@@ -950,7 +950,7 @@
     vi: sự nhiễm bẩn mẫu
   forms:
     en: [contaminated sample, contaminated samples]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/05-where-the-iron-came-from
   prerequisites: [sample-preparation, blank]
 - id: robustness
   term:
