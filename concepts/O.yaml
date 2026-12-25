@@ -749,7 +749,7 @@
     vi: năng lượng phân li liên kết
   forms:
     en: [bond dissociation energies]
-  home: O3/02-bond-energies-and-strain
+  home: O3/02-bond-energies-and-strain/01-one-bond-or-the-mean
   prerequisites: [bond-energy]
 - id: group-additivity
   term:
@@ -757,7 +757,7 @@
     vi: tính cộng tính theo nhóm
   forms:
     en: [group values]
-  home: O3/02-bond-energies-and-strain
+  home: O3/02-bond-energies-and-strain/02-a-molecule-from-groups
   prerequisites: [enthalpy-of-formation]
 - id: stereoelectronic-effect
   term:

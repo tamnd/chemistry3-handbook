@@ -1,0 +1,11 @@
+key: wikipedialux2026
+type: web
+title: "Lux"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lux
+accessed: 2026-12-24
+open: true
+note: "500 lux in a home kitchen, and what a lux is."
+uses:
+  A3/01: "The light on a page in a kitchen."
