@@ -22,7 +22,7 @@ Milk without lactose is made with the enzyme that cuts the link of lactose. It t
 
 ## Where it goes
 
-Chapter 11 looks at the wall of the cell, where the sugar coat begins. In Chapter 12 a sugar with five carbon atoms carries the letters of DNA, and one missing OH group makes the difference between two families. Chapter 14 follows glucose into the cell, and there it is taken apart for its energy. How to build a chosen link in a flask is a hard question, and it belongs to Volume O11.
+Chapter 11 looks at the thin sheet under such a wall of sugar chains. In Chapter 12 a sugar with five carbon atoms carries the letters of DNA, and one missing OH group makes the difference between two families. Chapter 14 follows glucose into the cell, and there it is taken apart for its energy. How to build a chosen link in a flask is a hard question, and it belongs to Volume O11.
 
 ## Other books
 

@@ -46,7 +46,7 @@ This is the room for text, and not the text. The two sets of a cell are nearly t
 
 A charged thread of two metres does not go into a ball of six micrometres by itself. It has six negative charges in each nanometre, more than twelve billion in one cell. Something has to hold them.
 
-In the cells of animals and plants small proteins do it, the *histones*. They have many of the basic amino acids with a positive side chain, and these sit on the phosphate groups of the DNA [@wikipediadna2026]. You know this pair of charges from the salt bridges in Chapter 5. The DNA goes around a core of such proteins nearly twice, as a thread goes around a spool. Many spools in a row fold again.
+In the cells of animals and plants small proteins do it, the *histones*. They have many of the basic amino acids with a positive side chain, and these sit on the phosphate groups of the DNA [@wikipediadna2026]. You know such a pair of charges from Chapter 2. The DNA goes around a core of such proteins nearly twice, as a thread goes around a spool. Many spools in a row fold again.
 
 So the same three parts that made the helix also decide how one can pack it. The flat bases are hidden inside and do not matter here. The charge outside is held by proteins. And since the hold is by charge and not by bonds between atoms, it can be loosened at one place when the cell needs to read there.
 

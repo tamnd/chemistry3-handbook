@@ -28,4 +28,8 @@ Twelve questions, about twenty minutes, one sheet of paper. Six come from Volume
 11. A carbon atom has four different groups. What follows for its mirror image? (@sec:mir-image)
 12. Where does a curved arrow begin? (@sec:psh-tails)
 
-**Your score.** With ten or more, turn to Chapter 1. With six to nine, read the places that your wrong answers name, and then start. With fewer, read Chapters 4, 5, 8 and 9 of Volume P2 first. They carry the most weight here.
+**Your score.** With ten or more, turn to Chapter 1. With six to nine, read the places that your wrong answers name, and then start. With fewer, read Chapters 4, 5, 8 and 9 of Volume P2 first. They carry the most weight here. @fig:b1-week-plan makes six evenings of it, with two sections for each.
+
+::: figure fig:b1-week-plan {fig=b1-00-week-plan width=1}
+Six evenings before Chapter 1, for a reader with few right answers. Each one ends with a small task that needs a pencil and no book.
+:::

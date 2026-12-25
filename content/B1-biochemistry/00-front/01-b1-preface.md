@@ -2,7 +2,11 @@
 title: Preface
 ---
 
-Break an egg into a pan. The clear part runs like thin syrup. A few minutes later it is white and firm, and no way of cooling makes it clear again. Nobody added anything, and the atoms of the white are the same as before. Each large molecule in it has the same bonds along its chain. What changed is the shape of the chains and what they do to each other.
+Break an egg into a pan. The clear part runs like thin syrup. A few minutes later it is white and firm, and no way of cooling makes it clear again. Nobody added anything, and the atoms of the white are the same as before. Each large molecule in it has the same bonds along its chain. What changed is the shape of the chains and what they do to each other (@fig:b1-one-egg).
+
+::: figure fig:b1-one-egg {fig=b1-00-one-egg width=1}
+One egg, before the heat and after it. The colours of the pan and the egg are those that one sees. The threads in the lenses are signs for the chains of the proteins. They are far too few and not to scale.
+:::
 
 This is a book about such molecules. Living things are made of them, and so are bread, wool, milk and paper. They look like a subject for people who keep long lists in their heads: twenty amino acids, hundreds of enzymes, thousands of names. This volume begins at another end. It asks three questions of each molecule. *Which weak forces hold it? Which charge has it at this pH? How fast does it do its work?* You bring the answers with you, because they are the chemistry of Volumes O1 and P2.
 

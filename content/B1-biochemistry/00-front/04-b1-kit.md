@@ -20,7 +20,11 @@ The labs of this book use food, paper and a few things from a cupboard. You need
 | 12 | threads from a strawberry, and a double helix of paper | strawberries, salt, hand soap, rubbing alcohol |
 | 14 | what feeds the foam | baker's yeast, sugar |
 
-Each lab has its own list with the exact amounts, and that list counts. The syringe of Chapter 2 is new, and nobody uses it for a medicine or for food afterwards. Its cap can choke a child, so it goes into the bin before the lab. Chapter 13 has a page about a room with gels. It is there to read, and it has no steps.
+@fig:b1-kit-matrix shows the same labs from the side of the shopping list. Each lab has its own list with the exact amounts, and that list counts. The syringe of Chapter 2 is new, and nobody uses it for a medicine or for food afterwards. Its cap can choke a child, so it goes into the bin before the lab. Chapter 13 has a page about a room with gels. It is there to read, and it has no steps.
+
+::: figure fig:b1-kit-matrix {fig=b1-00-kit-matrix width=1}
+What to buy or look for, and the chapters that use it. The last column has the amount for all chapters together, when each lab is done once. Card, scissors, tape, pipe cleaners and coins are not in this table.
+:::
 
 ## The rules of every lab
 
