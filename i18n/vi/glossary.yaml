@@ -5523,6 +5523,16 @@ entries:
     home: I2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: spin crossover
+    vi: sự chuyển spin
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spin-only moment
+    vi: momen chỉ do spin
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron

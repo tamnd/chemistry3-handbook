@@ -32,7 +32,7 @@ Phân tử $\ce{[Fe(phen)2(NCS)2]}$ trong tinh thể ở 15 K, khi spin thấp v
 Sáu khoảng cách từ sắt đến nitơ trong hai tinh thể của @fig:spn-iron-swells. Mỗi chấm là hai liên kết dài bằng nhau.
 :::
 
-Trong phân tử này, sắt giữ hai phối tử phẳng là phen, mỗi phen có hai nguyên tử nitơ, và hai ion thiocyanate. Khi spin thấp, sáu khoảng cách có trung bình là 197,0 pm. Khi spin cao là 216,7 pm. Dài thêm 20 pm, tức là một phần mười liên kết, và với một liên kết thì thế là nhiều lắm. Hai kệ ở @sec:spn-four-to-seven chỉ là những vạch trên giấy, còn đây là cây thước đặt lên nguyên tử thật, và nó cho thấy đúng hai electron ấy.
+Trong phân tử này, sắt giữ hai phối tử phẳng là phen, mỗi phen có hai nguyên tử nitơ, và hai ion thiocyanate. Khi spin thấp, sáu khoảng cách có trung bình là 197,0 pm. Khi spin cao là 216,7 pm. Dài thêm 20 pm, tức là một phần mười liên kết, và với một liên kết thì thế là nhiều lắm. Hai kệ ở @sec:spn-four-to-seven chỉ là những vạch trên giấy, còn đây là cây thước đặt lên nguyên tử thật, và cây thước ấy cho thấy đúng hai electron ấy.
 
 Cả tinh thể cũng cảm thấy điều đó. Ô mạng của nó to thêm 2,8 %, tức là 15 ångström khối cho mỗi phân tử. Còn góc giữa hai nguyên tử nitơ của cùng một phen, đáng lẽ phải là 90° trong hình bát diện hoàn hảo, thì giảm từ 82,4° xuống 75,5°, vì phối tử cứng mà sắt thì đã lùi ra xa nó.
 
