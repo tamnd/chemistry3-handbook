@@ -1,0 +1,11 @@
+key: wikipediahydrogenline2026
+type: web
+title: "Hydrogen line"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Hydrogen_line"
+accessed: 2026-12-25
+open: true
+note: "The frequency 1420.405751768 MHz, the rate of 2.9 in 10 to the 15 per second, the mean life of about 11 million years, and the first detection in 1951."
+uses:
+  P5/02: "The line of hydrogen at 21 cm, its rate and its life."

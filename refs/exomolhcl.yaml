@@ -1,0 +1,11 @@
+key: exomolhcl
+type: web
+title: "The HITRAN-HCl dataset for 1H-35Cl"
+publisher: ExoMol, University College London
+year: 2026
+url: "https://www.exomol.com/data/molecules/HCl/1H-35Cl/HITRAN-HCl/"
+accessed: 2026-12-25
+open: true
+note: "A list of states and lines of hydrogen chloride that was made with the data of HITRAN of 2016. We keep no extract of it, only the sums that we made ourselves. The year is the year of reading."
+uses:
+  P5/02: "The places of the bands of hydrogen chloride, and our sums over the lines of each band, as single facts."

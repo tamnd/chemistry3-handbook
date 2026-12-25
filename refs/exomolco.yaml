@@ -1,0 +1,11 @@
+key: exomolco
+type: web
+title: "The Li2015 dataset for 12C-16O"
+publisher: ExoMol, University College London
+year: 2026
+url: "https://www.exomol.com/data/molecules/CO/12C-16O/Li2015/"
+accessed: 2026-12-25
+open: true
+note: "The list of states, the list of lines and the list of quadrupole lines of carbon monoxide, made by Gang Li and seven others in 2015 (doi 10.1088/0067-0049/216/1/15). We read the lists and not the paper. All data of the site are released under CC BY-SA 4.0. The year is the year of reading."
+uses:
+  P5/02: "The places of the bands of carbon monoxide, and our sums over the lines of each band, in data/P5/overtones."

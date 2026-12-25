@@ -1,0 +1,48 @@
+# P5, chapter 2. The change of the dipole with the length of the bond, taken as a straight line. The slope of carbon monoxide, 0.0318 D/pm, is the
+# transition dipole of the first band, 0.1076 D from its area in the list of ExoMol, divided by 3.39 pm, the length sqrt(hbar/(2 m omega)) of its spring.
+# Only the size of the change is known from the band; its direction in the drawing is chosen. The rest lengths, 109.8 pm and 112.8 pm, are those of
+# Huber and Herzberg. The still picture is figs/P5/p5-02-swinging-charge.py.
+inputs:
+  - key: pair
+    label: {en: "Molecule: 1 is nitrogen, 2 is carbon monoxide", vi: "Phân tử: 1 là nitrogen, 2 là carbon monoxide"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: move
+    label: {en: "Stretch of the bond", vi: "Độ dãn của liên kết"}
+    unit: "pm"
+    min: -12
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: bond
+    label: {en: "Length of the bond", vi: "Độ dài liên kết"}
+    unit: "pm"
+    digits: 1
+  - key: change
+    label: {en: "Change of the dipole", vi: "Độ biến đổi của lưỡng cực"}
+    unit: "D"
+    digits: 2
+say:
+  same:
+    en: "Both ends are the same at each length. The dipole is zero, and it stays zero. Light finds no grip."
+    vi: "Ở mọi độ dài, hai đầu đều như nhau. Lưỡng cực bằng không và vẫn bằng không. Ánh sáng không bám được."
+  rest:
+    en: "The bond is at rest. Move it, and watch the ring."
+    vi: "Liên kết đang ở độ dài cân bằng. Hãy kéo thanh trượt và nhìn chấm tròn."
+  swing:
+    en: "The dipole changes with the length. When the bond shakes, the dipole swings, and light has a grip."
+    vi: "Lưỡng cực đổi theo độ dài. Khi liên kết dao động, lưỡng cực đung đưa, và ánh sáng bám được."
+checks:
+  - in: {pair: 1, move: -12}
+    out: {bond: 97.8, change: 0.0000, say: same}
+  - in: {pair: 2, move: 0}
+    out: {bond: 112.8, change: 0.0000, say: rest}
+  - in: {pair: 2, move: 12}
+    out: {bond: 124.8, change: 0.3816, say: swing}
+  - in: {pair: 2, move: -5}
+    out: {bond: 107.8, change: -0.1590, say: swing}
+  - in: {pair: 1, move: 0}
+    out: {bond: 109.8, change: 0.0000, say: same}
