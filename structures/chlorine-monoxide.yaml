@@ -1,0 +1,10 @@
+# The radical ClO. In this drawing the unpaired electron is on the oxygen atom, which has 7 electrons round it.
+id: chlorine-monoxide
+name: chlorine monoxide
+vi: chlorine monoxide
+formula: ClO
+charge: 0
+smiles: "Cl[O]"
+pairs: [3, 2]
+open: [2]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
