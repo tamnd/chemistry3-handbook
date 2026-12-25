@@ -174,6 +174,86 @@
   dim: M L^2
   unit: kg m^2
   home: P6/05-spinning-and-shaking
+- symbol: \nu_i
+  name: stoichiometric number
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: q_i^\circ
+  name: sum over the states of one molecule in the room of its gas at one bar, for one mole
+  dim: N^-1
+  unit: 1/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: q^\circ
+  name: sum over the states of one molecule in the room of its gas at one bar, for one mole
+  dim: N^-1
+  unit: 1/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: U_i
+  name: mean energy of one mole above its lowest level
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P6/07-equilibrium-from-spectra
+- symbol: s_i
+  name: symmetry number
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: x
+  name: share of the molecules that have changed
+  dim: 1
+  unit: 1
+  home: P6/07-equilibrium-from-spectra
+- symbol: r
+  name: length of a bond
+  dim: L
+  unit: m
+  home: P6/07-equilibrium-from-spectra
+- symbol: k_\mathrm{f}
+  name: force constant
+  dim: M T^-2
+  unit: N/m
+  home: P6/07-equilibrium-from-spectra
+- symbol: \theta_\mathrm{E}
+  name: temperature of the one step of a crystal
+  dim: Θ
+  unit: K
+  home: P6/08-solids-that-go-quiet
+- symbol: \nu_\mathrm{D}
+  name: highest frequency of the count
+  dim: T^-1
+  unit: Hz
+  home: P6/08-solids-that-go-quiet
+- symbol: N_\mathrm{t}
+  name: number of the tones up to a frequency
+  dim: 1
+  unit: 1
+  home: P6/08-solids-that-go-quiet
+- symbol: v_\mathrm{s}
+  name: mean speed of sound in a crystal
+  dim: L T^-1
+  unit: m/s
+  home: P6/08-solids-that-go-quiet
+- symbol: \gamma
+  name: factor of the heat of the electrons
+  dim: M L^2 T^-2 Θ^-2 N^-1
+  unit: J/(mol K^2)
+  home: P6/08-solids-that-go-quiet
+- symbol: n
+  name: number of half waves along one edge
+  dim: 1
+  unit: 1
+  home: P6/08-solids-that-go-quiet
+- symbol: c_\mathrm{b}
+  name: heat capacity of one gram of the salt water
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: P6/08-solids-that-go-quiet
+- symbol: c_\mathrm{s}
+  name: heat capacity of one gram of the salt
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: P6/08-solids-that-go-quiet
 - symbol: q_\mathrm{even}
   name: sum over the levels with even J
   dim: 1
@@ -224,6 +304,11 @@
   dim: 1
   unit: 1
   home: P6/01-why-do-big-numbers-behave
+- symbol: w
+  name: ways for each molecule of a crystal
+  dim: 1
+  unit: 1
+  home: P6/09-leftover-entropy
 - symbol: Z
   name: sum over the places of all atoms, for one atom
   dim: L^3
@@ -309,6 +394,51 @@
   dim: M L^2 T^-2
   unit: J
   home: P6/11-the-structure-of-a-liquid
+- symbol: K
+  name: price of a pair of neighbours in units of kT
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: T_\mathrm{c}
+  name: temperature of the change of a grid
+  dim: Θ
+  unit: K
+  home: P6/13-neighbours-on-a-grid
+- symbol: x
+  name: factor of a full place
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: b
+  name: bonus of a pair of full neighbours
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: a
+  name: factor for the start of a wound piece
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: s
+  name: factor for one more wound link
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: j
+  name: links in a wound piece
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: n
+  name: links of a thread that can wind up
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: N
+  name: number of squares of a grid
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
 - symbol: \Phi
   name: traffic through one unit of area in one second
   dim: L^-2 T^-1

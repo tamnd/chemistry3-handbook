@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-small-beside-large from figs/F5/f5-07-window.py, function small; fig:fou-small-beside-large -->
-<metadata id="m3-figure">{"name": "f5-07-small-beside-large", "source": "figs/F5/f5-07-window.py", "function": "small", "labels": ["fig:fou-small-beside-large"], "sha256": "248b1354396f0ccf94b708f0a0192333f372b7d6dc65aac368610dab2c97cd01", "kind": "graph", "alt": "The foot of a strong line, drawn large, with the scale up to 10 percent. Left, a hard end: many ripples of 5 to 10 percent, and nothing tells the weak line at 3.5 from them. Right, the window of Hann: a level floor, and one small hill of 2 percent at 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-small-beside-large", "source": "figs/F5/f5-07-window.py", "function": "small", "labels": ["fig:fou-small-beside-large"], "sha256": "b781279505b59e1d163e2917a919d0c43955a127982f5cc663e9aaf27040cab4", "kind": "graph", "alt": "The foot of a strong line, drawn large, with the scale up to 10 percent. Left, a hard end: many ripples of 5 to 10 percent, and nothing tells the weak line at 3.5 from them. Right, the window of Hann: a level floor, and one small hill of 2 percent at 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,16 @@
+key: einstein1907
+type: article
+authors: [A. Einstein]
+title: "Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme"
+journal: Annalen der Physik
+volume: 327
+number: 1
+pages: 180-190
+year: 1907
+doi: 10.1002/andp.19063270110
+url: https://archive.org/details/sim_annalen-der-physik_1907_22_1
+accessed: 2026-12-24
+open: true
+note: We read pages 187 to 190 in the scan at the Internet Archive, as pictures. Page 187 has the heat of a spring with steps and the value 5.94 cal for three springs, page 188 the doubts of the author, page 189 the wavelengths at which seven solids take up infrared light, and page 190 the twelve heats of diamond that H. F. Weber measured, taken from the tables of Landolt and Börnstein. One number of the last table is misprinted, 9,6638 for 0,6638. The other volume number of the journal is 22 of the fourth series.
+uses:
+  P6/08: "The twelve heats of diamond, the one number of the author, and what he said about the cold."

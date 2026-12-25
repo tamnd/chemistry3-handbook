@@ -10,4 +10,5 @@ open: true
 note: A critical collection of rate constants of gas reactions of one molecule, with preferred values and an estimate of each factor from the shape of the pass. We read a part of the scan.
 uses:
   P4/08: "Six preferred factors with their temperatures, and what a turn that stops can cost."
+  O3/02: "The prices of four groups and of a close pair, and the hills and heats of seven rings."
   P6/14: "What a turn that stops at the top can cost, and the factor of reactions that lose a piece."
