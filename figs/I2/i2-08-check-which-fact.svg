@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-08-check-which-fact from figs/I2/i2-08-check-which-fact.py, function check_which_fact; fig:mlo-check-fact -->
-<metadata id="m3-figure">{"name": "i2-08-check-which-fact", "source": "figs/I2/i2-08-check-which-fact.py", "function": "check_which_fact", "labels": ["fig:mlo-check-fact"], "sha256": "2be371cdff5eefafc04fe71c8773539e09b8c6c23ab180dda57d8a7510dcf175", "kind": "drawing", "alt": "Six cards. A: three below, two above, with six ligands. B: 26,600 and 16,050, cyanide and fluoride on chromium(III). C: two below, three above, with four in a tetrahedron. D: 34,150 without a charge, carbon monoxide on chromium(0). E: a part of the magnet sits on the chlorine. F: four single electrons in the iron(II) ion with six water."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-check-which-fact", "source": "figs/I2/i2-08-check-which-fact.py", "function": "check_which_fact", "labels": ["fig:mlo-check-fact"], "sha256": "ec8a370d91c1a124ac5fad4c42d0416da9b125082b21cfbb8dbafbcfa56ccbea", "kind": "drawing", "alt": "Six cards. A: three below, two above, with six ligands. B: 26,600 and 16,050, cyanide and fluoride on chromium(III). C: two below, three above, with four in a tetrahedron. D: 34,150 without a charge, carbon monoxide on chromium(0). E: a part of the magnet sits on the chlorine. F: four single electrons in the iron(II) ion with six water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

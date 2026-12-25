@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.38pt" height="223.27pt" viewBox="0 0 372.38 223.27">
 <!-- figure f2-14-plan-with-four-ways from figs/F2/f2-14-plan-with-four-ways.py, function plan; fig:emg-plan -->
-<metadata id="m3-figure">{"name": "f2-14-plan-with-four-ways", "source": "figs/F2/f2-14-plan-with-four-ways.py", "function": "plan", "labels": ["fig:emg-plan"], "sha256": "d943cf271230ff547a959d7766ad0471780c6e9dd1de2bfe47b91963f01a86e0", "kind": "drawing", "alt": "A room from above, 9 metres by 5 metres, with three benches. One person stands at the middle bench. Dashed lines lead from the person to a door at the lower right, 10 steps, to a second door at the upper left, 7 steps, to a phone on the right wall, 9 steps, and to a tap at the back wall, 7 steps. A bag lies on the floor on the way to the second door."}</metadata>
+<metadata id="m3-figure">{"name": "f2-14-plan-with-four-ways", "source": "figs/F2/f2-14-plan-with-four-ways.py", "function": "plan", "labels": ["fig:emg-plan"], "sha256": "bec07f19841569df5c962c7bc799abe251bbde448bee588859bb1a3ebc247a67", "kind": "drawing", "alt": "A room from above, 9 metres by 5 metres, with three benches. One person stands at the middle bench. Dashed lines lead from the person to a door at the lower right, 10 steps, to a second door at the upper left, 7 steps, to a phone on the right wall, 9 steps, and to a tap at the back wall, 7 steps. A bag lies on the floor on the way to the second door."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

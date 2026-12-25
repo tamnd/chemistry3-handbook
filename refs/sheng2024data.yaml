@@ -1,0 +1,12 @@
+key: sheng2024data
+type: dataset
+authors: [Hongyuan Sheng, Jingwen Sun, Oliver Rodríguez, Benjamin B. Hoar, Weitong Zhang, Danlei Xiang, Tianhua Tang, Avijit Hazra, Daniel S. Min, Abigail G. Doyle, Matthew S. Sigman, Cyrille Costentin, Quanquan Gu, Joaquín Rodríguez-López, Chong Liu]
+title: "Autonomous closed-loop mechanistic investigation of molecular electrochemistry via automation"
+publisher: Zenodo
+year: 2024
+url: https://zenodo.org/records/10587576
+accessed: 2026-12-24
+open: true
+note: "Data set, licence CC BY 4.0. The rows that the book uses are in data/P7/cobalt-voltammograms."
+uses:
+  P7/10: "Voltammograms of cobalt tetraphenylporphyrin at six speeds, and with bromobutane."

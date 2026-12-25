@@ -1,0 +1,14 @@
+key: tanford1978
+type: article
+authors: [Charles Tanford]
+title: "The hydrophobic effect and the organization of living matter"
+journal: Science
+volume: 200
+number: 4345
+year: 1978
+pages: "1012-1018"
+doi: 10.1126/science.653353
+open: false
+note: "Only the abstract was read."
+uses:
+  B1/02: "The name of the effect in a title, and the sentence about the solvent."

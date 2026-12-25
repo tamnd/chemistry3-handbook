@@ -1,0 +1,69 @@
+# F6, chapter 8. Marks on a ring of six equal places. Two patterns are of one kind when a turn, or turning the paper over, brings the one to the other.
+# Two marks: 15 ways in heaps of 6, 6 and 3. Three marks: 20 ways in heaps of 6, 12 and 2. The still picture is figs/F6/f6-08-ring-count.py, and
+# data/F6/counting-bottles/fetch.py counts the same in another way.
+inputs:
+  - key: a
+    label: {en: "Place of the first mark", vi: "Chỗ của dấu thứ nhất"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Place of the second mark", vi: "Chỗ của dấu thứ hai"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+  - key: c
+    label: {en: "Place of the third mark (0: no third mark)", vi: "Chỗ của dấu thứ ba (0: không có dấu thứ ba)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: marks
+    label: {en: "Marks", vi: "Số dấu"}
+    digits: 0
+  - key: heap
+    label: {en: "Ways in the same heap", vi: "Số cách trong cùng một đống"}
+    digits: 0
+  - key: all
+    label: {en: "All ways", vi: "Tất cả các cách"}
+    digits: 0
+say:
+  clash:
+    en: "Two marks are on one place. Each place holds one mark only."
+    vi: "Hai dấu nằm ở cùng một chỗ. Mỗi chỗ chỉ giữ một dấu."
+  ortho:
+    en: "The two marks are neighbours: ortho."
+    vi: "Hai dấu cạnh nhau: ortho."
+  meta:
+    en: "One place lies between the two marks: meta."
+    vi: "Giữa hai dấu có một chỗ: meta."
+  para:
+    en: "The two marks are opposite each other: para."
+    vi: "Hai dấu đối diện nhau: para."
+  row:
+    en: "Three marks in a row."
+    vi: "Ba dấu liền nhau."
+  steps:
+    en: "From mark to mark there are 1, 2 and 3 steps round the ring."
+    vi: "Đi vòng quanh từ dấu này đến dấu kia có 1, 2 và 3 bước."
+  second:
+    en: "A mark on every second place."
+    vi: "Cứ cách một chỗ lại có một dấu."
+checks:
+  - in: {a: 1, b: 2, c: 0}
+    out: {marks: 2, heap: 6, all: 15, say: ortho}
+  - in: {a: 6, b: 2, c: 0}
+    out: {marks: 2, heap: 6, all: 15, say: meta}
+  - in: {a: 5, b: 2, c: 0}
+    out: {marks: 2, heap: 3, all: 15, say: para}
+  - in: {a: 4, b: 4, c: 0}
+    out: {marks: 2, heap: 0, all: 15, say: clash}
+  - in: {a: 1, b: 6, c: 2}
+    out: {marks: 3, heap: 6, all: 20, say: row}
+  - in: {a: 1, b: 3, c: 4}
+    out: {marks: 3, heap: 12, all: 20, say: steps}
+  - in: {a: 2, b: 4, c: 6}
+    out: {marks: 3, heap: 2, all: 20, say: second}

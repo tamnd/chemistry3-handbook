@@ -122,7 +122,7 @@ chbFigure("clock-one-by-one", (function () {
       out.push(text("num", X0 + 5, Y1 - 5, "mmol/L", "start"));
       out.push(line("smooth", s, 0, 1, 'class="muted"'));
       out.push(line("stair", b, 1, C1, 'stroke="' + BLUE + '" stroke-width="0.9" stroke-opacity="0.8"'));
-      out.push(line("stair", b, 2, C1, 'class="soft-line" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55"'));
+      out.push(line("stair", b, 2, C1, 'stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55"'));
       out.push(line("smooth", s, 1, 1, 'stroke="' + BLUE + '" stroke-width="2"'));
       out.push(line("smooth", s, 2, 1, 'class="path"'));
       out.push('<line class="ref" x1="' + t.f2(X(v.t)) + '" y1="' + Y0 + '" x2="' + t.f2(X(v.t)) + '" y2="' + Y1 + '"/>');

@@ -1,2 +1,0 @@
-- Added: Chapter 2 of E1, Shampoo and Conditioner: a hair from the scales down to one sulfur bond, why shampoo is no soap, why a plus head stays on hair, what holds a curl, a home lab with wool yarn, a data lab with a combing machine, 16 problems with solutions, 38 figures and 3 that move.
-- Added: The data set `hair-combing` for E1: six curves of broken pieces from a combing machine (Davies and co-authors 2026) and four conditioners (Tham and co-authors 2026).

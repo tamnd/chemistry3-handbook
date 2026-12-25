@@ -1,0 +1,54 @@
+# P7, chapter 12. The map of iron, one border at a time: 25 °C, 1e-6 mol/L of dissolved iron, energies from the tables NBS 270.
+# The still picture is figs/P7/p7-12-close-the-fields.py.
+inputs:
+  - key: n
+    label: {en: "Number of borders", vi: "Số đường biên"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: n
+    label: {en: "Borders", vi: "Số đường biên"}
+    digits: 0
+  - key: forms
+    label: {en: "Forms of iron on the map", vi: "Số dạng của sắt trên giản đồ"}
+    digits: 0
+say:
+  line1:
+    en: "Only electrons cross between the metal and Fe²⁺, so the first border is level."
+    vi: "Giữa kim loại và Fe²⁺ chỉ có electron đi qua, nên đường biên đầu tiên nằm ngang."
+  line2:
+    en: "Between Fe²⁺ and Fe³⁺ again only electrons cross. The second border is level, too."
+    vi: "Giữa Fe²⁺ và Fe³⁺ cũng chỉ có electron đi qua. Đường biên thứ hai cũng nằm ngang."
+  line3:
+    en: "Between Fe³⁺ and the solid Fe₂O₃ only hydrogen ions cross. This border stands upright and ends the field of Fe³⁺."
+    vi: "Giữa Fe³⁺ và chất rắn Fe₂O₃ chỉ có ion hydrogen đi qua. Đường biên này thẳng đứng và khép vùng của Fe³⁺ lại."
+  line4:
+    en: "Both cross between Fe²⁺ and Fe₂O₃: six hydrogen ions for two electrons. The border falls by 177 mV for each unit of pH."
+    vi: "Giữa Fe²⁺ và Fe₂O₃ có cả hai đi qua: sáu ion hydrogen cho hai electron. Đường biên hạ 177 mV khi pH tăng một đơn vị."
+  line5:
+    en: "Black Fe₃O₄ cuts off the corner. This border is the steepest and falls by 237 mV for each unit of pH."
+    vi: "Fe₃O₄ màu đen cắt mất cái góc. Đường biên này dốc nhất, hạ 237 mV khi pH tăng một đơn vị."
+  line6:
+    en: "The metal and Fe₃O₄: as many hydrogen ions as electrons, so the border falls by 59 mV for each unit of pH."
+    vi: "Kim loại và Fe₃O₄: số ion hydrogen bằng số electron, nên đường biên hạ 59 mV khi pH tăng một đơn vị."
+  line7:
+    en: "The last border lies between the two solids. All five fields are closed, and the map is ready."
+    vi: "Đường biên cuối cùng nằm giữa hai chất rắn. Cả năm vùng đã khép kín, và giản đồ đã xong."
+# By hand: the slopes are 59.16 mV times the hydrogen ions over the electrons, 6/2, 8/2, 8/8 and 2/2.
+checks:
+  - in: {n: 1}
+    out: {n: 1, forms: 2, say: line1}
+  - in: {n: 2}
+    out: {n: 2, forms: 3, say: line2}
+  - in: {n: 3}
+    out: {n: 3, forms: 4, say: line3}
+  - in: {n: 4}
+    out: {n: 4, forms: 4, say: line4}
+  - in: {n: 5}
+    out: {n: 5, forms: 5, say: line5}
+  - in: {n: 6}
+    out: {n: 6, forms: 5, say: line6}
+  - in: {n: 7}
+    out: {n: 7, forms: 5, say: line7}

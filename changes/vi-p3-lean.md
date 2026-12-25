@@ -1,0 +1,1 @@
+- Added: P3 in Vietnamese has the twenty boxes "Máy tính đã kiểm tra điều này" that the English book got with the Lean proofs, and the changed sentence of Chapter 9 on the relative humidity and the dew point.
