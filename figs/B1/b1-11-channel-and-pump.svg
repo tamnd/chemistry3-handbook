@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-11-channel-and-pump from figs/B1/b1-11-channel-and-pump.py, function f; fig:lip-doors -->
-<metadata id="m3-figure">{"name": "b1-11-channel-and-pump", "source": "figs/B1/b1-11-channel-and-pump.py", "function": "f", "labels": ["fig:lip-doors"], "sha256": "64c757b675de672f09e44fb21adeb5c9f878b0183ae3724c0a71b8f8c26d55ab", "kind": "drawing", "alt": "One sheet with three proteins, outside above and inside below. A channel: two halves with a narrow gap, ions in a row, many above and few below, a million in a second or more. A carrier: open to the top with one sugar in its pocket, many sugars above and few below, about 100 in a second. A pump: three sodium ions go up and two potassium ions go down, and one ATP pays."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-channel-and-pump", "source": "figs/B1/b1-11-channel-and-pump.py", "function": "f", "labels": ["fig:lip-doors"], "sha256": "ad21c6f59d72df9833e68abe66706484827290fa23b1e4bda9fa499b92992883", "kind": "drawing", "alt": "One sheet with three proteins, outside above and inside below. A channel: two halves with a narrow gap, ions in a row, many above and few below, a million in a second or more. A carrier: open to the top with one sugar in its pocket, many sugars above and few below, about 100 in a second. A pump: three sodium ions go up and two potassium ions go down, and one ATP pays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

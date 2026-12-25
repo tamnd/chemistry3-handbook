@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure i2-01-chain-explains-silver from figs/I2/i2-01-chain-explains-silver.py, function chain_explains_silver; fig:wer-chain-silver -->
-<metadata id="m3-figure">{"name": "i2-01-chain-explains-silver", "source": "figs/I2/i2-01-chain-explains-silver.py", "function": "chain_explains_silver", "labels": ["fig:wer-chain-silver"], "sha256": "b137d4b1a4df3cddbfcad33a44b9d77785f61bee0d67233e34f49771c92ae103", "kind": "story", "sidecar": "335ffb4fc8761cd982504aa095fd1cf13f098a30352440bb29fedf6447c29e4a", "alt": "A table of four salts with the free chloride that the chain foretells, that the bracket foretells, and that silver finds at once. Yellow: 3, 3, 3. Rose: 3, 3, 3. Purple: 2, 2, 2. Green: 1, 1, 1. All three columns agree in each row."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-chain-explains-silver", "source": "figs/I2/i2-01-chain-explains-silver.py", "function": "chain_explains_silver", "labels": ["fig:wer-chain-silver"], "sha256": "ed966a0a28edb5acf9d3e8ef964a49d03639dbea7ec5ea1be0307e3bd55c98b5", "kind": "story", "sidecar": "335ffb4fc8761cd982504aa095fd1cf13f098a30352440bb29fedf6447c29e4a", "alt": "A table of four salts with the free chloride that the chain foretells, that the bracket foretells, and that silver finds at once. Yellow: 3, 3, 3. Rose: 3, 3, 3. Purple: 2, 2, 2. Green: 1, 1, 1. All three columns agree in each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
 <!-- figure i2-09-metals-by-class from figs/I2/i2-09-metals-by-class.py, function classes; fig:hsb-metals -->
-<metadata id="m3-figure">{"name": "i2-09-metals-by-class", "source": "figs/I2/i2-09-metals-by-class.py", "function": "classes", "labels": ["fig:hsb-metals"], "sha256": "26fdd8f85942bd253fedba9c490e1070bd7e3338aa144ddcf6f6bb2ac44cdeb1", "kind": "periodic-table", "alt": "The periods 3 to 6 of the periodic table up to group 14. Hard, H: sodium, magnesium, aluminium, potassium, calcium, titanium, chromium, manganese, iron(III). Middle, M: iron(II), cobalt, nickel, copper(II), zinc, tin, lead. Soft, S: copper(I), palladium, silver, cadmium, platinum, gold, mercury."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-metals-by-class", "source": "figs/I2/i2-09-metals-by-class.py", "function": "classes", "labels": ["fig:hsb-metals"], "sha256": "a4801a5ed10d12dfbe4d9f59f3119ac834000391ec39b5e0c1628dc9155dd72c", "kind": "periodic-table", "alt": "The periods 3 to 6 of the periodic table up to group 14. Hard, H: sodium, magnesium, aluminium, potassium, calcium, titanium, chromium, manganese, iron(III). Middle, M: iron(II), cobalt, nickel, copper(II), zinc, tin, lead. Soft, S: copper(I), palladium, silver, cadmium, platinum, gold, mercury."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
