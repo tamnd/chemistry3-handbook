@@ -5,8 +5,9 @@
     m.mark("glycolysis", "atp", at=0.3)          # a small ATP beside the first street of the path
     m.word("pyruvate", "3 carbon atoms")         # words at a station
 
-A street in `lit` is in its colour, one in `seen` (an earlier chapter) is dark, and every other one is grey. `here` puts the
-mark of the reader at a station. A street belongs to the chapter that explains it. A new street or station changes this file
+The colour of a street says what moves in it, with the colours of the books: carbon is black, electrons are blue, protons are
+orange. Nitrogen has a colour of its own. A street in `lit` is wide and in its colour, one in `seen` (an earlier chapter) is
+thin and dark, and every other one is pale. `here` puts the mark of the reader at a station. A street belongs to the chapter that explains it. A new street or station changes this file
 and the plan in the same pull request. The map is a sketch: one arrow stands for many steps, and the text says so.
 """
 
@@ -15,18 +16,19 @@ import math
 from _b2 import CARBON, ELECTRON, GIBBS, GREY, PROTON, STRUT, WRONG, adp, atp, proton, tint, tray
 
 WIDTH, HEIGHT = 5.35, 3.5                # inches: the size that the map needs
-NITROGEN, LEAF, BACK = "#1D4ED8", "#15803D", "#86198F"
+NITROGEN, LEAF = "#0E7490", "#4D7C0F"  # no colour of a book: nitrogen, and the frame of the leaf
+DARK, PALE = "#6B7280", "#CDD2D8"        # a street that was seen, and one that comes later
 
 # the station: the middle in cm, the words, and whether it is an entrance
 STATIONS = {
-    "protein": (1.65, 8.35, "protein"), "sugar": (7.1, 8.35, "sugar, starch"), "fat": (11.6, 8.35, "fat"),
+    "protein": (1.65, 8.28, "protein"), "sugar": (7.1, 8.28, "sugar, starch"), "fat": (11.6, 8.28, "fat"),
     "amino": (1.65, 7.1, "amino acids"), "urea": (1.65, 5.85, "urea"),
-    "store": (4.3, 7.35, "glycogen"), "hexose": (7.1, 7.35, "glucose 6-phosphate"), "triose": (7.1, 6.35, "two trioses"),
+    "store": (4.1, 7.35, "glycogen"), "hexose": (7.1, 7.35, "glucose 6-phosphate"), "triose": (7.1, 6.35, "two trioses"),
     "fatty": (11.6, 7.1, "fatty acids"), "ketone": (11.6, 5.85, "ketone bodies"),
-    "pyruvate": (7.1, 5.35, "pyruvate"), "ends": (4.6, 5.35, "lactate, alcohol"),
-    "acetyl": (7.1, 4.05, "acetyl group"), "circle": (7.1, 2.05, "citric|acid|cycle"),
+    "pyruvate": (7.1, 5.2, "pyruvate"), "ends": (4.45, 5.2, "lactate, alcohol"),
+    "acetyl": (7.1, 3.9, "acetyl group"), "circle": (7.1, 2.05, "citric|acid|cycle"),
     "chain": (9.85, 2.95, "respiratory chain"), "gradient": (9.85, 1.75, "more H⁺ outside"), "synthase": (9.85, 0.75, "ATP synthase"),
-    "water": (12.72, 2.95, "water"), "atp": (12.72, 0.75, "ATP"),
+    "oxygen": (12.72, 3.85, "O₂"), "water": (12.72, 2.85, "water"), "co2": (4.15, 1.6, "CO₂"), "atp": (12.72, 0.75, "ATP"),
     "light": (1.65, 3.75, "light, water"), "calvin": (1.65, 1.6, "Calvin cycle"),
 }
 RING = 0.85                              # radius of the round place
@@ -35,21 +37,21 @@ RING = 0.85                              # radius of the round place
 STREETS = {
     "food": ((("protein", "amino"), ("sugar", "hexose"), ("fat", "fatty")), 1, CARBON),
     "glycolysis": ((("hexose", "triose"), ("triose", "pyruvate")), 5, CARBON),
-    "fermentation": ((("pyruvate", "ends"),), 6, "#A16207"),
-    "to-acetyl": ((("pyruvate", "acetyl"),), 7, CARBON),
-    "circle": ((("acetyl", "circle"),), 7, CARBON),
-    "fats": ((("fatty", "acetyl"),), 8, "#A16207"),
-    "ketones": ((("acetyl", "ketone"),), 8, "#A16207"),
+    "fermentation": ((("pyruvate", "ends"),), 6, CARBON),
+    "to-acetyl": ((("pyruvate", "acetyl"), ("pyruvate", "co2")), 7, CARBON),
+    "circle": ((("acetyl", "circle"), ("circle", "co2")), 7, CARBON),
+    "fats": ((("fatty", "acetyl"),), 8, CARBON),
+    "ketones": ((("acetyl", "ketone"),), 8, CARBON),
     "nitrogen": ((("amino", "urea"),), 9, NITROGEN),
-    "amino-carbon": ((("amino", "acetyl"),), 9, CARBON),
+    "amino-carbon": ((("amino", "acetyl"), ("amino", "pyruvate")), 9, CARBON),
     "trays": ((("circle", "chain"),), 10, ELECTRON),
-    "electrons": ((("chain", "water"),), 10, ELECTRON),
+    "electrons": ((("chain", "water"), ("oxygen", "chain")), 10, ELECTRON),
     "protons": ((("chain", "gradient"),), 10, PROTON),
     "synthase": ((("gradient", "synthase"), ("synthase", "atp")), 11, PROTON),
-    "light": ((("light", "calvin"),), 12, LEAF),
-    "calvin": ((("calvin", "sugar"),), 12, LEAF),
-    "store": ((("hexose", "store"),), 13, BACK),
-    "back": ((("pyruvate", "hexose"),), 13, BACK),
+    "light": ((("light", "calvin"),), 12, ELECTRON),
+    "calvin": ((("calvin", "sugar"), ("co2", "calvin")), 12, CARBON),
+    "store": ((("hexose", "store"), ("store", "hexose")), 13, CARBON),
+    "back": ((("pyruvate", "hexose"), ("hexose", "sugar")), 13, CARBON),
 }
 
 
@@ -78,15 +80,31 @@ def way(a, b, corners=(), gap=0.06):
         x = 8.3
         return [(_box(a)[0] + _box(a)[2] / 2 + gap, pa[1]), (x, pa[1]), (x, pb[1] - 0.26 - gap)]
     if (a, b) == ("calvin", "sugar"):                             # from the leaf up to the sugar, left of the protein
-        return [(_box(a)[0] - _box(a)[2] / 2, 1.6), (0.3, 1.6), (0.3, 8.82), (7.1, 8.82), (7.1, 8.35 + 0.26 + gap)]
+        return [(_box(a)[0] - _box(a)[2] / 2, 1.6), (0.3, 1.6), (0.3, 8.83), (7.1, 8.83), (7.1, 8.28 + 0.26 + gap)]
+    if {a, b} == {"hexose", "store"}:                             # in above, out below
+        s = 0.11 if a == "hexose" else -0.11
+        ends = (_box("hexose")[0] - _box("hexose")[2] / 2 - gap, _box("store")[0] + _box("store")[2] / 2 + gap)
+        return [(x, pa[1] + s) for x in (ends if a == "hexose" else ends[::-1])]
+    if (a, b) == ("hexose", "sugar"):                             # sugar for the blood, right of the way in
+        return [(7.75, pa[1] + 0.26 + gap), (7.75, pb[1] - 0.26 - gap)]
+    if (a, b) == ("pyruvate", "co2"):                             # the carbon that leaves on the way to the acetyl group
+        return [(7.1, 4.46), (pb[0], 4.46), (pb[0], pb[1] + 0.26 + gap)]
+    if (a, b) == ("circle", "co2"):
+        return [(pa[0] - math.sqrt(RING**2 - 0.45**2) - gap, 1.6), (pb[0] + _box(b)[2] / 2 + gap, 1.6)]
+    if (a, b) == ("amino", "pyruvate"):
+        return [(2.9, 5.85), (6.6, 5.85), (6.6, pb[1] + 0.26 + 0.03)]
+    if (a, b) == ("oxygen", "chain"):
+        return [(12.2, 3.8), (11.8, 3.8), (11.8, 3.08), (_box(b)[0] + _box(b)[2] / 2 + gap, 3.08)]
+    if (a, b) == ("chain", "water"):
+        return [(_box(a)[0] + _box(a)[2] / 2 + gap, 2.85), (_box(b)[0] - _box(b)[2] / 2 - gap, 2.85)]
     if (a, b) == ("circle", "chain"):
         return [_edge(a, pb), (_box(b)[0] - _box(b)[2] / 2 - gap, pb[1])]
     if (a, b) == ("acetyl", "ketone"):
-        return [(_box(a)[0] + _box(a)[2] / 2, 3.9), (11.6, 3.9), (11.6, 5.85 - 0.26 - gap)]
+        return [(_box(a)[0] + _box(a)[2] / 2, 3.75), (11.65, 3.75), (11.65, 5.85 - 0.26 - gap)]
     if (a, b) == ("fatty", "acetyl"):
-        return [(_box(a)[0] - _box(a)[2] / 2, 7.1), (9.9, 7.1), (9.9, 4.2), (_box(b)[0] + _box(b)[2] / 2 + gap, 4.2)]
+        return [(_box(a)[0] - _box(a)[2] / 2, 7.1), (9.9, 7.1), (9.9, 4.05), (_box(b)[0] + _box(b)[2] / 2 + gap, 4.05)]
     if (a, b) == ("amino", "acetyl"):
-        return [(_box(a)[0] + _box(a)[2] / 2, 7.1), (3.0, 7.1), (3.0, 4.05), (_box(b)[0] - _box(b)[2] / 2 - gap, 4.05)]
+        return [(_box(a)[0] + _box(a)[2] / 2, 7.1), (2.9, 7.1), (2.9, 3.9), (_box(b)[0] - _box(b)[2] / 2 - gap, 3.9)]
     p, q = _edge(a, corners[0] if corners else pb), _edge(b, corners[-1] if corners else pa)
     pts = [p, *corners, q]
     for k, n in ((0, 1), (-1, -2)):
@@ -103,14 +121,14 @@ class Map:
         self.lit = lit
         on, dark = set(), set()
         if frames:
-            c.rounded_rect(5.45, 0.3, 11.4, 4.6, 0.3, color="#B45309", width=1.0, fill=tint("#B45309", 0.95))
+            c.rounded_rect(5.45, 0.3, 11.4, 4.75, 0.3, color="#B45309", width=1.0, fill=tint("#B45309", 0.95))
             c.text((5.55, 0.62), STRUT + "mitochondrion", pos="right", color="#B45309", gap=0)
             c.rounded_rect(0.52, 1.1, 2.8, 4.75, 0.3, color=LEAF, width=1.0, fill=tint(LEAF, 0.95))
             c.text((1.65, 4.4), STRUT + "leaf", color=LEAF, gap=0)
         order = sorted(STREETS, key=lambda s: (s in lit, s in seen))
         for s in order:
             parts, _, ink = STREETS[s]
-            colour, width = (ink, 2.0) if s in lit else ("#374151", 1.1) if s in seen else ("#C5CAD1", 0.9)
+            colour, width = (ink, 1.9) if s in lit else (DARK, 1.1) if s in seen else (PALE, 0.9)
             for p in parts:
                 a, b, corners = p[0], p[-1], p[1:-1]
                 pts = way(a, b, corners)

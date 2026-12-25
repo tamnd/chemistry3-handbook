@@ -11,16 +11,16 @@ title: The kit and the rules
 | Chapter | The question | What you need |
 | --- | --- | --- |
 | 1 | Does the energy on a food packet follow from the three masses beside it? | five closed packets, a pencil |
-| 2 | Can a level stand still while everything moves? | a pencil, paper |
+| 2 | Can a level stand still while everything moves? | sixty squares of paper, scissors, a pencil |
 | 4 | Do the steps of a ladder add to the whole fall? | paper strips, scissors, a ruler |
-| 5 | Where does each carbon atom of glucose end? | small cards, a pencil |
-| 6 | What does yeast do with sugar, with starch and with salt? | four clear cups, a tray, dry baker's yeast, sugar, starch, salt, a scale, a kitchen thermometer |
+| 5 | Where does each carbon atom of glucose end? | small cards, paper discs, scissors, a pencil |
+| 6 | What does yeast do with sugar, with starch and with salt? | four clear plastic cups, a tray, dry baker's yeast, sugar, starch, salt, a scale, a kitchen thermometer, a ruler, a clock, a pen and paper for the labels |
 | 7 | Which carbon atom leaves the circle first? | counters of two colours, a coin |
 | 8 | How many cuts does a chain of sixteen need? | a paper strip, scissors |
 | 9 | How much urea could the nitrogen of a packet make? | a closed packet, a pencil |
-| 10 | In which order do the stations of the chain stand? | small cards |
-| 11 | How many protons does one ATP cost? | card, scissors |
-| 12 | How many turns make one new piece of sugar? | paper strips |
+| 10 | In which order do the stations of the chain stand? | small cards, a paper strip, scissors, a pencil |
+| 11 | How many protons does one ATP cost? | card, scissors, a pencil |
+| 12 | How many turns make one new piece of sugar? | paper strips, scissors, a pencil |
 | 13 | Who controls a flow, one step or all of them? | paper strips, scissors, a ruler |
 | 14 | Where does the sugar go after a meal and at night? | counters, paper |
 
