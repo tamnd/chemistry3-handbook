@@ -4,7 +4,7 @@ The model of the rods is the equation of Mathieu for perfect fields: x'' + (a - 
 and the same with -a and -q for the other pair of rods. All voltages are between one pair of rods and the middle.
 """
 
-from math import cos, pi, sin, sqrt
+from math import cos, pi, sqrt
 
 U_KG = 1.66053906660e-27
 E = 1.602176634e-19
