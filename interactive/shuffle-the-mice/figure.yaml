@@ -1,0 +1,49 @@
+# F6, chapter 13. The powder does nothing, four of eight mice are tough, and chance deals the powder to four. Each of the seventy ways has the
+# same chance. The ten evenings are ten fixed rows of chance numbers. The still picture is figs/F6/f6-13-shuffle-the-mice.py.
+inputs:
+  - key: deals
+    label: {en: "How many deals", vi: "Số lần chia"}
+    min: 0
+    max: 70
+    step: 1
+    start: 0
+  - key: evening
+    label: {en: "Which evening", vi: "Buổi tối thứ"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: hits
+    label: {en: "Perfect results so far", vi: "Số kết quả hoàn hảo"}
+    digits: 0
+  - key: hope
+    label: {en: "To be expected by chance", vi: "Ngẫu nhiên cho trung bình"}
+    digits: 1
+say:
+  start:
+    en: "Write down first at how many tough mice you would cheer. Then deal."
+    vi: "Trước hết hãy ghi: có bao nhiêu con khỏe nhận bột thì bạn sẽ reo lên? Rồi hãy chia."
+  none:
+    en: "No perfect result so far. Go on, or try another evening."
+    vi: "Chưa có kết quả hoàn hảo nào. Hãy chia tiếp, hoặc thử một buổi tối khác."
+  hit:
+    en: "All four treated mice live, and all four others die. It looks like the night in Oxford, and the powder did nothing."
+    vi: "Cả bốn con được nhận bột đều sống, cả bốn con kia đều chết. Trông giống hệt đêm ở Oxford, vậy mà bột không có tác dụng gì."
+  some:
+    en: "Chance has given the perfect picture at least once this evening. Who saw only that one deal would cheer."
+    vi: "Tối nay ngẫu nhiên đã ít nhất một lần cho kết quả hoàn hảo. Ai chỉ thấy đúng lần chia đó sẽ reo lên."
+# Counted in Python with the same row of chance numbers.
+checks:
+  - in: {deals: 0, evening: 1}
+    out: {hits: 0, hope: 0, say: start}
+  - in: {deals: 20, evening: 1}
+    out: {hits: 0, hope: 0.2857142857142857, say: none}
+  - in: {deals: 5, evening: 5}
+    out: {hits: 1, hope: 0.07142857142857142, say: hit}
+  - in: {deals: 70, evening: 5}
+    out: {hits: 3, hope: 1, say: some}
+  - in: {deals: 20, evening: 8}
+    out: {hits: 2, hope: 0.2857142857142857, say: some}
+  - in: {deals: 70, evening: 7}
+    out: {hits: 3, hope: 1, say: some}

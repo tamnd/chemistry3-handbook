@@ -18,6 +18,7 @@ uses:
   B1/03: "The button battery of the scale and of the thermometer, in the lab with milk."
   B1/06: "The button battery that looks like a coin, in the lab with coins."
   B1/11: "The button battery of the thermometer, in the lab with the leaf that leaks."
+  E2/09: "The button battery of the scale, in the lab with milk."
   F5/05: "The button battery of the kitchen scale, in the lab with a cup that cools."
   F6/02: "The button battery of the pocket scale, in the lab with the coin on a string."
   F6/10: "The button battery of a kitchen thermometer, in the lab with tea and cloth."
@@ -38,6 +39,7 @@ uses:
   S15/08: "What a swallowed button battery does, for the lab with the scale."
   S15/12: "The button battery of the pocket scale, in the lab with a hundred drops."
   S2/11: The two hours after which a swallowed button battery has done severe damage, in the note about things for the collection point.
+  E2/05: "The button battery of the thermometer, in the lab with a lid of warm water."
   T1/03: "What a swallowed button battery does, for the lab with a slice of bread."
   T1/05: "The button battery of the scale, in the lab with salt and sand."
   T1/06: "The button battery of the thermometer, in the lab with a cold cup."

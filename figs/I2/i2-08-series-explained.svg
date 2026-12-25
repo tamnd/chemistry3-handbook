@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="244.87pt" viewBox="0 0 378.1 244.87">
 <!-- figure i2-08-series-explained from figs/I2/i2-08-series-explained.py, function series_explained; fig:mlo-series -->
-<metadata id="m3-figure">{"name": "i2-08-series-explained", "source": "figs/I2/i2-08-series-explained.py", "function": "series_explained", "labels": ["fig:mlo-series"], "sha256": "0116690f5de77823bcd3f0c32b32bfe9a9f9963cd006c167fdd4d94d63f14193", "kind": "graph", "alt": "Ten bars for chromium(III), from iodide at the bottom of the row to cyanide. The full length is three times e sigma. For iodide, bromide, chloride, water, fluoride and hydroxide a brown part at the end is taken away, for ammonia and en nothing, for pyridine and cyanide a green part is added. The gaps that remain: 9620, 12,340, 13,180, 15,250, 16,600, 17,200, 19,770, 21,540, 21,780 and 26,310."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-series-explained", "source": "figs/I2/i2-08-series-explained.py", "function": "series_explained", "labels": ["fig:mlo-series"], "sha256": "13e2c77fa02792a34f160e13bbb0b6dec42744c7d6cf9eef975a114867278d26", "kind": "graph", "alt": "Ten bars for chromium(III), from iodide at the bottom of the row to cyanide. The full length is three times e sigma. For iodide, bromide, chloride, water, fluoride and hydroxide a brown part at the end is taken away, for ammonia and en nothing, for pyridine and cyanide a green part is added. The gaps that remain: 9620, 12,340, 13,180, 15,250, 16,600, 17,200, 19,770, 21,540, 21,780 and 26,310."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

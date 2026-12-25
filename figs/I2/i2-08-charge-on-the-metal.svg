@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.65pt" height="155.07pt" viewBox="0 0 377.65 155.07">
 <!-- figure i2-08-charge-on-the-metal from figs/I2/i2-08-charge-on-the-metal.py, function charge_on_the_metal; fig:mlo-metal-charge -->
-<metadata id="m3-figure">{"name": "i2-08-charge-on-the-metal", "source": "figs/I2/i2-08-charge-on-the-metal.py", "function": "charge_on_the_metal", "labels": ["fig:mlo-metal-charge"], "sha256": "54d384deb14d080fa90e9bbb6e2623c3b80c66d9caab811fcfae2ac74912a040", "kind": "graph", "alt": "A scale of charge from 0 to 4 plus. For four titanium(IV) compounds a ring stands at 4, the oxidation number, and a full point at the computed charge: with fluoride 2.5, with chloride 2.7, with bromide 2.7, with cyanide 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-charge-on-the-metal", "source": "figs/I2/i2-08-charge-on-the-metal.py", "function": "charge_on_the_metal", "labels": ["fig:mlo-metal-charge"], "sha256": "10a8d4598f92c98f76d33e9fcee88450164b4a32549e0fc14c64d5c1368850e5", "kind": "graph", "alt": "A scale of charge from 0 to 4 plus. For four titanium(IV) compounds a ring stands at 4, the oxidation number, and a full point at the computed charge: with fluoride 2.5, with chloride 2.7, with bromide 2.7, with cyanide 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,3 +14,4 @@ open: true
 note: "Free to read, licence CC BY 3.0. It gives the store of water in the air, the rain of a year and the residence time of 8.9 days, and lists the earlier studies."
 uses:
   E2/01: "The residence time of water in the air, 8.9 days with an uncertainty of 0.4 days, and the history of the older values."
+  E2/06: "Water vapour stays about nine days in the air."

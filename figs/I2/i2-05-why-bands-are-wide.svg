@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-05-why-bands-are-wide from figs/I2/i2-05-why-bands-are-wide.py, function why_bands_are_wide; fig:hue-wide -->
-<metadata id="m3-figure">{"name": "i2-05-why-bands-are-wide", "source": "figs/I2/i2-05-why-bands-are-wide.py", "function": "why_bands_are_wide", "labels": ["fig:hue-wide"], "sha256": "75a1f1a53ec85f7bb24ed2f565f4a8085b338c4a3e949e4bfb95a23be21ff321", "kind": "energy-profile", "alt": "Left: two bowls, energy against the distance from the metal to the ligands. The lower bowl has the electron below; the upper bowl has the electron above, and its lowest point lies at a longer distance. Three upright arrows go from the lower bowl to the upper one: a long one at a short distance, a middle one, and a short one at a long distance. Right: the hill of the band, with the same three places marked in colour."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-why-bands-are-wide", "source": "figs/I2/i2-05-why-bands-are-wide.py", "function": "why_bands_are_wide", "labels": ["fig:hue-wide"], "sha256": "2e01460001c7ec8f4b3b79548dc93196521051c2f7d660009659f0eb78dd151d", "kind": "energy-profile", "alt": "Left: two bowls, energy against the distance from the metal to the ligands. The lower bowl has the electron below; the upper bowl has the electron above, and its lowest point lies at a longer distance. Three upright arrows go from the lower bowl to the upper one: a long one at a short distance, a middle one, and a short one at a long distance. Right: the hill of the band, with the same three places marked in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
