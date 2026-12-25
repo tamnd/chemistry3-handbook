@@ -147,7 +147,7 @@ The mean is 100 units, or 11,316 g/mol. So one gram has $6.022\times10^{23}/11{,
 :::
 
 ::: hint exr:flr-two-bottles
-Equal masses mean equal numbers of units. So each sample gives a number of chains that goes with one over its mean.
+Equal masses mean equal numbers of units. So the chains of a sample are as many as its units, divided by its mean length.
 :::
 
 ::: solution exr:flr-two-bottles
