@@ -361,3 +361,401 @@
     vi: sự lên men
   home: B1/14-the-paths-of-energy
   prerequisites: [metabolic-pathway]
+- id: gene
+  term:
+    en: gene
+    vi: gen
+  forms:
+    en: [genes]
+  home: B3/01-the-transforming-principle
+  prerequisites: [nucleic-acid]
+- id: bacteriophage
+  term:
+    en: bacteriophage
+    vi: thực khuẩn thể
+  forms:
+    en: [bacteriophages]
+  home: B3/01-the-transforming-principle
+  prerequisites: [nucleic-acid, protein]
+- id: genome
+  term:
+    en: genome
+    vi: bộ gen
+  forms:
+    en: [genomes]
+  home: B3/01-the-transforming-principle
+  prerequisites: [gene]
+- id: base-stacking
+  term:
+    en: base stacking
+    vi: sự xếp chồng base
+  home: B3/02-the-double-helix-as-a-material
+  prerequisites: [base-pair]
+- id: base-mismatch
+  term:
+    en: mismatch
+    vi: cặp base sai
+  forms:
+    en: [mismatches]
+  home: B3/02-the-double-helix-as-a-material
+  prerequisites: [base-pair]
+- id: dna-supercoiling
+  term:
+    en: supercoiling
+    vi: sự siêu xoắn
+  home: B3/03-packing-two-metres
+  prerequisites: [double-helix]
+- id: linking-number
+  term:
+    en: linking number
+    vi: số liên kết vòng
+  forms:
+    en: [linking numbers]
+  home: B3/03-packing-two-metres
+  prerequisites: [dna-supercoiling]
+- id: topoisomerase
+  term:
+    en: topoisomerase
+    vi: topoisomerase
+  forms:
+    en: [topoisomerases]
+  home: B3/03-packing-two-metres
+  prerequisites: [linking-number, enzyme]
+- id: histone
+  term:
+    en: histone
+    vi: histone
+  forms:
+    en: [histones]
+  home: B3/03-packing-two-metres
+  prerequisites: [protein]
+- id: nucleosome
+  term:
+    en: nucleosome
+    vi: nucleosome
+  forms:
+    en: [nucleosomes]
+  home: B3/03-packing-two-metres
+  prerequisites: [histone, double-helix]
+- id: chromatin
+  term:
+    en: chromatin
+    vi: chất nhiễm sắc
+  home: B3/03-packing-two-metres
+  prerequisites: [nucleosome]
+- id: dna-methylation
+  term:
+    en: DNA methylation
+    vi: sự methyl hoá DNA
+  home: B3/03-packing-two-metres
+  prerequisites: [double-helix]
+- id: dna-replication
+  term:
+    en: DNA replication
+    vi: sự sao chép DNA
+  home: B3/04-replication
+  prerequisites: [double-helix]
+- id: semiconservative-replication
+  term:
+    en: semiconservative replication
+    vi: sự sao chép bán bảo toàn
+  home: B3/04-replication
+  prerequisites: [dna-replication, isotopic-labelling]
+- id: dna-polymerase
+  term:
+    en: DNA polymerase
+    vi: DNA polymerase
+  forms:
+    en: [DNA polymerases]
+  home: B3/04-replication
+  prerequisites: [dna-replication, enzyme]
+- id: primer
+  term:
+    en: primer
+    vi: đoạn mồi
+  forms:
+    en: [primers]
+  home: B3/04-replication
+  prerequisites: [dna-polymerase]
+- id: replication-fork
+  term:
+    en: replication fork
+    vi: chạc sao chép
+  forms:
+    en: [replication forks]
+  home: B3/04-replication
+  prerequisites: [dna-polymerase]
+- id: proofreading
+  term:
+    en: proofreading
+    vi: sự đọc sửa
+  home: B3/04-replication
+  prerequisites: [dna-polymerase, base-mismatch]
+- id: mismatch-repair
+  term:
+    en: mismatch repair
+    vi: sự sửa cặp base sai
+  home: B3/04-replication
+  prerequisites: [proofreading]
+- id: mutation
+  term:
+    en: mutation
+    vi: đột biến
+  forms:
+    en: [mutations]
+  home: B3/05-damage-and-repair
+  prerequisites: [gene, dna-replication]
+- id: dna-damage
+  term:
+    en: DNA damage
+    vi: tổn thương DNA
+  home: B3/05-damage-and-repair
+  prerequisites: [double-helix]
+- id: pyrimidine-dimer
+  term:
+    en: pyrimidine dimer
+    vi: dimer pyrimidine
+  forms:
+    en: [pyrimidine dimers]
+  home: B3/05-damage-and-repair
+  prerequisites: [dna-damage, photon]
+- id: base-excision-repair
+  term:
+    en: base excision repair
+    vi: sự sửa chữa cắt bỏ base
+  home: B3/05-damage-and-repair
+  prerequisites: [dna-damage]
+- id: transcription
+  term:
+    en: transcription
+    vi: sự phiên mã
+  home: B3/06-transcription
+  prerequisites: [gene]
+- id: messenger-rna
+  term:
+    en: messenger RNA
+    vi: RNA thông tin
+  forms:
+    en: [messenger RNAs]
+  home: B3/06-transcription
+  prerequisites: [transcription]
+- id: rna-polymerase
+  term:
+    en: RNA polymerase
+    vi: RNA polymerase
+  forms:
+    en: [RNA polymerases]
+  home: B3/06-transcription
+  prerequisites: [transcription, enzyme]
+- id: promoter
+  term:
+    en: promoter
+    vi: vùng khởi động
+  forms:
+    en: [promoters]
+  home: B3/06-transcription
+  prerequisites: [rna-polymerase]
+- id: transcription-factor
+  term:
+    en: transcription factor
+    vi: yếu tố phiên mã
+  forms:
+    en: [transcription factors]
+  home: B3/06-transcription
+  prerequisites: [promoter]
+- id: intron
+  term:
+    en: intron
+    vi: intron
+  forms:
+    en: [introns]
+  home: B3/07-rna-processing
+  prerequisites: [messenger-rna]
+- id: exon
+  term:
+    en: exon
+    vi: exon
+  forms:
+    en: [exons]
+  home: B3/07-rna-processing
+  prerequisites: [messenger-rna]
+- id: rna-splicing
+  term:
+    en: RNA splicing
+    vi: sự cắt nối RNA
+  home: B3/07-rna-processing
+  prerequisites: [intron, exon]
+- id: ribozyme
+  term:
+    en: ribozyme
+    vi: ribozyme
+  forms:
+    en: [ribozymes]
+  home: B3/07-rna-processing
+  prerequisites: [nucleic-acid, enzyme]
+- id: spliceosome
+  term:
+    en: spliceosome
+    vi: thể cắt nối
+  forms:
+    en: [spliceosomes]
+  home: B3/07-rna-processing
+  prerequisites: [rna-splicing]
+- id: alternative-splicing
+  term:
+    en: alternative splicing
+    vi: sự cắt nối thay thế
+  home: B3/07-rna-processing
+  prerequisites: [rna-splicing]
+- id: genetic-code
+  term:
+    en: genetic code
+    vi: mã di truyền
+  home: B3/08-the-genetic-code
+  prerequisites: [messenger-rna, amino-acid]
+- id: codon
+  term:
+    en: codon
+    vi: codon
+  forms:
+    en: [codons]
+  home: B3/08-the-genetic-code
+  prerequisites: [genetic-code]
+- id: reading-frame
+  term:
+    en: reading frame
+    vi: khung đọc
+  forms:
+    en: [reading frames]
+  home: B3/08-the-genetic-code
+  prerequisites: [codon]
+- id: transfer-rna
+  term:
+    en: transfer RNA
+    vi: RNA vận chuyển
+  forms:
+    en: [transfer RNAs]
+  home: B3/08-the-genetic-code
+  prerequisites: [codon]
+- id: translation-biology
+  term:
+    en: translation of a message
+    vi: sự dịch mã
+  home: B3/09-the-ribosome
+  prerequisites: [genetic-code, transfer-rna]
+- id: ribosome
+  term:
+    en: ribosome
+    vi: ribosome
+  forms:
+    en: [ribosomes]
+  home: B3/09-the-ribosome
+  prerequisites: [translation-biology]
+- id: peptidyl-transferase-centre
+  term:
+    en: peptidyl transferase centre
+    vi: trung tâm peptidyl transferase
+  home: B3/09-the-ribosome
+  prerequisites: [ribosome, peptide-bond]
+- id: kinetic-proofreading
+  term:
+    en: kinetic proofreading
+    vi: sự đọc sửa động học
+  home: B3/09-the-ribosome
+  prerequisites: [ribosome]
+- id: gene-regulation
+  term:
+    en: gene regulation
+    vi: sự điều hoà gen
+  home: B3/10-switches
+  prerequisites: [transcription]
+- id: repressor
+  term:
+    en: repressor
+    vi: protein ức chế phiên mã
+  forms:
+    en: [repressors]
+  home: B3/10-switches
+  prerequisites: [gene-regulation, promoter]
+- id: operon
+  term:
+    en: operon
+    vi: operon
+  forms:
+    en: [operons]
+  home: B3/10-switches
+  prerequisites: [gene-regulation]
+- id: restriction-enzyme
+  term:
+    en: restriction enzyme
+    vi: enzyme giới hạn
+  forms:
+    en: [restriction enzymes]
+  home: B3/11-cutting-pasting-expressing
+  prerequisites: [double-helix, enzyme]
+- id: dna-ligase
+  term:
+    en: DNA ligase
+    vi: DNA ligase
+  forms:
+    en: [DNA ligases]
+  home: B3/11-cutting-pasting-expressing
+  prerequisites: [double-helix, enzyme]
+- id: recombinant-dna
+  term:
+    en: recombinant DNA
+    vi: DNA tái tổ hợp
+  home: B3/11-cutting-pasting-expressing
+  prerequisites: [restriction-enzyme, dna-ligase]
+- id: polymerase-chain-reaction
+  term:
+    en: polymerase chain reaction
+    vi: phản ứng chuỗi polymerase
+  home: B3/12-pcr
+  prerequisites: [dna-polymerase, primer, dna-melting]
+- id: quantification-cycle
+  term:
+    en: quantification cycle
+    vi: chu kì định lượng
+  forms:
+    en: [quantification cycles]
+  home: B3/12-pcr
+  prerequisites: [polymerase-chain-reaction, fluorescence]
+- id: dna-sequencing
+  term:
+    en: DNA sequencing
+    vi: sự giải trình tự DNA
+  home: B3/13-sequencing
+  prerequisites: [dna-polymerase]
+- id: sequencing-read
+  term:
+    en: sequencing read
+    vi: đoạn đọc
+  forms:
+    en: [sequencing reads]
+  home: B3/13-sequencing
+  prerequisites: [dna-sequencing]
+- id: sequencing-coverage
+  term:
+    en: sequencing coverage
+    vi: độ phủ khi giải trình tự
+  home: B3/13-sequencing
+  prerequisites: [sequencing-read]
+- id: crispr
+  term:
+    en: CRISPR
+    vi: CRISPR
+  home: B3/14-crispr
+  prerequisites: [nucleic-acid]
+- id: cas9
+  term:
+    en: Cas9
+    vi: Cas9
+  home: B3/14-crispr
+  prerequisites: [crispr, enzyme]
+- id: genome-editing
+  term:
+    en: genome editing
+    vi: sự chỉnh sửa bộ gen
+  home: B3/14-crispr
+  prerequisites: [cas9, genome]

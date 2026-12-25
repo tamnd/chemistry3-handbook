@@ -1,0 +1,30 @@
+code: B3
+title: Molecular Biology for Chemists
+description: >-
+  One gene has 1431 letters, and this volume follows it from the first page to the last. How does a machine of protein copy a text of thousands of millions of letters and make about one error? You ask three questions of each step: which bond is made or cut, how fast, and how often is it wrong. You twist a strip of paper and find why a closed ring of DNA cannot let go of a turn. You add up small energies until a helix holds, count the places where an enzyme cuts, and read the text of insulin word by word. The laboratory stands on the page and not on your table: every lab here needs only paper, a die and a pencil, or data that anybody may open.
+slug: molecular-biology-for-chemists
+level: undergraduate
+year: 3
+budget: 420                      # the plan expects 580; two chapters are built and counted first (docs/plan/volumes/B3.md, Section 2.3)
+prerequisites: [B1]
+math3: []
+phys3: []
+cas: [3, 6]
+units: SI
+lean_lib: B3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-transforming-principle
+  - 02-the-double-helix-as-a-material
+  - 03-packing-two-metres
+  - 04-replication
+  - 05-damage-and-repair
+  - 06-transcription
+  - 07-rna-processing
+  - 08-the-genetic-code
+  - 09-the-ribosome
+  - 10-switches
+  - 11-cutting-pasting-expressing
+  - 12-pcr
+  - 13-sequencing
+  - 14-crispr

@@ -8339,3 +8339,283 @@ entries:
     home: Q1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: gene
+    vi: gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"gien\" is an older spelling"
+  - en: bacteriophage
+    vi: thực khuẩn thể
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genome
+    vi: bộ gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"hệ gen\" is in use too"
+  - en: base stacking
+    vi: sự xếp chồng base
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mismatch
+    vi: cặp base sai
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; two bases that stand opposite each other and are no pair of the helix"
+  - en: supercoiling
+    vi: sự siêu xoắn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: linking number
+    vi: số liên kết vòng
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a whole number that counts how often two rings go round each other"
+  - en: topoisomerase
+    vi: topoisomerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: histone
+    vi: histone
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nucleosome
+    vi: nucleosome
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chromatin
+    vi: chất nhiễm sắc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA methylation
+    vi: sự methyl hoá DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA replication
+    vi: sự sao chép DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"tái bản DNA\" and \"nhân đôi DNA\" are in use too"
+  - en: semiconservative replication
+    vi: sự sao chép bán bảo toàn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA polymerase
+    vi: DNA polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: primer
+    vi: đoạn mồi
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a short strand with which a copy begins"
+  - en: replication fork
+    vi: chạc sao chép
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: proofreading
+    vi: sự đọc sửa
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of a polymerase that cuts off a wrong letter"
+  - en: mismatch repair
+    vi: sự sửa cặp base sai
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mutation
+    vi: đột biến
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA damage
+    vi: tổn thương DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pyrimidine dimer
+    vi: dimer pyrimidine
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: base excision repair
+    vi: sự sửa chữa cắt bỏ base
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transcription
+    vi: sự phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: messenger RNA
+    vi: RNA thông tin
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: RNA polymerase
+    vi: RNA polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: promoter
+    vi: vùng khởi động
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of a gene; \"promoter\" is in use too"
+  - en: transcription factor
+    vi: yếu tố phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intron
+    vi: intron
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: exon
+    vi: exon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: RNA splicing
+    vi: sự cắt nối RNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ribozyme
+    vi: ribozyme
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: spliceosome
+    vi: thể cắt nối
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: alternative splicing
+    vi: sự cắt nối thay thế
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genetic code
+    vi: mã di truyền
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: codon
+    vi: codon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"bộ ba mã hoá\" is in use too"
+  - en: reading frame
+    vi: khung đọc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transfer RNA
+    vi: RNA vận chuyển
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: translation of a message
+    vi: sự dịch mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; the making of a protein; \"translation\" in geometry is another word"
+  - en: ribosome
+    vi: ribosome
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: peptidyl transferase centre
+    vi: trung tâm peptidyl transferase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic proofreading
+    vi: sự đọc sửa động học
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a second chance to fall off that is paid with energy"
+  - en: gene regulation
+    vi: sự điều hoà gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: repressor
+    vi: protein ức chế phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: operon
+    vi: operon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: restriction enzyme
+    vi: enzyme giới hạn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"enzyme cắt giới hạn\" is in use too"
+  - en: DNA ligase
+    vi: DNA ligase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: recombinant DNA
+    vi: DNA tái tổ hợp
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polymerase chain reaction
+    vi: phản ứng chuỗi polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quantification cycle
+    vi: chu kì định lượng
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA sequencing
+    vi: sự giải trình tự DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sequencing read
+    vi: đoạn đọc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a piece of text that a machine gives out"
+  - en: sequencing coverage
+    vi: độ phủ khi giải trình tự
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: CRISPR
+    vi: CRISPR
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Cas9
+    vi: Cas9
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genome editing
+    vi: sự chỉnh sửa bộ gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"chỉnh sửa gen\" is in use too"
