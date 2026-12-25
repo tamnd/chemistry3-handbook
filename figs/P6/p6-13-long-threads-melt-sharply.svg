@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-long-threads-melt-sharply from figs/P6/p6-13-long-threads-melt-sharply.py, function f; fig:nei-long-threads -->
-<metadata id="m3-figure">{"name": "p6-13-long-threads-melt-sharply", "source": "figs/P6/p6-13-long-threads-melt-sharply.py", "function": "f", "labels": ["fig:nei-long-threads"], "sha256": "fed5dd069563806427f0fe66f9175eb50070f4e60ca3c2d65860231fa1f0ca9d", "kind": "graph", "alt": "Step s from 0.9 to 1.6, share of wound links from 0 to 1. Four rising curves. The thread of 100 links passes one half near 1.03, the one of 40 near 1.1, the one of 20 near 1.3, and the one of 10 is still below one half at 1.6."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-long-threads-melt-sharply", "source": "figs/P6/p6-13-long-threads-melt-sharply.py", "function": "f", "labels": ["fig:nei-long-threads"], "sha256": "43b6ae996cbabdfbe12a056cd1bdff4d654047bd7684a1366f5e8a54b5a39341", "kind": "graph", "alt": "Step s from 0.9 to 1.6, share of wound links from 0 to 1. Four rising curves. The thread of 100 links passes one half near 1.03, the one of 40 near 1.1, the one of 20 near 1.3, and the one of 10 is still below one half at 1.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

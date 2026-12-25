@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-13-island-in-a-sheet from figs/P6/p6-13-island-in-a-sheet.py, function f; fig:nei-island -->
-<metadata id="m3-figure">{"name": "p6-13-island-in-a-sheet", "source": "figs/P6/p6-13-island-in-a-sheet.py", "function": "f", "labels": ["fig:nei-island"], "sha256": "187399b4a3474bb8185da06bc1b6f3d0b1b896834f1d790a6282f85fbc4aceec", "kind": "drawing", "alt": "Upper part: three dark sheets with a light island of 2, 4 and 6 squares on a side. Red lines on the edge count 8, 16 and 24 breaks. Lower part: three rows with a light piece of 2, 4 and 6 squares. Each has two breaks."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-island-in-a-sheet", "source": "figs/P6/p6-13-island-in-a-sheet.py", "function": "f", "labels": ["fig:nei-island"], "sha256": "569b50ef6f0440ce64203c65bf83313cd015819e8e5fb6b050b1609df3c37133", "kind": "drawing", "alt": "Upper part: three dark sheets with a light island of 2, 4 and 6 squares on a side. Red lines on the edge count 8, 16 and 24 breaks. Lower part: three rows with a light piece of 2, 4 and 6 squares. Each has two breaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

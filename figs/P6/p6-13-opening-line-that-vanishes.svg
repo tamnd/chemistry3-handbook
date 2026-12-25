@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure p6-13-opening-line-that-vanishes from figs/P6/p6-13-opening-line-that-vanishes.py, function f; fig:nei-opening -->
-<metadata id="m3-figure">{"name": "p6-13-opening-line-that-vanishes", "source": "figs/P6/p6-13-opening-line-that-vanishes.py", "function": "f", "labels": ["fig:nei-opening"], "sha256": "1ea49b53e8a97224b4bb5628337dd748b1e6335e03b3bfaee1cc0e77c263baf5", "kind": "drawing", "alt": "Three closed glass tubes with dots. At 25 °C the lower half is dense, 0.71 g/cm³, the upper half thin, 0.24, with a clear line between them. At 30 °C the halves are 0.59 and 0.35, and the line is weak. At 32 °C there is one fluid, 0.47, and no line."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-opening-line-that-vanishes", "source": "figs/P6/p6-13-opening-line-that-vanishes.py", "function": "f", "labels": ["fig:nei-opening"], "sha256": "827876eb0cddbdea9e313401bd8ff347e66231370d79add273942be5b2cb1615", "kind": "drawing", "alt": "Three closed glass tubes with dots. At 25 °C the lower half is dense, 0.71 g/cm³, the upper half thin, 0.24, with a clear line between them. At 30 °C the halves are 0.59 and 0.35, and the line is weak. At 32 °C there is one fluid, 0.47, and no line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p6-13-size-makes-it-sharp from figs/P6/p6-13-size-makes-it-sharp.py, function f; fig:nei-size-sharp -->
-<metadata id="m3-figure">{"name": "p6-13-size-makes-it-sharp", "source": "figs/P6/p6-13-size-makes-it-sharp.py", "function": "f", "labels": ["fig:nei-size-sharp"], "sha256": "139c764ae9a4f627ea73ea8108208d23f80f90f161b0090f0920b1cfa8b6381e", "kind": "graph", "alt": "Temperature from 1 to 4, mean mark from 0 to 1. The curves of 2, 3, 4, 6 and 8 squares on a side fall from 1, the larger the sheet, the steeper. The thick line without end falls to zero at 2.269 with an upright end."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-size-makes-it-sharp", "source": "figs/P6/p6-13-size-makes-it-sharp.py", "function": "f", "labels": ["fig:nei-size-sharp"], "sha256": "c597e6d7a49343c6a989aa2e64bcbac3f64a577a5d97005811e6b8c9e2444ef6", "kind": "graph", "alt": "Temperature from 1 to 4, mean mark from 0 to 1. The curves of 2, 3, 4, 6 and 8 squares on a side fall from 1, the larger the sheet, the steeper. The thick line without end falls to zero at 2.269 with an upright end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

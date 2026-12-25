@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p6-13-fill-the-surface from figs/P6/p6-13-fill-the-surface.py, function f; fig:nei-fill -->
-<metadata id="m3-figure">{"name": "p6-13-fill-the-surface", "source": "figs/P6/p6-13-fill-the-surface.py", "function": "f", "labels": ["fig:nei-fill"], "sha256": "5585dcc100d89a4733f77c9be2c555577d8c1287e85fb10c198eac288a0b624b", "kind": "graph", "alt": "Three graphs with the share of rings with 0, 1, 2, 3 and 4 full places at half filling. For a bonus of 1: 6, 25, 38, 25, 6 percent. For 3 the ends grow to 16 percent. For 9 the ends have 30 percent each and the middle 14."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-fill-the-surface", "source": "figs/P6/p6-13-fill-the-surface.py", "function": "f", "labels": ["fig:nei-fill"], "sha256": "4495afb0a6436ef0b30c3f6e47b74f6db117f0b0c09f9a6a6272ed7f635b8f1a", "kind": "graph", "alt": "Three graphs with the share of rings with 0, 1, 2, 3 and 4 full places at half filling. For a bonus of 1: 6, 25, 38, 25, 6 percent. For 3 the ends grow to 16 percent. For 9 the ends have 30 percent each and the middle 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

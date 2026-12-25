@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-13-who-proved-what from figs/P6/p6-13-who-proved-what.py, function f; fig:nei-who-proved -->
-<metadata id="m3-figure">{"name": "p6-13-who-proved-what", "source": "figs/P6/p6-13-who-proved-what.py", "function": "f", "labels": ["fig:nei-who-proved"], "sha256": "8e7593b17ab1d491c13157ec736c134a255a8ce03676f3ef3799f817db12cd41", "kind": "drawing", "alt": "A line of time from 1920 to 1952. 1920 Lenz: the question. 1925 Ising: the row has no change. 1936 Peierls: the sheet has one. 1941 Kramers and Wannier: at which temperature. 1944 Onsager: the exact count. 1952 Yang: the mean mark."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-who-proved-what", "source": "figs/P6/p6-13-who-proved-what.py", "function": "f", "labels": ["fig:nei-who-proved"], "sha256": "e43865ae21fab84a99c5791c62cd3d6958a90bf4b7bc2837fd034bf8a265ba11", "kind": "drawing", "alt": "A line of time from 1920 to 1952. 1920 Lenz: the question. 1925 Ising: the row has no change. 1936 Peierls: the sheet has one. 1941 Kramers and Wannier: at which temperature. 1944 Onsager: the exact count. 1952 Yang: the mean mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

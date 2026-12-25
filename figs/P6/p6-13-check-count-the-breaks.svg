@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.8pt" height="111.67pt" viewBox="0 0 322.8 111.67">
 <!-- figure p6-13-check-count-the-breaks from figs/P6/p6-13-check-count-the-breaks.py, function f; fig:nei-check-breaks -->
-<metadata id="m3-figure">{"name": "p6-13-check-count-the-breaks", "source": "figs/P6/p6-13-check-count-the-breaks.py", "function": "f", "labels": ["fig:nei-check-breaks"], "sha256": "56c9f39ac5dd2c485680896c9998976873d3ef10a88c8c039dcf0ca6a636ae81", "kind": "drawing", "alt": "Three rings of six squares. A: all dark. B: three dark squares, then three light ones. C: dark and light take turns."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-check-count-the-breaks", "source": "figs/P6/p6-13-check-count-the-breaks.py", "function": "f", "labels": ["fig:nei-check-breaks"], "sha256": "f1ea344a0da3940d95c0c21e86e3341fe012f46e76184e7434826f72e028814c", "kind": "drawing", "alt": "Three rings of six squares. A: all dark. B: three dark squares, then three light ones. C: dark and light take turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

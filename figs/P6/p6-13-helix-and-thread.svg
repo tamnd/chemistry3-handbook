@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-helix-and-thread from figs/P6/p6-13-helix-and-thread.py, function f; fig:nei-helix -->
-<metadata id="m3-figure">{"name": "p6-13-helix-and-thread", "source": "figs/P6/p6-13-helix-and-thread.py", "function": "f", "labels": ["fig:nei-helix"], "sha256": "b3d02308e9e9ba76b485a45c198f1d21789931c1af731c166c25cf9ee9e0cb55", "kind": "molecule-3d", "alt": "Two threads of ten balls. Left a loose one with a bent path. Right the same ten links as an upright right-handed helix with 3.6 links in one turn. Six dashed lines go from a link to the fourth one after it."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-helix-and-thread", "source": "figs/P6/p6-13-helix-and-thread.py", "function": "f", "labels": ["fig:nei-helix"], "sha256": "6594849e9e6d1f9f57f7ed319d99eba4243d7e2fd614ea28f50cba7f72115d3c", "kind": "molecule-3d", "alt": "Two threads of ten balls. Left a loose one with a bent path. Right the same ten links as an upright right-handed helix with 3.6 links in one turn. Six dashed lines go from a link to the fourth one after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

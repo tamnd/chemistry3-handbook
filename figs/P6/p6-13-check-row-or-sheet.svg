@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.39pt" height="169.27pt" viewBox="0 0 331.39 169.27">
 <!-- figure p6-13-check-row-or-sheet from figs/P6/p6-13-check-row-or-sheet.py, function f; fig:nei-check-row -->
-<metadata id="m3-figure">{"name": "p6-13-check-row-or-sheet", "source": "figs/P6/p6-13-check-row-or-sheet.py", "function": "f", "labels": ["fig:nei-check-row"], "sha256": "eb5945bc9b176bf55ec2caa6a1547d317595d08cfe88bca7d5912f662c7d443b", "kind": "graph", "alt": "Temperature from 0.5 to 4, mean mark from 0 to 1. Curve A stays near 1 up to 1.5 and falls to about 0.4. Curve B falls earlier and lies lower. Curve C is a flat line at 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-check-row-or-sheet", "source": "figs/P6/p6-13-check-row-or-sheet.py", "function": "f", "labels": ["fig:nei-check-row"], "sha256": "465fef0c966f2ef3d24b6140a7e0ce23dd738687c871a3189fd96867315bcc5b", "kind": "graph", "alt": "Temperature from 0.5 to 4, mean mark from 0 to 1. Curve A stays near 1 up to 1.5 and falls to about 0.4. Curve B falls earlier and lies lower. Curve C is a flat line at 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

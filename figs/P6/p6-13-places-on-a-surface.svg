@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-13-places-on-a-surface from figs/P6/p6-13-places-on-a-surface.py, function f; fig:nei-places -->
-<metadata id="m3-figure">{"name": "p6-13-places-on-a-surface", "source": "figs/P6/p6-13-places-on-a-surface.py", "function": "f", "labels": ["fig:nei-places"], "sha256": "445793a19583c2dad83892015680013de6a47a3d8d1de664022a4c2dcaf52219", "kind": "drawing", "alt": "Five columns of rings with four places. None full: 1 way. One full: 4 ways. Two full: 4 ways as neighbours, with a short thick line, and 2 ways across. Three full: 4 ways with two lines. All four full: 1 way with four lines. Below stand the weights 1, x, b x squared, x squared, b squared x cubed, b to the fourth x to the fourth."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-places-on-a-surface", "source": "figs/P6/p6-13-places-on-a-surface.py", "function": "f", "labels": ["fig:nei-places"], "sha256": "593ce1d7ffad2491dbde05bcbfc468414405e08bd86f8d69451b8481393dead9", "kind": "drawing", "alt": "Five columns of rings with four places. None full: 1 way. One full: 4 ways. Two full: 4 ways as neighbours, with a short thick line, and 2 ways across. Three full: 4 ways with two lines. All four full: 1 way with four lines. Below stand the weights 1, x, b x squared, x squared, b squared x cubed, b to the fourth x to the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

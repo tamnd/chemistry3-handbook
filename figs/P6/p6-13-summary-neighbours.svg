@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-13-summary-neighbours from figs/P6/p6-13-summary-neighbours.py, function f; fig:nei-summary -->
-<metadata id="m3-figure">{"name": "p6-13-summary-neighbours", "source": "figs/P6/p6-13-summary-neighbours.py", "function": "f", "labels": ["fig:nei-summary"], "sha256": "fd78539be2964a8a2c5490d76d7f75bb447819d9ea98e0bbc891e06dcb01b62e", "kind": "graph", "alt": "Four small graphs against the temperature. Row: the mark is zero at each temperature. Sheet: the mark falls to zero at 2.27 with a corner. Average neighbour: a dashed curve that falls to zero at 4. Thread: the share of wound links falls fast, but without a corner."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-summary-neighbours", "source": "figs/P6/p6-13-summary-neighbours.py", "function": "f", "labels": ["fig:nei-summary"], "sha256": "378bb7a105ad520ede21bf7f2c5e1ccb7ce5d90d3b0d70de5d8d4291be6a4a55", "kind": "graph", "alt": "Four small graphs against the temperature. Row: the mark is zero at each temperature. Sheet: the mark falls to zero at 2.27 with a corner. Average neighbour: a dashed curve that falls to zero at 4. Thread: the share of wound links falls fast, but without a corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

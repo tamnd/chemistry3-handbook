@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p6-13-one-break-in-a-row from figs/P6/p6-13-one-break-in-a-row.py, function f; fig:nei-one-break -->
-<metadata id="m3-figure">{"name": "p6-13-one-break-in-a-row", "source": "figs/P6/p6-13-one-break-in-a-row.py", "function": "f", "labels": ["fig:nei-one-break"], "sha256": "40dde33642f425b44b2b8d9d6e5a96baed15e1948f8ebcabe6fda3dab41598c7", "kind": "drawing", "alt": "Three rows of fourteen squares. Each is dark on the left and light on the right, with one break: after 3, after 7 and after 11 squares. Each break costs the same."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-one-break-in-a-row", "source": "figs/P6/p6-13-one-break-in-a-row.py", "function": "f", "labels": ["fig:nei-one-break"], "sha256": "6a362adc6472d0a96377dcc6a639e1dda5625924f7d6563e8bd40905a5a0cfec", "kind": "drawing", "alt": "Three rows of fourteen squares. Each is dark on the left and light on the right, with one break: after 3, after 7 and after 11 squares. Each break costs the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

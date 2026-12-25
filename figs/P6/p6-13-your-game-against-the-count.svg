@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.9pt" height="192.6pt" viewBox="0 0 362.9 192.6">
 <!-- figure p6-13-your-game-against-the-count from figs/P6/p6-13-your-game-against-the-count.py, function f; fig:nei-game-count -->
-<metadata id="m3-figure">{"name": "p6-13-your-game-against-the-count", "source": "figs/P6/p6-13-your-game-against-the-count.py", "function": "f", "labels": ["fig:nei-game-count"], "sha256": "4b1444f7ec2367ec90f0d76df683a30221c8de6c3de163ae9f46ecdbecdb6fb5", "kind": "graph", "alt": "Rounds of 5, 10, 100, 1000 and 10,000 in powers of ten, mean mark from 0.5 to 1. After 5 and 10 rounds the ten games lie between about 0.7 and 1. After 1000 rounds they are near the line at 0.856, and after 10,000 they lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-your-game-against-the-count", "source": "figs/P6/p6-13-your-game-against-the-count.py", "function": "f", "labels": ["fig:nei-game-count"], "sha256": "a934aa4719c44b65530a73fe77c4f09c945fade108d55ed86c9907e0c92253d4", "kind": "graph", "alt": "Rounds of 5, 10, 100, 1000 and 10,000 in powers of ten, mean mark from 0.5 to 1. After 5 and 10 rounds the ten games lie between about 0.7 and 1. After 1000 rounds they are near the line at 0.856, and after 10,000 they lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

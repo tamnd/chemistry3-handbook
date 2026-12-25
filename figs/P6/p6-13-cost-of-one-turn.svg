@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p6-13-cost-of-one-turn from figs/P6/p6-13-cost-of-one-turn.py, function f; fig:nei-cost-of-turn -->
-<metadata id="m3-figure">{"name": "p6-13-cost-of-one-turn", "source": "figs/P6/p6-13-cost-of-one-turn.py", "function": "f", "labels": ["fig:nei-cost-of-turn"], "sha256": "1623cc5285189bb2dd6a564f967b3d7eab205c0e4dde9ea3bc5abe574774439f", "kind": "drawing", "alt": "Five crosses of five squares with a dark one in the middle. With 4, 3, 2, 1 and 0 dark neighbours the turn costs 8, 4, 0, minus 4 and minus 8."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-cost-of-one-turn", "source": "figs/P6/p6-13-cost-of-one-turn.py", "function": "f", "labels": ["fig:nei-cost-of-turn"], "sha256": "bf141e7beeb61b59401d9e4c79025a0a0ff967dfdfab87f84cc85078231a5d96", "kind": "drawing", "alt": "Five crosses of five squares with a dark one in the middle. With 4, 3, 2, 1 and 0 dark neighbours the turn costs 8, 4, 0, minus 4 and minus 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

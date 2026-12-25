@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p6-13-up-down-full-empty from figs/P6/p6-13-up-down-full-empty.py, function f; fig:nei-two-legends -->
-<metadata id="m3-figure">{"name": "p6-13-up-down-full-empty", "source": "figs/P6/p6-13-up-down-full-empty.py", "function": "f", "labels": ["fig:nei-two-legends"], "sha256": "d0883d2a3036253bc24409b671d27415ae82bc1944238f4a6196fffbbe8501f1", "kind": "drawing", "alt": "The same grid of 16 squares twice. Left, dark squares have an arrow up and light ones an arrow down. Right, dark squares have a ball and light ones are empty."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-up-down-full-empty", "source": "figs/P6/p6-13-up-down-full-empty.py", "function": "f", "labels": ["fig:nei-two-legends"], "sha256": "06f5780200cc6bf599ea42c153ee243b4fdc3ba3f5547fd92f0a49d0d9e10eaf", "kind": "drawing", "alt": "The same grid of 16 squares twice. Left, dark squares have an arrow up and light ones an arrow down. Right, dark squares have a ball and light ones are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

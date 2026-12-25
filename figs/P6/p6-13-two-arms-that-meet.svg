@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-13-two-arms-that-meet from figs/P6/p6-13-two-arms-that-meet.py, function f; fig:nei-two-arms -->
-<metadata id="m3-figure">{"name": "p6-13-two-arms-that-meet", "source": "figs/P6/p6-13-two-arms-that-meet.py", "function": "f", "labels": ["fig:nei-two-arms"], "sha256": "6e05f8d6ef60521274e25c103a5ef817e48827c9e1ea9908374b3e1991b33665", "kind": "graph", "alt": "Temperature from -25 to 35 °C, density from 0 to 1.1 g/cm³. The arm of the liquid falls from 1.05, the arm of the vapour rises from 0.05. They meet at 31 °C and 0.47 g/cm³ with an upright end."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-two-arms-that-meet", "source": "figs/P6/p6-13-two-arms-that-meet.py", "function": "f", "labels": ["fig:nei-two-arms"], "sha256": "b542b72d1db3d6194faa713690e033562a9db71e37b0eb3404cbefeb1b2eb7d8", "kind": "graph", "alt": "Temperature from -25 to 35 °C, density from 0 to 1.1 g/cm³. The arm of the liquid falls from 1.05, the arm of the vapour rises from 0.05. They meet at 31 °C and 0.47 g/cm³ with an upright end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

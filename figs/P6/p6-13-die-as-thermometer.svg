@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-13-die-as-thermometer from figs/P6/p6-13-die-as-thermometer.py, function f; fig:nei-die-thermometer -->
-<metadata id="m3-figure">{"name": "p6-13-die-as-thermometer", "source": "figs/P6/p6-13-die-as-thermometer.py", "function": "f", "labels": ["fig:nei-die-thermometer"], "sha256": "a4513e860524c0e4c62064a215b83581bc16d07c892ee33a0d90f30fc3a18d63", "kind": "drawing", "alt": "Left: a cost of 0 or less, turn without a die. A cost of 4, turn if one throw shows a six. A cost of 8, turn if two throws show two sixes. Right: a scale of the temperature. 20 sides 1.335, 12 sides 1.610, 8 sides 1.924, 6 sides 2.232, 4 sides 2.885, a coin 5.771. The sheet without end changes at 2.269."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-die-as-thermometer", "source": "figs/P6/p6-13-die-as-thermometer.py", "function": "f", "labels": ["fig:nei-die-thermometer"], "sha256": "487b413b2f89d01ccab80d2f30abf58cbd75346787b4f4b2e63401d82902c619", "kind": "drawing", "alt": "Left: a cost of 0 or less, turn without a die. A cost of 4, turn if one throw shows a six. A cost of 8, turn if two throws show two sixes. Right: a scale of the temperature. 20 sides 1.335, 12 sides 1.610, 8 sides 1.924, 6 sides 2.232, 4 sides 2.885, a coin 5.771. The sheet without end changes at 2.269."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-13-lab-sheet-grid from figs/P6/p6-13-lab-sheet-grid.py, function f; fig:nei-lab-sheet -->
-<metadata id="m3-figure">{"name": "p6-13-lab-sheet-grid", "source": "figs/P6/p6-13-lab-sheet-grid.py", "function": "f", "labels": ["fig:nei-lab-sheet"], "sha256": "c689e2199637a20de7d0c325aebcec32bdde6ce87c20170f9aa39bdf07644224", "kind": "drawing", "alt": "Left a grid with the places 1 to 16, row by row. Outside, over each upper place stands the number of the lowest place of its column, and in the same way below, left and right. Right the rule: 0, 1 or 2 agree, turn without a die. 3 agree, turn after one six. 4 agree, turn after two sixes."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-lab-sheet-grid", "source": "figs/P6/p6-13-lab-sheet-grid.py", "function": "f", "labels": ["fig:nei-lab-sheet"], "sha256": "b4b1a881d585651bc892ad878be54c3f598055059cdaf1fb943a9a0d6410479d", "kind": "drawing", "alt": "Left a grid with the places 1 to 16, row by row. Outside, over each upper place stands the number of the lowest place of its column, and in the same way below, left and right. Right the rule: 0, 1 or 2 agree, turn without a die. 3 agree, turn after one six. 4 agree, turn after two sixes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

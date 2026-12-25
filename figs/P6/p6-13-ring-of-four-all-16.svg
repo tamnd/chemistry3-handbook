@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p6-13-ring-of-four-all-16 from figs/P6/p6-13-ring-of-four-all-16.py, function f; fig:nei-ring-all -->
-<metadata id="m3-figure">{"name": "p6-13-ring-of-four-all-16", "source": "figs/P6/p6-13-ring-of-four-all-16.py", "function": "f", "labels": ["fig:nei-ring-all"], "sha256": "7ae032b4a9a35cca7421874854bfde6f14c037b3a64eb7a3ca51fb272d7a32c0", "kind": "drawing", "alt": "The 16 ways of a ring of four squares in three groups. Energy plus 4: two ways that take turns, with four breaks. Energy 0: twelve ways with two breaks. Energy minus 4: all dark and all light, with no break."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-ring-of-four-all-16", "source": "figs/P6/p6-13-ring-of-four-all-16.py", "function": "f", "labels": ["fig:nei-ring-all"], "sha256": "b9cb2b24cde1e874bc88b0f92f40497ec17d78f30332ae7fb022ddb021374ad0", "kind": "drawing", "alt": "The 16 ways of a ring of four squares in three groups. Energy plus 4: two ways that take turns, with four breaks. Energy 0: twelve ways with two breaks. Energy minus 4: all dark and all light, with no break."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

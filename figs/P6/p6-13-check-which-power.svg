@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.07pt" height="176.47pt" viewBox="0 0 332.07 176.47">
 <!-- figure p6-13-check-which-power from figs/P6/p6-13-check-which-power.py, function f; fig:nei-check-power -->
-<metadata id="m3-figure">{"name": "p6-13-check-which-power", "source": "figs/P6/p6-13-check-which-power.py", "function": "f", "labels": ["fig:nei-check-power"], "sha256": "7ed75e993625293f06e5670514f23c53d7b1b0a631b985ef2dd61bbb3a71713e", "kind": "graph", "alt": "Distance from the top from 0.0001 to 1, difference of liquid and vapour from 0.01 to 1, both in powers of ten. Two straight lines meet at 1. A ends at about 0.05 on the left, B at 0.01."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-check-which-power", "source": "figs/P6/p6-13-check-which-power.py", "function": "f", "labels": ["fig:nei-check-power"], "sha256": "3199c2f3cc8cce313b8dff6b24055b7fa7958737699d2e04504353adfba7030c", "kind": "graph", "alt": "Distance from the top from 0.0001 to 1, difference of liquid and vapour from 0.01 to 1, both in powers of ten. Two straight lines meet at 1. A ends at about 0.05 on the left, B at 0.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-13-factor-times-ways from figs/P6/p6-13-factor-times-ways.py, function f; fig:nei-product -->
-<metadata id="m3-figure">{"name": "p6-13-factor-times-ways", "source": "figs/P6/p6-13-factor-times-ways.py", "function": "f", "labels": ["fig:nei-product"], "sha256": "1d7d3885467222d047472e436cfd7d3a2c62f317beb56ec8af5d50c9695b1c38", "kind": "graph", "alt": "Three graphs of the share against the energy from -32 to 32. At kT = 1.8 one column at -32 has 78 percent. At 2.5 the columns go from 34 percent at -32 down to nearly nothing at 0. At 6 the columns form a hill between -20 and 10."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-factor-times-ways", "source": "figs/P6/p6-13-factor-times-ways.py", "function": "f", "labels": ["fig:nei-product"], "sha256": "2355f6b28f1e82f54010f45e224c54685b7b8b4c54e1d5026a20bc90fc45d4c1", "kind": "graph", "alt": "Three graphs of the share against the energy from -32 to 32. At kT = 1.8 one column at -32 has 78 percent. At 2.5 the columns go from 34 percent at -32 down to nearly nothing at 0. At 6 the columns form a hill between -20 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

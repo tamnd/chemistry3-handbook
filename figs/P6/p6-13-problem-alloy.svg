@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-13-problem-alloy from figs/P6/p6-13-problem-alloy.py, function f; fig:nei-alloy -->
-<metadata id="m3-figure">{"name": "p6-13-problem-alloy", "source": "figs/P6/p6-13-problem-alloy.py", "function": "f", "labels": ["fig:nei-alloy"], "sha256": "52d3bb3bbae37ec4d293601176e2bb075096b86fa3c127e344eb4873e74ea7c5", "kind": "crystal", "alt": "Two blocks of two by two by two cubes with an atom at each corner and in each middle. Left all corners have metal A, blue, and all middles metal B, brown. Right the two metals sit on all places by chance."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-problem-alloy", "source": "figs/P6/p6-13-problem-alloy.py", "function": "f", "labels": ["fig:nei-alloy"], "sha256": "f24681e16c8ef4ea1509d496b423fc30f19b335643b43a7b3f7cb3715b9d6579", "kind": "crystal", "alt": "Two blocks of two by two by two cubes with an atom at each corner and in each middle. Left all corners have metal A, blue, and all middles metal B, brown. Right the two metals sit on all places by chance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-nobody-gives-an-order from figs/P6/p6-13-nobody-gives-an-order.py, function f; fig:nei-nobody-orders -->
-<metadata id="m3-figure">{"name": "p6-13-nobody-gives-an-order", "source": "figs/P6/p6-13-nobody-gives-an-order.py", "function": "f", "labels": ["fig:nei-nobody-orders"], "sha256": "fd55c549f554ee71c9e131718cfe6e915cd7f3282b443557ebc400716aff6b0c", "kind": "drawing", "alt": "Two cut-outs of 14 times 14 squares. At kT = 2.0 nearly all are dark, at 3.5 dark and light are mixed. In both a dark square with three dark neighbours and a light one is marked and drawn large beside the cut-out. In both cases three agree, and the turn costs 4."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-nobody-gives-an-order", "source": "figs/P6/p6-13-nobody-gives-an-order.py", "function": "f", "labels": ["fig:nei-nobody-orders"], "sha256": "0e8c3c94b4f9fbf52582b3ecad060e6d5b17ad0a6e4184f48d85d59f027477c7", "kind": "drawing", "alt": "Two cut-outs of 14 times 14 squares. At kT = 2.0 nearly all are dark, at 3.5 dark and light are mixed. In both a dark square with three dark neighbours and a light one is marked and drawn large beside the cut-out. In both cases three agree, and the turn costs 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

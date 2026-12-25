@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p6-13-play-the-grid from figs/P6/p6-13-play-the-grid.py, function f; fig:nei-play -->
-<metadata id="m3-figure">{"name": "p6-13-play-the-grid", "source": "figs/P6/p6-13-play-the-grid.py", "function": "f", "labels": ["fig:nei-play"], "sha256": "89c1df3ce8641ddcdfbc6821c36a0c82ec0ec620476c1fb1d46d2b63f1f8abf6", "kind": "drawing", "alt": "Sixteen squares after 0, 1, 2, 5, 10 and 20 rounds in three rows. All rows begin with the same mixed grid. At kT = 1.5 the squares soon agree. At 2.232, the die, most of them agree. At 5 the grid stays mixed."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-play-the-grid", "source": "figs/P6/p6-13-play-the-grid.py", "function": "f", "labels": ["fig:nei-play"], "sha256": "fa2b3ddc096b4838249f32bc0c852df2616ccdbbbc9c0248f41245fd3b90f5b4", "kind": "drawing", "alt": "Sixteen squares after 0, 1, 2, 5, 10 and 20 rounds in three rows. All rows begin with the same mixed grid. At kT = 1.5 the squares soon agree. At 2.232, the die, most of them agree. At 5 the grid stays mixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

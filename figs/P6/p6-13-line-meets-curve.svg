@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-13-line-meets-curve from figs/P6/p6-13-line-meets-curve.py, function f; fig:nei-line-meets-curve -->
-<metadata id="m3-figure">{"name": "p6-13-line-meets-curve", "source": "figs/P6/p6-13-line-meets-curve.py", "function": "f", "labels": ["fig:nei-line-meets-curve"], "sha256": "59bd070428910beebb171264a417ba1ba8a69a98f73a9d7706aa5eb0140a0cd7", "kind": "graph", "alt": "Mark m from -1 to 1 on both axes. A straight line through zero and three S-shaped curves. At kT = 2.5 the curve meets the line at -0.89, 0 and 0.89. At 4 it touches the line at zero. At 5 it meets it only at zero."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-line-meets-curve", "source": "figs/P6/p6-13-line-meets-curve.py", "function": "f", "labels": ["fig:nei-line-meets-curve"], "sha256": "52c604d98a52bc127ab86696cf597f80cabc3d63bbde1a291ec0f8c6bee6dbeb", "kind": "graph", "alt": "Mark m from -1 to 1 on both axes. A straight line through zero and three S-shaped curves. At kT = 2.5 the curve meets the line at -0.89, 0 and 0.89. At 4 it touches the line at zero. At 5 it meets it only at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

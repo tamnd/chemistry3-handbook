@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-13-agreement-fades-in-a-row from figs/P6/p6-13-agreement-fades-in-a-row.py, function f; fig:nei-agreement-fades -->
-<metadata id="m3-figure">{"name": "p6-13-agreement-fades-in-a-row", "source": "figs/P6/p6-13-agreement-fades-in-a-row.py", "function": "f", "labels": ["fig:nei-agreement-fades"], "sha256": "b342f17f185a39b32f157c399e57cfca63a3ca9b4e2e1aa65fbc6dc3ab9dda74", "kind": "graph", "alt": "Distance of two squares from 0 to 20, agreement from 0 to 1. Four falling curves with dots at whole distances. K = 0.2 is near zero after 3 steps, K = 0.5 after 6, K = 1 after 16. K = 2 is still 0.48 at 20 steps."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-agreement-fades-in-a-row", "source": "figs/P6/p6-13-agreement-fades-in-a-row.py", "function": "f", "labels": ["fig:nei-agreement-fades"], "sha256": "f5ab48ec148b4dea2d89ee818a400e6a174155998b74a7f0dbbe5c01d1542664", "kind": "graph", "alt": "Distance of two squares from 0 to 20, agreement from 0 to 1. Four falling curves with dots at whole distances. K = 0.2 is near zero after 3 steps, K = 0.5 after 6, K = 1 after 16. K = 2 is still 0.48 at 20 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

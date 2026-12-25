@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-s-shaped-filling from figs/P6/p6-13-s-shaped-filling.py, function f; fig:nei-s-shaped -->
-<metadata id="m3-figure">{"name": "p6-13-s-shaped-filling", "source": "figs/P6/p6-13-s-shaped-filling.py", "function": "f", "labels": ["fig:nei-s-shaped"], "sha256": "96dda08d78e27c2ab97b402eedd91e0cbe8c612c6d3b9170ac843d2ba2916443", "kind": "graph", "alt": "Pressure from 0.01 to 100 in powers of ten, share of full places from 0 to 1. Three rising curves cross at pressure 1 and one half. The larger the bonus, the steeper the middle part."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-s-shaped-filling", "source": "figs/P6/p6-13-s-shaped-filling.py", "function": "f", "labels": ["fig:nei-s-shaped"], "sha256": "ba29b13f604fbb059dff25068deba02a5caffaaa290dc56416aff387b1ef9572", "kind": "graph", "alt": "Pressure from 0.01 to 100 in powers of ten, share of full places from 0 to 1. Three rising curves cross at pressure 1 and one half. The larger the bonus, the steeper the middle part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

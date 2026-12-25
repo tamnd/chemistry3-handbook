@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-too-high-by-three-quarters from figs/P6/p6-13-too-high-by-three-quarters.py, function f; fig:nei-too-high -->
-<metadata id="m3-figure">{"name": "p6-13-too-high-by-three-quarters", "source": "figs/P6/p6-13-too-high-by-three-quarters.py", "function": "f", "labels": ["fig:nei-too-high"], "sha256": "09dc0426ad3244a2ceec8f7b0b3246c944872a4ef269ee6844eaa0afd188e3c9", "kind": "graph", "alt": "Temperature from 0 to 5, mean mark from 0 to 1. The exact curve stays near 1 and falls nearly upright to zero at 2.269. The curve of the average neighbour falls earlier and rounder and gets to zero at 4."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-too-high-by-three-quarters", "source": "figs/P6/p6-13-too-high-by-three-quarters.py", "function": "f", "labels": ["fig:nei-too-high"], "sha256": "1a3c3ce073f25018e2dd6c551f2a64b507b0ab2aafd60ff13ebce542b1695904", "kind": "graph", "alt": "Temperature from 0 to 5, mean mark from 0 to 1. The exact curve stays near 1 and falls nearly upright to zero at 2.269. The curve of the average neighbour falls earlier and rounder and gets to zero at 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

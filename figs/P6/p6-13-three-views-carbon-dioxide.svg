@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-13-three-views-carbon-dioxide from figs/P6/p6-13-three-views-carbon-dioxide.py, function f; fig:nei-three-views -->
-<metadata id="m3-figure">{"name": "p6-13-three-views-carbon-dioxide", "source": "figs/P6/p6-13-three-views-carbon-dioxide.py", "function": "f", "labels": ["fig:nei-three-views"], "sha256": "0afe46497abfae0c6fadd647505d1fc880eef65a70d5e0c76f4b826604cf767d", "kind": "three-views", "alt": "Three views. What you see: a tube with a line between liquid and vapour. What the molecules do: many near to each other below, few and far apart above. What you count: a grid of squares, below mostly full, above mostly empty."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-three-views-carbon-dioxide", "source": "figs/P6/p6-13-three-views-carbon-dioxide.py", "function": "f", "labels": ["fig:nei-three-views"], "sha256": "2ec67144cf4413a9679d91b8b72857d104dce9972ff72043f7ea8084b9faf55b", "kind": "three-views", "alt": "Three views. What you see: a tube with a line between liquid and vapour. What the molecules do: many near to each other below, few and far apart above. What you count: a grid of squares, below mostly full, above mostly empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

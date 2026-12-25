@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p6-13-marks-on-sixteen-squares from figs/P6/p6-13-marks-on-sixteen-squares.py, function f; fig:nei-sixteen -->
-<metadata id="m3-figure">{"name": "p6-13-marks-on-sixteen-squares", "source": "figs/P6/p6-13-marks-on-sixteen-squares.py", "function": "f", "labels": ["fig:nei-sixteen"], "sha256": "1fc35b6b16cea126d921f7686258a6da125b79957a82408767e2f668009d8c32", "kind": "drawing", "alt": "Two grids of 16 squares. In the left one an inner square and the four squares around it are marked. In the right one the upper left corner square is marked, with the squares to its right and below, and the last squares of its row and of its column."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-marks-on-sixteen-squares", "source": "figs/P6/p6-13-marks-on-sixteen-squares.py", "function": "f", "labels": ["fig:nei-sixteen"], "sha256": "e1812d3cd881adfbb001894fdc12bfb23f9779859cc2230f1fbfe0171646c691", "kind": "drawing", "alt": "Two grids of 16 squares. In the left one an inner square and the four squares around it are marked. In the right one the upper left corner square is marked, with the squares to its right and below, and the last squares of its row and of its column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

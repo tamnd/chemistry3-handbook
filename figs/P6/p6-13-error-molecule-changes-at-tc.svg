@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-13-error-molecule-changes-at-tc from figs/P6/p6-13-error-molecule-changes-at-tc.py, function f; fig:nei-error-molecule -->
-<metadata id="m3-figure">{"name": "p6-13-error-molecule-changes-at-tc", "source": "figs/P6/p6-13-error-molecule-changes-at-tc.py", "function": "f", "labels": ["fig:nei-error-molecule"], "sha256": "6bf8ce8485b3bb39be30cc93b8fb5a347208f28db288b6b21e312e999ee51af8", "kind": "drawing", "alt": "Left, crossed out: a straight molecule of carbon dioxide at 30 °C and a bent one at 32 °C. Right: the straight molecule is the same at both temperatures. At 30 °C the crowd has a dense lower part and a thin upper part, at 32 °C it is even."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-error-molecule-changes-at-tc", "source": "figs/P6/p6-13-error-molecule-changes-at-tc.py", "function": "f", "labels": ["fig:nei-error-molecule"], "sha256": "0b21ac0f6781ed2c2a6ccc8dbb82e59d3e0c49102139d478c2c65c2f231089af", "kind": "drawing", "alt": "Left, crossed out: a straight molecule of carbon dioxide at 30 °C and a bent one at 32 °C. Right: the straight molecule is the same at both temperatures. At 30 °C the crowd has a dense lower part and a thin upper part, at 32 °C it is even."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

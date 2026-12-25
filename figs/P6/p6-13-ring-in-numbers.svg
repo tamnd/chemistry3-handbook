@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p6-13-ring-in-numbers from figs/P6/p6-13-ring-in-numbers.py, function f; fig:nei-ring-numbers -->
-<metadata id="m3-figure">{"name": "p6-13-ring-in-numbers", "source": "figs/P6/p6-13-ring-in-numbers.py", "function": "f", "labels": ["fig:nei-ring-numbers"], "sha256": "a47380923bf9a955d73a15142a211afb92714480f8434cb7e9786bce5b2c3064", "kind": "drawing", "alt": "A table for a ring of four at kT = 0.5, 1, 2 and 4. Energy -4, 2 ways: factors 2981, 54.6, 7.39, 2.72 and shares 99.8, 90.1, 54.6, 29.9 percent. Energy 0, 12 ways: factor 1, shares 0.2, 9.9, 44.4, 66.0. Energy +4, 2 ways: the factor is below one, shares 0.0, 0.0, 1.0, 4.0."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-ring-in-numbers", "source": "figs/P6/p6-13-ring-in-numbers.py", "function": "f", "labels": ["fig:nei-ring-numbers"], "sha256": "f0a0676bab4144ec6c3a9b5ec88c4a1bafe1c10df2eff3b740584ff29efa8005", "kind": "drawing", "alt": "A table for a ring of four at kT = 0.5, 1, 2 and 4. Energy -4, 2 ways: factors 2981, 54.6, 7.39, 2.72 and shares 99.8, 90.1, 54.6, 29.9 percent. Energy 0, 12 ways: factor 1, shares 0.2, 9.9, 44.4, 66.0. Energy +4, 2 ways: the factor is below one, shares 0.0, 0.0, 1.0, 4.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

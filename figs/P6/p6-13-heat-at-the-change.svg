@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-heat-at-the-change from figs/P6/p6-13-heat-at-the-change.py, function f; fig:nei-heat -->
-<metadata id="m3-figure">{"name": "p6-13-heat-at-the-change", "source": "figs/P6/p6-13-heat-at-the-change.py", "function": "f", "labels": ["fig:nei-heat"], "sha256": "bb861fe91b37949c709c036c4455d41e94f999a02e4dd101b6421ff7e598dca7", "kind": "graph", "alt": "Temperature from 1.5 to 3.5, heat capacity for each square from 0 to 2 k. Four hills near 2.3. The highest points are 0.82, 1.19, 1.55 and 1.90 for 4, 8, 16 and 32 on a side, and the hills get narrower."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-heat-at-the-change", "source": "figs/P6/p6-13-heat-at-the-change.py", "function": "f", "labels": ["fig:nei-heat"], "sha256": "c19abf821230c3a6193fafd89dd0bc22467609b3556006c5d46cc48577bbd6ff", "kind": "graph", "alt": "Temperature from 1.5 to 3.5, heat capacity for each square from 0 to 2 k. Four hills near 2.3. The highest points are 0.82, 1.19, 1.55 and 1.90 for 4, 8, 16 and 32 on a side, and the hills get narrower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

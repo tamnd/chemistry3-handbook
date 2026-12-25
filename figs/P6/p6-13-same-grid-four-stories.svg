@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-13-same-grid-four-stories from figs/P6/p6-13-same-grid-four-stories.py, function f; fig:nei-four-stories -->
-<metadata id="m3-figure">{"name": "p6-13-same-grid-four-stories", "source": "figs/P6/p6-13-same-grid-four-stories.py", "function": "f", "labels": ["fig:nei-four-stories"], "sha256": "2bb8e9f90913f65a1beb3e3d51fc6e21b7ba3759d8bf49c846aaaa4f59ddd724", "kind": "drawing", "alt": "A table with four rows. Magnet: dark is up, light is down, the price is a turned neighbour, one sees a magnet up to one temperature. Fluid: a molecule, an empty place, the lost pull, a line in the tube. Surface: a molecule sits there, a free place, the bonus, a filling over a small range. Thread: wound, loose, the dear start, a helix that melts fast."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-same-grid-four-stories", "source": "figs/P6/p6-13-same-grid-four-stories.py", "function": "f", "labels": ["fig:nei-four-stories"], "sha256": "2fbe56be5f09c919a037eec473a9d6d5fd9997ef140598f570750727a598180d", "kind": "drawing", "alt": "A table with four rows. Magnet: dark is up, light is down, the price is a turned neighbour, one sees a magnet up to one temperature. Fluid: a molecule, an empty place, the lost pull, a line in the tube. Surface: a molecule sits there, a free place, the bonus, a filling over a small range. Thread: wound, loose, the dear start, a helix that melts fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

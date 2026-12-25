@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-13-ways-against-energy from figs/P6/p6-13-ways-against-energy.py, function f; fig:nei-ways-energy -->
-<metadata id="m3-figure">{"name": "p6-13-ways-against-energy", "source": "figs/P6/p6-13-ways-against-energy.py", "function": "f", "labels": ["fig:nei-ways-energy"], "sha256": "595d056dc5d78367d467c6f11b840d6a9dc467919218a2f0b97759558d3687db", "kind": "graph", "alt": "Energy of the grid from -32 to 32, number of ways in powers of ten. The dots rise from 2 at -32 and 32 at -24 to 20,524 at 0, and they fall in the same way to 2 at +32."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-ways-against-energy", "source": "figs/P6/p6-13-ways-against-energy.py", "function": "f", "labels": ["fig:nei-ways-energy"], "sha256": "2122a38ebc9f655ea75786bbc18689963903d09f119e73401eeef5a0d88688fb", "kind": "graph", "alt": "Energy of the grid from -32 to 32, number of ways in powers of ten. The dots rise from 2 at -32 and 32 at -24 to 20,524 at 0, and they fall in the same way to 2 at +32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

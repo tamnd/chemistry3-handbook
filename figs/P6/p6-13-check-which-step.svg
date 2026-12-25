@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.74pt" height="154.87pt" viewBox="0 0 293.74 154.87">
 <!-- figure p6-13-check-which-step from figs/P6/p6-13-check-which-step.py, function f; fig:nei-check-step -->
-<metadata id="m3-figure">{"name": "p6-13-check-which-step", "source": "figs/P6/p6-13-check-which-step.py", "function": "f", "labels": ["fig:nei-check-step"], "sha256": "b1624180ee14dc4d2f13a06dfe6bd24b51cf5a11eda29a42cd1a053fe7af6054", "kind": "drawing", "alt": "A grid of four rows with joined edges. Rows: dark, dark, dark, light; dark, light, dark, light; dark, dark, dark, light; dark, dark, dark, light. P is in row 2, column 2; Q in row 1, column 1; R in row 2, column 1; S in row 4, column 2."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-check-which-step", "source": "figs/P6/p6-13-check-which-step.py", "function": "f", "labels": ["fig:nei-check-step"], "sha256": "cad4a25e7bc1d3fe9b1457c07c5ea11a5c136ca977aa5ec9732c65168ff3b536", "kind": "drawing", "alt": "A grid of four rows with joined edges. Rows: dark, dark, dark, light; dark, light, dark, light; dark, dark, dark, light; dark, dark, dark, light. P is in row 2, column 2; Q in row 1, column 1; R in row 2, column 1; S in row 4, column 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

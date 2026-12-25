@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-13-start-is-dear from figs/P6/p6-13-start-is-dear.py, function f; fig:nei-start-dear -->
-<metadata id="m3-figure">{"name": "p6-13-start-is-dear", "source": "figs/P6/p6-13-start-is-dear.py", "function": "f", "labels": ["fig:nei-start-dear"], "sha256": "3d75cad1cd12c5408f2ca0e08648b78c665b912c66af3ac9fe1f2798863c314b", "kind": "graph", "alt": "Number of wound links from 0 to 30, weight from 0.001 to 100 in powers of ten. At 0 links the weight is 1. With the first link it falls to 0.0014, and then it rises on a straight line of dots and passes 1 at 21 links."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-start-is-dear", "source": "figs/P6/p6-13-start-is-dear.py", "function": "f", "labels": ["fig:nei-start-dear"], "sha256": "31b365e412e35d65a602abbfab56d2f2fc25f7426e8e0584a30c7f3fef62bb9f", "kind": "graph", "alt": "Number of wound links from 0 to 30, weight from 0.001 to 100 in powers of ten. At 0 links the weight is 1. With the first link it falls to 0.0014, and then it rises on a straight line of dots and passes 1 at 21 links."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

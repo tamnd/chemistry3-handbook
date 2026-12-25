@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.07pt" height="176.47pt" viewBox="0 0 332.07 176.47">
 <!-- figure p6-13-check-bonus-or-price from figs/P6/p6-13-check-bonus-or-price.py, function f; fig:nei-check-bonus -->
-<metadata id="m3-figure">{"name": "p6-13-check-bonus-or-price", "source": "figs/P6/p6-13-check-bonus-or-price.py", "function": "f", "labels": ["fig:nei-check-bonus"], "sha256": "c8f79e83f176fd2ac8ccb4660c6d494709264d7b89d6955c338a23b4e851082c", "kind": "graph", "alt": "Pressure from 0.001 to 1000 in powers of ten, share of full places from 0 to 1. Curve A rises steeply at 1. Curve B rises more slowly. Curve C rises to one half, stays flat there for a while and rises again."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-check-bonus-or-price", "source": "figs/P6/p6-13-check-bonus-or-price.py", "function": "f", "labels": ["fig:nei-check-bonus"], "sha256": "d56a78c3e78ad4dd0c06efd57510ff7de824cda429cfe9d6e284cc99e62a24b3", "kind": "graph", "alt": "Pressure from 0.001 to 1000 in powers of ten, share of full places from 0 to 1. Curve A rises steeply at 1. Curve B rises more slowly. Curve C rises to one half, stays flat there for a while and rises again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

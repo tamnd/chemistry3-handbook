@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p6-13-average-neighbour from figs/P6/p6-13-average-neighbour.py, function f; fig:nei-average-neighbour -->
-<metadata id="m3-figure">{"name": "p6-13-average-neighbour", "source": "figs/P6/p6-13-average-neighbour.py", "function": "f", "labels": ["fig:nei-average-neighbour"], "sha256": "0ec017c603032f779e6221b3389050c73ec547d8b5c714ebe83c72ba0a30ec20", "kind": "drawing", "alt": "Left, a square with a question mark and four neighbours: three dark ones with +1 and a light one with -1. Right, the same square with four pale neighbours that all have 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "p6-13-average-neighbour", "source": "figs/P6/p6-13-average-neighbour.py", "function": "f", "labels": ["fig:nei-average-neighbour"], "sha256": "53f5244261bc421b7e8ab7d6b00ced961a9e57874fe33db36953d4dff9a68829", "kind": "drawing", "alt": "Left, a square with a question mark and four neighbours: three dark ones with +1 and a light one with -1. Right, the same square with four pale neighbours that all have 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
