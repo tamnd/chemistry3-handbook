@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Mean_free_path
 accessed: 2026-12-23
 open: true
 note: "Read in part, version 1378457484. The table of the way between two hits in air: 68 nm at normal pressure, and how it grows when the pressure falls. The papers that the page cites were not opened."
+uses:
+  T2/01: "The way between two hits in air."

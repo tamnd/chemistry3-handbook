@@ -296,7 +296,7 @@
     vi: chuyến đi ngẫu nhiên
   forms:
     en: [random walks]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/01-a-walk-with-no-aim
   prerequisites: [diffusion]
 - id: diffusion-coefficient
   term:
@@ -304,7 +304,7 @@
     vi: hệ số khuếch tán
   forms:
     en: [diffusion coefficients]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/02-the-diffusion-clock
   prerequisites: [random-walk, diffusion]
 - id: molar-flux
   term:
@@ -312,19 +312,19 @@
     vi: mật độ dòng mol
   forms:
     en: [molar fluxes]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/03-a-profile-spreads
   prerequisites: [molar-flow]
 - id: ficks-law
   term:
     en: Fick's law
     vi: định luật Fick
-  home: T2/01-why-stir
+  home: T2/01-why-stir/03-a-profile-spreads
   prerequisites: [molar-flux, diffusion-coefficient, amount-concentration]
 - id: advection
   term:
     en: transport by flow
     vi: sự mang đi theo dòng chảy
-  home: T2/01-why-stir
+  home: T2/01-why-stir/05-stirring-folds
   prerequisites: [molar-flux, ficks-law]
 - id: viscosity
   term:

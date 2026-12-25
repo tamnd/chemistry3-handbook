@@ -1,0 +1,14 @@
+key: philibert2005
+type: article
+authors: [Jean Philibert]
+title: "One and a Half Century of Diffusion: Fick, Einstein, before and beyond"
+journal: Diffusion Fundamentals
+volume: 2
+year: 2005
+pages: 1.1-1.10
+doi: 10.62721/diffusion-fundamentals.2.187
+url: https://diffusion-fundamentals.org/
+open: true
+note: Read to page 7. The story of Graham, Fick and Roberts-Austen, with the constants for gold in lead. The old papers were not opened.
+uses:
+  T2/01: "The history of Fick's law, and gold that walks through lead."
