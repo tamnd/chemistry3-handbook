@@ -22,7 +22,7 @@ inputs:
     start: 14
 readout:
   - key: debye
-    label: {en: "Measured dipole moment, D", vi: "Mômen lưỡng cực đo được, D"}
+    label: {en: "Measured dipole moment, D", vi: "Moment lưỡng cực đo được, D"}
     digits: 2
 say:
   td:
