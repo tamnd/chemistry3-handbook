@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.62pt" height="212.47pt" viewBox="0 0 371.62 212.47">
 <!-- figure a2-05-zone-window from figs/A2/a2-05-zone-window.py, function window; fig:ifr-zone-window -->
-<metadata id="m3-figure">{"name": "a2-05-zone-window", "source": "figs/A2/a2-05-zone-window.py", "function": "window", "labels": ["fig:ifr-zone-window"], "sha256": "bc33f678faaa89c2ba662f6410947f817a5894656ad7c3e415513cf6e265e745", "kind": "spectrum", "alt": "The curve of ethanol from 4000 to 600. A window stands over the part from 4000 to 2500, with a wide valley and narrow ones beside it, and the rest is grey. Words above the window name the zone and two questions."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-zone-window", "source": "figs/A2/a2-05-zone-window.py", "function": "window", "labels": ["fig:ifr-zone-window"], "sha256": "e92910d642c0c1bcdf7b70e0239890b316c50ff492f5bc8b741a3cc11cc35aa4", "kind": "spectrum", "alt": "The curve of ethanol from 4000 to 600. A window stands over the part from 4000 to 2500, with a wide valley and narrow ones beside it, and the rest is grey. Words above the window name the zone and two questions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
