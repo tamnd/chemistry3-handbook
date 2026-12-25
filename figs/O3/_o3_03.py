@@ -1,7 +1,7 @@
 """Shared by the figures of Chapter 3 of O3 (Conformation and Hyperconjugation): the measured numbers and the sums of the chapter.
 
 Energies are in kJ/mol, lengths in angstroms, angles in degrees. A turn of 0 means that the two ends hide each other. The
-barriers and the shapes stand with their sources in data/O3/turn-barriers, the curves of ethane and butane in data/O1/turning-curves.
+barriers and the shapes stand with their sources in data/O3/turn-barriers, our own computation in data/O3/ethane-turned, the curves of ethane and butane in data/O1/turning-curves.
 
     python figs/O3/_o3_03.py          tests every number that the chapter prints
 """
@@ -104,7 +104,7 @@ def levels(barrier):
 
 def table(name):
     """The rows of our own computation: turn, corners or overlap."""
-    with open(os.path.join(HERE, "..", "..", "data", "O3", "turn-barriers", "computed", name + ".csv"), newline="", encoding="utf-8") as f:
+    with open(os.path.join(HERE, "..", "..", "data", "O3", "ethane-turned", "extract", name + ".csv"), newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
@@ -146,9 +146,13 @@ def dots(barrier, n, seed, kelvin=ROOM):
 
 def reported(molecule):
     """The barriers in the literature until 1973: (year, sign, kJ/mol, error, name, kind)."""
-    with open(os.path.join(HERE, "..", "..", "data", "O3", "turn-barriers", "extract", "reported.csv"), newline="", encoding="utf-8") as f:
-        return [(int(r["year"]), r["sign"], CAL * float(r["barrier_kcal_mol"]), CAL * float(r["error_kcal_mol"] or 0), r["investigator"], r["kind"])
-                for r in csv.DictReader(f) if r["molecule"] == molecule]
+    out = []
+    folder = os.path.join(HERE, "..", "..", "data", "O3", "turn-barriers", "extract")
+    with open(os.path.join(folder, "reported.csv"), newline="", encoding="utf-8") as f, open(os.path.join(folder, "kinds.csv"), newline="", encoding="utf-8") as g:
+        for r, k in zip(csv.DictReader(f), csv.DictReader(g)):
+            if r["molecule"] == molecule:
+                out.append((int(r["year"]), r["sign"], CAL * float(r["barrier_kcal_mol"]), CAL * float(r["error_kcal_mol"] or 0), r["investigator"], k["kind"]))
+    return out
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 # O3, chapter 3. The overlap of one full C-H bond with one empty partner at the other end of ethane, against the angle between them. The
-# numbers are data/O3/turn-barriers/computed/overlap.csv (overlap.py: model orbitals of Slater, the shape of Herzberg 1966); the first check
+# numbers are data/O3/ethane-turned/extract/overlap.csv (model orbitals, the shape of Herzberg 1966); the first check
 # keeps them equal. The still picture is figs/O3/o3-03-lending-by-angle.py.
 inputs:
   - key: angle

@@ -35,8 +35,8 @@ checks:
   - in: {angle: 180}
     out: {energy: 0, hundred: 100, say: anti}
   - in: {angle: 0}
-    out: {energy: 16.532396, hundred: 0.126529, say: top}
+    out: {energy: 16.53239611999, hundred: 0.12652944856856, say: top}
   - in: {angle: 62}
-    out: {energy: 2.830821, hundred: 31.901565, say: gauche}
+    out: {energy: 2.83082096979443, hundred: 31.901565039438, say: gauche}
   - in: {angle: 150}
-    out: {energy: 7.038385, hundred: 5.838586, say: between}
+    out: {energy: 7.03838473035234, hundred: 5.83858584738007, say: between}

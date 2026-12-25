@@ -51,5 +51,5 @@ This chapter needs no substance. All hills, lengths and shares come from tables 
 
 - *The hills* of the six molecules and the curve of butane are from the page of barriers of internal rotation of NIST [@cccbdbrotation2022], and *the shapes* from its page of experimental shapes [@nistgeometry2022]. Our tables and the distances we computed are in the data set `turn-barriers`.
 - *The reported values* of 1932 to 1973 and the entropy are from the report of Chao and co-authors [@chao1973]. We typed the values twice and compared the two copies.
-- *Our own computations* of ethane were made with the program PySCF. They use a small method, and the program is in the data set. They show directions and sizes, and they do not compete with the literature.
+- *Our own computations* of ethane were made with the program PySCF [@sun2026]. They use two small methods, and the numbers are in the data set `ethane-turned`. They show directions and sizes, and they do not compete with the literature.
 - *The clouds, the levels and the two rules* A and B are models drawn for this book.

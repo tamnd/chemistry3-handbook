@@ -36,8 +36,8 @@ say:
 # that hide each other are 2.3146 apart. In the gap form the root of 2.3146^2 + 1.0192^2 is 2.529.
 checks:
   - in: {angle: 0, turn: 0, tilt: 0}
-    out: {near: 2.3145, say: cut}
+    out: {near: 2.31458579988488, say: cut}
   - in: {angle: 60, turn: 0, tilt: 0}
-    out: {near: 2.5290, say: free}
+    out: {near: 2.52903923715769, say: free}
   - in: {angle: 120, turn: 0, tilt: 0}
-    out: {near: 2.3145, say: cut}
+    out: {near: 2.31458579988488, say: cut}

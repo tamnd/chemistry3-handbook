@@ -54,23 +54,14 @@ def check():
         if not 1.8 < top < gap < 3.1:
             fault(f"{name}: the distances {gap} and {top} have the wrong order or size")
         print(f"{name}: nearest ends {gap} and {top} angstroms")
-    first, second = rows("extract", "reported.csv"), rows("extract", "reported-second.csv")
-    if [{k: r[k] for k in second[0]} for r in first] != second:
+    first, second, kinds = rows("extract", "reported.csv"), rows("typed-again", "reported.csv"), rows("extract", "kinds.csv")
+    if first != second:
         fault("the two typed copies of the reported barriers are not the same")
+    if [(r["molecule"], r["investigator"], r["year"]) for r in first] != [(r["molecule"], r["investigator"], r["year"]) for r in kinds]:
+        fault("the kinds do not belong to the reported barriers")
     for name in ("ethane", "propane"):
         got = [float(r["barrier_kcal_mol"]) * CAL for r in first if r["molecule"] == name and not r["sign"]]
         print(f"{name}: {len(got)} reported barriers, from {min(got):.1f} to {max(got):.1f} kJ/mol")
-    turn, corners = rows("computed", "turn.csv"), rows("computed", "corners.csv")
-    for method in ("HF", "B3LYP"):
-        top = [r for r in turn if r["method"] == method and r["turn_deg"] == "0"][0]
-        own = [r for r in corners if r["method"] == method]
-        if len(own) != 4 or not 11 < float(top["above_gap_form_kj_mol"]) < 14:
-            fault(f"{method}: four corners and a barrier near 12 kJ/mol are missing")
-        for r in own:
-            total, parts = float(r["total_hartree"]), [float(r[k]) for k in r if k.endswith("hartree") and k != "total_hartree"]
-            if len(parts) != 4 or abs(total - sum(parts)) > 1e-6:
-                fault(f"{method}: the four parts do not give the total")
-        print(f"{method}: computed barrier {float(top['above_gap_form_kj_mol']):.2f} kJ/mol")
 
 
 def page(folder, name, address):
