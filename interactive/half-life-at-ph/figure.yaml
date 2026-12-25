@@ -18,12 +18,12 @@ readout:
     unit: {en: years, vi: năm}
     digits: 2
   - key: times
-    label: {en: "The amide waits so many times as long", vi: "Amide chờ lâu hơn bấy nhiêu lần"}
+    label: {en: "The amide waits so many times as long", vi: "Amide chờ lâu gấp bao nhiêu lần"}
     digits: 0
 say:
   rest:
     en: "Near neutral water both are at their most patient. The ester has months or years, and the amide has centuries."
-    vi: "Gần môi trường trung tính cả hai đều kiên nhẫn nhất. Ester có nhiều tháng hoặc nhiều năm, còn amide có hàng thế kỉ."
+    vi: "Khi nước gần trung tính, cả hai kiên nhẫn nhất. Ester có hàng tháng hay hàng năm, còn amide có hàng thế kỉ."
   acid:
     en: "The acid does the work now. One unit of pH less, and each half-life is about ten times shorter."
     vi: "Bây giờ acid làm việc. pH giảm một đơn vị thì mỗi chu kì bán huỷ ngắn đi khoảng mười lần."
@@ -32,7 +32,7 @@ say:
     vi: "Bây giờ hydroxide làm việc. pH tăng một đơn vị thì mỗi chu kì bán huỷ ngắn đi khoảng mười lần."
   life:
     en: "At this pH half of the acetamide would be gone within one human life of 80 years."
-    vi: "Ở pH này, một nửa lượng acetamide sẽ mất đi trong vòng một đời người 80 năm."
+    vi: "Ở pH này, một nửa số acetamide sẽ hết trong một đời người 80 năm."
 # By hand at pH 7: 1.1e-4 * 1e-7 + 1.5e-10 + 0.11 * 1e-7 = 1.1e-11 + 1.5e-10 + 1.1e-8 = 1.1161e-8 per second, ln 2 over it is 6.21e7 s = 1.97 years.
 # Acetamide at pH 14: 4.71e-5 per second and 8.36e-20, so 1.47e4 s, about four hours.
 checks:

@@ -9,37 +9,37 @@ inputs:
     step: 1
     start: 1
   - key: cut
-    label: {en: "The cut", vi: "Vết cắt"}
+    label: {en: "The cut", vi: "Nhát cắt"}
     min: 1
     max: 3
     step: 1
     start: 1
 readout:
   - key: partner
-    label: {en: "Carbon atoms in the partner with C=O", vi: "Số nguyên tử carbon trong chất có nhóm C=O"}
+    label: {en: "Carbon atoms in the partner with C=O", vi: "Số nguyên tử carbon trong bạn phản ứng có C=O"}
     digits: 0
   - key: giver
     label: {en: "Carbon atoms that the giver brings", vi: "Số nguyên tử carbon do bên cho mang đến"}
     digits: 0
   - key: plans
-    label: {en: "Cuts of this alcohol that give a good pair", vi: "Số vết cắt của alcohol này cho một cặp dùng được"}
+    label: {en: "Cuts of this alcohol that give a good pair", vi: "Số nhát cắt của alcohol này cho một cặp dùng được"}
     digits: 0
 say:
   carbon:
     en: "A good pair. The carbon atom with OH becomes C=O, and the piece that you cut off becomes the rich carbon atom on the metal. Count the carbon atoms: nothing is lost."
-    vi: "Một cặp dùng được. Nguyên tử carbon mang nhóm OH trở thành C=O, và mảnh bị cắt rời trở thành nguyên tử carbon giàu electron gắn với kim loại. Hãy đếm số nguyên tử carbon: không mất nguyên tử nào."
+    vi: "Một cặp dùng được. Nguyên tử carbon mang nhóm OH trở thành C=O, và mảnh bạn cắt ra trở thành nguyên tử carbon gắn với kim loại. Hãy đếm số nguyên tử carbon: không mất nguyên tử nào."
   hydride:
     en: "A good pair. This cut takes the hydrogen atom, so the giver is a hydride. The partner has all the carbon atoms."
-    vi: "Một cặp dùng được. Vết cắt này lấy đi nguyên tử hydrogen, vì vậy bên cho là một hydride. Chất có nhóm C=O giữ toàn bộ số nguyên tử carbon."
+    vi: "Một cặp dùng được. Nhát cắt này lấy đi nguyên tử hydrogen, vì vậy bên cho là một hydride. Bạn phản ứng có C=O giữ mọi nguyên tử carbon."
   mild:
     en: "A good pair, and the one plan of three that is left. A mild hydride can live beside an OH group."
-    vi: "Một cặp dùng được, và là cách duy nhất còn lại trong ba cách. Một hydride nhẹ có thể tồn tại bên cạnh nhóm OH."
+    vi: "Một cặp dùng được, và là cách duy nhất còn lại trong ba cách. Một hydride dịu có thể tồn tại bên cạnh nhóm OH."
   partner:
     en: "This pair destroys itself. The partner has an OH group of its own, and the rich carbon atom takes the proton of it first."
-    vi: "Cặp này tự phá hủy. Chất có nhóm C=O còn mang một nhóm OH, và nguyên tử carbon giàu electron lấy proton của nhóm đó trước."
+    vi: "Cặp này tự phá huỷ. Bạn phản ứng có C=O còn mang một nhóm OH, và nguyên tử carbon lấy proton của nhóm đó trước."
   itself:
     en: "This giver cannot live. It has an OH group in its own molecule, and the rich carbon atom takes the proton of it."
-    vi: "Bên cho này không thể tồn tại. Phân tử của nó có một nhóm OH, và nguyên tử carbon giàu electron lấy proton của nhóm đó."
+    vi: "Bên cho này không thể tồn tại. Phân tử của nó có một nhóm OH, và nguyên tử carbon lấy proton của nhóm đó."
 checks:
   - in: {alcohol: 1, cut: 1}
     out: {partner: 4, giver: 1, plans: 3, say: carbon}

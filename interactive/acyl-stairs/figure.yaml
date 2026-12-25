@@ -27,13 +27,13 @@ say:
     vi: "Đi xuống. Nhóm cũ có số nhỏ hơn nên dễ rời đi hơn, và nhóm mới ở lại."
   up:
     en: "Up. The new group has the lower number. It goes out again, and you have the start back."
-    vi: "Đi lên. Nhóm mới có số nhỏ hơn. Nó lại rời đi, và bạn quay về chất ban đầu."
+    vi: "Đi lên. Nhóm mới có số nhỏ hơn. Nó lại rời đi, và bạn trở về chất ban đầu."
   same:
     en: "The same step. Here the two numbers do not decide, and you need an equilibrium constant."
     vi: "Cùng một bậc. Ở đây hai con số không quyết định được, và bạn cần một hằng số cân bằng."
   caught:
     en: "A surprise: the new OH has the lower number, and most middles turn back. But each acid that forms gives its proton to the base and does not return. So it goes down all the same."
-    vi: "Một bất ngờ: nhóm OH mới có số nhỏ hơn, và phần lớn trạng thái giữa quay lại. Nhưng mỗi phân tử acid tạo ra đều cho base proton của nó và không trở lại. Vì vậy phản ứng vẫn đi xuống."
+    vi: "Một bất ngờ: nhóm OH mới có số nhỏ hơn, và phần lớn các phân tử ở giữa quay lại. Nhưng phân tử acid nào hình thành cũng đưa proton của mình cho base và không trở lại. Vì vậy phản ứng vẫn đi xuống."
 # By hand: from the thioester (10.6) to the ester (16) the old number is lower, so the old group leaves. From the ester (16) to the acid chloride (-7) the
 # new one is lower. From the ester (16) to the carboxylate the partner is OH (14).
 checks:

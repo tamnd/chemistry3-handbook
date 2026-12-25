@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="84.32pt" viewBox="0 0 386.72 84.32">
+<!-- figure o2-04-check-which-group from figs/O2/o2-04-check-which-group.py, function check; fig:gri-check-group -->
+<metadata id="m3-figure">{"name": "o2-04-check-which-group", "source": "figs/O2/o2-04-check-which-group.py", "function": "check", "labels": ["fig:gri-check-group"], "sha256": "6cce87dea9bcb15844ba36cac6938f1011b814591e552ed679262eac2b0d905f", "kind": "drawing", "sidecar": "e0831cfea80dfdae9ff3f5141a1c11365b40c878486afd706a5cd2214bdd5546", "alt": "The skeleton of methyl 6-oxoheptanoate: a chain of seven carbon atoms with a C=O group on the second atom from the left end, and a COOCH3 group at the right end."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 5.92 -2.92 C 5.92 -4.77 4.66 -5.84 3.06 -5.84 C 1.33 -5.84 0.33 -4.48 0.33 -2.75 C 0.33 -1 1.59 0.09 3.11 0.09 C 4.09 0.09 4.88 -0.34 5.38 -1.03 C 5.72 -1.53 5.92 -2.17 5.92 -2.92 Z M 2.94 -5.53 C 4.11 -5.53 5.06 -4.55 5.06 -2.75 C 5.06 -1.17 4.3 -0.23 3.3 -0.23 C 2.2 -0.23 1.19 -1.2 1.19 -2.91 C 1.19 -4.78 2.06 -5.53 2.94 -5.53 Z M 2.94 -5.53 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 284.06 -32.8 L 260.73 -46.26 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 258.44 -46.26 L 258.44 -68.54 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 263.03 -46.26 L 263.03 -68.54 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 260.73 -46.26 L 237.41 -32.8 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 237.41 -32.8 L 214.1 -46.26 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.1 -46.26 L 190.77 -32.8 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 190.77 -32.8 L 167.44 -46.26 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 167.44 -46.26 L 144.14 -32.8 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 146.41 -32.8 L 146.41 -10.49 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 141.85 -32.8 L 141.85 -10.49 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 144.14 -32.8 L 125.66 -43.46 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 115.97 -43.46 L 97.49 -32.8 " transform="matrix(0.992, 0, 0, -0.992, 3.947, 2.54)"/>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-0" x="259.473" y="78.014"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-0" x="143.816" y="11.229"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-0" x="120.672" y="51.3"/>
+</g>
+</svg>

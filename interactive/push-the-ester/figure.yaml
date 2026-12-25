@@ -24,13 +24,13 @@ readout:
 say:
   few:
     en: "There is less alcohol than acid. Now the alcohol is the partner that is used better, and much acid is left."
-    vi: "Alcohol ít hơn acid. Bây giờ alcohol được dùng tốt hơn, và còn thừa nhiều acid."
+    vi: "Alcohol ít hơn acid. Bây giờ alcohol là bên được dùng triệt để hơn, và còn lại nhiều acid."
   less:
     en: "Less than half of the acid is ester. A small constant needs a big crowd of alcohol."
-    vi: "Chưa đến một nửa lượng acid thành ester. Hằng số nhỏ thì cần rất nhiều alcohol."
+    vi: "Chưa đến một nửa lượng acid thành ester. Hằng số nhỏ thì cần alcohol thật đông."
   more:
     en: "More than half of the acid is ester. Look at the grey block: it is the price in alcohol that is left over."
-    vi: "Hơn một nửa lượng acid đã thành ester. Hãy nhìn khối màu xám: đó là cái giá, phần alcohol còn thừa."
+    vi: "Hơn một nửa lượng acid đã thành ester. Hãy nhìn khối màu xám: đó là cái giá phải trả, phần alcohol còn thừa."
   nearly:
     en: "Nearly all of the acid is ester. More alcohol would help only a little now."
     vi: "Gần như toàn bộ acid đã thành ester. Thêm alcohol bây giờ chỉ giúp được một chút."

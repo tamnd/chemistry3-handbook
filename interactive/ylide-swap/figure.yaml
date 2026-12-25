@@ -2,7 +2,7 @@
 # alkenes with one double bond and nothing else. Ask the safety reader before you add a partner or an ylide. The still picture is figs/O2/o2-04-alkene-in-one-place.py.
 inputs:
   - key: partner
-    label: {en: "The partner: 1 methanal, 2 acetone, 3 cyclohexanone", vi: "Chất có nhóm C=O: 1 methanal, 2 acetone, 3 cyclohexanone"}
+    label: {en: "The partner: 1 methanal, 2 acetone, 3 cyclohexanone", vi: "Bạn phản ứng: 1 methanal, 2 acetone, 3 cyclohexanone"}
     min: 1
     max: 3
     step: 1
@@ -20,16 +20,16 @@ readout:
 say:
   twin:
     en: "There are two ways to this alkene in the table. Take it apart at the double bond: each of its two ends can be the one that had the oxygen atom."
-    vi: "Trong bảng có hai cách tạo ra alkene này. Hãy tách nó ở liên kết đôi: mỗi đầu trong hai đầu đều có thể là đầu từng mang nguyên tử oxygen."
+    vi: "Trong bảng có hai cách tạo ra alkene này. Hãy tách nó ở liên kết đôi: đầu nào trong hai đầu cũng có thể là đầu trước đó mang nguyên tử oxygen."
   ring:
     en: "The double bond stands at the ring, on the carbon atom that had the oxygen atom. It does not move into the ring."
-    vi: "Liên kết đôi nằm ngay cạnh vòng, ở nguyên tử carbon từng mang nguyên tử oxygen. Nó không chuyển vào trong vòng."
+    vi: "Liên kết đôi nằm ngay cạnh vòng, ở nguyên tử carbon trước đó mang nguyên tử oxygen. Nó không chuyển vào trong vòng."
   small:
     en: "Methanal has one carbon atom, so one end of the new double bond is CH₂."
     vi: "Methanal có một nguyên tử carbon, vì vậy một đầu của liên kết đôi mới là CH₂."
   plain:
     en: "Two methyl groups stand on the end that came from acetone. An end with two equal groups leaves no choice between E and Z."
-    vi: "Đầu đến từ acetone mang hai nhóm methyl. Khi một đầu có hai nhóm giống nhau thì không có sự lựa chọn giữa E và Z."
+    vi: "Đầu đến từ acetone mang hai nhóm methyl. Khi một đầu có hai nhóm giống nhau thì không còn chuyện E hay Z."
 checks:
   - in: {partner: 1, ylide: 1}
     out: {all: 2, say: small}
