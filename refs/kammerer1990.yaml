@@ -1,0 +1,12 @@
+key: kammerer1990
+type: report
+authors: ["J. C. Kammerer"]
+title: "Largest Rivers in the United States"
+publisher: "U.S. Geological Survey"
+number: "Open-File Report 87-242, revised May 1990"
+year: 1990
+url: "https://pubs.usgs.gov/of/1987/ofr87-242/"
+open: true
+note: "The mean flow of the Mississippi at its mouth, 593,000 cubic feet per second, and its basin, 1,150,000 square miles. Read in a picture of the page."
+uses:
+  E2/07: "The rock that the Mississippi carries to the sea in a year, dissolved."
