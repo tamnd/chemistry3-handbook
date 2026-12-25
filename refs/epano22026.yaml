@@ -1,0 +1,11 @@
+key: epano22026
+type: web
+title: Basic Information about NO2
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www.epa.gov/no2-pollution/basic-information-about-no2
+accessed: 2026-12-24
+open: true
+note: Last updated on 24 June 2026. The gas gets into the air above all from burning fuel. Much of it irritates the airways and makes asthma worse.
+uses:
+  E2/05: "What nitrogen dioxide does to the airways."

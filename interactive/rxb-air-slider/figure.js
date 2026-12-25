@@ -1,6 +1,6 @@
 /* T1, chapter 4: the dry chimney gas of methane as a hundred marks, for more or less air; see figure.yaml. */
 chbFigure("rxb-air-slider", (function () {
-  var W = 470, H = 262, NAMES = [["nitrogen", "nitơ"], ["oxygen", "oxy"], ["carbon dioxide", "carbon dioxide"], ["carbon monoxide", "carbon monoxide"]];
+  var W = 470, H = 262, NAMES = [["nitrogen", "nitơ"], ["oxygen", "oxygen"], ["carbon dioxide", "carbon dioxide"], ["carbon monoxide", "carbon monoxide"]];
   var COLOUR = ["#465B73", "#9D174D", "#374151", "#B45309"];
   function gas(e) {
     var n2 = 2 * (1 + e) * 79 / 21, o2 = Math.max(0, 2 * e), co = Math.max(0, -4 * e), co2 = 1 - co, all = n2 + o2 + co + co2;
@@ -43,8 +43,8 @@ chbFigure("rxb-air-slider", (function () {
       if (v.e > 0) out += '<rect class="axis" x="328" y="176" width="' + v.e + '" height="16" style="fill:#1F6FB8;fill-opacity:0.55;stroke-width:1"/>';
       if (v.e < 0) out += '<rect class="axis" x="' + (328 + v.e) + '" y="176" width="' + -v.e + '" height="16" style="fill:#B45309;fill-opacity:0.7;stroke-width:1"/>';
       out += text(228, 168, vi ? "không khí đi vào" : "the air that goes in", "start");
-      out += text(228, 208, vi ? "lượng cần" : "needed", "start", "num");
-      if (v.e) out += text(334, 208, v.e > 0 ? (vi ? "thêm " + v.e + "%" : v.e + " % more") : (vi ? "thiếu " + -v.e + "%" : -v.e + " % missing"), "start", "num");
+      out += text(228, 208, vi ? "cần thiết" : "needed", "start", "num");
+      if (v.e) out += text(334, 208, v.e > 0 ? (vi ? "dư " + v.e + "%" : v.e + " % more") : (vi ? "thiếu " + -v.e + "%" : -v.e + " % missing"), "start", "num");
       return out;
     },
   };
