@@ -11,7 +11,7 @@ assert len(CHAINS) == 8
 def same(c):
     page(c, FULL, 2.35)
     scale = 4.6 / CHAINS[0]
-    for x0, ink, words, chains in ((0.15, WRONG, "every chain has the mass of the label", [18_310] * 8), (6.9, RIGHT, "the label is an average of a crowd", CHAINS)):
+    for x0, ink, words, chains in ((0.15, WRONG, "every chain weighs the same", [18_310] * 8), (6.9, RIGHT, "the label is an average of a crowd", CHAINS)):
         frame(c, x0, 0.2, x0 + 6.4, 5.8, ink, width=1.1)
         say(c, x0 + 0.85, 5.25, bold(words), pos="right", color=ink)
         for k, m in enumerate(chains):

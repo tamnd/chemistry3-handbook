@@ -15,7 +15,7 @@ def two(c):
     g.line(pts, "ink", 1.7)
     for v, a, s in HILLS:
         g.rule(v, GREY, a / s / math.sqrt(2 * math.pi), "dashed", 0.9)
-        say(c, g.x(v) + (0.5 if v > 35 else 0), g.y(0.055), f"{100 * a:.0f} percent")
+        say(c, g.x(v) + (0.12 if v > 35 else 0), g.y(0.03) if v > 35 else g.y(0.19), f"{100 * a:.0f} percent", pos="right" if v > 35 else "center")
     g.frame((), range(29, 44))
     g.names("counts", "signal of the detector")
     says(c, 13.0, 5.9, "computed for an invented sample")

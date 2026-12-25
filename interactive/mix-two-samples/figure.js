@@ -32,9 +32,9 @@ chbFigure("mix-two-samples", (function () {
       for (p = 0; p <= v.short; p++) { a.push([x(p), y(mn(p))]); b.push([x(p), y(mw(p))]); }
       if (v.short) { out.push(path(b, ORANGE, 2.4), path(a, BLUE, 2.4)); }
       out.push(line(x(v.short), Y0, x(v.short), y(m.mw), GREY, 1, true), diamond(x(v.short), y(m.mw)), disc(x(v.short), y(m.mn)));
-      k = v.short > 70 ? "end" : "start"; p = v.short > 70 ? -12 : 12;
-      out.push(words(v.short > 70 ? X1 : x(v.short) + p, v.short > 70 ? y(mw(70)) - 6 : y(m.mw) - 6, (vi ? "theo khối lượng: " : "mass average: ") + number(m.mw, vi), k, true));
-      if (v.short) { out.push(words(x(v.short) + p, y(m.mn) + (v.short > 70 ? 16 : -8), (vi ? "theo số mạch: " : "number average: ") + number(m.mn, vi), k, true)); }
+      k = v.short >= 66 ? "end" : "start"; p = v.short >= 66 ? -12 : 12;
+      out.push(words(v.short >= 66 ? X1 : x(v.short) + p, v.short >= 66 ? y(mw(66)) - 6 : y(m.mw) - 6, (vi ? "theo khối lượng: " : "mass average: ") + number(m.mw, vi), k, true));
+      if (v.short) { out.push(words(x(v.short) + p, y(m.mn) + (v.short >= 66 ? 16 : -8), (vi ? "theo số mạch: " : "number average: ") + number(m.mn, vi), k, true)); }
       return out.join("");
     }
   };
