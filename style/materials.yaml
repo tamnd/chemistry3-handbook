@@ -979,6 +979,6 @@ card-counter:
   kit: models
   limits:
     undergraduate: {amount: 40 pieces}
-  buy: {en: "cut from the thick card of an old box, or from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua ở cửa hàng đồ chơi"}
+  buy: {en: "cut from the thick card of an old box, or counters of thick card from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua quân đếm bằng bìa dày ở cửa hàng đồ chơi"}
   disposal: {en: "keep them in a closed box for the next lab, or the waste bin", vi: "cất trong hộp đậy kín cho lần sau, hoặc bỏ vào thùng rác"}
   note: "Pieces of thick card, 2 cm wide or more, with no metal in them. An adult cuts them with scissors on a table before the lab. A small part that can choke: no child under six years and no animal is in the room, and a counter never goes into the mouth. They are counted before and after the game."
