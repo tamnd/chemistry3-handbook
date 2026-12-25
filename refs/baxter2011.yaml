@@ -1,0 +1,12 @@
+key: baxter2011
+type: web
+authors: [R. J. Baxter]
+title: "Onsager and Kaufman's calculation of the spontaneous magnetization of the Ising model"
+publisher: "arXiv, 1103.3347"
+year: 2011
+url: https://arxiv.org/abs/1103.3347
+accessed: 2026-12-24
+open: true
+note: "Gives the formula for the mean mark of the flat square sheet with its power 1/8, its announcement in 1949 and the derivation by Yang in 1952."
+uses:
+  P6/13: "The mean mark of the sheet without end."

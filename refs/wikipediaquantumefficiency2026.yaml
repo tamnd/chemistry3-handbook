@@ -1,0 +1,11 @@
+key: wikipediaquantumefficiency2026
+type: web
+title: "Quantum efficiency"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Quantum_efficiency
+accessed: 2026-12-24
+open: true
+note: "The share of photons that give a charge, with its sign."
+uses:
+  A3/01: "The other name of the yield of a detector."
