@@ -26,7 +26,7 @@ A plus on the carbon atom beside the ring. The pairs of the ring move over, and 
 
 When the chlorine has gone, the carbon atom beside the ring has an empty p orbital in the same row as the π cloud. The ring fills it with one of its pairs (@fig:ham-ring-plus). Now the plus stands on the carbon atoms *ortho* and *para* to it. A guest in *para* sits directly on such an atom. If it can push, it pushes right into the hole. Methoxy, with a pair on its oxygen atom, does this best, and methyl does it a little.
 
-In benzoic acid nothing of the kind can happen. There the charge is a minus on oxygen, and the ring has no empty place beside it. So the acid never saw this side of the guest, and its σ does not contain it. The guest has one number for "no conversation with the ring", and it needs another for "full conversation with a plus".
+In benzoic acid there is much less of this. The C=O group takes a small part of the pair, and this is why σ of *para* methoxy is negative. But there is no empty orbital beside the ring, and the charge that appears is a minus. So the acid saw this side of the guest only faintly. The guest has one number for "a few words with the ring", and it needs another for "full conversation with a plus".
 
 So chemists made a second ruler. They took a relative of benzyl chloride that opens to a cation even more willingly, measured its rates with many guests, took the slope from the guests that behave, and read off a new number for each *para* guest [@wikipediahammett2026]. It is written $\sigma^+$. The numbers were published in 1958, and we take them from a review [@fernandes2021].
 
@@ -60,10 +60,10 @@ The mirror image exists too. Take phenols and their acid strength in water. The 
 | *m*-$\ce{CN}$ | 8.61 | | |
 
 ::: figure fig:ham-phenols {fig=o3-07-phenols-two-rulers width=1}
-Nine phenols. The line goes through the six points without a *para* guest. Two *para* guests stand high above it.
+Nine phenols. The line goes through phenol and has the slope of the six points without a *para* guest. Two *para* guests stand high above it.
 :::
 
-The six points without a *para* guest make a good line, $\rho = 2.31 \pm 0.06$ with $R^2 = 0.997$ (@fig:ham-phenols). *Para* chloro lies on it. *Para* cyano is 3.6 times as strong an acid as the line says, and *para* nitro is ten times as strong. So these two get a new number, $\sigma^-$: it is the σ that they *would need* to lie on the line. For cyano it is 0.88, and for nitro 1.23. Other tables have other digits, because they use other sets of acids and another slope.
+The six points without a *para* guest make a good line, $\rho = 2.31 \pm 0.06$ with $R^2 = 0.997$ (@fig:ham-phenols). *Para* chloro lies on it. The line in the figure has this slope and goes through phenol itself, as @eq:ham-equation asks. *Para* cyano is four times as strong an acid as this line says, and *para* nitro is eleven times as strong. So these two get a new number, $\sigma^-$: it is the σ that they *would need* to lie on this line, $\sigma^- = \lg(K/K_0)/2.31$. For cyano it is 0.88, and for nitro 1.23. Other tables have other digits, because they use other sets of acids and another slope. The slope of 2.11 in Section 7.2 is the one of the book, and it belongs to the phenols of the book.
 
 ## Which ruler? {#sec:ham-which-ruler}
 

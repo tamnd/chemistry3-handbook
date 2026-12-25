@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o3-07-opening-nine-flasks from figs/O3/o3-07-opening-nine-flasks.py, function opening; fig:ham-opening -->
-<metadata id="m3-figure">{"name": "o3-07-opening-nine-flasks", "source": "figs/O3/o3-07-opening-nine-flasks.py", "function": "opening", "labels": ["fig:ham-opening"], "sha256": "85316677c1d3cf987622f4d70ee7192548306d2ece84df3f365b2555cd18249f", "kind": "drawing", "alt": "Above, an ester on a benzene ring with a guest G at the far end, and a coloured spot on the carbon atom of the C=O group. Below, nine flasks in a row, each with a stop watch at zero. Their guests are none, meta CH3, para CH3, para OCH3, para F, meta Cl, para Cl, meta NO2 and para NO2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-opening-nine-flasks", "source": "figs/O3/o3-07-opening-nine-flasks.py", "function": "opening", "labels": ["fig:ham-opening"], "sha256": "c250877735fb0f44e53ae5ff44dff6e08cfd418e9650d48bd3d2913fd5508c6e", "kind": "drawing", "alt": "Above, an ester on a benzene ring with a guest G at the far end, and a coloured spot on the carbon atom of the C=O group. Below, nine flasks in a row, each with a stop watch at zero. Their guests are none, meta CH3, para CH3, para OCH3, para F, meta Cl, para Cl, meta NO2 and para NO2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,8 +146,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 163.22 -26.87 L 144.51 -26.87 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 161.26 -30.08 L 146.5 -30.08 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 144.51 -26.87 L 135.16 -43.09 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 245.14 -71.43 L 203.25 -49.29 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
-<path fill="#b45309" stroke-width="0.825" stroke="#b45309" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.68 0 " transform="matrix(-0.881, -0.465, -0.465, 0.881, 207.327, 52.544)"/>
+<path fill="none" stroke-width="0.897" stroke="#b45309" stroke-miterlimit="10" d="M 245.14 -21.83 L 203.93 -39.11 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
+<path fill="#b45309" stroke-width="0.825" stroke="#b45309" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(-0.918, 0.385, 0.385, 0.918, 208.078, 40.759)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -116.79 L 20.84 -130.82 L 7.29 -163.56 L 46.57 -163.56 L 33 -130.82 L 33 -116.79 " transform="matrix(0.996, 0, 0, -0.996, 3.176, 2.551)"/>
 </g>
@@ -240,36 +240,36 @@
 <use xlink:href="#glyph-0-0" x="99.839" y="47.65"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-9" x="251.858" y="77.296"/>
-<use xlink:href="#glyph-0-10" x="256.663" y="77.296"/>
+<use xlink:href="#glyph-0-9" x="251.858" y="25.062"/>
+<use xlink:href="#glyph-0-10" x="256.663" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-11" x="261.2" y="77.296"/>
-<use xlink:href="#glyph-0-12" x="265.719" y="77.296"/>
+<use xlink:href="#glyph-0-11" x="261.2" y="25.062"/>
+<use xlink:href="#glyph-0-12" x="265.719" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-2" x="268.97" y="77.296"/>
+<use xlink:href="#glyph-0-2" x="268.97" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-13" x="273.408" y="77.296"/>
-<use xlink:href="#glyph-0-14" x="277.785" y="77.296"/>
-<use xlink:href="#glyph-0-11" x="280.205" y="77.296"/>
-<use xlink:href="#glyph-0-4" x="284.724" y="77.296"/>
+<use xlink:href="#glyph-0-13" x="273.408" y="25.062"/>
+<use xlink:href="#glyph-0-14" x="277.785" y="25.062"/>
+<use xlink:href="#glyph-0-11" x="280.205" y="25.062"/>
+<use xlink:href="#glyph-0-4" x="284.724" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-15" x="290.94" y="77.296"/>
-<use xlink:href="#glyph-0-2" x="294.762" y="77.296"/>
-<use xlink:href="#glyph-0-16" x="299.263" y="77.296"/>
-<use xlink:href="#glyph-0-4" x="306.319" y="77.296"/>
-<use xlink:href="#glyph-0-7" x="310.311" y="77.296"/>
+<use xlink:href="#glyph-0-15" x="290.94" y="25.062"/>
+<use xlink:href="#glyph-0-2" x="294.762" y="25.062"/>
+<use xlink:href="#glyph-0-16" x="299.263" y="25.062"/>
+<use xlink:href="#glyph-0-4" x="306.319" y="25.062"/>
+<use xlink:href="#glyph-0-7" x="310.311" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-9" x="316.026" y="77.296"/>
-<use xlink:href="#glyph-0-4" x="320.831" y="77.296"/>
-<use xlink:href="#glyph-0-12" x="324.823" y="77.296"/>
+<use xlink:href="#glyph-0-9" x="316.026" y="25.062"/>
+<use xlink:href="#glyph-0-4" x="320.831" y="25.062"/>
+<use xlink:href="#glyph-0-12" x="324.823" y="25.062"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-4" x="328.083" y="77.296"/>
+<use xlink:href="#glyph-0-4" x="328.083" y="25.062"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="20.912" y="106.942"/>

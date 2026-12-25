@@ -47,7 +47,7 @@ One guest is 0.77 on the ruler, and the reaction multiplies it by 2.48. That is 
 
 *Solution.* $\lg(k/k_0) = 2.43 \times 0.78 = 1.90$, so $k/k_0 = 79$. The measured ratio is $8480/81.7 = 104$, for ethyl 4-nitrobenzoate against ethyl benzoate in 85 % ethanol at 30 °C.
 
-*Check.* The two numbers differ by a factor of 1.3, and this is 0.12 in the logarithm. The points of the plot are 0.12 away from the line on average, so this is the usual size of a miss. A line of this kind foretells a factor of a hundred within a third of its value. It does not foretell more.
+*Check.* The two numbers differ by a factor of 1.3, and this is 0.12 in the logarithm. The points of the plot scatter about the line with a standard deviation of 0.12, so this is the usual size of a miss. A line of this kind foretells a factor of a hundred within a third of its value. It does not foretell more.
 :::
 
 ::: example ex:ham-in-energy
@@ -118,7 +118,7 @@ The lines of two families of acids, drawn from their slopes. One $\ce{CH2}$ grou
 
 *Two reactions in which nitrogen gives its pair.* When an aniline attacks an acyl chloride, the nitrogen atom on the ring gives electrons away and gets a plus. The slope is −2.78. When the ion of an aniline, with its plus, gives a proton to water, the plus goes away: +2.77.
 
-*The largest slope of the list*, −5.09, belongs to a chloride that loses its chlorine and leaves a full plus on the carbon atom between two rings. One guest changes the rate enormously. A methoxy group in *para* would give, with σ, a factor of $10^{5.09 \times 0.27} = 24$. The measured factors for such guests are much larger still, and this is the subject of the next section.
+*The largest slope of the list*, −5.09, belongs to a chloride that loses its chlorine and leaves a full plus on the carbon atom between two rings. One guest changes the rate enormously. A methoxy group in *para* would give, with σ, a factor of $10^{5.09 \times 0.27} = 24$. Is σ still the right number for such a guest? This is the subject of the next section.
 
 ## The same esters with acid {#sec:ham-acid}
 

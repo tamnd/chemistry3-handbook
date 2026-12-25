@@ -2,7 +2,7 @@
 title: More Than One Number
 ---
 
-A guest does two things, it pulls and it spreads. We have packed both into one number. Should we not use two? People have done this since the 1960s. The points then lie nearer to the line, and the price for this is seldom printed beside it. In this section you compute the price.
+A guest does two things, it pulls and it spreads. We have packed both into one number. Should we not use two? People have done this for a long time [@swain1968]. The points then lie nearer to the line, and the price for this is seldom printed beside it. In this section you compute the price.
 
 ## Push and spread apart {#sec:ham-apart}
 
@@ -20,9 +20,9 @@ A rough split of ten guests. Left bar: $\sigma_m$, mostly pull. Right bar: $\sig
 
 The split is rough. The pull is not equally strong in *meta* and in *para*, and a little of the spread reaches *meta* too. Later authors made better ones. The names that you will meet are Swain and Lupton, for a split like this one, and Hansch, Leo and Taft, for a large survey of the constants [@swain1968; @hansch1991]. We know these two papers only by their titles, and no number of this chapter is from them.
 
-With a split you fit two slopes, one for each road:
+With a split you fit two slopes, one for each road. For a guest in *para*:
 $$\lg\frac{k}{k_0} = \rho_1\,\sigma_m + \rho_2\,(\sigma_p - \sigma_m).$$ {#eq:ham-two-slopes}
-If the two slopes are equal, you are back at the old equation. If the second one is larger, the reaction feels the spread more than the acid does. That is a real question about a mechanism, and it is a good reason for a second number.
+For a guest in *meta* only the first part is left. If the two slopes are equal, you are back at the old equation. If the second one is larger, the reaction feels the spread more than the acid does. That is a real question about a mechanism, and it is a good reason for a second number.
 
 ## What a new number costs {#sec:ham-price}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o3-07-charge-builds-near-the-ring from figs/O3/o3-07-charge-builds-near-the-ring.py, function charge_builds; fig:ham-charge-builds -->
-<metadata id="m3-figure">{"name": "o3-07-charge-builds-near-the-ring", "source": "figs/O3/o3-07-charge-builds-near-the-ring.py", "function": "charge_builds", "labels": ["fig:ham-charge-builds"], "sha256": "8d5a4476841e1af1c78d5f3e93a02b5744871fdac4db961ce14b725dcc3e6747", "kind": "energy-profile", "alt": "Two energy profiles from one start. The pass of the ester without a guest is 92.1 kJ/mol high, the pass of the ester with a nitro group in para is 80.5 kJ/mol high. Beside the passes stand the two molecules: the minus on the oxygen atom beside the ring, and in the second one the nitro group on the far side of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-charge-builds-near-the-ring", "source": "figs/O3/o3-07-charge-builds-near-the-ring.py", "function": "charge_builds", "labels": ["fig:ham-charge-builds"], "sha256": "4e8f4a27b74b12af9fae55939173ebc84e6bcf0f71436a9ad2264478a3cd84d0", "kind": "energy-profile", "alt": "Two energy profiles from one start. The pass of the ester without a guest is 92.2 kJ/mol high, the pass of the ester with a nitro group in para is 80.5 kJ/mol high. Beside the passes stand the two molecules: the minus on the oxygen atom beside the ring, and in the second one the nitro group on the far side of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,7 +193,7 @@
 <use xlink:href="#glyph-0-12" x="77.191" y="122.935"/>
 <use xlink:href="#glyph-0-13" x="81.352" y="122.935"/>
 <use xlink:href="#glyph-0-14" x="85.513" y="122.935"/>
-<use xlink:href="#glyph-0-15" x="87.482" y="122.935"/>
+<use xlink:href="#glyph-0-13" x="87.482" y="122.935"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-15" x="198.279" y="56.342"/>

@@ -14,8 +14,8 @@ def opening(c):
     d, at = ring(c, "ester", 4.0, 6.1, para="G", colours={24: PARA}, bond=0.66)
     c.circle(tuple(at(7)), 0.33, fill=tint(OUT, 0.6), color=None, layer=FILL)
     say(c, 3.7, 6.1, "one guest G", PARA, "left")
-    c.arrow((at(7)[0] + 1.9, at(7)[1] - 1.0), (at(7)[0] + 0.33, at(7)[1] - 0.17), color=OUT, width=0.9)
-    say(c, at(7)[0] + 2.0, at(7)[1] - 1.05, "hydroxide comes here", OUT, "right")
+    c.arrow((at(7)[0] + 1.9, at(7)[1] + 0.75), (at(7)[0] + 0.35, at(7)[1] + 0.1), color=OUT, width=0.9)
+    say(c, at(7)[0] + 2.0, at(7)[1] + 0.8, "hydroxide comes here", OUT, "right")
     for k, (p, g) in enumerate(ROW):
         x = 0.95 + 1.445 * k
         say(c, x, 4.0, name(p, g))

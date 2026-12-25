@@ -5,11 +5,11 @@ from _o3_07 import FULL, GREY, POINT, PULL, RICH, figure, page, ring, say
 from _o3_numbers import ESTERS, height
 
 LOW = {g: height(ESTERS[g][1] * 1e-5, 303.15) for g in ("H", "NO2")}
-assert abs(LOW["H"] - LOW["NO2"] - 11.7) < 0.05
+assert abs(LOW["H"] - LOW["NO2"] - 11.7) < 0.05 and round(LOW["H"], 1) == 92.2 and round(LOW["NO2"], 1) == 80.5
 
 
 @figure("o3-07-charge-builds-near-the-ring", size=(FULL, 3.2), aspect="auto", kind="energy-profile",
-        alt="Two energy profiles from one start. The pass of the ester without a guest is 92.1 kJ/mol high, the pass of the ester with a "
+        alt="Two energy profiles from one start. The pass of the ester without a guest is 92.2 kJ/mol high, the pass of the ester with a "
             "nitro group in para is 80.5 kJ/mol high. Beside the passes stand the two molecules: the minus on the oxygen atom beside the "
             "ring, and in the second one the nitro group on the far side of the ring.")
 def charge_builds(c):
@@ -25,7 +25,7 @@ def charge_builds(c):
         c.path([(float(a), float(b)) for a, b in zip(xs, ys, strict=True)], color=colour, width=1.6, smooth=True)
     c.arrow((3.3, y0), (3.3, top["H"]), color=GREY, width=0.8, both=True)
     c.segment((3.15, top["H"]), (4.9, top["H"]), color=GREY, width=0.6, dash="dashed")
-    say(c, 3.2, y0 + 3.0, "92.1", GREY, "left")
+    say(c, 3.2, y0 + 3.0, "92.2", GREY, "left")
     c.arrow((6.7, top["NO2"]), (6.7, top["H"]), color="accent", width=1.0, both=True)
     c.segment((4.9, top["H"]), (6.9, top["H"]), color=GREY, width=0.6, dash="dashed")
     c.segment((4.9, top["NO2"]), (6.9, top["NO2"]), color=GREY, width=0.6, dash="dashed")

@@ -18,7 +18,7 @@ And yet this flask is ready first. Its ester goes a hundred times as fast as the
 
 How does the news get across the ring? And can we put a number on it?
 
-In the 1930s Louis Hammett found that we can, and that the numbers come from a place where nobody had looked for rates: from the strength of acids. A guest has a number. A reaction has another one. The product of the two tells how fast the flask goes. With a pencil, a ruler and nine points you can then ask a question that no microscope answers: does the ring get richer or poorer in electrons on the way over the pass?
+In the 1930s Louis Hammett found that we can, and that the numbers come from a place that has nothing to do with esters: from the strength of acids. A guest has a number. A reaction has another one. The product of the two tells how fast the flask goes. With a pencil, a ruler and nine points you can then ask a question that no microscope answers: does the ring get richer or poorer in electrons on the way over the pass?
 
 One warning before we start, and it is the most useful sentence of the chapter. The points will lie near a straight line, and the line will look like a law of nature. It is not one. It is a regularity, and it has the most to tell at the places where it breaks.
 

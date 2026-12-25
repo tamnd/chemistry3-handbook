@@ -8,7 +8,7 @@ You want to measure the pull of a guest. The straight way would be to look at th
 
 *Benzoic acid* is a ring with a COOH group. A little of it gives its proton to water, and an ion with a minus is left. Now put a guest on the ring. If the guest pulls electrons, it helps to carry the minus, and the acid is stronger. If it pushes electrons, the acid is weaker. The strength is a number that people have measured many times and with great care. That makes it a good ruler.
 
-Here are the constants of ten such acids in water at 25 °C [@roberts1977]. They are small, so the table gives them times $10^5$.
+Here are the constants of ten such acids with a guest, and of the plain one, in water at 25 °C [@roberts1977]. They are small, so the table gives them times $10^5$.
 
 | Guest | $10^5 K_\mathrm{a}$, guest in *meta* | $10^5 K_\mathrm{a}$, guest in *para* |
 | ------ | ------- | ------- |
@@ -49,7 +49,7 @@ The letter σ has two other jobs in this book. It is the name of a kind of bond,
 *Check.* The nitro group pulls, so the sign must be plus. And 4.4 kJ/mol is about a fifth of a hydrogen bond in water. Such small energies move a balance by a factor of six.
 :::
 
-The tables of the textbooks have more guests than ours, and their numbers can differ from yours by 0.01, because their acids were measured again or were averaged. The table below is from the same book as the acids [@roberts1977]. For bromine the numbers are from a general article that has them from Hammett's paper of 1937 [@wikipediahammett2026]. We did not see that paper. But a modern list of acids gives 4.204 for the p$K_\mathrm{a}$ of benzoic acid and 3.813 and 3.963 for the two bromo acids [@iupac2026], and from these you get +0.39 and +0.24.
+The tables of the textbooks have more guests than ours, and their numbers can differ from yours by 0.01, because their acids were measured again or were averaged. The table below is from the same book as the acids [@roberts1977]. For bromine the numbers are from a general article that has them from Hammett's paper of 1937 [@wikipediahammett2026]. We did not see that paper. But a modern list of acids gives 4.204 for the p$K_\mathrm{a}$ of benzoic acid and 3.813 and 3.963 for the two bromo acids [@iupac2026], and from these you get +0.39 and +0.24. For the cyano group, $\ce{CN}$, we computed σ from three acids at 30 °C in the same book: $10^5 K_\mathrm{a}$ is 6.76 without a guest, 25.1 with *meta* and 28.2 with *para* cyano [@roberts1977].
 
 | Guest | $\sigma_m$ | $\sigma_p$ | Guest | $\sigma_m$ | $\sigma_p$ |
 | ------ | ---- | ---- | ------ | ---- | ---- |
@@ -59,6 +59,7 @@ The tables of the textbooks have more guests than ours, and their numbers can di
 | $\ce{CH3}$ | −0.07 | −0.17 | $\ce{COCH3}$ | +0.38 | +0.50 |
 | $\ce{Si(CH3)3}$ | −0.04 | −0.07 | $\ce{CF3}$ | +0.43 | +0.54 |
 | $\ce{H}$ | 0 | 0 | $\ce{NO2}$ | +0.71 | +0.78 |
+| $\ce{CN}$ | +0.57 | +0.62 | | | |
 
 ::: figure fig:ham-sigma-ruler {fig=o3-07-sigma-ruler width=1}
 The ruler. *Meta* guests stand above the line and *para* guests below it. A thin line leads from each guest to its place.

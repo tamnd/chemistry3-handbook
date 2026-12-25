@@ -17,7 +17,7 @@ There cannot be. The acid ends with a whole minus, and hydroxide brings a single
 :::
 
 ::: misconception mis:ham-one-sigma (A group has one number)
-"Methoxy pushes electrons." You find this sentence in many books. Is it right?
+"Methoxy pushes electrons." The sentence sounds harmless. Is it right?
 
 ::: figure fig:ham-wrong-one-sigma {fig=o3-07-misconception-sigma-of-a-group width=1}
 One group and three numbers. Methoxy pulls from *meta*. From *para* it pushes, and against a plus it pushes three times as much.

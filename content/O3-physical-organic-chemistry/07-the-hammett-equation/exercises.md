@@ -171,7 +171,7 @@ Phenylacetic acids have $\rho = 0.49$, and benzoic acids have 1.00. In *3-phenyl
 | $\ce{Cl}$ | 0.37 | −0.15 | 0.64 |
 | $\ce{NO2}$ | 0.71 | 0.06 | 2.02 |
 
-With one slope a computer finds $\rho = 2.54$, $R^2 = 0.984$, and a sum of squares of 0.074 that is left. With two slopes (@eq:ham-two-slopes) it finds 2.66 for the pull and 2.25 for the spread, $R^2 = 0.986$, and 0.061 that is left.
+With one slope a computer finds $\rho = 2.54$, $R^2 = 0.984$, and a sum of squares of 0.074 that is left. With two slopes (@eq:ham-two-slopes) it finds 2.66 for the pull and 2.25 for the spread, $R^2 = 0.986$, and 0.061 that is left. The computer took the unrounded numbers, so with the table you get slightly other digits.
 
 - *(a)* Compute the number that the second slope has to beat: what would a useless list bring on average?
 - *(b)* Compute the rest per free point for both fits. Which fit is better in this measure?
