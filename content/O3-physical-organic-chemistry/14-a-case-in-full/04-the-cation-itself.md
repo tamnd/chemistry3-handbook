@@ -60,7 +60,7 @@ In model A one of the two carbon atoms carries the full plus sign, and the other
 
 ## One heavy partner {#sec:nor-heavy}
 
-In 1977 Martin Saunders found a sharper question [@saunders1977]. Make the two forms of model A *a little* unequal, and see if anything moves.
+In 1977 Martin Saunders showed a sharper question on other cations, and in 1980 he put it to this one [@saunders1980]. Make the two forms of model A *a little* unequal, and see if anything moves.
 
 Put one atom of heavy hydrogen on C1 or C2. If the two forms exist, it matters now where the plus sign sits. A hydrogen atom next to a plus sign has a loose bond, and heavy hydrogen prefers the stiff place (@def:kie-secondary). So one of the two forms becomes a little more common. The two carbon atoms are no longer at the mean, but each a little to its own side.
 
