@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o2-00-safety-page from figs/O2/o2-00-safety-page.py, function rules; fig:o2-safety-page -->
-<metadata id="m3-figure">{"name": "o2-00-safety-page", "source": "figs/O2/o2-00-safety-page.py", "function": "rules", "labels": ["fig:o2-safety-page"], "sha256": "f149498d38c146193950da98421c7875f00628bbc743797cce6681e5c5a6f727", "kind": "drawing", "sidecar": "69bfdf03f2ab546cfa1b37857c5fa149ee3c701e5afed09cac69b0cfafdf8329", "alt": "Six small pictures with their rules. A fish with a question mark: ask about allergies first. A cup with the label LAB, do not eat. A bottle, crossed out. A flame, crossed out. A knife over a piece of raw fish: an adult handles both. A sheet with the words poison centre and a line for the number."}</metadata>
+<metadata id="m3-figure">{"name": "o2-00-safety-page", "source": "figs/O2/o2-00-safety-page.py", "function": "rules", "labels": ["fig:o2-safety-page"], "sha256": "94676693b04fe5d540cbccb54d4ed6f48ceee34cb03fd2a064b6be499da3a823", "kind": "drawing", "sidecar": "81e119f366e3a52948b4bd561e668ef2a2652c2f78d5767871fcc02ef7ce208b", "alt": "Six small pictures with their rules. A fish and a nut with a question mark: ask about allergies first. A cup with the label LAB, do not eat. A bottle, crossed out. A flame, crossed out. A knife over a piece of raw fish: an adult handles both. A sheet with the words poison centre and a line for the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,6 +193,10 @@
 <path fill="#9db4c0" stroke-width="0.996" stroke="#5a6470" stroke-miterlimit="10" d="M 80.22 -46.26 L 94.08 -37.28 L 94.08 -55.25 Z M 80.22 -46.26 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="#1f2328" d="M 50.81 46.52 C 50.81 45.69 50.13 45.02 49.29 45.02 C 48.45 45.02 47.76 45.69 47.76 46.52 C 47.76 47.35 48.45 48.02 49.29 48.02 C 50.13 48.02 50.81 47.35 50.81 46.52 Z M 50.81 46.52 "/>
 <path fill="none" stroke-width="0.897" stroke="#5a6470" stroke-miterlimit="10" d="M 58.06 -40 L 60.3 -46.26 L 58.06 -51.7 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="#b07a45" stroke-width="0.897" stroke="#6b4423" stroke-miterlimit="10" d="M 75.52 -24.49 C 75.52 -24.49 79.6 -20.8 81.33 -19.98 C 83.06 -19.17 86.31 -18.48 87.99 -18.59 C 89.67 -18.71 92.42 -19.99 93.4 -20.81 C 94.38 -21.63 95.05 -23.47 95.05 -24.49 C 95.05 -25.51 94.38 -27.33 93.4 -28.15 C 92.42 -28.96 89.67 -30.24 87.99 -30.36 C 86.31 -30.48 81.33 -28.97 81.33 -28.97 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b4423" stroke-miterlimit="10" d="M 80.79 -26.93 L 92.41 -27.41 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b4423" stroke-miterlimit="10" d="M 80.79 -24.49 L 92.41 -24.49 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b4423" stroke-miterlimit="10" d="M 80.79 -22.02 L 92.41 -21.54 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="#d6e2ed" stroke-width="1.295" stroke="#5a6470" stroke-miterlimit="10" d="M 216.26 -60.41 L 217.56 -60.24 L 218.75 -59.76 L 219.8 -58.96 L 220.6 -57.97 L 221.08 -56.78 L 221.25 -55.5 L 221.25 -25.85 L 221.08 -24.58 L 220.6 -23.39 L 219.8 -22.39 L 218.75 -21.6 L 217.56 -21.12 L 216.26 -20.95 L 165.29 -20.95 L 163.99 -21.12 L 162.8 -21.6 L 161.75 -22.39 L 160.95 -23.39 L 160.47 -24.58 L 160.3 -25.85 L 160.3 -55.5 L 160.47 -56.78 L 160.95 -57.97 L 161.75 -58.96 L 162.8 -59.76 L 163.99 -60.24 L 165.29 -60.41 Z M 216.26 -60.41 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#5a6470" stroke-miterlimit="10" d="M 215.44 -54.97 L 215.86 -54.91 L 216.26 -54.74 L 216.6 -54.48 L 216.88 -54.14 L 217.05 -53.74 L 217.11 -53.32 L 217.11 -29.39 L 217.05 -28.97 L 216.88 -28.57 L 216.6 -28.24 L 216.26 -27.98 L 215.86 -27.81 L 215.44 -27.75 L 166.11 -27.75 L 165.69 -27.81 L 165.29 -27.98 L 164.95 -28.24 L 164.67 -28.57 L 164.52 -28.97 L 164.47 -29.39 L 164.47 -53.32 L 164.52 -53.74 L 164.67 -54.14 L 164.95 -54.48 L 165.29 -54.74 L 165.69 -54.91 L 166.11 -54.97 Z M 215.44 -54.97 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="#ffffff" stroke-width="1.196" stroke="#5a6470" stroke-miterlimit="10" d="M 303.54 -59.05 L 326.81 -59.05 L 326.81 -32.66 L 319.61 -26.39 L 319.61 -18.23 L 310.74 -18.23 L 310.74 -26.39 L 303.54 -32.66 Z M 303.54 -59.05 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
@@ -218,7 +222,7 @@
 <path fill="#ffffff" stroke-width="1.196" stroke="#5a6470" stroke-miterlimit="10" d="M 288.85 -162.46 L 341.5 -162.46 L 341.5 -116.19 L 288.85 -116.19 Z M 288.85 -162.46 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 297.16 -152.93 L 333.19 -152.93 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <g fill="#b3261e">
-<use xlink:href="#glyph-0-0" x="61.906" y="30.031"/>
+<use xlink:href="#glyph-0-0" x="52.235" y="30.031"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="37.345" y="82.637"/>

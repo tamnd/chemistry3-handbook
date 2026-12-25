@@ -13,9 +13,9 @@ NAMES = {1: "four moves", 2: "addition", 3: "nitrogen", 4: "C and $\\mathrm{H^{-
          9: "benzene", 10: "on the ring", 11: "other ways", 12: "amines", 13: "sugars", 14: "peptides"}
 X = (1.25, 3.99, 6.73, 9.47, 12.21)
 UP, ATTACK, BESIDE, RING = 7.85, 6.15, 4.45, 2.75
-AT = {13: (X[1], UP), 12: (X[3], UP), 14: (X[4], UP), 6: (X[1], BESIDE), 7: (X[3], BESIDE), 8: (X[4], BESIDE), 9: (X[0], RING), 10: (X[1], RING), 11: (X[2], RING)}
-AT.update({k + 1: (x, ATTACK) for k, x in enumerate(X)})
-ARROWS = [(1, 2), (2, 3), (3, 4), (4, 5), (2, 13), (3, 12), (5, 12), (12, 14), (5, 14), (1, 6), (6, 7), (5, 7), (7, 8), (9, 10), (10, 11)]
+AT = {4: (X[2], UP), 13: (X[1], UP), 12: (X[3], UP), 14: (X[4], UP), 6: (X[1], BESIDE), 7: (X[3], BESIDE), 8: (X[4], BESIDE), 9: (X[0], RING), 10: (X[1], RING), 11: (X[2], RING)}
+AT.update({n: (x, ATTACK) for n, x in zip((1, 2, 3, 5), X)})
+ARROWS = [(1, 2), (2, 3), (3, 4), (3, 5), (2, 13), (3, 12), (5, 12), (12, 14), (5, 14), (1, 6), (6, 7), (5, 7), (7, 8), (9, 10), (10, 11)]
 DASHED = [(3, 7)]
 USES = {7: (3, 5, 6), 8: (6, 7), 12: (3, 5), 13: (2,), 14: (2, 5, 12)}
 SOON = (1, 2, 3, 5, 6, 7, 12, 13, 14)
@@ -33,11 +33,13 @@ def before(n):
 
 for n, used in USES.items():
     assert set(used) <= before(n), n
+for n in SOON:
+    assert before(n) <= set(SOON), n
 
 
 @figure("o2-00-chapter-graph", size=(FULL, H), aspect="auto", kind="map",
-        alt="Fourteen boxes with arrows. The second row has Chapters 1 to 5, one after the other. Below it Chapter 1 leads to 6, then 7 and 8, and Chapter 5 leads to 7 too. A dashed arrow goes from 3 to 7. "
-            "Above, 2 leads to 13, 3 and 5 lead to 12, and 5 and 12 lead to 14. In the lowest row 9, 10 and 11 follow each other, in brown frames. "
+        alt="Fourteen boxes with arrows. The second row has Chapters 1, 2, 3 and 5, one after the other. Below it Chapter 1 leads to 6, then 7 and 8, and Chapter 5 leads to 7 too. A dashed arrow goes from 3 to 7. "
+            "Above, 2 leads to 13, 3 leads to 4, 3 and 5 lead to 12, and 5 and 12 lead to 14. In the lowest row 9, 10 and 11 follow each other, in brown frames. "
             "A green dot marks the way biology soon: 1, 2, 3, 5, 6, 7, 12, 13 and 14.")
 def graph(c):
     page(c, FULL, H)

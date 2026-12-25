@@ -27,7 +27,11 @@ def allergies(c, x, y):
     c.polygon([(x + 0.5, y + 0.62), (x + 1.0, y + 0.95), (x + 1.0, y + 0.29)], fill="#9DB4C0", color=GLASS, width=1.0)
     c.circle((x - 0.55, y + 0.7), 0.055, fill="ink", color=None)
     c.path([(x - 0.3, y + 0.85), (x - 0.22, y + 0.62), (x - 0.3, y + 0.42)], color=GLASS, width=0.9)
-    c.text((x, y + 1.45), "?", color=RED, size="large", gap=0)
+    c.path([(x + 0.72 + 0.3 * u, y + 1.42 + 0.3 * v) for u, v in ((-1.3, 0.0), (-0.6, 0.55), (0.2, 0.72), (0.85, 0.45), (1.05, 0.0), (0.85, -0.45), (0.2, -0.72), (-0.6, -0.55))],
+           closed=True, smooth=True, fill="#B07A45", color="#6B4423", width=0.9)
+    for v in (-0.3, 0.0, 0.3):
+        c.segment((x + 0.52, y + 1.42 + 0.3 * v), (x + 0.94, y + 1.42 + 0.36 * v), color="#6B4423", width=0.6)
+    c.text((x - 0.35, y + 1.45), "?", color=RED, size="large", gap=0)
 
 
 def cup(c, x, y):
@@ -68,7 +72,7 @@ def number(c, x, y):
 
 
 @figure("o2-00-safety-page", size=(FULL, H), aspect="auto", kind="drawing",
-        alt="Six small pictures with their rules. A fish with a question mark: ask about allergies first. A cup with the label LAB, do not eat. A bottle, crossed out. "
+        alt="Six small pictures with their rules. A fish and a nut with a question mark: ask about allergies first. A cup with the label LAB, do not eat. A bottle, crossed out. "
             "A flame, crossed out. A knife over a piece of raw fish: an adult handles both. A sheet with the words poison centre and a line for the number.")
 def rules(c):
     page(c, FULL, H)

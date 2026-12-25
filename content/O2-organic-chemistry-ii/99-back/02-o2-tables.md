@@ -64,7 +64,7 @@ In water of pH 7 at 25 °C, from a review of measured rates [@mabey1978]. @sec:d
 | ethyl acetate | 1.1 × 10⁻⁸ | 2.0 years |
 | propan-2-yl acetate | 2.6 × 10⁻⁹ | 8.4 years |
 | *tert*-butyl acetate | 1.6 × 10⁻¹⁰ | 140 years |
-| acetamide | 5.6 × 10⁻¹² | 3,950 years |
+| acetamide | 5.6 × 10⁻¹² | 3950 years |
 | *N*-methylacetamide | 5.8 × 10⁻¹³ | 38,000 years |
 
 ## How much enol
@@ -117,7 +117,7 @@ At 25 °C an energy difference of 5.71 kJ/mol stands for each factor of ten. A d
 
 | Difference, kJ/mol | 1 | 2 | 5 | 5.71 | 10 | 20 | 34 |
 | -------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| Ratio | 1.5 | 2.2 | 7.5 | 10 | 56 | 3,200 | 9.0 × 10⁵ |
+| Ratio | 1.5 | 2.2 | 7.5 | 10 | 56 | 3200 | 9.0 × 10⁵ |
 
 ## The two dozen reactions
 
@@ -255,13 +255,13 @@ The names stand in the order of the years. These are the people that this volume
 | 1903 | Arthur Lapworth | found that an ion attacks the C=O group first | @sec:add-lapworth |
 | 1912 | Louis Camille Maillard | described how sugars and amino acids turn brown | @sec:imi-brown |
 | 1929 | Kathleen Lonsdale | showed that the ring is flat, with six equal corners | @sec:bnz-flat-ring |
-| 1931 | Erich Hückel | gave the count of electrons for a closed ring | @sec:bnz-four-questions |
+| 1931 | Erich Hückel | gave the count of electrons for a closed ring | notes of Chapter 9 |
 | 1935 | William Rapson and Robert Robinson | closed a ring from a ketone and an enone | @sec:mic-three-acts |
-| 1936 | George Kistiakowsky and co-workers | measured the three heats | @sec:bnz-three-heats |
+| 1936 | George Kistiakowsky and co-workers | measured the three heats | notes of Chapter 9 |
 | 1937 | Horace Isbell and William Pigman | read the dial for fresh solutions of sugars | @sec:sug-one-end |
 | 1945 | Frederick Sanger | marked the first amino acid of a chain | @sec:dzn-sanger |
 | 1949 | Lars Melander | showed with heavy hydrogen that the first step is the slow one | @sec:dir-slow |
-| 1951 | Myron Bender | looked for the middle of an acyl substitution with heavy oxygen | @sec:acy-heavy-oxygen |
+| 1951 | Myron Bender | looked for the middle of an acyl substitution with heavy oxygen | notes of Chapter 5 |
 | 1953 | John Hodge | put the ways of the browning in one scheme | @sec:imi-brown |
 | 1956 | the laboratory of George Wald | found which bent form of retinal the eye uses | notes of Chapter 3 |
 | 1962 | Bruce Merrifield | grew a chain on a bead | @sec:ser-bead |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.76pt" height="252.07pt" viewBox="0 0 366.76 252.07">
 <!-- figure o2-00-one-page-of-o1 from figs/O2/o2-00-one-page-of-o1.py, function five; fig:o2-one-page -->
-<metadata id="m3-figure">{"name": "o2-00-one-page-of-o1", "source": "figs/O2/o2-00-one-page-of-o1.py", "function": "five", "labels": ["fig:o2-one-page"], "sha256": "9fb72970c5effdf2676ad698cd68816109a1b411db910ed02fc7e425d23bd794", "kind": "drawing", "alt": "Five numbered pictures. 1, an arrow is a pair: a curved arrow from the pair of Nu to a carbon atom, and a second one from the bond between carbon and X to X. 2, rich meets poor: oxygen of C=O has a red minus, carbon a blue plus, and a pair comes to carbon. 3, the table of acids as a ladder, from acetic acid with 4.76 at the top to acetone with 19.3 at the bottom, and an arrow down for the proton. 4, a hill between two valleys: the hill says how fast, the lower valley says how far. 5, leaving groups: OH, struck out, and water, with a hook."}</metadata>
+<metadata id="m3-figure">{"name": "o2-00-one-page-of-o1", "source": "figs/O2/o2-00-one-page-of-o1.py", "function": "five", "labels": ["fig:o2-one-page"], "sha256": "de90edce4b6807bd8c15915a702b721c511611e5247448b697817d2c472216c1", "kind": "drawing", "alt": "Five numbered pictures. 1, an arrow is a pair: a curved arrow from the pair of Nu to a carbon atom, and a second one from the bond between carbon and X to X. 2, rich meets poor: oxygen of C=O has a red minus, carbon a blue plus, and a pair comes to carbon. 3, the table of acids as a ladder, from acetic acid with 4.76 at the top to acetone with 19.3 at the bottom, and an arrow down for the proton. 4, a hill between two valleys: the hill says how fast, the lower valley says how far. 5, leaving groups: OH, struck out, and water, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -576,18 +576,18 @@
 <use xlink:href="#glyph-0-20" x="41.302" y="155.264"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-19" x="147.982" y="221.323"/>
-<use xlink:href="#glyph-0-4" x="152.788" y="221.323"/>
+<use xlink:href="#glyph-0-19" x="141.507" y="203.022"/>
+<use xlink:href="#glyph-0-4" x="146.313" y="203.022"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="157.237" y="221.323"/>
+<use xlink:href="#glyph-0-5" x="150.762" y="203.022"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-25" x="166.126" y="221.323"/>
+<use xlink:href="#glyph-0-25" x="159.651" y="203.022"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="168.904" y="221.323"/>
-<use xlink:href="#glyph-0-3" x="172.987" y="221.323"/>
+<use xlink:href="#glyph-0-1" x="162.429" y="203.022"/>
+<use xlink:href="#glyph-0-3" x="166.512" y="203.022"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-32" x="191.072" y="139.984"/>

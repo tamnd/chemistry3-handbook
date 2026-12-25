@@ -8,7 +8,7 @@ Here is the big sheet of Chapter 8 once more (@fig:o2-sheet-to-print). Print thi
 Twenty-four starts. The product goes on the line, and its word goes into the yellow box. R stands for a group of carbon atoms, M for a metal, X for a halogen and Ph for a ring of benzene. Water and other small products are not written.
 :::
 
-Use it like this. Cover nothing and ask nobody. Go down the first column and write for each start the product and its word. Then open the filled sheet, @fig:mic-sheet-full, and count. A wrong word tells you more than a right one, so mark the wrong places and go to the chapter that has them.
+Use it like this. Close the book and work without help. Go down the first column and write for each start the product and its word. Then open the filled sheet, @fig:mic-sheet-full, and count. A wrong word tells you more than a right one, so mark the wrong places and go to the chapter that has them.
 
 | Places | What they have in common | Chapter |
 | ---------- | ------------------------------------ | -------- |

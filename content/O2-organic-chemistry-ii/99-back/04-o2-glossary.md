@@ -10,10 +10,10 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | ---------------- | ------------------------------------------ | -------- |
 | Acetal | A molecule with two OR groups on the carbon atom that was the carbon atom of C=O | @sec:add-seven-frames |
 | Acid number | The p$K_\mathrm{a}$ of an acid: a smaller number means a stronger acid | @sec:o2-one-page-of-o1 |
-| Acyl chloride | An acyl group with a chlorine atom, the least patient step of the ladder | @sec:acy-ladder |
+| Acyl chloride | An acyl group with a chlorine atom, also called an acid chloride; the least patient step of the ladder | @sec:acy-ladder |
 | Acyl group | A C=O group with an H atom or a carbon group on one side and one free place on the other | @sec:mov-neighbours |
 | Acyl substitution | A reaction in which the neighbour group on an acyl group is exchanged: A, then L | @sec:acy-one-or-two |
-| Acyl transfer | The handing on of an acyl group from one holder to the next | @sec:ser-four-acts |
+| Acyl transfer | The handing on of an acyl group from one holder to the next | @def:ser-acyl-transfer |
 | Acylium ion | An acyl group with a plus and no neighbour, a newcomer to a ring | @sec:dir-acyl |
 | Aldol | A molecule with an OH group on the beta carbon of an aldehyde or a ketone | @sec:ald-three-frames |
 | Aldol condensation | An aldol reaction and then the loss of water | @sec:ald-water-leaves |
@@ -34,11 +34,11 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 
 | Word | Its meaning | Read |
 | ---------------- | ------------------------------------------ | -------- |
-| Carbonyl group | A carbon atom and an oxygen atom with a double bond between them | @sec:mov-one-sided |
+| Carbonyl group | A carbon atom and an oxygen atom with a double bond between them | @def:mov-carbonyl-group |
 | Claisen condensation | A reaction of two esters that gives a 3-oxo ester and an alcohol | @sec:ald-claisen |
 | Coat | Another word for a protecting group | @sec:add-coat |
 | Conjugate addition | An addition to an enone in which the partner goes to the beta carbon | @sec:mic-two-ways |
-| Decarboxylation | A reaction in which a molecule loses $\ce{CO2}$ | @sec:alp-co2-out |
+| Decarboxylation | A reaction in which a molecule loses $\ce{CO2}$ | @def:ald-decarboxylation |
 | Diazonium ion | A ring with a molecule of nitrogen on it, which leaves better than any other guest | @sec:dzn-other-use |
 | 1,3-Dicarbonyl | A molecule with one carbon atom between two C=O groups, the pattern of the Claisen condensation | @sec:ald-claisen |
 | 1,5-Dicarbonyl | A molecule with three carbon atoms between two C=O groups, the pattern of the Michael addition | @sec:mic-one-five |

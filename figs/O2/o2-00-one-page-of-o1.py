@@ -83,7 +83,7 @@ def five(c):
     c.text((0.3, 3.5), STRUT + "how fast", pos="right", color=OUT, gap=0)
     c.segment((0.95, 3.25), (2.75, 3.25), color="muted", width=0.7, dash="dashed")
     c.arrow((5.2, 0.66), (5.2, 1.5), color=IN, width=1.2, both=True)
-    c.text((5.35, 1.08), STRUT + "how far", pos="right", color=IN, gap=0)
+    c.text((5.7, 1.75), STRUT + "how far", color=IN, gap=0)
     
 
     head(c, 6.78, mid - 0.1, 5, "the leaving group")
