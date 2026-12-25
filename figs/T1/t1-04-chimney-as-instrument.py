@@ -21,10 +21,10 @@ def way(c):
     for x in (3.6, 4.1, 4.6, 5.1):
         flame(c, x, 1.1, 1.3, 0.6)
     c.segment((3.3, 1.05), (5.4, 1.05), width=2.0)
-    arrow(c, [(1.3, 2.5), (2.8, 2.5)], width=2.0)
-    words(c, 1.2, 2.5, "air: ?", pos="left")
-    arrow(c, [(1.3, 1.2), (2.8, 1.2)], colour="#0F766E", width=1.4)
-    words(c, 1.2, 1.2, "gas: ?", pos="left")
+    arrow(c, [(1.75, 2.5), (2.8, 2.5)], width=2.0)
+    words(c, 1.65, 2.5, "air: ?", pos="left")
+    arrow(c, [(1.75, 1.2), (2.8, 1.2)], colour="#0F766E", width=1.4)
+    words(c, 1.65, 1.2, "gas: ?", pos="left")
     for x in (5.2, 5.6):
         c.path([(x, 3.9), (x - 0.12, 4.6), (x + 0.12, 5.3), (x, 5.9)], color=MASS, width=1.0, arrow="->")
     c.path([(5.4, 6.6), (8.0, 6.6)], width=1.6, layer=MAIN)
