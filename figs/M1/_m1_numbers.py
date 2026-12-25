@@ -19,17 +19,21 @@ DENSITY = {"PET": (1.38, 1.38), "HDPE": (0.93, 0.97), "PVC": (1.4, 1.4), "LDPE":
 # Table C: the certificate of SRM 1475, in g/mol; the mass average from light, and then the three from the column
 SRM1475 = {"light": (52000, 2000), "n": (18310, 360), "w": (53070, 620), "z": (138000, 3700)}
 
-# Table D: at 60 degrees Celsius, k_p and k_t in L/(mol s), the first-order constant in 1/s, the mean chain length
+# Table D: at 60 degrees Celsius, k_p and k_t in L/(mol s), the first-order constant in 1/s, the mean chain length that the paper
+# computed from the others (it did not measure it)
 GROWTH = {"styrene": (341, 3.95e8, 1.02e-5, 18), "methyl methacrylate": (834, 9.64e7, 5.07e-5, 59),
           "dodecyl methacrylate": (1281, 1.98e7, 1.72e-4, 199)}
 MONOMER, INITIATOR, KD, SHARE = 0.67, 0.05, 1.10e-5, 0.64    # mol/L, mol/L, 1/s, and the share e
 
-# Table E: styrene, in kJ/mol and J/(mol K) of units; ceiling temperatures of the pure monomers in degrees Celsius
-STYRENE = (-70.0, -104.0)
+# Table E: styrene, in kJ/mol and J/(mol K) of units, from the pure liquid to the solid polymer; PURE is the concentration of the
+# pure liquid in mol/L. Ceiling temperatures of the pure monomers in degrees Celsius
+STYRENE, PURE = (-70.0, -104.0), 8.7
 CEILING = {"α-methylstyrene": 66, "isobutene": 175, "methyl methacrylate": 198, "styrene": 395, "isoprene": 466, "butadiene": 585, "ethene": 610}
 
-# Table F: the two reactivity ratios
+# Table F: the two reactivity ratios. The second number of the fluorostyrene pair is the printed one; the points of the same paper ask
+# for 0.81 (data/M1/copolymer-points)
 RATIOS = {"styrene and methyl methacrylate": (0.44, 0.44), "pentafluorostyrene and methyl methacrylate": (3.50, 0.20),
+          "methyl methacrylate and dibutyl itaconate": (3.53, 0.38),
           "maleic anhydride and styrene": (0.01, 0.02)}
 
 # Table G: glass transition and melting, in degrees Celsius, from the lower to the upper number
@@ -64,10 +68,16 @@ def radicals(kt, kd=KD, initiator=INITIATOR, share=SHARE):
     return math.sqrt(share * kd * initiator / kt)
 
 
-def ceiling(concentration=1.0, heat=STYRENE[0], entropy=STYRENE[1]):
+def ceiling(concentration=PURE, heat=STYRENE[0], entropy=STYRENE[1], pure=PURE):
     """The ceiling temperature in degrees Celsius for a concentration of the monomer in mol/L. The heat in kJ/mol and the
-    entropy in J/(mol K) are those of the growth at 1 mol/L."""
-    return 1000 * heat / (entropy + R * math.log(concentration)) - 273.15
+    entropy in J/(mol K) are those of the growth from the pure liquid, which has the concentration `pure`."""
+    return 1000 * heat / (entropy + R * math.log(concentration / pure)) - 273.15
+
+
+def left(celsius, heat=STYRENE[0], entropy=STYRENE[1]):
+    """The monomer that is left in balance with living chains, as a share of the pure liquid."""
+    kelvin = celsius + 273.15
+    return math.exp((1000 * heat / kelvin - entropy) / R)
 
 
 def composition(f1, r1, r2):
@@ -88,7 +98,7 @@ def check():
     assert round(SRM1475["w"][0] / SRM1475["n"][0], 2) == 2.90
     for name, (kp, kt, first, _) in GROWTH.items():
         assert abs(kp * radicals(kt) / first - 1) < 0.02, (name, kp * radicals(kt))
-    assert round(ceiling()) == 400 and ceiling(8.7) > 450
+    assert [round(ceiling(c)) for c in (PURE, 1, 0.1, 0.01)] == [400, 301, 223, 164] and abs(left(ceiling()) - 1) < 1e-9
     for r1, r2 in RATIOS.values():
         assert composition(0.0, r1, r2) == 0 and composition(1.0, r1, r2) == 1
         if (r1 - 1) * (r2 - 1) > 0:

@@ -1,0 +1,14 @@
+key: frolen1972
+type: article
+authors: ["Lois J. Frolen", "Gaylon S. Ross", "Andrew M. Wims", "Peter H. Verdier"]
+title: "The Characterization of Linear Polyethylene SRM 1475. VIII. Light-Scattering Studies on Polyethylenes in 1-Chloronaphthalene"
+journal: "Journal of Research of the National Bureau of Standards"
+volume: 76A
+number: 2
+pages: 156-160
+year: 1972
+doi: 10.6028/jres.076A.021
+open: true
+note: "The mass averages of the fractions and of the whole sample by light. A work of the government of the United States."
+uses:
+  M1/03: "The mass average by light, 52,000 with 2000, and that of the fraction PE40."

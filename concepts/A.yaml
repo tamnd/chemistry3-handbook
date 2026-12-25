@@ -620,7 +620,7 @@
   term:
     en: noise
     vi: nhiễu
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [signal, standard-deviation]
 - id: signal-to-noise-ratio
   term:
@@ -628,19 +628,19 @@
     vi: tỉ số tín hiệu trên nhiễu
   forms:
     en: [signal-to-noise ratios]
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise]
 - id: shot-noise
   term:
     en: shot noise
     vi: nhiễu hạt
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise, photon]
 - id: flicker-noise
   term:
     en: flicker noise
     vi: nhiễu nhấp nháy
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [noise]
 - id: dark-current
   term:
@@ -648,13 +648,13 @@
     vi: dòng tối
   forms:
     en: [dark currents]
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [detector]
 - id: drift
   term:
     en: drift
     vi: sự trôi
-  home: A3/02-noise
+  home: A3/02-noise/04-drift
   prerequisites: [noise]
 - id: averaging
   term:
@@ -662,7 +662,7 @@
     vi: phép lấy trung bình
   forms:
     en: [averaging of repeats]
-  home: A3/02-noise
+  home: A3/02-noise/03-take-the-mean
   prerequisites: [noise]
 - id: limit-of-quantification
   term:
@@ -670,7 +670,7 @@
     vi: giới hạn định lượng
   forms:
     en: [limits of quantification]
-  home: A3/03-the-smallest-amount
+  home: A3/03-the-smallest-amount/04-what-to-write
   prerequisites: [detection-limit]
 - id: diffraction-grating
   term:
@@ -678,7 +678,7 @@
     vi: cách tử
   forms:
     en: [diffraction gratings, grating, gratings]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/01-waves-in-step
   prerequisites: [photon]
 - id: slit
   term:
@@ -686,7 +686,7 @@
     vi: khe
   forms:
     en: [slits]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/03-the-slit
   prerequisites: [diffraction-grating]
 - id: spectral-bandwidth
   term:
@@ -694,7 +694,7 @@
     vi: bề rộng dải phổ
   forms:
     en: [spectral bandwidths]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/03-the-slit
   prerequisites: [slit, diffraction-grating]
 - id: monochromator
   term:
@@ -702,7 +702,7 @@
     vi: bộ đơn sắc
   forms:
     en: [monochromators]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/05-the-same-parts-for-more-money
   prerequisites: [diffraction-grating, slit]
 - id: spectrometer
   term:
@@ -710,7 +710,7 @@
     vi: máy đo phổ
   forms:
     en: [spectrometers]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/05-the-same-parts-for-more-money
   prerequisites: [diffraction-grating, slit, detector]
 - id: quantum-yield
   term:
@@ -718,13 +718,13 @@
     vi: hiệu suất lượng tử
   forms:
     en: [quantum yields]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/02-light-on-loan
   prerequisites: [fluorescence, photon]
 - id: quenching
   term:
     en: quenching
     vi: sự dập tắt huỳnh quang
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, quantum-yield]
 - id: inner-filter-effect
   term:
@@ -732,7 +732,7 @@
     vi: hiệu ứng lọc nội
   forms:
     en: [inner filter effects]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, beer-lambert-law]
 - id: atomic-absorption-spectrometry
   term:
@@ -806,7 +806,7 @@
     vi: dung môi rửa giải
   forms:
     en: [eluents]
-  home: A3/08-paper-and-thin-layers
+  home: A3/08-paper-and-thin-layers/01-go-and-stop
   prerequisites: [mobile-phase]
 - id: gas-chromatography
   term:
@@ -860,19 +860,19 @@
     vi: máy đo phổ khối lượng
   forms:
     en: [mass spectrometers]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [molecular-ion, mass-resolving-power]
 - id: electron-ionization
   term:
     en: electron ionization
     vi: ion hoá bằng electron
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer, molecular-ion]
 - id: electrospray
   term:
     en: electrospray
     vi: phun điện tích
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: quadrupole
   term:
@@ -880,7 +880,7 @@
     vi: bộ lọc tứ cực
   forms:
     en: [quadrupoles]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/02-the-saddle-that-turns
   prerequisites: [mass-spectrometer]
 - id: time-of-flight
   term:
@@ -888,13 +888,13 @@
     vi: thời gian bay
   forms:
     en: [times of flight]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/03-a-race
   prerequisites: [mass-spectrometer]
 - id: vacuum
   term:
     en: vacuum
     vi: chân không
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: ion-selective-electrode
   term:

@@ -579,7 +579,7 @@
     vi: phản ứng cộng liên hợp
   forms:
     en: [conjugate additions]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/02-near-or-far
   prerequisites: [enone]
 - id: enone
   term:
@@ -587,7 +587,7 @@
     vi: enone
   forms:
     en: [enones]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/01-a-second-poor-carbon
   prerequisites: [conjugation, carbonyl-group]
 - id: electrophilic-aromatic-substitution
   term:
@@ -725,7 +725,7 @@
   term:
     en: isotopic labelling
     vi: phương pháp đánh dấu đồng vị
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/03-a-marked-atom
   prerequisites: [isotope]
 - id: crossover-experiment
   term:
@@ -733,7 +733,7 @@
     vi: thí nghiệm trao đổi chéo
   forms:
     en: [crossover experiments, crossover test, crossover tests]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/04-together-or-apart
   prerequisites: [isotopic-labelling, reaction-mechanism]
 - id: microscopic-reversibility
   term:
@@ -741,7 +741,7 @@
     vi: tính thuận nghịch vi mô
   forms:
     en: [principle of microscopic reversibility]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/05-the-way-back
   prerequisites: [transition-state, chemical-equilibrium]
 - id: bond-dissociation-energy
   term:
@@ -773,7 +773,7 @@
     vi: hiệu ứng san bằng của dung môi
   forms:
     en: [levelling]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/01-what-water-hides
   prerequisites: [acid-constant]
 - id: acidity-function
   term:
@@ -781,7 +781,7 @@
     vi: hàm acid
   forms:
     en: [acidity functions]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acid-constant, ph]
 - id: superacid
   term:
@@ -789,7 +789,7 @@
     vi: siêu acid
   forms:
     en: [superacids]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acidity-function]
 - id: gas-phase-acidity
   term:
@@ -797,13 +797,13 @@
     vi: độ acid trong pha khí
   forms:
     en: [gas-phase acidities]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/03-one-proton-in-the-vacuum
   prerequisites: [acid-constant, enthalpy-of-formation]
 - id: saturation-kinetics
   term:
     en: saturation kinetics
     vi: động học bão hoà
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/02-the-bend
   prerequisites: [pre-equilibrium, rate-law]
 - id: common-ion-rate-depression
   term:
@@ -811,7 +811,7 @@
     vi: sự giảm tốc độ do ion chung
   forms:
     en: [common ion effect on the rate]
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/04-the-common-ion
   prerequisites: [steady-state-approximation, carbocation]
 - id: volume-of-activation
   term:

@@ -1,0 +1,57 @@
+# A3, chapter 3. A hundred sets of blanks from a bell curve with a standard deviation of 2 counts. The limit of a set is 2 t s/b with b = 4 counts for one
+# microgram in a litre, its own s, and the factor t of Student for 5 percent on one side. The chance comes from the generator x = 48271 x mod
+# 2147483647 and the method of Box and Muller, so a drawing always looks the same. The checks were computed in Python, where each number of the generator
+# comes from a power and t from an integral after Simpson. The still picture is factor-for-few-blanks in figs/A3/a3-03-amount.py.
+inputs:
+  - key: n
+    label: {en: "Blanks in each set", vi: "Số mẫu trắng trong mỗi bộ"}
+    min: 5
+    max: 50
+    step: 1
+    start: 7
+  - key: drawing
+    label: {en: "Drawing", vi: "Lần rút"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: factor
+    label: {en: "Factor t", vi: "Hệ số t"}
+    unit: ""
+    digits: 3
+  - key: low
+    label: {en: "Lowest of the hundred limits", vi: "Giới hạn thấp nhất trong một trăm"}
+    unit: "µg/L"
+    digits: 2
+  - key: high
+    label: {en: "Highest of the hundred limits", vi: "Giới hạn cao nhất trong một trăm"}
+    unit: "µg/L"
+    digits: 2
+say:
+  three:
+    en: "The highest limit is more than three times the lowest one."
+    vi: "Giới hạn cao nhất lớn hơn ba lần giới hạn thấp nhất."
+  two:
+    en: "The highest limit is more than twice the lowest one."
+    vi: "Giới hạn cao nhất lớn hơn hai lần giới hạn thấp nhất."
+  near:
+    en: "The highest limit is less than twice the lowest one."
+    vi: "Giới hạn cao nhất chưa đến hai lần giới hạn thấp nhất."
+checks:
+  - in: {n: 5, drawing: 1}
+    out: {factor: 2.131846786327, low: 0.8732604776322, high: 4.442186876959, say: three}
+  - in: {n: 7, drawing: 1}
+    out: {factor: 1.943180280515, low: 0.7532908255234, high: 3.50111027719, say: three}
+  - in: {n: 10, drawing: 1}
+    out: {factor: 1.833112932656, low: 0.9109160196711, high: 3.274869819822, say: three}
+  - in: {n: 20, drawing: 1}
+    out: {factor: 1.729132811521, low: 1.045092528664, high: 2.519950141808, say: two}
+  - in: {n: 50, drawing: 1}
+    out: {factor: 1.676550892617, low: 1.334865786688, high: 2.023445710414, say: near}
+  - in: {n: 8, drawing: 3}
+    out: {factor: 1.89457860509, low: 0.8652149507915, high: 3.345213941805, say: three}
+  - in: {n: 21, drawing: 10}
+    out: {factor: 1.724718242921, low: 1.074179975699, high: 2.269690507215, say: two}
+  - in: {n: 50, drawing: 7}
+    out: {factor: 1.676550892617, low: 1.252224494758, high: 2.020068944533, say: near}

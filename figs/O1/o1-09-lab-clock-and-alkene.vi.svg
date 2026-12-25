@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o1-09-lab-clock-and-alkene from figs/O1/o1-09-lab-clock-and-alkene.py, function clock_and_alkene; fig:eli-lab-clock -->
-<metadata id="m3-figure">{"name": "o1-09-lab-clock-and-alkene", "source": "figs/O1/o1-09-lab-clock-and-alkene.py", "function": "clock_and_alkene", "labels": ["fig:eli-lab-clock"], "sha256": "e1c7401ad9f6b70f52d4b8d9209f79e4360f0ef9d97eac8f05f4cb93c50a26b8", "kind": "graph", "sidecar": "0f3c9056e08548c9c8516254e9a19591966ff23dac80915f8845082b2341857b", "alt": "Two graphs of the share of alkene in percent for four amounts of ethoxide. 2-Bromo-2-methylbutane: found 36, 46, 56 and 98; foretold 40, 56 and 89 for the last three. 2-Bromo-2-methylpropane: found 19, 26, 46 and 91; foretold 30, 43 and 89."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-lab-clock-and-alkene", "source": "figs/O1/o1-09-lab-clock-and-alkene.py", "function": "clock_and_alkene", "labels": ["fig:eli-lab-clock"], "sha256": "90e8ed2383e6bee3b7ede77d81988e97b3dcf1f370e25c74e62b81b6e39a0669", "kind": "graph", "sidecar": "0f3c9056e08548c9c8516254e9a19591966ff23dac80915f8845082b2341857b", "alt": "Two graphs of the share of alkene in percent for four amounts of ethoxide. 2-Bromo-2-methylbutane: found 36, 46, 56 and 98; foretold 40, 56 and 89 for the last three. 2-Bromo-2-methylpropane: found 19, 26, 46 and 91; foretold 30, 43 and 89."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 # T1, chapter 9. Two readings give the loss of a chimney. The still picture is figs/T1/t1-09-chimney-slider.py.
 inputs:
   - key: oxygen
-    label: {en: "Oxygen in the dry smoke, percent", vi: "Oxy trong khói khô, phần trăm"}
+    label: {en: "Oxygen in the dry smoke, percent", vi: "Oxygen trong khói khô, phần trăm"}
     min: 2
     max: 10
     step: 0.5

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o2-14-error-peptide-turns-freely from figs/O2/o2-14-error-peptide-turns-freely.py, function two_turns; fig:ser-error-turn -->
-<metadata id="m3-figure">{"name": "o2-14-error-peptide-turns-freely", "source": "figs/O2/o2-14-error-peptide-turns-freely.py", "function": "two_turns", "labels": ["fig:ser-error-turn"], "sha256": "0d4264cd9ca8c276f873579401242ef7047f621866c823b8eee732c0e04f2538", "kind": "molecule-3d", "alt": "Left, with a red cross: one flat link is turned at the bond between C=O and nitrogen, and its pale plate is broken along this bond into two halves. Right, with a green hook: two whole plates meet at a brown carbon atom with a side chain, and the arrow of the turn goes round a bond of this carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-error-peptide-turns-freely", "source": "figs/O2/o2-14-error-peptide-turns-freely.py", "function": "two_turns", "labels": ["fig:ser-error-turn"], "sha256": "e036d7d9e262ca5ea6a774aa69b6ced3f62108b03f6bed2f10144ed2fa6b8ebf", "kind": "molecule-3d", "alt": "Left, with a red cross: one flat link is turned at the bond between C=O and nitrogen, and its pale plate is broken along this bond into two halves. Right, with a green hook: two whole plates meet at a brown carbon atom with a side chain, and the arrow of the turn goes round a bond of this carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
