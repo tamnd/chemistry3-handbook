@@ -11,3 +11,5 @@ doi: 10.1021/ci00057a005
 accessed: 2026-12-23
 open: false
 note: We read the title and the data of the paper in the record of Crossref, and not the paper. The rules in the book come from the OpenSMILES specification.
+uses:
+  F5/11: "Who made SMILES, and when."

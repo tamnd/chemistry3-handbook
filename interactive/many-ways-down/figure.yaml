@@ -1,0 +1,92 @@
+# F7, chapter 12. An octahedron with one, two or three ligands of another kind. The still picture is figs/F7/f7-12-many-ways-down.py.
+# The moves are counted among 48, and the ways among all choices of the places. After the last way the first one comes again.
+uses: space
+inputs:
+  - key: set
+    label: {en: "Other ligands (1 one, 2 opposite pair, 3 neighbors, 4 three at a face, 5 three in a row)", vi: "Phối tử khác (1 một, 2 cặp đối nhau, 3 cặp cạnh nhau, 4 ba ở một mặt, 5 ba thành hàng)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: way
+    label: {en: "Way", vi: "Cách"}
+    min: 1
+    max: 12
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: left
+    label: {en: "Moves that are left, of 48", vi: "Số phép còn lại, trong 48"}
+    digits: 0
+  - key: ways
+    label: {en: "Ways", vi: "Số cách"}
+    digits: 0
+say:
+  one:
+    en: "Any of the six places can have the other ligand."
+    vi: "Phối tử khác có thể ở bất kỳ chỗ nào trong sáu chỗ."
+  opposite:
+    en: "The two lie on one of the three axes."
+    vi: "Hai phối tử nằm trên một trong ba trục."
+  neighbors:
+    en: "The two lie at the ends of one of the twelve edges."
+    vi: "Hai phối tử nằm ở hai đầu của một trong mười hai cạnh."
+  face:
+    en: "The three lie at one of the eight faces."
+    vi: "Ba phối tử nằm ở một trong tám mặt."
+  row:
+    en: "Two are opposite, and the third one is a neighbor of both."
+    vi: "Hai phối tử đối nhau, và phối tử thứ ba nằm cạnh cả hai."
+checks:
+  - in: {set: 1, way: 1, turn: 0, tilt: 0}
+    out: {left: 8, ways: 6, say: one}
+  - in: {set: 1, way: 2, turn: 0, tilt: 0}
+    out: {left: 8, ways: 6, say: one}
+  - in: {set: 1, way: 7, turn: 0, tilt: 0}
+    out: {left: 8, ways: 6, say: one}
+  - in: {set: 1, way: 12, turn: 0, tilt: 0}
+    out: {left: 8, ways: 6, say: one}
+  - in: {set: 2, way: 1, turn: 0, tilt: 0}
+    out: {left: 16, ways: 3, say: opposite}
+  - in: {set: 2, way: 2, turn: 0, tilt: 0}
+    out: {left: 16, ways: 3, say: opposite}
+  - in: {set: 2, way: 7, turn: 0, tilt: 0}
+    out: {left: 16, ways: 3, say: opposite}
+  - in: {set: 2, way: 12, turn: 0, tilt: 0}
+    out: {left: 16, ways: 3, say: opposite}
+  - in: {set: 3, way: 1, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: neighbors}
+  - in: {set: 3, way: 2, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: neighbors}
+  - in: {set: 3, way: 7, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: neighbors}
+  - in: {set: 3, way: 12, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: neighbors}
+  - in: {set: 4, way: 1, turn: 0, tilt: 0}
+    out: {left: 6, ways: 8, say: face}
+  - in: {set: 4, way: 2, turn: 0, tilt: 0}
+    out: {left: 6, ways: 8, say: face}
+  - in: {set: 4, way: 7, turn: 0, tilt: 0}
+    out: {left: 6, ways: 8, say: face}
+  - in: {set: 4, way: 12, turn: 0, tilt: 0}
+    out: {left: 6, ways: 8, say: face}
+  - in: {set: 5, way: 1, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: row}
+  - in: {set: 5, way: 2, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: row}
+  - in: {set: 5, way: 7, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: row}
+  - in: {set: 5, way: 12, turn: 0, tilt: 0}
+    out: {left: 4, ways: 12, say: row}
