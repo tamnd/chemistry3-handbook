@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t1-04-check-more-air from figs/T1/t1-04-check-more-air.py, function way; fig:rxb-check-more-air -->
-<metadata id="m3-figure">{"name": "t1-04-check-more-air", "source": "figs/T1/t1-04-check-more-air.py", "function": "way", "labels": ["fig:rxb-check-more-air"], "sha256": "1e825ea5e0c4478cc2576370e75920c9ec77fe8e6afd915c79d75846ac972b67", "kind": "drawing", "alt": "Two boilers that look the same, each with a flame, a chimney and a meter on the chimney. The first meter shows 2 percent of oxygen in the dry gas, the second one 8 percent. An arrow of air with a question mark goes into each boiler."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-check-more-air", "source": "figs/T1/t1-04-check-more-air.py", "function": "way", "labels": ["fig:rxb-check-more-air"], "sha256": "7ab5a25f6e600f39ac4da1122157b63b96bb2d4c1aad2a4f11439d78ecae271b", "kind": "drawing", "alt": "Two boilers that look the same, each with a flame, a chimney and a meter on the chimney. The first meter shows 2 percent of oxygen in the dry gas, the second one 8 percent. An arrow of air with a question mark goes into each boiler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,13 +85,13 @@
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 354.36 -56.89 L 355.18 -56.78 L 355.98 -56.44 L 356.66 -55.93 L 357.17 -55.25 L 357.48 -54.48 L 357.6 -53.63 L 357.6 -22.28 L 357.48 -21.43 L 357.17 -20.67 L 356.66 -19.98 L 355.98 -19.48 L 355.18 -19.14 L 354.36 -19.02 L 304.07 -19.02 L 303.22 -19.14 L 302.43 -19.48 L 301.78 -19.98 L 301.27 -20.67 L 300.93 -21.43 L 300.82 -22.28 L 300.82 -53.63 L 300.93 -54.48 L 301.27 -55.25 L 301.78 -55.93 L 302.43 -56.44 L 303.22 -56.78 L 304.07 -56.89 Z M 354.36 -56.89 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="17.404" y="114.145"/>
-<use xlink:href="#glyph-0-1" x="21.492" y="114.145"/>
-<use xlink:href="#glyph-0-2" x="23.916" y="114.145"/>
-<use xlink:href="#glyph-0-3" x="27.243" y="114.145"/>
+<use xlink:href="#glyph-0-0" x="17.404" y="95.256"/>
+<use xlink:href="#glyph-0-1" x="21.492" y="95.256"/>
+<use xlink:href="#glyph-0-2" x="23.916" y="95.256"/>
+<use xlink:href="#glyph-0-3" x="27.243" y="95.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="32.332" y="114.145"/>
+<use xlink:href="#glyph-0-4" x="32.332" y="95.256"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="133.885" y="43.257"/>
@@ -120,13 +120,13 @@
 <use xlink:href="#glyph-0-7" x="158.619" y="77.724"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="198.123" y="114.145"/>
-<use xlink:href="#glyph-0-1" x="202.21" y="114.145"/>
-<use xlink:href="#glyph-0-2" x="204.634" y="114.145"/>
-<use xlink:href="#glyph-0-3" x="207.962" y="114.145"/>
+<use xlink:href="#glyph-0-0" x="198.123" y="95.256"/>
+<use xlink:href="#glyph-0-1" x="202.21" y="95.256"/>
+<use xlink:href="#glyph-0-2" x="204.634" y="95.256"/>
+<use xlink:href="#glyph-0-3" x="207.962" y="95.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="213.051" y="114.145"/>
+<use xlink:href="#glyph-0-4" x="213.051" y="95.256"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="314.604" y="43.257"/>

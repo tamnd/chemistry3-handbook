@@ -9,7 +9,7 @@ inputs:
     start: 1
 readout:
   - key: shown
-    label: {en: "The scale shows", vi: "Cân chỉ"}
+    label: {en: "The scale shows", vi: "Cân hiện"}
     unit: "g"
     digits: 1
   - key: low
@@ -23,13 +23,13 @@ readout:
 say:
   blind:
     en: "The scale shows 0.0 g. It does not see so few grains, and the bag can have any number above {low}."
-    vi: "Cân chỉ 0,0 g. Ít hạt như vậy thì cân không thấy được, và túi có thể có bất kì số hạt nào trên {low}."
+    vi: "Cân hiện 0,0 g. Ít hạt như vậy thì cân không thấy được, và túi có thể có bất kì số hạt nào trên {low}."
   wide:
     en: "The scale sees the grains, but its step is large beside {shown} g. The band is wide."
-    vi: "Cân đã thấy các hạt, nhưng bước của cân lớn so với {shown} g. Dải số hạt còn rộng."
+    vi: "Cân đã thấy các hạt, nhưng độ chia của cân lớn so với {shown} g. Dải số hạt còn rộng."
   good:
     en: "Now the step of the scale is small beside {shown} g. The band is narrow, and 50,000 is inside."
-    vi: "Bây giờ bước của cân nhỏ so với {shown} g. Dải số hạt hẹp, và 50.000 nằm trong dải."
+    vi: "Bây giờ độ chia của cân nhỏ so với {shown} g. Dải số hạt hẹp, và 50 000 nằm trong dải."
 # By hand: 10 grains show 0.2 g, so 10 000/0.25 = 40 000 and 10 000/0.15 = 66 667; 100 grains show 2.0 g: 48 780 and 51 282.
 # 1 grain shows 0.0 g: at least 1000/0.05 = 20 000, and no upper end. 40 grains show 0.8 g: 40 000/0.85 = 47 059, 40 000/0.75 = 53 333.
 checks:
