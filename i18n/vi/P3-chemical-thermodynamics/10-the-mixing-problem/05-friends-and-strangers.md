@@ -1,7 +1,7 @@
 ---
 title: Người quen và kẻ lạ
 source: content/P3-chemical-thermodynamics/10-the-mixing-problem/05-friends-and-strangers.md
-source_hash: fc792d00
+source_hash: dd15e480
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Khi $\Omega$ đủ lớn, đường cong có một cái bướu (@fig:mix-two-va
 
 Vì sao phải là tiếp tuyến, và vì sao chung một tiếp tuyến? Hai đầu của một tiếp tuyến với đường cong này là hai giá trị $\mu - \mu^*$, đếm từ chất lỏng tinh khiết (Chương 7 đã làm thế với thể tích, và hình vẽ ấy dùng được cả ở đây). Hai lớp có chung một tiếp tuyến nghĩa là A có cùng một $\mu$ ở hai lớp, và B cũng vậy. Đó là điều kiện để xét chung không có gì thay đổi. Nếu bạn chỉ nếm được $\mu$ mà không nếm được gì khác thì bạn không phân biệt nổi hai lớp.
 
-::: derivation der:mix-parting (Khi nào cái bướu xuất hiện?) {lean="none: một phép tính với đạo hàm bậc hai của một hàm số"}
+::: derivation der:mix-parting (Khi nào cái bướu xuất hiện?)
 Ta tìm $\Omega$ nhỏ nhất làm ra hai lớp. Ta viết $x$ thay cho $x_\mathrm{A}$ và $1 - x$ thay cho $x_\mathrm{B}$.
 
 *Bước 1. Một đường cong có bướu thì có chỗ cong xuống.* Đường không có bướu thì ở đâu cũng cong lên. Vậy hãy xem dấu của đạo hàm bậc hai.
@@ -102,6 +102,10 @@ $$ \Omega > 2RT. $$ {#eq:mix-hump}
 $$ T_\mathrm{c} = \frac{\Omega}{2R}. $$ {#eq:mix-critical}
 
 *Kiểm tra dấu.* Một $\Omega$ âm không bao giờ lớn hơn $2RT$ được. Những chất lỏng hút nhau mạnh hơn hút chính mình thì luôn trộn được, và một cặp lí tưởng cũng thế.
+:::
+
+::: lean der:mix-parting
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra ranh giới từ cả hai phía. Với $\Omega \leq 2RT$, đường cong cong lên suốt từ đầu này đến đầu kia. Với $\Omega > 2RT$ thì không, dù chênh lệch nhỏ đến đâu. Cũng chứng minh ấy cho @eq:mix-critical. Hai chất lỏng thật có theo mô hình dung dịch chính quy hay không, chỉ thí nghiệm mới nói được.
 :::
 
 Đường cong giống nhau ở hai bên điểm giữa, nên tiếp tuyến chung nằm ngang, và hai lớp ở đáy của hai thung lũng. Ở đó độ dốc trong @eq:mix-first-slope bằng không. @fig:mix-parting-with-temperature cho kết quả ở mọi nhiệt độ: một vùng mà trong đó một chất lỏng thành hai. Ở trong vùng này, cuối cùng cốc nào cũng tách, và hai lớp có thành phần ở hai mép của vùng. Gần mép, một giọt đầu tiên của lớp mới phải hình thành thì mới có chuyện xảy ra, và có khi phải chờ lâu. Muốn biết "mỗi lớp có bao nhiêu" thì dùng quy tắc đòn bẩy, và Tập P18 dùng nó ở mọi trang.

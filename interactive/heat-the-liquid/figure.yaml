@@ -1,0 +1,42 @@
+# P6, chapter 11. The pair distribution function of a model of liquid argon from 100 to 140 K. The densities are those of argon beside its
+# vapour in the NIST Chemistry WebBook, all else is counted by a program (data/P6/counted-liquids). The still picture is
+# figs/P6/p6-11-heat-the-liquid.py.
+inputs:
+  - key: T
+    label: {en: "Temperature (K)", vi: "Nhiệt độ (K)"}
+    min: 100
+    max: 140
+    step: 10
+    start: 100
+readout:
+  - key: rho
+    label: {en: "Atoms in 1 nm³, measured", vi: "Số nguyên tử trong 1 nm³, đo được"}
+    unit: ""
+    digits: 1
+  - key: top
+    label: {en: "Height of the first peak", vi: "Độ cao đỉnh thứ nhất"}
+    unit: ""
+    digits: 2
+  - key: near
+    label: {en: "Neighbours up to 0.535 nm", vi: "Số nguyên tử lân cận trong 0,535 nm"}
+    unit: ""
+    digits: 1
+say:
+  cold:
+    en: "A dense liquid. An atom has about twelve neighbours, and three hills can be seen."
+    vi: "Một chất lỏng đặc. Mỗi nguyên tử có khoảng mười hai nguyên tử lân cận, và thấy được ba đỉnh."
+  warm:
+    en: "The first peak gets lower, but it stays at its place. The neighbours are not farther away. There are fewer of them."
+    vi: "Đỉnh thứ nhất thấp đi nhưng vẫn ở chỗ cũ. Các nguyên tử lân cận không xa hơn. Chúng chỉ ít đi."
+  hot:
+    en: "Nine neighbours in place of twelve. The liquid has holes, and the farther hills are nearly gone."
+    vi: "Chín nguyên tử lân cận thay vì mười hai. Chất lỏng có nhiều chỗ trống, và các đỉnh ở xa gần như biến mất."
+# A second way: the neighbours are the sum of 4 pi r r rho g(r) over the shells of 0.01 nm up to 0.535 nm, done in Python with the
+# four digits of the table. The table of the chapter has the same numbers.
+checks:
+  - in: {T: 100}
+    out: {rho: 19.804, top: 2.864, near: 12.335033, say: cold}
+  - in: {T: 120}
+    out: {rho: 17.529, top: 2.475, near: 11.058859, say: warm}
+  - in: {T: 140}
+    out: {rho: 14.226, top: 2.144, near: 8.993934, say: hot}
