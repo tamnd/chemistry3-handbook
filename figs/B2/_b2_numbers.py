@@ -26,7 +26,7 @@ STEPS = [(("glucose", "ATP"), ("G6P", "ADP"), -16.7, 1), (("G6P",), ("F6P",), 1.
 # Table D: standard redox potentials at pH 7 in V, and the electrons of the pair. Those of ubiquinone and of cytochrome c are open in the plan
 LADDER = {"acetate / acetaldehyde": (-0.58, 2), "H+ / H2": (-0.41, 2), "NADP+ / NADPH": (-0.320, 2), "NAD+ / NADH": (-0.320, 2), "FAD / FADH2": (-0.22, 2),
           "pyruvate / lactate": (-0.19, 2), "oxaloacetate / malate": (-0.17, 2), "fumarate / succinate": (0.03, 2), "ubiquinone / QH2": (0.045, 2),
-          "cytochrome c": (0.254, 1), "O2 / H2O2": (0.30, 2), "O2 / H2O": (0.82, 4), "P680+ / P680": (1.0, 1)}
+          "cytochrome c": (0.254, 1), "O2 / H2O2": (0.30, 2), "O2 / H2O": (0.82, 4), "P680+ / P680": (1.3, 1)}
 
 # Table E: one glucose. Carriers in the order NADH outside, NADH inside, QH2; ATP or GTP made at once
 GLUCOSE_H, GLUCOSE_G = -2803.0, -2878.0
