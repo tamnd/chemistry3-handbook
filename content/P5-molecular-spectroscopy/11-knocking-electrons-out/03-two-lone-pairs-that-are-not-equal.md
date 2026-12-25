@@ -69,10 +69,6 @@ Read it with the three questions.
 For @chk:pes-lone-or-bonding. Three invented bands with their steps.
 :::
 
-::: answer chk:pes-lone-or-bonding
-*Band 1:* one line holds nearly everything, and the step is 0.25 eV as in the molecule. This was a lone pair. *Band 2:* a long row with a smaller step of 0.19 eV. The spring of the ion is softer, so the electron was bonding. *Band 3:* a row again, but its step is 0.29 eV. The spring of the ion is stiffer, so the electron worked against the bond. The length of the row is no witness for this difference. The step is.
-:::
-
 ## What you can say about water now {#sec:pes-water-summary}
 
 A drawing with dots says: two lone pairs, two bonds. The spectrum says: four prices, 12.6, 14.8, 18.7 and 32.4 eV [@marie2024]. All eight outer electrons are held differently, two and two. The drawing is not refuted by this. It was asked a question for which it was not made.

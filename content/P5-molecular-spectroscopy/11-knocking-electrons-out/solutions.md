@@ -2,6 +2,30 @@
 title: Solutions
 ---
 
+## Check yourself
+
+::: answer chk:pes-other-lamp
+At 25.23, 24.11 and 22.06 eV on the first axis. All three have moved by the same 19.59 eV. On the axis of the missing energy nothing has moved. So a printed spectrum has the missing energy on its axis, and then two laboratories with two lamps can compare their pictures.
+:::
+
+::: answer chk:pes-axis
+The first electron of argon costs 15.76 eV, and no line stands there. But $21.22 - 15.76 = 5.46$ is there. So the axis is the energy of motion. The electrons that were held weakly are at the right end, where the motion is large. And the *right* line of the two belongs to the lower price.
+:::
+
+::: answer chk:pes-which-orbital
+The long row, at 16.5 eV and more, belongs to $\pi$. This electron was bonding, and without it the bond is 11.5 pm longer. The first electron leaves at 14.01 eV, and 96 % of its band is in the first line. It did little for the length. It is the lone pair at the carbon end, the $\sigma$ on top of the ladder. The third band has 69 % in its first line. It belongs to the next $\sigma$ below.
+:::
+
+::: answer chk:pes-lone-or-bonding
+*Band 1:* one line holds nearly everything, and the step is 0.25 eV as in the molecule. This was a lone pair. *Band 2:* a long row with a smaller step of 0.19 eV. The spring of the ion is softer, so the electron was bonding. *Band 3:* a row again, but its step is 0.29 eV. The spring of the ion is stiffer, so the electron worked against the bond. The length of the row is no witness for this difference. The step is.
+:::
+
+::: answer chk:pes-what-was-measured
+Sentences 2 and 5. In sentence 2 the $\sigma$ orbital was "seen". Electrons were counted, and the orbital was used to name the band. In sentence 5 there are "no deeper electrons", but the photon had only 21.22 eV, and what costs more stays silent. The three others are a price, a difference of two lines, and an ion whose vibration was read from these lines.
+:::
+
+## Problems
+
 ::: solution exr:pes-three-prices
 *(a)* $21.22 - 9.15 = 12.07$ eV, $21.22 - 5.12 = 16.10$ eV and $21.22 - 3.05 = 18.17$ eV.
 
@@ -96,6 +120,10 @@ title: Solutions
 Sentences 2, 3 and 5 are wrong. *(2)* "The second band comes from electrons that left the $\pi$ orbital. The instrument measured their motion." *(3)* "Its lines have nearly equal distances because the *ion* swings after the electron has left, and its steps are nearly equal." *(5)* "Electrons that cost more than 21.2 eV do not appear with this lamp." Sentence 1 is right. Sentence 4 is right too, if you add that this is the adiabatic price.
 :::
 
+::: hint exr:pes-recoil
+Before the jump the molecule is at rest. What must the two momenta add up to after it? Then write the energy of motion as $p^2/(2m)$.
+:::
+
 ::: solution exr:pes-recoil
 *(a)* At rest before means that the two momenta are equal and opposite after the jump: $p$ for both. The energy of motion is $p^2/(2m)$. So $E_\mathrm{ion}/E_\mathrm{kin} = m_\mathrm{e}/M$.
 
@@ -106,6 +134,10 @@ Sentences 2, 3 and 5 are wrong. *(2)* "The second band comes from electrons that
 *(d)* The lightest molecule has the largest part. For hydrogen, with 5.79 eV and 2.016 u, it is 1.6 meV, still below the resolution. For 1200 eV from nitrogen it is 24 meV. With fast electrons a good instrument has to count it.
 :::
 
+::: hint exr:pes-price-and-level
+For (a) divide the price by minus the level. For (c) compare two differences and ask what both levels leave out in the same way.
+:::
+
 ::: solution exr:pes-price-and-level
 *(a)* 0.885, 0.969, 0.941 and 0.918, from the deepest to the highest.
 
@@ -114,6 +146,10 @@ Sentences 2, 3 and 5 are wrong. *(2)* "The second band comes from electrons that
 *(c)* 2.2 eV against 1.99 eV. Both levels miss the closing up of the other electrons by about the same amount, 0.9 and 1.1 eV. In the difference most of this falls out.
 
 *(d)* The other electrons close up more when an inner electron leaves. And at this depth a second electron can be lifted at the same time, so one orbital has more than one signal, and a single price is a poor summary.
+:::
+
+::: hint exr:pes-two-spectra
+Count the kinds of neighbours of each carbon atom. How many different carbon atoms does each of the two molecules have?
 :::
 
 ::: solution exr:pes-two-spectra

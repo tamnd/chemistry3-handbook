@@ -82,10 +82,6 @@ Three photons and the same molecule. The arrow of the photon gets longer, and th
 A second lamp has photons of 40.81 eV. Where do the three groups of nitrogen come now on an axis of $E_\mathrm{kin}$? And where on an axis of the missing energy?
 :::
 
-::: answer chk:pes-other-lamp
-At 25.23, 24.11 and 22.06 eV on the first axis. All three have moved by the same 19.59 eV. On the axis of the missing energy nothing has moved. So a printed spectrum has the missing energy on its axis, and then two laboratories with two lamps can compare their pictures.
-:::
-
 ## Read the axis first {#sec:pes-axis}
 
 Here is the place where most mistakes in this chapter can start. A printed photoelectron spectrum has two possible axes, and they run against each other. Where $E_\mathrm{kin}$ is large, the missing energy is small. Many books also let the missing energy grow to the *left*, so that fast electrons stand on the right. In this chapter the missing energy grows to the right, and each axis carries its name.
@@ -102,10 +98,6 @@ A safe way through any such picture has three steps.
 
 ::: figure fig:pes-check-axis {fig=p5-11-check-label-the-axis width=1}
 For @chk:pes-axis. The two lines of argon as a drawing. The places are calculated from the prices 15.76 and 15.94 eV [@kramida2024], and the heights are drawn as 2 to 1.
-:::
-
-::: answer chk:pes-axis
-The first electron of argon costs 15.76 eV, and no line stands there. But $21.22 - 15.76 = 5.46$ is there. So the axis is the energy of motion. The electrons that were held weakly are at the right end, where the motion is large. And the *right* line of the two belongs to the lower price.
 :::
 
 What have you gained? You can turn the picture round in your head, and you can check it with one number that you know. In the next section the lines stop being single.

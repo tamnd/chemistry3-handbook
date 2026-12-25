@@ -82,8 +82,4 @@ This is no weakness. The name $\pi$ told you that the row would be long, and it 
 For @chk:pes-what-was-measured. Five sentences about one spectrum of nitrogen.
 :::
 
-::: answer chk:pes-what-was-measured
-Sentences 2 and 5. In sentence 2 the $\sigma$ orbital was "seen". Electrons were counted, and the orbital was used to name the band. In sentence 5 there are "no deeper electrons", but the photon had only 21.22 eV, and what costs more stays silent. The three others are a price, a difference of two lines, and an ion whose vibration was read from these lines.
-:::
-
 Now you know the way from the coin to the job, and you know where it ends. The next two pages are for your own hands: thirty electrons on cards, and the ion of nitrogen from a table.

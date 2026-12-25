@@ -122,8 +122,4 @@ The molecule has ten outer electrons, as nitrogen has. Which band belongs to the
 For @chk:pes-which-orbital. Three bands of carbon monoxide. The places are calculated from the constants of the ion [@krupenie1966], and the heights are the shares of the lines, computed in the same report.
 :::
 
-::: answer chk:pes-which-orbital
-The long row, at 16.5 eV and more, belongs to $\pi$. This electron was bonding, and without it the bond is 11.5 pm longer. The first electron leaves at 14.01 eV, and 96 % of its band is in the first line. It did little for the length. It is the lone pair at the carbon end, the $\sigma$ on top of the ladder. The third band has 69 % in its first line. It belongs to the next $\sigma$ below.
-:::
-
 You have now read a spectrum without being told the names. It took three questions: where is it, how long is its row, and how large are its steps.
