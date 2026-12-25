@@ -1,0 +1,13 @@
+key: xu2019
+type: article
+authors: [R. Xu, P. Zhang, H. Wang, X. Chen, J. Xiong, J. Su, P. Chen, Z. Zhang]
+title: "Structure and Properties of a Metallocene Polypropylene Resin with Low Melting Temperature for Melt Spinning Fiber Application"
+journal: "Polymers"
+volume: "11"
+pages: "729"
+year: 2019
+doi: "10.3390/polym11040729"
+open: true
+note: "Read in part: Tables 1 and 2 and the text about them. CC BY 4.0."
+uses:
+  M1/11: "Three samples with few errors, and the one with the fewest melts first."
