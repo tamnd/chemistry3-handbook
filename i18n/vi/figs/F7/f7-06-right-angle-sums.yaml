@@ -1,0 +1,8 @@
+"sum": "tổng"
+"$\\mathrm{A_{1}}\\ \\text{with}\\ \\mathrm{A_{2}}$": "$\\mathrm{A_{1}}\\ \\text{với}\\ \\mathrm{A_{2}}$"
+"$\\mathrm{A_{1}}\\ \\text{with}\\ \\mathrm{E}$": "$\\mathrm{A_{1}}\\ \\text{với}\\ \\mathrm{E}$"
+"$\\mathrm{A_{2}}\\ \\text{with}\\ \\mathrm{E}$": "$\\mathrm{A_{2}}\\ \\text{với}\\ \\mathrm{E}$"
+"$\\mathrm{A_{1}}\\ \\text{with}\\ \\text{itself}$": "$\\mathrm{A_{1}}\\ \\text{với}\\ \\text{chính nó}$"
+"$\\mathrm{A_{2}}\\ \\text{with}\\ \\text{itself}$": "$\\mathrm{A_{2}}\\ \\text{với}\\ \\text{chính nó}$"
+"$\\mathrm{E}\\ \\text{with}\\ \\text{itself}$": "$\\mathrm{E}\\ \\text{với}\\ \\text{chính nó}$"
+"A table with six lines. A1 with A2: 1 plus 2 minus 3 is 0. A1 with E: 2 minus 2 plus 0 is 0. A2 with E: 2 minus 2 plus 0 is 0. A1 with itself: 1 plus 2 plus 3 is 6. A2 with itself: 1 plus 2 plus 3 is 6. E with itself: 4 plus 2 plus 0 is 6.": "Một cái bảng có sáu hàng. A1 với A2: 1 cộng 2 trừ 3 bằng 0. A1 với E: 2 trừ 2 cộng 0 bằng 0. A2 với E: 2 trừ 2 cộng 0 bằng 0. A1 với chính nó: 1 cộng 2 cộng 3 bằng 6. A2 với chính nó: 1 cộng 2 cộng 3 bằng 6. E với chính nó: 4 cộng 2 cộng 0 bằng 6."

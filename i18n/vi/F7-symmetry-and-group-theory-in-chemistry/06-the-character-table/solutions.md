@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $\mathrm{B_g}$: một hướng, đảo ngược khi quay một bước quanh trục chính, chẵn đối với tâm. $\mathrm{A_2''}$: một hướng, đứng yên khi quay quanh trục chính, đảo ngược khi quay nửa vòng quanh trục ngang, và đảo ngược qua gương $\sigma_\mathrm{h}$. $\mathrm{T_{2g}}$: ba hướng, hàng thứ hai của loại này, chẵn. $\mathrm{E_u}$: hai hướng, lẻ.
 2. Không. Các chữ g và u cần có tâm, còn dấu phẩy chỉ dùng khi không có tâm.
 3. Các phép trộn hai chuyển động quay ấy với nhau. Chúng là một cặp và không được tách ra.
-4. Phân tử gập theo hai hướng vuông góc với nhau, và tần số như nhau. Chương trình đã xếp một phân tử thẳng vào viên gạch, và viên gạch đặt cho hai cái tên. Trong cái bảng đúng của nó, đó là một hàng có hai hướng.
+4. Phân tử uốn theo hai hướng vuông góc với nhau, và tần số như nhau. Chương trình đã xếp một phân tử thẳng vào viên gạch, và viên gạch đặt cho hai cái tên. Trong cái bảng đúng của nó, đó là một hàng có hai hướng.
 :::
 
 ## Những bước đầu tiên

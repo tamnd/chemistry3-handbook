@@ -1,0 +1,3 @@
+"sum 6": "tổng 6"
+"sum 0": "tổng 0"
+"Three lines of six bars, one bar for each move. In the row A1 all six bars go up by 1, and the sum is 6. In the row A2 three bars go up by 1 and three go down by 1, and the sum is 0. In the row E one bar goes up by 2, two go down by 1 and three are zero, and the sum is 0.": "Ba hàng, mỗi hàng sáu cột, mỗi cột cho một phép. Ở hàng A1, cả sáu cột đi lên 1, và tổng là 6. Ở hàng A2, ba cột đi lên 1 và ba cột đi xuống 1, và tổng là 0. Ở hàng E, một cột đi lên 2, hai cột đi xuống 1 và ba cột bằng không, và tổng là 0."

@@ -64,10 +64,10 @@ Chương trình của chúng tôi đã tính mọi đôi hàng của bảng này
 Ethene sống ở đó hoàn toàn chính đáng. Carbon dioxide thì không. Một phân tử thẳng có vô tận phép quay quanh trục của nó, và bảng của riêng nó có vô tận hàng (Chương 2). Nhiều chương trình tính phân tử không dùng được những nhóm vô tận. Chúng xếp phân tử thẳng vào viên gạch.
 
 ::: figure fig:chr-linear {fig=f7-06-linear-molecule-in-d2h width=1}
-Carbon dioxide trong bảng của một viên gạch. Nó có thể gập lên xuống, hoặc gập ra trước và ra sau. Viên gạch đặt cho hai chuyển động này hai cái tên, còn phân tử thì không thấy chúng khác gì nhau.
+Carbon dioxide trong bảng của một viên gạch. Nó có thể uốn lên xuống, hoặc uốn ra trước và ra sau. Viên gạch đặt cho hai chuyển động này hai cái tên, còn phân tử thì không thấy chúng khác gì nhau.
 :::
 
-Khi đó, chuyển động gập theo hướng $x$ được in là $\mathrm{B_{3u}}$, còn chuyển động gập theo hướng $y$ được in là $\mathrm{B_{2u}}$. Với một viên gạch thật, đó là hai chuyển động khác nhau với hai tần số khác nhau. Với carbon dioxide, phép quay 90° đưa chuyển động này thành chuyển động kia, nên chúng phải có cùng tần số. Khi một chương trình in hai cái tên ấy với cùng một con số, thì đó không phải là tình cờ và cũng không phải là lỗi. Cái bảng quá nhỏ so với phân tử.
+Khi đó, chuyển động uốn theo hướng $x$ được in là $\mathrm{B_{3u}}$, còn chuyển động uốn theo hướng $y$ được in là $\mathrm{B_{2u}}$. Với một viên gạch thật, đó là hai chuyển động khác nhau với hai tần số khác nhau. Với carbon dioxide, phép quay 90° đưa chuyển động này thành chuyển động kia, nên chúng phải có cùng tần số. Khi một chương trình in hai cái tên ấy với cùng một con số, thì đó không phải là tình cờ và cũng không phải là lỗi. Cái bảng quá nhỏ so với phân tử.
 
 ## Xem trục trước đã {#sec:chr-axes-first}
 
@@ -95,5 +95,5 @@ Sách này theo khuyến nghị ấy. Không phải cuốn sách nào và chươ
 1. Hãy đọc to các tên sau thành câu: $\mathrm{B_g}$, $\mathrm{A_2''}$, $\mathrm{T_{2g}}$, $\mathrm{E_u}$.
 2. Một cái bảng có thể cùng lúc có các hàng $\mathrm{A_{1g}}$ và $\mathrm{A_1'}$ không?
 3. Trong một cái bảng, bạn thấy $(R_x, R_y)$ ở hàng $\mathrm E$. Dấu ngoặc nói gì?
-4. Với ethyne, một phân tử thẳng, một chương trình in ra hai chuyển động gập là $\mathrm{B_{2g}}$ và $\mathrm{B_{3g}}$, cả hai có cùng tần số. Bạn nghĩ gì?
+4. Với ethyne, một phân tử thẳng, một chương trình in ra hai chuyển động uốn là $\mathrm{B_{2g}}$ và $\mathrm{B_{3g}}$, cả hai có cùng tần số. Bạn nghĩ gì?
 :::

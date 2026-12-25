@@ -1,0 +1,6 @@
+"$\\text{from}\\ \\mathrm{E}\\ \\text{to}\\ \\mathrm{A_{1}}$": "$\\text{từ}\\ \\mathrm{E}\\ \\text{đến}\\ \\mathrm{A_{1}}$"
+"mean over": "trung bình"
+"six moves": "của sáu phép"
+"$\\text{from}\\ \\mathrm{E}\\ \\text{to}\\ \\mathrm{E}$": "$\\text{từ}\\ \\mathrm{E}\\ \\text{đến}\\ \\mathrm{E}$"
+"$\\text{nothing is left}$": "$\\text{không còn gì}$"
+"Two lines. In the first a matrix with one row, 5 and 3, goes over the mean of six moves into 0 and 0. It stands between the pair E and the row A1. In the second a matrix with 5, 1, 2, 3 goes into 4, 0, 0, 4. It stands between the pair E and itself.": "Hai hàng. Ở hàng thứ nhất, một ma trận có một hàng, 5 và 3, qua trung bình của sáu phép thành 0 và 0. Nó đứng giữa cặp E và hàng A1. Ở hàng thứ hai, một ma trận có 5, 1, 2, 3 thành 4, 0, 0, 4. Nó đứng giữa cặp E và chính cặp ấy."

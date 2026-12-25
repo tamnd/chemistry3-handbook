@@ -64,6 +64,6 @@ Cho phần tự kiểm tra: bốn hình mẫu trên phân tử nước. Dấu c�
 ::: check chk:chr-water
 1. Mỗi hình mẫu trong @fig:chr-which-row thuộc hàng nào của nước?
 2. Ba mũi tên của trans-1,2-dichloroethene là $z$ (vuông góc với mặt phẳng), $x$ và $y$. Chúng ở các hàng g hay các hàng u? Bạn trả lời được cho cả ba cùng một lúc.
-3. Hydrogen peroxide, ở hình dạng gập thường gặp của nó, chỉ có các phép $E$ và $C_2$. Hãy viết bảng của nó.
+3. Hydrogen peroxide, ở hình dạng uốn thường gặp của nó, chỉ có các phép $E$ và $C_2$. Hãy viết bảng của nó.
 4. Có người viết một hàng 1; 1; 1; −1 cho nước. Dòng nào của bảng các phép không cho phép điều đó?
 :::
