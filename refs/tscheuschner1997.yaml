@@ -1,0 +1,13 @@
+key: tscheuschner1997
+type: preprint
+title: "Superconducting phase transitions in 2+1 dimensional quantum field theories modeling generalized polaronic interactions. I: Jahn-Teller inspired models"
+authors: [R. D. Tscheuschner]
+publisher: arXiv
+number: hep-th/9701046
+year: 1997
+url: https://arxiv.org/abs/hep-th/9701046
+accessed: 2026-12-24
+open: true
+note: "Only the part on the theorem of Jahn and Teller was read. It says that the first proof goes through the particular symmetries, and that Ruch and Schönhofer gave a more general one in 1965."
+uses:
+  F7/12: "How the first proof was done, and that there is a general one."
