@@ -1,0 +1,1 @@
+- Changed: The page budget of T2 comes from two built chapters: 577 pages, of which 498 are the twelve chapters, 46 the solutions, 3 the index and 30 the front and back matter.
