@@ -360,7 +360,7 @@
   term:
     en: weathering
     vi: phong hoá
-  home: E2/07-natural-water
+  home: E2/07-natural-water/03-water-eats-rock
   prerequisites: [acid, ion]
 - id: charge-balance
   term:
@@ -368,13 +368,13 @@
     vi: cân bằng điện tích của nước
   forms:
     en: [charge balance]
-  home: E2/07-natural-water
+  home: E2/07-natural-water/04-the-charges-must-balance
   prerequisites: [ion]
 - id: acid-rain
   term:
     en: acid rain
     vi: mưa acid
-  home: E2/07-natural-water
+  home: E2/07-natural-water/05-acid-rain-and-its-end
   prerequisites: [ph]
 - id: oxygen-demand
   term:
@@ -418,13 +418,13 @@
     vi: dạng tồn tại của kim loại trong tự nhiên
   forms:
     en: [forms of a metal in nature]
-  home: E2/10-metals
+  home: E2/10-metals/01-a-metal-has-forms
   prerequisites: [oxidation-number, speciation]
 - id: methylmercury
   term:
     en: methylmercury
     vi: methylmercury
-  home: E2/10-metals
+  home: E2/10-metals/02-minamata
   prerequisites: [metal-speciation]
 - id: persistent-organic-pollutant
   term:
@@ -484,7 +484,7 @@
     vi: dữ liệu dưới giới hạn phát hiện
   forms:
     en: [value below the limit, censored data]
-  home: E2/13-measuring-a-trace
+  home: E2/13-measuring-a-trace/04-half-the-list-says-less-than-one
   prerequisites: [detection-limit]
 - id: precautionary-principle
   term:

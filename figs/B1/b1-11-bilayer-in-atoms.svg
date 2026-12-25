@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-11-bilayer-in-atoms from figs/B1/b1-11-bilayer-in-atoms.py, function f; fig:lip-atoms -->
-<metadata id="m3-figure">{"name": "b1-11-bilayer-in-atoms", "source": "figs/B1/b1-11-bilayer-in-atoms.py", "function": "f", "labels": ["fig:lip-atoms"], "sha256": "89f26c18705a92757bd08827f770ca0075f593d696868f5b97d1666ba3a32854", "kind": "molecule-3d", "alt": "Left: twelve phospholipids as balls and sticks. The oxygen, nitrogen and phosphorus atoms of the heads lie at the top and at the bottom at different heights. Between them the ochre tails run in many directions, and none is straight. Right: the same piece as a cartoon with six even signs in each of two rows, 4 nanometres from head to head."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-bilayer-in-atoms", "source": "figs/B1/b1-11-bilayer-in-atoms.py", "function": "f", "labels": ["fig:lip-atoms"], "sha256": "5c82fd1ef23a08480760f797bc940d9d40fd706a5035763d73f907522de21c66", "kind": "molecule-3d", "alt": "Left: twelve phospholipids as balls and sticks. The oxygen, nitrogen and phosphorus atoms of the heads lie at the top and at the bottom at different heights. Between them the ochre tails run in many directions, and none is straight. Right: the same piece as a cartoon with six even signs in each of two rows, 4 nanometres from head to head."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -116,7 +116,7 @@ Take 100 deaths. How many dead chains come from them, and how many starts were n
 :::
 
 ::: solution exr:rdc-cup
-$5/100{,}000 = 5\times10^{-5}$ mol, so $3.0\times10^{19}$ chains. Take 100 deaths: 90 give one chain and 10 give two, and that makes 110 chains with 200 starts. So there are 1.8 pieces of AIBN for each chain, $5.5\times10^{19}$ in the cup. They weigh $5.5\times10^{19}/6.022\times10^{23}\times68 = \qty{6.2e-3}{g}$, or 6 mg, about one part in a thousand. "Only a helper" is wrong: it is built in, and nearly every chain begins *and* ends with it. In a real cup there are fewer, because chains are also ended by transfer and because pure styrene can start by itself when it is hot.
+$5/100{,}000 = 5\times10^{-5}$ mol, so $3.0\times10^{19}$ chains. Take 100 deaths: 90 give one chain and 10 give two, and that makes 110 chains with 200 starts. So there are 1.8 pieces of AIBN for each chain, $5.5\times10^{19}$ in the cup. They weigh $5.5\times10^{19}/6.022\times10^{23}\times68 = \qty{6.2e-3}{g}$, or 6 mg, about one part in a thousand. "Only a helper" is wrong: it is built in, and about four chains of five begin *and* end with it. In a real cup there are fewer, because chains are also ended by transfer and because pure styrene can start by itself when it is hot.
 :::
 
 ::: hint exr:rdc-width

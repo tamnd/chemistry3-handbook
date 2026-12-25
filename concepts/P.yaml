@@ -1400,13 +1400,13 @@
     vi: hằng số quay
   forms:
     en: [rotational constants]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/01-a-comb-of-lines
   prerequisites: [rigid-rotor, term-value]
 - id: centrifugal-distortion
   term:
     en: centrifugal distortion
     vi: sự biến dạng li tâm
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/05-a-field-splits-the-line
   prerequisites: [rotational-constant]
 - id: symmetric-top
   term:
@@ -1414,7 +1414,7 @@
     vi: con quay đối xứng
   forms:
     en: [symmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [rotational-constant]
 - id: asymmetric-top
   term:
@@ -1422,7 +1422,7 @@
     vi: con quay bất đối xứng
   forms:
     en: [asymmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [symmetric-top]
 - id: overtone
   term:
@@ -1466,7 +1466,7 @@
   term:
     en: vibrational coupling
     vi: sự ghép dao động
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/02-springs-and-masses
   prerequisites: [normal-mode]
 - id: fermi-resonance
   term:
@@ -1474,7 +1474,7 @@
     vi: cộng hưởng Fermi
   forms:
     en: [Fermi resonances]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/04-when-two-dances-meet
   prerequisites: [vibrational-coupling, overtone]
 - id: combination-band
   term:
@@ -1482,7 +1482,7 @@
     vi: dải tổ hợp
   forms:
     en: [combination bands]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/05-groups-and-the-whole
   prerequisites: [overtone, normal-mode]
 - id: raman-shift
   term:
@@ -1528,25 +1528,25 @@
     vi: bề rộng vạch
   forms:
     en: [line widths]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [wavenumber]
 - id: lifetime-broadening
   term:
     en: lifetime broadening
     vi: sự mở rộng vạch do thời gian sống
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [line-width, uncertainty-principle, spontaneous-emission]
 - id: doppler-broadening
   term:
     en: Doppler broadening
     vi: sự mở rộng vạch Doppler
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/02-molecules-that-fly
   prerequisites: [line-width]
 - id: pressure-broadening
   term:
     en: pressure broadening
     vi: sự mở rộng vạch do áp suất
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/03-molecules-that-meet
   prerequisites: [line-width, collision-frequency]
 - id: saturated-line
   term:
@@ -1554,7 +1554,7 @@
     vi: vạch bão hoà
   forms:
     en: [saturated lines]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/04-narrower-than-the-machine
   prerequisites: [beer-lambert-law, line-width]
 - id: vertical-ionization-energy
   term:
@@ -1790,13 +1790,13 @@
   term:
     en: Einstein model
     vi: mô hình Einstein
-  home: P6/08-solids-that-go-quiet
+  home: P6/08-solids-that-go-quiet/02-one-number-for-diamond
   prerequisites: [heat-capacity, harmonic-oscillator, partition-function]
 - id: debye-model
   term:
     en: Debye model
     vi: mô hình Debye
-  home: P6/08-solids-that-go-quiet
+  home: P6/08-solids-that-go-quiet/04-a-crystal-that-sounds
   prerequisites: [einstein-model]
 - id: pair-potential
   term:
@@ -1854,13 +1854,13 @@
   term:
     en: Ising model
     vi: mô hình Ising
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/01-four-squares-in-a-ring
   prerequisites: [boltzmann-factor, partition-function]
 - id: lattice-gas
   term:
     en: lattice gas
     vi: khí mạng
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [ising-model]
 - id: order-parameter
   term:
@@ -1868,7 +1868,7 @@
     vi: tham số trật tự
   forms:
     en: [order parameters]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/03-a-change-at-one-temperature
   prerequisites: [ising-model, critical-point]
 - id: mean-field
   term:
@@ -1876,13 +1876,13 @@
     vi: trường trung bình
   forms:
     en: [mean fields]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/05-the-average-neighbour
   prerequisites: [ising-model]
 - id: cooperativity
   term:
     en: cooperativity
     vi: tính hợp tác
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [lattice-gas]
 
 - id: overpotential

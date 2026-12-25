@@ -1,0 +1,5 @@
+"rounds": "số vòng"
+"percent of the portion that has reacted": "phần đã phản ứng, phần trăm"
+"new in this round": "mới ở vòng này"
+"before": "từ trước"
+"Columns for 0 to 15 rounds. Each column has a dark part, which is what had reacted before, and a light part on top of it, which is new in this round. The heights are 20, 36, 49, 59 and 67.2 percent for the first five rounds, 89.3 percent after ten and 96 percent after fifteen. A dashed line at 100 percent is never reached.": "Các cột cho 0 đến 15 vòng. Mỗi cột có phần đậm là phần đã phản ứng từ trước, và chồng lên trên là phần nhạt, mới có ở vòng này. Năm vòng đầu cao 20; 36; 49; 59 và 67,2 phần trăm, sau mười vòng là 89,3 phần trăm và sau mười lăm vòng là 96 phần trăm. Đường nét đứt ở 100 phần trăm không bao giờ được chạm tới."

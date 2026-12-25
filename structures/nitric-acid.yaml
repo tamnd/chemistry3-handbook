@@ -1,0 +1,7 @@
+id: nitric-acid
+name: nitric acid
+vi: nitric acid
+formula: HNO3
+smiles: "O[N+](=O)[O-]"
+pairs: [2, 0, 2, 3]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0, 1], [0.866, -0.5]]}

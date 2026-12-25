@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-07-opening-ethane-diborane from figs/I1/i1-07-two-electrons-short.py, function opening; fig:bor-opening -->
-<metadata id="m3-figure">{"name": "i1-07-opening-ethane-diborane", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "opening", "labels": ["fig:bor-opening"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "molecule-3d", "alt": "Two ball models. Left, ethane: two dark carbon atoms joined by a stick, each with three white hydrogen atoms; below it 2 times 4 plus 6 times 1 is 14. Right, diborane: two boron atoms with no stick between them, two hydrogen atoms at each end, and two hydrogen atoms in the middle, one above and one below, each joined to both boron atoms; below it 2 times 3 plus 6 times 1 is 12."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-opening-ethane-diborane", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "opening", "labels": ["fig:bor-opening"], "sha256": "97302726377fc72afc1662c690c7d1b847436039694f60250b1f68ae0a011cdf", "kind": "molecule-3d", "alt": "Two ball models. Left, ethane: two dark carbon atoms joined by a stick, each with three white hydrogen atoms; below it 2 times 4 plus 6 times 1 is 14. Right, diborane: two boron atoms with no stick between them, two hydrogen atoms at each end, and two hydrogen atoms in the middle, one above and one below, each joined to both boron atoms; below it 2 times 3 plus 6 times 1 is 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

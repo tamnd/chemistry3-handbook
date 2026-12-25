@@ -92,7 +92,7 @@ An enone, taken apart. The cut goes through the double bond, and the beta carbon
 *Check.* $3 + 2 = 5$ carbon atoms. Now go forward: acetone gives, and ethanal takes, which it does better than a ketone. With water lost, the double bond stands at C3. Good.
 :::
 
-This way of reading a molecule backwards has a name, *retrosynthesis*, and Chapter 15 lives from it. The aldol is its best friend: whenever you see an OH at beta or a C=C beside a C=O, you have found a place to cut.
+This way of reading a molecule backwards has a name, *retrosynthesis*. The aldol is its best friend: whenever you see an OH at beta or a C=C beside a C=O, you have found a place to cut.
 
 ## Rings of five and six {#sec:ald-ring}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="159.92pt" viewBox="0 0 367.27 159.92">
 <!-- figure i1-11-check-t-shape from figs/I1/i1-11-neighbours.py, function t_shape; fig:hal-check-t-shape -->
-<metadata id="m3-figure">{"name": "i1-11-check-t-shape", "source": "figs/I1/i1-11-neighbours.py", "function": "t_shape", "labels": ["fig:hal-check-t-shape"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "structure", "alt": "Three drawings of BrF3 with two lone pairs. A: the lone pairs above and below, the three fluorine atoms in a triangle. B: two fluorine atoms above and below and one in the triangle, with both lone pairs in the triangle. C: one lone pair above and one in the triangle."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-check-t-shape", "source": "figs/I1/i1-11-neighbours.py", "function": "t_shape", "labels": ["fig:hal-check-t-shape"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "structure", "alt": "Three drawings of BrF3 with two lone pairs. A: the lone pairs above and below, the three fluorine atoms in a triangle. B: two fluorine atoms above and below and one in the triangle, with both lone pairs in the triangle. C: one lone pair above and one in the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

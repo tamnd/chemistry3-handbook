@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-09-share-map from figs/O1/o1-09-share-map.py, function share_map; fig:eli-map -->
-<metadata id="m3-figure">{"name": "o1-09-share-map", "source": "figs/O1/o1-09-share-map.py", "function": "share_map", "labels": ["fig:eli-map"], "sha256": "66478f1bf77bb7b2c9cb0acace281d026c6f72cdd0db41b2a5a3ae42bb53d459", "kind": "phase-map", "sidecar": "72a221e1d4530b0c14c177d73d62f6fb79a577b7339a75467d68646a485b1f80", "alt": "A table with five bromides and three kinds of partner. Bromomethane: 0 in every column, because no hydrogen atom stands next door. Bromoethane: no number, no number, 1. 1-Bromo-2-methylpropane: no number, no number, 60. 2-Bromopropane: no number, 5, 79. 2-Bromo-2-methylpropane: no number, 19, 91. The numbers are percent of alkene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-share-map", "source": "figs/O1/o1-09-share-map.py", "function": "share_map", "labels": ["fig:eli-map"], "sha256": "e8e6c86443454e36fac89e2ea1a324a65d5dbf4f209e0275a191bdbbff4efbcd", "kind": "phase-map", "sidecar": "72a221e1d4530b0c14c177d73d62f6fb79a577b7339a75467d68646a485b1f80", "alt": "A table with five bromides and three kinds of partner. Bromomethane: 0 in every column, because no hydrogen atom stands next door. Bromoethane: no number, no number, 1. 1-Bromo-2-methylpropane: no number, no number, 60. 2-Bromopropane: no number, 5, 79. 2-Bromo-2-methylpropane: no number, 19, 91. The numbers are percent of alkene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

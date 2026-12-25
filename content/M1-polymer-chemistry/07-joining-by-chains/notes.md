@@ -14,9 +14,11 @@ Many plastics that you touch in a day come from this mechanism: polystyrene, acr
 
 ## Loose ends
 
-- *The numbers of the paper.* The authors [@alghamdi2024] measured how fast the monomer went, in thin solutions and below 20 percent of conversion. The solvent was trifluorotoluene or ethylbenzene. They took $k_\mathrm{p}$, $k_\mathrm{d}$ and $e$ from other work and computed $k_\mathrm{t}$ and the mean lengths. Table 1 of the paper has these lengths beside the measured speeds, and one can easily take them for measured ones. We did so ourselves in the plan of this chapter.
+- *The numbers of the paper.* The authors [@alghamdi2024] measured how fast the monomer went, in thin solutions and below 20 percent of conversion. They took $k_\mathrm{p}$, $k_\mathrm{d}$ and $e$ from other work and computed $k_\mathrm{t}$ and the mean lengths. Table 1 of the paper has these lengths beside the measured speeds, and one can easily take them for measured ones. We did so ourselves in the plan of this chapter.
 - *One constant for the end.* Real chains with ten units meet faster than chains with a thousand. So $k_\mathrm{t}$ depends on the length and on how thick the liquid is. The value of a thin solution must not be used for a thick syrup. Chapter 8 shows what happens there.
 - *The start.* We treated the first step as fast. For some pairs of radical and monomer it is not. Then $e$ hides it.
+- *The unit of the start.* The formula with $\nu$ counts the units that a radical takes up while it grows, and not the one to which the starter itself adds. For 500 units nobody sees this. For the 17.6 units of styrene it is one or two units more.
+- *The thiol in the rubber works.* We say that a transfer leaves the speed as it was. The encyclopedia tells that the thiol of the rubber works also made the reaction faster. That recipe worked in tiny drops of the monomer in water, and there other rules hold.
 - *The efficiency.* The 0.64 holds for AIBN at 60 °C in the calculation of the paper. In a thick liquid the cage holds longer, and $e$ gets smaller.
 - *Transfer to the monomer and the solvent.* We left it out. For the short chains of the paper this does no harm. For the longest chains it sets the limit.
 - *The invented numbers.* The two check graphs of @sec:rdc-how-soon and @sec:rdc-two-histories, the Mayo lines, the pause and the curves of @sec:rdc-sleep are computed with numbers that we chose. Each caption says so.
