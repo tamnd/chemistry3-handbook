@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b1-10-open-sugar-closes from figs/B1/b1-10-open-sugar-closes.py, function f; fig:swe-closes -->
-<metadata id="m3-figure">{"name": "b1-10-open-sugar-closes", "source": "figs/B1/b1-10-open-sugar-closes.py", "function": "f", "labels": ["fig:swe-closes"], "sha256": "441d68bbe6a9c8e06365b02a7006a1591b0d50ffa920d2253fccfd5744cc5f3e", "kind": "mechanism", "alt": "Three drawings of glucose. In the first the chain is bent, with an OH at carbon 5 and a C=O at carbon 1. One curved arrow goes from two dots at the oxygen atom of carbon 5 to carbon 1, and one from the C=O to its oxygen atom. In the second the ring is closed by a new bond, with a plus at the ring oxygen atom and a minus at the other one. In the third water has carried the proton, and carbon 1 has an OH."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-open-sugar-closes", "source": "figs/B1/b1-10-open-sugar-closes.py", "function": "f", "labels": ["fig:swe-closes"], "sha256": "7f1f7cbd90f182fd2c1aff55d712c2cc38bff2ad1656799ed07e6fbf60c6eab7", "kind": "mechanism", "alt": "Three drawings of glucose. In the first the chain is bent, with an OH at carbon 5 and a C=O at carbon 1. One curved arrow goes from two dots at the oxygen atom of carbon 5 to carbon 1, and one from the C=O to its oxygen atom. In the second the ring is closed by a new bond, with a plus at the ring oxygen atom and a minus at the other one. In the third water has carried the proton, and carbon 1 has an OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

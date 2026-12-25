@@ -1,0 +1,11 @@
+key: jplcatalog2026
+type: web
+title: "JPL Molecular Spectroscopy Catalog"
+publisher: Jet Propulsion Laboratory
+year: 2026
+url: https://spec.jpl.nasa.gov/
+accessed: 2026-12-25
+open: true
+note: "Read were the files and the information pages of the species 17002, 27001, 28002, 28004, 29001, 32001, 36001, 44001 and 60001. The year is the year of reading."
+uses:
+  P5/03: "The lines of ammonia, hydrogen cyanide, rare carbon monoxide, oxygen, hydrogen chloride, carbon monosulfide and carbonyl sulfide."

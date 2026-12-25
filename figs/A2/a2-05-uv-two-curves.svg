@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a2-05-uv-two-curves from figs/A2/a2-05-uv-two-curves.py, function curves; fig:ifr-uv-two-curves -->
-<metadata id="m3-figure">{"name": "a2-05-uv-two-curves", "source": "figs/A2/a2-05-uv-two-curves.py", "function": "curves", "labels": ["fig:ifr-uv-two-curves"], "sha256": "72c990306a058ce8eb2fb8804f17d094338473ba6925b48670e28074ce681572", "kind": "spectrum", "alt": "The absorbance from 200 to 320 nanometres. A solid curve for the ring with two neighbouring double bonds has a wide hill at 256. A dashed curve for the ring with separate double bonds falls to zero just above 200 and stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-uv-two-curves", "source": "figs/A2/a2-05-uv-two-curves.py", "function": "curves", "labels": ["fig:ifr-uv-two-curves"], "sha256": "f6fa2fbf647525cf0ad90ac5790f3e4a30a590f0ffe4e99ca296ea8490d6e1f0", "kind": "spectrum", "alt": "The absorbance from 200 to 320 nanometres. A solid curve for the ring with two neighbouring double bonds has a wide hill at 256. A dashed curve for the ring with separate double bonds falls to zero just above 200 and stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
