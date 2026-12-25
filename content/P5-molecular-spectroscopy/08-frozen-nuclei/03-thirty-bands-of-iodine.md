@@ -16,7 +16,7 @@ In 2004 a group in England published how strongly iodine vapour takes light, for
 Iodine vapour at 295 K, from 580 to 500 nm. Measured [@saizlopez2004]. The numbers are $v'$, the shaking steps of the upper state, for the row that begins in the lowest state.
 :::
 
-Where do the numbers come from? The first band on the red side is *not* the band with $v' = 0$. We saw why: the overlap with $v' = 0$ is a few parts in a thousand million. The first bands of the row are missing, and nobody can count from the beginning.
+Where do the numbers come from? The first band on the red side is *not* the band with $v' = 0$. We saw why: the weight of $v' = 0$ is a few parts in a thousand million. The first bands of the row are missing, and nobody can count from the beginning.
 
 So the numbers have a history of their own. One way uses light that comes from hot vapour, another one two kinds of the same atom with different masses. Today one has constants that describe *all* measured levels of the upper state [@huberherzberg2026]. From them a program computes where each band must begin. The measured maximum next to this place gets the number. This works well: the tops stand within 7 cm⁻¹ of the computed places, and the bands are more than 30 cm⁻¹ apart.
 
@@ -24,7 +24,7 @@ So the numbers have a history of their own. One way uses light that comes from h
 The bond of iodine grows from 266.6 to 302.5 pm, by 35.8 pm. The cloud of the lowest state has $\sigma = 3.53$ pm. *Which band should be the strongest?* Take the two valleys as equal springs:
 $$ \bar v = \left(\frac{35.8}{2 \cdot 3.53}\right)^2 = 5.07^2 \approx 26. $$
 
-*Look back.* The upper valley is not an equal spring. It is softer, and its walls are not alike. The full computation with both curves has its largest weight, 0.032, at $v' = 30$. The rough formula is close to it. And no weight is larger than 3 percent: one jump is shared by more than thirty bands.
+*Look back.* The upper valley is not an equal spring. It is softer, and its walls are not alike. The full computation with both curves has its largest weight, 0.032, at $v' = 30$. The rough formula is close to it. And no weight is larger than about 3 percent: one jump is shared by more than thirty bands.
 :::
 
 ## The bands between the bands {#sec:fcp-hot-bands}

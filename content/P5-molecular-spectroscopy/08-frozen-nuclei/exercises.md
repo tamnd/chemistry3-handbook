@@ -123,7 +123,7 @@ White light goes through a closed bulb with iodine vapour, in a drawing. The tab
 
 | Light, nm | 440 | 460 | 480 | 500 | 520 | 540 | 560 | 580 | 600 | 620 | 640 |
 | ------ | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Target | 0.23 | 0.58 | 1.31 | 2.38 | 3.12 | 3.07 | 1.93 | 0.89 | 0.51 | 0.32 | 0.22 |
+| Target | 0.20 | 0.57 | 1.31 | 2.38 | 3.12 | 3.07 | 1.93 | 0.89 | 0.51 | 0.32 | 0.23 |
 
 - *(a)* The absorbance at 520 nm is 1. Compute it for the other parts.
 - *(b)* What share of the light comes through in each part? Draw it.

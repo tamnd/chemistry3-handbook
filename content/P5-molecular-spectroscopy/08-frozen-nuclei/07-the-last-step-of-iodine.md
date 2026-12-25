@@ -6,7 +6,7 @@ title: The Last Step of Iodine
 
 ## The question
 
-How much energy breaks an iodine molecule? You will find it from nine numbers of a spectrum, a ruler and one subtraction. Nobody heats iodine: the vapour is poisonous, and the numbers are on the page.
+How much energy breaks an iodine molecule? You will find it from nine numbers of a spectrum, a ruler and one subtraction. Nobody heats iodine: the vapour is harmful when somebody breathes it in, and the numbers are on the page.
 
 ::: lab lab:fcp-last-step-of-iodine (To the end of the ladder) {kind=data data=iodine-steps materials="none"}
 

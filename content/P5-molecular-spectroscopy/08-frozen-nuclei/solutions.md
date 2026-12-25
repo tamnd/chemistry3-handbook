@@ -116,8 +116,8 @@ title: Solutions
 :::
 
 ::: solution exr:fcp-colour-of-a-bulb
-- *(a)* Divide each target by 3.12: 0.07, 0.19, 0.42, 0.76, 1.00, 0.98, 0.62, 0.29, 0.16, 0.10 and 0.07.
-- *(b)* $10^{-A}$ gives 84, 65, 38, 17, 10, 10, 24, 52, 69, 79 and 85 percent. It is a valley with its lowest place in the green.
+- *(a)* Divide each target by 3.12: 0.06, 0.18, 0.42, 0.76, 1.00, 0.98, 0.62, 0.29, 0.16, 0.10 and 0.07.
+- *(b)* $10^{-A}$ gives 86, 66, 38, 17, 10, 10, 24, 52, 69, 79 and 84 percent. It is a valley with its lowest place in the green.
 - *(c)* Violet and blue on one side, orange and red on the other. The eye sees both together as violet or purple.
 - *(d)* The molecule lifted one electron, and its two nuclei stayed where they were. Then they began to swing, with about 27 steps. In the curve the photon is part of the band near 540 nm. In the colour of the bulb a bit of green is missing.
 - *(e)* No. The eye adds up over a wide range of colours and never saw the teeth of the comb.

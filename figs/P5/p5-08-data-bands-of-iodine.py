@@ -19,7 +19,7 @@ def draw(c):
     f = Frame(c, (0, 80), (0, 140), (1.4, 1.2, 12.9, 6.95))
     axes(c, f, (0, 20, 40, 60, 80), (0, 20, 40, 60, 80, 100, 120, 140), y="step in cm⁻¹")
     for k in range(19, 51):
-        c.circle(f(k, b[k] - b[k - 1]), 0.04, color=GREY, width=0.3, fill=GREY)
+        c.circle(f(k - 0.5, b[k] - b[k - 1]), 0.04, color=GREY, width=0.3, fill=GREY)
     c.path([f(0, top), f(-top / slope, 0)], color=JUMP, width=1.4)
     measured(c, [f(a, s) for a, s in zip(v, STEPS, strict=True)], r=0.1)
     say(c, *(f(64.4, 0) + (0.05, 0.35)), "64.4", color=JUMP)
