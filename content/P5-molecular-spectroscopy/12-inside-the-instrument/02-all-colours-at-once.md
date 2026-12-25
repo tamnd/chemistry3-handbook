@@ -32,13 +32,13 @@ Why does the raw signal have a spike? Put twenty waves of twenty colours above o
 Twenty colours between 800 and 4000 cm⁻¹, one line for each, and their sum below. Calculated.
 :::
 
-So the spike says very little. It is high when the lamp is bright, and it says that both ways are equal here. It knows nothing about the gas. How quickly it dies away tells you how many different colours are at work. For our rod not even a tenth of it is left after 3 µm.
+So the spike says little. It is high when the lamp is bright, and it says that both ways are equal here. It knows nothing about the gas. How quickly it dies away tells you how many different colours are at work. For our rod not even a tenth of it is left after 3 µm.
 
 ## Where is the gas? {#sec:ftr-where-is-the-gas}
 
 A gas takes a few thin lines out of the light. What does it take out of the raw signal? It takes the waves of these lines, and these waves are now *missing* from the sum. A missing wave can be seen as well as a wave that is there. It has the same number of swings in each centimetre, only up is down.
 
-And here comes the beautiful part. The rod has a broad, smooth curve with thousands of colours side by side. Their waves put each other out after a few hundredths of a millimetre, and from then on the rod is silent. A thin line of a gas is nearly one single colour. There is nobody beside it who could put it out. Its wave goes on and on (@fig:ftr-parts).
+And here comes the point. The rod has a broad, smooth curve with thousands of colours side by side. Their waves put each other out after a few hundredths of a millimetre, and from then on the rod is silent. A thin line of a gas is nearly one single colour. There is nobody beside it who could put it out. Its wave goes on and on (@fig:ftr-parts).
 
 ::: figure fig:ftr-parts {fig=p5-12-spike-and-small-waves width=1}
 The raw signal with its parts named. On the left, the first 0.1 mm of the way: the spike and the slow waves beside it belong to the rod. On the right, the way from 0.1 mm to 6 mm, enlarged a thousand times: these small waves belong to the gas. Calculated.

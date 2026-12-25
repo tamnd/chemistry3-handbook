@@ -58,7 +58,7 @@ A signal, a trial wave, and an empty line for your products. Calculated.
 
 ## A ruler made of light {#sec:ftr-ruler}
 
-The sum needs readings at *equal steps* of the way. But a motor never runs quite evenly. How does the machine know where its mirror is, to a fraction of a micrometre?
+The sum needs readings at *equal steps* of the way. But no motor runs evenly. How does the machine know where its mirror is, to a fraction of a micrometre?
 
 It asks a light. A thin red line of known colour goes through the same plate and the same two mirrors. It has one colour only, so its signal is one endless, regular wave (@fig:ftr-red). Each time it reaches the same point of its wave, the machine reads the infrared detector once. If the mirror hurries, the marks come faster, and the steps stay equal. The red light is shut up inside the housing, and nobody ever has to see it: the lid stays on.
 
@@ -101,4 +101,4 @@ From the raw signal to the band of hydrogen chloride. First the signal, then the
 
 What a pity if somebody shows you only the last picture! A spectrum is *made*, and not photographed. This is no reason to distrust it. Each step can be undone, and nothing is added. But at each step somebody has chosen something: which empty tube, how many points, how to end the signal. The next two sections are about these choices.
 
-(The formula of the first step needs the signal on both sides of the spike. Many machines record one side and use it twice. In a real machine the two sides are not quite alike, because a glass plate delays each colour a little differently. A small correction takes care of that, and we leave it out.)
+(The formula of the first step needs the signal on both sides of the spike. Many machines record one side and use it twice. In a real machine the two sides differ a little, because a real plate delays each colour by its own amount. A small correction takes care of that, and we leave it out.)

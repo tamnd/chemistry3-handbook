@@ -27,7 +27,7 @@ A file can have a point for each hundredth of a wavenumber and still come from a
 ::: misconception mis:ftr-more-scans (More scans make the lines narrower)
 More scans make a spectrum "better", and a narrow line is "better" too. So the two get mixed up. We found no study of this one either.
 
-Look at @fig:ftr-noise. From the first curve to the last one the noise shrinks to a quarter, and the width of the lines stays. A hundred short scans are a very quiet blunt spectrum.
+Look at @fig:ftr-noise. From the first curve to the last one the noise shrinks to a quarter, and the width of the lines stays. A hundred short scans are a quiet but blunt spectrum.
 
 *A better sentence:* scans buy quiet, and way buys sharpness (@sec:ftr-again).
 :::

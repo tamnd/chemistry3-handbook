@@ -36,7 +36,7 @@ A scan takes 3 s, and its noise is 0.006.
 A machine can read at *every* wave of the red ruler, at every *second* one, or twice in each wave.
 
 - *(a)* Up to which wavenumber is its spectrum good in the three cases?
-- *(b)* Which of the three is enough for the shake of O–H near 3650 cm⁻¹?
+- *(b)* Which of the three is enough for the shake of an OH group near 3650 cm⁻¹?
 - *(c)* How many readings does each of the three need for $\delta_\text{max}$ = 1 cm?
 - *(d)* Why does nobody simply take the case with the most readings?
 :::
@@ -108,7 +108,7 @@ Light with two colours: 1250 cm⁻¹ with the height 4 and 2500 cm⁻¹ with the
 ::: exercise exr:ftr-caption-without-care {level=2 kind=context}
 A report says under a spectrum: "Carbon monoxide in a closed tube, 256 scans, noise 0.0002. The mirror moved by 1.25 mm. The file was filled up with zeros to ten points for each cm⁻¹, so the resolution is 0.1 cm⁻¹. The line at 2169 cm⁻¹ is 4 cm⁻¹ wide, which shows how short the time between two meetings is. The empty beam is from last week."
 
-- *(a)* What is the resolution really?
+- *(a)* What is the true resolution?
 - *(b)* What does the width of 4 cm⁻¹ belong to? How wide is such a line at normal pressure, about? (Chapter 10)
 - *(c)* What do the 256 scans help, and what do they not help?
 - *(d)* What do you expect near 1600 cm⁻¹, and why?
@@ -141,7 +141,7 @@ A spectrum has $m$ pieces, all equally bright. In the time $T$ a piece would sen
 - *(a)* The noise comes from the detector and is $e\sqrt t$ after the time $t$. Compute signal divided by noise for one piece, in both machines. What does the mirror win?
 - *(b)* Now the detector is perfect, and the noise is the square root of the number of photons that it has counted. Do the same.
 - *(c)* How large is the gain in case (a) for a spectrum from 400 to 4000 cm⁻¹ with a resolution of 1 cm⁻¹?
-- *(d)* A flame has one very bright line and many faint ones. The noise comes from the light. Which machine would you take for the faint lines, and why?
+- *(d)* A flame has one bright line and many faint ones. The noise comes from the light. Which machine would you take for the faint lines, and why?
 :::
 
 ::: exercise exr:ftr-askew-mirror {level=3 kind=derivation}

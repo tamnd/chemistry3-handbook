@@ -1,0 +1,49 @@
+# P5, chapter 12. A mirror that moves by d makes one half of the light 2d longer on its way. With the wavenumber n the detector sees (1 + cos(2 pi n 2d))/2.
+# The still picture is figs/P5/p5-12-mirror-makes-a-wave.py.
+inputs:
+  - key: mirror
+    label: {en: "Way of the mirror", vi: "Quãng đường của gương"}
+    unit: "µm"
+    min: 0
+    max: 5
+    step: 0.05
+    start: 0
+  - key: nu
+    label: {en: "Colour, as a wavenumber", vi: "Màu, tính bằng số sóng"}
+    unit: "cm⁻¹"
+    min: 1000
+    max: 4000
+    step: 100
+    start: 2000
+readout:
+  - key: ways
+    label: {en: "Difference of the two ways", vi: "Hiệu hai quãng đường"}
+    unit: "µm"
+    digits: 1
+  - key: bright
+    label: {en: "Brightness at the detector", vi: "Độ sáng ở đầu dò"}
+    digits: 2
+say:
+  bright:
+    en: "Crest meets crest. All the light of this colour is at the detector."
+    vi: "Đỉnh gặp đỉnh. Toàn bộ ánh sáng của màu này tới đầu dò."
+  dark:
+    en: "Crest meets hollow. The detector sees nothing of this colour, and the light goes back to the rod."
+    vi: "Đỉnh gặp đáy. Đầu dò không thấy gì của màu này, ánh sáng quay về thanh nóng."
+  between:
+    en: "The two halves are partly out of step. Move on, and count the waves."
+    vi: "Hai nửa lệch nhịp một phần. Đi tiếp đi, và đếm số sóng."
+# Computed in Python from the same rule.
+checks:
+  - in: {mirror: 0.0, nu: 2000}
+    out: {ways: 0.0, waves: 0.0, bright: 1.0, say: bright}
+  - in: {mirror: 1.25, nu: 2000}
+    out: {ways: 2.5, waves: 0.5, bright: 0.0, say: dark}
+  - in: {mirror: 2.5, nu: 2000}
+    out: {ways: 5.0, waves: 1.0, bright: 1.0, say: bright}
+  - in: {mirror: 1.0, nu: 3000}
+    out: {ways: 2.0, waves: 0.6, bright: 0.09549150281252627, say: dark}
+  - in: {mirror: 5.0, nu: 1000}
+    out: {ways: 10.0, waves: 1.0, bright: 1.0, say: bright}
+  - in: {mirror: 0.6, nu: 3500}
+    out: {ways: 1.2, waves: 0.42, bright: 0.06184665997806832, say: dark}

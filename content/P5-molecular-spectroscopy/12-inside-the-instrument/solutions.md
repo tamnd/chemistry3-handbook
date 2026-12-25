@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:ftr-choose-the-way
-1. Is there a C=O band in this liquid? 0.25 cm. Do the teeth of carbon monoxide show, 3.8 apart? 0.5 cm. Has each tooth of hydrogen chloride a twin, 2.17 apart? 1 cm. How wide is a line of 0.15 cm⁻¹? 16 cm.
+1. The band of the liquid: 0.25 cm. With 0.02 cm the machine is three times as blunt as the band. The teeth of carbon monoxide: 0.5 cm. The twins of hydrogen chloride: 1 cm, because 0.5 cm is only just what the rule says. The width of the line: 16 cm.
 2. For the liquid. Its band is wide because of the molecules, and it has no finer parts.
 3. For the last one. With 2 cm it shows its own width of about 0.5 cm⁻¹ and not that of the line.
 :::

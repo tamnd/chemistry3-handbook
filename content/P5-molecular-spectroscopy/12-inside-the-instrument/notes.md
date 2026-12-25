@@ -30,11 +30,11 @@ We read about the library of the agency for the environment on its own pages, an
 
 ## What we left out
 
-A real plate delays each colour by a different amount. So the spike is not quite even on both sides, and the cosine is not enough. One needs a sine as well, and a small correction that finds the angle between the two. The beam is not quite parallel either: light that goes through at a slant has a slightly shorter difference of the ways, and this limits how far a longer way helps. Both belong to the work with real machines, in A3 Chapter 7 and in A9.
+A real plate delays each colour by a different amount. So the spike is not even on both sides, and the cosine is not enough. One needs a sine as well, and a small correction that finds the angle between the two. And the beam is not parallel in all its parts: light that goes through at a slant has a slightly shorter difference of the ways, and this limits how far a longer way helps. Both belong to the work with real machines, in A3 Chapter 7 and in A9.
 
 ## One open question
 
-How do you find a weak line that is hidden under the water of the room? More scans do not help, because the water is not noise. People dry the air, pump the machine empty, or subtract the water with a program. The last way is easy, and it is easy to overdo. How do you prove that a small line which is left over after a subtraction was really there? There is no general answer. The best one is still to measure again, with another amount.
+How do you find a weak line that is hidden under the water of the room? More scans do not help, because the water is not noise. People dry the air, pump the machine empty, or subtract the water with a program. The last way is easy, and it is easy to overdo. How do you prove that a small line which is left over after a subtraction was there? There is no general answer. The best one is still to measure again, with another amount.
 
 ## Where it goes
 

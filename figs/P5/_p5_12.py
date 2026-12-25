@@ -196,6 +196,16 @@ def absorbance(n=ALL, end="hann", zeros=8, with_gas=None, empty=None):
     return nu, np.where(good, -np.log10(np.maximum(a, 1e-9) / np.where(good, b, 1)), 0)
 
 
+def pairs(x, y, every=1):
+    """Two lists of numbers as points for a line."""
+    return [(float(a), float(b)) for a, b in zip(x[::every], y[::every], strict=True)]
+
+
+def way(k):
+    """The places k * STEP in cm."""
+    return np.asarray(k, float) * STEP
+
+
 def cut(nu, y, low, high):
     """The part of a curve between two wavenumbers, as a list of points."""
     i, j = np.searchsorted(nu, (low, high))

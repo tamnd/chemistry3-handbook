@@ -22,7 +22,7 @@ You need a computer with a spreadsheet, and about an hour. Without a computer, b
 The numbers of `raw.csv` as a picture, with the four ways of the lab. The scale is in millionths of the spike of the empty machine. Behind the break it is a thousand times finer. Computed for this lab, with noise made by us.
 :::
 
-1. **Open** the file `raw.csv` of the data set `hcl-raw-signal`. Column A is the number of the reading, B the signal with the gas and C the one without, both in millionths of the spike. Which number stands in the first row of C, and why?
+1. Open the file `raw.csv` of the data set `hcl-raw-signal`. Column A is the number of the reading, B the signal with the gas and C the one without, both in millionths of the spike. Which number stands in the first row of C, and why?
 2. **Find the gas.** Make a column with B minus C. Look at the readings from 200 to 400, and then from 700 to 900. The second stretch is half a millimetre from the spike. What is different?
 3. **Make the soft end.** For the way with $n$ readings, column D gets the weight $\tfrac12 + \tfrac12\cos(\pi A/n)$, and the first row gets a half, because the reading in the middle belongs to both sides. Begin with $n$ = 8192.
 4. **Ask for one colour.** In a cell, write the wavenumber, for example 2925.8. The brightness with the gas is the sum of B times D times the trial wave: `=SUMPRODUCT(B2:B8193, D2:D8193, COS(2*PI()*F1*A2:A8193/15798))`, if the wavenumber is in F1. Do the same with C. The absorbance is minus the logarithm of the ratio. Compare it with the table. Then go on with other colours, and with $n$ = 16,384, 32,768 and 65,536.
@@ -76,11 +76,11 @@ The table as curves, for all readings, a quarter of them and an eighth. The dots
 
 **The first row** of C says 1,000,006 and not a million. That is the noise. In column B it is 998,325: the gas takes only a six-hundredth of all the light. So little is a whole band, if you look at all colours at once!
 
-**Near half a millimetre** you find the first packet of small waves. All lines are in step again there, because they stand about 20 cm⁻¹ apart (@sec:ftr-where-is-the-gas).
+*Near half a millimetre* you find the first packet of small waves. All lines are in step again there, because they stand about 20 cm⁻¹ apart (@sec:ftr-where-is-the-gas).
 
 **The twins.** With an eighth there is one hill with a gentle slope on its left side. With a quarter there are two tops, but the valley between them is not even at the ground. With a half and with all readings there are two separate lines. The rule says 0.46 cm. In truth 0.52 cm is not yet enough, and 1.04 cm is, because we used a soft end and because one twin is three times as high as the other.
 
-**The heights** fall from 319 to 223, 126 and 66. (The table has steps of 0.2, so it does not quite meet the top.) As soon as the machine is blunter than the line, half the way gives half the height.
+**The heights** fall from 319 to 223, 126 and 66. (The table has steps of 0.2, so it just misses the top.) As soon as the machine is blunter than the line, half the way gives half the height.
 
 **The noise.** The sums are 1039 and 263, and their ratio is 3.95. The law of the root says 4. With other random numbers you would have got 3.5 or 4.5: twenty places are few.
 

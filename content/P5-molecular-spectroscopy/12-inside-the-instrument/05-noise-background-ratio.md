@@ -4,7 +4,7 @@ title: Noise, Background, Ratio
 
 ## Do it again {#sec:ftr-again}
 
-A detector is never quite still. Even in the dark its needle trembles a little, because it is warm and its own parts are in motion. This trembling is the *noise*. It lies on the raw signal, and the sum carries it into the spectrum. A line that is lower than the noise is lost in it.
+A detector is never still. Even in the dark its needle trembles a little, because it is warm and its own parts are in motion. This trembling is the *noise*. It lies on the raw signal, and the sum carries it into the spectrum. A line that is lower than the noise is lost in it.
 
 What can you do? Let the mirror go once more, and add the two signals. The gas gives the same waves each time, so they grow to twice their height. The noise is new each time. Sometimes it adds and sometimes it takes away, and it grows more slowly.
 
@@ -14,7 +14,7 @@ $$ \text{noise}_N = \frac{\text{noise}_1}{\sqrt N}, $$ {#eq:ftr-scans}
 if the noise of one scan knows nothing about the noise of the others.
 :::
 
-You have met this law before, wherever people repeat a measurement. It is good news and bad news. The good news: patience replaces a better machine. The bad news: it gets expensive very quickly (@fig:ftr-noise).
+You have met this law before, wherever people repeat a measurement. It is good news and bad news. The good news: patience replaces a better machine. The bad news: it gets expensive soon (@fig:ftr-noise).
 
 ::: figure fig:ftr-noise {fig=p5-12-noise-and-scans width=1}
 A trace of hydrogen chloride, twenty times less than in the other figures. One scan, the mean of four scans and the mean of sixteen. The thin line on top is the same spectrum without noise. Calculated, and the noise is made by us.
@@ -59,7 +59,7 @@ The spike is a hundred times as high as nearly everything else in the signal. An
 What does the sum make of it? The spike is the place where *all* colours agree. If a piece of it is missing, the same amount is missing from each colour. Where the light is strong, this is hardly noticed. But where a strong band has taken nearly all the light, the sum finds *less than nothing*. Most programs show only the size of the result and not its sign, so they draw some light where there is none. A black band gets a flat top at the wrong height (@fig:ftr-full).
 
 ::: figure fig:ftr-full {fig=p5-12-full-detector width=1}
-Left, the top of the spike is cut off at nine tenths. Right, what this does to an invented liquid with a strong band at 1710 cm⁻¹. Its true height is 3, and the machine draws a flat top at 1.7. Even the band at 2950 cm⁻¹ is 7 percent too high. Calculated.
+Left, the top of the spike is cut off, one twentieth of it. Right, what this does to an invented liquid with a strong band at 1710 cm⁻¹. Its true height is 3, and the machine draws a flat top at 1.7. The two horns stand where the sum just goes through zero. Even the band at 2950 cm⁻¹ is 5 percent too high. Calculated.
 :::
 
 You can find out with one look at the *single beam*. Below 500 cm⁻¹ our plate and our detector let nothing pass. If the curve is not zero there, it is lying, and it is lying everywhere by the same amount. The cure is less light, or less sample.
