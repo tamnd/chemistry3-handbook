@@ -18,7 +18,7 @@ Take half an hour. You need a plastic ruler of 30 cm, four equal coins, clear ta
 - **Hand on the ruler:** one hand presses the ruler flat on the table for the whole time.
 - **Only a little:** push the end down by two or three centimetres, not more. A ruler that is bent far can break into sharp pieces. Take no ruler that has a crack.
 - **Small children:** a coin is a small part that can choke. No child under six takes part. Count the coins at the start and at the end.
-- **If something goes wrong:** if something has hit an eye, do not rub it, and see a doctor at once. If somebody has swallowed a coin, call the poison centre or the emergency number of your country.
+- **If something goes wrong:** if something has hit an eye, do not rub it, and see a doctor at once. If somebody has swallowed a coin, call the poison centre or the emergency number of your country. If somebody chokes, call the emergency number at once. Write it here before you start: ______
 - **Throw away:** the tape goes into the waste. Keep the coins.
 
 :::
@@ -56,4 +56,4 @@ The ruler shows one half of the story, how the mass changes the *swing*. That ha
 
 The other half is missing. Your ruler comes to rest. A bond does not. It keeps half a step of energy for ever, and the whole isotope effect comes from this half step. A heavy ruler is slower, and nothing else. A heavy bond starts from a deeper floor. If you explain the isotope effect to a friend with this lab, do not stop before you have said this sentence.
 
-**Change one thing.** Go back to one coin and let only 10 cm stick out. You have made the spring stiffer and left the "atom" as it is. This is what happens to a bend when a carbon atom takes a fourth neighbour (@sec:kie-opens).
+**Change one thing.** Go back to one coin and let only 10 cm stick out. Push the end down by one centimetre only, because the short piece bends much more. You have made the spring stiffer and left the "atom" as it is. This is what happens to a bend when a carbon atom takes a fourth neighbour (@sec:kie-opens).
