@@ -1,0 +1,8 @@
+substance,carbon_atoms,formula,state,molar_mass_g_per_mol,heat_kJ_per_mol,uncertainty_kJ_per_mol,measured_by,nist_id
+octanoic acid,8,C8H16O2,liquid,144.21,4799.9,0.8,Adriaanse and others 1965,C124072
+decanoic acid,10,C10H20O2,liquid,172.27,6079.3,0.9,Adriaanse and others 1965,C334485
+dodecanoic acid,12,C12H24O2,liquid,200.32,7377.0,0.9,Adriaanse and others 1965,C143077
+tetradecanoic acid,14,C14H28O2,liquid,228.38,8676.7,1.4,Adriaanse and others 1965,C544638
+hexadecanoic acid,16,C16H32O2,liquid,256.43,9977.2,1.6,Adriaanse and others 1965,C57103
+octadecanoic acid,18,C18H36O2,liquid,284.48,11280.1,1.9,Adriaanse and others 1965,C57114
+icosanoic acid,20,C20H40O2,liquid,312.54,12574.2,1.5,Adriaanse and others 1965,C506309
