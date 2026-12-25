@@ -1,7 +1,7 @@
 title: "Traffic Lights"
 budget: 40
 concepts: [metabolic-flux, flux-control-coefficient, gluconeogenesis]
-figures: []
+figures: [b2-13-opening-two-ways-one-hill, b2-13-three-views-gate, b2-13-three-gates-one-flow, b2-13-far-and-near, b2-13-leash-of-a-step, b2-13-check-flow, b2-13-product-closes-the-door, b2-13-two-places-one-enzyme, b2-13-rate-with-and-without-amp, b2-13-small-loss-large-sign, b2-13-check-sign, b2-13-seven-shared-three-round, b2-13-carbon-dioxide-as-a-handle, b2-13-stairs-up-and-down, b2-13-idle-circle, b2-13-check-way-up, b2-13-ten-times-the-enzyme, b2-13-control-is-shared, b2-13-levels-tell-the-gate, b2-13-check-control, b2-13-phosphate-turns-it, b2-13-one-calls-a-thousand, b2-13-map-gates, b2-13-check-switch, b2-13-lab-strips, b2-13-data-ten-steps-from-rest, b2-13-error-slowest-step, b2-13-summary-gates, b2-13-problem-branch]
 sims: []
 data: [red-cell-steps, liver-start-values, phosphofructokinase-two-places]
 sources: [wikipediaglycolysis2026, konig2012, evans1981, morenosanchez2008, wikipediagluconeogenesis2026, wikipediametaboliccontrol2026, wikipediapfk2026, wikipediaadenylatekinase2026, beardqian2007, conley1997, torres1986, tanner2018, wikipediaglycogenphosphorylase2026, wikipediaglycogensynthase2026, wikipediapyruvatecarboxylase2026, wikipediafutilecycle2026, loertscher2014, booth2021]

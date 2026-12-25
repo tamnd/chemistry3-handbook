@@ -1,0 +1,45 @@
+# B2, chapter 13. The store of a red blood cell, 2.00 mmol/L of ATP, ADP and AMP together, with 1.85 mmol/L of ATP at the start and the constant 1.
+# The still picture is figs/B2/b2-13-small-loss-large-sign.py.
+inputs:
+  - key: loss
+    label: {en: "Loss of ATP, percent", vi: "ATP mất đi, phần trăm"}
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: atp
+    label: {en: "ATP", vi: "ATP"}
+    unit: "mmol/L"
+    digits: 2
+  - key: adp
+    label: {en: "ADP", vi: "ADP"}
+    unit: "mmol/L"
+    digits: 2
+  - key: amp
+    label: {en: "AMP", vi: "AMP"}
+    unit: "mmol/L"
+    digits: 3
+  - key: more
+    label: {en: "AMP, times its start", vi: "AMP, gấp mấy lần lúc đầu"}
+    digits: 1
+say:
+  start:
+    en: "The store is full. There is about 175 times as much ATP as AMP."
+    vi: "Kho đang đầy. ATP nhiều hơn AMP khoảng 175 lần."
+  small:
+    en: "ATP has lost a little. AMP has already grown by a large factor."
+    vi: "ATP mới giảm chút ít. AMP đã tăng lên nhiều lần."
+  loud:
+    en: "ATP is still the largest of the three. AMP has more than four times its start: this is the sign."
+    vi: "ATP vẫn nhiều nhất trong ba chất. AMP đã hơn bốn lần lúc đầu: đó là tín hiệu."
+# The numbers come from a second program (Python, by halving an interval).
+checks:
+  - in: {loss: 0}
+    out: {atp: 1.85, adp: 0.139483442802, amp: 0.0105165571978, more: 1, say: start}
+  - in: {loss: 5}
+    out: {atp: 1.7575, adp: 0.215962433701, amp: 0.0265375662988, more: 2.52340816482, say: small}
+  - in: {loss: 10}
+    out: {atp: 1.665, adp: 0.285905673269, amp: 0.0490943267311, more: 4.6682888523, say: loud}
+  - in: {loss: 20}
+    out: {atp: 1.48, adp: 0.407693338832, amp: 0.112306661168, more: 10.6790329815, say: loud}

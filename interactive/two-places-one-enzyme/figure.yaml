@@ -1,0 +1,44 @@
+# B2, chapter 13. Phosphofructokinase of a bacterium (4PFK), to turn. The still picture is figs/B2/b2-13-two-places-one-enzyme.py.
+# The distances go from the middle of one guest to the middle of another one.
+uses: space
+inputs:
+  - key: chains
+    label: {en: "Chains to show", vi: "Số chuỗi hiện ra"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: beside
+    label: {en: "From the sugar to the ADP beside it", vi: "Từ đường đến ADP bên cạnh"}
+    unit: "Å"
+    digits: 0
+  - key: across
+    label: {en: "From the second place to the nearest sugar", vi: "Từ chỗ thứ hai đến phân tử đường gần nhất"}
+    unit: "Å"
+    digits: 0
+say:
+  less:
+    en: "Not all chains are there. Look where the red guest sits: at the edge of its chain, where the next one would touch it."
+    vi: "Chưa hiện đủ các chuỗi. Hãy nhìn chỗ khách màu đỏ: nó ở mép chuỗi của mình, nơi chuỗi kế bên sẽ chạm vào."
+  four:
+    en: "Four equal chains. Each red guest sits between two of them, far from the sugar."
+    vi: "Bốn chuỗi giống nhau. Mỗi khách màu đỏ nằm giữa hai chuỗi, cách xa đường."
+# From a second program (Python with numpy) with the atoms of the guests in tenths of an angstrom.
+checks:
+  - in: {chains: 4, turn: 0, tilt: 20}
+    out: {beside: 13.80295018048, across: 23.29715655705, say: four}
+  - in: {chains: 1, turn: 90, tilt: 0}
+    out: {beside: 13.80295018048, across: 23.29715655705, say: less}
