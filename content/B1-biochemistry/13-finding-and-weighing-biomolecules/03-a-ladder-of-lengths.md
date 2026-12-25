@@ -70,7 +70,7 @@ There are larger errors, and you can foretell them from the plan itself. The pla
 
 And there is an error that no ruler will find. Look at the last lane, after all four sieves. There is one clean band. In truth there are two proteins in it, much T with 30.0 kDa and a little D with 31.2. Their bands lie half a millimetre apart, and each is a millimetre thick. *One band means one length. It does not mean one protein.*
 
-How would you find D? You need a method that sees 1.2 kDa, or 4 percent. The next section has one that sees a single hydrogen atom.
+How would you find D? You need a method that sees 1.2 kDa, or 4 percent. The next section has one that sees a single hydrogen atom in a small piece of a protein.
 
 ::: check chk:a-ladder-of-lengths
 1. Read the two bands of the sample in @fig:wgh-check-band. Give each mass with an honest number of digits.

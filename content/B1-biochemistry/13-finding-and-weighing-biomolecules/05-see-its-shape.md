@@ -10,7 +10,7 @@ You have caught it, and you know its name. What does it look like? No microscope
 
 **A strong magnet.** NMR leaves the protein in water. It does not take a picture. It measures which hydrogen atoms are near each other, thousands of short distances, and a computer looks for the folds in which all of them are true at once. So one gets not one model but a bundle of them. It works best for small proteins.
 
-**Frozen water and electrons.** One freezes a thin film of the solution so fast that the water has no time to form crystals. The proteins are caught in it, each one lying in another way. An electron microscope takes a hundred thousand grey and grainy pictures, and a computer adds the ones that show the same side. This method, cryo-EM, needs no crystal, and it is at its best with *large* things. Below about 50 thousand g/mol it becomes hard.
+**Frozen water and electrons.** One freezes a thin film of the solution so fast that the water has no time to form crystals. The proteins are caught in it, each one lying in another way. An electron microscope takes a hundred thousand grey and grainy pictures, and a computer adds the ones that show the same side. This method, cryo-EM, needs no crystal, and it is at its best with *large* things. Small proteins are hard for it.
 
 A fourth way does not look at all. A computer that has learned from the known structures *predicts* the shape from the sequence. In 2024 half of the Nobel Prize went to the makers of such a program, and there are predictions for nearly all 200 million known proteins [@nobelchemistry2024]. They are often good. But a prediction is not a measurement. When you open a file, look first which of the two it is.
 

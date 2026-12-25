@@ -48,11 +48,11 @@ The peak at 1590.46 has 9 protons, and its neighbour has 10. From the first peak
 *Check.* The second peak must give the same mass. It does: $10 \times (1431.52 - 1.0073) = 14{,}305.1$ g/mol. And $z$ has come out as a whole number by itself. If it does not, the two peaks are no neighbours, or they do not belong to one protein.
 :::
 
-What if you had guessed wrong? Take 8 for the first peak and 9, 10, 11 for the next ones. Then the four peaks give 12,716, then 12,875, 13,005 and 13,113 g/mol. They do not agree with each other. With 9 all four give 14,305. The moving figure lets you try it. *A wrong charge gives the lie to itself.*
+What if you had guessed wrong? Take 8 for the first peak and 9, 10, 11 for the next ones. Then the four peaks give 12,716, then 12,875, 13,005 and 13,113 g/mol. They do not agree with each other. With 9 all four give 14,305. The moving figure lets you try it. *A wrong charge shows itself at once.*
 
 ## What a whole mass tells {#sec:wgh-whole-mass}
 
-Compare with the sum of the parts. If you add the 129 residues of lysozyme and one water, you get 14,313.2 g/mol. We have measured 14,305.1. Eight are missing. That is no error, for the instrument is far better than that. Lysozyme has eight cysteines, and each disulfide bond costs two hydrogen atoms, as Chapter 3 has shown. Four bonds, eight hydrogen atoms: *all four bridges are closed*. One number has told us this, and nobody had to look at the shape.
+Compare with the sum of the parts. If you add the 129 residues of lysozyme and one water, you get 14,313.2 g/mol. The peaks have given 14,305.1. Eight are missing. That is no error, for the instrument is far better than that. Lysozyme has eight cysteines, and each disulfide bond costs two hydrogen atoms, as Chapter 3 has shown. Four bonds, eight hydrogen atoms: *all four bridges are closed*. One number has told us this, and nobody had to look at the shape.
 
 In the same way the instrument sees whatever else has happened to the chain. An added oxygen atom shows as 16 more, a phosphate group as 80 more, and a missing amino acid shows as its own mass. And our two proteins T and D, which made one band in the gel, now make two families. With 30,000 and 31,200 g/mol they are far apart.
 
@@ -96,5 +96,5 @@ A last question stays open. Which order do the letters in a piece have? LIFAGK a
 :::
 
 ::: figure fig:wgh-check-which {fig=b1-13-check-which-protein width=0.95}
-For check question 4. Five measured pieces, and the computed pieces of two proteins, P and Q. Computed for this page.
+For check question 4. Five pieces with a small scatter added, as a machine would measure them (simulated), and the computed pieces of two proteins, P and Q. Computed for this page.
 :::

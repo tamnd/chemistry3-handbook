@@ -156,16 +156,16 @@ MEASURED = (834.48, 836.44, 864.46, 912.40, 1100.50)
 
 
 @figure("b1-13-check-which-protein", size=(0.95 * FULL, 3.0), kind="spectrum",
-        alt="Three rows of strokes. Protein P: 738.34, 741.39, 749.39, 805.46, 834.47, 888.46 and 957.43. Measured: 834.48, 836.44, 864.46, 912.40 and 1100.50. "
+        alt="Three rows of strokes. Protein P: 738.34, 741.39, 749.39, 805.46, 834.47, 888.46 and 957.43. Measured (simulated): 834.48, 836.44, 864.46, 912.40 and 1100.50. "
             "Protein Q: 832.43, 834.47, 836.45, 864.45, 868.46 and 1100.51.")
 def which(c):
     page(c, 0.95 * FULL, 3.0)
     x0, w, lo, hi = 1.95, 10.6, 725, 1115
-    rows = ((5.3, "P", sorted(round(one(s), 2) for s in P), PROTEIN), (3.2, "measured", MEASURED, "ink"), (1.1, "Q", sorted(round(one(s), 2) for s in Q), DNA))
+    rows = ((5.3, "P", sorted(round(one(s), 2) for s in P), PROTEIN), (3.2, ["measured", "(simulated)"], MEASURED, "ink"), (1.1, "Q", sorted(round(one(s), 2) for s in Q), DNA))
     for y, t, vals, colour in rows:
         at = strokes(c, x0, w, y, 0.75, lo, hi, vals, colour, 1.5)
         c.segment((x0, y), (x0 + w, y), color="muted", width=0.8)
-        words(c, (0.1, y + 0.37), t if t == "measured" else f"protein {t}", colour, gap=0)
+        lines(c, (0.1, y + 0.37), t if isinstance(t, list) else [f"protein {t}"], colour, gap=0)
         place = []
         for v in vals:
             u = at(v)

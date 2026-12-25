@@ -32,4 +32,4 @@ The archive of protein structures has a guide for learners, *PDB-101*. Its pages
 2. The one with the best books is not always the one with the most protein. In what other work is a loss that you know better than a gain that you cannot explain?
 3. A computer predicts a shape, and a crystal shows one. When would you trust the first, and when would you wait for the second?
 
-And one thing to show, without any laboratory: write the letters of ubiquitin on a strip of paper (@fig:wgh-cut), cut it behind each K and R, and mix the pieces. Let the others find out which piece came first. They will see that the pieces give the name and not the order. The only danger is the scissors: cut away from your hand, and lay them down closed.
+And one thing to show, without any laboratory: write the letters of ubiquitin on a strip of paper (@fig:wgh-cut), cut it behind each K and R, and mix the pieces. Let the others find out which piece came first. They will see that the pieces give the name and not the order. The only danger is the scissors. A child cuts only beside an adult. Cut away from your hand, and lay them down closed.

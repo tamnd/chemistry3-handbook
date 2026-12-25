@@ -24,7 +24,7 @@ What stands in the room: 1 the slab, 2 the current, 3 the dye bath, 4 the sample
 - **The sample liquid** contains the detergent SDS as a powder or in water. The dust irritates nose and lungs, so one trained person weighs it under a hood, and the visitors do not.
 - **Waste.** Gel and dye go into marked containers and not into the sink.
 - **Leaving the room:** gloves off first, then everybody washes the hands. Nobody eats or drinks there.
-- **When something is wrong:** the person in charge switches the current off at the wall. After a splash the skin or the eye is held under running water at once, and a doctor is called.
+- **When something is wrong:** the person in charge switches the current off at the wall. After a shock somebody calls the emergency number, when the current is off. After a splash the skin or the eye is held under running water at once, and a doctor is called.
 
 :::
 

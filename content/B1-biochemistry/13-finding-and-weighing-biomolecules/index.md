@@ -2,7 +2,7 @@
 title: Finding and Weighing Biomolecules
 ---
 
-A cup of soup has five grams of protein in it. It is not one protein. In a real cell there are thousands of kinds, and in our soup we allow ourselves six. One of the six is wanted. There are thirty milligrams of it, about as much as a few grains of rice weigh, and the other 4970 mg look exactly the same: like nothing at all, dissolved in water.
+A cup of soup has five grams of protein in it. It is not one protein. In a real cell there are thousands of kinds, and in our soup we allow ourselves six. One of the six is wanted. There are thirty milligrams of it, about as much as one grain of rice weighs, and the other 4970 mg look exactly the same: like nothing at all, dissolved in water.
 
 ::: figure fig:wgh-opening {fig=b1-13-opening-six-proteins width=1}
 The soup of this chapter. Six proteins, each with four properties. T is the one that we want. The names and all numbers are invented for this page.

@@ -32,7 +32,7 @@ Most people say "the small ones", for that is how a kitchen sieve works. Here it
 Beads with tunnels. The large protein stays outside and takes the short way. The small one visits the tunnels. A drawing, not to scale.
 :::
 
-You can put numbers on it. A small column has 35 mL of liquid *between* the beads and 55 mL *inside* the tunnels. A molecule that never enters comes out after 35 mL. A grain of salt goes everywhere, and it comes out after $35 + 55 = 90$ mL. A protein that can use the share $K$ of the tunnels comes out after
+You can put numbers on it. Take a small column, invented for this page. It has 35 mL of liquid *between* the beads and 55 mL *inside* the tunnels. A molecule that never enters comes out after 35 mL. A grain of salt goes everywhere, and it comes out after $35 + 55 = 90$ mL. A protein that can use the share $K$ of the tunnels comes out after
 
 $$ V = 35 + 55K \quad \text{in mL.} $$ {#eq:wgh-size-column}
 

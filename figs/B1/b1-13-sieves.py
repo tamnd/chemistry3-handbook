@@ -28,7 +28,7 @@ def opening(c):
     for k, n in enumerate(SIX):
         x = x0 + k * d
         mg, _, plus, oil, hold, kda = SOUP[n]
-        protein(c, n, x, 5.8, 0.55, partner=True, ground=tint(PROTEIN, 0.9))
+        protein(c, n, x + {"D": -0.05, "E": 0.1}.get(n, 0), 5.8, 0.55, partner=True, ground=tint(PROTEIN, 0.9))
         words(c, (x, 3.95), f"{mg}" if mg != 1990 else "1990", "ink", "center", 0)
         words(c, (x, 3.25), f"{kda:g}", "ink", "center", 0)
         badge(c, "plus" if plus else "minus", x, 2.55, 0.19)

@@ -6,7 +6,7 @@ A shop that counts its money only once a year learns too late in which week it w
 
 ## How much? Ask the light {#sec:wgh-how-much}
 
-Proteins have no colour, for our eyes. But two of the twenty side chains swallow light that we cannot see, in the ultraviolet near 280 nm. They are the flat rings of tryptophan and tyrosine. Send light of 280 nm through the solution, and the absorbance tells how many rings are in the way (@eq:sol-beer-lambert).
+Most proteins have no colour, for our eyes. But two of the twenty side chains swallow light that we cannot see, in the ultraviolet near 280 nm. They are the flat rings of tryptophan and tyrosine. Send light of 280 nm through the solution, and the absorbance tells how many rings are in the way (@eq:sol-beer-lambert).
 
 ::: figure fig:wgh-light-280 {fig=b1-13-light-at-280 width=1}
 Left, how a protein swallows ultraviolet light: lysozyme with 1 g/L in 1 cm. The curve is computed from the measured curves of the amino acids with flat rings [@omlctryptophan2026]. Right, two bars for the same protein and two for DNA with a tenth of the concentration [@wikipedianucleicacidquantitation2026]. DNA swallows more at 260 nm, and protein more at 280 nm.
