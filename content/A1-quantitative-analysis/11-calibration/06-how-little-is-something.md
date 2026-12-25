@@ -91,7 +91,7 @@ You see that the eye gets the same treatment as the instrument. There is a blank
 Which one sees less, the eye or the instrument? @fig:cal-eye-instrument compares three of them for a blue food dye. In a glass that is 6 cm wide the camera of a phone comes about as low as a school instrument with a cell of 1 cm. The phone has the longer way through the liquid, and the instrument has the smaller scatter. The eye lies somewhere near them, and we can say only between which two glasses of Volume P2.
 
 ::: figure fig:cal-eye-instrument {fig=a1-11-eye-against-instrument width=1}
-The smallest amount of a blue dye that is seen. The phone and the instrument are computed with three times the scatter. The bar of the eye goes from the fourth glass of Volume P2, which looks like water, to the third, whose blue shows with a white sheet behind it (P2, @fig:sol-opening).
+The smallest amount of a blue dye that is seen. The phone and the instrument are computed with three times the scatter. The bar of the eye goes from the fourth glass of Volume P2, which looks like water, to the third, whose blue shows with a white sheet behind it (@fig:sol-opening).
 :::
 
 ## How to write it down {#sec:cal-report}

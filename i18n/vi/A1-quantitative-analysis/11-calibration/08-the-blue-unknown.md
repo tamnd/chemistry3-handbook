@@ -1,7 +1,7 @@
 ---
 title: Cốc xanh bí ẩn
 source: content/A1-quantitative-analysis/11-calibration/08-the-blue-unknown.md
-source_hash: c6119d43
+source_hash: a6aa9354
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Thứ bạn dựng lên. Dung dịch xanh loãng với ống tiêm của nó, n�
 6. Đặt điện thoại lên chồng sách, ngang độ cao của chất lỏng, càng xa càng tốt miễn là cả hàng còn nằm trong hình. Chụp một tấm hình của cả hàng.
 7. Lấy các cốc từ 0 đến 4 đi và đặt W1 đến W4 vào chỗ của chúng, bên cạnh W0. Chụp tấm hình thứ hai ngay, trước khi ánh sáng thay đổi.
 
-**Các con số.** Mở hai tấm hình trong một chương trình cho thấy con số đỏ $v$ của một điểm. Đọc năm điểm ở giữa mỗi cốc, và lấy trung bình. Con số đỏ không phải là ánh sáng (P2, @pit:sol-pixel-is-not-light). Bảng này đổi nó thành ánh sáng, và giữa hai giá trị thì bạn đi theo một vạch thẳng.
+**Các con số.** Mở hai tấm hình trong một chương trình cho thấy con số đỏ $v$ của một điểm. Đọc năm điểm ở giữa mỗi cốc, và lấy trung bình. Con số đỏ không phải là ánh sáng (@pit:sol-pixel-is-not-light). Bảng này đổi nó thành ánh sáng, và giữa hai giá trị thì bạn đi theo một vạch thẳng.
 
 | $v$ | 100 | 120 | 140 | 160 | 180 | 200 | 220 | 240 |
 | --- | --: | --: | --: | --: | --: | --: | --: | --: |

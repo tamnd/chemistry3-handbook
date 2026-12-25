@@ -1,7 +1,7 @@
 ---
 title: Hãy trò chuyện, và ghi chú
 source: content/O1-organic-chemistry-i/02-drawing-without-fear/notes.md
-source_hash: de382fc0
+source_hash: fd8e3aac
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,6 @@ Bài thực hành ở nhà mất ba đến năm ngày. Chưa có người nào l
 
 ## Đọc tiếp
 
-- Cái gì giữ các phân tử lại với nhau thì có trong Tập P1, @sec:the-hydrogen-bond và @sec:clouds-that-lean.
+- Cái gì giữ các phân tử lại với nhau thì có trong @sec:the-hydrogen-bond và @sec:clouds-that-lean.
 - Cách vẽ và gọi tên tất cả những thứ này có trong Tập F4, từ Chương 5 đến Chương 11.
 - Bước tiếp theo là Chương 3. Chương ấy hỏi các electron ở đâu, và cho từ "kéo" một con số.

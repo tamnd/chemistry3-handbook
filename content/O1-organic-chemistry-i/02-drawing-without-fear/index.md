@@ -30,7 +30,7 @@ After this chapter you can:
 3. Which of these molecules can make hydrogen bonds with its own kind: ethanol, propane, methoxymethane?
 4. What holds the molecules of petrol together, so that petrol is a liquid and not a gas?
 
-The answers are: ten; one; only ethanol; the weak pull between clouds of electrons that lean, and this pull grows with the length of the molecule. If question 1 or 2 was hard, go back to F4, Chapter 5 (@law:ske-hidden-hydrogens). If question 3 or 4 was hard, read P1, @sec:the-hydrogen-bond and @sec:clouds-that-lean. Everything in this chapter stands on these four answers.
+The answers are: ten; one; only ethanol; the weak pull between clouds of electrons that lean, and this pull grows with the length of the molecule. If question 1 or 2 was hard, go back to F4, Chapter 5 (@law:ske-hidden-hydrogens). If question 3 or 4 was hard, read @sec:the-hydrogen-bond and @sec:clouds-that-lean. Everything in this chapter stands on these four answers.
 
 ## Predict
 

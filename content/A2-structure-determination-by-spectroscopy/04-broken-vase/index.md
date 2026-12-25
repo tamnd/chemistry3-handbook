@@ -44,7 +44,7 @@ You need four things.
 
 *The isotopes* (Chapter 3). One bromine gives two peaks of nearly equal height, two units apart. One chlorine gives two peaks as 3 to 1.
 
-*How much a plus charge costs* (O1 Chapter 7, @ex:hil-cation-cost). A carbon atom with three neighbours of carbon carries a plus charge more cheaply than one with two, and a bare $\ce{CH3+}$ is the most expensive of them. The charge is also cheap on a carbon atom beside a ring of benzene.
+*How much a plus charge costs* (@ex:hil-cation-cost). A carbon atom with three neighbours of carbon carries a plus charge more cheaply than one with two, and a bare $\ce{CH3+}$ is the most expensive of them. The charge is also cheap on a carbon atom beside a ring of benzene.
 
 *Half arrows* (O1 Chapter 12 and @sec:arr-hook). An arrow with half a head moves one electron. When a bond breaks evenly, each side takes one of its two electrons (@def:rad-homolysis).
 

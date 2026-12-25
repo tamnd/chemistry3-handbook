@@ -1,7 +1,7 @@
 ---
 title: Ít đến đâu thì vẫn còn là một cái gì đó?
 source: content/A1-quantitative-analysis/11-calibration/06-how-little-is-something.md
-source_hash: 4bd84377
+source_hash: 1af3ec5b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Bạn thấy đấy, con mắt được đối xử như cái máy. Có một m�
 Cái nào nhìn thấy lượng ít hơn, mắt hay máy? @fig:cal-eye-instrument so sánh ba thứ, với một phẩm màu thực phẩm màu xanh lam. Với một cái cốc rộng 6 cm, máy ảnh của điện thoại xuống được thấp gần bằng một cái máy ở trường học với cuvette 1 cm. Điện thoại có quãng đường qua chất lỏng dài hơn, còn máy thì có độ phân tán nhỏ hơn. Mắt nằm đâu đó gần chúng, và chúng tôi chỉ nói được nó nằm giữa hai cốc nào của Tập P2.
 
 ::: figure fig:cal-eye-instrument {fig=a1-11-eye-against-instrument width=1}
-Lượng nhỏ nhất của một chất màu xanh lam mà người ta thấy được. Điện thoại và máy được tính với ba lần độ phân tán. Thanh của mắt đi từ cốc thứ tư của Tập P2, cốc trông như nước, đến cốc thứ ba, cốc lộ ra màu xanh khi có một tờ giấy trắng phía sau (P2, @fig:sol-opening).
+Lượng nhỏ nhất của một chất màu xanh lam mà người ta thấy được. Điện thoại và máy được tính với ba lần độ phân tán. Thanh của mắt đi từ cốc thứ tư của Tập P2, cốc trông như nước, đến cốc thứ ba, cốc lộ ra màu xanh khi có một tờ giấy trắng phía sau (@fig:sol-opening).
 :::
 
 ## Viết nó ra thế nào {#sec:cal-report}

@@ -31,7 +31,7 @@ After this chapter you can:
 3. A reaction gives off heat. Does its equilibrium constant grow or fall when it gets warmer?
 4. In the growth of a chain, what does the rate constant $k_\mathrm{p}$ belong to?
 
-The answers are these. In question 1, $\Delta G = \Delta H - T\Delta S = -70 + 298 \times 0.104 = \qty{-39}{kJ/mol}$, and the change goes by itself (@def:gib-gibbs-energy in P3, Chapter 6). In question 2 it is 1 (@der:ext-k-from-g in P3, Chapter 12). In question 3 it falls (@der:far-van-t-hoff in P2, Chapter 5). In question 4 it belongs to the step in which a living end takes one more monomer. This is the longest part of Chapter 7. If question 1 was hard, read @der:why-turning-temperature in P2, Chapter 4, first. The turning temperature is the idea of this whole chapter.
+The answers are these. In question 1, $\Delta G = \Delta H - T\Delta S = -70 + 298 \times 0.104 = \qty{-39}{kJ/mol}$, and the change goes by itself (@def:gib-gibbs-energy, Chapter 6). In question 2 it is 1 (@der:ext-k-from-g, Chapter 12). In question 3 it falls (@der:far-van-t-hoff, Chapter 5). In question 4 it belongs to the step in which a living end takes one more monomer. This is the longest part of Chapter 7. If question 1 was hard, read @der:why-turning-temperature, Chapter 4, first. The turning temperature is the idea of this whole chapter.
 
 ## Predict
 

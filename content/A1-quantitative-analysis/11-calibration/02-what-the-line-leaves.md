@@ -2,7 +2,7 @@
 title: What the Line Leaves
 ---
 
-Volume F3 told you to draw the residuals before you believe a line (F3, @sec:fit-four-shapes). Here you do it for a living. You have to decide whether you may use the line, and what you do when you may not.
+Volume F3 told you to draw the residuals before you believe a line (@sec:fit-four-shapes). Here you do it for a living. You have to decide whether you may use the line, and what you do when you may not.
 
 ## Forty points and an arch {#sec:cal-arch}
 

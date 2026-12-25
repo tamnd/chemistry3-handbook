@@ -15,7 +15,7 @@ This is a small heap, less than a teaspoon. Now measure 250 mL of water, tip the
 
 ## A quarter of a percent {#sec:mak-fill-not-add}
 
-You know from P2, @sec:sol-do-not-add-a-litre, why not. The concentration is divided by the volume of the *solution*, and the salt needs room in it. With 342 g of sugar the mistake was 17 percent.
+You know from @sec:sol-do-not-add-a-litre why not. The concentration is divided by the volume of the *solution*, and the salt needs room in it. With 342 g of sugar the mistake was 17 percent.
 
 How large is it here? At 20 °C the 2.19 g of salt make 250 mL of water larger by 0.6 mL, as you can find from measured volumes of salt water [@rogers1982, Table A-4]. That is a quarter of one percent. In a jug you would never see it. In a flask with a thin neck you do. @fig:mak-fill-to-not-add shows the two flasks: in the left one the liquid stands 3.5 mm too high.
 

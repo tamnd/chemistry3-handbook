@@ -1,12 +1,12 @@
 ---
 title: Đường thẳng để lại gì
 source: content/A1-quantitative-analysis/11-calibration/02-what-the-line-leaves.md
-source_hash: de5571f2
+source_hash: e09aa74f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Tập F3 dặn bạn vẽ các phần dư trước khi tin một đường thẳng (F3, @sec:fit-four-shapes). Ở đây bạn làm việc ấy như một nghề. Bạn phải quyết định có được dùng đường thẳng không, và làm gì khi không được.
+Tập F3 dặn bạn vẽ các phần dư trước khi tin một đường thẳng (@sec:fit-four-shapes). Ở đây bạn làm việc ấy như một nghề. Bạn phải quyết định có được dùng đường thẳng không, và làm gì khi không được.
 
 ## Bốn mươi điểm và một hình cung {#sec:cal-arch}
 

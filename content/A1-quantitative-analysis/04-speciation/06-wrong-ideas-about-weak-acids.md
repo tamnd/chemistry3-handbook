@@ -2,7 +2,7 @@
 title: Two Wrong Ideas about Weak Acids
 ---
 
-Two wrong ideas have a place in the sections before: that the name on the label is the particle in the water (@sec:spc-crowd), and that a thin acid can have a pH of 8 (@sec:spc-short-fails). Volume P2 collected others, for example that a strong acid is one that holds together (P2, @sec:pro-two-questions). Here are two more. We found no study that counts how common they are. We put them here because each of them gives a wrong number.
+Two wrong ideas have a place in the sections before: that the name on the label is the particle in the water (@sec:spc-crowd), and that a thin acid can have a pH of 8 (@sec:spc-short-fails). Volume P2 collected others, for example that a strong acid is one that holds together (@sec:pro-two-questions). Here are two more. We found no study that counts how common they are. We put them here because each of them gives a wrong number.
 
 ::: misconception mis:spc-weak-is-whole (A weak acid is a solution of whole molecules)
 In vinegar, more than 99 of 100 molecules of ethanoic acid are whole. Many books say so, and it is true. So is ethanoic acid whole in your blood?

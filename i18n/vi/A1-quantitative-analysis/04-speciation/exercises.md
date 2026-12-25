@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-quantitative-analysis/04-speciation/exercises.md
-source_hash: dbd74b9e
+source_hash: ccbd469c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -193,7 +193,7 @@ Hydrochloric acid cho đi mọi proton của nó. Đây là một phép tính tr
 :::
 
 ::: exercise exr:spc-stomach {level=3 kind=context}
-Aspirin có một proton để cho, và hằng số của nó là 3,5 [@pubchem2026]. Trong E1 bạn đã thấy rằng dạng không mang điện lọt qua lớp vỏ của tế bào dễ nhất (E1, @sec:pil-wall).
+Aspirin có một proton để cho, và hằng số của nó là 3,5 [@pubchem2026]. Trong E1 bạn đã thấy rằng dạng không mang điện lọt qua lớp vỏ của tế bào dễ nhất (@sec:pil-wall).
 
 (a) Hãy tìm tỉ phần của phân tử còn nguyên ở pH 1,5 và ở pH 6,5.
 

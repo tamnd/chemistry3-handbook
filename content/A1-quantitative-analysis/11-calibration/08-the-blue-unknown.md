@@ -63,7 +63,7 @@ What you build. The thin blue solution with its syringe, the five cups with the 
 6. Set the phone on the books, at the height of the liquid, as far away as the picture allows. Take one picture of the whole row.
 7. Take away the cups 0 to 4 and put W1 to W4 in their place, beside W0. Take the second picture at once, before the light changes.
 
-**The numbers.** Open the pictures in a program that shows the red number $v$ of a point. Read five points in the middle of each cup, and take the mean. The red number is not the light (P2, @pit:sol-pixel-is-not-light). This table turns it into light, and between two values you go along a line.
+**The numbers.** Open the pictures in a program that shows the red number $v$ of a point. Read five points in the middle of each cup, and take the mean. The red number is not the light (@pit:sol-pixel-is-not-light). This table turns it into light, and between two values you go along a line.
 
 | $v$ | 100 | 120 | 140 | 160 | 180 | 200 | 220 | 240 |
 | --- | --: | --: | --: | --: | --: | --: | --: | --: |

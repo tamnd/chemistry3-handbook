@@ -1,7 +1,7 @@
 ---
 title: Đơn vị kiểm tra phương trình
 source: content/F1-mathematics-for-chemists/01-numbers-with-units/03-the-units-check-the-equation.md
-source_hash: e53b7099
+source_hash: 1728c9d6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Thời gian $x^2/D$ với nước ở 25 °C theo quãng đường. Trên cả h
 
 ## Điều đơn vị không thấy {#sec:uni-cannot-see}
 
-Ta đã lấy $C = 1$. Đơn vị không nói vậy, vì một con số thuần tuý không có đơn vị. Ở Tập F2, @ex:bat-a-day-or-a-second dùng $t = x^2/(2D)$. Công thức đó hợp với quãng đường dọc theo một đường thẳng. Nếu phân tử được đi theo cả ba chiều của không gian thì số 2 thành số 6. Cả ba công thức đều qua được phép thử đơn vị. Vậy hãy hiểu 12 giờ của chúng ta là "vài giờ, chứ không phải vài giây hay vài năm", đừng dùng nó để đặt đồng hồ.
+Ta đã lấy $C = 1$. Đơn vị không nói vậy, vì một con số thuần tuý không có đơn vị. @ex:bat-a-day-or-a-second dùng $t = x^2/(2D)$. Công thức đó hợp với quãng đường dọc theo một đường thẳng. Nếu phân tử được đi theo cả ba chiều của không gian thì số 2 thành số 6. Cả ba công thức đều qua được phép thử đơn vị. Vậy hãy hiểu 12 giờ của chúng ta là "vài giờ, chứ không phải vài giây hay vài năm", đừng dùng nó để đặt đồng hồ.
 
 Còn một giới hạn thứ hai, nằm ngay ở dòng đầu của phép suy ra. Ta đã giả sử không có gì khác tham gia. Nếu một bên cốc ấm hơn, nước sẽ chảy và phân tử trôi theo dòng. Khi đó có thêm một tốc độ, mà có tốc độ thì có một cách khác để tạo ra thời gian: $x$ chia cho tốc độ. Đơn vị chỉ cho bạn công thức khi bạn đưa cho chúng đúng danh sách.
 

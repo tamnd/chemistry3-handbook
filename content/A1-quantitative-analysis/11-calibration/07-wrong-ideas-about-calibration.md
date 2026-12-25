@@ -2,7 +2,7 @@
 title: Three Wrong Ideas about Calibration
 ---
 
-Volume F3 has four wrong ideas about lines, and one of them is that a good $r^2$ makes a line (F3, @mis:fit-good-r-means-line). In an analysis this idea costs you milligrams, so you find it here once more, with a price. The other two are about the instrument and about nothing.
+Volume F3 has four wrong ideas about lines, and one of them is that a good $r^2$ makes a line (@mis:fit-good-r-means-line). In an analysis this idea costs you milligrams, so you find it here once more, with a price. The other two are about the instrument and about nothing.
 
 ::: misconception mis:cal-r-is-a-mark (The number at the bottom is a mark for the line)
 Somebody shows you a calibration with $r^2 = 0.996$ and says: "Better than 0.99, so the line is good." What do you ask for?

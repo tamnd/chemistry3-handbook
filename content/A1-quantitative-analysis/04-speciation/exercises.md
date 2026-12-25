@@ -189,7 +189,7 @@ Hydrochloric acid gives all its protons away. This is a sum on paper: a solution
 :::
 
 ::: exercise exr:spc-stomach {level=3 kind=context}
-Aspirin has one proton to give, and its constant is 3.5 [@pubchem2026]. In E1 you saw that the form with no charge slips best through the skin of a cell (E1, @sec:pil-wall).
+Aspirin has one proton to give, and its constant is 3.5 [@pubchem2026]. In E1 you saw that the form with no charge slips best through the skin of a cell (@sec:pil-wall).
 
 (a) Find the share of the whole molecule at pH 1.5 and at pH 6.5.
 

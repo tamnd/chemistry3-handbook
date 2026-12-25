@@ -1,12 +1,12 @@
 ---
 title: Ba ý nghĩ sai về hiệu chuẩn
 source: content/A1-quantitative-analysis/11-calibration/07-wrong-ideas-about-calibration.md
-source_hash: 6a47baf6
+source_hash: 6d31c6cd
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Tập F3 có bốn ý nghĩ sai về đường thẳng, và một trong số đó là: một $r^2$ đẹp thì làm nên một đường thẳng (F3, @mis:fit-good-r-means-line). Trong một phép phân tích, ý nghĩ này làm bạn mất những miligam, vì vậy bạn gặp lại nó ở đây, có kèm giá. Hai ý nghĩ kia nói về cái máy và về chuyện không có gì.
+Tập F3 có bốn ý nghĩ sai về đường thẳng, và một trong số đó là: một $r^2$ đẹp thì làm nên một đường thẳng (@mis:fit-good-r-means-line). Trong một phép phân tích, ý nghĩ này làm bạn mất những miligam, vì vậy bạn gặp lại nó ở đây, có kèm giá. Hai ý nghĩ kia nói về cái máy và về chuyện không có gì.
 
 ::: misconception mis:cal-r-is-a-mark (Con số ở cuối trang là điểm chấm cho đường thẳng)
 Có người cho bạn xem một lần hiệu chuẩn có $r^2 = 0{,}996$ và nói: "Hơn 0,99, vậy là đường thẳng tốt." Bạn đòi xem gì?

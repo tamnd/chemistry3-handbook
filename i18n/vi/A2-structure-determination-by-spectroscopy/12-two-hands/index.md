@@ -1,7 +1,7 @@
 ---
 title: Vụ án hai bàn tay
 source: content/A2-structure-determination-by-spectroscopy/12-two-hands/index.md
-source_hash: 7886eab5
+source_hash: 492eb11d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Bạn cần ba điều. Điều thứ nhất là tay của phân tử, với các [[enantiomers>|đồng phân đối quang]], các [[diastereomers>|đồng phân dia]] và sự quay của ánh sáng (O1 Chương 6, @sec:mir-three-things). Điều thứ hai là diện tích của một tín hiệu proton (Chương 7). Điều thứ ba là cái lược của hai nguyên tử hydrogen trò chuyện với nhau (Chương 8).
+Bạn cần ba điều. Điều thứ nhất là tay của phân tử, với các [[enantiomers>|đồng phân đối quang]], các [[diastereomers>|đồng phân dia]] và sự quay của ánh sáng (@sec:mir-three-things). Điều thứ hai là diện tích của một tín hiệu proton (Chương 7). Điều thứ ba là cái lược của hai nguyên tử hydrogen trò chuyện với nhau (Chương 8).
 
 1. Cứ một trăm phân tử của một mẫu thì có 90 phân tử thuộc tay này và 10 phân tử thuộc tay kia. Lượng dư của nó là bao nhiêu?
 2. Trong các dạng sau, hai dạng nào là ảnh trong gương của nhau: (2*R*,3*R*), (2*R*,3*S*), (2*S*,3*S*)?

@@ -34,7 +34,7 @@ This is a rough guess, and it knows nothing about the monomer. For ethene, for s
 
 ## What the instrument says {#sec:cei-what-the-instrument-says}
 
-In 1950 Donald Roberts at the National Bureau of Standards in Washington put the published heats together in one table [@roberts1950heats]. Some of them came from a calorimeter in which the monomer turned into polymer. Others came from the heats of combustion of the monomer and of the polymer: burn both, and the difference is the heat of the step between them. This is the law of Hess at work (@law:hea-hess in P3).
+In 1950 Donald Roberts at the National Bureau of Standards in Washington put the published heats together in one table [@roberts1950heats]. Some of them came from a calorimeter in which the monomer turned into polymer. Others came from the heats of combustion of the monomer and of the polymer: burn both, and the difference is the heat of the step between them. This is the law of Hess at work (@law:hea-hess).
 
 ::: figure fig:cei-heats {fig=m1-08-heats-of-eight-monomers width=1}
 The heat that eight monomers give off when they join a chain, for one mole of units. Measured, from the table of 1950 [@roberts1950heats, pages 222 to 224]. The dashed line is the guess of @ex:cei-heat-from-bonds. The two marks of α-methylstyrene belong to short chains with means of 15 and of 7.5 units. The value for propene was taken at −74.5 °C.

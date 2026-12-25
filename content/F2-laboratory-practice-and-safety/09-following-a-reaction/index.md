@@ -42,7 +42,7 @@ After this chapter you can:
 
 The answers are the sugar; 1 percent and 10 percent; 0.25; and 10 millionths of a gram, which is 10 µg.
 
-*A reminder.* A molecule is polar when it has a positive and a negative side. Water is polar, and its $\ce{OH}$ groups make hydrogen bonds. Sugar and paper have many $\ce{OH}$ groups too. Hexane and wax have none, and they are not polar. "Like dissolves like" means: two substances mix well when their molecules are held by the same kind of pull. P1, @sec:liquids-and-four-solids, tells the whole story.
+*A reminder.* A molecule is polar when it has a positive and a negative side. Water is polar, and its $\ce{OH}$ groups make hydrogen bonds. Sugar and paper have many $\ce{OH}$ groups too. Hexane and wax have none, and they are not polar. "Like dissolves like" means: two substances mix well when their molecules are held by the same kind of pull. @sec:liquids-and-four-solids tells the whole story.
 
 ## Predict
 
