@@ -26,7 +26,7 @@ Read this first. Nothing is hot, but paprika hurts in an eye, food colour stains
 - **Hands:** wash them with soap before you touch an eye, and again at the end.
 - **Throw away:** a paper towel takes up the oil layer. Make the paper wet with water, put it into a closed bag, and put the bag into a waste bin away from anything hot. Nothing oily goes into the sink. The coloured water below may go into the sink when the oil is off.
 - **In an eye:** rinse at once with running lukewarm water, and take out contact lenses. Somebody else calls the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call [@poisoncontrolfirstaid2026].
-- **Call the emergency number at once** when somebody cannot breathe, has a swollen face or a seizure, or cannot be awakened. Write both numbers here before you start. Emergency: ______ Poison centre: ______
+- **Emergency:** call the emergency number at once when somebody cannot breathe, has a swollen face or a seizure, or cannot be awakened. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 
