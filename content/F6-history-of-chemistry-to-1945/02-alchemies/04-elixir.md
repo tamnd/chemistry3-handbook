@@ -17,7 +17,7 @@ The chain of reasons, link by link. Under each link you see how strong it is, se
 Do not laugh at the third link too fast. We hear such sentences today. "A shark lives long and is strong, so a powder of its bones makes you strong." A property of the thing we eat is to become our own. Sometimes it is even true. You have to test it.
 
 ::: remark rem:alc-today-gold (What we know today)
-Gold lasts because its atoms hardly react with air or water. A body lives because it does react, all the time: it takes in food and air, it builds and repairs. "To last like gold" and "to live" are close to being opposites. And many of these medicines had mercury in them. Volume B11 tells what mercury does in a body. Here one sentence is enough: it harms, and small amounts add up.
+Gold lasts because its atoms hardly react with air or water. A body lives because it does react, all the time: it takes in food and air, it builds and repairs. "To last like gold" and "to live" are close to being opposites. And many of these medicines had mercury in them. Volume E2, Chapter 10, tells what mercury does in a body. Here one sentence is enough: it harms, and small amounts add up.
 :::
 
 ## Six rulers {#sec:alc-six-rulers}
