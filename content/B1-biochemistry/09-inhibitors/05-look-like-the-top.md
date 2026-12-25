@@ -16,7 +16,7 @@ No copy is perfect. A real top has bonds that are half made and half broken, and
 
 ## A sugar enzyme and its copy {#sec:inh-sugar-copy}
 
-When a cell takes a sugar apart, two pieces with three carbons come out, and an enzyme turns one of them into the other. It is called *triose phosphate isomerase*, and Chapter 14 will need it. Its substrate has a phosphate at one end, which is a good handle, and a C=O group at the other. The enzyme takes a hydrogen ion from a carbon beside this C=O. For a moment two carbons and their oxygens lie flat, with a minus charge spread over them. Then the hydrogen ion goes back to another place.
+When a cell takes a sugar apart, two pieces with three carbons come out, and an enzyme turns one of them into the other. It is called *triose phosphate isomerase*. Its substrate has a phosphate at one end, which is a good handle, and a C=O group at the other. The enzyme takes a hydrogen ion from a carbon beside this C=O. For a moment two carbons and their oxygens lie flat, with a minus charge spread over them. Then the hydrogen ion goes back to another place.
 
 Now take *phosphoglycolate*. It has the same phosphate handle, and at the other end a carbon with two oxygens, flat, with a minus charge spread over them. You see both in @fig:inh-check-copy. It has no hydrogen that the enzyme could take. So it sits there and does nothing.
 

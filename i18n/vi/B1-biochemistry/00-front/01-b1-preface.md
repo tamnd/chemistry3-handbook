@@ -1,12 +1,16 @@
 ---
 title: Lời nói đầu
 source: content/B1-biochemistry/00-front/01-b1-preface.md
-source_hash: 3d022171
+source_hash: 7c8c78c2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn đập một quả trứng vào chảo. Phần trong suốt chảy như si-rô loãng. Vài phút sau, nó trắng và cứng lại, và làm nguội cách nào thì nó cũng không trong trở lại. Không ai cho thêm gì vào, và các nguyên tử của lòng trắng vẫn là những nguyên tử cũ. Mỗi phân tử lớn trong đó vẫn giữ nguyên các liên kết dọc theo chuỗi của mình. Cái đã thay đổi là hình dạng của các chuỗi, và cách chúng tác động lên nhau.
+Bạn đập một quả trứng vào chảo. Phần trong suốt chảy như si-rô loãng. Vài phút sau, nó trắng và cứng lại, và làm nguội cách nào thì nó cũng không trong trở lại. Không ai cho thêm gì vào, và các nguyên tử của lòng trắng vẫn là những nguyên tử cũ. Mỗi phân tử lớn trong đó vẫn giữ nguyên các liên kết dọc theo chuỗi của mình. Cái đã thay đổi là hình dạng của các chuỗi, và cách chúng tác động lên nhau (@fig:b1-one-egg).
+
+::: figure fig:b1-one-egg {fig=b1-00-one-egg width=1}
+Một quả trứng, trước khi nóng và sau khi nóng. Màu của chảo và của trứng là màu mà ta nhìn thấy. Những sợi trong hai thấu kính là dấu hiệu chỉ các chuỗi protein. Chúng ít hơn trong thật rất nhiều và không theo tỉ lệ.
+:::
 
 Cuốn sách này nói về những phân tử như thế. Cơ thể sống làm bằng chúng, và bánh mì, len, sữa, giấy cũng vậy. Môn này trông như chỉ dành cho những người thuộc được các danh sách dài: hai mươi amino acid, hàng trăm enzyme, hàng nghìn cái tên. Tập này bắt đầu từ đầu kia. Trước mỗi phân tử, nó hỏi ba câu. *Lực yếu nào giữ nó? Ở pH này nó mang điện tích gì? Nó làm việc nhanh đến đâu?* Câu trả lời thì bạn đã mang theo sẵn, vì đó là hoá học của Tập O1 và Tập P2.
 

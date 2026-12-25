@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/B1-biochemistry/00-front/04-b1-kit.md
-source_hash: 9e1ebde7
+source_hash: dc5a142b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,11 @@ Các bài thực hành của sách này dùng thức ăn, giấy và vài thứ 
 | 12 | những sợi lấy từ quả dâu tây, và một chuỗi xoắn kép bằng giấy | dâu tây, muối, xà phòng rửa tay, cồn y tế |
 | 14 | cái gì nuôi lớp bọt | men nở làm bánh, đường |
 
-Mỗi bài có danh sách riêng với lượng chính xác, và danh sách ấy mới là danh sách phải theo. Ống tiêm của Chương 2 là ống mới, và sau đó không ai dùng nó cho thuốc hay cho đồ ăn nữa. Cái nắp của nó có thể làm trẻ nhỏ bị hóc, nên hãy bỏ nắp vào thùng rác trước khi làm bài. Chương 13 có một trang về một căn phòng làm việc với gel. Trang ấy chỉ để đọc, và không có bước nào để làm.
+@fig:b1-kit-matrix cho thấy cũng những bài ấy, nhưng nhìn từ phía danh sách đi chợ. Mỗi bài có danh sách riêng với lượng chính xác, và danh sách ấy mới là danh sách phải theo. Ống tiêm của Chương 2 là ống mới, và sau đó không ai dùng nó cho thuốc hay cho đồ ăn nữa. Cái nắp của nó có thể làm trẻ nhỏ bị hóc, nên hãy bỏ nắp vào thùng rác trước khi làm bài. Chương 13 có một trang về một căn phòng làm việc với gel. Trang ấy chỉ để đọc, và không có bước nào để làm.
+
+::: figure fig:b1-kit-matrix {fig=b1-00-kit-matrix width=1}
+Những thứ cần mua hoặc cần tìm, và các chương dùng đến chúng. Cột cuối là lượng cho tất cả các chương cộng lại, khi mỗi bài làm một lần. Bìa, kéo, băng dính, dây kẽm nhung và đồng xu không có trong bảng này.
+:::
 
 ## Các quy tắc cho mọi bài thực hành
 
