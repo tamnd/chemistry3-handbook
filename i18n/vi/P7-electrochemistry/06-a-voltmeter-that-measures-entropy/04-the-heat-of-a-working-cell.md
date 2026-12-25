@@ -24,9 +24,9 @@ $$ I\,(E_\mathrm{tn} - U) = I\,(E - U) - I\,T\,\frac{\mathrm{d}E}{\mathrm{d}T}. 
 :::
 
 ::: law law:ent-heat-of-a-cell (Nhiệt của một cái pin đang làm việc) {lean="none: một định luật của tự nhiên; đó là định luật thứ nhất của nhiệt động lực học cho một cái pin"}
-Một cái pin giữ nguyên nhiệt độ và phát dòng điện $I$ ở điện áp $U$ thì mỗi giây cho căn phòng nhiệt lượng
-$$ \dot q = I\,(E_\mathrm{tn} - U). $$ {#eq:ent-heat-of-a-cell}
-Khi dòng điện bị đẩy ngược qua pin, nhiệt là $I\,(U - E_\mathrm{tn})$. Giá trị âm nghĩa là pin lấy nhiệt.
+Một cái pin giữ nguyên nhiệt độ và phát dòng điện $I$ ở điện áp $U$ thì cho ra nhiệt
+$$ \dot q = I\,(E_\mathrm{tn} - U) $$ {#eq:ent-heat-of-a-cell}
+vào căn phòng trong mỗi giây. Khi dòng điện bị đẩy ngược qua pin, nhiệt là $I\,(U - E_\mathrm{tn})$. Giá trị âm nghĩa là pin lấy nhiệt.
 :::
 
 Định luật này không hỏi bên trong xảy ra chuyện gì. Nó cần hai điện áp và một dòng điện, và nó đúng với mọi loại pin, miễn là một phản ứng duy nhất tạo ra cả dòng điện.

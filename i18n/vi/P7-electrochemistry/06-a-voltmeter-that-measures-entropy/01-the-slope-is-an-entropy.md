@@ -1,7 +1,7 @@
 ---
 title: Độ dốc là một entropy
 source: content/P7-electrochemistry/06-a-voltmeter-that-measures-entropy/01-the-slope-is-an-entropy.md
-source_hash: f6be8dd5
+source_hash: ff545a37
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -73,9 +73,9 @@ Hãy mang các chất từ pin này sang pin kia. Sau một lúc, các chất ch
 $$ F\,(E_\text{lạnh} - E_\text{ấm}) = \qty{96485}{} \times \qty{6.53}{mV} = \qty{0.630}{kJ} $$
 cho mỗi mol electron. Vậy cặp pin là một động cơ nhiệt. Nó có hai cái bể và không có nhiên liệu.
 
-Với động cơ nhiệt, Carnot có một quy tắc, dù động cơ làm bằng gì đi nữa. Đó là @eq:one-carnot. Nếu động cơ chạy chậm đến mức lúc nào cũng có thể quay ngược lại, phần công của nó là $10/303{,}15 = 0{,}0330$. Vậy pin ấm phải lấy từ bể của nó nhiệt lượng
-$$ q = \frac{\qty{0.630}{kJ}}{\qty{0.0330}{}} = \qty{19.1}{kJ}. $$
-Nó lấy nhiệt ấy ở 303,15 K, và đó là một entropy bằng 63,0 J/K.
+Với động cơ nhiệt, Carnot có một quy tắc, dù động cơ làm bằng gì đi nữa. Đó là @eq:one-carnot. Nếu động cơ chạy chậm đến mức lúc nào cũng có thể quay ngược lại, phần công của nó là $10/303{,}15 = 0{,}0330$. Vậy pin ấm phải lấy nhiệt
+$$ q = \frac{\qty{0.630}{kJ}}{\qty{0.0330}{}} = \qty{19.1}{kJ} $$
+từ bể của nó. Nó lấy nhiệt ấy ở 303,15 K, và đó là một entropy bằng 63,0 J/K.
 
 Con số của chúng ta lại hiện ra. Pin ấm chạy *ngược* và nhận vào 63,0 J/K. Vậy phản ứng chạy xuôi mất 63,0 J/K. Không ai đo nhiệt cả. Định luật thứ hai không cho cái pin lối nào khác.
 
