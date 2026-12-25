@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-03-sock-near from figs/S1/s1-03-sock-near.py, function sock_near; fig:fee-sock-near -->
-<metadata id="m3-figure">{"name": "s1-03-sock-near", "source": "figs/S1/s1-03-sock-near.py", "function": "sock_near", "labels": ["fig:fee-sock-near"], "sha256": "b6d8333fbaecad493f1b41ce933ebf8f4e4aeb54af853aacbd2fd293040ff0ae", "kind": "drawing", "alt": "Two hand lenses. In the left one the loops of a sock are round and close together. In the right one the sock is pulled, and the same loops are long and thin."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-sock-near", "source": "figs/S1/s1-03-sock-near.py", "function": "sock_near", "labels": ["fig:fee-sock-near"], "sha256": "e1a4f95877dc3b8a5d2edb4a80d6f281cccc68515add2d83c7d4102bd08b45a5", "kind": "drawing", "alt": "Two hand lenses. In the left one the loops of a sock are round and close together. In the right one the sock is pulled, and the same loops are long and thin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

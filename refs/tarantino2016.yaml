@@ -1,0 +1,14 @@
+key: tarantino2016
+type: article
+authors: [Serena C. Tarantino, Mattia Giannini, Michael A. Carpenter, Michele Zema]
+title: "Cooperative Jahn-Teller effect and the role of strain in the tetragonal-to-cubic phase transition in MgxCu1-xCr2O4"
+journal: IUCrJ
+volume: 3
+pages: 354-366
+year: 2016
+doi: 10.1107/S2052252516012574
+accessed: 2026-12-24
+open: true
+note: "CC BY. The crystal of COD 1543900 comes from it."
+uses:
+  I2/07: "Copper(II) in a hole with four oxygen: the tetrahedron is pressed flat, and it is regular above 853 K."

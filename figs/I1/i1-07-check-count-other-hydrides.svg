@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure i1-07-check-count-other-hydrides from figs/I1/i1-07-two-electrons-short.py, function count_these; fig:bor-check-count -->
-<metadata id="m3-figure">{"name": "i1-07-check-count-other-hydrides", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "count_these", "labels": ["fig:bor-check-count"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "structure", "alt": "Four species drawn with letters and lines, with no lone pairs: CH4 and the ion BH4 minus with four lines each, B2H6 and Al2Cl6 with eight lines each, four at the ends and four over two bridges. Under each are three empty fields: outer electrons, links, electrons needed."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-check-count-other-hydrides", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "count_these", "labels": ["fig:bor-check-count"], "sha256": "97302726377fc72afc1662c690c7d1b847436039694f60250b1f68ae0a011cdf", "kind": "structure", "alt": "Four species drawn with letters and lines, with no lone pairs: CH4 and the ion BH4 minus with four lines each, B2H6 and Al2Cl6 with eight lines each, four at the ends and four over two bridges. Under each are three empty fields: outer electrons, links, electrons needed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

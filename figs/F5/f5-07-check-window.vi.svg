@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f5-07-check-window from figs/F5/f5-07-window.py, function check; fig:fou-check-window -->
-<metadata id="m3-figure">{"name": "f5-07-check-window", "source": "figs/F5/f5-07-window.py", "function": "check", "labels": ["fig:fou-check-window"], "sha256": "a382245853fc94606145e05b38bf5064a9c9ca279c701d1871f909fd4acd6fed", "kind": "graph", "sidecar": "2e552928245cce337fc7591a5c00eb068467f81dc83953264292d8fbbadef889", "alt": "Three spectra of one light with two lines. A: two clean lines of middle width. B: two narrow lines with ripples that dip below zero. C: two low, broad hills without ripples."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-check-window", "source": "figs/F5/f5-07-window.py", "function": "check", "labels": ["fig:fou-check-window"], "sha256": "b781279505b59e1d163e2917a919d0c43955a127982f5cc663e9aaf27040cab4", "kind": "graph", "sidecar": "2e552928245cce337fc7591a5c00eb068467f81dc83953264292d8fbbadef889", "alt": "Three spectra of one light with two lines. A: two clean lines of middle width. B: two narrow lines with ripples that dip below zero. C: two low, broad hills without ripples."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

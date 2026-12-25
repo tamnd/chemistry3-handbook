@@ -9,7 +9,7 @@ inputs:
     start: 10
 readout:
   - key: ammonia
-    label: {en: "Ammonia", vi: "Amoniac"}
+    label: {en: "Ammonia", vi: "Ammonia"}
     unit: "mol"
     digits: 1
   - key: back
@@ -27,10 +27,10 @@ readout:
 say:
   tight:
     en: "The valve is nearly closed. A little more ammonia comes out, and far more gas goes round, with much argon in it."
-    vi: "Van gần như đóng. Được thêm chút ít amoniac, nhưng lượng khí phải đi vòng tăng rất nhiều, trong đó có nhiều argon."
+    vi: "Van gần như đóng. Được thêm chút ít ammonia, nhưng lượng khí phải đi vòng tăng rất nhiều, trong đó có nhiều argon."
   middle:
     en: "Between the two ends. Each step to the left gives less ammonia than the one before it, and costs more gas in the loop."
-    vi: "Khoảng giữa. Mỗi bước sang trái cho thêm ít amoniac hơn bước trước, và phải trả bằng nhiều khí đi vòng hơn."
+    vi: "Khoảng giữa. Mỗi bước sang trái cho thêm ít ammonia hơn bước trước, và phải trả bằng nhiều khí đi vòng hơn."
   wide:
     en: "The valve is wide open. The loop is small and has little argon, but much good gas leaves with it."
     vi: "Van mở rộng. Vòng tuần hoàn nhỏ và có ít argon, nhưng nhiều khí tốt bị thải theo."
