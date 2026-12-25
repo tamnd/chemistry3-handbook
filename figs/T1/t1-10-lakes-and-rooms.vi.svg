@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure t1-10-lakes-and-rooms from figs/T1/t1-10-lakes-and-rooms.py, function way; fig:tim-lakes-and-rooms -->
-<metadata id="m3-figure">{"name": "t1-10-lakes-and-rooms", "source": "figs/T1/t1-10-lakes-and-rooms.py", "function": "way", "labels": ["fig:tim-lakes-and-rooms"], "sha256": "c5f5e2294389d65031364af051d65783e48102e30116a4e08c47107be1efc99c", "kind": "graph", "sidecar": "2b41ca39dd66e3462e47aba7c9846ca05372f6bc88b216b782f8a3cf7f686d44", "alt": "Five rows with content, flow and mean time, and a dot for the mean time on a logarithmic scale from one hour to a thousand years. The air of a small room: 50 cubic metres, 30 an hour, 1.7 hours. The water in the air of the Earth: 12500 cubic kilometres, 505000 a year, 9 days. The water of your body: a tenth a day, 10 days. Lake Erie: 484 cubic kilometres, 186 a year, 2.6 years. Lake Superior: 12100 cubic kilometres, 63 a year, 191 years."}</metadata>
+<metadata id="m3-figure">{"name": "t1-10-lakes-and-rooms", "source": "figs/T1/t1-10-lakes-and-rooms.py", "function": "way", "labels": ["fig:tim-lakes-and-rooms"], "sha256": "c5f5e2294389d65031364af051d65783e48102e30116a4e08c47107be1efc99c", "kind": "graph", "sidecar": "e19079855506c15c8374c541ee6a7fffbc6d8630035047b2eb0b597f14e90dbc", "alt": "Five rows with content, flow and mean time, and a dot for the mean time on a logarithmic scale from one hour to a thousand years. The air of a small room: 50 cubic metres, 30 an hour, 1.7 hours. The water in the air of the Earth: 12500 cubic kilometres, 505000 a year, 9 days. The water of your body: a tenth a day, 10 days. Lake Erie: 484 cubic kilometres, 186 a year, 2.6 years. Lake Superior: 12100 cubic kilometres, 63 a year, 191 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -527,10 +527,12 @@
 <use xlink:href="#glyph-0-24" x="353.044" y="146.987"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-28" x="212.15" y="192.212"/>
+<use xlink:href="#glyph-0-28" x="208.864" y="192.212"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="218.55" y="192.212"/>
+<use xlink:href="#glyph-0-4" x="215.265" y="192.212"/>
+<use xlink:href="#glyph-0-12" x="219.741" y="192.212"/>
+<use xlink:href="#glyph-0-11" x="222.167" y="192.212"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-28" x="233.703" y="192.212"/>

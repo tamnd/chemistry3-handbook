@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure t1-05-everyday-loops from figs/T1/t1-05-everyday-loops.py, function way; fig:rec-everyday-loops -->
-<metadata id="m3-figure">{"name": "t1-05-everyday-loops", "source": "figs/T1/t1-05-everyday-loops.py", "function": "way", "labels": ["fig:rec-everyday-loops"], "sha256": "4858078c3828605dd108d0f0e99f7abfb51c2163190d6a5f1ee1dfbb0c13c24a", "kind": "drawing", "sidecar": "ac0ba91d900cc73cfaad2bbe013b1464e208ec7fd9293f2336ca7d64e29bc7dc", "alt": "Four panels. A fountain: water falls into a basin and a pump lifts it again, fresh water comes in, vapour and drops leave. Milk bottles: dairy, house, washing, looked at, and back to the dairy; a cracked bottle is taken out. Scrap paper: mill, shop and house, and back to the mill. A sink full of water with a plate in it: the water stays, and one plate after the other brings its dirt."}</metadata>
+<metadata id="m3-figure">{"name": "t1-05-everyday-loops", "source": "figs/T1/t1-05-everyday-loops.py", "function": "way", "labels": ["fig:rec-everyday-loops"], "sha256": "4858078c3828605dd108d0f0e99f7abfb51c2163190d6a5f1ee1dfbb0c13c24a", "kind": "drawing", "sidecar": "e6416c6eb6766b1a4ba1813c8248dda8507b355fc9feede824b22a7f506e82d2", "alt": "Four panels. A fountain: water falls into a basin and a pump lifts it again, fresh water comes in, vapour and drops leave. Milk bottles: dairy, house, washing, looked at, and back to the dairy; a cracked bottle is taken out. Scrap paper: mill, shop and house, and back to the mill. A sink full of water with a plate in it: the water stays, and one plate after the other brings its dirt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -324,25 +324,25 @@
 <use xlink:href="#glyph-0-2" x="36.327" y="64.689"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-4" x="140.015" y="63.051"/>
-<use xlink:href="#glyph-0-29" x="144.821" y="63.051"/>
-<use xlink:href="#glyph-0-2" x="149.296" y="63.051"/>
+<use xlink:href="#glyph-0-4" x="150.074" y="63.051"/>
+<use xlink:href="#glyph-0-29" x="154.88" y="63.051"/>
+<use xlink:href="#glyph-0-2" x="159.356" y="63.051"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-6" x="153.951" y="63.051"/>
-<use xlink:href="#glyph-0-7" x="158.793" y="63.051"/>
-<use xlink:href="#glyph-0-8" x="163.536" y="63.051"/>
-<use xlink:href="#glyph-0-9" x="168.012" y="63.051"/>
+<use xlink:href="#glyph-0-17" x="133.381" y="72.852"/>
+<use xlink:href="#glyph-0-1" x="137.821" y="72.852"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-17" x="143.441" y="72.852"/>
-<use xlink:href="#glyph-0-1" x="147.881" y="72.852"/>
+<use xlink:href="#glyph-0-23" x="144.137" y="72.852"/>
+<use xlink:href="#glyph-0-2" x="148.604" y="72.852"/>
+<use xlink:href="#glyph-0-30" x="151.025" y="72.852"/>
+<use xlink:href="#glyph-0-20" x="155.527" y="72.852"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-23" x="154.196" y="72.852"/>
-<use xlink:href="#glyph-0-2" x="158.663" y="72.852"/>
-<use xlink:href="#glyph-0-30" x="161.084" y="72.852"/>
-<use xlink:href="#glyph-0-20" x="165.587" y="72.852"/>
+<use xlink:href="#glyph-0-6" x="160.584" y="72.852"/>
+<use xlink:href="#glyph-0-7" x="165.426" y="72.852"/>
+<use xlink:href="#glyph-0-8" x="170.169" y="72.852"/>
+<use xlink:href="#glyph-0-9" x="174.645" y="72.852"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="208.74" y="44.75"/>

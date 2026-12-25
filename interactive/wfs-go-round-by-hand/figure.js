@@ -29,7 +29,7 @@ chbFigure("wfs-go-round-by-hand", (function () {
       out += pair(36, 64, 99, 1) + pair(120, 64, 99 + r, 1 + a) + pair(350, 64, 0.8 * (99 + r), 1 + a);
       out += text(135, 14, (n ? (vi ? "vòng " : "round ") + n : (vi ? "bạn đoán" : "your guess")), "middle", ";fill:" + BACK) + text(135, 30, f(r, 1) + " + " + f(a, 2));
       out += text(334, 14, vi ? "nhà máy trả lại" : "the plant sends back", "middle", ";fill:" + BACK) + text(334, 30, f(0.78 * (99 + r), 1) + " + " + f(0.975 * (1 + a), 2));
-      out += text(424, 84, "1/40", "middle", ";fill:" + OUT) + text(300, 140, f(0.1 * (99 + r), 1) + (vi ? " mol amoniac" : " mol ammonia"), "start", ";fill:" + GREEN);
+      out += text(424, 84, "1/40", "middle", ";fill:" + OUT) + text(300, 140, f(0.1 * (99 + r), 1) + (vi ? " mol ammonia" : " mol ammonia"), "start", ";fill:" + GREEN);
       /* the last rows of the table */
       var from = Math.max(0, n - 5), cols = [40, 130, 215, 320, 420];
       [vi ? "vòng" : "round", vi ? "chất p.ứng" : "reactants", vi ? "đổi" : "change", "argon", vi ? "đổi" : "change"].forEach(function (s, i) { out += text(cols[i], 168, s, "middle", i ? ";fill:" + (i < 3 ? BLUE : OUT) : ""); });
@@ -40,7 +40,7 @@ chbFigure("wfs-go-round-by-hand", (function () {
         out += text(cols[0], y, k ? String(k) : (vi ? "đoán" : "guess")) + text(cols[1], y, f(w.r[k], 2)) + text(cols[3], y, f(w.a[k], 2));
         if (k) out += text(cols[2], y, t.num(w.r[k] - w.r[k - 1], 2), "middle", ";fill:" + BLUE) + text(cols[4], y, t.num(w.a[k] - w.a[k - 1], 2), "middle", ";fill:" + OUT);
       }
-      return out + text(240, 296, vi ? "mol; xanh: nitơ và hiđro, nâu: argon" : "mol; blue: nitrogen and hydrogen, ochre: argon");
+      return out + text(240, 296, vi ? "mol; xanh: nitơ và hydrogen, nâu: argon" : "mol; blue: nitrogen and hydrogen, ochre: argon");
     },
   };
 })());
