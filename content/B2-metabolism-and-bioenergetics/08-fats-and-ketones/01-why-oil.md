@@ -12,7 +12,7 @@ Fat in three views. In a pan it is a clear oil. In the oil lie molecules with th
 
 Put one gram of each on a scale and ask what it gives when it is burned. For dry glycogen we take the value of starch, 17.5 kJ [@wikipediafoodenergy2026]. For a gram of palmitic acid, a piece of most fats, Chapter 1 had 38.9 kJ (@ex:nut-per-gram).
 
-That is a factor of 2.2, and it is not yet the whole truth. No cell has dry glycogen. The tree is full of OH groups, and water sits on them. In a cell each gram of glycogen has three or four grams of water around it [@wikipediaglycogen2026]. So the gram that a cell really carries has only $17.5/4 = 4.4$ kJ, or $17.5/5 = 3.5$ kJ.
+That is a factor of 2.2, and it is not yet the whole truth. No cell has dry glycogen. The tree is full of OH groups, and water sits on them. In a cell each gram of glycogen has three or four grams of water around it [@wikipediaglycogen2026]. So the gram that a cell carries has only $17.5/4 = 4.4$ kJ, or $17.5/5 = 3.5$ kJ.
 
 ::: figure fig:ket-two-stores {fig=b2-08-two-stores width=1}
 The heat of one gram, for dry glycogen, for glycogen with its water, for fat tissue and for a pure fatty acid. For wet glycogen and for fat tissue the bar shows the range. Computed from the values in the text [@wikipediafoodenergy2026; @wikipediaglycogen2026; @wikipediaadipose2026; @nistpalmitic2026].
