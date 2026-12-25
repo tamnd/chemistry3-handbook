@@ -64,7 +64,7 @@ Two shapes stand 5 to 1 in favour of A. Both exits need a partner. The first run
 | Run 1 | 5.7 | 4.7 | 3.8 | 3.3 | 3.2 | 3.1 |
 | Run 2 | 5.7 | 4.6 | 3.2 | 2.4 | 2.2 | 2.1 |
 
-- *(a)* Both runs start near the same ratio. What is this ratio at the very start, and what does it tell about the exits?
+- *(a)* Both runs start near the same ratio. What is this ratio at the first moment, and what does it tell about the exits?
 - *(b)* What do you say about the door, and which two observations tell it?
 - *(c)* In run 1 the exit of A has the constant 0.020 per second. Find $k_\mathrm{B}$ and the door $k_\mathrm{d}$.
 - *(d)* Foretell the end of run 2 from your numbers, and compare.
@@ -79,7 +79,7 @@ The ratio of the products in two runs, against the product made so far. Model.
 **What does it not say?** A helper forms two complexes with an alkene, X and Y. A crystal is grown, and it holds X. In the liquid X and Y stand 4 to 1. From X the product S would come. The flask gives 94 % of S and 6 % of R. "So the lock and the key are right," somebody writes, "the fitting complex makes the product."
 
 - *What you see:* which part of the sentence do the data support?
-- *Symbols:* assume a wide door. Compute how many times as fast a molecule of X leaves. Which ratio would the shares alone foretell?
+- *Symbols:* assume a wide door. Compute how many times as fast a molecule of X leaves. Which ratio would the shares by themselves foretell?
 - *Particles:* write two sentences that say what the crystal leaves open.
 - Which single run would you do next?
 :::
@@ -100,7 +100,7 @@ A program finds pass A at 84.3 kJ/mol and pass B at 79.1 kJ/mol. The gap may be 
 - *(a)* Which ratio does the program foretell, and between which limits?
 - *(b)* The flask gives 90 to 10. "The computation is confirmed," says the report. Which other results of the flask would have "confirmed" it as well?
 - *(c)* How small must the error be, if the program shall tell 95 to 5 from 90 to 10?
-- *(d)* Each pass alone may be wrong by 8 kJ/mol. How can the gap be better than its two parts?
+- *(d)* Each pass by itself may be wrong by 8 kJ/mol. How can the gap be better than its two parts?
 :::
 
 ## Find the way
@@ -110,7 +110,7 @@ A molecule has $n$ shapes with wide doors. Shape $i$ lies at the height $G_i$ an
 
 - *(a)* Derive the share of product $i$ in all product. Where do the $G_i$ go?
 - *(b)* Derive the constant of the whole loss, $k_\mathrm{total}$, with which all shapes together disappear.
-- *(c)* Show from (a) and (b) that a change of one valley alone never changes the products, but always the speed.
+- *(c)* Show from (a) and (b) that a change of one valley only never changes the products, but always the speed.
 - *(d)* Two shapes lead to the *same* product. What becomes of (a)?
 :::
 

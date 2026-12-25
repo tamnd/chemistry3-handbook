@@ -24,7 +24,7 @@ $$ \frac{\text{rate of } \mathrm{P_B}}{\text{rate of } \mathrm{P_A}} = \frac{k_\
 :::
 
 ::: definition def:cuh-principle (Curtin-Hammett principle) {lean="none: a definition, with nothing to prove"}
-Two shapes change into each other fast, and each of them makes its own product, slowly and for good. Then the ratio of the products depends only on the difference in Gibbs energy between the two [[transition-state|transition states]]. This is the **Curtin-Hammett principle**.
+Two shapes change into each other fast, and each of them makes its own product, slowly and for good. Then the ratio of the products depends only on the difference in Gibbs energy between the two [[transition-state|transition states]]. This is the [[curtin-hammett-principle|Curtin-Hammett principle]].
 :::
 
 ::: law law:cuh-principle (Two passes give the ratio) {lean="none: derived in der:cuh-principle, a statement about rates"}
@@ -62,7 +62,7 @@ The mistake is to mix the two. Somebody takes the difference of the two climbs, 
 $\Delta G^\ddagger_\mathrm{B} - \Delta G^\ddagger_\mathrm{A}$ is not $\Delta\Delta G^\ddagger$ of this chapter, unless the valleys are equally high. Take the opening page. The shapes differ by $2.479 \times \ln 199 = 13.1$ kJ/mol, and the speeds by $2.479 \times \ln 3781 = 20.4$ kJ/mol. The gap between the tops is $20.4 - 13.1 = 7.3$ kJ/mol, and that is 95 to 5. Draw both valleys and both tops before you subtract.
 :::
 
-The shares do matter for one more thing: for the *speed* of the whole. A deep valley A makes the climb longer for everybody, also for those who go over B. So a change that lowers only the valley makes the reaction slower and leaves the ratio alone. We come back to this in @sec:cuh-trap.
+The shares do matter for one more thing: for the *speed* of the whole. A deep valley A makes the climb longer for everybody, also for those who go over B. So a change that lowers only the valley makes the reaction slower and does not touch the ratio. We come back to this in @sec:cuh-trap.
 
 ## A ruler for the gap {#sec:cuh-ruler}
 
@@ -92,7 +92,7 @@ One gap of 5.7 kJ/mol at five temperatures. Computed, with a gap that does not c
 
 ## An amine with two shapes {#sec:cuh-amine}
 
-Now a real molecule. *N*-methylpiperidine is a ring of six like cyclohexane, with a nitrogen atom in one corner and a methyl group on it. It is a liquid that catches fire very easily and burns skin and eyes [@pubchemmethylpiperidine2026]. We need it only on paper. The methyl group can point outward from the ring (equatorial) or upright (axial). The [[lone-pair|lone pair]] takes the other place (@fig:cuh-amine-two-shapes).
+Now a real molecule. *N*-methylpiperidine is a ring of six like cyclohexane, with a nitrogen atom in one corner and a methyl group on it. It is a liquid that is highly flammable and burns skin and eyes [@pubchemmethylpiperidine2026]. We need it only on paper. The methyl group can point outward from the ring (equatorial) or upright (axial). The lone pair takes the other place (@fig:cuh-amine-two-shapes).
 
 ::: figure fig:cuh-amine-flips {fig=o3-09-amine-flips-and-reacts width=1}
 The two shapes and their two products. A partner Z comes to the lone pair. Where Z ends up tells you which shape reacted.

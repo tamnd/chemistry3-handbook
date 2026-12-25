@@ -16,7 +16,7 @@ Molecules do this, too. Think of a molecule with two shapes, A and B. It is in s
 Two shapes, seen in three ways: what you see, what the molecules do, and what the symbols say. Model.
 :::
 
-@fig:cuh-three-views-two-shapes shows the same thing in a flask. You see one clear liquid. The molecules in it change their shape all the time. On the right stands one line with two passes, and one arrow between their tops. This chapter tells why that one arrow is enough, and when it is not.
+@fig:cuh-three-views-two-shapes shows the same thing in a flask. You see one clear liquid. The molecules in it change their shape all the time. On the right stands one line with two passes, and one arrow between their tops. That one arrow decides which product wins, as long as the shapes change much faster than they react. This rule is the **Curtin-Hammett principle**. The chapter tells why it holds, and when it does not.
 
 ## Goals
 

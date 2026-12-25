@@ -7,7 +7,7 @@ Each of them sounds right, because each is true in some hall. Read the question 
 ::: misconception mis:cuh-count-heads (The main shape need not give the main product)
 "Nine of ten molecules have shape A. So nine of ten products come from A." When is this right?
 
-It is right behind a closed door, or if both exits are equally fast. With an open door the shares alone foretell nothing (@fig:cuh-misconception-count-heads, @law:cuh-principle). Test it on the hall with your own counters in @lab:cuh-two-rooms, or move the valleys in @fig:cuh-two-hills-one-fast-valley. The sentence is so tempting because a vote works like this: many heads win. A reaction is no vote. It is traffic. We found no study about this one.
+It is right behind a closed door, or if both exits are equally fast. With an open door the shares by themselves foretell nothing (@fig:cuh-misconception-count-heads, @law:cuh-principle). Test it on the hall with your own counters in @lab:cuh-two-rooms, or move the valleys in @fig:cuh-two-hills-one-fast-valley. The sentence is so tempting because a vote works like this: many heads win. A reaction is no vote. It is traffic. We found no study about this one.
 :::
 
 ::: figure fig:cuh-misconception-count-heads {fig=o3-09-misconception-count-heads width=1}

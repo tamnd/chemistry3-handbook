@@ -734,6 +734,10 @@ reaction constant: hằng số phản ứng
 rate constant with light hydrogen: hằng số tốc độ với hydrogen nhẹ
 rate constant with heavy hydrogen: hằng số tốc độ với hydrogen nặng
 wavenumber: số sóng
+rate constant from the common shape to its product: hằng số tốc độ từ dạng phổ biến tới sản phẩm của nó
+rate constant from the rare shape to its product: hằng số tốc độ từ dạng hiếm tới sản phẩm của nó
+rate constant from the rare shape to the common one: hằng số tốc độ từ dạng hiếm sang dạng phổ biến
+rate constant of the loss of all shapes together: hằng số tốc độ mất đi của mọi dạng cộng lại
 nucleophilicity: tính nucleophile
 slope of a nucleophile: độ dốc của tác nhân nucleophile
 electrophilicity: tính electrophile

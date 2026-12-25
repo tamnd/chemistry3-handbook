@@ -16,7 +16,7 @@ The chapter on one drawing: two valleys, a low hill, two high passes, and the on
 - *A ratio that drifts* speaks of a narrow door. A steady ratio agrees with a wide one and does not show it (@sec:cuh-drift).
 - *Three ways to time the door:* melt two peaks, change the partner, start with one pure shape (@sec:cuh-time-the-door).
 - *The common complex can be the wrong one.* So it was for the first rhodium helpers (@sec:cuh-wrong-crystal). It is no rule that the rare one wins.
-- *A deep valley makes the reaction slow* and leaves the ratio alone (@sec:cuh-trap).
+- *A deep valley makes the reaction slow* and does not touch the ratio (@sec:cuh-trap).
 - *A large peak is a large share.* It does not say who reacts (@sec:cuh-peaks).
 
 What the observations of this chapter can do:

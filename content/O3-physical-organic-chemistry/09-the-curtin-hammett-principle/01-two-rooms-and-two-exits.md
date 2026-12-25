@@ -37,7 +37,7 @@ Now replace the words. A room is a valley, for example a [[conformer|conformer]]
 | the exit of A, the exit of B | constants $k_\mathrm{A}$ and $k_\mathrm{B}$ of two reactions |
 | people outside, who do not come back | the products, called P~A~ and P~B~ |
 
-Three things must be true before you may count like this. First, the door is much faster than both exits. Then the shapes keep their balance during the whole run. Second, nobody comes back in, so the products are made for good. Third, the two groups outside are really different. If both exits gave the same product, you could not tell them apart.
+Three things must be true before you may count like this. First, the door is much faster than both exits. Then the shapes keep their balance during the whole run. Second, nobody comes back in, so the products are made for good. Third, the two groups outside are different groups. If both exits gave the same product, you could not tell them apart.
 
 Is the first condition a rare case? No, it is the usual one. A single bond turns many thousand million times in a second, because its hill is only 10 to 20 kJ/mol high. A reaction that you can follow with a clock takes seconds or hours. Between two shapes that differ by a turn the door is nearly always wide open. It is different for flips with high hills, and for two forms of a catalyst that must let go of something first. @sec:cuh-between has these.
 
@@ -47,7 +47,7 @@ One warning about the picture. Guests may like a room. Molecules do not like or 
 @fig:cuh-check-who-leaves-where has three halls. In each picture the shares stand in the rooms, and the number at an exit tells how many of 100 people in the room leave in a minute.
 
 1. Which ratio do you find outside of hall X, at the end?
-2. In hall Y there is a wall in place of the door. Which ratio do you find at the *very* end, when all have left?
+2. In hall Y there is a wall in place of the door. Which ratio do you find when all have left?
 3. In hall Z both exits are equal. Does the ratio outside tell you the shares in the rooms?
 4. In hall X you ask people outside the exit of B: "In which room did you spend most of the evening?" What do they say?
 :::

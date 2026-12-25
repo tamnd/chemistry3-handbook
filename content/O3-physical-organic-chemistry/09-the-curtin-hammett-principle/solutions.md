@@ -13,7 +13,7 @@ title: Answers
 
 ::: answer chk:only-the-passes-count
 1. $2.479 \times \ln 4 = 3.4$ kJ/mol. P~B~ is the smaller part, so pass B is the higher one.
-2. Arrow 2, the one between the tops. Arrows 1, 3 and 4 together do the same: valley difference plus the climb of B minus the climb of A. Arrow 4 alone tells the shares.
+2. Arrow 2, the one between the tops. Arrows 1, 3 and 4 together do the same: valley difference plus the climb of B minus the climb of A. Arrow 4 tells the shares.
 3. The ratio stays. There are 3.4 times as many A for each B as before. The way over both passes is longer by 3 kJ/mol for a molecule in A, so the reaction becomes slower, by a factor of 3.4 at most.
 4. No. Equal shares mean equal valleys. The passes can differ, and then the exits differ.
 :::
@@ -22,18 +22,18 @@ title: Answers
 1. Run V has a narrow door, because its ratio drifts. Run U agrees with a wide door, and its ratio is not that of the shares, so a closed door is ruled out. Run W has one sample at the end, and it says nothing about the door.
 2. The door is wide, if the exits need the partner. Both exits became ten times as fast, and the door still keeps up.
 3. The fraction in @eq:cuh-any-door is $(3.3 + 0.002)/(3.3 + 0.05) = 0.986$. The ratio misses the wide limit by 1.4 %.
-4. "… the door is closed, or so slow that nobody passes it before he leaves."
+4. "The shares decide, if the door is closed, or so slow that nobody passes it before he leaves."
 :::
 
 ::: answer chk:the-minor-one-wins
 1. The story that the passes decide. Row 1 rules out the lock and the key, because the common complex has the wrong side. Row 2 rules out that the rare one always wins. Row 3 has equal shares and a large excess, so the shares cannot be the reason.
 2. A hundred times. Its share is a tenth, and its product is ten times as much.
 3. No. The common complex says nothing about the passes. If the new helper only lowers valley Y, the product stays as it was, and the reaction becomes slower.
-4. "Does the pass become lower, too?" A deeper valley alone makes the catalyst slower. The ratio of the hands is a second question, and binding does not answer it.
+4. "Does the pass become lower, too?" A deeper valley by itself makes the catalyst slower. The ratio of the hands is a second question, and binding does not answer it.
 :::
 
 ::: answer chk:with-a-spectrum-beside-it
-1. Sentences 1 and 4 may stay. The peaks give the shares, and the shares do not foretell this product. Sentence 2 takes a large peak for the actor. Sentence 3 invents a hidden shape that nothing asks for. It may exist, but B alone can explain the product.
+1. Sentences 1 and 4 may stay. The peaks give the shares, and the shares do not foretell this product. Sentence 2 takes a large peak for the actor. Sentence 3 invents a hidden shape that nothing asks for. It may exist, but B by itself can explain the product.
 2. Yes. The exits have $0.693/1200 = 5.8\times 10^{-4}$ per second. The door of 50 per second is 90,000 times as fast, and it is still slow for the spectrometer, which needs 444 per second to melt these peaks.
 3. Its share is below 1 %. To make as much as the 99 % it must leave at least 99 times as fast. That is a gap of 11 kJ/mol between the climbs, and nothing unusual.
 :::
@@ -117,7 +117,7 @@ Shares and products of the three shapes, side by side. Computed for 25 °C.
 :::
 
 ::: solution exr:cuh-ratio-that-drifts
-*(a)* The first values, 5.7 at 2 %, still rise towards zero, to about 6.0. At the very start the balance is not disturbed, so this is share times speed: $K k_\mathrm{B}/k_\mathrm{A} = 6.0$ with $K = 0.20$. So $k_\mathrm{B}/k_\mathrm{A} = 30$. Both exits need the partner, so this ratio is the same in both runs.
+*(a)* The first values, 5.7 at 2 %, still rise towards zero, to about 6.0. At the first moment the balance is not disturbed, so this is share times speed: $K k_\mathrm{B}/k_\mathrm{A} = 6.0$ with $K = 0.20$. So $k_\mathrm{B}/k_\mathrm{A} = 30$. Both exits need the partner, so this ratio is the same in both runs.
 
 *(b)* It is narrow, and not closed. The ratio falls during each run, and it falls further with more partner. With a wide door neither happens. With a closed door the ratio would fall to 0.20.
 
@@ -131,13 +131,13 @@ and this gives $1.2\,k_\mathrm{d} = 0.60$ and $k_\mathrm{d} = 0.50$ per second.
 :::
 
 ::: answer exr:cuh-crystal-says
-X leaves 3.9 times as fast. The shares alone foretell 80 to 20.
+X leaves 3.9 times as fast. The shares by themselves foretell 80 to 20.
 :::
 
 ::: solution exr:cuh-crystal-says
 *What you see.* The data say that X is the common complex, that it has the side of S, and that S is the main product. The words "makes" and "so" are not in the data.
 
-*Symbols.* The products are $94/6 = 15.7$ to 1 and the shares 4 to 1. So a molecule of X leaves $15.7/4 = 3.9$ times as fast. The shares alone would give 80 % of S. Even here the speeds have a part in the result.
+*Symbols.* The products are $94/6 = 15.7$ to 1 and the shares 4 to 1. So a molecule of X leaves $15.7/4 = 3.9$ times as fast. The shares by themselves would give 80 % of S. Even here the speeds have a part in the result.
 
 *Particles.* For example: "The crystal does not say whether X leaves faster or slower than Y. It does not say either how often X and Y change into each other before they react."
 
@@ -149,7 +149,7 @@ X leaves 3.9 times as fast. The shares alone foretell 80 to 20.
 :::
 
 ::: solution exr:cuh-more-hydrogen
-*(a)* A falling curve with two flat ends. At low pressure the door is wide, and the ratio is share times speed: $(1/5) \times (8.0/0.20) = 8.0$. At very high pressure each complex reacts before it can fall apart. Then only the forming counts, and the ratio is 0.20.
+*(a)* A falling curve with two flat ends. At low pressure the door is wide, and the ratio is share times speed: $(1/5) \times (8.0/0.20) = 8.0$. At the highest pressures each complex reacts before it can fall apart. Then only the forming counts, and the ratio is 0.20.
 
 *(b)* The values begin near 8.0 and fall below 1. The lower end, 0.20, lies far beyond the pressure 1000. If your sketch ends at zero, you forgot that Y still forms in one of six cases.
 
@@ -158,7 +158,7 @@ $$ \frac{[\mathrm{R}]}{[\mathrm{S}]} = \frac15 \times \frac{8.0}{0.20} \times \f
 
 *(d)* Set this to 4: $8(0.20\,p + 500) = 4(8.0\,p + 500)$, so $2000 = 30.4\,p$ and $p = 66$. There the exit of Y has 530 per second, about as fast as its door.
 
-*(e)* With 8.0 for X and 0.20 for Y the ratio is $(1/5)(0.20/8.0) = 0.005$ at low pressure and 0.20 at high pressure. S wins everywhere, but the excess falls with pressure here as well. So a falling excess alone does not say that the rare complex wins.
+*(e)* With 8.0 for X and 0.20 for Y the ratio is $(1/5)(0.20/8.0) = 0.005$ at low pressure and 0.20 at high pressure. S wins everywhere, but the excess falls with pressure here as well. So a falling excess by itself does not say that the rare complex wins.
 :::
 
 ::: answer exr:cuh-computed-gap
@@ -194,7 +194,7 @@ The factor before it and $Z$ are the same for each product. Divide by the sum of
 
 *(c)* A valley $G_j$ stands only in $Z$. $Z$ is not in the shares of the products, but it is in $k_\mathrm{total}$. A deeper valley makes $Z$ larger and the reaction slower.
 
-*(d)* Add the two terms. The product then has a larger share than from its lower pass alone. Two equal passes to one product act like one pass that is lower by $RT\ln 2 = 1.7$ kJ/mol.
+*(d)* Add the two terms. The product then has a larger share than from its lower pass by itself. Two equal passes to one product act like one pass that is lower by $RT\ln 2 = 1.7$ kJ/mol.
 :::
 
 ::: hint exr:cuh-closed-door
@@ -208,7 +208,7 @@ Each room empties by itself, as if the other one did not exist. Write what has l
 ::: solution exr:cuh-closed-door
 *(a)* $[\mathrm{P_A}] = [\mathrm{A}]_0(1 - \mathrm{e}^{-k_\mathrm{A}t})$, and $[\mathrm{P_B}] = K[\mathrm{A}]_0(1 - \mathrm{e}^{-k_\mathrm{B}t})$. Divide.
 
-*(b)* For a very small $t$ each bracket is $kt$, and the ratio is $K k_\mathrm{B}/k_\mathrm{A}$. For a very large $t$ each bracket is 1, and the ratio is $K$.
+*(b)* For a small $t$ each bracket is $kt$, and the ratio is $K k_\mathrm{B}/k_\mathrm{A}$. For a large $t$ each bracket is 1, and the ratio is $K$.
 
 *(c)* At 0.1 s: $0.10 \times 0.632/0.00995 = 6.4$. At 10 s: $0.10 \times 1.00/0.632 = 0.16$. The start is 10 and the end is 0.10.
 
@@ -252,7 +252,7 @@ Always climb from the place where most of the helper sits. This place is not the
 
 *(d)* For example: "With little alkene your helper is five times as fast, and with much alkene it is 56 times slower, because it is stuck in its own complex. Both give the same excess, so please send us the rates at our concentration, and not the binding."
 
-*(e)* The same group touches the passes, too. If pass Y rises as much as X, nothing is won. She must measure the rate and the ratio, not the binding alone.
+*(e)* The same group touches the passes, too. If pass Y rises as much as X, nothing is won. She must measure the rate and the ratio, not only the binding.
 :::
 
 ::: hint exr:cuh-choose-the-run
