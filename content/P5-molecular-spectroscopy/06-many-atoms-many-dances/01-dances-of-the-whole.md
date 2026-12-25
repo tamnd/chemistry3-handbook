@@ -71,7 +71,7 @@ A dance that is dark for infrared light is still there. It takes its share of th
 For the check: five molecules and five counts. One of the counts is wrong.
 :::
 
-::: checkpoint chk:nmd-count (Check yourself)
+::: check chk:nmd-count (Check yourself)
 1. Which count in @fig:nmd-check-count is wrong, and what is the right one?
 2. Ethyne, $\ce{HCCH}$, has four atoms on one line. How many dances does it have? And how many has formaldehyde, $\ce{H2CO}$?
 3. A student says: "The line at 3657 is the left O-H, and the line at 3756 is the right O-H." Which experiment with a mirror, on paper, shows that this cannot be?
