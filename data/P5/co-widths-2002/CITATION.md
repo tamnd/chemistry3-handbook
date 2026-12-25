@@ -1,6 +1,6 @@
 # Citation
 
-W. C. Swann and S. L. Gilbert, "Pressure-induced shift and broadening of 1560–1630-nm carbon monoxide wavelength-calibration lines", *Journal of the Optical Society of America B* 19 (2002), 2461 to 2467. It is printed again as Appendix C of S. L. Gilbert and W. C. Swann, *Carbon Monoxide Absorption References for 1560 nm to 1630 nm Wavelength Calibration*, NIST Special Publication 260-146 (2002), <https://doi.org/10.6028/NIST.SP.260-146>, and this print was read. The references of the book are `swann2002` for the paper and `gilbert2002` for the publication.
+W. C. Swann and S. L. Gilbert, "Pressure-induced shift and broadening of 1560-1630-nm carbon monoxide wavelength-calibration lines", *Journal of the Optical Society of America B* 19 (2002), 2461 to 2467. It is printed again as Appendix C of S. L. Gilbert and W. C. Swann, *Carbon Monoxide Absorption References for 1560 nm to 1630 nm Wavelength Calibration*, NIST Special Publication 260-146 (2002), <https://doi.org/10.6028/NIST.SP.260-146>, and this print was read. The references of the book are `swann2002` for the paper and `gilbert2002` for the publication.
 
 ## Files
 

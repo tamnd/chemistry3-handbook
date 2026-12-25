@@ -2,8 +2,8 @@
 """One line in four tubes, seen by a sharp and by a blunt machine: all numbers are computed here, and none is measured.
 
 usage:
-  python3 -I make.py            compute the tables again and compare them with extract/
-  python3 -I make.py --write    write extract/
+  python3 -I fetch.py --check    compute the tables again and compare them with extract/
+  python3 -I fetch.py --write    write extract/
 
 Each tube has the same line. Its true absorbance has the area `amount` times 0.006 1/cm. The motion gives a width of 0.0148 1/cm (Gauss),
 and the meetings give the width in WIDTH (Lorentz). A machine mixes the light that comes through, and not the absorbance, with a
@@ -68,6 +68,9 @@ def tables():
 
 
 def main(args):
+    if args not in (["--check"], ["--write"]):
+        print(__doc__)
+        return 2
     for name, rows in tables().items():
         path = os.path.join(HERE, "extract", name)
         if args == ["--write"]:

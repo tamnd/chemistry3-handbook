@@ -1,3 +1,3 @@
 # Licence
 
-Made for Chemistry 3.0. `make.py` has the licence of the code of this repository, `LICENSE-CODE`, and the tables have the licence of the book, `LICENSE`.
+Read on 2026-12-25: this set has no source outside the repository, so there is no licence of somebody else. The numbers are computed. `fetch.py` makes them and has the licence of the programs of this repository, `LICENSE-CODE`. The CSV files have the licence of the text, `LICENSE`.

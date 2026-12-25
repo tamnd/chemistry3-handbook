@@ -1,6 +1,6 @@
 # Citation
 
-Computed for this book with `make.py`. Nothing in this folder is measured.
+Computed for this book with `fetch.py`. Nothing in this folder is measured, and there is no source to fetch. The two widths that go in are from the paper of Swann and Gilbert, reprinted at https://doi.org/10.6028/NIST.SP.260-146, by way of the folder `data/P5/co-widths-2002`.
 
 ## What the numbers are
 
