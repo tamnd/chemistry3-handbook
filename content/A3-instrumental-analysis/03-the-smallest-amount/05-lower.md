@@ -40,7 +40,7 @@ The method of the United States for metals in water has two tables of limits [@e
 
 For four metals the whole method is better than the instrument, as it should be, since the water got stronger. For iron it is five times *worse*. Why?
 
-There is a small letter at the 30, and below the table stands the reason: the value is high because the fume hood was not clean. A fume hood is a cupboard with a fan, and beakers stand in it on their hot plates. It is built of metal. A little of its iron found the way into the beakers, into the blanks as well as into the samples.
+There is a small letter at the 30, and below the table stands the reason: the value is high because the fume hood was not clean. A fume hood is a cupboard with a fan, and beakers stand in it on their hot plates. The table does not tell us more. But many hoods are built of metal, and a grain of rust or dust that falls into a beaker is enough. It falls into the blanks as well as into the samples.
 
 It is easy to say: "So subtract the blank." You can subtract the *mean* of the blanks. But rust does not fall into each beaker in the same amount. One gets a grain, and the next one gets none. This makes a scatter, and a scatter cannot be subtracted (@fig:det-dirty).
 
@@ -55,18 +55,17 @@ Take numbers for a model. The instrument scatters by 2 µg/L, and the iron of th
 
 The second way costs a bucket of water and an afternoon. *Squares add, and so the largest part is the only one that is worth your money* (@der:bud-share).
 
-This is why a clean room, clean acid and clean beakers are half of the art of traces. And it is why a blank has to make the whole journey. Pure water that goes straight into the instrument would have shown 6.2 µg/L, and nobody would have known about the hood.
+This is why a clean room, clean acid and clean beakers are half of the art of traces. And it is why a blank has to go the whole way. Pure water that goes straight into the instrument would have shown 6.2 µg/L, and nobody would have known about the hood.
 
-::: check
-Three laboratories complain about their limit (@fig:det-check-helps). For which one is a brighter lamp the right answer? What do you tell the other two?
+::: check chk:det-three-laboratories
+Three laboratories complain about their limit (@fig:det-check-helps).
+
+1. For which one is a brighter lamp the right answer?
+2. What do you tell the other two?
+:::
 
 ::: figure fig:det-check-helps {fig=a3-03-check-what-helps width=1}
-Three laboratories. For each one you see the scatter of the blank, cut into its parts.
-:::
-
-::: answer
-A brighter lamp helps B, where the count of the light is the largest part. In A most of the scatter comes from what is in the blank, so clean the beakers. C has a wandering lamp, and more light would make both signal and wandering larger. It needs a second beam, or a blank before and after each sample.
-:::
+For @chk:det-three-laboratories. Three laboratories. For each one you see the scatter of the blank, cut into its parts.
 :::
 
 ## Low enough {#sec:det-low-enough}

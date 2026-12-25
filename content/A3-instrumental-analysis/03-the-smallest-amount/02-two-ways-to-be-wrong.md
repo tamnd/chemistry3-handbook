@@ -50,16 +50,15 @@ Two things can be true, and two things can be said. That makes four fields, and 
 
 Two of the four fields in @fig:det-four-fields are right answers. Notice that you never know in which field you stand. You know the row, what you have said. The column is what you wanted to find out.
 
-::: check
-Four stories are told in @fig:det-check-mistake. Which of them are false alarms, and which are misses? Is there one that is neither?
+::: check chk:det-four-stories
+Four stories are told in @fig:det-check-mistake.
+
+1. Which of them are false alarms, and which are misses?
+2. Is there one that is neither?
+:::
 
 ::: figure fig:det-check-mistake {fig=a3-03-check-which-mistake width=1}
-Four stories, each with what is there and what is said.
-:::
-
-::: answer
-A is a false alarm: there was no iron, and iron was reported. B is a miss: there is salt in the soup, and the cook says there is none. C is a miss, too. The strip did not turn, but the caffeine is in the cup. D is neither. There is copper, and the laboratory found it. That the value is not the best one is a different kind of mistake, and it belongs to the calibration.
-:::
+For @chk:det-four-stories. Four stories, each with what is there and what is said.
 :::
 
 ## The sample that sits on the line {#sec:det-on-the-line}
@@ -113,10 +112,6 @@ Now you know where the "three times the scatter" comes from that you find in so 
 
 Learn the two as a pair. The first one is a judge, and it looks at what has been read. The second one is a promise, and it speaks of what could be in the glass.
 
-::: check
+::: check chk:det-below-the-limit
 A colleague says: "The detection limit of our method is 1.6 µg/L. This sample gave 1.1 µg/L, and that is below the limit. So we have found nothing." What is wrong?
-
-::: answer
-She compared the reading with the promise and not with the judge. The line stands at 0.82 µg/L, and 1.1 lies above it. By the rule there *is* a signal, with 5 percent of false alarms. The detection limit is no line for readings. A glass with 1.1 µg/L gives a signal more often than not.
-:::
 :::

@@ -24,16 +24,15 @@ So a steep line helps as much as a quiet blank (@fig:det-steep). An instrument w
 One scatter, two slopes. The steep line comes down at 1.6 µg/L, and the flat one at 3.3 µg/L. A model.
 :::
 
-::: check
-Read the detection limit from @fig:det-check-limit. How large is it?
+::: check chk:det-read-the-limit
+Look at the blank and at the line in @fig:det-check-limit.
+
+1. How large is the scatter of the blank?
+2. How large is the detection limit?
+:::
 
 ::: figure fig:det-check-limit {fig=a3-03-check-find-the-limit width=0.9}
-A calibration line, and the band of one standard deviation about the blank. A model.
-:::
-
-::: answer
-The blank stands at 20, and the band goes from 17 to 23, so $s_\mathrm{B} = 3$. The line climbs from 20 to 45 between 0 and 5 µg/L, which is 5 counts for each µg/L. The limit is $3.29 \times 3/5 = 2.0$ µg/L.
-:::
+For @chk:det-read-the-limit. A calibration line, and the band of one standard deviation about the blank. A model.
 :::
 
 ## You do not know the scatter {#sec:det-few-blanks}
@@ -76,12 +75,8 @@ This has two consequences.
 
 So here is the good news for the winter evenings of a laboratory. Blanks are cheap, and each one makes the limit more certain. The same rules ask for *all* blanks of the last two years, if possible. A laboratory that keeps its blanks in a drawer throws away the best thing that it knows about itself.
 
-::: check
+::: check chk:det-seller
 Instrument A has a detection limit of 2.1 µg/L, from seven blanks. Instrument B has 1.6 µg/L, also from seven blanks. The seller of B says that his instrument is better. Is he right?
-
-::: answer
-Nobody knows. With seven blanks each limit can easily be wrong by half of its size, and the two differ by a quarter. The same instrument could give 2.1 today and 1.6 tomorrow. Let him measure fifty blanks on each.
-:::
 :::
 
 There is a small debt to pay. We took the mean of the blanks for a number without a scatter. It has one: $s_\mathrm{B}/\sqrt{n}$ for $n$ blanks. The difference between one reading and this mean scatters by $s_\mathrm{B}\sqrt{1 + 1/n}$ (@eq:sca-squares-add). With seven blanks this makes the line 7 percent higher, and with twenty 2.5 percent. For a limit that is known to one digit you may forget it. If you have only two or three blanks, you may not.

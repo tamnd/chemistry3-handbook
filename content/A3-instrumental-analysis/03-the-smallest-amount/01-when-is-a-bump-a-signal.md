@@ -57,12 +57,11 @@ The same hill and two lines. The hatched part of the hill lies above the line an
 | --- | --: | --: | --: | --: | --: |
 | False alarms, percent of the blanks | 16 | 5 | 2.3 | 1 | 0.135 |
 
-::: check
-Our instrument has a mean blank of 40 and a scatter of 2. You read a glass of water and get 42.9. Is this a signal? Now your colleague uses the factor 1 in place of 1.645. What does she say about the same number?
+::: check chk:det-two-rules
+Our instrument has a mean blank of 40 and a scatter of 2. You read a glass of water and get 42.9.
 
-::: answer
-Your line is at 43.3, and 42.9 lies below it. By your rule it is no signal. Her line is at 42, so for her it is one. She will also call every sixth blank a signal. A sentence such as "we found something" has no meaning without the rule that made it.
-:::
+1. Is this a signal?
+2. Your colleague uses the factor 1 in place of 1.645. What does she say about the same number?
 :::
 
 ## Ask often enough {#sec:det-many-tests}
@@ -91,16 +90,15 @@ This is not a small matter. A modern instrument does not look for one element. I
 
 What do you do with a single alarm? You do not call the newspaper. You measure again. If the alarm was a chance, then the second reading of the same glass will cross the line only once in twenty times. Two alarms in a row from a blank happen with a chance of $0.05 \times 0.05 = 0.0025$, once in 400.
 
-::: check
-Four records of the same instrument stand in @fig:det-check-line. The line is at 1.645 standard deviations above the blank. In which record would you say that there is something in the water? In which one would you measure again?
+::: check chk:det-four-records
+Four records of the same instrument stand in @fig:det-check-line. The line is at 1.645 standard deviations above the blank.
+
+1. In which records would you say that there is something in the water?
+2. In which one would you measure again?
+:::
 
 ::: figure fig:det-check-line {fig=a3-03-check-over-the-line width=1}
-Eight readings of each of four samples. The broken line is the mean of the blanks, and the full line is the critical level. A model.
-:::
-
-::: answer
-In A no reading crosses the line, and this fits plain water. In B one of eight does. With eight blanks this happens on every third day ($1 - 0.95^8 = 0.34$), so measure again. In C seven of eight readings cross the line, and there is something. D is the interesting one. Only three readings cross the line, but three of eight are far too many for a chance of 5 percent each, and all eight lie above the mean of the blanks. There is something in D, too, only less.
-:::
+For @chk:det-four-records. Eight readings of each of four samples. The broken line is the mean of the blanks, and the full line is the critical level. A model.
 :::
 
 Record D has a lesson for the next section. There *is* something in the water. And still five of its eight readings, taken one by one, would have been called "nothing".

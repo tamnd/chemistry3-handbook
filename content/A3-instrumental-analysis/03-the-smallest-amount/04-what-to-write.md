@@ -52,8 +52,8 @@ Go through @fig:det-words from the top.
 
 Why 1.6 in the third sentence, and not 0.82? Because the reader does not want to know where your line is. He wants to know how much could be in his water. If there were 1.6 µg/L or more, you would have seen it in at least 95 of 100 cases. This is the promise, and "less than" tells it to him.
 
-::: pitfall
-**"Not detected" without a number is half a sentence.** It says the same for an instrument that finds a millionth of a gram and for one that was not switched on. The second half is "less than", and then the limit. The third half, for people who count like this, is how the limit was made.
+::: pitfall pit:det-half-a-sentence ("Not detected" is half a sentence)
+Without a number these two words say the same for an instrument that finds a millionth of a gram and for one that was not switched on. The second half is "less than", and then the limit. The third half, for people who count like this, is how the limit was made.
 :::
 
 *Keep the raw numbers.* The report is for the reader. In your own notebook the 0.3 stays 0.3, and the −0.4 stays −0.4. If you put zeros in their place, then the mean of many blanks is no longer zero, and all that you could still learn from them is gone.
@@ -76,16 +76,15 @@ Which one is right? None of them has been measured. But two of them are useful, 
 
 And now a surprise. Ask for the *median* and not for the mean, the well in the middle of the list. With ten wells it lies between the fifth and the sixth. The four unknown ones are at the low end, whatever they are. So the fifth is 1.9, the sixth is 2.2, and the median is 2.05 µg/L. No habit is needed. As long as fewer than half of the values hide below the limit, the median does not care about them.
 
-::: check
-A page of a report stands in @fig:det-check-report. One line of it misleads the reader more than all others. Which one? How would you repair it?
+::: check chk:det-report
+A page of a report stands in @fig:det-check-report.
+
+1. One line of it misleads the reader more than all others. Which one?
+2. How would you repair it?
+:::
 
 ::: figure fig:det-check-report {fig=a3-03-check-repair-a-report width=0.9}
-Four lines from a report about one tap. A model.
-:::
-
-::: answer
-It is line C, "copper: 0". No instrument has ever measured zero, and the reader takes it for a proof. Write "copper: not detected, less than 5 µg/L", with the limit of this laboratory. Line B is better, but it lacks the limit. Line A has a number with an uncertainty. Line D says honestly that nothing was measured.
-:::
+For @chk:det-report. Four lines from a report about one tap. A model.
 :::
 
 Back to the kitchen table. "Not detected," says the report. With the second half of the sentence it would say: "not detected, less than 1.6 µg/L". Then nobody would have to ask us. *How much manganese could still be in the glass?* Up to about 1.6 µg in a litre. *What was the number?* It stands in the notebook of the laboratory, somewhere below 0.82. *Who decided?* People did, with a line and two chances to be wrong.
