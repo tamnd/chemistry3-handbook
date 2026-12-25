@@ -42,7 +42,7 @@ Finish your ten games first.
 *Turns 3 and 4.* In the mean 5 of 10 are left after turn 3 and 2.5 of 10 after turn 4. Our program was asked for ten games, and the first ten that it played gave 9 and 4. Does this prove the rule wrong?
 
 ::: figure fig:cit-lab-table {fig=b2-07-lab-label-table width=1}
-How often ten games end with 0, 1, 2 … counters left. The bars are computed for a fair coin. The rings are the first ten games of our program.
+How often ten games end with no counter left, with one, with two and so on. The bars are computed for a fair coin. The rings are the first ten games of our program.
 :::
 
 No. @fig:cit-lab-table shows how far ten games can stray. Nine of ten after turn 3 happens about once in a hundred tries, and to somebody it happens. After 100 games our program had 54 and 24, and after 100,000 games 49.9 and 25.0 of a hundred. A cell plays this game many millions of times in a moment. So for a cell chance looks like a law.

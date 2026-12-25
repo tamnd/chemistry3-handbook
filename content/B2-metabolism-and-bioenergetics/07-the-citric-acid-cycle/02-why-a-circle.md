@@ -36,7 +36,7 @@ Follow the arrows in @fig:cit-two-on-four with your finger.
 
 Two and four are six. The new molecule is *citrate*, the ion of the acid that makes a lemon sour:
 
-$$ \text{acetyl−CoA} + \text{oxaloacetate} + \ce{H2O} \ce{->} \text{citrate} + \ce{CoA-SH} + \ce{H+} $$ {#eq:cit-join}
+$$ \text{acetyl−CoA} + \text{oxaloacetate} + \ce{H2O} \longrightarrow \text{citrate} + \ce{CoA-SH} + \ce{H+} $$ {#eq:cit-join}
 
 An organic chemist looks at step 2 and says: a giver with an alpha hydrogen, a ketone as the taker, an OH at the beta place. This is an aldol. The rest is step 3, and it does what the sulfur is for. When the thioester breaks, much Gibbs energy is set free, and so the join runs one way only [@wikipediacitratesynthase2026]. You will soon see how badly the circle needs this push.
 
@@ -47,7 +47,7 @@ A thioester in water has a second fate, and it is a sad one. Water could attack 
 It closes. Oxaloacetate binds first. That makes the enzyme change its shape, and only then there is a place for acetyl coenzyme A [@wikipediacitratesynthase2026]. We have two crystals of the enzyme from the heart of a pig, and in them you can see the two shapes (@fig:cit-synthase).
 
 ::: figure fig:cit-synthase {fig=b2-07-synthase-closes width=1 interactive=synthase-closes}
-Citrate synthase, one ball for each amino acid. Left, open, with citrate alone. Right, closed, with citrate and coenzyme A. The part in colour has turned by 19 degrees. We measured it in the entries 1CTS and 2CTS of the Protein Data Bank [@pdb1cts; @pdb2cts].
+Citrate synthase, one ball for each amino acid. Left, open, with citrate and no coenzyme A. Right, closed, with citrate and coenzyme A. The part in colour has turned by 19 degrees. We measured it in the entries 1CTS and 2CTS of the Protein Data Bank [@pdb1cts; @pdb2cts].
 :::
 
 We laid the two crystals on each other and measured. For 292 of the 437 amino acids nothing much happens: their places differ by 0.5 Å in the mean. The amino acids 276 to 378 are a piece of their own. They turn by 19 degrees, and the one that moves furthest goes 12 Å. In the open form 4 amino acids of the chain touch the citrate. In the closed form there are 10.

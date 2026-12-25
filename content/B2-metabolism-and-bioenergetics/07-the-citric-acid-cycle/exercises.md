@@ -156,7 +156,7 @@ Give the four carbon atoms of oxaloacetate the numbers 1 to 4, with the C=O at 2
 :::
 
 ::: exercise exr:cit-two-oxygen {level=3 kind=derivation}
-Show with electrons alone that burning an acetyl group needs two $\ce{O2}$, whatever road it takes.
+Show, by counting only electrons, that burning an acetyl group needs two $\ce{O2}$, whatever road it takes.
 
 - *(a)* For an ion $\ce{C_cH_hO_o}$ with the charge $z$, find a formula for the number of electrons that it gives when it becomes $\ce{CO2}$, $\ce{H2O}$ and H⁺.
 - *(b)* Test it with acetate, pyruvate, citrate and oxaloacetate.

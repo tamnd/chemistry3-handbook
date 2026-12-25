@@ -41,7 +41,7 @@ Remember this pair of gifts: *take my C=O, or take my H.* The first one makes ac
 
 Pyruvate has three carbon atoms in a row: a carboxylate, a C=O and a $\ce{CH3}$. When a cell has oxygen, its pyruvate goes into the mitochondrion. There one large machine of three enzymes does this in one go:
 
-$$ \ce{CH3COCOO-} + \ce{CoA-SH} + \ce{NAD+} \ce{->} \ce{CH3CO-S-CoA} + \ce{CO2} + \ce{NADH} $$ {#eq:cit-to-acetyl}
+$$ \ce{CH3COCOO-} + \ce{CoA-SH} + \ce{NAD+} \longrightarrow \ce{CH3CO-S-CoA} + \ce{CO2} + \ce{NADH} $$ {#eq:cit-to-acetyl}
 
 ::: figure fig:cit-first-carbon {fig=b2-07-first-carbon-leaves width=1}
 From pyruvate to acetyl coenzyme A. One carbon atom leaves as $\ce{CO2}$, two electrons go on a tray, and sulfur takes the rest.

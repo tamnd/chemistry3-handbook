@@ -1,0 +1,60 @@
+title: The Citric Acid Cycle
+budget: 40
+concepts:
+  - coenzyme-a
+  - citric-acid-cycle
+figures:
+  - b2-07-three-views-circle
+  - b2-07-coenzyme-a-in-parts
+  - b2-07-ester-and-thioester
+  - b2-07-first-carbon-leaves
+  - b2-07-check-thioester
+  - b2-07-where-it-can-break
+  - b2-07-two-on-four
+  - b2-07-synthase-closes
+  - b2-07-check-where-it-breaks
+  - b2-07-eight-stations
+  - b2-07-eight-electrons
+  - b2-07-hard-step-is-pulled
+  - b2-07-check-one-turn
+  - b2-07-two-coloured-carbons
+  - b2-07-share-left
+  - b2-07-halves-look-the-same
+  - b2-07-history-circle
+  - b2-07-check-label
+  - b2-07-roads-in-and-out
+  - b2-07-circle-that-empties
+  - b2-07-check-filling
+  - b2-07-map-the-circle
+  - b2-07-lab-paper-circle
+  - b2-07-lab-label-table
+  - b2-07-three-schemes
+  - b2-07-error-same-two-leave
+  - b2-07-problem-which-bond
+  - b2-07-problem-label-pyruvate
+  - b2-07-problem-three-stores
+  - b2-07-problem-short-cut
+  - b2-07-problem-citrate-tap
+  - b2-07-opening-detour
+  - b2-07-summary-circle
+data:
+  - citrate-synthase
+  - old-observations
+sources:
+  - krebs1953
+  - murphy2015
+  - pdb1cts
+  - pdb2cts
+  - wikipediaacetylcoa2026
+  - wikipediaanaplerotic2026
+  - wikipediacitratesynthase2026
+  - wikipediacitricacidcycle2026
+  - wikipediacoenzymea2026
+  - wikipediaglyoxylatecycle2026
+  - wikipediahalfreactions2026
+  - wikipediametabolon2026
+  - wikipediaogston2026
+  - wikipediathiamine2026
+  - wikipediathioester2026
+  - wilson2006
+  - wolfe1990

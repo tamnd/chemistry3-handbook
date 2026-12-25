@@ -35,7 +35,7 @@ Two small things. In step 6 the tray is not NAD⁺ but FAD, and it does not floa
 
 Add up the eight reactions. All that is made in one step and used in the next one drops out, and this is left:
 
-$$ \begin{aligned} & \text{acetyl−CoA} + 3\,\ce{NAD+} + \ce{FAD} + \ce{GDP} + \mathrm{P_i} + 2\,\ce{H2O} \\ &\quad \ce{->} 2\,\ce{CO2} + \ce{CoA-SH} + 3\,\ce{NADH} + 2\,\ce{H+} + \ce{FADH2} + \ce{GTP} \end{aligned} $$ {#eq:cit-one-turn}
+$$ \begin{aligned} & \text{acetyl−CoA} + 3\,\ce{NAD+} + \ce{FAD} + \ce{GDP} + \mathrm{P_i} + 2\,\ce{H2O} \\ &\quad \longrightarrow 2\,\ce{CO2} + \ce{CoA-SH} + 3\,\ce{NADH} + 2\,\ce{H+} + \ce{FADH2} + \ce{GTP} \end{aligned} $$ {#eq:cit-one-turn}
 
 This is no new law. It is the sum of eight lines, as a bill is the sum of what you bought. (How many H⁺ one writes depends on how one writes the phosphates. We take the ions at a pH a little above 7.)
 
@@ -44,8 +44,8 @@ Oxaloacetate stands on neither side. It went in and it came out. It is a helper,
 ::: example ex:cit-one-turn (Do the electrons agree?)
 Four trays with two electrons each came out. Did the acetyl group have eight electrons to give?
 
-Burn it on paper. A thioester and the acid from which it is made have the same electrons, so we may count with acetate:
-$$ \ce{CH3COO-} + 2\,\ce{O2} + \ce{H+} \ce{->} 2\,\ce{CO2} + 2\,\ce{H2O}. $$
+Now write the burning of the group on paper. A thioester and the acid from which it is made have the same electrons, so we may count with acetate:
+$$ \ce{CH3COO- + 2 O2 + H+ -> 2 CO2 + 2 H2O}. $$
 Two molecules of $\ce{O2}$ take $2 \times 4 = 8$ electrons. On the other side, $3 \times 2$ in NADH and $1 \times 2$ in $\ce{FADH2}$ are 8.
 
 *What this means:* nothing is lost and nothing comes from nowhere. All electrons of the two carbon atoms sit on trays now. Not one of them has touched oxygen yet.

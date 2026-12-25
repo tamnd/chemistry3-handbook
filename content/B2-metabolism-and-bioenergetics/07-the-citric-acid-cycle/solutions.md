@@ -51,7 +51,7 @@ title: Solutions
 | GTP | 0 | 1 | 1 |
 | Electrons on trays | 2 | 8 | 10 |
 
-- *(b)* $\ce{CH3COCOO-} + \tfrac52\,\ce{O2} + \ce{H+} \ce{->} 3\,\ce{CO2} + 2\,\ce{H2O}$. Two and a half $\ce{O2}$ take 10 electrons.
+- *(b)* $\ce{CH3COCOO-} + \tfrac52\,\ce{O2} + \ce{H+} \longrightarrow 3\,\ce{CO2} + 2\,\ce{H2O}$. Two and a half $\ce{O2}$ take 10 electrons.
 - *(c)* $2 \times 10 + 2 \times 2 = 24$. These are all electrons that glucose can give to oxygen.
 :::
 
@@ -63,8 +63,8 @@ title: Solutions
 :::
 
 ::: solution exr:cit-electrons-of-citrate
-- *(a)* $\ce{C6H5O7^3-} + \tfrac92\,\ce{O2} + 3\,\ce{H+} \ce{->} 6\,\ce{CO2} + 4\,\ce{H2O}$. Four and a half $\ce{O2}$ take 18 electrons.
-- *(b)* $\ce{C4H4O4^2-} + \tfrac72\,\ce{O2} + 2\,\ce{H+} \ce{->} 4\,\ce{CO2} + 3\,\ce{H2O}$, so 14 electrons.
+- *(a)* $\ce{C6H5O7^3-} + \tfrac92\,\ce{O2} + 3\,\ce{H+} \longrightarrow 6\,\ce{CO2} + 4\,\ce{H2O}$. Four and a half $\ce{O2}$ take 18 electrons.
+- *(b)* $\ce{C4H4O4^2-} + \tfrac72\,\ce{O2} + 2\,\ce{H+} \longrightarrow 4\,\ce{CO2} + 3\,\ce{H2O}$, so 14 electrons.
 - *(c)* Yes. $18 - 14 = 4$, two for each tray. GTP takes no electrons. It is a matter of the phosphate book.
 :::
 
@@ -118,7 +118,7 @@ title: Solutions
 - *(a)* 0.3 µm³ are 3 × 10⁻¹⁶ L. So $0.07 \times 10^{-6} \times 3 \times 10^{-16} \times 6.022 \times 10^{23}$ = about 13 molecules.
 - *(b)* $10^{-3} \times 3 \times 10^{-16} \times 6.022 \times 10^{23}$ = 180,000.
 - *(c)* With 13 molecules the number changes by a large part whenever one comes or goes. "0.07 µmol/L" is a mean over a long time or over many mitochondria.
-- *(d)* The enzyme of step 8 and the enzyme of step 1 could lie close together, so that oxaloacetate has a short way. A very tight pocket helps as well.
+- *(d)* The enzyme of step 8 and the enzyme of step 1 could lie close together, so that oxaloacetate has a short way. A tight pocket helps as well.
 :::
 
 ::: solution exr:cit-one-atom-changed

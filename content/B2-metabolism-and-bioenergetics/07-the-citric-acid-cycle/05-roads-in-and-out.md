@@ -33,7 +33,7 @@ A model of our own. A circle begins with 100 helpers. In each turn 2 of 100 go o
 
 So there must be a road that brings *four* carbon atoms, and not two. The most important one in our cells takes pyruvate and hangs a $\ce{CO2}$ on it:
 
-$$ \text{pyruvate} + \ce{HCO3-} + \ce{ATP} \ce{->} \text{oxaloacetate} + \ce{ADP} + \mathrm{P_i} + \ce{H+} $$ {#eq:cit-fill}
+$$ \text{pyruvate} + \ce{HCO3-} + \ce{ATP} \longrightarrow \text{oxaloacetate} + \ce{ADP} + \mathrm{P_i} + \ce{H+} $$ {#eq:cit-fill}
 
 Reactions that fill the circle have a name from the Greek, *anaplerotic*, "filling up" [@wikipediaanaplerotic2026]. This one costs an ATP, and it has a clever switch. Its enzyme works when there is much acetyl coenzyme A [@wikipediaanaplerotic2026]. Read that as a message: acetyl groups are waiting, so there must be too few helpers.
 

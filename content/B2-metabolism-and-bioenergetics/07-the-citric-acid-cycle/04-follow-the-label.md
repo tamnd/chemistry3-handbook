@@ -50,7 +50,7 @@ The share of the labels that is still in the circle. Computed from the way of th
 
 ## A mug with one handle {#sec:cit-mug}
 
-Did you stumble over a sentence? "The enzyme always moves the OH to the old arm." But citrate has two arms that look the same, both $\ce{-CH2COO-}$. How can an enzyme know which one is new?
+Did you stumble over a sentence? "The enzyme always moves the OH to the old arm." But citrate has two arms that look the same, both $\ce{CH2COO-}$. How can an enzyme know which one is new?
 
 This question held people up for years. When the first labels showed that the two arms do have different fates, it looked as if citrate could not be in the circle at all. In 1948 Alexander Ogston cleared it up, and all he needed was a thought. An enzyme is not a flask. It is a hand. It touches citrate at several points at once, and then the two arms sit at different places of the pocket [@wikipediaogston2026].
 
