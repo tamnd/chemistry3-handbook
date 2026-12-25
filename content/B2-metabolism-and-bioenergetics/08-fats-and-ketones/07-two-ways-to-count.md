@@ -56,6 +56,6 @@ The misses are below 0.2 percent. But they are several times as large as the unc
 
 **What the data do not say.** They say nothing about ATP. The 7 comes from the books of @sec:ket-seven-cuts. And the 30.5 kJ/mol belong to the standard state. In a real cell ATP is worth more, in a red blood cell about 55 kJ/mol. With this number the share is 0.59. A share without its conditions is only half a number. (Besides, we divide a Gibbs energy by a heat. For fuels like these the two are close.)
 
-**The trap of the mixed table.** For hexadecanoic acid the same page has a second number for the liquid, from another group: 10028.6 kJ/mol. It is 51 kJ/mol larger, thirty times the uncertainty that either group gives. If you had taken this one for 16 and ours for 14, the two $\ce{CH2}$ between them would seem to give 676 each. *A small difference between two large numbers is safe only if both come from the same hands.*
+**The trap of the mixed table.** For hexadecanoic acid the same page has a second number for the liquid, from another group: 10028.6 kJ/mol. It is 51 kJ/mol larger, about thirty times the uncertainty that each group gives. If you had taken this one for 16 and ours for 14, the two $\ce{CH2}$ between them would seem to give 676 each. *A small difference between two large numbers is safe only if both come from the same hands.*
 
 **Change one thing.** Take the slope from 8 and 12 only, and then from 16 and 20 only. How much do they differ? What does this tell you about the last digit of 648.1?

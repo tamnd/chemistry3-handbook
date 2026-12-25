@@ -9,3 +9,4 @@ open: true
 note: "The page has the number of Swain and co-workers, 1964, for the solid. The paper itself was not opened."
 uses:
   B2/01: "The heat of burning of solid palmitic acid, 9977.6 kJ/mol with an uncertainty of 8.8."
+  B2/08: "The heat of a gram of palmitic acid."

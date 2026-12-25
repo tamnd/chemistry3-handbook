@@ -19,7 +19,7 @@ Left, the arrow that many people draw. Right, the count that rules it out.
 :::
 
 ::: misconception mis:ket-only-then (Fat is burned only when the sugar is gone)
-This idea makes a queue: first the sugar, then the fat. But the breath tells another story. A ratio of $\ce{CO2}$ to $\ce{O2}$ of 1.00 is all sugar, and 0.70 is all fat (@sec:ket-per-gram). For a person at rest one finds about 0.8, on any day (@eq:nut-rq). This lies between the two. So both burn at the same time, and only the shares move.
+This idea makes a queue: first the sugar, then the fat. But the breath tells another story. A ratio of $\ce{CO2}$ to $\ce{O2}$ of 1.00 is all sugar, and 0.70 is all fat (@sec:ket-per-gram). With ordinary mixed food the ratio lies between the two, on any day (@sec:nut-ratio). So both burn at the same time, and only the shares move.
 
 *A better sentence:* a body always burns a mixture, and the mixture changes.
 :::
