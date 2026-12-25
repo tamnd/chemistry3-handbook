@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:rdf-soft-ring
-1. The cold water is the one with two rings that stand well apart. When water is cooled, its first top goes inwards from 21.0 to 19.3 per nm, and the second gets much stronger. A sharper order gives sharper rings.
+1. Picture 2 is the cold water: its two rings stand well apart. When water is cooled, its first top goes inwards from 21.0 to 19.3 per nm, and the second gets much stronger. A sharper order gives sharper rings.
 2. Inwards. A larger distance has a smaller $Q$.
 3. A point needs layers that all have the same direction. In a liquid each molecule has its neighbours in other directions, and there is no direction that is better than the others.
 :::

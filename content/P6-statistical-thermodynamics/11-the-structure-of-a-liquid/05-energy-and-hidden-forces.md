@@ -103,7 +103,7 @@ Argon at 85 K. The pair curve of Chapter 10, and $-T\ln g(r)$ from the measured 
 
 Where does the hill come from? From the others. Two atoms at 0.519 nm have a gap between them that is too small for a third atom. The crowd hits them from outside, and nobody hits them from the gap. So they are pushed together. This is the third rod of Section 2 once more.
 
-You can have such a push with no pull in the world. On the full line of Section 2 two rods touch 2.78 times as often as by chance. This is a valley of $\ln 2.78 = 1.02$ $kT$, made only by the other rods. A tray shows it (@fig:rdf-gap). *Between two large balls that are close there is a gap that the small ones cannot enter. They push from all other sides.* Cooks and painters know mixtures in which large grains come together in this way when small ones are added. P13 has more about it.
+You can have such a push with no pull in the world. On the full line of Section 2 two rods touch 2.78 times as often as by chance. This is a valley of $\ln 2.78 = 1.02$ $kT$, made only by the other rods. A tray shows it (@fig:rdf-gap). *Between two large balls that are close there is a gap that the small ones cannot enter. They push from all other sides.* P13 has more about it.
 
 ::: figure fig:rdf-gap {fig=p6-11-gap-in-a-tray width=1}
 Two large balls among small ones, drawn. No ball pulls. The coloured room is closed to the middles of the small balls. When the two large ones meet, their closed rooms overlap, and the small balls get more room.

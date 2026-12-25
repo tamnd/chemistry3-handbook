@@ -10,7 +10,7 @@ The pair distribution function of liquid argon at 85 K, measured. The grey band 
 
 ## Read it from left to right {#sec:rdf-read}
 
-- *Zero, up to 0.32 nm.* No other atom comes so near. This is the size of the atom, seen from outside.
+- *Zero, up to 0.31 nm.* No other atom comes so near. This is the size of the atom, seen from outside.
 - *The first peak, 3.13 at 0.364 nm.* Here sit the nearest neighbours. They are there three times as often as by chance.
 - *The valley, 0.57 at 0.519 nm.* The neighbours fill the space around the atom, and for the next ones there is no room yet.
 - *The second peak, 1.28 at 0.70 nm.* These are the neighbours of the neighbours. The peak is lower and wider, for they can sit in many ways.
