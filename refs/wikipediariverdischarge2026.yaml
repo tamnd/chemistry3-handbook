@@ -9,3 +9,4 @@ open: true
 note: "Mean flows at the mouth: Amazon 209,000 m3/s, Danube 6452 m3/s, Rhine 2900 m3/s."
 uses:
   T1/02: The mean flow of the Rhine and of the Amazon.
+  E2/07: "The mean flow of the Amazon."
