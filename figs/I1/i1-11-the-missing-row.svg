@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure i1-11-the-missing-row from figs/I1/i1-11-neighbours.py, function missing_row; fig:hal-the-missing-row -->
-<metadata id="m3-figure">{"name": "i1-11-the-missing-row", "source": "figs/I1/i1-11-neighbours.py", "function": "missing_row", "labels": ["fig:hal-the-missing-row"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "graph", "alt": "Three bars for the potential of the step from four oxygens back to three, in volts: chlorine 1.226, bromine 1.744, iodine 1.589. The bar of bromine is the highest, and its place in the table above is empty."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-the-missing-row", "source": "figs/I1/i1-11-neighbours.py", "function": "missing_row", "labels": ["fig:hal-the-missing-row"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "graph", "alt": "Three bars for the potential of the step from four oxygens back to three, in volts: chlorine 1.226, bromine 1.744, iodine 1.589. The bar of bromine is the highest, and its place in the table above is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

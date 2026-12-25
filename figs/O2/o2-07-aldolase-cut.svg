@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-07-aldolase-cut from figs/O2/o2-07-aldolase-cut.py, function cut; fig:ald-aldolase -->
-<metadata id="m3-figure">{"name": "o2-07-aldolase-cut", "source": "figs/O2/o2-07-aldolase-cut.py", "function": "cut", "labels": ["fig:ald-aldolase"], "sha256": "c599fca8d32571defc811d6164c074b037a7a9d9ba0b2ceeb76dfbb48da90487", "kind": "structure", "alt": "Above, fructose 1,6-bisphosphate in its open form, with its carbon atoms numbered: C1, C2 and C3 are orange, C4, C5 and C6 are blue. C2 has the C=O group. A dashed line cuts the bond between C3 and C4. Below, its two halves: glyceraldehyde 3-phosphate, an aldehyde, in blue, and dihydroxyacetone phosphate, a ketone, in orange. P is a phosphate group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-aldolase-cut", "source": "figs/O2/o2-07-aldolase-cut.py", "function": "cut", "labels": ["fig:ald-aldolase"], "sha256": "f8b1daf5c229d2847a926a8fefbb2ca5f23dec73bf25bad72c17069de6fe8438", "kind": "structure", "alt": "Above, fructose 1,6-bisphosphate in its open form, with its carbon atoms numbered: C1, C2 and C3 are orange, C4, C5 and C6 are blue. C2 has the C=O group. A dashed line cuts the bond between C3 and C4. Below, its two halves: glyceraldehyde 3-phosphate, an aldehyde, in blue, and dihydroxyacetone phosphate, a ketone, in orange. P is a phosphate group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

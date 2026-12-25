@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-07-error-pushes-to-product from figs/B1/b1-07-error-pushes-to-product.py, function draw; fig:enz-error -->
-<metadata id="m3-figure">{"name": "b1-07-error-pushes-to-product", "source": "figs/B1/b1-07-error-pushes-to-product.py", "function": "draw", "labels": ["fig:enz-error"], "sha256": "43c0c320de4183ae790842c32164ec4f42c1eb891fcdeef21ebd62822447fe9f", "kind": "graph", "alt": "Percent of P against the time in seconds, with an enzyme. A dashed red curve rises from 0 to 100 percent and is crossed out. Two green curves begin at 0 and at 100 percent, and both come to 20 percent after about a minute."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-error-pushes-to-product", "source": "figs/B1/b1-07-error-pushes-to-product.py", "function": "draw", "labels": ["fig:enz-error"], "sha256": "7526ec0341f69ffbef8e004db8b767871f804dc8f51ba4260d8ba67a30008286", "kind": "graph", "alt": "Percent of P against the time in seconds, with an enzyme. A dashed red curve rises from 0 to 100 percent and is crossed out. Two green curves begin at 0 and at 100 percent, and both come to 20 percent after about a minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

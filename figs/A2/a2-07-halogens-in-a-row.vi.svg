@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-07-halogens-in-a-row from figs/A2/a2-07-halogens-in-a-row.py, function halogens; fig:shi-halogens -->
-<metadata id="m3-figure">{"name": "a2-07-halogens-in-a-row", "source": "figs/A2/a2-07-halogens-in-a-row.py", "function": "halogens", "labels": ["fig:shi-halogens"], "sha256": "d51edae5bb0769b32e9a7d01b406b2c06b3b795984b7d4ffcdd366037fdf3724", "kind": "graph", "sidecar": "176f7000c420375a9ddf562da8440b778f4982c6bd155a9770299dca2513c6eb", "alt": "A graph of the shift of a CH3 group against the electronegativity of the atom beside it. The points of iodine, bromine, chlorine and fluorine lie on a straight line from 2.2 to 4.3 ppm. Carbon at 0.8 lies far below the line and oxygen at 3.3 a little below."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-halogens-in-a-row", "source": "figs/A2/a2-07-halogens-in-a-row.py", "function": "halogens", "labels": ["fig:shi-halogens"], "sha256": "6ceb66f26b1b137a699b1ce06cbb20ceef1a0f6f35d69af7ae535a67d337437e", "kind": "graph", "sidecar": "176f7000c420375a9ddf562da8440b778f4982c6bd155a9770299dca2513c6eb", "alt": "A graph of the shift of a CH3 group against the electronegativity of the atom beside it. The points of iodine, bromine, chlorine and fluorine lie on a straight line from 2.2 to 4.3 ppm. Carbon at 0.8 lies far below the line and oxygen at 3.3 a little below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
