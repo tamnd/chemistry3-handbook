@@ -1,0 +1,61 @@
+# F7, chapter 14. A central atom with three different groups on its way through the plane. The still picture is figs/F7/f7-14-check-is-it-chiral.py.
+# The checks: the hand from the sign of the volume that the three bonds span, computed in Python, and the simple curve with two valleys.
+uses: space
+inputs:
+  - key: centre
+    label: {en: "Atom in the centre (1 nitrogen, 2 phosphorus)", vi: "Nguyên tử ở tâm (1 nitơ, 2 photpho)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: way
+    label: {en: "Way of the central atom, percent", vi: "Vị trí của nguyên tử tâm, phần trăm"}
+    min: -100
+    max: 100
+    step: 5
+    start: 100
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 26
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: hill
+    label: {en: "Energy needed so far, kJ/mol", vi: "Năng lượng cần đến chỗ này, kJ/mol"}
+    digits: 1
+say:
+  one:
+    en: "Seen from the central atom, a, b and c go against the clock."
+    vi: "Nhìn từ nguyên tử tâm, a, b và c đi ngược chiều kim đồng hồ."
+  flat:
+    en: "All atoms lie in one plane. This is the top of the hill. Compare its height for the two centres."
+    vi: "Mọi nguyên tử nằm trong một mặt phẳng. Đây là đỉnh đồi. Hãy so sánh độ cao của nó cho hai nguyên tử tâm."
+  two:
+    en: "Seen from the central atom, a, b and c go with the clock. This is the mirror image."
+    vi: "Nhìn từ nguyên tử tâm, a, b và c đi theo chiều kim đồng hồ. Đây là ảnh gương."
+checks:
+  - in: {centre: 1, way: 100, turn: 26, tilt: 16}
+    out: {hill: 0, say: one}
+  - in: {centre: 1, way: 50, turn: 26, tilt: 16}
+    out: {hill: 13.6125, say: one}
+  - in: {centre: 1, way: 0, turn: 26, tilt: 16}
+    out: {hill: 24.2, say: flat}
+  - in: {centre: 1, way: -60, turn: 26, tilt: 16}
+    out: {hill: 9.91232, say: two}
+  - in: {centre: 1, way: -100, turn: 26, tilt: 16}
+    out: {hill: 0, say: two}
+  - in: {centre: 2, way: 100, turn: 26, tilt: 16}
+    out: {hill: 0, say: one}
+  - in: {centre: 2, way: 25, turn: 26, tilt: 16}
+    out: {hill: 116.015625, say: one}
+  - in: {centre: 2, way: 0, turn: 26, tilt: 16}
+    out: {hill: 132, say: flat}
+  - in: {centre: 2, way: -100, turn: 26, tilt: 16}
+    out: {hill: 0, say: two}

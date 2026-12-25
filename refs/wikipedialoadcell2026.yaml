@@ -1,0 +1,11 @@
+key: wikipedialoadcell2026
+type: web
+title: "Load cell"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Load_cell
+accessed: 2026-12-24
+open: true
+note: "A piece of metal that bends and a conductor on it whose resistance changes."
+uses:
+  A3/01: "What sits under the plate of a kitchen balance."
