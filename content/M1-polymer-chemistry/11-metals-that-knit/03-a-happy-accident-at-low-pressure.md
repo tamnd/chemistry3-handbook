@@ -2,11 +2,11 @@
 title: A Happy Accident at Low Pressure
 ---
 
-How does one make a chain with all its groups on one side? In 1952 nobody could, and hardly anybody was trying. The answer came out of a failure in another laboratory.
+How does one make a chain with all its groups on one side? Nobody had a plan for it. The best known answer came out of a failure, in a laboratory that had another question.
 
 ## A growth that stopped {#sec:tac-nickel}
 
-Karl Ziegler worked in Mülheim in Germany, in an institute for coal. He did not look for plastics. He studied compounds in which a metal atom holds a chain of carbon atoms. (As a class, these compounds burn in air by themselves. This is all that we say about handling them.) With ethene, a gas that burns easily and makes one drowsy [@pubchem2026], such a chain can grow by two carbon atoms, and again by two. It worked, but the chains stayed short, and what came out was a wax. Still, they grew.
+Karl Ziegler worked in Mülheim in Germany, in an institute for coal. He studied compounds in which a metal atom holds a chain of carbon atoms. (As a class, these compounds burn in air by themselves. This is all that we say about handling them.) With ethene, a gas that burns easily and makes one drowsy [@pubchem2026], such a chain can grow by two carbon atoms, and again by two. It worked, but the chains stayed short, and what came out was a wax. Still, they grew.
 
 ::: figure fig:tac-nickel {fig=m1-11-trace-of-nickel width=1}
 The way to the catalyst in three pictures, drawn after Ziegler's own report.
@@ -58,7 +58,7 @@ It would be nice to have one hero. Look at the evidence.
 
 Ziegler says that in 1953 they had tested propene too, one day after ethene had worked, and nothing came of it. Early in 1954 they did get it, "a short while after my colleague Natta of Milan had already observed this" [@zieglerlecture1963]. Meanwhile, in America, Paul Hogan and Robert Banks had made a polypropylene in 1951, with a catalyst of another metal [@wikipediapolypropylene2026].
 
-So who discovered polypropylene? It depends on what you mean by the word. The first solid of this formula? The first *understood* one? The first one that you could sell? In 1957 a plant in Italy began, and in 1963 Ziegler and Natta shared the Nobel Prize.
+So who discovered polypropylene? It depends on what you mean by the word. The first solid of this formula? The first *understood* one? The first one that you could sell? In 1957 a plant in Italy began [@wikipediapolypropylene2026], and in 1963 Ziegler and Natta shared the Nobel Prize.
 
 Even the name of the catalyst was a matter of taste. Natta spoke of the "Ziegler catalyst". Ziegler preferred "Mülheim catalysts", after the town. Today people say *Ziegler-Natta catalyst*, and the names of Holzkamp, Breil, Martin and Rehn stand in small print. Now you have read them.
 

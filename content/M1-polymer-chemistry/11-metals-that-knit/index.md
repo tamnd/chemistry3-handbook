@@ -12,7 +12,7 @@ You press a finger into the first one, and it sticks. It pulls threads like hone
 
 What is different?
 
-Take your time, for people looked in the wrong place for years. It is not the atoms, and it is not how many. It is not which atom is joined to which. You could write down each bond of each chain in both lumps, and the two lists would be the same.
+Take your time, for it is easy to look in the wrong place. It is not the atoms, and it is not how many. It is not which atom is joined to which. You could write down each bond of each chain in both lumps, and the two lists would be the same.
 
 The bar below each picture holds the answer in a secret writing. For each three neighbours in a chain somebody asked one question, and there are three possible answers. In the wax the answers fall as from a coin. In the box one answer stands for 87 of 100. After this chapter you can read both bars, and you can say from *four numbers* what sort of catalyst made the box.
 
@@ -20,7 +20,7 @@ The bar below each picture holds the answer in a secret writing. For each three 
 Polypropylene in three views. The cap is what you see. The chain is a model in space, with its hydrogen atoms left out. The formula has everything in it but the answer to our question.
 :::
 
-Look at @fig:tac-three-views. Each unit carries a methyl group, the blue ball. The formula on the right shows this group on one bond, and we draw it upwards because a page is flat. But a chain is not flat. Does the group stand in front of the chain or behind it? The formula does not say. For a hundred years a formula like this was good enough. For this plastic it is not.
+Look at @fig:tac-three-views. Each unit carries a methyl group, the blue ball. The formula on the right shows this group on one bond, and we draw it upwards because a page is flat. But a chain is not flat. Does the group stand in front of the chain or behind it? The formula does not say. For many questions a formula like this is good enough. For this one it is not.
 
 The rule of the volume comes along here too. **Ask how many chains there are, and what makes and ends one.** In this chapter one metal atom makes a chain, holds it by its end while it grows, and pushes each new unit in between. We will watch this in four frames.
 
