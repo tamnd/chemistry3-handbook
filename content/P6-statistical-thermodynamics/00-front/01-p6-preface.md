@@ -53,6 +53,6 @@ One author plans and leads this series. AI agents wrote the text, the figures an
 - A number that we made up for a problem has the word "invented" beside it.
 - When we compare with a table that was itself computed, we say so.
 
-**What is not done yet.** No person has read this book as a whole. No person has done one of its labs, and each of their pages says so. No teacher and no person with training in safety has looked at the pages. Of some papers we read only the summary, and the notes of the chapter say which. For many of the wrong ideas in the boxes we found no study with learners, and then the box says that too.
+**What is not done yet.** No person has read this book as a whole. No person has done one of its labs, and each of their pages says so. No person who teaches, and no person with training in safety, has looked at the pages. Of some papers we read only the summary, and the notes of the chapter say which. For many of the wrong ideas in the boxes we found no study with learners, and then the box says that too.
 
 The book will have mistakes. Please report each one at github.com/tamnd/chemistry3-handbook. The list of changes names every correction.

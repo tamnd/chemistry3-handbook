@@ -21,7 +21,7 @@ Do you see what the six have in common? In none of them is the arithmetic wrong.
 
 Here is what nobody told you at the start.
 
-A molecule has levels. A crowd of molecules has some energy to share, and there are very many ways to share it. We assume that each way is as good as the next one. Then the crowd shows you what nearly all of the ways look like.
+A molecule has levels. A crowd of molecules has some energy to share, and there are more ways to share it than anyone could write down. We assume that each way is as good as the next one. Then the crowd shows you what nearly all of the ways look like.
 
 Now pick one molecule. If it holds much energy, less is left for the others, and the others have fewer ways. For each packet that it takes, the number of ways of the rest goes down by *one and the same factor*, as long as the crowd is large. That is all there is behind $\mathrm{e}^{-\varepsilon/kT}$, and the temperature says how high this price is. The others pay it, and the molecule itself wants nothing.
 
