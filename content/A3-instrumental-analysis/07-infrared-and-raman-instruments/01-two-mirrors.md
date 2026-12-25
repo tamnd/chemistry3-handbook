@@ -37,7 +37,7 @@ Now let the mirror glide, slowly and evenly, with light of 10 µm. At the start 
 Light of 10 µm on the detector. Two scales run under the curve: the path difference, and half of it, the place of the mirror.
 :::
 
-::: law law:ift-one-colour (One colour writes one wave) {evidence=fig:ift-one-colour lean="none: a law of light; its mathematics is der:ift-one-colour"}
+::: law law:ift-one-colour (One colour writes one wave) {lean="none: a law of light; its mathematics is der:ift-one-colour"}
 Light of one colour with $\tilde\nu$ waves in one centimetre gives the detector the brightness
 $$I(\delta) = \frac{I_0}{2}\,\bigl(1 + \cos 2\pi\tilde\nu\delta\bigr),$$ {#eq:ift-one-colour}
 where $\delta$ is the path difference in centimetres, and $I_0$ is the brightness at $\delta = 0$.

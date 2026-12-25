@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.35pt" height="190.87pt" viewBox="0 0 363.35 190.87">
-<!-- figure a3-07-answer-raman-shift from figs/A3/a3-07-answer-raman-shift.py, function answer_raman_shift; no label -->
-<metadata id="m3-figure">{"name": "a3-07-answer-raman-shift", "source": "figs/A3/a3-07-answer-raman-shift.py", "function": "answer_raman_shift", "labels": [], "sha256": "89e9e5351ab3479ed22ed43abca4dd360efc8fe7914ee20c178d9d0e57a5ddf1", "kind": "spectrum", "alt": "Two rows. With light of 532 nanometres the line stands at 561.6, 29.6 nanometres away. With light of 785 nanometres it stands at 851.3, 66.3 nanometres away. On both rows the distance is 992 waves per centimetre."}</metadata>
+<!-- figure a3-07-answer-raman-shift from figs/A3/a3-07-answer-raman-shift.py, function answer_raman_shift; fig:ift-answer-shift -->
+<metadata id="m3-figure">{"name": "a3-07-answer-raman-shift", "source": "figs/A3/a3-07-answer-raman-shift.py", "function": "answer_raman_shift", "labels": ["fig:ift-answer-shift"], "sha256": "89e9e5351ab3479ed22ed43abca4dd360efc8fe7914ee20c178d9d0e57a5ddf1", "kind": "spectrum", "alt": "Two rows. With light of 532 nanometres the line stands at 561.6, 29.6 nanometres away. With light of 785 nanometres it stands at 851.3, 66.3 nanometres away. On both rows the distance is 992 waves per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

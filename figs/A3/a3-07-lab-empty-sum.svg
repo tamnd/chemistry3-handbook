@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.52pt" height="212.67pt" viewBox="0 0 375.52 212.67">
-<!-- figure a3-07-lab-empty-sum from figs/A3/a3-07-lab-empty-sum.py, function lab_empty_sum; no label -->
-<metadata id="m3-figure">{"name": "a3-07-lab-empty-sum", "source": "figs/A3/a3-07-lab-empty-sum.py", "function": "lab_empty_sum", "labels": [], "sha256": "2169a665adec84c8154debc782075e3b8bd886891f92fb02f26a3ba3962ef841", "kind": "graph", "alt": "An empty graph with 24 places on the lower axis, 0 to 23, and lines at the heights from minus 5 to 5. Under the graph is a row of 24 empty boxes."}</metadata>
+<!-- figure a3-07-lab-empty-sum from figs/A3/a3-07-lab-empty-sum.py, function lab_empty_sum; fig:ift-empty-sum -->
+<metadata id="m3-figure">{"name": "a3-07-lab-empty-sum", "source": "figs/A3/a3-07-lab-empty-sum.py", "function": "lab_empty_sum", "labels": ["fig:ift-empty-sum"], "sha256": "2169a665adec84c8154debc782075e3b8bd886891f92fb02f26a3ba3962ef841", "kind": "graph", "alt": "An empty graph with 24 places on the lower axis, 0 to 23, and lines at the heights from minus 5 to 5. Under the graph is a row of 24 empty boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

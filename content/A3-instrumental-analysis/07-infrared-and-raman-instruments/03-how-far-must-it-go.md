@@ -14,7 +14,7 @@ The same two lines, after four different path differences. The broken lines show
 
 So the second choice was right: about 1 cm. The guitar had said it already.
 
-::: law law:ift-path-and-detail (Path and detail) {evidence=fig:ift-further lean="none: a rule of thumb; how near is near enough is an agreement"}
+::: law law:ift-path-and-detail (Path and detail) {lean="none: a rule of thumb; how near is near enough is an agreement"}
 The finest detail that an interferometer can show is about one divided by the longest path difference:
 $$\Delta\tilde\nu \approx \frac{1}{\delta_\mathrm{max}}.$$ {#eq:ift-path-and-detail}
 :::

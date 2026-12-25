@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure a3-07-problem-two-travels from figs/A3/a3-07-problem-two-travels.py, function problem_two_travels; no label -->
-<metadata id="m3-figure">{"name": "a3-07-problem-two-travels", "source": "figs/A3/a3-07-problem-two-travels.py", "function": "problem_two_travels", "labels": [], "sha256": "0f3616b6891a71cb214becd9f42b15215a0644842e12f15949476b9bc7d28607", "kind": "spectrum", "alt": "Two spectra of the same gas between 2100 and 2150 per centimetre. In A there is one smooth hill. In B there are 13 narrow lines, each 4 per centimetre from the next, under the same hill."}</metadata>
+<!-- figure a3-07-problem-two-travels from figs/A3/a3-07-problem-two-travels.py, function problem_two_travels; fig:ift-two-travels -->
+<metadata id="m3-figure">{"name": "a3-07-problem-two-travels", "source": "figs/A3/a3-07-problem-two-travels.py", "function": "problem_two_travels", "labels": ["fig:ift-two-travels"], "sha256": "0f3616b6891a71cb214becd9f42b15215a0644842e12f15949476b9bc7d28607", "kind": "spectrum", "alt": "Two spectra of the same gas between 2100 and 2150 per centimetre. In A there is one smooth hill. In B there are 13 narrow lines, each 4 per centimetre from the next, under the same hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

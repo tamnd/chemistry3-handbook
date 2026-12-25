@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure a3-07-area-against-a-standard from figs/A3/a3-07-area-against-a-standard.py, function area_against_a_standard; no label -->
-<metadata id="m3-figure">{"name": "a3-07-area-against-a-standard", "source": "figs/A3/a3-07-area-against-a-standard.py", "function": "area_against_a_standard", "labels": [], "sha256": "f6b08bcb981b653e20c2e12e7bf12aa9ca2eeeb327ba12e40983739c46943291", "kind": "spectrum", "alt": "Two lines with fields under them. The line of the standard has the area 1.0 and stands for 2 hydrogen atoms in a molecule. The wider and lower line of the sample has the area 1.2 and stands for 3 hydrogen atoms."}</metadata>
+<!-- figure a3-07-area-against-a-standard from figs/A3/a3-07-area-against-a-standard.py, function area_against_a_standard; fig:ift-area -->
+<metadata id="m3-figure">{"name": "a3-07-area-against-a-standard", "source": "figs/A3/a3-07-area-against-a-standard.py", "function": "area_against_a_standard", "labels": ["fig:ift-area"], "sha256": "f6b08bcb981b653e20c2e12e7bf12aa9ca2eeeb327ba12e40983739c46943291", "kind": "spectrum", "alt": "Two lines with fields under them. The line of the standard has the area 1.0 and stands for 2 hydrogen atoms in a molecule. The wider and lower line of the sample has the area 1.2 and stands for 3 hydrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

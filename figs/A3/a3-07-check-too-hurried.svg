@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure a3-07-check-too-hurried from figs/A3/a3-07-check-too-hurried.py, function check_too_hurried; no label -->
-<metadata id="m3-figure">{"name": "a3-07-check-too-hurried", "source": "figs/A3/a3-07-check-too-hurried.py", "function": "check_too_hurried", "labels": [], "sha256": "99f387e900229f61dfdf17db8e33b68bfa6a0a6f70965cdd172b5b4b385beeb5", "kind": "graph", "alt": "A saw of rising curves over 30 seconds, with a push at 0, 10 and 20 seconds. Line P is back at nearly the full height long before the next push. Line Q reaches only 63 percent each time."}</metadata>
+<!-- figure a3-07-check-too-hurried from figs/A3/a3-07-check-too-hurried.py, function check_too_hurried; fig:ift-check-hurried -->
+<metadata id="m3-figure">{"name": "a3-07-check-too-hurried", "source": "figs/A3/a3-07-check-too-hurried.py", "function": "check_too_hurried", "labels": ["fig:ift-check-hurried"], "sha256": "99f387e900229f61dfdf17db8e33b68bfa6a0a6f70965cdd172b5b4b385beeb5", "kind": "graph", "alt": "A saw of rising curves over 30 seconds, with a push at 0, 10 and 20 seconds. Line P is back at nearly the full height long before the next push. Line Q reaches only 63 percent each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

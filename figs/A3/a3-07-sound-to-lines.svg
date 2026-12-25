@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure a3-07-sound-to-lines from figs/A3/a3-07-sound-to-lines.py, function sound_to_lines; no label -->
-<metadata id="m3-figure">{"name": "a3-07-sound-to-lines", "source": "figs/A3/a3-07-sound-to-lines.py", "function": "sound_to_lines", "labels": [], "sha256": "55f68079ddfc96944a6f58a2210813fc92b91c9be341ff85746b0fa5e0e2b8e7", "kind": "graph", "alt": "Left, a wave over 1 second that fades and swells. Right, the two lines made from it, at 20 and 28 swings per second, the second half as high."}</metadata>
+<!-- figure a3-07-sound-to-lines from figs/A3/a3-07-sound-to-lines.py, function sound_to_lines; fig:ift-sound -->
+<metadata id="m3-figure">{"name": "a3-07-sound-to-lines", "source": "figs/A3/a3-07-sound-to-lines.py", "function": "sound_to_lines", "labels": ["fig:ift-sound"], "sha256": "55f68079ddfc96944a6f58a2210813fc92b91c9be341ff85746b0fa5e0e2b8e7", "kind": "graph", "alt": "Left, a wave over 1 second that fades and swells. Right, the two lines made from it, at 20 and 28 swings per second, the second half as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

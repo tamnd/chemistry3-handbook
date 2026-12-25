@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure a3-07-summary-three-listeners from figs/A3/a3-07-summary-three-listeners.py, function summary_three_listeners; no label -->
-<metadata id="m3-figure">{"name": "a3-07-summary-three-listeners", "source": "figs/A3/a3-07-summary-three-listeners.py", "function": "summary_three_listeners", "labels": [], "sha256": "38f2e74d53a43077a06da5413027cac3c3da3907e0726d63615a86096e08bd5e", "kind": "drawing", "alt": "A table with three columns, a mirror that moves, a laser, and a magnet, and four rows: what goes in, what the detector gets, how a spectrum is made of it, and what decides the detail."}</metadata>
+<!-- figure a3-07-summary-three-listeners from figs/A3/a3-07-summary-three-listeners.py, function summary_three_listeners; fig:ift-summary -->
+<metadata id="m3-figure">{"name": "a3-07-summary-three-listeners", "source": "figs/A3/a3-07-summary-three-listeners.py", "function": "summary_three_listeners", "labels": ["fig:ift-summary"], "sha256": "38f2e74d53a43077a06da5413027cac3c3da3907e0726d63615a86096e08bd5e", "kind": "drawing", "alt": "A table with three columns, a mirror that moves, a laser, and a magnet, and four rows: what goes in, what the detector gets, how a spectrum is made of it, and what decides the detail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

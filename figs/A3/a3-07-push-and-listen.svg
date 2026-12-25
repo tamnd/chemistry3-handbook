@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure a3-07-push-and-listen from figs/A3/a3-07-push-and-listen.py, function push_and_listen; no label -->
-<metadata id="m3-figure">{"name": "a3-07-push-and-listen", "source": "figs/A3/a3-07-push-and-listen.py", "function": "push_and_listen", "labels": [], "sha256": "3de275a4394c8a39d949084ed9b098af2810f737ed136caa2ce53a104141a50d", "kind": "drawing", "alt": "Left, a thin tube hangs inside a coil, and the coil stands inside a large magnet with a closed wall. Right, three steps from left to right: a short push from the coil, silence of the coil, and a wave in the coil that fades away."}</metadata>
+<!-- figure a3-07-push-and-listen from figs/A3/a3-07-push-and-listen.py, function push_and_listen; fig:ift-push -->
+<metadata id="m3-figure">{"name": "a3-07-push-and-listen", "source": "figs/A3/a3-07-push-and-listen.py", "function": "push_and_listen", "labels": ["fig:ift-push"], "sha256": "3de275a4394c8a39d949084ed9b098af2810f737ed136caa2ce53a104141a50d", "kind": "drawing", "alt": "Left, a thin tube hangs inside a coil, and the coil stands inside a large magnet with a closed wall. Right, three steps from left to right: a short push from the coil, silence of the coil, and a wave in the coil that fades away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

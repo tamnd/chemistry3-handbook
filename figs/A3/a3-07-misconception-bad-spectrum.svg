@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure a3-07-misconception-bad-spectrum from figs/A3/a3-07-misconception-bad-spectrum.py, function misconception_bad_spectrum; no label -->
-<metadata id="m3-figure">{"name": "a3-07-misconception-bad-spectrum", "source": "figs/A3/a3-07-misconception-bad-spectrum.py", "function": "misconception_bad_spectrum", "labels": [], "sha256": "cc5c47ffb213bd1484c1cc9df39efc669ce5ff98a324db33beecd2454211db8e", "kind": "drawing", "alt": "Above, two sums that differ in one reading only, marked with a ring. Below, their spectra. The left one has one line on flat ground. The right one has the same line on ground that is wavy everywhere."}</metadata>
+<!-- figure a3-07-misconception-bad-spectrum from figs/A3/a3-07-misconception-bad-spectrum.py, function misconception_bad_spectrum; fig:ift-one-point -->
+<metadata id="m3-figure">{"name": "a3-07-misconception-bad-spectrum", "source": "figs/A3/a3-07-misconception-bad-spectrum.py", "function": "misconception_bad_spectrum", "labels": ["fig:ift-one-point"], "sha256": "cc5c47ffb213bd1484c1cc9df39efc669ce5ff98a324db33beecd2454211db8e", "kind": "drawing", "alt": "Above, two sums that differ in one reading only, marked with a ring. Below, their spectra. The left one has one line on flat ground. The right one has the same line on ground that is wavy everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

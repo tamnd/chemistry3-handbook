@@ -29,8 +29,8 @@ Three waves on 24 places. The upper row of numbers under each wave is its height
 
 3. **Look first.** Can you see from the curve which waves are in it? Write down a guess.
 4. **Ask wave 1.** Write its 24 numbers under the 24 sums. Multiply each pair, and add the 24 products. Divide by 12.
-5. **Ask wave 2 and wave 3** in the same way.
-6. **Compare** the three results with what your friend has hidden.
+5. **Ask wave 2 and wave 3.** Do it in the same way.
+6. **Compare.** Put the three results beside what your friend has hidden.
 
 *Together:*
 
@@ -38,7 +38,7 @@ Three waves on 24 places. The upper row of numbers under each wave is its height
 
 If you have nobody to play with, take this sum: 3.0, 2.3, 0.5, −1.4, −2.5, −2.3, −1.0, 0.5, 1.5, 1.4, 0.5, −0.5, −1.0, −0.5, 0.5, 1.4, 1.5, 0.5, −1.0, −2.3, −2.5, −1.4, 0.5, 2.3.
 
-**Afterwards** the paper goes to the other paper, or into this book as a page of your own.
+**Afterwards.** The paper goes to the other paper, or into this book as a page of your own.
 
 :::
 

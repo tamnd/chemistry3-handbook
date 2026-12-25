@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure a3-07-problem-raman-shift from figs/A3/a3-07-problem-raman-shift.py, function problem_raman_shift; no label -->
-<metadata id="m3-figure">{"name": "a3-07-problem-raman-shift", "source": "figs/A3/a3-07-problem-raman-shift.py", "function": "problem_raman_shift", "labels": [], "sha256": "17f75935516662c3d0b16696762d2d9a4c1103e7fddee8b1681cfffd3920e7e2", "kind": "spectrum", "alt": "A spectrum with an axis in nanometres. A tall green line at 532, a small line at 561.6 and a very small one at 505.3."}</metadata>
+<!-- figure a3-07-problem-raman-shift from figs/A3/a3-07-problem-raman-shift.py, function problem_raman_shift; fig:ift-problem-shift -->
+<metadata id="m3-figure">{"name": "a3-07-problem-raman-shift", "source": "figs/A3/a3-07-problem-raman-shift.py", "function": "problem_raman_shift", "labels": ["fig:ift-problem-shift"], "sha256": "17f75935516662c3d0b16696762d2d9a4c1103e7fddee8b1681cfffd3920e7e2", "kind": "spectrum", "alt": "A spectrum with an axis in nanometres. A tall green line at 532, a small line at 561.6 and a very small one at 505.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

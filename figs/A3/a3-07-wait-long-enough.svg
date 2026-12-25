@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure a3-07-wait-long-enough from figs/A3/a3-07-wait-long-enough.py, function wait_long_enough; no label -->
-<metadata id="m3-figure">{"name": "a3-07-wait-long-enough", "source": "figs/A3/a3-07-wait-long-enough.py", "function": "wait_long_enough", "labels": [], "sha256": "85c60f4e44bbab9cf1862cd6c9afe9cda2ec7e22746a1a31292c68a02000950c", "kind": "graph", "alt": "Two curves that rise from 0 toward 100 percent over 60 seconds. Water is ahead of formic acid all the way. After 10 seconds they stand at 67 and 60 percent, after 55 seconds both above 99."}</metadata>
+<!-- figure a3-07-wait-long-enough from figs/A3/a3-07-wait-long-enough.py, function wait_long_enough; fig:ift-wait -->
+<metadata id="m3-figure">{"name": "a3-07-wait-long-enough", "source": "figs/A3/a3-07-wait-long-enough.py", "function": "wait_long_enough", "labels": ["fig:ift-wait"], "sha256": "85c60f4e44bbab9cf1862cd6c9afe9cda2ec7e22746a1a31292c68a02000950c", "kind": "graph", "alt": "Two curves that rise from 0 toward 100 percent over 60 seconds. Water is ahead of formic acid all the way. After 10 seconds they stand at 67 and 60 percent, after 55 seconds both above 99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
