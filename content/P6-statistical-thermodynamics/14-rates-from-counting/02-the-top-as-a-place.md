@@ -4,7 +4,7 @@ title: The top as a place
 
 P4 drew a map of the energy for three atoms, with a valley, a pass and another valley (@sec:a-map-in-place-of-a-hill). We put a line on this map, across the way, at the top of the pass (@fig:top-map-line). Who crosses the line has reacted. Who has not crossed has not.
 
-::: figure fig:top-map-line {fig=p6-14-map-with-a-line width=0.85}
+::: figure fig:top-map-line {fig=p6-14-map-with-a-line width=0.97}
 The map of three hydrogen atoms in a row, from P4. The two distances are the axes, and the lines join places of equal energy. The bold line across the pass divides the start from the end. Computed; from the data of P4, Chapter 8.
 :::
 

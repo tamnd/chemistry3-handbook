@@ -99,7 +99,7 @@ The height of the hill and the states of the top change, and so do both rate con
 
 *(c)* Before the touch the two partners have 6 ways to fly and 4 to turn, 10 together. The top flies in 3 and turns in 3. Four motions are left over. One is the way over the line, and three are shakes. Three soft shakes bring $T^3$, and the power is $+2$.
 
-*(d)* By $781/556 = 1.40$. The constants grow by 110,000 in this range. One power of $T$ looks the same as a change of the hill by about 5.5 kJ/mol. The line alone cannot tell the two apart.
+*(d)* By $781/556 = 1.40$. The constants grow by 110,000 in this range. One power of $T$ looks the same as a change of the hill by about 5.5 kJ/mol. These points cannot tell the two apart.
 :::
 
 ::: solution exr:top-forward-and-back

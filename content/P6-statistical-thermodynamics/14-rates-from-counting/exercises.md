@@ -212,6 +212,6 @@ An atom of 40 u sits in a hollow of a flat surface at 100 K (@fig:top-flat-surfa
 *(e)* Is this top tight or loose? What would change if the atom could not fly along the surface at the top?
 :::
 
-::: figure fig:top-flat-surface {fig=p6-14-problem-flat-surface width=0.9}
+::: figure fig:top-flat-surface {fig=p6-14-problem-flat-surface width=0.97}
 For @exr:top-leaves-a-surface. An atom shakes in a hollow. Another one is at the top, where it flies along the surface over the area of one hollow. A drawing.
 :::
