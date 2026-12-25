@@ -1,0 +1,12 @@
+key: cod2019135
+type: web
+title: "Crystallography Open Database, entry 2019135: ammonium copper(II) sulfate hexahydrate"
+publisher: Crystallography Open Database
+year: 2013
+url: https://www.crystallography.net/cod/2019135.html
+accessed: 2026-12-24
+open: true
+note: "273 K. It takes the places of the atoms from M. Weil, Acta Crystallographica C 69, 2013, pages 990 to 994, doi:10.1107/S0108270113020027. P 1 21/c 1 or a setting of it. The paper was not opened."
+uses:
+  F7/12: "The distances from copper to its six water molecules."
+  I2/07: "Six water at 196.6, 208.6 and 220.0 pm from copper, computed from the cell."

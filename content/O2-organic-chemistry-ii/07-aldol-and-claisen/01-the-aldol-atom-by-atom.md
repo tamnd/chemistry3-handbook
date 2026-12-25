@@ -81,7 +81,7 @@ The energy that belongs to this constant is $-RT\ln 400 = \qty{-14.9}{kJ/mol}$ a
 
 Now acetone. It has six alpha hydrogens and could give and take as well. But in pure acetone at 0 °C with a base that does not dissolve, only 20 % of the ketone turns into its aldol, 4-hydroxy-4-methylpentan-2-one, and then the balance is reached [@eisenacher2022]. When it is warmer, it is even less. Pure acetone has about \qty{13.5}{mol/L}, so the constant is
 $$K = \frac{0.101 \times 13.5}{(0.798 \times 13.5)^2} \approx \qty{0.012}{L/mol},$$
-about 30,000 times smaller than for ethanal (@fig:ald-up-down).
+at least 30,000 times smaller than for ethanal at 25 °C (@fig:ald-up-down).
 
 ::: figure fig:ald-up-down {fig=o2-07-aldol-uphill-downhill width=1}
 Two balances. For ethanal the aldol lies \qty{15}{kJ/mol} lower than its partners, for acetone \qty{10}{kJ/mol} higher, both counted for \qty{1}{mol/L}. The height of the pass is not measured here. It is drawn as a dashed line.

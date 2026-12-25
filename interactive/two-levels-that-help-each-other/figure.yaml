@@ -1,0 +1,79 @@
+# F7, chapter 12. Two levels that mix when the shape shifts, and the energy of one electron in the lower one. The still picture is figs/F7/f7-12-two-levels-that-help-each-other.py.
+# The spring k is 1. The red point is the shape with the shift q.
+uses: space
+inputs:
+  - key: gap
+    label: {en: "Half the distance Δ of the two levels", vi: "Nửa khoảng cách Δ của hai mức"}
+    min: 0.1
+    max: 2
+    step: 0.1
+    start: 0.4
+  - key: mix
+    label: {en: "Strength λ of the mixing", vi: "Độ mạnh λ của sự trộn"}
+    min: 0
+    max: 1.5
+    step: 0.1
+    start: 1
+  - key: q
+    label: {en: "Shift q", vi: "Độ dịch q"}
+    min: -2
+    max: 2
+    step: 0.1
+    start: 0
+readout:
+  - key: spring
+    label: {en: "Spring that is left at the start", vi: "Lò xo còn lại lúc đầu"}
+    digits: 2
+  - key: place
+    label: {en: "Distance of the lowest place from the middle", vi: "Khoảng cách từ chỗ thấp nhất đến điểm giữa"}
+    digits: 2
+  - key: energy
+    label: {en: "Energy at the shift q", vi: "Năng lượng tại độ dịch q"}
+    digits: 2
+say:
+  valley:
+    en: "The spring wins. The regular shape lies in a valley."
+    vi: "Lò xo thắng. Hình đều nằm trong thung lũng."
+  flat:
+    en: "The mixing eats the whole spring at the start. The bottom is flat."
+    vi: "Sự trộn lấy hết lò xo ở lúc đầu. Đáy phẳng."
+  top:
+    en: "The mixing wins at the start. The regular shape lies on a top, and there is a valley on each side."
+    vi: "Sự trộn thắng ở lúc đầu. Hình đều nằm trên đỉnh, và mỗi phía có một thung lũng."
+checks:
+  - in: {gap: 1.6, mix: 1, q: 0}
+    out: {spring: 0.375, place: 0, energy: -1.6, say: valley}
+  - in: {gap: 1.6, mix: 1, q: 0.9}
+    out: {spring: 0.375, place: 0, energy: -1.430755975069, say: valley}
+  - in: {gap: 1.6, mix: 1, q: -1.5}
+    out: {spring: 0.375, place: 0, energy: -1.068171219946, say: valley}
+  - in: {gap: 1, mix: 1, q: 0}
+    out: {spring: 0, place: 0, energy: -1, say: flat}
+  - in: {gap: 1, mix: 1, q: 0.9}
+    out: {spring: 0, place: 0, energy: -0.940362404707, say: flat}
+  - in: {gap: 1, mix: 1, q: -1.5}
+    out: {spring: 0, place: 0, energy: -0.677775637732, say: flat}
+  - in: {gap: 0.4, mix: 1, q: 0}
+    out: {spring: -1.5, place: 0.916515138991, energy: -0.4, say: top}
+  - in: {gap: 0.4, mix: 1, q: 0.9}
+    out: {spring: -1.5, place: 0.916515138991, energy: -0.57988578018, say: top}
+  - in: {gap: 0.4, mix: 1, q: -1.5}
+    out: {spring: -1.5, place: 0.916515138991, energy: -0.427417469626, say: top}
+  - in: {gap: 0.1, mix: 1.5, q: 0}
+    out: {spring: -21.5, place: 1.498517786199, energy: -0.1, say: top}
+  - in: {gap: 0.1, mix: 1.5, q: 0.9}
+    out: {spring: -21.5, place: 1.498517786199, energy: -0.948698637068, say: top}
+  - in: {gap: 0.1, mix: 1.5, q: -1.5}
+    out: {spring: -21.5, place: 1.498517786199, energy: -1.127221125911, say: top}
+  - in: {gap: 1.5, mix: 0, q: 0}
+    out: {spring: 1, place: 0, energy: -1.5, say: valley}
+  - in: {gap: 1.5, mix: 0, q: 0.9}
+    out: {spring: 1, place: 0, energy: -1.095, say: valley}
+  - in: {gap: 1.5, mix: 0, q: -1.5}
+    out: {spring: 1, place: 0, energy: -0.375, say: valley}
+  - in: {gap: 2, mix: 1.5, q: 0}
+    out: {spring: -0.125, place: 0.687184270936, energy: -2, say: top}
+  - in: {gap: 2, mix: 1.5, q: 0.9}
+    out: {spring: -0.125, place: 0.687184270936, energy: -2.007985702403, say: top}
+  - in: {gap: 2, mix: 1.5, q: -1.5}
+    out: {spring: -0.125, place: 0.687184270936, energy: -1.885398644698, say: top}

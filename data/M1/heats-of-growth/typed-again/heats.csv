@@ -1,0 +1,17 @@
+page,monomer,kcal,celsius,states,kind
+222,ethene,22.3,,gas to gas,C
+222,ethene,25.4,,gas to solid,E
+222,propene,16.5,-74.5,liquid to solid,E
+222,isobutene,19.2,,gas to gas,C
+222,isobutene,12.8,,solution in hexane,E
+222,isobutene,12.6,,liquid to liquid,E
+223,styrene,16.1,76.8,liquid to solid,E
+223,styrene,16.7,,liquid to solid,E
+223,alpha-methylstyrene,8.8,,liquid to solid,E
+223,alpha-methylstyrene,10.1,,liquid to solid,E
+223,acrylonitrile,17.3,76.8,liquid to solid,E
+223,vinyl acetate,21.3,76.8,liquid to solid,E
+224,1.1-dichloroethene,14.4,76.8,liquid to solid,E
+224,methyl acrylate,18.7,76.8,liquid to solid,E
+224,methyl methacrylate,13.0,76.8,liquid to solid,E
+224,butadiene,18,,liquid to solid,E

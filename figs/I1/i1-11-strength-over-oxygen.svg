@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.38pt" height="240.54pt" viewBox="0 0 353.38 240.54">
 <!-- figure i1-11-strength-over-oxygen from figs/I1/i1-11-four-acids.py, function strength; fig:hal-strength-over-oxygen -->
-<metadata id="m3-figure">{"name": "i1-11-strength-over-oxygen", "source": "figs/I1/i1-11-four-acids.py", "function": "strength", "labels": ["fig:hal-strength-over-oxygen"], "sha256": "0d72d5ff4a23bfcc09fd9d150ff08c9f04ae8dea94b6d17f32f5aeadc941278a", "kind": "graph", "alt": "The pKa of thirteen acids over the number of bare oxygens, with the line 8 minus 5 n. With none: HIO 10.62, H3AsO3 9.23, HBrO 8.58, HClO 7.55. With one: HNO2 3.22, H3AsO4 2.25, H3PO4 2.15, HClO2 1.98, H2SO3 1.77. With two: HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10, and far above the line the ion hydrogen sulfate, 1.99."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-strength-over-oxygen", "source": "figs/I1/i1-11-four-acids.py", "function": "strength", "labels": ["fig:hal-strength-over-oxygen"], "sha256": "c8d68c6f5025cfe7f116e9b8589ab6df9c13af27466cb3ff044dedc86890892f", "kind": "graph", "alt": "The pKa of thirteen acids over the number of bare oxygens, with the line 8 minus 5 n. With none: HIO 10.62, H3AsO3 9.23, HBrO 8.58, HClO 7.55. With one: HNO2 3.22, H3AsO4 2.25, H3PO4 2.15, HClO2 1.98, H2SO3 1.77. With two: HIO3 0.81, HClO3 about minus 2.7. With three: HClO4 about minus 10, and far above the line the ion hydrogen sulfate, 1.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

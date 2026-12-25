@@ -1,0 +1,22 @@
+# A thiolate, such as that of glutathione, attacks the far end of propenal, and the enolate takes a proton from water.
+# Evidence: the reviews 10.1021/acs.jmedchem.6b00788 and 10.1002/mnfr.200700412, read. Arrows only: this record has no conditions.
+id: thiolate-and-propenal
+name: a thiolate adds to the far end of propenal
+states:
+  - smiles: "[CH3:20][S-:1].[CH2:2]=[CH:3][CH:4]=[O:5]"
+    xy: {20: [-3.366, 1.1], 1: [-2.5, 1.6], 2: [-1.732, 0], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3-4}
+      - {from: 4-5, to: 5}
+    then: "<=>"
+  - smiles: "[CH3:20][S:1][CH2:2][CH:3]=[CH:4][O-:5].[H:6][O:7][H:8]"
+    enters: [6, 7, 8]
+    xy: {20: [-3.464, 0], 1: [-2.598, -0.5], 2: [-1.732, 0], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [-0.866, -1.75], 7: [0.0, -2.1], 8: [0.8, -1.7]}
+    arrows:
+      - {from: 5, to: 4-5}
+      - {from: 3-4, to: 3-6}
+      - {from: 6-7, to: 7}
+    then: "<=>"
+  - smiles: "[CH3:20][S:1][CH2:2][CH:3]([H:6])[CH:4]=[O:5].[O-:7][H:8]"
+    xy: {20: [-3.464, 0], 1: [-2.598, -0.5], 2: [-1.732, 0], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [-0.866, -1.5], 7: [0.2, -1.9], 8: [1.05, -1.5]}

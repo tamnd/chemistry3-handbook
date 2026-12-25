@@ -1,0 +1,19 @@
+key: gaur1983carbon
+type: article
+authors:
+  - "Umesh Gaur"
+  - "Brent B. Wunderlich"
+  - "Bernhard Wunderlich"
+title: "Heat Capacity and Other Thermodynamic Properties of Linear Macromolecules. VII. Other Carbon Backbone Polymers"
+journal: "Journal of Physical and Chemical Reference Data"
+volume: "12"
+number: "1"
+year: 1983
+pages: "29-63"
+doi: "10.1063/1.555677"
+url: "https://srd.nist.gov/JPCRD/jpcrd215.pdf"
+accessed: 2026-12-25
+open: true
+note: "Read: Tables 17 and 41, for poly(cis-isoprene) and poly(alpha-methylstyrene)."
+uses:
+  M1/08: "The entropy of the polymer at 298.15 K."

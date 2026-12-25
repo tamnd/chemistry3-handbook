@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o2-06-enol-in-a-ring-of-hydrogen-bond from figs/O2/o2-06-enol-in-a-ring-of-hydrogen-bond.py, function ring; fig:alp-ring -->
-<metadata id="m3-figure">{"name": "o2-06-enol-in-a-ring-of-hydrogen-bond", "source": "figs/O2/o2-06-enol-in-a-ring-of-hydrogen-bond.py", "function": "ring", "labels": ["fig:alp-ring"], "sha256": "5b3c07296bae4e623eb894182c037d5cecf9f70ea621e77072d44b9be152a33a", "kind": "structure", "alt": "The enol of pentane-2,4-dione. Its O-H points to the other oxygen atom, and a dashed line joins H and O. With this line the atoms O, H, O, C, C and C close a ring of six. Lines name the hydrogen bond, the four atoms with one cloud, and the C=O that stays."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-enol-in-a-ring-of-hydrogen-bond", "source": "figs/O2/o2-06-enol-in-a-ring-of-hydrogen-bond.py", "function": "ring", "labels": ["fig:alp-ring"], "sha256": "4c993a2aa7c9fb8e07e8c66e38ccbc221db8e5e8db85aa58eaffe435bd2a23ce", "kind": "structure", "alt": "The enol of pentane-2,4-dione. Its O-H points to the other oxygen atom, and a dashed line joins H and O. With this line the atoms O, H, O, C, C and C close a ring of six. Lines name the hydrogen bond, the four atoms with one cloud, and the C=O that stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

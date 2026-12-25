@@ -1,0 +1,11 @@
+key: owidwheat2026
+type: web
+title: "Wheat yields"
+publisher: "Our World in Data"
+year: 2026
+url: https://ourworldindata.org/grapher/wheat-yields
+accessed: 2026-12-24
+open: true
+note: "Numbers of the Food and Agriculture Organization and others. World, 2024: 3.637 tons to the hectare."
+uses:
+  F6/12: "The wheat of a hectare in 2024."

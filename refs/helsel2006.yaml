@@ -1,0 +1,14 @@
+key: helsel2006
+type: article
+authors: ["Dennis R. Helsel"]
+title: "Fabricating data: how substituting values for nondetects can ruin results, and what can be done about it"
+journal: "Chemosphere"
+volume: 65
+number: 11
+year: 2006
+pages: "2434-2439"
+doi: 10.1016/j.chemosphere.2006.04.051
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/13: "Why one does not put a number in the place of a value below the limit."

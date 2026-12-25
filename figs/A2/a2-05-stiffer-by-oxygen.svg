@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a2-05-stiffer-by-oxygen from figs/A2/a2-05-stiffer-by-oxygen.py, function stiffer; fig:ifr-stiffer-by-oxygen -->
-<metadata id="m3-figure">{"name": "a2-05-stiffer-by-oxygen", "source": "figs/A2/a2-05-stiffer-by-oxygen.py", "function": "stiffer", "labels": ["fig:ifr-stiffer-by-oxygen"], "sha256": "27e3f2311de699b725a456398b976274d8419d281ec1523864594bad2db61079", "kind": "structure", "alt": "An oxygen atom stands between a C=O at the left and a benzene ring at the right. Two bent arrows go from its lone pair, one to each side. Below, an axis with three marks: a chain at 1715, an oxygen with a chain at 1735, and an oxygen with a ring from 1770 to 1780."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-stiffer-by-oxygen", "source": "figs/A2/a2-05-stiffer-by-oxygen.py", "function": "stiffer", "labels": ["fig:ifr-stiffer-by-oxygen"], "sha256": "4294fd79c0c5120bbf379d6a338a502b307f6d9fa70b211899798cd792abb180", "kind": "structure", "alt": "An oxygen atom stands between a C=O at the left and a benzene ring at the right. Two bent arrows go from its lone pair, one to each side. Below, an axis with three marks: a chain at 1715, an oxygen with a chain at 1735, and an oxygen with a ring from 1770 to 1780."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

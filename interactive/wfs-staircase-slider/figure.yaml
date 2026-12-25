@@ -46,7 +46,7 @@ say:
     vi: "Đường của nhà máy nằm ngang. Dù đoán số nào, một vòng là tới đích."
   spiral:
     en: "The slope is below zero. The rounds swing from one side of the crossing to the other, and come nearer."
-    vi: "Độ dốc nhỏ hơn không. Các vòng dao động từ bên này sang bên kia chỗ cắt nhau, và tiến lại gần."
+    vi: "Độ dốc nhỏ hơn 0. Các vòng dao động từ bên này sang bên kia chỗ cắt nhau, và tiến lại gần."
   swing:
     en: "The slope is minus 1. The guess jumps between two numbers for ever."
     vi: "Độ dốc bằng trừ 1. Lần đoán nhảy qua nhảy lại giữa hai số mãi mãi."

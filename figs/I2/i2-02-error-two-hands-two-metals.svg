@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure i2-02-error-two-hands-two-metals from figs/I2/i2-02-error-two-hands-two-metals.py, function error_two_hands_two_metals; fig:lig-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-02-error-two-hands-two-metals", "source": "figs/I2/i2-02-error-two-hands-two-metals.py", "function": "error_two_hands_two_metals", "labels": ["fig:lig-three-drawings"], "sha256": "9464bb93ca60eee032ff8d1c39b619dda9b6b82c91a08e2bd44f2308d1597115", "kind": "structure", "alt": "J: a cobalt ion with six nitrogen atoms. Three arcs join them in pairs of neighbours. K: a cobalt ion with six nitrogen atoms, and from each an arc goes to a second nitrogen that sits on another cobalt. L: a cobalt ion with three nitrogen atoms. From each an arc goes to a second nitrogen that touches no metal and has a lone pair."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-error-two-hands-two-metals", "source": "figs/I2/i2-02-error-two-hands-two-metals.py", "function": "error_two_hands_two_metals", "labels": ["fig:lig-three-drawings"], "sha256": "6c87349b7dbfb6fc9b5ef1d0358c143071cec94bc3b76a9143819b6b1025591a", "kind": "structure", "alt": "J: a cobalt ion with six nitrogen atoms. Three arcs join them in pairs of neighbours. K: a cobalt ion with six nitrogen atoms, and from each an arc goes to a second nitrogen that sits on another cobalt. L: a cobalt ion with three nitrogen atoms. From each an arc goes to a second nitrogen that touches no metal and has a lone pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t1-09-heat-out-or-temperature-up from figs/T1/t1-09-heat-out-or-temperature-up.py, function way; fig:enr-heat-out-or-temperature-up -->
-<metadata id="m3-figure">{"name": "t1-09-heat-out-or-temperature-up", "source": "figs/T1/t1-09-heat-out-or-temperature-up.py", "function": "way", "labels": ["fig:enr-heat-out-or-temperature-up"], "sha256": "c7b2e956ca80b64c5e7c5c6e87f521010c4613f5e2b7022e319ceba801547530", "kind": "graph", "alt": "Two boxes with a graph of temperature against time below each. In both boxes the same wavy red arrow of heat is made in each second. The left box has a coil with water that takes the heat, and its temperature stays level. The right box is closed, nobody takes the heat, and its temperature climbs without an end."}</metadata>
+<metadata id="m3-figure">{"name": "t1-09-heat-out-or-temperature-up", "source": "figs/T1/t1-09-heat-out-or-temperature-up.py", "function": "way", "labels": ["fig:enr-heat-out-or-temperature-up"], "sha256": "3833c08b5c0b24dce44c2ddc83d058c8a9e16718fe205ef13225767c9cbded5a", "kind": "graph", "alt": "Two boxes with a graph of temperature against time below each. In both boxes the same wavy red arrow of heat is made in each second. The left box has a coil with water that takes the heat, and its temperature stays level. The right box is closed, nobody takes the heat, and its temperature climbs without an end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

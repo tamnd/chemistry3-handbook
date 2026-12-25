@@ -10,7 +10,7 @@ COLOURS = "real"
 RED, EDGE, SKIN, CLOTH, WATER = "#B3261E", "#5A6470", "#F1D3B8", tint("#5B8DB8", 0.6), "#BFD9EC"
 SUN, WOOD = "#F2C230", "#E3D5C0"
 WORDS = [("no child under", "six, no animal"), ("an adult", "at the table"), ("glasses on", "with food colour"), ("never the sun,", "never a laser"),
-         ("a white screen or", "a covered lamp"), ("cups on a tray,", "no cable near"), ("this is", "not a drink"), ("two numbers", "on the wall")]
+         ("a white screen or", "a lamp with a shade"), ("cups on a tray,", "no cable near"), ("this is", "not a drink"), ("two numbers", "on the wall")]
 
 
 def no(c, x, y, r=1.0):
@@ -37,8 +37,8 @@ def field(c, x0, y0, x1, y1, fill="white", width=1.2):
 
 
 @figure("a3-00-safety-page", size=(FULL, 2.9), kind="drawing",
-        alt="Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. The sun and a pointer with a red beam, crossed out. A phone with a white screen beside a lamp that stands "
-            "behind a sheet of white paper. Two cups on a tray, and a plug on a cable far from them, crossed out. A cup with coloured water and a label that says LAB. A sheet with a line for the poison centre and a line for the emergency number.")
+        alt="Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. The sun and a pointer with a red beam, crossed out. A phone with a white screen beside a lamp with "
+            "a white cover of its own. Two cups on a tray, and a plug on a cable far from them, crossed out. A cup with coloured water and a label that says LAB. A sheet with a line for the poison centre and a line for the emergency number.")
 def eight(c):
     at = [(2.1 + 3.55 * (i % 4), 5.4 - 3.7 * (i // 4)) for i in range(8)]
     for (x, y), (a, b) in zip(at, WORDS, strict=True):
@@ -76,11 +76,9 @@ def eight(c):
     x, y = mid[4]
     c.rounded_rect(x - 1.3, y - 0.8, x - 0.4, y + 0.8, 0.1, fill="#4B5563", color=EDGE, width=1.2)
     field(c, x - 1.21, y - 0.62, x - 0.49, y + 0.62, "white", 0.8)
-    c.circle((x + 0.95, y + 0.25), 0.3, fill="#FBF3CF", color=EDGE, width=1.2)
-    field(c, x + 0.83, y - 0.2, x + 1.07, y - 0.04, "#D5D9DE", 1.0)
-    c.segment((x + 0.95, y - 0.2), (x + 0.95, y - 0.72), color=EDGE, width=1.6)
-    c.segment((x + 0.65, y - 0.74), (x + 1.25, y - 0.74), color=EDGE, width=2.0)
-    field(c, x + 0.2, y - 0.75, x + 0.3, y + 0.8, "white")
+    c.polygon([(x + 0.5, y - 0.16), (x + 1.3, y - 0.16), (x + 1.12, y + 0.62), (x + 0.68, y + 0.62)], fill="#FBF3CF", color=EDGE, width=1.4)
+    c.segment((x + 0.9, y - 0.16), (x + 0.9, y - 0.72), color=EDGE, width=1.6)
+    c.segment((x + 0.6, y - 0.74), (x + 1.2, y - 0.74), color=EDGE, width=2.0)
 
     x, y = mid[5]
     c.path([(x - 1.35, y - 0.42), (x - 1.25, y - 0.65), (x + 0.45, y - 0.65), (x + 0.55, y - 0.42)], color=EDGE, width=2.0)

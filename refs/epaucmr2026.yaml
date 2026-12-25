@@ -1,0 +1,11 @@
+key: epaucmr2026
+type: dataset
+title: "Occurrence Data from the Unregulated Contaminant Monitoring Rule, third and fifth round"
+year: 2026
+publisher: "U.S. Environmental Protection Agency"
+url: https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule
+accessed: 2026-12-24
+open: true
+note: "Public domain. The files of the fifth round are those of the release of July 2026. PFOA at the water works of both rounds is in data/E2/two-rounds."
+uses:
+  E2/13: "PFOA in public water, looked for with a limit of 20 and with one of 4 ng/L; what a reporting level is."

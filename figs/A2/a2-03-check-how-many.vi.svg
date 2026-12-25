@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a2-03-check-how-many from figs/A2/a2-03-check-how-many.py, function check_how_many; fig:twp-check-many -->
-<metadata id="m3-figure">{"name": "a2-03-check-how-many", "source": "figs/A2/a2-03-check-how-many.py", "function": "check_how_many", "labels": ["fig:twp-check-many"], "sha256": "443ede34d6e5e34d176833ed0501f609d598522868e55d4ce258a27fcadab89e", "kind": "spectrum", "sidecar": "db96a22691c8fa5919a7e9c40f9623150dc131bacc94a7870588dd2c7422ede2", "alt": "Four groups of bars, two units apart. A has 100, 64 and 10. B has 100, 96, 31 and 3. C has 100 and 97. D has 34, 100, 97 and 32."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-check-how-many", "source": "figs/A2/a2-03-check-how-many.py", "function": "check_how_many", "labels": ["fig:twp-check-many"], "sha256": "ec5a29153faed444a88190b2de6de14b031df7bd23d3c1fd245635dcd1d79d48", "kind": "spectrum", "sidecar": "db96a22691c8fa5919a7e9c40f9623150dc131bacc94a7870588dd2c7422ede2", "alt": "Four groups of bars, two units apart. A has 100, 64 and 10. B has 100, 96, 31 and 3. C has 100 and 97. D has 34, 100, 97 and 32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
