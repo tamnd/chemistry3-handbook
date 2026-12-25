@@ -57,16 +57,23 @@ def line(c):
     model(c, 13.3, 0.3)
 
 
+def flask(c, x, y, fill):
+    """A flask of a laboratory that stands on y, a third full."""
+    c.polygon([(x - 0.7, y), (x + 0.7, y), (x + 0.4, y + 0.6), (x - 0.4, y + 0.6)], fill=fill, color=None)
+    c.path([(x - 0.2, y + 1.45), (x - 0.2, y + 1.0), (x - 0.7, y), (x + 0.7, y), (x + 0.2, y + 1.0), (x + 0.2, y + 1.45)], color=INK, width=1.3)
+    c.segment((x - 0.28, y + 1.45), (x + 0.28, y + 1.45), color=INK, width=1.6)
+
+
 @figure("a3-13-known-amount-comes-back", size=(NARROW, 2.6), kind="drawing",
-        alt="Two cups of the same tea. Nothing is added to the first one, and 10 milligrams in a litre of caffeine are added to the second one. Both go through all steps, drawn as a filter. The results are 27 and 36. Under them stands: 9 of 10 came back.")
+        alt="Two flasks with the same tea. Nothing is added to the first one, and 10 milligrams in a litre of caffeine are added to the second one. Both go through all steps, drawn as a filter. The results are 27 and 36. Under them stands: 9 of 10 came back.")
 def back(c):
     page(c, NARROW, 2.6)
     for k, (say, got) in enumerate((("the tea", 27), ("the tea and 10 mg/L more", 36))):
         y = 4.15 - 2.55 * k
-        cup(c, 1.4, y, tint(TEA, 0.45))
+        flask(c, 1.4, y, tint(TEA, 0.45))
         words(c, 0.3, y + 1.75, say, pos="right")
         if k:
-            for a, b in ((1.15, 0.3), (1.6, 0.45), (1.35, 0.62)):
+            for a, b in ((1.1, 0.2), (1.65, 0.22), (1.4, 0.42)):
                 c.circle((a, y + b), 0.09, fill=ANALYTE, color=ANALYTE, width=0.5)
         c.arrow((2.35, y + 0.6), (3.5, y + 0.6), color=INK, width=1.1)
         x = 4.9

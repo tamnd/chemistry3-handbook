@@ -34,13 +34,13 @@ The missing recovery touches the question, too. If the method of the paper loses
 
 *And the peak?* The same time and the same shape are good signs. They are no proof, for a second substance can hide under a peak. A second look at another wavelength, or a mass spectrometer, would tell more.
 
-*One page* may end like this: "The paper shows that the method sees caffeine far below the amounts in tea, and that two infusions differ by 13 percent. It does not show that the mean is right. I take its number as good to about 15 percent. Before I say that my tea is stronger, I will add a known amount to it."
+*One page* may end like this: "The paper shows that the method sees caffeine far below the amounts in tea, and that two infusions differ by 13 percent. It does not show that the mean is right. I take its number as good to about 15 percent. Before anybody says that my tea is stronger, a laboratory should add a known amount to it."
 
 Is the 15 percent a computed number? No. It is a judgement. It takes the 13 percent and leaves a little room for the gap. Write such a thing down as what it is.
 
 ## Change one thing {#sec:vad-paper-change}
 
-*Turn it around.* Read your own report on the tea, or on the food colour of @lab:grt-own-spectrometer, with the same list. How many of the eight tests did you do? Which is the first one that you would add?
+*Turn it around.* Read your own report on the tea, or on the food colour of @lab:grt-own-spectrometer, with the same list. How many of the eight tests did you do? Which test would you do first of those that are missing?
 
 *Another question.* Now an inspector asks if a tea sold as "free of caffeine" has less than 1 mg in a cup. Which lines of the list matter now? The limits do, for 1 mg in 200 mL is 5 mg/L. And so does the question if the small peak is caffeine at all.
 

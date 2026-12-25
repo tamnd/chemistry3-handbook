@@ -16,19 +16,21 @@ Now think of the way of the tea. It was brewed, cooled, filtered and diluted. So
 
 ## Put in what you know {#sec:vad-known-addition}
 
-How can one catch the loss, if nobody knows how much caffeine the tea has? *Add some.*
+How can one catch the loss, if nobody knows how much caffeine the tea has? *A laboratory adds some.*
 
 ::: figure fig:vad-comes-back {fig=a3-13-known-amount-comes-back width=0.9}
-One tea in two cups. A known amount of caffeine goes into the second cup *before* all other steps. The difference of the two results is what came back. A model.
+One tea in two flasks of a laboratory. A known amount of caffeine goes into the second flask *before* all other steps. The difference of the two results is what came back. A model.
 :::
 
-Split the tea into two cups. Into one of them put a known amount. Take both through all steps. The two results differ by what came back of the addition:
+A laboratory splits the tea into two flasks and puts a known amount into one of them. Both go through all steps. The two results differ by what came back of the addition:
 
 $$ R = \frac{\text{found with the addition} - \text{found without it}}{\text{added}} . $$ {#eq:vad-recovery}
 
 In @fig:vad-comes-back the tea gives 27 mg/L, and with 10 mg/L more it gives 36 mg/L. So 9 of 10 came back, and $R = 0.90$. Now we know that something takes a tenth. *We did not need to know the tea, and we needed no tea without caffeine.*
 
-You know the trick from F3 (@sec:tru-known-addition). The addition must go in at the start. If you add it to the finished solution, it did not go through the filter, and it says nothing about the loss. And even at the start it is not perfect: caffeine that sits deep in a leaf comes out more slowly than caffeine that you have just stirred in.
+You know the trick from F3 (@sec:tru-known-addition). The addition must go in at the start. An amount that goes into the finished solution did not pass the filter, and it says nothing about the loss. And even at the start it is not perfect: caffeine that sits deep in a leaf comes out more slowly than caffeine that was stirred in a minute ago.
+
+*This addition is work for a laboratory, and nobody drinks this tea.* Pure caffeine as a powder is not for a home. The FDA calls it a significant threat to health. The spoons and cups of a kitchen cannot measure it safely, and people have died from it [@fdacaffeinepowder2023].
 
 ::: example ex:vad-recovery (Is 93 percent a loss?)
 The team with the coffee added five known amounts to roasted coffee and to raw coffee [@dasilva2025]. Of the caffeine they found again, in percent:
@@ -65,7 +67,7 @@ What follows from a gap?
 
 - It does not follow that the number is wrong. The caffeine of the 68 teas may be right to 2 percent.
 - It does follow that *the paper does not show* that it is right. If your number differs by 10 percent, you cannot say which one is off.
-- It follows what you should do: add a known amount to your own tea.
+- It follows what is still to do: a laboratory would add a known amount to the tea.
 
 ::: check chk:vad-missing-test
 @fig:vad-check-missing has the summary of a paper that we made up. It makes four claims, and three tests are described in the text.

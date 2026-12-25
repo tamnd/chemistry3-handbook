@@ -36,4 +36,4 @@ figures:
   - a3-13-summary-tests
 sims: []
 data: [A3/tea-caffeine, A3/tonic-water-groups, A3/validated-methods]
-sources: [abualhasan2026, ayakdas2025, buffler2001, dasilva2025, eurachem2014, fdaq2r22024, harcher2025, harveyac21, kalisz2024, todde2017]
+sources: [abualhasan2026, ayakdas2025, buffler2001, dasilva2025, eurachem2014, fdacaffeinepowder2023, fdaq2r22024, harcher2025, harveyac21, kalisz2024, todde2017]

@@ -83,7 +83,7 @@ You met the sum for one number in @ex:qua-false-alarm. With four numbers it gets
 
 ## And your own spectrometer? {#sec:vad-own-morning}
 
-You have an instrument, too: the box, the film and the phone (@lab:grt-own-spectrometer). Its morning test takes three pictures.
+You have an instrument, too: the box, the film and the phone (@lab:grt-own-spectrometer). Its morning test takes three pictures, and the safety rules of that lab hold for them too.
 
 1. A blank. It shows if light falls in from somewhere, and if something is on the cup.
 2. One known cup, for example the middle one of your row. Its absorbance should be as it was last time, within your scatter.
