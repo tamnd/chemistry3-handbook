@@ -978,6 +978,7 @@
   forms:
     en: [potential energy surfaces]
   home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
+  home: O3/13-dynamics-beyond-the-hill
   prerequisites: [potential-energy-curve, transition-state]
 - id: reaction-trajectory
   term:
@@ -986,6 +987,7 @@
   forms:
     en: [trajectories of a reaction]
   home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
+  home: O3/13-dynamics-beyond-the-hill
   prerequisites: [potential-energy-surface]
 - id: reaction-path-bifurcation
   term:
@@ -994,6 +996,7 @@
   forms:
     en: [fork after the pass]
   home: O3/13-dynamics-beyond-the-hill/03-a-fork-after-the-pass
+  home: O3/13-dynamics-beyond-the-hill
   prerequisites: [reaction-trajectory]
 - id: nonclassical-ion
   term:
