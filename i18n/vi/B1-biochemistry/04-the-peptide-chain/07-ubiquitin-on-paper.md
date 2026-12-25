@@ -42,7 +42,7 @@ Các góc tính từ vị trí các nguyên tử trong tệp 1UBQ, làm tròn đ
 
 Table: Các góc φ và ψ của ubiquitin, tính bằng độ.
 
-1. *Hai trục.* Vẽ một hình vuông 18 cm × 18 cm. Một xăngtimét là 20°. φ đi từ $-180°$ ở bên trái đến $+180°$ ở bên phải, và ψ từ $-180°$ ở dưới cùng đến $+180°$ ở trên cùng (@fig:pep-lab-plot).
+1. *Hai trục.* Vẽ một hình vuông 18 cm × 18 cm. Một xentimét là 20°. φ đi từ $-180°$ ở bên trái đến $+180°$ ở bên phải, và ψ từ $-180°$ ở dưới cùng đến $+180°$ ở trên cùng (@fig:pep-lab-plot).
 2. *Các gốc 2 đến 17.* Đánh một dấu chéo xanh dương cho mỗi gốc. Phần lớn nằm gần nhau. Ba gốc nào thì không? Chúng ở đâu trên chuỗi?
 3. *Các gốc 23 đến 34.* Đánh một dấu chéo đỏ cho mỗi gốc. Mười gốc đầu trong số đó cách nhau bao xa trên giấy của bạn? Hai gốc nào rời đám điểm, và ở đầu nào?
 4. *φ dương.* Tìm bảy gốc có φ dương và ghi tên chúng bên cạnh các dấu chéo xanh lá. Bao nhiêu gốc là glycine?
@@ -59,7 +59,7 @@ Table: Các góc φ và ψ của ubiquitin, tính bằng độ.
 
 *Bước 2.* Mười ba gốc nằm ở phía trên bên trái, gần $\varphi = -112°$ và $\psi = +142°$. Ba gốc còn lại là Leu 8, Thr 9 và Gly 10, đứng liền nhau. Ở đó chuỗi quay đầu. Đoạn từ 2 đến 7 đi theo một chiều, và đoạn từ 11 đến 17 quay trở lại bên cạnh nó.
 
-*Bước 3.* Mười gốc đầu, từ 23 đến 32, nằm gọn trong 17° theo φ và 12° theo ψ. Trên giấy của bạn, đó là chưa đến một xăngtimét vuông. Hai gốc cuối, Lys 33 và Glu 34, đi lệch sang trái và lên trên. Xoắn kết thúc ở đó và quấn lỏng dần.
+*Bước 3.* Mười gốc đầu, từ 23 đến 32, nằm gọn trong 17° theo φ và 12° theo ψ. Trên giấy của bạn, đó là chưa đến một xentimét vuông. Hai gốc cuối, Lys 33 và Glu 34, đi lệch sang trái và lên trên. Xoắn kết thúc ở đó và quấn lỏng dần.
 
 *Bước 4.* Gly 10, Gly 35, Ala 46, Gly 47, Asn 60, Glu 64 và Gly 75. Bốn trong bảy là glycine. Trong bảng chỉ có năm glycine, vì glycine thứ sáu là gốc cuối cùng và không có ψ. Vậy bốn trong năm glycine có φ dương, và trong 69 gốc khác thì chỉ có ba. Đó không phải là tình cờ: @sec:pep-gly-pro cho biết lí do.
 

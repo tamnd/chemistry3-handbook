@@ -65,7 +65,7 @@ Các proton tự do trong tế bào ở pH 7,2, 7,5 và 7,8: 34, 17 và 9. pH t�
 
 ::: check chk:one-molecule-in-a-cell
 1. Trong @fig:cel-check-hundred, mỗi hàng có số bản sao, thể tích và nồng độ. Ở hàng nào nồng độ không khớp?
-2. Một protein có 2000 bản sao trong một vi khuẩn 1 fL. Hãy cho biết nồng độ của nó mà không dùng máy tính, theo quy tắc của phần này.
+2. Một protein có 2000 bản sao trong một vi khuẩn 1 fL. Hãy cho biết nồng độ của nó mà không dùng máy tính, theo quy tắc của mục này.
 3. pH trong tế bào tăng từ 7,2 lên 7,5. Số proton tự do thay đổi thế nào?
 4. Một người bạn nói: "Tế bào chỉ có 34 proton, nên một phân tử acid ắt phải làm pH thay đổi." Người bạn ấy quên điều gì?
 :::

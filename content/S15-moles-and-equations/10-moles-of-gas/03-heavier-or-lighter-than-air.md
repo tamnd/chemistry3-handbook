@@ -10,7 +10,7 @@ Take two equal cubes, one with a gas and one with air. They have the same number
 
 But air is a mixture. What is the mass of one mole of it? Of 100 molecules in dry air about 78 are N₂, 21 are O₂ and 1 is Ar. So take the mean, and count each gas as often as it is there.
 
-$$ 0.78 \times 28.02 + 0.21 \times 32.00 + 0.01 \times 39.95 = 21.86 + 6.72 + 0.40 = 28.98 $$
+$$ \qty{0.78}{} \times \qty{28.02}{} + \qty{0.21}{} \times \qty{32.00}{} + \qty{0.01}{} \times \qty{39.95}{} = \qty{21.86}{} + \qty{6.72}{} + \qty{0.40}{} = \qty{28.98}{} $$
 
 ::: figure fig:lit-mean-of-air {fig=s15-10-mean-of-air width=0.95}
 What each gas adds to the mass of one mole of air. The sum is about 29.0 g. The number 28.97 comes from longer numbers, and it counts the carbon dioxide too [@williams2024].

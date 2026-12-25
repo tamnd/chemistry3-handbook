@@ -9,3 +9,4 @@ open: true
 note: "2358.57 and 14.324 per centimetre for the first and the second constant of the vibration, so the first step is 2329.9. From the tables of Huber and Herzberg. The year is the year of reading."
 uses:
   A2/05: "The first step of nitrogen, 2330 per centimetre, which no infrared spectrum shows."
+  E2/06: "The swing of nitrogen, which takes no infrared light."

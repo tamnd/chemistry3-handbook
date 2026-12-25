@@ -16,7 +16,7 @@ Ta cần một tế bào để đếm, mà tế bào thật thì không cái nà
 Một cái que rộng 1 µm và dài 2 µm, có thể tích 1 fL và khối lượng 1 pg. Trong khối lượng ấy, 70 phần trăm là nước. Phần khô còn lại gồm 55 phần trăm protein, 20 phần trăm RNA, 10 phần trăm lipid, 3 phần trăm DNA và 12 phần trăm những thứ khác [@bionumberscomposition2026; @bionumbersecoli2026]. Chỗ bên trong màng là 0,9 fL. Một protein trung bình có 300 amino acid và 33 000 g/mol.
 :::
 
-Những số ấy có khớp nhau không? Một cái que 1 µm nhân 2 µm có hai đầu tròn thì có 1,3 fL chứ không phải 1, và với khối lượng riêng của nước, nó nặng hơn 1 pg. Các số đều đã làm tròn, và số nào cũng có thể sai chừng một phần tư. Cuối phần này, ta sẽ trở lại chuyện đó.
+Những số ấy có khớp nhau không? Một cái que 1 µm nhân 2 µm có hai đầu tròn thì có 1,3 fL chứ không phải 1, và với khối lượng riêng của nước, nó nặng hơn 1 pg. Các số đều đã làm tròn, và số nào cũng có thể sai chừng một phần tư. Cuối mục này, ta sẽ trở lại chuyện đó.
 
 Bây giờ hãy chia một picôgam ấy ra từng phần. Nước chiếm 0,70 pg. Khối lượng khô là 0,30 pg, và 55 phần trăm của nó, 0,165 pg, là protein (@fig:cel-mass).
 

@@ -205,7 +205,7 @@
   term:
     en: greenhouse effect
     vi: hiệu ứng nhà kính
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/01-minus-eighteen
   prerequisites: [molecule]
   first_met: S12
 - id: risk
@@ -316,7 +316,7 @@
   term:
     en: smog
     vi: khói mù
-  home: E2/05-smog
+  home: E2/05-smog/02-a-smog-that-needs-the-sun
   prerequisites: [mixing-ratio]
 - id: temperature-inversion
   term:
@@ -324,7 +324,7 @@
     vi: nghịch nhiệt
   forms:
     en: [temperature inversions]
-  home: E2/05-smog
+  home: E2/05-smog/01-five-days-in-december
   prerequisites: [troposphere]
 - id: fine-particles
   term:
@@ -332,7 +332,7 @@
     vi: bụi mịn
   forms:
     en: [fine particle, fine dust]
-  home: E2/05-smog
+  home: E2/05-smog/04-the-finest-dust
   prerequisites: [mixture]
 - id: radiative-forcing
   term:
@@ -340,7 +340,7 @@
     vi: cưỡng bức bức xạ
   forms:
     en: [radiative forcings]
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/04-watts-for-each-square-metre
   prerequisites: [greenhouse-effect]
 - id: carbon-budget
   term:
@@ -348,13 +348,13 @@
     vi: ngân sách carbon
   forms:
     en: [carbon budgets]
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/05-the-account-of-carbon
   prerequisites: [box-model]
 - id: climate-sensitivity
   term:
     en: climate sensitivity
     vi: độ nhạy khí hậu
-  home: E2/06-greenhouse-gases
+  home: E2/06-greenhouse-gases/06-how-much-warmer
   prerequisites: [radiative-forcing]
 - id: weathering
   term:
@@ -382,7 +382,7 @@
     vi: nhu cầu oxygen
   forms:
     en: [demand of oxygen]
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/02-the-hunger-of-the-water
   prerequisites: [oxidation-number]
 - id: oxygen-sag
   term:
@@ -390,19 +390,19 @@
     vi: đường cong suy giảm oxygen
   forms:
     en: [oxygen sags]
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/03-the-worst-place
   prerequisites: [oxygen-demand, rate-constant]
 - id: eutrophication
   term:
     en: eutrophication
     vi: phú dưỡng
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/04-green-water
   prerequisites: [oxygen-demand]
 - id: flocculation
   term:
     en: flocculation
     vi: sự tạo bông
-  home: E2/09-clean-water
+  home: E2/09-clean-water/02-grains-that-will-not-sink
   prerequisites: [ion]
 - id: disinfection-by-product
   term:
@@ -410,7 +410,7 @@
     vi: sản phẩm phụ của quá trình khử trùng
   forms:
     en: [by-products of disinfection, disinfection by-product, disinfection by-products]
-  home: E2/09-clean-water
+  home: E2/09-clean-water/04-the-price-of-chlorine
   prerequisites: [chemical-reaction]
 - id: metal-speciation
   term:

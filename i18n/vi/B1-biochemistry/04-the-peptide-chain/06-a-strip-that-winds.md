@@ -18,7 +18,7 @@ Trước hết hãy đoán. Nếu ở khớp nào bạn cũng gấp *giống h�
 
 ::: lab lab:pep-flat-paper-chain (Một chuỗi bảy mối nối bằng giấy) {kind=home kit=kitchen materials=none}
 
-Hãy dành ra bốn mươi phút. Bạn cần hai tờ giấy cứng khổ A4, một cây thước, một thước đo góc, một cây bút chì, một bút đỏ và một bút xanh, kéo và một ít băng dính. Một xăngtimét trên giấy là một ångström trong phân tử.
+Hãy dành ra bốn mươi phút. Bạn cần hai tờ giấy cứng khổ A4, một cây thước, một thước đo góc, một cây bút chì, một bút đỏ và một bút xanh, kéo và một ít băng dính. Một xentimét trên giấy là một ångström trong phân tử.
 
 ::: safety
 

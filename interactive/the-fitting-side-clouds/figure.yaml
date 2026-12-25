@@ -1,0 +1,67 @@
+# F7, chapter 11. Four clouds across the bonds round the orbital xy, with signs that you choose. The still picture is figs/F7/f7-11-the-fitting-side-clouds.py.
+# Each pair of ligands keeps one sign: a turn by half carries one of its clouds into the other.
+uses: space
+inputs:
+  - key: a
+    label: {en: "Clouds of the two ligands on x (−1, 0 or 1)", vi: "Đám mây của hai phối tử trên x (−1, 0 hoặc 1)"}
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Clouds of the two ligands on y (−1, 0 or 1)", vi: "Đám mây của hai phối tử trên y (−1, 0 hoặc 1)"}
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 40
+readout:
+  - key: overlap
+    label: {en: "Overlap with xy, percent of the best", vi: "Độ xen phủ với xy, phần trăm của giá trị tốt nhất"}
+    digits: 0
+say:
+  none:
+    en: "No cloud is used. Give each pair of ligands a sign."
+    vi: "Chưa dùng đám mây nào. Hãy cho mỗi cặp phối tử một dấu."
+  half:
+    en: "Two of the four ligands work with xy. The other two do nothing."
+    vi: "Hai trong bốn phối tử khớp với xy. Hai phối tử kia không làm gì."
+  fit:
+    en: "Each plus half lies beside a plus lobe. This is the partner of xy."
+    vi: "Mỗi nửa dương nằm cạnh một thùy dương. Đây là bạn của xy."
+  turned:
+    en: "All signs are reversed. It is the same combination, and it fits as well as before."
+    vi: "Mọi dấu đều đảo ngược. Đây vẫn là tổ hợp ấy, và nó khớp tốt như trước."
+  cancel:
+    en: "One pair works with xy and the other pair works against it. The sum is zero. This combination belongs to t₁g."
+    vi: "Một cặp khớp với xy và cặp kia chống lại nó. Tổng bằng không. Tổ hợp này thuộc t₁g."
+checks:
+  - in: {a: -1, b: -1, turn: 0, tilt: 0}
+    out: {overlap: -100, say: turned}
+  - in: {a: -1, b: 0, turn: 0, tilt: 0}
+    out: {overlap: -50, say: half}
+  - in: {a: -1, b: 1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: cancel}
+  - in: {a: 0, b: -1, turn: 0, tilt: 0}
+    out: {overlap: -50, say: half}
+  - in: {a: 0, b: 0, turn: 0, tilt: 0}
+    out: {overlap: 0, say: none}
+  - in: {a: 0, b: 1, turn: 0, tilt: 0}
+    out: {overlap: 50, say: half}
+  - in: {a: 1, b: -1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: cancel}
+  - in: {a: 1, b: 0, turn: 0, tilt: 0}
+    out: {overlap: 50, say: half}
+  - in: {a: 1, b: 1, turn: 0, tilt: 0}
+    out: {overlap: 100, say: fit}

@@ -1,0 +1,52 @@
+# I2, chapter 6. One molecule of [Fe(phen)2(NCS)2] at 15 K. Places in pm from two crystals of the Crystallography Open Database: 2300188 (low spin) and
+# 2300187 (high spin, made by light), rounded to 1 pm, without hydrogen. A half turn about the upright axis of the molecule brings it on itself, so one
+# half stands in the script. Iron to nitrogen in the records: 193.7, 198.0, 199.3 pm, mean 197.0; and 208.3, 220.1, 221.6 pm, mean 216.7. Between the
+# two the places are mixed in proportion: by hand at one half (197.0 + 216.67) / 2 = 206.8 pm, and 4 x 0.5 = 2 single electrons on the mean.
+uses: space
+inputs:
+  - key: share
+    label: {en: "Molecules with high spin, %", vi: "Phân tử có spin cao, %"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: mean
+    label: {en: "Iron to nitrogen, mean, pm", vi: "Sắt đến nitơ, trung bình, pm"}
+    unit: ""
+    digits: 1
+  - key: single
+    label: {en: "Single electrons on one iron, mean", vi: "Số electron đơn độc trên một sắt, trung bình"}
+    unit: ""
+    digits: 1
+say:
+  low:
+    en: "Low spin: no single electron. The six nitrogen atoms sit close to the iron."
+    vi: "Spin thấp: không có electron đơn độc. Sáu nguyên tử nitơ ở gần sắt."
+  mixed:
+    en: "A mixture of both kinds. The picture shows the mean place of each atom, not one molecule."
+    vi: "Hỗn hợp của hai loại. Hình cho thấy vị trí trung bình của mỗi nguyên tử, không phải một phân tử."
+  high:
+    en: "High spin: four single electrons. Each nitrogen atom sits 15 to 22 pm farther out."
+    vi: "Spin cao: bốn electron đơn độc. Mỗi nguyên tử nitơ ở xa hơn từ 15 đến 22 pm."
+checks:
+  - in: {share: 0, turn: 30, tilt: 10}
+    out: {mean: 197.0, single: 0, say: low}
+  - in: {share: 100, turn: 30, tilt: 10}
+    out: {mean: 216.667, single: 4, say: high}
+  - in: {share: 50, turn: -90, tilt: 0}
+    out: {mean: 206.833, single: 2, say: mixed}
+  - in: {share: 100, turn: 90, tilt: 90}
+    out: {mean: 216.667, single: 4, say: high}

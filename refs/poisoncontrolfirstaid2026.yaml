@@ -20,6 +20,7 @@ uses:
   F7/07: "When a child chokes or has swallowed a thing, in the lab with the four octahedra."
   F7/10: "A child who chokes needs the emergency number at once, in the lab with round paper cards."
   F7/13: "When a person chokes or has swallowed a thing, in the lab with ten wallpapers."
+  F7/11: A child who chokes needs the emergency number at once, in the lab with clouds on a model.
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
   T1/05: "When to call the emergency number at once, in the lab with salt and sand."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
@@ -40,3 +41,4 @@ uses:
   S2/09: A child who chokes needs the emergency number at once, in the lab with drops of water.
   S2/10: A child who chokes needs the emergency number at once, in the lab with the slice that shrinks.
   T1/05: "When to call the emergency number at once, in the lab with salt and sand."
+  P5/00: "When to call the emergency number at once, and no vomiting after something was swallowed, on the kit page."

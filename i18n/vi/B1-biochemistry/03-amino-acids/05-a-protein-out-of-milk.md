@@ -45,7 +45,7 @@ Ba thời điểm: những hạt đầu tiên, sữa đông trong giấy lọc, 
 :::
 
 ::: figure fig:ami-lab-table {fig=b1-03-lab-curd-against-ph width=0.9}
-Điều bạn có thể chờ đợi, vẽ *phác*. Mỗi thìa làm pH giảm, lúc đầu nhanh rồi chậm dần, và gần pH 4,6 thì chất lỏng trong hiện ra. Chúng tôi chưa đo đường cong này.
+Điều bạn có thể chờ đợi, vẽ *phác*. Mỗi thìa làm pH giảm, lúc đầu nhanh rồi chậm dần, và gần pH 4,6 thì chất lỏng trở nên trong. Chúng tôi chưa đo đường cong này.
 :::
 
 ## Hãy so sánh {#sec:ami-lab-compare}

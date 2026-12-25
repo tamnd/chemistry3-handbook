@@ -42,4 +42,4 @@ Các nguyên tử có màu riêng, là những màu của cả bộ sách: nitơ
 - **Thức ăn và gian bếp:** các Chương 1, 2, 3, 5, 7, 10 và 11.
 - **Tờ kết quả của phòng khám,** cho người muốn hiểu các từ nói về máu, chất béo và thuốc: các Chương 2, 3, 6, 7, 8, 9, 11 và 14.
 
-Các Chương 1 đến 5 chương sau dựa vào chương trước. Các Chương 7, 8 và 9 là một mạch. Các Chương 10, 11 và 12 chỉ cần Chương 2, và bạn đọc theo thứ tự nào cũng được. Trên một con đường ngắn, bạn sẽ gặp các từ "xoắn", "phiến" và "cuộn gấp" trước khi đến chương của chúng. Khi ấy, chỉ cần đọc phần tóm tắt của Chương 4 hoặc Chương 5.
+Từ Chương 1 đến Chương 5, chương sau dựa vào chương trước. Các Chương 7, 8 và 9 là một mạch. Các Chương 10, 11 và 12 chỉ cần Chương 2, và bạn đọc theo thứ tự nào cũng được. Trên một con đường ngắn, bạn sẽ gặp các từ "xoắn", "phiến" và "cuộn gấp" trước khi đến chương của chúng. Khi ấy, chỉ cần đọc phần tóm tắt của Chương 4 hoặc Chương 5.
