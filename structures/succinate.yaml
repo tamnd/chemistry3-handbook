@@ -1,0 +1,16 @@
+id: succinate
+name: succinate ion
+formula: C4H4O4
+charge: -2
+smiles: "[O-]C(=O)CCC(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-2.165, -0.25]
+    - [-1.299, 0.25]
+    - [-1.299, 1.25]
+    - [-0.433, -0.25]
+    - [0.433, 0.25]
+    - [1.299, -0.25]
+    - [1.299, -1.25]
+    - [2.165, 0.25]

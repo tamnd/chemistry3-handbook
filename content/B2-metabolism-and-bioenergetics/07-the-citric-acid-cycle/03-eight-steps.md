@@ -75,7 +75,7 @@ $$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L}
 :::
 
 ::: figure fig:cit-hard-step {fig=b2-07-hard-step-is-pulled width=1}
-Step 8 and step 1 on one scale of Gibbs energy. Left, with all things at the standard state, step 8 is a wall. Right, with 0.07 µmol/L oxaloacetate, it is level. Step 1 keeps it that low.
+Step 8 and step 1 on one scale of Gibbs energy. Left, with all things at the standard state, step 8 is a wall. Right, with 0.07 µmol/L oxaloacetate, it is level, and step 1 keeps it that low. (For step 1 we took the −31 kJ/mol of a thioester bond [@wikipediaacetylcoa2026], and on the right 0.1 mmol/L citrate and as much free coenzyme A as loaded.)
 :::
 
 Step 1 does not wait. The broken thioester pushes it so hard that it takes oxaloacetate even when there is almost none. It drains the little puddle, and malate runs after it. A step uphill is pulled by the step behind it. This is why the first push had to be so strong, and why the circle needs its sulfur.

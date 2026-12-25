@@ -17,7 +17,7 @@ An acetyl group has two places for a label. We call them the *carboxyl carbon*, 
 ## Two coloured carbon atoms {#sec:cit-two-colours}
 
 ::: figure fig:cit-two-colours {fig=b2-07-two-coloured-carbons width=1 interactive=two-coloured-carbons}
-Where the two carbon atoms of one acetyl group are. Each picture shows the four-carbon molecule at the end of a turn. A split disc means that one half of the molecules has the atom here and the other half there.
+Where the two carbon atoms of one acetyl group are. Each picture shows the four-carbon molecule at the end of a turn. The filled part of a disc is the share of the molecules that have the atom at this place.
 :::
 
 Go around with them, slowly, with @fig:cit-stations beside you.

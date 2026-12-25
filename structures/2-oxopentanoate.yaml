@@ -1,0 +1,16 @@
+id: 2-oxopentanoate
+name: 2-oxopentanoate ion
+formula: C5H7O3
+charge: -1
+smiles: "CCCC(=O)C(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-2.382, -0.25]
+    - [-1.516, 0.25]
+    - [-0.65, -0.25]
+    - [0.217, 0.25]
+    - [0.217, 1.25]
+    - [1.083, -0.25]
+    - [1.083, -1.25]
+    - [1.949, 0.25]
