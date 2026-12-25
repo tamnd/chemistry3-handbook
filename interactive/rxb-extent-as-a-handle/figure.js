@@ -2,7 +2,7 @@
 chbFigure("rxb-extent-as-a-handle", (function () {
   var W = 460, H = 262, FLOOR = 214, K = 0.6;
   /* Name in English and in Vietnamese, the flow that goes in, the number in the equation, the colour. */
-  var GAS = [["nitrogen", "nitơ", 100, -1, "#465B73"], ["hydrogen", "hydro", 240, -3, "#9D174D"], ["ammonia", "ammonia", 0, 2, "#4D7C0F"]];
+  var GAS = [["nitrogen", "nitơ", 100, -1, "#465B73"], ["hydrogen", "hydrogen", 240, -3, "#9D174D"], ["ammonia", "ammonia", 0, 2, "#4D7C0F"]];
   function out(g, x) { return g[2] + g[3] * x; }
   function text(x, y, s, cls, side) { return '<text class="' + (cls || "num") + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (side || "middle") + '">' + s + "</text>"; }
   return {

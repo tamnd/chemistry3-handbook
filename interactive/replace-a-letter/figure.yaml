@@ -1,0 +1,58 @@
+# F6, chapter 8. The type of water: two places before one O, and four pieces H, CH3, C2H5 and C2H3O. The dark field is the pair that you have chosen, and the
+# light fields belong to the same family. A pair and the same pair the other way round are one substance, so there are ten fields.
+# The still picture is figs/F6/f6-08-replace-a-letter.py.
+inputs:
+  - key: up
+    label: {en: "Piece above (1 H, 2 CH3, 3 C2H5, 4 C2H3O)", vi: "Mảnh ở trên (1 H, 2 CH3, 3 C2H5, 4 C2H3O)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: down
+    label: {en: "Piece below (1 H, 2 CH3, 3 C2H5, 4 C2H3O)", vi: "Mảnh ở dưới (1 H, 2 CH3, 3 C2H5, 4 C2H3O)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: letters
+    label: {en: "Letters H of water that are replaced", vi: "Số chữ H của nước đã được thay"}
+    digits: 0
+  - key: carbon
+    label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}
+    digits: 0
+  - key: hydrogen
+    label: {en: "Hydrogen atoms", vi: "Số nguyên tử hydrogen"}
+    digits: 0
+say:
+  water:
+    en: "Two H: this is water."
+    vi: "Hai chữ H: đây là nước."
+  alcohol:
+    en: "One H is left, and the other piece has only carbon and hydrogen: an alcohol."
+    vi: "Còn lại một chữ H, và mảnh kia chỉ có carbon và hydrogen: một alcohol."
+  acid:
+    en: "One H is left, and the other piece has an oxygen of its own: an acid."
+    vi: "Còn lại một chữ H, và mảnh kia có oxygen của riêng nó: một acid."
+  ether:
+    en: "No H is left, and both pieces have only carbon and hydrogen: an ether."
+    vi: "Không còn chữ H nào, và cả hai mảnh chỉ có carbon và hydrogen: một ether."
+  ester:
+    en: "No H is left, and one of the pieces has an oxygen of its own: an ester."
+    vi: "Không còn chữ H nào, và một trong hai mảnh có oxygen của riêng nó: một ester."
+  anhydride:
+    en: "No H is left, and both pieces have an oxygen of their own: an acid anhydride."
+    vi: "Không còn chữ H nào, và cả hai mảnh đều có oxygen của riêng chúng: một anhydride acid."
+checks:
+  - in: {up: 1, down: 1}
+    out: {letters: 0, carbon: 0, hydrogen: 2, say: water}
+  - in: {up: 3, down: 1}
+    out: {letters: 1, carbon: 2, hydrogen: 6, say: alcohol}
+  - in: {up: 1, down: 4}
+    out: {letters: 1, carbon: 2, hydrogen: 4, say: acid}
+  - in: {up: 3, down: 3}
+    out: {letters: 2, carbon: 4, hydrogen: 10, say: ether}
+  - in: {up: 4, down: 3}
+    out: {letters: 2, carbon: 4, hydrogen: 8, say: ester}
+  - in: {up: 4, down: 4}
+    out: {letters: 2, carbon: 4, hydrogen: 6, say: anhydride}

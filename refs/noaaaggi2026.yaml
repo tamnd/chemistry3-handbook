@@ -9,3 +9,4 @@ open: true
 note: "The page as updated in the fall of 2026. The numbers that the book uses are in data/E2/greenhouse-index."
 uses:
   E2/01: "The mean of methane in the air of 2025, 1936 ppb."
+  E2/06: "The forcing of each long-lived gas in 2025, and the formulas of the index."

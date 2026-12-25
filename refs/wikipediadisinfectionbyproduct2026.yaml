@@ -1,0 +1,11 @@
+key: wikipediadisinfectionbyproduct2026
+type: web
+title: "Disinfection by-product"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Disinfection_by-product
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/09: "How many by-products are known, and the limit of the European Union."
