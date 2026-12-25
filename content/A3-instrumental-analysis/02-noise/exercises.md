@@ -115,7 +115,7 @@ A detector gives a reading each 2.5 milliseconds. The true signal is 100, and a 
 2. Compute the mean of the first 4, 8, 12 and 40 readings. How long does each of these take?
 3. Which of the four times are good choices, and why?
 4. In a country with 60 Hz a wave takes 16.7 ms. Which times are good there? Which is the shortest time that is good in both?
-5. An instrument takes the mean of 20 ms, and you still see a slow wave on the screen. Can it come from the wall socket?
+5. In a country with 50 Hz an instrument takes the mean of 20 ms, and you still see a slow wave on the screen. Can it come from the wall socket?
 :::
 
 ## For an evening

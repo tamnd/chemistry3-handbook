@@ -54,6 +54,8 @@ Your record goes here. The faint points are one simulated afternoon with a small
 3. of the five means of the groups that the lots made;
 4. of the twenty differences of the small square and the large one of the same picture.
 
+Do the first three once more for the large square.
+
 **Then the ratio.** Take each value through the curve of your phone from Chapter 1, or through the rule of that chapter. This gives shares of light. Divide the share of the card by the share of the white strip, and compute the scatter of the twenty ratios.
 
 ## Compare {#sec:noi-lab-compare}
@@ -66,6 +68,7 @@ Here is what should come out if the daylight fell by 8 percent in the ten minute
 | Scatter of single readings | 2.2 | 1.7 |
 | Means of four in the order of time | 1.7 | 1.6 |
 | Means of four by lot | 1.1 | 0.8 |
+| Small square less large square | 1.5 | |
 
 *By lot, the law holds.* The scatter falls from 2.2 to 1.1, by the factor $\sqrt{4} = 2$. The lots have broken up the order, and so the readings of one group do not know of each other.
 
@@ -75,6 +78,8 @@ Here is what should come out if the daylight fell by 8 percent in the ten minute
 
 *The ratio is the best of all.* The light falls on the card and on the strip alike. In our simulation the ratio of the shares is 32.3 percent, and it scatters by 0.1. This is one part in 300, with a phone. The strip has taken out the clouds *and* the jumps of the exposure, because both squares have them. It is the second beam of @sec:noi-two-beams, for the price of a strip of paper.
 
+*The difference of the two squares* keeps only the trembling of the small one. The light and the exposure are the same in both, and they fall out.
+
 *How sure are your four numbers?* Not much. A standard deviation from five means is itself uncertain by about 35 percent (@eq:sca-s-of-s). So a 0.8 where the law says 1.1 is no contradiction. If you want to test the law and not only to see it, you need more groups.
 
 *Is it shot noise?* Probably only a part of it. Before a phone stores a picture, a program has smoothed it and squeezed it. So the points of your small square know each other, and you cannot count photons with it. What the lab shows is what the *repeats* do.
@@ -82,7 +87,7 @@ Here is what should come out if the daylight fell by 8 percent in the ten minute
 ## Change one thing {#sec:noi-lab-change}
 
 - The size of the small square: 10, 20, 40 and 80 points wide. By how much should the scatter fall each time, if the points knew nothing of each other? Guess first. Then find the size after which a larger square brings nothing more.
-- The hour: take ten pictures at noon and ten at dusk, and look at the small square. Which light is more grainy?
+- The hour: take ten pictures at noon and ten at dusk, and look at the small square. Which light is more grainy? The rule for the sun in the box holds at noon too. If the sun has reached the window, take another window.
 - The strip: cover it with a second grey card, and compute the ratio of grey to grey. Is it steadier or not?
 
 Write under your numbers: **these are for this phone, in this mode, on this day.**

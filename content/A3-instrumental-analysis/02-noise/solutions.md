@@ -49,7 +49,7 @@ title: Answers
 1. $2\sqrt{4} = 4$ and $2\sqrt{36} = 12$.
 2. $(10/2)^2 = 25$.
 3. $25 \times 40 = 1000$ s.
-4. The student added in a straight line. For twenty the ratio has to grow by 10, and this takes $10^2 = 100$ scans. After 50 scans it is $2\sqrt{50} = 14$.
+4. The student added in a straight line. For twenty the ratio has to become ten times as large, and this takes $10^2 = 100$ scans. After 50 scans it is $2\sqrt{50} = 14$.
 :::
 
 ::: answer exr:noi-which-record
@@ -228,5 +228,5 @@ Six magnitudes are a factor of $100^{6/5} = 251$. The light that a mirror collec
 2. 135 photons. The root is 11.6, so 9 percent.
 3. 135 lies between 54 and 148. So the faintest stars that people see send just as much light as the faintest flashes that they saw in the experiment. This agreement is better than our estimate deserves. The air takes a part of the light, the eye does not collect for exactly a tenth of a second, and the flashes had another colour.
 4. Five magnitudes more are 100 times less light: 1.3 photons in a tenth of a second. The mirror is $20/0.7 = 29$ times as wide as the pupil, so it has 816 times the area, and it sends 1,100 photons into the eye. A telescope is first of all a larger roof for the rain.
-5. For example: "The same flash is never the same. When we send flashes of a hundred photons in the mean, one has 88 and the next one has 113, as on two roofs. So a person who says yes to one and no to the next one has not changed her mind. The light has changed."
+5. Most of the photons at the front of the eye never count. Of the 54 to 148 at most 5 to 14 are caught by the cells that see [@hecht1942]. Seven caught photons tremble by $\sqrt{7} = 2.6$, nearly 40 percent. So one can say: "The same flash is never the same. When seven photons are caught in the mean, it is four the first time and ten the next, as on two small roofs. So a person who says no to one and yes to the next one has not changed her mind. The light has changed."
 :::

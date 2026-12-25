@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-02-real-baseline from figs/A3/a3-02-drift.py, function real; fig:noi-real -->
-<metadata id="m3-figure">{"name": "a3-02-real-baseline", "source": "figs/A3/a3-02-drift.py", "function": "real", "labels": ["fig:noi-real"], "sha256": "b2ea9d2c8fde77840ee3e2c40401f1494f75cbe2341a274d356501c53b6600b9", "kind": "graph", "alt": "Left, a real record from minute 12 to 15: a fine fur on slow waves of about half a minute that sink as a whole. Right, on axes in powers of two: the distance of neighbouring groups stays near 16 to 21 counts for groups of 1 to 8 readings and then rises to 35 at 16 and 65 at 32. A broken line falls from 16 to 3 and shows what the root law would give."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-real-baseline", "source": "figs/A3/a3-02-drift.py", "function": "real", "labels": ["fig:noi-real"], "sha256": "87b3a49f025b67e0780431296ca3711ede914bcd03e909002c18616a05cc5fb4", "kind": "graph", "alt": "Left, a real record from minute 12 to 15: a fine fur on slow waves of about half a minute that sink as a whole. Right, on axes in powers of two: the distance of neighbouring groups stays near 16 to 21 counts for groups of 1 to 8 readings and then rises to 35 at 16 and 65 at 32. A broken line falls from 16 to 3 and shows what the root law would give."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

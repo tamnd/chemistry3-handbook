@@ -94,7 +94,9 @@ Left: the last three minutes of a real record, one reading each 0.64 s. Right: h
 
 You see a fine trembling, slow waves of about half a minute, and a drift downward. Is it any use here to take the mean of many neighbours? The right half of the figure answers. Take the readings in pairs of groups, and ask how far the means of two neighbouring groups are apart. For single readings it is 16 counts. If they knew nothing of each other, groups of 16 readings would be apart by only 4 counts. They are apart by 36.
 
-So with this instrument it does not pay to look at one place for ten seconds or longer. Its drift has eaten all that the mean has gained. This is no fault of the people who made the record. Their peaks are thousands of counts high, and the floor did not disturb them. But a person who looks for a *small* peak in this record has met the limit, and it is not the photons.
+Most of this comes from the steady fall, and a blank on each side would take that away. So we took the straight fall out of the record and computed again. Now groups of 16 are apart by 17. This is still four times as much as the root law allows, and now the slow waves are to blame.
+
+So with this instrument it does not pay to look at one place for ten seconds or longer. The waves and the drift have eaten all that the mean has gained. This is no fault of the people who made the record. Their peaks are thousands of counts high, and the floor did not disturb them. But a person who looks for a *small* peak in this record has met the limit, and it is not the photons.
 
 ::: check chk:noi-chart
 In @fig:noi-check-chart somebody has read the same blank 60 times in two hours, on two instruments.

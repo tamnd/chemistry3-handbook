@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
 <!-- figure a3-02-check-a-chart from figs/A3/a3-02-drift.py, function chart; fig:noi-check-chart -->
-<metadata id="m3-figure">{"name": "a3-02-check-a-chart", "source": "figs/A3/a3-02-drift.py", "function": "chart", "labels": ["fig:noi-check-chart"], "sha256": "b2ea9d2c8fde77840ee3e2c40401f1494f75cbe2341a274d356501c53b6600b9", "kind": "graph", "alt": "Two graphs with the same scale, each with 60 readings of one blank in two hours. In instrument 1 the dots scatter widely around one level the whole time. In instrument 2 the dots form a thin line that climbs steadily from low to high."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-check-a-chart", "source": "figs/A3/a3-02-drift.py", "function": "chart", "labels": ["fig:noi-check-chart"], "sha256": "87b3a49f025b67e0780431296ca3711ede914bcd03e909002c18616a05cc5fb4", "kind": "graph", "alt": "Two graphs with the same scale, each with 60 readings of one blank in two hours. In instrument 1 the dots scatter widely around one level the whole time. In instrument 2 the dots form a thin line that climbs steadily from low to high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

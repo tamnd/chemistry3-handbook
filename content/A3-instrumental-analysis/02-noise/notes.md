@@ -42,4 +42,4 @@ How the counts of a radioactive substance scatter is a matter for nuclear chemis
 2. A seller says: "Our instrument shows no noise at all." What do you ask him?
 3. When you compare this summer with the last one, which of the two is signal and which is noise? How many summers would you want?
 
-And one thing to show, with nothing but a coin: let everybody at the table toss a coin sixteen times and count the heads. Write the numbers down side by side. Ask who has a bad coin.
+And one thing to show, with nothing but a coin: let everybody at the table toss a coin sixteen times and count the heads. Write the numbers down side by side. Ask who has a bad coin. Nobody under six is at the table, and the coins are counted afterwards.
