@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure b1-00-chapter-graph from figs/B1/b1-00-chapter-graph.py, function graph; fig:b1-chapter-graph -->
-<metadata id="m3-figure">{"name": "b1-00-chapter-graph", "source": "figs/B1/b1-00-chapter-graph.py", "function": "graph", "labels": ["fig:b1-chapter-graph"], "sha256": "653d94ee98a789772176d65dfff805422c5885ae985b207762da0cb48fab0cf9", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 to 3 to 4 to 5; 5 to 6, 7 and 13; 7 to 8 to 9 to 14; 2 to 10, 11 and 12. Three columns on the right mark three ways: the whole book; food and kitchen, with Chapters 1, 2, 3, 5, 7, 10 and 11; the report from the clinic, with 2, 3, 6, 7, 8, 9, 11 and 14."}</metadata>
+<metadata id="m3-figure">{"name": "b1-00-chapter-graph", "source": "figs/B1/b1-00-chapter-graph.py", "function": "graph", "labels": ["fig:b1-chapter-graph"], "sha256": "1c2462503503b56e5b66b144234e23286294a9cb3a91b2b01b6530a5435bd8a1", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 to 3 to 4 to 5; 5 to 6, 7 and 13; 7 to 8 to 9 to 14; 2 to 10, 11 and 12. Three columns on the right mark three ways: the whole book; food and kitchen, with Chapters 1, 2, 3, 5, 7, 10 and 11; the report from the clinic, with 2, 3, 6, 7, 8, 9, 11 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
