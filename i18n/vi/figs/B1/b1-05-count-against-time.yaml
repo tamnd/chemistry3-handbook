@@ -1,0 +1,7 @@
+"number of residues": "số gốc"
+"time to try all shapes, in seconds": "thời gian thử hết mọi hình, giây"
+"how fast small proteins fold": "protein nhỏ cuộn gấp nhanh cỡ này"
+"age of the universe": "tuổi của vũ trụ"
+"three windows": "ba vùng mở"
+"two windows": "hai vùng mở"
+"A graph of the time to try all shapes, in powers of ten of a second, against the number of residues from 0 to 100. Two straight lines climb from 10 to the minus 13. With three windows the line reaches 10 to the 34.7 at 100 residues, with two windows 10 to the 17.1. A dashed line marks the age of the universe near 10 to the 17.6. A narrow band low in the picture, from a few millionths to some thousandths of a second, shows real folding.": "Đồ thị của thời gian thử hết mọi hình, theo luỹ thừa mười của giây, khi số gốc đi từ 0 đến 100. Hai đường thẳng đi lên từ 10 mũ trừ 13. Với ba vùng mở, đường ấy đến 10 mũ 34,7 ở 100 gốc, với hai vùng mở thì đến 10 mũ 17,1. Một nét đứt đánh dấu tuổi của vũ trụ ở gần 10 mũ 17,6. Một dải hẹp ở thấp trong hình, từ vài phần triệu đến vài phần nghìn giây, là sự cuộn gấp có thật."
