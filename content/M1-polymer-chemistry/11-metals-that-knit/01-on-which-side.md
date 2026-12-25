@@ -81,7 +81,7 @@ Do not look for a word behind the two letters. There were two once, and the name
 Isotactic is now $mmmmm\ldots$, and syndiotactic is $rrrrr\ldots$. That is all there is to it. An atactic chain has both letters without order.
 
 ::: remark rem:tac-both-ends (Up and down are the same chain)
-Take an isotactic chain with all its groups up and turn it end for end on the table. Now all groups point down. So "all up" and "all down" are not two sorts of plastic. They are one and the same chain. This is also why isotactic polypropylene does not turn polarized light, although each unit has a hand by itself. Close to each centre the chain looks the same to the left and to the right, and only far away one end is nearer than the other.
+Take an isotactic chain with all its groups up. Lift it off the table and flip it over, as you flip a pancake. Now all groups point down. So "all up" and "all down" are not two sorts of plastic. They are one and the same chain. This is also why isotactic polypropylene does not turn polarized light, although each unit has a hand by itself. Close to each centre the chain looks the same to the left and to the right, and only far away one end is nearer than the other.
 :::
 
 ::: example ex:tac-coin-chain (The chain of the coin)

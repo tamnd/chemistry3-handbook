@@ -6,7 +6,7 @@ title: Answers and Solutions
 
 ::: answer chk:tac-patterns
 1. A is isotactic, B atactic, C syndiotactic.
-2. It *is* isotactic. All groups on one side is what counts, and "one side" can be the far one. Turn the chain end for end, and all of them come toward you.
+2. It *is* isotactic. All groups on one side is what counts, and "one side" can be the far one. Lift the chain and flip it over, and all of them come toward you.
 3. $m\,r\,r\,m\,r\,m\,r\,r$.
 4. None. There are seven pieces: $mr$ five times and $rr$ twice. With so few units the share of a coin, a quarter, can easily come out as zero.
 :::

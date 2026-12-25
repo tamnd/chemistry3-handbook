@@ -23,7 +23,7 @@ Three patterns, who makes them, and what follows.
 | What goes wrong | What helps |
 | --- | --- |
 | You try to turn a wrong group to the other side | Look along the bond: three groups turn together |
-| You call "all down" the opposite of "all up" | Turn the chain end for end, or write the letters |
+| You call "all down" the opposite of "all up" | Lift the chain and flip it over, or write the letters |
 | You make only one of the two tests | Make both, for the coin passes each of them |
 | You put $mr$ and $rm$ in two boxes | One box: a chain has two ends to read from |
 | You add the new unit at the free end | It goes in at the metal, as with a hair |
