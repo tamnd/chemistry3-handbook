@@ -18,8 +18,8 @@ Eight lines to go through before you send a plot. A program can help with the fi
 
 | Formula | What it is good for | When it fails |
 | ------------------------ | ------------------------ | ------------------------ |
-| $p = a + \dfrac{v - lo}{hi - lo}(b - a)$ | from a number to its place on the page | when $lo = hi$; on a logarithmic axis take the logarithms |
-| $v = lo + \dfrac{p - a}{b - a}(hi - lo)$ | from a place back to the number, to read an old plot | finer than one pixel it says nothing |
+| $p = a + \dfrac{v - lo}{hi - lo}(b - a)$ | from a number to its place on the page | when $\text{lo} = \text{hi}$; on a logarithmic axis take the logarithms |
+| $v = \text{lo} + \dfrac{p - a}{b - a}(\text{hi} - \text{lo})$ | from a place back to the number, to read an old plot | finer than one pixel it says nothing |
 | $\dfrac{h - f}{l - f}$ | how many times longer the bar of $h$ is, when the axis begins at $f$ | it is the true ratio only for $f = 0$ |
 | $s$, $\ s/\sqrt{n}$, $\ t\,s/\sqrt{n}$ | the three lines at a mean of $n$ readings | with two or three readings; then show the points |
 | $116\sqrt[3]{Y} - 16$ | the lightness, from the share $Y$ of the full light | near black, for $Y < 0.009$ |
@@ -28,7 +28,7 @@ Eight lines to go through before you send a plot. A program can help with the fi
 
 | Symbol | Meaning and unit | Where |
 | ------------ | -------------------------------------- | ------------ |
-| $lo$, $hi$ | the numbers at the two ends of an axis, in the unit of the quantity | @sec:plt-share |
+| $\text{lo}$, $\text{hi}$ | the numbers at the two ends of an axis, in the unit of the quantity | @sec:plt-share |
 | $a$, $b$ | the places of these ends on the page, in pixels | @sec:plt-share |
 | $s$ | standard deviation of the readings, in their unit | @sec:plt-three-bars |
 | $t$ | the factor for an interval of 95 percent, 2.26 for ten readings | @sec:plt-three-bars |

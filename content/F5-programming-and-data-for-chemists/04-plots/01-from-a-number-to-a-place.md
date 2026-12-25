@@ -15,16 +15,16 @@ Two rulers with the same ends. A number has gone the same share of the way on bo
 What stays the same on both rulers is the *share* of the way. 24 s is 0.4 of the way from 0 to 60. So the place is 0.4 of the way from pixel 60 to pixel 460, and this is pixel 220. That is the whole secret of a plot, and it can be written in one line.
 
 ::: derivation der:plt-scale (The rule from a number to a place) {lean="none: a straight line through two points, two lines of school algebra"}
-An axis goes from the number $lo$ to the number $hi$. On the page it goes from the place $a$ to the place $b$. Where does the number $v$ stand?
+An axis goes from the number $\text{lo}$ to the number $\text{hi}$. On the page it goes from the place $a$ to the place $b$. Where does the number $v$ stand?
 
-1. The share of the way that $v$ has gone is $(v - lo)/(hi - lo)$. It is 0 at $lo$ and 1 at $hi$.
+1. The share of the way that $v$ has gone is $(v - \text{lo})/(\text{hi} - \text{lo})$. It is 0 at $\text{lo}$ and 1 at $\text{hi}$.
 2. The place $p$ has gone the same share of the way from $a$ to $b$:
 $$ p = a + \frac{v - lo}{hi - lo}\,(b - a). $$ {#eq:plt-scale}
 3. To go back, solve for $v$. The letters change places in pairs:
-$$ v = lo + \frac{p - a}{b - a}\,(hi - lo). $$ {#eq:plt-back}
+$$ v = \text{lo} + \frac{p - a}{b - a}\,(\text{hi} - \text{lo}). $$ {#eq:plt-back}
 :::
 
-Such a rule is called a [scale]{.idx}. Step 3 says that the way back is a scale as well, from $[a, b]$ to $[lo, hi]$. You need it when a plot is all you have. Somebody printed it thirty years ago, the table is lost, and you want the numbers.
+Such a rule is called a [scale]{.idx}. Step 3 says that the way back is a scale as well, from $[a, b]$ to $[\text{lo}, \text{hi}]$. You need it when a plot is all you have. Somebody printed it thirty years ago, the table is lost, and you want the numbers.
 
 Notice what the rule does not ask. Nothing in it says that $b$ must be larger than $a$. This helps us at once.
 

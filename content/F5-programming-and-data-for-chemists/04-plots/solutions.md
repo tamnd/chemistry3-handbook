@@ -100,11 +100,11 @@ For example: "temperature in °C"; "$c$ in mol/L" or "$c$ in mmol/L" with the ri
 ## One more idea
 
 ::: answer exr:plt-inverse
-(a) $v = lo + (p - a)/(b - a) \times (hi - lo)$, a scale from $[a, b]$ to $[lo, hi]$. (b) 41 s and 0.138. (c) Two for the time and three for the absorbance, the last one uncertain. (e) It is right only at $v = hi$.
+(a) $v = \text{lo} + (p - a)/(b - a) \times (\text{hi} - \text{lo})$, a scale from $[a, b]$ to $[\text{lo}, \text{hi}]$. (b) 41 s and 0.138. (c) Two for the time and three for the absorbance, the last one uncertain. (e) It is right only at $v = \text{hi}$.
 :::
 
 ::: solution exr:plt-inverse
-(a) Subtract $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Divide by $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. This line says that the shares are the same. Multiply by $hi - lo$ and add $lo$. The result has the form of @eq:plt-scale, with $a$ and $b$ in the places of $lo$ and $hi$, and the other way round.
+(a) Subtract $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Divide by $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. This line says that the shares are the same. Multiply by $\text{hi} - \text{lo}$ and add $\text{lo}$. The result has the form of @eq:plt-scale, with $a$ and $b$ in the places of $\text{lo}$ and $\text{hi}$, and the other way round.
 
 (b) $0 + (333 - 60)/400 \times 60 = 40.95$ s. $(155 - 320)/(20 - 320) = 0.55$, and $0.55 \times 0.25 = 0.1375$.
 
@@ -112,7 +112,7 @@ For example: "temperature in °C"; "$c$ in mol/L" or "$c$ in mmol/L" with the ri
 
 (d) The middle of the axis is $10^{-1.5} = 0.032$ mol/L. The formula says 0.5 mol/L, 16 times too much. It is right for a straight scale only. Compute the logarithm with it, and then the number.
 
-(e) The wrong share is one divided by the right one. Both are 1 at $v = hi$, so a test at the upper end stays green. In the middle the wrong rule gives 2 instead of 0.5, far outside the frame. At $v = lo$ it divides by zero. Test at both ends and at one place between them.
+(e) The wrong share is one divided by the right one. Both are 1 at $v = \text{hi}$, so a test at the upper end stays green. In the middle the wrong rule gives 2 instead of 0.5, far outside the frame. At $v = \text{lo}$ it divides by zero. Test at both ends and at one place between them.
 :::
 
 ::: answer exr:plt-log-scale

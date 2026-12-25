@@ -1,7 +1,7 @@
 ---
 title: Từ một con số đến một vị trí
 source: content/F5-programming-and-data-for-chemists/04-plots/01-from-a-number-to-a-place.md
-source_hash: 7971613d
+source_hash: 4210ac64
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,16 +19,16 @@ Hai thước có hai đầu trùng nhau. Trên cả hai, con số đã đi đư�
 Thứ giống nhau trên cả hai thước là *phần đường* đã đi. 24 s nằm ở 0,4 quãng đường từ 0 đến 60. Vậy vị trí của nó nằm ở 0,4 quãng đường từ điểm ảnh 60 đến điểm ảnh 460, tức là điểm ảnh 220. Bí mật của đồ thị chỉ có thế, và viết ra được trong một dòng.
 
 ::: derivation der:plt-scale (Quy tắc từ con số đến vị trí) {lean="none: đường thẳng qua hai điểm, hai dòng đại số ở trường"}
-Một trục đi từ số $lo$ đến số $hi$. Trên trang giấy nó đi từ vị trí $a$ đến vị trí $b$. Số $v$ nằm ở đâu?
+Một trục đi từ số $\text{lo}$ đến số $\text{hi}$. Trên trang giấy nó đi từ vị trí $a$ đến vị trí $b$. Số $v$ nằm ở đâu?
 
-1. Phần đường mà $v$ đã đi là $(v - lo)/(hi - lo)$. Nó bằng 0 tại $lo$ và bằng 1 tại $hi$.
+1. Phần đường mà $v$ đã đi là $(v - \text{lo})/(\text{hi} - \text{lo})$. Nó bằng 0 tại $\text{lo}$ và bằng 1 tại $\text{hi}$.
 2. Vị trí $p$ đã đi cùng một phần đường như thế từ $a$ đến $b$:
 $$ p = a + \frac{v - lo}{hi - lo}\,(b - a). $$ {#eq:plt-scale}
 3. Muốn đi ngược lại, hãy giải ra $v$. Các chữ đổi chỗ cho nhau theo từng cặp:
-$$ v = lo + \frac{p - a}{b - a}\,(hi - lo). $$ {#eq:plt-back}
+$$ v = \text{lo} + \frac{p - a}{b - a}\,(\text{hi} - \text{lo}). $$ {#eq:plt-back}
 :::
 
-Một quy tắc như thế gọi là [thang đo]{.idx}. Bước 3 cho thấy đường về cũng là một thang đo, từ $[a, b]$ sang $[lo, hi]$. Bạn cần đến nó khi trong tay chỉ có một đồ thị. Ai đó in nó ra ba mươi năm trước, bảng số đã mất, còn bạn thì cần các con số.
+Một quy tắc như thế gọi là [thang đo]{.idx}. Bước 3 cho thấy đường về cũng là một thang đo, từ $[a, b]$ sang $[\text{lo}, \text{hi}]$. Bạn cần đến nó khi trong tay chỉ có một đồ thị. Ai đó in nó ra ba mươi năm trước, bảng số đã mất, còn bạn thì cần các con số.
 
 Hãy để ý xem quy tắc *không* đòi hỏi điều gì. Không chỗ nào trong đó bắt $b$ phải lớn hơn $a$. Điều này có ích cho ta ngay lập tức.
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-programming-and-data-for-chemists/04-plots/summary.md
-source_hash: 0287df9a
+source_hash: 520721d2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ Tám dòng để đi qua trước khi bạn gửi một đồ thị. Chương tr
 
 | Công thức | Dùng để làm gì | Khi nào không dùng được |
 | ------------------------ | ------------------------ | ------------------------ |
-| $p = a + \dfrac{v - lo}{hi - lo}(b - a)$ | đi từ một con số đến vị trí của nó trên trang | khi $lo = hi$; trên trục logarit, hãy lấy các logarit |
-| $v = lo + \dfrac{p - a}{b - a}(hi - lo)$ | đi từ một vị trí về lại con số, để đọc một đồ thị cũ | ở mức nhỏ hơn một điểm ảnh, nó không nói gì |
+| $p = a + \dfrac{v - lo}{hi - lo}(b - a)$ | đi từ một con số đến vị trí của nó trên trang | khi $\text{lo} = \text{hi}$; trên trục logarit, hãy lấy các logarit |
+| $v = \text{lo} + \dfrac{p - a}{b - a}(\text{hi} - \text{lo})$ | đi từ một vị trí về lại con số, để đọc một đồ thị cũ | ở mức nhỏ hơn một điểm ảnh, nó không nói gì |
 | $\dfrac{h - f}{l - f}$ | cột của $h$ dài gấp mấy lần cột kia, khi trục bắt đầu ở $f$ | nó chỉ là tỉ số thật khi $f = 0$ |
 | $s$, $\ s/\sqrt{n}$, $\ t\,s/\sqrt{n}$ | ba thanh ở trung bình của $n$ số đo | với hai hoặc ba số đo; khi ấy hãy vẽ các điểm |
 | $116\sqrt[3]{Y} - 16$ | độ sáng, từ phần $Y$ của ánh sáng đầy đủ | gần màu đen, khi $Y < 0{,}009$ |
@@ -32,7 +32,7 @@ Tám dòng để đi qua trước khi bạn gửi một đồ thị. Chương tr
 
 | Kí hiệu | Ý nghĩa và đơn vị | Ở đâu |
 | ------------ | -------------------------------------- | ------------ |
-| $lo$, $hi$ | các con số ở hai đầu của trục, theo đơn vị của đại lượng | @sec:plt-share |
+| $\text{lo}$, $\text{hi}$ | các con số ở hai đầu của trục, theo đơn vị của đại lượng | @sec:plt-share |
 | $a$, $b$ | vị trí của hai đầu ấy trên trang, theo điểm ảnh | @sec:plt-share |
 | $s$ | độ lệch chuẩn của các số đo, theo đơn vị của chúng | @sec:plt-three-bars |
 | $t$ | hệ số cho khoảng tin cậy 95 phần trăm, bằng 2,26 với mười số đo | @sec:plt-three-bars |

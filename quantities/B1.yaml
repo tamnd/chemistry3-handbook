@@ -107,3 +107,39 @@
   dim: 1
   unit: 1
   home: B1/14-the-paths-of-energy
+- symbol: r
+  name: distance between two charges
+  dim: L
+  unit: m
+  home: B1/02-water-weak-bonds-and-ph
+  chapters: [B1/03-amino-acids]
+- symbol: \theta
+  name: share of a group that holds its proton
+  dim: 1
+  unit: 1
+  home: B1/03-amino-acids
+- symbol: \theta
+  name: angle of the turn from one residue to the next
+  dim: 1
+  unit: rad
+  home: B1/04-the-peptide-chain
+- symbol: r
+  name: radius of a helix
+  dim: L
+  unit: m
+  home: B1/04-the-peptide-chain
+- symbol: Z
+  name: sum of the weights of all states
+  dim: 1
+  unit: 1
+  home: B1/06-haemoglobin
+- symbol: k_2
+  name: rate constant of the step that makes the product
+  dim: T^-1
+  unit: s^-1
+  home: B1/08-michaelis-menten-kinetics
+- symbol: p
+  name: packing number
+  dim: 1
+  unit: 1
+  home: B1/11-lipids-and-membranes

@@ -85,7 +85,7 @@ After a thousand steps the sum is too small by $1.4 \times 10^{-12}$. The error 
 So we stop asking whether two numbers are equal. We ask whether they are near.
 
 ::: definition def:tst-near (Near) {lean="none: a definition, with nothing to prove"}
-A number *got* is near a number *want*, if $|got - want| \le s \times |want|$. The number $s$ is a share, and it is called the relative **tolerance**: the difference that you accept. You fix it before you look at the answer.
+A number *got* is near a number *want*, if $|\text{got} - \text{want}| \le s \times |\text{want}|$. The number $s$ is a share, and it is called the relative **tolerance**: the difference that you accept. You fix it before you look at the answer.
 :::
 
 In Go it is one line. The function `math.Abs` gives a number without its sign:

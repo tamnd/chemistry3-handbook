@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-programming-and-data-for-chemists/04-plots/solutions.md
-source_hash: f54e43d8
+source_hash: d6852be8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -104,11 +104,11 @@ Chẳng hạn: "nhiệt độ theo °C"; "$c$ theo mol/L" hoặc "$c$ theo mmol/
 ## Thêm một ý nữa
 
 ::: answer exr:plt-inverse
-(a) $v = lo + (p - a)/(b - a) \times (hi - lo)$, một thang đo từ $[a, b]$ đến $[lo, hi]$. (b) 41 s và 0,138. (c) Hai chữ số cho thời gian và ba cho độ hấp thụ, chữ số cuối không chắc. (e) Nó chỉ đúng ở $v = hi$.
+(a) $v = \text{lo} + (p - a)/(b - a) \times (\text{hi} - \text{lo})$, một thang đo từ $[a, b]$ đến $[\text{lo}, \text{hi}]$. (b) 41 s và 0,138. (c) Hai chữ số cho thời gian và ba cho độ hấp thụ, chữ số cuối không chắc. (e) Nó chỉ đúng ở $v = \text{hi}$.
 :::
 
 ::: solution exr:plt-inverse
-(a) Trừ $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Chia cho $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. Dòng này nói rằng hai phần đường bằng nhau. Nhân với $hi - lo$ rồi cộng $lo$. Kết quả có dạng của @eq:plt-scale, với $a$ và $b$ ở chỗ của $lo$ và $hi$, và ngược lại.
+(a) Trừ $a$: $p - a = \dfrac{v - lo}{hi - lo}(b - a)$. Chia cho $b - a$: $\dfrac{p - a}{b - a} = \dfrac{v - lo}{hi - lo}$. Dòng này nói rằng hai phần đường bằng nhau. Nhân với $\text{hi} - \text{lo}$ rồi cộng $\text{lo}$. Kết quả có dạng của @eq:plt-scale, với $a$ và $b$ ở chỗ của $\text{lo}$ và $\text{hi}$, và ngược lại.
 
 (b) $0 + (333 - 60)/400 \times 60 = 40{,}95$ s. $(155 - 320)/(20 - 320) = 0{,}55$, và $0{,}55 \times 0{,}25 = 0{,}1375$.
 
@@ -116,7 +116,7 @@ Chẳng hạn: "nhiệt độ theo °C"; "$c$ theo mol/L" hoặc "$c$ theo mmol/
 
 (d) Điểm giữa trục là $10^{-1{,}5} = 0{,}032$ mol/L. Công thức nói 0,5 mol/L, lớn gấp 16 lần. Nó chỉ đúng cho thang đo thẳng. Hãy dùng nó để tính logarit, rồi mới tính con số.
 
-(e) Phần đường sai là một chia cho phần đường đúng. Ở $v = hi$ cả hai đều bằng 1, nên một bài kiểm thử ở đầu trên vẫn xanh. Ở giữa, quy tắc sai cho 2 thay vì 0,5, nằm xa ngoài khung. Ở $v = lo$ nó chia cho số không. Hãy kiểm thử ở cả hai đầu và ở một chỗ nằm giữa.
+(e) Phần đường sai là một chia cho phần đường đúng. Ở $v = \text{hi}$ cả hai đều bằng 1, nên một bài kiểm thử ở đầu trên vẫn xanh. Ở giữa, quy tắc sai cho 2 thay vì 0,5, nằm xa ngoài khung. Ở $v = \text{lo}$ nó chia cho số không. Hãy kiểm thử ở cả hai đầu và ở một chỗ nằm giữa.
 :::
 
 ::: answer exr:plt-log-scale
