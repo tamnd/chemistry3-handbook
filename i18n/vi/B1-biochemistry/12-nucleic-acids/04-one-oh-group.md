@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-DNA và RNA khác nhau một nguyên tử của đường. Ở carbon 2′, RNA có một nhóm OH, còn DNA có một nguyên tử H. Chừng ấy có đáng để có hai tên gọi không? Có người để những mạch dài của cả hai loại trong base yếu và ấm, rồi một ngày sau quay lại xem. Mạch DNA vẫn dài. Mạch RNA đã rời thành từng mảnh.
+DNA và RNA khác nhau một nguyên tử của đường. Ở carbon 2′, RNA có một nhóm OH, còn DNA có một nguyên tử H. Chừng ấy có đáng để có hai tên gọi không? Có người để những mạch dài của cả hai loại trong dung dịch base yếu và ấm, rồi một ngày sau quay lại xem. Mạch DNA vẫn dài. Mạch RNA đã rời thành từng mảnh.
 
 ## Nhóm bên cạnh tấn công {#sec:dna-rna-breaks}
 
