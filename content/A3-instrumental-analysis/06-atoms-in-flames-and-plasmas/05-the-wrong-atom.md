@@ -12,7 +12,7 @@ Zinc has its line at 213.856 nm. Copper has a weak line at 213.853 nm. The two a
 The line of zinc and a neighbour in the same window. You can choose the neighbour, make it stronger and look at the sum. The instrument gives only the sum. A model: the heights are invented, the places of the lines come from the method and from a database [@epametals2001; @kramida2024].
 :::
 
-Now take water with much copper and little zinc, for instance from a copper pipe. The method warns of this very case. If you move the window slowly over the place, you see one single peak near the place of zinc, and nothing tells you that it is copper [@epametals2001].
+Now take water with much copper and little zinc, for instance from a copper pipe. The method warns of this case. If you move the window slowly over the place, you see one single peak near the place of zinc, and nothing tells you that it is copper [@epametals2001].
 
 ::: definition def:flm-spectral-interference (Light from somebody else) {lean="none: a definition, with nothing to prove"}
 A **spectral interference** is light of something else in the window of the line that is read. The number gets too large, and it looks like a good number.
@@ -22,7 +22,7 @@ A finer spectrometer helps, but not without end. At 7,000 K the motion of the at
 
 ## Ask at a second place {#sec:flm-second-line}
 
-An element has many lines. A neighbour that hides under one of them will hardly hide under all of them. Zinc has two more strong lines, at 202.548 and 206.200 nm. They belong to its ion [@kramida2024]. Copper has its strong line at 324.754 nm.
+An element has many lines. A neighbour that hides under one of them will hardly hide under all of them. Zinc has another strong line at 206.200 nm. It belongs to its ion [@kramida2024]. Copper has its strong line at 324.754 nm.
 
 ::: figure fig:flm-second {fig=a3-06-second-line-test width=1}
 Two waters, each read at two lines of zinc. In the left one both lines tell the same amount. In the right one they do not, and the smaller number is the better guess. A model with invented numbers.
@@ -60,7 +60,7 @@ An **ionization interference** changes the number of free atoms of an element, b
 The same amount of sodium in two flames. On the right there is much potassium. It fills the gas with electrons, and more of the sodium stays as atoms.
 :::
 
-Think of it as a balance, $\ce{Na <=> Na+ + e-}$. Potassium loses its electron even more easily than sodium. If much potassium is in the flame, there are many free electrons. They push the balance back to the left, and more sodium stays as atoms.
+Think of it as a balance, $\ce{Na <=> Na+ + e-}$. Potassium gives up its electron at a lower cost than sodium. If much potassium is in the flame, there are many free electrons. They push the balance back to the left, and more sodium stays as atoms.
 
 So a water with potassium seems to have more sodium than it has. The way out is not to take the potassium away. Laboratories add much of it to *all* samples and all standards [@harveyac21atoms]. Then a little more or less no longer matters.
 

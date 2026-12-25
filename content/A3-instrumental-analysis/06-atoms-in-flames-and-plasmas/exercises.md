@@ -106,7 +106,7 @@ The readings and a smooth curve through them. A model.
 :::
 
 ::: exercise exr:flm-blank-with-sodium {level=2 kind=context}
-A laboratory looks for traces of sodium in very clean water. The instrument reads 0.110 mg/L for the sample. Clean water straight from the tap of the purifier reads 0.030. The same clean water, filled into a sample bottle, carried through the building and poured into the cup, reads 0.075.
+A laboratory looks for traces of sodium in water of great purity. The instrument reads 0.110 mg/L for the sample. Clean water straight from the tap of the purifier reads 0.030. The same clean water, filled into a sample bottle, carried through the building and poured into the cup, reads 0.075.
 
 (a) What would the instrument show if there were no sodium in the sample at all?
 
@@ -175,7 +175,7 @@ A furnace gets 20 µL of a water with 0.006 mg/L of iron. This gives an absorban
 
 (b) The beam has a cross-section of about 0.2 cm². Suppose that all atoms are in it at the same moment. How many atoms stand in front of each square centimetre?
 
-(c) Now the flame. Its gas holds $\num{2.5e-6}$ times the concentration of the water, and the beam runs through 10 cm of it. How many atoms stand in front of each square centimetre there?
+(c) Now the flame. Its gas holds $2.5 \times 10^{-6}$ times the concentration of the water, and the beam runs through 10 cm of it. How many atoms stand in front of each square centimetre there?
 
 (d) The same absorbance should need the same number. Compare, and find reasons for the difference.
 :::

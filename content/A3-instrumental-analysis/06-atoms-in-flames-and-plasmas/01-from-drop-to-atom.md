@@ -33,20 +33,20 @@ Of a hundred drops about five reach the flame. The others run into the drain.
 The loss has a reason. A large drop would not get dry in time. It would cool the flame and leave a hot grain that scatters light. So the instrument throws away the drops that would disturb, and it pays with sensitivity.
 
 ::: example ex:flm-how-many-left (How many atoms are left to look at?)
-A water contains 1 mg of sodium in a litre. A textbook gives as a typical number that the gas of the flame holds only $\num{2.5e-6}$ times as much of the element in each litre as the water did [@harveyac21atoms]. How many atoms are in a cubic centimetre of the flame?
+A water contains 1 mg of sodium in a litre. A textbook gives as a typical number that the gas of the flame holds only $2.5 \times 10^{-6}$ times as much of the element in each litre as the water did [@harveyac21atoms]. How many atoms are in a cubic centimetre of the flame?
 
-*Mass in a litre of flame:* $\qty{1e-3}{g} \times \num{2.5e-6} = \qty{2.5e-9}{g}$.
+*Mass in a litre of flame:* $\qty{1e-3}{g} \times 2.5 \times 10^{-6} = \qty{2.5e-9}{g}$.
 
 *Amount:* $\qty{2.5e-9}{g} / \qty{23.0}{g/mol} = \qty{1.09e-10}{mol}$.
 
-*Atoms:* $\qty{1.09e-10}{mol} \times \qty{6.02e23}{mol^{-1}} = \num{6.5e13}$ in a litre, or $\num{6.5e10}$ in a cubic centimetre.
+*Atoms:* $\qty{1.09e-10}{mol} \times \qty{6.02e23}{mol^{-1}} = 6.5 \times 10^{13}$ in a litre, or $6.5 \times 10^{10}$ in a cubic centimetre.
 
 *Read it.* It is a thin gas, and it still has 65 billion atoms in the space of a sugar cube. This is why so little can be seen at all.
 :::
 
 ## Three hot places {#sec:flm-hot-places}
 
-How hot must it be? Hot enough to break the pairs, and not so hot that all atoms become ions. This depends on the element. Sodium lets its partners go easily, so a cool flame is enough. Other elements hold on to oxygen and need more.
+How hot must it be? Hot enough to break the pairs, and not so hot that all atoms become ions. This depends on the element. The pairs of sodium break at a low heat, so a cool flame is enough. Other elements hold on to oxygen and need more.
 
 ::: figure fig:flm-hot-places {fig=a3-06-flame-furnace-plasma width=1}
 The hot places of this chapter on one scale, in kelvin [@harveyac21atoms; @harveyac21emission]. For comparison: the melting point of iron at 1,811 K and the surface of the sun at about 5,800 K.

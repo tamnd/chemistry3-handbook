@@ -1,0 +1,42 @@
+title: "Atoms in Flames and Plasmas"
+budget: 42
+concepts: [atomic-absorption-spectrometry, atomic-emission, hollow-cathode-lamp, inductively-coupled-plasma, spectral-interference, ionization-interference, self-absorption]
+figures:
+  - a3-06-life-of-a-drop
+  - a3-06-most-of-it-runs-away
+  - a3-06-flame-furnace-plasma
+  - a3-06-graphite-tube
+  - a3-06-check-lost-atoms
+  - a3-06-boltzmann-in-a-flame
+  - a3-06-misconception-glowing-crowd
+  - a3-06-share-against-temperature
+  - a3-06-ten-degrees-more
+  - a3-06-check-glow-or-absorb
+  - a3-06-line-inside-a-slit
+  - a3-06-lamp-with-a-hollow-cup
+  - a3-06-lamp-line-narrower-than-atom-line
+  - a3-06-absorption-instrument
+  - a3-06-flicker-the-lamp
+  - a3-06-check-why-this-lamp
+  - a3-06-plasma-torch
+  - a3-06-plasma-by-height
+  - a3-06-all-elements-at-once
+  - a3-06-limits-of-eight-metals
+  - a3-06-one-lamp-or-all-lines
+  - a3-06-check-read-line-list
+  - a3-06-two-lines-on-one-place
+  - a3-06-second-line-test
+  - a3-06-atoms-that-became-ions
+  - a3-06-self-absorption
+  - a3-06-check-name-the-disturbance
+  - a3-06-coin-under-x-rays
+  - a3-06-x-rays-see-the-skin
+  - a3-06-page-sodium-by-its-glow
+  - a3-06-problem-calcium-too-low
+  - a3-06-problem-roof-of-sodium
+  - a3-06-opening-litre-and-grain
+  - a3-06-three-views-flame
+  - a3-06-summary-flame-furnace-plasma
+sims: []
+data: [A3/metals-by-plasma]
+sources: [epametals2001, eparadiation2026, epasecondary2026, eucoins2014, harveyac21atoms, harveyac21emission, hseacetylene2014, ivanjek2015, kramida2024, nistxray2026, usc5112, walsh1955, wikipediagascylinder2026, wikipediahollowcathode2026, wikipediaicp2026]

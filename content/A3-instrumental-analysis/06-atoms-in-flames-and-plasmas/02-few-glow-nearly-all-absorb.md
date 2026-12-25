@@ -24,7 +24,7 @@ How many sodium atoms are excited at 2,500 K?
 
 *The step in units of $kT$:* $\Delta E/kT = 2.104/0.2154 = 9.77$.
 
-*The rule:* $N^*/N_0 = 3 \times \mathrm e^{-9.77} = 3 \times \num{5.73e-5} = \num{1.7e-4}$.
+*The rule:* $N^*/N_0 = 3 \times \mathrm e^{-9.77} = 3 \times 5.73 \times 10^{-5} = 1.7 \times 10^{-4}$.
 
 *Read it.* One atom in about six thousand is up. Of 10,000 atoms one or two shine, and the others are dark (@fig:flm-levels).
 :::
@@ -38,7 +38,7 @@ So why is the flame so bright? Because the ones that shine do it again and again
 ::: misconception mis:flm-glowing-crowd (A flame makes most atoms glow)
 **The idea:** the whole flame is yellow, so all the sodium atoms in it are glowing.
 
-**What is true:** at each moment one or two of ten thousand are excited (@ex:flm-one-in-six-thousand). For other elements it is far fewer. The rest are ready to absorb. We know of no study on this idea, so take it as an easy slip.
+**What is true:** at each moment one or two of ten thousand are excited (@ex:flm-one-in-six-thousand). For other elements it is far fewer. The rest are ready to absorb (@sec:flm-two-ways). We know of no study on this idea, so take it as an easy slip.
 :::
 
 ::: figure fig:flm-crowd {fig=a3-06-misconception-glowing-crowd width=1}
@@ -54,7 +54,7 @@ The lower level of zinc has 1 state and the upper one has 3 [@kramida2024]. So t
 
 *The step:* $5.80/0.2154 = 26.9$.
 
-*The rule:* $3 \times \mathrm e^{-26.9} = \num{6e-12}$.
+*The rule:* $3 \times \mathrm e^{-26.9} = 6 \times 10^{-12}$.
 
 *Read it.* One atom in 160 thousand million is excited. In a cubic centimetre of the flame there are about 23 thousand million zinc atoms, if the water had 1 mg of zinc in a litre. So most of the time not one atom in this space is up.
 :::
@@ -67,9 +67,9 @@ The share of excited atoms for three elements, from @eq:flm-excited-share. Each 
 
 | Temperature | 2,000 K | 2,250 K | 2,500 K | 7,000 K |
 | --- | --- | --- | --- | --- |
-| sodium, 589.3 nm | $\num{1.5e-5}$ | $\num{5.8e-5}$ | $\num{1.7e-4}$ | 0.092 |
-| calcium, 422.673 nm | $\num{1.2e-7}$ | $\num{8.1e-7}$ | $\num{3.7e-6}$ | 0.023 |
-| zinc, 213.856 nm | $\num{7e-15}$ | $\num{3e-13}$ | $\num{6e-12}$ | $\num{2e-4}$ |
+| sodium, 589.3 nm | $1.5 \times 10^{-5}$ | $5.8 \times 10^{-5}$ | $1.7 \times 10^{-4}$ | 0.092 |
+| calcium, 422.673 nm | $1.2 \times 10^{-7}$ | $8.1 \times 10^{-7}$ | $3.7 \times 10^{-6}$ | 0.023 |
+| zinc, 213.856 nm | $7 \times 10^{-15}$ | $3 \times 10^{-13}$ | $6 \times 10^{-12}$ | $2 \times 10^{-4}$ |
 
 The last column belongs to a plasma. There zinc shines as sodium does in a flame.
 

@@ -9,7 +9,7 @@ Nearly all atoms in the flame can absorb. So take a white lamp, a flame with zin
 A free atom takes light of one colour only. How sharp is "one"? The atoms in a flame fly about. A sodium atom at 2,500 K makes 1,500 metres in a second. If it flies towards the lamp, the light seems a little bluer to it, and if it flies away, a little redder. You know this from the horn of a car that passes you.
 
 The shift is as large as the ratio of the two speeds. Light makes 300 million metres in a second. So
-$$ \frac{\Delta\lambda}{\lambda} \approx \frac{\num{1.5e3}}{\num{3.0e8}} = \num{5e-6}, \qquad \Delta\lambda \approx \num{5e-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
+$$ \frac{\Delta\lambda}{\lambda} \approx \frac{1.5 \times 10^{3}}{3.0 \times 10^{8}} = 5 \times 10^{-6}, \qquad \Delta\lambda \approx 5 \times 10^{-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
 
 The full calculation takes atoms of all speeds and directions and measures the width at half height. For sodium at 2,500 K it gives 4.4 pm. The collisions in the flame make the line wider still. We leave this out, because it does not change the argument.
 
@@ -28,7 +28,7 @@ Send even light through a band of 1 nm. Let there be so much sodium that the ato
 
 *The absorbance:* $A = -\log_{10} 0.9956 = 0.0019$.
 
-*Read it.* This is as much as there can ever be. More sodium does not help, because the light beside the line does not meet any atom that wants it. And 0.0019 is lost in the trembling of most instruments.
+*Read it.* This is as much as there can ever be. More sodium does not help, because the light beside the line does not meet any atom that can take it. And 0.0019 is lost in the trembling of most instruments.
 :::
 
 You have met this fault. In A1 it was the light that never passed the dye (@def:bee-stray-light). Here it is not a fault of the box. It lies in the nature of the thing: the band is wide, and the line is narrow.
@@ -38,7 +38,7 @@ Even light in a band of the width $\Delta\lambda$ passes atoms that absorb only 
 $$ A_\mathrm{max} = -\log_{10}\left(1 - \frac{w}{\Delta\lambda}\right). $$ {#eq:flm-line-in-a-band}
 :::
 
-You could use a finer slit. For $A_\mathrm{max} = 1$ the band must be no wider than $w/0.9$, and this is about 5 pm. A spectrometer that can do this exists, but it lets through very little light of an ordinary lamp.
+You could use a finer slit. For $A_\mathrm{max} = 1$ the band must be no wider than $w/0.9$, and this is about 5 pm. A spectrometer that can do this exists, but it lets through little light of an ordinary lamp.
 
 ## Turn the question round {#sec:flm-same-element}
 

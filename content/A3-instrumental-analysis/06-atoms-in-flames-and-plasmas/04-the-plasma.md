@@ -32,9 +32,9 @@ The temperature on the way up. Two places have numbers from a source [@harveyac2
 
 Go back to the table of @sec:flm-zinc. From 2,500 K to 7,000 K the share of excited atoms rises
 
-- for sodium from $\num{1.7e-4}$ to 0.09, which is 530 times;
-- for calcium from $\num{3.7e-6}$ to 0.023, which is 6,300 times;
-- for zinc from $\num{6e-12}$ to $\num{2e-4}$, which is 33 million times.
+- for sodium from $1.7 \times 10^{-4}$ to 0.09, which is 530 times;
+- for calcium from $3.7 \times 10^{-6}$ to 0.023, which is 6,300 times;
+- for zinc from $6 \times 10^{-12}$ to $2 \times 10^{-4}$, which is 33 million times.
 
 The higher the step, the larger the gain. In the plasma the great differences between the elements shrink. This is why one hot place is good for nearly all of them.
 

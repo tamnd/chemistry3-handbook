@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:flm-share
 1. Sodium: the glow works well, and absorption works too. Calcium: about four atoms in a million glow, so both ways can be used. Zinc: only absorption. You would use the glow for sodium.
-2. The factor 3 becomes 1. Then $\num{5.7e-5}$ of the atoms are up, one in 17,000.
+2. The factor 3 becomes 1. Then $5.7 \times 10^{-5}$ of the atoms are up, one in 17,000.
 3. By more. The step of zinc is higher, so a little more heat matters more. (It is 11 percent.)
 4. The same flame with clean water in place of the sample, and the light of the same lamp through it.
 :::
@@ -42,15 +42,15 @@ title: Solutions
 ## First steps
 
 ::: answer exr:flm-calcium-share
-(a) 2.93 eV. (b) $\num{8.1e-7}$ and $\num{3.7e-6}$. (c) 46 times.
+(a) 2.93 eV. (b) $8.1 \times 10^{-7}$ and $3.7 \times 10^{-6}$. (c) 46 times.
 :::
 
 ::: solution exr:flm-calcium-share
 (a) $\Delta E = 1239.8/422.673 = \qty{2.933}{eV}$.
 
-(b) At 2,250 K $kT = \qty{0.1939}{eV}$, so $\Delta E/kT = 15.13$ and the share is $3\,\mathrm e^{-15.13} = \num{8.1e-7}$. At 2,500 K $kT = \qty{0.2154}{eV}$, so $\Delta E/kT = 13.62$ and the share is $\num{3.7e-6}$. The flame got 11 percent hotter, and the share grew 4.5 times.
+(b) At 2,250 K $kT = \qty{0.1939}{eV}$, so $\Delta E/kT = 15.13$ and the share is $3\,\mathrm e^{-15.13} = 8.1 \times 10^{-7}$. At 2,500 K $kT = \qty{0.2154}{eV}$, so $\Delta E/kT = 13.62$ and the share is $3.7 \times 10^{-6}$. The flame got 11 percent hotter, and the share grew 4.5 times.
 
-(c) $\num{1.7e-4}/\num{3.7e-6} \approx 46$. The step of sodium is lower by 0.83 eV, nearly four times $kT$.
+(c) $1.7 \times 10^{-4}/3.7 \times 10^{-6} \approx 46$. The step of sodium is lower by 0.83 eV, nearly four times $kT$.
 :::
 
 ::: answer exr:flm-x-ray-line
@@ -208,7 +208,7 @@ So the exponent is $\dfrac{\Delta E}{kT}\cdot\dfrac{\Delta T}{T+\Delta T}$. For 
 ## Hard ones
 
 ::: answer exr:flm-atoms-in-the-tube
-(a) $\num{1.3e12}$. (b) $\num{6e12}$ for each square centimetre. (c) $\num{7e11}$. (d) A factor of about ten.
+(a) $1.3 \times 10^{12}$. (b) $6 \times 10^{12}$ for each square centimetre. (c) $7 \times 10^{11}$. (d) A factor of about ten.
 :::
 
 ::: hint exr:flm-atoms-in-the-tube
@@ -216,13 +216,13 @@ First find the mass of iron in the drop. In (c) find the atoms in one cubic cent
 :::
 
 ::: solution exr:flm-atoms-in-the-tube
-(a) $\qty{20e-6}{L} \times \qty{6e-6}{g/L} = \qty{1.2e-10}{g}$. This is $\qty{2.1e-12}{mol}$, or $\num{1.3e12}$ atoms.
+(a) $\qty{20e-6}{L} \times \qty{6e-6}{g/L} = \qty{1.2e-10}{g}$. This is $\qty{2.1e-12}{mol}$, or $1.3 \times 10^{12}$ atoms.
 
-(b) $\num{1.3e12}/\qty{0.2}{cm^2} = \num{6.5e12}$ atoms for each square centimetre.
+(b) $1.3 \times 10^{12}/\qty{0.2}{cm^2} = 6.5 \times 10^{12}$ atoms for each square centimetre.
 
-(c) The gas has $\num{2.5e-3} \times \num{2.5e-6} = \qty{6.3e-9}{g/L}$. This is $\num{6.7e13}$ atoms in a litre, or $\num{6.7e10}$ in a cubic centimetre. Along 10 cm there are $\num{6.7e11}$ for each square centimetre.
+(c) The gas has $2.5 \times 10^{-3} \times 2.5 \times 10^{-6} = \qty{6.3e-9}{g/L}$. This is $6.7 \times 10^{13}$ atoms in a litre, or $6.7 \times 10^{10}$ in a cubic centimetre. Along 10 cm there are $6.7 \times 10^{11}$ for each square centimetre.
 
-(d) The furnace seems to need ten times as many atoms. The assumption in (b) is too good. The atoms do not come at the same moment, and the first ones have left the tube when the last ones appear. Some stay in the graphite or find partners. The lines have another width in the tube. And the number $\num{2.5e-6}$ is only typical. So a factor of ten between two rough ways is no contradiction. A factor of a thousand would be one.
+(d) The furnace seems to need ten times as many atoms. The assumption in (b) is too good. The atoms do not come at the same moment, and the first ones have left the tube when the last ones appear. Some stay in the graphite or find partners. The lines have another width in the tube. And the number $2.5 \times 10^{-6}$ is only typical. So a factor of ten between two rough ways is no contradiction. A factor of a thousand would be one.
 :::
 
 ::: answer exr:flm-curve-of-a-wide-lamp
