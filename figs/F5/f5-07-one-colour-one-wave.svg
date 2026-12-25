@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.55pt" height="147.87pt" viewBox="0 0 361.55 147.87">
 <!-- figure f5-07-one-colour-one-wave from figs/F5/f5-07-mirror.py, function one_colour; fig:fou-one-colour -->
-<metadata id="m3-figure">{"name": "f5-07-one-colour-one-wave", "source": "figs/F5/f5-07-mirror.py", "function": "one_colour", "labels": ["fig:fou-one-colour"], "sha256": "ecbb8acf48da0848813b847b7d3d609dc4eb1729e8dff32245feaf16d5a2d9ba", "kind": "graph", "alt": "Two records, one above the other, against the path difference from 0 to 40 micrometres. A lamp of 10 micrometres gives a wave with four swings, a lamp of 5 micrometres gives one with eight."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-one-colour-one-wave", "source": "figs/F5/f5-07-mirror.py", "function": "one_colour", "labels": ["fig:fou-one-colour"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "alt": "Two records, one above the other, against the path difference from 0 to 40 micrometres. A lamp of 10 micrometres gives a wave with four swings, a lamp of 5 micrometres gives one with eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

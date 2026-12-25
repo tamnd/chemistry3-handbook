@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-11-three-views-membrane from figs/B1/b1-11-three-views-membrane.py, function f; fig:lip-three-views -->
-<metadata id="m3-figure">{"name": "b1-11-three-views-membrane", "source": "figs/B1/b1-11-three-views-membrane.py", "function": "f", "labels": ["fig:lip-three-views"], "sha256": "4a91fe9223d3880ffff6ea5fbe3f05b2eb29b907f0ad43a735116c93e7406745", "kind": "three-views", "alt": "Three panels. Left, for the eye: the round field of a microscope with two cells, each with a thin line around it and a darker nucleus, and a bar of 10 micrometres. Middle, the molecules: a sheet of two layers of signs with heads outside and tails inside, water above and below, 4 nanometres thick. Right, the formula: one phospholipid that stands upright, with its head at the top and two tails, one of them bent."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-three-views-membrane", "source": "figs/B1/b1-11-three-views-membrane.py", "function": "f", "labels": ["fig:lip-three-views"], "sha256": "83b53f0c987db98407ce9c5b42dd1100cacd8bf750503452003bdb5ada981ec2", "kind": "three-views", "alt": "Three panels. Left, for the eye: the round field of a microscope with two cells, each with a thin line around it and a darker nucleus, and a bar of 10 micrometres. Middle, the molecules: a sheet of two layers of signs with heads outside and tails inside, water above and below, 4 nanometres thick. Right, the formula: one phospholipid that stands upright, with its head at the top and two tails, one of them bent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
