@@ -129,7 +129,7 @@ Với 198,6, tổng là 548,6 và $c$ là $1{,}00\times10^{-7}$ mol/L. Lấy hai
 :::
 
 ::: hint exr:mob-last-digit
-Mỗi giá trị $\Lambda$ đi vào độ cao của đường thẳng ở số không với một trọng số cố định. Trước hết hãy viết độ dốc thành một tổng theo ba giá trị. Để tính độ không đảm bảo, hãy bình phương từng trọng số. Một trong ba trọng số lớn hơn 1.
+Mỗi giá trị $\Lambda$ đi vào độ cao của đường thẳng ở 0 với một trọng số cố định. Trước hết hãy viết độ dốc thành một tổng theo ba giá trị. Để tính độ không đảm bảo, hãy bình phương từng trọng số. Một trong ba trọng số lớn hơn 1.
 :::
 
 ::: solution exr:mob-last-digit
