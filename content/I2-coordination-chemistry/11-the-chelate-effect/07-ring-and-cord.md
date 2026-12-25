@@ -68,7 +68,7 @@ How often a hand is at the metal in 60 throws, computed exactly from the chances
 
 *What the game shows.* Neither hand is pulled. The cord does not make the hand stronger. It only takes away places where the hand could be instead. The ratio 49 to 9 is the effective concentration of this sheet, 5.4 times as much.
 
-*What it does not show.* A real glass is no sheet of 49 fields. For each metal ion in a solution of 0.01 mol/L there is a space that is thousands of times larger than what the cord allows. There a free hand is not at 1.2 of 60, it is as good as never there. And a real hand that has found the metal stays for a while. Here it goes with the next throw.
+*What it does not show.* A real glass is no sheet of 49 fields. For each metal ion in a solution of 0.01 mol/L there is a space about a thousand times larger than what the cord allows. There a free hand is not at 1.2 of 60, it is as good as never there. And a real hand that has found the metal stays for a while. Here it goes with the next throw.
 
 ## Change one thing {#sec:che-cord-change}
 

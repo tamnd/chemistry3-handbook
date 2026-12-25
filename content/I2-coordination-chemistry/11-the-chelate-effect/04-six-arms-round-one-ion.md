@@ -32,7 +32,7 @@ So the count is a bit short. There is more water in the game than the six molecu
 EDTA with twelve metal ions, at an ionic strength of 0 and 25 °C. The length of a bar is the whole free energy, and the dark part of it is the freedom. Where the heat works against the complex, a red piece shows it. Computed from one table [@phreeqcminteq2024].
 :::
 
-Read the row, and you find an old friend. From manganese to copper the constants climb, 15.6, 16, 18.2, 20.1, 20.5, and at zinc they fall to 18. That is the row of Irving and Williams (@law:stb-irving-williams). The claw does not wipe out the differences between the metals. It comes on top of them. The freedom is nearly the same for cobalt, nickel, copper and zinc, 82 to 89 kJ/mol. What makes the row is the heat.
+Read the row, and you find an old friend. From manganese to copper the constants climb, 15.6, 16, 18.2, 20.1, 20.5, and at zinc they fall to 18. That is the row of Irving and Williams (@law:stb-irving-williams). The claw does not wipe out the differences between the metals. It comes on top of them. From cobalt to zinc it is the heat that makes the row, for there the freedom is nearly the same, 82 to 89 kJ/mol. From manganese to cobalt it is the freedom that grows.
 
 ## More arms, one metal {#sec:che-more-arms}
 

@@ -126,6 +126,6 @@ with $c$ in mol/L. The two are equal when $c^3 = 7.3 \times 10^8$, so $c = 900$ 
 
 And look at the $c^3$ below the line. When you thin the solution ten times, the lead of the chelate grows a thousand times. At 1 mol/L of each the ratio is 700 million, and at 0.01 mol/L it is $7 \times 10^{14}$. The effect is not a trick of the unit. *Its size at 1 mol/L is a choice, and its growth in thin solutions is a fact.*
 
-That is why it matters for a plant root, for blood and for a washing powder. There all ligands are thin, and a single hand holds nothing.
+That is why it matters for a plant root, for blood and for a washing powder. There all ligands are thin, and a single hand holds hardly anything.
 
 **Look back.** Three ways to see the same thing: more free particles, a full place at the metal, and a factor that grows when you add water. Try to say in one sentence why these three are one.

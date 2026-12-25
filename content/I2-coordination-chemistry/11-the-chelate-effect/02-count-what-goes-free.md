@@ -69,7 +69,7 @@ Now the fairest case we have. The nitrogen of en has a carbon atom beside it. So
 *The answer.* All of the gain is freedom, and it even has to pay a little heat.
 :::
 
-Cadmium is on this page as numbers only. It is a poison that stays in the body for decades, and it has no other business here.
+Cadmium is on this page as numbers only. It is a poison: half of what the body has taken up is still there after 20 to 30 years [@atsdrcadmium2026]. It has no other business here.
 
 Put the two examples side by side. When the partner is alike, the heat goes away and the freedom stays. So a part of the heat with ammonia has nothing to do with rings. It comes from comparing two different kinds of nitrogen.
 

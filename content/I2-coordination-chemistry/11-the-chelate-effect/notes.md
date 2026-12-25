@@ -32,16 +32,17 @@ Lehn's Nobel lecture is free to read, and its first pages tell how one gets from
 
 ## The hazards of the substances {#sec:che-hazards}
 
-This chapter needs no substance. The solutions are numbers from tables. Nothing here is a reason to buy, open or mix one. If you meet one of these in a laboratory, its own label counts. The lines below are shortened. It is not a full list, and a substance that is missing here is not harmless. We have not looked up the lines for methylamine, for nitrilotriacetic acid, for cyclam, for the crowns and for the cages, so treat each of them as harmful.
+This chapter needs no substance. The solutions are numbers from tables. Nothing here is a reason to buy, open or mix one. If you meet one of these in a laboratory, its own label counts. The lines below are shortened. It is not a full list, and a substance that is missing here is not harmless. We have not looked up the lines for nitrilotriacetic acid, for cyclam, for the crowns and for the cages, so treat each of them as harmful.
 
 | Substance | Lines |
 | --- | --- |
 | ammonia in water | severe burns of the skin and damage to the eyes (H314); its gas may irritate the airways (H335); poisonous for life in water (H400) [@pubchem2026] |
 | ethane-1,2-diamine (en) | a liquid that burns, and its vapour too (H226); harmful if swallowed or breathed in (H302, H332); toxic or harmful on the skin (H311, H312); severe burns of the skin and the eyes (H314); may cause an allergy of the skin (H317), and allergy or asthma when breathed in (H334) [@pubchem2026] |
+| methylamine | a gas that catches fire very easily (H220); harmful when breathed in (H332); irritates the skin (H315) and the airways (H335); serious damage to the eyes (H318) [@pubchem2026] |
 | nickel(II) salts, here nickel sulfate | harmful if swallowed or breathed in (H302, H332); irritates the skin (H315); may cause allergy of the skin and of the airways (H317, H334); may cause cancer when breathed in (H350i); may damage the unborn child (H360D); damages organs after a long time (H372); poisonous for life in water, with effects that last long (H410) [@pubchem2026] |
 | copper(II) salts, here copper sulfate | harmful if swallowed (H302); irritates the skin (H315); serious damage to the eyes (H318); poisonous for life in water, with effects that last long (H410) [@pubchem2026] |
 | EDTA | irritates the eyes (H319) [@pubchem2026] |
-| cadmium and lead | poisons that stay in the body; in this chapter they are only numbers in tables |
+| cadmium and lead | poisons; the body loses half of its cadmium only in 20 to 30 years [@atsdrcadmium2026]; in this chapter both are only numbers in tables |
 
 ## Credits for the pictures and the data {#sec:che-credits}
 

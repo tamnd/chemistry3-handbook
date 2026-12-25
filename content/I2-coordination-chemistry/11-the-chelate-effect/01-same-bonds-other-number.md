@@ -77,7 +77,7 @@ A single example can be a freak. So take the neighbours. For four nitrogen atoms
 | zinc(II) | 8.37 | 10.6 | 2.2 | 170 |
 | cadmium(II) | 7.29 | 9.9 | 2.6 | 410 |
 
-(The value for copper with ammonia is computed from the tables of heats and free energies that the American bureau of standards printed in 1982 [@wagman1982]. The others are from the files.)
+(The value for copper with ammonia is computed from the tables of heats and free energies that the American bureau of standards printed in 1982 [@wagman1982]. The others are from the files. Cadmium is a poison that the body keeps for decades [@atsdrcadmium2026], so here it is a row of numbers and nothing else.)
 
 The gain is there each time, and it is never the same. Zinc is an odd case. With four ammonia it is a tetrahedron, and en may well give it other neighbours and another shape. So the two complexes differ in more than the rings, and a small gain there tells us little.
 
