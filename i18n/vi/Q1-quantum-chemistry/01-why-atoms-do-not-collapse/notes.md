@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/notes.md
-source_hash: 0944f0cd
+source_hash: f73ecf40
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bảng tuần hoàn đi được bao xa? Ước lượng của ta nói rằng �
 
 ## Chương này dẫn đến đâu
 
-Chương 2 cho sóng một phương trình. Chương 5 đặt một hàm số vào chỗ của con số $r$ duy nhất, và tìm ra −13,6 eV mà không phải đoán gì. Chương 6 hỏi hai electron làm gì với nhau, và vì sao viên sỏi không co lại. Ở Chương 10, quy tắc $+1$, $-2$, $-1$ trở lại, và nói một điều về liên kết hoá học mà nhiều sách viết sai. Còn Mục 5.1 gặp lại khối lượng rút gọn.
+Chương 2 cho sóng một phương trình. Chương 5 đặt một hàm số vào chỗ của con số $r$ duy nhất, và tìm ra −13,6 eV mà không phải đoán gì. Chương 6 hỏi hai electron làm gì với nhau, và vì sao viên sỏi không co lại. Ở Chương 10, quy tắc $+1$, $-2$, $-1$ trở lại, và nói một điều về liên kết hoá học mà nhiều sách viết sai. Còn khối lượng rút gọn sẽ trở lại ở Chương 4 và Chương 5.
 
 ## Các sách khác
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-quantum-chemistry/06-spin-and-pauli/notes.md
-source_hash: bd4d64c9
+source_hash: 1ad18bcc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Lời giải thích đầu tiên cho việc triplet nằm thấp là lời giả
 
 ## Các con số của chúng tôi
 
-Các con số cho hai electron trong một cái hộp là các tổng trên một hình vuông với 2000 bước theo mỗi hướng. Trung bình của bình phương khoảng cách cũng được tính bằng tay, như trong @exr:spi-squared-distance, và hai cách khớp nhau. $J$ và $K$ của helium là $\tfrac{34}{81}$ và $\tfrac{32}{729}$ của một hartree, tức là của 27,2114 eV; Chương 5 giải thích hartree là gì, và Chương 8 chỉ đường đến hai phân số này. Cho @fig:spi-who-lowers-the-triplet, chúng tôi dùng 50 hàm có dạng $\mathrm{e}^{-\alpha r_1 - \beta r_2 - \gamma r_{12}}$ cho mỗi trạng thái. Có hai phép kiểm tra ủng hộ kết quả. Các năng lượng khớp với số đo đến 0,01 eV. Và lực đẩy cộng với lực hút bằng âm hai lần năng lượng chuyển động, như Chương 5 đòi hỏi ở mọi trạng thái chính xác. Chúng tôi chưa so từng khoản với một bảng đã công bố. Hai nguyên tử helium không có quy tắc được tính với cả bốn electron trong một orbital, dựng từ mười hàm trên mỗi hạt nhân. Cũng chương trình ấy cho ra các giá trị đã biết của phân tử hydrogen trong phép gần đúng này: phần lợi 3,5 eV ở 74 pm.
+Các con số cho hai electron trong một cái hộp là các tổng trên một hình vuông với 2000 bước theo mỗi hướng. Trung bình của bình phương khoảng cách cũng được tính bằng tay, như trong @exr:spi-squared-distance, và hai cách khớp nhau. $J$ và $K$ của helium là $\tfrac{34}{81}$ và $\tfrac{32}{729}$ của một hartree, tức là của 27,2114 eV; Chương 5 giải thích hartree là gì, và Chương 8 chỉ đường đến hai phân số này. Cho @fig:spi-who-lowers-the-triplet, chúng tôi dùng 50 hàm có dạng $\mathrm{e}^{-\alpha r_1 - \beta r_2 - \gamma r_{12}}$ cho mỗi trạng thái. Có hai phép kiểm tra ủng hộ kết quả. Các năng lượng khớp với số đo đến 0,01 eV. Và lực đẩy cộng với lực hút bằng âm hai lần năng lượng chuyển động, như Chương 10 đòi hỏi ở mọi trạng thái chính xác. Chúng tôi chưa so từng khoản với một bảng đã công bố. Hai nguyên tử helium không có quy tắc được tính với cả bốn electron trong một orbital, dựng từ mười hàm trên mỗi hạt nhân. Cũng chương trình ấy cho ra các giá trị đã biết của phân tử hydrogen trong phép gần đúng này: phần lợi 3,5 eV ở 74 pm.
 
 ## Một câu hỏi còn bỏ ngỏ
 
