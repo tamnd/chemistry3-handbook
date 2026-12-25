@@ -38,7 +38,7 @@ def mirror_by_hand(c):
     x0, x1 = h(10, 0)[0], h(12.5, 0)[0]
     c.segment((x0, 0.75), (x0, 3.1), color=ONE, width=0.9, dash="dashed")
     c.arrow((x0, 0.8), (x1, 0.8), color="ink", width=1.0)
-    say(c, x1 + 0.15, 0.8, "late by 2.5 micrometres", pos="right", small=True)
+    say(c, x1 + 0.15, 0.8, "late by 2.5 micrometres (not the scale above)", pos="right", small=True)
     share = float(bright(1000, 2e-4 * way))
     c.polygon([(11.2, 1.0), (12.2, 1.0), (12.2, 1.0 + 3.0 * share), (11.2, 1.0 + 3.0 * share)], fill=tint(BEAM, 0.5), color=None, width=0)
     c.polygon([(11.2, 1.0), (12.2, 1.0), (12.2, 4.0), (11.2, 4.0)], fill=None, color="ink", width=1.1)

@@ -14,7 +14,7 @@ Three instruments that measure all at once, or shine the wrong colour, or listen
 - *The sum and the spectrum.* The record of all colours together is an interferogram. It is the whole spectrum in another language, and each of its points says something about each colour.
 - *Path and detail.* The finest detail is about one divided by the longest path difference. Stop too soon, and the lines are wide and have feet.
 - *The laser as a ruler.* A red laser goes the same way and gives a mark for each of its waves, 15,798 in one centimetre of path.
-- *All at once.* If the noise is that of the detector, 900 places at once are at best 30 times better than one after the other. The simple instrument reaches 10.6. If the noise is that of the light itself, there is no gain.
+- *All at once.* If the noise is that of the detector, 900 places at once are at best 30 times better than one after the other. The simple instrument reaches 10.6. If the noise is that of the light itself, there is no gain for a lamp that fills all places.
 - *Raman light.* About one in a million scattered photons leaves some energy in the molecule, or takes some with it. The shift from the laser is a vibration.
 - *Two lights, two sets of lines.* Infrared light feels charge that moves. Raman light feels a cloud that becomes easier to push. Water hides much in the infrared and little in Raman light.
 - *Glow and laser.* A longer wavelength gives less glow and also less Raman light. The best laser depends on the sample.

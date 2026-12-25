@@ -11,7 +11,7 @@ How do you find out which notes a bell has in it? You could sing one note after 
 The magnet instrument strikes. A short push of radio waves goes through the coil, with all the frequencies of the range in it. Then the coil is silent, and listens. The nuclei of the hydrogen atoms turn round the direction of the field, each kind at its own speed, and together they make a weak voltage that fades away.
 
 ::: figure fig:ift-push {fig=a3-07-push-and-listen width=1}
-Left, the tube inside the coil, inside the magnet. Right, what happens in the coil: a push, a silence, and an answer that fades. Not to scale.
+Left, the tube inside the coil, between the two poles of the magnet. The field goes across the tube, and the push of the coil goes along it. Right, what happens in the coil: a push, a silence, and an answer that fades. Not to scale.
 :::
 
 ::: remark rem:ift-magnet (A field that nobody sees)
@@ -57,7 +57,7 @@ $$\frac{S}{S_\mathrm{full}} = 1 - e^{-t/T_1}.$$ {#eq:ift-recovery}
 *What it says.* If you want to know which lines there are, you need not wait so long. If you want the area good to one percent, five times $T_1$ is the rule. And it is the $T_1$ of the *slowest* kind that counts.
 :::
 
-What does it matter, if all kinds lose in the same way? It would not matter. But they do not. In the paper of 2023 the $T_1$ was measured for two substances in one tube: about 9 seconds for water and 11 for formic acid [@tynkkynen2023]. (Formic acid is a strong acid of the laboratory. It causes severe burns of skin and eyes, it is harmful when swallowed and toxic when inhaled, and its liquid can burn [@pubchem2026]. Here it is only a line in a spectrum.)
+What does it matter, if all kinds lose in the same way? It would not matter. But they do not. In the paper of 2023 the $T_1$ was measured for two substances in one tube: about 9 seconds for water and 11 for formic acid [@tynkkynen2023]. (Formic acid is a corrosive liquid of the laboratory. It causes severe burns of skin and eyes, it is harmful when swallowed and toxic when inhaled, and its liquid can burn [@pubchem2026]. Here it is only a line in a spectrum.)
 
 ::: figure fig:ift-wait {fig=a3-07-wait-long-enough width=1}
 How much of the answer is back, computed with @eq:ift-recovery for 9 and for 11 seconds.

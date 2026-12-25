@@ -2,7 +2,7 @@
 title: Light That Changed
 ---
 
-To see a bond vibrate you send it infrared light with the right number of waves. That sounds sensible. The next instrument sends green light, which has about ten times too much energy for any vibration. The molecule does not take it. And still the vibration is found, to a few wavenumbers.
+To see a bond vibrate you send it infrared light with the right number of waves. That sounds sensible. The next instrument sends green light, which has several times too much energy for any vibration. The molecule does not take it. And still the vibration is found, to a few wavenumbers.
 
 ## A photon that pays, and one that does not {#sec:ift-pays}
 

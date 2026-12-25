@@ -128,7 +128,7 @@ An instrument with two mirrors measures a gas from 4000 to $\qty{400}{cm^-1}$ wi
 1. How many places does the spectrum have?
 2. Somebody builds an instrument with a grating and a slit, and with the same detector. How long does it take for the same noise, if the mirrors work as well as is possible? How long, if you compare with the simple instrument of @eq:ift-gain-simple?
 3. The narrow slit also lets less light through than the round hole of the other instrument. In which direction does this change your answer?
-4. Now the detector is so good that only the rain of the photons is left. The simple mirror instrument is then half as good as the slit. How long does the grating need now?
+4. Now the detector is so good that only the rain of the photons is left. The lamp fills all places evenly, and the simple mirror instrument is then half as good as the slit. How long does the grating need now?
 5. The instruments with a row of a thousand small detectors behind a grating (@sec:ift-pays) look at a thousand places at once. Which advantage is left for the mirrors in the visible?
 :::
 

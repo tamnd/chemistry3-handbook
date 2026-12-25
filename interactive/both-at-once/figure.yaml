@@ -27,8 +27,8 @@ say:
     en: "There is one line only. The sum is an even wave and never gets weaker."
     vi: "Chỉ có một vạch. Tổng là một sóng đều và không yếu đi."
   fused:
-    en: "The lines are so near that they look like one wide hill. In the sum you see the first fading only at the end of the way."
-    vi: "Hai vạch gần đến mức trông như một ngọn đồi rộng. Trong tổng, lần yếu đi đầu tiên chỉ hiện ra ở cuối đường đi."
+    en: "The lines are so near that they are only just two. The sum fades in the middle of the way, and it is back at full height only at the very end."
+    vi: "Hai vạch gần đến mức chỉ vừa đủ tách thành hai. Tổng yếu đi ở giữa đường, và chỉ mạnh lại hoàn toàn ở ngay cuối đường đi."
   even:
     en: "Two equal lines. Between two swells they put each other out completely."
     vi: "Hai vạch bằng nhau. Giữa hai lần mạnh lên, chúng triệt tiêu nhau hoàn toàn."

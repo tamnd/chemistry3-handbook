@@ -109,7 +109,7 @@ For the 256 places of @fig:ift-all-at-once this is 5.7, and that is what you see
 *In time.* A slit would have to go on $10.6^2 = 112$ times as long for the same picture. What takes the mirror one minute would take the slit nearly two hours.
 :::
 
-Is it always so? No, and this is a good question to ask a salesman. The gain comes from noise that is there without any light. The faint warmth of the infrared is such a case. In visible light it is different. There detectors are so good that the noise is that of the light itself, the rain of the photons from Chapter 2. Then all colours together bring all their noise together, and it spreads over the whole spectrum. We tried it in our model: with this kind of noise the simple mirror is half as good as a slit. So nobody builds the spectrometer for visible light in this way without a special reason.
+Is it always so? No, and this is a good question to ask a salesman. The gain comes from noise that is there without any light. The faint warmth of the infrared is such a case. In visible light it is different. There detectors are so good that the noise is that of the light itself, the rain of the photons from Chapter 2. Then all colours together bring all their noise together, and it spreads over the whole spectrum. We tried it in our model: with this kind of noise the simple mirror is half as good as a slit, for a lamp whose light fills all places evenly. (With a few narrow lines on a dark ground it is the other way round. Their noise is spread over all places, the lines are not, and the highest line can gain.) So nobody builds the spectrometer for visible light in this way without a special reason.
 
 ## A drop on a diamond {#sec:ift-diamond}
 

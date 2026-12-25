@@ -27,11 +27,9 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:ift-raman
-1. Raman. Water takes nearly all infrared light away, and in Raman light it is weak.
-2. Infrared. The gas has a strong band there, and a few hundred in a million molecules are too thin for Raman light.
-3. Raman. Visible light goes through glass, and infrared light of this kind does not.
-4. Table salt has ions and no molecule with a bond that vibrates. Neither of the two says anything in the usual range.
-5. The glass takes up green light, and it may glow. This covers the faint lines.
+1. *Line 1:* Raman. Water takes nearly all infrared light away, and in Raman light it is weak. *Line 2:* infrared. The gas has a strong band there, and a few hundred in a million molecules are too thin for Raman light. *Line 3:* Raman. Visible light goes through glass, and infrared light of this kind does not.
+2. Table salt has ions and no molecule with a bond that vibrates. Neither of the two says anything in the usual range.
+3. The glass takes up green light, and it may glow. This covers the faint lines.
 :::
 
 ::: answer chk:ift-hurried
@@ -167,7 +165,7 @@ The marks of the laser; one bad reading; the wait; the glow.
 
 ::: solution exr:ift-which-box
 1. The error grows with the wavenumber: 3 at 3000 and 1 at 1000 are both one part in a thousand. So the scale itself is wrong, and the scale comes from the marks of the red laser (@sec:ift-laser-ruler). Test: a gas with a line whose place is known, for example the carbon dioxide of the air.
-2. One single reading in the interferogram is wrong, perhaps from a spark in the electricity (@mis:ift-bad-spectrum). An even wave in the spectrum is one point in the sum. Test: look at the interferogram itself, or measure again. The wave will be gone or will have another distance.
+2. One single reading in the interferogram is wrong, perhaps from a spark in the electricity (@mis:ift-bad-spectrum). An even wave in the spectrum is one point in the sum. Test: look at the interferogram itself, or measure again. The wave will be gone or will have another distance. (If it stays just as it was, ask the sample: light that runs to and fro in a thin film with parallel faces also makes even waves.)
 3. The $T_1$ of this line is long, and the pushes came too soon (@sec:ift-wait). The test is already there: with a minute of wait it is right.
 4. The glass takes up the light and glows (@sec:ift-glow). Test: the same bottle without the drop. If the slope is there too, it is not from the drop.
 :::

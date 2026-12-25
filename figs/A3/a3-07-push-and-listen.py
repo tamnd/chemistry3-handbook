@@ -6,13 +6,15 @@ from chb.figlib import FULL, figure
 
 
 @figure("a3-07-push-and-listen", size=(FULL, 2.8), aspect="auto", kind="drawing",
-        alt="Left, a thin tube hangs inside a coil, and the coil stands inside a large magnet with a closed wall. Right, three steps from left to right: a short push from the coil, silence of the coil, and a wave in the coil that fades away.")
+        alt="Left, a thin tube hangs inside a coil, between the two poles of a large magnet. The field goes across the tube, from pole to pole. Right, three steps from left to right: a short push from the coil, silence of the coil, and a wave in the coil that fades away.")
 def push_and_listen(c):
     page(c, FULL, 2.8)
     for x0, x1 in ((0.4, 1.75), (3.45, 4.8)):
         c.rounded_rect(x0, 1.3, x1, 6.0, 0.15, color=METAL, width=1.3, fill=tint(METAL, 0.75))
-    c.arrow((1.08, 2.2), (1.08, 5.2), color=METAL, width=1.6)
-    c.arrow((4.12, 2.2), (4.12, 5.2), color=METAL, width=1.6)
+    for y in (2.1, 5.5):
+        c.arrow((1.85, y), (3.35, y), color=METAL, width=1.4)
+    say(c, 1.08, 3.65, "N", hue=METAL)
+    say(c, 4.12, 3.65, "S", hue=METAL)
     c.polygon([(2.42, 2.6), (2.78, 2.6), (2.78, 6.7), (2.42, 6.7)], fill="white", color="ink", width=1.0)
     c.polygon([(2.45, 2.63), (2.75, 2.63), (2.75, 4.4), (2.45, 4.4)], fill=tint(ANALYTE, 0.6), color=None, width=0)
     for k in range(5):
