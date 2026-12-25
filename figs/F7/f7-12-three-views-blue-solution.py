@@ -1,4 +1,4 @@
-"""F7, Chapter 12, fig:brk-three-views. A blue solution, a copper ion with two far neighbors and four near ones, and the pair that fell into two."""
+"""F7, Chapter 12, fig:brk-three-views. A blue solution, a copper ion with two far neighbours and four near ones, and the pair that fell into two."""
 
 
 import numpy as np

@@ -5,7 +5,7 @@ from _f7_12 import DARK, GROUP, TURN, group, page
 from chb.figlib import FULL, figure
 
 AT = {"Oh": (6.6, 8.2), "Td": (2.2, 6.55), "D4h": (6.6, 6.1), "D3d": (11.2, 6.0), "D2d": (2.2, 3.85), "D2h": (5.2, 3.85), "C4v": (8.2, 3.85), "D3": (12.2, 3.0), "C3v": (10.2, 3.0), "C2v": (5.2, 0.9)}
-LINES = (("Oh", "Td", "color every", "second face"), ("Oh", "D4h", "pull two", "opposite ligands"), ("Oh", "D3d", "pull two", "opposite faces"), ("Td", "D2d", "press on", "two edges"),
+LINES = (("Oh", "Td", "colour every", "second face"), ("Oh", "D4h", "pull two", "opposite ligands"), ("Oh", "D3d", "pull two", "opposite faces"), ("Td", "D2d", "press on", "two edges"),
          ("D4h", "D2h", "pull also", "along x"), ("D4h", "C4v", "exchange", "one ligand"), ("D3d", "D3", "twist", ""), ("D3d", "C3v", "exchange", "one face"),
          ("D2d", "C2v", "exchange", "one edge"), ("D2h", "C2v", "exchange", "one ligand"), ("C4v", "C2v", "pull also", "along x"))
 SIDE = {("Oh", "Td"): (-0.55, 0.45), ("Oh", "D4h"): (-1.2, 0.02), ("Oh", "D3d"): (0.95, 0.4), ("Td", "D2d"): (-0.95, 0), ("D4h", "D2h"): (-1.05, 0.15), ("D4h", "C4v"): (1.15, 0.15),

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure f7-12-summary-breaks from figs/F7/f7-12-summary-breaks.py, function two; fig:brk-summary -->
-<metadata id="m3-figure">{"name": "f7-12-summary-breaks", "source": "figs/F7/f7-12-summary-breaks.py", "function": "two", "labels": ["fig:brk-summary"], "sha256": "265bb997a15627c2b94121ff52731443c0a405ad2ee8786951997ed309677c38", "kind": "drawing", "alt": "Left, an octahedron with one ligand of another color, and a pair of levels that falls into two single ones. Right, two curves over a shift: one with a corner in the middle and a valley on each side, from equal levels that are unequally filled, and one that starts flat on a top and then goes down on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-summary-breaks", "source": "figs/F7/f7-12-summary-breaks.py", "function": "two", "labels": ["fig:brk-summary"], "sha256": "f0a194d1ec1cf0d6420bd15892ccb40db298f087dd1cb4cd976484e6e3986867", "kind": "drawing", "alt": "Left, an octahedron with one ligand of another colour, and a pair of levels that falls into two single ones. Right, two curves over a shift: one with a corner in the middle and a valley on each side, from equal levels that are unequally filled, and one that starts flat on a top and then goes down on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

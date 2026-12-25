@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: set
-    label: {en: "Other ligands (1 one, 2 opposite pair, 3 neighbors, 4 three at a face, 5 three in a row)", vi: "Phối tử khác (1 một, 2 cặp đối nhau, 3 cặp cạnh nhau, 4 ba ở một mặt, 5 ba thành hàng)"}
+    label: {en: "Other ligands (1 one, 2 opposite pair, 3 neighbours, 4 three at a face, 5 three in a row)", vi: "Phối tử khác (1 một, 2 cặp đối nhau, 3 cặp cạnh nhau, 4 ba ở một mặt, 5 ba thành hàng)"}
     min: 1
     max: 5
     step: 1
@@ -47,7 +47,7 @@ say:
     en: "The three lie at one of the eight faces."
     vi: "Ba phối tử nằm ở một trong tám mặt."
   row:
-    en: "Two are opposite, and the third one is a neighbor of both."
+    en: "Two are opposite, and the third one is a neighbour of both."
     vi: "Hai phối tử đối nhau, và phối tử thứ ba nằm cạnh cả hai."
 checks:
   - in: {set: 1, way: 1, turn: 0, tilt: 0}

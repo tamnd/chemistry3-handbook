@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.13pt" height="162.07pt" viewBox="0 0 295.13 162.07">
 <!-- figure f7-12-check-which-group-is-left from figs/F7/f7-12-check-which-group-is-left.py, function one; fig:brk-check-left -->
-<metadata id="m3-figure">{"name": "f7-12-check-which-group-is-left", "source": "figs/F7/f7-12-check-which-group-is-left.py", "function": "one", "labels": ["fig:brk-check-left"], "sha256": "10b68cc621f3c2ae885e0e15dae22469857d9b9d14eb95f60a091c708006bf21", "kind": "structure", "alt": "An octahedron with six ligands on the axes x, y and z. The ligand on top, on the axis z, has another color than the five others."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-check-which-group-is-left", "source": "figs/F7/f7-12-check-which-group-is-left.py", "function": "one", "labels": ["fig:brk-check-left"], "sha256": "4d048f07550c205f9ef2bd3769423557a33386aca49f77100659a9461f61bcf7", "kind": "structure", "alt": "An octahedron with six ligands on the axes x, y and z. The ligand on top, on the axis z, has another colour than the five others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
