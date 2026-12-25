@@ -22,7 +22,7 @@ One reading scatters by $s$. No reading knows of any other.
 3. Add $n$ readings. Each one brings another $s^2$. The sum scatters by $\sqrt{n}\,s$, and the mean by $\sqrt{n}\,s/n = s/\sqrt{n}$.
 :::
 
-::: law law:noi-mean (What repeats gain) {evidence=fig:noi-sixteen lean="none: an empirical law for real readings; its mathematics is der:noi-mean"}
+::: law law:noi-mean (What repeats gain) {evidence=lab:noi-twenty-pictures lean="none: an empirical law for real readings; its mathematics is der:noi-mean"}
 If the readings do not know of each other, then the mean of $n$ readings scatters by
 $$ s_\mathrm{mean} = \frac{s}{\sqrt{n}}, $$ {#eq:noi-mean}
 and the signal-to-noise ratio grows by $\sqrt{n}$.

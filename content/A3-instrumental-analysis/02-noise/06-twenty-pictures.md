@@ -19,7 +19,7 @@ Does the root law hold in your kitchen? Your phone can tell you. A dull grey car
 - **The phone** runs on its battery, without a cable. It stands on something firm that cannot tip.
 - **Paper burns:** no candle, no heater and no hot lamp is near the card.
 - **Safety glasses:** nobody needs them here, because nothing splashes and nothing flies.
-- **Afterwards:** the scissors go back to their place first, then the books and the phone. The card and the scraps go into the paper recycling. You keep the pictures or delete them. No step asks you to send them to anybody.
+- **Afterwards:** the scissors go back to their place first, then the books and the phone. The card and the scraps go into the waste bin or to the old paper. You keep the pictures or delete them. No step asks you to send them to anybody.
 
 :::
 
@@ -30,10 +30,10 @@ Left: the table from above. The light comes from the side, and the camera looks 
 :::
 
 1. **Set up the card.** Tape the white strip beside the grey card. Lean both upright on books, so that the light from the window falls on them from the side.
-2. **Set up the phone** on more books, half a metre away, so that it sees both. No zoom, no flash, no filter, no night mode. Hold the focus and the brightness if your phone can do it (@sec:a3-phone).
+2. **Set up the phone.** It stands on more books, half a metre away, so that it sees both. No zoom, no flash, no filter, no night mode. Hold the focus and the brightness if your phone can do it (@sec:a3-phone).
 3. **Take one picture and look at the values.** The white strip must stay under 250. If it is higher, make the picture darker and hold it there.
 4. **Take twenty pictures,** one every half minute. Use the self timer, so that no finger pushes the phone. Touch nothing else. Both of you stay where you are, because a person in a bright shirt is a lamp too.
-5. **Choose two squares on the card** with the same middle: a small one of about 10 by 10 points and a large one of about 300 by 300. The program tells you the size. Choose a third one on the white strip, also large.
+5. **Choose two squares on the card.** They have the same middle: a small one of about 10 by 10 points and a large one of about 300 by 300. The program tells you the size. Choose a third one on the white strip, also large.
 6. **Read all three squares in each of the twenty pictures.** Take the same places each time. Write the values in the order of time.
 7. **Draw lots.** Write the numbers 1 to 20 on scraps of paper, mix them and lay them out in five groups of four.
 

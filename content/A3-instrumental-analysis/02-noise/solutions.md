@@ -94,14 +94,16 @@ The signal is the yield times the photons. The noise is the root of *all* electr
 :::
 
 ::: solution exr:noi-drift-hour
-1. Take 20.0 away from each reading of the water. The mean is $90.0/6 = 15.0$.
-2. The blanks between are 20.55, 21.5, 22.5, 23.55, 24.45 and 25.45. The signals are 11.95, 12.1, 11.9, 12.05, 12.05 and 11.95. Their mean is 12.0 (@fig:noi-drift-hour-answer).
-3. From 20.0 to 26.0 in 60 minutes, so 1.0 in ten minutes.
-4. No. You would have written down 17.4, without a doubt and 45 percent too high. One reading cannot show a drift. The series in the order of time can.
-:::
+@fig:noi-drift-hour-answer has both rows of signals.
 
 ::: figure fig:noi-drift-hour-answer {fig=a3-02-answer-drift-hour width=1}
 For @exr:noi-drift-hour. The six signals, with the first blank only and with the blanks on both sides.
+:::
+
+1. Take 20.0 away from each reading of the water. The mean is $90.0/6 = 15.0$.
+2. The blanks between are 20.55, 21.5, 22.5, 23.55, 24.45 and 25.45. The signals are 11.95, 12.1, 11.9, 12.05, 12.05 and 11.95. Their mean is 12.0.
+3. From 20.0 to 26.0 in 60 minutes, so 1.0 in ten minutes.
+4. No. You would have written down 17.4, without a doubt and 45 percent too high. One reading cannot show a drift. The series in the order of time can.
 :::
 
 ::: answer exr:noi-lost-third
