@@ -47,12 +47,12 @@ The solvent can do the same, only more weakly, and so can the monomer itself. Fo
 ## A bite into the own back {#sec:rdc-bite}
 
 ::: figure fig:rdc-bite {fig=m1-07-branch-by-a-bite width=1}
-The end of a polyethylene chain bends round and takes a hydrogen atom from its own back, five carbon atoms away. The chain goes on from there, and the old end stays behind as a short branch with four carbon atoms.
+The end of a polyethylene chain bends round and takes a hydrogen atom from its own back, at the fifth carbon atom if the end is the first. The chain goes on from there, and the old end stays behind as a short branch with four carbon atoms.
 :::
 
 In the plastic of thin bags the growing end sometimes bites into its own back (@fig:rdc-bite). The electron moves a few carbon atoms down the chain, and growth goes on from there. What was the end is now a little branch. If the end takes the hydrogen atom from *another* chain, a long branch grows. In the early 1950s chemists at DuPont found that the short and the long branches come from these two ways of transfer [@wikipediachaintransfer2026].
 
-The branches keep the chains from lying side by side. So this polyethylene is lighter and softer than the one without branches, and it has its own name on the triangle under the cup, number 4 (Chapter 1). A small habit of an electron, and you feel it between your fingers.
+The branches keep the chains from lying side by side. So this polyethylene is lighter and softer than the one without branches, and it has its own number in the triangle on the bag, a 4 (Chapter 1). A small habit of an electron, and you feel it between your fingers.
 
 ## The electron goes to sleep {#sec:rdc-sleep}
 

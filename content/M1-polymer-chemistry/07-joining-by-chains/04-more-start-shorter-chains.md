@@ -74,6 +74,6 @@ Four changes, and two empty columns.
 :::
 
 1. Fill in the table of @fig:rdc-check-hotter: does it get faster or slower, longer or shorter?
-2. Two changes make the reaction faster *and* the chains longer or keep them from getting shorter. Is there one among the four?
+2. Is there one among the four that makes the reaction faster *and* the chains longer?
 3. You want chains that are three times as long, and you change only the starter. How much do you take, and how long do you wait?
 :::
