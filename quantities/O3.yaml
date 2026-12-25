@@ -1,0 +1,94 @@
+# O3 Physical Organic Chemistry (quantities/README.md)
+#
+# O3 takes the letters of O2 and P4 for energies, constants and rates. The entries here are the signs that are new in O3 or that have another meaning than in those volumes (docs/plan/volumes/O3.md, Section 1). Each has the chapter that uses it as its home, so that E stays an energy outside Chapter 10. k_D is the constant with heavy hydrogen here and the limit of diffusion in P4; O3 writes k_dif for the limit. The writer of a chapter adds its own.
+
+- symbol: H_0
+  name: acidity function
+  dim: 1
+  unit: 1
+  home: O3/04-acidity-in-any-solvent
+- symbol: k_\mathrm{obs}
+  name: observed rate constant with one partner in excess
+  dim: T^-1
+  unit: 1/s
+  home: O3/05-rate-laws-and-hidden-steps
+- symbol: V
+  name: molar volume
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: O3/06-transition-states
+- symbol: \sigma
+  name: substituent constant
+  dim: 1
+  unit: 1
+  home: O3/07-the-hammett-equation
+- symbol: \rho
+  name: reaction constant
+  dim: 1
+  unit: 1
+  home: O3/07-the-hammett-equation
+- symbol: k_\mathrm{H}
+  name: rate constant with light hydrogen
+  dim: T^-1
+  unit: 1/s
+  home: O3/08-isotopes-as-spies
+- symbol: k_\mathrm{D}
+  name: rate constant with heavy hydrogen
+  dim: T^-1
+  unit: 1/s
+  home: O3/08-isotopes-as-spies
+- symbol: \tilde\nu
+  name: wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: O3/08-isotopes-as-spies
+- symbol: N
+  name: nucleophilicity
+  dim: 1
+  unit: 1
+  home: O3/10-nucleophiles-on-one-scale
+- symbol: s_\mathrm{N}
+  name: slope of a nucleophile
+  dim: 1
+  unit: 1
+  home: O3/10-nucleophiles-on-one-scale
+- symbol: E
+  name: electrophilicity
+  dim: 1
+  unit: 1
+  home: O3/10-nucleophiles-on-one-scale
+- symbol: k_\mathrm{dif}
+  name: rate constant at the limit of diffusion
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: O3/10-nucleophiles-on-one-scale
+- symbol: Y
+  name: ionising power of a solvent
+  dim: 1
+  unit: 1
+  home: O3/11-solvents-and-ion-pairs
+- symbol: m
+  name: response of a substrate to the ionising power
+  dim: 1
+  unit: 1
+  home: O3/11-solvents-and-ion-pairs
+- symbol: k_\mathrm{HA}
+  name: rate constant with a weak acid as the catalyst
+  dim: L^3 T^-1 N^-1
+  unit: m^3/(mol s)
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+- symbol: \alpha
+  name: slope of the line of Brønsted for acids
+  dim: 1
+  unit: 1
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+- symbol: \beta
+  name: slope of the line of Brønsted for bases
+  dim: 1
+  unit: 1
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+- symbol: \mathrm{EM}
+  name: effective molarity
+  dim: L^-3 N
+  unit: mol/m^3
+  home: O3/12-catalysis-by-acids-bases-and-neighbours

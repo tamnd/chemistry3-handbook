@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure p5-00-kit-matrix from figs/P5/p5-00-kit-matrix.py, function matrix; no label -->
-<metadata id="m3-figure">{"name": "p5-00-kit-matrix", "source": "figs/P5/p5-00-kit-matrix.py", "function": "matrix", "labels": [], "sha256": "d557a65b3530d7a45385c5719365f0a7489eb9f3599c4c41e06732062c699b1b", "kind": "map", "alt": "A table of dots with twelve rows of things against the fourteen chapters. Paper and pencil serve in all chapters except 9 and 10. Scissors serve in 1, 4, 7, 13 and 14, a calculator in 1, 2, 3, 6, 11 and 12, dice in 5 and 13, coins in 5, and cards in 1, 11 and 14. The box with the film, a covered lamp and a leaf serve only in 9. A thick glass, a wooden spoon with a towel, and a phone serve only in 10."}</metadata>
+<!-- figure p5-00-kit-matrix from figs/P5/p5-00-kit-matrix.py, function matrix; fig:p5-kit-matrix -->
+<metadata id="m3-figure">{"name": "p5-00-kit-matrix", "source": "figs/P5/p5-00-kit-matrix.py", "function": "matrix", "labels": ["fig:p5-kit-matrix"], "sha256": "d557a65b3530d7a45385c5719365f0a7489eb9f3599c4c41e06732062c699b1b", "kind": "map", "alt": "A table of dots with twelve rows of things against the fourteen chapters. Paper and pencil serve in all chapters except 9 and 10. Scissors serve in 1, 4, 7, 13 and 14, a calculator in 1, 2, 3, 6, 11 and 12, dice in 5 and 13, coins in 5, and cards in 1, 11 and 14. The box with the film, a covered lamp and a leaf serve only in 9. A thick glass, a wooden spoon with a towel, and a phone serve only in 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
