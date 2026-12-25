@@ -13,6 +13,7 @@ uses:
   I1/04: The vibrations and the distances of H2, HD and D2.
   I1/10: "The distances of the nuclei in O2 (120.75 pm), O2+ (111.64), O2- (135) and S2 (188.92)."
   I1/11: "The bond lengths of F2, Cl2, Br2 and I2."
+  P5/03: "The length of carbon monoxide at the lowest point of its valley."
   P6/02: "The first steps of the vibration of I2 and N2, and of CO."
   P6/03: "The first step of the vibration of O2, 2239 K, from the constants 1580.19 and 11.98 per centimetre. For CO the constants 2169.81 and 13.29 of the vibration and 1.9313 and 0.0175 of the rotation, which give 3084 K and 2.77 K. The steps of I2 and N2."
   P6/05: "The constants of the turning and the shaking of nine molecules, for their steps in kelvin."
