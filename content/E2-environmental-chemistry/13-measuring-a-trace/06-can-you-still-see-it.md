@@ -8,7 +8,7 @@ title: Can You Still See It?
 
 You are the instrument, and the trace is a colour. How thin can it be, and you still see it? And how often do you see it where there is none?
 
-Write down three predictions. The last glass in which I see the colour is number ______. Of eight glasses with plain water I call ______ coloured. The second time I give the same answer for ______ of the eleven glasses.
+Write down three predictions. The last glass in which I see the colour is number ______. There are four glasses with plain water, and I judge each of them twice. Of these eight answers ______ will be "coloured". The second time I give the same answer for ______ of the eleven glasses.
 
 ::: lab lab:trc-can-you-still-see-it (Eleven glasses, and four of them are blanks) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 100 mL, water, coffee-filter 1 piece, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
@@ -79,7 +79,7 @@ If you are by yourself, close your eyes on a chair and count to sixty between mi
 
 ## The analysis
 
-1. **Your false alarms.** You judged eight blanks, four of them twice. How many did you call coloured? In @fig:trc-three-hills this is the part of the hill of blanks above the line.
+1. **Your false alarms.** You judged four blanks, each of them twice. How many of the eight answers were "coloured"? In @fig:trc-three-hills this is the part of the hill of blanks above the line.
 2. **Your limit.** Which is the thinnest glass that you called coloured *both times*, while all stronger ones were coloured, too? Write the result as a sentence with a number: "I see the colour down to 1/____ of cup 1. In cups below this I found none."
 3. **The glasses in between.** Where did you change your answer? That is a sample near the limit. In a laboratory it is there one day and gone the next.
 4. **Two people.** Somebody else judges the same row. Now you have two laboratories. Make the table from the beginning of this chapter for the glass that only one of you has seen.
@@ -89,7 +89,7 @@ If you are by yourself, close your eyes on a chair and count to sixty between mi
 
 **Errors that a repeat does not show.** A jug that was not rinsed carries dye into the thin glasses, and you see too much. Cups that are a little yellow, or paper that is not white, shift all of your answers. And if the helper smiles at the right moment, you measure the helper.
 
-**Where the model fails.** An eye does not give a number, only yes or no. An instrument gives a number even below its limit, and one can take the mean of many. And eight blanks are few. If you had no false alarm in eight, the true rate could still be one in ten, and with some bad luck even one in four.
+**Where the model fails.** An eye does not give a number, only yes or no. An instrument gives a number even below its limit, and one can take the mean of many. And eight answers on blanks are few. If you had no false alarm in eight, the true rate could still be one in ten, and with some bad luck even one in four.
 
 ## It did not work?
 

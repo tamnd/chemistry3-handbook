@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure e2-13-problem-sensor from figs/E2/e2-13-sensor.py, function one_day; fig:trc-problem-one-day -->
-<metadata id="m3-figure">{"name": "e2-13-problem-sensor", "source": "figs/E2/e2-13-sensor.py", "function": "one_day", "labels": ["fig:trc-problem-one-day"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "25 dots for 25 places on 8 July 2019, box against station, with the line of equal values and a dashed line at 35 for both. No station is above 35. Nine boxes are. Eight of them are the filled dots of Iowa, from 17 to 32 for the station and from 38 to 64 for the box."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-sensor", "source": "figs/E2/e2-13-sensor.py", "function": "one_day", "labels": ["fig:trc-problem-one-day"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "graph", "alt": "25 dots for 25 boxes on 8 July 2019, box against the mean of its station, with the line of equal values and a dashed line at 35 for both. No station has a mean above 35. Nine boxes are. Eight of them are the filled dots of Iowa, from 17 to 32 for the station and from 38 to 64 for the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

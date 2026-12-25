@@ -90,7 +90,7 @@ def beam(c):
 
 
 @figure("e2-13-sensor-against-station", size=(FULL, 3.6), kind="graph",
-        alt="About 1500 dots, each a day at one place: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45. One more dot, at 60 and 123, lies outside the picture.")
+        alt="About 1500 dots, each a day of one box: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45. One more dot, at 60 and 123, lies outside the picture.")
 def against(c):
     page(c, FULL, 3.6)
     p = Plot(c, (1.4, 1.15, 12.9, 8.3), (0, 50), (0, 90))
@@ -131,7 +131,7 @@ def humid(c):
 
 
 @figure("e2-13-many-wrong", size=(FULL, 3.4), kind="graph",
-        alt="The typical error of a mean against the number of boxes from 1 to 100, both scales by factors. Boxes as sold: 8.9 for one, 6 for four, 5.2 for sixteen, and it stops at 4.9. Corrected boxes: 2.5 for one, 1.3 for four, 0.6 for sixteen, 0.25 for a hundred, a straight fall.")
+        alt="The typical error of a mean against the number of boxes from 1 to 100, both scales by factors. Boxes as sold: 8.8 for one, 6 for four, 5.2 for sixteen, and it stops at 4.8. Corrected boxes: 2.5 for one, 1.3 for four, 0.6 for sixteen, 0.25 for a hundred, a straight fall.")
 def many(c):
     page(c, FULL, 3.4)
     keep = ~np.isnan(HUMID)
@@ -202,7 +202,7 @@ def six(c):
 
 # ------------------------------------------------------------------------------------------------ two problems
 @figure("e2-13-problem-sensor", size=(FULL, 3.4), kind="graph",
-        alt="25 dots for 25 places on 8 July 2019, box against station, with the line of equal values and a dashed line at 35 for both. No station is above 35. Nine boxes are. Eight of them are the filled dots of Iowa, from 17 to 32 for the station and from 38 to 64 for the box.")
+        alt="25 dots for 25 boxes on 8 July 2019, box against the mean of its station, with the line of equal values and a dashed line at 35 for both. No station has a mean above 35. Nine boxes are. Eight of them are the filled dots of Iowa, from 17 to 32 for the station and from 38 to 64 for the box.")
 def one_day(c):
     page(c, FULL, 3.4)
     place = collections.defaultdict(list)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A cheap sensor of fine particles beside a public station: 12,246 pairs of daily means at 49 places of the United States, 2017 to 2020.
+"""A cheap sensor of fine particles beside a public station: 12,246 pairs of daily means for 49 sensors in the United States, 2017 to 2020.
 
 usage:
   python3 -I fetch.py --check       check the numbers, without the network
@@ -61,7 +61,7 @@ def check():
     mended = [corrected(s, h) - t for _, t, s, h, _ in rows]
     for name, e in (("as sold", raw), ("corrected", mended)):
         print(f"{name}: mean error {sum(e) / n:+.2f}, root of the mean square {math.sqrt(sum(x * x for x in e) / n):.2f} µg/m³")
-    print(f"{n} pairs at {len({r[0] for r in rows})} places")
+    print(f"{n} pairs at {len({r[0] for r in rows})} sensors")
     if n != 12246 or not 4.8 < sum(raw) / n < 4.9 or abs(sum(mended) / n) > 0.05:
         fault("the numbers are not as they should be")
 

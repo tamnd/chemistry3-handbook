@@ -18,16 +18,16 @@ So the box measures light and *says* micrograms. As long as light and mass go ha
 
 How do you find out? You hang the box beside a station and wait.
 
-::: experiment xp:trc-beside-the-station (Forty-nine places)
-- **What was done:** at 49 places in 16 states of the United States such a box hung beside a public station, from 2017 to 2020. Days on which its two counters disagreed were left out. For each day there is the mean of the station and the mean of the box: 12,246 pairs.
-- **What was seen:** the station had 8.6 µg/m³ on average, and the box 13.4. So the box read 4.9 too much. On single days it was off by about as much again, up or down.
-- **What it means:** the box follows the days, and it has the wrong scale. At 46 of the 49 places its mean was too high.
+::: experiment xp:trc-beside-the-station (Forty-nine boxes)
+- **What was done:** 49 such boxes in 15 states of the United States hung beside public stations, from 2017 to 2020. At some stations two or three boxes hung side by side, so there were about 40 stations. Days on which its two counters disagreed were left out. For each day there is the mean of the station and the mean of the box: 12,246 pairs.
+- **What was seen:** the station had 8.5 µg/m³ on average, and the box 13.4. So the box read 4.8 too much. On single days it was off by about 7 more or less than this.
+- **What it means:** the box follows the days, and it has the wrong scale. Of the 49 boxes 46 had a mean that was too high.
 - **What it cannot show:** how a box behaves in dust that was not in the test. More than half of the pairs come from Iowa and California.
 - **Source:** Barkjohn and colleagues, 2021, and their open data [@barkjohn2021]. The means are our own count from the table in `data/E2/cheap-sensor`.
 :::
 
 ::: figure fig:trc-station {fig=e2-13-sensor-against-station width=1}
-Each dot is one day at one place. If the box were right, all dots would lie on the line. The cloud follows the line and lies above it. We draw each eighth day. One dot, with 60 at the station and 123 in the box, lies outside the picture. Measured [@barkjohn2021].
+Each dot is one day of one box. If the box were right, all dots would lie on the line. The cloud follows the line and lies above it. We draw each eighth day. One dot, with 60 at the station and 123 in the box, lies outside the picture. Measured [@barkjohn2021].
 :::
 
 ## Humid days {#sec:trc-humid}
@@ -67,11 +67,11 @@ More readings make the second part small. They do nothing to the first.
 :::
 
 ::: example ex:trc-sensors (One box, a hundred boxes)
-In the test the shift was 4.9 µg/m³, and the scatter around it was 7.4. How large is the error of one box, and of the mean of a hundred?
+In the test the shift was 4.8 µg/m³, and the scatter around it was 7.4. How large is the error of one box, and of the mean of a hundred?
 
 *A guess first.* You wrote one before the chapter: ten times, a hundred times, or not at all.
 
-*The sum.* For one box $E = \sqrt{4.9^2 + 7.4^2} = 8.9$ µg/m³. For a hundred it is $\sqrt{4.9^2 + 7.4^2/100} = 5.0$.
+*The sum.* For one box $E = \sqrt{4.8^2 + 7.4^2} = 8.8$ µg/m³. For a hundred it is $\sqrt{4.8^2 + 7.4^2/100} = 4.9$.
 
 *What this means:* a hundred times the money, and the error is not even halved. All hundred are wrong in the same direction, and they agree with each other. A crowd that agrees is not a crowd that is right (@fig:trc-many).
 :::
@@ -80,9 +80,9 @@ In the test the shift was 4.9 µg/m³, and the scatter around it was 7.4. How la
 The typical error of a mean of $n$ boxes. The upper dots are boxes as they are sold, and they stop at the shift. The lower dots are corrected ones, and they go on falling. Each dot is a game of 4000 draws from the measured pairs, and the lines are @eq:trc-mean. Both scales go by factors.
 :::
 
-Compare the two remedies. Ninety-nine more boxes bring the error from 8.9 down to 5.0. One box beside a station, for some months, with the formula that follows from it, brings it down to 2.5. *A neighbour that is right is worth more than a hundred that agree.*
+Compare the two remedies. Ninety-nine more boxes bring the error from 8.8 down to 4.9. One box beside a station, for some months, with the formula that follows from it, brings it down to 2.5. *A neighbour that is right is worth more than a hundred that agree.*
 
-And the lower line in @fig:trc-many promises too much. It holds if the scatter of each box is its own. But two boxes in one valley breathe the same dust, and they are wrong together. In the test each place kept a shift of its own after the correction, mostly up to 1 µg/m³, and at two places 3. So a hundred corrected boxes in one town will not know the dust to 0.25 µg/m³, whatever the root says.
+And the lower line in @fig:trc-many promises too much. It holds if the scatter of each box is its own. But two boxes in one valley breathe the same dust, and they are wrong together. In the test each box kept a shift of its own after the correction. For three boxes in five it was at most 1 µg/m³, for five of the 49 it was more than 2, and for one more than 5. So a hundred corrected boxes in one town will not know the dust to 0.25 µg/m³, whatever the root says.
 
 ## What a network can add {#sec:trc-network}
 

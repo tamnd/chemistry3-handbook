@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="254.4pt" viewBox="0 0 372.09 254.4">
 <!-- figure e2-13-sensor-against-station from figs/E2/e2-13-sensor.py, function against; fig:trc-station -->
-<metadata id="m3-figure">{"name": "e2-13-sensor-against-station", "source": "figs/E2/e2-13-sensor.py", "function": "against", "labels": ["fig:trc-station"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "About 1500 dots, each a day at one place: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45. One more dot, at 60 and 123, lies outside the picture."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-sensor-against-station", "source": "figs/E2/e2-13-sensor.py", "function": "against", "labels": ["fig:trc-station"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "graph", "alt": "About 1500 dots, each a day of one box: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45. One more dot, at 60 and 123, lies outside the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

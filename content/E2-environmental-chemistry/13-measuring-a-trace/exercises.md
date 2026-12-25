@@ -35,7 +35,7 @@ A cheap sensor hangs on a wall. Say for each sentence if it is *measured*, *calc
 1. The eye of the box gets more light in the evening than at noon.
 2. The box shows 42 µg/m³.
 3. With the correction for the humidity these are 22 µg/m³.
-4. At 46 of 49 places the box read more than the station.
+4. Of 49 boxes 46 read more than their station.
 5. A box that has hung in the smoke of many fires still shows the right value.
 6. The mean of 100 such boxes has an error of 5 µg/m³.
 :::
@@ -74,16 +74,16 @@ A lorry has tipped a pile of crushed brick at a building yard. Such a pile has l
 :::
 
 ::: exercise exr:trc-one-hot-day {level=2 kind=data views=true}
-On 8 July 2019 boxes hung beside stations at 25 places of the test. @fig:trc-problem-one-day shows both numbers for each place.
+On 8 July 2019 there are numbers for 25 boxes of the test and for the stations beside them. @fig:trc-problem-one-day shows both numbers for each box. Some stations have more than one instrument, and then the mean of the instruments is drawn.
 
-1. At how many places did a station show more than 35 µg/m³, and at how many did a box?
-2. The mean of the 25 stations was 13.3 µg/m³, and the mean of the boxes was 24.1. Does the mean of 25 boxes help here?
-3. Look at the eight places of Iowa by themselves. Their stations had 24.1 on average, and their boxes 49.3. What is the ratio? And at the other 17 places, with 8.2 and 12.2?
+1. How many boxes hung beside a station with a mean of more than 35 µg/m³, and how many boxes showed more than 35 themselves?
+2. The mean of the 25 dots is 13.3 µg/m³ for the station and 24.1 for the box. Does the mean of 25 boxes help here?
+3. Look at the eight boxes of Iowa by themselves. They showed 49.3 on average, and the stations beside them 24.1. What is the ratio? And for the other 17 boxes, with 12.2 against 8.2?
 4. With the correction the 25 boxes have a mean of 14.6. What would you have told a newspaper on that evening?
 :::
 
 ::: figure fig:trc-problem-one-day {fig=e2-13-problem-sensor width=1}
-For @exr:trc-one-hot-day. One day at 25 places. Each dot is a place, with the mean of the station and the mean of the box. The filled dots are in Iowa. Measured [@barkjohn2021].
+For @exr:trc-one-hot-day. One day and 25 boxes. Each dot is a box, with its own mean and the mean of all instruments of its station. The eight boxes of Iowa hung at five stations. The filled dots are in Iowa. Measured [@barkjohn2021].
 :::
 
 ::: exercise exr:trc-molecules-in-a-drop {level=2 kind=computation}
@@ -148,7 +148,7 @@ The soil differs by 40 percent from place to place. All numbers are invented.
 :::
 
 ::: exercise exr:trc-one-day-is-not-enough {level=3 kind=data views=true}
-Somebody hangs a box beside the station for a single day, 4 March 2019, and sees: the box shows 1.3 µg/m³ too little. He writes down "+1.3" and hangs the box on his wall. @fig:trc-problem-one-week shows the week that followed, at the same place in the state of Washington.
+Somebody hangs a box beside the station for a single day, 4 March 2019, and sees: the box shows 1.3 µg/m³ too little. He writes down "+1.3" and hangs the box on his wall. @fig:trc-problem-one-week shows that day and the days around it, at the same place in the state of Washington.
 
 1. What does his rule give for 9 March, when the box showed 30.9? What did the station show?
 2. Which rule would he have found if he had come on 9 March instead?

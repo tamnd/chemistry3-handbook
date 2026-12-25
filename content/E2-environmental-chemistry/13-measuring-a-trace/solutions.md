@@ -109,10 +109,10 @@ Number 2 is the one to think about. The box measures light. The micrograms on it
 :::
 
 ::: solution exr:trc-one-hot-day
-1. No station had more than 35 µg/m³ on that day. Nine boxes had more, the eight of Iowa and one other.
-2. No. The mean of the boxes is 10.8 too high, and the mean of more boxes would be so, too. At 20 of the 25 places the box read more than the station.
+1. No station had a mean of more than 35 µg/m³ on that day. Nine boxes had more, the eight of Iowa and one other.
+2. No. The mean of the boxes is 10.8 too high, and the mean of more boxes would be so, too. Of the 25 boxes 20 read more than their station.
 3. $49.3/24.1 = 2.0$ and $12.2/8.2 = 1.5$. The shift is a factor more than a fixed number. So it is largest where the air is worst, and there one looks.
-4. "At no station of the test was there more than 35 µg/m³. Iowa had the most dust, with 24 on average. The cheap boxes showed twice that, and this is a fault that we know." The boxes were right about the *place*: they found Iowa.
+4. "No station of the test had a mean of more than 35 µg/m³. Iowa had the most dust, with 24 on average. The cheap boxes showed twice that, and this is a fault that we know." The boxes were right about the *place*: they found Iowa. (Two of the instruments there had a little more than 35, and the two beside them had less than 30. So stations scatter, too.)
 :::
 
 ::: answer exr:trc-molecules-in-a-drop

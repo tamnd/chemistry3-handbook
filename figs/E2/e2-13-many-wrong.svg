@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.98pt" height="233.42pt" viewBox="0 0 360.98 233.42">
 <!-- figure e2-13-many-wrong from figs/E2/e2-13-sensor.py, function many; fig:trc-many -->
-<metadata id="m3-figure">{"name": "e2-13-many-wrong", "source": "figs/E2/e2-13-sensor.py", "function": "many", "labels": ["fig:trc-many"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "The typical error of a mean against the number of boxes from 1 to 100, both scales by factors. Boxes as sold: 8.9 for one, 6 for four, 5.2 for sixteen, and it stops at 4.9. Corrected boxes: 2.5 for one, 1.3 for four, 0.6 for sixteen, 0.25 for a hundred, a straight fall."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-many-wrong", "source": "figs/E2/e2-13-sensor.py", "function": "many", "labels": ["fig:trc-many"], "sha256": "fbf968d0e1e18a88ccd94e47fb4c3d3f7f876ea31adfb8beaca023363a50b7b2", "kind": "graph", "alt": "The typical error of a mean against the number of boxes from 1 to 100, both scales by factors. Boxes as sold: 8.8 for one, 6 for four, 5.2 for sixteen, and it stops at 4.8. Corrected boxes: 2.5 for one, 1.3 for four, 0.6 for sixteen, 0.25 for a hundred, a straight fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
