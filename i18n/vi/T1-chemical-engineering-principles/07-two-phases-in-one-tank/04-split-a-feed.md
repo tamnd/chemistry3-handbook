@@ -51,10 +51,10 @@ Hãy nhìn hai đầu, vì bạn đã quen chúng rồi. Tại $\beta = 0$, vế
 Với hai chất, bạn có thể giải @eq:fls-split bằng bút chì. Nguyên liệu trong nhà máy có mười chất, hoặc năm mươi. Khi ấy không ai giải ra $\beta$ được nữa. Gặp một phương trình không giải được thì làm gì? Bạn đoán.
 
 ::: figure fig:fls-split-curve {fig=t1-07-split-curve width=1 interactive=fls-guess-the-split}
-Vế trái của phương trình cho nguyên liệu trong @fig:fls-tank-with-streams. Nó đi xuống suốt từ đầu đến cuối. Chỗ nó cắt số không là câu trả lời. Hãy kéo số đoán của bạn, và đường cong sẽ nói "hơi ít quá" hoặc "nhiều quá".
+Vế trái của phương trình cho nguyên liệu trong @fig:fls-tank-with-streams. Nó đi xuống suốt từ đầu đến cuối. Chỗ nó cắt số không là câu trả lời. Hãy kéo số đoán của bạn, và đường cong sẽ nói "quá ít hơi" hoặc "quá nhiều hơi".
 :::
 
-Vế trái giảm từ trái sang phải, không có đồi cũng không có thung lũng nào. Điều đó rất quý, vì nhờ vậy số đoán nào cũng cho bạn biết phải đi hướng nào. *Lớn hơn 0: hơi ít quá, hãy đi lên. Nhỏ hơn 0: hơi nhiều quá, hãy đi xuống.* Nó không bao giờ chỉ sai đường cho bạn.
+Vế trái giảm từ trái sang phải, không có đồi cũng không có thung lũng nào. Điều đó rất quý, vì nhờ vậy số đoán nào cũng cho bạn biết phải đi hướng nào. *Lớn hơn 0: quá ít hơi, hãy đi lên. Nhỏ hơn 0: quá nhiều hơi, hãy đi xuống.* Nó không bao giờ chỉ sai đường cho bạn.
 
 ::: example ex:fls-split (Cái bồn ở 4,2 bar)
 *Câu hỏi.* Nguyên liệu của @fig:fls-tank-with-streams, 20 °C và 4,2 bar. Bao nhiêu là hơi, và trong hai dòng có gì?
@@ -63,7 +63,7 @@ Vế trái giảm từ trái sang phải, không có đồi cũng không có thu
 
 *Số đoán đầu tiên,* $\beta = 0{,}50$. Vế trái là
 $$ \frac{0.50 \times 0.990}{1 + 0.50 \times 0.990} + \frac{0.50 \times (-0.505)}{1 - 0.50 \times 0.505} = 0.3312 - 0.3376 = -0.0064 . $$
-Hơi nhiều quá, nhưng chỉ một chút thôi.
+Quá nhiều hơi, nhưng chỉ một chút thôi.
 
 *Những số đoán tiếp theo.* Ở 0,40 vế trái là $+0{,}0385$. Vậy câu trả lời nằm ở giữa, và gần 0,50 hơn nhiều. Đoạn thẳng nối hai số đoán cắt số không ở 0,486. Tại đó vế trái bằng không đến ba chữ số. Vậy 48,6 phần trăm nguyên liệu là hơi.
 
@@ -82,7 +82,7 @@ Cho câu hỏi 2 và 3. Một nguyên liệu khác, một đường cong khác. 
 
 ::: check chk:fls-split
 1. Trong một hỗn hợp ba chất, cả ba $K$ đều lớn hơn 1. Điều đó nói gì về cái bồn?
-2. Trong ba số đoán ở @fig:fls-check-too-much, số nào cho hơi nhiều quá? Từ số đoán A thì phải đi về hướng nào?
+2. Trong ba số đoán ở @fig:fls-check-too-much, số nào cho quá nhiều hơi? Từ số đoán A thì phải đi về hướng nào?
 3. Câu trả lời nằm ở khoảng nào?
 4. Một cái bồn ở 20 °C và 4,2 bar nhận lượng nguyên liệu gấp đôi, với cùng thành phần. $\beta$ thay đổi ra sao, và dòng hơi thay đổi ra sao?
 :::
