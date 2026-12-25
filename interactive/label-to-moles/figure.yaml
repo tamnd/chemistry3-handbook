@@ -32,7 +32,7 @@ say:
     vi: "Dòng này có khối lượng nhỏ hơn một dòng ở phía trên nó trên nhãn, nhưng số ion lại nhiều hơn. Nó vượt lên ít nhất một dòng."
   all:
     en: "All lines are turned. Sulfate was the third by mass, and it is the sixth by number."
-    vi: "Đã đổi xong mọi dòng. Ion sunfat đứng thứ ba theo khối lượng, nhưng đứng thứ sáu theo số mol."
+    vi: "Đã đổi xong mọi dòng. Ion sulfate đứng thứ ba theo khối lượng, nhưng đứng thứ sáu theo số mol."
 # By hand: 244/61.02 = 4.00; 60/40.08 = 1.50; 48/96.06 = 0.50; 23/22.99 = 1.00; 20/35.45 = 0.56; 18/24.31 = 0.74; 4/39.10 = 0.10 mmol.
 checks:
   - in: {lines: 1}
