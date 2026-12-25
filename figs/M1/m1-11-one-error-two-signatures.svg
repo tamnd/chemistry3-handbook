@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m1-11-one-error-two-signatures from figs/M1/m1-11-one-error-two-signatures.py, function one_error_two_signatures; no label -->
-<metadata id="m3-figure">{"name": "m1-11-one-error-two-signatures", "source": "figs/M1/m1-11-one-error-two-signatures.py", "function": "one_error_two_signatures", "labels": [], "sha256": "743ad70a36146a3870e068d9e4aef6cefb7a96fe4ef78e86c8e72ea66d6256cd", "kind": "drawing", "alt": "Two chains of eleven units. In the upper one a single group stands below the line, with two letters r beside it. In the lower one all groups after the sixth stand below, with one letter r."}</metadata>
+<!-- figure m1-11-one-error-two-signatures from figs/M1/m1-11-one-error-two-signatures.py, function one_error_two_signatures; fig:tac-signatures -->
+<metadata id="m3-figure">{"name": "m1-11-one-error-two-signatures", "source": "figs/M1/m1-11-one-error-two-signatures.py", "function": "one_error_two_signatures", "labels": ["fig:tac-signatures"], "sha256": "743ad70a36146a3870e068d9e4aef6cefb7a96fe4ef78e86c8e72ea66d6256cd", "kind": "drawing", "alt": "Two chains of eleven units. In the upper one a single group stands below the line, with two letters r beside it. In the lower one all groups after the sixth stand below, with one letter r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

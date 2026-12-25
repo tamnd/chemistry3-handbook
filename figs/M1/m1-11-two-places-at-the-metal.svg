@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure m1-11-two-places-at-the-metal from figs/M1/m1-11-two-places-at-the-metal.py, function two_places_at_the_metal; no label -->
-<metadata id="m3-figure">{"name": "m1-11-two-places-at-the-metal", "source": "figs/M1/m1-11-two-places-at-the-metal.py", "function": "two_places_at_the_metal", "labels": [], "sha256": "63f024b1082842990309287036c5e5187cec24af05d297232212c3fce8ba93d8", "kind": "drawing", "alt": "Two panels with a metal in the middle and a place on each side. Left panel: a wall above the left place and one below the right place, and the methyl groups point down on the left and up on the right. Right panel: both walls are above, and both groups point down. Below, a chain with all groups on one side and a chain with groups in turn."}</metadata>
+<!-- figure m1-11-two-places-at-the-metal from figs/M1/m1-11-two-places-at-the-metal.py, function two_places_at_the_metal; fig:tac-two-places -->
+<metadata id="m3-figure">{"name": "m1-11-two-places-at-the-metal", "source": "figs/M1/m1-11-two-places-at-the-metal.py", "function": "two_places_at_the_metal", "labels": ["fig:tac-two-places"], "sha256": "63f024b1082842990309287036c5e5187cec24af05d297232212c3fce8ba93d8", "kind": "drawing", "alt": "Two panels with a metal in the middle and a place on each side. Left panel: a wall above the left place and one below the right place, and the methyl groups point down on the left and up on the right. Right panel: both walls are above, and both groups point down. Below, a chain with all groups on one side and a chain with groups in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

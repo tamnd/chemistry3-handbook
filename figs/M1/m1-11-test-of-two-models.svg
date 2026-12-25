@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.2pt" height="234.07pt" viewBox="0 0 362.2 234.07">
-<!-- figure m1-11-test-of-two-models from figs/M1/m1-11-test-of-two-models.py, function test_of_two_models; no label -->
-<metadata id="m3-figure">{"name": "m1-11-test-of-two-models", "source": "figs/M1/m1-11-test-of-two-models.py", "function": "test_of_two_models", "labels": [], "sha256": "262c4aa9a5fdc85eb3307082e730ef0d08063e8daa1062b5bd82b9a86e4bb5b4", "kind": "graph", "alt": "Left: a graph with the share of mm to the right and the share of mr upwards. A straight line for the site and a curve above it for the end of the chain. The nine points lie close to the line. Right: a small graph with the whole range from 0 to 1."}</metadata>
+<!-- figure m1-11-test-of-two-models from figs/M1/m1-11-test-of-two-models.py, function test_of_two_models; fig:tac-two-models -->
+<metadata id="m3-figure">{"name": "m1-11-test-of-two-models", "source": "figs/M1/m1-11-test-of-two-models.py", "function": "test_of_two_models", "labels": ["fig:tac-two-models"], "sha256": "262c4aa9a5fdc85eb3307082e730ef0d08063e8daa1062b5bd82b9a86e4bb5b4", "kind": "graph", "alt": "Left: a graph with the share of mm to the right and the share of mr upwards. A straight line for the site and a curve above it for the end of the chain. The nine points lie close to the line. Right: a small graph with the whole range from 0 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

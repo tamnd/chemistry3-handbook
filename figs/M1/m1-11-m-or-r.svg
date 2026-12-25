@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-11-m-or-r from figs/M1/m1-11-m-or-r.py, function m_or_r; no label -->
-<metadata id="m3-figure">{"name": "m1-11-m-or-r", "source": "figs/M1/m1-11-m-or-r.py", "function": "m_or_r", "labels": [], "sha256": "8f8544937408b8f1e0a37f3efd57b0025ed7227fe78c0d0897f5f83bf9227c70", "kind": "drawing", "alt": "On top two small chains of two units: both up is m, up and down is r. Below a chain of eight units with the letters m m r m r r m under it."}</metadata>
+<!-- figure m1-11-m-or-r from figs/M1/m1-11-m-or-r.py, function m_or_r; fig:tac-m-or-r -->
+<metadata id="m3-figure">{"name": "m1-11-m-or-r", "source": "figs/M1/m1-11-m-or-r.py", "function": "m_or_r", "labels": ["fig:tac-m-or-r"], "sha256": "8f8544937408b8f1e0a37f3efd57b0025ed7227fe78c0d0897f5f83bf9227c70", "kind": "drawing", "alt": "On top two small chains of two units: both up is m, up and down is r. Below a chain of eight units with the letters m m r m r r m under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

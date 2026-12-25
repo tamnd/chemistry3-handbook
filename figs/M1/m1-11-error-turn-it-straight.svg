@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure m1-11-error-turn-it-straight from figs/M1/m1-11-error-turn-it-straight.py, function error_turn_it_straight; no label -->
-<metadata id="m3-figure">{"name": "m1-11-error-turn-it-straight", "source": "figs/M1/m1-11-error-turn-it-straight.py", "function": "error_turn_it_straight", "labels": [], "sha256": "553e1c8729130a1b448d1ec8eee0be44b71c1a39a158731c1e5d9af9607babfa", "kind": "drawing", "alt": "Left: a chain with groups on both sides and a curved arrow round one unit. An arrow leads to a chain with all groups on one side. A red cross lies over the arrow."}</metadata>
+<!-- figure m1-11-error-turn-it-straight from figs/M1/m1-11-error-turn-it-straight.py, function error_turn_it_straight; fig:tac-error-turn -->
+<metadata id="m3-figure">{"name": "m1-11-error-turn-it-straight", "source": "figs/M1/m1-11-error-turn-it-straight.py", "function": "error_turn_it_straight", "labels": ["fig:tac-error-turn"], "sha256": "553e1c8729130a1b448d1ec8eee0be44b71c1a39a158731c1e5d9af9607babfa", "kind": "drawing", "alt": "Left: a chain with groups on both sides and a curved arrow round one unit. An arrow leads to a chain with all groups on one side. A red cross lies over the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

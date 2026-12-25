@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-11-dispersity-of-one-site from figs/M1/m1-11-dispersity-of-one-site.py, function dispersity_of_one_site; no label -->
-<metadata id="m3-figure">{"name": "m1-11-dispersity-of-one-site", "source": "figs/M1/m1-11-dispersity-of-one-site.py", "function": "dispersity_of_one_site", "labels": [], "sha256": "00bd2ccc59b09643a29bc3d8affd1f56a690aa467195e6e6d5553c8b027ebe44", "kind": "graph", "alt": "A scale of dispersity from 1 to 17. Eight points of catalysts with one kind of site lie between 1.8 and 2.9 and three open ones between 4.4 and 4.9. The solid catalysts lie at 2.4, 5.3, 11.0, 11.4, 12.3 and 16.3. A dashed line stands at 2."}</metadata>
+<!-- figure m1-11-dispersity-of-one-site from figs/M1/m1-11-dispersity-of-one-site.py, function dispersity_of_one_site; fig:tac-dispersity -->
+<metadata id="m3-figure">{"name": "m1-11-dispersity-of-one-site", "source": "figs/M1/m1-11-dispersity-of-one-site.py", "function": "dispersity_of_one_site", "labels": ["fig:tac-dispersity"], "sha256": "00bd2ccc59b09643a29bc3d8affd1f56a690aa467195e6e6d5553c8b027ebe44", "kind": "graph", "alt": "A scale of dispersity from 1 to 17. Eight points of catalysts with one kind of site lie between 1.8 and 2.9 and three open ones between 4.4 and 4.9. The solid catalysts lie at 2.4, 5.3, 11.0, 11.4, 12.3 and 16.3. A dashed line stands at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

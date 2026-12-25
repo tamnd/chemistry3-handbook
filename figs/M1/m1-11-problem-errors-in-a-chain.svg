@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure m1-11-problem-errors-in-a-chain from figs/M1/m1-11-problem-errors-in-a-chain.py, function problem_errors_in_a_chain; no label -->
-<metadata id="m3-figure">{"name": "m1-11-problem-errors-in-a-chain", "source": "figs/M1/m1-11-problem-errors-in-a-chain.py", "function": "problem_errors_in_a_chain", "labels": [], "sha256": "0a03d725eaba38e21d3d72fb09d35b62ebc037efa6d528fb744bbe345cdd6b60", "kind": "structure", "alt": "Two zigzag chains. X has wedges with two single dashed bonds. Y begins with wedges, goes on with five dashed bonds and ends with wedges."}</metadata>
+<!-- figure m1-11-problem-errors-in-a-chain from figs/M1/m1-11-problem-errors-in-a-chain.py, function problem_errors_in_a_chain; fig:tac-problem-errors -->
+<metadata id="m3-figure">{"name": "m1-11-problem-errors-in-a-chain", "source": "figs/M1/m1-11-problem-errors-in-a-chain.py", "function": "problem_errors_in_a_chain", "labels": ["fig:tac-problem-errors"], "sha256": "0a03d725eaba38e21d3d72fb09d35b62ebc037efa6d528fb744bbe345cdd6b60", "kind": "structure", "alt": "Two zigzag chains. X has wedges with two single dashed bonds. Y begins with wedges, goes on with five dashed bonds and ends with wedges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m1-11-check-who-decides from figs/M1/m1-11-check-who-decides.py, function check_who_decides; no label -->
-<metadata id="m3-figure">{"name": "m1-11-check-who-decides", "source": "figs/M1/m1-11-check-who-decides.py", "function": "check_who_decides", "labels": [], "sha256": "455dc392894a572fba04a9949065a0f51d42aa8ed8478c6e91a0a45a17c13657", "kind": "drawing", "alt": "Three bars. A: 73, 18 and 9 percent. B: 81, 18 and 1 percent. C: 25, 50 and 25 percent."}</metadata>
+<!-- figure m1-11-check-who-decides from figs/M1/m1-11-check-who-decides.py, function check_who_decides; fig:tac-check-decides -->
+<metadata id="m3-figure">{"name": "m1-11-check-who-decides", "source": "figs/M1/m1-11-check-who-decides.py", "function": "check_who_decides", "labels": ["fig:tac-check-decides"], "sha256": "455dc392894a572fba04a9949065a0f51d42aa8ed8478c6e91a0a45a17c13657", "kind": "drawing", "alt": "Three bars. A: 73, 18 and 9 percent. B: 81, 18 and 1 percent. C: 25, 50 and 25 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

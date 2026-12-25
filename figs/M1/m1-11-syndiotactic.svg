@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.21pt" height="140.47pt" viewBox="0 0 363.21 140.47">
-<!-- figure m1-11-syndiotactic from figs/M1/m1-11-syndiotactic.py, function syndiotactic; no label -->
-<metadata id="m3-figure">{"name": "m1-11-syndiotactic", "source": "figs/M1/m1-11-syndiotactic.py", "function": "syndiotactic", "labels": [], "sha256": "a5e238ab6c8615d0ec4fe4388b7b83740eca7ffc4e4a06e6de2a748ff038363b", "kind": "structure", "alt": "A zigzag chain with wedges and dashed bonds in turn. Below it the same chain from the edge: the beads stand above and below the line in turn."}</metadata>
+<!-- figure m1-11-syndiotactic from figs/M1/m1-11-syndiotactic.py, function syndiotactic; fig:tac-syndiotactic -->
+<metadata id="m3-figure">{"name": "m1-11-syndiotactic", "source": "figs/M1/m1-11-syndiotactic.py", "function": "syndiotactic", "labels": ["fig:tac-syndiotactic"], "sha256": "a5e238ab6c8615d0ec4fe4388b7b83740eca7ffc4e4a06e6de2a748ff038363b", "kind": "structure", "alt": "A zigzag chain with wedges and dashed bonds in turn. Below it the same chain from the edge: the beads stand above and below the line in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

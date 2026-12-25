@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.21pt" height="140.47pt" viewBox="0 0 363.21 140.47">
-<!-- figure m1-11-isotactic from figs/M1/m1-11-isotactic.py, function isotactic; no label -->
-<metadata id="m3-figure">{"name": "m1-11-isotactic", "source": "figs/M1/m1-11-isotactic.py", "function": "isotactic", "labels": [], "sha256": "7e22aa948105cf9eff24264d46108ad2116d8e2752c57afb5480b78269c6fe6e", "kind": "structure", "alt": "A zigzag chain with eight full wedges that all come toward the reader. Below it the same chain from the edge: all beads stand above the line."}</metadata>
+<!-- figure m1-11-isotactic from figs/M1/m1-11-isotactic.py, function isotactic; fig:tac-isotactic -->
+<metadata id="m3-figure">{"name": "m1-11-isotactic", "source": "figs/M1/m1-11-isotactic.py", "function": "isotactic", "labels": ["fig:tac-isotactic"], "sha256": "7e22aa948105cf9eff24264d46108ad2116d8e2752c57afb5480b78269c6fe6e", "kind": "structure", "alt": "A zigzag chain with eight full wedges that all come toward the reader. Below it the same chain from the edge: all beads stand above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

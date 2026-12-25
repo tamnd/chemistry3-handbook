@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure m1-11-check-which-face from figs/M1/m1-11-check-which-face.py, function check_which_face; no label -->
-<metadata id="m3-figure">{"name": "m1-11-check-which-face", "source": "figs/M1/m1-11-check-which-face.py", "function": "check_which_face", "labels": [], "sha256": "42be80da803e7326e0af931f4e88c630ce63ff4d9e1d1118bd5287b76bafd9c4", "kind": "drawing", "alt": "A metal in the middle, a wall below the right place and a wall below the left place. At each place two dashed positions for the methyl group are marked, A above and B below."}</metadata>
+<!-- figure m1-11-check-which-face from figs/M1/m1-11-check-which-face.py, function check_which_face; fig:tac-check-face -->
+<metadata id="m3-figure">{"name": "m1-11-check-which-face", "source": "figs/M1/m1-11-check-which-face.py", "function": "check_which_face", "labels": ["fig:tac-check-face"], "sha256": "42be80da803e7326e0af931f4e88c630ce63ff4d9e1d1118bd5287b76bafd9c4", "kind": "drawing", "alt": "A metal in the middle, a wall below the right place and a wall below the left place. At each place two dashed positions for the methyl group are marked, A above and B below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

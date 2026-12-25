@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-11-problem-four-chains from figs/M1/m1-11-problem-four-chains.py, function problem_four_chains; no label -->
-<metadata id="m3-figure">{"name": "m1-11-problem-four-chains", "source": "figs/M1/m1-11-problem-four-chains.py", "function": "problem_four_chains", "labels": [], "sha256": "1ae2fa3b3640be7925d7cac827f3bc4e23bcda048c2a739d2a23d8d444cce4e6", "kind": "drawing", "alt": "Four chains A to D of eleven units each with groups above and below a line."}</metadata>
+<!-- figure m1-11-problem-four-chains from figs/M1/m1-11-problem-four-chains.py, function problem_four_chains; fig:tac-problem-four -->
+<metadata id="m3-figure">{"name": "m1-11-problem-four-chains", "source": "figs/M1/m1-11-problem-four-chains.py", "function": "problem_four_chains", "labels": ["fig:tac-problem-four"], "sha256": "1ae2fa3b3640be7925d7cac827f3bc4e23bcda048c2a739d2a23d8d444cce4e6", "kind": "drawing", "alt": "Four chains A to D of eleven units each with groups above and below a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

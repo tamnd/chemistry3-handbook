@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
-<!-- figure m1-11-three-views-polypropylene from figs/M1/m1-11-three-views-polypropylene.py, function three_views_polypropylene; no label -->
-<metadata id="m3-figure">{"name": "m1-11-three-views-polypropylene", "source": "figs/M1/m1-11-three-views-polypropylene.py", "function": "three_views_polypropylene", "labels": [], "sha256": "1cb25e51ed4d02c0ae47bae88a9573f7093daedeaba1cf8cc721e0ed5c9ddb96", "kind": "three-views", "alt": "Three panels. Left: a screw cap of a bottle. Middle: a chain that winds like a stair, with a blue group at each second corner. Right: two carbon atoms between brackets with the group CH3 above."}</metadata>
+<!-- figure m1-11-three-views-polypropylene from figs/M1/m1-11-three-views-polypropylene.py, function three_views_polypropylene; fig:tac-three-views -->
+<metadata id="m3-figure">{"name": "m1-11-three-views-polypropylene", "source": "figs/M1/m1-11-three-views-polypropylene.py", "function": "three_views_polypropylene", "labels": ["fig:tac-three-views"], "sha256": "1cb25e51ed4d02c0ae47bae88a9573f7093daedeaba1cf8cc721e0ed5c9ddb96", "kind": "three-views", "alt": "Three panels. Left: a screw cap of a bottle. Middle: a chain that winds like a stair, with a blue group at each second corner. Right: two carbon atoms between brackets with the group CH3 above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

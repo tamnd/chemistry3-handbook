@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m1-11-methyl-points-away from figs/M1/m1-11-methyl-points-away.py, function methyl_points_away; no label -->
-<metadata id="m3-figure">{"name": "m1-11-methyl-points-away", "source": "figs/M1/m1-11-methyl-points-away.py", "function": "methyl_points_away", "labels": [], "sha256": "955d248c2b2708baa1f1db27432dca83b73eafe807f4ceb745c1e145fe1d2bdd", "kind": "drawing", "alt": "Two panels with a violet metal atom, a grey wall above right and a chain that leans to the left. Left panel: the methyl group of the monomer points down, away from the chain, with a green hook. Right panel: it points up into the chain, with a red cross."}</metadata>
+<!-- figure m1-11-methyl-points-away from figs/M1/m1-11-methyl-points-away.py, function methyl_points_away; fig:tac-methyl-away -->
+<metadata id="m3-figure">{"name": "m1-11-methyl-points-away", "source": "figs/M1/m1-11-methyl-points-away.py", "function": "methyl_points_away", "labels": ["fig:tac-methyl-away"], "sha256": "e80f293f662434ca46d118148f4c893c00a4f5c78898ee4b7b9070d0d2abf1fb", "kind": "drawing", "alt": "Two panels with a violet metal atom, a grey wall above left and a chain that leans to the right. Left panel: the methyl group of the monomer points down, away from the chain, with a green hook. Right panel: it points up into the chain, with a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

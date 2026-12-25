@@ -1,0 +1,13 @@
+key: cipullo2018
+type: article
+authors: [R. Cipullo, A. Vittoria, V. Busico]
+title: "Assignment of Regioirregular Sequences in the 13C NMR Spectrum of Syndiotactic Polypropylene"
+journal: "Polymers"
+volume: "10"
+pages: "863"
+year: 2018
+doi: "10.3390/polym10080863"
+open: true
+note: "Read in part, for the catalyst that changes its hand after each unit. CC BY 4.0."
+uses:
+  M1/11: "A catalyst with a half turn that gives the pattern in turn, because it changes its hand after each unit."

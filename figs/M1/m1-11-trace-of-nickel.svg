@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m1-11-trace-of-nickel from figs/M1/m1-11-trace-of-nickel.py, function trace_of_nickel; no label -->
-<metadata id="m3-figure">{"name": "m1-11-trace-of-nickel", "source": "figs/M1/m1-11-trace-of-nickel.py", "function": "trace_of_nickel", "labels": [], "sha256": "0176dc36ee37eace493f83945bc4b7e289ff21e0a25bd26e94cd305883fd973d", "kind": "story", "alt": "Three panels. Left: a long chain in grey dashes is expected, but only two linked beads came. Middle: a flask with one tiny red dot. Right: a grid of open circles with metals to try, one of them full."}</metadata>
+<!-- figure m1-11-trace-of-nickel from figs/M1/m1-11-trace-of-nickel.py, function trace_of_nickel; fig:tac-nickel -->
+<metadata id="m3-figure">{"name": "m1-11-trace-of-nickel", "source": "figs/M1/m1-11-trace-of-nickel.py", "function": "trace_of_nickel", "labels": ["fig:tac-nickel"], "sha256": "0176dc36ee37eace493f83945bc4b7e289ff21e0a25bd26e94cd305883fd973d", "kind": "story", "alt": "Three panels. Left: a long chain in grey dashes is expected, but only two linked beads came. Middle: a flask with one tiny red dot. Right: a grid of open circles with metals to try, one of them full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

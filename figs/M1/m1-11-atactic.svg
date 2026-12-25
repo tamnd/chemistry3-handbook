@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.21pt" height="140.47pt" viewBox="0 0 363.21 140.47">
-<!-- figure m1-11-atactic from figs/M1/m1-11-atactic.py, function atactic; no label -->
-<metadata id="m3-figure">{"name": "m1-11-atactic", "source": "figs/M1/m1-11-atactic.py", "function": "atactic", "labels": [], "sha256": "ee2998465287887d3a76ccb854b69f179966dc50075bef2a81f8df728460b67b", "kind": "structure", "alt": "A zigzag chain with wedges and dashed bonds without order. Below it the same chain from the edge."}</metadata>
+<!-- figure m1-11-atactic from figs/M1/m1-11-atactic.py, function atactic; fig:tac-atactic -->
+<metadata id="m3-figure">{"name": "m1-11-atactic", "source": "figs/M1/m1-11-atactic.py", "function": "atactic", "labels": ["fig:tac-atactic"], "sha256": "ee2998465287887d3a76ccb854b69f179966dc50075bef2a81f8df728460b67b", "kind": "structure", "alt": "A zigzag chain with wedges and dashed bonds without order. Below it the same chain from the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

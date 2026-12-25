@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure m1-11-free-place-at-a-metal from figs/M1/m1-11-free-place-at-a-metal.py, function free_place_at_a_metal; no label -->
-<metadata id="m3-figure">{"name": "m1-11-free-place-at-a-metal", "source": "figs/M1/m1-11-free-place-at-a-metal.py", "function": "free_place_at_a_metal", "labels": [], "sha256": "fe2c90ddc2b144c4a9611efd995c4ead6e91df8f6a68475cb80210f9a3b02057", "kind": "molecule-3d", "alt": "A violet ball in the middle with four grey balls round it. To the upper left a chain of small dark balls with blue groups. To the right a dashed ring marks the empty place."}</metadata>
+<!-- figure m1-11-free-place-at-a-metal from figs/M1/m1-11-free-place-at-a-metal.py, function free_place_at_a_metal; fig:tac-free-place -->
+<metadata id="m3-figure">{"name": "m1-11-free-place-at-a-metal", "source": "figs/M1/m1-11-free-place-at-a-metal.py", "function": "free_place_at_a_metal", "labels": ["fig:tac-free-place"], "sha256": "fe2c90ddc2b144c4a9611efd995c4ead6e91df8f6a68475cb80210f9a3b02057", "kind": "molecule-3d", "alt": "A violet ball in the middle with four grey balls round it. To the upper left a chain of small dark balls with blue groups. To the right a dashed ring marks the empty place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

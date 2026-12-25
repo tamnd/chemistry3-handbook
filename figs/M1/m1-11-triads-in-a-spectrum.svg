@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure m1-11-triads-in-a-spectrum from figs/M1/m1-11-triads-in-a-spectrum.py, function triads_in_a_spectrum; no label -->
-<metadata id="m3-figure">{"name": "m1-11-triads-in-a-spectrum", "source": "figs/M1/m1-11-triads-in-a-spectrum.py", "function": "triads_in_a_spectrum", "labels": [], "sha256": "b3a9880c189384f4389c7b26af8746ffb173020b082c86d6e2047b97f83716ee", "kind": "spectrum", "alt": "Two spectra over one scale from 22 to 19.5 ppm. The upper one has three groups of lines with the areas 25, 50 and 25. The lower one has one tall group on the left and two tiny ones."}</metadata>
+<!-- figure m1-11-triads-in-a-spectrum from figs/M1/m1-11-triads-in-a-spectrum.py, function triads_in_a_spectrum; fig:tac-spectrum -->
+<metadata id="m3-figure">{"name": "m1-11-triads-in-a-spectrum", "source": "figs/M1/m1-11-triads-in-a-spectrum.py", "function": "triads_in_a_spectrum", "labels": ["fig:tac-spectrum"], "sha256": "b3a9880c189384f4389c7b26af8746ffb173020b082c86d6e2047b97f83716ee", "kind": "spectrum", "alt": "Two spectra over one scale from 22 to 19.5 ppm. The upper one has three groups of lines with the areas 25, 50 and 25. The lower one has one tall group on the left and two tiny ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

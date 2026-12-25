@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
-<!-- figure m1-11-coin-or-pattern from figs/M1/m1-11-coin-or-pattern.py, function coin_or_pattern; no label -->
-<metadata id="m3-figure">{"name": "m1-11-coin-or-pattern", "source": "figs/M1/m1-11-coin-or-pattern.py", "function": "coin_or_pattern", "labels": [], "sha256": "3eced400eee7081f0406a6d7bba33d79ca41909054e9f001e3eada8d72616198", "kind": "drawing", "alt": "Three chains seen from the edge. The first has groups on both sides without order. The second has two single groups on the wrong side. The third changes its side twice and stays there."}</metadata>
+<!-- figure m1-11-coin-or-pattern from figs/M1/m1-11-coin-or-pattern.py, function coin_or_pattern; fig:tac-coin-or-pattern -->
+<metadata id="m3-figure">{"name": "m1-11-coin-or-pattern", "source": "figs/M1/m1-11-coin-or-pattern.py", "function": "coin_or_pattern", "labels": ["fig:tac-coin-or-pattern"], "sha256": "3eced400eee7081f0406a6d7bba33d79ca41909054e9f001e3eada8d72616198", "kind": "drawing", "alt": "Three chains seen from the edge. The first has groups on both sides without order. The second has two single groups on the wrong side. The third changes its side twice and stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

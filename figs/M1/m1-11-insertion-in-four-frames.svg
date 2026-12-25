@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m1-11-insertion-in-four-frames from figs/M1/m1-11-insertion-in-four-frames.py, function insertion_in_four_frames; no label -->
-<metadata id="m3-figure">{"name": "m1-11-insertion-in-four-frames", "source": "figs/M1/m1-11-insertion-in-four-frames.py", "function": "insertion_in_four_frames", "labels": [], "sha256": "88fe5196ca0231d5389d5ac132cf8a346f2ac161ff394bdc32538187c900e55f", "kind": "mechanism", "alt": "Four panels with a violet metal atom. In the first the chain is on the left and a two-carbon monomer comes from the right. In the second the monomer lies at the right place. In the third four dashed bonds make a ring. In the fourth the longer chain is on the right and the left place is empty."}</metadata>
+<!-- figure m1-11-insertion-in-four-frames from figs/M1/m1-11-insertion-in-four-frames.py, function insertion_in_four_frames; fig:tac-insertion -->
+<metadata id="m3-figure">{"name": "m1-11-insertion-in-four-frames", "source": "figs/M1/m1-11-insertion-in-four-frames.py", "function": "insertion_in_four_frames", "labels": ["fig:tac-insertion"], "sha256": "88fe5196ca0231d5389d5ac132cf8a346f2ac161ff394bdc32538187c900e55f", "kind": "mechanism", "alt": "Four panels with a violet metal atom. In the first the chain is on the left and a two-carbon monomer comes from the right. In the second the monomer lies at the right place. In the third four dashed bonds make a ring. In the fourth the longer chain is on the right and the left place is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m1-11-check-name-the-pattern from figs/M1/m1-11-check-name-the-pattern.py, function check_name_the_pattern; no label -->
-<metadata id="m3-figure">{"name": "m1-11-check-name-the-pattern", "source": "figs/M1/m1-11-check-name-the-pattern.py", "function": "check_name_the_pattern", "labels": [], "sha256": "e8ed085b9bd3e0267fb7751324adf00f1b266c12bce311cc3e75714747e64ad9", "kind": "structure", "alt": "Three zigzag chains with the letters A, B and C. A has only dashed bonds, B has wedges and dashes without order, C has them in turn."}</metadata>
+<!-- figure m1-11-check-name-the-pattern from figs/M1/m1-11-check-name-the-pattern.py, function check_name_the_pattern; fig:tac-check-patterns -->
+<metadata id="m3-figure">{"name": "m1-11-check-name-the-pattern", "source": "figs/M1/m1-11-check-name-the-pattern.py", "function": "check_name_the_pattern", "labels": ["fig:tac-check-patterns"], "sha256": "e8ed085b9bd3e0267fb7751324adf00f1b266c12bce311cc3e75714747e64ad9", "kind": "structure", "alt": "Three zigzag chains with the letters A, B and C. A has only dashed bonds, B has wedges and dashes without order, C has them in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

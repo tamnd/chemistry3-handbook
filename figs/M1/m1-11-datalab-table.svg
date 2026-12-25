@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure m1-11-datalab-table from figs/M1/m1-11-datalab-table.py, function datalab_table; no label -->
-<metadata id="m3-figure">{"name": "m1-11-datalab-table", "source": "figs/M1/m1-11-datalab-table.py", "function": "datalab_table", "labels": [], "sha256": "5f4b9bf344d013de627c3156ce68341542f7a8505bf4b85c73f20540fe0ce2d9", "kind": "drawing", "alt": "A table with two rows for the samples L and H. The shares of mm, mr, rr and mmmm are printed. Four columns are empty: the test of the site, the test of the end, sigma, and the foretold mmmm."}</metadata>
+<!-- figure m1-11-datalab-table from figs/M1/m1-11-datalab-table.py, function datalab_table; fig:tac-lab-table -->
+<metadata id="m3-figure">{"name": "m1-11-datalab-table", "source": "figs/M1/m1-11-datalab-table.py", "function": "datalab_table", "labels": ["fig:tac-lab-table"], "sha256": "5f4b9bf344d013de627c3156ce68341542f7a8505bf4b85c73f20540fe0ce2d9", "kind": "drawing", "alt": "A table with two rows for the samples L and H. The shares of mm, mr, rr and mmmm are printed. Four columns are empty: the test of the site, the test of the end, sigma, and the foretold mmmm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

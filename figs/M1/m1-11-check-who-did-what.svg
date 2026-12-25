@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m1-11-check-who-did-what from figs/M1/m1-11-check-who-did-what.py, function check_who_did_what; no label -->
-<metadata id="m3-figure">{"name": "m1-11-check-who-did-what", "source": "figs/M1/m1-11-check-who-did-what.py", "function": "check_who_did_what", "labels": [], "sha256": "702c530e0cc49f6217567cf94344daddc8d07cff40ce232c00b3388fa37d547b", "kind": "drawing", "alt": "Five boxes with statements numbered 1 to 5, and below them four names with the letters A to D."}</metadata>
+<!-- figure m1-11-check-who-did-what from figs/M1/m1-11-check-who-did-what.py, function check_who_did_what; fig:tac-check-who -->
+<metadata id="m3-figure">{"name": "m1-11-check-who-did-what", "source": "figs/M1/m1-11-check-who-did-what.py", "function": "check_who_did_what", "labels": ["fig:tac-check-who"], "sha256": "702c530e0cc49f6217567cf94344daddc8d07cff40ce232c00b3388fa37d547b", "kind": "drawing", "alt": "Five boxes with statements numbered 1 to 5, and below them four names with the letters A to D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

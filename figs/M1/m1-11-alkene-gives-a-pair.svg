@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m1-11-alkene-gives-a-pair from figs/M1/m1-11-alkene-gives-a-pair.py, function alkene_gives_a_pair; no label -->
-<metadata id="m3-figure">{"name": "m1-11-alkene-gives-a-pair", "source": "figs/M1/m1-11-alkene-gives-a-pair.py", "function": "alkene_gives_a_pair", "labels": [], "sha256": "e1b4b28fddb2c9ea93dd77e144ed75f5b322a7cc800671151c4b1fa86a4eaa00", "kind": "orbital", "alt": "On the right two carbon atoms one above the other with a blue cloud to their left and right. On the left a metal atom with an empty dashed lobe that points to the cloud. A curved arrow goes from the cloud to the lobe."}</metadata>
+<!-- figure m1-11-alkene-gives-a-pair from figs/M1/m1-11-alkene-gives-a-pair.py, function alkene_gives_a_pair; fig:tac-pair -->
+<metadata id="m3-figure">{"name": "m1-11-alkene-gives-a-pair", "source": "figs/M1/m1-11-alkene-gives-a-pair.py", "function": "alkene_gives_a_pair", "labels": ["fig:tac-pair"], "sha256": "e1b4b28fddb2c9ea93dd77e144ed75f5b322a7cc800671151c4b1fa86a4eaa00", "kind": "orbital", "alt": "On the right two carbon atoms one above the other with a blue cloud to their left and right. On the left a metal atom with an empty dashed lobe that points to the cloud. A curved arrow goes from the cloud to the lobe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

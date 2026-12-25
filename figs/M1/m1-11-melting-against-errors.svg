@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="234.07pt" viewBox="0 0 365.4 234.07">
-<!-- figure m1-11-melting-against-errors from figs/M1/m1-11-melting-against-errors.py, function melting_against_errors; no label -->
-<metadata id="m3-figure">{"name": "m1-11-melting-against-errors", "source": "figs/M1/m1-11-melting-against-errors.py", "function": "melting_against_errors", "labels": [], "sha256": "81fc37ccf2fa80639857ae646ca73549fd7d57840af519a9a5f5b41dcf0a24fa", "kind": "graph", "alt": "A graph with the share of broken pieces of five to the right and the melting point upwards. Five full points lie near 136 degrees, four squares near 148, three triangles between 163 and 168, and three open points at 152, 163 and 163."}</metadata>
+<!-- figure m1-11-melting-against-errors from figs/M1/m1-11-melting-against-errors.py, function melting_against_errors; fig:tac-melting -->
+<metadata id="m3-figure">{"name": "m1-11-melting-against-errors", "source": "figs/M1/m1-11-melting-against-errors.py", "function": "melting_against_errors", "labels": ["fig:tac-melting"], "sha256": "81fc37ccf2fa80639857ae646ca73549fd7d57840af519a9a5f5b41dcf0a24fa", "kind": "graph", "alt": "A graph with the share of broken pieces of five to the right and the melting point upwards. Five full points lie near 136 degrees, four squares near 148, three triangles between 163 and 168, and three open points at 152, 163 and 163."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

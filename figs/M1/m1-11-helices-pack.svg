@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="205.27pt" viewBox="0 0 361.26 205.27">
-<!-- figure m1-11-helices-pack from figs/M1/m1-11-helices-pack.py, function helices_pack; no label -->
-<metadata id="m3-figure">{"name": "m1-11-helices-pack", "source": "figs/M1/m1-11-helices-pack.py", "function": "helices_pack", "labels": [], "sha256": "e819aeeb6376ff25b6f5423cbfc42d2471f83a5896be1f9b62482afc1cc0447f", "kind": "crystal", "alt": "Fifteen triangles in three rows, each seen along the axis of a helix. Full triangles with an arrow one way and open triangles with an arrow the other way stand in turn, like the fields of a chess board."}</metadata>
+<!-- figure m1-11-helices-pack from figs/M1/m1-11-helices-pack.py, function helices_pack; fig:tac-helices-pack -->
+<metadata id="m3-figure">{"name": "m1-11-helices-pack", "source": "figs/M1/m1-11-helices-pack.py", "function": "helices_pack", "labels": ["fig:tac-helices-pack"], "sha256": "e819aeeb6376ff25b6f5423cbfc42d2471f83a5896be1f9b62482afc1cc0447f", "kind": "crystal", "alt": "Fifteen triangles in three rows, each seen along the axis of a helix. Full triangles with an arrow one way and open triangles with an arrow the other way stand in turn, like the fields of a chess board."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

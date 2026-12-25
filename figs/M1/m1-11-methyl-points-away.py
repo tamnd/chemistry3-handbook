@@ -5,7 +5,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-11-methyl-points-away", size=(FULL, 2.9), aspect="auto", kind="drawing",
-        alt="Two panels with a violet metal atom, a grey wall above right and a chain that leans to the left. Left panel: the methyl group of the monomer points down, away from the chain, with a green hook. Right panel: it points up into the chain, with a red cross.")
+        alt="Two panels with a violet metal atom, a grey wall above left and a chain that leans to the right. Left panel: the methyl group of the monomer points down, away from the chain, with a green hook. Right panel: it points up into the chain, with a red cross.")
 def methyl_points_away(c):
     page(c, FULL, 2.9)
     for x0, good in ((0.15, True), (6.95, False)):

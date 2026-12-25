@@ -269,21 +269,21 @@ symbols:
     concept: copolymer
     volume: M1/09-two-monomers-at-once
     local: false
-  - latex: \mathrm{m}
+  - latex: m
     macro: ""
     meaning: "two neighbours in a chain with their groups on the same side; mm and mmmm for longer pieces"
     concept: tacticity
     volume: M1/11-metals-that-knit
-    local: false
-  - latex: \mathrm{r}
+    local: true
+  - latex: r
     macro: ""
     meaning: "two neighbours in a chain with their groups on opposite sides"
     concept: tacticity
     volume: M1/11-metals-that-knit
-    local: false
+    local: true
   - latex: \sigma
     macro: ""
-    meaning: "chance that a unit has the hand that the catalyst prefers"
+    meaning: "share of the units that have the side that the site takes when it makes no error"
     concept: tacticity
     volume: M1/11-metals-that-knit
     local: true

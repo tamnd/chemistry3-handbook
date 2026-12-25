@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure m1-11-turning-does-not-help from figs/M1/m1-11-turning-does-not-help.py, function turning_does_not_help; no label -->
-<metadata id="m3-figure">{"name": "m1-11-turning-does-not-help", "source": "figs/M1/m1-11-turning-does-not-help.py", "function": "turning_does_not_help", "labels": [], "sha256": "5b44ed8db0140b30d1be5cac65d6577c5e5b8a9cdf4cecc2fcb63b4b0d28d2d5", "kind": "drawing", "alt": "Two rows of wheels. In the upper row the wheel has chain, CH3 and H clockwise, and it is shown in three turned places. In the lower row the order is anticlockwise in all three places."}</metadata>
+<!-- figure m1-11-turning-does-not-help from figs/M1/m1-11-turning-does-not-help.py, function turning_does_not_help; fig:tac-turning -->
+<metadata id="m3-figure">{"name": "m1-11-turning-does-not-help", "source": "figs/M1/m1-11-turning-does-not-help.py", "function": "turning_does_not_help", "labels": ["fig:tac-turning"], "sha256": "5b44ed8db0140b30d1be5cac65d6577c5e5b8a9cdf4cecc2fcb63b4b0d28d2d5", "kind": "drawing", "alt": "Two rows of wheels. In the upper row the wheel has chain, CH3 and H clockwise, and it is shown in three turned places. In the lower row the order is anticlockwise in all three places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m1-11-helix-of-three from figs/M1/m1-11-helix-of-three.py, function helix_of_three; no label -->
-<metadata id="m3-figure">{"name": "m1-11-helix-of-three", "source": "figs/M1/m1-11-helix-of-three.py", "function": "helix_of_three", "labels": [], "sha256": "1379b620bca9036e00c397c5626d2a4a2fdfd84cbe8bbb2e64046a9e5105079b", "kind": "molecule-3d", "alt": "Left: a chain that winds, with large blue balls on its outside, and a mark of six and a half angstrom over three units. Right: the chain from its end is a triangle with a blue ball at each corner."}</metadata>
+<!-- figure m1-11-helix-of-three from figs/M1/m1-11-helix-of-three.py, function helix_of_three; fig:tac-helix -->
+<metadata id="m3-figure">{"name": "m1-11-helix-of-three", "source": "figs/M1/m1-11-helix-of-three.py", "function": "helix_of_three", "labels": ["fig:tac-helix"], "sha256": "1379b620bca9036e00c397c5626d2a4a2fdfd84cbe8bbb2e64046a9e5105079b", "kind": "molecule-3d", "alt": "Left: a chain that winds, with large blue balls on its outside, and a mark of six and a half angstrom over three units. Right: the chain from its end is a triangle with a blue ball at each corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

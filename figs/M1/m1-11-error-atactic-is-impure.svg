@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m1-11-error-atactic-is-impure from figs/M1/m1-11-error-atactic-is-impure.py, function error_atactic_is_impure; no label -->
-<metadata id="m3-figure">{"name": "m1-11-error-atactic-is-impure", "source": "figs/M1/m1-11-error-atactic-is-impure.py", "function": "error_atactic_is_impure", "labels": [], "sha256": "5ee20e50947daaf8ec322b7e117640c6484bc18644f517f6f1f11139cdfade68", "kind": "particles", "alt": "Two boxes. Left, with a green hook: four chains, all of the same units, with groups on both sides. Right, with a red cross: two chains with groups on one side between chains of open squares."}</metadata>
+<!-- figure m1-11-error-atactic-is-impure from figs/M1/m1-11-error-atactic-is-impure.py, function error_atactic_is_impure; fig:tac-error-impure -->
+<metadata id="m3-figure">{"name": "m1-11-error-atactic-is-impure", "source": "figs/M1/m1-11-error-atactic-is-impure.py", "function": "error_atactic_is_impure", "labels": ["fig:tac-error-impure"], "sha256": "5ee20e50947daaf8ec322b7e117640c6484bc18644f517f6f1f11139cdfade68", "kind": "particles", "alt": "Two boxes. Left, with a green hook: four chains, all of the same units, with groups on both sides. Right, with a red cross: two chains with groups on one side between chains of open squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

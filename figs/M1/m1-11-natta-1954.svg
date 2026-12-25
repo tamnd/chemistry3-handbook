@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m1-11-natta-1954 from figs/M1/m1-11-natta-1954.py, function natta_1954; no label -->
-<metadata id="m3-figure">{"name": "m1-11-natta-1954", "source": "figs/M1/m1-11-natta-1954.py", "function": "natta_1954", "labels": [], "sha256": "00e99262dc9293446fd8160a52037ba5ade2b0541750c7b201de420f7cf484f3", "kind": "story", "alt": "Three panels. Left: a lump with straight and tangled lines mixed. Middle: tangled lines in one dish and straight ones in another dish. Right: rows of spots on a dark ground with a mark of 6.5 angstrom."}</metadata>
+<!-- figure m1-11-natta-1954 from figs/M1/m1-11-natta-1954.py, function natta_1954; fig:tac-natta -->
+<metadata id="m3-figure">{"name": "m1-11-natta-1954", "source": "figs/M1/m1-11-natta-1954.py", "function": "natta_1954", "labels": ["fig:tac-natta"], "sha256": "00e99262dc9293446fd8160a52037ba5ade2b0541750c7b201de420f7cf484f3", "kind": "story", "alt": "Three panels. Left: a lump with straight and tangled lines mixed. Middle: tangled lines in one dish and straight ones in another dish. Right: rows of spots on a dark ground with a mark of 6.5 angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

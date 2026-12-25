@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-11-bush-and-thread from figs/M1/m1-11-bush-and-thread.py, function bush_and_thread; no label -->
-<metadata id="m3-figure">{"name": "m1-11-bush-and-thread", "source": "figs/M1/m1-11-bush-and-thread.py", "function": "bush_and_thread", "labels": [], "sha256": "3624ed211f5981bd9b44727449ef1f5a04be330f0d6feaca275c21fb3bbefcf9", "kind": "particles", "alt": "Left: chains with many side branches lie loosely with gaps. Right: straight chains without branches lie side by side in close rows."}</metadata>
+<!-- figure m1-11-bush-and-thread from figs/M1/m1-11-bush-and-thread.py, function bush_and_thread; fig:tac-bush-thread -->
+<metadata id="m3-figure">{"name": "m1-11-bush-and-thread", "source": "figs/M1/m1-11-bush-and-thread.py", "function": "bush_and_thread", "labels": ["fig:tac-bush-thread"], "sha256": "3624ed211f5981bd9b44727449ef1f5a04be330f0d6feaca275c21fb3bbefcf9", "kind": "particles", "alt": "Left: chains with many side branches lie loosely with gaps. Right: straight chains without branches lie side by side in close rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

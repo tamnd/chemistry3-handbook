@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure m1-11-three-chains-turn from figs/M1/m1-11-three-chains-turn.py, function three_chains_turn; no label -->
-<metadata id="m3-figure">{"name": "m1-11-three-chains-turn", "source": "figs/M1/m1-11-three-chains-turn.py", "function": "three_chains_turn", "labels": [], "sha256": "91eb9c07b06a07f0f4178971fcee4b51f5cfa6e45e678fcb0194dc7eb3f9a318", "kind": "molecule-3d", "alt": "Three chains of balls and sticks. On the upper one all large balls are on one side, on the middle one they change in turn, on the lower one there is no order."}</metadata>
+<!-- figure m1-11-three-chains-turn from figs/M1/m1-11-three-chains-turn.py, function three_chains_turn; fig:tac-three-chains-turn -->
+<metadata id="m3-figure">{"name": "m1-11-three-chains-turn", "source": "figs/M1/m1-11-three-chains-turn.py", "function": "three_chains_turn", "labels": ["fig:tac-three-chains-turn"], "sha256": "91eb9c07b06a07f0f4178971fcee4b51f5cfa6e45e678fcb0194dc7eb3f9a318", "kind": "molecule-3d", "alt": "Three chains of balls and sticks. On the upper one all large balls are on one side, on the middle one they change in turn, on the lower one there is no order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
