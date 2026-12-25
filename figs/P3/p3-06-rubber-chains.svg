@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p3-06-rubber-chains from figs/P3/p3-06-rubber-chains.py, function coils; fig:gib-rubber-chains -->
-<metadata id="m3-figure">{"name": "p3-06-rubber-chains", "source": "figs/P3/p3-06-rubber-chains.py", "function": "coils", "labels": ["fig:gib-rubber-chains"], "sha256": "98b07199553d1c029db1d6860193c20822410ae8141c1a48159e32569b54f095", "kind": "particles", "alt": "Left: seven wavy chains between knots that are close together, coiled in all directions. Right: the same chains between knots that are far apart, nearly straight and side by side. Two arrows pull at the ends."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-rubber-chains", "source": "figs/P3/p3-06-rubber-chains.py", "function": "coils", "labels": ["fig:gib-rubber-chains"], "sha256": "4a1bab6956554881ac9f5106a1acb3e070f145bbfff557c31d5ddb81e5323a48", "kind": "particles", "alt": "Left: seven wavy chains between knots that are close together, coiled in all directions. Right: the same chains between knots that are far apart, nearly straight and side by side. Two arrows pull at the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

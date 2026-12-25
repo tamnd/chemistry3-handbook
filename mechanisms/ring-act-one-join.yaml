@@ -1,0 +1,15 @@
+# First act of the ring of six: the enolate of cyclohexanone goes to the far end of but-3-en-2-one (move E).
+# Evidence: the general article on the Robinson annulation (en.wikipedia.org/wiki/Robinson_annulation), read. Arrows only: this record has no conditions.
+id: ring-act-one-join
+name: the enolate of cyclohexanone adds to but-3-en-2-one
+states:
+  - smiles: "[C:1]1([O-:11])=[CH:2][CH2:7][CH2:8][CH2:9][CH2:10]1.[CH2:3]=[CH:4][C:5](=[O:15])[CH3:6]"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.75, -1.15], 3: [1.45, 1.55], 4: [2.316, 1.05], 5: [3.182, 1.55], 15: [3.182, 2.55], 6: [4.05, 1.05]}
+    arrows:
+      - {from: 11, to: 1-11}
+      - {from: 1-2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-15, to: 15}
+    then: "<=>"
+  - smiles: "[C:1]1(=[O:11])[CH:2]([CH2:7][CH2:8][CH2:9][CH2:10]1)[CH2:3][CH:4]=[C:5]([O-:15])[CH3:6]"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.75, -1.15], 3: [0.866, 1], 4: [1.732, 0.5], 5: [2.598, 1], 15: [2.598, 2], 6: [3.464, 0.5]}

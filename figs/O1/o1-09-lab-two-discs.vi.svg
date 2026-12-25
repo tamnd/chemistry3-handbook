@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o1-09-lab-two-discs from figs/O1/o1-09-lab-two-discs.py, function two_discs; fig:eli-lab-discs -->
-<metadata id="m3-figure">{"name": "o1-09-lab-two-discs", "source": "figs/O1/o1-09-lab-two-discs.py", "function": "two_discs", "labels": ["fig:eli-lab-discs"], "sha256": "f672ab0716e1115c539f13c2d4cdcf2bcb03d58781da09bf3e3fba0b181e54ce", "kind": "drawing", "sidecar": "9e73fcee751d4aed1780b36515e3bac884b3b28fca3f19c9797d454fff7bb0e0", "alt": "Three drawings of paper circles. A large circle with the letters H, H and CH3 near its edge. A small circle with the letters Br, CH3 and H. The small circle on the large one: Br is at the top, and one H of the large circle stands at the bottom, opposite to it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-lab-two-discs", "source": "figs/O1/o1-09-lab-two-discs.py", "function": "two_discs", "labels": ["fig:eli-lab-discs"], "sha256": "1767a92b29272c5474815f5c3cc22436bf14fada2f070b3ddb4d65c76d81982f", "kind": "drawing", "sidecar": "9e73fcee751d4aed1780b36515e3bac884b3b28fca3f19c9797d454fff7bb0e0", "alt": "Three drawings of paper circles. A large circle with the letters H, H and CH3 near its edge. A small circle with the letters Br, CH3 and H. The small circle on the large one: Br is at the top, and one H of the large circle stands at the bottom, opposite to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

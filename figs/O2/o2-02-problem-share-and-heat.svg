@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.69pt" height="212.47pt" viewBox="0 0 343.69 212.47">
 <!-- figure o2-02-problem-share-and-heat from figs/O2/o2-02-problem-share-and-heat.py, function heat; fig:add-problem-heat -->
-<metadata id="m3-figure">{"name": "o2-02-problem-share-and-heat", "source": "figs/O2/o2-02-problem-share-and-heat.py", "function": "heat", "labels": ["fig:add-problem-heat"], "sha256": "cbd98e2cb11090770c8ee64f13f82bb4c7df876e5a6d03aa19e62aebed355492", "kind": "graph", "alt": "A graph with five points that go up and bend upward. The share of methanal with C=O is 0.063 % at 20 °C, 0.079 % at 25 °C, 0.144 % at 40 °C, 0.209 % at 50 °C and 0.296 % at 60 °C."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-problem-share-and-heat", "source": "figs/O2/o2-02-problem-share-and-heat.py", "function": "heat", "labels": ["fig:add-problem-heat"], "sha256": "f325ee2d33bde2791c75931b7d09f781cc3be841788b5ec3bb926157666e2b9f", "kind": "graph", "alt": "A graph with five points that go up and bend upward. The share of methanal with C=O is 0.063 % at 20 °C, 0.079 % at 25 °C, 0.144 % at 40 °C, 0.209 % at 50 °C and 0.296 % at 60 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

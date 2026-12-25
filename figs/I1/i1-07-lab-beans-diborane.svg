@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-07-lab-beans-diborane from figs/I1/i1-07-labs.py, function table; fig:bor-lab-beans -->
-<metadata id="m3-figure">{"name": "i1-07-lab-beans-diborane", "source": "figs/I1/i1-07-labs.py", "function": "table", "labels": ["fig:bor-lab-beans"], "sha256": "2ea3fb3f141f125ec09893eadb0fc08e274f9ab5c1975b7239fc8a9259577144", "kind": "drawing", "alt": "Two sheets of paper. Left, ethane: two circles C and six circles H with seven drawn links, and two beans on each link. Right, diborane before the trial: two circles B and nothing between them. At the edge six small loose papers with H and twelve beans in a heap."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-lab-beans-diborane", "source": "figs/I1/i1-07-labs.py", "function": "table", "labels": ["fig:bor-lab-beans"], "sha256": "c1d3dda2e16d2f8b747ad8ca7a897baedc16a767640c41be494ad70238147455", "kind": "drawing", "alt": "Two sheets of paper. Left, ethane: two circles C and six circles H with seven drawn links, and two beans on each link. Right, diborane before the trial: two circles B and nothing between them. At the edge six small loose papers with H and twelve beans in a heap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

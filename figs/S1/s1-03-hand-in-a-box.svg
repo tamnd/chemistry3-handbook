@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure s1-03-hand-in-a-box from figs/S1/s1-03-hand-in-a-box.py, function hand_in_a_box; fig:fee-hand-in-a-box -->
-<metadata id="m3-figure">{"name": "s1-03-hand-in-a-box", "source": "figs/S1/s1-03-hand-in-a-box.py", "function": "hand_in_a_box", "labels": ["fig:fee-hand-in-a-box"], "sha256": "39e87495f0f4bf8e91b83da22e14e6c734d81f3bc1155eb2a1dd939939c9da03", "kind": "drawing", "alt": "Sam stands behind a table. One hand of his is in a box of cardboard, under a violet towel that lies over the box. He looks up and wonders. The grandfather stands beside him and smiles. Teddy sits on the table and looks at the box."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-hand-in-a-box", "source": "figs/S1/s1-03-hand-in-a-box.py", "function": "hand_in_a_box", "labels": ["fig:fee-hand-in-a-box"], "sha256": "17108a94f13d508dd31a3e97feae40fc58ceded9bc9384e5374f7e61ad6e9286", "kind": "drawing", "alt": "Sam stands behind a table. One hand of his is in a box of cardboard, under a violet towel that lies over the box. He looks up and wonders. The grandfather stands beside him and smiles. Teddy sits on the table and looks at the box."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 261 132 L 317 132 L 317 224.64 L 261 224.64 Z M 261 132 "/>

@@ -579,7 +579,7 @@
     vi: phản ứng cộng liên hợp
   forms:
     en: [conjugate additions]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/02-near-or-far
   prerequisites: [enone]
 - id: enone
   term:
@@ -587,7 +587,7 @@
     vi: enone
   forms:
     en: [enones]
-  home: O2/08-conjugate-addition
+  home: O2/08-conjugate-addition/01-a-second-poor-carbon
   prerequisites: [conjugation, carbonyl-group]
 - id: electrophilic-aromatic-substitution
   term:
@@ -721,3 +721,285 @@
     en: [convergent plans]
   home: O2/15-the-second-map
   prerequisites: [disconnection]
+- id: isotopic-labelling
+  term:
+    en: isotopic labelling
+    vi: phương pháp đánh dấu đồng vị
+  home: O3/01-what-counts-as-evidence
+  prerequisites: [isotope]
+- id: crossover-experiment
+  term:
+    en: crossover experiment
+    vi: thí nghiệm trao đổi chéo
+  forms:
+    en: [crossover experiments, crossover test, crossover tests]
+  home: O3/01-what-counts-as-evidence
+  prerequisites: [isotopic-labelling, reaction-mechanism]
+- id: microscopic-reversibility
+  term:
+    en: microscopic reversibility
+    vi: tính thuận nghịch vi mô
+  forms:
+    en: [principle of microscopic reversibility]
+  home: O3/01-what-counts-as-evidence
+  prerequisites: [transition-state, chemical-equilibrium]
+- id: bond-dissociation-energy
+  term:
+    en: bond dissociation energy
+    vi: năng lượng phân li liên kết
+  forms:
+    en: [bond dissociation energies]
+  home: O3/02-bond-energies-and-strain/01-one-bond-or-the-mean
+  prerequisites: [bond-energy]
+- id: group-additivity
+  term:
+    en: group additivity
+    vi: tính cộng tính theo nhóm
+  forms:
+    en: [group values]
+  home: O3/02-bond-energies-and-strain/02-a-molecule-from-groups
+  prerequisites: [enthalpy-of-formation]
+- id: stereoelectronic-effect
+  term:
+    en: stereoelectronic effect
+    vi: hiệu ứng lập thể electron
+  forms:
+    en: [stereoelectronic effects]
+  home: O3/03-conformation-and-hyperconjugation
+  prerequisites: [hyperconjugation, conformation]
+- id: leveling-effect
+  term:
+    en: levelling effect
+    vi: hiệu ứng san bằng của dung môi
+  forms:
+    en: [levelling]
+  home: O3/04-acidity-in-any-solvent
+  prerequisites: [acid-constant]
+- id: acidity-function
+  term:
+    en: acidity function
+    vi: hàm acid
+  forms:
+    en: [acidity functions]
+  home: O3/04-acidity-in-any-solvent
+  prerequisites: [acid-constant, ph]
+- id: superacid
+  term:
+    en: superacid
+    vi: siêu acid
+  forms:
+    en: [superacids]
+  home: O3/04-acidity-in-any-solvent
+  prerequisites: [acidity-function]
+- id: gas-phase-acidity
+  term:
+    en: gas-phase acidity
+    vi: độ acid trong pha khí
+  forms:
+    en: [gas-phase acidities]
+  home: O3/04-acidity-in-any-solvent
+  prerequisites: [acid-constant, enthalpy-of-formation]
+- id: saturation-kinetics
+  term:
+    en: saturation kinetics
+    vi: động học bão hoà
+  home: O3/05-rate-laws-and-hidden-steps
+  prerequisites: [pre-equilibrium, rate-law]
+- id: common-ion-rate-depression
+  term:
+    en: common ion rate depression
+    vi: sự giảm tốc độ do ion chung
+  forms:
+    en: [common ion effect on the rate]
+  home: O3/05-rate-laws-and-hidden-steps
+  prerequisites: [steady-state-approximation, carbocation]
+- id: volume-of-activation
+  term:
+    en: volume of activation
+    vi: thể tích hoạt hoá
+  forms:
+    en: [volumes of activation]
+  home: O3/06-transition-states
+  prerequisites: [transition-state]
+- id: more-o-ferrall-jencks-diagram
+  term:
+    en: "More O'Ferrall-Jencks diagram"
+    vi: "giản đồ More O'Ferrall-Jencks"
+  forms:
+    en: ["More O'Ferrall-Jencks diagrams"]
+  home: O3/06-transition-states
+  prerequisites: [transition-state, hammond-postulate]
+- id: linear-free-energy-relation
+  term:
+    en: linear free-energy relation
+    vi: quan hệ tuyến tính năng lượng tự do
+  forms:
+    en: [linear free-energy relations]
+  home: O3/07-the-hammett-equation
+  prerequisites: [gibbs-energy, rate-constant]
+- id: hammett-equation
+  term:
+    en: Hammett equation
+    vi: phương trình Hammett
+  forms:
+    en: ["Hammett's equation"]
+  home: O3/07-the-hammett-equation
+  prerequisites: [linear-free-energy-relation]
+- id: substituent-constant
+  term:
+    en: substituent constant
+    vi: hằng số nhóm thế
+  forms:
+    en: [substituent constants]
+  home: O3/07-the-hammett-equation
+  prerequisites: [hammett-equation, acid-constant]
+- id: reaction-constant
+  term:
+    en: reaction constant
+    vi: hằng số phản ứng
+  forms:
+    en: [reaction constants]
+  home: O3/07-the-hammett-equation
+  prerequisites: [hammett-equation]
+- id: primary-isotope-effect
+  term:
+    en: primary isotope effect
+    vi: hiệu ứng đồng vị bậc một
+  forms:
+    en: [primary isotope effects]
+  home: O3/08-isotopes-as-spies
+  prerequisites: [isotope-effect, zero-point-energy]
+- id: secondary-isotope-effect
+  term:
+    en: secondary isotope effect
+    vi: hiệu ứng đồng vị bậc hai
+  forms:
+    en: [secondary isotope effects]
+  home: O3/08-isotopes-as-spies
+  prerequisites: [isotope-effect]
+- id: solvent-isotope-effect
+  term:
+    en: solvent isotope effect
+    vi: hiệu ứng đồng vị của dung môi
+  forms:
+    en: [solvent isotope effects]
+  home: O3/08-isotopes-as-spies
+  prerequisites: [isotope-effect]
+- id: natural-abundance-isotope-effect
+  term:
+    en: isotope effect at natural abundance
+    vi: hiệu ứng đồng vị ở độ phổ biến tự nhiên
+  forms:
+    en: [isotope effects at natural abundance]
+  home: O3/08-isotopes-as-spies
+  prerequisites: [isotope-effect, isotopic-abundance]
+- id: curtin-hammett-principle
+  term:
+    en: Curtin-Hammett principle
+    vi: nguyên lí Curtin-Hammett
+  home: O3/09-the-curtin-hammett-principle
+  prerequisites: [conformer, transition-state]
+- id: nucleophilicity
+  term:
+    en: nucleophilicity
+    vi: tính nucleophile
+  home: O3/10-nucleophiles-on-one-scale
+  prerequisites: [nucleophile, rate-constant]
+- id: electrophilicity
+  term:
+    en: electrophilicity
+    vi: tính electrophile
+  home: O3/10-nucleophiles-on-one-scale
+  prerequisites: [electrophile, rate-constant]
+- id: mayr-equation
+  term:
+    en: Mayr equation
+    vi: phương trình Mayr
+  forms:
+    en: ["Mayr's equation"]
+  home: O3/10-nucleophiles-on-one-scale
+  prerequisites: [nucleophilicity, electrophilicity]
+- id: ion-pair
+  term:
+    en: ion pair
+    vi: cặp ion
+  forms:
+    en: [ion pairs]
+  home: O3/11-solvents-and-ion-pairs
+  prerequisites: [carbocation]
+- id: ionizing-power
+  term:
+    en: ionising power
+    vi: khả năng ion hoá của dung môi
+  forms:
+    en: [ionising power of a solvent]
+  home: O3/11-solvents-and-ion-pairs
+  prerequisites: [solvolysis]
+- id: specific-acid-catalysis
+  term:
+    en: specific acid catalysis
+    vi: xúc tác acid đặc trưng
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  prerequisites: [catalyst, ph]
+- id: general-acid-catalysis
+  term:
+    en: general acid catalysis
+    vi: xúc tác acid tổng quát
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  prerequisites: [specific-acid-catalysis]
+- id: bronsted-relation
+  term:
+    en: Brønsted relation
+    vi: hệ thức Brønsted
+  forms:
+    en: [Brønsted plot, Brønsted plots]
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  prerequisites: [general-acid-catalysis, linear-free-energy-relation]
+- id: effective-molarity
+  term:
+    en: effective molarity
+    vi: nồng độ mol hiệu dụng
+  forms:
+    en: [effective molarities]
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  prerequisites: [rate-constant]
+- id: neighbouring-group-participation
+  term:
+    en: neighbouring group participation
+    vi: sự tham gia của nhóm lân cận
+  forms:
+    en: [help of a neighbouring group]
+  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  prerequisites: [nucleophilic-substitution, effective-molarity]
+- id: potential-energy-surface
+  term:
+    en: potential energy surface
+    vi: bề mặt thế năng
+  forms:
+    en: [potential energy surfaces]
+  home: O3/13-dynamics-beyond-the-hill
+  prerequisites: [potential-energy-curve, transition-state]
+- id: reaction-trajectory
+  term:
+    en: trajectory of a reaction
+    vi: quỹ đạo của phản ứng
+  forms:
+    en: [trajectories of a reaction]
+  home: O3/13-dynamics-beyond-the-hill
+  prerequisites: [potential-energy-surface]
+- id: reaction-path-bifurcation
+  term:
+    en: bifurcation of a reaction path
+    vi: sự phân nhánh của đường phản ứng
+  forms:
+    en: [fork after the pass]
+  home: O3/13-dynamics-beyond-the-hill
+  prerequisites: [reaction-trajectory]
+- id: nonclassical-ion
+  term:
+    en: nonclassical ion
+    vi: ion phi cổ điển
+  forms:
+    en: [nonclassical ions]
+  home: O3/14-a-case-in-full
+  prerequisites: [carbocation]
