@@ -29,13 +29,13 @@ say:
     vi: "Kim loại có chín đám mây, các phối tử có sáu. Chưa có gì gặp nhau."
   round:
     en: "Step 1. The s cloud and the three p clouds meet their partners. Four levels go down, four go up."
-    vi: "Bước 1. Đám mây s và ba đám mây p gặp bạn của mình. Bốn mức đi xuống, bốn mức đi lên."
+    vi: "Bước 1. Đám mây s và ba đám mây p gặp bạn ghép. Bốn mức đi xuống, bốn mức đi lên."
   aims:
     en: "Step 2. The two d clouds that aim at ligands meet the last two sums. Two levels go down, two go up."
-    vi: "Bước 2. Hai đám mây d hướng vào phối tử gặp hai tổng cuối cùng. Hai mức đi xuống, hai mức đi lên."
+    vi: "Bước 2. Hai đám mây d hướng vào phối tử gặp hai tổ hợp cuối cùng. Hai mức đi xuống, hai mức đi lên."
   whole:
     en: "Step 3. Three d clouds find no partner and stay where they are. The d electrons of the metal go in on top."
-    vi: "Bước 3. Ba đám mây d không có bạn và ở nguyên chỗ. Các electron d của kim loại vào ở phía trên."
+    vi: "Bước 3. Ba đám mây d không có bạn ghép và ở nguyên chỗ. Các electron d của kim loại vào phía trên."
 checks:
   - in: {step: 0, d: 3}
     out: {levels: 0, electrons: 0, say: apart}
