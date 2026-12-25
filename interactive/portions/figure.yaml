@@ -34,8 +34,8 @@ say:
     vi: "Mỗi lần chia thêm lại giúp ít hơn. Dù chia bao nhiêu phần, cũng không xuống dưới mức sàn được."
 checks:
   - in: {much: 5, n: 1}
-    out: {left: 40.0, floor: 22.31301601, say: one}
+    out: {left: 40.0, floor: 22.313016014842983, say: one}
   - in: {much: 5, n: 3}
-    out: {left: 29.62962963, floor: 22.31301601, say: few}
+    out: {left: 29.62962962962963, floor: 22.313016014842983, say: few}
   - in: {much: 12, n: 10}
-    out: {left: 4.61966961, floor: 2.73237224, say: many}
+    out: {left: 4.6196696051910475, floor: 2.732372244729257, say: many}
