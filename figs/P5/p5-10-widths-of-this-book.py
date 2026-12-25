@@ -12,7 +12,7 @@ def e(v):
     return rf"${v:.0f} \times 10^{{-{k}}}$" if k > 3 else None
 
 
-ROWS = (("HCl, shaking in empty space", width_of_life(0.026), "life", LIFE), ("CO, turning, in a cold cloud, 10 K", width_of_motion(3.845, 27.995, 10), "motion", FLY),
+ROWS = (("HCl, shaking, at rest", width_of_life(0.026), "life", LIFE), ("CO, turning, in a cold cloud, 10 K", width_of_motion(3.845, 27.995, 10), "motion", FLY),
         ("CO, turning, thin gas, 298 K", width_of_motion(3.845, 27.995), "motion", FLY), (r"CO$_2$, shaking, thin gas", width_of_motion(2349, 43.99), "motion", FLY),
         ("CO, shaking, thin gas", width_of_motion(2143, 27.995), "motion", FLY), (r"CH$_4$, shaking, thin gas", width_of_motion(3019, 16.03), "motion", FLY),
         ("iodine, electron, thin gas", width_of_motion(18800, 253.8), "motion", FLY), ("sodium, yellow, 2000 K", width_of_motion(16973.37, 22.99, 2000), "motion", FLY),
@@ -23,7 +23,7 @@ assert VALUES == sorted(VALUES) and len(ROWS) == 12
 
 
 @figure("p5-10-widths-of-this-book", size=(FULL, H), kind="drawing",
-        alt="A table with twelve lines from narrow to wide. Hydrogen chloride in empty space, two ten-billionths of a wave per centimetre, by its life. Carbon monoxide that turns, two millionths in a cloud of 10 kelvin and nine millionths at 298 kelvin, by motion. Shaking lines of thin gases, 0.004 to 0.009, by motion. Iodine 0.015 and sodium in a flame 0.11, by motion. Carbon monoxide at normal pressure 0.13, measured, by meetings. An electron line of carbon monoxide 0.15, by motion. A state of one picosecond 5.3, by its life. A swing pushed every tenth of a picosecond 106, by meetings.")
+        alt="A table with twelve lines from narrow to wide. Hydrogen chloride at rest, two ten-billionths of a wave per centimetre, by its life. Carbon monoxide that turns, two millionths in a cloud of 10 kelvin and nine millionths at 298 kelvin, by motion. Shaking lines of thin gases, 0.004 to 0.009, by motion. Iodine 0.015 and sodium in a flame 0.11, by motion. Carbon monoxide at normal pressure 0.13, measured, by meetings. An electron line of carbon monoxide 0.15, by motion. A state of one picosecond 5.3, by its life. A swing pushed every tenth of a picosecond 106, by meetings.")
 def draw(c):
     page(c, FULL, H)
     rows = [["the line", "width, cm⁻¹", "what wins"]]

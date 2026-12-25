@@ -46,7 +46,7 @@ The tubes B and C have wide feet, so the second gas is there. The width in A and
 *What is true?* The program had 1, 1, 2 and 20 units of gas in the tubes. Now compare.
 
 - *Heights.* They say 0.76 for B, where 1 is right, and 1.5 for C, where 2 is right. The second gas has pressed the lines down.
-- *Areas.* They say 1.07 and 2.12. The error of a few percent comes from tube A. Its line is thin and rather black in the middle for a sharp eye, 0.18, and the blunt machine has lost a tenth of its area.
+- *Areas.* They say 1.07 and 2.12. The error of a few percent comes from tube A. Its line is thin, and for a sharp eye a third of the light is already gone in the middle (0.18), and the blunt machine has lost a tenth of its area.
 - *Tube D.* Both numbers are wrong, and by the same factor of nearly three. D has 20 times as much gas, and nothing in the table says so.
 
 What has happened in D? Its line is thin, and with a sharp machine its height would be 3.2. In the middle only one part in 1500 of the light gets through. The line is black, and more gas makes it blacker, which nobody can see. The blunt machine hides even this. It shows an innocent hill of 0.14 with nearly the same shape as that of A (@fig:wid-data-tubes).

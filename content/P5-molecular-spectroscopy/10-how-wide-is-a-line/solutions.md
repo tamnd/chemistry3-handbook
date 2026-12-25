@@ -56,7 +56,7 @@ At least 10 ps. A thinner gas shows if the width belongs to the state.
 
 ::: solution exr:wid-life-from-a-width
 1. *(a)* $5.3/0.53 = 10$, so 10 ps.
-2. *(b)* The life is at least 10 ps. At normal pressure the meetings by themselves make a few tenths of a wavenumber, so most of the width may be theirs.
+2. *(b)* The life is at least 10 ps. At normal pressure the meetings make one or two tenths of a wavenumber in carbon monoxide. For another gas we do not know the number, so a good part of the width may be theirs, and the true life is then longer.
 3. *(c)* The same line at a much lower pressure. If the width stays, it belongs to the state. If it falls, it belonged to the meetings.
 :::
 
@@ -90,7 +90,7 @@ Near 22 times the normal pressure.
 ::: solution exr:wid-teeth-melt
 1. *(a)* The distance is 3.63 cm⁻¹, and the mean width is 0.163 cm⁻¹ for each atmosphere. So 3.63/0.163 = 22 times the normal pressure.
 2. *(b)* At a tenth: clean teeth with feet that nearly touch. At this pressure: a wavy hill. At three times this pressure: one smooth hill without teeth.
-3. *(c)* The place of the hill and its area are left, so you still know which bond shakes and how many molecules there are. The distance of the teeth is lost, and with it the length of the bond.
+3. *(c)* The place of the hill and its area are left, so you still know which bond shakes and how many molecules there are. The distance of the teeth is lost, and with it the *exact* length of the bond.
 4. *(d)* The rule was measured up to a little more than the normal pressure. At twenty times as much the molecules are so close that meetings overlap. Neighbouring lines also begin to work together, and then the feet of a comb do not simply add up.
 :::
 

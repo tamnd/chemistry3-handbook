@@ -6,7 +6,7 @@ title: Molecules That Meet
 
 Back to the glass. A finger did not change its tone. It made the ringing short, and that made the tone broad.
 
-In a gas the finger is another molecule. While a molecule takes light, its charge swings in step with the wave. Then somebody flies by, close enough to push. After the push the molecule still swings, and it still has its energy. But it has lost its *step*: it swings on from some other place in its round (@fig:wid-meeting). For the light this is as bad as a stop. The wave before the push and the wave after it do not fit together, so each piece counts as a short wave of its own. And a short wave is wide.
+In a gas the finger is another molecule. While a molecule takes light, its charge swings in step with the wave. Then somebody flies by, close enough to push. After the push the molecule still shakes. But the push has thrown its swing out of *step*, so that it goes on from some other place in its round, or it has changed the turning of the molecule (@fig:wid-meeting). Either way the old wave has ended. For the light this is as bad as a stop. The wave before the push and the wave after it do not fit together, so each piece counts as a short wave of its own. And a short wave is wide.
 
 ::: figure fig:wid-meeting {fig=p5-10-meeting-cuts-the-wave width=1}
 A molecule in a gas, and below it the swing of its charge. Each meeting throws the swing out of step. The pieces between the meetings are short waves. Drawn, with invented times.
@@ -49,7 +49,7 @@ a bit more than a tenth of the normal pressure. For the line at 2143 cm⁻¹ the
 ::: example ex:wid-one-atmosphere (How long does a molecule keep its step?)
 The line has 0.130 cm⁻¹ at normal pressure. How long is one piece of the wave?
 
-**Solution.** The meetings end the *swing* and not the energy. So we take the life of the swing from @eq:wid-life:
+**Solution.** The meetings end the *swing*, and most of them leave the energy of the shaking where it is. So we take the life of the swing from @eq:wid-life:
 $$ \tau_\mathrm{s} = \frac{1}{\pi c\,\Gamma} = \frac{1}{\pi\times2.998\times10^{10}\ \mathrm{cm/s}\times0.130\ \mathrm{cm^{-1}}} = 82\ \mathrm{ps}. $$
 In 82 ps the molecule turns about seventy times and shakes more than five thousand times. Then it loses its step.
 

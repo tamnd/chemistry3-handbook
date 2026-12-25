@@ -19,7 +19,7 @@ A line is 0.13 cm⁻¹ wide, and its middle takes 90 percent of the light. The a
 
 **Solution.** This needs a sum over the window at each place, and a small program does it. The result: the machine shows a height of 0.40 and a width of 0.31 cm⁻¹. The area is 0.82 of the true one.
 
-*So the height lost 60 percent and the area only 18.* Why did the area lose anything? Because the window mixes *light* and not absorbance. In the middle, where nearly everything is black, a small part of the bright ground slips into the window, and it weighs more than it should. For a weak line this does no harm. If the true height is 0.1, the area comes out right within 2 percent, although the height still drops to a half.
+*So the height lost 60 percent and the area only 18.* Why did the area lose anything? Because the window mixes *light* and not absorbance. In the middle, where nearly everything is black, a small part of the bright ground slips into the window, and it weighs more than it should. For a weak line this does no harm. If the true height is 0.1, the area comes out right to about 2 percent, although the height still drops to a half.
 :::
 
 The laboratory of 2002 saw this too. The same gas, the same tube, three ways to look [@gilbert2002, page 1]:
