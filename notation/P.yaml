@@ -36,6 +36,10 @@ conventions:
   - "In P7 the current of one electrode is positive for an oxidation: positive charge goes from the metal into the solution. The current of a whole cell that works has no sign, and the text says its direction in words."
   - "In P7 the anode is the electrode of the oxidation and the cathode the electrode of the reduction. The two names say nothing about plus and minus."
   - "In P7 a measured value is a filled dot, a computed value is a line, and an invented value is an open ring with the word \"invented\"."
+  - "In P5 a line is a difference of two states. The upper state stands first in \\mu_{ul} and A_{ul} and in the name of a line that joins two electronic states, and an arrow shows the way that the molecule goes."
+  - "In P5 a line of a band has the number of its lower state: R(2) goes from J = 2 to 3, and P(2) from J = 2 to 1."
+  - "In P5 the tilde says \"divided by hc\" and is never left out. A number in 1/cm is a wavenumber, and the word energy stands beside it only with the word wavenumber."
+  - "In P5 a place of a line is measured, with its source, or calculated from constants with their source. A calculated band has the words \"calculated from\" in its caption and is never called a measured spectrum."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -1219,6 +1223,326 @@ symbols:
     concept: ""
     volume: P4/14-back-and-forth
     local: true
+  # P5 Molecular Spectroscopy
+  - latex: \tilde\nu
+    macro: ""
+    meaning: "wavenumber, the waves in one centimetre"
+    concept: wavenumber
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: \tilde G(v)
+    macro: ""
+    meaning: "energy of a shaking state divided by hc"
+    concept: term-value
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: \tilde F(J)
+    macro: ""
+    meaning: "energy of a turning state divided by hc"
+    concept: term-value
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: E_\mathrm{upper}
+    macro: ""
+    meaning: "energy of the upper state of a line; the index u is the short form"
+    concept: energy-level
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: E_\mathrm{lower}
+    macro: ""
+    meaning: "energy of the lower state of a line; the index l is the short form"
+    concept: energy-level
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: I_0
+    macro: ""
+    meaning: "light before the gas"
+    concept: absorbance
+    volume: P5
+    local: true
+  - latex: I
+    macro: ""
+    meaning: "light behind the gas; the share that passes is I/I_0 and has no letter"
+    concept: absorbance
+    volume: P5
+    local: true
+  - latex: A
+    macro: ""
+    meaning: "absorbance, never with an index"
+    concept: absorbance
+    volume: P5
+    local: true
+  - latex: A_{ul}
+    macro: ""
+    meaning: "how often a lifted molecule falls by itself in a second, the coefficient of Einstein"
+    concept: spontaneous-emission
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: "cross section of one molecule for light; a mirror plane in F7"
+    concept: absorption-cross-section
+    volume: P5
+    local: true
+  - latex: \varepsilon
+    macro: ""
+    meaning: "molar absorption coefficient"
+    concept: beer-lambert-law
+    volume: P5
+    local: true
+  - latex: N/V
+    macro: ""
+    meaning: "number of molecules in one unit of volume"
+    concept: ""
+    volume: P5
+    local: true
+  - latex: \ell
+    macro: ""
+    meaning: "way of the light through the gas"
+    concept: ""
+    volume: P5
+    local: true
+  - latex: k
+    macro: ""
+    meaning: "Boltzmann constant beside T, and the stiffness of a bond everywhere else"
+    concept: ""
+    volume: P5
+    local: true
+  - latex: \mu_{ul}
+    macro: ""
+    meaning: "transition dipole of a line, with the upper state first"
+    concept: transition-dipole
+    volume: P5/02-who-may-jump
+    local: false
+  - latex: \boldsymbol\mu_{fi}
+    macro: ""
+    meaning: "transition dipole between a first state i and a final state f"
+    concept: transition-dipole
+    volume: P5/02-who-may-jump
+    local: false
+  - latex: \mu
+    macro: ""
+    meaning: "dipole moment, in debye; the reduced mass is m_r"
+    concept: dipole-moment
+    volume: P5
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: "life of a state, after which a share of 1/e is left"
+    concept: spontaneous-emission
+    volume: P5
+    local: true
+  - latex: m_\mathrm{r}
+    macro: ""
+    meaning: "reduced mass of two nuclei"
+    concept: reduced-mass
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: R
+    macro: ""
+    meaning: "bond length; the gas constant does not come in"
+    concept: bond-length
+    volume: P5
+    local: true
+  - latex: R_\mathrm{e}
+    macro: ""
+    meaning: "bond length at the floor of the valley"
+    concept: potential-energy-curve
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: R_0
+    macro: ""
+    meaning: "bond length as a mean of the lowest state"
+    concept: rotational-constant
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: J
+    macro: ""
+    meaning: "number of the turning state"
+    concept: rigid-rotor
+    volume: P5
+    local: true
+  - latex: K
+    macro: ""
+    meaning: "share of the turn around the axis of a symmetric top, as a number"
+    concept: symmetric-top
+    volume: P5/03-the-spinning-stick
+    local: true
+  - latex: \tilde B
+    macro: ""
+    meaning: "rotational constant as a wavenumber; B without the tilde is in hertz"
+    concept: rotational-constant
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: \tilde B_v
+    macro: ""
+    meaning: "rotational constant in the state v"
+    concept: rotational-constant
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: \tilde B_\mathrm{e}
+    macro: ""
+    meaning: "rotational constant at the floor of the valley"
+    concept: rotational-constant
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: \tilde D
+    macro: ""
+    meaning: "stretching constant of a turning molecule, never the depth of a valley"
+    concept: centrifugal-distortion
+    volume: P5/03-the-spinning-stick
+    local: false
+  - latex: v
+    macro: ""
+    meaning: "number of the shaking state; a speed is a word or v_\\mathrm{speed}"
+    concept: harmonic-oscillator
+    volume: P5
+    local: true
+  - latex: \tilde\nu_0
+    macro: ""
+    meaning: "place of a band without its turning, the band origin"
+    concept: band-branch
+    volume: P5/04-the-shaking-spring
+    local: false
+  - latex: \tilde\omega_\mathrm{e}
+    macro: ""
+    meaning: "first constant of a real spring"
+    concept: morse-curve
+    volume: P5/04-the-shaking-spring
+    local: false
+  - latex: \tilde\omega_\mathrm{e}x_\mathrm{e}
+    macro: ""
+    meaning: "second constant of a real spring, one sign"
+    concept: morse-curve
+    volume: P5/04-the-shaking-spring
+    local: false
+  - latex: D_\mathrm{e}
+    macro: ""
+    meaning: "depth of a valley from its floor"
+    concept: potential-energy-curve
+    volume: P5/04-the-shaking-spring
+    local: false
+  - latex: D_0
+    macro: ""
+    meaning: "depth of a valley from the lowest state"
+    concept: bond-energy
+    volume: P5/04-the-shaking-spring
+    local: false
+  - latex: \tilde\alpha_\mathrm{e}
+    macro: ""
+    meaning: "what one step of the shaking takes from the rotational constant"
+    concept: rotation-vibration-coupling
+    volume: P5/05-shake-and-spin-together
+    local: false
+  - latex: \mathrm{P}
+    macro: ""
+    meaning: "branch in which J goes down by one"
+    concept: band-branch
+    volume: P5/05-shake-and-spin-together
+    local: false
+  - latex: \mathrm{Q}
+    macro: ""
+    meaning: "branch in which J stays"
+    concept: band-branch
+    volume: P5/05-shake-and-spin-together
+    local: false
+  - latex: \mathrm{R}
+    macro: ""
+    meaning: "branch in which J goes up by one"
+    concept: band-branch
+    volume: P5/05-shake-and-spin-together
+    local: false
+  - latex: \nu_1
+    macro: ""
+    meaning: "name of a dance of a molecule, with its number; as a name it has no tilde"
+    concept: normal-mode
+    volume: P5/06-many-atoms-many-dances
+    local: true
+  - latex: \mathbf{F}
+    macro: ""
+    meaning: "table of the springs"
+    concept: normal-mode
+    volume: P5/06-many-atoms-many-dances
+    local: true
+  - latex: \mathbf{M}
+    macro: ""
+    meaning: "table of the masses"
+    concept: normal-mode
+    volume: P5/06-many-atoms-many-dances
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "coupling of two states, half of their smallest distance"
+    concept: vibrational-coupling
+    volume: P5/06-many-atoms-many-dances
+    local: true
+  - latex: \alpha
+    macro: ""
+    meaning: "polarizability"
+    concept: polarizability
+    volume: P5/07-the-light-that-comes-back-changed
+    local: true
+  - latex: \Delta\tilde\nu
+    macro: ""
+    meaning: "Raman shift, lamp minus light that comes back"
+    concept: raman-scattering
+    volume: P5/07-the-light-that-comes-back-changed
+    local: false
+  - latex: \langle v'\mid v''\rangle
+    macro: ""
+    meaning: "overlap of two clouds of the nuclei; one stroke is the upper state, two strokes the lower one"
+    concept: franck-condon-principle
+    volume: P5/08-frozen-nuclei
+    local: false
+  - latex: \bar v
+    macro: ""
+    meaning: "mean number of steps after a vertical jump; many books write S"
+    concept: vibrational-progression
+    volume: P5/08-frozen-nuclei
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "oscillator strength"
+    concept: oscillator-strength
+    volume: P5/09-why-are-things-coloured
+    local: true
+  - latex: \Gamma
+    macro: ""
+    meaning: "full width of a line at half of its height; a symmetry species in F7"
+    concept: line-width
+    volume: P5/10-how-wide-is-a-line
+    local: false
+  - latex: \Gamma_\mathrm{D}
+    macro: ""
+    meaning: "part of the width that comes from motion"
+    concept: doppler-broadening
+    volume: P5/10-how-wide-is-a-line
+    local: false
+  - latex: E_\mathrm{kin}
+    macro: ""
+    meaning: "energy of motion of an electron that leaves"
+    concept: photoelectron-spectrum
+    volume: P5/11-knocking-electrons-out
+    local: false
+  - latex: \delta
+    macro: ""
+    meaning: "difference of the two ways in the machine, twice the way of the mirror"
+    concept: interferogram
+    volume: P5/12-inside-the-instrument
+    local: true
+  - latex: \delta_\mathrm{max}
+    macro: ""
+    meaning: "largest difference of the two ways"
+    concept: spectral-resolution
+    volume: P5/12-inside-the-instrument
+    local: false
+  - latex: \tau_{\tilde\nu}
+    macro: ""
+    meaning: "optical depth at one wavenumber, always with the index"
+    concept: optical-depth
+    volume: P5/13-air-and-stars
+    local: false
+
   # P6 Statistical Thermodynamics
   - latex: W
     macro: ""
