@@ -17,7 +17,7 @@ def error(c):
         c.segment(f(50, 0), f(50, 5), color=GREY, width=1.1, dash="dashed")
         words(c, x0 - 0.1, 5.65, "chains, percent", pos="right")
         words(c, *f(150, 4.45), title, pos="left", colour=ink)
-        words(c, *f(54, 0.35) if ink == WRONG else f(54, 2.2), "mean", pos="right", colour=GREY)
+        words(c, *(f(46, 4.45) if ink == WRONG else f(54, 2.2)), "mean", pos="left" if ink == WRONG else "right", colour=GREY)
     cross(c, 5.8, 4.0, 0.2, WRONG)
     share = sum(num(0.98, x) for x in range(45, 56))
     assert round(100 * share) == 8 and round(100 * (1 - 0.98 ** 10)) == 18

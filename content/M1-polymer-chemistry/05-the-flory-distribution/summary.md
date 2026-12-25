@@ -11,7 +11,7 @@ From one chance to a crowd: the question at each unit, the two curves and the tw
 1. A row of digits with a cut after each 9 is a sample of chains with $p = 0.9$ (@sec:flr-chain-from-digits).
 2. A chain of $x$ units needs $x - 1$ links and one end. Multiply their chances, and you have its share (@der:flr-chance-of-x).
 3. The share of the chains falls from the first unit on. The most frequent length is one unit, at each conversion.
-4. On a logarithmic scale the shares lie on a straight line, and its slope gives $p$ (@eq:flr-log-line).
+4. On a logarithmic scale the shares lie on a straight line, and its slope gives $p$, @eq:flr-log-line.
 5. The share of the mass is the share of the chains times the length, divided by the mean (@der:flr-mass-share).
 6. The most mass is in chains near the number average (@law:flr-top-of-the-mass).
 7. One third of the chains is longer than the mean, and it owns three quarters of the mass.

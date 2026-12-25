@@ -13,7 +13,7 @@ def strokes(c, x, y, n, ink):
     return x + n * STEP
 
 
-@figure("m1-05-pieces-are-exchanged", size=(FULL, 2.45), kind="reaction",
+@figure("m1-05-pieces-are-exchanged", size=(FULL, 2.45), kind="particles",
         alt="Top: a chain of ten strokes in one colour, and below it a chain of five strokes in another colour with an open end. An arrow goes from the open end to the link after the fourth stroke of the long chain. Bottom: a chain of four strokes with an open end, and a chain of eleven strokes, five in the second colour and six in the first one.")
 def swap(c):
     page(c, FULL, 2.45)

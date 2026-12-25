@@ -37,7 +37,7 @@ def hills(chains):
         alt="The share of the mass in percent against the length from 0 to 300 units. At the start two narrow hills stand at 30 and at 90 units. After one exchange for every two chains they are low, and mass has gone between and beside them. After eight exchanges for each chain the dots lie on the curve of the law with its top at 60 units.")
 def two(c):
     page(c, FULL, 3.0)
-    f = graph(c, (0, 300), (0, 4), (1.2, 1.25, 12.6, 6.7), range(0, 301, 30), range(5), "length, units", "share of the mass, percent")
+    f = graph(c, (0, 300), (0, 5), (1.2, 1.25, 12.6, 6.7), range(0, 301, 30), range(6), "length, units", "share of the mass, percent")
     dice = random.Random(8)
     chains = [max(1, round(dice.gauss(30 if k % 2 else 90, 6))) for k in range(CHAINS)]
     mean = sum(chains) / CHAINS
@@ -53,6 +53,6 @@ def two(c):
     for x, y in hills(chains):
         if x < 300:
             c.circle(f(x, y), 0.06, fill=THREE, color=None)
-    words(c, *f(103, 2.5), "start: 30 and 90 units", pos="right", colour=GREY)
-    words(c, *f(103, 2.05), "one exchange for two chains", pos="right", colour=TWO)
-    words(c, *f(103, 1.6), "dots: eight for each chain; line: the law", pos="right", colour=ONE)
+    words(c, *f(110, 3.4), "start: 30 and 90 units", pos="right", colour=GREY)
+    words(c, *f(110, 2.85), "one exchange for two chains", pos="right", colour=TWO)
+    words(c, *f(110, 2.3), "dots: eight for each chain; line: the law", pos="right", colour=ONE)

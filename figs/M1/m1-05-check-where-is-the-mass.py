@@ -10,6 +10,6 @@ from chb.figlib import FULL, figure
 def where(c):
     page(c, FULL, 2.7)
     f = graph(c, (0, 300), (0, 2), (1.2, 1.25, 12.6, 5.95), range(0, 301, 20), [0, 0.5, 1, 1.5, 2], "length, units", "share of the mass, percent")
-    for name, p, x, y, (_, colour, dash) in (("U", 0.95, 32, 1.8, CASES[0]), ("V", 0.975, 58, 0.98, CASES[1]), ("W", 0.99, 112, 0.5, CASES[2])):
+    for name, p, x, y, (_, colour, dash) in (("U", 0.95, 32, 1.8, CASES[0]), ("V", 0.975, 58, 0.98, CASES[1]), ("W", 0.99, 180, 0.4, CASES[2])):
         c.path([f(k, 100 * share(p, k)) for k in range(1, 301)], color=colour, width=1.8, dash=dash)
         words(c, *f(x, y), name, colour=colour)

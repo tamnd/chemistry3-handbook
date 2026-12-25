@@ -16,4 +16,4 @@ def forty(c):
         x0, x1 = f(k - 0.34, 0)[0], f(k + 0.34, 0)[0]
         c.polygon([(x0, 1.25), (x1, 1.25), (x1, f(k, n)[1]), (x0, f(k, n)[1])], fill=ONE, color=None)
     c.segment(f(0, 10), f(41, 10), color=TWO, width=1.4, dash="dashed")
-    words(c, 12.6, f(0, 10)[1] + 0.26, "mean by the rule: 10", colour=TWO, pos="left")
+    words(c, *f(41, 37), "dashed: the mean by the rule, 10", colour=TWO, pos="left")

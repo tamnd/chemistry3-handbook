@@ -5,13 +5,13 @@ from _m1_05 import GREY, ONE, TWO, graph, num, page, share, words
 from chb.figlib import FULL, figure
 
 
-@figure("m1-05-number-above-mass", size=(FULL, 4.0), kind="graph",
+@figure("m1-05-number-above-mass", size=(FULL, 3.6), kind="graph",
         alt="Two graphs one above the other with the same axis of lengths from 0 to 300 units, for 98 percent. Above: the share of the chains begins at its top of 2 percent and falls. Below: the share of the mass begins near zero, has its top of 0.74 percent at 50 units and falls slowly. A dashed line at 50 units goes through both.")
 def both(c):
-    page(c, FULL, 4.0)
+    page(c, FULL, 3.6)
     p = 0.98
-    f = graph(c, (0, 300), (0, 2), (1.2, 5.75, 12.6, 9.4), range(0, 301, 50), [0, 1, 2], "", "share of the chains, percent")
-    g = graph(c, (0, 300), (0, 0.8), (1.2, 1.25, 12.6, 4.6), range(0, 301, 50), [0, 0.4, 0.8], "length, units", "share of the mass, percent")
+    f = graph(c, (0, 300), (0, 2), (1.2, 5.2, 12.6, 8.4), range(0, 301, 50), [0, 1, 2], "", "share of the chains, percent")
+    g = graph(c, (0, 300), (0, 0.8), (1.2, 1.25, 12.6, 4.2), range(0, 301, 50), [0, 0.4, 0.8], "length, units", "share of the mass, percent")
     c.path([f(x, 100 * num(p, x)) for x in range(1, 301)], color=ONE, width=1.9)
     c.path([g(x, 100 * share(p, x)) for x in range(1, 301)], color=TWO, width=1.9)
     c.segment(f(50, 0), f(50, 2), color=GREY, width=1.1, dash="dashed")
