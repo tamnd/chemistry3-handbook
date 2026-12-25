@@ -1,0 +1,8 @@
+"Flow, L/min": "Lưu lượng, L/phút"
+"Time, min": "Thời gian, phút"
+"Content, L": "Lượng nước, L"
+"in": "vào"
+"out": "ra"
+"yours": "phần của bạn"
+"to draw": "hãy vẽ"
+"Two graphs over one axis of time from 0 to 30 minutes. Above: the inflow is 8 litres a minute all the time. The outflow is 4 for the first ten minutes, 12 for the next ten and 8 for the last ten. Below: empty axes for the content, with one dot at 30 litres at the start.": "Hai đồ thị trên cùng một trục thời gian từ 0 đến 30 phút. Bên trên: dòng vào luôn là 8 lít một phút. Dòng ra là 4 trong mười phút đầu, 12 trong mười phút tiếp theo và 8 trong mười phút cuối. Bên dưới: hai trục còn trống cho lượng nước, với một chấm ở 30 lít lúc bắt đầu."

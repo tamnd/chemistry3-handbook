@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-12-between-two-double-bonds from figs/O1/o1-12-between-two-double-bonds.py, function between; fig:rad-between -->
-<metadata id="m3-figure">{"name": "o1-12-between-two-double-bonds", "source": "figs/O1/o1-12-between-two-double-bonds.py", "function": "between", "labels": ["fig:rad-between"], "sha256": "ea4d3d6b82e0515562dee9c033a0b92ec0b34ff0747d3ba6bdb2b0c5145ca3d6", "kind": "structure", "sidecar": "2d20fb3f76f538c244cda5a9aba8f58fc4d0e70674ff3c01c11423a9e758cc6e", "alt": "The chain of linoleic acid with its two double bonds. A red spot is on the carbon between the two double bonds, where a C-H bond costs 320. Brown spots are on the two carbons beside one double bond, where it costs 372. A blue spot is on a carbon far from the double bonds, where it costs 413 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-between-two-double-bonds", "source": "figs/O1/o1-12-between-two-double-bonds.py", "function": "between", "labels": ["fig:rad-between"], "sha256": "23e643e0036f51db7024d208b821922a197975c6f6209434ec71b393b02802b7", "kind": "structure", "sidecar": "2d20fb3f76f538c244cda5a9aba8f58fc4d0e70674ff3c01c11423a9e758cc6e", "alt": "The chain of linoleic acid with its two double bonds. A red spot is on the carbon between the two double bonds, where a C-H bond costs 320. Brown spots are on the two carbons beside one double bond, where it costs 372. A blue spot is on a carbon far from the double bonds, where it costs 413 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

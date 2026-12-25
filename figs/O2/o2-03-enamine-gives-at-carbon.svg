@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o2-03-enamine-gives-at-carbon from figs/O2/o2-03-enamine-gives-at-carbon.py, function gives; fig:imi-gives-at-carbon -->
-<metadata id="m3-figure">{"name": "o2-03-enamine-gives-at-carbon", "source": "figs/O2/o2-03-enamine-gives-at-carbon.py", "function": "gives", "labels": ["fig:imi-gives-at-carbon"], "sha256": "80c9ffe92f4ab9e1813debd26edfd87f8aaf604589a3c2e1ed4ffb3313d7f5f2", "kind": "structure", "alt": "Two drawings of one enamine with an arrow with two heads between them. Left: a lone pair on nitrogen and a double bond between two carbon atoms, with two curved arrows. Right: a double bond to nitrogen, which has a plus sign, and a lone pair with a minus sign on the outer carbon atom, which has a red spot."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-enamine-gives-at-carbon", "source": "figs/O2/o2-03-enamine-gives-at-carbon.py", "function": "gives", "labels": ["fig:imi-gives-at-carbon"], "sha256": "375506757d4569772e34946c1c3b73f71e70e5350642a0e6e91124cf9d645ca7", "kind": "structure", "alt": "Two drawings of one enamine with an arrow with two heads between them. Left: a lone pair on nitrogen and a double bond between two carbon atoms, with two curved arrows. Right: a double bond to nitrogen, which has a plus sign, and a lone pair with a minus sign on the outer carbon atom, which has a red spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure i1-07-acid-rain-and-roots from figs/I1/i1-07-an-oxide-with-two-faces.py, function soil; fig:bor-acid-rain -->
-<metadata id="m3-figure">{"name": "i1-07-acid-rain-and-roots", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "soil", "labels": ["fig:bor-acid-rain"], "sha256": "42bc917a7fdee754a73653877d4adc48cd3ad11b8a9e694ccdc786cd1a8861d2", "kind": "particles", "alt": "Two cuts through a soil with a small tree. Left, pH 6: between the grey grains stands clear water with a single dot. Right, pH 4, with rain from a dark cloud: the same water is full of dots, and they are at the roots."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-acid-rain-and-roots", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "soil", "labels": ["fig:bor-acid-rain"], "sha256": "be13eafbc3cb807cc67a2a27aa83f8db6cf96598fbfdf0c71900eb0bb3e66b92", "kind": "particles", "alt": "Two cuts through a soil with a small tree. Left, pH 6: between the grey grains stands clear water with a single dot. Right, pH 4, with rain from a dark cloud: the same water is full of dots, and they are at the roots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

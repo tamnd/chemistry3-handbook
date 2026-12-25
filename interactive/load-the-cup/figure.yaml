@@ -1,0 +1,48 @@
+# A3, chapter 5. A cup of 1 cm with quinine in acid, seen from above. Light of 347.5 nm comes from the left. The detector sees the middle
+# fifth, from 0.4 to 0.6 cm. The numbers of quinine are those of the report velapoldi1980. The shades show the root of the glow of each
+# layer, so that weak ones can be seen. The still picture is figs/A3/a3-05-deep-cup-dark-end.py.
+inputs:
+  - key: c
+    label: {en: "Quinine in the cup (mg/L)", vi: "Quinin trong cốc (mg/L)"}
+    min: 5
+    max: 130
+    step: 5
+    start: 65
+readout:
+  - key: a
+    label: {en: "Absorbance of the whole cup", vi: "Độ hấp thụ của cả cốc"}
+    unit: ""
+    digits: 2
+  - key: left
+    label: {en: "Light left in the middle", vi: "Ánh sáng còn lại ở giữa cốc"}
+    unit: "%"
+    digits: 0
+  - key: glow
+    label: {en: "Glow of the middle, highest is 100", vi: "Huỳnh quang ở giữa cốc, cao nhất là 100"}
+    unit: ""
+    digits: 0
+say:
+  little:
+    en: "Little quinine. The light gets through, and more quinine gives more glow."
+    vi: "Ít quinin. Ánh sáng đi qua được, và thêm quinin thì sáng thêm."
+  rise:
+    en: "The glow still grows, but no longer in step with the quinine."
+    vi: "Huỳnh quang vẫn tăng, nhưng không còn tăng đều theo lượng quinin."
+  top:
+    en: "Near the top of the curve. More or less quinine changes the glow only a little."
+    vi: "Gần đỉnh của đường cong. Thêm hay bớt quinin chỉ làm huỳnh quang đổi rất ít."
+  less:
+    en: "More quinine gives less glow. The first layers take the light before it gets to the middle."
+    vi: "Thêm quinin lại kém sáng đi. Các lớp đầu đã lấy mất ánh sáng trước khi nó tới giữa cốc."
+# By hand for 65 mg/L: 5,405 x 65 / 324,420 = 1.083, and half of the way leaves 10^-0.5415 = 28.7 %.
+checks:
+  - in: {c: 5}
+    out: {a: 0.08330250909315086, left: 90.85498174392758, glow: 23.52788645264099, say: little}
+  - in: {c: 30}
+    out: {a: 0.4998150545589052, left: 56.246107520097965, glow: 87.58092764921658, say: rise}
+  - in: {c: 50}
+    out: {a: 0.8330250909315086, left: 38.32546691615683, glow: 99.85154611646462, say: top}
+  - in: {c: 65}
+    out: {a: 1.082932618210961, left: 28.74310562918018, glow: 97.76330156069551, say: top}
+  - in: {c: 130}
+    out: {a: 2.165865236421922, left: 8.261661212102096, glow: 57.956694676473475, say: less}

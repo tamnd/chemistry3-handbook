@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.6pt" height="179.99pt" viewBox="0 0 361.6 179.99">
 <!-- figure f5-02-sign-that-turned from figs/F5/f5-02-break.py, function sign; fig:tst-sign -->
-<metadata id="m3-figure">{"name": "f5-02-sign-that-turned", "source": "figs/F5/f5-02-break.py", "function": "sign", "labels": ["fig:tst-sign"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "Two columns of a table, I plus and I minus, go into a small program. On the right way they arrive as F plus and F minus. On the wrong way the two change places, and every difference changes its sign. Then a left-handed spiral stands where a right-handed one should be, as in a mirror."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-sign-that-turned", "source": "figs/F5/f5-02-break.py", "function": "sign", "labels": ["fig:tst-sign"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "alt": "Two columns of a table, I plus and I minus, go into a small program. On the right way they arrive as F plus and F minus. On the wrong way the two change places, and every difference changes its sign. Then a left-handed spiral stands where a right-handed one should be, as in a mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

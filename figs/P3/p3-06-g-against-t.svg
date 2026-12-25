@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.87pt" height="226.56pt" viewBox="0 0 371.87 226.56">
 <!-- figure p3-06-g-against-t from figs/P3/p3-06-g-against-t.py, function three_lines; fig:gib-g-against-t -->
-<metadata id="m3-figure">{"name": "p3-06-g-against-t", "source": "figs/P3/p3-06-g-against-t.py", "function": "three_lines", "labels": ["fig:gib-g-against-t"], "sha256": "bd9a0372594c001bac92cf660feefbd7533825706329bc0b55c365ccdb74fcbb", "kind": "graph", "alt": "The Gibbs energy of ice, water and steam from 240 to 400 kelvin, zero for water at 0 degrees Celsius. All three lines fall. The steam line is the steepest: it starts at 18 kilojoules and crosses the water line at 373 kelvin. The lowest line is thick. A small picture enlarges 263 to 283 kelvin: the lines of ice and water cross at 273 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-g-against-t", "source": "figs/P3/p3-06-g-against-t.py", "function": "three_lines", "labels": ["fig:gib-g-against-t"], "sha256": "c60c81f96497d3aec43a7938b396f2081d06cbc2b6c52841776afb27397ca291", "kind": "graph", "alt": "The Gibbs energy of ice, water and steam from 240 to 400 kelvin, zero for water at 0 degrees Celsius. All three lines fall. The steam line is the steepest: it starts at 18 kilojoules and crosses the water line at 373 kelvin. The lowest line is thick. A small picture enlarges 263 to 283 kelvin: the lines of ice and water cross at 273 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediaenzymeunit2026
+type: web
+title: "Enzyme unit"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Enzyme_unit"
+accessed: 2026-12-24
+open: true
+note: "One unit is the amount of enzyme that changes one micromole of its substrate in a minute under stated conditions. The katal is the unit of the SI."
+uses:
+  B1/13: "What one unit of an enzyme is."

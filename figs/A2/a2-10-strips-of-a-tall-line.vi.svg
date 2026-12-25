@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a2-10-strips-of-a-tall-line from figs/A2/a2-10-strips-of-a-tall-line.py, function strips; fig:crs-strips -->
-<metadata id="m3-figure">{"name": "a2-10-strips-of-a-tall-line", "source": "figs/A2/a2-10-strips-of-a-tall-line.py", "function": "strips", "labels": ["fig:crs-strips"], "sha256": "0511ea161f5ca2eb3d8ea32f5d3cea28437f0d3048eb31f7f83908afe73703a9", "kind": "graph", "sidecar": "c63f83290c6ec82a67df1415efd0eb42efe36c786987f0656f2376ece4fa7254", "alt": "Two curves over the carbon shift from 160 to 10 ppm, with the height in units of the noise. The upper one, at the proton shift 1.28, has the true spots A, D, E, F and I, of which A, E and F are cut at 300, and between them many false ones: 75 at 153.3, 73 at 136.0 and 93 at 76.0. The lower one, at 0.95, is flat."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-strips-of-a-tall-line", "source": "figs/A2/a2-10-strips-of-a-tall-line.py", "function": "strips", "labels": ["fig:crs-strips"], "sha256": "af1b2f57389d1426a3d116f9862ae10952312b699986c8df78a4f03a76daf616", "kind": "graph", "sidecar": "c63f83290c6ec82a67df1415efd0eb42efe36c786987f0656f2376ece4fa7254", "alt": "Two curves over the carbon shift from 160 to 10 ppm, with the height in units of the noise. The upper one, at the proton shift 1.28, has the true spots A, D, E, F and I, of which A, E and F are cut at 300, and between them many false ones: 75 at 153.3, 73 at 136.0 and 93 at 76.0. The lower one, at 0.95, is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
