@@ -1,4 +1,0 @@
-- Added: P2 Chapter 7 in Vietnamese, complete with its two labs, problems and solutions, and with its 55 figures.
-- Added: Vietnamese words for eight terms of catalysis in the glossary.
-- Changed: five displayed equations of P2 Chapter 7 write their decimal numbers in the form that follows the language of the page; the numbers are the same.
-- Fixed: a label in the figure of the two barriers on gold stands clear of its curve, in English and in Vietnamese.

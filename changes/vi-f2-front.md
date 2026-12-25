@@ -1,2 +1,0 @@
-- Added: the Vietnamese pages before and after the chapters of F2, "Thực hành và an toàn trong phòng thí nghiệm", with the words of their eight figures.
-- Added: two terms of F2 in the Vietnamese glossary.

@@ -1,1 +1,0 @@
-- Fixed: the table of the kit in the front pages of A1 has a row for the die of Chapter 11, so the picture draws again.
