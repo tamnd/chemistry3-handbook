@@ -71,12 +71,12 @@ All constants of this section count the ion that has lost its hydrogen ions. In 
 
 ## Where six hands work {#sec:che-at-work}
 
-EDTA is in shampoo and in some jars of food (@sec:lig-edta). There it holds the traces of metal ions that would otherwise help oxygen to spoil the product [@wikipediaedta2026]. The amount is small, and so all ligands are thin. You know now why the word *thin* matters: at a thousandth of a mole in the litre a ligand with one hand loses three powers of ten for each hand that it needs, and EDTA loses three powers of ten once.
+EDTA is in shampoo and in some jars of food (@sec:lig-edta). There it holds traces of metal ions, which would otherwise speed up the reactions that change the colour of the food [@wikipediaedta2026]. The amount is small, and so all ligands are thin. You know now why the word *thin* matters: at a thousandth of a mole in the litre a ligand with one hand loses three powers of ten for each hand that it needs, and EDTA loses three powers of ten once.
 
 ::: figure fig:che-soap {fig=i2-11-soap-and-scale width=1}
 Why a claw keeps hard water from making trouble. Left, calcium meets carbonate and falls out as scale. Right, the claw holds the calcium. A drawing, not to scale.
 :::
 
-A strong claw also has a dark side. It does not ask which metal it holds, and it does not let go when it has reached a river. Few microbes eat EDTA, so it stays in the water for a long time, and it carries metals with it. For this reason other claws are on the market that break down faster.
+A strong claw also has another side. It does not ask which metal it holds, and it does not let go when it has reached a river. In nature EDTA breaks down slowly, and mostly with the help of sunlight. Meanwhile it can change how easily living things take up metals. Other claws, such as EDDS and MGDA, break down faster [@wikipediaedta2026].
 
 **Look back.** Two hands gave a ring, six hands give five rings and a molecule that wraps the metal. In both cases the chain had to fold first. What if somebody gave you a chain that was folded and closed before the metal came?
