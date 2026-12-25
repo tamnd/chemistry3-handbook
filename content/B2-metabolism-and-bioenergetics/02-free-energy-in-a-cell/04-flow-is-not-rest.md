@@ -6,7 +6,7 @@ title: Flow Is Not Rest
 
 A bathtub has its tap open and its plug pulled. The water comes in, and it runs out. After a while the level stays where it is. Beside the tub stands a jar with a lid, half full. Its level stays where it is, too. Take a photo of both. *Can you see on the photo which of the two is at rest?*
 
-You cannot (@fig:fre-tub-and-jar). A photo shows levels and no flow. But close the tap, and wait ten minutes. The jar will not care. The tub will be nearly empty.
+You cannot (@fig:fre-tub-and-jar). A photo shows levels and no flow. But close the tap, and wait half an hour. The jar will not care. The tub will be nearly empty.
 
 ::: figure fig:fre-tub-and-jar {fig=b2-02-tub-and-jar width=1}
 Two levels that stand still. In the tub 6 litres come in and 6 litres go out in each minute. In the jar nothing comes and nothing goes.

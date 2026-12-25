@@ -24,7 +24,7 @@ You need 60 squares of paper, about as large as a thumbnail, a sheet of paper, s
 
 1. *Draw* three large boxes on the sheet, and write A, B and C on them (@fig:fre-lab-boxes). Put 30 squares into A. The other 30 stay beside the sheet.
 2. **The rules of a round.** Count A and B first. Then move, all at once: half of A goes to B, a quarter of B goes back to A, and half of B goes on to C. Round to the nearest whole number, and a half goes up. From C nothing comes back.
-3. **Guess.** Where will the squares be after 15 rounds? Write it down.
+3. **Guess.** Where will the squares be after 12 rounds? Write it down.
 4. **Closed.** Play 12 rounds and write down A, B and C after each of them.
 5. **Guess again.** Now the sheet gets a supply and an exit. Which level will be highest? Will any level stand still?
 6. **Open.** Begin again with 30 squares in A, and B and C empty. The rules stay the same. But at the end of each round six new squares come to A, and what has reached C leaves the sheet and goes back to your store. Play 12 rounds and write down A, B, and how many left.
