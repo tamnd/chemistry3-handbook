@@ -33,7 +33,7 @@ How fast does a soil get its calcium back? The acid of a century took it, and on
 
 ## Where it goes
 
-Chapter 8 follows the rivers into the sea and asks what more carbon dioxide does to a shell. Chapter 9 looks at the soil, where clay holds calcium on its surface and gives it away for hydrogen ions. Chapter 10 makes drinking water, and there hardness has to be fought in the pipe. E4 has the rocks, and E6 has the full set of the carbonate equations, with the name alkalinity. P2 Chapter 13 has the chemistry of the sea.
+E8 follows the rivers into the sea and asks what more carbon dioxide does to a shell. E7 looks at the soil, where clay holds calcium on its surface and gives it away for hydrogen ions. Chapter 9 makes drinking water, and there hardness has to be fought in the pipe. E4 has the rocks, and E6 has the full set of the carbonate equations, with the name alkalinity. P2 Chapter 13 has the chemistry of the sea.
 
 ## Talk about it
 
