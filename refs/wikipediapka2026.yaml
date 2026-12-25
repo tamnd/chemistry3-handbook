@@ -1,0 +1,11 @@
+key: wikipediapka2026
+type: web
+title: "Acid dissociation constant"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Acid_dissociation_constant
+accessed: 2026-12-24
+open: true
+note: "The constant in water and in other solvents, with their permittivities."
+uses:
+  O3/04: "The permittivities of water (78) and of dimethyl sulfoxide (47)."
