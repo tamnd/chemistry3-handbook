@@ -36,7 +36,7 @@ The urea cycle. R is the part of ornithine that never changes. The end grows by 
 
 Look at step 3 and 4 together. Aspartate comes with an N and leaves without it. This is a new way to give an amino group: not a swap with =O, but tie and tear.
 
-Where does all this happen? The first two steps are inside the mitochondrion and the other three outside (@fig:ure-two-places). Free ammonia is set free inside (@eq:ure-set-free), and it is caught inside. It never has to cross the cell. Ornithine goes in and citrulline comes out, through a gate in the inner membrane.
+Where does all this happen? The first two steps are inside the mitochondrion and the other three outside (@fig:ure-two-places). Free ammonia is set free inside by @eq:ure-set-free, and it is caught inside. It never has to cross the cell. Ornithine goes in and citrulline comes out, through a gate in the inner membrane.
 
 ::: figure fig:ure-two-places {fig=b2-09-two-places width=1}
 Two steps inside the mitochondrion, three outside. The step that takes up free ammonia sits beside the step that sets it free.

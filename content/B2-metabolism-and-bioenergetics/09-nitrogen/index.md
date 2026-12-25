@@ -35,7 +35,7 @@ After this chapter you can:
 3. A buffer has a p$K_\mathrm{a}$ of 9.2, and the pH is 7.2. Which form is there in excess, and how many times?
 4. In a path that is a circle, one molecule is needed at the start of each turn. Where does it come from?
 
-These are the answers. For question 1: the amino group is $\ce{-NH3+}$ and the acid group is $\ce{-COO^-}$ (@sec:ami-two-charges). For question 2: C=N, an imine (@def:imi-imine), and the box below repeats it. For question 3: the form with the proton, a hundred times, because the pH is two units below the p$K_\mathrm{a}$ (@eq:pro-buffer). For question 4: the circle makes it again. In the citric acid cycle of Chapter 7 this molecule is oxaloacetate.
+These are the answers. For question 1: the amino group is $\ce{-NH3+}$ and the acid group is $\ce{-COO^-}$ (@sec:ami-two-charges). For question 2: C=N, an imine (@def:imi-imine), and the box below repeats it. For question 3: the form with the proton, a hundred times, because the pH is two units below the p$K_\mathrm{a}$, see @eq:wat-share. For question 4: the circle makes it again. In the citric acid cycle of Chapter 7 this molecule is oxaloacetate.
 
 > **C=O and C=N are easy to exchange.** An amine and an aldehyde or a ketone lose water and make an imine: $\ce{R-NH2 + O=CR2 <=> R-N=CR2 + H2O}$. With enough water and a little acid the reaction runs back, and the imine opens again. It can open into other partners than the ones that it was made from, and this is the trick of @sec:ure-one-helper. Volume O2 has each arrow (@sec:imi-carries).
 

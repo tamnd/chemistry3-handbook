@@ -13,7 +13,7 @@ The share of NH₃ against the pH, computed for 25 °C. At pH 7.4 it is small, a
 ::: example ex:ure-at-ph-74 (The share at pH 7.4)
 Ammonium has a p$K_\mathrm{a}$ of 9.24 at 25 °C [@bates1949]. Which share is NH₃ at pH 7.4?
 
-The equation of the buffer gives the ratio (@eq:pro-buffer):
+By @eq:wat-share, which Volume B1 has for every weak acid, the ratio is
 
 $$ \frac{[\ce{NH3}]}{[\ce{NH4+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{\,7.4 - 9.24} = 0.0143 $$
 
@@ -40,7 +40,7 @@ Two ways from muscle to liver. Glutamine carries two N, and alanine carries one.
 
 *Glutamine.* Glutamate has a second acid group at the end of its side chain. An enzyme ties an ammonia to it and spends one ATP. The result is glutamine, with no charge at this end. It carries two N: the old one at the front and the new one at the end. Glutamine is the most abundant free amino acid in human blood [@wikipediaglutamine2026]. In the liver water cuts the end off again, and the ammonia comes out at the place where it is used.
 
-*Alanine.* A working muscle has much pyruvate, from glycolysis. It has also amino groups from its own amino acids. Pyruvate takes such a group from glutamate and becomes alanine (@eq:ure-swap, backwards). Alanine goes to the liver and gives the group away there. What is left is pyruvate again, and the liver can build glucose from it and send it back to the muscle [@wikipediacahillcycle2026]. So one N travels in a molecule that would travel anyway.
+*Alanine.* A working muscle has much pyruvate, from glycolysis. It has also amino groups from its own amino acids. Pyruvate takes such a group from glutamate and becomes alanine by @eq:ure-swap, read backwards. Alanine goes to the liver and gives the group away there. What is left is pyruvate again, and the liver can build glucose from it and send it back to the muscle [@wikipediacahillcycle2026]. So one N travels in a molecule that would travel anyway.
 
 | | Glutamine | Alanine |
 | --- | --- | --- |
