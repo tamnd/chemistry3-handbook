@@ -1,0 +1,11 @@
+key: wikipediaramanspectroscopy2026
+type: web
+title: "Raman spectroscopy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Raman_spectroscopy
+accessed: 2026-12-25
+open: true
+note: Read in part. Water disturbs Raman spectra little; near-infrared lamps are chosen against the glow of dyes; samples need no preparation. The papers that the page cites were not opened.
+uses:
+  P5/07: "That water disturbs little, and that a glow of the sample can hide the lines."
