@@ -61,7 +61,7 @@ Look at the last column. It has the grams in 200 g, which is about one glass. Fo
 
 One small trap is in the kitchen, too. Some labels mean grams in 100 g, and some mean grams in 100 mL. For vinegar the two differ by less than one part in a hundred, because 100 mL of it have nearly 100 g. For a thick syrup they differ much more. If the label does not say it, ask.
 
-Can you go on for ever, with more and more salt? No. At 25 °C only about 36 g of table salt dissolve in 100 g of water [@wikipediasodiumchloride2026]. More salt stays on the bottom. The volume *When Do Things Happen?* asks why there is such a limit.
+Can you go on for ever, with more and more salt? No. At 25 °C only about 36 g of table salt dissolve in 100 g of water [@wikipediasodiumchloride2026]. More salt stays on the bottom. Volume S16, *Gases, Solutions and States of Matter*, asks why there is such a limit.
 
 ::: check chk:percent-by-mass
 1. @fig:mlr-check-percent has three cups. Which one has the largest percent of sugar, and which one the smallest?

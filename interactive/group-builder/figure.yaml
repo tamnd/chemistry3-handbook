@@ -1,0 +1,51 @@
+# O3, chapter 2. The bill of twelve alkanes from their groups, beside the measured heat of formation of the gas. The list is fixed: ethane to pentane,
+# 2-methylpropane to 2-methylhexane, 2,2-dimethylpropane to 2,2-dimethylhexane. Prices: S. W. Benson and H. E. O'Neal (1970), Table A-1, times 4.184.
+# Measured heats: NIST Chemistry WebBook, data/O3/ring-heats. The still picture is figs/O3/o3-02-group-builder.py.
+inputs:
+  - key: end
+    label: {en: "How the chain ends: 0 no branch, 1 one branch, 2 two branches", vi: "Đầu mạch: 0 không nhánh, 1 một nhánh, 2 hai nhánh"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: links
+    label: {en: "Number of CH₂ groups", vi: "Số nhóm CH₂"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: bill
+    label: {en: "Sum of the bill", vi: "Tổng của hoá đơn"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: heat
+    label: {en: "Measured heat of formation of the gas", vi: "Enthalpy tạo thành đo được của khí"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: gap
+    label: {en: "Gap: measured minus bill", vi: "Độ lệch: đo được trừ hoá đơn"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  chain:
+    en: "An open chain without a branch. The gap stays below 1 kJ/mol."
+    vi: "Mạch hở không nhánh. Độ lệch nhỏ hơn 1 kJ/mol."
+  branch:
+    en: "One branch. The gap is at most 2 kJ/mol."
+    vi: "Một nhánh. Độ lệch nhiều nhất là 2 kJ/mol."
+  crowd:
+    en: "Two branches at one carbon atom. The gap goes up to 5 kJ/mol, because the groups stand close together."
+    vi: "Hai nhánh ở cùng một nguyên tử carbon. Độ lệch lên tới 5 kJ/mol, vì các nhóm đứng sát nhau."
+# By hand for 2-methylbutane: 3 (-42.1747) + (-20.7108) + (-7.9496) + 3.3472 = -151.8374, and -153.7 + 151.8374 = -1.8626.
+checks:
+  - in: {end: 0, links: 0}
+    out: {bill: -84.34944, heat: -84.0, gap: 0.34944, say: chain}
+  - in: {end: 0, links: 3}
+    out: {bill: -146.48184, heat: -146.8, gap: -0.31816, say: chain}
+  - in: {end: 1, links: 1}
+    out: {bill: -151.83736, heat: -153.7, gap: -1.86264, say: branch}
+  - in: {end: 2, links: 1}
+    out: {bill: -180.62328, heat: -185.6, gap: -4.97672, say: crowd}
+  - in: {end: 2, links: 3}
+    out: {bill: -222.04488, heat: -224.7, gap: -2.65512, say: crowd}

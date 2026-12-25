@@ -1485,7 +1485,7 @@ symbols:
   - latex: \Delta\tilde\nu
     macro: ""
     meaning: "Raman shift, lamp minus light that comes back"
-    concept: raman-scattering
+    concept: raman-shift
     volume: P5/07-the-light-that-comes-back-changed
     local: false
   - latex: \langle v'\mid v''\rangle

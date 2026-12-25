@@ -24,6 +24,8 @@ uses:
   P4/04: "The heats and the entropies of I2 and of I, for the constant of the splitting of iodine near 700 K."
   P5/01: "The bond of iodine from the heats of its atoms and its vapour."
   P6/03: "The heat capacity of oxygen at 25 degrees, 7.016 cal/(mol K)."
+  P6/09: "The heat capacity of water and its heat of evaporation at 25 degrees Celsius."
+  P6/12: "The heat capacity of water, for the cube of 10 nm."
   P7/02: "The Gibbs energies of ten couples, for the lab with the two rulers."
   P7/04: "The Gibbs energy of water, for the 1.23 V at which it could split."
   P7/05: "The Gibbs energies behind the rungs of silver with its salts, and of copper and zinc."
