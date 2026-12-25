@@ -6,7 +6,7 @@ A colour meter costs as much as a bicycle, and a kitchen thermometer costs as mu
 
 ## Cut it in five {#sec:ins-cut}
 
-Begin with the colour meter. There is a *lamp*. The light goes through a *cup* with the coloured water. Then it meets a coloured *filter*, which lets one kind of light through and stops the rest. Behind the filter sits a small dark plate, a *diode*, that gives a current when light falls on it. Last, a chip and a *screen* make a number of this current.
+Begin with the colour meter. There is a *lamp*. The light goes through a *cup* with the coloured water. Then it meets a coloured *filter*, which lets one kind of light through and stops the rest. Behind the filter sits a small dark plate, a *diode*, that gives a current when light falls on it. Last, a chip and a *screen* turn this current into a number.
 
 Each instrument in this volume has these five parts. We give them names that fit all of them, and one colour each, the same on every page (@fig:ins-five-boxes).
 
@@ -63,7 +63,7 @@ Here the selector has three parts: a slit, a grating and one more slit. A gratin
 Did you see that the order is not the one of @fig:ins-five-boxes? The light meets the selector *before* the sample. Is this allowed? For a clear, coloured liquid it is. The cup takes the same share of the blue light whether the other colours were removed before it or are removed after it.
 
 ::: figure fig:ins-turn {fig=a3-01-turn-the-box interactive=turn-the-box width=1}
-The parts of a small spectrometer in space, in front of you to turn. Find the place from which one part hides another. Light has no such trouble, because it goes in the plane of the slits.
+The parts of a small spectrometer in space. On the page you turn them. Turn until the detector hides the cup: then you look along the green light, against its direction.
 :::
 
 ## One colour, or all at once {#sec:ins-order}

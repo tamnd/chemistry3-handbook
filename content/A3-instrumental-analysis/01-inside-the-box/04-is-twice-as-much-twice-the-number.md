@@ -62,7 +62,7 @@ In the *straight part* each new milligram adds the same. Here a calibration line
 
 ::: definition def:ins-sensitivity (Sensitivity) {lean="none: a definition"}
 The **sensitivity** of a method is the slope of the reading against the concentration at the place where you work,
-$$ m = \frac{\Delta y}{\Delta c} . $$ {#eq:ins-sensitivity}
+$$ b_1 = \frac{\Delta y}{\Delta c} . $$ {#eq:ins-sensitivity}
 In the straight part it has one value. On the roof it is zero.
 :::
 

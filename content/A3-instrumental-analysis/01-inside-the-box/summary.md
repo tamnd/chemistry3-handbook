@@ -19,7 +19,7 @@ title: Summary
 | $i = qNe$ | @eq:ins-current | the light is so weak that the diode is not on its roof, and the dark current is taken away |
 | $\Delta U = U/2^n$ | @eq:ins-step | all steps are equally wide |
 | $L$ from the value $V$ | @eq:ins-share | the file keeps to sRGB; a phone may change more |
-| $m = \Delta y/\Delta c$ | @eq:ins-sensitivity | in the straight part, for one instrument on one day |
+| $b_1 = \Delta y/\Delta c$ | @eq:ins-sensitivity | in the straight part, for one instrument on one day |
 | $T = (y - y_0)/(y_\mathrm{B} - y_0)$ | @eq:ins-dark-and-blank | lamp and dark have not changed between the readings |
 
 ## Symbols
@@ -33,7 +33,7 @@ title: Summary
 | $n$ | number of bits | none |
 | $U$, $\Delta U$ | range of a converter, one step of it | V |
 | $V$, $L$ | value in a picture, share of light | none |
-| $m$ | sensitivity, the slope of reading against concentration | L/mg |
+| $b_1$ | sensitivity, the slope of reading against concentration | L/mg |
 
 ## Six questions for tomorrow
 

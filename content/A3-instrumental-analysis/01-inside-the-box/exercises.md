@@ -61,7 +61,7 @@ For @exr:ins-three-samples. The curve was made with known solutions. A model.
 
 - *(a)* Give each part its box. Which part is the selector? Look at the *place* of things and not only at the things.
 - *(b)* The cup has clean water in it. What does the detector show, more or less?
-- *(c)* Now the water has fine mud in it. Draw what happens to the light, and then draw the reading against the amount of mud, for little mud and for very much.
+- *(c)* Now the water has fine mud in it. Draw what happens to the light, and then draw the reading against the amount of mud, for little mud and for a lot of it.
 - *(d)* What does the instrument measure? What goes into its blank?
 :::
 
@@ -142,7 +142,7 @@ The true voltage lies between two steps of a converter, at the height $n + f$, w
 
 - *(a)* The voltage does not tremble. What do 100 readings show, and what is their mean?
 - *(b)* Now add a tremble before the converter: each reading gets a random addition, and all values between 0 and one step are equally likely. Show that the converter says $n + 1$ in the share $f$ of the readings and $n$ in the others.
-- *(c)* What is the mean of very many readings? What has the tremble done?
+- *(c)* What is the mean of thousands of readings? What has the tremble done?
 - *(d)* Could one get the same by adding random numbers in the *program*, after the converter? Give a reason that uses the order of the boxes.
 :::
 

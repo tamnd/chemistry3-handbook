@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:from-light-to-a-current
 1. \qty{22}{nA}. The light gives $42 - 2 = \qty{40}{nA}$, half of it is 20, and the dark current of 2 stays.
 2. The red one, by the factor $675/450 = 1.5$.
-3. Nothing certain. It is caught or it is not. Only of very many photons can you say that half of them count.
+3. Nothing certain. It is caught or it is not. Only of a million photons can you say that half of them count.
 4. It stands in the reading of the sample and in the reading of the blank, at the same wavelength, and the ratio removes it.
 :::
 
@@ -48,7 +48,7 @@ title: Solutions
 ::: solution exr:ins-ph-meter
 *(a)* The glass bulb stands in two boxes. It selects, because it answers to hydrogen ions much more than to other ions, and it turns their amount into a voltage [@wikipediaglasselectrode2026]. The box of the source has no part of the meter in it. The energy for the voltage comes from the ions themselves, inside and outside of the glass.
 
-*(b)* For example: the hydrogen ions of the liquid sit down on the glass, this *becomes* a voltage between the two electrodes, the voltage *becomes* a number of steps, and a program turns the steps into a pH.
+*(b)* For example: the hydrogen ions of the liquid sit down on the glass, this *becomes* a voltage between the two electrodes, the voltage *becomes* a count of steps, and a program turns the steps into a pH.
 
 *(c)* The thermometer shows the heat of whatever touches it. The glass is choosy. So the pH meter has a selector, and nobody needs to separate the hydrogen ions first.
 
@@ -98,7 +98,7 @@ title: Solutions
 :::
 
 ::: solution exr:ins-three-samples
-*(a)* The line goes from 0.02 for the blank to 0.42 at \qty{10}{mg/L}: $m = 0.40/10 = 0.040$.
+*(a)* The line goes from 0.02 for the blank to 0.42 at \qty{10}{mg/L}: $b_1 = 0.40/10 = 0.040$.
 
 *(b)* $(0.42 - 0.02)/0.040 = \qty{10}{mg/L}$.
 
@@ -110,23 +110,23 @@ title: Solutions
 :::
 
 ::: answer exr:ins-unknown-box
-(a) The selector is the place of the detector beside the cup. (b) Almost nothing. (c) Light flies off to the side. The reading grows at first, and with very much mud it falls again. (d) How cloudy a liquid is. The blank is filtered water in the same cup.
+(a) The selector is the place of the detector beside the cup. (b) Almost nothing. (c) Light flies off to the side. The reading grows at first, and with a lot of mud it falls again. (d) How cloudy a liquid is. The blank is filtered water in the same cup.
 :::
 
 ::: solution exr:ins-unknown-box
 @fig:ins-answer-open-box has the names of the boxes.
 
+::: figure fig:ins-answer-open-box {fig=a3-01-answer-open-box width=0.95}
+The instrument of @exr:ins-unknown-box with the names of its boxes.
+:::
+
 *(a)* Lamp: source. Cup: sample. Diode: detector. Converter and screen: number. Nothing in the picture is a filter. But the detector sees only light that has changed its direction. Light that goes straight on never reaches it. So *geometry* selects here.
 
 *(b)* Clean water sends hardly any light to the side. The detector shows its dark reading and a little light from the walls of the cup.
 
-*(c)* Each grain throws light to all sides, and some of it flies to the detector. With few grains, twice the mud gives twice the light. With very much mud the light cannot get deep into the cup, and the light that is thrown aside cannot get out. The reading goes over a hill. So *one* reading can belong to two amounts of mud. Dilute and read again!
+*(c)* Each grain throws light to all sides, and some of it flies to the detector. With few grains, twice the mud gives twice the light. With a lot of mud the light cannot get deep into the cup, and the light that is thrown aside cannot get out. The reading goes over a hill. So *one* reading can belong to two amounts of mud. Dilute and read again!
 
 *(d)* It measures how cloudy the water is. The blank is the same water after a good filter, in the same cup. Your drawing says where the light goes, the graph says how the number follows, and only both together show why a high amount can look like a low one.
-:::
-
-::: figure fig:ins-answer-open-box {fig=a3-01-answer-open-box width=0.95}
-The instrument of @exr:ins-unknown-box with the names of its boxes.
 :::
 
 ::: answer exr:ins-window-in-the-corner

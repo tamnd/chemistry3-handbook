@@ -32,7 +32,7 @@ Six instruments, and what each of them shows when the substance is not there.
 
 Some of these need a word.
 
-- A *spectrophotometer* with the shutter closed shows its dark current. With water in the cup it shows nearly all of the light, and not quite, since the cup throws some back.
+- A *spectrophotometer* with the shutter closed shows its dark current. With water in the cup it shows nearly all of the light, but not all of it, since the cup throws some back.
 - A *flame* glows by itself, and it glows brighter when salt water goes in.
 - An *electrode* has no zero at all. In pure water its voltage wanders about, because hardly any ions are there to hold it.
 - A *mass spectrometer* counts the ions of the air and of the grease in its pipes.

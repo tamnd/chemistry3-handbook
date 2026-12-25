@@ -2,7 +2,7 @@
 title: From a current to a number
 ---
 
-A thermometer on a wall shows 21.4 °C all morning. At eleven it jumps to 21.5 °C. Did the room jump? Of course not. It has been getting warmer all the time, a little each minute. The *room* goes up a ramp, and the *number* goes up a staircase.
+A thermometer on a wall shows 21.4 °C all morning. At eleven it jumps to 21.5 °C. Did the room jump? No. It has been getting warmer all the time, a little each minute. The *room* goes up a ramp, and the *number* goes up a staircase.
 
 ## Stairs {#sec:ins-stairs}
 

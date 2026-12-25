@@ -68,7 +68,7 @@ The phone runs on its battery, and no cable is on it while water stands on the t
 
 ## If something goes wrong {#sec:a3-first-aid}
 
-- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the emergency number at once** if somebody chokes, has trouble breathing, does not wake up or has a fit. Do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Somebody has swallowed something from a lab:** call the poison centre at once, and do not make the person vomit.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If you are not sure, call.**

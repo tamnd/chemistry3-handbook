@@ -37,5 +37,5 @@ The button takes the reading of this moment and subtracts it from all that come 
 
 Think of two ways in which this can happen without a good instrument.
 
-First, the steps are too coarse, and the converter cannot show that anything moves. Second, the detector is on its roof, as in @fig:ins-real-top with its 51 equal readings. In a third case the readings really are close together, and all of them are wrong by the same amount, because the blank is wrong. Repeats show how much an instrument *trembles*. They do not show where it *stands*.
+First, the steps are too coarse, and the converter cannot show that anything moves. Second, the detector is on its roof, as in @fig:ins-real-top with its 51 equal readings. In a third case the readings stand close together, and all of them are wrong by the same amount, because the blank is wrong. Repeats show how much an instrument *trembles*. They do not show where it *stands*.
 :::
