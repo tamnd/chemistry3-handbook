@@ -1,0 +1,41 @@
+# O3, chapter 2. [1.1.1]Propellane. The distance of the inside atoms is 160 pm. The side bonds have 150.1 pm, as in cyclopropane, so each bridge stands 127 pm from
+# the axis; the hydrogen atoms have the length and the angle of cyclopropane too. The still picture is figs/O3/o3-02-propellane-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your line of sight and the axis", vi: "Góc giữa hướng nhìn và trục"}
+    unit: "°"
+    digits: 0
+say:
+  along:
+    en: "You look along the axis. One inside atom hides the other, and the three bridges are the blades of a propeller."
+    vi: "Bạn đang nhìn dọc theo trục. Một nguyên tử bên trong che nguyên tử kia, và ba cầu nối là ba cánh của chân vịt."
+  side:
+    en: "You look from the side. All bonds of an inside atom go to one side, and nothing is on its outside."
+    vi: "Bạn đang nhìn từ bên cạnh. Mọi liên kết của nguyên tử bên trong đều hướng về một phía, phía ngoài không có gì."
+  between:
+    en: "The dashed line joins the two inside atoms, 160 pm apart. Is it a bond?"
+    vi: "Đường nét đứt nối hai nguyên tử bên trong, cách nhau 160 pm. Đó có phải là một liên kết không?"
+# By hand: without a turn the axis lies in the page, at 90 degrees to the line of sight. A turn of 90 puts it on the line of sight, and a turn of 25 leaves 65.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: along}
+  - in: {turn: 25, tilt: 0}
+    out: {angle: 65, say: between}
+  - in: {turn: 0, tilt: 60}
+    out: {angle: 90, say: side}
