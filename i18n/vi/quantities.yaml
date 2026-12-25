@@ -260,6 +260,38 @@ factor by which a true curve of fall-off lies below the law of Lindemann: hệ s
 the same factor at the centre of the fall-off: cũng hệ số ấy ở giữa vùng suy giảm
 swings of a spring in one second: số dao động của một lò xo trong một giây
 
+# P5 Molecular Spectroscopy
+
+wavenumber: số sóng
+energy of a shaking state divided by hc: năng lượng của một trạng thái dao động chia cho hc
+energy of a turning state divided by hc: năng lượng của một trạng thái quay chia cho hc
+brightness of a light: cường độ của một chùm sáng
+number of falls of a lifted molecule in one second: số lần một phân tử ở mức cao tự trở về mức thấp trong một giây
+cross section of a molecule for light: tiết diện của một phân tử đối với ánh sáng
+energy of one molecule: năng lượng của một phân tử
+life of a state: thời gian sống của một trạng thái
+bond length: độ dài liên kết
+number of the turning state: số thứ tự của trạng thái quay
+share of the turn around the axis: phần quay quanh trục
+rotational constant as a wavenumber: hằng số quay, viết dưới dạng số sóng
+stretching constant of a turning molecule: hằng số giãn của phân tử đang quay
+number of the shaking state: số thứ tự của trạng thái dao động
+speed of a molecule: tốc độ của một phân tử
+stiffness of a bond: độ cứng của liên kết
+first constant of a real spring: hằng số thứ nhất của lò xo thực
+second constant of a real spring: hằng số thứ hai của lò xo thực
+depth of a valley from its floor: độ sâu của giếng thế tính từ đáy
+depth of a valley from the lowest state: độ sâu của giếng thế tính từ trạng thái thấp nhất
+loss of the rotational constant in one step of the shaking: phần hằng số quay mất đi khi dao động lên một bậc
+coupling of two states as a wavenumber: độ ghép của hai trạng thái, viết dưới dạng số sóng
+mean number of steps after a vertical jump: số bậc trung bình sau một bước nhảy thẳng đứng
+oscillator strength: lực dao động tử
+full width of a line at half of its height: bề rộng toàn phần của vạch ở nửa chiều cao
+ionization energy of one molecule: năng lượng ion hoá của một phân tử
+energy of motion of an electron that leaves: động năng của electron bay ra
+difference of the two ways in the machine: hiệu hai quãng đường ánh sáng trong máy
+optical depth at one wavenumber: độ sâu quang học tại một số sóng
+
 # P7 Electrochemistry
 
 conductivity: độ dẫn điện
