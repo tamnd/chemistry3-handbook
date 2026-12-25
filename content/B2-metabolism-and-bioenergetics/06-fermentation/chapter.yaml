@@ -1,0 +1,35 @@
+title: "Fermentation"
+budget: 36
+concepts: [redox-balance]
+figures:
+  - b2-06-opening-thrown-away
+  - b2-06-three-views-foam
+  - b2-06-trays-come-round
+  - b2-06-trays-run-out
+  - b2-06-check-full-trays
+  - b2-06-carbon-dioxide-leaves
+  - b2-06-hydride-to-aldehyde
+  - b2-06-which-carbon-is-gas
+  - b2-06-check-alcohol-books
+  - b2-06-one-step-to-lactate
+  - b2-06-charges-on-both-sides
+  - b2-06-where-the-acid-comes-from
+  - b2-06-check-the-acid
+  - b2-06-what-gives-what
+  - b2-06-same-work-more-sugar
+  - b2-06-half-the-air
+  - b2-06-check-same-work
+  - b2-06-fuel-left-in-lactate
+  - b2-06-lactate-travels
+  - b2-06-follow-the-electrons
+  - b2-06-check-lactate
+  - b2-06-map-fermentation
+  - b2-06-lab-four-cups
+  - b2-06-lab-foam-curves
+  - b2-06-data-mass-lost
+  - b2-06-error-fermentation-makes-atp
+  - b2-06-problem-other-fermentations
+  - b2-06-summary-empty-trays
+sims: []
+data: [three-fermentations]
+sources: [brooks2020, cardinale2020, fagernes2017, malina2021, nistethanol2026, poisoncontrolsalt2026, robergs2004, robergs2021, schwane1983, wikipediacoricycle2026, wikipediaethanolfermentation2026, wikipediafermentation2026, wikipediapasteureffect2026, wikipediapyruvatedecarboxylase2026]
