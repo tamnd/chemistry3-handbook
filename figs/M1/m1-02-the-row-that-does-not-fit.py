@@ -20,5 +20,5 @@ def row(c):
     c.arrow((x, low + 0.16), (x, high - 0.2), color=GREY, width=1.2)
     c.polygon([(x - 0.17, high), (x, high - 0.17), (x + 0.17, high), (x, high + 0.17)], color=RIGHT, fill="white", width=1.8)
     say(c, x + 0.3, low - 0.35, bold("66.5, as printed"), pos="right", color=SMALL)
-    say(c, x - 0.3, high + 0.4, bold("96, from the printed constant"), pos="left", color=RIGHT)
+    say(c, x - 0.3, high + 0.4, bold("96, from its constant"), pos="left", color=RIGHT)
     says(c, 13.1, 7.05, "measured")

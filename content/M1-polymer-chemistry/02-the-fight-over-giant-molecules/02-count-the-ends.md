@@ -48,7 +48,7 @@ Say that you can read the volume to 0.03 mL. Then 1.75 mL is known to 2 percent,
 The molar mass that you would report, when the volume is wrong by 0.03 mL in either direction. The band is narrow on the left and opens like a trumpet. Computed for 1 g and a base with 0.10 mol/L.
 :::
 
-This is no invention of ours. The largest number from the ends in the table of the lecture is 15,100. For longer chains, says the text, this molecular weight "can not be determined" [@staudinger1953, page 406]. The figure tells you why. You will find better ways of counting ends today, with colour or with [[NMR spectrum|NMR]], and each of them moves the trumpet to the right. None of them closes it.
+This is no invention of ours. The largest number from the ends in the table of the lecture is 15,100. For longer chains, says the text, this molecular weight "can not be determined" [@staudinger1953, page 406]. The figure tells you why. You will find better ways of counting ends today, with colour or with [[nmr-spectrum|NMR]], and each of them moves the trumpet to the right. None of them closes it.
 
 ## When the count lies {#sec:gnt-when-it-lies}
 

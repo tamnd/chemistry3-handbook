@@ -9,13 +9,13 @@ N = 9
         alt="One molecule: three chains of nine beads that start at one common bead. The outer end of each arm is red.")
 def star(c):
     page(c, FULL, 1.9)
-    x, y = 6.7, 2.25
-    for turn, bend in ((175, 3), (5, 3), (35, 0)):
+    x, y = 6.7, 2.4
+    for turn, bend in ((180, 0), (25, 0), (-25, 0)):
         a, spots = math.radians(turn), [(x, y)]
         for k in range(N):
             b = a + math.radians(bend * (1 if turn < 90 else -1) * k * 1.6) if bend else a
             px, py = spots[-1]
-            spots.append((px + 0.42 * math.cos(b), py + 0.42 * math.sin(b) * 0.9))
+            spots.append((px + 0.42 * math.cos(b), py + 0.42 * math.sin(b)))
         c.path(spots, color=CHAIN, width=1.6)
         for k, p in enumerate(spots[1:]):
             last = k == N - 1

@@ -32,7 +32,7 @@ def build(c):
     part(c, 4.9, 3.7, "a", True, False)
     part(c, 6.5, 3.7, "b", False, True)
     c.segment((5.9, 3.7), (6.5, 3.7), color="ink", width=2.4)
-    say(c, 6.2, 4.12, "ester", color=GREY)
+    say(c, 6.2, 4.3, "ester", color=GREY)
     say(c, 8.3, 3.7, "$+\\;\\mathrm{H}_2\\mathrm{O}$", pos="right", color=GREY)
     say(c, 0.1, 2.7, bold("eight pieces, two free ends"), pos="right")
     for k in range(8):

@@ -28,8 +28,8 @@ def cell(c):
         fan(c, x0, y, 2.0, 4.6, 14, "white", GREY, 1.3)
         fan(c, x0, y, cut, 4.6, 14, tint(CHAIN, 0.85))
         fan(c, x0, y, 2.0, 4.6, 14, None, GREY, 1.3)
-        n = (34, 30, 24)[k]
-        for px, py in places(5 + k, (x0 + cut, y - 1.05, x0 + 4.5, y + 1.05), 4 * n // 2, 0.16):
+        n = (34, 28, 13)[k]
+        for px, py in places(5 + k, (x0 + cut, y - 1.05, x0 + 4.5, y + 1.05), 2 * n, 0.15):
             if cut + 0.08 < math.dist((px, py), (x0, y)) < 4.5 and abs(math.degrees(math.atan2(py - y, px - x0))) < 12.6:
                 c.circle((px, py), 0.055, n=12, color=CHAIN, fill=CHAIN, width=0.3)
         if k:

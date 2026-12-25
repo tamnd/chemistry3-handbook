@@ -30,7 +30,7 @@ def trumpet(c):
     g.names("true molar mass in g/mol", "reported molar mass in g/mol")
     g.line([(3, 3), (5.4, 5.4)], CHAIN, 1.8)
     say(c, g.x(3.25), g.y(4.75), bold("too little base read"), pos="right", color=SMALL)
-    c.segment((g.x(4.12), g.y(4.75)), (g.x(4.96), g.y(5.08)), color=GREY, width=0.7)
+    c.segment((g.x(3.92), g.y(4.75)), (g.x(4.96), g.y(5.08)), color=GREY, width=0.7)
     say(c, g.x(5.38), g.y(3.75), bold("too much base read"), pos="left", color=SMALL)
     c.segment((g.x(5.08), g.y(3.9)), (g.x(5.08), g.y(4.87)), color=GREY, width=0.7)
     says(c, 13.1, 6.8, "computed")

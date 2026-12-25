@@ -39,8 +39,8 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A solution has 0.010 mol of particles in one litre at 298 K. How large is its [[osmotic pressure]]? (@eq:osm-van-t-hoff in Volume P3)
-2. An acid is titrated with 1.75 mL of a base with 0.100 mol/L, one to one. How much acid was it? ([[molar mass]] and [[amount of substance]] are in Volume P1)
+1. A solution has 0.010 mol of particles in one litre at 298 K. How large is its [[osmotic-pressure]]? (@eq:osm-van-t-hoff in Volume P3)
+2. An acid is titrated with 1.75 mL of a base with 0.100 mol/L, one to one. How much acid was it? ([[molar-mass]] and [[amount-of-substance]] are in Volume P1)
 3. A straight line on a graph with two logarithmic axes has the slope 1. The quantity on the lower axis becomes ten times as large. What happens to the other one? (Volume F3 has the logarithm.)
 
 The answers are: $0.010 \times 8.314 \times 298 = 24.8$ in kPa, a quarter of the pressure of the air; 0.175 mmol; it also becomes ten times as large.

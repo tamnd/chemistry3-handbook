@@ -79,10 +79,10 @@ The line meets the axis at 24.8 Pa m³/kg, so $M = \qty{100000}{g/mol}$. From th
 2. $M = RT/24.8 = 2478/24.8 = \qty{100}{kg/mol}$.
 3. $2478/34.7 = \qty{71}{kg/mol}$.
 4. In a good solvent the chains keep each other at a distance, so each of them has less room, and the pressure is higher than the count.
-:::
 
 ::: figure fig:gnt-answer-osmosis {fig=m1-02-answer-osmosis-graph width=1}
 The line for @exr:gnt-four-pressures and the place where it starts.
+:::
 :::
 
 ::: answer exr:gnt-three-ends

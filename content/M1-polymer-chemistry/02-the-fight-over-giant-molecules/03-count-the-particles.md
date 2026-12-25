@@ -6,7 +6,7 @@ title: Count the Particles
 
 The ends give out where the chains get long. We need a method that counts the chains themselves and does not care what they look like. You know one from Volume P3.
 
-A wall with fine holes lets the solvent through and holds the chains back. Pure solvent stands on one side, the solution on the other. Solvent moves into the solution, and the liquid there climbs in a tube until its weight stops the flow (@fig:gnt-membrane). The pressure of this column is the [[osmotic pressure]] $\Pi$.
+A wall with fine holes lets the solvent through and holds the chains back. Pure solvent stands on one side, the solution on the other. Solvent moves into the solution, and the liquid there climbs in a tube until its weight stops the flow (@fig:gnt-membrane). The pressure of this column is the [[osmotic-pressure]] $\Pi$.
 
 ::: figure fig:gnt-membrane {fig=m1-02-count-with-a-membrane width=1}
 A wall that holds chains back, and a tube that shows the push. The height is drawn and not to scale.

@@ -26,4 +26,4 @@ def line(c):
         c.circle((x, y), 0.1, n=20, color=ink, fill=ink, width=0.8)
         top = foot + 1.1 if side > 0 else foot - 0.27
         say(c, x + move, top, [bold(str(year)), *words], color=ink if year < 1900 else CHAIN)
-    say(c, (at(1845) + at(1912)) / 2, y - 0.4, "eighty years in which nobody can say how large it is", color=GREY)
+    say(c, (at(1840) + at(1895)) / 2, y - 0.4, "eighty years without an answer", color=GREY)

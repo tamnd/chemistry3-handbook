@@ -8,7 +8,7 @@ Take a piece of raw rubber. When it falls apart in strong heat, a small molecule
 
 *The clump.* Rubber is a small molecule, perhaps a ring of a few pieces. The rings attract each other weakly, and a great many of them gather in the solution. The large thing that you notice is a crowd.
 
-*The chain.* Each piece is tied to the next one by an ordinary [[covalent bond]], a thousand times and more. The large thing is one molecule.
+*The chain.* Each piece is tied to the next one by an ordinary [[covalent-bond]], a thousand times and more. The large thing is one molecule.
 
 We need two words. They were at home in chemistry long before the quarrel, and today they carry the meaning of the winning side.
 

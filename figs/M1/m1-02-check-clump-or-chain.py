@@ -2,7 +2,7 @@
 
 from _m1_02 import FULL, SOFT, bold, figure, frame, page, say
 
-CARDS = [["In another solvent", "the particles are ten", "times smaller."], ["The solution is", "thick."], ["All double bonds are", "gone. The particles are", "as large as before."], ["The substance makes", "no crystals."]]
+CARDS = [["In another solvent", "the particles are ten", "times smaller."], ["The solution is", "thick."], ["All double bonds", "are gone. The", "particles are as", "large as before."], ["The substance makes", "no crystals."]]
 
 
 @figure("m1-02-check-clump-or-chain", size=(FULL, 1.35), aspect="auto", kind="story",
