@@ -143,3 +143,8 @@
   dim: 1
   unit: 1
   home: B1/11-lipids-and-membranes
+- symbol: p
+  name: molar mass of the proton
+  dim: M N^-1
+  unit: kg/mol
+  home: B1/13-finding-and-weighing-biomolecules
