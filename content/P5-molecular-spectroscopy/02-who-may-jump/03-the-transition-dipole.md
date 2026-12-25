@@ -144,5 +144,5 @@ For the way up one measures how much light is gone. Chapter 1 gave each molecule
 $$ \text{area} = \frac{2\pi^2\tilde\nu}{3\varepsilon_0hc}\,\lvert\mu_{ul}\rvert^2 = 4.162\times10^{-19}\;\mathrm{cm} \times \frac{\tilde\nu}{\mathrm{cm^{-1}}}\left(\frac{\mu_{ul}}{\mathrm D}\right)^2. $$ {#eq:jmp-area}
 
 Here is the third again, for the directions, and here is the square. The formula is a bridge with two directions. Theory comes from the right with a dipole and says how dark a line will be. A measurement comes from the left. The shaking band of carbon monoxide has the area 1.032 × 10⁻¹⁷ cm at 2143 cm⁻¹ [@exomolco]. So its transition dipole is
-$$ \mu = \sqrt{\frac{1.032\times10^{-17}}{4.162\times10^{-19} \cdot 2143}}\;\mathrm D = \qty{0.108}{D}. $$
+$$ \mu = \sqrt{\frac{1.032\times10^{-17}}{4.162\times10^{-19} \cdot 2143}}\;\mathrm D = 0.108\;\mathrm D. $$
 For hydrogen chloride the same sum gives 0.072 D from 6.27 × 10⁻¹⁸ cm at 2886 cm⁻¹ [@exomolhcl]. So the first table of this chapter was a table of two transition dipoles, in disguise.
