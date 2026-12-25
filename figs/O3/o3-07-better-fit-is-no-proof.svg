@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="194.47pt" viewBox="0 0 376.23 194.47">
 <!-- figure o3-07-better-fit-is-no-proof from figs/O3/o3-07-better-fit-is-no-proof.py, function better_fit; fig:ham-better-fit -->
-<metadata id="m3-figure">{"name": "o3-07-better-fit-is-no-proof", "source": "figs/O3/o3-07-better-fit-is-no-proof.py", "function": "better_fit", "labels": ["fig:ham-better-fit"], "sha256": "517357a3c0ad8b61976166264d82f56a897f9f842746fb3ff0a5592bbb52c566", "kind": "graph", "alt": "Two graphs with the same seven rates. On the left against sigma, with the slope minus 2.0 and R squared 0.88. On the right against sigma plus, with the slope minus 1.8 and R squared 0.93. Para CH3 stands above the line in both, and nearer to it on the right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-better-fit-is-no-proof", "source": "figs/O3/o3-07-better-fit-is-no-proof.py", "function": "better_fit", "labels": ["fig:ham-better-fit"], "sha256": "ffe20a9fbd83002aa9feb9131b65bb1c4927a9d64c68ed5dbcfa7f399ef53be0", "kind": "graph", "alt": "Two graphs with the same seven rates. On the left against sigma, with the slope minus 2.0 and R squared 0.88. On the right against sigma plus, with the slope minus 1.8 and R squared 0.94. Para CH3 stands above the line in both, and nearer to it on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

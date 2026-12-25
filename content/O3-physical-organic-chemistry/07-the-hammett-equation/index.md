@@ -6,7 +6,7 @@ title: The Hammett Equation
 Before you read on: which of these nine clocks runs the fastest, and which one the slowest? The place where the reaction happens is the same in all nine.
 :::
 
-Nine flasks stand in a row. In each of them is the same ester, ethyl benzoate, with one small difference. In the first flask nothing has been changed. In the others, one hydrogen atom of the ring has given its place to a guest: a methyl group here, a chlorine atom there, in one flask a nitro group. Then hydroxide goes into all nine, and nine clocks start.
+Nine flasks stand in a row. In each of them is the same ester, ethyl benzoate, with one small difference. In the first flask nothing has been changed. In the others, one hydrogen atom of the ring has given its place to a guest: a methyl group here, a chlorine atom there, in one flask a nitro group. Then hydroxide goes into all nine, and nine clocks start. Hydroxide burns the skin and the eyes [@pubchem2026]. In this chapter it stays on paper, and so do all the other substances.
 
 Hydroxide has no interest in the ring. It comes to the carbon atom of the C=O group, it stays, and in the end the ester is cut in two (@sec:acy-with-base). The guest is not near that place. In the flask with the nitro group, the guest sits on the far side of the ring. Count the bonds from the nitrogen atom to the carbon that is attacked: there are five. The guest touches nothing. It does not move, it does not react, and at the end of the day it is still there.
 

@@ -7,11 +7,11 @@ ROWS = relative(BENZYL, 0)
 
 @figure("o3-07-better-fit-is-no-proof", size=(FULL, 2.75), aspect="auto", kind="graph",
         alt="Two graphs with the same seven rates. On the left against sigma, with the slope minus 2.0 and R squared 0.88. On the right "
-            "against sigma plus, with the slope minus 1.8 and R squared 0.93. Para CH3 stands above the line in both, and nearer to it "
+            "against sigma plus, with the slope minus 1.8 and R squared 0.94. Para CH3 stands above the line in both, and nearer to it "
             "on the right.")
 def better_fit(c):
     page(c, FULL, 2.75)
-    for k, (axis, goal) in enumerate(((SIGMA_NAME, 0.88), (r"$\sigma^+$", 0.93))):
+    for k, (axis, goal) in enumerate(((SIGMA_NAME, 0.88), (r"$\sigma^+$", 0.94))):
         x = 1.35 + 6.5 * k
         f = graph(c, (x, 1.1, x + 5.4, 6.0), (-0.4, 0.8), (-1.3, 1.2), axis, RATE_NAME if k == 0 else "", [-0.4, 0, 0.4, 0.8], [-1, 0, 1], yd=0)
         pts = [(p, g, s if k == 0 else PLUS[g][0 if p == "m" else 1] if g != "H" else 0.0, v) for p, g, s, v in ROWS]

@@ -106,6 +106,8 @@ The word "or" stands in the second point three times, and it stands there for a 
 Slopes of ten reactions [@roberts1977]. Above zero the place near the ring gets richer in electrons, and below zero it gets poorer.
 :::
 
+Most of these substances harm a person, and they stay on paper here [@pubchem2026]. Aniline is a poison that also goes through the skin. Benzoyl chloride burns the skin and the eyes, and diphenylmethyl chloride irritates them. Iodoethane is harmful, and it may cause allergy or asthma when it is breathed in. Methanol is a poison and catches fire easily. Acetone and ethanol, the liquids of the tables, catch fire easily too.
+
 *Benzoic acid and phenylacetic acid.* Both end as a COO⁻ group with a full minus. In phenylacetic acid a $\ce{CH2}$ group stands between it and the ring. The slope falls from 1.00 to 0.49 (@fig:ham-far-less). The charge is the same, the distance is not. One $\ce{CH2}$ takes about half of the news away.
 
 ::: figure fig:ham-far-less {fig=o3-07-far-from-the-ring-less-slope width=1}
