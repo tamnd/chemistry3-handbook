@@ -24,7 +24,7 @@ GAPS = {"Cr3+": 17400, "V2+": 12600, "Ni2+": 8500, "Fe2+": 10400, "Co2+": 9300, 
 
 def name(ion):
     """'Cr3+' as a formula for a label."""
-    return rf"\ce{{{ion[:-2]}^{ion[-2:]}}}"
+    return rf"\ce{{{ion[:-2]}^{{{ion[-2:]}}}}}"
 
 
 def stay(ion):

@@ -89,7 +89,7 @@ Nickel(II) is the slowest of the labile ones. "Labile" is not one speed.
 ::: solution exr:exg-two-bottles
 1. M. Its half-life is 1 minute, that of N is 10 minutes.
 2. N, with 0.9 of the metal against 0.4.
-3. M, because its colour is deeper after two minutes: 0.30 against 0.12. The person has read a speed and called it stable. (After four and a half minutes or so both are equal, and after that N leads.)
+3. M, because its colour is deeper after two minutes: 0.30 against 0.12. The person has read a speed and called it stable. (After about eight and a half minutes both are equal, and after that N leads.)
 4. N lies further to the right (stronger) and further up (slower) than M.
 :::
 
