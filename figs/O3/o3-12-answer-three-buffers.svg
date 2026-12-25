@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.44pt" height="183.67pt" viewBox="0 0 360.44 183.67">
 <!-- figure o3-12-answer-three-buffers from figs/O3/o3-12-answer-three-buffers.py, function answer_three_buffers; fig:nbr-answer-buffers -->
-<metadata id="m3-figure">{"name": "o3-12-answer-three-buffers", "source": "figs/O3/o3-12-answer-three-buffers.py", "function": "answer_three_buffers", "labels": ["fig:nbr-answer-buffers"], "sha256": "98161bcac07702590718198fdac44e619f285f4c5d1a86ded31f67bf1349b4ad", "kind": "graph", "alt": "The three slopes against the part of the buffer that is base. The points at 0.09, 0.50 and 0.91 lie on a line through zero that reaches 10 times ten to the minus three at the part 1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-answer-three-buffers", "source": "figs/O3/o3-12-answer-three-buffers.py", "function": "answer_three_buffers", "labels": ["fig:nbr-answer-buffers"], "sha256": "841b92cbf6dc934e16a877b021345c0507f1c28424d8203f40bb8ca6ce0e021b", "kind": "graph", "alt": "The three slopes against the part of the buffer that is base. The points at 0.09, 0.50 and 0.91 lie on a line through zero that reaches 10 times ten to the minus three at the part 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -254,31 +254,31 @@
 <use xlink:href="#glyph-0-28" x="122.3" y="24.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="68.606" y="148.653"/>
-<use xlink:href="#glyph-0-29" x="73.251" y="148.653"/>
+<use xlink:href="#glyph-0-9" x="71.238" y="144.861"/>
+<use xlink:href="#glyph-0-29" x="75.883" y="144.861"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="82.022" y="148.653"/>
-<use xlink:href="#glyph-0-1" x="86.184" y="148.653"/>
-<use xlink:href="#glyph-0-0" x="88.153" y="148.653"/>
+<use xlink:href="#glyph-0-6" x="84.654" y="144.861"/>
+<use xlink:href="#glyph-0-1" x="88.816" y="144.861"/>
+<use xlink:href="#glyph-0-0" x="90.785" y="144.861"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="144.553" y="103.464"/>
-<use xlink:href="#glyph-0-29" x="149.198" y="103.464"/>
+<use xlink:href="#glyph-0-9" x="106.935" y="92.683"/>
+<use xlink:href="#glyph-0-29" x="111.58" y="92.683"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="157.969" y="103.464"/>
-<use xlink:href="#glyph-0-1" x="162.131" y="103.464"/>
-<use xlink:href="#glyph-0-0" x="164.1" y="103.464"/>
+<use xlink:href="#glyph-0-3" x="120.352" y="92.683"/>
+<use xlink:href="#glyph-0-1" x="124.514" y="92.683"/>
+<use xlink:href="#glyph-0-0" x="126.483" y="92.683"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="220.527" y="58.304"/>
-<use xlink:href="#glyph-0-29" x="225.172" y="58.304"/>
+<use xlink:href="#glyph-0-9" x="182.882" y="47.523"/>
+<use xlink:href="#glyph-0-29" x="187.527" y="47.523"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="233.944" y="58.304"/>
-<use xlink:href="#glyph-0-1" x="238.106" y="58.304"/>
-<use xlink:href="#glyph-0-0" x="240.075" y="58.304"/>
+<use xlink:href="#glyph-0-7" x="196.298" y="47.523"/>
+<use xlink:href="#glyph-0-1" x="200.46" y="47.523"/>
+<use xlink:href="#glyph-0-0" x="202.429" y="47.523"/>
 </g>
 <g fill="#6b4e8a">
 <use xlink:href="#glyph-0-17" x="257.227" y="53.154"/>

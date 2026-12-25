@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o3-12-problem-ph-curve from figs/O3/o3-12-problem-ph-curve.py, function problem_ph_curve; fig:nbr-problem-ph -->
-<metadata id="m3-figure">{"name": "o3-12-problem-ph-curve", "source": "figs/O3/o3-12-problem-ph-curve.py", "function": "problem_ph_curve", "labels": ["fig:nbr-problem-ph"], "sha256": "2edd5fd6602d86e3804adf42ae13950e6525e793015100d500dced276c2decc2", "kind": "graph", "alt": "Logarithm of the rate constant against pH from 1 to 11 for two esters. Below pH 2 both lie on one falling line. The full curve turns up between pH 3 and 4 and is flat near minus 5 from pH 5 to 8. The dashed curve has its floor near minus 7. Both rise at the right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-problem-ph-curve", "source": "figs/O3/o3-12-problem-ph-curve.py", "function": "problem_ph_curve", "labels": ["fig:nbr-problem-ph"], "sha256": "dbd4af1315cb12511f358b1cb4c59780e743c0f912837808d6b854be657b5816", "kind": "graph", "alt": "Logarithm of the rate constant against pH from 1 to 11 for two esters. Below pH 2 both lie on one falling line. The full curve turns up between pH 3 and 4 and is flat near minus 5 from pH 5 to 8. The dashed curve has its floor near minus 7. Both rise at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -256,17 +256,17 @@
 <use xlink:href="#glyph-0-10" x="190.286" y="93.887"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-19" x="149.518" y="152.511"/>
-<use xlink:href="#glyph-0-14" x="156.2" y="152.511"/>
-<use xlink:href="#glyph-0-20" x="158.625" y="152.511"/>
-<use xlink:href="#glyph-0-21" x="161.451" y="152.511"/>
-<use xlink:href="#glyph-0-24" x="166.264" y="152.511"/>
-<use xlink:href="#glyph-0-25" x="170.772" y="152.511"/>
-<use xlink:href="#glyph-0-20" x="175.522" y="152.511"/>
+<use xlink:href="#glyph-0-19" x="129.384" y="170.751"/>
+<use xlink:href="#glyph-0-14" x="136.066" y="170.751"/>
+<use xlink:href="#glyph-0-20" x="138.49" y="170.751"/>
+<use xlink:href="#glyph-0-21" x="141.316" y="170.751"/>
+<use xlink:href="#glyph-0-24" x="146.129" y="170.751"/>
+<use xlink:href="#glyph-0-25" x="150.637" y="170.751"/>
+<use xlink:href="#glyph-0-20" x="155.387" y="170.751"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-14" x="180.585" y="152.511"/>
-<use xlink:href="#glyph-0-20" x="183.009" y="152.511"/>
+<use xlink:href="#glyph-0-14" x="160.45" y="170.751"/>
+<use xlink:href="#glyph-0-20" x="162.874" y="170.751"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-26" x="348.716" y="197.333"/>

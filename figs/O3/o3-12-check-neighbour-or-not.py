@@ -10,7 +10,7 @@ from _o3_12_draw import FULL, page, ACID, molecules, put, words, figure
 def check_neighbour_or_not(c):
     page(c, FULL, 3.0)
     NAMES = ("aspirin", "4-acetoxybenzoic-acid", "phenyl-acetate", "monomethyl-cis-butenedioate", "monomethyl-trans-butenedioate")
-    for k, (name, x, y) in enumerate(zip(NAMES, (0.7, 4.8, 9.75, 2.6, 8.2), (5.6, 5.6, 5.6, 1.75, 1.75), strict=True)):
+    for k, (name, x, y) in enumerate(zip(NAMES, (0.7, 4.8, 10.05, 2.6, 8.2), (5.6, 5.6, 5.6, 1.75, 1.75), strict=True)):
         mol = molecules.structure(f"structures/{name}.yaml")
         put(c, lambda cc, p, mol=mol: molecules.skeletal(cc, mol, p, bond=0.72), x, y)
         words(c, x - 0.35, y + 1.2, str(k + 1), ACID)

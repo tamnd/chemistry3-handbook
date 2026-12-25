@@ -14,6 +14,6 @@ def answer_three_buffers(c):
     for ph in (4, 5, 6):
         part = 1 / (1 + 10 ** (5.0 - ph))
         computed(c, *at(part, 10 * part), BASE, 0.1)
-        words(c, at(part, 0)[0] - 0.2, at(0, 10 * part)[1] + (0.45 if ph == 4 else 0.2), f"pH {ph}.0", pos="right" if ph == 4 else "left")
+        words(c, at(part, 0)[0] + (0.3 if ph == 4 else -0.2), at(0, 10 * part)[1] + (-0.06 if ph == 4 else 0.2), f"pH {ph}.0", pos="right" if ph == 4 else "left")
     lines(c, 9.6, 4.6, ["base only: 0.010 L/(mol s)", "acid only: zero"], BASE, pos="right")
     model(c, 13.4, 0.4)

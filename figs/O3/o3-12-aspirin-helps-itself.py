@@ -16,5 +16,5 @@ def aspirin_helps_itself(c):
         a, _ = state(c, record, 1, 0.3, y, bond=0.76)
         x = molecules.reaction_arrow(c, (a.box[2] + 0.2, y), "->", 0.95)[2]
         state(c, record, 2, x + 0.25, y, bond=0.76)
-        lines(c, 10.0, y, talk, pos="right")
+        lines(c, 9.85, y, talk, pos="right")
     c.segment((0.25, 4.45), (13.4, 4.45), color="light", width=0.8)

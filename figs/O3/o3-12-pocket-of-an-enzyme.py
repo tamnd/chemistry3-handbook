@@ -23,9 +23,9 @@ def pocket_of_an_enzyme(c):
     v = v / np.linalg.norm(v)
     axis = np.array([u, v, np.cross(u, v)])
     q, w = (p - middle) @ axis.T, (s - middle) @ axis.T
-    k = 4.9 / (q[:, 1].max() - q[:, 1].min())
+    k = 4.4 / (q[:, 1].max() - q[:, 1].min())
     low = q[:, 1].min()
-    place = lambda r: (3.75 + k * r[0], 1.5 + k * (r[1] - low))
+    place = lambda r: (3.5 + k * r[0], 1.7 + k * (r[1] - low))
     steps = []
     for i in range(len(q) - 1):
         a, b = q[max(i - 1, 0)], q[min(i + 2, len(q) - 1)]
@@ -43,7 +43,7 @@ def pocket_of_an_enzyme(c):
     use = [i for i, n in enumerate(names) if n[1] not in ("N", "C", "O")]
     atoms = [(names[i][2], *(w[i] - (w[near[1]] + w[near[2]]) / 2)) for i in use]
     bonds = [(a, b) for a in range(len(use)) for b in range(a) if np.linalg.norm(s[use[a]] - s[use[b]]) < 1.7]
-    balls(c, atoms, bonds, 0, 0, 0.46, (10.9, 4.4), dashes=((use.index(near[1]), use.index(near[2])),))
-    words(c, 10.9, 5.0, f"{near[0]:.1f} Å", "#BE123C")
-    words(c, 9.3, 0.7, "glutamic acid 35", ACID)
-    words(c, 12.35, 0.7, "aspartic acid 52", FREE)
+    balls(c, atoms, bonds, 0, 0, 0.46, (10.7, 4.4), dashes=((use.index(near[1]), use.index(near[2])),))
+    words(c, 10.7, 5.0, f"{near[0]:.1f} Å", "#BE123C")
+    words(c, 9.0, 0.7, "glutamic acid 35", ACID)
+    words(c, 11.95, 0.7, "aspartic acid 52", FREE)
