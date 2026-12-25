@@ -156,7 +156,7 @@ def metals(c):
 def boxes(c):
     page(c, FULL, 2.9)
     names = (("the factory",), ("the mud",), ("mussels, small fish",), ("larger fish",), ("people and cats",))
-    said = (("a part leaves as", "a methyl compound"), ("2 kg in a tonne,", "at the canal, 1959"), ("live in the mud", "or beside it"), ("eat the", "small ones"), ("ate the catch", "each day"))
+    said = (("a part leaves with", "a methyl group"), ("2 kg in a tonne,", "at the canal, 1959"), ("live in the mud", "or beside it"), ("eat the", "small ones"), ("ate the catch", "each day"))
     w, gap = 2.3, 0.4
     for k in range(5):
         x0 = 0.2 + (w + gap) * k
@@ -236,8 +236,8 @@ def hand(c, x, y, s=0.32, color=COMPUTED):
         alt="Six cards with a hand on each: new mines, trade, lamps and thermometers, works, small gold mines, coal. An arrow runs from the first card to the last ones and on to air, land and water.")
 def treaty(c):
     page(c, FULL, 2.9)
-    cards = (("the mine", "no new ones", 0, 1), ("the trade", "only with a permission", 1, 1), ("lamps, thermometers", "less or none in them", 2, 1),
-             ("works", "other ways to make it", 0, 0), ("small gold mines", "a plan for less", 1, 0), ("coal", "clean the smoke", 2, 0))
+    cards = (("the mine", "no new ones", 0, 1), ("the trade", "with a permission", 1, 1), ("lamps, thermometers", "less or none in them", 2, 1),
+             ("works", "other ways", 0, 0), ("small gold mines", "a plan for less", 1, 0), ("coal", "clean the smoke", 2, 0))
     for name, does, i, j in cards:
         x0, y0 = 0.2 + 3.55 * i, 0.6 + 3.2 * j
         card(c, x0, y0, x0 + 3.2, y0 + 2.75, color=COMPUTED, fill=tint(COMPUTED, 0.93))
@@ -261,7 +261,7 @@ def bay(c):
     c.polygon(coast, color=None, fill=WET, layer=FILL)
     c.path(coast[1:], color=WATER, width=1.2)
     works(c, 0.95, 3.4, 0.6)
-    words(c, 1.05, 2.95, "factory", size=FINE)
+    words(c, 0.8, 2.3, "factory", size=FINE)
     for name, x, y, v in (("A", 2.6, 3.7, 900), ("B", 4.6, 2.6, 300), ("C", 7.6, 4.1, 60), ("D", 11.6, 3.2, 8)):
         c.point((x, y), color=STUFF, r=3.0, hollow=True)
         words(c, x, y + 0.5, name)

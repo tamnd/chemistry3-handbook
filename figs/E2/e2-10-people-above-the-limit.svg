@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-10-people-above-the-limit from figs/E2/e2-10-graphs.py, function people; fig:hgm-people -->
-<metadata id="m3-figure">{"name": "e2-10-people-above-the-limit", "source": "figs/E2/e2-10-graphs.py", "function": "people", "labels": ["fig:hgm-people"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Pairs of bars for the surveys of 2000 and 2009, in eight classes of arsenic in micrograms per litre. 0 to 10: 57.9 and 68.0 percent. 10 to 50: 17.1 and 18.7. 50 to 100: 8.9 and 7.2. Each class above holds less than 6 percent. Two dashed marks stand at 10 and at 50."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-people-above-the-limit", "source": "figs/E2/e2-10-graphs.py", "function": "people", "labels": ["fig:hgm-people"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "alt": "Pairs of bars for the surveys of 2000 and 2009, in eight classes of arsenic in micrograms per litre. 0 to 10: 57.9 and 68.0 percent. 10 to 50: 17.1 and 18.7. 50 to 100: 8.9 and 7.2. Each class above holds less than 6 percent. Two dashed marks stand at 10 and at 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

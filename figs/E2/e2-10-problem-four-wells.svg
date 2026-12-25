@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-10-problem-four-wells from figs/E2/e2-10-pipes.py, function four; fig:hgm-problem-four-wells -->
-<metadata id="m3-figure">{"name": "e2-10-problem-four-wells", "source": "figs/E2/e2-10-pipes.py", "function": "four", "labels": ["fig:hgm-problem-four-wells"], "sha256": "b1ada660a1147b71e2cc9b8e241a3680af03ef2683951c9b27154ccde2e2f0e4", "kind": "drawing", "alt": "Four pumps with their tubes on one scale of depth. 25 metres deep and 150 micrograms of arsenic per litre, 40 metres and 8, 45 metres and 18, 170 metres and 4. The numbers are invented."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-problem-four-wells", "source": "figs/E2/e2-10-pipes.py", "function": "four", "labels": ["fig:hgm-problem-four-wells"], "sha256": "5e7c4ef3903b398e548a4df15291c515fc4cd83fb0edb946eb4ea3cc8001c0f1", "kind": "drawing", "alt": "Four pumps with their tubes on one scale of depth. 25 metres deep and 150 micrograms of arsenic per litre, 40 metres and 8, 45 metres and 18, 170 metres and 4. The numbers are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

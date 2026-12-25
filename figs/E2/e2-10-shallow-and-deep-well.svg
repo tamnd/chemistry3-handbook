@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-10-shallow-and-deep-well from figs/E2/e2-10-pipes.py, function wells; fig:hgm-two-wells -->
-<metadata id="m3-figure">{"name": "e2-10-shallow-and-deep-well", "source": "figs/E2/e2-10-pipes.py", "function": "wells", "labels": ["fig:hgm-two-wells"], "sha256": "b1ada660a1147b71e2cc9b8e241a3680af03ef2683951c9b27154ccde2e2f0e4", "kind": "drawing", "alt": "A cut through the ground to a depth of 200 metres. Two pumps stand beside houses. One tube ends at 40 metres in young sand with dark pieces of old plants and red dots for arsenic in the water. The other tube goes down to 170 metres into old sand, where there is one red dot. Marks at the side: between 10 and 70 metres end most wells with much arsenic, below 150 metres there is usually little."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-shallow-and-deep-well", "source": "figs/E2/e2-10-pipes.py", "function": "wells", "labels": ["fig:hgm-two-wells"], "sha256": "5e7c4ef3903b398e548a4df15291c515fc4cd83fb0edb946eb4ea3cc8001c0f1", "kind": "drawing", "alt": "A cut through the ground to a depth of 200 metres. Two pumps stand beside houses. One tube ends at 40 metres in young sand with dark pieces of old plants and red dots for arsenic in the water. The other tube goes down to 170 metres into old sand, where there is one red dot. Marks at the side: between 10 and 70 metres end most wells with much arsenic, below 150 metres there is usually little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -223,41 +223,41 @@
 <use xlink:href="#glyph-0-1" x="40.816" y="238.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="90.479" y="146.919"/>
+<use xlink:href="#glyph-0-5" x="85.023" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="95.022" y="146.919"/>
+<use xlink:href="#glyph-0-6" x="89.566" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="99.521" y="146.919"/>
-<use xlink:href="#glyph-0-8" x="104.269" y="146.919"/>
-<use xlink:href="#glyph-0-9" x="109.116" y="146.919"/>
+<use xlink:href="#glyph-0-7" x="94.064" y="146.919"/>
+<use xlink:href="#glyph-0-8" x="98.813" y="146.919"/>
+<use xlink:href="#glyph-0-9" x="103.66" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="115.824" y="146.919"/>
-<use xlink:href="#glyph-0-11" x="119.311" y="146.919"/>
-<use xlink:href="#glyph-0-8" x="123.398" y="146.919"/>
-<use xlink:href="#glyph-0-12" x="128.245" y="146.919"/>
-<use xlink:href="#glyph-0-13" x="132.771" y="146.919"/>
+<use xlink:href="#glyph-0-10" x="110.367" y="146.919"/>
+<use xlink:href="#glyph-0-11" x="113.855" y="146.919"/>
+<use xlink:href="#glyph-0-8" x="117.941" y="146.919"/>
+<use xlink:href="#glyph-0-12" x="122.789" y="146.919"/>
+<use xlink:href="#glyph-0-13" x="127.314" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="136.974" y="146.919"/>
-<use xlink:href="#glyph-0-7" x="144.039" y="146.919"/>
-<use xlink:href="#glyph-0-12" x="148.787" y="146.919"/>
-<use xlink:href="#glyph-0-13" x="153.313" y="146.919"/>
+<use xlink:href="#glyph-0-1" x="131.517" y="146.919"/>
+<use xlink:href="#glyph-0-7" x="138.582" y="146.919"/>
+<use xlink:href="#glyph-0-12" x="143.331" y="146.919"/>
+<use xlink:href="#glyph-0-13" x="147.856" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="157.516" y="146.919"/>
-<use xlink:href="#glyph-0-14" x="162.023" y="146.919"/>
-<use xlink:href="#glyph-0-12" x="164.384" y="146.919"/>
+<use xlink:href="#glyph-0-6" x="152.059" y="146.919"/>
+<use xlink:href="#glyph-0-14" x="156.566" y="146.919"/>
+<use xlink:href="#glyph-0-12" x="158.927" y="146.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="171.145" y="146.919"/>
-<use xlink:href="#glyph-0-14" x="175.786" y="146.919"/>
-<use xlink:href="#glyph-0-11" x="178.147" y="146.919"/>
-<use xlink:href="#glyph-0-8" x="182.234" y="146.919"/>
-<use xlink:href="#glyph-0-16" x="187.081" y="146.919"/>
-<use xlink:href="#glyph-0-10" x="189.907" y="146.919"/>
+<use xlink:href="#glyph-0-15" x="165.688" y="146.919"/>
+<use xlink:href="#glyph-0-14" x="170.329" y="146.919"/>
+<use xlink:href="#glyph-0-11" x="172.69" y="146.919"/>
+<use xlink:href="#glyph-0-8" x="176.777" y="146.919"/>
+<use xlink:href="#glyph-0-16" x="181.624" y="146.919"/>
+<use xlink:href="#glyph-0-10" x="184.45" y="146.919"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="112.994" y="227.751"/>

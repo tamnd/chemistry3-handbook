@@ -26,15 +26,27 @@ from _e2_10 import (
     tint,
     words,
 )
-from chb.figlib import models, molecules
+from chb import molecule
+from chb.figlib import models
 
 COLOURS = "real"
+
+# The record of methylmercury on cysteine. It stands here and not in structures/, because the check of that folder counts valence electrons
+# and has none for mercury. The places are calculated: the conformer of cysteine of structures/cysteine.yaml (ETKDGv3 and MMFF94), with
+# the hydrogen on sulfur replaced by mercury and a methyl group in one line. C-Hg 2.10 and Hg-S 2.35 angstroms are rounded from the
+# crystals of George and colleagues 2010, and the angle at sulfur, 104 degrees, is set by hand.
+PLACES = (
+    (-0.408, 1.639, 0.164), (-0.229, 0.251, -0.349), (-1.24, -0.724, 0.27), (-2.964, -0.252, -0.091), (-4.243, -1.911, 0.974),
+    (-5.385, -3.394, 1.927), (1.192, -0.251, -0.066), (1.551, -1.412, 0.037), (2.099, 0.749, 0.035), (-0.269, 1.634, 1.176),
+    (0.378, 2.19, -0.194), (-0.342, 0.274, -1.44), (-1.118, -0.764, 1.359), (-1.085, -1.74, -0.108), (-6.445, -3.195, 1.766),
+    (-5.132, -4.37, 1.513), (-5.173, -3.386, 2.996), (2.95, 0.283, 0.18),
+)
 
 
 def level():
     """Methylmercury on cysteine and the places of its atoms, with the long axis of the molecule level and the methyl group on the left."""
-    mol = molecules.structure("structures/methylmercury-cysteine.yaml")
-    x = np.array(mol.record["space"]["xyz"], float)
+    mol = molecule.molecule({"smiles": "NC(CS[Hg]C)C(=O)O", "space": {"xyz": [list(p) for p in PLACES]}})
+    x = np.array(PLACES, float)
     y = x - x.mean(axis=0)
     v = np.linalg.eigh(y.T @ y)[1]
     r = np.stack([v[:, 2], v[:, 1], v[:, 0]])
@@ -123,7 +135,7 @@ def check(c):
         card(c, x0, 0.15, x0 + 4.26, 5.4, fill=(tint(SOIL, 0.88), tint(LIFE, 0.9), SKY)[k])
         words(c, m, 5.75, name)
         if k == 0:
-            lattice(c, m - 1.35, 1.45, 4, 3, 0.9, 0.31)
+            lattice(c, m - 1.35, 1.9, 4, 3, 0.9, 0.31)
         elif k == 1:
             for i, y in enumerate((4.35, 2.8, 1.2)):
                 t = np.linspace(-1.95, 1.95, 60)
@@ -145,7 +157,7 @@ def check(c):
 def model(c):
     page(c, FULL, 2.6)
     mol, xyz = level()
-    s, at, turn, tilt = 1.12, (6.73, 3.7), 20, 20
+    s, at, turn, tilt = 1.12, (6.73, 3.7), 20, 10
     models.molecule(c, mol, turn=turn, tilt=tilt, scale=s, at=at, xyz=xyz)
 
     def spot(i):
@@ -190,7 +202,7 @@ def three(c):
     c.segment((sx, sy), (sx + 0.1, 2.55), color=INK, width=2.0)
     methyl(c, 6.4, 3.35, 0.36, 0.95, "S", -58)
     words(c, 5.6, 0.7, "a protein", LIFE)
-    words(c, 11.14, 3.4, r"$\mathrm{CH_3 - Hg - S - }$ protein")
+    words(c, 11.14, 3.4, r"$\mathrm{CH_3{-}Hg{-}S{-}}$protein")
     words(c, 11.14, 2.2, "mercury holds on to", size=FINE)
     words(c, 11.14, 1.76, "sulfur, not to fat", size=FINE)
 

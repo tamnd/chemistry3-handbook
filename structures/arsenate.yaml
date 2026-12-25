@@ -1,8 +1,0 @@
-id: arsenate
-name: arsenate ion
-vi: ion arsenate
-formula: AsO4
-charge: -3
-smiles: "[O-][As](=O)([O-])[O-]"
-pairs: [3, 0, 2, 3, 3]
-layout: {by: hand, xy: [[-1, 0], [0, 0], [0, 1], [0, -1], [1, 0]]}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-10-mercury-through-the-years from figs/E2/e2-10-graphs.py, function uses; fig:hgm-uses -->
-<metadata id="m3-figure">{"name": "e2-10-mercury-through-the-years", "source": "figs/E2/e2-10-graphs.py", "function": "uses", "labels": ["fig:hgm-uses"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Seven bars in thousand tonnes: making mercury itself 413, silver 365, chemicals 179, gold in large works 135, electrical devices 103, gold by small groups 86, caustic soda 72. Below, one long bar shows where the 1540 thousand tonnes went first: 470 into the air, 1070 to land and water."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-mercury-through-the-years", "source": "figs/E2/e2-10-graphs.py", "function": "uses", "labels": ["fig:hgm-uses"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "alt": "Seven bars in thousand tonnes: making mercury itself 413, silver 365, chemicals 179, gold in large works 135, electrical devices 103, gold by small groups 86, caustic soda 72. Below, one long bar shows where the 1540 thousand tonnes went first: 470 into the air, 1070 to land and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

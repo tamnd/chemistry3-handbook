@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-10-lead-in-greenland-ice from figs/E2/e2-10-graphs.py, function ice; fig:hgm-ice -->
-<metadata id="m3-figure">{"name": "e2-10-lead-in-greenland-ice", "source": "figs/E2/e2-10-graphs.py", "function": "ice", "labels": ["fig:hgm-ice"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Lead in the ice in nanograms per kilogram from 1772 to 2002. About 10 until 1860, then a rise to 128 around 1912, a valley of 43 around 1932, a second hill with 238 around 1967, and a fall to 21 around 1992. Marks: much coal is burned, from about 1860. Lead in petrol, from the early 1920s."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-lead-in-greenland-ice", "source": "figs/E2/e2-10-graphs.py", "function": "ice", "labels": ["fig:hgm-ice"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "alt": "Lead in the ice in nanograms per kilogram from 1772 to 2002. About 10 until 1860, then a rise to 128 around 1912, a valley of 43 around 1932, a second hill with 238 around 1967, and a fall to 21 around 1992. Marks: much coal is burned, from about 1860. Lead in petrol, from the early 1920s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

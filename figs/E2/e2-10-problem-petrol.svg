@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.81pt" height="190.87pt" viewBox="0 0 252.81 190.87">
 <!-- figure e2-10-problem-petrol from figs/E2/e2-10-graphs.py, function petrol; fig:hgm-problem-petrol -->
-<metadata id="m3-figure">{"name": "e2-10-problem-petrol", "source": "figs/E2/e2-10-graphs.py", "function": "petrol", "labels": ["fig:hgm-problem-petrol"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Lead in blood in micrograms per decilitre against tons of lead in petrol. Five open rings on a line that rises: 20 and 5.4, 40 and 7.8, 60 and 10.2, 80 and 12.6, 100 and 15.0."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-problem-petrol", "source": "figs/E2/e2-10-graphs.py", "function": "petrol", "labels": ["fig:hgm-problem-petrol"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "alt": "Lead in blood in micrograms per decilitre against tons of lead in petrol. Five open rings on a line that rises: 20 and 5.4, 40 and 7.8, 60 and 10.2, 80 and 12.6, 100 and 15.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

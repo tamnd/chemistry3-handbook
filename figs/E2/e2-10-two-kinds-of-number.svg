@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e2-10-two-kinds-of-number from figs/E2/e2-10-graphs.py, function kinds; fig:hgm-two-kinds -->
-<metadata id="m3-figure">{"name": "e2-10-two-kinds-of-number", "source": "figs/E2/e2-10-graphs.py", "function": "kinds", "labels": ["fig:hgm-two-kinds"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "A scale of lead in tap water from 0 to 20 micrograms in a litre. At 0 stands the goal, from doctors: no amount without harm is known. At 15 stands the action level, from engineers: what works with old pipes can reach. Between them lies a stripe with the words less is better."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-two-kinds-of-number", "source": "figs/E2/e2-10-graphs.py", "function": "kinds", "labels": ["fig:hgm-two-kinds"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "alt": "A scale of lead in tap water from 0 to 20 micrograms in a litre. At 0 stands the goal, from doctors: no amount without harm is known. At 15 stands the action level, from engineers: what works with old pipes can reach. Between them lies a stripe with the words less is better."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

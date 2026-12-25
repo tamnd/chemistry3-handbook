@@ -95,8 +95,8 @@ def skin(c):
     for a, b in ((y + 0.35, 5.6), (y - 0.35, 1.2)):
         c.segment((x + 1.75, a), (5.5, b), color=STUFF, width=0.6, dash="dashed")
     wall(c, 5.5, 1.2, 9.6, 5.6, STEPS[0][1], 7, 1, metal=1.5, thick=1.25)
-    for v, name, small, color in ((4.55, "water", "with phosphate in it", WATER), (3.05, "the skin", "lead with phosphate or carbonate", SOIL), (1.95, "the metal", "lead", INK)):
-        c.segment((9.65, v), (9.95, v), color=GREY, width=0.7)
+    for v, name, small, color in ((4.75, "water", "with phosphate in it", WATER), (3.35, "the skin", "lead with phosphate or carbonate", SOIL), (1.75, "the metal", "lead", INK)):
+        c.segment((9.65, v if v != 3.35 else 3.05), (9.95, v), color=GREY, width=0.7)
         words(c, 10.05, v, name, color, pos="right")
         for k, line in enumerate((small,) if len(small) < 25 else ("lead with phosphate", "or carbonate")):
             words(c, 10.05, v - 0.42 * (k + 1), line, pos="right", size="scriptsize")
@@ -132,26 +132,26 @@ def check(c):
     key(c, 1.6, 0.45)
 
 
-@figure("e2-10-flint-time-line", size=(FULL, 3.2), kind="graph",
+@figure("e2-10-flint-time-line", size=(FULL, 3.5), kind="graph",
         alt="A line from April 2014 to January 2016. Above it: 25 April 2014, the water comes from the river; summer 2014, three notices to boil the water; 16 October 2015, back to the water of the lake; December 2015, more phosphate. Below it: May 2014, people complain of colour and taste; October 2014, a car factory leaves the river water; February 2015, 104 micrograms of lead per litre in one house; August 2015, 20 percent of 120 samples above 15 micrograms per litre.")
 def flint(c):
-    page(c, FULL, 3.2)
+    page(c, FULL, 3.5)
     at = lambda t: 0.9 + (t - 2014.25) / 1.83 * 11.9
-    y = 4.05
+    y = 4.85
     c.segment((at(2014.25), y), (at(2016.08), y), color=INK, width=1.0)
     c.segment((at(2014.315), y), (at(2015.79), y), color=tint(STUFF, 0.45), width=6.0, layer=BACK)
     words(c, at(2015.33), y + 0.36, "water from the river", STUFF, size=FINE)
     for t, name in ((2015, "2015"), (2016, "2016")):
         c.segment((at(t), y - 0.14), (at(t), y + 0.14), color=INK, width=1.0)
         words(c, at(t), y - 0.4, name, size=FINE)
-    above = ((2014.315, 6.95, ("25 April 2014: the water", "comes from the river"), "right"), (2014.6, 5.55, ("summer 2014: three notices", "to boil the water, for germs"), "right"),
-             (2015.79, 6.95, ("16 October 2015: back", "to the water of the lake"), "left"), (2015.95, 5.55, ("December 2015:", "more phosphate"), "left"))
-    below = ((2014.37, 2.85, ("May 2014: complaints of", "the colour and the taste"), "right"), (2014.79, 1.25, ("October 2014: a car factory", "leaves the river water"), "left"),
-             (2015.13, 1.25, ("February 2015: 104 µg/L", "of lead in one house"), "right"), (2015.64, 2.85, ("August 2015: 20 percent of", "120 samples above 15 µg/L"), "left"))
+    above = ((2014.315, 7.75, ("25 April 2014: the water", "comes from the river"), "right"), (2014.6, 6.35, ("summer 2014: three notices", "to boil the water, for germs"), "right"),
+             (2015.79, 6.35, ("16 October 2015: back", "to the water of the lake"), "left"), (2015.95, 7.75, ("December 2015:", "more phosphate"), "left"))
+    below = ((2014.37, 1.15, ("May 2014: complaints of", "the colour and the taste"), "right"), (2014.79, 2.85, ("October 2014:", "a car factory leaves", "the river water"), "right"),
+             (2015.13, 3.75, ("February 2015:", "104 µg/L of lead", "in one house"), "right"), (2015.64, 3.75, ("August 2015: 20 percent", "of 120 samples", "above 15 µg/L"), "right"))
     for group, color in ((above, COMPUTED), (below, STUFF)):
         for t, v, texts, pos in group:
             up = v > y
-            c.segment((at(t), y), (at(t), v + (0.2 if up else -0.65)), color=GREY, width=0.8)
+            c.segment((at(t), y), (at(t), v + (0.2 if up else 0.24 - 0.44 * len(texts))), color=GREY, width=0.8)
             c.point((at(t), y), color=color, r=2.6)
             s = 0.13 if pos == "right" else -0.13
             lines(c, at(t) + s, v, texts, 0.44, pos=pos, size=FINE)
@@ -186,7 +186,7 @@ def wells(c):
     for d in (0, 50, 100, 150, 200):
         c.segment((x0 - 0.1, y(d)), (x0, y(d)), color=INK, width=0.6)
         words(c, x0 - 0.18, y(d), f"{d} m", pos="left", size=FINE)
-    words(c, 5.1, y(97), "young sand, mud, old plants")
+    words(c, 4.9, y(97), "young sand, mud, old plants")
     words(c, 4.6, y(188), "old sand")
     for a, b, texts, color in ((10, 70, ("10 to 70 m:", "here end most wells", "with much arsenic"), STUFF), (150, 200, ("below 150 m:", "usually little"), COMPUTED)):
         c.path([(9.15, y(a)), (9.35, y(a)), (9.35, y(b)), (9.15, y(b))], color=color, width=1.2)

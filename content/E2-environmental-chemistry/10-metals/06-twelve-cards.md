@@ -10,6 +10,8 @@ When you know the end of a story, each step looks plain. But the people in Minam
 
 The cards tell what happened, in the order in which it happened. What they say is short, and behind each line there are people who lost much. Read them in this way, and make no game of winners out of it. Somebody who does not want to go on can stop at any card.
 
+<!-- chb:allow H003 the metals are named here only in the text of the cards; the lab uses two sheets of paper and no substance -->
+<!-- chb:allow H004 the water is the waste water of the story on the cards; nobody uses water in this lab -->
 ::: lab lab:hgm-what-was-known (Twelve cards) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 **Before you start.** Lay one sheet over the table so that you see only card 1. On the other sheet draw four columns: card, what I know, what I would do, what it costs if I am wrong.

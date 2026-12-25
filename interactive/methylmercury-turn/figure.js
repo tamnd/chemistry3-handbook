@@ -1,4 +1,4 @@
-/* E2, chapter 10: methylmercury on the sulfur of cysteine, to turn. The places are those of structures/methylmercury-cysteine.yaml, turned so that the long
+/* E2, chapter 10: methylmercury on the sulfur of cysteine, to turn. The places are those of figs/E2/e2-10-molecules.py, turned so that the long
    axis lies level. In angstroms. Mercury has no colour in space.js, so this figure draws its own balls. */
 chbFigure("methylmercury-turn", (function () {
   var S = chbSpace, W = 440, H = 270, SCALE = 40;

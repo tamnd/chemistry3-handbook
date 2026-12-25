@@ -56,7 +56,8 @@ def atom(c, x, y, symbol, r=0.3, show="symbol", **kw):
 
 
 def bond(c, p, q, width=2.2, color=GREY, **kw):
-    c.segment(p, q, color=color, width=width, layer=BACK, **kw)
+    """A bond. Draw it before its atoms, so that they cover its ends."""
+    c.segment(p, q, color=color, width=width, **kw)
 
 
 def tetra(c, x, y, middle, r=0.3, long=0.8, turn=0.0, show="symbol"):

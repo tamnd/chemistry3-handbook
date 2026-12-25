@@ -206,8 +206,9 @@ def bone(c):
         h = 4.6
         bar(c, x, 1.4, x + 1.55, 1.4 + h * v / 100, GREY, 0.7)
         bar(c, x, 1.4 + h * v / 100, x + 1.55, 1.4 + h, STUFF, 0.35)
-        words(c, x + 0.775, 1.4 + h * v / 200 + 0.22, "bones")
-        words(c, x + 0.775, 1.4 + h * v / 200 - 0.24, f"{v} percent", size=FINE)
+        words(c, x + 0.775, 1.4 + h * v / 200 + 0.46, "bones")
+        words(c, x + 0.775, 1.4 + h * v / 200, f"{v}")
+        words(c, x + 0.775, 1.4 + h * v / 200 - 0.42, "percent", size=FINE)
         words(c, x + 0.775, 1.05, name)
     words(c, 2.42, 6.35, "the rest of the body", STUFF, size=FINE)
     words(c, 0.6, 6.95, "Where is the lead?", pos="right")
