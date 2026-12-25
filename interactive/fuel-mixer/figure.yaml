@@ -37,8 +37,8 @@ say:
     vi: "Phần lớn là đường. Tỉ số gần bằng một, và nhiên liệu nặng, vì nó mang sẵn oxygen của mình."
 checks:
   - in: {x: 0}
-    out: {rq: 0.69565217, heat: 433.80869565, sugar: 0, fat: 11.14869565, say: fat}
+    out: {rq: 0.6956521739130435, heat: 433.8086956521739, sugar: 0, fat: 11.148695652173913, say: fat}
   - in: {x: 50}
-    out: {rq: 0.84782609, heat: 450.65434783, sugar: 15.01333333, fat: 5.57434783, say: mix}
+    out: {rq: 0.8478260869565217, heat: 450.65434782608696, sugar: 15.013333333333334, fat: 5.574347826086957, say: mix}
   - in: {x: 100}
-    out: {rq: 1, heat: 467.5, sugar: 30.02666667, fat: 0, say: sugar}
+    out: {rq: 1, heat: 467.5, sugar: 30.026666666666667, fat: 0, say: sugar}

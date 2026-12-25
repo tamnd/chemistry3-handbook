@@ -31,7 +31,7 @@ But a flame has one leap and the body has a long staircase (@sec:nut-many-steps)
 ::: misconception mis:nut-food-becomes-energy (Food turns into energy and is gone)
 You eat half a kilogram, and the next day it is not there. It "has become energy". It sounds modern, and people even add a famous formula to it.
 
-Count the atoms (@ex:nut-day-of-oxygen). The carbon is in the carbon dioxide that you breathed out, and the hydrogen is in the water. Together with the oxygen, 1.14 kg went in, and 1.14 kg went out. A study in the United States used questions and activity in class to help students follow the carbon through living things. The gain was large, and from lectures without activity it was small [@maskiewicz2012]. We have read its summary only. So do not only read this paragraph. Do the sum.
+Count the atoms, as in @sec:nut-four-units (@ex:nut-day-of-oxygen). The carbon is in the carbon dioxide that you breathed out, and the hydrogen is in the water. Together with the oxygen, 1.14 kg went in, and 1.14 kg went out. A study in the United States used questions and activity in class to help students follow the carbon through living things. The gain was large, and from lectures without activity it was small [@maskiewicz2012]. We have read its summary only. So do not only read this paragraph. Do the sum.
 
 *A better sentence:* the atoms go out through the nose and with the water, and the heat goes out through the skin.
 :::

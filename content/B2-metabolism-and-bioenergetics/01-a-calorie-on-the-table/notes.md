@@ -22,11 +22,11 @@ Keep the lab a sum. If the talk goes to what one should eat, or to the body of a
 
 ## Our numbers {#sec:nut-our-numbers}
 
-- **Heats of burning** come from the NIST Chemistry WebBook: glucose 2805.0, palmitic acid 9977.6, ethanol 1367.6, alanine 1621, glycine 975 and urea 635 kJ/mol. The last two are means of several measurements, and each has an uncertainty of 8. For urea the page also has the enthalpy of formation, and from this one gets 632. Palmitic acid stands for all fats here. A real fat has three such chains on one glycerol.
-- **The ideal gas** at 25 °C and 1 bar has 24.79 L for a mole. This is the pressure that the volumes of physical chemistry use.
-- **460 kJ for a mole of oxygen** is a round number of this volume, as are 10 MJ for a day and 0.85 for the ratio of the gases. The later chapters use the same three.
-- **The twelve steps** in @fig:nut-many-steps, the biscuit, the labels, the five foods of the lab and the day of the invented person are invented.
-- **3.5 kJ/(kg K)** for a body is a rounded value between water, with 4.18, and fat, with about 2.
+- *Heats of burning* come from the NIST Chemistry WebBook: glucose 2805.0, palmitic acid 9977.6, ethanol 1367.6, alanine 1621, glycine 975 and urea 635 kJ/mol. The last two are means of several measurements, and each has an uncertainty of 8. For urea the page also has the enthalpy of formation, and from this one gets 632. Palmitic acid stands for all fats here. A real fat has three such chains on one glycerol.
+- *The ideal gas* at 25 °C and 1 bar has 24.79 L for a mole. This is the pressure that the volumes of physical chemistry use.
+- *460 kJ for a mole of oxygen* is a round number of this volume, as are 10 MJ for a day and 0.85 for the ratio of the gases. The later chapters use the same three.
+- *The twelve steps* in @fig:nut-many-steps, the biscuit, the labels, the five foods of the lab and the day of the invented person are invented.
+- *3.5 kJ/(kg K)* for a body is a rounded value between water, with 4.18, and fat, with about 2.
 
 ## One open question
 

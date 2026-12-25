@@ -1,0 +1,15 @@
+key: george2010
+type: article
+authors: [Graham N. George, Satya P. Singh, Gary J. Myers, Gene E. Watson, Ingrid J. Pickering]
+title: "The chemical forms of mercury in human hair: a study using X-ray absorption spectroscopy"
+journal: "Journal of Biological Inorganic Chemistry"
+volume: 15
+number: 5
+year: 2010
+pages: "709-715"
+doi: 10.1007/s00775-010-0638-x
+accessed: 2026-12-24
+open: true
+note: "Read in parts, in PubMed Central. The lengths of the bonds are quoted there from Taylor and colleagues, 1975, whom we did not open."
+uses:
+  E2/10: "Methylmercury sits on the sulfur of cysteine, with two bonds of 2.098 and 2.352 ångström."
