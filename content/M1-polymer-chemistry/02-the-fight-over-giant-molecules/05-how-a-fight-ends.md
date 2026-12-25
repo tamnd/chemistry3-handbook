@@ -28,7 +28,7 @@ The lecture has a sentence that shows how careful its author had become. In prot
 
 What about the X-rays? The box that repeats in a fibre of cellulose is small, and many took this for the proof that the molecule is small.
 
-Look at a wallpaper. A flower repeats every twenty centimetres. Does this tell you how long the roll is? The X-rays see what *repeats*. They see it best when it repeats very often. A chain that runs through a thousand boxes gives the same spots as a small molecule that sits in each of them (@fig:gnt-box).
+Look at a wallpaper. A flower repeats every twenty centimetres. Does this tell you how long the roll is? The X-rays see what *repeats*. They see it best when it repeats many times. A chain that runs through a thousand boxes gives the same spots as a small molecule that sits in each of them (@fig:gnt-box).
 
 ::: figure fig:gnt-box {fig=m1-02-x-rays-see-the-unit width=1}
 A chain that runs through many small boxes. The box is outlined. It holds a piece of the chain and says nothing on its length. Drawn.

@@ -50,7 +50,7 @@ Axes for step 1. The first and the last point are drawn for you.
 The row with 145 units, as printed and as its own constant asks for. Seven points measured, the open one printed, and the diamond computed from the printed constant.
 :::
 
-A 9 that was read as a 6? It is tempting. Try it: 96.5 divided by 145 is 0.6655, which rounds to 0.67 and not to 0.66. So even this pretty story does not quite close. We do not know who made the slip, or when. It could have happened in the laboratory, in Stockholm, or when the lecture was translated and set again.
+A 9 that was read as a 6? It is tempting. Try it: 96.5 divided by 145 is 0.6655, which rounds to 0.67 and not to 0.66. So even this pretty story does not close. We do not know who made the slip, or when. It could have happened in the laboratory, in Stockholm, or when the lecture was translated and set again.
 
 **The other low row.** With 170 units you get 0.58, and the page says 0.58. This row agrees *with itself*. It lies 12 percent below the others, and that is scatter, or a sample that was a little different. A slip is a number that contradicts its own row. A scatter is a number that contradicts only your line. The first you may ask about. The second you must keep.
 

@@ -83,7 +83,7 @@ For @chk:gnt-which-method. Three samples, invented.
 
 Now go back to the table of the opening. You can read it with other eyes.
 
-The ends are counted by a chemical reaction. It finds each *molecule*, whether it swims alone or sits in a crowd. The osmotic pressure counts *particles*. If a particle is a clump of ten molecules, it pushes once, and yet it has ten ends to be found. So the molar mass from the pressure would be ten times that from the ends.
+The ends are counted by a chemical reaction. It finds each *molecule*, whether it swims by itself or sits in a crowd. The osmotic pressure counts *particles*. If a particle is a clump of ten molecules, it pushes once, and yet it has ten ends to be found. So the molar mass from the pressure would be ten times that from the ends.
 
 ::: example ex:gnt-two-methods (How many molecules in a particle?)
 For the longest sample of the table the pressure gives 15,800 g/mol and the ends give 15,100 g/mol. How many molecules are in one particle?

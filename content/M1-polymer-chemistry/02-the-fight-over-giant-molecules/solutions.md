@@ -71,7 +71,7 @@ R, P, S, Q, with 500, 200, 100 and about 40 units. R, and perhaps P.
 ## Two ideas at once
 
 ::: answer exr:gnt-four-pressures
-The line meets the axis at 24.8 Pa m³/kg, so $M = \qty{100000}{g/mol}$. With 8 g/L alone one gets 71,000 g/mol, 29 percent too small.
+The line meets the axis at 24.8 Pa m³/kg, so $M = \qty{100000}{g/mol}$. From the point at 8 g/L by itself one gets 71,000 g/mol, 29 percent too small.
 :::
 
 ::: solution exr:gnt-four-pressures

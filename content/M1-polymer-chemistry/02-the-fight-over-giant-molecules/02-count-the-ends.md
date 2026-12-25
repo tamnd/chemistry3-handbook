@@ -6,7 +6,7 @@ title: Count the Ends
 
 You stand in a dark room full of ropes. You cannot see how long they are. But you can feel along the floor and count the loose ends. You also know what all the ropes weigh together. How long is a rope?
 
-Half of the ends is the number of ropes, and the total mass divided by this number is the mass of one rope. That is the whole method. It works when the ends of a chain differ from its middle *in a chemical way*, so that some reaction finds them and leaves the middle alone.
+Half of the ends is the number of ropes, and the total mass divided by this number is the mass of one rope. That is the whole method. It works when the ends of a chain differ from its middle *in a chemical way*, so that some reaction finds them and passes the middle by.
 
 In cellulose one end of each chain is special. The rings are linked so that the last ring at one side keeps a group that all the others have used up. In a polyester an end may be an acid group, and you can count acid groups with a base from a [[titration]].
 
