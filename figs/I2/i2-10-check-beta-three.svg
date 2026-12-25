@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="93.67pt" viewBox="0 0 378.1 93.67">
 <!-- figure i2-10-check-beta-three from figs/I2/i2-10-check-beta-three.py, function gaps; fig:stb-check-beta -->
-<metadata id="m3-figure">{"name": "i2-10-check-beta-three", "source": "figs/I2/i2-10-check-beta-three.py", "function": "gaps", "labels": ["fig:stb-check-beta"], "sha256": "17bef24a80ad6e89c6ca27c91795b0b5469f9d3bf01f95880f81f62f871b976e", "kind": "drawing", "alt": "A table with two rows. log K: 7.66, a question mark, 4.55. log beta: 7.66, 14.06, a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-check-beta-three", "source": "figs/I2/i2-10-check-beta-three.py", "function": "gaps", "labels": ["fig:stb-check-beta"], "sha256": "db7630cc49afdc75695e48619469c9c798e804966de8be78aaa5132a26992736", "kind": "drawing", "alt": "A table with two rows. log K: 7.66, a question mark, 4.55. log beta: 7.66, 14.06, a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

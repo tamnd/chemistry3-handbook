@@ -28,5 +28,5 @@ def humps(c):
             c.arrow(f.at(d, base(d)), (f.x(d), f.y(top[m]) - 0.1), color=HUMP, width=2.2)
             c.label((f.x(d) + 0.18, (f.y(base(d)) + f.y(top[m])) / 2), f"+{up:.1f}", pos="right", gap=0, color=HUMP)
         c.circle(f.at(d, top[m]), 0.11, fill="#475569", color="white", width=0.8)
-    c.text((f.x(9), f.y(base(9)) - 0.42), STRUT + "smaller and smaller", gap=0, color=LINE)
+    c.text((f.x(9), f.y(base(9)) - 0.95), STRUT + "smaller and smaller", gap=0, color=LINE)
     c.text((f.x(9), f.low + 0.35), STRUT + "no third en", gap=0, color="mutedtext")

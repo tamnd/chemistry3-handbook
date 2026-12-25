@@ -186,6 +186,11 @@ def ten(k):
 PLACES = [(math.sin(math.radians(60 * k)), math.cos(math.radians(60 * k))) for k in range(6)]
 
 
+def bow(a, b, y, high):
+    """The points of a flat bow from (a, y) to (b, y), half of an ellipse; high < 0 goes down."""
+    return [((a + b) / 2 + (a - b) / 2 * math.cos(math.pi * k / 40), y + high * math.sin(math.pi * k / 40)) for k in range(41)]
+
+
 def ion(c, x, y, n, seats=6, r=0.42, words=True, hue="#1D4ED8", metal="#CBD5E1", number=True):
     """A metal ion as a disc with its places round it: n of them filled. A model with no angles in it."""
     c.circle((x, y), 0.56 * r, fill=metal, color="#475569", width=0.9)

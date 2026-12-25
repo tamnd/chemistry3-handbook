@@ -1,6 +1,6 @@
 """I2, Chapter 10, fig:stb-where. All ammonia is free or held, and the circle of the two unknowns. 0.10 mol/L of ammonia with 0.010 of nickel."""
 from _i2 import STRUT, page
-from _i2_10 import AMMONIA, free_from_totals, mean
+from _i2_10 import AMMONIA, bow, free_from_totals, mean
 
 from chb.figlib import FULL, figure, tint
 
@@ -24,7 +24,7 @@ def where(c):
     for x, hue, words in ((3.2, OPEN, "what is free"), (10.2, HELD, "the mean number")):
         c.rounded_rect(x - 1.9, 1.35, x + 1.9, 2.15, 0.12, color=hue, width=1.3, fill="white")
         c.text((x, 1.75), STRUT + words, gap=0, color=hue)
-    c.path([(3.2, 2.2), (3.9, 2.7), (5.2, 3.0), (6.7, 3.08), (8.2, 3.0), (9.5, 2.7), (10.15, 2.24)], color="ink", width=1.3, arrow="->")
-    c.path([(10.2, 1.3), (9.5, 0.8), (8.2, 0.5), (6.7, 0.42), (5.2, 0.5), (3.9, 0.8), (3.25, 1.26)], color="ink", width=1.3, arrow="->")
+    c.path(bow(3.2, 10.2, 2.2, 0.85), color="ink", width=1.3, arrow="->")
+    c.path(bow(10.2, 3.2, 1.28, -0.85), color="ink", width=1.3, arrow="->")
     c.text((6.7, 2.7), STRUT + "with the constants", gap=0, color="mutedtext")
     c.text((6.7, 0.82), STRUT + "with the amounts", gap=0, color="mutedtext")

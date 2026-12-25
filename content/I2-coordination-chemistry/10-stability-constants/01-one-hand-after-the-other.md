@@ -18,6 +18,8 @@ Nickel with ammonia in three views. (a) What you see: a solution with one colour
 
 The water that leaves is one more water molecule among a great many. Its amount hardly changes, so nobody writes it into the constant. For short one leaves it out of the formula too, and writes M for the metal ion with its water and L for the ligand.
 
+An equilibrium constant that says how far a metal ion takes up ligands is called a **stability constant**. There is one for each step.
+
 <!-- chb:allow Q003 M stands for any metal ion and L for any ligand -->
 ::: definition def:stb-stepwise-constant (Stepwise constant) {lean="none: a definition, with nothing to prove"}
 The **stepwise constant** $K_n$ belongs to the step that brings the ligand number $n$:
@@ -98,7 +100,7 @@ Nickel(II) with en in two tables. The upper row was measured in 1 mol/L of a pot
 
 18.61 and 17.6. That is a factor of ten for one and the same reaction. Nobody made a mistake. Could it be the five degrees? No. The reaction gives heat, so in warmer water the constant is smaller, and the first number would have to be the smaller one. It is the salt.
 
-::: rule rule:stb-name-the-ionic-strength (Name the water) {lean="none: a rule for writing down numbers"}
+::: law law:stb-name-the-ionic-strength (Name the water) {lean="none: a rule for writing down numbers"}
 A stability constant belongs to one ionic strength (@def:act-ionic-strength), one temperature and one salt. Write them beside the number. Compute a difference only from two numbers for the same water.
 :::
 

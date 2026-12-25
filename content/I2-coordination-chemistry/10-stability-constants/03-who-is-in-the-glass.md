@@ -83,7 +83,7 @@ $$0.2 \quad 4.0 \quad 24.0 \quad 43.9 \quad 23.2 \quad 4.5 \quad 0.2$$
 So of ten nickel ions about four have exactly three.
 
 ::: figure fig:stb-ten-nickel {fig=i2-10-ten-nickel-in-a-box width=1 interactive=ten-nickel-in-a-box}
-Ten nickel ions that hold ten, twenty, thirty, forty or fifty ammonia molecules together, each molecule drawn as a dot at one of six places. The numbers of the ions are the whole numbers nearest to the shares that hold the right number of molecules together. A model, and the water is left out.
+Ten nickel ions that hold ten, twenty, thirty, forty or fifty ammonia molecules together, each molecule drawn as a dot at one of six places. The numbers of the ions are the whole numbers nearest to the shares that hold the right number of molecules together. A model made from numbers, to look at and to count. The water is left out.
 :::
 
 Compare this with the game of chips. There 31 of 100 had exactly three, by mere chance. Here it is 44. The rest of the fall that was not counting makes the difference: when each further ammonia is held a bit less firmly than by chance, a nickel ion with two gets the next one sooner than an ion with three. The numbers gather closer round the mean. But they do not gather on it.

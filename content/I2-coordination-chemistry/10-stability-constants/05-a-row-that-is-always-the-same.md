@@ -34,7 +34,7 @@ The same six metals with seven ligands. Five curves climb to copper and fall to 
 
 They climb, all of the strong ones, and the top is copper every time. The steepness is different and the order is the same. In 1948 Harry Irving and Robert Williams wrote a short note about this order in *Nature*, and in 1953 a long paper [@irving1948; @irving1953]. (We have read neither of them, only their titles.)
 
-::: rule rule:stb-irving-williams (The row of Irving and Williams) {lean="none: an order found by measuring, with exceptions"}
+::: law law:stb-irving-williams (The row of Irving and Williams) {lean="none: an order found by measuring, with exceptions"}
 For ions with charge 2+ and one and the same ligand, the constants usually stand in the order
 
 $$\ce{Mn} < \ce{Fe} < \ce{Co} < \ce{Ni} < \ce{Cu} > \ce{Zn}$$

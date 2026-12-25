@@ -40,7 +40,7 @@ def three(c):
                 c.path([f.at(*p) for p in pts], color=HUE[n], width=1.7)
         spots = {"P": (0.6, 2.2, 3.8, 5.4), "Q": (0.75, 2.25, 3.75, 5.25), "R": (0.5, 2.4, 3.55, 5.5)}[name]
         for n, x in enumerate(spots):
-            y = 100 * shares(logs, 10 ** (x - 5.0))[n] if name == "R" else 100
+            y = 100 * shares(logs, 10 ** (x - 5.0))[n] if name == "R" and n in (1, 2) else 100
             c.label((f.x(x), f.y(y) + 0.24), str(n), pos="center", gap=0, color=HUE[n], size="footnotesize", tick=True)
     c.text((0.3, 5.45), STRUT + "percent", pos="right", gap=0, color="mutedtext")
     c.text((6.9, 0.3), STRUT + "to the right: more free ligand, in powers of ten", gap=0, color="mutedtext")

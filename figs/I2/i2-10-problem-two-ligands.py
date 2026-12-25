@@ -12,9 +12,9 @@ H = 2.7
             "has two nitrogen atoms at the same places, and a bow joins them.")
 def two(c):
     page(c, FULL, H)
-    octahedron(c, 3.4, 3.65, "Ni", ["NH3", "H2O", "H2O", "NH3", "H2O", "H2O"], s=1.75, r=0.44)
-    at = octahedron(c, 10.0, 3.65, "Ni", ["N", "H2O", "H2O", "N", "H2O", "H2O"], s=1.75, r=0.44)
-    bridge(c, at[0], at[3], (10.0, 3.65), r=0.44, bulge=2.0)
+    octahedron(c, 3.4, 3.65, "Ni", ["H2O", "NH3", "H2O", "NH3", "H2O", "H2O"], s=1.75, r=0.44)
+    at = octahedron(c, 10.0, 3.65, "Ni", ["H2O", "N", "H2O", "N", "H2O", "H2O"], s=1.75, r=0.44)
+    bridge(c, at[1], at[3], (10.0, 3.65), r=0.44, bulge=2.0)
     c.text((3.4, 0.75), STRUT + "two molecules", gap=0)
     c.text((10.0, 0.75), STRUT + "one molecule", gap=0)
     c.label((3.4, 0.25), r"\log \beta_2 = 4.89", pos="center", gap=0, color="mutedtext")

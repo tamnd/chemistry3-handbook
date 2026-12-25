@@ -20,7 +20,7 @@ def seven(c):
         for y, layer in ((3.35, 0.01), (1.95, 0.03)):
             c.polygon([(x, y - 0.6), (x + 1.3, y - 0.6), (x + 1.3, y + 0.6), (x, y + 0.6)], fill=colour(copper_left(numeral, W, layer)), color="#94A3B8", width=0.8)
         n = mean(AMMONIA["Cu"], free)
-        c.label((x + 0.65, 1.0), "0" if n == 0 else f"{(0, 0.5, 1.0, 1.6, 2.4, 3.4, 4.0)[k]:.1f}", pos="center", gap=0)
+        c.label((x + 0.65, 1.0), "0" if n == 0 else f"{(0, 0.5, 1.1, 1.6, 2.5, 3.4, 4.0)[k]:.1f}", pos="center", gap=0)
     c.text((3.1, 3.35), STRUT + "thin layer", pos="left", gap=0)
     c.text((3.1, 1.95), STRUT + "three times", pos="left", gap=0)
     c.text((8.2, 0.35), STRUT + "ammonia molecules on one copper ion, in the mean", gap=0, color="mutedtext")

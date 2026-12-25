@@ -16,7 +16,7 @@ Seven solutions with the same amount of copper and more and more ammonia, each i
 
 ::: safety {ghs=GHS05,GHS07,GHS09}
 
-- **Ammonia in water** causes severe burns of the skin and damage to the eyes (H314), and its gas may irritate the airways (H335). It is a danger to life in water even in small amounts (H400) [@pubchem2026]. The gas comes out of an open vessel, and one breathes it before one sees anything.
+- **Ammonia in water:** it causes severe burns of the skin and damage to the eyes (H314), and its gas may irritate the airways (H335). It is a danger to life in water even in small amounts (H400) [@pubchem2026]. The gas comes out of an open vessel, and one breathes it before one sees anything.
 - **Copper(II) salts,** here copper sulfate: harmful if swallowed (H302), serious damage to the eyes (H318), toxic to life in water with effects that last long (H410) [@pubchem2026].
 - **Who may do it.** Trained people in a laboratory with a hood, with the written procedure of their own laboratory and its risk assessment. The solutions stay in closed cells, and a class looks at them and at the numbers.
 - **Throw away:** nothing with copper or ammonia goes into the sink. The laboratory collects it by its own rules.

@@ -23,9 +23,9 @@ def views(c):
     row = [k for k, m in enumerate(n) for _ in range(m)]
     order = [row[i] for i in (3, 0, 6, 8, 4, 1, 9, 2, 7, 5)]
     c.circle((6.15, 3.05), 2.12, fill="#F1F5F9", color="#94A3B8", width=0.9)
-    spots = [(-0.62, 1.42), (0.62, 1.42), (-1.24, 0.42), (0, 0.42), (1.24, 0.42), (-1.24, -0.62), (0, -0.62), (1.24, -0.62), (-0.62, -1.56), (0.62, -1.56)]
+    spots = [(-1.0, 1.15), (0, 1.15), (1.0, 1.15), (-1.5, 0), (-0.5, 0), (0.5, 0), (1.5, 0), (-1.0, -1.15), (0, -1.15), (1.0, -1.15)]
     for (u, v), k in zip(spots, order, strict=True):
-        ion(c, 6.15 + u, 3.05 + v, k, r=0.42)
+        ion(c, 6.15 + u, 3.05 + v, k, r=0.4)
     c.text((6.15, 0.55), STRUT + "ions side by side", gap=0, color="mutedtext")
     side = ["Ni^{2+}", "NiL^{2+}"] + [rf"NiL_{k}^{{2+}}" for k in range(2, 7)]
     for k in range(6):

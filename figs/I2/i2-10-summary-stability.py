@@ -1,5 +1,6 @@
 """I2, Chapter 10, fig:stb-summary. The chapter on one page: constants, sums, shares, mean number, and the way between them."""
 from _i2 import STRUT, page
+from _i2_10 import bow
 
 from chb.figlib import FULL, figure, tint
 
@@ -28,6 +29,6 @@ def summary(c):
     c.text((10.35, 4.72), STRUT + "with free ligand", pos="left", gap=0, color="mutedtext")
     c.arrow((7.65, 3.0), (5.8, 3.0), color="ink", width=1.5)
     c.text((6.72, 3.35), STRUT + "add up", gap=0, color="mutedtext")
-    c.path([(2.95, 1.82), (3.3, 1.2), (4.2, 0.85), (6.7, 0.75), (9.2, 0.85), (10.1, 1.2), (10.45, 1.8)], color="ink", width=1.5, arrow="->")
+    c.path(bow(2.95, 10.5, 1.82, -1.05), color="ink", width=1.5, arrow="->")
     c.label((6.7, 0.35), r"[\mathrm{L}] + c_\mathrm{M}\,\bar n = c_\mathrm{L}", pos="center", gap=0)
     c.text((6.7, 1.15), STRUT + "back to the free ligand", gap=0, color="mutedtext")

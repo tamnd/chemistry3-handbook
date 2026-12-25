@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-six-steps-on-a-stair from figs/I2/i2-10-six-steps-on-a-stair.py, function stair; fig:stb-stair -->
-<metadata id="m3-figure">{"name": "i2-10-six-steps-on-a-stair", "source": "figs/I2/i2-10-six-steps-on-a-stair.py", "function": "stair", "labels": ["fig:stb-stair"], "sha256": "5a8e9f54f0a3f623186b35e4a0ce19cf13de83e1be7d9ceda71baf919fe2c43e", "kind": "graph", "alt": "A stair that goes down from left to right with seven treads, for zero to six ammonia. The steps are 16.2, 13.0, 10.0, 6.9, 4.4 and 0.2 kJ/mol high. The last step can hardly be seen."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-six-steps-on-a-stair", "source": "figs/I2/i2-10-six-steps-on-a-stair.py", "function": "stair", "labels": ["fig:stb-stair"], "sha256": "f84f6851d89d2fed205003c71fc5fd8b1f4f6792fdb10e8409f0c5737b8cbb8b", "kind": "graph", "alt": "A stair that goes down from left to right with seven treads, for zero to six ammonia. The steps are 16.2, 13.0, 10.0, 6.9, 4.4 and 0.2 kJ/mol high. The last step can hardly be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,8 +136,6 @@
 <path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-miterlimit="10" d="M 272.27 -137.91 L 272.27 -144.95 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="#1d4ed8" stroke-width="1.113" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0, 0.996, 0.996, 0, 269.785, 144.381)"/>
 <path fill="none" stroke-width="2.192" stroke="#475569" stroke-miterlimit="10" d="M 272.27 -148.93 L 317 -148.93 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
-<path fill="none" stroke-width="0.12" stroke="#1d4ed8" stroke-miterlimit="10" d="M 317 -148.93 L 317 -147.24 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
-<path fill="#1d4ed8" d="M 314.36 151.41 L 315.5 148.23 L 314.36 149.26 L 313.21 148.23 Z M 314.36 151.41 "/>
 <path fill="none" stroke-width="2.192" stroke="#475569" stroke-miterlimit="10" d="M 317 -149.39 L 361.71 -149.39 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="27.871" y="177.289"/>

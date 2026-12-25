@@ -6,7 +6,7 @@ from _i2_10 import AMMONIA, HUE, Frame, shares, ten
 from chb.figlib import FULL, figure
 
 H = 3.0
-TOP = {0: (-4.6, 100), 1: (-3.27, 57), 2: (-2.62, 52), 3: (-2.0, 52), 4: (-1.3, 52), 5: (-0.33, 57), 6: (0.75, 91)}
+TOP = {0: (-4.6, 91), 1: (-2.575, 52), 2: (-1.99, 49), 3: (-1.467, 49), 4: (-0.95, 47), 5: (-0.334, 57), 6: (0.62, 91)}
 
 
 @figure("i2-10-shares-against-free-ammonia", size=(FULL, H), aspect="auto", kind="graph",

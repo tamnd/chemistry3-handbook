@@ -5,7 +5,7 @@ from _i2_10 import AMMONIA, FULLNAME, METALS, Frame, mean, ten
 from chb.figlib import FULL, figure
 
 H = 2.8
-WHERE = {"Cu": (-4.75, 1.75), "Zn": (-3.62, 0.18), "Ni": (-0.62, 5.62), "Co": (-0.02, 4.15)}
+WHERE = {"Cu": (-4.75, 1.75), "Zn": (-2.95, 1.75), "Ni": (-0.62, 5.62), "Co": (-0.72, 2.3)}
 DASH = {"Cu": "solid", "Zn": "dashed", "Ni": "solid", "Co": "solid"}
 
 
