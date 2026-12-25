@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-05-window-of-wood from figs/S1/s1-05-window-of-wood.py, function window_of_wood; fig:clr-window-of-wood -->
-<metadata id="m3-figure">{"name": "s1-05-window-of-wood", "source": "figs/S1/s1-05-window-of-wood.py", "function": "window_of_wood", "labels": ["fig:clr-window-of-wood"], "sha256": "c221780939679155c26e67a6b3a61d90342aef46d98513206854960441afabbc", "kind": "drawing", "alt": "A house from the side. Teddy sits in a dim room and looks at the wall. The window in the wall is closed with a board of wood. The cat sits outside in the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-window-of-wood", "source": "figs/S1/s1-05-window-of-wood.py", "function": "window_of_wood", "labels": ["fig:clr-window-of-wood"], "sha256": "420b07d962d7dface759d56ca7a4dc31dce986c8f7fba8fa6bb06a5f83bd3bb9", "kind": "drawing", "alt": "A house from the side. Teddy sits in a dim room and looks at the wall. The window in the wall is closed with a board of wood. The cat sits outside in the Sun."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 235 83 L 308 83 L 308 152.75 L 235 152.75 Z M 235 83 "/>

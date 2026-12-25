@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-11-longer-molecule-stronger-colour from figs/O1/o1-11-longer-molecule-stronger-colour.py, function longer; fig:cjg-error-longer -->
-<metadata id="m3-figure">{"name": "o1-11-longer-molecule-stronger-colour", "source": "figs/O1/o1-11-longer-molecule-stronger-colour.py", "function": "longer", "labels": ["fig:cjg-error-longer"], "sha256": "b6c480cbaef165e6612b0e5440ca4e609c7ae246f6d17f78351d1dbc406ec1a5", "kind": "structure", "alt": "Squalene, thirty carbon atoms with six double bonds that stand apart, a colourless oil. Retinal, twenty carbon atoms with six double bonds in one row."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-longer-molecule-stronger-colour", "source": "figs/O1/o1-11-longer-molecule-stronger-colour.py", "function": "longer", "labels": ["fig:cjg-error-longer"], "sha256": "5c8c064780315dd51a2e1c141c97902993d68d9b5654a1e6f79ee2d61491811a", "kind": "structure", "alt": "Squalene, thirty carbon atoms with six double bonds that stand apart, a colourless oil. Retinal, twenty carbon atoms with six double bonds in one row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

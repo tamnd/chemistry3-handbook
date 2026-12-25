@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-11-two-clouds-one-rod from figs/O1/o1-11-two-clouds-one-rod.py, function rod; fig:cjg-two-clouds -->
-<metadata id="m3-figure">{"name": "o1-11-two-clouds-one-rod", "source": "figs/O1/o1-11-two-clouds-one-rod.py", "function": "rod", "labels": ["fig:cjg-two-clouds"], "sha256": "4f4ae1b92ec7134661a3be391e1cdd00bf0bfcd72b5137e118f2602ddc345df7", "kind": "orbital", "alt": "Ethyne four times, a straight rod of two hydrogen and two carbon atoms. First with a green cloud above and below the rod, then with a red cloud in front and behind, then with both. Last it is seen from its end: the two clouds lie round the rod like the arms of a cross."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-two-clouds-one-rod", "source": "figs/O1/o1-11-two-clouds-one-rod.py", "function": "rod", "labels": ["fig:cjg-two-clouds"], "sha256": "d3b6e52d12f22e68b27b18af6ba3cc27216b1c8fd980f0002fddb8e5dfc8a60f", "kind": "orbital", "alt": "Ethyne four times, a straight rod of two hydrogen and two carbon atoms. First with a green cloud above and below the rod, then with a red cloud in front and behind, then with both. Last it is seen from its end: the two clouds lie round the rod like the arms of a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

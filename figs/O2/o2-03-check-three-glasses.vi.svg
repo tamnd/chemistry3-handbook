@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure o2-03-check-three-glasses from figs/O2/o2-03-check-three-glasses.py, function glasses; fig:imi-check-glasses -->
-<metadata id="m3-figure">{"name": "o2-03-check-three-glasses", "source": "figs/O2/o2-03-check-three-glasses.py", "function": "glasses", "labels": ["fig:imi-check-glasses"], "sha256": "76eb773f299e7222d1a81b161c87fafc5d33ff4fe9b0d37b549d8b2ef12b94f5", "kind": "drawing", "sidecar": "b37366c7485140807806bc2791d3ae6e2d45d5a57295c028b9fef00e1cd3dcb8", "alt": "Three glasses in a row with the words pH 4, pH 5 and pH 6. Beside them are three cards with the letters P, Q and R, and with the number 9 on P, the number 5 on Q and the number 7 on R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-three-glasses", "source": "figs/O2/o2-03-check-three-glasses.py", "function": "glasses", "labels": ["fig:imi-check-glasses"], "sha256": "2f71ef8f8da096a66834bb25d5201e3767e06f630b6eca4b3bdcf67f1724e871", "kind": "drawing", "sidecar": "b37366c7485140807806bc2791d3ae6e2d45d5a57295c028b9fef00e1cd3dcb8", "alt": "Three glasses in a row with the words pH 4, pH 5 and pH 6. Beside them are three cards with the letters P, Q and R, and with the number 9 on P, the number 5 on Q and the number 7 on R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o2-07-why-oh-may-leave-here from figs/O2/o2-07-why-oh-may-leave-here.py, function why; fig:ald-why -->
-<metadata id="m3-figure">{"name": "o2-07-why-oh-may-leave-here", "source": "figs/O2/o2-07-why-oh-may-leave-here.py", "function": "why", "labels": ["fig:ald-why"], "sha256": "e41bc07e3af0d56d1d078db4aeed072d8bc49697b74ce5718f7ce2d1a1c0867d", "kind": "structure", "alt": "Two fields. Left butan-2-ol with its OH group and no arrow at all: nobody pushes, and OH stays, with a cross. Right the enolate of 3-hydroxybutanal: a curved arrow from the pair of O minus, one from the C=C to the bond between alpha and beta, and one from the C-O bond to the OH group: the enolate pushes, and hydroxide leaves, with a hook."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-why-oh-may-leave-here", "source": "figs/O2/o2-07-why-oh-may-leave-here.py", "function": "why", "labels": ["fig:ald-why"], "sha256": "34e92d26f0da1e0527b785e91ae7a3968079b3d9f98c4b5235745e2b0f512441", "kind": "structure", "alt": "Two fields. Left butan-2-ol with its OH group and no arrow at all: nobody pushes, and OH stays, with a cross. Right the enolate of 3-hydroxybutanal: a curved arrow from the pair of O minus, one from the C=C to the bond between alpha and beta, and one from the C-O bond to the OH group: the enolate pushes, and hydroxide leaves, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
