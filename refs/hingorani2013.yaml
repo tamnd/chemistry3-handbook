@@ -1,0 +1,14 @@
+key: hingorani2013
+type: article
+authors: [Dina Hingorani, Sandra Gonzalez, Jessica Li, Mark Pagel]
+title: "Sensing Lanthanide Metal Content in Biological Tissues with Magnetic Resonance Spectroscopy"
+journal: Sensors
+volume: 13
+number: 10
+year: 2013
+pages: "13732 to 13743"
+doi: 10.3390/s131013732
+open: true
+note: "CC BY 3.0."
+uses:
+  I2/06: "The shift of a line by a paramagnetic ion as a way to find out how much of it is there."
