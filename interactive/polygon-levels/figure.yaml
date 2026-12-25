@@ -16,7 +16,7 @@ inputs:
     start: 6
 readout:
   - key: ring
-    label: {en: "Energy of the ring, in units of β", vi: "Năng lượng của vòng, tính theo β"}
+    label: {en: "Energy of the ring, in units of β", vi: "Năng lượng của vòng, theo đơn vị β"}
     digits: 2
   - key: pairs
     label: {en: "The same electrons in separate double bonds", vi: "Cùng số electron ấy trong các liên kết đôi riêng rẽ"}
@@ -27,7 +27,7 @@ say:
     vi: "Vòng còn trống. Hãy cho electron đầu tiên vào."
   one:
     en: "One electron stands without a partner. Add one or take one away."
-    vi: "Còn một electron chưa ghép đôi. Hãy thêm vào hoặc bớt đi một electron."
+    vi: "Còn một electron đứng không có bạn. Hãy thêm vào hoặc bớt đi một electron."
   pair:
     en: "Two levels are half full. A ring like this is ready to react, and it changes its shape when it can."
     vi: "Có hai mức mới đầy một nửa. Vòng như thế này sẵn sàng phản ứng, và nó đổi hình dạng khi có thể."

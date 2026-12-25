@@ -174,7 +174,7 @@ Bạn cần khối lượng mol, 78,1 g/mol. Một người nặng 60 kg đi lê
 - *(a)* Phần lớn mọi người đoán một centimét.
 - *(b)* Một gam là $1/78{,}1 = \qty{0.0128}{mol}$. Nhân với 150 kJ/mol thì được 1,92 kJ. Với một người nặng 60 kg, độ cao là $1920/(60 \times 9{,}81) = \qty{3.3}{m}$. Đó là một tầng nhà, từ một gam chất lỏng.
 - *(c)* $0{,}0128 \times 6{,}022 \times 10^{23} = 7{,}7 \times 10^{21}$ phân tử, mỗi phân tử $2{,}5 \times 10^{-19}$ J.
-- *(d)* Các vòng tưởng tượng nằm cao hơn 150 kJ/mol, nên chúng sẽ cho 3451 kJ. Các vòng thật cho ít hơn $150/3451 = 4{,}4$ %. Vậy benzene không phải cái kho. Nó giống một cái ví thiếu mất một phần tiền, và phần tiền ấy đã chi ra khi vòng được tạo thành.
+- *(d)* Các vòng tưởng tượng nằm cao hơn 150 kJ/mol, nên chúng sẽ cho 3451 kJ. Các vòng thật cho ít hơn $150/3451 = 4{,}4$%. Vậy benzene không phải cái kho. Nó giống một cái ví thiếu mất một phần tiền, và phần tiền ấy đã chi ra khi vòng được tạo thành.
 :::
 
 ::: hint exr:bnz-gap-of-pyridine
