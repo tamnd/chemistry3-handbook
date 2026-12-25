@@ -51,7 +51,7 @@ This is a third kind of argument, and you should keep it. Two methods that agree
 ## Who was right about what {#sec:gnt-who-said-what}
 
 ::: figure fig:gnt-time-line {fig=m1-02-time-line-1838-to-1953 width=1}
-From the discovery of cellulose to the prize. The space between the marks is to scale.
+From the year in which Payen isolated cellulose [@wikipediacellulose2026] to the prize. The space between the marks is to scale.
 :::
 
 It took more than ten years. In the 1930s the giant molecule was accepted by most, and in 1953 the prize came [@fredga1953]. If you look for the day on which the clump was beaten, you will not find it.

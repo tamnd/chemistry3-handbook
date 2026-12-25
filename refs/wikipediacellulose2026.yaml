@@ -1,13 +1,11 @@
 key: wikipediacellulose2026
 type: web
-title: Cellulose
-publisher: Wikipedia
+title: "Cellulose"
+publisher: "Wikipedia"
 year: 2026
-url: https://en.wikipedia.org/wiki/Cellulose
-accessed: 2026-12-23
+url: "https://en.wikipedia.org/wiki/Cellulose"
+accessed: 2026-12-25
 open: true
-note: "Long chains of glucose. Their OH groups make hydrogen bonds in the chain and with the next chain."
+note: "Read for the year 1838, in which Anselme Payen isolated cellulose from plants (revision 1391869359)."
 uses:
-  B1/10: "How long the chains of wood and cotton are, and how firm cellulose is in hot water."
-  S14/10: The OH groups of paper and cotton.
-  O2/13: "The length of its chains, how much of cotton and wood it is, and who can digest it."
+  M1/02: "The year in which cellulose was found."
