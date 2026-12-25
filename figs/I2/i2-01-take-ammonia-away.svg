@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.43pt" height="219.67pt" viewBox="0 0 378.43 219.67">
 <!-- figure i2-01-take-ammonia-away from figs/I2/i2-01-take-ammonia-away.py, function take_ammonia_away; fig:wer-take-away -->
-<metadata id="m3-figure">{"name": "i2-01-take-ammonia-away", "source": "figs/I2/i2-01-take-ammonia-away.py", "function": "take_ammonia_away", "labels": ["fig:wer-take-away"], "sha256": "c887abf2434e2532c4daa33c51ad71c05d062701f9e37f8569920a5bc9a1c8fc", "kind": "structure", "alt": "Seven brackets in two rows, each with a platinum and six neighbours. The first has six N, and in each step one N becomes Cl. The charges are 4+, 3+, 2+, 1+, no charge, 1- and 2-. Under each stands its formula."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-take-ammonia-away", "source": "figs/I2/i2-01-take-ammonia-away.py", "function": "take_ammonia_away", "labels": ["fig:wer-take-away"], "sha256": "ffd9434f15834f30d887bbf91126396c9a130023a43bbc3960abd33b4a9990de", "kind": "structure", "alt": "Seven brackets in two rows, each with a platinum and six neighbours. The first has six N, and in each step one N becomes Cl. The charges are 4+, 3+, 2+, 1+, no charge, 1- and 2-. Under each stands its formula."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

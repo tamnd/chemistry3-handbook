@@ -1,0 +1,6 @@
+"from volume to mass": "từ thể tích đến khối lượng"
+"mass = volume times density": "khối lượng = thể tích nhân khối lượng riêng"
+"units only:": "chỉ đơn vị:"
+"from mass to volume": "từ khối lượng đến thể tích"
+"volume = mass divided by density": "thể tích = khối lượng chia khối lượng riêng"
+"Two columns. From volume to mass: mass is volume times density, 10 cm3 times 2.70 g per cm3 is 27.0 g, and cm3 cancels. From mass to volume: volume is mass divided by density, 27.0 g divided by 2.70 g per cm3 is 10 cm3, and g cancels.": "Hai cột. Từ thể tích đến khối lượng: khối lượng bằng thể tích nhân khối lượng riêng; 10 cm3 nhân 2,70 g trên cm3 là 27,0 g, và cm3 triệt tiêu. Từ khối lượng đến thể tích: thể tích bằng khối lượng chia khối lượng riêng; 27,0 g chia cho 2,70 g trên cm3 là 10 cm3, và g triệt tiêu."

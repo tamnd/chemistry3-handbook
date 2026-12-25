@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-08-three-kinds-of-ligands from figs/I2/i2-08-three-kinds-of-ligands.py, function three_kinds_of_ligands; fig:mlo-three-kinds -->
-<metadata id="m3-figure">{"name": "i2-08-three-kinds-of-ligands", "source": "figs/I2/i2-08-three-kinds-of-ligands.py", "function": "three_kinds_of_ligands", "labels": ["fig:mlo-three-kinds"], "sha256": "8aa8a702399ad3922e4013a269fe5f7afa2ea5cb62a2297180fbd5e9414f4699", "kind": "energy-profile", "alt": "Three columns on one scale with the zero at the five clouds before the overlap, for chromium(III). Fluoride, a donor: t2g at plus 8000, e g star at 24,600, gap 16,600. Ammonia, nothing beside the bond: t2g at 0, e g star at 21,540, gap 21,540. Cyanide, an acceptor: t2g at minus 3720, e g star at 22,590, gap 26,310."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-three-kinds-of-ligands", "source": "figs/I2/i2-08-three-kinds-of-ligands.py", "function": "three_kinds_of_ligands", "labels": ["fig:mlo-three-kinds"], "sha256": "2b1fd6505d3ab5d15d8978ea31d3516315483fcc310430d3792f4030ac4c2404", "kind": "energy-profile", "alt": "Three columns on one scale with the zero at the five clouds before the overlap, for chromium(III). Fluoride, a donor: t2g at plus 8000, e g star at 24,600, gap 16,600. Ammonia, nothing beside the bond: t2g at 0, e g star at 21,540, gap 21,540. Cyanide, an acceptor: t2g at minus 3720, e g star at 22,590, gap 26,310."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

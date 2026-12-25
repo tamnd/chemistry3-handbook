@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.67pt" viewBox="0 0 378.1 158.67">
 <!-- figure i2-08-where-the-lengths-go from figs/I2/i2-08-where-the-lengths-go.py, function where_the_lengths_go; fig:mlo-lengths -->
-<metadata id="m3-figure">{"name": "i2-08-where-the-lengths-go", "source": "figs/I2/i2-08-where-the-lengths-go.py", "function": "where_the_lengths_go", "labels": ["fig:mlo-lengths"], "sha256": "4e09b897aaec49f503eb88ebc794368069880e48310eb03aa73586292ae4a1aa", "kind": "graph", "alt": "A scale of lengths from 109 to 117 pm with four rows. Free carbon monoxide 112.8. Carbon monoxide in chromium hexacarbonyl 114.0 to 114.3. Cyanide in the iron(III) complex 114.7 to 115.2. Cyanide in the iron(II) complex 115.6 to 116.2, and one odd value of 110.0 as an open ring."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-where-the-lengths-go", "source": "figs/I2/i2-08-where-the-lengths-go.py", "function": "where_the_lengths_go", "labels": ["fig:mlo-lengths"], "sha256": "037ff46e1fca49639a7010d922f55b7c377ac063df67040685fc72f42ebc0090", "kind": "graph", "alt": "A scale of lengths from 109 to 117 pm with four rows. Free carbon monoxide 112.8. Carbon monoxide in chromium hexacarbonyl 114.0 to 114.3. Cyanide in the iron(III) complex 114.7 to 115.2. Cyanide in the iron(II) complex 115.6 to 116.2, and one odd value of 110.0 as an open ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

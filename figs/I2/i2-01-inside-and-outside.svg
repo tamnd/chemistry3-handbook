@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-01-inside-and-outside from figs/I2/i2-01-inside-and-outside.py, function inside_and_outside; fig:wer-inside -->
-<metadata id="m3-figure">{"name": "i2-01-inside-and-outside", "source": "figs/I2/i2-01-inside-and-outside.py", "function": "inside_and_outside", "labels": ["fig:wer-inside"], "sha256": "751c7eed53bc23e7be7476610bf8f24f9ca7ef687d451458042aa88253b62317", "kind": "particles", "alt": "In the middle, inside a dashed line, a cobalt with five ammonia and one chloride, blue, marked: inside, moves as one piece. Outside the line are two chloride ions, brown, and many water molecules, marked: outside, come and go. A silver ion beside one of the outer chlorides meets it."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-inside-and-outside", "source": "figs/I2/i2-01-inside-and-outside.py", "function": "inside_and_outside", "labels": ["fig:wer-inside"], "sha256": "fc47fab69f983ea2aedba56b3317e5611697c2ada58d218195058dbcd8f3a37b", "kind": "particles", "alt": "In the middle, inside a dashed line, a cobalt with five ammonia and one chloride, blue, marked: inside, moves as one piece. Outside the line are two chloride ions, brown, and many water molecules, marked: outside, come and go. A silver ion beside one of the outer chlorides meets it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
