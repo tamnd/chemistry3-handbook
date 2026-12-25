@@ -145,7 +145,7 @@ def two_labs(c):
 
 
 @figure("e2-13-problem-grid", size=(FULL, 3.1), kind="drawing",
-        alt="A square field of 100 metres with 25 sample points in a square grid 20 metres apart, and five round spots with a radius of 5 metres. Some spots have a sample point inside, and others lie between the points.")
+        alt="A square field of 100 metres with 25 sample points in a square grid 20 metres apart, and five round spots with a radius of 5 metres. One spot, near the upper edge, has a sample point inside. The other four lie between the points.")
 def grid(c):
     page(c, FULL, 3.1)
     x0, y0, s = 2.9, 0.75, 0.064
@@ -168,7 +168,7 @@ def grid(c):
     words(c, at(118, 30)[0], at(0, 30)[1], "a sample", pos="right", size=FINE)
 
 
-SPOTS = ((21, 79), (73, 88), (41, 41), (88, 53), (52, 13))
+SPOTS = ((21, 79), (73, 88), (41, 41), (88, 61), (60, 19))
 
 
 @figure("e2-13-problem-map", size=(FULL, 2.9), kind="map",
@@ -178,7 +178,7 @@ def country(c):
     a = np.linspace(0, 2 * math.pi, 120, endpoint=False)
     r = 1 + 0.09 * np.sin(2 * a + 0.6) + 0.06 * np.sin(3 * a + 2) + 0.035 * np.sin(7 * a) + 0.02 * np.sin(11 * a + 1)
     inside = lambda u, v: math.hypot(u / 1.95, v / 2.35) < 0.93 * float(np.interp(math.atan2(v / 2.35, u / 1.95) % (2 * math.pi), a, r))
-    places = [q for q in spread(170, -2.2, -2.7, 2.2, 2.7, seed=13, far=0.33) if inside(*q)][:100]
+    places = [q for q in spread(230, -2.1, -2.6, 2.1, 2.6, seed=13, far=0.31) if inside(*q)][:100]
     assert len(places) == 100, len(places)
     order = np.random.default_rng(6).permutation(100)
     works = rows("E2/two-rounds/extract/works.csv")

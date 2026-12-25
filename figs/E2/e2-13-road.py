@@ -49,7 +49,7 @@ def opening(c):
     page(c, FULL, 3.0)
     ground(c, 0.4, 13.0, 0.5, "#A8A29E")
     bottle(c, 2.3, 0.5, 1.7, 3.1, 0.93)
-    card(c, 1.6, 1.3, 3.0, 2.4)
+    card(c, 1.5, 1.3, 3.1, 2.4)
     words(c, 2.3, 2.08, "well,", size=FINE)
     words(c, 2.3, 1.65, "one bottle", size=FINE)
     sheet(c, 5.0, 0.85, 11.9, 7.2)
@@ -131,7 +131,7 @@ def patterson(c):
         if k == 0:
             for p in spread(60, x0 + 0.25, 3.4, x1 - 0.25, 6.5, seed=2, far=0.4):
                 c.point(tuple(p), color=STUFF, r=1.5)
-            for u, v in rng.uniform((-0.75, -0.1), (0.6, 0.15), (14, 2)):
+            for u, v in rng.uniform((-0.5, -0.12), (0.28, 0.16), (14, 2)):
                 c.point((bowl + u, 2.8 + v), color=STUFF, r=1.9)
         else:
             rect(c, x0 + 0.6, 5.6, x1 - 0.6, 6.35, "#E5E7EB", INK, 1.1, layer=FILL)
@@ -198,16 +198,16 @@ def check_blank(c):
 
 
 # ------------------------------------------------------------------------------------------------ from the hill to the vial
-@figure("e2-13-one-gram-of-a-hill", size=(FULL, 2.9), kind="drawing",
+@figure("e2-13-one-gram-of-a-hill", size=(FULL, 2.4), kind="drawing",
         alt="Four pictures from left to right with arrows: a hill of 5000 tonnes with a small person beside it, a bag of 1 kilogram, a spoon, and a vial with 1 gram. Dark flecks lie here and there in the hill and are seldom in the smaller amounts.")
 def one_gram(c):
-    page(c, FULL, 2.9)
+    page(c, FULL, 2.4)
     ground(c, 0.2, 13.26, 1.3, "#A8A29E")
     t = np.linspace(0, 1, 60)
     top = [(0.4 + 5.2 * v, 1.3 + 4.3 * math.sin(math.pi * v) ** 1.25 + 0.07 * math.sin(31 * v) * math.sin(math.pi * v)) for v in t]
     c.polygon(top, fill=mix("#92400E", 0.62), color="#92400E", width=1.2, layer=FILL)
     for j, (u, v) in enumerate(spread(26, 0.9, 1.45, 5.1, 5.2, seed=8, far=0.5)):
-        if v < 1.15 + 4.3 * math.sin(math.pi * (u - 0.4) / 5.2) ** 1.25:
+        if v < 0.85 + 4.3 * math.sin(math.pi * (u - 0.4) / 5.2) ** 1.25:
             grain(c, u, v, 0.075, STUFF, j)
     person(c, 5.75, 1.3, 0.42)
     c.polygon([(6.95, 1.3), (8.35, 1.3), (8.5, 2.6), (8.15, 3.1), (7.2, 3.1), (6.8, 2.6)], fill="#E7D3BE", color=INK, width=1.1, layer=FILL)
@@ -224,8 +224,8 @@ def one_gram(c):
     for x, big, small in ((3.0, "the hill", "5000 t"), (7.65, "the bag", "1 kg"), (10.15, "the spoon", "some grams"), (12.4, "the vial", "1 g")):
         words(c, x, 0.72, rf"\textbf{{{big}}}")
         words(c, x, 0.25, small, GREY)
-    words(c, 9.7, 5.6, "one gram speaks for", LINE)
-    words(c, 9.7, 5.12, "five thousand million grams", LINE)
+    words(c, 9.9, 5.0, "one gram speaks for", LINE)
+    words(c, 9.9, 4.52, "five thousand million grams", LINE)
 
 
 def spoon(c, x, y, s=1.0, fill="#C79A6B"):
@@ -237,15 +237,15 @@ def spoon(c, x, y, s=1.0, fill="#C79A6B"):
     c.segment((x + 0.72 * s, y), (x + 1.35 * s, y + 0.28 * s), color=INK, width=2.4)
 
 
-@figure("e2-13-grains-in-a-spoon", size=(FULL, 2.5), kind="graph",
+@figure("e2-13-grains-in-a-spoon", size=(FULL, 2.0), kind="graph",
         alt="Six round spoonfuls of soil grains, drawn by a computer with one dark flake per spoon on average. They have FLAKES flakes.".replace("FLAKES", "3, 0, 2, 2, 1 and 1"))
 def grains(c):
-    page(c, FULL, 2.5)
+    page(c, FULL, 2.0)
     rng = np.random.default_rng(13)
     count = [int(v) for v in rng.poisson(1.0, 6)]
     assert count == FLAKES, count
     for k, n in enumerate(count):
-        x, y, r = 1.35 + 2.15 * k, 3.65, 0.95
+        x, y, r = 1.35 + 2.15 * k, 2.75, 0.95
         c.circle((x, y), r, fill="#F1E3D3", color=INK, width=1.3, layer=FILL)
         for j, (u, v) in enumerate(spread(60, -r, -r, r, r, seed=30 + k, far=0.17)):
             if math.hypot(u, v) < r - 0.1:
@@ -253,9 +253,9 @@ def grains(c):
         put = [p for p in spread(12, -0.6, -0.6, 0.6, 0.6, seed=60 + k, far=0.45) if math.hypot(*p) < 0.72][:n]
         for j, (u, v) in enumerate(put):
             grain(c, x + u, y + v, 0.13, STUFF, j + 3)
-        words(c, x, 1.95, f"spoon {k + 1}")
-    words(c, 6.73, 5.55, "one flake in a spoon on average", GREY)
-    words(c, 6.73, 0.9, "What does each report say?", LINE)
+        words(c, x, 1.4, f"spoon {k + 1}")
+    words(c, 6.73, 4.4, "one flake in a spoon on average", GREY)
+    words(c, 6.73, 0.55, "What does each report say?", LINE)
 
 
 FLAKES = [3, 0, 2, 2, 1, 1]

@@ -149,7 +149,7 @@ Do not move the spot over the grid. Move the grid over the spot. One square of t
 
 ::: solution exr:trc-hot-spot
 1. A spot is hit if its middle is nearer than $R$ to a point of the grid. So around each point there is a circle with the radius $R$ of good places for the middle. To each point belongs a square with the area $G^2$. The middle can be anywhere in the square with the same chance. The good part is $\pi R^2/G^2$. If $R$ is larger than $G/2$, the circles overlap, and one would count some places twice.
-2. $\pi\times 25/400 = 0.20$. There is one sample for each 400 m², and the field has 10,000 m². So there are 25.
+2. $\pi\times 25/400 = 0.20$. There is one sample for each 400 m², and the field has 10,000 m². So there are 25. In the drawing one spot of the five is hit, the one near the upper edge.
 3. "In 25 samples nothing was found. A spot with a radius of 5 m would have been missed with a chance of 80 percent." The report may say that there is no spot of 15 m or more.
 4. The worst place for the middle is the centre of a square. From there to a corner it is $G/\sqrt{2} = 0.71\,G$. If $R$ is as large as this, each spot is hit.
 5. $G = 5\sqrt{2} = 7.1$ m. For each sample there are 50 m², so one needs $10{,}000/50 = 200$. Eight times as many samples as before, for a spot that covers less than one percent of the field.
