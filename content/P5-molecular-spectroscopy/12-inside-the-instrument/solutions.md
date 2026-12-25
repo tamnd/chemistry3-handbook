@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:ftr-what-went-wrong
-1. L has the flat top, M has too few scans, and K has an old empty beam.
+1. L has the top that was cut off, M has too few scans, and K has an old empty beam.
 2. K: record the empty beam again, right beside the sample. L: take less light or less sample. M: take more scans, four times as many for half the noise.
 3. In K and in M. The water lines and the noise do not move a broad band. In L the top is flat, and you can only say between which two places the band lies. That is worse, but not useless.
 :::
@@ -74,7 +74,7 @@ Ways of the light: 0.25, 0.05 and 10 cm. Chi's question is too hard.
 1. *(a)* The largest wavenumber is half of the number of readings in a centimetre: 7899, 3950 (rounded) and 15,798 cm⁻¹.
 2. *(b)* All three, and the second one just so. All light above 3950 cm⁻¹ must then be kept out.
 3. *(c)* 15,798, 7899 and 31,596.
-4. *(d)* The extra readings only show a stretch of the scale where no molecule shakes. They cost space and time and do not make the lines any finer.
+4. *(d)* The extra readings only show a stretch of the scale where hardly any band of interest lies. They cost space and time and do not make the lines any finer.
 :::
 
 ## Two ideas
@@ -102,14 +102,14 @@ It begins downwards. 1.5 cm for the gas and 0.2 mm for the liquid. At 4.15 cm th
 :::
 
 ::: answer exr:ftr-time-of-a-scan
-1 cm and 10 s; 3160 readings in a second; 5.3 mm/s; 4300 Hz.
+1 cm and 10 s; 3160 readings in a second; 5.3 mm/s; 4270 Hz.
 :::
 
 ::: solution exr:ftr-time-of-a-scan
 1. *(a)* $\delta_\text{max} = 1/0.5 = 2$ cm. The mirror goes 1 cm, and that takes 10 s.
 2. *(b)* In one second $\delta$ grows by 0.2 cm: $0.2\times15{,}798 = 3160$ readings.
 3. *(c)* $30/16 = 1.9$ s for each scan, so $10\ \mathrm{mm}/1.9\ \mathrm s = 5.3$ mm/s. (The time for the way back is left out.)
-4. *(d)* $2\times0.53\ \mathrm{cm/s}\times4000\ \mathrm{cm^{-1}} = 4300$ Hz. 2000 Hz belongs to 1900 cm⁻¹. Everything above this gets weaker. The ratio takes this out, but the noise there gets larger.
+4. *(d)* $2\times0.533\ \mathrm{cm/s}\times4000\ \mathrm{cm^{-1}} = 4270$ Hz. 2000 Hz belongs to 1900 cm⁻¹. Everything above this gets weaker. The ratio takes this out, but the noise there gets larger.
 :::
 
 ::: answer exr:ftr-the-ghost

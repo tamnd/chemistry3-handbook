@@ -14,7 +14,7 @@ def draw(c):
     say(c, 0.55, top - 0.42, ["Resolution 0.5 cm⁻¹, soft end. 32 scans, each for the sample and for the empty beam.", "Empty beam five minutes before. Highest band: absorbance 0.8."], pos="right", lead=0.5)
     rows = [[bold("what it says"), bold("what you can conclude")],
             ["resolution 0.5 cm⁻¹", "lines nearer than that show as one, none is drawn thinner"],
-            ["soft end", "no ears: a small line beside a large one is real"],
+            ["soft end", "a small line beside a large one is no ear"],
             ["32 scans", "half the noise of 8 scans, so look at a stretch without bands"],
             ["empty beam before", "little left of the water and carbon dioxide of the room"],
             ["highest band 0.8", "not black, so the heights can be compared"]]

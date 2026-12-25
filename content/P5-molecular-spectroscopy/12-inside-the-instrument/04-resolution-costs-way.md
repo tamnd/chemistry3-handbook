@@ -62,7 +62,7 @@ In the last row the twin is gone. It has melted into the foot of its neighbour. 
 Not even 4.15 cm shows the true height of 0.81. For that the machine would have to be much sharper than the line is wide, and the mirror would have to go some ten centimetres. Is it worth it? That depends on your question. To say "this is hydrogen chloride", 0.52 cm is plenty. To see that chlorine has two kinds of atoms, you need 1 cm. To measure the pressure from the width, you need everything that the machine has.
 
 ::: figure fig:ftr-job {fig=p5-12-length-for-the-job width=1}
-Four jobs, the resolution that each one needs, and what it costs in way and in readings, with one reading for each red wave. Calculated.
+Four jobs, the resolution that each one needs, and what it costs in way and in readings, with one reading for each red wave. For the teeth and the twins this is the comfortable way, about four times the least one, so that the valleys between the lines are deep. Calculated.
 :::
 
 There is a limit to it, too. As soon as the machine is sharper than the line itself, a longer way shows nothing new. A band in a liquid is ten wavenumbers wide because the molecules make it so (Chapter 10). No mirror in the world will find teeth in it.

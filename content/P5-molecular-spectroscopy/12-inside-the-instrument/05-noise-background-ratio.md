@@ -69,7 +69,7 @@ There is also an honest flat top. A band with the absorbance 3 lets one part in 
 ::: check chk:ftr-what-went-wrong
 @fig:ftr-check-wrong has three spectra of the same invented liquid. In each one, one thing went wrong.
 
-1. Which spectrum has a flat top, which one has too few scans, and which one has an old empty beam?
+1. Which spectrum has a top that was cut off, which one has too few scans, and which one has an old empty beam?
 2. For each: what do you do about it?
 3. In which of the three can you still trust the *place* of the band at 1710 cm⁻¹?
 :::
@@ -86,7 +86,7 @@ There is an older way to take light apart, and you know it from school: a prism,
 Three ways to sort colours, and what each of them costs.
 :::
 
-Think of the time. A slit that looks at 4000 colours, one after another, has a four-thousandth of the time for each. For the rest of the time, the light of this colour falls on the metal beside the slit and is lost. The mirror machine loses nothing. Each colour is on the detector *all the time* (@fig:ftr-all-at-once).
+Think of the time. A slit that looks at 4000 colours, one after another, has a four-thousandth of the time for each. For the rest of the time, the light of this colour falls on the metal beside the slit and is lost. The mirror machine shuts out no colour. Each colour is on the detector *all the time* (@fig:ftr-all-at-once).
 
 ::: figure fig:ftr-all-at-once {fig=p5-12-why-all-at-once-wins width=1}
 Above, one colour after another: each has one piece of the time. Below, all colours together: each has the whole time. A drawing with eight colours. A real spectrum has thousands.

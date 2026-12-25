@@ -25,11 +25,11 @@ readout:
     digits: 2
 say:
   bright:
-    en: "Crest meets crest. All the light of this colour is at the detector."
-    vi: "Đỉnh gặp đỉnh. Toàn bộ ánh sáng của màu này tới đầu dò."
+    en: "Crest meets crest. Almost all the light of this colour is at the detector."
+    vi: "Đỉnh gặp đỉnh. Gần như toàn bộ ánh sáng của màu này tới đầu dò."
   dark:
-    en: "Crest meets hollow. The detector sees nothing of this colour, and the light goes back to the rod."
-    vi: "Đỉnh gặp đáy. Đầu dò không thấy gì của màu này, ánh sáng quay về thanh nóng."
+    en: "Crest meets hollow. The detector sees almost nothing of this colour, and the light goes back to the rod."
+    vi: "Đỉnh gặp đáy. Đầu dò hầu như không thấy gì của màu này, ánh sáng quay về thanh nóng."
   between:
     en: "The two halves are partly out of step. Move on, and count the waves."
     vi: "Hai nửa lệch nhịp một phần. Đi tiếp đi, và đếm số sóng."

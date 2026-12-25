@@ -48,7 +48,7 @@ The raw signal with its parts named. On the left, the first 0.1 mm of the way: t
 A piece of the raw signal far from the spike, with hydrogen chloride and without it. Without the gas the line is flat. With the gas there are packets of waves, one after about every 0.5 mm. The heights are thousandths of a thousandth of the spike. Calculated.
 :::
 
-The packets in @fig:ftr-gas-or-not are the comb of hydrogen chloride, heard as a beat. Neighbours in the comb are about 20 cm⁻¹ apart. So all the teeth are in step again after $1/20$ cm, half a millimetre, and there they add up to a packet. You could measure the distance of the teeth from the raw signal, without any computer. (Try it: the second and the third packet are easy to find.)
+The packets in @fig:ftr-gas-or-not are the comb of hydrogen chloride, heard as a beat. Neighbours in the comb are about 20 cm⁻¹ apart. So all the teeth are in step again after $1/20$ cm, half a millimetre, and there they add up to a packet. You could measure the distance of the teeth from the raw signal, without any computer. (Try it with the first two packets. After them the packets run into one another. The teeth of the left row stand about 23 cm⁻¹ apart and those of the right row about 18, so the two rows fall out of step. The second packet has two humps already.)
 
 It is also clear now why the lines of a *liquid* are quicker work. Their bands are broad, some ten wavenumbers wide. Such a band is a crowd of colours, not a single one. Its waves put each other out within a millimetre, and after that the mirror could go home.
 

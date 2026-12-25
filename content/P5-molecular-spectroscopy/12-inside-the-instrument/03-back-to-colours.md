@@ -81,7 +81,7 @@ The red light has 15,798 waves in a centimetre, measured in a vacuum. The machin
 
 **Solution.** The step is $1/15{,}798$ cm, that is 0.633 µm. So
 $$ \tilde\nu_\text{largest} = \tfrac12\times15{,}798\ \mathrm{cm^{-1}} = 7899\ \mathrm{cm^{-1}}. $$
-All shakes of all molecules lie below 4500 cm⁻¹, so there is room enough. The readings: $4.15\times15{,}798$, about 65,500.
+The first step of every shake lies below 4500 cm⁻¹, so there is room enough. The readings: $4.15\times15{,}798$, about 65,500.
 
 *This is where the sixty thousand points come from.* F5 Chapter 7 has 7901 cm⁻¹ for the same red light. It used the length of the wave in air, 632.8 nm. In air a wave is a little shorter than in a vacuum, by three parts in ten thousand, and there are a few more of them in each centimetre. Wavenumbers in tables are those of the vacuum.
 :::
