@@ -112,6 +112,130 @@ def counted(seats):
     return [math.log10(a / b) for a, b in zip(k, k[1:])]
 
 
+# ------------------------------------------------------------------------------------------ constants at ionic strength 0
+# log K1 (EDTA, citrate and the others) for Mn, Fe, Co, Ni, Cu, Zn at 25 °C, from minteq.v4.dat of PHREEQC, as printed in the chapter.
+SIX = ("Mn", "Fe", "Co", "Ni", "Cu", "Zn")
+ROWS = {
+    "en": [2.74, 4.26, 5.5, 7.32, 10.5, 5.66],
+    "glycine": [3.19, 4.31, 5.07, 6.15, 8.57, 5.38],
+    "NTA": [8.573, 10.19, 11.667, 12.79, 14.4, 11.95],
+    "EDTA": [15.6, 16.0, 18.17, 20.1, 20.5, 18.0],
+    "citrate": [4.28, 6.1, 6.19, 6.59, 7.57, 6.21],
+    "salicylate": [6.5, 7.2, 7.43, 8.2, 11.3, 7.71],
+    "glutamate": [4.95, None, 5.42, 6.47, 9.17, 6.2],
+    "acetate": [1.4, 1.4, 1.38, 1.37, 2.21, 1.58],
+    "sulfate": [2.25, 2.39, 2.3, 2.3, 2.36, 2.34],
+    "tartrate": [3.38, 3.10, 3.05, 3.46, 3.97, 3.43],
+}
+HUE = ["#64748B", "#0E7490", "#15803D", "#A16207", "#C2410C", "#BE123C", "#7C3AED"]      # ions with 0 to 6 ligands, always with the number
+METALS = {"Ni": "#1D4ED8", "Co": "#BE123C", "Cu": "#0F6868", "Zn": "#92400E", "Mn": "#7C3AED", "Fe": "#C2410C"}
+FULLNAME = {"Ni": "nickel(II)", "Co": "cobalt(II)", "Cu": "copper(II)", "Zn": "zinc(II)", "Mn": "manganese(II)", "Fe": "iron(II)"}
+
+
+class Frame:
+    """A part of the page in centimetres with its own numbers: x from a to b lies between left and right, y in the same way."""
+
+    def __init__(self, c, left, low, right, high, xs, ys):
+        self.c, self.left, self.low, self.right, self.high, self.xs, self.ys = c, left, low, right, high, xs, ys
+
+    def x(self, v):
+        return self.left + (v - self.xs[0]) / (self.xs[1] - self.xs[0]) * (self.right - self.left)
+
+    def y(self, v):
+        return self.low + (v - self.ys[0]) / (self.ys[1] - self.ys[0]) * (self.high - self.low)
+
+    def at(self, x, y):
+        return self.x(x), self.y(y)
+
+    def axes(self, xt=(), yt=(), xname="", yname="", xl=None, yl=None, grid=True):
+        c = self.c
+        for v in yt:
+            if grid and v != self.ys[0]:
+                c.segment((self.left, self.y(v)), (self.right, self.y(v)), color="light", width=0.6)
+        for v in xt:
+            if grid == "both" and v != self.xs[0]:
+                c.segment((self.x(v), self.low), (self.x(v), self.high), color="light", width=0.6)
+        c.segment((self.left, self.low), (self.right, self.low), color="ink", width=1.0)
+        c.segment((self.left, self.low), (self.left, self.high), color="ink", width=1.0)
+        for i, v in enumerate(xt):
+            c.segment((self.x(v), self.low), (self.x(v), self.low - 0.09), color="ink", width=0.9)
+            c.label((self.x(v), self.low - 0.14), xl[i] if xl else f"{v:g}", pos="below", gap=1, size="footnotesize", tick=True)
+        for i, v in enumerate(yt):
+            c.segment((self.left, self.y(v)), (self.left - 0.09, self.y(v)), color="ink", width=0.9)
+            c.label((self.left - 0.14, self.y(v)), yl[i] if yl else f"{v:g}", pos="left", gap=1, size="footnotesize", tick=True)
+        if xname:
+            c.text((self.right, self.low - 0.72), xname, pos="left", gap=0)
+        if yname:
+            c.text((self.left, self.high + 0.3), yname, pos="right", gap=0)
+
+    def curve(self, f, a=None, b=None, n=160, **kw):
+        a, b = self.xs[0] if a is None else a, self.xs[1] if b is None else b
+        pts = [(a + (b - a) * k / n, f(a + (b - a) * k / n)) for k in range(n + 1)]
+        self.c.path([self.at(x, y) for x, y in pts], **kw)
+
+    def dots(self, pts, r=0.075, **kw):
+        for x, y in pts:
+            self.c.circle(self.at(x, y), r, **kw)
+
+
+def ten(k):
+    """A power of ten as the label of an axis."""
+    return rf"10^{{{k}}}" if k else "1"
+
+
+PLACES = [(math.sin(math.radians(60 * k)), math.cos(math.radians(60 * k))) for k in range(6)]
+
+
+def ion(c, x, y, n, seats=6, r=0.42, words=True, hue="#1D4ED8", metal="#CBD5E1", number=True):
+    """A metal ion as a disc with its places round it: n of them filled. A model with no angles in it."""
+    c.circle((x, y), 0.56 * r, fill=metal, color="#475569", width=0.9)
+    if number:
+        c.label((x, y), str(n), pos="center", size="footnotesize", tick=True)
+    for k in range(seats):
+        a = 2 * math.pi * k / seats
+        p = (x + r * math.sin(a), y + r * math.cos(a))
+        c.circle(p, 0.24 * r, fill=hue if k < n else "white", color=hue if k < n else "#94A3B8", width=0.8)
+
+
+def whole(parts, held, n=10):
+    """Shares as whole ions out of n that hold the given number of ligands together: of all such sets the one nearest to the shares."""
+    best = None
+
+    def go(k, left, need, row):
+        nonlocal best
+        if k == len(parts) - 1:
+            if left * k == need:
+                row = [*row, left]
+                miss = sum((a - n * p) ** 2 for a, p in zip(row, parts))
+                if best is None or miss < best[0]:
+                    best = (miss, row)
+            return
+        for m in range(left + 1):
+            if m * k <= need:
+                go(k + 1, left - m, need - m * k, [*row, m])
+
+    go(0, n, held, [])
+    return best[1]
+
+
+def copper_left(numeral, w, layer=0.03):
+    """The part of the light that is left at the wavelengths w behind a solution of Bjerrum's row, from the measured points: straight lines between them, a bell curve
+    below 520 nm that begins with the measured slope, a flat end above 700 nm. layer is mol/L times cm."""
+    import numpy as np
+    pts = sorted((w, e) for w, e in zip(WAVES, LIGHT[numeral][1]) if e is not None)
+    if pts[-1][0] < 700:
+        pts.append((700, pts[-1][1] + (700 - pts[-1][0]) * (pts[-1][1] - pts[-2][1]) / (pts[-1][0] - pts[-2][0]) * 0.8))
+    x, y = np.array(pts, float).T
+    e = np.interp(w, x, y)
+    top = max(y[0], 1e-6)
+    slope = (math.log(y[1]) - math.log(top)) / (x[1] - x[0])
+    left = w < x[0]
+    width = 45.0
+    d = x[0] - w[left]
+    e[left] = top * np.exp(-slope * d - 0.5 * (d / width) ** 2)
+    return 10 ** (-e * layer)
+
+
 def check():
     for c_m, c_l, free, held in GLASSES:
         assert abs((c_l - free) / c_m - held) < 0.012, (c_m, held)
