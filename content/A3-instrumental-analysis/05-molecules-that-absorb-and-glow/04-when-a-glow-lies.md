@@ -8,7 +8,7 @@ Twice the quinine, twice the glow. This sounds so natural that nobody asks. In t
 
 First the good news. Why should the glow grow with the concentration at all?
 
-::: law law:glw-little (The glow of a little) {evidence=fig:glw-bends lean="none: a rule with limits; its mathematics is der:glw-from-share"}
+::: law law:glw-little (The glow of a little) {evidence=xp:glw-five-lines lean="none: a rule with limits; its mathematics is der:glw-from-share"}
 When the absorbance is small, about 0.02 or less, the glow is proportional to the concentration:
 $$ F = 2.303\,k\,\Phi\,P_0\,\varepsilon c l . $$ {#eq:glw-little}
 Here $k$ is the share of the glow that reaches the detector.

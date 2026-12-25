@@ -8,8 +8,8 @@ title: Notes
 From a blue surface to a word, in seven years.
 :::
 
-<!-- chb:allow W002 quotation of Herschel -->
 ::: note {for=history}
+<!-- chb:allow W002 quotation of Herschel -->
 John Herschel described the blue of quinine to the Royal Society in 1845 [@herschel1845]. "Though perfectly transparent and colourless when held between the eye and the light, or a white object, it yet exhibits in certain aspects, and under certain incidences of the light, an extremely vivid and beautiful celestial blue colour." He knew that the acid matters, and that a green stone from Alston Moor, a fluorspar, has a blue surface too. In a second paper he found that light which has made the blue once cannot make it again [@herschel1845b]. He had seen the inner filter. But he took it for a new way in which a surface scatters light.
 :::
 

@@ -21,12 +21,12 @@ The cell for a glow has four clear walls. The cell for a colour needs only two. 
 A colour gives a curve: one axis for the wavelength, one for the absorbance. A glow gives a *map*, for we can choose two wavelengths. Each point of @fig:glw-map is one pair: this light in, that light out. The height is the glow.
 
 ::: figure fig:glw-map {fig=a3-05-map-of-a-glow width=1 interactive=choose-two-wavelengths}
-A map of a glow, seen from the top like a map of hills. A model with two substances. Q has the two hills of quinine, at the same height on the axis of the light that comes out. The partner R lies beside them. The cross is the pair that the instrument uses.
+A map of a glow, seen from the top like a map of hills. A model with two substances. Q has the two hills of quinine, at the same height on the axis of the light that comes out. The partner R lies beside them. Each substance is drawn on a scale of its own, with its highest top as 100 %. The cross is the pair that the instrument uses.
 :::
 
 Read it like a hiker. Q has two hills, at 250 and at 347.5 nm of light in, both at about 450 nm of light out. That is @sec:glw-two-bands again: two ways up, one way down. R is a second substance in the same cup. Its hill is close by, at 335 nm in and 410 nm out.
 
-Where do you put the cross? The top of Q seems best. But the foot of R reaches there. At the pair 350 and 450 nm, R gives 13 % of its full glow. Go away from R instead, to 365 and 470 nm. Now R gives less than 1 %, and Q still has two thirds of its glow. *The best place is not where your substance is brightest. It is where it is bright and the others are dark.*
+Where do you put the cross? The top of Q seems best. But the foot of R reaches there. At the pair 350 and 450 nm, R gives 14 % of its full glow. Go away from R instead, to 365 and 470 nm. Now R gives less than 1 %, and Q still has about 60 % of its glow. *The best place is not where your substance is brightest. It is where it is bright and the others are dark.*
 
 This is the real gift of the second selector. For a colour two substances overlap as soon as both absorb. For a glow they must absorb alike, *and* shine, *and* shine alike.
 

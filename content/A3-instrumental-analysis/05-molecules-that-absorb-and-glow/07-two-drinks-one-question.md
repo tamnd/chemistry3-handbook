@@ -23,7 +23,7 @@ Table: Ten results.
 2. **Five differences.** For each group compute A minus B. How many groups found more in A?
 3. **Mean and scatter.** Compute the mean and the standard deviation of the five differences (@def:sca-standard-deviation). Divide the standard deviation by $\sqrt 5$ (@law:sca-mean-of-many).
 4. **Judge.** Is the mean difference more than twice as large as the number of step 3?
-5. **Write one sentence** for somebody who has to choose between A and B by their quinine. Do not say more than the numbers say.
+5. **Your sentence.** Write one sentence for somebody who has to choose between A and B by their quinine. Do not say more than the numbers say.
 
 :::
 

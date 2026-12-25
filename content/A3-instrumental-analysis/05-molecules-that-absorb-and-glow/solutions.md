@@ -80,7 +80,7 @@ title: Solutions
 *(d)* In the box "sample". The lamp, the selectors and the detector did their work. Only the light did not get to all molecules.
 :::
 
-::: solution exr:glw-three-spots
+:::: solution exr:glw-three-spots
 *(a)* X: 280 nm in and 340 nm out. Z: 350 nm in and 450 nm out. @fig:glw-answer-map has the pairs.
 
 *(b)* The spot Y, and nothing of X, as X gives no light at 450 nm.
@@ -88,11 +88,11 @@ title: Solutions
 *(c)* Y and Z have the same light out. They can be two hills of *one* substance, with two ways up and one way down, as in quinine.
 
 *(d)* Make a solution of Z only and draw its map. If the spot at 280 and 450 nm is there too, at the same share of the height, then there are two substances. Or dilute something away: two spots of one substance always rise and fall together.
-:::
 
 ::: figure fig:glw-answer-map {fig=a3-05-answer-map width=0.9}
 The map with its pairs. The two spots in a line belong together, perhaps.
 :::
+::::
 
 ::: solution exr:glw-salt
 *(a)* 60 mg/L are $0.060/35.45 = 1.7 \times 10^{-3}$ mol/L of chloride. The glow that is left is $1/(1 + 0.17) = 0.855$. The result is 14 to 15 % too low.
@@ -119,7 +119,7 @@ The map with its pairs. The two spots in a line belong together, perhaps.
 
 *(c)* The dilution, for it dilutes the partner too. A thinner cell has the same liquid in it.
 
-*(d)* The dilution costs only time and liquid, and it helps against more. The thin cell is good when there is very little sample. Your answer may differ, if you say what you pay for.
+*(d)* The dilution costs only time and liquid, and it helps against more. The thin cell is good when there is only a drop of sample. Your answer may differ, if you say what you pay for.
 :::
 
 ::: solution exr:glw-whiter

@@ -26,7 +26,11 @@ The acid does two more things. Each cup has the same acid, so each quinine molec
 
 ## A line that is not one {#sec:glw-bent-line}
 
-Now the standards. The groups made five, from 0.2 to 5.0 mg/L, and read their glow at 450 nm with 350 nm going in. They laid a straight line through the points. All lines looked good, with $R^2$ above 0.99, and "a slight deviation" at the higher end [@harcher2025]. They thought of errors in making the standards, or of the instrument.
+::: experiment xp:glw-five-lines (Five lines of standards)
+Does the glow of a little quinine grow with its concentration? Each of the five groups made five standards, from 0.2 to 5.0 mg/L, and read their glow at 450 nm with 350 nm going in [@harcher2025]. They laid a straight line through the points. All lines looked good, with $R^2$ above 0.99, as @law:glw-little says. But at the higher end they saw "a slight deviation".
+:::
+
+The groups thought of errors in making the standards, or of the instrument.
 
 There is a third suspect, and you know it. *This is our own conclusion and not one of the paper.* A standard of 5 mg/L has an absorbance of 0.083. By @eq:glw-full its glow falls short by 9 %, even when nobody makes a mistake. @fig:glw-standards shows six standards that a computer has made without any error.
 

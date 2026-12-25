@@ -42,7 +42,7 @@ The second is a surprise. The left curve has two hills, near 250 and near 347.5 
 
 Which part of the molecule does this? @fig:glw-quinine shows quinine in acid. The two rings that share a side hold the electrons that jump. Nearly the same rings, without the rest, are a substance of their own, quinoline.
 
-::: figure fig:glw-quinine {fig=a3-05-quinine-in-line width=0.9}
+::: figure fig:glw-quinine {fig=a3-05-quinine-in-line width=1}
 Quinine in strong acid. Both nitrogen atoms have taken up a proton [@pubchemquinine2026]. The two flat rings, drawn in blue, take the light in and give it back.
 :::
 

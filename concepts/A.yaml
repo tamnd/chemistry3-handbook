@@ -718,13 +718,13 @@
     vi: hiệu suất lượng tử
   forms:
     en: [quantum yields]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/02-light-on-loan
   prerequisites: [fluorescence, photon]
 - id: quenching
   term:
     en: quenching
     vi: sự dập tắt huỳnh quang
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, quantum-yield]
 - id: inner-filter-effect
   term:
@@ -732,7 +732,7 @@
     vi: hiệu ứng lọc nội
   forms:
     en: [inner filter effects]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, beer-lambert-law]
 - id: atomic-absorption-spectrometry
   term:

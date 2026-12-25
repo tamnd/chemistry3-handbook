@@ -10,7 +10,7 @@ Here are ten standards of a substance that glows. Your work is to find the place
 
 **Not yet tested by a person.** We computed the numbers and what should come out. You work only with numbers and paper: no lamp, no substance and no glass is needed.
 
-This is a **model**. A computer has taken the rule of @eq:glw-full for a cell of 1 cm and has added a scatter of 0.4 %. The absorbance was "measured" for three of the ten.
+This is a *model*. A computer has taken the rule of @eq:glw-full for a cell of 1 cm and has added a scatter of 0.4 %. The absorbance was "measured" for three of the ten.
 
 | Standard | Concentration, mg/L | Glow | Absorbance |
 | --: | --: | --: | --: |
@@ -30,7 +30,7 @@ Table: Ten standards, a model. The blank gave zero.
 1. **Draw the ten points.** Put the concentration on the flat axis and the glow on the upright one. Do you see a bend?
 2. **Find the line of the small ones.** Add the glows of the standards 1 to 3 and divide by the sum of their concentrations. This is the slope of a line through zero.
 3. **Compute what is missing.** For each standard: slope times concentration, minus the glow. Then divide by slope times concentration. Write it in percent into @fig:glw-lab-sheet.
-4. **Find the place** where more than 5 % is missing. Between which two standards does it lie?
+4. **Find the limit.** Look for the place where more than 5 % is missing. Between which two standards does it lie?
 5. **Ask the absorbance.** @eq:glw-short says that $1.15\,A$ is missing. Compute it for the three standards that have an absorbance.
 6. **Now a sample.** Somebody has diluted a drink by 10 and reads a glow of 575. Which concentration does your line give? Which one do the standards 8 and 9 give, when you go straight from one to the other? How far should the drink be diluted in all?
 
