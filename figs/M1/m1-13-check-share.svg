@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.04pt" height="118.87pt" viewBox="0 0 342.04 118.87">
 <!-- figure m1-13-check-share from figs/M1/m1-13-check-share.py, function gram; fig:hrd-check-share -->
-<metadata id="m3-figure">{"name": "m1-13-check-share", "source": "figs/M1/m1-13-check-share.py", "function": "gram", "labels": ["fig:hrd-check-share"], "sha256": "85c9b88ea6b0216dfbe75cd487e51801aba149073f7b3b2f9de975981858946d", "kind": "graph", "alt": "A scale of the volume of one gram from 1.02 to 1.18 cubic centimetres. The pure crystal is at 1.057 and the pure tangle at 1.170, with ten equal steps between them. Sample N is at 1.030, M at 1.085, L at 1.113 and K at 1.147."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-check-share", "source": "figs/M1/m1-13-check-share.py", "function": "gram", "labels": ["fig:hrd-check-share"], "sha256": "a5a5994da58533633b2fce8ad43e6bd40b829df8cc2a3207fc5ffabb0c972e69", "kind": "graph", "alt": "A scale of the volume of one gram from 1.02 to 1.18 cubic centimetres. The pure crystal is at 1.057 and the pure tangle at 1.170, with ten equal steps between them. Sample N is at 1.030, M at 1.085, L at 1.113 and K at 1.147."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

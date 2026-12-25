@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-13-cool-the-chain from figs/M1/m1-13-cool-the-chain.py, function cool; fig:hrd-cool-the-chain -->
-<metadata id="m3-figure">{"name": "m1-13-cool-the-chain", "source": "figs/M1/m1-13-cool-the-chain.py", "function": "cool", "labels": ["fig:hrd-cool-the-chain"], "sha256": "04c79573a9d511bde16c67170d9a9f5b1b6aee0c02de610a9073bbc55f01d5c3", "kind": "particles", "alt": "Five panels with bent chains, for 25, 0, minus 25, minus 60 and minus 72 degrees Celsius. The arrows on the chains get shorter from left to right and are gone in the last one. The panel at minus 25 degrees has a folded crystal among the chains."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-cool-the-chain", "source": "figs/M1/m1-13-cool-the-chain.py", "function": "cool", "labels": ["fig:hrd-cool-the-chain"], "sha256": "e9efb1b651cac1645b4d7d76fbc92c0091476c4d856fd9da345da3e4e4311f37", "kind": "particles", "alt": "Five panels with bent chains, for 25, 0, minus 25, minus 60 and minus 72 degrees Celsius. The arrows on the chains get shorter from left to right and are gone in the last one. The panel at minus 25 degrees has a folded crystal among the chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

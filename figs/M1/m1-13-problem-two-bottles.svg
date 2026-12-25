@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
 <!-- figure m1-13-problem-two-bottles from figs/M1/m1-13-problem-two-bottles.py, function two; fig:hrd-problem-two-bottles -->
-<metadata id="m3-figure">{"name": "m1-13-problem-two-bottles", "source": "figs/M1/m1-13-problem-two-bottles.py", "function": "two", "labels": ["fig:hrd-problem-two-bottles"], "sha256": "6519bfa140e176915dab6af8723bd7ad17055bcc3c6543e061f5db1d4fce8989", "kind": "apparatus", "alt": "Four scales. Piece A: 8.400 grams in air and 2.135 grams in water. Piece B: 9.800 grams in air and 2.814 grams in water. In water the piece lies in a small basket under the surface."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-problem-two-bottles", "source": "figs/M1/m1-13-problem-two-bottles.py", "function": "two", "labels": ["fig:hrd-problem-two-bottles"], "sha256": "cbb757b9a490f4a61c83b3feb1684598f9ebc717e77418e7923928b77de7fb6e", "kind": "apparatus", "alt": "Four scales. Piece A: 8.400 grams in air and 2.135 grams in water. Piece B: 9.800 grams in air and 2.814 grams in water. In water the piece lies in a small basket under the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

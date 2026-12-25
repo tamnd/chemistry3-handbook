@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure m1-13-lab-table from figs/M1/m1-13-lab-table.py, function lab; fig:hrd-lab-table -->
-<metadata id="m3-figure">{"name": "m1-13-lab-table", "source": "figs/M1/m1-13-lab-table.py", "function": "lab", "labels": ["fig:hrd-lab-table"], "sha256": "f114ee6192a60e16ae43e27d85686888ba9e7616cf9beea447b3deb259668be9", "kind": "drawing", "alt": "A table with the columns sheets, mass of the card, length on the way up, and length on the way back. The rows are 0, 2, 4, 6, 8 and 10 sheets. The other cells are empty. An arrow at the left points down and an arrow at the right points up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-lab-table", "source": "figs/M1/m1-13-lab-table.py", "function": "lab", "labels": ["fig:hrd-lab-table"], "sha256": "2ee66b303b301adfdb526cf8942068024ca12a784ee2a1b1114d8f982fcf4a2a", "kind": "drawing", "alt": "A table with the columns sheets, mass of the card, length on the way up, and length on the way back. The rows are 0, 2, 4, 6, 8 and 10 sheets. The other cells are empty. An arrow at the left points down and an arrow at the right points up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

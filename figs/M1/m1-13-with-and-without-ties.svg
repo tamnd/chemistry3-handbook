@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-13-with-and-without-ties from figs/M1/m1-13-with-and-without-ties.py, function ties; fig:hrd-with-and-without-ties -->
-<metadata id="m3-figure">{"name": "m1-13-with-and-without-ties", "source": "figs/M1/m1-13-with-and-without-ties.py", "function": "ties", "labels": ["fig:hrd-with-and-without-ties"], "sha256": "c0d6050cf48ae3dcca7d21111ed33918d7e5a4b21147ac4f777e39a459f6b0ee", "kind": "particles", "alt": "Two rows with three pictures: before, during the pull, after. Upper row, no ties: bent chains, then chains along the pull, then bent chains in a piece that is still long. Lower row, with ties: a net, the same net stretched, and the net in its first shape."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-with-and-without-ties", "source": "figs/M1/m1-13-with-and-without-ties.py", "function": "ties", "labels": ["fig:hrd-with-and-without-ties"], "sha256": "45b53444e1fa4cb84bd945f4aa06695762ee89b2f78fe663660c4639e81b69d9", "kind": "particles", "alt": "Two rows with three pictures: before, during the pull, after. Upper row, no ties: bent chains, then chains along the pull, then bent chains in a piece that is still long. Lower row, with ties: a net, the same net stretched, and the net in its first shape."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

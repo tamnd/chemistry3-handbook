@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-13-stretch-a-net from figs/M1/m1-13-stretch-a-net.py, function net; fig:hrd-stretch-a-net -->
-<metadata id="m3-figure">{"name": "m1-13-stretch-a-net", "source": "figs/M1/m1-13-stretch-a-net.py", "function": "net", "labels": ["fig:hrd-stretch-a-net"], "sha256": "e8dc626734bac6af54a747649d00cec60dbe2db53b67eb7caae76e3f2fe9bd31", "kind": "particles", "alt": "Left: a net of four by four ties with strongly bent strands between them. Right: the same net at 2.2 times the length. It is thinner, each strand along the pull is nearly straight, and each tie has the same neighbours. Arrows pull at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-stretch-a-net", "source": "figs/M1/m1-13-stretch-a-net.py", "function": "net", "labels": ["fig:hrd-stretch-a-net"], "sha256": "4d2f095f50727eb42ca7e410d047dfd89ac80016dc7cc5f18b209708f02da752", "kind": "particles", "alt": "Left: a net of four by four ties with strongly bent strands between them. Right: the same net at 2.2 times the length. It is thinner, each strand along the pull is nearly straight, and each tie has the same neighbours. Arrows pull at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

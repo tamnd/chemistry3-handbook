@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-13-folded-and-tangled from figs/M1/m1-13-folded-and-tangled.py, function folded; fig:hrd-folded-and-tangled -->
-<metadata id="m3-figure">{"name": "m1-13-folded-and-tangled", "source": "figs/M1/m1-13-folded-and-tangled.py", "function": "folded", "labels": ["fig:hrd-folded-and-tangled"], "sha256": "c81d11705de068d51bf8dc73939bda5ca4f21209ae1b6caf2b77c217986369db", "kind": "particles", "alt": "Three thin upright plates stand side by side. In each one a chain goes to and fro in straight passes with folds at both faces of the plate. The space between the plates is full of bent chains, and some of them go into two plates."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-folded-and-tangled", "source": "figs/M1/m1-13-folded-and-tangled.py", "function": "folded", "labels": ["fig:hrd-folded-and-tangled"], "sha256": "3ec3b348fbdb94759255efc5dba98d1aee0abdfa4f80b9382845491697628ebd", "kind": "particles", "alt": "Three thin upright plates stand side by side. In each one a chain goes to and fro in straight passes with folds at both faces of the plate. The space between the plates is full of bent chains, and some of them go into two plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

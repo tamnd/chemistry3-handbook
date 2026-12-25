@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure m1-13-three-views-of-a-cup from figs/M1/m1-13-three-views-of-a-cup.py, function views; fig:hrd-three-views-of-a-cup -->
-<metadata id="m3-figure">{"name": "m1-13-three-views-of-a-cup", "source": "figs/M1/m1-13-three-views-of-a-cup.py", "function": "views", "labels": ["fig:hrd-three-views-of-a-cup"], "sha256": "bbc66e7abdcb6d1b5ad142e687257718fb59d49d62d9cc45b86f6a2747ef0e76", "kind": "three-views", "alt": "Three panels. Left: a clear yoghurt cup. Middle: a tangle of bent chains with small rings on both sides of each chain. Right: the repeat unit of polystyrene, two carbon atoms between two brackets with a benzene ring on the second one."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-three-views-of-a-cup", "source": "figs/M1/m1-13-three-views-of-a-cup.py", "function": "views", "labels": ["fig:hrd-three-views-of-a-cup"], "sha256": "12680d7f74a9d2f1859e655b26984b04094eaaecaa13d7fcfb88de70fa8fde4c", "kind": "three-views", "alt": "Three panels. Left: a clear yoghurt cup. Middle: a tangle of bent chains with small rings on both sides of each chain. Right: the repeat unit of polystyrene, two carbon atoms between two brackets with a benzene ring on the second one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

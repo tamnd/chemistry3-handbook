@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m1-13-up-and-down from figs/M1/m1-13-up-and-down.py, function up_down; fig:hrd-up-and-down -->
-<metadata id="m3-figure">{"name": "m1-13-up-and-down", "source": "figs/M1/m1-13-up-and-down.py", "function": "up_down", "labels": ["fig:hrd-up-and-down"], "sha256": "28325a4169fcc86805a5b0799c8926eab58a855848600c8d1d800d9423205f79", "kind": "graph", "alt": "Length of a rubber band against the mass of card, simulated. Circles for the growing load go from 81 to 121 millimetres. Squares for the way back lie 2 to 5 millimetres higher and end at 83 millimetres without card. The surface between the two lines is tinted."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-up-and-down", "source": "figs/M1/m1-13-up-and-down.py", "function": "up_down", "labels": ["fig:hrd-up-and-down"], "sha256": "dd0a2b90aa31e88ff25ef18c69749bdb5e029a40e174b89a81e3573da4117fba", "kind": "graph", "alt": "Length of a rubber band against the mass of card, simulated. Circles for the growing load go from 81 to 121 millimetres. Squares for the way back lie 2 to 5 millimetres higher and end at 83 millimetres without card. The surface between the two lines is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

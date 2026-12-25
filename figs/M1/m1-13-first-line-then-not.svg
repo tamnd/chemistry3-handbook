@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m1-13-first-line-then-not from figs/M1/m1-13-first-line-then-not.py, function line_first; fig:hrd-first-line-then-not -->
-<metadata id="m3-figure">{"name": "m1-13-first-line-then-not", "source": "figs/M1/m1-13-first-line-then-not.py", "function": "line_first", "labels": ["fig:hrd-first-line-then-not"], "sha256": "687e9d6ea5b0850f34e645917e517df4e6e829cd78f5927304c5f147507bc538", "kind": "graph", "alt": "Length of a rubber band against the mass of card from 0 to 100 grams, simulated. The first three points, 81 to 94 millimetres, lie near a dashed line. The later points lie above it, and the last one, 121 millimetres at 100 grams, is 7 millimetres above the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-first-line-then-not", "source": "figs/M1/m1-13-first-line-then-not.py", "function": "line_first", "labels": ["fig:hrd-first-line-then-not"], "sha256": "f2916b2a62ab5e23114d450cb5b8d4b608986636abaec2cf1c8075a09ff856d1", "kind": "graph", "alt": "Length of a rubber band against the mass of card from 0 to 100 grams, simulated. The first three points, 81 to 94 millimetres, lie near a dashed line. The later points lie above it, and the last one, 121 millimetres at 100 grams, is 7 millimetres above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

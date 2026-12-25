@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure m1-13-side-groups from figs/M1/m1-13-side-groups.py, function groups; fig:hrd-side-groups -->
-<metadata id="m3-figure">{"name": "m1-13-side-groups", "source": "figs/M1/m1-13-side-groups.py", "function": "groups", "labels": ["fig:hrd-side-groups"], "sha256": "28eb2b7e4dcda0c5b90a45dad498ade27dfa78f93f23e561af4960a6b5924451", "kind": "structure", "alt": "Four repeat units between brackets. Polyethylene without a side group, minus 100 degrees Celsius. Polypropylene with a methyl group, 0. Polystyrene with a ring, 95. Acrylic glass with a methyl group and an ester group on the same carbon atom, 105."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-side-groups", "source": "figs/M1/m1-13-side-groups.py", "function": "groups", "labels": ["fig:hrd-side-groups"], "sha256": "a59b0c916f44ef6295ddaeb7057f99afc6eb7a17f75141eb4b8a20d89c40a848", "kind": "structure", "alt": "Four repeat units between brackets. Polyethylene without a side group, minus 100 degrees Celsius. Polypropylene with a methyl group, 0. Polystyrene with a ring, 95. Acrylic glass with a methyl group and an ester group on the same carbon atom, 105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

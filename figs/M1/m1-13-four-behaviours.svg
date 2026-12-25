@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-13-four-behaviours from figs/M1/m1-13-four-behaviours.py, function four; fig:hrd-four-behaviours -->
-<metadata id="m3-figure">{"name": "m1-13-four-behaviours", "source": "figs/M1/m1-13-four-behaviours.py", "function": "four", "labels": ["fig:hrd-four-behaviours"], "sha256": "874f5a891ef63e6da0a0c12c45f9f11faa992f1ceaa272e03eceaf37f561a91b", "kind": "phase-map", "alt": "Four panels. In each one a small scale of temperatures with the room, the glass transition and the melting stands above a drawing. 1: room below the transition, still chains, stiff. 2: room between the two, plates and moving chains, tough. 3: room above the transition and no crystals, a net with ties, rubber. 4: room above both, free chains with long arrows, a thick liquid."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-four-behaviours", "source": "figs/M1/m1-13-four-behaviours.py", "function": "four", "labels": ["fig:hrd-four-behaviours"], "sha256": "710a4433201da166944c9b5e5386145eb7e235062bbc2e85e9eb30272d828d51", "kind": "phase-map", "alt": "Four panels. In each one a small scale of temperatures with the room, the glass transition and the melting stands above a drawing. 1: room below the transition, still chains, stiff. 2: room between the two, plates and moving chains, tough. 3: room above the transition and no crystals, a net with ties, rubber. 4: room above both, free chains with long arrows, a thick liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

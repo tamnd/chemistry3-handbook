@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.5pt" height="203.46pt" viewBox="0 0 368.5 203.46">
 <!-- figure m1-13-volume-against-temperature from figs/M1/m1-13-volume-against-temperature.py, function volume; fig:hrd-volume-against-temperature -->
-<metadata id="m3-figure">{"name": "m1-13-volume-against-temperature", "source": "figs/M1/m1-13-volume-against-temperature.py", "function": "volume", "labels": ["fig:hrd-volume-against-temperature"], "sha256": "f9b0f926506ef1ed6536f67f243349bf6feab30f4a35022e592a32ddcb1136e8", "kind": "graph", "alt": "Volume of rubber against the temperature from minus 120 to 40 degrees Celsius. The upper line has a kink at minus 72 degrees and is flatter below it. The lower line runs beneath it and jumps up to the upper line between 6 and 16 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-volume-against-temperature", "source": "figs/M1/m1-13-volume-against-temperature.py", "function": "volume", "labels": ["fig:hrd-volume-against-temperature"], "sha256": "7ddc36b764b2b065351cb04aa95001f340a43d38a63f699d111091e7b5c6744a", "kind": "graph", "alt": "Volume of rubber against the temperature from minus 120 to 40 degrees Celsius. The upper line has a kink at minus 72 degrees and is flatter below it. The lower line runs beneath it and jumps up to the upper line between 6 and 16 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

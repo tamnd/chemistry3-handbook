@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.19pt" height="184.87pt" viewBox="0 0 360.19 184.87">
 <!-- figure m1-13-problem-unknown-curve from figs/M1/m1-13-problem-unknown-curve.py, function unknown; fig:hrd-problem-unknown-curve -->
-<metadata id="m3-figure">{"name": "m1-13-problem-unknown-curve", "source": "figs/M1/m1-13-problem-unknown-curve.py", "function": "unknown", "labels": ["fig:hrd-problem-unknown-curve"], "sha256": "10f7e90350e9185cfa4e86bdfd277651d8d2cba74dccad08db17949f7a0416b6", "kind": "graph", "alt": "A heat-flow curve from 0 to 200 degrees Celsius with a step at 60, a peak downwards at 105 with the area 25 joules per gram, and a peak upwards at 165 with the area 35 joules per gram."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-problem-unknown-curve", "source": "figs/M1/m1-13-problem-unknown-curve.py", "function": "unknown", "labels": ["fig:hrd-problem-unknown-curve"], "sha256": "0bddd11d0d68a7c0f5edc384dbc2e4c4ad0273341bf857e1b130bbf961183c34", "kind": "graph", "alt": "A heat-flow curve from 0 to 200 degrees Celsius with a step at 60, a peak downwards at 105 with the area 25 joules per gram, and a peak upwards at 165 with the area 35 joules per gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

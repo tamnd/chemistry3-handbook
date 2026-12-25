@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-13-sulfur-lifts-the-glass from figs/M1/m1-13-sulfur-lifts-the-glass.py, function sulfur; fig:hrd-sulfur-lifts-the-glass -->
-<metadata id="m3-figure">{"name": "m1-13-sulfur-lifts-the-glass", "source": "figs/M1/m1-13-sulfur-lifts-the-glass.py", "function": "sulfur", "labels": ["fig:hrd-sulfur-lifts-the-glass"], "sha256": "5ef47099fdcffbb6b48637a7d4fbb428b4c67e9380142bca8d77829b0c0bc87c", "kind": "graph", "alt": "Glass transition of rubber against the bound sulfur in percent of the mass. Four measured points: minus 72 degrees Celsius at 0 and at 2 percent, minus 62 at 4, and minus 53 at 6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-sulfur-lifts-the-glass", "source": "figs/M1/m1-13-sulfur-lifts-the-glass.py", "function": "sulfur", "labels": ["fig:hrd-sulfur-lifts-the-glass"], "sha256": "2c2a8cb52c0c0d244b79045266b6f0176e47ce1994cffe5b653104bfabf9f964", "kind": "graph", "alt": "Glass transition of rubber against the bound sulfur in percent of the mass. Four measured points: minus 72 degrees Celsius at 0 and at 2 percent, minus 62 at 4, and minus 53 at 6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-13-small-guests from figs/M1/m1-13-small-guests.py, function guests; fig:hrd-small-guests -->
-<metadata id="m3-figure">{"name": "m1-13-small-guests", "source": "figs/M1/m1-13-small-guests.py", "function": "guests", "labels": ["fig:hrd-small-guests"], "sha256": "262bc3f7ca12b4cdcaa552c0413834ed9ab27b8d248d53ed9d044777190bf6d2", "kind": "particles", "alt": "Left: four chains close together. Green marks, the polar places, of neighbouring chains touch by dashed lines. Right: the chains stand farther apart, long oval molecules lie between them, and arrows show that pieces of the chains move."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-small-guests", "source": "figs/M1/m1-13-small-guests.py", "function": "guests", "labels": ["fig:hrd-small-guests"], "sha256": "99323e3b789482baa244909f3d6ef623e5ce0cb65b0c422cdd08da7820f126f3", "kind": "particles", "alt": "Left: four chains close together. Green marks, the polar places, of neighbouring chains touch by dashed lines. Right: the chains stand farther apart, long oval molecules lie between them, and arrows show that pieces of the chains move."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

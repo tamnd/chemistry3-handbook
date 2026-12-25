@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure m1-13-check-read-the-curve from figs/M1/m1-13-check-read-the-curve.py, function read; fig:hrd-check-read-the-curve -->
-<metadata id="m3-figure">{"name": "m1-13-check-read-the-curve", "source": "figs/M1/m1-13-check-read-the-curve.py", "function": "read", "labels": ["fig:hrd-check-read-the-curve"], "sha256": "a497a5879a5e36ec718aba1db06f4542717cef233c02dacebaa87ae79f95c26a", "kind": "graph", "alt": "Three curves above each other from 0 to 260 degrees Celsius. U has one step at 90 and no peak. V has a small step at 40 and one large peak upwards at 170. W has a step at 65, a peak downwards at 115 and a peak upwards of the same area at 210."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-check-read-the-curve", "source": "figs/M1/m1-13-check-read-the-curve.py", "function": "read", "labels": ["fig:hrd-check-read-the-curve"], "sha256": "74d9c028c00beb9a97f24f1a0f5e9f95e1a7ffa79b1b07120814793e14f4e435", "kind": "graph", "alt": "Three curves above each other from 0 to 260 degrees Celsius. U has one step at 90 and no peak. V has a small step at 40 and one large peak upwards at 170. W has a step at 65, a peak downwards at 115 and a peak upwards of the same area at 210."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

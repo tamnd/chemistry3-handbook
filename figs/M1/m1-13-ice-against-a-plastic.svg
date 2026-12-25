@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-13-ice-against-a-plastic from figs/M1/m1-13-ice-against-a-plastic.py, function ice; fig:hrd-ice-against-a-plastic -->
-<metadata id="m3-figure">{"name": "m1-13-ice-against-a-plastic", "source": "figs/M1/m1-13-ice-against-a-plastic.py", "function": "ice", "labels": ["fig:hrd-ice-against-a-plastic"], "sha256": "7e53d060c7f18572a76876acb53a157a71e575aac00d3d58cfe7ab1d63cce6c0", "kind": "graph", "alt": "Two graphs of heat flow over 60 degrees each. Left: ice has a peak like a needle at 0 degrees Celsius. Right: the crystals of PET have a broad peak from about 225 to 260 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-ice-against-a-plastic", "source": "figs/M1/m1-13-ice-against-a-plastic.py", "function": "ice", "labels": ["fig:hrd-ice-against-a-plastic"], "sha256": "fc70f827a153aa50b43530a2791ddcfdf0f02854408bd34b07235f2d1be0931d", "kind": "graph", "alt": "Two graphs of heat flow over 60 degrees each. Left: ice has a peak like a needle at 0 degrees Celsius. Right: the crystals of PET have a broad peak from about 225 to 260 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

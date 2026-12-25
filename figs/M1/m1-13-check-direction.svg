@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="127.52pt" viewBox="0 0 367.64 127.52">
 <!-- figure m1-13-check-direction from figs/M1/m1-13-check-direction.py, function pairs; fig:hrd-check-direction -->
-<metadata id="m3-figure">{"name": "m1-13-check-direction", "source": "figs/M1/m1-13-check-direction.py", "function": "pairs", "labels": ["fig:hrd-check-direction"], "sha256": "de5fa52bcb0c42e1e93b34b8702dc3114c3a068999521b95b081e2f8a6aeb276", "kind": "drawing", "alt": "Three rows with the samples a and b. Pair 1: a has a methyl group at each second carbon atom, and b has a ring there. Pair 2: a is dry nylon, and b is nylon with water between the chains. Pair 3: a has short chains of 5 kilograms per mole, and b has long chains of 500."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-check-direction", "source": "figs/M1/m1-13-check-direction.py", "function": "pairs", "labels": ["fig:hrd-check-direction"], "sha256": "5293e552b2701950986d04749050bce60ba578840985d496585c7dd9af6b4628", "kind": "drawing", "alt": "Three rows with the samples a and b. Pair 1: a has a methyl group at each second carbon atom, and b has a ring there. Pair 2: a is dry nylon, and b is nylon with water between the chains. Pair 3: a has short chains of 5 kilograms per mole, and b has long chains of 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

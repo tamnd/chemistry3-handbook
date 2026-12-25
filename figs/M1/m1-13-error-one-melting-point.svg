@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-13-error-one-melting-point from figs/M1/m1-13-error-one-melting-point.py, function one_point; fig:hrd-error-one-melting-point -->
-<metadata id="m3-figure">{"name": "m1-13-error-one-melting-point", "source": "figs/M1/m1-13-error-one-melting-point.py", "function": "one_point", "labels": ["fig:hrd-error-one-melting-point"], "sha256": "0153b614645bac8776af581d2cf7cfc27e986344723ff8931b140553ed6e6946", "kind": "graph", "alt": "Two sketches of the volume of polystyrene against the temperature. Left, with a cross: a jump upwards at one temperature. Right, with a hook: no jump, but a kink at 95 degrees Celsius with a steeper line above it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-error-one-melting-point", "source": "figs/M1/m1-13-error-one-melting-point.py", "function": "one_point", "labels": ["fig:hrd-error-one-melting-point"], "sha256": "84adc43e838756db22b91c8d2bc7272636c4c906db7cffd89e8bb8322a08ede7", "kind": "graph", "alt": "Two sketches of the volume of polystyrene against the temperature. Left, with a cross: a jump upwards at one temperature. Right, with a hook: no jump, but a kink at 95 degrees Celsius with a steeper line above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
