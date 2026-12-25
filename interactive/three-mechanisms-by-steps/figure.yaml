@@ -37,8 +37,8 @@ say:
 # From an own calculation with ten times smaller steps. The first value is exact: 1 - 1 / (1 + 1) = 0.5.
 checks:
   - in: {back: 400, share: 5}
-    out: {one: 0.5, two: 0.4718, three: 0.4832, say: same}
+    out: {one: 0.5, two: 0.471777679586, three: 0.48323574883, say: same}
   - in: {back: 100, share: 5}
-    out: {two: 0.4403, say: between}
+    out: {two: 0.440285960018, say: between}
   - in: {back: 10, share: 5}
-    out: {two: 0.2419, three: 0.4835, say: late}
+    out: {two: 0.241920912908, three: 0.483526081445, say: late}
