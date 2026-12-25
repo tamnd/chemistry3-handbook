@@ -1,7 +1,7 @@
 ---
 title: Đám mây phẳng
 source: content/P7-electrochemistry/04-the-thin-layer/02-the-flat-cloud.md
-source_hash: 86b0c80c
+source_hash: b1b8b181
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

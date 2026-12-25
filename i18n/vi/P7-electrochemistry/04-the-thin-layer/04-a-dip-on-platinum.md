@@ -1,7 +1,7 @@
 ---
 title: Một chỗ trũng trên platinum
 source: content/P7-electrochemistry/04-the-thin-layer/04-a-dip-on-platinum.md
-source_hash: e7ebbd74
+source_hash: 4f3d6393
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

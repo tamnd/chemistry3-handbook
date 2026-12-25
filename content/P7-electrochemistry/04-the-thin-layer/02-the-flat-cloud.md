@@ -78,7 +78,7 @@ Read the front part. It is the law of a capacitor with two plates, and the gap i
 How large is the capacitance of the cloud at $\varphi_0 = 0$ in 0.001, 0.01 and 0.1 mol/L?
 
 *Solution.* For 0.001 mol/L $\lambda_\mathrm{D} = \qty{9.61}{nm}$, and
-$$ \frac{78.4 \times 8.854\times10^{-12}}{9.61\times10^{-9}} = \qty{0.0722}{F/m^2} = 7.2\ \text{µF/cm}^2. $$
+$$ \frac{\qty{78.4}{} \times \qty{8.854e-12}{}}{\qty{9.61e-9}{}} = \qty{0.0722}{F/m^2} = \qty{7.2}{}\ \text{µF/cm}^2. $$
 For ten times as much salt the length is smaller by $\sqrt{10}$, so we get 22.8, and then 72 µF/cm².
 
 *Look at it.* A hundred times as much salt makes the bottom ten times higher.

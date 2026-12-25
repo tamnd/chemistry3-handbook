@@ -1,7 +1,7 @@
 ---
 title: Quá nhiều ion
 source: content/P7-electrochemistry/04-the-thin-layer/03-too-many-ions.md
-source_hash: fad421e5
+source_hash: 6c0948fe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
