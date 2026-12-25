@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-10-time-line-minamata from figs/E2/e2-10-graphs.py, function minamata; fig:hgm-time-line -->
-<metadata id="m3-figure">{"name": "e2-10-time-line-minamata", "source": "figs/E2/e2-10-graphs.py", "function": "minamata", "labels": ["fig:hgm-time-line"], "sha256": "647fba9502733c5c739f64a874220c958550277991c3a79c816b78e4aaa014ff", "kind": "graph", "alt": "Above, tonnes of acetaldehyde in a year with three dots: 210 in 1932, 6000 in 1951 and 45,245 in 1960, joined by thin lines. Below, a line of years with events: 1956 first patients and the finding fish and a heavy metal, 1959 organic mercury named and a plant for waste water opened, 1968 the mercury stops, 1974 to 1990 the mud is dug out or covered, 1997 the net comes down."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-time-line-minamata", "source": "figs/E2/e2-10-graphs.py", "function": "minamata", "labels": ["fig:hgm-time-line"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Above, tonnes of acetaldehyde in a year with three dots: 210 in 1932, 6000 in 1951 and 45,245 in 1960, joined by thin lines. Below, a line of years with events: 1956 first patients and the finding fish and a heavy metal, 1959 organic mercury named and a plant for waste water opened, 1968 the mercury stops, 1974 to 1990 the mud is dug out or covered, 1997 the net comes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,15 +257,15 @@
 <use xlink:href="#glyph-1-0" x="135.123" y="114.15"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="191.567" y="39.021"/>
-<use xlink:href="#glyph-1-20" x="195.728" y="39.021"/>
-<use xlink:href="#glyph-1-21" x="199.888" y="39.021"/>
-<use xlink:href="#glyph-1-15" x="201.856" y="39.021"/>
-<use xlink:href="#glyph-1-19" x="206.017" y="39.021"/>
-<use xlink:href="#glyph-1-20" x="210.177" y="39.021"/>
+<use xlink:href="#glyph-1-19" x="147.482" y="39.021"/>
+<use xlink:href="#glyph-1-20" x="151.642" y="39.021"/>
+<use xlink:href="#glyph-1-21" x="155.803" y="39.021"/>
+<use xlink:href="#glyph-1-15" x="157.771" y="39.021"/>
+<use xlink:href="#glyph-1-19" x="161.931" y="39.021"/>
+<use xlink:href="#glyph-1-20" x="166.092" y="39.021"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="216.575" y="39.021"/>
+<use xlink:href="#glyph-1-0" x="172.489" y="39.021"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-1-22" x="225.058" y="70.561"/>

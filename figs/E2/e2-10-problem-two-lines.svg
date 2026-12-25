@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-10-problem-two-lines from figs/E2/e2-10-graphs.py, function two; fig:hgm-problem-two-lines -->
-<metadata id="m3-figure">{"name": "e2-10-problem-two-lines", "source": "figs/E2/e2-10-graphs.py", "function": "two", "labels": ["fig:hgm-problem-two-lines"], "sha256": "647fba9502733c5c739f64a874220c958550277991c3a79c816b78e4aaa014ff", "kind": "graph", "alt": "Points lost in the score against lead in the blood from 0 to 30 micrograms per decilitre. Two lines start at 2.4 with no loss and meet at 30 with 6.9 points lost. The bent line loses 3.9 points up to 10 already, the straight line 1.9."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-problem-two-lines", "source": "figs/E2/e2-10-graphs.py", "function": "two", "labels": ["fig:hgm-problem-two-lines"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Points lost in the score against lead in the blood from 0 to 30 micrograms per decilitre. Two lines start at 2.4 with no loss and meet at 30 with 6.9 points lost. The bent line loses 3.9 points up to 10 already, the straight line 1.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -292,8 +292,8 @@
 <use xlink:href="#glyph-1-16" x="330.043" y="62.339"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="69.35" y="156.152"/>
-<use xlink:href="#glyph-1-20" x="73.499" y="156.152"/>
-<use xlink:href="#glyph-1-26" x="75.463" y="156.152"/>
+<use xlink:href="#glyph-1-25" x="44.852" y="154.826"/>
+<use xlink:href="#glyph-1-20" x="49.002" y="154.826"/>
+<use xlink:href="#glyph-1-26" x="50.965" y="154.826"/>
 </g>
 </svg>

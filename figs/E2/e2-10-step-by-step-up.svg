@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-10-step-by-step-up from figs/E2/e2-10-graphs.py, function steps; fig:hgm-steps -->
-<metadata id="m3-figure">{"name": "e2-10-step-by-step-up", "source": "figs/E2/e2-10-graphs.py", "function": "steps", "labels": ["fig:hgm-steps"], "sha256": "647fba9502733c5c739f64a874220c958550277991c3a79c816b78e4aaa014ff", "kind": "graph", "alt": "Ten kinds of fish and shellfish on a scale of powers of ten, in milligrams of mercury for each kilogram: scallop 0.003, shrimp 0.009, sardine 0.013, salmon 0.022, trout 0.071, cod 0.111, albacore tuna 0.35, grouper 0.448, shark 0.979, swordfish 0.995."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-step-by-step-up", "source": "figs/E2/e2-10-graphs.py", "function": "steps", "labels": ["fig:hgm-steps"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Ten kinds of fish and shellfish on a scale of powers of ten, in milligrams of mercury for each kilogram: scallop 0.003, shrimp 0.009, sardine 0.013, salmon 0.022, trout 0.071, cod 0.111, albacore tuna 0.35, grouper 0.448, shark 0.979, swordfish 0.995."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

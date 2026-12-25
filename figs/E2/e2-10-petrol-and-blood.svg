@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-10-petrol-and-blood from figs/E2/e2-10-graphs.py, function three; fig:hgm-three-falls -->
-<metadata id="m3-figure">{"name": "e2-10-petrol-and-blood", "source": "figs/E2/e2-10-graphs.py", "function": "three", "labels": ["fig:hgm-three-falls"], "sha256": "647fba9502733c5c739f64a874220c958550277991c3a79c816b78e4aaa014ff", "kind": "graph", "alt": "Shares of the first point, on a scale in which each step is a factor of ten, from 1965 to 2020. Lead in petrol falls from 1 in 1973 to 0.01 in 1995. Lead in the blood of children falls from 1 around 1978 to 0.04 around 2019. Lead in the ice falls from 1 around 1967 to about 0.09 around 1992 and stays near 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-petrol-and-blood", "source": "figs/E2/e2-10-graphs.py", "function": "three", "labels": ["fig:hgm-three-falls"], "sha256": "a279c32ed889e4a92946e5e1b2ca26b6cac31a977e347fa42c9081854a1b87c9", "kind": "graph", "alt": "Shares of the first point, on a scale in which each step is a factor of ten, from 1965 to 2020. Lead in petrol falls from 1 in 1973 to 0.01 in 1995. Lead in the blood of children falls from 1 around 1978 to 0.04 around 2019. Lead in the ice falls from 1 around 1967 to about 0.09 around 1992 and stays near 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
