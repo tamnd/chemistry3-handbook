@@ -1,0 +1,11 @@
+key: wikipediaatr2026
+type: web
+title: "Attenuated total reflectance"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Attenuated_total_reflectance
+accessed: 2026-12-25
+open: true
+note: "Read for the depth of 0.5 to 2 micrometres to which the light reaches into the sample, the formula of the depth, and the bands of diamond between 1900 and 2600 per centimetre."
+uses:
+  A3/07: "How deep the light reaches into a drop on a crystal, and the bands of diamond."

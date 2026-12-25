@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-12-inside-and-outside from figs/O1/o1-12-inside-and-outside.py, function inside_and_outside; fig:rad-inside-outside -->
-<metadata id="m3-figure">{"name": "o1-12-inside-and-outside", "source": "figs/O1/o1-12-inside-and-outside.py", "function": "inside_and_outside", "labels": ["fig:rad-inside-outside"], "sha256": "724f56682fcd2949c389df6d0034f7a06f3bd34d1f1d5534bae203a2154b4051", "kind": "structure", "sidecar": "db4e0cdb482217f28ca89e05c2323f2844ddbeaeb3e0821131de4c4b9454216a", "alt": "Propane with all its hydrogens: six on the two end carbons, two on the middle carbon. 2-Methylpropane: nine on the three outer carbons, one on the middle carbon. The primary hydrogens have blue spots, the secondary ones green spots, the tertiary one a brown spot."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-inside-and-outside", "source": "figs/O1/o1-12-inside-and-outside.py", "function": "inside_and_outside", "labels": ["fig:rad-inside-outside"], "sha256": "4507dc6896daddb9c813c327943bb11dfe364becf43b824130cd14f94bb2250d", "kind": "structure", "sidecar": "db4e0cdb482217f28ca89e05c2323f2844ddbeaeb3e0821131de4c4b9454216a", "alt": "Propane with all its hydrogens: six on the two end carbons, two on the middle carbon. 2-Methylpropane: nine on the three outer carbons, one on the middle carbon. The primary hydrogens have blue spots, the secondary ones green spots, the tertiary one a brown spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

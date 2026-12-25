@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-11-filling-a-ball from figs/B1/b1-11-filling-a-ball.py, function f; fig:lip-filling -->
-<metadata id="m3-figure">{"name": "b1-11-filling-a-ball", "source": "figs/B1/b1-11-filling-a-ball.py", "function": "f", "labels": ["fig:lip-filling"], "sha256": "c0335fc65a0b1507551c00c6b409bd5ba4d4f4b4332e21c16998002d1b372257", "kind": "graph", "alt": "The share inside in percent against the time in units of tau. The curve rises fast and then more slowly: 63 percent at 1, 95 percent at 3, 99 percent at 5. Beside it four small balls get fuller. Right a list of tau for a ball of 1 micrometre: water 0.01 s, glycerol 6 s, glucose 13 days, sodium ion 6.6 years."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-filling-a-ball", "source": "figs/B1/b1-11-filling-a-ball.py", "function": "f", "labels": ["fig:lip-filling"], "sha256": "27fa8ca609210046fb6a0f04f90d25ea85fe7b1f6123cc245f92a3f15cff5de6", "kind": "graph", "alt": "The share inside in percent against the time in units of tau. The curve rises fast and then more slowly: 63 percent at 1, 95 percent at 3, 99 percent at 5. Beside it four small balls get fuller. Right a list of tau for a ball of 1 micrometre: water 0.01 s, glycerol 6 s, glucose 13 days, sodium ion 6.6 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

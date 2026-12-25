@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s2-03-one-cup-three-pots from figs/S2/s2-03-one-cup-three-pots.py, function one_cup_three_pots; fig:bck-one-cup-three-pots -->
-<metadata id="m3-figure">{"name": "s2-03-one-cup-three-pots", "source": "figs/S2/s2-03-one-cup-three-pots.py", "function": "one_cup_three_pots", "labels": ["fig:bck-one-cup-three-pots"], "sha256": "6a315653f57212bc17de2b87aac3aba6a7d1de354a530ce93a7c61bcfa1ee1c4", "kind": "drawing", "sidecar": "2634eb016221b514ebd7eb4be84adf4e9b607de1dcd93a2649fd14ab472b559c", "alt": "Four pictures. One: a small clear cup is full of water. Two: the water lies low and round in a bowl, and the empty cup stands behind it. Three: the water lies long and flat in a box. Four: the water stands high in a thin jug with a handle. In each pot the top of the water is flat."}</metadata>
+<metadata id="m3-figure">{"name": "s2-03-one-cup-three-pots", "source": "figs/S2/s2-03-one-cup-three-pots.py", "function": "one_cup_three_pots", "labels": ["fig:bck-one-cup-three-pots"], "sha256": "6a315653f57212bc17de2b87aac3aba6a7d1de354a530ce93a7c61bcfa1ee1c4", "kind": "drawing", "sidecar": "7a2dab280afdfd3bb5a80cce1acdf53b0463e264388c10c3ab09ebe8587cbce3", "alt": "Four pictures. One: a small clear cup is full of water. Two: the water lies low and round in a bowl, and the empty cup stands behind it. Three: the water lies long and flat in a box. Four: the water stands high in a thin jug with a handle. In each pot the top of the water is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

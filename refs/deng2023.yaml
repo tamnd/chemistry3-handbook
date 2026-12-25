@@ -1,0 +1,18 @@
+key: deng2023
+type: article
+authors:
+  - "Zhengyu Deng"
+  - "Elizabeth R. Gillies"
+title: "Emerging Trends in the Chemistry of End-to-End Depolymerization"
+journal: "JACS Au"
+volume: "3"
+number: "9"
+pages: "2436-2450"
+year: 2023
+doi: "10.1021/jacsau.3c00345"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523501/"
+accessed: 2026-12-25
+open: true
+note: "Read in part. Licence CC BY-NC-ND 4.0."
+uses:
+  M1/08: "The way back of poly(methyl methacrylate) in a plant, and the floor temperature."

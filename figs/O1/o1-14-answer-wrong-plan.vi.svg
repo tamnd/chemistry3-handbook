@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-14-answer-wrong-plan from figs/O1/o1-14-answer-wrong-plan.py, function answer_plan; fig:map-answer-plan -->
-<metadata id="m3-figure">{"name": "o1-14-answer-wrong-plan", "source": "figs/O1/o1-14-answer-wrong-plan.py", "function": "answer_plan", "labels": ["fig:map-answer-plan"], "sha256": "5668a292b12f7e7165e0f69d238bddd1eff7f506abca345aebab4f2f5a4652f4", "kind": "drawing", "sidecar": "6217bb54b621a241fb4e6b94189b98c5603261e8fe05cf409697effe0bf33cbb", "alt": "Five rows. A gives 2-methylpropene, and it cannot be mended. B gives 2-bromopropane and then 2-methylpropanenitrile; mended with a radical at the beginning it gives 1-bromopropane and then butanenitrile. C gives nothing; mended with hydrogen chloride it gives 1-chlorobutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-answer-wrong-plan", "source": "figs/O1/o1-14-answer-wrong-plan.py", "function": "answer_plan", "labels": ["fig:map-answer-plan"], "sha256": "e74ce2df546a9796c29013df90767e9c8fc093c9a33c639cdd61d239754e68ee", "kind": "drawing", "sidecar": "6217bb54b621a241fb4e6b94189b98c5603261e8fe05cf409697effe0bf33cbb", "alt": "Five rows. A gives 2-methylpropene, and it cannot be mended. B gives 2-bromopropane and then 2-methylpropanenitrile; mended with a radical at the beginning it gives 1-bromopropane and then butanenitrile. C gives nothing; mended with hydrogen chloride it gives 1-chlorobutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

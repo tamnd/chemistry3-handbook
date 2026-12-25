@@ -1,0 +1,12 @@
+key: williamspka2022
+type: web
+authors: [R. Williams]
+title: "pKa Data Compiled by R. Williams"
+publisher: "ACS Division of Organic Chemistry"
+year: 2022
+url: "https://organicchemistrydata.org/hansreich/resources/pka/"
+accessed: 2026-12-24
+open: true
+note: "An open table of acid numbers in water, with the first papers. Diethyl propanedioate 13.3, after Bell's book of 1959, which we did not open."
+uses:
+  O2/08: "The acid number of diethyl propanedioate."

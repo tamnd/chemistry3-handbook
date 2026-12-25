@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-07-check-find-the-moves from figs/O2/o2-07-check-find-the-moves.py, function moves; fig:ald-check-moves -->
-<metadata id="m3-figure">{"name": "o2-07-check-find-the-moves", "source": "figs/O2/o2-07-check-find-the-moves.py", "function": "moves", "labels": ["fig:ald-check-moves"], "sha256": "b3f0c167e432343331daf4ab6a4352c6dd5c2b83273faed117bfbaabd76c2301", "kind": "structure", "alt": "Three rows. A: an enamine with N-Lys and the aldehyde T-CHO give an iminium ion with a new C-C bond, an OH group on each side of it. B: a malonyl thioester with a COO minus group and a chain on S-Enz give a 3-oxo thioester, carbon dioxide and Enz-S minus. C: fructose 1,6-bisphosphate gives an aldehyde and a ketone, each with one phosphate group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-check-find-the-moves", "source": "figs/O2/o2-07-check-find-the-moves.py", "function": "moves", "labels": ["fig:ald-check-moves"], "sha256": "1b753fd6fd76bc82e66408f52692ac7268894cc5efba74f12a124e8f4097bb4b", "kind": "structure", "alt": "Three rows. A: an enamine with N-Lys and the aldehyde T-CHO give an iminium ion with a new C-C bond, an OH group on each side of it. B: a malonyl thioester with a COO minus group and a chain on S-Enz give a 3-oxo thioester, carbon dioxide and Enz-S minus. C: fructose 1,6-bisphosphate gives an aldehyde and a ketone, each with one phosphate group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

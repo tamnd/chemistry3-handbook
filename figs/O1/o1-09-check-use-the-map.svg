@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-09-check-use-the-map from figs/O1/o1-09-check-use-the-map.py, function check_map; fig:eli-check-map -->
-<metadata id="m3-figure">{"name": "o1-09-check-use-the-map", "source": "figs/O1/o1-09-check-use-the-map.py", "function": "check_map", "labels": ["fig:eli-check-map"], "sha256": "4610e86946c63ad653ed7cd842ff3134a13b2f017d62156710883c0154df5128", "kind": "phase-map", "alt": "A small empty map with five rows of bromides and three columns of partners. Point A: bromomethane and a strong base, tert-butoxide. Point B: 2-bromo-2-methylpropane and a strong base, ethoxide. Point C: 2-bromopropane and a good nucleophile that is a weak base, methanethiolate."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-check-use-the-map", "source": "figs/O1/o1-09-check-use-the-map.py", "function": "check_map", "labels": ["fig:eli-check-map"], "sha256": "030fd2b7397207493353946433b5371fc3618080b743f5407fa7702e70f69352", "kind": "phase-map", "alt": "A small empty map with five rows of bromides and three columns of partners. Point A: bromomethane and a strong base, tert-butoxide. Point B: 2-bromo-2-methylpropane and a strong base, ethoxide. Point C: 2-bromopropane and a good nucleophile that is a weak base, methanethiolate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

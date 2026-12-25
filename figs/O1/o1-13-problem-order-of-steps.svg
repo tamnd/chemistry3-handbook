@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-13-problem-order-of-steps from figs/O1/o1-13-problem-order-of-steps.py, function order_of_steps; fig:oxy-problem-order -->
-<metadata id="m3-figure">{"name": "o1-13-problem-order-of-steps", "source": "figs/O1/o1-13-problem-order-of-steps.py", "function": "order_of_steps", "labels": ["fig:oxy-problem-order"], "sha256": "c3c93978f842e60532b6638c4d5fb8dc7c364282107256a8c224ac6a9ed2d931", "kind": "structure", "alt": "On the left the start, but-1-ene, and on the right the aim, 1-methoxybutane. Between them three cards: A, methoxide in methanol. B, borane, then peroxide. C, tosyl chloride."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-problem-order-of-steps", "source": "figs/O1/o1-13-problem-order-of-steps.py", "function": "order_of_steps", "labels": ["fig:oxy-problem-order"], "sha256": "c09867ac5da510a3e081c8d16f4ccafb56185bf7e9d160a9ffb9b42bbbe7df64", "kind": "structure", "alt": "On the left the start, but-1-ene, and on the right the aim, 1-methoxybutane. Between them three cards: A, methoxide in methanol. B, borane, then peroxide. C, tosyl chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
