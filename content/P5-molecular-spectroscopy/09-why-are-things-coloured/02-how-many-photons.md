@@ -10,7 +10,7 @@ Two glasses of water stand in the light. In each we put the same number of dye m
 Beta-carotene, $\ce{C40H56}$, drawn to scale. The dark disc is its shadow for light of 451 nm, a mean over all directions of the molecule. The disc is a number and no real shape.
 :::
 
-Think of a photon as a small ball and of the molecule as a disc that catches each ball that hits it. How large must the disc be, so that the glass gets as dark as it is? This area is the **cross section** σ of the molecule. We may call it the shadow.
+Think of a photon as a small ball and of the molecule as a disc that catches each ball that hits it. How large must the disc be, so that the glass gets as dark as it is? This area is the *cross section* σ of the molecule. We may call it the shadow.
 
 The shadow comes from the number that a chemist measures. This is the *molar absorption coefficient* ε: the absorbance of 1 mol in 1 L in a layer of 1 cm. Go from one litre to single molecules, and from powers of ten to powers of e:
 $$ \sigma = \frac{1000 \ln 10}{N_\mathrm{A}}\,\varepsilon = \qty{3.82e-21}{cm^2} \times \varepsilon. $$ {#eq:cfl-shadow}
@@ -93,7 +93,7 @@ The 3 has a simple meaning for a real dye. Its charge swings along the chain onl
 *The band of chlorophyll a in the red has the area $4.95 \times 10^7$ L/(mol cm²), between 600 and 700 nm. How far does the charge swing?*
 
 The strength is $4.32 \times 10^{-9} \times 4.95 \times 10^7 = 0.214$. The middle of the band is at 15,400 cm⁻¹. So
-$$ \mu = \sqrt{\frac{0.214}{4.70 \times 10^{-7} \times 15{,}400}} = \qty{5.4}{D}. $$
+$$ \mu = \sqrt{\frac{0.214}{4.70 \times 10^{-7} \times 15{,}400}} = \qty{5.4}{}\ \text{debye}. $$
 One electron that is moved by 100 pm makes 4.80 D. So the swing is as large as one full charge over 113 pm.
 
 *Look back.* The blue band has $f = 1.08$ and 9.7 D, or 203 pm. The molecule has a large flat ring. The charge does not run from one side of it to the other. It swings across a part of the ring.

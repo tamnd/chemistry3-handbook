@@ -24,8 +24,9 @@ No chemical is used here, so there is no pictogram. The danger is strong light.
 - **The lamp stands half a metre or more from the slit.** Nobody opens it, touches its wires or takes off its cover. It must be a lamp that stays cool.
 - **The leaf lies at the slit and never on the lamp.** It is a leaf of lettuce or spinach from the kitchen. No other plant is used, and nobody makes juice from it. No alcohol comes to this table.
 - **You stand or sit on the floor**, and not on a chair to reach the lamp.
-- **Safety glasses** are on when an adult cuts or repairs the box. For the look through the film you do not need them.
+- **Wear safety glasses when the box is cut or repaired.** An adult does this work. For the look through the film you do not need them.
 - **No child under six years and no animal** is in the room until all is put away.
+- **Afterwards** the leaf goes to the food waste, and nobody eats it. The tape and the paper towel go into the waste bin.
 - **If you see a spot that stays, or see worse than before,** stop and get medical help at once, also when nothing hurts.
 - **Before you start, write both numbers here.** Emergency number: ______ Poison centre: ______
 
