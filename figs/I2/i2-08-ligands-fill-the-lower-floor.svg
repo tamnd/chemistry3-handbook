@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.21pt" height="194.47pt" viewBox="0 0 375.21 194.47">
 <!-- figure i2-08-ligands-fill-the-lower-floor from figs/I2/i2-08-ligands-fill-the-lower-floor.py, function ligands_fill_the_lower_floor; fig:mlo-floor -->
-<metadata id="m3-figure">{"name": "i2-08-ligands-fill-the-lower-floor", "source": "figs/I2/i2-08-ligands-fill-the-lower-floor.py", "function": "ligands_fill_the_lower_floor", "labels": ["fig:mlo-floor"], "sha256": "2e454fc9c2afd3854480b80cfe94eddd179bf733d82dafb0cde2f9f57b06ad47", "kind": "energy-profile", "alt": "Two ladders. Left: the six low levels a1g, t1u and e g hold twelve electrons in pairs, words: six pairs from six ligands. The levels above are empty. Right: the same with three more electrons, one in each of the three t2g levels, words: three from chromium(III). The two e g star levels are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-ligands-fill-the-lower-floor", "source": "figs/I2/i2-08-ligands-fill-the-lower-floor.py", "function": "ligands_fill_the_lower_floor", "labels": ["fig:mlo-floor"], "sha256": "7377175f5ff842974aa1378b014e9e6c28b7c69238850f68d6a350aa5e120bd1", "kind": "energy-profile", "alt": "Two ladders. Left: the six low levels a1g, t1u and e g hold twelve electrons in pairs, words: six pairs from six ligands. The levels above are empty. Right: the same with three more electrons, one in each of the three t2g levels, words: three from chromium(III). The two e g star levels are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

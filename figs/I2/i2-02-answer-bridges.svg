@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure i2-02-answer-bridges from figs/I2/i2-02-answer-bridges.py, function answer_bridges; fig:lig-answer-bridges -->
-<metadata id="m3-figure">{"name": "i2-02-answer-bridges", "source": "figs/I2/i2-02-answer-bridges.py", "function": "answer_bridges", "labels": ["fig:lig-answer-bridges"], "sha256": "60b7816325b8328091eeab12e88877a248b09cd3a75bfa77f372a5ddd89420d8", "kind": "structure", "alt": "Above an account: two cobalt ions have twelve places. Six ammonia fill six, and three hydroxide ions fill two each, which is six more. Below three pairs of octahedra. They share one corner, and the metals are 382 pm apart. They share an edge: 270 pm. They share a face: 221 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-answer-bridges", "source": "figs/I2/i2-02-answer-bridges.py", "function": "answer_bridges", "labels": ["fig:lig-answer-bridges"], "sha256": "60cb536029a14c3494268b033658cbe7ede666084d5b9edfa38d489bc98a5fb0", "kind": "structure", "alt": "Above an account: two cobalt ions have twelve places. Six ammonia fill six, and three hydroxide ions fill two each, which is six more. Below three pairs of octahedra. They share one corner, and the metals are 382 pm apart. They share an edge: 270 pm. They share a face: 221 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

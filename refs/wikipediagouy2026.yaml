@@ -1,0 +1,11 @@
+key: wikipediagouy2026
+type: web
+title: "Gouy balance"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Gouy_balance
+accessed: 2026-12-24
+open: true
+note: "The page of the balance named after Louis Georges Gouy, who derived the expression in 1889 and did not perform the experiment. CC BY-SA 4.0."
+uses:
+  I2/06: "Section 6.1 and the notes: who wrote the idea down, and that others measured."

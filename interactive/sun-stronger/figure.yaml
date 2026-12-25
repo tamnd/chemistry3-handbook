@@ -1,0 +1,59 @@
+# E2, chapter 4. The ozone layer of Chapman's four reactions, eq:ozn-ratio, slice by slice from 70 km down, for a sun that stands still at one
+# height. The light and the cross sections are data/E2/ozone-light with 34 bands in the place of 158, the rate constants those of its rates.csv.
+# The still picture is figs/E2/e2-04-layer.py (slide).
+inputs:
+  - key: high
+    label: {en: "Height of the sun over the horizon", vi: "Độ cao của mặt trời so với chân trời"}
+    unit: "°"
+    min: 15
+    max: 90
+    step: 5
+    start: 30
+  - key: twice
+    label: {en: "Hard light: 0 as today, +1 twice as much, -1 half as much", vi: "Ánh sáng cứng: 0 như hôm nay, +1 gấp đôi, -1 một nửa"}
+    min: -2
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: column
+    label: {en: "Ozone in the whole column", vi: "Ozone trong cả cột không khí"}
+    unit: DU
+    digits: 0
+  - key: hill
+    label: {en: "Height of the hill", vi: "Độ cao của đỉnh đồi"}
+    unit: km
+    digits: 0
+  - key: hard
+    label: {en: "Light below 242 nm, today = 1", vi: "Ánh sáng dưới 242 nm, hôm nay = 1"}
+    unit: ""
+    digits: 2
+say:
+  today:
+    en: "The sun is overhead and shines as today. Now change one thing only."
+    vi: "Mặt trời ở trên đỉnh đầu và chiếu như hôm nay. Bây giờ hãy chỉ đổi một thứ."
+  low:
+    en: "The light goes a longer way through the air. The hill is smaller and higher up."
+    vi: "Ánh sáng đi qua không khí trên một đường dài hơn. Ngọn đồi nhỏ hơn và ở cao hơn."
+  more:
+    en: "More hard light makes more ozone, and the hill goes up. But four times the light gives only about one fifth more ozone."
+    vi: "Nhiều ánh sáng cứng hơn tạo ra nhiều ozone hơn, và ngọn đồi lên cao hơn. Nhưng ánh sáng gấp bốn chỉ cho thêm khoảng một phần năm ozone."
+  less:
+    en: "Less hard light makes less ozone, and the hill comes down. The ozone falls much less than the light."
+    vi: "Ít ánh sáng cứng hơn tạo ra ít ozone hơn, và ngọn đồi xuống thấp hơn. Ozone giảm ít hơn nhiều so với ánh sáng."
+  both:
+    en: "Two things are changed now. Which of them moved the hill more? Set one back and look."
+    vi: "Bây giờ có hai thứ đã đổi. Thứ nào làm ngọn đồi dịch nhiều hơn? Hãy trả một thứ về như cũ và xem."
+# A second program of the same slices in Python gave these numbers. The full program of the still picture, with 158 bands and slices of 0.2 km,
+# gives 770.5, 343.2, 842.7, 699.6 and 190.4 DU, which is within 1.6 percent.
+checks:
+  - in: {high: 90, twice: 0}
+    out: {column: 776.2274396843584, hill: 24.295276120454094, hard: 1.0, say: today}
+  - in: {high: 30, twice: 0}
+    out: {column: 346.48608108264324, hill: 28.703592856041233, hard: 1.0, say: low}
+  - in: {high: 90, twice: 1}
+    out: {column: 848.4602023951782, hill: 25.079897872480558, hard: 2.0, say: more}
+  - in: {high: 90, twice: -1}
+    out: {column: 705.3282338662948, hill: 23.581168680350014, hard: 0.5, say: less}
+  - in: {high: 15, twice: 2}
+    out: {column: 192.32114753743483, hill: 32.18122046664024, hard: 4.0, say: both}
