@@ -1,0 +1,11 @@
+key: wikipediasaltbridge2026
+type: web
+title: "Salt bridge (protein)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Salt_bridge_(protein)"
+accessed: 2026-12-24
+open: true
+note: "About 5 to 6 kJ/mol for one plus and one minus charge at a moderate ionic strength, nearly the same for all ions."
+uses:
+  B1/02: "The energy of a pair of small ions in water."
