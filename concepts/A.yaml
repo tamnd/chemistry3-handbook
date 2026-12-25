@@ -806,7 +806,7 @@
     vi: dung môi rửa giải
   forms:
     en: [eluents]
-  home: A3/08-paper-and-thin-layers
+  home: A3/08-paper-and-thin-layers/01-go-and-stop
   prerequisites: [mobile-phase]
 - id: gas-chromatography
   term:

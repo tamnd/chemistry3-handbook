@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-03-ph-of-an-imine from figs/O2/o2-03-ph-of-an-imine.py, function slide; fig:imi-slide -->
-<metadata id="m3-figure">{"name": "o2-03-ph-of-an-imine", "source": "figs/O2/o2-03-ph-of-an-imine.py", "function": "slide", "labels": ["fig:imi-slide"], "sha256": "1a78c2dccd6b2f51cc5d8a538ce6e21aa4ab6d6e5dfac554ff126ba9992680cc", "kind": "graph", "sidecar": "d74fab0834fce92eb8c97234d6f174543623c3fc6e418863cbe1174b2bf5f68e", "alt": "Left, a graph of the rate against the pH from 0 to 12: a bell with a dot at its top, at pH 4.5. Right, two bars. The bar of the attack is short, 3 percent of the time, and the bar of the loss of water is long, 97 percent of the time."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-ph-of-an-imine", "source": "figs/O2/o2-03-ph-of-an-imine.py", "function": "slide", "labels": ["fig:imi-slide"], "sha256": "cadeb32ea5e5cbe31fdc997922250c85910c85573f5423126647e0202a47d01f", "kind": "graph", "sidecar": "d74fab0834fce92eb8c97234d6f174543623c3fc6e418863cbe1174b2bf5f68e", "alt": "Left, a graph of the rate against the pH from 0 to 12: a bell with a dot at its top, at pH 4.5. Right, two bars. The bar of the attack is short, 3 percent of the time, and the bar of the loss of water is long, 97 percent of the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

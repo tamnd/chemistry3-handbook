@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-09-cold-and-still-strong from figs/I2/i2-09-cold-and-still-strong.py, function cold; fig:hsb-cold -->
-<metadata id="m3-figure">{"name": "i2-09-cold-and-still-strong", "source": "figs/I2/i2-09-cold-and-still-strong.py", "function": "cold", "labels": ["fig:hsb-cold"], "sha256": "592a8c6190b9d2b2b7976cab72c79cc27a572ad7d48631a2970084934499fb2b", "kind": "graph", "alt": "Two graphs with bars. Left the heat: aluminium with fluoride plus 4.6, a small bar upwards, mercury with iodide minus 71.5, a long bar downwards. Right the Gibbs energy: aluminium with fluoride minus 40.0, mercury with iodide minus 76.5, both downwards."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-cold-and-still-strong", "source": "figs/I2/i2-09-cold-and-still-strong.py", "function": "cold", "labels": ["fig:hsb-cold"], "sha256": "c34e031b652104af3425830764c8e6ad75f34ca4538b72561956db6a792c2d99", "kind": "graph", "alt": "Two graphs with bars. Left the heat: aluminium with fluoride plus 4.6, a small bar upwards, mercury with iodide minus 71.5, a long bar downwards. Right the Gibbs energy: aluminium with fluoride minus 40.0, mercury with iodide minus 76.5, both downwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

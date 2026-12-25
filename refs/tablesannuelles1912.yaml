@@ -1,0 +1,12 @@
+key: tablesannuelles1912
+type: book
+authors: []
+title: "Tables annuelles de constantes et données numériques de chimie, de physique et de technologie, volume I, année 1910"
+publisher: Gauthier-Villars, Paris
+year: 1912
+url: https://archive.org/details/tablesannuellesd01unse
+accessed: 2026-12-24
+open: true
+note: "Page 436: the equilibrium constant of iodine vapour and its atoms from 800 to 1200 °C in atmospheres (0.0114, 0.0474, 0.165, 0.492, 1.23), measured by G. Starck and M. Bodenstein with the density of the vapour. A program read the numbers in the scan. The paper of the two authors was not opened."
+uses:
+  P6/07: "The constant of iodine vapour that falls apart, at five temperatures."
