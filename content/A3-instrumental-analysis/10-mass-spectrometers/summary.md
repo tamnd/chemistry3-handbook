@@ -22,7 +22,7 @@ What a time, a mass, an exact mass and a pair of masses can say, and which other
 
 | Formula | Meaning | Where |
 | ----------------------------- | ------------------------------------------ | ---------------- |
-| $\lambda \propto 1/p$ | mean way and pressure, 58 nm at $10^5$ Pa | @eq:msp-mean-way |
+| $\ell \propto 1/p$ | mean way and pressure, 58 nm at $10^5$ Pa | @eq:msp-mean-way |
 | $(M + z \times 1.0073)/z$ | place of a molecule with $z$ protons | @eq:msp-protonated |
 | $a/q = 2U/V$ | the ratio of the two voltages; the tip has $q = 0.706$ and $a = 0.237$ | @eq:msp-a-and-q |
 | $t = L\sqrt{m/2zeU}$ | time of a flight | @law:msp-flight |

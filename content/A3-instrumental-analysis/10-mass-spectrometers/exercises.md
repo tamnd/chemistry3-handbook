@@ -64,7 +64,7 @@ For @exr:msp-one-hill-two-formulas. One hill, and three formulas below it (model
 Look at @fig:msp-problem-flight-page. The page comes from a tube of unknown length, with an unknown push. Two hills are known: a piece of caffeine with 110.0712 arrives at 7.460 µs, and caffeine with 195.0877 at 9.912 µs. The scale is $\sqrt{m/z} = k\,(t - t_0)$.
 
 - *(a)* Find $k$ and $t_0$.
-- *(b)* The third hill lies at 10.111 µs. Find its $m/z$, and the error if each time is good to 0.001 µs.
+- *(b)* The third hill lies at 10.111 µs. Find its $m/z$, and the error if this time is good to 0.001 µs.
 - *(c)* Which ion of @exr:msp-two-sugars-run can it be?
 - *(d)* Would you use this scale for an ion at 900?
 :::

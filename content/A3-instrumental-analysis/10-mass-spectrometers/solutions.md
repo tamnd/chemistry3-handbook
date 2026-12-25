@@ -59,7 +59,7 @@ title: Solutions
 
 *(b)* $10^5 \times 58 \times 10^{-9}/1.5 = 3.9 \times 10^{-3}$ Pa.
 
-*(c)* The share without a hit is $\mathrm{e}^{-L/\lambda}$ (@sec:msp-how-empty). It is 0.9 when $L/\lambda = 0.105$. So the mean way must be 14 m, and the pressure $4.1 \times 10^{-4}$ Pa. "As long as the tube" is not enough: at the pressure of (b) only 37 of 100 ions arrive without a hit.
+*(c)* The share without a hit is $\mathrm{e}^{-L/\ell}$ (@sec:msp-how-empty). It is 0.9 when $L/\ell = 0.105$. So the mean way must be 14 m, and the pressure $4.1 \times 10^{-4}$ Pa. "As long as the tube" is not enough: at the pressure of (b) only 37 of 100 ions arrive without a hit.
 :::
 
 ::: answer exr:msp-two-charges
