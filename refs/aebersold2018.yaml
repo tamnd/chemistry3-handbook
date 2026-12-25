@@ -1,0 +1,14 @@
+key: aebersold2018
+type: article
+authors: [R. Aebersold, J. N. Agar, I. J. Amster, others]
+title: "How many human proteoforms are there?"
+journal: Nature Chemical Biology
+volume: 14
+number: 3
+year: 2018
+pages: "206-214"
+doi: 10.1038/nchembio.2576
+open: false
+note: "Only the abstract was read. 53 authors."
+uses:
+  B1/13: "How many forms the proteins of a human have, an open question."
