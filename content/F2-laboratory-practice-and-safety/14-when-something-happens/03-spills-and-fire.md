@@ -48,7 +48,7 @@ But how small is small? The word sounds like a feeling. The next example turns i
 A room has a floor of 20 m² and is 3 m high. In F2, Chapter 3, 10 mL of acetone evaporated in it and gave 3.3 L of vapour. The air can burn from 2.5 percent of acetone on. Suppose that the vapour stays near the floor and mixes with the air there until this limit is reached and not passed. How high is the layer?
 
 3.3 L are 2.5 percent of the layer, so its volume is
-$$ V = \frac{\qty{3.3}{L}}{0.025} = \qty{132}{L} = \qty{0.132}{m^3}. $$
+$$ V = \frac{\qty{3.3}{L}}{\qty{0.025}{}} = \qty{132}{L} = \qty{0.132}{m^3}. $$
 Spread over the floor this is
 $$ h = \frac{\qty{0.132}{m^3}}{\qty{20}{m^2}} = \qty{0.0066}{m}, $$
 about 7 mm. That is the sole of a shoe.

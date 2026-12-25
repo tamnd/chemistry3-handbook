@@ -1,0 +1,301 @@
+# The notation of shelf M, Chemistry of materials (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. M1 is the first volume of the shelf. It takes the letters of P3, P4, O1 and O2. Later volumes add their own below.
+
+conventions:
+  - "A chain has a length, and a sample has averages. The text says \"the number average of this sample\" and never \"the molar mass of polyethylene\"."
+  - "The averages are \"number average\" and \"mass average\". Older books say \"weight average\", one sentence in Chapter 3 says so, and the index w stays."
+  - "The everyday name stands first when a bottle or a jacket carries it, with the source-based name of IUPAC beside it at the first use, as in polyethylene, poly(ethene). The codes PE, PP, PS, PVC, PET, PMMA, PLA and PC come after the first use."
+  - "The word is polymerization, with z. \"Step growth\" is the mechanism, and \"a small molecule leaves\" says what leaves. The word condensation belongs to a vapour that becomes a liquid."
+  - "A repeat unit stands between two brackets with an open bond through each, and n at the lower right. It is no molecule by itself. The end groups are drawn when they count."
+  - "M in upright letters is a monomer or one unit in a chain, and M in italic letters is a molar mass."
+  - "One electron is a dot after the letter. A concentration of a radical is written [\\mathrm{M\\bullet}] with the dot inside the group."
+  - "Growing chains end in pairs, and the equation has the factor 2: -\\mathrm{d}[\\mathrm{M\\bullet}]/\\mathrm{d}t = 2k_\\mathrm{t}[\\mathrm{M\\bullet}]^2. A constant from a paper stands with the form in which the paper defines it."
+  - "The curved arrow moves a pair and the half arrow moves one electron, as in O1 and O2."
+  - "An energy of growth is for one mole of units and never for one mole of chains."
+  - "Temperatures stand in degrees Celsius in the text and in kelvin in an equation. A ceiling temperature stands with the concentration that belongs to it."
+  - "A concentration or a temperature of a polymerization stands beside a rate constant or a measured point as an input of a computation. It is no list and no instruction."
+  - "Each figure with points says measured, computed or simulated. A reading that a program made has the word simulated in the text, in the caption and in the file."
+  - "The pressure has no sign in this volume, because p is a share of end groups."
+
+symbols:
+  # M1 Polymer Chemistry
+  - latex: \mathrm{M}
+    macro: ""
+    meaning: "a monomer, or one unit in a chain; the italic M is a molar mass"
+    concept: monomer
+    volume: M1/02-the-fight-over-giant-molecules
+    local: false
+  - latex: '[\ ]_n'
+    macro: ""
+    meaning: "a repeat unit between two brackets with two open bonds, n times"
+    concept: repeat-unit
+    volume: M1/01-the-bottle-the-bag-and-the-jacket
+    local: false
+  - latex: n
+    macro: ""
+    meaning: "number of repeat units of a drawn chain; the text of an amount in mol says so"
+    concept: repeat-unit
+    volume: M1/01-the-bottle-the-bag-and-the-jacket
+    local: false
+  - latex: x
+    macro: ""
+    meaning: "number of monomer units in one chain, a whole number; no mole fraction"
+    concept: ""
+    volume: M1/02-the-fight-over-giant-molecules
+    local: false
+  - latex: M_0
+    macro: ""
+    meaning: "mean molar mass of one unit; for a chain of two monomers it is half of the repeat unit"
+    concept: ""
+    volume: M1/02-the-fight-over-giant-molecules
+    local: false
+  - latex: '[\eta]'
+    macro: ""
+    meaning: "limiting viscosity number, in mL/g; the numbers of Staudinger have his own unit, and the text says so"
+    concept: limiting-viscosity-number
+    volume: M1/02-the-fight-over-giant-molecules
+    local: false
+  - latex: \Pi
+    macro: ""
+    meaning: "osmotic pressure, as in P3"
+    concept: osmotic-pressure
+    volume: M1/02-the-fight-over-giant-molecules
+    local: false
+  - latex: N_x
+    macro: ""
+    meaning: "share of the chains that have x units; all of them add up to 1"
+    concept: ""
+    volume: M1/03-counting-chains
+    local: false
+  - latex: w_x
+    macro: ""
+    meaning: "share of the mass that is in the chains with x units; all of them add up to 1"
+    concept: ""
+    volume: M1/03-counting-chains
+    local: false
+  - latex: M_\mathrm{n}
+    macro: ""
+    meaning: "number average of the molar mass of a sample"
+    concept: number-average-molar-mass
+    volume: M1/03-counting-chains
+    local: false
+  - latex: M_\mathrm{w}
+    macro: ""
+    meaning: "mass average of the molar mass of a sample; the index comes from the word weight"
+    concept: mass-average-molar-mass
+    volume: M1/03-counting-chains
+    local: false
+  - latex: M_z
+    macro: ""
+    meaning: "the next average after the mass average; it stands in one data set"
+    concept: ""
+    volume: M1/03-counting-chains
+    local: true
+  - latex: X_\mathrm{n}
+    macro: ""
+    meaning: "number average of the length of a chain, counted in units; \"chain length\" means this"
+    concept: number-average-molar-mass
+    volume: M1/03-counting-chains
+    local: false
+  - latex: X_\mathrm{w}
+    macro: ""
+    meaning: "mass average of the length of a chain, counted in units"
+    concept: mass-average-molar-mass
+    volume: M1/03-counting-chains
+    local: false
+  - latex: \text{Đ}
+    macro: ""
+    meaning: "dispersity, the mass average divided by the number average, 1 or larger; a D with a bar"
+    concept: dispersity
+    volume: M1/03-counting-chains
+    local: false
+  - latex: p
+    macro: ""
+    meaning: "share of the end groups that have reacted, and the chance that one end is joined; no pressure"
+    concept: step-growth-polymerization
+    volume: M1/04-joining-by-steps
+    local: false
+  - latex: s
+    macro: ""
+    meaning: "balance of the two sorts of ends, 1 or smaller; most books write r"
+    concept: carothers-equation
+    volume: M1/04-joining-by-steps
+    local: false
+  - latex: N_0
+    macro: ""
+    meaning: "number of molecules at the start, before the first link"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: N'
+    macro: ""
+    meaning: "number of guests with one end, counted beside the units"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "water that is left, in molecules for each unit; w_x with an index is a mass share"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: k
+    macro: ""
+    meaning: "rate constant of the joining of two ends; the later chapters give each step its own index"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "number of arms of a unit that can join"
+    concept: functionality
+    volume: M1/06-networks-and-gels
+    local: false
+  - latex: f_\mathrm{av}
+    macro: ""
+    meaning: "mean number of arms of a mixture"
+    concept: functionality
+    volume: M1/06-networks-and-gels
+    local: false
+  - latex: p_\mathrm{c}
+    macro: ""
+    meaning: "conversion at the gel point"
+    concept: gel-point
+    volume: M1/06-networks-and-gels
+    local: false
+  - latex: \mathrm{I}
+    macro: ""
+    meaning: "an initiator"
+    concept: radical-initiator
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: \mathrm{R\bullet}
+    macro: ""
+    meaning: "a small radical that can start a chain"
+    concept: radical
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: \mathrm{M\bullet}
+    macro: ""
+    meaning: "a growing chain, whatever its length"
+    concept: radical
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: \mathrm{T}
+    macro: ""
+    meaning: "a transfer agent; the italic T is a temperature"
+    concept: chain-transfer
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: k_\mathrm{d}
+    macro: ""
+    meaning: "rate constant of the initiator that breaks"
+    concept: radical-initiator
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: k_\mathrm{p}
+    macro: ""
+    meaning: "rate constant of the growth"
+    concept: chain-growth-polymerization
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: k_\mathrm{t}
+    macro: ""
+    meaning: "rate constant of the end of two chains, with the factor 2 outside"
+    concept: chain-growth-polymerization
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: k_\mathrm{tr}
+    macro: ""
+    meaning: "rate constant of the transfer"
+    concept: chain-transfer
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: e
+    macro: ""
+    meaning: "share of the small radicals that start a chain; many books write f. The base of the exponential is upright"
+    concept: radical-initiator
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: \nu
+    macro: ""
+    meaning: "units that join for each small radical that started; the chain length of P4 and not the length of a dead chain"
+    concept: chain-length
+    volume: M1/07-joining-by-chains
+    local: false
+  - latex: T_\mathrm{c}
+    macro: ""
+    meaning: "ceiling temperature, always with its concentration; no critical temperature"
+    concept: ceiling-temperature
+    volume: M1/08-heat-and-the-ceiling
+    local: false
+  - latex: '[\mathrm{M}]_\mathrm{eq}'
+    macro: ""
+    meaning: "concentration of the monomer that is left at equilibrium"
+    concept: ceiling-temperature
+    volume: M1/08-heat-and-the-ceiling
+    local: false
+  - latex: r_1
+    macro: ""
+    meaning: "how much faster a chain with an end of the first kind takes monomer 1 than monomer 2"
+    concept: reactivity-ratio
+    volume: M1/09-two-monomers-at-once
+    local: false
+  - latex: r_2
+    macro: ""
+    meaning: "how much faster a chain with an end of the second kind takes monomer 2 than monomer 1"
+    concept: reactivity-ratio
+    volume: M1/09-two-monomers-at-once
+    local: false
+  - latex: f_1
+    macro: ""
+    meaning: "share of monomer 1 in the mixture; no number of arms"
+    concept: copolymer
+    volume: M1/09-two-monomers-at-once
+    local: false
+  - latex: F_1
+    macro: ""
+    meaning: "share of monomer 1 in the piece of chain that forms now"
+    concept: copolymer
+    volume: M1/09-two-monomers-at-once
+    local: false
+  - latex: \mathrm{m}
+    macro: ""
+    meaning: "two neighbours in a chain with their groups on the same side; mm and mmmm for longer pieces"
+    concept: tacticity
+    volume: M1/11-metals-that-knit
+    local: false
+  - latex: \mathrm{r}
+    macro: ""
+    meaning: "two neighbours in a chain with their groups on opposite sides"
+    concept: tacticity
+    volume: M1/11-metals-that-knit
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: "chance that a unit has the hand that the catalyst prefers"
+    concept: tacticity
+    volume: M1/11-metals-that-knit
+    local: true
+  - latex: T_\mathrm{g}
+    macro: ""
+    meaning: "glass transition temperature, a measured fact here; its reason is in M4"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: false
+  - latex: T_\mathrm{m}
+    macro: ""
+    meaning: "melting temperature of the crystals in a polymer"
+    concept: semicrystalline-polymer
+    volume: M1/13-hard-soft-and-stretchy
+    local: false

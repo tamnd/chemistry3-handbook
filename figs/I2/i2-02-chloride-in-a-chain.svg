@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i2-02-chloride-in-a-chain from figs/I2/i2-02-chloride-in-a-chain.py, function chloride_in_a_chain; fig:lig-chain -->
-<metadata id="m3-figure">{"name": "i2-02-chloride-in-a-chain", "source": "figs/I2/i2-02-chloride-in-a-chain.py", "function": "chloride_in_a_chain", "labels": ["fig:lig-chain"], "sha256": "47205e673165acaa8ca4d9e7234121375b552d2f2b32529d36333d977d2cf819", "kind": "crystal", "text": "ticks", "alt": "Three cobalt ions in a row. Between two neighbours stand two chloride ions, one in front and one behind, and each cobalt has one water molecule above and one below. So each cobalt has four chloride and two water, and each chloride has two cobalt. Dots at both ends show that the chain goes on."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-chloride-in-a-chain", "source": "figs/I2/i2-02-chloride-in-a-chain.py", "function": "chloride_in_a_chain", "labels": ["fig:lig-chain"], "sha256": "330f8146e698983073ab4d29639b0dff9ddac6d5f146044dd4bb3da1e106eb13", "kind": "crystal", "text": "ticks", "alt": "Three cobalt ions in a row. Between two neighbours stand two chloride ions, one in front and one behind, and each cobalt has one water molecule above and one below. So each cobalt has four chloride and two water, and each chloride has two cobalt. Dots at both ends show that the chain goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

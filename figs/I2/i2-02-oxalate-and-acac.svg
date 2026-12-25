@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-02-oxalate-and-acac from figs/I2/i2-02-oxalate-and-acac.py, function oxalate_and_acac; fig:lig-oxalate-acac -->
-<metadata id="m3-figure">{"name": "i2-02-oxalate-and-acac", "source": "figs/I2/i2-02-oxalate-and-acac.py", "function": "oxalate_and_acac", "labels": ["fig:lig-oxalate-acac"], "sha256": "462579dbb65c3ba0c36d61a6404cdb5ac48e225be97cf64b3056be448d448cce", "kind": "structure", "alt": "Left oxalate on a metal: a flat ring of five atoms, the metal, two oxygen and two carbon atoms, with one more oxygen on each carbon. Right acetylacetonate, short acac, on a metal: a flat ring of six atoms, the metal, two oxygen and three carbon atoms, with a methyl group on both sides. Broken lines show that the double bonds and the charge are spread evenly."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-oxalate-and-acac", "source": "figs/I2/i2-02-oxalate-and-acac.py", "function": "oxalate_and_acac", "labels": ["fig:lig-oxalate-acac"], "sha256": "69b5f10f71f7ba35f2820c84f9f520c07592508259aca56db51051ede577e987", "kind": "structure", "alt": "Left oxalate on a metal: a flat ring of five atoms, the metal, two oxygen and two carbon atoms, with one more oxygen on each carbon. Right acetylacetonate, short acac, on a metal: a flat ring of six atoms, the metal, two oxygen and three carbon atoms, with a methyl group on both sides. Broken lines show that the double bonds and the charge are spread evenly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

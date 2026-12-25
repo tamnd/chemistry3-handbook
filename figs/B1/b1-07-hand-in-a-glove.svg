@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-07-hand-in-a-glove from figs/B1/b1-07-hand-in-a-glove.py, function draw; fig:enz-glove -->
-<metadata id="m3-figure">{"name": "b1-07-hand-in-a-glove", "source": "figs/B1/b1-07-hand-in-a-glove.py", "function": "draw", "labels": ["fig:enz-glove"], "sha256": "350cfd0e853cb825a12cf1e8d0530bf03400b80fc1670728ce61f6b10cd2b894", "kind": "structure", "alt": "The same pocket floor twice, with a round, a square and a three-cornered place. On the left a molecule stands with its round, its square and its three-cornered group on the three places, and the small ball H points up. On the right stands its mirror image. The round and the square group are on their places, but the three-cornered group points up, and H stands over the empty place."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-hand-in-a-glove", "source": "figs/B1/b1-07-hand-in-a-glove.py", "function": "draw", "labels": ["fig:enz-glove"], "sha256": "23543cc9f5df803990b90ac02472f620599bb6d17e2fa1510923d2623e0aa8da", "kind": "structure", "alt": "The same pocket floor twice, with a round, a square and a three-cornered place. On the left a molecule stands with its round, its square and its three-cornered group on the three places, and the small ball H points up. On the right stands its mirror image. The round and the square group are on their places, but the three-cornered group points up, and H stands over the empty place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

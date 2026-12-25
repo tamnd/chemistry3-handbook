@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o2-02-coat-on-coat-off from figs/O2/o2-02-coat-on-coat-off.py, function coat; fig:add-coat -->
-<metadata id="m3-figure">{"name": "o2-02-coat-on-coat-off", "source": "figs/O2/o2-02-coat-on-coat-off.py", "function": "coat", "labels": ["fig:add-coat"], "sha256": "369c63763a2b94f9b3e7bc90fe345265b36d3aae997b75be809516963aa67133", "kind": "drawing", "alt": "A molecule drawn as a rod with a C=O group at the left end and another group at the right end, four times. First both are free. Then a coat lies over the C=O group. Then the group at the right is a new one. At last the coat is gone, and the C=O group is as it was."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-coat-on-coat-off", "source": "figs/O2/o2-02-coat-on-coat-off.py", "function": "coat", "labels": ["fig:add-coat"], "sha256": "5871182d810510b5f4c8ca8ee4ec84893ac98a0f596e0fdf5888b13346d8203a", "kind": "drawing", "alt": "A molecule drawn as a rod with a C=O group at the left end and another group at the right end, four times. First both are free. Then a coat lies over the C=O group. Then the group at the right is a new one. At last the coat is gone, and the C=O group is as it was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

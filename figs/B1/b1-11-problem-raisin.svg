@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure b1-11-problem-raisin from figs/B1/b1-11-problem-raisin.py, function f; fig:lip-raisin -->
-<metadata id="m3-figure">{"name": "b1-11-problem-raisin", "source": "figs/B1/b1-11-problem-raisin.py", "function": "f", "labels": ["fig:lip-raisin"], "sha256": "1a26d68b0dceb182ae34995e41a6f566d2ad9bd443adba5c9483d4b56848b2a7", "kind": "drawing", "alt": "Three glasses with one wrinkled raisin each at the bottom. The first has water. The second has a thin syrup with a few green dots for sugar. The third has a syrup with 4.2 grams of sugar for each gram of water, with many dots."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-problem-raisin", "source": "figs/B1/b1-11-problem-raisin.py", "function": "f", "labels": ["fig:lip-raisin"], "sha256": "764b8f4694ce1cc4a389e5e0e7ffc132766cda22608a24627c7a70a1fd21dc90", "kind": "drawing", "alt": "Three glasses with one wrinkled raisin each at the bottom. The first has water. The second has a thin syrup with a few green dots for sugar. The third has a syrup with 4.2 grams of sugar for each gram of water, with many dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

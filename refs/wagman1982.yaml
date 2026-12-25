@@ -12,6 +12,7 @@ open: true
 note: The last edition of the tables of the Bureau, in kilojoules at 25 degrees Celsius. It is free to read, but its tables have a copyright notice, so this book cites single values and prints no table from it.
 uses:
   A1/03: "The Gibbs energies of sodium carbonate with ten waters and with one, of sodium hydrogencarbonate, and of iodide and iodine in water, for the balances with the air at 25 °C."
+  E2/09: "The Gibbs energies of hypochlorous acid and its ion, for the share at each pH."
   I1/01: The heats and entropies behind the potentials of perchlorate, perbromate and periodate.
   I1/02: The heats of formation of the atoms, of the ions in the gas and in water, and of the salts.
   I1/03: The Gibbs energies behind the Latimer lines and the Frost maps.
@@ -26,3 +27,4 @@ uses:
   I2/05: "The heats of the atom Cl, for the energy that breaks Cl2."
   P4/15: "The Gibbs energies of iodide, HOI, hydrogen peroxide and hydroxide in water, for the way back of the first step of the clock."
   Q1/04: "The heats of formation of the atoms H and D, for the energies that break H2 and D2 at 25 °C."
+  I2/07: "The later edition of the same tables, for the check that the humps move by 3 kJ/mol at most."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-02-check-name-to-drawing from figs/I2/i2-02-check-name-to-drawing.py, function check_name_to_drawing; fig:lig-check-name -->
-<metadata id="m3-figure">{"name": "i2-02-check-name-to-drawing", "source": "figs/I2/i2-02-check-name-to-drawing.py", "function": "check_name_to_drawing", "labels": ["fig:lig-check-name"], "sha256": "602bfe1a5ee35e8db9b905904e1f26aa81e4960e45885a95d932a96065d7720b", "kind": "structure", "alt": "Two names: tetraamminedichloridochromium(III) and pentaamminechloridochromium(III). Four drawings of chromium with six neighbours. A: four ammonia and two chloride side by side. B: four ammonia and two chloride across from each other. C: five ammonia and one chloride. D: five water and one chloride."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-check-name-to-drawing", "source": "figs/I2/i2-02-check-name-to-drawing.py", "function": "check_name_to_drawing", "labels": ["fig:lig-check-name"], "sha256": "4e90d23acf837967f5bd91c29fca8c37c3015aa5ccdf93c3bdb7d1ae8d5c2880", "kind": "structure", "alt": "Two names: tetraamminedichloridochromium(III) and pentaamminechloridochromium(III). Four drawings of chromium with six neighbours. A: four ammonia and two chloride side by side. B: four ammonia and two chloride across from each other. C: five ammonia and one chloride. D: five water and one chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

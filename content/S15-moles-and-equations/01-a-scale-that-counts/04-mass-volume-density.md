@@ -44,9 +44,9 @@ A square of kitchen foil is 10.0 cm long and 10.0 cm wide. It has a mass of 0.43
 *Guess.* Is it thicker or thinner than a hair? A hair is 0.06 mm to 0.08 mm thick [@bionumbershair2026].
 
 *Solve.* From the mass find the volume. One cubic centimetre has 2.70 g:
-$$ V = \frac{0.43\ \text{g}}{2.70\ \text{g/cm}^3} = 0.16\ \text{cm}^3. $$
+$$ V = \frac{\qty{0.43}{}\ \text{g}}{\qty{2.70}{}\ \text{g/cm}^3} = \qty{0.16}{}\ \text{cm}^3. $$
 The foil is a flat box. Its volume is the area times the thickness, and the area is $10.0 \times 10.0 = 100$ cm². So the thickness is the volume divided by the area:
-$$ \frac{0.16\ \text{cm}^3}{100\ \text{cm}^2} = 0.0016\ \text{cm} = 1.6 \times 10^{-3}\ \text{cm}. $$
+$$ \frac{\qty{0.16}{}\ \text{cm}^3}{100\ \text{cm}^2} = \qty{0.0016}{}\ \text{cm} = \qty{1.6e-3}{}\ \text{cm}. $$
 
 *Look back.* That is 0.016 mm, or 16 µm. (One micrometre, 1 µm, is a thousandth of a millimetre.) The foil has about a quarter of the thickness of a hair. Makers say the same number: household foil is typically 0.016 mm thick [@wikipediaaluminiumfoil2026].
 :::

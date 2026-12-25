@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure i2-08-add-six-shifts from figs/I2/i2-08-add-six-shifts.py, function add_six_shifts; fig:mlo-six-shifts -->
-<metadata id="m3-figure">{"name": "i2-08-add-six-shifts", "source": "figs/I2/i2-08-add-six-shifts.py", "function": "add_six_shifts", "labels": ["fig:mlo-six-shifts"], "sha256": "737d50b6fe7e0f0e60fdf3137d4075bde40d14c8dc5865e065a91b5a27541274", "kind": "drawing", "alt": "A table with the five d clouds as columns. Along the bond: each of the two ligands on z gives 1 to z squared and nothing else; each of the two on x and the two on y gives one quarter to z squared and three quarters to x squared minus y squared; sums 3, 3, 0, 0, 0. Beside the bond: a ligand on z gives 1 to x z and 1 to y z, one on x gives 1 to x y and 1 to x z, one on y gives 1 to x y and 1 to y z; sums 0, 0, 4, 4, 4."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-add-six-shifts", "source": "figs/I2/i2-08-add-six-shifts.py", "function": "add_six_shifts", "labels": ["fig:mlo-six-shifts"], "sha256": "cf4cced7ab982ef58f0130e0229b0419fe7c03bfae992c36bc32923f06b2722e", "kind": "drawing", "alt": "A table with the five d clouds as columns. Along the bond: each of the two ligands on z gives 1 to z squared and nothing else; each of the two on x and the two on y gives one quarter to z squared and three quarters to x squared minus y squared; sums 3, 3, 0, 0, 0. Beside the bond: a ligand on z gives 1 to x z and 1 to y z, one on x gives 1 to x y and 1 to x z, one on y gives 1 to x y and 1 to y z; sums 0, 0, 4, 4, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

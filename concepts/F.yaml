@@ -1641,12 +1641,12 @@
 - id: type-theory
   term:
     en: theory of types
-  home: F6/08-the-shape-of-molecules
+  home: F6/08-the-shape-of-molecules/01-letters-that-change-places
   prerequisites: [chemical-formula]
 - id: isomer-counting
   term:
     en: counting of isomers
-  home: F6/08-the-shape-of-molecules
+  home: F6/08-the-shape-of-molecules/04-count-what-you-cannot-see
   prerequisites: [constitutional-isomers]
 - id: triad
   term:
@@ -1703,12 +1703,13 @@
   term:
     en: dual use
     vi: lưỡng dụng
-  home: F6/12-bread-and-war
+  home: F6/12-bread-and-war/03-one-gas-two-uses
   prerequisites: []
 - id: macromolecular-hypothesis
   term:
     en: macromolecular hypothesis
-  home: F6/13-new-matter
+    vi: giả thuyết đại phân tử
+  home: F6/13-new-matter/01-clump-or-chain
   prerequisites: [polymer]
 - id: credit
   term:
@@ -1886,19 +1887,19 @@
     vi: orbital nhóm phối tử
   forms:
     en: [ligand group orbitals]
-  home: F7/11-octahedra
+  home: F7/11-octahedra/02-six-corners-six-combinations
   prerequisites: [symmetry-adapted-combination]
 - id: descent-in-symmetry
   term:
     en: descent in symmetry
     vi: sự hạ bậc đối xứng
-  home: F7/12-symmetry-that-breaks
+  home: F7/12-symmetry-that-breaks/01-fewer-moves
   prerequisites: [subgroup, character-table]
 - id: jahn-teller-theorem
   term:
     en: Jahn-Teller theorem
     vi: định lí Jahn-Teller
-  home: F7/12-symmetry-that-breaks
+  home: F7/12-symmetry-that-breaks/03-equal-levels-unequally-filled
   prerequisites: [descent-in-symmetry]
 - id: plane-lattice
   term:
@@ -1952,7 +1953,7 @@
     vi: phân tử linh động
   forms:
     en: [fluxional molecules]
-  home: F7/14-fluxional-molecules
+  home: F7/14-fluxional-molecules/01-how-long-you-look
   prerequisites: [point-group]
 - id: permutation-group
   term:
@@ -1960,5 +1961,5 @@
     vi: nhóm hoán vị
   forms:
     en: [permutation groups]
-  home: F7/14-fluxional-molecules
+  home: F7/14-fluxional-molecules/04-exchanges-as-a-group
   prerequisites: [mathematical-group]

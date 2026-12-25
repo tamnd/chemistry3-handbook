@@ -9,3 +9,4 @@ open: true
 note: "The gases and the pressure of Mars, page of 19 May 2025."
 uses:
   E2/03: "The air of Mars with its trace of oxygen."
+  E2/06: "The light, the albedo and the temperature of Mars, for a problem."

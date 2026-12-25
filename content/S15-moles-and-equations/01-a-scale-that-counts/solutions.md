@@ -71,7 +71,7 @@ The number is 500 g divided by the mass of one. If one chickpea has twice the ma
 :::
 
 ::: answer exr:gra-rice-pot
-One meal has about 3,750 grains. With seven such meals in a week it is about 1.4 million grains in a year.
+One meal has about 3750 grains. With seven such meals in a week it is about 1.4 million grains in a year.
 :::
 
 ::: solution exr:gra-rice-pot

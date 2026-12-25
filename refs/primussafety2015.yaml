@@ -1,0 +1,11 @@
+key: primussafety2015
+type: web
+title: "Safety data sheet: Primus Power Gas, Primus Summer Gas and Primus Winter Gas"
+publisher: Primus
+year: 2015
+url: https://primus.us/pages/primus-safety-data-sheet
+accessed: 2026-12-24
+open: true
+note: "The sheet for the USA of April 2015. Read: the hazards, handling and storage. The cartridge holds gas under pressure and may explode if heated, it must not get warmer than 50 degrees Celsius, and it is not opened with force, also when it is empty."
+uses:
+  T1/07: "Why nobody warms or opens a gas cartridge."

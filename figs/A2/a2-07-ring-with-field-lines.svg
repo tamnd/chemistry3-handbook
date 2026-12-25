@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a2-07-ring-with-field-lines from figs/A2/a2-07-ring-with-field-lines.py, function ring_field; fig:shi-ring-field -->
-<metadata id="m3-figure">{"name": "a2-07-ring-with-field-lines", "source": "figs/A2/a2-07-ring-with-field-lines.py", "function": "ring_field", "labels": ["fig:shi-ring-field"], "sha256": "75ad25dcf6963f85b2d6d00af50f210135e32e7ad4cbb69f516f138046bbe6ca", "kind": "particles", "alt": "Benzene from the edge is a short thick line with a proton at each end. Closed field lines go down through the middle of the ring and come up again outside, at the protons. Long arrows at both sides go up, the field of the magnet."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-ring-with-field-lines", "source": "figs/A2/a2-07-ring-with-field-lines.py", "function": "ring_field", "labels": ["fig:shi-ring-field"], "sha256": "8b508aa1cc0d3653bee32e6cdb5728f9d77a14aa9e985f107cf5740ccbc17cee", "kind": "particles", "alt": "Benzene from the edge is a short thick line with a proton at each end. Closed field lines go down through the middle of the ring and come up again outside, at the protons. Long arrows at both sides go up, the field of the magnet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
