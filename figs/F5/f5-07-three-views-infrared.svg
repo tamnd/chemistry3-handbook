@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure f5-07-three-views-infrared from figs/F5/f5-07-opening.py, function views; fig:fou-three-views -->
-<metadata id="m3-figure">{"name": "f5-07-three-views-infrared", "source": "figs/F5/f5-07-opening.py", "function": "views", "labels": ["fig:fou-three-views"], "sha256": "5659aca698dfb9bbd9012a5b859dbdf84f97e7119db64c5a5b76ac0444ca095b", "kind": "three-views", "alt": "Three views of one measurement. What you see: a closed box with a screen. What the particles do: two carbon dioxide molecules, one whose oxygen atoms move down while the carbon atom moves up, and one whose carbon atom moves along the line. What the symbols say: a record with a burst in the middle, and some of its numbers."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-three-views-infrared", "source": "figs/F5/f5-07-opening.py", "function": "views", "labels": ["fig:fou-three-views"], "sha256": "aedfa6d9cc178c4120d701c2f8e9695de886bae11c2effa975dded7b3f8a4c04", "kind": "three-views", "alt": "Three views of one measurement. What you see: a closed box with a screen. What the particles do: two carbon dioxide molecules, one whose oxygen atoms move down while the carbon atom moves up, and one whose carbon atom moves along the line. What the symbols say: a record with a burst in the middle, and some of its numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

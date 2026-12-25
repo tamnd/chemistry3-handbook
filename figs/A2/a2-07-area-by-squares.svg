@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a2-07-area-by-squares from figs/A2/a2-07-area-by-squares.py, function squares; fig:shi-area-by-squares -->
-<metadata id="m3-figure">{"name": "a2-07-area-by-squares", "source": "figs/A2/a2-07-area-by-squares.py", "function": "squares", "labels": ["fig:shi-area-by-squares"], "sha256": "07c55c51d27cab8d6a1667647bf10e99f2781be48a2aa7bc2ae944707d7d30aa", "kind": "spectrum", "alt": "Squared paper with three signals. The first is a narrow tall triangle, the second a low wide triangle, and the third a group of four slim triangles beside each other. Under each stands 24 squares."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-area-by-squares", "source": "figs/A2/a2-07-area-by-squares.py", "function": "squares", "labels": ["fig:shi-area-by-squares"], "sha256": "94942cfe6189f421dc810da0666a9a1c3806ea5701615aad70ed7934cb4e1bb7", "kind": "spectrum", "alt": "Squared paper with three signals. The first is a narrow tall triangle, the second a low wide triangle, and the third a group of four slim triangles beside each other. Under each stands 24 squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

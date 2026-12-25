@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-06-one-side-or-the-other from figs/O2/o2-06-one-side-or-the-other.py, function sides; fig:alp-sides -->
-<metadata id="m3-figure">{"name": "o2-06-one-side-or-the-other", "source": "figs/O2/o2-06-one-side-or-the-other.py", "function": "sides", "labels": ["fig:alp-sides"], "sha256": "38f5715dd76a356e048f8c80af2d6461f3ff060fce698b2c433ed81d59f61f09", "kind": "structure", "alt": "In the middle a ring of six with C=O at the top. Beside it stand a CH2 on the left with its two H atoms and a CH with a methyl group on the right with its one H atom. An arrow to the left leads to the enolate with C=C on the open side. An arrow to the right leads to the enolate with C=C on the side of the methyl group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-one-side-or-the-other", "source": "figs/O2/o2-06-one-side-or-the-other.py", "function": "sides", "labels": ["fig:alp-sides"], "sha256": "197b455ee2806bbccb93f4e32f1a22d391d32d31879dc2ec6174a6a82f87d894", "kind": "structure", "alt": "In the middle a ring of six with C=O at the top. Beside it stand a CH2 on the left with its two H atoms and a CH with a methyl group on the right with its one H atom. An arrow to the left leads to the enolate with C=C on the open side. An arrow to the right leads to the enolate with C=C on the side of the methyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
