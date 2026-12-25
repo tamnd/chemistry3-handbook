@@ -20,7 +20,7 @@ def draw(c):
     keep = (k >= first) & (k <= last)
     c.path([f(p, q) for p, q in zip(k[keep], y[keep], strict=True)], color=JUMP, width=2.0, dash="dashed")
     axes(c, f, (16000, 18000, 20000, 22000), (0, 1, 2, 3, 4))
-    colours(c, f, 1.25, 1.42)
+    colours(c, f, 1.30, 1.42)
     above(c, f, (640, 600, 560, 520, 480, 440))
     say(c, 1.35, 5.9, "vapour, measured", color=GREY)
     say(c, 9.3, 5.9, "bands 400 cm⁻¹ wide,", color=JUMP)

@@ -1,0 +1,48 @@
+# P5, chapter 8. Two equal springs. The upper valley moves by d widths sigma of the old cloud, and the weights of the bands are those of
+# law:fcp-poisson with the mean d²/4. The two valleys are a model, and the distance between them in energy has no scale. The still picture is
+# figs/P5/p5-08-slide-the-valley.py.
+inputs:
+  - key: shift
+    label: {en: "Shift of the upper valley, in widths σ of the cloud", vi: "Độ dời của thung lũng trên, tính bằng độ rộng σ của đám mây"}
+    min: -6
+    max: 6
+    step: 0.5
+    start: 3
+readout:
+  - key: sum
+    label: {en: "Sum of all weights", vi: "Tổng mọi trọng số"}
+    digits: 2
+  - key: mean
+    label: {en: "Mean number of steps", vi: "Số bậc trung bình"}
+    digits: 2
+  - key: top
+    label: {en: "Largest weight", vi: "Trọng số lớn nhất"}
+    digits: 2
+say:
+  same:
+    en: "Both valleys stand at the same place. One band has the whole strength."
+    vi: "Hai thung lũng ở cùng một chỗ. Một dải có toàn bộ cường độ."
+  small:
+    en: "A small shift. The band to the lowest level is still the strongest."
+    vi: "Độ dời nhỏ. Dải đi tới mức thấp nhất vẫn mạnh nhất."
+  two:
+    en: "A shift of two widths. The mean is one step, and the first two bands are equal."
+    vi: "Độ dời bằng hai lần độ rộng. Trung bình là một bậc, và hai dải đầu bằng nhau."
+  large:
+    en: "A large shift. The row is long, and its strongest bands stand in the middle. The sum is still 1."
+    vi: "Độ dời lớn. Dãy dài ra, và các dải mạnh nhất nằm ở giữa. Tổng vẫn bằng 1."
+checks:
+  - in: {shift: 3}
+    out: {sum: 1, mean: 2.25, top: 0.266791787, say: large}
+  - in: {shift: 0}
+    out: {sum: 1, mean: 0, top: 1, say: same}
+  - in: {shift: 1}
+    out: {sum: 1, mean: 0.25, top: 0.778800783, say: small}
+  - in: {shift: 2}
+    out: {sum: 1, mean: 1, top: 0.367879441, say: two}
+  - in: {shift: -3}
+    out: {sum: 1, mean: 2.25, top: 0.266791787, say: large}
+  - in: {shift: 6}
+    out: {sum: 0.999991347, mean: 9, top: 0.13175564, say: large}
+  - in: {shift: -6}
+    out: {sum: 0.999991347, mean: 9, top: 0.13175564, say: large}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="219.19pt" viewBox="0 0 371.13 219.19">
 <!-- figure p5-08-weights-add-to-one from figs/P5/p5-08-weights-add-to-one.py, function draw; fig:fcp-weights -->
-<metadata id="m3-figure">{"name": "p5-08-weights-add-to-one", "source": "figs/P5/p5-08-weights-add-to-one.py", "function": "draw", "labels": ["fig:fcp-weights"], "sha256": "18da85db9640aaf711b126a3c7da592dc959ca96c745d67f5a6ea8c1aae2ce2a", "kind": "graph", "alt": "Four sets of bars for means of 0.5, 1, 3 and 8 steps. For 0.5 the first bar is the largest, for 1 the first two are equal, for 3 the bars 2 and 3 are the largest, for 8 the bars 7 and 8. Below, the bars of each set are laid end to end, and all four lines have the same length."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-weights-add-to-one", "source": "figs/P5/p5-08-weights-add-to-one.py", "function": "draw", "labels": ["fig:fcp-weights"], "sha256": "a07e8358b05746a92e4e4e9ccd33f9cf4966d4102b7a4904eaefb5f291504978", "kind": "graph", "alt": "Four sets of bars for means of 0.5, 1, 3 and 8 steps. For 0.5 the first bar is the largest, for 1 the first two are equal, for 3 the bars 2 and 3 are the largest, for 8 the bars 7 and 8. Below, the bars of each set are laid end to end, and all four lines have the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

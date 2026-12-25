@@ -33,7 +33,7 @@ def draw(c):
     for J, k, _, up in all_lines:
         if J <= 108 and k > -199:
             c.circle(f(k, J), 0.028, color=JUMP if up else TURN, width=0.3, fill=JUMP if up else TURN)
-    say(c, *(f(-196, 104)), "turning number $J$", color="mutedtext")
+    say(c, 1.35, 8.0, "turning number $J$", color="mutedtext")
     p = [k for J, k, _, up in all_lines if J == 52]
     assert -41 < max(p) < -36 or -45 < min(p) < -36
     c.segment(f(-200, 52), f(min(p), 52), color=GREY, width=0.7, dash="dashed")

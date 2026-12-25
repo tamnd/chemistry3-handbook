@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.46pt" height="191.58pt" viewBox="0 0 348.46 191.58">
 <!-- figure p5-08-check-which-electron from figs/P5/p5-08-check-which-electron.py, function draw; fig:fcp-check-which -->
-<metadata id="m3-figure">{"name": "p5-08-check-which-electron", "source": "figs/P5/p5-08-check-which-electron.py", "function": "draw", "labels": ["fig:fcp-check-which"], "sha256": "cb76f6f625b732ca82cdf2c804bcc4505e5065fa478b18073628eee9f995b19f", "kind": "spectrum", "alt": "Three invented rows of bands on one scale of energy. A: one strong band and a tiny second one, with a step of 1,950 per centimetre. B: a long row of about eight bands with a step of 1,500, the third and fourth are the strongest. C: a strong band, a second of half its height and a small third, with a step of 2,250."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-check-which-electron", "source": "figs/P5/p5-08-check-which-electron.py", "function": "draw", "labels": ["fig:fcp-check-which"], "sha256": "a1cc3e4b4284c434127a7d3ec41e4303d585de71f29c18f79af86e5d1e6e6003", "kind": "spectrum", "alt": "Three invented rows of bands on one scale of energy. A: one strong band and a tiny second one, with a step of 1,950 per centimetre. B: a long row of about eight bands with a step of 1,500, the third and fourth are the strongest. C: a strong band, a second of half its height and a small third, with a step of 2,250."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

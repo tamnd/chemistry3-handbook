@@ -1,0 +1,63 @@
+# P5, chapter 8. The 32 measured steps of the row of iodine (data/P5/iodine-steps, bands from v'=0) and a line that the reader turns. The end is
+# 19,689 cm⁻¹ of the band 50 and the triangle that starts at 50.5, and the bond is the end less 7,603 cm⁻¹ of the excited atom. The still picture is
+# figs/P5/p5-08-step-against-number.py.
+inputs:
+  - key: middle
+    label: {en: "Height of the line at the number 35, cm⁻¹", vi: "Độ cao của đường thẳng tại số 35, cm⁻¹"}
+    min: 52
+    max: 70
+    step: 0.5
+    start: 66
+  - key: fall
+    label: {en: "Fall of the line for each number, cm⁻¹", vi: "Đường thẳng đi xuống theo mỗi số, cm⁻¹"}
+    min: 1.6
+    max: 2.5
+    step: 0.05
+    start: 1.7
+readout:
+  - key: miss
+    label: {en: "Typical distance of a point from the line", vi: "Khoảng cách điển hình từ một điểm tới đường thẳng"}
+    unit: "cm⁻¹"
+    digits: 1
+  - key: zero
+    label: {en: "The line meets zero at the number", vi: "Đường thẳng gặp số không tại số"}
+    digits: 1
+  - key: left
+    label: {en: "Shaded area", vi: "Diện tích tô màu"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: bond
+    label: {en: "Energy of the bond", vi: "Năng lượng liên kết"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  high:
+    en: "The line runs above most of the points. Move it down."
+    vi: "Đường thẳng nằm trên hầu hết các điểm. Hãy đưa nó xuống."
+  low:
+    en: "The line runs below most of the points. Move it up."
+    vi: "Đường thẳng nằm dưới hầu hết các điểm. Hãy đưa nó lên."
+  flat:
+    en: "The line is too flat. It is below the points on the left and above them on the right."
+    vi: "Đường thẳng quá thoải. Nó nằm dưới các điểm ở bên trái và trên các điểm ở bên phải."
+  steep:
+    en: "The line is too steep. It is above the points on the left and below them on the right."
+    vi: "Đường thẳng quá dốc. Nó nằm trên các điểm ở bên trái và dưới các điểm ở bên phải."
+  good:
+    en: "The line goes through the middle of the points. Now try how little the energy of the bond changes when you turn it."
+    vi: "Đường thẳng đi qua giữa các điểm. Hãy thử xoay nó để thấy năng lượng liên kết thay đổi ít đến mức nào."
+checks:
+  - in: {middle: 66, fall: 1.7}
+    out: {miss: 6.331378947, zero: 73.823529412, left: 462.388970588, bond: 150.112110803, say: high}
+  - in: {middle: 61, fall: 2.05}
+    out: {miss: 2.730707898, zero: 64.756097561, left: 208.31722561, bond: 147.072736902, say: good}
+  - in: {middle: 52, fall: 2.5}
+    out: {miss: 10.169789053, zero: 55.8, left: 35.1125, bond: 145.000747659, say: low}
+  - in: {middle: 70, fall: 1.6}
+    out: {miss: 10.00082106, zero: 78.75, left: 638.45, bond: 152.218269037, say: high}
+  - in: {middle: 61, fall: 1.6}
+    out: {miss: 4.909892756, zero: 73.125, left: 409.5125, bond: 149.479567563, say: flat}
+  - in: {middle: 61, fall: 2.5}
+    out: {miss: 5.043211712, zero: 59.4, left: 99.0125, bond: 145.765161633, say: steep}
+  - in: {middle: 52, fall: 1.6}
+    out: {miss: 10.497507889, zero: 67.5, left: 231.2, bond: 147.346475752, say: low}

@@ -14,7 +14,7 @@ def draw(c):
     nm, s = seen(500, 580)
     c.path([f(1e7 / a, 1e18 * b) for a, b in zip(nm[::-1], s[::-1], strict=True)], width=0.8)
     axes(c, f, (17500, 18000, 18500, 19000, 19500, 20000), (0, 1, 2, 3, 4, 5))
-    colours(c, f, 1.25, 1.42)
+    colours(c, f, 1.30, 1.42)
     above(c, f, (580, 560, 540, 520, 500))
     for v, (k, h) in bands(0, True).items():
         if v in (18, 20, 25, 30, 35, 40, 45, 50):

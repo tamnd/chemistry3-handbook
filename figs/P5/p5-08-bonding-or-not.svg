@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure p5-08-bonding-or-not from figs/P5/p5-08-bonding-or-not.py, function draw; fig:fcp-bonding-or-not -->
-<metadata id="m3-figure">{"name": "p5-08-bonding-or-not", "source": "figs/P5/p5-08-bonding-or-not.py", "function": "draw", "labels": ["fig:fcp-bonding-or-not"], "sha256": "3b7f73be33c33747f1f75500c792bffbc6ef5f75b65760516645ad0bd1f9e61a", "kind": "drawing", "alt": "A table with three rows. An electron that held the bond strongly: without it the bond of nitrogen is 7.7 picometres longer, and the row is long, with five bands. An electron that held the bond a little: 1.9 picometres longer, one strong band and a small one. An electron that pushed the atoms apart a little: 2.4 picometres shorter, one strong band and a small one."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-bonding-or-not", "source": "figs/P5/p5-08-bonding-or-not.py", "function": "draw", "labels": ["fig:fcp-bonding-or-not"], "sha256": "3469e95876417ab0093d926f22a22887ff912ee97d0654966ac59ccd140a48f5", "kind": "drawing", "alt": "A table with three rows. An electron that held the bond strongly: without it the bond of nitrogen is 7.7 picometres longer, and the row is long, with five bands. An electron that held the bond a little: 1.9 picometres longer, one strong band and a small one. An electron that pushed the atoms apart a little: 2.3 picometres shorter, one strong band and a small one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

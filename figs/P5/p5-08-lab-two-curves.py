@@ -11,7 +11,7 @@ Q = 0.243                       # cm, one square: half of sigma
 def draw(c):
     page(c, FULL, H)
     x = np.linspace(-6.4, 6.4, 1200)
-    tops = (9, 6, 6, 6)
+    tops = (8, 8, 6, 6)
     y = 9.05
     for r, high in enumerate(tops):
         y -= 0.33 + high * Q
@@ -38,7 +38,7 @@ def draw(c):
                 part = np.abs(u[a:b])
                 if b - a > 3 and part.max() > 0.05:
                     m = a + int(part.argmax())
-                    say(c, *(f(x[m], 0) + (0 if v % 2 or m < 590 or m > 610 else 0.12, 0.2)), "$+$" if u[m] > 0 else "$-$", pos="center", color=PLUS if u[m] > 0 else MINUS, size="footnotesize")
+                    say(c, *(f(x[m], 0) + (0 if m < 590 or m > 610 else 0.12, 0.2)), "$+$" if u[m] > 0 else "$-$", pos="center", color=PLUS if u[m] > 0 else MINUS, size="footnotesize")
     say(c, 7.1, 8.35, "One square is half as wide as $\\sigma$.")
     say(c, 7.1, 7.9, "Each cloud covers 40 squares.")
     say(c, 7.1, 7.45, "Teal is plus, orange is minus.")

@@ -30,5 +30,5 @@ def draw(c):
     say(c, 11.6, 0.55, "length of the bond", pos="left", color="mutedtext")
     say(c, 1.05, 7.2, "energy", color="mutedtext")
     say(c, 9.0, 2.25 + 0.2, "lower state", color=GREY)
-    say(c, 9.0, 5.6, "upper state", color=GREY)
+    say(c, 9.0, 4.55, "upper state", color=GREY)
     says(c, 4.0, 0.3, "invented valleys")

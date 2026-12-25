@@ -14,7 +14,7 @@ def draw(c):
     nm, s = seen(480, 520)
     c.path([f(1e7 / a, 1e18 * b) for a, b in zip(nm[::-1], s[::-1], strict=True)], width=1.0)
     axes(c, f, (19500, 20000, 20500), (0, 1, 2, 3, 4))
-    colours(c, f, 1.25, 1.42)
+    colours(c, f, 1.30, 1.42)
     above(c, f, (520, 510, 500, 490, 480))
     x, y = f(END, 0)
     c.polygon([(x, y), (13.1, y), (13.1, 6.85), (x, 6.85)], color=None, width=0, fill=tint(GREY, 0.9), layer=BACK)

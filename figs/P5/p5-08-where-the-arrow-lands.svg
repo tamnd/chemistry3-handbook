@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure p5-08-where-the-arrow-lands from figs/P5/p5-08-where-the-arrow-lands.py, function draw; fig:fcp-lands -->
-<metadata id="m3-figure">{"name": "p5-08-where-the-arrow-lands", "source": "figs/P5/p5-08-where-the-arrow-lands.py", "function": "draw", "labels": ["fig:fcp-lands"], "sha256": "4b1ee54d3e2b0eadebb8d5afa349ce13394393bbaef4a650b2b0521c98783661", "kind": "graph", "alt": "The upper valley of iodine against the length of the bond, with its lowest point at 302 picometres. Levels 0, 5, 10 and so on to 50 are drawn as lines across the valley, and they come closer upwards. A vertical arrow comes from below at 267 picometres and ends at the inner wall, near level 30, about 3,300 per centimetre above the floor."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-where-the-arrow-lands", "source": "figs/P5/p5-08-where-the-arrow-lands.py", "function": "draw", "labels": ["fig:fcp-lands"], "sha256": "fdde0a3b2c85a4c7cc0e8ef500ec06de066112c9cede17a78e463db6e9ce1007", "kind": "graph", "alt": "The upper valley of iodine against the length of the bond, with its lowest point at 302 picometres. Levels 0, 5, 10 and so on to 50 are drawn as lines across the valley, and they come closer upwards. A vertical arrow comes from below at 267 picometres and ends at the inner wall, near level 30, about 3,300 per centimetre above the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -423,13 +423,13 @@
 <use xlink:href="#glyph-0-17" x="332.308" y="41.148"/>
 </g>
 <g fill="#7e22ce">
-<use xlink:href="#glyph-0-0" x="48.101" y="162.789"/>
-<use xlink:href="#glyph-0-1" x="52.26" y="162.789"/>
-<use xlink:href="#glyph-0-29" x="56.419" y="162.789"/>
+<use xlink:href="#glyph-0-0" x="85.252" y="197.879"/>
+<use xlink:href="#glyph-0-1" x="89.411" y="197.879"/>
+<use xlink:href="#glyph-0-29" x="93.57" y="197.879"/>
 </g>
 <g fill="#7e22ce">
-<use xlink:href="#glyph-0-19" x="62.814" y="162.789"/>
-<use xlink:href="#glyph-0-20" x="67.456" y="162.789"/>
+<use xlink:href="#glyph-0-19" x="99.965" y="197.879"/>
+<use xlink:href="#glyph-0-20" x="104.607" y="197.879"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="118.11" y="188.096"/>

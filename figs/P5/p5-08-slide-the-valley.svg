@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p5-08-slide-the-valley from figs/P5/p5-08-slide-the-valley.py, function draw; fig:fcp-slide -->
-<metadata id="m3-figure">{"name": "p5-08-slide-the-valley", "source": "figs/P5/p5-08-slide-the-valley.py", "function": "draw", "labels": ["fig:fcp-slide"], "sha256": "5e229aa831e0b142783cccc21fa05e80b25e95be0b6d102a1fc4ffa6ce5716ce", "kind": "graph", "alt": "Three positions of the upper valley over the same lower valley: three sigma to the left, one sigma to the right, and four and a half sigma to the right. Below each are the weights of the bands. To the left by three sigma the mean is 2.25 steps, to the right by one sigma it is 0.25, and by four and a half it is about 5. The counter for the sum shows 1.00 each time."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-slide-the-valley", "source": "figs/P5/p5-08-slide-the-valley.py", "function": "draw", "labels": ["fig:fcp-slide"], "sha256": "9b48259344ccf9e307c14ac34663928da0e4441c6c1cf111e740f07299dc55f8", "kind": "graph", "alt": "Three positions of the upper valley over the same lower valley: three sigma to the left, one sigma to the right, and four and a half sigma to the right. Below each are the weights of the bands. To the left by three sigma the mean is 2.25 steps, to the right by one sigma it is 0.25, and by four and a half it is about 5. The counter for the sum shows 1.00 each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

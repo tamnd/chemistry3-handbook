@@ -42,7 +42,7 @@ The eight mean steps of the lab and the straight line through them. The small do
 | ------ | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Step, cm⁻¹ | 91.3 | 82.3 | 74.8 | 66.5 | 57.3 | 48.5 | 41.5 | 34.8 |
 
-The best line goes down by 2.04 cm⁻¹ from one number to the next. It meets the axis at 64.4. At $v' = 50$ its height is 29.4 cm⁻¹, and the triangle has $\tfrac12 \times 14.4 \times 29.4 = 211$ cm⁻¹. So the end is at 19,900 cm⁻¹, or 502.5 nm. The bond needs $19{,}900 - 7{,}603 = 12{,}297$ cm⁻¹, which is 147 kJ/mol.
+The best line goes down by 2.05 cm⁻¹ from one number to the next. It meets the axis at 64.4. At $v' = 50$ its height is 29.4 cm⁻¹, and the triangle has $\tfrac12 \times 14.4 \times 29.4 = 211$ cm⁻¹. So the end is at 19,900 cm⁻¹, or 502.5 nm. The bond needs $19{,}900 - 7{,}603 = 12{,}297$ cm⁻¹, which is 147 kJ/mol.
 
 **What the numbers say.** The tables of heat give 148.8 kJ/mol [@janaf2026]. You are 1 percent away from them, with a spectrum and a ruler, and no molecule was broken to get the number. This is so good because the measured part is long. Only 211 of the 19,900 cm⁻¹ come from the straight line.
 
