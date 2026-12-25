@@ -174,7 +174,7 @@ Write the voltage of the line at the place $t$ as $(1-t)E_1 + tE_2$. Which other
 
 *(c)* We need $1 + (1-t)^2 + t^2 = 4 \times 1.5 = 6$. So $t^2 - t - 2 = 0$, and $t = 2$ or $-1$. For the buffers 4 and 7 these are pH 1 and pH 10.
 
-*(d)* The formula is now $\sqrt{0.01 + (1-t)^2 + t^2}$. In the middle this is 0.71 in place of 1.22. A hundred readings of the cup win a factor of 1.7. The buffers are now the weak place, and a second reading of them is worth more than a hundred of the cup.
+*(d)* The formula is now $\sqrt{0.01 + (1-t)^2 + t^2}$. In the middle this is 0.71 in place of 1.22. A hundred readings of the cup win a factor of 1.7. The buffers are now the weak place, and a second reading of each buffer is now worth more than a hundred more of the cup. It brings the 0.71 down to 0.51.
 :::
 
 ::: hint exr:sen-loss-that-cancels

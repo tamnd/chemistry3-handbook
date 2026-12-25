@@ -8,7 +8,7 @@ inputs:
     step: 0.1
     start: 13
   - key: sodium
-    label: {en: "Sodium ions", vi: "Ion natri"}
+    label: {en: "Sodium ions", vi: "Ion sodium"}
     unit: "mol/L"
     min: 0
     max: 1
@@ -28,21 +28,21 @@ readout:
     label: {en: "Too low by", vi: "Thấp hơn"}
     digits: 2
   - key: ratio
-    label: {en: "Hydrogen ions reported, for each one there", vi: "Số ion hydro được báo cho mỗi ion có thật"}
+    label: {en: "Hydrogen ions reported, for each one there", vi: "Số ion hydrogen được báo cho mỗi ion có thật"}
     digits: 1
 say:
   none:
     en: "No sodium is there, and the screen shows the true pH at every place of the line."
-    vi: "Không có natri, và màn hình cho pH thật ở mọi điểm của đường thẳng."
+    vi: "Không có sodium, và màn hình cho pH thật ở mọi điểm của đường thẳng."
   hidden:
     en: "The sodium is there, and the glass feels it. Two digits after the point do not show it."
-    vi: "Natri có mặt và màng thủy tinh cảm nhận được nó. Hai chữ số sau dấu phẩy không cho thấy điều đó."
+    vi: "Có sodium và màng thuỷ tinh cảm nhận được nó. Hai chữ số sau dấu phẩy không cho thấy điều đó."
   bends:
     en: "Here the line begins to bend. The glass counts sodium as hydrogen, so the pH comes out too low."
-    vi: "Ở đây đường bắt đầu cong. Màng thủy tinh đếm natri như hydro, nên pH hiện ra quá thấp."
+    vi: "Ở đây đường bắt đầu cong. Màng thuỷ tinh đếm sodium như hydrogen, nên pH hiện ra quá thấp."
   lies:
     en: "Half or more of what the glass reports is sodium. A solution with many more hydrogen ions would hide it."
-    vi: "Một nửa hoặc hơn những gì màng thủy tinh báo là natri. Một dung dịch có nhiều ion hydro hơn hẳn sẽ che lấp nó."
+    vi: "Một nửa hoặc hơn những gì màng thuỷ tinh báo là sodium. Một dung dịch có nhiều ion hydrogen hơn hẳn sẽ che lấp nó."
 # Computed with Python from the rule of the selectivity coefficient.
 checks:
   - in: {ph: 13, sodium: 0, power: -12}

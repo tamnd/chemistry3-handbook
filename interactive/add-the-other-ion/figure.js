@@ -25,8 +25,8 @@ chbFigure("add-the-other-ion", (function () {
       out.push('<path fill="none" stroke-width="2.4" stroke-linejoin="round" ' + ink("stroke", ORANGE) + ' d="' + path + '"/>');
       out.push('<path stroke-width="1.6" ' + ink("stroke", INK) + ' d="M' + x + " " + Y(v.ph).toFixed(1) + "V" + Y(m.shown).toFixed(1) + '"/>');
       out.push('<circle ' + ink("fill", BLUE) + ' cx="' + x + '" cy="' + Y(v.ph).toFixed(1) + '" r="4"/>', '<circle fill="none" stroke-width="2" ' + ink("stroke", ORANGE) + ' cx="' + x + '" cy="' + Y(m.shown).toFixed(1) + '" r="7"/>');
-      out.push('<path stroke-width="1.6" stroke-dasharray="6 4" ' + ink("stroke", BLUE) + ' d="M76 50H104"/>', text("lab", 112, 54, vi ? "không có natri" : "without sodium", "start"));
-      out.push('<path stroke-width="2.4" ' + ink("stroke", ORANGE) + ' d="M76 72H104"/>', text("lab", 112, 76, vi ? "với natri" : "with sodium", "start"));
+      out.push('<path stroke-width="1.6" stroke-dasharray="6 4" ' + ink("stroke", BLUE) + ' d="M76 50H104"/>', text("lab", 112, 54, vi ? "không có sodium" : "without sodium", "start"));
+      out.push('<path stroke-width="2.4" ' + ink("stroke", ORANGE) + ' d="M76 72H104"/>', text("lab", 112, 76, vi ? "với sodium" : "with sodium", "start"));
       return out.join("");
     },
   };

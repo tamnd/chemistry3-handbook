@@ -5,7 +5,7 @@ title: Summary
 An electrode is a wall that compares, with a meter that takes nearly nothing and a scale that you make yourself. @fig:sen-summary-wall-meter-scale shows what each of the three can spoil.
 
 ::: figure fig:sen-summary-wall-meter-scale {fig=a3-11-summary-wall-meter-scale width=1}
-The wall, the meter and the scale, and one fault of each. Two buffers find the second and the third. Only a sample with the rival in it finds the first.
+The wall, the meter and the scale, and one fault of each. Two buffers find the second. The third needs one more buffer outside the two. Only a sample with the rival in it finds the first.
 :::
 
 - *A membrane compares two sides.* It answers to the ratio of the activities, with 59.16 mV for a factor of ten at 25 °C and one charge (@def:sen-ion-selective and @law:sen-slope).

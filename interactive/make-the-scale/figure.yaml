@@ -33,10 +33,10 @@ say:
     vi: "Đường thẳng có độ dốc gần bằng độ dốc hoàn hảo. Cốc không hề đổi, nhưng pH của nó đổi theo từng số đọc của bạn."
   tired:
     en: "The line is a little too flat. An old glass gives such a line, and the two buffers still correct for it."
-    vi: "Đường thẳng hơi quá thoải. Màng thủy tinh cũ cho đường như thế, và hai dung dịch đệm vẫn hiệu chỉnh được."
+    vi: "Đường thẳng hơi quá thoải. Màng thuỷ tinh cũ cho đường như thế, và hai dung dịch đệm vẫn hiệu chỉnh được."
   flat:
     en: "The line is much too flat. Something is wrong with the glass or with a buffer."
-    vi: "Đường thẳng quá thoải. Có điều gì đó không ổn ở màng thủy tinh hoặc ở một dung dịch đệm."
+    vi: "Đường thẳng quá thoải. Có điều gì đó không ổn ở màng thuỷ tinh hoặc ở một dung dịch đệm."
   steep:
     en: "The line is steeper than nature allows at 25 °C. One of the two readings must be wrong."
     vi: "Đường thẳng dốc hơn mức tự nhiên cho phép ở 25 °C. Một trong hai số đọc phải sai."

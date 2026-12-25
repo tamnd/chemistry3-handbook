@@ -15,7 +15,7 @@ For the meter both are the same thing: a positive charge in a place. The selecto
 Here the wrong guest has a number.
 
 ::: definition def:sen-selectivity-coefficient (Selectivity coefficient) {lean="none: a definition"}
-The **selectivity coefficient** $K_{ij}$ of an electrode for the ion $i$ says how strongly it answers to the other ion $j$. With $K_{ij} = 0.01$ an ion $j$ counts like a hundredth of an ion $i$. The smaller the number, the better the electrode.
+The **selectivity coefficient** $K_{ij}$ of an electrode for the ion $i$ says how strongly it answers to the other ion $j$. With $K_{ij} = 0.01$ an ion $j$ of the same charge counts like a hundredth of an ion $i$. The smaller the number, the better the electrode.
 :::
 
 In the volumes on reactions the word *selectivity* means a share of products. Here it is an answer to a rival, and a small number is good.
@@ -30,7 +30,7 @@ The power looks strange, and most of the time it is 1. It is there for ions with
 P7 has a reason for this rule at the glass, with places that are all alike (@law:wal-selectivity). For real membranes it is a rule that fits roughly. The numbers in tables were found by measuring, and David Harvey warns that your own electrode can have another one [@harveyacpotentiometry2026].
 
 ::: example ex:sen-sodium-error (Sodium in a strong base)
-A glass has $K = 10^{-12}$ for sodium. A solution of lye has pH 13 and 1 mol/L of sodium ions. What does the meter show? Take activities equal to concentrations.
+A glass has $K = 10^{-12}$ for sodium. A solution of lye has pH 13 and 1 mol/L of sodium ions. What does the meter show? Take activities equal to concentrations. Lye of this strength burns skin and eyes, and this example is a sum on paper.
 
 *At pH 13:* the glass feels $10^{-13} + 10^{-12} \times 1 = 1.1 \times 10^{-12}$. The meter shows 11.96. It is wrong by a whole unit, and it calls the lye ten times too weak.
 
@@ -46,7 +46,7 @@ Real glasses behave so. The error is usually seen above pH 12, with sodium from 
 ## Ladder of rivals {#sec:sen-ladder}
 
 ::: figure fig:sen-selectivity-ladder {fig=a3-11-selectivity-ladder width=1}
-Ten selectivity coefficients of different membranes, in steps of ten. Below the line at 1 the electrode likes its own ion better. Above it the rival wins. Approximate values from a textbook [@harveyacpotentiometry2026].
+Ten selectivity coefficients of different membranes, in steps of ten. Left of the line at 1 the electrode answers more strongly to its own ion. Right of it the rival wins. Approximate values from a textbook [@harveyacpotentiometry2026].
 :::
 
 Read the ladder in @fig:sen-selectivity-ladder from the bottom. The glass for hydrogen ions is a wonder: it sees one hydrogen ion among a hundred thousand million sodium ions. No other membrane comes near it. The plastic for calcium takes 31 magnesium ions for one calcium ion.
