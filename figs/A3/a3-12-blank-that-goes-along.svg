@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-12-blank-that-goes-along from figs/A3/a3-12-iron.py, function along; fig:pre-blank-along -->
-<metadata id="m3-figure">{"name": "a3-12-blank-that-goes-along", "source": "figs/A3/a3-12-iron.py", "function": "along", "labels": ["fig:pre-blank-along"], "sha256": "aa98046cadb0c472b4f02bcafef111fb7b2b57166e3ef9ecc87ad618a84c358d", "kind": "drawing", "alt": "Two rows with the same five stations: bottle, car, filter, small bottle, instrument. The upper bottle has lake water and the lower one pure water. In the lower row small hatched squares, the iron, become more from station to station."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-blank-that-goes-along", "source": "figs/A3/a3-12-iron.py", "function": "along", "labels": ["fig:pre-blank-along"], "sha256": "1bff0316b96aabfd76a8f750a42b7486f724eed479c6be979c6026db27010815", "kind": "drawing", "alt": "Two rows with the same five stations: bottle, car, filter, small bottle, instrument. The upper bottle has lake water and the lower one pure water. In the lower row small hatched squares, the iron, become more from station to station."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

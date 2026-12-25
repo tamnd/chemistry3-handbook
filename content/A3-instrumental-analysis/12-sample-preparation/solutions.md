@@ -89,7 +89,7 @@ Their blank knows only the water of the laboratory and the inside of one more bo
 ::: solution exr:pre-lake-bottle
 1. For example: the bottle was washed with tap water. The hand at the lake is wet and has just held the boat. The cap lay on the ground. Mud was stirred up. The bottle stood in a warm car for two days, and iron went out of the water onto the wall. The filter took some of the iron away or gave some. The vial stood open.
 2. It knows the pure water, and a bottle that was never outside. Of the lake, the hand, the cap on the ground, the car and the filter it knows nothing.
-3. Fill a bottle with pure water at home. Take it along, open it at the lake for as long as the other one, put the cap down in the same way, close it, and let it take part in everything afterwards. What the instrument shows for it is the answer to the question.
+3. Fill a bottle with pure water at home. Take it along, with an adult beside you at the water, and open it at the lake for as long as the other one. Put the cap down in the same way, close it, and let it take part in everything afterwards. What the instrument shows for it is the answer to the question.
 4. It cannot find what gets lost, and it does not find the mud. For the loss you add a known amount of iron to a second portion of the lake water and see how much of it comes back. And for the mud only care and a second bottle help.
 :::
 

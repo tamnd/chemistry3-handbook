@@ -11,7 +11,7 @@ There are 0.02 µg of iron on the inside of a cap. The bottle holds 10 mL of wat
 
 10 mL are 0.010 L, so it is $0.02/0.010 = 2$ µg/L.
 
-*Is it much?* The instrument of Chapter 6 sees iron from 6.2 µg/L on. So the speck brings a third of the detection limit. Three such specks would be a signal. A cube of iron with 0.02 µg has an edge of 0.014 mm. Nobody can see it.
+*Is it much?* The instrument of Chapter 6 sees iron from 6.2 µg/L on. So the speck brings a third of the detection limit. Four such specks would be a signal. A cube of iron with 0.02 µg has an edge of 0.014 mm. Nobody can see it.
 :::
 
 ::: definition def:pre-contamination (Contamination of a sample) {lean="none: a definition of a word, with nothing to prove"}

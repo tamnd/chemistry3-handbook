@@ -133,7 +133,7 @@ def last(c):
     page(c, FULL, 2.7)
     model(c, 13.2, 6.55)
     p = Plot(c, (1.6, 1.15, 13.1, 5.7), (0, 4), (1e-4, 1e4), logy=True)
-    p.axes((), (1e-4, 1e-2, 1, 1e2, 1e4), "", "iron on the screen, µg/L", fy=lambda v: {1e-4: "0.0001", 1e-2: "0.01", 1: "1", 1e2: "100", 1e4: "10000"}[v])
+    p.axes((), (1e-4, 1e-2, 1, 1e2, 1e4), "", "iron on the screen, µg/L", fy=lambda v: {1e-4: "0.0001", 1e-2: "0.01", 1: "1", 1e2: "100", 1e4: "10,000"}[v])
     for k, (name, v) in enumerate((("strong sample", 2000), ("blank 1", 10), ("blank 2", 0.05), ("blank 3", 0.00025))):
         a, b = p.at(k + 0.22, 1e-4), p.at(k + 0.78, v)
         if k:

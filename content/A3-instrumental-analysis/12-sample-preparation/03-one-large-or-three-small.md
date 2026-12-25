@@ -100,7 +100,7 @@ In one go the bracket $1 + D V_2/V_1$ has to be 1000. So $V_2 = 999 \times 50/5 
 
 With portions of 15 mL each one leaves a share of 0.40. So $0.40^n = 0.001$, and $n = \log 1000/\log 2.5 = 7.5$. Eight portions are enough, and this is 120 mL.
 
-*Is it sensible?* Eight times $0.40$ gives $0.40^8 = 0.00066$. Yes, this is less than a thousandth. And 120 mL are 83 times less than 10 litres.
+*Is it sensible?* The factor $0.40$, taken eight times, gives $0.40^8 = 0.00066$. Yes, this is less than a thousandth. And 120 mL are 83 times less than 10 litres.
 :::
 
 ## The pink cup is the same sum {#sec:pre-rinse}
@@ -124,7 +124,7 @@ How near was your guess? Most people say 3 times, because there are three rinses
 
 *And when is the cup clean?* Never completely. After each rinse there is a sixth of what there was. The better question is: *clean for what?* For drinking, one wash is plenty. For a needle that has just touched a strong sample and will touch a weak one next, it is not (@sec:pre-last-sample).
 
-This sum has a condition, and it is the word "mixes". If the clean water runs down in the middle and does not touch the film on the wall, then nothing in the formula is right. Letting the tap run for a minute is not a rinse with a minute of water. It is one rinse, and a bad one.
+This sum has a condition, and it is the word "mixes". If the clean water runs down in the middle and does not touch the film on the wall, then nothing in the formula is right. So a minute under the open tap is one rinse, and a bad one, if the water does not mix with the film.
 
 ::: check chk:pre-left-behind
 1. @fig:pre-check-left shows three curves for 50 mL of water and portions of 10 mL each. Which one belongs to $D = 5$?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.35pt" height="192.29pt" viewBox="0 0 363.35 192.29">
 <!-- figure a3-12-five-doors-for-iron from figs/A3/a3-12-iron.py, function doors; fig:pre-doors -->
-<metadata id="m3-figure">{"name": "a3-12-five-doors-for-iron", "source": "figs/A3/a3-12-iron.py", "function": "doors", "labels": ["fig:pre-doors"], "sha256": "aa98046cadb0c472b4f02bcafef111fb7b2b57166e3ef9ecc87ad618a84c358d", "kind": "drawing", "alt": "A bottle with a sample in the middle. Five hatched arrows lead to it: from the water used for rinsing, from the wall of the bottle, from a coloured cap, from the air with dust, and from a hand."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-five-doors-for-iron", "source": "figs/A3/a3-12-iron.py", "function": "doors", "labels": ["fig:pre-doors"], "sha256": "1bff0316b96aabfd76a8f750a42b7486f724eed479c6be979c6026db27010815", "kind": "drawing", "alt": "A bottle with a sample in the middle. Five hatched arrows lead to it: from the water used for rinsing, from the wall of the bottle, from a coloured cap, from the air with dust, and from a hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

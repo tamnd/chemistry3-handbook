@@ -19,7 +19,7 @@ Two instruments read samples that have lost a tenth of X on the way. The true va
 :::
 
 ::: misconception mis:pre-longer-is-better (Rinsing longer is rinsing better)
-More water and more time must make a thing cleaner. This is true, but the way counts more than the amount. A minute under the open tap is much water, and most of it runs down the middle and never meets the film on the wall. And a rinse that has mixed completely can take nothing more, however long you wait.
+More water and more time must make a thing cleaner. This is true, but the way counts more than the amount. A minute under the open tap is much water. If most of it runs down the middle, it never meets the film on the wall. And a rinse that has mixed completely can take nothing more, however long you wait.
 
 What makes a cup clean is to pour out, and to begin again with clean water (@sec:pre-rinse). In our model, 30 mL in three portions were 13.5 times better than 30 mL at once. The lab of this chapter tests it (@lab:pre-coloured-rinse).
 
