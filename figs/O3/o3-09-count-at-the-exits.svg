@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="187.47pt" viewBox="0 0 368.92 187.47">
 <!-- figure o3-09-count-at-the-exits from figs/O3/o3-09-count-at-the-exits.py, function views; fig:cuh-count-at-the-exits -->
-<metadata id="m3-figure">{"name": "o3-09-count-at-the-exits", "source": "figs/O3/o3-09-count-at-the-exits.py", "function": "views", "labels": ["fig:cuh-count-at-the-exits"], "sha256": "1c9cd4bdf0f1883db424b79c6ff393cc8f8a7d89a96857c91c79dea0c1f7dedf", "kind": "particles", "alt": "Two drawings of a hall with two rooms and a wide door. On the left, at the start, 900 dots are in the left room and 100 in the right one. On the right, after some minutes, the dots left inside are still about nine to one, and the dots outside are about one to five."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-count-at-the-exits", "source": "figs/O3/o3-09-count-at-the-exits.py", "function": "views", "labels": ["fig:cuh-count-at-the-exits"], "sha256": "227a232d2b1765567c2907da803737dc989246ec4b3acfa96d05f01982c76a6d", "kind": "particles", "alt": "Two drawings of a hall with two rooms and a wide door. On the left, at the start, 900 dots are in the left room and 100 in the right one. On the right, after some minutes, the dots left inside are still about nine to one, and the dots outside are about one to five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

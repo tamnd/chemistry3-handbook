@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure o3-09-two-limits from figs/O3/o3-09-two-limits.py, function views; fig:cuh-two-limits -->
-<metadata id="m3-figure">{"name": "o3-09-two-limits", "source": "figs/O3/o3-09-two-limits.py", "function": "views", "labels": ["fig:cuh-two-limits"], "sha256": "d08a482cdf6eac2777c0747ae210aa2d3a2b3adf6b8647ac96c62fed1906cf0b", "kind": "drawing", "alt": "Three cards. Closed door: two rooms with a wall; ask how many are in each room; the ratio of the products is the ratio of the shares. Between: two rooms with a narrow door; ask how fast the door is against the exits; the ratio lies between and drifts. Wide door: two rooms with an open door; ask how high the two passes are; the ratio is share times speed and stays the same."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-two-limits", "source": "figs/O3/o3-09-two-limits.py", "function": "views", "labels": ["fig:cuh-two-limits"], "sha256": "b718970c719783f891e661e3886928edbdd145720494abb17fd30464274a654e", "kind": "drawing", "alt": "Three cards. Closed door: two rooms with a wall; ask how many are in each room; the ratio of the products is the ratio of the shares. Between: two rooms with a narrow door; ask how fast the door is against the exits; the ratio lies between and drifts. Wide door: two rooms with an open door; ask how high the two passes are; the ratio is share times speed and stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

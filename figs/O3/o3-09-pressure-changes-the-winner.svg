@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o3-09-pressure-changes-the-winner from figs/O3/o3-09-pressure-changes-the-winner.py, function views; fig:cuh-pressure-changes-the-winner -->
-<metadata id="m3-figure">{"name": "o3-09-pressure-changes-the-winner", "source": "figs/O3/o3-09-pressure-changes-the-winner.py", "function": "views", "labels": ["fig:cuh-pressure-changes-the-winner"], "sha256": "cb9ce3829d0164e9d4e5d35e90d82b911020c9a353c7a953f7dd9445e73f6619", "kind": "graph", "alt": "A graph on powers of ten. The ratio R to S against the pressure of hydrogen from 1 to 10,000 times the lowest one. It starts at 9.9, is 9.1 at 10, 5.1 at 100 and 1.0 at 1000, and goes down to 0.2 at 10,000. Above the line at 1 there is more R, below it more S."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-pressure-changes-the-winner", "source": "figs/O3/o3-09-pressure-changes-the-winner.py", "function": "views", "labels": ["fig:cuh-pressure-changes-the-winner"], "sha256": "574f420391634b03bc7a17836b086dc25153cf83f9d48e55d89e6e18e5be71f2", "kind": "graph", "alt": "A graph on powers of ten. The ratio R to S against the pressure of hydrogen from 1 to 10,000 times the lowest one. It starts at 9.9, is 9.1 at 10, 5.1 at 100 and 1.0 at 1000, and goes down to 0.2 at 10,000. Above the line at 1 there is more R, below it more S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

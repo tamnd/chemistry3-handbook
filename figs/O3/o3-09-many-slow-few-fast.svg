@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="180.27pt" viewBox="0 0 367.05 180.27">
 <!-- figure o3-09-many-slow-few-fast from figs/O3/o3-09-many-slow-few-fast.py, function views; fig:cuh-many-slow-few-fast -->
-<metadata id="m3-figure">{"name": "o3-09-many-slow-few-fast", "source": "figs/O3/o3-09-many-slow-few-fast.py", "function": "views", "labels": ["fig:cuh-many-slow-few-fast"], "sha256": "3844acfb04112b04f8b5f56e93d951eaf43682ef9c3ac8002557ef1b9d6bba3b", "kind": "graph", "alt": "Four rows. In each row a bar for the shares in rooms A and B, then the speeds of the two exits, then a bar for the traffic. Shares 9 to 1 and equal speeds: A has nine tenths of the traffic. Shares 99 to 1 and speeds 1 to 99: one half each. Shares 99 to 1 and speeds 1 to 1000: B has ten of eleven parts. Shares 9 to 1 and speeds 1 to 45: B has five of six parts."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-many-slow-few-fast", "source": "figs/O3/o3-09-many-slow-few-fast.py", "function": "views", "labels": ["fig:cuh-many-slow-few-fast"], "sha256": "96ea492c06ce452e5f8d52addd430e34046cc6ed98cb791b3c8252dd051fd50d", "kind": "graph", "alt": "Four rows. In each row a bar for the shares in rooms A and B, then the speeds of the two exits, then a bar for the traffic. Shares 9 to 1 and equal speeds: A has nine tenths of the traffic. Shares 99 to 1 and speeds 1 to 99: one half each. Shares 99 to 1 and speeds 1 to 1000: B has ten of eleven parts. Shares 9 to 1 and speeds 1 to 45: B has five of six parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

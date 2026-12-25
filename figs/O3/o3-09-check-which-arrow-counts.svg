@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o3-09-check-which-arrow-counts from figs/O3/o3-09-check-which-arrow-counts.py, function views; fig:cuh-check-which-arrow -->
-<metadata id="m3-figure">{"name": "o3-09-check-which-arrow-counts", "source": "figs/O3/o3-09-check-which-arrow-counts.py", "function": "views", "labels": ["fig:cuh-check-which-arrow"], "sha256": "240570b325c225f2de6f3a1b87a715dca9a4fdefc87738e13b37e59d7be9283f", "kind": "energy-profile", "alt": "An energy curve with two valleys and two passes. Arrow 1 goes from valley A up to pass A. Arrow 2 is the gap between the two tops. Arrow 3 goes from valley B up to pass B. Arrow 4 is the gap between the two valleys."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-check-which-arrow-counts", "source": "figs/O3/o3-09-check-which-arrow-counts.py", "function": "views", "labels": ["fig:cuh-check-which-arrow"], "sha256": "20364638d3e00e073cb05b5d694c58eaf90a13548963690bc2feae317a4567eb", "kind": "energy-profile", "alt": "An energy curve with two valleys and two passes. Arrow 1 goes from valley A up to pass A. Arrow 2 is the gap between the two tops. Arrow 3 goes from valley B up to pass B. Arrow 4 is the gap between the two valleys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure o3-09-check-who-leaves-where from figs/O3/o3-09-check-who-leaves-where.py, function views; fig:cuh-check-who-leaves-where -->
-<metadata id="m3-figure">{"name": "o3-09-check-who-leaves-where", "source": "figs/O3/o3-09-check-who-leaves-where.py", "function": "views", "labels": ["fig:cuh-check-who-leaves-where"], "sha256": "e2c08b67600eec183c6d4577d81b3e214a3f3cebb9208cff07a0868e95157fd5", "kind": "drawing", "alt": "Three halls with two rooms each. Hall X: 80 of 100 people in the left room and 20 in the right one, a wide door, exits with 1 and 16 of 100 per minute. Hall Y: the same shares and exits, and a wall without a door. Hall Z: 70 and 30, a wide door, and 5 of 100 at each exit."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-check-who-leaves-where", "source": "figs/O3/o3-09-check-who-leaves-where.py", "function": "views", "labels": ["fig:cuh-check-who-leaves-where"], "sha256": "8c3646281e8a1ea7a704f81b791f6c20448cea0bd87d0ace227bcf4f9666bd08", "kind": "drawing", "alt": "Three halls with two rooms each. Hall X: 80 of 100 people in the left room and 20 in the right one, a wide door, exits with 1 and 16 of 100 per minute. Hall Y: the same shares and exits, and a wall without a door. Hall Z: 70 and 30, a wide door, and 5 of 100 at each exit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="187.27pt" viewBox="0 0 369.46 187.27">
 <!-- figure o3-09-spectrum-shows-the-common from figs/O3/o3-09-spectrum-shows-the-common.py, function views; fig:cuh-spectrum-shows-the-common -->
-<metadata id="m3-figure">{"name": "o3-09-spectrum-shows-the-common", "source": "figs/O3/o3-09-spectrum-shows-the-common.py", "function": "views", "labels": ["fig:cuh-spectrum-shows-the-common"], "sha256": "7b554d015ecddae1cc4d42e04e315b35457f6b6ae7c7d02934ac61b069d6a3cd", "kind": "spectrum", "alt": "A model spectrum with one signal for each shape. The signal of A is high and has the area 91. The signal of B is low and has the area 9. At a marked place between them a third shape has a signal with the area 0.2, which is smaller than the noise."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-spectrum-shows-the-common", "source": "figs/O3/o3-09-spectrum-shows-the-common.py", "function": "views", "labels": ["fig:cuh-spectrum-shows-the-common"], "sha256": "db1e0c2516ae228c968575bd6a0916e51259a2ee17a4de09e4afd4ba70ede480", "kind": "spectrum", "alt": "A model spectrum with one signal for each shape. The signal of A is high and has the area 91. The signal of B is low and has the area 9. At a marked place between them a third shape has a signal with the area 0.2, which is smaller than the noise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

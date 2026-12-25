@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o3-09-problem-trap from figs/O3/o3-09-problem-trap.py, function views; fig:cuh-problem-trap -->
-<metadata id="m3-figure">{"name": "o3-09-problem-trap", "source": "figs/O3/o3-09-problem-trap.py", "function": "views", "labels": ["fig:cuh-problem-trap"], "sha256": "dfa3226a0d7037c42f84b4c2442706f6df2b53e5f70eb53f5b7275cff237d467", "kind": "energy-profile", "alt": "Two energy curves with one zero, the free helper and the free alkene. Helper 1: complex X at minus 6 with a pass at 72, complex Y at minus 2 with a pass at 64. Helper 2: complex X at minus 20 with a pass at 68, complex Y at minus 16 with a pass at 60."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-problem-trap", "source": "figs/O3/o3-09-problem-trap.py", "function": "views", "labels": ["fig:cuh-problem-trap"], "sha256": "b56d2695684575e74f106100df0042c095f386432f25a1cbac7720db79783c1d", "kind": "energy-profile", "alt": "Two energy curves with one zero, the free helper and the free alkene. Helper 1: complex X at minus 6 with a pass at 72, complex Y at minus 2 with a pass at 64. Helper 2: complex X at minus 20 with a pass at 68, complex Y at minus 16 with a pass at 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

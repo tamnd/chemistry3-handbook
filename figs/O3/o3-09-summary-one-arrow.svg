@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure o3-09-summary-one-arrow from figs/O3/o3-09-summary-one-arrow.py, function views; fig:cuh-summary-one-arrow -->
-<metadata id="m3-figure">{"name": "o3-09-summary-one-arrow", "source": "figs/O3/o3-09-summary-one-arrow.py", "function": "views", "labels": ["fig:cuh-summary-one-arrow"], "sha256": "aa0ca8ea1a7f6d437c55aac640d4e80714a4a9c492bf58d3455f8eaf993e921f", "kind": "energy-profile", "alt": "An energy curve with two valleys A and B, a low hill between them and two high passes. One strong arrow between the two tops says: this decides the products. A thin arrow between the valleys says: shares. Beside the curve stands what the shares are good for: with a narrow door they count, they tell how fast the whole is, and they turn rate constants into heights."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-summary-one-arrow", "source": "figs/O3/o3-09-summary-one-arrow.py", "function": "views", "labels": ["fig:cuh-summary-one-arrow"], "sha256": "8df295f087a85fd79162aa2249e076cc8bb479b43e353a2623af62c275bd825a", "kind": "energy-profile", "alt": "An energy curve with two valleys A and B, a low hill between them and two high passes. One strong arrow between the two tops says: this decides the products. A thin arrow between the valleys says: shares. Beside the curve stands what the shares are good for: with a narrow door they count, they tell how fast the whole is, and they turn rate constants into heights."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

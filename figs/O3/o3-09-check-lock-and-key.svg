@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-09-check-lock-and-key from figs/O3/o3-09-check-lock-and-key.py, function views; fig:cuh-check-lock-and-key -->
-<metadata id="m3-figure">{"name": "o3-09-check-lock-and-key", "source": "figs/O3/o3-09-check-lock-and-key.py", "function": "views", "labels": ["fig:cuh-check-lock-and-key"], "sha256": "932df3f1d66ea734548795d59eec6ab87e45abd6325a02bd75f1a003d544b07b", "kind": "drawing", "alt": "On the left three stories. 1: the common complex gives the product. 2: the lower pass gives the product. 3: the rare complex always gives the product. On the right a table. Catalyst 1: common complex X, side S, 10 to 1; product 90 percent R. Catalyst 2: common complex X, side S, 4 to 1; product 85 percent S. Catalyst 3: X and Y 1 to 1; product 95 percent R."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-check-lock-and-key", "source": "figs/O3/o3-09-check-lock-and-key.py", "function": "views", "labels": ["fig:cuh-check-lock-and-key"], "sha256": "46141e900cb285bbf2eb049416b94fc410f66395d138c7d4798e1284fbfd5ccc", "kind": "drawing", "alt": "On the left three stories. 1: the common complex gives the product. 2: the lower pass gives the product. 3: the rare complex always gives the product. On the right a table. Catalyst 1: common complex X, side S, 10 to 1; product 90 percent R. Catalyst 2: common complex X, side S, 4 to 1; product 85 percent S. Catalyst 3: X and Y 1 to 1; product 95 percent R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

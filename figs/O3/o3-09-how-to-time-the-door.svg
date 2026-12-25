@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o3-09-how-to-time-the-door from figs/O3/o3-09-how-to-time-the-door.py, function views; fig:cuh-how-to-time-the-door -->
-<metadata id="m3-figure">{"name": "o3-09-how-to-time-the-door", "source": "figs/O3/o3-09-how-to-time-the-door.py", "function": "views", "labels": ["fig:cuh-how-to-time-the-door"], "sha256": "4c399d127e782390781752b5f97f11aafd09f66769e97c116d7297fcd8053980", "kind": "graph", "alt": "Three frames. Melt two peaks: three spectra over each other, two peaks in the cold, one broad hump, one sharp peak in the warm. Change the partner: the ratio of the products against the amount of the partner, flat for a wide door and falling for a narrow one. Start with one shape: shape A alone at the start, and the products from it and from the mixture are compared."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-how-to-time-the-door", "source": "figs/O3/o3-09-how-to-time-the-door.py", "function": "views", "labels": ["fig:cuh-how-to-time-the-door"], "sha256": "8218cd12e7bdcef3a5927e15ef0275c2bc4c5c5d13b039529be426f1abb1f6bf", "kind": "graph", "alt": "Three frames. Melt two peaks: three spectra over each other, two peaks in the cold, one broad hump, one sharp peak in the warm. Change the partner: the ratio of the products against the amount of the partner, flat for a wide door and falling for a narrow one. Start with one shape: shape A alone at the start, and the products from it and from the mixture are compared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

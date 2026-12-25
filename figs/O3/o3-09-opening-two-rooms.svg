@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-09-opening-two-rooms from figs/O3/o3-09-opening-two-rooms.py, function views; fig:cuh-opening-two-rooms -->
-<metadata id="m3-figure">{"name": "o3-09-opening-two-rooms", "source": "figs/O3/o3-09-opening-two-rooms.py", "function": "views", "labels": ["fig:cuh-opening-two-rooms"], "sha256": "8f6a70eb13f670e74065cb9476096aadb05ceb02fb85264417b3d63b9b6acb94", "kind": "story", "alt": "A hall with two rooms and an open door between them. Eighteen people stand in the left room, whose exit is a narrow gate with a guard. Two people stand in the right room, whose exit is a wide slide. A question mark stands outside each exit."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-opening-two-rooms", "source": "figs/O3/o3-09-opening-two-rooms.py", "function": "views", "labels": ["fig:cuh-opening-two-rooms"], "sha256": "ebb8c283369f60b9235f3a457e05896c3e3f00a69b69d563256bddea055c4b78", "kind": "story", "alt": "A hall with two rooms and an open door between them. Eighteen people stand in the left room, whose exit is a narrow gate with a guard. Two people stand in the right room, whose exit is a wide slide. A question mark stands outside each exit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

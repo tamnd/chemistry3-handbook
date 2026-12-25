@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure o3-09-problem-ratio-that-drifts from figs/O3/o3-09-problem-ratio-that-drifts.py, function views; fig:cuh-problem-drift -->
-<metadata id="m3-figure">{"name": "o3-09-problem-ratio-that-drifts", "source": "figs/O3/o3-09-problem-ratio-that-drifts.py", "function": "views", "labels": ["fig:cuh-problem-drift"], "sha256": "a23048e72f4e000c5ca2c7f92f947bcab5be37b065b9efc8d06c6d93cd51bfec", "kind": "graph", "alt": "A graph. The ratio P B to P A against the part of the product made so far, from 2 to 100 percent. Run 1 falls from 5.7 over 4.7, 3.8, 3.3 and 3.2 to 3.1. Run 2, with twice the partner, falls from 5.7 over 4.6, 3.2, 2.4 and 2.2 to 2.1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-problem-ratio-that-drifts", "source": "figs/O3/o3-09-problem-ratio-that-drifts.py", "function": "views", "labels": ["fig:cuh-problem-drift"], "sha256": "63e4ee6a95f0507ed63fc6a11c6dfc48fb59d4473062d80b10f9c5c35b4c2a87", "kind": "graph", "alt": "A graph. The ratio P B to P A against the part of the product made so far, from 2 to 100 percent. Run 1 falls from 5.7 over 4.7, 3.8, 3.3 and 3.2 to 3.1. Run 2, with twice the partner, falls from 5.7 over 4.6, 3.2, 2.4 and 2.2 to 2.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

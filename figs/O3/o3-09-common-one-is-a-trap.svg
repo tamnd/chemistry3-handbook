@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure o3-09-common-one-is-a-trap from figs/O3/o3-09-common-one-is-a-trap.py, function views; fig:cuh-common-one-is-a-trap -->
-<metadata id="m3-figure">{"name": "o3-09-common-one-is-a-trap", "source": "figs/O3/o3-09-common-one-is-a-trap.py", "function": "views", "labels": ["fig:cuh-common-one-is-a-trap"], "sha256": "360655e50fdd991323a8ebd96e2925b933b08432f4136c50c6d2d77fb7e01807", "kind": "energy-profile", "alt": "An energy curve. Complex X lies in the deeper valley at 0 and has the higher pass at 70 kilojoules per mole, which leads to the product S. Complex Y lies at 5.7 and has the lower pass at 64.3, which leads to the product R. The complexes stand 10 to 1, and the products S to R 1 to 10."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-common-one-is-a-trap", "source": "figs/O3/o3-09-common-one-is-a-trap.py", "function": "views", "labels": ["fig:cuh-common-one-is-a-trap"], "sha256": "10a4d979581f43e83648d527ba3eb0d1bbacc28b98962e27f91f9b90c20faf59", "kind": "energy-profile", "alt": "An energy curve. Complex X lies in the deeper valley at 0 and has the higher pass at 70 kilojoules per mole, which leads to the product S. Complex Y lies at 5.7 and has the lower pass at 64.3, which leads to the product R. The complexes stand 10 to 1, and the products S to R 1 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

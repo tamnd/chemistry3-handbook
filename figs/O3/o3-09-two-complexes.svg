@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o3-09-two-complexes from figs/O3/o3-09-two-complexes.py, function views; fig:cuh-two-complexes -->
-<metadata id="m3-figure">{"name": "o3-09-two-complexes", "source": "figs/O3/o3-09-two-complexes.py", "function": "views", "labels": ["fig:cuh-two-complexes"], "sha256": "00f66f634283e89473aaa9bdd328fb9e435eba310b368a9d047cb6f6ee49f929", "kind": "drawing", "alt": "Two drawings of the same helper, a block with a notch and a metal atom M. In the common complex X the flat alkene shows its side 1 to the metal, and an arrow leads to the product S. In the rare complex Y the alkene is turned over and shows its side 2, and an arrow leads to the product R. A balance stands between the two."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-two-complexes", "source": "figs/O3/o3-09-two-complexes.py", "function": "views", "labels": ["fig:cuh-two-complexes"], "sha256": "8156c62e150e5217143d21dc21f7636daa65d638dcb90bcb1e5f74513fe13e5d", "kind": "drawing", "alt": "Two drawings of the same helper, a block with a notch and a metal atom M. In the common complex X the flat alkene shows its side 1 to the metal, and an arrow leads to the product S. In the rare complex Y the alkene is turned over and shows its side 2, and an arrow leads to the product R. A balance stands between the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

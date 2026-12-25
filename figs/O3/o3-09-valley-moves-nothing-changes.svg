@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-09-valley-moves-nothing-changes from figs/O3/o3-09-valley-moves-nothing-changes.py, function views; fig:cuh-valley-moves -->
-<metadata id="m3-figure">{"name": "o3-09-valley-moves-nothing-changes", "source": "figs/O3/o3-09-valley-moves-nothing-changes.py", "function": "views", "labels": ["fig:cuh-valley-moves"], "sha256": "60bb85346b3ee0c337fd6d2c0a653fa76e892d5d0a755a5fcb3e272065c61353", "kind": "energy-profile", "alt": "Three energy curves with the same two passes at 80 and 74.3 kilojoules per mole. Valley B lies 0, 4 and 12 higher than valley A. The shares A to B are 1 to 1, 5 to 1 and 127 to 1. The products P A to P B are 1 to 10 each time."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-valley-moves-nothing-changes", "source": "figs/O3/o3-09-valley-moves-nothing-changes.py", "function": "views", "labels": ["fig:cuh-valley-moves"], "sha256": "483d2e0436bc9bfd02996eb273bc739ecc52ccb194dcb4fe1c75b535026465cf", "kind": "energy-profile", "alt": "Three energy curves with the same two passes at 80 and 74.3 kilojoules per mole. Valley B lies 0, 4 and 12 higher than valley A. The shares A to B are 1 to 1, 5 to 1 and 127 to 1. The products P A to P B are 1 to 10 each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o3-09-three-views-two-shapes from figs/O3/o3-09-three-views-two-shapes.py, function views; fig:cuh-three-views-two-shapes -->
-<metadata id="m3-figure">{"name": "o3-09-three-views-two-shapes", "source": "figs/O3/o3-09-three-views-two-shapes.py", "function": "views", "labels": ["fig:cuh-three-views-two-shapes"], "sha256": "6ccc1bb7eb692c88a020587c2099b96044b4bdccff07a26bfc4dfbf1fa9d6ebc", "kind": "three-views", "alt": "Three frames. What you see: a flask with one clear liquid. What the molecules do: nine stretched molecules A and one folded molecule B, which turn into each other. What the symbols say: two valleys A and B with a low hill between them, a pass on each side, and one arrow between the heights of the two tops."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-three-views-two-shapes", "source": "figs/O3/o3-09-three-views-two-shapes.py", "function": "views", "labels": ["fig:cuh-three-views-two-shapes"], "sha256": "7ebaef53b2de920715676acc4692fa6c3c23d366cd233fdfcc088185ea98a5e2", "kind": "three-views", "alt": "Three frames. What you see: a flask with one clear liquid. What the molecules do: nine stretched molecules A and one folded molecule B, which turn into each other. What the symbols say: two valleys A and B with a low hill between them, a pass on each side, and one arrow between the heights of the two tops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

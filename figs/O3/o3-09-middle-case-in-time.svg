@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure o3-09-middle-case-in-time from figs/O3/o3-09-middle-case-in-time.py, function views; fig:cuh-middle-case-in-time -->
-<metadata id="m3-figure">{"name": "o3-09-middle-case-in-time", "source": "figs/O3/o3-09-middle-case-in-time.py", "function": "views", "labels": ["fig:cuh-middle-case-in-time"], "sha256": "1254acd5081fcd7b8718b4abace5c6568b8fb0bdf4fd900f5378668c80633b9c", "kind": "graph", "alt": "A graph. The ratio P B to P A of all product made so far against time from a thousandth of a second to 100 seconds, on powers of ten. All curves begin at 10. The wide door with 1000 per second stays there. The door with 10 falls to 5.3. The door with 1 falls over 6.5 and 1.8 to 1.1. The closed door falls to 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-middle-case-in-time", "source": "figs/O3/o3-09-middle-case-in-time.py", "function": "views", "labels": ["fig:cuh-middle-case-in-time"], "sha256": "5fd2af3becbfd6cb12a610e9221e0ad777cb24649dfef8040a0d97e2c4902a99", "kind": "graph", "alt": "A graph. The ratio P B to P A of all product made so far against time from a thousandth of a second to 100 seconds, on powers of ten. All curves begin at 10. The wide door with 1000 per second stays there. The door with 10 falls to 5.3. The door with 1 falls over 6.5 and 1.8 to 1.1. The closed door falls to 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

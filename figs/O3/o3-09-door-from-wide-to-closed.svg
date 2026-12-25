@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-09-door-from-wide-to-closed from figs/O3/o3-09-door-from-wide-to-closed.py, function views; fig:cuh-door-wide-to-closed -->
-<metadata id="m3-figure">{"name": "o3-09-door-from-wide-to-closed", "source": "figs/O3/o3-09-door-from-wide-to-closed.py", "function": "views", "labels": ["fig:cuh-door-wide-to-closed"], "sha256": "8aaa054bdab871ba11e9feed07be27f44446f16ca5a178c46ed4b0c0e25f4af6", "kind": "graph", "alt": "A graph on powers of ten. The ratio P B to P A at the end against the constant of the door from 0.0001 to 100,000 per second. On the left it is flat at 0.1, the ratio of the shares. Between it rises through 1.1 at a door of 1 and 5.3 at a door of 10. On the right it is flat at 10, where the passes decide."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-door-from-wide-to-closed", "source": "figs/O3/o3-09-door-from-wide-to-closed.py", "function": "views", "labels": ["fig:cuh-door-wide-to-closed"], "sha256": "a2ac3afb5aa4f565d482c0b151691c773c3ffb9bc604bc55a99259f00b6d835e", "kind": "graph", "alt": "A graph on powers of ten. The ratio P B to P A at the end against the constant of the door from 0.0001 to 100,000 per second. On the left it is flat at 0.1, the ratio of the shares. Between it rises through 1.1 at a door of 1 and 5.3 at a door of 10. On the right it is flat at 10, where the passes decide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

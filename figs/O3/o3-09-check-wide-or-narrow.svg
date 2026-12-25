@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o3-09-check-wide-or-narrow from figs/O3/o3-09-check-wide-or-narrow.py, function views; fig:cuh-check-wide-or-narrow -->
-<metadata id="m3-figure">{"name": "o3-09-check-wide-or-narrow", "source": "figs/O3/o3-09-check-wide-or-narrow.py", "function": "views", "labels": ["fig:cuh-check-wide-or-narrow"], "sha256": "0a941633ffb8a2410fc0d582ba411e562831bf55c7a39094ce11b1fc286febd4", "kind": "graph", "alt": "A graph of the ratio P B to P A in three runs against time. Run U has five points at 6.0. Run V falls from 8 over 5.2, 3.1 and 1.8 to 1.2. Run W has one point at the end, at 3.4."}</metadata>
+<metadata id="m3-figure">{"name": "o3-09-check-wide-or-narrow", "source": "figs/O3/o3-09-check-wide-or-narrow.py", "function": "views", "labels": ["fig:cuh-check-wide-or-narrow"], "sha256": "54958b2efc803e130dfdfb31038357ae0f16146cff502f89af6639fe42b35704", "kind": "graph", "alt": "A graph of the ratio P B to P A in three runs against time. Run U has five points at 6.0. Run V falls from 8 over 5.2, 3.1 and 1.8 to 1.2. Run W has one point at the end, at 3.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
