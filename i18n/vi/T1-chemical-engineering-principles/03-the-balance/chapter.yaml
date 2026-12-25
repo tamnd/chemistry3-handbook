@@ -1,11 +1,11 @@
 title: Phép cân bằng
-budget: 44
+budget: 48
 concepts: [mass-balance, steady-state, accumulation, degrees-of-freedom-of-a-balance]
 figures: [t1-03-opening-two-weighings, t1-03-three-views-drying, t1-03-purse, t1-03-look-here-first, t1-03-four-terms, t1-03-check-which-terms, t1-03-water-goes-into-the-air, t1-03-dry-bread-ties, t1-03-steady-river, t1-03-steady-or-at-rest, t1-03-store-in-a-day, t1-03-check-steady, t1-03-six-steps, t1-03-syrup-sheet, t1-03-syrup-in-widths, t1-03-strength-against-water-lost, t1-03-check-with-the-other-substance, t1-03-check-first-sum, t1-03-locks-and-keys, t1-03-sum-of-fractions-is-a-key, t1-03-keys-that-fit-the-same-lock, t1-03-count-by-hand, t1-03-one-too-many, t1-03-check-can-it-be-solved, t1-03-two-boxes-three-lines, t1-03-cancelled-stream, t1-03-juice-with-a-side-road, t1-03-which-line-first, t1-03-wash-once-or-thrice, t1-03-check-two-boxes, t1-03-gap-in-the-table, t1-03-error-bars-on-the-gap, t1-03-sugar-on-the-floor, t1-03-lab-bread-on-the-balance, t1-03-lab-bread-hour-by-hour, t1-03-data-mill-in-a-day, t1-03-error-gone-from-sight, t1-03-error-steady-is-equilibrium, t1-03-summary-six-steps, t1-03-problem-three-drawings, t1-03-problem-lake-with-two-rivers, t1-03-problem-content-of-a-tank, t1-03-problem-a-check-that-agrees]
 sims: []
 data: [mill-day]
 sources: [csbimperialsugar2009, csbimperialsugar2026, ha2016, osborne1983, poisoncontrolbattery2026, tsai1998, wikipediaseawater2026]
 source: content/T1-chemical-engineering-principles/03-the-balance/chapter.yaml
-source_hash: 48082690
+source_hash: d83e8a47
 translator: agent:vi-2026-12
 reviewed_by: ""

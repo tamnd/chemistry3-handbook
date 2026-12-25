@@ -26,8 +26,11 @@ There are more things to name in this volume than there are letters. This list h
 
 | Letter | Its jobs | Where |
 | ------------ | ---------------------------------------- | -------------------- |
-| $c$ | the speed of light, and a concentration | Chapters 2 and 10 |
+| $c$ | the speed of a stream | Chapter 8 |
+| | a concentration | Chapter 10 |
 | | the sum of two costs, in moles of gas | Chapter 12 |
+| $D$ | the water that is thrown away | a problem of Chapter 5 |
+| | the diameter of a tank | a problem of Chapter 12 |
 | $f$ | how many numbers are still free | from Chapter 3 on |
 | | the share of a price that goes with the size | Chapter 12 |
 | $h$ | the enthalpy of one kilogram | Chapter 8 |
@@ -45,7 +48,7 @@ There are more things to name in this volume than there are letters. This list h
 | $S$ | the selectivity; the entropy does not occur | Chapter 4 |
 | $t$ | the time | Chapters 2 and 10 |
 | | a temperature in degrees Celsius | Chapter 9 |
-| $v$ | a speed | Chapter 8 |
+| $v$ | the speed of the water in a pipe | Chapter 2 |
 | | the volume of one kilogram | Chapter 8 |
 | $x$ | a share by moles, in the liquid if there are two phases | Chapters 2 to 7 |
 | | a guess | Chapter 11 |

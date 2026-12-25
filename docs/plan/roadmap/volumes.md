@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,668 |
-| undergraduate | 48 | 24,635 |
+| undergraduate | 48 | 24,849 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 104,229 |
+| total | 248 | 104,443 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,511 |
-| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 12,980 |
+| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,194 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
 ## Shelves by level
@@ -101,7 +101,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 778 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 6,433 pages)
+### Year 2 (11 volumes, 6,647 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |
 | [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 500 |
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 440 |
-| [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 420 |
+| [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
 ### Year 3 (15 volumes, 6,500 pages)
 

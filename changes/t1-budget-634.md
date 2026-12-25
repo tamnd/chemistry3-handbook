@@ -1,0 +1,1 @@
+- Changed: The page budget of T1 is counted in the draft of the whole volume: 634 pages, of which 540 in the twelve chapters and 56 for the solutions.

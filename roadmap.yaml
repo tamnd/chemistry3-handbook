@@ -2490,7 +2490,7 @@ volumes:
     shelf: T
     level: undergraduate
     year: 2
-    budget: 420
+    budget: 634
     prerequisites: [P2, F1]
     math3: []
     phys3: []

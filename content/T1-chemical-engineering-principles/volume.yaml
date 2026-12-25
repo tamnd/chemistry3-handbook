@@ -5,7 +5,7 @@ description: >-
 slug: chemical-engineering-principles
 level: undergraduate
 year: 2
-budget: 420                      # the number of the catalogue; the plan counts 514 and gets a new number from the built Chapters 1 and 3 (plan, Section 2.3)
+budget: 634                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 540, front and back matter 36, index 2, solutions 56
 prerequisites: [P2, F1]
 math3: []
 phys3: []
