@@ -51,7 +51,7 @@ This is light of 956 nm.
 The levels near the border for the carrot dye. Left, the free box. Middle, a box with a floor that goes up and down with the bonds. Right, the measured jump. The filled levels move down and the empty ones up.
 :::
 
-For the dyes of Q1 the box erred by at most a quarter, and it always gave *too much* energy. Here it gives far too little. So something new must be at work in the carrot. What do the dyes of Q1 have that the carrot does not have?
+For the dyes of Q1 the box erred by less than a third, and it always gave *too much* energy. Here it gives far too little. So something new must be at work in the carrot. What do the dyes of Q1 have that the carrot does not have?
 
 ## Bonds that take turns {#sec:cfl-taking-turns}
 
@@ -63,7 +63,7 @@ A dye of Q1 has a nitrogen at each end and one charge. You can draw the double b
 
 The carrot chain has carbon to its ends. If you move all the double bonds by one place, both ends are left with a lonely electron. This second drawing is bad, and the molecule is not half of it. Its bonds are short, long, short, long.
 
-What does this do to the levels? Look at the two waves in @fig:cfl-alternate. In the chain each wave near the border has about one hump for each bond of the row. The last filled wave has its humps on the *short* bonds. There the electron is close to both nuclei, and its energy goes down. The first empty wave has the same number of humps less one node, and so its humps lie on the *long* bonds. There it is held less well, and its energy goes up. The two levels were close together in the free box. Now they are pushed apart.
+What does this do to the levels? Look at the two waves in @fig:cfl-alternate. The chain of the carrot has 11 short bonds, and its last filled wave has 11 humps, one on each *short* bond. There the electron is close to two nuclei, and its energy goes down. The first empty wave has one hump more. So in the middle of the chain its humps lie on the *long* bonds. There it is held less well, and its energy goes up. The two levels were close together in the free box. Now they are pushed apart.
 
 This push does not get smaller when the chain gets longer. It comes from the difference between a short and a long bond, and each piece of the chain has it. So Kuhn added a second term [@kuhn1949]. With $q$ double bonds, we can write the photon energy as a straight line in $1/q$:
 $$ E(q) \approx E_\infty + \frac{b}{q}. $$ {#eq:cfl-gap-that-stays}
@@ -81,14 +81,14 @@ And how can a chain get to blue? By making the bonds equal. The dyes of Q1 do it
 Chains with the same number of electrons and two kinds of bonds. Measured wavelengths [@kuhn1949; @lakehead2013]. The squares have the computed colour of the light that is left, for one invented width of the bands.
 :::
 
-With 8 electrons, a chain with bonds that take turns has its band at 302 nm. A dye with equal bonds has it at 557 nm. The first substance is clear, and the second one is purple. With 10 electrons the pair is 346 and 650 nm. The number of electrons is the same, and the length is nearly the same. The *pattern of the bonds* makes the difference.
+With 8 electrons, a chain with bonds that take turns has its band at 302 nm. A dye with equal bonds has it at 557 nm. The first substance is clear, and the second one is purple. With 10 electrons the pair is 346 and 650 nm. The number of electrons is the same, and the lengths are similar. The *pattern of the bonds* makes the difference.
 
 ## How far to trust it {#sec:cfl-how-far-to-trust}
 
 What can you foretell for a molecule that you have never seen?
 
 - *The direction is safe.* A longer row shifts the band to the red. A group that brings a lone pair to the end of the row makes the common cloud longer, and it does the same. A twist breaks the row, because the clouds no longer stand side by side, and it shifts the band to the blue.
-- *The size is a guess.* For plain chains the straight line is right to about 0.1 eV, which is 15 nm in the blue. For other molecules look for a relative that has been measured, and start from there.
+- *The size is a guess.* For plain chains the straight line is right to 0.06 eV, which is 9 nm in the blue. For other molecules look for a relative that has been measured, and start from there.
 - *The energy of a jump is not only the gap between two levels.* The electron that has gone up and the place that it has left attract each other, and the other electrons move too. A box knows nothing about it. Q1 goes further.
 
 ::: check chk:cfl-order-the-chains
