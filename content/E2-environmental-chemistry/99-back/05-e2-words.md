@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the place that explains it. The exact definition is there, and it is longer. The last column has the word that we use in Vietnamese. No teacher from Viet Nam has checked this column yet, so a school book may have another word.
+Each line has the plain meaning of a word and the place that explains it. The exact definition is there, and it is longer. The last column has the word that we use in Vietnamese. Nobody from a school in Viet Nam has checked this column yet, so a school book may have another word.
 
 ## Boxes and counting {#sec:e2-words-counting}
 

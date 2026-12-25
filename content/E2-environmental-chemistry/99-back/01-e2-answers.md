@@ -24,7 +24,7 @@ Here are the answers to the twelve questions of @sec:e2-are-you-ready, and one s
 One sentence or two for a chapter is short, and something is missing in each. The section in brackets has the rest.
 
 1. **Where does it go?** The water of the drop was in the air for about nine days, because the air holds 24 mm of it and that much falls in nine days (@sec:wdg-five-times).
-2. **Will it move, will it last?** The DDT in the penguin came through the air and the water. Only a small share of it is in the air at any moment, but it lasts so long that this share can carry it very far, and at the end fat holds it (@sec:mvl-penguin).
+2. **Will it move, will it last?** The DDT in the penguin came through the air and the water. Only a small share of it is in the air at any moment, but it lasts so long that this share can carry it to the ice of the south, and at the end fat holds it (@sec:mvl-penguin).
 3. **The air we have.** There is still methane because its tap is open all the time, and because the radical that takes it away is so rare that the work takes about nine years (@sec:atm-clock).
 4. **The ozone layer.** The numbers in the notebook were right. In the cold of the polar night, ice wakes the chlorine up, and the first light of spring does the rest (@sec:ozn-ice).
 5. **Smog.** London had the smoke of coal under a lid. In Los Angeles sunlight made ozone from clear exhaust, so fewer chimneys could not help (@sec:smg-breaks).
@@ -33,7 +33,7 @@ One sentence or two for a chapter is short, and something is missing in each. Th
 8. **Oxygen, nutrients and dead rivers.** Nobody put a poison into the pond. In a warm, still night everything that lived in the green water breathed, and no light made new oxygen (@sec:bod-day-and-night).
 9. **Clean water.** Clean water is full of ions, and that is no fault. "Clean" says what was measured, how much was found and which limit it is held against (@sec:tap-what-stays).
 10. **Metals.** The form decides. The same gram of mercury can lie in a red stone for millions of years, or it can have a methyl group on it and go with the food from fish to fish (@sec:hgm-forms).
-11. **Pesticides, plastics and persistent molecules.** The leaf has places where an enzyme can take hold, and living things have had the enzymes for a very long time. The bag and the foam have few such places (@sec:pop-tool).
+11. **Pesticides, plastics and persistent molecules.** The leaf has places where an enzyme can take hold, and living things have had the enzymes since long before us. The bag and the foam have few such places (@sec:pop-tool).
 12. **Waste and repair.** Much of the solvent still sits where it ran in, and gives a little to the water each day. A wall of iron does not hold it back, it changes it (@sec:wst-iron).
 13. **Measuring a trace.** Both laboratories told the truth, because 0.8 lies below 1. "Not detected" is a sentence about an instrument (@sec:trc-sentence).
 14. **Risk and decision.** Both mayors can be right, because the number is the same and the towns weigh it against different things (@sec:jdg-ledger).

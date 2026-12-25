@@ -7,7 +7,7 @@ Chapter 1 is for everybody. It has the box, the tap and the drain, and all other
 ## Four ways through the book {#sec:e2-four-ways}
 
 ::: figure fig:e2-chapter-graph {fig=e2-00-chapter-graph width=1}
-The chapters, and which one leans on which. An arrow means that the later chapter uses a law or a number of the earlier one. Below stand four ways through the book.
+The chapters, and which one leans on which. An arrow means that the later chapter uses a law or a result of the earlier one. Below stand four ways through the book.
 :::
 
 - **The whole book** goes from 1 to 14. We think that one chapter takes about a week. Nobody has measured this.

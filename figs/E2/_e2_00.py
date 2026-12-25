@@ -6,7 +6,27 @@ The things are read from the lab blocks of the chapters, so the picture of the k
 import re
 from pathlib import Path
 
-from _e2_02 import AIR, BACK, COMPUTED, FILL, FINE, FULL, GREY, INK, LIFE, SOIL, STUFF, WATER, card, drop, figure, page, sign, tint, words
+from _e2_02 import (
+    AIR,
+    BACK,
+    COMPUTED,
+    FILL,
+    FINE,
+    FULL,
+    GREY,
+    INK,
+    LIFE,
+    SOIL,
+    STUFF,
+    WATER,
+    card,
+    drop,
+    figure,
+    page,
+    sign,
+    tint,
+    words,
+)
 from _e2_ideas import link, point
 
 CONTENT = Path(__file__).resolve().parents[2] / "content" / "E2-environmental-chemistry"
