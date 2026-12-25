@@ -1733,7 +1733,7 @@
     vi: tổng trở điện hoá
   forms:
     en: [impedance of an electrode]
-  home: P7/11-listening-to-an-electrode
+  home: P7/11-listening-to-an-electrode/01-a-small-wave
   prerequisites: [double-layer-capacitance, butler-volmer-equation]
 - id: pourbaix-diagram
   term:
@@ -1741,7 +1741,7 @@
     vi: giản đồ Pourbaix
   forms:
     en: [Pourbaix diagrams]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/02-a-map-line-by-line
   prerequisites: [nernst-equation, ph]
 - id: mixed-potential
   term:
@@ -1749,7 +1749,7 @@
     vi: thế hỗn hợp
   forms:
     en: [mixed potentials]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/01-two-reactions-one-voltage
   prerequisites: [tafel-equation, corrosion]
 - id: fuel-cell
   term:
@@ -1757,7 +1757,7 @@
     vi: pin nhiên liệu
   forms:
     en: [fuel cells]
-  home: P7/13-boxes-of-charge
+  home: P7/13-boxes-of-charge/03-a-cell-that-is-fed
   prerequisites: [galvanic-cell, overpotential]
 - id: absolute-electrode-potential
   term:
