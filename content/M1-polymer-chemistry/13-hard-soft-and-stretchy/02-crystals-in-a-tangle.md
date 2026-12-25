@@ -99,7 +99,7 @@ The two sorts of polyethylene on the scale of the density, with the share of cry
 
 ## Why milky? {#sec:hrd-why-milky}
 
-Hold a yoghurt cup without print against the light. Many are clear or were clear before somebody added a white powder. A canister of polyethylene is milky without any powder. Why?
+Hold a clear plastic cup against the light, and then an empty milk bottle of polyethylene without colour. Through the cup you can read a page. The bottle lets light through too, but it is milky, and nobody added a white powder. Why?
 
 Light bends at a border between two parts in which it has two speeds. The crystals are denser than the tangle, so each plate is such a border. The plates are much thinner than a wave of light. But they grow in groups, from one point to all sides, and these round groups are 1 to 100 micrometres large. This is as large as a wave of light or larger, so the light is thrown to all sides, as in a fog.
 
@@ -109,7 +109,7 @@ Light in three plastics. Left: a glass without crystals lets the light through. 
 
 The rule has an exception, and a drink bottle is the exception. It has crystals and is clear. Its wall was pulled in two directions while it was above $T_\mathrm{g}$, and the crystals that formed are small. They are smaller than a wave of light, so the light does not notice them. Let the same PET cool slowly, and it turns white.
 
-So "clear" means either *no crystals* or *only small ones*. From a look alone you cannot decide which.
+So "clear" means either *no crystals* or *only small ones*. From a look you cannot decide which.
 
 ::: figure fig:hrd-check-share {fig=m1-13-check-share width=0.95}
 The volume of one gram for four samples of polypropylene, K, L, M and N. The two ends of the scale are the pure tangle and the pure crystal.

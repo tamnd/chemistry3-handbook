@@ -1,0 +1,16 @@
+key: striker2026
+type: article
+authors: ["Balázs Striker", "Alexander R. Craze", "Kam C. Poon", "Thomas M. McGuire", "Kristian L. Mears", "Charlotte K. Williams"]
+title: "Effects of Molecular Weight Distribution on the Thermal-Mechanical Performance and Recycling of CO2-Derived Poly(cyclopentene carbonate)"
+journal: "Macromolecules"
+year: 2026
+volume: "59"
+number: "2"
+pages: "793-801"
+doi: 10.1021/acs.macromol.5c03136
+url: "https://doi.org/10.1021/acs.macromol.5c03136"
+accessed: 2026-12-25
+open: true
+note: "Licence CC BY 4.0. Read at Europe PMC (PMC12854764). The number averages and glass transitions of four samples, and the work that breaks mixtures of long and short chains."
+uses:
+  M1/13: "The glass transition against the length of the chain, and the strength of mixtures with short chains."

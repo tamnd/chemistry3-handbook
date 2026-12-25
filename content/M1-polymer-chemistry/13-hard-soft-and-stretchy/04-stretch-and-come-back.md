@@ -2,11 +2,11 @@
 title: Stretch and come back
 ---
 
-A soft tangle gives way. This alone makes a thick liquid and not a rubber band. Something must tell the chains where they were.
+A soft tangle gives way. With nothing else it is a thick liquid and no rubber band. Something must tell the chains where they were.
 
 ## Coils and knots {#sec:hrd-coils-and-knots}
 
-Look at one chain in a soft tangle. It is not straight. Each bond can turn, and the chain takes a new crooked shape again and again. There are very few straight shapes and a huge number of crooked ones, so at a random moment you find a coil. Take a rubber chain of 300,000 g/mol. Stretched out it would be about 2 micrometres long, and as a coil its two ends are only some tens of nanometres apart.
+Look at one chain in a soft tangle. It is not straight. Each bond can turn, and the chain takes a new crooked shape again and again. There are only a few straight shapes and a huge number of crooked ones, so at a random moment you find a coil. Take a rubber chain of 300,000 g/mol. Stretched out it would be about 2 micrometres long, and as a coil its two ends are only some tens of nanometres apart.
 
 If you take the two ends and move them away from each other, the coil opens. If you let go, the turning of the bonds makes it crooked again. No bond was made longer. The chain comes back because crooked shapes are so many. This is a force that comes from counting and not from bonds, and Volume M4 turns it into an equation.
 

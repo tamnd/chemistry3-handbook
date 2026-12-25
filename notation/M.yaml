@@ -299,3 +299,51 @@ symbols:
     concept: semicrystalline-polymer
     volume: M1/13-hard-soft-and-stretchy
     local: false
+  - latex: \rho
+    macro: ""
+    meaning: "density of a piece of plastic, printed in g/cm³"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: \rho_\mathrm{c}
+    macro: ""
+    meaning: "density of the crystals of a polymer without any tangle"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: \rho_\mathrm{a}
+    macro: ""
+    meaning: "density of the tangle of a polymer without any crystal"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: w_\mathrm{c}
+    macro: ""
+    meaning: "share of the mass of a piece that is crystal"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: \varphi
+    macro: ""
+    meaning: "share of the volume of a piece that is crystal, in one problem"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: T_\infty
+    macro: ""
+    meaning: "glass transition temperature of endless chains"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: K
+    macro: ""
+    meaning: "constant of the Flory-Fox equation, °C·kg/mol; no equilibrium constant"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: m
+    macro: ""
+    meaning: "mass of a piece, in one derivation"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true

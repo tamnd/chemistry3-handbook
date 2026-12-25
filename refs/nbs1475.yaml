@@ -1,0 +1,14 @@
+key: nbs1475
+type: report
+authors: ["C. A. J. Hoeve", "H. L. Wagner", "J. E. Brown", "R. G. Christensen", "L. J. Frolen", "J. R. Maurey", "G. S. Ross", "P. H. Verdier", "S. S. Chang"]
+title: "Certificate, Standard Reference Material 1475: Linear Polyethylene (Whole Polymer)"
+publisher: "National Bureau of Standards"
+number: "8 December 1978"
+year: 1978
+url: "https://tsapps.nist.gov/srmext/certificates/archives/1475.pdf"
+accessed: 2026-12-24
+open: true
+note: "The three averages, the table of 57 lines, the light scattering value, the methyl groups. A revision of the certificates of 1969 and 1971. The table is in data/M1/srm-1475. A work of the government of the United States."
+uses:
+  M1/03: "The two numbers of the label, the measured distribution of the data lab, and the count of the methyl groups."
+  M1/13: "The two densities of the same sample, and the densities of the pure crystal and the pure tangle."

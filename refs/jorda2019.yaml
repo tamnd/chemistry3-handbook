@@ -1,0 +1,16 @@
+key: jorda2019
+type: article
+authors: ["Maria Jorda", "Sergi Montava-Jorda", "Rafael Balart", "Diego Lascano", "Nestor Montanes", "Luis Quiles-Carrillo"]
+title: "Functionalization of Partially Bio-Based Poly(Ethylene Terephthalate) by Blending with Fully Bio-Based Poly(Amide) 10,10 and a Glycidyl Methacrylate-Based Compatibilizer"
+journal: "Polymers"
+year: 2019
+volume: "11"
+number: "8"
+pages: "1331"
+doi: 10.3390/polym11081331
+url: "https://doi.org/10.3390/polym11081331"
+accessed: 2026-12-25
+open: true
+note: "Licence CC BY 4.0. The row of the PET without anything added: the three temperatures and the two heats of the second heating, the heat of 140.1 J/g for a pure crystal, and the fall of the stiffness at the transition."
+uses:
+  M1/13: "The numbers of the heat-flow curve of PET and of its example. The line is drawn by us."

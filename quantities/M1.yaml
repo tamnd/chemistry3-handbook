@@ -152,3 +152,43 @@
   dim: Θ
   unit: K
   home: M1/13-hard-soft-and-stretchy
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \rho_\mathrm{c}
+  name: density of the pure crystal
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \rho_\mathrm{a}
+  name: density of the pure tangle
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: w_\mathrm{c}
+  name: share of the mass that is crystal
+  dim: 1
+  unit: 1
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \varphi
+  name: share of the volume that is crystal
+  dim: 1
+  unit: 1
+  home: M1/13-hard-soft-and-stretchy
+- symbol: T_\infty
+  name: glass transition temperature of endless chains
+  dim: Θ
+  unit: K
+  home: M1/13-hard-soft-and-stretchy
+- symbol: K
+  name: strength of the chain ends in the glass transition
+  dim: Θ M N^-1
+  unit: K kg/mol
+  home: M1/13-hard-soft-and-stretchy
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: M1/13-hard-soft-and-stretchy
