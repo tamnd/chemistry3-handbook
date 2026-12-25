@@ -94,7 +94,7 @@ Do not be too proud of the third row. Two springs were made from two lines, so t
 Go back to the two balls. In @fig:nmd-slide you make the middle spring stronger. The two dances move apart. But only one of them moves. When the balls swing in step, the middle spring always keeps its length, so it does nothing. When they swing against each other, it is stretched and pressed, and this dance becomes faster.
 
 ::: figure fig:nmd-slide {fig=p5-06-strength-of-the-coupling width=1 interactive=strength-of-the-coupling}
-Two equal balls on equal springs. To the right the middle spring gets stronger. Without a middle spring both dances have one frequency. The curves are calculated. In the moving picture you choose the strength and see both balls.
+Two equal balls on equal springs. To the right the middle spring gets stronger. Without a middle spring both dances have one frequency. The curves are calculated. In the moving picture you choose the strength, pull out one ball and see both.
 :::
 
 This is the reason for the two lines of water. Two bonds that are equal and strangers to each other would have *one* line. The distance between the two lines tells you how much they feel each other.
