@@ -15,9 +15,9 @@ H = 3.0
 def moves_on(c):
     page(c, FULL, H)
     name = "polystyrene-end-and-thiol"
-    d, at = scheme(c, name, 1, 0.45, 5.65, bond=0.8, rest=(1,), group=(42,), glow=(3,))
+    d, at = scheme(c, name, 1, 0.45, 5.5, bond=0.8, rest=(1,), group=(42,), glow=(3,))
     x = way(c, d.box[2] + 0.45, 6.0, 0.9)
-    e, to = scheme(c, name, 2, x + 0.45, 5.65, bond=0.8, rest=(1,), group=(42,), glow=(41,))
+    e, to = scheme(c, name, 2, x + 0.45, 5.5, bond=0.8, rest=(1,), group=(42,), glow=(41,))
     words(c, to(4)[0] + 1.0, to(4)[1] - 0.9, "dead", "mutedtext", "right")
     words(c, 0.3, 7.3, "The electron moves to the sulfur atom.", pos="right")
     c.segment((0.2, 3.75), (13.4, 3.75), color="light", width=0.8)
