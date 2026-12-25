@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-apparent-km-line from figs/B1/b1-09-apparent-km-line.py, function draw; fig:inh-line -->
-<metadata id="m3-figure">{"name": "b1-09-apparent-km-line", "source": "figs/B1/b1-09-apparent-km-line.py", "function": "draw", "labels": ["fig:inh-line"], "sha256": "ec01191d436907e74afeb3d0b8c5b860298e698bd23a8b337eed0f0ae6765c6d", "kind": "graph", "alt": "The apparent K M in mmol/L against the amount of a product in mmol/L. Two straight lines start at 16.7. The one for fructose reaches the dashed line at 33.4 above 58.8, the one for glucose above 91."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-apparent-km-line", "source": "figs/B1/b1-09-apparent-km-line.py", "function": "draw", "labels": ["fig:inh-line"], "sha256": "a5861f29072c1dfc8a99766d5a59c5125df1db3fef132358bb26cb16917b7810", "kind": "graph", "alt": "The apparent K M in mmol/L against the amount of a product in mmol/L. Two straight lines start at 16.7. The one for fructose reaches the dashed line at 33.4 above 58.8, the one for glucose above 91."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

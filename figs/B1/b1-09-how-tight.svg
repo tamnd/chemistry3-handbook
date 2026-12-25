@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b1-09-how-tight from figs/B1/b1-09-how-tight.py, function draw; fig:inh-tight -->
-<metadata id="m3-figure">{"name": "b1-09-how-tight", "source": "figs/B1/b1-09-how-tight.py", "function": "draw", "labels": ["fig:inh-tight"], "sha256": "86c475e1e3ecde9462cae2e37ac72907e4bae8852c2013fce731f0a2c032bb92", "kind": "graph", "alt": "A scale of factors of ten from 1 nmol/L to 0.1 mol/L with three rows. Invertase: circle at 16.7 mmol/L, square for fructose at 58.8 mmol/L. Triose phosphate isomerase: circle at 0.25 mmol/L, square for phosphoglycolate at 0.055 mmol/L. HMG-CoA reductase: circle at 0.014 mmol/L, bar for statins from 2 to 250 nmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-how-tight", "source": "figs/B1/b1-09-how-tight.py", "function": "draw", "labels": ["fig:inh-tight"], "sha256": "238cdab76ec7fad67f746325ffc43cf22eb7de8311f13fff40351aa6fb28817e", "kind": "graph", "alt": "A scale of factors of ten from 1 nmol/L to 0.1 mol/L with three rows. Invertase: circle at 16.7 mmol/L, square for fructose at 58.8 mmol/L. Triose phosphate isomerase: circle at 0.25 mmol/L, square for phosphoglycolate at 0.055 mmol/L. HMG-CoA reductase: circle at 0.014 mmol/L, bar for statins from 2 to 250 nmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

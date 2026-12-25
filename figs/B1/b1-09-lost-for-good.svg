@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-lost-for-good from figs/B1/b1-09-lost-for-good.py, function draw; fig:inh-lost -->
-<metadata id="m3-figure">{"name": "b1-09-lost-for-good", "source": "figs/B1/b1-09-lost-for-good.py", "function": "draw", "labels": ["fig:inh-lost"], "sha256": "6b893cfd215c8f10bbab0b4f6d3ab26021f4c3f771458528abd5ef5170bedd55", "kind": "graph", "alt": "The rate as a share of the full rate against time from 0 to 40 minutes. The brake that comes and goes sets the rate to 0.3 at once and back to 1 at 20 minutes. The brake that makes a bond pulls it down along a curve to 0.14 at 20 minutes, and there it stays."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-lost-for-good", "source": "figs/B1/b1-09-lost-for-good.py", "function": "draw", "labels": ["fig:inh-lost"], "sha256": "ce32b1333a30344e7e3d8a60823e5a1f99b58a8a029ba3eaa876372b78570ca5", "kind": "graph", "alt": "The rate as a share of the full rate against time from 0 to 40 minutes. The brake that comes and goes sets the rate to 0.3 at once and back to 1 at 20 minutes. The brake that makes a bond pulls it down along a curve to 0.14 at 20 minutes, and there it stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

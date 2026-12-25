@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-09-check-excess from figs/B1/b1-09-check-excess.py, function draw; fig:inh-check-excess -->
-<metadata id="m3-figure">{"name": "b1-09-check-excess", "source": "figs/B1/b1-09-check-excess.py", "function": "draw", "labels": ["fig:inh-check-excess"], "sha256": "f57a8214b575c2b3529196d9825f00d267fa9005389a7926d025bbed8628167a", "kind": "graph", "alt": "A ratio from 0 to 1 against the substrate from 0 to 40 times K M. Line 1 is level at 0.40. Line 2 starts at 0.25, crosses line 1 near the left end, and climbs to 0.93."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-check-excess", "source": "figs/B1/b1-09-check-excess.py", "function": "draw", "labels": ["fig:inh-check-excess"], "sha256": "c3cbc327af781204d89438d8770652dcd9f939d81b82e799bcd77e211633b8bc", "kind": "graph", "alt": "A ratio from 0 to 1 against the substrate from 0 to 40 times K M. Line 1 is level at 0.40. Line 2 starts at 0.25, crosses line 1 near the left end, and climbs to 0.93."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

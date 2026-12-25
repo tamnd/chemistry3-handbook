@@ -47,8 +47,8 @@ def draw(c):
             n = (f[0] + 0.12, f[1] - side)
             five(at, bonds, f, n)
             seven = (a[0] - 0.1, a[1] - 1.35)
-            above(c, (n[0] - 0.36, n[1]), "H", 0)
-            c.segment((n[0] - 0.24, n[1]), (n[0] - 0.15, n[1]), color="ink", width=1.3)
+            above(c, (n[0] - 0.5, n[1]), "H", 0)
+            c.segment((n[0] - 0.36, n[1]), (n[0] - 0.16, n[1]), color="ink", width=1.3)
             at |= {"7": (*seven, ""), "7o": (seven[0] - 0.62, seven[1] + 0.2, "O"), "o": (seven[0] + 0.05, 2.45, "O"), "f": (seven[0] + 0.05, 1.4, "")}
             bonds += [("6", "5"), ("6", "7"), ("7", "7o", 2), ("7", "o", 1, WRONG), ("o", "f")]
         molecule(c, at, bonds)

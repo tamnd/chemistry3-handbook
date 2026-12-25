@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.02pt" height="201.48pt" viewBox="0 0 352.02 201.48">
 <!-- figure b1-09-runs-with-brakes from figs/B1/b1-09-runs-with-brakes.py, function draw; fig:inh-runs -->
-<metadata id="m3-figure">{"name": "b1-09-runs-with-brakes", "source": "figs/B1/b1-09-runs-with-brakes.py", "function": "draw", "labels": ["fig:inh-runs"], "sha256": "b03db8147698cd8000fdcedc949769e65c16ebc60e328a2c6b150cc5caa1c49b", "kind": "graph", "alt": "The change of the angle of the light against time for three tubes, measured at half a minute, 10, 20 and 30 minutes. The tube with sucrose alone rises to 1.02 degrees. The two tubes with glucose and with fructose stay below it from the first sample on and end together at 0.81 and 0.80 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-runs-with-brakes", "source": "figs/B1/b1-09-runs-with-brakes.py", "function": "draw", "labels": ["fig:inh-runs"], "sha256": "466ac7d0e45aff9511142b09b7758847c38a6382ce8a94188cfe54acae54775d", "kind": "graph", "alt": "The change of the angle of the light against time for three tubes, measured at half a minute, 10, 20 and 30 minutes. The tube with sucrose alone rises to 1.02 degrees. The two tubes with glucose and with fructose stay below it from the first sample on and end together at 0.81 and 0.80 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

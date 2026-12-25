@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-09-penicillin-ring from figs/B1/b1-09-penicillin-ring.py, function draw; fig:inh-ring -->
-<metadata id="m3-figure">{"name": "b1-09-penicillin-ring", "source": "figs/B1/b1-09-penicillin-ring.py", "function": "draw", "labels": ["fig:inh-ring"], "sha256": "36bf7c84edf05bcd9437dc27aef7fbaf4660efdbf600a7f9ebbe81e76a2574e7", "kind": "structure", "alt": "Left, a chain from R through C=O, NH, a carbon with CH3, C=O, a red bond to NH, a carbon with CH3, and an acid group COO minus. Right, penicillin: R, C=O, NH, and then a ring of four with a C=O group and a red bond to the nitrogen. A ring of five with a sulfur atom and two CH3 groups shares the nitrogen, and it carries the acid group COO minus."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-penicillin-ring", "source": "figs/B1/b1-09-penicillin-ring.py", "function": "draw", "labels": ["fig:inh-ring"], "sha256": "c4700d84a3d357a7776e3e8fcab16d1c8df64397e80031325d6fe9ee273c8762", "kind": "structure", "alt": "Left, a chain from R through C=O, NH, a carbon with CH3, C=O, a red bond to NH, a carbon with CH3, and an acid group COO minus. Right, penicillin: R, C=O, NH, and then a ring of four with a C=O group and a red bond to the nitrogen. A ring of five with a sulfur atom and two CH3 groups shares the nitrogen, and it carries the acid group COO minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

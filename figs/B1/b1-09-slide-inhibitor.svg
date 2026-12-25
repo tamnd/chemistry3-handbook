@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-slide-inhibitor from figs/B1/b1-09-slide-inhibitor.py, function draw; fig:inh-slide -->
-<metadata id="m3-figure">{"name": "b1-09-slide-inhibitor", "source": "figs/B1/b1-09-slide-inhibitor.py", "function": "draw", "labels": ["fig:inh-slide"], "sha256": "8a3c5654b7cfb62d68900f502a2d3e9535115746de9c2a4b103bfcf1a8958b23", "kind": "graph", "alt": "Two graphs of the rate against the substrate, up to 20 times K M. Left, brake on the same seat: the two curves with the brake at 1 and at 4 times K I climb towards the dashed curve without it. Right, brake on another seat: the two curves end at a half and at a fifth of the dashed one."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-slide-inhibitor", "source": "figs/B1/b1-09-slide-inhibitor.py", "function": "draw", "labels": ["fig:inh-slide"], "sha256": "bb2661835dbcf7f41987bf6ea2973b42ec020fc3648d8c122ed99d34f350125b", "kind": "graph", "alt": "Two graphs of the rate against the substrate, up to 20 times K M. Left, brake on the same seat: the two curves with the brake at 1 and at 4 times K I climb towards the dashed curve without it. Right, brake on another seat: the two curves end at a half and at a fifth of the dashed one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -268,11 +268,11 @@
 <use xlink:href="#glyph-2-1" x="177.938" y="76.659"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-14" x="165.85" y="53.032"/>
-<use xlink:href="#glyph-0-15" x="170.692" y="53.032"/>
+<use xlink:href="#glyph-0-14" x="165.85" y="50.321"/>
+<use xlink:href="#glyph-0-15" x="170.692" y="50.321"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-17" x="177.429" y="53.032"/>
+<use xlink:href="#glyph-0-17" x="177.429" y="50.321"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="206.855" y="176.536"/>
@@ -421,10 +421,10 @@
 <use xlink:href="#glyph-2-1" x="355.297" y="147.388"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-14" x="343.208" y="53.032"/>
-<use xlink:href="#glyph-0-15" x="348.051" y="53.032"/>
+<use xlink:href="#glyph-0-14" x="343.208" y="50.321"/>
+<use xlink:href="#glyph-0-15" x="348.051" y="50.321"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-17" x="354.788" y="53.032"/>
+<use xlink:href="#glyph-0-17" x="354.788" y="50.321"/>
 </g>
 </svg>

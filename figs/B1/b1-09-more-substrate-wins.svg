@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-09-more-substrate-wins from figs/B1/b1-09-more-substrate-wins.py, function draw; fig:inh-more-wins -->
-<metadata id="m3-figure">{"name": "b1-09-more-substrate-wins", "source": "figs/B1/b1-09-more-substrate-wins.py", "function": "draw", "labels": ["fig:inh-more-wins"], "sha256": "2fb8cdea4a81e162b08ee23d945587525c2de2e181ec83f2bdbc3b7ba0db9d4c", "kind": "graph", "alt": "Three curves of the rate against the amount of substrate, up to 30 times K M. All rise towards the same dashed line at the top. The dots at half of the height lie at 1, 3 and 6 on the lower axis, for no brake, a brake at 2 times and a brake at 5 times its K I."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-more-substrate-wins", "source": "figs/B1/b1-09-more-substrate-wins.py", "function": "draw", "labels": ["fig:inh-more-wins"], "sha256": "4bb0972fc205c1168208ebd89e95a3f0c4664d9ee619375ae916701293461524", "kind": "graph", "alt": "Three curves of the rate against the amount of substrate, up to 30 times K M. All rise towards the same dashed line at the top. The dots at half of the height lie at 1, 3 and 6 on the lower axis, for no brake, a brake at 2 times and a brake at 5 times its K I."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

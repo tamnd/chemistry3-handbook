@@ -26,4 +26,4 @@ def draw(c):
             px, py = at(20, law(20, i))
             say(c, (px, py), ("1", "4")[i == 4] + r" $K_\mathrm{I}$", "right", BRAKE)
         px, py = at(20, same(20))
-        say(c, (px, py + 0.15), "no I", "right", FREE)
+        say(c, (px, py + 0.25), "no I", "right", FREE)

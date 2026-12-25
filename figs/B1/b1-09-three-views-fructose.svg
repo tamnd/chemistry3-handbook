@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b1-09-three-views-fructose from figs/B1/b1-09-three-views-fructose.py, function draw; fig:inh-three-views -->
-<metadata id="m3-figure">{"name": "b1-09-three-views-fructose", "source": "figs/B1/b1-09-three-views-fructose.py", "function": "draw", "labels": ["fig:inh-three-views"], "sha256": "88e25c5227bc0bccda050d1bf7aec11de75ee0c4eec13dbbb337ef46ff5b0d3f", "kind": "three-views", "alt": "Three views. Left, two curves of the sugar that has been split against time; the one with fructose stays below. Middle, an enzyme with a five-sided fructose in its pocket and a sucrose that stays outside. Right, two curves of the rate against the substrate that go to the same height, the lower one with a larger K M, and the law with the bracket one plus I over K I."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-three-views-fructose", "source": "figs/B1/b1-09-three-views-fructose.py", "function": "draw", "labels": ["fig:inh-three-views"], "sha256": "c4922f95aedd02faa110f7e053b233c8d0b4da00ffb1317ce37aba758d9caad5", "kind": "three-views", "alt": "Three views. Left, two curves of the sugar that has been split against time; the one with fructose stays below. Middle, an enzyme with a five-sided fructose in its pocket and a sucrose that stays outside. Right, two curves of the rate against the substrate that go to the same height, the lower one with a larger K M, and the law with the bracket one plus I over K I."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

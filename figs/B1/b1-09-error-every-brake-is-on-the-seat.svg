@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-error-every-brake-is-on-the-seat from figs/B1/b1-09-error-every-brake-is-on-the-seat.py, function draw; fig:inh-error-seat -->
-<metadata id="m3-figure">{"name": "b1-09-error-every-brake-is-on-the-seat", "source": "figs/B1/b1-09-error-every-brake-is-on-the-seat.py", "function": "draw", "labels": ["fig:inh-error-seat"], "sha256": "d1470a8cc9c32116b2e256840cc76f0797cdd9749e20e8823cad2b7150e0028d", "kind": "drawing", "alt": "Left, with a red cross: three enzymes with an orange brake in each pocket, and one dot. Right, with a green hook: two curves of the rate meet at the first dot. At the second dot the one of the same seat has gone up to 0.86 and the one of another seat stands at 0.38. Beside each curve its enzyme."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-error-every-brake-is-on-the-seat", "source": "figs/B1/b1-09-error-every-brake-is-on-the-seat.py", "function": "draw", "labels": ["fig:inh-error-seat"], "sha256": "f9689cbb5c3ec887466214c8f19ba9a56e2c4c25586238e0d76fce1e3b37d505", "kind": "drawing", "alt": "Left, with a red cross: three enzymes with an orange brake in each pocket, and one dot. Right, with a green hook: two curves of the rate meet at the first dot. At the second dot the one of the same seat has gone up to 0.86 and the one of another seat stands at 0.38. Beside each curve its enzyme."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

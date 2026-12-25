@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b1-09-field-three-brakes from figs/B1/b1-09-field-three-brakes.py, function draw; fig:inh-three-kinds -->
-<metadata id="m3-figure">{"name": "b1-09-field-three-brakes", "source": "figs/B1/b1-09-field-three-brakes.py", "function": "draw", "labels": ["fig:inh-three-kinds"], "sha256": "f262f4d2a10b556291ce44dea56d9380818949f82c9a08915ff756b280ea99d3", "kind": "drawing", "alt": "Three panels. a, an orange rod goes into the pocket of a round enzyme and out again, and a violet substrate waits outside. b, an orange wedge goes into a notch at the back and out again, while the substrate sits in the pocket. c, an orange rod is tied to the pocket by a black line, and the arrow goes one way only."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-field-three-brakes", "source": "figs/B1/b1-09-field-three-brakes.py", "function": "draw", "labels": ["fig:inh-three-kinds"], "sha256": "12a9252fae605cfb3f8903755a4ffeb62bd1b328a52d8f2d3da6debf2caacf94", "kind": "drawing", "alt": "Three panels. a, an orange rod goes into the pocket of a round enzyme and out again, and a violet substrate waits outside. b, an orange wedge goes into a notch at the back and out again, while the substrate sits in the pocket. c, an orange rod is tied to the pocket by a black line, and the arrow goes one way only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

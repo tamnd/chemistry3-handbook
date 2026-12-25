@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-09-acetyl-moves from figs/B1/b1-09-acetyl-moves.py, function draw; fig:inh-acetyl -->
-<metadata id="m3-figure">{"name": "b1-09-acetyl-moves", "source": "figs/B1/b1-09-acetyl-moves.py", "function": "draw", "labels": ["fig:inh-acetyl"], "sha256": "4d097856a2f8defe45a716687d22a5c2c7afd86661f0a7d044cb41477f02ec05", "kind": "mechanism", "alt": "Three drawings. Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group of aspirin, and a second one from the double bond to its oxygen. Middle, this carbon has four partners: O minus, CH3, the oxygen of the ring and the oxygen of the serine. Two arrows show how the double bond comes back and the bond to the ring opens. Right, the acetyl group sits on the serine, and the ring has an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-acetyl-moves", "source": "figs/B1/b1-09-acetyl-moves.py", "function": "draw", "labels": ["fig:inh-acetyl"], "sha256": "01dbeed0c678fce4b1ffab495dbc55e26cfe8d0c0854d56e48d45a29f765e17e", "kind": "mechanism", "alt": "Three drawings. Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group of aspirin, and a second one from the double bond to its oxygen. Middle, this carbon has four partners: O minus, CH3, the oxygen of the ring and the oxygen of the serine. Two arrows show how the double bond comes back and the bond to the ring opens. Right, the acetyl group sits on the serine, and the ring has an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,8 +120,8 @@
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 45.81 -57.89 L 57.49 -62.84 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 65.74 -66.96 L 78.89 -74.55 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 87.11 -78.72 L 98.99 -83.94 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 84.11 -72.26 L 84.11 -59.78 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 81.67 -72.26 L 81.67 -59.78 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.425" stroke="#c2410c" stroke-miterlimit="10" d="M 84.11 -72.26 L 84.11 -59.78 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.425" stroke="#c2410c" stroke-miterlimit="10" d="M 81.67 -72.26 L 81.67 -59.78 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 82.88 -131.61 L 82.88 -151.4 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 87.22 -126.99 L 91.02 -126.99 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="#1d4ed8" d="M 73.54 123.8 C 73.54 123.28 73.12 122.86 72.61 122.86 C 72.09 122.86 71.67 123.28 71.67 123.8 C 71.67 124.31 72.09 124.73 72.61 124.73 C 73.12 124.73 73.54 124.31 73.54 123.8 Z M 73.54 123.8 "/>
@@ -148,8 +148,8 @@
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 206.22 -119.42 L 206.22 -151.4 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 206.22 -86.88 L 206.22 -110.18 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 210.56 -114.81 L 214.36 -114.81 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 211.64 -62.76 L 210.7 -62.99 L 209.8 -63.21 L 209 -63.47 L 208.24 -63.75 L 207.58 -64.06 L 206.99 -64.38 L 206.45 -64.72 L 206 -65.08 L 205.63 -65.48 L 205.31 -65.88 L 205.09 -66.3 L 204.92 -66.73 L 204.83 -67.21 L 204.83 -67.69 L 204.89 -68.17 L 205.01 -68.71 L 205.23 -69.25 L 205.49 -69.82 L 205.83 -70.38 L 206.25 -70.98 L 206.76 -71.6 L 207.33 -72.26 L 207.95 -72.91 L 206.2 -71.23 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="#1d4ed8" stroke-width="0.953" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.719, 0.691, 0.691, -0.719, 198.301, 72.036)"/>
+<path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 218.7 -62.76 L 217.79 -62.68 L 216.94 -62.62 L 216.15 -62.62 L 215.38 -62.68 L 214.64 -62.76 L 213.96 -62.9 L 213.31 -63.07 L 212.71 -63.27 L 212.18 -63.53 L 211.64 -63.84 L 211.18 -64.18 L 210.76 -64.58 L 210.36 -65 L 210.02 -65.45 L 209.71 -65.99 L 209.46 -66.53 L 209.26 -67.13 L 209.09 -67.78 L 208.95 -68.46 L 208.86 -69.19 L 208.83 -69.96 L 208.8 -70.75 L 208.86 -71.6 L 208.62 -69.12 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="#1d4ed8" stroke-width="0.953" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.093, 0.993, 0.993, -0.093, 202.12, 69.255)"/>
 <path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 195.93 -79.03 L 196.16 -77.96 L 196.33 -76.93 L 196.44 -75.97 L 196.5 -75.03 L 196.5 -74.12 L 196.44 -73.25 L 196.36 -72.42 L 196.19 -71.63 L 195.96 -70.87 L 195.68 -70.16 L 195.34 -69.48 L 194.97 -68.85 L 194.52 -68.23 L 194.01 -67.66 L 193.44 -67.15 L 192.84 -66.67 L 192.16 -66.22 L 191.43 -65.79 L 190.66 -65.43 L 189.81 -65.08 L 188.93 -64.77 L 187.97 -64.52 L 186.95 -64.29 L 189.26 -64.67 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="#1d4ed8" stroke-width="0.953" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(-0.984, -0.159, -0.159, 0.984, 185.224, 67.396)"/>
 <path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 123 -91.76 L 134.13 -91.76 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
@@ -161,8 +161,8 @@
 <g clip-path="url(#clip-4)">
 <path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 333.79 -111.23 L 345.69 -116.48 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 </g>
-<path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 330.81 -104.77 L 330.81 -92.3 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="2.202" stroke="#c2410c" stroke-miterlimit="10" d="M 328.37 -104.77 L 328.37 -92.3 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.425" stroke="#c2410c" stroke-miterlimit="10" d="M 330.81 -104.77 L 330.81 -92.3 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.425" stroke="#c2410c" stroke-miterlimit="10" d="M 328.37 -104.77 L 328.37 -92.3 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 329.59 -113.98 L 329.59 -127.81 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 329.59 -137.03 L 329.59 -151.4 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 292.51 -57.89 L 280.77 -51.11 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>

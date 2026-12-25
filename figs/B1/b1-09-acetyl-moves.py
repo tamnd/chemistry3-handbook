@@ -47,7 +47,7 @@ def draw(c):
             bent(c, (cx + 0.1, cy + 0.42), (cx + 0.24, cy + 0.82), -0.22, ELECTRONS, 1.3)
         if k == 1:
             c.text((o[0] + 0.17, o[1] + 0.24), r"\footnotesize $+$", color="ink")
-            bent(c, (cx + 0.2, cy + 0.72), (cx + 0.09, cy + 0.32), -0.2, ELECTRONS, 1.3)
+            bent(c, (cx + 0.46, cy + 0.72), (cx + 0.1, cy + 0.36), -0.16, ELECTRONS, 1.3)
             bent(c, (cx - 0.38, cy + 0.12), (x + 2.0, 4.62), -0.18, ELECTRONS, 1.3)
         if k == 2:
             molecule(c, {"c": (cx, cy, "C"), "me": (cx + 0.75, cy - 0.33, "CH3"), "up": (cx, cy + 0.8, "O"), "s": (*o, "O"), "f": foot}, [("c", "me", 1, BRAKE), ("c", "up", 2, BRAKE), ("c", "s"), ("s", "f")], {"c": BRAKE, "me": BRAKE, "up": BRAKE})

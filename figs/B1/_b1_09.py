@@ -124,13 +124,20 @@ def crystal(c, parts, marks=(), r=0.13, width=2.2):
             c.circle(p, w, fill=ink, color="white", width=0.6)
 
 
+def view(name, rows, middle, ligand):
+    """The side chains of an extract, turned by `rows`, in Å with `middle` = (residue, atoms) at the origin: [(residue, number, atom, element, x, y, z)]."""
+    all_ = [a for a in atoms(name) if a[1] in ligand[:1] and (a[1] != "OAS" or a[3] not in BACKBONE) or a[1] not in ligand and a[3] not in BACKBONE]
+    o = np.mean([a[5] for a in all_ if a[1] == middle[0] and a[3] in middle[1]], axis=0)
+    return [(a[1], a[2], a[3], a[4], *(round(float(q), 2) + 0.0 for q in np.array(rows) @ (a[5] - o))) for a in all_]
+
+
 def molecule(c, at, bonds, colours=None, width=1.3):
     """A molecule on paper. at: {name: (x, y, letters or "", True when the letters go to the left)}. bonds: [(name, name, order, colour or None, middle of the
     ring or None)], where the last ones may be left out. colours: {name: colour of the letters}."""
     for a, b, *more in bonds:
         order, ink, middle = [*more, *(1, None, None)[len(more):]]
         cut = tuple(CUT if at[k][2] else 0.0 for k in (a, b))
-        bond(c, at[a][:2], at[b][:2], order, cut, ink or "ink", width if not ink else 1.7 * width, middle)
+        bond(c, at[a][:2], at[b][:2], order, cut, ink or "ink", width if not ink else (1.7 if order == 1 else 1.1) * width, middle)
     for name, (x, y, word, *left) in at.items():
         if word:
             write(c, (x, y), word, bool(left and left[0]), (colours or {}).get(name, "ink"))

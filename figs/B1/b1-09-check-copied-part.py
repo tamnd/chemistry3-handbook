@@ -5,7 +5,7 @@ from _b1_08 import say
 from _b1_09 import BRAKE, SUBSTRATE, molecule
 from chb.figlib import FULL, figure
 
-SX, SY = 0.62, 0.36
+SX, SY = 0.57, 0.36
 
 
 @figure("b1-09-check-copied-part", size=(FULL, 2.2), kind="structure",
@@ -24,7 +24,7 @@ def draw(c):
             at |= {"2o": (p[3][0], p[3][1] + 0.72, "OH"), "1": (*p[4], ""), "1o": (p[4][0] + SX, p[4][1] + SY, "O" if k == 0 else "O-"), "1h": (p[4][0], p[4][1] - 0.7, "H")}
             bonds += [("2", "2o"), ("2", "1", 1 if k == 0 else 2), ("1", "1o", 2 if k == 0 else 1), ("1", "1h")]
             if k == 0:
-                at["2h"] = (p[3][0] + 0.52, p[3][1] + 0.5, "H")
+                at["2h"] = (p[3][0] + 0.64, p[3][1] + 0.3, "H")
                 bonds.append(("2", "2h", 1))
         else:
             at |= {"2o": (p[3][0], p[3][1] + 0.72, "O"), "1o": (p[4][0], p[4][1], "O-")}

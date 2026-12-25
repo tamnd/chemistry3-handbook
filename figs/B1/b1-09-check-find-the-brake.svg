@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.25pt" height="183.11pt" viewBox="0 0 359.25 183.11">
 <!-- figure b1-09-check-find-the-brake from figs/B1/b1-09-check-find-the-brake.py, function draw; fig:inh-check-find -->
-<metadata id="m3-figure">{"name": "b1-09-check-find-the-brake", "source": "figs/B1/b1-09-check-find-the-brake.py", "function": "draw", "labels": ["fig:inh-check-find"], "sha256": "d57af05364984ce300e172bbeb6d24285abac12af5592366f900e3dcf1487857", "kind": "graph", "alt": "Product against time for four tubes, straight lines from zero. Tube 1 with nothing added and tube 2 with substance Q lie on one line. Tube 3 with substance R and tube 4 with half of the enzyme lie on one line with half of the slope."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-check-find-the-brake", "source": "figs/B1/b1-09-check-find-the-brake.py", "function": "draw", "labels": ["fig:inh-check-find"], "sha256": "77762d8165231e846cf47853acfc5d44cc87cd45a6bbc7e1e1deed59782feb68", "kind": "graph", "alt": "Product against time for four tubes, straight lines from zero. Tube 1 with nothing added and tube 2 with substance Q lie on one line. Tube 3 with substance R and tube 4 with half of the enzyme lie on one line with half of the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
