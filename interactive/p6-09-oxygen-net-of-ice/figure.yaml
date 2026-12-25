@@ -1,0 +1,55 @@
+# P6, chapter 9. The net of the oxygen atoms in ice Ih, 27 atoms around a blue one, with no hydrogen atoms. The places are those of
+# data/F1/cod-1538173-ice, made rounder: a = 4.506 and c = 7.346 angstrom. The still picture is figs/P6/p6-09-oxygen-net-of-ice.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 1 the net, 2 the four lines of the blue atom, 3 to 14 its rings", vi: "Xem: 1 mạng, 2 bốn đoạn nối của nguyên tử xanh lam, 3 đến 14 các vòng của nó"}
+    min: 1
+    max: 14
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: -6
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 12
+readout:
+  - key: near
+    label: {en: "Neighbours of the blue atom", vi: "Số láng giềng của nguyên tử xanh lam"}
+    unit: ""
+    digits: 0
+  - key: rings
+    label: {en: "Rings of six lines through it", vi: "Số vòng sáu đoạn nối đi qua nó"}
+    unit: ""
+    digits: 0
+  - key: lines
+    label: {en: "Thick lines now", vi: "Số đoạn nối đang tô đậm"}
+    unit: ""
+    digits: 0
+say:
+  net:
+    en: "Only oxygen atoms. Look for one that has four lines. The atoms at the edge miss some of theirs."
+    vi: "Chỉ có nguyên tử oxygen. Hãy tìm một nguyên tử có bốn đoạn nối. Các nguyên tử ở rìa bị thiếu vài đoạn."
+  four:
+    en: "The four lines of the blue atom. They point to the corners of a tetrahedron."
+    vi: "Bốn đoạn nối của nguyên tử xanh lam. Chúng chỉ về các đỉnh của một tứ diện."
+  ring:
+    en: "One of the smallest closed ways through the net. It always has six lines, never three, four or five."
+    vi: "Một trong những đường khép kín ngắn nhất trong mạng. Nó luôn có sáu đoạn nối, không bao giờ ba, bốn hay năm."
+# Counted by a separate search in Python: no ring of 3, 4 or 5 lines, and 12 rings of 6 lines through the blue atom.
+checks:
+  - in: {show: 1, turn: -6, tilt: 12}
+    out: {near: 4, rings: 12, lines: 0, say: net}
+  - in: {show: 2, turn: -6, tilt: 12}
+    out: {near: 4, rings: 12, lines: 4, say: four}
+  - in: {show: 3, turn: -6, tilt: 12}
+    out: {near: 4, rings: 12, lines: 6, say: ring}
+  - in: {show: 14, turn: 90, tilt: 90}
+    out: {near: 4, rings: 12, lines: 6, say: ring}

@@ -52,6 +52,6 @@ Do your own work first. These are our products, with the place from the left wal
 
 **What the numbers say.** With the zero in the middle you see the reason for each result. For 1 to 2 both sides push in the same direction. For 1 to 3 each strip on the left has a partner on the right with the opposite sign. No strip is zero, and the sum is. The door is closed because the two halves cancel, and not because nothing is there.
 
-**If your numbers differ.** If the sum for 1 to 2 comes out near +1.25, you have lost the minus signs of the right half. If the sum for 1 to 3 is not near zero, look at the signs of state 3 between 0.35 and 0.65.
+**If your numbers differ.** If the sum for 1 to 2 comes out near +4.29, you have lost the minus signs of the right half. If it is near +1.25, you have added up the left half only. If the sum for 1 to 3 is not near zero, look at the signs of state 3 between 0.35 and 0.65.
 
 **Change one thing.** Do the sum for 2 to 3 with the zero in the middle. Half of the strips are enough, if you know what the other half does. Compare with @exr:jmp-two-to-three.

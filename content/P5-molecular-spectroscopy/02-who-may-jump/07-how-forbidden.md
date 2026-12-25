@@ -45,7 +45,7 @@ The logarithms are −16.99, −19.12 and −21.34 for carbon monoxide, and −1
 
 *Four steps.* A straight line through the last two points gives 2.8 × 10⁻²⁴ cm for carbon monoxide and 8.7 × 10⁻²⁴ cm for hydrogen chloride. The lists have 1.64 × 10⁻²⁴ and 4.43 × 10⁻²⁴. So the forecast is too high by a factor of about two in both cases. The price rises a little with each step.
 
-**What the numbers say.** For a perfect spring with a straight dipole the second, third and fourth points would not be on your paper at all. In the real bonds a step more costs a factor of 100 or 200. This is steep, and it is regular. A forbidden band is not an accident. It says how far the bond is from a perfect spring, and how far its dipole is from a straight line.
+**What the numbers say.** For a perfect spring with a straight dipole the second, third and fourth points would not be on your paper at all. In the real bonds a step more costs a factor between 40 and 300. This is steep, and it is regular. A forbidden band is not an accident. It says how far the bond is from a perfect spring, and how far its dipole is from a straight line.
 
 **What the numbers do not say.** They do not say which of the two is guilty. The spring and the dipole can both open the door, and in the area they come together. Chapter 4 has the tools for the spring. The numbers also do not tell you what is measured and what is computed. The authors of the lists fitted a curve to measured lines, and took from this curve the lines that nobody has measured.
 

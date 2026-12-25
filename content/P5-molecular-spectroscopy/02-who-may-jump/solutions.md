@@ -35,7 +35,7 @@ In A the mean place moves, because the cloud goes from the left to the right. In
 1. It breaks "a shaking bond needs a dipole that changes". The door is opened by the neighbours.
 2. It breaks the rule of the spin. The door is opened by spin and orbit, the sixth way.
 3. It breaks the rule of even and odd. A shake opens the door. In the cold the ion shakes less, and it is paler.
-4. It breaks the rule of even and odd for the dipole. The magnetic field of the light opens the door, and the atom has the time to wait.
+4. It breaks two rules: the rule of even and odd for the dipole, and the rule of the spin. The magnetic field of the light opens the first door. Spin and orbit open the second. And the atom has the time to wait.
 :::
 
 ## First steps
@@ -82,7 +82,7 @@ In A the mean place moves, because the cloud goes from the left to the right. In
 :::
 
 ::: solution exr:jmp-why-weak
-- *(a)* @fig:jmp-areas shows the way for other pairs. The product for 1 to 4 has five pieces: a minus at each wall, two pieces with plus, and nearly nothing at the middle, where the place is zero.
+- *(a)* @fig:jmp-areas shows the way for other pairs. The product for 1 to 4 has four pieces: a minus at each wall, and two pieces with plus between them. The two in the middle touch zero where the place is zero.
 - *(b)* Both halves have the same sign in total, so they do not cancel each other. But inside each half plus and minus cancel nearly.
 - *(c)* Still weaker, because the pieces are smaller and there are more of them. The formula gives $8 \cdot 6/(\pi^2 \cdot 35^2) = 0.0040$.
 - *(d)* "... the better the pieces of the product cancel, and the weaker is the line." A jump goes best to a neighbour.
@@ -111,7 +111,7 @@ In A the mean place moves, because the cloud goes from the left to the right. In
 ::: solution exr:jmp-line-with-a-long-way
 - *(a)* The area is 135 times smaller, so the tube must be 135 times as long if the lines are equally wide: 1.35 m. In a thin gas the lines are wider at a larger wavenumber, about twice as wide here. Then the middle is lower by two, and the way is 2.7 m. "One to three metres" is a good answer.
 - *(b)* $\qty{1}{cm}/(1.3\times10^{-9}) = 7.7\times10^8$ cm, or 7700 km. This is a little more than the radius of the Earth.
-- *(c)* Yes. For 1.35 m the light goes to and fro once in a box of 1 m, and part of a second time. Real instruments let the light go to and fro many thousand times.
+- *(c)* Yes. In a box of 1 m the light goes across once and a third of the way back for 1.35 m. For 2.7 m it goes to and fro once and most of the way across again. Real instruments let the light go to and fro many thousand times.
 :::
 
 ::: solution exr:jmp-the-odd-twin

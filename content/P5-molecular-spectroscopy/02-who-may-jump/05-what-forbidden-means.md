@@ -77,7 +77,7 @@ A calcium atom has two electrons outside. From its lowest state, a singlet, it c
 So the spin holds its rule to one part in 22,000 in calcium. In a heavier atom, with a stronger charge in the middle, it holds less well.
 
 ::: check chk:jmp-which-door
-For each line, say which rule it breaks and which of the five ways opens the door. The spin and the orbit are a sixth way.
+For each line, say which rule it breaks and which of the five ways opens the door. The spin and the orbit are a sixth way. One of the lines breaks two rules.
 
 1. Dense, cold nitrogen gas absorbs near 2330 cm⁻¹. Thin nitrogen does not.
 2. A calcium atom goes from a singlet to a triplet with light of 657.3 nm.
