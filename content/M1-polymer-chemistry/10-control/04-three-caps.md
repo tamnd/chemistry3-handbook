@@ -16,7 +16,7 @@ The end of a polystyrene chain with the nitroxide TEMPO as its cap. The bond bet
 
 The first cap is itself a radical, but a lazy one. In a nitroxide the single electron sits on an oxygen atom and a nitrogen atom together, and bulky groups stand on both sides. It does not join with its own kind, it does not add to styrene, and it can lie in a bottle. (TEMPO burns the skin and the eyes, and it harms life in water [@pubchem2026].) But with the hasty end of a chain it makes a bond, and this C$-$O bond is so weak that it opens again when it is warm enough (@fig:ctl-nitroxide) [@wikipedianitroxidemediated2026].
 
-Michael Georges and his colleagues at Xerox in Canada published this in 1993, with styrene [@georges1993]. The title of the paper promises "narrow molecular weight resins by a free-radical polymerization process". For many readers this was a contradiction in itself.
+Michael Georges and three colleagues published this in 1993, with styrene [@georges1993]. The title of the paper promises "narrow molecular weight resins by a free-radical polymerization process". For many readers this was a contradiction in itself.
 
 This is the cap of @sec:ctl-extra in its pure form. Nothing else is in the pattern: chain, cap, and one weak bond.
 
@@ -28,7 +28,7 @@ A bromine atom goes from the end of a chain to a copper ion and comes back. One 
 
 A bond between carbon and bromine is too strong to open by itself at a mild warmth. But a metal ion that likes to give away one electron can pull the bromine atom off. Copper is such a metal. It has the oxidation number +1 before and +2 after (@def:ele-oxidation-number), and on the way back it takes the old number again (@fig:ctl-halogen). So the copper ion is a catalyst for both directions, and it decides how many chains are awake. (Copper(I) bromide is harmful when it is swallowed, it damages the eyes, and it is a poison for life in water [@pubchem2026].)
 
-In 1995 two groups found this independently, the one of Mitsuo Sawamoto in Japan with ruthenium and the one of Krzysztof Matyjaszewski in Pittsburgh with copper [@wikipediaatrp2026; @wang1995]. Its strength is the choice: many monomers, and nearly any molecule with a loose bromine atom can be the start of a chain, also a big one or a surface. Its weakness is the metal. It must be taken out of the product, and this is tedious.
+In 1995 two groups found this independently, the one of Mitsuo Sawamoto with ruthenium and the one of Krzysztof Matyjaszewski with copper [@wikipediaatrp2026; @wang1995]. Its strength is the choice: many monomers, and nearly any molecule with a loose bromine atom can be the start of a chain, also a big one or a surface. Its weakness is the metal. It must be taken out of the product, and this is tedious.
 
 ## A relay with sulfur {#sec:ctl-relay}
 
@@ -72,7 +72,7 @@ Look at the Đ. The law of equal age wants 1.007 for the first sample. They foun
 And look at the ratio. It is not scattered around 1. It *falls*, step by step, as the chains become longer. Such a tilt always has a reason, and there is more than one candidate (@fig:ctl-why-below).
 
 ::: figure fig:ctl-why-below {fig=m1-10-why-below-the-line width=1}
-What two reasons would do. If each starter molecule made as many chains as it can, the points would lie on the lower line, and the longest chains would lose the most. If the column read each mass a tenth too low, all of them would lose the same share. Computed.
+What two reasons would do. If each starter molecule made as many chains as it can, the points would lie on the lower line, and the longest chains would lose the most. If the column read each mass a tenth too low, all of them would lose the same share. Computed, the first with the constants of Chapter 7.
 :::
 
 *Chains from the starter.* The four samples had the same amount of starter, and the first one had the least agent. So there the extra chains weigh most. This reason gives the tilt.
