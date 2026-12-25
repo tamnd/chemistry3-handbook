@@ -13,7 +13,7 @@ def pocket(c, x, y, spots):
 
 
 def end(c, x, y, words, ink):
-    c.circle((x, y), 0.3, fill=tint(ink, 0.8), color=ink, width=1.1)
+    c.circle((x, y), 0.38 if words == "acid" else 0.3, fill=tint(ink, 0.8), color=ink, width=1.1)
     say(c, x, y, words, color=ink, size=SMALL)
 
 

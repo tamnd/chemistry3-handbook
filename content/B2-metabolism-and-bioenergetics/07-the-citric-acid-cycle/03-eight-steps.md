@@ -12,7 +12,7 @@ The **citric acid cycle** is a closed path of eight reactions. In each turn an a
 
 It has other names: the *tricarboxylic acid cycle*, because citrate has three carboxylates, and the *Krebs cycle*. In our cells it runs in the matrix, the inner room of the mitochondrion [@wikipediacitricacidcycle2026].
 
-::: figure fig:cit-stations {fig=b2-07-eight-stations width=1 interactive=walk-the-circle}
+::: figure fig:cit-stations {fig=b2-07-eight-stations width=1 interactive=walk-the-eight-steps}
 The eight stations. The number on each arrow is the number of the step. Beside the arrow stands what goes in and what comes out.
 :::
 
@@ -59,6 +59,8 @@ The four books of one turn. Left, one acetyl group and its four full trays. Righ
 
 Now a question with a trap. *Where do the four oxygen atoms of the two $\ce{CO2}$ come from?* Look at the left side of @eq:cit-one-turn. There is no $\ce{O2}$. One came with the acetyl group. Two come from the two molecules of water. The last one comes from the phosphate, which hands one of its oxygen atoms to succinate in step 5. The oxygen that you breathe is nowhere to be seen.
 
+This is a balance over many turns. It does not follow a single atom. The two $\ce{CO2}$ of one turn are old carboxylates of oxaloacetate, and they take their old oxygen atoms along. The new ones stay in the circle and leave later.
+
 ## The step that goes uphill {#sec:cit-uphill}
 
 Look at step 8. Malate gives two electrons to NAD⁺. The potentials of Chapter 4 say something alarming: −0.17 V for oxaloacetate and malate, −0.32 V for NAD⁺ and NADH. Malate holds its electrons *more* tightly than NADH does. Filling this tray costs Gibbs energy.
@@ -71,7 +73,7 @@ $$ \Delta G^{\circ\prime} = -2 \times 96.485 \times (-0.32 - (-0.17)) = +28.9\ \
 At 25 °C the constant of this balance is $e^{-28.95/2.479} = 8.5 \times 10^{-6}$. Suppose that a mitochondrion holds 1 mmol/L malate and eight NAD⁺ for each NADH. Then
 $$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = 6.8 \times 10^{-5}\ \mathrm{mmol/L} = 0.07\ \mathrm{\mu mol/L}. $$
 
-*What this means:* for each oxaloacetate there are about 15,000 molecules of malate. (The table belongs to 25 °C, and a mitochondrion of ours is at 37 °C. That moves the numbers a little and the story not at all.) If step 1 waited for more, the circle would stand still.
+*What this means:* for each oxaloacetate there are about 15,000 molecules of malate. (The table belongs to 25 °C, and a mitochondrion of ours is at 37 °C. That moves the numbers a little. The pH moves them more: the table belongs to pH 7, and step 8 gives off an H⁺. At pH 8 there would be ten times as much oxaloacetate, still less than 1 µmol/L.) If step 1 waited for more, the circle would stand still.
 :::
 
 ::: figure fig:cit-hard-step {fig=b2-07-hard-step-is-pulled width=1}

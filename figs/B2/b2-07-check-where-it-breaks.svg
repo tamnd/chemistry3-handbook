@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure b2-07-check-where-it-breaks from figs/B2/b2-07-check-where-it-breaks.py, function draw; fig:cit-check-break -->
-<metadata id="m3-figure">{"name": "b2-07-check-where-it-breaks", "source": "figs/B2/b2-07-check-where-it-breaks.py", "function": "draw", "labels": ["fig:cit-check-break"], "sha256": "93cd71e3bde2b991bff7ca584696f033b2cdaece95a5094aa7f4cd44d9156b4d", "kind": "structure", "alt": "Four ions of five carbon atoms, each with a carboxylate at its right end. One: a plain chain. Two: a C=O two atoms away from the carbon atom of the carboxylate. Three: a C=O right beside the carboxylate. Four: an OH in the place of the C=O of ion two."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-check-where-it-breaks", "source": "figs/B2/b2-07-check-where-it-breaks.py", "function": "draw", "labels": ["fig:cit-check-break"], "sha256": "fa2795714e11f11eb6b09df08cf07636f94197b7449bf20cbf76ffaf6058d2b2", "kind": "structure", "alt": "Four ions of five carbon atoms, each with a carboxylate at its right end. One: a plain chain. Two: a C=O two atoms away from the carbon atom of the carboxylate. Three: a C=O right beside the carboxylate. Four: an OH in the place of the C=O of ion two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

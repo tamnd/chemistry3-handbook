@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b2-07-eight-electrons from figs/B2/b2-07-eight-electrons.py, function draw; fig:cit-electrons -->
-<metadata id="m3-figure">{"name": "b2-07-eight-electrons", "source": "figs/B2/b2-07-eight-electrons.py", "function": "draw", "labels": ["fig:cit-electrons"], "sha256": "96c04eeb59b2271faa4b3603a2c3dbfcec2b6572e386605309021663e8eae7f6", "kind": "graph", "alt": "Left, an acetyl group and four full trays, three round ones NADH and one square one FADH2, with two dots each: eight electrons. Right, the table of the four books: carbon 2 in the acetyl group and 2 in carbon dioxide, electrons 8 and 8 on four trays, phosphate 1 in water and 1 on GTP, Gibbs energy: the fall goes into the trays and GTP."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-eight-electrons", "source": "figs/B2/b2-07-eight-electrons.py", "function": "draw", "labels": ["fig:cit-electrons"], "sha256": "09da782d1764a642f8fa4e02579c6ce669b3d8087d6d424ea305c06256a4ae3d", "kind": "graph", "alt": "Left, an acetyl group and four full trays, three round ones NADH and one square one FADH2, with two dots each: eight electrons. Right, the table of the four books: carbon 2 in the acetyl group and 2 in carbon dioxide, electrons 8 and 8 on four trays, phosphate 1 in water and 1 on GTP, Gibbs energy: the fall goes into the trays and GTP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ def draw(c):
         x0, y0 = 6.8 * (k % 2), 3.25 * (1 - k // 2)
         c.rounded_rect(x0 + 0.1, y0 + 0.1, x0 + 6.5, y0 + 3.05, 0.12, color="#D5D9DE", width=0.8)
         say(c, x0 + 0.4, y0 + 2.7, t)
-        X, Y, R = x0 + (4.9 if way == 1 else 1.7 if way == 0 else 3.3), y0 + 1.45, 0.8
+        X, Y, R = x0 + (4.9 if way == 1 else 1.7 if way == 0 else 3.7), y0 + 1.45, 0.8
         for j in range(3):
             road(c, X, Y, R, 90 - 120 * j, -15 - 120 * j, width=1.5)
         if way == 1:
@@ -27,7 +27,7 @@ def draw(c):
             say(c, X, Y, first, size=SMALL)
             say(c, x0 + 3.65, Y, second, "right")
         else:
-            c.arrow((x0 + 1.95, Y + 0.6), (X - 0.65, Y + 0.6), width=1.6)
-            say(c, x0 + 1.85, Y + 0.6, first, "left")
-            c.arrow((X + 0.65, Y + 0.6), (x0 + 4.9, Y + 0.6), width=1.6)
-            say(c, x0 + 5.5, Y + 0.6, second)
+            c.arrow((x0 + 2.25, Y + 0.6), (X - 0.65, Y + 0.6), width=1.6)
+            say(c, x0 + 2.15, Y + 0.6, first, "left")
+            c.arrow((X + 0.65, Y + 0.6), (x0 + 5.1, Y + 0.6), width=1.6)
+            say(c, x0 + 5.65, Y + 0.6, second)

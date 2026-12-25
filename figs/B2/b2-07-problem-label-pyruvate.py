@@ -10,7 +10,7 @@ H = 1.75
 def draw(c):
     page(c, FULL, H)
     d = mol(c, "pyruvate", 3.2, 2.3, bond=1.05)
-    for n, t, dx, dy in ((4, "1", -0.35, -0.4), (2, "2", 0.35, 0.42), (1, "3", 0.42, -0.1)):
+    for n, t, dx, dy in ((4, "1", 0, -0.45), (2, "2", 0.42, -0.2), (1, "3", 0.42, -0.1)):
         ring(c, d.atom(n), 0.17, LABEL, 1.2)
         p = d.atom(n)
         say(c, p[0] + dx, p[1] + dy, t, color=LABEL)

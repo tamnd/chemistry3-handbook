@@ -2,7 +2,7 @@
 
 import math
 
-from _b2_07 import FULL, GREY, PHOSPHATE, SULFUR, figure, lines, mol, page, ring, say, thick, tint
+from _b2_07 import FULL, GREY, PHOSPHATE, SULFUR, figure, lines, mol, page, ring, say, tint
 
 H = 1.95
 
@@ -28,7 +28,8 @@ def draw(c):
     x1, y1 = d.atom(1)
     n = 60
     c.path([(5.6 + (x1 - 5.6) * k / n, y + (y1 - y) * k / n + 0.32 * math.sin(6 * math.pi * k / n) * min(1, k / 8, (n - k) / 8)) for k in range(n + 1)], width=1.6)
-    thick(c, d, 6, 7, SULFUR, 2.4)
+    p, q = d.atom(6), d.atom(7)
+    c.segment(tuple(p + 0.05 * (q - p)), tuple(q - 0.3 * (q - p)), color=SULFUR, width=2.4)
     ring(c, d.atom(7) + (0.12, 0), 0.42, SULFUR, 1.5)
     for a, b, t in ((0.3, 5.6, "held by the enzyme"), (5.9, 9.0, "a bendy arm"), (12.2, 13.1, "")):
         if t:

@@ -10,7 +10,7 @@ Chapter 5 ended with pyruvate, a piece of sugar with three carbon atoms. One of 
 
 So burn them. Two carbon atoms, some oxygen, two molecules of $\ce{CO2}$. What could be simpler?
 
-No cell does it. A cell takes the two carbon atoms and hangs them on a molecule with four others. Then it walks around in eight steps, moves an OH from here to there, puts water in, takes electrons out, and at the end it has the four carbon atoms back. Your cells do this without a pause, and so do those of the bird outside your window.
+No animal does it, and no plant. A cell of theirs takes the two carbon atoms and hangs them on a molecule with four others. Then it walks around in eight steps, moves an OH from here to there, puts water in, takes electrons out, and at the end it has the four carbon atoms back. Your cells do this without a pause, and so do those of the bird outside your window.
 
 Why the detour? Is it a clumsy accident, or is there a wall in the straight way? In this chapter you will find the wall. It is one bond, and you already know the rule that keeps it closed.
 

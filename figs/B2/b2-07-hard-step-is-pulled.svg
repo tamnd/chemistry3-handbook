@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-07-hard-step-is-pulled from figs/B2/b2-07-hard-step-is-pulled.py, function draw; fig:cit-hard-step -->
-<metadata id="m3-figure">{"name": "b2-07-hard-step-is-pulled", "source": "figs/B2/b2-07-hard-step-is-pulled.py", "function": "draw", "labels": ["fig:cit-hard-step"], "sha256": "29eb97aba320a5fb9c58cab99e781650ace0432730868b7e507f6b1503ded2ee", "kind": "energy-profile", "alt": "Two pictures of levels on one scale of Gibbs energy. Left, everything at the standard state: malate at zero, oxaloacetate 29 kilojoule per mole higher, a wall, and citrate 2 below zero. Right, with 0.07 micromole per litre of oxaloacetate: malate and oxaloacetate at one level, and citrate 13 below them."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-hard-step-is-pulled", "source": "figs/B2/b2-07-hard-step-is-pulled.py", "function": "draw", "labels": ["fig:cit-hard-step"], "sha256": "77e73dd28976be41f7fbe09db00dad9b3ab8fc8afdfb1ce44d0b35d6693f1466", "kind": "energy-profile", "alt": "Two pictures of levels on one scale of Gibbs energy. Left, everything at the standard state: malate at zero, oxaloacetate 29 kilojoule per mole higher, a wall, and citrate 2 below zero. Right, with 0.07 micromole per litre of oxaloacetate: malate and oxaloacetate at one level, and citrate 13 below them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

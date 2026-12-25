@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure b2-07-where-it-can-break from figs/B2/b2-07-where-it-can-break.py, function draw; fig:cit-where-break -->
-<metadata id="m3-figure">{"name": "b2-07-where-it-can-break", "source": "figs/B2/b2-07-where-it-can-break.py", "function": "draw", "labels": ["fig:cit-where-break"], "sha256": "2deb7c59a31735ad74a3e1679c34ea5001f8542ea04439b7cf884ff5553fed9f", "kind": "structure", "alt": "Three ions, each with a thick bond to its carboxylate. Acetate: the pair would stay on a bare CH3, a cross. Then an ion with a C=O two atoms away from the carboxylate: an arrow takes the pair to the next bond, and a second one takes the pair of the C=O to oxygen, a tick. Pyruvate: the C=O stands right beside the carboxylate, so a helper is needed."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-where-it-can-break", "source": "figs/B2/b2-07-where-it-can-break.py", "function": "draw", "labels": ["fig:cit-where-break"], "sha256": "af58f9e8711adc731f9b542e43c09f46a1fe29d7d221cfc65eccecc13f30f292", "kind": "structure", "alt": "Three ions, each with a thick bond to its carboxylate. Acetate: the pair would stay on a bare CH3, a cross. Then an ion with a C=O two atoms away from the carboxylate: an arrow takes the pair to the next bond, and a second one takes the pair of the C=O to oxygen, a tick. Pyruvate: the C=O stands right beside the carboxylate, so a helper is needed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

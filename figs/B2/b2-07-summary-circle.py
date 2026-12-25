@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-summary. Five pictures for the five ideas of the chapter."""
 
-from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, mol, page, polar, road, say, thick, tray
+from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, mol, page, polar, road, say, tray
 
 H = 3.3
 X, Y, R = 6.73, 3.9, 1.5
@@ -25,7 +25,8 @@ def draw(c):
         say(c, x + 0.2, y + (h if y > 1 else 1.75) - 0.32, t, "right", "mutedtext", SMALL)
     # the handle
     d = mol(c, "s-methyl-ethanethioate", 2.4, 6.45, bond=0.75, coa=5)
-    thick(c, d, 2, 4, SULFUR, 2.8)
+    p, q = d.atom(2), d.atom(4)
+    c.segment(tuple(p + 0.05 * (q - p)), tuple(q - 0.3 * (q - p)), color=SULFUR, width=2.8)
     # the join
     y = 6.5
     for k in range(2):
@@ -41,8 +42,8 @@ def draw(c):
     say(c, 12.75, 3.7, "GTP")
     say(c, 11.05, 2.7, r"no $\mathrm{O_2}$", size=SMALL)
     # the label
-    for k, (t, m, a) in enumerate((("turn", "1", ""), ("", "2", ""), ("", "3", ""), ("", "4", ""))):
-        say(c, 6.55 + 0.75 * k, 1.2, m, size=SMALL)
+    for k in range(4):
+        say(c, 6.55 + 0.75 * k, 1.2, f"{k + 1}", size=SMALL)
         say(c, 6.55 + 0.75 * k, 0.78, ("1000", "1000", "500", "250")[k], color=LABEL, size=SMALL)
         say(c, 6.55 + 0.75 * k, 0.38, ("1000", "0", "0", "0")[k], color="#1D4ED8", size=SMALL)
     say(c, 5.95, 0.78, "methyl", "left", LABEL, SMALL)
@@ -53,4 +54,4 @@ def draw(c):
         p, q = polar(2.4, 3.45, 0.65, a), polar(2.4, 3.45, 1.15, a)
         c.path([p, q], width=1.1, color="#B45309", arrow="->")
     c.path([(0.9, 2.75), polar(2.4, 3.45, 0.68, 205)], color=ACCENT, width=1.8, dash="dashed", arrow="->")
-    say(c, 3.3, 2.75, "fill it with four", size=SMALL)
+    say(c, 3.3, 2.42, "fill it with four", size=SMALL)

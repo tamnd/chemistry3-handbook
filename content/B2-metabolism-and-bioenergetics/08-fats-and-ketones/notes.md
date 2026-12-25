@@ -28,7 +28,7 @@ title: Notes
 
 ## What the pictures leave out
 
-A fat must first lose its three chains. Enzymes with water do this in the fat cell, and a protein of the blood carries the free chains to the other organs. In act 1 the electrons go from FAD over two more proteins into the inner membrane. Act 2 gives only one of two mirror forms, the L form, and act 3 takes only this one. The 3-hydroxybutyrate of the liver is the other form, D, so the two are not the same molecule (@fig:ket-travellers). Very long chains are first shortened in another small room of the cell, the peroxisome [@wikipediabetaoxidation2026]. Acetoacetate is made by way of a molecule with six carbon atoms.
+A fat must first lose its three chains. Enzymes with water do this in the fat cell, and a protein of the blood carries the free chains to the other organs. In act 1 the electrons go from FAD over two more proteins into the inner membrane. Act 2 gives only one of two mirror forms, the L form, and act 3 takes only this one. The 3-hydroxybutyrate of the liver is the other form, D, so the two are not the same molecule (@fig:ket-travellers). Chains that are too long for the mitochondrion are first shortened in another small room of the cell, the peroxisome [@wikipediabetaoxidation2026]. Acetoacetate is made by way of a molecule with six carbon atoms.
 
 ## One open question
 

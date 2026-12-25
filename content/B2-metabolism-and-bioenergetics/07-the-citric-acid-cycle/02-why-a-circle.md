@@ -16,6 +16,8 @@ The same question put to three molecules: where does the pair go when $\ce{CO2}$
 
 Now look at acetate in @fig:cit-where-break. When its carboxylate leaves, the pair stays on a bare $\ce{CH3}$. There is no other atom, no C=O, nothing. *This is the wall.* The two carbon atoms are not hard to burn because there is so little in them. They are hard to burn because there is no room between them for a place where a pair could wait.
 
+The rule says only that the pair needs *some* place. A few bacteria that live without oxygen have found another one, in an enzyme with nickel. It takes the acetyl group apart directly, and they turn acetate into $\ce{CO2}$ without our circle [@wikipediawoodljungdahl2026; @wikipediaacetylcoasynthase2026]. Your cells have no such enzyme. For them the wall is a wall.
+
 What would you do? You cannot change the rule. But you can change the molecule. Hang the two carbon atoms on something larger, build a C=O at the right distance, let the $\ce{CO2}$ go, and then get your larger thing back.
 
 That is the whole idea of the citric acid cycle. It is a circle because the larger thing must come back. A cell has too little of it to use it up.
@@ -25,7 +27,7 @@ That is the whole idea of the citric acid cycle. It is a circle because the larg
 The larger thing is *oxaloacetate*. It has four carbon atoms, and one of them is a C=O that is hungry for a pair. Acetyl coenzyme A is the giver. You have the second gift of sulfur in your pocket: it lets a base take an H⁺ from its $\ce{CH3}$.
 
 ::: figure fig:cit-two-on-four {fig=b2-07-two-on-four width=1}
-Two carbon atoms join four. First a base of the enzyme takes an H⁺ of the $\ce{CH3}$. Then the pair attacks the C=O of oxaloacetate. At last water comes and coenzyme A leaves. The new bond is the thick one.
+Two carbon atoms join four. First a base of the enzyme takes an H⁺ of the $\ce{CH3}$. Then the pair attacks the C=O of oxaloacetate. At last water comes and coenzyme A leaves. The new bond is the thick one. (The histidine is left out. So you see O⁻ at the two places where it gives an H⁺ and the text says OH.)
 :::
 
 Follow the arrows in @fig:cit-two-on-four with your finger.

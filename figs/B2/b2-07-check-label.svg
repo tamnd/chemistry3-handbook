@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-07-check-label from figs/B2/b2-07-check-label.py, function draw; fig:cit-check-label -->
-<metadata id="m3-figure">{"name": "b2-07-check-label", "source": "figs/B2/b2-07-check-label.py", "function": "draw", "labels": ["fig:cit-check-label"], "sha256": "4329438cf9d40bb27115d34220aa0cbd505ebd17d8610131d1c441c682d4edd8", "kind": "graph", "alt": "Three curves of the share in percent against the number of turns from 0 to 10. A is at 100 at turn 0 and at 0 from turn 1. B is at 100 up to turn 1 and at 0 from turn 2. C is at 100 up to turn 2 and then falls to one half in each turn, to less than 1 at turn 9."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-check-label", "source": "figs/B2/b2-07-check-label.py", "function": "draw", "labels": ["fig:cit-check-label"], "sha256": "dfca0c3d71f9105f7b3d4a72a3b879d42df3ed7bb3d2901f7a86860fddfe764c", "kind": "graph", "alt": "Three curves of the share in percent against the number of turns from 0 to 10. A is at 100 at turn 0 and at 0 from turn 1. B is at 100 up to turn 1 and at 0 from turn 2. C is at 100 up to turn 2 and then falls to one half in each turn, to less than 1 at turn 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,12 +234,12 @@
 <use xlink:href="#glyph-0-16" x="123.785" y="17.833"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="65.406" y="99.102"/>
+<use xlink:href="#glyph-0-21" x="73.041" y="85.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="93.712" y="99.102"/>
+<use xlink:href="#glyph-0-22" x="101.346" y="85.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-23" x="148.936" y="95.567"/>
+<use xlink:href="#glyph-0-23" x="148.936" y="85.019"/>
 </g>
 </svg>

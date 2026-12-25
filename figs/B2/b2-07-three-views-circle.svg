@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-07-three-views-circle from figs/B2/b2-07-three-views-circle.py, function draw; fig:cit-three-views -->
-<metadata id="m3-figure">{"name": "b2-07-three-views-circle", "source": "figs/B2/b2-07-three-views-circle.py", "function": "draw", "labels": ["fig:cit-three-views"], "sha256": "92de4bf5ebd1446e47b200b8291ca14a554c802726e96fcb3e17b617efb6f7ba", "kind": "three-views", "alt": "Three panels. Seen: a closed vessel of glass with a gauge whose level climbs, because the tissue takes up oxygen. Molecules: a molecule with two marked and four plain carbon atoms gives two electrons to an empty tray, which is full then. Written: a square of four arrows, with an acetyl group going in and carbon dioxide and full trays coming out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-three-views-circle", "source": "figs/B2/b2-07-three-views-circle.py", "function": "draw", "labels": ["fig:cit-three-views"], "sha256": "ecc06aeb264af20889b762aba367eaf4a47b033a54d32d59cffc2e3b10a5ce40", "kind": "three-views", "alt": "Three panels. Seen: a closed vessel of glass with a gauge whose level climbs, because the tissue takes up oxygen. Molecules: a molecule with two marked and four plain carbon atoms gives two electrons to an empty tray, which is full then. Written: a square of four arrows, with an acetyl group going in and carbon dioxide and full trays coming out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

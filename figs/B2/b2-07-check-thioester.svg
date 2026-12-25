@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure b2-07-check-thioester from figs/B2/b2-07-check-thioester.py, function draw; fig:cit-check-thioester -->
-<metadata id="m3-figure">{"name": "b2-07-check-thioester", "source": "figs/B2/b2-07-check-thioester.py", "function": "draw", "labels": ["fig:cit-check-thioester"], "sha256": "f99a980680b9cf5808973efb4a0db234cc206d610b51f256f00ac24136203c45", "kind": "structure", "alt": "Three structures. A: acetyl coenzyme A, a thioester. B: methyl ethanoate, an ester. C: the ethanoate ion, acetate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-check-thioester", "source": "figs/B2/b2-07-check-thioester.py", "function": "draw", "labels": ["fig:cit-check-thioester"], "sha256": "9e9089103adcd4918d0ba04b80a0f7b8b76a0d8213419487e3fbcd3b9ba2bac3", "kind": "structure", "alt": "Three structures. A: acetyl coenzyme A, a thioester. B: methyl ethanoate, an ester. C: the ethanoate ion, acetate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

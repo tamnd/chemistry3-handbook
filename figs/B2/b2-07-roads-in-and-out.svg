@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.23pt" height="214.54pt" viewBox="0 0 355.23 214.54">
 <!-- figure b2-07-roads-in-and-out from figs/B2/b2-07-roads-in-and-out.py, function draw; fig:cit-roads -->
-<metadata id="m3-figure">{"name": "b2-07-roads-in-and-out", "source": "figs/B2/b2-07-roads-in-and-out.py", "function": "draw", "labels": ["fig:cit-roads"], "sha256": "a7a084529f4b0613f05a51a2ba9a44341e473c41d49570bd7a8878c2fb9a9a03", "kind": "mechanism", "alt": "A ring with four stations. Two thick arrows bring acetyl groups from sugar and from fat to the top. Thin arrows lead out: from citrate to fat, from 2-oxoglutarate to glutamate and other amino acids, from succinyl coenzyme A to haem, and from oxaloacetate to aspartate and glucose. A dashed arrow from pyruvate comes to oxaloacetate and fills the ring."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-roads-in-and-out", "source": "figs/B2/b2-07-roads-in-and-out.py", "function": "draw", "labels": ["fig:cit-roads"], "sha256": "d5b3d902cbf5b924405be67737da8b42b610f9304787e1e09bcbee9e57fa92ad", "kind": "mechanism", "alt": "A ring with four stations. Two thick arrows bring acetyl groups from sugar and from fat to the top. Thin arrows lead out: from citrate to fat, from 2-oxoglutarate to glutamate and other amino acids, from succinyl coenzyme A to haem, and from oxaloacetate to aspartate and glucose. A dashed arrow from pyruvate comes to oxaloacetate and fills the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -166,20 +166,20 @@
 <use xlink:href="#glyph-0-5" x="211.569" y="120.542"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="144.264" y="148.007"/>
-<use xlink:href="#glyph-0-12" x="147.754" y="148.007"/>
-<use xlink:href="#glyph-0-0" x="152.505" y="148.007"/>
-<use xlink:href="#glyph-0-0" x="156.334" y="148.007"/>
-<use xlink:href="#glyph-0-1" x="160.163" y="148.007"/>
-<use xlink:href="#glyph-0-14" x="162.588" y="148.007"/>
-<use xlink:href="#glyph-0-15" x="167.437" y="148.007"/>
-<use xlink:href="#glyph-0-11" x="172.045" y="148.007"/>
-<use xlink:href="#glyph-0-16" x="174.407" y="148.007"/>
-<use xlink:href="#glyph-0-17" x="179.328" y="148.007"/>
-<use xlink:href="#glyph-0-8" x="185.107" y="148.007"/>
+<use xlink:href="#glyph-0-13" x="150.685" y="140.285"/>
+<use xlink:href="#glyph-0-12" x="154.175" y="140.285"/>
+<use xlink:href="#glyph-0-0" x="158.926" y="140.285"/>
+<use xlink:href="#glyph-0-0" x="162.755" y="140.285"/>
+<use xlink:href="#glyph-0-1" x="166.584" y="140.285"/>
+<use xlink:href="#glyph-0-14" x="169.009" y="140.285"/>
+<use xlink:href="#glyph-0-15" x="173.858" y="140.285"/>
+<use xlink:href="#glyph-0-11" x="178.466" y="140.285"/>
+<use xlink:href="#glyph-0-16" x="180.828" y="140.285"/>
+<use xlink:href="#glyph-0-17" x="185.749" y="140.285"/>
+<use xlink:href="#glyph-0-8" x="191.528" y="140.285"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="189.268" y="148.007"/>
+<use xlink:href="#glyph-0-18" x="195.689" y="140.285"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="146.954" y="99.95"/>

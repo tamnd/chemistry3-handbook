@@ -35,9 +35,9 @@ def draw(c):
     say(c, X, 6.9, "sugar")
     down(X, 6.6, 4.85)
     say(c, X + 0.15, 5.75, "a part of it", "right", size=SMALL)
-    for a, b in ((82, 14), (-14, -166), (164, 98)):
+    for a, b in ((82, 14), (-14, -152), (164, 98)):
         road(c, X, Y, R, a, b, width=1.6)
     say(c, X + 1.35, Y + 0.02, "citrate")
-    say(c, X - 1.2, Y + 0.02, "oxalo-")
-    say(c, X - 1.2, Y - 0.4, "acetate")
+    say(c, X - 1.2, Y + 0.05, "oxalo-")
+    say(c, X - 1.2, Y - 0.35, "acetate")
     say(c, X, Y - 2.0, "four-carbon acids")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure b2-07-coenzyme-a-in-parts from figs/B2/b2-07-coenzyme-a-in-parts.py, function draw; fig:cit-coenzyme -->
-<metadata id="m3-figure">{"name": "b2-07-coenzyme-a-in-parts", "source": "figs/B2/b2-07-coenzyme-a-in-parts.py", "function": "draw", "labels": ["fig:cit-coenzyme"], "sha256": "c7d2116caaef4fc7f1d1140b300dd4b7d83d80ca197f104699e0a468bea06024", "kind": "structure", "alt": "Coenzyme A from left to right. A large block, the nucleotide of ATP with one more phosphate: two phosphates in the chain and one at the sugar. Then a wavy line, the bendy arm. Then the end of the molecule as a structure: an amide group, two carbon atoms and the SH. The SH is ringed."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-coenzyme-a-in-parts", "source": "figs/B2/b2-07-coenzyme-a-in-parts.py", "function": "draw", "labels": ["fig:cit-coenzyme"], "sha256": "d6ef1dec37ec670275957d1c45e1602d6d52fcce6b57f11585f15655b6681029", "kind": "structure", "alt": "Coenzyme A from left to right. A large block, the nucleotide of ATP with one more phosphate: two phosphates in the chain and one at the sugar. Then a wavy line, the bendy arm. Then the end of the molecule as a structure: an amide group, two carbon atoms and the SH. The SH is ringed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,9 +81,6 @@
 <path clip-rule="nonzero" d="M 2.48 29 L 84 29 L 84 92 L 2.48 92 Z M 2.48 29 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 303 28 L 383.96 28 L 383.96 105 L 303 105 Z M 303 28 "/>
-</clipPath>
-<clipPath id="clip-2">
 <path clip-rule="nonzero" d="M 323 28 L 383.96 28 L 383.96 95 L 323 95 Z M 323 28 "/>
 </clipPath>
 </defs>
@@ -107,10 +104,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 316.29 -58.71 L 333.95 -68.91 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 333.95 -68.91 L 347.79 -60.95 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <path fill="none" stroke-width="1.594" stroke="#1f2328" stroke-miterlimit="10" d="M 158.74 -58.2 L 160.47 -58.03 L 162.23 -57.23 L 163.96 -55.98 L 165.72 -54.6 L 167.44 -53.43 L 169.2 -52.81 L 170.93 -53.04 L 172.69 -54.28 L 174.42 -57.01 L 176.18 -59.98 L 177.9 -62.96 L 179.63 -65.68 L 181.39 -67.86 L 183.12 -69.34 L 184.88 -69.96 L 186.61 -69.68 L 188.36 -68.57 L 190.09 -66.76 L 191.85 -64.41 L 193.58 -61.77 L 195.34 -59.16 L 197.07 -56.81 L 198.83 -54.96 L 200.55 -53.86 L 202.28 -53.6 L 204.04 -54.23 L 205.77 -55.67 L 207.53 -57.86 L 209.26 -60.58 L 211.01 -63.56 L 212.74 -66.53 L 214.5 -69.25 L 216.23 -71.43 L 217.99 -72.91 L 219.72 -73.53 L 221.45 -73.25 L 223.2 -72.14 L 224.93 -70.33 L 226.69 -67.98 L 228.42 -65.34 L 230.17 -62.73 L 231.91 -60.38 L 233.66 -58.53 L 235.39 -57.43 L 237.15 -57.18 L 238.88 -57.8 L 240.61 -59.24 L 242.37 -61.45 L 244.1 -64.15 L 245.85 -67.13 L 247.58 -70.1 L 249.34 -72.82 L 251.07 -74.1 L 252.83 -74.33 L 254.56 -73.7 L 256.31 -72.51 L 258.04 -71.12 L 259.77 -69.9 L 261.53 -69.08 L 263.26 -68.91 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
+<path fill="none" stroke-width="2.391" stroke="#a16207" stroke-miterlimit="10" d="M 334.86 -68.4 L 346.34 -61.77 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="2.391" stroke="#a16207" stroke-miterlimit="10" d="M 335.37 -68.12 L 350.23 -59.53 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
-</g>
-<g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="1.494" stroke="#a16207" stroke-miterlimit="10" d="M 366.95 -58.71 C 366.95 -52.13 361.62 -46.8 355.04 -46.8 C 348.47 -46.8 343.14 -52.13 343.14 -58.71 C 343.14 -65.28 348.47 -70.61 355.04 -70.61 C 361.62 -70.61 366.95 -65.28 366.95 -58.71 Z M 366.95 -58.71 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 </g>
 <path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 8.5 -116.31 L 8.5 -120.56 L 158.74 -120.56 L 158.74 -116.31 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
