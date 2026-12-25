@@ -1,0 +1,52 @@
+# E2, chapter 13, fig:trc-three-hills. Clean water at the bench reads 0.05 with a scatter of 0.02 µg/L. The dirt of the way, d, moves the hill of the field
+# blank by d and adds a scatter of 0.4 d. The sample has the amount c more than the field blank, with the same scatter. The line stands three
+# scatters above the field blank. The numbers are invented. The still picture is figs/E2/e2-13-limit.py (three_hills).
+inputs:
+  - key: amount
+    label: {en: "Amount in the river", vi: "Lượng chất trong sông"}
+    unit: "µg/L"
+    min: 0
+    max: 0.6
+    step: 0.02
+    start: 0.2
+  - key: dirt
+    label: {en: "Dirt of the way", vi: "Bụi bẩn dọc đường"}
+    unit: "µg/L"
+    min: 0
+    max: 0.25
+    step: 0.01
+    start: 0.03
+readout:
+  - key: limit
+    label: {en: "Detection limit", vi: "Giới hạn phát hiện"}
+    unit: "µg/L"
+    digits: 2
+  - key: missed
+    label: {en: "Readings of the sample left of the line", vi: "Số đọc của mẫu nằm bên trái vạch"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "There is nothing in the river, and the sample still has a reading. It has the hill of the field blank."
+    vi: "Trong sông không có gì, thế mà mẫu vẫn cho số đọc. Ngọn đồi của nó trùng với ngọn đồi của mẫu trắng ngoài trời."
+  found:
+    en: "The sample stands right of the line. You would write: found."
+    vi: "Mẫu nằm bên phải vạch. Bạn sẽ viết: có phát hiện."
+  edge:
+    en: "The line cuts the hill of the sample. Sometimes you find the substance and sometimes you miss it, in the same water."
+    vi: "Vạch cắt ngang ngọn đồi của mẫu. Cùng một thứ nước, lúc thì bạn phát hiện được chất, lúc thì bỏ sót."
+  hidden:
+    en: "The substance is there, and nearly each reading says: not detected. Make the way cleaner, and it comes to light."
+    vi: "Chất có ở đó, thế mà gần như số đọc nào cũng nói: không phát hiện. Hãy làm sạch dọc đường, nó sẽ lộ ra."
+# Computed in Python with math.erf and not with the program of the figure.
+checks:
+  - in: {amount: 0.2, dirt: 0.03}
+    out: {blank: 0.08, limit: 0.06997142273814361, say: found}
+  - in: {amount: 0.2, dirt: 0.2}
+    out: {blank: 0.25, limit: 0.24738633753705966, missed: 71.72338713393351, say: edge}
+  - in: {amount: 0.1, dirt: 0.25}
+    out: {blank: 0.3, limit: 0.30594117081556715, missed: 97.8278172646458, say: hidden}
+  - in: {amount: 0, dirt: 0.1}
+    out: {blank: 0.15000000000000002, limit: 0.13416407864998742, missed: 0, say: none}
+  - in: {amount: 0.06, dirt: 0.02}
+    out: {blank: 0.07, limit: 0.06462197768561405, missed: 58.49486788405047, say: edge}

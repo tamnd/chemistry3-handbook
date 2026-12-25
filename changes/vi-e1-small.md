@@ -1,0 +1,1 @@
+- Changed: three Vietnamese drawings of E1. The axis of the ten sweets shows 16 to 19 giờ and no "pm", and its title and caption say "16 giờ", the answers in the drawing of old paint are "có" and "chưa", and the nurse and the student have no "Cô" before their names.
