@@ -132,7 +132,7 @@ For *(a)* draw five arrows from the centre to the corners. If you add them, wher
 ::: solution exr:bnz-ring-of-five
 - *(a)* Five equal arrows from the centre to the corners add up to nothing. If the sum were an arrow, it would point to somewhere, and a turn by 72° would have to leave it where it is. Only the arrow of length zero can do this. The levels are the heights of the arrows, so their sum is zero as well.
 - *(b)* Let $x = 2\cos 72°$. Then $2\cos 144° = 4\cos^2 72° - 2 = x^2 - 2$. The sum is $2 + 2x + 2(x^2 - 2) = 0$, so
-$$ x^2 + x - 1 = 0 \quad\text{and}\quad x = \frac{\sqrt5 - 1}{2} = 0.618. $$
+$$ x^2 + x - 1 = 0 \quad\text{and}\quad x = \frac{\sqrt5 - 1}{2} = \qty{0.618}{}. $$
 The other two levels are at $x^2 - 2 = -1.618$. (This is the golden ratio. It lives in every pentagon.)
 - *(c)* For $\ce{C5H5+}$ with four electrons: $2 \times 2 + 2 \times 0.618 = 5.24$. For $\ce{C5H5}$ with five: $5.85$. For $\ce{C5H5-}$ with six: $2 \times 2 + 4 \times 0.618 = 6.47$.
 - *(d)* The chain has $2\sqrt3 + 2 = 5.46$ with four electrons. The third level is at zero, so it is the same with five and with six. The ion with the plus charge loses 0.23 when the chain closes. The one with five electrons gains 0.39, and the one with the minus charge gains 1.01, as much as benzene. One ring, three numbers of electrons, and all three cases.
