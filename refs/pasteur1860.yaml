@@ -1,0 +1,11 @@
+key: pasteur1860
+type: web
+authors: [Louis Pasteur]
+title: "Researches on the molecular asymmetry of natural organic products, first lecture of 1860 (Alembic Club Reprint 14)"
+publisher: "Classic Chemistry, Le Moyne College"
+url: https://web.lemoyne.edu/giunta/pasteur60.html
+accessed: 2026-12-24
+open: true
+note: "An English translation of the first of two lectures, typed for the web. It has no page numbers. Read for the crystals and the test of Biot, and compared with the other translation of 1901."
+uses:
+  F6/08: "The sentence on the doubts of Biot, where two translations do not agree."

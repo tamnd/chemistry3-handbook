@@ -62,9 +62,9 @@ One molecule of water has a mass of $3.0 \times 10^{-23}$ g. (Chapter 2 tells wh
 *Guess.* Write down a number first. Is it less than one? A thousand?
 
 *Solve.* First count the molecules in the drop, by weight:
-$$ N = \frac{0.050\ \text{g}}{3.0 \times 10^{-23}\ \text{g}} = 1.67 \times 10^{21}. $$
+$$ N = \frac{\qty{0.050}{}\ \text{g}}{\qty{3.0e-23}{}\ \text{g}} = \qty{1.67e21}{}. $$
 Then share them:
-$$ \frac{1.67 \times 10^{21}}{8.2 \times 10^{9}} = 2.0 \times 10^{11}. $$
+$$ \frac{\qty{1.67e21}{}}{\qty{8.2e9}{}} = \qty{2.0e11}{}. $$
 
 *Look back.* Check the steps without a calculator. $10^{21}$ divided by $10^{9}$ is $10^{12}$, and $1.67 / 8.2$ is about 0.2. So $0.2 \times 10^{12} = 2 \times 10^{11}$ is right. Each person gets two hundred billion molecules, from one drop. @fig:gra-drop-shared shows the sharing.
 :::

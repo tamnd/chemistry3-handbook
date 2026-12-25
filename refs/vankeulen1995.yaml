@@ -1,0 +1,14 @@
+key: vankeulen1995
+type: article
+authors: [Hanno van Keulen, Theo H. M. Mulder, Martin J. Goedhart, Adri H. Verdonk]
+title: "Teaching and learning distillation in chemistry laboratory courses"
+journal: Journal of Research in Science Teaching
+volume: 32
+number: 7
+year: 1995
+pages: 715-734
+doi: 10.1002/tea.3660320706
+open: false
+note: "Only the abstract was read. Students thought of the substances of a mixture as independent of each other, and this did not fit what they saw in a distillation."
+uses:
+  T1/07: "What students think about the substances in a mixture that boils."

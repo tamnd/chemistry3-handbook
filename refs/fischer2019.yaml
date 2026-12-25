@@ -1,0 +1,22 @@
+key: fischer2019
+type: article
+authors:
+  - "Tobias P. Fischer"
+  - "Santiago Arellano"
+  - "Simon Carn"
+  - "Alessandro Aiuppa"
+  - "Bo Galle"
+  - "Patrick Allard"
+  - "Taryn Lopez"
+  - "Hiroshi Shinohara"
+  - "and others"
+title: "The emissions of CO2 and other volatiles from the world's subaerial volcanoes"
+journal: "Scientific Reports"
+volume: "9"
+year: 2019
+pages: "18716"
+doi: "10.1038/s41598-019-54682-1"
+open: true
+note: "Free to read, licence CC BY 4.0. Only the abstract was read."
+uses:
+  E2/06: "The CO2 of the volcanoes on land from 2005 to 2015."
