@@ -7,7 +7,7 @@ A program printed this page from the moves of the groups, and the figures of the
 ## How the groups stand {#sec:f7-axes}
 
 ::: figure fig:f7-axes-of-the-groups {fig=f7-99-axes-of-the-groups width=1}
-How the fifteen groups stand in this volume. Each small picture has one body with the moves of its group. The axis $z$ points up in the picture. The dots on the axes show where atoms stand, and the numbers count the moves.
+How the fifteen groups stand in this volume. The axis $z$ points up, $y$ to the right and $x$ toward you. Each small picture has one body with the moves of its group, and the number counts the moves. The propellers and the cube with its wheels are drawn bodies, and the others are molecules.
 :::
 
 **A warning before you compare two books.** Many books put the molecule of water into the plane $xz$. Then $\mathrm{B_1}$ and $\mathrm{B_2}$ change places. The same happens to the rows B of $\mathrm{D_{2h}}$, and to $\mathrm{B_1}$ and $\mathrm{B_2}$ of $\mathrm{D_{4h}}$ when the axes $C_2'$ go between the atoms. Nothing in the molecule changes. So compare the axes before the names (@prop:chr-axes-first).
