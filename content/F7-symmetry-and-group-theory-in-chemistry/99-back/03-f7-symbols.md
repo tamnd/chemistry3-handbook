@@ -2,10 +2,7 @@
 title: Symbols
 ---
 
-The table lists the letters of the volume with their meaning. Most of them stand for a move or a count, so they have no unit.
-
-::: quantities
-:::
+Most letters of this volume stand for a move, a row or a count, so they have no unit. The first table shows how to read the form of a sign, and the second one lists the letters that have more than one job.
 
 ## How to read a sign {#sec:f7-signs}
 

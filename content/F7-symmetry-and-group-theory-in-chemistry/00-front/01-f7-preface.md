@@ -34,7 +34,7 @@ In Chapter 9 you take a sheet of paper and a pen that does not rub out. You writ
 
 You need Volume P1 for the shapes of molecules and for the first picture of orbitals. From Volume F1 you need arrows and small matrices. @sec:f7-are-you-ready has twelve questions, and each one names the page that helps. You do not need quantum mechanics. Where a chapter borrows a sentence from it, it says so.
 
-On the table you need paper, scissors, modelling clay, toothpicks and two small plastic mirrors (@sec:f7-kit). There is no chemical in this volume and no flame.
+On the table you need paper, scissors, modelling clay, toothpicks, three paper straws and two small plastic mirrors (@sec:f7-kit). There is no chemical in this volume and no flame.
 
 ## How this book was made and checked
 

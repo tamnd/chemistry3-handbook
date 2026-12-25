@@ -36,7 +36,7 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | degree of freedom of a molecule | one way in which the atoms can move that no other way contains | @sec:wig-three-each | bậc tự do của phân tử |
 | rule of the zero integral | an integral is zero unless what stands under it contains the first row | @sec:see-one-sentence | quy tắc tích phân bằng 0 |
-| rule of mutual exclusion | with a centre, no vibration shows in infrared and in Raman light | @sec:see-odd-even | quy tắc loại trừ lẫn nhau |
+| rule of mutual exclusion | with a centre, no vibration shows in both infrared and Raman light | @sec:see-odd-even | quy tắc loại trừ lẫn nhau |
 | projection operator | a sum over all moves that keeps only what belongs to one row | @sec:cmb-projection | toán tử chiếu |
 | symmetry-adapted combination | a combination of like orbitals that belongs to one row | @sec:cmb-projection | tổ hợp thích ứng đối xứng |
 | ligand group orbital | such a combination of the orbitals of the ligands | @sec:oct-six-balls | orbital nhóm phối tử |

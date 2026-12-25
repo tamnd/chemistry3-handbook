@@ -50,4 +50,4 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 - *Where are the atoms in this crystal?* Volume A6, X-ray Crystallography and Diffraction, goes on from Chapter 13 with steps in three directions.
 - *Why does the great orthogonality theorem of Chapter 6 hold?* Volume A8 of Mathematics 3.0, Representations of groups, proves it.
 
-Or stay at home with a mirror and a piece of paper. Take the next thing that you like to look at, a leaf, a tile, a wheel or a coat of arms. Write its list of moves. Then look for the small thing that breaks it.
+Or stay at home with a plastic mirror and a piece of paper. Take the next thing that you like to look at, a leaf, a tile, a wheel or a coat of arms. Write its list of moves. Then look for the small thing that breaks it.

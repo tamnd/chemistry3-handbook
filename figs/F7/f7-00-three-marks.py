@@ -10,16 +10,16 @@ for _g, _rows in ROWS.items():                                                  
     _many = [n for n, _ in HEAD[_g]]
     _list = list(_rows.values())
     assert len(_list) == len(_many)
-    assert all(abs(sum(n * a * b for n, a, b in zip(_many, p, q, strict=True))) < 1e-9 for i, p in enumerate(_list) for q in _list[:i])
+    assert abs(sum(p[0] ** 2 for p in _list) - sum(_many)) < 1e-9                # E stands first: the squares of the first column
     assert all(abs(sum(n * a for n, a in zip(_many, p, strict=True))) < 1e-9 for p in _list if any(abs(a - 1) > 1e-9 for a in p))
 assert len(ROWS) == 15
 CARDS = (("proved", RIGHT, ("Each row but the first", "adds up to zero."), ("for every group:", "the steps are", "in the text")),
-         ("checked", MIRROR, ("Two rows stand at", "right angles."), ("for the fifteen tables", "of this volume,", "one after the other")),
+         ("checked", MIRROR, ("Squares, first column:", "they add up to $h$."), ("for the fifteen tables", "of this volume,", "one after the other")),
          ("stated", GREY, ("There are as many", "rows as classes."), ("for every group:", "the proof is", "in another book")))
 
 
 @figure("f7-00-three-marks", size=(FULL, 1.75), kind="drawing",
-        alt="Three cards. Proved: each row but the first adds up to zero, for every group, and the steps are in the text. Checked: two rows stand at right angles, for the fifteen tables of this volume, one after the other. "
+        alt="Three cards. Proved: each row but the first adds up to zero, for every group, and the steps are in the text. Checked: the squares of the numbers in the first column add up to the number of moves h, for the fifteen tables of this volume, one after the other. "
             "Stated: there are as many rows as classes, for every group, and the proof is in another book.")
 def cards(c):
     page(c, FULL, 1.75)
