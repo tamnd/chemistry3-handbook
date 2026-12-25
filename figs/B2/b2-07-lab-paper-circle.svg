@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b2-07-lab-paper-circle from figs/B2/b2-07-lab-paper-circle.py, function draw; fig:cit-lab-circle -->
-<metadata id="m3-figure">{"name": "b2-07-lab-paper-circle", "source": "figs/B2/b2-07-lab-paper-circle.py", "function": "draw", "labels": ["fig:cit-lab-circle"], "sha256": "6cfa26a13ac2311f80809a962122ecab6a9e0405e840c89e3455a8c43e17a7d5", "kind": "drawing", "alt": "A sheet of paper. In the middle a row of six rings with 1, 2, 3, 4, M and C under them; a coloured counter lies on M. Right of them a large box for carbon dioxide; arrows lead to it from rings 1 and 4. Around the row stand the steps: step 1, lay two guests on M and C; step 2, the OH moves, nothing to do; steps 3 and 4, a counter goes into the box; steps 5 and 6, read the row 3, 2, M, C; step 7, throw the coin; step 8, lay the row on 1 to 4."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-lab-paper-circle", "source": "figs/B2/b2-07-lab-paper-circle.py", "function": "draw", "labels": ["fig:cit-lab-circle"], "sha256": "12fe8a5d2dcd72b3c79aee810b98f64063999ef2a30d64493237821aed52fab6", "kind": "drawing", "alt": "A sheet of paper. In the middle a row of six rings with 1, 2, 3, 4, M and C under them; a coloured counter lies on M. Right of them a large box for carbon dioxide; arrows lead to it from rings 1 and 4. Around the row stand the steps: step 1, lay two guests on M and C; step 2, the OH moves, nothing to do; steps 3 and 4, a counter goes into the box; steps 5 and 6, read the row 3, 2, M, C; step 7, throw the coin; step 8, lay the row on 1 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,13 +199,13 @@
 <use xlink:href="#glyph-0-2" x="145.743" y="64.078"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-6" x="226.523" y="157.959"/>
-<use xlink:href="#glyph-0-7" x="230.006" y="157.959"/>
-<use xlink:href="#glyph-0-8" x="232.829" y="157.959"/>
-<use xlink:href="#glyph-0-9" x="236.821" y="157.959"/>
+<use xlink:href="#glyph-0-6" x="226.523" y="166.119"/>
+<use xlink:href="#glyph-0-7" x="230.006" y="166.119"/>
+<use xlink:href="#glyph-0-8" x="232.829" y="166.119"/>
+<use xlink:href="#glyph-0-9" x="236.821" y="166.119"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-3" x="243.689" y="157.959"/>
+<use xlink:href="#glyph-0-3" x="243.689" y="166.119"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-10" x="46.527" y="23.279"/>

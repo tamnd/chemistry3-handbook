@@ -12,7 +12,7 @@ Write down two predictions before you start. The coloured carbon atom leaves for
 
 ::: lab lab:cit-two-coloured-carbons (Ten times four turns) {kind=activity kit=models,kitchen materials="card-counter 7 pieces, coin 1 piece, paper 1 piece"}
 
-You need seven counters of thick card, six in one colour and one in another, a coin, paper and a pencil. The game takes about 40 minutes. *No child under six and no animal is in the room until all is put away.* A counter or a coin can choke a small child. An adult cuts the counters, or a child does it beside an adult. Count before and after: seven counters, one coin. The numbers for the wall are in @sec:b2-rules. Emergency: ______. Poison centre: ______.
+You need seven counters of thick card, six in one colour and one in another, a coin, paper and a pencil. The game takes about 40 minutes. *No child under six and no animal is in the room until all is put away.* A counter or a coin can choke a small child. An adult cuts the counters, or a child does it beside an adult. Count before and after: seven counters, one coin. If somebody chokes, shout for help and call the emergency number at once; what to do until help comes is in @sec:b2-first-aid. The numbers for the wall are in @sec:b2-rules. Emergency: ______. Poison centre: ______.
 
 ::: figure fig:cit-lab-circle {fig=b2-07-lab-paper-circle width=1}
 The sheet of the game. The six rings in the middle are the six carbon atoms of citrate. Around them stand the eight steps, with what the player does at each.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure b2-07-summary-circle from figs/B2/b2-07-summary-circle.py, function draw; fig:cit-summary -->
-<metadata id="m3-figure">{"name": "b2-07-summary-circle", "source": "figs/B2/b2-07-summary-circle.py", "function": "draw", "labels": ["fig:cit-summary"], "sha256": "d8add68c858e16f53f04ad37bac499ad79ccca41724e427bfd02088d7f306b9f", "kind": "mechanism", "alt": "A ring in the middle and five pictures around it. Handle: an acetyl group on the sulfur of coenzyme A. Join: two carbon atoms and four make six. Trays: three round ones and a square one, all full, and GTP. Label: 1000, 1000, 500, 250. Roads: arrows out, and a dashed arrow in. Each picture has the number of its section."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-summary-circle", "source": "figs/B2/b2-07-summary-circle.py", "function": "draw", "labels": ["fig:cit-summary"], "sha256": "f95172e1e1c58146210fadb74571e68cf196d4e74f0a9255c127e54fcf64ed79", "kind": "mechanism", "alt": "A ring in the middle and five pictures around it. Handle: an acetyl group on the sulfur of coenzyme A. Join: two carbon atoms and four make six. Trays: three round ones and a square one, all full, and GTP. Label: 1000, 1000, 500, 250. Roads: arrows out, and a dashed arrow in. Each picture has the number of its section."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -494,24 +494,24 @@
 <use xlink:href="#glyph-0-13" x="167.061" y="231.316"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-42" x="69.145" y="164.212"/>
-<use xlink:href="#glyph-0-13" x="74.161" y="164.212"/>
-<use xlink:href="#glyph-0-13" x="76.525" y="164.212"/>
+<use xlink:href="#glyph-0-42" x="69.145" y="173.556"/>
+<use xlink:href="#glyph-0-13" x="74.161" y="173.556"/>
+<use xlink:href="#glyph-0-13" x="76.525" y="173.556"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="81.128" y="164.212"/>
-<use xlink:href="#glyph-0-6" x="83.555" y="164.212"/>
+<use xlink:href="#glyph-0-1" x="81.128" y="173.556"/>
+<use xlink:href="#glyph-0-6" x="83.555" y="173.556"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-32" x="88.625" y="164.212"/>
-<use xlink:href="#glyph-0-1" x="95.315" y="164.212"/>
-<use xlink:href="#glyph-0-6" x="97.742" y="164.212"/>
-<use xlink:href="#glyph-0-15" x="100.572" y="164.212"/>
+<use xlink:href="#glyph-0-32" x="88.625" y="173.556"/>
+<use xlink:href="#glyph-0-1" x="95.315" y="173.556"/>
+<use xlink:href="#glyph-0-6" x="97.742" y="173.556"/>
+<use xlink:href="#glyph-0-15" x="100.572" y="173.556"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="107.629" y="164.212"/>
-<use xlink:href="#glyph-0-4" x="110.406" y="164.212"/>
-<use xlink:href="#glyph-0-5" x="114.92" y="164.212"/>
-<use xlink:href="#glyph-0-8" x="119.675" y="164.212"/>
+<use xlink:href="#glyph-0-7" x="107.629" y="173.556"/>
+<use xlink:href="#glyph-0-4" x="110.406" y="173.556"/>
+<use xlink:href="#glyph-0-5" x="114.92" y="173.556"/>
+<use xlink:href="#glyph-0-8" x="119.675" y="173.556"/>
 </g>
 </svg>
