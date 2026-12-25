@@ -5,7 +5,7 @@ title: Summary
 "There is metal in it" is half a sentence. In which form, and what holds it? @fig:hgm-summary puts the three places side by side.
 
 ::: figure fig:hgm-summary {fig=e2-10-summary-three-cases width=1}
-Three places, one row for each question. Each time a solid held the metal, and each time something opened it. A drawing.
+Three places, one row for each question. Something held the metal each time, and something opened the way. A drawing.
 :::
 
 - *A metal is an element.* It moves and it changes its form, but it does not decay (@sec:hgm-no-half-life).

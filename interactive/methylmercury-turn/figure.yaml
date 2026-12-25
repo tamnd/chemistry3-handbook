@@ -1,0 +1,39 @@
+# E2, chapter 10. Methylmercury on the sulfur of cysteine, to turn. The places are those of structures/methylmercury-cysteine.yaml, with the long axis level.
+# 210 pm from carbon to mercury and 235 pm from mercury to sulfur are rounded from crystals (George et al. 2010). The straight line at the mercury and the
+# angle at the sulfur are set by hand, and the cysteine is computed by a force field. The still picture is figs/E2/e2-10-molecules.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: carbon
+    label: {en: "From carbon to mercury", vi: "Từ carbon đến thủy ngân"}
+    unit: pm
+    digits: 0
+  - key: sulfur
+    label: {en: "From mercury to sulfur", vi: "Từ thủy ngân đến lưu huỳnh"}
+    unit: pm
+    digits: 0
+say:
+  side:
+    en: "Carbon, mercury and sulfur stand nearly in one line. The mercury holds the methyl group on one side and the sulfur on the other."
+    vi: "Carbon, thủy ngân và lưu huỳnh nằm gần như trên một đường thẳng. Thủy ngân giữ nhóm methyl ở một bên và lưu huỳnh ở bên kia."
+  end:
+    en: "Now you look along the line. The methyl group, the mercury and the sulfur stand one behind the other."
+    vi: "Giờ bạn nhìn dọc theo đường thẳng ấy. Nhóm methyl, thủy ngân và lưu huỳnh đứng nối nhau, cái này sau cái kia."
+# By hand, from the places in figure.js: C to Hg is (1.924, 0.709, 0.453), 2.0999 angstroms long, and Hg to S is (2.154, 0.793, 0.506), 2.3504 angstroms long.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {carbon: 209.9920474684696, sulfur: 235.0446978768081, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {say: end}
