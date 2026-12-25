@@ -19,16 +19,16 @@ readout:
 say:
   lean:
     en: "Both arrows have the length 1. They lean on each other: the overlap is 0.561."
-    vi: "Hai mũi tên đều dài 1. Chúng nghiêng vào nhau: độ xen phủ là 0,561."
+    vi: "Hai mũi tên đều dài 1. Chúng nghiêng về phía nhau: độ xen phủ là 0,561."
   shadow:
     en: "The shadow of the second arrow on the first has the length 0.561. This is the overlap."
-    vi: "Bóng của mũi tên thứ hai trên mũi tên thứ nhất dài 0,561. Đó chính là độ xen phủ."
+    vi: "Cái bóng của mũi tên thứ hai trên mũi tên thứ nhất dài 0,561. Đó chính là độ xen phủ."
   away:
     en: "Take the shadow away. The rest stands upright, but it is too short: 0.828."
-    vi: "Bỏ cái bóng đi. Phần còn lại đứng thẳng, nhưng quá ngắn: 0,828."
+    vi: "Trừ cái bóng đi. Phần còn lại đứng thẳng, nhưng quá ngắn: 0,828."
   stretch:
     en: "Divide by 0.828. Now both arrows have the length 1 and nothing in common."
-    vi: "Chia cho 0,828. Bây giờ cả hai mũi tên dài 1 và không còn phần chung."
+    vi: "Chia cho 0,828. Bây giờ cả hai mũi tên đều dài 1 và không còn gì chung."
 # By hand: S = (2 sqrt(0.2 * 1.3)/1.5)^1.5 = 0.679869^1.5 = 0.560581, and sqrt(1 - S^2) = sqrt(0.685749) = 0.828100.
 # The checks have more digits than the sums by hand; a program found them by integration, apart from the figure.
 checks:

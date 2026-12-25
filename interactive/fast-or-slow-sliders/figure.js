@@ -59,7 +59,7 @@ chbFigure("fast-or-slow-sliders", (function () {
       text(420, 62, vi ? "từ trung bình các thừa số" : "from the mean of the factors", ' text-anchor="end" style="fill:' + FACTOR + '"');
       text(420, 78, "ΔA " + (m.found < -0.005 ? "\u2212 " : "+ ") + t.num(Math.abs(m.found), 2) + " kT", ' text-anchor="end" style="fill:' + FACTOR + '"');
       text(420, 240, vi ? "công trừ ΔA, tính bằng kT" : "work minus ΔA, in kT", ' text-anchor="end"');
-      text(20, 260, (vi ? "số lần thử: " : "tries: ") + (n < 10000 ? n : vi ? "10.000" : "10,000") + (n > DRAWN ? (vi ? ", vẽ " + DRAWN + " lần đầu" : ", the first " + DRAWN + " drawn") : ""));
+      text(20, 260, (vi ? "số lần thử: " : "tries: ") + (n < 10000 ? n : vi ? "10 000" : "10,000") + (n > DRAWN ? (vi ? ", vẽ " + DRAWN + " lần đầu" : ", the first " + DRAWN + " drawn") : ""));
       return out.join("");
     }
   };

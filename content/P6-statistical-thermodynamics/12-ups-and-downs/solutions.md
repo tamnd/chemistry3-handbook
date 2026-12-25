@@ -13,7 +13,7 @@ title: Solutions
 :::
 
 ::: answer chk:ups-longer-chain
-*(a)* The one with the flatter curve. For the same small force it has twice the distance, so twice the links. *(b)* The one with more links, twice as long. *(c)* A steeper one: each force grows with $T$, and the full length stays.
+*(a)* The one with the flatter curve. For the same small force it has twice the distance, so twice the links. *(b)* The one with more links, twice as long. *(c)* It gets steeper: at each distance the force in pN grows with $T$, and the full length stays.
 :::
 
 ::: answer chk:ups-one-pull

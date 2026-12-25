@@ -18,7 +18,7 @@ def net(c, x, y, corners, faces, title, tx):
         for p, q in zip(face, face[1:] + face[:1], strict=True):
             count[frozenset((p, q))] = count.get(frozenset((p, q)), 0) + 1
     for edge, n in count.items():
-        p, q = (corners[k][0] for k in edge)
+        p, q = (corners[k][0] for k in sorted(edge))
         c.segment((x + p[0], y + p[1]), (x + q[0], y + q[1]), color="ink" if n == 1 else "mutedtext", width=1.5 if n == 1 else 1.2,
                   dash="solid" if n == 1 else "dashed")
     for (px, py), k in corners.values():
