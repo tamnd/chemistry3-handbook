@@ -42,7 +42,7 @@ chbFigure("partner-picker", (function () {
         text(P([-0.866, 1])[0] + 5, P([-0.866, 1])[1] + 5, "OH", "font-size:13px;" + ink(RED));
         text(P([0.866, 1])[0], P([0.866, 1])[1] + 5, "O", "font-size:13px;" + ink(RED));
       }
-      text(LEFT + wide * list.length / 2, 14, vi ? "cột: phân tử nhận" : "the column takes", "font-size:12px");
+      text(LEFT + wide * list.length / 2, 14, vi ? "cột: bên nhận" : "the column takes", "font-size:12px");
       list.forEach(function (k, i) {
         text(LEFT + wide * (i + 0.5), 32, NAMES[k - 1], "font-size:13px;" + ink(TAKE));
         text(18, TOP + high * (i + 0.5), NAMES[k - 1].replace("dimethyl", "di\u00admethyl"), "font-size:" + (k === 5 ? 11.5 : 13) + "px;" + ink(GIVE), true);

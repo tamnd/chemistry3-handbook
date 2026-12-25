@@ -2,13 +2,13 @@
 # no next step. The still picture is figs/O2/o2-07-table-of-four.py.
 inputs:
   - key: first
-    label: {en: "First partner: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal", vi: "Chất thứ nhất: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal"}
+    label: {en: "First partner: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal", vi: "Bạn phản ứng thứ nhất: 1 methanal, 2 ethanal, 3 propanal, 4 2-methylpropanal, 5 2,2-dimethylpropanal"}
     min: 1
     max: 5
     step: 1
     start: 2
   - key: second
-    label: {en: "Second partner, from the same list", vi: "Chất thứ hai, theo cùng danh sách"}
+    label: {en: "Second partner, from the same list", vi: "Bạn phản ứng thứ hai, theo cùng danh sách"}
     min: 1
     max: 5
     step: 1
@@ -32,7 +32,7 @@ say:
     vi: "Một chất không có H alpha nên chỉ có thể nhận. Hàng của nó bị loại, và còn lại hai aldol."
   same:
     en: "One partner with itself. The giver and the taker are the same substance, so only one aldol is made."
-    vi: "Một chất phản ứng với chính nó. Phân tử cho và phân tử nhận là cùng một chất, nên chỉ có một aldol."
+    vi: "Một chất phản ứng với chính nó. Bên cho và bên nhận là cùng một chất, nên chỉ có một aldol."
   none:
     en: "No molecule here can give. Without an alpha hydrogen atom there is no enolate and no aldol."
     vi: "Ở đây không có phân tử nào có thể cho. Không có H alpha thì không có enolate và không có aldol."

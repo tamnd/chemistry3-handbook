@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: pick
-    label: {en: "Measure: 1 C=N, 2 nitrogen to lysine, 3 to the alpha carbon", vi: "Đo: 1 C=N, 2 nitrogen đến lysine, 3 đến carbon alpha"}
+    label: {en: "Measure: 1 C=N, 2 nitrogen to lysine, 3 to the alpha carbon", vi: "Đo: 1 C=N, 2 nitơ đến lysine, 3 đến carbon alpha"}
     min: 1
     max: 3
     step: 1
@@ -28,10 +28,10 @@ readout:
 say:
   double:
     en: "The bond from the ketone to the nitrogen atom of lysine. It is the shortest of the three, as a double bond is."
-    vi: "Liên kết từ ketone đến nguyên tử nitrogen của lysine. Đây là liên kết ngắn nhất trong ba liên kết, đúng như một liên kết đôi."
+    vi: "Liên kết từ ketone đến nguyên tử nitơ của lysine. Đây là liên kết ngắn nhất trong ba liên kết, đúng như một liên kết đôi."
   single:
     en: "From the same nitrogen atom to the chain of lysine. This is a single bond."
-    vi: "Từ chính nguyên tử nitrogen đó đến mạch của lysine. Đây là một liên kết đơn."
+    vi: "Từ chính nguyên tử nitơ đó đến mạch của lysine. Đây là một liên kết đơn."
   alpha:
     en: "From the old C=O carbon atom to the alpha carbon in the ring. The alpha carbon is the one that will attack."
     vi: "Từ nguyên tử carbon của C=O cũ đến carbon alpha nằm trong vòng tròn. Carbon alpha chính là nguyên tử sẽ tấn công."

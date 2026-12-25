@@ -15,15 +15,15 @@ readout:
     label: {en: "Carbon atoms brought in", vi: "Số nguyên tử carbon đã đưa vào"}
     digits: 0
   - key: lost
-    label: {en: "Carbon atoms lost as CO₂", vi: "Số nguyên tử carbon mất đi dưới dạng CO₂"}
+    label: {en: "Carbon atoms lost as CO₂", vi: "Số nguyên tử carbon mất đi ở dạng CO₂"}
     digits: 0
 say:
   start:
     en: "The start: one acetyl group with two carbon atoms."
-    vi: "Khởi đầu: một nhóm acetyl có hai nguyên tử carbon."
+    vi: "Lúc đầu: một nhóm acetyl có hai nguyên tử carbon."
   round:
     en: "Three carbon atoms came in and one left as carbon dioxide. The chain grew by two."
-    vi: "Ba nguyên tử carbon đi vào và một nguyên tử rời đi dưới dạng carbon dioxide. Mạch dài thêm hai."
+    vi: "Ba nguyên tử carbon đi vào và một nguyên tử rời đi ở dạng carbon dioxide. Mạch dài thêm hai."
   end:
     en: "Seven rounds give sixteen carbon atoms, as many as in palmitic acid. The number is always even."
     vi: "Bảy vòng cho mười sáu nguyên tử carbon, bằng số nguyên tử carbon của palmitic acid. Con số này luôn chẵn."
