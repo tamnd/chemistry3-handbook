@@ -28,3 +28,7 @@ The authors give a plus and minus for the energies of Tables 3 and 4, and it sta
 ## The substances
 
 The books use the numbers only, on paper. How the runs were done stands in the paper and not in the book.
+
+## The checksum of the page
+
+`polymers-16-03225.html` in `SHA256SUMS` is the page as it was read on 2026-12-25. The publisher counts visits on it, so a later copy has other bytes. Compare the tables, and not the checksum.

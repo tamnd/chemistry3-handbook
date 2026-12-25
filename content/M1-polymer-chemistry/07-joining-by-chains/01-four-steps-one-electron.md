@@ -30,7 +30,7 @@ The radical that got out meets a styrene molecule.
 The start. One electron of the radical and one of the double bond make the new bond. The other electron of the double bond stays behind, at the carbon atom with the ring.
 :::
 
-Count the electrons in @fig:rdc-start. Three of them move: the single one of the radical and the two of the π bond. So there are three half arrows, and none of them is a full arrow. After the step a σ bond has two of these electrons, and the third stands alone at the other carbon atom.
+Count the electrons in @fig:rdc-start. Three of them move: the single one of the radical and the two of the π bond. So there are three half arrows, and none of them is a full arrow. After the step a σ bond has two of these electrons, and the third stands without a partner at the other carbon atom.
 
 Why at *this* one? The radical could add at either end of the double bond. If it adds at the $\ce{CH2}$ end, the single electron stands beside the ring, and it can spread over it (@sec:rad-beside). If it adds at the other end, the electron stands on a $\ce{CH2}$ group and has nothing to spread over. The radical takes the end where it finds more room, and it leaves the better radical behind. It is the same rule as for hydrogen bromide and peroxide in Volume O1 (@sec:rad-bromine-first).
 

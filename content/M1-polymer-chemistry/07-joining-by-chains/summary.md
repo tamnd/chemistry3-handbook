@@ -12,7 +12,7 @@ title: Summary
 - **Warmer: faster and shorter.** The energy of the birth helps the speed and hurts the length.
 - In a **chain transfer** the electron moves on. The speed stays, and the chains get shorter: $1/X_\mathrm{n} = 1/X_{\mathrm{n},0} + C[\mathrm{T}]/[\mathrm{M}]$.
 - An inhibitor puts the electron to sleep. Then nothing happens until it is used up.
-- Chains that end alone make the crowd of Flory with Đ near 2. Pairs are more alike, and Đ goes to 1.5.
+- Chains that end one by one make the crowd of Flory with Đ near 2. Pairs are more alike, and Đ goes to 1.5.
 
 ::: figure fig:rdc-summary {fig=m1-07-summary-one-life width=1}
 The four steps with their constants, and the three numbers of one life for styrene at 60 °C. Computed from the constants of the paper.

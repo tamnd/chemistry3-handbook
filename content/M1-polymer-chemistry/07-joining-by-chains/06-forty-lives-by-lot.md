@@ -6,7 +6,7 @@ title: Forty Lives by Lot
 
 ## The question {#sec:rdc-lab-question}
 
-You hold a bag of dead chains and nothing else. Can you see in it whether the chains ended alone or in pairs?
+You hold a bag of dead chains and nothing else. Can you see in it whether the chains ended one by one or in pairs?
 
 ::: lab lab:rdc-life-by-dice (A life by dice) {kind=activity kit=kitchen materials="paper 2 pieces, dice 1 piece"}
 
@@ -67,10 +67,10 @@ $$ q = \frac{k_\mathrm{p}[\mathrm{M}]}{k_\mathrm{p}[\mathrm{M}] + 2k_\mathrm{t}[
 The question is another one, and the sum is the same. So the curve is the same (@fig:rdc-flory-again), with $q$ in the place of $p$. There is one large difference. In step growth $p$ is the share of the work that is done, and it must be 0.99 before the chains are long. Here $q$ is near 1 from the first second on.
 
 ::: figure fig:rdc-flory-again {fig=m1-07-flory-again width=1}
-The share of the mass in chains of each length, for chains that end alone with $q = 0.98$. This is the curve of Chapter 5 with $p = 0.98$. Computed.
+The share of the mass in chains of each length, for chains that end one by one with $q = 0.98$. This is the curve of Chapter 5 with $p = 0.98$. Computed.
 :::
 
-For chains that end alone Đ goes to 2 when they are long. For pairs it goes to 1.5. If the share $\lambda$ of the deaths hands over a hydrogen atom, it is something between them:
+For chains that end one by one Đ goes to 2 when they are long. For pairs it goes to 1.5. If the share $\lambda$ of the deaths hands over a hydrogen atom, it is something between them:
 
 $$ \text{Đ} = \frac{(3 - \lambda)(1 + \lambda)}{2} . $$ {#eq:rdc-width}
 

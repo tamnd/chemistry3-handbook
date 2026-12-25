@@ -75,7 +75,7 @@ Three steps with one mistake in each.
 :::
 
 ::: exercise exr:rdc-width {level=3 kind=derivation}
-**Between two and one and a half.** Long chains that end alone have a mean of $\nu$ units, and the mean of the *squares* of their lengths is $2\nu^2$. For pairs the two numbers are $2\nu$ and $6\nu^2$. Show why the last one is $6\nu^2$. Take $1$ death, in which with the chance $\lambda$ a hydrogen atom is handed over. How many dead chains come out, how many units, and how large is the sum of the squares? Derive @eq:rdc-width. At which $\lambda$ is Đ equal to 1.8?
+**Between two and one and a half.** Long chains that end one by one have a mean of $\nu$ units, and the mean of the *squares* of their lengths is $2\nu^2$. For pairs the two numbers are $2\nu$ and $6\nu^2$. Show why the last one is $6\nu^2$. Take $1$ death, in which with the chance $\lambda$ a hydrogen atom is handed over. How many dead chains come out, how many units, and how large is the sum of the squares? Derive @eq:rdc-width. At which $\lambda$ is Đ equal to 1.8?
 :::
 
 ::: exercise exr:rdc-still-alive {level=3 kind=estimation}

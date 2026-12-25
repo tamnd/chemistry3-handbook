@@ -20,7 +20,7 @@ How can the growth be so fast and the change so slow?
 Polystyrene in three views: a clear cup, a piece of one chain with a ring at every second carbon atom, and the short formula with brackets. Drawn.
 :::
 
-You may guess the answer already: there must be very few radicals. This chapter counts them. It needs three constants of a paper from 2024 and one idea of Volume P4, the steady state. From them come the number of living chains, the life of one of them, and its length. These three numbers explain nearly all of the rest: why more starter makes *shorter* chains, why warmth does the same, why a trace of the wrong substance can stop a whole kettle, and why another trace is put in on purpose.
+You may guess the answer already: there must be few radicals. This chapter counts them. It needs three constants of a paper from 2024 and one idea of Volume P4, the steady state. From them come the number of living chains, the life of one of them, and its length. These three numbers explain nearly all of the rest: why more starter makes *shorter* chains, why warmth does the same, why a trace of the wrong substance can stop a whole kettle, and why another trace is put in on purpose.
 
 One rule goes with us, as in the whole volume. **Ask how many chains there are, and what makes and ends one.**
 
