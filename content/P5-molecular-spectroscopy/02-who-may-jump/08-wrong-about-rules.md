@@ -35,7 +35,7 @@ Books put the rules in frames, like laws. So one learns them as new facts. We fo
 
 Each rule of this chapter came out of one integral and the shapes of the states. Nothing was added. If you know the functions, you know the rules. For a new case, such as a spring that is not perfect, you do not look for a new law. You look at the integral again.
 
-*A better sentence:* a rule is a list of zeros, and I can check each zero with a drawing (@def:jmp-selection-rule).
+*A better sentence:* a rule is a list of zeros, and I can check each zero with a drawing (@sec:jmp-odd-even).
 :::
 
 ## A path for the charge? {#sec:jmp-no-path}

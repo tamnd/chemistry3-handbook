@@ -49,7 +49,7 @@ Two numbers are worth knowing by heart. An electron up high falls in nanoseconds
 | $\tau$ | mean life, s | @der:jmp-life |
 | $\tilde\nu$, $\nu$ | wavenumber, cm⁻¹, and frequency, Hz | @eq:jmp-handy |
 | $\mathcal E$ | electric field, V/m | @eq:jmp-power |
-| $v$, $J$ | numbers of the shaking and of the turning | @eq:jmp-spring, @rule:jmp-stick |
+| $v$, $J$ | numbers of the shaking and of the turning | @eq:jmp-spring, @prop:jmp-stick |
 
 ## Five questions for tomorrow
 
