@@ -1,0 +1,15 @@
+key: shainyan2020
+type: article
+authors: [Bagrat A. Shainyan]
+title: "Silacyclohexanes, Sila(hetero)cyclohexanes and Related Compounds: Structure and Conformational Analysis"
+year: 2020
+journal: Molecules
+volume: 25
+number: 7
+pages: "1624"
+doi: 10.3390/molecules25071624
+accessed: 2026-12-24
+open: true
+note: "Read in part, for one sentence: 10.3 kcal/mol for the ring of cyclohexane, a number that the review takes from an earlier work. The licence is CC BY 4.0."
+uses:
+  F7/14: "The height of the flip of cyclohexane, about 43 kJ/mol."

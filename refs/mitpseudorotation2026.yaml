@@ -1,0 +1,12 @@
+key: mitpseudorotation2026
+type: web
+authors: [MIT Department of Chemistry]
+title: "Berry Pseudorotation (notes of the course 5.03, Principles of Inorganic Chemistry I)"
+year: 2026
+publisher: Massachusetts Institute of Technology
+url: https://web.mit.edu/5.03/www/readings/berry_pseudorotation/berry_pseudorotation.pdf
+accessed: 2026-12-24
+open: true
+note: "Read whole. One fluorine signal of phosphorus pentafluoride at room temperature, and a height of around 3.5 kcal/mol. The notes have no date and no author; the year is the year in which we read them."
+uses:
+  F7/14: "One fluorine signal of phosphorus pentafluoride at room temperature."
