@@ -58,12 +58,12 @@ They are not all at *one* place, and this is good news. The differences are larg
 
 ## When a group swings with its neighbour {#sec:shk-not-alone}
 
-Now take two C=O bonds on the *same* carbon atom. This is carbon dioxide. Both springs are equal, and the carbon between them is light. If each bond had a place of its own, there would be one place for both, near 1700. In truth the two stretches of the molecule stand at 1333 and 2349 cm⁻¹ [@nistco2vib2026]. That is a thousand apart!
+Now take two C=O bonds on the *same* carbon atom. This is carbon dioxide. Both springs are equal, and the carbon between them is light. The two stretches of the molecule stand at 1333 and 2349 cm⁻¹ [@nistco2vib2026]. That is a thousand apart! What if each bond had a place of its own? We computed the spring from the two lines, 1546 N/m on the average. One such bond, with one carbon and one oxygen atom, would stand near 1960 cm⁻¹. That is higher than the 1700 of other molecules, because the spring is stiffer here. Neither stretch stands there.
 
 Two equal pendulums with a spring between them do the same. When one swings, it pulls at the other, and soon the other swings and the first one rests. A steady dance needs both. In one dance they go together, in the other against each other, and the two have different paces (@sec:eig-infrared has the sum for this molecule).
 
 ::: figure fig:shk-not-alone {fig=p5-04-when-a-group-is-not-alone width=1}
-Two equal springs. Left, on one light carbon atom: the places move far apart. Right, on one heavy oxygen atom and at a right angle nearly: they stay close together. The levels of a single bond stand beside them.
+Two equal springs. Left, on one light carbon atom: the places move far apart. Right, on one heavy oxygen atom and at a right angle nearly: they stay close together. The grey levels are computed for one bond with the same spring and no neighbour.
 :::
 
 Water has two equal O-H bonds, too. Its two stretches stand at 3657 and 3756 cm⁻¹ [@nistwatervib2026], only 3 % apart. The oxygen between the two hydrogen atoms is heavy and hardly moves. And the bonds stand nearly at a right angle, so that one does not push along the other.

@@ -73,7 +73,7 @@ Pure water takes light at 700 nm, 0.62 per metre [@pope1997]. Which jump is it?
 - *(a)* Turn 700 nm into cm⁻¹. Divide by 3, 4, 5 and 6. Compare with the fourth column of the table in @sec:shk-blue-of-water.
 - *(b)* Does 700 nm belong to a whole number of O-H steps?
 - *(c)* Bands in a liquid are a hundred times wider than lines in a thin gas. What does this have to do with your answer?
-- *(d)* Take $\tilde\omega_\mathrm e$ = 3608 and $\tilde\omega_\mathrm ex_\mathrm e$ = 52.5 cm⁻¹ for the O-H bond in water. Where are seven steps? Why does nobody name this band?
+- *(d)* Take $\tilde\omega_\mathrm e$ = 3608 and $\tilde\omega_\mathrm ex_\mathrm e$ = 52.5 cm⁻¹ for the O-H bond in water. Where are seven steps? Look for them in the table: per metre it has 0.0064 at 440 nm, 0.0092 at 450, 0.0097 at 452.5, 0.0096 at 457.5 and 0.0098 at 460 [@pope1997].
 :::
 
 ::: exercise exr:shk-slope-from-area {level=2 kind=computation}

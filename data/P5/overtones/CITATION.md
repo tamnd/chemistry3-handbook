@@ -17,4 +17,5 @@ For each step of the shaking, from the lowest state up: the place of the band an
 - The areas are not measured band by band. They are sums over lists of lines, and the site gives no error for a single band.
 - `fetch.py DIR` loads the lists again and makes the sums again. All areas come back within half a percent.
 - The list of hydrogen chloride has only a few lines for five steps, and so our table stops at four.
+- Chapter 4 prints the dipoles of the first four shaking states of both gases. They are not in the table. They come from the same two lists: for each state we took the line from one step of turning to none inside that state, with its rate $A$ and its place $\tilde\nu$, and solved $A = 3.136 \times 10^{-7}\, \tilde\nu^3 \mu^2 / 3$ for the dipole $\mu$ in debye. The rate is in 1/s and the place in 1/cm.
 - We did not look up which lines of the lists were measured and which were calculated. The weakest bands may come from a calculation only.

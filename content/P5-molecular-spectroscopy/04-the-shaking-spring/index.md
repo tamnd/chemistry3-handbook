@@ -10,7 +10,7 @@ A glass of water has no colour. Hold it against a white wall, and the wall stays
 
 A deep swimming pool with white walls is blue. You could say that it mirrors the sky. But a pool in a hall, under a white roof, is blue too [@wikipediawatercolor2026]. Nobody has put a dye into it. The same water, one glass of it, looks like nothing.
 
-Think of a long white tube. Fill it in your mind with pure water, and look through it from one end at a white lamp. After a metre you may doubt. After five metres you do not: the white has turned blue-green, and the red is gone. With air in the tube the lamp stays white.
+Think of a long white tube. Fill it in your mind with pure water, and look through it from one end at a white lamp. After a metre you may doubt. After five metres you do not: the white has turned blue-green, and most of the red is gone. With air in the tube the lamp stays white.
 
 So water does take light. It takes a small share on each metre, and it takes it from the red end. For most coloured things the reason is an electron that jumps. The electrons of water jump only in the ultraviolet. Something else in the water is at work, and it is a thing that this volume has met only in the dark, in the infrared.
 

@@ -100,7 +100,7 @@ Three answers for the energy that breaks hydrogen chloride from its lowest state
 Two valleys with the same bottom. The dashed one is the curve of Morse, the solid one flattens sooner. The four measured steps lie in the shaded part, and there nobody can tell the two apart. The solid curve is drawn to end at the right height, and it is not measured.
 :::
 
-One could think that the way through two lines always gives too much. Many books say so. Carbon monoxide does not obey. Its lines give 1051 kJ/mol, and breaking it costs 1072 [@koput2024]. Here the estimate is too *low*, by 2 %. So take such a depth as a guess with an error of ten or twenty percent, in either direction. A better way uses many steps, up to near the end. Chapter 8 goes it.
+One could think that the way through two lines always gives too much. Many books say so. Carbon monoxide does not obey. Its lines give 1050 kJ/mol, and breaking it costs 1072 [@koput2024]. Here the estimate is too *low*, by 2 %. So take such a depth as a guess with an error of ten or twenty percent, in either direction. A better way uses many steps, up to near the end. Chapter 8 goes it.
 
 ::: check chk:shk-which-curve
 @fig:shk-check-curve shows two ladders, seen from the bottom up, and two valleys.

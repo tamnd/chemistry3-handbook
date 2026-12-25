@@ -35,12 +35,12 @@ def draw(c):
             if n % 2:
                 c.polygon([(x - 0.2, y - 0.4), (x + 5.4, y - 0.4), (x + 5.4, y + 0.4), (x - 0.2, y + 0.4)], color=tint(GREY, 0.9), width=0, fill=tint(GREY, 0.92), layer=BACK)
             if n < 3:
-                say(c, x + 0.75, y, f"{found[n - 1]:,.1f}", pos="center", size="normalsize")
+                say(c, x + 0.75, y, f"{found[n - 1]:{",.1f" if found[n - 1] >= 10000 else ".1f"}}", pos="center", size="normalsize")
                 words = "from these two" if n == 1 else "come both constants"
                 say(c, x + 3.55, y, words, pos="center", color=GREY)
             else:
-                say(c, x + 2.6, y, f"{line(w, a, n):,.1f}", pos="center", size="normalsize", color=colour)
-                say(c, x + 4.5, y, f"{found[n - 1]:,.1f}", pos="center", size="normalsize")
+                say(c, x + 2.6, y, f"{line(w, a, n):{",.1f" if line(w, a, n) >= 10000 else ".1f"}}", pos="center", size="normalsize", color=colour)
+                say(c, x + 4.5, y, f"{found[n - 1]:{",.1f" if found[n - 1] >= 10000 else ".1f"}}", pos="center", size="normalsize")
                 c.arrow((x + 3.3, y), (x + 3.75, y), color=GREY, width=0.8, both=True)
     for n in range(1, 5):
         say(c, 0.1, 5.2 - 0.8 * n, f"{n} step" + ("s" if n > 1 else ""))

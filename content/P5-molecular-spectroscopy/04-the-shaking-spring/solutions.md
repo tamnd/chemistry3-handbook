@@ -38,7 +38,7 @@ title: Solutions
 ## First steps
 
 ::: solution exr:shk-stiffness-of-co
-- *(a)* $6.856 \cdot (2143/130.28)^2$ = 1855 N/m, almost four times as stiff.
+- *(a)* $6.856 \cdot (2143.3/130.28)^2$ = 1856 N/m, almost four times as stiff.
 - *(b)* $130.28 \cdot \sqrt{481/6.856}$ = 1091 cm⁻¹.
 - *(c)* The masses. The hydrogen atom is light, and this lifts the line of $\ce{HCl}$ far above the one of $\ce{CO}$.
 :::
@@ -88,7 +88,7 @@ title: Solutions
 - *(a)* 14,286 cm⁻¹. Divided by 3, 4, 5 and 6 this is 4762, 3571, 2857 and 2381. The table has 3333 for four steps and 3300 for five.
 - *(b)* No. It lies between four steps (750 nm) and five steps (606 nm).
 - *(c)* The bands are so wide that they run into each other. At 700 nm the light goes to the edge of the band of four steps and to mixtures of O-H steps with another motion.
-- *(d)* $7 \cdot 3608 - 56 \cdot 52.5$ = 22,316 cm⁻¹, or 448 nm, in the blue. Each further step costs a large factor, and the absorption there is 0.009 per metre in all. The band is drowned by the edges of its neighbours.
+- *(d)* $7 \cdot 3608 - 56 \cdot 52.5$ = 22,316 cm⁻¹, or 448 nm, in the blue. The table climbs steeply up to 450 nm, stops at 452.5 nm, goes down a little and then climbs again. This faint hump stands close to the forecast. It can be the band of seven steps, but the table does not say so. Each further step costs a large factor, and so the hump is hard to see beside its neighbours.
 :::
 
 ::: solution exr:shk-slope-from-area

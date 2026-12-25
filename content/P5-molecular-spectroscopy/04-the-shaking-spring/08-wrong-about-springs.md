@@ -7,7 +7,7 @@ Three wrong pictures of a bond, and one of the sea. The first one has been met i
 ## At rest until light comes? {#sec:shk-at-rest}
 
 ::: misconception mis:shk-spring-at-rest (A bond hangs still until light sets it in motion)
-A spring in a shop hangs still. So one thinks of the molecule as a drawing with straight lines, and of light as the hand that pulls at it. A group around Laura Wright asked students of organic chemistry about infrared spectra. Some pictured the molecules as standing still, and some had the energy coming only from outside [@wright2020ir]. (We read the summary and not the whole paper.)
+A spring in a shop hangs still. So one thinks of the molecule as a drawing with straight lines, and of light as the hand that pulls at it. Lyniesha Wright and Maria Oliver-Hoyo asked students of organic chemistry about infrared spectra. Some pictured the molecules as standing still, and some had the energy coming only from outside [@wright2020ir]. (We read the summary and not the whole paper.)
 
 A bond has half a step of energy in its lowest state, and nobody can take it away. Light does not start the motion. It makes it larger.
 

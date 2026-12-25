@@ -63,7 +63,7 @@ Pure water has the absorption 0.0092 per metre at 450 nm, in the blue, and 0.340
 *Look back.* A glass of water is 6 cm wide. It takes 2 % of the red light. Nobody sees that.
 :::
 
-This is the answer to the question of the opening. The red has gone into the shaking of O-H bonds, by four, five and six steps at once. (Some of the light goes to neighbours of these jumps: three steps of the O-H bond and one step of another motion. Lists of the bands name such mixtures at 740 and 660 nm [@wikipediawatercolor2026]. Two bonds that share one oxygen are not two lonely springs, as Section 5 and Chapter 6 tell.)
+This is the answer to the question of the opening. The red has gone into the shaking of O-H bonds, by four, five and six steps at once. (Lists of the bands share the steps out between the two stretches of the molecule. Then the band near 740 nm has four steps of O-H, one of one stretch and three of the other. The band at 660 nm is a mixture: four steps of O-H and one step of the bend [@wikipediawatercolor2026]. Two bonds that share one oxygen are not two lonely springs, as Section 5 and Chapter 6 tell.)
 
 Why do so few things have their colour from this? Most bonds between heavy atoms have small steps. C=O would need eight steps or more to reach the red, and so many steps at once leave hardly anything. Only a light atom on a stiff spring gets to the visible with four. And only something that is there in metres shows it.
 
