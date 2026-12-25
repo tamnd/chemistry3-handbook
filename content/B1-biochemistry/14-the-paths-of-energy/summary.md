@@ -5,7 +5,7 @@ title: Summary
 Here is the map of the first page again (@fig:nrg-summary). It has not changed. But now each sign on it says something: where the lines meet, where carbon goes out, where ATP pays, and where a product stands on the brake.
 
 ::: figure fig:nrg-summary {fig=b1-14-summary-paths width=1}
-The map with four signs. Three doors for CO₂, two places where ATP pays for a step, the empty carrier that must come back, and the brakes at the beginnings of the lines.
+The map with four signs. Three doors for CO₂, two places where ATP pays for a step, the empty carrier that must come back, and two brakes early on the line of the sugar.
 :::
 
 - *Three lines, one place.* Sugar, fat and part of the protein all become an acetyl group with two carbon atoms. The ring takes it in and lets two others go (@sec:nrg-three-lines, @sec:nrg-count-carbon).

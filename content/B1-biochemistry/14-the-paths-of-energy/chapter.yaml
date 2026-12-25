@@ -29,6 +29,7 @@ figures:
   - b1-14-lab-foam-against-time
   - b1-14-error-energy-in-the-bond
   - b1-14-problem-cut-line
+  - b1-14-problem-yeast-curves
   - b1-14-summary-paths
 sims: []
 data: []
