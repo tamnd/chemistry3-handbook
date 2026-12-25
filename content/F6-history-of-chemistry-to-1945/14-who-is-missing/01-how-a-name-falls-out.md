@@ -65,7 +65,7 @@ In 1914 Otto Hönigschmid and Stefanie Horovitz weighed lead from a uranium ore,
 
 What happened at the third? We looked at three places where a chemist of the time or a later reader might meet her.
 
-In his Nobel lecture for 1914 Theodore Richards thanks the people who had sent him lead. He names five of them, and one is a woman, Ellen Gleditsch. Then he says that his result was confirmed by "Madame Curie and Otto Hönigschmid" [@nobelrichards1914]. Horovitz has disappeared, in half a sentence. In December 1922 Frederick Soddy spoke at the same desk in Stockholm. He says "Hönigschmid and Mlle. Horovitz", and he says it two times [@nobelsoddy1921]. The great dictionary of the lives of scientists has an entry on Hönigschmid. It is a good entry. Her name is not in it [@dsbhonigschmid].
+In his Nobel lecture for 1914 Theodore Richards thanks the people who had sent him lead. He names five of them, and one is a woman, Ellen Gleditsch. Then he says that his result was confirmed by "Madame Curie and Otto Hönigschmid" [@nobelrichards1914]. Horovitz has disappeared, in half a sentence. In December 1922 Frederick Soddy spoke at the same desk in Stockholm. He names her two times, once as "Mlle. Horovitz" and once as "Horovitz" [@nobelsoddy1921]. The great dictionary of the lives of scientists has an entry on Hönigschmid. It is a good entry. Her name is not in it [@dsbhonigschmid].
 
 ::: figure fig:wim-horovitz {fig=f6-14-horovitz-four-doors width=1}
 Two names on the paper of 1914, and what became of them in the places that we opened. No bad will is needed for the gaps. It is enough that each writer shortens a little.

@@ -33,8 +33,8 @@ say:
     en: "Two or fewer is seldom now. If this were the true share, you would have to ask further."
     vi: "Bây giờ hai hoặc ít hơn là hiếm. Nếu đây là tỉ lệ thật thì ta phải hỏi tiếp."
   no:
-    en: "A blind lot would hardly ever give so few. If this were the true share, it would not be chance."
-    vi: "Rút thăm mù gần như không bao giờ cho ít như vậy. Nếu đây là tỉ lệ thật thì đó không phải là ngẫu nhiên."
+    en: "A blind lot would hardly ever give so few. If this were the true share, it would hardly be chance."
+    vi: "Rút thăm mù gần như không bao giờ cho ít như vậy. Nếu đây là tỉ lệ thật thì đó khó mà là ngẫu nhiên."
 # Computed in Python with fractions.
 checks:
   - in: {share: 2}

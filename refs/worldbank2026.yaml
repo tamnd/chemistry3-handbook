@@ -7,6 +7,6 @@ year: 2026
 url: "https://api.worldbank.org/v2/country/DEU;FRA;JPN;GBR;VNM;IND;KOR/indicator/SP.POP.TECH.RD.P6"
 accessed: 2026-12-24
 open: true
-note: "The second series is SP.POP.SCIE.RD.P6. The figures come from the UNESCO Institute for Statistics. We used the years 2016 to 2018."
+note: "The second series is SP.POP.SCIE.RD.P6. Figures of the UNESCO Institute for Statistics, 2016 to 2018."
 uses:
   F6/14: "How many technicians there are for one researcher today."

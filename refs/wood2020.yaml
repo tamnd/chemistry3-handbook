@@ -10,6 +10,6 @@ year: 2020
 url: "https://api.crossref.org/works/10.1098/rspb.2020.0877"
 accessed: 2026-12-24
 open: true
-note: "Only the abstract was read, in the open record of Crossref."
+note: "Only the abstract was read."
 uses:
   F6/14: "What names stand in textbooks of biology."

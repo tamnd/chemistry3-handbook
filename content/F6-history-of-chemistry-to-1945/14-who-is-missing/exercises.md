@@ -37,14 +37,14 @@ From 1908 on women could become "subscribers" of the Chemical Society, with fewe
 ::: exercise exr:wim-two-books (Two books, forty years apart) {level=2 kind=data}
 @fig:wim-two-books shows the count of two schoolbooks. Both books are invented.
 
-::: figure fig:wim-two-books {fig=f6-14-problem-two-books width=1}
-Two invented schoolbooks. For each one you see how many people have a name in it, how many of them are women, and how many worked outside Europe and North America.
-:::
-
 1. Work out the two shares for each book.
 2. Four of the six women in book B stand together in one box on one page, with the title "Women in chemistry". Work out the share for the book without this page. Is it cheating to count the page? Is it cheating not to say it?
 3. The counters tell you now that for book A "Boyle's law" was *not* counted as a person, and for book B it was. In which direction could this move the shares?
 4. Say that the authors of both books had picked their names by lot from a list with ten percent women. How often would a book with 40 names then have one woman or none? What may you conclude about book A?
+
+::: figure fig:wim-two-books {fig=f6-14-problem-two-books width=1}
+Two invented schoolbooks: the people with a name, the women among them, and those who worked outside Europe and North America.
+:::
 :::
 
 ::: exercise exr:wim-twelve-people (Twelve people, four names) {level=2 kind=context views=true}

@@ -97,7 +97,7 @@ You can write such a line yourself, and it takes five steps.
 
 *A fair line:* "In May 1940 a group in Oxford led by Howard Florey showed that penicillin saves mice from deadly bacteria. Ernst Chain and Norman Heatley got the substance out of the mould, which came from Alexander Fleming. Heatley watched the mice through the night. For the treatment of human beings six women grew the mould: Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster and Patricia McKegney."
 
-*What did it cost?* The first line has 10 words, and the second one has about 60. *Check:* the longer one is not only more polite. It is more *right*. It tells you that penicillin had to be grown, and this was the main difficulty of the next three years.
+*What did it cost?* The first line has 10 words, and the second one has about 65. *Check:* the longer one is not only more polite. It is more *right*. It tells you that penicillin had to be grown, and this was the main difficulty of the next three years.
 :::
 
 ::: figure fig:wim-line {fig=f6-14-line-of-thanks width=1 interactive=line-of-thanks}

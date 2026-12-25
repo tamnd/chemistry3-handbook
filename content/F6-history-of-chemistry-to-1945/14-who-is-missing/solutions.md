@@ -35,7 +35,7 @@ title: Answers
 ::: solution exr:wim-find-the-door
 1. At the second door. No printed page has the name. It never gets through, as far as we know.
 2. Her name got through work and print. It stopped at the third door for years, and at the fourth: lectures are the schoolbook of those who hear them. Then it came back, because the book was printed again. Today it is in books on the history of chemistry, and in this one.
-3. It nearly stopped at the second door and got through. The voice in the room was that of another person, and the name on the printed page was hers. In 1962 the same academy elected her.
+3. It nearly stopped at the second door and got through. The voice in the room was that of another person, and the name on the printed page was hers. In 1962 the same academy elected her as a corresponding member.
 4. At the second door, for the translation. It got through more than a hundred years later: an encyclopedia tells that Lady Rayleigh made it.
 :::
 
@@ -194,6 +194,6 @@ Nobody can check this answer today. You will know that it is good if it has a nu
 ::: solution exr:wim-in-eighty-years
 1. For example: 18 percent women, 18 percent of the lines from outside Europe and North America, 17 percent of these without a name, and nine of ten sources in English. She will find it in the first hour, because we have printed it.
 2. In a book of eighty years ago one sees at once who is missing in the pictures, and how the author speaks about people in the colonies. For ours one can only try. Perhaps she asks why we wrote so much about discoverers and so little about those who kept a thing running for forty years. Perhaps she asks for the animals: the eight mice of Oxford stand in this volume, and we never asked what we owe them.
-3. Paper lasts longest, if it stands in a dry room in more than one place. Scans last as long as somebody pays for the machines. Web pages go first, and many of our newer sources are web pages. That is why the list of sources says on which day we opened them.
+3. Paper lasts longest, if it stands in a dry room in more than one place. Scans last as long as somebody pays for the machines. Web pages go first, and many of our newer sources are web pages. That is why the list of sources says in which year we opened them.
 4. This one is yours. A tip: do not write about what is famous. That will reach her without you.
 :::
