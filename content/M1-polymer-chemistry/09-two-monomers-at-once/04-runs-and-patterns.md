@@ -61,7 +61,7 @@ If the product is below 1, A and B change more often than by chance. If it is 0,
 | our model pair | 4 | 0.25 | 1 | without memory |
 | methyl methacrylate, dibutyl itaconate | 3.53 | 0.38 | 1.3 | nearly without memory |
 
-Why would an end take the other kind? One monomer has a double bond that is rich in electrons and the other one has a poor one. The poor radical looks for the rich double bond, and the rich radical for the poor one. Radicals with a taste for rich or for poor double bonds are in Volume O1. Styrene is the rich one here, and maleic anhydride the poor one [@smith2025].
+Why would an end take the other kind? One monomer has a double bond that is rich in electrons and the other one has a poor one. The poor radical looks for the rich double bond, and the rich radical for the poor one. Styrene is the rich one here, and maleic anhydride the poor one [@smith2025]. Rich and poor places of a molecule are in Volume O1 (@def:whe-electron-rich).
 
 ## One unit back {#sec:cop-one-unit-back}
 
