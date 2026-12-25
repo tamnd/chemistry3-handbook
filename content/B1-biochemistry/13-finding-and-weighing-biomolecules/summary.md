@@ -26,7 +26,7 @@ Five tools on one card: sieve, books, ladder, mass and shape. For each one, what
 | ------------------------ | ------------ | ------------------------------ |
 | $V = 35 + 55K$, in mL | @eq:wgh-size-column | for this one column, and for a protein that does not stick to the beads |
 | $A = 5500$ for each Trp, $1490$ for each Tyr, $125$ for each disulfide bond, times mol/L | @ex:wgh-absorbance | at 280 nm in a cell of 1 cm; a protein in water without DNA |
-| $\log_{10} M = $ a straight line in the distance | @sec:wgh-read-ladder | between the rungs of the ladder, for chains that take up detergent as the ladder does |
+| $\log_{10} M$ falls on a straight line with the distance | @sec:wgh-read-ladder | between the rungs of the ladder, for chains that take up detergent as the ladder does |
 | $m = (M + 1.0073\,z)/z$ | @eq:wgh-mz | all charges are protons |
 | $z = (m_2 - 1.0073)/(m_1 - m_2)$ | @eq:wgh-charge | the peaks are neighbours in *one* family, and $m_1$ is the larger one |
 

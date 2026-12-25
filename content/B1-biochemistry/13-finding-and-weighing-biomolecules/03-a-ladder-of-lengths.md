@@ -31,7 +31,7 @@ In plain water all these rods would now run at nearly the same speed, and we wou
 Wait, though. In the column of @sec:wgh-size the *large* ones were faster. Why is it the other way round here? Because the column has a street between the beads. Whoever is too large for the tunnels takes the street. The gel has no street. It is one net from wall to wall, and everybody has to go through.
 
 ::: definition def:wgh-sds-page (Gel with detergent, SDS-PAGE) {lean="none: a definition"}
-In a *gel with detergent* the proteins are unfolded and covered with SDS, and an electric field pulls them through a net of threads. The distance that a chain runs depends nearly only on its *length*. In the laboratory one calls it SDS-PAGE. The last four letters stand for the net and for the electric field.
+In a **gel with detergent** the proteins are unfolded and covered with SDS, and an electric field pulls them through a net of threads. The distance that a chain runs depends nearly only on its *length*. In the laboratory one calls it SDS-PAGE. The last four letters stand for the net and for the electric field.
 :::
 
 The proteins cannot be seen while they run. At the end the gel is dyed, often with the blue dye of the last section, and each crowd of equal chains shows as a blue stripe, a *band*.

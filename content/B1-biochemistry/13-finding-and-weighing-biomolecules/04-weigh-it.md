@@ -77,7 +77,7 @@ One piece of ubiquitin is LIFAGK. Where does it stand with one proton?
 :::
 
 ::: definition def:wgh-peptide-map (List of peptide masses) {lean="none: a definition"}
-Cut a protein with an enzyme that cuts at known places, and measure the masses of the pieces. This is its *list of peptide masses*. One compares it with the lists that a computer makes from all known sequences, and the protein whose list fits best is the candidate.
+Cut a protein with an enzyme that cuts at known places, and measure the masses of the pieces. This is its **list of peptide masses**. One compares it with the lists that a computer makes from all known sequences, and the protein whose list fits best is the candidate.
 :::
 
 ::: figure fig:wgh-two-lists {fig=b1-13-list-against-list width=1}

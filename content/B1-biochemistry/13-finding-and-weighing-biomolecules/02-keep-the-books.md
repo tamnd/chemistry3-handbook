@@ -51,7 +51,7 @@ T is an enzyme, and it does one job on one small molecule. No other protein in t
 Divide the two numbers, and you have the most useful one in this chapter.
 
 ::: definition def:wgh-specific-activity (Specific activity) {lean="none: a definition"}
-The *specific activity* $a$ of a protein solution is its activity, divided by the mass of *all* the protein in it. One writes it in units per milligram. When other proteins leave and the enzyme stays, $a$ rises. When all of the protein is the working enzyme, $a$ has reached its highest value and rises no more.
+The **specific activity** $a$ of a protein solution is its activity, divided by the mass of *all* the protein in it. One writes it in units per milligram. When other proteins leave and the enzyme stays, $a$ rises. When all of the protein is the working enzyme, $a$ has reached its highest value and rises no more.
 :::
 
 ## The books of our soup {#sec:wgh-books-soup}

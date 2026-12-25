@@ -9,7 +9,7 @@ Somebody has no beads with the partner of T. So he sends the soup through the si
 
 It may be. But what does a band say? It says that chains of *this length* are there. In our soup T has 30.0 kDa and D has 31.2, and the two bands lie half a millimetre apart, under one blue stripe a millimetre thick (@fig:wgh-error-band). By the rules of our game the blue stripe is almost three quarters D. And a rubbish protein of which there is only a little can be too pale to see.
 
-So turn the sentence round, and it is right: *two bands mean two lengths*. A gel can show that a protein is *not* pure. To say that it *is* pure you need a second witness that asks for another property: the books, which stand at about 90 units per milligram and not at 333, or the masses of the family, or the list of pieces. The more different the questions are, the more a common answer is worth.
+So turn the sentence round, and it is right: *two bands mean two lengths*. A gel can show that a protein is *not* pure. To say that it *is* pure you need a second witness that asks for another property: the books (@sec:wgh-books-soup), which stand at about 90 units per milligram and not at 333, or the masses of the family, or the list of pieces. The more different the questions are, the more a common answer is worth.
 :::
 
 ::: figure fig:wgh-error-band {fig=b1-13-error-one-band-is-pure width=1}
