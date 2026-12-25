@@ -26,8 +26,8 @@ A cell needs 60 mmol of ATP. *How much glucose does it need if it burns the suga
 
 The number 30 is for an animal cell under good conditions, and Chapter 11 counts it. Yeast gets fewer. A study on yeasts speaks of about ten times as much ATP from a glucose with oxygen [@malina2021]. So 15 is no constant of nature, but "about ten to fifteen times" is a safe sentence.
 
-::: figure fig:fer-same-work {fig=b2-06-same-work-more-sugar interactive=half-the-air width=1}
-Sugar for 60 ATP. A part of the sugar meets oxygen and is burned, and the rest is fermented. A little oxygen changes a lot. Computed with 30 ATP and 2 ATP for each glucose.
+::: figure fig:fer-same-work {fig=b2-06-same-work-more-sugar width=1}
+The same 60 ATP on two roads. Each hexagon is one glucose. Computed with 30 ATP for a burned glucose and 2 for a fermented one.
 :::
 
 ## A little oxygen goes a long way {#sec:fer-a-little-oxygen}
@@ -36,7 +36,11 @@ What if there is oxygen for a part of the sugar only? Say a share $x$ of the glu
 
 $$ 30x + 2(1 - x) = 2 + 28x\ \ \text{ATP}. $$
 
-Look at @fig:fer-same-work. The line does not fall evenly. With $x = 0.1$ a glucose gives $2 + 2.8 = 4.8$ ATP, and the cell needs 12.5 glucose in place of 30. *One sugar in ten with oxygen, and the need is less than half.* The step from 0.9 to 1.0 saves only 0.2. This is why the first bubbles of air matter so much to a cell in need.
+::: figure fig:fer-half-air {fig=b2-06-half-the-air interactive=half-the-air width=1}
+Sugar for 60 ATP when a part of it meets oxygen and is burned, and the rest is fermented. A little oxygen changes a lot. Computed with 30 ATP and 2 ATP for each glucose.
+:::
+
+Look at @fig:fer-half-air. The line does not fall evenly. With $x = 0.1$ a glucose gives $2 + 2.8 = 4.8$ ATP, and the cell needs 12.5 glucose in place of 30. *One sugar in ten with oxygen, and the need is less than half.* The step from 0.9 to 1.0 saves only 0.2. This is why the first bubbles of air matter so much to a cell in need.
 
 Louis Pasteur saw the other side of it. In 1857 he found that yeast in a broth with much air grew more and fermented less [@wikipediapasteureffect2026]. A cell that gets more from each sugar takes less of it. The effect bears his name.
 

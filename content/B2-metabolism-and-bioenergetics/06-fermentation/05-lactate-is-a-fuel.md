@@ -20,13 +20,17 @@ For ethanol it is 92 percent (@fig:fer-fuel-left). Fermentation has hardly touch
 
 What does a body do with 94 percent of a fuel? It does not throw it away. Lactate goes out of the cell into the blood. Even at rest there is about 1 mmol/L of it, ten times as much as pyruvate [@brooks2020].
 
-- *The heart, and muscles that work with oxygen,* take it up, turn it back into pyruvate and burn it. That is @eq:fer-lactate-step read from right to left. It works because these cells keep their trays empty and their pyruvate low.
+- *The heart, and muscles that work with oxygen* (@fig:fer-travels), take it up, turn it back into pyruvate and burn it. That is @eq:fer-lactate-step read from right to left. It works because these cells keep their trays empty and their pyruvate low.
 - *The liver* can build glucose from it and send the sugar back to the blood. The round trip is called the *Cori cycle* [@wikipediacoricycle2026]. It costs the liver 6 ATP for each glucose, and the muscle got 2. So the round trip makes no energy. It moves the work from the muscle to the liver. Chapter 14 walks this way.
 
-A review by George Brooks puts the larger part on the first road. In exercise about three quarters or more of the lactate is burned in the same tissue or in working muscles and the heart [@brooks2020]. He also reminds us that lactate forms in muscles that have oxygen. It is a load that goes from cells with much glycogen to cells with much oxygen.
+A review by George Brooks puts the larger part on the first road. In exercise about three quarters or more of the lactate is burned in the same tissue or in working muscles and the heart [@brooks2020]. He also reminds us that lactate forms in muscles that have oxygen. It is a load that goes from cells with much glycogen to cells with much oxygen. In @fig:fer-electrons you can follow the electrons on this way.
 
-::: figure fig:fer-travels {fig=b2-06-lactate-travels interactive=follow-the-electrons width=1}
-The 24 electrons of one glucose. Four are on the trays for a moment, then all are in two lactate. The blood carries them to a cell with oxygen, and there they are burned. No electron is lost on the way.
+::: figure fig:fer-travels {fig=b2-06-lactate-travels width=1}
+Two roads from a muscle in a sprint. Lactate goes to the heart and is burned there. Or it goes to the liver, and new glucose comes back.
+:::
+
+::: figure fig:fer-electrons {fig=b2-06-follow-the-electrons interactive=follow-the-electrons width=1}
+The 24 electrons of one glucose at four stations. Four of them are on the trays for a moment, then all are in two lactate. The blood carries them to a cell with oxygen. No electron is lost on the way.
 :::
 
 For a long time lactate was thought to be waste, a sign that a muscle is short of air. The name of the chapter fits yeast better than you. In your body fermentation is a loan. The trays are emptied now, and the oxygen pays later and elsewhere.

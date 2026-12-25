@@ -79,7 +79,7 @@ A baker knows that a dough with much salt rises slowly, and that a dough with mu
 :::
 
 ::: exercise exr:fer-one-in-ten {level=2 kind=computation}
-Go back to @fig:fer-same-work with $x = 0.1$ and 60 mmol of ATP. The cell needs 12.5 mmol of glucose.
+Go back to @fig:fer-half-air with $x = 0.1$ and 60 mmol of ATP. The cell needs 12.5 mmol of glucose.
 
 1. How much of it is burned, how much is fermented, and how much ATP comes from each part?
 2. How much ethanol leaves?
@@ -89,12 +89,16 @@ Go back to @fig:fer-same-work with $x = 0.1$ and 60 mmol of ATP. The cell needs 
 :::
 
 ::: exercise exr:fer-report-with-a-hole {level=2 kind=computation}
-*Close the books.* A report on some bacteria says: "From 10 mmol of glucose we got 14 mmol of ethanol, 6 mmol of acetate and 20 mmol of CO₂."
+*Close the books.* @fig:fer-problem-books has three fermentations of 10 mmol of glucose. The books of the first two close. The third one is from a report on some bacteria: "We got 14 mmol of ethanol, 6 mmol of acetate and 20 mmol of CO₂."
 
-1. Close the carbon.
-2. Close the electrons. An acetate ion has 8 of them. How many are missing?
+1. Show for the second one that carbon and electrons close. Then close the carbon of the third one.
+2. Close the electrons of the third one. An acetate ion has 8 of them. How many are missing?
 3. What was forgotten in the report, and how much of it?
 4. A step from pyruvate to acetate loads a tray. Count all the trays that are loaded and all that ethanol empties. Does your answer to 3 fit?
+:::
+
+::: figure fig:fer-problem-books {fig=b2-06-problem-other-fermentations width=1}
+For @exr:fer-report-with-a-hole. Three fermentations of 10 mmol of glucose, with the products in mmol. The last box is empty. The numbers are made for this page.
 :::
 
 ::: exercise exr:fer-tray-elsewhere {level=2 kind=context views=true}

@@ -133,11 +133,11 @@ title: Answers
 :::
 
 ::: answer exr:fer-report-with-a-hole
-1. $28 + 12 + 20 = 60$. It closes. 2. 24 are missing. 3. Hydrogen, 12 mmol. 4. 26 loaded, 14 emptied, 12 left for the hydrogen.
+1. The second one has 60 and 240, and the third one has 60 mmol of carbon. 2. 24 are missing. 3. Hydrogen, 12 mmol. 4. 26 loaded, 14 emptied, 12 left for the hydrogen.
 :::
 
 ::: solution exr:fer-report-with-a-hole
-1. All 60 mmol of carbon are there.
+1. Second: carbon $30 + 20 + 10 = 60$, electrons $120 + 120 = 240$. Third: carbon $28 + 12 + 20 = 60$. All of it is there.
 2. $14 \times 12 + 6 \times 8 = 216$ mmol, and 240 went in. 24 are missing.
 3. Something with electrons and without carbon: H₂. Each molecule carries two, so it is 12 mmol. A gas is easy to forget.
 4. Glycolysis loads 20. The way to 6 acetate loads 6 more. Ethanol empties 14. The other 12 have to give their electrons to H⁺, and this makes 12 H₂. It fits.
