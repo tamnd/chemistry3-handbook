@@ -1,7 +1,7 @@
 ---
 title: Lời nói đầu
 source: content/B1-biochemistry/00-front/01-b1-preface.md
-source_hash: 7c8c78c2
+source_hash: 1d3db681
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -47,4 +47,4 @@ Sách không có cách làm việc với vi khuẩn, virus, tế bào, máu hay 
 
 Một tác giả lập kế hoạch và dẫn dắt cuốn sách này. Các tác tử AI viết phần lớn lời văn, hình vẽ và chương trình, rồi những tác tử khác đọc và sửa từng chương. Bản tiếng Việt cũng do một tác tử AI viết, và hai tác tử khác đọc lại. Hình dạng của các protein lấy từ các tệp của Protein Data Bank, nơi những người đã đo chúng để lại cho mọi người dùng. Khoảng cách và góc trên các trang này được tính từ những tệp ấy. Con số nào lấy từ một bài báo thì có nguồn ở bên cạnh, và khi chúng tôi chỉ đọc được phần tóm tắt, lời văn nói rõ như thế.
 
-Có những việc chưa làm. Tập này còn là bản nháp, và các chương ra dần từng chương một. Chưa có người nào đọc nó từ trang đầu đến trang cuối. Chưa có người nào làm thử các bài thực hành ở nhà. Chưa có người nào được đào tạo về an toàn đọc các trang an toàn. Chưa có giáo viên nào xem các từ tiếng Việt. Nếu bạn làm một trong những việc ấy, hãy cho chúng tôi biết ở github.com/tamnd/chemistry3-handbook.
+Có những việc chưa làm. Tập này còn là bản nháp. Mười bốn chương đều đã viết xong, nhưng bản tiếng Việt ra dần từng chương một. Chưa có người nào đọc nó từ trang đầu đến trang cuối. Chưa có người nào làm thử các bài thực hành ở nhà. Chưa có người nào được đào tạo về an toàn đọc các trang an toàn. Chưa có giáo viên nào xem các từ tiếng Việt. Nếu bạn làm một trong những việc ấy, hãy cho chúng tôi biết ở github.com/tamnd/chemistry3-handbook.

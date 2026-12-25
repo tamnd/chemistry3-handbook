@@ -33,9 +33,6 @@ def materials():
             if "kind=home" in line and found:
                 for part in found[1].split(", "):
                     out.setdefault(part.split(" ")[0], set()).add(int(path.parent.name[:2]))
-    if not list(CONTENT.glob("14-*")):                    # until Chapter 14 is on main
-        for name in ("water", "yeast", "sugar", "warm-water", "thermometer", "safety-glasses", "paper"):
-            out.setdefault(name, set()).add(14)
     return out
 
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure b1-00-one-egg from figs/B1/b1-00-one-egg.py, function egg; no label -->
-<metadata id="m3-figure">{"name": "b1-00-one-egg", "source": "figs/B1/b1-00-one-egg.py", "function": "egg", "labels": [], "sha256": "aa8183baf68c4d30b55c1c724c9f51224859c2cb1544ae5283395043ba09f0f3", "kind": "story", "alt": "One egg in a dark pan, seen from above. In the left half the white is clear and one sees the pan through it. In the right half it is white and firm. A circle on the left shows four threads, each one folded to a small ball. A circle on the right shows the same threads open and caught in one another. Below stands what is the same: the atoms, and each bond along a chain."}</metadata>
+<!-- figure b1-00-one-egg from figs/B1/b1-00-one-egg.py, function egg; fig:b1-one-egg -->
+<metadata id="m3-figure">{"name": "b1-00-one-egg", "source": "figs/B1/b1-00-one-egg.py", "function": "egg", "labels": ["fig:b1-one-egg"], "sha256": "aa8183baf68c4d30b55c1c724c9f51224859c2cb1544ae5283395043ba09f0f3", "kind": "story", "alt": "One egg in a dark pan, seen from above. In the left half the white is clear and one sees the pan through it. In the right half it is white and firm. A circle on the left shows four threads, each one folded to a small ball. A circle on the right shows the same threads open and caught in one another. Below stands what is the same: the atoms, and each bond along a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
