@@ -1,0 +1,13 @@
+key: nguyenlamp2025
+type: dataset
+authors: ["Nguyen Nguyen Duc"]
+title: "Spectral calibrated spectra by SpectrumMate"
+publisher: Zenodo
+year: 2025
+doi: 10.5281/zenodo.14625451
+url: https://zenodo.org/records/14625451
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Version 1 of 10 January 2025. Six files with spectra of a lamp and of the sun. The file of the lamp is in data/A3/mercury-lamp-open."
+uses:
+  A3/04: "The spectrum of a lamp with mercury, and the scale of a real instrument that is wrong by about a tenth of a nanometre."
