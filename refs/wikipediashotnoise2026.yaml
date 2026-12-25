@@ -1,0 +1,11 @@
+key: wikipediashotnoise2026
+type: web
+title: "Shot noise"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Shot_noise"
+accessed: 2026-12-25
+open: true
+note: "Read for this: the scatter of a count of electrons or photons is the square root of its mean, the formula for the noise of a current in a band of frequencies, and the name of Walter Schottky with the year 1918."
+uses:
+  A3/02: "The noise of a count and of a current."
