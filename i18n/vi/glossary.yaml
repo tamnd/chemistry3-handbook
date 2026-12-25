@@ -8339,3 +8339,184 @@ entries:
     home: Q1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  # B2 Metabolism and Bioenergetics
+  - en: respiratory quotient
+    vi: hệ số hô hấp
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; RQ; \"thương số hô hấp\" is in use too"
+  - en: mass action ratio
+    vi: tỉ số tác dụng khối lượng
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; the reaction quotient with the concentrations of a living cell"
+  - en: biochemical standard state
+    vi: trạng thái chuẩn sinh hoá
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; the standard state with pH 7"
+  - en: phosphoryl transfer
+    vi: sự chuyển nhóm phosphoryl
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phosphocreatine
+    vi: phosphocreatine
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; creatine phosphate is the same molecule"
+  - en: electron carrier
+    vi: chất mang electron
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; in a cell; \"chất truyền electron\" is in use too"
+  - en: NADH
+    vi: NADH
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flavin
+    vi: flavin
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: iron-sulfur cluster
+    vi: cụm sắt-lưu huỳnh
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: glycolysis
+    vi: đường phân
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: substrate-level phosphorylation
+    vi: sự phosphoryl hoá ở mức cơ chất
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: redox balance
+    vi: cân bằng oxi hoá khử của tế bào
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of a cell"
+  - en: coenzyme A
+    vi: coenzyme A
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: citric acid cycle
+    vi: chu trình citric acid
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"chu trình Krebs\" is the name in many schools"
+  - en: β-oxidation
+    vi: β-oxi hoá
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ketone body
+    vi: thể ketone
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transamination
+    vi: sự chuyển nhóm amino
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: urea cycle
+    vi: chu trình urea
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mitochondrion
+    vi: ti thể
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: respiratory chain
+    vi: chuỗi hô hấp
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: proton pump
+    vi: bơm proton
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemiosmosis
+    vi: hoá thẩm
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: proton motive force
+    vi: lực đẩy proton
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a voltage and not a force"
+  - en: ATP synthase
+    vi: ATP synthase
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: P/O ratio
+    vi: tỉ số P/O
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: uncoupling
+    vi: sự tách rời hai quá trình
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of the flow of electrons and the making of ATP"
+  - en: chlorophyll
+    vi: chlorophyll
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"diệp lục\" is the older name"
+  - en: photosystem
+    vi: quang hệ
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Z-scheme
+    vi: sơ đồ Z
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: carbon fixation
+    vi: sự cố định carbon
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Calvin cycle
+    vi: chu trình Calvin
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photorespiration
+    vi: hô hấp sáng
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flux of a pathway
+    vi: thông lượng của con đường chuyển hoá
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gluconeogenesis
+    vi: sự tân tạo glucose
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flux control coefficient
+    vi: hệ số kiểm soát thông lượng
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: action of insulin
+    vi: tác dụng của insulin
+    home: B2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; on the flow of glucose between organs"
