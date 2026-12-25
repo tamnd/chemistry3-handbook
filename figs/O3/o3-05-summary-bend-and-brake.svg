@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-05-summary-bend-and-brake from figs/O3/o3-05-summary-bend-and-brake.py, function views; fig:hid-summary-card -->
-<metadata id="m3-figure">{"name": "o3-05-summary-bend-and-brake", "source": "figs/O3/o3-05-summary-bend-and-brake.py", "function": "views", "labels": ["fig:hid-summary-card"], "sha256": "640759fe1e4073cb84d372d321a09b00ea90ec8c8ae9bdb751091cb435113a12", "kind": "map", "alt": "Two cards. The bend: the law, a rising curve that levels off, the question what is full, and the first milliseconds as the next experiment. The brake: the law, a falling curve, the question what goes home, and another salt as the next experiment."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-summary-bend-and-brake", "source": "figs/O3/o3-05-summary-bend-and-brake.py", "function": "views", "labels": ["fig:hid-summary-card"], "sha256": "d2da8777e3ed314652720443807b9c4868069621b2b42f230e69133b2cf410e8", "kind": "map", "alt": "Two cards. The bend: the law, a rising curve that levels off, the question what is full, and the first milliseconds as the next experiment. The brake: the law, a falling curve, the question what goes home, and another salt as the next experiment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

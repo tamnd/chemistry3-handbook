@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-05-check-what-the-trap-says from figs/O3/o3-05-check-what-the-trap-says.py, function views; fig:hid-check-trap -->
-<metadata id="m3-figure">{"name": "o3-05-check-what-the-trap-says", "source": "figs/O3/o3-05-check-what-the-trap-says.py", "function": "views", "labels": ["fig:hid-check-trap"], "sha256": "85a3e77e5f07451858e16ea7a898109f44897cc0c26a0b8ebb98d42a2f7fa0fc", "kind": "graph", "alt": "Three pairs of bars for three experiments, without and with a trap. Experiment 1: equal heights, and with the trap half of the bar is a new product. Experiment 2: the bar with the trap is much higher, and the extra part is a new product. Experiment 3: two equal bars of the old product."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-check-what-the-trap-says", "source": "figs/O3/o3-05-check-what-the-trap-says.py", "function": "views", "labels": ["fig:hid-check-trap"], "sha256": "a60a74dc1e9dfaa2a50dd431ecc916ad74282aca10c6f238a4cc752ed864e54b", "kind": "graph", "alt": "Three pairs of bars for three experiments, without and with a trap. Experiment 1: equal heights, and with the trap half of the bar is a new product. Experiment 2: the bar with the trap is much higher, and the extra part is a new product. Experiment 3: two equal bars of the old product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

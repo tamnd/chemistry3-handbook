@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-05-same-bend-twice from figs/O3/o3-05-same-bend-twice.py, function views; fig:hid-same-bend-twice -->
-<metadata id="m3-figure">{"name": "o3-05-same-bend-twice", "source": "figs/O3/o3-05-same-bend-twice.py", "function": "views", "labels": ["fig:hid-same-bend-twice"], "sha256": "1e5c52fc51e01754415068abb0561aed58d0943cda4dbb446d3625edbf815b54", "kind": "graph", "alt": "One bent curve drawn twice, as a full line for model A and as dashes for model B. The two lie on each other everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-same-bend-twice", "source": "figs/O3/o3-05-same-bend-twice.py", "function": "views", "labels": ["fig:hid-same-bend-twice"], "sha256": "88ecdadd5d3bf57e238011547205e39af5bf139a63213566a8c0a5a20c2d719a", "kind": "graph", "alt": "One bent curve drawn twice, as a full line for model A and as dashes for model B. The two lie on each other everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-straightened-with-care from figs/O3/o3-05-straightened-with-care.py, function views; fig:hid-straightened -->
-<metadata id="m3-figure">{"name": "o3-05-straightened-with-care", "source": "figs/O3/o3-05-straightened-with-care.py", "function": "views", "labels": ["fig:hid-straightened"], "sha256": "16954185bb5f9434434387330beeeb8cb813cc98c6c3dc0ae968dfcd1117196c", "kind": "graph", "alt": "Two graphs of the same five rates. Left: the rates rise and bend towards a ceiling. Right: the reciprocals lie near a line, and the point of the smallest amount stands far to the right with the longest bar."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-straightened-with-care", "source": "figs/O3/o3-05-straightened-with-care.py", "function": "views", "labels": ["fig:hid-straightened"], "sha256": "3cef9b5822f891e3dfa9dd966163f445b54ac5fa9a22fda07fb50a218a5d96ae", "kind": "graph", "alt": "Two graphs of the same five rates. Left: the rates rise and bend towards a ceiling. Right: the reciprocals lie near a line, and the point of the smallest amount stands far to the right with the longest bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

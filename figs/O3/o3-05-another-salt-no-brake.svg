@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-05-another-salt-no-brake from figs/O3/o3-05-another-salt-no-brake.py, function views; fig:hid-another-salt -->
-<metadata id="m3-figure">{"name": "o3-05-another-salt-no-brake", "source": "figs/O3/o3-05-another-salt-no-brake.py", "function": "views", "labels": ["fig:hid-another-salt"], "sha256": "e828586e95e7155cccae6c216dde004b8f312a33bad09ea2327149371966db59", "kind": "graph", "alt": "First slope against added salt. With salt Z the points rise a little to 1.1. With chloride they fall to about 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-another-salt-no-brake", "source": "figs/O3/o3-05-another-salt-no-brake.py", "function": "views", "labels": ["fig:hid-another-salt"], "sha256": "4a99af08f0f2487876fa0eb5299531ea7d2692bf86f7fe79fbe3b0c0aa108655", "kind": "graph", "alt": "First slope against added salt. With salt Z the points rise a little to 1.1. With chloride they fall to about 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

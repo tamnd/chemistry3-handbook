@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure o3-05-four-proofs-of-a-hidden-one from figs/O3/o3-05-four-proofs-of-a-hidden-one.py, function views; fig:hid-four-proofs -->
-<metadata id="m3-figure">{"name": "o3-05-four-proofs-of-a-hidden-one", "source": "figs/O3/o3-05-four-proofs-of-a-hidden-one.py", "function": "views", "labels": ["fig:hid-four-proofs"], "sha256": "4e4a5a4c17e8433bd8d5fb1c19abe4eaf65affc237a628d607797c9d247d0c10", "kind": "map", "alt": "Four cards in a row, from light to heavy: a bend or a brake, a colour or a band, a trap, an independent start. Under each card stands the question that it leaves open."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-four-proofs-of-a-hidden-one", "source": "figs/O3/o3-05-four-proofs-of-a-hidden-one.py", "function": "views", "labels": ["fig:hid-four-proofs"], "sha256": "f5f3ac0df0abf0afb4546eff8cac37a3d479431f1052084e309bb0d5d2e9f5a4", "kind": "map", "alt": "Four cards in a row, from light to heavy: a bend or a brake, a colour or a band, a trap, an independent start. Under each card stands the question that it leaves open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

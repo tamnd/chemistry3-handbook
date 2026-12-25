@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure o3-05-hidden-valley from figs/O3/o3-05-hidden-valley.py, function views; fig:hid-hidden-valley -->
-<metadata id="m3-figure">{"name": "o3-05-hidden-valley", "source": "figs/O3/o3-05-hidden-valley.py", "function": "views", "labels": ["fig:hid-hidden-valley"], "sha256": "eec74518d235855e00bb5acad623c3cf9b24dff80aa6f35716fed13eb870ceca", "kind": "energy-profile", "alt": "An energy curve. From A and B over a low pass into a shallow valley with the pair AB, then over a much higher pass down to the product P."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-hidden-valley", "source": "figs/O3/o3-05-hidden-valley.py", "function": "views", "labels": ["fig:hid-hidden-valley"], "sha256": "ca5b4e672b0dc9b64db9b35ac5bbe39e5b33a68cca132be394624158ce8d59a5", "kind": "energy-profile", "alt": "An energy curve. From A and B over a low pass into a shallow valley with the pair AB, then over a much higher pass down to the product P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

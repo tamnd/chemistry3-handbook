@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-05-problem-salt-and-chloride from figs/O3/o3-05-problem-salt-and-chloride.py, function views; fig:hid-problem-two-salts -->
-<metadata id="m3-figure">{"name": "o3-05-problem-salt-and-chloride", "source": "figs/O3/o3-05-problem-salt-and-chloride.py", "function": "views", "labels": ["fig:hid-problem-two-salts"], "sha256": "9fb334ac621ece9c725fb68f94e8e695050708e140f1af98da736b7a3a2341eb", "kind": "graph", "alt": "First slope against added salt from 0 to 0.040 mol per litre. With salt P the points rise to 1.12. With salt Q they fall to 0.37."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-problem-salt-and-chloride", "source": "figs/O3/o3-05-problem-salt-and-chloride.py", "function": "views", "labels": ["fig:hid-problem-two-salts"], "sha256": "33969c24089750e0d76ac377c1652fb8a516200c7582fd52d95ff06142ee1bfd", "kind": "graph", "alt": "First slope against added salt from 0 to 0.040 mol per litre. With salt P the points rise to 1.12. With salt Q they fall to 0.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

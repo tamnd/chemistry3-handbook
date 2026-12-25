@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-first-milliseconds-differ from figs/O3/o3-05-first-milliseconds-differ.py, function views; fig:hid-first-milliseconds -->
-<metadata id="m3-figure">{"name": "o3-05-first-milliseconds-differ", "source": "figs/O3/o3-05-first-milliseconds-differ.py", "function": "views", "labels": ["fig:hid-first-milliseconds"], "sha256": "e1f7373cd7cceac756aa3a0cf1ae24e555a1b35e834682288f8365e9b42fe5b1", "kind": "graph", "alt": "Product against time from 0 to 20 milliseconds. The line of model A starts flat and lags behind. The line of model B starts steep and runs ahead. Later both have the same slope, and they lie 10 milliseconds apart."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-first-milliseconds-differ", "source": "figs/O3/o3-05-first-milliseconds-differ.py", "function": "views", "labels": ["fig:hid-first-milliseconds"], "sha256": "7d31cf6d6f7d8756e59e53c6f648015bcfc482cf7e0347a81268a0def69128a8", "kind": "graph", "alt": "Product against time from 0 to 20 milliseconds. The line of model A starts flat and lags behind. The line of model B starts steep and runs ahead. Later both have the same slope, and they lie 10 milliseconds apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

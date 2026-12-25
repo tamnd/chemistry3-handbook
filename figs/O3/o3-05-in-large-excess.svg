@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure o3-05-in-large-excess from figs/O3/o3-05-in-large-excess.py, function views; fig:hid-in-large-excess -->
-<metadata id="m3-figure">{"name": "o3-05-in-large-excess", "source": "figs/O3/o3-05-in-large-excess.py", "function": "views", "labels": ["fig:hid-in-large-excess"], "sha256": "fc2849cfaef5d9c51df62bb2d13927bba024d4a0e23283b45b0680df4d4804f3", "kind": "particles", "alt": "Three boxes. The number of dark circles A falls from 4 to 2 to 0. The number of open circles B goes from 80 to 78 to 76."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-in-large-excess", "source": "figs/O3/o3-05-in-large-excess.py", "function": "views", "labels": ["fig:hid-in-large-excess"], "sha256": "078eaeeddf0d3768c50e4b9023b4b27306beff92c72ad5932712f2643dde4526", "kind": "particles", "alt": "Three boxes. The number of dark circles A falls from 4 to 2 to 0. The number of open circles B goes from 80 to 78 to 76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

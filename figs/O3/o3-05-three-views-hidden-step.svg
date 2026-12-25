@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.41pt" height="165.87pt" viewBox="0 0 360.41 165.87">
 <!-- figure o3-05-three-views-hidden-step from figs/O3/o3-05-three-views-hidden-step.py, function views; fig:hid-three-views-hidden-step -->
-<metadata id="m3-figure">{"name": "o3-05-three-views-hidden-step", "source": "figs/O3/o3-05-three-views-hidden-step.py", "function": "views", "labels": ["fig:hid-three-views-hidden-step"], "sha256": "3bf107e17163bdd3c22aa58b97662d236515664622531892195675a4bef903e4", "kind": "three-views", "alt": "Three pictures side by side. A flask with a clear liquid and a small table of two runs. Free molecules A and B with a pair and a product, joined by arrows. The rate law with a fraction."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-three-views-hidden-step", "source": "figs/O3/o3-05-three-views-hidden-step.py", "function": "views", "labels": ["fig:hid-three-views-hidden-step"], "sha256": "dcffb2d24994439d87f5479a9204030db869b029fd97f9ca2bf6ad1e769bf8b9", "kind": "three-views", "alt": "Three pictures side by side. A flask with a clear liquid and a small table of two runs. Free molecules A and B with a pair and a product, joined by arrows. The rate law with a fraction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

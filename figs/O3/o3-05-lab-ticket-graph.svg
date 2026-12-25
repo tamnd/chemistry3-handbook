@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-05-lab-ticket-graph from figs/O3/o3-05-lab-ticket-graph.py, function views; fig:hid-lab-ticket-graph -->
-<metadata id="m3-figure">{"name": "o3-05-lab-ticket-graph", "source": "figs/O3/o3-05-lab-ticket-graph.py", "function": "views", "labels": ["fig:hid-lab-ticket-graph"], "sha256": "53866f1ed22568af20a7a3fa8eaf6a08f8eaee7edb1d205fca8ebe627248ab2a", "kind": "graph", "alt": "Two graphs with the same axes: beans on the tray from 0 to 80, and beans picked in 30 seconds from 0 to 30. The left one has six invented points and a bent curve. The right one is empty."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-lab-ticket-graph", "source": "figs/O3/o3-05-lab-ticket-graph.py", "function": "views", "labels": ["fig:hid-lab-ticket-graph"], "sha256": "9697ac1782018e88e4640b415da5fa82433c8e9e7b6e978e7c97441425509c62", "kind": "graph", "alt": "Two graphs with the same axes: beans on the tray from 0 to 80, and beans picked in 30 seconds from 0 to 30. The left one has six invented points and a bent curve. The right one is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

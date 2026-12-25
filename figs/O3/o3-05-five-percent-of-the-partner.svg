@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-05-five-percent-of-the-partner from figs/O3/o3-05-five-percent-of-the-partner.py, function views; fig:hid-five-percent -->
-<metadata id="m3-figure">{"name": "o3-05-five-percent-of-the-partner", "source": "figs/O3/o3-05-five-percent-of-the-partner.py", "function": "views", "labels": ["fig:hid-five-percent"], "sha256": "3dbc76b54b071b3cdc920cd5dcbb3e7ade14b3ba41f2582d6a1046e9301bd6e4", "kind": "graph", "alt": "A straight falling line on two logarithmic axes. An excess of 10 loses 10 percent, 20 loses 5 percent, 100 loses 1 percent and 1000 loses 0.1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-five-percent-of-the-partner", "source": "figs/O3/o3-05-five-percent-of-the-partner.py", "function": "views", "labels": ["fig:hid-five-percent"], "sha256": "3d1c43dc705da4c8c14dafbcd8253e76c2b7972f6e6d1cedf92658e20523482c", "kind": "graph", "alt": "A straight falling line on two logarithmic axes. An excess of 10 loses 10 percent, 20 loses 5 percent, 100 loses 1 percent and 1000 loses 0.1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

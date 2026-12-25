@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o3-05-trap-for-a-cation from figs/O3/o3-05-trap-for-a-cation.py, function views; fig:hid-trap-for-a-cation -->
-<metadata id="m3-figure">{"name": "o3-05-trap-for-a-cation", "source": "figs/O3/o3-05-trap-for-a-cation.py", "function": "views", "labels": ["fig:hid-trap-for-a-cation"], "sha256": "3cb66c7993df3fb0c2a7846519754591c8e8c1e37716c95e9c8412ab49a33cb1", "kind": "particles", "alt": "Top row: the bromide R-Br opens and gives a cation and a bromide ion. Bottom row: one cation meets the solvent and becomes the product, and another cation meets a chloride ion and becomes R-Cl."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-trap-for-a-cation", "source": "figs/O3/o3-05-trap-for-a-cation.py", "function": "views", "labels": ["fig:hid-trap-for-a-cation"], "sha256": "1e42b098a8017b60c718945e262838acff371fb7ee4cca64432a7c6ae1aa6539", "kind": "particles", "alt": "Top row: the bromide R-Br opens and gives a cation and a bromide ion. Bottom row: one cation meets the solvent and becomes the product, and another cation meets a chloride ion and becomes R-Cl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
