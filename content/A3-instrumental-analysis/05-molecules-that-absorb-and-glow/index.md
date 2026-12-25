@@ -9,7 +9,7 @@ Two closed bottles at a window by day, seen from above and from the side. Left: 
 :::
 
 <!-- chb:allow W002 quotation of Herschel -->
-Where does the blue come from? It is not a blue dye, for what you see *through* the bottle has no blue in it. In 1845 John Herschel looked at a liquid with the same substance, quinine. "Though perfectly transparent and colourless when held between the eye and the light", he wrote, it shows "an extremely vivid and beautiful celestial blue colour" in other directions [@herschel1845, pages 143 and 144]. He was sure that he had never seen anything like it.
+Where does the blue come from? It is not a blue dye, for what you see *through* the bottle has no blue in it. In 1845 John Herschel looked at a liquid with the same substance, quinine. "Though perfectly transparent and colourless when held between the eye and the light", he wrote, it shows "an extremely vivid and beautiful celestial blue colour" in other directions [@herschel1845, pages 143 and 144]. He was sure that he had never seen anything like it. Tonic water is a drink and not a medicine, and this chapter asks only about its light.
 
 ::: figure fig:glw-three-views {fig=a3-05-three-views-glow width=1}
 Three views of the shimmer. Left: what you see. Middle: what one molecule does, taking light in and giving light out. Right: which light goes in and which comes out. The curve on the right side of the graph was measured [@velapoldi1980], and the left one is drawn through four measured points.

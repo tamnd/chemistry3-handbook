@@ -48,6 +48,8 @@ Quinine in strong acid. Both nitrogen atoms have taken up a proton [@pubchemquin
 
 The acid is there for a reason. Only when the ring has its proton is the glow strong and blue. So the instrument sees tonic water best when acid has been added, always the same amount.
 
+The acids of this chapter are sulfuric acid, hydrochloric acid and perchloric acid. All three burn the skin and the eyes [@njsulfuricacid2016] [@njhydrogenchloride2016] [@wikipediaperchloricacid2026], so trained people work with them in a laboratory. A cup of tonic water with acid in it is a sample and no longer a drink. Nobody adds anything to a drink at home to see this.
+
 ## Ten in, five or six out {#sec:glw-yield}
 
 Not each molecule pays the loan back as light. Some fall all the way in small steps. So we count.

@@ -12,7 +12,7 @@ Not behind the cup! There the lamp shines into it, and we are back at noon. At t
 An instrument for a glow, seen from above. The light of the lamp goes straight on into a trap. The detector looks from the side. There are two selectors: one for the light that goes in and one for the light that comes out.
 :::
 
-These are the five boxes of Chapter 1, in a new order. There is a selector before the sample *and* one behind it. The first chooses which light may go in. For quinine this is about 350 nm. The second chooses which light may reach the detector, for quinine about 450 nm. Between them the way turns by a right angle. The angle keeps out what goes straight on. The second selector keeps out what was scattered to the side with the colour of the lamp.
+These are the five boxes of Chapter 1, in a new order. There is a selector before the sample *and* one behind it. The first chooses which light may go in. For quinine this is about 350 nm. That is ultraviolet light. It harms the skin and the eyes, and nobody sees it coming [@fdauv2020], so the lamp and the cell stay behind a closed lid. The second chooses which light may reach the detector, for quinine about 450 nm. Between them the way turns by a right angle. The angle keeps out what goes straight on. The second selector keeps out what was scattered to the side with the colour of the lamp.
 
 The cell for a glow has four clear walls. The cell for a colour needs only two. So there is no wall on which a finger does no harm. A fingerprint turns light to the side, and there the detector waits.
 

@@ -49,4 +49,4 @@ E1 Chapter 8 has the brightener in the laundry. A1 Chapter 11 has the known addi
 2. A laboratory reads a glow for a sample and writes a number. Which three questions do you ask?
 3. Four of five groups found more quinine in drink A. Would you print this in a newspaper?
 
-And one thing to look for. If a closed bottle of tonic water stands on a window sill by day, look at its edge against something dark, and then walk around it. Look at the bottle and never at the sun, because the sun hurts the eye before you feel it.
+And one thing to look for. If a closed bottle of tonic water stands on a window sill by day, look at its edge against something dark, and then walk around it. Look at the bottle and never at the sun, because the sun hurts the eye before you feel it. Afterwards the bottle goes back into the shade, because a full round bottle in the sun can gather the light in one hot spot, as a lens does.
