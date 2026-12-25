@@ -215,7 +215,7 @@ If you find a table in another book or on a page of the network, these four test
 The table counts *places* in a spectrum. A pair or a set of three has one place, so it counts once. A place that is allowed may still be too weak to see, and two places may lie too close to be told apart (@sec:wig-close-pair).
 
 | Molecule | Group | Vibrations | Infrared | Raman | In both | In neither |
-| :----------- | :---- | :----------------------- | --: | --: | --: | :----------- |
+| :----------- | :------ | :---------------------- | ----------: | --------: | --------: | :---------- |
 | $\ce{H2O}$ | $\mathrm{C_{2v}}$ | $2\mathrm{A_{1}} + \mathrm{B_{2}}$ | 3 | 3 | 3 |  |
 | $\ce{H2CO}$ | $\mathrm{C_{2v}}$ | $3\mathrm{A_{1}} + \mathrm{B_{1}} + 2\mathrm{B_{2}}$ | 6 | 6 | 6 |  |
 | $\ce{NH3}$ | $\mathrm{C_{3v}}$ | $2\mathrm{A_{1}} + 2\mathrm{E}$ | 4 | 4 | 4 |  |
@@ -241,7 +241,7 @@ Carbon dioxide is counted in $\mathrm{D_{2h}}$. The rows $\mathrm{B_{2u}}$ and $
 Often you look at one kind of bond only. Then you count the stretches, and nothing has to be taken away.
 
 | Bonds | Group | Rows | Infrared | Raman |
-| :------------------ | :---- | :------------- | --: | --: |
+| :------------------ | :------ | :---------------- | ---------: | --------: |
 | two bonds M-A, trans, flat $\ce{MA2B2}$, along $x$ | $\mathrm{D_{2h}}$ | $\mathrm{A_{g}} + \mathrm{B_{3u}}$ | 1 | 1 |
 | two bonds M-A, cis, flat $\ce{MA2B2}$ | $\mathrm{C_{2v}}$ | $\mathrm{A_{1}} + \mathrm{B_{2}}$ | 2 | 2 |
 | $\ce{M(CO)6}$ | $\mathrm{O_{h}}$ | $\mathrm{A_{1g}} + \mathrm{E_{g}} + \mathrm{T_{1u}}$ | 1 | 2 |
@@ -331,7 +331,7 @@ The key leaves out four groups with several axes of order three: $\mathrm{T}$, $
 Look first for the largest turn, then for mirrors, then for a glide that is no mirror (@sec:wlp-key). Every line has its own set of answers. That there are no more than 17 is *stated* in this volume and not shown.
 
 | Name | Short name | Lattice | Largest turn | A mirror | Directions of mirrors | Each centre on a mirror | A glide that is no mirror |
-| :---- | :---- | :-------- | --: | :-- | --: | :-- | :-- |
+| :------ | :------- | :----------- | --------: | :------- | -----------: | :---------- | :----------- |
 | p1 |  | oblique | 1 | no |  |  | no |
 | pm |  | rectangular | 1 | yes | 1 |  | no |
 | pg |  | rectangular | 1 | no |  |  | yes |

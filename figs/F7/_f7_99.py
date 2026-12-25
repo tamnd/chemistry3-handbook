@@ -168,7 +168,7 @@ def vibrations_table():
         found, red, raman, two, silent = COUNTED[name]
         rows.append([named(name), m(group(g)), total(found), str(red), str(raman), str(two), total(silent) if silent else ""])
     return grid(["Molecule", "Group", "Vibrations", "Infrared", "Raman", "In both", "In neither"], rows,
-                [":-----------", ":----", ":-----------------------", "--:", "--:", "--:", ":-----------"])
+                [":-----------", ":------", ":----------------------", "----------:", "--------:", "--------:", ":----------"])
 
 
 CORNERS = SQUARE[1:]
@@ -190,7 +190,7 @@ def stretches_table():
         red, raman, _, _ = lights(g, found)
         rows.append([named(name), m(group(g)), total(found), str(red), str(raman)])
     assert [r[3:] for r in rows] == [["1", "1"], ["2", "2"], ["1", "2"], ["3", "4"], ["1", "2"], ["4", "4"], ["2", "2"], ["3", "3"], ["2", "3"], ["1", "2"]]
-    return grid(["Bonds", "Group", "Rows", "Infrared", "Raman"], rows, [":------------------", ":----", ":-------------", "--:", "--:"])
+    return grid(["Bonds", "Group", "Rows", "Infrared", "Raman"], rows, [":------------------", ":------", ":----------------", "---------:", "--------:"])
 
 
 # ------------------------------------------------------------------------------------------------------------------ the orbitals
@@ -270,7 +270,7 @@ def plane_table():
         rows.append([r["name"], old, r["lattice"], r["largest_turn"], mirror, ways, on, yes[r["glide"]]])
     assert len(answers) == 17                                                    # no two of them give the same answers
     return grid(["Name", "Short name", "Lattice", "Largest turn", "A mirror", "Directions of mirrors", "Each centre on a mirror", "A glide that is no mirror"],
-                rows, [":----", ":----", ":--------", "--:", ":--", "--:", ":--", ":--"])
+                rows, [":------", ":-------", ":-----------", "--------:", ":-------", "-----------:", ":----------", ":-----------"])
 
 
 # ------------------------------------------------------------------------------------------------------------------------ the page
