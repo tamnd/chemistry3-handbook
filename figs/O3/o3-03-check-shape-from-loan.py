@@ -12,5 +12,7 @@ def check_shape_from_loan(c):
     for k, (name, turn) in enumerate((("A", 20), ("B", 180), ("C", 60))):
         x, y = 2.4 + 4.4 * k, 3.2
         drop(c, np.array([x, y]) + 0.5 * way(turn), turn, 1.35, 0.42, FULL_INK, layer=1)
-        end(c, x, y, turn, front=("$\\mathrm{H_1}$", "$\\mathrm{H_2}$", "$\\mathrm{H_3}$"), back=(None, "H", "H"), r=0.5, reach=1.35, off=0)
+        end(c, x, y, turn, front=("" if name == "A" else "$\\mathrm{H_1}$", "$\\mathrm{H_2}$", "$\\mathrm{H_3}$"), back=(None, "H", "H"), r=0.5, reach=1.35, off=0)
+        if name == "A":
+            words(c, x - 0.42, y + 1.3, "$\\mathrm{H_1}$")
         words(c, x, 0.4, name)

@@ -10,7 +10,7 @@ Look at the two pairs of forks in @fig:eth-opening. On the left the back fork is
 
 To ethane it does. A molecule of ethane has two ends with three hydrogen atoms each, and it spends nearly all its time with the hydrogen atoms in the gaps. Ethane is a gas that catches fire extremely easily [@pubchem2026], and nothing in this chapter asks you to have any. We only ask why it stands as it stands.
 
-For a long time the books had one answer. The hydrogen atoms get in each other's way. In 2001 a paper in *Nature* said that this is the wrong reason, and that the molecule stands in the gaps because its bonds can lend electrons to each other there [@pophristic2001]. In 2003 one journal printed two papers about it, one after the other. One title defended the crowd, and the other one the loan [@bickelhaupt2003; @weinhold2003]. In 2007 two more authors computed it in a new way and came back to the crowd [@mo2007].
+For a long time the books had one answer. The hydrogen atoms get in each other's way. In 2001 a paper in *Nature* said that this is the wrong reason, and that the molecule stands in the gaps because its bonds can lend electrons to each other there [@pophristic2001]. In 2003 one journal printed two papers about it, one after the other. One title defended the crowd, and the other one called itself a rebuttal [@bickelhaupt2003; @weinhold2003]. In 2007 two more authors computed it in a new way and came back to the crowd [@mo2007].
 
 Here is the strange part. All of them agree on the number. To push ethane from one gap over the top into the next costs about 12.5 kJ/mol, and no side ever attacked that. They quarrel about one and the same number, which nobody doubts.
 

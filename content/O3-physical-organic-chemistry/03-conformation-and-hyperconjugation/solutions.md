@@ -135,7 +135,7 @@ Write each part as the energy *after* the step minus the energy *before* it. The
 1. $(X_1 - G) + (X_2 - X_1) + \dots + (T - X_{n-1}) = T - G$. Each middle step comes once with plus and once with minus.
 2. Two parts, the one before the step and the one after it. If the new middle step lies higher by $d$, the first grows by $d$ and the second shrinks by $d$.
 3. There the energy of *each form* is a sum of four terms: motion, pull and two kinds of push. The difference of two sums is the sum of the four differences.
-4. When the corners form a parallelogram: the push costs the same with the loan and without it. Then the two do not disturb each other. In ethane by rule A or B this is not so.
+4. When the corners form a parallelogram: the push costs the same with the loan and without it. Then the two do not disturb each other. The model of the chapter has no number for the fourth corner, so it cannot tell.
 :::
 
 ::: hint exr:eth-two-abstracts
