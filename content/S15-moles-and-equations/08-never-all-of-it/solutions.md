@@ -193,7 +193,7 @@ There are ten last digits. And think of a person who writes "about 70 percent".
 :::
 
 ::: solution exr:yld-round-numbers
-(a) A tenth of 1,918 is about 192. There are 350, nearly twice as many.
+(a) A tenth of 1918 is about 192. There are 350, nearly twice as many.
 
 (b) A person with a rough scale does not write 71 percent. The person writes 70. This is honest, as long as everybody knows that the number is rounded. So 70 can mean anything from 68 to 72.
 
