@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.43pt" height="219.67pt" viewBox="0 0 373.43 219.67">
 <!-- figure a2-05-check-carbonyl from figs/A2/a2-05-check-carbonyl.py, function windows; fig:ifr-check-carbonyl -->
-<metadata id="m3-figure">{"name": "a2-05-check-carbonyl", "source": "figs/A2/a2-05-check-carbonyl.py", "function": "windows", "labels": ["fig:ifr-check-carbonyl"], "sha256": "befe53e4321e5af1ac8dad62d146d3a46aba789b163078e9bd80fde1cbae421c", "kind": "spectrum", "alt": "Four windows from 1850 to 1600 with one valley each, at 1685, 1775, 1650 and 1735. Below stand four formulas: A, an ester with two short chains. B, an amide with two methyl groups on the nitrogen. C, a ring of four carbon atoms with a C=O. D, a ketone on a benzene ring."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-check-carbonyl", "source": "figs/A2/a2-05-check-carbonyl.py", "function": "windows", "labels": ["fig:ifr-check-carbonyl"], "sha256": "b3557b29ecbe05c333b579fac5b325867551aec87da8562d822c8ce37f587b1a", "kind": "spectrum", "alt": "Four windows from 1850 to 1600 with one valley each, at 1685, 1775, 1650 and 1735. Below stand four formulas: A, an ester with two short chains. B, an amide with two methyl groups on the nitrogen. C, a ring of four carbon atoms with a C=O. D, a ketone on a benzene ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

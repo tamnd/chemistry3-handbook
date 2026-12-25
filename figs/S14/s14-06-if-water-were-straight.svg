@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="127.52pt" viewBox="0 0 311.12 127.52">
 <!-- figure s14-06-if-water-were-straight from figs/S14/s14-06-if-water-were-straight.py, function straight; fig:shp-if-water-were-straight -->
-<metadata id="m3-figure">{"name": "s14-06-if-water-were-straight", "source": "figs/S14/s14-06-if-water-were-straight.py", "function": "straight", "labels": ["fig:shp-if-water-were-straight"], "sha256": "6bafd0e21bbbb981b8d4a75c655cabc06f2727365b8321a7f4ef6ddff26661b4", "kind": "molecule-3d", "alt": "Left, water with its angle of 104.5 degrees, an arrow beside each bond from O to H, and a thick arrow down: 1.85 D. Right, the same atoms on one line. The two arrows point away from each other and cancel: 0 D. This molecule does not exist."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-if-water-were-straight", "source": "figs/S14/s14-06-if-water-were-straight.py", "function": "straight", "labels": ["fig:shp-if-water-were-straight"], "sha256": "dcfa96e37268d3af867f26820730fb2ea13618876dac85f1878a4f8f39bffff2", "kind": "molecule-3d", "alt": "Left, water with its angle of 104.5 degrees, an arrow beside each bond from O to H, and a thick arrow down: 1.85 D. Right, the same atoms on one line. The two arrows point away from each other and cancel: 0 D. This molecule does not exist."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
