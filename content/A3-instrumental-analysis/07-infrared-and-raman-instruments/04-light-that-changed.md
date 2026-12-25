@@ -6,7 +6,7 @@ To see a bond vibrate you send it infrared light with the right number of waves.
 
 ## A photon that pays, and one that does not {#sec:ift-pays}
 
-Shine a green laser on a clear liquid. Nearly all the light goes straight through. A small part, less than one photon in a thousand, is thrown to the sides. This is *scattering*, and because of it you can see a beam in a dusty room, or a blue sky.
+Look in your mind into the closed instrument. There a green laser shines into a clear liquid. (The lid stays shut, because this light harms the eye, @rem:ift-closed-laser, also when it is thrown to the sides.) Nearly all the light goes straight through. A small part, less than one photon in a thousand, is thrown to the sides. This is *scattering*, and because of it you can see a beam in a dusty room, or a blue sky.
 
 Now sort the scattered light by colour. Nearly all of it is exactly as green as before. The photon met a molecule and went off in another direction, no richer and no poorer. But about one photon in a million of them is not the same green [@wikipediaramanscattering2026]. It is a little yellower. It has *less* energy than it came with.
 

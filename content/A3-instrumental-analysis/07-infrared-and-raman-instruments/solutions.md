@@ -158,7 +158,7 @@ Water vapour in the air of the box. The empty beam decides.
 1. Green: $160/\sqrt{160 + 4000} = 2.48$. Near infrared: $34/\sqrt{34 + 59} = 3.53$.
 2. The ratio grows with the root of the time. $(10/2.48)^2 = 16.2$ seconds, and $(10/3.53)^2 = 8.0$ seconds.
 3. With five samples a week one saves 40 seconds a week. Nobody buys a laser for that. With a thousand samples a day it is more than two hours each day, and now it is worth a talk. But look at a thing that the count does not tell: the green line sits on a glow that is 25 times as high. If this glow is not smooth or changes with time, it does more harm than its noise.
-4. Let the green light shine on the sample for some minutes before you measure. Some glows get weaker in this way. Or look at another place of the sample, for often the glow comes from dirt and not from the plastic. Both cost nothing but time.
+4. The laboratory leaves the sample in the green light for some minutes before it measures, inside the instrument and with the lid shut. Some glows get weaker in this way. Or it takes another place of the sample, for often the glow comes from dirt and not from the plastic. Both cost nothing but time.
 :::
 
 ::: answer exr:ift-which-box
