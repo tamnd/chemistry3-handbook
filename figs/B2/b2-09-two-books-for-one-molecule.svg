@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure b2-09-two-books-for-one-molecule from figs/B2/b2-09-two-books-for-one-molecule.py, function two_books_for_one_molecule; fig:ure-two-books-for-one-molecule -->
-<metadata id="m3-figure">{"name": "b2-09-two-books-for-one-molecule", "source": "figs/B2/b2-09-two-books-for-one-molecule.py", "function": "two_books_for_one_molecule", "labels": ["fig:ure-two-books-for-one-molecule"], "sha256": "b94e0e22884862b381ed4778639fa59a4a75851e9892ecd2f236fdad8d23eeb5", "kind": "drawing", "alt": "Alanine on the left. An upper road takes its three carbon atoms to pyruvate and to three carbon dioxide molecules, and loaded trays leave. A lower road takes its nitrogen atom to glutamate and into urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-two-books-for-one-molecule", "source": "figs/B2/b2-09-two-books-for-one-molecule.py", "function": "two_books_for_one_molecule", "labels": ["fig:ure-two-books-for-one-molecule"], "sha256": "7b5f2d72007064265ff107b7eadbb76318bb6220b6e35231f10442807c2e6e2e", "kind": "drawing", "alt": "Alanine on the left. An upper road takes its three carbon atoms to pyruvate and to three carbon dioxide molecules, and loaded trays leave. A lower road takes its nitrogen atom to glutamate and into urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

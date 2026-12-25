@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure b2-09-change-hands from figs/B2/b2-09-change-hands.py, function change_hands; fig:ure-change-hands -->
-<metadata id="m3-figure">{"name": "b2-09-change-hands", "source": "figs/B2/b2-09-change-hands.py", "function": "change_hands", "labels": ["fig:ure-change-hands"], "sha256": "0f3605100f32dfc00eca2585e279b39c1ee65886f9cfcb473ab5ca342292164c", "kind": "mechanism", "alt": "Two rows. In the first row alanine and the helper with an O in its hand become pyruvate and the helper with an amino group in its hand. In the second row 2-oxoglutarate and the helper with the amino group become glutamate and the helper with an O in its hand."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-change-hands", "source": "figs/B2/b2-09-change-hands.py", "function": "change_hands", "labels": ["fig:ure-change-hands"], "sha256": "a1ee53411c98ffac7521929aea468a307d49b0955348076eab2cffa047475406", "kind": "mechanism", "alt": "Two rows. In the first row alanine and the helper with an O in its hand become pyruvate and the helper with an amino group in its hand. In the second row 2-oxoglutarate and the helper with the amino group become glutamate and the helper with an O in its hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

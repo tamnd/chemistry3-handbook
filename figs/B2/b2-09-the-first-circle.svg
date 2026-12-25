@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure b2-09-the-first-circle from figs/B2/b2-09-the-first-circle.py, function the_first_circle; fig:ure-the-first-circle -->
-<metadata id="m3-figure">{"name": "b2-09-the-first-circle", "source": "figs/B2/b2-09-the-first-circle.py", "function": "the_first_circle", "labels": ["fig:ure-the-first-circle"], "sha256": "617a50d9aa73337accef064556bea4f685c86297c5155bd40bd75686b40b6eb6", "kind": "mechanism", "alt": "A circle of four molecules, of which only the ends are drawn. Ornithine takes one carbon and one nitrogen atom from carbamoyl phosphate and becomes citrulline. Citrulline and aspartate become argininosuccinate, with ATP. Fumarate leaves, and arginine is left. Water cuts arginine into urea and ornithine. The number of each of the five steps stands beside its arrow."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-the-first-circle", "source": "figs/B2/b2-09-the-first-circle.py", "function": "the_first_circle", "labels": ["fig:ure-the-first-circle"], "sha256": "269027b3703be0a729a83eca1434c7d247ad134d907e1e1a1e54ffcb236f3f2e", "kind": "mechanism", "alt": "A circle of four molecules, of which only the ends are drawn. Ornithine takes one carbon and one nitrogen atom from carbamoyl phosphate and becomes citrulline. Citrulline and aspartate become argininosuccinate, with ATP. Fumarate leaves, and arginine is left. Water cuts arginine into urea and ornithine. The number of each of the five steps stands beside its arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

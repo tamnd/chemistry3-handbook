@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure b2-09-price-of-urea from figs/B2/b2-09-price-of-urea.py, function price_of_urea; fig:ure-price-of-urea -->
-<metadata id="m3-figure">{"name": "b2-09-price-of-urea", "source": "figs/B2/b2-09-price-of-urea.py", "function": "price_of_urea", "labels": ["fig:ure-price-of-urea"], "sha256": "4db91e5c51d8654a138c150b79ad96cadd3a724bfee55d438cb061cebc3b8662", "kind": "drawing", "alt": "A table with the steps that use ATP. In step 1 one ATP becomes ADP and phosphate for making the acid ready, and one gives the phosphate of the parcel. In step 3 one ATP becomes AMP and two phosphates. The sums are three ATP and four bonds."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-price-of-urea", "source": "figs/B2/b2-09-price-of-urea.py", "function": "price_of_urea", "labels": ["fig:ure-price-of-urea"], "sha256": "a9f609578eba359a844415adf9f342fed0edb1027d805106b6cdf86cc1479678", "kind": "drawing", "alt": "A table with the steps that use ATP. In step 1 one ATP becomes ADP and phosphate for making the acid ready, and one gives the phosphate of the parcel. In step 3 one ATP becomes AMP and two phosphates. The sums are three ATP and four bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

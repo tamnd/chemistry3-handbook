@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b2-09-check-which-rises from figs/B2/b2-09-check-which-rises.py, function check_which_rises; fig:ure-check-which-rises -->
-<metadata id="m3-figure">{"name": "b2-09-check-which-rises", "source": "figs/B2/b2-09-check-which-rises.py", "function": "check_which_rises", "labels": ["fig:ure-check-which-rises"], "sha256": "cdd00331b48473b412e7153191cd4461de6ab791d86a9a83685d10f28392f7cb", "kind": "graph", "alt": "Three vessels with levels and a dashed line for the healthy level. Citrulline stands many times above its line. Argininosuccinate and arginine stand below their lines."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-which-rises", "source": "figs/B2/b2-09-check-which-rises.py", "function": "check_which_rises", "labels": ["fig:ure-check-which-rises"], "sha256": "bdb01cdfb8de410052e65b85ea1e09f789a4a855b791d7f5b6b72511343a50fd", "kind": "graph", "alt": "Three vessels with levels and a dashed line for the healthy level. Citrulline stands many times above its line. Argininosuccinate and arginine stand below their lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

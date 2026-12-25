@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-09-ammonia-and-ammonium from figs/B2/b2-09-ammonia-and-ammonium.py, function ammonia_and_ammonium; fig:ure-ammonia-and-ammonium -->
-<metadata id="m3-figure">{"name": "b2-09-ammonia-and-ammonium", "source": "figs/B2/b2-09-ammonia-and-ammonium.py", "function": "ammonia_and_ammonium", "labels": ["fig:ure-ammonia-and-ammonium"], "sha256": "d8331301b6474748659809068ccf6af6d17eabfaab666bfcc817852a49a948ef", "kind": "graph", "alt": "A curve of the share of NH3 in percent against the pH from 5 to 12. It lies near zero up to pH 7, rises, passes 50 percent at pH 9.24, and is near 100 percent at pH 12. At pH 7.4 a dashed line marks 1.4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-ammonia-and-ammonium", "source": "figs/B2/b2-09-ammonia-and-ammonium.py", "function": "ammonia_and_ammonium", "labels": ["fig:ure-ammonia-and-ammonium"], "sha256": "247303e489ef00a4a5c99d2b98d1ad8229d9636203bc8bf9806d6da101ac9c29", "kind": "graph", "alt": "A curve of the share of NH3 in percent against the pH from 5 to 12. It lies near zero up to pH 7, rises, passes 50 percent at pH 9.24, and is near 100 percent at pH 12. At pH 7.4 a dashed line marks 1.4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure b2-09-three-views-urea from figs/B2/b2-09-three-views-urea.py, function three_views_urea; fig:ure-three-views-urea -->
-<metadata id="m3-figure">{"name": "b2-09-three-views-urea", "source": "figs/B2/b2-09-three-views-urea.py", "function": "three_views_urea", "labels": ["fig:ure-three-views-urea"], "sha256": "c125164d375156d4ee389efed29cc4a7865b4147f0ac6bacf7a864a21310eeac", "kind": "three-views", "alt": "Three panels. A small heap of white grains beside a glass of clear water. The formula of urea, with a carbon atom, a double-bonded O and two NH2 groups. The count of a day in an example, 70 grams of protein, 11.2 grams of nitrogen and 24 grams of urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-three-views-urea", "source": "figs/B2/b2-09-three-views-urea.py", "function": "three_views_urea", "labels": ["fig:ure-three-views-urea"], "sha256": "ea0925e1d413312eeb11bdb994434c61c66330fa91496682c6381f04a0af07cb", "kind": "three-views", "alt": "Three panels. A small heap of white grains beside a glass of clear water. The formula of urea, with a carbon atom, a double-bonded O and two NH2 groups. The count of a day in an example, 70 grams of protein, 11.2 grams of nitrogen and 24 grams of urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

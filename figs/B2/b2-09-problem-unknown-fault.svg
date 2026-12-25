@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b2-09-problem-unknown-fault from figs/B2/b2-09-problem-unknown-fault.py, function problem_unknown_fault; fig:ure-problem-unknown-fault -->
-<metadata id="m3-figure">{"name": "b2-09-problem-unknown-fault", "source": "figs/B2/b2-09-problem-unknown-fault.py", "function": "problem_unknown_fault", "labels": ["fig:ure-problem-unknown-fault"], "sha256": "7706c8612c8571fe07d58ac0d516a90edd165fe8c23559b43923a5afd7fef058", "kind": "graph", "alt": "Four vessels with levels and a dashed line for the healthy level. Ornithine is a little below its line, citrulline is a little above, argininosuccinate is many times above, and arginine is far below."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-problem-unknown-fault", "source": "figs/B2/b2-09-problem-unknown-fault.py", "function": "problem_unknown_fault", "labels": ["fig:ure-problem-unknown-fault"], "sha256": "35ae2f0b7d579ab2de4d435571c5f392b6e582da2cbf7d659897f68069bf9e70", "kind": "graph", "alt": "Four vessels with levels and a dashed line for the healthy level. Ornithine is a little below its line, citrulline is a little above, argininosuccinate is many times above, and arginine is far below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

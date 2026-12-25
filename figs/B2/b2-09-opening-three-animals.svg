@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure b2-09-opening-three-animals from figs/B2/b2-09-opening-three-animals.py, function opening_three_animals; fig:ure-opening-three-animals -->
-<metadata id="m3-figure">{"name": "b2-09-opening-three-animals", "source": "figs/B2/b2-09-opening-three-animals.py", "function": "opening_three_animals", "labels": ["fig:ure-opening-three-animals"], "sha256": "0fb6c279fbf2cc72ff7cbf48c5fbb8adb7ba502c9b0f419b958dcf0f4858e1b1", "kind": "drawing", "alt": "Three panels. A fish in water with the molecule NH3, a bird on a roof with the molecule of uric acid, which has four nitrogen atoms, and a mouse in grass with the molecule of urea, which has two."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-opening-three-animals", "source": "figs/B2/b2-09-opening-three-animals.py", "function": "opening_three_animals", "labels": ["fig:ure-opening-three-animals"], "sha256": "dd8ecfc789bb65e941e7faf7b3a46b9df2fc02dac971104fb12598ca4fd3238c", "kind": "drawing", "alt": "Three panels. A fish in water with the molecule NH3, a bird on a roof with the molecule of uric acid, which has four nitrogen atoms, and a mouse in grass with the molecule of urea, which has two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

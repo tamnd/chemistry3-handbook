@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b2-09-map-nitrogen from figs/B2/b2-09-map-nitrogen.py, function map_nitrogen; fig:ure-map-nitrogen -->
-<metadata id="m3-figure">{"name": "b2-09-map-nitrogen", "source": "figs/B2/b2-09-map-nitrogen.py", "function": "map_nitrogen", "labels": ["fig:ure-map-nitrogen"], "sha256": "e5fd653bb828444f247abed7b94dee1015e52dfb4038b07144448db5c3ea79a3", "kind": "map", "alt": "The map of metabolism of this volume. Three streets are lit. One in the colour of nitrogen goes from amino acids to urea. Two black ones go from amino acids to pyruvate and to the acetyl group. The mark of the reader stands at urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-map-nitrogen", "source": "figs/B2/b2-09-map-nitrogen.py", "function": "map_nitrogen", "labels": ["fig:ure-map-nitrogen"], "sha256": "571ba67fc6f252b2a17dfbb0aca124af7886453403351d773daa2a5674965a1e", "kind": "map", "alt": "The map of metabolism of this volume. Three streets are lit. One in the colour of nitrogen goes from amino acids to urea. Two black ones go from amino acids to pyruvate and to the acetyl group. The mark of the reader stands at urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

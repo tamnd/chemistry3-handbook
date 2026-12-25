@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure b2-09-ammonia-set-free from figs/B2/b2-09-ammonia-set-free.py, function ammonia_set_free; fig:ure-ammonia-set-free -->
-<metadata id="m3-figure">{"name": "b2-09-ammonia-set-free", "source": "figs/B2/b2-09-ammonia-set-free.py", "function": "ammonia_set_free", "labels": ["fig:ure-ammonia-set-free"], "sha256": "10da5778d4fede46b107b6bca8dd7dfa837750a6a16e75137b73e0a0f85731b7", "kind": "mechanism", "alt": "Three molecules in a row. In glutamate the carbon atom beside the acid group has an NH3 group. An arrow with NAD plus that becomes NADH leads to a molecule with a double bond from this carbon atom to nitrogen. An arrow with water going in and ammonium coming out leads to 2-oxoglutarate, with a double bond to O."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-ammonia-set-free", "source": "figs/B2/b2-09-ammonia-set-free.py", "function": "ammonia_set_free", "labels": ["fig:ure-ammonia-set-free"], "sha256": "6ba9c99ab01d524793f802846c5a1bc94af3ed40c3272789ab59959700869a8a", "kind": "mechanism", "alt": "Three molecules in a row. In glutamate the carbon atom beside the acid group has an NH3 group. An arrow with NAD plus that becomes NADH leads to a molecule with a double bond from this carbon atom to nitrogen. An arrow with water going in and ammonium coming out leads to 2-oxoglutarate, with a double bond to O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

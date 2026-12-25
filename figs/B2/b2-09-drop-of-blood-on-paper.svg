@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.67pt" height="162.07pt" viewBox="0 0 364.67 162.07">
 <!-- figure b2-09-drop-of-blood-on-paper from figs/B2/b2-09-drop-of-blood-on-paper.py, function drop_of_blood_on_paper; fig:ure-drop-of-blood-on-paper -->
-<metadata id="m3-figure">{"name": "b2-09-drop-of-blood-on-paper", "source": "figs/B2/b2-09-drop-of-blood-on-paper.py", "function": "drop_of_blood_on_paper", "labels": ["fig:ure-drop-of-blood-on-paper"], "sha256": "a9f3cfe817e6f423d51e426c709101ead63c414c1c881f137562d41417e91336", "kind": "drawing", "alt": "On the left a card of filter paper with four dried round drops. An arrow leads to a row of seven bars for the levels of seven molecules. One bar is many times higher than its short dashed line, and the others are near theirs."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-drop-of-blood-on-paper", "source": "figs/B2/b2-09-drop-of-blood-on-paper.py", "function": "drop_of_blood_on_paper", "labels": ["fig:ure-drop-of-blood-on-paper"], "sha256": "3b8f9ba8c28720600cdaed96cb071ab1c8af67bce8c8a82e83e0b0669044428d", "kind": "drawing", "alt": "On the left a card of filter paper with four dried round drops. An arrow leads to a row of seven bars for the levels of seven molecules. One bar is many times higher than its short dashed line, and the others are near theirs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="201.67pt" viewBox="0 0 377.56 201.67">
 <!-- figure b2-09-two-places from figs/B2/b2-09-two-places.py, function two_places; fig:ure-two-places -->
-<metadata id="m3-figure">{"name": "b2-09-two-places", "source": "figs/B2/b2-09-two-places.py", "function": "two_places", "labels": ["fig:ure-two-places"], "sha256": "2ce67187474d0a363b2b4329ea7faeb8239bc3ec8ae77e2a7a95cec736f7d4b6", "kind": "drawing", "alt": "A mitochondrion on the left with steps 1 and 2 inside. Glutamate sets ammonium free, ammonium goes into carbamoyl phosphate, and ornithine becomes citrulline. Citrulline goes out through a gate in the inner membrane and ornithine comes in through it. Outside are steps 3, 4 and 5, over argininosuccinate and arginine back to ornithine, and urea leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-two-places", "source": "figs/B2/b2-09-two-places.py", "function": "two_places", "labels": ["fig:ure-two-places"], "sha256": "f8a941865d64ca8feee9529482674c7d088062c8b918f16d47be92c26a8d75f3", "kind": "drawing", "alt": "A mitochondrion on the left with steps 1 and 2 inside. Glutamate sets ammonium free, ammonium goes into carbamoyl phosphate, and ornithine becomes citrulline. Citrulline goes out through a gate in the inner membrane and ornithine comes in through it. Outside are steps 3, 4 and 5, over argininosuccinate and arginine back to ornithine, and urea leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

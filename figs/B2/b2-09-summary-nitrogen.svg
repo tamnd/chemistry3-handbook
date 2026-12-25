@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b2-09-summary-nitrogen from figs/B2/b2-09-summary-nitrogen.py, function summary_nitrogen; fig:ure-summary-nitrogen -->
-<metadata id="m3-figure">{"name": "b2-09-summary-nitrogen", "source": "figs/B2/b2-09-summary-nitrogen.py", "function": "summary_nitrogen", "labels": ["fig:ure-summary-nitrogen"], "sha256": "55c6ba4720a7dc83362c3be239f1fd4669b5564702c834b1baa8eda65a87edb7", "kind": "drawing", "alt": "Four panels. Hands, the helper takes an amino group. Disguise, glutamine with two nitrogen atoms in the blood. Circle, ornithine, citrulline and arginine with urea leaving. Price, four signs of phosphate bonds for one urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-summary-nitrogen", "source": "figs/B2/b2-09-summary-nitrogen.py", "function": "summary_nitrogen", "labels": ["fig:ure-summary-nitrogen"], "sha256": "ec5e33a0a7ea63730a4cc56760852dff56d9516c9c1a2762ad3b59a060d354bf", "kind": "drawing", "alt": "Four panels. Hands, the helper takes an amino group. Disguise, glutamine with two nitrogen atoms in the blood. Circle, ornithine, citrulline and arginine with urea leaving. Price, four signs of phosphate bonds for one urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

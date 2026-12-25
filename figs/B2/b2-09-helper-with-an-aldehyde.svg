@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure b2-09-helper-with-an-aldehyde from figs/B2/b2-09-helper-with-an-aldehyde.py, function helper_with_an_aldehyde; fig:ure-helper-with-an-aldehyde -->
-<metadata id="m3-figure">{"name": "b2-09-helper-with-an-aldehyde", "source": "figs/B2/b2-09-helper-with-an-aldehyde.py", "function": "helper_with_an_aldehyde", "labels": ["fig:ure-helper-with-an-aldehyde"], "sha256": "5025c9eedda5126ca2b6c7c5b46acac495b255d6f802f8a359b06a5bc546efc3", "kind": "structure", "alt": "Two drawings of the helper. Both have a ring of six atoms with a nitrogen atom that has a plus charge, a phosphate group, an O with a minus charge and a methyl group. In the left one a carbon atom above the ring has a double bond to O. In the right one the same carbon atom has an NH3 group with a plus charge. All other atoms are the same."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-helper-with-an-aldehyde", "source": "figs/B2/b2-09-helper-with-an-aldehyde.py", "function": "helper_with_an_aldehyde", "labels": ["fig:ure-helper-with-an-aldehyde"], "sha256": "53dce60f86df3de3df6bedbc70714db54799a37459ab58b8a8fc33d399f709e6", "kind": "structure", "alt": "Two drawings of the helper. Both have a ring of six atoms with a nitrogen atom that has a plus charge, a phosphate group, an O with a minus charge and a methyl group. In the left one a carbon atom above the ring has a double bond to O. In the right one the same carbon atom has an NH3 group with a plus charge. All other atoms are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

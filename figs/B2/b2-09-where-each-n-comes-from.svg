@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b2-09-where-each-n-comes-from from figs/B2/b2-09-where-each-n-comes-from.py, function where_each_n_comes_from; fig:ure-where-each-n -->
-<metadata id="m3-figure">{"name": "b2-09-where-each-n-comes-from", "source": "figs/B2/b2-09-where-each-n-comes-from.py", "function": "where_each_n_comes_from", "labels": ["fig:ure-where-each-n"], "sha256": "f6d06ea3b7ad6072f908b4d3e3adbed718804705bc85f8d6195352a2f229cad9", "kind": "drawing", "alt": "Two roads from glutamate to urea. The upper road goes from glutamate to free ammonium and to carbamoyl phosphate. The lower road goes from glutamate to aspartate and to argininosuccinate. Both end in the two nitrogen atoms of urea. The first one has a blue-green ball, the second one a brown ball."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-where-each-n-comes-from", "source": "figs/B2/b2-09-where-each-n-comes-from.py", "function": "where_each_n_comes_from", "labels": ["fig:ure-where-each-n"], "sha256": "959f27bd5ee8747ae8329eafe7ac0b04cc9fafe8060fa64c5f6f3587cc575763", "kind": "drawing", "alt": "Two roads from glutamate to urea. The upper road goes from glutamate to free ammonium and to carbamoyl phosphate. The lower road goes from glutamate to aspartate and to argininosuccinate. Both end in the two nitrogen atoms of urea. The first one has a blue-green ball, the second one a brown ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

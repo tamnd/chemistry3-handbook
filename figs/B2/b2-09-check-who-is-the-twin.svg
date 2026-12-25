@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure b2-09-check-who-is-the-twin from figs/B2/b2-09-check-who-is-the-twin.py, function check_who_is_the_twin; fig:ure-check-who-is-the-twin -->
-<metadata id="m3-figure">{"name": "b2-09-check-who-is-the-twin", "source": "figs/B2/b2-09-check-who-is-the-twin.py", "function": "check_who_is_the_twin", "labels": ["fig:ure-check-who-is-the-twin"], "sha256": "ba6717e2931adb01a2957a1f48b351ee44a16ab57edb7f5b617ef7b40303f424", "kind": "structure", "alt": "In a frame the ion of valine, with a plus charge on its NH3 group. Beside it are four molecules with the letters A to D. A has an OH group at the place of the amino group. B has a double-bonded O there, but one carbon atom fewer at the end. C has a double-bonded O there and the side chain of valine. D has the double-bonded O at the end of the side chain."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-who-is-the-twin", "source": "figs/B2/b2-09-check-who-is-the-twin.py", "function": "check_who_is_the_twin", "labels": ["fig:ure-check-who-is-the-twin"], "sha256": "30548c3c88765b46a16b24f404c6a752d5c423eac5249f7b5b7d2f66b365cf29", "kind": "structure", "alt": "In a frame the ion of valine, with a plus charge on its NH3 group. Beside it are four molecules with the letters A to D. A has an OH group at the place of the amino group. B has a double-bonded O there, but one carbon atom fewer at the end. C has a double-bonded O there and the side chain of valine. D has the double-bonded O at the end of the side chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure b2-09-problem-leucine-twin from figs/B2/b2-09-problem-leucine-twin.py, function problem_leucine_twin; fig:ure-problem-leucine-twin -->
-<metadata id="m3-figure">{"name": "b2-09-problem-leucine-twin", "source": "figs/B2/b2-09-problem-leucine-twin.py", "function": "problem_leucine_twin", "labels": ["fig:ure-problem-leucine-twin"], "sha256": "745d8d73f8e3364357be95f1005fb17183e851865a6a589c5f1b0c1b143fb2a1", "kind": "structure", "alt": "On the left leucine as an ion, with an NH3 group at the carbon atom beside the acid group. On the right an empty frame with the word twin."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-problem-leucine-twin", "source": "figs/B2/b2-09-problem-leucine-twin.py", "function": "problem_leucine_twin", "labels": ["fig:ure-problem-leucine-twin"], "sha256": "b3a146f1b8b541c5e43a4d71f498f4cb38dc6621b2f877475f751c74fc9a9365", "kind": "structure", "alt": "On the left leucine as an ion, with an NH3 group at the carbon atom beside the acid group. On the right an empty frame with the word twin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

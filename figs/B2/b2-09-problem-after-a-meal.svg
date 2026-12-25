@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-09-problem-after-a-meal from figs/B2/b2-09-problem-after-a-meal.py, function problem_after_a_meal; fig:ure-problem-after-a-meal -->
-<metadata id="m3-figure">{"name": "b2-09-problem-after-a-meal", "source": "figs/B2/b2-09-problem-after-a-meal.py", "function": "problem_after_a_meal", "labels": ["fig:ure-problem-after-a-meal"], "sha256": "1e1b1bf2119814df6595ed6a88712ff0a235e054533bef513d98372d824b113b", "kind": "graph", "alt": "Two curves over ten hours after a meal, in percent of the value before. Curve P rises to 150 within an hour and is back near 100 after four hours. Curve Q rises slowly, has its top of 180 near four hours, and is still above 100 after ten hours."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-problem-after-a-meal", "source": "figs/B2/b2-09-problem-after-a-meal.py", "function": "problem_after_a_meal", "labels": ["fig:ure-problem-after-a-meal"], "sha256": "f3dc3b020b4c68a0b96a397fb3502ee2197a49fc768e9e174f228469a5261bcc", "kind": "graph", "alt": "Two curves over ten hours after a meal, in percent of the value before. Curve P rises to 150 within an hour and is back near 100 after four hours. Curve Q rises slowly, has its top of 180 near four hours, and is still above 100 after ten hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

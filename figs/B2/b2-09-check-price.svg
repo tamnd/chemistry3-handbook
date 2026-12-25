@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure b2-09-check-price from figs/B2/b2-09-check-price.py, function check_price; fig:ure-check-price -->
-<metadata id="m3-figure">{"name": "b2-09-check-price", "source": "figs/B2/b2-09-check-price.py", "function": "check_price", "labels": ["fig:ure-check-price"], "sha256": "157a90fc4d9833cf2ee3439566741d7af51a0034311fa4e919a334658a388806", "kind": "drawing", "alt": "A table with three books for two molecules of alanine that make one urea. Carbon, 6 atoms go in, and 5 carbon dioxide and 1 urea come out. Electrons, 12 pairs ride on 10 NADH and 2 FADH2 to oxygen. Phosphate, an empty place for the trays, plus 2 GTP, minus 4 for the urea, is an empty place."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-price", "source": "figs/B2/b2-09-check-price.py", "function": "check_price", "labels": ["fig:ure-check-price"], "sha256": "79d647572694e0ff529df822f173ef1829de9e7518b11a010b7fe180a5a9c1c4", "kind": "drawing", "alt": "A table with three books for two molecules of alanine that make one urea. Carbon, 6 atoms go in, and 5 carbon dioxide and 1 urea come out. Electrons, 12 pairs ride on 10 NADH and 2 FADH2 to oxygen. Phosphate, an empty place for the trays, plus 2 GTP, minus 4 for the urea, is an empty place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

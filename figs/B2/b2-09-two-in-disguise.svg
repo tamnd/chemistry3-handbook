@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b2-09-two-in-disguise from figs/B2/b2-09-two-in-disguise.py, function two_in_disguise; fig:ure-two-in-disguise -->
-<metadata id="m3-figure">{"name": "b2-09-two-in-disguise", "source": "figs/B2/b2-09-two-in-disguise.py", "function": "two_in_disguise", "labels": ["fig:ure-two-in-disguise"], "sha256": "1df01e24bf756130627e62b3467e6e07cf1b702b84cb7e0bd727703c9a790b0f", "kind": "drawing", "alt": "On the left a box for a muscle and on the right a box for the liver, with the blood as a band between them. A glutamine with two nitrogen atoms and an alanine with one go from left to right. Glucose goes back from right to left. In the liver the nitrogen goes into urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-two-in-disguise", "source": "figs/B2/b2-09-two-in-disguise.py", "function": "two_in_disguise", "labels": ["fig:ure-two-in-disguise"], "sha256": "b4681ebd41b10fa39cc410d9fb80950cec93a4bb523be6eec8355b707d9d2232", "kind": "drawing", "alt": "On the left a box for a muscle and on the right a box for the liver, with the blood as a band between them. A glutamine with two nitrogen atoms and an alanine with one go from left to right. Glucose goes back from right to left. In the liver the nitrogen goes into urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

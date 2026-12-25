@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b2-09-price-against-gain from figs/B2/b2-09-price-against-gain.py, function price_against_gain; fig:ure-price-against-gain -->
-<metadata id="m3-figure">{"name": "b2-09-price-against-gain", "source": "figs/B2/b2-09-price-against-gain.py", "function": "price_against_gain", "labels": ["fig:ure-price-against-gain"], "sha256": "7399d0c717615862cfc5f24a42383434f74d734b916fa4ad38fca5d644f1ae32", "kind": "graph", "alt": "Two bars on one scale of ATP for one alanine. The upper bar is the gain, 13.5 from pyruvate and 2.7 from the tray of the amino group. The lower bar is the price of half a urea, 2."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-price-against-gain", "source": "figs/B2/b2-09-price-against-gain.py", "function": "price_against_gain", "labels": ["fig:ure-price-against-gain"], "sha256": "f445c8e4ba06aed0a00313e094b80202ad21b1ea0cb38ab010be481cc0d325bd", "kind": "graph", "alt": "Two bars on one scale of ATP for one alanine. The upper bar is the gain, 13.5 from pyruvate and 2.7 from the tray of the amino group. The lower bar is the price of half a urea, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

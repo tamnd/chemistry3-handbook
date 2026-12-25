@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-09-error-protein-burns-clean from figs/B2/b2-09-error-protein-burns-clean.py, function error_protein_burns_clean; fig:ure-error-protein-burns-clean -->
-<metadata id="m3-figure">{"name": "b2-09-error-protein-burns-clean", "source": "figs/B2/b2-09-error-protein-burns-clean.py", "function": "error_protein_burns_clean", "labels": ["fig:ure-error-protein-burns-clean"], "sha256": "9e049e6a91d8f0813a9ce2d331257bcb10687226eaabdeba9394a1c7ecfff63e", "kind": "drawing", "alt": "Two tables of atoms. The left one is wrong. It has one alanine, and C goes to carbon dioxide, H to water, and N to a question mark. The right one is good. It has two alanine, and 6 C go to 5 carbon dioxide and 1 urea, 14 H go to 5 water and 1 urea, and 2 N go to 1 urea."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-error-protein-burns-clean", "source": "figs/B2/b2-09-error-protein-burns-clean.py", "function": "error_protein_burns_clean", "labels": ["fig:ure-error-protein-burns-clean"], "sha256": "1011d6ede95e2b04e09ce18b37f280ddf0d8f577f11867746fb0cf1832ff16f3", "kind": "drawing", "alt": "Two tables of atoms. The left one is wrong. It has one alanine, and C goes to carbon dioxide, H to water, and N to a question mark. The right one is good. It has two alanine, and 6 C go to 5 carbon dioxide and 1 urea, 14 H go to 5 water and 1 urea, and 2 N go to 1 urea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b2-09-closed-step from figs/B2/b2-09-closed-step.py, function closed_step; fig:ure-closed-step -->
-<metadata id="m3-figure">{"name": "b2-09-closed-step", "source": "figs/B2/b2-09-closed-step.py", "function": "closed_step", "labels": ["fig:ure-closed-step"], "sha256": "e678590ae4acf6ba87dbb06f7577ddd7e99829019ab85f16ac6b2f9505967cc7", "kind": "drawing", "alt": "Two rows of four vessels joined by enzymes 1, 2 and 3, with an arrow in and an arrow out. On the left all four levels are low and equal. On the right enzyme 3 has a fifth of its strength, and the level before it is nine times as high, while the other levels are the same. The arrows are equally wide in both rows."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-closed-step", "source": "figs/B2/b2-09-closed-step.py", "function": "closed_step", "labels": ["fig:ure-closed-step"], "sha256": "da7bd6f93554695756fb925e49b50bf7756a33132b352a672f81263384928509", "kind": "drawing", "alt": "Two rows of four vessels joined by enzymes 1, 2 and 3, with an arrow in and an arrow out. On the left all four levels are low and equal. On the right enzyme 3 has a fifth of its strength, and the level before it is nine times as high, while the other levels are the same. The arrows are equally wide in both rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

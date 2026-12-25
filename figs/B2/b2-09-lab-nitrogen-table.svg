@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b2-09-lab-nitrogen-table from figs/B2/b2-09-lab-nitrogen-table.py, function lab_nitrogen_table; fig:ure-lab-nitrogen-table -->
-<metadata id="m3-figure">{"name": "b2-09-lab-nitrogen-table", "source": "figs/B2/b2-09-lab-nitrogen-table.py", "function": "lab_nitrogen_table", "labels": ["fig:ure-lab-nitrogen-table"], "sha256": "5cc92d16433e6d6937210cf31e2f035dfcba2e9bf95fc2071486698f5820b630", "kind": "drawing", "alt": "A table with five columns, the packet, protein in 100 grams, nitrogen, urea and bonds. The first row is worked through, an invented packet with 13 grams of protein, 2.08 grams of nitrogen, 4.5 grams of urea and 0.30 moles of bonds. Three rows are empty."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-lab-nitrogen-table", "source": "figs/B2/b2-09-lab-nitrogen-table.py", "function": "lab_nitrogen_table", "labels": ["fig:ure-lab-nitrogen-table"], "sha256": "937930a8ce3adf0af2c8fb47b253f5679cc37100fb8aaae7dae6a5e08377da4d", "kind": "drawing", "alt": "A table with five columns, the packet, protein in 100 grams, nitrogen, urea and bonds. The first row is worked through, an invented packet with 13 grams of protein, 2.08 grams of nitrogen, 4.5 grams of urea and 0.30 moles of bonds. Three rows are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

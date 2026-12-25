@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b2-09-check-disguise from figs/B2/b2-09-check-disguise.py, function check_disguise; fig:ure-check-disguise -->
-<metadata id="m3-figure">{"name": "b2-09-check-disguise", "source": "figs/B2/b2-09-check-disguise.py", "function": "check_disguise", "labels": ["fig:ure-check-disguise"], "sha256": "ad198fc6f6f4a55791d9b22fcb73f5099a5e46ce7e66a5d98260296befc27e72", "kind": "drawing", "alt": "A way with arrows. Leucine hands an amino group to place A in the muscle. From there it goes to place B in the blood. In the liver the nitrogen goes to glutamate and to urea, and the carbon of the carrier is place C, from which an arrow leads to glucose."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-disguise", "source": "figs/B2/b2-09-check-disguise.py", "function": "check_disguise", "labels": ["fig:ure-check-disguise"], "sha256": "1cc3ddbc55ff8293a8e6f1b4ad121345b5fce855cfe97752fac1e35f77314419", "kind": "drawing", "alt": "A way with arrows. Leucine hands an amino group to place A in the muscle. From there it goes to place B in the blood. In the liver the nitrogen goes to glutamate and to urea, and the carbon of the carrier is place C, from which an arrow leads to glucose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

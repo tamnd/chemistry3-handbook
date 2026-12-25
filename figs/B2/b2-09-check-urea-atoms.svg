@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure b2-09-check-urea-atoms from figs/B2/b2-09-check-urea-atoms.py, function check_urea_atoms; fig:ure-check-urea-atoms -->
-<metadata id="m3-figure">{"name": "b2-09-check-urea-atoms", "source": "figs/B2/b2-09-check-urea-atoms.py", "function": "check_urea_atoms", "labels": ["fig:ure-check-urea-atoms"], "sha256": "0835fd06719bfb910ee8d654ad562b8a8567257705685076e329ea6bc602c015", "kind": "structure", "alt": "The end of an arginine ion. R is bound to an NH with the letter W. This is bound to a carbon atom with the letter X, and the carbon atom is bound to two more nitrogen atoms with the letters Y and Z. One of them has a double bond and a plus charge."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-urea-atoms", "source": "figs/B2/b2-09-check-urea-atoms.py", "function": "check_urea_atoms", "labels": ["fig:ure-check-urea-atoms"], "sha256": "ff2f3376e756a15eb209b77c72f1ffff1922f00769bafaa12425c0381567cbea", "kind": "structure", "alt": "The end of an arginine ion. R is bound to an NH with the letter W. This is bound to a carbon atom with the letter X, and the carbon atom is bound to two more nitrogen atoms with the letters Y and Z. One of them has a double bond and a plus charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

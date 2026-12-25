@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.68pt" height="176.47pt" viewBox="0 0 373.68 176.47">
 <!-- figure b2-09-water-for-nitrogen from figs/B2/b2-09-water-for-nitrogen.py, function water_for_nitrogen; fig:ure-water-for-nitrogen -->
-<metadata id="m3-figure">{"name": "b2-09-water-for-nitrogen", "source": "figs/B2/b2-09-water-for-nitrogen.py", "function": "water_for_nitrogen", "labels": ["fig:ure-water-for-nitrogen"], "sha256": "c3720382e6e077da1c8fd4965ab59ba812e3ef8d57edf8ed56480caa93d2ae36", "kind": "graph", "alt": "Bars on a scale from 10 to 1000 millilitres of water for one gram of nitrogen, in steps of ten. Ammonia needs about 500 by a rule. Urea needs about 50 by a rule. The urine of cows has 46 to 147, computed from measurements. Uric acid has no bar, because it leaves as a solid."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-water-for-nitrogen", "source": "figs/B2/b2-09-water-for-nitrogen.py", "function": "water_for_nitrogen", "labels": ["fig:ure-water-for-nitrogen"], "sha256": "9d4f6ad98a484874fb3be6570d5c9e78dd1135f09c5384352f1c348650dd77c8", "kind": "graph", "alt": "Bars on a scale from 10 to 1000 millilitres of water for one gram of nitrogen, in steps of ten. Ammonia needs about 500 by a rule. Urea needs about 50 by a rule. The urine of cows has 46 to 147, computed from measurements. Uric acid has no bar, because it leaves as a solid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
