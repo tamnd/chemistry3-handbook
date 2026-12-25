@@ -155,12 +155,13 @@ def _ring(p):
     return "[C:4]1=[CH:5][CH:6]=[CH:7][CH:8]=[CH:9]1", xy
 
 
-def end_of_chain(rest="", places=None, charge=""):
+def end_of_chain(rest="", places=None, charge="", electron=False):
     """A drawing of the last unit of polystyrene. Atom 1 stands for the rest of the chain, and `rest` is what atom 3
-    holds, with its places. charge="-" is an end with a pair of electrons."""
+    holds, with its places. charge="-" is an end with a pair of
+    electrons, and electron=True one with a single electron."""
     ring, xy = _ring((2.1, 0))
     xy = {1: (0, 0), 2: (1.05, 0.36), 3: (2.1, 0), **xy, **(places or {})}
-    smiles = f"[CH3:1][CH2:2][CH{charge}:3]{ring}" if charge else f"[CH3:1][CH2:2][CH:3]({ring}){rest}"
+    smiles = f"[CH3:1][CH2:2][CH{charge}:3]{ring}" if charge or electron else f"[CH3:1][CH2:2][CH:3]({ring}){rest}"
     return mech.mechanism({"id": "end", "name": "end", "states": [{"smiles": smiles, "xy": {k: list(v) for k, v in xy.items()}}]})
 
 

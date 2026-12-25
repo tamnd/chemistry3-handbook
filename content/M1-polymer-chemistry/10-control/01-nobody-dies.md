@@ -61,7 +61,7 @@ $$ \ln\frac{[\mathrm{M}]_0}{[\mathrm{M}]} = k_\mathrm{p}\,[\mathrm{P}^*]\; t . $
 
 So the logarithm against the time is a straight line through zero *if the number of the growing ends stays the same*. The second line is @eq:ctl-ratio itself: the length against the conversion is straight through zero *if the number of all chains stays the same*. These are two different questions, and you need both answers.
 
-::: rule rule:ctl-two-lines (Two lines)
+::: law law:ctl-two-lines (Two lines) {lean="none: a count of chains"}
 - $\ln([\mathrm{M}]_0/[\mathrm{M}])$ against the time is straight: no growing end is lost, and none is added.
 - $X_\mathrm{n}$ against the conversion is straight through zero, with the slope $[\mathrm{M}]_0/[\mathrm{I}]_0$: no chain is added.
 

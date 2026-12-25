@@ -21,7 +21,7 @@ Struck out: a chain as an animal. Right: a chain with an end that is ready for t
 ::: misconception mis:ctl-no-dead-chains (A controlled growth has no dead chains)
 *"The caps protect the radicals, so no chain dies."*
 
-The caps make the meeting of two radicals rare, and not impossible. While a chain is awake, it is a radical like any other. The share of the dead is about $X_\mathrm{n}/X_{\mathrm{n},0}$ (@rule:ctl-price), often some percent.
+The caps make the meeting of two radicals rare, and not impossible. While a chain is awake, it is a radical like any other. The share of the dead is about $X_\mathrm{n}/X_{\mathrm{n},0}$ (@law:ctl-price), often some percent.
 
 *Better:* a few die, and you can say how many.
 :::

@@ -5,7 +5,7 @@ from _m1_10 import ONE, TWO, lines, page, spread, tint, two_flasks, words
 from chb.figlib import FULL, figure
 
 
-H = 3.0
+H = 2.75
 
 
 @figure("m1-10-living-or-dying", size=(FULL, H), aspect="auto", kind="particles",
@@ -14,9 +14,9 @@ H = 3.0
 def living_or_dying(c):
     page(c, FULL, H)
     left, right = two_flasks()
-    words(c, 4.1, 7.25, "all begin together", ONE)
-    words(c, 10.4, 7.25, "four new ones in each step", TWO)
-    for y, k, high in ((4.95, 1, 0.055), (1.0, 10, 0.055)):
+    words(c, 4.1, 6.6, "all begin together", ONE)
+    words(c, 10.4, 6.6, "four new ones in each step", TWO)
+    for y, k, high in ((4.4, 1, 0.055), (1.0, 10, 0.055)):
         lines(c, 0.55, y + 0.7, ("step", str(k)), "mutedtext")
         for x0, chains, colour in ((1.3, left[k - 1], ONE), (7.6, right[:4 * k], TWO)):
             c.segment((x0, y), (x0 + 5.6, y), color="ink", width=0.9)

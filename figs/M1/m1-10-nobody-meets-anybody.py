@@ -23,7 +23,7 @@ def nobody(c):
     arrow(c, (3.2, 3.0), (3.2, 2.15))
     p = strand(c, 1.1, 1.55, 14, "")
     c.polygon([(p[0] - 0.09, 1.46), (p[0] + 0.09, 1.46), (p[0] + 0.09, 1.64), (p[0] - 0.09, 1.64)], fill=GREY, color=GREY, width=0.6)
-    c.segment((p[0] - 0.24, 1.55), p, color="ink", width=1.0)
+    c.segment((p[0] - 0.15, 1.55), p, color="ink", width=1.0)
     c.segment((1.1 + 7 * 0.24, 1.55), (1.1 + 8 * 0.24, 1.55), color=RADICAL, width=2.6)
     words(c, 3.2, 0.65, "one dead chain")
     a = strand(c, 7.2, 3.5, 7, "pair")

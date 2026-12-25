@@ -11,7 +11,7 @@ A unit of styrene has 104.15 g/mol. If the text says nothing else, leave the end
 :::
 
 ::: exercise exr:ctl-two-flasks {level=1 kind=context views=true}
-**Two flasks in bars.** Take ten chains of a living growth, and up to ten chains of a growth with short lives. In both the monomer is enough for ten chains with a mean of 20 units. Draw both samples as rows of beads or bars at 10, 50 and 100 percent conversion. Then sketch for each flask the two graphs of @rule:ctl-two-lines. For the second flask only the graph of the length is needed.
+**Two flasks in bars.** Take ten chains of a living growth, and up to ten chains of a growth with short lives. In both the monomer is enough for ten chains with a mean of 20 units. Draw both samples as rows of beads or bars at 10, 50 and 100 percent conversion. Then sketch for each flask the two graphs of @law:ctl-two-lines. For the second flask only the graph of the length is needed.
 :::
 
 ::: exercise exr:ctl-two-widths {level=1 kind=computation}

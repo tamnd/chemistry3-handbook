@@ -21,7 +21,7 @@ def three_ways(c):
         x0 = 1.05 + 4.45 * k
         f = graph(c, (0, 3), (0, 3), (x0, 5.0, x0 + 3.05, 7.6), (0, 1, 2, 3), (0, 1, 2, 3), "time" if k == 1 else "", r"$\ln([\mathrm{M}]_0/[\mathrm{M}])$" if k == 0 else "", up=0.22, down=0.72)
         g = graph(c, (0, 1), (0, 100), (x0, 1.15, x0 + 3.05, 3.6), (0, 0.5, 1), (0, 50, 100), "conversion" if k == 1 else "", "mean length" if k == 0 else "", up=0.2, down=0.72)
-        words(c, x0 + 1.55, 8.4, what)
+        words(c, x0 + 1.55, 8.5, what)
         f.curve(lambda t: t, 0, 3, color="muted", width=1.1, n=2)
         g.curve(lambda x: 100 * x, 0, 1, color="muted", width=1.1, n=2)
         if a == "late":

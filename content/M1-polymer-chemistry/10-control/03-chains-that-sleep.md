@@ -64,10 +64,10 @@ One thing more is needed, and it is easy to forget. The turns must be *short*. I
 
 The awake chains are radicals, and they are free to meet. A cap does not forbid it. It makes it rare. So some chains die in each controlled growth of radicals, and one can count them beforehand.
 
-::: rule rule:ctl-price (What control costs)
+::: law law:ctl-price (What control costs) {lean="none: a count of chains"}
 Let $X_{\mathrm{n},0}$ be the mean length that the same flask, at the same level of radicals, would give without caps. If the controlled chains have $X_\mathrm{n}$ units, the share of dead chains is about
 $$ \frac{X_\mathrm{n}}{X_{\mathrm{n},0}} . $$ {#eq:ctl-price}
-And each radical that a starter brings in makes at most one dead chain: one if a hydrogen atom moves at the death, a half if two chains join (@rule:rdc-pairs-or-single).
+And each radical that a starter brings in makes at most one dead chain: one if a hydrogen atom moves at the death, a half if two chains join (@law:rdc-pairs-or-single).
 :::
 
 *Why it is so.* Without caps there is one dead chain for each $X_{\mathrm{n},0}$ units that join. This count does not ask whether other chains are asleep nearby. In the time in which each of our chains gets $X_\mathrm{n}$ units, there come $X_\mathrm{n}/X_{\mathrm{n},0}$ dead chains for each of them.

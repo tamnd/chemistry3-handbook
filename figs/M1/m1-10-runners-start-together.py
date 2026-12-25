@@ -23,7 +23,7 @@ def run(kind, seed):
 def runners(c):
     page(c, FULL, H)
     for y, kind, colour, head in ((4.2, "shot", ONE, "one shot: all begin together"), (0.85, "gate", TWO, "an open gate: each one begins and stops when he likes")):
-        way_ = next(w for w in (run(kind, s) for s in range(4000)) if sum(w) == 600 and max(w) in (range(15, 19) if kind == "shot" else range(36, 41)))
+        way_ = next(w for w in (run(kind, s) for s in range(4000)) if sum(w) == 600 and max(w) in (range(15, 19) if kind == "shot" else range(36, 41)) and (kind == "gate" or w.count(10) == max(map(w.count, w))))
         c.segment((0.5, y), (13.1, y), color="ink", width=1.2)
         for m in range(0, 41, 10):
             c.segment((0.9 + 0.3 * m, y - 0.12), (0.9 + 0.3 * m, y + 0.0), color="ink", width=1.0)
