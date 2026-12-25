@@ -1400,13 +1400,13 @@
     vi: hằng số quay
   forms:
     en: [rotational constants]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/01-a-comb-of-lines
   prerequisites: [rigid-rotor, term-value]
 - id: centrifugal-distortion
   term:
     en: centrifugal distortion
     vi: sự biến dạng li tâm
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/05-a-field-splits-the-line
   prerequisites: [rotational-constant]
 - id: symmetric-top
   term:
@@ -1414,7 +1414,7 @@
     vi: con quay đối xứng
   forms:
     en: [symmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [rotational-constant]
 - id: asymmetric-top
   term:
@@ -1422,7 +1422,7 @@
     vi: con quay bất đối xứng
   forms:
     en: [asymmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [symmetric-top]
 - id: overtone
   term:
