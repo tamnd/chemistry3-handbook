@@ -14,9 +14,9 @@ Thirty-three years later the same man stands in Stockholm and shows a table. Her
 
 | Sample | by pressure, g/mol | by the ends, g/mol |
 | --- | ---: | ---: |
-| 1 | 5,700 | 5,900 |
-| 2 | 7,900 | 7,900 |
-| 3 | 8,200 | 9,000 |
+| 1 | 5700 | 5900 |
+| 2 | 7900 | 7900 |
+| 3 | 8200 | 9000 |
 | 4 | 11,700 | 11,000 |
 | 5 | 15,800 | 15,100 |
 

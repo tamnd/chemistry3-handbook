@@ -99,7 +99,7 @@ One. The two numbers are 4 percent apart. For the five samples the ratios are 0.
 Five samples of cellulose acetate, the pressure against the ends. On the line both numbers are equal. The dashed line is where the points would lie if each particle were a pair. Measured, from Table 5 of the lecture [@staudinger1953, page 405].
 :::
 
-The value of this table is not that the numbers are large. They are not, 20 to 55 units is a short chain. Its value is that two methods agree *which would go wrong in different ways*. Dirt with acid groups spoils the ends and hardly the solvent. A leaking wall spoils the pressure and not the ends. That both should be wrong by the same factor, five times in a row, is hard to believe.
+The value of this table is not that the numbers are large. They are not, 20 to 55 units is a short chain. Its value is that two methods agree *which would go wrong in different ways*. Small dirt with acid groups spoils the ends, and it slips through the wall and hardly touches the pressure. A leaking wall spoils the pressure and not the ends. That both should be wrong by the same factor, five times in a row, is hard to believe.
 
 And one more thing follows. If each chain has just one of the special ends, the chain has no branches with such ends and is no ring. So says the lecture: these are unbranched threads [@staudinger1953, page 406].
 

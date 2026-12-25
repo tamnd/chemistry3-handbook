@@ -44,7 +44,7 @@ Axes for step 1. The first and the last point are drawn for you.
 
 **The suspects.** $M/x$ lies between 286 and 289 in every row, and in the row with 145 it is 288. The molar mass and the number of units fit together. They would be wrong only if both had been changed in step. So $x$ is cleared.
 
-**The guess.** With 0.66 the viscosity number should be 96 mL/g. This point lies on the line (@fig:gnt-row). So it is likely that somebody had about 9.6 in the notebook, worked out 6.6 from it, and that 6.65 came into the table afterwards.
+**The guess.** With 0.66 the viscosity number should be 96 mL/g. This point lies on the line (@fig:gnt-row). So it is likely that somebody had about 9.6 in the notebook and worked out the constant 6.6 from it, and that 6.65 came into the table afterwards.
 
 ::: figure fig:gnt-row {fig=m1-02-the-row-that-does-not-fit width=1}
 The row with 145 units, as printed and as its own constant asks for. Seven points measured, the open one printed, and the diamond computed from the printed constant.

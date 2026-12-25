@@ -4,7 +4,7 @@ title: Thick Solutions
 
 ## Honey or water {#sec:gnt-honey}
 
-Put a spoon of sugar into a glass of water and stir. You feel no difference. Now stir a spoon of starch into hot water, as for a sauce. It gets thick. Both are made of the same rings. In the sugar they swim in pairs, and in the starch thousands of them hang together.
+Put a spoon of sugar into a glass of water and stir. You feel no difference. Now think of a sauce. The cook had a spoon of starch in it, and it became thick in the heat. Both are made of sugar rings. In the sugar they swim in pairs, and in the starch thousands of them hang together.
 
 A thread in a liquid that flows is a nuisance. Its front end is pulled by a fast layer and its rear end by a slow one. It turns, it drags the liquid along, and it does this in a space that is far larger than the thread itself. So a pinch of long chains can thicken a litre.
 
@@ -38,7 +38,7 @@ Now the bridge. For the short samples of the opening the length was known by two
 Eight samples of cellulose acetate: the viscosity number against the number of units. The line goes through zero. One point lies low. Measured, from Table 6 of the lecture [@staudinger1953, page 406].
 :::
 
-It holds. With ten times as many units the number is ten times as large. One of the eight points lies off the line, and you will take care of it yourself in @sec:gnt-staudingers-table. Leave it out for now.
+It holds. With ten times as many units the number is about ten times as large. The rule does not hold to the last digit: the short samples give about 0.60 mL/g for each unit and the long ones about 0.65. One of the eight points lies off the line, and you will take care of it yourself in @sec:gnt-staudingers-table. Leave it out for now.
 
 ::: law law:gnt-staudinger (The law of Staudinger) {evidence=lab:gnt-staudingers-table lean="none: an empirical rule, a line through measured points"}
 For chains of the same kind in the same solvent the limiting viscosity number grows with the number of units. For some stiff chains, such as those of cellulose acetate, it grows in proportion:

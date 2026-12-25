@@ -11,7 +11,7 @@ assert [round(a / b, 2) for a, b, _ in SHORT] == [0.97, 1.0, 0.91, 1.06, 1.05]
 def two(c):
     page(c, FULL, 3.0)
     g = Graph(c, (1.7, 1.05, 9.3, 6.6), (0, 18), (0, 18))
-    ticks = [(v, f"{v},000" if v else "0") for v in (0, 5, 10, 15)]
+    ticks = [(v, {0: "0", 5: "5000"}.get(v, f"{v},000")) for v in (0, 5, 10, 15)]
     g.frame(ticks, ticks)
     g.names("from the ends, in g/mol", "from the pressure, in g/mol")
     g.line([(0, 0), (18, 18)], CHAIN, 1.6)
