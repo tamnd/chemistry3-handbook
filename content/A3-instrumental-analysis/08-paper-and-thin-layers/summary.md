@@ -27,7 +27,7 @@ One hill on its strip. The share of time gives the place, and the number of step
 | mean $np$, scatter $\sqrt{np(1-p)}$ | @eq:ppr-hill | all steps are equal and independent, and the first spot was a point |
 | $K/S = (1-R)^2/(2R)$ | @eq:ppr-kubelka | a thick, dull and even layer; test it with a row of standards |
 
-One row for the table of instruments in Chapter 15:
+One row for the table of instruments in Chapter 14:
 
 | Instrument | Its question | If the substance were not there |
 | ---------------- | ------------------------ | ------------------------ |

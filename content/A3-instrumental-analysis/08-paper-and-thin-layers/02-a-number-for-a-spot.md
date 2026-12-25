@@ -77,7 +77,7 @@ How often two honest people differ by how much, when each has a standard deviati
 
 Now ask the more interesting question. Two spots on one plate stand at different heights, farther apart than @fig:ppr-same allows. Then they are two substances. And two spots at the same height? Then you have *not found a difference*. Two people who sit equally long on benches need not be twins.
 
-So a separation can say "these two are different" with a good conscience. It can never say "these two are the same" without help. Help comes from a second liquid, as you will see in Section 8.4, or from an instrument that asks another question, such as the one in Chapter 11.
+So a separation can say "these two are different" with a good conscience. It can never say "these two are the same" without help. Help comes from a second liquid, as you will see in Section 8.4, or from an instrument that asks another question, such as the one in Chapter 10.
 
 ::: figure fig:ppr-check-same {fig=a3-08-check-same-spot width=1}
 Three pairs of values, for @chk:ppr-same.
