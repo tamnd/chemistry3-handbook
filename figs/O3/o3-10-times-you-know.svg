@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-10-times-you-know from figs/O3/o3-10-times-you-know.py, function times; fig:may-times -->
-<metadata id="m3-figure">{"name": "o3-10-times-you-know", "source": "figs/O3/o3-10-times-you-know.py", "function": "times", "labels": ["fig:may-times"], "sha256": "c509712980f5ea6f92e24eb6b751136021152a69d6b2c1dc366366f6c4abe634", "kind": "graph", "alt": "A line of lg k from -18 to 11 with half-lives over it: the age of the Earth at -17.3, a century at -9.7, a year at -7.7, a day at -5.1, an hour at -3.7, a minute at -1.9, a second at -0.2, a millionth of a second at 5.8. At 9.9 stands the speed limit of a liquid."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-times-you-know", "source": "figs/O3/o3-10-times-you-know.py", "function": "times", "labels": ["fig:may-times"], "sha256": "8690dc7ab839f2d1a8246632be2817e47782d3c02bbe095f7dffec6db768eda5", "kind": "graph", "alt": "A line of lg k from -18 to 11 with half-lives over it: the age of the Earth at -17.3, a century at -9.7, a year at -7.7, a day at -5.1, an hour at -3.7, a minute at -1.9, a second at -0.2, a millionth of a second at 5.8. At 9.9 stands the speed limit of a liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,7 +139,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 333.22 -114.92 L 333.22 -118.12 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 31.67 -114.92 L 31.67 -54.62 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="#1d4ed8" stroke-width="0.399" stroke="#1d4ed8" stroke-miterlimit="10" d="M 33.53 -114.92 C 33.53 -113.89 32.7 -113.05 31.67 -113.05 C 30.63 -113.05 29.79 -113.89 29.79 -114.92 C 29.79 -115.95 30.63 -116.79 31.67 -116.79 C 32.7 -116.79 33.53 -115.95 33.53 -114.92 Z M 33.53 -114.92 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
-<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 96.49 -114.92 L 96.49 -54.62 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
+<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 96.49 -114.92 L 96.49 -100.18 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="#1d4ed8" stroke-width="0.399" stroke="#1d4ed8" stroke-miterlimit="10" d="M 98.36 -114.92 C 98.36 -113.89 97.53 -113.05 96.49 -113.05 C 95.46 -113.05 94.62 -113.89 94.62 -114.92 C 94.62 -115.95 95.46 -116.79 96.49 -116.79 C 97.53 -116.79 98.36 -115.95 98.36 -114.92 Z M 98.36 -114.92 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 119.4 -114.92 L 119.4 -77.39 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="#1d4ed8" stroke-width="0.399" stroke="#1d4ed8" stroke-miterlimit="10" d="M 121.27 -114.92 C 121.27 -113.89 120.43 -113.05 119.4 -113.05 C 118.36 -113.05 117.53 -113.89 117.53 -114.92 C 117.53 -115.95 118.36 -116.79 119.4 -116.79 C 120.43 -116.79 121.27 -115.95 121.27 -114.92 Z M 121.27 -114.92 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
@@ -270,21 +270,21 @@
 <use xlink:href="#glyph-1-6" x="84.846" y="52.61"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="66.429" y="52.61"/>
-<use xlink:href="#glyph-1-19" x="70.595" y="52.61"/>
-<use xlink:href="#glyph-1-2" x="74.761" y="52.61"/>
-<use xlink:href="#glyph-1-19" x="76.732" y="52.61"/>
-<use xlink:href="#glyph-1-19" x="80.898" y="52.61"/>
-<use xlink:href="#glyph-1-19" x="85.064" y="52.61"/>
+<use xlink:href="#glyph-1-7" x="61.048" y="98.153"/>
+<use xlink:href="#glyph-1-19" x="65.213" y="98.153"/>
+<use xlink:href="#glyph-1-2" x="69.379" y="98.153"/>
+<use xlink:href="#glyph-1-19" x="71.35" y="98.153"/>
+<use xlink:href="#glyph-1-19" x="75.516" y="98.153"/>
+<use xlink:href="#glyph-1-19" x="79.682" y="98.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="91.469" y="52.61"/>
+<use xlink:href="#glyph-1-20" x="86.088" y="98.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="96.02" y="52.61"/>
-<use xlink:href="#glyph-1-15" x="100.025" y="52.61"/>
-<use xlink:href="#glyph-1-16" x="104.119" y="52.61"/>
-<use xlink:href="#glyph-1-21" x="107.452" y="52.61"/>
+<use xlink:href="#glyph-1-13" x="90.639" y="98.153"/>
+<use xlink:href="#glyph-1-15" x="94.643" y="98.153"/>
+<use xlink:href="#glyph-1-16" x="98.738" y="98.153"/>
+<use xlink:href="#glyph-1-21" x="102.07" y="98.153"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-15" x="94.219" y="75.382"/>
@@ -383,18 +383,18 @@
 <use xlink:href="#glyph-1-6" x="304.23" y="75.382"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="298.004" y="98.153"/>
+<use xlink:href="#glyph-1-15" x="293.982" y="98.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="304.338" y="98.153"/>
-<use xlink:href="#glyph-1-4" x="308.754" y="98.153"/>
-<use xlink:href="#glyph-1-0" x="311.182" y="98.153"/>
-<use xlink:href="#glyph-1-0" x="313.547" y="98.153"/>
-<use xlink:href="#glyph-1-4" x="315.913" y="98.153"/>
-<use xlink:href="#glyph-1-9" x="318.34" y="98.153"/>
-<use xlink:href="#glyph-1-17" x="322.856" y="98.153"/>
-<use xlink:href="#glyph-1-5" x="327.711" y="98.153"/>
-<use xlink:href="#glyph-1-6" x="330.542" y="98.153"/>
+<use xlink:href="#glyph-1-25" x="300.316" y="98.153"/>
+<use xlink:href="#glyph-1-4" x="304.733" y="98.153"/>
+<use xlink:href="#glyph-1-0" x="307.16" y="98.153"/>
+<use xlink:href="#glyph-1-0" x="309.526" y="98.153"/>
+<use xlink:href="#glyph-1-4" x="311.891" y="98.153"/>
+<use xlink:href="#glyph-1-9" x="314.319" y="98.153"/>
+<use xlink:href="#glyph-1-17" x="318.834" y="98.153"/>
+<use xlink:href="#glyph-1-5" x="323.69" y="98.153"/>
+<use xlink:href="#glyph-1-6" x="326.521" y="98.153"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-21" x="303.949" y="24.513"/>

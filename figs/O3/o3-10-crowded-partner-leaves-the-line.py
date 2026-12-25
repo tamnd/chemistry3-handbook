@@ -5,9 +5,9 @@ from _o3_10 import _turned as turned
 
 from chb.figlib import FULL, figure
 
-H = 3.6
+H = 2.45
 THREE = ("propan-1-amine", "propan-2-amine", "2-methylpropan-2-amine")
-GAP, SCALE = 2.6, 0.37                                   # angstroms from N to the middle carbon atom; cm for an angstrom
+GAP, SCALE = 2.6, 0.325                                   # angstroms from N to the middle carbon atom; cm for an angstrom
 PKA = {r["partner"]: float(r["pKa"]) for r in rows("bases")}
 
 
@@ -42,8 +42,8 @@ def crowd(c):
     page(c, FULL, H)
     for k, name in enumerate(THREE):
         x = 2.33 + 4.4 * k
-        box(c, x - 2.13, 2.25, x + 2.13, 8.95)
-        cluster(c, [cation(), amine(name)], (x, 4.95), SCALE, 0.0, 12.0, bonds=[((0, 0.35, 0), (0, GAP - 0.35, 0))], colour=OUT)
+        box(c, x - 2.13, 2.25, x + 2.13, 6.0)
+        cluster(c, [cation(), amine(name)], (x, 3.75), SCALE, 0.0, 12.0, bonds=[((0, 0.35, 0), (0, GAP - 0.35, 0))], colour=OUT)
         words(c, x, 1.8, name)
         words(c, x, 1.3, f"$N = {partner(name)[0]:.2f}$", OUT)
         words(c, x, 0.8, rf"p$K_\mathrm{{a}}$ ${PKA[name]:.1f}$")

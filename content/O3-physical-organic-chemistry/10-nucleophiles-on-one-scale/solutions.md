@@ -154,7 +154,7 @@ Write the two rates and divide them. What drops out? For *(d)*, think of the cei
 
 *(c)* When both activated steps are far quicker than the meeting, both constants are $k_\mathrm{dif}$. The ratio goes to $[1]/[2]$.
 
-*(d)* Either both stand at the ceiling, or both have the same $N$ and slope by chance. Take a calmer cation. If the ratio leaves that of the amounts, it was the ceiling. If it stays, the two partners really are alike. (A third explanation: neither of them meets the free cation, and something else has decided before.)
+*(d)* Either both stand at the ceiling, or both have the same $N$ and slope by chance. Take a calmer cation. If the ratio leaves that of the amounts, it was the ceiling. If it stays, the two partners are alike. (A third explanation: neither of them meets the free cation, and something else has decided before.)
 :::
 
 ::: hint exr:may-shortest-life

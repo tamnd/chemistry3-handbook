@@ -66,7 +66,7 @@ Before you look at @fig:may-pick, guess. Which pair of the list is the slowest o
 
 ## Two partners, one cation {#sec:may-race}
 
-In a real flask a cation hardly ever meets one partner alone. There is the solvent, too. Who gets the cation?
+In a real flask a cation hardly ever meets one partner by itself. There is the solvent, too. Who gets the cation?
 
 ::: example ex:may-solvent-as-partner (The solvent as a partner)
 *80 % ethanol has $N = 6.68$ and $s_\mathrm{N} = 0.85$. How long do the cations with $E = 0$ and $E = -4.72$ live in it?*
@@ -84,7 +84,7 @@ The share of the cation with $E = 0$ that chloride catches in 80 % ethanol, agai
 
 With 0.010 mol/L of chloride the ion is caught by chloride at $6.3 \times 10^{5}$ s⁻¹ and by the solvent at $4.8 \times 10^{5}$ s⁻¹. So chloride gets 57 percent. With ten times as much it gets 93 percent.
 
-Think of what this means for a chloride that falls apart into this very cation and a chloride ion (@def:sub-sn1). The more chloride ions there are in the flask, the more often the cation is turned back into the starting material, and the slower the whole reaction seems to go. Chapter 11 uses this as a trap: if added chloride slows a reaction down, there was a free cation.
+Think of what this means for a chloride that falls apart into just this cation and a chloride ion (@def:sub-sn1). The more chloride ions there are in the flask, the more often the cation is turned back into the starting material, and the slower the whole reaction seems to go. Chapter 11 uses this as a trap: if added chloride slows a reaction down, there was a free cation.
 
 ::: figure fig:may-check-times {fig=o3-10-check-at-once-or-never width=1}
 Four pairs and their numbers, for @chk:may-times.

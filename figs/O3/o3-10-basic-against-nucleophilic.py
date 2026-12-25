@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 H = 3.4
 # where the name stands beside its point: dx, dy, side
 SIDE = {"hydroxide": (0.2, -0.05, "right"), "2,2,2-trifluoroethoxide": (0.2, 0, "right"), "4-methylphenoxide": (-0.2, 0.05, "left"), "propan-1-amine": (0.2, 0.12, "right"),
-        "propan-2-amine": (-0.2, 0, "left"), "2-methylpropan-2-amine": (-0.1, -0.35, "center"), "ammonia": (-0.2, 0, "left"), "fluoride": (0.2, 0, "right"),
+        "propan-2-amine": (-0.2, 0, "left"), "2-methylpropan-2-amine": (-0.2, 0.1, "left"), "ammonia": (-0.2, 0, "left"), "fluoride": (0.2, 0, "right"),
         "chloride": (0.2, 0, "right"), "bromide": (0.2, 0, "right")}
 
 

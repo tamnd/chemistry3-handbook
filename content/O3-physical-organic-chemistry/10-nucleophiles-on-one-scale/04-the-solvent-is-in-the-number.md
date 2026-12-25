@@ -38,7 +38,7 @@ Propan-1-amine in water and in dimethyl sulfoxide. The two lines are not paralle
 
 In water the amine has 13.33 and a slope of 0.56, and in dimethyl sulfoxide 15.70 and 0.64. With the cation of $E = -5.53$ this makes 23,000 against 3.2 million, a factor of 140. With a calm cation of $E = -9.45$ it is only 67.
 
-Compare this with Chapter 4. There, an ammonium ion that moved from water to dimethyl sulfoxide changed its p$K_\mathrm{a}$ by about one unit, so as a *base* the amine hardly noticed the change. As a *nucleophile* it notices it very much. A p$K_\mathrm{a}$ compares two states at rest, and in water both of them are held well. A rate compares the start with the pass, and on the pass the water has already let go of the pair, while the new bond is only half made. That is our reading. The numbers agree with it, and they do not force it on us.
+Compare this with Chapter 4. There, an ammonium ion that moved from water to dimethyl sulfoxide changed its p$K_\mathrm{a}$ by about one unit, so as a *base* the amine hardly noticed the change. As a *nucleophile* it notices it, by a factor of 67 to 140. A p$K_\mathrm{a}$ compares two states at rest, and in water both of them are held well. A rate compares the start with the pass, and on the pass the water has already let go of the pair, while the new bond is only half made. That is our reading. The numbers agree with it, and they do not force it on us.
 
 ## Less water, quicker solvent {#sec:may-mixtures}
 
@@ -58,7 +58,7 @@ Nine measured mixtures of water and ethanol, and how long the cation with $E = -
 
 Pure ethanol is a hundred times as fast as water. Did you expect it the other way round? Many do, because reactions over a cation go best in water. But that is a different step. *Making* the cation out of a neutral molecule goes best in water, since water holds the ions that appear. *Catching* it is what $N$ is about, and there the ethanol is ahead. A liquid that makes many cations need not be the one that eats them quickly. Chapter 11 measures the first step on a scale of its own.
 
-What makes ethanol the better catcher? Two reasons come to mind. The ethyl group can carry a part of the charge that comes over with the pair. And in water each oxygen atom has its pairs in hydrogen bonds. Which experiment could tell the two reasons apart? Think of the methanol in the list of partners before you read on. Its number is 7.54, and in it the carbon group is smaller than in ethanol. If the size of the group were all that counts, methanol should stand between water and ethanol. It does not: it stands a little above ethanol. So the group alone is not enough as a reason.
+What makes ethanol the better catcher? Two reasons come to mind. The ethyl group can carry a part of the charge that comes over with the pair. And in water each oxygen atom has its pairs in hydrogen bonds. Which experiment could tell the two reasons apart? Think of the methanol in the list of partners before you read on. Its number is 7.54, and in it the carbon group is smaller than in ethanol. If the size of the group were all that counts, methanol should stand between water and ethanol. It does not: it stands a little above ethanol. So the group by itself is not enough as a reason.
 
 ::: figure fig:may-check-solvent {fig=o3-10-check-which-solvent width=1}
 Three flasks with the same salt and the same calm cation, for @chk:may-solvent.

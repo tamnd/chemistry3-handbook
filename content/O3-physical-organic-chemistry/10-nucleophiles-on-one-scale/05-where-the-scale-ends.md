@@ -32,7 +32,7 @@ How many times faster 4-methylphenoxide is than chloride, both in water, for cal
 
 (4-Methylphenol, the acid of this ion, is toxic and burns the skin [@pubchem2026].) For calm cations the ratio changes slowly, from about 190 at $E = -9.45$ to 63 at $E = 0$. That is the small difference of the slopes, while chloride itself becomes about half a million times as fast. Then, between $E = 0$ and $E = 5.47$, it falls to 4. The better partner has reached the ceiling and cannot get any faster, and the poorer one catches up. For a still hotter cation the two are equal.
 
-So here is the answer to "Predict". Over most of the scale choice **A** is nearly right, and the lines are nearly parallel. Choice **B** is right at the upper end, for a simple reason: whoever takes everybody at the first meeting cannot choose. **C** has a grain of truth that we have not looked at yet. It is next.
+So here is the answer to "Predict". Over most of the scale choice A is nearly right, and the lines are nearly parallel. Choice B is right at the upper end, for a simple reason: whoever takes everybody at the first meeting cannot choose. Choice C has a grain of truth that we have not looked at yet. It is next.
 
 ## A strong base is not a quick partner {#sec:may-basic}
 
@@ -42,7 +42,7 @@ A base gives a pair to a proton, and a nucleophile gives it to a carbon atom. Th
 Ten partners in water: $N$ against the p$K_\mathrm{a}$ of the acid that belongs to each one. If both numbers measured the same thing, the points would lie on one rising line.
 :::
 
-The points lie in a cloud [@mayrdatabase2026; @iupac2026; @reich2024]. Look at three places in it. (Hydroxide burns skin and eyes, and so do ammonia, the amines and 4-methylphenol. Ammonia is toxic to breathe, the amines catch fire very easily, and propan-2-amine and 2,2,2-trifluoroethanol are toxic when swallowed [@pubchem2026].)
+The points lie in a cloud [@mayrdatabase2026; @iupac2026; @reich2024]. Look at three places in it. (Hydroxide burns skin and eyes, and so do ammonia, the amines and 4-methylphenol. Ammonia is toxic to breathe, the amines catch fire easily, and propan-2-amine and 2,2,2-trifluoroethanol are toxic when swallowed [@pubchem2026].)
 
 - *Hydroxide and 4-methylphenoxide.* Hydroxide is the stronger base by nearly four units. But with the cation of $E = -5.53$ it is the slower partner, 1000 against 67,000 L/(mol s). Its small oxygen atom sits in a tight coat of water.
 - *Three amines.* The numbers of the ammonium ions are 10.7, 10.6 and 10.7. (The middle one is called *uncertain* in the source.) As bases nobody can tell them apart. As nucleophiles they have 13.33, 12.00 and 10.48.
@@ -54,7 +54,7 @@ What is different in the three amines? A proton is tiny. A carbon atom comes wit
 Three amines with one, two and three carbon neighbours beside the nitrogen atom. For a proton there is room at each of them. For the carbon atom of a cation, with its two rings, the last door is narrow.
 :::
 
-With the cation of $E = -5.53$, propan-1-amine has 23,000 L/(mol s) and 2-methylpropan-2-amine 1700. The crowd costs a factor of 14. This cost is *inside* the $N$ of the amine, for doors like those of our family. For a cation with a narrower door it would be larger, and the equation could not know it. That was the grain of truth in **C**. The database says it in plain words: the equation has no steric effects in it, and one should not use it for bulky partners [@mayrdatabase2026].
+With the cation of $E = -5.53$, propan-1-amine has 23,000 L/(mol s) and 2-methylpropan-2-amine 1700. The crowd costs a factor of 14. This cost is *inside* the $N$ of the amine, for doors like those of our family. For a cation with a narrower door it would be larger, and the equation could not know it. That was the grain of truth in choice C. The database says it in plain words: the equation has no steric effects in it, and one should not use it for bulky partners [@mayrdatabase2026].
 
 ::: remark {title="Quick to come, quick to go"}
 The number $N$ says how fast a bond is made. It does not say how firm the bond is. DABCO and DMAP in acetonitrile show it. With the same cation DABCO is about 1000 times as fast, but its bond is weaker: the constant of the balance is more than a hundred times *smaller* [@mayr2012]. So a good nucleophile can be a good leaving group as well. "How soon?" and "how firmly?" are two questions, and $N$ answers the first one only.

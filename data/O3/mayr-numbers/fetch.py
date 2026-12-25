@@ -2,7 +2,7 @@
 """Mayr's numbers for the partners and the cations of O3, Chapter 10. Check them, and compare them with the pages of the database.
 
 usage:
-  python3 -I fetch.py DIR       get nine lists of the database to DIR, and compare each number of this folder with them
+  python3 -I fetch.py DIR       get eight lists of the database to DIR, and compare each number of this folder with them
   python3 -I fetch.py --check   check the numbers only, without the network
 
 Date of the first download: 2026-12-24. Wait five seconds between two pages.

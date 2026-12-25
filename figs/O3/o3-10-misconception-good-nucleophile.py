@@ -24,4 +24,4 @@ def badge(c):
     c.arrow((9.5, 1.65), (10.0, 1.65), color=GREY, width=1.1)
     words(c, 4.6, 0.55, "$E = -4.72$", OUT)
     words(c, 7.85, 0.55, r"$N = 13.00$, $s_\mathrm{N} = 0.60$", IN)
-    number_box(c, 11.65, 1.65, 3.1, 1.35, ["half-life with 1 mol/L:", clock(time(lgk("chloride", -4.72)))], PURPLE)
+    number_box(c, 11.65, 1.65, 3.1, 1.35, ["half-life, 1 mol/L:", clock(time(lgk("chloride", -4.72)))], PURPLE)

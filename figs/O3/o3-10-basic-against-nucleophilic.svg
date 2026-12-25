@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.58pt" height="228.69pt" viewBox="0 0 353.58 228.69">
 <!-- figure o3-10-basic-against-nucleophilic from figs/O3/o3-10-basic-against-nucleophilic.py, function cloud; fig:may-basic -->
-<metadata id="m3-figure">{"name": "o3-10-basic-against-nucleophilic", "source": "figs/O3/o3-10-basic-against-nucleophilic.py", "function": "cloud", "labels": ["fig:may-basic"], "sha256": "bd288255e7ea91ed68a5c7c73e63e9fbce49224610afb46dc29acdb820fb6998", "kind": "graph", "alt": "Ten points in a cloud. Hydroxide is farthest to the right, at 14.0, with N = 10.47. 4-Methylphenoxide at 10.27 is higher, with 14.30. Three amines stand over each other at 10.7. Fluoride is lowest, with 7.70. Chloride and bromide are far to the left, with N above 10."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-basic-against-nucleophilic", "source": "figs/O3/o3-10-basic-against-nucleophilic.py", "function": "cloud", "labels": ["fig:may-basic"], "sha256": "2b3dc1fec90177a2807a8bfed82d483d3d0b0d6b26d35607a068bb9039124596", "kind": "graph", "alt": "Ten points in a cloud. Hydroxide is farthest to the right, at 14.0, with N = 10.47. 4-Methylphenoxide at 10.27 is higher, with 14.30. Three amines stand over each other at 10.7. Fluoride is lowest, with 7.70. Chloride and bromide are far to the left, with N above 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -392,30 +392,30 @@
 <use xlink:href="#glyph-1-5" x="227.5" y="96.439"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-19" x="190.516" y="130.635"/>
-<use xlink:href="#glyph-1-21" x="194.68" y="130.635"/>
-<use xlink:href="#glyph-1-25" x="197.707" y="130.635"/>
-<use xlink:href="#glyph-1-5" x="204.781" y="130.635"/>
-<use xlink:href="#glyph-1-3" x="208.783" y="130.635"/>
-<use xlink:href="#glyph-1-4" x="211.613" y="130.635"/>
-<use xlink:href="#glyph-1-17" x="216.43" y="130.635"/>
-<use xlink:href="#glyph-1-11" x="221.041" y="130.635"/>
-<use xlink:href="#glyph-1-0" x="223.405" y="130.635"/>
-<use xlink:href="#glyph-1-15" x="228.053" y="130.635"/>
+<use xlink:href="#glyph-1-19" x="140.465" y="119"/>
+<use xlink:href="#glyph-1-21" x="144.629" y="119"/>
+<use xlink:href="#glyph-1-25" x="147.656" y="119"/>
+<use xlink:href="#glyph-1-5" x="154.729" y="119"/>
+<use xlink:href="#glyph-1-3" x="158.732" y="119"/>
+<use xlink:href="#glyph-1-4" x="161.562" y="119"/>
+<use xlink:href="#glyph-1-17" x="166.379" y="119"/>
+<use xlink:href="#glyph-1-11" x="170.99" y="119"/>
+<use xlink:href="#glyph-1-0" x="173.354" y="119"/>
+<use xlink:href="#glyph-1-15" x="178.002" y="119"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-1" x="231.321" y="130.635"/>
-<use xlink:href="#glyph-1-0" x="235.834" y="130.635"/>
-<use xlink:href="#glyph-1-6" x="240.481" y="130.635"/>
-<use xlink:href="#glyph-1-12" x="244.573" y="130.635"/>
-<use xlink:href="#glyph-1-21" x="249.426" y="130.635"/>
-<use xlink:href="#glyph-1-19" x="252.453" y="130.635"/>
-<use xlink:href="#glyph-1-21" x="256.617" y="130.635"/>
-<use xlink:href="#glyph-1-6" x="259.643" y="130.635"/>
-<use xlink:href="#glyph-1-25" x="263.735" y="130.635"/>
-<use xlink:href="#glyph-1-8" x="270.809" y="130.635"/>
-<use xlink:href="#glyph-1-12" x="273.236" y="130.635"/>
-<use xlink:href="#glyph-1-5" x="278.089" y="130.635"/>
+<use xlink:href="#glyph-1-1" x="181.27" y="119"/>
+<use xlink:href="#glyph-1-0" x="185.783" y="119"/>
+<use xlink:href="#glyph-1-6" x="190.43" y="119"/>
+<use xlink:href="#glyph-1-12" x="194.522" y="119"/>
+<use xlink:href="#glyph-1-21" x="199.375" y="119"/>
+<use xlink:href="#glyph-1-19" x="202.402" y="119"/>
+<use xlink:href="#glyph-1-21" x="206.566" y="119"/>
+<use xlink:href="#glyph-1-6" x="209.592" y="119"/>
+<use xlink:href="#glyph-1-25" x="213.684" y="119"/>
+<use xlink:href="#glyph-1-8" x="220.758" y="119"/>
+<use xlink:href="#glyph-1-12" x="223.185" y="119"/>
+<use xlink:href="#glyph-1-5" x="228.038" y="119"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-6" x="184.433" y="138.137"/>

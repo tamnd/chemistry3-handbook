@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure o3-10-data-lab-fit-n-and-s from figs/O3/o3-10-data-lab-fit-n-and-s.py, function answer; fig:may-lab-fit -->
-<metadata id="m3-figure">{"name": "o3-10-data-lab-fit-n-and-s", "source": "figs/O3/o3-10-data-lab-fit-n-and-s.py", "function": "answer", "labels": ["fig:may-lab-fit"], "sha256": "9fecea9989b496cf5a00b51b46734c25c6b81ae3aa3110bea073d527fcfbc08f", "kind": "graph", "alt": "The five points with a line of slope 0.63 through them. The line goes on to both sides and passes close to two open rings, the measured values 7.14 for cation 1 and 3.36 for cation 7."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-data-lab-fit-n-and-s", "source": "figs/O3/o3-10-data-lab-fit-n-and-s.py", "function": "answer", "labels": ["fig:may-lab-fit"], "sha256": "e40c86accb28135e264ae05652b7a5f80309de7b4ddac4d024ef1e1950d8cf41", "kind": "graph", "alt": "The five points with a line of slope 0.63 through them. The line goes on to both sides and passes close to two open rings, the measured values 7.14 for cation 1 and 3.36 for cation 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -278,45 +278,45 @@
 <use xlink:href="#glyph-1-1" x="30.919" y="17.701"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="254.796" y="88.558"/>
-<use xlink:href="#glyph-2-0" x="257.565" y="88.558"/>
-<use xlink:href="#glyph-2-11" x="262.066" y="88.558"/>
+<use xlink:href="#glyph-2-1" x="254.796" y="103.522"/>
+<use xlink:href="#glyph-2-0" x="257.565" y="103.522"/>
+<use xlink:href="#glyph-2-11" x="262.066" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="265.326" y="88.558"/>
-<use xlink:href="#glyph-2-2" x="269.318" y="88.558"/>
-<use xlink:href="#glyph-2-0" x="272.14" y="88.558"/>
-<use xlink:href="#glyph-2-9" x="276.641" y="88.558"/>
-<use xlink:href="#glyph-2-12" x="278.999" y="88.558"/>
+<use xlink:href="#glyph-2-4" x="265.326" y="103.522"/>
+<use xlink:href="#glyph-2-2" x="269.318" y="103.522"/>
+<use xlink:href="#glyph-2-0" x="272.14" y="103.522"/>
+<use xlink:href="#glyph-2-9" x="276.641" y="103.522"/>
+<use xlink:href="#glyph-2-12" x="278.999" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="285.742" y="88.558"/>
-<use xlink:href="#glyph-1-3" x="289.894" y="88.558"/>
-<use xlink:href="#glyph-1-4" x="291.859" y="88.558"/>
-<use xlink:href="#glyph-1-2" x="296.012" y="88.558"/>
+<use xlink:href="#glyph-1-2" x="285.742" y="103.522"/>
+<use xlink:href="#glyph-1-3" x="289.894" y="103.522"/>
+<use xlink:href="#glyph-1-4" x="291.859" y="103.522"/>
+<use xlink:href="#glyph-1-2" x="296.012" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-13" x="300.165" y="88.558"/>
+<use xlink:href="#glyph-2-13" x="300.165" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-14" x="304.362" y="88.558"/>
-<use xlink:href="#glyph-2-4" x="311.418" y="88.558"/>
-<use xlink:href="#glyph-2-6" x="315.41" y="88.558"/>
-<use xlink:href="#glyph-2-15" x="319.491" y="88.558"/>
-<use xlink:href="#glyph-2-16" x="322.974" y="88.558"/>
-<use xlink:href="#glyph-2-11" x="327.717" y="88.558"/>
+<use xlink:href="#glyph-2-14" x="304.362" y="103.522"/>
+<use xlink:href="#glyph-2-4" x="311.418" y="103.522"/>
+<use xlink:href="#glyph-2-6" x="315.41" y="103.522"/>
+<use xlink:href="#glyph-2-15" x="319.491" y="103.522"/>
+<use xlink:href="#glyph-2-16" x="322.974" y="103.522"/>
+<use xlink:href="#glyph-2-11" x="327.717" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="330.977" y="88.558"/>
+<use xlink:href="#glyph-2-4" x="330.977" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-12" x="335.022" y="88.558"/>
+<use xlink:href="#glyph-2-12" x="335.022" y="103.522"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="341.774" y="88.558"/>
-<use xlink:href="#glyph-1-3" x="345.927" y="88.558"/>
-<use xlink:href="#glyph-1-5" x="347.892" y="88.558"/>
-<use xlink:href="#glyph-1-6" x="352.044" y="88.558"/>
+<use xlink:href="#glyph-1-2" x="341.774" y="103.522"/>
+<use xlink:href="#glyph-1-3" x="345.927" y="103.522"/>
+<use xlink:href="#glyph-1-5" x="347.892" y="103.522"/>
+<use xlink:href="#glyph-1-6" x="352.044" y="103.522"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-1" x="82.296" y="193.619"/>

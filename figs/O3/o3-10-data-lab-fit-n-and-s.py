@@ -23,6 +23,6 @@ def answer(c):
         p = spot(f, e, y)
         c.circle(p, 0.12, fill="white", color=OUT, width=1.4)
         words(c, p[0] + 0.3, p[1] - 0.25, f"foretold ${S * e + Y0:.2f}$, measured ${y:.2f}$", OUT, "right" if e < -8 else "left") if e < -8 else \
-            words(c, p[0] - 0.1, p[1] - 1.0, f"foretold ${S * e + Y0:.2f}$, measured ${y:.2f}$", OUT)
+            words(c, p[0] - 0.1, p[1] - 1.55, f"foretold ${S * e + Y0:.2f}$, measured ${y:.2f}$", OUT)
     words(c, 1.5, 6.8, f"$s_\\mathrm{{N}} = {S:.2f} \\pm {ERR:.2f}$ (5 points)", IN, "right")
     words(c, 1.5, 6.25, f"$N = {Y0 / S:.1f}$", IN, "right")

@@ -12,7 +12,7 @@ Go back to the question under "Predict". One partner is ten thousand times as fa
 
 *The second one says:* a quick partner takes everything and hardly looks. So the quicker the partner, the smaller the factor. In the plot, the high lines must be *flatter* than the low ones.
 
-Do you see what would prove each of them wrong? Two lines with clearly different slopes finish the first one. A high line that is as steep as a low one, or steeper, is bad for the second one.
+Do you see what would prove each of them wrong? Two lines with slopes that differ by more than their errors finish the first one. A high line that is as steep as a low one, or steeper, is bad for the second one.
 
 ::: figure fig:may-lines {fig=o3-10-side-by-side-lines width=1}
 Five partners, with $\lg k$ against the cation. Calm cations stand at the left and hot ones at the right. Each line is drawn from the two numbers of the database, and the marks show the six cations of @fig:may-family.
@@ -40,7 +40,7 @@ $$ \lg k = s_\mathrm{N}\,(N + E). $$ {#eq:may}
 Here $k$ is in L/(mol s). When the partner is the solvent itself, $k$ is in s⁻¹.
 :::
 
-This is the [[mayr-equation]], also called the equation of Mayr and Patz after the paper of 1994 that proposed it [@mayrpatz1994]. $E$ is no energy here, although it has the letter. In this chapter it is always this pure number.
+This is the **Mayr equation**, also called the equation of Mayr and Patz after the paper of 1994 that proposed it [@mayrpatz1994]. $E$ is no energy here, although it has the letter. In this chapter it is always this pure number.
 
 ::: figure fig:may-n-and-s {fig=o3-10-what-n-and-s-are width=1}
 What the two numbers of a partner are. $N$ says where the line crosses zero, so it says with which cations the partner just begins to react at one litre per mole and second. $s_\mathrm{N}$ says how steeply it goes on from there.

@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 H = 2.2
 AGE = 4.54e9 * YEAR
-MARKS = (("the age of the Earth", AGE, 2), ("10,000 years", 1e4 * YEAR, 2), ("a century", 100 * YEAR, 1), ("a year", YEAR, 0), ("a day", 86400, 1), ("an hour", 3600, 2),
+MARKS = (("the age of the Earth", AGE, 2), ("10,000 years", 1e4 * YEAR, 0), ("a century", 100 * YEAR, 1), ("a year", YEAR, 0), ("a day", 86400, 1), ("an hour", 3600, 2),
          ("a minute", 60, 0), ("a second", 1, 1), ("a thousandth", 1e-3, 0), ("a millionth", 1e-6, 1), ("a billionth", 1e-9, 0))
 
 
@@ -20,7 +20,7 @@ def times(c):
         x, y = at(math.log10(half_life(s))), 2.1 + 0.85 * row
         c.segment((x, 1.3), (x, y - 0.25), color=IN, width=0.8)
         c.circle((x, 1.3), 0.07, fill=IN, color=IN, width=0.4)
-        words(c, max(x, 1.9) - (0.25 if t == "a billionth" else 0), y, t)
+        words(c, max(x, 1.9) - {"a billionth": 0.4, "10,000 years": 0.2}.get(t, 0), y, t)
     x = at(9.87)
     c.segment((x, 1.3), (x, 4.5), color=OUT, width=1.6)
     words(c, x + 0.4, 4.85, "speed limit", OUT, "left")

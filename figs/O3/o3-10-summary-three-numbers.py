@@ -16,7 +16,7 @@ def summary(c):
     page(c, FULL, H)
     y = 5.55
     number_box(c, 1.75, y + 0.72, 3.2, 1.15, ["the cation:", "$E = 0$"], OUT)
-    number_box(c, 1.75, y - 0.72, 3.2, 1.45, ["the partner in its liquid:", f"$N = {N:.2f}$, $s_\\mathrm{{N}} = {S:.2f}$"], IN)
+    number_box(c, 1.75, y - 0.72, 3.2, 1.45, ["partner and liquid:", f"$N = {N:.2f}$, $s_\\mathrm{{N}} = {S:.2f}$"], IN)
     number_box(c, 6.0, y, 3.5, 1.45, [r"$\lg k = s_\mathrm{N}\,(N + E)$", f"$= {LG:.2f}$"], GREY, line=0.55, strong=True)
     number_box(c, 9.35, y, 2.0, 1.45, [f"$k = {two_digits(10 ** LG)}$", "L/(mol s)"], GREY, line=0.5)
     number_box(c, 12.15, y, 2.4, 1.45, ["half after", clock(half_life(10 ** LG))], CENTRE, line=0.5)

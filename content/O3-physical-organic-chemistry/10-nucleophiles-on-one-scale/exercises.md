@@ -59,7 +59,7 @@ The two flasks of @exr:may-shares, with the amounts of the two salts in mol/L.
 :::
 
 ::: exercise exr:may-slow-pair {level=2 kind=context}
-**A solvent for a slow pair.** Chloride and the very calm cation with $E = -10.04$ are a slow pair in water. In ethanol chloride has $N = 14.70$ with 0.60, and ethanol itself has 7.44 with 0.90.
+**A solvent for a slow pair.** Chloride and the calm cation with $E = -10.04$ are a slow pair in water. In ethanol chloride has $N = 14.70$ with 0.60, and ethanol itself has 7.44 with 0.90.
 
 - *(a)* Compute the half-life of the cation with 0.010 mol/L of chloride in water and in ethanol. Count the chloride only.
 - *(b)* Which share of the cation does the solvent take, in each of the two liquids?
@@ -162,6 +162,6 @@ Eight partners of a model. Each point has the foretold constant on the lower axi
 
 - *(a)* How long does the diphenylmethyl cation live in 80 % ethanol?
 - *(b)* A dissolved partner with 0.10 mol/L comes to the cation at the limit of diffusion. Take the limit of water. How long does it need, and which share of the cations does it catch at best?
-- *(c)* Another cation is so hot that the solvent takes it within one swing of a bond (@exr:may-shortest-life). In a flask with 0.10 mol/L of a very strong nucleophile, much more than a trace of the product with this nucleophile is found. What does this finding rule out?
+- *(c)* Another cation is so hot that the solvent takes it within one swing of a bond (@exr:may-shortest-life). In a flask with 0.10 mol/L of a strong nucleophile, much more than a trace of the product with this nucleophile is found. What does this finding rule out?
 - *(d)* Where must the partner have been when the halide ion left? Give two pictures of the reaction that agree with the finding, and say what each one foretells for a molecule with one mirror-image shape.
 :::

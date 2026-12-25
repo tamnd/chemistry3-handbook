@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o3-10-factor-of-the-estimate from figs/O3/o3-10-factor-of-the-estimate.py, function factor; fig:may-factor -->
-<metadata id="m3-figure">{"name": "o3-10-factor-of-the-estimate", "source": "figs/O3/o3-10-factor-of-the-estimate.py", "function": "factor", "labels": ["fig:may-factor"], "sha256": "01fa48fbce556b387c9520dafb3362369ccdac5e9b2a6964602815a62c6bf566", "kind": "graph", "alt": "Thirteen points near the line of a perfect hit, over eight powers of ten. All of them lie inside the inner band, which is a factor of 10 to each side. The outer band is a factor of 100."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-factor-of-the-estimate", "source": "figs/O3/o3-10-factor-of-the-estimate.py", "function": "factor", "labels": ["fig:may-factor"], "sha256": "5b90f1da3149ce7de631783183231e2389f24ba4d4ccb7aa90277e3bad4e9b6c", "kind": "graph", "alt": "Thirteen points near the line of a perfect hit, over eight powers of ten. All of them lie inside the inner band, which is a factor of 10 to each side. The outer band is a factor of 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
