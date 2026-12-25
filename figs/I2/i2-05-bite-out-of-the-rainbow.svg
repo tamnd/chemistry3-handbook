@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.27pt" height="176.47pt" viewBox="0 0 371.27 176.47">
 <!-- figure i2-05-bite-out-of-the-rainbow from figs/I2/i2-05-bite-out-of-the-rainbow.py, function bite_out_of_the_rainbow; fig:hue-bite -->
-<metadata id="m3-figure">{"name": "i2-05-bite-out-of-the-rainbow", "source": "figs/I2/i2-05-bite-out-of-the-rainbow.py", "function": "bite_out_of_the_rainbow", "labels": ["fig:hue-bite"], "sha256": "08f48a29cda1b296393823e37373f63ca2667dfd8f34537728951d2a1fb66588", "kind": "spectrum", "alt": "Three rows above one axis from 400 to 700 nm. Above: the whole rainbow of the lamp. Middle: a hill, the absorbance, with its top at 500 nm. Below: the rainbow behind the glass, dark near 500 nm, with violet on the left and red on the right. On the right stand a white square for the lamp and a pink-red square for the light that is left."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-bite-out-of-the-rainbow", "source": "figs/I2/i2-05-bite-out-of-the-rainbow.py", "function": "bite_out_of_the_rainbow", "labels": ["fig:hue-bite"], "sha256": "21648489425136888b4b71a6b9bf7b931601c4603d4463803f5565a051cdfb49", "kind": "spectrum", "alt": "Three rows above one axis from 400 to 700 nm. Above: the whole rainbow of the lamp. Middle: a hill, the absorbance, with its top at 500 nm. Below: the rainbow behind the glass, dark near 500 nm, with violet on the left and red on the right. On the right stand a white square for the lamp and a pink-red square for the light that is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
