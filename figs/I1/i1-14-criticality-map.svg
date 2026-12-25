@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure i1-14-criticality-map from figs/I1/i1-14-critical.py, function the_map; fig:cri-map -->
-<metadata id="m3-figure">{"name": "i1-14-criticality-map", "source": "figs/I1/i1-14-critical.py", "function": "the_map", "labels": ["fig:cri-map"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "graph", "alt": "A map with two axes from 0 to 10. To the right the supply fails more easily, upward the element is harder to replace. Gallium is far to the right at 6.7. Iodine, sulfur, phosphorus and potassium are at the top, sulfur and iodine to the right of the other two. Tin and aluminium are at the bottom left."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-criticality-map", "source": "figs/I1/i1-14-critical.py", "function": "the_map", "labels": ["fig:cri-map"], "sha256": "190014f1685d001e57c3221c0051e0f2d1d6cf635dc1c29ed5eefbe8a9befb90", "kind": "graph", "alt": "A map with two axes from 0 to 10. To the right the supply fails more easily, upward the element is harder to replace. Gallium is far to the right at 6.7. Iodine, sulfur, phosphorus and potassium are at the top, sulfur and iodine to the right of the other two. Tin and aluminium are at the bottom left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

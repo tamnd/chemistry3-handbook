@@ -32,10 +32,10 @@ say:
     vi: "Nước lạnh góp phần lớn hơn. Điểm nằm gần đầu lạnh hơn."
   good:
     en: "Between 34 and 41 °C, like most showers. With twice as much of both, the temperature would be the same."
-    vi: "Từ 34 đến 41 °C, như phần lớn vòi hoa sen. Nếu cả hai dòng tăng gấp đôi, nhiệt độ vẫn vậy."
+    vi: "Từ 34 đến 41 °C, như phần lớn vòi sen. Nếu cả hai dòng tăng gấp đôi, nhiệt độ vẫn vậy."
   hot:
     en: "Above 41 °C. In a real shower this is too hot for the skin, and water near 50 °C and more scalds."
-    vi: "Trên 41 °C. Ở vòi hoa sen thật, nước này quá nóng cho da, và nước từ gần 50 °C trở lên gây bỏng."
+    vi: "Trên 41 °C. Ở vòi sen thật, nước này quá nóng cho da, và nước từ gần 50 °C trở lên gây bỏng."
 # By hand: (3 x 60 + 5 x 10)/8 = 230/8 = 28.75; (5 x 60 + 5 x 10)/10 = 35; (8 x 60 + 1 x 10)/9 = 490/9 = 54.4444.
 checks:
   - in: {hot: 3, cold: 5}

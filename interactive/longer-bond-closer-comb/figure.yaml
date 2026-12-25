@@ -1,0 +1,49 @@
+# P5, chapter 3. The comb of a stiff stick with a length and a reduced mass that the reader chooses. The still picture is figs/P5/p5-03-longer-bond-closer-comb.py.
+inputs:
+  - key: r
+    label: {en: "Length of the bond, pm", vi: "Độ dài liên kết, pm"}
+    min: 70
+    max: 300
+    step: 1
+    start: 113
+  - key: m
+    label: {en: "Reduced mass, u", vi: "Khối lượng rút gọn, u"}
+    min: 1
+    max: 20
+    step: 0.1
+    start: 6.9
+readout:
+  - key: gap
+    label: {en: "From tooth to tooth", vi: "Khoảng cách giữa hai vạch"}
+    unit: "cm⁻¹"
+    digits: 2
+  - key: half
+    label: {en: "Half of it, the constant <var>B̃</var>", vi: "Một nửa khoảng cách, hằng số <var>B̃</var>"}
+    unit: "cm⁻¹"
+    digits: 2
+  - key: lines
+    label: {en: "Lines up to 50 cm⁻¹", vi: "Số vạch đến 50 cm⁻¹"}
+    digits: 0
+say:
+  none:
+    en: "So short and so light: the first tooth already lies beyond the picture."
+    vi: "Ngắn và nhẹ như thế này thì ngay vạch đầu tiên đã nằm ngoài hình."
+  wide:
+    en: "A small moment of inertia gives a wide comb. Make the bond longer and count again."
+    vi: "Mômen quán tính nhỏ cho một chiếc lược thưa. Hãy kéo dài liên kết rồi đếm lại."
+  middle:
+    en: "Twice the length would give a comb four times as close, because the length counts as its square."
+    vi: "Độ dài gấp đôi sẽ cho chiếc lược khít gấp bốn, vì độ dài được tính theo bình phương."
+  close:
+    en: "Long and heavy: the teeth stand close together, and the levels need little energy."
+    vi: "Dài và nặng: các vạch đứng sát nhau, và các mức chỉ cần ít năng lượng."
+# From a second program in Python, with the constants of figs/P5/_p5_numbers.py for a comparison to five digits.
+checks:
+  - in: {r: 113, m: 6.9}
+    out: {gap: 3.8266589940991595, half: 1.9133294970495798, lines: 13, say: middle}
+  - in: {r: 70, m: 1}
+    out: {gap: 68.8065306122449, half: 34.40326530612245, lines: 0, say: none}
+  - in: {r: 160, m: 6.9}
+    out: {gap: 1.9086956521739131, half: 0.9543478260869566, lines: 26, say: close}
+  - in: {r: 300, m: 20}
+    out: {gap: 0.18730666666666668, half: 0.09365333333333334, lines: 266, say: close}

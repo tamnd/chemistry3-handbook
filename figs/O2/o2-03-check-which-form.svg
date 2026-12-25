@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-03-check-which-form from figs/O2/o2-03-check-which-form.py, function which_form; fig:imi-check-form -->
-<metadata id="m3-figure">{"name": "o2-03-check-which-form", "source": "figs/O2/o2-03-check-which-form.py", "function": "which_form", "labels": ["fig:imi-check-form"], "sha256": "5574109972eedd07b89d4547d4cd7563d0836317e86157c64820869a0331560c", "kind": "spectrum", "alt": "A graph with the wavelength from 300 to 620 nanometres across and the light that is taken up. Three bands of the same height with the letters B, C and A from the left to the right. Their tops are at 380, 440 and 498 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-which-form", "source": "figs/O2/o2-03-check-which-form.py", "function": "which_form", "labels": ["fig:imi-check-form"], "sha256": "abf02162af24a9c46bebfd7343551ef99798865cb04f45773c7d7d77bd251098", "kind": "spectrum", "alt": "A graph with the wavelength from 300 to 620 nanometres across and the light that is taken up. Three bands of the same height with the letters B, C and A from the left to the right. Their tops are at 380, 440 and 498 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,13 @@
+key: michael1887
+type: article
+authors: [Arthur Michael]
+title: "Ueber die Addition von Natriumacetessig- und Natriummalonsäureäthern zu den Aethern ungesättigter Säuren"
+journal: "Journal für Praktische Chemie"
+volume: 35
+year: 1887
+pages: "349-356"
+doi: 10.1002/prac.18870350136
+open: false
+note: "Title only."
+uses:
+  O2/08: "The history in Section 8.3."

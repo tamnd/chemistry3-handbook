@@ -18,3 +18,4 @@ uses:
   P6/09: "The entropy of steam at 25 degrees Celsius, 188.83 J/(K mol)."
   S14/12: A second value for the melting and the boiling point of silicon.
   P6/05: "The heat capacities and entropies of nine gases in the tables. The gas of the problem without a name is fluorine."
+  P6/08: "The heat capacities and entropies of eleven solids at 100, 200 and 298.15 K, in data/P6/heats-of-solids."
