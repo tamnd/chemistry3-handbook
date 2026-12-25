@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-11-middle-bond-shorter from figs/O1/o1-11-middle-bond-shorter.py, function lengths; fig:cjg-middle-bond -->
-<metadata id="m3-figure">{"name": "o1-11-middle-bond-shorter", "source": "figs/O1/o1-11-middle-bond-shorter.py", "function": "lengths", "labels": ["fig:cjg-middle-bond"], "sha256": "e60dd69483a4b9cbc2938a94da00df03f96bd20980fef400335ddf1413a6afae", "kind": "graph", "alt": "A scale of length from 130 to 156 picometres. Ethene stands at 133.9 and the end bonds of buta-1,3-diene at 133.7. Its middle bond stands at 147.6, and the bond of ethane at 153.6."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-middle-bond-shorter", "source": "figs/O1/o1-11-middle-bond-shorter.py", "function": "lengths", "labels": ["fig:cjg-middle-bond"], "sha256": "2ea4b0ff803add7503dcd501108e2ae3f57b63ac5179ba3df4c9c2fa34ecfa56", "kind": "graph", "alt": "A scale of length from 130 to 156 picometres. Ethene stands at 133.9 and the end bonds of buta-1,3-diene at 133.7. Its middle bond stands at 147.6, and the bond of ethane at 153.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

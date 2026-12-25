@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure p4-05-check-what-it-means from figs/P4/p4-05-check-what-it-means.py, function cards; fig:war-check-means -->
-<metadata id="m3-figure">{"name": "p4-05-check-what-it-means", "source": "figs/P4/p4-05-check-what-it-means.py", "function": "cards", "labels": ["fig:war-check-means"], "sha256": "a4b74d61e5ebb545f1ba3fd0e086d8344a8b0d4546718a68907a66cf5f44e077", "kind": "drawing", "sidecar": "ec5682bc5ffe46447b57df4c4f409e21cc3170cffbf3e963b9ed5ed4b66d99a0", "alt": "Three cards. Card 1: each molecule that reacts has exactly 50 kilojoules per mole. Card 2: it is the mean of those that react, minus the mean of all. Card 3: on a warm day the same reaction has a smaller one."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-check-what-it-means", "source": "figs/P4/p4-05-check-what-it-means.py", "function": "cards", "labels": ["fig:war-check-means"], "sha256": "a4b74d61e5ebb545f1ba3fd0e086d8344a8b0d4546718a68907a66cf5f44e077", "kind": "drawing", "sidecar": "090221c067489b60ba445370391f914ad7052eee24d04ea6698839cb76dbe087", "alt": "Three cards. Card 1: each molecule that reacts has exactly 50 kilojoules per mole. Card 2: it is the mean of those that react, minus the mean of all. Card 3: on a warm day the same reaction has a smaller one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

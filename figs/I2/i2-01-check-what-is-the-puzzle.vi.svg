@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure i2-01-check-what-is-the-puzzle from figs/I2/i2-01-check-what-is-the-puzzle.py, function check_what_is_the_puzzle; fig:wer-check-puzzle -->
-<metadata id="m3-figure">{"name": "i2-01-check-what-is-the-puzzle", "source": "figs/I2/i2-01-check-what-is-the-puzzle.py", "function": "check_what_is_the_puzzle", "labels": ["fig:wer-check-puzzle"], "sha256": "28fca9fd81c0cb51d538ad94cbd1f2e989098196c14f2deb6fa03b8b437eb175", "kind": "story", "sidecar": "2caecf30611099578ab641198e276f68ce366674dbbda71770796ce5fbca135e", "alt": "Three cards with sentences about the yellow salt. A: it always has six ammonia for one cobalt, never five and a half. B: take it apart, and the weights of the parts add up to the weight of the salt. C: six finished ammonia stay with a cobalt chloride that is finished too."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-check-what-is-the-puzzle", "source": "figs/I2/i2-01-check-what-is-the-puzzle.py", "function": "check_what_is_the_puzzle", "labels": ["fig:wer-check-puzzle"], "sha256": "c102393eb2b7354792bc311bcc373fed649e1ccd9e80b87b2700e9e44ed5a8af", "kind": "story", "sidecar": "2caecf30611099578ab641198e276f68ce366674dbbda71770796ce5fbca135e", "alt": "Three cards with sentences about the yellow salt. A: it always has six ammonia for one cobalt, never five and a half. B: take it apart, and the weights of the parts add up to the weight of the salt. C: six finished ammonia stay with a cobalt chloride that is finished too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

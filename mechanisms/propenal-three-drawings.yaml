@@ -1,0 +1,17 @@
+# Propenal: the pi pair of C=O goes to oxygen, and the pair of C=C fills the gap. One molecule, three drawings.
+# Evidence: the general article on conjugate addition (en.wikipedia.org/wiki/Nucleophilic_conjugate_addition), read.
+id: propenal-three-drawings
+name: three drawings of propenal
+states:
+  - smiles: "[CH2:3]=[CH:2][CH:1]=[O:4]"
+    xy: {3: [-1.732, 0], 2: [-0.866, -0.5], 1: [0, 0], 4: [0, 1]}
+    arrows:
+      - {from: 1-4, to: 4}
+    then: "<->"
+  - smiles: "[CH2:3]=[CH:2][CH+:1][O-:4]"
+    xy: {3: [-1.732, 0], 2: [-0.866, -0.5], 1: [0, 0], 4: [0, 1]}
+    arrows:
+      - {from: 2-3, to: 1-2}
+    then: "<->"
+  - smiles: "[CH2+:3][CH:2]=[CH:1][O-:4]"
+    xy: {3: [-1.732, 0], 2: [-0.866, -0.5], 1: [0, 0], 4: [0, 1]}
