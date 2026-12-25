@@ -13,4 +13,5 @@ open: true
 note: "Ionization energies of small molecules, computed and measured. Read in the version of arXiv: the measured values for water, 12.6, 14.8, 18.7 and 32.4 eV."
 uses:
   F7/10: "The prices of the outer electrons of water, ammonia, methane and hydrogen sulfide, and the computed price of the lowest outer level of ammonia, 26.8 eV."
+  P5/11: "The four measured prices of the electrons of water, and that other signals stand beside the deepest one."
   Q1/13: "The four measured prices of the electrons of water."
