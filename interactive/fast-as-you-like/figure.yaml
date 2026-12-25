@@ -1,0 +1,60 @@
+# I2, chapter 12. How long one water molecule stays on a metal ion at 25 degrees, and how much of the water has changed after a chosen time. The thirteen
+# constants are measured (arXiv 2304.03381, table 1; Helm and Merbach 2019), the rest is the law of a first-order change. Nothing is mixed here.
+inputs:
+  - key: ion
+    label: {en: "Metal ion, from fast to slow", vi: "Ion kim loại, từ nhanh đến chậm"}
+    min: 1
+    max: 13
+    step: 1
+    start: 6
+  - key: t
+    label: {en: "Chosen time, as a power of ten in seconds", vi: "Thời gian chọn, lũy thừa của mười, giây"}
+    min: -9
+    max: 10.5
+    step: 0.5
+    start: -4.5
+readout:
+  - key: stay
+    label: {en: "Mean stay, as a power of ten in seconds", vi: "Thời gian lưu trung bình, lũy thừa của mười, giây"}
+    unit: ""
+    digits: 2
+  - key: times
+    label: {en: "Changes at one place in the chosen time, as a power of ten", vi: "Số lần thay ở một chỗ trong thời gian đã chọn, lũy thừa của mười"}
+    unit: ""
+    digits: 2
+  - key: gone
+    label: {en: "Part of the first water that has gone", vi: "Phần nước ban đầu đã rời đi"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "In this time nearly all of the first water is still there. For this clock the ion is slow."
+    vi: "Trong thời gian này gần như toàn bộ nước ban đầu vẫn còn đó. Với chiếc đồng hồ này, ion là chậm."
+  some:
+    en: "Here you can watch: part of the first water has gone, and part of it is still there."
+    vi: "Ở đây có thể theo dõi: một phần nước ban đầu đã rời đi, một phần vẫn còn."
+  all:
+    en: "All of the first water has gone. For this clock the ion is fast."
+    vi: "Toàn bộ nước ban đầu đã rời đi. Với chiếc đồng hồ này, ion là nhanh."
+# The part that has gone by another way: from the half-life, 1 - 2^(-t/half).
+checks:
+  - in: {ion: 1, t: -9}
+    out: {stay: -9.75587486, times: 0.75587486, gone: 99.66540345, say: all}
+  - in: {ion: 6, t: -4.5}
+    out: {stay: -4.50514998, times: 0.00514998, gone: 63.64828676, say: some}
+  - in: {ion: 8, t: -2}
+    out: {stay: -2.20411998, times: 0.20411998, gone: 79.81034820, say: some}
+  - in: {ion: 9, t: -6}
+    out: {stay: -1.95860731, times: -4.04139269, gone: 0.00909050, say: none}
+  - in: {ion: 10, t: 0}
+    out: {stay: 0.00000000, times: 0.00000000, gone: 63.21205588, say: some}
+  - in: {ion: 11, t: 5}
+    out: {stay: 5.61978876, times: -0.61978876, gone: 21.33721389, say: some}
+  - in: {ion: 11, t: -3}
+    out: {stay: 5.61978876, times: -8.61978876, gone: 0.00000024, say: none}
+  - in: {ion: 12, t: 8.5}
+    out: {stay: 8.67519523, times: -0.17519523, gone: 48.72893089, say: some}
+  - in: {ion: 13, t: 10.5}
+    out: {stay: 9.97622522, times: 0.52377478, gone: 96.45707575, say: some}
+  - in: {ion: 2, t: 0}
+    out: {stay: -8.07918125, times: 8.07918125, gone: 100.00000000, say: all}
