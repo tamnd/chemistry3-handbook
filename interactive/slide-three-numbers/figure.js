@@ -24,7 +24,7 @@ chbFigure("slide-three-numbers", (function () {
       for (k = 0; k <= 75; k += 15) out += axis(50, Y(-k), 54, Y(-k)) + text(46, Y(-k) + 4, (k ? "−" : "") + k, "end");
       out += axis(54, TOP, 54, FOOT) + axis(54, TOP, 128, TOP);
       out += '<line x1="54" y1="' + Y(ST).toFixed(1) + '" x2="134" y2="' + Y(ST).toFixed(1) + '" stroke-width="1.4" stroke-dasharray="5 3" ' + ink("stroke", "#1F2937") + "/>";
-      out += text(93, Y(m.g) + 15, t.num(m.g, 1).replace("-", "−"), "middle", GIBBS);
+      out += text(93, FOOT + 16, t.num(m.g, 1).replace("-", "−"), "middle", GIBBS);
       out += axis(X0, YQ, X1, YQ);
       for (k = -6; k <= 6; k += 3) out += axis(X(k), YQ, X(k), YQ + 5) + text(X(k), YQ + 20, k ? (k === 3 ? "1000" : "10" + (k < 0 ? "⁻" : "") + (Math.abs(k) === 6 ? "⁶" : "³")) : "1");
       out += text((X0 + X1) / 2, YQ + 42, vi ? "thương số [ADP][Pᵢ]/[ATP], mol/L" : "quotient [ADP][Pᵢ]/[ATP], mol/L");
