@@ -1,0 +1,11 @@
+key: wikipediaferredoxin2026
+type: web
+title: "Ferredoxin"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ferredoxin
+accessed: 2026-12-25
+open: true
+note: "Small proteins with clusters, the charges of their iron, and their potentials. The papers that the page cites were not opened."
+uses:
+  B2/04: "The charges of iron in a cluster, and how far the potential moves with the protein."

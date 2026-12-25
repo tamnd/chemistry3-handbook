@@ -1,0 +1,14 @@
+key: martinmatyushov2017
+type: article
+authors: [Daniel R. Martin, Dmitry V. Matyushov]
+title: "Electron-transfer chain in respiratory complex I"
+journal: Scientific Reports
+volume: 7
+pages: 5495
+year: 2017
+doi: 10.1038/s41598-017-05779-y
+accessed: 2026-12-25
+open: true
+note: "A computation. It has the distances between the clusters of Complex I and the times of the hops. CC BY."
+uses:
+  B2/04: "The longest hop, the limit for a hop and the time for the whole chain."

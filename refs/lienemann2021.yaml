@@ -1,0 +1,14 @@
+key: lienemann2021
+type: article
+authors: [Michael Lienemann]
+title: "Molecular mechanisms of electron transfer employed by native proteins and biological-inorganic hybrid systems"
+journal: Computational and Structural Biotechnology Journal
+volume: 19
+pages: 206-213
+year: 2021
+doi: 10.1016/j.csbj.2020.12.004
+accessed: 2026-12-25
+open: true
+note: "A review. Between two stations in a protein lie as a rule no more than 14 Å from edge to edge. CC BY."
+uses:
+  B2/04: "The limit for a hop, from a second source."

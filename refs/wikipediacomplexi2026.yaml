@@ -1,0 +1,11 @@
+key: wikipediacomplexi2026
+type: web
+title: "Respiratory complex I"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Respiratory_complex_I
+accessed: 2026-12-25
+open: true
+note: "The order of the stations from NADH to ubiquinone. The papers that the page cites were not opened."
+uses:
+  B2/04: "The order of the seven clusters behind the flavin."

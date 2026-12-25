@@ -1,0 +1,12 @@
+key: wikipediahalfreactions2026
+type: web
+title: "Table of standard reduction potentials for half-reactions important in biochemistry"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Table_of_standard_reduction_potentials_for_half-reactions_important_in_biochemistry
+accessed: 2026-12-25
+open: true
+note: "Apparent potentials at pH 7 and 25 °C. The year is the year of reading."
+uses:
+  B2/04: "The ladder: ten of its twelve rungs, and two values in a cell."
+  B2/07: "The potentials of malate, succinate and NADH."

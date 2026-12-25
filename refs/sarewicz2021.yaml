@@ -1,0 +1,15 @@
+key: sarewicz2021
+type: article
+authors: [Marcin Sarewicz, Sebastian Pintscher, Rafał Pietras, Arkadiusz Borek, Łukasz Bujnowicz, Guy Hanke, William A. Cramer, Giovanni Finazzi, Artur Osyczka]
+title: "Catalytic reactions and energy conservation in the cytochrome bc1 and b6f complexes of energy-transducing membranes"
+journal: Chemical Reviews
+volume: 121
+issue: 4
+pages: 2020-2108
+year: 2021
+doi: 10.1021/acs.chemrev.0c00712
+accessed: 2026-12-25
+open: true
+note: "A review with a potential of 70 mV at pH 7 for ubiquinone. Other papers use 100 mV. CC BY-NC-ND. Only the parts on the potentials were read."
+uses:
+  B2/04: "The potential of ubiquinone."

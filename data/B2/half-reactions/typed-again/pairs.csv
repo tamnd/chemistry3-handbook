@@ -1,0 +1,13 @@
+pair,electrons,E_pH7_V,E_in_a_cell_V,ref
+acetate / acetaldehyde,2,-0.58,,wikipediahalfreactions2026
+H+ / H2,2,-0.41,,wikipediahalfreactions2026
+NADP+ / NADPH,2,-0.320,-0.370,wikipediahalfreactions2026
+NAD+ / NADH,2,-0.320,-0.280,wikipediahalfreactions2026
+FAD / FADH2 in a protein,2,-0.22,,wikipediahalfreactions2026
+pyruvate / lactate,2,-0.19,,wikipediahalfreactions2026
+oxaloacetate / malate,2,-0.17,,wikipediahalfreactions2026
+fumarate / succinate,2,0.03,,wikipediahalfreactions2026
+ubiquinone / QH2,2,0.07,,sarewicz2021
+cytochrome c Fe3+ / Fe2+,1,0.25,,wikipediacytochromec2026
+O2 / H2O2,2,0.30,,wikipediahalfreactions2026
+O2 / H2O,4,0.82,,wikipediahalfreactions2026

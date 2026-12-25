@@ -1,0 +1,15 @@
+key: mookerjee2021
+type: article
+authors: [Shona A. Mookerjee, Akos A. Gerencser, Mark A. Watson, Martin D. Brand]
+title: "Controlled power: how biology manages succinate-driven energy release"
+journal: Biochemical Society Transactions
+volume: 49
+issue: 6
+pages: 2929-2939
+year: 2021
+doi: 10.1042/BST20211032
+accessed: 2026-12-25
+open: true
+note: "A review. In it the pool of NADH in a mitochondrion is about one tenth full, and the potentials are for pH 7.4. CC BY."
+uses:
+  B2/04: "How full the tray of NAD is in a mitochondrion, and the ladder at another pH."
