@@ -561,14 +561,14 @@
     vi: tín hiệu
   forms:
     en: [signals]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
 - id: detector
   term:
     en: detector
     vi: đầu dò
   forms:
     en: [detectors]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
   prerequisites: [signal]
 - id: transducer
   term:
@@ -576,13 +576,13 @@
     vi: bộ chuyển đổi tín hiệu
   forms:
     en: [transducers]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
   prerequisites: [detector]
 - id: sensitivity
   term:
     en: sensitivity
     vi: độ nhạy
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [signal, calibration-line]
 - id: dynamic-range
   term:
@@ -590,7 +590,7 @@
     vi: khoảng động
   forms:
     en: [dynamic ranges]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [sensitivity]
 - id: linear-range
   term:
@@ -598,7 +598,7 @@
     vi: khoảng tuyến tính
   forms:
     en: [linear ranges]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [sensitivity]
 - id: photodiode
   term:
@@ -606,7 +606,7 @@
     vi: điốt quang
   forms:
     en: [photodiodes]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/02-from-light-to-a-current
   prerequisites: [photon, detector]
 - id: photomultiplier
   term:
@@ -614,7 +614,7 @@
     vi: ống nhân quang
   forms:
     en: [photomultipliers, photomultiplier tube]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/02-from-light-to-a-current
   prerequisites: [photon, detector]
 - id: noise
   term:
