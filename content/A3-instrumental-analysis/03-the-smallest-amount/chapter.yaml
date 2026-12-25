@@ -1,0 +1,40 @@
+title: "The Smallest Amount"
+budget: 40
+concepts: [limit-of-quantification]
+figures:
+  - a3-03-opening-not-detected
+  - a3-03-three-views-limit
+  - a3-03-twenty-blank-readings
+  - a3-03-blank-as-a-hill
+  - a3-03-line-and-false-alarms
+  - a3-03-many-tests-many-alarms
+  - a3-03-check-over-the-line
+  - a3-03-two-hills
+  - a3-03-smoke-alarm
+  - a3-03-two-mistakes-table
+  - a3-03-check-which-mistake
+  - a3-03-sample-on-the-line
+  - a3-03-from-signal-to-amount
+  - a3-03-steep-or-flat
+  - a3-03-check-find-the-limit
+  - a3-03-factor-for-few-blanks
+  - a3-03-error-near-the-floor
+  - a3-03-three-zones
+  - a3-03-words-for-a-report
+  - a3-03-zeros-in-a-mean
+  - a3-03-check-repair-a-report
+  - a3-03-which-box-sets-it
+  - a3-03-dirty-blank
+  - a3-03-check-what-helps
+  - a3-03-limit-against-need
+  - a3-03-lab-cups-on-paper
+  - a3-03-lab-blank-sheet
+  - a3-03-lab-line-of-drops
+  - a3-03-misconception-wall
+  - a3-03-summary-two-lines
+  - a3-03-problem-two-methods
+  - a3-03-problem-water-report
+  - a3-03-answer-water-report
+sims: []
+data: [A3/epa-secondary, A3/epa-t-values, A3/method-200-7]
+sources: [epamdl2026, epamethod2001, epasecondary2026, fdaq2r22024, harveylimit2026]
