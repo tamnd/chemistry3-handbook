@@ -35,7 +35,7 @@ Một nguyên liệu có 30 phần trăm propane và 70 phần trăm butane, ở
 - *(a)* Bọt đầu tiên xuất hiện ở áp suất nào? Trong bọt có gì?
 - *(b)* Giọt cuối cùng biến mất ở áp suất nào? Trong giọt có gì?
 - *(c)* Quãng ở giữa dài hơn hay ngắn hơn so với hỗn hợp nửa này nửa kia?
-- *(d)* Với những nguyên liệu nào thì quãng ấy bằng không?
+- *(d)* Với những nguyên liệu nào thì quãng ấy bằng 0?
 :::
 
 ::: exercise exr:fls-the-pass {level=1 kind=context}
@@ -68,7 +68,7 @@ Một nguyên liệu có 30 phần trăm propane, 30 phần trăm isobutane và 
 
 - *(a)* Tính áp suất của bọt đầu tiên và áp suất của giọt cuối cùng. Nguyên liệu có tách ra không?
 - *(b)* Tính ba tỉ số $K$.
-- *(c)* Tìm vế trái của @eq:fls-split tại $\beta = 0{,}50$ và tại $\beta = 0{,}60$. Rồi lấy điểm mà đoạn thẳng nối hai giá trị ấy cắt số không.
+- *(c)* Tìm vế trái của @eq:fls-split tại $\beta = 0{,}50$ và tại $\beta = 0{,}60$. Rồi lấy điểm mà đoạn thẳng nối hai giá trị ấy cắt mức 0.
 - *(d)* Trong hai dòng có gì?
 - *(e)* Trong ba chất, cái bồn hầu như không làm thay đổi phần của chất nào? Làm sao thấy được điều đó từ $K$ của nó mà không cần tính?
 :::
@@ -122,14 +122,14 @@ Hãy suy ra @eq:fls-split mà không nhìn lại trang sách.
 
 - *(a)* Viết phép cân bằng của một chất cho một mol nguyên liệu, rồi đặt $y_\mathrm{J} = K_\mathrm{J} x_\mathrm{J}$ vào.
 - *(b)* Giải ra $x_\mathrm{J}$, và viết $y_\mathrm{J}$.
-- *(c)* Vì sao $\sum y_\mathrm{J} - \sum x_\mathrm{J}$ phải bằng không? Chứng tỏ rằng đó chính là @eq:fls-split.
+- *(c)* Vì sao $\sum y_\mathrm{J} - \sum x_\mathrm{J}$ phải bằng 0? Chứng tỏ rằng đó chính là @eq:fls-split.
 - *(d)* Có người chỉ dùng $\sum x_\mathrm{J} = 1$. Chứng tỏ rằng $\beta = 0$ *luôn* là nghiệm của phương trình này, với bất kì các $K$ nào. Vì sao điều đó gây phiền cho một chương trình?
 :::
 
 ::: exercise exr:fls-only-one-answer {level=3 kind=derivation}
 Gọi vế trái của @eq:fls-split là $f(\beta)$.
 
-- *(a)* Chứng tỏ rằng khi $\beta$ đi từ 0 đến 1, không số hạng nào của tổng có mẫu số bằng không, nếu mọi $K_\mathrm{J}$ đều lớn hơn 0 và bạn để ý hai đầu.
+- *(a)* Chứng tỏ rằng khi $\beta$ đi từ 0 đến 1, không số hạng nào của tổng có mẫu số bằng 0, nếu mọi $K_\mathrm{J}$ đều lớn hơn 0 và bạn để ý hai đầu.
 - *(b)* Lấy đạo hàm của $f$. Nó mang dấu gì?
 - *(c)* Vì sao từ 0 đến 1 có nhiều nhất một nghiệm?
 - *(d)* Chứng tỏ rằng với những chất nằm trên đường thẳng, $f(0) \geq 0$ nói "áp suất không cao hơn bọt đầu tiên", còn $f(1) \leq 0$ nói "áp suất không thấp hơn giọt cuối cùng".

@@ -31,8 +31,8 @@ reviewed_by: ""
 
 ::: answer chk:fls-split
 1. Bọt đầu tiên đã xuất hiện từ lâu. $\sum z_\mathrm{J} K_\mathrm{J}$ lớn hơn 1, còn $\sum z_\mathrm{J}/K_\mathrm{J}$ nhỏ hơn 1. Tất cả là hơi, và không có sự tách nào.
-2. Số đoán C, vì ở đó đường cong nằm dưới số không. Ở A nó nằm trên số không, vậy hãy đi lên, về phía nhiều hơi hơn.
-3. Khoảng 0,43, nơi đường cong cắt số không.
+2. Số đoán C, vì ở đó đường cong nằm dưới 0. Ở A nó nằm trên 0, vậy hãy đi lên, về phía nhiều hơi hơn.
+3. Khoảng 0,43, nơi đường cong cắt mức 0.
 4. $\beta$ giữ nguyên. Nó phụ thuộc vào thành phần, nhiệt độ và áp suất. Dòng hơi tăng gấp đôi.
 :::
 
@@ -108,7 +108,7 @@ reviewed_by: ""
 
 *(b)* Lấy 8,36; 3,02 và 2,08 bar chia cho 3,4.
 
-*(c)* Tại 0,50, ba số hạng là $0{,}253 - 0{,}036 - 0{,}193 = 0{,}025$. Tại 0,60, chúng là $0{,}233 - 0{,}036 - 0{,}202 = -0{,}005$. Đoạn thẳng nối hai giá trị cắt số không ở $0{,}50 + 0{,}10 \times \frac{0{,}0249}{0{,}0249 + 0{,}0049} = 0{,}583$.
+*(c)* Tại 0,50, ba số hạng là $0{,}253 - 0{,}036 - 0{,}193 = 0{,}025$. Tại 0,60, chúng là $0{,}233 - 0{,}036 - 0{,}202 = -0{,}005$. Đoạn thẳng nối hai giá trị cắt mức 0 ở $0{,}50 + 0{,}10 \times \frac{0{,}0249}{0{,}0249 + 0{,}0049} = 0{,}583$.
 
 *(d)* Mẫu số của các phân số là $1 + 0{,}583 \times 1{,}459 = 1{,}851$ cho propane, 0,935 cho isobutane và 0,774 cho butane. Vậy chất lỏng có 0,162; 0,321 và 0,517, và nhân với các $K$ thì hơi có 0,399; 0,285 và 0,316. Cả hai bên đều cộng lại bằng 1.
 
@@ -178,7 +178,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:fls-only-one-answer
-*(b)* Nhỏ hơn 0, hoặc bằng không nếu mọi $K_\mathrm{J} = 1$. *(c)* Một đường cong chỉ đi xuống thì cắt số không nhiều nhất một lần.
+*(b)* Nhỏ hơn 0, hoặc bằng 0 nếu mọi $K_\mathrm{J} = 1$. *(c)* Một đường cong chỉ đi xuống thì cắt mức 0 nhiều nhất một lần.
 :::
 
 ::: hint exr:fls-only-one-answer
@@ -186,7 +186,7 @@ reviewed_by: ""
 
 *(b)* $f'(\beta) = -\sum_\mathrm{J} \frac{z_\mathrm{J}\,(K_\mathrm{J} - 1)^2}{\left(1 + \beta(K_\mathrm{J} - 1)\right)^2}$. Mọi số hạng của tổng đều là bình phương nhân với các phần, nên không số nào nhỏ hơn 0. Có một số hạng lớn hơn 0 nếu một chất với $z_\mathrm{J} > 0$ có $K_\mathrm{J} \neq 1$.
 
-*(c)* Nếu có hai nghiệm, đường cong phải đi lên ở đâu đó giữa chúng. Theo (a), từ 0 đến 1 nó không có chỗ đứt. Vậy nếu nó bắt đầu ở số không hoặc trên đó, và kết thúc ở số không hoặc dưới đó, thì nó đi qua số không, và chỉ một lần.
+*(c)* Nếu có hai nghiệm, đường cong phải đi lên ở đâu đó giữa chúng. Theo (a), từ 0 đến 1 nó không có chỗ đứt. Vậy nếu nó bắt đầu ở 0 hoặc trên đó, và kết thúc ở 0 hoặc dưới đó, thì nó đi qua 0, và chỉ một lần.
 
 *(d)* $f(0) = \sum z_\mathrm{J} p_\mathrm{J}^*/p - 1$. Nó không nhỏ hơn 0 khi và chỉ khi $p \leq \sum z_\mathrm{J} p_\mathrm{J}^*$, và đó là @eq:fls-bubble. $f(1) = 1 - p \sum z_\mathrm{J}/p_\mathrm{J}^*$. Nó không lớn hơn 0 khi và chỉ khi $p$ ít nhất bằng áp suất của @eq:fls-dew.
 :::

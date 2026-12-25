@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t1-07-check-too-much from figs/T1/t1-07-check-too-much.py, function way; fig:fls-check-too-much -->
-<metadata id="m3-figure">{"name": "t1-07-check-too-much", "source": "figs/T1/t1-07-check-too-much.py", "function": "way", "labels": ["fig:fls-check-too-much"], "sha256": "3632f6efbd8dc9696795c130e34e25463f8e4a3024cbb349fc2cef4e15a587e2", "kind": "graph", "sidecar": "6d04ee676b958768e5bdb9cb7a9fe807e703b294e029f4778c9fe6fe76955720", "alt": "The left side of the equation against the guess for the share of vapour. A curve falls from left to right and crosses zero a little above 0.4. The guess A, at 0.1, lies high above zero. The guess B, at 0.3, lies a little above zero. The guess C, at 0.8, lies far below zero."}</metadata>
+<metadata id="m3-figure">{"name": "t1-07-check-too-much", "source": "figs/T1/t1-07-check-too-much.py", "function": "way", "labels": ["fig:fls-check-too-much"], "sha256": "3632f6efbd8dc9696795c130e34e25463f8e4a3024cbb349fc2cef4e15a587e2", "kind": "graph", "sidecar": "a6c40d78947592ffa2e9ca25e8a9a9c5dc5333240bcfeb0077daf89df9cb77ff", "alt": "The left side of the equation against the guess for the share of vapour. A curve falls from left to right and crosses zero a little above 0.4. The guess A, at 0.1, lies high above zero. The guess B, at 0.3, lies a little above zero. The guess C, at 0.8, lies far below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

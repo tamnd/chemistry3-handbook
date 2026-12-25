@@ -1,7 +1,7 @@
 ---
 title: Tách một dòng nguyên liệu
 source: content/T1-chemical-engineering-principles/07-two-phases-in-one-tank/04-split-a-feed.md
-source_hash: 70929fe1
+source_hash: 7d19a6d2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,14 +29,14 @@ Những gì chưa biết? Hai phần trong hơi, hai phần trong chất lỏng,
 Năm ổ khoá. Các phép cân bằng và các tổng mở được ba ổ. Hai chìa cuối cùng là các tỉ số $K$: chúng đến từ một bảng số đo, và không phép cân bằng nào thay được chúng.
 :::
 
-Hai chìa còn thiếu là hai tỉ số, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Bây giờ là năm chìa cho năm ổ. Đây là điều cốt lõi của cả chương. *Một mình phép cân bằng không tách được nguyên liệu.* Nó cần biết chất lỏng và hơi thoả thuận với nhau thế nào, và chỉ thí nghiệm mới nói được điều đó.
+Hai chìa còn thiếu là hai tỉ số, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Bây giờ là năm chìa cho năm ổ. Đây là điều cốt lõi của cả chương. *Một mình phép cân bằng 0 tách được nguyên liệu.* Nó cần biết chất lỏng và hơi thoả thuận với nhau thế nào, và chỉ thí nghiệm mới nói được điều đó.
 
 ## Một phương trình cho một phần {#sec:fls-one-equation}
 
 Hãy đặt $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$ vào phép cân bằng:
 $$ z_\mathrm{J} = x_\mathrm{J}\,\bigl(\beta K_\mathrm{J} + 1 - \beta\bigr), \qquad\text{vậy}\qquad x_\mathrm{J} = \frac{z_\mathrm{J}}{1 + \beta\,(K_\mathrm{J} - 1)}, \quad y_\mathrm{J} = \frac{K_\mathrm{J}\,z_\mathrm{J}}{1 + \beta\,(K_\mathrm{J} - 1)} . $$ {#eq:fls-x-and-y}
 
-Nếu biết $\beta$ thì bạn biết hết. Thế khi nào $\beta$ đúng? Khi các phần trong chất lỏng cộng lại bằng 1, và các phần trong hơi cũng vậy. Khi ấy hiệu của hai tổng bằng không, và ta được một dòng chung cho mọi chất. Hai kĩ sư của một công ty dầu mỏ đã viết nó ra năm 1952, cho một trong những máy tính đầu tiên của ngành mình [@rachford1952].
+Nếu biết $\beta$ thì bạn biết hết. Thế khi nào $\beta$ đúng? Khi các phần trong chất lỏng cộng lại bằng 1, và các phần trong hơi cũng vậy. Khi ấy hiệu của hai tổng bằng 0, và ta được một dòng chung cho mọi chất. Hai kĩ sư của một công ty dầu mỏ đã viết nó ra năm 1952, cho một trong những máy tính đầu tiên của ngành mình [@rachford1952].
 
 ::: theorem thm:fls-split (Phương trình tách) {lean="none: cách suy ra nằm ngay trên trang này, còn hai phần về số nghiệm là hai bài tập có lời giải đầy đủ"}
 Một dòng nguyên liệu có các phần $z_\mathrm{J}$ tách ra trong một cái bồn thành hơi và chất lỏng, với các tỉ số $K_\mathrm{J} > 0$. Phần $\beta$ của nguyên liệu trở thành hơi thoả mãn
@@ -44,14 +44,14 @@ $$ \sum_\mathrm{J} \frac{z_\mathrm{J}\,(K_\mathrm{J} - 1)}{1 + \beta\,(K_\mathrm
 Giả sử có ít nhất một chất với $z_\mathrm{J} > 0$ mà $K_\mathrm{J} \neq 1$. Khi ấy từ 0 đến 1 có nhiều nhất một nghiệm. Có đúng một nghiệm khi và chỉ khi vế trái không nhỏ hơn 0 tại $\beta = 0$ và không lớn hơn 0 tại $\beta = 1$.
 :::
 
-Hãy nhìn hai đầu, vì bạn đã quen chúng rồi. Tại $\beta = 0$, vế trái là $\sum z_\mathrm{J} K_\mathrm{J} - 1$. Nó bằng không ở bọt đầu tiên. Tại $\beta = 1$, vế trái là $1 - \sum z_\mathrm{J}/K_\mathrm{J}$, và nó bằng không ở giọt cuối cùng. Vậy điều kiện ấy nói bằng dấu đúng điều mà thấu kính nói bằng hình: nguyên liệu phải nằm giữa hai đường. Ra ngoài thì không có sự tách nào, và nguyên liệu ở nguyên trong một lớp.
+Hãy nhìn hai đầu, vì bạn đã quen chúng rồi. Tại $\beta = 0$, vế trái là $\sum z_\mathrm{J} K_\mathrm{J} - 1$. Nó bằng 0 ở bọt đầu tiên. Tại $\beta = 1$, vế trái là $1 - \sum z_\mathrm{J}/K_\mathrm{J}$, và nó bằng 0 ở giọt cuối cùng. Vậy điều kiện ấy nói bằng dấu đúng điều mà thấu kính nói bằng hình: nguyên liệu phải nằm giữa hai đường. Ra ngoài thì không có sự tách nào, và nguyên liệu ở nguyên trong một lớp.
 
 ## Nhiều quá, ít quá {#sec:fls-guess}
 
 Với hai chất, bạn có thể giải @eq:fls-split bằng bút chì. Nguyên liệu trong nhà máy có mười chất, hoặc năm mươi. Khi ấy không ai giải ra $\beta$ được nữa. Gặp một phương trình không giải được thì làm gì? Bạn đoán.
 
 ::: figure fig:fls-split-curve {fig=t1-07-split-curve width=1 interactive=fls-guess-the-split}
-Vế trái của phương trình cho nguyên liệu trong @fig:fls-tank-with-streams. Nó đi xuống suốt từ đầu đến cuối. Chỗ nó cắt số không là câu trả lời. Hãy kéo số đoán của bạn, và đường cong sẽ nói "quá ít hơi" hoặc "quá nhiều hơi".
+Vế trái của phương trình cho nguyên liệu trong @fig:fls-tank-with-streams. Nó đi xuống suốt từ đầu đến cuối. Chỗ nó cắt mức 0 là câu trả lời. Hãy kéo số đoán của bạn, và đường cong sẽ nói "quá ít hơi" hoặc "quá nhiều hơi".
 :::
 
 Vế trái giảm từ trái sang phải, không có đồi cũng không có thung lũng nào. Điều đó rất quý, vì nhờ vậy số đoán nào cũng cho bạn biết phải đi hướng nào. *Lớn hơn 0: quá ít hơi, hãy đi lên. Nhỏ hơn 0: quá nhiều hơi, hãy đi xuống.* Nó không bao giờ chỉ sai đường cho bạn.
@@ -62,10 +62,10 @@ Vế trái giảm từ trái sang phải, không có đồi cũng không có thu
 *Các tỉ số,* từ @eq:fls-k-line: $K = 8{,}36/4{,}2 = 1{,}990$ cho propane và $K = 2{,}08/4{,}2 = 0{,}495$ cho butane.
 
 *Số đoán đầu tiên,* $\beta = 0{,}50$. Vế trái là
-$$ \frac{0.50 \times 0.990}{1 + 0.50 \times 0.990} + \frac{0.50 \times (-0.505)}{1 - 0.50 \times 0.505} = 0.3312 - 0.3376 = -0.0064 . $$
+$$ \frac{\qty{0.50}{} \times \qty{0.990}{}}{1 + \qty{0.50}{} \times \qty{0.990}{}} + \frac{\qty{0.50}{} \times (-\qty{0.505}{})}{1 - \qty{0.50}{} \times \qty{0.505}{}} = \qty{0.3312}{} - \qty{0.3376}{} = -\qty{0.0064}{} . $$
 Quá nhiều hơi, nhưng chỉ một chút thôi.
 
-*Những số đoán tiếp theo.* Ở 0,40 vế trái là $+0{,}0385$. Vậy câu trả lời nằm ở giữa, và gần 0,50 hơn nhiều. Đoạn thẳng nối hai số đoán cắt số không ở 0,486. Tại đó vế trái bằng không đến ba chữ số. Vậy 48,6 phần trăm nguyên liệu là hơi.
+*Những số đoán tiếp theo.* Ở 0,40 vế trái là $+0{,}0385$. Vậy câu trả lời nằm ở giữa, và gần 0,50 hơn nhiều. Đoạn thẳng nối hai số đoán cắt mức 0 ở 0,486. Tại đó vế trái bằng 0 đến ba chữ số. Vậy 48,6 phần trăm nguyên liệu là hơi.
 
 *Các dòng,* từ @eq:fls-x-and-y: phần propane của chất lỏng là $x = 0{,}50/(1 + 0{,}486 \times 0{,}990) = 0{,}34$, còn của hơi là $1{,}990 \times 0{,}338 = 0{,}67$.
 

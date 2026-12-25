@@ -1,7 +1,7 @@
 ---
 title: Áp suất của một hỗn hợp
 source: content/T1-chemical-engineering-principles/07-two-phases-in-one-tank/02-the-pressure-of-a-mixture.md
-source_hash: eee7f8e3
+source_hash: 44bf1e0b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Bây giờ bạn nói được chuyện gì đã xảy ra trong tuyết. Hơi đ
 *Câu hỏi.* Chất lỏng trong một bình gas có 30 phần trăm propane và 70 phần trăm butane. Bình được giữ ở 0 °C, và khí đi ra chậm chậm ở phía trên. Áp suất lúc đầu là bao nhiêu, và khi còn một phần năm thì là bao nhiêu?
 
 *Lúc đầu:*
-$$ p = 0.30 \times 4.74 + 0.70 \times 1.03 = \qty{2.14}{bar} . $$
+$$ p = \qty{0.30}{} \times \qty{4.74}{} + \qty{0.70}{} \times \qty{1.03}{} = \qty{2.14}{bar} . $$
 Phần của propane trong hơi là $0{,}30 \times 4{,}74/2{,}14 = 0{,}66$. Cứ ba phân tử rời đi thì có hai propane, dù trong chất lỏng chưa đến một trên ba.
 
 *Về sau.* Mỗi chút khí rời đi mang theo hai phần propane cho một phần butane, rồi ít hơn một chút, và cứ thế. Bạn có thể theo dõi điều này trên giấy, từng bước một, và @lab:fls-cartridge làm việc đó. Với những bước rất nhỏ, chương trình của chúng tôi thấy rằng khi vẫn còn một phần năm chất lỏng thì propane chỉ còn nửa phần trăm. Áp suất đã xuống 1,05 bar.

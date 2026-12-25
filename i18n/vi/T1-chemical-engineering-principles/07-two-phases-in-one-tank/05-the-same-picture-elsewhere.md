@@ -1,7 +1,7 @@
 ---
 title: Vẫn hình ấy, ở nơi khác
 source: content/T1-chemical-engineering-principles/07-two-phases-in-one-tank/05-the-same-picture-elsewhere.md
-source_hash: b789c4c4
+source_hash: f085981b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai lớp, hai thành phần, một phép cân bằng. Đã thấy hình này m�
 *Bảng nói gì.* Ở 31,2 kPa nước sôi ở 70 °C (Chương 6). Vậy nước muối không thể ở lại 90 °C. Nó sôi, và vì sôi mà nó nguội đi, cho đến khi còn 70 °C.
 
 *Bao nhiêu?* Nhiệt để sinh ra hơi lấy từ chính nước ấy. Bảng hơi nước cho nước lỏng 377,0 kJ/kg ở 90 °C và 293,0 ở 70 °C, còn một kilôgam hơi nước 70 °C cần nhiều hơn chất lỏng 2333 kJ [@iapws2012]. Vậy từ một kilôgam nước muối ta được
-$$ \frac{377.0 - 293.0}{2333} = 0.036 . $$
+$$ \frac{\qty{377.0}{} - \qty{293.0}{}}{2333} = \qty{0.036}{} . $$
 Đó là 3,6 phần trăm. Chương 8 sẽ tính lại khoản này thật kĩ.
 
 *Muối.* Tất cả muối ở lại trong chất lỏng. Từ 1000 kg có 35,0 kg muối, còn lại 964 kg. Như thế là 36,3 g/kg.
@@ -50,7 +50,7 @@ Băng non trên biển. Giữa các tinh thể là những túi nước muối, 
 *Không có gì chảy đi.* Tất cả muối nằm trong nước muối đặc, vậy nước muối đặc nặng $35/100 = 0{,}35$ kg. Còn lại 65 phần trăm là nước đá.
 
 *Tảng băng.* Bây giờ hai lớp là "tảng băng" và "nước muối đã chảy ra". Gọi $f$ là phần của tảng băng. Phép cân bằng của muối là
-$$ 35 = 5f + 100\,(1 - f), \qquad f = \frac{100 - 35}{100 - 5} = 0.68 . $$
+$$ 35 = 5f + 100\,(1 - f), \qquad f = \frac{100 - 35}{100 - 5} = \qty{0.68}{} . $$
 
 *Nhìn lại.* Đây lại là @eq:fls-arms: một cánh tay chia cho cả chiều dài. Tảng băng là 68 phần trăm chứ không phải 65, vì nó mang theo một ít nước muối trong các túi. Lượng muối trong tảng băng, 5 g/kg, là số tròn của chúng tôi. Băng thật mà người ta đo thì có nhiều muối hơn khi còn non và ít hơn khi đã già.
 :::
