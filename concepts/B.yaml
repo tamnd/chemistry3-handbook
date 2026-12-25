@@ -375,7 +375,7 @@
     vi: tỉ số tác dụng khối lượng
   forms:
     en: [mass action ratios]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/01-two-numbers-decide
   prerequisites: [equilibrium-constant]
 - id: biochemical-standard-state
   term:
@@ -383,7 +383,7 @@
     vi: trạng thái chuẩn sinh hoá
   forms:
     en: [biochemical standard states]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/02-what-the-prime-means
   prerequisites: [gibbs-energy, ph]
 - id: phosphoryl-transfer
   term:
