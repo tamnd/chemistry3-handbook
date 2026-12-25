@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-02-problem-heavy-oxygen from figs/O2/o2-02-problem-heavy-oxygen.py, function heavy; fig:add-problem-oxygen -->
-<metadata id="m3-figure">{"name": "o2-02-problem-heavy-oxygen", "source": "figs/O2/o2-02-problem-heavy-oxygen.py", "function": "heavy", "labels": ["fig:add-problem-oxygen"], "sha256": "dcbdab0d24042b3342290e62536c8bc11b07abc2a25f4337e84fb73cce7b938e", "kind": "structure", "alt": "Line 1: cyclohexanecarbaldehyde with a full oxygen atom and two CH3OH give an acetal with two OCH3 groups, and water. Line 2: this acetal and water with a full oxygen atom give the aldehyde and two CH3OH. The products have no marks."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-problem-heavy-oxygen", "source": "figs/O2/o2-02-problem-heavy-oxygen.py", "function": "heavy", "labels": ["fig:add-problem-oxygen"], "sha256": "bcf19771cbdeb01c346b77a97540739e1604e8a4b57cc96d3d8809e4a236183f", "kind": "structure", "alt": "Line 1: cyclohexanecarbaldehyde with a full oxygen atom and two CH3OH give an acetal with two OCH3 groups, and water. Line 2: this acetal and water with a full oxygen atom give the aldehyde and two CH3OH. The products have no marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

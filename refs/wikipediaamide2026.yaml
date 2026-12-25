@@ -1,0 +1,11 @@
+key: wikipediaamide2026
+type: web
+title: "Amide"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Amide
+accessed: 2026-12-24
+open: true
+note: "The electrons spread over oxygen, carbon and nitrogen, and the bond lengths in a crystal of acetamide. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "The lengths of a plain amide."

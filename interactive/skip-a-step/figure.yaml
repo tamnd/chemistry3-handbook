@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: skip
-    label: {en: "How many species to skip", vi: "Số tiểu phân nhảy qua"}
+    label: {en: "How many species to skip", vi: "Số dạng nhảy qua"}
     min: 0
     max: 4
     step: 1

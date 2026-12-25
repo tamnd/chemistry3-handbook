@@ -26,7 +26,7 @@ readout:
 say:
   all:
     en: "Nearly all of the bell is inside. Limits further out bring no more area, but in a real record they bring more floor."
-    vi: "Gần như cả hình chuông đã nằm bên trong. Nới giới hạn ra nữa không thêm diện tích, nhưng ở bản ghi thật thì thêm nền."
+    vi: "Gần như cả cái chuông đã nằm bên trong. Nới giới hạn ra nữa không thêm diện tích, nhưng ở bản ghi thật thì thêm nền."
   front:
     en: "Most of what is lost lies in front of the first limit. Move this one outwards."
     vi: "Phần mất chủ yếu nằm trước giới hạn đầu. Hãy dời giới hạn này ra ngoài."

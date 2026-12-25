@@ -1,0 +1,48 @@
+# O2, chapter 9. Cyclooctatetraene as a tub, with its p orbitals, and an imagined flat ring of eight. The tub has angles of 126.1 degrees in the ring, double
+# bonds of 134 pm and single bonds of 147 pm. The still picture is figs/O2/o2-09-bent-ring-of-eight.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Ring (1 the real tub, 2 imagined flat, 3 both)", vi: "Vòng (1 hình bồn có thật, 2 vòng phẳng tưởng tượng, 3 cả hai)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: angle
+    label: {en: "Angle between neighbours across a single bond", vi: "Góc giữa hai orbital kề nhau qua liên kết đơn"}
+    unit: "°"
+    digits: 1
+  - key: share
+    label: {en: "Part of the overlap that is left (cosine)", vi: "Phần xen phủ còn lại (cosin)"}
+    digits: 2
+say:
+  tub:
+    en: "The real ring. The p orbitals of one double bond stand side by side, and those of the next one point another way."
+    vi: "Vòng có thật. Hai orbital p của cùng một liên kết đôi đứng cạnh nhau, còn hai orbital của liên kết đôi kế tiếp chỉ về hướng khác."
+  flat:
+    en: "Nobody finds this ring in a bottle. All eight orbitals stand side by side, but its angles are 135° and two levels would be half full."
+    vi: "Không ai tìm thấy vòng này trong lọ. Cả tám orbital đứng cạnh nhau, nhưng các góc là 135° và có hai mức chỉ đầy một nửa."
+  both:
+    en: "Left the real tub, right the imagined flat ring. Tilt them to the edge and compare. The numbers are those of the tub."
+    vi: "Bên trái là hình bồn có thật, bên phải là vòng phẳng tưởng tượng. Hãy nghiêng đến khi nhìn từ cạnh và so sánh. Các con số là của hình bồn."
+# With an angle a in the ring and a single bond s: k = -s cos a, 4 h h = s s - 2 k k, and the cosine is k k/(k k + 4 h h).
+checks:
+  - in: {show: 1}
+    out: {angle: 57.8761652578, share: 0.531750931782, say: tub}
+  - in: {show: 2}
+    out: {angle: 0, share: 1, say: flat}
+  - in: {show: 3}
+    out: {angle: 57.8761652578, share: 0.531750931782, say: both}

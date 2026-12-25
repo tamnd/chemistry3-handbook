@@ -106,12 +106,12 @@ def way(c):
 def made(c):
     page(c, FULL, 2.3)
     # the locked box
-    c.polygon([(0.2, 1.3), (5.2, 1.3), (5.2, 4.1), (0.2, 4.1)], fill="#EFE7D6", color="ink", width=1.4)
-    c.polygon([(0.05, 4.1), (5.35, 4.1), (5.35, 4.55), (0.05, 4.55)], fill="#D9C9A8", color="ink", width=1.4)
+    c.polygon([(0.2, 1.3), (5.3, 1.3), (5.3, 4.1), (0.2, 4.1)], fill="#EFE7D6", color="ink", width=1.4)
+    c.polygon([(0.05, 4.1), (5.45, 4.1), (5.45, 4.55), (0.05, 4.55)], fill="#D9C9A8", color="ink", width=1.4)
     c.path([(2.5, 4.15), (2.5, 4.5), (2.9, 4.5), (2.9, 4.15)], color="ink", width=1.8)
     c.polygon([(2.35, 3.65), (3.05, 3.65), (3.05, 4.2), (2.35, 4.2)], fill="#E0B73A", color="ink", width=1.1)
-    for x, kind, words in ((0.6, "raw", "readings"), (2.35, "written", "notebook"), (4.0, "written", "program")):
-        sheet(c, x, 2.05, w=0.8, h=1.1 if x != 2.35 else 1.1, kind=kind, rows=4)
+    for x, kind, words in ((0.5, "raw", "readings"), (2.2, "written", "notebook"), (3.85, "written", "program")):
+        sheet(c, x, 2.05, w=0.8, h=1.1, kind=kind, rows=4)
         mid(c, x + 0.4, 1.68, words, 1.7, size=FINE)
     mid(c, 2.7, 5.2, "measured or written: once", 5.4, color=RAW)
     mid(c, 2.7, 0.75, "Lock it.", 5, color=RAW)
@@ -126,7 +126,7 @@ def made(c):
     mid(c, 10.45, 1.68, "plot", size=FINE)
     mid(c, 9.65, 5.2, "made: again and again", 5.4, color=CHOSEN)
     mid(c, 9.65, 0.75, "Empty it often.", 5, color=CHOSEN)
-    arrow(c, (5.45, 2.7), (7.8, 2.7), color=CHOSEN, width=2.0)
+    arrow(c, (5.55, 2.7), (7.8, 2.7), color=CHOSEN, width=2.0)
     mid(c, 6.6, 3.1, "command", 2.2, color=CHOSEN)
     c.path([(12.25, 2.6), (12.42, 1.3), (13.08, 1.3), (13.25, 2.6)], closed=True, color="ink", width=1.2, fill="#D8DDE3")
     c.segment((12.15, 2.72), (13.35, 2.72), color="ink", width=1.6)

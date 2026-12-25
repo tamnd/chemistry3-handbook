@@ -2,7 +2,7 @@
 # The still picture is figs/Q1/q1-06-turn-the-magnet.py.
 inputs:
   - key: angle
-    label: {en: "The second magnet is turned by, degrees", vi: "Nam châm thứ hai được xoay một góc, độ"}
+    label: {en: "The second magnet is turned by, degrees", vi: "Góc xoay của nam châm thứ hai, độ"}
     min: 0
     max: 180
     step: 5
@@ -22,19 +22,19 @@ readout:
 say:
   same:
     en: "Both magnets ask the same question. All atoms give the same answer again."
-    vi: "Hai nam châm hỏi cùng một câu. Mọi nguyên tử lặp lại đúng câu trả lời cũ."
+    vi: "Hai nam châm hỏi cùng một câu. Mọi nguyên tử lại trả lời y như trước."
   most:
     en: "Most atoms go up, and some go down. Each atom goes to one of the two spots, never between them."
-    vi: "Đa số nguyên tử đi lên, một số đi xuống. Mỗi nguyên tử tới một trong hai vết, không bao giờ nằm giữa."
+    vi: "Đa số nguyên tử đi lên, một số đi xuống. Mỗi nguyên tử tới một trong hai vết, không bao giờ rơi vào khoảng giữa."
   half:
     en: "A quarter turn in the room is 45 degrees on paper. Half of the atoms go up and half go down."
-    vi: "Xoay một phần tư vòng trong phòng là 45 độ trên giấy. Một nửa số nguyên tử đi lên, một nửa đi xuống."
+    vi: "Một phần tư vòng trong phòng là 45 độ trên giấy. Một nửa số nguyên tử đi lên, một nửa đi xuống."
   few:
     en: "Now most atoms go down."
     vi: "Bây giờ đa số nguyên tử đi xuống."
   none:
     en: "Half a turn in the room is a right angle on paper. No atom goes up."
-    vi: "Xoay nửa vòng trong phòng là một góc vuông trên giấy. Không nguyên tử nào đi lên."
+    vi: "Nửa vòng trong phòng là một góc vuông trên giấy. Không nguyên tử nào đi lên."
 checks:
   - in: {angle: 60}
     out: {up: 75, down: 25, mean: 0.5, say: most}

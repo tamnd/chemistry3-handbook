@@ -2,13 +2,13 @@
 # water stands at 10 L times tap over drain, and a litre stays 10 minutes over drain. The still picture is bath-with-a-tap in figs/I1/i1-14-where-atoms-go.py.
 inputs:
   - key: tap
-    label: {en: "Tap (L a minute)", vi: "Vòi nước (L mỗi phút)"}
+    label: {en: "Tap (L a minute)", vi: "Vòi (L mỗi phút)"}
     min: 0.5
     max: 3
     step: 0.5
     start: 1
   - key: drain
-    label: {en: "Width of the drain, first one = 1", vi: "Độ rộng lỗ thoát, ban đầu = 1"}
+    label: {en: "Width of the drain, first one = 1", vi: "Độ rộng lỗ thoát, bồn đầu = 1"}
     min: 0.5
     max: 2
     step: 0.5
@@ -19,7 +19,7 @@ readout:
     unit: "L"
     digits: 1
   - key: stay
-    label: {en: "Mean stay, store over flow", vi: "Thời gian lưu trung bình, lượng chứa chia dòng chảy"}
+    label: {en: "Mean stay, store over flow", vi: "Thời gian lưu trung bình, kho chia cho dòng"}
     unit: "min"
     digits: 1
 say:
@@ -28,7 +28,7 @@ say:
     vi: "Trong bồn có 10 L, mỗi phút chảy qua 1 L: một lít ở lại 10 phút. Vòi chảy mạnh hơn sẽ đổi điều gì?"
   tap:
     en: "Only the tap has changed. The height is new, and the stay is still 10 minutes."
-    vi: "Chỉ vòi nước thay đổi. Mực nước khác đi, còn thời gian lưu vẫn là 10 phút."
+    vi: "Chỉ cái vòi thay đổi. Mực nước khác đi, còn thời gian lưu vẫn là 10 phút."
   wide:
     en: "The drain is wider, so each litre leaves sooner, whatever the tap does."
     vi: "Lỗ thoát rộng hơn nên mỗi lít ra đi sớm hơn, dù vòi chảy thế nào."

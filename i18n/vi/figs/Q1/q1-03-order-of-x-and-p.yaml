@@ -1,0 +1,5 @@
+"times $x$": "nhân $x$"
+"slope": "độ dốc"
+"both ends": "hai kết cục"
+"difference: $x^2$": "hiệu: $x^2$"
+"Two rows of three small graphs. Upper row: x squared, times x gives x cubed, the slope of it is three x squared. Lower row: x squared, its slope is two x, times x gives two x squared. On the right a larger graph holds both ends and their difference, which is x squared again.": "Hai hàng, mỗi hàng ba đồ thị nhỏ. Hàng trên: x bình phương, nhân với x thành x lập phương, độ dốc của nó là ba x bình phương. Hàng dưới: x bình phương, độ dốc của nó là hai x, nhân với x thành hai x bình phương. Bên phải, một đồ thị lớn hơn có cả hai kết cục và hiệu của chúng, và hiệu ấy lại là x bình phương."

@@ -1,2 +1,0 @@
-- Added: The frame of volume I1, Main Group Chemistry: its notation and quantities, and 22 concepts, most of them with a Vietnamese term.
-- Changed: The home of the lattice enthalpy is Chapter 2 of I1, which comes before M2. M2 uses it, and its milestone says 5 percent, because the Born-Landé estimate of table salt is 4.3 percent below the measured value.

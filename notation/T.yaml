@@ -96,6 +96,18 @@ symbols:
     concept: ""
     volume: T1/04-balances-with-reactions
     local: false
+  - latex: e
+    macro: ""
+    meaning: "excess air as a share of the needed air"
+    concept: excess-air
+    volume: T1/04-balances-with-reactions
+    local: true
+  - latex: a_\mathrm{EJ}
+    macro: ""
+    meaning: "number of atoms of the element E in one molecule of the substance J"
+    concept: atom-balance
+    volume: T1/04-balances-with-reactions
+    local: true
   - latex: p_\mathrm{w}
     macro: ""
     meaning: "part of the pressure of moist air that comes from water"
@@ -106,6 +118,12 @@ symbols:
     macro: ""
     meaning: "pressure of the water in the air divided by the vapour pressure at the same temperature, in percent; no angle in this volume"
     concept: relative-humidity
+    volume: T1/06-gases-liquids-and-vapour-pressure
+    local: false
+  - latex: \omega
+    macro: ""
+    meaning: "humidity ratio, the mass of water vapour for each kilogram of dry air"
+    concept: humidity-ratio
     volume: T1/06-gases-liquids-and-vapour-pressure
     local: false
   - latex: Z
@@ -179,4 +197,46 @@ symbols:
     meaning: "share or flow that one round of the loop gives for a guess x"
     concept: fixed-point-iteration
     volume: T1/11-the-whole-flow-sheet
+    local: true
+  - latex: C
+    macro: ""
+    meaning: "capital cost, paid once"
+    concept: capital-cost
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: i
+    macro: ""
+    meaning: "interest rate for one year, as a number"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: N
+    macro: ""
+    meaning: "number of years in which a sum is paid back"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: \alpha
+    macro: ""
+    meaning: "exponent of the rule for size, about 0.6"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "good gas that leaves with the purge, for each mole of argon in the fresh gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: r
+    macro: ""
+    meaning: "price of pumping one mole round the loop, divided by the price of one mole of gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: c
+    macro: ""
+    meaning: "sum of both costs of the purge, counted in moles of gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
     local: true

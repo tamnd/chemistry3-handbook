@@ -176,7 +176,7 @@
 - id: critical-element
   term:
     en: critical element
-    vi: nguyên tố thiết yếu có rủi ro nguồn cung
+    vi: nguyên tố trọng yếu
   forms:
     en: [critical elements]
   home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
@@ -197,7 +197,7 @@
     vi: phối tử
   forms:
     en: [ligands]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/01-what-can-hold
   prerequisites: [coordination-complex, lewis-structure]
 - id: crystal-field-splitting
   term:
@@ -209,7 +209,7 @@
   term:
     en: spectrochemical series
     vi: dãy quang phổ hoá học
-  home: I2/05-colour
+  home: I2/05-colour/03-ligands-in-a-row
   prerequisites: [crystal-field-splitting]
 - id: stability-constant
   term:
@@ -249,13 +249,13 @@
     vi: nguyên tử cho
   forms:
     en: [donor atoms]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/01-what-can-hold
   prerequisites: [ligand]
 - id: denticity
   term:
     en: denticity
     vi: dung lượng phối trí
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/02-one-hand-two-hands-six
   prerequisites: [donor-atom]
 - id: bridging-ligand
   term:
@@ -263,18 +263,18 @@
     vi: phối tử cầu nối
   forms:
     en: [bridging ligands]
-  home: I2/02-ligands-and-names
+  home: I2/02-ligands-and-names/03-between-two-metals
   prerequisites: [ligand]
 - id: linkage-isomers
   term:
     en: linkage isomers
     vi: đồng phân liên kết
-  home: I2/03-isomers
+  home: I2/03-isomers/05-same-ligand-other-atom
   prerequisites: [donor-atom]
 - id: propeller-chirality
   term:
     en: propeller chirality
-  home: I2/03-isomers
+  home: I2/03-isomers/03-two-hands-of-a-propeller
   prerequisites: [denticity, chirality]
 - id: complementary-colour
   term:
@@ -282,14 +282,14 @@
     vi: màu phụ nhau
   forms:
     en: [complementary colours]
-  home: I2/05-colour
+  home: I2/05-colour/01-the-light-that-is-left
   prerequisites: [absorbance]
 - id: selection-rule-d-d
   term:
     en: selection rule for a d-d band
   forms:
     en: [selection rules for d-d bands]
-  home: I2/05-colour
+  home: I2/05-colour/04-pale-and-strong
   prerequisites: [crystal-field-splitting]
 - id: charge-transfer-band
   term:
@@ -297,7 +297,7 @@
     vi: dải chuyển điện tích
   forms:
     en: [charge-transfer bands]
-  home: I2/05-colour
+  home: I2/05-colour/04-pale-and-strong
   prerequisites: [coordination-complex, molecular-orbital]
 - id: pairing-energy
   term:
@@ -305,19 +305,19 @@
     vi: năng lượng ghép đôi
   forms:
     en: [pairing energies]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [electron-spin]
 - id: high-spin
   term:
     en: high spin
     vi: spin cao
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: low-spin
   term:
     en: low spin
     vi: spin thấp
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: magnetic-susceptibility
   term:
@@ -325,19 +325,19 @@
     vi: độ cảm từ
   forms:
     en: [magnetic susceptibilities]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/01-two-irons-on-a-balance
   prerequisites: [paramagnetism]
 - id: spin-only-moment
   term:
     en: spin-only moment
   forms:
     en: [spin-only moments]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/03-from-grams-to-electrons
   prerequisites: [magnetic-susceptibility, electron-spin]
 - id: spin-crossover
   term:
     en: spin crossover
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/05-a-solid-that-changes-its-mind
   prerequisites: [high-spin, low-spin]
 - id: crystal-field-stabilization
   term:
@@ -360,14 +360,14 @@
     en: π-donor ligand
   forms:
     en: [π-donor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: pi-acceptor-ligand
   term:
     en: π-acceptor ligand
   forms:
     en: [π-acceptor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: ligand-field
   term:
@@ -375,7 +375,7 @@
     vi: trường phối tử
   forms:
     en: [ligand fields]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/03-the-diagram-is-built
   prerequisites: [crystal-field-splitting, molecular-orbital]
 - id: hard-and-soft
   term:

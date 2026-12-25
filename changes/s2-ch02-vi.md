@@ -1,1 +1,0 @@
-- Added: Chapter 2 of S2, "Ice in Your Hand", in Vietnamese, with the Vietnamese labels of 16 figures.

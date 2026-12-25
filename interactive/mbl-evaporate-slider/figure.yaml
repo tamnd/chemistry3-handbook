@@ -1,0 +1,41 @@
+# T1, chapter 3. Water leaves 1000 kg of juice with 150 kg of sugar. The still picture is figs/T1/t1-03-strength-against-water-lost.py.
+inputs:
+  - key: lost
+    label: {en: "Water taken out", vi: "Nước đã lấy ra"}
+    unit: "kg"
+    min: 0
+    max: 769
+    step: 1
+    start: 100
+readout:
+  - key: left
+    label: {en: "Left in the vessel", vi: "Còn lại trong nồi"}
+    unit: "kg"
+  - key: share
+    label: {en: "Sugar in it, percent", vi: "Phần trăm đường"}
+    digits: 1
+  - key: next
+    label: {en: "The next 10 kg add, in points", vi: "10 kg tiếp theo tăng thêm, điểm phần trăm"}
+    digits: 2
+say:
+  slow:
+    en: "It goes slowly. There is much water left, so ten kilograms less hardly change the share."
+    vi: "Còn chậm. Nước vẫn còn nhiều, nên bớt mười kilôgam hầu như không làm đổi phần trăm đường."
+  half:
+    en: "Now each kilogram of water counts more. The sugar has not changed, but the whole has become small."
+    vi: "Giờ mỗi kilôgam nước có tác dụng mạnh hơn. Lượng đường không đổi, nhưng tổng khối lượng đã nhỏ đi."
+  steep:
+    en: "The steep end. The syrup is half sugar or more, and a few kilograms of water change it a lot."
+    vi: "Đoạn dốc cuối. Si-rô có ít nhất một nửa là đường, và vài kilôgam nước cũng làm nó thay đổi nhiều."
+# By hand: 150/1000 = 15 percent; 150/900 = 16.6667; 150/500 = 30; 150/300 = 50; 150/231 = 64.9351. The next 10 kg: 150/990 - 150/1000 = 0.151515 points.
+checks:
+  - in: {lost: 0}
+    out: {left: 1000, share: 15, next: 0.1515151515, say: slow}
+  - in: {lost: 100}
+    out: {left: 900, share: 16.66666667, next: 0.1872659176, say: slow}
+  - in: {lost: 500}
+    out: {left: 500, share: 30, next: 0.6122448980, say: half}
+  - in: {lost: 700}
+    out: {left: 300, share: 50, next: 1.7241379310, say: steep}
+  - in: {lost: 769}
+    out: {left: 231, share: 64.93506494, next: 2.9382382324, say: steep}

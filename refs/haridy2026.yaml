@@ -11,3 +11,5 @@ url: https://arxiv.org/abs/2602.15434
 accessed: 2026-12-22
 open: true
 note: Table II has the work function of clean sodium, 2.743 eV at room temperature, and the range 2.54 to 2.75 eV of the reviews. The particles fly free in a beam, and the value is carried over to a large piece of metal.
+uses:
+  P7/14: "The work function of sodium, 2.74 eV."

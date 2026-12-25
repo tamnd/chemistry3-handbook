@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-12-account-of-a-turn from figs/O1/o1-12-account-of-a-turn.py, function account_of_a_turn; fig:rad-account -->
-<metadata id="m3-figure">{"name": "o1-12-account-of-a-turn", "source": "figs/O1/o1-12-account-of-a-turn.py", "function": "account_of_a_turn", "labels": ["fig:rad-account"], "sha256": "64c23a84d34176453e64c3607d2980c2477d0151a0b52629f1843eb92223c4fb", "kind": "energy-profile", "alt": "A curve of the energy. It starts at 0, goes over a pass of 17 to a valley at plus 7, over a low second pass, and falls to minus 100. The start is Cl, CH4 and Cl2. The valley is HCl, CH3 and Cl2. The end is HCl, CH3Cl and Cl."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-account-of-a-turn", "source": "figs/O1/o1-12-account-of-a-turn.py", "function": "account_of_a_turn", "labels": ["fig:rad-account"], "sha256": "bfbfe45a81035b9eb1e34b455a880baff3fa4b1dc58ae4eabfea3025fb14cdad", "kind": "energy-profile", "alt": "A curve of the energy. It starts at 0, goes over a pass of 17 to a valley at plus 7, over a low second pass, and falls to minus 100. The start is Cl, CH4 and Cl2. The valley is HCl, CH3 and Cl2. The end is HCl, CH3Cl and Cl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="127.52pt" viewBox="0 0 386.72 127.52">
 <!-- figure o2-02-check-five-or-six from figs/O2/o2-02-check-five-or-six.py, function five_or_six; fig:add-check-ring -->
-<metadata id="m3-figure">{"name": "o2-02-check-five-or-six", "source": "figs/O2/o2-02-check-five-or-six.py", "function": "five_or_six", "labels": ["fig:add-check-ring"], "sha256": "863637bba77713b4bce8fac38b910dc24a7cbcbd539bc396dc8f0631e9e3b1f3", "kind": "structure", "alt": "A chain of five carbon atoms. The last one on the right is the carbon atom of C=O. Going to the left from it, the OH groups have the letters a, b, c and d. Group d is at the left end of the chain."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-check-five-or-six", "source": "figs/O2/o2-02-check-five-or-six.py", "function": "five_or_six", "labels": ["fig:add-check-ring"], "sha256": "a5d0cf047541a4ec2c97d716ba7e1a1d221720d057932b55759505f62cf89078", "kind": "structure", "alt": "A chain of five carbon atoms. The last one on the right is the carbon atom of C=O. Going to the left from it, the OH groups have the letters a, b, c and d. Group d is at the left end of the chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

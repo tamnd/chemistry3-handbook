@@ -1,2 +1,0 @@
-- Added: Chapter 10 of I1, "Oxygen and sulfur", in Vietnamese, with the Vietnamese labels of 45 figures.
-- Changed: I1 Chapter 10, displayed equations write their numbers with `\qty`. The values are the same.

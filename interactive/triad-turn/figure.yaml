@@ -1,0 +1,50 @@
+# O2, chapter 14. Serine 195, histidine 57 and aspartate 102 of chymotrypsin, the side chains of the first molecule in the file 4CHA (data/O2/serines-at-work, refs/pdb4cha.yaml).
+# The places are turned so that the ring lies in the page at turn 0 and tilt 0. The oxygen atom of serine lies 17 pm from the plane of the ring, and that of
+# aspartate 60 pm. The still picture is figs/O2/o2-14-triad-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the whole picture, degrees", vi: "Xoay ngang cả hình, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 50
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: open
+    label: {en: "Angle of your eye to the plane of the ring", vi: "Góc giữa hướng nhìn và mặt phẳng vòng"}
+    unit: "°"
+    digits: 0
+say:
+  face:
+    en: "From the front. The oxygen atom of serine, the ring and an oxygen atom of aspartate stand in one row. Each dashed line is a hydrogen bond, and the hydrogen atoms are not drawn."
+    vi: "Nhìn từ phía trước. Nguyên tử oxygen của serine, vòng và một nguyên tử oxygen của aspartate đứng thành một hàng. Mỗi đường đứt nét là một liên kết hydrogen; các nguyên tử hydrogen không được vẽ."
+  edge:
+    en: "You look at the ring from its edge, and it is a stick now. Both oxygen atoms at the dashed lines are near its plane, 17 and 60 pm beside it."
+    vi: "Bạn đang nhìn vòng từ cạnh, và nó chỉ còn là một thanh mảnh. Cả hai nguyên tử oxygen ở đầu các đường đứt nét đều gần mặt phẳng vòng, chỉ lệch 17 và 60 pm."
+  way:
+    en: "The two dashed lines keep their lengths while you turn. Go on until the ring is widest, and then until it is a stick."
+    vi: "Hai đường đứt nét giữ nguyên độ dài khi bạn xoay. Hãy xoay tiếp cho đến khi vòng mở rộng nhất, rồi cho đến khi nó chỉ còn là một thanh mảnh."
+# The angle is asin(|cos turn cos tilt|), computed in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {open: 90.0, say: face}
+  - in: {turn: 50, tilt: 35}
+    out: {open: 31.7720261392, say: way}
+  - in: {turn: 0, tilt: 90}
+    out: {open: 0.0, say: edge}
+  - in: {turn: 0, tilt: -85}
+    out: {open: 5.0, say: edge}
+  - in: {turn: 90, tilt: 0}
+    out: {open: 0.0, say: edge}
+  - in: {turn: -15, tilt: 10}
+    out: {open: 72.0361398702, say: face}
+  - in: {turn: 180, tilt: 0}
+    out: {open: 90.0, say: face}
+  - in: {turn: -120, tilt: 60}
+    out: {open: 14.4775121859, say: way}

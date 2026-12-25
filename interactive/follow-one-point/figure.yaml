@@ -9,7 +9,7 @@ inputs:
     start: 8
 readout:
   - key: run
-    label: {en: "Run", vi: "Lần chạy"}
+    label: {en: "Run", vi: "Lần đo"}
     digits: 0
   - key: line
     label: {en: "Line of readings.csv", vi: "Dòng trong readings.csv"}
@@ -20,13 +20,13 @@ readout:
 say:
   small:
     en: "One of the five dots with little dye. About half of it was gone after 48.9 seconds."
-    vi: "Một trong năm chấm có ít chất màu nhất. Sau 48,9 giây, khoảng một nửa đã hết."
+    vi: "Một trong năm chấm có ít phẩm màu nhất. Sau 48,9 giây, khoảng một nửa đã hết."
   between:
     en: "Follow the number of the line down to the reading. You could check it with a pencil."
-    vi: "Hãy lần theo số dòng xuống tới số đọc. Bạn có thể kiểm tra bằng bút chì."
+    vi: "Hãy lần theo số dòng xuống tới số đo. Bạn có thể kiểm tra bằng bút chì."
   large:
     en: "One of the five dots with much dye. The enzyme works near its limit here, so the curve bends."
-    vi: "Một trong năm chấm có nhiều chất màu nhất. Ở đây enzyme làm việc gần giới hạn, nên đường cong ngả ngang."
+    vi: "Một trong năm chấm có nhiều phẩm màu nhất. Ở đây enzyme làm việc gần giới hạn, nên đường cong ngả ngang."
 # Run 403 is worked by hand in the text. The others were computed with a separate Python program from the two files.
 checks:
   - in: {dot: 8}
