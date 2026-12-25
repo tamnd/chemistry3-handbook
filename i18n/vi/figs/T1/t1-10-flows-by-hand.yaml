@@ -1,0 +1,6 @@
+"Flow, L/min": "Lưu lượng, L/phút"
+"Time, min": "Thời gian, phút"
+"Content, L": "Lượng nước, L"
+"in: 8, then 5": "vào: 8, rồi 5"
+"out: 3, then 3": "ra: 3, rồi 3"
+"Two graphs over one axis of time from 0 to 60 minutes. Above: the inflow is 8 litres a minute in the first half hour and 5 in the second one. The outflow is 3 all the time. Below: the content rises from 300 to 450 litres and then more slowly to 510 litres. The inflow falls, and the content still rises.": "Hai đồ thị trên cùng một trục thời gian từ 0 đến 60 phút. Bên trên: dòng vào là 8 lít một phút trong nửa giờ đầu và 5 trong nửa giờ sau. Dòng ra luôn là 3. Bên dưới: lượng nước tăng từ 300 lên 450 lít, rồi tăng chậm hơn đến 510 lít. Dòng vào giảm mà lượng nước vẫn tăng."
