@@ -12,7 +12,7 @@ title: Solutions
 :::
 
 ::: answer chk:clm-wide
-1. In A the late peak is much wider than it should be, and all times are long: the pump is too slow, and the molecules wandered. In B all peaks come early and are wide and leaning, for the molecules could not let go in time: the pump is too fast. In C each peak has a small front runner at the same distance before it: a part of the stream took a short cut through the hole.
+1. In A the late peak is much wider than it should be, and all times are long: the pump is too slow, and the molecules wandered. In B all peaks come early and are wide and leaning, for the molecules could not let go in time: the pump is too fast. In C each peak has a small front runner that comes a fifth of its time earlier: a part of the stream took a shorter way through the hole.
 2. $16 \times (8.0/0.32)^2 = 10{,}000$.
 3. In the gas. A molecule wanders much faster there.
 4. The one at 8 minutes. Its width at the foot is $4 \times 8/100 = 0.32$ minutes, and that of the other one is 0.16. It is twice as wide.

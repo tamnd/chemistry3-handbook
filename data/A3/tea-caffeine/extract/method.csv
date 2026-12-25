@@ -1,6 +1,7 @@
 what,value,unit
-lowest mean of green tea,11.4,mg in 200 mL
-highest mean of green tea,27.3,mg in 200 mL
+lowest mean of green tea,11,mg in 200 mL
+highest mean of green tea,28,mg in 200 mL
 limit of detection,0.13,mg/L
 limit of quantification,0.40,mg/L
 scatter of two infusions,12.73,percent
+scatter between green teas at 80 °C and 2 minutes,63.8,percent

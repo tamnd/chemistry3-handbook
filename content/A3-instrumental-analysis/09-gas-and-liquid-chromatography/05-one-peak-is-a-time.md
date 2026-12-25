@@ -50,10 +50,10 @@ You know the trick from A1: an internal standard (@def:cal-internal-standard). A
 A real chromatogram with 0.10 mg/mL of a furan, from an open record. The first giant has a flat roof, and the small hill at 4.93 minutes is the furan.
 :::
 
-This is the record from which @ex:clm-furan comes, and @fig:clm-real shows all of it [@fischer2023]. A furan is a compound with a small ring that has one oxygen in it, and this one bears the long name 3-acetamido-5-acetylfuran. The simplest compound of the family is harmful and burns easily [@pubchem2026], so nobody takes a relative of it lightly. In front of it stands a giant with a flat roof.
+This is the record from which @ex:clm-furan comes, and @fig:clm-real shows all of it [@fischer2023]. A furan is a compound with a small ring that has one oxygen in it, and this one bears the long name 3-acetamido-5-acetylfuran. The simplest compound of the family burns easily, is harmful and may cause cancer [@pubchem2026], so nobody takes a relative of it lightly. In front of it stands a giant with a flat roof.
 
 ::: example ex:clm-top-of-the-scale (A roof is no peak)
-*From 2.35 to 2.88 minutes the record has 50 readings, one after the other, and each of them is 3,820,587. Is this a steady stream of one substance?*
+*From 2.36 to 2.88 minutes the record has 50 readings, one after the other, and each of them is 3,820,587. Is this a steady stream of one substance?*
 
 *Solution.* No stream is so steady. In the quiet parts of this record the readings tremble by about ten units. Here they do not tremble at all, fifty times in a row. So the number does not come from the sample. It is the top of the scale of the detector.
 
@@ -65,14 +65,14 @@ An area under a roof is worth nothing. The missing part is not small, it is *unk
 ## From an area to a cup {#sec:clm-cup}
 
 ::: example ex:clm-tea-in-a-cup (Caffeine in green tea)
-*A study in Istanbul bought tea of six kinds and measured caffeine with a liquid column. Green teas gave 11.4 to 27.3 mg in 200 mL, depending on the heat of the water and the time. The detection limit of the method is 0.13 mg/L [@ayakdas2025]. Is the limit a problem?*
+*A study in Istanbul bought tea of six kinds and measured caffeine with a liquid column. The means of twelve green teas lay between 11 and 28 mg in 200 mL, depending on the heat of the water and the time. The detection limit of the method is 0.13 mg/L [@ayakdas2025]. Is the limit a problem?*
 
-*Solution.* A litre is five times 200 mL, so there were 57 to 137 mg/L. Even the weakest tea is about 440 times above the limit.
+*Solution.* A litre is five times 200 mL, so the means are 55 to 140 mg/L. Even the lowest mean is about 420 times above the limit.
 
-*Check.* $57/0.13 = 438$. Such a tea could be watered down a hundred times and would still be seen.
+*Check.* $55/0.13 = 423$. Such a tea could be watered down a hundred times and would still be seen.
 :::
 
-Then what limits the answer? The same study made each tea twice, and the two infusions differed with a scatter of 13 percent. The machine is much better than that. So it is the *leaves* that decide how good the number is. You have met this in A1: the largest error stands in front of the instrument, and it wears an apron.
+Then what limits the answer? The same study made each tea twice, and the two infusions differed with a scatter of 13 percent. From one green tea to the next the scatter was 64 percent, with water of 80 °C and two minutes. The machine is much better than that. So it is the *leaves* that decide how good the number is. You have met this in A1: the largest error stands in front of the instrument, and it wears an apron.
 
 ::: figure fig:clm-check-proves {fig=a3-09-check-what-it-proves width=1}
 One chromatogram of a drink, with the time of a known substance, a model, for @chk:clm-proves.
