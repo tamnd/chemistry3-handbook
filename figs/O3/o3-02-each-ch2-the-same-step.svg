@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="244.87pt" viewBox="0 0 378.1 244.87">
 <!-- figure o3-02-each-ch2-the-same-step from figs/O3/o3-02-each-ch2-the-same-step.py, function each_ch2_the_same_step; fig:str-each-ch2 -->
-<metadata id="m3-figure">{"name": "o3-02-each-ch2-the-same-step", "source": "figs/O3/o3-02-each-ch2-the-same-step.py", "function": "each_ch2_the_same_step", "labels": ["fig:str-each-ch2"], "sha256": "f12f819aac2d52d071ef8b05551be740e762fbf5094079bacf305af43e9d3b23", "kind": "graph", "alt": "Above, the heats of formation of eight chains from ethane, minus 84.0, to decane, minus 249.7 kilojoules per mole, against the number of CH2 groups. They lie on a straight line that falls by 20.7 for each group. Below, the distances from the line, forty times larger: none is larger than 0.5, and they go up and down without order."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-each-ch2-the-same-step", "source": "figs/O3/o3-02-each-ch2-the-same-step.py", "function": "each_ch2_the_same_step", "labels": ["fig:str-each-ch2"], "sha256": "84f716054fbb7bcefd1da6fc36a703c2ee2f9f62e21f128397c87e0a522bf196", "kind": "graph", "alt": "Above, the heats of formation of eight chains from ethane, minus 84.0, to decane, minus 249.7 kilojoules per mole, against the number of CH2 groups. They lie on a straight line that falls by 20.7 for each group. Below, the distances from the line, forty times larger: none is larger than 0.5, and they go up and down without order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

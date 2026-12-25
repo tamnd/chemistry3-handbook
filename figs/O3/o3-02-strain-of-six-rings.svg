@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-02-strain-of-six-rings from figs/O3/o3-02-strain-of-six-rings.py, function strain_of_six_rings; fig:str-six-rings -->
-<metadata id="m3-figure">{"name": "o3-02-strain-of-six-rings", "source": "figs/O3/o3-02-strain-of-six-rings.py", "function": "strain_of_six_rings", "labels": ["fig:str-six-rings"], "sha256": "3c390009df0f2cbf6c0c6bc6e4ec8e797e75b8ec14720a089e50c75cf4a9bfdd", "kind": "graph", "alt": "Two rows of bars for the rings from three to eight. Strain in all: 115.4, 109.4, 27.1, 1.1, 27.0 and 39.5 kilojoules per mole. For each group: 38.5, 27.4, 5.4, 0.2, 3.9 and 4.9."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-strain-of-six-rings", "source": "figs/O3/o3-02-strain-of-six-rings.py", "function": "strain_of_six_rings", "labels": ["fig:str-six-rings"], "sha256": "ffd54fafcc1deb39245e716984b36cedb3029fc58bd49e1f25ccc3d419225af2", "kind": "graph", "alt": "Two rows of bars for the rings from three to eight. Strain in all: 115.4, 109.4, 27.1, 1.1, 27.0 and 39.5 kilojoules per mole. For each group: 38.5, 27.4, 5.4, 0.2, 3.9 and 4.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

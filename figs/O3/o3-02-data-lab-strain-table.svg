@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="226.87pt" viewBox="0 0 376.74 226.87">
 <!-- figure o3-02-data-lab-strain-table from figs/O3/o3-02-data-lab-strain-table.py, function data_lab_strain_table; fig:str-data-table -->
-<metadata id="m3-figure">{"name": "o3-02-data-lab-strain-table", "source": "figs/O3/o3-02-data-lab-strain-table.py", "function": "data_lab_strain_table", "labels": ["fig:str-data-table"], "sha256": "3400f35871d630ef38b8fe72e0279782b7efd986ab6676b0834ea71a47bc72c1", "kind": "drawing", "alt": "A table to fill in. The open chains: ethane, no CH2 group, minus 84.0; butane, two, minus 125.6; octane, six, minus 208.4. The rings: cyclopropane 53.3, cyclopentane minus 76.4, cyclohexane minus 123.1, cyclooctane minus 126.1. For cyclobutane and cycloheptane the place of the gas is empty, and the heats of the liquid and of the vaporization stand beside it. The columns for the strain are empty."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-data-lab-strain-table", "source": "figs/O3/o3-02-data-lab-strain-table.py", "function": "data_lab_strain_table", "labels": ["fig:str-data-table"], "sha256": "8f688d3001e181cda77097427bc5aaf4b23ed5d5f85c7bb5e9e2ce7526f455b9", "kind": "drawing", "alt": "A table to fill in. The open chains: ethane, no CH2 group, minus 84.0; butane, two, minus 125.6; octane, six, minus 208.4. The rings: cyclopropane 53.3, cyclopentane minus 76.4, cyclohexane minus 123.1, cyclooctane minus 126.1. For cyclobutane and cycloheptane the place of the gas is empty, and the heats of the liquid and of the vaporization stand beside it. The columns for the strain are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o3-02-check-the-bill from figs/O3/o3-02-check-the-bill.py, function check_the_bill; fig:str-check-bill -->
-<metadata id="m3-figure">{"name": "o3-02-check-the-bill", "source": "figs/O3/o3-02-check-the-bill.py", "function": "check_the_bill", "labels": ["fig:str-check-bill"], "sha256": "055ac851081b1f1b48fb660f0dd79e8133e2b55a7c84f78f4961a04a0ddd6925", "kind": "drawing", "alt": "A sheet of paper with a bill for 2,3-dimethylbutane in kilojoules per mole. Four CH3 at minus 42.17 give minus 168.7. One CH gives minus 7.9. Two close pairs give plus 6.7. The sum is minus 169.9, and the measured heat is minus 177.8."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-check-the-bill", "source": "figs/O3/o3-02-check-the-bill.py", "function": "check_the_bill", "labels": ["fig:str-check-bill"], "sha256": "26c1afbe2c44d7cd03ee8a8d06e002c24c62708f0ab3e0671f910db11e19e29c", "kind": "drawing", "alt": "A sheet of paper with a bill for 2,3-dimethylbutane in kilojoules per mole. Four CH3 at minus 42.17 give minus 168.7. One CH gives minus 7.9. Two close pairs give plus 6.7. The sum is minus 169.9, and the measured heat is minus 177.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
