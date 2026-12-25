@@ -54,4 +54,4 @@ You need a pencil, graph paper and a calculator. The table is from the year 1907
 - *Pure water.* At pH 7 you get $0.0096 + 0.0009 = 0.0105$, and the table has 0.0106.
 - *The hidden road.* The base could take a proton by itself, with a term $k_\mathrm{B}[\mathrm{B}]$. The test is Section 2: one pH, more and more buffer. The table does not give the amount of the base, so it cannot answer. You may write "agrees with three roads", and you may not write "there are only three roads".
 
-**What can you conclude?** Three roads describe thirteen points within about 10 percent for most rows and up to 13 percent for one. That a law fits is a reason to use it. That a road is missing in the law is no reason to believe that it is missing in the flask.
+**What can you conclude?** Three roads describe twelve of the thirteen points within 8 percent, and one of them misses by 12. That a law fits is a reason to use it. That a road is missing in the law is no reason to believe that it is missing in the flask.
