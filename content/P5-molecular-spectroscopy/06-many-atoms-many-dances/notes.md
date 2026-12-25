@@ -26,7 +26,7 @@ The model has four springs for water at most: $k$ twice, $k_{12}$ and $k_\theta$
 
 The chain H-C-C-O-H in @fig:nmd-mixed has round springs that we chose. A real molecule of ethanol is bent, has more H atoms and 21 dances. The chain shows one thing only: when two bonds mix and when they do not.
 
-A program computed all numbers in two ways, once with the nine directions of the three atoms and once with the formulas of @eq:nmd-water. No person has worked them out again on paper. Of the study with interviews we read only the summary [@wright2020], and of Fermi's paper only the title.
+A program computed all numbers in two ways, once with the nine directions of the three atoms and once with the formulas of @eq:nmd-water. No person has worked them out again on paper. Of the study with interviews we read only the summary [@wright2020ir], and of Fermi's paper only the title.
 
 ## One open question
 

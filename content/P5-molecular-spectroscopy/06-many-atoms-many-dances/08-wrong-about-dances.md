@@ -7,7 +7,7 @@ Four sentences that sound right. For each of them there is a number in this chap
 ## One bond, one line? {#sec:nmd-one-line}
 
 ::: misconception mis:nmd-one-bond-one-line (Each bond makes its line)
-Tables for the laboratory put the name of a bond beside each line, so the thought is natural. We found no study of how many people think so. A study with interviews found that some students speak of bonds that move and others of molecules that move [@wright2020]; we read only its summary.
+Tables for the laboratory put the name of a bond beside each line, so the thought is natural. We found no study of how many people think so. A study with interviews found that some students speak of bonds that move and others of molecules that move [@wright2020ir]; we read only its summary.
 
 Water has two equal bonds and two lines. If each bond made one, both lines would fall on the same place (@fig:nmd-wrong). And in @lab:nmd-mix-two-dances a single bond has no steady beat at all.
 
