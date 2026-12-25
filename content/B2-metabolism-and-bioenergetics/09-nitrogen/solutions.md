@@ -62,7 +62,7 @@ The same drawing with =O in place of $\ce{-NH3+}$ and H. Products: 4-methyl-2-ox
 :::
 
 ::: solution exr:ure-share-at-seven
-*(1)* The ratio is $10^{7.0 - 9.24} = 0.00575$, and the share is $0.00575/1.00575 = 0.57$ percent. *(2)* The ratio is ten times larger, 0.0575, and the share is $0.0575/1.0575 = 5.4$ percent. This is 9.5 times as much. It is not quite ten times, because the total stays the same. *(3)* The afternoon. NH₃ has no charge and passes the skin of the gills. The total has not changed, and still ten times as much of it can go in, or cannot go out.
+*(1)* The ratio is $10^{7.0 - 9.24} = 0.00575$, and the share is $0.00575/1.00575 = 0.57$ percent. *(2)* The ratio is ten times larger, 0.0575, and the share is $0.0575/1.0575 = 5.4$ percent. This is 9.5 times as much. It is a little less than ten times, because the total stays the same. *(3)* The afternoon. NH₃ has no charge and passes the skin of the gills. The total has not changed, and still ten times as much of it can go in, or cannot go out.
 :::
 
 ::: answer exr:ure-ten-grams
