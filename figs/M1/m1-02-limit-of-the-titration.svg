@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.8pt" height="201.67pt" viewBox="0 0 369.8 201.67">
 <!-- figure m1-02-limit-of-the-titration from figs/M1/m1-02-limit-of-the-titration.py, function trumpet; fig:gnt-limit -->
-<metadata id="m3-figure">{"name": "m1-02-limit-of-the-titration", "source": "figs/M1/m1-02-limit-of-the-titration.py", "function": "trumpet", "labels": ["fig:gnt-limit"], "sha256": "fe33d6b9843dd8800005d951614133639ee0ac00925564311fbbe586d547e3a7", "kind": "graph", "alt": "A graph with two logarithmic axes: the reported molar mass against the true one, from 1000 to 300,000 grams per mole. A straight blue line lies in an orange band. The band is as thin as the line up to 10,000 and then opens like a trumpet: at 100,000 it goes from 77,000 to 143,000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-limit-of-the-titration", "source": "figs/M1/m1-02-limit-of-the-titration.py", "function": "trumpet", "labels": ["fig:gnt-limit"], "sha256": "59ab435bb4b8a33970f93284d67124aa19187d061a42babc76cccf728b4dcd78", "kind": "graph", "alt": "A graph with two logarithmic axes: the reported molar mass against the true one, from 1000 to 300,000 grams per mole. A straight blue line lies in an orange band. The band is as thin as the line up to 10,000 and then opens like a trumpet: at 100,000 it goes from 77,000 to 143,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -180,7 +180,7 @@
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-miterlimit="10" d="M 60.04 -168.04 L 367.52 -51.82 " transform="matrix(0.998, 0, 0, -0.998, -9.864, 2.552)"/>
 </g>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 203.53 -83.31 L 311.16 -67.32 " transform="matrix(0.998, 0, 0, -0.998, -9.864, 2.552)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 177.9 -83.31 L 311.16 -67.32 " transform="matrix(0.998, 0, 0, -0.998, -9.864, 2.552)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 326.53 -124.47 L 326.53 -77.5 " transform="matrix(0.998, 0, 0, -0.998, -9.864, 2.552)"/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-0" x="27.688" y="172.506"/>

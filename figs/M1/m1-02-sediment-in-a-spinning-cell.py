@@ -24,7 +24,7 @@ def cell(c):
     c.arrow((x + 1.2 * math.cos(a), y + 1.2 * math.sin(a)), (x + 1.2 * math.cos(a) + 0.07, y + 1.2 * math.sin(a) - 0.2), color=GREY, width=1.4)
     say(c, x, 1.25, "the wheel from above", color=GREY)
     for k, (cut, words) in enumerate(((2.0, "at the start"), (3.0, "later"), (3.95, "still later"))):
-        x0 = 2.35 + 3.45 * k
+        x0 = 2.2 + 3.15 * k
         fan(c, x0, y, 2.0, 4.6, 14, "white", GREY, 1.3)
         fan(c, x0, y, cut, 4.6, 14, tint(CHAIN, 0.85))
         fan(c, x0, y, 2.0, 4.6, 14, None, GREY, 1.3)
