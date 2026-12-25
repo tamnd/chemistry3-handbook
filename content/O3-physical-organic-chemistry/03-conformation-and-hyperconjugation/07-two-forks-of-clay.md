@@ -63,7 +63,7 @@ The lab in three steps: the star with one fork on it, the tower from the side, a
 
 ## Compare {#sec:eth-forks-compare}
 
-Read this when your table is full. Take a tower whose forks stand 10.5 cm apart and whose teeth reach 5.5 cm out from the middle. Geometry gives 10.5 cm above each other, 10.9 cm at 30° and 11.8 cm in the gaps. The number of pairs is 3, 3 and 6. Yours will differ by some millimetres, because a clay coin is no machine.
+Read this when your table is full. Take a tower whose forks stand 10.5 cm apart and whose teeth reach 5.5 cm out from the middle. Geometry gives 10.5 cm above each other, 10.9 cm at 30° and 11.9 cm in the gaps. The number of pairs is 3, 3 and 6. Yours will differ by some millimetres, because a clay coin is no machine.
 
 ::: figure fig:eth-count {fig=o3-03-lab-count-the-teeth width=1}
 The page for your results, to copy. Across, the angle. Upwards, the shortest distance in percent of the distance in the gaps. The two lines are the tower of the text and ethane.
