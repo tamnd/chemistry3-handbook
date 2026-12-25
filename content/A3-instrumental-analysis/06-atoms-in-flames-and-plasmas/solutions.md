@@ -242,7 +242,7 @@ Count light, not absorbance. In the piece $w$ the share $10^{-A}$ comes through.
 $$ A_\mathrm{seen} \approx \frac{1}{\ln 10}\cdot\frac{w}{\Delta\lambda}\,A\ln 10 = \frac{w}{\Delta\lambda}\,A . $$
 For 4.4 pm in 1,000 pm this is $A/227$.
 
-(d) Here $w/\Delta\lambda = 0.44$. For $A = 1$: $-\log_{10}(1 - 0.44 \times 0.90) = 0.22$. For $A = 2$: $-\log_{10}(1 - 0.44 \times 0.99) = 0.25$. Twice the metal gives 14 percent more. The curve starts straight with a slope of 0.44, bends, and never gets higher than 0.252. This is the same roof as with stray light.
+(d) Here $w/\Delta\lambda = 0.44$. For $A = 1$: $-\log_{10}(1 - 0.44 \times 0.90) = 0.22$. For $A = 2$: $-\log_{10}(1 - 0.44 \times 0.99) = 0.25$. Twice the metal gives 13 percent more. The curve starts straight with a slope of 0.44, bends, and never gets higher than 0.252. This is the same roof as with stray light.
 :::
 
 ::: answer exr:flm-layers-of-a-coin

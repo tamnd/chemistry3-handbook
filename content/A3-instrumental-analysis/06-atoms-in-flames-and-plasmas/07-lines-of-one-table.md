@@ -35,11 +35,11 @@ You need paper, a pencil and the table of @sec:flm-lines. No water is measured. 
 
 *The room.* Manganese 36 times, iron 48 times, copper 185 times and zinc 2,800 times. The least room is at manganese. It is still enough to see the guide value from far away.
 
-*Above the guide value.* Manganese and iron in water A, and copper in water B. These values are about taste, colour and stains. If a water is fit to drink is a question for the water supplier or the health authority, and not for this table.
+*Above the guide value.* Manganese and iron in water A, and copper in water B. These values are about taste, colour and stains. For copper the same authority has a second value, and that one is about health: above 1,300 µg/L the supplier must do something [@epadrinking2026]. Water B is above it too. If a water is fit to drink is a question for the water supplier or the health authority, and not for this table.
 
 *Who disturbs whom?* Water B has 1,400 µg/L of copper beside 20 µg/L of zinc. This is the case that the method warns of. Water A has 410 µg/L of iron beside 12 µg/L of zinc, and there the question stands too. Without the number for iron you cannot answer it.
 
-*The zinc of water B.* The copper pretends to be $1.4 \times 6 = 8.4$ µg/L of zinc. So about 12 µg/L are left, and 40 percent of the reading was copper.
+*The zinc of water B.* The copper pretends to be $1.4 \times 6 = 8.4$ µg/L of zinc. So about 12 µg/L are left, and 42 percent of the reading was copper.
 
 *One more measurement.* There is more than one good answer. For water B a second line of zinc is a good choice, because it does not need the factor of the copper. For water A a second sample tells if the iron comes and goes. For water C a blank of the same bottles tells if the small numbers are the water or the bottle.
 

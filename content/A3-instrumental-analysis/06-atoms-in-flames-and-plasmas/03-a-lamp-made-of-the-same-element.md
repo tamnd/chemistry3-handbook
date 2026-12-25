@@ -28,7 +28,7 @@ Send even light through a band of 1 nm. Let there be so much sodium that the ato
 
 *The absorbance:* $A = -\log_{10} 0.9956 = 0.0019$.
 
-*Read it.* This is as much as there can ever be. More sodium does not help, because the light beside the line does not meet any atom that can take it. And 0.0019 is lost in the trembling of most instruments.
+*Read it.* We took the line as a box with sharp edges. For such a box this is as much as there can ever be, because the light beside it does not meet any atom that can take it. A real line has soft edges. With more sodium they begin to take light too, and the reading creeps a little above 0.0019. It never becomes useful, and 0.0019 is lost in the trembling of most instruments.
 :::
 
 You have met this fault. In A1 it was the light that never passed the dye (@def:bee-stray-light). Here it is not a fault of the box. It lies in the nature of the thing: the band is wide, and the line is narrow.

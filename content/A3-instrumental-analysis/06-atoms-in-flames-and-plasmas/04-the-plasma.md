@@ -45,7 +45,7 @@ And there is a second gift. Many atoms lose an electron. For about sixty element
 The light of the plasma goes to a grating, and the grating spreads all the lines side by side. An instrument with one detector walks from line to line. An instrument with many detectors reads them at the same time.
 
 ::: figure fig:flm-all-at-once {fig=a3-06-all-elements-at-once width=1}
-Eight lines on one axis, one for each metal [@epametals2001]. Heights are equal here, because the figure shows places and not amounts.
+Eight lines on one axis, one for each metal [@epametals2001]. The figure shows places and not amounts: the heights only make room for the names.
 :::
 
 The table is from a method of the US Environmental Protection Agency for metals in water [@epametals2001]. The third column says from whom the line comes, by the database of atomic lines [@kramida2024].
@@ -77,7 +77,7 @@ Back to the opening question. A litre of tap water has 6 µg of iron. Can this p
 *Is this good enough?* It depends on the question. If somebody wants to know why the water leaves brown stains, the guide value is 300 µg/L, and this is 48 times the limit. The answer is certain: it is not the iron in this bottle. If somebody wants to compare two clean springs, he needs a better limit, for instance that of a furnace.
 :::
 
-Sodium is a small surprise. It has the brightest glow of all in a flame, and in the plasma its limit is among the poor ones. One reason stands in the table. The line belongs to the atom, and in the plasma most sodium atoms have become ions.
+Sodium is a small surprise. It has one of the brightest glows in a flame, and in the plasma its limit is among the poor ones. One reason stands in the table. The line belongs to the atom, and in the plasma most sodium atoms have become ions.
 
 ## One lamp, or all lines {#sec:flm-which-one}
 

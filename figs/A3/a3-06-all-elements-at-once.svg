@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-06-all-elements-at-once from figs/A3/a3-06-all-elements-at-once.py, function lines; fig:flm-all-at-once -->
-<metadata id="m3-figure">{"name": "a3-06-all-elements-at-once", "source": "figs/A3/a3-06-all-elements-at-once.py", "function": "lines", "labels": ["fig:flm-all-at-once"], "sha256": "c9fb94237a73873c4d9ca1d28e054c564ad1879aa81d2f2db7315a23da9c9dde", "kind": "spectrum", "alt": "An axis from 200 to 620 nanometres with eight lines of equal height: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. Only sodium lies in the part that the eye can see. Lines of ions are solid, lines of atoms are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-all-elements-at-once", "source": "figs/A3/a3-06-all-elements-at-once.py", "function": "lines", "labels": ["fig:flm-all-at-once"], "sha256": "cd071b92cf47b25f40c53b273cc28e90f60cd04d82d47307f50f0caad6c9b1a1", "kind": "spectrum", "alt": "An axis from 200 to 620 nanometres with eight lines, whose heights only make room for the names: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. Only sodium lies in the part that the eye can see. Lines of ions are solid, lines of atoms are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

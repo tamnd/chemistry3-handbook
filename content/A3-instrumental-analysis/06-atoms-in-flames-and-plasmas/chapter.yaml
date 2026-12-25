@@ -39,4 +39,4 @@ figures:
   - a3-06-summary-flame-furnace-plasma
 sims: []
 data: [A3/metals-by-plasma, A3/invented-glow-readings]
-sources: [epametals2001, eparadiation2026, epasecondary2026, eucoins2014, harveyac21atoms, harveyac21emission, hseacetylene2014, ivanjek2015, kramida2024, nhsburns2026, nistxray2026, usc5112, walsh1955, wikipediagascylinder2026, wikipediahollowcathode2026, wikipediaicp2026]
+sources: [epametals2001, epadrinking2026, eparadiation2026, epasecondary2026, eucoins2014, harveyac21atoms, harveyac21emission, hseacetylene2014, ivanjek2015, kramida2024, nhsburns2026, nistxray2026, usc5112, walsh1955, wikipediagascylinder2026, wikipediahollowcathode2026, wikipediaicp2026]

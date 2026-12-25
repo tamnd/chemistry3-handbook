@@ -51,7 +51,7 @@ Take the salt $\ce{CaCl2}$ on its way through the five steps of @fig:flm-life.
 ## With more thought
 
 ::: exercise exr:flm-calcium-too-low {level=2 kind=data}
-A laboratory measures calcium in a flame. The figure has the standards, made of pure water with a calcium salt, and three readings of one and the same water with 5.0 mg/L of calcium [@harveyac21atoms].
+A laboratory measures calcium in a flame. The figure has the standards, made of pure water with a calcium salt, and one reading of a water with 5.0 mg/L of calcium and with phosphate [@harveyac21atoms].
 
 ::: figure fig:flm-problem-calcium {fig=a3-06-problem-calcium-too-low width=0.9}
 A line of standards through zero and 0.50 at 5 mg/L, and the reading of a water with 5 mg/L of calcium and much phosphate. The line between the two points is assumed.

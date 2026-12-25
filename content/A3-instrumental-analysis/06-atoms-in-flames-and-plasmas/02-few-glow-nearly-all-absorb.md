@@ -38,7 +38,7 @@ So why is the flame so bright? Because the ones that shine do it again and again
 ::: misconception mis:flm-glowing-crowd (A flame makes most atoms glow)
 **The idea:** the whole flame is yellow, so all the sodium atoms in it are glowing.
 
-**What is true:** at each moment one or two of ten thousand are excited (@ex:flm-one-in-six-thousand). For other elements it is far fewer. The rest are ready to absorb (@sec:flm-two-ways). We know of no study on this idea, so take it as an easy slip.
+**What is true:** at each moment one or two of ten thousand are excited (@ex:flm-one-in-six-thousand). For most other elements it is far fewer. Potassium has a lower step, and more of its atoms glow, but 998 of 1,000 are still dark. The rest are ready to absorb (@sec:flm-two-ways). We know of no study on this idea, so take it as an easy slip.
 :::
 
 ::: figure fig:flm-crowd {fig=a3-06-misconception-glowing-crowd width=1}

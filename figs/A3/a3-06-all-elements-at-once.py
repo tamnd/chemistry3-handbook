@@ -14,7 +14,7 @@ assert set(ROW) == set(PLASMA)
 
 
 @figure("a3-06-all-elements-at-once", size=(FULL, H), aspect="auto", kind="spectrum",
-        alt="An axis from 200 to 620 nanometres with eight lines of equal height: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. "
+        alt="An axis from 200 to 620 nanometres with eight lines, whose heights only make room for the names: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. "
             "Only sodium lies in the part that the eye can see. Lines of ions are solid, lines of atoms are dashed.")
 def lines(c):
     page(c, FULL, H)

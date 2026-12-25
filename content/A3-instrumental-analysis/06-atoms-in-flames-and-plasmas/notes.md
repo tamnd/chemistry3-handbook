@@ -17,7 +17,7 @@ If time is short, leave out @sec:flm-background and @sec:flm-coin. The data lab 
 ## Where the numbers come from
 
 - *Lines, limits and neighbours* are from Method 200.7 of the US Environmental Protection Agency, in the draft of its revision 5.0 from January 2001 [@epametals2001]. We typed the eight rows twice (`data/A3/metals-by-plasma`). The method calls its limits estimates and a guide.
-- *Guide values* are from a page of the same authority on taste, colour and stains [@epasecondary2026].
+- *Guide values* are from a page of the same authority on taste, colour and stains [@epasecondary2026]. The value of copper for health is from its list of legal numbers [@epadrinking2026].
 - *From whom a line comes*, the steps and the numbers of states are from the database of atomic lines [@kramida2024].
 - *Temperatures, times, scatter, the loss in the spray, calcium with phosphate* are from two sections of a free textbook [@harveyac21atoms; @harveyac21emission]. We took single numbers and told them in our own words.
 - *The plasma and the lamp* are told after two encyclopedia pages [@wikipediaicp2026; @wikipediahollowcathode2026]. The two sources for the temperature of the plasma do not give the same range, and the page says so.
