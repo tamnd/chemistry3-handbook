@@ -12,11 +12,11 @@ H = 2.3
             "diamond. At the end is the next carrier.")
 def draw(c):
     page(c, FULL, H)
-    c.rounded_rect(2.75, 0.75, 12.0, 4.7, 0.5, color="light", width=1.0, fill=tint(GREY, 0.94))
+    c.rounded_rect(3.05, 0.75, 12.0, 4.7, 0.5, color="light", width=1.0, fill=tint(GREY, 0.94))
     say(c, 7.4, 1.15, "one enzyme", color="mutedtext")
     tray(c, 1.1, 2.9, True, False, 0.5, "NADH")
     c.arrow((1.75, 2.9), (3.2, 2.9), color=ELECTRON, width=2.4)
-    say(c, 2.2, 3.35, "2 together", color=ELECTRON)
+    say(c, 2.2, 3.4, "2 together", color=ELECTRON)
     tray(c, 3.85, 2.9, False, True, 0.5, "flavin")
     electron(c, 3.85, 2.9)
     xs = [5.35 + 1.0 * k for k in range(7)]

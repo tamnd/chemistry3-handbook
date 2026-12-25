@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b2-04-check-count-electrons from figs/B2/b2-04-check-count-electrons.py, function draw; fig:nad-check-count -->
-<metadata id="m3-figure">{"name": "b2-04-check-count-electrons", "source": "figs/B2/b2-04-check-count-electrons.py", "function": "draw", "labels": ["fig:nad-check-count"], "sha256": "df56aead9af34050805a0a1b59a1214458f86d4b0dbfbcd90e8ec9e64cdc611a", "kind": "drawing", "alt": "Three rows. First: lactate becomes pyruvate, and a question mark stands before NAD plus above the arrow. Second: ethanol and water become acetate and three hydrogen ions, with a question mark before NAD plus. Third: fumarate becomes succinate, with a question mark alone above the arrow."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-check-count-electrons", "source": "figs/B2/b2-04-check-count-electrons.py", "function": "draw", "labels": ["fig:nad-check-count"], "sha256": "ff8d4afda53b2db2e9b814cab2cba3c84c8f32218a217ddfdd09fe2afb183580", "kind": "drawing", "alt": "Three rows. First: lactate becomes pyruvate, and a question mark stands before NAD plus above the arrow. Second: ethanol and water become acetate and three hydrogen ions, with a question mark before NAD plus. Third: fumarate becomes succinate, with a question mark alone above the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-check-which-runs from figs/B2/b2-04-check-which-runs.py, function draw; fig:nad-check-which-runs -->
-<metadata id="m3-figure">{"name": "b2-04-check-which-runs", "source": "figs/B2/b2-04-check-which-runs.py", "function": "draw", "labels": ["fig:nad-check-which-runs"], "sha256": "41b84d8d8f1108a72f201712afddb412be78715ae7d6c230a3bb2dcc8795b5bf", "kind": "graph", "alt": "An upright arrow with the words more negative at its top. Beside it four rungs. From the top: A, a little below it B, further down C, and D at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-check-which-runs", "source": "figs/B2/b2-04-check-which-runs.py", "function": "draw", "labels": ["fig:nad-check-which-runs"], "sha256": "ed5eb3b0759f8c31c6cc3aca604322726bafcf3ef6c3312ca2b44bc5ff6a9b01", "kind": "graph", "alt": "An upright arrow with the words more negative at its top. Beside it four rungs. From the top: A, a little below it B, further down C, and D at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

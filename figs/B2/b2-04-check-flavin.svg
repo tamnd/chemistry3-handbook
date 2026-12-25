@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-04-check-flavin from figs/B2/b2-04-check-flavin.py, function draw; fig:nad-check-flavin -->
-<metadata id="m3-figure">{"name": "b2-04-check-flavin", "source": "figs/B2/b2-04-check-flavin.py", "function": "draw", "labels": ["fig:nad-check-flavin"], "sha256": "e0e157f7fd02d8c045eda00e376c73658c396cc83feeb2edf8f4672c05056f19", "kind": "drawing", "alt": "Three rows, A, B and C, each with a box in the middle. A: two dots come together from the left, and two dots leave together to the right. B: two dots come together, and they leave one after the other. C: one dot comes at a time, and one leaves at a time."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-check-flavin", "source": "figs/B2/b2-04-check-flavin.py", "function": "draw", "labels": ["fig:nad-check-flavin"], "sha256": "77b71ca992d4cf1d4909b6cf6768c64c075edf16d374793f25ca7fdc514dbc43", "kind": "drawing", "alt": "Three rows, A, B and C, each with a box in the middle. A: two dots come together from the left, and two dots leave together to the right. B: two dots come together, and they leave one after the other. C: one dot comes at a time, and one leaves at a time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

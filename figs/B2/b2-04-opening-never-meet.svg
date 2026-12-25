@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-04-opening-never-meet from figs/B2/b2-04-opening-never-meet.py, function draw; fig:nad-opening -->
-<metadata id="m3-figure">{"name": "b2-04-opening-never-meet", "source": "figs/B2/b2-04-opening-never-meet.py", "function": "draw", "labels": ["fig:nad-opening"], "sha256": "c3ea553371911c45e824ea6a3688b32c44b801531b9db300be4a8faa8bd1501d", "kind": "drawing", "alt": "At the left a cube of sugar, at the right two molecules of oxygen, each two red balls. A dashed arrow above goes straight from one to the other through a small flame, with the words outside a cell: one step. Below it a stairway goes down from the sugar to the oxygen. On each stair stands a carrier with blue dots, and small arrows show the dots going from stair to stair."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-opening-never-meet", "source": "figs/B2/b2-04-opening-never-meet.py", "function": "draw", "labels": ["fig:nad-opening"], "sha256": "d6a3a5191ce7ecfeda3e0b0ba87ec90c4949f4eff2b1e60cb117aa547cdb57eb", "kind": "drawing", "alt": "At the left a cube of sugar, at the right two molecules of oxygen, each two red balls. A dashed arrow above goes straight from one to the other through a small flame, with the words outside a cell: one step. Below it a stairway goes down from the sugar to the oxygen. On each stair stands a carrier with blue dots, and small arrows show the dots going from stair to stair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

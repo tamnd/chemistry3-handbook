@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-04-summary-ladder from figs/B2/b2-04-summary-ladder.py, function draw; fig:nad-summary -->
-<metadata id="m3-figure">{"name": "b2-04-summary-ladder", "source": "figs/B2/b2-04-summary-ladder.py", "function": "draw", "labels": ["fig:nad-summary"], "sha256": "817a7b1d8999b5c73cf4e92323fafb480dd7af1c795cab354ed4c3c2ee2d2745", "kind": "drawing", "alt": "Four small panels. A ladder with a blue arrow that falls from rung to rung. A ring that takes a hydrogen with two dots. A row of three diamonds with one dot that hops. Two crowds of round trays: one mostly empty, NAD plus, one mostly full, NADPH."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-summary-ladder", "source": "figs/B2/b2-04-summary-ladder.py", "function": "draw", "labels": ["fig:nad-summary"], "sha256": "44526b96f5de3eaaab2be662cd35fcd6c16378fd7ba1bf68204be9916bb22699", "kind": "drawing", "alt": "Four small panels. A ladder with a blue arrow that falls from rung to rung. A ring that takes a hydrogen with two dots. A row of three diamonds with one dot that hops. Two crowds of round trays: one mostly empty, NAD plus, one mostly full, NADPH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -405,13 +405,13 @@
     vi: chất mang electron
   forms:
     en: [electron carriers]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/02-two-electrons-on-a-tray
   prerequisites: [electrode-potential]
 - id: nadh
   term:
     en: NADH
     vi: NADH
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/02-two-electrons-on-a-tray
   prerequisites: [electron-carrier, nucleotide]
 - id: flavin
   term:
@@ -419,7 +419,7 @@
     vi: flavin
   forms:
     en: [flavins]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/03-the-carrier-that-stays
   prerequisites: [electron-carrier]
 - id: iron-sulfur-cluster
   term:
@@ -427,7 +427,7 @@
     vi: cụm sắt-lưu huỳnh
   forms:
     en: [iron-sulfur clusters]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/04-iron-sulfur-and-haem
   prerequisites: [electron-carrier]
 - id: glycolysis
   term:

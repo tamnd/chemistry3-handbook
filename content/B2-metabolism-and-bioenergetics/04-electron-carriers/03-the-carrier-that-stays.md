@@ -7,7 +7,7 @@ title: The Carrier That Stays
 NAD⁺ has a weak side. It takes a hydride, two electrons in one gulp, or it takes nothing. And it stands high on the ladder, so a fuel that starts low cannot fill it. Succinate was such a fuel (@ex:nad-succinate). For these jobs cells have another ring.
 
 ::: definition def:nad-flavin (Flavin) {lean="none: a definition, with nothing to prove"}
-A **flavin** is a carrier with a ring system of three rings in a row. It can take one electron or two. **FAD** and **FMN** are the two flavins of this volume. They have the same rings and different handles, and $\ce{FADH2}$ is the full form of FAD.
+A **flavin** is a carrier with a ring system of three rings in a row. It can take one electron or two. *FAD* and *FMN* are the two flavins of this volume. They have the same rings and different handles, and $\ce{FADH2}$ is the full form of FAD.
 :::
 
 The name comes from the Latin word for yellow. An empty flavin is yellow, and people saw it in milk already in 1879, long before anyone knew what it was [@wikipediafad2026]. A full one has no colour. Your body makes its flavins from riboflavin, a yellow vitamin [@wikipediaflavin2026].

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure b2-04-flavin-one-or-two from figs/B2/b2-04-flavin-one-or-two.py, function draw; fig:nad-flavin-states -->
-<metadata id="m3-figure">{"name": "b2-04-flavin-one-or-two", "source": "figs/B2/b2-04-flavin-one-or-two.py", "function": "draw", "labels": ["fig:nad-flavin-states"], "sha256": "6faf9e4640916fea00099949a91e3aa467a192c67c96a10aafbae404b7868223", "kind": "structure", "alt": "Three drawings of the three rings of a flavin, with R at the upper nitrogen atom. Left the empty form. An arrow with an electron and a hydrogen ion leads to the state in the middle, which has one more hydrogen at the lower nitrogen atom and one lonely electron. A second arrow of the same kind leads to the full form with a hydrogen at both nitrogen atoms. Below them are square trays with no, one and two blue dots."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-flavin-one-or-two", "source": "figs/B2/b2-04-flavin-one-or-two.py", "function": "draw", "labels": ["fig:nad-flavin-states"], "sha256": "cca742bca884b47d9b969f8910b96bc04b781ac16144546178afdd161d75a9a8", "kind": "structure", "alt": "Three drawings of the three rings of a flavin, with R at the upper nitrogen atom. Left the empty form. An arrow with an electron and a hydrogen ion leads to the state in the middle, which has one more hydrogen at the lower nitrogen atom and one lonely electron. A second arrow of the same kind leads to the full form with a hydrogen at both nitrogen atoms. Below them are square trays with no, one and two blue dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

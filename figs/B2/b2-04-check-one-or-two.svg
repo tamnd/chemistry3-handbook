@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-04-check-one-or-two from figs/B2/b2-04-check-one-or-two.py, function draw; fig:nad-check-one-or-two -->
-<metadata id="m3-figure">{"name": "b2-04-check-one-or-two", "source": "figs/B2/b2-04-check-one-or-two.py", "function": "draw", "labels": ["fig:nad-check-one-or-two"], "sha256": "b0d41c81082a077918c845d2a00117f329be2fcc8eb8c367f5b7bd033725c9b6", "kind": "drawing", "alt": "A table with three columns: the carrier, electrons at one time, and where it is. The rows are NADH, flavin, ubiquinone, iron-sulfur cluster and cytochrome c. The boxes of the other two columns are empty."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-check-one-or-two", "source": "figs/B2/b2-04-check-one-or-two.py", "function": "draw", "labels": ["fig:nad-check-one-or-two"], "sha256": "53918f81df218eb6abac11ebfa5c0275edc9c741a6d2afa983ccae7894fae8bc", "kind": "drawing", "alt": "A table with three columns: the carrier, electrons at one time, and where it is. The rows are NADH, flavin, ubiquinone, iron-sulfur cluster and cytochrome c. The boxes of the other two columns are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.77pt" height="202.24pt" viewBox="0 0 368.77 202.24">
 <!-- figure b2-04-empty-and-full from figs/B2/b2-04-empty-and-full.py, function draw; fig:nad-empty-full -->
-<metadata id="m3-figure">{"name": "b2-04-empty-and-full", "source": "figs/B2/b2-04-empty-and-full.py", "function": "draw", "labels": ["fig:nad-empty-full"], "sha256": "5913e658804ce34d630e8d5b8a90cfaf08bca7054bd754c450fbf6c0e122d6bf", "kind": "graph", "alt": "A straight line on a scale of powers of ten for empty to full, from one in a thousand to ten thousand. The potential is minus 0.320 volt at equal numbers and changes by 30.8 millivolts for each factor of ten. More negative is at the top. Three marks: NADPH, 42 full ones for each empty one, minus 0.370 volt; the mitochondrion, ten empty ones for each full one, minus 0.289 volt; the cytosol, 1000 empty ones for each full one, minus 0.228 volt."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-empty-and-full", "source": "figs/B2/b2-04-empty-and-full.py", "function": "draw", "labels": ["fig:nad-empty-full"], "sha256": "02b072fbedb5b0709b8e308bdbe34f00c41ea9d274d69647da0ee9c7b3624182", "kind": "graph", "alt": "A straight line on a scale of powers of ten for empty to full, from one in a thousand to ten thousand. The potential is minus 0.320 volt at equal numbers and changes by 30.8 millivolts for each factor of ten. More negative is at the top. Three marks: NADPH, 42 full ones for each empty one, minus 0.370 volt; the mitochondrion, ten empty ones for each full one, minus 0.289 volt; the cytosol, 1000 empty ones for each full one, minus 0.228 volt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

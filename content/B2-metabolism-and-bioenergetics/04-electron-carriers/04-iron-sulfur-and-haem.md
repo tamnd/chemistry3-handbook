@@ -24,7 +24,7 @@ As with flavins, the protein sets the potential. One protein machine of photosyn
 
 ## Haem, again {#sec:nad-haem}
 
-You know haem from the blood, where it carries $\ce{O2}$. There the iron stays $\ce{Fe^2+}$, and the oxygen sits on it like a bird on a branch. In a **cytochrome** the same kind of ring has another job. The protein closes both sides of the iron, so that no $\ce{O2}$ gets on. What changes is the iron itself:
+You know haem from the blood, where it carries $\ce{O2}$. There the iron stays $\ce{Fe^2+}$, and the oxygen sits on it like a bird on a branch. In a *cytochrome* the same kind of ring has another job. The protein closes both sides of the iron, so that no $\ce{O2}$ gets on. What changes is the iron itself:
 
 $$ \ce{Fe^3+ + e- <=> Fe^2+} . $$ {#eq:nad-haem}
 
@@ -32,13 +32,13 @@ $$ \ce{Fe^3+ + e- <=> Fe^2+} . $$ {#eq:nad-haem}
 One ring, two jobs. Left, the haem of the blood binds $\ce{O2}$ and lets it go. Right, the haem of a cytochrome takes an electron and lets it go.
 :::
 
-**Cytochrome c** is a small protein with one such haem and a potential of +0.25 V [@wikipediacytochromec2026]. It carries *one* electron. Now count: $\ce{O2}$ needs four, to become two molecules of water. So four cytochromes must come, one after the other. What happens to an $\ce{O2}$ that has got only one or two of its four electrons? Chapter 10 has a machine that does not let it go before it has them all.
+*Cytochrome c* is a small protein with one such haem and a potential of +0.25 V [@wikipediacytochromec2026]. It carries *one* electron. Now count: $\ce{O2}$ needs four, to become two molecules of water. So four cytochromes must come, one after the other. What happens to an $\ce{O2}$ that has got only one or two of its four electrons? Chapter 10 has a machine that does not let it go before it has them all.
 
 ## How far can an electron jump? {#sec:nad-how-far}
 
 Between two clusters there is protein, and protein conducts no current. Yet the electron comes across. It is so light that it does not need a path. It can vanish here and turn up there, without ever being in between. This is tunnelling (@sec:pas-tunnel), and it has a price. With each additional ångström it becomes less likely, and after some distance it is hopeless.
 
-For proteins the limit is about **14 Å**, from the edge of one group to the edge of the next one [@martinmatyushov2017; @lienemann2021]. This is less than the thickness of a membrane, and much less than the size of the big enzymes.
+For proteins the limit is about 14 Å, from the edge of one group to the edge of the next one [@martinmatyushov2017; @lienemann2021]. This is less than the thickness of a membrane, and much less than the size of the big enzymes.
 
 *What do you do if the river is too wide for a jump?* You put stones into it. That is what a chain of clusters is.
 
@@ -53,7 +53,7 @@ In Complex I of the breathing chain, electrons go from a flavin over seven clust
 So this is what a cluster can do that NADH cannot. NADH must *travel*, turn round and fit into a pocket. A cluster stays where it is, and only the electron travels. A hydride has to be handed over at 3 Å. An electron jumps 14.
 
 ::: remark rem:nad-not-a-wire (Is it a wire?)
-Not quite. In a wire many electrons move together, and each metal atom shares them with all others. Here one electron sits on one stone at a time, and it needs a stone that is free. It goes where the next potential is lower *for it*, or nearly so. A small climb between two stones is allowed, if a long fall comes after it.
+No. In a wire many electrons move together, and each metal atom shares them with all others. Here one electron sits on one stone at a time, and it needs a stone that is free. It goes where the next potential is lower *for it*, or nearly so. A small climb between two stones is allowed, if a long fall comes after it.
 :::
 
 ::: check chk:nad-one-or-two

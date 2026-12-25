@@ -23,6 +23,8 @@ def main(args):
         return 2
     for line in (HERE / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
         want, name = line.split(maxsplit=1)
+        if "/" not in name:      # a page as it was on the day of the reading, not kept here
+            continue
         assert hashlib.sha256((HERE / name).read_bytes()).hexdigest() == want, name
     text = (HERE / "extract/pairs.csv").read_text(encoding="utf-8")
     assert text == (HERE / "typed-again/pairs.csv").read_text(encoding="utf-8"), "the two typings differ"

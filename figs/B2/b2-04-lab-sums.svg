@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-lab-sums from figs/B2/b2-04-lab-sums.py, function draw; fig:nad-lab-sums -->
-<metadata id="m3-figure">{"name": "b2-04-lab-sums", "source": "figs/B2/b2-04-lab-sums.py", "function": "draw", "labels": ["fig:nad-lab-sums"], "sha256": "644513b5f6e59eab5179ec8262214522389b0382e3551115cd4bd930bf52a0a0", "kind": "graph", "alt": "Pairs of bars for five steps. NADH to ubiquinone: 75.3 from the strip and 75.3 from the table. Ubiquinone to cytochrome c: 35.7 and 34.7. Cytochrome c to oxygen: 109.0 and 110.0. The three in a row: 221.9 and 220.0. NADH to lactate: 25.1 and 25.1 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-lab-sums", "source": "figs/B2/b2-04-lab-sums.py", "function": "draw", "labels": ["fig:nad-lab-sums"], "sha256": "e6ce53c1402d0584c9e64d4535b391ab0b97b671abfebb18cb817f9691c87e4f", "kind": "graph", "alt": "Pairs of bars for five steps. NADH to ubiquinone: 75.3 from the strip and 75.3 from the table. Ubiquinone to cytochrome c: 35.7 and 34.7. Cytochrome c to oxygen: 109.0 and 110.0. The three in a row: 221.9 and 220.0. NADH to lactate: 25.1 and 25.1 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

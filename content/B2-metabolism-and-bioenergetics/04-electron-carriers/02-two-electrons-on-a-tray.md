@@ -6,13 +6,9 @@ title: Two Electrons on a Tray
 
 "Oxidation is loss of electrons." You have known this sentence for years. Now try to see it. Here is lactate, the fuel that a working muscle sends into the blood. It becomes pyruvate:
 
-$$ \ce{CH3-CH(OH)-COO-} \ \ce{->}\ \ce{CH3-CO-COO-} + 2\,\ce{H+} + 2\,\ce{e-} . $$
+$$ \ce{CH3CH(OH)COO- -> CH3COCOO- + 2 H+ + 2 e-} . $$
 
-Two H have left, one from the oxygen atom and one from the carbon atom. Where were the two electrons? They were the *bond* between carbon and its H. If a bare H⁺ left the carbon atom, the pair would stay behind, and nothing would be oxidized. So the H of the carbon atom must take the pair with it. An H with two electrons has its own name.
-
-::: definition def:nad-hydride (Hydride) {lean="none: a definition, with nothing to prove"}
-A **hydride** is a hydrogen with two electrons, $\ce{H-}$: a proton and a pair.
-:::
+Two H have left, one from the oxygen atom and one from the carbon atom. Where were the two electrons? They were the *bond* between carbon and its H. If a bare H⁺ left the carbon atom, the pair would stay behind, and nothing would be oxidized. So the H of the carbon atom must take the pair with it. An H with two electrons has its own name. It is a *hydride*, $\ce{H-}$: a proton and a pair (@def:hyd-hydride).
 
 The other H leaves the oxygen atom without electrons, as an H⁺. The two H of this reaction look the same on paper, and they are as different as a full purse and an empty one (@fig:nad-what-moves).
 
@@ -24,7 +20,7 @@ Does a hydride swim through the cell? No! A free $\ce{H-}$ would tear an H⁺ fr
 
 ## The ring that takes it {#sec:nad-ring-that-takes}
 
-The taker is **NAD⁺**, nicotinamide adenine dinucleotide. The long name is a parts list: two nucleotides, hung together at their phosphates. One of them has adenine as its base. The other one has nicotinamide, a ring of five carbon atoms and one nitrogen atom, and this ring does all the work. The rest is a handle by which enzymes hold it.
+The taker is *NAD⁺*, nicotinamide adenine dinucleotide. The long name is a parts list: two nucleotides, hung together at their phosphates. One of them has adenine as its base. The other one has nicotinamide, a ring of five carbon atoms and one nitrogen atom, and this ring does all the work. The rest is a handle by which enzymes hold it.
 
 ::: definition def:nad-electron-carrier (Electron carrier) {lean="none: a definition, with nothing to prove"}
 An **electron carrier** is a molecule that takes electrons from one substance and gives them to another one, and comes out as it went in. **NADH** is the full form of the carrier NAD⁺: it has one hydride more.
@@ -44,7 +40,7 @@ $$ \ce{NAD+ + H+ + 2 e- <=> NADH}, \qquad E^{\circ\prime} = -0.320\ \mathrm{V} .
 
 And with lactate it is
 
-$$ \ce{lactate + NAD+ <=> pyruvate + NADH + H+} . $$ {#eq:nad-lactate}
+$$ \text{lactate} + \ce{NAD+} \rightleftharpoons \text{pyruvate} + \ce{NADH} + \ce{H+} . $$ {#eq:nad-lactate}
 
 Count for yourself. Two H left the lactate. *One* of them is on the carrier now, and the other one is an H⁺ in the water. *Two* electrons left the lactate, and *both* are on the carrier. Whoever writes "NAD⁺ + 2 H" loses sight of the thing that the chapter is about.
 
@@ -62,7 +58,7 @@ The long handle lies stretched out in a groove, almost 2 nm from end to end. Onl
 
 An electron has no colour. How do you see it leave?
 
-The ring helps. NAD⁺ and NADH both take up ultraviolet light at 260 nm, because of the adenine. But only NADH has a second band, with its top at 340 nm [@wikipedianad2026; @blacker2016]. The eye sees nothing of this, and an instrument sees it very well.
+The ring helps. NAD⁺ and NADH both take up ultraviolet light at 260 nm, because of the adenine. But only NADH has a second band, with its top at 340 nm [@wikipedianad2026; @blacker2016]. The eye sees nothing of this, and an instrument sees it well.
 
 ::: figure fig:nad-light-340 {fig=b2-04-light-at-340 width=1}
 The band of NADH at 340 nm. NAD⁺ takes up nothing here. A model curve, drawn from three measured numbers: the top at 340 nm, the width of 60 nm at half height [@blacker2016], and the coefficient of 6220 L/(mol cm) [@wikipedianad2026].
@@ -93,6 +89,8 @@ What equilibrium constant does the ladder give for pyruvate and NADH at 37 °C, 
 *Solution.* The step from −0.32 V to −0.19 V is 0.13 V, and
 $$ \Delta G^{\circ\prime} = -2 \times 96.485 \times 0.13 = -25.1\ \mathrm{kJ/mol}. $$
 With $RT$ = 2.579 kJ/mol at 37 °C,
+
+<!-- chb:allow N007 the potentials are printed in the line before, from the data set of the ladder -->
 $$ K' = \frac{[\text{lactate}][\text{NAD}^+]}{[\text{pyruvate}][\text{NADH}]} = e^{25.1/2.579} = 1.7 \times 10^{4}. $$
 
 *Check.* A measured value for the opposite direction, at pH 7.2, is $1.85 \times 10^{-4}$ [@wilson2021homeostasis]. That reaction makes an H⁺. At pH 7.0 there is $10^{0.2} = 1.58$ times more H⁺, so there the constant is smaller, $1.17 \times 10^{-4}$. Turned around, this is $8.6 \times 10^{3}$. As a step on the ladder it is 0.121 V, and the ladder said 0.13 V. They differ by 0.009 V. The table has only two digits after the point, so more agreement would be luck.
@@ -125,5 +123,5 @@ The number of trays in a cell is small. The number of electrons in a day is not.
 :::
 
 ::: figure fig:nad-check-count {fig=b2-04-check-count-electrons width=1}
-For @chk:nad-count-electrons. The sign ? stands for a number of carriers.
+For @chk:nad-count-electrons. The sign ? stands for how many carriers there are.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-three-views-340 from figs/B2/b2-04-three-views-340.py, function draw; fig:nad-three-views -->
-<metadata id="m3-figure">{"name": "b2-04-three-views-340", "source": "figs/B2/b2-04-three-views-340.py", "function": "draw", "labels": ["fig:nad-three-views"], "sha256": "957783044ef8605792f6eaa81aeb98c67f68f22597ff245cd5ede459e7507dc7", "kind": "three-views", "alt": "Three panels. What you see: a clear box of liquid with a ray through it, and a screen on which a line falls. What the particles do: the ring of NADH with a hydrogen and a blue pair of electrons, and an arrow to the middle carbon atom of pyruvate. What we write: pyruvate plus NADH plus a hydrogen ion give lactate plus NAD plus."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-three-views-340", "source": "figs/B2/b2-04-three-views-340.py", "function": "draw", "labels": ["fig:nad-three-views"], "sha256": "ca944cf716796f47bba7654217077534fd3bebfae7e85ee78a9c1602a03d80e8", "kind": "three-views", "alt": "Three panels. What you see: a clear box of liquid with a ray through it, and a screen on which a line falls. What the particles do: the ring of NADH with a hydrogen and a blue pair of electrons, and an arrow to the middle carbon atom of pyruvate. What we write: pyruvate plus NADH plus a hydrogen ion give lactate plus NAD plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

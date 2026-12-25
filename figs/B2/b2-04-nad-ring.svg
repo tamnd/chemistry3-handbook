@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure b2-04-nad-ring from figs/B2/b2-04-nad-ring.py, function draw; fig:nad-ring -->
-<metadata id="m3-figure">{"name": "b2-04-nad-ring", "source": "figs/B2/b2-04-nad-ring.py", "function": "draw", "labels": ["fig:nad-ring"], "sha256": "7bedb356f39b75f2f0c0c9ec64f960dd487e8728c1820c921c92de39af67f939", "kind": "structure", "alt": "Two rings side by side, each with R on the nitrogen atom at the bottom and a group C=O with NH2 at the left. Left, NAD plus: a plus at the nitrogen atom, three double bonds, and one hydrogen at the carbon atom at the top. Right, NADH: no charge, two double bonds, and two hydrogen atoms at the carbon atom at the top, one of them blue. An arrow with a hydride leads from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-nad-ring", "source": "figs/B2/b2-04-nad-ring.py", "function": "draw", "labels": ["fig:nad-ring"], "sha256": "468a1f0191128976afc4bd1c0bcbed8162a3d2ef0ad46e353d007abd217db516", "kind": "structure", "alt": "Two rings side by side, each with R on the nitrogen atom at the bottom and a group C=O with NH2 at the left. Left, NAD plus: a plus at the nitrogen atom, three double bonds, and one hydrogen at the carbon atom at the top. Right, NADH: no charge, two double bonds, and two hydrogen atoms at the carbon atom at the top, one of them blue. An arrow with a hydride leads from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

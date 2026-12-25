@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-04-two-trays from figs/B2/b2-04-two-trays.py, function draw; fig:nad-two-trays -->
-<metadata id="m3-figure">{"name": "b2-04-two-trays", "source": "figs/B2/b2-04-two-trays.py", "function": "draw", "labels": ["fig:nad-two-trays"], "sha256": "9fc7ee0fa154a6736cf3e371bde65a5a90f60eb8ac88ed0d5033b3f60b2e0bdd", "kind": "drawing", "alt": "Two rows of building blocks. Each row: a hexagon, the working ring, on a pentagon, a sugar; two purple discs, the phosphates; another pentagon, a sugar, with two joined rings on it, adenine. In the lower row, NADP plus, one more purple disc hangs below the second sugar."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-two-trays", "source": "figs/B2/b2-04-two-trays.py", "function": "draw", "labels": ["fig:nad-two-trays"], "sha256": "d658039332256539d9f71575f53fd3f3df1a96c5559dcf4c98795b275498df05", "kind": "drawing", "alt": "Two rows of building blocks. Each row: a hexagon, the working ring, on a pentagon, a sugar; two purple discs, the phosphates; another pentagon, a sugar, with two joined rings on it, adenine. In the lower row, NADP plus, one more purple disc hangs below the second sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

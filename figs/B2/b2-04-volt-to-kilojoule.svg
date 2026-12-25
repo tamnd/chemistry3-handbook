@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-volt-to-kilojoule from figs/B2/b2-04-volt-to-kilojoule.py, function draw; fig:nad-volt-to-kilojoule -->
-<metadata id="m3-figure">{"name": "b2-04-volt-to-kilojoule", "source": "figs/B2/b2-04-volt-to-kilojoule.py", "function": "draw", "labels": ["fig:nad-volt-to-kilojoule"], "sha256": "24fbeef36d13a42796f7c625dac1524cb4f48755ea4abc5541e0972510ad3bed", "kind": "graph", "alt": "Two straight lines from zero: one for two electrons, 193 kilojoules per mole for one volt, and a flatter one for one electron. On the line for two electrons are three marks: from NADH to pyruvate, 0.13 volt and 25; from succinate to oxygen, 0.79 volt and 152; from NADH to oxygen, 1.14 volts and 220."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-volt-to-kilojoule", "source": "figs/B2/b2-04-volt-to-kilojoule.py", "function": "draw", "labels": ["fig:nad-volt-to-kilojoule"], "sha256": "3663ba8a93b96929e7d1fdb0dd33d72c5619b3bfe916aeb8a09818a31665f181", "kind": "graph", "alt": "Two straight lines from zero: one for two electrons, 193 kilojoules per mole for one volt, and a flatter one for one electron. On the line for two electrons are three marks: from NADH to pyruvate, 0.13 volt and 25; from succinate to oxygen, 0.79 volt and 152; from NADH to oxygen, 1.14 volts and 220."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

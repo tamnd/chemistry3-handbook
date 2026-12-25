@@ -16,17 +16,17 @@ Many people stumble here, because things usually fall from high to low. The reas
 The ladder of this volume at pH 7 and 25 °C, drawn to scale. Beside each rung stand the empty form and the full form. An electron falls from a rung to any rung below it. Data: the half reactions of our data set [@wikipediahalfreactions2026; @sarewicz2021; @wikipediacytochromec2026].
 :::
 
-At the top sits a pair that hardly any carrier can fill. Near the top are the carriers of this chapter, NADH and NADPH. In the middle are the fuels and what becomes of them. At the bottom, all alone, is oxygen. Look at the empty space above it. No other substance of the table comes near to oxygen, and all that breathes lives from this gap.
+At the top sits a pair that hardly any carrier can fill. Near the top are the carriers of this chapter, NADH and NADPH. In the middle are the fuels and what becomes of them. At the bottom, far below all others, is oxygen. Look at the empty space above it. No other substance of the table comes near to oxygen, and all that breathes lives from this gap.
 
 ::: remark rem:nad-small-stroke (The small stroke)
-Tables for chemists hold for 1 mol/L of H⁺, that is, for pH 0. No cell lives there. So biochemists write $E^{\circ\prime}$, with a stroke, for the potential at **pH 7**, with all other substances in their standard states. For many pairs this makes a large difference. Hydrogen itself has 0 V at pH 0 and −0.41 V at pH 7, and oxygen goes from +1.23 V to +0.82 V. Both move by the same 0.41 V (@law:pou-water-lines). Never take one number from each table.
+Tables for chemists hold for 1 mol/L of H⁺, that is, for pH 0. No cell lives there. So biochemists write $E^{\circ\prime}$, with a stroke, for the potential at *pH 7*, with all other substances in their standard states. For many pairs this makes a large difference. Hydrogen itself has 0 V at pH 0 and −0.41 V at pH 7, and oxygen goes from +1.23 V to +0.82 V. Both move by the same 0.41 V (@law:pou-water-lines). Never take one number from each table.
 :::
 
 ## What is a step worth? {#sec:nad-worth-of-a-step}
 
 Now from volts to energy. It is the same sum as with the battery. A charge falls through a voltage, and the energy is the product. For one mole of a reaction in which $n$ electrons change hands, the charge is $nF$.
 
-::: law law:nad-volts-to-kilojoules (From volts to kilojoules) {evidence=ex:nad-lactate lean="none: a law of nature, recalled from Volume P7"}
+::: law law:nad-volts-to-kilojoules (From volts to kilojoules) {evidence=lab:ent-one-cell-many-temperatures lean="none: a law of nature, recalled from Volume P7"}
 If $n$ electrons go from a pair with the potential $E^{\circ\prime}_1$ to a pair with the potential $E^{\circ\prime}_2$, the reaction has
 $$ \Delta G^{\circ\prime} = -nF\,\Delta E^{\circ\prime}, \qquad \Delta E^{\circ\prime} = E^{\circ\prime}_2 - E^{\circ\prime}_1 , $$ {#eq:nad-volts-to-kilojoules}
 with $F$ = 96.485 kJ/(V mol). The taker comes first in the difference, and the giver is subtracted.
@@ -48,7 +48,7 @@ In a cell, ATP costs about 50 kJ/mol (Chapter 2). Four of them cost 200, and 20 
 *Check.* The reaction is $\ce{NADH + H+ + 1/2 O2 -> NAD+ + H2O}$. Half a molecule of $\ce{O2}$ takes two electrons, so the count agrees. And the number is a ceiling. No machine gets everything, and Chapter 11 will find about two and a half ATP.
 :::
 
-So the answer to the question at the beginning is "about four, at the very best". Did you write "one or two"? Then you may have had the real cell in mind. Did you write "about ten"? Look at the price of an ATP again.
+So the answer to the question at the beginning is "about four, at the best". Did you write "one or two"? Then you may have had the real cell in mind. Did you write "about ten"? Look at the price of an ATP again.
 
 Now you can also see *why there are steps*. No reaction makes four ATP at one blow. If the two electrons fell in one jump, a machine that makes one ATP would catch 50 of the 220 kJ, and the rest would be heat. That is a flame. A stairway with several landings gives you several chances to catch something.
 

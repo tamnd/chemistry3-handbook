@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-04-light-at-340 from figs/B2/b2-04-light-at-340.py, function draw; fig:nad-light-340 -->
-<metadata id="m3-figure">{"name": "b2-04-light-at-340", "source": "figs/B2/b2-04-light-at-340.py", "function": "draw", "labels": ["fig:nad-light-340"], "sha256": "7661e3a91527523761760a3e005e91997db9e889cb3428e561e9e1d7a7a0c650", "kind": "spectrum", "alt": "The coefficient of absorption against the wavelength from 290 to 420 nanometres. NADH has a round band with its top at 340 nanometres and 6220. Half of the height is 60 nanometres wide, from 310 to 370. The line of NAD plus runs along the bottom. To the right of 400 nanometres the eye can see."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-light-at-340", "source": "figs/B2/b2-04-light-at-340.py", "function": "draw", "labels": ["fig:nad-light-340"], "sha256": "5595be6299de52f0906330f5f0f29c5fc5a2065205c40194a975cf540d85adef", "kind": "spectrum", "alt": "The coefficient of absorption against the wavelength from 290 to 420 nanometres. NADH has a round band with its top at 340 nanometres and 6220. Half of the height is 60 nanometres wide, from 310 to 370. The line of NAD plus runs along the bottom. To the right of 400 nanometres the eye can see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

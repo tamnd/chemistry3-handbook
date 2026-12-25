@@ -17,7 +17,7 @@ Can a ruler do the arithmetic of life? The ladder of this chapter is a picture w
 - **Small parts:** no child under six and no animal is in the room until all is put away. Paper does not go into the mouth.
 - **Count before and after.** There are three strips. Pick up the cuttings from the floor, because paper slips under a foot.
 - **Food:** nobody eats or drinks at this table during the lab. Safety glasses are not needed, for nothing is heated and nothing splashes.
-- **Afterwards:** the strips can stay in this book as a sign for the page. Everything else goes to the waste paper.
+- **Afterwards:** the strips can stay in this book as a sign for the page. Throw away everything else, with the waste paper.
 
 :::
 
@@ -29,10 +29,10 @@ The line with ten pairs, and the three strips below it. One centimetre is a tent
 
 1. **Draw the line.** Take the long side of a sheet. Draw a line of 15 cm. Its left end is −0.60 V and its right end is +0.90 V. Make a mark at each centimetre, and write the volts beside every second one.
 2. **Set the ten pairs.** Put a thin stroke at −0.58 (acetate), −0.41 (hydrogen), −0.32 (NADH), −0.22 (FAD, an example), −0.19 (lactate), −0.17 (malate), +0.03 (succinate), +0.07 (ubiquinone), +0.25 (cytochrome c) and +0.82 (oxygen). Half a millimetre counts!
-3. **Measure five steps** on your own drawing, to half a millimetre: NADH to ubiquinone, ubiquinone to cytochrome c, cytochrome c to oxygen, succinate to ubiquinone, and NADH to lactate. Do not compute them.
+3. **Measure five steps.** Use your own drawing, and read to half a millimetre: NADH to ubiquinone, ubiquinone to cytochrome c, cytochrome c to oxygen, succinate to ubiquinone, and NADH to lactate. Do not compute them.
 4. **Cut three strips,** 2 cm wide. Their lengths are the first three steps. Write on each strip from where to where it goes.
-5. **Lay them end to end** beside the ruler, and measure the whole row.
-6. **Measure once more** on the drawing, straight from NADH to oxygen.
+5. **Lay them end to end.** Put the ruler beside them, and measure the whole row.
+6. **Measure once more.** This time go straight from NADH to oxygen on the drawing.
 7. **Put all away,** and count the strips.
 
 ::::

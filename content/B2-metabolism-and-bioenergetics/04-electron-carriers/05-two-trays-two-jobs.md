@@ -4,7 +4,7 @@ title: Two Trays, Two Jobs
 
 ## One phosphate apart {#sec:nad-one-phosphate}
 
-There is a second carrier with the same ring. Its name is **NADP⁺**, and its full form is NADPH. The P stands for one more phosphate. It hangs far away from the working ring, on the sugar beside the adenine (@fig:nad-two-trays) [@wikipedianadp2026].
+There is a second carrier with the same ring. Its name is *NADP⁺*, and its full form is NADPH. The P stands for one more phosphate. It hangs far away from the working ring, on the sugar beside the adenine (@fig:nad-two-trays) [@wikipedianadp2026].
 
 ::: figure fig:nad-two-trays {fig=b2-04-two-trays width=1}
 NAD⁺ and NADP⁺ as building sets. The working ring at the left is the same. The additional phosphate is at the other end.
@@ -24,7 +24,7 @@ $$ E = E^{\circ\prime} + \frac{RT}{nF}\,\ln\frac{[\text{empty}]}{[\text{full}]} 
 
 If both forms are equally many, the logarithm is zero, and the rung stands where the table has it. With many empty trays, $E$ goes up in number and down in our drawing: such a crowd takes electrons gladly and hardly gives any. With many full trays it is the other way round.
 
-At body temperature and for two electrons, each factor of ten moves the potential by $2.303\,RT/2F$ = **30.8 mV**. For one electron it is twice as much, 61.5 mV. (Strictly, $E^{\circ\prime}$ itself belongs to 25 °C. We use it at 37 °C as well, and with two digits this does no harm.)
+At body temperature and for two electrons, each factor of ten moves the potential by $2.303\,RT/2F$ = 30.8 mV. For one electron it is twice as much, 61.5 mV. (Strictly, $E^{\circ\prime}$ itself belongs to 25 °C. We use it at 37 °C as well, and with two digits this does no harm.)
 
 ::: figure fig:nad-empty-full {fig=b2-04-empty-and-full width=1}
 The real potential of a carrier with $E^{\circ\prime}$ = −0.320 V at 37 °C, from full on the left to empty on the right. One line serves both carriers. The marks are the three crowds of this section.

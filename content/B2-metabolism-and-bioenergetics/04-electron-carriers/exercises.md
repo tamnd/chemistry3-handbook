@@ -34,7 +34,7 @@ Give $\Delta E^{\circ\prime}$ and $\Delta G^{\circ\prime}$ for each. Write the b
 - *(d)* Which of the three would you trust least, if the table can be wrong by 0.02 V?
 :::
 
-::: exercise exr:nad-hydride-arrow {level=1 kind=views}
+::: exercise exr:nad-hydride-arrow {level=1 kind=data views=true}
 **A hydride with its arrows.** An enzyme lets ethanol give its hydride to NAD⁺. Ethanol becomes ethanal, $\ce{CH3CHO}$. Take @fig:nad-what-moves as a model.
 
 - *(a)* Draw ethanol with both H of its second carbon atom, and beside it the ring of NAD⁺. Draw three arrows: from the O−H bond, from a C−H bond, and in the ring.
@@ -86,9 +86,10 @@ For @exr:nad-two-lines. Absorbance at 340 nm against time in two boxes.
 - *(e)* Press electrons into a carbon atom, to build a fat.
 :::
 
-::: exercise exr:nad-close-the-books {level=2 kind=views}
+::: exercise exr:nad-close-the-books {level=2 kind=data views=true}
 **Close the books.** In somebody's notes stands
 
+<!-- chb:allow Q002 the reader finds what is missing -->
 $$ \ce{CH3CHO + H2O -> CH3COO- + H+} . $$
 
 - *(a)* Count the C, H and O atoms and the charge on both sides. What is missing?
@@ -101,7 +102,7 @@ $$ \ce{CH3CHO + H2O -> CH3COO- + H+} . $$
 **Where does X stand?** X is a carrier that we have invented. Its full form is $\ce{XH2}$, and it gives two electrons. A laboratory measured two balances at 25 °C and pH 7, each with a neighbour on the ladder (@fig:nad-missing-rung):
 
 $$ \ce{XH2 + NAD+ <=> X + NADH + H+}, \qquad K' = 2.0 \times 10^{-3} ; $$
-$$ \ce{XH2 + pyruvate <=> X + lactate}, \qquad K' = 60 . $$
+$$ \ce{XH2} + \text{pyruvate} \rightleftharpoons \ce{X} + \text{lactate}, \qquad K' = 60 . $$
 
 - *(a)* Compute the potential of X from the first balance.
 - *(b)* Compute it from the second one.

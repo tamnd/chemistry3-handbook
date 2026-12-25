@@ -13,7 +13,7 @@ H = 3.6
 def draw(c):
     page(c, FULL, H)
     m = molecules.mechanism("mechanisms/nad-model-and-lactate.yaml")
-    for k, y, (a, b) in ((1, 6.0, (14, 11)), (2, 2.2, (4, 11))):
+    for k, y, (a, b) in ((1, 6.45, (14, 11)), (2, 2.95, (4, 11))):
         d, at = state(c, m, k, 1.6, y, bond=0.8)
         p, q = np.asarray(at(a)), np.asarray(at(b))
         c.segment(tuple(p), tuple(p + 0.75 * (q - p)), color=ELECTRON, width=2.8)
@@ -23,4 +23,4 @@ def draw(c):
         for n, words, dy in ((1, r"$\mathrm{NAD^+}$" if k == 1 else "NADH", -1.35), (13, "lactate" if k == 1 else "pyruvate", -0.42)):
             w = np.asarray(at(n))
             say(c, w[0], w[1] + dy, words, color="mutedtext")
-    c.arrow((0.3, 2.6), (1.3, 2.6), width=1.0)
+    c.arrow((0.3, 3.1), (1.3, 3.1), width=1.0)

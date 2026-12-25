@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-04-haem-electron from figs/B2/b2-04-haem-electron.py, function draw; fig:nad-haem -->
-<metadata id="m3-figure">{"name": "b2-04-haem-electron", "source": "figs/B2/b2-04-haem-electron.py", "function": "draw", "labels": ["fig:nad-haem"], "sha256": "57fb1f7fd8ce6772485819b8a43a662730a8da2f41c85e9fc5dee0f03b0d1b92", "kind": "drawing", "alt": "Two flat rings seen from the side, each with an orange iron atom in its middle and a line to the protein below. Left, two red balls, a molecule of oxygen, sit on the iron, which stays Fe two plus. A double arrow shows that they come and go. Right, a line to the protein also goes up from the iron, so both sides are closed. A blue dot comes and goes, and the iron changes between Fe three plus and Fe two plus."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-haem-electron", "source": "figs/B2/b2-04-haem-electron.py", "function": "draw", "labels": ["fig:nad-haem"], "sha256": "b14895abc31d0154ab9c7924c9baa13651553cb9c571f240538a6d40422cef42", "kind": "drawing", "alt": "Two flat rings seen from the side, each with an orange iron atom in its middle and a line to the protein below. Left, two red balls, a molecule of oxygen, sit on the iron, which stays Fe two plus. A double arrow shows that they come and go. Right, a line to the protein also goes up from the iron, so both sides are closed. A blue dot comes and goes, and the iron changes between Fe three plus and Fe two plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

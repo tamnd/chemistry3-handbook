@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.63pt" height="254.74pt" viewBox="0 0 372.63 254.74">
 <!-- figure b2-04-ladder from figs/B2/b2-04-ladder.py, function draw; fig:nad-ladder -->
-<metadata id="m3-figure">{"name": "b2-04-ladder", "source": "figs/B2/b2-04-ladder.py", "function": "draw", "labels": ["fig:nad-ladder"], "sha256": "bb9f5604e96bfb08e8e2ded62425a8787cb331a09d13d23f085389a87e03551f", "kind": "graph", "alt": "An upright scale from minus 0.6 volt at the top to plus 0.9 volt at the bottom. Twelve pairs stand at their potentials, each with its empty form at the left and its full form at the right: acetate at the top, then hydrogen, NAD and NADP together, FAD, lactate, malate, succinate, ubiquinone, cytochrome c, hydrogen peroxide, and oxygen at the bottom. A blue arrow falls from NADH to oxygen, 1.14 volts."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-ladder", "source": "figs/B2/b2-04-ladder.py", "function": "draw", "labels": ["fig:nad-ladder"], "sha256": "17dbcab6d465dbd5a66b31f9a28d98e00c3c878f34f060d5c9a71686ff2f9f90", "kind": "graph", "alt": "An upright scale from minus 0.6 volt at the top to plus 0.9 volt at the bottom. Twelve pairs stand at their potentials, each with its empty form at the left and its full form at the right: acetate at the top, then hydrogen, NAD and NADP together, FAD, lactate, malate, succinate, ubiquinone, cytochrome c, hydrogen peroxide, and oxygen at the bottom. A blue arrow falls from NADH to oxygen, 1.14 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

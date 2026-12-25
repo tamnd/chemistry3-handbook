@@ -154,9 +154,15 @@ where Fe stands for the haem of a cytochrome c. It needs two of them.
 
 ## An evening each
 
-::: solution exr:nad-fifty-nine
-*Hint.* The H⁺ stand on the side of the empty form, to the power $m$.
+::: hint exr:nad-fifty-nine
+The H⁺ stand on the side of the empty form, to the power $m$.
+:::
 
+::: answer exr:nad-fifty-nine
+(c) −0.41 V for both. (d) −0.113 V.
+:::
+
+::: solution exr:nad-fifty-nine
 (a) $E = E^\circ + \dfrac{RT}{nF}\ln\dfrac{[\mathrm{A}][\mathrm{H^+}]^m}{[\mathrm{AH}_m]}$.
 
 (b) With equal amounts the fraction is $[\mathrm{H^+}]^m$. Then $\ln[\mathrm{H^+}]^m = -2.303\,m\,\mathrm{pH}$, and the law follows. At 25 °C, $2.303\,RT/F$ = 59.2 mV.
@@ -166,9 +172,15 @@ where Fe stands for the haem of a cytochrome c. It needs two of them.
 (d) Here $m/n = 1/2$, and the pair stands $7 \times 0.0296 = 0.207$ V higher in number at pH 0, at −0.113 V. No cell has pH 0, and the enzymes would not survive it.
 :::
 
-::: solution exr:nad-steps-add
-*Hint.* Put everything into kilojoules first, and go back to volts at the very end.
+::: hint exr:nad-steps-add
+Put everything into kilojoules first, and go back to volts at the end.
+:::
 
+::: answer exr:nad-steps-add
+(b) +0.25 V. (c) −0.20 V in both cases, and they behave in opposite ways.
+:::
+
+::: solution exr:nad-steps-add
 (a) $-nF(E_2 - E_1) - nF(E_3 - E_2) = -nF(E_3 - E_1)$. The middle falls out. If $n$ is the same everywhere, you can divide by $-nF$, and the volts add as well.
 
 (b) In units of $F$ the first electron is worth $1 \times 0.40$ and the second one $1 \times 0.10$. Together this is 0.50 for *two* electrons, so $E = 0.50/2 = +0.25$ V. The rule: $n_1 E_1 + n_2 E_2 = (n_1 + n_2)\,E$. Potentials do not add here. They have a mean, and each counts with its electrons.
@@ -176,9 +188,15 @@ where Fe stands for the haem of a cytochrome c. It needs two of them.
 (c) −0.20 V in both cases. In the first one the first electron is welcome and the second one less so. So the state with one electron is stable, and you find many of them. In the second case the second electron is *more* welcome than the first. Whoever has one gets another one soon, and two halves become one full and one empty. You find hardly any.
 :::
 
-::: solution exr:nad-eight-atp
-*Hint.* Each number of the sentence is one question. Take them one by one.
+::: hint exr:nad-eight-atp
+Each number of the sentence is one question. Take them one by one.
+:::
 
+::: answer exr:nad-eight-atp
+(a) Yes. (b) 27.5 kJ/mol. (c) About 12,000. (d) No.
+:::
+
+::: solution exr:nad-eight-atp
 (a) $1.14 \times 2 \times 96.485 = 220$, that is right. $8 \times 20 = 160$, and this is less than 220. The arithmetic holds.
 
 (b) $220/8 = 27.5$ kJ/mol.
@@ -188,9 +206,15 @@ where Fe stands for the haem of a cytochrome c. It needs two of them.
 (d) No. For each ATP this cell has twelve thousand ADP. It is as good as dead. ATP is cheap there because it can do hardly anything. In a living cell it costs about 50 kJ/mol, and then 220 pay for four at most. The sentence has made a mistake that is common: it asked for the price and forgot to ask what one gets for it.
 :::
 
-::: solution exr:nad-hop
-*Hint.* Between two partners with $k$ clusters there are $k + 1$ gaps.
+::: hint exr:nad-hop
+Between two partners with $k$ clusters there are $k + 1$ gaps.
+:::
 
+::: answer exr:nad-hop
+(a) 4. (b) 1000 times. (c) 93 percent. (d) Yes.
+:::
+
+::: solution exr:nad-hop
 (a) $14\,(k + 1) + 5k \geq 90$ gives $19k \geq 76$ and $k = 4$. Four stones reach exactly, with no reserve. A builder would take five.
 
 (b) Six ångströms are three factors of ten. The hop is 1000 times slower.
