@@ -1,0 +1,11 @@
+key: wikipediaanalyticalbalance2026
+type: web
+title: "Analytical balance"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Analytical_balance
+accessed: 2026-12-24
+open: true
+note: "A balance that holds its pan up with a current, and why it is set again in another place."
+uses:
+  A3/01: "The balance of a laboratory and the pull of the Earth."
