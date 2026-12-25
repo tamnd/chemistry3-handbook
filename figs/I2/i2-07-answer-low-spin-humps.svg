@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.26pt" height="176.47pt" viewBox="0 0 369.26 176.47">
-<!-- figure i2-07-answer-low-spin-humps from figs/I2/i2-07-answer-low-spin-humps.py, function answer_low_spin; no label -->
-<metadata id="m3-figure">{"name": "i2-07-answer-low-spin-humps", "source": "figs/I2/i2-07-answer-low-spin-humps.py", "function": "answer_low_spin", "labels": [], "sha256": "91a1c59e2d74b1f6153f8a5e7fe5382e82554ad0557c2f29dee898d2c2dee782", "kind": "graph", "alt": "The stabilization in gaps against the number of d electrons. High spin has two humps: 0, 0.4, 0.8, 1.2, 0.6, 0, 0.4, 0.8, 1.2, 0.6, 0. Low spin has one tall hump: 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 1.8, 1.2, 0.6, 0, with its top at 6."}</metadata>
+<!-- figure i2-07-answer-low-spin-humps from figs/I2/i2-07-answer-low-spin-humps.py, function answer_low_spin; fig:hmp-answer-low-spin -->
+<metadata id="m3-figure">{"name": "i2-07-answer-low-spin-humps", "source": "figs/I2/i2-07-answer-low-spin-humps.py", "function": "answer_low_spin", "labels": ["fig:hmp-answer-low-spin"], "sha256": "6fd6c27ae94ae45fb6bb130c009b3a83bb0354addc44121bc170bd6edcaa17d0", "kind": "graph", "alt": "The stabilization in gaps against the number of d electrons. High spin has two humps: 0, 0.4, 0.8, 1.2, 0.6, 0, 0.4, 0.8, 1.2, 0.6, 0. Low spin has one tall hump: 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 1.8, 1.2, 0.6, 0, with its top at 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

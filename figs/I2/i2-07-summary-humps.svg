@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.16pt" height="212.47pt" viewBox="0 0 364.16 212.47">
-<!-- figure i2-07-summary-humps from figs/I2/i2-07-summary-humps.py, function summary_humps; no label -->
-<metadata id="m3-figure">{"name": "i2-07-summary-humps", "source": "figs/I2/i2-07-summary-humps.py", "function": "summary_humps", "labels": [], "sha256": "9d2595ee1c4496ae3de43d39d0e457a43d43b4860f7d760cc6f7aa3ca9decbd4", "kind": "drawing", "alt": "A table of the d electrons with high spin. 0, 5 and 10: stabilization 0, on the line, no gain in either hole. 1 and 6: 0.4. 2 and 7: 0.8. 3 and 8: 1.2, top of a hump, the hole with six. 4 and 9: 0.6, two neighbours go away."}</metadata>
+<!-- figure i2-07-summary-humps from figs/I2/i2-07-summary-humps.py, function summary_humps; fig:hmp-summary -->
+<metadata id="m3-figure">{"name": "i2-07-summary-humps", "source": "figs/I2/i2-07-summary-humps.py", "function": "summary_humps", "labels": ["fig:hmp-summary"], "sha256": "01bf8c6212067016e9358944410d95c65e940e918e61e1c21e9d5e2dc2534121", "kind": "drawing", "alt": "A table of the d electrons with high spin. 0, 5 and 10: stabilization 0, on the line, no gain in either hole. 1 and 6: 0.4. 2 and 7: 0.8. 3 and 8: 1.2, top of a hump, the hole with six. 4 and 9: 0.6, two neighbours go away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
-<!-- figure i2-07-price-of-the-wrong-hole from figs/I2/i2-07-price-of-the-wrong-hole.py, function price_of_the_wrong_hole; no label -->
-<metadata id="m3-figure">{"name": "i2-07-price-of-the-wrong-hole", "source": "figs/I2/i2-07-price-of-the-wrong-hole.py", "function": "price_of_the_wrong_hole", "labels": [], "sha256": "50198c35892a867e0dabb2dde15ac6e4c707009daacb87f6a0713edd6fc07601", "kind": "graph", "alt": "Bars for 0 to 10 d electrons, the stabilization with six neighbours minus the one with four, in gaps of the octahedron: 0, 0.13, 0.27, 0.84, 0.42, 0, 0.13, 0.27, 0.84, 0.42, 0. Three and eight stand out."}</metadata>
+<!-- figure i2-07-price-of-the-wrong-hole from figs/I2/i2-07-price-of-the-wrong-hole.py, function price_of_the_wrong_hole; fig:hmp-preference -->
+<metadata id="m3-figure">{"name": "i2-07-price-of-the-wrong-hole", "source": "figs/I2/i2-07-price-of-the-wrong-hole.py", "function": "price_of_the_wrong_hole", "labels": ["fig:hmp-preference"], "sha256": "dd39fdc188a956ebb1eacb9b695638c79e0b25ef5db36d254402e932eb081bd4", "kind": "graph", "alt": "Bars for 0 to 10 d electrons, the stabilization with six neighbours minus the one with four, in gaps of the octahedron: 0, 0.13, 0.27, 0.84, 0.42, 0, 0.13, 0.27, 0.84, 0.42, 0. Three and eight stand out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

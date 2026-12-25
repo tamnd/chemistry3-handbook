@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure i2-07-opening-pencil-line from figs/I2/i2-07-opening-pencil-line.py, function opening_pencil_line; no label -->
-<metadata id="m3-figure">{"name": "i2-07-opening-pencil-line", "source": "figs/I2/i2-07-opening-pencil-line.py", "function": "opening_pencil_line", "labels": [], "sha256": "f13bff6a6a7a9c6d74432707ef87563d619750642caf387cf32ef86875f75513", "kind": "drawing", "alt": "A sheet of graph paper with eight points above the metals calcium, chromium, manganese, iron, cobalt, nickel, copper and zinc. A pencil has drawn two lines, from calcium to manganese and on to zinc. The points between them lie above the lines and make two humps."}</metadata>
+<!-- figure i2-07-opening-pencil-line from figs/I2/i2-07-opening-pencil-line.py, function opening_pencil_line; fig:hmp-opening -->
+<metadata id="m3-figure">{"name": "i2-07-opening-pencil-line", "source": "figs/I2/i2-07-opening-pencil-line.py", "function": "opening_pencil_line", "labels": ["fig:hmp-opening"], "sha256": "9b7db8ed4023d40b615b4644d3ca762f549eead7a85a293f38d1718f3c62d51e", "kind": "drawing", "alt": "A sheet of graph paper with eight points above the metals calcium, chromium, manganese, iron, cobalt, nickel, copper and zinc. A pencil has drawn two lines, from calcium to manganese and on to zinc. The points between them lie above the lines and make two humps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

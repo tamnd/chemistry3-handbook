@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="190.87pt" viewBox="0 0 361.83 190.87">
-<!-- figure i2-07-foretold-and-read from figs/I2/i2-07-foretold-and-read.py, function foretold_and_read; no label -->
-<metadata id="m3-figure">{"name": "i2-07-foretold-and-read", "source": "figs/I2/i2-07-foretold-and-read.py", "function": "foretold_and_read", "labels": [], "sha256": "0f1b546784ba9bcb2e791e9ec67c28a8be53e1271a1e4f58bfb6a02020cf86e7", "kind": "graph", "alt": "Five pairs of bars in kJ/mol, foretold from the gap and read from the pencil line: chromium 100 and 111, iron 50 and 62, cobalt 89 and 81, nickel 122 and 126, copper 89 and 92."}</metadata>
+<!-- figure i2-07-foretold-and-read from figs/I2/i2-07-foretold-and-read.py, function foretold_and_read; fig:hmp-compare -->
+<metadata id="m3-figure">{"name": "i2-07-foretold-and-read", "source": "figs/I2/i2-07-foretold-and-read.py", "function": "foretold_and_read", "labels": ["fig:hmp-compare"], "sha256": "1e696a2f06c05b8d6c9e0d94a899053b2bdb869b11d58b6af7ed29f38839422f", "kind": "graph", "alt": "Five pairs of bars in kJ/mol, foretold from the gap and read from the pencil line: chromium 100 and 111, iron 50 and 62, cobalt 89 and 81, nickel 122 and 126, copper 89 and 92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

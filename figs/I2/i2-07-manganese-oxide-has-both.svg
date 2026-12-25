@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
-<!-- figure i2-07-manganese-oxide-has-both from figs/I2/i2-07-manganese-oxide-has-both.py, function manganese_oxide_has_both; no label -->
-<metadata id="m3-figure">{"name": "i2-07-manganese-oxide-has-both", "source": "figs/I2/i2-07-manganese-oxide-has-both.py", "function": "manganese_oxide_has_both", "labels": [], "sha256": "ffe543a07914d211fecd4f18bb3252efe1803fabfd8c5b16d80dcc2bed518a9c", "kind": "crystal", "alt": "The two kinds of manganese in the oxide with three manganese and four oxygen. Left, manganese(II) with four oxygen at 204.4 pm. Right, manganese(III) with four oxygen near at 193.2 pm and two far, above and below, at 228.4 pm."}</metadata>
+<!-- figure i2-07-manganese-oxide-has-both from figs/I2/i2-07-manganese-oxide-has-both.py, function manganese_oxide_has_both; fig:hmp-hausmannite -->
+<metadata id="m3-figure">{"name": "i2-07-manganese-oxide-has-both", "source": "figs/I2/i2-07-manganese-oxide-has-both.py", "function": "manganese_oxide_has_both", "labels": ["fig:hmp-hausmannite"], "sha256": "78124642af1ad34f8fa4ba792214b7a09ee818d1ffde71ad358227cd390e0c08", "kind": "crystal", "alt": "The two kinds of manganese in the oxide with three manganese and four oxygen. Left, manganese(II) with four oxygen at 204.4 pm. Right, manganese(III) with four oxygen near at 193.2 pm and two far, above and below, at 228.4 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

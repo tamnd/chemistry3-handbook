@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.45pt" height="183.67pt" viewBox="0 0 365.45 183.67">
-<!-- figure i2-07-stabilization-of-d0-to-d10 from figs/I2/i2-07-stabilization-of-d0-to-d10.py, function stabilization; no label -->
-<metadata id="m3-figure">{"name": "i2-07-stabilization-of-d0-to-d10", "source": "figs/I2/i2-07-stabilization-of-d0-to-d10.py", "function": "stabilization", "labels": [], "sha256": "ffcbbb595345f87d88a328d414c328ccb2266a9c040c93c61d60146a1d6c4bf3", "kind": "graph", "alt": "Bars for 0 to 10 d electrons with six neighbours and high spin: 0, 0.4, 0.8, 1.2, 0.6, 0, 0.4, 0.8, 1.2, 0.6, 0 gaps. The two halves are the same, and the tops stand at 3 and 8."}</metadata>
+<!-- figure i2-07-stabilization-of-d0-to-d10 from figs/I2/i2-07-stabilization-of-d0-to-d10.py, function stabilization; fig:hmp-stabilization -->
+<metadata id="m3-figure">{"name": "i2-07-stabilization-of-d0-to-d10", "source": "figs/I2/i2-07-stabilization-of-d0-to-d10.py", "function": "stabilization", "labels": ["fig:hmp-stabilization"], "sha256": "fa139a76663cca5381dff44d7af02aa57219542c23d0acf1a93a29bc10a61d26", "kind": "graph", "alt": "Bars for 0 to 10 d electrons with six neighbours and high spin: 0, 0.4, 0.8, 1.2, 0.6, 0, 0.4, 0.8, 1.2, 0.6, 0 gaps. The two halves are the same, and the tops stand at 3 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

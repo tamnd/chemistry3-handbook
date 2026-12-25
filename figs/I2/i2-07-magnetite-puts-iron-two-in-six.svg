@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure i2-07-magnetite-puts-iron-two-in-six from figs/I2/i2-07-magnetite-puts-iron-two-in-six.py, function magnetite; no label -->
-<metadata id="m3-figure">{"name": "i2-07-magnetite-puts-iron-two-in-six", "source": "figs/I2/i2-07-magnetite-puts-iron-two-in-six.py", "function": "magnetite", "labels": [], "sha256": "e57cb12a1ee5543953a693f2104d31e0a1d6e4a76d71e9451cf0367fd99f1e60", "kind": "drawing", "alt": "Two ways to fill one small and two large holes with one iron(II) and two iron(III). Normal: iron(II) in the hole with four, both iron(III) in the holes with six, 0.27 gaps in all. Inverse: iron(III) in the hole with four, iron(II) and the other iron(III) in the holes with six, 0.40 gaps in all, with a hook."}</metadata>
+<!-- figure i2-07-magnetite-puts-iron-two-in-six from figs/I2/i2-07-magnetite-puts-iron-two-in-six.py, function magnetite; fig:hmp-magnetite -->
+<metadata id="m3-figure">{"name": "i2-07-magnetite-puts-iron-two-in-six", "source": "figs/I2/i2-07-magnetite-puts-iron-two-in-six.py", "function": "magnetite", "labels": ["fig:hmp-magnetite"], "sha256": "54c6ed921bffdf5a34c318418b12c34f0e95916b814ccbbc5a2f850029800088", "kind": "drawing", "alt": "Two ways to fill one small and two large holes with one iron(II) and two iron(III). Normal: iron(II) in the hole with four, both iron(III) in the holes with six, 0.27 gaps in all. Inverse: iron(III) in the hole with four, iron(II) and the other iron(III) in the holes with six, 0.40 gaps in all, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

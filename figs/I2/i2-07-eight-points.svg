@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure i2-07-eight-points from figs/I2/i2-07-eight-points.py, function eight_points; no label -->
-<metadata id="m3-figure">{"name": "i2-07-eight-points", "source": "figs/I2/i2-07-eight-points.py", "function": "eight_points", "labels": [], "sha256": "4a55a6ca2412093749a17f04a293703a07ff07caa041e67b9e9ea61155fe0033", "kind": "graph", "alt": "A graph of the heat that a two plus ion gives out in water, against the row of metals from calcium with 0 to zinc with 10 d electrons: calcium 2469, chromium 2797, manganese 2740, iron 2841, cobalt 2900, nickel 2984, copper 2989, zinc 2937 kJ/mol. Scandium, titanium and vanadium have no point."}</metadata>
+<!-- figure i2-07-eight-points from figs/I2/i2-07-eight-points.py, function eight_points; fig:hmp-eight -->
+<metadata id="m3-figure">{"name": "i2-07-eight-points", "source": "figs/I2/i2-07-eight-points.py", "function": "eight_points", "labels": ["fig:hmp-eight"], "sha256": "cff7d2288c3fd367f318ce2399383627b2b0b51e38a9fda4c2427ca963ea00e0", "kind": "graph", "alt": "A graph of the heat that a two plus ion gives out in water, against the row of metals from calcium with 0 to zinc with 10 d electrons: calcium 2469, chromium 2797, manganese 2740, iron 2841, cobalt 2900, nickel 2984, copper 2989, zinc 2937 kJ/mol. Scandium, titanium and vanadium have no point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

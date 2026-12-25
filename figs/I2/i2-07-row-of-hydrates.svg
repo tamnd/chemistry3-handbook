@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
-<!-- figure i2-07-row-of-hydrates from figs/I2/i2-07-row-of-hydrates.py, function row_of_hydrates; no label -->
-<metadata id="m3-figure">{"name": "i2-07-row-of-hydrates", "source": "figs/I2/i2-07-row-of-hydrates.py", "function": "row_of_hydrates", "labels": [], "sha256": "feb528a17d32e1e9a31ab053644579ada4146bcaa6b4ebf3115d66d9484edf9a", "kind": "graph", "alt": "Distances from metal to water oxygen in five salts of one family. Manganese 215.0, 219.3, 220.0; iron 208.7, 213.5, 215.5; cobalt 206.4, 210.0, 210.4; nickel 204.0, 206.6, 206.7; copper 196.6, 208.6, 220.0 pm. The bar of copper is four times as long as the one of cobalt or more."}</metadata>
+<!-- figure i2-07-row-of-hydrates from figs/I2/i2-07-row-of-hydrates.py, function row_of_hydrates; fig:hmp-hydrates -->
+<metadata id="m3-figure">{"name": "i2-07-row-of-hydrates", "source": "figs/I2/i2-07-row-of-hydrates.py", "function": "row_of_hydrates", "labels": ["fig:hmp-hydrates"], "sha256": "5baf09cad47d5a6bae13a8b13908189520fa38cf94d413312ce74e0cf9fa5844", "kind": "graph", "alt": "Distances from metal to water oxygen in five salts of one family. Manganese 215.0, 219.3, 220.0; iron 208.7, 213.5, 215.5; cobalt 206.4, 210.0, 210.4; nickel 204.0, 206.6, 206.7; copper 196.6, 208.6, 220.0 pm. The bar of copper is four times as long as the one of cobalt or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

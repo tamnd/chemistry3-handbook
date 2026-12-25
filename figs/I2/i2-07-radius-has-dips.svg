@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i2-07-radius-has-dips from figs/I2/i2-07-radius-has-dips.py, function radius_has_dips; no label -->
-<metadata id="m3-figure">{"name": "i2-07-radius-has-dips", "source": "figs/I2/i2-07-radius-has-dips.py", "function": "radius_has_dips", "labels": [], "sha256": "f6cd1879e6a767e4f648a714732fe3af4937e15f3c64ca660c92bf3015289712", "kind": "graph", "alt": "Radii of two plus ions with six neighbours in pm: calcium 100, titanium 86, vanadium 79, chromium 80, manganese 83, iron 78, cobalt 74.5, nickel 69, copper 73, zinc 74. A broken line joins calcium, manganese and zinc. The other points lie below it, lowest at vanadium and nickel."}</metadata>
+<!-- figure i2-07-radius-has-dips from figs/I2/i2-07-radius-has-dips.py, function radius_has_dips; fig:hmp-radius -->
+<metadata id="m3-figure">{"name": "i2-07-radius-has-dips", "source": "figs/I2/i2-07-radius-has-dips.py", "function": "radius_has_dips", "labels": ["fig:hmp-radius"], "sha256": "8aeaad2b1fa51f630e5198f1b0df7daaed86a7772f741541ef638b57ecd24983", "kind": "graph", "alt": "Radii of two plus ions with six neighbours in pm: calcium 100, titanium 86, vanadium 79, chromium 80, manganese 83, iron 78, cobalt 74.5, nickel 69, copper 73, zinc 74. A broken line joins calcium, manganese and zinc. The other points lie below it, lowest at vanadium and nickel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

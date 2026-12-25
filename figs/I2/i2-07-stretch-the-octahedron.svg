@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.43pt" height="219.67pt" viewBox="0 0 359.43 219.67">
-<!-- figure i2-07-stretch-the-octahedron from figs/I2/i2-07-stretch-the-octahedron.py, function stretch; no label -->
-<metadata id="m3-figure">{"name": "i2-07-stretch-the-octahedron", "source": "figs/I2/i2-07-stretch-the-octahedron.py", "function": "stretch", "labels": [], "sha256": "dbabd35fe17ee70b9c005bdb704fe18553ab1ee5246cc67c6de959d4cc330e3b", "kind": "graph", "alt": "A computed graph. Along the axis the stretch of the two long distances from 0 to 15 percent. The upper two levels start together at 0.6 and come apart, one rises to 1.7 and one falls to minus 0.3. The lower three start at minus 0.4: two fall to minus 0.8, one rises to 0.2."}</metadata>
+<!-- figure i2-07-stretch-the-octahedron from figs/I2/i2-07-stretch-the-octahedron.py, function stretch; fig:hmp-stretch -->
+<metadata id="m3-figure">{"name": "i2-07-stretch-the-octahedron", "source": "figs/I2/i2-07-stretch-the-octahedron.py", "function": "stretch", "labels": ["fig:hmp-stretch"], "sha256": "7be76a0d03f9bde8e401166d63c263ad403bacc15dd3e4449654ffa63158b61f", "kind": "graph", "alt": "A computed graph. Along the axis the stretch of the two long distances from 0 to 15 percent. The upper two levels start together at 0.6 and come apart, one rises to 1.7 and one falls to minus 0.3. The lower three start at minus 0.4: two fall to minus 0.8, one rises to 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

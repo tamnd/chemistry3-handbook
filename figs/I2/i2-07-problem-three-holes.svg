@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
-<!-- figure i2-07-problem-three-holes from figs/I2/i2-07-problem-three-holes.py, function three_holes; no label -->
-<metadata id="m3-figure">{"name": "i2-07-problem-three-holes", "source": "figs/I2/i2-07-problem-three-holes.py", "function": "three_holes", "labels": [], "sha256": "6662f627efa392c0f5ed0379638326c13955c962231d0d49f88dd6521fc84625", "kind": "crystal", "alt": "Three metal ions M with oxygen round them. A: six at 199.3 pm. B: four at 193.2 and two at 228.4 pm, above and below. C: four at 196.0 pm, a tetrahedron pressed flat, with two angles of 122 and four of 103 degrees."}</metadata>
+<!-- figure i2-07-problem-three-holes from figs/I2/i2-07-problem-three-holes.py, function three_holes; fig:hmp-problem-holes -->
+<metadata id="m3-figure">{"name": "i2-07-problem-three-holes", "source": "figs/I2/i2-07-problem-three-holes.py", "function": "three_holes", "labels": ["fig:hmp-problem-holes"], "sha256": "2b8e079063faa76d03ce66c6baa791e0f6e6c10d0f7ab8cf35f50e09ebe8554c", "kind": "crystal", "alt": "Three metal ions M with oxygen round them. A: six at 199.3 pm. B: four at 193.2 and two at 228.4 pm, above and below. C: four at 196.0 pm, a tetrahedron pressed flat, with two angles of 122 and four of 103 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

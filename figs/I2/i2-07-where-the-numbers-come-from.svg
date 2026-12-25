@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="212.47pt" viewBox="0 0 369.88 212.47">
-<!-- figure i2-07-where-the-numbers-come-from from figs/I2/i2-07-where-the-numbers-come-from.py, function where_the_numbers_come_from; no label -->
-<metadata id="m3-figure">{"name": "i2-07-where-the-numbers-come-from", "source": "figs/I2/i2-07-where-the-numbers-come-from.py", "function": "where_the_numbers_come_from", "labels": [], "sha256": "a2e83461754c2072affcce1cd217d3faa13c9f164888e2d9cc657d1c4c466031", "kind": "energy-profile", "alt": "A ladder of heats for nickel. In the middle solid nickel, at zero. Up by 2930.1 kJ/mol to the ion in the gas. A little down, by 54.0, to the ion in water. The long arrow from the gas to the water is 2984.1 kJ/mol."}</metadata>
+<!-- figure i2-07-where-the-numbers-come-from from figs/I2/i2-07-where-the-numbers-come-from.py, function where_the_numbers_come_from; fig:hmp-cycle -->
+<metadata id="m3-figure">{"name": "i2-07-where-the-numbers-come-from", "source": "figs/I2/i2-07-where-the-numbers-come-from.py", "function": "where_the_numbers_come_from", "labels": ["fig:hmp-cycle"], "sha256": "89d0d389d258567fdd7e383bdc3edf4280559d53d3aa7b3e54bf026cb58daa06", "kind": "energy-profile", "alt": "A ladder of heats for nickel. In the middle solid nickel, at zero. Up by 2930.1 kJ/mol to the ion in the gas. A little down, by 54.0, to the ion in water. The long arrow from the gas to the water is 2984.1 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

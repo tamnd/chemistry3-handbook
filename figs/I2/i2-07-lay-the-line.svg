@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
-<!-- figure i2-07-lay-the-line from figs/I2/i2-07-lay-the-line.py, function lay_the_line; no label -->
-<metadata id="m3-figure">{"name": "i2-07-lay-the-line", "source": "figs/I2/i2-07-lay-the-line.py", "function": "lay_the_line", "labels": [], "sha256": "a6defae56e07ced93a661700ab706b0da2e7a378f12c7cb9ae2409f5eb56c846", "kind": "graph", "alt": "Above, the eight points with one line from calcium to manganese and one from manganese to zinc. Below, what is left above the lines: calcium 0, chromium 111, manganese 0, iron 62, cobalt 81, nickel 126, copper 92, zinc 0 kJ/mol."}</metadata>
+<!-- figure i2-07-lay-the-line from figs/I2/i2-07-lay-the-line.py, function lay_the_line; fig:hmp-lay-the-line -->
+<metadata id="m3-figure">{"name": "i2-07-lay-the-line", "source": "figs/I2/i2-07-lay-the-line.py", "function": "lay_the_line", "labels": ["fig:hmp-lay-the-line"], "sha256": "08e73fb99794ba12a9e6ae9e51b73cdc4abb04563bb13d87beb5ca6aeb158fd9", "kind": "graph", "alt": "Above, the eight points with one line from calcium to manganese and one from manganese to zinc. Below, what is left above the lines: calcium 0, chromium 111, manganese 0, iron 62, cobalt 81, nickel 126, copper 92, zinc 0 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

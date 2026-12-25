@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i2-07-two-humps-foretold from figs/I2/i2-07-two-humps-foretold.py, function two_humps_foretold; no label -->
-<metadata id="m3-figure">{"name": "i2-07-two-humps-foretold", "source": "figs/I2/i2-07-two-humps-foretold.py", "function": "two_humps_foretold", "labels": [], "sha256": "4a29e270fc7ba75168b34842b9b1b8300976ad25778cada2413a7c1e6b9cc2c2", "kind": "graph", "alt": "Foretold stabilization of the two plus ions with six water: calcium 0, vanadium 181, chromium 100, manganese 0, iron 50, cobalt 89, nickel 122, copper 89, zinc 0 kJ/mol. The first gap of each stands below, from 12,600 for vanadium to 8500 for manganese and nickel. Scandium and titanium have no gap."}</metadata>
+<!-- figure i2-07-two-humps-foretold from figs/I2/i2-07-two-humps-foretold.py, function two_humps_foretold; fig:hmp-foretold -->
+<metadata id="m3-figure">{"name": "i2-07-two-humps-foretold", "source": "figs/I2/i2-07-two-humps-foretold.py", "function": "two_humps_foretold", "labels": ["fig:hmp-foretold"], "sha256": "c75c929246dccea570ca2507c07ad6a73ae7ff37f61260b06bd2f2c559c74521", "kind": "graph", "alt": "Foretold stabilization of the two plus ions with six water: calcium 0, vanadium 181, chromium 100, manganese 0, iron 50, cobalt 89, nickel 122, copper 89, zinc 0 kJ/mol. The first gap of each stands below, from 12,600 for vanadium to 8500 for manganese and nickel. Scandium and titanium have no gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

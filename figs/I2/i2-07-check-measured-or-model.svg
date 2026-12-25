@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i2-07-check-measured-or-model from figs/I2/i2-07-check-measured-or-model.py, function check_measured_or_model; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-measured-or-model", "source": "figs/I2/i2-07-check-measured-or-model.py", "function": "check_measured_or_model", "labels": [], "sha256": "0152cfe4bd25f6ad8b030638069d00191429e850dcd812f22cf743214df82782", "kind": "drawing", "alt": "A table to fill in with four sentences. A: in copper sulfate two oxygen stand at 236 pm. B: the single electron of copper sits in the place that aims at the four near ones. C: in manganese fluoride the six distances differ by less than 3 pm. D: a stretch of 12 percent brings copper 0.9 gaps. Two empty columns: measured, from a model."}</metadata>
+<!-- figure i2-07-check-measured-or-model from figs/I2/i2-07-check-measured-or-model.py, function check_measured_or_model; fig:hmp-check-model -->
+<metadata id="m3-figure">{"name": "i2-07-check-measured-or-model", "source": "figs/I2/i2-07-check-measured-or-model.py", "function": "check_measured_or_model", "labels": ["fig:hmp-check-model"], "sha256": "0c3977f4417792a4d2bd6ff6057647c8f63edf6a1f641577b47bd11a9478391c", "kind": "drawing", "alt": "A table to fill in with four sentences. A: in copper sulfate two oxygen stand at 236 pm. B: the single electron of copper sits in the place that aims at the four near ones. C: in manganese fluoride the six distances differ by less than 3 pm. D: a stretch of 12 percent brings copper 0.9 gaps. Two empty columns: measured, from a model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

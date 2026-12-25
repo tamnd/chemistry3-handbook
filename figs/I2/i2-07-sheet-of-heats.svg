@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
-<!-- figure i2-07-sheet-of-heats from figs/I2/i2-07-sheet-of-heats.py, function sheet_of_heats; no label -->
-<metadata id="m3-figure">{"name": "i2-07-sheet-of-heats", "source": "figs/I2/i2-07-sheet-of-heats.py", "function": "sheet_of_heats", "labels": [], "sha256": "760c26599c1cb8133119fb7c4baae3beb8d963c5fe94b7051c37ae4f9e0e5f9a", "kind": "graph", "alt": "Graph paper with the heats of calcium, chromium, manganese, iron, cobalt, nickel, copper and zinc as points, from 2400 to 3050 kJ/mol, one small square for 10. No line is drawn."}</metadata>
+<!-- figure i2-07-sheet-of-heats from figs/I2/i2-07-sheet-of-heats.py, function sheet_of_heats; fig:hmp-sheet -->
+<metadata id="m3-figure">{"name": "i2-07-sheet-of-heats", "source": "figs/I2/i2-07-sheet-of-heats.py", "function": "sheet_of_heats", "labels": ["fig:hmp-sheet"], "sha256": "d94a8f73ede8a772063e6c0cd15fdd8ce03b184161f10dc0f1f41a1e3110b530", "kind": "graph", "alt": "Graph paper with the heats of calcium, chromium, manganese, iron, cobalt, nickel, copper and zinc as points, from 2400 to 3050 kJ/mol, one small square for 10. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

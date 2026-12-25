@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i2-07-three-views-ion-goes-in-water from figs/I2/i2-07-three-views-ion-goes-in-water.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "i2-07-three-views-ion-goes-in-water", "source": "figs/I2/i2-07-three-views-ion-goes-in-water.py", "function": "three_views", "labels": [], "sha256": "1aca7eda41c02742d7862a419192beb3999bebca9b23cb1a26aa3bdda0773faa", "kind": "three-views", "alt": "Three panels. What you see: a beaker with green water, the colour of nickel two plus. The particles: a single nickel ion without neighbours, an arrow, and the ion with six water molecules round it. The count: one mole of nickel ions goes from the gas into water and gives out 2984 kJ."}</metadata>
+<!-- figure i2-07-three-views-ion-goes-in-water from figs/I2/i2-07-three-views-ion-goes-in-water.py, function three_views; fig:hmp-three-views -->
+<metadata id="m3-figure">{"name": "i2-07-three-views-ion-goes-in-water", "source": "figs/I2/i2-07-three-views-ion-goes-in-water.py", "function": "three_views", "labels": ["fig:hmp-three-views"], "sha256": "327e0360f972451a7b5c04b0adce135ebb96602a0379789ba1b0a28509968cdc", "kind": "three-views", "alt": "Three panels. What you see: a beaker with green water, the colour of nickel two plus. The particles: a single nickel ion without neighbours, an arrow, and the ion with six water molecules round it. The count: one mole of nickel ions goes from the gas into water and gives out 2984 kJ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i2-07-two-kinds-of-holes from figs/I2/i2-07-two-kinds-of-holes.py, function two_kinds_of_holes; no label -->
-<metadata id="m3-figure">{"name": "i2-07-two-kinds-of-holes", "source": "figs/I2/i2-07-two-kinds-of-holes.py", "function": "two_kinds_of_holes", "labels": [], "sha256": "65a23196803633fab01358d4b082d79df1d43a45d5f2ab65ca88bb1ceeb4480e", "kind": "crystal", "alt": "Two pieces of the same crystal of magnesium chromite. Left, magnesium with four oxygen at 196.6 pm, at the corners of a tetrahedron. Right, chromium with six oxygen at 199.3 pm, at the corners of an octahedron."}</metadata>
+<!-- figure i2-07-two-kinds-of-holes from figs/I2/i2-07-two-kinds-of-holes.py, function two_kinds_of_holes; fig:hmp-holes -->
+<metadata id="m3-figure">{"name": "i2-07-two-kinds-of-holes", "source": "figs/I2/i2-07-two-kinds-of-holes.py", "function": "two_kinds_of_holes", "labels": ["fig:hmp-holes"], "sha256": "6c88512efc59a45ba812f5d6b63c354d77ec28eadefcc15c17d4d9fa9ac7e4b4", "kind": "crystal", "alt": "Two pieces of the same crystal of magnesium chromite. Left, magnesium with four oxygen at 196.6 pm, at the corners of a tetrahedron. Right, chromium with six oxygen at 199.3 pm, at the corners of an octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

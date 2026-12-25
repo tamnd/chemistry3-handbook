@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i2-07-green-gives-a-heat from figs/I2/i2-07-green-gives-a-heat.py, function green_gives_a_heat; no label -->
-<metadata id="m3-figure">{"name": "i2-07-green-gives-a-heat", "source": "figs/I2/i2-07-green-gives-a-heat.py", "function": "green_gives_a_heat", "labels": [], "sha256": "5cab2dbb9edf8953de1f96b4eb9346008c101a5c1216ca133f0a597ca24cd872", "kind": "story", "alt": "Four panels. One: three bands of nickel with water at 8500, 13,800 and 25,300 per centimetre, the first marked. Two: the first band is the distance of the shelves. Three: six electrons down and two up give 1.2 gaps. Four: 1.2 times 8500 is 10,200 per centimetre, which is 122 kJ/mol."}</metadata>
+<!-- figure i2-07-green-gives-a-heat from figs/I2/i2-07-green-gives-a-heat.py, function green_gives_a_heat; fig:hmp-green -->
+<metadata id="m3-figure">{"name": "i2-07-green-gives-a-heat", "source": "figs/I2/i2-07-green-gives-a-heat.py", "function": "green_gives_a_heat", "labels": ["fig:hmp-green"], "sha256": "c05a9ca0f25a32b8c0ecf3d32e0d9657316e6d7d691a76196a1bf41323c8e7ad", "kind": "story", "alt": "Four panels. One: three bands of nickel with water at 8500, 13,800 and 25,300 per centimetre, the first marked. Two: the first band is the distance of the shelves. Three: six electrons down and two up give 1.2 gaps. Four: 1.2 times 8500 is 10,200 per centimetre, which is 122 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

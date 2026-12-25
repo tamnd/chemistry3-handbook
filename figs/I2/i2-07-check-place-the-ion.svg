@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure i2-07-check-place-the-ion from figs/I2/i2-07-check-place-the-ion.py, function check_place_the_ion; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-place-the-ion", "source": "figs/I2/i2-07-check-place-the-ion.py", "function": "check_place_the_ion", "labels": [], "sha256": "4f92746c4b0e2c60899bc97101eb1e2bd67aaecd2a0653572977c9f6ae2ed794", "kind": "drawing", "alt": "A table with three spinels. Nickel ferrite: nickel(II) with eight and iron(III) with five d electrons. Nickel chromite: nickel(II) with eight and chromium(III) with three. Spinel itself: magnesium and aluminium, no d electrons. The columns for the hole with four and the holes with six are empty."}</metadata>
+<!-- figure i2-07-check-place-the-ion from figs/I2/i2-07-check-place-the-ion.py, function check_place_the_ion; fig:hmp-check-place -->
+<metadata id="m3-figure">{"name": "i2-07-check-place-the-ion", "source": "figs/I2/i2-07-check-place-the-ion.py", "function": "check_place_the_ion", "labels": ["fig:hmp-check-place"], "sha256": "0037b61da508a26e8e24057d0f95900dd16f5fd78de5b7146e64af267c85f0c3", "kind": "drawing", "alt": "A table with three spinels. Nickel ferrite: nickel(II) with eight and iron(III) with five d electrons. Nickel chromite: nickel(II) with eight and chromium(III) with three. Spinel itself: magnesium and aluminium, no d electrons. The columns for the hole with four and the holes with six are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

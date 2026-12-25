@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.58pt" height="212.47pt" viewBox="0 0 371.58 212.47">
-<!-- figure i2-07-ninth-electron-has-no-equal-place from figs/I2/i2-07-ninth-electron-has-no-equal-place.py, function ninth; no label -->
-<metadata id="m3-figure">{"name": "i2-07-ninth-electron-has-no-equal-place", "source": "figs/I2/i2-07-ninth-electron-has-no-equal-place.py", "function": "ninth", "labels": [], "sha256": "1de0849114cc5aa505c2c6d42fd354efe90e3499596522d1298e228b25b8be4b", "kind": "energy-profile", "alt": "Left, nine electrons with six equal distances: three pairs below, and above a pair and a single one on two places of the same height. Right, with two long distances: the upper two places have come apart. The pair sits on the lower one, z2, and the single electron on the higher one, x2 minus y2. The lower three have come apart a little too."}</metadata>
+<!-- figure i2-07-ninth-electron-has-no-equal-place from figs/I2/i2-07-ninth-electron-has-no-equal-place.py, function ninth; fig:hmp-ninth -->
+<metadata id="m3-figure">{"name": "i2-07-ninth-electron-has-no-equal-place", "source": "figs/I2/i2-07-ninth-electron-has-no-equal-place.py", "function": "ninth", "labels": ["fig:hmp-ninth"], "sha256": "9b59be2a2c719bc2e28d94e8171948b56ecd54b2183576c7b9883bb3de278cef", "kind": "energy-profile", "alt": "Left, nine electrons with six equal distances: three pairs below, and above a pair and a single one on two places of the same height. Right, with two long distances: the upper two places have come apart. The pair sits on the lower one, z2, and the single electron on the higher one, x2 minus y2. The lower three have come apart a little too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

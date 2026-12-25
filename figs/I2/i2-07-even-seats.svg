@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.17pt" height="208.87pt" viewBox="0 0 373.17 208.87">
-<!-- figure i2-07-even-seats from figs/I2/i2-07-even-seats.py, function even_seats; no label -->
-<metadata id="m3-figure">{"name": "i2-07-even-seats", "source": "figs/I2/i2-07-even-seats.py", "function": "even_seats", "labels": [], "sha256": "28447c6336a7f255228ec0d3c874c09b51c908f7cd3901f8536d4ca27af728c3", "kind": "energy-profile", "alt": "Left, eight d electrons spread over five places of the same height. Right, the shelves of an octahedron: six electrons 0.4 of the gap below the mean and two electrons 0.6 above it. The sum is 6 times 0.4 minus 2 times 0.6, 1.2 gaps below the even seats."}</metadata>
+<!-- figure i2-07-even-seats from figs/I2/i2-07-even-seats.py, function even_seats; fig:hmp-even-seats -->
+<metadata id="m3-figure">{"name": "i2-07-even-seats", "source": "figs/I2/i2-07-even-seats.py", "function": "even_seats", "labels": ["fig:hmp-even-seats"], "sha256": "e5dd561b93144c777e394e58b296dc4e9e34c2291f15c8ac8a37c1d776c04cbf", "kind": "energy-profile", "alt": "Left, eight d electrons spread over five places of the same height. Right, the shelves of an octahedron: six electrons 0.4 of the gap below the mean and two electrons 0.6 above it. The sum is 6 times 0.4 minus 2 times 0.6, 1.2 gaps below the even seats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

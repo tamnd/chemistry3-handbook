@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.5pt" viewBox="0 0 378.1 194.5">
-<!-- figure i2-07-check-hump-of-vanadium from figs/I2/i2-07-check-hump-of-vanadium.py, function check_hump_of_vanadium; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-hump-of-vanadium", "source": "figs/I2/i2-07-check-hump-of-vanadium.py", "function": "check_hump_of_vanadium", "labels": [], "sha256": "b7a0140c3c5f3793fea7c257247fc08c8af6e8c69a849d6d93867c45755f1c50", "kind": "graph", "alt": "The left half of the row, from calcium with 0 to manganese with 5 d electrons, with the pencil line. Chromium stands above it. At vanadium there is a question mark on a broken upright line. A note says: first band of vanadium with six water 12,600 per centimetre."}</metadata>
+<!-- figure i2-07-check-hump-of-vanadium from figs/I2/i2-07-check-hump-of-vanadium.py, function check_hump_of_vanadium; fig:hmp-check-vanadium -->
+<metadata id="m3-figure">{"name": "i2-07-check-hump-of-vanadium", "source": "figs/I2/i2-07-check-hump-of-vanadium.py", "function": "check_hump_of_vanadium", "labels": ["fig:hmp-check-vanadium"], "sha256": "277deda349d2a0f52b17f1491521ca644cd09dbc1bdd72bb8a9ddb22822fff40", "kind": "graph", "alt": "The left half of the row, from calcium with 0 to manganese with 5 d electrons, with the pencil line. Chromium stands above it. At vanadium there is a question mark on a broken upright line. A note says: first band of vanadium with six water 12,600 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure i2-07-chromium-two-does-it-too from figs/I2/i2-07-chromium-two-does-it-too.py, function chromium_two; no label -->
-<metadata id="m3-figure">{"name": "i2-07-chromium-two-does-it-too", "source": "figs/I2/i2-07-chromium-two-does-it-too.py", "function": "chromium_two", "labels": [], "sha256": "3dfcd45f2a8f22251cfeb1946cd0c40f123c88ad316108aec96ed7857c4ad4f9", "kind": "drawing", "alt": "A table of six ions with their electrons on the two upper places and the distances in a crystal. Chromium(III) 0 electrons: six at 199.3. Chromium(II) 1: 197.8, 201.2, far 242.7. Manganese(III) 1: four at 193.2, two at 228.4. Manganese(II) 2, one in each: 210.4 and 213.1. Nickel(II) 2: 198.1 and 202.1. Copper(II) 3: 190.7, 193.0, far 230.5 pm."}</metadata>
+<!-- figure i2-07-chromium-two-does-it-too from figs/I2/i2-07-chromium-two-does-it-too.py, function chromium_two; fig:hmp-also -->
+<metadata id="m3-figure">{"name": "i2-07-chromium-two-does-it-too", "source": "figs/I2/i2-07-chromium-two-does-it-too.py", "function": "chromium_two", "labels": ["fig:hmp-also"], "sha256": "cc0f281b9f5087768ff5446e340907f1b5d5f20f317dea68dc555acad0cf09d8", "kind": "drawing", "alt": "A table of six ions with their electrons on the two upper places and the distances in a crystal. Chromium(III) 0 electrons: six at 199.3. Chromium(II) 1: 197.8, 201.2, far 242.7. Manganese(III) 1: four at 193.2, two at 228.4. Manganese(II) 2, one in each: 210.4 and 213.1. Nickel(II) 2: 198.1 and 202.1. Copper(II) 3: 190.7, 193.0, far 230.5 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

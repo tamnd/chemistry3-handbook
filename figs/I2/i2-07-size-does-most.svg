@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.35pt" height="187.27pt" viewBox="0 0 344.35 187.27">
-<!-- figure i2-07-size-does-most from figs/I2/i2-07-size-does-most.py, function size_does_most; no label -->
-<metadata id="m3-figure">{"name": "i2-07-size-does-most", "source": "figs/I2/i2-07-size-does-most.py", "function": "size_does_most", "labels": [], "sha256": "db0c3e48dd4c1537344efdd6ae6a740443cb49f1b059462778cfc582d8b991c0", "kind": "graph", "alt": "The heat given out in water against the radius of the ion for the four ions without a stabilization: calcium 100 pm and 2469, manganese 83 pm and 2740, zinc 74 pm and 2937, magnesium 72 pm and 2815 kJ/mol. The first three rise as the ion shrinks. Magnesium lies 121 below zinc."}</metadata>
+<!-- figure i2-07-size-does-most from figs/I2/i2-07-size-does-most.py, function size_does_most; fig:hmp-size -->
+<metadata id="m3-figure">{"name": "i2-07-size-does-most", "source": "figs/I2/i2-07-size-does-most.py", "function": "size_does_most", "labels": ["fig:hmp-size"], "sha256": "e15e2e67f85b4efae7e7de2a9f0387cd4b05a06301a10b1c5200be93ff722c1a", "kind": "graph", "alt": "The heat given out in water against the radius of the ion for the four ions without a stabilization: calcium 100 pm and 2469, manganese 83 pm and 2740, zinc 74 pm and 2937, magnesium 72 pm and 2815 kJ/mol. The first three rise as the ion shrinks. Magnesium lies 121 below zinc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

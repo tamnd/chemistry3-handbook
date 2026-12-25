@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure i2-07-check-read-the-hump from figs/I2/i2-07-check-read-the-hump.py, function check_read_the_hump; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-read-the-hump", "source": "figs/I2/i2-07-check-read-the-hump.py", "function": "check_read_the_hump", "labels": [], "sha256": "87d0a16cf30b0251d9bbae6f45bab4b0cb6f8bb7630e632b5e67b91aad5fede9", "kind": "graph", "alt": "A closer look at the right half: manganese, iron, cobalt, nickel, copper and zinc on a grid with lines each 20 kJ/mol, from 2700 to 3020, and a pencil line from manganese to zinc. No distance is written."}</metadata>
+<!-- figure i2-07-check-read-the-hump from figs/I2/i2-07-check-read-the-hump.py, function check_read_the_hump; fig:hmp-check-hump -->
+<metadata id="m3-figure">{"name": "i2-07-check-read-the-hump", "source": "figs/I2/i2-07-check-read-the-hump.py", "function": "check_read_the_hump", "labels": ["fig:hmp-check-hump"], "sha256": "22dda95a14dd51a0b1eb22c81e19ed3d45be249f62e0750965baa7aa3507abd7", "kind": "graph", "alt": "A closer look at the right half: manganese, iron, cobalt, nickel, copper and zinc on a grid with lines each 20 kJ/mol, from 2700 to 3020, and a pencil line from manganese to zinc. No distance is written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

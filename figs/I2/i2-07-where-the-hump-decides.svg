@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="198.07pt" viewBox="0 0 376.97 198.07">
-<!-- figure i2-07-where-the-hump-decides from figs/I2/i2-07-where-the-hump-decides.py, function where_the_hump_decides; no label -->
-<metadata id="m3-figure">{"name": "i2-07-where-the-hump-decides", "source": "figs/I2/i2-07-where-the-hump-decides.py", "function": "where_the_hump_decides", "labels": [], "sha256": "2f94db690d57a5b6d12d15a31f58815b448eb3b776c2ec7360a29bdf7390b34a", "kind": "drawing", "alt": "A table: the colour comes from the gap, the whole of it. That the complex holds: almost nothing. Which of two neighbours in the row gives out more heat: often. Which hole an ion takes in a crystal: one voice among several. How long one ligand stays: often, see Chapter 12."}</metadata>
+<!-- figure i2-07-where-the-hump-decides from figs/I2/i2-07-where-the-hump-decides.py, function where_the_hump_decides; fig:hmp-decides -->
+<metadata id="m3-figure">{"name": "i2-07-where-the-hump-decides", "source": "figs/I2/i2-07-where-the-hump-decides.py", "function": "where_the_hump_decides", "labels": ["fig:hmp-decides"], "sha256": "187addd4484a4b3ec058375fa936424a2b6ef06a69eccdc99912740ebda46ff8", "kind": "drawing", "alt": "A table: the colour comes from the gap, the whole of it. That the complex holds: almost nothing. Which of two neighbours in the row gives out more heat: often. Which hole an ion takes in a crystal: one voice among several. How long one ligand stays: often, see Chapter 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

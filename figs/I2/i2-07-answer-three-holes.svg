@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure i2-07-answer-three-holes from figs/I2/i2-07-answer-three-holes.py, function answer_three_holes; no label -->
-<metadata id="m3-figure">{"name": "i2-07-answer-three-holes", "source": "figs/I2/i2-07-answer-three-holes.py", "function": "answer_three_holes", "labels": [], "sha256": "d7c3b86a77243b8252e685a0b063189885a3039fb26c19a3d159df07c5c4498e", "kind": "drawing", "alt": "A table. A is chromium(III) with three d electrons, one in each low place, nothing to gain by a stretch. B is manganese(III) with four, one on the upper shelf, two neighbours go away. C is copper(II) with nine, in the hole with four, and the hole is pressed flat."}</metadata>
+<!-- figure i2-07-answer-three-holes from figs/I2/i2-07-answer-three-holes.py, function answer_three_holes; fig:hmp-answer-holes -->
+<metadata id="m3-figure">{"name": "i2-07-answer-three-holes", "source": "figs/I2/i2-07-answer-three-holes.py", "function": "answer_three_holes", "labels": ["fig:hmp-answer-holes"], "sha256": "9d7f506152a30c4a770fcb671bb39602b018ceb1e1edac5ef9686ab1146db5d0", "kind": "drawing", "alt": "A table. A is chromium(III) with three d electrons, one in each low place, nothing to gain by a stretch. B is manganese(III) with four, one on the upper shelf, two neighbours go away. C is copper(II) with nine, in the hole with four, and the hole is pressed flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

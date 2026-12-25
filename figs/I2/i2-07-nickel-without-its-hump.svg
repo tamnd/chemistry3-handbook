@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
-<!-- figure i2-07-nickel-without-its-hump from figs/I2/i2-07-nickel-without-its-hump.py, function nickel_without_its_hump; no label -->
-<metadata id="m3-figure">{"name": "i2-07-nickel-without-its-hump", "source": "figs/I2/i2-07-nickel-without-its-hump.py", "function": "nickel_without_its_hump", "labels": [], "sha256": "7409f9afc020c4019cd7313398b04686c4eb36a388f53ee8b5e574c6d6938fa0", "kind": "graph", "alt": "Two panels on a scale from 2800 to 3000 kJ/mol. As measured: nickel 2984 and zinc 2937, nickel is 47 ahead. With nickel on the line: 2858 and 2937, now zinc is 79 ahead."}</metadata>
+<!-- figure i2-07-nickel-without-its-hump from figs/I2/i2-07-nickel-without-its-hump.py, function nickel_without_its_hump; fig:hmp-without -->
+<metadata id="m3-figure">{"name": "i2-07-nickel-without-its-hump", "source": "figs/I2/i2-07-nickel-without-its-hump.py", "function": "nickel_without_its_hump", "labels": ["fig:hmp-without"], "sha256": "26d210f9409249a7dbf5415743846e492d3e4abfdcdf1622b7f2e3d4d83698a4", "kind": "graph", "alt": "Two panels on a scale from 2800 to 3000 kJ/mol. As measured: nickel 2984 and zinc 2937, nickel is 47 ahead. With nickel on the line: 2858 and 2937, now zinc is 79 ahead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

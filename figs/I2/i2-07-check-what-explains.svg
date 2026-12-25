@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i2-07-check-what-explains from figs/I2/i2-07-check-what-explains.py, function check_what_explains; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-what-explains", "source": "figs/I2/i2-07-check-what-explains.py", "function": "check_what_explains", "labels": [], "sha256": "08f951a5490d81f82ee8c26e000509143e9a8a8ddc2564b490425eab30e9da6d", "kind": "drawing", "alt": "A table to fill in. Four observations: zinc gives out more heat than calcium; cobalt gives out more than manganese; nickel gives out more than zinc; manganese gives out less than chromium. Three empty columns: size, the shelves, both."}</metadata>
+<!-- figure i2-07-check-what-explains from figs/I2/i2-07-check-what-explains.py, function check_what_explains; fig:hmp-check-explains -->
+<metadata id="m3-figure">{"name": "i2-07-check-what-explains", "source": "figs/I2/i2-07-check-what-explains.py", "function": "check_what_explains", "labels": ["fig:hmp-check-explains"], "sha256": "e24817c94a7cf463402e91f4380c15553c69aba4f3a086888e8e17988623284d", "kind": "drawing", "alt": "A table to fill in. Four observations: zinc gives out more heat than calcium; cobalt gives out more than manganese; nickel gives out more than zinc; manganese gives out less than chromium. Three empty columns: size, the shelves, both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

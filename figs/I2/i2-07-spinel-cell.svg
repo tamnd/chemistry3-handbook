@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure i2-07-spinel-cell from figs/I2/i2-07-spinel-cell.py, function spinel_cell; no label -->
-<metadata id="m3-figure">{"name": "i2-07-spinel-cell", "source": "figs/I2/i2-07-spinel-cell.py", "function": "spinel_cell", "labels": [], "sha256": "68a257c3609c1da1cade43d0f8d15e4efc5a740da5c0a39625ea285f6524edc6", "kind": "crystal", "alt": "Three cubes of the same size. In the first only magnesium: on the corners, on the faces and four inside. In the second chromium is added, sixteen of them, all inside. In the third the thirty-two oxygen ions are added, with sticks to the metals. Under the cubes: 8 magnesium, 16 chromium, 32 oxygen."}</metadata>
+<!-- figure i2-07-spinel-cell from figs/I2/i2-07-spinel-cell.py, function spinel_cell; fig:hmp-cell -->
+<metadata id="m3-figure">{"name": "i2-07-spinel-cell", "source": "figs/I2/i2-07-spinel-cell.py", "function": "spinel_cell", "labels": ["fig:hmp-cell"], "sha256": "68abfdf5e201fb22225208cea4a2d714daef68fe4ab064a5c1b2ec8a480ac3b9", "kind": "crystal", "alt": "Three cubes of the same size. In the first only magnesium: on the corners, on the faces and four inside. In the second chromium is added, sixteen of them, all inside. In the third the thirty-two oxygen ions are added, with sticks to the metals. Under the cubes: 8 magnesium, 16 chromium, 32 oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

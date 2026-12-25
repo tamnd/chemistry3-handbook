@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="187.27pt" viewBox="0 0 374.56 187.27">
-<!-- figure i2-07-error-holds-the-complex from figs/I2/i2-07-error-holds-the-complex.py, function error_holds_the_complex; no label -->
-<metadata id="m3-figure">{"name": "i2-07-error-holds-the-complex", "source": "figs/I2/i2-07-error-holds-the-complex.py", "function": "error_holds_the_complex", "labels": [], "sha256": "0d0cca70a8522662c445b74c62eac647231e3a38b2c81de1bb751d9e4926f5b5", "kind": "drawing", "alt": "Left, manganese two plus with six water. Middle, two bars from zero: the heat given out, 2740 kJ/mol, and the stabilization, 0. Right, the sentence the crystal field holds the ligands, struck out."}</metadata>
+<!-- figure i2-07-error-holds-the-complex from figs/I2/i2-07-error-holds-the-complex.py, function error_holds_the_complex; fig:hmp-error-holds -->
+<metadata id="m3-figure">{"name": "i2-07-error-holds-the-complex", "source": "figs/I2/i2-07-error-holds-the-complex.py", "function": "error_holds_the_complex", "labels": ["fig:hmp-error-holds"], "sha256": "d06a0aadef8831b0e7e2b17af57eda20ee1e6fd997102c2c3fd056ff808b1480", "kind": "drawing", "alt": "Left, manganese two plus with six water. Middle, two bars from zero: the heat given out, 2740 kJ/mol, and the stabilization, 0. Right, the sentence the crystal field holds the ligands, struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

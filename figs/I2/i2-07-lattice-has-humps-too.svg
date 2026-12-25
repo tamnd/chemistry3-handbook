@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure i2-07-lattice-has-humps-too from figs/I2/i2-07-lattice-has-humps-too.py, function lattice_humps; no label -->
-<metadata id="m3-figure">{"name": "i2-07-lattice-has-humps-too", "source": "figs/I2/i2-07-lattice-has-humps-too.py", "function": "lattice_humps", "labels": [], "sha256": "a543c5e89c2a17881c886d7920939c972b95cb2d577810d49ec6db931fbd732c", "kind": "graph", "alt": "The heat given out when a gaseous two plus ion and two chloride ions make a solid, for ten metals: calcium 2230, titanium 2472, vanadium 2550, chromium 2557, manganese 2508, iron 2602, cobalt 2662, nickel 2743, copper 2782, zinc 2706 kJ/mol. No line is drawn."}</metadata>
+<!-- figure i2-07-lattice-has-humps-too from figs/I2/i2-07-lattice-has-humps-too.py, function lattice_humps; fig:hmp-lattice -->
+<metadata id="m3-figure">{"name": "i2-07-lattice-has-humps-too", "source": "figs/I2/i2-07-lattice-has-humps-too.py", "function": "lattice_humps", "labels": ["fig:hmp-lattice"], "sha256": "8aea08287eb524edc061a2a9c13ed060c1508e5d7996dcafe2681b97b71b4e3e", "kind": "graph", "alt": "The heat given out when a gaseous two plus ion and two chloride ions make a solid, for ten metals: calcium 2230, titanium 2472, vanadium 2550, chromium 2557, manganese 2508, iron 2602, cobalt 2662, nickel 2743, copper 2782, zinc 2706 kJ/mol. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

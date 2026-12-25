@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure i2-07-six-distances-of-copper from figs/I2/i2-07-six-distances-of-copper.py, function six_distances; no label -->
-<metadata id="m3-figure">{"name": "i2-07-six-distances-of-copper", "source": "figs/I2/i2-07-six-distances-of-copper.py", "function": "six_distances", "labels": [], "sha256": "c132a6f3aba0591022e0e0d44e55dbed202dbb55771ee3587b114cea33321feb", "kind": "molecule-3d", "alt": "Two copper ions of the same crystal, each with six oxygen. Left: 196.9 and 197.6 pm, two of each, to water, and 236.2 pm above and below. Right: 193.6 and 196.8 pm to water, and 241.0 pm above and below. The far ones belong to sulfate."}</metadata>
+<!-- figure i2-07-six-distances-of-copper from figs/I2/i2-07-six-distances-of-copper.py, function six_distances; fig:hmp-six-distances -->
+<metadata id="m3-figure">{"name": "i2-07-six-distances-of-copper", "source": "figs/I2/i2-07-six-distances-of-copper.py", "function": "six_distances", "labels": ["fig:hmp-six-distances"], "sha256": "e18a2abac00c1cd2da9f32fea694c425eda34aafeec79a24228f5855ea63f7fa", "kind": "molecule-3d", "alt": "Two copper ions of the same crystal, each with six oxygen. Left: 196.9 and 197.6 pm, two of each, to water, and 236.2 pm above and below. Right: 193.6 and 196.8 pm to water, and 241.0 pm above and below. The far ones belong to sulfate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

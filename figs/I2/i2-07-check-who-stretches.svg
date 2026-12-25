@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure i2-07-check-who-stretches from figs/I2/i2-07-check-who-stretches.py, function check_who_stretches; no label -->
-<metadata id="m3-figure">{"name": "i2-07-check-who-stretches", "source": "figs/I2/i2-07-check-who-stretches.py", "function": "check_who_stretches", "labels": [], "sha256": "46728642c1cae71519138c1621358b9d99cdb0fa1b4c1f6a542dae5ccab858d3", "kind": "drawing", "alt": "Four fillings on three low and two high places, called A to D, with 3, 4, 8 and 9 electrons, all with high spin."}</metadata>
+<!-- figure i2-07-check-who-stretches from figs/I2/i2-07-check-who-stretches.py, function check_who_stretches; fig:hmp-check-stretch -->
+<metadata id="m3-figure">{"name": "i2-07-check-who-stretches", "source": "figs/I2/i2-07-check-who-stretches.py", "function": "check_who_stretches", "labels": ["fig:hmp-check-stretch"], "sha256": "b1ab9e528728800b57847718775e23f06aafa4c580db43e7bce2cbce40443906", "kind": "drawing", "alt": "Four fillings on three low and two high places, called A to D, with 3, 4, 8 and 9 electrons, all with high spin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
