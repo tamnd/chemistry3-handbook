@@ -5,7 +5,7 @@ from _p5_11 import Axis, bars
 
 from chb.figlib import FULL, figure
 
-FIRST, PAIR, STEP, MEAN = 12.748, 0.080, 0.318, 0.07
+FIRST, PAIR, STEP, MEAN = 12.748, 0.080, 0.318, 0.066
 
 
 @figure("p5-11-hydrogen-chloride-two-lines", size=(FULL, 2.2), kind="spectrum",

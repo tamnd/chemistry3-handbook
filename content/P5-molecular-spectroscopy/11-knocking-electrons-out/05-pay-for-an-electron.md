@@ -26,7 +26,7 @@ A young reader does this lab with an adult.
 
 **Make the cards.**
 
-1. Fold a sheet of paper so that it has 15 fields of equal size. Do the same with a second one. Cut the fields apart, and count them.
+1. Fold a sheet of paper in half, four times. Open it, and you have 16 equal fields. Do the same with a second sheet. Cut the fields apart. You need 30 of them, and two stay empty.
 2. Write one number on each card. It is the motion of one electron, in eV.
 
 | Motion, eV | 5.64 | 5.37 | 4.52 | 4.29 | 4.06 | 3.83 | 3.61 | 2.47 | 2.17 |

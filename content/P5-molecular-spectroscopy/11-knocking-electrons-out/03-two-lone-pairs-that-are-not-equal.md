@@ -57,7 +57,7 @@ Read it with the three questions.
 
 *Where?* The first line stands at 12.75 eV. The chlorine atom has 12.97 eV [@kramida2024]. So the electron costs nearly what it costs in the free atom.
 
-*How long is the row?* The bond grows from 127.5 to 131.5 pm. This is 4 pm, and still the simple sum gives 93 % for the first line, with $\bar v = 0.07$. The light hydrogen atom makes the difference: the reduced mass is only 0.98 u, seven times less than in nitrogen, and a light oscillator has a wide cloud. The same 4 pm in nitrogen would give a $\bar v$ of 0.4.
+*How long is the row?* The bond grows from 127.5 to 131.5 pm. This is 4 pm, and still the simple sum gives 94 % for the first line, with $\bar v = 0.066$. The light hydrogen atom makes the difference: the reduced mass is only 0.98 u, seven times less than in nitrogen, and a light oscillator has a wide cloud. The same 4 pm in nitrogen would give a $\bar v$ of 0.4.
 
 *Why are there two lines?* They lie 0.080 eV apart, and this is no step of a vibration. The first step of the ion is 0.318 eV. The hole in the shell of chlorine turns around the axis of the molecule and has a spin. The spin can point with the turn or against it, and the two cases differ a little in energy. The argon atom had the same kind of pair in @fig:pes-check-axis. The second band of nitrogen has such a pair too, but only about 0.01 eV apart, and our drawings show its middle.
 

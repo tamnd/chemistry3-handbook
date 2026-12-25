@@ -8,7 +8,7 @@ title: The steps of the ion
 
 ::: lab lab:pes-steps-of-the-ion (The steps of the ion) {kind=data data=nitrogen-ion}
 
-The table has the ion $\ce{N2+}$ in three states [@huberherzberg2026]. The first number is the distance of the lowest vibration from the lowest vibration of the first state. We computed it from the constants of the source. All three numbers in a row are wavenumbers in cm⁻¹.
+The table has the ion $\ce{N2+}$ in three states [@huberherzberg2026]. The first number is the distance of the lowest vibration from the lowest vibration of the first state. We computed it from the constants of the source. The first three numbers in a row are wavenumbers in cm⁻¹.
 
 | State of the ion | first line lies higher by | $\tilde\omega_\mathrm{e}$ | $\tilde\omega_\mathrm{e}x_\mathrm{e}$ | length, pm |
 | ------ | -------- | -------- | ------ | ------ |

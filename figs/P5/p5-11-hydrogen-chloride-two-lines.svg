@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p5-11-hydrogen-chloride-two-lines from figs/P5/p5-11-hydrogen-chloride-two-lines.py, function two; fig:pes-hcl -->
-<metadata id="m3-figure">{"name": "p5-11-hydrogen-chloride-two-lines", "source": "figs/P5/p5-11-hydrogen-chloride-two-lines.py", "function": "two", "labels": ["fig:pes-hcl"], "sha256": "3e2c4fff16ab8301f009d93ed3b9afeddc32828fc601abe9f86579ca08d4fef7", "kind": "spectrum", "alt": "Two equally tall lines at 12.75 and 12.83 electronvolts. At a distance of 0.318 electronvolts after each of them stands a very small line."}</metadata>
+<metadata id="m3-figure">{"name": "p5-11-hydrogen-chloride-two-lines", "source": "figs/P5/p5-11-hydrogen-chloride-two-lines.py", "function": "two", "labels": ["fig:pes-hcl"], "sha256": "e127e19a14f2533feab0dee947717fbffca3291e85394d0d3b9d4a5ee007897f", "kind": "spectrum", "alt": "Two equally tall lines at 12.75 and 12.83 electronvolts. At a distance of 0.318 electronvolts after each of them stands a very small line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,8 +105,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 348.1 -116.25 L 348.1 -118.94 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 92.52 -116.25 L 92.52 -35.86 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 123.9 -116.25 L 123.9 -35.86 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
-<path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 217.19 -116.25 L 217.19 -110.64 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
-<path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 248.55 -116.25 L 248.55 -110.64 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
+<path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 217.19 -116.25 L 217.19 -110.95 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
+<path fill="none" stroke-width="2.391" stroke="#57606b" stroke-miterlimit="10" d="M 248.55 -116.25 L 248.55 -110.95 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="none" stroke-width="0.897" stroke="#57606b" stroke-miterlimit="10" d="M 126.86 -85.44 L 245.59 -85.44 " transform="matrix(0.999, 0, 0, -0.999, -7.729, 2.554)"/>
 <path fill="#57606b" stroke-width="0.825" stroke="#57606b" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.14 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(-0.999, 0, 0, 0.999, 120.959, 87.92)"/>
 <path fill="#57606b" stroke-width="0.825" stroke="#57606b" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.14 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(0.999, 0, 0, -0.999, 235.72, 87.92)"/>

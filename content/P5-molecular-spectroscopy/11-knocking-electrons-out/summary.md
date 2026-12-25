@@ -15,7 +15,7 @@ The way of this chapter: from the change to the price, from the first band to th
 - *The row.* It is long if the length of the bond changes much. The steps are those of the ion, and they tell the direction (@law:pes-length-of-the-row).
 - *Water.* Its two lone pairs cost 12.6 and 14.8 eV. Dots count electrons and say nothing about prices (@sec:pes-two-drawings).
 - *Deep electrons.* They name the element, and the neighbours move their price by a few electronvolts (@sec:pes-neighbours).
-- *Price and level.* The price is about minus the level, too small by 0.5 to 1.5 eV for most outer electrons and by much more for deep ones (@law:pes-minus-the-level).
+- *Price and level.* The price is about minus the level. The level asks 0.5 to 1.5 eV too much for most outer electrons, and much more for deep ones (@law:pes-minus-the-level).
 - *What is measured.* Electrons are counted. An orbital is a name for a band, and it was not seen (@sec:pes-what-was-measured).
 
 ## The formulas and their limits

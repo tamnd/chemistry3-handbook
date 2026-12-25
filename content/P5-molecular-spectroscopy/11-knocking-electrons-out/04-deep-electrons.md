@@ -4,7 +4,7 @@ title: Deep electrons
 
 ## A larger coin {#sec:pes-larger-coin}
 
-The helium lamp pays 21 eV. The two innermost electrons of a carbon atom cost nearly 300 eV. For them you need another coin, an X-ray photon. A tube with aluminium in it gives photons of 1487.0 eV. Machines like this stand in many laboratories, behind walls that stop the rays.
+The helium lamp pays 21 eV. The two innermost electrons of a carbon atom cost nearly 300 eV. For them you need another coin, an X-ray photon. A tube with aluminium in it gives photons of 1487 eV. Machines like this stand in many laboratories, behind walls that stop the rays.
 
 ::: figure fig:pes-lamp-and-x-ray {fig=p5-11-lamp-and-x-ray width=1}
 Two photons, two depths. The helium lamp asks the outer electrons, which make the bonds. The X-ray photon reaches the electrons near the nucleus too.
@@ -17,7 +17,7 @@ What the innermost electrons of six elements cost [@williams2000]. The values of
 From one element to the next the price grows by 100 eV and more. No bond can do that: bonds change these prices by a few electronvolts. So a line of this kind says at once which element it comes from. P1 used the same prices to build the shells (P1, @sec:per-the-rest-tells).
 
 ::: example ex:pes-two-elements (A gas with two deep lines)
-X-ray photons of 1487.0 eV fall into a gas. Two strong lines have electrons with 1077 and 944 eV. The numbers of the gas are invented. Which elements are in it? And which gas is it?
+X-ray photons of 1487 eV fall into a gas. Two strong lines have electrons with 1077 and 944 eV. The numbers of the gas are invented. Which elements are in it? And which gas is it?
 
 *Estimate.* The prices are about 400 and about 550 eV. In @fig:pes-deep-elements two elements lie there.
 
@@ -46,7 +46,7 @@ Kai Siegbahn and his group in Uppsala saw this from 1957 on and made a method of
 
 We have used the names of orbitals for the bands. Is a band an orbital?
 
-::: law law:pes-minus-the-level (The price is about minus the level) {evidence=lab:pes-steps-of-the-ion lean="none: recalled from law:scf-koopmans, with its limits"}
+::: law law:pes-minus-the-level (The price is about minus the level) {evidence=lab:scf-the-price-of-an-electron lean="none: recalled from law:scf-koopmans, with its limits"}
 For a molecule with full pairs of electrons, the vertical ionization energy is about minus the energy of the orbital from which the electron leaves:
 $$ E_\mathrm{vertical} \approx -\varepsilon. $$ {#eq:pes-minus-the-level}
 The error is often 0.5 to 1.5 eV for the outer electrons and tens of electronvolts for the deepest ones. The order of two levels that lie closer together than this error can come out wrong.
@@ -64,9 +64,11 @@ Why do all four levels ask too much? The model takes one electron out and holds 
 What the model leaves out. Left: all electrons before. Middle: one is gone, and the others stay, as the model has it. Right: the others have moved closer, and the ion lies lower. The clouds are sketches.
 :::
 
-For the deepest electrons this counts most. In neon the level asks 892 eV, and the measured price is 870 eV. The nine others need the time of the leaving electron to close up, and they save 22 eV.
+For the deepest electrons this counts most. In neon the level asks 892 eV, and the measured price is 870 eV. The nine others close up while the electron leaves, and this saves 22 eV.
 
-There is a second limit. At 32.4 eV in water one finds not one clean band but other signals around it (Q1, @exr:scf-prices-of-water). While one electron leaves, a second one can be lifted. Then "one orbital, one band" ends. So the rule is good for the outer electrons, and it gets worse with depth.
+The model has a second gap, and it works the other way. The true electrons avoid each other more than the model knows. A pair gains energy by this, and it loses the gain when one of the two leaves. That makes the true price higher. For outer electrons the two errors cancel in part, so the level misses by little, and for some molecules it even asks too little.
+
+The rule has one more limit. At 32.4 eV in water one finds not one clean band but other signals around it (Q1, @exr:scf-prices-of-water). While one electron leaves, a second one can be lifted. Then "one orbital, one band" ends. So the rule is good for the outer electrons, and it gets worse with depth.
 
 ## What was measured? {#sec:pes-what-was-measured}
 

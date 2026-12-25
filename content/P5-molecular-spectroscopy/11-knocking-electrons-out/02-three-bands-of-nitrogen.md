@@ -20,7 +20,7 @@ So the order fits: three bands, three levels from the top. But an order from a l
 
 An electron that flies with 1400 km/s needs about $\qty{2e-16}{s}$ to pass a molecule. The nuclei of nitrogen need $\qty{1.4e-14}{s}$ for one swing, about seventy times as long. So the nuclei stand still while the electron leaves. This is the vertical arrow of Chapter 8.
 
-After the jump the nuclei find themselves in an ion. The ion has its own best distance. Is it the same as in the molecule, the nuclei stay calm, and nearly every electron leaves with the same energy. Is the best distance another one, the nuclei begin to swing. The swing needs energy, and it can take it only in steps. Each step is one line further on.
+After the jump the nuclei find themselves in an ion. The ion has its own best distance. If it is the same as in the molecule, the nuclei stay calm, and nearly every electron leaves with the same energy. If the best distance is another one, the nuclei begin to swing. The swing needs energy, and it can take it only in steps. Each step is one line further on.
 
 ::: figure fig:pes-valleys {fig=p5-11-three-valleys-of-the-ion width=1}
 The valley of nitrogen at the bottom and three valleys of the ion $\ce{N2+}$ above it, calculated from the measured constants [@huberherzberg2026]. The dashed line stands at the length of the molecule. In the second valley it does not hit the floor. The gap in the scale leaves out 14 eV.
@@ -119,7 +119,7 @@ The molecule has ten outer electrons, as nitrogen has. Which band belongs to the
 :::
 
 ::: figure fig:pes-check-co {fig=p5-11-check-which-orbital width=1}
-For @chk:pes-which-orbital. Three bands of carbon monoxide. The places are calculated from the constants of the ion [@krupenie1966], and the heights are the shares of the lines, computed in the same report.
+For @chk:pes-which-orbital. Three bands of carbon monoxide. The places are calculated from the constants of the ion [@krupenie1966], and the heights are the shares of the lines, computed in the same report. Of the second band only the first five lines are drawn. They hold 80 % of the band.
 :::
 
 You have now read a spectrum without being told the names. It took three questions: where is it, how long is its row, and how large are its steps.

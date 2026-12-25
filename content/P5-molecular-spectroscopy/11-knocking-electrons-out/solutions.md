@@ -63,7 +63,7 @@ Sentences 2 and 5. In sentence 2 the $\sigma$ orbital was "seen". Electrons were
 ::: solution exr:pes-co-jobs
 *(a)* The changes are −1.31, +11.55 and +4.05 pm. With @eq:pes-mean-steps $\bar v$ is 0.038, 2.53 and 0.33. The first lines have 96, 8.0 and 72 %.
 
-*(b)* 96 against 96.4, 8.0 against 7.9, and 72 against 68.9 %. The simple sum is off by 3 % of the band at the worst, in the third band. There the spring of the ion is much softer than that of the molecule, and the simple sum takes two equal springs.
+*(b)* 96 against 96.4, 8.0 against 7.9, and 72 against 68.9 %. The simple sum is off by 3 % of the band at the worst, in the third band. The simple sum takes two equal springs, and in no band are they equal. So its hit in the second band is partly luck: there the spring of the ion is softer still.
 
 *(c)* First: the bond gets a little shorter, so this electron worked a little against the bond, or did nearly nothing. Second: much longer, so a strongly bonding electron, $\pi$. Third: longer by 4 pm, so this electron helped to hold the atoms, but less than $\pi$.
 :::

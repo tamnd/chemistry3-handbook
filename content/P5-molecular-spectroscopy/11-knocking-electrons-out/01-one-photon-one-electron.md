@@ -12,7 +12,7 @@ A lamp with helium in it gives light with the wavelength 58.43 nm. Each photon o
 
 Where does the energy of the photon go? There are three places. One part is the price for taking the electron out. A second part is the motion of the free electron. A third part can stay behind in the ion, when the ion begins to swing.
 
-::: law law:pes-balance (Where the energy of the photon goes) {evidence=lab:pes-pay-for-an-electron lean="none: a balance of energy"}
+::: law law:pes-balance (Where the energy of the photon goes) {evidence=lab:per-core-levels lean="none: a balance of energy"}
 One photon frees one electron from a molecule that is at rest in its lowest state. Then
 $$ h\nu = E_\mathrm{i} + E_\mathrm{stay} + E_\mathrm{kin}. $$ {#eq:pes-balance}
 Here $E_\mathrm{i}$ is the ionization energy that leads to the lowest vibration of the ion, $E_\mathrm{stay}$ is the energy of vibration that stays in the ion, and $E_\mathrm{kin}$ is the energy of motion of the free electron.
