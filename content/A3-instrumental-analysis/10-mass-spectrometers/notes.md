@@ -6,7 +6,7 @@ title: Notes
 
 *Measured.* The peaks of caffeine at three energies are from records EA030303, EA030305 and EA030307 of MassBank, made at Eawag [@eawagcaffeine]. We have copied the lists and changed nothing. The heights belong to that instrument and to its settings.
 
-*Computed.* The mean ways come from a formula for hard balls, with the way of air at normal pressure. The times of flight are sums with the law of the race. For the rods we have solved the equation of motion in small steps. The program is in the folder of the figures, with the name `_a3_10_model.py`, and it gives the tip at $q = 0.706$ and $a = 0.237$. The right end of the region, on the line without a steady voltage, came out at 0.908. Paul gives it as 0.92 in his lecture [@paul1989], and we have kept our own number. The rods, their distance of 8 mm and the swing of 1.5 MHz are our choice.
+*Computed.* The mean ways come from a formula for hard balls, with the way of air at normal pressure. The times of flight are sums with the law of the race. For the rods we have solved the equation of motion in small steps. The program is in the folder of the figures, with the name `_a3_10_model.py`, and it gives the tip at $q = 0.706$ and $a = 0.237$. The right end of the region, on the line without a steady voltage, came out at 0.908. Paul gives it as 0.92 in his lecture [@paul1989], and we have kept our own number. The rods, their distance of 4 mm from the middle and the swing of 1.5 MHz are our choice.
 
 *Models.* All areas and counts of teas, coffees and waters are invented, and so are the hills in the problems. The word "model" stands beside each of them.
 
@@ -19,9 +19,9 @@ From the first race of ions to the prizes. Some ideas waited for a long time, un
 :::
 
 ::: note {for=history}
-William Stephens proposed the race in 1946. A clock for billionths of a second was hard to build then, and for a long time the instrument stayed coarse [@wikipediatofms2026]. Wolfgang Paul and Helmut Steinwedel wrote about a "mass spectrometer without a magnetic field" in 1953 [@paul1953]. Paul had learned to hold a beam of particles together with fields, and he saw that the same fields also sort. For his talks he let a machine shop make a saddle that turns, with a steel ball on it. He showed it in his Nobel lecture in 1989 [@paul1989].
+William Stephens proposed the race in 1946, and two years later Cameron and Eggers had an instrument for it [@wikipediatofms2026]. Wolfgang Paul and Helmut Steinwedel wrote about a "mass spectrometer without a magnetic field" in 1953 [@paul1953]. Paul had learned to hold a beam of particles together with fields, and he saw that the same fields also sort. His group made a saddle that turns, with a steel ball on it, and he brought it with him to his Nobel lecture in 1989 [@paul1989].
 
-Malcolm Dole sprayed charged drops of large molecules in 1968. In 1984 Masamichi Yamashita and John Fenn brought the spray and the mass spectrometer together, and a group around Lidia Gall in Leningrad did so in the same year. Fenn got a share of the Nobel Prize in 2002 [@wikipediaelectrospray2026].
+Malcolm Dole sprayed charged drops of large molecules in 1968. In 1984 Masamichi Yamashita and John Fenn brought the spray and the mass spectrometer together, and a group around Lidia Gall in the Soviet Union did so in the same year. Fenn got a share of the Nobel Prize in 2002 [@wikipediaelectrospray2026].
 :::
 
 ## A bowl and a saddle of paper
