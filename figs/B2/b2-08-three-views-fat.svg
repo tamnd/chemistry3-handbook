@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-08-three-views-fat from figs/B2/b2-08-store.py, function views; fig:ket-three-views -->
-<metadata id="m3-figure">{"name": "b2-08-three-views-fat", "source": "figs/B2/b2-08-store.py", "function": "views", "labels": ["fig:ket-three-views"], "sha256": "3a864786f67c3d2477f7b569a8c3ee35412280308ca22bba4da0f7e890fc9417", "kind": "three-views", "alt": "Three panels. Seen: a pan with a layer of clear yellow oil. Molecules: many molecules, each with a short red stroke and three long tails, lie side by side without water between them. Written: the acid with 16 carbon atoms takes 23 molecules of oxygen, and 23 times 4 are 92 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-three-views-fat", "source": "figs/B2/b2-08-store.py", "function": "views", "labels": ["fig:ket-three-views"], "sha256": "05b392e81b6fb75b0d3a08996bafdef79f373be9654013d4259e1cd2f3aaa5fd", "kind": "three-views", "alt": "Three panels. Seen: a pan with a layer of clear yellow oil. Molecules: many molecules, each with a short red stroke and three long tails, lie side by side without water between them. Written: the acid with 16 carbon atoms takes 23 molecules of oxygen, and 23 times 4 are 92 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

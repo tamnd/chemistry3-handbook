@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-08-electrons-per-carbon from figs/B2/b2-08-store.py, function electrons; fig:ket-electrons -->
-<metadata id="m3-figure">{"name": "b2-08-electrons-per-carbon", "source": "figs/B2/b2-08-store.py", "function": "electrons", "labels": ["fig:ket-electrons"], "sha256": "3a864786f67c3d2477f7b569a8c3ee35412280308ca22bba4da0f7e890fc9417", "kind": "graph", "alt": "Bars for the electrons that one carbon atom can still give to oxygen, computed from the formulas. A CH2 group in a chain 6. Ethanol 6. Palmitic acid 5.75. Acetic acid 4. Glucose 4. Citric acid 3."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-electrons-per-carbon", "source": "figs/B2/b2-08-store.py", "function": "electrons", "labels": ["fig:ket-electrons"], "sha256": "05b392e81b6fb75b0d3a08996bafdef79f373be9654013d4259e1cd2f3aaa5fd", "kind": "graph", "alt": "Bars for the electrons that one carbon atom can still give to oxygen, computed from the formulas. A CH2 group in a chain 6. Ethanol 6. Palmitic acid 5.75. Acetic acid 4. Glucose 4. Citric acid 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-08-four-acts from figs/B2/b2-08-acts.py, function acts; fig:ket-four-acts -->
-<metadata id="m3-figure">{"name": "b2-08-four-acts", "source": "figs/B2/b2-08-acts.py", "function": "acts", "labels": ["fig:ket-four-acts"], "sha256": "3ca359d1687e489dcd82bb3391446ef479124707dd018510f78fc66f4ebc85bf", "kind": "mechanism", "alt": "Five pictures of a chain on coenzyme A. At the start all carbon atoms after the C=O are CH2. Act 1: a trans double bond between carbon atoms 2 and 3, and a square tray is full. Act 2: OH at carbon atom 3, water has come. Act 3: a C=O at carbon atom 3, and a round tray is full. Act 4: acetyl coenzyme A and a chain that is two carbon atoms shorter and sits on a new coenzyme A."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-four-acts", "source": "figs/B2/b2-08-acts.py", "function": "acts", "labels": ["fig:ket-four-acts"], "sha256": "598fd1f43407b1139435f67716c37395dc99c1270f71d5f1b5b6e4985fe0e72e", "kind": "mechanism", "alt": "Five pictures of a chain on coenzyme A. At the start all carbon atoms after the C=O are CH2. Act 1: a trans double bond between carbon atoms 2 and 3, and a square tray is full. Act 2: OH at carbon atom 3, water has come. Act 3: a C=O at carbon atom 3, and a round tray is full. Act 4: acetyl coenzyme A and a chain that is two carbon atoms shorter and sits on a new coenzyme A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

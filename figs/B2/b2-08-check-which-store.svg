@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure b2-08-check-which-store from figs/B2/b2-08-store.py, function check; fig:ket-check-store -->
-<metadata id="m3-figure">{"name": "b2-08-check-which-store", "source": "figs/B2/b2-08-store.py", "function": "check", "labels": ["fig:ket-check-store"], "sha256": "3a864786f67c3d2477f7b569a8c3ee35412280308ca22bba4da0f7e890fc9417", "kind": "graph", "alt": "Three bars without names for the mass that holds 1000 kilojoules. The first is 257 grams, the second 57 grams and the third 34 grams."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-check-which-store", "source": "figs/B2/b2-08-store.py", "function": "check", "labels": ["fig:ket-check-store"], "sha256": "05b392e81b6fb75b0d3a08996bafdef79f373be9654013d4259e1cd2f3aaa5fd", "kind": "graph", "alt": "Three bars without names for the mass that holds 1000 kilojoules. The first is 257 grams, the second 57 grams and the third 34 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

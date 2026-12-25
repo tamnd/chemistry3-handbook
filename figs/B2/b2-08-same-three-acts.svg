@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure b2-08-same-three-acts from figs/B2/b2-08-acts.py, function same; fig:ket-same-acts -->
-<metadata id="m3-figure">{"name": "b2-08-same-three-acts", "source": "figs/B2/b2-08-acts.py", "function": "same", "labels": ["fig:ket-same-acts"], "sha256": "3ca359d1687e489dcd82bb3391446ef479124707dd018510f78fc66f4ebc85bf", "kind": "mechanism", "alt": "Two rows of four molecules. Above: succinate, fumarate, malate, oxaloacetate. Below: a chain on coenzyme A, the same chain with a double bond, with an OH, and with a C=O at carbon atom 3. Between the first and the second a square tray fills in both rows, then water comes in, then a round tray fills."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-same-three-acts", "source": "figs/B2/b2-08-acts.py", "function": "same", "labels": ["fig:ket-same-acts"], "sha256": "598fd1f43407b1139435f67716c37395dc99c1270f71d5f1b5b6e4985fe0e72e", "kind": "mechanism", "alt": "Two rows of four molecules. Above: succinate, fumarate, malate, oxaloacetate. Below: a chain on coenzyme A, the same chain with a double bond, with an OH, and with a C=O at carbon atom 3. Between the first and the second a square tray fills in both rows, then water comes in, then a round tray fills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

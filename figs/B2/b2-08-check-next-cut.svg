@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.92pt" height="79.27pt" viewBox="0 0 346.92 79.27">
 <!-- figure b2-08-check-next-cut from figs/B2/b2-08-acts.py, function check; fig:ket-check-cut -->
-<metadata id="m3-figure">{"name": "b2-08-check-next-cut", "source": "figs/B2/b2-08-acts.py", "function": "check", "labels": ["fig:ket-check-cut"], "sha256": "3ca359d1687e489dcd82bb3391446ef479124707dd018510f78fc66f4ebc85bf", "kind": "structure", "alt": "A chain of six carbon atoms on coenzyme A. The first is the C=O at the sulfur atom, and a benzene ring sits on the sixth."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-check-next-cut", "source": "figs/B2/b2-08-acts.py", "function": "check", "labels": ["fig:ket-check-cut"], "sha256": "598fd1f43407b1139435f67716c37395dc99c1270f71d5f1b5b6e4985fe0e72e", "kind": "structure", "alt": "A chain of six carbon atoms on coenzyme A. The first is the C=O at the sulfur atom, and a benzene ring sits on the sixth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

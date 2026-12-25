@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-08-two-stores from figs/B2/b2-08-store.py, function stores; fig:ket-two-stores -->
-<metadata id="m3-figure">{"name": "b2-08-two-stores", "source": "figs/B2/b2-08-store.py", "function": "stores", "labels": ["fig:ket-two-stores"], "sha256": "3a864786f67c3d2477f7b569a8c3ee35412280308ca22bba4da0f7e890fc9417", "kind": "graph", "alt": "Bars for the heat of one gram in kilojoules. Dry glycogen 17.5. Glycogen with its water between 3.5 and 4.4. Fat tissue between 23 and 35. Pure palmitic acid 38.9."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-two-stores", "source": "figs/B2/b2-08-store.py", "function": "stores", "labels": ["fig:ket-two-stores"], "sha256": "05b392e81b6fb75b0d3a08996bafdef79f373be9654013d4259e1cd2f3aaa5fd", "kind": "graph", "alt": "Bars for the heat of one gram in kilojoules. Dry glycogen 17.5. Glycogen with its water between 3.5 and 4.4. Fat tissue between 23 and 35. Pure palmitic acid 38.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

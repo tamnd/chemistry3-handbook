@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b2-08-mark-at-the-end from figs/B2/b2-08-acts.py, function mark; fig:ket-mark -->
-<metadata id="m3-figure">{"name": "b2-08-mark-at-the-end", "source": "figs/B2/b2-08-acts.py", "function": "mark", "labels": ["fig:ket-mark"], "sha256": "3ca359d1687e489dcd82bb3391446ef479124707dd018510f78fc66f4ebc85bf", "kind": "mechanism", "alt": "Above, a chain of five carbon atoms with a benzene ring at the end. Two cuts take the atoms 1 and 2 and the atoms 3 and 4. A ring with one carbon atom as an acid is left. Below, a chain of four with one cut. A ring with two carbon atoms is left."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-mark-at-the-end", "source": "figs/B2/b2-08-acts.py", "function": "mark", "labels": ["fig:ket-mark"], "sha256": "598fd1f43407b1139435f67716c37395dc99c1270f71d5f1b5b6e4985fe0e72e", "kind": "mechanism", "alt": "Above, a chain of five carbon atoms with a benzene ring at the end. Two cuts take the atoms 1 and 2 and the atoms 3 and 4. A ring with one carbon atom as an acid is left. Below, a chain of four with one cut. A ring with two carbon atoms is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
