@@ -57,6 +57,7 @@ The absorbance in thousandths for four ways, from `spectra.csv`:
 | 2926.6 | 47 | 35 | 11 | 10 |
 | 2926.8 | 38 | 14 | 7 | 6 |
 | 2927.0 | 28 | 4 | 4 | 4 |
+
 And the quiet stretch, in hundred-thousandths, the first twenty of the hundred places in `quiet.csv`:
 
 | Scans | The absorbance at 2400, 2401 and so on up to 2419 cm⁻¹ |
