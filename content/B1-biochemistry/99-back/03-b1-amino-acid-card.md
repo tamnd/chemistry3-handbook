@@ -6,7 +6,7 @@ Copy this page and lay it beside the book. Chapter 3 makes the four groups, Chap
 
 ## Twenty side chains in four groups {#sec:b1-card-groups}
 
-The side chain is drawn as it is at pH 7. The $\mathrm{p}K_\mathrm{a}$ is a mean value for the side chain *in a chain* [@thurlkill2006]. The sign after it says which charge the group has when it has one.
+The side chain is drawn as it is at pH 7. The $\mathrm{p}K_\mathrm{a}$ was measured in short chains of alanine with one other group in them [@thurlkill2006], and only arginine is from another table [@wikipediaproteinogenic2026]. The sign after it says which charge the group has when it has one.
 
 | Group | Name | Short | Side chain at pH 7 | $\mathrm{p}K_\mathrm{a}$ in a chain |
 | -------- | ---------------- | ---------- | -------------------------------- | ---------------- |
@@ -35,7 +35,7 @@ Two groups more belong to each chain. The amino end has 8.00 and is positive bel
 
 A neighbour can move each of these values by one unit or by more (@sec:wat-moving-pka). So the card is for a chain that lies open in water. In a pocket of an enzyme, look for a measured number.
 
-The free amino acids have other values, because their two ends sit close together [@wikipediaproteinogenic2026]. In free glycine the acid end has 2.35 and the amino end 9.78.
+The free amino acids have other values, because their two ends sit close together [@nkuaminoacids2026; @wikipediaproteinogenic2026]. In free glycine the acid end has 2.35 and the amino end 9.78.
 
 ## What a residue weighs {#sec:b1-card-masses}
 
