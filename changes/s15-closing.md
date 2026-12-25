@@ -1,0 +1,1 @@
+- Changed: S15 has been read as one volume, and small mistakes in six chapters are repaired. Its page budget is counted in the draft of the twelve chapters: 388 pages, with 42 pages of solutions and 40 for the front and back matter that are still to be written, 470 in all.

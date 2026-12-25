@@ -1,7 +1,7 @@
 ---
 title: Hai danh sách
 source: content/F5-programming-and-data-for-chemists/11-graphs/01-two-lists.md
-source_hash: b86c261b
+source_hash: 73c4e7ac
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

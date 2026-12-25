@@ -1,0 +1,10 @@
+title: Lí thuyết Hückel
+budget: 48
+concepts: [huckel-method, resonance-integral, alternant-hydrocarbon]
+figures: [q1-12-opening-ring-and-ring, q1-12-three-views-benzene, q1-12-frame-and-cloud, q1-12-alpha-and-beta, q1-12-from-drawing-to-matrix, q1-12-number-your-atoms, q1-12-check-matrix, q1-12-chain-as-a-string, q1-12-levels-of-chains, q1-12-ring-in-a-circle, q1-12-turn-the-polygon, q1-12-rings-three-to-eight, q1-12-six-functions-of-benzene, q1-12-check-circle, q1-12-full-and-half-full, q1-12-gain-of-rings, q1-12-square-becomes-a-rectangle, q1-12-ions-of-rings, q1-12-fill-the-ring, q1-12-check-four-n-plus-two, q1-12-squares-of-numbers, q1-12-bonds-of-naphthalene, q1-12-charge-map-of-azulene, q1-12-why-azulene-is-blue, q1-12-check-bond-order, q1-12-heats-of-six, q1-12-order-against-length, q1-12-one-letter-four-values, q1-12-colours-of-chains, q1-12-check-beta, q1-12-what-is-left-out, q1-12-stars-on-atoms, q1-12-pairs-around-alpha, q1-12-two-electrons-two-zeros, q1-12-lab-compass-sheet, q1-12-data-lab-steps, q1-12-error-electrons-run-around, q1-12-error-any-ring-is-aromatic, q1-12-error-beta-is-a-constant, q1-12-summary-hueckel, q1-12-problem-red-to-blue, q1-12-problem-fullerene, q1-12-problem-graphene-edge]
+data: [heats-of-hydrogenation]
+sources: [atkins2016, carsky1988, clark2023, coulson1940, dunlop2023, frost1953, huckel1931, kistiakowsky1936, linstrom2026, michl1976, nistgeometry2022, schoonmaker2018, trucano1975, wikipediaanthracene2026, wikipediaazulene2026, wikipediabiphenyl2026, wikipediaconjugated2026, wikipediacyclobutadiene2026, wikipediacyclooctatetraene2026, wikipediacyclopentadiene2026, wikipediafullerene2026, wikipediagraphene2026, wikipediahueckel2026, wikipediahueckelrule2026, wikipediapentacene2026, wikipediapolyacetylene2026, wikipediaringcurrent2026, wikipediatetracene2026, wikipediatriangulene2026, wikipediatrimethylenemethane2026, wikipediatropylium2026]
+source: content/Q1-quantum-chemistry/12-huckel-theory/chapter.yaml
+source_hash: 0fe9c6f4
+translator: agent:vi-2026-12
+reviewed_by: ""

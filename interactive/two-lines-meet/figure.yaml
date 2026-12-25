@@ -1,0 +1,61 @@
+# F7, chapter 14. Two lines whose atoms change places faster and faster. The still picture is figs/F7/f7-14-two-lines-meet.py.
+# The checks: the border between one hill and two was found in Python by counting the tops of the curve on 80,001 points.
+inputs:
+  - key: fast
+    label: {en: "How fast the atoms jump (10 more is ten times faster)", vi: "Nguyên tử nhảy nhanh thế nào (thêm 10 là nhanh gấp mười)"}
+    min: 25
+    max: 52
+    step: 0.5
+    start: 32
+  - key: apart
+    label: {en: "Distance of the two lines, waves per second", vi: "Khoảng cách hai vạch, số dao động mỗi giây"}
+    min: 500
+    max: 6000
+    step: 500
+    start: 3000
+readout:
+  - key: jumps
+    label: {en: "Jumps of each atom in a second", vi: "Số lần nhảy của mỗi nguyên tử trong một giây"}
+    digits: 0
+  - key: need
+    label: {en: "The lines become one at", vi: "Hai vạch thành một khi đạt"}
+    digits: 0
+say:
+  two:
+    en: "Two hills. The atoms change places too slowly for this distance. The curve is always drawn to one height."
+    vi: "Hai đỉnh. Với khoảng cách này, các nguyên tử đổi chỗ quá chậm. Đường cong luôn được vẽ cùng một độ cao."
+  wide:
+    en: "One wide hill. The two lines have just met in the middle."
+    vi: "Một đỉnh rộng. Hai vạch vừa gặp nhau ở giữa."
+  one:
+    en: "One line in the middle. It gets narrower when the atoms jump still faster."
+    vi: "Một vạch ở giữa. Nó hẹp hơn nữa khi các nguyên tử nhảy còn nhanh hơn."
+checks:
+  - in: {fast: 25, apart: 3000}
+    out: {jumps: 316.227766016838, need: 6664.324407237548, say: two}
+  - in: {fast: 32, apart: 3000}
+    out: {jumps: 1584.893192461114, need: 6664.324407237548, say: two}
+  - in: {fast: 36, apart: 3000}
+    out: {jumps: 3981.071705534973, need: 6664.324407237548, say: two}
+  - in: {fast: 38, apart: 3000}
+    out: {jumps: 6309.57344480193, need: 6664.324407237548, say: two}
+  - in: {fast: 39, apart: 3000}
+    out: {jumps: 7943.282347242814, need: 6664.324407237548, say: wide}
+  - in: {fast: 45, apart: 3000}
+    out: {jumps: 31622.776601683792, need: 6664.324407237548, say: one}
+  - in: {fast: 52, apart: 3000}
+    out: {jumps: 158489.3192461114, need: 6664.324407237548, say: one}
+  - in: {fast: 30, apart: 500}
+    out: {jumps: 1000, need: 1110.720734539591, say: two}
+  - in: {fast: 30, apart: 1000}
+    out: {jumps: 1000, need: 2221.441469079183, say: two}
+  - in: {fast: 31, apart: 500}
+    out: {jumps: 1258.925411794168, need: 1110.720734539591, say: wide}
+  - in: {fast: 42, apart: 6000}
+    out: {jumps: 15848.93192461114, need: 13328.648814475097, say: wide}
+  - in: {fast: 41, apart: 6000}
+    out: {jumps: 12589.254117941662, need: 13328.648814475097, say: two}
+  - in: {fast: 33.5, apart: 1000}
+    out: {jumps: 2238.72113856834, need: 2221.441469079183, say: wide}
+  - in: {fast: 34, apart: 1000}
+    out: {jumps: 2511.88643150958, need: 2221.441469079183, say: wide}
