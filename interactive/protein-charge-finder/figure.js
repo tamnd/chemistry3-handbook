@@ -17,7 +17,7 @@ chbFigure("protein-charge-finder", (function () {
       text(14, 24, vi ? "phổ, với số proton đã thử" : "the spectrum, with the protons that you try", "start");
       svg += '<line x1="40" y1="170" x2="440" y2="170" stroke="#6B7280" stroke-width="1.5"/>';
       text(440, 212, "m/z", "end");
-      text(14, 246, vi ? "khối lượng tính từ mỗi đỉnh, g/mol; đường đứt: trung bình" : "the mass from each peak, g/mol; broken line: their mean", "start");
+      text(10, 246, vi ? "khối lượng từ mỗi đỉnh, g/mol; nét đứt: trung bình" : "mass from each peak, g/mol; broken line: their mean", "start");
       svg += '<line x1="40" y1="332" x2="440" y2="332" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>';
       PEAKS.forEach(function (p, i) {
         var x = across(p[0]), q = mass(v, i), h = 90 * p[1];
