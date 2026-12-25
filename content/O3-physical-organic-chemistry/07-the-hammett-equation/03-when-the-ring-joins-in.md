@@ -73,7 +73,7 @@ You now have three rulers, and here is the danger. With three rulers you can fit
 The benzyl chlorides at 60 °C on two rulers. With $\sigma^+$ the points lie nearer to the line. Is that a reason?
 :::
 
-@fig:ham-better-fit has the test. With σ the slope is $-2.0 \pm 0.3$ and $R^2 = 0.88$. With $\sigma^+$ it is $-1.8 \pm 0.2$ and $R^2 = 0.93$. The line is better. But there are seven points, and one of them, *para* methyl, does nearly all of it. If you had only the number $R^2$, you could not tell a real reason from luck.
+@fig:ham-better-fit has the test. With σ the slope is $-2.0 \pm 0.3$ and $R^2 = 0.88$. With $\sigma^+$ it is $-1.8 \pm 0.2$ and $R^2 = 0.94$. The line is better. But there are seven points, and one of them, *para* methyl, does nearly all of it. If you had only the number $R^2$, you could not tell a real reason from luck.
 
 What makes $\sigma^+$ a good choice here is not the fit. It is that the mechanism called for it *before* the fit was made: a plus grows on the carbon atom beside the ring, so pushing guests in *para* must stand out, and pulling guests must not. Then the data were looked at, and they agree. Even so, the *para* methyl group is still 1.9 times as fast as the new line says. So the reaction is not fully described.
 
