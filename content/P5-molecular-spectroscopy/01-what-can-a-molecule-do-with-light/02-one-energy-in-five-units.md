@@ -58,7 +58,7 @@ Hydrogen chloride, a gas that burns the lungs, has a band around 2886 cm⁻¹. W
 Now the test that catches most slips. One electronvolt for each particle is 96.5 kJ for each mole (@eq:lin-factor), and $0.358 \times 96.5 = 34.5$. The two last numbers agree, and they came from the same joules, so you have tested the last two steps only. For the first ones ask: is it infrared? A few micrometres, yes.
 :::
 
-You will not do these four steps each time. Keep one row of numbers in your head, or on the inside of your folder:
+You will not do these four steps each time. Keep one row of numbers in your head, or on the inside of your folder. They come from four constants of nature that are known to nine digits or more [@codata2022]:
 
 | one wave in a centimetre, 1 cm⁻¹, is | |
 |---|---|
@@ -74,7 +74,7 @@ Green light has a wavelength of about 550 nm. How much energy does it bring to a
 
 The wavenumber is $10^7/550 = 18{,}182$ cm⁻¹, because a centimetre has $10^7$ nanometres. At 11.96 J each this is 217.5 kJ/mol, and $217.5/96.49 = 2.25$ eV for one photon.
 
-It is a lot. To pull a mole of iodine molecules apart into atoms (@sec:hea-breaking-pays) you need 151 kJ, a number from the tables of heats of formation [@wagman1968]. A photon of 550 nm brings more than that, to *one* molecule, in one packet. The energy would also be enough for some weak bonds in other molecules. Whether the bond really breaks is another question, and Volume P9 asks it. Enough energy is only the entrance ticket.
+It is a lot. To pull a mole of iodine molecules apart into atoms (@sec:hea-breaking-pays) you need 151 kJ, a number from the tables of heats of formation [@wagman1968]. A photon of 550 nm brings more than that, to *one* molecule, in one packet. The energy would also be enough for some weak bonds in other molecules. Whether the bond breaks is another question, and Volume P9 asks it. Enough energy is only the entrance ticket.
 :::
 
 ::: example ex:wlt-photons-of-a-milliwatt (Is light made of many photons?)
@@ -87,7 +87,7 @@ That is a large number, but it is no longer beyond reach. A mole of molecules ha
 
 ## The heat of a room as a measuring stick {#sec:wlt-heat-as-a-stick}
 
-Is 2169 cm⁻¹ much or little for a molecule? A number alone never says. You need something to hold beside it, and nature gives you a good stick: the heat of the place where the molecule lives.
+Is 2169 cm⁻¹ much or little for a molecule? A bare number never says. You need something to hold beside it, and nature gives you a good stick: the heat of the place where the molecule lives.
 
 At the temperature $T$ molecules trade energies of about $kT$ when they meet. Divide by $hc$ and you have it in wavenumbers. At 298 K
 
@@ -108,7 +108,7 @@ How many molecules are in the upper one of two states, for each one in the lower
 :::
 
 ::: example ex:wlt-is-it-warm-enough (Is it warm enough?)
-A room has 298 K. Is it warm enough to put molecules into the upper state, (a) for the first step of turning in CO, 3.845 cm⁻¹, (b) for the bend of CO₂, 667 cm⁻¹, (c) for the stretch of CO₂ in which carbon moves against the two oxygens, 2349 cm⁻¹?
+A room has 298 K. Is it warm enough to put molecules into the upper state, (a) for the first step of turning in CO, 3.845 cm⁻¹, (b) for the bend of CO₂, 667 cm⁻¹, (c) for the stretch of CO₂ in which carbon moves against the two oxygens, 2349 cm⁻¹? The two numbers of CO₂ are from a table [@nistco2vib2026].
 
 *(a)* $3.845/207.1 = 0.0186$, and $\mathrm{e}^{-0.0186} = 0.98$. One state is nearly as full as the other. Yes, more than warm enough.
 

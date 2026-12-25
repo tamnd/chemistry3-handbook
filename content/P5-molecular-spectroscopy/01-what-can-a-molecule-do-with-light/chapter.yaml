@@ -1,0 +1,7 @@
+title: What Can a Molecule Do with Light?
+budget: 44
+concepts: [term-value, absorption-cross-section, spontaneous-emission, stimulated-emission]
+figures: [p5-01-where-the-light-went, p5-01-three-views-of-a-missing-line, p5-01-line-is-a-difference, p5-01-check-which-arrow, p5-01-co-line-by-line, p5-01-waves-in-a-centimetre, p5-01-one-photon-five-numbers, p5-01-ruler-of-energy, p5-01-heat-of-a-room-as-a-stick, p5-01-check-unit-slip, p5-01-four-jobs, p5-01-ladder-in-a-ladder, p5-01-map-of-the-light, p5-01-check-which-job, p5-01-what-room-heat-reaches, p5-01-three-ways, p5-01-called-light-goes-along, p5-01-why-the-crowd-below-decides, p5-01-balance-of-einstein, p5-01-called-over-free, p5-01-check-more-light, p5-01-transmittance-and-absorbance, p5-01-axis-that-runs-backwards, p5-01-what-the-machine-did, p5-01-four-spectra-one-page, p5-01-check-read-the-axes, p5-01-lab-stick-of-energies, p5-01-lab-cards-on-the-stick, p5-01-data-first-look, p5-01-strong-red-weak-blue, p5-01-wrong-line-is-a-level, p5-01-opening-tube-and-comb, p5-01-from-tube-to-levels, p5-01-summary-map]
+sims: []
+data: [P5/nbs-gas-bands-1960]
+sources: [savallalemany2016, plyler1960, wagman1968, huberherzberg2026, nistwebbookco2026, wikipediaeinsteincoefficients2026, wikipediastimulatedemission2026, wikipediamaser2026, gordon1954, wright2020ir, epaco2026, nistco2vib2026, nistwatervib2026, codata2022]

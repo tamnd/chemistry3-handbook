@@ -56,7 +56,7 @@ If you are within 5 cm⁻¹, you have read well. The print has no more to give, 
 
 **The steps.** In strip A there are ten steps between the triangles. The ends are 14.385 and 14.724 µm, so 695.2 and 679.2 cm⁻¹, and one step is 1.6 cm⁻¹. In strip C there are nine steps between 22.070 and 22.707 THz, so between 736.2 and 757.4 cm⁻¹, and one step is 2.4 cm⁻¹.
 
-What happens if you change the *distance* alone? The triangles of strip A are 0.339 µm apart, and $10{,}000/0.339$ is 29,500. This number is nonsense, but it looks like a result. A distance between wavelengths has no fixed energy. A distance between frequencies has one, so in strip C the short way works: $0.637$ THz is 21.2 cm⁻¹.
+What happens if you change only the *distance*? The triangles of strip A are 0.339 µm apart, and $10{,}000/0.339$ is 29,500. This number is nonsense, but it looks like a result. A distance between wavelengths has no fixed energy. A distance between frequencies has one, so in strip C the short way works: $0.637$ THz is 21.2 cm⁻¹.
 
 **The upper state.** At 298 K one state holds 0.040 of the other for strip A, and 0.029 for C. For D it is about 0.01, for E 0.002 and for B 0.00003. In all five tubes nearly all molecules begin at the bottom of the shaking ladder. In A and C a few do not. They give weak lines of their own, and they are one reason why these two strips are not as clean as strip B.
 

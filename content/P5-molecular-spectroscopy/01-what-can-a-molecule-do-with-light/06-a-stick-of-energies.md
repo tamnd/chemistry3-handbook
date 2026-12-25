@@ -49,7 +49,7 @@ The strip with its seven parts, and one part of it enlarged with the small marks
 4. Tear the second sheet into sixteen pieces: fold it four times in the middle, open it, and tear along the folds. Put two pieces into the waste paper. Copy one line of @fig:wlt-lab-cards-on-the-stick onto each of the others.
 
 ::: figure fig:wlt-lab-cards-on-the-stick {fig=p5-01-lab-cards-on-the-stick width=1}
-The fourteen cards. The energies of molecules are those of this chapter. The two heats are $kT$ for one mole and for one molecule.
+The fourteen cards. The energies of molecules are those of this chapter, and the O-H stretch is a value for water [@nistwatervib2026]. The two heats are $kT$ for one mole and for one molecule.
 :::
 
 5. Compute the wavenumber of each card and write it on its back. @eq:wlt-ten-thousand does the micrometres, and a nanometre is a thousandth of one. For gigahertz divide by 29.98. For the others use 8066 cm⁻¹ for each electronvolt and 83.59 cm⁻¹ for each kJ/mol.

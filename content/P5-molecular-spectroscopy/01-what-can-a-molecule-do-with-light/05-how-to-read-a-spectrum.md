@@ -42,7 +42,7 @@ A strong dye has $\varepsilon = 10^5$ L/(mol cm) at the top of its band. How lar
 
 *The shadow.* $\sigma = 3.82\times 10^{-21} \times 10^5 = 3.82\times 10^{-16}$ cm². One ångström is $10^{-8}$ cm, so a square ångström is $10^{-16}$ cm², and the shadow is 3.8 Å². A round disc of this area has a radius of 1.1 Å.
 
-*The molecule.* A flat ring of six carbon atoms alone covers more than this, and a dye has several rings. So even a strong dye catches only a part of the light that goes through its own area.
+*The molecule.* A flat ring of six carbon atoms already covers more than this, and a dye has several rings. So even a strong dye catches only a part of the light that goes through its own area.
 
 *The same number a second way.* Take a layer with 0.916 for $n\sigma l$, which is $-\ln 0.40$. It lets 40 percent through. Its absorbance is $0.916/2.303 = 0.398$, and $-\log_{10} 0.40 = 0.398$. The two laws agree.
 :::

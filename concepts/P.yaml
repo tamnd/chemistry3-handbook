@@ -1356,7 +1356,7 @@
     vi: số hạng phổ
   forms:
     en: [term values]
-  home: P5/01-what-can-a-molecule-do-with-light
+  home: P5/01-what-can-a-molecule-do-with-light/02-one-energy-in-five-units
   prerequisites: [energy-level, wavenumber]
 - id: absorption-cross-section
   term:
@@ -1364,19 +1364,19 @@
     vi: tiết diện hấp thụ
   forms:
     en: [absorption cross sections]
-  home: P5/01-what-can-a-molecule-do-with-light
+  home: P5/01-what-can-a-molecule-do-with-light/05-how-to-read-a-spectrum
   prerequisites: [photon, absorbance]
 - id: spontaneous-emission
   term:
     en: spontaneous emission
     vi: phát xạ tự phát
-  home: P5/01-what-can-a-molecule-do-with-light
+  home: P5/01-what-can-a-molecule-do-with-light/04-up-down-and-pushed-down
   prerequisites: [energy-level, photon]
 - id: stimulated-emission
   term:
     en: stimulated emission
     vi: phát xạ cưỡng bức
-  home: P5/01-what-can-a-molecule-do-with-light
+  home: P5/01-what-can-a-molecule-do-with-light/04-up-down-and-pushed-down
   prerequisites: [spontaneous-emission]
 - id: transition-dipole
   term:

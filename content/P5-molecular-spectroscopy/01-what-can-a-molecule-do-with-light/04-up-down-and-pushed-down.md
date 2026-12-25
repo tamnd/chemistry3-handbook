@@ -48,7 +48,7 @@ Put the numbers of the last sections into it.
 - For the first step of turning, the upper state is 98 percent as full as the lower one. Of each 100 packets that are taken, 98 are given back, and the line is made by the small rest. This line gets stronger when the gas is *colder*.
 - With more molecules above than below, the difference changes its sign. The beam gets *stronger* on its way.
 
-Heat alone can never do the last thing, because the factor of Boltzmann is always smaller than one. You need a trick. In 1953 three people at Columbia University in New York, Charles Townes, James Gordon and Herbert Zeiger, had one [@wikipediamaser2026]. They took ammonia. Its lowest level is split into a pair, 0.80 cm⁻¹ apart, because the nitrogen can be on two sides of the three hydrogens (@sec:box-two-wells). In a bottle at 298 K, of 1000 molecules in this pair 501 are in the lower state and 499 in the upper one. That is nearly even, and still the wrong way round. So they sent a beam of the molecules through an electric field that let only the upper ones through to a metal box. There a little light of 24.0 GHz called the first molecules down, their light called more, and the box began to sing. The paper of 1954 bears the title "Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH₃" [@gordon1954]. The machine got the name **maser**, for microwaves that are made stronger by called light. With visible light the same idea is the laser.
+Heat can never do the last thing, because the factor of Boltzmann is always smaller than one. You need a trick. In 1953 three people at Columbia University in New York, Charles Townes, James Gordon and Herbert Zeiger, had one [@wikipediamaser2026]. They took ammonia. Its lowest level is split into a pair, 0.80 cm⁻¹ apart, because the nitrogen can be on two sides of the three hydrogens (@sec:box-two-wells). In a bottle at 298 K, of 1000 molecules in this pair 501 are in the lower state and 499 in the upper one. That is nearly even, and still the wrong way round. So they sent a beam of the molecules through an electric field that let only the upper ones through to a metal box. There a little light of 24.0 GHz called the first molecules down, their light called more, and the box began to sing. The paper of 1954 bears the title "Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH₃" [@gordon1954]. The machine got the name **maser**, for microwaves that are made stronger by called light. With visible light the same idea is the laser.
 
 ## What the two ways down have to do with each other {#sec:wlt-balance}
 
@@ -62,7 +62,7 @@ Take molecules with two single states in a closed box. The walls, the gas and th
 *The balance.* As many go up as come down (@fig:wlt-balance-of-einstein):
 $$ N_l\,B\rho = N_u\,(A + B'\rho). $$ {#eq:wlt-balance}
 
-*First use: a very hot box.* When $T$ grows without end, the light grows without end too, and $A$ can be forgotten beside $B'\rho$. At the same time $N_u/N_l$ goes to one. So $B = B'$. But $B$ and $B'$ belong to the molecule and know nothing of the temperature. If they are equal in the hot box, they are equal always. Light calls down as well as it lifts.
+*First use: a box as hot as you like.* When $T$ grows without end, the light grows without end too, and $A$ can be forgotten beside $B'\rho$. At the same time $N_u/N_l$ goes to one. So $B = B'$. But $B$ and $B'$ belong to the molecule and know nothing of the temperature. If they are equal in the hot box, they are equal always. Light calls down as well as it lifts.
 
 *Second use: any box.* Now $N_u/N_l = \mathrm{e}^{-x}$ with $x = h\nu/kT$. Divide the balance by $N_u$:
 $$ \mathrm{e}^{x} B\rho = A + B\rho, \quad\text{so}\quad \frac{B\rho}{A} = \frac{1}{\mathrm{e}^{x} - 1}. $$ {#eq:wlt-called-over-free}
@@ -109,7 +109,7 @@ Is there no limit? There is one, and @eq:wlt-net has it. If the light is so stro
 
 ::: check chk:up-down-and-pushed-down
 1. In @fig:wlt-why-the-crowd-below-decides, how many packets would the beam lose or win with six molecules below and six above? And with two below and ten above?
-2. Why can heat alone never make a maser?
+2. Why can heat never make a maser?
 3. @fig:wlt-check-more-light has two pictures: the light behind the tube, and the share that passes. What does a lamp of twice the brightness change in each one?
 4. An astronomer finds a cloud of gas at 10 K. Do lifted CO molecules in it fall by themselves or because light calls them, if only the light of 10 K is there? Use $kT/hc = 6.95$ cm⁻¹ and the line at 3.845 cm⁻¹.
 :::

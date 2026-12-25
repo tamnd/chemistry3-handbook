@@ -50,7 +50,7 @@ Three molecules on paper. From the first to the second only the lower level has 
 
 So a spectrum never shows you a level. It shows distances between levels, all of them mixed, on one axis. A molecule with ten states can have up to $10 \times 9/2 = 45$ distances, and so up to 45 lines. The work of this volume is to go back: from a heap of distances to a ladder that has them.
 
-One more thing follows. Two arrows at different heights can have the same length. Then two different pairs of states draw one line, and nobody can tell from this line alone which pair it was.
+One more thing follows. Two arrows at different heights can have the same length. Then two different pairs of states draw one line, and nobody can tell from this one line which pair it was.
 
 ::: figure fig:wlt-check-which-arrow {fig=p5-01-check-which-arrow width=1}
 For question 1. Four states of a molecule and four arrows. The numbers are the energies as waves for each centimetre, a unit that the next section explains.
@@ -78,7 +78,7 @@ None of this is noise. The spacing is the length of the bond, and Chapter 3 read
 
 ::: check chk:a-gap-in-the-light
 1. Which of the four arrows of @fig:wlt-check-which-arrow gives the dark line at 2000? Is it only one?
-2. Somebody says: "The molecule has a level at 2172.76." What is wrong with this sentence, and what does the line really tell?
+2. Somebody says: "The molecule has a level at 2172.76." What is wrong with this sentence, and what does the line tell?
 3. A gas has only three states. How many absorption lines can it have at most? What could be a reason that you see fewer?
 4. In a cold gas some lines are missing that a warm gas shows. The law @law:wlt-energy-must-fit has a sentence that says why. Which one?
 :::
