@@ -33,7 +33,7 @@ $$ \frac{\qty{1811.7}{MJ}}{\qty{2.2021}{MJ/kg}} = \qty{822.7}{kg} . $$
 Hãy nhớ con số này: *một nồi cần hơn một kilôgam hơi nước một chút cho mỗi kilôgam nước*. Phải như thế thôi. Ở phía này của vách, một kilôgam hơi ngưng thành nước, và ở phía kia, một kilôgam nước thành hơi. Hai nhiệt ẩn gần bằng nhau. Phần lẻ trên 1 là để đun nóng nước mía.
 
 ::: figure fig:enf-evaporator-with-energy {fig=t1-08-evaporator-with-energy width=1}
-Nồi cô đặc của @ex:enf-evaporator. Mỗi dòng có số kilôgam và số megajun của mình, với mốc không là nước và nước mía ở 0 °C.
+Nồi cô đặc của @ex:enf-evaporator. Mỗi dòng có số kilôgam và số megajun của mình, với mốc 0 là nước và nước mía ở 0 °C.
 :::
 
 ::: figure fig:enf-evaporator-widths {fig=t1-08-evaporator-widths width=1}
@@ -101,7 +101,7 @@ Trước và sau, vẽ lại theo ý tưởng. Phía trên là các nồi hở �
 
 Ở Chương 1 bạn đã gặp Norbert Rillieux. Năm 1843 và năm 1846, ông nhận các bằng sáng chế cho những cái nồi nối tiếp nhau [@inventrillieux2026; @parishesrillieux2026]. Bây giờ bạn thấy được ý ấy hay đến đâu. Các nồi hở trên lửa cần nhiệt mới cho từng kilôgam nước. Ba nồi kín chỉ cần chừng một phần ba, và bảng của chúng ta cho biết vì sao.
 
-Mà các con số chỉ là một nửa câu chuyện. Nước mía đang sôi không còn phải múc bằng tay từ nồi này sang nồi kia nữa. Những người làm việc ấy là người nô lệ, và họ bị bỏng. Chương 1 đã kể cái máy thay đổi điều gì cho họ, và điều gì thì không.
+Mà các con số chỉ là một nửa câu chuyện. Nước mía đang sôi không còn phải múc bằng tay từ nồi này sang nồi kia nữa. Những người làm việc ấy là người bị bắt làm nô lệ, và họ bị bỏng. Chương 1 đã kể cái máy thay đổi điều gì cho họ, và điều gì thì không.
 
 Ngày nay nước quả, sữa, nước biển và nước kiềm của nhà máy giấy đều chảy qua những cái nồi nối tiếp nhau. Ít có ý tưởng nào tiết kiệm được nhiều nhiên liệu hơn thế.
 

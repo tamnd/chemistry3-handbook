@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Các câu hỏi trong từng mục
 
 ::: answer chk:enf-second-book
-1. Cái bơm: $\dot Q$ bằng không, còn $\dot W_\mathrm{s}$ lớn hơn không. Lò sưởi: $\dot W_\mathrm{s}$ bằng không, còn $\dot Q$ nhỏ hơn không, vì nhiệt đi ra. Cái van: cả hai bằng không. Bộ đun có dây điện: $\dot Q$ bằng không, còn $\dot W_\mathrm{s}$ lớn hơn không, vì ta tính dây điện chung với trục. Nhiệt được làm ra ở bên trong đường bao.
+1. Cái bơm: $\dot Q$ bằng không, còn $\dot W_\mathrm{s}$ lớn hơn 0. Lò sưởi: $\dot W_\mathrm{s}$ bằng không, còn $\dot Q$ nhỏ hơn 0, vì nhiệt đi ra. Cái van: cả hai bằng không. Bộ đun có dây điện: $\dot Q$ bằng không, còn $\dot W_\mathrm{s}$ lớn hơn 0, vì ta tính dây điện chung với trục. Nhiệt được làm ra ở bên trong đường bao.
 2. Vì năng lượng không được tạo ra và cũng không bị tiêu hao. Nó chỉ đổi dạng.
 3. Công đẩy bị tính hai lần. Nó đã có sẵn trong $h$.
 4. Một kilôgam cho $9{,}81 \times 230 = 2256$ J, và $2{,}256/4{,}18 = 0{,}54$ K. Đó là nhiều nhất, khi không có nhiệt nào vào không khí và không có gì bay hơi.
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Những bước đầu tiên
 
 ::: answer exr:enf-which-terms-are-zero
-*(a)* $\dot W_\mathrm{s}$ lớn hơn không, $\dot Q$ gần bằng không. *(b)* $\dot Q$ nhỏ hơn không, $\dot W_\mathrm{s}$ bằng không. *(c)* $\dot W_\mathrm{s}$ nhỏ hơn không, $\dot Q$ bằng không. *(d)* $\dot W_\mathrm{s}$ lớn hơn không, $\dot Q$ nhỏ hơn không và lớn đúng bằng thế. *(e)* Cả hai bằng không. *(f)* $\dot W_\mathrm{s}$ lớn hơn không. Tất cả đều ở trạng thái dừng, trừ cái ấm.
+*(a)* $\dot W_\mathrm{s}$ lớn hơn 0, $\dot Q$ gần bằng không. *(b)* $\dot Q$ nhỏ hơn 0, $\dot W_\mathrm{s}$ bằng không. *(c)* $\dot W_\mathrm{s}$ nhỏ hơn 0, $\dot Q$ bằng không. *(d)* $\dot W_\mathrm{s}$ lớn hơn 0, $\dot Q$ nhỏ hơn 0 và lớn đúng bằng thế. *(e)* Cả hai bằng không. *(f)* $\dot W_\mathrm{s}$ lớn hơn 0. Tất cả đều ở trạng thái dừng, trừ cái ấm.
 :::
 
 ::: solution exr:enf-which-terms-are-zero
@@ -97,7 +97,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:enf-through-the-valve
-*(a)* 2705,9 và 503,8 kJ/kg, trước và sau như nhau. *(b)* 115 °C. *(c)* 3,8 phần trăm. *(d)* $\dot W_\mathrm{s}$ nhỏ hơn không, và $h_2$ nhỏ hơn.
+*(a)* 2705,9 và 503,8 kJ/kg, trước và sau như nhau. *(b)* 115 °C. *(c)* 3,8 phần trăm. *(d)* $\dot W_\mathrm{s}$ nhỏ hơn 0, và $h_2$ nhỏ hơn.
 :::
 
 ::: solution exr:enf-through-the-valve
@@ -242,9 +242,9 @@ Hãy chuyển hai công đẩy sang vế trái. Ở đó mỗi $u$ gặp $pv$ c�
 ::: hint exr:enf-the-zero-drops-out
 *(a)* Vế phải trở thành $\sum_\mathrm{out}\dot m\,(h + a) - \sum_\mathrm{in}\dot m\,(h + a)$. Phần mới là $a\left(\sum_\mathrm{out}\dot m - \sum_\mathrm{in}\dot m\right)$, và dấu ngoặc bằng không, vì khối lượng khớp.
 
-*(c)* Hãy tách mỗi dòng thành phần đường và phần nước. Phần mới là $a$ nhân với "đường ra trừ đường vào", cộng với $b$ nhân với hiệu như thế của nước. Nếu không có gì phản ứng thì cả hai bằng không. *(d)* Mốc không dời đi $a = 4{,}18 \times 273 = 1141$ kJ/kg. Trong sổ thứ nhất, ở phía đi ra thiếu 0,05 kg/s, vậy nhiệt thay đổi $0{,}05 \times 1141 = 57$ kW, dù chẳng có ai chạm vào nhà máy.
+*(c)* Hãy tách mỗi dòng thành phần đường và phần nước. Phần mới là $a$ nhân với "đường ra trừ đường vào", cộng với $b$ nhân với hiệu như thế của nước. Nếu không có gì phản ứng thì cả hai bằng không. *(d)* Mốc 0 dời đi $a = 4{,}18 \times 273 = 1141$ kJ/kg. Trong sổ thứ nhất, ở phía đi ra thiếu 0,05 kg/s, vậy nhiệt thay đổi $0{,}05 \times 1141 = 57$ kW, dù chẳng có ai chạm vào nhà máy.
 
-*(e)* Khi ấy "đường ra trừ đường vào" không còn bằng không nữa, và đáp số tuỳ vào $a$. Mốc không của các chất khác nhau không còn chọn tự do được. Phải buộc chúng lại với nhau, và Chương 9 làm việc đó.
+*(e)* Khi ấy "đường ra trừ đường vào" không còn bằng không nữa, và đáp số tuỳ vào $a$. Mốc 0 của các chất khác nhau không còn chọn tự do được. Phải buộc chúng lại với nhau, và Chương 9 làm việc đó.
 :::
 
 ::: answer exr:enf-showers-of-a-town

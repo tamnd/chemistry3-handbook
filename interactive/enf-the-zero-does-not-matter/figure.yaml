@@ -23,7 +23,7 @@ readout:
 say:
   book:
     en: "This is the zero of this book. The dashed line and the red line are one line."
-    vi: "Đây là mốc không của sách này. Đường nét đứt và đường đỏ trùng nhau."
+    vi: "Đây là mốc 0 của sách này. Đường nét đứt và đường đỏ trùng nhau."
   small:
     en: "Each number in the table is smaller now. But the step from 40 to 60 °C is as high as before."
     vi: "Giờ mọi số trong bảng đều nhỏ hơn. Nhưng bậc từ 40 đến 60 °C vẫn cao như trước."

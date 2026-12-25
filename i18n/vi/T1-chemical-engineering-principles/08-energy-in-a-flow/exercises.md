@@ -11,7 +11,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình v�
 ## Những bước đầu tiên
 
 ::: exercise exr:enf-which-terms-are-zero {level=1 kind=context}
-Đường bao đi quanh từng vật. Với $\dot Q$ và với $\dot W_\mathrm{s}$, hãy nói nó lớn hơn không, nhỏ hơn không hay bằng không. Rồi nói cái hộp có ở trạng thái dừng không.
+Đường bao đi quanh từng vật. Với $\dot Q$ và với $\dot W_\mathrm{s}$, hãy nói nó lớn hơn 0, nhỏ hơn 0 hay bằng không. Rồi nói cái hộp có ở trạng thái dừng không.
 
 - *(a)* Một máy sấy tóc đã chạy được một phút.
 - *(b)* Một lò sưởi chứa nước ấm chảy qua, lưu lượng không đổi.
@@ -99,7 +99,7 @@ Cho @exr:enf-a-net-of-steam. Một dòng chưa có số. Trong máy sấy và tr
 - *(a)* Vì sao hơi nước sau cái van lại quá nóng, dù chẳng có ai đun nó?
 - *(b)* Phải phun vào bao nhiêu nước?
 - *(c)* Máy sấy được bao nhiêu nhiệt, và cái nồi được bao nhiêu?
-- *(d)* Nước quay về nồi hơi: 600 kg ở 180 °C, và 400 kg trong số nước từ cái nồi, ở 120 °C. Phần còn lại xả ra. Nồi hơi cần bao nhiêu nhiệt?
+- *(d)* Nước quay về nồi hơi: 600 kg ở 180 °C, và 400 kg trong số nước chảy ra từ cái nồi, ở 120 °C. Phần còn lại xả ra. Nồi hơi cần bao nhiêu nhiệt?
 - *(e)* Hãy kiểm tra bằng đường bao quanh cả nhà máy.
 :::
 
@@ -178,8 +178,8 @@ Mỗi con số $h$ trong bảng được thay bằng $h + a$, với cùng một 
 
 - *(a)* Hãy chứng tỏ rằng với một cái hộp ở trạng thái dừng có bao nhiêu dòng cũng được, @eq:enf-flow vẫn cho $\dot Q + \dot W_\mathrm{s}$ như trước.
 - *(b)* Để làm việc này, bạn cần đến phép cân bằng nào nữa?
-- *(c)* Một dòng có hai chất, chẳng hạn nước mía có đường và nước. Mốc không của đường dời đi $a$, còn của nước dời đi $b$. Hãy chứng tỏ rằng đáp số vẫn giữ nguyên, nếu không có gì phản ứng.
-- *(d)* Có người để sót 5 phần trăm số kilôgam đi ra trong sổ thứ nhất. $\dot Q$ thay đổi bao nhiêu khi mốc không dời từ 0 °C xuống $-273$ °C? Trong phép tính này, hãy lấy 1 kg/s nước với 4,18 kJ/(kg K).
+- *(c)* Một dòng có hai chất, chẳng hạn nước mía có đường và nước. Mốc 0 của đường dời đi $a$, còn của nước dời đi $b$. Hãy chứng tỏ rằng đáp số vẫn giữ nguyên, nếu không có gì phản ứng.
+- *(d)* Có người để sót 5 phần trăm số kilôgam đi ra trong sổ thứ nhất. $\dot Q$ thay đổi bao nhiêu khi mốc 0 dời từ 0 °C xuống $-273$ °C? Trong phép tính này, hãy lấy 1 kg/s nước với 4,18 kJ/(kg K).
 - *(e)* Trong câu (c), điều gì xảy ra khi đường biến thành chất khác?
 :::
 

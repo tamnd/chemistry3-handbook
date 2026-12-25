@@ -100,6 +100,6 @@ Cái nào lớn nhất? Theo phép tính của chúng tôi là cái bình. Bạn
 
 Mỗi thay đổi là một thí nghiệm mới với cùng phần an toàn ấy, và người lớn lại là người rót.
 
-- Lấy hai lượng bằng nhau, mỗi bên 200 g. Bạn chờ đợi nhiệt độ nào? Có cần đến cân không?
+- Lấy hai lượng bằng nhau, mỗi bên 200 g. Bạn nghĩ sẽ được nhiệt độ nào? Có cần đến cân không?
 - Lấy ít nước hơn, 50 g nước lạnh và 100 g nước ấm. Khoảng lệch lớn hơn hay nhỏ hơn? Điều đó nói gì về cái bình?
 - Đậy hờ một cái nắp lên bình B trong lúc người lớn đọc và ghi. Mũi tên nào mảnh đi?

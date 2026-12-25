@@ -24,7 +24,7 @@ Trong nhiều cuốn sách, công mang dấu ngược lại: dương khi cái h�
 
 ## Từ đây đi tiếp
 
-Chương 9 để các chất phản ứng với nhau, và khi ấy việc tự chọn mốc không cần thêm một quy tắc mới. Chương 10 mở số hạng *tích lại*, và Houston trở lại cùng với nó. Chương 12 đặt giá cho hơi nước. Tập T2 tính xem cái vách phải lớn bao nhiêu. Tập P3 trả lời câu hỏi mà chương này chỉ nêu ra được: mọi việc đi về phía nào?
+Chương 9 để các chất phản ứng với nhau, và khi ấy việc tự chọn mốc 0 cần thêm một quy tắc mới. Chương 10 mở số hạng *tích lại*, và Houston trở lại cùng với nó. Chương 12 đặt giá cho hơi nước. Tập T2 tính xem cái vách phải lớn bao nhiêu. Tập P3 trả lời câu hỏi mà chương này chỉ nêu ra được: mọi việc đi về phía nào?
 
 ## Những cuốn sách khác
 

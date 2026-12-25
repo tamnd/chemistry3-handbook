@@ -29,7 +29,7 @@ Trong tập này, tất cả các lối chỉ có thế (@fig:enf-what-carries-e
 
 Dấu chấm nghĩa là "trong mỗi giây", giống như ở lưu lượng khối lượng. Một kilôjun mỗi giây là một kilôoát.
 
-Một quy tắc về dấu sẽ giúp bạn tránh được rắc rối: *cái gì đi vào hộp thì mang dấu dương*. Lò sưởi làm ấm căn phòng thì cho nhiệt đi, vậy với lò sưởi $\dot Q$ nhỏ hơn không. Tuabin cho công đi, vậy $\dot W_\mathrm{s}$ của nó nhỏ hơn không.
+Một quy tắc về dấu sẽ giúp bạn tránh được rắc rối: *cái gì đi vào hộp thì mang dấu dương*. Lò sưởi làm ấm căn phòng thì cho nhiệt đi, vậy với lò sưởi $\dot Q$ nhỏ hơn 0. Tuabin cho công đi, vậy $\dot W_\mathrm{s}$ của nó nhỏ hơn 0.
 
 ::: definition def:enf-energy-balance (Cân bằng năng lượng) {lean="none: gọi tên cách ghi sổ cho một cái hộp có thật"}
 Hãy vẽ một đường khép kín và chọn một khoảng thời gian. Năng lượng đi qua đường ấy vào trong, trừ năng lượng đi qua nó ra ngoài, là năng lượng tích lại bên trong. Cách ghi sổ này là phép **cân bằng năng lượng** của cái hộp. Khi bên trong không có gì thay đổi theo thời gian, năng lượng đi ra bằng năng lượng đi vào.
@@ -110,7 +110,7 @@ Câu hỏi tự kiểm tra. Bốn cái hộp: một cái bơm cùng động cơ 
 :::
 
 ::: check chk:enf-second-book
-1. Hãy trả lời câu hỏi của @fig:enf-check-which-terms. Với những số hạng khác không, hãy nói chúng lớn hơn hay nhỏ hơn không.
+1. Hãy trả lời câu hỏi của @fig:enf-check-which-terms. Với những số hạng khác không, hãy nói chúng lớn hơn hay nhỏ hơn 0.
 2. Trong phép cân bằng của một chất có số hạng *tạo ra*. Vì sao trong phép cân bằng năng lượng không có?
 3. Một bạn viết $\dot Q + \dot W_\mathrm{s} + pV = \sum_\mathrm{out}\dot m h - \sum_\mathrm{in}\dot m h$, "vì phải đẩy dòng vào trong". Bạn nói gì?
 4. Nước từ một cái hồ rơi xuống thung lũng thấp hơn 230 m và đổ vào một vũng nước. Vũng nước ấm hơn nhiều nhất bao nhiêu?

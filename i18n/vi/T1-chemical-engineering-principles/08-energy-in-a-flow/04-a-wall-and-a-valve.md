@@ -39,7 +39,7 @@ $$ \qty{3.9}{kJ/(kg.K)} \times \qty{6.8}{K} = \qty{26.5}{kJ/kg} . $$
 Nhà máy sữa của @ex:enf-milk. Dải đỏ rộng chạy vòng tròn bên trong nhà máy. Chỉ một dải mảnh đi vào từ bên ngoài.
 :::
 
-Sữa lạnh có thể ấm quá mức nửa đường không? Hai dòng lớn bằng nhau. Nếu nghĩ đến một hỗn hợp, bạn chờ đợi 38 °C, ở chính giữa 4 và 72. Nhưng hai dòng có trộn vào nhau đâu. Kết quả tuỳ ở chỗ chúng chảy theo chiều nào.
+Sữa lạnh có thể ấm quá mức nửa đường không? Hai dòng lớn bằng nhau. Nếu nghĩ đến một hỗn hợp, bạn sẽ đoán 38 °C, ở chính giữa 4 và 72. Nhưng hai dòng có trộn vào nhau đâu. Kết quả tuỳ ở chỗ chúng chảy theo chiều nào.
 
 ::: figure fig:enf-enthalpy-handed-over {fig=t1-08-enthalpy-handed-over width=1}
 Nhiệt độ dọc theo vách khi hai dòng bằng nhau. Bên trái, cả hai chảy cùng chiều: khéo nhất thì chúng gặp nhau ở chính giữa. Bên phải, chúng chảy ngược chiều: ở chỗ nào dòng nóng cũng nóng hơn một chút, và dòng lạnh có thể đi ra gần nóng bằng lúc dòng nóng đi vào.

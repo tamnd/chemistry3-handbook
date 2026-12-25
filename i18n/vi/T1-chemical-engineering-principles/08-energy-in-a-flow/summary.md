@@ -16,7 +16,7 @@ Cả chương trên một tấm thẻ: đường bao, các dòng có hai nhãn, 
 - *Cuốn sổ:* nhiệt và công đi vào chính là phần mà các dòng có thêm khi đi ra (@thm:enf-flow).
 - *Việc đẩy đã được trả.* $h = u + pv$ đã tính nó rồi, vậy đừng cộng thêm lần nữa (@sec:enf-pushing).
 - *Độ cao và tốc độ* nhỏ so với một kelvin, và bạn kiểm tra điều này một lần (@ex:enf-small-terms).
-- *Mốc không do bạn chọn,* nhưng trong một phép tính chỉ có một mốc (@def:enf-specific-enthalpy).
+- *Mốc 0 do bạn chọn,* nhưng trong một phép tính chỉ có một mốc (@def:enf-specific-enthalpy).
 - *Một hỗn hợp* nằm trên đoạn nối hai dòng và không bao giờ nằm cao hơn dòng nóng (@sec:enf-mixing).
 - *Nhiệt hiện* làm nhiệt kế nhích lên (@def:enf-sensible-heat). *Nhiệt ẩn* thì không, và với nước nó lớn hơn hẳn (@def:enf-latent-heat).
 - *Một dòng hơi nước* bằng nhiệt chia cho nhiệt ẩn (@sec:enf-why-steam).
@@ -31,7 +31,7 @@ Cả chương trên một tấm thẻ: đường bao, các dòng có hai nhãn, 
 
 | Kí hiệu hoặc công thức | Ý nghĩa | Ở đâu |
 | ------------------------------------- | ---------------------------------- | ---------------- |
-| $h$ | enthalpy của một kilôgam, tính từ một mốc không đã chọn | @def:enf-specific-enthalpy |
+| $h$ | enthalpy của một kilôgam, tính từ một mốc 0 đã chọn | @def:enf-specific-enthalpy |
 | $\dot H = \dot m h$ | năng lượng mà một dòng mang theo, tính bằng kW | @eq:enf-flow |
 | $\dot Q$, $\dot W_\mathrm{s}$ | nhiệt và công trên trục, mang dấu dương khi đi vào | @sec:enf-four-ways |
 | $\dot Q + \dot W_\mathrm{s} = \sum_\mathrm{out}\dot m h - \sum_\mathrm{in}\dot m h$ | phép cân bằng của một cái hộp ở trạng thái dừng | @eq:enf-flow |
@@ -45,7 +45,7 @@ Cả chương trên một tấm thẻ: đường bao, các dòng có hai nhãn, 
 Ngày mai, hãy trả lời khi sách đang gấp. Nếu câu nào chưa ra, hãy trở lại mục ghi trong ngoặc.
 
 1. Vì sao nội năng $u$ không đứng trong sổ của một dòng? (@sec:enf-pushing)
-2. Hai cái bảng hơi nước có hai mốc không khác nhau. Khi nào điều này gây hại, và khi nào thì không? (@sec:enf-own-zero)
+2. Hai cái bảng hơi nước có hai mốc 0 khác nhau. Khi nào điều này gây hại, và khi nào thì không? (@sec:enf-own-zero)
 3. Nhiệt kế chỉ mãi một con số trong mười phút. Bạn nói được gì về nhiệt, và không nói được gì? (@sec:enf-two-times)
 4. Vì sao công nén một chất khí lại tuỳ vào việc bạn có làm nguội nó dọc đường hay không? (@sec:enf-in-steps)
 5. Vì sao hơi nước 100 °C không đun sôi được nước mía 100 °C, dù sổ vẫn khớp? (@sec:enf-second-pan)

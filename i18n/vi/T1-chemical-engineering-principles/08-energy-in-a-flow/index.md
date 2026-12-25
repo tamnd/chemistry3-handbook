@@ -27,7 +27,7 @@ Bạn đã có sẵn một công cụ cho loại câu hỏi này. Ở Chương 3
 Học xong chương này, bạn có thể:
 
 - viết phép cân bằng năng lượng cho một cái hộp có các dòng vào ra, và gạch bỏ những số hạng bằng không;
-- tìm enthalpy của nước và hơi nước trong bảng, và tự chọn mốc không;
+- tìm enthalpy của nước và hơi nước trong bảng, và tự chọn mốc 0;
 - trộn hai dòng và nói trước nhiệt độ của hỗn hợp, khi chưa có ai đo;
 - nói một cái van làm gì, một cái bơm làm gì, và vì sao chất khí nóng lên khi bị nén;
 - tính lượng hơi nước mà một nồi cô đặc cần, và nói vì sao nồi thứ hai dùng lại được chính lượng nhiệt ấy.
@@ -42,7 +42,7 @@ Học xong chương này, bạn có thể:
 
 > **Nhiệt dung.** Một kilôgam nước cần 4,18 kJ để nóng lên một kelvin. Một kilôgam không khí cần 1,00 kJ khi áp suất không đổi, còn nước mía đặc của nhà máy đường thì cần ít hơn nước. Kí hiệu là $c_p$. Chênh nhau một kelvin cũng bằng chênh nhau một độ Celsius.
 
-> **Enthalpy.** Khi áp suất không đổi, nhiệt mà một vật nhận vào chính là độ biến thiên *enthalpy* của nó (@def:hea-enthalpy). Bạn chỉ đo được độ biến thiên. Mốc không đặt ở đâu là do bạn tự chọn.
+> **Enthalpy.** Khi áp suất không đổi, nhiệt mà một vật nhận vào chính là độ biến thiên *enthalpy* của nó (@def:hea-enthalpy). Bạn chỉ đo được độ biến thiên. Mốc 0 đặt ở đâu là do bạn tự chọn.
 
 ## Dự đoán
 

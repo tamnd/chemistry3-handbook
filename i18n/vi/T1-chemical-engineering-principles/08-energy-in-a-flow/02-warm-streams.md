@@ -8,23 +8,23 @@ reviewed_by: ""
 
 Trong một lít nước ấm có bao nhiêu năng lượng? Câu hỏi nghe rất hiền lành. Hãy thử trả lời trước khi đọc tiếp. Nước phải ở trạng thái nào thì bạn mới nói được "bây giờ trong đó không còn gì nữa"? Khi là nước đá? Ở độ không tuyệt đối? Khi đã bị tách ra thành nguyên tử?
 
-## Mốc không do bạn tự chọn {#sec:enf-own-zero}
+## Mốc 0 do bạn tự chọn {#sec:enf-own-zero}
 
 Không có câu trả lời nào hay, và bạn cũng không cần đến. Trong @eq:enf-flow, chỉ có *hiệu* của các $h$ là có tác dụng. Vậy bạn có thể tự chọn một trạng thái và nói: ở đây nó bằng không.
 
-::: definition def:enf-specific-enthalpy (Enthalpy riêng) {lean="none: gọi tên một đại lượng đo được và một mốc không đã chọn"}
-**Enthalpy riêng** $h$ là enthalpy của một kilôgam, tính từ một trạng thái mà ai đó đã chọn làm mốc không. Trong tập này, $h$ bằng không với nước lỏng ở 0,01 °C. Đơn vị là kJ/kg.
+::: definition def:enf-specific-enthalpy (Enthalpy riêng) {lean="none: gọi tên một đại lượng đo được và một mốc 0 đã chọn"}
+**Enthalpy riêng** $h$ là enthalpy của một kilôgam, tính từ một trạng thái mà ai đó đã chọn làm mốc 0. Trong tập này, $h$ bằng không với nước lỏng ở 0,01 °C. Đơn vị là kJ/kg.
 :::
 
-Độ cao của một ngọn núi cũng thế. Đỉnh núi cao 3143 m hay 1500 m? Điều đó tuỳ vào chỗ bạn tính từ mặt biển hay từ ngôi làng. Đoạn đường leo *lên* từ làng thì như nhau trong cả hai cách. Nếu trong cùng một phép tính, một người tính từ mặt biển còn người kia tính từ làng thì hỏng ở đâu? Cái bẫy duy nhất là đó, và nó có thật: hai cái bảng có thể có hai mốc không. Trước khi lấy số từ hai cuốn sách, hãy tìm xem mỗi cuốn đặt số không ở trạng thái nào.
+Độ cao của một ngọn núi cũng thế. Đỉnh núi cao 3143 m hay 1500 m? Điều đó tuỳ vào chỗ bạn tính từ mặt biển hay từ ngôi làng. Đoạn đường leo *lên* từ làng thì như nhau trong cả hai cách. Nếu trong cùng một phép tính, một người tính từ mặt biển còn người kia tính từ làng thì hỏng ở đâu? Cái bẫy duy nhất là đó, và nó có thật: hai cái bảng có thể có hai mốc 0. Trước khi lấy số từ hai cuốn sách, hãy tìm xem mỗi cuốn đặt số không ở trạng thái nào.
 
 ::: figure fig:enf-the-zero-does-not-matter {fig=t1-08-the-zero-does-not-matter width=1 interactive=enf-the-zero-does-not-matter}
-Enthalpy của nước với hai mốc không, một ở 0 °C và một ở 25 °C. Hai đường nằm cách nhau, nhưng bậc từ 40 lên 60 °C cao như nhau ở cả hai. Trong bản chuyển động, bạn đẩy mốc không lên xuống.
+Enthalpy của nước với hai mốc 0, một ở 0 °C và một ở 25 °C. Hai đường nằm cách nhau, nhưng bậc từ 40 lên 60 °C cao như nhau ở cả hai. Trong bản chuyển động, bạn đẩy mốc 0 lên xuống.
 :::
 
-Vì sao mốc không tự triệt tiêu? Giả sử bạn cộng thêm 1000 kJ cho mỗi kilôgam trong bảng của mình. Một cái hộp ở trạng thái dừng nhận vào bao nhiêu kilôgam thì cho ra bấy nhiêu. Vậy cả hai tổng trong @eq:enf-flow cùng tăng một lượng như nhau, và hiệu thì giữ nguyên (@fig:enf-the-zero-does-not-matter). Bạn thấy điều ấy dựa vào đâu rồi: vào cuốn sổ *thứ nhất*. Nếu số kilôgam không khớp thì chọn mốc không khác đi sẽ ra đáp số khác, và số kilôjun trở nên vô nghĩa.
+Vì sao mốc 0 tự triệt tiêu? Giả sử bạn cộng thêm 1000 kJ cho mỗi kilôgam trong bảng của mình. Một cái hộp ở trạng thái dừng nhận vào bao nhiêu kilôgam thì cho ra bấy nhiêu. Vậy cả hai tổng trong @eq:enf-flow cùng tăng một lượng như nhau, và hiệu thì giữ nguyên (@fig:enf-the-zero-does-not-matter). Bạn thấy điều ấy dựa vào đâu rồi: vào cuốn sổ *thứ nhất*. Nếu số kilôgam không khớp thì chọn mốc 0 khác đi sẽ ra đáp số khác, và số kilôjun trở nên vô nghĩa.
 
-Khi có nhiều chất, mỗi chất được có mốc không riêng, miễn là vào là chất gì thì ra vẫn là chất ấy. Ở Chương 9, nơi chất này biến thành chất khác, ta phải cẩn thận hơn.
+Khi có nhiều chất, mỗi chất được có mốc 0 riêng, miễn là vào là chất gì thì ra vẫn là chất ấy. Ở Chương 9, nơi chất này biến thành chất khác, ta phải cẩn thận hơn.
 
 ## Nhiệt mà bạn cảm nhận được {#sec:enf-sensible}
 
@@ -35,7 +35,7 @@ $$ \dot Q = \dot m\,c_p\,(T_2 - T_1) . $$ {#eq:enf-sensible}
 
 "Hiện" là hiện ra cho ta thấy: nhiệt kế hoặc bàn tay nhận ra được nó. Ở mục sau, bạn sẽ gặp thứ nhiệt mà không nhiệt kế nào nhận ra.
 
-Với nước lỏng từ 0 đến 100 °C, nhiệt dung hầu như không đổi. Vậy với mốc không của ta, bạn tính nhẩm được $h$: 4,18 nhân nhiệt độ theo độ Celsius. Ở 60 °C, cách ấy cho 250,8 kJ/kg, còn bảng ghi 251,2.
+Với nước lỏng từ 0 đến 100 °C, nhiệt dung hầu như không đổi. Vậy với mốc 0 của ta, bạn tính nhẩm được $h$: 4,18 nhân nhiệt độ theo độ Celsius. Ở 60 °C, cách ấy cho 250,8 kJ/kg, còn bảng ghi 251,2.
 
 ::: example ex:enf-shower (Một lần tắm vòi sen tốn bao nhiêu)
 *Câu hỏi.* Mỗi phút có 8 kg nước chảy qua vòi sen. Nước từ ngoài đường ống vào ở 12 °C và ra ở 38 °C. Bộ đun mạnh cỡ nào?
@@ -94,6 +94,6 @@ Câu hỏi tự kiểm tra. 100 kg/h nước ở 80 °C và 300 kg/h nước ở
 ::: check chk:enf-warm-streams
 1. Hãy trả lời câu hỏi của @fig:enf-check-mixture, trước hết bằng mắt rồi bằng phép tính.
 2. Trong một cuốn sách, nước lỏng ở 0 °C có $h = 0$; trong cuốn khác, $h = 0$ ở 25 °C. Trong cuốn thứ hai, $h$ của nước ở 60 °C là bao nhiêu? Trong mỗi cuốn, hiệu giữa 60 và 40 °C là bao nhiêu?
-3. Có người trộn 1 kg nước ở 80 °C với 1 kg *nước đá* ở 0 °C và chờ đợi 40 °C. Từ nào của mục này không được thoả mãn?
+3. Có người trộn 1 kg nước ở 80 °C với 1 kg *nước đá* ở 0 °C và nghĩ sẽ được 40 °C. Từ nào của mục này không được thoả mãn?
 4. Bộ đun của vòi sen nhận hoá đơn cho 14,5 kW. Bạn có thể đặt cái hộp thứ hai ở đâu để một phần trong đó quay trở lại?
 :::
