@@ -32,7 +32,7 @@ The name means "afraid of water", and it is not a happy one. No molecule is afra
 
 Can we guess the size? Take the model of @fig:wat-cage at its word. In the open a molecule of water has 6 directions, at the wall 3. By @eq:why-boltzmann one mole of such molecules loses $R \ln(6/3) = R \ln 2$. A water molecule is about 0.3 nm wide, so about ten of them stand on 1 nm² of wall. The price for one mole of such squares at 25 °C is
 
-$$ 10 \times RT \ln 2 = 10 \times 2.48 \times 0.69 = \qty{17}{kJ/mol}. $$
+$$ 10 \times RT \ln 2 = 10 \times \qty{2.48}{} \times \qty{0.69}{} = \qty{17}{kJ/mol}. $$
 
 This little sum stands in *Cell Biology by the Numbers* [@bionumbershydrophobic2026]. Six and three are guesses, so expect no more than the right size.
 
@@ -67,10 +67,10 @@ A protein hides many square nanometres when it folds. So here is the hold that @
 How near must two oily things come? Contact is not needed. It is enough that no water fits between them.
 
 ::: figure fig:wat-vanishes {fig=b1-02-area-that-vanishes width=0.95}
-Two oily balls of radius 0.5 nm come together. The curve is the surface that water can still reach, computed for a molecule of water with a radius of 0.14 nm. While the gap is wider than one molecule of water, 0.28 nm, nothing changes. At contact 1.13 nm² are gone. The scale on the right turns this into energy with @rem:wat-buried-area.
+Two oily balls of radius 0.5 nm come together. The curve is the surface that water can no longer reach, computed for a molecule of water with a radius of 0.14 nm. While the gap is wider than one molecule of water, 0.28 nm, nothing changes. At contact 1.13 nm² are gone. The scale on the right turns this into energy with @rem:wat-buried-area.
 :::
 
-In @fig:wat-vanishes nothing happens until the gap is 0.28 nm, the width of one molecule of water. Then the curve drops. At contact the two have lost 1.13 nm² of 10.3, and by the rule this is 11 kJ/mol. So the reach of the effect in this picture is one molecule of water, and no more. It is a short hold, like the contact of clouds, but a stronger one.
+In @fig:wat-vanishes nothing happens until the gap is 0.28 nm, the width of one molecule of water. Then the curve climbs. At contact the two have lost 1.13 nm² of 10.3, and by the rule this is 11 kJ/mol. So the reach of the effect in this picture is one molecule of water, and no more. It is a short hold, like the contact of clouds, but a stronger one.
 
 Drops of oil go further. They do not stop at contact, they become one ball. Two equal drops have together 21 percent less surface once they are one. That is what you saw on the soup.
 

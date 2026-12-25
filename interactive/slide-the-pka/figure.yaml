@@ -15,7 +15,7 @@ inputs:
     start: 7.4
 readout:
   - key: share
-    label: {en: "Share that has given its proton away", vi: "Phần đã nhường proton"}
+    label: {en: "Share that has given its proton away", vi: "Phần đã cho proton đi"}
     unit: ""
     digits: 3
   - key: distance
@@ -25,7 +25,7 @@ readout:
 say:
   gone:
     en: "The pH is more than one unit above the pKa. More than ten in eleven of the groups have given their proton away."
-    vi: "pH cao hơn pKa quá một đơn vị. Hơn mười phần mười một số nhóm đã nhường proton."
+    vi: "pH cao hơn pKa quá một đơn vị. Hơn mười phần mười một số nhóm đã cho proton đi."
   both:
     en: "The pH is within one unit of the pKa. Here both forms are present in a share that counts, and a small change of the pH moves many protons."
     vi: "pH cách pKa không quá một đơn vị. Ở đây cả hai dạng đều có phần đáng kể, và một thay đổi nhỏ của pH làm nhiều proton di chuyển."

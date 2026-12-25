@@ -10,7 +10,7 @@ Carbon dioxide in water takes up a molecule of water and gives a proton away. We
 
 $$ \ce{CO2 + H2O <=> HCO3- + H+} $$
 
-$$ \mathrm{pH} = 6.1 + \log \frac{[\ce{HCO3-}]}{[\ce{CO2}]} $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log \frac{[\ce{HCO3-}]}{[\ce{CO2}]} $$
 
 In blood at 37 °C there are about 24 mmol/L of $\ce{HCO3-}$ and 1.2 mmol/L of dissolved $\ce{CO2}$ (@sec:buf-blood-ph). The ratio is 20, its logarithm is 1.3, and the pH is 7.4. There is 20 times more of one form than of the other. As a taker of acid it looks good, but where does the $\ce{CO2}$ go that it makes?
 
@@ -23,11 +23,11 @@ Add 2.0 mmol/L of acid to the buffer of blood, once closed and once open. Which 
 
 *Solution.* Each time 2.0 mmol/L of $\ce{HCO3-}$ is used up, and 22 mmol/L is left. In the *closed* bottle the same amount of $\ce{CO2}$ appears, so there are 3.2 mmol/L of it:
 
-$$ \mathrm{pH} = 6.1 + \log \frac{22}{3.2} = 6.94 $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log \frac{22}{\qty{3.2}{}} = \qty{6.94}{} $$
 
 In the *open* bottle the new $\ce{CO2}$ leaves, and 1.2 mmol/L stays:
 
-$$ \mathrm{pH} = 6.1 + \log \frac{22}{1.2} = 7.36 $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log \frac{22}{\qty{1.2}{}} = \qty{7.36}{} $$
 
 *Check.* Closed, the ratio falls from 20 to 6.9, nearly a factor of three, and half a unit is right for this. Open, it falls from 20 to 18.3, a factor of 0.92, and $\log 0.92 = -0.04$.
 :::
@@ -40,7 +40,7 @@ The closed bottle loses 0.46, the open one 0.04. The same molecules do more than
 
 Perhaps this is only a repair of a bad choice. Would a buffer with $\mathrm{p}K_\mathrm{a} = 7.4$ not be better still, in a closed bottle? Give it every chance: as much substance as the blood has, 25.2 mmol/L, half and half. After 2.0 mmol/L of acid it has 10.6 of one form and 14.6 of the other.
 
-$$ \mathrm{pH} = 7.4 + \log \frac{10.6}{14.6} = 7.26 $$
+$$ \mathrm{pH} = \qty{7.4}{} + \log \frac{\qty{10.6}{}}{\qty{14.6}{}} = \qty{7.26}{} $$
 
 The best closed buffer loses 0.14, more than three times as much as the "bad" open one. So the rule of one unit is a rule for *closed* vessels. As soon as one form can come and go, the distance from the $\mathrm{p}K_\mathrm{a}$ no longer does harm. It even helps: far above the $\mathrm{p}K_\mathrm{a}$ there is a large store of $\ce{HCO3-}$ for a small, constant amount of $\ce{CO2}$. One of the problems lets you prove it.
 

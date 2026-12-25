@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.58pt" height="219.67pt" viewBox="0 0 353.58 219.67">
 <!-- figure b1-02-area-that-vanishes from figs/B1/b1-02-graphs.py, function vanishes; fig:wat-vanishes -->
-<metadata id="m3-figure">{"name": "b1-02-area-that-vanishes", "source": "figs/B1/b1-02-graphs.py", "function": "vanishes", "labels": ["fig:wat-vanishes"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the surface that is gone, from 0 to 1.2 nm², against the gap between two oily balls from 0 to 0.6 nm. From 0.6 down to 0.28 nm the curve lies at zero. Then it rises in a straight line to 1.13 nm² at contact. The scale on the right says 0 to 12 kJ/mol. Three small drawings above show the balls apart with a molecule of water between them, with a gap too narrow for water, and in contact."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-area-that-vanishes", "source": "figs/B1/b1-02-graphs.py", "function": "vanishes", "labels": ["fig:wat-vanishes"], "sha256": "551b0e8fb7c0015545f3bdbe439939203f4d66637a181b639fb093e9362cadce", "kind": "graph", "alt": "A graph with the surface that is gone, from 0 to 1.2 nm², against the gap between two oily balls from 0 to 0.6 nm. From 0.6 down to 0.28 nm the curve lies at zero. Then it rises in a straight line to 1.13 nm² at contact. The scale on the right says 0 to 12 kJ/mol. Three small drawings above show the balls apart with a molecule of water between them, with a gap too narrow for water, and in contact."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
