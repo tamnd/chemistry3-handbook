@@ -16,7 +16,7 @@ And yet out comes a spectrum with thousands of points, after a few seconds.
 
 *How can a colour be found in a sum?*
 
-It is the trick of the guitar, turned round. We shall do it once by hand, with eight numbers and a pencil, so that no magic is left. Then we ask what it costs and what it gives. After that there are two more instruments that begin with something that sounds like a mistake. One shines light of the *wrong* colour on a molecule and still finds its vibrations. The other has no light at all. It has a magnet, gives a push, and listens.
+It is the trick of the guitar, turned round. We shall do it once by hand, with eight numbers and a pencil, so that nothing about it stays hidden. Then we ask what it costs and what it gives. After that there are two more instruments that begin with something that sounds like a mistake. One shines light of the *wrong* colour on a molecule and still finds its vibrations. The other has no light at all. It has a magnet, gives a push, and listens.
 
 ## Goals
 

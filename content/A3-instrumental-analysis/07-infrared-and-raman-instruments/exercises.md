@@ -171,5 +171,5 @@ A spacecraft flies round a planet. On board is an instrument with two mirrors. I
 3. Over a certain region the gap turns into a hill. What has changed down there or up there?
 4. On the ground you would measure an empty beam. The spacecraft cannot take the planet away. What can it look at in place of it? Think of two things.
 5. The light is faint, and the infrared detector has a noise of its own. Why is a moving mirror a better idea here than a slit?
-6. A small moving part is a risk on a journey of ten years. What would you ask the builders?
+6. A small moving part is a risk in a flight of ten years. What would you ask the builders?
 :::

@@ -56,7 +56,7 @@ This is one swing again, as fast as before. Only its height has changed: it is $
 
 *Step 4: fix the scale.* At $\varphi = 0$ the bracket is 2, and we have called this brightness $I_0$. Hence $I = \frac{I_0}{2}(1 + \cos\varphi)$.
 
-*What we have used:* that both halves are equally strong. If they are not, the dark places are not quite dark, but the wave has the same length.
+*What we have used:* that both halves are equally strong. If they are not, the dark places keep a little light, but the wave has the same length.
 :::
 
 Is this not a little strange? Infrared light of 10 µm swings 30 million million times in one second, and no detector can follow it. But the mirror turns the swing into something slow. If it glides 1 mm in a second, the path difference grows by 2 mm, and the detector goes up and down 200 times in this second. That is a deep hum, and any microphone could follow it.

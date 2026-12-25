@@ -7,7 +7,7 @@ We looked for studies that asked learners about these three ideas. We searched C
 ::: misconception mis:ift-bad-spectrum (An interferogram is a bad spectrum)
 "The interferogram is the raw spectrum, with much noise in it. The computer cleans it."
 
-It sounds right, because one curve goes into the computer and a nicer one comes out. And the raw curve really looks like one big line with some trembling at its feet.
+It sounds right, because one curve goes into the computer and a nicer one comes out. And the raw curve does look like one big line with some trembling at its feet.
 
 But the axis is another one. In the interferogram the axis is the way of the mirror, and in the spectrum it is the wavenumber. There is no place in the interferogram that belongs to one band. Each point has light of *all* colours in it, and each colour is in *all* points (@sec:ift-flash). You can test it. Spoil one single reading, and look at the spectrum. If the first idea were right, one place of the spectrum would be wrong. In fact the whole ground is wavy.
 

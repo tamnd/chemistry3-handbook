@@ -51,11 +51,11 @@ Eight readings of a sum, multiplied by three waves. The products are bars, and a
 | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: |
 | readings | 3 | 0.71 | 0 | −0.71 | −3 | −0.71 | 0 | 0.71 | |
 | wave 1 | 1 | 0.71 | 0 | −0.71 | −1 | −0.71 | 0 | 0.71 | |
-| product | 3 | 0.5 | 0 | 0.5 | 3 | 0.5 | 0 | 0.5 | **8** |
+| product | 3 | 0.5 | 0 | 0.5 | 3 | 0.5 | 0 | 0.5 | 8 |
 | wave 2 | 1 | 0 | −1 | 0 | 1 | 0 | −1 | 0 | |
-| product | 3 | 0 | 0 | 0 | −3 | 0 | 0 | 0 | **0** |
+| product | 3 | 0 | 0 | 0 | −3 | 0 | 0 | 0 | 0 |
 | wave 3 | 1 | −0.71 | 0 | 0.71 | −1 | 0.71 | 0 | −0.71 | |
-| product | 3 | −0.5 | 0 | −0.5 | 3 | −0.5 | 0 | −0.5 | **4** |
+| product | 3 | −0.5 | 0 | −0.5 | 3 | −0.5 | 0 | −0.5 | 4 |
 
 *Divide by half the number of places,* here by 4. That gives 2, 0 and 1.
 

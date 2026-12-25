@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a3-07-same-bond-two-spectra from figs/A3/a3-07-same-bond-two-spectra.py, function same_bond_two_spectra; fig:ift-same-bond -->
-<metadata id="m3-figure">{"name": "a3-07-same-bond-two-spectra", "source": "figs/A3/a3-07-same-bond-two-spectra.py", "function": "same_bond_two_spectra", "labels": ["fig:ift-same-bond"], "sha256": "38968bb49b58a814bfd2ded4b83ebb185b420680e2951e762d506ba72196d83e", "kind": "spectrum", "alt": "Two panels with sticks on an axis from 500 to 3200 per centimetre, infrared upward and Raman downward. Benzene has infrared sticks at 673, 1038, 1486, 3030 and 3080 and Raman sticks at 606, 849, 992, 1178, 1585, 1606, 3047 and 3062. Carbon dioxide has infrared sticks at 667 and 2349 and Raman sticks at 1285 and 1388. No stick stands on both sides at one place."}</metadata>
+<metadata id="m3-figure">{"name": "a3-07-same-bond-two-spectra", "source": "figs/A3/a3-07-same-bond-two-spectra.py", "function": "same_bond_two_spectra", "labels": ["fig:ift-same-bond"], "sha256": "97a8aada28bc2ef1516037c7b8d2a8a9fcd0b62af8aea7dc7230c587175c71c4", "kind": "spectrum", "alt": "Two panels with sticks on an axis from 500 to 3200 per centimetre, infrared upward and Raman downward. Benzene has infrared sticks at 673, 1038, 1486, 3030 and 3080 and Raman sticks at 606, 849, 992, 1178, 1585, 1606, 3047 and 3062. Carbon dioxide has infrared sticks at 667 and 2349 and Raman sticks at 1285 and 1388. No stick stands on both sides at one place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -232,9 +232,9 @@
 <use xlink:href="#glyph-0-14" x="97.573" y="32.967"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="123.568" y="97.035"/>
-<use xlink:href="#glyph-0-16" x="127.725" y="97.035"/>
-<use xlink:href="#glyph-0-13" x="131.881" y="97.035"/>
+<use xlink:href="#glyph-0-16" x="110.133" y="108.764"/>
+<use xlink:href="#glyph-0-16" x="114.29" y="108.764"/>
+<use xlink:href="#glyph-0-13" x="118.447" y="108.764"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-19" x="57.228" y="214.828"/>
