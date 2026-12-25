@@ -1,0 +1,6 @@
+quantity,value_mm,remark
+condensation of air,0.000866,a number without a unit
+mean free path after Meyer,0.000140,the value that Loschmidt took
+mean free path after Maxwell,0.000062,the older value
+diameter as printed,0.000000970,the result with the value of Meyer
+diameter with the value of Maxwell,0.0000004295,the sum of the author of the article
