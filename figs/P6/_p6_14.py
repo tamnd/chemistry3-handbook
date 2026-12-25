@@ -235,9 +235,10 @@ def table(c, x0, x1, tops, columns, heads, body, color=GREY, size=None):
             c.segment((x0, m), (x1, m), color=tint(GREY, 0.6), width=0.5)
 
 
-__all__ = ["A_BALLS", "AIR", "BACK", "COUNTED", "DALTON", "ENERGY", "FACTOR", "FILL", "FULL", "GREY", "H", "HILL", "IODIDE", "K_B", "KELVIN_CM", "LIGHT",
-           "LIGHT_STEP", "LN_A", "LOST", "MANY", "MARK", "MASS", "MEASURED", "N_A", "ONE_TURN", "R", "ROOM", "SMALL", "SMOOTH", "STORE", "TEX",
-           "TOP_AT", "WAY", "arrow", "ball", "by_collisions", "by_states", "card", "chance", "cos", "cosh", "cross", "crossing_points", "crossings", "curve", "exp", "graph",
-           "hatch", "invented", "line", "log", "log10", "measured", "often", "page", "pair_mass", "pi", "place3", "places", "radians", "raised",
-           "rect", "ridge", "rows", "shake", "sin", "slope", "spring", "sqrt", "start", "steps", "surface", "table", "ten",
-           "the_map", "thermal_wavelength", "through", "tiles", "tint", "two_atoms", "under", "walker", "words"]
+__all__ = ["A_BALLS", "AIR", "arrow", "BACK", "ball", "by_collisions", "by_states", "card", "chance", "cos", "cosh", "COUNTED", "cross",
+           "crossing_points", "crossings", "curve", "DALTON", "ENERGY", "exp", "FACTOR", "FILL", "FULL", "graph", "GREY", "H", "hatch",
+           "HILL", "invented", "IODIDE", "K_B", "KELVIN_CM", "LIGHT", "LIGHT_STEP", "line", "LN_A", "log", "log10", "LOST", "MANY", "MARK",
+           "MASS", "MEASURED", "measured", "N_A", "often", "ONE_TURN", "page", "pair_mass", "pi", "place3", "places", "R", "radians",
+           "raised", "rect", "ridge", "ROOM", "rows", "shake", "sin", "slope", "SMALL", "SMOOTH", "spring", "sqrt", "start", "steps",
+           "STORE", "surface", "table", "ten", "TEX", "the_map", "thermal_wavelength", "through", "tiles", "tint", "TOP_AT", "two_atoms",
+           "under", "walker", "WAY", "words"]
