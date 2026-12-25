@@ -29,7 +29,7 @@ A young reader does this lab with an adult.
 1. Roll a ball of clay, about 2.5 cm wide. Cut each straw into two halves of about 8 cm.
 2. Make two marks with the pen on each half, at 3.75 cm and at 5.75 cm from the same end. Write a number from 1 to 6 near the other end.
 3. Roll six small balls of clay, about 1.5 cm wide. Push one on each half, so that it covers the outer mark.
-4. Press the halves into the ball, each about 1 cm deep, with the marked end inside. Put 1 and 6 up and down, 2 and 5 toward you and away from you, 3 and 4 right and left. Any two neighbors stand at a right angle.
+4. Press the halves into the ball, each about 1 cm deep, with the marked end inside. Put 1 and 6 up and down, 2 and 5 toward you and away from you, 3 and 4 right and left. Any two neighbors stand at a right angle. "Up" and "down" are only names: on the table the model rests on three straws.
 
 The small balls are the ligands. The middle of each one is now about 6 cm from the middle of the ball.
 

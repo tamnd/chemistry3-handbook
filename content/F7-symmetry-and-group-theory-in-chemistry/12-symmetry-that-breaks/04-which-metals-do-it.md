@@ -47,7 +47,7 @@ The three distances from metal to oxygen in six crystals of one family. The holl
 
 *Third look.* Iron(II) is d⁶, with a weak effect. Its spread is 6.8 pm, the second largest. Is this the weak effect of $\mathrm{t_{2g}}$? Perhaps. But cobalt(II), d⁷, should show one too, and it has 4.0 pm, less than manganese with its 5.0. The neighbors in the crystal make spreads of this size without any help. One number that fits is no proof.
 
-*Fourth look.* Copper has not two far neighbors and four near ones. It has three different distances: 196.6, 208.6 and 220.0 pm. The theorem never promised two and four. It said that the regular shape is left.
+*Fourth look.* Copper has not two far neighbors and four near ones. It has three different distances: 196.6, 208.6 and 220.0 pm. The theorem never promised two and four. It said that the regular shape is left. And three measured lengths can be a mean over many ions themselves (@sec:brk-mean). These numbers by themselves do not say it.
 
 ::: remark
 A second row tells the same. The difluorides of the metals from chromium to zinc are crystals in which six fluoride ions stand round each metal. Two of them are out of the row, with four short distances and two long ones. They are those of chromium(II) and copper(II) [@ceulemans2023]. These two are d⁴ and d⁹, and you had marked them before you saw a crystal.

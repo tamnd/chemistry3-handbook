@@ -105,7 +105,7 @@ The names $\mathrm{B_1}$ and $\mathrm{B_2}$ depend on a choice. Let the axes $C_
 Some boxes inside the octahedron, with their numbers of moves. A line means that the lower one is a subgroup of the upper one. Beside each line stands a way to get there.
 :::
 
-The numbers in the figure divide each other: 48, 24, 16, 12, 8, 6. This is no accident (@der:mtb-lagrange). And the quotient has a meaning that you can hold in your hand.
+Follow any line in the figure down. The lower number divides the upper one. This is no accident (@der:mtb-lagrange). And the quotient has a meaning that you can hold in your hand.
 
 ::: proposition prop:brk-number-of-ways (How many ways there are) {lean="none: it is the rule of the orbit from Chapter 2, used on whole shapes"}
 A shape with $h$ moves changes into one with $h'$ moves, and it loses moves without getting new ones. Then the same change can happen in $h/h'$ ways. They are equally good, and the lost moves carry them into each other.
