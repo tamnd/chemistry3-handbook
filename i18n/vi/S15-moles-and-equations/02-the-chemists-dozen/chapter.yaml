@@ -1,5 +1,5 @@
 title: Tá của nhà hoá học
-budget: 34
+budget: 30
 concepts: []
 figures:
   - s15-02-row-of-words
@@ -40,6 +40,6 @@ sims: []
 data: [P1/silicon-cell, P1/perrin-1909, F3/bartl-2017]
 sources: [cgpm1971, cgpm2018, sibrochure2019, bartl2017, andreas2011, azuma2015, codata2022, perrin1910, millikan1913, larson1997, adugyamfi2022, claesgens2003, nasaearth2024, nasamoon2026, pubchem2026, un2024, owidrice2026, poisoncontrolbattery2026]
 source: content/S15-moles-and-equations/02-the-chemists-dozen/chapter.yaml
-source_hash: 8dd109e5
+source_hash: ed6dccd4
 translator: agent:vi-2026-12
 reviewed_by: ""
