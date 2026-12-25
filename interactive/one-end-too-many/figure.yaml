@@ -1,0 +1,52 @@
+# M1, chapter 4. The mean length for unequal numbers of two sorts of ends, (1 + s) / (1 + s - 2 s p). The second slider halves the free scarce ends again and
+# again. The still picture is figs/M1/m1-04-price-of-a-slip.py.
+inputs:
+  - key: s
+    label: {en: "Balance, scarce ends for one of the others", vi: "Tỉ lệ cân bằng, số đầu thiếu trên một đầu kia"}
+    min: 0.95
+    max: 1
+    step: 0.001
+    start: 0.99
+  - key: halves
+    label: {en: "How many times the free scarce ends are halved", vi: "Số lần số đầu thiếu còn tự do giảm một nửa"}
+    min: 0
+    max: 13
+    step: 1
+    start: 6
+readout:
+  - key: free
+    label: {en: "Free ends of the scarce sort, percent", vi: "Phần trăm đầu thiếu còn tự do"}
+    digits: 3
+  - key: mean
+    label: {en: "Mean length, units", vi: "Độ dài trung bình, mắt"}
+    digits: 0
+  - key: share
+    label: {en: "Molecules that the slip causes, percent", vi: "Phần trăm phân tử do sai lệch gây ra"}
+    digits: 0
+say:
+  equal:
+    en: "The numbers are equal. Each halving of the free ends makes the chains twice as long."
+    vi: "Hai loại đầu bằng nhau. Mỗi lần số đầu tự do giảm một nửa, mạch dài gấp đôi."
+  wait:
+    en: "The free ends are the larger loss, so waiting still helps."
+    vi: "Số đầu tự do là phần mất lớn hơn. Chờ thêm vẫn có ích."
+  slip:
+    en: "The slip is the larger loss. To wait longer helps little."
+    vi: "Sai lệch là phần mất lớn hơn. Chờ thêm chỉ giúp được ít."
+checks:
+  - in: {s: 0.99, halves: 6}
+    out: {free: 1.5625, mean: 48.610687022900755, share: 24.42748091603055, say: wait}
+  - in: {s: 1, halves: 0}
+    out: {free: 100, mean: 1, share: 0, say: equal}
+  - in: {s: 1, halves: 13}
+    out: {free: 0.01220703125, mean: 8192, share: 0, say: equal}
+  - in: {s: 0.999, halves: 13}
+    out: {free: 0.01220703125, mean: 1607.046908734052, share: 80.39254170755645, say: slip}
+  - in: {s: 0.95, halves: 13}
+    out: {free: 0.01220703125, mean: 38.819927095990245, share: 99.53827460510328, say: slip}
+  - in: {s: 0.95, halves: 0}
+    out: {free: 100, mean: 1, share: 2.5641025641025665, say: wait}
+  - in: {s: 0.998, halves: 10}
+    out: {free: 0.09765625, mean: 505.92284866468816, share: 50.64292779426312, say: slip}
+  - in: {s: 0.98, halves: 3}
+    out: {free: 12.5, mean: 7.471698113207546, share: 7.547169811320761, say: wait}

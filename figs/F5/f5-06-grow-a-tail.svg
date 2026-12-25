@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-06-grow-a-tail from figs/F5/f5-06-tail.py, function grow; fig:pks-grow -->
-<metadata id="m3-figure">{"name": "f5-06-grow-a-tail", "source": "figs/F5/f5-06-tail.py", "function": "grow", "labels": ["fig:pks-grow"], "sha256": "8923caa86e8a99295dbf4f96b2237ef843c72885c01c63ca90ddc7c297e930d2", "kind": "graph", "alt": "A dashed bell and a peak with a tail of the same area, with tau equal to sigma. The top of the peak is lower, 31.3 in place of 39.9, and comes 0.70 sigma later. It lies on the back flank of the dashed bell."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-grow-a-tail", "source": "figs/F5/f5-06-tail.py", "function": "grow", "labels": ["fig:pks-grow"], "sha256": "c81019148dca6cfe4fedbc64b608e21ce804c47af0af872b54c3a75bdbe785d1", "kind": "graph", "alt": "A dashed bell and a peak with a tail of the same area, with tau equal to sigma. The top of the peak is lower, 31.3 in place of 39.9, and comes 0.70 sigma later. It lies on the back flank of the dashed bell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

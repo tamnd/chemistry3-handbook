@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-02-what-the-coat-stands from figs/O2/o2-02-what-the-coat-stands.py, function stands; fig:add-coat-stands -->
-<metadata id="m3-figure">{"name": "o2-02-what-the-coat-stands", "source": "figs/O2/o2-02-what-the-coat-stands.py", "function": "stands", "labels": ["fig:add-coat-stands"], "sha256": "8e251461c4ab4af794180049f2aa364883ee1bd944b6a1b3911d37ae7059f41f", "kind": "structure", "alt": "A table with a ketone in one column and its acetal in the next one. A hydroxide ion: the ketone does move A in both directions, the acetal does nothing. A mild hydride: the ketone does move A, the acetal does nothing. A strong hydride: the same. An acid with water, the last line, in colour: the ketone does move A in both directions, and the acetal opens by the moves L, A and L."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-what-the-coat-stands", "source": "figs/O2/o2-02-what-the-coat-stands.py", "function": "stands", "labels": ["fig:add-coat-stands"], "sha256": "3fa4180976f089fd8ecb154b1e99af68a001b00a5cd2215125d7f5bfb16f658d", "kind": "structure", "alt": "A table with a ketone in one column and its acetal in the next one. A hydroxide ion: the ketone does move A in both directions, the acetal does nothing. A mild hydride: the ketone does move A, the acetal does nothing. A strong hydride: the same. An acid with water, the last line, in colour: the ketone does move A in both directions, and the acetal opens by the moves L, A and L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

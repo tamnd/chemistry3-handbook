@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 0
   - key: part
-    label: {en: "Lattice, in percent of the loan", vi: "Mạng lưới, tính theo phần trăm của giá trị mượn"}
+    label: {en: "Lattice, in percent of the loan", vi: "Năng lượng mạng lưới, theo phần trăm của món vay"}
     unit: "%"
     min: 80
     max: 220
@@ -18,7 +18,7 @@ inputs:
     start: 100
 readout:
   - key: lat
-    label: {en: "Lattice enthalpy that you grant", vi: "Enthalpy mạng lưới bạn cho nó"}
+    label: {en: "Lattice enthalpy that you grant", vi: "Năng lượng mạng lưới bạn cho nó"}
     unit: "kJ/mol"
     digits: 0
   - key: heat
@@ -26,19 +26,19 @@ readout:
     unit: "kJ/mol"
     digits: 0
   - key: gap
-    label: {en: "Height above its neighbours", vi: "Độ cao so với các chất lân cận"}
+    label: {en: "Height above its neighbours", vi: "Độ cao so với các láng giềng"}
     unit: "kJ/mol"
     digits: 0
 say:
   elements:
     en: "Fails at the first test: the elements lie lower. How strong must the lattice become?"
-    vi: "Trượt phép thử thứ nhất: các đơn chất nằm thấp hơn. Mạng lưới phải mạnh tới mức nào?"
+    vi: "Trượt phép thử thứ nhất: các nguyên tố nằm thấp hơn. Mạng phải mạnh tới mức nào?"
   neighbours:
     en: "Passes the first test and fails at the second: it is lower than its elements, but the neighbours lie lower still."
-    vi: "Qua phép thử thứ nhất và trượt phép thử thứ hai: thấp hơn đơn chất, nhưng các chất lân cận còn thấp hơn."
+    vi: "Qua phép thử thứ nhất và trượt phép thử thứ hai: thấp hơn các nguyên tố, nhưng các láng giềng còn thấp hơn."
   stays:
     en: "With this lattice it would pass both tests. Compare the percentage with a fair error of a loan, some 10 percent."
-    vi: "Với mạng lưới này nó qua cả hai phép thử. Hãy so phần trăm này với sai số hợp lí của giá trị mượn, chừng 10 phần trăm."
+    vi: "Với mạng này, nó qua cả hai phép thử. Hãy so phần trăm này với sai số hợp lí của món vay, chừng 10 phần trăm."
 # From a second program (Python). By hand for NaCl2: 5176.99 - 2 * 233.13 = 4710.73, and 4710.73 - 2523.56 = +2187.
 checks:
   - in: {who: 0, part: 100}

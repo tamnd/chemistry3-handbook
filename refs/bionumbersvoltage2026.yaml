@@ -6,4 +6,6 @@ year: 2026
 url: https://book.bionumbers.org/what-is-the-electric-potential-difference-across-membranes/
 accessed: 2026-12-23
 open: true
-note: A characteristic voltage across the wall of a cell is about 100 mV.
+note: "A characteristic voltage across the wall of a cell is about 100 mV, and its capacitance is about 1 microfarad for each square centimetre."
+uses:
+  P7/08: "The capacitance of the wall of a cell, and voltages of cells and mitochondria."

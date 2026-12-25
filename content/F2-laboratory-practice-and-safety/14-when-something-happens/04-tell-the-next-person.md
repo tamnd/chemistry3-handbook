@@ -18,11 +18,11 @@ How often does one get it for free? The Chemical Safety Board, which you know fr
 
 ::: example ex:emg-csb-list (What 261 lines say)
 The list has 261 incidents, from 2001 to 2018. In them 10 people died and 489 were injured. For each incident this is
-$$ \frac{489}{261} = 1.9 $$
+$$ \frac{489}{261} = \qty{1.9}{} $$
 injured people. But no incident has 1.9 of them. If the 261 are put in a row by the number of injured people, the one in the middle has 1. A tenth of the incidents, 26 with five or more people each, holds 236 of the 489, nearly half.
 
 And in 76 incidents nobody was hurt at all:
-$$ \frac{76}{261} = 0.291, $$
+$$ \frac{76}{261} = \qty{0.291}{}, $$
 which is 29 of 100.
 :::
 
@@ -112,7 +112,7 @@ And one line of the list is no laboratory at all. In December 2007 the reactor o
 
 ::: example ex:emg-schools (Are schools more dangerous?)
 We sorted the places by the words of their names. Schools have 66 incidents with 185 injured people, and universities have 144 with 200. For each incident this gives
-$$ \frac{185}{66} = 2.8 \qquad \text{and} \qquad \frac{200}{144} = 1.4. $$
+$$ \frac{185}{66} = \qty{2.8}{} \qquad \text{and} \qquad \frac{200}{144} = \qty{1.4}{}. $$
 Is a school twice as dangerous? The numbers cannot say this, for two reasons. We do not know how many people work in each kind of room, and for how many hours. And a class of 25 sits close together, so when something happens, it happens to several. There may be a third reason, in the way the list was made: a small cut in a school is in no newspaper. All that the two numbers say is how many were hurt when an incident got into the list.
 :::
 

@@ -18,24 +18,24 @@ readout:
     label: {en: "Yield, percent of what went in", vi: "Hiệu suất, phần trăm của lượng đi vào"}
     digits: 1
   - key: lost
-    label: {en: "Lost, percent of what went in", vi: "Mất đi, phần trăm của lượng đi vào"}
+    label: {en: "Lost, percent of what went in", vi: "Bị mất, phần trăm của lượng đi vào"}
     digits: 1
 say:
   nothing:
     en: "Nothing has reacted, so nobody can say what became of it. The yield is zero, whatever the selectivity is called."
-    vi: "Chưa có gì phản ứng, nên không ai nói được nó đã thành gì. Hiệu suất bằng không, dù độ chọn lọc được ghi là bao nhiêu."
+    vi: "Chưa có gì phản ứng, nên không ai nói được nó đã thành gì. Hiệu suất bằng không, dù độ chọn lọc ghi là bao nhiêu."
   equal:
     en: "All that reacted became the product. Now the yield is as large as the conversion. It cannot get larger."
     vi: "Mọi thứ đã phản ứng đều thành sản phẩm. Lúc này hiệu suất bằng độ chuyển hoá. Nó không thể lớn hơn."
   waste:
     en: "All that reacted is lost. The conversion says nothing about this."
-    vi: "Mọi thứ đã phản ứng đều mất đi. Độ chuyển hoá không nói gì về điều này."
+    vi: "Mọi thứ đã phản ứng đều bị mất. Độ chuyển hoá không nói gì về điều này."
   most:
     en: "More than half of what reacted is lost. A large conversion makes this worse."
     vi: "Hơn một nửa lượng đã phản ứng bị mất. Độ chuyển hoá càng lớn thì càng tệ."
   some:
     en: "The green area is the yield. It lies inside the strip of what reacted, so it is never larger than the strip."
-    vi: "Phần màu xanh lá là hiệu suất. Nó nằm trong dải đã phản ứng, nên không bao giờ lớn hơn dải ấy."
+    vi: "Phần màu xanh lục là hiệu suất. Nó nằm trong dải đã phản ứng, nên không bao giờ lớn hơn dải ấy."
 # By hand: 0.40 x 0.90 = 0.36; 0.90 x 0.50 = 0.45; 0.30 x 0.95 = 0.285.
 checks:
   - in: {x: 40, s: 90}

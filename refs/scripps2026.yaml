@@ -7,4 +7,6 @@ url: https://scrippso2.ucsd.edu/data/mauna-loa-observatory-hawaii/
 open: true
 note: Monthly values from 1991 on, archive of 12 May 2026, licence CC BY 4.0. The pages "Units and Terms" and "Frequently Asked Questions" of the same site explain the unit per meg and give the oxygen that each kind of fuel takes.
 uses:
+  E2/06: "The oxygen that the air loses, month by month."
   F5/04: "The yearly means of the oxygen at Mauna Loa, for the bad plot, the good one and the lab."
+  E2/03: "The average year of oxygen and carbon dioxide at Mauna Loa, for the data lab."

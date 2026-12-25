@@ -35,7 +35,7 @@
     vi: enzyme
   forms:
     en: [enzymes]
-  home: B1/07-what-an-enzyme-does
+  home: B1/07-what-an-enzyme-does/01-the-same-two-ends
   prerequisites: [protein, catalyst]
 - id: michaelis-constant
   term:
@@ -43,7 +43,7 @@
     vi: hằng số Michaelis
   forms:
     en: [Michaelis constants]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/01-why-more-stops-helping
   prerequisites: [enzyme, rate-constant]
 - id: nucleic-acid
   term:
@@ -51,7 +51,7 @@
     vi: nucleic acid
   forms:
     en: [nucleic acids]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/01-three-parts-of-a-nucleotide
   prerequisites: [molecule]
 - id: biomolecule
   term:
@@ -71,7 +71,7 @@
   term:
     en: hydrophobic effect
     vi: hiệu ứng kị nước
-  home: B1/02-water-weak-bonds-and-ph
+  home: B1/02-water-weak-bonds-and-ph/02-why-oil-hides
   prerequisites: [hydrogen-bond, entropy]
 - id: zwitterion
   term:
@@ -191,13 +191,13 @@
     vi: trung tâm hoạt động
   forms:
     en: [active sites]
-  home: B1/07-what-an-enzyme-does
+  home: B1/07-what-an-enzyme-does/02-a-pocket-with-a-shape
   prerequisites: [enzyme]
 - id: induced-fit
   term:
     en: induced fit
     vi: sự khớp cảm ứng
-  home: B1/07-what-an-enzyme-does
+  home: B1/07-what-an-enzyme-does/02-a-pocket-with-a-shape
   prerequisites: [active-site]
 - id: catalytic-triad
   term:
@@ -205,7 +205,7 @@
     vi: bộ ba xúc tác
   forms:
     en: [catalytic triads]
-  home: B1/07-what-an-enzyme-does
+  home: B1/07-what-an-enzyme-does/04-three-side-chains-at-work
   prerequisites: [active-site]
 - id: turnover-number
   term:
@@ -213,7 +213,7 @@
     vi: số vòng xúc tác
   forms:
     en: [turnover numbers]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/03-what-the-two-numbers-say
   prerequisites: [enzyme]
 - id: enzyme-inhibitor
   term:
@@ -289,7 +289,7 @@
     vi: nucleotide
   forms:
     en: [nucleotides]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/01-three-parts-of-a-nucleotide
   prerequisites: [nucleic-acid]
 - id: base-pair
   term:
@@ -297,7 +297,7 @@
     vi: cặp base
   forms:
     en: [base pairs]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/02-two-chains-one-shape
   prerequisites: [nucleotide, hydrogen-bond]
 - id: double-helix
   term:
@@ -305,13 +305,13 @@
     vi: chuỗi xoắn kép
   forms:
     en: [double helices]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/02-two-chains-one-shape
   prerequisites: [base-pair]
 - id: dna-melting
   term:
     en: melting of DNA
     vi: sự nóng chảy DNA
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/03-stack-and-melt
   prerequisites: [double-helix]
 - id: specific-activity
   term:

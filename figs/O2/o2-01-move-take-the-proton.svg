@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure o2-01-move-take-the-proton from figs/O2/o2-01-move-take-the-proton.py, function step; fig:mov-take -->
-<metadata id="m3-figure">{"name": "o2-01-move-take-the-proton", "source": "figs/O2/o2-01-move-take-the-proton.py", "function": "step", "labels": ["fig:mov-take"], "sha256": "29fb5371a42dfd7578bb58f10d962ea29ebd83a69eb400a8b7e5329e2f6674e4", "kind": "mechanism", "alt": "The hydroxide ion in blue stands beside ethanal, whose H atom at the carbon beside C=O is drawn. Three curved arrows: from the lone pair of hydroxide to this H atom, from the C-H bond to the bond between the two carbon atoms, and from the double bond to oxygen. A sign of a balance with the letter H leads to water and the enolate ion with a C=C bond and a minus on oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-move-take-the-proton", "source": "figs/O2/o2-01-move-take-the-proton.py", "function": "step", "labels": ["fig:mov-take"], "sha256": "396f2335fc2d09f779d8b9d998c246fc5c44a0f8e3b09666c923b072fca39295", "kind": "mechanism", "alt": "The hydroxide ion in blue stands beside ethanal, whose H atom at the carbon beside C=O is drawn. Three curved arrows: from the lone pair of hydroxide to this H atom, from the C-H bond to the bond between the two carbon atoms, and from the double bond to oxygen. A sign of a balance with the letter H leads to water and the enolate ion with a C=C bond and a minus on oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

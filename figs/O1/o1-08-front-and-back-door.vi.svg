@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o1-08-front-and-back-door from figs/O1/o1-08-front-and-back-door.py, function doors; fig:sub-two-doors -->
-<metadata id="m3-figure">{"name": "o1-08-front-and-back-door", "source": "figs/O1/o1-08-front-and-back-door.py", "function": "doors", "labels": ["fig:sub-two-doors"], "sha256": "593c16afffc77cb06d37641a79e5e20aa296c229c8058a9d842c4feddcf66e63", "kind": "drawing", "sidecar": "5998e54f986208a02221cbe78c435afc51013c588f0761794447fa6c36717d5d", "alt": "Two pictures of a flat cation seen from its edge. Left: the leaving group still stands close on the right side, so a water molecule comes only from the left, which gives the turned product. Right: the leaving group is far away behind water, and water comes from both sides, which gives the turned and the unturned product in equal parts."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-front-and-back-door", "source": "figs/O1/o1-08-front-and-back-door.py", "function": "doors", "labels": ["fig:sub-two-doors"], "sha256": "572672d24c957a06e9c70bceea7418e47537e417703bb4df2a00cf58500e502a", "kind": "drawing", "sidecar": "5998e54f986208a02221cbe78c435afc51013c588f0761794447fa6c36717d5d", "alt": "Two pictures of a flat cation seen from its edge. Left: the leaving group still stands close on the right side, so a water molecule comes only from the left, which gives the turned product. Right: the leaving group is far away behind water, and water comes from both sides, which gives the turned and the unturned product in equal parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

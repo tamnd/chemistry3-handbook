@@ -37,7 +37,7 @@ A honeycomb of plus and minus at rest and under a push. At rest the three arrows
 Let us count. Take the length of one small arrow as 1. The lower two make an angle of 60° with the line straight down. The sum along the line of the push is
 $$ p = 1 - 2\cos 60° = 0. $$
 Under the push let this angle grow by 10°. The bonds keep their length, and
-$$ p = 1 - 2\cos 70° = 1 - 0.684 = 0.316. $$
+$$ p = 1 - 2\cos 70° = 1 - \qty{0.684}{} = \qty{0.316}{}. $$
 So almost a third of an arrow is left at each plus. Each plus in the sheet gives the same, and all of them add up. In a real crystal the angle changes by much less than 10°, but there are many layers of charges.
 
 Turn the honeycomb by 180° in the plane. Plus and minus change their places. A half turn is to a flat sheet what the inversion is to a crystal. The honeycomb does not have it, and the chess board does.
@@ -76,7 +76,7 @@ Quartz itself comes in two forms, with a left and with a right spiral. In nature
 
 ## Thirty-two boxes {#sec:fbd-classes}
 
-A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. Chapter 13 proves it. With this condition there are not endlessly many boxes, but 32. We count them with a program (`data/F7/crystal-classes`).
+A crystal repeats itself in space, and this leaves only axes of the orders 1, 2, 3, 4 and 6. @sec:wlp-turned-step shows why. With this condition there are not endlessly many boxes, but 32. We count them with a program (`data/F7/crystal-classes`).
 
 ::: figure fig:fbd-thirty-two {fig=f7-03-thirty-two-boxes width=1}
 The 32 crystal classes with the names of Chapter 2. Four marks: a centre, only turns, a direction at rest, a voltage from a push.

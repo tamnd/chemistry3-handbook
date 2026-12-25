@@ -1,0 +1,47 @@
+# B1, chapter 7, section 2. The pocket of lysozyme with a piece of three sugar units, to turn. The atoms are those of data/B1/lysozyme-pocket
+# (entry 1HEW of the Protein Data Bank), with two digits. The still picture is figs/B1/b1-07-contacts-in-a-pocket.py.
+uses: space
+inputs:
+  - key: step
+    label: {en: "Show: 1 hydrogen bonds, 2 the oily wall, 3 the two that cut", vi: "Hiện: 1 liên kết hydrogen, 2 vách kị nước, 3 hai mạch bên cắt"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    unit: "°"
+    min: -180
+    max: 180
+    step: 5
+    start: -90
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: near
+    label: {en: "Shortest dotted line, in Å", vi: "Đường chấm ngắn nhất, tính bằng Å"}
+    digits: 2
+say:
+  bonds:
+    en: "Four hydrogen bonds hold unit 1: two from the side chains of Trp 62 and Trp 63, two from the backbone at 59 and 107."
+    vi: "Bốn liên kết hydrogen giữ đơn vị 1: hai từ mạch bên của Trp 62 và Trp 63, hai từ mạch chính ở vị trí 59 và 107."
+  wall:
+    en: "The CH<sub>3</sub> of unit 1 lies against the flat rings of Trp 108. The two atoms touch, and there is no hydrogen bond."
+    vi: "Nhóm CH<sub>3</sub> của đơn vị 1 nằm sát các vòng phẳng của Trp 108. Hai nguyên tử chạm nhau, và không có liên kết hydrogen."
+  scissors:
+    en: "Glu 35 and Asp 52 do the cutting. Both are too far from this piece of sugar for a hydrogen bond, so nothing is cut."
+    vi: "Glu 35 và Asp 52 làm việc cắt. Cả hai ở quá xa đoạn đường này để tạo liên kết hydrogen, nên không có gì bị cắt."
+# By hand, from the table of the lab in section 7: N2 to O of Ala 107 is 2.80 Å, C8 to NE1 of Trp 108 is 3.29 Å, and O1 to OD1 of Asp 52 is 4.03 Å.
+# A turn changes no distance.
+checks:
+  - in: {step: 1, turn: 0, tilt: 0}
+    out: {near: 2.80082130812, say: bonds}
+  - in: {step: 2, turn: 90, tilt: -90}
+    out: {near: 3.28901200971, say: wall}
+  - in: {step: 3, turn: -145, tilt: 40}
+    out: {near: 4.02900732191, say: scissors}

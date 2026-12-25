@@ -1,2 +1,0 @@
-- Changed: The page budget of F3 is counted in the draft of the whole volume: 704 pages, of which 620 are the thirteen chapters, 18 the front matter, 16 the back matter with the index and 50 the solutions.
-- Fixed: The first page of the answers of F3 says that the solutions of the problems have an appendix of their own.
