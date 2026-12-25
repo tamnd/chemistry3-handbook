@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure b2-07-two-on-four from figs/B2/b2-07-two-on-four.py, function draw; fig:cit-two-on-four -->
-<metadata id="m3-figure">{"name": "b2-07-two-on-four", "source": "figs/B2/b2-07-two-on-four.py", "function": "draw", "labels": ["fig:cit-two-on-four"], "sha256": "2d8dd466513df23613256ebf73c681ad513e3c45e640aacf27042faf2e64a19c", "kind": "mechanism", "alt": "Four pictures with curved arrows. One: a carboxylate of the enzyme takes an H plus from the CH3 of acetyl coenzyme A, and the pair makes a C=C. Two: the enol gives its pair to the C=O of oxaloacetate. Three: the two are joined by a new thick bond, and the old oxygen of the C=O has a minus sign. Four: water has come, and citrate and coenzyme A with its H are apart."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-two-on-four", "source": "figs/B2/b2-07-two-on-four.py", "function": "draw", "labels": ["fig:cit-two-on-four"], "sha256": "c85a8d37b9e7cd8348e5191f7493cd66b55110e74a44f5e936b2e6c10b3ae19c", "kind": "mechanism", "alt": "Four pictures with curved arrows. One: a carboxylate of the enzyme takes an H plus from the CH3 of acetyl coenzyme A, and the pair makes a C=C. Two: the enol gives its pair to the C=O of oxaloacetate. Three: the two are joined by a new thick bond, and the old oxygen of the C=O has a minus sign. Four: water has come, and citrate and coenzyme A with its H are apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -449,22 +449,22 @@
 <use xlink:href="#glyph-0-4" x="302.022" y="15.14"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="264.827" y="118.494"/>
+<use xlink:href="#glyph-0-8" x="280.401" y="122.741"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-26" x="269.288" y="118.494"/>
+<use xlink:href="#glyph-0-26" x="284.862" y="122.741"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="273.667" y="118.494"/>
-<use xlink:href="#glyph-0-27" x="277.761" y="118.494"/>
-<use xlink:href="#glyph-0-8" x="280.125" y="118.494"/>
-<use xlink:href="#glyph-0-19" x="284.639" y="118.494"/>
-<use xlink:href="#glyph-0-22" x="288.733" y="118.494"/>
-<use xlink:href="#glyph-0-9" x="292.566" y="118.494"/>
-<use xlink:href="#glyph-0-11" x="296.57" y="118.494"/>
-<use xlink:href="#glyph-0-19" x="299.4" y="118.494"/>
-<use xlink:href="#glyph-0-11" x="303.493" y="118.494"/>
-<use xlink:href="#glyph-0-9" x="306.324" y="118.494"/>
+<use xlink:href="#glyph-0-19" x="289.241" y="122.741"/>
+<use xlink:href="#glyph-0-27" x="293.335" y="122.741"/>
+<use xlink:href="#glyph-0-8" x="295.699" y="122.741"/>
+<use xlink:href="#glyph-0-19" x="300.213" y="122.741"/>
+<use xlink:href="#glyph-0-22" x="304.307" y="122.741"/>
+<use xlink:href="#glyph-0-9" x="308.14" y="122.741"/>
+<use xlink:href="#glyph-0-11" x="312.144" y="122.741"/>
+<use xlink:href="#glyph-0-19" x="314.974" y="122.741"/>
+<use xlink:href="#glyph-0-11" x="319.067" y="122.741"/>
+<use xlink:href="#glyph-0-9" x="321.898" y="122.741"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-0" x="76.133" y="160.847"/>

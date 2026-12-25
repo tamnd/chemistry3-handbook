@@ -23,7 +23,7 @@ def draw(c):
     bend(c, (xs[0], y + 0.5), (10.9, 5.25), 0.95, LABEL, 1.4)
     bend(c, (xs[3], y - 0.95), (10.9, 3.35), -0.5, LABEL, 1.4)
     say(c, 5.0, 6.2, "step 3", color=LABEL)
-    say(c, 8.6, 2.75, "step 4", color=LABEL)
+    say(c, 8.6, 2.45, "step 4", color=LABEL)
     for x, yy, head, words in ((2.0, 7.7, "Step 1", ("Two guests come", "to M and C.")), (6.7, 7.7, "Step 2", ("Nothing moves", "on the sheet.")),
                                (11.3, 7.7, "Steps 3 and 4", ("Two counters go", "into the box.")), (10.9, 2.1, "Steps 5 and 6", ("Read the row:", "3, 2, M, C.")),
                                (6.4, 2.1, "Step 7", ("Throw the coin.", "Tails turns the row.")), (2.0, 2.1, "Step 8", ("Lay the row", "on 1, 2, 3, 4."))):

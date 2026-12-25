@@ -41,8 +41,8 @@ def draw(c):
     say(c, 12.75, 3.7, "GTP")
     say(c, 11.05, 2.7, r"no $\mathrm{O_2}$", size=SMALL)
     # the label
-    for k, (t, m, a) in enumerate((("turn", "1", ""), ("", "2", ""), ("", "3", ""), ("", "4", ""))):
-        say(c, 6.55 + 0.75 * k, 1.2, m, size=SMALL)
+    for k in range(4):
+        say(c, 6.55 + 0.75 * k, 1.2, f"{k + 1}", size=SMALL)
         say(c, 6.55 + 0.75 * k, 0.78, ("1000", "1000", "500", "250")[k], color=LABEL, size=SMALL)
         say(c, 6.55 + 0.75 * k, 0.38, ("1000", "0", "0", "0")[k], color="#1D4ED8", size=SMALL)
     say(c, 5.95, 0.78, "methyl", "left", LABEL, SMALL)
@@ -53,4 +53,4 @@ def draw(c):
         p, q = polar(2.4, 3.45, 0.65, a), polar(2.4, 3.45, 1.15, a)
         c.path([p, q], width=1.1, color="#B45309", arrow="->")
     c.path([(0.9, 2.75), polar(2.4, 3.45, 0.68, 205)], color=ACCENT, width=1.8, dash="dashed", arrow="->")
-    say(c, 3.3, 2.75, "fill it with four", size=SMALL)
+    say(c, 3.3, 2.42, "fill it with four", size=SMALL)
