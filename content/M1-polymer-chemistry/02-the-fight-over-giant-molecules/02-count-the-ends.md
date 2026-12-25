@@ -8,7 +8,7 @@ You stand in a dark room full of ropes. You cannot see how long they are. But yo
 
 Half of the ends is the number of ropes, and the total mass divided by this number is the mass of one rope. That is the whole method. It works when the ends of a chain differ from its middle *in a chemical way*, so that some reaction finds them and passes the middle by.
 
-In cellulose one end of each chain is special. The rings are linked so that the last ring at one side keeps a group that all the others have used up. In a polyester an end may be an acid group, and you can count acid groups with a base from a [[titration]].
+In cellulose one end of each chain is special. The rings are linked so that the last ring at one side keeps a group that all the others have used up. In a polyester an end may be an acid group, and you can count acid groups by titration: drip in a base until all the acid is used up, and read the volume.
 
 ::: figure fig:gnt-ends {fig=m1-02-ends-on-a-chain width=1}
 The same 200 units, once as ten chains of 20 and once as one chain of 200. The ends are red. Twenty red ends against two.
@@ -48,7 +48,7 @@ Say that you can read the volume to 0.03 mL. Then 1.75 mL is known to 2 percent,
 The molar mass that you would report, when the volume is wrong by 0.03 mL in either direction. The band is narrow on the left and opens like a trumpet. Computed for 1 g and a base with 0.10 mol/L.
 :::
 
-This is no invention of ours. The largest number from the ends in the table of the lecture is 15,100. For longer chains, says the text, this molecular weight "can not be determined" [@staudinger1953, page 406]. The figure tells you why. You will find better ways of counting ends today, with colour or with [[nmr-spectrum|NMR]], and each of them moves the trumpet to the right. None of them closes it.
+This is no invention of ours. The largest number from the ends in the table of the lecture is 15,100. For longer chains, says the text, this molecular weight "can not be determined" [@staudinger1953, page 406]. The figure tells you why. You will find better ways of counting ends today, with colour or with an NMR spectrum, and each of them moves the trumpet to the right. None of them closes it.
 
 ## When the count lies {#sec:gnt-when-it-lies}
 
