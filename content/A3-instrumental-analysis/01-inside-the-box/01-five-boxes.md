@@ -58,7 +58,7 @@ The pull of the Earth differs a little from place to place. So a good balance th
 A spectrophotometer without its lid, seen from above. White light comes from the lamp through a first slit. A grating spreads its colours, and a second slit cuts out one of them. This one goes through the cup and falls on the detector. A drawing and not a plan to build from.
 :::
 
-Here the selector has three parts: a slit, a grating and one more slit. A grating is a mirror with many fine lines, and it sends each wavelength in its own direction (@sec:lin-one-straight-line). When the grating turns, another colour falls on the second slit. In Chapter 4 of this volume you build a small one out of a box.
+Here the selector has three parts: a slit, a grating and one more slit. A grating is a mirror with many fine lines, and it sends each wavelength in its own direction (@sec:lin-a-row-of-slits). When the grating turns, another colour falls on the second slit. In Chapter 4 of this volume you build a small one out of a box.
 
 Did you see that the order is not the one of @fig:ins-five-boxes? The light meets the selector *before* the sample. Is this allowed? For a clear, coloured liquid it is. The cup takes the same share of the blue light whether the other colours were removed before it or are removed after it.
 
