@@ -4381,6 +4381,168 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  # P5 Molecular Spectroscopy
+  - en: term value
+    vi: số hạng phổ
+    home: P5
+    source: choice of this project
+    note: "an energy divided by hc, in waves for each centimetre. No textbook was opened for this term yet"
+  - en: absorption cross section
+    vi: tiết diện hấp thụ
+    home: P5
+    source: choice of this project
+    note: "the area with which one molecule takes light away; the cross section of a meeting is another one. No textbook was opened for this term yet"
+  - en: spontaneous emission
+    vi: phát xạ tự phát
+    home: P5
+    source: choice of this project
+    note: "light that a lifted molecule sends out by itself. No textbook was opened for this term yet"
+  - en: stimulated emission
+    vi: phát xạ cưỡng bức
+    home: P5
+    source: choice of this project
+    note: "light that calls for more light of the same kind. No textbook was opened for this term yet"
+  - en: transition dipole
+    vi: moment lưỡng cực chuyển mức
+    home: P5
+    source: choice of this project
+    note: "how much the charge swings when two states are mixed. No textbook was opened for this term yet"
+  - en: selection rule
+    vi: quy tắc chọn lọc
+    home: P5
+    source: choice of this project
+    note: "a sentence that says when the transition dipole is zero; some books of physics write quy tắc lọc lựa. No textbook was opened for this term yet"
+  - en: rotational constant
+    vi: hằng số quay
+    home: P5
+    source: choice of this project
+    note: "half of the distance between the turning lines of a stick. No textbook was opened for this term yet"
+  - en: centrifugal distortion
+    vi: sự biến dạng li tâm
+    home: P5
+    source: choice of this project
+    note: "a fast turn makes the bond a little longer. No textbook was opened for this term yet"
+  - en: symmetric top
+    vi: con quay đối xứng
+    home: P5
+    source: choice of this project
+    note: "a molecule that turns with two equal constants. No textbook was opened for this term yet"
+  - en: asymmetric top
+    vi: con quay bất đối xứng
+    home: P5
+    source: choice of this project
+    note: "a molecule that turns with three different constants. No textbook was opened for this term yet"
+  - en: overtone
+    vi: dải hoạ âm
+    home: P5
+    source: choice of this project
+    note: "a line or a band for two or more steps of one dance. No textbook was opened for this term yet"
+  - en: hot band
+    vi: dải nóng
+    home: P5
+    source: choice of this project
+    note: "a band that begins in a state above the lowest one. No textbook was opened for this term yet"
+  - en: branch of a band
+    vi: nhánh của dải phổ
+    home: P5
+    source: choice of this project
+    note: "the lines of one band with the same change of J. No textbook was opened for this term yet"
+  - en: rotation-vibration coupling
+    vi: sự ghép quay-dao động
+    home: P5
+    source: choice of this project
+    note: "a shaking molecule turns with a smaller constant. No textbook was opened for this term yet"
+  - en: vibrational coupling
+    vi: sự ghép dao động
+    home: P5
+    source: choice of this project
+    note: "two swings that pull at each other. No textbook was opened for this term yet"
+  - en: Fermi resonance
+    vi: cộng hưởng Fermi
+    home: P5
+    source: choice of this project
+    note: "two states of nearly the same energy that share and move apart. No textbook was opened for this term yet"
+  - en: combination band
+    vi: dải tổ hợp
+    home: P5
+    source: choice of this project
+    note: "one photon for a step in each of two dances. No textbook was opened for this term yet"
+  - en: Raman scattering
+    vi: tán xạ Raman
+    home: P5
+    source: choice of this project
+    note: "light that comes back with a little more or less energy. No textbook was opened for this term yet"
+  - en: Franck-Condon principle
+    vi: nguyên lí Franck-Condon
+    home: P5
+    source: choice of this project
+    note: "the electron jumps while the nuclei stand. No textbook was opened for this term yet"
+  - en: vibrational progression
+    vi: dãy dao động
+    home: P5
+    source: choice of this project
+    note: "a row of bands with the steps of one dance. No textbook was opened for this term yet"
+  - en: oscillator strength
+    vi: lực dao động tử
+    home: P5
+    source: choice of this project
+    note: "the strength of a band against one free electron; it is a pure number and no force. No textbook was opened for this term yet"
+  - en: n to π* transition
+    vi: bước chuyển n → π*
+    home: P5
+    source: choice of this project
+    note: "a weak band from a lone pair to an empty orbital. No textbook was opened for this term yet"
+  - en: line width
+    vi: bề rộng vạch
+    home: P5
+    source: choice of this project
+    note: "the full width of a line at half of its height; bề rộng dải is the bandwidth of A1. No textbook was opened for this term yet"
+  - en: lifetime broadening
+    vi: sự mở rộng vạch do thời gian sống
+    home: P5
+    source: choice of this project
+    note: "a short life has no exact energy. No textbook was opened for this term yet"
+  - en: Doppler broadening
+    vi: sự mở rộng vạch Doppler
+    home: P5
+    source: choice of this project
+    note: "moving molecules shift their lines. No textbook was opened for this term yet"
+  - en: pressure broadening
+    vi: sự mở rộng vạch do áp suất
+    home: P5
+    source: choice of this project
+    note: "meetings cut the wave into pieces. No textbook was opened for this term yet"
+  - en: saturated line
+    vi: vạch bão hoà
+    home: P5
+    source: choice of this project
+    note: "a line that has no light left in its middle; it has nothing to do with a saturated solution. No textbook was opened for this term yet"
+  - en: vertical ionization energy
+    vi: năng lượng ion hoá thẳng đứng
+    home: P5
+    source: choice of this project
+    note: "the price of an electron while the nuclei stand. No textbook was opened for this term yet"
+  - en: spectral resolution
+    vi: độ phân giải phổ
+    home: P5
+    source: choice of this project
+    note: "the smallest distance of two lines that a machine shows. No textbook was opened for this term yet"
+  - en: thermal radiation
+    vi: bức xạ nhiệt
+    home: P5
+    source: choice of this project
+    note: "the light that a body sends out because it is warm. No textbook was opened for this term yet"
+  - en: brightness temperature
+    vi: nhiệt độ sáng
+    home: P5
+    source: choice of this project
+    note: "the temperature of a black body that sends the same light. No textbook was opened for this term yet"
+  - en: optical depth
+    vi: độ sâu quang học
+    home: P5
+    source: choice of this project
+    note: "how many times over a layer could take the light. No textbook was opened for this term yet"
+
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst

@@ -4,9 +4,9 @@ description: >-
   A bank does not count its coins one by one. It weighs them. A chemist does the same with atoms, which nobody can count and nobody can see. This volume starts with a bag of coins and a kitchen scale, and it ends with a number that you say before you measure: how many grams of gas come out of a spoon of baking soda in vinegar. On the way you learn the counting word mole, read an equation aloud, find out which substance runs out first, and see how chemists learned that water is H₂O. For readers of 13 to 16, at school or at home, with home labs, many pictures, and a short way for grade 8.
 slug: moles-and-equations
 level: high
-status: draft                    # most chapters have no folder yet; remove this line when all twelve are complete
+status: draft                    # all twelve chapters are here; the milestone page and the front and back matter are missing
 grades: [10]
-budget: 300
+budget: 470                      # counted in the built draft: chapters 388, solutions 42; front matter, back matter and index are not written yet and stand here with 40, as in S14
 prerequisites: [S13]
 math3: [S15]
 phys3: []
