@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a2-05-check-higher-lower from figs/A2/a2-05-check-higher-lower.py, function pairs; fig:ifr-check-higher-lower -->
-<metadata id="m3-figure">{"name": "a2-05-check-higher-lower", "source": "figs/A2/a2-05-check-higher-lower.py", "function": "pairs", "labels": ["fig:ifr-check-higher-lower"], "sha256": "8cb509817e9963311f1194c411de8afe5730ca9aff566aecad2b8318bbe8e0d9", "kind": "drawing", "alt": "Five rows with two bonds each, as balls and springs: C-H and C-D, C-C and a triple bond of carbon, C-O and C=O, O-H and C-H, O-H and C=O. A thicker spring is stiffer. The number of newtons per metre stands over each spring."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-check-higher-lower", "source": "figs/A2/a2-05-check-higher-lower.py", "function": "pairs", "labels": ["fig:ifr-check-higher-lower"], "sha256": "11201a12eab12d32603aea54910c9f7c27c30a78abc0ac4a8f82d337537dffcf", "kind": "drawing", "alt": "Five rows with two bonds each, as balls and springs: C-H and C-D, C-C and a triple bond of carbon, C-O and C=O, O-H and C-H, O-H and C=O. A thicker spring is stiffer. The number of newtons per metre stands over each spring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
