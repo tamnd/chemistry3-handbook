@@ -1,0 +1,50 @@
+# F7, chapter 12. An octahedron with one other ligand, after one of eight moves. The still picture is figs/F7/f7-12-check-which-group-is-left.py.
+# The figure belongs to a check, so it does not name the box. The broken ring is the place of the other ligand before the move.
+uses: space
+inputs:
+  - key: move
+    label: {en: "Move (1, 2 turns about z, 3, 4 turns about x, 5 to 7 mirrors, 8 through the middle)", vi: "Phép (1, 2 quay quanh z, 3, 4 quay quanh x, 5 đến 7 gương, 8 qua tâm)"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: high
+    label: {en: "Height of the other ligand after the move", vi: "Độ cao của phối tử khác sau phép"}
+    digits: 0
+say:
+  home:
+    en: "The other ligand is at its place again. This move is left."
+    vi: "Phối tử khác lại nằm ở chỗ của nó. Phép này còn lại."
+  away:
+    en: "The other ligand has left its place. This move is lost."
+    vi: "Phối tử khác đã rời chỗ của nó. Phép này đã mất."
+checks:
+  - in: {move: 1, turn: 0, tilt: 0}
+    out: {high: 1, say: home}
+  - in: {move: 2, turn: 0, tilt: 0}
+    out: {high: 1, say: home}
+  - in: {move: 3, turn: 0, tilt: 0}
+    out: {high: 0, say: away}
+  - in: {move: 4, turn: 0, tilt: 0}
+    out: {high: -1, say: away}
+  - in: {move: 5, turn: 0, tilt: 0}
+    out: {high: 1, say: home}
+  - in: {move: 6, turn: 0, tilt: 0}
+    out: {high: 1, say: home}
+  - in: {move: 7, turn: 0, tilt: 0}
+    out: {high: -1, say: away}
+  - in: {move: 8, turn: 0, tilt: 0}
+    out: {high: -1, say: away}
