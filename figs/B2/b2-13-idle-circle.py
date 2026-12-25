@@ -3,7 +3,7 @@
 import math
 
 from _b2 import adp, atp
-from _b2_13 import CLOSED, DOWN, PHOSPHATE, UP, half, page, sugar, words
+from _b2_13 import CLOSED, DOWN, PHOSPHATE, UP, half, lines, page, sugar, words
 
 from chb.figlib import FULL, figure
 
@@ -11,7 +11,7 @@ H = 2.5
 
 
 @figure("b2-13-idle-circle", size=(FULL, H), kind="drawing",
-        alt="A circle of two arrows between glucose at the top and two pyruvate at the bottom. On the left four ATP go in, on the right four ADP with phosphate come out, and wavy lines show heat.")
+        alt="A circle of two arrows between glucose at the top and two pyruvate at the bottom. On the left two ATP and two GTP go in, on the right two ADP, two GDP and four phosphates come out, and wavy lines show heat.")
 def f(c):
     page(c, FULL, H)
     x, y, r = 6.7, 3.15, 1.75
@@ -30,8 +30,8 @@ def f(c):
         atp(c, 0.65 + 0.8 * k, y + 0.1, 0.33, "")
         adp(c, 10.3 + 0.8 * k, y + 0.1, 0.33, "")
         c.circle((10.3 + 0.8 * k, y - 0.4), 0.1, fill=PHOSPHATE, color=PHOSPHATE, width=0.8)
-    words(c, 1.85, y - 0.75, "4 ATP go in")
-    words(c, 11.5, y - 0.95, "4 ADP and 4 phosphates")
+    words(c, 1.85, y - 0.75, "2 ATP and 2 GTP go in")
+    lines(c, 11.5, y - 1.15, ["2 ADP, 2 GDP", "and 4 phosphates"])
     c.arrow((3.55, y + 0.1), (4.3, y + 0.1), width=1.6)
     c.arrow((9.1, y + 0.1), (9.85, y + 0.1), width=1.6)
     for k in range(3):

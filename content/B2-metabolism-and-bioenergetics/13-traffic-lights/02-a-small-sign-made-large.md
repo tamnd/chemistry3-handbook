@@ -28,7 +28,7 @@ A substance that is used and that closes at the same time needs two places. One 
 Phosphofructokinase of a bacterium, with its guests, from 4PFK. Four equal chains, drawn as one ball for each amino acid. Fructose 6-phosphate and one ADP sit in the working place of each chain. A second ADP sits between two chains. In this bacterium ADP opens the gate at the second place. In our cells AMP does it.
 :::
 
-The entry 4PFK has the enzyme of a bacterium that lives in warm places [@evans1981]. In the working place an ADP lies 6 Å from the sugar. In the second place lies another ADP, wedged between two chains. From its middle to the middle of the nearest sugar it is 23 Å (computed from 4PFK). That is a long way for a small molecule, so the two guests never touch. The shape of the protein carries the news.
+The entry 4PFK has the enzyme of a bacterium that lives in warm places [@evans1981]. In the working place an ADP lies beside the sugar, 14 Å from middle to middle, and their nearest atoms are 6 Å apart. In the second place lies another ADP, wedged between two chains. To the nearest sugar it is 23 Å from middle to middle, and 18 Å between the nearest atoms (computed from 4PFK). That is a long way for a small molecule, so these two guests never touch. The shape of the protein carries the news.
 
 The enzyme has four chains and two shapes, as haemoglobin has. In the shape T it holds fructose 6-phosphate badly, and in the shape R it holds it well. In our cells ATP and AMP compete for the second place. ATP there favours T, and AMP favours R [@wikipediapfk2026]. The curve of the rate becomes an S, and the guest at the second place moves it (@fig:trf-rate-with-amp).
 
