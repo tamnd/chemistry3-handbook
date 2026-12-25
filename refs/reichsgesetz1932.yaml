@@ -1,0 +1,12 @@
+key: reichsgesetz1932
+type: web
+authors: [Deutsches Reich]
+title: "Gesetz über die Rechtsstellung der weiblichen Beamten, 30 May 1932"
+publisher: "Reichsgesetzblatt I, page 245; copy of the Johannes Kepler University Linz"
+year: 1932
+url: "https://www.jku.at/fileadmin/gruppen/142/rechtsstellung_weibl_beamten.pdf"
+accessed: 2026-12-24
+open: true
+note: "In German. We read section 1."
+uses:
+  F6/14: "The German law on married women in the service of the state."

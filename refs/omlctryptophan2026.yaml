@@ -1,0 +1,11 @@
+key: omlctryptophan2026
+type: web
+title: "Tryptophan"
+publisher: "Oregon Medical Laser Center, PhotochemCAD spectra"
+year: 2026
+url: "https://omlc.org/spectra/PhotochemCAD/html/091.html"
+accessed: 2026-12-24
+open: true
+note: "The uptake of light by tryptophan in water at pH 7. The page of tyrosine is html/092.html of the same collection. We added the curves of 6 tryptophans and 3 tyrosines to get that of lysozyme."
+uses:
+  B1/13: "The curve of lysozyme between 240 and 310 nm."
