@@ -1,0 +1,2 @@
+- Added: Each release has the programs of the books and the data that they read as one small file, `chemistry3-examples-vX.Y.Z.zip`.
+- Fixed: The list of the small data files of F5 names the licence of the book, CC BY-NC-SA 4.0.
