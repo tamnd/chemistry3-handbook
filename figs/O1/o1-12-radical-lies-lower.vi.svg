@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-12-radical-lies-lower from figs/O1/o1-12-radical-lies-lower.py, function radical_lies_lower; fig:rad-lies-lower -->
-<metadata id="m3-figure">{"name": "o1-12-radical-lies-lower", "source": "figs/O1/o1-12-radical-lies-lower.py", "function": "radical_lies_lower", "labels": ["fig:rad-lies-lower"], "sha256": "56a2338957d7de1a82c0595e0a5596ddc04a5ddcd82b86d335cc0b0500a23ae5", "kind": "structure", "sidecar": "3fb963342531e8acf1cc5ac53956f62c2f533d8a46bc89b82a1ac253ce8dd567", "alt": "Left, two drawings of the radical of propene with an arrow with two heads between them: the single electron is on the left end in one and on the right end in the other. Right, four lines on a scale of energy: a primary C-H bond costs 423, a secondary one 413, a tertiary one 404, and one beside a double bond 372 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-radical-lies-lower", "source": "figs/O1/o1-12-radical-lies-lower.py", "function": "radical_lies_lower", "labels": ["fig:rad-lies-lower"], "sha256": "5a77541019d47b170e8fced5830d29733b3e9fa931f109ecc9b2416d20b4de97", "kind": "structure", "sidecar": "3fb963342531e8acf1cc5ac53956f62c2f533d8a46bc89b82a1ac253ce8dd567", "alt": "Left, two drawings of the radical of propene with an arrow with two heads between them: the single electron is on the left end in one and on the right end in the other. Right, four lines on a scale of energy: a primary C-H bond costs 423, a secondary one 413, a tertiary one 404, and one beside a double bond 372 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

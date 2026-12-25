@@ -1,0 +1,11 @@
+key: wikipediakjeldahl2026
+type: web
+title: "Kjeldahl method"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Kjeldahl_method
+accessed: 2026-12-24
+open: true
+note: "The table of the factors."
+uses:
+  F6/12: "The factor 5.70 from nitrogen to the protein of wheat flour."

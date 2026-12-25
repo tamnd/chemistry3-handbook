@@ -1,0 +1,2 @@
+- Added: the detailed plan of volume T2 "Transport Phenomena and Unit Operations", with twelve chapters, their figures, labs, data, sources, simulations and Lean statements.
+- Changed: the entry of T2 in the roadmap. Its labs now use water, air, tap heat, sand, sugar and salt only, and the milestone is a column on paper with a second pair of measured numbers.
