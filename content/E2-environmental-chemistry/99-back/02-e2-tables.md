@@ -19,12 +19,12 @@ These are the numbers that you need again and again. Each one stands in its chap
 
 ## The air of 2025 {#sec:e2-table-air}
 
-The amounts are means of the year. The push is the radiative forcing since 1750, by the index of NOAA [@noaaaggi2026]. Read @sec:ghg-others. The cell for methane in 1750 is empty, because no chapter prints it.
+The amounts are means of the year. The push is the radiative forcing since 1750, by the index of NOAA [@noaaaggi2026]. Read @sec:ghg-others. The amounts of 1750 are in the folder `data/E2/greenhouse-index`.
 
 | Gas | 1750 | 2025 | Unit | Push, W/m² |
 | :------------------ | ------: | ------: | :------ | ------: |
 | carbon dioxide | 278 | 425.6 | ppm | 2.37 |
-| methane | | 1936 | ppb | 0.57 |
+| methane | 729 | 1936 | ppb | 0.57 |
 | dinitrogen monoxide | 270 | 339 | ppb | 0.23 |
 
 ## How long something stays in the air {#sec:e2-table-times}
