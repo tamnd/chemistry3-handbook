@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-11-helix-that-crosses from figs/B1/b1-11-helix-that-crosses.py, function f; fig:lip-helix -->
-<metadata id="m3-figure">{"name": "b1-11-helix-that-crosses", "source": "figs/B1/b1-11-helix-that-crosses.py", "function": "f", "labels": ["fig:lip-helix"], "sha256": "90044625f93ff3d94d70fcd38ac04adb16e43a582c00dd67e33041437621ab37", "kind": "drawing", "alt": "A sheet from the side with 3 nanometres of oil. An α helix stands upright in it. Its part in the oil is ochre, and its ends in the water are green. Below, the sequence as a row of 28 badges: four for water, twenty oily ones with a drop, four for water. A bracket over the twenty says 20 times 0.15 nanometres are 3 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-helix-that-crosses", "source": "figs/B1/b1-11-helix-that-crosses.py", "function": "f", "labels": ["fig:lip-helix"], "sha256": "7eb6ee9c8f5531992c3075e5ce0ca76b96fe53f0755de9a31f5397411e413a51", "kind": "drawing", "alt": "A sheet from the side with 3 nanometres of oil. An α helix stands upright in it. Its part in the oil is ochre, and its ends in the water are green. Below, the sequence as a row of 28 badges: four for water, twenty oily ones with a drop, four for water. A bracket over the twenty says 20 times 0.15 nanometres are 3 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

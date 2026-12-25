@@ -561,14 +561,14 @@
     vi: tín hiệu
   forms:
     en: [signals]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
 - id: detector
   term:
     en: detector
     vi: đầu dò
   forms:
     en: [detectors]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
   prerequisites: [signal]
 - id: transducer
   term:
@@ -576,13 +576,13 @@
     vi: bộ chuyển đổi tín hiệu
   forms:
     en: [transducers]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/01-five-boxes
   prerequisites: [detector]
 - id: sensitivity
   term:
     en: sensitivity
     vi: độ nhạy
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [signal, calibration-line]
 - id: dynamic-range
   term:
@@ -590,7 +590,7 @@
     vi: khoảng động
   forms:
     en: [dynamic ranges]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [sensitivity]
 - id: linear-range
   term:
@@ -598,7 +598,7 @@
     vi: khoảng tuyến tính
   forms:
     en: [linear ranges]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/04-is-twice-as-much-twice-the-number
   prerequisites: [sensitivity]
 - id: photodiode
   term:
@@ -606,7 +606,7 @@
     vi: điốt quang
   forms:
     en: [photodiodes]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/02-from-light-to-a-current
   prerequisites: [photon, detector]
 - id: photomultiplier
   term:
@@ -614,13 +614,13 @@
     vi: ống nhân quang
   forms:
     en: [photomultipliers, photomultiplier tube]
-  home: A3/01-inside-the-box
+  home: A3/01-inside-the-box/02-from-light-to-a-current
   prerequisites: [photon, detector]
 - id: noise
   term:
     en: noise
     vi: nhiễu
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [signal, standard-deviation]
 - id: signal-to-noise-ratio
   term:
@@ -628,19 +628,19 @@
     vi: tỉ số tín hiệu trên nhiễu
   forms:
     en: [signal-to-noise ratios]
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise]
 - id: shot-noise
   term:
     en: shot noise
     vi: nhiễu hạt
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise, photon]
 - id: flicker-noise
   term:
     en: flicker noise
     vi: nhiễu nhấp nháy
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [noise]
 - id: dark-current
   term:
@@ -648,13 +648,13 @@
     vi: dòng tối
   forms:
     en: [dark currents]
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [detector]
 - id: drift
   term:
     en: drift
     vi: sự trôi
-  home: A3/02-noise
+  home: A3/02-noise/04-drift
   prerequisites: [noise]
 - id: averaging
   term:
@@ -662,7 +662,7 @@
     vi: phép lấy trung bình
   forms:
     en: [averaging of repeats]
-  home: A3/02-noise
+  home: A3/02-noise/03-take-the-mean
   prerequisites: [noise]
 - id: limit-of-quantification
   term:
@@ -718,13 +718,13 @@
     vi: hiệu suất lượng tử
   forms:
     en: [quantum yields]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/02-light-on-loan
   prerequisites: [fluorescence, photon]
 - id: quenching
   term:
     en: quenching
     vi: sự dập tắt huỳnh quang
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, quantum-yield]
 - id: inner-filter-effect
   term:
@@ -732,7 +732,7 @@
     vi: hiệu ứng lọc nội
   forms:
     en: [inner filter effects]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, beer-lambert-law]
 - id: atomic-absorption-spectrometry
   term:
@@ -740,13 +740,13 @@
     vi: phép đo phổ hấp thụ nguyên tử
   forms:
     en: [atomic absorption]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb
   prerequisites: [energy-level, beer-lambert-law]
 - id: atomic-emission
   term:
     en: atomic emission
     vi: sự phát xạ nguyên tử
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb
   prerequisites: [energy-level, emission-spectrum]
 - id: hollow-cathode-lamp
   term:
@@ -754,7 +754,7 @@
     vi: đèn cathode rỗng
   forms:
     en: [hollow cathode lamps]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/03-a-lamp-made-of-the-same-element
   prerequisites: [atomic-absorption-spectrometry]
 - id: inductively-coupled-plasma
   term:
@@ -762,7 +762,7 @@
     vi: plasma cặp cảm ứng
   forms:
     en: [inductively coupled plasmas]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/04-the-plasma
   prerequisites: [atomic-emission]
 - id: spectral-interference
   term:
@@ -770,7 +770,7 @@
     vi: sự cản trở phổ
   forms:
     en: [spectral interferences]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [interference, atomic-emission]
 - id: ionization-interference
   term:
@@ -778,13 +778,13 @@
     vi: sự cản trở do ion hoá
   forms:
     en: [ionization interferences]
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [interference, ionization-energy]
 - id: self-absorption
   term:
     en: self-absorption
     vi: sự tự hấp thụ
-  home: A3/06-atoms-in-flames-and-plasmas
+  home: A3/06-atoms-in-flames-and-plasmas/05-the-wrong-atom
   prerequisites: [atomic-emission]
 - id: interferometer
   term:
@@ -792,13 +792,13 @@
     vi: giao thoa kế
   forms:
     en: [interferometers]
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/01-two-mirrors
   prerequisites: [interferogram]
 - id: raman-scattering
   term:
     en: Raman scattering
     vi: sự tán xạ Raman
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/04-light-that-changed
   prerequisites: [infrared-spectrum, photon]
 - id: eluent
   term:
@@ -806,7 +806,7 @@
     vi: dung môi rửa giải
   forms:
     en: [eluents]
-  home: A3/08-paper-and-thin-layers
+  home: A3/08-paper-and-thin-layers/01-go-and-stop
   prerequisites: [mobile-phase]
 - id: gas-chromatography
   term:
@@ -860,19 +860,19 @@
     vi: máy đo phổ khối lượng
   forms:
     en: [mass spectrometers]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [molecular-ion, mass-resolving-power]
 - id: electron-ionization
   term:
     en: electron ionization
     vi: ion hoá bằng electron
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer, molecular-ion]
 - id: electrospray
   term:
     en: electrospray
     vi: phun điện tích
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: quadrupole
   term:
@@ -880,7 +880,7 @@
     vi: bộ lọc tứ cực
   forms:
     en: [quadrupoles]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/02-the-saddle-that-turns
   prerequisites: [mass-spectrometer]
 - id: time-of-flight
   term:
@@ -888,13 +888,13 @@
     vi: thời gian bay
   forms:
     en: [times of flight]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/03-a-race
   prerequisites: [mass-spectrometer]
 - id: vacuum
   term:
     en: vacuum
     vi: chân không
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: ion-selective-electrode
   term:

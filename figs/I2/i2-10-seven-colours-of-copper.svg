@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-10-seven-colours-of-copper from figs/I2/i2-10-seven-colours-of-copper.py, function seven; fig:stb-supervised-glasses -->
-<metadata id="m3-figure">{"name": "i2-10-seven-colours-of-copper", "source": "figs/I2/i2-10-seven-colours-of-copper.py", "function": "seven", "labels": ["fig:stb-supervised-glasses"], "sha256": "04eabf355e739fb21a65c575943cbc1b36919ffff195af22c18d57a680e4a979", "kind": "drawing", "alt": "Two rows of seven coloured squares. From left to right the colour goes from nearly white with a touch of blue over sky blue to violet blue. The lower row, for the thicker layer, has the same colours, but stronger. Below stand the mean numbers from 0 to 4.0."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-seven-colours-of-copper", "source": "figs/I2/i2-10-seven-colours-of-copper.py", "function": "seven", "labels": ["fig:stb-supervised-glasses"], "sha256": "049222d5331d6305881025d2e1188ae4962135d4b1ed8b6d6dd72e20061529e7", "kind": "drawing", "alt": "Two rows of seven coloured squares. From left to right the colour goes from nearly white with a touch of blue over sky blue to violet blue. The lower row, for the thicker layer, has the same colours, but stronger. Below stand the mean numbers from 0 to 4.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

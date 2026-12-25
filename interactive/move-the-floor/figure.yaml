@@ -1,0 +1,52 @@
+# P6, chapter 7. Two forms X and Y of one molecule. X has equal steps of 4 kJ/mol. The reader sets the floor of Y above the floor of X, the
+# steps of Y and the temperature. The numbers are invented. The still picture is figs/P6/p6-07-move-the-floor.py.
+inputs:
+  - key: floor
+    label: {en: "Floor of Y above X, kJ/mol", vi: "Sàn của Y cao hơn X, kJ/mol"}
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+  - key: step
+    label: {en: "Steps of Y, kJ/mol", vi: "Bậc của Y, kJ/mol"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 0.5
+  - key: T
+    label: {en: "Temperature T, K", vi: "Nhiệt độ T, K"}
+    min: 50
+    max: 1500
+    step: 50
+    start: 200
+readout:
+  - key: share
+    label: {en: "Share of Y", vi: "Phần của Y"}
+    unit: "%"
+    digits: 1
+  - key: number
+    label: {en: "Sum of Y over sum of X", vi: "Tổng của Y chia tổng của X"}
+    unit: ""
+    digits: 2
+  - key: price
+    label: {en: "Price of the floor, a factor", vi: "Giá của sàn, một thừa số"}
+    unit: ""
+    digits: 4
+say:
+  x:
+    en: "X has more molecules. The product of the two factors is smaller than 1."
+    vi: "X có nhiều phân tử hơn. Tích của hai thừa số nhỏ hơn 1."
+  y:
+    en: "Y has more molecules, or just as many. The number of its levels pays for the higher floor."
+    vi: "Y có nhiều phân tử hơn, hoặc bằng. Số mức của nó bù được cho cái sàn cao hơn."
+# By hand: at 1000 K RT is 8.314 kJ/mol. The sums are 1/(1 - e^-0.0601) = 17.13 and 1/(1 - e^-0.4811) = 2.62, their ratio 6.55; the
+# price is e^-0.6014 = 0.548; 6.55 x 0.548 = 3.59, and 3.59/4.59 = 78 percent.
+checks:
+  - in: {floor: 5, step: 0.5, T: 200}
+    out: {share: 14.7658510031, number: 3.50336474644, price: 0.0494492258559, say: x}
+  - in: {floor: 5, step: 0.5, T: 1000}
+    out: {share: 78.1951902276, number: 6.54328503063, price: 0.548064786641, say: y}
+  - in: {floor: 5, step: 8, T: 1000}
+    out: {share: 25.3010458876, number: 0.61800509246, price: 0.548064786641, say: x}
+  - in: {floor: 0, step: 0.5, T: 50}
+    out: {share: 58.8349033697, number: 1.42924244532, price: 1, say: y}

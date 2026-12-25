@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-07-aluminium-chloride-three-faces from figs/I1/i1-07-an-empty-place.py, function faces; fig:bor-three-faces -->
-<metadata id="m3-figure">{"name": "i1-07-aluminium-chloride-three-faces", "source": "figs/I1/i1-07-an-empty-place.py", "function": "faces", "labels": ["fig:bor-three-faces"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "particles", "alt": "Three drawings from left to right. The solid: a sheet of aluminium atoms in rings of six, seen from above, each with three green chlorine atoms over it and three under it. The gas near 150 degrees: a molecule of two aluminium atoms with two chlorine bridges and four ends. The hot thin gas: two single flat molecules with three chlorine atoms each."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-aluminium-chloride-three-faces", "source": "figs/I1/i1-07-an-empty-place.py", "function": "faces", "labels": ["fig:bor-three-faces"], "sha256": "527a6bc58c2233d7ede6ea479881a4f1595a8bcf35f56812dbe0f34b2a59f84f", "kind": "particles", "alt": "Three drawings from left to right. The solid: a sheet of aluminium atoms in rings of six, seen from above, each with three green chlorine atoms over it and three under it. The gas near 150 degrees: a molecule of two aluminium atoms with two chlorine bridges and four ends. The hot thin gas: two single flat molecules with three chlorine atoms each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

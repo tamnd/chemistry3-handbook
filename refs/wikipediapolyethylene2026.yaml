@@ -7,3 +7,5 @@ url: "https://en.wikipedia.org/wiki/Polyethylene"
 accessed: 2026-12-23
 open: true
 note: "The length of the chains of the sorts of polyethylene, and the temperatures at which they melt. The papers that the page cites were not opened."
+uses:
+  M1/08: "The melting point of polyethylene, in the figure of three temperatures."

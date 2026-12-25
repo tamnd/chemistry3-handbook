@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f5-07-hard-end from figs/F5/f5-07-window.py, function hard; fig:fou-hard-end -->
-<metadata id="m3-figure">{"name": "f5-07-hard-end", "source": "figs/F5/f5-07-window.py", "function": "hard", "labels": ["fig:fou-hard-end"], "sha256": "248b1354396f0ccf94b708f0a0192333f372b7d6dc65aac368610dab2c97cd01", "kind": "graph", "alt": "Left: a wave that breaks off at the path difference L. Right: a high line with feet on both sides. The first feet reach down to minus 21.7 percent, the next ones get smaller slowly."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-hard-end", "source": "figs/F5/f5-07-window.py", "function": "hard", "labels": ["fig:fou-hard-end"], "sha256": "b781279505b59e1d163e2917a919d0c43955a127982f5cc663e9aaf27040cab4", "kind": "graph", "alt": "Left: a wave that breaks off at the path difference L. Right: a high line with feet on both sides. The first feet reach down to minus 21.7 percent, the next ones get smaller slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

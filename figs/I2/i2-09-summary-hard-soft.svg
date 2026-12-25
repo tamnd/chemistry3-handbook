@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="172.87pt" viewBox="0 0 376.63 172.87">
 <!-- figure i2-09-summary-hard-soft from figs/I2/i2-09-summary-hard-soft.py, function summary; fig:hsb-summary -->
-<metadata id="m3-figure">{"name": "i2-09-summary-hard-soft", "source": "figs/I2/i2-09-summary-hard-soft.py", "function": "summary", "labels": ["fig:hsb-summary"], "sha256": "331bf4d598369a57e88d6a700d6145b5941d448644fd13f6182aa85ca6ffbddf", "kind": "drawing", "alt": "A table with two columns, hard and soft. The step: negative, iron(III) minus 4.56, or positive, mercury(II) plus 5.73. The cloud: tight or a high charge, or loose, lower right of the d block. In the ground: with oxygen, or with sulfur. What pushes: water goes free, or a bond gives heat. On heating: a little stronger, or weaker. Below: the rule sorts, it does not explain. Ask for a number."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-summary-hard-soft", "source": "figs/I2/i2-09-summary-hard-soft.py", "function": "summary", "labels": ["fig:hsb-summary"], "sha256": "20c7bf86cf733f9ddafc5daadf6da09bfa3c32da5f114eb9ae2be83f2b6c3e6e", "kind": "drawing", "alt": "A table with two columns, hard and soft. The step: negative, iron(III) minus 4.56, or positive, mercury(II) plus 5.73. The cloud: tight or a high charge, or loose, lower right of the d block. In the ground: with oxygen, or with sulfur. What pushes: water goes free, or a bond gives heat. On heating: a little stronger, or weaker. Below: the rule sorts, it does not explain. Ask for a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

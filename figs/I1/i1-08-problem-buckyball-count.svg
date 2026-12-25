@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.38pt" height="190.87pt" viewBox="0 0 260.38 190.87">
 <!-- figure i1-08-problem-buckyball-count from figs/I1/i1-08-problems.py, function half_cage; fig:sil-problem-cage -->
-<metadata id="m3-figure">{"name": "i1-08-problem-buckyball-count", "source": "figs/I1/i1-08-problems.py", "function": "half_cage", "labels": ["fig:sil-problem-cage"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "molecule-3d", "alt": "The front half of the cage of sixty carbon atoms. One ring of five in the middle is filled with a dark tint, and the five rings of six around it with a pale one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-buckyball-count", "source": "figs/I1/i1-08-problems.py", "function": "half_cage", "labels": ["fig:sil-problem-cage"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "molecule-3d", "alt": "The front half of the cage of sixty carbon atoms. One ring of five in the middle is filled with a dark tint, and the five rings of six around it with a pale one."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 93 2.14 L 171 2.14 L 171 62 L 93 62 Z M 93 2.14 "/>
