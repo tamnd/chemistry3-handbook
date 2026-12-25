@@ -8,4 +8,5 @@ accessed: 2026-12-24
 open: true
 note: "The dipole of CO in its lowest state of vibration, 0.10980 debye, with the minus end at the carbon, and 0.1222 debye at the distance of lowest energy. The data were prepared by K. P. Huber and G. Herzberg."
 uses:
+  P5/01: "The electron jump of CO at 64,748 per centimetre, and the three energies at which it loses an electron."
   Q1/14: "The size and the direction of the dipole of CO."
