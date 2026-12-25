@@ -8,7 +8,7 @@ Cinnabar, the red ore of mercury, on pale dolomite, from Hunan in China. The sou
 
 This red stone is mostly mercury. Of 100 grams, 86 are the metal and 14 are sulfur. People have dug for it since the Stone Age, because the powder is a red paint that lasts for thousands of years [@wikipediacinnabar2026].
 
-The same element is the silver drop in an old thermometer. And there is a little of it in the tuna on your plate. A stone, a drop and a fish: three times the same atom, and three different stories. In the stone it holds on to sulfur and hardly dissolves in water at all. The drop gives off a vapour. In the fish it carries a carbon atom, and it goes where the food goes.
+The same element is the silver drop in an old thermometer. And there is a little of it in the tuna on your plate. A stone, a drop and a fish: three times the same atom, and three different stories. In the stone it holds on to sulfur and hardly dissolves in water at all. The drop gives off a vapour, and that vapour does harm when you breathe it, so nobody plays with the drop. In the fish it carries a carbon atom, and it goes where the food goes.
 
 This chapter is about that difference. "There is mercury in it" is half a sentence. The other half asks: in which form?
 

@@ -78,6 +78,8 @@ But marks wear off, and by 2012 many were gone. New wells came, and nobody teste
 
 And the first idea was still a good one. The wells took germs out of the water of a whole country, and nobody wants to go back to the pond. What was missing was one row in a table of tests. *Clean of what?* is the question of Chapter 9 (@sec:tap-what-stays), and here you see why it is worth asking.
 
+**If you drink from a well of your own:** you cannot see or smell arsenic in the water, and boiling does not take it out. Only a test tells. The public health office knows who does one.
+
 ::: check chk:hgm-wells
 1. Two wells stand 50 m apart, and both are 40 m deep. One has 5 µg/L of arsenic and the other 300. How can this be?
 2. Which of these would you expect in water with much arsenic from rust: much dissolved iron(II), much oxygen, much phosphate? Give a reason for each.
