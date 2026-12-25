@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.88pt" height="190.87pt" viewBox="0 0 373.88 190.87">
 <!-- figure o2-13-turning-of-glucose from figs/O2/o2-13-turning-of-glucose.py, function turning; fig:sug-turning -->
-<metadata id="m3-figure">{"name": "o2-13-turning-of-glucose", "source": "figs/O2/o2-13-turning-of-glucose.py", "function": "turning", "labels": ["fig:sug-turning"], "sha256": "814d3b0223a1052cde096affc5254de57371aeaac052deee5adc688821e6f21d", "kind": "graph", "sidecar": "78a41563eb584434c07061391b168ad0fe9a28732f46fb91bd4fc0d3177babc4", "alt": "A graph of the dial against time in minutes with five curves. They start at 112 for pure α, at 80 for two thirds α, at 52.7 for 36 % α, at 40 and at 18.7 for pure β. After 300 minutes all are at 52.7. The curve that starts with 36 % α is a level line."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-turning-of-glucose", "source": "figs/O2/o2-13-turning-of-glucose.py", "function": "turning", "labels": ["fig:sug-turning"], "sha256": "814d3b0223a1052cde096affc5254de57371aeaac052deee5adc688821e6f21d", "kind": "graph", "sidecar": "03d9693f6180935704d6219abc3e9e1e66f8e641e44642d6f1e7dc057fb83724", "alt": "A graph of the dial against time in minutes with five curves. They start at 112 for pure α, at 80 for two thirds α, at 52.7 for 36 % α, at 40 and at 18.7 for pure β. After 300 minutes all are at 52.7. The curve that starts with 36 % α is a level line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -252,9 +252,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-3" x="291.757" y="68.227"/>
 <use xlink:href="#glyph-0-4" x="295.924" y="68.227"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-24" x="302.33" y="68.227"/>
+<use xlink:href="#glyph-0-24" x="300.09" y="68.227"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-6" x="291.757" y="101.908"/>
@@ -277,9 +275,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-5" x="291.757" y="121.482"/>
 <use xlink:href="#glyph-0-4" x="295.924" y="121.482"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-24" x="302.33" y="121.482"/>
+<use xlink:href="#glyph-0-24" x="300.09" y="121.482"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="291.757" y="140.66"/>

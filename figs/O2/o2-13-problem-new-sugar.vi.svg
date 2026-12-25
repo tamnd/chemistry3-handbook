@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure o2-13-problem-new-sugar from figs/O2/o2-13-problem-new-sugar.py, function new; fig:sug-problem-new -->
-<metadata id="m3-figure">{"name": "o2-13-problem-new-sugar", "source": "figs/O2/o2-13-problem-new-sugar.py", "function": "new", "labels": ["fig:sug-problem-new"], "sha256": "63d0847d6f38eaa1bd1387df622183275a4de2d822401a5be439bfe8ff56e6b3", "kind": "structure", "sidecar": "07b48e8656d55141a1bff08c417c2da02279dfcdaf0f35a7bce7ae41158704e4", "alt": "Five small pictures. 1: the formula C12H22O11. 2: a key with β, and two rings, glucose and galactose. 3: a dial that runs, and a red-brown spot for the copper colour. 4: galactose unchanged and glucose with COOH. 5: a glucose ring with marks at carbon 2, 3 and 4 and none at carbon 6. Below, two empty flat rings with OH groups left out."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-problem-new-sugar", "source": "figs/O2/o2-13-problem-new-sugar.py", "function": "new", "labels": ["fig:sug-problem-new"], "sha256": "63d0847d6f38eaa1bd1387df622183275a4de2d822401a5be439bfe8ff56e6b3", "kind": "structure", "sidecar": "c44fe5fd437fe237373191fbf48e1ee30163f40d102d56886af9672ac33d2eaf", "alt": "Five small pictures. 1: the formula C12H22O11. 2: a key with β, and two rings, glucose and galactose. 3: a dial that runs, and a red-brown spot for the copper colour. 4: galactose unchanged and glucose with COOH. 5: a glucose ring with marks at carbon 2, 3 and 4 and none at carbon 6. Below, two empty flat rings with OH groups left out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -292,20 +292,15 @@
 <use xlink:href="#glyph-1-20" x="217.788" y="76.46"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="177.002" y="92.24"/>
-<use xlink:href="#glyph-1-8" x="179.427" y="92.24"/>
-<use xlink:href="#glyph-1-14" x="183.935" y="92.24"/>
+<use xlink:href="#glyph-1-19" x="177.002" y="92.24"/>
+<use xlink:href="#glyph-1-21" x="181.529" y="92.24"/>
+<use xlink:href="#glyph-1-14" x="186.037" y="92.24"/>
+<use xlink:href="#glyph-1-15" x="190.885" y="92.24"/>
+<use xlink:href="#glyph-1-22" x="195.358" y="92.24"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-19" x="191.019" y="92.24"/>
-<use xlink:href="#glyph-1-21" x="195.546" y="92.24"/>
-<use xlink:href="#glyph-1-14" x="200.054" y="92.24"/>
-<use xlink:href="#glyph-1-15" x="204.902" y="92.24"/>
-<use xlink:href="#glyph-1-22" x="209.375" y="92.24"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="214.464" y="92.24"/>
-<use xlink:href="#glyph-1-23" x="218.293" y="92.24"/>
+<use xlink:href="#glyph-1-16" x="200.448" y="92.24"/>
+<use xlink:href="#glyph-1-23" x="204.276" y="92.24"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-14" x="264.075" y="42.44"/>
