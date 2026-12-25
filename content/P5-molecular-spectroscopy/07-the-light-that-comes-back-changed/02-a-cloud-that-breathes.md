@@ -43,7 +43,7 @@ $$ \mu = \alpha_0\mathcal{E}_0\cos\omega_0t + \alpha_1\mathcal{E}_0\cos\omega t\
 *Line 3.* A product of two cosines is half the sum of two others, $\cos a\cos b = \tfrac12\cos(a-b) + \tfrac12\cos(a+b)$. So
 $$ \mu = \alpha_0\mathcal{E}_0\cos\omega_0t + \tfrac12\alpha_1\mathcal{E}_0\cos(\omega_0-\omega)t + \tfrac12\alpha_1\mathcal{E}_0\cos(\omega_0+\omega)t. $$ {#eq:ram-three-notes}
 
-The first term sends out Rayleigh light. The second one is light that is slower by just one beat of the dance: this is the new line of @sec:ram-two-days. The third one is faster by the same amount.
+The first term sends out Rayleigh light. The second one is light that is slower by one beat of the dance: this is the new line of @sec:ram-two-days. The third one is faster by the same amount.
 :::
 
 You can hear this. When a tone of a loudspeaker gets louder and softer many times each second, there are more tones in the room than one. A radio station that lets the height of its wave follow a voice sends out light beside its own frequency, on both sides.

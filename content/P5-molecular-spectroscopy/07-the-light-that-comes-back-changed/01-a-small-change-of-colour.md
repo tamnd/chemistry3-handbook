@@ -6,7 +6,7 @@ Most light that passes a molecule never touches it. Some of it is thrown to the 
 
 ## A faint line after two days {#sec:ram-two-days}
 
-In 1928 C. V. Raman and K. S. Krishnan told in a short letter about a new kind of light [@raman1928]. Light of one colour went into a liquid, and to the side came a trace of light with other colours. Two men in Moscow, Landsberg and Mandelstam, found the same in the same weeks [@wikipediaramanscattering2026]. Raman got the Nobel Prize for it in 1930 [@nobelraman1930], and the light has his name.
+In 1928 C. V. Raman and K. S. Krishnan told in a short letter about a new kind of light [@raman1928]. Light of one colour went into a liquid, and to the side came a trace of light with other colours [@wikipediaramanscattering2026]. Two men in Moscow, Landsberg and Mandelstam, found the same in the same weeks [@wikipediaramanscattering2026]. Raman got the Nobel Prize for it in 1930 [@nobelraman1930], and the light has his name.
 
 A gas is much thinner than a liquid, so its trace is much weaker. Franco Rasetti tried it in the winter after that, in Pasadena in California. His lamp was a lamp of mercury. We tell about this lamp, and nobody copies it: its ultraviolet light burns the skin and the eyes [@wikipediagermicidal2026], and the vapour of mercury is poisonous [@epamercuryhealth2026]. He let its light fall on a gas and put a photographic plate where the light came out at the side. Then he waited, for two days and more [@rasetti1929].
 
@@ -64,7 +64,7 @@ What can happen to a photon that meets a molecule for which its colour does not 
 Three ways to go on, drawn by us. Nearly all light passes. A small part is thrown to the side with its own colour. A tiny part comes out with another colour, and then the molecule has one step more.
 :::
 
-Most photons just pass. Some go to the side and keep their colour. This is the light that makes the sky blue, and its name is *Rayleigh light*. And a few go to the side with a changed colour. This is Raman light.
+Most photons pass without a change. Some go to the side and keep their colour. This is the light that makes the sky blue, and its name is *Rayleigh light*. And a few go to the side with a changed colour. This is Raman light.
 
 How few? In a clear solid or a liquid, between one photon in a thousand and one in ten thousand is thrown to the side. Only about one in a *million* comes out changed [@wikipediaramanscattering2026].
 

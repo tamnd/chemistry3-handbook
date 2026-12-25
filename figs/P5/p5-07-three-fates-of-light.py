@@ -19,7 +19,7 @@ def fates(c):
     photon(c, (5.6, 2.0), (8.0, 0.45), colour=SHAKE, waves=5, width=1.3)
     c.text((1.9, 5.0), STRUT + "from the lamp", size="small", color="mutedtext")
     c.text((10.35, 3.6), STRUT + "nearly all:", pos="right", gap=0)
-    c.text((10.35, 3.18), STRUT + "it just passes", pos="right", gap=0)
+    c.text((10.35, 3.18), STRUT + "it passes", pos="right", gap=0)
     c.text((8.3, 6.3), STRUT + "a small part: the same colour", pos="right", gap=0)
     c.text((8.2, 0.75), STRUT + "a tiny part: another colour,", pos="right", gap=0, color=SHAKE)
     c.text((8.2, 0.33), STRUT + "less energy", pos="right", gap=0, color=SHAKE)

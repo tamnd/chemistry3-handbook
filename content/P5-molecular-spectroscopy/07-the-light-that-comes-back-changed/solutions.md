@@ -100,7 +100,7 @@ title: Solutions
 :::
 
 ::: solution exr:ram-one-metre
-- *(a)* $128\pi^5/3 = 13{,}057$. $\alpha^2 = (1.71\cdot10^{-30})^2 = 2.92\cdot10^{-60}$ m⁶, and $\lambda^4 = 8.01\cdot10^{-26}$ m⁴. So $\sigma = 4.8\cdot10^{-31}$ m². The molecule is a square of $10^{-19}$ m², so it throws light as if it were a hundred thousand million times smaller.
+- *(a)* $128\pi^5/3 = 13{,}057$. $\alpha^2 = (1.71\cdot10^{-30})^2 = 2.92\cdot10^{-60}$ m⁶, and $\lambda^4 = 8.01\cdot10^{-26}$ m⁴. So $\sigma = 4.8\cdot10^{-31}$ m². The molecule is a square of $10^{-19}$ m², so it throws light as if it were two hundred thousand million times smaller.
 - *(b)* $4.8\cdot10^{-31}\cdot2.43\cdot10^{25} = 1.2\cdot10^{-5}$, one photon in 86,000.
 - *(c)* $10^{18}\cdot1.2\cdot10^{-5}\cdot10^{-3} = 1.2\cdot10^{10}$ in a second. This sounds like much. But they go in all directions, and the machine sees only a small window and a short piece of the way.
 - *(d)* $(532/404.7)^4 = 3.0$. The sky sends us the light that the air throws to the side. Violet and blue are thrown much more than green and red.

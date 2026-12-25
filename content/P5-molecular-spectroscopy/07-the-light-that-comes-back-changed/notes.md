@@ -28,6 +28,8 @@ The steps of the dances are from the tables of the WebBook [@huberherzberg2026] 
 
 *From pages that others can change.* The size of the effect, the walls of glass and water and the story of the nucleus rest on pages of an encyclopedia, which we read in part.
 
+*One letter.* Oxygen has two electrons that are not paired. So each of its turning levels is a group of three that lie close together, and books of spectroscopy write $N$ for the number that we call $J$. If you look for our lines in such a table, look under $N$.
+
 ## One open question
 
 How strong is a Raman line? The place of a line can be computed well today. Its strength needs the slope of the softness, and this depends on the far outer parts of the cloud, where a computation is hard. For large molecules in water a forecast can be wrong by a large factor. If you want to know *how much* of a substance is there, you still have to measure a known sample first.
@@ -43,5 +45,5 @@ Franco Rasetti's second paper of 1929 is short, and you can now read all of its 
 ## Talk about it
 
 1. Two groups found the same thing within weeks, and one of them got the prize. What would be a fair rule?
-2. A set of faint teeth on a plate said something about the inside of the nucleus. Rasetti had not looked for this. How should one plan research, if such things happen?
+2. A set of faint teeth on a plate said something about the inside of the nucleus. Rasetti had not looked for this, but he saw it: near the end of his paper he writes that it may mean something for the nuclei [@rasetti1929a]. How should one plan research, if such things happen?
 3. A straight line through ten points looks like a proof. In our data lab it was not enough. Where else have you seen a good fit with a wrong idea under it?

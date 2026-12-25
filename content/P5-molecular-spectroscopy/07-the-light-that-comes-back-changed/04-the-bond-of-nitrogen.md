@@ -72,7 +72,7 @@ So a gas that takes no infrared light has told us its length to one part in 250.
 Now oxygen. The same formula, another number. But count the teeth from the lamp, and something is wrong.
 
 ::: figure fig:ram-teeth-oxygen {fig=p5-07-teeth-of-oxygen width=1}
-Oxygen, drawn in the same way as nitrogen. Above: the measured darkness of the plate of 1929 [@rasetti1929a], here with the depth of the teeth made larger. Below: the lines computed for $\tilde B$ = 1.44 cm⁻¹ at 298 K. All lines with an even $J$ are missing.
+Oxygen, drawn in the same way as nitrogen. Above: the measured darkness of the plate of 1929 [@rasetti1929a], here with the depth of the teeth made larger. Below: the lines computed for $\tilde B$ = 1.44 cm⁻¹ at 298 K. All lines with an even $J$ are missing. Short grey marks show where they would stand.
 :::
 
 In oxygen every second tooth is *absent*. It is not weak, it is not there. Only odd $J$ exist: 1, 3, 5 and so on. There is no molecule of oxygen (made of two atoms ¹⁶O) that does not turn at all.

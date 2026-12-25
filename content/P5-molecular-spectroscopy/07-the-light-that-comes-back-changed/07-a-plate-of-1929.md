@@ -47,7 +47,7 @@ The table has the distance between the two teeth of a pair, the left one and the
 
 Do your own work first.
 
-*Task 1.* The shifts are 2331 and 2340. They agree. The vibration itself is 2330.
+*Task 1.* The shifts are 2331 and 2340, one more than in the table of Section 1, where Rasetti has 2330 and 2339. They agree. The vibration itself is 2330.
 
 *Tasks 2 to 4.*
 
@@ -65,7 +65,7 @@ The first strong tooth of nitrogen on the print has $J$ = 6, so the strong ones 
 The five strong teeth of nitrogen, measured on the print, against $J + \frac32$. The line goes through zero, and its slope gives $\tilde B$ = 1.98 cm⁻¹.
 :::
 
-*Task 5.* We get $\tilde B$ = 1.977 cm⁻¹ for nitrogen, and no point is more than 0.4 cm⁻¹ from the line. For oxygen we get 1.433, and the worst point is 1.3 cm⁻¹ away. Rasetti has 1.975 and 1.430.
+*Task 5.* We get $\tilde B$ = 1.977 cm⁻¹ for nitrogen, and no point is more than 0.4 cm⁻¹ from the line. For oxygen we get 1.433, and the worst point is 1.3 cm⁻¹ away. Rasetti has 1.975 and 1.430. (If you do not force the line through zero, you get 1.967 and 1.426.)
 
 ::: figure fig:ram-lab-odd-even {fig=p5-07-data-odd-and-even width=1}
 The ten teeth of oxygen with three different sets of numbers, which begin with $J = 4$, 5 and 6. The points are always the same ones, only shifted to the side. With odd numbers from 5 on the line goes through zero. With the even numbers it cannot.

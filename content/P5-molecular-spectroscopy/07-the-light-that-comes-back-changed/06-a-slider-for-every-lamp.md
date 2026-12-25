@@ -15,7 +15,7 @@ Write a prediction before you start. The three gases are oxygen, carbon monoxide
 You need squared paper, a pencil and a ruler. The work takes about 30 minutes. @fig:ram-ruler shows how to lay out both strips. The slider is small enough to be swallowed, so no child under six and no animal is at the table. Count the two strips before you start and when you put them away.
 
 ::: figure fig:ram-ruler {fig=p5-07-lab-shift-ruler width=1}
-The long strip with its two scales, and the slider with its four marks. The zero of the slider stands here on the green lamp. The drawing has 0.6 of the size of the paper. One centimetre on the paper is 500 cm⁻¹.
+The long strip with its two scales, and the slider with its four marks. The slider lies with its folded edge against the line, and its zero stands here on the green lamp. The drawing has 0.6 of the size of the paper. One centimetre on the paper is 500 cm⁻¹.
 :::
 
 1. **The long strip.** Draw a line of 20 cm. The left end is 25,000 cm⁻¹, and the right end is 15,000. So 1 cm is 500 cm⁻¹. Write the numbers below the line.
@@ -28,10 +28,10 @@ The long strip with its two scales, and the slider with its four marks. The zero
 | 450 | 5.6 | 550 | 13.6 | 650 | 19.2 |
 | 475 | 7.9 | 575 | 15.2 | | |
 
-3. **The slider.** Draw a second line on another piece of paper, 6 cm long, with the same scale. Put a mark for the lamp at 0. Put marks at 3.1 cm (oxygen, 1556 cm⁻¹), 4.3 cm (carbon monoxide, 2143) and 4.7 cm (nitrogen, 2330). Fold the paper along the line, so that its edge can lie against the long strip.
-4. **Three lamps.** Lay the zero of the slider on the violet lamp (404.7 nm, 0.6 cm), then on the blue one (435.8 nm, 4.1 cm) and on the green one (532 nm, 12.4 cm). Each time read the three new lines in nanometres. Write nine numbers.
+3. **The slider.** If you cut the paper to size, note that scissors cut fingers too, so a child cuts only beside an adult. Draw a second line on another piece of paper, 6 cm long, with the same scale. Put a mark for the lamp at 0. Put marks at 3.1 cm (oxygen, 1556 cm⁻¹), 4.3 cm (carbon monoxide, 2143) and 4.7 cm (nitrogen, 2330). Fold the paper along the line, and draw each mark over the fold to the back, so that both sides have the same marks.
+4. **Three lamps.** Lay the folded edge against the long strip from below, with the zero of the slider on the violet lamp (404.7 nm, 0.6 cm), then on the blue one (435.8 nm, 4.1 cm) and on the green one (532 nm, 12.4 cm). Each time read the three new lines in nanometres. Write nine numbers.
 5. **Distances.** How far are oxygen and nitrogen apart, in nanometres, for each lamp?
-6. **The other side.** Turn the slider around, so that its marks point to the left. Lay the zero on the green lamp. Where does the line of nitrogen on the gain side stand?
+6. **The other side.** Turn the slider over like the page of a book. Now you see its back, and the marks go to the left. Lay the zero on the green lamp. Where does the line of nitrogen on the gain side stand?
 
 :::
 
