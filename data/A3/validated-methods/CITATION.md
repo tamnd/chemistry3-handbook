@@ -1,6 +1,6 @@
 # Citation
 
-Four open papers. All were read on 25 December 2026 as the text files of Europe PMC.
+Four open papers. All were read on 25 December 2026 as the text files of Europe PMC. `SHA256SUMS` has the checksums of these four files. The files themselves are not in this book.
 
 1. W. B. da Silva, L. M. Rocha, L. D. G. Moura, M. S. Soares, S. A. da Silva, D. B. Moreira, P. I. V. Good God and G. H. Silva, on a method for trigonelline, 5-caffeoylquinic acid and caffeine in coffee, *ACS Omega* 2025, 10 (35), 40304, doi:[10.1021/acsomega.5c05526](https://doi.org/10.1021/acsomega.5c05526). `seven-changes.csv` is its Table 2, `forty-two-tests.csv` its Table 7, and `known-amounts.csv` the caffeine of its Tables 4 and 5. In the book `dasilva2025`.
 2. M. Abualhasan, M. Mousa, H. Izhiman, M. Alkhatib, I. Aghbar and M. Ahmed, on vitamin C, caffeine and naringin, *International Journal of Analytical Chemistry* 2026, 6287324, doi:[10.1155/ianc/6287324](https://doi.org/10.1155/ianc/6287324). `column-test.csv` is the test of its column. In the book `abualhasan2026`.
