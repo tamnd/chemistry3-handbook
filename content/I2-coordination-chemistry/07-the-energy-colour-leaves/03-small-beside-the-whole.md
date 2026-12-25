@@ -2,7 +2,7 @@
 title: Small Beside the Whole
 ---
 
-Now that you see the humps, they are everywhere. This is the moment to be careful. How much do the shelves really decide?
+Now that you see the humps, they are everywhere. This is the moment to be careful. How much do the shelves decide?
 
 ## Nickel before zinc {#sec:hmp-order}
 
@@ -54,7 +54,7 @@ Five questions about a complex, and how much the shelves have to say in each.
 
 @fig:hmp-decides is a fair way to keep both things in your head. For the colour of these ions the gap is everything. For the question whether the complex holds at all, it is almost nothing. And in between are the questions where all the large things are nearly equal for two rivals. There a small thing decides, just as one vote decides when all others are split evenly. Nobody would say that this one vote made the whole parliament.
 
-::: remark rem:hmp-second-effect (Is the line really the line without shelves?)
+::: remark rem:hmp-second-effect (Is this the line without shelves?)
 We have treated the pencil line as if somebody had measured it. A team that looked at the 3+ ions of the same row in 1999 found reason to doubt this [@johnson1999]. When water comes near, the d electrons get a little more room, and they push each other less than in the free gas. This, too, sets heat free, and it is not zero at five electrons. For the 3+ ions the authors call the contribution substantial, and the line without shelves then no longer passes through the point with no d electron. The same authors speak of a weak effect of water on the electrons of 2+ ions [@johnson1995]. We have read only the summaries of both papers. So the straight line through three points is a good first drawing. It is not the last word.
 :::
 

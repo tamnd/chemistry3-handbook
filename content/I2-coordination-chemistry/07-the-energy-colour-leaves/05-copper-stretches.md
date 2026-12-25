@@ -77,7 +77,7 @@ In the model the prize for nine electrons only grows with the stretch. If that w
 
 ## Who else does it {#sec:hmp-who-else}
 
-If one electron too many on the upper shelf does it, one electron alone up there should do it as well. Which ions have a single electron upstairs? Those with four d electrons and high spin: chromium(II) and manganese(III).
+If one electron too many on the upper shelf does it, one single electron up there should do it as well. Which ions have just one upstairs? Those with four d electrons and high spin: chromium(II) and manganese(III).
 
 ::: figure fig:hmp-also {fig=i2-07-chromium-two-does-it-too width=1}
 Six ions with six neighbours in solids: how many electrons are on the two upper places, and the distances that were measured, in pm. Oxides [@cod1543900; @cod9001963], the others fluorides [@cod9009095; @cod9007535; @cod9007538; @cod9009094].
