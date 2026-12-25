@@ -60,7 +60,7 @@ In @fig:wfs-reactants-round-by-round the steps get smaller and smaller. Can you 
 
 Write the four lines of a round as one formula. If $R$ mol of reactants come back, then a round makes of it
 
-$$ g(R) = 0.975 \times 0.8 \times (99 + R) = 0.78\,(99 + R). $$
+$$ g(R) = \qty{0.975}{} \times \qty{0.8}{} \times (99 + R) = \qty{0.78}{}\,(99 + R). $$
 
 You put in a guess, and you get the next one. At the end the number does not change any more: what you put in comes out.
 
