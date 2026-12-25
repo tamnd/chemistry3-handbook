@@ -1,0 +1,30 @@
+code: O3
+title: Physical Organic Chemistry
+description: >-
+  Nobody has seen most of the arrows that you drew in the first two volumes of this shelf. This volume asks how we dare to draw them. A mechanism is a model, and it is worth as much as what it forbids. So in each chapter you say first what would prove you wrong, and then you look: at a slope, at a ratio of two rates, at a heavy atom that turns up in the wrong place. You draw a line through nine esters, and it tells you which charge grows in the slow step. You compute from the swinging of one bond why a heavy hydrogen atom slows a reaction seven times. You see why the shape that a molecule likes best can say nothing about its product, and why a hill does not always decide what comes after it. At the end you follow one argument over sixty years, and you say for each date what was known.
+slug: physical-organic-chemistry
+level: undergraduate
+year: 3
+budget: 440                      # the plan counts 590 for the chapters; Chapters 1 and 7 are built and counted first (docs/plan/volumes/O3.md, Section 2.3)
+prerequisites: [O2, P4]
+math3: []
+phys3: []
+cas: [22]
+units: SI
+lean_lib: O3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-counts-as-evidence
+  - 02-bond-energies-and-strain
+  - 03-conformation-and-hyperconjugation
+  - 04-acidity-in-any-solvent
+  - 05-rate-laws-and-hidden-steps
+  - 06-transition-states
+  - 07-the-hammett-equation
+  - 08-isotopes-as-spies
+  - 09-the-curtin-hammett-principle
+  - 10-nucleophiles-on-one-scale
+  - 11-solvents-and-ion-pairs
+  - 12-catalysis-by-acids-bases-and-neighbours
+  - 13-dynamics-beyond-the-hill
+  - 14-a-case-in-full
