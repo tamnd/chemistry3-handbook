@@ -9,7 +9,7 @@ The labs of this book use food, paper and a few things from a cupboard. You need
 | 1 | how full a cell is | paper, scissors |
 | 2 | drops of vinegar in milk and in water | vinegar, milk, red cabbage, a syringe without a needle |
 | 3 | milk that lets its protein go | milk, vinegar, a scale |
-| 4 | a chain from flat cards | card, pipe cleaners |
+| 4 | a chain from flat cards | stiff paper, scissors, tape |
 | 5 | egg white in three glasses | one egg, vinegar, salt |
 | 6 | four seats | coins |
 | 7 | an apple that turns brown | an apple, vinegar, salt, oil |
@@ -23,7 +23,7 @@ The labs of this book use food, paper and a few things from a cupboard. You need
 @fig:b1-kit-matrix shows the same labs from the side of the shopping list. Each lab has its own list with the exact amounts, and that list counts. The syringe of Chapter 2 is new, and nobody uses it for a medicine or for food afterwards. Its cap can choke a child, so it goes into the bin before the lab. Chapter 13 has a page about a room with gels. It is there to read, and it has no steps.
 
 ::: figure fig:b1-kit-matrix {fig=b1-00-kit-matrix width=1}
-What to buy or look for, and the chapters that use it. The last column has the amount for all chapters together, when each lab is done once. Card, scissors, tape, pipe cleaners and coins are not in this table.
+What to buy or look for, and the chapters that use it. The last column has the amount for all chapters together, when each lab is done once. Paper, card, scissors, tape and coins are not in this table.
 :::
 
 ## The rules of every lab
@@ -39,7 +39,7 @@ What to buy or look for, and the chapters that use it. The last column has the a
 9. **Ask about allergies first.** Milk, egg, yeast, fruit and iodine make some people ill. What a person in the home is allergic to stays closed.
 10. **No child under six years and no pet is in the room,** from the first step until all is put away. Coins and discs are small parts that can choke a child. Count them before the lab and after it.
 11. **No plastic bag.** It can stop the breath of a child. Fruit is crushed with a fork in a cup.
-12. **A wire springs.** Everybody wears glasses while pipe cleaners are on the table. An adult cuts them, bends the ends back and tapes them.
+12. **Scissors cut skin, too.** Sit down while you cut, and keep the points away from you and from others. A child cuts paper only beside an adult, and an adult cuts thick card. Put the scissors away as soon as the pieces are cut.
 13. **A button battery is not a coin.** Many a pocket scale has one in it. Its lid stays closed, and after the lab the scale goes where no child can reach it. Look at each coin, too, because a battery looks like one. A swallowed battery can do severe damage in two hours [@poisoncontrolbattery2026]. If you think that a child has swallowed one, call the emergency number at once. Do not wait for signs, and do not make the child vomit.
 14. **The numbers on the wall.** Find them before the first lab. Emergency: ______. Poison centre: ______. Call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Call it also when somebody gets a swollen face, lips or tongue [@nhsanaphylaxis2026], or has swallowed a button battery. Call the poison centre when somebody swallowed alcohol or iodine.
 15. **Something in the eye: water first.** Rinse with much water from the tap. Take contact lenses out if this is easy, while the water runs. Go on with rinsing, and somebody else calls one of the two numbers *while* you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes and then call.
