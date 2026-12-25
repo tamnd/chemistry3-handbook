@@ -10,7 +10,7 @@ What does a drop leave behind when it dries? You let three waters dry side by si
 
 Write two predictions before you start. The strongest ring comes from ______. The weakest one comes from ______.
 
-::: lab lab:rvr-dark-plate (Nine drops and a night) {kind=home kit=kitchen,measuring adult=true materials="rain-water 20 mL, water, red-cabbage 50 g, warm-water 100 mL, coffee-filter 1 piece, syringe 1 piece, hand-lens 1 piece"}
+::: lab lab:rvr-dark-plate (Nine drops and a night) {kind=home kit=kitchen,measuring adult=true materials="rain-water 20 mL, water, red-cabbage 50 g, warm-water 100 mL, coffee-filter 1 piece, syringe 1 piece, hand-lens 1 piece, safety-glasses 2 pieces"}
 
 You need one rainy hour, then a quarter of an hour, a night, and a quarter of an hour on the next day.
 
