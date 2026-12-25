@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 Carothers sorted the polymers in 1929 by what they look like beside their monomer. If a small molecule had left, he called them *condensation polymers*. If nothing had left, they were *addition polymers*. In 1953 Paul Flory sorted them again, by the way in which the chain grows. His words were *step* and *chain*. So tells a page of Wikipedia [@wikipediastepgrowth2026], and we did not open the two works.
 
-The two ways to sort do not agree everywhere. The polyurethane of a foam grows in steps, and nothing leaves. The page also says that IUPAC does not like the name step growth. It wants *polycondensation* when something leaves and *polyaddition* when nothing does. We keep step growth, because this chapter is about the count, and the count is the same in both.
+The two ways to sort do not agree everywhere. Polyurethanes grow in steps, and nothing leaves. The page also says that IUPAC advises against the name step growth. It wants *polycondensation* when something leaves and *polyaddition* when nothing does. We keep step growth, because this chapter is about the count, and the count is the same in both.
 :::
 
 ## Loose ends

@@ -82,7 +82,7 @@ A salt has no charge as a whole. So a pure crystal of it has one acid molecule f
 
 ## A stopper on purpose {#sec:stg-stopper}
 
-A slip is not always an accident. Longer is not always better: a melt of very long chains is so thick that no machine can press it through a fine hole. And chains with free ends of both sorts go on growing each time when they are melted. So one often wants a length that stays.
+A slip is not always an accident. Longer is not always better: a melt of long chains is so thick that no machine can press it through a fine hole. And chains with free ends of both sorts go on growing each time when they are melted. So one often wants a length that stays.
 
 The means is a [stopper]{.idx}, a molecule with one end only. When it joins a chain, it closes this side for good.
 

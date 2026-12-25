@@ -60,7 +60,7 @@ A polyester shall have 100 units, and its ends have $K = 4$. How much water may 
 *Compare.* When the kilogram was made from an acid and a diol, one water left for each unit. This is $10.41\times18.015 = \qty{187}{g}$. So of 187 g of water, all but 76 mg must go.
 :::
 
-This is a hard task for an engineer. At the start the water boils off by itself. At the end there are traces in a melt as thick as honey. They must travel through the melt to its surface, and there they must be taken away at once. So such a plant works with a pump at a very low pressure, and it spreads the melt in thin layers. The way out is short then.
+This is a hard task for an engineer. At the start the water boils off by itself. At the end there are traces in a melt as thick as honey. They must travel through the melt to its surface, and there they must be taken away at once. So such a plant works with a strong pump, and it spreads the melt in thin layers. The way out is short then.
 
 The water sets the time, too. If the ends are fast and the water is slow, @eq:stg-line does not hold any more. Then the growth goes only as fast as the water leaves.
 

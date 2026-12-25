@@ -6,7 +6,7 @@ title: A thread at the border
 
 This is a page to read. It tells you what one sees and what it shows. The working instructions and the safety plan come from the laboratory.
 
-::: lab lab:stg-thread-at-the-border (A thread at the border) {kind=supervised materials=none}
+::: lab lab:stg-thread-at-the-border (A thread at the border) {kind=supervised data=M1/polyester-in-the-solid materials=none}
 
 **What it shows.** Two liquids that do not mix lie one on the other. At the border between them a skin of nylon forms, and it can be drawn out as a thread. Paul Morgan and Stephanie Kwolek described it for teachers in 1959 [@wikipedianylonrope2026].
 
@@ -37,6 +37,6 @@ What one sees behind the glass of the hood. The hands have gloves, and the face 
 
 So two of the three limits of this chapter are gone, by a trick with two liquids. The price is a reactive and corrosive partner. This is why nylon for thread is made from the salt and not in this way.
 
-**Its numbers.** There are none here. No person has done this page for this book, and we did not measure a thread. Do the count with paper in the next section.
+**Its numbers.** There are none here. No person has done this page for this book, and we did not measure a thread. If you want to work with chains that grow, take the measured table of @lab:stg-from-conversion-to-chain.
 
 :::

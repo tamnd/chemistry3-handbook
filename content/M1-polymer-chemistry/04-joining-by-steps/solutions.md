@@ -47,14 +47,14 @@ $1/0.030 = 33$, $1/0.015 = 67$ and $1/0.0025 = 400$ units. Of 1000 units 30, 15 
 
 ::: solution exr:stg-crowd-at-80
 There are 40 units in 8 chains. So 32 links have formed, $p = 32/40 = 0.80$, and the mean is 5 units. That is what $1/(1 - 0.80)$ says, too. @fig:stg-answer-crowd-at-80 has the chains sorted by length. The most frequent length is 1, and the longest chain has 13 units. None of the three numbers tells the whole story. If only one is allowed, take the mean, and say that it is a mean.
-:::
 
 ::: figure fig:stg-answer-crowd-at-80 {fig=m1-04-answer-crowd-at-80 width=1}
 The crowd of the problem, sorted. The dashed line is the mean of 5 units. Simulated.
 :::
+:::
 
 ::: solution exr:stg-unit-from-two
-The link is −CO−NH−. The OH comes from the acid and one H from the amine. The repeat unit is $\ce{-NH(CH2)4NH-CO(CH2)4CO-}$ between two brackets. Its molar mass is $88.15 + 146.14 - 2\times18.015 = 198.26$ g/mol. It holds two units, so $M_0 = 99.13$ g/mol. The diamine has four carbon atoms and the acid has six, with the two of its acid groups. This is nylon 4,6.
+The link is −CO−NH−. The OH comes from the acid and one H from the amine. The repeat unit is −NH(CH₂)₄NH−CO(CH₂)₄CO− between two brackets. Its molar mass is $88.15 + 146.14 - 2\times18.015 = 198.26$ g/mol. It holds two units, so $M_0 = 99.13$ g/mol. The diamine has four carbon atoms and the acid has six, with the two of its acid groups. This is nylon 4,6.
 :::
 
 ::: solution exr:stg-water-of-a-kilogram

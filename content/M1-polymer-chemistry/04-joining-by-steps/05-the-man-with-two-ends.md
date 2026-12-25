@@ -20,7 +20,7 @@ What had he shown? Long chains need no secret force and no new kind of bond. The
 A thread is pulled to several times its length. The chains turn into the direction of the pull, and they lie side by side. A model, not to scale.
 :::
 
-A thread fresh from the melt is weak. When it is [drawn]{.idx}, it becomes longer and thinner, and the chains line up (@fig:stg-thread-becomes-strong). Side by side they hold each other at many places. In nylon the N–H of one chain and the C=O of the next one form a hydrogen bond. Short chains cannot do this for you. A load runs along a chain and must be handed on to the neighbour before the chain ends. Chapter 13 takes it up again.
+A thread fresh from the melt is weak. When it is [drawn]{.idx}, it becomes longer and thinner, and the chains line up (@fig:stg-thread-becomes-strong). Side by side they hold each other at many places. In nylon the N−H of one chain and the C=O of the next one form a hydrogen bond. Short chains cannot do this for you. A load runs along a chain and must be handed on to the neighbour before the chain ends. Chapter 13 takes it up again.
 
 ## The polyester of a jacket {#sec:stg-jacket}
 
@@ -50,7 +50,7 @@ A group in Greece and Tunisia followed this for a new polyester. Its acid can be
 The number average of PEF, against the time in the hot solid. Measured by the viscosity of a solution; the lines only join the dots. Data: [@kasmi2017], one of three catalysts.
 :::
 
-The hotter samples grow faster, as you expect. Are the lines straight, as @eq:stg-line wants? Not quite. At 205 °C the first hour brings 35 units, and later one hour brings 7 to 13. The authors say why: some ends in the solid sit where no partner can reach them [@kasmi2017]. The model of this chapter lets all ends meet.
+The hotter samples grow faster, as you expect. Are the lines straight, as @eq:stg-line wants? No, they bend. At 205 °C the first hour brings 35 units, and later one hour brings 7 to 13. The authors say why: some ends in the solid sit where no partner can reach them [@kasmi2017]. The model of this chapter lets all ends meet.
 
 ::: example ex:stg-solid-growth (From a molar mass to the ends)
 At 205 °C the number average grew from 5152 to 13,103 g/mol in five hours. The repeat unit of PEF has 182.13 g/mol. What does this mean in ends?

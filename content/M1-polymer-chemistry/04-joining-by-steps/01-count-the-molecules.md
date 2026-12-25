@@ -77,7 +77,7 @@ So what about the prediction? Of 100 possible links 90 have formed. Then 10 mole
 One crowd of 100 units after 50, 80, 90 and 95 links. Each square is one unit, and squares in a row are one chain. A program chose the free ends that join by chance. Simulated.
 :::
 
-In @fig:stg-who-joins-whom you see the same crowd four times. After 50 links there are pairs and threes and still many single units. After 80 links the single units are nearly gone, and yet no chain is long. The long chains come at the very end, when chains join with chains.
+In @fig:stg-who-joins-whom you see the same crowd four times. After 50 links there are pairs and threes and still many single units. After 80 links the single units are nearly gone, and yet no chain is long. The long chains come only at the end, when chains join with chains.
 
 ## Four numbers {#sec:stg-four-numbers}
 
