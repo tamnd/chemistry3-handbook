@@ -25,7 +25,7 @@ def sort_the_ten(c):
         for k in range(3):
             t = math.radians(90 + 120 * k + back)
             c.segment((u + 0.42 * math.cos(t), v + 0.42 * math.sin(t)), (u + 0.72 * math.cos(t), v + 0.72 * math.sin(t)), color="ink", width=1.1)
-            c.text((u + 0.92 * math.cos(t), v + 0.92 * math.sin(t)), "H", gap=0, color="mutedtext")
+            c.text((u + 0.96 * math.cos(t), v + 0.96 * math.sin(t)), "H", gap=0, color="mutedtext")
         c.circle((u, v), 0.42, fill="white", color="ink", width=1.1, layer=MARK)
         for k in range(3):
             t = math.radians(90 + 120 * k)
@@ -55,7 +55,7 @@ def sort_the_ten(c):
         ball(c, u[1] + d, y[0], GREY, "H", 0.25, 0.75)
     for d in (-0.425, 0.425):
         dots(c, (u[1] + d - 0.2, y[0]), (u[1] + d + 0.2, y[0]), "ink", 3)
-    newman(u[0], y[1], 11)
+    newman(u[0], y[1], 20)
     c.text((u[1], y[1]), "N", gap=0)
     for t in (90, 210, 330):
         a = math.radians(t)

@@ -11,6 +11,6 @@ from chb.figlib import FULL, figure
 def tight_pass_turn(c):
     page(c, FULL, 2.4)
     solid(c, *sn2_pass(), 3.7, 3.35, 1.15, -15, 10)
-    solid(c, *sn2_pass(), 10.6, 3.35, 1.15, 70, 14)
+    solid(c, *sn2_pass(), 10.6, 3.1, 1.15, 68, 32)
     words(c, 3.7, 0.7, "from the side")
     words(c, 10.6, 0.7, "nearly along the line of the half bonds")

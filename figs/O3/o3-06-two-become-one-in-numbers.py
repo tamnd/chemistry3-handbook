@@ -6,12 +6,12 @@ from chb.figlib import FULL, figure
 
 
 @figure("o3-06-two-become-one-in-numbers", size=(FULL, 2.35), aspect="auto", kind="graph",
-        alt="Six rows with entropies of activation in joule per mole and kelvin. tert-Butyl chloride in water, minus 27. Then hydroxide with the "
+        alt="Six rows with entropies of activation in joule per mole and kelvin. tert-Butyl chloride in ethanol with water, minus 27. Then hydroxide with the "
             "nitro ester, minus 89, hydroxide with the plain ester, minus 96, and water with acid and the plain ester, minus 107. Two "
             "Diels-Alder reactions, minus 142 and minus 153, stand farthest on the left.")
 def two_become_one_in_numbers(c):
     page(c, FULL, 2.35)
-    rows = [("one molecule: the chloride in water", CHLORIDE, OUT), ("nitro ester with hydroxide", NITRO, IN),
+    rows = [("the chloride, one molecule", CHLORIDE, OUT), ("nitro ester with hydroxide", NITRO, IN),
             ("plain ester with hydroxide", PLAIN, IN), ("plain ester with water and acid", ACID, IN),
             ("Diels-Alder reaction III", warmed("III"), PASS), ("Diels-Alder reaction II", warmed("II"), PASS)]
     x = lambda s: 13.0 + s * 7.0 / 170

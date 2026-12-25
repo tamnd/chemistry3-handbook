@@ -33,9 +33,9 @@ def three_views_pass(c):
     for s in (1, -1):
         c.segment(on((0, 1.4 * s, 0)), on((0, 2.85 * s, -0.35)), color="ink", width=1.2)
     p, q = (0, 0.7, 2.1), (0, -0.7, 2.1)
-    e, f, o = (1.15, 1.15, 3.0), (1.15, -1.15, 3.0), (1.85, 0, 3.5)
+    e, f, o = (-1.15, 1.15, 3.0), (-1.15, -1.15, 3.0), (-1.85, 0, 3.5)
     c.path([on(p), on(q), on(f), on(o), on(e)], closed=True, color=IN, width=1.4)
-    for u, v in ((e, (1.35, 2.25, 3.25)), (f, (1.35, -2.25, 3.25))):
+    for u, v in ((e, (-1.35, 2.25, 3.25)), (f, (-1.35, -2.25, 3.25))):
         c.segment(on(u), on(v), color=IN, width=1.4)
         letter(c, *on(v), "O", IN, 0.15)
     letter(c, *on(o), "O", IN, 0.15)

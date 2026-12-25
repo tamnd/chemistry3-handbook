@@ -10,7 +10,7 @@ from chb.figlib import FULL, figure
             "old height.")
 def smaller_at_the_pass(c):
     page(c, FULL, 2.6)
-    for x0, top, name, pair in ((2.2, 4.55, "two free partners", ((3.35, 2.35), (4.75, 3.05))), (8.2, 4.2, "on the pass", ((9.6, 2.5), (10.32, 2.82)))):
+    for x0, top, name, pair in ((2.2, 4.55, "two free partners", ((3.4, 2.25), (4.75, 3.05))), (8.2, 4.2, "on the pass", ((9.6, 2.5), (10.32, 2.82)))):
         x1 = x0 + 3.6
         c.polygon([(x0, 0.95), (x1, 0.95), (x1, top), (x0, top)], fill=tint(WATER, 0.9), color=None, layer=FILL)
         c.path([(x0, 5.9), (x0, 0.95), (x1, 0.95), (x1, 5.9)], color="ink", width=1.3)
