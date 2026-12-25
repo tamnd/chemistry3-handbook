@@ -1,0 +1,16 @@
+key: gaynes2017
+type: article
+authors: [Robert Gaynes]
+title: "The Discovery of Penicillin: New Insights After More Than 75 Years of Clinical Use"
+journal: "Emerging Infectious Diseases"
+volume: 23
+number: 5
+year: 2017
+pages: "849-853"
+doi: 10.3201/eid2305.161556
+url: "https://wwwnc.cdc.gov/eid/article/23/5/16-1556_article"
+accessed: 2026-12-24
+open: true
+note: "The page prints a dash where we have a colon. It gives the year of the eight mice as 1939, against all other sources that we opened."
+uses:
+  F6/13: "Oxford, Peoria and the press; a slip in a date."

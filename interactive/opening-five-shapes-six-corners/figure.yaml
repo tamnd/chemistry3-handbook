@@ -1,0 +1,80 @@
+# F7, chapter 11. One of the five shapes in the middle of an octahedron. The still picture is figs/F7/f7-11-opening-five-shapes-six-corners.py.
+# The angle is the one between the long lobes and the ball that is nearest to one of them.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "Turn of the shape about the z axis, degrees", vi: "Quay hình quanh trục z, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: near
+    label: {en: "Smallest angle between a long lobe and a ball, degrees", vi: "Góc nhỏ nhất giữa một thùy dài và một quả cầu, độ"}
+    digits: 0
+say:
+  at:
+    en: "Here long lobes point straight at balls."
+    vi: "Ở đây có thùy dài chỉ thẳng vào quả cầu."
+  between:
+    en: "No long lobe points straight at a ball."
+    vi: "Không thùy dài nào chỉ thẳng vào quả cầu."
+checks:
+  - in: {shape: 1, go: 0, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 1, go: 15, turn: 0, tilt: 0}
+    out: {near: 30, say: between}
+  - in: {shape: 1, go: 45, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 1, go: 90, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 2, go: 0, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 2, go: 15, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 2, go: 45, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 2, go: 90, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 3, go: 0, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 3, go: 15, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 3, go: 45, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 3, go: 90, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 4, go: 0, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 4, go: 15, turn: 0, tilt: 0}
+    out: {near: 15, say: between}
+  - in: {shape: 4, go: 45, turn: 0, tilt: 0}
+    out: {near: 45, say: between}
+  - in: {shape: 4, go: 90, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 5, go: 0, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 5, go: 15, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 5, go: 45, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
+  - in: {shape: 5, go: 90, turn: 0, tilt: 0}
+    out: {near: 0, say: at}
