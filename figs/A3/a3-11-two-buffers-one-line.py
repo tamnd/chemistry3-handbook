@@ -2,7 +2,7 @@
 
 import math
 
-from _a3_11 import ANALYTE, DISTURB, Graph, cup, many, page, ring, tint, words
+from _a3_11 import ANALYTE, DISTURB, Graph, many, page, ring, tint, words
 from chb.figlib import FULL, figure
 
 
@@ -31,4 +31,4 @@ def two_buffers_one_line(c):
     c.path([g(2, -88), g(p, -88), g(p, -240)], color=DISTURB, width=1.3, dash="dashed")
     ring(c, *g(p, -88), 0.14, DISTURB)
     words(c, g(p, 0)[0] + 0.3, g(p, -88)[1] + 0.3, "the cup: 8.49", DISTURB, "right")
-    words(c, 13.2, 6.1, "the band is drawn 10 times too wide", "mutedtext", "left")
+    words(c, 13.2, 6.1, "model, with a band drawn 10 times too wide", "mutedtext", "left")

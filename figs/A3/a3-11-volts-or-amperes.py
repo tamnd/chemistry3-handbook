@@ -1,6 +1,6 @@
 """A3, Chapter 11: volts or amperes."""
 
-from _a3_11 import ion, page, table
+from _a3_11 import page, table
 from chb.figlib import FULL, figure
 
 

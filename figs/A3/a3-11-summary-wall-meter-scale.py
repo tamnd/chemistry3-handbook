@@ -1,6 +1,20 @@
 """A3, Chapter 11: summary wall meter scale."""
 
-from _a3_11 import ANALYTE, GLASS, INK, METAL, RIGHT, WRONG, cup, ion, lines, other, page, screen, tint, words
+from _a3_11 import (
+    ANALYTE,
+    GLASS,
+    INK,
+    METAL,
+    RIGHT,
+    WRONG,
+    ion,
+    lines,
+    other,
+    page,
+    screen,
+    tint,
+    words,
+)
 from chb.figlib import FULL, figure
 
 

@@ -1,6 +1,19 @@
 """A3, Chapter 11: three views electrode."""
 
-from _a3_11 import ANALYTE, GLASS, INK, METAL, cup, ion, page, ring, screen, stick, table, tint, words
+from _a3_11 import (
+    ANALYTE,
+    GLASS,
+    INK,
+    METAL,
+    cup,
+    ion,
+    page,
+    ring,
+    screen,
+    stick,
+    tint,
+    words,
+)
 from chb.figlib import FULL, figure
 
 
@@ -15,8 +28,8 @@ def three_views_electrode(c):
         words(c, x + 2.1, 0.38, t)
     cup(c, 0.6, 2.6, 1.1, 3.2, 0.7)
     stick(c, 1.6, 1.7, 4.3, 0.5)
-    c.path([(1.6, 4.3), (1.6, 4.75), (3.3, 4.75), (3.3, 3.5)], color=INK, width=1.0)
-    screen(c, 3.3, 3.0, "4.00", 1.7, 0.95)
+    c.path([(1.6, 4.3), (1.6, 4.75), (3.3, 4.75), (3.3, 4.4)], color=INK, width=1.0)
+    screen(c, 3.3, 3.9, "4.00", 1.7, 0.95)
     c.polygon([(6.4, 1.1), (6.85, 1.1), (6.85, 5.2), (6.4, 5.2)], fill=tint(GLASS, 0.6), color=GLASS, width=1.2)
     for p in ((5.1, 1.9), (5.7, 3.3), (5.0, 4.5)):
         ion(c, *p, 0.17)

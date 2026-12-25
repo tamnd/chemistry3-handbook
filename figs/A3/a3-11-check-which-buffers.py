@@ -1,6 +1,6 @@
 """A3, Chapter 11: check which buffers."""
 
-from _a3_11 import ANALYTE, DISTURB, Graph, cup, model, page, words
+from _a3_11 import ANALYTE, DISTURB, Graph, model, page, words
 from chb.figlib import FULL, figure
 
 

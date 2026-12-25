@@ -1,6 +1,6 @@
 """A3, Chapter 11: selectivity ladder."""
 
-from _a3_11 import ANALYTE, DISTURB, INK, Graph, ion, page, tint, words
+from _a3_11 import ANALYTE, DISTURB, INK, Graph, page, tint, words
 from chb.figlib import FULL, figure
 
 

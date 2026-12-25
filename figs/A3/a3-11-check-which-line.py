@@ -1,6 +1,6 @@
 """A3, Chapter 11: check which line."""
 
-from _a3_11 import INK, Graph, ion, model, nernst, page, ring, words
+from _a3_11 import INK, Graph, model, nernst, page, ring, words
 from chb.figlib import FULL, figure
 
 

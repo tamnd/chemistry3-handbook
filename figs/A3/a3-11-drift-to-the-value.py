@@ -1,6 +1,6 @@
 """A3, Chapter 11: drift to the value."""
 
-from _a3_11 import ANALYTE, DISTURB, GREY, Graph, cup, many, model, page, ring, screen, slow, words
+from _a3_11 import ANALYTE, DISTURB, GREY, Graph, many, model, page, ring, slow, words
 from chb.figlib import FULL, figure
 
 

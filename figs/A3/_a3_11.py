@@ -82,7 +82,7 @@ def with_rival(ph, k, a):
 
 
 def words(c, x, y, t, colour="ink", pos="center"):
-    c.text((x, y), STRUT + t, pos=pos, color=colour, gap=0)
+    c.text((x, y), STRUT + (f"${t}$" if t[:1] == "-" else t.replace(" %", r"\,\%")), pos=pos, color=colour, gap=0)
 
 
 def lines(c, x, y, rows, colour="ink", pos="center", down=0.42):

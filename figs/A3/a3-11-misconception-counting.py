@@ -1,6 +1,6 @@
 """A3, Chapter 11: misconception counting."""
 
-from _a3_11 import ANALYTE, GREY, INK, METAL, many, page, screen, stick, tint, words
+from _a3_11 import ANALYTE, GREY, INK, METAL, page, screen, tint, words
 from chb.figlib import FULL, figure
 
 

@@ -2,7 +2,19 @@
 
 import math
 
-from _a3_11 import ANALYTE, DISTURB, INK, METAL, PART, WATER, lines, page, screen, tint, words
+from _a3_11 import (
+    ANALYTE,
+    DISTURB,
+    INK,
+    METAL,
+    PART,
+    WATER,
+    lines,
+    page,
+    screen,
+    tint,
+    words,
+)
 from chb.figlib import FULL, figure
 
 

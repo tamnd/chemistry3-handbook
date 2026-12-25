@@ -9,7 +9,7 @@ Begin with a wall that lets one kind of ion through and no other. On the left th
 Ions wander from the left to the right, because more of them hit the wall there. Each one takes its charge along. So the right side gets a little positive, and the left side stays a little negative. This pushes the next ion back. Very soon the push of the voltage is as strong as the push of the crowd, and nothing more moves on the whole.
 
 ::: figure fig:sen-two-faces-of-a-wall {fig=a3-11-two-faces-of-a-wall width=1}
-Ten ions on one side and one on the other. A few have crossed and have left their partners behind. The voltage over the wall now holds the others back.
+Ten ions on one side and one on the other. The open circles are their partners. A few more ions have crossed: they are the plus signs at the right face, and the minus signs are the partners that stay behind. The voltage over the wall now holds the others back.
 :::
 
 How large is this voltage? You know the law. For a factor of ten between the two sides it is 59.16 mV at 25 °C, for an ion with one charge (@law:ele-nernst). It does not ask *how many* ions there are. A hundred against ten gives the same voltage as ten against one. A wall answers to a ratio.

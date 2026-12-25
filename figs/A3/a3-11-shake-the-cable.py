@@ -3,7 +3,7 @@
 import math
 import random
 
-from _a3_11 import ANALYTE, DISTURB, GREY, Graph, page, words
+from _a3_11 import ANALYTE, DISTURB, GREY, Graph, model, page, words
 from chb.figlib import FULL, figure
 
 
@@ -23,5 +23,6 @@ def shake_the_cable(c):
         c.path(points, color=ink, width=1.1)
         words(c, 1.6, y0 + 2.2, "mV", pos="right")
         words(c, 12.7, y0 + 2.2, t, ink, "left")
+    model(c, 12.7, 0.5)
     for s in (6, 14, 23):
         words(c, 1.5 + 11.2 * s / 30, 3.75, "a hand", "mutedtext")

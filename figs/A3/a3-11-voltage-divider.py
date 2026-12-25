@@ -1,6 +1,19 @@
 """A3, Chapter 11: voltage divider."""
 
-from _a3_11 import ANALYTE, DISTURB, GLASS, GREY, INK, RIGHT, lines, page, resistor, screen, tint, words
+from _a3_11 import (
+    ANALYTE,
+    DISTURB,
+    GLASS,
+    GREY,
+    INK,
+    RIGHT,
+    lines,
+    page,
+    resistor,
+    screen,
+    tint,
+    words,
+)
 from chb.figlib import FULL, figure
 
 

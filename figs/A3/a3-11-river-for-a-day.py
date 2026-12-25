@@ -20,11 +20,11 @@ def river_for_a_day(c):
     c.polygon([(x, y), (g(29, 4)[0], y), (g(29, 4)[0], y + 4.9), (x, y + 4.9)], fill=tint(GREY, 0.88), color=None, layer=0)
     words(c, g(25, 0)[0], g(6, 12.5)[1], "night", "mutedtext")
     c.segment(g(6, 9.1), g(30, 9.1), color=GREY, width=0.8, dash="dotted")
-    words(c, g(6.3, 0)[0], g(6, 9.45)[1], "balance with air", GREY, "right")
+    words(c, g(28.8, 0)[0], g(6, 9.45)[1], "balance with air", GREY, "left")
     c.path([g(t, v) for t, v in many(river, 6, 30, 200)], color=ANALYTE, width=1.8)
     c.path([g(t, 0.9 * v) for t, v in many(river, 6, 30, 200)], color=DISTURB, width=1.5, dash="dashed")
     for t in (8, 13, 17, 22, 28):
         ring(c, *g(t, river(t)), 0.13)
-    words(c, g(19.2, 0)[0], g(6, 11.6)[1], "titrated", ANALYTE, "right")
+    words(c, g(18.4, 0)[0], g(6, 11.6)[1], "titrated", ANALYTE, "right")
     words(c, g(12.2, 0)[0], g(6, 8.2)[1], "the dirty sensor", DISTURB, "right")
     model(c, 12.8, 1.65)

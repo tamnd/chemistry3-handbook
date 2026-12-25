@@ -1,6 +1,6 @@
 """A3, Chapter 11: slope of three ions."""
 
-from _a3_11 import ANALYTE, DISTURB, GREY, RIGHT, Graph, ion, nernst, page, words
+from _a3_11 import ANALYTE, DISTURB, GREY, RIGHT, Graph, nernst, page, words
 from chb.figlib import FULL, figure
 
 

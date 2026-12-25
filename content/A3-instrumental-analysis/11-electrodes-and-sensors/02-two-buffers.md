@@ -17,7 +17,7 @@ At 25 °C a stick gives 0.0 mV in the buffer with pH 7.00 and 177.5 mV in the bu
 :::
 
 ::: figure fig:sen-two-buffers-one-line {fig=a3-11-two-buffers-one-line width=1 interactive=make-the-scale}
-Two buffers, one line and one cup, a model. The band shows where the line can lie when each reading is uncertain by 1 mV. It is narrow between the buffers and gets wider outside. On the screen you move the two readings and see what the cup is said to have.
+Two buffers, one line and one cup, a model. The band shows where the line can lie when each reading is uncertain by 1 mV, and it is drawn ten times too wide. It is narrow between the buffers and gets wider outside. On the screen you move the two readings and see what the cup is said to have.
 :::
 
 ## How wide is the line? {#sec:sen-width-of-the-line}

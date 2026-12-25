@@ -1,6 +1,6 @@
 """A3, Chapter 11: check where it lies."""
 
-from _a3_11 import cup, page, screen, table
+from _a3_11 import page, table
 from chb.figlib import FULL, figure
 
 

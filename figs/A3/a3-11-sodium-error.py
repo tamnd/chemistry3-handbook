@@ -1,6 +1,17 @@
 """A3, Chapter 11: sodium error."""
 
-from _a3_11 import DISTURB, GREY, WRONG, Graph, lines, many, page, ring, screen, with_rival, words
+from _a3_11 import (
+    DISTURB,
+    GREY,
+    WRONG,
+    Graph,
+    lines,
+    many,
+    page,
+    ring,
+    with_rival,
+    words,
+)
 from chb.figlib import FULL, figure
 
 
