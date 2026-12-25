@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-09-acetyl-moves from figs/B1/b1-09-acetyl-moves.py, function draw; fig:inh-acetyl -->
-<metadata id="m3-figure">{"name": "b1-09-acetyl-moves", "source": "figs/B1/b1-09-acetyl-moves.py", "function": "draw", "labels": ["fig:inh-acetyl"], "sha256": "3a4eee2b8135012ec52f13949a66aca0e21304cfcd1fdfa9b4231ff74609102f", "kind": "mechanism", "alt": "Three drawings. Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group of aspirin, and a second one from the double bond to its oxygen. Middle, this carbon has four partners: O minus, CH3, the oxygen of the ring and the oxygen of the serine. Two arrows show how the double bond comes back and the bond to the ring opens. Right, the acetyl group sits on the serine, and the ring has an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-acetyl-moves", "source": "figs/B1/b1-09-acetyl-moves.py", "function": "draw", "labels": ["fig:inh-acetyl"], "sha256": "2c3e724b181315984886dc8862fa806e0b62e01b31d93a5524015430004c1164", "kind": "mechanism", "alt": "Three drawings. Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group of aspirin, and a second one from the double bond to its oxygen. Middle, this carbon has four partners: O minus, CH3, the oxygen of the ring and the oxygen of the serine. Two arrows show how the double bond comes back and the bond to the ring opens. Right, the acetyl group sits on the serine, and the ring has an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

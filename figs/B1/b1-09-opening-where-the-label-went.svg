@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-opening-where-the-label-went from figs/B1/b1-09-opening-where-the-label-went.py, function draw; fig:inh-opening -->
-<metadata id="m3-figure">{"name": "b1-09-opening-where-the-label-went", "source": "figs/B1/b1-09-opening-where-the-label-went.py", "function": "draw", "labels": ["fig:inh-opening"], "sha256": "bd20843e2acd79ffc19789c945f95c4871a97a49c2404cbf5e504305a4d3a692", "kind": "drawing", "alt": "Three columns. In each a molecule of aspirin, a grey six-sided ring with an orange piece, stands above a round green protein. Left, a yellow star is on the orange piece, and afterwards the protein has the star. Middle, the star is on the ring, and afterwards the protein has none and the star is in the water. Right, no star: the orange piece is tied to the protein and the ring swims away."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-opening-where-the-label-went", "source": "figs/B1/b1-09-opening-where-the-label-went.py", "function": "draw", "labels": ["fig:inh-opening"], "sha256": "866dfb0064ab1001ac13c7bd01036fa03d2ff1147ffeb444426c48b30b9dc5fd", "kind": "drawing", "alt": "Three columns. In each a molecule of aspirin, a grey six-sided ring with an orange piece, stands above a round green protein. Left, a yellow star is on the orange piece, and afterwards the protein has the star. Middle, the star is on the ring, and afterwards the protein has none and the star is in the water. Right, no star: the orange piece is tied to the protein and the ring swims away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

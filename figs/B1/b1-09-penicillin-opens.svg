@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b1-09-penicillin-opens from figs/B1/b1-09-penicillin-opens.py, function draw; fig:inh-opens -->
-<metadata id="m3-figure">{"name": "b1-09-penicillin-opens", "source": "figs/B1/b1-09-penicillin-opens.py", "function": "draw", "labels": ["fig:inh-opens"], "sha256": "573172c953dda10e1e03f0efda6c887619f97e514a0168dcf4f44c29e047784a", "kind": "mechanism", "alt": "Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group in the ring of four, and a second arrow from the red bond to the nitrogen. Right, the ring of four is open. The carbon of the C=O group sits on the oxygen of the serine, and the nitrogen has a hydrogen and is still part of the ring of five."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-penicillin-opens", "source": "figs/B1/b1-09-penicillin-opens.py", "function": "draw", "labels": ["fig:inh-opens"], "sha256": "f4854d4a3a820a2d36fab27a07c2e84e9856c73931e7248c0009338ee77672c4", "kind": "mechanism", "alt": "Left, a curved arrow goes from the oxygen of a serine to the carbon of the C=O group in the ring of four, and a second arrow from the red bond to the nitrogen. Right, the ring of four is open. The carbon of the C=O group sits on the oxygen of the serine, and the nitrogen has a hydrogen and is still part of the ring of five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
