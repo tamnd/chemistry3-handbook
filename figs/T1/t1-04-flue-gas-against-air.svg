@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-04-flue-gas-against-air from figs/T1/t1-04-flue-gas-against-air.py, function way; fig:rxb-flue-gas-against-air -->
-<metadata id="m3-figure">{"name": "t1-04-flue-gas-against-air", "source": "figs/T1/t1-04-flue-gas-against-air.py", "function": "way", "labels": ["fig:rxb-flue-gas-against-air"], "sha256": "540a1143cab469cff85357aa6be7aeead6114f148683465cc554f2081517db32", "kind": "graph", "alt": "Percent of the dry gas against the excess air from minus 20 to 100 percent. The curve of oxygen begins at zero for no excess and rises to 11. The curve of carbon dioxide begins at 11.7 and falls to 5.5. A dashed line goes from 4 percent on the axis to the curve of oxygen and down to 21 percent of excess. The region left of zero, with too little air, is grey and has the words carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-flue-gas-against-air", "source": "figs/T1/t1-04-flue-gas-against-air.py", "function": "way", "labels": ["fig:rxb-flue-gas-against-air"], "sha256": "07adda106c7081c065a65031b12dc5b9e9c594d4563c818b510e0d480bcbd968", "kind": "graph", "alt": "Percent of the dry gas against the excess air from minus 20 to 100 percent. The curve of oxygen begins at zero for no excess and rises to 11. The curve of carbon dioxide begins at 11.7 and falls to 5.5. A dashed line goes from 4 percent on the axis to the curve of oxygen and down to 21 percent of excess. The region left of zero, with too little air, is grey and has the words carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

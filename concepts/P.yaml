@@ -1804,7 +1804,7 @@
     vi: thế tương tác cặp
   forms:
     en: [pair potentials]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [virial-coefficient]
 - id: configurational-integral
   term:
@@ -1812,7 +1812,7 @@
     vi: tích phân cấu hình
   forms:
     en: [configurational integrals]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [partition-function, pair-potential]
 - id: pair-distribution-function
   term:
@@ -1977,7 +1977,7 @@
     vi: tổng trở điện hoá
   forms:
     en: [impedance of an electrode]
-  home: P7/11-listening-to-an-electrode
+  home: P7/11-listening-to-an-electrode/01-a-small-wave
   prerequisites: [double-layer-capacitance, butler-volmer-equation]
 - id: pourbaix-diagram
   term:
@@ -1985,7 +1985,7 @@
     vi: giản đồ Pourbaix
   forms:
     en: [Pourbaix diagrams]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/02-a-map-line-by-line
   prerequisites: [nernst-equation, ph]
 - id: mixed-potential
   term:
@@ -1993,7 +1993,7 @@
     vi: thế hỗn hợp
   forms:
     en: [mixed potentials]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/01-two-reactions-one-voltage
   prerequisites: [tafel-equation, corrosion]
 - id: fuel-cell
   term:
@@ -2001,7 +2001,7 @@
     vi: pin nhiên liệu
   forms:
     en: [fuel cells]
-  home: P7/13-boxes-of-charge
+  home: P7/13-boxes-of-charge/03-a-cell-that-is-fed
   prerequisites: [galvanic-cell, overpotential]
 - id: absolute-electrode-potential
   term:
