@@ -26,7 +26,7 @@ Three clouds with 40 model groups each. Left: only scatter inside a group. Middl
 
 ## Two numbers from the cloud {#sec:vad-two-numbers}
 
-A cloud has a length along the slanted line and a width across it. The width shows luck alone. *Can we get two honest numbers out of it?*
+A cloud has a length along the slanted line and a width across it. The width shows nothing but luck. *Can we get two honest numbers out of it?*
 
 Take the sum and the difference for each group: $T = A + B$ and $D = A - B$. In the difference everything that a group brings to both bottles falls out. In the sum it stands twice.
 
@@ -68,12 +68,12 @@ Sums and differences of the ten answers, in mg/L. The last two lines have the me
 
 Five dots are few. Perhaps the cloud is long only by luck. *How sure is the second number?*
 
-If the groups did not differ, sums and differences would scatter alike. So compare the two variances (@eq:two-f): $5.60^2/3.13^2 = 3.2$. With five groups there are 4 and 4 free distances, and luck alone goes above 6.4 once in 20 times. *We have 3.2. So it is not proven that the groups differ.* It is also not proven that they agree. Five dots cannot say it.
+If the groups did not differ, sums and differences would scatter alike. So compare the two variances (@eq:two-f): $5.60^2/3.13^2 = 3.2$. With five groups there are 4 and 4 free distances, and mere luck goes above 6.4 once in 20 times. *We have 3.2. So it is not proven that the groups differ.* It is also not proven that they agree. Five dots cannot say it.
 
 This is worth a second look. The best guess for the scatter between groups is 2.3 mg/L, and a value of zero is still possible. Both sentences are true. A report needs both.
 
 ::: example ex:vad-same-or-not (Two drinks or one?)
-The mean of the five differences is 0.1 mg/L, and they scatter by 3.1 mg/L. So the uncertainty of the mean is $3.13/\sqrt 5 = 1.4$ mg/L. A gap of 0.1 with an uncertainty of 1.4 is no gap that anybody can see. You did this test in @lab:glw-five-groups, and there group 2 decided a lot.
+The mean of the five differences is 0.1 mg/L, and they scatter by 3.1 mg/L. So the uncertainty of the mean is $3.13/\sqrt 5 = 1.4$ mg/L. A gap of 0.1 with an uncertainty of 1.4 is no gap that anybody can see. You did this test in @lab:glw-five-groups, and there group 2 decided much.
 
 Look at group 2 in the new chart. It lies 5.4 mg/L from the mean difference, 1.7 times the standard deviation. In a set of five this is not rare. So the chart gives no right to throw it out.
 :::
@@ -98,7 +98,7 @@ The five groups scatter by 3.2 mg/L, or 5.0 percent. They are inside the horn.
 For 1 mg/L the rule gives 16 percent, and for 1 µg/L 45 percent. A result with a scatter of 45 percent sounds bad. For a trace it is the usual thing.
 :::
 
-Is the comparison fair? Not quite. The five groups shared one room and one instrument, and the rule is about laboratories that share nothing. So the students *should* do better than the rule. We can say only this: nothing here is worse than usual.
+Is the comparison fair? Not fully. The five groups shared one room and one instrument, and the rule is about laboratories that share nothing. So the students *should* do better than the rule. We can say only this: nothing here is worse than usual.
 
 ## Which cloud needs what? {#sec:vad-which-cloud}
 

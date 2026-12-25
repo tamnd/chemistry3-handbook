@@ -20,7 +20,7 @@ You need squared paper, a ruler and a calculator. The numbers are in the folder 
 3. **Look before you compute.** Which dots lie along the slanted line? Which one lies off it?
 4. **Sums and differences.** Compute $T$ and $D$ for each group, and then their standard deviations.
 5. **The two kinds of scatter.** Use @eq:vad-two-samples.
-6. **Is the second one sure?** Divide the larger variance by the smaller one. Luck alone reaches 6.4 once in 20 times for 4 and 4 free distances.
+6. **Is the second one sure?** Divide the larger variance by the smaller one. Mere luck reaches 6.4 once in 20 times for 4 and 4 free distances.
 7. **The rule of thumb.** Compute how far different laboratories would differ at 65 mg/L (@eq:vad-horwitz), and compare it with one answer of one group.
 8. **Write two sentences.** The first one says what these groups can tell about the two drinks. The second one says what they cannot tell.
 
@@ -48,7 +48,7 @@ The last half of this is easy to forget. All five used the same instrument and, 
 
 *Leave group 2 out* and compute step 5 again. The scatter inside a group falls to 0.7 mg/L, and the scatter between groups is 3.0 mg/L. Now the ratio of the variances is 40, and for 3 and 3 free distances luck reaches 9.3 once in 20 times. Suddenly the groups differ "for sure".
 
-One dot holds the whole answer. May you leave it out? Only if the notebook of group 2 tells of a slip. The result alone is no reason.
+One dot holds the whole answer. May you leave it out? Only if the notebook of group 2 tells of a slip. The result by itself is no reason.
 
 *Plan a better trial.* With which change would you learn more: five groups with four bottles, or ten groups with two bottles? Ten groups are better for the question if groups differ, because the second number of @eq:vad-two-samples has one voice for each group. Four bottles are better for the scatter inside a group.
 

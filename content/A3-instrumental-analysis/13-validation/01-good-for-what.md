@@ -24,7 +24,7 @@ So the same method is good, useless, and good only if one more thing is known. "
 
 How good must the inspector's method be? Start at the end, with the decision.
 
-The decision is "under or over". It is safe if the result is far from the limit, counted in uncertainties. If the distance is three uncertainties, a wrong decision is rare: chance alone makes it in about one of 740 cases. We take this as our rule for the volume. It is a rule of ours and not a law of nature:
+The decision is "under or over". It is safe if the result is far from the limit, counted in uncertainties. If the distance is three uncertainties, a wrong decision is rare: chance makes it in about one of 740 cases. We take this as our rule for the volume. It is a rule of ours and not a law of nature:
 
 $$ u \le \tfrac13 \times \text{distance from the limit} . $$ {#eq:vad-third}
 

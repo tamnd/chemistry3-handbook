@@ -68,7 +68,7 @@ The seven effects of the model. The grey band is twice the scatter of an effect.
 
 A gift of this size has a price. Look at @fig:vad-eight-runs once more and multiply the signs of row A with the signs of row B, run by run. Plus times plus is plus, and plus times minus is minus. You get the row D.
 
-So if A and B do something *only together*, it shows up as an effect of D. For example a warm column may do no harm alone, and more methanol may do no harm alone, but both together may push two peaks into one. The plan then blames the wrong switch.
+So if A and B do something *only together*, it shows up as an effect of D. For example a warm column may do no harm by itself, and more methanol may do no harm by itself, but both together may push two peaks into one. The plan then blames the wrong switch.
 
 Each switch has three such pairs behind it. For the filter they are A with F, B with E, and C with D.
 
@@ -95,7 +95,7 @@ The 42 p-values of the coffee method. The two dark dots lie under the border of 
 ::: example ex:vad-forty-two (Two out of 42)
 Suppose that none of the changes does anything. Then each test still falls under 0.05 with the chance 1 in 20 (@sec:two-twenty-tests). From 42 tests we expect $42 \times 0.05 = 2.1$ false hits. They found 2.
 
-So the number of hits proves nothing. We need chemistry. The wavelength is set at the detector, *behind* the column. It decides how much light a substance takes away, so it can change an area. It cannot change the time at which a substance leaves the column, because by then the substance is already out. So the hit for the time is very probably a false one. The hit for the area has a good reason.
+So the number of hits proves nothing. We need chemistry. The wavelength is set at the detector, *behind* the column. It decides how much light a substance takes away, so it can change an area. It cannot change the time at which a substance leaves the column, because by then the substance is already out. So the hit for the time is most probably a false one. The hit for the area has a good reason.
 :::
 
 This is no blame for the authors. They published all 42 numbers, and so everybody can do this sum. In a paper that only says "robust" nobody can.

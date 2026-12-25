@@ -956,7 +956,7 @@
   term:
     en: robustness
     vi: độ vững của phương pháp
-  home: A3/13-validation
+  home: A3/13-validation/04-shake-the-method
   prerequisites: [method-validation]
 - id: differential-scanning-calorimetry
   term:

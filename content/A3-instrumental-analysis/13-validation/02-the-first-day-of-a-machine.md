@@ -14,7 +14,7 @@ The three doors for a new machine. The names under the doors are the ones of the
 
 *Is it here?* The right machine has come, with all its parts and papers, and it stands where it should, away from the window and from the door. This is called the *installation qualification*.
 
-*Does it run?* Each part does alone what it promises. A pump that is set to 1 mL/min runs into a flask on a balance for ten minutes, and you weigh 10 g of water. The known lines of a lamp come at the right wavelengths, as in @sec:grt-known-line. This is the *operational qualification*.
+*Does it run?* Each part does by itself what it promises. A pump that is set to 1 mL/min runs into a flask on a balance for ten minutes, and you weigh 10 g of water. The known lines of a lamp come at the right wavelengths, as in @sec:grt-known-line. This is the *operational qualification*.
 
 *Does it do our work?* Now it gets your samples, day after day, with your people. This is the *performance qualification*.
 
@@ -79,7 +79,7 @@ A month has 20 working mornings. The chance that all of them are calm is $0.830^
 With limits at three standard deviations one number stays inside with 0.9973. The same sum gives a false alarm on 1.1 percent of the mornings, and in 19 of 100 months.
 :::
 
-You met the sum for one number in @ex:qua-false-alarm. With four numbers it gets worse. And people get used to alarms. After the fifth false one, somebody will switch it off, or press "again" until the test passes. So choose few numbers, put the limits where the work really suffers, and write down before what you do when a number falls outside. "We repeat it once, and if it fails again we stop" is a plan. "We repeat it until it passes" is a way not to see.
+You met the sum for one number in @ex:qua-false-alarm. With four numbers it gets worse. And people get used to alarms. After the fifth false one, somebody will switch it off, or press "again" until the test passes. So choose few numbers, put the limits where the work suffers, and write down before what you do when a number falls outside. "We repeat it once, and if it fails again we stop" is a plan. "We repeat it until it passes" is a way not to see.
 
 ## And your own spectrometer? {#sec:vad-own-morning}
 
