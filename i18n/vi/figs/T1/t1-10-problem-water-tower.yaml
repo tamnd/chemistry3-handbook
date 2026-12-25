@@ -1,0 +1,3 @@
+"Time of day, h": "Giờ trong ngày"
+"Content, m³": "Lượng nước, m³"
+"The content of a water tower in cubic metres against the time of day. It climbs from 200 at midnight to 440 at 6 o'clock, falls to 260 at 9, is flat until 17 o'clock, falls to 100 at 21 and climbs back to 200 at midnight.": "Đồ thị lượng nước trong một tháp nước, tính bằng mét khối, theo giờ trong ngày. Lượng nước tăng từ 200 lúc nửa đêm lên 440 lúc 6 giờ, giảm xuống 260 lúc 9 giờ, nằm ngang đến 17 giờ, giảm xuống 100 lúc 21 giờ rồi tăng lại đến 200 lúc nửa đêm."

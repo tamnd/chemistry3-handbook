@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i2-09-road-of-a-number from figs/I2/i2-09-road-of-a-number.py, function road; fig:hsb-road -->
-<metadata id="m3-figure">{"name": "i2-09-road-of-a-number", "source": "figs/I2/i2-09-road-of-a-number.py", "function": "road", "labels": ["fig:hsb-road"], "sha256": "31eb643e7923ec9840afc91277b2ee75f2dd047ea14f643c880f2583ccddf6ca", "kind": "drawing", "alt": "Five boxes in a row with arrows: a bottle, a paper, a collection, a data file, this page. The fourth box is marked: there the number was carried to an ionic strength of zero. Below, a scale from 6 to 7.5 with two marks for aluminium with fluoride: about 6.4 at 0.1 mol per litre and 7.00 without other ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-road-of-a-number", "source": "figs/I2/i2-09-road-of-a-number.py", "function": "road", "labels": ["fig:hsb-road"], "sha256": "60be2d324697662a4777a72f08c382b0489a3a1d279f10a60c8279561790cd2b", "kind": "drawing", "alt": "Five boxes in a row with arrows: a bottle, a paper, a collection, a data file, this page. The fourth box is marked: there the number was carried to an ionic strength of zero. Below, a scale from 6 to 7.5 with two marks for aluminium with fluoride: about 6.4 at 0.1 mol per litre and 7.00 without other ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

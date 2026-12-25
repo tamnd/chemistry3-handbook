@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.87pt" height="155.07pt" viewBox="0 0 345.87 155.07">
 <!-- figure b1-07-check-speed-from-hill from figs/B1/b1-07-check-speed-from-hill.py, function draw; fig:enz-check-hill -->
-<metadata id="m3-figure">{"name": "b1-07-check-speed-from-hill", "source": "figs/B1/b1-07-check-speed-from-hill.py", "function": "draw", "labels": ["fig:enz-check-hill"], "sha256": "386e7d713acefd8074504684c4b9eebe725f925ac5d74e66f6418ca97132f50f", "kind": "graph", "alt": "Two energy profiles side by side on one scale in kilojoules per mole. Both begin at 0. The top of the first is at 90, the top of the second is at 67, and both end at minus 10."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-check-speed-from-hill", "source": "figs/B1/b1-07-check-speed-from-hill.py", "function": "draw", "labels": ["fig:enz-check-hill"], "sha256": "79fd28a322fc642fa00d86a55a4977fdf79daf0be3060876543c01f659567f19", "kind": "graph", "alt": "Two energy profiles side by side on one scale in kilojoules per mole. Both begin at 0. The top of the first is at 90, the top of the second is at 67, and both end at minus 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,57 @@
+# A3, chapter 10. Three ions of caffeine and its pieces run one metre after one push. The still picture is figs/A3/a3-10-time-and-mass.py.
+# The width of the hills in the record is chosen, and all other numbers follow from the law of the race.
+inputs:
+  - key: time
+    label: {en: "Time after the push", vi: "Thời gian sau cú đẩy"}
+    unit: "µs"
+    min: 0
+    max: 11
+    step: 0.1
+    start: 5
+  - key: volt
+    label: {en: "Voltage of the push", vi: "Điện áp của cú đẩy"}
+    unit: "kV"
+    min: 10
+    max: 30
+    step: 1
+    start: 20
+readout:
+  - key: first
+    label: {en: "The ion with 69 arrives after", vi: "Ion 69 đến nơi sau"}
+    unit: "µs"
+    digits: 2
+  - key: last
+    label: {en: "The ion with 195 arrives after", vi: "Ion 195 đến nơi sau"}
+    unit: "µs"
+    digits: 2
+  - key: way
+    label: {en: "Way of the ion with 195", vi: "Quãng đường của ion 195"}
+    unit: "cm"
+    digits: 0
+say:
+  none:
+    en: "All three ions are on their way. The light one is ahead, because the same energy makes it faster."
+    vi: "Cả ba ion đang bay. Ion nhẹ dẫn đầu, vì cùng một năng lượng làm nó nhanh hơn."
+  one:
+    en: "The ion with 69 has arrived. The record has its first hill."
+    vi: "Ion 69 đã đến nơi. Trên bản ghi có đỉnh đầu tiên."
+  two:
+    en: "Two ions have arrived, and 195 is still flying."
+    vi: "Hai ion đã đến nơi, còn ion 195 vẫn đang bay."
+  all:
+    en: "All have arrived. A higher voltage makes all times shorter in the same ratio."
+    vi: "Tất cả đã đến nơi. Điện áp cao hơn làm mọi thời gian ngắn lại theo cùng một tỉ lệ."
+# From the Python program of the still pictures.
+checks:
+  - in: {time: 5, volt: 20}
+    out: {first: 4.2296509575, last: 7.1097495187, way: 70.3259655896, say: one}
+  - in: {time: 0, volt: 20}
+    out: {way: 0.0000000000, say: none}
+  - in: {time: 6.5, volt: 20}
+    out: {way: 91.4237552665, say: two}
+  - in: {time: 8, volt: 20}
+    out: {way: 100.0000000000, say: all}
+  - in: {time: 8, volt: 10}
+    out: {first: 5.9816297482, last: 10.0547041944, way: 79.5647474591, say: one}
+  - in: {time: 5, volt: 30}
+    out: {first: 3.4534955453, last: 5.8050861732, way: 86.1313656816, say: two}

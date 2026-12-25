@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure i2-10-result-thirteen-glasses from figs/I2/i2-10-result-thirteen-glasses.py, function result; fig:stb-glasses-result -->
-<metadata id="m3-figure">{"name": "i2-10-result-thirteen-glasses", "source": "figs/I2/i2-10-result-thirteen-glasses.py", "function": "result", "labels": ["fig:stb-glasses-result"], "sha256": "7d52a35201bf26a5cabc5c2816a446a526190651b99425df343abfab267f9c3c", "kind": "graph", "alt": "Thirteen points climb from 0.5 to 3.9 without a flat piece. The solid curve goes through nearly all of them. The dashed curve lies near it in the middle and a little beside it at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-result-thirteen-glasses", "source": "figs/I2/i2-10-result-thirteen-glasses.py", "function": "result", "labels": ["fig:stb-glasses-result"], "sha256": "1d264a632202d3301a382f6d48dcdb7dc336dfd176a34b32f2dda1160ab0a7d1", "kind": "graph", "alt": "Thirteen points climb from 0.5 to 3.9 without a flat piece. The solid curve goes through nearly all of them. The dashed curve lies near it in the middle and a little beside it at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
