@@ -44,9 +44,9 @@ Counting is cheap. Is it true? The free energy has two parts, and one of them ca
 
 *What is left.* $-T\Delta\Delta S^\circ = -50.6 - (-29.2) = -21.4$ kJ/mol.
 
-*Another table.* With the heat of ammonia from the tables of 1982, 94.4 kJ/mol, and its constant from the same tables, the parts are −22.8 and −27.8 [@wagman1982].
+*Another table.* Take the constant and the heat of the ammonia ion from the tables of 1982. Then the whole is −49.4 kJ/mol, and the parts are −22.8 and −26.6 [@wagman1982].
 
-*The answer.* Heat gives 23 to 29 kJ/mol and freedom 21 to 28. For nickel each has about half.
+*The answer.* Heat gives 23 to 29 kJ/mol and freedom 21 to 27. For nickel each has about half.
 :::
 
 ::: figure fig:che-heat-and-freedom {fig=i2-11-heat-and-freedom-of-the-gain width=1}
@@ -97,4 +97,4 @@ So do not look at the complex. Look at what has left it.
 Before: one ion with six water molecules, and one EDTA. After: one complex. The water molecules have been left out of the right side, and you put them in.
 :::
 
-**Look back.** Three more free particles give a push, and the push is 21 to 28 kJ/mol for nickel. Is there a way to foretell its size? For this we must ask how free "free" is, and that is a question about the second hand.
+**Look back.** Three more free particles give a push, and the push is 21 to 27 kJ/mol for nickel. Is there a way to foretell its size? For this we must ask how free "free" is, and that is a question about the second hand.

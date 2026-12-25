@@ -99,7 +99,7 @@ So look how far the answer moves when we change the table.
 The gain of nickel from three choices. The last row mixes two kinds of water and is a trap.
 :::
 
-With the ammonia of the tables of 1982 the gain is 8.65. With our files it is 8.87. The third row is the way it was often done. Jannik Bjerrum's own numbers of 1945 are 18.61 for three en and 8.74 for six ammonia [@bjerrum1945]. They look like a perfect pair, one man, one book. But the en was measured in water with 1 mol/L of potassium chloride and the ammonia in water with 2 mol/L of an ammonium salt. Their difference, 9.88, is a power of ten too large, and the two different waters have made it.
+With the ammonia of the tables of 1982 the gain is 8.65. With our files it is 8.87. The third row is the way it was often done. Jannik Bjerrum's own numbers of 1945 are 18.61 for three en and 8.74 for six ammonia [@bjerrum1945]. They look like a perfect pair, one man, one book. But the en was measured in water with 1 mol/L of potassium chloride and the ammonia in water with 2 mol/L of an ammonium salt. Their difference, 9.87, is a power of ten too large, and the two different waters have made it.
 
 A difference of two constants is only as good as the worse of them, and only if both belong to the same water. So we shall say "about nine powers of ten" and "about 50 kJ/mol", and not pretend that the digits after the point are safe.
 
