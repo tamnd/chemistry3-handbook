@@ -1,0 +1,11 @@
+title: Năng lượng khi có phản ứng
+budget: 40
+concepts: [heating-value, adiabatic-flame-temperature]
+figures: [t1-09-opening-two-chimneys, t1-09-three-views-boiler, t1-09-cold-road-hot-road, t1-09-elements-as-sea-level, t1-09-look-here-first, t1-09-steps-of-the-account, t1-09-reaction-turned-by-hand, t1-09-check-sign, t1-09-two-ends-of-the-water, t1-09-heating-values-of-five-fuels, t1-09-bill-in-kilowatt-hours, t1-09-over-hundred-percent, t1-09-check-which-value, t1-09-what-leaves-by-the-roof, t1-09-chimney-loss-lines, t1-09-chimney-slider, t1-09-dew-point-of-smoke, t1-09-extra-heat-from-drops, t1-09-cloud-is-not-smoke, t1-09-check-two-chimneys, t1-09-heat-has-nowhere-to-go, t1-09-enthalpy-of-the-smoke, t1-09-flame-against-air, t1-09-nitrogen-warms-too, t1-09-real-flame-is-colder, t1-09-history-measured-flame, t1-09-check-flame, t1-09-loop-with-its-heat, t1-09-heat-out-or-temperature-up, t1-09-heat-that-feeds-itself, t1-09-check-loop-heat, t1-09-data-boiler, t1-09-error-heat-is-in-the-fuel, t1-09-error-more-air-hotter, t1-09-summary-energy-with-reaction, t1-09-problem-two-brochures, t1-09-problem-curve-to-bands, t1-09-fibre-heats-the-mill]
+sims: []
+data: [boiler-days]
+sources: [britannica1911flame, dlrflames2026, epabagasse2026, iapws2012, nhscarbonmonoxide2025, nistheats2026, nistmethane2026, nistpropaneheat2026, wikipediacondensingboiler2026, wikipediawood2026, wolfson2014, xu2022]
+source: content/T1-chemical-engineering-principles/09-energy-with-reactions/chapter.yaml
+source_hash: 18c5029b
+translator: agent:vi-2026-12
+reviewed_by: ""
