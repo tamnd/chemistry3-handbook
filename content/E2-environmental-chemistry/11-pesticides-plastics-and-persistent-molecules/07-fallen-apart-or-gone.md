@@ -77,7 +77,7 @@ $$ \text{fibres (felt)} \longrightarrow \text{fibres (in water)}, $$
 
 and not
 
-$$ \ce{(C6H10O5)_n + 6n O2 -> 6n CO2 + 5n H2O}. $$
+$$ \ce{(C6H10O5)_{n}} + 6n\,\ce{O2} \rightarrow 6n\,\ce{CO2} + 5n\,\ce{H2O}. $$
 
 The second line needs bacteria or fungi with the right tool, and time. The first needs a spoon.
 
