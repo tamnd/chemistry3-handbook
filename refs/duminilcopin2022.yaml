@@ -1,0 +1,12 @@
+key: duminilcopin2022
+type: web
+authors: [Hugo Duminil-Copin]
+title: "100 Years of the (Critical) Ising Model on the Hypercubic Lattice"
+publisher: "arXiv, 2208.00864"
+year: 2022
+url: https://arxiv.org/abs/2208.00864
+accessed: 2026-12-24
+open: true
+note: "A lecture for mathematicians on what is proved about the model in two, three and more directions."
+uses:
+  P6/13: "That no exact formula is known for the grid in space."
