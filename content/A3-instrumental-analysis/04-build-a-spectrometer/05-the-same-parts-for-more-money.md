@@ -4,7 +4,7 @@ title: The Same Parts for More Money
 
 ## Out comes one colour {#sec:grt-monochromator}
 
-Now we open the machine, on paper. The first part is a gap, and behind it is a grating. You know both. Then comes something new: a second gap (@fig:grt-slit-grating-slit).
+An instrument that sorts light and gives a number for each wavelength is a **spectrometer**. Your box is one, since it has a scale. Now we open the machine, on paper. The first part is a gap, and behind it is a grating. You know both. Then comes something new: a second gap (@fig:grt-slit-grating-slit).
 
 ::: figure fig:grt-slit-grating-slit {fig=a3-04-slit-grating-slit width=1}
 A monochromator from above. White light comes in through the first slit. A curved mirror makes its rays run side by side, the grating sorts them, and a second mirror throws the colours on a wall with the second slit. Only one colour goes out. When the grating turns, another colour meets the slit.

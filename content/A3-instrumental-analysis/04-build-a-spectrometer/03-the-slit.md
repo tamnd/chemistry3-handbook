@@ -6,7 +6,7 @@ title: The Slit
 
 You look at a lamp whose gas sends out one sharp green line. In your box it is not a thin stroke. It is an upright band with a width of its own. Why?
 
-Is the light of the lamp so broad? No. The green light of a thin gas covers far less than a tenth of a nanometre, and your band covers three. Is it the film? No, it could show 0.4 nm or better (@ex:grt-ten-thousand). Look at the other end of the box. There is a gap half a millimetre wide, and light comes from every part of it. The left edge of the gap sends its green light, and so does the right edge. The camera sees the whole gap, in green, moved to the side.
+Is the light of the lamp so broad? No. The green light of a thin gas covers far less than a tenth of a nanometre, and your band covers three. Is it the film? No, it could show 0.4 nm or better (@ex:grt-ten-thousand). Look at the other end of the box. There is the gap between the cards, the **slit**, half a millimetre wide, and light comes from every part of it. The left edge of the gap sends its green light, and so does the right edge. The camera sees the whole gap, in green, moved to the side.
 
 So *a line in a spectrum is a picture of the slit.* Each colour in the light makes one picture. Red makes a red gap, green a green one, and in white light there are so many that they lie on each other without an end.
 
