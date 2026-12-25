@@ -18,7 +18,7 @@ def draw(c):
     c.rounded_rect(0.4, 2.35, W - 0.4, 4.55, 0.08, color=GREY, width=1.0, fill="#FBFAF6")
     c.segment((1.3, 2.35), (1.3, 4.55), color=GREY, width=0.8, dash="dashed")
     say(c, 1.3, 4.95, "start", pos="center", size="small", color="mutedtext")
-    for x, name, fill, takes in ((3.3, "chlorophyll b", left("chlorophyll_b", 2.0), "453 and 642 nm"), (5.6, "chlorophyll a", left("chlorophyll_a", 2.0), "428 and 660 nm"),
+    for x, name, fill, takes in ((2.95, "chlorophyll b", left("chlorophyll_b", 2.0), "453, 642 nm"), (5.6, "chlorophyll a", left("chlorophyll_a", 2.0), "428, 660 nm"),
                                  (8.2, "a yellow dye", "#F7E25A", "not computed"), (11.6, "carrot dye", left("beta_carotene", 12.0), "451 nm")):
         c.path([(x + 0.48 * _c(t), 3.45 + 0.75 * _s(t)) for t in range(0, 360, 10)], closed=True, color=GREY, width=0.6, fill=fill)
         say(c, x, 1.9, name, pos="center")

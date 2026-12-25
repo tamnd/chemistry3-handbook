@@ -109,6 +109,6 @@ There is a price for a strong catch. What catches well also gives back well. Cha
 3. Two of them come from the same molecule, once in a cold and once in a warm solvent. Which two?
 :::
 
-::: figure fig:cfl-check-strongest {fig=p5-09-check-strongest-band width=0.9}
+::: figure fig:cfl-check-strongest {fig=p5-09-check-strongest-band width=1}
 For the question. The numbers are invented.
 :::

@@ -13,8 +13,8 @@ def draw(c):
     page(c, FULL, H)
     c.circle((1.6, 3.9), 1.0, color=GREY, width=1.2, fill="#FBF3CF")
     say(c, 1.6, 3.9, "lamp", pos="center")
-    say(c, 1.6, 2.5, "white cover,", pos="center", size="small")
-    say(c, 1.6, 2.08, "nobody takes it off", pos="center", size="small")
+    say(c, 1.45, 2.5, "white cover,", pos="center", size="small")
+    say(c, 1.45, 2.08, "never taken off", pos="center", size="small")
     x0, x1, lo, hi = 7.0, 11.2, 2.0, 5.2
     slit = 4.35
     c.polygon([(x0, lo), (x1, lo), (x1, hi), (x0, hi)], color="ink", width=1.6, fill="#F1ECE2")
@@ -38,7 +38,7 @@ def draw(c):
     say(c, x1 + 0.82, slit - 0.05, "phone")
     c.arrow((2.65, 1.45), (x0 - 0.1, 1.45), color="mutedtext", width=0.9, both=True)
     say(c, 4.8, 1.05, "at least half a metre", pos="center")
-    c.segment((2.6, 1.3), (2.6, 3.7), color="mutedtext", width=0.4, dash="dotted")
+    c.segment((2.6, 1.3), (2.6, 1.6), color="mutedtext", width=0.4, dash="dotted")
     c.segment((x0, 1.3), (x0, 1.95), color="mutedtext", width=0.4, dash="dotted")
     say(c, 0.4, 6.35, "seen from above", color="mutedtext")
     say(c, W - 0.3, 6.35, "never the Sun, never a laser", pos="left", color="#BE123C")

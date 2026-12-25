@@ -18,7 +18,7 @@ def draw(c):
     for n, dash, w in ((1, "solid", 1.0), (2, "dashed", 1.4), (5, "solid", 2.2)):
         t = 1 - 10 ** -leaf(n)
         curve(c, f, WAVES[keep], t[keep], GREEN_A, w, dash)
-    for n, nm, up in ((1, 556, -0.05), (2, 560, 0.05), (5, 556, 0.07)):
+    for n, nm, up in ((1, 534, -0.06), (2, 534, 0.07), (5, 534, 0.09)):
         v = float((1 - 10 ** -leaf(n))[(nm - 380) // 2])
         say(c, *f(nm, v + up), f"{n} layer" + ("s" if n > 1 else ""), pos="center", color=GREEN_A)
     say(c, 1.3, 0.45, "wavelength in nm", color="mutedtext")

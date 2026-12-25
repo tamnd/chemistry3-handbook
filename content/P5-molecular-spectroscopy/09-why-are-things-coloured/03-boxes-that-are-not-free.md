@@ -48,7 +48,7 @@ This is light of 956 nm.
 :::
 
 ::: figure fig:cfl-carrot-box {fig=p5-09-carrot-in-a-box width=1}
-The levels near the border for the carrot dye. Left, the free box. Middle, a box with a floor that goes up and down with the bonds. Right, the measured jump. The filled levels move down and the empty ones up.
+The levels near the border for the carrot dye. Left, the free box. Middle, a box with a floor that goes up and down with the bonds. Right, the measured jump. The filled levels move down and the empty ones up. In the middle the box ends one bond further out on each side, and the height of the waves is chosen so that the jump is the measured one.
 :::
 
 For the dyes of Q1 the box erred by less than a third, and it always gave *too much* energy. Here it gives far too little. So something new must be at work in the carrot. What do the dyes of Q1 have that the carrot does not have?

@@ -9,7 +9,7 @@ H = 2.9
         alt="The wavelength of the band against the number of electrons for two families. For chains with short and long bonds by turns it goes from 260 nm at 6 electrons to 369 nm at 12. For dyes with equal bonds it goes from 423 nm to 758 nm. The squares beside the first family are white. Beside the second family they are yellow, purple, blue and nearly white.")
 def draw(c):
     page(c, FULL, H)
-    f = Frame(c, (5, 13.6), (200, 800), (1.5, 1.35, W - 3.6, 6.45))
+    f = Frame(c, (5, 13.6), (130, 800), (1.5, 1.35, W - 3.6, 6.45))
     axes(c, f, (6, 8, 10, 12), (200, 300, 400, 500, 600, 700, 800), y="wavelength of the band, nm")
     for data, tone, dash in (({2 * q: POLYENES[q] for q in (3, 4, 5, 6)}, CAROTENE, "dashed"), (CYANINES, JUMP, "solid")):
         curve(c, f, list(data), list(data.values()), tone, 1.0, dash)

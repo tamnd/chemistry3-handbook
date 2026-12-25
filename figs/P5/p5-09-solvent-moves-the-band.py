@@ -24,7 +24,7 @@ def draw(c):
         c.segment((3.5, a), (5.5, b), color="mutedtext", width=0.6, dash="dashed")
     say(c, 0.75, 2.5, "n", pos="left")
     say(c, 0.75, 5.7, "π*", pos="left")
-    say(c, 4.55, 1.45, "down by much", pos="center", size="footnotesize", color="mutedtext")
+    say(c, 4.75, 1.45, "down by much", pos="left", size="footnotesize", color="mutedtext")
     say(c, 4.55, 5.95, "down by little", pos="center", size="footnotesize", color="mutedtext")
     # water holds the lone pair
     for y, held in ((2.3, True), (5.2, False)):

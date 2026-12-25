@@ -8,7 +8,7 @@ H = 2.6
 
 
 @figure("p5-09-why-n-is-weak", size=(FULL, H), kind="orbital",
-        alt="Three drawings of a group C=O. Left, the lone pair lies flat in the plane of the molecule, with a plus half to the front and a minus half to the back of the oxygen. Middle, the pi-star cloud stands above and below the plane. Right, the oxygen seen from its end: the product of the two clouds has four equal pieces, plus and minus by turns, and there is no side with more plus.")
+        alt="Three drawings of a group C=O. Left, the lone pair lies flat in the plane of the molecule, with a plus half to the front and a minus half to the back of the oxygen; it is zero in the upright plane through the bond. Middle, the pi-star cloud stands above and below the plane and is zero in it. Right, the oxygen seen from its end: the product of the two clouds has four equal pieces, plus and minus by turns, and there is no side with more plus.")
 def draw(c):
     page(c, FULL, H)
     for k, t in enumerate(("lone pair n: in the plane", "π* cloud: above and below", "both multiplied, seen from the O")):
@@ -28,12 +28,12 @@ def draw(c):
         atom(c, *a, "C", 0.24)
         atom(c, *b, "O", 0.24)
     x, y = 11.15, 3.4
-    c.segment((x - 1.75, y), (x + 1.75, y), color=GREY, width=1.0)
-    say(c, x + 1.75, y - 0.28, "plane", pos="left", size="footnotesize", color="mutedtext")
+    c.segment((x - 1.75, y), (x + 2.15, y), color=GREY, width=1.0)
+    say(c, x + 2.2, y - 0.28, "plane", pos="left", size="footnotesize", color="mutedtext")
     for d, s in ((45, True), (135, False), (225, True), (315, False)):
         lobe(c, x, y, d, 1.45, 0.42, plus=s)
     atom(c, x, y, "O", 0.24)
-    say(c, 2.25, 1.35, "node: above and below", pos="center", color="mutedtext")
-    say(c, 6.7, 1.35, "node: in the plane", pos="center", color="mutedtext")
+    say(c, 2.25, 1.35, "node: the upright plane", pos="center", color="mutedtext")
+    say(c, 6.7, 1.35, "node: the grey plane", pos="center", color="mutedtext")
     say(c, 11.15, 1.35, "plus and minus balance", pos="center", color=SHAKE)
     says(c, W - 0.3, 0.4, "drawn, not computed")
