@@ -1,0 +1,8 @@
+"time in minutes": "thời gian, phút"
+"rate as a share of the full rate": "tốc độ, phần của tốc độ đầy đủ"
+"brake in the tube": "phanh ở trong ống"
+"washed away": "đã rửa đi"
+"it comes and goes": "nó đến rồi đi"
+"it makes a bond": "nó tạo một liên kết"
+"14 percent": "14 phần trăm"
+"The rate as a share of the full rate against time from 0 to 40 minutes. The brake that comes and goes sets the rate to 0.3 at once and back to 1 at 20 minutes. The brake that makes a bond pulls it down along a curve to 0.14 at 20 minutes, and there it stays.": "Tốc độ tính theo phần của tốc độ đầy đủ theo thời gian từ 0 đến 40 phút. Cái phanh đến rồi đi đưa tốc độ xuống 0,3 ngay lập tức và về lại 1 ở phút 20. Cái phanh tạo liên kết kéo tốc độ xuống theo một đường cong đến 0,14 ở phút 20, và tốc độ ở lại đó."
