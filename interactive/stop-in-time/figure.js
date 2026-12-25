@@ -29,7 +29,7 @@ chbFigure("stop-in-time", (function () {
         all += (k ? "L" : "M") + t.f2(px(n)) + " " + t.f2(py(error(v, n)));
       }
       out += '<path fill="none" stroke-width="1.6" ' + ink("stroke", BLUE) + ' d="' + noise + '"/><path fill="none" stroke-width="1.6" stroke-dasharray="6 4" ' + ink("stroke", ORANGE) + ' d="' + drift + '"/>';
-      out += '<path class="ink" fill="none" stroke="currentColor" stroke-width="2.4" d="' + all + '"/>';
+      out += '<path class="line" style="stroke-width:2.4" d="' + all + '"/>';
       out += line("", px(m.best), Y0, px(m.best), py(m.lowest), ' stroke-width="1.4" stroke-dasharray="3 3" ' + ink("stroke", GREY)) + '<circle r="4.5" fill="none" stroke-width="2" ' + ink("stroke", GREY) + ' cx="' + t.f2(px(m.best)) + '" cy="' + t.f2(py(m.lowest)) + '"/>';
       out += '<circle r="5" ' + ink("fill", ORANGE) + ' cx="' + t.f2(px(v.n)) + '" cy="' + t.f2(py(m.yours)) + '"/>';
       out += text("num", X0, 18, vi ? "sai số của trung bình" : "error of the mean", "start") + text("num", X1, 18, vi ? "xanh: nhiễu; cam, nét đứt: trôi" : "blue: noise; orange, broken: drift", "end");
