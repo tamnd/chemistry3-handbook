@@ -620,7 +620,7 @@
   term:
     en: noise
     vi: nhiễu
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [signal, standard-deviation]
 - id: signal-to-noise-ratio
   term:
@@ -628,19 +628,19 @@
     vi: tỉ số tín hiệu trên nhiễu
   forms:
     en: [signal-to-noise ratios]
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise]
 - id: shot-noise
   term:
     en: shot noise
     vi: nhiễu hạt
-  home: A3/02-noise
+  home: A3/02-noise/01-rain-on-a-roof
   prerequisites: [noise, photon]
 - id: flicker-noise
   term:
     en: flicker noise
     vi: nhiễu nhấp nháy
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [noise]
 - id: dark-current
   term:
@@ -648,13 +648,13 @@
     vi: dòng tối
   forms:
     en: [dark currents]
-  home: A3/02-noise
+  home: A3/02-noise/02-the-tremble-of-things
   prerequisites: [detector]
 - id: drift
   term:
     en: drift
     vi: sự trôi
-  home: A3/02-noise
+  home: A3/02-noise/04-drift
   prerequisites: [noise]
 - id: averaging
   term:
@@ -662,7 +662,7 @@
     vi: phép lấy trung bình
   forms:
     en: [averaging of repeats]
-  home: A3/02-noise
+  home: A3/02-noise/03-take-the-mean
   prerequisites: [noise]
 - id: limit-of-quantification
   term:

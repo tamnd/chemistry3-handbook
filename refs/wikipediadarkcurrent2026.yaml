@@ -1,0 +1,11 @@
+key: wikipediadarkcurrent2026
+type: web
+title: "Dark current (physics)"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Dark_current_(physics)"
+accessed: 2026-12-25
+open: true
+note: "Read for this: a detector gives a small current in the dark; its mean can be taken off as a dark reading, and its own shot noise stays."
+uses:
+  A3/02: "The current of a detector in the dark."
