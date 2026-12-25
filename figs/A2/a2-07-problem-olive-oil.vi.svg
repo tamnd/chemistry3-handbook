@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.07pt" viewBox="0 0 378.1 155.07">
 <!-- figure a2-07-problem-olive-oil from figs/A2/a2-07-problem-olive-oil.py, function oil; fig:shi-olive-oil -->
-<metadata id="m3-figure">{"name": "a2-07-problem-olive-oil", "source": "figs/A2/a2-07-problem-olive-oil.py", "function": "oil", "labels": ["fig:shi-olive-oil"], "sha256": "e48f0f86ed2aa7350f07506f7289104e8429a948a909ce8cfe6e0ed4f37a05f4", "kind": "spectrum", "sidecar": "ce159ea195505559262af84e6e7fa2d66676f011fdc32117bacc044e5a2e028f", "alt": "The part from 6 to 2.6 ppm of a proton spectrum. A broad signal near 5.3 has the area 6.6, two combs between 4.1 and 4.3 have together 4.0, and a small one at 2.77 has 0.6. At the right edge the sheet is cut."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-olive-oil", "source": "figs/A2/a2-07-problem-olive-oil.py", "function": "oil", "labels": ["fig:shi-olive-oil"], "sha256": "5e57b6dcfcf4cbaff14fea764dac8b13ebdd1d228c87058df38fd39c36386aff", "kind": "spectrum", "sidecar": "ce159ea195505559262af84e6e7fa2d66676f011fdc32117bacc044e5a2e028f", "alt": "The part from 6 to 2.6 ppm of a proton spectrum. A broad signal near 5.3 has the area 6.6, two combs between 4.1 and 4.3 have together 4.0, and a small one at 2.77 has 0.6. At the right edge the sheet is cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
