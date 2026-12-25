@@ -9,7 +9,7 @@ In 1941 Archer Martin and Richard Synge wrote that a gas could carry a mixture a
 
 For liquids the theory was ahead of the machines. In the 1960s Calvin Giddings, Josef Huber and others foretold that a column would work far better with much smaller grains and with pressure behind the liquid [@wikipediahplc2026]. Then pumps, grains and joints that could stand it had to be made.
 
-We have read this in two general articles and not in the old papers.
+We have read this in two general articles. We did not open the first papers themselves, so the years and the names here are those of the articles.
 :::
 
 ## The method behind the tea {#sec:clm-tea-method}
