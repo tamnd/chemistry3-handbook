@@ -1484,12 +1484,12 @@
     en: [combination bands]
   home: P5/06-many-atoms-many-dances
   prerequisites: [overtone, normal-mode]
-- id: raman-scattering
+- id: raman-shift
   term:
-    en: Raman scattering
-    vi: tán xạ Raman
+    en: Raman shift
+    vi: độ dịch chuyển Raman
   forms:
-    en: [Raman shift, Raman spectrum]
+    en: [Raman shifts, Raman spectrum]
   home: P5/07-the-light-that-comes-back-changed
   prerequisites: [polarizability, photon]
 - id: franck-condon-principle
