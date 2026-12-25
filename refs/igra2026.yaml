@@ -9,3 +9,4 @@ open: true
 note: "Weather balloons of more than 2800 stations, public domain. The two ascents of the book are in data/E2/balloon-soundings."
 uses:
   E2/03: "Pressure, height and temperature over Hilo and Utqiagvik at one moment, 1 July 2026 at 00 h UTC."
+  E2/05: "Pressure, height and temperature over Salt Lake City on 6 and 10 December 2024, 12 h UTC, in data/E2/lid-soundings."

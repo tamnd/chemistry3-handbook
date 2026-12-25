@@ -2,7 +2,7 @@
 # compared here. The still picture is figs/S15/s15-09-drop-in-the-bath.py.
 inputs:
   - key: vessel
-    label: {en: "Vessel: 1 glass, 2 bucket, 3 tub, 4 pool", vi: "Vật chứa: 1 cốc, 2 xô, 3 bồn tắm, 4 bể bơi"}
+    label: {en: "Vessel: 1 glass, 2 bucket, 3 tub, 4 pool", vi: "Vật đựng: 1 cốc, 2 xô, 3 bồn tắm, 4 bể bơi"}
     min: 1
     max: 4
     step: 1
@@ -30,7 +30,7 @@ say:
     vi: "Đây là một phần triệu, 1 ppm. Bồn tắm chứa một triệu giọt nước, và một giọt là của bạn."
   pool:
     en: "In the pool it is less than a millionth. The part is small, but it is not zero."
-    vi: "Trong bể bơi, phần này nhỏ hơn một phần triệu. Nó rất nhỏ, nhưng không bằng không."
+    vi: "Trong bể bơi, phần này nhỏ hơn một phần triệu. Nó rất nhỏ, nhưng không bằng 0."
 # By hand: 0.05 mL in 200 mL is 1 in 4000, 250 ppm. In 10 L it is 5 ppm, in 50 L 1 ppm, and in 50,000 L 0.001 ppm.
 checks:
   - in: {vessel: 1, drops: 1}
