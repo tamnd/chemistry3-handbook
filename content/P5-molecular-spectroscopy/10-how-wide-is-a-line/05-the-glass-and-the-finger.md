@@ -71,7 +71,7 @@ $$ \Gamma = \frac{1}{\pi\tau_\mathrm{s}} = \frac{1}{\pi\times0.5\ \mathrm s} = 0
 Now to your own table.
 
 - *Did the place move?* A little, perhaps. The finger adds some mass to the glass, and a heavier thing swings more slowly. But the main change should be the width.
-- *Is the free peak really so thin?* Hardly. An app listens for a short time, cuts the sound off and makes its spectrum. A piece of 0.2 s cannot show a peak thinner than about 5 Hz, whatever the glass does. So the width of your free peak is the width of the *app*. That is the fourth reason of this chapter, on your kitchen table (@sec:wid-window).
+- *Is the free peak as thin as that?* Hardly. An app listens for a short time, cuts the sound off and makes its spectrum. A piece of 0.2 s cannot show a peak thinner than about 5 Hz, whatever the glass does. So the width of your free peak is the width of the *app*. That is the fourth reason of this chapter, on your kitchen table (@sec:wid-window).
 - *Does the ear agree?* A swing that you can follow down to a thousandth of its first size has lived for seven times $\tau_\mathrm{s}$. Divide your seconds by seven, compute the width, and compare it with what the app says.
 
 **If it goes wrong.** You see no peak: tap nearer to the rim, as softly as before, or take a glass with a thicker wall. You see many peaks: follow the one that is still there after the others have gone. The touched peak is not wider: the finger came too late, or it lay too lightly on the glass.

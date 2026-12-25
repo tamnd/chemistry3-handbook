@@ -28,7 +28,7 @@ Some books count from the middle to one side and call that the width, or the hal
 
 What does a molecule have to do with a ringing glass? In Chapter 2 light shook a mixture of two states, and the charge of the molecule swung to and fro. While it swings, it takes light or gives light, and the wave of this light goes on as long as the swing does.
 
-Alone in empty space a molecule in an upper state falls by itself after some time (@fig:wid-life-scale). Nobody knows when. Only the crowd has a rule: after the time $\tau$ the share 1/e, or 37 percent, is still up. This $\tau$ is the *life* of the state. It counts molecules, and so it counts energy.
+In empty space, far from all others, a molecule in an upper state falls by itself after some time (@fig:wid-life-scale). Nobody knows when. Only the crowd has a rule: after the time $\tau$ the share 1/e, or 37 percent, is still up. This $\tau$ is the *life* of the state. It counts molecules, and so it counts energy.
 
 The swing has another life. The energy of a swing goes with the *square* of its size. That is so for a glass, for a spring and for a wave. If the energy has fallen to a quarter, the swing is still at one half. So the swing dies more slowly than the energy.
 
@@ -53,7 +53,7 @@ The life of the energy and the width that belongs to it, from 10 fs to 10 ms. Bo
 :::
 
 ::: example ex:wid-one-picosecond (Three lives)
-A molecule falls apart about 1 ps after the light has lifted it. An excited molecule in a solution shines and lives 1 ns. A molecule of hydrogen chloride that shakes alone in space keeps its energy for about 26 ms, as you can compute from the numbers of Chapter 2. How wide are the lines?
+A molecule falls apart about 1 ps after the light has lifted it. An excited molecule in a solution shines and lives 1 ns. A molecule of hydrogen chloride that shakes in empty space keeps its energy for about 26 ms, as you can compute from the numbers of Chapter 2. How wide are the lines?
 
 **Solution.** With $c = 2.998\times10^{10}$ cm/s and $\tau = 10^{-12}$ s:
 $$ \Gamma = \frac{1}{2\pi\times 2.998\times10^{10}\ \mathrm{cm/s}\times 10^{-12}\ \mathrm s} = 5.3\ \mathrm{cm^{-1}}. $$

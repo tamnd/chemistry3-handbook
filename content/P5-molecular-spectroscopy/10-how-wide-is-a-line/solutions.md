@@ -44,7 +44,7 @@ title: Solutions
 
 ::: answer exr:wid-life-from-a-width
 1. *(a)* $5.3/0.53 = 10$, so 10 ps.
-2. *(b)* The life is at least 10 ps. At normal pressure the meetings alone make a few tenths of a wavenumber, so most of the width may be theirs.
+2. *(b)* The life is at least 10 ps. At normal pressure the meetings by themselves make a few tenths of a wavenumber, so most of the width may be theirs.
 3. *(c)* The same line at a much lower pressure. If the width stays, it belongs to the state. If it falls, it belonged to the meetings.
 :::
 
@@ -80,7 +80,7 @@ title: Solutions
 ::: answer exr:wid-a-light-stranger
 1. *(a)* In nitrogen $5\times0.0013 + 95\times0.0011 = 0.111$ cm⁻¹. In helium $5\times0.0013 + 95\times0.0004 = 0.0445$ cm⁻¹.
 2. *(b)* In helium. The area is the same, so the heights go as the widths turned over: 0.111/0.0445 = 2.5.
-3. *(c)* A small atom with hardly any charge to feel has to come very close before it disturbs the swing. Many of its meetings do nothing. This is a reason that fits, and the numbers of the problem do not prove it.
+3. *(c)* A small atom with hardly any charge to feel has to come close before it disturbs the swing. Many of its meetings do nothing. This is a reason that fits, and the numbers of the problem do not prove it.
 :::
 
 ::: answer exr:wid-pushed-in-a-liquid

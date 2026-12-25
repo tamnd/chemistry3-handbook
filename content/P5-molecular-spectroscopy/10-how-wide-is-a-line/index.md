@@ -8,7 +8,7 @@ One line of carbon monoxide at three pressures. The way of the light is the same
 
 A level is sharp. A line is the difference of two levels. So a line should have one exact colour and no width at all, like the lines in many drawings of this volume.
 
-Now look at a real one. In 2002 two people at the national laboratory of the United States printed the widths of fourteen lines of carbon monoxide, each at several pressures [@swann2002]. The figure shows one of them. At a low pressure it is a thin, shallow cut in the light. With ten times the gas the cut is deeper. With fifty times the gas you would expect a very deep cut, and you do not get one. The line has stopped growing downwards. It has become *wide*.
+Now look at a real one. In 2002 two people at the national laboratory of the United States printed the widths of fourteen lines of carbon monoxide, each at several pressures [@swann2002]. The figure shows one of them. At a low pressure it is a thin, shallow cut in the light. With ten times the gas the cut is deeper. With fifty times the gas you would expect a deep black cut, and you do not get one. The line has stopped growing downwards. It has become *wide*.
 
 (You have met this gas in Chapter 1, and here is its warning again: nobody can see or smell carbon monoxide, it kills, and a detector belongs in a home that burns something [@epaco2026]. In this chapter it is numbers on paper.)
 

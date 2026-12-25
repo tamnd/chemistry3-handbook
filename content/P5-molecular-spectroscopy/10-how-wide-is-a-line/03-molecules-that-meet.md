@@ -20,7 +20,7 @@ $$ \Gamma_\text{meet} = \gamma_1 p_1 + \gamma_2 p_2 + \dots $$ {#eq:wid-pressure
 Each kind of gas in the tube has its own pressure $p_i$ and its own number $\gamma_i$, the width for each unit of pressure. This is **pressure broadening**.
 :::
 
-The rule holds as long as a meeting is short against the time between two meetings. In a gas that is so. In a liquid a molecule is never alone, and there the picture of single meetings breaks down.
+The rule holds as long as a meeting is short against the time between two meetings. In a gas that is so. In a liquid a molecule always has neighbours, and there the picture of single meetings breaks down.
 
 ## Fourteen measured lines {#sec:wid-fourteen-lines}
 
@@ -89,7 +89,7 @@ We have a number that nobody told us to believe. For the pure gas at 133 kPa and
 And with another gas? If nitrogen comes in and the carbon monoxide stays as it is, the area stays, because the same molecules are in the beam. The width grows. So the line sinks (@fig:wid-more-other). It is one more reason not to trust a height.
 
 ::: figure fig:wid-more-other {fig=p5-10-more-of-another-gas width=1}
-The same amount of carbon monoxide three times, alone and with nitrogen. The three areas are equal. Calculated for 5 kPa of carbon monoxide; we assume that a meeting with nitrogen disturbs as much as one with carbon monoxide.
+The same amount of carbon monoxide three times, pure and with nitrogen. The three areas are equal. Calculated for 5 kPa of carbon monoxide; we assume that a meeting with nitrogen disturbs as much as one with carbon monoxide.
 :::
 
 ## Two shapes {#sec:wid-two-shapes}
