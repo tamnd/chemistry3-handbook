@@ -48,7 +48,7 @@ A detector is connected with a resistor, and the voltage on this resistor is wha
 Two moments in a warm resistor. The count of the electrons in each half trembles, so the voltage between the ends jumps about zero. A drawing, with far too few electrons.
 :::
 
-John B. Johnson measured this trembling at Bell Labs, and Harry Nyquist found the formula for it [@wikipediajohnsonnoise2026]:
+John B. Johnson measured this trembling at Bell Labs, and Harry Nyquist found the formula for it [@johnson1928; @nyquist1928; @wikipediajohnsonnoise2026]:
 
 $$ s_V = \sqrt{4\,k_\mathrm{B}\,T\,R\,\Delta f}. $$ {#eq:noi-warm}
 

@@ -49,7 +49,7 @@ A guess first: the drift is 25 times smaller than the noise. So perhaps it does 
 
 By the formula, $n_\mathrm{best} = (2 \times 0.25/0.0004)^{1/3} = 1250^{1/3} = 10.8$, so eleven readings. The table says the same.
 
-*What this means:* a hundred readings are twice as bad as a *single* one. Between 6 and 18 readings the error changes by at most 15 percent, so you need not hit the best number exactly. But you have to know that it exists.
+*What this means:* a hundred readings are twice as bad as a *single* one. Between 6 and 18 readings the error is never more than 16 percent above its lowest value, so you need not hit the best number exactly. But you have to know that it exists.
 :::
 
 ::: figure fig:noi-stop {fig=a3-02-two-errors-cross width=1 interactive=stop-in-time}

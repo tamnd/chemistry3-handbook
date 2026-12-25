@@ -67,7 +67,7 @@ The **noise** of a reading is the part of it that changes from one repeat to the
 
 The word comes from the radio, where you could hear it. Here you see it as a line that has a fur.
 
-The noise that comes from counting, and from nothing else, has a name of its own. It is the **shot noise**. Walter Schottky described it in 1918 for the electrons in a radio valve [@wikipediashotnoise2026]. Think of small shot that falls on a tin plate.
+The noise that comes from counting, and from nothing else, has a name of its own. It is the **shot noise**. Walter Schottky described it in 1918 for the electrons in a radio valve [@schottky1918; @wikipediashotnoise2026]. Think of small shot that falls on a tin plate.
 
 ::: definition def:noi-signal-to-noise (Signal-to-noise ratio) {lean="none: a definition of a ratio, with nothing to prove"}
 The **signal-to-noise ratio** $S/N$ is the signal, which is the reading less the blank, divided by the standard deviation of the noise. It has no unit.
