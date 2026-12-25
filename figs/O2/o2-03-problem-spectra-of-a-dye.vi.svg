@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="190.87pt" viewBox="0 0 339.92 190.87">
 <!-- figure o2-03-problem-spectra-of-a-dye from figs/O2/o2-03-problem-spectra-of-a-dye.py, function bands; fig:imi-problem-bands -->
-<metadata id="m3-figure">{"name": "o2-03-problem-spectra-of-a-dye", "source": "figs/O2/o2-03-problem-spectra-of-a-dye.py", "function": "bands", "labels": ["fig:imi-problem-bands"], "sha256": "f63ecaab2e2290ac85c773f5041df5ed95a6cd15ef5ccf1371812a09e64c23b8", "kind": "spectrum", "sidecar": "58dfdb5557e1599fffa85619941ce089e5e8f268dd9c14fecd7d5245f5397066", "alt": "A graph with the wavelength from 340 to 540 nanometres across and the height up to 1.5. Five curves. At pH 5.5 almost all of the light is taken up in a band at 460 nanometres. As the pH goes up to 8.5, this band becomes lower and a band at 390 nanometres becomes higher. All curves go through one point near 425 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-problem-spectra-of-a-dye", "source": "figs/O2/o2-03-problem-spectra-of-a-dye.py", "function": "bands", "labels": ["fig:imi-problem-bands"], "sha256": "5aa4bf43e331018812f0d19b77ea368bb9874605682585f7ed7895a217b794f6", "kind": "spectrum", "sidecar": "58dfdb5557e1599fffa85619941ce089e5e8f268dd9c14fecd7d5245f5397066", "alt": "A graph with the wavelength from 340 to 540 nanometres across and the height up to 1.5. Five curves. At pH 5.5 almost all of the light is taken up in a band at 460 nanometres. As the pH goes up to 8.5, this band becomes lower and a band at 390 nanometres becomes higher. All curves go through one point near 425 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

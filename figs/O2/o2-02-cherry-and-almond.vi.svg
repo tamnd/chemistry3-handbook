@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o2-02-cherry-and-almond from figs/O2/o2-02-cherry-and-almond.py, function cherry; fig:add-cherry -->
-<metadata id="m3-figure">{"name": "o2-02-cherry-and-almond", "source": "figs/O2/o2-02-cherry-and-almond.py", "function": "cherry", "labels": ["fig:add-cherry"], "sha256": "bd909e692831b1331cbedd27a8dbd6ae3c7ce72d0756d884dde51652e330a970", "kind": "drawing", "sidecar": "140d4e7c66cc4cbc8d01ce000768efec2ce5662c6fd6296986d62a200b0ddb8d", "alt": "Left: a whole leaf as two rooms with a wall between them. One room has the molecule with the sugar as a coat, and the other one has the enzyme. Right: after a bite the wall is broken. The enzyme takes the sugar off, and the poison is free. Below stands: not eaten, not ground, not a remedy."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-cherry-and-almond", "source": "figs/O2/o2-02-cherry-and-almond.py", "function": "cherry", "labels": ["fig:add-cherry"], "sha256": "b8774856d651cc4836c4548bb3b5547931e09a9e97e5a7e92b0ccc04aab15a24", "kind": "drawing", "sidecar": "140d4e7c66cc4cbc8d01ce000768efec2ce5662c6fd6296986d62a200b0ddb8d", "alt": "Left: a whole leaf as two rooms with a wall between them. One room has the molecule with the sugar as a coat, and the other one has the enzyme. Right: after a bite the wall is broken. The enzyme takes the sugar off, and the poison is free. Below stands: not eaten, not ground, not a remedy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
