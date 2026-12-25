@@ -288,7 +288,7 @@
     en: equilibrium stage
   forms:
     en: [equilibrium stages]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/01-leave-in-agreement
   prerequisites: [chemical-equilibrium]
 - id: random-walk
   term:
@@ -552,7 +552,7 @@
     vi: giản đồ hơi-lỏng
   forms:
     en: [vapour-liquid diagrams]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/02-a-map-of-two-phases
   prerequisites: [raoult-law, equilibrium-stage]
 - id: relative-volatility
   term:
@@ -560,7 +560,7 @@
     vi: độ bay hơi tương đối
   forms:
     en: [relative volatilities]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/02-a-map-of-two-phases
   prerequisites: [vapour-liquid-diagram]
 - id: reflux-ratio
   term:
@@ -568,7 +568,7 @@
     vi: tỉ số hồi lưu
   forms:
     en: [reflux ratios]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/04-send-some-back
   prerequisites: [reflux, recycle]
 - id: operating-line
   term:
@@ -576,7 +576,7 @@
     vi: đường làm việc
   forms:
     en: [operating lines]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/04-send-some-back
   prerequisites: [mass-balance, reflux-ratio]
 - id: minimum-reflux
   term:

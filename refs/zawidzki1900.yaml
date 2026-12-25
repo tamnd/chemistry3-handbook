@@ -12,3 +12,4 @@ open: true
 note: "In German. The scan at the Internet Archive was read: how the vapour was measured and the author's own list of errors (pages 129 to 144), Tables 28 to 30 (pages 154 to 156) and Table 39 (page 177). The tables are in data/P3/zawidzki-1900."
 uses:
   T1/07: "Table 30 (dibromopropane and dibromoethane) for the straight line, the lens and the data lab, and Table 28 (carbon disulfide and acetone) for a line that bends."
+  T2/08: "Tables 28 and 30, for the relative volatility of three pairs and for the data lab."
