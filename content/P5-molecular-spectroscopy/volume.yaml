@@ -1,0 +1,31 @@
+code: P5
+title: Molecular Spectroscopy
+description: >-
+  A lamp with every colour shines through a tube with a clear gas, and behind the tube a few exact colours are weaker. Why only those? In this volume a line of light becomes a ruler, a spring balance and a thermometer. You measure the bond of hydrogen chloride from the gaps of its band, 127.5 pm long, without touching a molecule, and you explain why the band has a hole in the middle and why each line has a small twin. Then you watch how carbon dioxide dances, why a leaf is green, why iodine vapour is violet, and how fast an electron leaves nitrogen. You learn what the moving mirror inside the machine has to do with the detail of a spectrum. At the end the same lines tell you how the heat of the Earth gets out into space and how cold a cloud between the stars is, and you name gases that have lost their labels, and you say what the spectrum does not prove.
+slug: molecular-spectroscopy
+level: undergraduate
+year: 3
+budget: 440                      # the plan expects 600 for the chapters and 698 in all; Chapters 3 and 5 are built and counted first (docs/plan/volumes/P5.md, Section 2.3)
+prerequisites: [Q1, F7]
+math3: []
+phys3: [E3]
+cas: [73]
+units: SI
+lean_lib: P5
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-can-a-molecule-do-with-light
+  - 02-who-may-jump
+  - 03-the-spinning-stick
+  - 04-the-shaking-spring
+  - 05-shake-and-spin-together
+  - 06-many-atoms-many-dances
+  - 07-the-light-that-comes-back-changed
+  - 08-frozen-nuclei
+  - 09-why-are-things-coloured
+  - 10-how-wide-is-a-line
+  - 11-knocking-electrons-out
+  - 12-inside-the-instrument
+  - 13-air-and-stars
+  - 14-the-unknown-gas

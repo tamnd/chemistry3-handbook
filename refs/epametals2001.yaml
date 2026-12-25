@@ -1,0 +1,11 @@
+key: epametals2001
+type: report
+title: "Method 200.7, Trace elements in water, solids, and biosolids by inductively coupled plasma-atomic emission spectrometry, revision 5.0"
+publisher: "United States Environmental Protection Agency"
+year: 2001
+url: "https://www.epa.gov/sites/default/files/2015-08/documents/method_200-7_rev_5_2001.pdf"
+accessed: 2026-12-24
+open: true
+note: "A draft of January 2001, in the public domain. Tables 1 and 2 have the lines, the estimated limits and the elements that disturb each line. The method calls the limits a guide."
+uses:
+  A3/06: "Eight lines with their limits and neighbours, in data/A3/metals-by-plasma, and the window of 0.035 nm."

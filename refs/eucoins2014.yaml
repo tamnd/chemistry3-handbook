@@ -1,0 +1,11 @@
+key: eucoins2014
+type: web
+title: "Council Regulation (EU) No 729/2014 on denominations and technical specifications of euro coins intended for circulation"
+publisher: "Council of the European Union"
+year: 2014
+url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0729"
+accessed: 2026-12-24
+open: true
+note: "The table of the regulation has the size, mass and metals of each coin."
+uses:
+  A3/06: "The three layers of the one-euro coin."

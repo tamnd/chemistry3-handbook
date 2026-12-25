@@ -1,0 +1,32 @@
+code: S14
+title: Liên kết và cấu trúc
+description: >-
+  Carbon dioxide là một chất khí mà bạn thở ra. Thạch anh là một thứ đá có thể dùng để xây nhà. Công thức của chúng, CO₂ và SiO₂, trông như hai anh em sinh đôi. Tập này cho thấy điều mà công thức giấu đi: cái gì giữ các nguyên tử lại với nhau, vì sao muối vỡ còn đồng thì cong, vì sao phân tử nước gãy khúc, và vì sao nước đá nổi. Bạn vẽ các phân tử, xoay chúng trong không gian, đếm hàng xóm trong một tinh thể, và học cách nhìn một hình vẽ mà nói được một chất nóng chảy, tan hay dẫn điện ra sao. Cuối cùng, bạn xếp mười công thức theo thứ tự nhiệt độ sôi, với một lí do cho mỗi bước. Dành cho bạn đọc từ 14 đến 16 tuổi, ở trường hoặc ở nhà, có các bài thực hành tại nhà và nhiều hình.
+slug: bonding-and-structure
+level: high
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
+grades: [10]
+budget: 534
+prerequisites: [S13]
+math3: [S16]
+phys3: []
+cas: []
+units: SI
+lean_lib: S14
+chapters:
+  - 01-why-atoms-stick
+  - 02-give-and-take
+  - 03-the-first-look-inside-a-crystal
+  - 04-sharing
+  - 05-unequal-sharing
+  - 06-the-shape-of-a-molecule
+  - 07-flat-rings
+  - 08-a-sea-of-electrons
+  - 09-weak-forces-big-results
+  - 10-hydrogen-bonds
+  - 11-giants
+  - 12-from-structure-to-property
+source: content/S14-bonding-and-structure/volume.yaml
+source_hash: fbcf92cc
+translator: agent:vi-2026-12
+reviewed_by: ""

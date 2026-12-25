@@ -65,13 +65,13 @@ Total: 8 volumes, 5,662 pages.
 | 4 | I1 Main Group Chemistry | 751 | 82 | P2 |
 | 5 | B1 Biochemistry | 500 | 51 | O1, P2 |
 | 6 | A2 Structure Determination by Spectroscopy | 440 | 50 | O1 |
-| 7 | F5 Programming and Data for Chemists | 380 | 35 | F1, F3 |
+| 7 | F5 Programming and Data for Chemists | 720 | 35 | F1, F3 |
 | 8 | A1 Quantitative Analysis | 734 | 34 | P2, F2, F3 |
 | 9 | T1 Chemical Engineering Principles | 420 | 22 | P2, F1 |
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 745 | 2 | S20, S21 |
 
-Total: 11 volumes, 6,433 pages.
+Total: 11 volumes, 6,773 pages.
 
 ### Phase 5: year 3
 
@@ -311,7 +311,7 @@ Total: 90 volumes, 36,000 pages.
 | --- | --- | --- | --- | --- |
 | 1 | S13 Atoms and the Periodic Table | 514 | 235 | S10, S11 |
 | 2 | S14 Bonding and Structure | 534 | 230 | S13 |
-| 3 | S15 Moles and Equations | 300 | 233 | S13 |
+| 3 | S15 Moles and Equations | 470 | 233 | S13 |
 | 4 | S16 Gases, Solutions and States of Matter | 300 | 229 | S14, S15 |
 | 5 | S17 Energy and Rates of Reaction | 320 | 228 | S16 |
 | 6 | S18 Chemical Equilibrium, Acids and Bases | 320 | 225 | S17 |
@@ -335,7 +335,7 @@ Total: 90 volumes, 36,000 pages.
 | 24 | S24 Olympiad Chemistry: Physical and Inorganic | 400 | 1 | S20 |
 | 25 | S25 Olympiad Chemistry: Organic, Analytical and Biological | 400 | 0 | S22, S23, S24 |
 
-Total: 25 volumes, 7,274 pages.
+Total: 25 volumes, 7,444 pages.
 
 <!-- /gen -->
 

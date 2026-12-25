@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-moles-and-equations/11-counting-with-a-burette/notes.md
-source_hash: 32aa42cd
+source_hash: f92d7a8c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trong sách tiếng Anh, chuẩn độ là *titration*, điểm cuối là *end 
 
 H⁺ không bơi một mình. Trong nước, nó bám vào một phân tử nước, và nhà hoá học viết H₃O⁺ cho điều này. Tập S14 kể thêm. Với việc đếm thì không khác gì.
 
-Hydrochloric acid cho nước toàn bộ H⁺ của nó ngay lập tức. Acetic acid giữ lại phần lớn, và chỉ cho đi khi có một OH⁻ đến. Vì vậy lúc đầu trong giấm có ít H⁺ và nhiều phân tử CH₃COOH. Phép chuẩn độ đếm chung cả hai, vì đến cuối OH⁻ lấy hết. Tập S17 hỏi điều này có nghĩa gì với vị chua.
+Hydrochloric acid cho nước toàn bộ H⁺ của nó ngay lập tức. Acetic acid giữ lại phần lớn, và chỉ cho đi khi có một OH⁻ đến. Vì vậy lúc đầu trong giấm có ít H⁺ và nhiều phân tử CH₃COOH. Phép chuẩn độ đếm chung cả hai, vì đến cuối OH⁻ lấy hết. Tập S18 hỏi điều này có nghĩa gì với vị chua.
 
 Các khối lượng mol lấy từ bảng của uỷ ban về đồng vị và khối lượng nguyên tử, với bốn chữ số [@ciaaw2026].
 
@@ -38,7 +38,7 @@ Các số đọc ở @lab:bur-vinegar là số mô phỏng, và trang ấy nói 
 
 ## Chương này dẫn đến đâu
 
-Chương 12 hỏi một giọt chính xác đến đâu, và đếm một trăm giọt. Tập A1 vẽ đường cong của phép chuẩn độ và chọn chất màu. Bản thân các acid thì đến ở Tập S17.
+Chương 12 hỏi một giọt chính xác đến đâu, và đếm một trăm giọt. Tập A1 vẽ đường cong của phép chuẩn độ và chọn chất màu. Bản thân các acid thì đến ở Tập S18.
 
 ## Cùng trao đổi
 
