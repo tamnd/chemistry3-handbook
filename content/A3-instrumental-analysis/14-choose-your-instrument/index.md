@@ -12,7 +12,7 @@ You have one afternoon. Behind you stand fourteen instruments. Some cost as much
 
 Which one does each of the three need? And who needs none?
 
-You may want to begin with the best machine in the room. Wait a moment. Suppose that two laboratories look at the same tea. One has a mass spectrometer that finds almost nothing at all, and it sends a report: "contains caffeine". The other has a column and a small lamp for a tenth of the price. Its report says "27 mg in the cup, ± 2 mg". The person asked *how much*. Only the second report is an answer.
+You may want to begin with the best machine in the room. Wait a moment. Suppose that two laboratories look at the same tea. One has a mass spectrometer that can find a billionth of a gram, and it sends a report: "contains caffeine". The other has a column and a small lamp for a tenth of the price. Its report says "27 mg in the cup, ± 1 mg". The person asked *how much*. Only the second report is an answer.
 
 So the way does not start at the machine. It starts at the question. This chapter walks that way three times. On the road it opens one last instrument, which has no lamp and no lens: two small pans in an oven.
 
