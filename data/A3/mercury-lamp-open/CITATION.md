@@ -8,7 +8,7 @@ The book references are `nguyenlamp2025` and `phanthanh2025` in `refs/`.
 
 ## What it is
 
-The spectrum of a fluorescent lamp, taken in Hanoi with a grating of 1,200 lines in a millimetre and a slit of 25 micrometres. The gas of the lamp has mercury in it, and its white coat gives a broad band under the lines.
+The spectrum of a fluorescent lamp, taken with a grating of 1,200 lines in a millimetre and a slit of 25 micrometres. The gas of the lamp has mercury in it, and its white coat gives a broad band under the lines.
 
 ## Files
 

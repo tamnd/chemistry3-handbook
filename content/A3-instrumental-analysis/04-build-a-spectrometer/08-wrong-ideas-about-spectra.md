@@ -7,7 +7,7 @@ title: Wrong Ideas about Spectra
 ::: misconception mis:grt-line-is-an-atom (A line in a spectrum is where one atom sits)
 Four lines on a picture: so there are four atoms, or four kinds of atoms, each in its place. Or: the line is there because the atom is there, a little to the left.
 
-More than a thousand students in university courses were asked, over four years, which levels of energy stand behind the lines of a spectrum. Many of them did not connect a line with a change between two levels [@ivanjek2015]. The picture of an atom that sits in the line is our own guess of what some of them see.
+More than a thousand students in university courses were asked, over four years, which levels of energy stand behind the lines of a spectrum. The authors report serious difficulties with the step from a line to the levels [@ivanjek2015]. We read only the abstract. The picture of an atom that sits in the line is our own guess of what some students see.
 
 Look at what makes the line in your box. It is a picture of the slit (@sec:grt-slit-makes-line). It is long because the slit is long. If you turn the slit, the line turns with it. A round hole instead of a slit would give round spots. Its *place* comes from the wavelength and from the film. And the wavelength comes from a change of energy, which all atoms of the kind can make. The four lines in @fig:grt-mercury come from one kind of atom, and countless atoms send out each of them.
 

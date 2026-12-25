@@ -168,7 +168,7 @@ An advertisement says: "Turn your phone into a laboratory! 0.2 nm per pixel, 48 
 
 1. Compute how many nanometres a millimetre is worth at 550 nm in this tube.
 2. What is the true bandwidth at 550 nm?
-3. The first spectrometer on a phone had a slit of about 1 mm between two strips of tape and a film with 1,000 lines in a millimetre, and it reached 5 to 10 nm [@mcgonigle2018]. Is the bandwidth of question 2 a good value beside it?
+3. The first spectrometer on a phone had a film with 1,000 lines in a millimetre, too, and it reached 5 to 10 nm [@mcgonigle2018]. Is the bandwidth of question 2 a good value beside it?
 4. "0.2 nm per pixel" may be true. Why does it still mislead?
 5. Two different red food colours can have nearly equal bands. What do you say to "knows each substance"?
 6. Write three questions that you would send to the seller.
