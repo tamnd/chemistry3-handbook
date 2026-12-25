@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i2-05-problem-filter-of-a-lamp from figs/I2/i2-05-problem-filter-of-a-lamp.py, function problem_filter_of_a_lamp; fig:hue-filter -->
-<metadata id="m3-figure">{"name": "i2-05-problem-filter-of-a-lamp", "source": "figs/I2/i2-05-problem-filter-of-a-lamp.py", "function": "problem_filter_of_a_lamp", "labels": ["fig:hue-filter"], "sha256": "6e10ea833169e7799766213cd9a0cd518688e2669db3e4cb6fd83fc30e96b72c", "kind": "drawing", "alt": "Left: a white lamp, a flat piece of green glass before it, and a green ray that comes out. Right: empty axes from 400 to 700 nm above a rainbow, for a drawing of the bands of the glass."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-problem-filter-of-a-lamp", "source": "figs/I2/i2-05-problem-filter-of-a-lamp.py", "function": "problem_filter_of_a_lamp", "labels": ["fig:hue-filter"], "sha256": "82c732b50e928c569d282e66b8f32f51a62ff11b7e61aeddc6b24407e070f96a", "kind": "drawing", "alt": "Left: a white lamp, a flat piece of green glass before it, and a green ray that comes out. Right: empty axes from 400 to 700 nm above a rainbow, for a drawing of the bands of the glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

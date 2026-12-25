@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="212.47pt" viewBox="0 0 377.53 212.47">
 <!-- figure i2-05-shift-the-gap from figs/I2/i2-05-shift-the-gap.py, function shift_the_gap; fig:hue-shift -->
-<metadata id="m3-figure">{"name": "i2-05-shift-the-gap", "source": "figs/I2/i2-05-shift-the-gap.py", "function": "shift_the_gap", "labels": ["fig:hue-shift"], "sha256": "9f3350f6158bfd7e4c9db52834b35c683f6a20551eca32a9f2dfb5ac1e4108b0", "kind": "spectrum", "alt": "Nine rows in a computed model, for gaps from 15,500 to 19,500 per centimetre. Each row shows the rainbow behind the stone and two squares, thin and thick. Up to 16,500 the squares are green, at 17,000 grey-green, at 17,500 grey-pink, from 18,000 on pink to red. The mark for emerald stands near 16,500 and the mark for ruby near 18,000."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-shift-the-gap", "source": "figs/I2/i2-05-shift-the-gap.py", "function": "shift_the_gap", "labels": ["fig:hue-shift"], "sha256": "b8b47de3a8388d1db72ba7a07add23e663c676f658262fb76fdd1f116179bdbe", "kind": "spectrum", "alt": "Nine rows in a computed model, for gaps from 15,500 to 19,500 per centimetre. Each row shows the rainbow behind the stone and two squares, thin and thick. Up to 16,500 the squares are green, at 17,000 grey-green, at 17,500 grey-pink, from 18,000 on pink to red. The mark for emerald stands near 16,500 and the mark for ruby near 18,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,44 @@
+# E2, chapter 4. Oxygen and ozone to turn, to the same scale. The places of the atoms are those of structures/oxygen.yaml and structures/ozone.yaml.
+# The still picture is figs/E2/e2-04-rounds.py (ozone-model).
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 50
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: seen
+    label: {en: "Angle of ozone as you see it", vi: "Góc của ozone như bạn đang nhìn thấy"}
+    unit: "°"
+    digits: 0
+say:
+  face:
+    en: "You look straight at the plane of ozone, or nearly so. This is its true angle, 117°."
+    vi: "Bạn đang nhìn thẳng, hoặc gần thẳng, vào mặt phẳng của ozone. Đây là góc thật của nó, 117°."
+  row:
+    en: "From here ozone looks like a straight row. It is as bent as before. Only your place has changed."
+    vi: "Nhìn từ đây, ozone giống như một hàng thẳng. Nó vẫn gập như trước. Chỉ có chỗ nhìn của bạn đã đổi."
+  behind:
+    en: "You look along the molecule, and the atoms stand nearly behind each other. All three lie in one plane."
+    vi: "Bạn nhìn dọc theo phân tử, và các nguyên tử gần như đứng sau nhau. Cả ba nằm trong một mặt phẳng."
+  other:
+    en: "You look at ozone from the side, so its angle seems to be another one. Turn until you see 117°."
+    vi: "Bạn nhìn ozone từ một phía, nên góc của nó có vẻ khác. Hãy xoay cho đến khi bạn thấy 117°."
+# Computed a second time in Python, with the law of cosines for the three points on the page.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {seen: 116.79615620287804, say: face}
+  - in: {turn: 20, tilt: 15}
+    out: {seen: 115.7065807122907, say: face}
+  - in: {turn: 0, tilt: 85}
+    out: {seen: 173.86118189446847, say: row}
+  - in: {turn: 60, tilt: 0}
+    out: {seen: 78.19995602170633, say: other}

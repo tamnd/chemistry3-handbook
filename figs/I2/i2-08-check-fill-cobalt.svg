@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-08-check-fill-cobalt from figs/I2/i2-08-check-fill-cobalt.py, function check_fill_cobalt; fig:mlo-check-cobalt -->
-<metadata id="m3-figure">{"name": "i2-08-check-fill-cobalt", "source": "figs/I2/i2-08-check-fill-cobalt.py", "function": "check_fill_cobalt", "labels": ["fig:mlo-check-cobalt"], "sha256": "51911ccf856b8c6ed4003b12c55e43e3270304f54f303eeacf079444972b2b5d", "kind": "energy-profile", "alt": "Three ladders with electrons. A: the six low levels full, t2g with four electrons in the way two, one, one, and one electron in each e g star level. B: the six low levels full, t2g full with six, e g star empty. C: the three lowest-lying floors hold six electrons only, one in each level, and nothing above."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-check-fill-cobalt", "source": "figs/I2/i2-08-check-fill-cobalt.py", "function": "check_fill_cobalt", "labels": ["fig:mlo-check-cobalt"], "sha256": "3f702ea0dffe389e88d66e6f967f9a23b09c0bc45ce09eac3ac25d9ceebbdbd3", "kind": "energy-profile", "alt": "Three ladders with electrons. A: the six low levels full, t2g with four electrons in the way two, one, one, and one electron in each e g star level. B: the six low levels full, t2g full with six, e g star empty. C: the three lowest-lying floors hold six electrons only, one in each level, and nothing above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
