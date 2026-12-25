@@ -1,0 +1,15 @@
+key: flanagan2012
+type: article
+authors: [Sara V. Flanagan, Richard B. Johnston, Yan Zheng]
+title: "Arsenic in tube well water in Bangladesh: health and economic impacts and implications for arsenic mitigation"
+journal: "Bulletin of the World Health Organization"
+volume: 90
+number: 11
+year: 2012
+pages: "839-846"
+doi: 10.2471/blt.11.101253
+accessed: 2026-12-24
+open: true
+note: "Read in parts, in PubMed Central. The copyright is with the World Health Organization, so we give single values."
+uses:
+  E2/10: "How many people drank how much arsenic, the deaths that were computed from it, and the wells that were tested."

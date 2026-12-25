@@ -2,7 +2,11 @@
 title: One page of Volume O1
 ---
 
-This page is for you if you had a first course with another book, or if your first course is some time ago. It has the five things of Volume O1 that you will use on each page of this volume. If you know them, go on.
+This page is for you if you had a first course with another book, or if your first course is some time ago. It has the five things of Volume O1 that you will use on each page of this volume (@fig:o2-one-page). If you know them, go on.
+
+::: figure fig:o2-one-page {fig=o2-00-one-page-of-o1 width=1}
+Five things from the first course. The hill is drawn, not measured. The numbers of the acids are those of the table below.
+:::
 
 **1. An arrow is a pair.** A curved arrow begins at a pair of electrons, and that is a lone pair or a bond. It ends where the pair is afterwards, at an atom or between two atoms. It never begins at a plus sign or at a bare hydrogen atom (@sec:psh-grammar). A carbon atom has four bonds at most, so a pair that comes in needs a pair that goes out (@sec:psh-fifth).
 
