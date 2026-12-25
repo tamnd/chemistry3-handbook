@@ -28,8 +28,8 @@ chbFigure("enr-chimney-slider", (function () {
       out += line(80, 76, 172, 76) + line(80, 76, 80, 244) + line(172, 76, 172, 244) + line(80, 244, 172, 244);
       out += area(8, TOP, 92, TALL, HEAT, 0.4) + area(100, TOP + wide, 144, TALL * m.water / 100, HEAT, 0.4);
       out += area(100, TOP, 36, wide, OUT, 0.6) + area(136 - wide, 50, wide, TOP - 50, OUT, 0.6);
-      out += '<path d="M100 219.4 L126 219.4 L126 252" class="axis" fill="none"/>' + text(134, 262, vi ? "qua vách 1" : "walls 1", "start");
-      out += text(50, 156, vi ? "khí 100" : "gas 100") + text(208, 162, vi ? "nước" : "water") + text(208, 178, num(m.water, 1));
+      out += '<path d="M100 219.4 L126 219.4 L126 252" class="axis" fill="none"/>' + text(134, 262, vi ? "qua thành nồi 1" : "walls 1", "start");
+      out += text(vi ? 43 : 50, 156, vi ? "khí đốt 100" : "gas 100") + text(208, 162, vi ? "nước" : "water") + text(208, 178, num(m.water, 1));
       out += text(126, 40, (vi ? "khói " : "smoke ") + num(m.loss, 1), "middle", OUT) + text(8, 18, vi ? "% của nhiệt trị thấp" : "% of the lower value", "start");
       /* Right: the loss against the temperature of the smoke, for this reading of oxygen. */
       out += text(X0 - 24, 18, vi ? "khói mang đi, %" : "smoke takes, %", "start") + line(X0, Y1 - 10, X0, Y0) + line(X0, Y0, X1 + 8, Y0);
