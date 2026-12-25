@@ -1,0 +1,44 @@
+# B3, chapter 1. Six suspects and five tests, in the order of the page. The states of the boxes are those of the still picture figs/B3/b3-01-what-was-still-possible.py.
+inputs:
+  - key: step
+    label: {en: "Tests done", vi: "Số phép thử đã làm"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: open
+    label: {en: "Suspects still open", vi: "Số nghi can còn lại"}
+    digits: 0
+  - key: doubt
+    label: {en: "Out, but with a doubt", vi: "Đã loại, nhưng còn nghi ngờ"}
+    digits: 0
+say:
+  start:
+    en: "All six are open. Which test would you do first?"
+    vi: "Cả sáu còn để ngỏ. Bạn sẽ làm phép thử nào trước?"
+  protein:
+    en: "Protein is out. But hair is a protein that such enzymes do not cut, so a small doubt is left."
+    vi: "Protein bị loại. Nhưng tóc cũng là protein mà enzyme loại này không cắt được, nên vẫn còn chút nghi ngờ."
+  rna:
+    en: "RNA is out. The enzyme cuts every chain with an OH group beside the link."
+    vi: "RNA bị loại. Enzyme này cắt mọi mạch có nhóm OH nằm cạnh chỗ nối."
+  search:
+    en: "None were found. But a search has a floor: less than it can see may still be there."
+    vi: "Không tìm thấy chất nào. Nhưng phép tìm nào cũng có giới hạn: ít hơn mức đó thì vẫn có thể còn."
+  extract:
+    en: "DNA is needed, or something else that this crude extract destroys."
+    vi: "Cần có DNA, hoặc một thứ khác mà dịch chiết thô này cũng phá hủy."
+  pure:
+    en: "With the pure enzyme the answer is DNA. A trace of something else no enzyme can rule out."
+    vi: "Với enzyme tinh khiết, câu trả lời là DNA. Còn một chút tạp chất thì không enzyme nào loại trừ được."
+# Counted by hand from the table of the still picture.
+checks:
+  - in: {step: 0}
+    out: {open: 6, doubt: 0, say: start}
+  - in: {step: 2}
+    out: {open: 4, doubt: 1, say: rna}
+  - in: {step: 3}
+    out: {open: 2, doubt: 3, say: search}
+  - in: {step: 5}
+    out: {open: 2, doubt: 0, say: pure}

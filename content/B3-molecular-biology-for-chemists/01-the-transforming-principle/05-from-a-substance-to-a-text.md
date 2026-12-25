@@ -32,7 +32,7 @@ Now go back to @fig:tfp-three-jobs and tick off the jobs.
 
 *It can be copied.* If you have one strand, you can write the other one. So take the two strands apart, and each one is a mould for a new partner. How the cell does this with hardly a mistake is Chapter 4.
 
-*It comes in many kinds.* The backbone is the same everywhere, and it holds each of the four pairs in the same width. So the order is free. This is what the strange dull look of DNA really was: a molecule whose shape does not depend on what is written in it. A page has the same size whatever the words say.
+*It comes in many kinds.* The backbone is the same everywhere, and it holds each of the four pairs in the same width. So the order is free. This is what the strange dull look of DNA was: a molecule whose shape does not depend on what is written in it. A page has the same size whatever the words say.
 
 Take a moment to see what happened here. In 1940 people looked for a molecule with a clever shape. They found one with a plain shape and a free order. The clever thing is not the molecule but the *text*.
 

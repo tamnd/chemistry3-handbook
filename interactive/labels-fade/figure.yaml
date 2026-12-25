@@ -1,0 +1,43 @@
+# B3, chapter 1. The decay of phosphorus-32 (14.27 days) and sulfur-35 (87.37 days). The still picture is figs/B3/b3-01-labels-fade.py.
+inputs:
+  - key: day
+    label: {en: "Days since the experiment", vi: "Số ngày kể từ thí nghiệm"}
+    min: 0
+    max: 90
+    step: 1
+    start: 0
+readout:
+  - key: p
+    label: {en: "Phosphorus-32 left", vi: "Phosphorus-32 còn lại"}
+    unit: "%"
+    digits: 1
+  - key: s
+    label: {en: "Sulfur-35 left", vi: "Sulfur-35 còn lại"}
+    unit: "%"
+    digits: 1
+  - key: back
+    label: {en: "Factor back to day 0 for phosphorus", vi: "Hệ số quy về ngày 0 của phosphorus"}
+    digits: 2
+say:
+  start:
+    en: "Day 0. Both labels are at 100. Where will each of them be after two weeks?"
+    vi: "Ngày 0. Cả hai nhãn đều ở mức 100. Sau hai tuần, mỗi nhãn sẽ ở đâu?"
+  early:
+    en: "The two labels go apart. Nothing has left the glass."
+    vi: "Hai nhãn tách xa nhau. Không có gì rời khỏi cốc cả."
+  half:
+    en: "More than half of the phosphorus label is gone. Without the factor you would think that DNA was lost."
+    vi: "Nhãn phosphorus đã mất hơn một nửa. Nếu quên nhân hệ số, bạn sẽ tưởng DNA bị mất."
+  late:
+    en: "Less than a tenth of the phosphorus label is left. Small counts scatter more, so the factor makes a poor number no better."
+    vi: "Nhãn phosphorus còn chưa đến một phần mười. Số đếm nhỏ thì dao động nhiều, nhân thêm hệ số cũng không làm nó tốt hơn."
+# From a second program (Python): 100 * 0.5 ** (day / half-life).
+checks:
+  - in: {day: 0}
+    out: {p: 100.0, s: 100.0, back: 1.0, say: start}
+  - in: {day: 7}
+    out: {p: 71.17588375697527, s: 94.59795925486324, back: 1.4049702612958417, say: early}
+  - in: {day: 28}
+    out: {p: 25.664421134479294, s: 80.08055422714033, back: 3.8964447893061314, say: half}
+  - in: {day: 60}
+    out: {p: 5.4235260204476425, s: 62.125842773036055, back: 18.438189403532405, say: late}
