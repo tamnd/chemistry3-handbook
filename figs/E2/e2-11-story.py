@@ -291,7 +291,7 @@ def counted(c):
     words(c, 0.4, 3.1, "somebody counted pieces", pos="right", size=FINE)
     words(c, 9.0, 3.1, "somebody computed it", pos="left", size=FINE)
     words(c, 9.0, 2.65, "with a model", pos="left", size=FINE)
-    for x, up, head, more, ink in ((2.4, 1, "pieces in nets", ("6136 hauls, 1986 to 2008,", "in 60 percent of them plastic"), INK),
+    for x, up, head, more, ink in ((2.4, 1, "pieces in nets", ("6136 hauls, 1986 to 2008,", "plastic in over 60 percent"), INK),
                                    (4.7, -1, "things under bridges", ("six bridges in", "Amsterdam"), INK),
                                    (9.3, 1, "the rivers of Europe", ("20 of 3600 thousand tonnes", "a year reach the sea"), COMPUTED),
                                    (11.1, -1, "all the waste", ("1950 to 2015,", "6300 million tonnes"), COMPUTED)):

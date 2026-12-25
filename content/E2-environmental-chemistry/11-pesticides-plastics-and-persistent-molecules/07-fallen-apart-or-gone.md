@@ -26,7 +26,7 @@ It takes about an hour and a half, and it ends on the same day. Nothing stands o
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. A ball of wet paper can stick in a throat. Older children work beside an adult.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **A broken glass:** an adult picks up the pieces, with shoes on and with a thick cloth. Clear plastic cups are the better choice, because wet hands drop things.
-- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse. Do not stop until they tell you.
+- **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
 - **Throw away:** wet paper and pulp go into the waste bin, and never into the sink, because they block the pipe. Only the clear water that has run through the filter goes into the sink. At the end wash your hands.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 

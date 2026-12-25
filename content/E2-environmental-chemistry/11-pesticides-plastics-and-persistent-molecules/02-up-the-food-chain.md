@@ -9,23 +9,23 @@ In the 1960s George Woodwell, Charles Wurster and Peter Isaacson collected livin
 In the plankton they found 0.04 parts in a million. In a ring-billed gull they found 75 [@woodwell1967].
 
 ::: figure fig:pop-food-chain {fig=e2-11-food-chain width=1}
-A food chain in the marsh, with the lowest and the highest value of the study [@woodwell1967]. The steps between are drawn without a number, because we read only the summary of the paper. The animals are not to scale.
+A food chain in the marsh, with the lowest and the highest value of the study [@woodwell1967]. The steps between are drawn without a number, because we read only the summary of the paper, and three arrows do not mean that the chain has three steps. The animals are not to scale.
 :::
 
 One part in a million of a body is one milligram in one kilogram. So in a gull of half a kilogram there were about 40 mg. It is not much to look at: a pinch of salt weighs several times more. But nobody gave the gull a spoonful of DDT. It ate fish. Where did the DDT get so thick?
 
 ::: example ex:pop-marsh (From the plankton to the gull)
-From 0.04 to 75 parts in a million: how large is the factor? And how large is it for one step, if the chain has four steps, or five?
+From 0.04 to 75 parts in a million: how large is the factor? And how large is one step, if all steps are alike? How many there are is not known to us, so take four, and then five.
 
 A guess first: from a few hundredths to nearly a hundred. That is more than a thousand.
 
-The sum: $75/0.04 = 1900$. In powers of ten this is $\log 1900 = 3.3$. If all the steps are alike, one of four steps has the factor $1900^{1/4} = 6.6$, and one of five has $1900^{1/5} = 4.5$.
+The sum: $75/0.04 = 1900$. In powers of ten this is $\log 1900 = 3.3$. One of four steps has the factor $1900^{1/4} = 6.6$, and one of five has $1900^{1/5} = 4.5$.
 
-*What this means:* no single step is a wonder. Each animal has about five times as much in it as what it eats, and five times five times five grows fast. The authors say the same with other words: "more than three orders of magnitude".
+*What this means:* no single step has to be a wonder, because five times five times five grows fast. But the steps of the marsh were not alike. The birds had ten to a hundred times more than the fish [@woodwell1967], so the last step was much larger than 6.6, and the steps below it were smaller.
 :::
 
 ::: figure fig:pop-chain-ladder {fig=e2-11-chain-ladder width=1}
-The first and the last value of the marsh on a scale of powers of ten, and the steps that a chain of four equal steps would have. The filled dots are measured [@woodwell1967]. The line with the rings is computed, and nobody measured it.
+The first and the last value of the marsh on a scale of powers of ten, and the steps that a chain of four equal steps would have. The filled dots are measured [@woodwell1967]. The line with the rings is computed, and nobody measured it. In the marsh the last step was larger than the line shows.
 :::
 
 ## Eat much, lose little {#sec:pop-eat-much}

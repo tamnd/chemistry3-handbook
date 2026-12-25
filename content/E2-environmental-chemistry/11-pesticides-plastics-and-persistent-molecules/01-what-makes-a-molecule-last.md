@@ -65,7 +65,7 @@ One "no" to the second question or to the third is enough, and the molecule wait
 
 ## The place decides with them {#sec:pop-vasa}
 
-In 1628 the Swedish warship Vasa sank in the harbour of Stockholm, on her first voyage. In 1961 she was lifted, after 333 years under water, and she stands in a museum. The oak had lost about 40 percent of its strength, and in the worst places 80 [@bjurhager2012]. But it was still a ship. An oak trunk that lies in a damp wood would be earth long before that.
+In 1628 the Swedish warship Vasa sank in the harbour of Stockholm, on her first voyage. In 1961 she was lifted, after 333 years under water, and she stands in a museum. About fifty years later the oak was measured. It had lost about 40 percent of its strength, and in the worst places 80 [@bjurhager2012]. Not all of this has to come from the years under water. But it was still a ship. An oak trunk that lies in a damp wood would be earth long before that.
 
 The wood is the same molecule in both places, cellulose and lignin. It has handles by the thousand, and there are fungi with the tools. But in water without air decay goes much more slowly, and so wood can be kept for many years [@stelzner2025]. So the third question has a place in it. "Natural" is no answer to it, and neither is "from a factory". A molecule from a factory with a good handle is gone in days. A natural one in the wrong place waits for centuries.
 

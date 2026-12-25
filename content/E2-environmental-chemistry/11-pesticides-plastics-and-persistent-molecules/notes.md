@@ -21,7 +21,7 @@ Li and her colleagues could measure the half-lives in Ronneby because a town had
 - *Energies of bonds* are from a table on the web with values in kilocalories, multiplied by 4.184 [@bondenergies2026]. A mean over many molecules can be wrong by some 10 kJ/mol for a single one.
 - **The marsh:** $75/0.04 = 1875$, and we print 1900. Four and five steps are our two guesses for the length of the chain.
 - **Ronneby:** the medians of 345, 277 and 17.5 ng/mL are from the first blood test, half a year after the water was clean. We count the years from there. The band around each line in @fig:pop-tap comes from the range of the *mean* half-life.
-- **The 26 persons** are from table 1 of the paper of 2007. For one person the days and the printed years do not fit each other exactly, and we took the years as printed.
+- **The 26 persons** are from Table 2 of the paper of 2007. For one person the days and the printed years do not fit each other exactly, and we took the years as printed.
 - **Eagles in 1963:** 417 pairs in the rule of 1995, and 487 in a notice of 2006. We drew the 417, and the growth of 9 percent is counted from 1974, so it does not depend on this.
 - **Plastic:** 79 percent of 6300 are 4977 million tonnes, and the paper prints 4900 with a range from 4500 to 5200. We use the 4900.
 - **The bird** in @ex:pop-one-step is invented. A tenth of its mass in food each day and an uptake of 80 percent are round numbers of ours.

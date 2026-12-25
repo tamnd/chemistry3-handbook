@@ -21,7 +21,7 @@ An egg must be thin enough for the chick and thick enough for the mother who sit
 In the United States DDT was forbidden for nearly all uses at the end of 1972. Then came the count of the nests (@fig:pop-eagle).
 
 ::: figure fig:pop-eagle {fig=e2-11-eagle-returns width=1}
-Pairs of bald eagles in the 48 states, as counted. Each dot is a count of one year [@eaglerule1995; @eaglenotice2006]. Between 1963 and 1974, and after 1974, there are years without a full count, and we drew no line through them.
+Pairs of bald eagles in the 48 states. Each dot up to 1994 is a count of one year [@eaglerule1995]. The last one, for 2000, is an estimate [@eaglenotice2006]. Between 1963 and 1974, and after 1974, there are years without a full count, and we drew no line through them.
 :::
 
 From 791 pairs in 1974 they became 4452 in 1994. That is a growth of 9 percent in each year, and the number doubles in eight years. The Fish and Wildlife Service names three causes, and DDT is the first of them: the ban of DDT and its relatives, the protection of the places where the birds live, and other help [@eaglerule1995]. A curve that goes up after a ban does not say by itself that the ban was the cause. Here the thin shells close the gap. They show the way from the molecule to the missing chick.
@@ -34,7 +34,7 @@ The story of Sri Lanka does not end in 1963. The spraying teams were sent home, 
 
 Why did it come back? You will read in many places: because DDT was banned. The dates do not fit this. The ban in the United States came at the end of 1972, when the illness had been back for years. A review of the history names other causes: less spraying and less watching, because the goal seemed to be reached, too little money, and the rain [@srilankareview2020]. Another study says that the return is still not fully understood [@karunaweera2014]. In 2016 the island was declared free of malaria. For the last part of this way other insecticides, nets, tests and medicines did the work.
 
-*A second enemy was at work.* Among millions of mosquitoes there are always a few that a poison does not kill. They have the young of the next year. Resistance to DDT has been reported from more than fifty species of the mosquitoes that carry malaria [@vandenberg2009]. Many of these mosquitoes breed in farmland, and the use of DDT on fields was seen as a large cause of the resistance [@vandenberg2009]. So the large use on the field was no help for the small use in the house. In 1977 Sri Lanka had to change to malathion.
+*A second enemy was at work.* Among millions of mosquitoes there are always a few that a poison does not kill. They have the young of the next year. Resistance to DDT has been reported from more than fifty species of *Anopheles*, the group to which the carriers of malaria belong, and many carriers are among them [@vandenberg2009]. Many of these mosquitoes breed in farmland, and the use of DDT on fields was seen as a large cause of the resistance [@vandenberg2009]. So the large use on the field was no help for the small use in the house. In 1977 Sri Lanka had to change to malathion.
 
 *Who still uses it?* In 2009 about 14 countries used DDT against the carriers of illness [@vandenberg2009]. The Stockholm Convention allows this one use, inside houses, where no other way is safe, works and can be paid for. In the same year the world had an estimated 250 million cases of malaria and nearly a million deaths, most of them children under five years. Those who live in the sprayed houses take DDT in, and studies of their health do not agree with each other. The author asks for a new judgement, and for other ways to be used first where they work.
 
@@ -49,7 +49,7 @@ We did not open the book, so we do not quote a sentence of it. You will meet it 
 When DDT left the fields, something else took its place. Did it get better? Ask the two questions of this chapter: how long does it last, and what does it hit?
 
 ::: figure fig:pop-what-came-after {fig=e2-11-what-came-after width=1}
-Four insecticides from four families, with their half-life in soil and the place that they hit in the insect. DDT from the profile of the ATSDR [@atsdrddt2022], the others from the National Pesticide Information Center [@npicmalathion2009; @npicpermethrin2009; @npicimidacloprid2010].
+Four insecticides from four families, with their half-life in soil and the place that they hit in the insect. DDT from the profile of the ATSDR [@atsdrddt2022], the others from the National Pesticide Information Center [@npicmalathion2009; @npichalflife2015; @npicimidacloprid2010]. For imidacloprid the center says only "months or years". The ends of that bar, 90 and 500 days, are our own reading of these words.
 :::
 
 | Insecticide | Family | Half-life in soil | It hits |
@@ -61,7 +61,7 @@ Four insecticides from four families, with their half-life in soil and the place
 
 The newer ones have handles. Malathion is an ester, and permethrin is an ester too. So most of them are gone after a season, and they do not climb up the food chain as DDT did. This is a real gain, and chemistry made it.
 
-It is not the end of all trouble. The nerves of a bee are nerves of an insect, and what is made for the one insect hits the other. The information center calls permethrin highly toxic to bees and to fish, and this means that a small dose is enough [@npicpermethrin2009]. Imidacloprid goes into the whole plant, also into the nectar [@npicimidacloprid2010]. In a mud without air permethrin can last for more than a year. And a short life in the field does not protect the person who sprays. Poisonings with insecticides happen, in fields and in homes. If you think that somebody has been poisoned, call the poison centre at once. If a person cannot breathe, has a seizure or cannot be awakened, call the emergency number [@poisoncontrolfirstaid2026].
+It is not the end of all trouble. The nerves of a bee are nerves of an insect, and what is made for the one insect hits the other. The information center calls permethrin highly toxic to bees and to fish, and this means that a small dose is enough [@npicpermethrin2009]. Imidacloprid goes into the whole plant, also into the nectar [@npicimidacloprid2010]. Permethrin sticks to the mud of a pond, and there it can last for more than a year [@npichalflife2015]. And a short life in the field does not protect the person who sprays. Poisonings with insecticides happen, in fields and in homes. If you think that somebody has been poisoned, call the poison centre at once. If a person cannot breathe, has a seizure or cannot be awakened, call the emergency number [@poisoncontrolfirstaid2026].
 
 ## Both sides, with numbers {#sec:pop-weigh}
 
@@ -77,5 +77,5 @@ For DDT on a cotton field in 1960 the four lines give one answer. For DDT on the
 ::: check chk:pop-both
 1. A page on the web says: "The ban of DDT in 1972 brought malaria back to Sri Lanka." Which two dates speak against it?
 2. Another page says: "After DDT was forbidden, the eagles came back, so DDT was the only cause." Name one other cause, and one doubt about the numbers.
-3. Malathion is gone from the soil ten or a hundred times sooner than DDT. Does this tell you which of the two is safer for the person who sprays it?
+3. Malathion is often gone from the soil ten or a hundred times sooner than DDT. Does this tell you which of the two is safer for the person who sprays it?
 :::

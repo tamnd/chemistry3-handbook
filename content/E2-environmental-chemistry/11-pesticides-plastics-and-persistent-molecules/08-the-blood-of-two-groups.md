@@ -2,7 +2,7 @@
 title: The Blood of Two Groups
 ---
 
-This is a lab on paper. In 2007 Geary Olsen and his colleagues printed a table with 26 rows. Each row is one person, with a number and no name. All of them had worked in a factory that made such substances, and all were retired. The table has the PFOS in their blood at the beginning, about five years later, and the half-life that follows [@olsen2007]. In 2018 Ying Li and her colleagues measured the same thing with 106 persons from Ronneby [@li2018]. Do the two studies agree? And how long does the town have to wait?
+This is a lab on paper. In 2007 Geary Olsen and his colleagues printed a table with 26 rows. Each row is one person, with a number and no name. All of them had worked in one of two factories that made such substances, and all were retired. The table has the PFOS in their blood at the beginning, about five years later, and the half-life that follows [@olsen2007]. In 2018 Ying Li and her colleagues measured the same thing with 106 persons from Ronneby [@li2018]. Do the two studies agree? And how long does the town have to wait?
 
 ::: lab lab:pop-ronneby (Two studies and one town) {kind=data data=pfas-half-lives}
 

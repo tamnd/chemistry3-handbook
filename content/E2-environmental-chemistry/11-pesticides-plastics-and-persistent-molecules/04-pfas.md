@@ -85,7 +85,7 @@ Amounts of a PFAS on a scale of powers of ten: what may be in a glass of water a
 
 What does a limit say? It does not say that 3.9 is safe and 4.1 is ill. The same page of the EPA names two numbers for PFOA: the *goal*, and it is zero, and the *limit*, and it is 4.0 [@epapfasrule2026]. The goal looks at health. The limit is what the waterworks must keep, so it must be a number that a laboratory can measure. How a dose is turned into a judgement about harm is the work of Chapter 14.
 
-And the body is not a glass. The blood collects. At the steady state a small tap fills a large tub if the drain is narrow. This is why the limit for water is a thousand times lower than the 4.2 ng/mL in the blood of the town nearby, where nobody had this water: 4.2 ng/mL are 4200 ng/L.
+And the body is not a glass. The blood collects. At the steady state a small tap fills a large tub if the drain is narrow. So do not compare the limit for water with a number for blood as if the two were one liquid. In the town nearby, where nobody had this water, the blood had 4.2 ng/mL, and these are 4200 ng/L.
 
 ::: check chk:pop-half
 @fig:pop-check-half shows two substances, R and S, in the blood of a group. Nothing new comes in after the time zero.

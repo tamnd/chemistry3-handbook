@@ -27,7 +27,7 @@ There is a place where the currents bring more plastic together than elsewhere. 
 :::
 
 ::: misconception mis:pop-forever-in-me (PFAS stay in the body for ever)
-In the newspapers they are "forever chemicals". The name fits the world outside, where nobody has found an end for PFOS. It does not fit the body. The median person of Ronneby loses half of the PFOS in 3.4 years, because the kidney sends it out [@li2018]. The two ideas are easily mixed up, and the mistake can go both ways: "It never leaves me" and "It leaves me, so it is broken down". Neither is true. We found no study about it.
+In the newspapers they are "forever chemicals". The name fits the world outside, where nobody has found an end for PFOS. It does not fit the body. In Ronneby half of the PFOS was gone after 3.4 years on average, because the kidney sends it out [@li2018]. The two ideas are easily mixed up, and the mistake can go both ways: "It never leaves me" and "It leaves me, so it is broken down". Neither is true. We found no study about it.
 
 *A better sentence:* out of the body is not out of the world (@sec:pop-tap-clean).
 :::
@@ -36,7 +36,7 @@ In the newspapers they are "forever chemicals". The name fits the world outside,
 
 | Question | Measured | Calculated | Still argued about |
 | --- | --- | --- | --- |
-| How much thicker does DDT get along the chain? | 0.04 and 75 parts in a million, in a marsh | a factor of 1900, and 4.5 to 6.6 for each step if all are alike | |
+| How much thicker does DDT get along the chain? | 0.04 and 75 parts in a million, in a marsh | a factor of 1900, or 4.5 to 6.6 for each step if all were alike, and they were not | |
 | How long does PFOS stay in the blood? | half-lives of 3.4 years in one study and 5.4 in another | 13 percent left after ten years in Ronneby | |
 | What did DDT do for people, and to birds? | cases of malaria; the thickness of shells; pairs of eagles | growth of 9 percent a year from 1974 to 1994 | |
 | Where is the plastic? | pieces in nets, things under bridges | 4900 million tonnes in landfills and in nature by 2015 | |
