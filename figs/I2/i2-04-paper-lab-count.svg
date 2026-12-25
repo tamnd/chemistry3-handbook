@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.27pt" viewBox="0 0 378.1 144.27">
 <!-- figure i2-04-paper-lab-count from figs/I2/i2-04-paper-lab-count.py, function paper_lab_count; fig:cfs-paper-count -->
-<metadata id="m3-figure">{"name": "i2-04-paper-lab-count", "source": "figs/I2/i2-04-paper-lab-count.py", "function": "paper_lab_count", "labels": ["fig:cfs-paper-count"], "sha256": "e6e0a2362eed2a3fa343c371674461b4098d53cf1bf5511e78f62ce4806643f4", "kind": "drawing", "alt": "Two sheets with four charges on two crossed lines. On the left sheet the four lobes of the clover leaf point at the four charges: four hits. On the right sheet the leaf is turned by an eighth of a turn and its lobes lie between the charges: no hit."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-paper-lab-count", "source": "figs/I2/i2-04-paper-lab-count.py", "function": "paper_lab_count", "labels": ["fig:cfs-paper-count"], "sha256": "dd2f28ef5187c7700550d1cfb45f6e0cf7b4952ceca533f8520e62eab3796b7c", "kind": "drawing", "alt": "Two sheets with four charges on two crossed lines. On the left sheet the four lobes of the clover leaf point at the four charges: four hits. On the right sheet the leaf is turned by an eighth of a turn and its lobes lie between the charges: no hit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

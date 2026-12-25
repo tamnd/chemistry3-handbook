@@ -1969,7 +1969,7 @@
     vi: đường von-ampe vòng
   forms:
     en: [cyclic voltammograms]
-  home: P7/10-the-curve-with-two-peaks
+  home: P7/10-the-curve-with-two-peaks/01-an-axis-that-is-a-clock
   prerequisites: [nernst-equation, cottrell-equation]
 - id: electrochemical-impedance
   term:
