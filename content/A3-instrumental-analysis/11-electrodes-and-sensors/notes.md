@@ -21,7 +21,7 @@ From a thin bulb to a box with a handle. The glass was known for almost thirty y
 ::: note {for=history}
 Max Cremer found in 1906 that a thin wall of glass between two liquids has a voltage, and that it depends on the acid. Three years later Fritz Haber and Zygmunt Klemensiewicz told a society in Karlsruhe about their glass electrode. In the same year Søren Sørensen proposed the pH. In 1925 Phyllis Kerridge built a small glass electrode for drops of blood, and she wrote about the trouble with the high resistance [@wikipediaglasselectrode2026].
 
-The way out came from lemons. A company in California needed to know how sour its juice was, and a gas in the juice spoiled paper strips and other electrodes. Arnold Beckman put two electron tubes behind the glass, so that the meter took nearly no current. In October 1934 he asked for a patent on an "acidimeter", and from 1935 the box was sold as a pH meter [@wikipediabeckman2026; @wikipediaphmeter2026].
+The way out came from lemons. A company in California needed to know how sour its juice was, and a gas in the juice spoiled paper strips and other electrodes. Arnold Beckman hung an amplifier with electron tubes behind the glass. In October 1934 he asked for a patent on an "acidimeter", and from 1935 the box was sold as a pH meter [@wikipediabeckman2026; @wikipediaphmeter2026].
 
 Leland Clark spoke about his oxygen electrode in 1956, and in 1962 he and Ann Lyons put an enzyme on it [@wikipediaglucosemeter2026].
 :::
