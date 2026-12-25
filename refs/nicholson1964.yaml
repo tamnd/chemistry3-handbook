@@ -1,0 +1,13 @@
+key: nicholson1964
+type: article
+authors: [R. S. Nicholson, Irving Shain]
+title: "Theory of Stationary Electrode Polarography. Single Scan and Cyclic Methods Applied to Reversible, Irreversible, and Kinetic Systems."
+journal: Analytical Chemistry
+volume: 36
+year: 1964
+pages: "706-723"
+doi: 10.1021/ac60210a007
+open: false
+note: Only the title and the place were read, at Crossref.
+uses:
+  P7/10: "The date and the title of a paper on the theory of the curve, in the notes."
