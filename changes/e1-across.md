@@ -1,4 +1,0 @@
-- Fixed: E1, all chapters: the first help for an eye is one and the same text now. Water comes first, contact lenses come out if this is easy, somebody calls while the water runs, and nobody stops until the poison centre or the emergency number says so. The 15 to 20 minutes are for the case that nobody can call. Two figures say the same.
-- Fixed: E1, Chapters 1, 11 and 14: a swallowed button battery is a call to the emergency number at once, and nobody makes the child vomit.
-- Changed: E1, Chapter 14: the sunscreen has its place in the table of the four families, and it can be one of the packs of the last task.
-- Fixed: E1, Chapters 1 and 3: a hair is 0.07 mm thick, as in Chapters 2 and 14, and the notes on teeth name the right chapter for packs.

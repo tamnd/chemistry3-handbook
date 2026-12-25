@@ -1,0 +1,12 @@
+key: hideg2026
+type: dataset
+authors: [Ádám Hideg, Noémi Kovács, Éva Fekete, Mária Ujvári, Zsolt Szakály, Tavo Romann, Vitali Grozovski, Liliana Gálvez Vázquez, Pavel Moreno-García, Peter Broekmann, Soma Vesztergom]
+title: "Raw data for the article \"A single reaction-based model describes the stepped polarization curves of oxygen evolution recorded on rotating disk electrodes from mildly alkaline solutions\""
+publisher: Zenodo
+year: 2026
+url: https://zenodo.org/records/18601278
+accessed: 2026-12-24
+open: true
+note: "Data set, licence CC BY 4.0. The paper in the Journal of Catalysis was not read. The means that the book uses are in data/P7/rotating-disc-oxygen."
+uses:
+  P7/09: "The limiting current of a gold and a platinum disc at seven speeds."

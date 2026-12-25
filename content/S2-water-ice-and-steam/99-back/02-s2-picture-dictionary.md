@@ -16,13 +16,13 @@ Ask: When did you see this? Do not say: Learn the words. The last column has the
 | :------------ | :------------------------------ | :----------- | :------------- |
 | puddle | water that lies on the ground | @sec:who-took-it | vũng nước |
 | evaporate | water goes into the air, and nobody sees it there | @sec:into-the-air | bay hơi |
-| melt | ice turns into water | @sec:hard-then-wet | tan |
-| freeze | water turns into ice | @sec:ice-keeps-its-shape | đóng băng |
+| melt | ice turns into water | @sec:hard-then-wet | nóng chảy |
+| freeze | water turns into ice | @sec:ice-keeps-its-shape | đông đặc |
 | iceberg | a mountain of ice that floats in the sea | @sec:the-part-that-hides | núi băng |
 | steam | the clear, hot part at the spout of a kettle | @sec:the-gap-at-the-spout | hơi nước |
 | cloud | many tiny drops in the air, or tiny bits of ice | @sec:tiny-drops | mây |
 | condense | water from the air turns into drops | @sec:out-of-the-air | ngưng tụ |
-| dew | drops on the grass in the morning | @sec:cold-things-catch-drops | giọt sương |
+| dew | drops on the grass in the morning | @sec:cold-things-catch-drops | sương |
 | crystal | a bit of ice with flat sides that it made by itself | @sec:the-snowflake-man | tinh thể |
 | snowflake | one crystal of snow, or many that hold together | @sec:the-snowflake-man | bông tuyết |
 | water cycle | the way of the water, round and round | @sec:round-and-round | vòng tuần hoàn của nước |

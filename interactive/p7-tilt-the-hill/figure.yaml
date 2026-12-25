@@ -1,0 +1,46 @@
+# P7, chapter 7. The hill between the two forms, tilted by an overpotential. The still picture is figs/P7/p7-07-tilt-the-hill.py. The hill at rest
+# is 50 kJ/mol high from both sides (an example). The left side moves by F eta, the top by (1 - alpha) F eta. The place of the top is a drawing.
+inputs:
+  - key: eta
+    label: {en: "Overpotential <var>η</var> (V)", vi: "Quá thế <var>η</var> (V)"}
+    min: -0.3
+    max: 0.3
+    step: 0.05
+    start: 0.2
+  - key: a
+    label: {en: "Transfer coefficient <var>α</var>", vi: "Hệ số chuyển điện tích <var>α</var>"}
+    min: 0.3
+    max: 0.7
+    step: 0.1
+    start: 0.5
+readout:
+  - key: ox
+    label: {en: "Climb from the left, for the reduction", vi: "Độ cao phải leo từ bên trái, cho sự khử"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: red
+    label: {en: "Climb from the right, for the oxidation", vi: "Độ cao phải leo từ bên phải, cho sự oxi hoá"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  rest:
+    en: "At rest the climb is the same from both sides, for each value of <var>α</var>. Both ways have the same rate."
+    vi: "Khi nghỉ, độ cao phải leo từ hai bên bằng nhau, với mọi giá trị của <var>α</var>. Hai chiều có tốc độ bằng nhau."
+  plus:
+    en: "The left side goes down, and the top goes down by a part of it. The climb from the right is lower now, so the voltage helps the oxidation."
+    vi: "Bên trái hạ xuống, và đỉnh hạ xuống một phần của đoạn đó. Độ cao phải leo từ bên phải bây giờ thấp hơn, nên điện áp giúp sự oxi hoá."
+  minus:
+    en: "The left side goes up, and the top goes up by a part of it. The climb from the left is lower now, so the voltage helps the reduction."
+    vi: "Bên trái dâng lên, và đỉnh dâng lên một phần của đoạn đó. Độ cao phải leo từ bên trái bây giờ thấp hơn, nên điện áp giúp sự khử."
+# computed again in Python
+checks:
+  - in: {eta: 0.2, a: 0.5}
+    out: {ox: 59.648533212, red: 40.351466787999996, say: plus}
+  - in: {eta: -0.2, a: 0.5}
+    out: {ox: 40.351466788, red: 59.648533212000004, say: minus}
+  - in: {eta: 0, a: 0.3}
+    out: {ox: 50.0, red: 50.0, say: rest}
+  - in: {eta: 0.3, a: 0.7}
+    out: {ox: 70.2619197452, red: 41.3163201092, say: plus}
+  - in: {eta: -0.15, a: 0.4}
+    out: {ox: 44.2108800728, red: 58.6836798908, say: minus}

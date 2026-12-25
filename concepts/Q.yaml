@@ -8,6 +8,7 @@
 - id: zero-point-energy
   term:
     en: zero-point energy
+    vi: năng lượng điểm không
   forms:
     en: [zero-point energies]
   home: Q1/04-molecules-that-vibrate-and-turn/02-never-at-rest
@@ -164,7 +165,7 @@
 - id: radial-distribution
   term:
     en: radial distribution
-    vi: phân bố theo bán kính
+    vi: phân bố xuyên tâm
   forms:
     en: [radial distributions]
   home: Q1/05-the-hydrogen-atom/05-how-large-is-it

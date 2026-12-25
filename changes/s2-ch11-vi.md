@@ -1,0 +1,1 @@
+- Added: Chapter 11 of S2, "The Long Journey", in Vietnamese, with the Vietnamese labels of 16 figures, and the term "water cycle" in the Vietnamese glossary.
