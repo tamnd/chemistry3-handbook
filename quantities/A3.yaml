@@ -132,3 +132,73 @@
   dim: 1
   unit: 1
   home: A3/12-sample-preparation
+- symbol: y_0
+  name: reading in the dark
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: q
+  name: yield of a detector, the share of the photons that it counts
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: N
+  name: photons in one second
+  dim: T^-1
+  unit: 1/s
+  home: A3/01-inside-the-box
+- symbol: i
+  name: electric current of a detector
+  dim: I
+  unit: A
+  home: A3/01-inside-the-box
+- symbol: n
+  name: number of bits of a converter
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: U
+  name: range of a converter
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A3/01-inside-the-box
+- symbol: \Delta U
+  name: step of a converter
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A3/01-inside-the-box
+- symbol: V
+  name: value in a picture, from 0 to 255
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: L
+  name: share of the largest amount of light that the file can show
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: w
+  name: white share of the width of a field with stripes
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: k
+  name: share of the light that printed ink gives back
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: s
+  name: share of light that a field with stripes sends, against the white field
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: \delta
+  name: length by which ink runs over an edge
+  dim: L
+  unit: m
+  home: A3/01-inside-the-box
+- symbol: p
+  name: length after which the stripes repeat
+  dim: L
+  unit: m
+  home: A3/01-inside-the-box
