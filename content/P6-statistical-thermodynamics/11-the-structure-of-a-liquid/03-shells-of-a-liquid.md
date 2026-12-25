@@ -58,7 +58,7 @@ The model at 100 K, simulated: the number of neighbours nearer than 0.535 nm, fo
 :::
 
 ::: figure fig:rdf-shells {fig=p6-11-shells-in-colour width=1 interactive=shells-in-colour}
-One atom of the model at 100 K with its first, its second and its third shell. On the web page you turn the picture and take shells away.
+One atom of the model at 100 K with its first, its second and its third shell (simulated). Of the second and the third shell you see only the atoms behind the red one, and the blue atoms before it are drawn as rings. On the web page you turn the picture and take shells away.
 :::
 
 ## Is the model any good? {#sec:rdf-model-test}
@@ -71,7 +71,7 @@ Liquid argon at 85 K. Points: measured. Line: the model, simulated with 500 atom
 
 *The shape is right.* The model has the same hills and valleys. Its first peak is 3.22 high, and the measured one 3.13. Up to 0.519 nm it has 12.4 neighbours, and argon has 12.1.
 
-*The place is not quite right.* The two first hills of the model stand at 0.376 and 0.716 nm. The measured ones are at 0.364 and 0.699 nm. So the atoms of the model are 2 to 3 % too large. A curve that was fitted to a gas has kept a small error, and the liquid shows it.
+*The place is a little wrong.* The two first hills of the model stand at 0.376 and 0.716 nm. The measured ones are at 0.364 and 0.699 nm. So the atoms of the model are 2 to 3 % too large. A curve that was fitted to a gas has kept a small error, and the liquid shows it.
 
 There was one more sign. The program begins with a crystal and lets it melt. When we began at 85 K, the crystal did *not* melt, and the curve kept the high hills of the crystal. We had to heat the model to 300 K first. Atoms that are a little too large have too little room at this density.
 

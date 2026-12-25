@@ -1576,13 +1576,13 @@
     vi: hàm phân bố cặp
   forms:
     en: [pair distribution functions]
-  home: P6/11-the-structure-of-a-liquid
+  home: P6/11-the-structure-of-a-liquid/01-rings-around-a-bead
   prerequisites: [pair-potential]
 - id: potential-of-mean-force
   term:
     en: potential of mean force
     vi: thế của lực trung bình
-  home: P6/11-the-structure-of-a-liquid
+  home: P6/11-the-structure-of-a-liquid/05-energy-and-hidden-forces
   prerequisites: [pair-distribution-function]
 - id: fluctuation
   term:

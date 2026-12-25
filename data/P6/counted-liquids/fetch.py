@@ -3,9 +3,9 @@
 
 usage:
   python fetch.py --check          check the numbers, with a second count in Python
-  python fetch.py --write FOLDER   write extract/ again from the outputs of count.c in FOLDER
+  python fetch.py --write FOLDER   write extract/ again from the outputs of raw/count.c in FOLDER
 
-The outputs, made with `cc -O2 -o count count.c -lm`:
+The outputs, made with `cc -O2 -o count raw/count.c -lm`:
   ./count atoms 50 25.0 1150 5000 20000                          > crystal.txt
   ./count atoms T RHO SEED 5000 40000                            > liquid-T.txt     (T, RHO and SEED in STATES, 100 to 140 K)
   ./count atoms 85 21.25 1185 5000 40000 5000                    > liquid-85.txt    (molten at 300 K first)

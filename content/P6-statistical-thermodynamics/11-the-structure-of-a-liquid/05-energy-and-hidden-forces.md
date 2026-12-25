@@ -66,13 +66,13 @@ $$ g(r) \to \mathrm{e}^{-u(r)/(kT)}. $$ {#eq:rdf-thin-gas}
 :::
 
 ::: derivation der:rdf-thin-gas (All the others go away) {lean="none: the limit of a ratio of two configurational integrals"}
-Hold two atoms at the distance $r$ and sum over the places of the $N - 2$ others. Every way has the factor $\mathrm{e}^{-u(r)/(kT)}$ of our pair. The rest is a sum in which the two atoms act on the others. In a large volume with few atoms nearly every way has all the others far off. So the rest is the same number for each $r$, and it goes out when we divide by the value for a far pair. What stays is the factor alone.
+Hold two atoms at the distance $r$ and sum over the places of the $N - 2$ others. Every way has the factor $\mathrm{e}^{-u(r)/(kT)}$ of our pair. The rest is a sum in which the two atoms act on the others. In a large volume with few atoms nearly every way has all the others far off. So the rest is the same number for each $r$, and it goes out when we divide by the value for a far pair. What stays is the factor of our pair.
 :::
 
 The model of the gas shows it (@fig:rdf-thin-gas). At 150 K and 0.2 atoms in 1 nm³ the highest value should be $\mathrm{e}^{118/150} = 2.20$, at 0.39 nm. The highest value of the model is 2.20 too. From 0.38 nm on no point is farther than 0.03 from the line.
 
 ::: figure fig:rdf-thin-gas {fig=p6-11-thin-gas-gives-the-pair width=0.9}
-Argon at 150 K, 0.2 atoms in 1 nm³, simulated (points), and the factor of the pair alone (line).
+Argon at 150 K, 0.2 atoms in 1 nm³, simulated (points), and the factor of a single pair (line).
 :::
 
 Do you see the bridge? Chapter 10 had $f(r) = \mathrm{e}^{-u(r)/(kT)} - 1$ under its sum. In a thin gas this is $g(r) - 1$. *The second virial coefficient is a sum over the structure of a gas.*
@@ -103,7 +103,7 @@ Argon at 85 K. The pair curve of Chapter 10, and $-T\ln g(r)$ from the measured 
 
 Where does the hill come from? From the others. Two atoms at 0.519 nm have a gap between them that is too small for a third atom. The crowd hits them from outside, and nobody hits them from the gap. So they are pushed together. This is the third rod of Section 2 once more.
 
-You can have such a push with no pull in the world. On the full line of Section 2 two rods touch 2.78 times as often as by chance. This is a valley of $\ln 2.78 = 1.02$ $kT$, made only by the other rods. In a tray it is easy to see (@fig:rdf-gap). *Between two large balls that are close there is a gap that the small ones cannot enter. They push from all other sides.* Cooks and painters know mixtures in which large grains come together in this way when small ones are added. P13 has more about it.
+You can have such a push with no pull in the world. On the full line of Section 2 two rods touch 2.78 times as often as by chance. This is a valley of $\ln 2.78 = 1.02$ $kT$, made only by the other rods. A tray shows it (@fig:rdf-gap). *Between two large balls that are close there is a gap that the small ones cannot enter. They push from all other sides.* Cooks and painters know mixtures in which large grains come together in this way when small ones are added. P13 has more about it.
 
 ::: figure fig:rdf-gap {fig=p6-11-gap-in-a-tray width=1}
 Two large balls among small ones, drawn. No ball pulls. The coloured room is closed to the middles of the small balls. When the two large ones meet, their closed rooms overlap, and the small balls get more room.

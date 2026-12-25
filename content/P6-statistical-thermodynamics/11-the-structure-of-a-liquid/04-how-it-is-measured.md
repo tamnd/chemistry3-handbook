@@ -4,7 +4,7 @@ title: How it is measured
 
 A counted model knows where each atom is. In a real cup nobody sees the atoms, and they change their places billions of times in a second. So how did the curve of water get into this book?
 
-By waves. S14 told you what X-rays do to a crystal: the waves from its layers are in step in a few directions only, and the plate gets spots (@def:brg-x-ray-diffraction). A liquid has no layers. Send the same rays through water, and the spots are gone. But the plate is not evenly grey. It has soft rings (@fig:rdf-screen).
+By waves. S14 told you what X-rays do to a crystal: the waves from its layers are in step in a few directions only, and the plate gets spots (@def:brg-x-ray-diffraction). A liquid has no layers. With the same rays and water the spots are gone. But the plate is not evenly grey. It has soft rings (@fig:rdf-screen).
 
 ::: figure fig:rdf-screen {fig=p6-11-rings-on-a-screen width=1}
 What arrives behind the sample. Left: a crystal gives points. Right: water at 20 °C gives soft rings; how dark they are follows the measured curve of [@benmorewater2019].

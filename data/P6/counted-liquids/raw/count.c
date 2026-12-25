@@ -1,7 +1,7 @@
 /* Atoms that move by the laws of mechanics in a box whose sides lead back into each other, and round beads in a tray that only may not
    overlap. Lengths in nm (atoms) or mm (beads), energy divided by k in K, time in ps. Nothing here is measured.
 
-   cc -O2 -o count count.c -lm
+   cc -O2 -o count raw/count.c -lm
    ./count atoms T RHO SEED START STEPS [HOT]   the shells (r, g), the energy of an atom from the pairs, and the places at the end.
                                           The atoms begin as a crystal. With HOT, the first HOT steps are at 300 K, so that it melts.
    ./count beads N SIDE WALLS SEED START ROUNDS EVERY SHOW   the rings (r, g), and SHOW of the pictures  */

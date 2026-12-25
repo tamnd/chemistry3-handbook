@@ -28,7 +28,7 @@ readout:
     digits: 2
 say:
   empty:
-    en: "Nobody is here. Two beads that are 6 mm wide cannot have their middles so near."
+    en: "No bead is here. Two beads that are 6 mm wide cannot have their middles so near."
     vi: "Không có hạt nào ở đây. Hai hạt rộng 6 mm không thể có tâm gần nhau như vậy."
   near:
     en: "The ring of the nearest neighbours. One bead tells you little. Ask 88 of them."

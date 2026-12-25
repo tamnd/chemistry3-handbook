@@ -57,7 +57,7 @@ title: Solutions
 ::: solution exr:rdf-which-picture
 *(a)* The nearly flat curve belongs to the tray with few beads, and the one with high, sharp hills to the full tray. The one between belongs to the middle tray.
 
-*(b)* In the thin tray it knows nothing. In the middle tray it knows a little: the ratio at 18 mm is still not quite one. In the full tray it knows much, for there is a hill at three diameters.
+*(b)* In the thin tray it knows nothing. In the middle tray it knows a little: the ratio at 18 mm is still a little under one. In the full tray it knows much, for there is a hill at three diameters.
 
 *(c)* Your crystal has sharp lines at fixed distances. Your liquid has one high hill, a valley and weaker hills. Your gas has zero up to the size of a ball, and one after it (with a low hill, if the balls pull).
 :::
@@ -65,7 +65,7 @@ title: Solutions
 ::: solution exr:rdf-far-ring
 *(a)* The area is $\pi\,(32^2 - 30^2) = 390$ mm². Times 0.0139 it is 5.4 beads.
 
-*(b)* Far away the ratio is one. Chance alone gives the count.
+*(b)* Far away the ratio is one. Only chance gives the count.
 
 *(c)* The far ring has more room. For equal room the near one has more: $2/1.22 = 1.6$ against $5/5.4 = 0.9$. A count without a division says nothing about what beads do.
 :::
