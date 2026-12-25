@@ -84,12 +84,12 @@ def ready(c):
             for u in (-0.25, 0.25):
                 dot(c, (x + u, y - 0.08), WATER_HUE, 0.12, True)
         else:
-            pts = [(x - 1.2, y + 0.45), (x - 0.42, y - 0.3), (x + 0.42, y + 0.3), (x + 1.2, y - 0.4)]
-            c.path([pts[0], (x - 0.85, y - 0.2), pts[1], (x, y - 0.25), (x + 0.05, y + 0.2), pts[2], (x + 0.95, y + 0.25), pts[3]], color=ENN, width=1.7, smooth=True)
+            pts = [(x - 1.0, y + 0.45), (x - 0.42, y - 0.3), (x + 0.42, y + 0.3), (x + 1.0, y - 0.4)]
+            c.path([pts[0], (x - 0.78, y - 0.2), pts[1], (x, y - 0.25), (x + 0.05, y + 0.2), pts[2], (x + 0.82, y + 0.25), pts[3]], color=ENN, width=1.7, smooth=True)
             for k, p in enumerate(pts):
                 dot(c, p, ENN, 0.17)
                 s = 1 if k in (0, 2) else -1
-                dot(c, (p[0] + 0.32, p[1] + 0.32 * s), WATER_HUE, 0.12, True)
+                dot(c, (p[0] + 0.3, p[1] + 0.32 * s), WATER_HUE, 0.12, True)
                 dot(c, (p[0] - 0.3, p[1] + 0.36 * s), WATER_HUE, 0.12, True)
         four(c, 6.7, y - 0.08, 0.72, ring)
         four(c, 11.65, y - 0.08, 0.72, ring, "Ni")
@@ -216,7 +216,7 @@ def pairs(c):
             hues = [ENN, ACID, ENN, ACID]
             flat(c, l, y, 0.95, hues, seats=4, turn=45, word="M", hub=0.36, chains=((0, 1, ENN), (2, 3, ENN)), bulge=0.45)
             flat(c, r, y, 0.95, hues, seats=4, turn=45, word="M", hub=0.36, chains=((0, 1, ENN), (1, 2, ENN), (2, 3, ENN)), bulge=0.45)
-            words = ("2 glycinate", "one ligand, the same hands")
+            words = ("2 glycinate", "one ligand")
         else:
             for x, hue in ((l, "#15803D"), (r, WATER_HUE)):
                 flat(c, x, y, 0.95, [hue] + [WATER_HUE] * 5, word="M", hub=0.36, size=0.19)

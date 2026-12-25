@@ -89,7 +89,6 @@ def sheet(c):
     c.text((f.right, 0.2), STRUT + "kJ/mol", pos="left", gap=0)
 
 
-PAIRS = ((0, 2), (1, 3), (4, 5))
 ROWS = (("formula", r"$\mathrm{[Ni(en)_3]^{2+}}$"), ("neighbours and shape", "6, octahedron"), ("oxidation number", ""), ("d electrons, unpaired", ""),
         ("rings, atoms in each", ""), ("all three together", ""), ("one en stays", ""))
 
@@ -100,9 +99,13 @@ ROWS = (("formula", r"$\mathrm{[Ni(en)_3]^{2+}}$"), ("neighbours and shape", "6,
 def passport(c):
     page(c, FULL, 2.35)
     at = octahedron(c, 2.65, 3.0, "Ni", ["N"] * 6, s=1.45, r=0.34)
-    for i, j in PAIRS:
+    top, low = max(range(6), key=lambda k: at[k][1]), min(range(6), key=lambda k: at[k][1])
+    left = [k for k in range(6) if at[k][0] < 2.5]
+    right = sorted((k for k in range(6) if at[k][0] > 2.8), key=lambda k: at[k][1])
+    for i, j in ((top, right[1]), (low, right[0]), left):
         assert ACROSS[i] != j
-        c.path(bow(at[i], at[j], (2.65, 3.0), 0.42), color=ENN, width=1.8)
+        way = [p for p in bow(at[i], at[j], (2.65, 3.0), 0.6) if min(math.dist(p, at[i]), math.dist(p, at[j])) > 0.33]
+        c.path(way, color=ENN, width=1.8)
     brackets(c, 2.65, 3.0, r"2+", w=2.05, h=2.2)
     x, w, h, y = 5.9, 7.35, 0.72, 5.52
     c.rounded_rect(x, y - h * len(ROWS), x + w, y, 0.1, color=METAL, width=1.1, fill="white")
@@ -159,7 +162,7 @@ def ladder(c, answer):
         p = f.at(n, v)
         c.circle(p, 0.13, fill=hue, color=hue)
         c.label((p[0] + 0.22, p[1] - 0.05), str(v), pos="right", gap=0, size="footnotesize", tick=True, halo=True)
-        c.text((p[0], p[1] + 0.38), STRUT + words, gap=0, color=hue, halo=True)
+        c.text((p[0], p[1] + 0.5), STRUT + words, gap=0, color=hue, halo=True)
     x = f.x(3)
     if answer:
         c.rounded_rect(x - 0.3, f.y(10), x + 0.3, f.y(12), 0.03, fill=tint(ENN, 0.5), color=ENN, width=1.2)

@@ -45,7 +45,7 @@ Two costs that a chain has and a ring has not, or has in a smaller measure: it m
 Others measured other metals and other rings, and found something else. Paoletti and his group found that the freedom *helps* the ring in every case, because the chain can fold in many ways and must give them all up, and the ring has given them up long ago. They called such a ring *preorientated*. Kodama and Kimura found that closing the ring changed the heat little and the freedom more [@bhavan1989].
 
 ::: figure fig:che-heat-of-ring {fig=i2-11-heat-of-the-ring width=1}
-Two pairs of chain and ring, each with four nitrogen atoms. On nickel the ring wins by heat [@everyscience2026]. On copper the ring wins by freedom, and the heat works against it. The numbers come from a teaching page that does not name its source.
+Two pairs of chain and ring, each with four nitrogen atoms. On nickel the ring wins by heat [@everyscience2026]. On copper the ring wins by freedom, and the heat works against it. The numbers come from a teaching page that does not name its source, and the four numbers for the ring on nickel fit together only to one power of ten.
 :::
 
 Who was right? Both, for their own pair. A teaching page has one pair on nickel and one on copper side by side, and they point in opposite directions [@everyscience2026]. The ring is better in both, and for different reasons. The rule is not "it is the heat" and not "it is the freedom". The rule is: *the ring has paid a part of the price before the metal came.* Which part, heat or freedom, hangs on the ring, on the metal and on the water.
@@ -102,7 +102,7 @@ Sodium in water, with a ring and with a cage that have five oxygen atoms each. T
 
 *In kJ/mol.* $-5.708 \times 4.82 = -27.5$.
 
-*What we do not know.* We found no heat for this cage that we could read freely. So we cannot say whether this is heat or freedom, and we do not guess. The cage also has two hands more than the crown, so a part of the gain is simply more hands.
+*What we do not know.* We found no heat for this cage that we could read freely. So we cannot say whether this is heat or freedom, and we do not guess. The cage also has two hands more than the crown, so a part of the gain comes from the hands.
 :::
 
 And the cage is choosy. The same cage holds calcium with 6.95 and magnesium with less than 2 [@duenas2023]. The two ions have the same charge. Here the size does count, because a cage cannot give way: the ion cannot sit above the hole when the hole has a lid.

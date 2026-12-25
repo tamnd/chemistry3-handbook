@@ -42,8 +42,8 @@ say:
     en: "Six molecules with one hand each. The shape is ideal, the distance is measured."
     vi: "Sáu phân tử, mỗi phân tử một bàn tay. Hình là lý tưởng, khoảng cách là số đo."
   pairs:
-    en: "Three molecules with two hands each. The chain pulls its two hands a little together."
-    vi: "Ba phân tử, mỗi phân tử hai bàn tay. Chuỗi kéo hai bàn tay của nó lại gần nhau một chút."
+    en: "Three molecules with two hands each. The chain pulls its two hands a little together. Hydrogens are left out."
+    vi: "Ba phân tử, mỗi phân tử hai bàn tay. Chuỗi kéo hai bàn tay của nó lại gần nhau một chút. Các hydro không được vẽ."
 # By another way: the angle from the scalar product of the two bonds at nickel.
 checks:
   - in: {ion: 1}
