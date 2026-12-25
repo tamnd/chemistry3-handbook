@@ -55,7 +55,7 @@ E1 on the map. The cation is stable enough, for example a tertiary one in a pola
 E1cB on the map. The carbanion is stable enough, for example beside a C=O group, and the leaving group is a poor one. The road goes right first, and then up. Model heights.
 :::
 
-You know the first road from Volume O1 (@def:eli-e1). The second one is common when a C=O group stands beside the C-H bond, for this group helps to carry the charge. The carbanion is then an enolate. When an aldol loses water in base, the reaction takes this road.
+You know the first road from Volume O1 (@def:eli-e1). The second one is common when a C=O group stands beside the C-H bond, for this group helps to carry the charge. The carbanion is then an enolate. In Volume O2 an aldol lost water in base, first H and then hydroxide (@fig:ald-water-leaves). That is this road.
 
 > **A map is not a film.** The road shows which arrangements the molecule goes through and how high they lie. It does not say when it is where. Both axes are *how far*, and neither of them is time.
 
