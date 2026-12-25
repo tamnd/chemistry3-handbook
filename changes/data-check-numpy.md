@@ -1,0 +1,1 @@
+- Fixed: The check of the data folder `P6/small-grids` runs without numpy, so the tests of a release can run it.
