@@ -22,7 +22,7 @@ def three(c):
         c.segment((11.4 + r, 5.95), (11.4 + r, 6.75), color=STEEL, width=1.6)
         for y in (6.3, 6.55):
             c.circle((11.4 + 1.5 * r, y), 0.09, n=20, fill="#B45309", color="#B45309")
-    c.path([(11.1, 6.3), (11.0, 6.7), (11.15, 7.1), (11.4, 7.6), (11.65, 7.1), (11.8, 6.7), (11.7, 6.3)], closed=True, smooth=True, fill="#F0ABFC", color="#86198F", width=1.0)
+    c.path([(11.1, 6.3), (11.0, 6.7), (11.15, 7.1), (11.4, 7.6), (11.65, 7.1), (11.8, 6.7), (11.7, 6.3), (11.1, 6.3)], closed=True, smooth=True, fill="#F0ABFC", color="#86198F", width=1.0)
     grid(c, 0.2, 5.7, w, [("", "flame and lamp", "furnace and lamp", "plasma"),
                           ("good for", ["one metal", "in many waters"], ["a drop with", "little metal in it"], ["many metals", "in one run"]),
                           ("it reads", "what is absorbed", "what is absorbed", "what glows"),

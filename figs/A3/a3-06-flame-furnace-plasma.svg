@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a3-06-flame-furnace-plasma from figs/A3/a3-06-flame-furnace-plasma.py, function places; fig:flm-hot-places -->
-<metadata id="m3-figure">{"name": "a3-06-flame-furnace-plasma", "source": "figs/A3/a3-06-flame-furnace-plasma.py", "function": "places", "labels": ["fig:flm-hot-places"], "sha256": "de59a78066f0e55364d0f6559abdd44fdaf3866f563f910b77fc4d52c014b3d5", "kind": "graph", "alt": "Five bars on a scale from 0 to 11,000 kelvin. The three flames lie between 1,970 and 3,070 kelvin, the furnace between 2,270 and 3,270, and the plasma between 6,000 and 8,000, with a mark at 10,000 for its foot. Two lines show the melting point of iron and the surface of the sun."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-flame-furnace-plasma", "source": "figs/A3/a3-06-flame-furnace-plasma.py", "function": "places", "labels": ["fig:flm-hot-places"], "sha256": "1e6531a2889446c220faf9e23dd52f29d8ef267eac22003a817c3d3b7d06b68a", "kind": "graph", "alt": "Five bars on a scale from 0 to 11,000 kelvin. The three flames lie between 1,970 and 3,070 kelvin, the furnace between 2,270 and 3,270, and the plasma between 6,000 and 8,000, with a mark at 10,000 for its foot. Two lines show the melting point of iron and the surface of the sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

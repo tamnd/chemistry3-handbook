@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a3-06-two-lines-on-one-place from figs/A3/a3-06-two-lines-on-one-place.py, function two; fig:flm-one-place-fig -->
-<metadata id="m3-figure">{"name": "a3-06-two-lines-on-one-place", "source": "figs/A3/a3-06-two-lines-on-one-place.py", "function": "two", "labels": ["fig:flm-one-place-fig"], "sha256": "73e43c5232116cf4dc8175ed2b1239e4135a79b00703503d725fedcc9ada7e17", "kind": "spectrum", "alt": "On the left a graph around the line of zinc. The line of copper lies 3 picometres beside it, and both stand in the band of the slit, 35 picometres wide. Their sum is one single peak. On the right two bars: at 213.856 nanometres zinc and copper together give 1.8, at 206.200 nanometres zinc gives 1."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-two-lines-on-one-place", "source": "figs/A3/a3-06-two-lines-on-one-place.py", "function": "two", "labels": ["fig:flm-one-place-fig"], "sha256": "c43b3b612585f3df1e860c17224598e1e0e43b9997a3cd95eec8ce9f6f8a3429", "kind": "spectrum", "alt": "On the left a graph around the line of zinc. The line of copper lies 3 picometres beside it, and both stand in the band of the slit, 35 picometres wide. Their sum is one single peak. On the right two bars: at 213.856 nanometres zinc and copper together give 1.8, at 206.200 nanometres zinc gives 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

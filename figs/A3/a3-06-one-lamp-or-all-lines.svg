@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.94pt" height="115.27pt" viewBox="0 0 358.94 115.27">
 <!-- figure a3-06-one-lamp-or-all-lines from figs/A3/a3-06-one-lamp-or-all-lines.py, function which; fig:flm-which -->
-<metadata id="m3-figure">{"name": "a3-06-one-lamp-or-all-lines", "source": "figs/A3/a3-06-one-lamp-or-all-lines.py", "function": "which", "labels": ["fig:flm-which"], "sha256": "c18a74da59680027ce4978cfc97cac5d96390abb3c8634cfe4de313569a5af24", "kind": "drawing", "alt": "A table with the columns flame, furnace and plasma. Each run asks one metal in the flame and in the furnace, and many in the plasma. The flame and the plasma need millilitres of the sample, the furnace a drop. The flame gives 250 to 350 readings in an hour, the furnace 20 to 30, the plasma up to 3,000 with many detectors."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-one-lamp-or-all-lines", "source": "figs/A3/a3-06-one-lamp-or-all-lines.py", "function": "which", "labels": ["fig:flm-which"], "sha256": "2dc4661f0892f8f8c78975c88f659aadccf65e95f2b86837319e4dd7323c079b", "kind": "drawing", "alt": "A table with the columns flame, furnace and plasma. Each run asks one metal in the flame and in the furnace, and many in the plasma. The flame and the plasma need millilitres of the sample, the furnace a drop. The flame gives 250 to 350 readings in an hour, the furnace 20 to 30, the plasma up to 3,000 with many detectors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

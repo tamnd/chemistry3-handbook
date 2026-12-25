@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure a3-06-x-rays-see-the-skin from figs/A3/a3-06-x-rays-see-the-skin.py, function skin; fig:flm-skin -->
-<metadata id="m3-figure">{"name": "a3-06-x-rays-see-the-skin", "source": "figs/A3/a3-06-x-rays-see-the-skin.py", "function": "skin", "labels": ["fig:flm-skin"], "sha256": "c1f09ce63715a975b024e8d0de12782a9dd2e0c0285970d3b87d7de845a6513e", "kind": "drawing", "alt": "Three layers on top of each other: a thin layer of copper with nickel, a thick core of nickel and again a thin layer of copper with nickel. An X-ray from an atom in the upper layer comes out. An X-ray from an atom in the core ends inside the metal."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-x-rays-see-the-skin", "source": "figs/A3/a3-06-x-rays-see-the-skin.py", "function": "skin", "labels": ["fig:flm-skin"], "sha256": "dcc664e1569cf54b040a91a5699f3544d8bf05af5381a926852821937cfc6692", "kind": "drawing", "alt": "Three layers on top of each other: a thin layer of copper with nickel, a thick core of nickel and again a thin layer of copper with nickel. An X-ray from an atom in the upper layer comes out. An X-ray from an atom in the core ends inside the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

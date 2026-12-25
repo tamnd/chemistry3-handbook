@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure a3-06-plasma-by-height from figs/A3/a3-06-plasma-by-height.py, function height; fig:flm-height -->
-<metadata id="m3-figure">{"name": "a3-06-plasma-by-height", "source": "figs/A3/a3-06-plasma-by-height.py", "function": "height", "labels": ["fig:flm-height"], "sha256": "8b1ed9468c23fe407430be5c1105acd50f0f2da52475c251476b0172551b2316", "kind": "graph", "alt": "Temperature against the height over the coil. A point at the foot stands at 10,000 kelvin. A box from 15 to 20 millimetres and from 6,000 to 8,000 kelvin shows where the instrument looks. A dashed curve that falls from the point through the box is a sketch."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-plasma-by-height", "source": "figs/A3/a3-06-plasma-by-height.py", "function": "height", "labels": ["fig:flm-height"], "sha256": "b962577bb389c97d189b5ba33ebd6d85ab779728d7d69b80ebf3a868ce4bef83", "kind": "graph", "alt": "Temperature against the height over the coil. A point at the foot stands at 10,000 kelvin. A box from 15 to 20 millimetres and from 6,000 to 8,000 kelvin shows where the instrument looks. A dashed curve that falls from the point through the box is a sketch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,69 +227,69 @@
 <use xlink:href="#glyph-1-0" x="82.997" y="42.642"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="212.336" y="64.546"/>
-<use xlink:href="#glyph-1-1" x="215.165" y="64.546"/>
-<use xlink:href="#glyph-1-2" x="219.981" y="64.546"/>
+<use xlink:href="#glyph-1-0" x="212.336" y="57.244"/>
+<use xlink:href="#glyph-1-1" x="215.165" y="57.244"/>
+<use xlink:href="#glyph-1-2" x="219.981" y="57.244"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-5" x="226.22" y="64.546"/>
-<use xlink:href="#glyph-1-6" x="228.646" y="64.546"/>
-<use xlink:href="#glyph-1-7" x="233.498" y="64.546"/>
-<use xlink:href="#glyph-1-0" x="236.989" y="64.546"/>
-<use xlink:href="#glyph-1-8" x="239.818" y="64.546"/>
-<use xlink:href="#glyph-1-9" x="243.148" y="64.546"/>
-<use xlink:href="#glyph-1-10" x="247.901" y="64.546"/>
-<use xlink:href="#glyph-1-2" x="254.973" y="64.546"/>
-<use xlink:href="#glyph-1-6" x="258.974" y="64.546"/>
-<use xlink:href="#glyph-1-0" x="263.826" y="64.546"/>
+<use xlink:href="#glyph-1-5" x="226.22" y="57.244"/>
+<use xlink:href="#glyph-1-6" x="228.646" y="57.244"/>
+<use xlink:href="#glyph-1-7" x="233.498" y="57.244"/>
+<use xlink:href="#glyph-1-0" x="236.989" y="57.244"/>
+<use xlink:href="#glyph-1-8" x="239.818" y="57.244"/>
+<use xlink:href="#glyph-1-9" x="243.148" y="57.244"/>
+<use xlink:href="#glyph-1-10" x="247.901" y="57.244"/>
+<use xlink:href="#glyph-1-2" x="254.973" y="57.244"/>
+<use xlink:href="#glyph-1-6" x="258.974" y="57.244"/>
+<use xlink:href="#glyph-1-0" x="263.826" y="57.244"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-11" x="212.336" y="75.894"/>
-<use xlink:href="#glyph-1-4" x="214.7" y="75.894"/>
+<use xlink:href="#glyph-1-11" x="212.336" y="68.593"/>
+<use xlink:href="#glyph-1-4" x="214.7" y="68.593"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-4" x="219.274" y="75.894"/>
-<use xlink:href="#glyph-1-12" x="223.785" y="75.894"/>
-<use xlink:href="#glyph-1-7" x="228.369" y="75.894"/>
+<use xlink:href="#glyph-1-4" x="219.274" y="68.593"/>
+<use xlink:href="#glyph-1-12" x="223.785" y="68.593"/>
+<use xlink:href="#glyph-1-7" x="228.369" y="68.593"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-1" x="234.098" y="75.894"/>
-<use xlink:href="#glyph-1-2" x="238.914" y="75.894"/>
-<use xlink:href="#glyph-1-8" x="242.915" y="75.894"/>
+<use xlink:href="#glyph-1-1" x="234.098" y="68.593"/>
+<use xlink:href="#glyph-1-2" x="238.914" y="68.593"/>
+<use xlink:href="#glyph-1-8" x="242.915" y="68.593"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-2" x="246.182" y="75.894"/>
+<use xlink:href="#glyph-1-2" x="246.182" y="68.593"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="74.374" y="82.658"/>
-<use xlink:href="#glyph-1-1" x="77.202" y="82.658"/>
-<use xlink:href="#glyph-1-2" x="82.018" y="82.658"/>
+<use xlink:href="#glyph-1-0" x="74.374" y="78.866"/>
+<use xlink:href="#glyph-1-1" x="77.202" y="78.866"/>
+<use xlink:href="#glyph-1-2" x="82.018" y="78.866"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-13" x="88.258" y="82.658"/>
-<use xlink:href="#glyph-1-9" x="92.089" y="82.658"/>
-<use xlink:href="#glyph-1-8" x="96.842" y="82.658"/>
+<use xlink:href="#glyph-1-13" x="88.258" y="78.866"/>
+<use xlink:href="#glyph-1-9" x="92.089" y="78.866"/>
+<use xlink:href="#glyph-1-8" x="96.842" y="78.866"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-14" x="100.306" y="82.658"/>
+<use xlink:href="#glyph-1-14" x="100.306" y="78.866"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-2" x="104.693" y="82.658"/>
+<use xlink:href="#glyph-1-2" x="104.693" y="78.866"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-5" x="110.923" y="82.658"/>
-<use xlink:href="#glyph-1-7" x="113.349" y="82.658"/>
+<use xlink:href="#glyph-1-5" x="110.923" y="78.866"/>
+<use xlink:href="#glyph-1-7" x="113.349" y="78.866"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-15" x="74.374" y="94.006"/>
+<use xlink:href="#glyph-1-15" x="74.374" y="90.214"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-7" x="80.702" y="94.006"/>
-<use xlink:href="#glyph-1-12" x="84.194" y="94.006"/>
-<use xlink:href="#glyph-1-2" x="88.777" y="94.006"/>
-<use xlink:href="#glyph-1-0" x="92.778" y="94.006"/>
-<use xlink:href="#glyph-1-13" x="95.607" y="94.006"/>
-<use xlink:href="#glyph-1-1" x="99.438" y="94.006"/>
+<use xlink:href="#glyph-1-7" x="80.702" y="90.214"/>
+<use xlink:href="#glyph-1-12" x="84.194" y="90.214"/>
+<use xlink:href="#glyph-1-2" x="88.777" y="90.214"/>
+<use xlink:href="#glyph-1-0" x="92.778" y="90.214"/>
+<use xlink:href="#glyph-1-13" x="95.607" y="90.214"/>
+<use xlink:href="#glyph-1-1" x="99.438" y="90.214"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-1" x="121.504" y="182.161"/>

@@ -15,7 +15,7 @@ X = 4.6
 def torch(c):
     page(c, WIDE, H)
     side = [(0.25, 4.05), (1.05, 4.0), (1.3, 4.7), (1.15, 5.6), (0.7, 6.8), (0.25, 8.0)]
-    c.path([(X + a, b) for a, b in side] + [(X - a, b) for a, b in reversed(side)], closed=True, smooth=True, fill=tint("#86198F", 0.75), color="#86198F", width=1.0)
+    c.path([(X + a, b) for a, b in side] + [(X - a, b) for a, b in reversed(side)] + [(X + side[0][0], side[0][1])], closed=True, smooth=True, fill=tint("#86198F", 0.75), color="#86198F", width=1.0)
     c.path([(X + 0.55 * a, 4.3 + 0.62 * (b - 4.05)) for a, b in side] + [(X - 0.55 * a, 4.3 + 0.62 * (b - 4.05)) for a, b in reversed(side)], closed=True, smooth=True, fill=tint("#86198F", 0.92), color=None)
     for r, top in ((1.6, 5.4), (1.15, 3.55), (0.22, 3.35)):
         for s in (-1, 1):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure a3-06-second-line-test from figs/A3/a3-06-second-line-test.py, function pairs; fig:flm-second -->
-<metadata id="m3-figure">{"name": "a3-06-second-line-test", "source": "figs/A3/a3-06-second-line-test.py", "function": "pairs", "labels": ["fig:flm-second"], "sha256": "a5fe9f266cfc3153029264ea7e11c604a7997e390d30a284a3d7c0853823e8ae", "kind": "graph", "alt": "Two pairs of bars for the amount of zinc in milligrams in a litre. Water P gives 0.52 at 213.856 nanometres and 0.50 at 206.200 nanometres. Water Q gives 0.19 and 0.11, and the part of the first bar that is higher than the second is hatched."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-second-line-test", "source": "figs/A3/a3-06-second-line-test.py", "function": "pairs", "labels": ["fig:flm-second"], "sha256": "7e81598c48d7e42a3d9263a14fa26feac5ff64b96e3a82c9a58035006b3b086e", "kind": "graph", "alt": "Two pairs of bars for the amount of zinc in milligrams in a litre. Water P gives 0.52 at 213.856 nanometres and 0.50 at 206.200 nanometres. Water Q gives 0.19 and 0.11, and the part of the first bar that is higher than the second is hatched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

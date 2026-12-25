@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure a3-06-coin-under-x-rays from figs/A3/a3-06-coin-under-x-rays.py, function coin; fig:flm-coin-fig -->
-<metadata id="m3-figure">{"name": "a3-06-coin-under-x-rays", "source": "figs/A3/a3-06-coin-under-x-rays.py", "function": "coin", "labels": ["fig:flm-coin-fig"], "sha256": "8aab1499d8e4c7f5de658499c3c7b84adfa2b68892e37f8654ea8112997ac4f6", "kind": "spectrum", "alt": "Counts against the energy from 7.0 to 8.5 kiloelectronvolts. A small peak stands at 7.44 for nickel and a peak three times as high at 8.00 for copper. They do not touch each other."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-coin-under-x-rays", "source": "figs/A3/a3-06-coin-under-x-rays.py", "function": "coin", "labels": ["fig:flm-coin-fig"], "sha256": "a1181b78ebe166a453687d19b1566c95873b7428db73fc2dd652bcf8ef698a95", "kind": "spectrum", "alt": "Counts against the energy from 7.0 to 8.5 kiloelectronvolts. A small peak stands at 7.44 for nickel and a peak three times as high at 8.00 for copper. They do not touch each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

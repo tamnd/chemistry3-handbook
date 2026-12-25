@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure a3-06-boltzmann-in-a-flame from figs/A3/a3-06-boltzmann-in-a-flame.py, function levels; fig:flm-levels -->
-<metadata id="m3-figure">{"name": "a3-06-boltzmann-in-a-flame", "source": "figs/A3/a3-06-boltzmann-in-a-flame.py", "function": "levels", "labels": ["fig:flm-levels"], "sha256": "a72644bceb1a9559861f8cbe0d1f03ac07aba27f3dd57565474d964a821295ae", "kind": "energy-profile", "alt": "Two levels with an arrow of 2.10 electronvolts between them. On the lower one lie one hundred points, each for one hundred atoms. Over the upper one there are one or two single atoms."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-boltzmann-in-a-flame", "source": "figs/A3/a3-06-boltzmann-in-a-flame.py", "function": "levels", "labels": ["fig:flm-levels"], "sha256": "8024400cd044f2636756721fde9733a73544c34dcee0ce3188b2ca1733d8a878", "kind": "energy-profile", "alt": "Two levels with an arrow of 2.10 electronvolts between them. On the lower one lie one hundred points, each for one hundred atoms. Over the upper one there are one or two single atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

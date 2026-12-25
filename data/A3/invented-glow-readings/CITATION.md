@@ -8,4 +8,4 @@ Nine solutions for the page to read `lab:flm-sodium-in-water` in Chapter 6 of A3
 
 ## Uncertainty
 
-The readings are rounded to whole numbers and have no scatter. A real instrument trembles, and its curve has another shape and must be drawn from its own standards. The bend stands for the light that sodium takes back on its way out of the flame; the formula is not a law.
+The readings are rounded to whole numbers and have no scatter. A real instrument trembles, and its curve has another shape and must be drawn from its own standards. The bend stands for the light that sodium takes back on its way out of the flame; the formula is not a law. The idea of the bend is from David Harvey, *Analytical Chemistry 2.1*, Section 10.7, <https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/10%3A_Spectroscopic_Methods/10.07%3A_Atomic_Emission_Spectroscopy>, read on 2026-12-24 (`harveyac21emission` in `refs/`). No number is from that page.

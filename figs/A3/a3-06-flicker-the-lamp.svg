@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a3-06-flicker-the-lamp from figs/A3/a3-06-flicker-the-lamp.py, function flicker; fig:flm-flicker -->
-<metadata id="m3-figure">{"name": "a3-06-flicker-the-lamp", "source": "figs/A3/a3-06-flicker-the-lamp.py", "function": "flicker", "labels": ["fig:flm-flicker"], "sha256": "a6c9aa10dbdf56ba42b59c0be7554e0252913f7c2769161548c22991b6820576", "kind": "graph", "alt": "The reading of the detector against the time, in steps. With the blank in the flame it jumps between 12 and 112, and with the sample between 12 and 62. The part from 0 to 12 is the glow of the flame and is there the whole time."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-flicker-the-lamp", "source": "figs/A3/a3-06-flicker-the-lamp.py", "function": "flicker", "labels": ["fig:flm-flicker"], "sha256": "f6a4af209a4338b70ead3807b69e3916fe8582c1c76d995933042fbdd9726d4d", "kind": "graph", "alt": "The reading of the detector against the time, in steps. With the blank in the flame it jumps between 12 and 112, and with the sample between 12 and 62. The part from 0 to 12 is the glow of the flame and is there the whole time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -297,10 +297,10 @@
 <use xlink:href="#glyph-1-18" x="89.665" y="12.789"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-8" x="316.511" y="156.755"/>
-<use xlink:href="#glyph-1-7" x="319.336" y="156.755"/>
-<use xlink:href="#glyph-1-12" x="321.758" y="156.755"/>
-<use xlink:href="#glyph-1-10" x="328.821" y="156.755"/>
+<use xlink:href="#glyph-1-8" x="316.511" y="164.809"/>
+<use xlink:href="#glyph-1-7" x="319.336" y="164.809"/>
+<use xlink:href="#glyph-1-12" x="321.758" y="164.809"/>
+<use xlink:href="#glyph-1-10" x="328.821" y="164.809"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-12" x="345.847" y="12.789"/>

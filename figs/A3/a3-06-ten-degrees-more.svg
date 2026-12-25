@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="176.47pt" viewBox="0 0 302.5 176.47">
 <!-- figure a3-06-ten-degrees-more from figs/A3/a3-06-ten-degrees-more.py, function bars; fig:flm-ten-more -->
-<metadata id="m3-figure">{"name": "a3-06-ten-degrees-more", "source": "figs/A3/a3-06-ten-degrees-more.py", "function": "bars", "labels": ["fig:flm-ten-more"], "sha256": "f136cd6a46720b96cf3b68990f4865fbfdd0a8bffa58fa4fb7791e70bcea7629", "kind": "graph", "alt": "Two bars. The atoms that glow become 4 percent more. The atoms that can absorb become 0.0007 percent fewer, and this bar is only a line on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-ten-degrees-more", "source": "figs/A3/a3-06-ten-degrees-more.py", "function": "bars", "labels": ["fig:flm-ten-more"], "sha256": "468c08bb64c8da4aac7d8916d0714bed3dedea468f4867edbfa80a7d89d146c2", "kind": "graph", "alt": "Two bars. The atoms that glow become 4 percent more. The atoms that can absorb become 0.0007 percent fewer, and this bar is only a line on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -157,38 +157,36 @@
 <use xlink:href="#glyph-1-2" x="132.76" y="43.933"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="194.1" y="119.082"/>
-<use xlink:href="#glyph-1-10" x="198.257" y="119.082"/>
-<use xlink:href="#glyph-1-9" x="200.224" y="119.082"/>
-<use xlink:href="#glyph-1-9" x="204.381" y="119.082"/>
-<use xlink:href="#glyph-1-9" x="208.538" y="119.082"/>
-<use xlink:href="#glyph-1-11" x="212.695" y="119.082"/>
+<use xlink:href="#glyph-1-9" x="182.667" y="108.314"/>
+<use xlink:href="#glyph-1-10" x="186.823" y="108.314"/>
+<use xlink:href="#glyph-1-9" x="188.79" y="108.314"/>
+<use xlink:href="#glyph-1-9" x="192.947" y="108.314"/>
+<use xlink:href="#glyph-1-9" x="197.104" y="108.314"/>
+<use xlink:href="#glyph-1-11" x="201.261" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="219.086" y="119.082"/>
+<use xlink:href="#glyph-1-1" x="207.653" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="223.789" y="119.082"/>
-<use xlink:href="#glyph-1-3" x="227.785" y="119.082"/>
+<use xlink:href="#glyph-1-2" x="212.355" y="108.314"/>
+<use xlink:href="#glyph-1-3" x="216.351" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-4" x="231.047" y="119.082"/>
-<use xlink:href="#glyph-1-2" x="234.874" y="119.082"/>
-<use xlink:href="#glyph-1-5" x="238.87" y="119.082"/>
-<use xlink:href="#glyph-1-6" x="243.715" y="119.082"/>
+<use xlink:href="#glyph-1-4" x="219.614" y="108.314"/>
+<use xlink:href="#glyph-1-2" x="223.44" y="108.314"/>
+<use xlink:href="#glyph-1-5" x="227.436" y="108.314"/>
+<use xlink:href="#glyph-1-6" x="232.281" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-12" x="210" y="130.386"/>
-<use xlink:href="#glyph-1-2" x="212.771" y="130.386"/>
+<use xlink:href="#glyph-1-12" x="237.332" y="108.314"/>
+<use xlink:href="#glyph-1-2" x="240.103" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-13" x="216.713" y="130.386"/>
+<use xlink:href="#glyph-1-13" x="244.045" y="108.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="223.319" y="130.386"/>
-</g>
-<g fill="#1d4ed8">
-<use xlink:href="#glyph-1-3" x="227.306" y="130.386"/>
+<use xlink:href="#glyph-1-2" x="250.652" y="108.314"/>
+<use xlink:href="#glyph-1-3" x="254.648" y="108.314"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-14" x="79.838" y="155.398"/>

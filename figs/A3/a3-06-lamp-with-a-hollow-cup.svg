@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-06-lamp-with-a-hollow-cup from figs/A3/a3-06-lamp-with-a-hollow-cup.py, function lamp; fig:flm-lamp -->
-<metadata id="m3-figure">{"name": "a3-06-lamp-with-a-hollow-cup", "source": "figs/A3/a3-06-lamp-with-a-hollow-cup.py", "function": "lamp", "labels": ["fig:flm-lamp"], "sha256": "b785c18b0606ea498043d91077ecad643c52ed5a919d7787965adbe7845c8db6", "kind": "apparatus", "alt": "On the left a glass bulb with a window. In it stand a small cup of metal, marked with a minus, and a rod marked with a plus. Light leaves through the window. On the right the cup is drawn larger in three moments: an ion of the noble gas flies to the wall, an atom of the metal leaves the wall, and this atom shines."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-lamp-with-a-hollow-cup", "source": "figs/A3/a3-06-lamp-with-a-hollow-cup.py", "function": "lamp", "labels": ["fig:flm-lamp"], "sha256": "d0c6ac977c89880c199c3219e5a37d151fdab3ac35f74ca45c3652898727cafd", "kind": "apparatus", "alt": "On the left a glass bulb with a window. In it stand a small cup of metal, marked with a minus, and a rod marked with a plus. Light leaves through the window. On the right the cup is drawn larger in three moments: an ion of the noble gas flies to the wall, an atom of the metal leaves the wall, and this atom shines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

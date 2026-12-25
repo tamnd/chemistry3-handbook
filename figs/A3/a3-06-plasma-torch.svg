@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.29pt" height="241.27pt" viewBox="0 0 300.29 241.27">
 <!-- figure a3-06-plasma-torch from figs/A3/a3-06-plasma-torch.py, function torch; fig:flm-torch-fig -->
-<metadata id="m3-figure">{"name": "a3-06-plasma-torch", "source": "figs/A3/a3-06-plasma-torch.py", "function": "torch", "labels": ["fig:flm-torch-fig"], "sha256": "2e7282ff1a3c69dc5969e1d52ad6a4bc21f6f0a760ce17d416a529c8ed173e2e", "kind": "apparatus", "alt": "Three tubes inside each other, cut open and open at the top. The turns of a coil lie on both sides of the outer tube near its end. A bright plasma stands in the opening. Blue points of the fog rise through the innermost tube into the middle of the plasma. Two arrows show argon that flows up along the outer wall."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-plasma-torch", "source": "figs/A3/a3-06-plasma-torch.py", "function": "torch", "labels": ["fig:flm-torch-fig"], "sha256": "7b674944c8bee70bce558abef1e053a2129e71f00790a1ca3c1afe8212db1d83", "kind": "apparatus", "alt": "Three tubes inside each other, cut open and open at the top. The turns of a coil lie on both sides of the outer tube near its end. A bright plasma stands in the opening. Blue points of the fog rise through the innermost tube into the middle of the plasma. Two arrows show argon that flows up along the outer wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,8 +69,8 @@
 </g>
 </g>
 </defs>
-<path fill="#e1c6e3" stroke-width="0.996" stroke="#86198f" stroke-miterlimit="10" d="M 138.02 -125.41 L 159.91 -126.77 L 166.73 -107.63 L 162.66 -83.03 L 150.32 -50.2 L 138.02 -17.37 L 124.36 -17.37 L 99.75 -83.03 L 95.64 -107.63 L 102.47 -126.77 L 124.36 -125.41 Z M 138.02 -125.41 " transform="matrix(0.997, 0, 0, -0.997, -2.747, 2.549)"/>
-<path fill="#f5edf6" d="M 131.8 120.77 L 143.79 121.61 L 147.55 109.77 L 145.29 94.57 L 138.56 74.28 L 131.8 53.98 L 124.29 53.98 L 117.56 74.28 L 110.81 94.57 L 108.55 109.77 L 112.3 121.61 L 124.29 120.77 Z M 131.8 120.77 "/>
+<path fill="#e1c6e3" stroke-width="0.996" stroke="#86198f" stroke-miterlimit="10" d="M 138.02 -125.41 C 138.02 -125.41 155.92 -129.23 159.91 -126.77 C 163.89 -124.3 166.35 -113.7 166.73 -107.63 C 167.12 -101.56 164.93 -91 162.66 -83.03 C 160.38 -75.06 153.74 -59.31 150.32 -50.2 C 146.91 -41.09 141.62 -21.93 138.02 -17.37 C 134.42 -12.82 127.96 -12.82 124.36 -17.37 C 120.76 -21.93 115.47 -41.09 112.05 -50.2 C 108.64 -59.31 102.03 -75.06 99.75 -83.03 C 97.47 -91 95.27 -101.56 95.64 -107.63 C 96.02 -113.7 98.49 -124.3 102.47 -126.77 C 106.46 -129.23 119.42 -125.6 124.36 -125.41 C 129.29 -125.22 138.02 -125.41 138.02 -125.41 " transform="matrix(0.997, 0, 0, -0.997, -2.747, 2.549)"/>
+<path fill="#f5edf6" d="M 131.8 120.77 C 131.8 120.77 141.6 123.14 143.79 121.61 C 145.97 120.09 147.34 113.52 147.55 109.77 C 147.75 106.02 146.53 99.49 145.29 94.57 C 144.04 89.64 140.43 79.91 138.56 74.28 C 136.69 68.64 133.79 56.8 131.8 53.98 C 129.82 51.17 126.26 51.17 124.29 53.98 C 122.31 56.8 119.43 68.64 117.56 74.28 C 115.69 79.91 112.06 89.64 110.81 94.57 C 109.55 99.49 108.34 106.02 108.55 109.77 C 108.75 113.52 110.12 120.09 112.3 121.61 C 114.49 123.14 124.29 120.77 124.29 120.77 "/>
 <path fill="none" stroke-width="2.192" stroke="#64748b" stroke-miterlimit="10" d="M 87.45 -214.27 L 87.45 -88.5 " transform="matrix(0.997, 0, 0, -0.997, -2.747, 2.549)"/>
 <path fill="none" stroke-width="2.192" stroke="#64748b" stroke-miterlimit="10" d="M 174.95 -214.27 L 174.95 -88.5 " transform="matrix(0.997, 0, 0, -0.997, -2.747, 2.549)"/>
 <path fill="none" stroke-width="2.192" stroke="#64748b" stroke-miterlimit="10" d="M 99.75 -214.27 L 99.75 -139.07 " transform="matrix(0.997, 0, 0, -0.997, -2.747, 2.549)"/>

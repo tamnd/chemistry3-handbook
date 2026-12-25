@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-06-all-elements-at-once from figs/A3/a3-06-all-elements-at-once.py, function lines; fig:flm-all-at-once -->
-<metadata id="m3-figure">{"name": "a3-06-all-elements-at-once", "source": "figs/A3/a3-06-all-elements-at-once.py", "function": "lines", "labels": ["fig:flm-all-at-once"], "sha256": "1cddcd9cb1bc99cf15ba7d7f4dcb1274f7b88a64712f8e6f0565e53c581f342a", "kind": "spectrum", "alt": "An axis from 200 to 620 nanometres with eight lines of equal height: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. Only sodium lies in the part that the eye can see. Lines of ions are solid, lines of atoms are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-all-elements-at-once", "source": "figs/A3/a3-06-all-elements-at-once.py", "function": "lines", "labels": ["fig:flm-all-at-once"], "sha256": "c9fb94237a73873c4d9ca1d28e054c564ad1879aa81d2f2db7315a23da9c9dde", "kind": "spectrum", "alt": "An axis from 200 to 620 nanometres with eight lines of equal height: zinc at 213.9, nickel at 231.6, manganese at 257.6, iron at 259.9, magnesium at 279.1, calcium at 315.9, copper at 324.8 and sodium at 589.0. Only sodium lies in the part that the eye can see. Lines of ions are solid, lines of atoms are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,8 +106,8 @@
 <path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 336.56 -127.39 L 336.56 -55.76 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="1.793" stroke="#86198f" stroke-miterlimit="10" d="M 85.1 -127.39 L 85.1 -40.76 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="1.793" stroke="#86198f" stroke-miterlimit="10" d="M 114.98 -127.39 L 114.98 -25.74 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
-<path fill="none" stroke-width="1.793" stroke="#86198f" stroke-miterlimit="10" d="M 142.84 -68.29 L 162.23 -68.29 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
-<path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 142.84 -81.73 L 162.23 -81.73 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
+<path fill="none" stroke-width="1.793" stroke="#86198f" stroke-miterlimit="10" d="M 209.34 -68.29 L 228.73 -68.29 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
+<path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 209.34 -81.73 L 228.73 -81.73 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.95 -128.89 L 20.95 -125.92 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 61.51 -128.89 L 61.51 -125.92 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 102.08 -128.89 L 102.08 -125.92 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
@@ -251,42 +251,42 @@
 <use xlink:href="#glyph-1-20" x="215.048" y="152.777"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-19" x="166.022" y="72.619"/>
-<use xlink:href="#glyph-1-8" x="168.376" y="72.619"/>
-<use xlink:href="#glyph-1-1" x="170.792" y="72.619"/>
-<use xlink:href="#glyph-1-6" x="175.624" y="72.619"/>
+<use xlink:href="#glyph-1-19" x="232.145" y="72.619"/>
+<use xlink:href="#glyph-1-8" x="234.498" y="72.619"/>
+<use xlink:href="#glyph-1-1" x="236.914" y="72.619"/>
+<use xlink:href="#glyph-1-6" x="241.746" y="72.619"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-21" x="181.838" y="72.619"/>
-<use xlink:href="#glyph-1-22" x="186.331" y="72.619"/>
+<use xlink:href="#glyph-1-21" x="247.96" y="72.619"/>
+<use xlink:href="#glyph-1-22" x="252.453" y="72.619"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-9" x="191.324" y="72.619"/>
-<use xlink:href="#glyph-1-1" x="195.398" y="72.619"/>
+<use xlink:href="#glyph-1-9" x="257.446" y="72.619"/>
+<use xlink:href="#glyph-1-1" x="261.52" y="72.619"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-8" x="202.459" y="72.619"/>
-<use xlink:href="#glyph-1-21" x="204.875" y="72.619"/>
-<use xlink:href="#glyph-1-1" x="209.368" y="72.619"/>
+<use xlink:href="#glyph-1-8" x="268.581" y="72.619"/>
+<use xlink:href="#glyph-1-21" x="270.997" y="72.619"/>
+<use xlink:href="#glyph-1-1" x="275.49" y="72.619"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-19" x="166.022" y="85.978"/>
-<use xlink:href="#glyph-1-8" x="168.376" y="85.978"/>
-<use xlink:href="#glyph-1-1" x="170.792" y="85.978"/>
-<use xlink:href="#glyph-1-6" x="175.624" y="85.978"/>
+<use xlink:href="#glyph-1-19" x="232.145" y="85.978"/>
+<use xlink:href="#glyph-1-8" x="234.498" y="85.978"/>
+<use xlink:href="#glyph-1-1" x="236.914" y="85.978"/>
+<use xlink:href="#glyph-1-6" x="241.746" y="85.978"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-21" x="181.838" y="85.978"/>
-<use xlink:href="#glyph-1-22" x="186.331" y="85.978"/>
+<use xlink:href="#glyph-1-21" x="247.96" y="85.978"/>
+<use xlink:href="#glyph-1-22" x="252.453" y="85.978"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="191.324" y="85.978"/>
-<use xlink:href="#glyph-1-1" x="195.398" y="85.978"/>
+<use xlink:href="#glyph-1-9" x="257.446" y="85.978"/>
+<use xlink:href="#glyph-1-1" x="261.52" y="85.978"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-9" x="202.459" y="85.978"/>
-<use xlink:href="#glyph-1-11" x="206.533" y="85.978"/>
-<use xlink:href="#glyph-1-21" x="209.35" y="85.978"/>
-<use xlink:href="#glyph-1-20" x="213.843" y="85.978"/>
+<use xlink:href="#glyph-1-9" x="268.581" y="85.978"/>
+<use xlink:href="#glyph-1-11" x="272.655" y="85.978"/>
+<use xlink:href="#glyph-1-21" x="275.473" y="85.978"/>
+<use xlink:href="#glyph-1-20" x="279.966" y="85.978"/>
 </g>
 </svg>

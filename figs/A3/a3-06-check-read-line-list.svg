@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure a3-06-check-read-line-list from figs/A3/a3-06-check-read-line-list.py, function listing; fig:flm-check-list -->
-<metadata id="m3-figure">{"name": "a3-06-check-read-line-list", "source": "figs/A3/a3-06-check-read-line-list.py", "function": "listing", "labels": ["fig:flm-check-list"], "sha256": "b931954adea24c471cc5d5b36e4a8868fea6acd0a637afd78eed067832572c77", "kind": "drawing", "alt": "A list of five lines in nanometres: copper 213.853, zinc 213.856, nickel 231.604, manganese 257.610, iron 259.940. Beside it stands: the slit lets through a band of 0.035 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-check-read-line-list", "source": "figs/A3/a3-06-check-read-line-list.py", "function": "listing", "labels": ["fig:flm-check-list"], "sha256": "aebe6eb15b0003a25be6b00c2641258721bec823493b544a315e0f90843b8846", "kind": "drawing", "alt": "A list of five lines in nanometres: copper 213.853, zinc 213.856, nickel 231.604, manganese 257.610, iron 259.940. Beside it stands: the slit lets through a band of 0.035 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

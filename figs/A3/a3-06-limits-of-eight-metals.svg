@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a3-06-limits-of-eight-metals from figs/A3/a3-06-limits-of-eight-metals.py, function limits; fig:flm-limits -->
-<metadata id="m3-figure">{"name": "a3-06-limits-of-eight-metals", "source": "figs/A3/a3-06-limits-of-eight-metals.py", "function": "limits", "labels": ["fig:flm-limits"], "sha256": "9f156555109df9a1c9b0b255596004ea48b1766373970c25f68b77254126c711", "kind": "graph", "alt": "Eight rows on a scale by powers of ten, in micrograms in a litre. The points for the limits go from 1.4 for manganese to 30 for calcium and magnesium. Guide values stand as short lines at 50 for manganese, 5,000 for zinc, 1,000 for copper and 300 for iron."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-limits-of-eight-metals", "source": "figs/A3/a3-06-limits-of-eight-metals.py", "function": "limits", "labels": ["fig:flm-limits"], "sha256": "c5236b0ab36c4c6b0deaa2d90ccad3963fd1a49e6724c26d9df824414db7b6da", "kind": "graph", "alt": "Eight rows on a scale by powers of ten, in micrograms in a litre. The points for the limits go from 1.4 for manganese to 30 for calcium and magnesium. Guide values stand as short lines at 50 for manganese, 5,000 for zinc, 1,000 for copper and 300 for iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

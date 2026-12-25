@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure a3-06-problem-calcium-too-low from figs/A3/a3-06-problem-calcium-too-low.py, function calcium; fig:flm-problem-calcium -->
-<metadata id="m3-figure">{"name": "a3-06-problem-calcium-too-low", "source": "figs/A3/a3-06-problem-calcium-too-low.py", "function": "calcium", "labels": ["fig:flm-problem-calcium"], "sha256": "c72e328064a9a7ec40facd4796f31ff1baa95fbb171feec656199cd3d6b2cc3b", "kind": "graph", "alt": "Absorbance against calcium in milligrams in a litre. A straight line goes from 0 to 0.50 at 5. A square at 5 and 0.38 shows the reading of the water with phosphate."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-problem-calcium-too-low", "source": "figs/A3/a3-06-problem-calcium-too-low.py", "function": "calcium", "labels": ["fig:flm-problem-calcium"], "sha256": "cd7e4d9793b135e6627c8b8aaf91b52996c1b1bafec1a20f538fde04ab6af929", "kind": "graph", "alt": "Absorbance against calcium in milligrams in a litre. A straight line goes from 0 to 0.50 at 5. A square at 5 and 0.38 shows the reading of the water with phosphate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

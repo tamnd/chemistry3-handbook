@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a3-06-line-inside-a-slit from figs/A3/a3-06-line-inside-a-slit.py, function slit; fig:flm-in-slit -->
-<metadata id="m3-figure">{"name": "a3-06-line-inside-a-slit", "source": "figs/A3/a3-06-line-inside-a-slit.py", "function": "slit", "labels": ["fig:flm-in-slit"], "sha256": "eaf1f6115fb837705d187403925ae30ce50b0b71bd7f0fa3787e585d5b56a471", "kind": "spectrum", "alt": "Two drawings. In the upper one the slit lets through an even band of light 1 nanometre wide, and the line that sodium takes out is only a thin stroke in the middle. The lower one shows a piece of 10 picometres of it: there the line is a hollow, 4.4 picometres wide at half its depth."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-line-inside-a-slit", "source": "figs/A3/a3-06-line-inside-a-slit.py", "function": "slit", "labels": ["fig:flm-in-slit"], "sha256": "01199553c91e2d621988141e0fe406926e7a25f1fa3a64e256483d2b647fce4d", "kind": "spectrum", "alt": "Two drawings. In the upper one the slit lets through an even band of light 1 nanometre wide, and the line that sodium takes out is only a thin stroke in the middle. The lower one shows a piece of 10 picometres of it: there the line is a hollow, 4.4 picometres wide at half its depth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-06-misconception-glowing-crowd from figs/A3/a3-06-misconception-glowing-crowd.py, function crowd; fig:flm-crowd -->
-<metadata id="m3-figure">{"name": "a3-06-misconception-glowing-crowd", "source": "figs/A3/a3-06-misconception-glowing-crowd.py", "function": "crowd", "labels": ["fig:flm-crowd"], "sha256": "730d7c1488b5d095af429868dae1a19b062ce6ed42115e7f531ce582335a7181", "kind": "drawing", "alt": "On the left a field in which all sixteen atoms shine, with a cross. On the right a square of one hundred by one hundred small cells with a hook. Only two of its cells are bright, and each has a ring round it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-misconception-glowing-crowd", "source": "figs/A3/a3-06-misconception-glowing-crowd.py", "function": "crowd", "labels": ["fig:flm-crowd"], "sha256": "e2e6eb7476f516997ed822620318c33e8babe225c2b38fb9c4dc8e18d028fbb3", "kind": "drawing", "alt": "On the left a field in which all sixteen atoms shine, with a cross. On the right a square of one hundred by one hundred small cells with a hook. Only two of its cells are bright, and each has a ring round it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

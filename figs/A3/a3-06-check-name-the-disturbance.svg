@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-06-check-name-the-disturbance from figs/A3/a3-06-check-name-the-disturbance.py, function cards; fig:flm-check-name -->
-<metadata id="m3-figure">{"name": "a3-06-check-name-the-disturbance", "source": "figs/A3/a3-06-check-name-the-disturbance.py", "function": "cards", "labels": ["fig:flm-check-name"], "sha256": "e96a2926945949cb9d41784dafec0659741ed62ca64ddef0e8e72e8b0fef510c", "kind": "graph", "alt": "Four cards with two bars each. 1: zinc at two lines, 0.30 and 0.20. 2: sodium, reading 100, and 60 after the same amount of clean water is added. 3: calcium with much phosphate, 5 in it and 3.8 read. 4: sodium with much potassium, 5 in it and 6 read."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-check-name-the-disturbance", "source": "figs/A3/a3-06-check-name-the-disturbance.py", "function": "cards", "labels": ["fig:flm-check-name"], "sha256": "5e4846e87be9736b66bd52b78da3df54be78f539d0e0f151949d01c4bf0d13b1", "kind": "graph", "alt": "Four cards with two bars each. 1: zinc at two lines, 0.30 and 0.20. 2: sodium, reading 100, and 60 after the same amount of clean water is added. 3: calcium with much phosphate, 5 in it and 3.8 read. 4: sodium with much potassium, 5 in it and 6 read."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

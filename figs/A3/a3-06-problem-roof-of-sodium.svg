@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="205.27pt" viewBox="0 0 302.5 205.27">
 <!-- figure a3-06-problem-roof-of-sodium from figs/A3/a3-06-problem-roof-of-sodium.py, function roof; fig:flm-problem-roof -->
-<metadata id="m3-figure">{"name": "a3-06-problem-roof-of-sodium", "source": "figs/A3/a3-06-problem-roof-of-sodium.py", "function": "roof", "labels": ["fig:flm-problem-roof"], "sha256": "20f1b2e0e975e691f1e2cd63e28d34c4234cffede1aed08ab622accad97c25df", "kind": "graph", "alt": "Reading against sodium in milligrams in a litre. The points are 3 at 0, 183 at 20, 291 at 40, 414 at 80, 527 at 160, 609 at 320. The curve through them rises fast at first and is nearly flat at the end."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-problem-roof-of-sodium", "source": "figs/A3/a3-06-problem-roof-of-sodium.py", "function": "roof", "labels": ["fig:flm-problem-roof"], "sha256": "d08141cd3b14163157f7fe701866c64987e4ad884171506d014ef6da9931eb82", "kind": "graph", "alt": "Reading against sodium in milligrams in a litre. The points are 3 at 0, 183 at 20, 291 at 40, 414 at 80, 527 at 160, 609 at 320. The curve through them rises fast at first and is nearly flat at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

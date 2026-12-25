@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure a3-06-graphite-tube from figs/A3/a3-06-graphite-tube.py, function three; fig:flm-tube -->
-<metadata id="m3-figure">{"name": "a3-06-graphite-tube", "source": "figs/A3/a3-06-graphite-tube.py", "function": "three", "labels": ["fig:flm-tube"], "sha256": "5ef6b463e26d30b3bd9e2a4658c8a7236f5c0d9adfbec575ce3edb32bd1ed6e6", "kind": "apparatus", "alt": "Three drawings of a tube that is cut open. In the first a drop lies on the lower wall and steam leaves by a hole in the upper wall. In the second a dry rest gives smoke. In the third the tube is full of atoms, and a beam of light goes through it from end to end."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-graphite-tube", "source": "figs/A3/a3-06-graphite-tube.py", "function": "three", "labels": ["fig:flm-tube"], "sha256": "c564b325e3a13834d043f47a59dee7e78c2b97fdb4b5b64e8bd614f267a545ca", "kind": "apparatus", "alt": "Three drawings of a tube that is cut open. In the first a drop lies on the lower wall and steam leaves by a hole in the upper wall. In the second a dry rest gives smoke. In the third the tube is full of atoms, and a beam of light goes through it from end to end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

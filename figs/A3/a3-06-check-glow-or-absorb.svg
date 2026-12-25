@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.91pt" height="93.67pt" viewBox="0 0 283.91 93.67">
 <!-- figure a3-06-check-glow-or-absorb from figs/A3/a3-06-check-glow-or-absorb.py, function table; fig:flm-check-glow -->
-<metadata id="m3-figure">{"name": "a3-06-check-glow-or-absorb", "source": "figs/A3/a3-06-check-glow-or-absorb.py", "function": "table", "labels": ["fig:flm-check-glow"], "sha256": "1993a327a60b54e03cd50d8256c67d56b82292deca1d9cff00cc5c3a5932f59d", "kind": "drawing", "alt": "A table with three rows. Sodium has its line at 589.3 nm and a step of 2.10 eV, calcium at 422.7 nm and 2.93 eV, zinc at 213.9 nm and 5.80 eV. The two columns for glow and absorption are empty."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-check-glow-or-absorb", "source": "figs/A3/a3-06-check-glow-or-absorb.py", "function": "table", "labels": ["fig:flm-check-glow"], "sha256": "35ebba8e025f27d42bcfdd8021530db319d1b2a15534a9e08113e6c5f14c3928", "kind": "drawing", "alt": "A table with three rows. Sodium has its line at 589.3 nm and a step of 2.10 eV, calcium at 422.7 nm and 2.93 eV, zinc at 213.9 nm and 5.80 eV. The two columns for glow and absorption are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
