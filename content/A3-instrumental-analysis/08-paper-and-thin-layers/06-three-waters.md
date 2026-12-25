@@ -12,17 +12,17 @@ Does the liquid or the paper decide where a colour stops? In this lab the paper 
 
 **Nobody has done this lab yet.** We planned it on paper. If you do it, you are the first, and some step may not work as it is written.
 
-- **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. What to do is in @sec:a3-first-aid.
+- **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. The kit page has what to do then (@sec:a3-first-aid).
 - **Two people, and one of them is an adult.** No child under six and no animal is in the room until all things are put away. Coloured water in a cup looks like a drink.
 - **Allergy:** a person who does not tolerate a food colour does not do this lab, and does not touch the strips.
-- **Glasses:** both of you wear safety glasses, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
+- **Glasses:** both of you wear safety glasses, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and then read the kit page (@sec:a3-first-aid).
 - **Nothing is drunk and nothing is eaten** at the table, and nobody tastes the sugared water. Each cup has a label with the words "LAB, do not drink". The dropper is no toy.
 - **In the cups:** water, salt and sugar only. No other liquid, no cleaner and nothing from the medicine cupboard.
 - **Plastic, not glass:** wet hands drop things.
 - **Scissors:** a child cuts only beside an adult. The scissors are put away before the water comes.
 - **An old shirt:** food colour stains cloth and skin.
 - **The place:** the cups stand on a tray. No lamp, no plug and no cable is on the tray or beside it. A wet floor is slippery, so wipe up each spill at once.
-- **Waste, and afterwards:** pour the water down the sink with water after it. The strips go into the bin when they are dry, or in a closed bag. Cups and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
+- **Waste, and afterwards:** pour the water down the sink with water after it. The strips go into the bin when they are dry, or in a closed bag. Cups and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children. The kit page has more on this (@sec:a3-after).
 
 :::
 

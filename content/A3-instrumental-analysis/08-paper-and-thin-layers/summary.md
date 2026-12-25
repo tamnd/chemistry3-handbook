@@ -10,7 +10,7 @@ One hill on its strip. The share of time gives the place, and the number of step
 
 - *One speed.* While they move, all molecules go as fast as the liquid. The gap is made on the benches (@sec:ppr-benches).
 - *The share.* $R_\mathrm{f}$ is the share of its time that a substance spends in the moving liquid (@law:ppr-share-of-time). A slow front does no harm (@der:ppr-share).
-- *The error.* With 1 mm in each length and a front at 60 mm, $R_\mathrm{f}$ is good to about 0.02 (@eq:ppr-rf-error). Three strips and a second person tell you more than the ruler.
+- *The error.* With 1 mm in each length and a front at 60 mm, $R_\mathrm{f}$ is good to about 0.02. The rule is @eq:ppr-rf-error. Three strips and a second person tell you more than the ruler.
 - *Different or not.* Two values are different when they lie farther apart than chance allows. Equal values prove nothing (@sec:ppr-different).
 - *Far and wide.* After $n$ steps a spot stands at $np$ and has the scatter $\sqrt{np(1-p)}$ (@der:ppr-binomial). The way wins against the width.
 - *Small differences are expensive.* Half the difference needs four times the steps.

@@ -43,7 +43,7 @@ Suppose that you can tune the liquid as you like. Where would you put your two s
 ::: example ex:ppr-best-place (The best place for a pair)
 *Substance 2 is always held 1.5 times as long as substance 1. The liquid decides how long substance 1 is held. How many steps does a clean gap need when substance 1 has the share 0.9, 0.5 or 0.1?*
 
-*Solution.* With $p = 0.5$ substance 1 is held for 1 minute per minute of floating (@eq:ppr-held), so substance 2 is held for 1.5, and its share is $1/2.5 = 0.4$. This is the pair of @ex:ppr-how-many-steps, with about 390 steps. For $p = 0.9$ the times are 0.111 and 0.167, the second share is 0.857, and the same rule gives about 920 steps. For $p = 0.1$ the times are 9 and 13.5, the second share is 0.069, and we need about 1270.
+*Solution.* With $p = 0.5$ substance 1 is held for 1 minute per minute of floating, by @eq:ppr-held, so substance 2 is held for 1.5, and its share is $1/2.5 = 0.4$. This is the pair of @ex:ppr-how-many-steps, with about 390 steps. For $p = 0.9$ the times are 0.111 and 0.167, the second share is 0.857, and the same rule gives about 920 steps. For $p = 0.1$ the times are 9 and 13.5, the second share is 0.069, and we need about 1270.
 
 *Check.* At the top both substances float nearly all the time, so their difference has no time to show. At the bottom both hardly move, so there is no way on which they could part. The middle must be best.
 :::
