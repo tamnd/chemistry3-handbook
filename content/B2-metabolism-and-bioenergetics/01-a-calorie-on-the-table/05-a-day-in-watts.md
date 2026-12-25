@@ -65,7 +65,7 @@ There is one more thing in this heat. It cannot be used again. Heat at 37 °C in
 ## In front of the door {#sec:nut-map}
 
 ::: figure fig:nut-map {fig=b2-01-map-the-door width=1}
-The map of this volume. All its streets are grey, because we have not walked any of them. Only the entrances have colour.
+The map of this volume. All its streets are grey, because we have not walked any of them. The entrances have colour, and so have the frames of the leaf and of the mitochondrion.
 :::
 
 @fig:nut-map is the map from the front of this volume. It has three entrances: fat, sugar and protein. You know now what goes in there, and you know what comes out on the other side. You know the sum of all the heat, and the ratio of the gases tells you which door is used most. All this without one reaction. Let us open the door.

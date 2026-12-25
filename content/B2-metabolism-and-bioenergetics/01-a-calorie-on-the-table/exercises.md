@@ -124,10 +124,10 @@ The power of an invented person over one day:
 :::
 
 ::: exercise exr:nut-why-the-same {level=3 kind=derivation}
-Why do all fuels give nearly the same heat for a mole of oxygen? Use the energies of electron pairs from @sec:hea-cheap-bond: about 249 kJ for a mole of pairs in $\ce{O2}$, 416 for $\ce{C-H}$, 346 for $\ce{C-C}$, and 433 as a mean for the pairs in carbon dioxide and water.
+Why do all fuels give nearly the same heat for a mole of oxygen? Use the energies of electron pairs from @sec:hea-cheap-bond: about 249 kJ for a mole of pairs in $\ce{O2}$, 416 for $\ce{C-H}$, and 346 for $\ce{C-C}$. In the products a pair has 402 in $\ce{CO2}$, which has four of them, and 463.5 in $\ce{H2O}$, which has two.
 
 1. Take a long chain as a row of $\ce{CH2}$. How much oxygen does one such link need? Show that there are two $\ce{C-H}$ pairs and one $\ce{C-C}$ pair for each link.
-2. For each mole of $\ce{O2}$, how many pairs are opened in the oxygen, how many in the fuel, and how many are made?
+2. For each mole of $\ce{O2}$, how many pairs are opened in the oxygen, how many in the fuel, and how many are made? What is the mean energy of the pairs that are made?
 3. Estimate the heat for a mole of $\ce{O2}$.
 4. The bomb gives 434 kJ for palmitic acid, with water as a liquid. With water as vapour it is less by 44 kJ for each mole of water. Compute this value and compare it with your estimate.
 5. Now replace the pairs of the fuel by pairs that are as strong as those of the products. What is left? Say in one sentence where the heat of a fire comes from.
