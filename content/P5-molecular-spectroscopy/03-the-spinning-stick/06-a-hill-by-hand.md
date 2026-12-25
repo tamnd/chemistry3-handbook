@@ -18,7 +18,7 @@ You need a pencil, squared paper and a calculator with the key $\mathrm{e}^x$. T
 The table of the lab. Two rows are filled in, and twelve wait for you.
 :::
 
-1. **Copy the table** with 14 rows, for $J$ = 0 to 13.
+1. **Copy the table.** It has 14 rows, for $J$ = 0 to 13.
 2. **Directions.** Write $2J + 1$ into the second column.
 3. **Height.** Write $J(J+1)$ into the third column.
 4. **Energy factor.** Compute $\mathrm{e}^{-0.02766\,J(J+1)}$. The number in it is 2.766 K divided by 100 K. Keep three digits.
