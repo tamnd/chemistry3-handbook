@@ -10,7 +10,7 @@ Can you change the ratio of two products and change no height? With a marble you
 
 **The question.** Twenty runs start straight, and twenty start with a slant. Your guess for the number that goes left: ______ of 20 straight, ______ of 20 with a slant.
 
-::: lab lab:dyn-marble-on-a-fork (A marble on a fork) {kind=home kit=models adult=true materials="glass marble 1 piece"}
+::: lab lab:dyn-marble-on-a-fork (A marble on a fork) {kind=home kit=models adult=true materials="marble 1 piece"}
 
 You need one glass marble, a sheet of thin cardboard as large as this open book, a ruler, an empty ball pen, a pencil, a book as thick as two fingers, sticky tape, a piece of stiff paper and a towel. The lab takes about 40 minutes.
 
