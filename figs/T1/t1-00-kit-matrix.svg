@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure t1-00-kit-matrix from figs/T1/t1-00-kit-matrix.py, function matrix; no label -->
-<metadata id="m3-figure">{"name": "t1-00-kit-matrix", "source": "figs/T1/t1-00-kit-matrix.py", "function": "matrix", "labels": [], "sha256": "37280d3a25731673b468980f8b9896069a4529bd9857b2d0be25c80d0b0ee7f9", "kind": "map", "alt": "A table of dots with thirteen rows of things against the six chapters that have a home lab: 2, 3, 5, 6, 8 and 10. Cold water serves in all of them but Chapter 3; warm water of 50 degrees at most in Chapter 8; bread in Chapter 3; table salt, coffee filters and washed sand in Chapter 5; ice in Chapter 6; an empty drink bottle in 5 and 10; a measuring jug in 2, 5, 6, 8 and 10; a pocket scale in 3, 5 and 8; a thermometer in 6 and 8; a drawing pin in 10; safety glasses in 5 and 10."}</metadata>
+<!-- figure t1-00-kit-matrix from figs/T1/t1-00-kit-matrix.py, function matrix; fig:t1-kit-matrix -->
+<metadata id="m3-figure">{"name": "t1-00-kit-matrix", "source": "figs/T1/t1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:t1-kit-matrix"], "sha256": "b0c4703cadeddd1501e3c370194c9c51df014158f024710c18390249f06bbf93", "kind": "map", "alt": "A table of dots with thirteen rows of things against the six chapters that have a home lab: 2, 3, 5, 6, 8 and 10. Cold water serves in all of them but Chapter 3; warm water of 50 degrees at most in Chapter 8; bread in Chapter 3; table salt, coffee filters and washed sand in Chapter 5; ice in Chapter 6; an empty drink bottle in 5 and 10; a measuring jug in 2, 5, 6, 8 and 10; a pocket scale in 3, 5 and 8; a thermometer in 6 and 8; a drawing pin in 10; safety glasses in 5 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -488,9 +488,10 @@
 <use xlink:href="#glyph-0-8" x="319.308" y="110.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="326.354" y="110.153"/>
-<use xlink:href="#glyph-0-9" x="328.715" y="110.153"/>
-<use xlink:href="#glyph-0-25" x="332.802" y="110.153"/>
+<use xlink:href="#glyph-0-11" x="326.354" y="110.153"/>
+<use xlink:href="#glyph-0-20" x="329.18" y="110.153"/>
+<use xlink:href="#glyph-0-16" x="331.603" y="110.153"/>
+<use xlink:href="#glyph-0-12" x="338.668" y="110.153"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-18" x="10.187" y="121.122"/>

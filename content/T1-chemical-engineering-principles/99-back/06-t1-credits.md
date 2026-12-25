@@ -22,7 +22,7 @@ Each set of numbers stands in `data/T1` with a script that gets it or makes it, 
 | Folder | What it holds | Source |
 | ------------------------ | ---------------------------------------- | ---------------------------- |
 | `ammonia-and-gas` | prices of ammonia and of natural gas, 2015 to 2025, as offices collected them | [@usgsnitrogen2026; @eurostatgas2026] |
-| `boiler-days` | 121 days of a boiler | our own, invented |
+| `boiler-days` | 120 days of a boiler | our own, invented |
 | `cement-countries` | cement and its carbon dioxide in 2024, country by country, as others estimated it | [@andrew2026; @usgscement2025] |
 | `kettle` | the weight of a kettle, minute by minute | our own, invented |
 | `mill-day` | one day of a sugar mill | our own, invented |

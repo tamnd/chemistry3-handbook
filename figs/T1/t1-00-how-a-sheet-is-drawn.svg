@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t1-00-how-a-sheet-is-drawn from figs/T1/t1-00-how-a-sheet-is-drawn.py, function grow; no label -->
-<metadata id="m3-figure">{"name": "t1-00-how-a-sheet-is-drawn", "source": "figs/T1/t1-00-how-a-sheet-is-drawn.py", "function": "grow", "labels": [], "sha256": "504fca918b6f27c61c9369a37363e4b015b6ceea6082c50cb5a0a93dafcd003c", "kind": "drawing", "alt": "Four small drawings of the same thing. In the first a box has the verb boil down, with juice in, syrup out and steam out at the top. In the second the streams have the numbers 1, 2 and 3 in diamonds. In the third a red wavy arrow brings heat from below. In the fourth a dotted orange line goes round the box, and the streams have masses for one hour: 1000 kilograms of juice in, 769.2 of steam and 230.8 of syrup out."}</metadata>
+<!-- figure t1-00-how-a-sheet-is-drawn from figs/T1/t1-00-how-a-sheet-is-drawn.py, function grow; fig:t1-how-a-sheet-is-drawn -->
+<metadata id="m3-figure">{"name": "t1-00-how-a-sheet-is-drawn", "source": "figs/T1/t1-00-how-a-sheet-is-drawn.py", "function": "grow", "labels": ["fig:t1-how-a-sheet-is-drawn"], "sha256": "504fca918b6f27c61c9369a37363e4b015b6ceea6082c50cb5a0a93dafcd003c", "kind": "drawing", "alt": "Four small drawings of the same thing. In the first a box has the verb boil down, with juice in, syrup out and steam out at the top. In the second the streams have the numbers 1, 2 and 3 in diamonds. In the third a red wavy arrow brings heat from below. In the fourth a dotted orange line goes round the box, and the streams have masses for one hour: 1000 kilograms of juice in, 769.2 of steam and 230.8 of syrup out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

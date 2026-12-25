@@ -8,7 +8,7 @@ from pathlib import Path
 
 CONTENT = Path(__file__).resolve().parents[2] / "content" / "T1-chemical-engineering-principles"
 
-PARTS = [("What goes in comes out", (1, 2, 3, 4, 5)), ("Gases and liquids", (6, 7)), ("Energy and time", (8, 9, 10)), ("The whole plant", (11, 12))]
+PARTS = [("Accounts of mass", (1, 2, 3, 4, 5)), ("Gases and liquids", (6, 7)), ("Energy and time", (8, 9, 10)), ("The whole plant", (11, 12))]
 TITLES = {1: "Reading a Plant", 2: "Units, Flow and Composition", 3: "The Balance", 4: "Balances with Reactions", 5: "Recycle, Bypass and Purge",
           6: "Gases, Liquids and Vapour Pressure", 7: "Two Phases in One Tank", 8: "Energy in a Flow", 9: "Energy with Reactions",
           10: "Balances in Time", 11: "The Whole Flow Sheet", 12: "What Does It Cost?"}
