@@ -84,6 +84,6 @@ The ladder is a map of heights, and a map of heights does not tell you everythin
 3. From A to B is 0.10 V, and from B to D is 0.40 V, with two electrons each time. What is $\Delta G^{\circ\prime}$ from A to D?
 :::
 
-::: figure fig:nad-check-which-runs {fig=b2-04-check-which-runs width=0.8}
+::: figure fig:nad-check-which-runs {fig=b2-04-check-which-runs width=0.97}
 For @chk:nad-which-runs. Four pairs, A to D, with the most negative potential at the top.
 :::
