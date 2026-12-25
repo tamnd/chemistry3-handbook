@@ -16,7 +16,7 @@ The wells with much arsenic end mostly between 10 and 70 m. Below 150 m there is
 
 ## When rust lets go {#sec:hgm-rust}
 
-Arsenic(V) in water is the ion arsenate, $\ce{HAsO4^2-}$ and $\ce{H2AsO4-}$. It looks very much like phosphate (@fig:hgm-arsenate). It has the same shape and the same charge, and it stands below phosphorus in the same group. It binds well to the surface of iron(III) oxide, as phosphate does. Rust is a good broom for arsenic. As long as the rust is there, the water stays clean.
+Arsenic(V) in water is the ion arsenate, $\ce{HAsO4^2-}$ and $\ce{H2AsO4-}$. It looks much like phosphate (@fig:hgm-arsenate). It has the same shape and the same charge, and it stands below phosphorus in the same group. It binds well to the surface of iron(III) oxide, as phosphate does. Rust is a good broom for arsenic. As long as the rust is there, the water stays clean.
 
 ::: figure fig:hgm-arsenate {fig=e2-10-arsenate-and-phosphate width=1}
 Arsenate beside phosphate, drawn to one scale. A tetrahedron of four oxygen atoms stands around each centre, and the bonds of arsenate are about a tenth longer. Rust holds both, and a living cell cannot tell them apart well.
@@ -72,11 +72,11 @@ Look at the two groups once more. Nearly half of the computed deaths come from p
 
 ## Painted pumps {#sec:hgm-painted}
 
-What can be done? Between 2000 and 2003 people went from pump to pump, tested 4.94 million wells and put a mark on each [@flanagan2012]. That alone changed something. A family can walk to the neighbour whose pump has the good mark, and nobody has to buy anything for it.
+What can be done? Between 2000 and 2003 people went from pump to pump, tested 4.94 million wells and put a mark on each [@flanagan2012]. This by itself changed something. A family can walk to the neighbour whose pump has the good mark, and nobody has to buy anything for it.
 
 But marks wear off, and by 2012 many were gone. New wells came, and nobody tested them. Filters that take the arsenic out were offered too. The authors of the survey write that over twenty years they cost four times as much as water from a better place. A deep well for many families, or a pipe from one, is often cheaper than a thousand small filters. A programme of UNICEF did it for 11 dollars a person [@flanagan2012].
 
-And the first idea was still a good one. The wells took germs out of the water of a whole country, and nobody wants to go back to the pond. What was missing was one row in a table of tests. *Clean of what?* is the question of Chapter 9, and here you see why it is worth asking.
+And the first idea was still a good one. The wells took germs out of the water of a whole country, and nobody wants to go back to the pond. What was missing was one row in a table of tests. *Clean of what?* is the question of Chapter 9 (@sec:tap-what-stays), and here you see why it is worth asking.
 
 ::: check chk:hgm-wells
 1. Two wells stand 50 m apart, and both are 40 m deep. One has 5 µg/L of arsenic and the other 300. How can this be?

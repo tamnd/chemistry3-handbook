@@ -9,3 +9,4 @@ open: true
 note: "A table of means in parts per million."
 uses:
   I1/13: "The mean amount of mercury in eight kinds of fish."
+  E2/10: "The mean mercury in fifteen kinds of fish and shellfish."

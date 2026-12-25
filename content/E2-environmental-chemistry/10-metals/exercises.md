@@ -107,7 +107,7 @@ For @exr:hgm-share-from-petrol. Five years of an invented country. The numbers a
 
 1. Compute the mean. Is the first sentence true?
 2. Is the second one true?
-3. How many wells are above the value of the World Health Organization, 10 µg/L?
+3. How many of them are above the value of the World Health Organization, 10 µg/L?
 4. Which three numbers would you print instead of the mean?
 5. The village has money for one step. Name a step that costs almost nothing.
 :::
@@ -129,7 +129,7 @@ A bay has mud with mercury in it. The pipe is closed. The town can wait until cl
 :::
 
 ::: exercise exr:hgm-two-sources {level=3 kind=derivation}
-A lake gets mercury from two sources (@fig:hgm-problem-two-sources). A chimney gives $A = 60$ g a year. Old mud gives back $R_0 = 40$ g a year. The water stays in the lake for a year. The numbers are invented.
+A lake gets mercury from two sources (@fig:hgm-problem-two-sources). A chimney gives $A = 60$ g a year. Old mud gives back $R_0 = 40$ g a year. The water stays in the lake for three months, $\tau = 0.25$ years. The numbers are invented.
 
 1. The store in the water is steady. Show that it is $S = \tau\,(A + R_0)$, and compute it.
 2. The chimney stops. The mud goes on, but its gift falls by half in each time $T = 20$ years. Show that soon after the stop
@@ -161,7 +161,7 @@ Go back to @ex:hgm-ranges. How sure is the number for a whole country?
 2. How many points for one µg/dL does the straight line lose?
 3. A town lowers the lead in the blood of each child by a fifth. How many points does a child win on each line if it had 20 µg/dL? And if it had 5? And 1?
 4. For which children does the quarrel of @sec:hgm-ledger matter most?
-5. What does the bent line say about a child with 0? Why can no line of this shape be right to the very end?
+5. What does the bent line say about a child with 0? Why can no line of this shape be right down to zero?
 :::
 
 ::: figure fig:hgm-problem-two-lines {fig=e2-10-problem-two-lines width=1}
