@@ -1,0 +1,77 @@
+# A3, chapter 13. Two drinks, one result of each from each group: A = 65 + g + e, B = 65 + g + e'. The luck comes from a fixed rule (x = 16807 x mod 2147483647,
+# then Box and Muller), so a draw is the same each time. s_in and s_between follow eq:vad-two-samples; a square below zero is shown as 0. The checks were computed in
+# Python. The still picture is clouds-round-and-long in figs/A3/a3-13-groups.py.
+inputs:
+  - key: inside
+    label: {en: "Scatter inside a group, mg/L", vi: "Độ phân tán trong nhóm, mg/L"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 2
+  - key: between
+    label: {en: "Scatter between groups, mg/L", vi: "Độ phân tán giữa các nhóm, mg/L"}
+    min: 0
+    max: 3
+    step: 0.5
+    start: 2
+  - key: groups
+    label: {en: "Number of groups", vi: "Số nhóm"}
+    min: 5
+    max: 40
+    step: 5
+    start: 20
+  - key: draw
+    label: {en: "New draw", vi: "Lần gieo mới"}
+    min: 1
+    max: 30
+    step: 1
+    start: 27
+readout:
+  - key: in
+    label: {en: "Inside a group, from the cloud", vi: "Trong nhóm, tính từ đám điểm"}
+    unit: "mg/L"
+    digits: 1
+  - key: between
+    label: {en: "Between groups, from the cloud", vi: "Giữa các nhóm, tính từ đám điểm"}
+    unit: "mg/L"
+    digits: 1
+  - key: ratio
+    label: {en: "Length over width", vi: "Chiều dài chia chiều rộng"}
+    unit: ""
+    digits: 1
+say:
+  long:
+    en: "The cloud is long, and the groups do differ."
+    vi: "Đám điểm dài, và các nhóm đúng là khác nhau."
+  hidden:
+    en: "The groups differ, but the cloud does not show it well."
+    vi: "Các nhóm khác nhau, nhưng đám điểm chưa cho thấy rõ."
+  round:
+    en: "The groups do not differ, and the cloud is not long."
+    vi: "Các nhóm không khác nhau, và đám điểm không dài."
+  fooled:
+    en: "The cloud looks long, but the groups do not differ at all. Luck did this."
+    vi: "Đám điểm trông dài, nhưng các nhóm không hề khác nhau. Đó là do ngẫu nhiên."
+checks:
+  - in: {inside: 2, between: 2, groups: 20, draw: 27}
+    out: {in: 2.105216594099, between: 1.989711628626, ratio: 1.669298140918, say: long}
+  - in: {inside: 2, between: 2, groups: 20, draw: 1}
+    out: {in: 2.135729770281, between: 1.135336654402, ratio: 1.251071502428, say: hidden}
+  - in: {inside: 2, between: 0, groups: 5, draw: 21}
+    out: {in: 0.7861694953737, between: 1.298807649802, ratio: 2.541392474715, say: fooled}
+  - in: {inside: 3, between: 0, groups: 5, draw: 19}
+    out: {in: 2.399271029702, between: 3.288887817305, ratio: 2.181309255624, say: fooled}
+  - in: {inside: 3, between: 0, groups: 40, draw: 2}
+    out: {in: 3.32682344162, between: 1.432242595081, ratio: 1.170762079336, say: round}
+  - in: {inside: 0.5, between: 3, groups: 5, draw: 4}
+    out: {in: 0.3727654372628, between: 2.544977834162, ratio: 9.706893644602, say: long}
+  - in: {inside: 3, between: 0.5, groups: 10, draw: 7}
+    out: {in: 2.880248408927, between: 0, ratio: 0.7269590954532, say: hidden}
+  - in: {inside: 0.5, between: 0, groups: 5, draw: 30}
+    out: {in: 0.8078728746602, between: 0, ratio: 0.4141125272339, say: round}
+  - in: {inside: 3, between: 3, groups: 40, draw: 30}
+    out: {in: 3.838078118084, between: 1.28984052637, ratio: 1.107193862402, say: hidden}
+  - in: {inside: 1, between: 1.5, groups: 15, draw: 12}
+    out: {in: 1.161169283469, between: 1.232122191691, ratio: 1.803298753996, say: long}
+  - in: {inside: 2.5, between: 0, groups: 20, draw: 11}
+    out: {in: 1.69447509288, between: 1.878521890451, ratio: 1.859585454328, say: fooled}

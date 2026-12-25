@@ -55,7 +55,7 @@ The model results are 99.1, 96.3, 97.4, 100.3, 96.0, 99.9, 101.2 and 97.4 mg/L.
 :::
 
 ::: figure fig:vad-four {fig=a3-13-four-against-four interactive=shake-seven-things width=1}
-The effect of the filter from eight bars. The four dark bars have the usual filter, and the four light ones the other filter. The two lines are their means. A model.
+The effect of the filter from eight results. The four full dots have the usual filter, and the four open ones the other filter. The two lines are their means. A model.
 :::
 
 Why does it work so well? Because each effect is a mean of four less a mean of four, and all eight results work for each of the seven questions. To be as sure with one switch after the other, you would need each of the runs in @fig:vad-one-at-a-time four times. *Eight runs do the work of 32.*

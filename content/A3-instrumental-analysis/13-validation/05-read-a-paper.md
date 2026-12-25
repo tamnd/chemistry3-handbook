@@ -52,14 +52,14 @@ The team with the coffee added five known amounts to roasted coffee and to raw c
 Now take a printed paper. You want to know if its number for tea may be compared with yours. You ask eight questions, and you look for the sentence that answers each. For three papers it looks like @fig:vad-tested.
 
 ::: figure fig:vad-tested {fig=a3-13-what-was-tested width=1}
-Eight tests and three open papers. A hook: the text shows a result. A cross: the text says that it was not done, or we found no word on it. The third row has a note below. From [@ayakdas2025], [@kalisz2024] and [@dasilva2025], without their supplements.
+Eight tests and three open papers. *Drink*: shown on the tea or the coffee itself. *Pure*: shown on the pure substance in water. A cross: the text says that it was not done, or we found no word on it. Trueness means here a sample whose content is known from elsewhere. From [@ayakdas2025], [@kalisz2024] and [@dasilva2025], without their supplements.
 :::
 
 The first paper is the one on 68 teas, which you know from @lab:clm-caffeine-in-tea. Look at its gap. No known amount was added, and nobody shook the method. The authors say so themselves, and they give a reason: there is no tea without caffeine to add it to. You have just seen that one can do without it.
 
 The second paper looks better. It has a recovery of 97.9 percent [@kalisz2024]. Read on what it was measured: *on a solution of caffeine in water*, which went through all steps. So the filter lets caffeine pass. If the other substances of a tea disturb, nobody knows.
 
-The third paper added to real coffee and shook the method. This is why it could teach us so much, and also why we could find a weak point in it. *A paper that shows more can be attacked more. It is still the better paper.*
+The third paper added to real coffee and shook the method. This is why it could teach us so much, and also why we could find a weak point in it. Its gap is another one: the repeats and the shaking were done with pure solutions, not with coffee. *A paper that shows more can be attacked more. It is still the better paper.*
 
 What follows from a gap?
 

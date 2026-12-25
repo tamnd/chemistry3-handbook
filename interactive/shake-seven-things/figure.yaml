@@ -1,0 +1,84 @@
+# A3, chapter 13. The plan of fig:vad-eight-runs with seven switches and eight runs. A result is 98 mg/L, plus or minus half the effect of the filter (switch G), plus or
+# minus half the common effect of A and B, plus luck from a fixed rule (x = 16807 x mod 2147483647, then Box and Muller). An effect is eq:vad-effect, and the border is
+# twice the scatter of a run over the root of 2. The checks were computed in Python. The still picture is four-against-four in figs/A3/a3-13-switches.py.
+inputs:
+  - key: switch
+    label: {en: "Which switch do you ask about? 1 is A, 7 is G", vi: "Bạn hỏi về công tắc nào? 1 là A, 7 là G"}
+    min: 1
+    max: 7
+    step: 1
+    start: 7
+  - key: filter
+    label: {en: "True effect of the filter G, mg/L", vi: "Ảnh hưởng thật của màng lọc G, mg/L"}
+    min: 0
+    max: 6
+    step: 0.5
+    start: 3
+  - key: scatter
+    label: {en: "Scatter of one run, mg/L", vi: "Độ phân tán của một lần chạy, mg/L"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 2
+  - key: both
+    label: {en: "Common effect of A and B, mg/L", vi: "Ảnh hưởng chung của A và B, mg/L"}
+    min: 0
+    max: 6
+    step: 0.5
+    start: 0
+  - key: draw
+    label: {en: "New draw", vi: "Lần gieo mới"}
+    min: 1
+    max: 30
+    step: 1
+    start: 27
+readout:
+  - key: effect
+    label: {en: "Effect that the plan shows", vi: "Ảnh hưởng mà kế hoạch cho thấy"}
+    unit: "mg/L"
+    digits: 1
+  - key: border
+    label: {en: "Border, twice its scatter", vi: "Ranh giới, hai lần độ phân tán của nó"}
+    unit: "mg/L"
+    digits: 1
+say:
+  real:
+    en: "Above the border, and real: this is the filter."
+    vi: "Vượt ranh giới, và có thật: đó là màng lọc."
+  missed:
+    en: "The filter does something, but it stays below the border. The scatter hides it."
+    vi: "Màng lọc có ảnh hưởng, nhưng chưa vượt ranh giới. Độ phân tán che mất nó."
+  wrong:
+    en: "Above the border, but the switch D does nothing. A and B together did this."
+    vi: "Vượt ranh giới, nhưng công tắc D không làm gì cả. Đó là do A và B cùng gây ra."
+  luck:
+    en: "Above the border, but this switch does nothing. Luck did this."
+    vi: "Vượt ranh giới, nhưng công tắc này không làm gì cả. Đó là do ngẫu nhiên."
+  none:
+    en: "Below the border. This switch gives no alarm."
+    vi: "Chưa vượt ranh giới. Công tắc này không báo động."
+checks:
+  - in: {switch: 7, filter: 3, scatter: 2, both: 0, draw: 27}
+    out: {effect: 3.271027985806, border: 2.828427124746, say: real}
+  - in: {switch: 7, filter: 3, scatter: 2, both: 0, draw: 1}
+    out: {effect: 0.07821666774387, border: 2.828427124746, say: missed}
+  - in: {switch: 4, filter: 0, scatter: 1, both: 6, draw: 1}
+    out: {effect: 6.271969447431, border: 1.414213562373, say: wrong}
+  - in: {switch: 4, filter: 3, scatter: 2, both: 4, draw: 5}
+    out: {effect: 4.09763192158, border: 2.828427124746, say: wrong}
+  - in: {switch: 7, filter: 3, scatter: 3, both: 0, draw: 4}
+    out: {effect: 2.362847792628, border: 4.242640687119, say: missed}
+  - in: {switch: 1, filter: 6, scatter: 0.5, both: 6, draw: 30}
+    out: {effect: -0.1782483699235, border: 0.7071067811865, say: none}
+  - in: {switch: 7, filter: 6, scatter: 0.5, both: 0, draw: 12}
+    out: {effect: 5.709416291123, border: 0.7071067811865, say: real}
+  - in: {switch: 2, filter: 0, scatter: 3, both: 0, draw: 9}
+    out: {effect: -2.361745878463, border: 4.242640687119, say: none}
+  - in: {switch: 7, filter: 0, scatter: 1, both: 0, draw: 3}
+    out: {effect: -1.183256866208, border: 1.414213562373, say: none}
+  - in: {switch: 5, filter: 3, scatter: 2, both: 3, draw: 17}
+    out: {effect: -2.760084983465, border: 2.828427124746, say: none}
+  - in: {switch: 4, filter: 3, scatter: 2, both: 0, draw: 11}
+    out: {effect: 0.3582200850803, border: 2.828427124746, say: none}
+  - in: {switch: 1, filter: 0, scatter: 2, both: 0, draw: 25}
+    out: {effect: -3.034331640997, border: 2.828427124746, say: luck}
