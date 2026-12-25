@@ -1,2 +1,0 @@
-- Added: Chapter 9 of I1, "Nitrogen and phosphorus", in Vietnamese, with the Vietnamese labels of 46 figures.
-- Changed: I1 Chapter 9, displayed equations write their numbers with `\qty`. The values are the same.

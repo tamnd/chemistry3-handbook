@@ -1,0 +1,5 @@
+"$\\mathrm{temperature}\\;(\\mathrm{\\mathrm{K}})$": "nhiệt độ, K"
+"$\\mathrm{molecules\\ for\\ each\\ one\\ below}$": "số phân tử cho mỗi phân tử ở mức dưới"
+"$J = 1$ for each $J = 0$": "$J = 1$ cho mỗi $J = 0$"
+"$J = 2$ for each $J = 1$": "$J = 2$ cho mỗi $J = 1$"
+"Two curves against the temperature from 0 to 30 kelvin. The number for J = 1 and J = 0 climbs from zero over 1 at 5 kelvin to 2.5 at 30. The number for J = 2 and J = 1 stays lower and reaches 1.15 at 30 kelvin.": "Hai đường cong theo nhiệt độ từ 0 đến 30 kelvin. Con số cho J = 1 và J = 0 đi lên từ không, qua 1 ở 5 kelvin, đến 2,5 ở 30 kelvin. Con số cho J = 2 và J = 1 luôn thấp hơn và đến 1,15 ở 30 kelvin."

@@ -1,0 +1,75 @@
+# T1, chapter 11. The staircase between the plant's line and the line of equal numbers. The still picture is figs/T1/t1-11-staircase.py.
+inputs:
+  - key: slope
+    label: {en: "Slope of the plant's line", vi: "Độ dốc của đường nhà máy"}
+    min: -1.3
+    max: 1.3
+    step: 0.01
+    start: 0.78
+  - key: height
+    label: {en: "Its height at the left edge", vi: "Độ cao tại mép trái"}
+    unit: "mol"
+    min: 0
+    max: 400
+    step: 1
+    start: 77
+  - key: first
+    label: {en: "First guess", vi: "Lần đoán đầu"}
+    unit: "mol"
+    min: 0
+    max: 400
+    step: 5
+    start: 0
+readout:
+  - key: one
+    label: {en: "After one round", vi: "Sau một vòng"}
+    unit: "mol"
+    digits: 1
+  - key: two
+    label: {en: "After two rounds", vi: "Sau hai vòng"}
+    unit: "mol"
+    digits: 1
+  - key: rounds
+    label: {en: "Rounds until 1 percent of the error is left", vi: "Số vòng để sai số còn 1 phần trăm"}
+say:
+  climb:
+    en: "A staircase that leads to the crossing. Turn the slope to 0.97: how many stairs do you need now?"
+    vi: "Một cầu thang dẫn tới chỗ hai đường cắt nhau. Xoay độ dốc tới 0,97: giờ cần bao nhiêu bậc?"
+  level:
+    en: "The slope is 1. The lines run side by side, and the staircase climbs for ever. This is a loop without a purge."
+    vi: "Độ dốc bằng 1. Hai đường chạy song song và cầu thang đi lên mãi. Đây là vòng tuần hoàn không có dòng xả."
+  away:
+    en: "The slope is above 1. Each stair is higher than the last one, and the rounds run away."
+    vi: "Độ dốc lớn hơn 1. Bậc sau cao hơn bậc trước, và các vòng chạy ra xa mãi."
+  once:
+    en: "The plant's line is level. One round brings you to the end, from any guess."
+    vi: "Đường của nhà máy nằm ngang. Dù đoán số nào, một vòng là tới đích."
+  spiral:
+    en: "The slope is below zero. The rounds swing from one side of the crossing to the other, and come nearer."
+    vi: "Độ dốc nhỏ hơn không. Các vòng dao động từ bên này sang bên kia chỗ cắt nhau, và tiến lại gần."
+  swing:
+    en: "The slope is minus 1. The guess jumps between two numbers for ever."
+    vi: "Độ dốc bằng trừ 1. Lần đoán nhảy qua nhảy lại giữa hai số mãi mãi."
+  wild:
+    en: "The slope is below minus 1. The rounds swing, and each swing is wider than the last one."
+    vi: "Độ dốc nhỏ hơn trừ 1. Các vòng dao động, lần sau rộng hơn lần trước."
+# The checks are worked out by hand: 77 / 0.22 = 350, 400 / 2.12 = 188.68. The rounds are the first k with slope^k below 0.01, as in the table of the chapter.
+checks:
+  - in: {slope: 0.78, height: 77, first: 0}
+    out: {one: 77, two: 137.06, end: 350, rounds: 19, say: climb}
+  - in: {slope: 0.5, height: 100, first: 400}
+    out: {one: 300, two: 250, end: 200, rounds: 7, say: climb}
+  - in: {slope: 0.9, height: 20, first: 0}
+    out: {one: 20, two: 38, end: 200, rounds: 44, say: climb}
+  - in: {slope: 0, height: 120, first: 50}
+    out: {one: 120, two: 120, end: 120, rounds: 1, say: once}
+  - in: {slope: 1, height: 40, first: 0}
+    out: {one: 40, two: 80, say: level}
+  - in: {slope: 1.25, height: 20, first: 0}
+    out: {one: 20, two: 45, end: -80, say: away}
+  - in: {slope: -0.5, height: 300, first: 100}
+    out: {one: 250, two: 175, end: 200, rounds: 7, say: spiral}
+  - in: {slope: -1, height: 400, first: 100}
+    out: {one: 300, two: 100, end: 200, say: swing}
+  - in: {slope: -1.3, height: 345, first: 100}
+    out: {one: 215, two: 65.5, end: 150, say: wild}

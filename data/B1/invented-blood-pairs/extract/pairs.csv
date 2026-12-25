@@ -1,0 +1,12 @@
+# INVENTED pairs of numbers, chosen by hand in fetch.py. They belong to no person. Do not read a blood test with them.
+pair,hydrogencarbonate_mmol_per_l,carbon_dioxide_mmol_per_l,ratio,ph
+A,24.0,1.20,20.0,7.40
+B,24.0,1.80,13.3,7.22
+C,16.0,1.20,13.3,7.22
+D,24.0,0.80,30.0,7.58
+E,32.0,1.20,26.7,7.53
+F,16.0,0.80,20.0,7.40
+G,32.0,1.60,20.0,7.40
+H,12.0,0.90,13.3,7.22
+I,30.0,2.00,15.0,7.28
+J,26.0,0.70,37.1,7.67
