@@ -713,6 +713,9 @@ number of atoms in a molecular graph: số nguyên tử trong một đồ thị 
 number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
 number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
 number of rings in a molecular graph: số vòng trong một đồ thị phân tử
+
+# O3 Physical Organic Chemistry
+
 acidity function: hàm acid
 observed rate constant with one partner in excess: hằng số tốc độ quan sát khi một chất rất dư
 substituent constant: hằng số nhóm thế
