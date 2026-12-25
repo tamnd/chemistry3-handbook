@@ -1,0 +1,7 @@
+"spread out: 2 steps, 1 pair": "toả ra: 2 bước, 1 cặp"
+"together: no step, 3 pairs": "ở chung: 0 bước, 3 cặp"
+"price of a step up, in coins": "giá một bước lên, xu"
+"cost in coins": "tổng tiền, xu"
+"spread out wins": "toả ra thắng"
+"together wins": "ở chung thắng"
+"A graph of the cost of six electrons against the price of a step up, from 0 to 14, for a pair that costs 7. The line for spread out climbs from 7 to 35. The line for together below stays at 21. They cross at 7: to the left spread out is cheaper, to the right together below.": "Đồ thị tổng tiền của sáu electron theo giá một bước lên, từ 0 đến 14, khi một cặp giá 7. Đường toả ra đi lên từ 7 đến 35. Đường ở chung bên dưới đứng yên ở 21. Hai đường cắt nhau ở 7: bên trái toả ra rẻ hơn, bên phải ở chung rẻ hơn."
