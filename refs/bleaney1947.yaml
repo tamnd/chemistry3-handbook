@@ -1,0 +1,14 @@
+key: bleaney1947
+type: article
+authors: [Brebis Bleaney, R. P. Penrose]
+title: "The inversion spectrum of ammonia at centimetre wave-lengths"
+journal: "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences"
+volume: 189
+number: 1018
+pages: "358-371"
+year: 1947
+doi: 10.1098/rspa.1947.0046
+accessed: 2026-12-24
+note: "Only the abstract was read, in the record of Crossref. The first number of the formula for the lines is 0.7935 per centimetre."
+uses:
+  F7/14: "The pair of ammonia, 0.7935 per centimetre."
