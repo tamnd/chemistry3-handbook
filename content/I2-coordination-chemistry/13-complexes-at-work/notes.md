@@ -54,9 +54,9 @@ Free gadolinium(III) does harm in the body [@domingo2025]. Used batteries go to 
 ## Credits for the pictures and the data {#sec:wrk-credits}
 
 - *A word gets darker*: photographs by Lord Skunk, 3 October 2006, in the public domain, by way of Wikimedia Commons (Eisengallustinte selbstgemacht schriftbild). We cut out the four pictures of the word and set them side by side.
-- *The page with holes*: Hessisches Landesarchiv, 31 August 2010 (Tintenfraß). Licence CC BY-SA 4.0, by way of Wikimedia Commons. We saved it again in a smaller size, and our copy has the same licence.
+- *The book with the holes*: Hessisches Landesarchiv, 31 August 2010 (Tintenfraß). Licence CC BY-SA 4.0, by way of Wikimedia Commons. We saved it again in a smaller size, and our copy has the same licence.
 - *The page of the Codex Sinaiticus*: in the public domain, by way of Wikimedia Commons (Matthew 9,23 to 10,17).
-- *The two medical pictures*: Hellerhoff, 2010. Licence CC BY-SA 3.0, by way of Wikimedia Commons. We saved them again, and our copy has the same licence.
+- *The two medical pictures*: Hellerhoff, 2010. Licence CC BY-SA 3.0, by way of Wikimedia Commons (Bluthirnschranke nach Infarkt nativ und KM). Unchanged.
 - *The crystals*: Prussian blue [@cod4343748], the gadolinium complex [@janicki2019], the iron catcher [@hossain1997] and the platinum square [@cod1538403] are from the Crystallography Open Database, the piece of DNA from the Protein Data Bank, entry 1AIO [@takahara1995]. We computed the distances from the places of the atoms.
 - *The constants of platinum* are from [@yotsuyanagi2002] and [@spiegel2026], the chloride of blood and cell from [@basu2010].
 - *The numbers of gadolinium* are from the table in [@do2022]. The names of the products are left out on purpose. C means a chain, R a ring.

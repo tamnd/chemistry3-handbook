@@ -60,7 +60,7 @@ One honest line about the black substance itself: nobody can draw you its exact 
 ## The page that eats itself {#sec:wrk-eats}
 
 ::: figure fig:wrk-damage {fig=i2-13-ink-eats-paper width=1}
-Damage by iron gall ink on a page in an archive. Where the ink stood thick, the paper has turned brown, cracked and fallen out. The holes are letters.
+Damage by iron gall ink in an old book of an archive. Where much ink stood, the paper has turned dark brown, cracked and fallen out.
 :::
 
 The same metal that makes the colour can break the paper. Paper is cellulose, long chains of sugar rings. Two things cut these chains [@nunes2026]:

@@ -20,8 +20,8 @@ Trials with patients began in 1972, and in 1978 it was approved as a medicine in
 
 Platinum(II) has eight d electrons, and four neighbours in a flat square. You know this from Chapter 4. Two of the neighbours are ammonia, two are chloride. The two ammonia stay on for practically the whole story. The two chlorides are the doors.
 
-::: figure fig:wrk-two-forms {fig=i2-13-two-forms-of-platinum width=1}
-The cis form and the trans form. The lengths, 204 pm to nitrogen and 232 pm to chlorine, are measured in a crystal of the trans form [@cod1538403]. The shapes are drawn as ideal squares and are not measured.
+::: figure fig:wrk-two-forms {fig=i2-13-two-forms-of-platinum width=1 interactive=cis-or-trans-platinum}
+The cis form and the trans form. The lengths, 204 pm to nitrogen and 232 pm to chlorine, are measured in a crystal of the trans form [@cod1538403]. The shapes are drawn as ideal squares and are not measured. Turn the square: no turn makes one form of the other.
 :::
 
 ## Full of chloride, empty of chloride {#sec:wrk-chloride}
@@ -70,8 +70,8 @@ $$\frac{K_1}{[\ce{Cl-}]} = \frac{5.2 \times 10^{-3}}{0.010} = 0.52$$
 *What this shows and what it does not.* We found a constant again that the authors had put in. It shows that we read the table right and that one constant is enough for three glasses. It does not show that a real cell does the same. A cell is not a glass, and it does not wait until nothing changes.
 :::
 
-::: figure fig:wrk-shares {fig=i2-13-shares-of-platinum width=1}
-How the three forms share the platinum when the chloride goes from much to little, computed with $K_1 = 5.3 \times 10^{-3}$ and a p*K*a of 7.0 for the water on the platinum, at pH 7.4. The marks are chloride of 103 and 4 mmol/L.
+::: figure fig:wrk-shares {fig=i2-13-shares-of-platinum width=1 interactive=how-much-is-open}
+How the three forms share the platinum when the chloride goes from much to little, computed with $K_1 = 5.3 \times 10^{-3}$ and a p*K*a of 7.0 for the water on the platinum, at pH 7.4. The marks are chloride of 103 and 4 mmol/L. In the moving figure you choose the chloride and the pH.
 :::
 
 ## The clock {#sec:wrk-platinum-clock}

@@ -24,8 +24,8 @@ But gadolinium(III) as a free ion does harm. It is nearly as large as calcium(II
 
 ## Eight hands and an open window {#sec:wrk-window}
 
-::: figure fig:wrk-cage {fig=i2-13-seven-spins-and-one-water width=1}
-Gadolinium(III) with a ring ligand, from a measured crystal [@janicki2019]. Four nitrogens of the ring below, four oxygens of its arms above, and on top one water. The numbers are distances in picometres.
+::: figure fig:wrk-cage {fig=i2-13-seven-spins-and-one-water width=1 interactive=nine-neighbours-turn}
+Gadolinium(III) with a ring ligand, from a measured crystal [@janicki2019]. Four nitrogens of the ring below, four oxygens of its arms above, and on top one water. The numbers are distances in picometres. Turn it, and look for the window.
 :::
 
 The ion is large and has room for nine neighbours. The ligand takes eight of the places: four nitrogens of a ring at 265 to 268 pm, and four oxygens at the ends of four arms, at 236 to 238 pm. This is what you know from Chapter 11, a ring and a claw in one.
