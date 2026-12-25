@@ -133,7 +133,7 @@ How many? A bacterium of 1 fL uses ten million ATP in a second [@bionumberspower
 - *(a)* How many ATP does it use from one division to the next?
 - *(b)* Which part of this is the price of its protein?
 - *(c)* How long would the stock of ATP last without loading?
-- *(d)* How many molecules of glucose does it burn for all this, at 30 ATP each? How heavy are they, and how heavy is the bacterium itself without its water, if it weighs about 1.1 pg and two thirds of that are water?
+- *(d)* How many molecules of glucose does it burn for all this, at 30 ATP each? How heavy are they, and how heavy is the bacterium itself without its water, if it weighs 1 pg and 70 percent of that is water?
 :::
 
 ::: exercise exr:nrg-brake-at-the-end {level=3 kind=context}
@@ -142,14 +142,14 @@ An engineer builds a path $\text{A} \to \text{B} \to \text{C} \to \text{P}$ and 
 - *(a)* By how much has C risen after one minute, if the steps before it go on as before? Compare this with the 9.6 mmol/L of ATP in a bacterium.
 - *(b)* Name two things that the cell loses by this, although it makes no P too much.
 - *(c)* After some time the first steps do slow down. Why, without any brake?
-- *(d)* In another path the line forks: from B one way goes to P and another way to R. Where do you put a brake for P, and where one for R? Which one would you *not* put on the step from A to B?
+- *(d)* In another path the line forks: from B one way goes to P and another way to R. Where do you put a brake for P, and where one for R? Why should neither of them close the step from A to B by itself?
 :::
 
 ::: exercise exr:nrg-nothing-shared {level=3 kind=derivation}
-In one vessel are glucose, phosphate, ATP and ADP. The phosphate is held at 10 mmol/L. $K_1 = 0.0038$ mol/L⁻¹ belongs to @eq:nrg-sugar and $K_2 = 2.2 \times 10^5$ mol/L to @eq:nrg-atp.
+In one vessel are glucose, phosphate, ATP and ADP. The phosphate is held at 10 mmol/L. $K_1 = 0.0038$ belongs to @eq:nrg-sugar and $K_2 = 2.2 \times 10^5$ to @eq:nrg-atp, both at 25 °C and for concentrations in mol/L.
 
 - *(a)* Two enzymes are there: one lets glucose take free phosphate, the other one lets water split ATP. Write down the ratio of glucose phosphate to glucose at balance. Does it contain anything of ATP?
 - *(b)* Now only one enzyme is there, and it hands the group from ATP to glucose. Write its balance with $K_1K_2$. How large is the ratio, while the cell holds 17 ATP for each ADP?
 - *(c)* All three enzymes are there, and nobody loads new ATP. Show that the ratio falls back to the one in (a).
-- *(d)* So what must be true of the enzyme that hands the group over, and of the free reaction of ATP with water, for a joined reaction to be of any use?
+- *(d)* So what must be true of the enzyme that hands the group over, and of the reaction of ATP with water, for a joined reaction to be of any use?
 :::
