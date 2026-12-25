@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-problem-hum-of-the-mains from figs/F5/f5-07-problems.py, function hum; fig:fou-problem-hum -->
-<metadata id="m3-figure">{"name": "f5-07-problem-hum-of-the-mains", "source": "figs/F5/f5-07-problems.py", "function": "hum", "labels": ["fig:fou-problem-hum"], "sha256": "2245fc341f4267be0d861e8807fe8eaf81b7c5e1c124f400485288f99d1222fc", "kind": "graph", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Left, a record of 2 seconds with one broad peak at 0.9 seconds and a fine wobble all along it. Right, a piece from 1.6 to 1.7 seconds, drawn wide: five even swings."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-problem-hum-of-the-mains", "source": "figs/F5/f5-07-problems.py", "function": "hum", "labels": ["fig:fou-problem-hum"], "sha256": "a2ed4d9838d8d8888bae88efdb09dd084bba7556ff72a38ceef9a851c63bc231", "kind": "graph", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Left, a record of 2 seconds with one broad peak at 0.9 seconds and a fine wobble all along it. Right, a piece from 1.6 to 1.7 seconds, drawn wide: five even swings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

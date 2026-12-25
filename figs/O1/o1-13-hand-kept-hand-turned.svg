@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-13-hand-kept-hand-turned from figs/O1/o1-13-hand-kept-hand-turned.py, function hand; fig:oxy-hand -->
-<metadata id="m3-figure">{"name": "o1-13-hand-kept-hand-turned", "source": "figs/O1/o1-13-hand-kept-hand-turned.py", "function": "hand", "labels": ["fig:oxy-hand"], "sha256": "6983dc6a8489a58d34594c7b0a9b74b44b265bed17b8420b660ff15c21179bc2", "kind": "structure", "alt": "On the left is (S)-1-phenylpropan-2-ol. The upper way: the proton is taken away, and the oxygen atom comes to ethyl bromide. The ether has the hand S, and it turns light by plus 23.5 degrees. The lower way: the sulfonate is made, still S, and ethanol comes from behind. The ether has the hand R and turns light by minus 19.9 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-hand-kept-hand-turned", "source": "figs/O1/o1-13-hand-kept-hand-turned.py", "function": "hand", "labels": ["fig:oxy-hand"], "sha256": "08a454f06c187f17abc5ac768a374c1c97ad61a91a82efbc33224a72cc958862", "kind": "structure", "alt": "On the left is (S)-1-phenylpropan-2-ol. The upper way: the proton is taken away, and the oxygen atom comes to ethyl bromide. The ether has the hand S, and it turns light by plus 23.5 degrees. The lower way: the sulfonate is made, still S, and ethanol comes from behind. The ether has the hand R and turns light by minus 19.9 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

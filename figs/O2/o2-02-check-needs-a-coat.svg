@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-02-check-needs-a-coat from figs/O2/o2-02-check-needs-a-coat.py, function needs; fig:add-check-coat -->
-<metadata id="m3-figure">{"name": "o2-02-check-needs-a-coat", "source": "figs/O2/o2-02-check-needs-a-coat.py", "function": "needs", "labels": ["fig:add-check-coat"], "sha256": "8567afa9e1567082dc0c68f29698f33a22fd456aefc0bf0f7ad29570f8f3d7e5", "kind": "structure", "alt": "Four plans. A: a ring with a ketone and an ester, the ester shall become a CH2OH group, with a strong hydride. B: the same ring, the ketone shall become an OH group, with a mild hydride. C: a ring with an ester only, which shall become a CH2OH group, with a strong hydride. D: a ring with a ketone and an OCH3 group, the ketone shall become an OH group, with a strong hydride."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-check-needs-a-coat", "source": "figs/O2/o2-02-check-needs-a-coat.py", "function": "needs", "labels": ["fig:add-check-coat"], "sha256": "2539fa7a7ff9281725fac11e38ad19a03c2f82e0e32dbaae4bfac36b72f541ca", "kind": "structure", "alt": "Four plans. A: a ring with a ketone and an ester, the ester shall become a CH2OH group, with a strong hydride. B: the same ring, the ketone shall become an OH group, with a mild hydride. C: a ring with an ester only, which shall become a CH2OH group, with a strong hydride. D: a ring with a ketone and an OCH3 group, the ketone shall become an OH group, with a strong hydride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

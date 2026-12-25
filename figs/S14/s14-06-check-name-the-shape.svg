@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure s14-06-check-name-the-shape from figs/S14/s14-06-check-name-the-shape.py, function name_it; fig:shp-check-name-the-shape -->
-<metadata id="m3-figure">{"name": "s14-06-check-name-the-shape", "source": "figs/S14/s14-06-check-name-the-shape.py", "function": "name_it", "labels": ["fig:shp-check-name-the-shape"], "sha256": "602cacfe29384771920c4e381435ddd80018fdca3e6a603dd3699da5cd04b0bf", "kind": "molecule-3d", "alt": "Four models, A to D. A: Si with four H and no lone pair. B: O with two F and two orange drops. C: N with three F below and one orange drop on top. D: B with three F in one plane and no lone pair."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-check-name-the-shape", "source": "figs/S14/s14-06-check-name-the-shape.py", "function": "name_it", "labels": ["fig:shp-check-name-the-shape"], "sha256": "0c86b88ba62e48b12a5893a3e321eb307855c3bb09d59ae1d46f6dd52c3996e7", "kind": "molecule-3d", "alt": "Four models, A to D. A: Si with four H and no lone pair. B: O with two F and two orange drops. C: N with three F below and one orange drop on top. D: B with three F in one plane and no lone pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

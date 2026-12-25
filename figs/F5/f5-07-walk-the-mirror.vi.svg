@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-07-walk-the-mirror from figs/F5/f5-07-mirror.py, function walk; fig:fou-walk -->
-<metadata id="m3-figure">{"name": "f5-07-walk-the-mirror", "source": "figs/F5/f5-07-mirror.py", "function": "walk", "labels": ["fig:fou-walk"], "sha256": "1240af893c2c9f7966cd31d63decad72dfc366bd0b1d57d2e5c21da3ffb14486", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "The record of a lamp with many colours, drawn from minus 30 to 30 micrometres of path difference: a high burst at zero and a flat line on both sides. Beyond that the axis goes on empty to 60 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-walk-the-mirror", "source": "figs/F5/f5-07-mirror.py", "function": "walk", "labels": ["fig:fou-walk"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "The record of a lamp with many colours, drawn from minus 30 to 30 micrometres of path difference: a high burst at zero and a flat line on both sides. Beyond that the axis goes on empty to 60 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

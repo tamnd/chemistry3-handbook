@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure o1-09-heavy-hydrogen from figs/O1/o1-09-heavy-hydrogen.py, function heavy; fig:eli-heavy -->
-<metadata id="m3-figure">{"name": "o1-09-heavy-hydrogen", "source": "figs/O1/o1-09-heavy-hydrogen.py", "function": "heavy", "labels": ["fig:eli-heavy"], "sha256": "15f6c3409ace7acb66ed2449f4f1c65b741253031b57bde7f25b705a3e73a0bf", "kind": "energy-profile", "alt": "A valley on the left and a pass on the right. In the valley two short levels are drawn: the upper one for C-H, the lower one for C-D, 4.6 kJ/mol apart. Two vertical arrows go up to the height of the pass. The arrow from C-D is longer."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-heavy-hydrogen", "source": "figs/O1/o1-09-heavy-hydrogen.py", "function": "heavy", "labels": ["fig:eli-heavy"], "sha256": "d486760fe7adc0ccc30499a3fd81d0a62a011b4d466d6b3a5fef6381ec552e6e", "kind": "energy-profile", "alt": "A valley on the left and a pass on the right. In the valley two short levels are drawn: the upper one for C-H, the lower one for C-D, 4.6 kJ/mol apart. Two vertical arrows go up to the height of the pass. The arrow from C-D is longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
