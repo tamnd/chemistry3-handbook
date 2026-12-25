@@ -6,10 +6,10 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-06-what-flows", size=(FULL, 2.35), kind="drawing",
-        alt="Three glasses that lie on their sides on a table. At p = 0.45 the liquid has run out into a flat pool. At 0.50 a thick tongue hangs out of the glass. At 0.60 the block stays in the glass. The net has 0, 0 and 70 percent, and the loose molecules have 14.5 units, no limit, and 7.4 units.")
+        alt="Three glasses that lie on their sides on a table. At p = 0.45 the liquid has run out into a flat pool. At 0.50 a thick tongue hangs out of the glass. At 0.60 the block stays in the glass. The net has 0, 0 and 70 percent, and the loose molecules have 14.5 units, no limit, and 7.0 units.")
 def what_flows(c):
     page(c, FULL, 2.35)
-    for k, (p, a, b) in enumerate([("0.45", "0", "14.5"), ("0.50", "0", "no limit"), ("0.60", "70", "7.4")]):
+    for k, (p, a, b) in enumerate([("0.45", "0", "14.5"), ("0.50", "0", "no limit"), ("0.60", "70", "7.0")]):
         x, y = 0.45 + 4.4 * k, 3.5
         c.segment((x - 0.15, y - 0.04), (x + 4.0, y - 0.04), color=GREY, width=1.4)
         fill = tint(TWO, 0.72)
@@ -26,3 +26,5 @@ def what_flows(c):
         lines(c, x + 1.9, 1.45, ["mass average of the", "loose molecules:"], "mutedtext")
         words(c, x + 1.9, 0.65, b + (" units" if k != 1 else ""))
     assert round(mass_mean(0.45), 1) == 14.5 and round(100 * (1 - loose(0.6))) == 70
+    # a loose unit has a link at an arm with the chance 1 - p, so the loose molecules at 0.60 are those of a mixture at 0.40
+    assert round(mass_mean(1 - 0.6), 1) == 7.0

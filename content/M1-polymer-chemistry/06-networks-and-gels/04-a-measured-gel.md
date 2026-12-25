@@ -52,7 +52,7 @@ The tree assumed that each link goes to a new unit. In a real mixture two arms o
 The same six units with links in two ways. Left: each link goes to a new unit. Right: one link closes a ring, and one unit is left outside. The number of links is the same.
 :::
 
-How many links must be wasted to explain the measurement? The net needs 59 good links where the count has 59. When the gel came, 66 of 100 arms had reacted. So 7 of them went into rings, and that is about one link in nine.
+How many links must be wasted to explain the measurement? By the count the net needs 59 of 100 arms in good links. When the gel came, 66 of 100 arms had reacted. So 7 of them went into rings, and that is about one link in nine.
 
 The authors did this with their full theory. When 6 of 100 arms close rings, the theory gives a gel at 0.65, and with 11 it gives 0.70 [@strachota2019]. The measured 0.66 lies in this range.
 

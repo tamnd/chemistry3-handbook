@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m1-06-what-flows from figs/M1/m1-06-what-flows.py, function what_flows; fig:gel-what-flows -->
-<metadata id="m3-figure">{"name": "m1-06-what-flows", "source": "figs/M1/m1-06-what-flows.py", "function": "what_flows", "labels": ["fig:gel-what-flows"], "sha256": "9cf8de7528d15d071556be38a1917d443b51c617c58a6c93b070b363d44de532", "kind": "drawing", "alt": "Three glasses that lie on their sides on a table. At p = 0.45 the liquid has run out into a flat pool. At 0.50 a thick tongue hangs out of the glass. At 0.60 the block stays in the glass. The net has 0, 0 and 70 percent, and the loose molecules have 14.5 units, no limit, and 7.4 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-what-flows", "source": "figs/M1/m1-06-what-flows.py", "function": "what_flows", "labels": ["fig:gel-what-flows"], "sha256": "172073570b541207fcc2a60e65fdac1ba618d82161aa70686e641c46e2d3b23d", "kind": "drawing", "alt": "Three glasses that lie on their sides on a table. At p = 0.45 the liquid has run out into a flat pool. At 0.50 a thick tongue hangs out of the glass. At 0.60 the block stays in the glass. The net has 0, 0 and 70 percent, and the loose molecules have 14.5 units, no limit, and 7.0 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -425,7 +425,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-23" x="286.393" y="147.512"/>
 <use xlink:href="#glyph-1-20" x="290.554" y="147.512"/>
-<use xlink:href="#glyph-1-19" x="292.522" y="147.512"/>
+<use xlink:href="#glyph-1-4" x="292.522" y="147.512"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-17" x="298.919" y="147.512"/>

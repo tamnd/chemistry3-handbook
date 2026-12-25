@@ -77,5 +77,5 @@ A maker wants a thick liquid and no gel. Her units with three arms react until 9
 :::
 
 ::: exercise exr:gel-apart-again {level=3 kind=context}
-**A net that can be undone.** The mixture of @sec:gel-one-measured is a gel at 70 °C. When it was heated slowly, the paper found the border between gel and liquid near 97 °C. Explain with $p$ and $p_\mathrm{c}$ what happens in the heat. Is any chain cut? What would a chemist gain if a tyre were such a net? What would go wrong on a hot road? Compare with a cured glue and with a dessert.
+**A net that can be undone.** The mixture of @sec:gel-one-measured is a gel at 70 °C. With slow cooling and slow heating, the paper found the border between gel and liquid near 97 °C. Explain with $p$ and $p_\mathrm{c}$ what happens in the heat. Is any chain cut? What would a chemist gain if a tyre were such a net? What would go wrong on a hot road? Compare with a cured glue and with a dessert.
 :::

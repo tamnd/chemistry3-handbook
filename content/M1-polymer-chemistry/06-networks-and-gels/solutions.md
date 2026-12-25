@@ -70,7 +70,7 @@ V is ethane-1,2-diamine, with four N−H bonds and so four arms. In W a methyl g
 :::
 
 ::: solution exr:gel-loose-mass
-The curve is at 20 percent near $p = 0.63$ (@fig:gel-answer-loose-mass). By computing: $u = 0.20^{1/3} = 0.585$ and $p = 1/(1 + u) = 0.631$. So 37 percent of the arms are still free. For 2 percent it is $u = 0.271$ and $p = 0.787$, with 21 percent free. The loose part is ten times smaller, and the free arms have not even become half as many. The loose share tells little about how far the reaction has gone.
+The curve is at 20 percent near $p = 0.63$ (@fig:gel-answer-loose-mass). By computing: $u = 0.20^{1/3} = 0.585$ and $p = 1/(1 + u) = 0.631$. So 37 percent of the arms are still free. For 2 percent it is $u = 0.271$ and $p = 0.787$, with 21 percent free. The loose part is ten times smaller, and the free arms have not even become half as many. So a loose share ten times smaller does not mean that ten times fewer arms are free.
 
 ::: figure fig:gel-answer-loose-mass {fig=m1-06-answer-loose-mass width=1}
 The two readings on the curve of the problem. Computed.
@@ -146,7 +146,7 @@ At the border $sp^2(f-1) = 1$ with $p = 1$. For the picture think of knots whose
 
 *By a count.* All arms of the knots hold a partner. Come into a knot by one arm, and $f - 1$ arms lead on. Each holds a partner, but only the share $s$ of the far ends holds a next knot. So $s(f-1)$ new knots follow, and below 1 each tree ends.
 
-*Four arms.* At $s = \tfrac13$ there are three ends of partners for each arm. So there are $4\times3 = 12$ ends, or six partners for each knot. Many partners swim without a knot. The finished molecules are small and finite trees, and each of their arms ends with a partner that has one free end.
+*Four arms.* At $s = \tfrac13$ there are three ends of partners for each arm. So there are $4\times3 = 12$ ends, or six partners for each knot. Many partners swim without a knot. Each knot leads to one new knot, as a mean. So this mixture stands at the border and not behind it. Below the border all molecules are finite trees, and their outer arms end with a partner that has one free end. Towards the border the largest trees grow without a limit.
 :::
 
 ::: hint exr:gel-how-much-thinner

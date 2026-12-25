@@ -36,7 +36,7 @@ Two dangers come with such a mixture before it is hard. *The skin:* parts of a r
 
 ## Rubber with a few knots {#sec:gel-rubber}
 
-The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. In 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States eight weeks later. Accounts differ on how much Hancock had learned from samples of Goodyear.
+The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. In 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States in 1844. Accounts differ on how much Hancock had learned from samples of Goodyear.
 
 What had the sulfur done? It had tied the chains to each other. A bridge of one or of several sulfur atoms goes from a carbon atom of one chain to a carbon atom of the next one [@wikipediavulcanization2026]. This is [vulcanization]{.idx}.
 
@@ -55,7 +55,7 @@ A bowling ball of \qty{5}{kg} is one net, and we forget the parts that are not t
 :::
 
 ::: figure fig:gel-one-molecule-as-large-as-a-bowling-ball {fig=m1-06-one-molecule-as-large-as-a-bowling-ball width=1}
-Four molecules on one axis for the mass of a single molecule: water, a chain of a plastic bag, the largest molecule of a sample near the gel point, and the ball. The axis goes up in factors of a million.
+Four molecules on one axis for the mass of a single molecule: water, a chain of a plastic bag, the largest molecule of a sample near the gel point (an example), and the ball. The axis goes up in factors of a million.
 :::
 
 ## Nets that let go {#sec:gel-weak-nets}
@@ -76,7 +76,7 @@ The count of arms holds for all three. But for weak links $p$ is not a history o
 
 Take a net whose chains like water. The water goes in and pushes the chains apart. The knots do not let go, so the net swells until the pull of its chains is as strong as the push of the water. It does not dissolve.
 
-This is the powder in a nappy. In pure water it can take up 300 times its weight [@wikipediasuperabsorbent2026]. In salt water it is much less, about 50 times by the same page, which has no source for this number. Urine has salts in it. The number of knots matters too: *few* knots give a net that swells a lot and is soft, and many knots give a firm one that swells less.
+This is the powder in a nappy. It is a fine dust that does not belong in eyes or lungs, so a nappy stays closed. In pure water it can take up 300 times its weight [@wikipediasuperabsorbent2026]. In salt water it is much less, about 50 times by the same page, which has no source for this number. Urine has salts in it. The number of knots matters too: *few* knots give a net that swells a lot and is soft, and many knots give a firm one that swells less.
 
 ## Which nets can melt? {#sec:gel-melt-or-not}
 

@@ -8,9 +8,9 @@ A bubble in a mixture that is getting hard, at four times. It rises more and mor
 
 Two liquids are mixed in a glass, and a bubble of air rises in them. The liquids react with each other. After some time the bubble rises more slowly, because the mixture has become thicker. This goes on for a while, and nothing strange happens.
 
-Then, within a short time, the bubble stops. It hangs in the middle of the glass and does not move again. Turn the glass over, and nothing runs out.
+Then, within a short time, the bubble stops. It hangs in the middle of the glass and does not move again. If the glass were turned over, nothing would run out.
 
-You may think that the reaction is over now. It is not. In one mixture that was measured in this way, about a third of the ends had not reacted when the flow stopped [@strachota2019]. They went on reacting afterwards. So the mixture did not stop flowing because it was *finished*. Something else happened at that moment.
+You may think that the reaction is over now. It is not. In one mixture that was measured, about a third of the ends had not reacted when the flow stopped [@strachota2019]. They went on reacting afterwards. So the mixture did not stop flowing because it was *finished*. Something else happened at that moment.
 
 What was it? The answer is a count of arms, and you can draw it on a sheet of paper.
 
