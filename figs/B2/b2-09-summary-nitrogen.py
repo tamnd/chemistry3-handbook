@@ -13,7 +13,7 @@ def summary_nitrogen(c):
     page(c, FULL, 2.5)
     for k, t in enumerate(("hands", "disguise", "circle", "price")):
         x = 0.2 + 3.3 * k
-        c.rounded_rect(x, 0.2, x + 3.14, 5.35, 0.15, color=METAL, width=0.8, fill="white")
+        c.rounded_rect(x, 0.2, x + 3.14, 5.35, 0.15, color=METAL, width=0.8)
         words(c, x + 1.57, 5.75, rf"\textbf{{{t}}}")
     hand(c, 1.0, 2.6, False, 1.3)
     hand(c, 2.55, 2.6, True, 1.3)

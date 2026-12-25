@@ -1,6 +1,6 @@
 """B2, Chapter 9: check which rises."""
 
-from _b2_09 import GREY, NITROGEN, WRONG, level, page, words
+from _b2_09 import GREY, NITROGEN, WRONG, level, lines, page
 from chb.figlib import FULL, figure
 
 
@@ -11,4 +11,4 @@ def check_which_rises(c):
     page(c, FULL, 1.95)
     for k, (t, s) in enumerate((("citrulline", 0.9), ("argininosuccinate", 0.04), ("arginine", 0.08))):
         level(c, 1.9 + 4.1 * k, 1.0, 1.5, 3.5, s, WRONG if s > 0.5 else NITROGEN, t, 0.2)
-    words(c, 13.2, 2.05, "healthy level", GREY, "left")
+    lines(c, 12.55, 1.91, ["healthy", "level"], GREY)

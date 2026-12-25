@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b2-09-check-which-rises from figs/B2/b2-09-check-which-rises.py, function check_which_rises; fig:ure-check-which-rises -->
-<metadata id="m3-figure">{"name": "b2-09-check-which-rises", "source": "figs/B2/b2-09-check-which-rises.py", "function": "check_which_rises", "labels": ["fig:ure-check-which-rises"], "sha256": "94a25bb8a79b2b25e398f0cc08e97e0c5929e7bbc7518a47c5f3d19c7cdddb9c", "kind": "graph", "alt": "Three vessels with levels and a dashed line for the healthy level. Citrulline stands many times above its line. Argininosuccinate and arginine stand below their lines."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-check-which-rises", "source": "figs/B2/b2-09-check-which-rises.py", "function": "check_which_rises", "labels": ["fig:ure-check-which-rises"], "sha256": "cdd00331b48473b412e7153191cd4461de6ab791d86a9a83685d10f28392f7cb", "kind": "graph", "alt": "Three vessels with levels and a dashed line for the healthy level. Citrulline stands many times above its line. Argininosuccinate and arginine stand below their lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,23 +102,25 @@
 <use xlink:href="#glyph-0-7" x="313.674" y="117.698"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-12" x="318.951" y="81.868"/>
-<use xlink:href="#glyph-0-7" x="323.764" y="81.868"/>
-<use xlink:href="#glyph-0-8" x="327.762" y="81.868"/>
-<use xlink:href="#glyph-0-5" x="331.85" y="81.868"/>
-<use xlink:href="#glyph-0-2" x="334.212" y="81.868"/>
-<use xlink:href="#glyph-0-12" x="337.038" y="81.868"/>
-<use xlink:href="#glyph-0-13" x="341.851" y="81.868"/>
+<use xlink:href="#glyph-0-12" x="335.676" y="85.6"/>
+<use xlink:href="#glyph-0-7" x="340.489" y="85.6"/>
+<use xlink:href="#glyph-0-8" x="344.487" y="85.6"/>
+<use xlink:href="#glyph-0-5" x="348.575" y="85.6"/>
+<use xlink:href="#glyph-0-2" x="350.937" y="85.6"/>
+<use xlink:href="#glyph-0-12" x="353.763" y="85.6"/>
+<use xlink:href="#glyph-0-13" x="358.576" y="85.6"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-5" x="348.694" y="81.868"/>
-<use xlink:href="#glyph-0-7" x="351.055" y="81.868"/>
+<use xlink:href="#glyph-0-5" x="340.914" y="96.743"/>
+<use xlink:href="#glyph-0-7" x="343.275" y="96.743"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-14" x="355" y="81.868"/>
+<use xlink:href="#glyph-0-14" x="347.22" y="96.743"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-7" x="359.374" y="81.868"/>
-<use xlink:href="#glyph-0-5" x="363.373" y="81.868"/>
+<use xlink:href="#glyph-0-7" x="351.594" y="96.743"/>
+</g>
+<g fill="#6b7280">
+<use xlink:href="#glyph-0-5" x="355.584" y="96.743"/>
 </g>
 </svg>

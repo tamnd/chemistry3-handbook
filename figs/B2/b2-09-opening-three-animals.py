@@ -13,7 +13,7 @@ def opening_three_animals(c):
     page(c, FULL, 2.75)
     for k, t in enumerate(("in water: ammonia", "on a roof: uric acid", "in a field: urea")):
         x = 0.2 + 4.42 * k
-        c.rounded_rect(x, 0.2, x + 4.2, 6.75, 0.15, color=METAL, width=0.8, fill="white")
+        c.rounded_rect(x, 0.2, x + 4.2, 6.75, 0.15, color=METAL, width=0.8)
         words(c, x + 2.1, 0.6, t)
     c.polygon([(0.2, 3.5), (4.4, 3.5), (4.4, 5.9), (0.2, 5.9)], fill=WATER, color=None)
     c.path([(0.2 + 0.05 * i, 5.9 + 0.06 * math.sin(i / 3)) for i in range(85)], color="#60A5FA", width=1.2)
@@ -40,12 +40,12 @@ def opening_three_animals(c):
         c.segment((u, 4.0), (u + 0.08 * (-1) ** i, 4.35 + 0.12 * (i % 3)), color=RIGHT, width=0.9)
     tail_ = [(x + 3.0 + 0.045 * i, 4.35 + 0.12 * math.sin(i / 4)) for i in range(22)]
     c.path(tail_, color=INK, width=1.2)
-    c.polygon([(x + 2.2 + 0.85 * math.cos(math.radians(a)), 4.15 + 0.75 * math.sin(math.radians(a))) for a in range(0, 181, 6)], fill=tint(GREY, 0.55), color=INK, width=1.1)
     c.polygon([(x + 0.75, 4.3), (x + 1.35, 4.8), (x + 1.75, 4.7), (x + 1.75, 4.15), (x + 1.0, 4.15)], fill=tint(GREY, 0.55), color=INK, width=1.1)
+    c.polygon([(x + 2.2 + 0.85 * math.cos(math.radians(a)), 4.15 + 0.75 * math.sin(math.radians(a))) for a in range(0, 181, 6)], fill=tint(GREY, 0.55), color=INK, width=1.1)
     c.circle((x + 1.55, 4.9), 0.22, fill=tint(GREY, 0.55), color=INK, width=1.1)
     c.circle((x + 1.2, 4.5), 0.05, fill=INK, color=INK)
     disc(c, (2.3, 2.1), NITROGEN, 0.42)
     c.text((2.3, 2.1), r"$\mathrm{NH_3}$", gap=0, color="#1D4ED8")
-    u = [(0, 1), (0, 2), (0.866, 0.5), (0.866, -0.5), (0, -1), (0, -2), (-0.866, -0.5), (-0.866, 0.5), (1.817, -0.809), (2.405, 0), (3.405, 0), (1.817, 0.809)]
+    u = [(0, 1), (0, 2), (0.866, 0.5), (0.866, -0.5), (0, -1), (-0.866, -0.5), (-1.732, -1), (-0.866, 0.5), (1.817, -0.809), (2.405, 0), (3.405, 0), (1.817, 0.809)]
     molecule(c, (6.0, 2.62), "C1(=O)C2=C(NC(=O)N1)NC(=O)N2", [(a / 0.8660254, b) for a, b in u], 0.62, [(5, NITROGEN), (8, NITROGEN), (9, NITROGEN), (12, NITROGEN)])
     molecule(c, (10.45, 1.75), "NC(=O)N", [(0, 0), (1, 0.5), (1, 1.5), (2, 0)], 0.8, [(1, NITROGEN), (4, NITROGEN)])

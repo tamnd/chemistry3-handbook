@@ -25,6 +25,6 @@ def drop_of_blood_on_paper(c):
         ink = WRONG if s > 2 else NITROGEN
         c.polygon([(x, 1.0), (x + 0.5, 1.0), (x + 0.5, 1.0 + s), (x, 1.0 + s)], fill=tint(ink, 0.6), color=ink, width=1.0)
         c.segment((x - 0.1, 1.0 + u), (x + 0.6, 1.0 + u), color=GREY, width=1.1, dash="dashed", layer=3)
-    words(c, 10.4, 4.2, "one crowd: which step", WRONG, "right")
-    words(c, 10.4, 3.78, "is behind it?", WRONG, "right")
+    words(c, 10.25, 4.2, "one crowd: which step", WRONG, "right")
+    words(c, 10.25, 3.78, "is behind it?", WRONG, "right")
     words(c, 10.0, 0.5, "dashed: the healthy level")
