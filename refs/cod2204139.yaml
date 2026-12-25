@@ -10,3 +10,4 @@ note: "P 1 21/c 1, measured at 298 K. From Acta Crystallographica E 60, 2004, pa
 uses:
   I2/04: "Six water at 206 to 210 pm from cobalt, computed from the cell."
   I2/07: "Six water at 206.4, 210.0 and 210.4 pm from cobalt, computed from the cell."
+  F7/12: "The distances from cobalt to its six water molecules, computed from the cell."

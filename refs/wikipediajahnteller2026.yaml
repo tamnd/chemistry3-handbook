@@ -3,9 +3,10 @@ type: web
 title: "Jahn-Teller effect"
 publisher: Wikipedia
 year: 2026
-url: https://en.wikipedia.org/wiki/Jahn%E2%80%93Teller_effect
+url: "https://en.wikipedia.org/wiki/Jahn%E2%80%93Teller_effect"
 accessed: 2026-12-24
 open: true
-note: "The works that the page cites were not opened."
+note: "The page says that most of the pulled octahedra are long and only a few flat, and that the theorem does not tell the direction. The papers that the page cites were not opened."
 uses:
+  F7/12: "Long octahedra are the usual case, and the theorem does not say which way."
   I2/07: "The statement of the theorem, and which numbers of d electrons show a strong effect."
