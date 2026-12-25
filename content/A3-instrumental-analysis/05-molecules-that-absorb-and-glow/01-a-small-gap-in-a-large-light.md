@@ -57,7 +57,7 @@ How far one reading may be wrong, in percent of the amount, for a colour and for
 
 @fig:glw-noise-two-ways has both ways over many concentrations. On the left, where little substance is, the glow wins by a factor of hundreds. On the right the colour is as good, and it is simpler. Note one more thing: the glow also has an end on the left. No water is dark in full. What gives light in a cup without quinine? We come to this in @sec:glw-blank.
 
-Of course not each molecule helps us. Most substances take light in and give none out. A colour works for all that absorb. A glow works for the few that shine, and this is a gift as well, because the others in the cup stay dark.
+Not every molecule helps us. Most substances take light in and give none out. A colour works for all that absorb. A glow works for the few that shine, and this is a gift as well, because the others in the cup stay dark.
 
 ::: check chk:glw-gap
 1. @fig:glw-check-light has the light behind four cups. The light before each cup is 100. Which cup has the absorbance 0.01, and which has 0.3?

@@ -8,6 +8,7 @@ A closed bottle of tonic water stands on a window sill. In the middle of the roo
 Two closed bottles at a window by day, seen from above and from the side. Left: water. Right: tonic water. The blue sits only on the side where the light comes in. Drawn, not photographed.
 :::
 
+<!-- chb:allow W002 quotation of Herschel -->
 Where does the blue come from? It is not a blue dye, for what you see *through* the bottle has no blue in it. In 1845 John Herschel looked at a liquid with the same substance, quinine. "Though perfectly transparent and colourless when held between the eye and the light", he wrote, it shows "an extremely vivid and beautiful celestial blue colour" in other directions [@herschel1845, pages 143 and 144]. He was sure that he had never seen anything like it.
 
 ::: figure fig:glw-three-views {fig=a3-05-three-views-glow width=1}
