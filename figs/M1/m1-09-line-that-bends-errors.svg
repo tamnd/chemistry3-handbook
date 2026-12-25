@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.67pt" height="226.87pt" viewBox="0 0 347.67 226.87">
-<!-- figure m1-09-line-that-bends-errors from figs/M1/m1-09-line-that-bends-errors.py, function line_that_bends_errors; no label -->
-<metadata id="m3-figure">{"name": "m1-09-line-that-bends-errors", "source": "figs/M1/m1-09-line-that-bends-errors.py", "function": "line_that_bends_errors", "labels": [], "sha256": "bd345e2e5d4d5be668c0c1982f9ab7740d0ae4f18a5b7aa418abf35190f3c517", "kind": "graph", "alt": "Seven points and a straight line. Six points sit near the lower left corner. The seventh lies far up, and its error of one hundredth in the chain is a bar across the whole width of the graph."}</metadata>
+<!-- figure m1-09-line-that-bends-errors from figs/M1/m1-09-line-that-bends-errors.py, function line_that_bends_errors; fig:cop-bent-errors -->
+<metadata id="m3-figure">{"name": "m1-09-line-that-bends-errors", "source": "figs/M1/m1-09-line-that-bends-errors.py", "function": "line_that_bends_errors", "labels": ["fig:cop-bent-errors"], "sha256": "bd345e2e5d4d5be668c0c1982f9ab7740d0ae4f18a5b7aa418abf35190f3c517", "kind": "graph", "alt": "Seven points and a straight line. Six points sit near the lower left corner. The seventh lies far up, and its error of one hundredth in the chain is a bar across the whole width of the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

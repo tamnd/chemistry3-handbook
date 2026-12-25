@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure m1-09-like-a-boiling-diagram from figs/M1/m1-09-like-a-boiling-diagram.py, function like_a_boiling_diagram; no label -->
-<metadata id="m3-figure">{"name": "m1-09-like-a-boiling-diagram", "source": "figs/M1/m1-09-like-a-boiling-diagram.py", "function": "like_a_boiling_diagram", "labels": [], "sha256": "5faf41134ab560684e4afc0377f0b488af36f9fce9ea51d2cd10ffe517a83eaa", "kind": "graph", "alt": "Two square graphs with the same curve. Left: the share in the vapour against the share in the liquid for a liquid with four times the vapour pressure of the other. Right: the share in the chain against the share in the mixture for the ratios 4 and one quarter."}</metadata>
+<!-- figure m1-09-like-a-boiling-diagram from figs/M1/m1-09-like-a-boiling-diagram.py, function like_a_boiling_diagram; fig:cop-like-a-boiling-diagram -->
+<metadata id="m3-figure">{"name": "m1-09-like-a-boiling-diagram", "source": "figs/M1/m1-09-like-a-boiling-diagram.py", "function": "like_a_boiling_diagram", "labels": ["fig:cop-like-a-boiling-diagram"], "sha256": "5faf41134ab560684e4afc0377f0b488af36f9fce9ea51d2cd10ffe517a83eaa", "kind": "graph", "alt": "Two square graphs with the same curve. Left: the share in the vapour against the share in the liquid for a liquid with four times the vapour pressure of the other. Right: the share in the chain against the share in the mixture for the ratios 4 and one quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

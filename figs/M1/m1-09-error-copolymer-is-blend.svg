@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m1-09-error-copolymer-is-blend from figs/M1/m1-09-error-copolymer-is-blend.py, function error_copolymer_is_blend; no label -->
-<metadata id="m3-figure">{"name": "m1-09-error-copolymer-is-blend", "source": "figs/M1/m1-09-error-copolymer-is-blend.py", "function": "error_copolymer_is_blend", "labels": [], "sha256": "b1ea800c5808e8588a8bbc2429876f73c5f7f2435c384f70cf8613d04c935b55", "kind": "drawing", "alt": "Two boxes. Left a mixture of two plastics: some chains only of full beads, others only of open beads, in separate places. Right a copolymer: each chain has both kinds."}</metadata>
+<!-- figure m1-09-error-copolymer-is-blend from figs/M1/m1-09-error-copolymer-is-blend.py, function error_copolymer_is_blend; fig:cop-error-blend -->
+<metadata id="m3-figure">{"name": "m1-09-error-copolymer-is-blend", "source": "figs/M1/m1-09-error-copolymer-is-blend.py", "function": "error_copolymer_is_blend", "labels": ["fig:cop-error-blend"], "sha256": "b1ea800c5808e8588a8bbc2429876f73c5f7f2435c384f70cf8613d04c935b55", "kind": "drawing", "alt": "Two boxes. Left a mixture of two plastics: some chains only of full beads, others only of open beads, in separate places. Right a copolymer: each chain has both kinds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

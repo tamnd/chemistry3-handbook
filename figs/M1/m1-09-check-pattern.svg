@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure m1-09-check-pattern from figs/M1/m1-09-check-pattern.py, function check_pattern; no label -->
-<metadata id="m3-figure">{"name": "m1-09-check-pattern", "source": "figs/M1/m1-09-check-pattern.py", "function": "check_pattern", "labels": [], "sha256": "42a4d4b5bd32b9f26c91aa4f58ded897d54045760b5958fc7716118e28cd6218", "kind": "particles", "alt": "A chain of twenty-four units. After a full bead there is nearly always an open one and after an open bead nearly always a full one. Two full beads are neighbours at one place, two open beads at another."}</metadata>
+<!-- figure m1-09-check-pattern from figs/M1/m1-09-check-pattern.py, function check_pattern; fig:cop-check-pattern -->
+<metadata id="m3-figure">{"name": "m1-09-check-pattern", "source": "figs/M1/m1-09-check-pattern.py", "function": "check_pattern", "labels": ["fig:cop-check-pattern"], "sha256": "42a4d4b5bd32b9f26c91aa4f58ded897d54045760b5958fc7716118e28cd6218", "kind": "particles", "alt": "A chain of twenty-four units. After a full bead there is nearly always an open one and after an open bead nearly always a full one. Two full beads are neighbours at one place, two open beads at another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

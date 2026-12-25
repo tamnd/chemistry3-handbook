@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m1-09-points-of-one-paper from figs/M1/m1-09-points-of-one-paper.py, function points_of_one_paper; no label -->
-<metadata id="m3-figure">{"name": "m1-09-points-of-one-paper", "source": "figs/M1/m1-09-points-of-one-paper.py", "function": "points_of_one_paper", "labels": [], "sha256": "ea4ad5ea8b89bcc347866d8004c289e99e5f0e684c84775e9274d5da5a7dccb8", "kind": "graph", "alt": "Ten measured points of styrene and methyl methacrylate at ninety degrees Celsius lie close to a curve that crosses the diagonal near the middle."}</metadata>
+<!-- figure m1-09-points-of-one-paper from figs/M1/m1-09-points-of-one-paper.py, function points_of_one_paper; fig:cop-points-of-one-paper -->
+<metadata id="m3-figure">{"name": "m1-09-points-of-one-paper", "source": "figs/M1/m1-09-points-of-one-paper.py", "function": "points_of_one_paper", "labels": ["fig:cop-points-of-one-paper"], "sha256": "ea4ad5ea8b89bcc347866d8004c289e99e5f0e684c84775e9274d5da5a7dccb8", "kind": "graph", "alt": "Ten measured points of styrene and methyl methacrylate at ninety degrees Celsius lie close to a curve that crosses the diagonal near the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

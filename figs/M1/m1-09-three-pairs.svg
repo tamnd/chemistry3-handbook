@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m1-09-three-pairs from figs/M1/m1-09-three-pairs.py, function three_pairs; no label -->
-<metadata id="m3-figure">{"name": "m1-09-three-pairs", "source": "figs/M1/m1-09-three-pairs.py", "function": "three_pairs", "labels": [], "sha256": "92c18a7777909bc82ecab62568ddfa1f83b1bc083477e848acd25ee26a3e0c05", "kind": "graph", "alt": "Three curves in the square diagram. Methyl methacrylate with dibutyl itaconate stays above the diagonal. Styrene with methyl methacrylate crosses it in the middle and lies near it. Maleic anhydride with styrene is almost a level line at one half."}</metadata>
+<!-- figure m1-09-three-pairs from figs/M1/m1-09-three-pairs.py, function three_pairs; fig:cop-three-pairs -->
+<metadata id="m3-figure">{"name": "m1-09-three-pairs", "source": "figs/M1/m1-09-three-pairs.py", "function": "three_pairs", "labels": ["fig:cop-three-pairs"], "sha256": "92c18a7777909bc82ecab62568ddfa1f83b1bc083477e848acd25ee26a3e0c05", "kind": "graph", "alt": "Three curves in the square diagram. Methyl methacrylate with dibutyl itaconate stays above the diagonal. Styrene with methyl methacrylate crosses it in the middle and lies near it. Maleic anhydride with styrene is almost a level line at one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

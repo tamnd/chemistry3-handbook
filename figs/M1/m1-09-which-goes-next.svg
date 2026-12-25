@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure m1-09-which-goes-next from figs/M1/m1-09-which-goes-next.py, function which_goes_next; no label -->
-<metadata id="m3-figure">{"name": "m1-09-which-goes-next", "source": "figs/M1/m1-09-which-goes-next.py", "function": "which_goes_next", "labels": [], "sha256": "947e5e3f089be17b930d0bfc6c4c3763a7f49131c09eda5b14b57b04ebb76ed4", "kind": "drawing", "alt": "Left: a chain with the end A and below it a bag with as many A as B. Middle and right: two wheels. When the end is A, the part for A is 9 percent. When the end is B, the part for A is 91 percent."}</metadata>
+<!-- figure m1-09-which-goes-next from figs/M1/m1-09-which-goes-next.py, function which_goes_next; fig:cop-which-goes-next -->
+<metadata id="m3-figure">{"name": "m1-09-which-goes-next", "source": "figs/M1/m1-09-which-goes-next.py", "function": "which_goes_next", "labels": ["fig:cop-which-goes-next"], "sha256": "947e5e3f089be17b930d0bfc6c4c3763a7f49131c09eda5b14b57b04ebb76ed4", "kind": "drawing", "alt": "Left: a chain with the end A and below it a bag with as many A as B. Middle and right: two wheels. When the end is A, the part for A is 9 percent. When the end is B, the part for A is 91 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure m1-09-check-which-end from figs/M1/m1-09-check-which-end.py, function check_which_end; no label -->
-<metadata id="m3-figure">{"name": "m1-09-check-which-end", "source": "figs/M1/m1-09-check-which-end.py", "function": "check_which_end", "labels": [], "sha256": "0d4f43a2e8c676dbd6dfbd3ba1cb5adfbd89e55c200fc1a408511731fc773297", "kind": "particles", "alt": "A chain of nine units ends in a full bead A. Around the end float six open beads B and two full beads A."}</metadata>
+<!-- figure m1-09-check-which-end from figs/M1/m1-09-check-which-end.py, function check_which_end; fig:cop-check-which-end -->
+<metadata id="m3-figure">{"name": "m1-09-check-which-end", "source": "figs/M1/m1-09-check-which-end.py", "function": "check_which_end", "labels": ["fig:cop-check-which-end"], "sha256": "0d4f43a2e8c676dbd6dfbd3ba1cb5adfbd89e55c200fc1a408511731fc773297", "kind": "particles", "alt": "A chain of nine units ends in a full bead A. Around the end float six open beads B and two full beads A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure m1-09-problem-strip-of-chains from figs/M1/m1-09-problem-strip-of-chains.py, function problem_strip_of_chains; no label -->
-<metadata id="m3-figure">{"name": "m1-09-problem-strip-of-chains", "source": "figs/M1/m1-09-problem-strip-of-chains.py", "function": "problem_strip_of_chains", "labels": [], "sha256": "a6b5b2647ea008fcec1e8a5ff364affb2715c35f1959bbd95b419ce5ab16ebcf", "kind": "particles", "alt": "Three chains of thirty units each from one flask. Full beads are A, open beads are B."}</metadata>
+<!-- figure m1-09-problem-strip-of-chains from figs/M1/m1-09-problem-strip-of-chains.py, function problem_strip_of_chains; fig:cop-problem-strip -->
+<metadata id="m3-figure">{"name": "m1-09-problem-strip-of-chains", "source": "figs/M1/m1-09-problem-strip-of-chains.py", "function": "problem_strip_of_chains", "labels": ["fig:cop-problem-strip"], "sha256": "a6b5b2647ea008fcec1e8a5ff364affb2715c35f1959bbd95b419ce5ab16ebcf", "kind": "particles", "alt": "Three chains of thirty units each from one flask. Full beads are A, open beads are B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

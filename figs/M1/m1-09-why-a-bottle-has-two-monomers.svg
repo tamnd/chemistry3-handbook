@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.52pt" height="183.67pt" viewBox="0 0 375.52 183.67">
-<!-- figure m1-09-why-a-bottle-has-two-monomers from figs/M1/m1-09-why-a-bottle-has-two-monomers.py, function why_a_bottle_has_two_monomers; no label -->
-<metadata id="m3-figure">{"name": "m1-09-why-a-bottle-has-two-monomers", "source": "figs/M1/m1-09-why-a-bottle-has-two-monomers.py", "function": "why_a_bottle_has_two_monomers", "labels": [], "sha256": "19d9ac56d165a98399c87c3decb133fcafd0d928b2fcf57ec5daab27374a5d43", "kind": "drawing", "alt": "Left: five straight chains lie tidily side by side. Right: in each chain a few units of another kind make a bend, and the chains no longer fit side by side."}</metadata>
+<!-- figure m1-09-why-a-bottle-has-two-monomers from figs/M1/m1-09-why-a-bottle-has-two-monomers.py, function why_a_bottle_has_two_monomers; fig:cop-why-a-bottle -->
+<metadata id="m3-figure">{"name": "m1-09-why-a-bottle-has-two-monomers", "source": "figs/M1/m1-09-why-a-bottle-has-two-monomers.py", "function": "why_a_bottle_has_two_monomers", "labels": ["fig:cop-why-a-bottle"], "sha256": "19d9ac56d165a98399c87c3decb133fcafd0d928b2fcf57ec5daab27374a5d43", "kind": "drawing", "alt": "Left: five straight chains lie tidily side by side. Right: in each chain a few units of another kind make a bend, and the chains no longer fit side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="219.67pt" viewBox="0 0 374.02 219.67">
-<!-- figure m1-09-check-is-it-different from figs/M1/m1-09-check-is-it-different.py, function check_is_it_different; no label -->
-<metadata id="m3-figure">{"name": "m1-09-check-is-it-different", "source": "figs/M1/m1-09-check-is-it-different.py", "function": "check_is_it_different", "labels": [], "sha256": "bfd4dc947c5cd376abf71b73678f5d3de842b40f1ab198805aabda08a43ce2ec", "kind": "graph", "alt": "Two graphs with one ratio to the right and the other upwards, each with two crosses for two measurements. Left, with butyl acrylate, the crosses overlap. Right, with methyl methacrylate, they are far from each other."}</metadata>
+<!-- figure m1-09-check-is-it-different from figs/M1/m1-09-check-is-it-different.py, function check_is_it_different; fig:cop-check-is-it-different -->
+<metadata id="m3-figure">{"name": "m1-09-check-is-it-different", "source": "figs/M1/m1-09-check-is-it-different.py", "function": "check_is_it_different", "labels": ["fig:cop-check-is-it-different"], "sha256": "bfd4dc947c5cd376abf71b73678f5d3de842b40f1ab198805aabda08a43ce2ec", "kind": "graph", "alt": "Two graphs with one ratio to the right and the other upwards, each with two crosses for two measurements. Left, with butyl acrylate, the crosses overlap. Right, with methyl methacrylate, they are far from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

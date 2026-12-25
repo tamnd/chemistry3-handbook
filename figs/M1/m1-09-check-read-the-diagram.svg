@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure m1-09-check-read-the-diagram from figs/M1/m1-09-check-read-the-diagram.py, function check_read_the_diagram; no label -->
-<metadata id="m3-figure">{"name": "m1-09-check-read-the-diagram", "source": "figs/M1/m1-09-check-read-the-diagram.py", "function": "check_read_the_diagram", "labels": [], "sha256": "54dd8041c5a1886fd21f9823c9655cbbc15196f96529c64b6baf6510d1595282", "kind": "graph", "alt": "A curve in the square diagram above the diagonal. The mixture 0.6 is marked on the lower axis with a question mark at the curve."}</metadata>
+<!-- figure m1-09-check-read-the-diagram from figs/M1/m1-09-check-read-the-diagram.py, function check_read_the_diagram; fig:cop-check-read-the-diagram -->
+<metadata id="m3-figure">{"name": "m1-09-check-read-the-diagram", "source": "figs/M1/m1-09-check-read-the-diagram.py", "function": "check_read_the_diagram", "labels": ["fig:cop-check-read-the-diagram"], "sha256": "54dd8041c5a1886fd21f9823c9655cbbc15196f96529c64b6baf6510d1595282", "kind": "graph", "alt": "A curve in the square diagram above the diagonal. The mixture 0.6 is marked on the lower axis with a question mark at the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

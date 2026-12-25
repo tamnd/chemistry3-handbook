@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.36pt" height="205.27pt" viewBox="0 0 367.36 205.27">
-<!-- figure m1-09-three-temperatures from figs/M1/m1-09-three-temperatures.py, function three_temperatures; no label -->
-<metadata id="m3-figure">{"name": "m1-09-three-temperatures", "source": "figs/M1/m1-09-three-temperatures.py", "function": "three_temperatures", "labels": [], "sha256": "955046bba805fa76d8b0e6649b6d8ad904d7fc41ac85dae7251428bce3798eeb", "kind": "graph", "alt": "Three curves of the difference between chain and mixture for styrene and methyl methacrylate at 70, 80 and 90 degrees Celsius. All rise to about 0.1 at the left, cross nothing near the middle and fall to about minus 0.1 at the right. The curve of 70 degrees goes farthest."}</metadata>
+<!-- figure m1-09-three-temperatures from figs/M1/m1-09-three-temperatures.py, function three_temperatures; fig:cop-three-temperatures -->
+<metadata id="m3-figure">{"name": "m1-09-three-temperatures", "source": "figs/M1/m1-09-three-temperatures.py", "function": "three_temperatures", "labels": ["fig:cop-three-temperatures"], "sha256": "955046bba805fa76d8b0e6649b6d8ad904d7fc41ac85dae7251428bce3798eeb", "kind": "graph", "alt": "Three curves of the difference between chain and mixture for styrene and methyl methacrylate at 70, 80 and 90 degrees Celsius. All rise to about 0.1 at the left, cross nothing near the middle and fall to about minus 0.1 at the right. The curve of 70 degrees goes farthest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

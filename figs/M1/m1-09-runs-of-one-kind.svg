@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.14pt" height="201.67pt" viewBox="0 0 370.14 201.67">
-<!-- figure m1-09-runs-of-one-kind from figs/M1/m1-09-runs-of-one-kind.py, function runs_of_one_kind; no label -->
-<metadata id="m3-figure">{"name": "m1-09-runs-of-one-kind", "source": "figs/M1/m1-09-runs-of-one-kind.py", "function": "runs_of_one_kind", "labels": [], "sha256": "7ad1d70b9187c9eea7c9aa0a5fc14777fb54f466b885ab66caa82d76a4a27f16", "kind": "graph", "alt": "Bars for the length of a run of A from 1 to 20. One unit has 20 of 100 runs, and each next bar is four fifths of the one before. The mean run of five units is marked."}</metadata>
+<!-- figure m1-09-runs-of-one-kind from figs/M1/m1-09-runs-of-one-kind.py, function runs_of_one_kind; fig:cop-runs -->
+<metadata id="m3-figure">{"name": "m1-09-runs-of-one-kind", "source": "figs/M1/m1-09-runs-of-one-kind.py", "function": "runs_of_one_kind", "labels": ["fig:cop-runs"], "sha256": "7ad1d70b9187c9eea7c9aa0a5fc14777fb54f466b885ab66caa82d76a4a27f16", "kind": "graph", "alt": "Bars for the length of a run of A from 1 to 20. One unit has 20 of 100 runs, and each next bar is four fifths of the one before. The mean run of five units is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

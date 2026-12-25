@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.68pt" height="133.27pt" viewBox="0 0 373.68 133.27">
-<!-- figure m1-09-time-line-of-copolymers from figs/M1/m1-09-time-line-of-copolymers.py, function time_line_of_copolymers; no label -->
-<metadata id="m3-figure">{"name": "m1-09-time-line-of-copolymers", "source": "figs/M1/m1-09-time-line-of-copolymers.py", "function": "time_line_of_copolymers", "labels": [], "sha256": "bab561deb5a6f499f9757cf1e3b543a1bc8cde665452af3aea1d4f66a4d918a8", "kind": "story", "alt": "A line of years. 1929 a rubber from two monomers. 1944 the copolymer equation, in three papers of one year. 1950 the straight line. 1965 the fit of a curve. 2025 and 2026 itaconates, a review of the errors and new recommendations."}</metadata>
+<!-- figure m1-09-time-line-of-copolymers from figs/M1/m1-09-time-line-of-copolymers.py, function time_line_of_copolymers; fig:cop-time-line -->
+<metadata id="m3-figure">{"name": "m1-09-time-line-of-copolymers", "source": "figs/M1/m1-09-time-line-of-copolymers.py", "function": "time_line_of_copolymers", "labels": ["fig:cop-time-line"], "sha256": "bab561deb5a6f499f9757cf1e3b543a1bc8cde665452af3aea1d4f66a4d918a8", "kind": "story", "alt": "A line of years. 1929 a rubber from two monomers. 1944 the copolymer equation, in three papers of one year. 1950 the straight line. 1965 the fit of a curve. 2025 and 2026 itaconates, a review of the errors and new recommendations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

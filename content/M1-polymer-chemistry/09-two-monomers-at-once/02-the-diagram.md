@@ -61,9 +61,10 @@ Three real pairs. The ratios are measured, the curves are computed from them wit
 
 @fig:cop-three-pairs has three real pairs, and they look as different as three pairs can. Here is what stands behind them. The hazards are from the records of PubChem [@pubchem2026], the ratios from the papers named below.
 
-- **Styrene** burns, irritates the skin and the eyes, and harms organs when it is breathed for a long time. **Methyl methacrylate** catches fire easily, irritates the skin and the airways, and can cause an allergy of the skin.
-- **Dibutyl itaconate** is an ester of itaconic acid, and this acid comes from the fermentation of starch [@gupta2025]. We did not open a hazard record of it, so we take it as a chemical for trained people only.
-- **Maleic anhydride** burns the skin and the eyes severely, and its dust can cause asthma.
+- **Styrene.** It burns, irritates the skin and the eyes, and harms organs when it is breathed for a long time.
+- **Methyl methacrylate.** It catches fire easily, irritates the skin and the airways, and can cause an allergy of the skin.
+- **Dibutyl itaconate.** This is an ester of itaconic acid, and this acid comes from the fermentation of starch [@gupta2025]. We did not open a hazard record of it, so we take it as a chemical for trained people only.
+- **Maleic anhydride.** It burns the skin and the eyes severely, and its dust can cause asthma.
 
 ::: example ex:cop-styrene-mma (Styrene with methyl methacrylate)
 Both ratios are 0.44 at 80 °C [@wakiuchi2026]. Each end is about twice as ready for the other kind. The equation gives
@@ -103,7 +104,7 @@ Ten runs of styrene with methyl methacrylate at 90 °C, from a paper of 2026. Th
 
 A curve is a promise. @fig:cop-points-of-one-paper is a look at the facts [@wakiuchi2026]. The authors let the two liquids flow through a warm tube and changed the mixture on the way, so that one run after the other came out. Their table has the masses of what went in and what came out, and from these masses we worked out the shares.
 
-The points follow the curve. They also scatter, by a few hundredths. The authors smooth their data before they look for the ratios, and we did not. If you search for the best pair with our raw points, you get 0.52 and 0.60 instead of their 0.485 and 0.418. Keep this in mind for @sec:cop-how-sure. The points look good, and still the second ratio moves by a third.
+The points follow the curve. They also scatter, by a few hundredths. The authors smooth their data before they look for the ratios, and we did not. If you search for the best pair with our raw points, you get 0.52 and 0.60 instead of their 0.485 and 0.418. Keep this in mind for @sec:cop-large-error. The points look good, and still the second ratio moves by a third.
 
 ## Where the curve crosses {#sec:cop-crossing}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m1-09-problem-unknown-pair from figs/M1/m1-09-problem-unknown-pair.py, function problem_unknown_pair; no label -->
-<metadata id="m3-figure">{"name": "m1-09-problem-unknown-pair", "source": "figs/M1/m1-09-problem-unknown-pair.py", "function": "problem_unknown_pair", "labels": [], "sha256": "c30370b06af6d004c3679b914c0c74c330f0d00669bd22fcea7c985de68ca1e0", "kind": "graph", "alt": "Six points in the square diagram with a grid: 0.10 and 0.21, 0.25 and 0.43, 0.40 and 0.47, 0.55 and 0.72, 0.70 and 0.83, 0.85 and 0.92."}</metadata>
+<!-- figure m1-09-problem-unknown-pair from figs/M1/m1-09-problem-unknown-pair.py, function problem_unknown_pair; fig:cop-problem-unknown -->
+<metadata id="m3-figure">{"name": "m1-09-problem-unknown-pair", "source": "figs/M1/m1-09-problem-unknown-pair.py", "function": "problem_unknown_pair", "labels": ["fig:cop-problem-unknown"], "sha256": "c30370b06af6d004c3679b914c0c74c330f0d00669bd22fcea7c985de68ca1e0", "kind": "graph", "alt": "Six points in the square diagram with a grid: 0.10 and 0.21, 0.25 and 0.43, 0.40 and 0.47, 0.55 and 0.72, 0.70 and 0.83, 0.85 and 0.92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

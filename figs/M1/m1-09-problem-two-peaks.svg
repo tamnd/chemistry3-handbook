@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure m1-09-problem-two-peaks from figs/M1/m1-09-problem-two-peaks.py, function problem_two_peaks; no label -->
-<metadata id="m3-figure">{"name": "m1-09-problem-two-peaks", "source": "figs/M1/m1-09-problem-two-peaks.py", "function": "problem_two_peaks", "labels": [], "sha256": "d137676c0f08f57d8d48ffce4c90c525707bd3a028d8fc9e35cf59d1f71e04b8", "kind": "graph", "alt": "A bar graph of the chains of one product by their share of A, in ten classes. The highest bar is between 0.7 and 0.8, a second hill is between 0 and 0.1."}</metadata>
+<!-- figure m1-09-problem-two-peaks from figs/M1/m1-09-problem-two-peaks.py, function problem_two_peaks; fig:cop-problem-humps -->
+<metadata id="m3-figure">{"name": "m1-09-problem-two-peaks", "source": "figs/M1/m1-09-problem-two-peaks.py", "function": "problem_two_peaks", "labels": ["fig:cop-problem-humps"], "sha256": "d137676c0f08f57d8d48ffce4c90c525707bd3a028d8fc9e35cf59d1f71e04b8", "kind": "graph", "alt": "A bar graph of the chains of one product by their share of A, in ten classes. The highest bar is between 0.7 and 0.8, a second hill is between 0 and 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

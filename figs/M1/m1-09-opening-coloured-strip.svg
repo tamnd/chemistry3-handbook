@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure m1-09-opening-coloured-strip from figs/M1/m1-09-opening-coloured-strip.py, function opening_coloured_strip; no label -->
-<metadata id="m3-figure">{"name": "m1-09-opening-coloured-strip", "source": "figs/M1/m1-09-opening-coloured-strip.py", "function": "opening_coloured_strip", "labels": [], "sha256": "4bd51fc78d9843a460dc202250a94c9aa4a8854d5e27316127e8813fbdbcfc7c", "kind": "particles", "alt": "Twenty-four chains of twenty units stand side by side in the order of their birth. In the first ones four of five units are full beads. The share of the open beads grows to the right, and the last five chains have hardly any full bead. The mixture at the start is half and half."}</metadata>
+<!-- figure m1-09-opening-coloured-strip from figs/M1/m1-09-opening-coloured-strip.py, function opening_coloured_strip; fig:cop-opening -->
+<metadata id="m3-figure">{"name": "m1-09-opening-coloured-strip", "source": "figs/M1/m1-09-opening-coloured-strip.py", "function": "opening_coloured_strip", "labels": ["fig:cop-opening"], "sha256": "4bd51fc78d9843a460dc202250a94c9aa4a8854d5e27316127e8813fbdbcfc7c", "kind": "particles", "alt": "Twenty-four chains of twenty units stand side by side in the order of their birth. In the first ones four of five units are full beads. The share of the open beads grows to the right, and the last five chains have hardly any full bead. The mixture at the start is half and half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

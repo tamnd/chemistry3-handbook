@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m1-09-azeotrope from figs/M1/m1-09-azeotrope.py, function azeotrope; no label -->
-<metadata id="m3-figure">{"name": "m1-09-azeotrope", "source": "figs/M1/m1-09-azeotrope.py", "function": "azeotrope", "labels": [], "sha256": "53a63a224eeaccd9b98bada08fb551302da13be243fa673377ada7479b959e98", "kind": "graph", "alt": "A curve crosses the diagonal at one third. Arrows on the lower axis go away from this mixture on both sides. To the left the mixture becomes poorer in monomer 1, to the right richer."}</metadata>
+<!-- figure m1-09-azeotrope from figs/M1/m1-09-azeotrope.py, function azeotrope; fig:cop-azeotrope -->
+<metadata id="m3-figure">{"name": "m1-09-azeotrope", "source": "figs/M1/m1-09-azeotrope.py", "function": "azeotrope", "labels": ["fig:cop-azeotrope"], "sha256": "53a63a224eeaccd9b98bada08fb551302da13be243fa673377ada7479b959e98", "kind": "graph", "alt": "A curve crosses the diagonal at one third. Arrows on the lower axis go away from this mixture on both sides. To the left the mixture becomes poorer in monomer 1, to the right richer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

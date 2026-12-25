@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m1-09-drift-of-the-mix from figs/M1/m1-09-drift-of-the-mix.py, function drift_of_the_mix; no label -->
-<metadata id="m3-figure">{"name": "m1-09-drift-of-the-mix", "source": "figs/M1/m1-09-drift-of-the-mix.py", "function": "drift_of_the_mix", "labels": [], "sha256": "5d7fa90b3aebe2c8ba91e66e68c44593d853a003dbb6d68d89ae86df642b73f8", "kind": "graph", "alt": "Against the conversion from nothing to all: the share of A in the mixture falls from one half to nothing, the share of A in the chains that form now falls from 0.8, and the share in all chains together falls slowly from 0.8 to one half."}</metadata>
+<!-- figure m1-09-drift-of-the-mix from figs/M1/m1-09-drift-of-the-mix.py, function drift_of_the_mix; fig:cop-drift-of-the-mix -->
+<metadata id="m3-figure">{"name": "m1-09-drift-of-the-mix", "source": "figs/M1/m1-09-drift-of-the-mix.py", "function": "drift_of_the_mix", "labels": ["fig:cop-drift-of-the-mix"], "sha256": "5d7fa90b3aebe2c8ba91e66e68c44593d853a003dbb6d68d89ae86df642b73f8", "kind": "graph", "alt": "Against the conversion from nothing to all: the share of A in the mixture falls from one half to nothing, the share of A in the chains that form now falls from 0.8, and the share in all chains together falls slowly from 0.8 to one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

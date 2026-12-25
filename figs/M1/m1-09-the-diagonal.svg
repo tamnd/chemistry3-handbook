@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.35pt" height="226.87pt" viewBox="0 0 375.35 226.87">
-<!-- figure m1-09-the-diagonal from figs/M1/m1-09-the-diagonal.py, function the_diagonal; no label -->
-<metadata id="m3-figure">{"name": "m1-09-the-diagonal", "source": "figs/M1/m1-09-the-diagonal.py", "function": "the_diagonal", "labels": [], "sha256": "aa28d7cfca4e293dd455b28640f9ad60639e5d1ea92d0a2f0e0b9ef9fbca68b3", "kind": "graph", "alt": "A square graph with the share in the mixture to the right and the share in the chain upwards. On the dashed diagonal both are equal. Above it the chain is richer in A, below it poorer. An arrow goes from the mixture 0.5 up to the curve and then to the chain 0.8."}</metadata>
+<!-- figure m1-09-the-diagonal from figs/M1/m1-09-the-diagonal.py, function the_diagonal; fig:cop-the-diagonal -->
+<metadata id="m3-figure">{"name": "m1-09-the-diagonal", "source": "figs/M1/m1-09-the-diagonal.py", "function": "the_diagonal", "labels": ["fig:cop-the-diagonal"], "sha256": "aa28d7cfca4e293dd455b28640f9ad60639e5d1ea92d0a2f0e0b9ef9fbca68b3", "kind": "graph", "alt": "A square graph with the share in the mixture to the right and the share in the chain upwards. On the dashed diagonal both are equal. Above it the chain is richer in A, below it poorer. An arrow goes from the mixture 0.5 up to the curve and then to the chain 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

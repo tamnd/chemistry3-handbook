@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m1-09-itaconate-2025 from figs/M1/m1-09-itaconate-2025.py, function itaconate_2025; no label -->
-<metadata id="m3-figure">{"name": "m1-09-itaconate-2025", "source": "figs/M1/m1-09-itaconate-2025.py", "function": "itaconate_2025", "labels": [], "sha256": "9349d0965b06fd15372dad12f87f23a3b9eb2fb3dd52529fe587bbb25582de0e", "kind": "graph", "alt": "Two curves in the square diagram for methyl methacrylate with dibutyl itaconate. The one of 2025 at 70 degrees lies high above the diagonal. The one of the earlier work at 50 degrees lies near it."}</metadata>
+<!-- figure m1-09-itaconate-2025 from figs/M1/m1-09-itaconate-2025.py, function itaconate_2025; fig:cop-itaconate -->
+<metadata id="m3-figure">{"name": "m1-09-itaconate-2025", "source": "figs/M1/m1-09-itaconate-2025.py", "function": "itaconate_2025", "labels": ["fig:cop-itaconate"], "sha256": "9349d0965b06fd15372dad12f87f23a3b9eb2fb3dd52529fe587bbb25582de0e", "kind": "graph", "alt": "Two curves in the square diagram for methyl methacrylate with dibutyl itaconate. The one of 2025 at 70 degrees lies high above the diagonal. The one of the earlier work at 50 degrees lies near it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

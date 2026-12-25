@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-09-three-chains-by-chance from figs/M1/m1-09-three-chains-by-chance.py, function three_chains_by_chance; no label -->
-<metadata id="m3-figure">{"name": "m1-09-three-chains-by-chance", "source": "figs/M1/m1-09-three-chains-by-chance.py", "function": "three_chains_by_chance", "labels": [], "sha256": "ab1b9f9bc81e9d3b6ae0247e6d202c33dfc4131d82a3176e96a2eecbeeb4f5fe", "kind": "particles", "alt": "Three chains of sixty units, each in two rows, from equal amounts. With both ratios 0.02 full and open beads change places almost at each step. With both ratios 1 there is no order. With both ratios 10 there are long pieces of one kind."}</metadata>
+<!-- figure m1-09-three-chains-by-chance from figs/M1/m1-09-three-chains-by-chance.py, function three_chains_by_chance; fig:cop-three-orders -->
+<metadata id="m3-figure">{"name": "m1-09-three-chains-by-chance", "source": "figs/M1/m1-09-three-chains-by-chance.py", "function": "three_chains_by_chance", "labels": ["fig:cop-three-orders"], "sha256": "ab1b9f9bc81e9d3b6ae0247e6d202c33dfc4131d82a3176e96a2eecbeeb4f5fe", "kind": "particles", "alt": "Three chains of sixty units, each in two rows, from equal amounts. With both ratios 0.02 full and open beads change places almost at each step. With both ratios 1 there is no order. With both ratios 10 there are long pieces of one kind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

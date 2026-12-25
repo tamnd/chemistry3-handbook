@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m1-09-what-a-ratio-means from figs/M1/m1-09-what-a-ratio-means.py, function what_a_ratio_means; no label -->
-<metadata id="m3-figure">{"name": "m1-09-what-a-ratio-means", "source": "figs/M1/m1-09-what-a-ratio-means.py", "function": "what_a_ratio_means", "labels": [], "sha256": "6ddeb1dba82fee08abcb25c2689a6c0718991285d44a19d892d162faed4d72ca", "kind": "drawing", "alt": "Four wheels with two parts, for the ratios 0, 0.4, 1 and 10. The part for the own kind is nothing, 29 percent, 50 percent and 91 percent."}</metadata>
+<!-- figure m1-09-what-a-ratio-means from figs/M1/m1-09-what-a-ratio-means.py, function what_a_ratio_means; fig:cop-what-a-ratio-means -->
+<metadata id="m3-figure">{"name": "m1-09-what-a-ratio-means", "source": "figs/M1/m1-09-what-a-ratio-means.py", "function": "what_a_ratio_means", "labels": ["fig:cop-what-a-ratio-means"], "sha256": "6ddeb1dba82fee08abcb25c2689a6c0718991285d44a19d892d162faed4d72ca", "kind": "drawing", "alt": "Four wheels with two parts, for the ratios 0, 0.4, 1 and 10. The part for the own kind is nothing, 29 percent, 50 percent and 91 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

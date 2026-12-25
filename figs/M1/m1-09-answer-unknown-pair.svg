@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m1-09-answer-unknown-pair from figs/M1/m1-09-answer-unknown-pair.py, function answer_unknown_pair; no label -->
-<metadata id="m3-figure">{"name": "m1-09-answer-unknown-pair", "source": "figs/M1/m1-09-answer-unknown-pair.py", "function": "answer_unknown_pair", "labels": [], "sha256": "06e8e3953834df631274b8c987bf8c08401e985b021bf5ec309b8693d1365cc1", "kind": "graph", "alt": "Six straight lines with the first ratio to the right and the second upwards. Five of them meet near 2 and 0.4. The line of the third point passes far from this spot."}</metadata>
+<!-- figure m1-09-answer-unknown-pair from figs/M1/m1-09-answer-unknown-pair.py, function answer_unknown_pair; fig:cop-answer-unknown -->
+<metadata id="m3-figure">{"name": "m1-09-answer-unknown-pair", "source": "figs/M1/m1-09-answer-unknown-pair.py", "function": "answer_unknown_pair", "labels": ["fig:cop-answer-unknown"], "sha256": "06e8e3953834df631274b8c987bf8c08401e985b021bf5ec309b8693d1365cc1", "kind": "graph", "alt": "Six straight lines with the first ratio to the right and the second upwards. Five of them meet near 2 and 0.4. The line of the third point passes far from this spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

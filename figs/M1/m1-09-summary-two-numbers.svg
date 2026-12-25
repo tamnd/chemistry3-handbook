@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="205.27pt" viewBox="0 0 376.57 205.27">
-<!-- figure m1-09-summary-two-numbers from figs/M1/m1-09-summary-two-numbers.py, function summary_two_numbers; no label -->
-<metadata id="m3-figure">{"name": "m1-09-summary-two-numbers", "source": "figs/M1/m1-09-summary-two-numbers.py", "function": "summary_two_numbers", "labels": [], "sha256": "147e3f357b234c33fb2faf4cbbd5698dc217ca11d0fac2731b8880c97a085366", "kind": "drawing", "alt": "On the left stand the two ratios. Three arrows lead to three small pictures: the square diagram for the first chains, the falling curve for the drift, and three beads chains for the order."}</metadata>
+<!-- figure m1-09-summary-two-numbers from figs/M1/m1-09-summary-two-numbers.py, function summary_two_numbers; fig:cop-summary -->
+<metadata id="m3-figure">{"name": "m1-09-summary-two-numbers", "source": "figs/M1/m1-09-summary-two-numbers.py", "function": "summary_two_numbers", "labels": ["fig:cop-summary"], "sha256": "147e3f357b234c33fb2faf4cbbd5698dc217ca11d0fac2731b8880c97a085366", "kind": "drawing", "alt": "On the left stand the two ratios. Three arrows lead to three small pictures: the square diagram for the first chains, the falling curve for the drift, and three beads chains for the order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

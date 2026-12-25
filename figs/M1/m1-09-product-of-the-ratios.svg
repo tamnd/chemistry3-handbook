@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.59pt" height="176.47pt" viewBox="0 0 374.59 176.47">
-<!-- figure m1-09-product-of-the-ratios from figs/M1/m1-09-product-of-the-ratios.py, function product_of_the_ratios; no label -->
-<metadata id="m3-figure">{"name": "m1-09-product-of-the-ratios", "source": "figs/M1/m1-09-product-of-the-ratios.py", "function": "product_of_the_ratios", "labels": [], "sha256": "c33154ec9ba64e72d962b481b9ea2d8d0dfbf1f790af068cee6a6b6d9c23d723", "kind": "drawing", "alt": "A line with the product of the two ratios. At nothing stands a chain with full and open beads in turn, at one a chain without order, above one a chain with long pieces of one kind."}</metadata>
+<!-- figure m1-09-product-of-the-ratios from figs/M1/m1-09-product-of-the-ratios.py, function product_of_the_ratios; fig:cop-product -->
+<metadata id="m3-figure">{"name": "m1-09-product-of-the-ratios", "source": "figs/M1/m1-09-product-of-the-ratios.py", "function": "product_of_the_ratios", "labels": ["fig:cop-product"], "sha256": "c33154ec9ba64e72d962b481b9ea2d8d0dfbf1f790af068cee6a6b6d9c23d723", "kind": "drawing", "alt": "A line with the product of the two ratios. At nothing stands a chain with full and open beads in turn, at one a chain without order, above one a chain with long pieces of one kind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

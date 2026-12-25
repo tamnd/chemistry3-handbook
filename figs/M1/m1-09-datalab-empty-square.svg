@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="242.47pt" viewBox="0 0 378.1 242.47">
-<!-- figure m1-09-datalab-empty-square from figs/M1/m1-09-datalab-empty-square.py, function datalab_empty_square; no label -->
-<metadata id="m3-figure">{"name": "m1-09-datalab-empty-square", "source": "figs/M1/m1-09-datalab-empty-square.py", "function": "datalab_empty_square", "labels": [], "sha256": "2182e91314d46661cd51874215ad70506835bac9e8e63e94eeec06e42da748bc", "kind": "graph", "alt": "An empty square diagram with a fine grid from 0 to 1 on both sides and the diagonal."}</metadata>
+<!-- figure m1-09-datalab-empty-square from figs/M1/m1-09-datalab-empty-square.py, function datalab_empty_square; fig:cop-empty-square -->
+<metadata id="m3-figure">{"name": "m1-09-datalab-empty-square", "source": "figs/M1/m1-09-datalab-empty-square.py", "function": "datalab_empty_square", "labels": ["fig:cop-empty-square"], "sha256": "2182e91314d46661cd51874215ad70506835bac9e8e63e94eeec06e42da748bc", "kind": "graph", "alt": "An empty square diagram with a fine grid from 0 to 1 on both sides and the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

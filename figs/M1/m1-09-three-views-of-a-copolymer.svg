@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
-<!-- figure m1-09-three-views-of-a-copolymer from figs/M1/m1-09-three-views-of-a-copolymer.py, function three_views_of_a_copolymer; no label -->
-<metadata id="m3-figure">{"name": "m1-09-three-views-of-a-copolymer", "source": "figs/M1/m1-09-three-views-of-a-copolymer.py", "function": "three_views_of_a_copolymer", "labels": [], "sha256": "e225f90ab3c96f8a0b6a0e8dfc2a18de20048d2c2b7f3b9d73f4add34e513cd1", "kind": "three-views", "alt": "Three panels. Left: a clear box with a lid. Middle: a chain of full and open beads without an order. Right: the unit of styrene, the letters co and the unit of methyl methacrylate between two brackets."}</metadata>
+<!-- figure m1-09-three-views-of-a-copolymer from figs/M1/m1-09-three-views-of-a-copolymer.py, function three_views_of_a_copolymer; fig:cop-three-views -->
+<metadata id="m3-figure">{"name": "m1-09-three-views-of-a-copolymer", "source": "figs/M1/m1-09-three-views-of-a-copolymer.py", "function": "three_views_of_a_copolymer", "labels": ["fig:cop-three-views"], "sha256": "e225f90ab3c96f8a0b6a0e8dfc2a18de20048d2c2b7f3b9d73f4add34e513cd1", "kind": "three-views", "alt": "Three panels. Left: a clear box with a lid. Middle: a chain of full and open beads without an order. Right: the unit of styrene, the letters co and the unit of methyl methacrylate between two brackets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,7 @@ Rubber of tyres, soles of shoes, toy bricks, clear bottles, the binder in many p
 
 - *The printed 0.20.* That the printed ratio does not fit the seven points is our own computation (@lab:cop-two-ratios-from-points). No person has checked it, and we have not asked the authors. The chapter uses the printed pair in @ex:cop-error and @fig:cop-error-band because it shows what an error does. For the true pair use the points.
 - *A small ratio.* The numbers 0.01 and 0.02 for maleic anhydride with styrene are from an encyclopedia [@wikipediamayolewis2026]. The paper of 2025 has other numbers, with one more unit counted, and at another temperature.
-- *The itaconate.* The ratios 3.53 and 0.38 were computed without the step back. The authors themselves say that this step matters [@gupta2025]. We use the pair to show a drift, and not as the last word.
+- *The itaconate.* The authors found 3.53 and 0.38 with the step back in their sum [@gupta2025]. We put the two numbers into the simple equation, which does not have this step. With it the real chains would have a little less of the itaconate than our curves say. We use the pair to show a drift, and not as the last word.
 - *Styrene and methyl methacrylate.* The ratios of 2026 come from a run in a thin tube with a computer behind it. The licence of the paper does not allow changed copies, so we drew our own curves from its numbers.
 - *Only the last unit.* We counted only that one, apart from @sec:cop-one-unit-back. The pairs for which this is not enough are not rare.
 - *Things we did not open.* We found no record of the hazards of dibutyl itaconate and of pentafluorostyrene, and we have written none. This does not mean that they are harmless.

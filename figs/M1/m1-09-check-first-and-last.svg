@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
-<!-- figure m1-09-check-first-and-last from figs/M1/m1-09-check-first-and-last.py, function check_first_and_last; no label -->
-<metadata id="m3-figure">{"name": "m1-09-check-first-and-last", "source": "figs/M1/m1-09-check-first-and-last.py", "function": "check_first_and_last", "labels": [], "sha256": "31fb36b401f427f9d808d550fd4a5904c0a711b5e2f4c590494d72effa7814ce", "kind": "particles", "alt": "Two chains of sixteen units. The upper one has twelve A and four B, the lower one three A and thirteen B."}</metadata>
+<!-- figure m1-09-check-first-and-last from figs/M1/m1-09-check-first-and-last.py, function check_first_and_last; fig:cop-check-first-and-last -->
+<metadata id="m3-figure">{"name": "m1-09-check-first-and-last", "source": "figs/M1/m1-09-check-first-and-last.py", "function": "check_first_and_last", "labels": ["fig:cop-check-first-and-last"], "sha256": "31fb36b401f427f9d808d550fd4a5904c0a711b5e2f4c590494d72effa7814ce", "kind": "particles", "alt": "Two chains of sixteen units. The upper one has twelve A and four B, the lower one three A and thirteen B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

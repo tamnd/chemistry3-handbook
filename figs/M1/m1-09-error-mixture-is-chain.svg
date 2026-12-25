@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure m1-09-error-mixture-is-chain from figs/M1/m1-09-error-mixture-is-chain.py, function error_mixture_is_chain; no label -->
-<metadata id="m3-figure">{"name": "m1-09-error-mixture-is-chain", "source": "figs/M1/m1-09-error-mixture-is-chain.py", "function": "error_mixture_is_chain", "labels": [], "sha256": "ecbea48558013b52912886c2d944a5c63254e3ed0a1dd0cbffbce7b9e70967a0", "kind": "drawing", "alt": "A bag with six A and six B, then a crossed-out chain with six of each in turn, and a right chain with ten A and two B."}</metadata>
+<!-- figure m1-09-error-mixture-is-chain from figs/M1/m1-09-error-mixture-is-chain.py, function error_mixture_is_chain; fig:cop-error-mixture -->
+<metadata id="m3-figure">{"name": "m1-09-error-mixture-is-chain", "source": "figs/M1/m1-09-error-mixture-is-chain.py", "function": "error_mixture_is_chain", "labels": ["fig:cop-error-mixture"], "sha256": "ecbea48558013b52912886c2d944a5c63254e3ed0a1dd0cbffbce7b9e70967a0", "kind": "drawing", "alt": "A bag with six A and six B, then a crossed-out chain with six of each in turn, and a right chain with ten A and two B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

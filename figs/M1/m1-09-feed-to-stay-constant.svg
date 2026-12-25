@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m1-09-feed-to-stay-constant from figs/M1/m1-09-feed-to-stay-constant.py, function feed_to_stay_constant; no label -->
-<metadata id="m3-figure">{"name": "m1-09-feed-to-stay-constant", "source": "figs/M1/m1-09-feed-to-stay-constant.py", "function": "feed_to_stay_constant", "labels": [], "sha256": "156f29e8199c49ccf9d31f2b29f3633a26a89f5823a6edc1fa0fed4c4090b6a7", "kind": "drawing", "alt": "Left: a vessel with as many A as B. Into it goes a mixture with four A for one B, and out of the monomer mixture go chains with four A for one B. The mixture stays half and half."}</metadata>
+<!-- figure m1-09-feed-to-stay-constant from figs/M1/m1-09-feed-to-stay-constant.py, function feed_to_stay_constant; fig:cop-feed -->
+<metadata id="m3-figure">{"name": "m1-09-feed-to-stay-constant", "source": "figs/M1/m1-09-feed-to-stay-constant.py", "function": "feed_to_stay_constant", "labels": ["fig:cop-feed"], "sha256": "156f29e8199c49ccf9d31f2b29f3633a26a89f5823a6edc1fa0fed4c4090b6a7", "kind": "drawing", "alt": "Left: a vessel with as many A as B. Into it goes a mixture with four A for one B, and out of the monomer mixture go chains with four A for one B. The mixture stays half and half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

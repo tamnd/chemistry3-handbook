@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
-<!-- figure m1-09-mean-hides-the-spread from figs/M1/m1-09-mean-hides-the-spread.py, function mean_hides_the_spread; no label -->
-<metadata id="m3-figure">{"name": "m1-09-mean-hides-the-spread", "source": "figs/M1/m1-09-mean-hides-the-spread.py", "function": "mean_hides_the_spread", "labels": [], "sha256": "2f11e09b3e6188825199597d57ae939594240124e213a39bf28ce5ca425cb9c1", "kind": "graph", "alt": "A bar graph of the chains by their share of A when nine tenths have reacted. The tallest bar, 38 of 100 units, stands between 0.7 and 0.8. All classes below it down to nothing have some chains. The mean of all, 0.55, is marked in a class with 11 of 100."}</metadata>
+<!-- figure m1-09-mean-hides-the-spread from figs/M1/m1-09-mean-hides-the-spread.py, function mean_hides_the_spread; fig:cop-mean-hides -->
+<metadata id="m3-figure">{"name": "m1-09-mean-hides-the-spread", "source": "figs/M1/m1-09-mean-hides-the-spread.py", "function": "mean_hides_the_spread", "labels": ["fig:cop-mean-hides"], "sha256": "2f11e09b3e6188825199597d57ae939594240124e213a39bf28ce5ca425cb9c1", "kind": "graph", "alt": "A bar graph of the chains by their share of A when nine tenths have reacted. The tallest bar, 38 of 100 units, stands between 0.7 and 0.8. All classes below it down to nothing have some chains. The mean of all, 0.55, is marked in a class with 11 of 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure m1-09-four-growth-steps from figs/M1/m1-09-four-growth-steps.py, function four_growth_steps; no label -->
-<metadata id="m3-figure">{"name": "m1-09-four-growth-steps", "source": "figs/M1/m1-09-four-growth-steps.py", "function": "four_growth_steps", "labels": [], "sha256": "da77231aecdcd27e910129430c4e5b0871c694a31f9ad0c0af9f0576dc4a0e03", "kind": "drawing", "alt": "Four rows. A chain with the end A takes A with the constant k 1 1 or B with the constant k 1 2. A chain with the end B takes B with the constant k 2 2 or A with the constant k 2 1. After each step the new unit is the end."}</metadata>
+<!-- figure m1-09-four-growth-steps from figs/M1/m1-09-four-growth-steps.py, function four_growth_steps; fig:cop-four-steps -->
+<metadata id="m3-figure">{"name": "m1-09-four-growth-steps", "source": "figs/M1/m1-09-four-growth-steps.py", "function": "four_growth_steps", "labels": ["fig:cop-four-steps"], "sha256": "da77231aecdcd27e910129430c4e5b0871c694a31f9ad0c0af9f0576dc4a0e03", "kind": "drawing", "alt": "Four rows. A chain with the end A takes A with the constant k 1 1 or B with the constant k 1 2. A chain with the end B takes B with the constant k 2 2 or A with the constant k 2 1. After each step the new unit is the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
