@@ -686,3 +686,6 @@ number of atoms in a molecular graph: số nguyên tử trong một đồ thị 
 number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
 number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
 number of rings in a molecular graph: số vòng trong một đồ thị phân tử
+energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
+energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs
