@@ -26,7 +26,7 @@ readout:
 say:
   one:
     en: "One leap, as in the bomb. All the heat comes at once."
-    vi: "Một cú nhảy, như trong bom. Toàn bộ nhiệt đến cùng một lúc."
+    vi: "Một cú nhảy, như trong bom nhiệt lượng. Toàn bộ nhiệt đến cùng một lúc."
   down:
     en: "Each step is smaller than the leap, and the sum stays."
     vi: "Mỗi bậc đều nhỏ hơn cú nhảy, còn tổng vẫn giữ nguyên."

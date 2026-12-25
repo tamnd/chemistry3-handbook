@@ -56,7 +56,7 @@ There is a second weak point. The ratio is what the *air* says, and the air is n
 
 ## From the gas to the heat {#sec:nut-gas-and-heat}
 
-Now the sum from @sec:nut-oxygen-counts pays off. Sugar gives 468 kJ for each mole of oxygen, palmitic acid 434, and most other foods are between them or near them. If you know nothing about the food and take 460, you are wrong by 6 percent at most for all the fuels of this chapter.
+Now the sum from @sec:nut-oxygen-counts pays off. Sugar gives 468 kJ for each mole of oxygen, palmitic acid 434, and most other foods are between them or near them. If you know nothing about the food and take 460, you are wrong by 7 percent at most for all the fuels of this chapter.
 
 So there are two ways to learn the heat of a living being. One can build a room that catches all of the heat. Or one can measure the oxygen, multiply by 460 kJ, and go home. The first way is called *direct*, and the second one *indirect calorimetry*. Today nearly everybody does it in the second way. Somebody had to compare it with the first one before anybody could trust it, and for this one needs a box that does both.
 

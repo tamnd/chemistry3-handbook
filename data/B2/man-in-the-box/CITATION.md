@@ -6,7 +6,7 @@ The reference of the book is `atwaterbenedict1903` in `refs/`.
 
 ## What the numbers are
 
-`income` is the energy of what was burned in the body: the food, less what left the body unburned, and corrected for what the body stored or took from its own stores. `outgo` is the heat that the chamber measured, with the work of the days of work counted as heat. Both are means for one day in large calories, which are kilocalories. The rows are those of the table with the heading "Ordinary diet". The table has more rows, for other diets, and we left them out. The report gives the people by their initials.
+`income` is the energy of what was burned in the body: the food, less what left the body unburned, and corrected for what the body stored or took from its own stores. `outgo` is the heat that the chamber measured, with the work of the days of work counted as heat. Both are means for one day in large calories, which are kilocalories. The rows are those of the table with the heading "Ordinary diet". The table has more rows, for other diets, and we left them out. The page before the table says what the authors left out themselves: the fasting experiments with J. C. W., because the loss of glycogen was not known well, and the experiments 50 and 55, also with J. C. W., "in each of which there was an evident error in the heat measurement". The report gives the people by their initials.
 
 ## Uncertainty
 

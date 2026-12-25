@@ -59,7 +59,7 @@ Printed against computed energy for the five foods of the table. The line is whe
 
 ## What your result rules out
 
-- If four of your packets sit on the line within a few percent, then the energy on them does not come from a fire. It would be a strange accident if five fires agreed with a sum of three terms.
+- A fire. Do your packets without fibre and sweeteners agree with the sum within about one percent, and does one of them have much protein? Then the energy on them is a sum and not the result of a bomb. A bomb would come near, and not so near. For sugar it gives 16.5 kJ/g and not 17, and for the milk of the table it would give about a tenth more than the label (@sec:nut-factors-right).
 
 ## What it does not say
 

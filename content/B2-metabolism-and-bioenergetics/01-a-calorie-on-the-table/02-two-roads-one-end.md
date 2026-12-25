@@ -48,7 +48,7 @@ A man lived in this box for some days and nights. All that he ate was weighed, a
 
 ::::: lab lab:nut-man-in-the-box (Does the sum hold for a man?) {kind=data data=man-in-the-box}
 
-**The data.** The table has all the ordinary days of the first great report, 107 of them, for four men. *Income* is the energy of the food that the body has used. It is the heat of the food in the bomb, less the heat of what left unburned. It is also corrected for what the body stored or took from its stores, and this correction is computed. *Outgo* is measured: the heat that the room caught. On the days with the bicycle the work of the legs was counted as heat, too. The unit is the kilocalorie, 4.184 kJ. The letters are the ones of the report.
+**The data.** The table has 107 days with ordinary food from a great report of 1903, for four men. Two experiments with J. C. W. are not in it. The authors left them out, because in both of them "there was an evident error in the heat measurement". The days without food are not in it either. *Income* is the energy of the food that the body has used. It is the heat of the food in the bomb, less the heat of what left unburned. It is also corrected for what the body stored or took from its stores, and this correction is computed. *Outgo* is measured: the heat that the room caught. On the days with the bicycle the work of the legs was counted as heat, too. The unit is the kilocalorie, 4.184 kJ. The letters are the ones of the report.
 
 | Man | Days | Kind of days | Income (kcal per day) | Outgo (kcal per day) |
 | ---------- | ------: | ---------- | ---------: | ---------: |
@@ -86,6 +86,7 @@ The 41 days of rest have a mean of 2247 kcal, or 9.40 MJ in a day. Divided by 86
 ## What it does not say
 
 - It does not say that each single day is balanced.
+- It does not say how the two experiments looked that were left out. The authors tell us that they are missing, and this is honest. But who takes out a bad measurement knows already what a good one should give. The line of J. C. W., which closes to the last digit, is the one that lost them.
 - It does not say which reactions run inside. The box sees the start and the end, and that is its strength and its limit.
 - One column has been corrected with a computation, so the two are not perfectly independent. If the authors had hoped too much, a good place for a mistake would be there.
 - Four men around 1900 are not all people. For a law of physics they are a good test. For the question of how much heat a person gives, they are only four men.
