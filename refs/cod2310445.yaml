@@ -9,3 +9,4 @@ open: true
 note: "No temperature is given. It takes the places of the atoms from H. Montgomery, R. V. Chastain and E. C. Lingafelter, Acta Crystallographica 20, 1966, pages 731 to 733. The paper was not opened."
 uses:
   F7/12: "The distances from manganese to its six water molecules."
+  I2/12: "The distances from manganese(II) to its six water molecules."
