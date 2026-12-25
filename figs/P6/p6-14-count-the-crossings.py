@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-count-crossings. One state of the moving figure: thirty points, a line, and the crossings to the right in five seconds."""
 
-from _p6_14 import COUNTED, FACTOR, FULL, GREY, MARK, SMALL, WAY, crossing_points, line, page, pi, rect, sqrt, tint, words
+from _p6_14 import COUNTED, crossing_points, FACTOR, FULL, GREY, line, MARK, page, pi, rect, SMALL, sqrt, tint, WAY, words
 
 from chb.figlib import figure
 

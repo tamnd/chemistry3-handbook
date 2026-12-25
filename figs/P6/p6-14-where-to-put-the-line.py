@@ -22,6 +22,6 @@ def f(c):
     for x, color in ((0, ENERGY), (beside, GREY)):
         c.segment(up(x, 0), up(x, 8.8), color=color, width=1.6)
         c.segment(low(x, 0), low(x, 3.3), color=color, width=1.6)
-    words(c, low(0, 0)[0] + 0.15, low(0, 0.55)[1], "1: the best line", pos="right", color=ENERGY)
+    words(c, low(0, 0)[0] + 0.15, low(0, 2.75)[1], "1: the best line", pos="right", color=ENERGY)
     words(c, low(beside, 0)[0] - 0.15, low(0, 1.25)[1], "2.7", pos="left", color=GREY)
     words(c, *up(1.95, 8), "invented hill", pos="left", size=SMALL, color=GREY)

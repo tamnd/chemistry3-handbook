@@ -16,7 +16,7 @@ def f(c):
         x, y = 1.8 + 3.28 * (i % 4), 4.3 - 2.35 * (i // 4)
         rect(c, x - 1.45, y - 1.05, x + 1.45, y + 1.05, color=WAY if good else GREY, fill=WAY if good else None, k=0.9, width=1.6 if good else 0.7,
              layer=BACK)
-        lean = 0.62 if a in (0, 150) else 0.45
+        lean = {0: 0.62, 150: 0.52}.get(a, 0.45)
         two_atoms(c, x - lean, y, "H", "I", turn=a, r=0.36)
         two_atoms(c, x + lean, y, "H", "I", turn=b, r=0.36)
     words(c, 6.7, 6.05, "blue: enough for the measured factor, if we knew which ones", size=SMALL, color=WAY)

@@ -23,4 +23,4 @@ def f(c):
                              ((240, 92), (165, 84), (128, 88), (104, 96), (94, 110), (90, 135), (92, 180), (88, 240)),
                              ((205, 64), (150, 68), (108, 76), (92, 84), (80, 96), (73, 120), (68, 160), (66, 205)))):
         c.path([g(*q) for q in way], color=WAY, width=1.6, arrow="->", smooth=True)
-    words(c, *g(152, 158), "the line at the top", pos="right", size=SMALL, color=ENERGY)
+    words(c, *g(157, 143), "the line at the top", pos="right", size=SMALL, color=ENERGY)

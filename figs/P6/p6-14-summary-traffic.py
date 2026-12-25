@@ -30,7 +30,7 @@ def f(c):
     slope(c, 6.95, 9.8, 2.1, 2.7, foot=1.6)
     c.arrow((7.15, 2.15), (7.15, 4.75), color=ENERGY, width=1.8)
     c.segment((7.0, 4.8), (8.35, 4.8), color=ENERGY, width=0.7, dash="dashed")
-    for y, s, color in ((5.2, "ways that return", ENERGY), (3.8, "nobody refills the top", ENERGY), (2.4, "the tunnel", WAY)):
-        words(c, 11.66, y, s, size=SMALL)
-        d = 0.35 if color == ENERGY else -0.35
-        c.arrow((11.66, y - 0.7 - d), (11.66, y - 0.7 + d), color=color, width=1.8)
+    for y, s, color in ((5.2, "ways return", ENERGY), (3.8, "empty top", ENERGY), (2.4, "tunnel", WAY)):
+        words(c, 10.95, y, s, pos="right", size=SMALL)
+        d = 0.4 if color == ENERGY else -0.4
+        c.arrow((10.6, y - d), (10.6, y + d), color=color, width=1.8)

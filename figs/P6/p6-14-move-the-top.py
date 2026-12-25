@@ -12,7 +12,7 @@ from chb.figlib import figure
 def f(c):
     page(c, FULL, 2.8)
     slope(c, 0.9, 8.3, 1.2, 3.4, sharp=2.4, foot=0.7)
-    steps(c, 1.1, 2.4, [1.35 + 0.11 * i for i in range(10)], color=WAY, width=0.9)
+    steps(c, 1.1, 2.4, [1.35 + 0.055 * i for i in range(20)], color=WAY, width=0.7)
     steps(c, 3.95, 5.25, [4.75 + 0.3 * i for i in range(4)], color=MANY, width=1.4)
     line(c, (4.6, 1.2), (4.6, 4.6), width=1.6)
     words(c, 2.6, 2.0, "20 states", pos="right", size=SMALL, color=WAY)

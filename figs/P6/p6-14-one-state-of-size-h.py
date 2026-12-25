@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-one-state. The sheet of place and momentum in tiles of the size h, for a heavy and a light atom."""
 
-from _p6_14 import BACK, FACTOR, FULL, GREY, SMALL, WAY, arrow, line, page, rect, tint, words
+from _p6_14 import arrow, BACK, FACTOR, FULL, GREY, line, page, rect, SMALL, tint, WAY, words
 
 from chb.figlib import figure
 

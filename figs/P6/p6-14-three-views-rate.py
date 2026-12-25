@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-three-views. A rate as a bulb, as two molecules and as a hill with a line."""
 
-from _p6_14 import BACK, ENERGY, FULL, GREY, MANY, MARK, SMALL, WAY, arrow, ball, line, page, rect, slope, tint, two_atoms, words
+from _p6_14 import arrow, BACK, ball, ENERGY, FULL, GREY, line, MANY, MARK, page, rect, slope, SMALL, tint, two_atoms, WAY, words
 
 from chb.figlib import figure
 

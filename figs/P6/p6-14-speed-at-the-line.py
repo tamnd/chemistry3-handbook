@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-speed-at-line. The speeds in the gas and the speeds of those who cross."""
 
-from _p6_14 import DALTON, FULL, GREY, K_B, ROOM, SMALL, WAY, curve, exp, graph, page, pi, sqrt, words
+from _p6_14 import curve, DALTON, exp, FULL, graph, GREY, K_B, page, pi, ROOM, SMALL, sqrt, WAY, words
 
 from chb.figlib import figure
 
@@ -19,7 +19,7 @@ def f(c):
     curve(c, g, gas, 0, 1200, GREY, width=1.8, dash="dashed")
     curve(c, g, through_line, 0, 1200, WAY, width=2.2)
     words(c, *g(150, 2.62), "in the gas, to the right", pos="right", color=GREY)
-    words(c, *g(420, 1.80), "over the line", pos="right", color=WAY)
+    words(c, *g(440, 1.80), "over the line", pos="right", color=WAY)
     c.segment(g(s, 0), g(s, through_line(s)), color=WAY, width=0.7, dash="dashed")
     assert round(s) == 297
     words(c, *g(s + 15, 0.22), "297", pos="right", size=SMALL, color=WAY)

@@ -21,6 +21,6 @@ def f(c):
     c.path([g(*q) for q in way], color=WAY, width=2.0, arrow="->", smooth=True)
     words(c, 10.25, g(0, 76)[1], "start: H + H$_2$", pos="right", color=WAY)
     words(c, 3.55, g(0, 245)[1], "end", pos="right", color=WAY)
-    words(c, *g(154, 156), "the line", pos="right", color=ENERGY)
+    words(c, *g(157, 143), "the line", pos="right", color=ENERGY)
     words(c, 10.25, 6.2, "lines: equal energy", pos="right", size=SMALL, color="#8A6D3B")
     words(c, 10.25, 5.75, "5 to 400 kJ/mol", pos="right", size=SMALL, color="#8A6D3B")

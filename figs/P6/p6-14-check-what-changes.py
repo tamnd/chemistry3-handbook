@@ -11,7 +11,7 @@ from chb.figlib import figure
 def f(c):
     page(c, FULL, 2.5)
     items = ("$kT/h$", "$q_\\mathrm{A}$ and $q_\\mathrm{B}$", "$q^\\ddagger$", "$\\Delta E_0^\\ddagger$",
-             "$K$ of the balance", "$k_\\mathrm{r}$ of the way back")
+             "$K$ of the balance", "$k_\\mathrm{r}$ backwards")
     notes = ("the traffic", "states of the valley", "states at the top", "height of the top", "forward over back", "from right to left")
     for i, (s, n) in enumerate(zip(items, notes)):
         x, y = 0.6 + 6.5 * (i // 3), 4.6 - 1.45 * (i % 3)

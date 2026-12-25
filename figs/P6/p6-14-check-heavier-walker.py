@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-heavier-walker. Two lines of atoms with the same crowd; the right atoms have four times the mass."""
 
-from _p6_14 import FULL, GREY, MANY, SMALL, WAY, ball, line, page, words
+from _p6_14 import ball, FULL, GREY, line, MANY, page, SMALL, WAY, words
 
 from chb.figlib import figure
 

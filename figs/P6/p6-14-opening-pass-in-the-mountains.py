@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-opening. A pass with a line, people who cross it, and a clock."""
 
-from _p6_14 import ENERGY, FULL, MANY, WAY, cos, line, page, radians, sin, slope, walker, words
+from _p6_14 import cos, ENERGY, FULL, line, MANY, page, radians, sin, slope, walker, WAY, words
 
 from chb.figlib import figure
 

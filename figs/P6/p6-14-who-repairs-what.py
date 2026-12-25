@@ -12,7 +12,7 @@ from chb.figlib import figure
 def f(c):
     page(c, FULL, 3.0)
     heads = ("fault", "the count is", "when it is large", "repaired in")
-    body = (("ways that return", "too large", "in liquids; a line in a bad place", "P14"),
+    body = (("ways that return", "too large", "in liquids, or a bad line", "P14"),
             ("the tunnel", "too small", "light atoms, in the cold", "Q16"),
             ("nobody refills the top", "too large", "thin gas, small molecules", "P4, Ch. 9"),
             ("the map is not exact", "one or the other", "always a little", "Q12"))

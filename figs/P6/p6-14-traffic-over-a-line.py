@@ -1,6 +1,6 @@
 """P6, Chapter 14, fig:top-near-enough. Who crosses the line in the next second: one strip for each speed."""
 
-from _p6_14 import BACK, ENERGY, FACTOR, FULL, GREY, MANY, SMALL, WAY, line, page, rect, walker, words
+from _p6_14 import BACK, ENERGY, FACTOR, FULL, GREY, line, MANY, page, rect, SMALL, walker, WAY, words
 
 from chb.figlib import figure
 
