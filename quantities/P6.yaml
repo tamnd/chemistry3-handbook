@@ -394,3 +394,48 @@
   dim: M L^2 T^-2
   unit: J
   home: P6/11-the-structure-of-a-liquid
+- symbol: K
+  name: price of a pair of neighbours in units of kT
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: T_\mathrm{c}
+  name: temperature of the change of a grid
+  dim: Θ
+  unit: K
+  home: P6/13-neighbours-on-a-grid
+- symbol: x
+  name: factor of a full place
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: b
+  name: bonus of a pair of full neighbours
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: a
+  name: factor for the start of a wound piece
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: s
+  name: factor for one more wound link
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: j
+  name: links in a wound piece
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: n
+  name: links of a thread that can wind up
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
+- symbol: N
+  name: number of squares of a grid
+  dim: 1
+  unit: 1
+  home: P6/13-neighbours-on-a-grid
