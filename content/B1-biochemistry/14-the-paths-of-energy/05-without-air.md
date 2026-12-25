@@ -45,7 +45,7 @@ $$ 0.117 \times 44.0 = \qty{5.1}{g}\ \text{of CO₂}, \qquad 0.117 \times 46.1 =
 
 At room temperature these 5.1 g of gas fill 2.9 litres. That is why a small spoon of sugar can lift a whole loaf. It is also why yeast with sugar never goes into a closed vessel. The gas has to go somewhere, and glass bursts.
 
-And the alcohol in the bread? It is made in the same number of molecules as the gas. In the hot oven most of it goes away with the steam, and less than two percent of it is left after baking [@wikipediafermentation2026].
+And the alcohol in the bread? It is made in the same number of molecules as the gas. In the hot oven most of it goes away with the steam, and little is left in the bread [@wikipediafermentation2026].
 
 Now go back to the map. A cell with air sends the pyruvate on to the acetyl group and into the ring. A cell without air turns off at pyruvate. Nobody decides this. When no carrier comes back empty from the membrane, the steps to the acetyl group and in the ring stand still, for they need empty carriers as well. Pyruvate and NADH pile up, and both are substrates of the enzyme that joins them. The traffic takes the road that is open.
 

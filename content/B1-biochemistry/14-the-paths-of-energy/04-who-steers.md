@@ -112,12 +112,12 @@ Our map has many steps. A brake stands well at a step with three properties.
 Now you can also say how ATP steers. Much ATP slows an early step of the sugar line. AMP makes it faster, and there is AMP where much ATP has been spent [@wikipediaglycolysis2026]. A cell that spends coins gets more of its enzymes to work on new ones. That is the answer to the stairs. In your legs the use of ATP jumps up, ADP and a little AMP appear, and with them the road is open.
 
 ::: check chk:who-steers
-1. @fig:nrg-check-demand shows a product against time. At time 3 the use of the product changes. Does it rise or fall? Has this line a brake?
+1. @fig:nrg-check-demand shows the same product in two cells. At time 3 its use changes, in the same way in both. Does the use rise or fall? Which of the two lines has a brake?
 2. Two stations stand still for an hour. How do you find out whether they are at balance or in a steady flow?
 3. A cell makes ten times as much of the enzyme of step 7, which is close to its balance. What do you expect for the flow?
 4. Someone says: "A brake keeps the product at exactly the same level." Why can this not be true?
 :::
 
 ::: figure fig:nrg-check-demand {fig=b1-14-check-demand-rises width=0.9}
-For check question 1. A product before and after a change. Two lines, computed from the small model.
+For check question 1. The product before and after a change, in cell V and in cell W. Computed from the small model.
 :::

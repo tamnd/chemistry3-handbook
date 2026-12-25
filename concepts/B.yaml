@@ -341,23 +341,23 @@
     vi: con đường chuyển hoá
   forms:
     en: [pathways]
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/01-a-map-of-the-city
   prerequisites: [enzyme]
 - id: atp
   term:
     en: ATP
     vi: ATP
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/03-what-atp-does
   prerequisites: [nucleotide, gibbs-energy]
 - id: feedback-inhibition
   term:
     en: feedback inhibition
     vi: ức chế ngược
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/04-who-steers
   prerequisites: [enzyme-inhibitor, metabolic-pathway]
 - id: fermentation
   term:
     en: fermentation
     vi: sự lên men
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/05-without-air
   prerequisites: [metabolic-pathway]

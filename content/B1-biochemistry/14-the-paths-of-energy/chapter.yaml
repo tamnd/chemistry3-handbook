@@ -32,4 +32,4 @@ figures:
   - b1-14-summary-paths
 sims: []
 data: []
-sources: []
+sources: [bionumbersmetabolites2026, bionumberspower2026, bionumberssugar2026, bionumbersvoltage2026, gajewski1986, galley2004, loertscher2014, milo2015a, nhsanaphylaxis2026, poisoncontrol2026, poisoncontrolbattery2026, umbarger1956, wikipediaatp2026, wikipediacitricacidcycle2026, wikipediafermentation2026, wikipediaglycolysis2026, wikipedialacticfermentation2026, wikipediathreoninelyase2026, yates1956]

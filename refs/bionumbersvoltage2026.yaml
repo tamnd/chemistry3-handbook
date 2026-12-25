@@ -9,3 +9,4 @@ open: true
 note: "A characteristic voltage across the wall of a cell is about 100 mV, and its capacitance is about 1 microfarad for each square centimetre."
 uses:
   P7/08: "The capacitance of the wall of a cell, and voltages of cells and mitochondria."
+  B1/14: "The voltage across the membrane and the protons for each ATP."
