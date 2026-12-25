@@ -41,7 +41,7 @@ chbFigure("move-the-line", (function () {
       }
       out += hill(BLANK, GREY, true) + hill(mean, BLUE, false) + line("axis", X0, Y0, X1, Y0);
       for (x = 34; x <= 58; x += 4) out += line("tick", px(x), Y0, px(x), Y0 + 4) + text("num", px(x), Y0 + 17, t.num(x, 0));
-      out += line("ink", at, 50, at, Y0, ' stroke="currentColor" stroke-width="2.6"');
+      out += line("line", at, 50, at, Y0, ' style="stroke-width:2.6"');
       out += text("num", px(BLANK) - 4, 42, vi ? "mẫu trắng" : "blank", "end") + text("num", px(mean) + 6, 42, t.num(v.amount, 1) + " µg/L", "start");
       out += text("num", Math.max(60, Math.min(400, at)), 18, (vi ? "vạch, " : "line, ") + t.num(v.line, 1));
       return out + text("num", X0, 262, vi ? "cam: báo động giả; chấm xanh: bỏ sót" : "orange: false alarms; blue dots: missed", "start") + text("num", X1, 262, vi ? "số đếm" : "counts", "end");

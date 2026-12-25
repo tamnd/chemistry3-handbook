@@ -25,7 +25,7 @@ chbFigure("limit-machine", (function () {
       for (k = 36; k <= 56; k += 4) out += line("tick", X0 - 4, py(k), X0, py(k)) + text("num", X0 - 7, py(k) + 4, t.num(k, 0), "end");
       for (k = 0; k <= 5; k += 1) out += line("tick", px(top * k / 5), Y0, px(top * k / 5), Y0 + 4) + text("num", px(top * k / 5), Y0 + 17, t.num(top * k / 5, top === 2 ? 1 : 0));
       out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1);
-      out += line("ink", px(0), py(BLANK), px(end), py(BLANK + v.slope * end), ' stroke="currentColor" stroke-width="2.4"');
+      out += line("line", px(0), py(BLANK), px(end), py(BLANK + v.slope * end), ' style="stroke-width:2.4"');
       out += way(m.line, ORANGE, true) + way(m.limit, BLUE, false);
       out += text("num", X0, 18, vi ? "số đọc, số đếm" : "reading, counts", "start") + text("num", X1, 18, vi ? "dải xám: độ tản của mẫu trắng" : "grey band: scatter of the blank", "end");
       return out + text("num", X0, 262, vi ? "cam: vạch; xanh: giới hạn phát hiện" : "orange: line; blue: detection limit", "start") + text("num", X1, 262, "µg/L", "end");
