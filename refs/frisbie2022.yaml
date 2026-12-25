@@ -1,0 +1,16 @@
+key: frisbie2022
+type: article
+authors: [Seth H. Frisbie, Erika J. Mitchell]
+title: "Arsenic in drinking water: An analysis of global drinking water regulations and recommendations for updates to protect public health"
+journal: "PLoS ONE"
+volume: 17
+number: 4
+year: 2022
+pages: "e0263505"
+doi: 10.1371/journal.pone.0263505
+accessed: 2026-12-25
+open: true
+license: CC BY 4.0
+note: "Read in parts, with the table of the rules of 176 countries."
+uses:
+  E2/14: "The limits for arsenic in six places, each with its year."

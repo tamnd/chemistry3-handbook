@@ -25,3 +25,4 @@ open: true
 note: "Read in parts: the abstract, Table 3, and the sections on the sinks, on the residence time and on the gap between the two ways. Licence CC BY 4.0. Table 3 is in data/E2/methane-budget."
 uses:
   E2/01: "The sources and sinks of methane for 2010 to 2019 from below and from above, with their ranges, the number of 2.75 Tg for 1 ppb, and the time of about 12 years after which an extra tonne has faded."
+  E2/14: "The store and the source of methane, for the milestone page."

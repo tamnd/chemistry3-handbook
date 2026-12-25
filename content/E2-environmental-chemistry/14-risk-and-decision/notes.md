@@ -9,7 +9,7 @@ Paracelsus, a physician of the sixteenth century, is quoted with the words that 
 :::
 
 ::: note {for=history}
-The people who guessed in 1978 were 40 members of a larger study, and they were told the number for road traffic, so that they had a scale [@lichtenstein1978]. They were not asked about numbers alone. The authors tried what could explain the errors. How often a cause stood in newspapers, and how many people die of it at once, both helped to forecast them. And they told one group about the error before it guessed. It did not help.
+The people who guessed in 1978 were a group of 40 in a larger study, and they were told the number for road traffic, so that they had a scale [@lichtenstein1978]. They were not asked about numbers alone. The authors tried what could explain the errors. How often a cause stood in newspapers, and how many people die of it at once, both helped to forecast them. And they told one group about the error before it guessed. It did not help.
 :::
 
 ::: note {for=history}
@@ -37,7 +37,7 @@ How do many small doses of *different* substances act together? A limit is made 
 
 ## Where it goes
 
-This was the last chapter of the volume. From here several roads go on. What a substance does in a body, from the first receptor on, is in B11. The analysis of real samples in the field is in E5. The great models of air and water are in E6, and the chemistry of soil goes on in E7. T3 follows a product from its birth to its end, and T17 cleans water and air before they leave a plant. How one finds causes in data without an experiment is in the mathematics of this series.
+This was the last chapter of the volume. From here several roads go on. What a substance does in a body, from the first receptor on, is in B11. The air goes on in E5, with the radicals of a whole day. Water goes on in E6, with the wells and the works, and soil in E7, with the fields. T3 follows a product from its birth to its end, and T17 cleans water and air before they leave a plant. How one finds causes in data without an experiment is in the mathematics of this series.
 
 ## Talk about it
 
