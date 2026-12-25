@@ -1,0 +1,52 @@
+# I2, chapter 7. Six equal charges round a metal ion. Two of them, above and below, go away by the stretch, and the four in the plane come nearer by half
+# of it. The heights of the five d orbitals about their mean come from the charges alone, in gaps of the octahedron without a stretch: a part that
+# falls with the fifth power of the distance and one that falls with the third, with the share T = 2.542 that the script figs/I2/_i2_04.py works out
+# with Slater's rule for nickel(II). By hand without a stretch: two at +0.6 and three at -0.4. Let a = 1 + s and b = 1 - s/2. The six charges give
+#   z2      : 0.6 (4/7 a^-5 + 3/7 b^-5) + T (4/7 a^-3 - 4/7 b^-3)
+#   x2 - y2 : 0.6 (2/21 a^-5 + 19/21 b^-5) - the same T part
+#   xy      : -0.4 (-1/7 a^-5 + 8/7 b^-5) - the same T part
+#   xz, yz  : -0.4 (4/7 a^-5 + 3/7 b^-5) + half of the T part
+# At a stretch of 12 percent the script gives -0.17, 1.49, 0.13 and -0.72, and nine electrons are 0.89 gaps lower than before.
+inputs:
+  - key: stretch
+    label: {en: "Two neighbours farther away, percent", vi: "Hai láng giềng ra xa thêm, phần trăm"}
+    min: 0
+    max: 15
+    step: 1
+    start: 0
+  - key: n
+    label: {en: "d electrons", vi: "Số electron d"}
+    min: 8
+    max: 10
+    step: 1
+    start: 9
+readout:
+  - key: apart
+    label: {en: "Between the upper two, in gaps", vi: "Khoảng cách hai mức trên, tính bằng độ tách"}
+    unit: ""
+    digits: 2
+  - key: gain
+    label: {en: "Energy won by the stretch, in gaps", vi: "Năng lượng được lợi khi kéo dài, tính bằng độ tách"}
+    unit: ""
+    digits: 2
+say:
+  equal:
+    en: "Six equal distances. The upper two places have the same height."
+    vi: "Sáu khoảng cách bằng nhau. Hai mức trên có cùng độ cao."
+  wins:
+    en: "The upper two are filled unevenly, so the stretch wins energy."
+    vi: "Hai mức trên được lấp không đều, nên kéo dài thì được lợi năng lượng."
+  little:
+    en: "The upper two are filled evenly. The stretch wins little or nothing."
+    vi: "Hai mức trên được lấp đều. Kéo dài gần như không được lợi gì."
+checks:
+  - in: {stretch: 0, n: 9}
+    out: {apart: 0, gain: 0, say: equal}
+  - in: {stretch: 12, n: 9}
+    out: {apart: 1.66, gain: 0.89, say: wins}
+  - in: {stretch: 12, n: 8}
+    out: {apart: 1.66, gain: 0.12, say: little}
+  - in: {stretch: 15, n: 9}
+    out: {apart: 2.04, gain: 1.11, say: wins}
+  - in: {stretch: 15, n: 10}
+    out: {apart: 2.04, gain: 0, say: little}

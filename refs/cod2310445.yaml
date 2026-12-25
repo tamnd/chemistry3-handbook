@@ -1,0 +1,11 @@
+key: cod2310445
+type: web
+title: "Crystallography Open Database, entry 2310445: diammonium manganese disulfate with six water"
+publisher: Crystallography Open Database
+year: 1966
+url: https://www.crystallography.net/cod/2310445.html
+accessed: 2026-12-24
+open: true
+note: "P 1 21/c 1 or a setting of it. No temperature in the record. From H. Montgomery, R. V. Chastain and E. C. Lingafelter, Acta Crystallographica 20, 1966, pages 731 to 733."
+uses:
+  I2/07: "Six water at 215.0, 219.3 and 220.0 pm from manganese, computed from the cell."

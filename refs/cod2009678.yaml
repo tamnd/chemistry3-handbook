@@ -1,0 +1,11 @@
+key: cod2009678
+type: web
+title: "Crystallography Open Database, entry 2009678: diammonium nickel disulfate with six water"
+publisher: Crystallography Open Database
+year: 1994
+url: https://www.crystallography.net/cod/2009678.html
+accessed: 2026-12-24
+open: true
+note: "P 1 21/c 1 or a setting of it. Measured at 298 K. From T. H. Tahirov and others, Acta Crystallographica C 50, 1994, pages 668 to 669."
+uses:
+  I2/07: "Six water at 204.0, 206.6 and 206.7 pm from nickel, computed from the cell."

@@ -1,0 +1,11 @@
+key: cod2019135
+type: web
+title: "Crystallography Open Database, entry 2019135: diammonium copper disulfate with six water"
+publisher: Crystallography Open Database
+year: 2013
+url: https://www.crystallography.net/cod/2019135.html
+accessed: 2026-12-24
+open: true
+note: "P 1 21/c 1 or a setting of it. Measured at 273 K. From M. Weil, Acta Crystallographica C 69, 2013, pages 990 to 994."
+uses:
+  I2/07: "Six water at 196.6, 208.6 and 220.0 pm from copper, computed from the cell."
