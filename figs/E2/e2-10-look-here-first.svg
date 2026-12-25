@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-10-look-here-first from figs/E2/e2-10-places.py, function look; fig:hgm-look-here -->
-<metadata id="m3-figure">{"name": "e2-10-look-here-first", "source": "figs/E2/e2-10-places.py", "function": "look", "labels": ["fig:hgm-look-here"], "sha256": "fc73ee363519330c871c279d4c33c7d884bbc92706d285dc9e1577c9e8951a67", "kind": "drawing", "alt": "Three places as columns: Minamata with mercury, Flint with lead, Bangladesh with arsenic, each with a small picture. Four questions as rows: where did the metal sit, what set it free, how did it reach people, what closed the way. Two boxes have a question mark: what set the lead free in Flint, and what closed the way in Bangladesh."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-look-here-first", "source": "figs/E2/e2-10-places.py", "function": "look", "labels": ["fig:hgm-look-here"], "sha256": "a4033a44093ba7822174f89dbe5be226f2e7f29cc69ee2f08f6e79f0c6706b6d", "kind": "drawing", "alt": "Three places as columns: Minamata with mercury, Flint with lead, Bangladesh with arsenic, each with a small picture. Four questions as rows: where did the metal sit, what set it free, how did it reach people, what closed the way. Two boxes have a question mark: what set the lead free in Flint, and what closed the way in Bangladesh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

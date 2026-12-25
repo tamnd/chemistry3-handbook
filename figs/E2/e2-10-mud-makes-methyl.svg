@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-10-mud-makes-methyl from figs/E2/e2-10-places.py, function mud; fig:hgm-mud -->
-<metadata id="m3-figure">{"name": "e2-10-mud-makes-methyl", "source": "figs/E2/e2-10-places.py", "function": "mud", "labels": ["fig:hgm-mud"], "sha256": "fc73ee363519330c871c279d4c33c7d884bbc92706d285dc9e1577c9e8951a67", "kind": "drawing", "alt": "A lake cut open. From the air Hg2+ falls with rain and leaves. It goes down into dark mud without oxygen. There bacteria turn a part of it into CH3Hg+, and an arrow leads some of it back. One part meets sulfur and settles as HgS. An arrow leads the methyl compound up to a small fish and a larger fish."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-mud-makes-methyl", "source": "figs/E2/e2-10-places.py", "function": "mud", "labels": ["fig:hgm-mud"], "sha256": "a4033a44093ba7822174f89dbe5be226f2e7f29cc69ee2f08f6e79f0c6706b6d", "kind": "drawing", "alt": "A lake cut open. From the air Hg2+ falls with rain and leaves. It goes down into dark mud without oxygen. There bacteria turn a part of it into CH3Hg+, and an arrow leads some of it back. One part meets sulfur and settles as HgS. An arrow leads the methyl compound up to a small fish and a larger fish."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

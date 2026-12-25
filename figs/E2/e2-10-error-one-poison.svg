@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-10-error-one-poison from figs/E2/e2-10-places.py, function error; fig:hgm-error -->
-<metadata id="m3-figure">{"name": "e2-10-error-one-poison", "source": "figs/E2/e2-10-places.py", "function": "error", "labels": ["fig:hgm-error"], "sha256": "fc73ee363519330c871c279d4c33c7d884bbc92706d285dc9e1577c9e8951a67", "kind": "drawing", "alt": "Above, an arrow from a mercury atom to an empty box with the word nothing, crossed out. Below, a mercury atom with arrows to four forms: with sulfur in mud, as a vapour in the air, as an ion in water, and with a carbon atom in a fish. One atom before and one atom after."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-error-one-poison", "source": "figs/E2/e2-10-places.py", "function": "error", "labels": ["fig:hgm-error"], "sha256": "a4033a44093ba7822174f89dbe5be226f2e7f29cc69ee2f08f6e79f0c6706b6d", "kind": "drawing", "alt": "Above, an arrow from a mercury atom to an empty box with the word nothing, crossed out. Below, a mercury atom with arrows to four forms: with sulfur in mud, as a vapour in the air, as an ion in water, and with a carbon atom in a fish. One atom before and one atom after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
