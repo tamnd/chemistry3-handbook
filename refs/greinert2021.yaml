@@ -1,0 +1,15 @@
+key: greinert2021
+type: article
+authors: [Thorsten Greinert, Kristina Vogel, Thomas Maskow, Christoph Held]
+title: "New thermodynamic activity-based approach allows predicting the feasibility of glycolysis"
+journal: Scientific Reports
+volume: 11
+year: 2021
+pages: "6125"
+doi: 10.1038/s41598-021-85594-8
+url: https://doi.org/10.1038/s41598-021-85594-8
+accessed: 2026-12-25
+open: true
+note: "Only the abstract was read: the standard data in the literature are uncertain for most reactions in biochemistry, and the authors measured new ones for the ten steps."
+uses:
+  B2/05: "That standard values in books are uncertain."

@@ -1,0 +1,11 @@
+key: wikipediaenolase2026
+type: web
+title: "Enolase"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Enolase"
+accessed: 2026-12-25
+open: true
+note: "Read: the section on the mechanism, with two magnesium ions, a lysine that takes a proton and a glutamate that helps the OH group to leave."
+uses:
+  B2/05: "Water leaves in step 9."

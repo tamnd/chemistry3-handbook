@@ -1,0 +1,16 @@
+key: beber2022
+type: article
+authors: [Moritz E. Beber, Mattia G. Gollub, Dana Mozaffari, Kevin M. Shebek, Avi I. Flamholz, Ron Milo, Elad Noor]
+title: "eQuilibrator 3.0: a database solution for thermodynamic constant estimation"
+journal: Nucleic Acids Research
+volume: 50
+number: D1
+year: 2022
+pages: "D603-D609"
+doi: 10.1093/nar/gkab1106
+url: https://equilibrator.weizmann.ac.il/
+accessed: 2026-12-25
+open: true
+note: "The abstract was read, and the values of the ten steps were taken from the website for pH 7, pMg 3 and an ionic strength of 0.25 mol/L at 25 °C."
+uses:
+  B2/05: "A second set of standard values for the ten steps, with their uncertainty."
