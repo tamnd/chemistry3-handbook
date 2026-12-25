@@ -1,1 +1,0 @@
-- Added: Chapter 5 of S1, "See-Through or Not", in Vietnamese, with the Vietnamese labels of 16 figures. The moving picture "slide a sheet" uses the words of the chapter.

@@ -35,6 +35,7 @@ chbFigure("find-the-main-axis", (function () {
   }
   function sign(p, n, o, t, open, colour) {                     // the sign at the end of an axis: filled for a turn, open for an improper turn
     var a = S.place(p, o), d = [], k, b;
+    if (n < 2) return { z: a.z, svg: "" };                      // no turn, so no sign
     if (n === 2) d = [[0, -9], [4, -3], [4, 3], [0, 9], [-4, 3], [-4, -3]];
     for (k = 0; n > 2 && k < n; k++) {
       b = 2 * Math.PI * k / n - Math.PI / 2 + (n % 2 ? 0 : Math.PI / n);

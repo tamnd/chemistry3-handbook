@@ -23,13 +23,13 @@ readout:
 say:
   whole:
     en: "The line goes round the whole plant. You see what the plant takes from the world and gives to it, and nothing of what goes on inside."
-    vi: "Đường chấm bao quanh cả nhà máy. Bạn thấy nhà máy lấy gì từ bên ngoài và trả lại gì, nhưng không thấy gì ở bên trong."
+    vi: "Đường bao chạy quanh cả nhà máy. Bạn thấy nhà máy lấy gì từ bên ngoài và trả lại gì, nhưng không thấy gì ở bên trong."
   single:
     en: "The line goes round one box. All its streams cross the line, so you can ask about each of them."
-    vi: "Đường chấm bao quanh một hộp. Mọi dòng của hộp đều cắt đường này, nên bạn có thể hỏi về từng dòng."
+    vi: "Đường bao chạy quanh một hộp. Mọi dòng của hộp đều cắt đường này, nên bạn có thể hỏi về từng dòng."
   some:
     en: "The streams between your boxes do not cross the line, so they do not count. To know one of them, move the line until it cuts it."
-    vi: "Các dòng giữa những hộp ở trong không cắt đường chấm, nên không được tính. Muốn biết một dòng, hãy dời đường chấm cho đến khi nó cắt dòng ấy."
+    vi: "Các dòng giữa những hộp ở trong không cắt đường bao, nên không được tính. Muốn biết một dòng, hãy dời đường bao cho đến khi nó cắt dòng ấy."
 checks:
   - in: {a: 3, b: 4}
     out: {ins: 2, outs: 2, hidden: 1, say: some}

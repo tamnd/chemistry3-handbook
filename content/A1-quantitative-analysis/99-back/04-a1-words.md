@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and nobody who teaches in Vietnamese has checked these words. Where the cell is empty, no word is fixed. A word that you do not find here is in the index, or it belongs to Volume P2, F2 or F3.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Nobody who teaches in Vietnamese has checked these words. A word that you do not find here is in the index, or it belongs to Volume P2, F2 or F3.
 
 ## The question and the sample {#sec:a1-words-question}
 
@@ -12,7 +12,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | matrix of a sample | everything in the sample that is not the analyte | @sec:qst-analyte-and-matrix | nền mẫu |
 | representative sample | a sample into which each grain had the same chance to come | @sec:qst-representative | mẫu đại diện |
 | sampling error | how far the sample is from the whole, even if the analysis were perfect | @sec:qst-representative | sai số lấy mẫu |
-| sampling constant, $K_\mathrm{s}$ | the mass of a portion that scatters by 1 percent | @sec:qst-constant | |
+| sampling constant, $K_\mathrm{s}$ | the mass of a portion that scatters by 1 percent | @sec:qst-constant | hằng số lấy mẫu |
 | recovery, $R$ | the share of a known amount that you find again at the end | @sec:sep-recovery | độ thu hồi |
 | interference | a change of the result by something that is not the analyte | @sec:sep-two-answer | sự cản trở |
 | masking | holding a neighbour so tightly in the solution that it no longer answers | @sec:sep-masking | sự che |
@@ -23,19 +23,19 @@ Each line has the plain meaning of a word and the section that explains it. The 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| speciation | the list of the forms of a substance, each with its share | @sec:spc-substance-form | |
-| mean charge, $\bar{z}$ | how many protons a molecule has given away on average | @sec:spc-mean-charge | |
-| proton balance | protons taken up and protons given away, set equal | @sec:spc-proton-balance | |
+| speciation | the list of the forms of a substance, each with its share | @sec:spc-substance-form | sự phân bố các dạng |
+| mean charge, $\bar{z}$ | how many protons a molecule has given away on average | @sec:spc-mean-charge | điện tích trung bình |
+| proton balance | protons taken up and protons given away, set equal | @sec:spc-proton-balance | cân bằng proton |
 | titration | adding a known solution in small steps until the reaction is complete | @sec:abt-names | chuẩn độ |
 | equivalence point | where the added amount is what the equation asks for | @sec:abt-names | điểm tương đương |
 | end point | where you stop, because you see a sign | @sec:abt-names | điểm cuối |
-| titration curve | the pH, or another reading, against the volume that was added | @sec:abt-five-places | đường chuẩn độ |
+| titration curve | the pH, or another reading, against the volume that was added | @sec:abt-five-places | đường cong chuẩn độ |
 | ionic atmosphere | the small surplus of opposite charge round an ion | @sec:act-cloud | khí quyển ion |
 | ionic strength, $I$ | one number for the crowd of ions; charges count squared | @sec:act-strength | lực ion |
 | mean activity coefficient, $\gamma_\pm$ | the factor by which the ions of a salt act weaker than their number | @sec:act-hollow | hệ số hoạt độ trung bình |
 | EDTA | a molecule that holds one metal ion from six sides | @sec:edt-six-hands | EDTA |
 | conditional constant, $K'$ | the constant of a metal with EDTA for one pH | @sec:edt-conditional | hằng số bền điều kiện |
-| pM | the pH of a metal: minus the logarithm of its free concentration | @sec:edt-three-points | |
+| pM | the pH of a metal: minus the logarithm of its free concentration | @sec:edt-three-points | pM |
 | metal indicator | a dye with one colour on the metal and another one when it is free | @sec:edt-weaker-hand | chất chỉ thị kim loại |
 | back titration | add too much, and then count what is left | @sec:edt-way-back | chuẩn độ ngược |
 | iodometry | let the analyte make iodine, and titrate the iodine | @sec:rdx-triiodide | phép chuẩn độ iodine |
@@ -67,7 +67,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | method validation | showing before the first use that a method gives what the question needs | @sec:qua-three-people | thẩm định phương pháp |
 | quality control sample | a portion of a material that stays the same, measured again and again | @sec:qua-control-sample | mẫu kiểm soát chất lượng |
 | control chart | the results of a control sample in the order of time, with two limits | @sec:qua-chart | biểu đồ kiểm soát |
-| bone of a result | a line in a drawing for one cause of doubt; the bones come before the numbers | @sec:ubg-bones | |
+| bone of a result | a line in a drawing for one cause of doubt; the bones come before the numbers | @sec:ubg-bones | cái xương |
 
 ## Three pairs that are easy to mix up {#sec:a1-words-pairs}
 

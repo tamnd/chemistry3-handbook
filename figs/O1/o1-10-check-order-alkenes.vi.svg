@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-10-check-order-alkenes from figs/O1/o1-10-check-order-alkenes.py, function order; fig:alk-check-order -->
-<metadata id="m3-figure">{"name": "o1-10-check-order-alkenes", "source": "figs/O1/o1-10-check-order-alkenes.py", "function": "order", "labels": ["fig:alk-check-order"], "sha256": "b630361bf4b5f9efe7168d5726929eeeccd1e48370aadf6f764a23ac12dc70af", "kind": "drawing", "sidecar": "fde1c771accc1dc358706ee5639bf6aaf15e3f7841518d0253cb30e8a95b27ad", "alt": "Five skeletal formulas: 2-methylpent-1-ene, 2,3-dimethylbut-2-ene, hex-1-ene, 2-methylpent-2-ene and (E)-hex-3-ene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-check-order-alkenes", "source": "figs/O1/o1-10-check-order-alkenes.py", "function": "order", "labels": ["fig:alk-check-order"], "sha256": "211ec21b51de2dfc612f89c0c95b7021b2b11c13cc053ed99ee9f9e5793620ec", "kind": "drawing", "sidecar": "fde1c771accc1dc358706ee5639bf6aaf15e3f7841518d0253cb30e8a95b27ad", "alt": "Five skeletal formulas: 2-methylpent-1-ene, 2,3-dimethylbut-2-ene, hex-1-ene, 2-methylpent-2-ene and (E)-hex-3-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

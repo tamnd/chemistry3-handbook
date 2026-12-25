@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-02-which-water-leaves from figs/O2/o2-02-which-water-leaves.py, function which_water; fig:add-which-water -->
-<metadata id="m3-figure">{"name": "o2-02-which-water-leaves", "source": "figs/O2/o2-02-which-water-leaves.py", "function": "which_water", "labels": ["fig:add-which-water"], "sha256": "42dc7dd430cd95bab437bbc15bf2b9a7915897b6547bbb3c1d31dd99dbab94df", "kind": "structure", "alt": "Ethanal with an orange oxygen atom and ethanol with a blue one. In the hemiacetal the orange atom is in the OH group and the blue one is in the OR group. At the end the acetal has two blue oxygen atoms and the orange one is in the water."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-which-water-leaves", "source": "figs/O2/o2-02-which-water-leaves.py", "function": "which_water", "labels": ["fig:add-which-water"], "sha256": "ad56713c65950fe16f820692b9029829480e6d47155f1d26b8008dac1a553973", "kind": "structure", "alt": "Ethanal with an orange oxygen atom and ethanol with a blue one. In the hemiacetal the orange atom is in the OH group and the blue one is in the OR group. At the end the acetal has two blue oxygen atoms and the orange one is in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o1-09-ask-in-this-order from figs/O1/o1-09-ask-in-this-order.py, function ask; fig:eli-ask -->
-<metadata id="m3-figure">{"name": "o1-09-ask-in-this-order", "source": "figs/O1/o1-09-ask-in-this-order.py", "function": "ask", "labels": ["fig:eli-ask"], "sha256": "2bf4fda8aead8b7530a38cccd4bb93b907973296af3526219d9c02c6dcb2ff9a", "kind": "drawing", "sidecar": "1720dcf2578e2d13e319006b90baf47415aabf09fe6a6d0fe84f49a7aa89d8e4", "alt": "Three rows with numbers. 1, Which carbon atom? No hydrogen next door: no E2 and no E1. Free with one group: no SN1 and no E1. Three groups: no SN2. 2, Which partner? Strong base: E2 grows. Good nucleophile and weak base: SN2. The solvent only: SN1 and E1. 3, How warm? Warmer: a little more alkene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-ask-in-this-order", "source": "figs/O1/o1-09-ask-in-this-order.py", "function": "ask", "labels": ["fig:eli-ask"], "sha256": "148afbec0c02bd77736495335e65d33978de20a61f4c9d60061bb6c3edf697b2", "kind": "drawing", "sidecar": "1720dcf2578e2d13e319006b90baf47415aabf09fe6a6d0fe84f49a7aa89d8e4", "alt": "Three rows with numbers. 1, Which carbon atom? No hydrogen next door: no E2 and no E1. Free with one group: no SN1 and no E1. Three groups: no SN2. 2, Which partner? Strong base: E2 grows. Good nucleophile and weak base: SN2. The solvent only: SN1 and E1. 3, How warm? Warmer: a little more alkene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

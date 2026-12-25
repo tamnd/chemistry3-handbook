@@ -1,0 +1,20 @@
+key: newman2009
+type: article
+authors:
+  - "P. A. Newman"
+  - "L. D. Oman"
+  - "A. R. Douglass"
+  - "E. L. Fleming"
+  - "S. M. Frith"
+  - "others"
+title: "What would have happened to the ozone layer if chlorofluorocarbons (CFCs) had not been regulated?"
+journal: Atmospheric Chemistry and Physics
+volume: 9
+number: 6
+year: 2009
+pages: "2113-2128"
+doi: 10.5194/acp-9-2113-2009
+open: true
+note: "Read in parts, with its figures. CC BY 3.0."
+uses:
+  E2/04: "A world without the treaty, computed: two thirds of the ozone gone by 2065."

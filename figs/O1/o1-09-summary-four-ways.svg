@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure o1-09-summary-four-ways from figs/O1/o1-09-summary-four-ways.py, function four_ways; fig:eli-summary -->
-<metadata id="m3-figure">{"name": "o1-09-summary-four-ways", "source": "figs/O1/o1-09-summary-four-ways.py", "function": "four_ways", "labels": ["fig:eli-summary"], "sha256": "41ebbe6ed608f51f57b0927f69d73f6b7b09dbb66bb3d09ed5b6f35ac3820e88", "kind": "drawing", "alt": "A table with four columns. SN2 and E2 have profiles with one hill, SN1 and E1 have two hills with a valley between them, and the first hill is the same for both. More partner: faster, faster, no change, no change. More branches: slower, faster, faster, faster. Shape: from behind, H opposite, any, any. Which H: none, of a neighbour, none, of a neighbour. Product: exchange, alkene, exchange, alkene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-summary-four-ways", "source": "figs/O1/o1-09-summary-four-ways.py", "function": "four_ways", "labels": ["fig:eli-summary"], "sha256": "3744358297c9d1cdf6620d2731dec3e619beca284ff80e4ea9f0e9f0380c31ba", "kind": "drawing", "alt": "A table with four columns. SN2 and E2 have profiles with one hill, SN1 and E1 have two hills with a valley between them, and the first hill is the same for both. More partner: faster, faster, no change, no change. More branches: slower, faster, faster, faster. Shape: from behind, H opposite, any, any. Which H: none, of a neighbour, none, of a neighbour. Product: exchange, alkene, exchange, alkene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

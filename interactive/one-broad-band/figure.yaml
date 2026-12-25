@@ -1,0 +1,64 @@
+# F7, chapter 9. Two equal bands with a width and a distance that the reader chooses. The still picture is figs/F7/f7-09-one-broad-band.py.
+# The checks: the top of the sum by bisection on its slope, and the limit 1.177 times the distance, computed in Python.
+uses: space
+inputs:
+  - key: width
+    label: {en: "Width of each band at half its height, cm⁻¹", vi: "Độ rộng mỗi vạch ở nửa chiều cao, cm⁻¹"}
+    min: 1
+    max: 12
+    step: 0.5
+    start: 3
+  - key: gap
+    label: {en: "Distance between the two bands, cm⁻¹", vi: "Khoảng cách giữa hai vạch, cm⁻¹"}
+    min: 0
+    max: 12
+    step: 0.5
+    start: 6
+readout:
+  - key: tops
+    label: {en: "Tops that you can count", vi: "Số đỉnh đếm được"}
+    digits: 0
+  - key: valley
+    label: {en: "Depth of the valley, percent", vi: "Độ sâu của chỗ lõm, phần trăm"}
+    digits: 1
+  - key: limit
+    label: {en: "Width at which the valley is gone, cm⁻¹", vi: "Độ rộng làm mất chỗ lõm, cm⁻¹"}
+    digits: 2
+say:
+  two:
+    en: "Two tops with a valley between them. Nobody counts wrong here."
+    vi: "Hai đỉnh với một chỗ lõm ở giữa. Ở đây không ai đếm sai."
+  nearly:
+    en: "The valley is shallow. A little noise in the instrument could hide it. Would you count one band or two?"
+    vi: "Chỗ lõm rất nông. Một chút nhiễu của máy có thể che mất nó. Bạn sẽ đếm một hay hai vạch?"
+  one:
+    en: "One broad band. Both bands are still there, drawn with broken lines. Only the count of your eye has changed."
+    vi: "Một vạch rộng. Cả hai vạch vẫn còn đó, vẽ bằng nét đứt. Chỉ số đếm của mắt bạn đã đổi."
+  same:
+    en: "Both bands lie at the same place. No instrument can part them. Two vibrations of one row pair, such as the bends of carbon dioxide, always lie like this."
+    vi: "Hai vạch nằm cùng một chỗ. Không máy nào tách được chúng. Hai dao động của cùng một cặp hàng, như hai kiểu uốn của carbon dioxide, luôn nằm như vậy."
+checks:
+  - in: {gap: 6, width: 3}
+    out: {tops: 2, valley: 87.50019076424, limit: 7.064460135093, say: two}
+  - in: {gap: 6, width: 6}
+    out: {tops: 2, valley: 7.280204064601, limit: 7.064460135093, say: nearly}
+  - in: {gap: 6, width: 7}
+    out: {tops: 2, valley: 0.025112366874, limit: 7.064460135093, say: nearly}
+  - in: {gap: 6, width: 7.5}
+    out: {tops: 1, valley: 0, limit: 7.064460135093, say: one}
+  - in: {gap: 6, width: 9}
+    out: {tops: 1, valley: 0, limit: 7.064460135093, say: one}
+  - in: {gap: 0, width: 4}
+    out: {tops: 1, valley: 0, limit: 0, say: same}
+  - in: {gap: 12, width: 2}
+    out: {tops: 2, valley: 99.99999999709, limit: 14.128920270186, say: two}
+  - in: {gap: 12, width: 12}
+    out: {tops: 2, valley: 7.280204064601, limit: 14.128920270186, say: nearly}
+  - in: {gap: 3, width: 3}
+    out: {tops: 2, valley: 7.280204064601, limit: 3.532230067546, say: nearly}
+  - in: {gap: 3, width: 4}
+    out: {tops: 1, valley: 0, limit: 3.532230067546, say: one}
+  - in: {gap: 1, width: 1}
+    out: {tops: 2, valley: 7.280204064601, limit: 1.177410022515, say: nearly}
+  - in: {gap: 9, width: 10.5}
+    out: {tops: 2, valley: 0.025112366874, limit: 10.596690202639, say: nearly}

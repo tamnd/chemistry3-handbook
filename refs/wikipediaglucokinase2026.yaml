@@ -1,0 +1,11 @@
+key: wikipediaglucokinase2026
+type: web
+title: "Glucokinase"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Glucokinase"
+accessed: 2026-12-24
+open: true
+note: "Half-saturation near 8 mmol/L of glucose, a Hill coefficient of about 1.7 with one binding site, and the range of 4 to 10 mmol/L. The papers behind it were not opened."
+uses:
+  B1/08: "An enzyme with one seat and a weak S curve."
