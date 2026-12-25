@@ -26,7 +26,7 @@ Does the root law hold in your kitchen? Your phone can tell you. A dull grey car
 **You need.** A phone with a camera that can wait before it takes a picture. A piece of dull grey cardboard, for example the back of a writing pad, about as large as a postcard. A strip of dull white paper. Scissors, a little sticky tape, some books. A clock. A window with daylight. A free program that shows the mean value of a square in a picture. Two such programs need no account: ImageJ, where the command is called Measure [@imagej2026], and GIMP, where the window with the histogram shows a mean. It takes about an hour.
 
 ::: figure fig:noi-lab-card {fig=a3-02-lab-grey-card width=1}
-The table from above. The light comes from the side, and the phone sees the grey card and the white strip in the same picture. The two squares are the ones that you will read.
+Left: the table from above. The light comes from the side, and the camera looks away from the window. Right: what the phone sees, with the three squares that you will read.
 :::
 
 1. **Set up the card.** Tape the white strip beside the grey card. Lean both upright on books, so that the light from the window falls on them from the side.
