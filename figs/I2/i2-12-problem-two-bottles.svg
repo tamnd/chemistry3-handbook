@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i2-12-problem-two-bottles from figs/I2/i2-12-lab.py, function two_bottles; fig:exg-two-bottles -->
-<metadata id="m3-figure">{"name": "i2-12-problem-two-bottles", "source": "figs/I2/i2-12-lab.py", "function": "two_bottles", "labels": ["fig:exg-two-bottles"], "sha256": "3bca708384783074e530737c4ad56df5332197388b5158e45bb8a1f8304bf300", "kind": "graph", "alt": "Two curves against the minutes from 0 to 60. M climbs quickly to 0.4 and stays there, half of it after 1 minute. N climbs slowly to 0.89, half of 0.9 after 10 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-problem-two-bottles", "source": "figs/I2/i2-12-lab.py", "function": "two_bottles", "labels": ["fig:exg-two-bottles"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "graph", "alt": "Two curves against the minutes from 0 to 60. M climbs quickly to 0.4 and stays there, half of it after 1 minute. N climbs slowly to 0.89, half of 0.9 after 10 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

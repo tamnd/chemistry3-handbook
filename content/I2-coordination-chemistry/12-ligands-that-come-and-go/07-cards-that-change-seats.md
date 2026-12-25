@@ -28,7 +28,7 @@ You need two sheets of paper, a pencil, two dice, and about 70 small pieces of p
 
 **Step 1.** On each sheet draw a circle in the middle and six fields round it, with the numbers 1 to 6. Write F for *fast* into one circle and S for *slow* into the other.
 
-**Step 2.** Write a W for water on one side of all pieces. On twelve of them make a dot on the back.
+**Step 2.** Write a W on one side of all pieces. On twelve of them make a dot on the back.
 
 **Step 3.** Lay the twelve with the dot on the twelve fields, W up. The other pieces are the glass. Now all pieces look alike.
 

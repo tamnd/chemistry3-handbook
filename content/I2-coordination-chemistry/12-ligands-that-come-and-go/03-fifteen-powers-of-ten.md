@@ -51,7 +51,7 @@ Here are the numbers. The constants of nine ions stand in one table [@mejiarodri
 | $\ce{V^2+}$ | 3 | 91 | 11 ms | 62 |
 | $\ce{Al^3+}$ | 0 | about 1 | about 1 s | 73 |
 | $\ce{Cr^3+}$ | 3 | 2.4 × 10⁻⁶ | 4.8 days | 105 |
-| $\ce{Rh^3+}$ | 6 | 2.1 × 10⁻⁹ | 15 years | 122 |
+| $\ce{Rh^3+}$ | 6 | 2.1 × 10⁻⁹ | 15 years | 123 |
 | $\ce{Ir^3+}$ | 6 | 1.1 × 10⁻¹⁰ | 300 years | 130 |
 
 <!-- chb:allow N007 the stays, constants and barriers that the two papers do not print are computed here from those they do -->

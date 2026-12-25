@@ -58,7 +58,7 @@ All four corners are taken. If strong meant slow, the points would lie on a line
 ::: misconception mis:exg-stable-means-slow (Stable means slow)
 "This complex has a large constant, so its ligands stay on it for a long time."
 
-You have @fig:exg-strong-fast against it. The picture behind the sentence is a valley: the deeper the valley, the harder to get out. For a ball that has to climb out all by itself this is right, and that is the true half. But the ligand that leaves is replaced by a new one, and the two pass each other *on the way*. The complex does not have to climb out of its valley. It has to get over the pass to a valley of the same depth, and the pass may be low.
+You have @fig:exg-strong-fast in @sec:exg-mark against it. The picture behind the sentence is a valley: the deeper the valley, the harder to get out. For a ball that has to climb out all by itself this is right, and that is the true half. But the ligand that leaves is replaced by a new one, and the two pass each other *on the way*. The complex does not have to climb out of its valley. It has to get over the pass to a valley of the same depth, and the pass may be low.
 :::
 
 ::: figure fig:exg-error-slow {fig=i2-12-error-stable-is-slow width=1}

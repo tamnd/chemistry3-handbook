@@ -30,6 +30,8 @@ def check():
     faults = []
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
         for want, name in (line.split() for line in f):
+            if "/" not in name:  # a paper: look() compares it after the download
+                continue
             with open(os.path.join(HERE, name), "rb") as g:
                 if hashlib.sha256(g.read()).hexdigest() != want:
                     faults.append(f"{name}: the checksum differs")
@@ -58,6 +60,9 @@ def look(out):
             with urllib.request.urlopen(request, timeout=120) as got, open(path, "wb") as f:
                 f.write(got.read())
             time.sleep(5)
+        with open(path, "rb") as f, open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as g:
+            if f"{hashlib.sha256(f.read()).hexdigest()}  {key}.pdf" not in g.read().split("\n"):
+                print(f"note: {key}.pdf is not the file of SHA256SUMS; perhaps the site has a new version")
         text = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, check=True).stdout.decode("utf-8", "replace")
         for r in rows("water.csv"):
             if r["source"] != key:

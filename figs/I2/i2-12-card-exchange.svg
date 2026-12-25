@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i2-12-card-exchange from figs/I2/i2-12-lab.py, function cards; fig:exg-cards -->
-<metadata id="m3-figure">{"name": "i2-12-card-exchange", "source": "figs/I2/i2-12-lab.py", "function": "cards", "labels": ["fig:exg-cards"], "sha256": "3bca708384783074e530737c4ad56df5332197388b5158e45bb8a1f8304bf300", "kind": "drawing", "alt": "Two sheets. Each has a circle in the middle, F on the left and S on the right, and six cards round it with the numbers 1 to 6. All cards show a W. Between them one card is turned over and shows a dot. Below: F changes in each turn, S only with two sixes."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-card-exchange", "source": "figs/I2/i2-12-lab.py", "function": "cards", "labels": ["fig:exg-cards"], "sha256": "dde23947db682f62e7d8c3a1a85d480f680bf4e168191da0de25919e3401f62e", "kind": "drawing", "alt": "Two sheets. Each has a circle in the middle, F on the left and S on the right, and six cards round it with the numbers 1 to 6. All cards show a W. Between them one card is turned over and shows a dot. Below: F changes in each turn, S only with two sixes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

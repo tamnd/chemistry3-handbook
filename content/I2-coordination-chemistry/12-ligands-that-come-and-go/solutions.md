@@ -91,10 +91,10 @@ Nickel(II) is the slowest of the labile ones. "Labile" is not one speed.
 2. N, with 0.9 of the metal against 0.4.
 3. M, because its colour is deeper after two minutes: 0.30 against 0.12. The person has read a speed and called it stable. (After about eight and a half minutes both are equal, and after that N leads.)
 4. N lies further to the right (stronger) and further up (slower) than M.
-:::
 
 ::: figure fig:exg-answer-bottles {fig=i2-12-answer-two-bottles width=1}
 For @exr:exg-two-bottles. The same curves for a longer time.
+:::
 :::
 
 ::: solution exr:exg-hour-of-copper
