@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure o2-01-move-add from figs/O2/o2-01-move-add.py, function step; fig:mov-add -->
-<metadata id="m3-figure">{"name": "o2-01-move-add", "source": "figs/O2/o2-01-move-add.py", "function": "step", "labels": ["fig:mov-add"], "sha256": "d5c79254022b008cdc0ef0561ba51f741dfcd52ae6f5363e09d9fd1a7d3f4fe6", "kind": "mechanism", "alt": "The hydroxide ion in blue stands beside methanal. One curved arrow goes from its lone pair to the carbon atom, and a second one from the double bond to oxygen. A sign of a balance with the letter A leads to the product: carbon has four single bonds, one of them to OH, and the upper oxygen atom has three lone pairs and a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-move-add", "source": "figs/O2/o2-01-move-add.py", "function": "step", "labels": ["fig:mov-add"], "sha256": "c0f3f1bc5336985586aa3e4537fc2e640dc0c0057196f2073ff392905c7ce017", "kind": "mechanism", "alt": "The hydroxide ion in blue stands beside methanal. One curved arrow goes from its lone pair to the carbon atom, and a second one from the double bond to oxygen. A sign of a balance with the letter A leads to the product: carbon has four single bonds, one of them to OH, and the upper oxygen atom has three lone pairs and a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

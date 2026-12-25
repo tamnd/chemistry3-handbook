@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o2-01-angle-of-approach from figs/O2/o2-01-angle-of-approach.py, function film; fig:mov-angle -->
-<metadata id="m3-figure">{"name": "o2-01-angle-of-approach", "source": "figs/O2/o2-01-angle-of-approach.py", "function": "film", "labels": ["fig:mov-angle"], "sha256": "1dccc230e3f40c02b2b9c6c7d4be7da4a187369fb7bac628344e8e2754f16f1e", "kind": "mechanism", "alt": "Four frames from left to right. In each one a C=O group is seen from the edge and a nitrogen atom with a lone pair stands above the carbon atom. From frame to frame nitrogen is nearer, the carbon atom stands a little higher out of the plane of its three neighbours, and the bond to oxygen is a little longer. An arrow says: this is how the frames are put in order."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-angle-of-approach", "source": "figs/O2/o2-01-angle-of-approach.py", "function": "film", "labels": ["fig:mov-angle"], "sha256": "6917d6cdbe477f2c99c1e4df4ca36e5749c83fb607c544219e44ff8afa5a3366", "kind": "mechanism", "alt": "Four frames from left to right. In each one a C=O group is seen from the edge and a nitrogen atom with a lone pair stands above the carbon atom. From frame to frame nitrogen is nearer, the carbon atom stands a little higher out of the plane of its three neighbours, and the bond to oxygen is a little longer. An arrow says: this is how the frames are put in order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure o2-01-move-enolate-attacks from figs/O2/o2-01-move-enolate-attacks.py, function step; fig:mov-enolate -->
-<metadata id="m3-figure">{"name": "o2-01-move-enolate-attacks", "source": "figs/O2/o2-01-move-enolate-attacks.py", "function": "step", "labels": ["fig:mov-enolate"], "sha256": "9eae3134b765b51fe11711641ed33d5eebc3b044b39a7fb38d1b34b6100bf73e", "kind": "mechanism", "alt": "The enolate ion of ethanal on the left and methanal on the right. Three curved arrows: from the oxygen atom with the minus into its bond to carbon, from the C=C bond to the carbon atom of methanal, and from the C=O bond of methanal to its oxygen atom. A sign of a balance with the letter E leads to a chain in which the new C-C bond is thick and blue, C=O is back, and the other oxygen atom has a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-move-enolate-attacks", "source": "figs/O2/o2-01-move-enolate-attacks.py", "function": "step", "labels": ["fig:mov-enolate"], "sha256": "92b22f21ed741fd040fafaadce3aa1ed8424c1c8308b9896743894dbe95dc400", "kind": "mechanism", "alt": "The enolate ion of ethanal on the left and methanal on the right. Three curved arrows: from the oxygen atom with the minus into its bond to carbon, from the C=C bond to the carbon atom of methanal, and from the C=O bond of methanal to its oxygen atom. A sign of a balance with the letter E leads to a chain in which the new C-C bond is thick and blue, C=O is back, and the other oxygen atom has a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

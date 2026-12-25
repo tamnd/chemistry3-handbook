@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-01-answer-four-frames from figs/O2/o2-01-answer-four-frames.py, function four; fig:mov-answer-frames -->
-<metadata id="m3-figure">{"name": "o2-01-answer-four-frames", "source": "figs/O2/o2-01-answer-four-frames.py", "function": "four", "labels": ["fig:mov-answer-frames"], "sha256": "8eb7f5778b3dcc6d7ae3c623c8db614d78e67f7f8c4fdd8869dc214c33e7fa95", "kind": "mechanism", "alt": "The four frames with curved arrows. Between frame 1 and frame 2 stands the letter H, between 2 and 3 the letter E, and between 3 and 4 a grey circle for traffic."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-answer-four-frames", "source": "figs/O2/o2-01-answer-four-frames.py", "function": "four", "labels": ["fig:mov-answer-frames"], "sha256": "9df43b22a96b6ae915868d6cfca31ec8ac1c8e811977e116464897a7799bb128", "kind": "mechanism", "alt": "The four frames with curved arrows. Between frame 1 and frame 2 stands the letter H, between 2 and 3 the letter E, and between 3 and 4 a grey circle for traffic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

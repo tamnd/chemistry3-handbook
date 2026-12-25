@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-14-two-units-four-pairs from figs/O2/o2-14-two-units-four-pairs.py, function pairs; fig:ser-pairs -->
-<metadata id="m3-figure">{"name": "o2-14-two-units-four-pairs", "source": "figs/O2/o2-14-two-units-four-pairs.py", "function": "pairs", "labels": ["fig:ser-pairs"], "sha256": "155ef6cda43206fe0b80c5881a4ead3a365737bac66a9e4fbca4726377acda44", "kind": "structure", "alt": "A table with two rows and two columns. The rows say who gives the acid end, glycine or alanine, and the columns who gives the amine end. The four fields hold the pairs Gly-Gly, Gly-Ala, Ala-Gly and Ala-Ala, each as a small zigzag with NH3 plus on the left and O minus on the right. The field of Gly-Ala is marked with the word ordered."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-two-units-four-pairs", "source": "figs/O2/o2-14-two-units-four-pairs.py", "function": "pairs", "labels": ["fig:ser-pairs"], "sha256": "b79a95823f123e5b043c24266818c39779029f6e083e58a14925f78c1526864b", "kind": "structure", "alt": "A table with two rows and two columns. The rows say who gives the acid end, glycine or alanine, and the columns who gives the amine end. The four fields hold the pairs Gly-Gly, Gly-Ala, Ala-Gly and Ala-Ala, each as a small zigzag with NH3 plus on the left and O minus on the right. The field of Gly-Ala is marked with the word ordered."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

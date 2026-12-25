@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o2-14-insulin-as-a-map from figs/O2/o2-14-insulin-as-a-map.py, function two; fig:ser-insulin-map -->
-<metadata id="m3-figure">{"name": "o2-14-insulin-as-a-map", "source": "figs/O2/o2-14-insulin-as-a-map.py", "function": "two", "labels": ["fig:ser-insulin-map"], "sha256": "0ce3b0408448c5123de3724144c337b9bd1b0f652b23f6b6a11c62cdeaa6ab9e", "kind": "drawing", "alt": "Insulin from cattle as two rows of circles with letters. The upper chain has 21 units and the lower one 30. The four sulfur units of the upper chain and the two of the lower one are brown. Two lines join the chains, from unit 7 to unit 7 and from unit 20 to unit 19. A third line makes a loop in the upper chain, from unit 6 to unit 11. Both chains begin with the N end on the left."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-insulin-as-a-map", "source": "figs/O2/o2-14-insulin-as-a-map.py", "function": "two", "labels": ["fig:ser-insulin-map"], "sha256": "77b0917573d99a1eee9f7e149c0fb0595c4773e721db10b946c6478559b45499", "kind": "drawing", "alt": "Insulin from cattle as two rows of circles with letters. The upper chain has 21 units and the lower one 30. The four sulfur units of the upper chain and the two of the lower one are brown. Two lines join the chains, from unit 7 to unit 7 and from unit 20 to unit 19. A third line makes a loop in the upper chain, from unit 6 to unit 11. Both chains begin with the N end on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

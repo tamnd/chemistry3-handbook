@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-01-problem-one-move-missing from figs/O2/o2-01-problem-one-move-missing.py, function missing; fig:mov-problem-missing -->
-<metadata id="m3-figure">{"name": "o2-01-problem-one-move-missing", "source": "figs/O2/o2-01-problem-one-move-missing.py", "function": "missing", "labels": ["fig:mov-problem-missing"], "sha256": "5a74f5641731a5adccee27f4a0326eb3a808bf866608149122948987a14aea0a", "kind": "mechanism", "sidecar": "00c97c1386a3781d80b8dbdca29c5a063c52c1a32657463fd28e597f583eac01", "alt": "Four frames. 1: a methoxide ion and methyl acetate. 2: the enolate of methyl acetate and a second molecule of methyl acetate. 3: an empty frame with a question mark. 4: a longer molecule with a C=O group in the middle and an ester group at the end, and a methoxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-one-move-missing", "source": "figs/O2/o2-01-problem-one-move-missing.py", "function": "missing", "labels": ["fig:mov-problem-missing"], "sha256": "f0cfab851784ffde0db4297ebf2f027596b433fd28c67b6b1f43134300c10e6f", "kind": "mechanism", "sidecar": "00c97c1386a3781d80b8dbdca29c5a063c52c1a32657463fd28e597f583eac01", "alt": "Four frames. 1: a methoxide ion and methyl acetate. 2: the enolate of methyl acetate and a second molecule of methyl acetate. 3: an empty frame with a question mark. 4: a longer molecule with a C=O group in the middle and an ester group at the end, and a methoxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

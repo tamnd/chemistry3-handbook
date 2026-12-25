@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-14-flat-plate-turn from figs/O2/o2-14-flat-plate-turn.py, function two_plates; fig:ser-flat-plate -->
-<metadata id="m3-figure">{"name": "o2-14-flat-plate-turn", "source": "figs/O2/o2-14-flat-plate-turn.py", "function": "two_plates", "labels": ["fig:ser-flat-plate"], "sha256": "be8e63a37847d2eebb0f7079ea883d7a9213092728740edbebbd801612b05d2f", "kind": "molecule-3d", "alt": "Two pale flat plates that meet at one brown carbon atom with a side chain. In each plate lie a C=O group, an N-H group and the bond between them. Curved arrows go round the bond on the left and the bond on the right of the brown atom. In this setting the chain is stretched, and the two C=O groups point to opposite sides."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-flat-plate-turn", "source": "figs/O2/o2-14-flat-plate-turn.py", "function": "two_plates", "labels": ["fig:ser-flat-plate"], "sha256": "1506e8cf4295b67915e1639f2927fe5b82ef911bbb357b6d74509f0ac0b0829f", "kind": "molecule-3d", "alt": "Two pale flat plates that meet at one brown carbon atom with a side chain. In each plate lie a C=O group, an N-H group and the bond between them. Curved arrows go round the bond on the left and the bond on the right of the brown atom. In this setting the chain is stretched, and the two C=O groups point to opposite sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

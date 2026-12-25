@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-14-chain-yield from figs/O2/o2-14-chain-yield.py, function hundred; fig:ser-chain-yield -->
-<metadata id="m3-figure">{"name": "o2-14-chain-yield", "source": "figs/O2/o2-14-chain-yield.py", "function": "hundred", "labels": ["fig:ser-chain-yield"], "sha256": "ce172e812d16991bc18a206ffe4a7fe8c61f5d8ef5768c31f00759e788db31ab", "kind": "graph", "alt": "Left: a square of a hundred dots, 61 of them filled in teal and 39 empty with a brown edge. Right: a curve of the share of good chains against the number of steps for a yield of 99 percent, with a dot at 50 steps and 61 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-chain-yield", "source": "figs/O2/o2-14-chain-yield.py", "function": "hundred", "labels": ["fig:ser-chain-yield"], "sha256": "81082a3939b5976d1b2aee4762b70f57c0462da6817558d23ed74449a2b009bf", "kind": "graph", "alt": "Left: a square of a hundred dots, 61 of them filled in teal and 39 empty with a brown edge. Right: a curve of the share of good chains against the number of steps for a yield of 99 percent, with a dot at 50 steps and 61 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

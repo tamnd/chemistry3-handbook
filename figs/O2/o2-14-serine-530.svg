@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o2-14-serine-530 from figs/O2/o2-14-serine-530.py, function channel; fig:ser-530 -->
-<metadata id="m3-figure">{"name": "o2-14-serine-530", "source": "figs/O2/o2-14-serine-530.py", "function": "channel", "labels": ["fig:ser-530"], "sha256": "3e62e0eb062ea9caa478968a5f40ab4234790809b3c371ad19fdbbeabb06a676", "kind": "molecule-3d", "alt": "Left: balls and sticks from a crystal. In the middle serine 530 with an acetyl group, whose carbon atom of the C=O is teal, and round it in pale grey the side chains of tyrosine 385 and 348, valine 349 and leucine 534. Right: a violet body with a narrow channel, and in the channel a teal cork on a short stalk. A fatty acid waits in front of it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-serine-530", "source": "figs/O2/o2-14-serine-530.py", "function": "channel", "labels": ["fig:ser-530"], "sha256": "6dbc447e9db679cc2453a470cb82a053b690eeac6f6cf3d81456813cf051477c", "kind": "molecule-3d", "alt": "Left: balls and sticks from a crystal. In the middle serine 530 with an acetyl group, whose carbon atom of the C=O is teal, and round it in pale grey the side chains of tyrosine 385 and 348, valine 349 and leucine 534. Right: a violet body with a narrow channel, and in the channel a teal cork on a short stalk. A fatty acid waits in front of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

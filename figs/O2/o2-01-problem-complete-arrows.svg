@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure o2-01-problem-complete-arrows from figs/O2/o2-01-problem-complete-arrows.py, function arrows; fig:mov-problem-arrows -->
-<metadata id="m3-figure">{"name": "o2-01-problem-complete-arrows", "source": "figs/O2/o2-01-problem-complete-arrows.py", "function": "arrows", "labels": ["fig:mov-problem-arrows"], "sha256": "3f9ee5ca6952be96f6599707f266a700b7b531b7fe59c48db4294a35fd60290d", "kind": "mechanism", "alt": "Three steps. 1: a methoxide ion and ethanal, with an arrow from the lone pair of methoxide to the carbon atom of C=O. 2: a carbon atom with CH3, OH, O with a minus and SCH3, with an arrow from the C-S bond to sulfur. 3: a hydroxide ion and acetone, with an arrow from the lone pair to an H atom and one from the double bond to oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-complete-arrows", "source": "figs/O2/o2-01-problem-complete-arrows.py", "function": "arrows", "labels": ["fig:mov-problem-arrows"], "sha256": "f1adf94a1a9c91a82b76f2c78689a68105cd62cc0494435749265cfd2d23b125", "kind": "mechanism", "alt": "Three steps. 1: a methoxide ion and ethanal, with an arrow from the lone pair of methoxide to the carbon atom of C=O. 2: a carbon atom with CH3, OH, O with a minus and SCH3, with an arrow from the C-S bond to sulfur. 3: a hydroxide ion and acetone, with an arrow from the lone pair to an H atom and one from the double bond to oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
