@@ -1,0 +1,55 @@
+# P6, chapter 11. A ring of 2 mm around a bead in a tray with 200 beads of 6 mm. A program placed the beads (data/P6/counted-liquids,
+# the tray walls-1). Chance puts 200 / 14,400 mm2 times the area into the ring. The still picture is figs/P6/p6-11-move-the-ring.py.
+inputs:
+  - key: low
+    label: {en: "Inner edge of the ring (mm)", vi: "Mép trong của vành (mm)"}
+    min: 0
+    max: 18
+    step: 2
+    start: 6
+  - key: ask
+    label: {en: "Beads that are asked: 1, 10 or 88 (step 1, 2, 3)", vi: "Số hạt được hỏi: 1, 10 hoặc 88 (nấc 1, 2, 3)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Beads in the ring, mean", vi: "Số hạt trong vành, trung bình"}
+    unit: ""
+    digits: 2
+  - key: chance
+    label: {en: "By chance", vi: "Theo ngẫu nhiên"}
+    unit: ""
+    digits: 2
+  - key: ratio
+    label: {en: "Ratio", vi: "Tỉ số"}
+    unit: ""
+    digits: 2
+say:
+  empty:
+    en: "Nobody is here. Two beads that are 6 mm wide cannot have their middles so near."
+    vi: "Không có hạt nào ở đây. Hai hạt rộng 6 mm không thể có tâm gần nhau như vậy."
+  near:
+    en: "The ring of the nearest neighbours. One bead tells you little. Ask 88 of them."
+    vi: "Vành của các hạt gần nhất. Một hạt nói được rất ít. Hãy hỏi 88 hạt."
+  valley:
+    en: "Behind the first neighbours. With 88 beads there are fewer near 11 mm than by chance."
+    vi: "Phía sau các hạt gần nhất. Với 88 hạt, ở khoảng 11 mm có ít hạt hơn so với ngẫu nhiên."
+  far:
+    en: "The count grows because the ring is larger. The ratio of 88 beads stays near one."
+    vi: "Số đếm tăng vì vành lớn hơn. Tỉ số của 88 hạt vẫn gần bằng một."
+# By hand for the ring from 6 to 8 mm: 200 / 14,400 x pi x 28 = 1.22, and one bead of the first picture in it gives 0.82.
+checks:
+  - in: {low: 6, ask: 1}
+    out: {count: 1.0, chance: 1.2217304763960306, ratio: 0.8185111359011761, say: near}
+  - in: {low: 10, ask: 1}
+    out: {count: 4.0, chance: 1.9198621771937625, ratio: 2.083482891384812, say: valley}
+  - in: {low: 6, ask: 3}
+    out: {count: 1.8181818181818181, chance: 1.2217304763960306, ratio: 1.4882020652748655, say: near}
+  - in: {low: 10, ask: 3}
+    out: {count: 1.4318181818181819, chance: 1.9198621771937625, ratio: 0.7457921713479724, say: valley}
+  - in: {low: 4, ask: 3}
+    out: {count: 0.0, chance: 0.8726646259971648, ratio: 0.0, say: empty}
+  - in: {low: 18, ask: 2}
+    out: {count: 2.5, chance: 3.316125578789226, ratio: 0.7538918356984516, say: far}
