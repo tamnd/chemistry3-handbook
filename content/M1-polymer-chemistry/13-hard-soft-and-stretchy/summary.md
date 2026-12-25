@@ -53,7 +53,7 @@ Ten plastics, sorted by their glass transition. The last column says what each o
 ## Close the book
 
 1. Draw a heat-flow curve with three features, and name each one.
-2. Why does a sample at −100 °C not make crystals?
+2. Why does rubber at −100 °C not make crystals?
 3. Explain to a child why a plastic box can break in the freezer and not in the kitchen.
 4. Which two things make a rubber out of a tangle?
 5. You have two pieces of polyethylene and a scale with four decimals. What can you find out, and what can you not find out?
