@@ -12,7 +12,7 @@ Write down before you start: at which hour do you expect the lowest value? And i
 
 ::: lab lab:bod-river-breath (Three weeks of the Stour) {kind=data data=stour-oxygen-2018}
 
-**The data.** The river Stour at Bures Mill, England, from 31 August to 20 September 2018. An instrument in the water made one value each half hour. The table has the lowest and the highest of each day, with the share of the saturation in percent, and the mean of the chlorophyll. Chlorophyll is the green of the algae. The Environment Agency marks the values as "unchecked", so nobody has looked for a dirty sensor. The times are the times of the file. Source: Environment Agency [@eastour2018], Open Government Licence v3.0. All 1008 rows are in `data/E2/stour-oxygen-2018`.
+**The data.** The river Stour at Bures Mill, England, from 31 August to 20 September 2018. An instrument in the water made one value each half hour. The table has the lowest and the highest of each day, with the share of the saturation in percent, and the mean of the chlorophyll. Chlorophyll is the green of the algae. The Environment Agency marks the values as "unchecked", so nobody has looked for a dirty sensor. The times are the times of the file. When a day has its lowest or its highest value more than once, the table gives the last time. Source: Environment Agency [@eastour2018], Open Government Licence v3.0. All 1008 rows are in `data/E2/stour-oxygen-2018`.
 
 | Day | Lowest, mg/L | At | Share, % | Highest, mg/L | At | Share, % | Green, µg/L |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,7 +25,7 @@ Write down before you start: at which hour do you expect the lowest value? And i
 | 6 September | 8.47 | 07:31 | 87 | 12.51 | 16:31 | 132 | 16 |
 | 7 September | 9.34 | 07:31 | 95 | 14.50 | 17:01 | 150 | 37 |
 | 8 September | 10.19 | 06:01 | 103 | 15.34 | 16:31 | 157 | 48 |
-| 9 September | 10.72 | 07:01 | 108 | 15.60 | 17:31 | 161 | 46 |
+| 9 September | 10.72 | 07:01 | 108 | 15.60 | 17:31 | 161 | 45 |
 | 10 September | 10.64 | 07:31 | 108 | 15.14 | 16:31 | 156 | 41 |
 | 11 September | 10.59 | 08:01 | 108 | 14.00 | 15:31 | 146 | 36 |
 | 12 September | 9.77 | 07:31 | 100 | 12.06 | 15:01 | 125 | 30 |
@@ -33,10 +33,10 @@ Write down before you start: at which hour do you expect the lowest value? And i
 | 14 September | 8.36 | 08:01 | 84 | 10.72 | 16:01 | 109 | 21 |
 | 15 September | 7.58 | 08:01 | 76 | 10.28 | 17:01 | 105 | 15 |
 | 16 September | 6.63 | 08:31 | 67 | 8.50 | 17:31 | 88 | 8 |
-| 17 September | 5.87 | 08:31 | 60 | 7.67 | 18:01 | 80 | 4 |
+| 17 September | 5.87 | 08:31 | 60 | 7.67 | 18:01 | 80 | 5 |
 | 18 September | 5.55 | 05:31 | 57 | 7.02 | 18:01 | 73 | 4 |
 | 19 September | 5.35 | 09:31 | 55 | 6.92 | 20:31 | 72 | 4 |
-| 20 September | 5.58 | 07:31 | 58 | 6.47 | 19:31 | 68 | 4 |
+| 20 September | 5.58 | 08:01 | 58 | 6.47 | 19:31 | 68 | 4 |
 
 **What to do.**
 

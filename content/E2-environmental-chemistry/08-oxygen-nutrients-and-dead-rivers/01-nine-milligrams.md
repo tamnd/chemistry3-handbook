@@ -6,7 +6,7 @@ title: Nine Milligrams
 
 Hold two bottles side by side. One has a litre of air in it and one has a litre of water. Both are clear, and both have oxygen in them. How much?
 
-In the air every fifth molecule is oxygen. A litre of air at 20 °C has 279 mg of it. The litre of water has stood in this air for a day, with an open neck. It took in oxygen until as much left as came, and then it had 9.1 mg [@rounds2020]. The water has 31 times less (@fig:bod-two-litres).
+In the air every fifth molecule is oxygen. A litre of air at 20 °C has 279 mg of it. Somebody shook the litre of water with this air for a long time. It took in oxygen until as much left as came, and then it had 9.1 mg [@rounds2020]. The water has 31 times less (@fig:bod-two-litres).
 
 ::: figure fig:bod-two-litres {fig=e2-08-air-and-water-litre width=1}
 The oxygen in a litre of air and in a litre of water at 20 °C. Each dot stands for 1 mg. All other molecules are left out. Computed for the air, and measured for the water [@rounds2020].

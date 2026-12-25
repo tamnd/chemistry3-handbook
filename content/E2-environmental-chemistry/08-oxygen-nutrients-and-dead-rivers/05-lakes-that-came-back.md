@@ -24,13 +24,13 @@ The same group tested it on Lake 227, which has 5 hectares. They fed it from 196
 Lake 227 from 1969 to 2005. Above: the nitrogen and the phosphorus that were put in each year. Below: the ratio of the two, with the border of 7.2 at which algae have just what they need. The nitrogen went to zero, and the lake stayed green. Data: Table 1 of Schindler and colleagues [@schindler2008]; our drawing.
 :::
 
-What did the algae do? They stayed. In the mean the lake had 9.3 g of algae in a cubic metre of water, fresh weight. Single years went from 1.5 to 39 g, and between the periods with much, with little and with no nitrogen the paper finds no significant difference [@schindler2008].
+What did the algae do? They stayed. In the mean the lake had 9.3 g of algae in a cubic metre of water, fresh weight. Single years went from 1.5 to 39 g. The year with 1.5 g was 1996, when pike had eaten all the small fish of the lake, so there the food chain had changed and not the nitrogen. Yet between the periods with much, with little and with no nitrogen the paper finds no significant difference [@schindler2008].
 
 Where did they get the nitrogen? Out of the air. Within weeks after the nitrogen was cut in 1975, other species took over. Some cyanobacteria can turn $\ce{N2}$ into ammonium. For phosphorus there is no such door: the air holds no gas of it that they could use. So the short board of nitrogen grew by itself.
 
 The authors draw a hard conclusion from it, and it stands in the title of the paper: eutrophication of lakes cannot be controlled by reducing nitrogen input.
 
-Is the question closed? No. In 2025 J. Thad Scott and his colleagues published an experiment with twelve large tubes in three shallow lakes in Mississippi [@scott2025]. After four years with both nutrients they stopped the nitrogen and went on with the phosphorus. The algae became fewer by 57 percent. The nitrogen from the air did not make good what was missing, at least not in the time that they watched. You find both sides in the ledger (@sec:bod-ledger).
+Is the question closed? No. In 2025 J. Thad Scott and his colleagues published an experiment with twelve large tubes in three shallow lakes in Mississippi [@scott2025]. After four years with both nutrients they stopped the nitrogen and went on with the phosphorus for a fifth year. The algae became fewer by 57 percent. The nitrogen from the air did not make good what was missing, at least not in this one year. You find both sides in the ledger (@sec:bod-ledger).
 
 ## A lake whose pipes were led around it {#sec:bod-lake-washington}
 

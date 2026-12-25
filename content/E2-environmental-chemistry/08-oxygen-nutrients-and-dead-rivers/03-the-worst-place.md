@@ -131,7 +131,7 @@ Some results, always with $D_0 = 1$ mg/L:
 
 Read the first two rows once more. Half of the waste does *not* leave you with twice the oxygen. It halves the deficit that comes from the waste. That is why people work with the deficit and not with the oxygen.
 
-*The warmth in this table.* Three things change with it: the saturation, the decay and the new air. For the decay we took 4.7 percent faster for each degree, from the report of 1925. For the new air we assumed 2.4 percent for each degree. This number is an assumption of ours. The report of 1925 itself has a much larger one.
+*The warmth in this table.* Three things change with it: the saturation, the decay and the new air. For the decay we took 4.7 percent faster for each degree, from the report of 1925. For the new air we assumed 2.4 percent for each degree. This number is an assumption of ours.
 
 There is a second way to lose, and it is the weather. In a dry summer the river has less water, and the pipe has as much waste as before. The same waste then meets less water, and $L_0$ grows. Low water, warm water and long nights without wind come together in one week of the year. A treatment plant must be built for this week and not for the mean of the year.
 

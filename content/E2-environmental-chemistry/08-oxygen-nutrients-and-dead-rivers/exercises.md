@@ -181,7 +181,7 @@ Read two experiments against each other. The first is Lake 227 [@schindler2008]:
 | --- | --- | --- |
 | Size | a lake of 5.0 hectares, 10 m at its deepest | twelve tubes in the water of three shallow lakes |
 | With nitrogen and phosphorus | 1969 to 1989 | 4 years |
-| With phosphorus only | 1990 to 2005 | after that |
+| With phosphorus only | 1990 to 2005 | 1 year, the fifth |
 | Algae with phosphorus only | no significant difference | 57 percent fewer |
 
 1. How much nitrogen do the algae need for 23.6 kg of phosphorus, by the ratio of 106 : 16 : 1?

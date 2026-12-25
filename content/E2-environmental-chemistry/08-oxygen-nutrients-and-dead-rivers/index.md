@@ -12,7 +12,7 @@ Somebody must have poured a poison into it, says the first neighbour. But the wa
 
 What was missing?
 
-Take a litre of water out of a clean brook at 20 °C. It holds 9 mg of oxygen, and it cannot hold much more. That is as much as nine grains of sugar weigh. A litre of the air above it holds 280 mg. We live on the large number, and a fish lives on the small one. No person could live on so little.
+Take a litre of water out of a clean brook at 20 °C. It holds 9 mg of oxygen, and it cannot hold much more. That is as much as nine coarse grains of sugar weigh. A litre of the air above it holds 280 mg. We live on the large number, and a fish lives on the small one. No person could live on so little.
 
 So the oxygen of a river is a small store. All that lives in the water draws on it, and so does all that rots there. In this chapter you open the account of this store. You find out who pays in and who takes out. Then you can foretell where a river is worst below a town, and the place will surprise you. At the end you see lakes and rivers that were given up, and that came back.
 

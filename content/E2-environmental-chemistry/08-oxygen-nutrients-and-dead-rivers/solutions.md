@@ -84,7 +84,7 @@ What could make sentence 2 wrong: phosphorus is not the shortest board, the alga
 ::: solution exr:bod-cooler-river
 1. Two curves, and the lines of the saturation at 12.8 and 7.6 mg/L. The cold curve is flat and lies high. The warm one dives and comes back sooner.
 2. Read: cold, between day 3 and 4, about 8.5. Warm, between day 1 and 2, below 2. The table has no value at the lowest point itself.
-3. Cold: the bracket is $1 - 0.27/(0.15 \times 20) = 0.91$, and $t = \ln(2.8 \times 0.91)/0.27 = 3.5$ days. Warm: $1 - 0.29/(0.47 \times 20) = 0.97$, and $t = \ln(1.617 \times 0.97)/0.29 = 1.55$ days. The deficits from @eq:bod-equal are 4.2 and 6.0, so 8.5 and 1.6 mg/L are left.
+3. Cold: the bracket is $1 - 0.27/(0.15 \times 20) = 0.91$, and $t = \ln(2.8 \times 0.91)/0.27 = 3.5$ days. Warm: $1 - 0.29/(0.47 \times 20) = 0.97$, and $t = \ln(1.617 \times 0.97)/0.29 = 1.55$ days. The deficits from @eq:bod-equal are 4.2 and 6.0. The curve gives 4.3 for the cold, because we computed it with more digits of the two constants. So about 8.5 and 1.6 mg/L are left.
 4. A deficit is taken from what the water can hold. In the cold this is 12.8 mg/L, and in the heat 7.6. The heat takes from both sides. And a fish needs more oxygen in warm water than in cold.
 5. On day 5 the cold water has $8.8/12.77 = 69$ percent, and the warm one $5.2/7.56 = 69$ percent. On day 8 it is 77 against 91 percent. In the cold the waste travels further, and the river is ill for a longer way, but not so badly.
 :::
@@ -235,7 +235,7 @@ What could make sentence 2 wrong: phosphorus is not the shortest board, the alga
 1. $23.6 \times 7.23 = 171$ kg of nitrogen in a year.
 2. $0.2 \times 50\,000 = 10\,000$ g, so 10 kg, and $2.1 \times 50\,000 = 105$ kg. This covers between 6 and 61 percent.
 3. With the rain and the brook from the forest, and out of the mud, where dead algae give their nitrogen back. The same atom can be used several times in a summer. The authors found the algae still in proportion to the phosphorus.
-4. For the tube: its walls keep out the rest of the lake, and it stood for a few years only, while the right cyanobacteria may need longer to take over. For the lake: Lake 227 is small, lies in the north and has little nitrogen in its rain and brooks. In a warm shallow lake nitrogen may be lost to the air faster than it is caught.
+4. For the tube: its walls keep out the rest of the lake, and it had only one year without nitrogen, while the right cyanobacteria may need longer to take over. The lake had 16 years. For the lake: Lake 227 is small, lies in the north and has little nitrogen in its rain and brooks. In a warm shallow lake nitrogen may be lost to the air faster than it is caught.
 5. A plan: several lakes of each kind, one half with less nitrogen, all with the same phosphorus, for ten years or more. If Schindler is right for all, the green is the same in both halves at the end. If Scott is right, the lakes with less nitrogen stay clearer, and not only in the first years. It can also be that the shallow ones and the deep ones disagree. Then both were right about their own lakes.
 :::
 
