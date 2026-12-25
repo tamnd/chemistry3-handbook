@@ -6,7 +6,7 @@ title: Your own scale
 
 Can you make a scale for solvents from one table, and then use it to look into the pass of another molecule? You need paper with squares, a pencil, a ruler and a calculator that knows logarithms.
 
-::: lab lab:ipr-y-by-hand (Your own $Y$, and two slopes) {kind=data materials="none"}
+::: lab lab:ipr-y-by-hand (Your own $Y$, and two slopes) {kind=data data=O1/solvent-1948 materials="none"}
 
 **The data.** All constants are for the reaction with the solvent, in $10^{-5}$ per second. *tert*-Butyl chloride and bromide are at 25 °C, and 2-bromopropane is at 55 °C. The chloride is from Circular 510 [@nbs1951], and the bromides are from a paper of 1948 [@cooper1948].
 

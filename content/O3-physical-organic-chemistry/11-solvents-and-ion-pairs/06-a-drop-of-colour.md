@@ -10,7 +10,7 @@ Oil and water stand in one glass, one over the other. You add a red food colour,
 
 This glass has no reaction in it. It shows the one thing on which this chapter rests: a liquid takes in what it can hold.
 
-::: lab lab:ipr-drop-of-colour (Which liquid holds an ion?) {kind=home kit=kitchen materials="food-colour 1 mL, vegetable-oil 30 mL, paprika-powder 0.2 g, water 60 mL"}
+::: lab lab:ipr-drop-of-colour (Which liquid holds an ion?) {kind=home kit=kitchen,pharmacy materials="food-colour 1 mL, vegetable-oil 30 mL, paprika-powder 0.2 g, water 60 mL, safety-glasses 1 piece"}
 
 One person needs about 20 minutes. Everything is food, and nothing of it is eaten or drunk afterwards.
 

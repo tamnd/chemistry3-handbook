@@ -7,7 +7,7 @@ Read each question first and answer it in your head.
 ::: misconception mis:ipr-polar-is-faster (A polar solvent does not make every reaction faster)
 "Water is polar, and polar solvents help reactions." So does hydroxide react faster with 2-bromopropane when you add water to the alcohol?
 
-It gets slower: 0.60, 0.49 and 0.30 (@fig:ipr-spread-likes-less-water). The solvent helps *charge*, and not *reactions*. If the start has the charge packed more closely than the pass, the start gets the help (@law:ipr-charge-types). So ask each time: where is the charge now, and where will it be on the pass? The empty stage of @fig:ipr-misconception-stage has no such question, and that is what is wrong with it.
+It gets slower: 0.60, 0.49 and 0.30 (@fig:ipr-spread-likes-less-water). The solvent helps *charge*, and not *reactions*. If the start has the charge packed more closely than the pass, the start gets the help (@law:ipr-charge-types). So ask each time: where is the charge now, and where will it be on the pass? The empty stage of @fig:ipr-misconception-stage has no such question, and that is what is wrong with it. @sec:ipr-spreads has the measurement.
 :::
 
 ::: figure fig:ipr-misconception-stage {fig=o3-11-misconception-solvent-is-a-place width=1}
