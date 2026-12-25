@@ -1,0 +1,13 @@
+key: swann2002
+type: article
+authors: ["William C. Swann", "Sarah L. Gilbert"]
+title: "Pressure-Induced Shift and Broadening of 1560–1630-nm Carbon Monoxide Wavelength-Calibration Lines"
+journal: "Journal of the Optical Society of America B"
+volume: 19
+number: 10
+pages: 2461-2467
+year: 2002
+open: true
+note: "Read as Appendix C of NIST Special Publication 260-146 (gilbert2002). Table 1 has the width that each kilopascal gives to 14 lines of the third step of carbon monoxide. The widths grow in a straight line from 13.3 to 133 kPa."
+uses:
+  P5/10: "The measured growth of the width with the pressure, the shift, and the width by motion of 3.65 pm; the table is in data/P5/co-widths-2002."
