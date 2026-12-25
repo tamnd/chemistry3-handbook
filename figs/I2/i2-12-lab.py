@@ -161,7 +161,7 @@ def share(c):
     k = math.log(2)
     big, small = (lambda t: 1 - math.exp(-k * t)), (lambda t: 0.5 * (1 - math.exp(-2 * k * t)))
     assert abs(big(1) - 0.5) < 1e-9 and abs(small(0.5) - 0.25) < 1e-9
-    for law, t, words, colour in ((big, 1, "a very large glass", "#1D4ED8"), (small, 0.5, "as many free as bound", "#B45309")):
+    for law, t, words, colour in ((big, 1, "a huge glass", "#1D4ED8"), (small, 0.5, "as many free as bound", "#B45309")):
         f.curve(law, color=colour, width=2.1)
         c.circle(f.at(t, law(t)), 0.1, fill=colour, color=colour)
         c.text((f.right + 0.2, f.y(law(4))), STRUT + words, pos="right", gap=0, color=colour)

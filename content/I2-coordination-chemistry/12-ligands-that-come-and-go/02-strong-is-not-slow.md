@@ -56,7 +56,7 @@ Six complexes on a map. To the right is stronger, upwards is slower. An arrow me
 All four corners are taken. If strong meant slow, the points would lie on a line from bottom left to top right. They do not.
 
 ::: misconception mis:exg-stable-means-slow (Stable means slow)
-"This complex is very stable, so its ligands stay on it for a long time."
+"This complex has a large constant, so its ligands stay on it for a long time."
 
 You have @fig:exg-strong-fast against it. The picture behind the sentence is a valley: the deeper the valley, the harder to get out. For a ball that has to climb out all by itself this is right, and that is the true half. But the ligand that leaves is replaced by a new one, and the two pass each other *on the way*. The complex does not have to climb out of its valley. It has to get over the pass to a valley of the same depth, and the pass may be low.
 :::
@@ -75,7 +75,7 @@ $$\ce{Fe^3+ + Cl- <=> [FeCl]^2+} \qquad \log K = 1.48$$
 
 $$\ce{Cr^3+ + Cl- <=> [CrCl]^2+} \qquad \log K = 0.11$$
 
-(The water that goes away is not written.) Iron holds the chloride 23 times better. And which one lets go first? Iron, and by far. Taube used this very pair in his lecture: chromium(III) has the smaller affinity for chloride, and it still loses it much more slowly [@taube1983].
+(The water that goes away is not written.) Iron holds the chloride 23 times better. And which one lets go first? Iron, and by far. Taube used this same pair in his lecture: chromium(III) has the smaller affinity for chloride, and it still loses it much more slowly [@taube1983].
 
 <!-- chb:allow N007 computed here from the two constants -->
 
@@ -112,7 +112,7 @@ In @fig:exg-check-map four complexes A, B, C and D have no name.
 
 1. Which one could Werner have studied with a filter and a needle, although it will not be there in the end?
 2. Which one shows that "stable means slow" is wrong, and in which direction?
-3. Somebody looks for a ligand that takes a metal ion out of a very thin solution *and* gives it to the next ligand quickly. Which corner?
+3. Somebody looks for a ligand that takes a metal ion out of a highly diluted solution *and* gives it to the next ligand quickly. Which corner?
 4. For which of the four can you say, from its constant and nothing else, how long it stays?
 :::
 

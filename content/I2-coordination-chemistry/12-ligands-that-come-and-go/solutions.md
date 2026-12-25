@@ -115,7 +115,7 @@ For @exr:exg-two-bottles. The same curves for a longer time.
 ::: solution exr:exg-press
 1. $\Delta V^\ddagger = -RT \ln 1.6/p = -2479 \times 0.470/(200 \times 10^6)\ \mathrm{m^3/mol} = -5.8 \times 10^{-6}\ \mathrm{m^3/mol}$, that is $-5.8$ cm³/mol.
 2. It shrinks on the way: nearer to one in first.
-3. It is about a third of 18. If a whole water molecule went in from the glass, one would expect a number of this size at the most. So one comes in a little ahead of the one that leaves. Most exchanges lie between the two ends.
+3. It is about a third of 18. If a whole water molecule went in from the glass, one would expect a value of this size at the most. So one comes in a little ahead of the one that leaves. Most exchanges lie between the two ends.
 :::
 
 ::: solution exr:exg-three-rates
@@ -151,7 +151,7 @@ Look at one seat. In a short time $\mathrm{d}t$ the part $k\,\mathrm{d}t$ of the
 4. With $L = nC$ the constant is $2k$. So $2k = 0.693/10$ per hour, and the half-life of a seat is 20 hours. Whoever forgets the size of the glass finds the ligands twice as fast as they are.
 
 ::: figure fig:exg-answer-share {fig=i2-12-answer-marked-share width=1}
-For @exr:exg-marked-share. The share of marked seats with time, in units of the half-life of a seat, for a very large glass and for one with $L = nC$.
+For @exr:exg-marked-share. The share of marked seats with time, in units of the half-life of a seat, for a huge glass and for one with $L = nC$.
 :::
 
 :::

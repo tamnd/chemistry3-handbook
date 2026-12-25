@@ -431,7 +431,7 @@
   term:
     en: ligand exchange
     vi: sự trao đổi phối tử
-  home: I2/12-ligands-that-come-and-go
+  home: I2/12-ligands-that-come-and-go/01-the-needle-moves-again
   prerequisites: [ligand, rate-constant]
 - id: labile-complex
   term:
@@ -439,7 +439,7 @@
     vi: phức linh động
   forms:
     en: [labile complexes]
-  home: I2/12-ligands-that-come-and-go
+  home: I2/12-ligands-that-come-and-go/02-strong-is-not-slow
   prerequisites: [ligand-exchange]
 - id: inert-complex
   term:
@@ -447,14 +447,14 @@
     vi: phức trơ
   forms:
     en: [inert complexes]
-  home: I2/12-ligands-that-come-and-go
+  home: I2/12-ligands-that-come-and-go/02-strong-is-not-slow
   prerequisites: [ligand-exchange]
 - id: aquation
   term:
     en: aquation
   forms:
     en: [aquations]
-  home: I2/12-ligands-that-come-and-go
+  home: I2/12-ligands-that-come-and-go/01-the-needle-moves-again
   prerequisites: [ligand-exchange]
 
 # I3 Organometallic Chemistry

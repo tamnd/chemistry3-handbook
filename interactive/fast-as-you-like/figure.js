@@ -18,7 +18,7 @@ chbFigure("fast-as-you-like", (function () {
   function long(s, t) {
     var k = 0, u, x;
     while (k < UNITS.length - 1 && s >= UNITS[k + 1][0] * 0.995) k++;
-    u = UNITS[k]; x = s / u[0];
+    u = UNITS[k]; x = +(s / u[0]).toPrecision(2);
     return t.num(x, x < 1 ? 2 : x < 9.95 ? 1 : 0) + " " + (t.lang === "vi" ? u[2] : u[1]);
   }
 
@@ -51,8 +51,9 @@ chbFigure("fast-as-you-like", (function () {
         x = px(-log10(i[2]));
         out.push('<circle cx="' + x.toFixed(1) + '" cy="' + Y + '" r="' + (k === v.ion - 1 ? 7 : 4) + '" ' + ink("fill", i[1] === 2 ? TWO : THREE) + ' fill-opacity="' + (k === v.ion - 1 ? 1 : 0.5) + '"/>');
       });
-      x = px(m.stay);
-      out.push(line("axis", x, Y - 9, x, Y - 20), '<text x="' + x.toFixed(1) + '" y="' + (Y - 25) + '" text-anchor="middle" font-size="14" ' + ink("fill", hue) + ">" + name(ion) + "</text>");
+      // The name of the ion stays clear of the line of the chosen time.
+      x = px(m.stay); y = px(v.t); a = Math.abs(x - y) < 20 ? (x < y ? y - 20 : y + 20) : x;
+      out.push(line("axis", x, Y - 9, x, Y - 20), '<text x="' + a.toFixed(1) + '" y="' + (Y - 25) + '" text-anchor="middle" font-size="14" ' + ink("fill", hue) + ">" + name(ion) + "</text>");
       x = px(v.t);
       out.push('<line x1="' + x.toFixed(1) + '" y1="' + (Y - 58) + '" x2="' + x.toFixed(1) + '" y2="' + Y + '" stroke-width="2" stroke-dasharray="5 4" ' + ink("stroke", NEW) + "/>");
       out.push(text("num", Math.min(Math.max(x, 58), W - 58), Y - 65, vi ? "thời gian chọn" : "chosen time", "middle", " " + ink("fill", NEW)));

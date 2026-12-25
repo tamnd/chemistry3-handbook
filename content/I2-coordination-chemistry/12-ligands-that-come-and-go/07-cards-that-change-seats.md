@@ -74,6 +74,6 @@ The mean number of dots that are left, computed from the chances of the dice. Th
 
 ## Change one thing {#sec:exg-cards-change}
 
-Lay the dotted cards that went out back into the glass and mix it well, instead of putting them aside. With 60 cards in the glass, what changes? Foretell first. (Now a dot can come back. After a very long time the dots are spread evenly. There are 72 cards and 12 dots, so of six cards on a sheet one has a dot, in the mean.)
+Lay the dotted cards that went out back into the glass and mix it well, instead of putting them aside. With 60 cards in the glass, what changes? Foretell first. (Now a dot can come back. After many turns the dots are spread evenly. There are 72 cards and 12 dots, so of six cards on a sheet one has a dot, in the mean.)
 
 **What can you conclude?** That a mark can show a change which leaves everything as it was. What you cannot conclude is anything about real metals. For that somebody had to weigh isotopes.

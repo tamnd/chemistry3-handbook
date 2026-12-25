@@ -25,7 +25,7 @@ and divided by the number of molecules it is
 
 $$\tau = \frac{1}{k}$$
 
-The mean stay is longer than the half-life, by a factor of 1.44. After the half-life half have gone, but the other half has some that stay for very long, and they pull the mean up. After one mean stay 37 percent are left.
+The mean stay is longer than the half-life, by a factor of 1.44. After the half-life half have gone, but the other half has some that stay for many half-lives, and they pull the mean up. After one mean stay 37 percent are left.
 :::
 
 For nickel $\tau = 1/32{,}000$ s $= 31$ µs, and the half-life is 22 µs. The constants of this section count for *one* chosen water molecule. The ion has six, so *some* water of it changes six times as often.
