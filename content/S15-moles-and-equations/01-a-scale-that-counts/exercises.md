@@ -13,7 +13,7 @@ The empty box, five screws, and the full box.
 :::
 
 ::: exercise exr:gra-four-numbers {level=1 kind=computation}
-Write these numbers with a power of ten: (a) 3,000, (b) 45,000,000, (c) 0.02, (d) 0.00061. Then write these without one: (e) $7 \times 10^5$, (f) $2.5 \times 10^{-4}$.
+Write these numbers with a power of ten: (a) 3000, (b) 45,000,000, (c) 0.02, (d) 0.00061. Then write these without one: (e) $7 \times 10^5$, (f) $2.5 \times 10^{-4}$.
 :::
 
 ::: exercise exr:gra-on-the-line {level=1 kind=estimation}
@@ -54,7 +54,7 @@ A drop of water has a volume of 0.050 cm³ and is about 4.6 mm wide. In water ea
 
 ::: exercise exr:gra-find-the-error {level=2 kind=computation}
 One grain of sugar has $6 \times 10^{-4}$ g. A pupil asks how many grains are in 3 g. She writes:
-$$ \frac{3}{6 \times 10^{-4}} = 0.5 \times 10^{-4} = 5 \times 10^{-5}. $$
+$$ \frac{3}{6 \times 10^{-4}} = \qty{0.5e-4}{} = 5 \times 10^{-5}. $$
 (a) How can you see without a calculator that this is wrong? (b) Find the wrong step. (c) What is the right number?
 :::
 

@@ -1,0 +1,54 @@
+# P7, chapter 13. Lithium between two sheets of graphite, one for each six carbon atoms, to turn. The rings have the size of graphite, 1.42 angstroms from atom
+# to atom; the sheets are drawn 3.7 angstroms apart, wider than the 3.35 of empty graphite. The balls are signs and not sizes. The still picture is
+# figs/P7/p7-13-lithium-between-sheets.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 12
+  - key: sheets
+    label: {en: "Sheets of carbon", vi: "Số lớp carbon"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: guests
+    label: {en: "Balls of lithium in the picture", vi: "Số quả cầu lithium trong hình"}
+    digits: 0
+  - key: rings
+    label: {en: "Rings of one sheet in the picture", vi: "Số vòng của một lớp trong hình"}
+    digits: 0
+say:
+  side:
+    en: "Between the sheets lies one layer of lithium. Tilt the picture and look from above."
+    vi: "Giữa hai lớp carbon là một lớp lithium. Hãy nghiêng hình và nhìn từ trên xuống."
+  above:
+    en: "Each lithium lies over the middle of a ring, and no ring next to it is taken. Of three rings one has a guest."
+    vi: "Mỗi lithium nằm trên tâm một vòng, và không vòng nào kề bên có khách. Cứ ba vòng thì một vòng có khách."
+  open:
+    en: "One sheet is gone, so you can see where the lithium lies."
+    vi: "Một lớp đã được bỏ đi để bạn thấy lithium nằm ở đâu."
+# By hand: 19 rings lie in the patch, the middle one, 6 around it and 12 in the next row; the middle and 6 of the outer row are taken, so 7.
+checks:
+  - in: {turn: 15, tilt: 12, sheets: 2}
+    out: {guests: 7, rings: 19, say: side}
+  - in: {turn: 0, tilt: 90, sheets: 2}
+    out: {guests: 7, rings: 19, say: above}
+  - in: {turn: 0, tilt: 0, sheets: 2}
+    out: {guests: 7, rings: 19, say: side}
+  - in: {turn: 90, tilt: 90, sheets: 1}
+    out: {guests: 7, rings: 19, say: above}
+  - in: {turn: -180, tilt: 60, sheets: 2}
+    out: {guests: 7, rings: 19, say: side}
+  - in: {turn: 45, tilt: 40, sheets: 1}
+    out: {guests: 7, rings: 19, say: open}

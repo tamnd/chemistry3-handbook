@@ -1,0 +1,20 @@
+key: etheridge1996
+type: article
+authors:
+  - "D. M. Etheridge"
+  - "L. P. Steele"
+  - "R. L. Langenfelds"
+  - "R. J. Francey"
+  - "J.-M. Barnola"
+  - "V. I. Morgan"
+title: "Natural and anthropogenic changes in atmospheric CO2 over the last 1000 years from air in Antarctic ice and firn"
+journal: "Journal of Geophysical Research: Atmospheres"
+volume: "101"
+number: "D2"
+year: 1996
+pages: "4115-4128"
+doi: "10.1029/95JD03410"
+open: false
+note: "Only the abstract was read. Its values are in the joined record of the Scripps CO2 Program."
+uses:
+  E2/06: "The CO2 in bubbles of the ice of Law Dome."

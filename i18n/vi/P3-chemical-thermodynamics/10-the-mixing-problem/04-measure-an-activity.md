@@ -1,7 +1,7 @@
 ---
 title: Đo một hoạt độ
 source: content/P3-chemical-thermodynamics/10-the-mixing-problem/04-measure-an-activity.md
-source_hash: b1e88cf7
+source_hash: d389a15d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Ba hỗn hợp trong cùng một bài báo [@zawidzki1900], mỗi hỗn hợp c�
 
 Sẽ không ai đo lại những con số này cho bạn. Bạn có thể tìm ra chúng tốt hay không? Định luật Gibbs-Duhem cho không một phép thử, vì hai hệ số không độc lập với nhau.
 
-::: derivation der:mix-area-test (Phép thử với hai diện tích) {lean="none: một phép tính với định luật Gibbs-Duhem"}
+::: derivation der:mix-area-test (Phép thử với hai diện tích)
 Ta tìm một tổng chạy qua cả bảng mà kết quả buộc phải bằng không.
 
 *Bước 1. Định luật viết cho hoạt độ.* Ở nhiệt độ không đổi, $\mathrm{d}\mu = RT\,\mathrm{d}\ln a$, nên $x_\mathrm{A}\,\mathrm{d}\ln a_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln a_\mathrm{B} = 0$. Đặt $a = \gamma x$ vào. Các phần có $x$ triệt tiêu, vì $x_\mathrm{A}\,\mathrm{d}\ln x_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln x_\mathrm{B} = \mathrm{d}x_\mathrm{A} + \mathrm{d}x_\mathrm{B} = 0$. Vậy
@@ -97,6 +97,10 @@ Hai số hạng cuối có tổng bằng không theo bước 1.
 $$ \int_0^1 \ln\frac{\gamma_\mathrm{A}}{\gamma_\mathrm{B}}\,\mathrm{d}x_\mathrm{A} = 0. $$ {#eq:mix-area}
 
 Vậy nếu bạn vẽ $\ln(\gamma_\mathrm{A}/\gamma_\mathrm{B})$ theo $x_\mathrm{A}$ thì diện tích ở trên trục phải bằng diện tích ở dưới trục. Nếu không bằng, phép đo có sai sót.
+:::
+
+::: lean der:mix-area-test
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:mix-area. Nó dùng @eq:mix-duhem-gamma ở khoảng giữa hai đầu. Nó còn dùng rằng mỗi hệ số hoạt độ bằng 1 khi chất tinh khiết, và ở hai đầu cả hai logarit đều đi tới một giá trị hữu hạn mà không có bước nhảy. Chứng minh chỉ đi theo một chiều. Khi hai diện tích khác nhau thì có gì đó sai. Khi chúng bằng nhau, hai sai số vẫn có thể che nhau.
 :::
 
 @fig:mix-consistent-or-not là hình vẽ ấy. Với chloroform và acetone, diện tích ở dưới là 0,20 và ở trên là 0,21. Chúng chênh nhau 2 % của tổng. Với carbon disulfide và acetone, đó là 0,390 và 0,391. Các diện tích này là của một đường cong trơn đi qua các chấm và được kéo dài đến hai mép. Không ai đo ở hai mép, và chúng làm mỗi diện tích thêm khoảng 0,01 không chắc chắn. Với những con số đọc trên một cột thuỷ ngân vào năm 1900, thế là khéo tay.

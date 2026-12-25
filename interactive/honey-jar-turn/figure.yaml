@@ -1,0 +1,47 @@
+# O2, chapter 13. Sucrose, and glucose and fructose as they sit in it, moved apart, with an OH at each side of the cut. The places come from the record
+# structures/sucrose.yaml; only the two new H atoms are set, on the line of the bond that was cut. The still picture is figs/O2/o2-13-honey-jar-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -85
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+  - key: mark
+    label: {en: "Mark: 0 nothing, 1 the O at the cut, 2 the C atoms with two O", vi: "Đánh dấu: 0 không, 1 nguyên tử O ở chỗ cắt, 2 các nguyên tử C giữ hai O"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: whole
+    label: {en: "Marked in sucrose", vi: "Được đánh dấu trong sucrose"}
+    digits: 0
+  - key: halves
+    label: {en: "Marked in the two halves", vi: "Được đánh dấu trong hai nửa"}
+    digits: 0
+say:
+  look:
+    en: "Left sucrose, then glucose and fructose. Find the oxygen atom that holds the two rings of sucrose together."
+    vi: "Bên trái là sucrose, tiếp theo là glucose và fructose. Hãy tìm nguyên tử oxygen giữ hai vòng của sucrose với nhau."
+  oxygen:
+    en: "One oxygen atom before the cut, and two after it. Water has brought the second one, and the picture does not tell you which it is."
+    vi: "Trước khi cắt có một nguyên tử oxygen, sau khi cắt có hai. Nước đã mang nguyên tử thứ hai đến, và hình không cho biết đó là nguyên tử nào."
+  doors:
+    en: "Carbon 1 of glucose and carbon 2 of fructose hold two oxygen atoms each, before and after. In sucrose both are locked, and after the cut both can open."
+    vi: "Carbon 1 của glucose và carbon 2 của fructose đều giữ hai nguyên tử oxygen, cả trước và sau khi cắt. Trong sucrose cả hai bị khoá, còn sau khi cắt cả hai có thể mở."
+# By hand from the formulas C12H22O11 and two times C6H12O6.
+checks:
+  - in: {turn: 0, tilt: 0, mark: 0}
+    out: {whole: 0, halves: 0, say: look}
+  - in: {turn: 90, tilt: -30, mark: 1}
+    out: {whole: 1, halves: 2, say: oxygen}
+  - in: {turn: -45, tilt: 60, mark: 2}
+    out: {whole: 2, halves: 2, say: doors}

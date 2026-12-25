@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-08-xy-finds-nobody from figs/I2/i2-08-xy-finds-nobody.py, function xy_finds_nobody; fig:mlo-xy-nobody -->
-<metadata id="m3-figure">{"name": "i2-08-xy-finds-nobody", "source": "figs/I2/i2-08-xy-finds-nobody.py", "function": "xy_finds_nobody", "labels": ["fig:mlo-xy-nobody"], "sha256": "fd6f3af7eaacb2e01c0bfe209423cdfcc954786488943a53c4b6632681ecbec3", "kind": "orbital", "alt": "The clover leaf xy from above. Left: one round cloud on the axis x lies between a plus lobe and a minus lobe, its upper half meets plus and its lower half meets minus. Right: with four clouds on the axes it is the same four times. The sum is zero whatever signs they have."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-xy-finds-nobody", "source": "figs/I2/i2-08-xy-finds-nobody.py", "function": "xy_finds_nobody", "labels": ["fig:mlo-xy-nobody"], "sha256": "7457501b9bb19ba898ef6ea960295f17c7d0ddf1c2ad9ee6fce3ddcf2148c73c", "kind": "orbital", "alt": "The clover leaf xy from above. Left: one round cloud on the axis x lies between a plus lobe and a minus lobe, its upper half meets plus and its lower half meets minus. Right: with four clouds on the axes it is the same four times. The sum is zero whatever signs they have."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
