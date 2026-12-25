@@ -124,7 +124,7 @@ def run_out(c):
     page(c, FULL, 2.7)
     p = Plot(c, (1.3, 1.25, 12.0, 5.9), (0, 3), (0, 0.6))
     p.axes((0, 0.5, 1, 1.5, 2, 2.5, 3), (0, 0.1, 0.2, 0.3, 0.4, 0.5), "time, s", "empty trays, mmol/kg", grid=True)
-    for back, ink, said, at in ((0.0, HEAT, "none", (0.03, 0.05)), (0.5, YEAST, "50 percent", (0.36, 0.2)),
+    for back, ink, said, at in ((0.0, HEAT, "none", (0.015, 0.032)), (0.5, YEAST, "50 percent", (0.36, 0.2)),
                                       (0.9, ELECTRON, "90 percent", (1.35, 0.265)), (1.0, RIGHT, "all come back", (2.1, 0.535))):
         end = 3.0 if back == 1 else STOCK / (2 * FLOW * (1 - back))
         p.points([0, end], [STOCK, left(end, back)], ink, 1.8)

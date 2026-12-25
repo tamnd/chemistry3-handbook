@@ -51,7 +51,7 @@ def helper(c, x, y, taken=False):
 def gas_leaves(c):
     page(c, FULL, 3.45)
     y = 7.0
-    words(c, 0.1, 8.35, "without a helper", GREY, "right")
+    words(c, 0.1, 6.12, "without a helper", GREY, "right")
     group(c, 1.2, y, CH3, r=0.36)
     group(c, 2.5, y, "C")
     group(c, 2.5, y + 1.15, "O", OXYGEN)
@@ -59,7 +59,7 @@ def gas_leaves(c):
     bond(c, (1.2, y), (2.5, y), a=0.36)
     bond(c, (2.5, y), (2.5, y + 1.15), 2)
     bond(c, (2.5, y), (3.9, y), b=0.44)
-    bent(c, (3.1, y - 0.12), (2.6, y - 0.28), -0.25)
+    bent(c, (3.15, y - 0.1), (2.62, y - 0.3), 0.6)
     c.arrow((4.9, y), (6.1, y), color=GREY, width=1.4, dash="dashed")
     cross(c, 5.45, y, 0.24)
     group(c, 6.9, y, CH3, r=0.36)

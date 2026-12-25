@@ -36,8 +36,8 @@ def gives(c):
     page(c, FULL, 3.0)
     y, xs = 4.0, [0.9 + 0.86 * k for k in range(11)]
     c.arrow((0.45, y), (xs[10] + 0.05, y), color=SUGAR, width=2.0)
-    words(c, 0.1, 4.55, "glucose", SUGAR, "right")
-    words(c, 9.75, 4.55, "2 pyruvate", INK)
+    words(c, 0.1, 3.4, "glucose", SUGAR, "right")
+    words(c, 9.5, 4.6, "2 pyruvate", INK)
     for k in range(10):
         x = xs[k] + 0.35
         c.circle((x, y), 0.25, fill="white", color=SUGAR, width=1.1)
@@ -49,7 +49,7 @@ def gives(c):
     words(c, (at[1] + at[3]) / 2, 6.75, "2 ATP in", PHOSPHATE)
     for k in (7, 10):
         c.arrow((at[k], 3.6), (at[k], 2.5), color=PHOSPHATE, width=1.4)
-        for s in (-0.3, 0.3):
+        for s in (-0.35, 0.35):
             atp(c, at[k] + s, 2.05, 0.25, "")
         words(c, at[k], 1.45, "2 out", PHOSPHATE)
     c.arrow((at[6], 4.4), (at[6], 5.5), color=ELECTRON, width=1.4)
@@ -95,10 +95,10 @@ def air(c):
     p.axes(range(0, 101, 20), (0, 10, 20, 30), "share of the glucose that is burned, percent", "glucose for 60 ATP", grid=True)
     xs = [100 * (k / 200) ** 2 for k in range(201)]
     p.points(xs, [need(x / 100) for x in xs], SUGAR, 2.0)
-    for x, said, dx, dy in ((0, "30, none burned", 2, 0.6), (10, "12.5, one in ten burned", 2.5, 1.6), (100, "2", -1.0, 2.2)):
+    for x, said, dx, dy in ((0, "30, none burned", 2, 1.3), (10, "12.5, one in ten burned", 2.5, 1.6), (100, "2", -1.0, 2.2)):
         p.dots([x], [need(x / 100)], 2.8, HEAT)
         p.text(x + dx, need(x / 100) + dy, said, HEAT, "right" if dx > 0 else "center")
-    words(c, 12.9, 5.6, "computed", GREY, "left")
+    words(c, 12.9, 5.3, "computed", GREY, "left")
 
 
 @figure("b2-06-check-same-work", size=(FULL, 2.5), kind="graph",

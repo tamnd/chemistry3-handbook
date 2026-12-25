@@ -1,0 +1,43 @@
+# B2, chapter 6. The 24 electrons of one glucose by the count of Chapter 1, four for each carbon atom, plus one for each hydrogen atom, minus two for each
+# oxygen atom, minus the charge: glucose 24, pyruvate 10, lactate 12, carbon dioxide 0. A full tray (NADH) carries two.
+# The still picture is figs/B2/b2-06-travel.py (b2-06-follow-the-electrons).
+inputs:
+  - key: stop
+    label: {en: "Station", vi: "Trạm"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: carbon
+    label: {en: "Electrons in the carbon compounds", vi: "Electron trong các hợp chất carbon"}
+    digits: 0
+  - key: trays
+    label: {en: "Electrons on the trays", vi: "Electron trên các khay"}
+    digits: 0
+  - key: oxygen
+    label: {en: "Electrons on oxygen, as water", vi: "Electron ở oxygen, trong nước"}
+    digits: 0
+say:
+  s1:
+    en: "Station 1: all 24 are in one glucose."
+    vi: "Trạm 1: cả 24 đều ở trong một glucose."
+  s2:
+    en: "Station 2: after glycolysis four are on two trays, and twenty are in two pyruvate."
+    vi: "Trạm 2: sau đường phân, bốn electron ở trên hai khay, hai mươi ở trong hai pyruvate."
+  s3:
+    en: "Station 3: the trays are empty again, and all 24 are in two lactate. The blood carries them."
+    vi: "Trạm 3: khay lại rỗng, và cả 24 ở trong hai lactate. Máu mang chúng đi."
+  s4:
+    en: "Station 4: the heart has burned the lactate. All 24 are on oxygen, in water."
+    vi: "Trạm 4: tim đã đốt lactate. Cả 24 ở oxygen, trong nước."
+# By another way: the count from the formulas and charges of the ions in Python.
+checks:
+  - in: {stop: 2}
+    out: {carbon: 20, trays: 4, oxygen: 0, say: s2}
+  - in: {stop: 1}
+    out: {carbon: 24, trays: 0, oxygen: 0, say: s1}
+  - in: {stop: 3}
+    out: {carbon: 24, trays: 0, oxygen: 0, say: s3}
+  - in: {stop: 4}
+    out: {carbon: 0, trays: 0, oxygen: 24, say: s4}

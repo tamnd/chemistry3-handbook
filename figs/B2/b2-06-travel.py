@@ -40,7 +40,7 @@ def travels(c):
     page(c, FULL, 3.0)
     rect(c, 0.2, 3.3, 13.2, 4.3, tint(BLOOD, 0.86), tint(BLOOD, 0.4), 1.0)
     words(c, 0.45, 3.8, "blood", BLOOD, "right")
-    for x, y, w, said, ink in ((3.0, 6.3, 3.8, "a muscle in a sprint", YEAST), (10.3, 6.3, 3.8, "the heart, with oxygen", RIGHT), (6.6, 1.15, 4.2, "the liver", ALCOHOL)):
+    for x, y, w, said, ink in ((3.0, 6.3, 4.3, "a muscle in a sprint", YEAST), (10.3, 6.3, 4.3, "the heart, with oxygen", RIGHT), (6.6, 1.15, 4.2, "the liver", ALCOHOL)):
         c.rounded_rect(x - w / 2, y - 0.75, x + w / 2, y + 0.75, 0.4, fill=tint(ink, 0.88), color=ink, width=1.5)
         words(c, x, y + 0.35, said, ink)
     words(c, 3.0, 5.9, "glucose to lactate, 2 ATP", size="footnotesize")

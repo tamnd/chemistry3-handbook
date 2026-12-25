@@ -84,7 +84,8 @@ def two_boxes(c):
         atp(c, 6.7 + 0.75 * k, 5.65, 0.27, "")
         adp(c, 6.7 + 0.75 * k, 3.72, 0.27, "")
     words(c, 7.05, 4.65, "2 ATP", PHOSPHATE)
-    words(c, 7.05, 2.75, "2 ADP and 2 phosphate", GREY, size="footnotesize")
+    words(c, 7.05, 2.75, "2 ADP and", GREY, size="footnotesize")
+    words(c, 7.05, 2.3, "2 phosphate", GREY, size="footnotesize")
     for k in (0, 1):
         proton(c, 9.85 + 0.6 * k, 4.3, 0.2)
     c.arrow((10.15, 2.35), (10.15, 1.65), color=PROTON, width=1.5)

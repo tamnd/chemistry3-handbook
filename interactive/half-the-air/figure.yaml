@@ -1,0 +1,45 @@
+# B2, chapter 6. A cell needs 60 mmol of ATP. A part of its glucose meets oxygen and gives 30 ATP each, and the rest is fermented and gives 2 each.
+# The still picture is figs/B2/b2-06-price.py (b2-06-half-the-air).
+inputs:
+  - key: share
+    label: {en: "Glucose that is burned with oxygen", vi: "Phần glucose được đốt với oxygen"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: each
+    label: {en: "ATP for each glucose, on average", vi: "ATP cho mỗi glucose, trung bình"}
+    digits: 2
+  - key: need
+    label: {en: "Glucose for 60 ATP", vi: "Glucose cho 60 ATP"}
+    digits: 2
+  - key: burned
+    label: {en: "Of these, burned", vi: "Trong đó, được đốt"}
+    digits: 2
+  - key: rest
+    label: {en: "Of these, fermented", vi: "Trong đó, được lên men"}
+    digits: 2
+say:
+  none:
+    en: "No oxygen at all: 30 glucose for 60 ATP."
+    vi: "Không có oxygen: 30 glucose cho 60 ATP."
+  less:
+    en: "Most of the glucose is still fermented, but the need is falling fast."
+    vi: "Phần lớn glucose vẫn được lên men, nhưng nhu cầu đang giảm nhanh."
+  flat:
+    en: "The cell needs less than half of 30 glucose. More oxygen saves less and less."
+    vi: "Tế bào cần chưa đến một nửa của 30 glucose. Thêm oxygen tiết kiệm ngày càng ít."
+# By another way: exact fractions in Python, from the numbers of burned and fermented glucose.
+checks:
+  - in: {share: 10}
+    out: {each: 4.8, need: 12.5, burned: 1.25, rest: 11.25, say: flat}
+  - in: {share: 0}
+    out: {each: 2, need: 30, burned: 0, rest: 30, say: none}
+  - in: {share: 5}
+    out: {each: 3.4, need: 17.647058823529413, burned: 0.8823529411764707, rest: 16.764705882352942, say: less}
+  - in: {share: 50}
+    out: {each: 16, need: 3.75, burned: 1.875, rest: 1.875, say: flat}
+  - in: {share: 100}
+    out: {each: 30, need: 2, burned: 2, rest: 0, say: flat}
