@@ -36,7 +36,7 @@ After this chapter you can:
 
 These are the answers. In question 1 it does not, because the stream stays inside. Chapter 3 has this line. In question 2 it is 0.40, or 40 percent. Chapter 4 calls this share the [[conversion>]], with the letter $X$: what has been used, divided by what came in. In question 3 it is 2. If you did not know it, read the box.
 
-> **A sum that never stops.** Take $S = 1 + q + q^2 + q^3 + \dots$ with $q$ between 0 and 1. Multiply it by $q$: $qS = q + q^2 + q^3 + \dots$. This is the same sum without its first term. So $S - qS = 1$, and $S = 1/(1-q)$. With $q = \tfrac12$ it is 2. The sum has no last term, and still it has a size, because the terms shrink fast enough. Chapter 5 of Volume F1 has more of these.
+> **A sum that never stops.** Take $S = 1 + q + q^2 + q^3 + \dots$ with $q$ between 0 and 1. Multiply it by $q$: $qS = q + q^2 + q^3 + \dots$. This is the same sum without its first term. So $S - qS = 1$, and $S = 1/(1-q)$. With $q = \tfrac12$ it is 2. The sum has no last term, and still it has a size, because the terms shrink fast enough. Chapter 12 of Volume F1 builds whole curves from sums with ever more terms (@sec:apx-taylor).
 
 ## Predict
 

@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The ammonia loop is ours. It stands in Section 6 of the plan of this volume, and Chapters 4, 9 and 11 use it again. We chose round numbers: 100 mol of fresh gas, 20 percent in one pass, 1 percent of argon. The 20 percent have the size of a real plant. The 1 percent of argon is more than the nitrogen from the air would bring: real gas also has some methane in it, which piles up beside the argon. They are not the numbers of any plant. A real plant loses gas at other places, and it does not take *all* the ammonia out of the loop. We left these things out on purpose.
+The ammonia loop is ours. Chapters 9, 11 and 12 use it again. We chose round numbers: 100 mol of fresh gas, 20 percent in one pass, 1 percent of argon. The 20 percent have the size of a real plant. The 1 percent of argon is more than the nitrogen from the air would bring: real gas also has some methane in it, which piles up beside the argon. They are not the numbers of any plant. A real plant loses gas at other places, and it does not take *all* the ammonia out of the loop. We left these things out on purpose.
 
 The salt loop, the pool, the dairy, the air and the bath are our numbers as well. The factor of 0.7 g for a gram of salt is calculated from tables of the density of salt water at 20 °C [@pitzer1984]. No person has filled the bottle yet. The readings in the lab are invented by a computer, and the picture says so.
 
