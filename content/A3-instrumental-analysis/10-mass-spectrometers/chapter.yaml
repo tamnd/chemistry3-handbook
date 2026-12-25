@@ -1,0 +1,7 @@
+title: Mass Spectrometers
+budget: 42
+concepts: [mass-spectrometer, electron-ionization, electrospray, quadrupole, time-of-flight, vacuum]
+figures: [a3-10-opening-four-rods, a3-10-three-views-mass, a3-10-crowded-and-empty, a3-10-mean-way-against-pressure, a3-10-check-how-empty, a3-10-knock-or-spray, a3-10-drop-becomes-a-cloud, a3-10-three-pumps-in-a-row, a3-10-turning-saddle, a3-10-rods-at-four-moments, a3-10-three-ions-three-paths, a3-10-tip-of-the-triangle, a3-10-ramp-both-voltages, a3-10-check-which-ion-passes, a3-10-one-push-one-metre, a3-10-time-and-mass, a3-10-race-of-ions, a3-10-clock-from-two-masses, a3-10-check-read-a-flight, a3-10-mirror-for-ions, a3-10-one-hill-or-two, a3-10-same-mass-many-names, a3-10-check-what-mass-tells, a3-10-analysers-side-by-side, a3-10-three-sets-of-rods, a3-10-caffeine-breaks, a3-10-pieces-of-caffeine, a3-10-quiet-ground, a3-10-twin-with-heavy-atoms, a3-10-signal-swallowed, a3-10-check-what-a-pair-proves, a3-10-data-lab-record, a3-10-misconception-weighing, a3-10-problem-two-ions, a3-10-problem-flight-page, a3-10-answer-flight-page, a3-10-summary-which-proves-what, a3-10-history-traps]
+sims: []
+data: [three-spectra]
+sources: [eawagcaffeine, paul1953, paul1989, wikipediaelectrospray2026, wikipediaester2026, wikipediamassspectrometry2026, wikipediameanfreepath2026, wikipediaorbitrap2026, wikipediaquadrupole2026, wikipediareflectron2026, wikipediatofms2026]

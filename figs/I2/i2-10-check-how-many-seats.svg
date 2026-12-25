@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.27pt" viewBox="0 0 378.1 97.27">
 <!-- figure i2-10-check-how-many-seats from figs/I2/i2-10-check-how-many-seats.py, function four; fig:stb-check-seats -->
-<metadata id="m3-figure">{"name": "i2-10-check-how-many-seats", "source": "figs/I2/i2-10-check-how-many-seats.py", "function": "four", "labels": ["fig:stb-check-seats"], "sha256": "5485350cd4d5456fe07b5354512f650d952cffa7e0cf4ed6de1af1592f6fca36", "kind": "drawing", "alt": "Four empty chairs in a row, numbered 1 to 4, and four guests on the left who come one by one."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-check-how-many-seats", "source": "figs/I2/i2-10-check-how-many-seats.py", "function": "four", "labels": ["fig:stb-check-seats"], "sha256": "38b296127f4fdc10b57fa47cee14dc2122cae4544de2d7b93ec575aeecf4dca6", "kind": "drawing", "alt": "Four empty chairs in a row, numbered 1 to 4, and four guests on the left who come one by one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

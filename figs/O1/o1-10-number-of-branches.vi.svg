@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.32pt" height="206.29pt" viewBox="0 0 366.32 206.29">
 <!-- figure o1-10-number-of-branches from figs/O1/o1-10-number-of-branches.py, function branches; fig:alk-number-of-branches -->
-<metadata id="m3-figure">{"name": "o1-10-number-of-branches", "source": "figs/O1/o1-10-number-of-branches.py", "function": "branches", "labels": ["fig:alk-number-of-branches"], "sha256": "087061978f5adb752c37fb9a17f45c4cb2a36669c6e0680ac588238de731f286", "kind": "graph", "sidecar": "a102a0f11133ee15a22495a4f74563c84e795946d17ead59db99fe484246093e", "alt": "Heat of hydrogenation, from 100 to 140 kilojoules per mole, against the number of alkyl groups on the double bond, from 0 to 4. Ten dots go down from left to right. Short bars show the means: 136.4, 126.1, 116.9, 112.2 and 107.5."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-number-of-branches", "source": "figs/O1/o1-10-number-of-branches.py", "function": "branches", "labels": ["fig:alk-number-of-branches"], "sha256": "06049a301d9575e21f6f046fea49059761a4b5ba22f7cc7d7a6780c9ee7a5804", "kind": "graph", "sidecar": "a102a0f11133ee15a22495a4f74563c84e795946d17ead59db99fe484246093e", "alt": "Heat of hydrogenation, from 100 to 140 kilojoules per mole, against the number of alkyl groups on the double bond, from 0 to 4. Ten dots go down from left to right. Short bars show the means: 136.4, 126.1, 116.9, 112.2 and 107.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

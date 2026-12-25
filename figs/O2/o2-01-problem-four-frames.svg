@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-01-problem-four-frames from figs/O2/o2-01-problem-four-frames.py, function four; fig:mov-problem-frames -->
-<metadata id="m3-figure">{"name": "o2-01-problem-four-frames", "source": "figs/O2/o2-01-problem-four-frames.py", "function": "four", "labels": ["fig:mov-problem-frames"], "sha256": "5abb7658b58233117589d4a7666cdcce3987f8fe2b6454573d1a257408f5f735", "kind": "mechanism", "alt": "Four frames with numbers. 1: a hydroxide ion and acetone with one of its H atoms drawn. 2: an ion with a C=C bond and a minus on oxygen, and methanal. 3: a longer chain with C=O at one end and an oxygen atom with a minus at the other end, and water. 4: the same chain with an OH group, and a hydroxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-four-frames", "source": "figs/O2/o2-01-problem-four-frames.py", "function": "four", "labels": ["fig:mov-problem-frames"], "sha256": "97ff0352cb2de5b004a5d298a358650bdf5d6286240f7f6ae1528a1789dcd6ba", "kind": "mechanism", "alt": "Four frames with numbers. 1: a hydroxide ion and acetone with one of its H atoms drawn. 2: an ion with a C=C bond and a minus on oxygen, and methanal. 3: a longer chain with C=O at one end and an oxygen atom with a minus at the other end, and water. 4: the same chain with an OH group, and a hydroxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

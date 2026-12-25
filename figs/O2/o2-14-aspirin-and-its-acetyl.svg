@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o2-14-aspirin-and-its-acetyl from figs/O2/o2-14-aspirin-and-its-acetyl.py, function aspirin; fig:ser-aspirin -->
-<metadata id="m3-figure">{"name": "o2-14-aspirin-and-its-acetyl", "source": "figs/O2/o2-14-aspirin-and-its-acetyl.py", "function": "aspirin", "labels": ["fig:ser-aspirin"], "sha256": "443b10a0e32706bfbc4588271968a6017c1e3d54cda4d2421f19da5712f9f2a4", "kind": "structure", "alt": "Left: aspirin, a benzene ring with an acid group and beside it an ester whose carbon atom of the C=O is teal. A dashed brown line cuts the bond between this carbon atom and the oxygen atom at the ring. Two arrows lead to the two parts on the right: above the acetyl group, a C=O with a methyl group, and below salicylic acid with an OH group at the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-aspirin-and-its-acetyl", "source": "figs/O2/o2-14-aspirin-and-its-acetyl.py", "function": "aspirin", "labels": ["fig:ser-aspirin"], "sha256": "67d80189ccd2e08099cad8d7f39a20dc0c691b02054bb87294c05bcbd3a78ee2", "kind": "structure", "alt": "Left: aspirin, a benzene ring with an acid group and beside it an ester whose carbon atom of the C=O is teal. A dashed brown line cuts the bond between this carbon atom and the oxygen atom at the ring. Two arrows lead to the two parts on the right: above the acetyl group, a C=O with a methyl group, and below salicylic acid with an OH group at the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

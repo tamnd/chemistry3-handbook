@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-09-large-molecule-waits from figs/P4/p4-09-large-molecule-waits.py, function waits; fig:alo-large-molecule-waits -->
-<metadata id="m3-figure">{"name": "p4-09-large-molecule-waits", "source": "figs/P4/p4-09-large-molecule-waits.py", "function": "waits", "labels": ["fig:alo-large-molecule-waits"], "sha256": "8654d61c9377352ac5dc295792d84dcb107c88e006312a7c0190116f49cb3580", "kind": "graph", "sidecar": "91f3deaeaf46ee2b137af0cdac855c2eef92447eeef2cc5f76cdaa96da0cd466", "alt": "The mean wait on powers of ten against the number of springs from 2 to 12. The dots lie on a straight line. With 2 springs it is 0.3 picoseconds, with 3 it is 0.9, with 6 it is 24 picoseconds and with 12 it is 18 nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p4-09-large-molecule-waits", "source": "figs/P4/p4-09-large-molecule-waits.py", "function": "waits", "labels": ["fig:alo-large-molecule-waits"], "sha256": "8654d61c9377352ac5dc295792d84dcb107c88e006312a7c0190116f49cb3580", "kind": "graph", "sidecar": "c4b168b385b6bc921340b643e9922ecf5d1ba6004e143270840bd5f0ae1c00f7", "alt": "The mean wait on powers of ten against the number of springs from 2 to 12. The dots lie on a straight line. With 2 springs it is 0.3 picoseconds, with 3 it is 0.9, with 6 it is 24 picoseconds and with 12 it is 18 nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
