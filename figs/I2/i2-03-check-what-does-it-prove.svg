@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure i2-03-check-what-does-it-prove from figs/I2/i2-03-check-what-does-it-prove.py, function check_what_does_it_prove; fig:cis-check-prove -->
-<metadata id="m3-figure">{"name": "i2-03-check-what-does-it-prove", "source": "figs/I2/i2-03-check-what-does-it-prove.py", "function": "check_what_does_it_prove", "labels": ["fig:cis-check-prove"], "sha256": "87ee12af0465f8528a0830c381a0271acbe59c34929683da1cc46f5a6f3d4f84", "kind": "structure", "alt": "A table with three claims and an empty column. One: every complex with six neighbours has hands. Two: hands do not need carbon. Three: the middle cobalt has six oxygen neighbours, nearly at the corners of an octahedron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-what-does-it-prove", "source": "figs/I2/i2-03-check-what-does-it-prove.py", "function": "check_what_does_it_prove", "labels": ["fig:cis-check-prove"], "sha256": "96da7c6f58508be29329ef72b8947bdc0fefa75011c215aed95d5a3f8716570a", "kind": "structure", "alt": "A table with three claims and an empty column. One: every complex with six neighbours has hands. Two: hands do not need carbon. Three: the middle cobalt has six oxygen neighbours, nearly at the corners of an octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

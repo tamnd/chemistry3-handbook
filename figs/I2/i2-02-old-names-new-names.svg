@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure i2-02-old-names-new-names from figs/I2/i2-02-old-names-new-names.py, function old_names_new_names; fig:lig-old-new -->
-<metadata id="m3-figure">{"name": "i2-02-old-names-new-names", "source": "figs/I2/i2-02-old-names-new-names.py", "function": "old_names_new_names", "labels": ["fig:lig-old-new"], "sha256": "162e9ec28aa10a4501c4a7bb3b233c753adb6fad72195d5a9a729cc0255324b0", "kind": "story", "alt": "A table with three columns: the ligand, its name in old papers, its name now. Chloro is chlorido, bromo bromido, cyano cyanido, hydroxo hydroxido, aquo aqua. Ammine stays. Nitro is nitrito-kappa-N, and nitrito is nitrito-kappa-O. Ethylenediamine is ethane-1,2-diamine."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-old-names-new-names", "source": "figs/I2/i2-02-old-names-new-names.py", "function": "old_names_new_names", "labels": ["fig:lig-old-new"], "sha256": "db4413fbf745b7df3575ab603a1daa125c433b4b6f07d0462fa887de2422554b", "kind": "story", "alt": "A table with three columns: the ligand, its name in old papers, its name now. Chloro is chlorido, bromo bromido, cyano cyanido, hydroxo hydroxido, aquo aqua. Ammine stays. Nitro is nitrito-kappa-N, and nitrito is nitrito-kappa-O. Ethylenediamine is ethane-1,2-diamine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

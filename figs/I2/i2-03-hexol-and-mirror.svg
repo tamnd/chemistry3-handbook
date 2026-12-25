@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-03-hexol-and-mirror from figs/I2/i2-03-hexol-and-mirror.py, function hexol_and_mirror; fig:cis-hexol -->
-<metadata id="m3-figure">{"name": "i2-03-hexol-and-mirror", "source": "figs/I2/i2-03-hexol-and-mirror.py", "function": "hexol_and_mirror", "labels": ["fig:cis-hexol"], "sha256": "cd2a06c41f8f9536ea1460b45abc3c9556253710d2c8ad1c75045896e4889a05", "kind": "molecule-3d", "alt": "Two drawings of an ion with one cobalt in the middle and three cobalt atoms around it. Two red oxygen atoms join each outer cobalt to the middle one, and each outer cobalt has four blue nitrogen atoms. The left drawing has the letter of its hand, and the right one is its mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-hexol-and-mirror", "source": "figs/I2/i2-03-hexol-and-mirror.py", "function": "hexol_and_mirror", "labels": ["fig:cis-hexol"], "sha256": "6219ec410882aba0263e012c17a8465a37f29c3e20267d98b114fbcf33ce7d0d", "kind": "molecule-3d", "alt": "Two drawings of an ion with one cobalt in the middle and three cobalt atoms around it. Two red oxygen atoms join each outer cobalt to the middle one, and each outer cobalt has four blue nitrogen atoms. The left drawing has the letter of its hand, and the right one is its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-03-error-hands-of-a-prism from figs/I2/i2-03-error-hands-of-a-prism.py, function error_hands_of_a_prism; fig:cis-error-prism -->
-<metadata id="m3-figure">{"name": "i2-03-error-hands-of-a-prism", "source": "figs/I2/i2-03-error-hands-of-a-prism.py", "function": "error_hands_of_a_prism", "labels": ["fig:cis-error-prism"], "sha256": "691157e2d4d68a5b5a0e26d95e149f551af5324170cc079d58b965f123e3bd85", "kind": "structure", "alt": "Three propellers seen along the axis. On the left the far triangle lies under the near one, the blades are straight, and there is no hand. In the middle the far triangle is turned by 30 degrees, and on the right by 60 degrees. Both have a hand."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-error-hands-of-a-prism", "source": "figs/I2/i2-03-error-hands-of-a-prism.py", "function": "error_hands_of_a_prism", "labels": ["fig:cis-error-prism"], "sha256": "881b15ca4b61f95f645d826b62560230a131c0b28c3e12dd4a34ed0cc5782014", "kind": "structure", "alt": "Three propellers seen along the axis. On the left the far triangle lies under the near one, the blades are straight, and there is no hand. In the middle the far triangle is turned by 30 degrees, and on the right by 60 degrees. Both have a hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

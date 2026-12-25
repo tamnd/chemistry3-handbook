@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-02-build-a-name from figs/I2/i2-02-build-a-name.py, function build_a_name; fig:lig-build -->
-<metadata id="m3-figure">{"name": "i2-02-build-a-name", "source": "figs/I2/i2-02-build-a-name.py", "function": "build_a_name", "labels": ["fig:lig-build"], "sha256": "7b4065fd36e0fd75c14d50f2b2b1fc2ed19187c8fc16e3970237291841cfa0c4", "kind": "structure", "alt": "A chromium ion with six places, numbered from 2 to 7, while the metal is number 1. Four places have water and two have chloride. A list shows how the name grows: first chromium(III), then tetraaqua and chromium(III), then tetraaquadichloridochromium(III), with the charge 1 plus."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-build-a-name", "source": "figs/I2/i2-02-build-a-name.py", "function": "build_a_name", "labels": ["fig:lig-build"], "sha256": "55192f5b9bd610977727d27eb31eb6071f42a6cb80bd746b2c582ad5317fbb55", "kind": "structure", "alt": "A chromium ion with six places, numbered from 2 to 7, while the metal is number 1. Four places have water and two have chloride. A list shows how the name grows: first chromium(III), then tetraaqua and chromium(III), then tetraaquadichloridochromium(III), with the charge 1 plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

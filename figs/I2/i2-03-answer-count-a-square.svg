@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure i2-03-answer-count-a-square from figs/I2/i2-03-answer-count-a-square.py, function answer_count_a_square; fig:cis-answer-square -->
-<metadata id="m3-figure">{"name": "i2-03-answer-count-a-square", "source": "figs/I2/i2-03-answer-count-a-square.py", "function": "answer_count_a_square", "labels": ["fig:cis-answer-square"], "sha256": "13250f5bfe98843f39075d0a1a48da62142588c88a8886b03221db4ebc8e5210", "kind": "structure", "alt": "Above, three squares with four different ligands. In the first B is across from A, in the second C, in the third D. Below, two tetrahedra with the same four ligands, which are mirror images of each other."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-answer-count-a-square", "source": "figs/I2/i2-03-answer-count-a-square.py", "function": "answer_count_a_square", "labels": ["fig:cis-answer-square"], "sha256": "48c16072088fc3b7fcb90bdd04febf6d246c447a57a506c81e0237868a374310", "kind": "structure", "alt": "Above, three squares with four different ligands. In the first B is across from A, in the second C, in the third D. Below, two tetrahedra with the same four ligands, which are mirror images of each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

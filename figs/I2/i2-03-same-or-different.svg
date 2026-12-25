@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-03-same-or-different from figs/I2/i2-03-same-or-different.py, function same_or_different; fig:cis-same-or-different -->
-<metadata id="m3-figure">{"name": "i2-03-same-or-different", "source": "figs/I2/i2-03-same-or-different.py", "function": "same_or_different", "labels": ["fig:cis-same-or-different"], "sha256": "aee59ff0b44733ea0c1a5e903c672304228e63dfdc5cf7cfef2e56154f97d216", "kind": "molecule-3d", "text": "ticks", "alt": "Three drawings of an octahedron with a metal M. In the first one the two B are above and in front on the left. In the second one both B are in front, left and right. In the third one they are above and below. All other places have an A."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-same-or-different", "source": "figs/I2/i2-03-same-or-different.py", "function": "same_or_different", "labels": ["fig:cis-same-or-different"], "sha256": "09569e07a3ae0c64c7f3c66b0a1ab3c600fc934599537b2d0757c92f96acd495", "kind": "molecule-3d", "text": "ticks", "alt": "Three drawings of an octahedron with a metal M. In the first one the two B are above and in front on the left. In the second one both B are in front, left and right. In the third one they are above and below. All other places have an A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

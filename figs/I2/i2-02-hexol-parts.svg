@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure i2-02-hexol-parts from figs/I2/i2-02-hexol-parts.py, function hexol_parts; fig:lig-hexol -->
-<metadata id="m3-figure">{"name": "i2-02-hexol-parts", "source": "figs/I2/i2-02-hexol-parts.py", "function": "hexol_parts", "labels": ["fig:lig-hexol"], "sha256": "1ed3842e66cd0d018d3c0e35dd9e0dcc2855771c0fd10de2e790114960015c13", "kind": "molecule-3d", "alt": "A cobalt ion in the middle, joined through pairs of oxygen atoms to three outer cobalt ions. Each outer cobalt has four nitrogen atoms as well. A table counts the parts: one inner cobalt, three outer cobalt, six oxygen, twelve nitrogen, and 24 places at the cobalt ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-hexol-parts", "source": "figs/I2/i2-02-hexol-parts.py", "function": "hexol_parts", "labels": ["fig:lig-hexol"], "sha256": "b4a16bae0fe71e541a3b3f221a23e94a451444631ecda3376a198ecb24f762e9", "kind": "molecule-3d", "alt": "A cobalt ion in the middle, joined through pairs of oxygen atoms to three outer cobalt ions. Each outer cobalt has four nitrogen atoms as well. A table counts the parts: one inner cobalt, three outer cobalt, six oxygen, twelve nitrogen, and 24 places at the cobalt ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

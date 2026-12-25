@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.96pt" height="209.07pt" viewBox="0 0 373.96 209.07">
 <!-- figure i2-03-three-counts from figs/I2/i2-03-three-counts.py, function three_counts; fig:cis-three-counts -->
-<metadata id="m3-figure">{"name": "i2-03-three-counts", "source": "figs/I2/i2-03-three-counts.py", "function": "three_counts", "labels": ["fig:cis-three-counts"], "sha256": "2ab14a6491c9a73de66b8f2e7b0db4261decdf6550d342b507c53b045415137e", "kind": "graph", "alt": "Bars for three formulas and three shapes. With four A and two B: hexagon 3, prism 3 or 4, octahedron 2. With three, two and one: hexagon 6, prism 6 or 10, octahedron 3. With two of each: hexagon 11, prism 11 or 18, octahedron 5 or 6. The second number counts mirror images as two."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-three-counts", "source": "figs/I2/i2-03-three-counts.py", "function": "three_counts", "labels": ["fig:cis-three-counts"], "sha256": "63513bb25d556e3ddf5685977010f3bf2a7c8af64301e559e16f820be978b225", "kind": "graph", "alt": "Bars for three formulas and three shapes. With four A and two B: hexagon 3, prism 3 or 4, octahedron 2. With three, two and one: hexagon 6, prism 6 or 10, octahedron 3. With two of each: hexagon 11, prism 11 or 18, octahedron 5 or 6. The second number counts mirror images as two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.72pt" height="154.87pt" viewBox="0 0 371.72 154.87">
 <!-- figure i2-02-free-pair-meets-metal from figs/I2/i2-02-free-pair-meets-metal.py, function free_pair_meets_metal; fig:lig-pair-meets-metal -->
-<metadata id="m3-figure">{"name": "i2-02-free-pair-meets-metal", "source": "figs/I2/i2-02-free-pair-meets-metal.py", "function": "free_pair_meets_metal", "labels": ["fig:lig-pair-meets-metal"], "sha256": "ebfd98b96d0f94a441bbfddad18f4242bbf50dd4c8e6364e34379b6be7f474c3", "kind": "mechanism", "alt": "Two pictures. Left an ammonia molecule with its three hydrogen atoms on the left side and a cloud of dots, the lone pair, on the right side. The cloud looks to an empty place at a metal ion M. Right the two have met, and the cloud lies between nitrogen and metal, most of it still near the nitrogen."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-free-pair-meets-metal", "source": "figs/I2/i2-02-free-pair-meets-metal.py", "function": "free_pair_meets_metal", "labels": ["fig:lig-pair-meets-metal"], "sha256": "498346c5de350e5a102c7910e5de634029940b2a7f85deaca64f9c59b77d26c2", "kind": "mechanism", "alt": "Two pictures. Left an ammonia molecule with its three hydrogen atoms on the left side and a cloud of dots, the lone pair, on the right side. The cloud looks to an empty place at a metal ion M. Right the two have met, and the cloud lies between nitrogen and metal, most of it still near the nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
