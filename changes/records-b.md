@@ -1,1 +1,0 @@
-- Fixed: The records of 19 pictures in P4, A1, S13, F2, F6, F3, E1 name the programs, helpers and data as they are now. No drawing changed.

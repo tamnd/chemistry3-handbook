@@ -1,3 +1,0 @@
-- Added: the frame of volume O3, Physical Organic Chemistry (`status: draft`), with 37 new concepts, its signs, conventions and quantities, 36 Vietnamese terms that are choices of this project and that no person has checked, three sources, and the shared helpers for its figures: two models in the same frame, trees and cards, and the numbers of the plan with a program that works them out again.
-- Safety: Six materials for the home labs of volume O3 (cork, blunt wooden stick, sweet paprika powder, table tennis ball, hook and loop tape, glass marble), each with its limits and with what to do afterwards. No person has reviewed these rows.
-- Fixed: The plan of volume O3 gives the error of the slope for nine ethyl benzoates as 0.11 and not as 0.12.
