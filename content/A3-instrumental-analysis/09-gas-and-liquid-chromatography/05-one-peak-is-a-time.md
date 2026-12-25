@@ -47,13 +47,13 @@ You know the trick from A1: an internal standard (@def:cal-internal-standard). A
 ## When the detector shouts {#sec:clm-top}
 
 ::: figure fig:clm-real {fig=a3-09-real-chromatogram width=1}
-A real chromatogram with 0.10 mg/mL of furan, from an open record. The first giant has a flat roof, and the small hill at 4.93 minutes is furan.
+A real chromatogram with 0.10 mg/mL of a furan, from an open record. The first giant has a flat roof, and the small hill at 4.93 minutes is the furan.
 :::
 
-This is the record from which @ex:clm-furan comes, and @fig:clm-real shows all of it [@fischer2023]. Furan is a small ring with one oxygen. It is harmful, and it burns easily [@pubchem2026]. In front of it stands a giant with a flat roof.
+This is the record from which @ex:clm-furan comes, and @fig:clm-real shows all of it [@fischer2023]. A furan is a compound with a small ring that has one oxygen in it, and this one bears the long name 3-acetamido-5-acetylfuran. The simplest compound of the family is harmful and burns easily [@pubchem2026], so nobody takes a relative of it lightly. In front of it stands a giant with a flat roof.
 
 ::: example ex:clm-top-of-the-scale (A roof is no peak)
-*From 2.35 to 2.88 minutes the record has 50 readings, one after the other, and each of them is 3,820,516. Is this a steady stream of one substance?*
+*From 2.35 to 2.88 minutes the record has 50 readings, one after the other, and each of them is 3,820,587. Is this a steady stream of one substance?*
 
 *Solution.* No stream is so steady. In the quiet parts of this record the readings tremble by about ten units. Here they do not tremble at all, fifty times in a row. So the number does not come from the sample. It is the top of the scale of the detector.
 

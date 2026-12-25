@@ -33,7 +33,7 @@ and $8 \ln 2 = 5.545$, which people write as 5.54. The straight lines along the 
 :::
 
 ::: example ex:clm-furan (A real peak)
-*An open record shows furan at 4.928 minutes, and the peak is 0.0907 minutes wide at half its height [@fischer2023]. How many plates has this column?*
+*An open record shows a peak of one furan, a compound with a small ring, at 4.928 minutes, and it is 0.0907 minutes wide at half its height [@fischer2023]. How many plates has this column?*
 
 *Solution.* The time is 54.33 times the width, and $5.54 \times 54.33^2 = 16{,}354$. So the column works like a row of about 16,000 steps.
 
