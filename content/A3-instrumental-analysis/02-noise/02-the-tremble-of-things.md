@@ -57,9 +57,9 @@ Here $k_\mathrm{B}$ is the constant of Boltzmann, $T$ is the temperature in kelv
 ::: example ex:noi-warm-resistor (A warm resistor)
 A resistor of 1 MΩ stands in a room at 25 °C. What does it give in a band of 1 Hz?
 
-$$ s_V = \sqrt{4 \times 1.381\times 10^{-23} \times 298 \times 10^{6} \times 1} = 1.3\times 10^{-7}\ \mathrm{V} = 0.13\ \mathrm{\mu V}. $$
+$$ s_V = \sqrt{4 \times 1.381\times 10^{-23} \times 298 \times 10^{6} \times 1} = 1.3\times 10^{-7}\ \mathrm{V} = 0.13\ \text{µV}. $$
 
-By Ohm's law this looks like a current of $0.13\ \mathrm{\mu V}/1\ \mathrm{M\Omega} = 0.13$ pA.
+By Ohm's law this looks like a current of $0.13\ \text{µV}/1\ \mathrm{M\Omega} = 0.13$ pA.
 
 *What this means:* compare it with the nanoampere of @ex:noi-nanoampere. The rain of its electrons makes 0.018 pA, and the warm resistor makes seven times as much. With little light the wire is louder than the rain. The two are equal when the current makes a voltage of 51 mV on the resistor, and that is 51 nA here.
 :::
