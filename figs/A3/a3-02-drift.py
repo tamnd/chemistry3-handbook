@@ -60,7 +60,8 @@ def stop(c):
     assert abs((2 * 0.5 / 0.02) ** (2 / 3) - 13.6) < 0.05
     p.dots((11,), (error(11),), 3.6, INK)
     p.upright(11, 0, error(11))
-    p.text(12, 0.33, "best: 11 readings", pos="right")
+    p.text(5, 0.62, "best: 11 readings", pos="right")
+    p.points((11, 11), (0.57, 0.24), BLANK, 0.8)
     p.text(52, 0.13, r"noise, $s/\sqrt{n}$", ANALYTE)
     p.text(66, 0.53, "drift, $nd/2$", DISTURB, pos="right")
     p.text(60, 0.73, "error", pos="left")
@@ -106,7 +107,7 @@ def beams(c):
         c.rounded_rect(7.0, y - 0.62, 7.7, y + 0.62, 0.06, color=INK, width=1.2, fill=tint(ink, 0.65))
         words(c, 7.35, y - 0.95, said, ink)
         c.arrow((7.7, y), (9.35, y), color=DISTURB, width=2.0)
-        card(c, 9.4, y - 0.5, 10.3, y + 0.5, INK, tint(PART, 0.75), width=1.1)
+        card(c, 9.4, y - 0.5, 10.3, y + 0.5, INK, tint(PART["detector"], 0.85), width=1.1)
         words(c, 9.85, y - 0.95, "detector")
         c.path(((10.3, y), (11.6, y), (11.6, 4.15 if y == high else 3.05)), color=INK, width=1.0, arrow="->")
     for y in (low, high):

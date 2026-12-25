@@ -55,7 +55,7 @@ def dark(c):
     p.text(31, 660, r"\textbf{20 °C}", WARM)
     p.text(31, 560, "900, and it trembles by 30")
     p.text(95, 330, r"\textbf{$-$20 °C}", ANALYTE)
-    p.text(95, 230, "27, and it trembles by 5")
+    p.text(95, 185, "27, and it trembles by 5")
     model(c, 13.2, 6.3)
 
 

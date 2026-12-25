@@ -75,7 +75,7 @@ Here is what should come out if the daylight fell by 8 percent in the ten minute
 
 *The ratio is the best of all.* The light falls on the card and on the strip alike. In our simulation the ratio of the shares is 32.3 percent, and it scatters by 0.1. This is one part in 300, with a phone. The strip has taken out the clouds *and* the jumps of the exposure, because both squares have them. It is the second beam of @sec:noi-two-beams, for the price of a strip of paper.
 
-*How sure are your four numbers?* Not very. A standard deviation from five means is itself uncertain by about 35 percent (@eq:sca-s-of-s). So a 0.8 where the law says 1.1 is no contradiction. If you want to test the law and not only to see it, you need more groups.
+*How sure are your four numbers?* Not much. A standard deviation from five means is itself uncertain by about 35 percent (@eq:sca-s-of-s). So a 0.8 where the law says 1.1 is no contradiction. If you want to test the law and not only to see it, you need more groups.
 
 *Is it shot noise?* Probably only a part of it. Before a phone stores a picture, a program has smoothed it and squeezed it. So the points of your small square know each other, and you cannot count photons with it. What the lab shows is what the *repeats* do.
 

@@ -29,7 +29,7 @@ def lab_card(c):
     page(c, FULL, 2.8)
     c.rounded_rect(1.3, 0.35, 7.6, 6.3, 0.1, color=GREY, width=1.0, fill=tint(GREY, 0.93))
     rect(c, 0.25, 0.9, 0.45, 5.8, tint(ANALYTE, 0.6), INK, 0.8)
-    words(c, 0.1, 6.15, "window", pos="right")
+    words(c, 0.02, 0.55, "window", pos="right")
     for y in (2.2, 3.35, 4.5):
         c.arrow((1.45, y), (2.6, y + 0.25), color=DISTURB, width=1.6)
     words(c, 1.5, 1.6, "daylight", DISTURB, pos="right", size=FINE)
@@ -47,7 +47,7 @@ def lab_card(c):
         c.segment((4.75, 1.65), (x, 5.05), color=GREY, width=0.7, dash="dashed")
     c.arrow((6.95, 3.3), (6.95, 1.55), color=INK, width=0.8)
     c.arrow((6.95, 3.3), (6.95, 5.05), color=INK, width=0.8)
-    words(c, 6.85, 3.3, "half a metre", pos="left", size=FINE)
+    words(c, 6.85, 2.65, "0.5 m", pos="left", size=FINE)
     rect(c, 8.3, 1.35, 13.2, 5.6, tint(GREY, 0.82), INK, 1.2)
     rect(c, 8.75, 1.9, 11.5, 5.1, tint(GREY, 0.25), INK, 0.7)
     rect(c, 11.52, 1.9, 12.7, 5.1, "white", INK, 0.7)
@@ -78,7 +78,7 @@ def lab_graph(c):
 
 
 @figure("a3-02-misconception-always-repeat", size=(FULL, 2.5), kind="graph",
-        alt="The mean of all readings so far against the number of readings, from 1 to 1000 in powers of ten. At first it jumps up and down between about 45 and 57, then it becomes calmer and settles at 52. A broken line below it, at 50, is the true value. The gap of 2 between them stays.")
+        alt="The mean of all readings so far against the number of readings, from 1 to 1000 in powers of ten. At first it climbs from 52 to about 56, then it becomes calmer and settles at 52. A broken line below it, at 50, is the true value. The gap of 2 between them stays.")
 def always(c):
     page(c, FULL, 2.5)
     y = 52 + white(12, 1000, 5)
@@ -168,7 +168,7 @@ def drift_answer(c):
     for y, ink in ((one, DISTURB), (both, ANALYTE)):
         p.points(range(5, 56, 10), y, ink, 1.0)
         p.dots(range(5, 56, 10), y, 3.0, ink)
-    words(c, 9.4, p.v(17.4), "first blank only", DISTURB, pos="right")
-    words(c, 9.4, p.v(12), "blanks on both sides", ANALYTE, pos="right")
+    words(c, 9.6, p.v(17.4), "first blank only", DISTURB, pos="right")
+    words(c, 9.75, p.v(12), "blanks on both sides", ANALYTE, pos="right")
 
 
