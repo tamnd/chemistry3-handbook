@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q1-00-one-card from figs/Q1/q1-00-one-card.py, function one; fig:q1-one-card -->
-<metadata id="m3-figure">{"name": "q1-00-one-card", "source": "figs/Q1/q1-00-one-card.py", "function": "one", "labels": ["fig:q1-one-card"], "sha256": "f2cecfccaf56c5304848826f05942fba8a0d694c253567c70d11864219277b27", "kind": "drawing", "alt": "On the left two nuclei, a helium and a hydrogen, in a cloud of dots that is thick around the helium. An arrow goes to a card with ten numbers: S 0.4508; H eleven minus 2.6527; H twelve minus 1.3472; H twenty-two minus 1.7318; and six pushes: 1.3072, 0.7746, 0.6057, 0.1773, 0.4373 and 0.3118. From the card a ring of three words, clouds, push, new clouds, turns around the word round, and an arrow leads to the result, minus 2.8607 hartrees."}</metadata>
+<metadata id="m3-figure">{"name": "q1-00-one-card", "source": "figs/Q1/q1-00-one-card.py", "function": "one", "labels": ["fig:q1-one-card"], "sha256": "c88275c109e8cc878133258f67e0c73df74df492c77bace618d489974148c36d", "kind": "drawing", "alt": "On the left two nuclei, a helium and a hydrogen, in a cloud of dots that is thick around the helium. An arrow goes to a card with ten numbers: S 0.4508; H eleven minus 2.6527; H twelve minus 1.3472; H twenty-two minus 1.7318; and six pushes: 1.3072, 0.7746, 0.6057, 0.1773, 0.4373 and 0.3118. From the card a ring of three words, clouds, push, new clouds, turns around the word round, and an arrow leads to the result, minus 2.8605 hartrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -976,7 +976,7 @@
 <use xlink:href="#glyph-3-5" x="308.812" y="145.758"/>
 <use xlink:href="#glyph-3-9" x="312.969" y="145.758"/>
 <use xlink:href="#glyph-3-1" x="317.126" y="145.758"/>
-<use xlink:href="#glyph-3-10" x="321.283" y="145.758"/>
+<use xlink:href="#glyph-3-4" x="321.283" y="145.758"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-16" x="326.932" y="145.758"/>

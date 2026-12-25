@@ -38,6 +38,6 @@ A plan for ten weeks. The numbers in the middle are sections: 2.4 is the fourth 
 
 Leave out every section that is not on the plan, and the problems with two and three stars. The pages with the wrong ideas are short and good for the bus. In the tenth week you do a part of the milestone, two rounds from the card. After it take the other chapters as you like: the molecule that shakes, the atom in a field, the rings with their six electrons.
 
-And the postulates? You will find them, all six, on one page at the end of Chapter 3 (@sec:ope-page). By then you have used each of them, and none of them will surprise you.
+And the postulates? You will find five of them on one page at the end of Chapter 3 (@sec:ope-page). By then you have used each of the five, and none of them will surprise you. The sixth needs two electrons, so its line stays empty until Chapter 6.
 
 Then close the book and look at your chair. You can now say what holds you up.

@@ -6,10 +6,10 @@ Read with a pencil, a calculator that can do powers, and some paper with squares
 
 ## Four ways through {#sec:q1-four-ways}
 
-The fourteen chapters stand in five parts. The first part builds the rules: why atoms have a size, the wave equation, and what a state says. The second uses them where the answer is exact: a molecule that shakes and turns, and the hydrogen atom. The third is about more than one electron, and about guesses that are good enough. The fourth makes a bond. The last part goes to the methods that people use, and to what they leave out. @fig:q1-chapter-graph shows the four ways.
+The fourteen chapters stand in three parts. The first part is about one particle. It builds the rules, and it uses them where the answer is exact: a molecule that shakes and turns, and the hydrogen atom. The second part goes to more than one electron, and to guesses that are good enough. The third part makes a bond. It ends with the methods that people use, and with what they leave out. @fig:q1-chapter-graph shows the parts and the four ways.
 
 ::: figure fig:q1-chapter-graph {fig=q1-00-chapter-graph width=1}
-The fourteen chapters and four ways through them. A full dot is a chapter that the way needs. At a pale ring two sections are enough.
+The fourteen chapters and four ways through them. A grey line on the left goes from a chapter to a later one that uses it. A full dot is a chapter that the way needs. At a pale ring two sections are enough.
 :::
 
 - **The whole book:** Chapters 1 to 14, in this order.

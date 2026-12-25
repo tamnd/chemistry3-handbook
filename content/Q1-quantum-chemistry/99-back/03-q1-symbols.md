@@ -50,6 +50,7 @@ There are more things to name in this volume than there are letters. The chapter
 | $d$ | the thickness of a wall, or an extra length of a box | Chapter 2 |
 | | the distance from a nucleus to the centre of a bell | Chapter 13 |
 | $D$ | the constant that says how a molecule stretches when it turns | Chapter 4 |
+| | the determinant of three electrons on a ring | Chapter 6 |
 | | the gap between two levels | Chapter 9 |
 | | the number of determinants | Chapter 14 |
 | $F$ | an electric field in atomic units | Chapter 9 |
@@ -62,7 +63,7 @@ There are more things to name in this volume than there are letters. The chapter
 | $K$ | the pull of the charges, for one section only | Chapter 1 |
 | | what two equal spins save, with two indices | Chapters 6, 13 and 14 |
 | | the push in the region that two atoms share | Chapter 11 |
-| $L$ | the length of a box or of a ring | Chapters 2, 3 and 7 |
+| $L$ | the length of a box or of a ring | Chapters 2, 3, 6, 7 and 9 |
 | | an angular momentum | Chapter 4 |
 | $M$ | the mass of a nucleus | Chapter 1 |
 | | the part of a turning along one axis | Chapter 4 |
@@ -86,25 +87,33 @@ There are more things to name in this volume than there are letters. The chapter
 | $T$ | the time of the fall | Chapter 1 |
 | | the temperature | Chapter 4 |
 | | an energy of motion as an operator, $\hat T$, or as a number for two bells | Chapters 3 and 13 |
+| $v$ | a speed | Chapters 1 and 2 |
+| | the number of the shaking | Chapter 4 |
 | $V$ | the potential energy at a place | Chapters 2 to 5 |
 | | the energy of one electron in the cloud of another | Chapter 8 |
-| $x$ | a place on a line | Chapters 2, 3 and 7 |
+| | the pull of a nucleus as a number for two bells | Chapter 13 |
+| $x$ | a place on a line, or one of three directions | Chapters 2, 3, 5 to 7, 9 and 13 |
 | | how far a bond is from its best length | Chapter 4 |
 | | a distance in units of the cloud | Chapter 8 |
 | | a level in units of $\beta$ | Chapter 12 |
 | $\alpha$, $\beta$ | two energies of H₂⁺, with the push of the protons in them and with a real overlap | Chapter 10 |
 | | two energies of a 2p cloud, without this push and without an overlap | Chapter 12 |
 | $\alpha_\mathrm{p}$ | the polarizability | Chapter 9 |
-| $\varepsilon$ | the level of one electron; $\varepsilon_0$ is the electric constant | Chapter 13 |
+| $\varepsilon$ | the level of one electron; $\varepsilon_0$ is the electric constant | Chapters 8 and 13 |
 | $\epsilon$ | the share of one wrong state | Chapter 7 |
 | $\theta$ | the angle of a clock hand | Chapter 3 |
 | | the angle from the axis | Chapters 4 and 5 |
 | | the angle between a spin and a magnet | Chapter 6 |
+| | the step of the angle from atom to atom in a chain | Chapter 12 |
+| | the angle that mixes two orbitals | Chapter 14 |
 | $\lambda$ | a wavelength | Chapters 1 to 5 |
+| | the strength of a disturbance | Chapter 9 |
+| | the sum of the two distances in units of $R$ | Chapter 10 |
 | | the weight of the ionic terms | Chapter 11 |
+| | the number of a function, as an index | Chapter 13 |
 | $\mu$ | a dipole moment | Chapter 9 |
-| | what the distance of two bells costs | Chapter 13 |
-| $\phi$ | the function of an atom, or a guess | Chapters 3, 4, 7, 10, 12 and 13 |
+| | what the distance of two bells costs, or the number of a function as an index | Chapter 13 |
+| $\phi$ | the function of an atom, or a guess | Chapters 3, 4, 7 and 9 to 13 |
 | | the curly form $\varphi$ is an angle around the axis | Chapter 5 |
 
 The two pairs of energies with the names $\alpha$ and $\beta$ make the most trouble. A number for $\beta$ out of Chapter 10 does not belong into a formula of Chapter 12.

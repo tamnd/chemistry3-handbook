@@ -12,12 +12,12 @@ H = 2.5
 KEYS = (("S", "S"), ("H_{11}", "H11"), ("H_{12}", "H12"), ("H_{22}", "H22"),
         ("(11|11)", "11|11"), ("(22|22)", "22|22"), ("(11|22)", "11|22"), ("(12|12)", "12|12"), ("(11|12)", "11|12"), ("(22|12)", "22|12"))
 TEN = [(name, HEH[key]) for name, key in KEYS]
-assert len(TEN) == 10 and round(energy(HEH, END) + 2 / R, 4) == -2.8607
+assert len(TEN) == 10 and round(energy({k: round(v, 4) for k, v in HEH.items()}, END) + round(2 / R, 4), 4) == -2.8605
 
 
 @figure("q1-00-one-card", size=(FULL, H), kind="drawing",
         alt="On the left two nuclei, a helium and a hydrogen, in a cloud of dots that is thick around the helium. An arrow goes to a card with ten numbers: S 0.4508; H eleven minus 2.6527; H twelve minus 1.3472; H twenty-two minus 1.7318; "
-            "and six pushes: 1.3072, 0.7746, 0.6057, 0.1773, 0.4373 and 0.3118. From the card a ring of three words, clouds, push, new clouds, turns around the word round, and an arrow leads to the result, minus 2.8607 hartrees.")
+            "and six pushes: 1.3072, 0.7746, 0.6057, 0.1773, 0.4373 and 0.3118. From the card a ring of three words, clouds, push, new clouds, turns around the word round, and an arrow leads to the result, minus 2.8605 hartrees.")
 def one(c):
     page(c, FULL, H)
     k, x0, y0 = 1.0, 1.15, 3.6
@@ -50,4 +50,4 @@ def one(c):
     c.text((m[0], m[1] - 0.02), STRUT + "again", size="small", color=SQUARE, gap=0)
     c.path([(11.35, 2.35), (11.35, 1.75)], color="muted", width=1.1, arrow="->")
     c.rounded_rect(9.7, 0.6, 13.0, 1.6, 0.12, color=SQUARE, fill=tint(SQUARE, 0.92), width=1.0, layer=BACK)
-    c.label((11.35, 1.1), r"E = {-}2.8607\,E_\mathrm{h}", pos="center")
+    c.label((11.35, 1.1), r"E = {-}2.8605\,E_\mathrm{h}", pos="center")
