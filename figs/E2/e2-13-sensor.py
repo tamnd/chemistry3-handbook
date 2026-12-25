@@ -32,6 +32,7 @@ from _e2_13 import (
 
 COLOURS = "real"
 BOX = "#B8720B"
+DARKBLUE = "#0369A1"
 PM = "PM$_{2.5}$"
 PAIRS = rows("E2/cheap-sensor/extract/days.csv")
 STATION = np.array([float(r["station_ug_m3"]) for r in PAIRS])
@@ -56,7 +57,7 @@ def beam(c):
     for j in range(7):
         grain(c, 1.45 + 0.13 * j, 4.0, 0.06, "#57534E", j + 20)
     way(c, (1.85, 3.5), (1.85, 2.0), colour=BLUE, width=2.0)
-    words(c, 1.85, 1.5, "clean air", BLUE, size=FINE)
+    words(c, 1.85, 1.5, "clean air", DARKBLUE, size=FINE)
     words(c, 2.7, 3.85, "filter", pos="right", size=FINE)
     c.rounded_rect(3.75, 1.4, 6.0, 2.35, 0.08, fill="#E5E7EB", color=INK, width=1.1, layer=FILL)
     rect(c, 4.15, 1.6, 5.6, 2.1, "#0F172A", INK, 0.7, layer=FILL)
@@ -85,11 +86,11 @@ def beam(c):
     c.circle((10.35, 5.35), 0.17, fill=INK, color=INK)
     words(c, 11.1, 5.35, "eye", pos="right", size=FINE)
     way(c, (10.4, 0.55), (10.4, 1.65), colour="#57534E", width=1.8)
-    words(c, 10.7, 0.85, "the fan draws air in", pos="right", size=FINE)
+    words(c, 10.15, 0.85, "the fan draws air in", pos="left", size=FINE)
 
 
 @figure("e2-13-sensor-against-station", size=(FULL, 3.6), kind="graph",
-        alt="About 1500 dots, each a day at one place: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45.")
+        alt="About 1500 dots, each a day at one place: the number of the box against that of the station, in micrograms per cubic metre. A line marks equal values. The cloud rises with the line and lies above it: where the station has 20, most boxes read from 25 to 45. One more dot, at 60 and 123, lies outside the picture.")
 def against(c):
     page(c, FULL, 3.6)
     p = Plot(c, (1.4, 1.15, 12.9, 8.3), (0, 50), (0, 90))
@@ -100,7 +101,7 @@ def against(c):
             out += 1
             continue
         c.point(p.at(a, b), color=mix(BOX, 0.25), r=0.9)
-    assert out == 0, out
+    assert out == 1, out
     p.points((0, 50), (0, 50), COMPUTED, 1.6)
     p.text(43, 38.5, "box = station", COMPUTED, pos="right")
 
@@ -109,7 +110,7 @@ BANDS = ((0, 30), (30, 50), (50, 70), (70, 101))
 
 
 @figure("e2-13-humid-days", size=(FULL, 2.9), kind="graph",
-        alt="Four columns for the ratio of box to station: 0.9 on days with less than 30 percent humidity, 1.5 from 30 to 50 percent, 1.8 from 50 to 70, and 2.1 from 70 percent on. A thin line marks 1. Open marks for the corrected box lie at 0.98 to 1.01 in all four.")
+        alt="Four columns for the ratio of box to station: 0.91 on days with less than 30 percent humidity, 1.45 from 30 to 50 percent, 1.76 from 50 to 70, and 2.11 from 70 percent on. A thin line marks 1. Open marks for the corrected box lie at 0.98 to 1.01 in all four.")
 def humid(c):
     page(c, FULL, 2.9)
     p = Plot(c, (1.4, 1.3, 10.2, 6.6), (0, 4), (0, 2.4))
@@ -118,7 +119,7 @@ def humid(c):
         at = (HUMID >= a) & (HUMID < b)
         raw, good = SENSOR[at].mean() / STATION[at].mean(), CORRECTED[at].mean() / STATION[at].mean()
         rect(c, *p.at(k + 0.2, 0), *p.at(k + 0.8, raw), mix(BOX, 0.4), BOX, 1.0, layer=FILL)
-        p.text(k + 0.5, raw + 0.12, f"{raw:.1f}", BOX)
+        p.text(k + 0.5, 0.25, f"{raw:.2f}", INK)
         p.dots((k + 0.5,), (good,), 4.4, COMPUTED, hollow=True)
         words(c, p.at(k + 0.5, 0)[0], 0.95, ("under 30", "30 to 50", "50 to 70", "70 or more")[k], size=FINE)
     p.level(1, color=INK, width=0.9, dash="solid")
@@ -126,7 +127,7 @@ def humid(c):
     words(c, 10.35, p.at(0, 1)[1], "here it is right", pos="right")
     words(c, 10.35, p.at(0, 1.65)[1], "as it is sold", BOX, pos="right")
     words(c, 10.35, p.at(0, 0.62)[1], "with the correction", COMPUTED, pos="right")
-    c.point(p.at(4.35, 0.36), color=COMPUTED, r=4.4, hollow=True)
+    c.point(p.at(4.18, 0.38), color=COMPUTED, r=4.4, hollow=True)
 
 
 @figure("e2-13-many-wrong", size=(FULL, 3.4), kind="graph",
@@ -149,7 +150,7 @@ def many(c):
     words(c, 5.95, 0.35, "number of boxes $n$")
     rng = np.random.default_rng(13)
     x = np.linspace(0, 2, 200)
-    for err, color, name, y in ((raw, BOX, "as they are sold", 5.6), (good, COMPUTED, "with the correction", 0.27)):
+    for err, color, name, y in ((raw, BOX, "as they are sold", 6.0), (good, COMPUTED, "with the correction", 0.27)):
         b, s = err.mean(), err.std()
         p.points(x, 0.5 * np.log10(b * b + s * s / 10**x), color, 1.4)
         for n in (1, 2, 4, 8, 16, 32, 100):
@@ -157,7 +158,7 @@ def many(c):
             p.dots((math.log10(n),), (0.5 * math.log10(np.mean(m * m)),), 3.4, color, hollow=True)
         words(c, 10.6, p.at(0, math.log10(y))[1], name, color, pos="right", size=FINE)
     p.level(math.log10(abs(raw.mean())), color=LINE, width=1.1)
-    words(c, 10.6, p.at(0, math.log10(4.5))[1], "the shift", LINE, pos="right", size=FINE)
+    words(c, 10.6, p.at(0, math.log10(4.3))[1], "the shift", LINE, pos="right", size=FINE)
 
 
 # ------------------------------------------------------------------------------------------------ one year of one street
@@ -201,7 +202,7 @@ def six(c):
 
 # ------------------------------------------------------------------------------------------------ two problems
 @figure("e2-13-problem-sensor", size=(FULL, 3.4), kind="graph",
-        alt="25 dots for 25 places on 8 July 2019, box against station, with the line of equal values and a dashed line at 35 for both. No station is above 35. Nine boxes are. The eight filled dots of Iowa lie from 19 to 28 for the station and from 40 to 57 for the box.")
+        alt="25 dots for 25 places on 8 July 2019, box against station, with the line of equal values and a dashed line at 35 for both. No station is above 35. Nine boxes are. Eight of them are the filled dots of Iowa, from 17 to 32 for the station and from 38 to 64 for the box.")
 def one_day(c):
     page(c, FULL, 3.4)
     place = collections.defaultdict(list)
@@ -212,7 +213,7 @@ def one_day(c):
     p = Plot(c, (1.4, 1.15, 11.0, 7.75), (0, 40), (0, 70))
     p.axes(range(0, 41, 10), range(0, 71, 10), r"station, µg/m$^3$", r"box, µg/m$^3$")
     p.points((0, 40), (0, 40), COMPUTED, 1.4)
-    p.text(39.6, 45.5, "box = station", COMPUTED, pos="left", size=FINE)
+    p.text(23, 19.5, "box = station", COMPUTED, pos="right", size=FINE)
     p.level(35, color=LINE, width=1.0)
     p.upright(35, color=LINE, width=1.0)
     words(c, 11.15, p.at(0, 35)[1], "35", LINE, pos="right", size=FINE)
@@ -243,5 +244,5 @@ def one_week(c):
     q.axes(range(3, 11), (0, 50, 100), "day of March 2019", "")
     for d, r in zip(days, mine, strict=True):
         rect(c, *q.at(d - 0.3, 0), *q.at(d + 0.3, float(r["humidity_percent"])), mix(BLUE, 0.4), BLUE, 0.9, layer=FILL)
-    words(c, 11.15, 2.4, "humidity,", BLUE, pos="right")
-    words(c, 11.15, 1.95, "percent", BLUE, pos="right")
+    words(c, 11.15, 2.4, "humidity,", DARKBLUE, pos="right")
+    words(c, 11.15, 1.95, "percent", DARKBLUE, pos="right")

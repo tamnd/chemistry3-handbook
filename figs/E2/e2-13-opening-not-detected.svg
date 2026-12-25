@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-13-opening-not-detected from figs/E2/e2-13-road.py, function opening; fig:trc-opening -->
-<metadata id="m3-figure">{"name": "e2-13-opening-not-detected", "source": "figs/E2/e2-13-road.py", "function": "opening", "labels": ["fig:trc-opening"], "sha256": "e874d3933614a94fc3d5002c4ffc761c78e5ebd9605f0de79280c440fb7b862f", "kind": "drawing", "alt": "A bottle of clear water, and beside it a sheet of paper with the head: report on one bottle, well in the yard. Its lines are nitrate 8 mg/L, chloride 21 mg/L, lead 0.6 micrograms per litre, and PFOA: not detected. A red ring is drawn around the last line, with a question mark beside it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-opening-not-detected", "source": "figs/E2/e2-13-road.py", "function": "opening", "labels": ["fig:trc-opening"], "sha256": "e77a847d5a51ce169edd3c78e123cc252ee3bb02d0b4021584469d6e44177385", "kind": "drawing", "alt": "A bottle of clear water, and beside it a sheet of paper with the head: report on one bottle, well in the yard. Its lines are nitrate 8 mg/L, chloride 21 mg/L, lead 0.6 micrograms per litre, and PFOA: not detected. A red ring is drawn around the last line, with a question mark beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,7 +150,7 @@
 <path fill="#e5e3e2" d="M 13.61 201.79 L 355.64 201.79 L 355.64 195.82 L 13.61 195.82 Z M 13.61 201.79 "/>
 <path fill="#e6ebef" d="M 42.11 195.82 L 88.26 195.82 L 88.26 111.67 L 73.5 91.48 L 73.5 77.34 L 56.87 77.34 L 56.87 91.48 L 42.11 111.67 Z M 42.11 195.82 "/>
 <path fill="#b8d5ea" d="M 42.11 195.82 L 88.26 195.82 L 88.26 117.55 L 42.11 117.55 Z M 42.11 195.82 "/>
-<path fill="#ffffff" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 85.47 -171.98 L 86.46 -171.84 L 87.37 -171.47 L 88.16 -170.88 L 88.76 -170.08 L 89.15 -169.14 L 89.26 -168.18 L 89.26 -145.84 L 89.15 -144.88 L 88.76 -143.95 L 88.16 -143.15 L 87.37 -142.55 L 86.46 -142.19 L 85.47 -142.05 L 54.99 -142.05 L 54 -142.19 L 53.07 -142.55 L 52.3 -143.15 L 51.68 -143.95 L 51.31 -144.88 L 51.17 -145.84 L 51.17 -168.18 L 51.31 -169.14 L 51.68 -170.08 L 52.3 -170.88 L 53.07 -171.47 L 54 -171.84 L 54.99 -171.98 Z M 85.47 -171.98 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
+<path fill="#ffffff" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 88.19 -171.98 L 89.18 -171.84 L 90.09 -171.47 L 90.88 -170.88 L 91.47 -170.08 L 91.87 -169.14 L 91.99 -168.18 L 91.99 -145.84 L 91.87 -144.88 L 91.47 -143.95 L 90.88 -143.15 L 90.09 -142.55 L 89.18 -142.19 L 88.19 -142.05 L 52.27 -142.05 L 51.28 -142.19 L 50.34 -142.55 L 49.58 -143.15 L 48.95 -143.95 L 48.59 -144.88 L 48.44 -145.84 L 48.44 -168.18 L 48.59 -169.14 L 48.95 -170.08 L 49.58 -170.88 L 50.34 -171.47 L 51.28 -171.84 L 52.27 -171.98 Z M 88.19 -171.98 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="#fffefa" d="M 138.48 186.32 L 325.78 186.32 L 325.78 22.62 L 317.1 13.95 L 138.48 13.95 Z M 138.48 186.32 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 143.69 -184.23 L 331.46 -184.23 L 331.46 -20.13 L 322.76 -11.42 L 143.69 -11.42 Z M 143.69 -184.23 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>

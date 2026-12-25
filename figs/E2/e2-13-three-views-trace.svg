@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-13-three-views-trace from figs/E2/e2-13-limit.py, function three_views; fig:trc-three-views -->
-<metadata id="m3-figure">{"name": "e2-13-three-views-trace", "source": "figs/E2/e2-13-limit.py", "function": "three_views", "labels": ["fig:trc-three-views"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "three-views", "alt": "Three frames. What you see: a glass of clear water. What the particles do: a field full of blue dots for water with a single red dot. What the symbols say: found 0.9 micrograms per litre, reporting limit 0.5 micrograms per litre."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-three-views-trace", "source": "figs/E2/e2-13-limit.py", "function": "three_views", "labels": ["fig:trc-three-views"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "three-views", "alt": "Three frames. What you see: a glass of clear water. What the particles do: a field full of blue dots for water with a single red dot. What the symbols say: found 0.9 micrograms per litre, reporting limit 0.5 micrograms per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

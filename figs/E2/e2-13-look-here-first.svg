@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-13-look-here-first from figs/E2/e2-13-limit.py, function look; fig:trc-look-here -->
-<metadata id="m3-figure">{"name": "e2-13-look-here-first", "source": "figs/E2/e2-13-limit.py", "function": "look", "labels": ["fig:trc-look-here"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "graph", "alt": "Two fields of 444 small squares, one square for ten water works. In the left one, the first round, eleven and a half squares are dark: PFOA was found in 115 of 4435 works. In the right one, the second round, 78 and a half are dark: 785 works."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-look-here-first", "source": "figs/E2/e2-13-limit.py", "function": "look", "labels": ["fig:trc-look-here"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "alt": "Two fields of 444 small squares, one square for ten water works. In the left one, the first round, eleven and a half squares are dark: PFOA was found in 115 of 4435 works. In the right one, the second round, 78 and a half are dark: 785 works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

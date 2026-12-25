@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e2-13-check-blank from figs/E2/e2-13-road.py, function check_blank; fig:trc-check-blank -->
-<metadata id="m3-figure">{"name": "e2-13-check-blank", "source": "figs/E2/e2-13-road.py", "function": "check_blank", "labels": ["fig:trc-check-blank"], "sha256": "e874d3933614a94fc3d5002c4ffc761c78e5ebd9605f0de79280c440fb7b862f", "kind": "drawing", "alt": "A table of zinc in micrograms per litre. Trip A: bench blank and trip blank below 0.1, field blank 0.4, sample 1.3. Trip B: bench blank below 0.1, trip blank 0.6, field blank 0.6, sample 1.5. Trip C: all three blanks 0.5, sample 0.7. Trip D: all three blanks below 0.1, sample 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-check-blank", "source": "figs/E2/e2-13-road.py", "function": "check_blank", "labels": ["fig:trc-check-blank"], "sha256": "e77a847d5a51ce169edd3c78e123cc252ee3bb02d0b4021584469d6e44177385", "kind": "drawing", "alt": "A table of zinc in micrograms per litre. Trip A: bench blank and trip blank below 0.1, field blank 0.4, sample 1.3. Trip B: bench blank below 0.1, trip blank 0.6, field blank 0.6, sample 1.5. Trip C: all three blanks 0.5, sample 0.7. Trip D: all three blanks below 0.1, sample 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

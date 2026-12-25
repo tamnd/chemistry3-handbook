@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-13-way-of-a-bottle from figs/E2/e2-13-road.py, function way_bottle; fig:trc-way -->
-<metadata id="m3-figure">{"name": "e2-13-way-of-a-bottle", "source": "figs/E2/e2-13-road.py", "function": "way_bottle", "labels": ["fig:trc-way"], "sha256": "e874d3933614a94fc3d5002c4ffc761c78e5ebd9605f0de79280c440fb7b862f", "kind": "drawing", "alt": "Five stops in a row: the river, the hand, the box, the bench and the screen, joined by arrows. Above each stop stands what can get in: dust and exhaust at the river, talc and skin at the hand, the wall of the bottle and days of waiting in the box, reagents and air at the bench, and noise at the screen. A bracket over the first four says dirt, and only the last stop is the instrument."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-way-of-a-bottle", "source": "figs/E2/e2-13-road.py", "function": "way_bottle", "labels": ["fig:trc-way"], "sha256": "e77a847d5a51ce169edd3c78e123cc252ee3bb02d0b4021584469d6e44177385", "kind": "drawing", "alt": "Five stops in a row: the river, the hand, the box, the bench and the screen, joined by arrows. Above each stop stands what can get in: dust and exhaust at the river, talc and skin at the hand, the wall of the bottle and days of waiting in the box, reagents and air at the bench, and noise at the screen. A bracket over the first four says dirt, and only the last stop is the instrument."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

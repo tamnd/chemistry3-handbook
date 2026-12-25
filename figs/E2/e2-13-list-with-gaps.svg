@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure e2-13-list-with-gaps from figs/E2/e2-13-limit.py, function gaps; fig:trc-gaps -->
-<metadata id="m3-figure">{"name": "e2-13-list-with-gaps", "source": "figs/E2/e2-13-limit.py", "function": "gaps", "labels": ["fig:trc-gaps"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "graph", "alt": "Ten bottles on an axis from 0 to 8 micrograms per litre. Five are dots at 1.2, 2.1, 3.4, 5.0 and 7.9. Five are bands from 0 to 1. On the right three means: 1.96 with zeros, 2.21 with the half and 2.46 with the limit."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-list-with-gaps", "source": "figs/E2/e2-13-limit.py", "function": "gaps", "labels": ["fig:trc-gaps"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "alt": "Ten bottles on an axis from 0 to 8 micrograms per litre. Five are dots at 1.2, 2.1, 3.4, 5.0 and 7.9. Five are bands from 0 to 1. On the right three means: 1.96 with zeros, 2.21 with the half and 2.46 with the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

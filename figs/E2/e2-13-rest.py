@@ -63,7 +63,7 @@ def lab(c):
         alt="A table with five stops from top to bottom. The place and the day: the sample is not the field; many samples and a good plan show it. The bottle and the hand: dirt gets in; the field blank shows it. The bench: dirt and lost substance; the bench blank and a sample with a known amount show it. The instrument: noise; seven blanks show it and give the limit. The desk: a number typed in for a gap; a range shows it.")
 def summary(c):
     page(c, FULL, 3.6)
-    for x, t in ((3.95, "where"), (6.35, "what can go wrong"), (10.15, "what shows it")):
+    for x, t in ((3.15, "where"), (5.7, "what can go wrong"), (9.45, "what shows it")):
         words(c, x, 8.6, rf"\textbf{{{t}}}", GREY, pos="right")
     stops = ((("the place", "and the day"), ("a gram is not a hill,", "a day is not a year"), ("many samples,", "a plan for the question")),
              (("the bottle", "and the hand"), ("dirt that was not", "in the river"), ("the field blank,", "the trip blank")),
@@ -72,17 +72,17 @@ def summary(c):
              (("the desk", ""), ("a number typed in", "for a gap"), ("the mean as a range,", "limit beside each value")))
     for k, (name, wrong, shows) in enumerate(stops):
         y = 7.6 - 1.55 * k
-        c.rounded_rect(3.75, y - 0.62, 13.2, y + 0.62, 0.12, fill=mix("#92400E", 0.93) if k % 2 == 0 else "white", color=mix("#6B7280", 0.5), width=0.7, layer=BACK)
-        for x, said, color in ((3.95, name, INK), (6.35, wrong, DIRT), (10.15, shows, COMPUTED)):
+        c.rounded_rect(2.95, y - 0.62, 13.2, y + 0.62, 0.12, fill=mix("#92400E", 0.93) if k % 2 == 0 else "white", color=mix("#6B7280", 0.5), width=0.7, layer=BACK)
+        for x, said, color in ((3.15, name, INK), (5.7, wrong, DIRT), (9.45, shows, COMPUTED)):
             both = [t for t in said if t]
             for j, t in enumerate(both):
                 words(c, x, y + 0.23 * (len(both) - 1) - 0.46 * j, rf"\textbf{{{t}}}" if x < 4 else t, color, pos="right", size=FINE)
         if k < 4:
-            way(c, (0.55, y - 0.35), (0.55, y - 1.2), colour=GREY, width=1.8)
-    x = 2.2
+            way(c, (0.4, y - 0.35), (0.4, y - 1.2), colour=GREY, width=1.8)
+    x = 1.75
     t = np.linspace(0, 1, 40)
-    c.polygon([(x - 1.2 + 2.4 * v, 7.1 + 1.0 * math.sin(math.pi * v)) for v in t], fill=mix("#92400E", 0.6), color="#92400E", width=1.0, layer=FILL)
-    for j, (u, v) in enumerate(((1.7, 7.5), (2.4, 7.75), (2.7, 7.35))):
+    c.polygon([(x - 1.0 + 2.0 * v, 7.1 + 1.0 * math.sin(math.pi * v)) for v in t], fill=mix("#92400E", 0.6), color="#92400E", width=1.0, layer=FILL)
+    for j, (u, v) in enumerate(((1.3, 7.5), (1.95, 7.75), (2.2, 7.35))):
         c.point((u, v), color=STUFF, r=2.4)
     bottle(c, x, 5.55, 0.62, 0.75, 0.85)
     rect(c, x - 0.95, 3.95, x + 0.95, 4.08, "#D6D3D1", INK, 0.8, layer=FILL)

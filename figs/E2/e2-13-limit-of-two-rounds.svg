@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-13-limit-of-two-rounds from figs/E2/e2-13-limit.py, function two_rounds; fig:trc-two-rounds -->
-<metadata id="m3-figure">{"name": "e2-13-limit-of-two-rounds", "source": "figs/E2/e2-13-limit.py", "function": "two_rounds", "labels": ["fig:trc-two-rounds"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "graph", "alt": "Three bars for the water works with PFOA among the same 4435. First round, limit 20 nanograms per litre: 115. Second round, limit 4: 785. Second round read again with the limit 20: 33."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-limit-of-two-rounds", "source": "figs/E2/e2-13-limit.py", "function": "two_rounds", "labels": ["fig:trc-two-rounds"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "alt": "Three bars for the water works with PFOA among the same 4435. First round, limit 20 nanograms per litre: 115. Second round, limit 4: 785. Second round read again with the limit 20: 33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,7 +154,7 @@
 <path fill="#af89ea" stroke-width="0.996" stroke="#6d28d9" stroke-miterlimit="10" d="M 135.9 -93.91 L 332.23 -93.91 L 332.23 -71.21 L 135.9 -71.21 Z M 135.9 -93.91 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#d6a078" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 135.9 -133.15 L 144.14 -133.15 L 144.14 -110.41 L 135.9 -110.41 Z M 135.9 -133.15 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 135.9 -139.35 L 135.9 -27.13 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 198.43 -43.37 L 353.54 -43.37 L 353.54 -121.78 L 174.11 -121.78 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
+<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 198.43 -43.37 L 363.01 -43.37 L 363.01 -121.78 L 174.11 -121.78 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#6b7280" stroke-width="0.857" stroke="#6b7280" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(-0.998, 0, 0, 0.998, 193.713, 45.875)"/>
 <path fill="#6b7280" stroke-width="0.857" stroke="#6b7280" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(-0.998, 0, 0, 0.998, 169.451, 124.089)"/>
 <g fill="#1f2328">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-13-six-starts from figs/E2/e2-13-sensor.py, function six; fig:trc-six-starts -->
-<metadata id="m3-figure">{"name": "e2-13-six-starts", "source": "figs/E2/e2-13-sensor.py", "function": "six", "labels": ["fig:trc-six-starts"], "sha256": "050835b2c022d040e84afdc16c69f8f62f700cfef71c359811f24f0feae4054d", "kind": "graph", "alt": "Seven rows. The whole year has a mean of 12.6 and eight days above 35. Six series with a filter on every sixth day have means from 12.0 to 13.5, all close to the line of the whole year. Of the eight bad days they caught 2, 1, 2, 2, 0 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-six-starts", "source": "figs/E2/e2-13-sensor.py", "function": "six", "labels": ["fig:trc-six-starts"], "sha256": "f250926acafb74f1c284349bf95845d215f797d408b3d7d992af978894da99e4", "kind": "graph", "alt": "Seven rows. The whole year has a mean of 12.6 and eight days above 35. Six series with a filter on every sixth day have means from 12.0 to 13.5, all close to the line of the whole year. Of the eight bad days they caught 2, 1, 2, 2, 0 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

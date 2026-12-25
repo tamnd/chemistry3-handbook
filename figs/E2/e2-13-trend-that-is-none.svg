@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-13-trend-that-is-none from figs/E2/e2-13-limit.py, function trend; fig:trc-trend -->
-<metadata id="m3-figure">{"name": "e2-13-trend-that-is-none", "source": "figs/E2/e2-13-limit.py", "function": "trend", "labels": ["fig:trc-trend"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "graph", "alt": "Three pairs of columns for the mean of PFOA in the first and the second round, in nanograms per litre. With zero typed in: 0.44 and 0.62. With half the limit: 10.3 and 2.5. With the limit: 20.2 and 4.3. The dark measured part is about half a unit in all of them, and the rest was typed in."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-trend-that-is-none", "source": "figs/E2/e2-13-limit.py", "function": "trend", "labels": ["fig:trc-trend"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "alt": "Three pairs of columns for the mean of PFOA in the first and the second round, in nanograms per litre. With zero typed in: 0.44 and 0.62. With half the limit: 10.3 and 2.5. With the limit: 20.2 and 4.3. The dark measured part is about half a unit in all of them, and the rest was typed in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

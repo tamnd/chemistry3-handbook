@@ -66,8 +66,8 @@ def look(c):
 
 # ------------------------------------------------------------------------------------------------ hills and rulers
 def hill(p, mean, s, color, k=0.75, dash="solid"):
-    x = np.linspace(mean - 4 * s, mean + 4 * s, 200)
-    y = np.exp(-((x - mean) / s) ** 2 / 2) / s
+    x = np.linspace(max(-0.05, mean - 4 * s), mean + 4 * s, 200)
+    y = np.exp(-((x - mean) / s) ** 2 / 2) * 0.02 / s
     p.c.polygon([p.at(u, v) for u, v in zip(x, y, strict=True)], fill=tint(color, k), color=None, layer=BACK)
     p.points(x, y, color, 1.5, dash)
 
@@ -80,25 +80,24 @@ def three_hills(c):
     for k, (dirt, name) in enumerate(((0.03, "a clean trip"), (0.2, "a dirty trip"))):
         y0 = 5.3 if k == 0 else 1.15
         s = math.hypot(s0, 0.4 * dirt)
-        high = 21
-        p = Plot(c, (0.7, y0, 12.9, y0 + 3.0), (-0.05, 0.85), (0, high))
+        p = Plot(c, (0.7, y0, 12.9, y0 + 3.0), (-0.05, 0.85), (0, 1.12))
         line = bench + dirt + 3 * s
         hill(p, bench, s0, COMPUTED, 0.8)
         hill(p, bench + dirt, s, DIRT, 0.72)
         hill(p, bench + dirt + amount, s, STUFF, 0.8)
-        p.upright(line, 0, 19.5, LINE, 1.5)
+        p.upright(line, 0, 0.8, LINE, 1.5)
         p.axes((0, 0.2, 0.4, 0.6, 0.8) if k else (), (), "reading, µg/L" if k else "", "", left=False)
         c.text((12.9, y0 + 2.6), rf"\textbf{{{name}}}", pos="left", gap=0)
         if k == 0:
-            p.text(0.035, 20.6, "bench", COMPUTED, pos="left")
-            p.text(0.092, 17.6, "field blank", DIRT, pos="right")
-            p.text(line + 0.008, 11.8, "line", LINE, pos="right")
-            p.text(0.325, 13.5, "sample", STUFF, pos="right")
+            p.text(0.03, 0.92, "bench", COMPUTED, pos="left")
+            p.text(0.1, 0.93, "field blank", DIRT, pos="right")
+            p.text(line + 0.006, 0.66, "line", LINE, pos="right")
+            p.text(0.315, 0.6, "sample", STUFF, pos="right")
         else:
-            p.text(0.035, 20.6, "bench", COMPUTED, pos="left")
-            p.text(0.2, 7.0, "field blank", DIRT)
-            p.text(line + 0.012, 17.0, "line", LINE, pos="right")
-            p.text(0.56, 6.4, "sample", STUFF, pos="right")
+            p.text(0.03, 0.92, "bench", COMPUTED, pos="left")
+            p.text(0.25, 0.34, "field blank", DIRT)
+            p.text(line + 0.012, 0.7, "line", LINE, pos="right")
+            p.text(0.57, 0.2, "sample", STUFF, pos="right")
 
 
 BLANKS = (0.21, 0.35, 0.18, 0.40, 0.27, 0.31, 0.24)
@@ -187,7 +186,7 @@ def two_rounds(c):
         rect(c, x(0), y - 0.42, x(n), y + 0.42, mix(color, 0.45), color, 1.0, layer=FILL)
         words(c, x(n) + 0.15, y, rf"\textbf{{{n}}}", color, pos="right")
     c.segment((x(0), 1.45), (x(0), 5.6), color=INK, width=1.0)
-    c.path([(6.9, 5.0), (12.75, 5.0), (12.75, 2.1), (6.0, 2.1)], color=GREY, width=1.0, arrow="<->")
+    c.path([(6.9, 5.0), (13.1, 5.0), (13.1, 2.1), (6.0, 2.1)], color=GREY, width=1.0, arrow="<->")
     words(c, 9.7, 2.45, "one ruler: these two can be compared", GREY)
     words(c, 6.73, 0.6, "water works with PFOA, out of the same 4435")
 
@@ -198,7 +197,7 @@ def what_to_write(c):
     page(c, FULL, 2.7)
     x = lambda v: 1.95 + 3.6 * (v + 0.1) / 1.1
     top, step = 5.35, 1.05
-    heads = ((0.3, "reading"), (3.75, ""), (6.0, "what you write"), (10.6, "what you do not write"))
+    heads = ((0.3, "reading"), (3.75, ""), (6.0, "what you write"), (10.6, "but not"))
     for a, t in heads:
         words(c, a, 6.35, rf"\textbf{{{t}}}" if t else "", GREY, pos="right")
     rect(c, x(-0.1), 1.65, x(0.28), 5.85, mix("#BE123C", 0.94), None, layer=BACK)
@@ -338,7 +337,7 @@ def thirty(c):
         y = 2.05 - 1.15 * k
         words(c, 2.4, p.at(0, y)[1], f"mean, {water}", color[water], pos="left", size=FINE)
         rect(c, p.at(a, 0)[0], p.at(0, y - 0.32)[1], p.at(b, 0)[0], p.at(0, y + 0.32)[1], mix(color[water], 0.3), color[water], 1.0, layer=FILL)
-        p.text(b + 0.15, y, f"{a:.1f} to {b:.1f}", color[water], pos="right", size=FINE)
+        p.text(b + 0.15, y, f"{a + 1e-9:.1f} to {b + 1e-9:.1f}", color[water], pos="right", size=FINE)
 
 
 @figure("e2-13-error-nothing-there", size=(FULL, 3.0), kind="drawing",

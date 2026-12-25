@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-13-seven-blanks from figs/E2/e2-13-limit.py, function seven; fig:trc-seven-blanks -->
-<metadata id="m3-figure">{"name": "e2-13-seven-blanks", "source": "figs/E2/e2-13-limit.py", "function": "seven", "labels": ["fig:trc-seven-blanks"], "sha256": "e36d2e4413668ce1f0ea6a207aa472a67ae7da7155fb1e54c9672dd81357e4d8", "kind": "graph", "alt": "Seven dots for seven blanks, with signals from 0.18 to 0.40. A thin line at their mean, 0.28, and a dashed line at 0.515, three standard deviations above. An arrow of three steps of 0.078 goes from the mean to the line. The right scale is the concentration: 0 at the mean and 0.28 micrograms per litre at the line."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-seven-blanks", "source": "figs/E2/e2-13-limit.py", "function": "seven", "labels": ["fig:trc-seven-blanks"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "alt": "Seven dots for seven blanks, with signals from 0.18 to 0.40. A thin line at their mean, 0.28, and a dashed line at 0.515, three standard deviations above. An arrow of three steps of 0.078 goes from the mean to the line. The right scale is the concentration: 0 at the mean and 0.28 micrograms per litre at the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
