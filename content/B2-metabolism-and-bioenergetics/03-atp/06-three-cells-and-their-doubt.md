@@ -52,4 +52,6 @@ $\Delta G$ of ATP in the three cells with the doubt from the lab. The bars are c
 
 ## What this lab cannot tell you {#sec:adp-lab-limits}
 
-The numbers of the bacterium and of the blood cell come from different sources, and those who measured them did it in different ways. We also use −30.5 kJ/mol for 25 °C and for one amount of magnesium in all cells (@sec:adp-four-charges). This error moves all the bars together. It does not change which cell stands lower. But it is a reason not to write −54.97.
+The numbers of the bacterium and of the blood cell come from different sources, and those who measured them did it in different ways. For the bacterium the phosphate was not measured in the same work but taken from an older one [@bennett2009].
+
+We also use −30.5 kJ/mol for 25 °C and for one amount of magnesium in all cells (@sec:adp-four-charges). An open collection of numbers takes −37.6 in the place of −30.5, and with nearly the same concentrations it gets −54 for *E. coli* where we get −48 [@bionumbersatp2026]. This error is larger than all the bars! But it moves them together. It does not change which cell stands lower. So compare two cells only with the same standard value, and do not write −54.97.

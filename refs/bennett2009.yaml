@@ -1,0 +1,16 @@
+key: bennett2009
+type: article
+authors: [Bryson D. Bennett, Elizabeth H. Kimball, Melissa Gao, Robin Osterhout, Stephen J. Van Dien, Joshua D. Rabinowitz]
+title: "Absolute metabolite concentrations and implied enzyme active site occupancy in Escherichia coli"
+journal: Nature Chemical Biology
+volume: 5
+number: 8
+year: 2009
+pages: "593-599"
+doi: 10.1038/nchembio.186
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2754216/
+accessed: 2026-12-25
+open: true
+note: "The manuscript of the authors at PubMed Central. We read the table of concentrations and the lines on phosphate."
+uses:
+  B2/03: "ATP and ADP in the bacterium, 9.6 and 0.56 mmol/L, and the 20 mmol/L of phosphate that the paper takes from an older work."

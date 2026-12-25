@@ -1,0 +1,13 @@
+key: kovalevsky2012
+type: article
+authors: [A. Y. Kovalevsky, H. Johnson, B. L. Hanson, M. J. Waltman, S. Z. Fisher, S. Taylor, P. Langan]
+title: "Low- and room-temperature X-ray structures of protein kinase A ternary complexes shed new light on its activity"
+journal: Acta Crystallographica Section D
+volume: 68
+year: 2012
+pages: "854"
+doi: 10.1107/S0907444912014886
+open: false
+note: "The paper was not read. We read the header and the coordinates of the file 4DH3 in the Protein Data Bank."
+uses:
+  B2/03: "The shape of ATP with two magnesium ions in the crystal 4DH3."

@@ -53,7 +53,7 @@ $$ \Delta G = \Delta G^{\circ\prime} + RT \ln \frac{[\text{ADP}]\,[\text{P}_\mat
 As before, we use the −30.5 kJ/mol of 25 °C at 37 °C and accept a small error.
 
 ::: example ex:adp-three-cells (Three cells, three prices)
-Compute $\Delta G$ of ATP + H₂O → ADP + P$_\mathrm{i}$ in each cell. The third one is invented.
+Compute $\Delta G$ of ATP + H₂O → ADP + P$_\mathrm{i}$ in each cell. For the bacterium ATP and ADP were measured, and the phosphate was taken from an older work [@bennett2009]. The second row is from a table on red blood cells [@wikipediaglycolysis2026]. The third cell is invented.
 
 | Cell | ATP, mmol/L | ADP, mmol/L | P$_\mathrm{i}$, mmol/L |
 | --- | -----: | -----: | -----: |

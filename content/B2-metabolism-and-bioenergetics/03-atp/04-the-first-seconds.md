@@ -44,7 +44,7 @@ Now we can compute the first seconds. In the muscle at rest the review gives 42 
 
 $$ [\text{ADP}] = \frac{[\text{ATP}]\,[\text{creatine}]}{K'\,[\text{phosphocreatine}]} = \frac{8.2 \times 6.3}{166 \times 35.7} = 0.0087\ \text{mmol/L}. $$ {#eq:adp-free-adp}
 
-About 9 µmol/L! For each ADP that swims free there are more than 900 ATP. This is too little to be seen directly, and it is found by this very sum.
+About 9 µmol/L! For each ADP that swims free there are more than 900 ATP. This is too little to be seen directly, and it is found by this very sum. An open collection of numbers on cells has the same 9 µmol/L for a human muscle at rest [@bionumbersatp2026].
 
 The model has three rules. The work takes 3 mmol/L of phosphate groups in each second. Creatine kinase is so fast that its reaction is always at rest. And for ten seconds nothing else makes ATP.
 
