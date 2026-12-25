@@ -22,7 +22,7 @@ inputs:
     start: 0
 readout:
   - key: open
-    label: {en: "How open you see the ring", vi: "Bạn nhìn thấy vòng mở ra bao nhiêu"}
+    label: {en: "How open you see the ring", vi: "Bạn thấy vòng mở ra bao nhiêu"}
     unit: "%"
     digits: 0
   - key: marked
@@ -40,10 +40,10 @@ say:
     vi: "Hãy xoay tiếp cho đến khi bạn nhìn vào cạnh, ở độ nghiêng 0."
   large:
     en: "Four O atoms and carbon 6: here the five large groups begin. On average they are only 0.3 Å from the middle plane of the ring."
-    vi: "Bốn nguyên tử O và carbon 6: năm nhóm lớn bắt đầu ở đây. Trung bình chúng chỉ cách mặt phẳng giữa của vòng 0,3 Å."
+    vi: "Bốn nguyên tử O và carbon 6: năm nhóm lớn bắt đầu ở đây. Trung bình, chúng chỉ cách mặt phẳng giữa của vòng 0,3 Å."
   small:
     en: "These five H atoms take the upright places, some up and some down. On average they are 1.3 Å from the middle plane."
-    vi: "Năm nguyên tử H này chiếm các vị trí đứng, có cái hướng lên, có cái hướng xuống. Trung bình chúng cách mặt phẳng giữa 1,3 Å."
+    vi: "Năm nguyên tử H này chiếm các chỗ đứng thẳng, vài nguyên tử ở trên, vài nguyên tử ở dưới. Trung bình, chúng cách mặt phẳng giữa 1,3 Å."
 # By hand: a plane tilted by the angle b shows the part |sin b| of its area.
 checks:
   - in: {turn: 0, tilt: 0, mark: 0}

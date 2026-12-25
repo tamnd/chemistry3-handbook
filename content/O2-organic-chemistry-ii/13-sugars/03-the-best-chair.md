@@ -38,9 +38,9 @@ Look at the table for a moment before you go on. The left number was counted wit
 ## The odd preference {#sec:sug-odd}
 
 Now to α and β. In the α form one $\ce{OH}$ stands upright, and it is the one at carbon 1. On a ring of carbon an upright $\ce{OH}$ costs 3.6 kJ/mol (@fig:trn-a-values). What share of α would you expect from this?
-$$ x = \frac{1}{1 + e^{3.6/2.437}} = \frac{1}{1 + 4.38} = 0.19. $$
+$$ x = \frac{1}{1 + e^{\qty{3.6}{}/\qty{2.437}{}}} = \frac{1}{1 + \qty{4.38}{}} = \qty{0.19}{}. $$
 About a fifth. And the dial says 36 %, nearly twice as much. Something helps the α form, and it is worth
-$$ 3.6 - 1.36 = 2.2 \text{ kJ/mol.} $$
+$$ \qty{3.6}{} - \qty{1.36}{} = \qty{2.2}{kJ/mol}. $$
 
 ::: figure fig:sug-odd {fig=o2-13-the-odd-preference width=1}
 Three gaps between α and β, in kJ/mol. Left: what the crowd says. Right: what the dial says. The arrow between them is the help that α gets from somewhere.

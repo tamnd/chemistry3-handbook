@@ -33,10 +33,10 @@ say:
     vi: "Bên trái là sucrose, tiếp theo là glucose và fructose. Hãy tìm nguyên tử oxygen giữ hai vòng của sucrose với nhau."
   oxygen:
     en: "One oxygen atom before the cut, and two after it. Water has brought the second one, and the picture does not tell you which it is."
-    vi: "Trước khi cắt có một nguyên tử oxygen, sau khi cắt có hai. Nước đã mang nguyên tử thứ hai đến, và hình không cho biết đó là nguyên tử nào."
+    vi: "Trước khi cắt có một nguyên tử oxygen, sau khi cắt có hai. Nước đã mang nguyên tử thứ hai đến, và hình vẽ không cho biết đó là nguyên tử nào."
   doors:
     en: "Carbon 1 of glucose and carbon 2 of fructose hold two oxygen atoms each, before and after. In sucrose both are locked, and after the cut both can open."
-    vi: "Carbon 1 của glucose và carbon 2 của fructose đều giữ hai nguyên tử oxygen, cả trước và sau khi cắt. Trong sucrose cả hai bị khoá, còn sau khi cắt cả hai có thể mở."
+    vi: "Carbon 1 của glucose và carbon 2 của fructose đều giữ hai nguyên tử oxygen, cả trước và sau khi cắt. Trong sucrose, cả hai đều bị khoá, còn sau khi cắt thì cả hai đều mở được."
 # By hand from the formulas C12H22O11 and two times C6H12O6.
 checks:
   - in: {turn: 0, tilt: 0, mark: 0}

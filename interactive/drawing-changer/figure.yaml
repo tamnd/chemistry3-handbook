@@ -3,7 +3,7 @@
 # is figs/O2/o2-13-drawing-changer.py.
 inputs:
   - key: step
-    label: {en: "Drawing: 0 ladder, 1 flat ring, 2 chair, 3 skeleton", vi: "Hình vẽ: 0 thang, 1 vòng phẳng, 2 ghế, 3 khung"}
+    label: {en: "Drawing: 0 ladder, 1 flat ring, 2 chair, 3 skeleton", vi: "Hình vẽ: 0 thang, 1 vòng phẳng, 2 ghế, 3 khung hình"}
     min: 0
     max: 3
     step: 0.05
@@ -21,25 +21,25 @@ readout:
 say:
   ladder:
     en: "The ladder. The chain is open, and carbon 1 is at the top with a double bond to oxygen."
-    vi: "Hình thang. Mạch đang mở, và carbon 1 ở trên cùng, có liên kết đôi với oxygen."
+    vi: "Chiếc thang. Mạch đang hở, và carbon 1 ở trên cùng, có liên kết đôi với oxygen."
   closing:
     en: "The chain curls, so what was right goes down. The OH of carbon 5 comes round to carbon 1, and the dotted line is the bond that will form."
     vi: "Mạch cuộn lại, nên nhóm ở bên phải đi xuống dưới. Nhóm OH của carbon 5 vòng tới carbon 1, và nét chấm là liên kết sắp hình thành."
   flat:
     en: "The flat ring. Up and down are true, and the shape of the ring is not."
-    vi: "Vòng phẳng. Phía trên và phía dưới là đúng, còn hình dạng của vòng thì không đúng."
+    vi: "Vòng phẳng. Trên và dưới thì đúng, còn hình dạng của vòng thì không."
   bending:
     en: "The flat ring bends. What was up stays up, and what was down stays down."
     vi: "Vòng phẳng uốn lại. Nhóm nào ở trên vẫn ở trên, nhóm nào ở dưới vẫn ở dưới."
   chair:
     en: "The chair. Now the shape is right too, and all five groups point outward."
-    vi: "Hình ghế. Bây giờ hình dạng cũng đúng, và cả năm nhóm đều hướng ra ngoài."
+    vi: "Chiếc ghế. Bây giờ hình dạng cũng đúng, và cả năm nhóm đều hướng ra."
   spreading:
     en: "The chair spreads out into the page. Up and down will become full and broken wedges."
-    vi: "Ghế trải phẳng ra trang giấy. Trên và dưới sẽ trở thành nét nêm liền và nét nêm đứt."
+    vi: "Chiếc ghế trải ra trên trang giấy. Trên và dưới sẽ thành nét nêm liền và nét nêm đứt."
   skeleton:
     en: "The skeleton. A full wedge comes toward you, and a broken one goes away from you."
-    vi: "Hình khung. Nét nêm liền hướng về phía bạn, còn nét nêm đứt hướng ra xa bạn."
+    vi: "Khung hình. Nét nêm liền hướng về phía bạn, còn nét nêm đứt hướng ra xa bạn."
 # By hand: the C=O of the open chain has one oxygen atom, and carbon 1 of a ring has two.
 checks:
   - in: {step: 0, numbers: 1}

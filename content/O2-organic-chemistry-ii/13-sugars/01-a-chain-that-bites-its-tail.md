@@ -21,7 +21,7 @@ Glucose three times. On the spoon there are crystals. In the water rings open an
 How rare? This has been measured, and it was not easy, because there is so little of the open form. In a careful comparison of two methods both gave the same: in water about one glucose molecule in 10,000 is open [@kalaus2021]. All others are rings.
 
 One in 10,000 sounds like nothing. Put it as an energy, and you see how much the ring is worth:
-$$ \Delta G^\circ = -RT \ln 10\,300 = -2.479 \times 9.24 = -22.9 \text{ kJ/mol.} $$
+$$ \Delta G^\circ = -RT \ln 10\,300 = -\qty{2.479}{} \times \qty{9.24}{} = \qty{-22.9}{kJ/mol}. $$
 And yet the open chain matters more than any other form. Every ring that changes has to go through it. It is the door of the house, and you do not judge a door by the number of people who stand in it.
 
 Why carbon 5 and not another one? You can answer it with a paper strip. The $\ce{OH}$ of carbon 2 would make a ring of three, and that of carbon 3 a ring of four, and both are under strain. The $\ce{OH}$ of carbon 4 makes a ring of five. That works, and some sugars do it. Carbon 5 makes a ring of six, which can lie down as a chair. Carbon 6 would make a ring of seven, and that pays less. For glucose the six wins so high that the five hardly shows.
