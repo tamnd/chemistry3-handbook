@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-03-opening-two-bottles from figs/I2/i2-03-opening-two-bottles.py, function opening_two_bottles; fig:cis-opening -->
-<metadata id="m3-figure">{"name": "i2-03-opening-two-bottles", "source": "figs/I2/i2-03-opening-two-bottles.py", "function": "opening_two_bottles", "labels": ["fig:cis-opening"], "sha256": "dfe60026a4407de3129b5dcd50f8c10927ba657ec5557dead7580256b920858c", "kind": "drawing", "alt": "An old cupboard with one shelf. On it stand two sealed tubes with crystals, one green and one violet. Both have the same formula on their paper: one cobalt, two en and two chloride in the bracket, and one chloride outside. The third place is an empty outline with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-opening-two-bottles", "source": "figs/I2/i2-03-opening-two-bottles.py", "function": "opening_two_bottles", "labels": ["fig:cis-opening"], "sha256": "0f81f1768798a05af3c37359ba14c3133cdc1bf30f5537e855ce027906a3550b", "kind": "drawing", "alt": "An old cupboard with one shelf. On it stand two sealed tubes with crystals, one green and one violet. Both have the same formula on their paper: one cobalt, two en and two chloride in the bracket, and one chloride outside. The third place is an empty outline with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

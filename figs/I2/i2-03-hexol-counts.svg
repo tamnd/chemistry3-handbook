@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-03-hexol-counts from figs/I2/i2-03-hexol-counts.py, function hexol_counts; fig:cis-hexol-counts -->
-<metadata id="m3-figure">{"name": "i2-03-hexol-counts", "source": "figs/I2/i2-03-hexol-counts.py", "function": "hexol_counts", "labels": ["fig:cis-hexol-counts"], "sha256": "694209a0aba6dc1590e4cb2b4f64ad8c7ba8964bb5fa8acf72e77ce5143fccd7", "kind": "structure", "alt": "A row of little discs for each element of the ion: four cobalt, six oxygen, twelve nitrogen, forty-two hydrogen. The row of carbon is empty and says 0. Together 64 atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-hexol-counts", "source": "figs/I2/i2-03-hexol-counts.py", "function": "hexol_counts", "labels": ["fig:cis-hexol-counts"], "sha256": "3422a674813aafb01cf0ff6a8f9b479acd67a259168dfc38c11c2a4358a724a7", "kind": "structure", "alt": "A row of little discs for each element of the ion: four cobalt, six oxygen, twelve nitrogen, forty-two hydrogen. The row of carbon is empty and says 0. Together 64 atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

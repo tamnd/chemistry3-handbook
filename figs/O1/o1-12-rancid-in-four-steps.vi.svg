@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-12-rancid-in-four-steps from figs/O1/o1-12-rancid-in-four-steps.py, function rancid; fig:rad-rancid -->
-<metadata id="m3-figure">{"name": "o1-12-rancid-in-four-steps", "source": "figs/O1/o1-12-rancid-in-four-steps.py", "function": "rancid", "labels": ["fig:rad-rancid"], "sha256": "d3347a8f11cb23366c8e1859e6c4ea53007a6806a781f0c74ed0f2095c90e6e0", "kind": "mechanism", "sidecar": "56b802734ee9971e1c09e640513b800cfb9d011199efe4f0841958e2f99944b1", "alt": "Four particles in a row, joined by arrows. A chain piece with two double bonds loses a hydrogen from the carbon between them. The radical takes up oxygen at one end of its five carbons. The peroxyl radical gets a hydrogen from the next chain and is a peroxide. The weak bond between its two oxygen atoms breaks and gives two radicals."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-rancid-in-four-steps", "source": "figs/O1/o1-12-rancid-in-four-steps.py", "function": "rancid", "labels": ["fig:rad-rancid"], "sha256": "39a98db6b2c689c9b8b49bbb8773be8a79f4ba9d5b2072c2303682f1596f5abd", "kind": "mechanism", "sidecar": "56b802734ee9971e1c09e640513b800cfb9d011199efe4f0841958e2f99944b1", "alt": "Four particles in a row, joined by arrows. A chain piece with two double bonds loses a hydrogen from the carbon between them. The radical takes up oxygen at one end of its five carbons. The peroxyl radical gets a hydrogen from the next chain and is a peroxide. The weak bond between its two oxygen atoms breaks and gives two radicals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

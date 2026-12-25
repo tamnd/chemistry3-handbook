@@ -1,5 +1,5 @@
 title: "Phổ"
-budget: 42
+budget: 46
 concepts: [discrete-fourier-transform, aliasing, interferogram, window-function, smoothing]
 figures:
   - f5-07-opening-wavy-line
