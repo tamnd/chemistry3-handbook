@@ -21,7 +21,7 @@ The widths are 1, 4 and 4, and the resistances 12, 3 and 3. The start stands at 
 *Check.* The second gate counts less, but not nothing. In the first change the resistance falls by 6 of 18, a third. A third less resistance gives $3/2$ of the flow.
 :::
 
-This is the answer to the question at the start of the chapter: **B**, half as much again. The narrow gate is not the only one in the row. When it opens, the other two begin to count more.
+This is the answer to the question at the start of the chapter: answer B, half as much again. The narrow gate is not the only one in the row. When it opens, the other two begin to count more.
 
 ::: example ex:trf-never-more-than-three (A gate that is no gate)
 Make the first gate as wide as you like. How large can the flux become?

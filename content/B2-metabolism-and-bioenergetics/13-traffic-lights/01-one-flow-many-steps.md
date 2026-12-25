@@ -12,7 +12,7 @@ A living cell takes glucose in at one end and gives pyruvate or lactate off at t
 The **flux of a pathway** is the amount of substance that runs through it in a unit of time. Its sign is $J$. We count it in runs of the whole road: one run of glycolysis takes one glucose.
 :::
 
-The amounts in the middle stand nearly still. This is a [[steady-state|steady state]]: each second as much of a substance is made as is used up. Then a simple count follows. What comes out of step 2 must go into step 3. If less went in, the substance between them would pile up, and the state would not be steady. So *all steps of the row carry the same flux*. The narrow ones and the wide ones run equally fast (@fig:trf-three-gates).
+The amounts in the middle stand nearly still. This is a *steady state* (@sec:mbl-steady): each second as much of a substance is made as is used up. Then a simple count follows. What comes out of step 2 must go into step 3. If less went in, the substance between them would pile up, and the state would not be steady. So *all steps of the row carry the same flux*. The narrow ones and the wide ones run equally fast (@fig:trf-three-gates).
 
 ::: figure fig:trf-three-gates {fig=b2-13-three-gates-one-flow width=1}
 Three gates of different width in a row, seen from above. Through each of them go ten balls in a minute. The narrow gate has a large crowd in front of it. An invented picture.

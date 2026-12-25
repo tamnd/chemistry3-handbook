@@ -29,7 +29,7 @@ The large fall says that this step cannot be pushed back from behind (@sec:trf-l
 ::: misconception mis:trf-more-enzyme-more-product (More enzyme, more product in proportion)
 *"Ten times as much enzyme makes ten times as much product."*
 
-In a test tube with one enzyme this is right for a short time. In a row it is not. The gate with two thirds of the control gives 2.5 times the flux for ten times the enzyme, and a gate with one sixth gives 1.18 times (@fig:trf-ten-times). The rest of the row still stands there.
+In a test tube with one enzyme this is right for a short time. In a row it is not. The gate with two thirds of the control gives 2.5 times the flux for ten times the enzyme, and a gate with one sixth gives 1.18 times (@fig:trf-ten-times). The rest of the row still stands there (@sec:trf-control).
 
 *Better:* a coefficient below 1 means a curve that bends. The flat end is at $1/(1-C)$ times the flux in the row of gates.
 :::
@@ -37,7 +37,7 @@ In a test tube with one enzyme this is right for a short time. In a row it is no
 ::: misconception mis:trf-steady-is-rest (A steady flow is an equilibrium)
 *"The amounts do not change any more, so the reaction is at equilibrium."*
 
-Teachers and students of biochemistry named the steady state as one of five ideas without which a learner cannot go on. The authors write that "steady" does not mean "stable" [@loertscher2014]. At equilibrium each single step runs forward and back equally fast, and no work can be gained. In a steady state something flows through, and each step has a $\Delta G$ below zero. A cell at equilibrium is dead.
+Teachers and students of biochemistry named the steady state as one of five ideas without which a learner cannot go on. The authors write that "steady" does not mean "stable" [@loertscher2014]. At equilibrium each single step runs forward and back equally fast, and no work can be gained. In a steady state something flows through, and each step has a $\Delta G$ below zero. A cell at equilibrium is dead (@sec:trf-what-flows).
 
 *Better:* ask if something goes in and something comes out. If it does, the state is steady and not at rest.
 :::
