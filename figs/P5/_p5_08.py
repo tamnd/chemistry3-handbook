@@ -45,6 +45,13 @@ def width_at_half(step, sigma, change):
     return 2 * math.sqrt(2 * math.log(2)) * step * change / 2 / sigma
 
 
+def fine(x, y, n=1200):
+    """A curve of few points that is zero at both ends, with n points: the sum of the waves that fit between the points."""
+    x, y = np.asarray(x, float), np.asarray(y, float)
+    q = np.linspace(x[0], x[-1], n)
+    return q, np.sinc((q[:, None] - x[None, :]) / (x[1] - x[0])) @ y
+
+
 def morse(x, depth, middle, a):
     """A valley with an end."""
     return depth * (1 - np.exp(-a * (np.asarray(x, float) - middle))) ** 2
@@ -122,6 +129,6 @@ if __name__ == "__main__":
 
 __all__ = [
     "BACK", "FULL", "GLASS", "GREY", "JUMP", "LOST", "MARK", "MINUS", "PLUS", "RIGHT", "SHAKE", "TURN", "WRONG", "Frame", "W", "above", "atom",
-    "axes", "colours", "cross", "figure", "hill", "hook", "math", "molecule", "morse", "np", "num", "page", "photon", "say", "says", "signed",
+    "axes", "colours", "cross", "figure", "fine", "hill", "hook", "math", "molecule", "morse", "np", "num", "page", "photon", "say", "says", "signed",
     "spring", "tint", "visible", "weight", "width_at_half",
 ]

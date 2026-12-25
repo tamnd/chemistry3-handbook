@@ -33,7 +33,7 @@ def draw(c):
     assert abs(top - 3308) < 5
     c.arrow(f(AT, -900), f(AT, top), color=JUMP, width=1.7)
     c.circle(f(AT, top), 0.08, color=JUMP, width=0.5, fill=JUMP)
-    say(c, float(f(AT, 0)[0]) - 0.15, float(f(0, 500)[1]), "267 pm", pos="left", color=JUMP)
+    say(c, float(f(AT, 0)[0]) + 0.12, float(f(0, -650)[1]), "267 pm", color=JUMP)
     c.circle(f(302.5, 0), 0.07, width=0.5, fill="ink")
     say(c, float(f(302.5, 0)[0]), float(f(0, -330)[1]), "302 pm", pos="center")
     says(c, W - 0.2, 0.3, "computed")

@@ -28,9 +28,10 @@ def draw(c):
         say(c, x0 - 0.25, f(0, 0.85)[1] - 0.22, "540 nm", pos="left", color=green)
     x = x0 + (x1 - x0) / 10
     c.polygon([(x0, 5.35), (x, 5.35), (x, 8.1), (x0, 8.1)], color=GREY, width=1.0)
-    c.segment((x0, 5.35), (x0, 3.95), color=GREY, width=0.8, dash="dashed")
-    c.segment((x, 5.35), (x1, 3.95), color=GREY, width=0.8, dash="dashed")
-    say(c, 7.6, 4.4, "ten times larger", color=GREY)
+    c.segment((x0, 4.8), (x0, 3.95), color=GREY, width=0.8, dash="dashed")
+    c.segment((x, 5.35), (x, 4.8), color=GREY, width=0.8, dash="dashed")
+    c.segment((x, 4.8), (x1, 3.95), color=GREY, width=0.8, dash="dashed")
+    say(c, x0 + 0.2, 4.3, "ten times larger", color=GREY)
     say(c, x1, 4.6, "time in fs", pos="left", color="mutedtext")
     say(c, x0, 0.3, "time in fs", color="mutedtext")
     says(c, W - 0.3, 0.3, "computed from 213.3 cm⁻¹ and 540 nm")

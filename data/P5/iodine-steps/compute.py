@@ -6,7 +6,8 @@
 It needs numpy. The constants are those of K. P. Huber and G. Herzberg in the WebBook of NIST (huberherzberg2026): for the
 lowest state of I2 and for the upper state B, with the higher terms of the notes. The turning points of the swing come from
 the levels and the turning constants (the method of Rydberg, Klein and Rees). Between them runs a smooth curve, inside them a
-wall that goes with 1/R^12, and outside them a pull that fades with 1/R^5 to the measured end. A grid of distances then gives
+wall that goes with 1/R^12, and outside them a pull that fades to the measured end: with 1/R^5 for the upper valley, and for
+the lower one with the power that goes on with the same slope. A grid of distances then gives
 the states of both valleys, and their products give the weights. Nothing here is a measurement of a band.
 """
 
@@ -77,6 +78,8 @@ def valley(steps, turn, rest, top, depth, power):
     e = np.array([q[0] for q in p][::-1] + [0.0] + [q[0] for q in p])
     mid = smooth(r, e)
     wall = (e[0] - e[6]) / (r[0]**-12 - r[6]**-12)
+    if power is None:                                  # go on with the same slope
+        power = float((mid(r[-1:]) - mid(r[-1:] - 1e-3))[0]) / 1e-3 * r[-1] / (depth - e[-1])
     pull = (depth - e[-1]) * r[-1]**power
 
     def f(q):
@@ -95,7 +98,7 @@ def states(curve, r):
 
 def tables():
     ground = float(steps_low(0))
-    low = valley(steps_low, turn_low, 2.6663, 40, END - 7603.15 + ground, 5)
+    low = valley(steps_low, turn_low, 2.6663, 40, END - 7603.15 + ground, None)
     up = valley(steps_up, turn_up, 3.0247, 50, END + ground - FLOOR, 5)
     r = np.arange(2.25, 7.5, 0.012)
     dx = r[1] - r[0]

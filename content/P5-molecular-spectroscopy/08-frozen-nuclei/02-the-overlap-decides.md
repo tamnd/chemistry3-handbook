@@ -108,7 +108,7 @@ Now read the law backwards. A chemist sees a band and not a valley. One strong b
 What the electron did, what the bond does when it leaves, and what the row looks like. The examples are the ions of nitrogen, with the lengths of the tables, and weights computed for two equal springs.
 :::
 
-The table has three states of the ion $\ce{N2+}$. In each of them another electron is gone. In one the bond is 7.7 pm longer than in $\ce{N2}$, in one 1.9 pm longer, and in one 2.4 pm *shorter* [@huberherzberg2026]. Only the first has a real row. P1 used the same three lengths to ask each electron what it had done (@lab:mag-spectra). Chapter 11 of this volume will see the bands themselves.
+The table has three states of the ion $\ce{N2+}$. In each of them another electron is gone. In one the bond is 7.7 pm longer than in $\ce{N2}$, in one 1.9 pm longer, and in one 2.3 pm *shorter* [@huberherzberg2026]. Only the first has a real row. P1 used the same three lengths to ask each electron what it had done (@lab:mag-spectra). Chapter 11 of this volume will see the bands themselves.
 
 One warning goes with it. @eq:fcp-mean has the square of the shift. A row says *that* the bond changed, and by how much, but not in which direction. For this one needs something else: the step of the row, which is smaller when the bond is weaker, or the turning lines (Chapter 5).
 

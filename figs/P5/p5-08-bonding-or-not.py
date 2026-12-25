@@ -4,12 +4,12 @@ from _p5_08 import FULL, GREY, JUMP, W, figure, page, say, says, weight
 
 H = 3.05
 SIGMA = 3.195                          # pm, the width of the lowest cloud of N2 from its step and its mass
-NORMAL = 109.77
+NORMAL = 109.768
 ROWS = (("held the bond", "strongly", 117.49, 1.46), ("held the bond", "a little", 111.64, 0.086), ("pushed the atoms", "apart, a little", 107.42, 0.135))
 
 
 @figure("p5-08-bonding-or-not", size=(FULL, H), kind="drawing",
-        alt="A table with three rows. An electron that held the bond strongly: without it the bond of nitrogen is 7.7 picometres longer, and the row is long, with five bands. An electron that held the bond a little: 1.9 picometres longer, one strong band and a small one. An electron that pushed the atoms apart a little: 2.4 picometres shorter, one strong band and a small one.")
+        alt="A table with three rows. An electron that held the bond strongly: without it the bond of nitrogen is 7.7 picometres longer, and the row is long, with five bands. An electron that held the bond a little: 1.9 picometres longer, one strong band and a small one. An electron that pushed the atoms apart a little: 2.3 picometres shorter, one strong band and a small one.")
 def draw(c):
     page(c, FULL, H)
     for x, t in ((0.3, "this electron"), (4.3, "without it the bond"), (8.6, "the row")):

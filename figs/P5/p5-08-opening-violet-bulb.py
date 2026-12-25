@@ -5,7 +5,7 @@ from _p5_08 import BACK, FULL, GLASS, GREY, W, figure, np, page, say, says, tint
 from _p5_iodine import seen
 
 H = 3.05
-THICK = 9e17              # molecules in a square centimetre of the way of the light: chosen so that the green goes nearly out
+THICK = 6e17              # molecules in a square centimetre of the way of the light: chosen so that the green goes nearly out
 
 
 @figure("p5-08-opening-violet-bulb", size=(FULL, H), kind="drawing",
