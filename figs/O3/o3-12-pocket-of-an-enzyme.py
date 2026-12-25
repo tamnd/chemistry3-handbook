@@ -23,9 +23,9 @@ def pocket_of_an_enzyme(c):
     v = v / np.linalg.norm(v)
     axis = np.array([u, v, np.cross(u, v)])
     q, w = (p - middle) @ axis.T, (s - middle) @ axis.T
-    k = 4.4 / (q[:, 1].max() - q[:, 1].min())
+    k = 4.2 / (q[:, 1].max() - q[:, 1].min())
     low = q[:, 1].min()
-    place = lambda r: (3.5 + k * r[0], 1.7 + k * (r[1] - low))
+    place = lambda r: (3.85 + k * r[0], 1.8 + k * (r[1] - low))
     steps = []
     for i in range(len(q) - 1):
         a, b = q[max(i - 1, 0)], q[min(i + 2, len(q) - 1)]
