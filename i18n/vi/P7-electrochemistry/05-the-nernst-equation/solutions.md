@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:before-anybody-builds-it
 1. A giảm 118 mV cho mỗi hệ số mười: hai điện cực cùng đẩy về một phía. B tăng 30 mV: chỉ ion đồng thay đổi.
-2. C, đường nằm ngang. Hydrogen cho ra $\ce{H+}$ nào thì oxygen nhận $\ce{H+}$ ấy, nên acid triệt tiêu.
+2. C, đường nằm ngang. Mỗi $\ce{H+}$ mà hydrogen cho ra thì oxygen nhận lấy, nên acid triệt tiêu.
 3. Thay đổi $-51{,}39\times\ln1{,}01 = \qty{-0.51}{mV}$. Số này lớn gấp mười lần chỗ sai của lời dự đoán.
 4. Không. Với 0,40 hay 0,60 nm, lời dự đoán chỉ dời đi 0,15 mV. Và $a$ thuộc về một mô hình. Nó nuốt vào mình mọi thứ mà các điểm trong một chất lỏng nhẵn không có.
 :::
