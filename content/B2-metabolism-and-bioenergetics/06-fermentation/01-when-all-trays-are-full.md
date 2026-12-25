@@ -58,7 +58,7 @@ This law is a sharp tool. A friend tells you that he knows a microbe that turns 
 ::: check chk:fer-full-trays
 @fig:fer-check-trays shows four cells with their trays. None of them has oxygen.
 
-1. Which of the cells can go on, and which one is about to stop?
+1. Which cell can go on? In which order do the others stop?
 2. In cell C somebody pours in more glucose. Does this help?
 3. Cell D has lost the enzyme of the last step. Name two things that pile up.
 4. What would a cell lose if it got rid of its full trays and threw NADH out through the wall?

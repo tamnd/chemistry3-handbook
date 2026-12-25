@@ -66,11 +66,11 @@ A mole of gas fills 24.79 L at 25 °C and 1 bar. So the CO₂ fills $0.111 \time
 This is a limit and no forecast. Living yeast builds a part of the sugar into new cells, and it makes a little of other things, such as glycerol. So the gas stays under the limit. @lab:fer-four-cups uses this number as a ceiling, and it is why the cups have no lid.
 
 ::: check chk:fer-alcohol-books
-A fermentation makes glycerol, $\ce{C3H8O3}$, beside the ethanol. @fig:fer-check-books has its books with three empty fields.
+A fermentation makes glycerol, $\ce{C3H8O3}$, beside the ethanol. @fig:fer-check-books has the books of one such glucose, with three empty fields.
 
 1. Fill in the fields.
-2. How many trays does it take to make one glycerol from half a glucose, and does this load a tray or empty one?
-3. The yeast makes one ethanal for each glycerol and has no tray left to empty onto it. Why not?
+2. Half a glucose becomes glycerol. Does this load a tray or empty one?
+3. The yeast has one ethanal for each glycerol, and no loaded tray is left for it. Why not?
 4. Why does yeast make some glycerol when it builds new cells, which load trays?
 :::
 
