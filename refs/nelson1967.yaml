@@ -12,3 +12,4 @@ note: Table 1 has one selected value for each molecule, in debye, with a letter 
 uses:
   F7/03: "The dipole moments of the molecules in the chapter."
   P5/02: "The dipole moments of the molecules in the check with ten molecules."
+  P5/04: "The dipoles of CO and HCl at rest."

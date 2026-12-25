@@ -9,3 +9,4 @@ open: true
 note: "GHS classification: H314 causes severe skin burns and eye damage, H331 toxic if inhaled."
 uses:
   P5/02: "Hydrogen chloride is toxic to breathe and burns skin and eyes, at its first mention."
+  P5/04: "Hydrogen chloride burns skin, eyes and lungs, and it is toxic to breathe."
