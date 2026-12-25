@@ -1,0 +1,14 @@
+key: flory1936
+type: article
+authors: [Paul J. Flory]
+title: "Molecular Size Distribution in Linear Condensation Polymers"
+journal: Journal of the American Chemical Society
+volume: 58
+number: 10
+pages: 1877-1885
+year: 1936
+doi: 10.1021/ja01301a016
+open: false
+note: Only the title was read, in the list of references of the Wikipedia page on the distribution, on 2026-12-25.
+uses:
+  M1/05: "The title only, in the history of the distribution."

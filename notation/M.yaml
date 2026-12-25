@@ -131,6 +131,30 @@ symbols:
     concept: carothers-equation
     volume: M1/04-joining-by-steps
     local: false
+  - latex: N_0
+    macro: ""
+    meaning: "number of molecules at the start, before the first link"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: N'
+    macro: ""
+    meaning: "number of guests with one end, counted beside the units"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "water that is left, in molecules for each unit; w_x with an index is a mass share"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
+  - latex: k
+    macro: ""
+    meaning: "rate constant of the joining of two ends; the later chapters give each step its own index"
+    concept: ""
+    volume: M1/04-joining-by-steps
+    local: true
   - latex: f
     macro: ""
     meaning: "number of arms of a unit that can join"
@@ -275,3 +299,21 @@ symbols:
     concept: semicrystalline-polymer
     volume: M1/13-hard-soft-and-stretchy
     local: false
+  - latex: N_{>x}
+    macro: ""
+    meaning: "share of the chains that are longer than x units"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: w_{>x}
+    macro: ""
+    meaning: "share of the mass that sits in chains longer than x units"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "side of the square whose area is the sum of the walk from one unit"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true

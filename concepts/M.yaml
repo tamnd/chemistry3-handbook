@@ -51,7 +51,7 @@
     vi: khối lượng mol trung bình số
   forms:
     en: [number-average molar masses, number average]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass, amount-of-substance]
 - id: mass-average-molar-mass
   term:
@@ -59,7 +59,7 @@
     vi: khối lượng mol trung bình khối
   forms:
     en: [mass-average molar masses, mass average, weight-average molar mass]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [number-average-molar-mass]
 - id: dispersity
   term:
@@ -67,7 +67,7 @@
     vi: độ đa phân tán
   forms:
     en: [dispersities]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass]
 - id: size-exclusion-chromatography
   term:
@@ -75,13 +75,13 @@
     vi: sắc kí loại trừ theo kích thước
   forms:
     en: [gel permeation chromatography]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/03-sorted-by-size
   prerequisites: [chromatography, number-average-molar-mass]
 - id: step-growth-polymerization
   term:
     en: step-growth polymerization
     vi: sự polymer hoá từng bước
-  home: M1/04-joining-by-steps
+  home: M1/04-joining-by-steps/01-count-the-molecules
   prerequisites: [polymer, monomer]
 - id: carothers-equation
   term:
@@ -89,7 +89,7 @@
     vi: phương trình Carothers
   forms:
     en: [equation of Carothers]
-  home: M1/04-joining-by-steps
+  home: M1/04-joining-by-steps/01-count-the-molecules
   prerequisites: [step-growth-polymerization, number-average-molar-mass]
 - id: flory-distribution
   term:
@@ -97,7 +97,7 @@
     vi: phân bố Flory
   forms:
     en: [Flory distributions, distribution of Flory]
-  home: M1/05-the-flory-distribution
+  home: M1/05-the-flory-distribution/03-the-same-in-grams
   prerequisites: [carothers-equation, dispersity]
 - id: functionality
   term:
