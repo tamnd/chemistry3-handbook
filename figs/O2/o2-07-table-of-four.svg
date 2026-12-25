@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o2-07-table-of-four from figs/O2/o2-07-table-of-four.py, function four; fig:ald-four -->
-<metadata id="m3-figure">{"name": "o2-07-table-of-four", "source": "figs/O2/o2-07-table-of-four.py", "function": "four", "labels": ["fig:ald-four"], "sha256": "d4a5500d68c42852ae3ae9dfd6587dfd148eb57f292fec16a692bab1ae0425e5", "kind": "structure", "alt": "A table with two rows for the giver and two columns for the taker, each with ethanal and propanal. The four fields hold 3-hydroxybutanal with 4 carbon atoms, 3-hydroxypentanal with 5, 3-hydroxy-2-methylbutanal with 5, and 3-hydroxy-2-methylpentanal with 6. When propanal gives, the product has a methyl branch."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-table-of-four", "source": "figs/O2/o2-07-table-of-four.py", "function": "four", "labels": ["fig:ald-four"], "sha256": "e43196be7ab1e8a574b0b2bef41d4c03e1feaa6e0878387a7c49cd1ac51a79af", "kind": "structure", "alt": "A table with two rows for the giver and two columns for the taker, each with ethanal and propanal. The four fields hold 3-hydroxybutanal with 4 carbon atoms, 3-hydroxypentanal with 5, 3-hydroxy-2-methylbutanal with 5, and 3-hydroxy-2-methylpentanal with 6. When propanal gives, the product has a methyl branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

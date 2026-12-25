@@ -1,0 +1,14 @@
+# Second act of the ring of six: the enolate at the end of the chain attacks the C=O of the old ring (move E).
+# Evidence: the general article on the Robinson annulation (en.wikipedia.org/wiki/Robinson_annulation), read. Arrows only: this record has no conditions.
+id: ring-act-two-close
+name: the chain closes a ring of six
+states:
+  - smiles: "[C:1]1(=[O:11])[CH:2]([CH2:7][CH2:8][CH2:9][CH2:10]1)[CH2:3][CH2:4][C:5]([O-:15])=[CH2:6]"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.0, -1.55], 3: [0.866, 1.05], 4: [1.85, 0.95], 5: [2.35, 0.05], 15: [3.35, 0.05], 6: [1.75, -0.85]}
+    arrows:
+      - {from: 15, to: 5-15}
+      - {from: 5-6, to: 1-6}
+      - {from: 1-11, to: 11}
+    then: "<=>"
+  - smiles: "[C:1]12([O-:11])[CH:2]([CH2:7][CH2:8][CH2:9][CH2:10]1)[CH2:3][CH2:4][C:5](=[O:15])[CH2:6]2"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.0, -1.5], 3: [0.866, 1], 4: [1.732, 0.5], 5: [1.732, -0.5], 15: [2.598, -1], 6: [0.866, -1]}

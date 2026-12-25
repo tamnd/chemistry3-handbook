@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-07-lab-wheel-strips from figs/F5/f5-07-problems.py, function wheel; fig:fou-lab-strips -->
-<metadata id="m3-figure">{"name": "f5-07-lab-wheel-strips", "source": "figs/F5/f5-07-problems.py", "function": "wheel", "labels": ["fig:fou-lab-strips"], "sha256": "2245fc341f4267be0d861e8807fe8eaf81b7c5e1c124f400485288f99d1222fc", "kind": "drawing", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Left, a paper wheel with one red spoke lies on its road. Eight places are marked round it, 0 at the top and then with the clock to 7. The spoke points to 3. Right, strip A with eight small circles, numbered 0 to 7. In 0 to 3 the spoke is drawn, each time one place further on. The other four are empty."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-lab-wheel-strips", "source": "figs/F5/f5-07-problems.py", "function": "wheel", "labels": ["fig:fou-lab-strips"], "sha256": "a2ed4d9838d8d8888bae88efdb09dd084bba7556ff72a38ceef9a851c63bc231", "kind": "drawing", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Left, a paper wheel with one red spoke lies on its road. Eight places are marked round it, 0 at the top and then with the clock to 7. The spoke points to 3. Right, strip A with eight small circles, numbered 0 to 7. In 0 to 3 the spoke is drawn, each time one place further on. The other four are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

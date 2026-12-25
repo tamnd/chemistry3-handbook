@@ -1,0 +1,15 @@
+key: mcarthur2001
+type: article
+authors: [J. M. McArthur, P. Ravenscroft, S. Safiulla, M. F. Thirlwall]
+title: "Arsenic in groundwater: Testing pollution mechanisms for sedimentary aquifers in Bangladesh"
+journal: "Water Resources Research"
+volume: 37
+number: 1
+year: 2001
+pages: "109-117"
+doi: 10.1029/2000WR900270
+accessed: 2026-12-24
+open: true
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "Microbes reduce the iron oxide of the ground, and it lets go of the arsenic."
