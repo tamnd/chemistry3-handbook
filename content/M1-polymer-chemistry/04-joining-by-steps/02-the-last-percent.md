@@ -65,7 +65,7 @@ $$ \frac{1}{c} = \frac{1}{c_0} + kt. $$
 $$ X_\mathrm{n} = \frac{c_0}{c} = 1 + kc_0t. $$ {#eq:stg-line}
 :::
 
-Is this good or bad news? The length grows by the same amount in each hour. It does not slow down. But the *links* form more and more slowly, because each new unit of the mean needs fewer links than the one before.
+Is this good or bad news? The length grows by the same amount in each hour. It does not slow down. But the *links* form more and more slowly, because few ends are left. The line stays straight all the same, because each new unit of the mean needs fewer links than the one before.
 
 ::: figure fig:stg-length-is-a-line-in-time {fig=m1-04-length-is-a-line-in-time width=1}
 One reaction, drawn in two ways. The conversion rises fast and then creeps. The mean length is a straight line. The time is counted in units of the time that the first half needs. Computed.

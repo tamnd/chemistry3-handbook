@@ -30,7 +30,7 @@ John Rex Whinfield and James Tennant Dickson patented another polyester in 1941.
 The repeat unit of PET between two brackets, and the two monomers that it comes from: terephthalic acid and ethane-1,2-diol. One repeat unit holds two units.
 :::
 
-The way to PET breaks a rule of this chapter, or so it seems. Many plants do *not* start with equal ends. They start with much more diol than acid [@wikipediapolyester2026]. By @eq:stg-longest the chains should stay short for ever.
+The way to PET breaks a rule of this chapter, or so it seems. One way to it does *not* start with equal ends. It takes the methyl ester of the acid and an excess of the diol [@wikipediapolyester2026]. By @eq:stg-longest the chains should stay short for ever.
 
 They do not, because the diol can leave. Look at two chains that both end with the diol. Their ends are alcohols, and two alcohols make no ester. But one of them can take the place of the diol at the end of the other chain. The two chains become one, and a molecule of ethane-1,2-diol goes away (@fig:stg-two-diol-ends).
 
@@ -50,7 +50,7 @@ A group in Greece and Tunisia followed this for a new polyester. Its acid can be
 The number average of PEF, against the time in the hot solid. Measured by the viscosity of a solution; the lines only join the dots. Data: [@kasmi2017], one of three catalysts.
 :::
 
-The hotter samples grow faster, as you expect. Are the lines straight, as @eq:stg-line wants? No, they bend. At 205 °C the first hour brings 35 units, and later one hour brings 7 to 13. The authors say why: some ends in the solid sit where no partner can reach them [@kasmi2017]. The model of this chapter lets all ends meet.
+The hotter samples grow faster, as you expect. Are the lines straight, as @eq:stg-line wants? No, they bend. At 205 °C the first hour brings 35 units and the second one 21. After that one hour brings 7 to 13. The authors say why: some ends in the solid sit where no partner can reach them [@kasmi2017]. The model of this chapter lets all ends meet.
 
 ::: example ex:stg-solid-growth (From a molar mass to the ends)
 At 205 °C the number average grew from 5152 to 13,103 g/mol in five hours. The repeat unit of PEF has 182.13 g/mol. What does this mean in ends?

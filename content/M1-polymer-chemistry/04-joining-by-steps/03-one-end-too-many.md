@@ -68,7 +68,7 @@ The rule tells a chemist where to work. If the first part is the large one, she 
 Mean length against the free ends of the scarce sort, for five balances. Each curve follows the straight line for a while and then stays below its own ceiling. Computed.
 :::
 
-In @fig:stg-price-of-a-slip you see where a slip begins to hurt: when the free ends are about as few as the ends too many.
+In @fig:stg-price-of-a-slip you see where a slip begins to hurt: when the free share of the scarce ends falls to half of the share of ends too many.
 
 ## A salt that counts {#sec:stg-salt}
 

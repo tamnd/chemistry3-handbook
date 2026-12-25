@@ -53,6 +53,6 @@ def two(c):
     for x, y in hills(chains):
         if x < 300:
             c.circle(f(x, y), 0.06, fill=THREE, color=None)
-    words(c, *f(110, 3.4), "start: 30 and 90 units", pos="right", colour=GREY)
-    words(c, *f(110, 2.85), "one exchange for two chains", pos="right", colour=TWO)
-    words(c, *f(110, 2.3), "dots: eight for each chain; line: the law", pos="right", colour=ONE)
+    words(c, *f(110, 4.5), "start: 30 and 90 units", pos="right", colour=GREY)
+    words(c, *f(110, 3.5), "one exchange for two chains", pos="right", colour=TWO)
+    words(c, *f(110, 2.5), "dots: eight for each chain; line: the law", pos="right", colour=ONE)

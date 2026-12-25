@@ -49,7 +49,7 @@ In a closed vessel the mean length of a polyamide stops at 12 units. What is $K$
 :::
 
 ::: exercise exr:stg-name-the-moves {level=2 kind=derivation}
-**Name the moves.** Look at @fig:stg-two-diol-ends. A base has taken a proton from the alcohol end of the left chain, and this end now attacks. Use the words of Volume O2, Chapter 5: which move comes first, and at which atom? Which move comes second, and what leaves? Draw the two steps with arrows, and write R for the rest of each chain. What else could leave in the second step? What would you see then?
+**Name the moves.** Look at @fig:stg-two-diol-ends. A base has taken a proton from the alcohol end of the right chain, and this end now attacks. Use the words of Volume O2, Chapter 5: which move comes first, and at which atom? Which move comes second, and what leaves? Draw the two steps with arrows, and write R for the rest of each chain. What else could leave in the second step? What would you see then?
 :::
 
 ::: exercise exr:stg-twice-the-time {level=2 kind=computation}

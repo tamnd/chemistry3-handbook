@@ -22,7 +22,7 @@ $$ S = \frac{1}{1-p}. $$ {#eq:flr-side}
 $$ 1 + 2p + 3p^2 + \dots = S^2 = \frac{1}{(1-p)^2}. $$ {#eq:flr-square}
 :::
 
-Multiply @eq:flr-square by $(1-p)^2$, and the shares of the mass add up to 1. Multiply it by $1-p$ only, and you have the mean number of units in a chain, each length times its share: $X_\mathrm{n} = 1/(1-p)$. This is the Carothers equation (@eq:stg-carothers). In Chapter 4 it came from counting links. Now it comes from chance, and the two agree.
+Multiply @eq:flr-square by $(1-p)^2$, and the shares of the mass add up to 1. Multiply it by $1-p$ only, and you have the mean number of units in a chain, each length times its share: $X_\mathrm{n} = 1/(1-p)$. This is the Carothers equation @eq:stg-carothers. In Chapter 4 it came from counting links. Now it comes from chance, and the two agree.
 
 ## Stand on a unit {#sec:flr-stand-on-a-unit}
 

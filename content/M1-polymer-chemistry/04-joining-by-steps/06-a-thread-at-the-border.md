@@ -8,7 +8,7 @@ This is a page to read. It tells you what one sees and what it shows. The workin
 
 ::: lab lab:stg-thread-at-the-border (A thread at the border) {kind=supervised data=M1/polyester-in-the-solid materials=none}
 
-**What it shows.** Two liquids that do not mix lie one on the other. At the border between them a skin of nylon forms, and it can be drawn out as a thread. Paul Morgan and Stephanie Kwolek described it for teachers in 1959 [@wikipedianylonrope2026].
+**What it shows.** Two liquids that do not mix lie one on the other. At the border between them a skin of nylon forms, and it can be drawn out as a thread. Stephanie Kwolek won an award for a paper on it in 1959 [@wikipediakwolek2026].
 
 **Who may do it.** A trained person with a written procedure of the laboratory, with gloves, goggles and a coat, in a hood. The class watches from a distance. Nobody does it at home.
 

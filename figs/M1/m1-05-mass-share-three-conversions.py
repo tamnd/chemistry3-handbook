@@ -14,5 +14,5 @@ def hills(c):
         c.path([f(x, 100 * share(p, x)) for x in range(1, 501)], color=colour, width=1.8, dash=dash)
         dot(c, f(top, 100 * share(p, top)), colour=colour, r=0.09)
     words(c, *f(18, 3.75), r"90 \%, top at 10 units", pos="right", colour=CASES[0][1])
-    words(c, *f(62, 0.98), r"98 \%, top at 50 units", pos="right", colour=CASES[1][1])
+    words(c, *f(62, 1.28), r"98 \%, top at 50 units", pos="right", colour=CASES[1][1])
     words(c, *f(215, 0.48), r"99.5 \%, top at 200 units", pos="right", colour=CASES[2][1])

@@ -36,7 +36,7 @@ def mondays(c):
     level = 0.8
     a = next(v for v, y in ((34.6 + k / 1000, height(34.6 + k / 1000)) for k in range(1001)) if y >= level)
     c.segment((h.x(a), h.y(level)), (h.x(a + LATE), h.y(level)), color=GREY, width=1.4)
-    say(c, h.x(a + LATE) + 0.12, h.y(level) - 0.3, "0.2 counts", pos="right", color=GREY)
+    say(c, h.x(a) - 0.1, h.y(level) + 0.3, "0.2 counts", pos="left", color=GREY)
     for y, ink, dash, words in ((1.75, NUM, "solid", "a year of Mondays"), (1.2, MASS, "dashed", "this Monday")):
         c.segment((10.0, y), (10.7, y), color=ink, width=1.8, dash=dash)
         say(c, 10.85, y, words, pos="right", color=ink)
