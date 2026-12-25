@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure b1-10-sixteen-relatives from figs/B1/b1-10-sixteen-relatives.py, function f; fig:swe-sixteen -->
-<metadata id="m3-figure">{"name": "b1-10-sixteen-relatives", "source": "figs/B1/b1-10-sixteen-relatives.py", "function": "f", "labels": ["fig:swe-sixteen"], "sha256": "15f0bfb8916d9f98c26b75764cd490a7b9e394a569032158780c94ddae5a8f9b", "kind": "graph", "alt": "A tree with three forks, for carbon 2, 3 and 4. At each fork the OH group goes left or right. Eight ends from left to right with the number of groups that differ from glucose: talose 2, mannose 1, idose 3, altrose 2, galactose 1, glucose 0, gulose 2, allose 1. The way to glucose is right, left, right, and it is thick."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-sixteen-relatives", "source": "figs/B1/b1-10-sixteen-relatives.py", "function": "f", "labels": ["fig:swe-sixteen"], "sha256": "2bc15c6ed4ae5678456237c35c94442913adba68d498d86531ca2dc044449ea9", "kind": "graph", "alt": "A tree with three forks, for carbon 2, 3 and 4. At each fork the OH group goes left or right. Eight ends from left to right with the number of groups that differ from glucose: talose 2, mannose 1, idose 3, altrose 2, galactose 1, glucose 0, gulose 2, allose 1. The way to glucose is right, left, right, and it is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

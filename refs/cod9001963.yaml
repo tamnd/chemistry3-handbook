@@ -1,0 +1,11 @@
+key: cod9001963
+type: web
+title: "Crystallography Open Database, entry 9001963: hausmannite, Mn3O4"
+publisher: Crystallography Open Database
+year: 1998
+url: https://www.crystallography.net/cod/9001963.html
+accessed: 2026-12-24
+open: true
+note: "I 41/a m d, a = 576.91 and c = 946.05 pm, a natural crystal at room temperature. From V. Baron and others, American Mineralogist 83, 1998, pages 786 to 793."
+uses:
+  I2/07: "Four oxygen at 204.4 pm from manganese(II), and four at 193.2 with two at 228.4 pm from manganese(III), computed from the cell."

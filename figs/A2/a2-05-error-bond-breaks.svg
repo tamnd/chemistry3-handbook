@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a2-05-error-bond-breaks from figs/A2/a2-05-error-bond-breaks.py, function breaks; fig:ifr-error-bond-breaks -->
-<metadata id="m3-figure">{"name": "a2-05-error-bond-breaks", "source": "figs/A2/a2-05-error-bond-breaks.py", "function": "breaks", "labels": ["fig:ifr-error-bond-breaks"], "sha256": "732c61a1f3cf463a02468d371f8a3edd5862eab73440f093a573220c807d2428", "kind": "energy-profile", "alt": "Left, crossed out: a valley with a flat edge, and a wavy arrow that lifts a pair of atoms from the floor over the edge, where they part. Right, two bars on one scale: the packet with 20.5, nearly too low to see, and the bond with 804 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-error-bond-breaks", "source": "figs/A2/a2-05-error-bond-breaks.py", "function": "breaks", "labels": ["fig:ifr-error-bond-breaks"], "sha256": "09e6a6f9edd98d3e65ec2ec8ef662516520012142ef450ea92f1c10316368e1b", "kind": "energy-profile", "alt": "Left, crossed out: a valley with a flat edge, and a wavy arrow that lifts a pair of atoms from the floor over the edge, where they part. Right, two bars on one scale: the packet with 20.5, nearly too low to see, and the bond with 804 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1400,13 +1400,13 @@
     vi: hằng số quay
   forms:
     en: [rotational constants]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/01-a-comb-of-lines
   prerequisites: [rigid-rotor, term-value]
 - id: centrifugal-distortion
   term:
     en: centrifugal distortion
     vi: sự biến dạng li tâm
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/05-a-field-splits-the-line
   prerequisites: [rotational-constant]
 - id: symmetric-top
   term:
@@ -1414,7 +1414,7 @@
     vi: con quay đối xứng
   forms:
     en: [symmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [rotational-constant]
 - id: asymmetric-top
   term:
@@ -1422,7 +1422,7 @@
     vi: con quay bất đối xứng
   forms:
     en: [asymmetric tops]
-  home: P5/03-the-spinning-stick
+  home: P5/03-the-spinning-stick/04-balls-sticks-and-crooked-ones
   prerequisites: [symmetric-top]
 - id: overtone
   term:
@@ -1834,7 +1834,7 @@
     vi: thăng giáng
   forms:
     en: [fluctuations]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/01-fifty-looks
   prerequisites: [standard-deviation, boltzmann-distribution]
 - id: ideal-chain
   term:
@@ -1842,25 +1842,25 @@
     vi: chuỗi lí tưởng
   forms:
     en: [ideal chains]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/03-a-chain-of-links
   prerequisites: [microstate]
 - id: jarzynski-equality
   term:
     en: Jarzynski equality
     vi: đẳng thức Jarzynski
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/04-work-that-differs
   prerequisites: [fluctuation, helmholtz-energy]
 - id: ising-model
   term:
     en: Ising model
     vi: mô hình Ising
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/01-four-squares-in-a-ring
   prerequisites: [boltzmann-factor, partition-function]
 - id: lattice-gas
   term:
     en: lattice gas
     vi: khí mạng
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [ising-model]
 - id: order-parameter
   term:
@@ -1868,7 +1868,7 @@
     vi: tham số trật tự
   forms:
     en: [order parameters]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/03-a-change-at-one-temperature
   prerequisites: [ising-model, critical-point]
 - id: mean-field
   term:
@@ -1876,13 +1876,13 @@
     vi: trường trung bình
   forms:
     en: [mean fields]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/05-the-average-neighbour
   prerequisites: [ising-model]
 - id: cooperativity
   term:
     en: cooperativity
     vi: tính hợp tác
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [lattice-gas]
 
 - id: overpotential

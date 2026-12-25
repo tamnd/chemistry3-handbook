@@ -1,0 +1,70 @@
+# F7, chapter 14. Phosphorus pentafluoride, two turns, and the places of the atoms at the start. The still picture is figs/F7/f7-14-two-places-in-pf5.py.
+# The checks: the turns are matrices in Python, and the number is the distance of the worst atom from the nearest place.
+uses: space
+inputs:
+  - key: spin
+    label: {en: "Turn about the upright axis, degrees", vi: "Quay quanh trục đứng, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: fold
+    label: {en: "Before it: turn about the bond to atom 3, degrees", vi: "Trước đó: quay quanh liên kết tới nguyên tử 3, độ"}
+    min: 0
+    max: 360
+    step: 30
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: gap
+    label: {en: "Worst atom from the nearest place, Å", vi: "Nguyên tử tệ nhất cách chỗ gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The molecule at the start. Broken circles mark the five places. Turn it, and look for turns that fit."
+    vi: "Phân tử lúc đầu. Các vòng tròn nét đứt đánh dấu năm chỗ. Hãy quay nó và tìm những phép quay khớp."
+  round:
+    en: "It fits. The three blue atoms have changed places among themselves, and 1 and 2 stayed."
+    vi: "Khớp rồi. Ba nguyên tử xanh đã đổi chỗ cho nhau, còn 1 và 2 ở yên."
+  over:
+    en: "It fits. 1 and 2 have changed places, and the blue atoms are in blue places. No turn that fits brings an orange atom to a blue place."
+    vi: "Khớp rồi. 1 và 2 đã đổi chỗ, và các nguyên tử xanh ở chỗ xanh. Không phép quay khớp nào đưa một nguyên tử cam đến chỗ xanh."
+  wrong:
+    en: "Not every atom lies on a place. This turn is no move."
+    vi: "Không phải mọi nguyên tử đều nằm ở một chỗ. Phép quay này không phải là một phép dời."
+checks:
+  - in: {spin: 0, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
+  - in: {spin: 120, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: round}
+  - in: {spin: 90, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0.794056830375, say: wrong}
+  - in: {spin: 240, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: round}
+  - in: {spin: 0, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}
+  - in: {spin: 120, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}
+  - in: {spin: 60, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 1.534, say: wrong}
+  - in: {spin: 30, fold: 90, turn: 24, tilt: 16}
+    out: {gap: 1.55594569314, say: wrong}
+  - in: {spin: 0, fold: 90, turn: 24, tilt: 16}
+    out: {gap: 0.806256605862, say: wrong}
+  - in: {spin: 300, fold: 0, turn: 24, tilt: 16}
+    out: {gap: 1.534, say: wrong}
+  - in: {spin: 360, fold: 360, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
+  - in: {spin: 240, fold: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: over}

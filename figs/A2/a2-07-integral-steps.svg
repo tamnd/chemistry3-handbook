@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure a2-07-integral-steps from figs/A2/a2-07-integral-steps.py, function steps; fig:shi-integral-steps -->
-<metadata id="m3-figure">{"name": "a2-07-integral-steps", "source": "figs/A2/a2-07-integral-steps.py", "function": "steps", "labels": ["fig:shi-integral-steps"], "sha256": "ecb80880ecda1176236968471503be3ec3b5616794c97c9c954de441f4cf5e3a", "kind": "spectrum", "alt": "The measured spectrum of ethyl heptanoate from 4.6 to 0.4 ppm with five signals. A second curve runs above it and climbs at each signal, from the left by 1.9, 2.1, 2.2, 9.2 and 3.0."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-integral-steps", "source": "figs/A2/a2-07-integral-steps.py", "function": "steps", "labels": ["fig:shi-integral-steps"], "sha256": "fb8de45aa51bf78f1eae044ba50c6533168241a4ad0df25faa9a648005c1fbcc", "kind": "spectrum", "alt": "The measured spectrum of ethyl heptanoate from 4.6 to 0.4 ppm with five signals. A second curve runs above it and climbs at each signal, from the left by 1.9, 2.1, 2.2, 9.2 and 3.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
