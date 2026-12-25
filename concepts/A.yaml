@@ -814,7 +814,7 @@
     vi: sắc kí khí
   forms:
     en: [gas chromatograph, gas chromatographs]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/04-gas-or-liquid
   prerequisites: [chromatography, mobile-phase]
 - id: liquid-chromatography
   term:
@@ -822,7 +822,7 @@
     vi: sắc kí lỏng
   forms:
     en: [liquid chromatograph, liquid chromatographs]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/04-gas-or-liquid
   prerequisites: [chromatography, mobile-phase]
 - id: retention-time
   term:
@@ -830,7 +830,7 @@
     vi: thời gian lưu
   forms:
     en: [retention times]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/01-a-tube-and-a-clock
   prerequisites: [chromatography]
 - id: theoretical-plate
   term:
@@ -838,7 +838,7 @@
     vi: đĩa lí thuyết
   forms:
     en: [theoretical plates]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/02-why-peaks-get-wide
   prerequisites: [partition-coefficient, retention-time]
 - id: plate-number
   term:
@@ -846,13 +846,13 @@
     vi: số đĩa
   forms:
     en: [plate numbers]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/02-why-peaks-get-wide
   prerequisites: [theoretical-plate]
 - id: peak-resolution
   term:
     en: resolution of two peaks
     vi: độ phân giải của hai pic
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/03-three-ways-to-a-gap
   prerequisites: [retention-time]
 - id: mass-spectrometer
   term:
