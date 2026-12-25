@@ -19,7 +19,7 @@ def way(c):
             words(c, x + 1.05, 5.55, "cold", colour=WATER)
             words(c, x + 5.3, 5.05, "warm", colour=ENERGY)
         else:
-            words(c, x + 3.25, 4.9, ["it stays", "inside"], colour=ENERGY)
+            words(c, x + 3.25, 4.9, ["it stays{}", "inside"], colour=ENERGY)
         at = plot(c, (x + 1.0, 0.95, x + 5.8, 3.2), (0, 10), (0, 10), (), (), "", "temperature")
         words(c, x + 3.4, 0.55, "time", colour="mutedtext")
         poly(c, at, ((0, 3), (10, 3)) if k == 0 else ((0, 3), (10, 9.5)), ENERGY, 2.2)

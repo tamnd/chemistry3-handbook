@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-03-bend-or-break from figs/S1/s1-03-bend-or-break.py, function bend_or_break; fig:fee-bend-or-break -->
-<metadata id="m3-figure">{"name": "s1-03-bend-or-break", "source": "figs/S1/s1-03-bend-or-break.py", "function": "bend_or_break", "labels": ["fig:fee-bend-or-break"], "sha256": "18ad8b56b6c150aa355da0c600b2dcb45991ca461d0a34fc55ca460e8fb0149c", "kind": "drawing", "alt": "Three cards. Two hands bend a paper card to an arch. Two hands hold a wooden spoon at its ends, and it stays straight. Two hands hold a biscuit that has broken into two pieces, and crumbs fall."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-bend-or-break", "source": "figs/S1/s1-03-bend-or-break.py", "function": "bend_or_break", "labels": ["fig:fee-bend-or-break"], "sha256": "dfcb7e9fdc012af142e58fb3362e6a70c7a481445788187438cbdabafb2605d4", "kind": "drawing", "alt": "Three cards. Two hands bend a paper card to an arch. Two hands hold a wooden spoon at its ends, and it stays straight. Two hands hold a biscuit that has broken into two pieces, and crumbs fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

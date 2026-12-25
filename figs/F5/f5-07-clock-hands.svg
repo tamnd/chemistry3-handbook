@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-07-clock-hands from figs/F5/f5-07-eight.py, function clock; fig:fou-clock -->
-<metadata id="m3-figure">{"name": "f5-07-clock-hands", "source": "figs/F5/f5-07-eight.py", "function": "clock", "labels": ["fig:fou-clock"], "sha256": "5704db191250f7f6c4dfbe5a3376d36e21a151189df622cb46b480f9b75d9e1d", "kind": "drawing", "alt": "Left: eight arrows end to end for the question one turn. They go to the right with small steps up and down and reach 4. Right: the arrows for two turns make a flat rectangle and lead back to the start."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-clock-hands", "source": "figs/F5/f5-07-eight.py", "function": "clock", "labels": ["fig:fou-clock"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "drawing", "alt": "Left: eight arrows end to end for the question one turn. They go to the right with small steps up and down and reach 4. Right: the arrows for two turns make a flat rectangle and lead back to the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

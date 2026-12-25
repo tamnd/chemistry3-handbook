@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-07-cut-the-enone from figs/O2/o2-07-cut-the-enone.py, function draw; fig:ald-cut-enone -->
-<metadata id="m3-figure">{"name": "o2-07-cut-the-enone", "source": "figs/O2/o2-07-cut-the-enone.py", "function": "draw", "labels": ["fig:ald-cut-enone"], "sha256": "1a77353fc81c417822d7cc83ffed213c4e4a2468791a422836fd21b6dd66b440", "kind": "structure", "alt": "Left, 2-methylpent-2-enal with the letters alpha and beta at the two ends of its C=C; a dashed line cuts this double bond. Right of an open double arrow stand propanal in blue, the taker, whose C=O carbon was beta, and propanal in orange, the giver."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-cut-the-enone", "source": "figs/O2/o2-07-cut-the-enone.py", "function": "draw", "labels": ["fig:ald-cut-enone"], "sha256": "bafaf447409cb9de8fe1267f960d3474a75a69e40ee2ecb7415c99edf75c15de", "kind": "structure", "alt": "Left, 2-methylpent-2-enal with the letters alpha and beta at the two ends of its C=C; a dashed line cuts this double bond. Right of an open double arrow stand propanal in blue, the taker, whose C=O carbon was beta, and propanal in orange, the giver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

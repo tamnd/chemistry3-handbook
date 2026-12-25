@@ -1,0 +1,11 @@
+key: pdb101resolution2026
+type: web
+title: "Guide to Understanding PDB Data: Crystallographic Structure Factors and Electron Density, Resolution, and R-value"
+publisher: "PDB-101, RCSB Protein Data Bank"
+year: 2026
+url: "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/crystallographic-structure-factors-and-electron-density-resolution-and-r-value"
+accessed: 2026-12-25
+open: true
+note: "At 1 angstrom every atom is easy to see. At 3 angstroms or more the map shows the path of the chain, and the places of the atoms must be inferred. The page on missing coordinates of the same guide says that hydrogen atoms and loose parts are often missing."
+uses:
+  B1/13: "What the resolution means, and where to read on."

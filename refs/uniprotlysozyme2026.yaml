@@ -9,3 +9,4 @@ open: true
 note: "Entry version 253. The chain is the letters 19 to 147. The data of UniProt have the licence CC BY 4.0."
 uses:
   B1/03: "The letters of the data lab and the second list of the opening."
+  B1/13: "The sequence behind the peaks of the first data lab."

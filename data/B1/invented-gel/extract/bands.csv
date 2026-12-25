@@ -1,0 +1,18 @@
+# INVENTED gel: masses chosen by hand, distances computed from one straight line in fetch.py. No gel was run.
+lane,band,mass_kg_per_mol,distance_mm
+ladder,250,250.0,6.2
+ladder,150,150.0,12.5
+ladder,100,100.0,17.6
+ladder,75,75.0,21.1
+ladder,50,50.0,26.2
+ladder,37,37.0,29.9
+ladder,25,25.0,34.8
+ladder,20,20.0,37.5
+ladder,15,15.0,41.1
+ladder,10,10.0,46.1
+soup,T,30.0,32.5
+soup,A,110.0,16.4
+soup,B,26.6,34.0
+soup,C,36.0,30.2
+soup,D,31.2,32.0
+soup,E,150.0,12.5

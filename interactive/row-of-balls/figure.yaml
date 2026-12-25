@@ -1,0 +1,42 @@
+# P6, chapter 8. A row of ten equal balls and eleven equal springs between two walls. The tone n moves the ball j by sin(j n pi/11), and its frequency
+# is sin(n pi/22)/sin(pi/22) in units of the slowest one. The still picture is figs/P6/p6-08-row-of-balls.py.
+inputs:
+  - key: tone
+    label: {en: "Tone", vi: "Âm số"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: moment
+    label: {en: "Moment of the swing, degrees", vi: "Thời điểm trong dao động, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+readout:
+  - key: frequency
+    label: {en: "Frequency, in units of the slowest tone", vi: "Tần số, tính theo âm chậm nhất"}
+    digits: 2
+  - key: halves
+    label: {en: "Half waves in the row", vi: "Số nửa sóng trong hàng"}
+    digits: 0
+say:
+  slow:
+    en: "All balls go the same way. The springs between them are hardly stretched, so the shake is slow."
+    vi: "Mọi viên bi đi cùng một phía. Các lò xo giữa chúng hầu như không giãn, nên rung chậm."
+  middle:
+    en: "More half waves: the springs are stretched more, and the tone is faster. Slide the moment, and look for a ball that stands nearly still."
+    vi: "Nhiều nửa sóng hơn: lò xo giãn nhiều hơn và âm nhanh hơn. Hãy kéo thời điểm và tìm viên bi gần như đứng yên."
+  fast:
+    en: "Neighbours go against each other. Each spring is stretched or pressed, so the shake is fast. Is there a tone 11? No ball would move."
+    vi: "Các viên cạnh nhau đi ngược nhau. Lò xo nào cũng bị giãn hoặc ép, nên rung nhanh. Có âm 11 không? Không viên bi nào chuyển động cả."
+# By hand: sin(8.18 degrees) = 0.1423, sin(16.36 degrees) = 0.2817, and the quotient is 1.98.
+checks:
+  - in: {tone: 1, moment: 0}
+    out: {frequency: 1, halves: 1, say: slow}
+  - in: {tone: 2, moment: 90}
+    out: {frequency: 1.97964288376, halves: 2, say: middle}
+  - in: {tone: 6, moment: 0}
+    out: {frequency: 5.31040602318, halves: 6, say: middle}
+  - in: {tone: 10, moment: 360}
+    out: {frequency: 6.95515277177, halves: 10, say: fast}

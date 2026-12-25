@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-10-problem-two-ligands from figs/I2/i2-10-problem-two-ligands.py, function two; fig:stb-two-ligands -->
-<metadata id="m3-figure">{"name": "i2-10-problem-two-ligands", "source": "figs/I2/i2-10-problem-two-ligands.py", "function": "two", "labels": ["fig:stb-two-ligands"], "sha256": "af56a0b4c5400fe4cb2e3c9e3d6729fd9134b141dee106850db8229d61cb153d", "kind": "structure", "alt": "Two nickel ions, each with six neighbours, four of them water. The left one has two ammonia molecules next to each other. The right one has two nitrogen atoms at the same places, and a bow joins them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-problem-two-ligands", "source": "figs/I2/i2-10-problem-two-ligands.py", "function": "two", "labels": ["fig:stb-two-ligands"], "sha256": "02ec0613c2207faf6ad1edc0ae5ee1d9e5f5daca16ec85f11e634ab7574217a7", "kind": "structure", "alt": "Two nickel ions, each with six neighbours, four of them water. The left one has two ammonia molecules next to each other. The right one has two nitrogen atoms at the same places, and a bow joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
