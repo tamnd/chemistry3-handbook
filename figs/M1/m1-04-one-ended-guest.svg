@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure m1-04-one-ended-guest from figs/M1/m1-04-one-ended-guest.py, function guest; fig:stg-one-ended-guest -->
-<metadata id="m3-figure">{"name": "m1-04-one-ended-guest", "source": "figs/M1/m1-04-one-ended-guest.py", "function": "guest", "labels": ["fig:stg-one-ended-guest"], "sha256": "39a28d2d4fd0598dfbd428adddc3f5859d991f1399e75e2ddf1c0902a718173b", "kind": "particles", "alt": "Three rows of squares with 23, 11 and 26 units. At the left end of each row stands a crossed square, the guest. At the right end of each row is a free full end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-one-ended-guest", "source": "figs/M1/m1-04-one-ended-guest.py", "function": "guest", "labels": ["fig:stg-one-ended-guest"], "sha256": "9abc1b038d0eb6fcb6c047bacf4495344ba7c6c64391877750b7c1e3fcf01451", "kind": "particles", "alt": "Three rows of squares with 23, 11 and 26 units. At the left end of each row stands a crossed square, the guest. At the right end of each row is a free full end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
