@@ -1,0 +1,15 @@
+key: rothmajerus1975
+type: article
+authors: [G. J. Roth, P. W. Majerus]
+title: "The mechanism of the effect of aspirin on human platelets. I. Acetylation of a particulate fraction protein"
+journal: The Journal of Clinical Investigation
+volume: 56
+number: 3
+year: 1975
+pages: "624-632"
+doi: 10.1172/JCI108132
+accessed: 2026-12-24
+open: true
+note: "We read the abstract only. A label on the acetyl group stays on the protein, and a label on the ring does not. The platelets take up no label for two days and the full amount after twelve."
+uses:
+  B1/09: "The label on the ring does not stay on the protein, and how long the platelets stay without the enzyme."

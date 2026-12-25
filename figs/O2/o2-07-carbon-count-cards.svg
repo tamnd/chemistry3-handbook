@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-07-carbon-count-cards from figs/O2/o2-07-carbon-count-cards.py, function draw; fig:ald-cards -->
-<metadata id="m3-figure">{"name": "o2-07-carbon-count-cards", "source": "figs/O2/o2-07-carbon-count-cards.py", "function": "draw", "labels": ["fig:ald-cards"], "sha256": "31657118bf1eee7716998e2128d1d3bc32e46559adcb5df81f951bddba4541ec", "kind": "drawing", "alt": "Two rows of five cards and a pair below. Orange cards: methanal and 2,2-dimethylpropanal are pale and crossed out; ethanal has 3 in its ring, propanal 2 and 2-methylpropanal 1. Blue cards: the same five molecules with the C=O at the left end. Below, the orange card propanal and the blue card ethanal, a dashed pencil line from the ring to the C=O carbon, and the product with five carbon atoms in two colours."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-carbon-count-cards", "source": "figs/O2/o2-07-carbon-count-cards.py", "function": "draw", "labels": ["fig:ald-cards"], "sha256": "7ecca5121679e2385453a3151fd09e7b2a756e74861e9faae741b1f8c66074b8", "kind": "drawing", "alt": "Two rows of five cards and a pair below. Orange cards: methanal and 2,2-dimethylpropanal are pale and crossed out; ethanal has 3 in its ring, propanal 2 and 2-methylpropanal 1. Blue cards: the same five molecules with the C=O at the left end. Below, the orange card propanal and the blue card ethanal, a dashed pencil line from the ring to the C=O carbon, and the product with five carbon atoms in two colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
