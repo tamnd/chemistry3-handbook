@@ -30,6 +30,8 @@ Each volume with at least one written chapter gets four files, with no version i
 
 The Vietnamese files come only when every file of the volume is translated, no translation is older than its English text, and `chb check --lang vi` gives no fault in the volume. A volume whose Vietnamese is not whole goes out in English alone. After the first release, the link `https://github.com/tamnd/chemistry3-handbook/releases/latest/download/<file>` always gives the newest file.
 
+One more file has the programs of the books: `chemistry3-examples-vX.Y.Z.zip`, with `examples/`, `elements.yaml`, the data folders that the programs or the text of F5 name, their licences and `examples/README.md`. A reader of F5 needs only this file and not the whole repository. `scripts/examples-zip.sh vX.Y.Z FILE.zip` makes it from the tag, and the workflow adds it to the release after the books. `scripts/examples-zip.sh --test` unpacks it in an empty folder and runs `go vet` and `go test` there; `scripts/ci.sh` does this too. After a release by hand, make the file and add it with `gh release upload`.
+
 The plan also asks for a second copy of each file with the version in its name (D4). `chb release` does not write that copy yet. The version is on the title page.
 
 ## Steps for a release by a person
