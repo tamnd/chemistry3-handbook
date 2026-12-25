@@ -20,6 +20,8 @@ uses:
   B1/03: "First aid for vinegar in an eye, in the lab with milk."
   B1/05: "First aid for the eye, in the lab with glasses of egg white."
   B1/07: "First aid for vinegar in an eye, in the lab with an apple."
+  B1/14: "First aid for the eye, in the yeast lab."
+  B2/00: "Rinse an eye with water for 15 to 20 minutes and call, on the kit page."
   E2/09: "First aid for vinegar in an eye, in the lab with milk."
   F5/00: "First aid for the eye, on the page with the rules."
   F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
@@ -46,4 +48,3 @@ uses:
   S15/07: "First aid for vinegar in an eye, in the lab with five cups."
   S15/08: "First aid for salt in an eye, in the lab with a plate of salt water."
   S15/09: "First aid for the eye, in the lab with six cups of food colour."
-  B1/14: "First aid for the eye, in the yeast lab."

@@ -1,0 +1,11 @@
+key: wikipediahammettacidity2026
+type: web
+title: "Hammett acidity function"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Hammett_acidity_function
+accessed: 2026-12-24
+open: true
+note: "The equation of the function, its first bases, and a table of values for pure acids."
+uses:
+  O3/04: "The equation, the values of pure acids, and the warning that a value of -12 is not a pH."

@@ -1,0 +1,7 @@
+"round": "vòng"
+"reactants": "chất phản ứng"
+"argon": "argon"
+"still missing, mol": "còn thiếu, mol"
+"a tenth in 9 rounds": "còn một phần mười sau 9 vòng"
+"a tenth in 91 rounds": "còn một phần mười sau 91 vòng"
+"A graph with a scale of factors of ten, from 1000 down to 0.1 mol, over 120 rounds. The error of the reactants is a steep straight line from 351 mol. It falls to a tenth in 9 rounds. The error of the argon is a flat straight line from 39 mol. It falls to a tenth in 91 rounds. The two lines cross near round 10.": "Đồ thị có thang theo luỹ thừa của mười, từ 1000 xuống 0,1 mol, qua 120 vòng. Sai số của chất phản ứng là một đường thẳng dốc, bắt đầu từ 351 mol, và cứ 9 vòng thì còn một phần mười. Sai số của argon là một đường thẳng thoải, bắt đầu từ 39 mol, và cần 91 vòng để còn một phần mười. Hai đường cắt nhau ở gần vòng 10."
