@@ -2,7 +2,7 @@
 title: Same formula, two ways
 ---
 
-Take a gram of thread from a stocking and burn it in a laboratory to count its atoms. You find carbon, hydrogen, nitrogen and oxygen in a fixed ratio. Now do the same with a gram of thread from a fishing net. The ratio is the same, to the last digit. Yet the two threads melt at different temperatures, and they came out of two different plants.
+A laboratory burns a small piece of thread from a stocking in a closed instrument and counts its atoms from the gases. It finds carbon, hydrogen, nitrogen and oxygen in a fixed ratio. Then it does the same with a piece of thread from a fishing net. The ratio is the same, to the last digit. Yet the two threads melt at different temperatures, and they came out of two different plants.
 
 ## Two nylons {#sec:rop-two-nylons}
 
@@ -28,7 +28,7 @@ nearly 14 percent of all that went into the vessel. Caprolactam has the formula 
 
 So a formula cannot tell the two nylons apart. The direction of the amide can. This small difference changes how two chains can lie side by side, and with it the melting point: 218 °C for nylon 6 [@wikipedianylon6b2026] and 264 °C for nylon 6,6 [@wikipedianylon662026].
 
-Why did anybody want the second road? Nylon 6,6 was protected by a patent. In 1938 Paul Schlack at the company IG Farben made a chain with almost the same properties from caprolactam, and this was outside of the patent [@wikipedianylon6b2026]. It was sold as Perlon, and the German state of that time counted it among the materials for its war [@hufenus2020fibres]. The plant of 1943 worked for that war. Today caprolactam is one of the big products of chemistry, with several million tonnes in a year [@wikipediacaprolactam2026].
+Why did anybody want the second road? Nylon 6,6 was protected by a patent. In 1938 Paul Schlack at the company IG Farben made a chain with almost the same properties from caprolactam, and this was outside of the patent [@wikipedianylon6b2026]. It was sold as Perlon, and the German state of that time counted it among the materials for its war [@hufenus2020fibres]. The plant of 1943 worked for that war [@wikipedianylon6b2026]. Today caprolactam is one of the big products of chemistry, with several million tonnes in a year [@wikipediacaprolactam2026].
 
 ## A growth in which nothing leaves {#sec:rop-nothing-leaves}
 

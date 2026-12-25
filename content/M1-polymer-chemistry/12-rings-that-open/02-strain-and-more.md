@@ -66,7 +66,7 @@ Look at the three things one by one.
 Norbornene, a ring of six with a bridge, from a computed model. The bridge holds the ring in a boat. A paper of 2024 gives about 67 kJ/mol for its strain [@norbornene2024], and does not say how the number was found. So it does not stand in @fig:rop-strain-of-five.
 :::
 
-Norbornene shows once more what the number six is worth. It is cyclohexene with one more carbon atom as a bridge, and this bridge multiplies the strain by six. In the laboratory it is a favourite, for it opens quickly and almost to the end.
+Norbornene shows once more what the number six is worth. It is cyclohexene with one more carbon atom as a bridge, and this bridge makes the strain about six times as large, although the two numbers come from two lists. In the laboratory it is a favourite, for it opens quickly and almost to the end.
 
 ::: check chk:strain-and-more
 1. Why has the ring of eight more strain than the ring of six?
