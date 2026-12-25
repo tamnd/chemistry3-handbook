@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="243.74pt" viewBox="0 0 371.7 243.74">
 <!-- figure b2-06-carbon-dioxide-leaves from figs/B2/b2-06-alcohol.py, function gas_leaves; fig:fer-gas-leaves -->
-<metadata id="m3-figure">{"name": "b2-06-carbon-dioxide-leaves", "source": "figs/B2/b2-06-alcohol.py", "function": "gas_leaves", "labels": ["fig:fer-gas-leaves"], "sha256": "cdd3e6852d4d8b927c08a530317a02dfc239a974d0df6c7d21ed923c6035d736", "kind": "mechanism", "alt": "Above, pyruvate without a helper: the bond to the charged end opens, the pair stays on the carbon of the C=O, and a red cross says that this does not go. Below, three stages with the helper: pyruvate bound to a carbon that has a double bond to a positive nitrogen; carbon dioxide leaves and the pair goes to the nitrogen; the pair comes back, takes a proton, and ethanal and the helper are free."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-carbon-dioxide-leaves", "source": "figs/B2/b2-06-alcohol.py", "function": "gas_leaves", "labels": ["fig:fer-gas-leaves"], "sha256": "c9ce3087985fdb018bc275b9e7079a9ab1f935f0f1847a681b738f402ea41aab", "kind": "mechanism", "alt": "Above, pyruvate without a helper: the bond to the charged end opens, the pair stays on the carbon of the C=O, and a red cross says that this does not go. Below, three stages with the helper: pyruvate bound to a carbon that has a double bond to a positive nitrogen; carbon dioxide leaves and the pair goes to the nitrogen; the pair comes back, takes a proton, and ethanal and the helper are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,8 +98,8 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 74.44 -41.47 L 74.44 -23.24 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 71.43 -41.47 L 71.43 -23.24 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 79.45 -48.02 L 99.07 -48.02 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
-<path fill="none" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 89.27 -51.28 L 88.39 -50.43 L 87.51 -49.66 L 86.66 -48.98 L 85.86 -48.42 L 85.07 -47.91 L 84.3 -47.51 L 83.6 -47.2 L 82.88 -46.97 L 82.2 -46.83 L 81.58 -46.8 L 80.96 -46.86 L 80.39 -46.97 L 79.83 -47.2 L 79.31 -47.51 L 78.81 -47.94 L 78.35 -48.42 L 77.93 -49.01 L 77.5 -49.69 L 77.13 -50.46 L 76.76 -51.31 L 76.45 -52.27 L 76.17 -53.29 L 75.88 -54.43 L 76.3 -52.18 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
-<path fill="#1d4ed8" stroke-width="0.985" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1 Z M 4.38 0 " transform="matrix(-0.183, 0.982, 0.982, 0.183, 74.406, 52.409)"/>
+<path fill="none" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 90.63 -50.74 L 90.96 -53.41 L 91.19 -55.87 L 91.36 -58.11 L 91.42 -60.15 L 91.42 -61.97 L 91.36 -63.55 L 91.19 -64.97 L 90.94 -66.13 L 90.63 -67.12 L 90.23 -67.86 L 89.75 -68.43 L 89.18 -68.74 L 88.55 -68.88 L 87.82 -68.77 L 87.03 -68.48 L 86.15 -67.95 L 85.18 -67.24 L 84.13 -66.27 L 83 -65.14 L 81.81 -63.78 L 80.53 -62.19 L 79.17 -60.41 L 77.73 -58.4 L 78.2 -59.08 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
+<path fill="#1d4ed8" stroke-width="0.985" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(-0.569, -0.821, -0.821, 0.569, 77.197, 63.476)"/>
 <path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 138.28 -48.02 L 167.44 -48.02 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
 <path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.39 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.39 0 " transform="matrix(0.999, 0, 0, -0.999, 162.708, 50.526)"/>
 <path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 146.72 -54.54 L 159.79 -41.47 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
@@ -159,26 +159,26 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 336.93 -153.13 L 336.93 -136.24 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 343.65 -163.59 L 354.99 -172.06 " transform="matrix(0.999, 0, 0, -0.999, -2.237, 2.557)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="7.015" y="15.989"/>
-<use xlink:href="#glyph-0-1" x="13.706" y="15.989"/>
-<use xlink:href="#glyph-0-2" x="16.133" y="15.989"/>
-<use xlink:href="#glyph-0-3" x="18.964" y="15.989"/>
-<use xlink:href="#glyph-0-4" x="23.782" y="15.989"/>
-<use xlink:href="#glyph-0-5" x="28.297" y="15.989"/>
-<use xlink:href="#glyph-0-2" x="33.053" y="15.989"/>
+<use xlink:href="#glyph-0-0" x="7.015" y="76.643"/>
+<use xlink:href="#glyph-0-1" x="13.706" y="76.643"/>
+<use xlink:href="#glyph-0-2" x="16.133" y="76.643"/>
+<use xlink:href="#glyph-0-3" x="18.964" y="76.643"/>
+<use xlink:href="#glyph-0-4" x="23.782" y="76.643"/>
+<use xlink:href="#glyph-0-5" x="28.297" y="76.643"/>
+<use xlink:href="#glyph-0-2" x="33.053" y="76.643"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-6" x="38.122" y="15.989"/>
+<use xlink:href="#glyph-0-6" x="38.122" y="76.643"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-3" x="44.455" y="15.989"/>
-<use xlink:href="#glyph-0-7" x="49.273" y="15.989"/>
-<use xlink:href="#glyph-0-8" x="53.277" y="15.989"/>
-<use xlink:href="#glyph-0-9" x="55.642" y="15.989"/>
+<use xlink:href="#glyph-0-3" x="44.455" y="76.643"/>
+<use xlink:href="#glyph-0-7" x="49.273" y="76.643"/>
+<use xlink:href="#glyph-0-8" x="53.277" y="76.643"/>
+<use xlink:href="#glyph-0-9" x="55.642" y="76.643"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-7" x="60.353" y="15.989"/>
-<use xlink:href="#glyph-0-10" x="64.357" y="15.989"/>
+<use xlink:href="#glyph-0-7" x="60.353" y="76.643"/>
+<use xlink:href="#glyph-0-10" x="64.357" y="76.643"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="27.455" y="52.502"/>

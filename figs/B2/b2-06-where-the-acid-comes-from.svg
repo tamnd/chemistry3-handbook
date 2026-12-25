@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure b2-06-where-the-acid-comes-from from figs/B2/b2-06-lactate.py, function two_boxes; fig:fer-where-acid -->
-<metadata id="m3-figure">{"name": "b2-06-where-the-acid-comes-from", "source": "figs/B2/b2-06-lactate.py", "function": "two_boxes", "labels": ["fig:fer-where-acid"], "sha256": "b2990bafd076c870d0ae0716b2926920b5850b6a79dc5e1cab23b2471490a867", "kind": "drawing", "alt": "Two boxes. Left, sugar to lactate: glucose goes in, two lactate come out, and no proton. Right, work: two protons come out. Two ATP go from the left box to the right one and two ADP with phosphate go back. Under both the sum: one glucose gives two lactate and two protons."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-where-the-acid-comes-from", "source": "figs/B2/b2-06-lactate.py", "function": "two_boxes", "labels": ["fig:fer-where-acid"], "sha256": "48582c761bfb48696ed98d76a1dc77f9a2545fc6794b4f6972581203e9f37a7c", "kind": "drawing", "alt": "Two boxes. Left, sugar to lactate: glucose goes in, two lactate come out, and no proton. Right, work: two protons come out. Two ATP go from the left box to the right one and two ADP with phosphate go back. Under both the sum: one glucose gives two lactate and two protons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,31 +210,31 @@
 <use xlink:href="#glyph-0-17" x="200.338" y="78.257"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-12" x="151.175" y="129.721"/>
+<use xlink:href="#glyph-0-12" x="174.374" y="129.721"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-15" x="157.563" y="129.721"/>
-<use xlink:href="#glyph-0-18" x="163.773" y="129.721"/>
-<use xlink:href="#glyph-0-17" x="170.036" y="129.721"/>
+<use xlink:href="#glyph-0-15" x="180.762" y="129.721"/>
+<use xlink:href="#glyph-0-18" x="186.972" y="129.721"/>
+<use xlink:href="#glyph-0-17" x="193.235" y="129.721"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-3" x="177.103" y="129.721"/>
-<use xlink:href="#glyph-0-13" x="181.186" y="129.721"/>
-<use xlink:href="#glyph-0-19" x="186.029" y="129.721"/>
+<use xlink:href="#glyph-0-3" x="200.302" y="129.721"/>
+<use xlink:href="#glyph-0-13" x="204.385" y="129.721"/>
+<use xlink:href="#glyph-0-19" x="209.228" y="129.721"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-12" x="192.784" y="129.721"/>
+<use xlink:href="#glyph-0-12" x="171.98" y="141.895"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-20" x="199.172" y="129.721"/>
-<use xlink:href="#glyph-0-21" x="203.809" y="129.721"/>
-<use xlink:href="#glyph-0-6" x="208.616" y="129.721"/>
-<use xlink:href="#glyph-0-0" x="213.119" y="129.721"/>
-<use xlink:href="#glyph-0-20" x="216.603" y="129.721"/>
-<use xlink:href="#glyph-0-21" x="221.24" y="129.721"/>
-<use xlink:href="#glyph-0-3" x="226.047" y="129.721"/>
-<use xlink:href="#glyph-0-5" x="230.13" y="129.721"/>
-<use xlink:href="#glyph-0-9" x="232.953" y="129.721"/>
+<use xlink:href="#glyph-0-20" x="178.368" y="141.895"/>
+<use xlink:href="#glyph-0-21" x="183.005" y="141.895"/>
+<use xlink:href="#glyph-0-6" x="187.812" y="141.895"/>
+<use xlink:href="#glyph-0-0" x="192.315" y="141.895"/>
+<use xlink:href="#glyph-0-20" x="195.799" y="141.895"/>
+<use xlink:href="#glyph-0-21" x="200.436" y="141.895"/>
+<use xlink:href="#glyph-0-3" x="205.243" y="141.895"/>
+<use xlink:href="#glyph-0-5" x="209.326" y="141.895"/>
+<use xlink:href="#glyph-0-9" x="212.15" y="141.895"/>
 </g>
 <g fill="#c2410c">
 <use xlink:href="#glyph-0-12" x="269.376" y="168.984"/>

@@ -44,7 +44,7 @@ C3 and C4 of glucose go into the bubbles. The other four carbon atoms stay in th
 
 Add glycolysis and two times both steps. The trays cancel, and so does the pyruvate:
 
-$$ \ce{C6H12O6 + 2ADP^3- + 2HPO4^2- + 2H+ -> 2C2H5OH + 2CO2 + 2ATP^4- + 2H2O} $$ {#eq:fer-alcohol}
+$$ \ce{C6H12O6} + 2\,\text{ADP}^{3-} + \ce{2HPO4^2-} + \ce{2H+} \to \ce{2C2H5OH} + \ce{2CO2} + 2\,\text{ATP}^{4-} + \ce{2H2O} $$ {#eq:fer-alcohol}
 
 - *Carbon:* 6 in, and $2 \times 2 + 2 \times 1 = 6$ out.
 - *Electrons:* 24 in, and $2 \times 12 + 0 = 24$ out. *All* of them are in the ethanol. The gas has none.

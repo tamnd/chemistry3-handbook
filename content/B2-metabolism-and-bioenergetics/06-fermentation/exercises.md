@@ -75,7 +75,7 @@ A baker knows that a dough with much salt rises slowly, and that a dough with mu
 1. What do salt and sugar have in common for a cell that sits in the water of the dough?
 2. Salt, $\ce{NaCl}$, falls apart into two ions. Table sugar, 342 g/mol, does not fall apart. How many particles bring 5 g of salt into the water, and how many bring 10 g of sugar?
 3. Which of the two should slow the yeast more, by this count?
-4. The dough with sugar gets more food as well. Why can you not guess from this alone which effect wins?
+4. The dough with sugar gets more food as well. Why can you not guess from this sentence which effect wins?
 :::
 
 ::: exercise exr:fer-one-in-ten {level=2 kind=computation}

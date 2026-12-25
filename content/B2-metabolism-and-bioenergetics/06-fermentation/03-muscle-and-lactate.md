@@ -18,7 +18,7 @@ Who does this? A muscle in a sprint does it, and a red blood cell does it all da
 
 Add this step two times to @eq:gly-net:
 
-$$ \ce{C6H12O6 + 2ADP^3- + 2HPO4^2- -> 2CH3CH(OH)COO- + 2ATP^4- + 2H2O} $$ {#eq:fer-lactate}
+$$ \ce{C6H12O6} + 2\,\text{ADP}^{3-} + \ce{2HPO4^2-} \to \ce{2CH3CH(OH)COO-} + 2\,\text{ATP}^{4-} + \ce{2H2O} $$ {#eq:fer-lactate}
 
 ::: example ex:fer-lactate (How far does it fall?)
 Glycolysis with its 2 ATP falls by 74.0 kJ/mol for each glucose under standard conditions at pH 7. *How large is the fall as far as lactate? How large would it be if no ATP were made?*
@@ -44,7 +44,7 @@ You may have heard that a hard run makes "lactic acid", and that the acid comes 
 *Solution.* The charge on the left is $2(-3) + 2(-2) = -10$. On the right it is $2(-1) + 2(-4) = -10$. They agree, so no H⁺ is missing (@fig:fer-charges).
 
 Now the muscle works and uses both ATP. This is @eq:adp-hydrolysis, two times:
-$$ \ce{2ATP^4- + 2H2O -> 2ADP^3- + 2HPO4^2- + 2H+}. $$
+$$ 2\,\text{ATP}^{4-} + \ce{2H2O} \to 2\,\text{ADP}^{3-} + \ce{2HPO4^2-} + \ce{2H+}. $$
 Here are the H⁺, one for each ATP. The sum of both lines is
 $$ \ce{C6H12O6 -> 2CH3CH(OH)COO- + 2H+}. $$
 

@@ -92,9 +92,9 @@ title: Answers
 :::
 
 ::: solution exr:fer-other-phosphate
-1. $\ce{C6H12O6 + 2ADP^3- + 2H2PO4- -> 2CH3CH(OH)COO- + 2ATP^4- + 2H2O + 2H+}$. The charge is $-6 - 2 = -8$ on the left and $-2 - 8 + 2 = -8$ on the right.
+1. $\ce{C6H12O6} + 2\,\text{ADP}^{3-} + \ce{2H2PO4-} \to \ce{2CH3CH(OH)COO-} + 2\,\text{ATP}^{4-} + \ce{2H2O} + \ce{2H+}$. The charge is $-6 - 2 = -8$ on the left and $-2 - 8 + 2 = -8$ on the right.
 2. No. Each $\ce{H2PO4-}$ has brought one H⁺ more than $\ce{HPO4^2-}$ has. It is set free when the phosphate goes onto ADP.
-3. $\ce{2ATP^4- + 2H2O -> 2ADP^3- + 2H2PO4-}$ has −8 on both sides. No H⁺ appears.
+3. $2\,\text{ATP}^{4-} + \ce{2H2O} \to 2\,\text{ADP}^{3-} + \ce{2H2PO4-}$ has −8 on both sides. No H⁺ appears.
 4. The sum is $\ce{C6H12O6 -> 2CH3CH(OH)COO- + 2H+}$ in both cases. The form of the phosphate decides in which of the two lines the H⁺ stands. It does not change the sum. This is why a quarrel about the *step* can be long, and one about the sum is short.
 :::
 

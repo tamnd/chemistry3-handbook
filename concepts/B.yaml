@@ -447,7 +447,7 @@
     vi: cân bằng oxi hoá khử của tế bào
   forms:
     en: [redox balances]
-  home: B2/06-fermentation
+  home: B2/06-fermentation/01-when-all-trays-are-full
   prerequisites: [nadh]
 - id: coenzyme-a
   term:

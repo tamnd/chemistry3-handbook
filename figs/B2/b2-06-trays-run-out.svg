@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-06-trays-run-out from figs/B2/b2-06-trays.py, function run_out; fig:fer-run-out -->
-<metadata id="m3-figure">{"name": "b2-06-trays-run-out", "source": "figs/B2/b2-06-trays.py", "function": "run_out", "labels": ["fig:fer-run-out"], "sha256": "0d0e4c704dc4bbd8c49d9a57f09fa4688ded1f4379b6a134bc0e82942c11a41f", "kind": "graph", "alt": "Empty trays against the time from 0 to 3 seconds, from 0.5 millimoles for one kilogram. Without a way back the line falls to zero in 0.25 seconds. With half of the trays coming back it takes 0.5 seconds, with 90 percent 2.5 seconds. With all of them the line stays level."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-trays-run-out", "source": "figs/B2/b2-06-trays.py", "function": "run_out", "labels": ["fig:fer-run-out"], "sha256": "d8b89c84d19fe403a69151c643bfde81629e3f9a887ef2482dc2bacc5af18a09", "kind": "graph", "alt": "Empty trays against the time from 0 to 3 seconds, from 0.5 millimoles for one kilogram. Without a way back the line falls to zero in 0.25 seconds. With half of the trays coming back it takes 0.5 seconds, with 90 percent 2.5 seconds. With all of them the line stays level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,10 +218,10 @@
 <use xlink:href="#glyph-1-14" x="113.273" y="22.563"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-15" x="42.361" y="146.042"/>
-<use xlink:href="#glyph-1-10" x="47.218" y="146.042"/>
-<use xlink:href="#glyph-1-15" x="51.734" y="146.042"/>
-<use xlink:href="#glyph-1-3" x="56.59" y="146.042"/>
+<use xlink:href="#glyph-1-15" x="40.917" y="149.838"/>
+<use xlink:href="#glyph-1-10" x="45.773" y="149.838"/>
+<use xlink:href="#glyph-1-15" x="50.289" y="149.838"/>
+<use xlink:href="#glyph-1-3" x="55.146" y="149.838"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-16" x="74.202" y="114.571"/>
