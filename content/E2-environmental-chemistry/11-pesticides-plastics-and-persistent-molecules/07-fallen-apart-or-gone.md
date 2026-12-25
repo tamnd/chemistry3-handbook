@@ -12,7 +12,7 @@ All four are made of the same molecule, cellulose. Toilet paper is made to fall 
 
 Write your predictions before you start. After one minute of stirring, the one that is still a square is ______. The one that has become a cloud is ______. Of the cellulose that was in the glass, the part that has gone after an hour is ______ percent.
 
-::: lab lab:pop-fallen-apart (Four papers in water) {kind=home kit=kitchen adult=true materials="paper 3 sheets, coffee-filter 2 pieces, water 800 mL, safety-glasses 2 pieces"}
+::: lab lab:pop-fallen-apart (Four papers in water) {kind=home kit=kitchen,pharmacy adult=true materials="paper 3 pieces, coffee-filter 2 pieces, water 800 mL, safety-glasses 2 pieces"}
 
 It takes about an hour and a half, and it ends on the same day. Nothing stands overnight. Only paper goes into the water: no plastic, no food and no soil.
 

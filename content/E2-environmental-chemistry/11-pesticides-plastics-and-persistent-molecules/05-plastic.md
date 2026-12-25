@@ -40,7 +40,7 @@ A piece of plastic of one square centimetre, cut in half in both directions agai
 
 The limit of 5 mm is an agreement and no law of nature [@noaamicroplastics2026]. It is about the size of a pencil eraser. There is no agreement of the same weight for the lower end, and this is a trouble for everybody who counts.
 
-*A bag in pieces is not a bag that is gone.* That a thing is no longer to be seen can have two reasons. Either its molecules were taken apart, down to carbon dioxide and water, or the pieces are too small for the eye. The first is **breaking down**, and the second is **breaking up**. In a newspaper both have the same word, "degrade".
+*A bag in pieces is not a bag that is gone.* That a thing is no longer to be seen can have two reasons. Either its molecules were taken apart, down to carbon dioxide and water, or the pieces are too small for the eye. The first is *breaking down*, and the second is *breaking up*. In a newspaper both have the same word, "degrade".
 
 ## How long does it last? {#sec:pop-how-long-plastic}
 
@@ -58,7 +58,7 @@ Read the limit with it. This is for plastic that swims in the sun. In the mud, i
 
 Everybody knows the picture of an island of plastic in the ocean. Look for it on a photograph from space, and you find water.
 
-What was counted? From 1986 to 2008 a fine net was pulled through the surface of the western North Atlantic and the Caribbean Sea, 6136 times. In more than 60 percent of the hauls there was plastic, and typically the pieces were some millimetres in size [@law2010]. There was most of it where the currents of the surface come together. But it is a thin soup, and it is no island. *A better picture:* a very large lake with confetti in it.
+What was counted? From 1986 to 2008 a fine net was pulled through the surface of the western North Atlantic and the Caribbean Sea, 6136 times. In more than 60 percent of the hauls there was plastic, and typically the pieces were some millimetres in size [@law2010]. There was most of it where the currents of the surface come together. But it is a thin soup, and it is no island. *A better picture:* a wide lake with confetti in it.
 
 Now a surprise from the same paper. In these 22 years the world made more and more plastic, and yet in the middle of the ocean the nets did not find more of it from year to year. So where is the rest? This is the honest question of the whole field, and @fig:pop-counted sorts the numbers for it.
 

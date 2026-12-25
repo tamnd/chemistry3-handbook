@@ -432,19 +432,19 @@
     vi: chất ô nhiễm hữu cơ khó phân huỷ
   forms:
     en: [persistent organic pollutants]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/01-what-makes-a-molecule-last
   prerequisites: [persistence]
 - id: biomagnification
   term:
     en: biomagnification
     vi: khuếch đại sinh học
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/02-up-the-food-chain
   prerequisites: [octanol-water-ratio, persistence]
 - id: pfas
   term:
     en: PFAS
     vi: PFAS
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/04-pfas
   prerequisites: [persistence]
 - id: microplastic
   term:
@@ -452,7 +452,7 @@
     vi: vi nhựa
   forms:
     en: [microplastics]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/05-plastic
   prerequisites: [polymer]
 - id: plume
   term:

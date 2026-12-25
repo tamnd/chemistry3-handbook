@@ -16,7 +16,7 @@ So the third answer to the question of the first page is the right one: *a bag.*
 
 ## What the word leaves out {#sec:pop-four-questions}
 
-A thing is **biodegradable** if living things can take its molecules apart, down to small ones such as water and carbon dioxide. This is a sentence about what *can* happen. It has a hole in it, and the hole has the shape of four questions:
+A thing is *biodegradable* if living things can take its molecules apart, down to small ones such as water and carbon dioxide. This is a sentence about what *can* happen. It has a hole in it, and the hole has the shape of four questions:
 
 1. *Where?* In a composting plant, in a garden, in a river, in the sea?
 2. *At what temperature?* A plant for compost is hot. A soil in winter is not.
@@ -51,7 +51,7 @@ These pieces were thin fleeces of new fibres. A shirt from the shop is woven, an
 
 ## When it goes on coming in {#sec:pop-goes-on}
 
-One more thing hides behind the word "gone". Put it together with the box of Chapter 1. If a substance comes in at a steady rate, then the store fills up until the drain is as large as the tap. The store is then the inflow times the mean time of stay. A substance with a half-life of days has a store that is small and full after a few weeks. For a substance that stays for centuries, the store grows in each year of our lives, and it stops growing only if the tap is closed. A group around Ian Cousins says it in one sentence: if it lasts very long and we go on letting it out, there will be more and more of it, whatever else its properties are [@cousins2019].
+One more thing hides behind the word "gone". Put it together with the box of Chapter 1. If a substance comes in at a steady rate, then the store fills up until the drain is as large as the tap. The store is then the inflow times the mean time of stay. A substance with a half-life of days has a store that is small and full after a few weeks. For a substance that stays for centuries, the store grows in each year of our lives, and it stops growing only if the tap is closed. A group around Ian Cousins says it in one sentence: if it lasts for ages and we go on letting it out, there will be more and more of it, whatever else its properties are [@cousins2019].
 
 This is why time is on the list of the four properties in @def:pop-persistent, and why some people want it to be enough by itself. If it turns out in thirty years that a substance does harm, then the one that goes in days is a mistake of the past. The one that stays is still there.
 
