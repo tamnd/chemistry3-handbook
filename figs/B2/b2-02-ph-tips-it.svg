@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-02-ph-tips-it from figs/B2/b2-02-numbers.py, function tips; fig:fre-ph-tips -->
-<metadata id="m3-figure">{"name": "b2-02-ph-tips-it", "source": "figs/B2/b2-02-numbers.py", "function": "tips", "labels": ["fig:fre-ph-tips"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "graph", "alt": "A graph of the standard value in kilojoules per mole against the pH from 6 to 9. A straight line falls from 12.0 to minus 5.1. A dot marks pH 7 with 6.30. The line crosses zero at pH 8.1."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-ph-tips-it", "source": "figs/B2/b2-02-numbers.py", "function": "tips", "labels": ["fig:fre-ph-tips"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "graph", "alt": "A graph of the standard value in kilojoules per mole against the pH from 6 to 9. A straight line falls from 12.0 to minus 5.1. A dot marks pH 7 with 6.30. The line crosses zero at pH 8.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

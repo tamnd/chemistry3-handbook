@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-02-three-views-uphill from figs/B2/b2-02-numbers.py, function three; fig:fre-three-views -->
-<metadata id="m3-figure">{"name": "b2-02-three-views-uphill", "source": "figs/B2/b2-02-numbers.py", "function": "three", "labels": ["fig:fre-three-views"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "three-views", "alt": "Three panels. What you see: a red drop. What the particles do: twelve molecules on the left, two on the right, an arrow to the right. What one writes: two levels. In the table the second one is higher by 1.67 kilojoules per mole, in the cell it is lower by 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-three-views-uphill", "source": "figs/B2/b2-02-numbers.py", "function": "three", "labels": ["fig:fre-three-views"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "three-views", "alt": "Three panels. What you see: a red drop. What the particles do: twelve molecules on the left, two on the right, an arrow to the right. What one writes: two levels. In the table the second one is higher by 1.67 kilojoules per mole, in the cell it is lower by 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

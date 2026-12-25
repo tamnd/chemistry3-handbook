@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure b2-02-check-the-prime from figs/B2/b2-02-numbers.py, function prime; fig:fre-check-prime -->
-<metadata id="m3-figure">{"name": "b2-02-check-the-prime", "source": "figs/B2/b2-02-numbers.py", "function": "prime", "labels": ["fig:fre-check-prime"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "drawing", "alt": "Four cards. One: the product gets ten times thicker. Two: the pH goes from 7.0 to 7.4. Three: the cell makes twice as much enzyme. Four: the flask is warmed from 25 to 37 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-check-the-prime", "source": "figs/B2/b2-02-numbers.py", "function": "prime", "labels": ["fig:fre-check-prime"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "drawing", "alt": "Four cards. One: the product gets ten times thicker. Two: the pH goes from 7.0 to 7.4. Three: the cell makes twice as much enzyme. Four: the flask is warmed from 25 to 37 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

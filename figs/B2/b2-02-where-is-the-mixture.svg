@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure b2-02-where-is-the-mixture from figs/B2/b2-02-numbers.py, function where; fig:fre-where-is-it -->
-<metadata id="m3-figure">{"name": "b2-02-where-is-the-mixture", "source": "figs/B2/b2-02-numbers.py", "function": "where", "labels": ["fig:fre-where-is-it"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "graph", "alt": "A line of powers of ten from 0.01 to 100. A disc marks Q at 0.17, a bar marks K prime at 0.51. An arrow goes from the disc to the bar. Left of the bar stands: runs forward, right of it: runs backward."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-where-is-the-mixture", "source": "figs/B2/b2-02-numbers.py", "function": "where", "labels": ["fig:fre-where-is-it"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "graph", "alt": "A line of powers of ten from 0.01 to 100. A disc marks Q at 0.17, a bar marks K prime at 0.51. An arrow goes from the disc to the bar. Left of the bar stands: runs forward, right of it: runs backward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

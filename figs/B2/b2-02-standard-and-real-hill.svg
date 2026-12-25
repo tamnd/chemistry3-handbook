@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b2-02-standard-and-real-hill from figs/B2/b2-02-numbers.py, function hill; fig:fre-hill, fig:fre-slide -->
-<metadata id="m3-figure">{"name": "b2-02-standard-and-real-hill", "source": "figs/B2/b2-02-numbers.py", "function": "hill", "labels": ["fig:fre-hill", "fig:fre-slide"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "graph", "alt": "Three panels for one reaction with plus 1.67 kilojoules per mole in the table. For Q of 0.17 the slope falls by 2.9. For Q of 1 it rises by 1.67. For Q of 5 it rises by 5.8. Below each slope there are balls of start and product in this ratio."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-standard-and-real-hill", "source": "figs/B2/b2-02-numbers.py", "function": "hill", "labels": ["fig:fre-hill", "fig:fre-slide"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "graph", "alt": "Three panels for one reaction with plus 1.67 kilojoules per mole in the table. For Q of 0.17 the slope falls by 2.9. For Q of 1 it rises by 1.67. For Q of 5 it rises by 5.8. Below each slope there are balls of start and product in this ratio."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

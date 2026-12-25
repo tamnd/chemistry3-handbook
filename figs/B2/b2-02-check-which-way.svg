@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b2-02-check-which-way from figs/B2/b2-02-numbers.py, function which; fig:fre-check-way -->
-<metadata id="m3-figure">{"name": "b2-02-check-which-way", "source": "figs/B2/b2-02-numbers.py", "function": "which", "labels": ["fig:fre-check-way"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "graph", "alt": "Three lines of powers of ten from 0.0001 to 1000. Step A: disc at 100, bar at 10. Step B: disc at 0.0001, bar at 0.1. Step C: disc at 0.1, bar at 0.01."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-check-which-way", "source": "figs/B2/b2-02-numbers.py", "function": "which", "labels": ["fig:fre-check-way"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "graph", "alt": "Three lines of powers of ten from 0.0001 to 1000. Step A: disc at 100, bar at 10. Step B: disc at 0.0001, bar at 0.1. Step C: disc at 0.1, bar at 0.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

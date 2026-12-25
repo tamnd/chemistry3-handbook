@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-02-what-stands-still from figs/B2/b2-02-numbers.py, function still; fig:fre-stands-still -->
-<metadata id="m3-figure">{"name": "b2-02-what-stands-still", "source": "figs/B2/b2-02-numbers.py", "function": "still", "labels": ["fig:fre-stands-still"], "sha256": "3e2e210c637b386644b6535aa6e44a6dda45e25c4ffe69c024d039d1ec19f439", "kind": "drawing", "alt": "Two rows of cards. Upper row, held fixed by the table: pH 7, water counted as 1, one choice of magnesium and salt, 25 degrees Celsius. Lower row, you bring it: the concentrations in the cell, the temperature of the cell."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-what-stands-still", "source": "figs/B2/b2-02-numbers.py", "function": "still", "labels": ["fig:fre-stands-still"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "drawing", "alt": "Two rows of cards. Upper row, held fixed by the table: pH 7, water counted as 1, one choice of magnesium and salt, 25 degrees Celsius. Lower row, you bring it: the concentrations in the cell, the temperature of the cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
