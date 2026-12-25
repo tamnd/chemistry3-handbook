@@ -57,7 +57,7 @@ Three amines with one, two and three carbon neighbours beside the nitrogen atom.
 With the cation of $E = -5.53$, propan-1-amine has 23,000 L/(mol s) and 2-methylpropan-2-amine 1700. The crowd costs a factor of 14. This cost is *inside* the $N$ of the amine, for doors like those of our family. For a cation with a narrower door it would be larger, and the equation could not know it. That was the grain of truth in **C**. The database says it in plain words: the equation has no steric effects in it, and one should not use it for bulky partners [@mayrdatabase2026].
 
 ::: remark {title="Quick to come, quick to go"}
-The number $N$ says how fast a bond is made. It does not say how firm the bond is. DABCO and DMAP in acetonitrile show it. With the same cation DABCO is about 1000 times as fast, but its bond is weaker: the constant of the balance is more than a hundred times *smaller* [@mayr2012]. A good nucleophile can be a good leaving group as well. Which of the two you need depends on what the partner is there for, and a helper that should go away again needs both.
+The number $N$ says how fast a bond is made. It does not say how firm the bond is. DABCO and DMAP in acetonitrile show it. With the same cation DABCO is about 1000 times as fast, but its bond is weaker: the constant of the balance is more than a hundred times *smaller* [@mayr2012]. So a good nucleophile can be a good leaving group as well. "How soon?" and "how firmly?" are two questions, and $N$ answers the first one only.
 :::
 
 ## How far off may it be? {#sec:may-error}

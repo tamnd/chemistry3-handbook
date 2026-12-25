@@ -58,11 +58,11 @@ One line, three points, nine powers of ten.
 
 ## Try all pairs {#sec:may-pairs}
 
-::: figure fig:may-pick {fig=o3-10-wall-chart width=1 interactive=pick-a-pair}
-In the web edition you choose a cation and a partner from two short lists and read the constant and the half-life. The printed book shows the two ladders again. All numbers foretell one rate constant in a thin solution in a laboratory. They do not say whether a mixture is safe.
+::: figure fig:may-pick {fig=o3-10-pick-a-pair width=1 interactive=pick-a-pair}
+All pairs of six cations and seven partners, with the half-life of the cation. A partner that is no liquid of its own has 1 mol/L. In the web edition you choose a pair and read the constant as well. The numbers foretell one rate constant in a thin solution in a laboratory. They do not say whether a mixture is safe.
 :::
 
-Before you press anything in @fig:may-pick, guess. Which pair of the list is the slowest one? How long does it take, a week or a century? Then look. And keep in mind what stands under the figure: a small number is no permission. "Never" is about a rate, never about a danger, and nobody mixes cleaners or other products of the house because of such numbers.
+Before you look at @fig:may-pick, guess. Which pair of the list is the slowest one? How long does it take, a week or a century? Then look. And keep in mind what stands under the figure: a small number is no permission. "Never" is about a rate, never about a danger, and nobody mixes cleaners or other products of the house because of such numbers.
 
 ## Two partners, one cation {#sec:may-race}
 

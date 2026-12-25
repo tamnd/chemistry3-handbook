@@ -60,7 +60,7 @@ The pair of the example was half done after 0.04 to 0.13 s. Many pairs are far s
 From a clock on the wall to an instrument for a millionth of a second, on one line. The bars show for which half-lives each way is good. The borders are rough.
 :::
 
-No. If the half-life is minutes, an ordinary spectrometer and a clock are enough. For a tenth of a second one needs a stopped flow, which mixes in about a thousandth of a second (@def:jum-stopped-flow). For a millionth of a second no mixer is quick enough, and one needs instruments that watch an ion from the moment when it appears. The group used all of these ways, and the shortest runs of the paper of 2012 took place on the scale of millionths and billionths of a second [@mayr2012].
+No. If the half-life is minutes, an ordinary spectrometer and a clock are enough. For a tenth of a second one needs a stopped flow, which mixes in about a thousandth of a second (@def:jum-stopped-flow). For a millionth of a second no mixer is quick enough, and one needs instruments that do without a mixer. The group used all of these ways, and the shortest runs of the paper of 2012 took place on the scale of millionths and billionths of a second [@mayr2012].
 
 There is a cheaper trick, too. Do you see it in @eq:may-kobs? If a run is too fast, take less of the partner. Half the concentration doubles the half-life. But this helps for two or three powers of ten and no more, because soon there is too little of the partner to be in excess.
 

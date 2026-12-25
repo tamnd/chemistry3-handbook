@@ -1,0 +1,15 @@
+key: mayr2012
+type: article
+authors: [Herbert Mayr, Sami Lakhdar, Biplab Maji, Armin R. Ofial]
+title: "A quantitative approach to nucleophilic organocatalysis"
+journal: Beilstein Journal of Organic Chemistry
+volume: 8
+year: 2012
+pages: 1458-1478
+doi: 10.3762/bjoc.8.166
+url: https://www.beilstein-journals.org/bjoc/articles/8/166
+accessed: 2026-12-24
+open: true
+note: "Open, with the licence CC BY 2.0. The whole paper was read. In one place the text gives 160 as the factor between two constants of a balance, and the numbers in the picture beside it give about 650."
+uses:
+  O3/10: "The five runs of one pair, the bend of the line of DABCO, the rates of DMAP for the data lab, thirteen foretold and measured constants, and why the equation has N + E in it."

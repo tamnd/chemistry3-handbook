@@ -44,8 +44,8 @@ Compare this with Chapter 4. There, an ammonium ion that moved from water to dim
 
 The solvent can be the partner itself. In Section 10.3 it was 80 % ethanol. What if we change the mixture? Guess first: which one takes a cation faster, pure water or pure ethanol?
 
-::: figure fig:may-mixtures {fig=o3-10-same-chloride-five-solvents width=1 interactive=water-share-slider}
-In the web edition you go through nine measured mixtures of water and ethanol, and you see the number of the *solvent* and the half-life of a cation in it. The printed book shows the numbers of the chloride ion again, which follow the same trend.
+::: figure fig:may-mixtures {fig=o3-10-water-share-slider width=1 interactive=water-share-slider}
+Nine measured mixtures of water and ethanol, and how long the cation with $E = -4.72$ lives in each of them. In the web edition you go from mixture to mixture and see the two numbers of the *solvent*.
 :::
 
 | Ethanol by volume | $N$ of the solvent | $s_\mathrm{N}$ | Half-life of the cation with $E = -4.72$ |

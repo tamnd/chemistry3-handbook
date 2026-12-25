@@ -903,13 +903,13 @@
   term:
     en: nucleophilicity
     vi: tính nucleophile
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [nucleophile, rate-constant]
 - id: electrophilicity
   term:
     en: electrophilicity
     vi: tính electrophile
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [electrophile, rate-constant]
 - id: mayr-equation
   term:
@@ -917,7 +917,7 @@
     vi: phương trình Mayr
   forms:
     en: ["Mayr's equation"]
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [nucleophilicity, electrophilicity]
 - id: ion-pair
   term:

@@ -89,7 +89,7 @@ Two runs are enough for the two numbers. They are not enough to see whether the 
 :::
 
 ::: example ex:may-new-partner (Two runs with a pyridine)
-*4-(Dimethylamino)pyridine, DMAP for short, helps many reactions along. (It is fatal in contact with skin and toxic when swallowed [@pubchem2026].) In acetonitrile, a liquid that catches fire easily and is harmful to breathe or swallow, it has $\lg k = 6.16$ with a cation of $E = -5.53$ and $\lg k = 3.77$ with one of $E = -9.45$ [@mayr2012]. What are its numbers?*
+*4-(Dimethylamino)pyridine, DMAP for short, is fatal in contact with skin and toxic when swallowed [@pubchem2026]. We need two of its measured rates only. In acetonitrile, a liquid that catches fire easily and is harmful to breathe or swallow, it has $\lg k = 6.16$ with a cation of $E = -5.53$ and $\lg k = 3.77$ with one of $E = -9.45$ [@mayr2012]. What are its numbers?*
 
 *Solution.* From @eq:may-s, $s_\mathrm{N} = (6.16 - 3.77)/(9.45 - 5.53) = 2.39/3.92 = 0.61$. From @eq:may-n, $N = 6.16/0.61 + 5.53 = 15.6$.
 

@@ -1,0 +1,11 @@
+key: wikipedianucleophile2026
+type: web
+title: "Nucleophile"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Nucleophile
+accessed: 2026-12-25
+open: true
+note: "A general article with the steps from Ingold's words to the scale of Mayr."
+uses:
+  O3/10: "Who proposed what and when: Ingold 1933, Swain and Scott 1953, Ritchie 1972, Mayr and Patz 1994; and the two choices that fix the zero and the slope of the scale."
