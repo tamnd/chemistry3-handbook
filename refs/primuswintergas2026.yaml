@@ -1,0 +1,11 @@
+key: primuswintergas2026
+type: web
+title: "Winter Gas"
+publisher: Primus
+year: 2026
+url: https://primusequipment.com/en/products/winter-gas
+accessed: 2026-12-24
+open: true
+note: "The page of the maker for one gas cartridge: the shares of propane and isobutane, and the coldest night for which it is sold. It does not say if the shares are of the mass. The year is the year of reading."
+uses:
+  T1/07: "The mixture of one cartridge for the winter."
