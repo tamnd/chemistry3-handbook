@@ -32,7 +32,7 @@ How glutamate gets its ammonia. The phosphate goes from ATP to glutamate, and th
 ::: example ex:fre-partner (Glutamine with ATP and without)
 The joining of ammonia to glutamate has +14.8 kJ/mol, and ATP with water has −30.5 kJ/mol, both at pH 7 and 25 °C. What are the two constants, with ATP and without it?
 
-*Without ATP:* $K' = e^{-14.8/2.479} = 0.0026$. At rest there is very little glutamine.
+*Without ATP:* $K' = e^{-14.8/2.479} = 0.0026$. At rest there is next to no glutamine.
 
 *With ATP:* the sum is $14.8 - 30.5 = -15.7$ kJ/mol, and water drops out:
 $$ \text{glutamate} + \ce{NH3} + \text{ATP} \to \text{glutamine} + \text{ADP} + \text{phosphate}, \qquad K' = e^{15.7/2.479} = 560. $$

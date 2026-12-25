@@ -12,7 +12,7 @@ You cannot (@fig:fre-tub-and-jar). A photo shows levels and no flow. But close t
 Two levels that stand still. In the tub 6 litres come in and 6 litres go out in each minute. In the jar nothing comes and nothing goes.
 :::
 
-The jar is at equilibrium. The tub is in a *steady state*. This word comes from the engineers, who use it for a plant in which each vessel keeps its content while everything flows through (@sec:mbl-steady). A cell is such a plant. When we say that a red blood cell "has" 0.083 mmol/L of glucose 6-phosphate, we speak of a level in a tub. The molecules that make up this level now will be gone very soon. Others will be there instead.
+The jar is at equilibrium. The tub is in a *steady state*. This word comes from the engineers, who use it for a plant in which each vessel keeps its content while everything flows through (@sec:mbl-steady). A cell is such a plant. When we say that a red blood cell "has" 0.083 mmol/L of glucose 6-phosphate, we speak of a level in a tub. The molecules that make up this level now will soon be gone. Others will be there instead.
 
 | | At rest | In a steady flow |
 | ------------------ | ---------------------- | ---------------------- |

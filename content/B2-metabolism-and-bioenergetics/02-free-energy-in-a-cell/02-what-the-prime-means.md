@@ -36,7 +36,7 @@ The standard value of a step that gives off one hydrogen ion, against the pH, at
 
 *The temperature.* Almost all tables are for 25 °C, and you are at 37 °C. For most steps this moves the standard value by a few kilojoules at most. But the factor $RT$ in front of the logarithm is known exactly, so we always use the $RT$ of 37 °C for a warm cell.
 
-Now compare two books. One says −30.5 kJ/mol for ATP, another one says −28, and a third one −36. *Which one is wrong?* Perhaps none. They have held different things fixed. A standard value without its pH, its magnesium and its temperature is like a height without the words "above the sea". We take −30.5 kJ/mol in the whole volume, so that all the sums fit together.
+Now compare two books. One says −30.5 kJ/mol for ATP, another one says −28, and a third one −36. *Which one is wrong?* Perhaps none. They have held different things fixed. The free table had a −36 itself, in its first form without magnesium [@equilibratorfaq2026]. A standard value without its pH, its magnesium and its temperature is like a height without the words "above the sea". We take −30.5 kJ/mol in the whole volume, so that all the sums fit together.
 
 ## What the prime does not hold {#sec:fre-not-held}
 

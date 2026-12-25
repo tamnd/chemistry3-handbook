@@ -74,7 +74,7 @@ $RT\ln 10 = 2.579 \times 2.303 = 5.94$ kJ/mol at 37 Â°C, and 5.71 kJ/mol at 25 Â
 
 Remember the 6. It is the most useful number of this chapter. In a cell the concentrations go from less than a thousandth of a millimole in a litre to some tens of millimoles, and this gives room for factors of a hundred or a thousand. So a cell can turn over a hill of 10 or 15 kJ/mol by its mixture. It cannot do this with 40.
 
-And one more warning. The energy says *which way*, and it says nothing about *how fast*. Without the enzyme our sugar would stay what it is for a very long time, although it stands on a slope. The enzyme opens the road in both directions and moves no resting place (@sec:cou-not-coupled).
+And one more warning. The energy says *which way*, and it says nothing about *how fast*. Without the enzyme our sugar would stay what it is for years, although it stands on a slope. The enzyme opens the road in both directions and moves no resting place (@sec:cou-not-coupled).
 
 ::: check chk:fre-which-way
 @fig:fre-check-way has three steps, A, B and C. For each one a disc shows $Q$, and a bar shows $K'$.

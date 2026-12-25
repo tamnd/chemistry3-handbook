@@ -73,7 +73,7 @@ A logarithm is kind to people who measure. An error of 50 percent in a ratio is 
 | 8 | 0.25 | +0.8 | ±1.0 | no |
 | 10 | 29 | −23.0 | ±2.1 | yes, far below zero |
 
-The mixture turns the hill of step 2 over, and with a doubt of 20 percent the sign is safe. In step 8 it does not quite manage it. For this step the path itself gives the better answer. It runs forward, so the true value is a little below zero, and the ratio is smaller than 0.18. In step 10 even a very bad laboratory could not change the sign.
+The mixture turns the hill of step 2 over, and with a doubt of 20 percent the sign is safe. In step 8 it just fails to do so. For this step the path itself gives the better answer. It runs forward, so the true value is a little below zero, and the ratio is smaller than 0.18. In step 10 even a bad laboratory could not change the sign.
 
 ### What your result rules out
 
