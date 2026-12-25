@@ -1,0 +1,12 @@
+key: evans1959
+type: article
+authors: [D. F. Evans]
+title: "The determination of the paramagnetic susceptibility of substances in solution by nuclear magnetic resonance"
+journal: Journal of the Chemical Society
+year: 1959
+pages: "2003 to 2005"
+doi: 10.1039/jr9590002003
+open: false
+note: "Not opened: we know its title and its place from Crossref. The method is described after asik2020."
+uses:
+  I2/06: "The first paper on the method, by its title."

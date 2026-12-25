@@ -1,0 +1,44 @@
+# I2, chapter 6. Curie's law for ions that stand far apart and have n single electrons. chi_m T = n (n + 2) / 8 in cm3 K/mol. By hand: n = 5 at 290 K:
+# 35 / 8 = 4.375, 4.375 / 290 = 0.015086, so 15,086 millionths; n = 1 at 50 K: 0.375 / 50 = 0.0075; moment root 35 = 5.92, root 3 = 1.73.
+inputs:
+  - key: kelvin
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 50
+    max: 300
+    step: 5
+    start: 290
+  - key: n
+    label: {en: "Single electrons on each ion", vi: "Số electron đơn độc trên mỗi ion"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: chi
+    label: {en: "Molar susceptibility, 10⁻⁶ cm³/mol", vi: "Độ cảm từ mol, 10⁻⁶ cm³/mol"}
+    unit: ""
+    digits: 0
+  - key: product
+    label: {en: "Times the temperature, cm³ K/mol", vi: "Nhân với nhiệt độ, cm³ K/mol"}
+    unit: ""
+    digits: 2
+  - key: moment
+    label: {en: "Moment in Bohr magnetons", vi: "Mômen tính bằng magneton Bohr"}
+    unit: ""
+    digits: 2
+say:
+  warm:
+    en: "Warm: the magnet pulls weakly. Make it colder and watch the two dots."
+    vi: "Ấm: nam châm kéo yếu. Hãy hạ nhiệt độ và nhìn hai chấm."
+  cold:
+    en: "Cold: the pull is strong, but the product on the right has not changed."
+    vi: "Lạnh: lực kéo mạnh, nhưng tích ở bên phải không đổi."
+checks:
+  - in: {kelvin: 290, n: 5}
+    out: {chi: 15086, product: 4.375, moment: 5.916, say: warm}
+  - in: {kelvin: 50, n: 1}
+    out: {chi: 7500, product: 0.375, moment: 1.732, say: cold}
+  - in: {kelvin: 50, n: 5}
+    out: {chi: 87500, product: 4.375, moment: 5.916, say: cold}
+  - in: {kelvin: 100, n: 2}
+    out: {chi: 10000, product: 1.0, moment: 2.828, say: cold}

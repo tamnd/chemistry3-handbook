@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-08-one-sigma-cloud from figs/I2/i2-08-one-sigma-cloud.py, function one_sigma_cloud; fig:mlo-one-sigma -->
-<metadata id="m3-figure">{"name": "i2-08-one-sigma-cloud", "source": "figs/I2/i2-08-one-sigma-cloud.py", "function": "one_sigma_cloud", "labels": ["fig:mlo-one-sigma"], "sha256": "2248b71b659a052d66c77ae3315a79531a4ed0c8a130a448d59d9daf19c6a2c1", "kind": "orbital", "alt": "Three drawings of the same two clouds. Apart: the cloud z squared of a metal with a plus lobe up, and above it a round plus cloud of a ligand. Added: the two plus parts flow together between the atoms, words: low, the electrons are between the two. Cancelled: the ligand cloud is minus, a broken line of the node lies between, words: high."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-one-sigma-cloud", "source": "figs/I2/i2-08-one-sigma-cloud.py", "function": "one_sigma_cloud", "labels": ["fig:mlo-one-sigma"], "sha256": "4125786a2206448f6cb8fa3b86eac80416f25c87118dc6b7c2dddc8bdf9c3f15", "kind": "orbital", "alt": "Three drawings of the same two clouds. Apart: the cloud z squared of a metal with a plus lobe up, and above it a round plus cloud of a ligand. Added: the two plus parts flow together between the atoms, words: low, the electrons are between the two. Cancelled: the ligand cloud is minus, a broken line of the node lies between, words: high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="205.27pt" viewBox="0 0 377.53 205.27">
 <!-- figure i2-08-same-gap-new-reason from figs/I2/i2-08-same-gap-new-reason.py, function same_gap_new_reason; fig:mlo-same-gap -->
-<metadata id="m3-figure">{"name": "i2-08-same-gap-new-reason", "source": "figs/I2/i2-08-same-gap-new-reason.py", "function": "same_gap_new_reason", "labels": ["fig:mlo-same-gap"], "sha256": "0a88151e39b69b2244a3441057efb87690677e72935e5a9656908e7213512787", "kind": "energy-profile", "alt": "Left the crystal field: two shelves, three below and two above, with the gap, words: charges push. Right the ladder: the same three and two levels in a frame, the gap between them, and six filled levels far below, words: overlap pushes the upper two. The three t2g levels are drawn at the same height on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-same-gap-new-reason", "source": "figs/I2/i2-08-same-gap-new-reason.py", "function": "same_gap_new_reason", "labels": ["fig:mlo-same-gap"], "sha256": "0dde12b8ba66f7ae1bb077482678f469cfc0a0de525c8c48fd726bffc3e59439", "kind": "energy-profile", "alt": "Left the crystal field: two shelves, three below and two above, with the gap, words: charges push. Right the ladder: the same three and two levels in a frame, the gap between them, and six filled levels far below, words: overlap pushes the upper two. The three t2g levels are drawn at the same height on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
