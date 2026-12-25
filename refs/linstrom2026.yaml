@@ -32,6 +32,7 @@ uses:
   P1/14: The equations of Antoine for bromine and iodine (Stull 1947), which give their boiling points.
   P3/05: "The melting point of carbon monoxide and the entropy of solid sucrose."
   P3/10: The constants of Henry's law at 298 K for carbon dioxide (0.035 mol for a kilogram and one bar, 2400 K), oxygen (0.0013, 1700 K) and nitrogen (0.00065, 1300 K), and the vapour pressure of water. Read on 2026-12-23.
+  P6/09: "The melting point of carbon monoxide."
   Q1/10: "The vibration, the length and the energy to break the ions H2+, HD+ and D2+, and the constants of H2 and Li2."
   Q1/11: "The length 1.5957 angstrom and the dipole 5.8820 D of lithium hydride, the vibration of H2, 4401.21 per centimetre, the constants of its turning, and the electron affinities of hydrogen and fluorine. Read on 2026-12-23."
   Q1/12: "The heats of formation of nine gases for the heats of hydrogenation of benzene, naphthalene, cyclohexadiene, cyclohexene, butadiene and 1-butene. The table is in data/Q1/heats-of-hydrogenation. Read on 2026-12-23."
@@ -42,5 +43,6 @@ uses:
   S14/09: "The boiling points of neon, ethene, 2-methylpropane, 2,2-dimethylbutane, decane, undecane and 2-propanol (neon from the equation of Antoine of Stull 1947), the melting points of fluorine and chlorine, the heat of boiling of 2-propanol (45 kJ/mol, give or take 3) and the melting points of eicosane and 2,2-dimethylpropane. Read on 2026-12-23."
   S14/10: "The boiling point of methanethiol, 279.1 K, and the heat capacities of liquid ethanol (112.4 J/(mol K)) and octane (255.68). Read on 2026-12-23."
   S14/11: "The heat that solid carbon dioxide takes when it turns into a gas, 25.2 kJ/mol (Giauque and Egan 1937), and the heats of formation of SiO2 as a gas and of the atoms Si and O (Chase 1998). Read on 2026-12-23."
+  O3/02: "Heats of formation of chains, branched alkanes, rings and radicals."
   T1/07: "The heats of formation of propane and butane as gases (Pittam and Pilcher 1972), for the heat that a cartridge can give. Read on 2026-12-24."
   T1/11: "The heats of formation of ammonia (-45.90 kJ/mol) and of water as a gas (-241.83 kJ/mol), both of Chase 1998. Read on 2026-12-24."
