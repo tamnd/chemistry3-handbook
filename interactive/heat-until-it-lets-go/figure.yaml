@@ -1,0 +1,42 @@
+# M1, chapter 8. Ten units and one living end in the pure liquid are warmed. The heat of growth is -70 kJ/mol and the entropy
+# -104 J/(mol K). The still picture is figs/M1/m1-08-heat-until-it-lets-go.py. The count is a mean, rounded to whole units.
+inputs:
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: 25
+    max: 425
+    step: 5
+    start: 200
+readout:
+  - key: part
+    label: {en: "Free monomer in balance, as a part of the pure liquid", vi: "Monome tự do khi cân bằng, tính theo phần của chất lỏng tinh khiết"}
+    unit: "%"
+    digits: 1
+  - key: free
+    label: {en: "Free units of ten", vi: "Số mắt xích tự do trong mười"}
+    unit: ""
+    digits: 0
+say:
+  whole:
+    en: "The chain is whole. A little monomer is free, but it is less than half a unit of ten."
+    vi: "Mạch còn nguyên. Có một ít monome tự do, nhưng chưa tới nửa mắt xích trong mười."
+  some:
+    en: "A part of the units is free. The chain is shorter, and it stays so as long as the temperature stays."
+    vi: "Một phần mắt xích đã tự do. Mạch ngắn hơn, và nó giữ như thế chừng nào nhiệt độ còn giữ."
+  gone:
+    en: "This is above the ceiling. Nothing holds the units together any more, and only the end is left."
+    vi: "Đây là trên trần. Không còn gì giữ các mắt xích lại với nhau, và chỉ còn đầu mạch."
+# By hand: exp(-70000/(8.314 T) + 12.51) is 0.0051 at 200 °C, 0.113 at 300 °C, 0.366 at 350 °C and 0.912 at 395 °C; the ceiling is 400 °C.
+checks:
+  - in: {t: 25}
+    out: {part: 0, free: 0, say: whole}
+  - in: {t: 200}
+    out: {part: 0.5, free: 0, say: whole}
+  - in: {t: 300}
+    out: {part: 11.3, free: 1, say: some}
+  - in: {t: 350}
+    out: {free: 4, say: some}
+  - in: {t: 395}
+    out: {free: 9, say: some}
+  - in: {t: 405}
+    out: {part: 100, free: 9, say: gone}

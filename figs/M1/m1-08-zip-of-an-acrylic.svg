@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure m1-08-zip-of-an-acrylic from figs/M1/m1-08-zip-of-an-acrylic.py, function f; fig:cei-zip -->
-<metadata id="m3-figure">{"name": "m1-08-zip-of-an-acrylic", "source": "figs/M1/m1-08-zip-of-an-acrylic.py", "function": "f", "labels": ["fig:cei-zip"], "sha256": "35568fe1e73bde4b57e9621725fbb9a60a7992fc6b7a343fc9ae02da41f193b4", "kind": "mechanism", "alt": "Left, the end of a chain with two units and one single electron on the last carbon atom. Three half arrows: from the single electron to the bond beside it, from the next bond to the same place, and from this bond to the carbon atom before it. Right, the chain with one unit less and a single electron at its new end, and a molecule of methyl methacrylate."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-zip-of-an-acrylic", "source": "figs/M1/m1-08-zip-of-an-acrylic.py", "function": "f", "labels": ["fig:cei-zip"], "sha256": "c646e8a488e95315a3d2d201fe8ca4ae292f2ef45b7f38a4e09cc1a859a985c3", "kind": "mechanism", "alt": "Left, the end of a chain with two units and one single electron on the last carbon atom. Three half arrows: from the single electron to the bond beside it, from the next bond to the same place, and from this bond to the carbon atom before it. Right, the chain with one unit less and a single electron at its new end, and a molecule of methyl methacrylate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

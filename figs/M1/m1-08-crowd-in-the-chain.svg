@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure m1-08-crowd-in-the-chain from figs/M1/m1-08-crowd-in-the-chain.py, function f; fig:cei-crowd -->
-<metadata id="m3-figure">{"name": "m1-08-crowd-in-the-chain", "source": "figs/M1/m1-08-crowd-in-the-chain.py", "function": "f", "labels": ["fig:cei-crowd"], "sha256": "fe648d28976b35b294796c01350c257811d7bc392d881f07ae5ba3121953044c", "kind": "molecule-3d", "alt": "Two ball and stick models of short chains. Left, 2,4,6-trimethylheptane, with room between the methyl groups. Right, 2,2,4,4,6,6-hexamethylheptane, where the methyl groups fill the space around the chain. The angle at the middle carbon atoms is 116 degrees on the left and 124 degrees on the right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-crowd-in-the-chain", "source": "figs/M1/m1-08-crowd-in-the-chain.py", "function": "f", "labels": ["fig:cei-crowd"], "sha256": "7ad98239b95d42099ebc43dbe98c8a91a5c1a39043d96221bbb57e4248f4fedd", "kind": "molecule-3d", "alt": "Two ball and stick models of short chains. Left, 2,4,6-trimethylheptane, with room between the methyl groups. Right, 2,2,4,4,6,6-hexamethylheptane, where the methyl groups fill the space around the chain. The angle at the middle carbon atoms is 116 degrees on the left and 124 degrees on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

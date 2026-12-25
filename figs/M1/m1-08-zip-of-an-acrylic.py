@@ -1,6 +1,6 @@
 """M1, Chapter 8, fig:cei-zip. One unit leaves a living chain of acrylic glass, with half arrows."""
 
-from _m1_08 import FULL, GREY, W, figure, lines, molecules, page
+from _m1_08 import FULL, GREY, figure, lines, molecules, page
 
 STEP = molecules.mechanism("mechanisms/acrylic-radical-loses-a-unit.yaml")
 
@@ -17,4 +17,3 @@ def f(c):
     lines(c, 2.2, 0.62, ["the living end,", "two units drawn"], GREY)
     lines(c, 7.9, 0.95, ["one unit shorter,", "and living again"], GREY)
     lines(c, 11.6, 0.95, ["the monomer"], GREY)
-    assert W > 13

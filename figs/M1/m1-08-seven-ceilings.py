@@ -24,5 +24,6 @@ def f(c):
         c.segment((x, y), (x, h), color="muted", width=0.7)
         twice = name in TWICE
         dot(c, (x, y), "open" if twice else "full", TWO if twice else ONE, 0.12)
-        words(c, x, h + 0.55, "2-methylpropene" if name == "isobutene" else name)
+        side, move = {"methyl methacrylate": ("right", -0.2), "butadiene": ("left", 0.25)}.get(name, ("center", 0))
+        words(c, x + move, h + 0.55, "2-methylpropene" if name == "isobutene" else name, pos=side)
         words(c, x, h + 0.17, str(t), TWO if twice else ONE)
