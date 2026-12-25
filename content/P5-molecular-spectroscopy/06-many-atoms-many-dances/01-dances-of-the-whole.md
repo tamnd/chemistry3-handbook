@@ -18,7 +18,7 @@ One H atom of water was pulled out along its bond. Top: how far this bond is str
 
 This is why the light knows the dances and not the bonds. A wave with one frequency pushes in one beat. A motion that has *one* beat can answer it. A bond has two beats mixed together, so it is no partner for this wave.
 
-@fig:nmd-dances has the dances of two molecules. The arrows show where each atom goes. In the next half of the swing all arrows turn round. Look at the oxygen in water: it moves, too, but little, because it is heavy.
+@fig:nmd-dances has the dances of two molecules. The arrows show where each atom goes. In the next half of the swing all arrows turn round. The oxygen in water moves, too, but it is heavy, so it moves so little that its arrow would hide behind the ball. The figure leaves that arrow out.
 
 ::: figure fig:nmd-dances {fig=p5-06-dances-of-water-and-co2 width=1 interactive=dances-of-water-and-co2}
 The three dances of water and the four of carbon dioxide, computed from the masses and the springs of @sec:nmd-tables and @sec:nmd-three-springs. The arrows are too long: ten times for water, thirty times for the stretching of carbon dioxide and fifteen times for its bend. The places in cm⁻¹ are measured [@nistwatervib2026] [@nistco2vib2026]. In the moving picture you choose a dance, move the molecule through its swing and turn it.
@@ -68,7 +68,7 @@ Left: a turn of carbon dioxide about its own line. No atom goes anywhere. Right:
 
 Not every dance gives an infrared line. You know the reason from Chapter 2: the dipole must change on the way. F7 can say this for each molecule without a sum (@prop:see-raman stands beside it for the other kind of light). For our two molecules you only need to look at the pictures.
 
-*Water.* It has a dipole that points along the middle line. The dance in step makes it longer, the bend makes it longer as well, and the third dance tilts it. All three change the dipole, so all three give a line. They are not equally strong. The bend has the strength 62.5 km/mol, the dance against each other 41.7, and the dance in step only 2.9 [@cccbdbfundamentals2022].
+*Water.* It has a dipole that points along the middle line. The dance in step and the bend make it longer and shorter, and the third dance tilts it. All three change the dipole, so all three give a line. They are not equally strong. The bend has the strength 62.5 km/mol, the dance against each other 41.7, and the dance in step only 2.9 [@cccbdbfundamentals2022].
 
 *Carbon dioxide.* At rest it has no dipole. In step, both oxygen atoms go out together. The two halves stay equal, and there is still no dipole. This dance is dark in infrared light. Against each other, the left half and the right half differ, and a dipole goes to and fro. This is the strong line at 2349 cm⁻¹. The bend pushes the carbon out of the line, and a small dipole stands across the molecule. This is the line at 667 cm⁻¹, which keeps the Earth warm (Chapter 13).
 

@@ -17,7 +17,8 @@ def shared(c):
     for high, low, words in OWNERS:
         x, y = a(high), a(low)
         c.rounded_rect(x, 1.6, y, 2.9, 0.1, color=SHAKE, width=1.0, fill=tint(SHAKE, 0.85))
-        c.text(((x + y) / 2, 3.0), r"\strut " + words, pos="above", size="small", gap=0)
+        middle = a(1800) if low == 1600 else (x + y) / 2                    # its words stay left of the dashed line
+        c.text((middle, 3.0), r"\strut " + words, pos="above", size="small", gap=0)
     c.rounded_rect(a(1500), 1.6, a(500), 2.9, 0.1, color=GREY, width=1.0, fill=tint(GREY, 0.8))
     c.text((a(1000), 2.45), r"\strut bends, C-C, C-O", size="small")
     c.text((a(1000), 2.05), r"\strut all mixed", size="small")

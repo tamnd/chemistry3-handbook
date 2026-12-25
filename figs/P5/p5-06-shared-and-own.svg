@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p5-06-shared-and-own from figs/P5/p5-06-shared-and-own.py, function shared; fig:nmd-shared -->
-<metadata id="m3-figure">{"name": "p5-06-shared-and-own", "source": "figs/P5/p5-06-shared-and-own.py", "function": "shared", "labels": ["fig:nmd-shared"], "sha256": "9e86c7430356e4d19a0b098c67eac517c916d3fa614c4122a4fc1415e6b6e6c0", "kind": "map", "alt": "A scale from 4000 on the left to 500 on the right. Four separate boxes stand on the left: O-H and N-H at 3700 to 3200, C-H at 3150 to 2800, triple bonds at 2300 to 2050, C=O and C=C at 1800 to 1600. From 1500 to 500 lies one large box with bends and single bonds, marked as shared by the whole molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p5-06-shared-and-own", "source": "figs/P5/p5-06-shared-and-own.py", "function": "shared", "labels": ["fig:nmd-shared"], "sha256": "ff82e79b0b8f86d1954163a937181884657e504cf5fd68827fba86a8476b4786", "kind": "map", "alt": "A scale from 4000 on the left to 500 on the right. Four separate boxes stand on the left: O-H and N-H at 3700 to 3200, C-H at 3150 to 2800, triple bonds at 2300 to 2050, C=O and C=C at 1800 to 1600. From 1500 to 500 lies one large box with bends and single bonds, marked as shared by the whole molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,17 +227,17 @@
 <use xlink:href="#glyph-0-9" x="194.542" y="49.508"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="214.371" y="49.508"/>
-<use xlink:href="#glyph-0-26" x="220.151" y="49.508"/>
-<use xlink:href="#glyph-0-17" x="225.073" y="49.508"/>
+<use xlink:href="#glyph-0-22" x="205.036" y="49.508"/>
+<use xlink:href="#glyph-0-26" x="210.816" y="49.508"/>
+<use xlink:href="#glyph-0-17" x="215.737" y="49.508"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="231.103" y="49.508"/>
+<use xlink:href="#glyph-0-20" x="221.768" y="49.508"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="235.3" y="49.508"/>
-<use xlink:href="#glyph-0-26" x="241.08" y="49.508"/>
-<use xlink:href="#glyph-0-22" x="246.002" y="49.508"/>
+<use xlink:href="#glyph-0-22" x="225.965" y="49.508"/>
+<use xlink:href="#glyph-0-26" x="231.745" y="49.508"/>
+<use xlink:href="#glyph-0-22" x="236.666" y="49.508"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="268.641" y="71.264"/>

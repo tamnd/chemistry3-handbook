@@ -12,7 +12,7 @@ From the atoms to the lines, and from the lines back to the springs. On each arr
 - *Coupling.* Two bonds that share an atom feel each other. Two equal tones then become two lines (@def:nmd-coupling).
 - *Two tables.* The springs and the masses are all that you need, and a computer does the last step (@law:nmd-secular).
 - *A forecast.* Three springs from three lines prove nothing. The six lines of $\ce{D2O}$ and HDO that they foretell, within 1.4 percent, prove much (@sec:nmd-turn-the-page).
-- *Its mistake.* The forecast misses always to the same side, because real bonds get tired and H feels it more than D (@ex:nmd-what-is-one-percent).
+- *Its mistake.* The forecast misses nearly always to the same side, because real bonds get tired and H feels it more than D (@ex:nmd-what-is-one-percent).
 - *Two that meet.* Two levels push each other apart. It depends on whether the coupling is larger or smaller than their distance (@law:nmd-two-that-meet).
 - *A line too many.* It can be a Fermi pair, as in carbon dioxide, or a pair of equal places, as in ammonia (@sec:nmd-fermi, @sec:nmd-umbrella).
 - *Names.* Groups with H at the end and double bonds have a place nearly of their own. Below 1500 cm⁻¹ a line belongs to the whole molecule (@sec:nmd-shared).

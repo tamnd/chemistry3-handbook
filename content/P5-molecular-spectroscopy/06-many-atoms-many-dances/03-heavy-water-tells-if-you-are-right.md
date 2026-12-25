@@ -38,7 +38,7 @@ The sum. Divide each line by 130.279 and square it: $\lambda_1$ = 787.8, $\lambd
 *Look back.* The spring of the angle is eleven times softer than the one of the bond. That is why a bend lies lower than a stretching, in water and in nearly every molecule. And $k_{12}$ is small and has a *minus* sign: when one bond gets longer, the other one wants to get a little longer, too. Try it as before and take one H atom away. The bond of the piece that is left, OH, is 97.0 pm long at the lowest point of its valley [@huberherzberg2026], and that of water is 95.8 pm. The sign fits again.
 :::
 
-Two equations with a square have two solutions. The other one is $p$ = 144.8 and $q$ = 367.7 N/m. It would make the angle nearly as stiff as the bond, and the two bonds would pull at each other with a third of a whole bond. We have thrown it away because it is absurd, and @exr:nmd-other-solution throws it away with a measured line.
+Two equations with a square have two solutions. The other one is $p$ = 144.8 and $q$ = 367.7 N/m. It would make the angle nearly as stiff as the bond, and the two bonds would pull at each other with two thirds of the force of a whole bond. We have thrown it away because it is absurd, and @exr:nmd-other-solution throws it away with a measured line.
 
 There is a more serious doubt. How do we know that 3656.65 is the dance *in step* and 3755.79 the one against each other? If you exchange the two, you get springs as well: 768 and *plus* 32 N/m, with the same angle. Both sets give the three lines of water exactly. The lines of water cannot decide between them.
 
@@ -73,7 +73,7 @@ Which part of this success is due to the springs? Be strict. For the dance again
 
 Exchange only *one* H atom. The molecule HDO has no two equal sides any more. The same springs now give 1395, 2697 and 3709 cm⁻¹. Found are 1402.20, 2726.73 and 3707.47 [@nistwatervib2026].
 
-Look at the two upper lines and at their motions (@fig:nmd-half-heavy). In the dance at 2727 cm⁻¹ the O-D bond has 99.5 percent of the stretching. In the dance at 3707 cm⁻¹ the O-H bond has 99.8 percent. Now each bond has a line nearly of its own!
+Look at the two upper lines and at their motions (@fig:nmd-half-heavy). In the dance at 2727 cm⁻¹ the O-D bond has 99.7 percent of the stretching. In the dance at 3707 cm⁻¹ the O-H bond has 99.8 percent. Now each bond has a line nearly of its own!
 
 ::: figure fig:nmd-half-heavy {fig=p5-06-half-heavy-water width=1}
 The stretching dances of water and of half heavy water. The arrows are computed with the springs of @fig:nmd-water-springs and drawn about ten times too long. The places in cm⁻¹ are measured.
@@ -85,7 +85,7 @@ This answers the question at the start of the chapter. The line of an O-H bond t
 
 ## Why always a little too low? {#sec:nmd-one-percent}
 
-Five of the six forecasts are too low, most of them by about one percent. A mistake that always goes to the same side has a reason. Our springs pull in proportion to the stretching. A real bond gets tired (Chapter 4), and a light atom swings farther than a heavy one. So H feels the tired part of the bond more than D does.
+Five of the six forecasts are too low, most of them by about one percent. A mistake that goes nearly always to the same side has a reason. Our springs pull in proportion to the stretching. A real bond gets tired (Chapter 4), and a light atom swings farther than a heavy one. So H feels the tired part of the bond more than D does.
 
 ::: figure fig:nmd-tired {fig=p5-06-why-one-percent width=1}
 The valley of the O-H bond with the lowest level and the first step, for H and for D. The dashed curve is a spring that never gets tired. The two arrows show how much each step has lost.
