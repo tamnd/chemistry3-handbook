@@ -1,0 +1,14 @@
+key: kampjut2020
+type: article
+authors: [Domen Kampjut, Leonid A. Sazanov]
+title: "The coupling mechanism of mammalian respiratory complex I"
+journal: Science
+volume: 370
+year: 2020
+doi: "10.1126/science.abc4209"
+url: https://www.rcsb.org/structure/6ZK9
+accessed: 2026-12-26
+open: true
+note: "The places of the atoms are in entry 6ZK9 of the Protein Data Bank, which was read. The paper was not."
+uses:
+  B2/10: "The row of clusters in Complex I, by our own measurement."

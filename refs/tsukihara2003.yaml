@@ -1,0 +1,15 @@
+key: tsukihara2003
+type: article
+authors: [T. Tsukihara, K. Shimokata, Y. Katayama, H. Shimada, K. Muramoto, H. Aoyama, M. Mochizuki, K. Shinzawa-Itoh, E. Yamashita, M. Yao, Y. Ishimura, S. Yoshikawa]
+title: "The low-spin heme of cytochrome c oxidase as the driving element of the proton-pumping process"
+journal: Proceedings of the National Academy of Sciences of the USA
+volume: 100
+pages: "15304-15309"
+year: 2003
+doi: "10.1073/pnas.2635097100"
+url: https://www.rcsb.org/structure/1V54
+accessed: 2026-12-26
+open: true
+note: "The places of the atoms are in entry 1V54 of the Protein Data Bank, which was read. The paper was not."
+uses:
+  B2/10: "The distances between the metals of Complex IV, by our own measurement."
