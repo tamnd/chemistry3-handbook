@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-08-opening-two-orders from figs/I2/i2-08-opening-two-orders.py, function opening_two_orders; fig:mlo-opening -->
-<metadata id="m3-figure">{"name": "i2-08-opening-two-orders", "source": "figs/I2/i2-08-opening-two-orders.py", "function": "opening_two_orders", "labels": ["fig:mlo-opening"], "sha256": "028f14714b8f3db6d170e017ee60d2f5f712cb41dd8d3bcc35eb60c304e2fea7", "kind": "graph", "alt": "Two columns with the same six ligands, from the largest gap at the top to the smallest at the bottom, joined by lines. Left, from charges: fluoride, cyanide, chloride, water, ammonia, carbon monoxide. Right, measured in 1/cm: carbon monoxide 34,150, cyanide 26,600, ammonia 21,500, water 17,400, fluoride 16,050, chloride 13,000. The lines cross; carbon monoxide goes from the last place to the first."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-opening-two-orders", "source": "figs/I2/i2-08-opening-two-orders.py", "function": "opening_two_orders", "labels": ["fig:mlo-opening"], "sha256": "3ab3bd0b1d77fc6ed739234d8e8510ab04820f32d2bebb2224b595d8cf83922b", "kind": "graph", "alt": "Two columns with the same six ligands, from the largest gap at the top to the smallest at the bottom, joined by lines. Left, from charges: fluoride, cyanide, chloride, water, ammonia, carbon monoxide. Right, measured in 1/cm: carbon monoxide 34,150, cyanide 26,600, ammonia 21,500, water 17,400, fluoride 16,050, chloride 13,000. The lines cross; carbon monoxide goes from the last place to the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

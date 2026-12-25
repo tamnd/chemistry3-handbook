@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.64pt" height="172.87pt" viewBox="0 0 375.64 172.87">
 <!-- figure i2-01-sort-the-salts from figs/I2/i2-01-sort-the-salts.py, function sort_the_salts; fig:wer-sort -->
-<metadata id="m3-figure">{"name": "i2-01-sort-the-salts", "source": "figs/I2/i2-01-sort-the-salts.py", "function": "sort_the_salts", "labels": ["fig:wer-sort"], "sha256": "19f0427b396e146fe1a5b0acb95abddc1f4ccb63c878b287c1816656cc88aabc", "kind": "graph", "alt": "The axis of the molar conductivity with six known salts, which give the groups with no, two, three, four and five ions. An empty ring with a question mark stands above the axis: here the reader puts one more salt."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-sort-the-salts", "source": "figs/I2/i2-01-sort-the-salts.py", "function": "sort_the_salts", "labels": ["fig:wer-sort"], "sha256": "2bdcd34ca4850ccff9cc39da3a3a003d4f4ad226c38f3f15ee3d0e8809928b45", "kind": "graph", "alt": "The axis of the molar conductivity with six known salts, which give the groups with no, two, three, four and five ions. An empty ring with a question mark stands above the axis: here the reader puts one more salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

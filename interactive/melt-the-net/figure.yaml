@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: melted
-    label: {en: "Melted molecules, of 40", vi: "Số phân tử đã tan chảy trong 40 phân tử"}
+    label: {en: "Melted molecules, of 40", vi: "Số phân tử đã nóng chảy, trong 40 phân tử"}
     min: 0
     max: 40
     step: 5
@@ -16,7 +16,7 @@ readout:
 say:
   ice:
     en: "All of it is ice. The dotted lines hold the molecules apart, and the holes stay empty."
-    vi: "Tất cả là nước đá. Các liên kết hydrogen giữ các phân tử cách xa nhau, và các lỗ vẫn trống."
+    vi: "Tất cả là nước đá. Các hàng chấm giữ các phân tử cách xa nhau, và các lỗ vẫn trống."
   both:
     en: "Ice and water. Where the net is broken, molecules slip into the holes, and the level is lower."
     vi: "Nước đá và nước. Ở chỗ mạng lưới bị phá vỡ, các phân tử lọt vào các lỗ trống, và mực nước thấp hơn."

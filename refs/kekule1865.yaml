@@ -1,0 +1,14 @@
+key: kekule1865
+type: article
+authors: [August Kekulé]
+title: "Sur la constitution des substances aromatiques"
+journal: "Bulletin de la Société chimique de Paris"
+volume: 3
+year: 1865
+pages: 98-110
+url: https://archive.org/details/1865-kekule
+accessed: 2026-12-24
+open: true
+note: "In French. Pages 98 to 101 were compared as pictures. The translations in this book are our own."
+uses:
+  F6/08: "The closed chain of six carbon atoms and the forecast of one and of probably three substances."

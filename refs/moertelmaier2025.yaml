@@ -1,0 +1,12 @@
+key: moertelmaier2025
+type: dataset
+authors: [Manuel Moertelmaier, Manuel Kasper, Simon Clark]
+title: "EIS data of 54 21700 cells"
+publisher: Zenodo
+year: 2025
+doi: 10.5281/zenodo.15422339
+accessed: 2026-12-24
+open: true
+note: "Licence CC BY 4.0. The impedance of 54 cylindrical NMC811 lithium-ion cells at 30 % of their charge, 44 frequencies each. The record does not give the height of the wave of current."
+uses:
+  P7/11: "The measured spectra of the first cell and of all 54."

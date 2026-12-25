@@ -1,0 +1,14 @@
+key: haagensmit1952
+type: article
+authors: ["A. J. Haagen-Smit"]
+title: "Chemistry and Physiology of Los Angeles Smog"
+journal: "Industrial & Engineering Chemistry"
+volume: 44
+number: 6
+year: 1952
+pages: "1342-1346"
+doi: 10.1021/ie50510a045
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/05: "Light, nitrogen oxides and hydrocarbons make ozone; what the smog of Los Angeles did to eyes, plants and rubber."

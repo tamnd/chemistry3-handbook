@@ -1,0 +1,13 @@
+key: sicard2020
+type: article
+authors: ["Pierre Sicard", "Elena Paoletti", "Evgenios Agathokleous", "Valda Araminiene", "Chiara Proietti", "Fatimatou Coulibaly", "Alessandra De Marco"]
+title: "Ozone weekend effect in cities: Deep insights for urban air pollution control"
+journal: "Environmental Research"
+volume: 191
+year: 2020
+pages: "110193"
+doi: 10.1016/j.envres.2020.110193
+open: false
+note: "The abstract was read. At 808 stations in cities ozone was 12 percent higher at the weekend, 2005 to 2014."
+uses:
+  E2/05: "More ozone at the weekend in many cities."
