@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="151.27pt" viewBox="0 0 371.1 151.27">
 <!-- figure i2-09-error-hard-explains from figs/I2/i2-09-error-hard-explains.py, function circle; fig:hsb-circle -->
-<metadata id="m3-figure">{"name": "i2-09-error-hard-explains", "source": "figs/I2/i2-09-error-hard-explains.py", "function": "circle", "labels": ["fig:hsb-circle"], "sha256": "ed3e0c11d631c7ba799d946354b75de78211d6045149d5daae2f282130e5ce48", "kind": "drawing", "alt": "Left, two boxes with arrows that go round: it holds iodide, because it is soft; it is soft, because it holds iodide. Right, a box with the words charge, size, loose cloud, and an arrow from it to a box it holds iodide."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-error-hard-explains", "source": "figs/I2/i2-09-error-hard-explains.py", "function": "circle", "labels": ["fig:hsb-circle"], "sha256": "ddf31812f3674e743cd7e23b1bdc15b1e7ab18adda9a05e93326e11abeb9b4a4", "kind": "drawing", "alt": "Left, two boxes with arrows that go round: it holds iodide, because it is soft; it is soft, because it holds iodide. Right, a box with the words charge, size, loose cloud, and an arrow from it to a box it holds iodide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

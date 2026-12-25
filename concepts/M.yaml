@@ -151,13 +151,13 @@
     vi: nhiệt độ trần
   forms:
     en: [ceiling temperatures]
-  home: M1/08-heat-and-the-ceiling
+  home: M1/08-heat-and-the-ceiling/03-the-ceiling
   prerequisites: [chain-growth-polymerization, gibbs-energy, entropy]
 - id: depolymerization
   term:
     en: depolymerization
     vi: sự giải trùng hợp
-  home: M1/08-heat-and-the-ceiling
+  home: M1/08-heat-and-the-ceiling/05-zip-or-tear
   prerequisites: [polymer, ceiling-temperature]
 - id: copolymer
   term:
