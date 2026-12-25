@@ -21,7 +21,7 @@ The third way works, and the tool is light. In Chapter 9 light lifted an electro
 @fig:mag-n2-photoelectron in P1 has shown you the answer of nitrogen: three groups of lines. You saw that the lines agree with the ladder. This chapter asks for more. You will compute the prices yourself. You will explain why one group is a long row and the other two are nearly one line. You will read from a row what *job* the electron had, before you know its name. And you will see what this instrument does not see, because no picture in this chapter is a photograph of an orbital.
 
 ::: figure fig:pes-three-views {fig=p5-11-fast-means-held-weakly width=1}
-One electron in three views. A sum of money, a molecule and a spectrum. The photon pays 21.22 eV, the way out costs 15.58 eV, and the change of 5.64 eV is the motion of the electron. *A fast electron was held weakly.* The spectrum is calculated from the constants of nitrogen and its ion.
+One electron in three views: a line of a spectrum, a molecule that loses it, and a sum of money. The photon pays 21.22 eV, the way out costs 15.58 eV, and the change of 5.64 eV is the motion of the electron. *A fast electron was held weakly.* The spectrum is calculated from the constants of nitrogen and its ion.
 :::
 
 ## Goals

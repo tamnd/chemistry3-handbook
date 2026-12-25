@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def summary(c):
     page(c, FULL, 2.8)
     a = box(c, 2.0, 5.9, 3.5, 1.1, ["motion of the", "electron, measured"], LOST)
-    b = box(c, 8.0, 5.9, 3.3, 1.1, ["its price"], SHAKE, strong=True)
+    b = box(c, 8.6, 5.9, 2.8, 1.1, ["its price"], SHAKE, strong=True)
     link(c, a, b, "photon less motion")
     d = box(c, 2.0, 3.2, 3.5, 1.1, ["first line", "of each band"], LOST)
     e = box(c, 6.7, 3.2, 3.5, 1.1, ["the row of lines", "after it"], LOST)

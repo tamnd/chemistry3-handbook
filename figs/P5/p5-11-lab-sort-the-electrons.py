@@ -1,7 +1,7 @@
 """P5, Chapter 11, fig:pes-lab-sorted. The scale of the lab with all thirty crosses."""
 
 from _p5 import GREY, LOST, STRUT, cross, page, says
-from _p5_11 import Axis, oval
+from _p5_11 import Axis
 
 from chb.figlib import FULL, figure
 
@@ -19,9 +19,8 @@ def crosses(c):
     for e, n in CROSSES:
         for k in range(n):
             cross(c, ax(e), 1.45 + 0.36 * k, 0.12, colour=LOST, width=1.5)
-    for e, a, y, b, name, words, top in ((15.69, 0.85, 3.25, 2.4, r"$\sigma$", "12 crosses", 5.95), (17.155, 1.75, 1.98, 1.35, r"$\pi$", "12 crosses", 3.65),
-                                         (18.88, 0.95, 2.15, 1.4, r"$\sigma^*$", "6 crosses", 3.85)):
-        c.path(oval(ax(e), y, a, b), color=GREY, width=1.0, dash="dashed")
-        c.text((ax(e), top + 0.55), name, size="large")
-        c.text((ax(e), top + 0.08), STRUT + words, color="mutedtext")
+    for a, b, name, words, top in ((15.38, 16.05, r"$\sigma$", "12 crosses", 5.45), (16.5, 17.8, r"$\pi$", "12 crosses", 2.9), (18.55, 19.25, r"$\sigma^*$", "6 crosses", 3.3)):
+        c.rounded_rect(ax(a), 1.29, ax(b), top, 0.2, color=GREY, width=1.0, dash="dashed")
+        c.text(((ax(a) + ax(b)) / 2, top + 0.75), name, size="large")
+        c.text(((ax(a) + ax(b)) / 2, top + 0.28), STRUT + words, color="mutedtext")
     says(c, 13.35, 6.8, "calculated places, invented numbers")

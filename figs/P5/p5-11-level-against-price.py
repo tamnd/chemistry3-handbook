@@ -28,7 +28,7 @@ def level(c):
     for up, price, name in LEVELS:
         c.segment((ax(price), y(price)), (ax(price), y(up)), color=LOST, width=1.4)
         measured(c, [(ax(price), y(up))], LOST, r=0.09)
-        c.text((ax(price) - 0.1, y(up) + 0.08), name, pos="above left")
+        c.text((ax(price) + 0.1, y(price) - 0.05), name, pos="below right")
     c.text((9.0, 4.6), STRUT + "orbital", pos="right", color="mutedtext", gap=0)
     c.text((11.0, 4.6), STRUT + "too much by", pos="right", color="mutedtext", gap=0)
     for k, (up, price, name) in enumerate(LEVELS):

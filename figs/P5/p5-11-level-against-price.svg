@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.75pt" height="219.87pt" viewBox="0 0 371.75 219.87">
 <!-- figure p5-11-level-against-price from figs/P5/p5-11-level-against-price.py, function level; fig:pes-level-against-price -->
-<metadata id="m3-figure">{"name": "p5-11-level-against-price", "source": "figs/P5/p5-11-level-against-price.py", "function": "level", "labels": ["fig:pes-level-against-price"], "sha256": "e4a4402020d87b61be83db7695e46274b48efebff41a1be228189b8a1fbe26f7", "kind": "graph", "alt": "Minus the computed level against the measured price, both from 10 to 40 electronvolts. A straight line marks equal values. Four points for water lie above it: 32.4 and 36.61, 18.7 and 19.30, 14.8 and 15.72, 12.6 and 13.73."}</metadata>
+<metadata id="m3-figure">{"name": "p5-11-level-against-price", "source": "figs/P5/p5-11-level-against-price.py", "function": "level", "labels": ["fig:pes-level-against-price"], "sha256": "d726490e8c88b33541352e4b86dda4f371b278ab2f4e4d43ffd607df54d226c9", "kind": "graph", "alt": "Minus the computed level against the measured price, both from 10 to 40 electronvolts. A straight line marks equal values. Four points for water lie above it: 32.4 and 36.61, 18.7 and 19.30, 14.8 and 15.72, 12.6 and 13.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -248,40 +248,40 @@
 <use xlink:href="#glyph-0-19" x="249.624" y="44.074"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="166.858" y="32.349"/>
+<use xlink:href="#glyph-1-0" x="190.335" y="72.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="171.025" y="32.349"/>
+<use xlink:href="#glyph-0-7" x="194.502" y="72.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="175.12" y="34.231"/>
+<use xlink:href="#glyph-2-0" x="198.597" y="74.521"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="91.977" y="126.567"/>
+<use xlink:href="#glyph-1-1" x="115.748" y="148.015"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="96.144" y="126.567"/>
+<use xlink:href="#glyph-0-21" x="119.915" y="148.015"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="100.561" y="128.449"/>
+<use xlink:href="#glyph-2-1" x="124.332" y="149.897"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="71.054" y="146.056"/>
+<use xlink:href="#glyph-1-2" x="94.531" y="168.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="75.22" y="146.056"/>
+<use xlink:href="#glyph-0-7" x="98.697" y="168.444"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="79.315" y="147.938"/>
+<use xlink:href="#glyph-2-0" x="102.792" y="170.325"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="58.748" y="156.906"/>
+<use xlink:href="#glyph-1-1" x="82.548" y="181.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="62.915" y="156.906"/>
+<use xlink:href="#glyph-0-21" x="86.715" y="181.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="67.332" y="158.788"/>
+<use xlink:href="#glyph-2-0" x="91.132" y="183.097"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-22" x="249.2" y="94.158"/>

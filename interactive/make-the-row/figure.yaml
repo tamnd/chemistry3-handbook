@@ -1,0 +1,45 @@
+# P5, chapter 11. The row of lines when the ion is longer or shorter than the molecule, with the simple sum for two equal springs.
+# The mass is that of nitrogen and the spring the mean of the second band, 2131 per centimetre. The still picture is figs/P5/p5-11-make-the-row.py.
+inputs:
+  - key: d
+    label: {en: "Change of the bond, <var>d</var>, in pm", vi: "Độ thay đổi của liên kết, <var>d</var>, tính bằng pm"}
+    min: -10
+    max: 10
+    step: 0.1
+    start: 7.7
+readout:
+  - key: mean
+    label: {en: "Mean number of steps", vi: "Số bậc trung bình"}
+    digits: 2
+  - key: first
+    label: {en: "Share of the first line", vi: "Phần của vạch đầu tiên"}
+    unit: "%"
+    digits: 0
+  - key: tallest
+    label: {en: "Steps of the tallest line", vi: "Số bậc của vạch cao nhất"}
+    digits: 0
+say:
+  zero:
+    en: "The bond stays as it was. One line holds everything: this electron did nothing for the length."
+    vi: "Liên kết giữ nguyên. Một vạch chứa tất cả: electron này không ảnh hưởng gì đến độ dài."
+  first:
+    en: "The change is small. The first line is the tallest one."
+    vi: "Thay đổi nhỏ. Vạch đầu tiên là vạch cao nhất."
+  row:
+    en: "The change is large. The first line is no longer the tallest, and a row appears."
+    vi: "Thay đổi lớn. Vạch đầu tiên không còn cao nhất nữa, và một dãy vạch hiện ra."
+  back:
+    en: "The bond of the ion is shorter. A bond that is longer by the same length gives the same row, so the row does not say which it is."
+    vi: "Liên kết của ion ngắn hơn. Một liên kết dài hơn đúng chừng ấy cho cùng một dãy vạch, nên dãy vạch không cho biết là trường hợp nào."
+# mean = 7.0015 x 2131 x d^2 / 674305, and the share of the first line is exp(-mean).
+checks:
+  - in: {d: 0}
+    out: {mean: 0.0, first: 100.0, tallest: 0, say: zero}
+  - in: {d: 5}
+    out: {mean: 0.5531694300057095, first: 57.512410309371894, tallest: 0, say: first}
+  - in: {d: 8}
+    out: {mean: 1.4161137408146165, first: 24.265520788693554, tallest: 1, say: row}
+  - in: {d: 10}
+    out: {mean: 2.212677720022838, first: 10.940729382860647, tallest: 2, say: row}
+  - in: {d: -8}
+    out: {mean: 1.4161137408146165, first: 24.265520788693554, tallest: 1, say: back}

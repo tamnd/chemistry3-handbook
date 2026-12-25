@@ -1,7 +1,7 @@
 """P5, Chapter 11, fig:pes-data-lines. The twelve lines of the lab, one row for each state of the ion."""
 
 from _p5 import LOST, STRUT, page, says
-from _p5_11 import place
+from _p5_11 import rows
 
 from chb.figlib import FULL, figure
 
@@ -16,7 +16,7 @@ def twelve(c):
         return 2.4 + 9.6 * e
 
     for k, s in enumerate("XAB"):
-        y, at = 5.05 - 1.95 * k, [place("N2+", s, v) for v in range(4)]
+        y, at = 5.05 - 1.95 * k, [float(r["place_eV"]) for r in rows("lines.csv") if (r["ion"], r["state"]) == ("N2+", s)]
         c.segment((1.9, y), (11.6, y), width=0.9)
         c.text((0.35, y + 0.5), STRUT + f"state {s}", pos="right", gap=0)
         for v, e in enumerate(at):
