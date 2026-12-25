@@ -1,0 +1,14 @@
+key: wilkin2019
+type: article
+authors: [Richard T. Wilkin, Tony R. Lee, Molly R. Sexton, Steven D. Acree, Robert W. Puls, David W. Blowes, Christopher Kalinowski, Jennifer M. Tilton, Leilani L. Woods]
+title: "Geochemical and Isotope Study of Trichloroethene Degradation in a Zero-Valent Iron Permeable Reactive Barrier: A Twenty-Two-Year Performance Evaluation"
+journal: "Environmental Science & Technology"
+volume: 53
+number: 1
+year: 2019
+pages: "296-306"
+doi: 10.1021/acs.est.8b04081
+open: true
+note: "The manuscript of the authors was read in passages at PubMed Central (PMC6755902): the site, the results for trichloroethene, and the end."
+uses:
+  E2/12: "The size of the wall of Elizabeth City, what came in and what went out in 22 years, and what weakens it."

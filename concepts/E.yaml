@@ -460,7 +460,7 @@
     vi: vệt ô nhiễm
   forms:
     en: [plumes]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/02-a-plume-goes-for-a-walk
   prerequisites: [mixture]
 - id: retardation-factor
   term:
@@ -468,7 +468,7 @@
     vi: hệ số trễ
   forms:
     en: [retardation factors]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/03-slower-than-the-water
   prerequisites: [plume, sorption]
 - id: reactive-barrier
   term:
@@ -476,7 +476,7 @@
     vi: tường phản ứng thấm
   forms:
     en: [reactive walls, permeable reactive barrier]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/04-a-wall-that-works-while-it-stands
   prerequisites: [plume, oxidation-number]
 - id: censored-data
   term:
