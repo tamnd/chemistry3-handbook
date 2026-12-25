@@ -112,9 +112,9 @@ def atom(c, x, y, name, mark=False, r=None):
 
 def water(c, x, y, mark=False, h=False):
     """H2O. mark rings its oxygen atom, h its two hydrogen atoms."""
-    for s in (-1, 1):
-        atom(c, x + 0.33 * s, y - 0.26, "H", h)
     atom(c, x, y, "O", mark)
+    for s in (-1, 1):
+        atom(c, x + (0.37 if mark else 0.33) * s, y - (0.3 if mark else 0.26), "H", h)
 
 
 def co2(c, x, y, mark=(False, False)):

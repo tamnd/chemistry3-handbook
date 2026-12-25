@@ -19,7 +19,7 @@ def workshops(c):
     words(c, 3.15, 1.55, "in the wall", "mutedtext")
     words(c, 10.45, 1.55, "in the stroma", "mutedtext")
     photon(c, (0.35, 6.3), (1.75, 5.0), SUN)
-    words(c, 0.75, 5.35, "light", SUN)
+    words(c, 0.55, 5.2, "light", SUN)
     arrow(c, (0.35, 3.4), (1.5, 3.4), width=1.6)
     words(c, 0.75, 3.75, "H₂O")
     arrow(c, (1.5, 2.0), (0.35, 2.0), width=1.6)

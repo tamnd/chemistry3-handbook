@@ -47,6 +47,6 @@ def views(c):
         up_ = k in (1, 3)
         c.arrow(p, q, color=RED if up_ else ELECTRON, width=2.2 if up_ else 1.4)
     words(c, 9.95, 2.4, "H₂O")
-    words(c, 12.85, 3.3, "NADPH")
+    words(c, 12.6, 3.25, "NADPH")
     lines(c, 10.9, 4.35, ["light"], RED)
     words(c, 11.05, 1.9, "light", RED)

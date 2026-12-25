@@ -97,6 +97,6 @@ Do your own work first.
 
 *Far-red.* Each photon was used equally well under all lamps. So the first reason is out. The plants with far-red took up 29 percent more photons, although each leaf took up a smaller share of what fell on it. They did it with 36 to 43 percent more leaf area. Far-red light is like the light under other leaves, and a plant answers it with larger leaves.
 
-*And the old rule?* A photon of more than 700 nm alone does badly. It can hardly lift an electron in photosystem II. But beside shorter waves it works fully. It feeds photosystem I, and the others are free for photosystem II. This is the Z once more: two lifts, two colours. Robert Emerson saw this in 1957, and it was one of the first hints that there are two photosystems [@zhen2020].
+*And the old rule?* A photon of more than 700 nm by itself does badly. It can hardly lift an electron in photosystem II. But beside shorter waves it works fully. It feeds photosystem I, and the others are free for photosystem II. This is the Z once more: two lifts, two colours. Robert Emerson saw this in 1957, and it was one of the first hints that there are two photosystems [@zhen2020].
 
 *How sure is it?* The 0.057 has an uncertainty of 0.002, and the price is then between 17 and 18 photons. The 30 g for a mole of carbon are a rule of thumb. If it is off by a tenth, the third and the fourth column move by a tenth, and the price of a CO₂ does not move at all. Do you see why?

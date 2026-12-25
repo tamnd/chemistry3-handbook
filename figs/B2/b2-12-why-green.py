@@ -7,7 +7,7 @@ from _b2_12 import BACK, LEAF, graph, page, tint, words
 from chb.figlib import FULL, figure
 
 H = 2.6
-A = ((430, 1.0, 13), (662, 0.78, 9), (410, 0.55, 14), (615, 0.13, 14))
+A = ((430, 1.0, 13), (662, 0.78, 9), (408, 0.35, 12), (615, 0.13, 14))
 B = ((453, 1.05, 11), (642, 0.4, 9), (430, 0.35, 14), (595, 0.09, 14))
 
 
@@ -27,8 +27,8 @@ def green(c):
     c.path([f(x, hill(A, x)) for x in xs], color="#0F6868", width=2.0)
     c.path([f(x, hill(B, x)) for x in xs], color="#B45309", width=2.0, dash="dashed")
     words(c, *f(535, 0.75), "green is left")
-    words(c, *f(426, 1.22), "430", "#0F6868", "left")
-    words(c, *f(462, 1.2), "453", "#B45309", "right")
+    words(c, *f(424, 1.2), "430", "#0F6868", "left")
+    words(c, *f(460, 1.2), "453", "#B45309", "right")
     words(c, *f(669, 0.86), "662", "#0F6868", "right")
     words(c, *f(634, 0.52), "642", "#B45309", "left")
     words(c, *f(672, 1.1), "chlorophyll a", "#0F6868")

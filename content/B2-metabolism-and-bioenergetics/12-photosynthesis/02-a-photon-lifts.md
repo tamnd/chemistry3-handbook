@@ -44,7 +44,7 @@ There is a surprise in this curve. A blue photon of 450 nm brings 266 kJ, half a
 
 ## Many catch, one works {#sec:psn-antenna}
 
-The machine behind a centre can work fast. The centre alone would catch about a hundred times fewer photons than this machine could use [@johnson2016photosynthesis]. It would stand idle nearly all of the time. A leaf does it differently.
+The machine behind a centre can work fast. The centre by itself would catch about a hundred times fewer photons than this machine could use [@johnson2016photosynthesis]. It would stand idle nearly all of the time. A leaf does it differently.
 
 ::: definition def:psn-photosystem (Photosystem) {lean="none: a definition"}
 A **photosystem** is a set of proteins in the wall of the sac that holds many pigments. Most pigments are the *antenna*: they catch light and hand the energy on. A few chlorophylls are the *centre*: there an electron leaves. Plants have two kinds, photosystem II with the centre P680 and photosystem I with the centre P700.

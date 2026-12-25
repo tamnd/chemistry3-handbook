@@ -54,7 +54,7 @@ Now we have six threes, 18 carbon atoms. Three of them came from the air. So one
 The **Calvin cycle** is the path that makes sugar from CO₂ with ATP and NADPH. It has three parts. CO₂ is caught on a sugar with five carbon atoms, the acid that comes out is turned into a small sugar, and five of six small sugars become the sugar with five carbon atoms again.
 :::
 
-The enzymes have two rules. One enzyme joins two pieces and makes a longer one. Another one takes *two* carbon atoms from the end of a long piece and puts them on another piece. No enzyme here moves one carbon alone. And no piece shorter than three is ever left over. Try it with paper in @lab:psn-strips-of-carbon before you look at @fig:psn-dealing.
+The enzymes have two rules. One enzyme joins two pieces and makes a longer one. Another one takes *two* carbon atoms from the end of a long piece and puts them on another piece. No enzyme here moves a single carbon. And no piece shorter than three is ever left over. Try it with paper in @lab:psn-strips-of-carbon before you look at @fig:psn-dealing.
 
 ::: figure fig:psn-dealing {fig=b2-12-five-threes-three-fives width=1}
 How 15 carbon atoms are dealt anew. Two threes make a six. The six gives two carbon atoms to a three, and there is a four and the first five. The four and a three make a seven. The seven gives two to the last three, and there are the second and the third five.

@@ -23,3 +23,7 @@ The table is measured. The moles of carbon, of caught CO₂ and of photons in th
 ## Uncertainty
 
 The table has none, only letters that say which lamps differ. The share of one leaf is not the share of the whole crop.
+
+## The checksum of the page
+
+`zhen2020-page.txt` in `SHA256SUMS` is the text of the page without its tags, as it was read on 2026-12-25. A later copy can have other bytes. Compare the table, and not the checksum.

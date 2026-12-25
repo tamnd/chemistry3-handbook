@@ -81,7 +81,7 @@ The rising line is the three with the COO⁻, and the falling line is the five. 
 :::
 
 ::: solution exr:psn-no-magnesium
-Mg²⁺ has two positive charges, so two H⁺ must come. They sit on two of the four nitrogen atoms. The drawing before has four N around one Mg, and after it two N and two N–H with an empty middle. This is the *first neighbour* at the centre of photosystem II. It takes the lifted electron after about 3 ps. On the ladder its place is a little below the lifted chlorophyll, so the electron falls to it, and above plastoquinone, so the electron can go on. If it stood higher than the lifted chlorophyll, the electron would stay where it is, and after a short time the energy would be light or heat.
+Mg²⁺ has two positive charges, so two H⁺ must come. They sit on two of the four nitrogen atoms. The drawing before has four N around one Mg, and after it two N and two NH with an empty middle. This is the *first neighbour* at the centre of photosystem II. It takes the lifted electron after about 3 ps. On the ladder its place is a little below the lifted chlorophyll, so the electron falls to it, and above plastoquinone, so the electron can go on. If it stood higher than the lifted chlorophyll, the electron would stay where it is, and after a short time the energy would be light or heat.
 :::
 
 ::: hint exr:psn-draw-the-round

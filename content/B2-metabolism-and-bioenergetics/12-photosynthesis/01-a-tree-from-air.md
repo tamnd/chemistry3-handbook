@@ -17,7 +17,7 @@ Where can a plant get carbon? Rain has almost none. Soil has some, but van Helmo
 
 *The sum.* 1000 kg are $\num{1000000}/30 = 33\,300$ mol of CH₂O. This needs 33,300 mol of CO₂, or 1470 kg. It needs as many moles of water, 600 kg. And 33,300 mol of O₂ go off, 1070 kg.
 
-*How much air is this?* One mole of a gas has a volume of 24.79 L at 25 °C and 1 bar. We use this number in the whole chapter. So the CO₂ alone fills 826 m³. In air it is thinned out to 432 parts in a million, and this makes 1.9 million cubic metres of air. That is a cube with an edge of 124 m.
+*How much air is this?* One mole of a gas has a volume of 24.79 L at 25 °C and 1 bar. We use this number in the whole chapter. So the CO₂ by itself fills 826 m³. In air it is thinned out to 432 parts in a million, and this makes 1.9 million cubic metres of air. That is a cube with an edge of 124 m.
 
 *Look back.* The books close: 1470 + 600 = 2070 kg go in, and 1000 + 1070 = 2070 kg come out. The tree weighs less than the CO₂ that it took.
 :::
@@ -52,7 +52,7 @@ One water on the right is new. Its oxygen comes from CO₂. Now you can follow e
 
 For an honest reader there is a catch. CO₂ and water trade oxygen atoms, slowly by themselves and fast with an enzyme that most cells have. So a mark in one of the two does not stay there forever. The experiment had to be quicker than the trade. We say this from general knowledge, and we know the paper of 1941 only by its title and from what others tell about it [@wikipediaruben2026]. A second proof, which does not have this catch, comes in @sec:psn-cluster.
 
-Why does this matter so much? Because it tells you what a leaf really does. Look at the electrons. In water the oxygen atom has them. In sugar the carbon atom has more of them than in CO₂. So the leaf takes electrons *from water* and gives them *to CO₂*. This is the way of Chapter 10, turned round. For one CO₂ there are four of them.
+Why does this matter so much? Because it tells you what a leaf does. Look at the electrons. In water the oxygen atom has them. In sugar the carbon atom has more of them than in CO₂. So the leaf takes electrons *from water* and gives them *to CO₂*. This is the way of Chapter 10, turned round. For one CO₂ there are four of them.
 
 ## A ring with magnesium {#sec:psn-chlorophyll}
 
