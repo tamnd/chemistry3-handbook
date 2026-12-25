@@ -29,8 +29,8 @@ chbFigure("tim-washout-slider", (function () {
       out += '<path d="M' + points.join(" L") + '" fill="none" stroke="' + SALT + '" stroke-width="2.4"/>';
       out += line(X(60), Y0, X(60), Y(m.left), "stroke-dasharray:3 3;stroke-opacity:0.6") + '<circle cx="' + X(60) + '" cy="' + Y(m.left).toFixed(1) + '" r="5" fill="' + SALT + '"/>';
       if (m.tau <= 120) out += '<circle cx="' + X(m.tau).toFixed(1) + '" cy="' + Y(100 * Math.exp(-1)).toFixed(1) + '" r="4" fill="' + WATER + '"/>';
-      out += text(X0 - 24, 24, vi ? "muối, % so với lúc đầu" : "salt, % of the start", "start") + text((X0 + X1) / 2, Y0 + 38, vi ? "thời gian, phút" : "time, minutes");
-      return out + text(X1, 24, (vi ? "thời gian trung bình " : "mean time ") + num(m.tau, 1) + (vi ? " phút" : " min"), "end", WATER);
+      out += text(X0 - 24, 24, vi ? "muối còn lại, %" : "salt, % of the start", "start") + text((X0 + X1) / 2, Y0 + 38, vi ? "thời gian, phút" : "time, minutes");
+      return out + text(X1, 24, (vi ? "thời gian lưu trung bình " : "mean time ") + num(m.tau, 1) + (vi ? " phút" : " min"), "end", WATER);
     },
   };
 })());
