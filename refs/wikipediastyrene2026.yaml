@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Styrene
 accessed: 2026-12-23
 open: true
 note: "Read for the name from storax and for polystyrene."
+uses:
+  M1/08: "The density of liquid styrene, for the concentration of the pure liquid."

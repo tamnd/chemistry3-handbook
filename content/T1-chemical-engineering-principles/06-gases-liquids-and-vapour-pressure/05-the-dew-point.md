@@ -29,7 +29,7 @@ One event in three views. What you see: a wet glass. What the molecules do: at t
 *At the wall* the water is saturated at 14 °C, so $p_\mathrm{w} = p^*(14\,°\mathrm{C}) = \qty{1.60}{kPa}$.
 
 *In the room* the same water stands under the frame of 22 °C, which is 2.65 kPa:
-$$ \varphi = \frac{1.60}{2.65} = 0.60 . $$
+$$ \varphi = \frac{\qty{1.60}{}}{\qty{2.65}{}} = \qty{0.60}{} . $$
 
 *Look back.* You found the humidity with a cup, some ice and a thermometer, and with a table. People used this road for a long time before there were electric instruments. @sec:vap-lab-glass lets you try it.
 :::
@@ -68,7 +68,7 @@ The coil as a box. One stream comes in, and two leave: air with less water, and 
 *Out as vapour:* saturated at 10 °C, $\omega_2 = 0.622 \times 1.23/(101.3 - 1.23) = 7.6$ g/kg.
 
 *The account of the water:* what comes in goes out, as vapour or as liquid.
-$$ m_\text{liquid} = 18.8 - 7.6 = \qty{11.2}{g} \quad \text{for each kilogram of dry air.} $$
+$$ m_\text{liquid} = \qty{18.8}{} - \qty{7.6}{} = \qty{11.2}{g} \quad \text{for each kilogram of dry air.} $$
 
 *In an hour:* 1000 m³ of the warm air have 1130 kg of dry air in them. So 12.6 kg of water run off, more than a bucket.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="251.08pt" viewBox="0 0 375.78 251.08">
 <!-- figure p3-06-lab-water-paper from figs/P3/p3-06-lab-water-paper.py, function paper; fig:gib-lab-water-paper -->
-<metadata id="m3-figure">{"name": "p3-06-lab-water-paper", "source": "figs/P3/p3-06-lab-water-paper.py", "function": "paper", "labels": ["fig:gib-lab-water-paper"], "sha256": "4c30461ea28715537b7a64b46e30d3320ea74f01440d7a8d1d6dd1e1e13870d1", "kind": "drawing", "alt": "Two empty grids side by side for the volume of one mole of water against the temperature from 0 to 60 degrees Celsius. The left one, for 1 bar, runs from 18.00 to 18.30 cubic centimetres. The right one, for 100 bar, runs from 17.90 to 18.20. One square is 2 degrees wide and 0.01 cubic centimetres high in both."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-lab-water-paper", "source": "figs/P3/p3-06-lab-water-paper.py", "function": "paper", "labels": ["fig:gib-lab-water-paper"], "sha256": "2d02b2e69da53d88d8351b8708169333bb4db7452a8c01f965c8e4401aef3e1f", "kind": "drawing", "alt": "Two empty grids side by side for the volume of one mole of water against the temperature from 0 to 60 degrees Celsius. The left one, for 1 bar, runs from 18.00 to 18.30 cubic centimetres. The right one, for 100 bar, runs from 17.90 to 18.20. One square is 2 degrees wide and 0.01 cubic centimetres high in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

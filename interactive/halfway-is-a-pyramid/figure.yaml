@@ -1,0 +1,70 @@
+# F7, chapter 14. The shape on the way of Berry with the pivot at the top, and a turn about the pivot. The still picture is figs/F7/f7-14-halfway-is-a-pyramid.py.
+# The checks: the turn is a matrix in Python, and the number is the distance of the worst atom from the nearest place.
+uses: space
+inputs:
+  - key: spin
+    label: {en: "Turn about the pivot, degrees", vi: "Quay quanh nguyên tử trụ, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: step
+    label: {en: "How far on the way, percent", vi: "Đã đi bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 10
+    start: 50
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: gap
+    label: {en: "Worst atom from the nearest place, Å", vi: "Nguyên tử tệ nhất cách chỗ gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "Broken circles mark the places. Turn the shape about the ringed atom, and look for turns that fit."
+    vi: "Các vòng tròn nét đứt đánh dấu các chỗ. Hãy quay hình quanh nguyên tử có vòng và tìm những phép quay khớp."
+  quarter:
+    en: "A quarter turn fits. This happens only halfway: here the axis has the order 4."
+    vi: "Quay một phần tư vòng thì khớp. Điều này chỉ xảy ra ở nửa đường: ở đây trục có bậc 4."
+  half:
+    en: "A half turn fits. It does so on the whole way."
+    vi: "Quay nửa vòng thì khớp. Trên cả quãng đường đều như vậy."
+  wrong:
+    en: "Not every atom lies on a place. Try another turn, or another point of the way."
+    vi: "Không phải mọi nguyên tử đều nằm ở một chỗ. Hãy thử góc khác, hoặc điểm khác trên đường."
+checks:
+  - in: {step: 50, spin: 0, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
+  - in: {step: 50, spin: 90, turn: 24, tilt: 16}
+    out: {gap: 0, say: quarter}
+  - in: {step: 50, spin: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: half}
+  - in: {step: 50, spin: 45, turn: 24, tilt: 16}
+    out: {gap: 1.149961894821, say: wrong}
+  - in: {step: 50, spin: 270, turn: 24, tilt: 16}
+    out: {gap: 0, say: quarter}
+  - in: {step: 30, spin: 90, turn: 24, tilt: 16}
+    out: {gap: 0.325637643635, say: wrong}
+  - in: {step: 30, spin: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: half}
+  - in: {step: 0, spin: 90, turn: 24, tilt: 16}
+    out: {gap: 0.806256605862, say: wrong}
+  - in: {step: 0, spin: 180, turn: 24, tilt: 16}
+    out: {gap: 0, say: half}
+  - in: {step: 100, spin: 270, turn: 24, tilt: 16}
+    out: {gap: 0.806256605862, say: wrong}
+  - in: {step: 60, spin: 90, turn: 24, tilt: 16}
+    out: {gap: 0.163043506367, say: wrong}
+  - in: {step: 50, spin: 360, turn: 24, tilt: 16}
+    out: {gap: 0, say: start}
