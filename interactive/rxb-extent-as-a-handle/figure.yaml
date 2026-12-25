@@ -25,7 +25,7 @@ say:
     vi: "Một tay quay làm cả ba dòng thay đổi. Số phân tử giảm, còn số nguyên tử H giữ nguyên."
   end:
     en: "The hydrogen has run out. It is the limiting reactant, and the handle does not go further. 20 mol/s of nitrogen are left."
-    vi: "Hydro đã hết. Đó là chất phản ứng hết trước, nên tay quay không đi xa hơn được. Còn lại 20 mol/s nitơ."
+    vi: "Hydrogen đã hết. Đó là chất phản ứng hết trước, nên tay quay không đi xa hơn được. Còn lại 20 mol/s nitơ."
 # By hand: at 20 there are 80, 180 and 40, together 300; the H atoms are 2 x 180 + 3 x 40 = 480 = 2 x 240.
 checks:
   - in: {x: 0}

@@ -4,7 +4,7 @@
 # (1.2005, 1.0437 and 0.9995 of a free atom at 1.4, 2.5 and 6 bohr). The size stays the same along each curve.
 inputs:
   - key: x
-    label: {en: "Mixing, from the first picture (0) to the second (1)", vi: "Pha trộn, từ bức tranh thứ nhất (0) đến thứ hai (1)"}
+    label: {en: "Mixing, from the first picture (0) to the second (1)", vi: "Độ trộn, từ bức tranh thứ nhất (0) đến thứ hai (1)"}
     min: 0
     max: 1
     step: 0.02
@@ -15,11 +15,11 @@ readout:
     unit: ""
     digits: 2
   - key: near
-    label: {en: "Energy at 1.4 bohr", vi: "Năng lượng ở 1.4 bohr"}
+    label: {en: "Energy at 1.4 bohr", vi: "Năng lượng ở 1,4 bohr"}
     unit: "eV"
     digits: 2
   - key: middle
-    label: {en: "Energy at 2.5 bohr", vi: "Năng lượng ở 2.5 bohr"}
+    label: {en: "Energy at 2.5 bohr", vi: "Năng lượng ở 2,5 bohr"}
     unit: "eV"
     digits: 2
   - key: far
@@ -35,10 +35,10 @@ say:
     vi: "Các góc ion nhỏ dần, và cả ba năng lượng đi xuống."
   best:
     en: "Here the energy at 1.4 bohr has its lowest place, near an ionic weight of 0.26."
-    vi: "Ở đây năng lượng tại 1.4 bohr có chỗ thấp nhất, gần trọng số ion 0.26."
+    vi: "Ở đây năng lượng tại 1,4 bohr có chỗ thấp nhất, gần trọng số ion 0,26."
   after:
     en: "Past the lowest place of 1.4 bohr. Farther apart, the lowest place comes later."
-    vi: "Đã qua chỗ thấp nhất của 1.4 bohr. Khi xa hơn, chỗ thấp nhất đến muộn hơn."
+    vi: "Đã qua chỗ thấp nhất của 1,4 bohr. Khi xa hơn, chỗ thấp nhất đến muộn hơn."
   second:
     en: "The second picture: the ionic corners are empty. Only at 6 bohr is this nearly the best."
     vi: "Bức tranh thứ hai: các góc ion trống. Chỉ ở 6 bohr thì đây mới gần như là tốt nhất."

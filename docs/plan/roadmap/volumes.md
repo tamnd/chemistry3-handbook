@@ -8,15 +8,15 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | --- | --- | --- |
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
-| high | 13 | 4,668 |
+| high | 13 | 4,838 |
 | undergraduate | 48 | 24,849 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 104,443 |
+| total | 248 | 104,613 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
-| [S School chemistry](S-school.md) | 25 | 7,274 |
+| [S School chemistry](S-school.md) | 25 | 7,444 |
 | [F Foundations and methods](F-foundations.md) | 16 | 7,437 |
 | [P Physical chemistry](P-physical.md) | 26 | 12,254 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
@@ -74,7 +74,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | --- | --- | --- | --- | --- | --- | --- |
 | [S13](S-school.md#s13-atoms-and-the-periodic-table) | Atoms and the Periodic Table | 9 to 10 | S10, S11 |  | S9 | 514 |
 | [S14](S-school.md#s14-bonding-and-structure) | Bonding and Structure | 10 | S13 | S16 |  | 534 |
-| [S15](S-school.md#s15-moles-and-equations) | Moles and Equations | 10 | S13 | S15 |  | 300 |
+| [S15](S-school.md#s15-moles-and-equations) | Moles and Equations | 10 | S13 | S15 |  | 470 |
 | [S16](S-school.md#s16-gases-solutions-and-states-of-matter) | Gases, Solutions and States of Matter | 10 to 11 | S14, S15 | S17 | S16 | 300 |
 | [S17](S-school.md#s17-energy-and-rates-of-reaction) | Energy and Rates of Reaction | 10 to 11 | S16 | S18 | S15 | 320 |
 | [S18](S-school.md#s18-chemical-equilibrium-acids-and-bases) | Chemical Equilibrium, Acids and Bases | 11 | S17 |  |  | 320 |

@@ -1,7 +1,7 @@
 ---
 title: Vì sao là một thung lũng
 source: content/P3-chemical-thermodynamics/12-the-balance-point/02-why-a-valley.md
-source_hash: de0b28a4
+source_hash: dbecfc6e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Vì sao phân tử đầu tiên rẻ như thế? Hãy nhớ logarit đếm cái 
 
 Giữa hai thung lũng có thể có một ngọn đồi. Một quả bóng ở thung lũng cao hơn sẽ nằm lại đó, dù có một chỗ thấp hơn. Một hỗn hợp khí có thể bị giữ lại như thế không?
 
-::: derivation der:ext-one-minimum (Chỉ có một điểm thấp nhất) {lean="none: dấu của một đạo hàm bậc hai"}
+::: derivation der:ext-one-minimum (Chỉ có một điểm thấp nhất)
 *Bước 1.* Lấy độ dốc, @eq:ext-slope-ab, và tìm xem nó thay đổi thế nào theo $x$. $\Delta G^\circ$ là một hằng số ở nhiệt độ này. Đạo hàm của $\ln x$ là $1/x$, và đạo hàm của $-\ln(1-x)$ là $+1/(1-x)$:
 $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = RT\left(\frac{1}{x} + \frac{1}{1-x}\right). $$
 
@@ -90,6 +90,10 @@ $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = \frac{RT}{x\,(1-x)}. $$ {#eq:ext-c
 *Bước 3.* Với mọi $x$ giữa 0 và 1, cả ba thừa số đều dương. Vậy độ dốc tăng suốt từ trái sang phải.
 
 *Bước 4.* Ở đầu bên trái, độ dốc là âm vô cùng, ở đầu bên phải là dương vô cùng, và ở giữa nó không có bước nhảy nào. Vậy nó đi qua số không ở một chỗ nào đó. Vì chỉ có tăng, nó không thể quay lại để đi qua số không lần nữa. Có đúng một điểm với $\Delta G = 0$. Ở bên trái điểm này, $G_\mathrm{sys}$ giảm, và ở bên phải nó tăng. Đó là điểm thấp nhất của cả con đường.
+:::
+
+::: lean der:ext-one-minimum
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho mọi $\Delta G^\circ$ và mọi nhiệt độ lớn hơn không. Điểm thấp nhất nằm ở $x = K/(1 + K)$ với $K = \mathrm{e}^{-\Delta G^\circ/(RT)}$, không bao giờ ở một đầu, và với mọi giá trị khác của $x$, năng lượng Gibbs đều cao hơn. Công thức thế hoá học của khí lí tưởng được đưa vào nguyên như thế.
 :::
 
 @fig:ext-one-bottom-only đặt đường cong này bên cạnh một đường có ngọn đồi.
