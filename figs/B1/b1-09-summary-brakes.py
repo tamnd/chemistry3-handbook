@@ -33,7 +33,7 @@ def draw(c):
         else:
             c.path([at(0, 1), at(12, 1)], color=FREE, width=1.4, dash="dashed")
             line(c, at, lambda t: math.exp(-0.25 * t), 0, 12, BRAKE, 2.2)
-        c.text((x + 0.5, 3.6), "rate", angle=90)
+        say(c, (x + 0.62, 5.1), "rate", "right")
         say(c, (x + 2.3, 2.15), "time" if k == 2 else "substrate", "center")
         for j in range(2):
             say(c, (middle, 1.25 - 0.5 * j), TESTS[k][j], "center")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-09-door-is-blocked from figs/B1/b1-09-door-is-blocked.py, function draw; fig:inh-door -->
-<metadata id="m3-figure">{"name": "b1-09-door-is-blocked", "source": "figs/B1/b1-09-door-is-blocked.py", "function": "draw", "labels": ["fig:inh-door"], "sha256": "bdc431586bdc5cfdc7e5e76cd6f3306130e13d35503ddb0a335154696c5f8ff9", "kind": "drawing", "alt": "Two cuts through a protein with a narrow channel that ends in a round room. Left, a zigzag chain passes a serine on the wall and its end is in the room. Right, the serine carries an orange acetyl group that fills the channel, and the chain stops in front of it."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-door-is-blocked", "source": "figs/B1/b1-09-door-is-blocked.py", "function": "draw", "labels": ["fig:inh-door"], "sha256": "779711156c208ada048a48cce6c915c66c0633c600c276f2738c9d7f8e75b9be", "kind": "drawing", "alt": "Two cuts through a protein with a narrow channel that ends in a round room. Left, a zigzag chain passes a serine on the wall and its end is in the room. Right, the serine carries an orange acetyl group that fills the channel, and the chain stops in front of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

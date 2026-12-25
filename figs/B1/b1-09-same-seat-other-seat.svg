@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure b1-09-same-seat-other-seat from figs/B1/b1-09-same-seat-other-seat.py, function draw; fig:inh-same-or-other -->
-<metadata id="m3-figure">{"name": "b1-09-same-seat-other-seat", "source": "figs/B1/b1-09-same-seat-other-seat.py", "function": "draw", "labels": ["fig:inh-same-or-other"], "sha256": "75a57a91f1a1388cac22583f785df9bb4225dff9aebf3d68f1b75cd587081054", "kind": "particles", "alt": "Four boxes with twelve enzymes each. Top row, brake on the same seat: at little substrate 8 pockets hold a brake and 2 a substrate, at much substrate 2 hold a brake and 10 a substrate. Bottom row, brake on another seat: 6 of the 12 enzymes carry a brake at the back in both boxes, and at much substrate all pockets are full. At the right the curve of each row with two dots."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-same-seat-other-seat", "source": "figs/B1/b1-09-same-seat-other-seat.py", "function": "draw", "labels": ["fig:inh-same-or-other"], "sha256": "dc68f7d34b6501126f668c2fcb9e8fdea4e9c21422a37413ee171aa1126251db", "kind": "particles", "alt": "Four boxes with twelve enzymes each. Top row, brake on the same seat: at little substrate 8 pockets hold a brake and 2 a substrate, at much substrate 2 hold a brake and 10 a substrate. Bottom row, brake on another seat: 6 of the 12 enzymes carry a brake at the back in both boxes, and at much substrate all pockets are full. At the right the curve of each row with two dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

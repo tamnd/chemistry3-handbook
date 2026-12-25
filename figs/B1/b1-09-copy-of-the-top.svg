@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-09-copy-of-the-top from figs/B1/b1-09-copy-of-the-top.py, function draw; fig:inh-copy -->
-<metadata id="m3-figure">{"name": "b1-09-copy-of-the-top", "source": "figs/B1/b1-09-copy-of-the-top.py", "function": "draw", "labels": ["fig:inh-copy"], "sha256": "bdc6190981e6ef19e921ca65d76caa7afde8402278b5d9bc9b4bdad107cf0a0b", "kind": "structure", "alt": "Three chains side by side, each with an acid group COO minus at the top and an OH group on the third carbon. Left, the fifth carbon has a flat C=O group and a sulfur atom that carries CoA. Middle, the fifth carbon has an OH group, an H and the sulfur atom. Right, in orange, the fifth carbon has an OH group and an H, and a CH2 group stands where the sulfur was; a grey rest follows."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-copy-of-the-top", "source": "figs/B1/b1-09-copy-of-the-top.py", "function": "draw", "labels": ["fig:inh-copy"], "sha256": "abb3f1402c551b856bd3fd81f7662f9d374786f644c0f661375071c9fa63ac1c", "kind": "structure", "alt": "Three chains side by side, each with an acid group COO minus at the top and an OH group on the third carbon. Left, the fifth carbon has a flat C=O group and a sulfur atom that carries CoA. Middle, the fifth carbon has an OH group, an H and the sulfur atom. Right, in orange, the fifth carbon has an OH group and an H, and a CH2 group stands where the sulfur was; a grey rest follows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b1-09-check-copied-part from figs/B1/b1-09-check-copied-part.py, function draw; fig:inh-check-copy -->
-<metadata id="m3-figure">{"name": "b1-09-check-copied-part", "source": "figs/B1/b1-09-check-copied-part.py", "function": "draw", "labels": ["fig:inh-check-copy"], "sha256": "5d91982263a73231a21e4c4fe8490b63c41b1003ca68baabe2c98463b008e3d3", "kind": "structure", "alt": "Three drawings with the same phosphate group at the left. Left, a carbon with an OH group and at the end a C=O group with an H. Middle, the end is flat: a double bond between two carbons, one with OH and one with O minus. Right, phosphoglycolate: number 1 at the phosphate group, number 2 at the CH2 group, and number 3 at the end, a carbon with a double bond to one oxygen and a single bond to an O minus."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-check-copied-part", "source": "figs/B1/b1-09-check-copied-part.py", "function": "draw", "labels": ["fig:inh-check-copy"], "sha256": "6d9c4df3aa3023e85fc5a635a5696f352c083b7dce7a4ae9c5fbdbaa5b249be9", "kind": "structure", "alt": "Three drawings with the same phosphate group at the left. Left, a carbon with an OH group and at the end a C=O group with an H. Middle, the end is flat: a double bond between two carbons, one with OH and one with O minus. Right, phosphoglycolate: number 1 at the phosphate group, number 2 at the CH2 group, and number 3 at the end, a carbon with a double bond to one oxygen and a single bond to an O minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

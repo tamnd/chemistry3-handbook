@@ -29,5 +29,9 @@ def draw(c):
     for n, one, two in CONTACTS:
         assert np.linalg.norm(space[n, one] - space[guest, two]) < 3.1
     crystal(c, parts, [(place[n, one], place[guest, two], "ink") for n, one, two in CONTACTS], 0.115)
-    for n, words in ((684, "serine 684"), (735, "lysine 735"), (690, "aspartate 690"), (590, "arginine 590"), (691, "lysine 691"), (559, "glutamate 559"), (755, "asparagine 755"), (565, "serine 565")):
-        say(c, place[n, "CB"][:2], words, "right", "mutedtext")
+    for n, words, dx, dy in ((684, "serine 684", -1.8, 0.25), (735, "lysine 735", 0, 0), (690, "aspartate 690", -2.2, -0.45), (590, "arginine 590", -1.0, -0.42), (691, "lysine 691", -1.75, -0.5), (559, "glutamate 559", 0, 0),
+                             (755, "asparagine 755", 0.2, 0), (565, "serine 565", 0, -0.4)):
+        p = place[n, "CB"]
+        say(c, (p[0] + dx, p[1] + dy), words, "right", "mutedtext")
+    p = next(place[a[1], a[2]] for a in all_ if a[3] == "F")
+    c.text((p[0], p[1] + 0.3), "F")

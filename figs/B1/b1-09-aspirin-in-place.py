@@ -18,7 +18,7 @@ SCALE = 0.56                                              # cm for 1 Å
 def draw(c):
     page(c, FULL, 3.1)
     all_ = view("serine-530", ROWS, ("OAS", ("C1A",)), ("OAS",))
-    place = {(a[1], a[2]): (6.4 + SCALE * a[4], 3.9 + SCALE * a[5], SCALE * a[6]) for a in all_}
+    place = {(a[1], a[2]): (6.8 + SCALE * a[4], 2.75 + SCALE * a[5], SCALE * a[6]) for a in all_}
     parts = []
     for n in sorted({a[1] for a in all_}):
         for orange in (False, True):
@@ -29,6 +29,7 @@ def draw(c):
     far = math.dist(next(a[4:] for a in all_ if a[1:3] == (385, "OH")), next(a[4:] for a in all_ if a[1:3] == (530, "OAC")))
     assert round(far, 1) == 3.1
     crystal(c, parts, [(place[385, "OH"], place[530, "OAC"], "ink")])
-    for n, words in ((530, "serine 530"), (385, "tyrosine 385"), (348, "tyrosine 348"), (344, "valine 344"), (349, "valine 349"), (205, "phenylalanine 205"), (381, "phenylalanine 381")):
+    for n, words, dx, dy in ((530, "serine 530", -0.6, -0.5), (385, "tyrosine 385", -1.25, 0.65), (348, "tyrosine 348", -4.0, 0.7), (344, "valine 344", 0.3, 0), (349, "valine 349", 0.2, 0), (205, "phenylalanine 205", 1.4, -0.9),
+                             (381, "phenylalanine 381", -0.6, -0.5)):
         p = place[n, "CB"]
-        say(c, p[:2], words, "right", "mutedtext")
+        say(c, (p[0] + dx, p[1] + dy), words, "right", "mutedtext")

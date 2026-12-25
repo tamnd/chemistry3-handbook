@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-09-problem-unknown-brake from figs/B1/b1-09-problem-unknown-brake.py, function draw; fig:inh-problem-unknown -->
-<metadata id="m3-figure">{"name": "b1-09-problem-unknown-brake", "source": "figs/B1/b1-09-problem-unknown-brake.py", "function": "draw", "labels": ["fig:inh-problem-unknown"], "sha256": "88b1f028d95bdbf412930c4c6b8a5360d38fe4cdb25ab66cfeff9a1fe409381e", "kind": "graph", "alt": "Left, four curves of the rate against the substrate up to 40 mmol/L. The grey dashed one goes to 10 with its half at 2; P goes to 10 with its half at 6; Q goes to 5 with its half at 2; R goes to 5 with its half at 1. Right, five open rings from 4.1 to 16.6 and five full dots from 1.6 to 6.7 against the substrate from 1 to 20 mmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-problem-unknown-brake", "source": "figs/B1/b1-09-problem-unknown-brake.py", "function": "draw", "labels": ["fig:inh-problem-unknown"], "sha256": "6ff1d165eb555833d70a51642124cb6939c3bfeca6274813b0e5cedf18e75977", "kind": "graph", "alt": "Left, four curves of the rate against the substrate up to 40 mmol/L. The grey dashed one goes to 10 with its half at 2; P goes to 10 with its half at 6; Q goes to 5 with its half at 2; R goes to 5 with its half at 1. Right, five open rings from 4.1 to 16.6 and five full dots from 1.6 to 6.7 against the substrate from 1 to 20 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

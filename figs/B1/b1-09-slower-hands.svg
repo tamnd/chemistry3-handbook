@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-09-slower-hands from figs/B1/b1-09-slower-hands.py, function draw; fig:inh-slower-hands -->
-<metadata id="m3-figure">{"name": "b1-09-slower-hands", "source": "figs/B1/b1-09-slower-hands.py", "function": "draw", "labels": ["fig:inh-slower-hands"], "sha256": "27a7b503674460a8275f7818df61cade54adf95586bce39f469a35f85cf6870c", "kind": "graph", "alt": "Three curves of the rate against the amount of substrate, up to 20 times K M. They rise towards dashed lines at 1, at a half and at a quarter. The dots at half of each height stand one above the other at 1 on the lower axis."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-slower-hands", "source": "figs/B1/b1-09-slower-hands.py", "function": "draw", "labels": ["fig:inh-slower-hands"], "sha256": "93f936999fd6ff74b0ad06c6feb4108c2e53815b4aaf999987588c235ab01515", "kind": "graph", "alt": "Three curves of the rate against the amount of substrate, up to 20 times K M. They rise towards dashed lines at 1, at a half and at a quarter. The dots at half of each height stand one above the other at 1 on the lower axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

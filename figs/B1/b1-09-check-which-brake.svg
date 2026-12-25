@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure b1-09-check-which-brake from figs/B1/b1-09-check-which-brake.py, function draw; fig:inh-check-which -->
-<metadata id="m3-figure">{"name": "b1-09-check-which-brake", "source": "figs/B1/b1-09-check-which-brake.py", "function": "draw", "labels": ["fig:inh-check-which"], "sha256": "7d28b94a2a9686e73cc701ffba93f4d4212a8accf7bea2df103b072c54bed1b8", "kind": "graph", "alt": "The rate in micromoles per litre and minute against the substrate up to 40 mmol/L. The dashed curve without a brake climbs towards 10 and stands at 5 above 2 mmol/L. Curve A climbs towards 5 and stands at 2.5 above 2 mmol/L. Curve B stands at 5 above 6 mmol/L and at 8.7 at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-check-which-brake", "source": "figs/B1/b1-09-check-which-brake.py", "function": "draw", "labels": ["fig:inh-check-which"], "sha256": "e3cd48d63a53a085dc09e62fcc6794d2efd4b9ca5c13ea1b05349888dd89ab6f", "kind": "graph", "alt": "The rate in micromoles per litre and minute against the substrate up to 40 mmol/L. The dashed curve without a brake climbs towards 10 and stands at 5 above 2 mmol/L. Curve A climbs towards 5 and stands at 2.5 above 2 mmol/L. Curve B stands at 5 above 6 mmol/L and at 8.7 at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

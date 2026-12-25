@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-09-where-the-other-seat-is from figs/B1/b1-09-where-the-other-seat-is.py, function draw; fig:inh-other-place -->
-<metadata id="m3-figure">{"name": "b1-09-where-the-other-seat-is", "source": "figs/B1/b1-09-where-the-other-seat-is.py", "function": "draw", "labels": ["fig:inh-other-place"], "sha256": "45ed680caa1187cc538107aa8b06390cc5ee7a7eaf94c4f669170bad503f2175", "kind": "drawing", "alt": "Four enzymes. a, one with an empty pocket and one with a substrate in it: both carry a brake at the back. b, one with a substrate in the pocket carries a brake at the back; one with an empty pocket has no place at the back, and the brake stays outside with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-where-the-other-seat-is", "source": "figs/B1/b1-09-where-the-other-seat-is.py", "function": "draw", "labels": ["fig:inh-other-place"], "sha256": "ddd4aba02e3e3e411e5d36339011910ca31859789e6b7f1eebef041c33252e12", "kind": "drawing", "alt": "Four enzymes. a, one with an empty pocket and one with a substrate in it: both carry a brake at the back. b, one with a substrate in the pocket carries a brake at the back; one with an empty pocket has no place at the back, and the brake stays outside with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

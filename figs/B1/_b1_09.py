@@ -128,7 +128,8 @@ def view(name, rows, middle, ligand):
     """The side chains of an extract, turned by `rows`, in Å with `middle` = (residue, atoms) at the origin: [(residue, number, atom, element, x, y, z)]."""
     all_ = [a for a in atoms(name) if a[1] in ligand[:1] and (a[1] != "OAS" or a[3] not in BACKBONE) or a[1] not in ligand and a[3] not in BACKBONE]
     o = np.mean([a[5] for a in all_ if a[1] == middle[0] and a[3] in middle[1]], axis=0)
-    return [(a[1], a[2], a[3], a[4], *(round(float(q), 2) + 0.0 for q in np.array(rows) @ (a[5] - o))) for a in all_]
+    u, _, v = np.linalg.svd(np.array(rows))                                     # the printed rows have three digits; u @ v is the turn next to them
+    return [(a[1], a[2], a[3], a[4], *(round(float(q), 3) + 0.0 for q in u @ v @ (a[5] - o))) for a in all_]
 
 
 def molecule(c, at, bonds, colours=None, width=1.3):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-09-slide-inhibitor from figs/B1/b1-09-slide-inhibitor.py, function draw; fig:inh-slide -->
-<metadata id="m3-figure">{"name": "b1-09-slide-inhibitor", "source": "figs/B1/b1-09-slide-inhibitor.py", "function": "draw", "labels": ["fig:inh-slide"], "sha256": "bb2661835dbcf7f41987bf6ea2973b42ec020fc3648d8c122ed99d34f350125b", "kind": "graph", "alt": "Two graphs of the rate against the substrate, up to 20 times K M. Left, brake on the same seat: the two curves with the brake at 1 and at 4 times K I climb towards the dashed curve without it. Right, brake on another seat: the two curves end at a half and at a fifth of the dashed one."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-slide-inhibitor", "source": "figs/B1/b1-09-slide-inhibitor.py", "function": "draw", "labels": ["fig:inh-slide"], "sha256": "42d522040590612cd4afe200913f131c3a65a38badc67bf3acc0cd51b35e3cf4", "kind": "graph", "alt": "Two graphs of the rate against the substrate, up to 20 times K M. Left, brake on the same seat: the two curves with the brake at 1 and at 4 times K I climb towards the dashed curve without it. Right, brake on another seat: the two curves end at a half and at a fifth of the dashed one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
