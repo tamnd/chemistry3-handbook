@@ -16,8 +16,8 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 <!-- gen:paths -->
 | # | Reader | Goals | Codes | Volumes | Pages |
 | --- | --- | --- | --- | --- | --- |
-| 0 | School chemistry, from the kitchen to the last school year | S20, S22, S23 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23 | 23 | 6,474 |
-| 1 | Olympiad student | S25 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25 | 25 | 7,274 |
+| 0 | School chemistry, from the kitchen to the last school year | S20, S22, S23 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23 | 23 | 6,644 |
+| 1 | Olympiad student | S25 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25 | 25 | 7,444 |
 | 2 | Curious adult with school chemistry | E1, F4, F6, P2 | F4, P1, P2, E1, F6 | 5 | 3,417 |
 | 3 | Chemistry degree: the undergraduate core | P5, P6, P7, Q2, A3, I3, O4, B2, F2 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, B1, F7, P7, Q1, P5, P6, A3, I2, O3, B2, Q2, I3, O4 | 27 | 15,079 |
 | 4 | Physical chemist | P11, P13, P14, P16, P17, P18, P22, P23, P24 | F1, F3, P1, P2, F5, P3, P4, F7, P7, Q1, P5, P6, P8, Q2, P11, P13, P14, P16, P17, P18, Q3, Q5, P22, P23, P24 | 25 | 12,758 |
@@ -42,7 +42,7 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | 23 | Food, scent and formulation chemist | E19, E20, T29, T28 | F1, F3, F4, P1, P2, O1, F5, P3, P4, A2, I1, O2, B1, E2, T1, P7, Q1, O3, B2, B3, M1, E3, T2, T4, P8, O4, E4, T6, F10, B7, B15, E7, E11, T12, T13, T14, E19, E20, T28, T29 | 40 | 19,777 |
 | 24 | Data and automation chemist | F9, X2, X3, X8 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, O2, T1, Q1, A3, O3, T2, O4, T6, F8, F9, F10, F13, T18, X2, X3, X8 | 28 | 14,918 |
 | 25 | Conservation and forensic scientist | E12, A10 | F1, F2, F3, F4, P1, P2, O1, P3, A1, A2, I1, A3, A4, A5, A10, E12 | 16 | 9,788 |
-| 26 | Chemistry teacher and education researcher | S20, S22, S23, F16 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, F1, F2, F3, F4, P1, P2, O1, F5, A1, A2, A3, F13, F14, F16 | 37 | 14,449 |
+| 26 | Chemistry teacher and education researcher | S20, S22, S23, F16 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, F1, F2, F3, F4, P1, P2, O1, F5, A1, A2, A3, F13, F14, F16 | 37 | 14,619 |
 <!-- /gen -->
 
 ## Notes on the paths

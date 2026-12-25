@@ -1,7 +1,7 @@
 ---
 title: Phương trình có khúc lượn
 source: content/P3-chemical-thermodynamics/08-gases-that-do-not-behave/02-equations-with-a-loop.md
-source_hash: 6fe74d9e
+source_hash: a869f4ea
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Một áp suất và các thể tích của nó. Mức 0,60 lần áp suất t�
 
 Mái vòm chấm dứt ở nơi khúc lượn co lại thành không còn gì. Ta có tính được điểm ấy không?
 
-::: derivation der:fug-critical-constants (Điểm tới hạn của van der Waals) {lean="none: hai điều kiện trên độ dốc của một phương trình mô hình, giải bằng tay"}
+::: derivation der:fug-critical-constants (Điểm tới hạn của van der Waals)
 Một khúc lượn có một điểm thấp nhất và một điểm cao nhất, và ở cả hai điểm ấy đường cong nằm ngang. Khi nhiệt độ tăng, hai điểm tiến lại gần nhau. Ở $T_\mathrm{c}$, chúng gặp nhau. Tại đó đường cong nằm ngang, và nó cũng không cong về phía nào, vì ngay trước đấy nó còn cong về một phía ở điểm thấp và về phía kia ở điểm cao. Vậy ta đòi hai điều cùng một lúc:
 $$ \left(\frac{\partial p}{\partial V_\mathrm{m}}\right)_T = -\frac{RT}{(V_\mathrm{m}-b)^2} + \frac{2a}{V_\mathrm{m}^3} = 0, \qquad \left(\frac{\partial^2 p}{\partial V_\mathrm{m}^2}\right)_T = \frac{2RT}{(V_\mathrm{m}-b)^3} - \frac{6a}{V_\mathrm{m}^4} = 0. $$
 Chuyển các số hạng có $a$ sang vế kia và chia phương trình thứ hai cho 2:
@@ -81,7 +81,7 @@ Trên đoạn giữa, ép vào thì áp suất lại *giảm*. Hãy nghĩ đến
 
 Ở đây, thế hoá học giúp ta. Chất lỏng và chất khí chỉ ở yên cạnh nhau nếu $\mu$ ở hai bên bằng nhau. Nếu không, vật chất sẽ chuyển sang bên thấp hơn.
 
-::: derivation der:fug-equal-areas (Hai diện tích bằng nhau) {lean="none: một tích phân của dmu dọc theo đường cong của một phương trình mô hình; mô hình là vật lí"}
+::: derivation der:fug-equal-areas (Hai diện tích bằng nhau)
 Ở nhiệt độ không đổi, $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$. Hãy đi dọc theo đường cong từ đầu lỏng $\mathrm{l}$ đến đầu khí $\mathrm{g}$ và cộng lại:
 $$ \mu_\mathrm{g} - \mu_\mathrm{l} = \int_\mathrm{l}^\mathrm{g} V_\mathrm{m}\,\mathrm{d}p. $$
 Hai đầu có cùng áp suất $p_\mathrm{s}$, là áp suất sôi. Ta biết $p$ như một hàm của $V_\mathrm{m}$, chứ không biết chiều ngược lại. Vậy hãy xoay tích phân bằng quy tắc đạo hàm của tích, $\mathrm{d}(pV_\mathrm{m}) = p\,\mathrm{d}V_\mathrm{m} + V_\mathrm{m}\,\mathrm{d}p$:
@@ -93,6 +93,10 @@ Bên trái là một hình chữ nhật nằm dưới đoạn nằm ngang. Bên 
 *Nhưng khoan.* Ta đã đi qua đoạn giữa, nơi không có trạng thái thật nào. Có được phép không? $\mu$ là một hàm trạng thái, và hiệu của nó không hỏi ta đi đường nào. Có một con đường chỉ gồm những trạng thái thật: làm nóng chất lỏng, đi vòng qua đỉnh mái vòm, rồi làm nguội trở lại. Phương trình trạng thái là một hàm trơn duy nhất, và nó cho cùng một hiệu trên cả hai con đường. Vậy ta được chọn con đường dễ tính hơn.
 
 *Một phép thử.* Ở gần điểm tới hạn, cả hai mảnh co lại thành không, và đường ngang nằm ngay trên chỗ uốn, đúng như phải thế.
+:::
+
+::: lean der:fug-equal-areas
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra cả hai phần dẫn giải của mục này, với mọi $a$ và $b$ dương và với các thể tích lớn hơn $b$. Hai điều kiện có đúng một nghiệm: $V_\mathrm{c} = 3b$ và $RT_\mathrm{c} = 8a/(27b)$. Áp suất ở đó là áp suất trong @eq:fug-critical, và $p_\mathrm{c}V_\mathrm{c}/(RT_\mathrm{c})$ bằng $\frac{3}{8}$. Ở mọi nhiệt độ cao hơn, đường cong đi xuống suốt, nên nó không có khúc lượn. Và cân bằng của hai đầu cũng chính là @eq:fug-equal-areas, với mọi đường cong trơn $p(V_\mathrm{m})$. Để có điều này, Lean coi là đã cho rằng $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$ đúng dọc theo cả đường cong, kể cả trong khúc lượn. Phương trình hợp với một khí thật đến đâu là câu hỏi dành cho phòng thí nghiệm.
 :::
 
 Quy tắc này gọi là phép dựng Maxwell. Trong @fig:fug-equal-areas, bạn có thể tìm áp suất ấy bằng mắt.

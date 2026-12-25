@@ -963,7 +963,7 @@ hook-and-loop-tape:
   note: "One piece of 20 cm at most, the kind with glue on its back. It is cut with scissors on a table, away from the hand. The patches are small parts: they are counted before and after, and no child under six years and no animal is in the room."
 marble:
   name: {en: "glass marble", vi: "viên bi thuỷ tinh"}
-  words: {en: ["marble", "marbles", "glass marble"], vi: ["viên bi", "viên bi thuỷ tinh"]}
+  words: {en: ["glass marble", "glass marbles"], vi: ["viên bi thuỷ tinh"]}
   kit: models
   limits:
     undergraduate: {amount: 1 piece}
