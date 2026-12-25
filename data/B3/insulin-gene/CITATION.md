@@ -19,3 +19,7 @@ In the assembly GRCh38 the gene is on chromosome 11, on the reverse strand, from
 - It is one reference text. People differ in single letters, and no letter here belongs to a person that a reader could find.
 - Ensembl lists other messages of the same gene. This is the one that it calls canonical. How much of each a cell makes is not in the list.
 - The first letter is the one with which this entry begins. It says nothing on how exactly a cell keeps to it.
+
+## Uncertainty
+
+A letter is not a measured value with an error, so there is no number after a plus and minus sign. The page of Ensembl gives none for this gene. We checked two things: the message has the length and the pieces that the list gives, and its text from ATG to TAG gives the 110 amino acids of the entry in UniProt without one fault. The letters outside this text, 1098 of 1431, have no such second check here.
