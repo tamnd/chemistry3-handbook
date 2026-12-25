@@ -1,0 +1,11 @@
+key: epaftir2026
+type: web
+title: "EPA Reference Spectra Interferograms"
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www3.epa.gov/ttnemc01/ftir/epaidata.html
+accessed: 2026-12-25
+open: true
+note: "The page that leads to the raw signals behind the reference spectra of the agency. Read for what is stored: signals with the gas, signals recorded while the cell was pumped empty, and signals of a test gas. The site also has the program that the agency used. We copied no signal."
+uses:
+  P5/12: "That a library keeps the raw signals of a real machine, with the gas and with the empty cell."

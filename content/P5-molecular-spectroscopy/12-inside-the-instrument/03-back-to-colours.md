@@ -73,7 +73,7 @@ But the steps of the ruler set a limit. A wave needs *two readings* to be known:
 ::: law law:ftr-points-per-wave (Two readings for each wave) {evidence=xp:ftr-gas-library lean="none: a full turn is 1, which the library Mathlib has"}
 A signal that is read once for each step $\Delta\delta$ shows the right places only up to
 $$ \tilde\nu_\text{largest} = \frac{1}{2\,\Delta\delta}. $$ {#eq:ftr-points}
-Brighter colours above this limit must be kept away from the detector by a filter.
+A filter must keep all light above this limit away from the detector.
 :::
 
 ::: example ex:ftr-largest-wavenumber (How far does the scale go?)

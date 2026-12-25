@@ -1,0 +1,16 @@
+key: miller2004
+type: article
+authors: [Larry S. Miller, Mary B. Nakhleh, John J. Nash, Jeanne A. Meyer]
+title: Students' Attitudes toward and Conceptual Understanding of Chemical Instrumentation
+journal: Journal of Chemical Education
+volume: 81
+number: 12
+year: 2004
+pages: "1801"
+doi: 10.1021/ed081p1801
+accessed: 2026-12-24
+open: false
+note: Students of a first course worked with chromatography on a column and on a plate, with an infrared machine and with a gas chromatograph. We read the abstract. It says nothing on the division of two curves.
+uses:
+  P5/01: "That what happens inside an instrument has been studied with students of a first course."
+  P5/12: "That the infrared machine has been studied with students of a first course; we read the abstract only."

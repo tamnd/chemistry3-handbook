@@ -1,0 +1,6 @@
+title: "Inside the Instrument"
+budget: 44
+concepts: [spectral-resolution]
+figures: [p5-12-opening-raw-signal, p5-12-half-silver-plate, p5-12-in-step-out-of-step, p5-12-mirror-makes-a-wave, p5-12-check-which-colour-is-faster, p5-12-two-colours-beat, p5-12-everything-meets-in-the-middle, p5-12-spike-and-small-waves, p5-12-gas-in-the-small-waves, p5-12-check-where-is-the-gas, p5-12-multiply-and-add, p5-12-sum-against-trial, p5-12-check-trial-wave, p5-12-laser-counts-the-way, p5-12-from-raw-to-hcl, p5-12-two-lines-go-out-of-step, p5-12-way-makes-the-lines, p5-12-length-for-the-job, p5-12-windows, p5-12-check-choose-the-way, p5-12-noise-and-scans, p5-12-empty-beam, p5-12-water-that-was-not-there-before, p5-12-full-detector, p5-12-check-what-went-wrong, p5-12-prism-grating-mirror, p5-12-why-all-at-once-wins, p5-12-lab-three-waves-sheet, p5-12-lab-the-sum, p5-12-data-raw-hcl, p5-12-data-three-lengths, p5-12-wrong-raw-is-a-spectrum, p5-12-settings-under-a-spectrum, p5-12-summary-map]
+data: [hcl-raw-signal]
+sources: [epaco2026, epaftir2026, miller2004, plyler1960, wikipediafellgett2026, wikipediaftir2026, wikipediamichelson2026]

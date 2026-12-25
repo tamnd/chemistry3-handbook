@@ -160,10 +160,13 @@ def light(gas=True, water=0.0, co2=0.0, strength=1.0):
     return s * 10 ** (-a)
 
 
+_whole = lamp(GRID) / _most
+_SPIKE = 2 * _whole.sum() - _whole[0] - _whole[-1]
+
+
 def signal(s):
-    """The changing part of what the detector writes, for the places k * STEP with k = 0, 1, 2 and so on. The middle is 1."""
-    full = np.fft.irfft(s, _FINE)
-    return full[:ALL + 1] / full[0]
+    """The changing part of what the detector writes, for the places k * STEP with k = 0, 1, 2 and so on. The spike of the empty machine is 1."""
+    return np.fft.irfft(s, _FINE)[:ALL + 1] * _FINE / _SPIKE
 
 
 def weights(n, end="hann"):

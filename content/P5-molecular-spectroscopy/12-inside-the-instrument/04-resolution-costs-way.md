@@ -49,10 +49,10 @@ The raw signal goes up to $\delta$ = 4.15 cm. You use all of it, then a half, a 
 
 | Way used, cm | One divided by the way, cm⁻¹ | Height of the line | Height of its twin | Area of both, cm⁻¹ |
 | ---: | ---: | ---: | ---: | ---: |
-| 4.15 | 0.24 | 0.42 | 0.15 | 0.216 |
-| 2.07 | 0.48 | 0.24 | 0.090 | 0.201 |
-| 1.04 | 0.96 | 0.13 | 0.050 | 0.190 |
-| 0.52 | 1.93 | 0.066 | no top of its own | 0.183 |
+| 4.15 | 0.24 | 0.42 | 0.15 | 0.225 |
+| 2.07 | 0.48 | 0.24 | 0.091 | 0.210 |
+| 1.04 | 0.96 | 0.13 | 0.051 | 0.198 |
+| 0.52 | 1.93 | 0.066 | no top of its own | 0.192 |
 
 *Half the way, about half the height.* The line did not get weaker. It got wider, and the light that it takes is spread over more colours. Compare the last column: while the height fell to a sixth, the area lost only 15 percent. You know this from Chapter 10, where a blunt window did the same.
 

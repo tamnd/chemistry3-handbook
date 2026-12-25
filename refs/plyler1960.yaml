@@ -1,0 +1,15 @@
+key: plyler1960
+type: report
+authors: [Earle K. Plyler, Alfred Danti, L. R. Blaine, E. D. Tidwell]
+title: Vibration-Rotation Structure in Absorption Bands for the Calibration of Spectrometers from 2 to 16 Microns
+publisher: National Bureau of Standards, Monograph 16
+year: 1960
+doi: 10.6028/NBS.MONO.16
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph16.pdf
+accessed: 2026-12-24
+open: true
+note: Measured lines and printed records of gases, for the calibration of infrared machines. The report was read; its tables of carbon monoxide, ethyne, ammonia and methane were typed two times by a program, and five of its records were traced.
+uses:
+  P5/01: "The measured lines and the traced records of carbon monoxide, carbon dioxide, ethyne, ammonia and methane (data/P5/nbs-gas-bands-1960)."
+  P5/05: "The 38 places of the lines of hydrogen chloride (data/P5/hcl-band-1960), and lines of carbon monoxide, methane and ammonia."
+  P5/12: "The places of the lines of hydrogen chloride, from which the raw signals are computed."

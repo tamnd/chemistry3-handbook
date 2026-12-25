@@ -9,3 +9,4 @@ open: true
 note: "Read for the beam splitter, the two arms and the detector."
 uses:
   F5/07: "The interferometer with one beam splitter and two mirrors."
+  P5/12: "The plate, the two mirrors and the detector, and whose name the arrangement has."
