@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="95.12pt" viewBox="0 0 386.72 95.12">
 <!-- figure o1-08-check-order-the-doors from figs/O1/o1-08-check-order-the-doors.py, function check_doors; fig:sub-check-doors -->
-<metadata id="m3-figure">{"name": "o1-08-check-order-the-doors", "source": "figs/O1/o1-08-check-order-the-doors.py", "function": "check_doors", "labels": ["fig:sub-check-doors"], "sha256": "cb03dc71cbf37fd4afb10f10b7b5d79f55ef3ef0584b670f319609eee47ec831", "kind": "structure", "sidecar": "1f415af0ed61cbe45a572497b90dab2c3da585b1a2313592a2ca7bd3fad1bae1", "alt": "Five bromides. A: a chain with bromine at its first atom and two methyl groups at the next atom. B: a straight chain of four carbon atoms with bromine at the end. C: a chain of four with bromine at the second atom. D: CH3Br. E: a chain of two with bromine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-order-the-doors", "source": "figs/O1/o1-08-check-order-the-doors.py", "function": "check_doors", "labels": ["fig:sub-check-doors"], "sha256": "befca8a1b5570716bb567185465eee9f156f979ad309f9119df067f44e1f6f3b", "kind": "structure", "sidecar": "1f415af0ed61cbe45a572497b90dab2c3da585b1a2313592a2ca7bd3fad1bae1", "alt": "Five bromides. A: a chain with bromine at its first atom and two methyl groups at the next atom. B: a straight chain of four carbon atoms with bromine at the end. C: a chain of four with bromine at the second atom. D: CH3Br. E: a chain of two with bromine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
