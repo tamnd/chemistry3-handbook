@@ -37,7 +37,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. Two radical chains meet with a rate that goes with the *square* of their level. What happens to the deaths when the level falls to a tenth? (@sec:rdc-level.)
+1. Two radical chains meet with a rate that goes with the *square* of their level. What happens to the deaths when the level falls to a tenth? (@sec:rdc-bath.)
 2. The number average of a sample is 100 units, and the mass average is 150. How large is Đ? (Chapter 3.)
 3. An equilibrium lies far on one side. Does this mean that nothing happens in it? (@def:far-equilibrium in Volume P2.)
 

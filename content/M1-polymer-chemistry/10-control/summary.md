@@ -5,7 +5,7 @@ title: Summary
 - In a living polymerization no chain dies and no chain hands its end over. If all of them start at once, the number of chains is fixed.
 - Ends with a pair of electrons do not join with each other. Ends with a single electron do.
 - **The length is a ratio:** $X_\mathrm{n} = ([\mathrm{M}]_0 - [\mathrm{M}])/[\mathrm{I}]_0$. No rate constant stands in it.
-- **Two straight lines** test a growth. The logarithm of the monomer against the time asks for the number of the growing ends. The length against the conversion asks for the number of all chains.
+- Two straight lines test a growth. The logarithm of the monomer against the time asks for the number of the growing ends. The length against the conversion asks for the number of all chains.
 - Chains of equal age that get their units by chance make the crowd of Poisson, with Đ $= 1 + 1/X_\mathrm{n}$. What makes a crowd wide is not the chance in each step but the different times of beginning and end.
 - Radicals cannot be forbidden to meet. But deaths go with the *square* of their level. A dormant chain has a cap and sleeps, and all chains take turns. In our flask one is awake for each 126,000 sleepers.
 - **Control has a price:** the share of dead chains is about $X_\mathrm{n}/X_{\mathrm{n},0}$. Few radicals are slow.

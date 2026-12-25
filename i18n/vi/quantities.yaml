@@ -810,6 +810,7 @@ mean life of a growing chain: thời gian sống trung bình của một mạch 
 transfer constant: hằng số chuyển mạch
 share of the ends that hand over a hydrogen atom: tỉ lệ lần tắt mạch có trao một nguyên tử hydrogen
 chance that a growing chain takes one more unit: xác suất một mạch đang phát triển nối thêm một đơn vị
+mean length of the chains of the same flask without caps: độ dài trung bình của mạch trong cùng bình đó khi không có nắp che
 ceiling temperature: nhiệt độ trần
 reactivity ratio of an end of the first kind: tỉ số hoạt tính của đầu mạch loại một
 reactivity ratio of an end of the second kind: tỉ số hoạt tính của đầu mạch loại hai

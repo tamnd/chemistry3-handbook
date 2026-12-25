@@ -85,20 +85,40 @@ At 50 percent each chain has 50 units. For each chain of the beginning there are
 
 ## Longer ones
 
+::: hint exr:ctl-derive-the-width
+A chain with $x$ units has the square $x^2$ before and $(x + 1)^2$ after. How much more is that? Then divide the two growths, so that $\varepsilon$ is gone.
+:::
+
 ::: solution exr:ctl-derive-the-width
 The share $\varepsilon$ of the chains gets one unit, so the mean grows by $\varepsilon$. A chain with $x$ units that gets one has $(x+1)^2 - x^2 = 2x + 1$ more in its square. In the mean this is $\varepsilon(2m + 1)$. Then $\mathrm{d}s/\mathrm{d}m = 2m + 1$, and with $s = 0$ at $m = 0$ you find $s = m^2 + m$. So Đ $= s/m^2 = 1 + 1/m$. The same chance for all was used when the mean of $2x + 1$ over the lucky chains was set equal to the mean over all chains. If long chains were luckier, the mean of $x$ over the lucky ones would be larger than $m$. Then $s$ grows faster, and the crowd is wider. The rich would get richer.
+:::
+
+::: hint exr:ctl-water
+Water has 18.0 g/mol. Compare moles of water with moles of chains, not masses.
 :::
 
 ::: solution exr:ctl-water
 $10/100{,}000 = \qty{1.0e-4}{mol}$ of chains. One milligram of water is $0.001/18.0 = \qty{5.6e-5}{mol}$. It kills 56 percent of them, and it is the fiftieth part of a drop. One in a hundred is $1.0\times10^{-6}$ mol, or $1.8\times10^{-5}$ g of water. In 10 g this is 1.8 parts for a million parts. Chains of 10,000 g/mol are ten times as many. Then the same water kills a share that is ten times smaller. Long chains are few, and few are easily lost.
 :::
 
+::: hint exr:ctl-time-and-death
+Each chain gets $X_\mathrm{n} = k_\mathrm{p}[\mathrm{M}]\,r\,t/S$ units. Solve for $r$ and put it into the number of the dead chains.
+:::
+
 ::: solution exr:ctl-time-and-death
 From $X_\mathrm{n} = k_\mathrm{p}[\mathrm{M}]rt/S$ you get $r = SX_\mathrm{n}/(k_\mathrm{p}[\mathrm{M}]t)$. The dead chains are $(1+\lambda)k_\mathrm{t}r^2t$, and their share is $D = (1+\lambda)k_\mathrm{t}r^2t/S$. Put $r$ in, and one $S$ and one $t$ cancel. That is the equation. With numbers: $k_\mathrm{p}[\mathrm{M}] = 1281 \times 0.67 = \qty{858}{1/s}$, so $Dt = 3.23\times10^{7} \times 3.35\times10^{-3} \times 10^{4}/858^2 = \qty{1470}{s}$. For $D = 0.10$ this is 14,700 s, or 4.1 h. (@ex:ctl-awake has 5.65 h, because there the monomer gets less.) For $D = 0.01$ it is 41 h. Twice the length costs four times the time at the same share of dead chains, if the number of chains stays the same. If the monomer is also the same, twice the length means half as many chains, and then it is twice the time.
 :::
 
+::: hint exr:ctl-sole-order
+For (b) ask which end must start which monomer in each step. Two finished blocks can also be tied together.
+:::
+
 ::: solution exr:ctl-sole-order
 (a) With one end: styrene, butadiene, styrene. With two ends: butadiene first, so that the soft middle grows to both sides, and then styrene on both ends. In the first order no chain may die in the first two steps, or it stays without its second hard end. In the second order no end may die in the first step. (b) Styrene, methacrylate, styrene fails at the last step, because a methacrylate end does not start styrene. Methacrylate first and then styrene on both ends fails for the same reason. One way out: make chains with a block of styrene and then *half* of the methacrylate, and tie them together in pairs at their living ends, with a small molecule that has two places for them. Another one: use radicals with a cap, where the order of the ends is less strict.
+:::
+
+::: hint exr:ctl-choose-a-cap
+Ask first what stays in the product. Then ask where the chain begins.
 :::
 
 ::: solution exr:ctl-choose-a-cap

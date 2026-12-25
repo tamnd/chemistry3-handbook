@@ -66,16 +66,8 @@ Mass against the logarithm of the chain mass, before and after the second monome
 **The width without a formula of chance.** Let $m$ be the mean length of living chains, and $s$ the mean of the squares of the lengths. In a short moment each chain gets a unit with the small chance $\varepsilon$, whatever its length is. Show that $m$ grows by $\varepsilon$ and $s$ by $\varepsilon(2m + 1)$. Conclude that $s = m^2 + m$, and find Đ. Where did you use that all chains have the same chance? What would happen if long chains had a larger chance than short ones?
 :::
 
-::: hint exr:ctl-derive-the-width
-A chain with $x$ units has the square $x^2$ before and $(x + 1)^2$ after. How much more is that? Then divide the two growths, so that $\varepsilon$ is gone.
-:::
-
 ::: exercise exr:ctl-water {level=3 kind=estimation}
 **How pure is pure?** Each molecule of water ends one living chain. Think of 10 g of styrene that is to become chains of 100,000 g/mol. How many moles of chains are that? Which share of them does one milligram of water kill? (A drop has about 50 mg.) How much water may there be if one chain in a hundred may die? Write it as parts for a million parts of the monomer. Why is it easier to make short living chains than long ones?
-:::
-
-::: hint exr:ctl-water
-Water has 18.0 g/mol. Compare moles of water with moles of chains, not masses.
 :::
 
 ::: exercise exr:ctl-time-and-death {level=3 kind=derivation}
@@ -84,22 +76,10 @@ $$ D\,t = \frac{(1+\lambda)\,k_\mathrm{t}\,S\,X_\mathrm{n}^2}{(k_\mathrm{p}[\mat
 Compute it for the flask of @ex:ctl-awake, with $(1+\lambda)k_\mathrm{t} = \qty{3.23e7}{L/(mol s)}$. How long does it take if 10 percent may die, and how long if only 1 percent may? What does the square of $X_\mathrm{n}$ mean for a person who wants long chains?
 :::
 
-::: hint exr:ctl-time-and-death
-Each chain gets $X_\mathrm{n} = k_\mathrm{p}[\mathrm{M}]\,r\,t/S$ units. Solve for $r$ and put it into the number of the dead chains.
-:::
-
 ::: exercise exr:ctl-sole-order {level=3 kind=context}
 **An order for a sole.** You want chains that are hard at both ends and soft in the middle, and you have only ends with a pair of electrons. The hard blocks are polystyrene. (a) The soft monomer is butadiene, whose end is about as restless as that of styrene. Give two different orders, one with a starter for one end and one with a starter for two ends. In which step may no chain have died? (b) Now somebody wants a soft *methacrylate* in the middle, again between two blocks of polystyrene. Look at @fig:ctl-order. Which orders fail, and why? Think of one way that could still work.
 :::
 
-::: hint exr:ctl-sole-order
-For (b) ask which end must start which monomer in each step. Two finished blocks can also be tied together.
-:::
-
 ::: exercise exr:ctl-choose-a-cap {level=3 kind=context}
 **Choose a cap.** Three makers ask you for a controlled growth with radicals. The first one makes a clear coat on a white cup. It must have no colour and no smell. The second one makes a layer inside an instrument in which a trace of metal does harm. The third one wants chains that grow out of the surface of a glass bead, and colour is no problem. Which of the three caps would you strike out for each of them, and what would you ask before you choose? Use @fig:ctl-three-caps.
-:::
-
-::: hint exr:ctl-choose-a-cap
-Ask first what stays in the product. Then ask where the chain begins.
 :::

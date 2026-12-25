@@ -9,7 +9,7 @@ We looked for studies with learners about these three ideas and found none. They
 ::: misconception mis:ctl-living-is-alive (Living means lively)
 *"Living polymers are alive, or they are at least active and fast."*
 
-The word is a picture. Nothing in the flask eats, breathes or has children. And it says nothing about the speed. A growth can be living and take a week. The word says that the ends *can still grow*, and that none is lost (@def:ctl-living, @fig:ctl-error-alive).
+The word is a picture. Nothing in the flask eats, breathes or has children. And it says nothing about the speed. A growth can be living and take a week. The word says that the ends *can still grow*, and that none is lost (@def:ctl-living, @sec:ctl-two-lines, @fig:ctl-error-alive).
 
 *Better:* a living chain is one that waits.
 :::
@@ -21,7 +21,7 @@ Struck out: a chain as an animal. Right: a chain with an end that is ready for t
 ::: misconception mis:ctl-no-dead-chains (A controlled growth has no dead chains)
 *"The caps protect the radicals, so no chain dies."*
 
-The caps make the meeting of two radicals rare, and not impossible. While a chain is awake, it is a radical like any other. The share of the dead is about $X_\mathrm{n}/X_{\mathrm{n},0}$ (@law:ctl-price), often some percent.
+The caps make the meeting of two radicals rare, and not impossible. While a chain is awake, it is a radical like any other. The share of the dead is about $X_\mathrm{n}/X_{\mathrm{n},0}$ (@law:ctl-price, @sec:ctl-price), often some percent.
 
 *Better:* a few die, and you can say how many.
 :::

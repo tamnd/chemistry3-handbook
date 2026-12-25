@@ -132,6 +132,11 @@
   dim: 1
   unit: 1
   home: M1/07-joining-by-chains
+- symbol: X_{\mathrm{n},0}
+  name: mean length of the chains of the same flask without caps
+  dim: 1
+  unit: 1
+  home: M1/10-control
 - symbol: T_\mathrm{c}
   name: ceiling temperature
   dim: Θ
