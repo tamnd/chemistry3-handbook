@@ -5518,6 +5518,11 @@ entries:
     home: I2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: selection rule for a d-d band
+    vi: quy tắc chọn lọc cho dải d-d
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron

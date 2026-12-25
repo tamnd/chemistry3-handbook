@@ -52,7 +52,7 @@ say:
     vi: "Phần còn lại có màu đỏ."
   purple:
     en: "What is left looks purple. No single light of the rainbow has this colour."
-    vi: "Phần còn lại có màu đỏ tía. Không có ánh sáng đơn sắc nào mang màu này."
+    vi: "Phần còn lại có màu tía. Không có ánh sáng đơn sắc nào của cầu vồng có màu này."
   violet:
     en: "What is left looks violet."
     vi: "Phần còn lại có màu tím."
@@ -61,7 +61,7 @@ say:
     vi: "Phần còn lại có màu xanh lam."
   bluegreen:
     en: "What is left looks blue-green."
-    vi: "Phần còn lại có màu xanh lam pha lục."
+    vi: "Phần còn lại có màu lam lục."
 checks:
   - in: {nm: 440, wide: 80, layer: 3}
     out: {wave: 22727, kj: 272, left: 90, say: yellow}
