@@ -1,0 +1,11 @@
+title: Carbon alpha
+budget: 42
+concepts: [alpha-carbon, tautomers, enolate]
+figures: [o2-06-opening-one-bottle-two, o2-06-alpha-beta-gamma, o2-06-find-the-alpha-hydrogens, o2-06-forty-powers, o2-06-two-drawings-of-an-enolate, o2-06-only-if-it-lines-up, o2-06-between-two-carbonyls, o2-06-three-views-enol, o2-06-resonance-or-tautomer, o2-06-keto-enol-in-acid, o2-06-keto-enol-in-base, o2-06-one-enol-in-a-crowd, o2-06-enol-in-a-ring-of-hydrogen-bond, o2-06-enol-share, o2-06-acac-spectrum, o2-06-areas-to-share, o2-06-check-same-or-different, o2-06-ladder-of-bases, o2-06-share-by-difference, o2-06-enolate-base-chooser, o2-06-check-is-it-enough, o2-06-charge-and-cloud, o2-06-enolate-turn, o2-06-at-carbon-at-oxygen, o2-06-one-side-or-the-other, o2-06-two-enolates-two-hills, o2-06-check-where-it-attacks, o2-06-carbon-chain-grows, o2-06-hand-gets-lost, o2-06-racemate-in-time, o2-06-deuterium-in, o2-06-co2-goes-out, o2-06-ruler-of-shares, o2-06-summary-three-forms, o2-06-error-proton-from-the-wrong-carbon, o2-06-problem-exchange-count, o2-06-problem-two-sides, o2-06-answer-two-sides]
+sources: [wikipediaacetylacetone2026, wikipediacarbanion2026, reich2024, iupac2026, amyes1996, richard2002, wikipediaenol2026, commonsacac2020, wikipediaenolate2026, pubchem2026, wikipediaacetoaceticacid2026, wikipediaacetone2026, bmrb2026, lapworth1922, wikipediatim2026, wikipediaracemization2026, tokunaga2018, brandfonbrener2021, mcclary2011]
+sims: []
+data: [acac-proton-spectrum]
+source: content/O2-organic-chemistry-ii/06-the-alpha-carbon/chapter.yaml
+source_hash: 3fcc0cd2
+translator: agent:vi-2026-12
+reviewed_by: ""
