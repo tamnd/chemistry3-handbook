@@ -22,7 +22,7 @@ You need squared paper, or a program that draws points, and a simple calculator.
 
 1. **Forecast.** The bands stop near 508 nm. Where will the ladder end? Write down a number in cm⁻¹ before you compute.
 2. **The steps.** Take the difference of two neighbours in the table and divide it by four. This is the mean step between them. It belongs to the number in the middle: the first one to $v' = 20$.
-3. **Draw** the eight steps against their numbers. Let the horizontal axis go from 0 to 80 and the vertical one from 0 to 140 cm⁻¹.
+3. Draw the eight steps against their numbers. Let the horizontal axis go from 0 to 80 and the vertical one from 0 to 140 cm⁻¹.
 4. **The line.** Lay a straight line through the points and carry it on to the axis. Read the number where the step is zero.
 5. **The rest.** The last measured level is $v' = 50$. Read the height of your line there. The triangle from 50 to the zero has the area: half of the height times the length. This is the energy that is still missing.
 6. **The end.** Add it to the wavenumber of the last band.

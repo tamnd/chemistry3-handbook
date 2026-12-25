@@ -18,14 +18,14 @@ You need a thin sheet of paper that you can see through, a soft pencil and a rul
 The lab. On top the old cloud, which you trace. Below, the six lowest states of the upper valley, each on its own squares. Teal hills have the sign plus and orange hills the sign minus. The dashed line is the middle of the valley.
 :::
 
-1. **Trace** the old cloud from the top of the figure on the thin sheet, with its base line and its middle line. Mark the squares along the base line, too.
+1. Trace the old cloud from the top of the figure on the thin sheet, with its base line and its middle line. Mark the squares along the base line, too.
 2. **No shift.** Lay the sheet on state 0, middle on middle. Count the squares that lie under *both* curves. Count a cut square as a half. Write the number in the sheet of @fig:fcp-lab-table.
-3. **Go on to state 1**, still with no shift. Now there are two hills. Count the squares under the teal hill and those under the orange hill, and take the difference. The sign of the result does not matter.
+3. Go on to state 1, still with no shift. Now there are two hills. Count the squares under the teal hill and those under the orange hill, and take the difference. The sign of the result does not matter.
 4. **The same for states 2 to 5.**
 5. **Two squares.** Move the thin sheet two squares to the left, so that its middle stands two squares left of the dashed line. Do states 0 to 3 again.
-6. **Four squares**, states 0 to 3.
-7. **Seven squares**, all six states.
-8. **Mark** in each row of your sheet the largest number.
+6. Four squares, states 0 to 3.
+7. Seven squares, all six states.
+8. Mark in each row of your sheet the largest number.
 
 ::: figure fig:fcp-lab-table {fig=p5-08-lab-table-of-overlaps width=1}
 The sheet of the lab. The first line is filled in as far as the first two states.
