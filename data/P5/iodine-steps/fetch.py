@@ -134,7 +134,7 @@ def fetch(out):
 
 
 def main(args):
-    if len(args) != 1:
+    if len(args) != 1 or (args[0].startswith("-") and args[0] != "--check"):
         print(__doc__)
         return 2
     if args[0] == "--check":

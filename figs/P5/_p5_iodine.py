@@ -1,5 +1,5 @@
 """Iodine vapour for the figures of P5, Chapter 8: the measured spectrum and its bands, and the two valleys, the clouds and
-the weights that data/P5/iodine-steps/compute.py has computed.
+the weights that figs/P5/_p5_iodine_compute.py has computed.
 
     nm, cross = seen()                  the measured cross section, cm2 for one molecule
     k, s = vapour(295, spread=3)        the computed spectrum, on wavenumbers, without a scale
@@ -39,12 +39,12 @@ def bands(lower=0, height=False):
 
 
 def valleys():
-    rows = _rows("computed/curves.csv")
+    rows = _rows("extract/computed-curves.csv")
     return _column(rows, "distance_pm"), _column(rows, "lower_per_cm"), _column(rows, "upper_per_cm")
 
 
 def clouds():
-    rows = _rows("computed/clouds.csv")
+    rows = _rows("extract/computed-clouds.csv")
     return {k: _column(rows, k) for k in rows[0]}
 
 
@@ -75,7 +75,7 @@ def vapour(T=295.0, first=15000.0, last=26000.0, step=2.0, spread=3.0):
     s = np.zeros_like(k)
     levels = np.array([upper(v) for v in range(60)])
     share = [math.exp(-WARM * (lower(a) - lower(0)) / T) for a in range(40)]
-    for r in _rows("computed/weights.csv"):
+    for r in _rows("extract/computed-weights.csv"):
         a, e, w = int(r["v_lower"]), float(r["above_the_upper_floor_per_cm"]), float(r["weight"])
         place = FLOOR + e - lower(a)
         if not first < place < last:

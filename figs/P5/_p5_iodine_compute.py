@@ -1,7 +1,7 @@
-"""Compute the two valleys of iodine, the clouds of the bond and the weights of the bands, and write computed/*.csv.
+"""Compute the two valleys of iodine, the clouds of the bond and the weights of the bands, and write extract/computed-*.csv of data/P5/iodine-steps.
 
-    python3 compute.py            writes the files
-    python3 compute.py --check    compares them with the files that are here
+    python3 _p5_iodine_compute.py            writes the files
+    python3 _p5_iodine_compute.py --check    compares them with the files that are here
 
 It needs numpy. The constants are those of K. P. Huber and G. Herzberg in the WebBook of NIST (huberherzberg2026): for the
 lowest state of I2 and for the upper state B, with the higher terms of the notes. The turning points of the swing come from
@@ -18,7 +18,7 @@ from pathlib import Path
 
 import numpy as np
 
-OUT = Path(__file__).resolve().parent / "computed"
+OUT = Path(__file__).resolve().parents[2] / "data" / "P5" / "iodine-steps" / "extract"
 MASS = 126.90447 / 2                                   # u, half of the atomic mass of iodine
 K0 = 6.62607015e-34 / (8 * math.pi**2 * 2.99792458e10 * 1.66053906660e-27) * 1e20      # cm-1 u A^2, turning constant times I
 FLOOR = 15769.01                                       # cm-1, from floor to floor
@@ -122,7 +122,7 @@ def tables():
         "depth of the upper valley, cm-1": END + ground - FLOOR,
         "wavelength of the arrow, nm": 1e7 / (FLOOR + float(up(2.669)) - ground),
     }
-    return {"weights.csv": weights, "curves.csv": curves, "clouds.csv": clouds}, facts
+    return {"computed-weights.csv": weights, "computed-curves.csv": curves, "computed-clouds.csv": clouds}, facts
 
 
 def main():

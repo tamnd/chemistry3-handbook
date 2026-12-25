@@ -11,7 +11,7 @@ All were read on 2026-12-25.
 - `extract/spectrum.csv`: wavelength in nm and cross section in cm² for one molecule, from 400 to 700 nm, as in the file of the atlas. The gas was iodine vapour at 295 K in 760 Torr of air, seen with a resolution of 4 cm⁻¹.
 - `extract/bands.csv`: 33 bands from the lowest state (upper number 18 to 50) and 11 bands from the state $v$ = 1 (upper number 18 to 28), each with the wavelength and the height of its maximum, and with the origin computed from the constants.
 
-- `computed/curves.csv`, `computed/clouds.csv`, `computed/weights.csv`: the two valleys, five clouds of the bond, and the weights of the bands from the eight lowest states. They are not measured. `compute.py` makes them from the constants of `huberherzberg2026`.
+- `extract/computed-curves.csv`, `extract/computed-clouds.csv`, `extract/computed-weights.csv`: the two valleys, five clouds of the bond, and the weights of the bands from the eight lowest states. They are not measured. The program `figs/P5/_p5_iodine_compute.py` makes them from the constants of `huberherzberg2026`.
 
 ## How the bands were taken
 
