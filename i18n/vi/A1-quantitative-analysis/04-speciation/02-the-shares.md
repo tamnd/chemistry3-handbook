@@ -1,7 +1,7 @@
 ---
 title: Các tỉ phần
 source: content/A1-quantitative-analysis/04-speciation/02-the-shares.md
-source_hash: 68be434a
+source_hash: 55e61f41
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,16 @@ Từ một dạng sang dạng kế tiếp, bạn nhân với hằng số nằm g
 
 Bạn không biết có bao nhiêu phân tử của dạng thứ nhất, và điều đó không sao cả. Cứ nói là có một, rồi đếm các dạng khác so với nó. Cuối cùng bạn chia cho tổng. Đó là việc mà người nấu ăn làm khi viết "một phần giấm, ba phần dầu".
 
-::: derivation der:spc-shares (Tỉ phần của mỗi dạng) {lean="none: một phép suy ra trên giấy, từ ba cân bằng và một tổng"}
+::: derivation der:spc-shares (Tỉ phần của mỗi dạng)
 Đặt dạng thứ nhất bằng 1. Các bậc của cái thang cho bốn số hạng
 $$ 1, \qquad \frac{K_1}{h}, \qquad \frac{K_1K_2}{h^2}, \qquad \frac{K_1K_2K_3}{h^3}. $$ {#eq:spc-terms}
 Gọi tổng của chúng là $D$. Không phân tử nào của acid ở chỗ khác, nên $D$ đại diện cho tất cả. Tỉ phần của một dạng là số hạng của chính nó chia cho $D$:
 $$ \alpha_0 = \frac{1}{D}, \quad \alpha_1 = \frac{K_1/h}{D}, \quad \alpha_2 = \frac{K_1K_2/h^2}{D}, \quad \alpha_3 = \frac{K_1K_2K_3/h^3}{D}. $$ {#eq:spc-shares}
 Con số nhỏ ở $\alpha$ đếm số proton đã đi. Một acid có một proton thì có hai số hạng, acid có hai proton thì có ba, và một acid có sáu proton, mà bạn gặp trong Chương 7, thì có bảy.
+:::
+
+::: lean der:spc-shares
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho một acid có số proton bất kì và ở mọi pH. Các tỉ phần cộng lại bằng 1, và mỗi dạng nhiều gấp $K/h$ lần dạng láng giềng có thêm một proton. Việc không phân tử nào của acid ở chỗ khác được đưa vào nguyên như thế.
 :::
 
 ::: law law:spc-shares-add-to-one (Các tỉ phần cộng lại bằng một) {evidence=xp:eqp-sealed-vessel lean="none: một quy tắc ghi sổ; nội dung của nó là không phân tử acid nào bị mất"}
