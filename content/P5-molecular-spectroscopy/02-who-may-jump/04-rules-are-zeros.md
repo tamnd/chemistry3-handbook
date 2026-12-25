@@ -23,7 +23,7 @@ Products follow the rule of signs. Even times even is even, odd times odd is eve
 | even | odd | odd | even | in general not zero |
 | odd | odd | even | even | in general not zero |
 
-::: rule rule:jmp-parity (Even goes to odd) {evidence=lab:jmp-ten-squares lean="none: a rule about integrals; the box is worked out in the text"}
+::: proposition prop:jmp-parity (Even goes to odd) {lean="none: a rule about integrals; the box is worked out in the text"}
 In a system that is the same on the left and on the right, light joins only an even state with an odd one.
 :::
 
@@ -50,7 +50,7 @@ Left: the bell of the lowest state times the place is state 1. Right: from each 
 
 One condition is hidden here. The light does not pull at the place of the bond, but at its dipole. If the dipole grows evenly with the stretch, in a straight line, it is a number plus a multiple of $q$. The number gives nothing, because of the right angles. The multiple gives one step.
 
-::: rule rule:jmp-spring (One step of the spring) {evidence=lab:jmp-how-forbidden lean="none: from the ladder of the spring in Q1 and a straight dipole"}
+::: proposition prop:jmp-spring (One step of the spring) {lean="none: from the ladder of the spring in Q1 and a straight dipole"}
 A spring whose dipole changes in a straight line with its length takes and gives light only with $\Delta v = \pm1$. The size of the grip is the *slope* of the dipole, and not the dipole.
 :::
 
@@ -64,7 +64,7 @@ For a turning stick the place is a direction. The light has its field along $z$,
 Left: the state with $J = 0$ times the cosine is a state with $J = 1$. Right: the doors of the turning stick. Each number is a value of $J$.
 :::
 
-::: rule rule:jmp-stick (One step of the stick) {evidence=lab:vib-co-and-its-lines lean="none: from the shapes of the turning states"}
+::: proposition prop:jmp-stick (One step of the stick) {lean="none: from the shapes of the turning states"}
 By turning only, a molecule of two atoms takes and gives light with $\Delta J = \pm1$, and only if it has a dipole at rest.
 :::
 
@@ -80,7 +80,7 @@ The rule is about the photon and not about the kind of jump. When a molecule sha
 
 The electric field pulls at the charge of an electron. The spin has no charge, and the field finds nothing on it to pull. In the integral the spins of the two states then stand as a factor of their own. If they are different, they are at right angles, and the factor is zero.
 
-::: rule rule:jmp-spin (The spin stays) {evidence=xp:jmp-calcium-doors lean="none: from the operator of the dipole, which has no spin in it"}
+::: proposition prop:jmp-spin (The spin stays) {lean="none: from the operator of the dipole, which has no spin in it"}
 Light changes the place of the electrons and not their spin. A state with paired spins (a singlet) goes to a singlet, and one with two parallel spins (a triplet) to a triplet.
 :::
 

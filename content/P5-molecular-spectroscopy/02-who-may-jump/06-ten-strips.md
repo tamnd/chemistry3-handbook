@@ -26,7 +26,7 @@ Step 1 for the first three strips of each jump. The signs of the three factors, 
 :::
 
 3. **Now the sizes.** Copy the sheet. The place is counted from the left wall here, from 0.05 to 0.95. For each strip multiply the height of state 1, the place and the height of state 2. Keep three digits.
-4. **Add up** the ten products, with their signs, and multiply the sum by 0.1, the width of a strip.
+4. **The sum.** Add up the ten products, with their signs, and multiply the sum by 0.1, the width of a strip.
 5. **Do steps 3 and 4 for 1 to 3.**
 6. **Move the zero.** Count the place from the middle, from −0.45 to 0.45, and do the sum for 1 to 2 again. Forecast first: will the result change?
 

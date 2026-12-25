@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.83pt" height="154.87pt" viewBox="0 0 329.83 154.87">
 <!-- figure i1-07-oxide-with-two-faces from figs/I1/i1-07-an-oxide-with-two-faces.py, function glasses; fig:bor-two-faces -->
-<metadata id="m3-figure">{"name": "i1-07-oxide-with-two-faces", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "glasses", "labels": ["fig:bor-two-faces"], "sha256": "42bc917a7fdee754a73653877d4adc48cd3ad11b8a9e694ccdc786cd1a8861d2", "kind": "drawing", "alt": "Three beakers in a row. In the left one, an acid, the liquid is clear and nothing lies at the bottom. In the middle one, plain water, a heap of white grains lies at the bottom. In the right one, a strong base, the liquid is clear again."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-oxide-with-two-faces", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "glasses", "labels": ["fig:bor-two-faces"], "sha256": "be13eafbc3cb807cc67a2a27aa83f8db6cf96598fbfdf0c71900eb0bb3e66b92", "kind": "drawing", "alt": "Three beakers in a row. In the left one, an acid, the liquid is clear and nothing lies at the bottom. In the middle one, plain water, a heap of white grains lies at the bottom. In the right one, a strong base, the liquid is clear again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
