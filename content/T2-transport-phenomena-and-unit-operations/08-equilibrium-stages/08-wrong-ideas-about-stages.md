@@ -19,7 +19,7 @@ On the left the idea: the temperature waits at 80 °C until the benzene is gone,
 :::
 
 ::: misconception mis:eqs-more-of-the-same (Each stage adds the same)
-**The idea.** The first stage goes from 50 to 71 percent. So the second goes to 92, and the third is done.
+**The idea.** The first stage goes from 50 to 71 percent. So the second goes to 93, and the third is done.
 
 **Why it feels right.** Many things add up like this: steps on a stair, coins in a box.
 
