@@ -1,7 +1,7 @@
 ---
 title: Một nghìn hiệu suất
 source: content/S15-moles-and-equations/08-never-all-of-it/06-a-thousand-yields.md
-source_hash: 95282c3c
+source_hash: f46c355c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

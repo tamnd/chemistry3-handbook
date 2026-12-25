@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-problem-drift. The ratio of the products in two runs against the part of the product made."""
 
-from _o3_09 import INKS, PA, PB, graph, math, model, page, ratio, run, say, shares
+from _o3_09 import INKS, PA, PB, graph, math, model, page, run, say
 
 from chb.figlib import FULL, figure
 

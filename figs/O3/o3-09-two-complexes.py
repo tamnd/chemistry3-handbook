@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-two-complexes. One helper holds one alkene with the one side or with the other."""
 
-from _o3_09 import A_INK, B_INK, GREY, R, both, page, say, tint
+from _o3_09 import A_INK, B_INK, GREY, both, page, say, tint
 
 from chb.figlib import FULL, figure
 

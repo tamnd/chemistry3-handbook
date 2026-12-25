@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-crystal-of-the-wrong-one. What the crystal shows, what the flask gives, and three ways out."""
 
-from _o3_09 import A_INK, B_INK, GREY, R, cross, flask, hook, page, say, tint
+from _o3_09 import A_INK, B_INK, GREY, cross, flask, hook, page, say, tint
 from _o3_ideas import box, link
 
 from chb.figlib import FULL, figure

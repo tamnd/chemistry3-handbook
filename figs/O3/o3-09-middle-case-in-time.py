@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-middle-case-in-time. The ratio of all product made so far, for four doors."""
 
-from _o3_09 import INKS, PA, PB, computed, graph, math, model, np, page, ratio, say, so_far
+from _o3_09 import INKS, PA, PB, computed, graph, math, model, np, page, say, so_far
 
 from chb.figlib import FULL, figure
 

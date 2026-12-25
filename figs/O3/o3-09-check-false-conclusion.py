@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-check-false-conclusion. A spectrum, a flask and four sentences."""
 
-from _o3_09 import A_INK, B_INK, GREY, PB, flask, model, np, page, peaks, say, shape, shares, tint
+from _o3_09 import A_INK, B_INK, GREY, PB, flask, model, np, page, peaks, say, tint
 
 from chb.figlib import FULL, figure
 

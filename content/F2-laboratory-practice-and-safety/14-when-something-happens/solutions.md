@@ -201,7 +201,7 @@ $$ h = \frac{330\,V}{x\,A}. $$
 For 10 mL, which is $\qty{1.0e-5}{m^3}$, with $x = 0.025$ and $A = \qty{20}{m^2}$ this is $\qty{0.0066}{m}$, as in the example.
 
 (b) The layer lies on the floor and does not know where the ceiling is. The formula makes no sense any more when $h$ reaches the ceiling:
-$$ V = \frac{x\,A\,h}{330} = \frac{0.025 \times \qty{20}{m^2} \times \qty{3}{m}}{330} = \qty{0.0045}{m^3}, $$
+$$ V = \frac{x\,A\,h}{330} = \frac{\qty{0.025}{} \times \qty{20}{m^2} \times \qty{3}{m}}{330} = \qty{0.0045}{m^3}, $$
 4.5 L. With more than this the whole room can burn, from the floor to the ceiling.
 
 (c) $x$ stands below the line. With half the share the same vapour makes a layer that is twice as high. So the data sheet has two numbers to look at, how much vapour there can be and from which share on it burns.

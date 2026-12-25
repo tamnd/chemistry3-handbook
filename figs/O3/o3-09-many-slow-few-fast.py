@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-many-slow-few-fast. Share times speed gives the traffic, four times."""
 
-from _o3_09 import A_INK, B_INK, model, page, rooms, say, tint
+from _o3_09 import A_INK, B_INK, model, page, say, tint
 
 from chb.figlib import FULL, figure
 

@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-summary-one-arrow. The whole chapter on one energy curve."""
 
-from _o3_09 import GREY, both, hills, level, model, page, say, shares, two
+from _o3_09 import GREY, hills, level, model, page, say
 
 from chb.figlib import FULL, figure
 

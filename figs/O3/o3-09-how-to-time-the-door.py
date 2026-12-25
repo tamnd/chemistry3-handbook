@@ -1,7 +1,6 @@
 """O3, Chapter 9, fig:cuh-how-to-time-the-door. Three measurements that compare the door with the exits."""
 
-from _o3_09 import GREY, INKS, PA, PB, model, np, page, peaks, pl, ratio, say, shape, two
-from _o3_ideas import box
+from _o3_09 import GREY, INKS, PA, PB, model, np, page, pl, say, shape, two
 
 from chb.figlib import FULL, figure
 

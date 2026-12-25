@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-problem-trap. Two helpers with two complexes each, all heights from one zero."""
 
-from _o3_09 import A_INK, B_INK, R, hills, level, model, page, say
+from _o3_09 import A_INK, B_INK, hills, level, model, page, say
 
 from chb.figlib import FULL, figure
 

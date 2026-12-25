@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-common-one-is-a-trap. The common complex in a deep valley with a high pass, the rare one with a lower pass."""
 
-from _o3_09 import A_INK, B_INK, R, hills, level, model, page, ratio, say
+from _o3_09 import A_INK, B_INK, hills, level, model, page, ratio, say
 
 from chb.figlib import FULL, figure
 

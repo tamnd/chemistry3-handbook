@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-moles-and-equations/01-a-scale-that-counts/solutions.md
-source_hash: dcf9acc6
+source_hash: 2e9c76fe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

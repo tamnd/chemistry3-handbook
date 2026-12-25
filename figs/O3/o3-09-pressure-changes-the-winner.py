@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-pressure-changes-the-winner. The ratio R to S against the pressure of hydrogen in the model."""
 
-from _o3_09 import A_INK, B_INK, R, both, computed, graph, math, model, page, ratio, say
+from _o3_09 import A_INK, B_INK, computed, graph, math, model, page, say
 
 from chb.figlib import FULL, figure
 

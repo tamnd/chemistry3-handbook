@@ -1,6 +1,5 @@
 """O3, Chapter 9, fig:cuh-check-who-leaves-where. Three halls with shares in the rooms and numbers at the exits."""
 
-from _o3 import leave
 from _o3_09 import A_INK, B_INK, model, page, rooms, say
 
 from chb.figlib import FULL, figure

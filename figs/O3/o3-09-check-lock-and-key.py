@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-check-lock-and-key. Three stories and three invented catalysts."""
 
-from _o3_09 import GREY, INKS, R, model, page, say, tint
+from _o3_09 import GREY, INKS, model, page, say, tint
 
 from chb.figlib import FULL, figure
 

@@ -2,9 +2,7 @@
 
 import random
 
-from _o3 import leave
 from _o3_09 import A_INK, B_INK, GREY, math, model, np, page, rooms, say
-from _o3_ideas import box
 
 from chb.figlib import FULL, figure
 

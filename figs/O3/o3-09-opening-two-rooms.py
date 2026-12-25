@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-opening-two-rooms. A full room with a slow gate and a nearly empty room with a slide; the door between them is open."""
 
-from _o3_09 import A_INK, B_INK, C_INK, GREY, both, math, np, page, person, say, tint
+from _o3_09 import A_INK, B_INK, C_INK, GREY, math, np, page, person, say, tint
 
 from chb.figlib import FULL, figure
 

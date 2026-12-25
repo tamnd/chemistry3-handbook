@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-valley-moves. Three molecules with the same two passes and valley B at three heights."""
 
-from _o3_09 import PA, PB, hills, level, model, page, ratio, say, shares
+from _o3_09 import PA, PB, hills, level, model, page, ratio, say
 
 from chb.figlib import FULL, figure
 

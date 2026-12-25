@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-door-wide-to-closed. The ratio at the end against the constant of the door."""
 
-from _o3_09 import A_INK, B_INK, PA, PB, at_the_end, computed, graph, math, model, page, say, shares
+from _o3_09 import A_INK, B_INK, PA, PB, at_the_end, computed, graph, math, model, page, say
 
 from chb.figlib import FULL, figure
 

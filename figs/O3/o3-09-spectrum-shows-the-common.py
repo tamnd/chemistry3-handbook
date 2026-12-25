@@ -1,7 +1,6 @@
 """O3, Chapter 9, fig:cuh-spectrum-shows-the-common. A model NMR spectrum of two shapes, and a third one that is lost in the noise."""
 
 from _o3_09 import A_INK, B_INK, C_INK, GREY, model, noise, np, page, peaks, pl, say
-from _o3_ideas import box
 
 from chb.figlib import FULL, figure
 

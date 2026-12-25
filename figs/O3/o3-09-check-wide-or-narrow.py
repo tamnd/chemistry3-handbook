@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-check-wide-or-narrow. Three runs with a ratio that stays, one that falls, and one with a single point."""
 
-from _o3_09 import INKS, PA, PB, graph, measured, model, page, ratio, run, say, shares
+from _o3_09 import INKS, PA, PB, graph, measured, model, page, say
 
 from chb.figlib import FULL, figure
 

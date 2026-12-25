@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-three-views-two-shapes. One clear liquid, a crowd of two shapes, and one line with two passes."""
 
-from _o3_09 import GREY, both, flask, hills, level, model, page, say, shape, two
+from _o3_09 import GREY, flask, hills, level, model, page, say, shape, two
 
 from chb.figlib import FULL, figure
 

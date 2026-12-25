@@ -1,6 +1,6 @@
 """O3, Chapter 9, fig:cuh-two-limits. The closed door, the case between and the wide door, each with its question."""
 
-from _o3_09 import A_INK, B_INK, GREY, page, rooms, say, shares, two
+from _o3_09 import A_INK, B_INK, GREY, page, rooms, say
 
 from chb.figlib import FULL, figure
 
