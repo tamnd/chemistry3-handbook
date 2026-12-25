@@ -1,0 +1,46 @@
+# P6, chapter 12. Three ideal chains of 1000 links in space. Each link has the length 1 and a direction by chance, with the same numbers as the
+# still picture figs/P6/p6-12-three-long-chains.py. The distance of the ends is given under each chain; the readout compares the blue chain with
+# the distance that you see on the page.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -50
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: seen
+    label: {en: "Blue chain: ends apart on the page, in links", vi: "Chuỗi xanh dương: khoảng cách hai đầu trên hình, tính bằng mắt xích"}
+    digits: 1
+  - key: real
+    label: {en: "Blue chain: ends apart in space, in links", vi: "Chuỗi xanh dương: khoảng cách hai đầu trong không gian, tính bằng mắt xích"}
+    digits: 1
+say:
+  hidden:
+    en: "You look nearly along the line from end to end. The two rings of the blue chain come together, but only on the page."
+    vi: "Bạn đang nhìn gần như dọc theo đường nối hai đầu. Hai vòng của chuỗi xanh dương lại gần nhau, nhưng chỉ trên hình."
+  between:
+    en: "Turn on. The distance on the page changes, and the distance in space does not. Which view makes the two rings meet?"
+    vi: "Hãy xoay tiếp. Khoảng cách trên hình thay đổi, còn khoảng cách trong không gian thì không. Nhìn từ đâu thì hai vòng gặp nhau?"
+  flat:
+    en: "Now the line between the two blue ends lies almost flat on the page. A thread of 1000 links has its ends only 20 links apart."
+    vi: "Lúc này đường nối hai đầu xanh dương gần như nằm trên mặt hình. Một sợi 1000 mắt xích mà hai đầu chỉ cách nhau 20 mắt xích."
+# By hand: the root of 1000 is 31.6. The single chains lie around it, and no view may show more than the distance in space.
+checks:
+  - in: {turn: -50, tilt: 20}
+    out: {seen: 19.0180677481, real: 20.4635747291, say: flat}
+  - in: {turn: 20, tilt: 20}
+    out: {seen: 1.11107077845, real: 20.4635747291, say: hidden}
+  - in: {turn: 90, tilt: 90}
+    out: {seen: 19.3419185957, real: 20.4635747291, say: flat}
+  - in: {turn: -90, tilt: -90}
+    out: {seen: 19.3419185957, real: 20.4635747291, say: flat}
+  - in: {turn: 180, tilt: 0}
+    out: {seen: 10.1221992839, real: 20.4635747291, say: between}

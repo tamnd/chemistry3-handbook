@@ -1,0 +1,52 @@
+# P6, chapter 9. A water molecule in ice has four lines to its neighbours and two hydrogen atoms: six ways. The bond is drawn 0.96 long and a
+# line 2.76, in angstroms. The still picture is figs/P6/p6-09-six-ways-to-turn.py.
+uses: space
+inputs:
+  - key: way
+    label: {en: "Way", vi: "Cách"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 28
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+readout:
+  - key: first
+    label: {en: "One yellow atom points to neighbour", vi: "Một nguyên tử màu vàng chỉ về láng giềng số"}
+    unit: ""
+    digits: 0
+  - key: second
+    label: {en: "The other one points to neighbour", vi: "Nguyên tử kia chỉ về láng giềng số"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Angle between the two lines", vi: "Góc giữa hai đoạn nối"}
+    unit: "°"
+    digits: 1
+say:
+  up:
+    en: "One hydrogen atom points up to neighbour 1. The other one has three lines to choose from: ways 1, 2 and 3."
+    vi: "Một nguyên tử hydrogen chỉ lên láng giềng 1. Nguyên tử kia còn ba đoạn nối để chọn: cách 1, 2 và 3."
+  down:
+    en: "Both hydrogen atoms point down. There are three such ways: 4, 5 and 6."
+    vi: "Cả hai nguyên tử hydrogen chỉ xuống dưới. Có ba cách như thế: 4, 5 và 6."
+# The angle of a tetrahedron is acos(-1/3) = 109.47 degrees; the four lines are rounded to four digits.
+checks:
+  - in: {way: 1, turn: 28, tilt: 20}
+    out: {first: 1, second: 2, angle: 109.46919493543946, say: up}
+  - in: {way: 3, turn: 28, tilt: 20}
+    out: {first: 1, second: 4, angle: 109.46919493543946, say: up}
+  - in: {way: 5, turn: 90, tilt: 90}
+    out: {first: 2, second: 4, angle: 109.47316938087428, say: down}
+  - in: {way: 6, turn: 28, tilt: 20}
+    out: {first: 3, second: 4, angle: 109.47205300157053, say: down}
