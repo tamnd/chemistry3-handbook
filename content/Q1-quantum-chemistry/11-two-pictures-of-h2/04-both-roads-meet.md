@@ -46,10 +46,10 @@ Why is one mixing enough? There are only four products of A and B for two electr
 *The question.* Do the two roads give the same number? Take unchanged atoms at 1.4 bohr.
 
 *From above.* The configurations have −1.0909 and +0.1532, no overlap, and $H_{12} = 0.1403$. The mean is −0.4689 and half of the gap is 0.6221. So
-$$ E = -0.4689 - \sqrt{0.6221^2 + 0.1403^2} = -1.1066 . $$
+$$ E = -\qty{0.4689}{} - \sqrt{\qty{0.6221}{}^2 + \qty{0.1403}{}^2} = -\qty{1.1066}{} . $$
 
 *From below.* The normalized covalent and ionic functions have −1.1055 and −1.0279, $H_{12} = -1.0727$, and a large overlap, $S_{12} = 0.9611$. Now @eq:pic-heitler-london is no longer enough, and we need the equation of Chapter 7 for functions that overlap:
-$$ (-1.10547 - E)(-1.02795 - E) = (-1.07268 - 0.96105\,E)^2 . $$
+$$ (\qty{-1.10547}{} - E)(\qty{-1.02795}{} - E) = (\qty{-1.07268}{} - \qty{0.96105}{}\,E)^2 . $$
 Its lower root is −1.1066.
 
 *Does it make sense?* Yes, to the last figure. On the first road the energy went down by 0.0156, and on the second one by 0.0011. The two started at different heights and met.
@@ -69,7 +69,7 @@ Move the mixing from the first picture to the second. Left the corners, right th
 *The numbers.* Let the size of the atoms, the distance and the mixing all go to their best values. The program finds $\zeta = 1.194$, 75.7 pm and a depth of 4.03 eV. The second configuration has the number $c = -0.116$, and the overlap of the atoms is $S = 0.667$.
 
 *The calculation.*
-$$ t = 0.116 \times \frac{1.667}{0.333} = 0.58, \qquad \lambda = \frac{1 - 0.58}{1 + 0.58} = 0.26 . $$
+$$ t = \qty{0.116}{} \times \frac{\qty{1.667}{}}{\qty{0.333}{}} = \qty{0.58}{}, \qquad \lambda = \frac{1 - \qty{0.58}{}}{1 + \qty{0.58}{}} = \qty{0.26}{} . $$
 
 *Read it.* The ionic terms have a weight of about a quarter of the covalent ones. The squares have the ratio $0.26^2 = 0.07$. The second configuration has only $0.116^2 = 0.013$ of the square of the first one.
 :::
