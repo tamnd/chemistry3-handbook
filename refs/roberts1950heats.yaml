@@ -1,0 +1,16 @@
+key: roberts1950heats
+type: article
+authors:
+  - "Donald E. Roberts"
+title: "Heats of Polymerization. A Summary of Published Values and Their Relation to Structure"
+journal: "Journal of Research of the National Bureau of Standards"
+volume: "44"
+number: "3"
+year: 1950
+pages: "221-232"
+url: "https://nvlpubs.nist.gov/nistpubs/jres/44/jresv44n3p221_A1b.pdf"
+accessed: 2026-12-25
+open: true
+note: "Read as pictures of the pages, 221 to 224 and 227 to 229. A work of the government of the United States."
+uses:
+  M1/08: "The heat of growth of ten monomers, and what the crowd at the double bond takes away."

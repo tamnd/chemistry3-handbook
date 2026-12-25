@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-03-which-atom-goes-out from figs/O2/o2-03-which-atom-goes-out.py, function which_atom; fig:imi-which-atom -->
-<metadata id="m3-figure">{"name": "o2-03-which-atom-goes-out", "source": "figs/O2/o2-03-which-atom-goes-out.py", "function": "which_atom", "labels": ["fig:imi-which-atom"], "sha256": "52b87b8bb5e746960faa31b5b5f141ad844825948f7112f039a05c04c65003aa", "kind": "structure", "sidecar": "41fb84e3d3460aaafccb783579c078178c2f5a443c6bd5e06046094f00e88512", "alt": "Ethanal and the amine R-NH2 in balance with the imine and water. A brown spot lies behind the oxygen atom of ethanal and behind the one of water. Dashed rings are around the two hydrogen atoms on nitrogen, and around the two hydrogen atoms of water. No hydrogen atom is left on nitrogen in the imine."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-which-atom-goes-out", "source": "figs/O2/o2-03-which-atom-goes-out.py", "function": "which_atom", "labels": ["fig:imi-which-atom"], "sha256": "010e142f244bf753fc21db52ed6526b38b18cdbfc92733df24c53fb44555ab3e", "kind": "structure", "sidecar": "41fb84e3d3460aaafccb783579c078178c2f5a443c6bd5e06046094f00e88512", "alt": "Ethanal and the amine R-NH2 in balance with the imine and water. A brown spot lies behind the oxygen atom of ethanal and behind the one of water. Dashed rings are around the two hydrogen atoms on nitrogen, and around the two hydrogen atoms of water. No hydrogen atom is left on nitrogen in the imine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
