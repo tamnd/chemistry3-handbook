@@ -29,7 +29,7 @@ R. A. More O'Ferrall drew such a map for eliminations in 1970 [@moreoferrall1970
 
 Now the third direction. Height is hard to draw on paper, so we do as the makers of hiking maps do. A line joins places of equal height.
 
-::: figure fig:tsx-map-of-elimination {fig=o3-06-map-of-elimination width=0.95}
+::: figure fig:tsx-map-of-elimination {fig=o3-06-map-of-elimination width=1}
 Heights over the map. The darker the ground, the higher it lies. The start and the alkene are low, and both other corners are high. Between them there is a pass, and the road goes over it. Model heights in kJ/mol, chosen so that the shape is easy to see.
 :::
 
@@ -47,11 +47,11 @@ So "E2" is not one pass but a whole family. They reach from nearly E1 to nearly 
 
 What if one corner gets so low that it is a valley? Then the road goes there, and the step falls apart into two.
 
-::: figure fig:tsx-road-e1 {fig=o3-06-road-e1 width=0.9}
+::: figure fig:tsx-road-e1 {fig=o3-06-road-e1 width=1}
 E1 on the map. The cation is stable enough, for example a tertiary one in a polar solvent. The road goes up along the left edge, rests in a valley, and turns right. There are two passes. Model heights.
 :::
 
-::: figure fig:tsx-road-e1cb {fig=o3-06-road-e1cb width=0.9}
+::: figure fig:tsx-road-e1cb {fig=o3-06-road-e1cb width=1}
 E1cB on the map. The carbanion is stable enough, for example beside a C=O group, and the leaving group is a poor one. The road goes right first, and then up. Model heights.
 :::
 
@@ -63,7 +63,7 @@ You know the first road from Volume O1 (@def:eli-e1). The second one is common w
 
 Here comes the use of it all. You change a group in the molecule. One corner of the map goes up or down, and the ground tilts. Where does the pass go?
 
-::: figure fig:tsx-move-the-pass {fig=o3-06-move-the-pass interactive=move-the-pass width=0.95}
+::: figure fig:tsx-move-the-pass {fig=o3-06-move-the-pass interactive=move-the-pass width=1}
 **Slide the two corners.** A better leaving group lowers the upper edge of the map, and a stronger base lowers the right edge. First guess where the ring will go. Then slide.
 :::
 
@@ -80,7 +80,7 @@ In numbers from the model, for an upper edge that is 60 kJ/mol lower:
 
 So a better leaving group gives an E2 pass with less carbanion in it and a bond C-H that is broken less. This is a statement that an experiment can test. Chapter 3 shows how: a heavy hydrogen atom in this bond feels how far the bond has come.
 
-::: figure fig:tsx-check-place-on-the-map {fig=o3-06-check-place-on-the-map width=0.85}
+::: figure fig:tsx-check-place-on-the-map {fig=o3-06-check-place-on-the-map width=1}
 For the questions. Three passes, P, Q and S, on one map without heights.
 :::
 

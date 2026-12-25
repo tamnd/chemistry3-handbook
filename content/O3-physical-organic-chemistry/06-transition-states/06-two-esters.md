@@ -48,7 +48,7 @@ Left: the two lines of Eyring. They look parallel, and one cannot see that they 
 
 **The sentence:** the nitro group changes both. Of the 11.0 kJ/mol by which the pass is lower at 25 °C, 8.9 are enthalpy and 2.1 are entropy.
 
-::: figure fig:tsx-data-lab-ellipse {fig=o3-06-data-lab-ellipse width=0.95}
+::: figure fig:tsx-data-lab-ellipse {fig=o3-06-data-lab-ellipse width=1}
 The difference between the two esters, twice. The large ellipse treats the two lines as strangers. The small one uses the ratio. The zero of the entropy lies outside of the small one by a wide margin.
 :::
 

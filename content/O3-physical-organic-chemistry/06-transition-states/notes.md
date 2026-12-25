@@ -8,7 +8,7 @@ The rate constants of the two esters and of *tert*-butyl chloride are from Circu
 
 The pressures and all that belongs to them are from the paper of Kiselev [@kiselev2013], which we have read. The volumes of activation with an error are his. The $-22.3$ from two points is ours.
 
-All maps are models. The heights of the corners were chosen by us so that the pass lies well inside. For a real elimination nobody knows the whole map.
+All maps are models. The heights of the corners were chosen by us so that the pass lies well inside. For a real elimination nobody knows the whole map. The rings stand at the pass of the model. The roads are smooth lines that we drew over it by hand.
 
 Of the papers of More O'Ferrall and of Jencks we have read only the titles [@moreoferrall1970; @jencks1985], and the same is true for a long review of volumes of activation [@asano1978].
 

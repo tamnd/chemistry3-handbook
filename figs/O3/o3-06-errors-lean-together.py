@@ -11,16 +11,16 @@ from chb.figlib import FULL, figure
             "and most of the box is empty.")
 def errors_lean_together(c):
     page(c, FULL, 2.75)
-    at = axes(c, (1.6, 9.4, 1.2, 5.95), (47, 62.5), (-105, -80), [48, 52, 56, 60], [-100, -90, -80],
+    at = axes(c, (1.6, 9.4, 1.2, 5.95), (47.5, 61.5), (-101.5, -83.5), [48, 52, 56, 60], [-100, -95, -90, -85],
               "$\\Delta H^\\ddagger$, kJ/mol", "$\\Delta S^\\ddagger$, J/(mol K)")
-    for data, colour, name, place in ((NITRO, OUT, "nitro ester", (53.6, -87.5)), (PLAIN, IN, "plain ester", (54.8, -97.8))):
+    for data, colour, name, place in ((NITRO, OUT, "nitro ester", (52.9, -87.5)), (PLAIN, IN, "plain ester", (55.8, -97.2))):
         e = Eyring(data)
         pts, (a, b) = e.ellipse()
         c.path([at(e.dh - a, e.ds - b), at(e.dh + a, e.ds - b), at(e.dh + a, e.ds + b), at(e.dh - a, e.ds + b)], closed=True, color=colour, width=0.8, dash="dashed")
-        c.path([at(*p) for p in pts], closed=True, fill=tint(colour, 0.6), color=colour, width=1.0)
+        c.path([at(*p) for p in pts], closed=True, fill=tint(colour, 0.35), color=colour, width=1.0)
         words(c, *at(*place), name, colour)
         assert (round(a, 2), round(b, 1)) == (1.05, 3.6), (a, b)
-    c.arrow(at(60.7, -103.4), at(62.3, -104.5), color=GREY, width=0.9)
+    c.arrow(at(60.3, -100.4), at(61.6, -101.2), color=GREY, width=0.9)
     lines(c, 9.75, 4.6, ["ellipse: nine of ten", "results lie inside"], pos="right")
     lines(c, 9.75, 3.3, ["box: what the two", "errors would allow", "one by one"], "mutedtext", "right")
     lines(c, 9.75, 1.75, ["far out this way:", "plain ester with acid,", "81.0 and $-107$"], "mutedtext", "right")

@@ -16,8 +16,9 @@ The same tilt, down to the right, on two cuts. On the left the hill along the ro
 
 ::: law law:tsx-along-and-across (Along and across) {lean="none: a rule about nature; its model is two parabolas with a tilt, derived in the text"}
 Lower the energy of one end of the map a little.
-*Along the road* the pass moves *away* from the lowered end. This is Hammond's rule.
-*Across the road* the pass moves *toward* the lowered corner.
+
+- *Along the road* the pass moves *away* from the lowered end. This is Hammond's rule.
+- *Across the road* the pass moves *toward* the lowered corner.
 :::
 
 The reason takes two lines. Let $s$ be the way along the road and $u$ the way across it, both counted from the old pass. Close to the pass the hill is $-\tfrac12 a s^2$ and the valley is $+\tfrac12 b u^2$, with two positive numbers $a$ and $b$. A tilt adds $g s$ on the one and $h u$ on the other. If $g$ is negative, the ground goes down toward the product. Set the slopes to zero:
@@ -28,7 +29,7 @@ The two signs differ, because a hill and a valley bend in opposite ways. That is
 
 ## Along the road {#sec:tsx-along}
 
-::: figure fig:tsx-slide-along-the-road {fig=o3-06-slide-along-the-road width=0.9}
+::: figure fig:tsx-slide-along-the-road {fig=o3-06-slide-along-the-road width=1}
 Hammond's rule. Each curve has a lower end than the one before. The top comes down, and it moves back toward the start.
 :::
 

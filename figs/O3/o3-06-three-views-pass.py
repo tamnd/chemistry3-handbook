@@ -24,7 +24,7 @@ def three_views_pass(c):
     # 9,10-dimethylanthracene with maleic anhydride above its middle ring, seen from the side and a little from above
     a, b = math.radians(-24), math.radians(24)
     def on(p):
-        x, y, z = p                                                    # x along the three rings, y from C9 to C10, z up
+        x, y, z = p                                                    # x: on the line of the three rings, y from C9 to C10, z up
         u, v = x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)
         return 6.7 + 0.47 * u, 2.45 + 0.55 * (z * math.cos(b) + v * math.sin(b))
     ring = lambda m: [(m + 1.4 * math.sin(math.radians(60 * k)), 1.4 * math.cos(math.radians(60 * k)), 0) for k in range(6)]

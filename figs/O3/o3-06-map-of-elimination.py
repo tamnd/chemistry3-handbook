@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def map_of_elimination(c):
     page(c, FULL, 2.95)
     at = the_map(c, 2.4, 0.85, 5.9, Land())
-    for p, name, pos in (((0.04, 0.95), "150", "right"), ((0.96, 0.05), "150", "left"), ((0.04, 0.05), "0", "right"), ((0.96, 0.95), "$-20$", "left")):
+    for p, name, pos in (((0.04, 0.95), "150", "right"), ((0.96, 0.05), "150", "left"), ((0.15, 0.05), "0", "right"), ((0.86, 0.95), "$-20$", "left")):
         words(c, *at(*p), name, pos=pos)
     words(c, 2.4, 7.03, "cation")
     words(c, 8.3, 0.53, "carbanion")

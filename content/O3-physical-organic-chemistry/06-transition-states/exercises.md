@@ -67,7 +67,7 @@ Somebody measured one reaction at 25 °C and five pressures. @fig:tsx-problem-li
 - *(d)* The point at 400 MPa turns out lower than the line. Give two possible reasons.
 :::
 
-::: figure fig:tsx-problem-line-at-high-pressure {fig=o3-06-problem-line-at-high-pressure width=0.85}
+::: figure fig:tsx-problem-line-at-high-pressure {fig=o3-06-problem-line-at-high-pressure width=1}
 The five points of the problem. The line is not drawn, for it is yours. Model numbers.
 :::
 
@@ -101,7 +101,7 @@ Hydroxide cuts an ester. One bond forms, from the C=O carbon to the new oxygen a
 - *(e)* Draw the energy profile for (c) and for (d).
 :::
 
-::: figure fig:tsx-problem-map-of-an-ester {fig=o3-06-problem-map-of-an-ester width=0.8}
+::: figure fig:tsx-problem-map-of-an-ester {fig=o3-06-problem-map-of-an-ester width=1}
 The empty map for an ester and hydroxide. The start is below on the left.
 :::
 

@@ -119,7 +119,7 @@ The range of 15 degrees is the real trouble. With the same care in each point, a
 :::
 
 ::: answer exr:tsx-better-leaving-group
-*(a)* The two upper corners. *(b)* Along the road toward the product, and across it away from the cation. Together: C-H clearly more broken, C-X nearly as before. *(e)* With the slider of the leaving group.
+*(a)* The two upper corners. *(b)* Along the road toward the product, and across it away from the cation. Together: C-H is much more broken, C-X is nearly as before. *(e)* With the slider of the leaving group.
 :::
 
 ::: solution exr:tsx-better-leaving-group
@@ -137,7 +137,7 @@ The range of 15 degrees is the real trouble. With the same care in each point, a
 :::
 
 ::: solution exr:tsx-map-of-an-ester
-::: figure fig:tsx-answer-map-of-an-ester {fig=o3-06-answer-map-of-an-ester width=0.9}
+::: figure fig:tsx-answer-map-of-an-ester {fig=o3-06-answer-map-of-an-ester width=1}
 The corners filled in. The road along the lower and the right edge is that of Volume O2. The dashed road is for a group that leaves with great ease.
 :::
 

@@ -10,7 +10,7 @@ from chb.figlib import FULL, figure
             "lower and nearer to the start.")
 def slide_along_the_road(c):
     page(c, FULL, 2.5)
-    room = lambda x, g: (1.4 + 8.0 * x, 2.35 + 0.0335 * g)
+    room = lambda x, g: (1.4 + 8.0 * x, 2.95 + 0.031 * g)
     tops = []
     for g, colour in ((40, MODELS["B"]), (0, "ink"), (-20 * 2, MODELS["A"]), (-60, IN)):
         x = np.linspace(0, 1, 80)
@@ -21,9 +21,8 @@ def slide_along_the_road(c):
     c.path(tops, color=PASS, width=1.0, dash="dashed")
     for p in tops:
         c.circle(p, 0.09, fill=PASS, color=PASS)
-    c.arrow((tops[0][0] - 0.1, tops[0][1] + 0.35), (tops[-1][0] - 0.25, tops[-1][1] + 0.3), color=PASS, width=1.0)
-    words(c, 3.6, 5.6, "lower and earlier", PASS)
+    words(c, tops[0][0] + 0.15, tops[0][1] + 0.32, "lower and earlier, curve by curve", PASS)
     c.path([(1.0, 5.9), (1.0, 0.7), (9.5, 0.7)], color="ink", width=0.7)
     words(c, 5.2, 0.35, "along the road")
     c.text((0.65, 3.4), r"\rotatebox{90}{energy}", gap=0)
-    words(c, 1.4, 2.0, "start")
+    words(c, 1.5, 2.6, "start")

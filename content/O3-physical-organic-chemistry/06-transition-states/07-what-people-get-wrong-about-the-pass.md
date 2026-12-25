@@ -12,7 +12,7 @@ A better freezer is built. Can one now keep a transition state in a bottle?
 The two are mixed up often. In a study with 36 students of organic chemistry, many confused the tops with the valleys in an energy profile, although they could say both definitions. We have read the summary of the paper only [@popova2018]. So do not learn the definitions once more. Take a drawing, and push the marble with your finger.
 :::
 
-::: figure fig:tsx-misconception-in-a-bottle {fig=o3-06-misconception-in-a-bottle width=0.9}
+::: figure fig:tsx-misconception-in-a-bottle {fig=o3-06-misconception-in-a-bottle width=1}
 Two bottles. In the first one an intermediate rests in the cold. The second one has a good label, and it is empty.
 :::
 

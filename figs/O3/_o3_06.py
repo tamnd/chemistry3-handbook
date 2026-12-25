@@ -59,10 +59,10 @@ def axes(c, room, xs, ys, xticks, yticks, xname, yname, xwords=None, ywords=None
     c.path([(x0, y1), (x0, y0), (x1, y0)], color="ink", width=0.7)
     for i, t in enumerate(xticks):
         c.tick(at(t, ys[0]), (0, 1), length=5)
-        c.text((at(t, 0)[0], y0 - 0.3), STRUT + (xwords[i] if xwords else f"{t:g}"), color="mutedtext")
+        c.text((at(t, 0)[0], y0 - 0.3), STRUT + (xwords[i] if xwords else f"{t:g}".replace("-", "$-$")), color="mutedtext")
     for i, t in enumerate(yticks):
         c.tick(at(xs[0], t), (1, 0), length=5)
-        c.text((x0 - 0.15, at(0, t)[1]), STRUT + (ywords[i] if ywords else f"{t:g}"), pos="left", gap=0, color="mutedtext")
+        c.text((x0 - 0.15, at(0, t)[1]), STRUT + (ywords[i] if ywords else f"{t:g}".replace("-", "$-$")), pos="left", gap=0, color="mutedtext")
     c.text(((x0 + x1) / 2, y0 - (0.75 if xticks else 0.3)), STRUT + xname)
     c.text((x0 - 0.1, y1 + 0.28), STRUT + yname, pos="right", gap=0)
     return at
@@ -177,30 +177,18 @@ class Land:
         q = self.end - self.up - self.right
         return tuple(np.linalg.solve([[-2 * self.w, q], [q, -2 * self.w]], [-self.right - self.w, -self.up - self.w]))
 
-    def way(self, step=0.004):
-        """The road: down from the pass to both sides, as water runs. At the edge it goes along the edge."""
-        x, y = self.top()
-        q = self.end - self.up - self.right
-        w, v = np.linalg.eigh([[-2 * self.w, q], [q, -2 * self.w]])
-        u = v[:, 0] if w[0] < 0 else v[:, 1]
-        u = u if u.sum() > 0 else -u
+    def way(self, n=40):
+        """A smooth road drawn by hand from the start over the pass to the alkene. It crosses the pass in the direction of the
+        steepest fall, which is the diagonal, and its height falls on both sides of the pass."""
+        p = np.array(self.top())
         out = []
-        for s in (-1, 1):
-            p = np.array([x, y]) + s * 0.01 * u
-            pts = [p.copy()]
-            for _ in range(3000):
-                g = -np.array(self.slope(*p))
-                g[(p <= 0) & (g < 0)] = 0
-                g[(p >= 1) & (g > 0)] = 0
-                n = np.hypot(*g)
-                if n < 1e-9:
-                    break
-                p = np.clip(p + step * g / n, 0, 1)
-                pts.append(p.copy())
-                if np.hypot(*(p - (0 if s < 0 else 1))) < 0.01:
-                    break
-            out.append(pts)
-        return [tuple(p) for p in out[0][::-1]] + [(x, y)] + [tuple(p) for p in out[1]]
+        for end, s in ((np.zeros(2), -1), (np.ones(2), 1)):
+            q = p + s * 0.6 * np.min(np.abs(end - p))
+            t = np.linspace(0, 1, n)[:, None]
+            out.append((1 - t) ** 2 * p + 2 * t * (1 - t) * q + t * t * end)
+        for part in out:
+            assert np.all(np.diff([self(*v) for v in part]) < 0)
+        return [tuple(v) for v in out[0][::-1]] + [tuple(v) for v in out[1][1:]]
 
 
 for _d, _e2, _p, _h in ((0, 0, (0.479, 0.479), 110), (60, 0, (0.229, 0.604), 78), (0, 60, (0.604, 0.229), 78), (60, 60, (0.354, 0.354), 60)):
@@ -234,7 +222,7 @@ def the_map(c, x0, y0, size, land=None, route=True, ring=True, names=("C$-$H bre
     if land and route:
         pts = land.way()
         c.path([at(*p) for p in pts], color=PASS, width=1.8, layer=MARK)
-        c.arrow(at(*pts[-8]), at(*pts[-1]), color=PASS, width=1.8)
+        c.arrow(at(*pts[-6]), at(*pts[-1]), color=PASS, width=1.8)
     if land and ring:
         the_ring(c, at(*land.top()))
     if names:

@@ -50,7 +50,7 @@ $$ \ln\frac{k(p)}{k(0)} = -\frac{\Delta V^\ddagger\,p}{RT}. $$ {#eq:tsx-factor}
 *Look back.* Ten cm³ per mole is half the room of a mole of water (18 cm³). So a small change of size needs a huge pressure to be noticed. In an open flask you can forget the pressure.
 :::
 
-::: figure fig:tsx-press-the-flask {fig=o3-06-factor-against-pressure interactive=press-the-flask width=0.9}
+::: figure fig:tsx-press-the-flask {fig=o3-06-factor-against-pressure interactive=press-the-flask width=1}
 The factor for four volumes of activation at 25 °C, on an axis of powers. **Slide the pressure and the volume.** Can you find a pair that makes a reaction ten times slower? Computed with @eq:tsx-factor.
 :::
 

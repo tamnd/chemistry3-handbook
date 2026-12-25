@@ -27,7 +27,7 @@ Volume P4 has drawn the line of Eyring for a gas (@eq:pas-line). Plot $\ln(k/T)$
 *Look back.* One molecule is on its way to become two, and the entropy *falls*. That is not what we expected. We come back to this in @sec:tsx-sign-with-care.
 :::
 
-::: figure fig:tsx-eyring-line-of-the-chloride {fig=o3-06-eyring-line-of-the-chloride width=0.9}
+::: figure fig:tsx-eyring-line-of-the-chloride {fig=o3-06-eyring-line-of-the-chloride width=1}
 Five constants of *tert*-butyl chloride and their line. The slope gives the enthalpy. The entropy sits far outside the picture on the left, at $1/T = 0$. Data from the Bureau of Standards [@nbs1951], our fit.
 :::
 
@@ -49,7 +49,7 @@ Ethyl benzoate reacts with hydroxide in acetone with water. (Sodium hydroxide bu
 *In the height.* At 25 °C the entropy adds $298 \times 0.0962 = \qty{28.7}{kJ/mol}$ to the 58.8. The pass is 87.5 kJ/mol high, and a third of this is order.
 :::
 
-::: figure fig:tsx-tight-pass-turn {fig=o3-06-tight-pass-turn interactive=tight-pass-turn width=0.85}
+::: figure fig:tsx-tight-pass-turn {fig=o3-06-tight-pass-turn interactive=tight-pass-turn width=1}
 The pass of an S~N~2 step. **Turn it.** Look along the line of the two half bonds. How much room is left for a partner that comes a little from the side?
 :::
 
