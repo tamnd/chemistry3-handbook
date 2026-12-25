@@ -66,7 +66,7 @@ One number, and the whole curve stands there (@fig:eqs-fan-of-alpha). With $\alp
 Five pairs of liquids that are nothing but a number. The larger $\alpha$, the farther the curve from the diagonal. Computed from @eq:eqs-curve.
 :::
 
-*Is $\alpha$ a constant?* Not quite. The two vapour pressures do not rise at the same rate. For benzene and toluene the ratio is 2.60 at 80 °C and 2.35 at 111 °C. For this pair we take 2.5 everywhere, and it is a *model* that is good to six percent. For other pairs it is no use at all. @fig:eqs-alpha-of-real-pairs has two that were measured in 1900 [@zawidzki1900]. For two liquids that are nearly twins, $\alpha$ stays near 1.3. For carbon disulfide and acetone it falls from 5 to below 1. Where it is 1, vapour and liquid are the same, and boiling can do nothing more (@sec:mix-azeotrope).
+*Is $\alpha$ a constant?* Only nearly. The two vapour pressures do not rise at the same rate. For benzene and toluene the ratio is 2.60 at 80 °C and 2.35 at 111 °C. For this pair we take 2.5 everywhere, and it is a *model* that is good to six percent. For other pairs it is no use at all. @fig:eqs-alpha-of-real-pairs has two that were measured in 1900 [@zawidzki1900]. For two liquids that are nearly twins, $\alpha$ stays near 1.3. For carbon disulfide and acetone it falls from 5 to below 1. Where it is 1, vapour and liquid are the same, and boiling can do nothing more (@sec:mix-azeotrope).
 
 ::: figure fig:eqs-alpha-of-real-pairs {fig=t2-08-alpha-of-real-pairs width=1}
 The relative volatility of three pairs. Benzene and toluene at 1.013 bar are computed from the pure pressures. The two others are from the tables of Zawidzki, measured at one temperature. One pair of points for each row, without the last five percent at each end.

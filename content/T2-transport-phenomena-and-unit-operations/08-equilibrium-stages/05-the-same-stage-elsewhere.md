@@ -73,7 +73,7 @@ What the word means there is this. One asks: *how many stages would do the same 
 On the left a tower with trays: each tray is a thing. On the right a tube without any floor: the lines are drawn by the one who computes.
 :::
 
-A packed column, full of rings or saddles, stands between the two. It has no floors, and vapour and liquid never part in it. Chapter 9 gives it a number of stages all the same, and Chapter 10 has a better way to count.
+A packed column, full of rings or saddles, stands between the two. It has no floors, and vapour and liquid never part in it. Chapter 9 still says how many stages it is worth, and Chapter 10 has a better way to count.
 
 ::: check chk:the-same-stage-elsewhere
 1. You have two volumes of water for each shirt. What stays after one wash, after two washes in two parts, and after two tubs in counter-flow?
