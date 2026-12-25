@@ -176,7 +176,7 @@
 - id: critical-element
   term:
     en: critical element
-    vi: nguyên tố thiết yếu có rủi ro nguồn cung
+    vi: nguyên tố trọng yếu
   forms:
     en: [critical elements]
   home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
@@ -269,12 +269,12 @@
   term:
     en: linkage isomers
     vi: đồng phân liên kết
-  home: I2/03-isomers
+  home: I2/03-isomers/05-same-ligand-other-atom
   prerequisites: [donor-atom]
 - id: propeller-chirality
   term:
     en: propeller chirality
-  home: I2/03-isomers
+  home: I2/03-isomers/03-two-hands-of-a-propeller
   prerequisites: [denticity, chirality]
 - id: complementary-colour
   term:
@@ -305,19 +305,19 @@
     vi: năng lượng ghép đôi
   forms:
     en: [pairing energies]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [electron-spin]
 - id: high-spin
   term:
     en: high spin
     vi: spin cao
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: low-spin
   term:
     en: low spin
     vi: spin thấp
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/02-two-prices
   prerequisites: [crystal-field-splitting, pairing-energy]
 - id: magnetic-susceptibility
   term:
@@ -325,19 +325,19 @@
     vi: độ cảm từ
   forms:
     en: [magnetic susceptibilities]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/01-two-irons-on-a-balance
   prerequisites: [paramagnetism]
 - id: spin-only-moment
   term:
     en: spin-only moment
   forms:
     en: [spin-only moments]
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/03-from-grams-to-electrons
   prerequisites: [magnetic-susceptibility, electron-spin]
 - id: spin-crossover
   term:
     en: spin crossover
-  home: I2/06-high-spin-and-low-spin
+  home: I2/06-high-spin-and-low-spin/05-a-solid-that-changes-its-mind
   prerequisites: [high-spin, low-spin]
 - id: crystal-field-stabilization
   term:
@@ -360,14 +360,14 @@
     en: π-donor ligand
   forms:
     en: [π-donor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: pi-acceptor-ligand
   term:
     en: π-acceptor ligand
   forms:
     en: [π-acceptor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: ligand-field
   term:
@@ -375,7 +375,7 @@
     vi: trường phối tử
   forms:
     en: [ligand fields]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/03-the-diagram-is-built
   prerequisites: [crystal-field-splitting, molecular-orbital]
 - id: hard-and-soft
   term:

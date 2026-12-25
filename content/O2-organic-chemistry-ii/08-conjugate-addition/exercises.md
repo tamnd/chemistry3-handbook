@@ -207,7 +207,7 @@ Ten reactions from the first eight chapters, in no order. No heading tells you w
 :::
 
 ::: exercise exr:mic-mix-arrows {level=2 kind=context}
-**Draw the arrows** for the rows c, e and i. Give each letter its own frame, and draw the traffic of the protons in grey.
+**Draw the arrows.** Take the rows c, e and i. Give each letter its own frame, and draw the traffic of the protons in grey.
 :::
 
 ::: exercise exr:mic-mix-who-pays {level=3 kind=context}

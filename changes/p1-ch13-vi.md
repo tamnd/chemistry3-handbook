@@ -1,4 +1,0 @@
-- Added: P1 Chapter 13, The Crowd in the Box, in Vietnamese, with its 56 figures.
-- Fixed: P1 Chapter 13, the descriptions of two figures. The bar in the figure of the slow smell is half a micrometre long, and the shaded part of the energy curves is drawn twenty times as high.
-- Changed: P1 Chapter 13, displayed equations write their decimals with `\qty`. The values are the same.
-- Fixed: P1 in Vietnamese, Chapters 2 and 9, "ion sodium" in place of "ion natri", as in the other volumes.

@@ -1,1 +1,0 @@
-- Added: O1, "Mixed problems" at the end of Chapters 4 and 6: sixteen problems with full solutions and six figures. Each one needs ideas from two or more chapters.

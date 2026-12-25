@@ -1,0 +1,38 @@
+# S15, chapter 5. The mass of the oxide against the mass of the magnesium, with the lines of three formulas. The still picture is
+# figs/S15/s15-05-burn-the-ribbon.py.
+inputs:
+  - key: metal
+    label: {en: "Mass of the magnesium", vi: "Khối lượng magie"}
+    unit: "g"
+    min: 0.05
+    max: 0.5
+    step: 0.01
+    start: 0.24
+readout:
+  - key: oxide
+    label: {en: "Mass of the oxide", vi: "Khối lượng oxit"}
+    unit: "g"
+    digits: 3
+  - key: oxygen
+    label: {en: "Oxygen that came in", vi: "Oxi đã thêm vào"}
+    unit: "g"
+    digits: 3
+  - key: moles
+    label: {en: "Moles of Mg, and moles of O", vi: "Số mol Mg, cũng là số mol O"}
+    unit: "mol"
+    digits: 4
+say:
+  little:
+    en: "Near zero the three lines are close together. A small error of the scale could take the point to another line."
+    vi: "Gần số không, ba đường nằm sát nhau. Một sai số nhỏ của cân có thể đưa điểm sang đường khác."
+  much:
+    en: "Here the lines are far apart. {oxygen} g of oxygen came in, as many moles of O as of Mg."
+    vi: "Ở đây các đường cách xa nhau. Đã có {oxygen} g oxi thêm vào, số mol O bằng số mol Mg."
+# By hand: 0.24/24.31 = 0.00987 mol, times 40.31 is 0.398 g. 0.50/24.31 = 0.02057 mol, 0.829 g of oxide, 0.329 g of oxygen.
+checks:
+  - in: {metal: 0.05}
+    out: {oxide: 0.083, oxygen: 0.033, moles: 0.0021, say: little}
+  - in: {metal: 0.24}
+    out: {oxide: 0.398, oxygen: 0.158, moles: 0.0099, say: much}
+  - in: {metal: 0.5}
+    out: {oxide: 0.829, oxygen: 0.329, moles: 0.0206, say: much}

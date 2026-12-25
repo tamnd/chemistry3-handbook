@@ -1,0 +1,39 @@
+# T1, chapter 12. The yearly share of a loan, i/(1 - (1 + i)^-N), against its years. The still picture is figs/T1/t1-12-loan-slider.py.
+inputs:
+  - key: rate
+    label: {en: "Rate, percent in a year", vi: "Lãi suất, phần trăm một năm"}
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+  - key: years
+    label: {en: "Years of the loan", vi: "Số năm vay"}
+    min: 3
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: share
+    label: {en: "Paid in each year, percent of the price", vi: "Trả mỗi năm, phần trăm của giá"}
+    digits: 1
+  - key: all
+    label: {en: "Paid in all, percent of the price", vi: "Trả tất cả, phần trăm của giá"}
+    digits: 0
+say:
+  none:
+    en: "Without interest the price is only cut into equal pieces, and in all you pay 100 percent."
+    vi: "Không có lãi thì giá chỉ được cắt thành các phần bằng nhau, và tổng cộng bạn trả 100 phần trăm."
+  less:
+    en: "In all, less than half of the payments is interest. More years would make each payment smaller and the whole larger."
+    vi: "Tính chung, chưa tới một nửa số tiền trả là lãi. Thêm năm thì mỗi lần trả nhỏ đi, còn tổng thì lớn lên."
+  more:
+    en: "More than half of all that you pay is interest. The curve is already close to the level line of the rate."
+    vi: "Hơn một nửa số tiền bạn trả là lãi. Đường cong đã ở gần đường nằm ngang của lãi suất."
+# By hand: 0.10 / (1 - 1.1^-20) = 0.11746; for a rate of 0 and 10 years 1/10.
+checks:
+  - in: {rate: 10, years: 20}
+    out: {share: 11.745962477254576, all: 234.9192495450915, say: more}
+  - in: {rate: 0, years: 10}
+    out: {share: 10, all: 100, say: none}
+  - in: {rate: 5, years: 10}
+    out: {share: 12.95045749654566, all: 129.5045749654566, say: less}

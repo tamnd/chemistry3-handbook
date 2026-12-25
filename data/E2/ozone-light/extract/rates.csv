@@ -1,0 +1,7 @@
+reaction,A,E_over_R_K,n,at_298_K,unit
+O + O2 + M -> O3 + M,6.0e-34,,2.3,,cm6 per molecule2 and second
+O + O3 -> 2 O2,8.0e-12,2060,,8.0e-15,cm3 per molecule and second
+Cl + O3 -> ClO + O2,2.9e-11,260,,1.2e-11,cm3 per molecule and second
+ClO + O -> Cl + O2,3.0e-11,-70,,3.8e-11,cm3 per molecule and second
+NO + O3 -> NO2 + O2,2.0e-12,1400,,1.8e-14,cm3 per molecule and second
+Br + O3 -> BrO + O2,1.7e-11,800,,1.2e-12,cm3 per molecule and second

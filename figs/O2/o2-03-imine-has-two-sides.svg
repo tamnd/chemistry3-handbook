@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o2-03-imine-has-two-sides from figs/O2/o2-03-imine-has-two-sides.py, function two_sides; fig:imi-two-sides -->
-<metadata id="m3-figure">{"name": "o2-03-imine-has-two-sides", "source": "figs/O2/o2-03-imine-has-two-sides.py", "function": "two_sides", "labels": ["fig:imi-two-sides"], "sha256": "f64ef830ab005fe091de084895912438bd9f41634e1e8422c04c98393f969d5a", "kind": "structure", "alt": "Two drawings of the imine of ethanal and propan-1-amine, with the lone pair on nitrogen. Left, E: the CH3 group is above the double bond and the chain on nitrogen is below it. Right, Z: the CH3 group and the chain are both above the double bond."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-imine-has-two-sides", "source": "figs/O2/o2-03-imine-has-two-sides.py", "function": "two_sides", "labels": ["fig:imi-two-sides"], "sha256": "93151d600614f0367102e48431cdb258baf49bc20b42740da944665bccdcfca3", "kind": "structure", "alt": "Two drawings of the imine of ethanal and propan-1-amine, with the lone pair on nitrogen. Left, E: the CH3 group is above the double bond and the chain on nitrogen is below it. Right, Z: the CH3 group and the chain are both above the double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

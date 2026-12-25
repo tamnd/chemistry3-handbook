@@ -42,7 +42,7 @@ chbFigure("helper-meter", (function () {
       out.push(line("alt", f.X(0), f.Y(END), f.X(250), f.Y(END)));
       out.push(f.path(pts(0), "#4B5563", 1.6, ' stroke-dasharray="5 4"'));
       out.push(f.path(pts(v.more), "#0F766E", 2.4));
-      out.push(text("lab", 414, f.Y(END) - 6, vi ? "đích, cho mọi đường" : "the end, for each curve", "end"), text("lab", f.X(120), f.Y(50) + 8, vi ? "không có chất xúc tác" : "no helper", "start"));
+      out.push(text("lab", 414, f.Y(END) - 6, vi ? "điểm cuối, cho mọi đường" : "the end, for each curve", "end"), text("lab", f.X(120), f.Y(50) + 8, vi ? "không có chất giúp việc" : "no helper", "start"));
       return out.join("");
     },
   };

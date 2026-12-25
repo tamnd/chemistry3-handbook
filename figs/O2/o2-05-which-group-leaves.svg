@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-05-which-group-leaves from figs/O2/o2-05-which-group-leaves.py, function groups; fig:acy-which-group-leaves -->
-<metadata id="m3-figure">{"name": "o2-05-which-group-leaves", "source": "figs/O2/o2-05-which-group-leaves.py", "function": "groups", "labels": ["fig:acy-which-group-leaves"], "sha256": "aaf5a2a5527b02d9aa3355d320c05d91d752645c22e11170dce28a8ec6fe5ab5", "kind": "structure", "alt": "Three middles, each a carbon atom with four single bonds to CH3, to an oxygen atom with a minus sign, to OCH2CH3 and to the new partner. A number stands beside each group, the pKa of its acid. First: OH 14.00 and OCH2CH3 15.9. Second: NH2 35 and OCH2CH3 15.9. Third: Cl minus 7 and OCH2CH3 15.9. The CH3 group has the number near 60 each time. A ring marks the group with the lowest number: OH, OCH2CH3 and Cl."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-which-group-leaves", "source": "figs/O2/o2-05-which-group-leaves.py", "function": "groups", "labels": ["fig:acy-which-group-leaves"], "sha256": "3b4d113f4d5f5b475d05f8dd022962606fe639f52df5e4b0167f1c2ac1c060e5", "kind": "structure", "alt": "Three middles, each a carbon atom with four single bonds to CH3, to an oxygen atom with a minus sign, to OCH2CH3 and to the new partner. A number stands beside each group, the pKa of its acid. First: OH 14.00 and OCH2CH3 15.9. Second: NH2 35 and OCH2CH3 15.9. Third: Cl minus 7 and OCH2CH3 15.9. The CH3 group has the number near 60 each time. A ring marks the group with the lowest number: OH, OCH2CH3 and Cl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

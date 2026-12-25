@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-08-refused-step from figs/F5/f5-08-choose.py, function refused; fig:mny-refused -->
-<metadata id="m3-figure">{"name": "f5-08-refused-step", "source": "figs/F5/f5-08-choose.py", "function": "refused", "labels": ["fig:mny-refused"], "sha256": "6e970cbfeeaaf17445a8b17cb665723537034930e7d22eac76ed7275bc155466", "kind": "drawing", "alt": "Four cards from left to right. The program is at 7.8 millionths of a second and tries a step of 23 millionths. The error is 3.3 times the tolerance. The step is refused, and the program goes back. It tries again with 12 millionths, and this step is accepted."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-refused-step", "source": "figs/F5/f5-08-choose.py", "function": "refused", "labels": ["fig:mny-refused"], "sha256": "403dc50c54536275bb8d8340bc37b4fb83419c1efb8e8b9c8cdb0238290ee182", "kind": "drawing", "alt": "Four cards from left to right. The program is at 7.8 millionths of a second and tries a step of 23 millionths. The error is 3.3 times the tolerance. The step is refused, and the program goes back. It tries again with 12 millionths, and this step is accepted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

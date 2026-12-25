@@ -1412,7 +1412,7 @@
     vi: lớp điện kép
   forms:
     en: [double layers, electric double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [debye-length, electrochemical-potential]
 - id: double-layer-capacitance
   term:
@@ -1420,14 +1420,22 @@
     vi: điện dung của lớp điện kép
   forms:
     en: [capacitance of the double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [double-layer]
 - id: nernst-equation
   term:
     en: Nernst equation
     vi: phương trình Nernst
-  home: P7/05-the-nernst-equation
+  home: P7/05-the-nernst-equation/01-from-one-border
   prerequisites: [galvanic-cell, chemical-potential]
+- id: thermoneutral-voltage
+  term:
+    en: thermoneutral voltage
+    vi: điện áp trung hoà nhiệt
+  forms:
+    en: [thermoneutral voltages]
+  home: P7/06-a-voltmeter-that-measures-entropy/03-cells-that-take-heat
+  prerequisites: [galvanic-cell, enthalpy]
 
 # P6 Statistical Thermodynamics
 - id: microstate
@@ -1639,7 +1647,7 @@
     vi: quá thế
   forms:
     en: [overpotentials]
-  home: P7/07-how-fast-does-an-electron-cross
+  home: P7/07-how-fast-does-an-electron-cross/01-two-crowds-at-rest
   prerequisites: [electrode-potential]
 - id: exchange-current
   term:
@@ -1647,29 +1655,45 @@
     vi: dòng trao đổi
   forms:
     en: [exchange currents, exchange current density]
-  home: P7/07-how-fast-does-an-electron-cross
-  prerequisites: [overpotential, rate-of-reaction]
+  home: P7/07-how-fast-does-an-electron-cross/01-two-crowds-at-rest
+  prerequisites: [electrode-potential, rate-of-reaction]
+- id: transfer-coefficient
+  term:
+    en: transfer coefficient
+    vi: hệ số chuyển điện tích
+  forms:
+    en: [transfer coefficients]
+  home: P7/07-how-fast-does-an-electron-cross/02-a-voltage-tilts-the-hill
+  prerequisites: [overpotential, gibbs-energy-of-activation]
 - id: butler-volmer-equation
   term:
     en: Butler-Volmer equation
     vi: phương trình Butler-Volmer
   forms:
     en: [equation of Butler and Volmer]
-  home: P7/07-how-fast-does-an-electron-cross
-  prerequisites: [exchange-current, gibbs-energy-of-activation]
+  home: P7/07-how-fast-does-an-electron-cross/02-a-voltage-tilts-the-hill
+  prerequisites: [exchange-current, overpotential, transfer-coefficient]
+- id: charge-transfer-resistance
+  term:
+    en: charge transfer resistance
+    vi: điện trở chuyển điện tích
+  forms:
+    en: [charge transfer resistances]
+  home: P7/07-how-fast-does-an-electron-cross/03-one-equation-three-regions
+  prerequisites: [butler-volmer-equation]
 - id: tafel-equation
   term:
     en: Tafel equation
     vi: phương trình Tafel
   forms:
     en: [Tafel line, Tafel lines]
-  home: P7/07-how-fast-does-an-electron-cross
+  home: P7/07-how-fast-does-an-electron-cross/03-one-equation-three-regions
   prerequisites: [butler-volmer-equation]
 - id: donnan-equilibrium
   term:
     en: Donnan equilibrium
     vi: cân bằng Donnan
-  home: P7/08-walls-that-choose
+  home: P7/08-walls-that-choose/02-the-ion-that-cannot-cross
   prerequisites: [electrochemical-potential]
 - id: membrane-potential
   term:
@@ -1677,7 +1701,7 @@
     vi: thế màng
   forms:
     en: [membrane potentials]
-  home: P7/08-walls-that-choose
+  home: P7/08-walls-that-choose/01-so-few-ions
   prerequisites: [electrochemical-potential]
 - id: limiting-current
   term:
@@ -1685,7 +1709,7 @@
     vi: dòng giới hạn
   forms:
     en: [limiting currents, limiting current density]
-  home: P7/09-the-way-to-the-electrode
+  home: P7/09-the-way-to-the-electrode/04-stirring-sets-a-limit
   prerequisites: [diffusion]
 - id: cottrell-equation
   term:
@@ -1693,15 +1717,15 @@
     vi: phương trình Cottrell
   forms:
     en: [Cottrell's law]
-  home: P7/09-the-way-to-the-electrode
-  prerequisites: [limiting-current]
+  home: P7/09-the-way-to-the-electrode/03-the-current-falls-with-the-root
+  prerequisites: [diffusion]
 - id: cyclic-voltammogram
   term:
     en: cyclic voltammogram
     vi: đường von-ampe vòng
   forms:
     en: [cyclic voltammograms]
-  home: P7/10-the-curve-with-two-peaks
+  home: P7/10-the-curve-with-two-peaks/01-an-axis-that-is-a-clock
   prerequisites: [nernst-equation, cottrell-equation]
 - id: electrochemical-impedance
   term:
@@ -1741,5 +1765,5 @@
     vi: thế điện cực tuyệt đối
   forms:
     en: [absolute electrode potentials]
-  home: P7/14-the-absolute-question
+  home: P7/14-the-absolute-question/02-a-round-trip-through-empty-space
   prerequisites: [electrode-potential]

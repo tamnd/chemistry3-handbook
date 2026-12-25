@@ -10,7 +10,7 @@ Two gases of the air are a good test, because many groups have measured them for
 The masses are 30.0 and 48.0 g/mol, and we take one cross section of 0.35 nm² for all small gases of the air. It lies between hydrogen and nitrogen. Compute the constant of the model at 25 °C.
 
 The reduced mass is $\frac{30.0 \times 48.0}{78.0} = 18.5$ g/mol, so @eq:hit-relative-speed gives $\bar v_\mathrm{r} = 585$ m/s. All meetings together give
-$$ \sigma\bar v_\mathrm{r} = 0.35 \times 10^{-14}\ \mathrm{cm^2} \times 5.85 \times 10^{4}\ \mathrm{cm/s} = 2.0 \times 10^{-10}\ \mathrm{cm^3\,s^{-1}} $$
+$$ \sigma\bar v_\mathrm{r} = \qty{0.35}{} \times 10^{-14}\ \mathrm{cm^2} \times \qty{5.85}{} \times 10^{4}\ \mathrm{cm/s} = \qty{2.0}{} \times 10^{-10}\ \mathrm{cm^3\,s^{-1}} $$
 for each pair. The threshold is $10.9 - 1.2 = 9.7$ kJ/mol, and the share is $\mathrm{e}^{-9.7/2.48} = 0.020$. So the model says $4.2 \times 10^{-12}\ \mathrm{cm^3}$ per molecule and second.
 
 Measured are $1.8 \times 10^{-14}$. The model is too fast, by a factor of 230.

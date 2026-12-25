@@ -1,0 +1,11 @@
+key: wikipediadrop2026
+type: web
+title: "Drop (unit)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Drop_(unit)
+accessed: 2026-12-24
+open: true
+note: "The page gives a drop as 0.05 mL, so that 20 drops are 1 mL. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  S15/09: "The volume of one drop."

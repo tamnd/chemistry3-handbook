@@ -1,0 +1,11 @@
+key: wikipediaaspirinaction2026
+type: web
+title: "Mechanism of action of aspirin"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mechanism_of_action_of_aspirin
+accessed: 2026-12-24
+open: true
+note: "The acetyl group goes to serine 530 of the enzyme and stays there. The enzyme makes prostaglandins and thromboxanes. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "Aspirin and the serine in the channel."

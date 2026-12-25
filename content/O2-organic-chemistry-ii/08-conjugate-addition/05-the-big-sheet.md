@@ -14,10 +14,10 @@ The big sheet. The letter R stands for a group of carbon atoms, M for a metal, X
 
 There are four letters, and you know them since Chapter 1 (@sec:mov-naming).
 
-- **A**: a pair attacks a poor carbon atom.
-- **L**: something leaves and takes its pair with it.
-- **H**: a base takes a proton from *carbon*.
-- **E**: the enolate, or an enol or an enamine, gives its pair to a partner.
+- A: a pair attacks a poor carbon atom.
+- L: something leaves and takes its pair with it.
+- H: a base takes a proton from *carbon*.
+- E: the enolate, or an enol or an enamine, gives its pair to a partner.
 
 Protons that go to oxygen, sulfur or nitrogen and away from there again have no letter. They are traffic (@sec:mov-grey). And when an enolate attacks a C=O, the E of the one molecule is the A of the other. We write E, and we write it once.
 

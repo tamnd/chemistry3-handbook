@@ -60,7 +60,7 @@ The equation, read from left to right. The bend pays for the motion, the potenti
 :::
 
 For a pencil another form is better. Solve for the bend, and put in the number of @ex:box-bend-constant. Its inverse is 26.25, so with energies in eV and lengths in nm
-$$ \frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = -26.25\,(E - V)\,\psi . $$ {#eq:box-pencil-form}
+$$ \frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = -\qty{26.25}{}\,(E - V)\,\psi . $$ {#eq:box-pencil-form}
 
 The equation tells the curve at each place how to turn, and nothing else. Give it a height, a slope and an energy, and it draws the rest.
 

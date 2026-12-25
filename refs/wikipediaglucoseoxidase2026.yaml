@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Glucose_oxidase
 accessed: 2026-12-23
 open: true
 note: "Read for the CAS number 9001-37-0 and for the reaction of the enzyme with glucose."
+uses:
+  O2/13: "That this enzyme takes the beta form only and still uses up all of the glucose."
