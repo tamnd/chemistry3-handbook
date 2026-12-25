@@ -1,0 +1,44 @@
+# A3, chapter 2. The spread of a count is the root of its mean (law:noi-count), and its share of the mean falls. The bars are the law of Poisson.
+# The checks were computed with whole factorials and 40 digits. The still picture is counts-as-bars in figs/A3/a3-02-rain.py.
+inputs:
+  - key: mean
+    label: {en: "Mean count", vi: "Số đếm trung bình"}
+    min: 10
+    max: 1000
+    step: 10
+    start: 50
+readout:
+  - key: spread
+    label: {en: "Standard deviation", vi: "Độ lệch chuẩn"}
+    unit: ""
+    digits: 1
+  - key: percent
+    label: {en: "Share of the mean, %", vi: "Phần của trung bình, %"}
+    unit: ""
+    digits: 1
+  - key: inside
+    label: {en: "Counts inside the band, %", vi: "Số đếm nằm trong dải, %"}
+    unit: ""
+    digits: 0
+say:
+  wide:
+    en: "Below 100 the spread is more than 10 percent of the count."
+    vi: "Dưới 100, độ lệch chuẩn lớn hơn 10 phần trăm của số đếm."
+  narrow:
+    en: "From 100 on the spread is 10 percent of the count or less."
+    vi: "Từ 100 trở lên, độ lệch chuẩn bằng 10 phần trăm của số đếm hoặc nhỏ hơn."
+checks:
+  - in: {mean: 10}
+    out: {spread: 3.162277660168, percent: 31.62277660168, inside: 73.43230017368, say: wide}
+  - in: {mean: 50}
+    out: {spread: 7.071067811865, percent: 14.14213562373, inside: 71.16383703892, say: wide}
+  - in: {mean: 90}
+    out: {spread: 9.486832980505, percent: 10.54092553389, inside: 68.35852902131, say: wide}
+  - in: {mean: 100}
+    out: {spread: 10, percent: 10, inside: 70.6516476859, say: narrow}
+  - in: {mean: 250}
+    out: {spread: 15.81138830084, percent: 6.324555320337, inside: 67.3140211709, say: narrow}
+  - in: {mean: 400}
+    out: {spread: 20, percent: 5, inside: 69.46913801819, say: narrow}
+  - in: {mean: 1000}
+    out: {spread: 31.62277660168, percent: 3.162277660168, inside: 68.08268229984, say: narrow}

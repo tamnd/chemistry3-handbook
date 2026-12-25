@@ -1,0 +1,11 @@
+key: epamethod2001
+type: report
+title: "Method 200.7, Trace Elements in Water, Solids, and Biosolids by Inductively Coupled Plasma-Atomic Emission Spectrometry, Revision 5.0"
+publisher: "US Environmental Protection Agency"
+year: 2001
+url: "https://www.epa.gov/sites/default/files/2015-08/documents/method_200-7_rev_5_2001.pdf"
+accessed: 2026-12-25
+open: true
+note: "EPA-821-R-01-010, a draft of January 2001. Table 1 has estimated instrumental limits of three times the scatter. Table 4 has the limits of the whole method, and a note on iron that came from the fume hood. Data in `data/A3/method-200-7`."
+uses:
+  A3/03: "Limits for iron, manganese and copper in water, and the blank that was not clean."
