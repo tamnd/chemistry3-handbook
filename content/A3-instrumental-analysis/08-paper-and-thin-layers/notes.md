@@ -16,7 +16,7 @@ We have read the lecture and the paper of 1944. Of the papers of 1906 and 1941 w
 
 A chemist who makes a new substance runs small plates of silica many times a day, to see whether something has happened. The plate is cheap, it takes minutes, and it shows also what does not move. In 2022 a group let robots run plates, because printed values of $R_\mathrm{f}$ from different laboratories do not fit each other. They measured 4944 values of 387 substances [@xu2022plates].
 
-For amounts a scanner reads the spots, as in Section 8.5. One published method for a tablet uses a layer that is 0.20 mm thick and prints its own limits for that plate and that machine [@pyka2018].
+For amounts a scanner reads the spots, as in @sec:ppr-row. One published method for a tablet uses a layer that is 0.20 mm thick and prints its own limits for that plate and that machine [@pyka2018].
 
 ## Where it goes {#sec:ppr-goes}
 

@@ -15,14 +15,14 @@ Does the liquid or the paper decide where a colour stops? In this lab the paper 
 - **Whom to call:** the emergency number and the poison centre of your country. Write both here before you start: ______ and ______. What to do is in @sec:a3-first-aid.
 - **Two people, and one of them is an adult.** No child under six and no animal is in the room until all things are put away. Coloured water in a cup looks like a drink.
 - **Allergy:** a person who does not tolerate a food colour does not do this lab, and does not touch the strips.
-- **Safety glasses** are on for both of you, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
+- **Glasses:** both of you wear safety glasses, from the first drop to the last rinse. A drop in the eye: rinse at once with much running water, and look at @sec:a3-first-aid.
 - **Nothing is drunk and nothing is eaten** at the table, and nobody tastes the sugared water. Each cup has a label with the words "LAB, do not drink". The dropper is no toy.
-- **Only water, salt and sugar** go into the cups. No other liquid, no cleaner and nothing from the medicine cupboard.
+- **In the cups:** water, salt and sugar only. No other liquid, no cleaner and nothing from the medicine cupboard.
 - **Plastic, not glass:** wet hands drop things.
 - **Scissors:** a child cuts only beside an adult. The scissors are put away before the water comes.
 - **An old shirt:** food colour stains cloth and skin.
 - **The place:** the cups stand on a tray. No lamp, no plug and no cable is on the tray or beside it. A wet floor is slippery, so wipe up each spill at once.
-- **Afterwards:** the water goes into the sink with water after it. The strips go into the bin when they are dry, or in a closed bag. Cups and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
+- **Waste, and afterwards:** pour the water down the sink with water after it. The strips go into the bin when they are dry, or in a closed bag. Cups and spoon get a normal wash before anybody uses them for food. The food colour goes back into its place, out of the reach of small children (@sec:a3-after).
 
 :::
 
@@ -32,11 +32,11 @@ Does the liquid or the paper decide where a colour stops? In this lab the paper 
 Three cups with their strips and lids. Each strip hangs from a pencil, and only its lower end is in the water.
 :::
 
-1. **Label the cups** "plain", "salt" and "sugar", and below that "LAB, do not drink".
+1. **Label the cups:** "plain", "salt" and "sugar", and below that "LAB, do not drink".
 2. **Cut six strips,** 2 cm wide and 10 cm long, without the seams. Two strips belong to each cup.
-3. **Draw with a pencil** a line 2 cm above the lower end. Write at the upper end which water it will see, and 1 or 2 (@fig:ppr-lab-strip). Ink would run.
+3. **Draw with a pencil.** Make a line 2 cm above the lower end. Write at the upper end which water it will see, and 1 or 2 (@fig:ppr-lab-strip). Ink would run.
 4. **Put the scissors away, and the glasses on.** One drop of the colour falls on a plastic lid. Dip the point of a rolled scrap of filter into it and touch the middle of each line, for a moment only. The spot has a width of 2 to 3 mm. Let all six dry for ten minutes.
-5. **Fill the cups** 1 cm high with cold tap water. Stir a level quarter of a teaspoon of salt into the second one and a level teaspoon of sugar into the third.
+5. **Fill the cups,** 1 cm high, with cold tap water. Stir a level quarter of a teaspoon of salt into the second one and a level teaspoon of sugar into the third.
 6. **Hang the strips.** Fold each one over a pencil that lies on the cup, and hold it with tape. The strips do not touch the wall or each other. The end is in the water, and *the spot is above it*. Lay the card on top.
 7. **Wait, and do not move the cups.** When the front is 1 cm below the pencil, take the strip out, lay it on the towel and mark the front with a pencil *at once*. Each strip has its own moment.
 8. **Measure, one after the other.** When the strips are dry, one of you measures all six while the other looks away: the front, and the middle of each colour, to half a millimetre. Write the lengths on your own sheet (@fig:ppr-lab-sheet) and turn it over. Then the other one does the same.
