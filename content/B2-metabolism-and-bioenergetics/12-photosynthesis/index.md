@@ -12,7 +12,7 @@ Four hundred years ago Jan Baptista van Helmont wanted to know this exactly. He 
 
 He had weighed almost everything. One thing he did not weigh, because he did not know that it could matter. It was the air around the leaves (@fig:psn-opening).
 
-And there is a second riddle in the same leaf. It gives off oxygen. Each breath that you take has some of it. A leaf takes in CO₂, and it takes in H₂O. Both contain oxygen atoms. Which of the two gives you the O₂ that you breathe? Before you read on, choose one. Many people choose the wrong one, and for thirty years most chemists did too.
+And there is a second riddle in the same leaf. It gives off oxygen. Each breath that you take has some of it. A leaf takes in CO₂, and it takes in H₂O. Both contain oxygen atoms. Which of the two gives you the O₂ that you breathe? Before you read on, choose one. Both are good guesses, and one of them is wrong.
 
 ::: figure fig:psn-three-views {fig=b2-12-three-views-leaf width=1}
 A leaf in three views: green in the sun, a stack of small sacs inside one of its cells, and the way of an electron on the ladder of potentials. Drawn, not to scale.

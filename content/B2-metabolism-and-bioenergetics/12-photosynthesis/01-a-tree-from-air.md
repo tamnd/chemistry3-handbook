@@ -82,6 +82,6 @@ In autumn plants take the chlorophyll apart. Then you see the yellow pigments th
 @fig:psn-check-mass has four statements about one CO₂ and two H₂O. Which of them are true?
 
 ::: figure fig:psn-check-mass {fig=b2-12-check-mass width=1}
-Four ways from the atoms on the left to the atoms on the right.
+Four statements, each with its own drawing of the atoms.
 :::
 :::
