@@ -1,0 +1,10 @@
+substance,in_the_list,formula_as_printed,group_1,group_2,group_3,group_4,marked_carbons,remark
+ethylidene lactic acid,yes,CH3 C.H. OH. COOH,CH3,H,OH,COOH,1,today lactic acid
+aspartic acid,yes,COOH C.H. NH2 (CH2 COOH),COOH,H,NH2,CH2COOH,1,
+asparagine,yes,COOH C.H. NH2. (CH2 CONH2),COOH,H,NH2,CH2CONH2,1,
+malic acid,yes,COOH C. OH. H. (CH2 COOH),COOH,OH,H,CH2COOH,1,
+itamalic acid,yes,CH2OH C.H. COOH. (CH2 COOH),CH2OH,H,COOH,CH2COOH,1,printed as glutaric acid with this name in brackets
+tartaric acid,yes,COOH C.H OH C.H. OH. COOH,COOH,H,OH,CHOHCOOH,2,the two marked atoms have the same four groups
+dextrose,yes,CH2 OH. C.H. OH. (C4H7O4),CH2OH,H,OH,C4H7O4,1,one line for six sugars; today glucose
+mannite,yes,(C4H9O4). C. H. OH. CH2OH,C4H9O4,H,OH,CH2OH,1,one line for three substances; today mannitol
+propyl alcohol,exception,,CH2CH3,H,H,OH,0,the page prints no formula; the groups are ours; a private letter blamed an impurity
