@@ -2,7 +2,8 @@
 
 from _m1_03 import FULL, GREY, LABEL, MASS, NUM, STRIPS, Graph, bold, figure, mark, page, say, says
 
-CURVE = [(10 ** ((a + b) / 2) / 1000, w / m / (10 ** b - 10 ** a)) for a, b, w, m in STRIPS]
+# Two strips are taken together, because the last digit of the table makes the first lines jump.
+CURVE = [(10 ** ((s[0] + t[1]) / 2) / 1000, (s[2] / s[3] + t[2] / t[3]) / (10 ** t[1] - 10 ** s[0])) for s, t in zip(STRIPS[::2], STRIPS[1::2])]
 TOP = max(h for _, h in CURVE)
 CURVE = [(x, h / TOP) for x, h in CURVE]
 

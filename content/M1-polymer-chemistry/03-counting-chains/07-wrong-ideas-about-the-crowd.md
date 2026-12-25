@@ -21,7 +21,7 @@ Look at @fig:avg-error-common. The curve of the *number* of chains has its top f
 :::
 
 ::: figure fig:avg-error-common {fig=m1-03-error-average-is-common width=1}
-How many chains of the measured sample have which length, on an ordinary axis. Neither average is a place where many chains stand. Computed from the measured table.
+How many chains of the measured sample have which length, on an ordinary axis. Neither average is a place where many chains stand. Computed from the measured table, two lines taken together.
 :::
 
 ::: misconception mis:avg-larger-sample (A larger sample has a larger molar mass)

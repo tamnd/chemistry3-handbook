@@ -25,7 +25,7 @@ def answer(c):
     g.names(y="share of the mass")
     for m, ink, kind, words, side in ((MN, NUM, "n", "number average", 1), (MW, MASS, "w", "mass average", 1)):
         x = math.log10(m)
-        g.rule(x, ink, 1.05 if kind == "n" else 0.7, width=1.9)
+        g.rule(x, ink, 1.05 if kind == "n" else 0.86, width=1.9)
         mark(c, g.x(x), g.r[1], kind)
-        say(c, g.x(x) + 0.15 * side, g.y(1.0 if kind == "n" else 0.65), bold(words) + f": {round(m, -2 if kind == 'n' else -3):,.0f}", pos="right", color=ink)
+        say(c, g.x(x) + 0.15 * side, g.y(1.0 if kind == "n" else 0.81), bold(words) + f": {round(m, -2 if kind == 'n' else -3):,.0f}", pos="right", color=ink)
     says(c, 13.0, 5.8, "computed")
