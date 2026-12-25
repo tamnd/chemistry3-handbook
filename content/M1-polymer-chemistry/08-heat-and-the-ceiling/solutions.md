@@ -162,7 +162,7 @@ Move one number at a time to the end of its range. For the second part: what doe
 :::
 
 ::: answer exr:cei-error-of-a-ceiling
-The error of the heat moves it to 381 or 419 °C, the error of the entropy to 375 or 427 °C. The entropy does more harm. With the measured concentration only 382 to 403 °C are left.
+The error of the heat moves it to 381 or 419 °C, the error of the entropy to 375 or 427 °C. The entropy does more harm. With the measured concentration only 382 to 404 °C are left.
 :::
 
 ::: solution exr:cei-error-of-a-ceiling

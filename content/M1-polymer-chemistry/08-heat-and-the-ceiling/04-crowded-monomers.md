@@ -13,7 +13,7 @@ Styrene and α-methylstyrene, each with its repeat unit. In styrene one carbon a
 The monomer has no trouble with its two groups. It is flat, or nearly so, and there is room on both sides. The trouble starts in the chain. There, each second carbon atom carries both groups, and the next carbon atom with two groups is only one $\ce{CH2}$ away. The groups of neighbours press on each other, and nothing can move aside, for the units before and behind are just as full.
 
 ::: figure fig:cei-crowd {fig=m1-08-crowd-in-the-chain width=1}
-Two short chains as models. Left, one methyl group on each second carbon atom, as in polypropylene. Right, two of them, as in the polymer of 2-methylpropene. The angle at the $\ce{CH2}$ between two of these atoms opens from 116 to 124 degrees. Calculated with a force field, for 2,4,6-trimethylheptane and 2,2,4,4,6,6-hexamethylheptane.
+Two short chains as models. Left, one methyl group on each second carbon atom, as in polypropylene. Right, two of them, as in the polymer of 2-methylpropene. The angle at the $\ce{CH2}$ between two of these atoms is 116 degrees on the left, already more than 109, and 124 degrees on the right. Calculated with a force field, for 2,4,6-trimethylheptane and 2,2,4,4,6,6-hexamethylheptane.
 :::
 
 The model on the right shows how the chain helps itself: it opens the angle at each $\ce{CH2}$ to 124 degrees, far from the angle of 109 that such an atom likes. A bent angle is stored energy. Each unit that joins must pay this into the chain, and the heat that comes out is smaller by the same amount.
@@ -53,6 +53,8 @@ Seven ceilings on one line, for the pure monomers. Full marks have one group or 
 In @fig:cei-seven all the open marks but one lie on the left, below 200 °C. The exception is isoprene, with 466 °C. It has a methyl group beside a double bond, so by the rule it should lie low. But isoprene does not grow like the others. It has two double bonds, and the chain opens both of them and makes a new one in the middle. The atom with the methyl group is then flat, a $\ce{CH}$ and not another full carbon atom sits next to it, and the crowd is gone.
 
 The table has an eighth entry, and it is outside of our picture: 1100 °C for tetrafluoroethene. *Four* groups, and the highest ceiling of all. A fluorine atom is hardly larger than a hydrogen atom, so four of them make no crowd. Count the size of the groups and not only their number.
+
+This tells us why the ceiling is not low. It does not tell us why it is so high. With an entropy between −100 and −120 J/(mol K), a ceiling of 1373 K asks for 137 to 165 kJ/mol. The guess of @ex:cei-heat-from-bonds is 83. So with four fluorine atoms the bonds cannot be worth the same as the mean bonds of our guess. We have found no measured heat that is open to read, so we give none.
 
 ## Where the rule ends {#sec:cei-where-the-rule-ends}
 

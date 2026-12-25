@@ -58,6 +58,6 @@ For methyl methacrylate we can check step 5. The calorimeters gave $-119.9$ J/(m
 Four percent sounds small. But the ceiling is counted from absolute zero, and four percent of 454 K are 18 degrees. In a quotient like $\Delta H/\Delta S$ an error of one percent in the entropy is an error of one percent in the temperature *in kelvin*. Say it in kelvin before you say that it is small.
 :::
 
-**What the data rule out.** That the ceiling follows the entropy. From α-methylstyrene to butadiene the heat doubles, while the entropy changes by about a third.
+**What the data rule out.** That the ceiling follows the entropy. From α-methylstyrene to butadiene the heat doubles, while the entropy changes by about a fifth.
 
-**What they cannot tell.** Whether the heats and the ceilings were found independently. The table with the ceilings does not say how each of them was measured. If somebody computed a ceiling from a heat and an entropy, then our comparison goes round in a circle.
+**What they cannot tell.** Whether the heats and the ceilings were found independently. The table with the ceilings does not say how each of them was measured. If somebody computed a ceiling from a heat and an entropy, then our comparison goes round in a circle. Printed ceilings also lie far apart. For pure methyl methacrylate the table has 198 °C and a review has 296 °C (@pit:cei-which-concentration).

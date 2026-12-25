@@ -32,7 +32,7 @@ Is this number special for styrene? Do the same for three more monomers.
 The liquids are from the WebBook [@nistmonomers2026], and the polymers from three tables of one series [@gaur1982styrene, page 323] [@gaur1982acrylic, page 1073] [@gaur1983carbon, pages 42 and 58].
 
 ::: figure fig:cei-entropy-same {fig=m1-08-entropy-nearly-the-same width=1}
-Heat and entropy of growth of four monomers, each drawn as a part of the value for styrene. The heats go from about a half to a little more than one. The entropies stay close together. Entropies measured; heats of the first three measured, and that of isoprene computed from its ceiling temperature in @sec:the-ceiling.
+Heat and entropy of growth of four monomers, each drawn as a part of the value for styrene. The heats go from about a half to a little more than one. The entropies stay close together. Entropies measured; heats of the first three measured, and that of isoprene computed from its ceiling, 466 °C, and its entropy.
 :::
 
 The four molecules look different, and one of them has a benzene ring. Still, the four losses lie between 99 and 120. Why? Every free molecule has the same kinds of freedom to lose, whatever it looks like. It can move in three directions, and it can turn about three axes. That makes six. What happens *inside* the molecule changes much less when it joins. So the loss has much to do with the six and little to do with the groups.
@@ -80,7 +80,9 @@ $$ \Delta S_{[\mathrm{M}]} = \Delta S + R\,\ln\frac{[\mathrm{M}]}{c_\mathrm{pure
 Here $\Delta S$ is the value for the pure liquid and $c_\mathrm{pure}$ is its concentration. For styrene at 1 mol/L the second term is $-8.314 \times \ln 8.7 = -18.0$. So the loss is 122 J/(mol K) in place of 104.
 
 ::: pitfall pit:cei-which-concentration (An entropy without its concentration)
-Our source gives −104 J/(mol K) for styrene and puts it into a formula for 1 mol/L [@lohmann2024]. The two calorimeters of @ex:cei-entropy-from-two-tables say that this number belongs to the pure liquid. If you take it for 1 mol/L, every ceiling comes out about 100 K too high. When you find an entropy of growth in a paper, look for the words "pure", "bulk" or "1 mol/L" beside it. If there are none, be careful.
+Our source gives −104 J/(mol K) for styrene and puts it into a formula for 1 mol/L [@lohmann2024]. The two calorimeters of @ex:cei-entropy-from-two-tables say that this number belongs to the pure liquid. If you take it for 1 mol/L, the ceiling of styrene at 1 mol/L comes out 100 K too high, and that of the pure liquid 140 K. When you find an entropy of growth in a paper, look for the words "pure", "bulk" or "1 mol/L" beside it. If there are none, be careful.
+
+This happens in print. A review of 2023 has 205 °C for methyl methacrylate at 1.0 mol/L and 296 °C for the pure liquid [@deng2023]. Our two calorimeters lead to 181 °C for the pure liquid (@ex:cei-three-ceilings), and a table has 198 °C. The 205 looks like a value for the pure liquid that got the wrong label. This is our guess from the numbers, for the review does not show its sum.
 :::
 
 @eq:cei-entropy-and-room is an estimate. It treats the monomers in a crowded liquid as if they did not notice each other. For a thin solution this is good. For a liquid with half monomer and half solvent it can be off by some J/(mol K), and it does not ask which solvent you took.

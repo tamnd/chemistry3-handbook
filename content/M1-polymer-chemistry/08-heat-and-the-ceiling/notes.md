@@ -30,4 +30,4 @@ The review by Lohmann and others is free to read and has a long table of heats, 
 2. A ceiling temperature is a property of the monomer, and yet everybody says "the ceiling of polystyrene". Does this do any harm? Find a case in which it does.
 3. Should a plastic that lasts for ten years and one that lasts for ten minutes be made from the same chain?
 
-And one thing to show: put twenty paper clips on the table, and tell somebody that you add or take one at each throw of a coin. Ask before you begin how long the chain will be after a hundred throws, and if it can be gone. Then do it.
+And one thing to show: put twenty paper clips on the table, and tell somebody that you add or take one at each throw of a coin. Ask before you begin how long the chain will be after a hundred throws, and if it can be gone. Then do it. Count the clips before and after, and keep them away from children under six and from animals, because a clip can be swallowed.

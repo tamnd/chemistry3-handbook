@@ -66,7 +66,7 @@ The heat is 69.9 kJ for one mole of units. It must warm the polymer that has for
 The liquid would get hotter by more than 300 K. Long before this the monomer boils, and its vapour burns.
 :::
 
-That is why no plant lets a large mass of pure monomer grow without a way out for the heat. They let it grow in small drops with water around them, or in a thin film, or they feed the monomer slowly, so that there is never much of it at one time. Each of these is a way to keep heat and surface together. No one of them is a thing for a kitchen or a school.
+That is why no plant lets a large mass of pure monomer grow without a way out for the heat. They let it grow in small drops with water around them, or in a thin film, or they feed the monomer slowly, so that there is never much of it at one time. Each of these is a way to keep heat and surface together. None of them is a thing for a kitchen or a school.
 
 ::: figure fig:cei-hazard {fig=m1-08-heat-of-growth-is-a-hazard width=1}
 Why cooling is a race. Heat is made everywhere in the mass, and it can leave only through the wall. When the vessel gets twice as wide, it holds eight times as much heat, and its wall is only four times as large. Computed for a cube.
