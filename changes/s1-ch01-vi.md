@@ -1,1 +1,0 @@
-- Added: Chapter 1 of S1, "The Chocolate Teapot", in Vietnamese, with the Vietnamese labels of 16 figures.
