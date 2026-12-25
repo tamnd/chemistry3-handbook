@@ -1,0 +1,14 @@
+key: geyer2017
+type: article
+authors: [Roland Geyer, Jenna R. Jambeck, Kara Lavender Law]
+title: "Production, use, and fate of all plastics ever made"
+journal: "Science Advances"
+volume: 3
+number: 7
+year: 2017
+pages: "e1700782"
+doi: 10.1126/sciadv.1700782
+open: true
+note: "Read in full at PubMed Central. Licence CC BY-NC 4.0, so the book has single values only."
+uses:
+  E2/11: "How much plastic was made, recycled, burnt and thrown away from 1950 to 2015."
