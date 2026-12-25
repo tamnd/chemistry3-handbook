@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="110.44pt" viewBox="0 0 310.41 110.44">
 <!-- figure o2-07-problem-smell-of-cinnamon from figs/O2/o2-07-problem-smell-of-cinnamon.py, function draw; fig:ald-problem-cinnamon -->
-<metadata id="m3-figure">{"name": "o2-07-problem-smell-of-cinnamon", "source": "figs/O2/o2-07-problem-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-problem-cinnamon"], "sha256": "379f7090e991451fb93c22aaed8d1a6f2621246bdf4c6ce98b5317c30aed8e80", "kind": "structure", "alt": "Cinnamaldehyde: a benzene ring at the left, then a C=C, then a CHO group at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-problem-smell-of-cinnamon", "source": "figs/O2/o2-07-problem-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-problem-cinnamon"], "sha256": "3debde81e8c401b23923171012ba7c6401546ad893d3cfd8833f13a40924f11b", "kind": "structure", "alt": "Cinnamaldehyde: a benzene ring at the left, then a C=C, then a CHO group at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
