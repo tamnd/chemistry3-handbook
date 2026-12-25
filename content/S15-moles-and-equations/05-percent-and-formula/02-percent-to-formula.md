@@ -20,7 +20,7 @@ The trick with 100 grams. Each percent turns into the same number of grams.
 *Step 1, grams.* 100 g of the powder have 40.0 g of C, 6.7 g of H and 53.3 g of O.
 
 *Step 2, moles.* Divide each mass by the number on its tile:
-$$ \text{C:}\ \frac{40.0}{12.01} = 3.33\ \text{mol}, \quad \text{H:}\ \frac{6.7}{1.008} = 6.65\ \text{mol}, \quad \text{O:}\ \frac{53.3}{16.00} = 3.33\ \text{mol}. $$
+$$ \text{C:}\ \frac{\qty{40.0}{}}{\qty{12.01}{}} = \qty{3.33}{}\ \text{mol}, \quad \text{H:}\ \frac{\qty{6.7}{}}{\qty{1.008}{}} = \qty{6.65}{}\ \text{mol}, \quad \text{O:}\ \frac{\qty{53.3}{}}{\qty{16.00}{}} = \qty{3.33}{}\ \text{mol}. $$
 
 *Step 3, the smallest.* Divide all three by the smallest number, 3.33. You get 1.00 for C, 2.00 for H and 1.00 for O.
 
@@ -84,7 +84,7 @@ A good slip is right to a few tenths of a percent. When a percent is not small, 
 Lan has the same slip of rust. She gets 1 to 1.503. "That is about 2," she says, and writes $\ce{FeO2}$. What would you tell her?
 
 *Test the formula.* Go the first road with it. One mole of $\ce{FeO2}$ would have $55.85 + 32.00 = 87.85$ g, and iron would be
-$$ \frac{55.85}{87.85} = 63.6\ \%. $$
+$$ \frac{\qty{55.85}{}}{\qty{87.85}{}} = \qty{63.6}{}\ \%. $$
 The slip says 69.9 %. The laboratory is not wrong by 6 percent, so the formula is wrong.
 
 *The rule.* Do not round 1.5 to 2, and do not round 1.33 to 1. Multiply first. Round only when a number is a few hundredths away from a whole number. Then test your formula with the first road. The test takes one minute.

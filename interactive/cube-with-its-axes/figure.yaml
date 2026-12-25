@@ -1,0 +1,150 @@
+# F7, chapter 11. A cube that turns about one of its thirteen axes. The still picture is figs/F7/f7-11-cube-with-its-axes.py.
+# Axes 1 to 3 go through faces, 4 to 7 through corners and 8 to 13 through edges. The pale cube is the place before the turn.
+uses: space
+inputs:
+  - key: axis
+    label: {en: "Axis (1 to 3 through faces, 4 to 7 through corners, 8 to 13 through edges)", vi: "Trục (1 đến 3 qua mặt, 4 đến 7 qua đỉnh, 8 đến 13 qua cạnh)"}
+    min: 1
+    max: 13
+    step: 1
+    start: 4
+  - key: go
+    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: order
+    label: {en: "Equal steps in one full turn about this axis", vi: "Số bước bằng nhau trong một vòng quanh trục này"}
+    digits: 0
+  - key: number
+    label: {en: "Axes of this kind", vi: "Số trục cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The cube stands at its place, with the octahedron inside it. Turn it about the axis."
+    vi: "Hình lập phương nằm ở chỗ của nó, bên trong có hình bát diện. Hãy quay nó quanh trục."
+  way:
+    en: "The cube stands across its old place. Turn on."
+    vi: "Hình lập phương lệch khỏi chỗ cũ. Hãy quay tiếp."
+  home:
+    en: "The cube covers its old place, and so does the octahedron. This turn is one of the moves."
+    vi: "Hình lập phương trùng với chỗ cũ, và hình bát diện cũng vậy. Phép quay này là một trong các phép."
+checks:
+  - in: {axis: 1, go: 0, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: start}
+  - in: {axis: 1, go: 90, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 1, go: 120, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: way}
+  - in: {axis: 1, go: 180, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 2, go: 0, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: start}
+  - in: {axis: 2, go: 90, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 2, go: 120, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: way}
+  - in: {axis: 2, go: 180, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 3, go: 0, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: start}
+  - in: {axis: 3, go: 90, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 3, go: 120, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: way}
+  - in: {axis: 3, go: 180, turn: 0, tilt: 0}
+    out: {order: 4, number: 3, say: home}
+  - in: {axis: 4, go: 0, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: start}
+  - in: {axis: 4, go: 90, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 4, go: 120, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: home}
+  - in: {axis: 4, go: 180, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 5, go: 0, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: start}
+  - in: {axis: 5, go: 90, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 5, go: 120, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: home}
+  - in: {axis: 5, go: 180, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 6, go: 0, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: start}
+  - in: {axis: 6, go: 90, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 6, go: 120, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: home}
+  - in: {axis: 6, go: 180, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 7, go: 0, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: start}
+  - in: {axis: 7, go: 90, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 7, go: 120, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: home}
+  - in: {axis: 7, go: 180, turn: 0, tilt: 0}
+    out: {order: 3, number: 4, say: way}
+  - in: {axis: 8, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 8, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 8, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 8, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
+  - in: {axis: 9, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 9, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 9, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 9, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
+  - in: {axis: 10, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 10, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 10, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 10, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
+  - in: {axis: 11, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 11, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 11, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 11, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
+  - in: {axis: 12, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 12, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 12, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 12, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
+  - in: {axis: 13, go: 0, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: start}
+  - in: {axis: 13, go: 90, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 13, go: 120, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: way}
+  - in: {axis: 13, go: 180, turn: 0, tilt: 0}
+    out: {order: 2, number: 6, say: home}
