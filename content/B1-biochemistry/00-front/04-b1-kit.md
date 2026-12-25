@@ -5,7 +5,7 @@ title: The kit and the safety page
 The labs of this book use food, paper and a few things from a cupboard. You need no chemicals from a dealer. Most of the work is done with a pencil and with data that other people measured.
 
 | Chapter | The home lab | What it uses |
-| --- | ------------------------ | ------------------------------------ |
+| ------ | ------------------------ | ------------------------------------ |
 | 1 | how full a cell is | paper, scissors |
 | 2 | drops of vinegar in milk and in water | vinegar, milk, red cabbage, a syringe without a needle |
 | 3 | milk that lets its protein go | milk, vinegar, a scale |

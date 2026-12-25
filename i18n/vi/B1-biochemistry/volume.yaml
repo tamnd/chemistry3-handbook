@@ -5,14 +5,14 @@ description: >-
 slug: biochemistry
 level: undergraduate
 year: 2
-budget: 500                      # bản kế hoạch đếm được 570; Chương 1 và Chương 3 được làm và đếm trước (docs/plan/volumes/B1.md, Section 2.3)
+budget: 654                      # đếm trong bản nháp của cả tập (docs/plan/volumes/B1.md, Section 2.3): các chương 556, phần đầu và phần cuối 36, chỉ mục 2, lời giải 60
 prerequisites: [O1, P2]
 math3: []
 phys3: []
 cas: [6]
 units: SI
 lean_lib: B1
-status: draft                    # khung của tập; các chương đến lần lượt
+status: draft                    # cả mười bốn chương đã viết xong; chưa có người nào đọc tập này
 chapters:
   - 01-the-cell-as-a-chemist-sees-it
   - 02-water-weak-bonds-and-ph
@@ -29,6 +29,6 @@ chapters:
   - 13-finding-and-weighing-biomolecules
   - 14-the-paths-of-energy
 source: content/B1-biochemistry/volume.yaml
-source_hash: 1fa1bcfc
+source_hash: 2a4d26a5
 translator: agent:vi-2026-12
 reviewed_by: ""

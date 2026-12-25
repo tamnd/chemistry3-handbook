@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/B1-biochemistry/00-front/02-b1-how-to-use.md
-source_hash: d59edb7e
+source_hash: ea260603
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Dưới mỗi đường cong đều ghi nó là gì: *đo được*, *tính ra* 
 ## Bốn màu và bốn dấu
 
 | Nhóm | Màu | Dấu | Nó làm gì trong nước |
-| ------------ | --- | --- | ------------------------------------ |
+| ---------- | -------- | -------- | ------------------------------------ |
 | như dầu | vàng đất | một giọt | nước không giữ nó |
 | phân cực | xanh lục | một chấm | nó tạo liên kết hydrogen với nước |
 | dương | xanh lam | + | nước giữ nó chặt, và một dấu trừ hút nó |

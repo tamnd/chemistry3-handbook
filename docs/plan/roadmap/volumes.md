@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,838 |
-| undergraduate | 48 | 24,975 |
+| undergraduate | 48 | 25,129 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 104,739 |
+| total | 248 | 104,893 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,854 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,378 |
-| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
+| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,694 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,511 |
 | [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 12,980 |
@@ -101,7 +101,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 778 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 6,773 pages)
+### Year 2 (11 volumes, 6,927 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [A2](A-analytical.md#a2-structure-determination-by-spectroscopy) | Structure Determination by Spectroscopy | O1 |  |  | 440 |
 | [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 751 |
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |
-| [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 500 |
+| [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 654 |
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 440 |
 | [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 420 |
 

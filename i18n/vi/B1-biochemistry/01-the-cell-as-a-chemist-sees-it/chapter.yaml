@@ -1,5 +1,5 @@
 title: "Tế bào dưới mắt nhà hoá học"
-budget: 36
+budget: 32
 concepts: [biomolecule, macromolecular-crowding]
 figures:
   - b1-01-opening-zoom-seven-steps
@@ -35,6 +35,6 @@ sims: []
 data: []
 sources: [bionumberscellsize2026, bionumberscomposition2026, bionumbersdensity2026, bionumbersdiffusion2026, bionumbersecoli2026, bionumberselements2026, bionumbersions2026, bionumbersmetabolites2026, bionumbersph2026, bionumbersproteins2026, bionumbersproteinsize2026, bionumbersribosomes2026, ellis2001, wikipediaadipose2026, wikipediacompositionbody2026, wikipediacrowding2026, wikipediaecoli2026, wikipediaeggcell2026, wikipediapelagibacter2026, wikipediaredbloodcell2026, wikipediaribosome2026]
 source: content/B1-biochemistry/01-the-cell-as-a-chemist-sees-it/chapter.yaml
-source_hash: 783d0c93
+source_hash: ad359d24
 translator: agent:vi-2026-12
 reviewed_by: ""

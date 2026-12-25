@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/B1-biochemistry/00-front/04-b1-kit.md
-source_hash: dc5a142b
+source_hash: c48294c0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Các bài thực hành của sách này dùng thức ăn, giấy và vài thứ trong tủ. Bạn không cần mua hoá chất của nơi nào. Phần lớn công việc được làm bằng bút chì, và bằng dữ liệu mà người khác đã đo.
 
 | Chương | Bài thực hành ở nhà | Dùng gì |
-| --- | ------------------------ | ------------------------------------ |
+| ------ | ------------------------ | ------------------------------------ |
 | 1 | tế bào đầy đến đâu | giấy, kéo |
 | 2 | nhỏ giấm vào sữa và vào nước | giấm, sữa, bắp cải tím, một ống tiêm không kim |
 | 3 | sữa nhả protein của nó ra | sữa, giấm, cái cân |

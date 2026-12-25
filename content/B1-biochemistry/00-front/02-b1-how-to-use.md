@@ -28,7 +28,7 @@ Under each curve stands what it is: *measured*, *computed* or *invented for this
 ## Four colours and four signs
 
 | Group | Colour | Sign | What it does in water |
-| ------------ | --- | --- | ------------------------------------ |
+| ---------- | -------- | -------- | ------------------------------------ |
 | oily | ochre | a drop | water does not hold it |
 | polar | green | a dot | it makes hydrogen bonds with water |
 | positive | blue | + | water holds it well, and a minus attracts it |

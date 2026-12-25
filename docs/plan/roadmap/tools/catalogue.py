@@ -150,7 +150,7 @@ O18|Photoredox Catalysis and Electrosynthesis|research||420|O8,P9,P7|||74,72,21,
 O19|Organocatalysis|research||380|O9|||21,22
 O20|Molecular Machines|research||400|O12,P9|||22
 O21|Glycans and Automated Assembly|research||380|O11|||33,26
-B1|Biochemistry|undergraduate|2|500|O1,P2|||6
+B1|Biochemistry|undergraduate|2|654|O1,P2|||6
 B2|Metabolism and Bioenergetics|undergraduate|3|440|B1,P3|||13,7
 B3|Molecular Biology for Chemists|undergraduate|3|420|B1|||3,9
 B4|Chemical Biology|undergraduate|4|440|B3,O2|||6,9,26
@@ -365,6 +365,7 @@ PAGES_FROM_DRAFTS = {
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
+ "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
  "F6": "from two built chapters: Chapters 5 and 9 have 98 pages where the plan had 86, so 14 chapters 659, solutions 50, index 3, front and back matter 32; to be counted once more when seven chapters are on main (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "S15": "counted in the draft of the twelve chapters: chapters 388, solutions 42. The front matter, the back matter and the index are not written and stand with 40, as in S14 (docs/plan/volumes/S15.md, section 2.4).",

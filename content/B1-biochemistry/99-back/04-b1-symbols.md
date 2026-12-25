@@ -10,7 +10,7 @@ The table lists the quantities of the book with their symbols and their SI units
 ## One letter, more than one job
 
 | Letter | Its jobs | Where |
-| --- | ------------------------------------ | ------------ |
+| -------------- | ------------------------------ | ------------ |
 | $P$, in italics | the permeability of a membrane | Chapter 11 |
 | P, upright | the product of an enzyme; in a formula an atom of phosphorus | from Chapter 7 on |
 | $p$ | a partial pressure | Chapter 6 |
@@ -27,7 +27,7 @@ The table lists the quantities of the book with their symbols and their SI units
 ## Signs of other books
 
 | Here | In many other books | What it is |
-| --- | --- | ------------------------------------ |
+| ------------ | -------------- | ------------------------------ |
 | $r$ | $v$ | the rate of a reaction |
 | $r_\mathrm{max}$ | $V_\mathrm{max}$ | the highest rate |
 | $K_\mathrm{I}$ | $K_\mathrm{i}$ | the constant of an inhibitor: its concentration when half of the seats are taken and no substrate is there |

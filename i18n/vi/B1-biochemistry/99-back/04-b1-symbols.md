@@ -1,7 +1,7 @@
 ---
 title: Kí hiệu và dấu
 source: content/B1-biochemistry/99-back/04-b1-symbols.md
-source_hash: 194554f1
+source_hash: e47fe1b6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bảng này ghi các đại lượng của cuốn sách, kèm kí hiệu và đ�
 ## Một chữ cái, nhiều việc
 
 | Chữ cái | Các việc của nó | Ở đâu |
-| --- | ------------------------------------ | ------------ |
+| -------------- | ------------------------------ | ------------ |
 | $P$, in nghiêng | tính thấm của màng | Chương 11 |
 | P, in đứng | sản phẩm của một enzyme; trong công thức là nguyên tử phosphorus (photpho) | từ Chương 7 trở đi |
 | $p$ | một áp suất riêng phần | Chương 6 |
@@ -31,7 +31,7 @@ Bảng này ghi các đại lượng của cuốn sách, kèm kí hiệu và đ�
 ## Kí hiệu trong những sách khác
 
 | Ở đây | Trong nhiều sách khác | Nó là gì |
-| --- | --- | ------------------------------------ |
+| ------------ | -------------- | ------------------------------ |
 | $r$ | $v$ | tốc độ của một phản ứng |
 | $r_\mathrm{max}$ | $V_\mathrm{max}$ | tốc độ cao nhất |
 | hệ số Hill | chỉ số Hill | độ dốc của đường cong liên kết ở chính giữa |

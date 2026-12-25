@@ -1,5 +1,5 @@
 title: "Haemoglobin"
-budget: 40
+budget: 38
 concepts: [ligand-binding-curve, cooperative-binding, hill-coefficient, allosteric-effect, bohr-effect]
 figures:
   - b1-06-opening-two-curves
@@ -36,6 +36,6 @@ sims: []
 data: [B1/haemoglobin-two-shapes, B1/blood-curve-2022, B1/blood-colour]
 sources: [boning2023, hill1910, kendrew1958, koshland1966, monod1965, nhscarbonmonoxide2025, park2006, perutz1960, perutz1970, phillips1980, poisoncontrolbattery2026, prahlhb, seiyama2006, wikipediabloodgas2026, wikipediabohreffect2026, wikipediabpg2026, wikipediacardiacoutput2026, wikipediachristianbohr2026, wikipediacooperative2026, wikipediafetalhb2026, wikipediahemoglobin2026, wikipediahighaltitude2026, wikipediaicefish2026, wikipediakendrew2026, wikipediamethb2026, wikipediamyoglobin2026, wikipediaperutz2026, wikipediaredbloodcell2026, woyke2022]
 source: content/B1-biochemistry/06-haemoglobin/chapter.yaml
-source_hash: eaabbd1f
+source_hash: 8a8b000a
 translator: agent:vi-2026-12
 reviewed_by: ""
