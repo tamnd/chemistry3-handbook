@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-one-long-bond from figs/O3/o3-03-one-long-bond.py, function one_long_bond; fig:eth-amine -->
-<metadata id="m3-figure">{"name": "o3-03-one-long-bond", "source": "figs/O3/o3-03-one-long-bond.py", "function": "one_long_bond", "labels": ["fig:eth-amine"], "sha256": "70b958ecf7f0cc3f7970a5aca388bd2fbbb610333249b0c17614897d7227747d", "kind": "structure", "alt": "Methylamine from the side. At the nitrogen atom on the right the lone pair, a blue cloud, points down. The C-H bond at the left carbon atom that points up, on the opposite side, is orange: 110.0 picometres, at 115 degrees to the C-N bond. The two other C-H bonds have 109.3 picometres and 109 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-one-long-bond", "source": "figs/O3/o3-03-one-long-bond.py", "function": "one_long_bond", "labels": ["fig:eth-amine"], "sha256": "e9f4a1150963cf13a8691d88a59e64e4f14b457fee137e2761d35b9b1b06ed87", "kind": "structure", "alt": "Methylamine from the side. At the nitrogen atom on the right the lone pair, a blue cloud, points down. The C-H bond at the left carbon atom that points up, on the opposite side, is orange: 110.0 picometres, at 115 degrees to the C-N bond. The two other C-H bonds have 109.3 picometres and 109 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,24 +118,24 @@
 <path fill="#ffffff" d="M 227.57 91.71 C 227.57 88.14 224.6 85.23 220.93 85.23 C 217.26 85.23 214.28 88.14 214.28 91.71 C 214.28 95.29 217.26 98.19 220.93 98.19 C 224.6 98.19 227.57 95.29 227.57 91.71 Z M 227.57 91.71 "/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 166.39 -89.32 L 166.28 -87.19 L 165.94 -85.07 L 165.34 -83 L 164.55 -81.01 L 163.56 -79.12 L 162.37 -77.33 L 160.98 -75.66 L 159.39 -74.15 L 157.69 -72.82 L 155.85 -71.69 L 153.86 -70.72 L 151.82 -69.99 L 149.7 -69.45 L 147.52 -69.14 L 145.33 -69.05 L 143.15 -69.19 L 140.97 -69.56 L 138.87 -70.16 L 136.83 -70.95 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="253.018" y="135.724"/>
-<use xlink:href="#glyph-0-1" x="255.379" y="135.724"/>
-<use xlink:href="#glyph-0-2" x="259.888" y="135.724"/>
-<use xlink:href="#glyph-0-3" x="264.736" y="135.724"/>
+<use xlink:href="#glyph-0-0" x="259.918" y="135.724"/>
+<use xlink:href="#glyph-0-1" x="262.279" y="135.724"/>
+<use xlink:href="#glyph-0-2" x="266.788" y="135.724"/>
+<use xlink:href="#glyph-0-3" x="271.636" y="135.724"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="270.971" y="135.724"/>
-<use xlink:href="#glyph-0-5" x="275.613" y="135.724"/>
-<use xlink:href="#glyph-0-6" x="279.701" y="135.724"/>
-<use xlink:href="#glyph-0-7" x="282.125" y="135.724"/>
-<use xlink:href="#glyph-0-8" x="285.453" y="135.724"/>
+<use xlink:href="#glyph-0-4" x="277.87" y="135.724"/>
+<use xlink:href="#glyph-0-5" x="282.513" y="135.724"/>
+<use xlink:href="#glyph-0-6" x="286.601" y="135.724"/>
+<use xlink:href="#glyph-0-7" x="289.025" y="135.724"/>
+<use xlink:href="#glyph-0-8" x="292.353" y="135.724"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="290.542" y="135.724"/>
-<use xlink:href="#glyph-0-3" x="292.904" y="135.724"/>
-<use xlink:href="#glyph-0-2" x="296.902" y="135.724"/>
-<use xlink:href="#glyph-0-9" x="301.751" y="135.724"/>
-<use xlink:href="#glyph-0-10" x="306.277" y="135.724"/>
+<use xlink:href="#glyph-0-0" x="297.442" y="135.724"/>
+<use xlink:href="#glyph-0-3" x="299.804" y="135.724"/>
+<use xlink:href="#glyph-0-2" x="303.802" y="135.724"/>
+<use xlink:href="#glyph-0-9" x="308.651" y="135.724"/>
+<use xlink:href="#glyph-0-10" x="313.177" y="135.724"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-11" x="116.111" y="43.363"/>

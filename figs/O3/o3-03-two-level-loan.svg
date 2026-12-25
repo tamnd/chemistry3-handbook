@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-03-two-level-loan from figs/O3/o3-03-two-level-loan.py, function two_level_loan; fig:eth-levels -->
-<metadata id="m3-figure">{"name": "o3-03-two-level-loan", "source": "figs/O3/o3-03-two-level-loan.py", "function": "two_level_loan", "labels": ["fig:eth-levels"], "sha256": "301e40c70e380723a0f82f91c8f91c568015bf068639fd83dc9c66e27b9d4c20", "kind": "energy-profile", "alt": "Four levels, a model. In the middle column the full level of one bond with two electrons lies low and the empty partner of the other bond lies high. After they meet, the full level lies a little lower and still has two electrons, the empty one lies a little higher and stays empty."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-two-level-loan", "source": "figs/O3/o3-03-two-level-loan.py", "function": "two_level_loan", "labels": ["fig:eth-levels"], "sha256": "74d53789c7fab77bddc7fa275b0e23fa8286205f545dc1dc07a1ce0b2bd00491", "kind": "energy-profile", "alt": "Four levels, a model. In the middle column the full level of one bond with two electrons lies low and the empty partner of the other bond lies high. After they meet, the full level lies a little lower and still has two electrons, the empty one lies a little higher and stays empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,56 +105,56 @@
 <use xlink:href="#glyph-0-4" x="45.706" y="19.515"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="50.622" y="132.341"/>
+<use xlink:href="#glyph-1-0" x="50.622" y="144.183"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="57.926" y="132.341"/>
-<use xlink:href="#glyph-0-6" x="62.431" y="132.341"/>
+<use xlink:href="#glyph-0-5" x="57.926" y="144.183"/>
+<use xlink:href="#glyph-0-6" x="62.431" y="144.183"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="67.437" y="132.341"/>
-<use xlink:href="#glyph-0-1" x="71.943" y="132.341"/>
-<use xlink:href="#glyph-0-0" x="76.788" y="132.341"/>
+<use xlink:href="#glyph-0-5" x="67.437" y="144.183"/>
+<use xlink:href="#glyph-0-1" x="71.943" y="144.183"/>
+<use xlink:href="#glyph-0-0" x="76.788" y="144.183"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-7" x="83.019" y="132.341"/>
+<use xlink:href="#glyph-0-7" x="83.019" y="144.183"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="88.794" y="132.341"/>
+<use xlink:href="#glyph-1-1" x="88.794" y="144.183"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="94.587" y="132.341"/>
+<use xlink:href="#glyph-0-8" x="94.587" y="144.183"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="268.169" y="43.005"/>
+<use xlink:href="#glyph-1-0" x="268.169" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="273.238" y="39.653"/>
+<use xlink:href="#glyph-2-0" x="273.238" y="35.894"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-5" x="278.92" y="43.005"/>
-<use xlink:href="#glyph-0-6" x="283.425" y="43.005"/>
+<use xlink:href="#glyph-0-5" x="278.92" y="39.247"/>
+<use xlink:href="#glyph-0-6" x="283.425" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-9" x="288.431" y="43.005"/>
-<use xlink:href="#glyph-0-10" x="291.256" y="43.005"/>
-<use xlink:href="#glyph-0-0" x="296.066" y="43.005"/>
+<use xlink:href="#glyph-0-9" x="288.431" y="39.247"/>
+<use xlink:href="#glyph-0-10" x="291.256" y="39.247"/>
+<use xlink:href="#glyph-0-0" x="296.066" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-5" x="302.297" y="43.005"/>
-<use xlink:href="#glyph-0-9" x="306.802" y="43.005"/>
-<use xlink:href="#glyph-0-10" x="309.627" y="43.005"/>
-<use xlink:href="#glyph-0-0" x="314.437" y="43.005"/>
-<use xlink:href="#glyph-0-2" x="318.432" y="43.005"/>
+<use xlink:href="#glyph-0-5" x="302.297" y="39.247"/>
+<use xlink:href="#glyph-0-9" x="306.802" y="39.247"/>
+<use xlink:href="#glyph-0-10" x="309.627" y="39.247"/>
+<use xlink:href="#glyph-0-0" x="314.437" y="39.247"/>
+<use xlink:href="#glyph-0-2" x="318.432" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-7" x="323.993" y="43.005"/>
+<use xlink:href="#glyph-0-7" x="323.993" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="329.768" y="43.005"/>
+<use xlink:href="#glyph-1-1" x="329.768" y="39.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-8" x="335.561" y="43.005"/>
+<use xlink:href="#glyph-0-8" x="335.561" y="39.247"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-11" x="171.09" y="24.913"/>

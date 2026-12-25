@@ -10,8 +10,8 @@ from _o3_03_draw import FULL, page, box, CENTRE, GREY, LOAN, PUSH, words, figure
 def papers_in_a_row(c):
     page(c, FULL, 2.55)
     c.arrow((0.2, 3.2), (13.4, 3.2), color=GREY, width=1.0)
-    cards = (("2001", ["the loan \"leads to\"", "the gap form"], LOAN, 1.35, 1), ("2003", ["the push is", "\"causing\" it"], PUSH, 3.5, -1), ("2003", ["a \"rebuttal\"", "of the push"], LOAN, 5.65, 1),
-             ("2007", ["the push \"dominates\"", "the hill"], PUSH, 7.8, -1), ("2023", ["without loans", "almost no hill"], LOAN, 9.95, 1), ("2025", ["no single part", "is the cause"], CENTRE, 12.05, -1))
+    cards = (("2001", ["the loan “leads to”", "the gap form"], LOAN, 1.35, 1), ("2003", ["the push is", "“causing” it"], PUSH, 3.5, -1), ("2003", ["a “rebuttal”", "of the push"], LOAN, 5.65, 1),
+             ("2007", ["the push “dominates”", "the hill"], PUSH, 7.8, -1), ("2023", ["without loans", "almost no hill"], LOAN, 9.95, 1), ("2025", ["no single part", "is the cause"], CENTRE, 12.05, -1))
     for year, rows, ink, x, s in cards:
         y = 3.2 + s * 1.65
         box(c, x + (0.2 if x < 2 else 0), y, 3.0 if len(rows[0]) > 18 else 2.5, 1.25, rows, colour=ink)

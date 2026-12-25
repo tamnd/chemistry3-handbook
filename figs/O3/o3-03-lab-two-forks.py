@@ -27,10 +27,10 @@ def lab_two_forks(c):
     words(c, 5.35, 7.7, "2  the tower, from the side", pos="right")
     s, x, y = 0.36, 7.1, 1.75
     c.segment((5.0, y), (9.2, y), color="ink", width=1.0)
-    for h, u in ((0.0, (-1, 0.5)), (10.5, (1, -0.5))):
+    for h, u, ink in ((0.0, (-1, 0.5), wood), (10.5, (1, -0.5), "#8C5A22")):
         z = y + s * (h + 0.75)
         for v in u:
-            c.segment((x, z), (x + s * 5.5 * v, z), color=wood, width=3.2, layer=1)
+            c.segment((x, z), (x + s * 5.5 * v, z), color=ink, width=3.2, layer=1)
         c.rounded_rect(x - 1.5 * s, z - 0.75 * s, x + 1.5 * s, z + 0.75 * s, 0.05, fill=clay, color="ink", width=0.7, layer=3)
     for h in (1.5, 6.0):
         c.rounded_rect(x - 1.1 * s, y + s * h, x + 1.1 * s, y + s * (h + 4.5), 0.04, fill=cork, color="#8A6A2B", width=0.7, layer=2)

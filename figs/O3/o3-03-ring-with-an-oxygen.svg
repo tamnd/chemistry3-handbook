@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-03-ring-with-an-oxygen from figs/O3/o3-03-ring-with-an-oxygen.py, function ring_with_an_oxygen; fig:eth-ring -->
-<metadata id="m3-figure">{"name": "o3-03-ring-with-an-oxygen", "source": "figs/O3/o3-03-ring-with-an-oxygen.py", "function": "ring_with_an_oxygen", "labels": ["fig:eth-ring"], "sha256": "929f914b2d9a0ffcfa97d1a965b677965f073fe58242ccc79a5e851af6f95c11", "kind": "structure", "alt": "Two chairs of a ring with one oxygen atom. Left, the OH group stands upright at the carbon atom beside the oxygen, pointing down, and the upright lone pair of the ring oxygen points up, opposite to it. Right, the OH group points to the side, and the lone pair has no C-O bond opposite."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-ring-with-an-oxygen", "source": "figs/O3/o3-03-ring-with-an-oxygen.py", "function": "ring_with_an_oxygen", "labels": ["fig:eth-ring"], "sha256": "31d1318a1c857e8f1cca84b1171f5354663dbc6ad841b7344f8e6dff59d5b6f1", "kind": "structure", "alt": "Two chairs of a ring with one oxygen atom. Left, the OH group stands upright at the carbon atom beside the oxygen, pointing down, and the upright lone pair of the ring oxygen points up, opposite to it. Right, the OH group points to the side, and the lone pair has no C-O bond opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -175,15 +175,15 @@
 <use xlink:href="#glyph-0-5" x="324.254" y="163.481"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-14" x="127.297" y="41.05"/>
-<use xlink:href="#glyph-0-12" x="129.657" y="41.05"/>
-<use xlink:href="#glyph-0-11" x="134.163" y="41.05"/>
-<use xlink:href="#glyph-0-13" x="139.008" y="41.05"/>
+<use xlink:href="#glyph-0-14" x="134.193" y="41.05"/>
+<use xlink:href="#glyph-0-12" x="136.553" y="41.05"/>
+<use xlink:href="#glyph-0-11" x="141.059" y="41.05"/>
+<use xlink:href="#glyph-0-13" x="145.904" y="41.05"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-3" x="145.239" y="41.05"/>
-<use xlink:href="#glyph-0-10" x="149.878" y="41.05"/>
-<use xlink:href="#glyph-0-5" x="153.964" y="41.05"/>
-<use xlink:href="#glyph-0-4" x="156.386" y="41.05"/>
+<use xlink:href="#glyph-0-3" x="152.135" y="41.05"/>
+<use xlink:href="#glyph-0-10" x="156.774" y="41.05"/>
+<use xlink:href="#glyph-0-5" x="160.86" y="41.05"/>
+<use xlink:href="#glyph-0-4" x="163.282" y="41.05"/>
 </g>
 </svg>

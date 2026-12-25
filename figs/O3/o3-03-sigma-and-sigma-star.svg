@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-03-sigma-and-sigma-star from figs/O3/o3-03-sigma-and-sigma-star.py, function sigma_and_sigma_star; fig:eth-sigma -->
-<metadata id="m3-figure">{"name": "o3-03-sigma-and-sigma-star", "source": "figs/O3/o3-03-sigma-and-sigma-star.py", "function": "sigma_and_sigma_star", "labels": ["fig:eth-sigma"], "sha256": "8d7af6305b62546328a1bf6f93a247f4b99c9595e1756d015747b55ac36c399a", "kind": "orbital", "alt": "Two pieces of ethane, a model. Left, a C-H bond with its full cloud in blue between the carbon and the hydrogen atom, with a plus. Right, the empty partner of a C-H bond in orange: one part round the hydrogen atom, a small one with a minus between the atoms, and a large part with a plus behind the carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-sigma-and-sigma-star", "source": "figs/O3/o3-03-sigma-and-sigma-star.py", "function": "sigma_and_sigma_star", "labels": ["fig:eth-sigma"], "sha256": "a1ac3a72bd59df05cc66a95997de8d474a07280193a7f750092aa5e0e8c32132", "kind": "orbital", "alt": "Two pieces of ethane, a model. Left, a C-H bond with its full cloud in blue between the carbon and the hydrogen atom, with a plus. Right, the empty partner of a C-H bond in orange: one part round the hydrogen atom, a small one with a minus between the atoms, and a large part with a plus behind the carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,6 +100,7 @@
 <path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-miterlimit="10" d="M 292.45 -77.98 L 250.9 -77.98 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="#ffffff" d="M 294.79 80.19 C 294.79 77.53 292.56 75.37 289.82 75.37 C 287.08 75.37 284.85 77.53 284.85 80.19 C 284.85 82.86 287.08 85.02 289.82 85.02 C 292.56 85.02 294.79 82.86 294.79 80.19 Z M 294.79 80.19 "/>
 <path fill="#ffffff" d="M 312 124.03 C 312 121.36 309.78 119.2 307.04 119.2 C 304.29 119.2 302.07 121.36 302.07 124.03 C 302.07 126.69 304.29 128.85 307.04 128.85 C 309.78 128.85 312 126.69 312 124.03 Z M 312 124.03 "/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 335.4 -95.5 L 307.68 -102.76 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 98.5 -107.6 L 81.22 -63.58 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 292.45 -77.98 L 309.75 -122.01 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <g fill="#1d4ed8">
@@ -235,12 +236,12 @@
 <use xlink:href="#glyph-0-14" x="348.665" y="56.888"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="328.735" y="102.471"/>
-<use xlink:href="#glyph-0-10" x="333.574" y="102.471"/>
+<use xlink:href="#glyph-0-14" x="335.65" y="98.463"/>
+<use xlink:href="#glyph-0-10" x="340.489" y="98.463"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-24" x="338.137" y="102.471"/>
-<use xlink:href="#glyph-0-11" x="342.654" y="102.471"/>
+<use xlink:href="#glyph-0-24" x="345.052" y="98.463"/>
+<use xlink:href="#glyph-0-11" x="349.569" y="98.463"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-17" x="347.026" y="14.013"/>

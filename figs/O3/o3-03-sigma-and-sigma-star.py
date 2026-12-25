@@ -27,5 +27,6 @@ def sigma_and_sigma_star(c):
     words(c, 9.4, 0.5, "$\\sigma^*$: empty", EMPTY_INK)
     words(c, 10.75, 4.6, "the large part,", EMPTY_INK, pos="right")
     words(c, 10.75, 4.15, "behind carbon", EMPTY_INK, pos="right")
-    words(c, 11.75, 2.45, "node", "mutedtext", pos="right")
+    c.segment((11.95, 2.55), (10.95, 2.28), color=GREY, width=0.7)
+    words(c, 12.0, 2.6, "node", "mutedtext", pos="right")
     model(c, 13.35, 5.75)

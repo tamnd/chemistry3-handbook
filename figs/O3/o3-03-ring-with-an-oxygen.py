@@ -21,4 +21,4 @@ def ring_with_an_oxygen(c):
             bond_letters(c, q + (np.array([0.08 if len(text) > 1 else 0, 0])), text, 0.27, EMPTY_INK if ink else "ink")
         bond_letters(c, p[1], "O", 0.23)
         words(c, x + 0.3, 0.45, name)
-    words(c, 4.45, 5.0, "lone pair", FULL_INK, pos="right")
+    words(c, 4.7, 5.0, "lone pair", FULL_INK, pos="right")

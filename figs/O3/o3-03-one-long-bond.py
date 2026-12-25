@@ -13,7 +13,7 @@ def one_long_bond(c):
     a = math.radians(115)
     h = p + 1.95 * np.array([math.cos(a), math.sin(a)])
     drop(c, q, 157, 1.75, 0.5, FULL_INK)
-    words(c, 9.0, 1.75, "lone pair: lends", FULL_INK, pos="right")
+    words(c, 9.25, 1.75, "lone pair: lends", FULL_INK, pos="right")
     c.segment(p, q, color="ink", width=1.8)
     c.segment(p, h, color=EMPTY_INK, width=2.6)
     bond_letters(c, h + 0.06 * (h - p), "H", 0.24, EMPTY_INK)

@@ -11,5 +11,5 @@ def summary_what_is_measured(c):
     page(c, FULL, 2.6)
     card(c, 0.2, 5.9, 4.2, 4.3, "measured", ["the hill, 12.5 kJ/mol", "the entropy", "the shape in the gap form", "", "It could come out", "in another way."], colour=CENTRE, line=0.56)
     card(c, 4.7, 5.9, 4.2, 4.3, "computed", ["4 or 5 of 1000 on top", "one passage in 25 ps", "C$-$H longer in the gaps", "", "A measurement", "can check it."], colour=FULL_INK, line=0.56)
-    card(c, 9.2, 5.9, 4.2, 4.3, "chosen", ["an ethane without loans", "\"the push is 9\"", "\"the loan is 20.5\"", "", "Nobody can check it", "without the rule."], colour=EMPTY_INK, line=0.56)
+    card(c, 9.2, 5.9, 4.2, 4.3, "chosen", ["an ethane without loans", "“the push is 9”", "“the loan is 20.5”", "", "Nobody can check it", "without the rule."], colour=EMPTY_INK, line=0.56)
     words(c, 6.8, 0.8, "one hill, whoever splits it", "ink")

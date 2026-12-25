@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure o3-03-lab-two-forks from figs/O3/o3-03-lab-two-forks.py, function lab_two_forks; fig:eth-lab -->
-<metadata id="m3-figure">{"name": "o3-03-lab-two-forks", "source": "figs/O3/o3-03-lab-two-forks.py", "function": "lab_two_forks", "labels": ["fig:eth-lab"], "sha256": "3f518057d378aeb622acb89d99a4f3ac96f4e4a797341d703caf5e8932371d21", "kind": "drawing", "alt": "Three pictures of the lab. 1, from above: a star of six lines 8 centimetres long, a coin of clay 3 centimetres wide in the middle, and three sticks along every second line that reach 5.5 centimetres from the middle. 2, from the side: a tower of two forks with two corks between them, 10.5 centimetres from stick to stick. 3, from above: the upper teeth above the lower ones, and the upper teeth in the gaps."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-lab-two-forks", "source": "figs/O3/o3-03-lab-two-forks.py", "function": "lab_two_forks", "labels": ["fig:eth-lab"], "sha256": "e293ab406f7054c64f51006a0e2ba815a1d79b687dc2c11cf11a534906e28946", "kind": "drawing", "alt": "Three pictures of the lab. 1, from above: a star of six lines 8 centimetres long, a coin of clay 3 centimetres wide in the middle, and three sticks along every second line that reach 5.5 centimetres from the middle. 2, from the side: a tower of two forks with two corks between them, 10.5 centimetres from stick to stick. 3, from above: the upper teeth above the lower ones, and the upper teeth in the gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,8 +131,8 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 331.23 -157.64 L 298.61 -139.1 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
 <path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 201.04 -166.65 L 146.15 -166.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
 <path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 201.04 -166.65 L 228.45 -166.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
-<path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 201.04 -63.53 L 255.89 -63.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
-<path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 201.04 -63.53 L 173.59 -63.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
+<path fill="none" stroke-width="3.188" stroke="#8c5a22" stroke-miterlimit="10" d="M 201.04 -63.53 L 255.89 -63.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
+<path fill="none" stroke-width="3.188" stroke="#8c5a22" stroke-miterlimit="10" d="M 201.04 -63.53 L 173.59 -63.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
 <path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 331.23 -157.64 L 331.23 -132.13 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="3.188" stroke="#c08a4e" stroke-miterlimit="10" d="M 331.23 -157.64 L 353.68 -170.39 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.755)"/>

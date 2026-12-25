@@ -18,7 +18,7 @@ def like_the_price_of_a_meal(c):
                     c.circle((x + 0.5 * r * u[0], y + 0.5 * r * u[1]), 0.09, fill="#B4532A", color=None)
             else:
                 c.circle((x, y), 0.5, color=GREY, width=1.0, dash="dashed")
-            words(c, x, y - 1.25 if r > 0.8 else y - 1.05, text, "mutedtext")
+            words(c, x, y - 1.33 if r > 0.8 else y - 1.05, text, "mutedtext")
         for p, q, who, v, ink in ((2.15, 5.7, first, 14, a), (7.75, 10.7, second, 10, b)):
             c.arrow((p, y), (q, y), color=ink, width=1.2)
             words(c, (p + q) / 2, y + 0.3, f"{who}: {v} euros", ink)

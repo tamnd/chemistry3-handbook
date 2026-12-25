@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-lending-by-angle from figs/O3/o3-03-lending-by-angle.py, function lending_by_angle; fig:eth-by-angle -->
-<metadata id="m3-figure">{"name": "o3-03-lending-by-angle", "source": "figs/O3/o3-03-lending-by-angle.py", "function": "lending_by_angle", "labels": ["fig:eth-by-angle"], "sha256": "198e47e7bf11c6efe17692e11001334c9fb2dd7af6ebb43c8fabcf47d1f74b26", "kind": "graph", "alt": "The overlap of a full bond with an empty partner against the angle from 0 to 180 degrees. It is plus 0.026 at 0 degrees, zero near 67 degrees, minus 0.050 at 120 and minus 0.081 at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-lending-by-angle", "source": "figs/O3/o3-03-lending-by-angle.py", "function": "lending_by_angle", "labels": ["fig:eth-by-angle"], "sha256": "b90ea7ac0f2fbf3625179d9da362a46cf207ccda35b5587421d594365d06ec3d", "kind": "graph", "alt": "The overlap of a full bond with an empty partner against the angle from 0 to 180 degrees. It is plus 0.026 at 0 degrees, zero near 67 degrees, minus 0.050 at 120 and minus 0.081 at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -376,21 +376,21 @@
 <use xlink:href="#glyph-0-0" x="302.411" y="110.041"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="305.443" y="149.152"/>
-<use xlink:href="#glyph-0-11" x="309.531" y="149.152"/>
-<use xlink:href="#glyph-0-16" x="314.379" y="149.152"/>
-<use xlink:href="#glyph-0-28" x="317.206" y="149.152"/>
-<use xlink:href="#glyph-0-31" x="319.63" y="149.152"/>
+<use xlink:href="#glyph-0-10" x="313.729" y="124.04"/>
+<use xlink:href="#glyph-0-11" x="317.817" y="124.04"/>
+<use xlink:href="#glyph-0-16" x="322.665" y="124.04"/>
+<use xlink:href="#glyph-0-28" x="325.492" y="124.04"/>
+<use xlink:href="#glyph-0-31" x="327.916" y="124.04"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="324.723" y="149.152"/>
+<use xlink:href="#glyph-1-0" x="333.009" y="124.04"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="330.519" y="149.152"/>
-<use xlink:href="#glyph-0-8" x="334.679" y="149.152"/>
-<use xlink:href="#glyph-0-0" x="336.647" y="149.152"/>
-<use xlink:href="#glyph-0-7" x="340.806" y="149.152"/>
-<use xlink:href="#glyph-0-4" x="344.966" y="149.152"/>
+<use xlink:href="#glyph-0-0" x="338.805" y="124.04"/>
+<use xlink:href="#glyph-0-8" x="342.965" y="124.04"/>
+<use xlink:href="#glyph-0-0" x="344.932" y="124.04"/>
+<use xlink:href="#glyph-0-7" x="349.092" y="124.04"/>
+<use xlink:href="#glyph-0-4" x="353.251" y="124.04"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-16" x="102.934" y="138.547"/>

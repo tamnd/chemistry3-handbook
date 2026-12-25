@@ -14,7 +14,7 @@ def lending_by_angle(c):
     c.segment(at(0, 0), at(180, 0), color=GREY, width=0.7)
     t = np.linspace(0, 180, 181)
     c.path([at(u, v) for u, v in zip(t, lending(t))], color=EMPTY_INK, width=1.8)
-    for u, text, dx, dy, pos in ((0, "hidden: 0.026", 0.25, 0.3, "right"), (67, "zero near 67°", 0.2, 0.32, "right"), (120, "120°: $-$0.050", 0.2, 0.28, "right"), (180, "anti: $-$0.081", -0.3, 0.02, "left")):
+    for u, text, dx, dy, pos in ((0, "hidden: 0.026", 0.25, 0.3, "right"), (67, "zero near 67°", 0.2, 0.32, "right"), (120, "120°: $-$0.050", 0.2, 0.28, "right"), (180, "anti: $-$0.081", 0.0, 0.95, "left")):
         p = at(u, float(lending(u)))
         c.circle(p, 0.085, fill="white", color=EMPTY_INK, width=1.2)
         words(c, p[0] + dx, p[1] + dy, text, pos=pos)

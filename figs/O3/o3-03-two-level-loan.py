@@ -11,8 +11,10 @@ def two_level_loan(c):
     page(c, FULL, 2.5)
     c.arrow((0.55, 0.9), (0.55, 5.9), color="ink", width=0.9)
     words(c, 0.75, 5.8, "energy", pos="right")
-    level(c, 1.6, 3.7, 1.9, under="$\\sigma$ of one C$-$H", colour=FULL_INK)
-    level(c, 9.9, 12.0, 4.7, over="$\\sigma^*$ of the other C$-$H", colour=EMPTY_INK)
+    level(c, 1.6, 3.7, 1.9, colour=FULL_INK)
+    words(c, 2.65, 1.2, "$\\sigma$ of one C$-$H", FULL_INK)
+    level(c, 9.9, 12.0, 4.7, colour=EMPTY_INK)
+    words(c, 10.95, 5.1, "$\\sigma^*$ of the other C$-$H", EMPTY_INK)
     level(c, 5.7, 7.9, 1.35, colour=FULL_INK, width=2.4)
     level(c, 5.7, 7.9, 5.25, colour=EMPTY_INK, width=2.4)
     for a, b in (((3.7, 1.9), (5.7, 1.35)), ((9.9, 4.7), (7.9, 1.35)), ((3.7, 1.9), (5.7, 5.25)), ((9.9, 4.7), (7.9, 5.25))):
