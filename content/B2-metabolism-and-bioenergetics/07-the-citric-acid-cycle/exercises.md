@@ -174,7 +174,7 @@ A line of reactions can start with fuel. A circle needs a helper before the firs
 :::
 
 ::: exercise exr:cit-shortest-road {level=3 kind=context}
-Try to do better than the cell. You have an acetyl group, trays, water and one helper of your choice. Two $\ce{CO2}$ must come out, and the helper must come back.
+Try to do better than the cell. You have an acetyl group, trays, water and one helper of your choice, with C=O groups like those of this chapter and no metal. Two $\ce{CO2}$ must come out, and the helper must come back.
 
 - *(a)* Say why at least one C−C bond must be *made* before two can be broken.
 - *(b)* Your helper has $c$ carbon atoms. After the join two carboxylates must leave as $\ce{CO2}$. What does each of them need beside it?

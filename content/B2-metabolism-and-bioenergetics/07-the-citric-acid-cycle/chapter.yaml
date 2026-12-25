@@ -46,6 +46,7 @@ sources:
   - pdb1cts
   - pdb2cts
   - wikipediaacetylcoa2026
+  - wikipediaacetylcoasynthase2026
   - wikipediaanaplerotic2026
   - wikipediacitratesynthase2026
   - wikipediacitricacidcycle2026
@@ -56,5 +57,6 @@ sources:
   - wikipediaogston2026
   - wikipediathiamine2026
   - wikipediathioester2026
+  - wikipediawoodljungdahl2026
   - wilson2006
   - wolfe1990

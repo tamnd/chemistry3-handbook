@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure b2-07-problem-label-pyruvate from figs/B2/b2-07-problem-label-pyruvate.py, function draw; fig:cit-problem-label -->
-<metadata id="m3-figure">{"name": "b2-07-problem-label-pyruvate", "source": "figs/B2/b2-07-problem-label-pyruvate.py", "function": "draw", "labels": ["fig:cit-problem-label"], "sha256": "11b424df42de46f79e430738c310081d3a0a2ec64d7d5b6d1c93de8a4be5d95b", "kind": "structure", "alt": "The pyruvate ion with a ring around each carbon atom: 1 at the carboxylate, 2 at the C=O, 3 at the CH3. Beside it three chains of three discs, each with one labelled disc: at place 1, at place 2 and at place 3."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-problem-label-pyruvate", "source": "figs/B2/b2-07-problem-label-pyruvate.py", "function": "draw", "labels": ["fig:cit-problem-label"], "sha256": "e71b33c9023231c55cba27b5647469a4e65cd8cf757e42094de4e5017e44e78c", "kind": "structure", "alt": "The pyruvate ion with a ring around each carbon atom: 1 at the carboxylate, 2 at the C=O, 3 at the CH3. Beside it three chains of three discs, each with one labelled disc: at place 1, at place 2 and at place 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,10 +80,10 @@
 <use xlink:href="#glyph-1-0" x="56.564" y="65.449"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-1" x="70.637" y="68.977"/>
+<use xlink:href="#glyph-0-1" x="80.492" y="70.413"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-2" x="115.942" y="60.67"/>
+<use xlink:href="#glyph-0-2" x="117.914" y="78.128"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-3" x="143.509" y="60.557"/>

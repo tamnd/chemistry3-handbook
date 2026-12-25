@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:cit-filling
-1. Pyruvate that takes up a $\ce{CO2}$ makes the store larger, and so does glutamate that becomes 2-oxoglutarate. Citrate that goes out makes it smaller. An acetyl group that is burned leaves it as it is.
+1. A and B make the store larger: pyruvate takes up a $\ce{CO2}$, and glutamate becomes 2-oxoglutarate. C makes it smaller, for citrate goes out. D leaves it as it is, for the two carbon atoms of the acetyl group are burned.
 2. No. Two carbon atoms come in and two leave, so no oxaloacetate is won. (Another, small part of the fat molecule, glycerol, can become glucose. You meet it in Chapter 8.)
 3. Acetyl coenzyme A piles up when oxaloacetate is missing. So it is the signal of the *need*. When there is enough oxaloacetate, the acetyl groups are taken away, and the signal is gone.
 :::
@@ -175,7 +175,7 @@ Ask first what must be true for any circle, and only then what the cell does. Th
 
 *Way and result.*
 
-- *(a)* The one C−C bond of the acetyl group cannot break, for the pair that stays behind has no place. A larger molecule can offer one. So the join comes first.
+- *(a)* The one C−C bond of the acetyl group cannot break, for the pair that stays behind has no place. A larger molecule can offer one. So the join comes first. (The bacteria of @sec:cit-closed-road need no join, for a metal is their place. That is why the task leaves metals out.)
 - *(b)* A C=O as the second atom, or a C=O as the first one together with a helper. In both cases the pair must have a place.
 - *(c)* Eight electrons are four trays with two each. With the join this makes five steps at least, and then each $\ce{CO2}$ must leave in a step that fills a tray.
 - *(d)* Step 1 is the join. Step 2 moves the OH to a place where it can become a C=O. Step 5 uses the thioester to make GTP. Step 7 brings in water, so that a new C=O can be made at the end. Our "at least five" is a count and no plan: nobody has shown here that the chemistry of such a road exists.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure b2-07-summary-circle from figs/B2/b2-07-summary-circle.py, function draw; fig:cit-summary -->
-<metadata id="m3-figure">{"name": "b2-07-summary-circle", "source": "figs/B2/b2-07-summary-circle.py", "function": "draw", "labels": ["fig:cit-summary"], "sha256": "f95172e1e1c58146210fadb74571e68cf196d4e74f0a9255c127e54fcf64ed79", "kind": "mechanism", "alt": "A ring in the middle and five pictures around it. Handle: an acetyl group on the sulfur of coenzyme A. Join: two carbon atoms and four make six. Trays: three round ones and a square one, all full, and GTP. Label: 1000, 1000, 500, 250. Roads: arrows out, and a dashed arrow in. Each picture has the number of its section."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-summary-circle", "source": "figs/B2/b2-07-summary-circle.py", "function": "draw", "labels": ["fig:cit-summary"], "sha256": "9eb7bb6617ce682c5d44cdafa16f72e90eebbccab12851be4fc8408d8819eb1b", "kind": "mechanism", "alt": "A ring in the middle and five pictures around it. Handle: an acetyl group on the sulfur of coenzyme A. Join: two carbon atoms and four make six. Trays: three round ones and a square one, all full, and GTP. Label: 1000, 1000, 500, 250. Roads: arrows out, and a dashed arrow in. Each picture has the number of its section."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -198,7 +198,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 57 -60.07 L 57 -43.46 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 58.82 -60.07 L 73.36 -68.49 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 81.1 -68.49 L 95.64 -60.07 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="2.79" stroke="#a16207" stroke-miterlimit="10" d="M 60.29 -60.95 L 75.77 -69.85 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="2.79" stroke="#a16207" stroke-miterlimit="10" d="M 59.75 -60.61 L 71.72 -67.52 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 269.38 -53.35 C 269.38 -50.17 266.8 -47.6 263.63 -47.6 C 260.45 -47.6 257.87 -50.17 257.87 -53.35 C 257.87 -56.53 260.45 -59.1 263.63 -59.1 C 266.8 -59.1 269.38 -56.53 269.38 -53.35 Z M 269.38 -53.35 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#be123c" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 267.59 -53.35 C 267.59 -51.16 265.82 -49.38 263.63 -49.38 C 261.44 -49.38 259.66 -51.16 259.66 -53.35 C 259.66 -55.54 261.44 -57.32 263.63 -57.32 C 265.82 -57.32 267.59 -55.54 267.59 -53.35 Z M 267.59 -53.35 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 280.72 -53.35 C 280.72 -50.17 278.14 -47.6 274.96 -47.6 C 271.79 -47.6 269.21 -50.17 269.21 -53.35 C 269.21 -56.53 271.79 -59.1 274.96 -59.1 C 278.14 -59.1 280.72 -56.53 280.72 -53.35 Z M 280.72 -53.35 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>

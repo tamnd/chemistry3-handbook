@@ -20,7 +20,7 @@ title: Notes
 
 ## Our numbers
 
-- *The rise of step 8* is computed from −0.17 and −0.32 V. Tables differ by a few hundredths of a volt, and 0.01 V is 1.9 kJ/mol. The 0.07 µmol/L is therefore good to a factor of two or three. It belongs to 1 mmol/L malate and NAD⁺ : NADH = 8, both rounded.
+- *The rise of step 8* is computed from −0.17 and −0.32 V. Tables differ by a few hundredths of a volt, and 0.01 V is 1.9 kJ/mol. This by itself makes a factor of two or three in the 0.07 µmol/L. The number belongs to 1 mmol/L malate, NAD⁺ : NADH = 8 and pH 7. One unit of pH more means ten times as much, and the inner room of a mitochondrion is above pH 7. So take it as "far below 1 mmol/L" and not as a measured value.
 - *The two crystals.* We laid the Cα atoms of 1CTS and 2CTS on each other with a program of our own. All 437 differ by 2.40 Å in the mean, 292 of them by 0.51 Å. The piece from 276 to 378 turned by 18.6 degrees. By "touch" we mean an atom of the same chain within 4 Å of the citrate. The other chain of the pair also has a part in the pocket, and we did not count it. In 2CTS the sulfur atom of coenzyme A lies 10.7 Å away from citrate, so this crystal does not show the two partners at work.
 - *The standard values* belong to 25 °C. We use them for a body at 37 °C, as the whole volume does.
 - *The curves* of @fig:cit-share, @fig:cit-check-label, @fig:cit-empties and @fig:cit-problem-stores are computed for models. The curves of @fig:cit-problem-tap are invented.

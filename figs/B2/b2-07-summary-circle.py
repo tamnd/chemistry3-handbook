@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-summary. Five pictures for the five ideas of the chapter."""
 
-from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, mol, page, polar, road, say, thick, tray
+from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, mol, page, polar, road, say, tray
 
 H = 3.3
 X, Y, R = 6.73, 3.9, 1.5
@@ -25,7 +25,8 @@ def draw(c):
         say(c, x + 0.2, y + (h if y > 1 else 1.75) - 0.32, t, "right", "mutedtext", SMALL)
     # the handle
     d = mol(c, "s-methyl-ethanethioate", 2.4, 6.45, bond=0.75, coa=5)
-    thick(c, d, 2, 4, SULFUR, 2.8)
+    p, q = d.atom(2), d.atom(4)
+    c.segment(tuple(p + 0.05 * (q - p)), tuple(q - 0.3 * (q - p)), color=SULFUR, width=2.8)
     # the join
     y = 6.5
     for k in range(2):
