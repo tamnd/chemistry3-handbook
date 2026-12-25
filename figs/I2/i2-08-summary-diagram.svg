@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure i2-08-summary-diagram from figs/I2/i2-08-summary-diagram.py, function summary_diagram; fig:mlo-summary -->
-<metadata id="m3-figure">{"name": "i2-08-summary-diagram", "source": "figs/I2/i2-08-summary-diagram.py", "function": "summary_diagram", "labels": ["fig:mlo-summary"], "sha256": "7ec31c50f5db742c27b935bfd9eb87ad9801bef7f3942d788995214ddcfc3d77", "kind": "energy-profile", "alt": "A ladder in the middle with six low full levels, t2g and e g star. Left words: twelve electrons of the ligands fill the floor; the d electrons of the metal come on top. Right: a pi donor pushes t2g up and makes the gap small, as fluoride; a pi acceptor pulls t2g down and makes it large, as cyanide and carbon monoxide; the overlap along the bond pushes e g star up by three e sigma."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-summary-diagram", "source": "figs/I2/i2-08-summary-diagram.py", "function": "summary_diagram", "labels": ["fig:mlo-summary"], "sha256": "953a8d3dfff17de1f984c6600f9751b8020fbff2e113dac221870d82fb36e449", "kind": "energy-profile", "alt": "A ladder in the middle with six low full levels, t2g and e g star. Left words: twelve electrons of the ligands fill the floor; the d electrons of the metal come on top. Right: a pi donor pushes t2g up and makes the gap small, as fluoride; a pi acceptor pulls t2g down and makes it large, as cyanide and carbon monoxide; the overlap along the bond pushes e g star up by three e sigma."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

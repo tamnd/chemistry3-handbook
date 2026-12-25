@@ -5,6 +5,22 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # M1 Polymer Chemistry
+- id: repeat-unit
+  term:
+    en: repeat unit
+    vi: mắt xích
+  forms:
+    en: [repeat units]
+  home: M1/01-the-bottle-the-bag-and-the-jacket
+  prerequisites: [molecule, covalent-bond]
+- id: end-group
+  term:
+    en: end group
+    vi: nhóm cuối mạch
+  forms:
+    en: [end groups]
+  home: M1/01-the-bottle-the-bag-and-the-jacket
+  prerequisites: [repeat-unit]
 - id: polymer
   term:
     en: polymer
@@ -21,23 +37,224 @@
     en: [monomers]
   home: M1/02-the-fight-over-giant-molecules
   prerequisites: [molecule]
+- id: limiting-viscosity-number
+  term:
+    en: limiting viscosity number
+    vi: độ nhớt đặc trưng
+  forms:
+    en: [limiting viscosity numbers, intrinsic viscosity]
+  home: M1/02-the-fight-over-giant-molecules
+  prerequisites: [polymer, molar-mass]
+- id: number-average-molar-mass
+  term:
+    en: number-average molar mass
+    vi: khối lượng mol trung bình số
+  forms:
+    en: [number-average molar masses, number average]
+  home: M1/03-counting-chains
+  prerequisites: [polymer, molar-mass, amount-of-substance]
+- id: mass-average-molar-mass
+  term:
+    en: mass-average molar mass
+    vi: khối lượng mol trung bình khối
+  forms:
+    en: [mass-average molar masses, mass average, weight-average molar mass]
+  home: M1/03-counting-chains
+  prerequisites: [number-average-molar-mass]
 - id: dispersity
   term:
     en: dispersity
+    vi: độ đa phân tán
   forms:
     en: [dispersities]
   home: M1/03-counting-chains
   prerequisites: [polymer, molar-mass]
+- id: size-exclusion-chromatography
+  term:
+    en: size-exclusion chromatography
+    vi: sắc kí loại trừ theo kích thước
+  forms:
+    en: [gel permeation chromatography]
+  home: M1/03-counting-chains
+  prerequisites: [chromatography, number-average-molar-mass]
 - id: step-growth-polymerization
   term:
     en: step-growth polymerization
+    vi: sự polymer hoá từng bước
   home: M1/04-joining-by-steps
   prerequisites: [polymer, monomer]
+- id: carothers-equation
+  term:
+    en: Carothers equation
+    vi: phương trình Carothers
+  forms:
+    en: [equation of Carothers]
+  home: M1/04-joining-by-steps
+  prerequisites: [step-growth-polymerization, number-average-molar-mass]
+- id: flory-distribution
+  term:
+    en: Flory distribution
+    vi: phân bố Flory
+  forms:
+    en: [Flory distributions, distribution of Flory]
+  home: M1/05-the-flory-distribution
+  prerequisites: [carothers-equation, dispersity]
+- id: functionality
+  term:
+    en: functionality
+    vi: độ chức
+  forms:
+    en: [functionalities]
+  home: M1/06-networks-and-gels
+  prerequisites: [monomer, functional-group]
+- id: polymer-network
+  term:
+    en: polymer network
+    vi: mạng lưới polymer
+  forms:
+    en: [polymer networks]
+  home: M1/06-networks-and-gels
+  prerequisites: [polymer, functionality]
+- id: gel-point
+  term:
+    en: gel point
+    vi: điểm gel
+  forms:
+    en: [gel points]
+  home: M1/06-networks-and-gels
+  prerequisites: [polymer-network, flory-distribution]
 - id: chain-growth-polymerization
   term:
     en: chain-growth polymerization
+    vi: sự polymer hoá dây chuyền
   home: M1/07-joining-by-chains
   prerequisites: [polymer, monomer]
+- id: radical-initiator
+  term:
+    en: radical initiator
+    vi: chất khơi mào gốc tự do
+  forms:
+    en: [radical initiators]
+  home: M1/07-joining-by-chains
+  prerequisites: [radical, chain-reaction]
+- id: chain-transfer
+  term:
+    en: chain transfer
+    vi: sự chuyển mạch
+  forms:
+    en: [chain transfers]
+  home: M1/07-joining-by-chains
+  prerequisites: [chain-growth-polymerization, radical]
+- id: ceiling-temperature
+  term:
+    en: ceiling temperature
+    vi: nhiệt độ trần
+  forms:
+    en: [ceiling temperatures]
+  home: M1/08-heat-and-the-ceiling
+  prerequisites: [chain-growth-polymerization, gibbs-energy, entropy]
+- id: depolymerization
+  term:
+    en: depolymerization
+    vi: sự giải trùng hợp
+  home: M1/08-heat-and-the-ceiling
+  prerequisites: [polymer, ceiling-temperature]
+- id: copolymer
+  term:
+    en: copolymer
+    vi: copolymer
+  forms:
+    en: [copolymers]
+  home: M1/09-two-monomers-at-once
+  prerequisites: [polymer, monomer]
+- id: reactivity-ratio
+  term:
+    en: reactivity ratio
+    vi: tỉ số hoạt tính
+  forms:
+    en: [reactivity ratios]
+  home: M1/09-two-monomers-at-once
+  prerequisites: [copolymer, chain-growth-polymerization, rate-law]
+- id: living-polymerization
+  term:
+    en: living polymerization
+    vi: sự polymer hoá sống
+  forms:
+    en: [living polymerizations]
+  home: M1/10-control
+  prerequisites: [chain-growth-polymerization, dispersity]
+- id: dormant-chain
+  term:
+    en: dormant chain
+    vi: mạch ngủ
+  forms:
+    en: [dormant chains]
+  home: M1/10-control
+  prerequisites: [living-polymerization, radical]
+- id: block-copolymer
+  term:
+    en: block copolymer
+    vi: copolymer khối
+  forms:
+    en: [block copolymers]
+  home: M1/10-control
+  prerequisites: [copolymer, living-polymerization]
+- id: tacticity
+  term:
+    en: tacticity
+    vi: độ điều hoà lập thể
+  forms:
+    en: [tacticities]
+  home: M1/11-metals-that-knit
+  prerequisites: [polymer, stereocentre]
+- id: coordination-polymerization
+  term:
+    en: coordination polymerization
+    vi: sự polymer hoá phối trí
+  forms:
+    en: [coordination polymerizations]
+  home: M1/11-metals-that-knit
+  prerequisites: [chain-growth-polymerization, tacticity, catalyst]
+- id: ring-opening-polymerization
+  term:
+    en: ring-opening polymerization
+    vi: sự polymer hoá mở vòng
+  forms:
+    en: [ring-opening polymerizations]
+  home: M1/12-rings-that-open
+  prerequisites: [chain-growth-polymerization, ring-strain, ceiling-temperature]
+- id: semicrystalline-polymer
+  term:
+    en: semicrystalline polymer
+    vi: polymer bán tinh thể
+  forms:
+    en: [semicrystalline polymers]
+  home: M1/13-hard-soft-and-stretchy
+  prerequisites: [polymer, tacticity]
+- id: elastomer
+  term:
+    en: elastomer
+    vi: chất đàn hồi
+  forms:
+    en: [elastomers]
+  home: M1/13-hard-soft-and-stretchy
+  prerequisites: [polymer-network]
+- id: plasticizer
+  term:
+    en: plasticizer
+    vi: chất hoá dẻo
+  forms:
+    en: [plasticizers]
+  home: M1/14-the-life-of-a-plastic
+  prerequisites: [polymer, dispersion-force]
+- id: chain-scission
+  term:
+    en: chain scission
+    vi: sự cắt mạch
+  forms:
+    en: [chain scissions]
+  home: M1/14-the-life-of-a-plastic
+  prerequisites: [polymer, number-average-molar-mass]
 
 # M2 Solid State Chemistry
 - id: unit-cell

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure i2-05-what-the-glass-takes from figs/I2/i2-05-what-the-glass-takes.py, function what_the_glass_takes; fig:hue-sheet-glass -->
-<metadata id="m3-figure">{"name": "i2-05-what-the-glass-takes", "source": "figs/I2/i2-05-what-the-glass-takes.py", "function": "what_the_glass_takes", "labels": ["fig:hue-sheet-glass"], "sha256": "3c1b99c955a6a6d1bfd68100a735185cb18508c8376ecf168df8173fece0ca62", "kind": "drawing", "alt": "An empty table. The rows are the red, the green, the blue and the white square. The columns: my guess; beside the glass; through the glass, bright or dark; so the water takes. All fields are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-what-the-glass-takes", "source": "figs/I2/i2-05-what-the-glass-takes.py", "function": "what_the_glass_takes", "labels": ["fig:hue-sheet-glass"], "sha256": "53b8a5c877a1c64564fc87e5bbb0a9dfd203d820ecf6a0ce509bc7f237460ef9", "kind": "drawing", "alt": "An empty table. The rows are the red, the green, the blue and the white square. The columns: my guess; beside the glass; through the glass, bright or dark; so the water takes. All fields are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.92pt" height="180.07pt" viewBox="0 0 375.92 180.07">
 <!-- figure i2-08-z2-and-six-ligands from figs/I2/i2-08-z2-and-six-ligands.py, function z2_and_six_ligands; fig:mlo-z2 -->
-<metadata id="m3-figure">{"name": "i2-08-z2-and-six-ligands", "source": "figs/I2/i2-08-z2-and-six-ligands.py", "function": "z2_and_six_ligands", "labels": ["fig:mlo-z2"], "sha256": "05583cd05d244003c49d703d5510a26bde366f6f748b059a2cc4bef38738da51", "kind": "orbital", "alt": "Left the cloud z squared: plus lobes up and down and a minus ring. Right the same cloud with six round ligand clouds. Those above and below are plus and large, the four on the ring are minus and half as strong. Words: weights 2, 2, and minus 1 four times."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-z2-and-six-ligands", "source": "figs/I2/i2-08-z2-and-six-ligands.py", "function": "z2_and_six_ligands", "labels": ["fig:mlo-z2"], "sha256": "21cbbae36f530aac4378dc72a447a0a9202b35a6abede3e2ce0e31c9e40f7e63", "kind": "orbital", "alt": "Left the cloud z squared: plus lobes up and down and a minus ring. Right the same cloud with six round ligand clouds. Those above and below are plus and large, the four on the ring are minus and half as strong. Words: weights 2, 2, and minus 1 four times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
