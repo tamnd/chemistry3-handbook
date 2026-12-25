@@ -61,5 +61,5 @@ Some pages tell what happens in a laboratory or in a course, with an infrared ma
 
 - **The lamp** goes off, and the box and its film go where no child can reach them.
 - **The leaf** goes to the food waste, and nobody eats it.
-- **The glass** goes back to the kitchen if it rang clearly to the end. If it has broken, an adult with shoes and thick gloves picks up the pieces, wraps them in paper and puts them into the household waste.
+- **The glass** goes back to the kitchen if it rang to the end without a rattle. If it has broken, an adult with shoes and thick gloves picks up the pieces, wraps them in paper and puts them into the household waste.
 - **Dice, coins and cards** are counted and put away.
