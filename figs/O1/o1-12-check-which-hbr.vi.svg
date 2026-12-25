@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-12-check-which-hbr from figs/O1/o1-12-check-which-hbr.py, function check_which_hbr; fig:rad-check-hbr -->
-<metadata id="m3-figure">{"name": "o1-12-check-which-hbr", "source": "figs/O1/o1-12-check-which-hbr.py", "function": "check_which_hbr", "labels": ["fig:rad-check-hbr"], "sha256": "fe8a22f8887c4a5b6efaf21fbef9a2b377c838591d41659b9989a66fa657b258", "kind": "drawing", "sidecar": "75642ba189576dc5e419879f609a57ca3e4fe59f3abc794f419373e432ebb3bd", "alt": "Four cases. A: 2-methylpropene and HBr, no radicals. B: 2-methylpropene and HBr with a peroxide. C: but-2-ene and HBr with a peroxide. D: propene and HCl with a peroxide."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-check-which-hbr", "source": "figs/O1/o1-12-check-which-hbr.py", "function": "check_which_hbr", "labels": ["fig:rad-check-hbr"], "sha256": "120d313c4a26f013c161e37487631a2be30f175c6f02085dab40bdd23728939a", "kind": "drawing", "sidecar": "75642ba189576dc5e419879f609a57ca3e4fe59f3abc794f419373e432ebb3bd", "alt": "Four cases. A: 2-methylpropene and HBr, no radicals. B: 2-methylpropene and HBr with a peroxide. C: but-2-ene and HBr with a peroxide. D: propene and HCl with a peroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -792,13 +792,13 @@
     vi: giao thoa kế
   forms:
     en: [interferometers]
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/01-two-mirrors
   prerequisites: [interferogram]
 - id: raman-scattering
   term:
     en: Raman scattering
     vi: sự tán xạ Raman
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/04-light-that-changed
   prerequisites: [infrared-spectrum, photon]
 - id: eluent
   term:
@@ -806,7 +806,7 @@
     vi: dung môi rửa giải
   forms:
     en: [eluents]
-  home: A3/08-paper-and-thin-layers
+  home: A3/08-paper-and-thin-layers/01-go-and-stop
   prerequisites: [mobile-phase]
 - id: gas-chromatography
   term:

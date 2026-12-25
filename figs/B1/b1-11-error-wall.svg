@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-11-error-wall from figs/B1/b1-11-error-wall.py, function f; fig:lip-error -->
-<metadata id="m3-figure">{"name": "b1-11-error-wall", "source": "figs/B1/b1-11-error-wall.py", "function": "f", "labels": ["fig:lip-error"], "sha256": "032e57aba793af2ad604240fc49fd8a35df58ed080ffef6d2e60163a375a0cdf", "kind": "drawing", "alt": "Two rows with two pictures each. Upper row, marked wrong: a brick wall with a hole, and later the same wall with the same hole. Lower row, marked right: a sheet of lipids with a gap and red marks at its edges, with arrows that point into the gap, and a moment later the same sheet closed."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-error-wall", "source": "figs/B1/b1-11-error-wall.py", "function": "f", "labels": ["fig:lip-error"], "sha256": "b75d01c5e6d2f313acc8341eb463cde0ddb39ce6c82653514c0f9afd15e43aed", "kind": "drawing", "alt": "Two rows with two pictures each. Upper row, marked wrong: a brick wall with a hole, and later the same wall with the same hole. Lower row, marked right: a sheet of lipids with a gap and red marks at its edges, with arrows that point into the gap, and a moment later the same sheet closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
