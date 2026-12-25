@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-03-clay-two-hands from figs/I2/i2-03-clay-two-hands.py, function clay_two_hands; fig:cis-clay-hands -->
-<metadata id="m3-figure">{"name": "i2-03-clay-two-hands", "source": "figs/I2/i2-03-clay-two-hands.py", "function": "clay_two_hands", "labels": ["fig:cis-clay-hands"], "sha256": "1d5aadc6762ccbf50cde0e6bd22d1d73f6a9a4fe25fb6f7f9ff7b438d821695b", "kind": "molecule-3d", "alt": "Two models with a large ball, three strong arms near and three pale arms far. In the left model, lambda, the wires go from near to far against the clock. In the right one, delta, they go with the clock."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-clay-two-hands", "source": "figs/I2/i2-03-clay-two-hands.py", "function": "clay_two_hands", "labels": ["fig:cis-clay-hands"], "sha256": "4210b1a0a312dc4871bfe0c3d4db5f79d836ac6529acfaffb15887b273742483", "kind": "molecule-3d", "alt": "Two models with a large ball, three strong arms near and three pale arms far. In the left model, lambda, the wires go from near to far against the clock. In the right one, delta, they go with the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

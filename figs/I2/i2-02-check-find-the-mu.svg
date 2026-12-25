@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure i2-02-check-find-the-mu from figs/I2/i2-02-check-find-the-mu.py, function check_find_the_mu; fig:lig-check-mu -->
-<metadata id="m3-figure">{"name": "i2-02-check-find-the-mu", "source": "figs/I2/i2-02-check-find-the-mu.py", "function": "check_find_the_mu", "labels": ["fig:lig-check-mu"], "sha256": "b72eb3fa47a1ebf5bd17d372d5b30dfdfecbab06e9d4c3f88a7e4774989241af", "kind": "structure", "alt": "Drawing 1: two metals M joined through the oxygen of one hydroxide. Drawing 2: two metals M apart from each other, each with an oxalate of its own that holds with two oxygen atoms. Drawing 3: two metals M with a pyrazine ring between them, one nitrogen on each metal."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-check-find-the-mu", "source": "figs/I2/i2-02-check-find-the-mu.py", "function": "check_find_the_mu", "labels": ["fig:lig-check-mu"], "sha256": "44ca6088173d1d809190f583e8d7c4e5351496080884c7e14b23075999d45080", "kind": "structure", "alt": "Drawing 1: two metals M joined through the oxygen of one hydroxide. Drawing 2: two metals M apart from each other, each with an oxalate of its own that holds with two oxygen atoms. Drawing 3: two metals M with a pyrazine ring between them, one nitrogen on each metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

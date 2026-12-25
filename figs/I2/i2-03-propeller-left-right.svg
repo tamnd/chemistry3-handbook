@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-03-propeller-left-right from figs/I2/i2-03-propeller-left-right.py, function propeller_left_right; fig:cis-propeller -->
-<metadata id="m3-figure">{"name": "i2-03-propeller-left-right", "source": "figs/I2/i2-03-propeller-left-right.py", "function": "propeller_left_right", "labels": ["fig:cis-propeller"], "sha256": "5bffba0a4ea1388c5bd51a0583184db2c4650e5603297d9849910b8fed845c95", "kind": "molecule-3d", "alt": "Two drawings of a cobalt ion with three en, seen along the axis of the propeller. In the left one, with the letter lambda, each blade goes against the clock from its near nitrogen to its far one. The right one, with the letter delta, is its mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-propeller-left-right", "source": "figs/I2/i2-03-propeller-left-right.py", "function": "propeller_left_right", "labels": ["fig:cis-propeller"], "sha256": "12fc412f6c375a903391f451ee3e1c593d9ad246efeea0b3169a3daf2d97c6ec", "kind": "molecule-3d", "alt": "Two drawings of a cobalt ion with three en, seen along the axis of the propeller. In the left one, with the letter lambda, each blade goes against the clock from its near nitrogen to its far one. The right one, with the letter delta, is its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

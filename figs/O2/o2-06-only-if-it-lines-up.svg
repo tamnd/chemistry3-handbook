@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-06-only-if-it-lines-up from figs/O2/o2-06-only-if-it-lines-up.py, function lines; fig:alp-lines-up -->
-<metadata id="m3-figure">{"name": "o2-06-only-if-it-lines-up", "source": "figs/O2/o2-06-only-if-it-lines-up.py", "function": "lines", "labels": ["fig:alp-lines-up"], "sha256": "fed2633e92f3a6ae1329faa48230c99839a6ac9e643ec8cc75557499cf23e873", "kind": "orbital", "alt": "Two views along the bond from the alpha carbon to C=O. The plane of C=O is a dashed line, with O at the right. The two lobes of the pi cloud stand above and below it. Left, the C-H bond stands up, its lobe lies over the upper lobe of the pi cloud, and a green hook marks it. Right, the C-H bond lies in the plane, far from both lobes, and a red cross marks it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-only-if-it-lines-up", "source": "figs/O2/o2-06-only-if-it-lines-up.py", "function": "lines", "labels": ["fig:alp-lines-up"], "sha256": "3f8fb81d25eed9aa8f38b8351c2f43aca70658840f6e92769da6fffb476b5eb5", "kind": "orbital", "alt": "Two views along the bond from the alpha carbon to C=O. The plane of C=O is a dashed line, with O at the right. The two lobes of the pi cloud stand above and below it. Left, the C-H bond stands up, its lobe lies over the upper lobe of the pi cloud, and a green hook marks it. Right, the C-H bond lies in the plane, far from both lobes, and a red cross marks it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

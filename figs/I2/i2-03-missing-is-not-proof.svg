@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-03-missing-is-not-proof from figs/I2/i2-03-missing-is-not-proof.py, function missing_is_not_proof; fig:cis-missing -->
-<metadata id="m3-figure">{"name": "i2-03-missing-is-not-proof", "source": "figs/I2/i2-03-missing-is-not-proof.py", "function": "missing_is_not_proof", "labels": ["fig:cis-missing"], "sha256": "63fd8b05cca704252d5bca0adfcb6c223b5bbf8fc0f2c66a39c549013481fd3d", "kind": "drawing", "alt": "A shelf with a green bottle, a violet bottle and an empty place. The person on the left says: there is no third form, so the hexagon is wrong. The person on the right says: there is a third form, and you have not made it yet."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-missing-is-not-proof", "source": "figs/I2/i2-03-missing-is-not-proof.py", "function": "missing_is_not_proof", "labels": ["fig:cis-missing"], "sha256": "3c91de53d068f63a2f313a5dceef509a81c3ccdbbd7a1b7e7c48231ced1e98ba", "kind": "drawing", "alt": "A shelf with a green bottle, a violet bottle and an empty place. The person on the left says: there is no third form, so the hexagon is wrong. The person on the right says: there is a third form, and you have not made it yet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

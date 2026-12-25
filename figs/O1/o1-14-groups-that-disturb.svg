@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o1-14-groups-that-disturb from figs/O1/o1-14-groups-that-disturb.py, function disturb; fig:map-disturb -->
-<metadata id="m3-figure">{"name": "o1-14-groups-that-disturb", "source": "figs/O1/o1-14-groups-that-disturb.py", "function": "disturb", "labels": ["fig:map-disturb"], "sha256": "be28c8524dae730ad9cc3e1c589640b6c936287c977e87e0984a35c98d6865a5", "kind": "mechanism", "alt": "Two rows. Above, the plan: a red arrow goes from the pair of the propynide ion over the whole chain of 3-bromopropan-1-ol to the carbon atom with bromine, and it has a cross. The same drawing shows what happens: the pair takes the hydrogen atom of the OH group, and the pair of the O-H line stays with oxygen. Below, the result: propyne and the alkoxide ion, with bromine still in its place."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-groups-that-disturb", "source": "figs/O1/o1-14-groups-that-disturb.py", "function": "disturb", "labels": ["fig:map-disturb"], "sha256": "41cc7d7c7a03f68fef0b5f0fe3e06e24e53a2ab03883d1b4d1ee451f9bda6099", "kind": "mechanism", "alt": "Two rows. Above, the plan: a red arrow goes from the pair of the propynide ion over the whole chain of 3-bromopropan-1-ol to the carbon atom with bromine, and it has a cross. The same drawing shows what happens: the pair takes the hydrogen atom of the OH group, and the pair of the O-H line stays with oxygen. Below, the result: propyne and the alkoxide ion, with bromine still in its place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

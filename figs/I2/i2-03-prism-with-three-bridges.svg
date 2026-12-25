@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-03-prism-with-three-bridges from figs/I2/i2-03-prism-with-three-bridges.py, function prism_with_three_bridges; fig:cis-prism-bridges -->
-<metadata id="m3-figure">{"name": "i2-03-prism-with-three-bridges", "source": "figs/I2/i2-03-prism-with-three-bridges.py", "function": "prism_with_three_bridges", "labels": ["fig:cis-prism-bridges"], "sha256": "9997378a4b3e132377918a2fb6c58427636720b06defc026ec415435942a7c69", "kind": "structure", "alt": "Two prisms with a cobalt in the middle and three blades. In the left one each blade joins a corner to the corner below it, and a flat plane cuts the prism halfway up. In the right one one blade is upright and the two others lie on the two triangles, and an upright plane goes through the upright blade. Each plane is a mirror of its drawing."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-prism-with-three-bridges", "source": "figs/I2/i2-03-prism-with-three-bridges.py", "function": "prism_with_three_bridges", "labels": ["fig:cis-prism-bridges"], "sha256": "608768394992d4358bf57e93dffdfdae9307ddd1d343ef7afc484c00b5e09698", "kind": "structure", "alt": "Two prisms with a cobalt in the middle and three blades. In the left one each blade joins a corner to the corner below it, and a flat plane cuts the prism halfway up. In the right one one blade is upright and the two others lie on the two triangles, and an upright plane goes through the upright blade. Each plane is a mirror of its drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

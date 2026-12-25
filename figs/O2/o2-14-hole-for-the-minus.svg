@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-14-hole-for-the-minus from figs/O2/o2-14-hole-for-the-minus.py, function two_holes; fig:ser-hole -->
-<metadata id="m3-figure">{"name": "o2-14-hole-for-the-minus", "source": "figs/O2/o2-14-hole-for-the-minus.py", "function": "two_holes", "labels": ["fig:ser-hole"], "sha256": "f2ad280b446c639f929148e686c53ffe843e21638467d1ca40560b024b455c34", "kind": "drawing", "alt": "Two pictures. In both a violet wall with a hollow stands over an oxygen atom, and the N-H groups of the units 193 and 195 point at it with dashed lines. Left: the oxygen atom of a flat C=O group, held by two thin lines. Right: the middle with four single bonds and O minus, held by two thick lines."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-hole-for-the-minus", "source": "figs/O2/o2-14-hole-for-the-minus.py", "function": "two_holes", "labels": ["fig:ser-hole"], "sha256": "b171a0f1261efb1106d2d7da000f4a0ee1465f3b268213992b9192b8f0bc03e6", "kind": "drawing", "alt": "Two pictures. In both a violet wall with a hollow stands over an oxygen atom, and the N-H groups of the units 193 and 195 point at it with dashed lines. Left: the oxygen atom of a flat C=O group, held by two thin lines. Right: the middle with four single bonds and O minus, held by two thick lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

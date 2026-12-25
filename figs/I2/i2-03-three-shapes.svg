@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure i2-03-three-shapes from figs/I2/i2-03-three-shapes.py, function three_shapes; fig:cis-three-shapes -->
-<metadata id="m3-figure">{"name": "i2-03-three-shapes", "source": "figs/I2/i2-03-three-shapes.py", "function": "three_shapes", "labels": ["fig:cis-three-shapes"], "sha256": "d42f26b1fee0f7f465bf4bb5e90998922d75302823b4c708abda7de368126597", "kind": "three-views", "alt": "Three columns: a flat hexagon, a prism and an octahedron. Above, each shape is seen from the side with a metal in the middle and places numbered 1 to 6. Below, each is seen from above. In the prism 1 lies over 4, 2 over 5 and 3 over 6. In the octahedron 1 lies over the metal and 2 under it."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-three-shapes", "source": "figs/I2/i2-03-three-shapes.py", "function": "three_shapes", "labels": ["fig:cis-three-shapes"], "sha256": "37e8b73c006302efc1efdf80c116d9be7e71dd1c6332cb60efc65fcf22302405", "kind": "three-views", "alt": "Three columns: a flat hexagon, a prism and an octahedron. Above, each shape is seen from the side with a metal in the middle and places numbered 1 to 6. Below, each is seen from above. In the prism 1 lies over 4, 2 over 5 and 3 over 6. In the octahedron 1 lies over the metal and 2 under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

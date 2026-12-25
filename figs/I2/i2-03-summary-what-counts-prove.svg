@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure i2-03-summary-what-counts-prove from figs/I2/i2-03-summary-what-counts-prove.py, function summary_what_counts_prove; fig:cis-summary -->
-<metadata id="m3-figure">{"name": "i2-03-summary-what-counts-prove", "source": "figs/I2/i2-03-summary-what-counts-prove.py", "function": "summary_what_counts_prove", "labels": ["fig:cis-summary"], "sha256": "1fe663b68d1409802dc62cd6ebed6625108dfd24a18207fdec107c05f15ed033", "kind": "drawing", "alt": "A table. Two forms of four and two, and never a third: hexagon and prism unlikely, octahedron fits. Two hands with three en: hexagon and prism ruled out, octahedron fits. Two hands without any carbon: again hexagon and prism ruled out, octahedron fits."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-summary-what-counts-prove", "source": "figs/I2/i2-03-summary-what-counts-prove.py", "function": "summary_what_counts_prove", "labels": ["fig:cis-summary"], "sha256": "ca159cc401c0ec92ebd4e9a92598ba45b7b6d4fd1d7e609ebc3cb6e16e431e2c", "kind": "drawing", "alt": "A table. Two forms of four and two, and never a third: hexagon and prism unlikely, octahedron fits. Two hands with three en: hexagon and prism ruled out, octahedron fits. Two hands without any carbon: again hexagon and prism ruled out, octahedron fits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

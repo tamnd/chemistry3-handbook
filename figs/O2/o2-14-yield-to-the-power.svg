@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o2-14-yield-to-the-power from figs/O2/o2-14-yield-to-the-power.py, function power; fig:ser-yield -->
-<metadata id="m3-figure">{"name": "o2-14-yield-to-the-power", "source": "figs/O2/o2-14-yield-to-the-power.py", "function": "power", "labels": ["fig:ser-yield"], "sha256": "c811ce8af6aea665ac055220704e9cbc2750236f43844fa184559ee450ee760b", "kind": "graph", "alt": "A graph with the number of steps from 0 to 100 on the lower axis and the share of good chains from 0 to 100 percent on the left axis. Four curves fall from 100 percent. With 99.5 percent for each step 78 percent are left after 50 steps, with 99 percent 61, with 95 percent 8, and with 90 percent half a percent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-yield-to-the-power", "source": "figs/O2/o2-14-yield-to-the-power.py", "function": "power", "labels": ["fig:ser-yield"], "sha256": "7aa32668fe361d1741032265c019c974bbfc952d5ebd1e16d50c5aac1d3e95c6", "kind": "graph", "alt": "A graph with the number of steps from 0 to 100 on the lower axis and the share of good chains from 0 to 100 percent on the left axis. Four curves fall from 100 percent. With 99.5 percent for each step 78 percent are left after 50 steps, with 99 percent 61, with 95 percent 8, and with 90 percent half a percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

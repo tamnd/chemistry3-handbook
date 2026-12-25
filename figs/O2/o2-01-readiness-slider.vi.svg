@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.14pt" height="154.87pt" viewBox="0 0 370.14 154.87">
 <!-- figure o2-01-readiness-slider from figs/O2/o2-01-readiness-slider.py, function slider; fig:mov-slider -->
-<metadata id="m3-figure">{"name": "o2-01-readiness-slider", "source": "figs/O2/o2-01-readiness-slider.py", "function": "slider", "labels": ["fig:mov-slider"], "sha256": "6cf6c83dfda99fa197951302dc5a7b536d4912537ffc154aae47ff307d7693d3", "kind": "mechanism", "sidecar": "f9ca0fdf2cb78ffbe4de6a829f49ee3d980e775f54551cdae7ee7427776ca0b1", "alt": "Three groups C=O, each with three bars from 0 to 3. With two H atoms all bars are zero. With two CH3 groups crowd is 2, push is 1 and pull is 0. With CH3 and NH2 crowd is 2, push is 2.5 and pull is 1."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-readiness-slider", "source": "figs/O2/o2-01-readiness-slider.py", "function": "slider", "labels": ["fig:mov-slider"], "sha256": "2abb942727cfab3f667baf547838b86d2d62f29bc173730e16b57c527ec9092f", "kind": "mechanism", "sidecar": "f9ca0fdf2cb78ffbe4de6a829f49ee3d980e775f54551cdae7ee7427776ca0b1", "alt": "Three groups C=O, each with three bars from 0 to 3. With two H atoms all bars are zero. With two CH3 groups crowd is 2, push is 1 and pull is 0. With CH3 and NH2 crowd is 2, push is 2.5 and pull is 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

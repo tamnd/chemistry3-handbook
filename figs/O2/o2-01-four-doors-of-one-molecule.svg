@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.98pt" height="183.67pt" viewBox="0 0 337.98 183.67">
 <!-- figure o2-01-four-doors-of-one-molecule from figs/O2/o2-01-four-doors-of-one-molecule.py, function doors; fig:mov-doors -->
-<metadata id="m3-figure">{"name": "o2-01-four-doors-of-one-molecule", "source": "figs/O2/o2-01-four-doors-of-one-molecule.py", "function": "doors", "labels": ["fig:mov-doors"], "sha256": "8408071323bbb4b3f1c0eee93d336070f01144b514561e2d7e4af666006de200", "kind": "mechanism", "alt": "Methyl acetate with all atoms of the CH3 group at C=O. Four coloured squares stand round it, each with a line to its atom. A at the carbon atom of C=O: a pair comes to this carbon, and the pi pair goes to O. L at the OCH3 group: this group goes and takes a pair with it. H at an H atom beside C=O: a base takes this H and leaves its pair. E at the alpha carbon atom: the pair that is left here attacks another C=O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-four-doors-of-one-molecule", "source": "figs/O2/o2-01-four-doors-of-one-molecule.py", "function": "doors", "labels": ["fig:mov-doors"], "sha256": "fb38ac43e297d72fe61bf82ba83ee0b6e76fe329e8817df73c60224f9bf172ba", "kind": "mechanism", "alt": "Methyl acetate with all atoms of the CH3 group at C=O. Four coloured squares stand round it, each with a line to its atom. A at the carbon atom of C=O: a pair comes to this carbon, and the pi pair goes to O. L at the OCH3 group: this group goes and takes a pair with it. H at an H atom beside C=O: a base takes this H and leaves its pair. E at the alpha carbon atom: the pair that is left here attacks another C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

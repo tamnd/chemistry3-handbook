@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-03-problem-count-a-square from figs/I2/i2-03-problem-count-a-square.py, function problem_count_a_square; fig:cis-problem-square -->
-<metadata id="m3-figure">{"name": "i2-03-problem-count-a-square", "source": "figs/I2/i2-03-problem-count-a-square.py", "function": "problem_count_a_square", "labels": ["fig:cis-problem-square"], "sha256": "99c36afa3ec076c9f1643f3cf58acf889680b11c8cfaffc97135c59c6cb99278", "kind": "structure", "alt": "On the left a metal with four different ligands A, B, C and D at the corners of a flat square, A across from C. On the right the same four ligands at the corners of a tetrahedron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-problem-count-a-square", "source": "figs/I2/i2-03-problem-count-a-square.py", "function": "problem_count_a_square", "labels": ["fig:cis-problem-square"], "sha256": "4d28e62adbcfa636ddc13849e8878e5d003bdf6fce5c7f3f10a2d788e3644936", "kind": "structure", "alt": "On the left a metal with four different ligands A, B, C and D at the corners of a flat square, A across from C. On the right the same four ligands at the corners of a tetrahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

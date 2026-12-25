@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure i2-03-problem-three-drawings from figs/I2/i2-03-problem-three-drawings.py, function problem_three_drawings; fig:cis-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-03-problem-three-drawings", "source": "figs/I2/i2-03-problem-three-drawings.py", "function": "problem_three_drawings", "labels": ["fig:cis-three-drawings"], "sha256": "e88deb3852ff10cf6b5a37d27fe61426b490e8ae01a78b294b16fc4df74837f4", "kind": "drawing", "text": "ticks", "alt": "Three drawings of a cobalt with six nitrogen atoms and three bows. J is a flat star. K is a straight prism with a bow along each upright edge. L is an octahedron, and its bows join three pairs of neighbours like the blades of a propeller."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-problem-three-drawings", "source": "figs/I2/i2-03-problem-three-drawings.py", "function": "problem_three_drawings", "labels": ["fig:cis-three-drawings"], "sha256": "488827a5e9728cc3d27017943aaa6206c87c6fd3ef23a74e138f83dda048586c", "kind": "drawing", "text": "ticks", "alt": "Three drawings of a cobalt with six nitrogen atoms and three bows. J is a flat star. K is a straight prism with a bow along each upright edge. L is an octahedron, and its bows join three pairs of neighbours like the blades of a propeller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

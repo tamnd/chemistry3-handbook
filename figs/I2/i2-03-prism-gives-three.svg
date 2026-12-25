@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-03-prism-gives-three from figs/I2/i2-03-prism-gives-three.py, function prism_gives_three; fig:cis-prism-three -->
-<metadata id="m3-figure">{"name": "i2-03-prism-gives-three", "source": "figs/I2/i2-03-prism-gives-three.py", "function": "prism_gives_three", "labels": ["fig:cis-prism-three"], "sha256": "861b480660dceba739791d23b31640c73af7c495a98a46ed4c44fbfa04352871", "kind": "structure", "alt": "Four prisms with a metal in the middle, four A and two B. The B are on one triangle, 6 pairs; on one upright edge, 3 pairs; at the ends of a slanted line, 3 pairs; and at the ends of the line that slants the other way, 3 pairs. A broken line between the last two says mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-prism-gives-three", "source": "figs/I2/i2-03-prism-gives-three.py", "function": "prism_gives_three", "labels": ["fig:cis-prism-three"], "sha256": "1dbcf52f2cc0605a1d575f692efc887a5cc4974addf7b0598ef37a8f8e04b677", "kind": "structure", "alt": "Four prisms with a metal in the middle, four A and two B. The B are on one triangle, 6 pairs; on one upright edge, 3 pairs; at the ends of a slanted line, 3 pairs; and at the ends of the line that slants the other way, 3 pairs. A broken line between the last two says mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

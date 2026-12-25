@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o2-06-keto-enol-in-base from figs/O2/o2-06-keto-enol-in-base.py, function way; fig:alp-in-base -->
-<metadata id="m3-figure">{"name": "o2-06-keto-enol-in-base", "source": "figs/O2/o2-06-keto-enol-in-base.py", "function": "way", "labels": ["fig:alp-in-base"], "sha256": "97dfcd93ff3f416d06d8e3f5ba00df2866ab8ef9e5fb4182493833ce5d0c7d4c", "kind": "mechanism", "alt": "Ethanal becomes its enol in two steps with a base. First hydroxide takes a proton from the alpha carbon, the pair moves in to C=C, and the pi pair goes to oxygen: the enolate with a minus. Then the oxygen atom takes a proton from water. OH- is back at the end. No drawing has a plus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-keto-enol-in-base", "source": "figs/O2/o2-06-keto-enol-in-base.py", "function": "way", "labels": ["fig:alp-in-base"], "sha256": "351216995f506d1067b8d120f8f452aa836968316f0dbe42110755e9b207bd72", "kind": "mechanism", "alt": "Ethanal becomes its enol in two steps with a base. First hydroxide takes a proton from the alpha carbon, the pair moves in to C=C, and the pi pair goes to oxygen: the enolate with a minus. Then the oxygen atom takes a proton from water. OH- is back at the end. No drawing has a plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

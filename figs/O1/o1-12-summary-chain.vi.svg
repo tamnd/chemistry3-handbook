@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-12-summary-chain from figs/O1/o1-12-summary-chain.py, function summary_chain; fig:rad-summary -->
-<metadata id="m3-figure">{"name": "o1-12-summary-chain", "source": "figs/O1/o1-12-summary-chain.py", "function": "summary_chain", "labels": ["fig:rad-summary"], "sha256": "10b2e5538dc63c1ca1ea2335487b23960f3c3a12e0df2ffc20d32d80ab1d41ea", "kind": "drawing", "sidecar": "55eabc7abceca1100ca8b0409c09dd60b8b051a361c6e7e0bb34bf1ca16f4c1a", "alt": "In the middle a wheel, the turn, with two radicals X and R: one radical takes a partner from a molecule and leaves another radical. Left, the start: light or warmth breaks the weakest bond, and two radicals are there. Right, the end: two radicals meet and make one bond. Below, the rescue: an antioxidant gives a hydrogen atom, and a quiet radical is left."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-summary-chain", "source": "figs/O1/o1-12-summary-chain.py", "function": "summary_chain", "labels": ["fig:rad-summary"], "sha256": "c47252bed40910f54ca067986dff6de70eeeca3832ec4f9e54810966da286864", "kind": "drawing", "sidecar": "55eabc7abceca1100ca8b0409c09dd60b8b051a361c6e7e0bb34bf1ca16f4c1a", "alt": "In the middle a wheel, the turn, with two radicals X and R: one radical takes a partner from a molecule and leaves another radical. Left, the start: light or warmth breaks the weakest bond, and two radicals are there. Right, the end: two radicals meet and make one bond. Below, the rescue: an antioxidant gives a hydrogen atom, and a quiet radical is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

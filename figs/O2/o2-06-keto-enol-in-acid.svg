@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-06-keto-enol-in-acid from figs/O2/o2-06-keto-enol-in-acid.py, function way; fig:alp-in-acid -->
-<metadata id="m3-figure">{"name": "o2-06-keto-enol-in-acid", "source": "figs/O2/o2-06-keto-enol-in-acid.py", "function": "way", "labels": ["fig:alp-in-acid"], "sha256": "4a0485cfbd21fc9ca16a5ae97373fd50e24301b04ae6e98a89f469538109f790", "kind": "mechanism", "alt": "Ethanal becomes its enol in two steps with an acid. First the lone pair of oxygen takes a proton from the ion H3O+, and there is a plus on oxygen. Then the lone pair of water takes a hydrogen atom from the alpha carbon, the pair of the C-H bond becomes C=C, and the pi pair goes to oxygen. H3O+ is back at the end. No drawing has a minus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-keto-enol-in-acid", "source": "figs/O2/o2-06-keto-enol-in-acid.py", "function": "way", "labels": ["fig:alp-in-acid"], "sha256": "3f3fc9e36a6a334f515272ca742e603166ae24128cbeb090aed4103cc0c05c64", "kind": "mechanism", "alt": "Ethanal becomes its enol in two steps with an acid. First the lone pair of oxygen takes a proton from the ion H3O+, and there is a plus on oxygen. Then the lone pair of water takes a hydrogen atom from the alpha carbon, the pair of the C-H bond becomes C=C, and the pi pair goes to oxygen. H3O+ is back at the end. No drawing has a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

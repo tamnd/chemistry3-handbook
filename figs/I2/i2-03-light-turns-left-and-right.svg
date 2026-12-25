@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-03-light-turns-left-and-right from figs/I2/i2-03-light-turns-left-and-right.py, function light_turns_left_and_right; fig:cis-light -->
-<metadata id="m3-figure">{"name": "i2-03-light-turns-left-and-right", "source": "figs/I2/i2-03-light-turns-left-and-right.py", "function": "light_turns_left_and_right", "labels": ["fig:cis-light"], "sha256": "1fcef973cf831247c6ad03b0783069ea408d41f96e4de2115895a679ee083de1", "kind": "graph", "alt": "Three dials that show the direction of the light after the solution. For the left hand of the ion the line has turned with the clock, to the plus side. For the right hand it has turned by the same angle against the clock, to the minus side. For equal parts of both it stands upright as before."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-light-turns-left-and-right", "source": "figs/I2/i2-03-light-turns-left-and-right.py", "function": "light_turns_left_and_right", "labels": ["fig:cis-light"], "sha256": "aa1c0c84ed5c2081c76da7137b8db409dec8ba81eededd976d7978f3e1cd2a41", "kind": "graph", "alt": "Three dials that show the direction of the light after the solution. For the left hand of the ion the line has turned with the clock, to the plus side. For the right hand it has turned by the same angle against the clock, to the minus side. For equal parts of both it stands upright as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

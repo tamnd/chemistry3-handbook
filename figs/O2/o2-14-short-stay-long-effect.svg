@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="194.47pt" viewBox="0 0 377.9 194.47">
 <!-- figure o2-14-short-stay-long-effect from figs/O2/o2-14-short-stay-long-effect.py, function clocks; fig:ser-stay -->
-<metadata id="m3-figure">{"name": "o2-14-short-stay-long-effect", "source": "figs/O2/o2-14-short-stay-long-effect.py", "function": "clocks", "labels": ["fig:ser-stay"], "sha256": "7c5fb684f7c392bd86319a7966bdf42f72e8d0c23f7c3f76564db0ab894d07bd", "kind": "graph", "alt": "Two graphs side by side. Left, over four hours: two falling curves for half-lives of 15 and 20 minutes, both near zero after two hours. Right, over ten days: a straight line from 100 percent to zero at ten days, and a curve that has 59 percent at 5 days and 35 percent at 10 days."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-short-stay-long-effect", "source": "figs/O2/o2-14-short-stay-long-effect.py", "function": "clocks", "labels": ["fig:ser-stay"], "sha256": "8fd430085fcbe0dd7c96c87d7a62b5556e7216b8a970afae209af5c72b6f16a9", "kind": "graph", "alt": "Two graphs side by side. Left, over four hours: two falling curves for half-lives of 15 and 20 minutes, both near zero after two hours. Right, over ten days: a straight line from 100 percent to zero at ten days, and a curve that has 59 percent at 5 days and 35 percent at 10 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

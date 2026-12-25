@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.01pt" viewBox="0 0 386.72 242.01">
 <!-- figure i2-03-three-shapes-result from figs/I2/i2-03-three-shapes-result.py, function three_shapes_result; fig:cis-shapes-table -->
-<metadata id="m3-figure">{"name": "i2-03-three-shapes-result", "source": "figs/I2/i2-03-three-shapes-result.py", "function": "three_shapes_result", "labels": ["fig:cis-shapes-table"], "sha256": "628c32ef1657ce68816c10f03bd656d95188958f952cffdb552a206ebcc9bd56", "kind": "drawing", "alt": "A page with empty boxes. A table has the rows hexagon, prism and octahedron and the columns two marks, three marks, more or less than found, ways to join, and different mirror image. Below stand the beginnings of two sentences, once for before and once for after the hands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-three-shapes-result", "source": "figs/I2/i2-03-three-shapes-result.py", "function": "three_shapes_result", "labels": ["fig:cis-shapes-table"], "sha256": "ed44de08eea3c993befecd8ef05bebd6d3d67aa9cce005c5865d45a4ecd9079c", "kind": "drawing", "alt": "A page with empty boxes. A table has the rows hexagon, prism and octahedron and the columns two marks, three marks, more or less than found, ways to join, and different mirror image. Below stand the beginnings of two sentences, once for before and once for after the hands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

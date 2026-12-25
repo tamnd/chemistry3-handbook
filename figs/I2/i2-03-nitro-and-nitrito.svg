@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-03-nitro-and-nitrito from figs/I2/i2-03-nitro-and-nitrito.py, function nitro_and_nitrito; fig:cis-nitro-nitrito -->
-<metadata id="m3-figure">{"name": "i2-03-nitro-and-nitrito", "source": "figs/I2/i2-03-nitro-and-nitrito.py", "function": "nitro_and_nitrito", "labels": ["fig:cis-nitro-nitrito"], "sha256": "e1f43196d1509631ac496862baa031ce960f4cc006f7b14d9d3aa7aca137fe93", "kind": "structure", "alt": "Two structures. On the left cobalt is bound to nitrogen, and two equal bonds, each a full and a broken line, lead to two oxygen atoms with two free pairs each. On the right cobalt is bound to an oxygen with two free pairs. Then come a single bond, a nitrogen with one free pair, a double bond, and the end oxygen with two free pairs."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-nitro-and-nitrito", "source": "figs/I2/i2-03-nitro-and-nitrito.py", "function": "nitro_and_nitrito", "labels": ["fig:cis-nitro-nitrito"], "sha256": "d19776c82d8d387fa9567351c938b8c7d546d8a098a115dafa19c2b4d863546a", "kind": "structure", "alt": "Two structures. On the left cobalt is bound to nitrogen, and two equal bonds, each a full and a broken line, lead to two oxygen atoms with two free pairs each. On the right cobalt is bound to an oxygen with two free pairs. Then come a single bond, a nitrogen with one free pair, a double bond, and the end oxygen with two free pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

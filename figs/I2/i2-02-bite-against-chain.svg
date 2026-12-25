@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure i2-02-bite-against-chain from figs/I2/i2-02-bite-against-chain.py, function bite_against_chain; fig:lig-bite-graph -->
-<metadata id="m3-figure">{"name": "i2-02-bite-against-chain", "source": "figs/I2/i2-02-bite-against-chain.py", "function": "bite_against_chain", "labels": ["fig:lig-bite-graph"], "sha256": "937f037c368ce10078d2da2cce07d6b3647dcdc2ce791dfe20207ac0b23f07e3", "kind": "graph", "alt": "A graph. To the right the distance from metal to nitrogen, 190 to 230 pm; upwards the bite, 74 to 94 degrees. Five points fall from 85 degrees for cobalt(III) over chromium(III), nickel(II) and zinc(II) to 78 degrees for manganese(II). A steeper line for a chain of fixed length goes through nickel, from 90.5 degrees at cobalt to 76 degrees at manganese."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-bite-against-chain", "source": "figs/I2/i2-02-bite-against-chain.py", "function": "bite_against_chain", "labels": ["fig:lig-bite-graph"], "sha256": "ca433f7046451bf980840ee962af1b21f15f9db6af03dcc6735fac0c37d6fc32", "kind": "graph", "alt": "A graph. To the right the distance from metal to nitrogen, 190 to 230 pm; upwards the bite, 74 to 94 degrees. Five points fall from 85 degrees for cobalt(III) over chromium(III), nickel(II) and zinc(II) to 78 degrees for manganese(II). A steeper line for a chain of fixed length goes through nickel, from 90.5 degrees at cobalt to 76 degrees at manganese."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

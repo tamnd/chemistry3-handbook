@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-06-alpha-beta-gamma from figs/O2/o2-06-alpha-beta-gamma.py, function greek; fig:alp-greek -->
-<metadata id="m3-figure">{"name": "o2-06-alpha-beta-gamma", "source": "figs/O2/o2-06-alpha-beta-gamma.py", "function": "greek", "labels": ["fig:alp-greek"], "sha256": "146c89acd94bf258a97405a8283b28acffc97a8ed99b033c65819507b96f9c69", "kind": "structure", "alt": "The skeleton of heptan-3-one. The carbon atom of C=O has no letter. To the right of it the carbon atoms have the letters alpha, beta and gamma, and the last one has none. To the left of it they have alpha and beta. Below C=O stand the words count from here, and two arrows go outward from them."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-alpha-beta-gamma", "source": "figs/O2/o2-06-alpha-beta-gamma.py", "function": "greek", "labels": ["fig:alp-greek"], "sha256": "094c81512fa9f2a5811d4e7ade9d3186f8f19e2eb1869dab422902e7a7b85a11", "kind": "structure", "alt": "The skeleton of heptan-3-one. The carbon atom of C=O has no letter. To the right of it the carbon atoms have the letters alpha, beta and gamma, and the last one has none. To the left of it they have alpha and beta. Below C=O stand the words count from here, and two arrows go outward from them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

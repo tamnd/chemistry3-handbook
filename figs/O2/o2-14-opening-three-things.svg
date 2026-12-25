@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure o2-14-opening-three-things from figs/O2/o2-14-opening-three-things.py, function opening; fig:ser-opening -->
-<metadata id="m3-figure">{"name": "o2-14-opening-three-things", "source": "figs/O2/o2-14-opening-three-things.py", "function": "opening", "labels": ["fig:ser-opening"], "sha256": "762d4db511564870bb10f50e54895ab0f7f6b989bd4a8d2e9b22a637668618c0", "kind": "story", "alt": "Three things in a row: a white tablet, a round dish with a green mould and a clear ring round it, and a plate with beans and rice. Under each stands a small piece of a molecule with a C=O group: an ester, an amide in a ring of four atoms, and an amide in a chain. Three arrows lead from the three teal carbon atoms down to one small OH group in the middle, the side chain of a serine that stands on an enzyme."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-opening-three-things", "source": "figs/O2/o2-14-opening-three-things.py", "function": "opening", "labels": ["fig:ser-opening"], "sha256": "4ce272a8a9b8d5bf8620b87013cfdb3a11352d1dc1f10831e46c8429e22becdc", "kind": "story", "alt": "Three things in a row: a white tablet, a round dish with a green mould and a clear ring round it, and a plate with beans and rice. Under each stands a small piece of a molecule with a C=O group: an ester, an amide in a ring of four atoms, and an amide in a chain. Three arrows lead from the three teal carbon atoms down to one small OH group in the middle, the side chain of a serine that stands on an enzyme."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

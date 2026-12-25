@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-14-wall-that-stays-open from figs/O2/o2-14-wall-that-stays-open.py, function wall; fig:ser-wall -->
-<metadata id="m3-figure">{"name": "o2-14-wall-that-stays-open", "source": "figs/O2/o2-14-wall-that-stays-open.py", "function": "wall", "labels": ["fig:ser-wall"], "sha256": "dbb8c727af44f7f019975018f3fedabd92ac4bdf3219dfbbe0593c9727b7333a", "kind": "drawing", "alt": "Two rows. Above left, a green net: four threads of sugars with a brown link at each crossing. Above right, an acyl group on the serine of a violet enzyme, and the amine of a neighbour thread comes in, so that a new link is made. Below left, the same net with many broken links. Below right, the opened penicillin on the serine, with its amine half still tied to it, and the amine of the neighbour thread is stopped by a cross."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-wall-that-stays-open", "source": "figs/O2/o2-14-wall-that-stays-open.py", "function": "wall", "labels": ["fig:ser-wall"], "sha256": "03656861ae58a31ae117bae3bfe223cba7c0fa96ada9d22446e5b54f36f5824b", "kind": "drawing", "alt": "Two rows. Above left, a green net: four threads of sugars with a brown link at each crossing. Above right, an acyl group on the serine of a violet enzyme, and the amine of a neighbour thread comes in, so that a new link is made. Below left, the same net with many broken links. Below right, the opened penicillin on the serine, with its amine half still tied to it, and the amine of the neighbour thread is stopped by a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
