@@ -25,7 +25,7 @@ You need squared paper and a simple calculator. The work takes about 40 minutes.
 | 26,500 | 377.4 | 29,800 |
 
 1. **Forecast.** The top is at 139,500. Is the strength $f$ smaller than 1, near 1 or larger than 1? Use the fast rule of @ex:cfl-as-strong-as-it-gets.
-2. **Draw** the nine strips as bars. Each one is 1000 cm⁻¹ wide. The horizontal axis goes from 18,000 to 27,000 cm⁻¹.
+2. Draw the nine strips as bars. Each one is 1000 cm⁻¹ wide. The horizontal axis goes from 18,000 to 27,000 cm⁻¹.
 3. **The area.** Add the nine heights and multiply the sum by the width.
 4. **The strength.** Multiply the area by $4.32 \times 10^{-9}$.
 5. **The middle.** Multiply each height by its wavenumber, add the nine products, and divide by the sum of the heights. This is the wavenumber at which the band has its balance.

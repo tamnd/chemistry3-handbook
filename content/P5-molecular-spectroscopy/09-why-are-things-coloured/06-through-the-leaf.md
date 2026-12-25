@@ -38,12 +38,12 @@ The table, seen from above and not to scale. The lamp with its white cover, half
 :::
 
 1. **Only the lamp.** Leave one weak lamp on beside the box, so that you can read the scale. Point the line on the lid at the covered lamp. Look through the film. The colours stand to the right, under the scale.
-2. **Take a picture** through the film with the phone. Write down where the blue is brightest, where the dark place after it is, and where the red ends.
+2. Take a picture through the film with the phone. Write down where the blue is brightest, where the dark place after it is, and where the red ends.
 3. **One leaf.** Dry the leaf with the paper towel. Fix it with two small pieces of tape, flat before the slit, so that no thick rib lies there. All the light must go through the leaf. Move nothing else.
 4. **Look, and take a second picture.** It is much darker. Let the camera take its time, and lay the phone against the box so that it does not shake.
 5. **Two leaves.** Fix the second one over the first. Look again, and take the third picture.
 6. **The lamp once more, without a leaf.** The picture must be the same as the first one. If it is not, something has moved.
-7. **Draw** three strips under each other, as in @fig:cfl-lab-strip, and paint what you see.
+7. Draw three strips under each other, as in @fig:cfl-lab-strip, and paint what you see.
 
 **Afterwards.** The leaves go to the food waste, and nobody eats them. The lamp goes off. The box and its film go where no child can reach them, and the tape goes to the household waste.
 
