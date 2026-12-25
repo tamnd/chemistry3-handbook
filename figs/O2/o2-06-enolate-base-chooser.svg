@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.47pt" viewBox="0 0 378.1 158.47">
 <!-- figure o2-06-enolate-base-chooser from figs/O2/o2-06-enolate-base-chooser.py, function chooser; fig:alp-chooser -->
-<metadata id="m3-figure">{"name": "o2-06-enolate-base-chooser", "source": "figs/O2/o2-06-enolate-base-chooser.py", "function": "chooser", "labels": ["fig:alp-chooser"], "sha256": "18ca8e7804a16477bb20c2f5128962e3c6121b2e52b6abeea79f5572fa2c6b6f", "kind": "graph", "alt": "A scale of acid numbers from 5 to 40. A blue mark for the base ethoxide stands at 15.9, a teal mark for the C-H acid ethanal at 16.7. Under it a bar from 0 to 100 percent is filled to 28 percent: the share of enolate."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-enolate-base-chooser", "source": "figs/O2/o2-06-enolate-base-chooser.py", "function": "chooser", "labels": ["fig:alp-chooser"], "sha256": "c7e808dc211a123dd8b303edeafde8ca909d7406617147e32c1522b3acea658f", "kind": "graph", "alt": "A scale of acid numbers from 5 to 40. A blue mark for the base ethoxide stands at 15.9, a teal mark for the C-H acid ethanal at 16.7. Under it a bar from 0 to 100 percent is filled to 28 percent: the share of enolate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

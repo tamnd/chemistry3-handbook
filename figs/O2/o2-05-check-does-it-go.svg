@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-05-check-does-it-go from figs/O2/o2-05-check-does-it-go.py, function five; fig:acy-check-goes -->
-<metadata id="m3-figure">{"name": "o2-05-check-does-it-go", "source": "figs/O2/o2-05-check-does-it-go.py", "function": "five", "labels": ["fig:acy-check-goes"], "sha256": "c0425931d0e27893ebbb58d936ae13b3a61e9a632b3f66131e4f8483a7452284", "kind": "structure", "alt": "Five frames, each with a general formula, a plus sign, a partner and a question mark. A: R-CO-SR and ammonia. B: R-CO-NH2 and ethanol. C: R-CO-O-CO-R and water. D: R-CO-OR and a thiol, RSH. E: R-CO-OR and a chloride ion."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-check-does-it-go", "source": "figs/O2/o2-05-check-does-it-go.py", "function": "five", "labels": ["fig:acy-check-goes"], "sha256": "8cb3f3c410342b21394bd1ba988ee348306bad8699114969e38851c88331931d", "kind": "structure", "alt": "Five frames, each with a general formula, a plus sign, a partner and a question mark. A: R-CO-SR and ammonia. B: R-CO-NH2 and ethanol. C: R-CO-O-CO-R and water. D: R-CO-OR and a thiol, RSH. E: R-CO-OR and a chloride ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

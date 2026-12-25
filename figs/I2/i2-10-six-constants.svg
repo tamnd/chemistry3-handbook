@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-10-six-constants from figs/I2/i2-10-six-constants.py, function six; fig:stb-six-constants -->
-<metadata id="m3-figure">{"name": "i2-10-six-constants", "source": "figs/I2/i2-10-six-constants.py", "function": "six", "labels": ["fig:stb-six-constants"], "sha256": "7b2bb213e9b1bfcf0b03143b9d532841ccdc241075a7b9819c42c5981191c8e0", "kind": "graph", "alt": "Six points that fall from left to right: log K is 2.795 for the first ammonia, then 2.24, 1.73, 1.19, 0.75 and 0.03 for the sixth."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-six-constants", "source": "figs/I2/i2-10-six-constants.py", "function": "six", "labels": ["fig:stb-six-constants"], "sha256": "7469c6f9709ca8bdb8cb8c9a1fa5faf200e1232d95acb94097f9fa8044cf85e3", "kind": "graph", "alt": "Six points that fall from left to right: log K is 2.795 for the first ammonia, then 2.24, 1.73, 1.19, 0.75 and 0.03 for the sixth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

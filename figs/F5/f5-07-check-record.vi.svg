@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure f5-07-check-record from figs/F5/f5-07-mirror.py, function check; fig:fou-check-record -->
-<metadata id="m3-figure">{"name": "f5-07-check-record", "source": "figs/F5/f5-07-mirror.py", "function": "check", "labels": ["fig:fou-check-record"], "sha256": "1240af893c2c9f7966cd31d63decad72dfc366bd0b1d57d2e5c21da3ffb14486", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Three records on the left. a: an even wave. b: a wave that dies away and comes back twice. c: a burst in the middle, flat elsewhere. Three spectra on the right. 1: a broad hill. 2: two lines side by side. 3: one line."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-check-record", "source": "figs/F5/f5-07-mirror.py", "function": "check", "labels": ["fig:fou-check-record"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Three records on the left. a: an even wave. b: a wave that dies away and comes back twice. c: a burst in the middle, flat elsewhere. Three spectra on the right. 1: a broad hill. 2: two lines side by side. 3: one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1703,7 +1703,7 @@
   term:
     en: dual use
     vi: lưỡng dụng
-  home: F6/12-bread-and-war
+  home: F6/12-bread-and-war/03-one-gas-two-uses
   prerequisites: []
 - id: macromolecular-hypothesis
   term:
@@ -1953,7 +1953,7 @@
     vi: phân tử linh động
   forms:
     en: [fluxional molecules]
-  home: F7/14-fluxional-molecules
+  home: F7/14-fluxional-molecules/01-how-long-you-look
   prerequisites: [point-group]
 - id: permutation-group
   term:
@@ -1961,5 +1961,5 @@
     vi: nhóm hoán vị
   forms:
     en: [permutation groups]
-  home: F7/14-fluxional-molecules
+  home: F7/14-fluxional-molecules/04-exchanges-as-a-group
   prerequisites: [mathematical-group]

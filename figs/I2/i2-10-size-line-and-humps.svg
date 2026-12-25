@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-size-line-and-humps from figs/I2/i2-10-size-line-and-humps.py, function humps; fig:stb-humps -->
-<metadata id="m3-figure">{"name": "i2-10-size-line-and-humps", "source": "figs/I2/i2-10-size-line-and-humps.py", "function": "humps", "labels": ["fig:stb-humps"], "sha256": "b237137ba98f55ebf6bda93c5b5faa5800e4020f256c1f4df418b3285dcd1d0e", "kind": "graph", "alt": "Points for manganese 5.67, iron 9.52, cobalt 13.82, nickel 18.61 and zinc 12.93. A straight line joins manganese and zinc. Upright bars show that iron lies 2.4 above it, cobalt 5.2 and nickel 8.6. Copper has no point."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-size-line-and-humps", "source": "figs/I2/i2-10-size-line-and-humps.py", "function": "humps", "labels": ["fig:stb-humps"], "sha256": "72b349d83849adde1e0af62aa98f7a11689e61d04024f5201a1b4750a361d70a", "kind": "graph", "alt": "Points for manganese 5.67, iron 9.52, cobalt 13.82, nickel 18.61 and zinc 12.93. A straight line joins manganese and zinc. Upright bars show that iron lies 2.4 above it, cobalt 5.2 and nickel 8.6. Copper has no point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
