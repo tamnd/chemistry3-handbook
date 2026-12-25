@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p5-07-three-notes-from-one-swing from figs/P5/p5-07-three-notes-from-one-swing.py, function notes; fig:ram-three-notes -->
-<metadata id="m3-figure">{"name": "p5-07-three-notes-from-one-swing", "source": "figs/P5/p5-07-three-notes-from-one-swing.py", "function": "notes", "labels": ["fig:ram-three-notes"], "sha256": "916c1d06dd36826cc727c88d7fc8a97ad94d79bd451b024cb1b2f7e913e0ca29", "kind": "graph", "alt": "Above, a fast wave whose height grows and shrinks twice across the picture, with a dashed curve along its tops. Below, three waves of steady height: a high one with the beat of the lamp, a low one that is slower, and a low one that is faster."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-three-notes-from-one-swing", "source": "figs/P5/p5-07-three-notes-from-one-swing.py", "function": "notes", "labels": ["fig:ram-three-notes"], "sha256": "233a16e086f0c84ff74cf97202ccc943bca780eb6cb7e087a21de94d8d215bb9", "kind": "graph", "alt": "Above, a fast wave whose height grows and shrinks twice across the picture, with a dashed curve along its tops. Below, three waves of steady height: a high one with the beat of the lamp, a low one that is slower, and a low one that is faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

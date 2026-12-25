@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
 <!-- figure p5-07-no-level-in-the-middle from figs/P5/p5-07-no-level-in-the-middle.py, function nothing; fig:ram-no-level -->
-<metadata id="m3-figure">{"name": "p5-07-no-level-in-the-middle", "source": "figs/P5/p5-07-no-level-in-the-middle.py", "function": "nothing", "labels": ["fig:ram-no-level"], "sha256": "ce6a8367e6f78e189af0cd4c36c67766ea34e3a4bcecd12372338610114b14ae", "kind": "energy-profile", "alt": "An axis of energy from 0 to 25,000. Two solid lines near the bottom are the lowest state and the first step of the dance at 2330. For the violet lamp an arrow goes up from 0 to a dashed line at 24,712 and another one comes down to 2330. For the blue lamp the same with a dashed line at 22,945. A note at the dashed lines says: no level here."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-no-level-in-the-middle", "source": "figs/P5/p5-07-no-level-in-the-middle.py", "function": "nothing", "labels": ["fig:ram-no-level"], "sha256": "259998b06a60bef5b998fe655b61ade9b206e851991a71f59ac13ce059a1f5a8", "kind": "energy-profile", "alt": "An axis of energy from 0 to 25,000. Two solid lines near the bottom are the lowest state and the first step of the dance at 2330. For the violet lamp an arrow goes up from 0 to a dashed line at 24,712 and another one comes down to 2330. For the blue lamp the same with a dashed line at 22,945. A note at the dashed lines says: no level here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

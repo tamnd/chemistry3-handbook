@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.81pt" height="219.59pt" viewBox="0 0 371.81 219.59">
 <!-- figure p5-07-shift-stays-when-the-lamp-changes from figs/P5/p5-07-shift-stays-when-the-lamp-changes.py, function shift; fig:ram-shift-stays -->
-<metadata id="m3-figure">{"name": "p5-07-shift-stays-when-the-lamp-changes", "source": "figs/P5/p5-07-shift-stays-when-the-lamp-changes.py", "function": "shift", "labels": ["fig:ram-shift-stays"], "sha256": "30832922dbf8c17e9c566ab17137e2de19a5aade7c53ed3dd74197a6f5fcb764", "kind": "graph", "alt": "Two scales. On the upper one, in wavenumbers from 25,000 to 20,000, the violet lamp and the blue lamp each have an arrow of the same length, 2330, to their new lines. On the lower one, in nanometres from 400 to 500, the arrow of the violet lamp is 42 long and that of the blue lamp 49."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-shift-stays-when-the-lamp-changes", "source": "figs/P5/p5-07-shift-stays-when-the-lamp-changes.py", "function": "shift", "labels": ["fig:ram-shift-stays"], "sha256": "020e7c5921ffdf5e7ff30e4c3663c9e33f74a636809ff755c38353db1e7247b3", "kind": "graph", "alt": "Two scales. On the upper one, in wavenumbers from 25,000 to 20,000, the violet lamp and the blue lamp each have an arrow of the same length, 2330, to their new lines. On the lower one, in nanometres from 400 to 500, the arrow of the violet lamp is 42 long and that of the blue lamp 49."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

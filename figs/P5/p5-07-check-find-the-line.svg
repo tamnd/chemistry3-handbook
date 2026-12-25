@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure p5-07-check-find-the-line from figs/P5/p5-07-check-find-the-line.py, function find; fig:ram-check-find -->
-<metadata id="m3-figure">{"name": "p5-07-check-find-the-line", "source": "figs/P5/p5-07-check-find-the-line.py", "function": "find", "labels": ["fig:ram-check-find"], "sha256": "628d115d722ac5aa123d0bff8eaf4e52770206a93badd7e8a1fbb3e8359c22ab", "kind": "graph", "alt": "A scale from 470 to 700 nanometres. A thick line stands at 532, the lamp. Dashed lines with letters stand at 491, A, at 580, B, and at 688, C."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-check-find-the-line", "source": "figs/P5/p5-07-check-find-the-line.py", "function": "find", "labels": ["fig:ram-check-find"], "sha256": "d2ba944a1097bbbbf687f5a0343b832cb0a713458d2ddabbf0dfdc7eff5f8445", "kind": "graph", "alt": "A scale from 470 to 700 nanometres. A thick line stands at 532, the lamp. Dashed lines with letters stand at 491, A, at 580, B, and at 688, C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

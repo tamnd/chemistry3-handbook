@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-07-slope-of-the-cloud from figs/P5/p5-07-slope-of-the-cloud.py, function slope; fig:ram-slope -->
-<metadata id="m3-figure">{"name": "p5-07-slope-of-the-cloud", "source": "figs/P5/p5-07-slope-of-the-cloud.py", "function": "slope", "labels": ["fig:ram-slope"], "sha256": "7701c5b9474252be2a77daccee17f2bcfb2dec0442f17797f56fa0aa4268082a", "kind": "graph", "alt": "Two graphs of the softness of the cloud against the displacement. Left, the dance in step: the curve rises through the middle, and a dashed line shows its slope. Below it the molecule with short bonds, at rest and with long bonds. Right, the dance against each other: the curve is a valley, and the dashed line in the middle is level. Below it the molecule with the right bond short, at rest, and with the left bond short."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-slope-of-the-cloud", "source": "figs/P5/p5-07-slope-of-the-cloud.py", "function": "slope", "labels": ["fig:ram-slope"], "sha256": "67235d823910ecbfebe71ff8d69b35f4e7d12b3427bec76b618baa035392f030", "kind": "graph", "alt": "Two graphs of the softness of the cloud against the displacement. Left, the dance in step: the curve rises through the middle, and a dashed line shows its slope. Below it the molecule with short bonds, at rest and with long bonds. Right, the dance against each other: the curve is a valley, and the dashed line in the middle is level. Below it the molecule with the right bond short, at rest, and with the left bond short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

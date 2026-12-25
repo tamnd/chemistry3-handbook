@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.76pt" height="149.09pt" viewBox="0 0 352.76 149.09">
 <!-- figure p5-07-opening-plate-of-1929 from figs/P5/p5-07-opening-plate-of-1929.py, function plate; fig:ram-opening -->
-<metadata id="m3-figure">{"name": "p5-07-opening-plate-of-1929", "source": "figs/P5/p5-07-opening-plate-of-1929.py", "function": "plate", "labels": ["fig:ram-opening"], "sha256": "9970121a23939bab8c0a369c994faaa9b82b4201b252922f6db4421034463cc3", "kind": "graph", "alt": "Two grey strips above a scale from 395 to 460 nanometres. The upper strip, the light of the lamp, has one thick black line at 404.66. The lower strip, the light at the side of the nitrogen, has the same line and one faint thin line at 446.8."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-opening-plate-of-1929", "source": "figs/P5/p5-07-opening-plate-of-1929.py", "function": "plate", "labels": ["fig:ram-opening"], "sha256": "a63ac381887f21c429985dcffa992c7b5c412b3a074e7b2117c38f059e853921", "kind": "graph", "alt": "Two grey strips above a scale from 395 to 460 nanometres. The upper strip, the light of the lamp, has one thick black line at 404.66. The lower strip, the light at the side of the nitrogen, has the same line and one faint thin line at 446.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

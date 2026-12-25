@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p5-07-check-which-is-warmer from figs/P5/p5-07-check-which-is-warmer.py, function warmer; fig:ram-check-warmer -->
-<metadata id="m3-figure">{"name": "p5-07-check-which-is-warmer", "source": "figs/P5/p5-07-check-which-is-warmer.py", "function": "warmer", "labels": ["fig:ram-check-warmer"], "sha256": "65ac665519eff26b06a09184a93ef3e905a5ab87e4297a385a3c0593898d4a4f", "kind": "spectrum", "alt": "Three spectra A, B and C, one above the other, with a grey bar for the lamp in the middle. In A the lines on the left are about half as high as their partners on the right. In B the right side is high and the left side is low, less than a quarter. In C all lines are low, and the left ones are nearly as high as the right ones."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-check-which-is-warmer", "source": "figs/P5/p5-07-check-which-is-warmer.py", "function": "warmer", "labels": ["fig:ram-check-warmer"], "sha256": "b3244a692cc6ac4d58904afb8ae9593585a11987f2098357ae51f64322d92b9c", "kind": "spectrum", "alt": "Three spectra A, B and C, one above the other, with a grey bar for the lamp in the middle. In A the lines on the left are about half as high as their partners on the right. In B the right side is high and the left side is low, less than a quarter. In C all lines are low, and the left ones are nearly as high as the right ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

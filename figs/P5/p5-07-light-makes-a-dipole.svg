@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.82pt" viewBox="0 0 367.22 165.82">
 <!-- figure p5-07-light-makes-a-dipole from figs/P5/p5-07-light-makes-a-dipole.py, function makes; fig:ram-makes-a-dipole -->
-<metadata id="m3-figure">{"name": "p5-07-light-makes-a-dipole", "source": "figs/P5/p5-07-light-makes-a-dipole.py", "function": "makes", "labels": ["fig:ram-makes-a-dipole"], "sha256": "be57d927608f25a18cf8a85a73bee49f0a4848e50a336eb4c61b264fa7bf63c7", "kind": "drawing", "alt": "Three drawings of a nitrogen molecule that lies flat in its cloud. Left, the pull on the electrons points up, the cloud has moved up, its upper rim has a minus and its lower rim a plus, and a dipole arrow points from minus to plus. Middle, no pull, the cloud sits evenly, no dipole. Right, everything is turned over."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-light-makes-a-dipole", "source": "figs/P5/p5-07-light-makes-a-dipole.py", "function": "makes", "labels": ["fig:ram-makes-a-dipole"], "sha256": "7eae22eead94f5db8d0db2504debe0be0bfaac453a663fbfbd752ea156fa1125", "kind": "drawing", "alt": "Three drawings of a nitrogen molecule that lies flat in its cloud. Left, the pull on the electrons points up, the cloud has moved up, its upper rim has a minus and its lower rim a plus, and a dipole arrow points from minus to plus. Middle, no pull, the cloud sits evenly, no dipole. Right, everything is turned over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

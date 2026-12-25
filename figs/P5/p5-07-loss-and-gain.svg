@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p5-07-loss-and-gain from figs/P5/p5-07-loss-and-gain.py, function both; fig:ram-gain-loss -->
-<metadata id="m3-figure">{"name": "p5-07-loss-and-gain", "source": "figs/P5/p5-07-loss-and-gain.py", "function": "both", "labels": ["fig:ram-gain-loss"], "sha256": "cfd4225f2866e052690fb83e56b77ee1f9687d13119f49f3d2634eddd2f78f7a", "kind": "energy-profile", "alt": "Two pictures with two levels and a dashed line above. Left, loss: a filled dot in the lowest state, a long arrow up, a shorter arrow down to the upper level. Right, gain: a filled dot in the upper level, an arrow up, a longer arrow down to the lowest state. Under each: many molecules begin here, and few molecules begin here."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-loss-and-gain", "source": "figs/P5/p5-07-loss-and-gain.py", "function": "both", "labels": ["fig:ram-gain-loss"], "sha256": "fefc6aae4170a5ba07e3fa0a20828816f4fc154ba3a24729359c16304ae4f99c", "kind": "energy-profile", "alt": "Two pictures with two levels and a dashed line above. Left, loss: a filled dot in the lowest state, a long arrow up, a shorter arrow down to the upper level. Right, gain: a filled dot in the upper level, an arrow up, a longer arrow down to the lowest state. Under each: many molecules begin here, and few molecules begin here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,27 +89,27 @@
 <path fill="#0f766e" stroke-width="1.017" stroke="#0f766e" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0, 0.997, 0.997, 0, 299.98, 148.884)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 239.3 -125.66 C 239.3 -123.86 237.84 -122.4 236.04 -122.4 C 234.25 -122.4 232.78 -123.86 232.78 -125.66 C 232.78 -127.46 234.25 -128.92 236.04 -128.92 C 237.84 -128.92 239.3 -127.46 239.3 -125.66 Z M 239.3 -125.66 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="32.569" y="143.99"/>
-<use xlink:href="#glyph-0-1" x="39.633" y="143.99"/>
-<use xlink:href="#glyph-0-2" x="43.719" y="143.99"/>
-<use xlink:href="#glyph-0-3" x="48.566" y="143.99"/>
+<use xlink:href="#glyph-0-0" x="31.297" y="165.194"/>
+<use xlink:href="#glyph-0-1" x="38.361" y="165.194"/>
+<use xlink:href="#glyph-0-2" x="42.447" y="165.194"/>
+<use xlink:href="#glyph-0-3" x="47.294" y="165.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="55.407" y="143.99"/>
+<use xlink:href="#glyph-0-4" x="54.135" y="165.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="59.904" y="143.99"/>
-<use xlink:href="#glyph-0-6" x="63.902" y="143.99"/>
-<use xlink:href="#glyph-0-7" x="68.373" y="143.99"/>
-<use xlink:href="#glyph-0-2" x="70.796" y="143.99"/>
+<use xlink:href="#glyph-0-5" x="58.632" y="165.194"/>
+<use xlink:href="#glyph-0-6" x="62.629" y="165.194"/>
+<use xlink:href="#glyph-0-7" x="67.1" y="165.194"/>
+<use xlink:href="#glyph-0-2" x="69.524" y="165.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="77.878" y="143.99"/>
-<use xlink:href="#glyph-0-5" x="82.689" y="143.99"/>
-<use xlink:href="#glyph-0-9" x="86.686" y="143.99"/>
+<use xlink:href="#glyph-0-8" x="76.606" y="165.194"/>
+<use xlink:href="#glyph-0-5" x="81.417" y="165.194"/>
+<use xlink:href="#glyph-0-9" x="85.414" y="165.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="89.95" y="143.99"/>
+<use xlink:href="#glyph-0-5" x="88.678" y="165.194"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="63.901" y="92.202"/>
@@ -133,28 +133,28 @@
 <use xlink:href="#glyph-0-5" x="105.744" y="180.064"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="211.007" y="116.936"/>
-<use xlink:href="#glyph-0-5" x="213.779" y="116.936"/>
+<use xlink:href="#glyph-0-16" x="209.735" y="138.14"/>
+<use xlink:href="#glyph-0-5" x="212.507" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="217.723" y="116.936"/>
+<use xlink:href="#glyph-0-17" x="216.451" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="226.629" y="116.936"/>
+<use xlink:href="#glyph-0-4" x="225.357" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="231.127" y="116.936"/>
-<use xlink:href="#glyph-0-6" x="235.124" y="116.936"/>
-<use xlink:href="#glyph-0-7" x="239.595" y="116.936"/>
-<use xlink:href="#glyph-0-2" x="242.018" y="116.936"/>
+<use xlink:href="#glyph-0-5" x="229.855" y="138.14"/>
+<use xlink:href="#glyph-0-6" x="233.852" y="138.14"/>
+<use xlink:href="#glyph-0-7" x="238.323" y="138.14"/>
+<use xlink:href="#glyph-0-2" x="240.746" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="249.1" y="116.936"/>
-<use xlink:href="#glyph-0-5" x="253.911" y="116.936"/>
-<use xlink:href="#glyph-0-9" x="257.908" y="116.936"/>
+<use xlink:href="#glyph-0-8" x="247.828" y="138.14"/>
+<use xlink:href="#glyph-0-5" x="252.639" y="138.14"/>
+<use xlink:href="#glyph-0-9" x="256.636" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="261.172" y="116.936"/>
+<use xlink:href="#glyph-0-5" x="259.9" y="138.14"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="242.34" y="92.202"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p5-07-thermometer-curve from figs/P5/p5-07-thermometer-curve.py, function curves; fig:ram-thermometer -->
-<metadata id="m3-figure">{"name": "p5-07-thermometer-curve", "source": "figs/P5/p5-07-thermometer-curve.py", "function": "curves", "labels": ["fig:ram-thermometer"], "sha256": "5e51e59a0def893e99094e493e842507b1d94330f5f2f9614ae575b8cd186bb5", "kind": "graph", "alt": "Three curves of the ratio gain over loss against the temperature from 100 to 1000 K. For a step of 100 the curve is high and nearly level above 400 K. For 460 it rises steadily from nearly 0 to 0.6. For 1388 it stays near zero up to 400 K."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-thermometer-curve", "source": "figs/P5/p5-07-thermometer-curve.py", "function": "curves", "labels": ["fig:ram-thermometer"], "sha256": "361dfd740b90897d4da062a15e8ecf8bab30e6c9544e235aa13fa66f9dc30cf6", "kind": "graph", "alt": "Three curves of the ratio gain over loss against the temperature from 100 to 1000 K. For a step of 100 the curve is high and nearly level above 400 K. For 460 it rises steadily from nearly 0 to 0.6. For 1388 it stays near zero up to 400 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

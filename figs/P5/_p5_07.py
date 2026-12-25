@@ -59,20 +59,24 @@ def table(name):
         return list(csv.DictReader(f))
 
 
+def pairs(gas):
+    """The two places of each tooth that is seen on both sides."""
+    return [(float(r["left_px"]), float(r["right_px"])) for r in table("teeth.csv") if r["gas"] == gas and r["left_px"] and r["right_px"]]
+
+
 def scale(gas):
     return next(float(r["cm-1_per_pixel"]) for r in table("scale.csv") if r["gas"] == gas)
 
 
 def teeth(gas):
     """Half the distance of each pair of teeth, in cm-1."""
-    return [(float(r["right_px"]) - float(r["left_px"])) / 2 * scale(gas) for r in table("teeth.csv") if r["gas"] == gas]
+    return [(q - p) / 2 * scale(gas) for p, q in pairs(gas)]
 
 
 def strip(gas, wide):
     """The darkness of the printed plate as (shift, how much darker than its neighbours). The slow change of the grey, a mean
     over `wide` steps of the picture on both sides, is taken off."""
-    rows = [r for r in table("teeth.csv") if r["gas"] == gas]
-    middle = sum(float(r["right_px"]) + float(r["left_px"]) for r in rows) / 2 / len(rows)
+    middle = sum(p + q for p, q in pairs(gas)) / 2 / len(pairs(gas))
     points = [(int(r["px"]), float(r["grey"])) for r in table("darkness.csv") if r["gas"] == gas]
     out = []
     for k, (x, g) in enumerate(points):

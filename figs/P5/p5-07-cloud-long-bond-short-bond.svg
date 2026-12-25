@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p5-07-cloud-long-bond-short-bond from figs/P5/p5-07-cloud-long-bond-short-bond.py, function clouds; fig:ram-long-and-short -->
-<metadata id="m3-figure">{"name": "p5-07-cloud-long-bond-short-bond", "source": "figs/P5/p5-07-cloud-long-bond-short-bond.py", "function": "clouds", "labels": ["fig:ram-long-and-short"], "sha256": "3c170ed130d337a8f8d2008ec48bee77c345b700fe8f9adbd31b73599adc808c", "kind": "drawing", "alt": "Three clouds with areas to scale. Left, a small round cloud around one nucleus, helium, 0.21. Middle, an oval cloud around two hydrogen atoms at the distance of the bond, 0.79. Right, two round clouds far apart, two hydrogen atoms, 1.33."}</metadata>
+<metadata id="m3-figure">{"name": "p5-07-cloud-long-bond-short-bond", "source": "figs/P5/p5-07-cloud-long-bond-short-bond.py", "function": "clouds", "labels": ["fig:ram-long-and-short"], "sha256": "aabee6ed82210978986cee5404c6f7eec7d4dd23a43c94ea2ba7533ff212b280", "kind": "drawing", "alt": "Three clouds with areas to scale. Left, a small round cloud around one nucleus, helium, 0.21. Middle, an oval cloud around two hydrogen atoms at the distance of the bond, 0.79. Right, two round clouds far apart, two hydrogen atoms, 1.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
