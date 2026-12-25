@@ -1,0 +1,11 @@
+key: wikipediareverseosmosis2026
+type: web
+title: "Reverse osmosis"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Reverse_osmosis
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/09: "The pressure and the electricity for water from the sea."

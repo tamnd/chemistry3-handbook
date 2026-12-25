@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-08-beside-the-bond from figs/I2/i2-08-beside-the-bond.py, function beside_the_bond; fig:mlo-beside -->
-<metadata id="m3-figure">{"name": "i2-08-beside-the-bond", "source": "figs/I2/i2-08-beside-the-bond.py", "function": "beside_the_bond", "labels": ["fig:mlo-beside"], "sha256": "ab97048990e270c9ae092ee517e98e6831937d04897befb4116c554207b5bc96", "kind": "orbital", "alt": "Left: a fluoride ion with a p cloud that points at the metal, words: along the bond, sigma. Middle: a fluoride with a p cloud that stands upright to the bond, words: beside the bond, pi. Right: the clover leaf xy from above with four fluorides on the axes; each has a p cloud beside the bond whose plus half meets the plus lobe and whose minus half meets the minus lobe."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-beside-the-bond", "source": "figs/I2/i2-08-beside-the-bond.py", "function": "beside_the_bond", "labels": ["fig:mlo-beside"], "sha256": "6c984eac9e3c0e5fa0d512b21e00d0f0819a019c16622d0f8ff4a494fed91bb8", "kind": "orbital", "alt": "Left: a fluoride ion with a p cloud that points at the metal, words: along the bond, sigma. Middle: a fluoride with a p cloud that stands upright to the bond, words: beside the bond, pi. Right: the clover leaf xy from above with four fluorides on the axes; each has a p cloud beside the bond whose plus half meets the plus lobe and whose minus half meets the minus lobe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

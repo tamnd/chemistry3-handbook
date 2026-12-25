@@ -1,0 +1,57 @@
+# F7, chapter 11. The six balls of an octahedron after one move of each of the ten kinds. The still picture is figs/F7/f7-11-six-balls-under-moves.py.
+# The kinds have the order of the table of Oh. A ring marks a ball that stays at its place. The red dot shows where the upper ball went.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Kind of move, in the order of the table", vi: "Loại phép, theo thứ tự của bảng"}
+    min: 1
+    max: 10
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: stay
+    label: {en: "Balls that stay at their place", vi: "Số quả cầu ở lại chỗ của mình"}
+    digits: 0
+say:
+  start:
+    en: "The first move does nothing, and all six balls stay."
+    vi: "Phép đầu tiên không làm gì, và cả sáu quả cầu ở lại."
+  some:
+    en: "The marked balls stay. The others change places."
+    vi: "Các quả cầu được đánh dấu ở lại. Các quả cầu khác đổi chỗ."
+  none:
+    en: "Each ball goes to another place, so the number is 0."
+    vi: "Mỗi quả cầu đi đến một chỗ khác, nên con số là 0."
+checks:
+  - in: {kind: 1, turn: 0, tilt: 0}
+    out: {stay: 6, say: start}
+  - in: {kind: 2, turn: 0, tilt: 0}
+    out: {stay: 0, say: none}
+  - in: {kind: 3, turn: 0, tilt: 0}
+    out: {stay: 0, say: none}
+  - in: {kind: 4, turn: 0, tilt: 0}
+    out: {stay: 2, say: some}
+  - in: {kind: 5, turn: 0, tilt: 0}
+    out: {stay: 2, say: some}
+  - in: {kind: 6, turn: 0, tilt: 0}
+    out: {stay: 0, say: none}
+  - in: {kind: 7, turn: 0, tilt: 0}
+    out: {stay: 0, say: none}
+  - in: {kind: 8, turn: 0, tilt: 0}
+    out: {stay: 2, say: some}
+  - in: {kind: 9, turn: 0, tilt: 0}
+    out: {stay: 0, say: none}
+  - in: {kind: 10, turn: 0, tilt: 0}
+    out: {stay: 4, say: some}
