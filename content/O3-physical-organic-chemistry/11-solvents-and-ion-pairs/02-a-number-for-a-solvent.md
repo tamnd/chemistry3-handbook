@@ -2,7 +2,7 @@
 title: A number for a solvent
 ---
 
-Is 60 % ethanol "polar"? Is it more polar than methanol? Such words do not help much. In 1948 Grunwald and Winstein had a simple idea [@wikipediagrunwaldwinstein2026]. Let one reaction be the judge. How fast it goes in a liquid is the number of the liquid.
+Is 60 % ethanol "polar"? Is it more polar than methanol? (Methanol is a poison. When it is drunk, it can blind and kill [@pubchemmethanol2026].) Such words do not help much. In 1948 Grunwald and Winstein had a simple idea [@wikipediagrunwaldwinstein2026]. Let one reaction be the judge. How fast it goes in a liquid is the number of the liquid.
 
 ## The scale $Y$ {#sec:ipr-scale}
 
