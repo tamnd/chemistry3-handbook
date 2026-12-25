@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure m1-07-check-which-step from figs/M1/m1-07-check-which-step.py, function which_step; fig:rdc-which-step -->
-<metadata id="m3-figure">{"name": "m1-07-check-which-step", "source": "figs/M1/m1-07-check-which-step.py", "function": "which_step", "labels": ["fig:rdc-which-step"], "sha256": "42f4257d16f94296c8edf808a1402f83c20bf248dfe26a35f9f7fa283eaa6952", "kind": "mechanism", "alt": "Three drawings with half arrows and the letters 1, 2 and 3. In 1, a molecule with two nitrogen atoms in its middle breaks at both sides. In 2, a chain end with a dot and a molecule with a double bond. In 3, two chain ends with dots, and a hydrogen atom between them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-which-step", "source": "figs/M1/m1-07-check-which-step.py", "function": "which_step", "labels": ["fig:rdc-which-step"], "sha256": "d5693959660510585ea85ee53b6116bf782a964724353e6a3b8c881ff0973414", "kind": "mechanism", "alt": "Three drawings with half arrows and the letters 1, 2 and 3. In 1, a molecule with two nitrogen atoms in its middle breaks at both sides. In 2, a chain end with a dot and a molecule with a double bond. In 3, two chain ends with dots, and a hydrogen atom between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

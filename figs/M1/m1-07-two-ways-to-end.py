@@ -14,13 +14,13 @@ H = 3.3
             "two chains: the left one has the hydrogen atom, the right one ends in a double bond.")
 def two_ways(c):
     page(c, FULL, H)
-    d, at = scheme(c, "two-polystyrene-ends-join", 1, 0.45, 6.1, bond=0.74, rest=(1, 39), glow=(3, 31))
+    d, at = scheme(c, "two-polystyrene-ends-join", 1, 0.45, 6.15, bond=0.68, rest=(1, 39), glow=(3, 31))
     x = way(c, d.box[2] + 0.35, 6.1, 0.8)
-    scheme(c, "two-polystyrene-ends-join", 2, x + 0.4, 6.1, bond=0.74, rest=(1, 39))
+    scheme(c, "two-polystyrene-ends-join", 2, x + 0.4, 6.15, bond=0.68, rest=(1, 39))
     words(c, 13.4, 8.0, "joining: one chain", "mutedtext", "left")
     c.segment((0.2, 4.15), (13.4, 4.15), color="light", width=0.8)
     name = "polystyrene-end-takes-a-hydrogen-atom"
-    d, at = scheme(c, name, 1, 0.45, 1.75, bond=0.74, rest=(1, 39), glow=(3, 31))
+    d, at = scheme(c, name, 1, 0.35, 1.8, bond=0.66, rest=(1, 39), glow=(3, 31))
     x = way(c, d.box[2] + 0.2, 1.9, 0.7)
-    scheme(c, name, 2, x + 0.35, 1.75, bond=0.74, rest=(1, 39))
+    scheme(c, name, 2, x + 0.3, 1.8, bond=0.66, rest=(1, 39))
     words(c, 13.4, 3.7, "handing over a hydrogen atom: two chains", "mutedtext", "left")

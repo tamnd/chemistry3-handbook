@@ -27,7 +27,7 @@ def heat(c):
             c.path([f(t, a / (t + 273.15) + b) for t in np.linspace(49, 91, 40)], color=ink, width=1.3, dash=dash)
             for r in rows:
                 dot(c, f(r[0], math.log10(r[j])), kind if j == 1 else {"circle": "open", "square": "open square"}[kind], ink, 0.075)
-    words(c, *left(64, -4.05), "methyl methacrylate", TWO, "left")
+    words(c, *left(49, -3.4), "methyl methacrylate", TWO, "right")
     words(c, *left(70, -5.05), "styrene", ONE, "right")
     words(c, *right(65, 1.95), "methyl methacrylate", TWO, "right")
     words(c, *right(53, 1.1), "styrene", ONE, "right")

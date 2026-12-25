@@ -10,7 +10,7 @@ import math
 import random
 
 import numpy as np
-from _m1 import CAP, GREY, ONE, RADICAL, RIGHT, STRUT, THREE, TWO, WRONG, bead, box, chain, cross, hook, link, page, says, tint, unit, walk
+from _m1 import CAP, GREY, ONE, RADICAL, RIGHT, STRUT, THREE, TWO, WRONG, bead, box, brackets, chain, cross, hook, link, page, says, tint, unit, walk
 from _m1_numbers import GROWTH, INITIATOR, KD, MONOMER, SHARE, flory, radicals
 
 from chb import mechanism as mech
@@ -219,17 +219,17 @@ def three(c, wrong):
     way(c, 5.4, y, 0.9)
     c.segment((0.2, 7.55), (13.4, 7.55), color="light", width=0.8)
     name = "polystyrene-end-and-styrene"
-    d, _ = scheme(c, name, 1, 0.9, 5.4, bond=0.72, rest=(1,))
+    d, _ = scheme(c, name, 1, 0.9, 5.64, bond=0.63, rest=(1,))
     x = way(c, d.box[2] + 0.3, 5.6, 0.9)
     if wrong:
-        scheme(c, WRONG_WAY, 1, x + 0.5, 5.6, bond=0.72, rest=(1,), letters=(23,))
+        scheme(c, WRONG_WAY, 1, x + 0.5, 5.64, bond=0.63, rest=(1,), letters=(23,))
     else:
-        scheme(c, name, 2, x + 0.5, 5.4, bond=0.72, rest=(1,))
+        scheme(c, name, 2, x + 0.5, 5.64, bond=0.63, rest=(1,))
     c.segment((0.2, 3.72), (13.4, 3.72), color="light", width=0.8)
     name = "two-polystyrene-ends-join"
-    d, _ = scheme(c, name, 1, 0.9, 1.8, bond=0.66, rest=(1, 39))
+    d, _ = scheme(c, name, 1, 0.9, 1.85, bond=0.62, rest=(1, 39))
     x = way(c, d.box[2] + 0.35, 1.8, 0.9)
-    scheme(c, WRONG_DOT if wrong else name, 1 if wrong else 2, x + 0.5, 1.8, bond=0.66, rest=(1, 39))
+    scheme(c, WRONG_DOT if wrong else name, 1 if wrong else 2, x + 0.5, 1.85, bond=0.62, rest=(1, 39))
 
 
 # ------------------------------------------------------------------------------------------ chains of beads in a row
@@ -252,5 +252,5 @@ def living(c, x, y, n, step=0.24, r=0.09, start=True, end="*", colour="ink"):
 
 
 __all__ = ["AVOGADRO", "BACK", "CAP", "FILL", "GREY", "GROWTH", "INITIATOR", "KD", "LIVES", "MARK", "MONOMER", "NAMES", "ONE", "RADICAL", "RIGHT", "SHARE",
-           "STARTS", "THREE", "TWO", "WRONG", "WRONG_WAY", "arrow", "bead", "box", "chain", "cross", "dot", "flory", "graph", "hook", "line_fit", "lines", "link", "living",
+           "STARTS", "THREE", "TWO", "WRONG", "WRONG_WAY", "arrow", "bead", "box", "brackets", "chain", "cross", "dot", "flory", "graph", "hook", "line_fit", "lines", "link", "living",
            "page", "panel", "radicals", "runs", "says", "scheme", "sheet", "three", "throws", "tint", "unit", "walk", "wave", "way", "words"]

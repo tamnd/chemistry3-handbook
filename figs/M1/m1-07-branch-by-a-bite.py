@@ -16,18 +16,18 @@ H = 2.4
 def bite(c):
     page(c, FULL, H)
     name = "polyethylene-end-bites"
-    d, at = scheme(c, name, 1, 0.6, 3.3, bond=0.8, rest=(7,), letters=(1,), glow=(1,))
+    d, at = scheme(c, name, 1, 0.35, 3.3, bond=0.8, rest=(7,), letters=(1,), glow=(1,))
     middle = np.mean([at(k) for k in (1, 2, 3, 4, 5)], axis=0)
     for k in (1, 2, 3, 4, 5):
-        u = (at(k) - middle) / np.linalg.norm(at(k) - middle)
-        words(c, *(at(k) + (0.62 if k == 1 else 0.3) * u), str(k), "mutedtext")
-    x = way(c, d.box[2] + 0.75, 3.2, 0.8)
+        u = (at(k) - middle) / np.linalg.norm(at(k) - middle) if k < 5 else np.array([-0.95, 0.1])
+        words(c, *(at(k) + (0.65 if k == 1 else 0.3) * u), str(k), "mutedtext")
+    x = way(c, d.box[2] + 0.55, 3.2, 0.8)
     e, to = scheme(c, name, 2, x + 0.45, 3.2, bond=0.72, rest=(7,), glow=(5,))
-    for k in (2, 3, 4):
-        words(c, to(k)[0] + (0.26 if k > 2 else -0.26), to(k)[1], str(k), "mutedtext")
+    for k in (1, 2, 3, 4):
+        words(c, to(k)[0] + (0.26 if k in (2, 4) else -0.28), to(k)[1], str(k), "mutedtext")
     x = way(c, e.box[2] + 0.4, 3.2, 0.8)
-    s = 0.62
-    places = [(x + 0.55 + s * k, 1.75 + 0.36 * (k % 2)) for k in range(8)]
+    s = 0.58
+    places = [(x + 0.4 + s * k, 1.75 + 0.36 * (k % 2)) for k in range(8)]
     c.path(places, color="ink", width=0.9)
     wave(c, places[0], places[1])
     wave(c, places[-1], places[-2])

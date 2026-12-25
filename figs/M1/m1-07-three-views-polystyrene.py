@@ -1,7 +1,7 @@
 """M1, Chapter 7: three views polystyrene."""
 
 import numpy as np
-from _m1_07 import GREY, ONE, page, tint, unit, wave, words
+from _m1_07 import GREY, ONE, brackets, page, tint, unit, wave, words
 
 from chb.figlib import FULL, figure, molecules
 
@@ -40,4 +40,5 @@ def views(c):
         ring = [(px + r * np.sin(np.pi * j / 3), py + 0.5 + r - r * np.cos(np.pi * j / 3)) for j in range(6)]
         c.path(ring, color="ink", width=0.9, closed=True)
         c.circle((px, py + 0.5 + r), 0.24, n=40, color="ink", width=0.7)
-    unit(c, molecules.structure("structures/styrene.yaml"), (11.9, 1.75), bond=0.72)
+    unit(c, molecules.structure("structures/styrene.yaml"), (11.9, 1.9), n="", bond=0.72)
+    brackets(c, 10.85, 0.95, 12.95, 4.45, "n")

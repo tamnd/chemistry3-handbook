@@ -1,6 +1,6 @@
 """M1, Chapter 7: electron moves on."""
 
-from _m1_07 import page, scheme, way, words
+from _m1_07 import lines, page, scheme, way, words
 
 from chb.figlib import FULL, figure
 
@@ -26,4 +26,4 @@ def moves_on(c):
     d, at = scheme(c, name, 1, 0.75, 1.6, bond=0.8, group=(42,), glow=(41,))
     x = way(c, d.box[2] + 0.45, 1.9, 0.9)
     e, to = scheme(c, name, 2, x + 0.75, 1.6, bond=0.8, group=(42,), glow=(22,))
-    words(c, e.box[2] + 0.35, 1.9, "a new chain with one unit", "mutedtext", "right")
+    lines(c, e.box[2] + 0.3, 2.1, ("a new chain", "with one unit"), "mutedtext", "right")

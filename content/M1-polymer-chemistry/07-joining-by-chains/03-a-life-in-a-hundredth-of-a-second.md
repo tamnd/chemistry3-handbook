@@ -27,7 +27,7 @@ Forty lives in one hour, one in each row, drawn by lot. Each life is drawn as a 
 Spend a minute with @fig:rdc-one-hour. An hour has 85,000 such lives, one after the other. A chain that was born in the first minute has been dead for 59 minutes. It does not grow any more, and it will not wake up. The chains that you find in the flask after an hour are nearly all dead, and they were made one by one, all through the hour. *This* is the picture to keep. The chains do not grow together. They are made one after the other, each of them in a moment.
 
 ::: figure fig:rdc-life-steps {fig=m1-07-life-of-one-radical interactive=life-of-one-radical width=1}
-**Step through one life.** A radical starts, takes up one unit after the other, and meets a second chain. Read the clock below the picture. The constants are those of styrene at 60 °C, and this chain has the mean life.
+**Step through one life.** A radical starts, takes up one unit after the other, and meets a second chain. Read the clock below the picture. The numbers are mean values of the model for styrene at 60 °C. In a real flask the gaps are not equal.
 :::
 
 ## Units for each start {#sec:rdc-units}

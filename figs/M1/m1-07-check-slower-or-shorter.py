@@ -25,5 +25,5 @@ def slower_check(c):
     words(c, *f(5.6, 34), "Q", TWO)
     for m, ink, dash, w in ((2.4, GREY, "solid", 3.0), (0.8, ONE, "dashed", 1.6)):
         g.curve(lambda x, m=m: (x / m) * math.exp(1 - x / m), 0, 10, color=ink, width=w, dash=dash, n=160)
-    words(c, *g(1.75, 0.95), "P", ONE)
-    words(c, *g(5.1, 0.85), "nothing added", GREY)
+    words(c, *g(2.6, 0.56), "P", ONE)
+    words(c, *g(4.1, 0.98), "nothing added", GREY, "right")

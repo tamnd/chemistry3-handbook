@@ -209,6 +209,30 @@ symbols:
     concept: chain-length
     volume: M1/07-joining-by-chains
     local: false
+  - latex: \tau
+    macro: ""
+    meaning: "mean life of a growing chain, one over twice the rate constant of the end times the radicals"
+    concept: ""
+    volume: M1/07-joining-by-chains
+    local: true
+  - latex: C
+    macro: ""
+    meaning: "transfer constant: the rate constant of the transfer divided by the one of the growth"
+    concept: ""
+    volume: M1/07-joining-by-chains
+    local: true
+  - latex: \lambda
+    macro: ""
+    meaning: "share of the deaths in which a hydrogen atom is handed over and two chains stay"
+    concept: ""
+    volume: M1/07-joining-by-chains
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "chance that a growing chain takes one more unit before it ends"
+    concept: ""
+    volume: M1/07-joining-by-chains
+    local: true
   - latex: T_\mathrm{c}
     macro: ""
     meaning: "ceiling temperature, always with its concentration; no critical temperature"

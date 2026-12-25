@@ -14,9 +14,9 @@ H = 1.75
             "molecule of nitrogen between two radicals with one dot each, all three inside a dashed ring, the cage.")
 def birth(c):
     page(c, FULL, H)
-    d, _ = scheme(c, "aibn-breaks", 1, 0.35, 2.3, bond=0.86)
-    x = way(c, d.box[2] + 0.25, 2.3, 0.8)
-    e, at = scheme(c, "aibn-breaks", 2, x + 0.55, 2.3, bond=0.78, glow=(1, 8))
+    d, _ = scheme(c, "aibn-breaks", 1, 0.25, 2.3, bond=0.8)
+    x = way(c, d.box[2] + 0.2, 2.3, 0.8)
+    e, at = scheme(c, "aibn-breaks", 2, x + 0.45, 2.3, bond=0.72, glow=(1, 8))
     x0, _, x1, _ = e.box
     c.rounded_rect(x0 - 0.22, 1.05, x1 + 0.22, 3.55, 0.5, color=GREY, width=1.0, dash="dashed")
     words(c, (d.box[0] + d.box[2]) / 2, 0.5, "AIBN")

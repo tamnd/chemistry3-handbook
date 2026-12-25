@@ -20,6 +20,6 @@ def pairs(c):
     dot(c, f(0.1, law(0.1)), "circle", RADICAL, 0.1)
     dot(c, f(0.63, law(0.63)), "square", TWO, 0.1)
     words(c, *f(0.14, 1.56), "styrene, 1.60", RADICAL, "right")
-    words(c, *f(0.63, 1.83), "methyl methacrylate, 1.93", TWO, "center")
+    words(c, *f(0.45, 1.75), "methyl methacrylate, 1.93", TWO, "right")
     words(c, 9.3, f(0, 1.5)[1], "left end: all join in pairs", "mutedtext", "right")
     words(c, 9.3, f(0, 2.0)[1], "right end: none join", "mutedtext", "right")

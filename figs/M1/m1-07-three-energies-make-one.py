@@ -14,7 +14,7 @@ H = 2.4
 def energies(c):
     page(c, FULL, H)
     for x0, title, sign, total in ((1.35, "speed", 1, 88.0), (8.0, "length", -1, -48.0)):
-        f = graph(c, (0, 4), (-55, 110), (x0, 0.95, x0 + 5.3, 5.2), (), (-50, 0, 50, 100), "", title + ", in kJ/mol")
+        f = graph(c, (0, 4), (-75, 110), (x0, 0.95, x0 + 5.3, 5.2), (), (-50, 0, 50, 100), "", title + ", in kJ/mol")
         c.path([f(0, 0), f(4, 0)], color="ink", width=1.0)
         level = 0
         for k, (v, ink, name) in enumerate(((32.5, ONE, "growth"), (sign * 68.0, RADICAL, "half birth"), (-12.5, THREE, "half end"), (total, GREY, "sum"))):

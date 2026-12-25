@@ -7,7 +7,7 @@ from chb.figlib.tikz import Canvas
 
 
 H = 1.6
-SMALL = 0.56
+SMALL = 0.5
 
 
 @figure("m1-07-check-which-step", size=(FULL, H), aspect="auto", kind="mechanism",

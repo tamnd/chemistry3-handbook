@@ -14,9 +14,9 @@ H = 1.75
             "carbon atom beside the ring.")
 def the_start(c):
     page(c, FULL, H)
-    d, at = scheme(c, "aibn-radical-and-styrene", 1, 0.35, 2.4, bond=0.86, glow=(1,))
+    d, at = scheme(c, "aibn-radical-and-styrene", 1, 0.35, 2.4, bond=0.78, glow=(1,))
     x = way(c, d.box[2] + 0.35, 2.4, 0.9)
-    e, to = scheme(c, "aibn-radical-and-styrene", 2, x + 0.45, 2.4, bond=0.86, glow=(22,))
+    e, to = scheme(c, "aibn-radical-and-styrene", 2, x + 0.45, 2.4, bond=0.78, glow=(22,))
     words(c, at(1)[0], 0.4, "radical")
     words(c, at(22)[0], 0.4, "styrene")
     words(c, to(22)[0] + 0.45, to(22)[1] + 0.55, "beside the ring", "mutedtext", "right")
