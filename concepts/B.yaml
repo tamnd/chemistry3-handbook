@@ -367,7 +367,7 @@
     vi: hệ số hô hấp
   forms:
     en: [respiratory quotients]
-  home: B2/01-a-calorie-on-the-table
+  home: B2/01-a-calorie-on-the-table/04-the-gas-tells-the-fuel
   prerequisites: [metabolic-pathway]
 - id: mass-action-ratio
   term:

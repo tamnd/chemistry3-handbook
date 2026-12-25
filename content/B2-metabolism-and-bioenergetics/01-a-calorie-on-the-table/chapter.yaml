@@ -1,0 +1,32 @@
+title: "A Calorie on the Table"
+budget: 36
+concepts: [respiratory-quotient]
+figures:
+  - b2-01-opening-two-nuts
+  - b2-01-three-views-two-nuts
+  - b2-01-field-bomb
+  - b2-01-per-mole-per-gram
+  - b2-01-where-the-oxygen-counts
+  - b2-01-check-which-fuel
+  - b2-01-same-start-same-end
+  - b2-01-many-small-steps
+  - b2-01-check-two-roads
+  - b2-01-read-a-label
+  - b2-01-three-factors
+  - b2-01-protein-leaves-urea
+  - b2-01-check-a-label
+  - b2-01-gas-in-gas-out
+  - b2-01-ratio-line
+  - b2-01-check-ratio
+  - b2-01-lamp-kettle-person
+  - b2-01-a-day-in-four-units
+  - b2-01-heat-must-leave
+  - b2-01-map-the-door
+  - b2-01-lab-label-table
+  - b2-01-lab-misses
+  - b2-01-error-energy-in-the-nut
+  - b2-01-summary-first-books
+  - b2-01-problem-three-fuels
+sims: []
+data: [heats-of-fuels, man-in-the-box]
+sources: [atwaterbenedict1903, maskiewicz2012, nistalanine2026, nistethanol2026, nistglucose2026, nistpalmitic2026, nisturea2026, wikipediaatwater2026, wikipediafoodenergy2026, wikipediarespiratoryquotient2026, wolfson2014]
