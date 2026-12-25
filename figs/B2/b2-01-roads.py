@@ -162,7 +162,7 @@ def factors(c):
 def urea(c):
     page(c, FULL, 2.3)
     ala, ox, co2, water, u = (structure(f"structures/{n}.yaml") for n in ("alanine-l", "oxygen", "carbon-dioxide", "water", "urea"))
-    out = row(c, [2, ala, "+", 6, ox, "->", 5, co2, "+", 5, water, "+", u], at=(0.25, 3.3), gap=0.2, draw=skeletal, bond=0.8)
+    out = row(c, [2, ala, "+", 6, ox, "->", 5, co2, "+", 5, water, "+", u], at=(0.25, 3.3), gap=0.2, draw=lambda c, m, **kw: skeletal(c, m, **kw, **({"letters": "all"} if m is co2 else {})), bond=0.8)
     x0, y0, x1, y1 = out[-1].box
     c.rounded_rect(x0 - 0.12, y0 - 0.2, x1 + 0.12, y1 + 0.2, 0.15, color=PROTEIN, width=1.4)
     words(c, x1 + 0.1, y0 - 0.65, "urea: has all the nitrogen,", PROTEIN, pos="left")

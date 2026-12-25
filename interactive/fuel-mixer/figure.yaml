@@ -1,0 +1,44 @@
+# B2, chapter 1. One mole of oxygen burns glucose and palmitic acid; x is the share of the oxygen that goes to glucose.
+# RQ = x + (1 - x) 16/23, heat = x 2805/6 + (1 - x) 9977.6/23, masses x 180.16/6 and (1 - x) 256.42/23. The heats are those of
+# data/B2/heats-of-fuels. The still picture is figs/B2/b2-01-gas.py (b2-01-ratio-line).
+inputs:
+  - key: x
+    label: {en: "Share of the oxygen that goes to sugar", vi: "Phần oxygen dành cho đường"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+readout:
+  - key: rq
+    label: {en: "Ratio of the gases, RQ", vi: "Tỉ số giữa hai khí, RQ"}
+    digits: 2
+  - key: heat
+    label: {en: "Heat for one mole of oxygen", vi: "Nhiệt cho một mol oxygen"}
+    unit: "kJ"
+    digits: 0
+  - key: sugar
+    label: {en: "Mass of sugar", vi: "Khối lượng đường"}
+    unit: "g"
+    digits: 1
+  - key: fat
+    label: {en: "Mass of fat", vi: "Khối lượng chất béo"}
+    unit: "g"
+    digits: 1
+say:
+  fat:
+    en: "Mostly fat. The ratio is low, and few grams of fuel are enough."
+    vi: "Phần lớn là chất béo. Tỉ số thấp, và chỉ cần ít gam nhiên liệu."
+  mix:
+    en: "The ratio has moved a lot, and the heat has moved only a little."
+    vi: "Tỉ số đã đổi nhiều, còn nhiệt chỉ đổi một chút."
+  sugar:
+    en: "Mostly sugar. The ratio is near one, and the fuel is heavy, because it brings oxygen of its own."
+    vi: "Phần lớn là đường. Tỉ số gần bằng một, và nhiên liệu nặng, vì nó mang sẵn oxygen của mình."
+checks:
+  - in: {x: 0}
+    out: {rq: 0.69565217, heat: 433.80869565, sugar: 0, fat: 11.14869565, say: fat}
+  - in: {x: 50}
+    out: {rq: 0.84782609, heat: 450.65434783, sugar: 15.01333333, fat: 5.57434783, say: mix}
+  - in: {x: 100}
+    out: {rq: 1, heat: 467.5, sugar: 30.02666667, fat: 0, say: sugar}
