@@ -34,7 +34,7 @@ Each dot is one day at one place. If the box were right, all dots would lie on t
 
 Why too high? One reason you can see if you sort the days by the humidity (@fig:trc-humid). Below 30 percent the box is nearly right. Above 70 percent it shows twice as much as there is.
 
-Salt from the air of a city draws water, as salt in a shaker does on a humid day. The grain swells to a drop. A larger drop throws more light to the side, so the box reports more dust. The station takes most of the water away before it weighs. The water is there, but it is not what the law calls dust.
+Salt from the air of a city draws water, as salt in a shaker does on a humid day. The grain swells to a drop. A larger drop throws more light to the side, so the box reports more dust. The filter of a station first lies for a day in air of 30 to 40 percent humidity, and only then is it weighed [@cfr50appendixl2023]. The water in the box is there, but it is not what the law calls dust.
 
 ::: figure fig:trc-humid {fig=e2-13-humid-days width=1}
 What the box says for each microgram of the station, on days of different humidity. The full bars are the box as it is sold, and the thin line marks where it would be right. The open marks show the box after the correction. The humidity is that inside the box. Computed from the pairs [@barkjohn2021].
@@ -94,7 +94,7 @@ What are they good for, then? For all questions that need a *place* or an *hour*
 
 And what are they not good for? For the question whether a limit was broken. For this you need the station.
 
-**How far can one trust a cheap sensor?** People who write about it still argue. One side points to maps with thousands of points where nothing was before. The other side says that the correction was found with boxes in the hands of public offices, on good days, at places that are no fair sample of a country. Nobody knows what a box shows after five years on a wall full of cobwebs. This is measured less often than one would think. Both sides agree about the first step: hang it beside a station, and then believe it, for this place and for this dust.
+And there is dust that such a box hardly sees at all. Large grains, as in a storm of dust from a dry field, throw their light otherwise than small ones, and then the box shows too little [@barkjohn2021]. So the first step is always the same: hang it beside a station. After that, believe it for this place and for this dust. What people still argue about is in @sec:trc-ledger.
 
 ::: check chk:trc-sensors
 1. All boxes of a town show 30 µg/m³ on a humid evening, and the only station shows 15. A neighbour says: "Forty against one." What do you say?

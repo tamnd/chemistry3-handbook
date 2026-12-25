@@ -53,7 +53,7 @@ The United States set 4 ng/L of PFOA as a limit for drinking water in April 2024
 *The sum.* PFOA has 414 g/mol. So 4 ng are $4\times 10^{-9}/414 = 9.7\times 10^{-12}$ mol. A litre of water has $1000/18.0 = 55.6$ mol. The ratio is
 $$ \frac{55.6}{9.7\times 10^{-12}} = 5.7\times 10^{12} . $$
 
-*What this means:* one molecule in six million millions. If you counted one molecule of water in each second, you would meet the first PFOA after 180,000 years. But the litre has $5.8\times 10^{12}$ molecules of PFOA in it. "Hardly any" and "very many" are both true (@fig:trc-three-views).
+*What this means:* one molecule in six million millions. If you counted one molecule of water in each second, you would meet the first PFOA after 180,000 years. But the litre has $5.8\times 10^{12}$ molecules of PFOA in it. "Hardly any" and "a great many" are both true (@fig:trc-three-views).
 :::
 
 ::: figure fig:trc-three-views {fig=e2-13-three-views-trace width=1}

@@ -6,7 +6,7 @@ This is a lab on paper with real numbers. A water works in the United States had
 
 ## The list {#sec:trc-list}
 
-::: lab lab:trc-thirty-results (What does the works have in its water?) {kind=data data=two-rounds}
+::: lab lab:trc-ten-values (What does the works have in its water?) {kind=data data=two-rounds}
 
 You need the table, paper and three quarters of an hour. All numbers are PFOA in ng/L. The reporting limit was 4 ng/L. The places A, B and D take their water from a river, and the other nine take it from wells. The river was asked four times in a year and the wells twice, half a year apart or less.
 
@@ -61,4 +61,4 @@ But careful with the word "above". The samples were taken before the limit was m
 
 **What they do not tell.** They do not say where the PFOA comes from. They say nothing about the days between the samples, and four days are few for a river (@sec:trc-days). At place A the highest of the four values is more than twice the lowest.
 
-*How good are the numbers?* The laboratories had to show that they can find the reporting limit again to within a factor of one and a half. So 4.1 and 4.0 are not two different amounts. They are the same line, seen twice.
+*How good are the numbers?* The method asks that a sample made up near the limit is found again to within 50 percent of its true value [@epamethod5332019]. So 4.1 and 4.0 are not two different amounts. They are the same line, seen twice.
