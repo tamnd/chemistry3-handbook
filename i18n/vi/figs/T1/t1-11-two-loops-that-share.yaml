@@ -1,0 +1,7 @@
+"left loop: a, b, c": "vòng trái: a, b, c"
+"right loop: b, d, e": "vòng phải: b, d, e"
+"b is in both lists,": "b có trong cả hai,"
+"so cut at b": "vậy hãy cắt ở b"
+"A cut at a opens": "Cắt ở a thì chỉ"
+"the left loop only.": "mở được vòng trái."
+"Four boxes. A thick arrow b runs down from box 1 to box 2 in the middle. From box 2 one way goes left through box 3 back to box 1, with the arrows c and a. The other way goes right through box 4 back to box 1, with the arrows d and e. A pair of scissors stands at b. Beside it: left loop a, b, c; right loop b, d, e; b stands in both lists.": "Bốn hộp. Một mũi tên đậm b chạy từ hộp 1 xuống hộp 2 ở giữa. Từ hộp 2, một đường đi sang trái qua hộp 3 về lại hộp 1, với các mũi tên c và a. Đường kia đi sang phải qua hộp 4 về lại hộp 1, với các mũi tên d và e. Một cái kéo đứng ở b. Bên cạnh ghi: vòng trái a, b, c; vòng phải b, d, e; b có trong cả hai danh sách."
