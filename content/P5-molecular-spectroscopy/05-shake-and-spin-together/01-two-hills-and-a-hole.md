@@ -29,7 +29,7 @@ The letters are three neighbours of the alphabet, P, Q, R, for minus one, zero, 
 Try the ends of this rule. There is a line R(0): a molecule that does not turn begins to turn. There is no line P(0), because a molecule that does not turn cannot turn slower. The P branch begins with P(1).
 
 ::: figure fig:hcl-all-arrows {fig=p5-05-two-ladders-all-arrows width=1}
-The turning levels in $v$ = 0 and in $v$ = 1, with the first arrows of both branches. The gap between the two ladders is drawn much too small: it is nearly fifty times as large as the first four rungs together.
+The turning levels in $v$ = 0 and in $v$ = 1, with the first arrows of both branches. The gap between the two ladders is drawn much too small: it is 23 times as large as the first four rungs together.
 :::
 
 ::: figure fig:hcl-build {fig=p5-05-build-the-band width=1 interactive=build-the-band}
