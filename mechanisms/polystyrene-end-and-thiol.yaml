@@ -1,0 +1,12 @@
+# Chain transfer. Atom 1 stands for the rest of the chain and atom 42 for the group R of the thiol.
+id: polystyrene-end-and-thiol
+name: the growing end of polystyrene and a thiol
+states:
+  - smiles: "[CH3:1][CH2:2][CH:3][C:4]1=[CH:5][CH:6]=[CH:7][CH:8]=[CH:9]1.[H:40][S:41][CH3:42]"
+    xy: {1: [0, 0], 2: [1.05, 0.36], 3: [2.1, 0], 4: [2.1, -0.95], 5: [1.373, -1.37], 6: [1.373, -2.21], 7: [2.1, -2.63], 8: [2.827, -2.21], 9: [2.827, -1.37], 40: [3.5, 0.3], 41: [4.5, 0.3], 42: [5.45, 0]}
+    arrows:
+      - {from: 3, to: 3-40, electrons: 1}
+      - {from: 40-41, to: 3-40, electrons: 1}
+      - {from: 40-41, to: 41, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][CH:3]([C:4]1=[CH:5][CH:6]=[CH:7][CH:8]=[CH:9]1)[H:40].[S:41][CH3:42]"
+    xy: {1: [0, 0], 2: [1.05, 0.36], 3: [2.1, 0], 4: [2.1, -0.95], 5: [1.373, -1.37], 6: [1.373, -2.21], 7: [2.1, -2.63], 8: [2.827, -2.21], 9: [2.827, -1.37], 40: [3.15, 0.36], 41: [4.85, 0.36], 42: [5.8, 0]}
