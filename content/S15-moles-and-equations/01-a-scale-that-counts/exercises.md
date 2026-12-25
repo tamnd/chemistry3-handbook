@@ -54,7 +54,7 @@ A drop of water has a volume of 0.050 cm³ and is about 4.6 mm wide. In water ea
 
 ::: exercise exr:gra-find-the-error {level=2 kind=computation}
 One grain of sugar has $6 \times 10^{-4}$ g. A pupil asks how many grains are in 3 g. She writes:
-$$ \frac{3}{6 \times 10^{-4}} = 0.5 \times 10^{-4} = 5 \times 10^{-5}. $$
+$$ \frac{3}{6 \times 10^{-4}} = \qty{0.5e-4}{} = 5 \times 10^{-5}. $$
 (a) How can you see without a calculator that this is wrong? (b) Find the wrong step. (c) What is the right number?
 :::
 

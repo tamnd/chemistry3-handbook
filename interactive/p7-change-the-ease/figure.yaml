@@ -1,0 +1,48 @@
+# P7, chapter 8. The equation of Goldman at 37 °C for potassium and sodium, with the cell of the chapter: inside 100 mmol/L of potassium and 12 of
+# sodium, outside 145 of sodium. The still picture is figs/P7/p7-08-change-the-ease.py. The dotted curve has 4 mmol/L of potassium outside.
+inputs:
+  - key: p
+    label: {en: "Ease of sodium divided by ease of potassium, power of ten", vi: "Độ thấm của natri chia cho độ thấm của kali, số mũ của 10"}
+    min: -4
+    max: 4
+    step: 0.25
+    start: -2
+  - key: o
+    label: {en: "Potassium outside (mmol/L)", vi: "Kali bên ngoài (mmol/L)"}
+    min: 1
+    max: 20
+    step: 1
+    start: 4
+readout:
+  - key: ratio
+    label: {en: "Ease of sodium divided by ease of potassium", vi: "Độ thấm của natri chia cho độ thấm của kali"}
+    digits: 4
+  - key: mv
+    label: {en: "Voltage, inside minus outside", vi: "Điện áp, trong trừ ngoài"}
+    unit: "mV"
+    digits: 1
+  - key: ek
+    label: {en: "Balance voltage of potassium", vi: "Điện áp cân bằng của kali"}
+    unit: "mV"
+    digits: 1
+say:
+  potassium:
+    en: "The voltage is nearer to the balance of potassium. In this half, a change of the potassium outside moves it. Open more doors for sodium and it walks up."
+    vi: "Điện áp gần với cân bằng của kali hơn. Ở nửa này, thay đổi lượng kali bên ngoài làm điện áp dịch chuyển. Mở thêm cửa cho natri thì điện áp đi lên."
+  sodium:
+    en: "The voltage is nearer to the balance of sodium. Far on this side, the potassium outside hardly counts. The voltage never leaves the band between the two balances."
+    vi: "Điện áp gần với cân bằng của natri hơn. Càng xa về phía này, lượng kali bên ngoài càng ít ảnh hưởng. Điện áp không bao giờ ra khỏi dải giữa hai mức cân bằng."
+# computed again in Python as differences of logarithms
+checks:
+  - in: {p: -2, o: 4}
+    out: {ratio: 0.01, mv: -77.79472612153903, ek: -86.02979689822467, say: potassium}
+  - in: {p: 0, o: 4}
+    out: {ratio: 1.0, mv: 7.629056280571391, ek: -86.02979689822467, say: sodium}
+  - in: {p: 4, o: 4}
+    out: {ratio: 10000.0, mv: 66.57602406087105, ek: -86.02979689822467, say: sodium}
+  - in: {p: -4, o: 1}
+    out: {ratio: 0.0001, mv: -122.69638065111577, ek: -123.08081371810515, say: potassium}
+  - in: {p: -1, o: 20}
+    out: {ratio: 0.1, mv: -28.76161177889685, ek: -43.01489844911235, say: potassium}
+  - in: {p: 1.5, o: 10}
+    out: {ratio: 31.622776601683793, mv: 60.40496605368196, ek: -61.540406859052574, say: sodium}

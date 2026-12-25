@@ -1,0 +1,12 @@
+key: usgsplatinum2025
+type: report
+authors: [Ruth F. Schulte]
+title: "Mineral Commodity Summaries 2025: Platinum-Group Metals"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-platinum-group.pdf
+accessed: 2026-12-24
+open: true
+note: "Average price of platinum in 2024, an estimate, 950 dollars per troy ounce."
+uses:
+  T1/12: "One mark on the ruler of prices, an estimate for 2024."

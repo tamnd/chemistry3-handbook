@@ -1,0 +1,13 @@
+key: chapman1930
+type: article
+authors:
+  - "S. Chapman"
+title: "A theory of upper-atmospheric ozone"
+journal: Memoirs of the Royal Meteorological Society
+volume: 3
+year: 1930
+pages: "103-125"
+open: false
+note: "Named for its title and its date only; the paper itself was not opened. What the text says about it comes from match2025."
+uses:
+  E2/04: "The date of the four reactions; title only."

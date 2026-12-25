@@ -1,0 +1,11 @@
+key: londonchart1953
+type: web
+title: "Deaths, air pollution and temperature during December, 1952, in Greater London (chart of the Committee on Air Pollution, 1953)"
+year: 1953
+publisher: "Wikimedia Commons"
+url: https://commons.wikimedia.org/wiki/File:1952_Great_London_Smog_mortality.png
+accessed: 2026-12-24
+open: true
+note: "Public domain. We read the numbers from the picture; they are in data/E2/london-1952."
+uses:
+  E2/05: "Deaths, sulfur dioxide and smoke on each day from 1 to 15 December 1952."

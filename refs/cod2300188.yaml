@@ -1,0 +1,11 @@
+key: cod2300188
+type: web
+title: "Crystallography Open Database, entry 2300188: bis(1,10-phenanthroline)bis(thiocyanato)iron(II), low spin at 15 K"
+publisher: Crystallography Open Database
+year: 2007
+url: https://www.crystallography.net/cod/2300188.html
+accessed: 2026-12-24
+open: true
+note: "P b c n, 15 K. From V. Legrand and others, Journal of Applied Crystallography 40, 2007, pages 1076 to 1088, doi 10.1107/S0021889807040149. The same crystal as the entry 2300187."
+uses:
+  I2/06: "Iron to nitrogen 193.7, 198.0 and 199.3 pm, and the coordinates of the molecule, computed from the record."
