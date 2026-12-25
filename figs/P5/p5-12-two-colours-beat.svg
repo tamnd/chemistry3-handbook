@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure p5-12-two-colours-beat from figs/P5/p5-12-two-colours-beat.py, function draw; fig:ftr-beat -->
-<metadata id="m3-figure">{"name": "p5-12-two-colours-beat", "source": "figs/P5/p5-12-two-colours-beat.py", "function": "draw", "labels": ["fig:ftr-beat"], "sha256": "1dafe4d757e3d7c397bec652231a1824afa9f2ecd2b934c07fe2eaee0532b2b7", "kind": "graph", "alt": "Three lines against the difference of the ways from 0 to 40 micrometres. The first is a wave of 2000, the second a slightly faster wave of 2400 waves per centimetre. The third is their sum: it is high at 0, rests at 12.5 micrometres, and is high again at 25."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-two-colours-beat", "source": "figs/P5/p5-12-two-colours-beat.py", "function": "draw", "labels": ["fig:ftr-beat"], "sha256": "597c5c771fc5f7f4321cb8dc416a29a0bc1b5e035133fd8a2ed65b310ebbcb8c", "kind": "graph", "alt": "Three lines against the difference of the ways from 0 to 40 micrometres. The first is a wave of 2000, the second a slightly faster wave of 2400 waves per centimetre. The third is their sum: it is high at 0, rests at 12.5 micrometres, and is high again at 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

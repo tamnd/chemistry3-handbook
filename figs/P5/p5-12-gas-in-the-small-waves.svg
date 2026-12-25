@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p5-12-gas-in-the-small-waves from figs/P5/p5-12-gas-in-the-small-waves.py, function draw; fig:ftr-gas-or-not -->
-<metadata id="m3-figure">{"name": "p5-12-gas-in-the-small-waves", "source": "figs/P5/p5-12-gas-in-the-small-waves.py", "function": "draw", "labels": ["fig:ftr-gas-or-not"], "sha256": "787df1a4cd055d878524668bf7753f1088f3851dc7e52c5209a14897d95e579b", "kind": "graph", "alt": "Two lines from 0.3 to 2.4 millimetres of the way. The upper one, with hydrogen chloride, has four packets of waves, at about 0.5, 1.1, 1.7 and 2.2 millimetres, between 300 and 800 millionths high. The lower one, without gas, is flat."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-gas-in-the-small-waves", "source": "figs/P5/p5-12-gas-in-the-small-waves.py", "function": "draw", "labels": ["fig:ftr-gas-or-not"], "sha256": "92b40672409d01e136a3bd7142bb2dc1d882871970c294596a48a6380a6187f3", "kind": "graph", "alt": "Two lines from 0.3 to 2.4 millimetres of the way. The upper one, with hydrogen chloride, has four packets of waves, at about 0.5, 1.1, 1.7 and 2.2 millimetres, between 300 and 800 millionths high. The lower one, without gas, is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="212.67pt" viewBox="0 0 367.61 212.67">
 <!-- figure p5-12-in-step-out-of-step from figs/P5/p5-12-in-step-out-of-step.py, function draw; fig:ftr-in-step -->
-<metadata id="m3-figure">{"name": "p5-12-in-step-out-of-step", "source": "figs/P5/p5-12-in-step-out-of-step.py", "function": "draw", "labels": ["fig:ftr-in-step"], "sha256": "7882e863596d88156007348d0402ad7e36595c0b17c77b7edad1d8396cd9cf5c", "kind": "graph", "alt": "Three columns. In the first the two waves lie on one another, and their sum is twice as high. In the second one wave is a quarter of a wave late, and the sum is 1.4 times as high. In the third it is half a wave late, crest falls on trough, and the sum is a flat line."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-in-step-out-of-step", "source": "figs/P5/p5-12-in-step-out-of-step.py", "function": "draw", "labels": ["fig:ftr-in-step"], "sha256": "a280a005609ceccaadfbf8b3815e2f5489c595ae41b41e4f0fab2eae89029f2c", "kind": "graph", "alt": "Three columns. In the first the two waves lie on one another, and their sum is twice as high. In the second one wave is a quarter of a wave late, and the sum is 1.4 times as high. In the third it is half a wave late, crest falls on trough, and the sum is a flat line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,5 +45,5 @@ def draw(c):
         say(c, x0 + 3.35, 3.9, f"width {width(y):.1f} cm⁻¹", pos="right", color=ink)
     say(c, x0 + 5.4, 5.05, "way, cm", pos="left", color=GREY)
     b.names("distance from the line, cm⁻¹")
-    say(c, 1.4, 1.35, "ears, below zero", pos="right")
+    say(c, 1.9, 2.75, "ears", pos="right")
     says(c, 5.2, 0.32, "calculated")

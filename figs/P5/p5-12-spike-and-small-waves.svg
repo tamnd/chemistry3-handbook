@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.73pt" height="219.22pt" viewBox="0 0 359.73 219.22">
 <!-- figure p5-12-spike-and-small-waves from figs/P5/p5-12-spike-and-small-waves.py, function draw; fig:ftr-parts -->
-<metadata id="m3-figure">{"name": "p5-12-spike-and-small-waves", "source": "figs/P5/p5-12-spike-and-small-waves.py", "function": "draw", "labels": ["fig:ftr-parts"], "sha256": "11e261cfed040603b2660406a454b6155c79de5647b99cdf9f3cbb4cafcbf0f5", "kind": "graph", "alt": "Left, the first tenth of a millimetre: a high spike, then slow waves that die away, both marked as belonging to the rod. Right, the way from 0.1 to 6 millimetres, enlarged a thousand times: packets of small waves that belong to the gas, one about every half millimetre."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-spike-and-small-waves", "source": "figs/P5/p5-12-spike-and-small-waves.py", "function": "draw", "labels": ["fig:ftr-parts"], "sha256": "f27058c9536e52f8c93988c00e5d6d72aac5f421aa471d578ed027435c01ceeb", "kind": "graph", "alt": "Left, the first tenth of a millimetre: a high spike, then slow waves that die away, both marked as belonging to the rod. Right, the way from 0.1 to 6 millimetres, enlarged a thousand times: packets of small waves that belong to the gas, one about every half millimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

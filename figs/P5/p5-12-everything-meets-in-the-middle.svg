@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.34pt" height="248.67pt" viewBox="0 0 373.34 248.67">
 <!-- figure p5-12-everything-meets-in-the-middle from figs/P5/p5-12-everything-meets-in-the-middle.py, function draw; fig:ftr-twenty -->
-<metadata id="m3-figure">{"name": "p5-12-everything-meets-in-the-middle", "source": "figs/P5/p5-12-everything-meets-in-the-middle.py", "function": "draw", "labels": ["fig:ftr-twenty"], "sha256": "7964783d36de60c78aeb2f869fc247755c315bfa55e07cf0a00add2e6a58b87c", "kind": "graph", "alt": "Twenty thin waves, one above the other, from slow at the bottom to fast at the top. At the place zero all of them are at their top, elsewhere they are not in step. Below them stands their sum: one high spike at zero and small waves on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-everything-meets-in-the-middle", "source": "figs/P5/p5-12-everything-meets-in-the-middle.py", "function": "draw", "labels": ["fig:ftr-twenty"], "sha256": "6bc027084397a7563a163662351275afb967737187e91a8ba7746e083a994b32", "kind": "graph", "alt": "Twenty thin waves, one above the other, from slow at the bottom to fast at the top. At the place zero all of them are at their top, elsewhere they are not in step. Below them stands their sum: one high spike at zero and small waves on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

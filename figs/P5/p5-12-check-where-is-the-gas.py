@@ -23,7 +23,7 @@ def draw(c):
         n += sorted((i + int(part.argmin()), i + int(part.argmax())))
     n = np.array(n)
     b.line(pairs(10 * way(n), 1000 * RAW[n]), INK, 0.9)
-    a.frame((), [(0, "0"), (0.02, "0.02")], grid=False)
+    a.frame((), [(0, "0"), (0.01, "0.01")], grid=False)
     b.frame((), [(v, f"{v:g}") for v in (0.2, 0.4, 0.6, 0.8, 1, 1.2)], grid=False)
     b.names("difference of the two ways, mm")
     for name, v in MARKS:

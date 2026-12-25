@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p5-12-opening-raw-signal from figs/P5/p5-12-opening-raw-signal.py, function draw; fig:ftr-opening -->
-<metadata id="m3-figure">{"name": "p5-12-opening-raw-signal", "source": "figs/P5/p5-12-opening-raw-signal.py", "function": "draw", "labels": ["fig:ftr-opening"], "sha256": "f9f85e4aef843e9895a5ad9436cd77dcbde775d56d3a4ad346b07b077dc59c29", "kind": "graph", "alt": "Two lines against the difference of the ways, from just before 0 to 4.3 millimetres. The upper one has one high spike at 0, near the left end, and is flat beside it. The lower one is the same line enlarged a thousand times: small packets of waves that come back about every half millimetre and slowly get lower."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-opening-raw-signal", "source": "figs/P5/p5-12-opening-raw-signal.py", "function": "draw", "labels": ["fig:ftr-opening"], "sha256": "83cbd05500aa581d4b72b2d8786cfbfebb62bb4ff517af72564a5829607fa5eb", "kind": "graph", "alt": "Two lines against the difference of the ways, from just before 0 to 4.3 millimetres. The upper one has one high spike at 0, near the left end, and is flat beside it. The lower one is the same line enlarged a thousand times: small packets of waves that come back about every half millimetre and slowly get lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

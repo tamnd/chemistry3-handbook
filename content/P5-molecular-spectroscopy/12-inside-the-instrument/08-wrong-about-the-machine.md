@@ -5,7 +5,7 @@ title: Wrong About the Machine
 ## Three sentences to be careful with {#sec:ftr-misconceptions}
 
 ::: misconception mis:ftr-one-after-another (The machine looks at one colour after another)
-The finished spectrum is drawn from left to right, often on a screen while you watch. So it looks as if the machine went along the scale, and as if the moving mirror pointed at one colour after another. The slit machines of the past did work like that. We found no study that asks learners about this. One that takes the machine apart for a first course is @miller2004, and we have read its summary only.
+The finished spectrum is drawn from left to right, often on a screen while you watch. So it looks as if the machine went along the scale, and as if the moving mirror pointed at one colour after another. The slit machines of the past did work like that. We found no study that asks learners about this. A paper of 2004 takes the machine apart for a first course [@miller2004]; we have read its summary only.
 
 In a machine with a mirror there is no moment that belongs to one colour. All of them are on the detector all the time. If you stop the mirror half way, you do not have half of the spectrum. You have the *whole* spectrum, only less sharp (@fig:ftr-wrong-raw).
 

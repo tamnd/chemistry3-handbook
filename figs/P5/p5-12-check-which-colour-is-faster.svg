@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p5-12-check-which-colour-is-faster from figs/P5/p5-12-check-which-colour-is-faster.py, function draw; fig:ftr-check-faster -->
-<metadata id="m3-figure">{"name": "p5-12-check-which-colour-is-faster", "source": "figs/P5/p5-12-check-which-colour-is-faster.py", "function": "draw", "labels": ["fig:ftr-check-faster"], "sha256": "36f56ae1c825c13766e91e500182edf6ac7b2b83f9dbc371e9e36547c091d539", "kind": "graph", "alt": "Two regular waves, one above the other, against the difference of the ways from 0 to 36 micrometres. The upper one has more waves on the same way. Two dashed upright marks stand at 3 and at 31 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "p5-12-check-which-colour-is-faster", "source": "figs/P5/p5-12-check-which-colour-is-faster.py", "function": "draw", "labels": ["fig:ftr-check-faster"], "sha256": "9a5e6e6d4d6624d56da85b3c7e3e101065b309323b38dc9ba87059db1287fab2", "kind": "graph", "alt": "Two regular waves, one above the other, against the difference of the ways from 0 to 36 micrometres. The upper one has more waves on the same way. Two dashed upright marks stand at 3 and at 31 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
