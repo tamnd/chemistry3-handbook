@@ -22,11 +22,11 @@ say:
     en: "Some chains had a turn and some had none yet. The lengths go apart."
     vi: "Có mạch đã đến lượt, có mạch thì chưa. Các độ dài tách xa nhau."
   closer:
-    en: "Each chain gets its turns. The lengths come together again."
-    vi: "Mạch nào rồi cũng đến lượt. Các độ dài lại gần nhau."
+    en: "The turns are dealt out. Compared with their length, the chains differ less now."
+    vi: "Các lượt được chia đều. So với độ dài thì các mạch bây giờ khác nhau ít hơn."
   end:
-    en: "Each chain was awake twice. Now they are nearly equal."
-    vi: "Mỗi mạch đã thức hai lần. Bây giờ chúng gần bằng nhau."
+    en: "Each chain had exactly two turns. So they are nearly equal here."
+    vi: "Mỗi mạch được đúng hai lượt. Vì thế ở đây chúng gần bằng nhau."
 # By hand: 2, 2, 5, 2, 2, 2 has the mean 15/6 and 6 x 45/225 = 1.2; 6, 6, 6, 5, 6, 5 has 34/6 and 6 x 194/1156 = 1.007.
 checks:
   - in: {n: 0}

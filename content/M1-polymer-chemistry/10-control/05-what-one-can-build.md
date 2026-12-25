@@ -26,7 +26,7 @@ Which living end starts which monomer. In the rows stand the ends, from the rest
 
 For chains with a pair of electrons there is one more question: does the end of the first block *want* the second monomer? The end of polystyrene holds its pair only with the help of a ring. The end of a methacrylate holds it with a C=O group, where oxygen takes a part of the charge, and that is far better (@law:whe-stable-anion). So the first one gladly gives its pair to a methacrylate, and the way goes downhill. The other way round it goes uphill. A methacrylate end leaves styrene where it is.
 
-So you must begin with the monomer whose end is the most restless one. The calmest end of all belongs to the cyanoacrylates, the monomers of instant glue. There nearly any pair of electrons is enough for a start, also the one of a trace of water on your skin [@li2021cyanoacrylate].
+So you must begin with the monomer whose end is the most restless one. The calmest end of all belongs to the cyanoacrylates, the monomers of instant glue. There a much weaker giver of a pair is enough for a start, such as an amino acid [@li2021cyanoacrylate]. That is also why this glue bonds fingers and eyelids at once.
 
 ## A rubber that you can melt {#sec:ctl-sole}
 
@@ -36,7 +36,7 @@ Chains with a soft middle and two hard ends. The hard ends of many chains sit to
 
 Take three blocks: polystyrene, then polybutadiene, then polystyrene. (Butadiene is a gas that catches fire in an instant, and it can cause cancer [@pubchem2026]. In the finished chain it is gone.) The long middle part is soft like rubber down to $-90$ °C. The two ends are hard like the clear cup, up to about 100 °C [@wikipediakraton2026]. The ends of different chains find each other and sit together in little hard balls. Each ball holds the ends of many chains, and so it is a knot in a net.
 
-A usual rubber has knots of sulfur, and they are bonds. It can never flow again, and an old tyre cannot become a new one. These knots are only hard places. Warm the material well above 100 °C, and they get soft, the chains flow, and you can press the mass into a form. When it cools, the knots are back. Shoe soles, soft grips on tools and the elastic glue of labels are made in this way, since the 1960s [@wikipediathermoplasticelastomer2026].
+A usual rubber has knots of sulfur, and they are bonds. It can never flow again, and an old tyre cannot become a new one. These knots are only hard places. Well above 100 °C they get soft, the chains flow, and a machine in a plant presses the mass into a form. When it cools, the knots are back. Shoe soles, soft grips on tools and the elastic glue of labels are made in this way, since the 1960s [@wikipediathermoplasticelastomer2026].
 
 Notice how much this asks of the chain. One hard end is not enough, for then the soft part hangs loose. A chain without a hard end hangs loose too. So *each* chain must have both ends, and nobody may have died after the second block. With chance you would never get there.
 

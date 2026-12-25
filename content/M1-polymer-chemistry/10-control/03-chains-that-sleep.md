@@ -33,7 +33,7 @@ A crowd with one chain awake. The grey caps close all others. In a real flask th
 Nearly all chains sleep, at every moment. A cap comes off somewhere, the chain takes up a unit or two, and a cap closes it again. A second later it is the turn of another one. Over the hours each chain is awake as often as each other one. So all of them grow, and all have nearly the same age in *awake time*. This is what counts for @eq:ctl-poisson.
 
 ::: figure fig:ctl-sleep-and-grow {fig=m1-10-sleep-and-grow interactive=sleep-and-grow width=1}
-**Let six chains take turns.** In each step one of them loses its cap, takes up one to three units and gets the cap back. Read the lengths. Who is ahead after four steps, and who after twelve?
+**Let six chains take turns.** In each step one of them loses its cap, takes up one to three units and gets the cap back. Read the lengths. Who is ahead after four steps, and who after twelve? Here the turns are dealt out, two for each chain. By lot it takes many turns until the lengths are nearly equal *in comparison with their length*.
 :::
 
 How long is one chain awake? Let us take a flask whose constants we know.
@@ -73,9 +73,9 @@ And each radical that a starter brings in makes at most one dead chain: one if a
 *Why it is so.* Without caps there is one dead chain for each $X_{\mathrm{n},0}$ units that join. This count does not ask whether other chains are asleep nearby. In the time in which each of our chains gets $X_\mathrm{n}$ units, there come $X_\mathrm{n}/X_{\mathrm{n},0}$ dead chains for each of them.
 
 ::: example ex:ctl-dead-chains (Who is dead in the morning?)
-The flask of @ex:ctl-awake would make chains of about 1000 units without caps. Which share is dead when the chains have 100 units? And which share would be dead with the starter and the styrene of Chapter 7, where the chains had 17.6 units?
+The flask of @ex:ctl-awake would make chains of about 1000 units without caps at the start. Which share is dead when the chains have 100 units? And which share would be dead with the starter and the styrene of Chapter 7, where the chains had 17.6 units?
 
-$100/1000 = 0.10$. One chain in ten is dead.
+The 1000 units hold for the first moment. Until the chains have 100 units, half of the monomer goes, and with less monomer the chains get shorter. The mean over this time is $1000 \times 0.5/\ln 2 = 720$ units. So the share is $100/720 = 0.14$. One chain in seven is dead.
 
 For the other flask the rule gives $100/17.6$, which is more than one. This means that nearly all chains would be dead before they are long. There caps are of no help.
 
