@@ -1,2 +1,3 @@
 - Fixed: The check of the data folder `P6/small-grids` runs without numpy, so the tests of a release can run it.
 - Added: The release workflow can start from a branch or a commit that is not the newest main.
+- Fixed: The page on the shapes of cyclohexane is in the list of sources again. Chapter 5 of O1 names it, and it was deleted by mistake.
