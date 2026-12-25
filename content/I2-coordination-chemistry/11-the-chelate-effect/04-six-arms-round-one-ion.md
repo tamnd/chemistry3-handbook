@@ -19,6 +19,7 @@ $$\ce{[Ni(OH2)6]^2+ + edta^4- <=> [Ni(edta)]^2- + 6 H2O}$$
 
 *The free energy.* $-5.708 \times 10.57 = -60.3$ kJ/mol.
 
+<!-- chb:allow N007 the heat is the cited one of the question above, and 60.3 is computed from the cited constant -->
 *The freedom.* $-T\Delta S^\circ = -60.3 - 13.8 = -74.1$ kJ/mol.
 
 *What it means.* The heat works against the complex. The freedom pays for the heat and for all of the 60 kJ/mol. For magnesium, EDTA is held by what it sets free.
