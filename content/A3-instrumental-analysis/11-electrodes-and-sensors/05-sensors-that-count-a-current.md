@@ -12,7 +12,7 @@ $$ \ce{O2 + 2H2O + 4e- -> 4OH-} $$ {#eq:sen-oxygen}
 
 Each molecule takes four electrons. So the current counts the molecules that arrive, second by second. A silver electrode beside it closes the circle.
 
-A bare wire would work for an hour. Dirt sits on it, and other substances take electrons too. In 1956 Leland Clark told of a better way: he put a thin film of plastic in front [@wikipediaclarkelectrode2026]. Oxygen gets through the film, and salts and proteins do not.
+A bare wire would work for an hour. Dirt sits on it, and other substances take electrons too. In 1956 Leland Clark told of a better way [@wikipediaglucosemeter2026]: he put a thin film of plastic in front [@wikipediaclarkelectrode2026]. Oxygen gets through the film, and salts and proteins do not.
 
 ::: figure fig:sen-oxygen-through-a-skin {fig=a3-11-oxygen-through-a-skin width=1}
 A sensor for oxygen in section, far too thick. Oxygen goes through the film, and the wire uses it up at once. So the current says how fast oxygen comes through, and this goes with the oxygen outside.
@@ -52,7 +52,7 @@ Sugar gives no voltage and no current by itself. But there is a molecule that kn
 
 In 1962 Leland Clark and Ann Lyons laid a layer of this enzyme on an oxygen sensor [@wikipediaclarkelectrode2026]. Where there is sugar, the enzyme uses oxygen, and the current falls. From the fall they read the sugar.
 
-The strips of today do it in one step. A helper molecule takes the electrons from the enzyme, swims to a small electrode and hands them over. Now the sugar itself makes a current.
+The strips of today do it in one step. A helper molecule takes the electrons from the enzyme, wanders to a small electrode and hands them over [@harveyacvoltammetry2026]. Now the sugar itself makes a current.
 
 ::: figure fig:sen-strip-with-an-enzyme {fig=a3-11-strip-with-an-enzyme width=1}
 The idea of a strip. Glucose meets the enzyme and gives two electrons away. A helper carries them to the electrode, and the meter reads a current. Table sugar finds no place in the enzyme and passes by.
