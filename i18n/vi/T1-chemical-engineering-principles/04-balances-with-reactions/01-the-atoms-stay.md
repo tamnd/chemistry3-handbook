@@ -29,7 +29,7 @@ Hãy nói gọn trong một câu ngắn, và giữ nó cho cả chương: **nguy
 ::: definition def:rxb-atom-balance (Cân bằng nguyên tử) {lean="none: một định nghĩa, không có gì để chứng minh"}
 Gọi $a_\mathrm{EJ}$ là số nguyên tử của nguyên tố E trong một phân tử của chất J. Phép **cân bằng nguyên tử** nói rằng một cái hộp ở trạng thái dừng nhận vào bao nhiêu nguyên tử E thì đưa ra bấy nhiêu:
 $$ \sum_\mathrm{J} a_\mathrm{EJ}\, \dot n_\mathrm{J,in} = \sum_\mathrm{J} a_\mathrm{EJ}\, \dot n_\mathrm{J,out} . $$ {#eq:rxb-atoms}
-Ở đây "in" là vào, "out" là ra. Mỗi nguyên tố có một dòng như thế.
+Ở đây "in" là vào, "out" là ra. Mỗi nguyên tố có một phương trình như thế.
 :::
 
 Cái tổng này trông khó hơn thực tế. Hãy đi qua bảng các dòng, từ chất này sang chất khác, nhân mỗi lưu lượng với số nguyên tử trong phân tử, rồi cộng lại. Với hydrogen của cái hộp, đó là $2 \times 240 = 480$ mol nguyên tử đi vào.
@@ -110,6 +110,6 @@ Câu hỏi tự kiểm tra. Bảng các dòng của một ngọn lửa đốt hy
 ::: check chk:rxb-atoms-stay
 1. Trả lời câu hỏi của @fig:rxb-check-what-closes.
 2. Phản ứng $\ce{2H2O -> 2H2 + O2}$ xảy ra trong một cái hộp. 10 mol nước đi vào, và phản ứng hết. Có bao nhiêu mol đi ra? Đó có phải là rò không?
-3. Một khúc củi nặng 5 kg, còn tro buổi sáng nặng 50 g. Một em bé bảo phần kia đã thành không còn gì. Nó ở đâu? Khói nhẹ hơn hay nặng hơn 4,95 kg?
+3. Một khúc củi nặng 5 kg, còn tro buổi sáng nặng 50 g. Một em bé bảo phần còn lại đã biến mất, không còn gì. Nó ở đâu? Khói nhẹ hơn hay nặng hơn 4,95 kg?
 4. Mỗi giờ một nồi hơi nhận 75 kg carbon, và 74 kg đi ra trong carbon dioxide. Hãy kể hai chỗ mà kilôgam cuối cùng có thể đang ở.
 :::
