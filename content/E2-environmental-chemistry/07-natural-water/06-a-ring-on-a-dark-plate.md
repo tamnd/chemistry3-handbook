@@ -24,6 +24,7 @@ You need one rainy hour, then a quarter of an hour, a night, and a quarter of an
 - **Not for drinking:** nobody drinks or tastes a sample. Rain can hold germs and dust. Write LAB, DO NOT DRINK on each glass and on the plate.
 - **Throw away:** the rain water is used on the day when it fell. The rest of it, the juice and the samples go into the sink, and the cabbage and the filter into the waste bin.
 - **The syringe** has no needle, and it never goes into a mouth.
+- **The hand lens and the sun:** nobody looks towards the sun, with the lens or without it. Look at the plate when the sun does not shine through that window. Afterwards the lens goes into a drawer, because sunlight through a lens can start a fire.
 - **For the night:** the plate and the glasses stand where no child and no pet can reach them.
 - **Afterwards:** wash your hands with soap, and wash the bowl, the plate and the glasses with soap before they go back to the kitchen.
 - **If something goes wrong,** call the poison centre. If somebody cannot breathe or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
@@ -44,7 +45,7 @@ The plate with its nine drops. Each column has one water, and the labels stand b
 4. Rinse the syringe twice with the rain water. Set three drops of it in a column beside R. Leave the space of a thumb between the drops.
 5. Do the same with tap water beside T, and with bottled water beside B. Rinse the syringe each time with the next water.
 6. Let the plate stand flat for the night. Do not blow on it, and do not use a hair dryer.
-7. The next day hold the plate against the light of a window, so that you look along it. Order the three columns by the strength of their rings. Use the hand lens.
+7. The next day hold the plate against the light of a window through which the sun does not shine, so that you look along it. Order the three columns by the strength of their rings. Use the hand lens.
 8. Read the label of the bottle now, and not before.
 
 **The colour.**
