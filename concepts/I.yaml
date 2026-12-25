@@ -225,8 +225,16 @@
     vi: hiệu ứng chelate
   forms:
     en: [chelate effects]
-  home: I2/11-the-chelate-effect
+  home: I2/11-the-chelate-effect/01-same-bonds-other-number
   prerequisites: [stability-constant]
+- id: effective-concentration
+  term:
+    en: effective concentration
+    vi: nồng độ hiệu dụng
+  forms:
+    en: [effective concentrations]
+  home: I2/11-the-chelate-effect/03-the-second-hand-is-near
+  prerequisites: [chelate-effect]
 - id: coordination-number
   term:
     en: coordination number
@@ -417,7 +425,7 @@
   term:
     en: macrocyclic effect
     vi: hiệu ứng vòng lớn
-  home: I2/11-the-chelate-effect
+  home: I2/11-the-chelate-effect/05-a-ring-that-was-closed-before
   prerequisites: [chelate-effect]
 - id: ligand-exchange
   term:
