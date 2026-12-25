@@ -24,7 +24,7 @@ The tuna story is in the paper of 1980 [@settle1980]. We read its summary and no
 
 ## One open question
 
-How many substances does nobody find because nobody looks? A laboratory looks for what is on its list. For everything else its report is silent, and silence reads like "clean". There are methods that write down each signal of a sample, also those without a name. A river gives thousands of them. Which of them should one chase first? With what right can one leave the rest alone?
+How many substances does nobody find because nobody looks? A laboratory looks for what is on its list. For everything else its report is silent, and silence reads like "clean". There are methods that write down each signal of a sample, also those without a name. A river gives thousands of them. Which of them should one chase first? With what right can one leave the rest untouched?
 
 ## Where it goes
 

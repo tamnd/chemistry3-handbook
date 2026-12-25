@@ -123,7 +123,7 @@ Number 2 is the one to think about. The box measures light. The micrograms on it
 1. 1 ng is $10^{-9}/250 = 4.0\times 10^{-12}$ mol, or $4.0\times 10^{-12}\times 6.022\times 10^{23} = 2.4\times 10^{12}$ molecules.
 2. A drop is $5\times 10^{-5}$ L, so it has $1.2\times 10^{8}$. A hundred million in one drop, of something that a report may call "not detected".
 3. Each step takes away one power of ten. After 12 steps there are 2.4 molecules in a litre, and after 13 steps 0.24.
-4. By the rule for rare grains it is $\mathrm{e}^{-1} = 0.37$. A molecule is a flake too, and at the very end water has a sampling error like sand.
+4. By the rule for rare grains it is $\mathrm{e}^{-1} = 0.37$. A molecule is a flake too, and at the end even water has a sampling error like sand.
 :::
 
 ::: answer exr:trc-no-pesticide
