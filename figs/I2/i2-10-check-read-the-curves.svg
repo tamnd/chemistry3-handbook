@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-check-read-the-curves from figs/I2/i2-10-check-read-the-curves.py, function unknown; fig:stb-check-curves -->
-<metadata id="m3-figure">{"name": "i2-10-check-read-the-curves", "source": "figs/I2/i2-10-check-read-the-curves.py", "function": "unknown", "labels": ["fig:stb-check-curves"], "sha256": "ab89dacdf36030883729534edb69f9161b0d89e20e8f2e1c92eba6677612a661", "kind": "graph", "alt": "Seven curves for the ions with 0 to 6 ammonia, over a lower axis from 10 to the power of minus 4 to 100, with a grid. A dashed line stands at 0.1 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-check-read-the-curves", "source": "figs/I2/i2-10-check-read-the-curves.py", "function": "unknown", "labels": ["fig:stb-check-curves"], "sha256": "53af5f8ec0217ae6157076259e11983a283b821e55d58b3b0b790608ad9bb1af", "kind": "graph", "alt": "Seven curves for the ions with 0 to 6 ammonia, over a lower axis from 10 to the power of minus 4 to 100, with a grid. A dashed line stands at 0.1 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

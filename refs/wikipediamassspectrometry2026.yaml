@@ -1,0 +1,11 @@
+key: wikipediamassspectrometry2026
+type: web
+title: "Mass spectrometry"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mass_spectrometry
+accessed: 2026-12-25
+open: true
+note: "Read in part. The table of analysers with their usual resolution. The papers that the page cites were not opened."
+uses:
+  A3/10: "Typical resolutions of rods, tubes and traps."
