@@ -63,7 +63,7 @@ All four close within 2 percent. For Bottle 1, which is thin, this is good.
 
 *Bottle 4* is rock salt: 1.74 mmol of sodium and 1.74 mmol of chloride, one of each. It is the Mun in Thailand. The ions say that there must be salt somewhere in its land. We have not looked at a map of the rocks there, and you can check it.
 
-*Bottle 1* is the one to doubt. It is so thin that it can only have met something slow. It is the Glomma in Norway, from a land of hard old rock. But from the ions alone you cannot see feldspar in it, for calcium is far ahead of sodium. A little limestone, or a calcium feldspar, would do the same. The missing number is the dissolved silica.
+*Bottle 1* is the one to doubt. It is so thin that it can only have met something slow. It is the Glomma in Norway, from a land of hard old rock. But from the ions by themselves you cannot see feldspar in it, for calcium is far ahead of sodium. A little limestone, or a calcium feldspar, would do the same. The missing number is the dissolved silica.
 
 *Hardness:* 15, 159, 825 and 37 mg/L.
 

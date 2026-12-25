@@ -14,7 +14,7 @@ What each stop writes into the water, and what takes it out again. The air gives
 - *Only the root counts:* four times the carbon dioxide gives twice the hydrogen ions (@eq:rvr-rain).
 - *The acid of the rocks comes from the soil,* where roots breathe out a hundred times the carbon dioxide of the air (@sec:rvr-soil-breath).
 - *Limestone* gives calcium and two hydrogencarbonate, one from the stone and one from the gas. The arrow goes both ways (@rxn:rvr-limestone).
-- *Feldspar* becomes clay. It gives sodium or calcium and silica, and all its hydrogencarbonate comes from the air (@rxn:rvr-feldspar).
+- *Feldspar* becomes clay. It gives sodium or calcium and silica, and all its hydrogencarbonate comes from the air (@eq:rvr-feldspar).
 - *Speed:* a grain of calcite lasts for months, a grain of sodium feldspar for half a million years (@sec:rvr-grain).
 - *The charges balance* in each water. A gap is in the table and never in the water (@law:rvr-charge-balance).
 - *Acid rain* has sulfuric and nitric acid in it, from burning. It hurt lakes without a buffer and spared the others (@def:rvr-acid-rain, @ex:rvr-acid-lake).

@@ -44,10 +44,10 @@ $$ \frac{38\ \mathrm{mg}}{40.08\ \mathrm{mg/mmol}} \times 2 = 1.90\ \mathrm{mmol
 Do this with each row, stack the plus ions into one column and the minus ions into another, and you have a picture that you can read at a glance (@fig:rvr-bars). The two columns come out equally high. That is no accident, and @sec:rvr-no-instrument makes a tool of it.
 
 ::: figure fig:rvr-bars {fig=e2-07-bars-of-charge width=1}
-Two rivers as columns of charge. Left in each pair are the plus ions, right the minus ions. The columns of the Amazon are drawn a second time, eight times as high, so that you can see their parts. Potassium is missing in its table, and its left column is a little too short. Calculated from the analyses of @hem1985.
+Two rivers as columns of charge. Left in each pair are the plus ions, right the minus ions. The columns of the Amazon are drawn a second time, eight times as high, so that you can see their parts. Potassium is missing in its table, and its left column is a little too short. Calculated from the analyses in an old report [@hem1985].
 :::
 
-The two rivers are very unlike in size and rather alike in shape. In both, calcium leads on the left and hydrogencarbonate on the right. But the Mississippi has a large piece of sulfate, and the Amazon has not.
+The two rivers are unlike in size and rather alike in shape. In both, calcium leads on the left and hydrogencarbonate on the right. But the Mississippi has a large piece of sulfate, and the Amazon has not.
 
 ## What makes water hard {#sec:rvr-hard}
 

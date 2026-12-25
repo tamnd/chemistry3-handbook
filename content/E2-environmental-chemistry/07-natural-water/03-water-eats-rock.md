@@ -12,7 +12,7 @@ It did so in the first metre of soil. Roots breathe there, and so do uncounted s
 **Weathering** is the slow change of a rock by water, air and living things at the place where it lies. A part of the rock goes away as ions in the water, and the rest stays as grains and clay.
 :::
 
-Water does this in three ways, and they leave different ions. One rock simply dissolves. One dissolves only if acid helps. And one is taken apart and built into something new.
+Water does this in three ways, and they leave different ions. One rock dissolves with no help. One dissolves only if acid helps. And one is taken apart and built into something new.
 
 ## Limestone: half from the stone, half from the air {#sec:rvr-limestone}
 
@@ -45,14 +45,12 @@ Look at the pH. It goes *up* from 5.6, although the water has taken up more acid
 
 ## Granite: all of it from the air {#sec:rvr-granite}
 
-Granite has no carbonate in it. Most of it is feldspar and quartz. Quartz hardly changes. Feldspar does, but not as limestone does: it cannot dissolve as a whole. The water takes out the sodium, the calcium and a part of the silicon, puts hydrogen in, and a new solid stays behind. It is kaolinite, a clay (@fig:rvr-feldspar).
+Granite has no carbonate in it. Most of it is feldspar and quartz. Quartz hardly changes. Feldspar does, but not as limestone does: it cannot dissolve as a whole. The water takes out the sodium, the calcium and a part of the silicon, puts hydrogen in, and a new solid stays behind. It is kaolinite, a clay (@fig:rvr-feldspar):
 
-::: reaction rxn:rvr-feldspar (Feldspar becomes clay)
-$$ \begin{aligned} &\ce{2NaAlSi3O8 + 2CO2 + 11H2O} \\ &\quad \ce{-> Al2Si2O5(OH)4 + 2Na+ + 2HCO3- + 4H4SiO4} \end{aligned} $$
-:::
+$$ \ce{2NaAlSi3O8 + 2CO2 + 11H2O -> Al2Si2O5(OH)4 + 2Na+ + 2HCO3- + 4H4SiO4} . $$ {#eq:rvr-feldspar}
 
 ::: figure fig:rvr-feldspar {fig=e2-07-feldspar-becomes-clay width=1}
-What goes and what stays when water changes a sodium feldspar. All aluminium stays in the clay. All sodium goes, and two thirds of the silicon. The hydrogencarbonate has its carbon from the air. A drawing with the numbers of @rxn:rvr-feldspar.
+What goes and what stays when water changes a sodium feldspar. All aluminium stays in the clay. All sodium goes, and two thirds of the silicon. The hydrogencarbonate has its carbon from the air. A drawing with the numbers of @eq:rvr-feldspar.
 :::
 
 Three things are different from limestone. All the hydrogencarbonate now has its carbon from the air. There is sodium in the water, and dissolved silica, $\ce{H4SiO4}$, which has no charge. And there is no way back: heat this water, and you do not get feldspar.
@@ -65,7 +63,7 @@ Four rocks and what they write into the water. This is the alphabet for the rest
 
 ## A grain of one millimetre {#sec:rvr-grain}
 
-The four rocks have different ions. They also have very different speeds. Chemists have measured how many moles leave a square metre of the mineral in a second, in water near pH 7 at 25 °C that is far from full [@palandri2004]. From this we compute how long a grain of 1 mm needs until it is gone.
+The four rocks have different ions. They also have different speeds. Chemists have measured how many moles leave a square metre of the mineral in a second, in water near pH 7 at 25 °C that is far from full [@palandri2004]. From this we compute how long a grain of 1 mm needs until it is gone.
 
 ::: figure fig:rvr-grain {fig=e2-07-how-long-a-grain-lasts width=1}
 How long a round grain of 1 mm lasts in fresh water. Each step of the scale is a factor of ten. Calculated from speeds that were measured in the laboratory [@palandri2004]. In a soil the grains last longer than this, because the water there is partly full and does not touch each side.

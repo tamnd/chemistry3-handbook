@@ -12,7 +12,7 @@ The charge balance tells you where to look. The hydrogen ions need partners. The
 Three acids that rain can bring down. Carbonic acid holds its protons back, and only a few of them get free. Sulfuric and nitric acid give theirs away, all of them, in water as thin as rain.
 :::
 
-Coal and heavy oil have some sulfur in them. In the fire it becomes sulfur dioxide, $\ce{SO2}$. In each hot flame a little nitrogen of the air burns, too, to $\ce{NO}$ and $\ce{NO2}$. In the air the two gases take up more oxygen within hours or days, and water does the rest [@epa2026]. What comes down is a very thin sulfuric and nitric acid. These are strong acids (@fig:rvr-three-acids). They do not stop at one in seven. Each molecule gives its protons away.
+Coal and heavy oil have some sulfur in them. In the fire it becomes sulfur dioxide, $\ce{SO2}$. In each hot flame a little nitrogen of the air burns, too, to $\ce{NO}$ and $\ce{NO2}$. In the air the two gases take up more oxygen within hours or days, and water does the rest [@epa2026]. What comes down is a thin sulfuric and nitric acid. These are strong acids (@fig:rvr-three-acids). They do not stop at one in seven. Each molecule gives its protons away.
 
 ::: definition def:rvr-acid-rain (Acid rain) {lean="none: a definition"}
 **Acid rain** is rain, snow or fog that brings down much more acid than carbon dioxide can make. The acid is mostly sulfuric and nitric acid from gases that come from burning.
@@ -21,7 +21,7 @@ Coal and heavy oil have some sulfur in them. In the fire it becomes sulfur dioxi
 The definition has no number in it, and that is on purpose (@sec:rvr-no-border). In the east of the USA it rained at pH 4.2 to 4.6 in 1985, over more than two million square kilometres (@fig:rvr-rain-map). In single storms of the 1960s and 1970s the pH was between 2.1 and 5 [@likens1974]. (We read the summary.) A tree or a fish does not notice one such rain. It notices forty years of it.
 
 ::: figure fig:rvr-rain-map {fig=e2-07-ph-of-rain-map width=1}
-The pH of the rain over the USA in 1985 and in 2025. Each dot is a square of 40 km. The network measures at some hundreds of stations, and its computer fills the places in between [@nadp2026]. So a dot is not a measurement of its own.
+The pH of the rain over the USA in 1985 and in 2025. The maps are made of squares of 40 km. The network measures at some hundreds of stations, and its computer fills the places in between [@nadp2026]. So a square is not a measurement of its own.
 :::
 
 ## Two ponds under one sky {#sec:rvr-two-lakes}
@@ -48,7 +48,7 @@ The sum. The rain brings $10^{-4.3} = 50\times 10^{-6}$ mol, or 50 µmol. The la
 $$ [\ce{H+}] = \frac{10\ \text{µmol}}{2\ \mathrm{L}} = 5\ \text{µmol/L}, \qquad \mathrm{pH}\ 5.3 . $$
 The river has 1800 of its 1850 µmol left. In the 2 litres that is 900 µmol/L, and its pH stays above 8.
 
-*What this means:* twenty times as much acid as in clean rain is nothing for a river from limestone and the end for a lake on granite. The harm does not lie in the rain alone. It lies in the rain and in what it meets.
+*What this means:* twenty times as much acid as in clean rain is nothing for a river from limestone and the end for a lake on granite. The harm does not lie in the rain by itself. It lies in the rain and in what it meets.
 :::
 
 This curve you can compute. If a water has the buffer $A$ and stands open to the air, then $[\ce{H+}] + A = [\ce{HCO3-}]$, and the product of the two is still $K_\mathrm{a}K_\mathrm{H}p$. @fig:rvr-buffer shows the result as a line and 76 real lakes as dots.
@@ -68,7 +68,7 @@ The people of the USA blew 28 million tonnes of sulfur dioxide into the air in 1
 What did the rain do? @fig:rvr-sulfate shows it.
 
 ::: figure fig:rvr-sulfate {fig=e2-07-sulfate-falls width=1}
-Forty years at Hubbard Brook. Above, the sulfur dioxide that the whole USA gave off [@epaemissions2026]. In the middle, the sulfate in the rain. Below, the pH of the rain. Both are read from the yearly maps of the network at this place [@nadp2026]. The files for the pH of 2017 and 2022 have a fault, so these two years are left out.
+Forty years at Hubbard Brook. Above, the sulfur dioxide that the whole USA gave off [@epaemissions2026]. In the middle, the sulfate in the rain. Below, the pH of the rain. Both are read from the yearly maps of the network at this place [@nadp2026]. The files for the pH of 2017 and 2022 have a fault, so these two years are left out. For the gas we have no values for 1986 to 1989.
 :::
 
 The sulfate went down by the factor that you see, and the hydrogen ions with it: from 46 to 6 µmol/L. With pH 5.2 the rain of 2024 was about where Butler and Likens put rain far from people [@butler2012]. This is rare in a book on the environment, and it is measured: a harm to half a continent that was found, understood, and largely ended, within the life of one person.

@@ -16,20 +16,21 @@ You need one rainy hour, then a quarter of an hour, a night, and a quarter of an
 
 ::: safety {}
 
+- **Wear:** safety glasses, everybody at the table, because the warm juice can splash.
 - **An adult** is there when the rain is caught, cuts the cabbage, and pours the warm water on it. The water is never hotter than 50 °C.
 - **Where the bowl stands:** on the ground of your own garden, or on the floor of your own balcony, away from a road and a chimney. It never gets its water from a roof, a gutter, a barrel, a puddle or a flood.
-- **Nobody** leans over a rail, stands on a chair, or goes out in a thunderstorm for it.
-- **No rain** is caught after a fire, an accident in a works or a fall of ash, or when your town or an office warns. Then take the values of this page.
-- **Nobody drinks or tastes** a sample. Rain can hold germs and dust. Write LAB, DO NOT DRINK on each glass and on the plate.
-- **On the same day:** the rain water is used on the day when it fell, and the rest goes into the sink.
+- **Not for the rain:** nobody leans over a rail, stands on a chair, or goes out in a thunderstorm for it.
+- **Not then:** no rain is caught after a fire, an accident in a works or a fall of ash, or when your town or an office warns. Then take the values of this page.
+- **Not for drinking:** nobody drinks or tastes a sample. Rain can hold germs and dust. Write LAB, DO NOT DRINK on each glass and on the plate.
+- **Throw away:** the rain water is used on the day when it fell. The rest of it, the juice and the samples go into the sink, and the cabbage and the filter into the waste bin.
 - **The syringe** has no needle, and it never goes into a mouth.
-- **For the night** the plate and the glasses stand where no child and no pet can reach them.
-- **Afterwards** wash your hands with soap, and wash the bowl, the plate and the glasses with soap before they go back to the kitchen.
+- **For the night:** the plate and the glasses stand where no child and no pet can reach them.
+- **Afterwards:** wash your hands with soap, and wash the bowl, the plate and the glasses with soap before they go back to the kitchen.
 - **If something goes wrong,** call the poison centre. If somebody cannot breathe or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
 :::
 
-**What you need.** A clean bowl. A dark plate, smooth and without a pattern. Three small clear glasses. A syringe without a needle, 5 or 10 mL. Bottled water with a label that lists the ions. A coffee filter, a pen, paper labels, a hand lens. @fig:rvr-lab-plate shows the plate.
+**What you need.** A clean bowl. A dark plate, smooth and without a pattern. Three small clear glasses. Safety glasses. A syringe without a needle, 5 or 10 mL. Bottled water with a label that lists the ions. A coffee filter, a pen, paper labels, a hand lens. @fig:rvr-lab-plate shows the plate.
 
 ::: figure fig:rvr-lab-plate {fig=e2-07-lab-dark-plate width=1}
 The plate with its nine drops. Each column has one water, and the labels stand beside the drops. How strong the rings are is drawn from computed masses and is no photograph.

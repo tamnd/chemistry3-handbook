@@ -71,7 +71,7 @@ Four more rivers from the report of 1963 [@livingstone1963], in milligrams per l
 2. Which river met mostly limestone? Where does it lie in @fig:rvr-limestone-line?
 3. Which one has much sodium without the chloride for it? Which rock could that be?
 4. Which one is mostly rock salt, and which one has three rocks in it?
-5. A calcium feldspar changes to clay as in $\ce{CaAl2Si2O8 + 2CO2 + 3H2O -> Al2Si2O5(OH)4 + Ca^2+ + 2HCO3-}$. Where does its water lie in @fig:rvr-limestone-line? Can river A tell you from its ions alone that it met limestone?
+5. A calcium feldspar changes to clay as in $\ce{CaAl2Si2O8 + 2CO2 + 3H2O -> Al2Si2O5(OH)4 + Ca^2+ + 2HCO3-}$. Where does its water lie in @fig:rvr-limestone-line? Can river A tell you from nothing but its ions that it met limestone?
 :::
 
 ::: exercise exr:rvr-stone-from-the-roof {level=2 kind=context views=true}
@@ -89,7 +89,7 @@ The rain at Hubbard Brook in two years, in micromoles of charge in a litre, comp
 | | 1985 | 2024 |
 | --- | ---: | ---: |
 | hydrogen ions, from the pH | 45.7 | 6.3 |
-| ammonium | 11.6 | 8.8 |
+| ammonium | 11.5 | 8.8 |
 | calcium, magnesium, sodium, potassium | 15.2 | 7.1 |
 | sulfate | 44.6 | 4.6 |
 | nitrate | 24.2 | 8.1 |

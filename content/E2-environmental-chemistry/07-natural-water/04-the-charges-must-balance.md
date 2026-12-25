@@ -53,7 +53,7 @@ The gap of the Amazon is a forgotten row. The next one is a discovery. In Hancoc
 | --- | ---: | ---: |
 | calcium | 30 | 68 |
 | magnesium | 27 | 31 |
-| sodium | 99 | 87 |
+| sodium | 99 | 86 |
 | potassium | 7 | 8 |
 | *plus, all four* | *163* | *193* |
 | sulfate | 100 | 52 |

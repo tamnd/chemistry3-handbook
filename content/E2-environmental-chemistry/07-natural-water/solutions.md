@@ -86,7 +86,7 @@ The minus side lacks 3.60 mmol. Hydrogencarbonate should be 244 mg/L, and not 24
 :::
 
 ::: answer exr:rvr-which-rock
-A is limestone with some magnesium, B a sodium feldspar or a soda soil, C rock salt, and D gypsum, limestone and salt together. A cannot tell it from its ions alone.
+A is limestone with some magnesium, B a sodium feldspar or a soda soil, C rock salt, and D gypsum, limestone and salt together. The ions of A do not prove the limestone: a calcium feldspar gives a water on the same line.
 :::
 
 ::: solution exr:rvr-which-rock
@@ -96,15 +96,15 @@ A is limestone with some magnesium, B a sodium feldspar or a soda soil, C rock s
 | --- | ---: | ---: | ---: | ---: |
 | calcium | 2.19 | 0.87 | 3.99 | 8.63 |
 | magnesium | 0.81 | 0.43 | 5.88 | 4.24 |
-| sodium and potassium | 0.16 | 1.64 | 11.40 | 7.35 |
-| *all plus* | *3.17* | *2.93* | *21.27* | *20.22* |
-| hydrogencarbonate | 2.74 | 2.45 | 3.90 | 4.39 |
-| sulfate | 0.31 | 0.01 | 3.63 | 9.99 |
-| chloride | 0.07 | 0.23 | 13.36 | 5.92 |
-| *all minus* | *3.11* | *2.69* | *20.89* | *20.31* |
+| sodium and potassium | 0.16 | 1.64 | 11.39 | 7.35 |
+| *all plus* | *3.17* | *2.93* | *21.25* | *20.22* |
+| hydrogencarbonate | 2.74 | 2.44 | 3.90 | 4.39 |
+| sulfate | 0.31 | 0.01 | 3.62 | 9.99 |
+| chloride | 0.07 | 0.23 | 13.37 | 5.92 |
+| *all minus* | *3.11* | *2.68* | *20.89* | *20.31* |
 
 2. A. Calcium and magnesium have 3.0 mmol and hydrogencarbonate 2.7, so it lies near the line. It is the Danube above Vienna.
-3. B. It has 1.64 mmol of sodium and potassium and only 0.23 of chloride. Hydrogencarbonate is the partner. This is what a sodium feldspar gives. It is the White Nile near Khartoum. (Its sums have a gap of 4 percent.)
+3. B. It has 1.64 mmol of sodium and potassium and only 0.23 of chloride. Hydrogencarbonate is the partner. This is what a sodium feldspar gives. It is the White Nile near Khartoum. (Its sums have a gap of nearly 5 percent.)
 4. C is mostly rock salt, with 11 mmol of sodium and 13 of chloride. It has so much magnesium that an old brine is a good guess, too. It is the Jordan at Jericho. D has sulfate, chloride and hydrogencarbonate, all three in large amounts, so it met gypsum, salt and limestone. It is the Kalmius near the Sea of Azov.
 5. One $\ce{Ca^2+}$ has two charges, and so have two $\ce{HCO3-}$. So it lies on the line of limestone, too. The ions of A cannot tell the two apart. The amount can give a hint: 3 mmol in a litre is much for a slow rock. For certainty you ask for the silica, or for a map of the rocks.
 :::
@@ -125,7 +125,7 @@ A is limestone with some magnesium, B a sodium feldspar or a soda soil, C rock s
 :::
 
 ::: solution exr:rvr-two-rains
-1. 1985: 72.5 against 77.5, a gap of 5.0 in 150.0, or 3 percent. 2024: 22.2 against 16.1, a gap of 6.1 in 38.3, or 16 percent. In so thin a water a few micromoles are already a large share.
+1. 1985: 72.4 against 77.5, a gap of 5.1 in 149.9, or 3 percent. 2024: 22.2 against 16.1, a gap of 6.1 in 38.3, or 16 percent. In so thin a water a few micromoles are already a large share.
 2. Sulfate by 40.0, nitrate by 16.1, hydrogen ions by 39.4 µmol/L.
 3. With 40 more of sulfate there must be about 40 more of plus, mostly hydrogen ions. $6.3 + 40 = 46$ µmol/L is pH 4.3, so nearly nothing would have changed. (We leave out that the ammonium might change as well.)
 4. Nitrate, with 8.1 of 16.1. The sulfur is mostly done. What is left comes from hot flames, which make nitrogen oxides, and the ammonium comes from farms.
@@ -235,7 +235,7 @@ For question 2, a plus row must become smaller by the gap, or a minus row larger
 2. Calcium would have to be 1.9 and magnesium 0.4 mg/L. Sodium would come to less than zero, and potassium as well, so these two are out. On the other side hydrogencarbonate would have to be 128, sulfate 38 or chloride 28 mg/L.
 3. Yes. Both Niles have 5 to 6 mg/L of magnesium, so 0.4 is not likely. Sulfate of 38 is five times as much as the richer of the two has. Hydrogencarbonate of 128 lies between their 109 and 149. So this row is the first suspect. It is no proof: along the way to Cairo the river loses water to the sun and gets some back from the fields.
 4. A minus ion, or two. Carbonate, $\ce{CO3^2-}$, would be the first to ask for. Some laboratories gave it in a row of its own, and somebody who copies the table can lose this row. Ask: "Did you titrate the carbonate by itself?" You could also ask for nitrate.
-5. For the hardness it needs calcium and magnesium. If the fault is on the minus side, both are good. You can use it with a mark. For a study of the hydrogencarbonate you would leave it out, since that is the very row under suspicion. A row that you leave out has to be named, with the reason.
+5. For the hardness it needs calcium and magnesium. If the fault is on the minus side, both are good. You can use it with a mark. For a study of the hydrogencarbonate you would leave it out, since that is the row under suspicion. A row that you leave out has to be named, with the reason.
 :::
 
 ::: hint exr:rvr-field

@@ -6,7 +6,7 @@ title: The Acid in Clean Rain
 
 Think of the purest water that a laboratory can make. In a closed bottle without any air it has pH 7.0 at 25 °C. Now somebody opens the bottle and goes to lunch. An hour later the pH is a good deal lower, and nobody has put anything in.
 
-Something came in by itself. The air over the water has 425.6 molecules of carbon dioxide in a million [@noaaaggi2026], and some of them dive into the water. There a few of them meet a water molecule and turn into an acid, which gives a proton away. @fig:rvr-co2-drop shows the three steps.
+Something came in by itself. The air over the water has 425.6 molecules of carbon dioxide in a million [@noaaaggi2026], and some of them go into the water. There a few of them meet a water molecule and turn into an acid, which gives a proton away. @fig:rvr-co2-drop shows the three steps.
 
 ::: figure fig:rvr-co2-drop {fig=e2-07-co2-goes-into-a-drop width=1}
 What the carbon dioxide does at the edge of a drop. Some molecules dive in, most of these stay as they are, and a few give a proton to the water. All steps go both ways at once. A drawing: in a real drop millions of water molecules stand round each of them.
@@ -70,7 +70,7 @@ The pH of water that has nothing in it but the carbon dioxide of the air. Each s
 | the air in a soil, 2 percent | 20,000 | 4.76 |
 | pure CO₂ at 1 atm, as over a flat soda | 1,000,000 | 3.91 |
 
-So carbon dioxide alone does not make *acid rain*. To get the rain from 5.6 down to 4.3 with it, you would need 400 times as much of it in the air. Something else did that (@sec:rvr-two-acids). The new carbon dioxide does change the pH of the sea, and there a tenth counts for much. Chapter 8 goes into that.
+So carbon dioxide by itself does not make *acid rain*. To get the rain from 5.6 down to 4.3 with it, you would need 400 times as much of it in the air. Something else did that (@sec:rvr-two-acids). The new carbon dioxide does change the pH of the sea, and there a tenth counts for much. Chapter 8 goes into that.
 
 ## Is 5.6 a border? {#sec:rvr-no-border}
 
