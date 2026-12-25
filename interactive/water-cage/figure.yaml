@@ -1,0 +1,53 @@
+# B1, chapter 2. Twenty molecules of water around one methane, to turn. The oxygen atoms sit on the corners of a regular solid with twelve faces of
+# five, 2.8 angstroms apart, so each of them is 3.92 angstroms from the middle. The methane is structures/methane.yaml. The hydrogen atoms were
+# placed by a search: one on each of the 30 edges, no molecule with more than two, and the ten that are left point outward.
+# A model that is drawn, not measured. The still picture is figs/B1/b1-02-oil.py, ways-of-a-water.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 the whole cage, 1 the back half, 2 one molecule and its hands", vi: "Hiện: 0 cả lồng nước, 1 nửa phía sau, 2 một phân tử và các tay của nó"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: waters
+    label: {en: "Molecules of water in the drawing", vi: "Số phân tử nước trong hình"}
+    digits: 0
+  - key: bonds
+    label: {en: "Hydrogen bonds between them", vi: "Số liên kết hydrogen giữa chúng"}
+    digits: 0
+say:
+  all:
+    en: "Look for a hand that points at the methane. There is none. All 30 bonds run along the cage. In the liquid such a cage is never complete and never stands still."
+    vi: "Hãy tìm một tay chỉ vào phân tử methane. Không có tay nào. Cả 30 liên kết đều chạy dọc theo lồng. Trong nước lỏng, chiếc lồng như thế không bao giờ trọn vẹn và không bao giờ đứng yên."
+  half:
+    en: "The half that faces you is taken away. The pale ball is the room that the methane takes. Water touches it and has no bond to it."
+    vi: "Nửa hướng về phía bạn đã được bỏ đi. Quả cầu nhạt là khoảng không gian mà methane chiếm. Nước chạm vào nó nhưng không có liên kết với nó."
+  one:
+    en: "One molecule has four hands. Three hold neighbours in the cage, and the fourth points outward. If one hand turned to the methane, a bond would be lost."
+    vi: "Một phân tử có bốn tay. Ba tay nắm các phân tử bên cạnh trong lồng, tay thứ tư chỉ ra ngoài. Nếu một tay quay về phía methane thì sẽ mất một liên kết."
+# From a second program (Python). By hand: 20 corners, each with three neighbours, make 20 x 3/2 = 30 edges.
+checks:
+  - in: {show: 0, turn: 20, tilt: 12}
+    out: {waters: 20, bonds: 30, say: all}
+  - in: {show: 1, turn: 20, tilt: 12}
+    out: {waters: 10, bonds: 12, say: half}
+  - in: {show: 1, turn: 0, tilt: 0}
+    out: {waters: 12, bonds: 15, say: half}
+  - in: {show: 1, turn: -64, tilt: 40}
+    out: {waters: 10, bonds: 12, say: half}
+  - in: {show: 2, turn: 20, tilt: 12}
+    out: {waters: 20, bonds: 30, say: one}

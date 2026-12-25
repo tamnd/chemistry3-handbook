@@ -1,0 +1,7 @@
+title: The Whole Flow Sheet
+budget: 40
+concepts: [tear-stream, fixed-point-iteration]
+figures: [t1-11-opening-snake, t1-11-three-views-loop-again, t1-11-look-here-first, t1-11-order-of-ten-boxes, t1-11-two-loops-that-share, t1-11-four-places-to-cut, t1-11-count-of-the-whole, t1-11-check-where-to-cut, t1-11-cut-and-guess, t1-11-reactants-round-by-round, t1-11-argon-is-the-slow-one, t1-11-three-guesses-one-end, t1-11-rounds-as-days, t1-11-history-first-flow-sheets, t1-11-check-which-end, t1-11-error-left-against-change, t1-11-equal-ratios, t1-11-test-with-the-large-line, t1-11-check-stop-or-go, t1-11-staircase, t1-11-jump-along-the-line, t1-11-jump-that-misses, t1-11-check-staircase, t1-11-plant-with-numbers, t1-11-screw-and-answers, t1-11-what-to-measure-first, t1-11-check-screw, t1-11-paper-lab-rounds, t1-11-error-guess-is-cheating, t1-11-error-small-change-is-the-end, t1-11-summary-whole-sheet, t1-11-problem-three-staircases, t1-11-problem-solvent-loop, t1-11-problem-plant-with-two-loops]
+sims: []
+data: []
+sources: [barchers1975, biegler1996, linstrom2026, scihistflowtran2026, wegstein1958]
