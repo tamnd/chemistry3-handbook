@@ -1,0 +1,16 @@
+key: strich2026
+type: article
+authors: [Bénédicte Strich, François Caillou, François Rault, Aurélie Cayla]
+title: "Toward Improved Drawability of Melt-Spun Poly(ethylene terephthalate) Filaments: A Review of Key Parameters from Molecular Structure to Processing Conditions"
+journal: ACS Omega
+volume: 11
+number: 35
+year: 2026
+pages: "52214-52231"
+doi: 10.1021/acsomega.6c03616
+url: https://doi.org/10.1021/acsomega.6c03616
+accessed: 2026-12-25
+open: true
+note: "A review. Only the paragraph on density was read: 1.455 g/cm3 for crystalline and 1.335 g/cm3 for amorphous PET."
+uses:
+  M1/01: "The density of PET in order and without order."

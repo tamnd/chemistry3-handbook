@@ -24,16 +24,16 @@ You know this from cooked spaghetti. In the pot they lie anyhow, and you can sti
 
 Chains that lie side by side in good order need less room than a tangle. So order shows itself in the density, and the bowl comes back.
 
-PET without any order has 1.370 g/cm³. A perfect crystal of it would have 1.455 g/cm³ [@wikipediapolyester2026]. A real piece lies between, for a part of its chains lies in order and the rest does not.
+PET without any order has 1.335 g/cm³. A perfect crystal of it would have 1.455 g/cm³ [@strich2026]. A real piece lies between, for a part of its chains lies in order and the rest does not.
 
 ::: example ex:btl-how-much-crystal (How much of the wall is in order?)
 A piece of PET has 1.38 g/cm³. What share of its volume is crystal?
 
 Let the share be $x$. One cubic centimetre then has $x$ cubic centimetres of crystal and $1 - x$ of tangle, and the masses add:
-$$ 1.455\,x + 1.370\,(1 - x) = 1.38. $$
-So $0.085\,x = 0.010$, and $x = 0.12$. About an eighth of the piece is in order.
+$$ 1.455\,x + 1.335\,(1 - x) = 1.38. $$
+So $0.120\,x = 0.045$, and $x = 0.375$. A little more than a third of the piece is in order.
 
-Do not trust the second digit. The result hangs on the small difference of two large numbers. With 1.375 it would be 6 percent, and with 1.385 it would be 18.
+Do not trust the second digit. The result hangs on the small difference of two large numbers. With 1.375 it would be 33 percent, and with 1.385 it would be 42.
 :::
 
 Now we can answer the question of the two codes. Stiff polyethylene has a 2 and soft polyethylene a 4, with one and the same unit. The chains of the stiff one are straight. The chains of the soft one have branches (@fig:btl-straight-and-branched). A pile of straight sticks packs closely, and a pile of twigs does not. So the 2 has 0.96 g/cm³ and the 4 has 0.92.

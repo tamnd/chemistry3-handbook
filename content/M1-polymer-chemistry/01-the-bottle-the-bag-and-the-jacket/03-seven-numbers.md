@@ -39,7 +39,7 @@ Two packages with a 5. The upper part is what both have in common. The lower par
 The last point has a number. In 2018 the United States recycled 8.5 percent of their plastic waste [@wikipediaresincode2026].
 
 ::: figure fig:btl-code-is-not-recycled {fig=m1-01-code-is-not-recycled width=0.95}
-A hundred pieces of plastic waste in the United States of 2018. Between 8 and 9 of them were recycled.
+Of every 100 kg of plastic waste in the United States of 2018, between 8 and 9 kg were recycled.
 :::
 
 Then why do we need the bowl, if there is a number? Because a flake has no number any more. A bottle that went through a shredder is a heap of coins without a name. And a bowl cannot be printed wrongly. A code is what somebody said about a thing. A density is what the thing says.

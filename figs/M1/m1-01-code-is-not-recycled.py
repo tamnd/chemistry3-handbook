@@ -6,11 +6,11 @@ from chb.figlib import FULL, figure
 from chb.figlib.tikz import FILL
 
 W = FULL * 0.95
-SHARE = 8.7                                               # per cent of 35.7 million US tons, as the EPA counts it for 2018
+SHARE = 8.5                                               # per cent of the mass, for 2018 (wikipediaresincode2026)
 
 
 @figure("m1-01-code-is-not-recycled", size=(W, 1.75), kind="graph",
-        alt="A hundred small squares in five rows of twenty. Eight squares and most of a ninth are green: recycled. The others are grey.")
+        alt="A hundred small squares in five rows of twenty. Eight squares and half of a ninth are green: recycled. The others are grey.")
 def share(c):
     page(c, W, 1.75)
     s = 0.36
@@ -22,5 +22,5 @@ def share(c):
             c.polygon([(x, y), (x + s * part, y), (x + s * part, y + s), (x, y + s)], fill=RIGHT, color=RIGHT, width=0.5)
     words(c, 9.0, 3.73, "recycled", RIGHT, pos="right")
     lines(c, 9.0, 2.5, ["burnt or put", "into a landfill"], GREY, pos="right")
-    words(c, 4.6, 1.2, "one square is one piece of a hundred")
+    words(c, 4.6, 1.2, "one square is 1 kg of 100 kg")
     words(c, 4.6, 0.6, "United States, 2018")

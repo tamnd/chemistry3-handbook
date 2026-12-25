@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:btl-names
 1. Polytetrafluoroethylene is $\ce{-CF2-CF2}{-}$. Polypropylene is $\ce{-CH2-CH(CH3)}{-}$. Poly(4-methylstyrene) is the unit of polystyrene with a $\ce{CH3}$ on the ring, across from the chain.
-2. Poly(chlorotrifluoroethylene), with the unit $\ce{-CF2-CFCl}{-}$.
+2. Poly(chlorotrifluoroethylene), with the unit $\ce{-CF2-CFCl}{-}$. The name of the monomer is one word, so the rule asks for no brackets. Here the word is so long that they help the reader.
 3. Vinyl acetate has two words, and 4-methylstyrene has a number. These two need brackets. Propylene and isobutylene do not.
 4. The jacket is of chains with ester groups; this is what the word says. That the chains are PET is probable, and the word does not say it.
 :::
@@ -128,9 +128,9 @@ A piece floats when the thing with *everything that sticks to it or in it* is li
 
 *Water went into the pores.* The piece is a foam or has a layer of paper with air in it, and water took the place of the air. Test: weigh the piece wet and wiped, and then dry. If the explanation is wrong, both masses are the same.
 
-*The solid itself took up water or came apart.* Some plastics take up a few percent of water between their chains. Or a light layer came off and floats elsewhere. Test: look for a second piece, and measure length and thickness with the ruler before and after. If the explanation is wrong, there is one piece with the old size.
+*The skin of the water held the piece.* A dry, flat piece of a heavy plastic can lie on the surface like a needle, and it goes down when its upper face gets wet. Test: dry the piece, lay it on the water again and push it under with a finger. If the explanation is wrong, it comes up again.
 
-The dry mass by itself cannot decide between the first two, because air weighs nearly nothing. A change of the water itself is no good explanation: between 20 °C and 25 °C its density changes by only 0.001.
+The dry mass by itself cannot decide between the three, because no plastic was lost and air weighs nearly nothing. A change of the water itself is no good explanation: between 20 °C and 25 °C its density changes by only 0.001.
 :::
 
 ::: hint exr:btl-when-ends-count

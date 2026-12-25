@@ -31,9 +31,9 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A corner of a zigzag line with no letter is a carbon atom. How many hydrogen atoms does a corner in the middle of such a line hold? See @sec:ske-three-steps in Volume F4.
-2. A cube with an edge of 2.0 cm weighs 7.2 g. What is its density? Does it float in water? See @sec:gra-density in Volume S15.
-3. An acid and an alcohol join, and water leaves. What is the name of the new group? See @sec:grp-ester-name in Volume F4.
+1. A corner of a zigzag line with no letter is a carbon atom. How many hydrogen atoms does a corner in the middle of such a line hold? See @sec:ske-three-steps.
+2. A cube with an edge of 2.0 cm weighs 7.2 g. What is its density? Does it float in water? See @sec:gra-density.
+3. An acid and an alcohol join, and water leaves. What is the name of the new group? See @sec:grp-ester-name.
 4. How many molecules are in 0.10 mol?
 
 The answers are: (1) Two. (2) 0.90 g/cm³, and it floats. (3) An ester. (4) $6.0 \times 10^{22}$.
