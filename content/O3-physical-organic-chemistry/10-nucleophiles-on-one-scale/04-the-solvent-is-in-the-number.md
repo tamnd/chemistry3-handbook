@@ -26,7 +26,7 @@ A story like this is cheap. Which observation would rule it out? If the coat is 
 | chloride | 10.10 | 0.60 | 550 L/(mol s) |
 | bromide | 11.70 | 0.60 | 5000 L/(mol s) |
 
-The order is the foretold one. So the story has passed a test that it could have failed. (Be careful with fluoride. Its number has one star of five in the database, which means that only one reference cation was used and that the slope was estimated.) And you know this order from your first course, where iodide was the quick one in methanol and fluoride the slow one (@sec:sub-partner-order).
+The order is the foretold one. So the story has passed a test that it could have failed. (Be careful with fluoride. Its number has one star of five in the database. That means: only one reference cation was used, and the slope was estimated.) And you know this order from your first course, where iodide was the quick one in methanol and fluoride the slow one (@sec:sub-partner-order).
 
 ## An amine leaves the water {#sec:may-amine-solvent}
 

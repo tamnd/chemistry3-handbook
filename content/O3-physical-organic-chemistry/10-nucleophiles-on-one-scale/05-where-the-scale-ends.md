@@ -30,7 +30,7 @@ Now we can settle the quarrel of Section 10.2. The second person said that quick
 How many times faster 4-methylphenoxide is than chloride, both in water, for calm and hot cations. The curve is computed with @eq:may-with-ceiling and $k_\mathrm{dif} = 7.4 \times 10^{9}$ L/(mol s).
 :::
 
-(4-Methylphenol, the acid of this ion, is toxic and burns the skin [@pubchem2026].) For calm cations the ratio changes slowly, from about 190 at $E = -9.45$ to 64 at $E = 0$. That is the small difference of the slopes, while chloride itself becomes about half a million times as fast. Then, between $E = 0$ and $E = 5.47$, it falls to 4. The better partner has reached the ceiling and cannot get any faster, and the poorer one catches up. For a still hotter cation the two are equal.
+(4-Methylphenol, the acid of this ion, is toxic and burns the skin [@pubchem2026].) For calm cations the ratio changes slowly, from about 190 at $E = -9.45$ to 63 at $E = 0$. That is the small difference of the slopes, while chloride itself becomes about half a million times as fast. Then, between $E = 0$ and $E = 5.47$, it falls to 4. The better partner has reached the ceiling and cannot get any faster, and the poorer one catches up. For a still hotter cation the two are equal.
 
 So here is the answer to "Predict". Over most of the scale choice **A** is nearly right, and the lines are nearly parallel. Choice **B** is right at the upper end, for a simple reason: whoever takes everybody at the first meeting cannot choose. **C** has a grain of truth that we have not looked at yet. It is next.
 

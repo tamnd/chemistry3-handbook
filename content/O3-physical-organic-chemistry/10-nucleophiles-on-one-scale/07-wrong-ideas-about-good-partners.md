@@ -11,7 +11,7 @@ The second of these three ideas has been looked at in a study: Mary Anzovino and
 Crossed out: a molecule with the badge "good". Below it the questions that have to be answered first: for whom, and in which liquid?
 :::
 
-It is half of one. Over a large part of the scale the order of partners stays the same, and then the word is of some use. But chloride in water and chloride in ethanol differ by a factor of nearly 600 (@sec:may-chloride), styrene is quick for one cation and sleepy for the next (@sec:may-styrene), and near the ceiling all partners are equal (@sec:may-choosy). So say it with its two addresses: *good for this cation, in this liquid*.
+It is half of one. Over a large part of the scale the order of partners stays the same, and then the word is of some use. But chloride in water and chloride in ethanol differ by a factor of nearly 600 (@sec:may-chloride). Styrene is quick for one cation and sleepy for the next (@sec:may-styrene). And near the ceiling all partners are equal (@sec:may-choosy). So say it with its two addresses: *good for this cation, in this liquid*.
 :::
 
 ::: misconception mis:may-base (The stronger base is the better nucleophile)

@@ -70,7 +70,7 @@ title: Solutions
 ::: solution exr:may-which-is-calm
 *(a)* H, then $\ce{CH3}$, then $\ce{OCH3}$, then nitrogen: 5.47, 3.63, 0.00, and about −5 for the last kind.
 
-*(b)* What one sees: a coloured liquid that loses its colour when a partner comes. What the particles do: the plus is strongest at the carbon atom in the middle, and parts of it sit in the two rings, at the places next to the bridge and opposite to it, and on the two oxygen atoms. The symbols: one formula with the plus on the middle carbon atom, and one with a double bond from the ring to the oxygen atom, which now carries the plus.
+*(b)* What one sees: a coloured liquid that loses its colour when a partner comes. What the particles do: the plus is strongest at the carbon atom in the middle. Parts of it sit in the two rings, next to the bridge and opposite to it, and on the two oxygen atoms. The symbols: one formula with the plus on the middle carbon atom, and one with a double bond from the ring to the oxygen atom, which now carries the plus.
 
 *(c)* Nitrogen holds its lone pair less tightly than oxygen, so it gives more of it into the ring. The formula with the plus on nitrogen counts more than the one with the plus on oxygen.
 :::

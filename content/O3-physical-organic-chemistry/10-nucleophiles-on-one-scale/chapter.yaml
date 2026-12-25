@@ -1,3 +1,7 @@
 title: Nucleophiles on One Scale
 budget: 42
 concepts: [nucleophilicity, electrophilicity, mayr-equation]
+figures: [o3-10-opening-two-bottles, o3-10-three-views-fading, o3-10-family-of-cations, o3-10-cation-with-two-rings-turn, o3-10-colour-against-time, o3-10-constant-against-partner, o3-10-which-machine-for-which-speed, o3-10-check-trace, o3-10-side-by-side-lines, o3-10-what-n-and-s-are, o3-10-chain-of-overlaps, o3-10-two-runs-one-partner, o3-10-check-place-a-partner, o3-10-wall-chart, o3-10-pick-a-pair, o3-10-times-you-know, o3-10-styrene-with-three-cations, o3-10-who-wins-the-cation, o3-10-check-at-once-or-never, o3-10-same-chloride-five-solvents, o3-10-coat-of-water, o3-10-amine-in-two-solvents, o3-10-water-share-slider, o3-10-check-which-solvent, o3-10-ceiling-of-diffusion, o3-10-fast-means-not-choosy, o3-10-basic-against-nucleophilic, o3-10-crowded-partner-leaves-the-line, o3-10-factor-of-the-estimate, o3-10-check-trust-or-not, o3-10-data-lab-fit-n-and-s, o3-10-data-lab-sheet-of-rates, o3-10-misconception-good-nucleophile, o3-10-problem-three-partners, o3-10-problem-shares-in-a-flask, o3-10-answer-shares-in-a-flask, o3-10-problem-outlier, o3-10-from-ritchie-to-mayr, o3-10-summary-three-numbers]
+sources: [anzovino2015, iupac2026, mayr2012, mayrdatabase2026, mayrofial2008, mayrpatz1994, pubchem2026, reich2024, usgsage2007, wikipedianucleophile2026]
+sims: []
+data: [O3/mayr-numbers]
