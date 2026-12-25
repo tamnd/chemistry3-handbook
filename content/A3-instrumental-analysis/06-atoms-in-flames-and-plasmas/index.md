@@ -16,7 +16,7 @@ The way begins with something that you may have seen. A few drops of salted wate
 Sodium in a flame, three times. A yellow flame; free atoms among the hot gas, one of them bright; and the two levels of a sodium atom with the step between them.
 :::
 
-Atoms by themselves give out light of a few sharp colours only, and they swallow light of the same colours. You know this as the bar code of an element (@sec:lin-a-code-that-nothing-can-change). This chapter turns the bar code into a measurement. For this the atoms must be free. An iron ion with water round it has no sharp lines. An iron atom that flies alone through a hot gas has many of them.
+Atoms by themselves give out light of a few sharp colours only, and they swallow light of the same colours. You know this as the bar code of an element (@sec:lin-a-code-that-nothing-can-change). This chapter turns the bar code into a measurement. For this the atoms must be free. An iron ion with water round it has no sharp lines. An iron atom that flies by itself through a hot gas has many of them.
 
 ::: remark
 Hot places are dangerous places. The instruments of this chapter work with burning gas, with bottles under high pressure, with light that harms eyes and with high voltage. Only a trained laboratory works with them. This chapter shows how they think, and not how to run them. It has no lab for the kitchen.

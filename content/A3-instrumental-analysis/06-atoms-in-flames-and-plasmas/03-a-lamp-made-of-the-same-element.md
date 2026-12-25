@@ -75,7 +75,7 @@ In the spectrometer for a dye the selector may stand in front of the cell. Here 
 But one light passes the selector: the flame's own light in the band of the line, and with it the glow of the excited atoms. The detector would count it as light of the lamp.
 
 ::: figure fig:flm-flicker {fig=a3-06-flicker-the-lamp width=1}
-The lamp goes on and off, and the glow of the flame stays. The difference between "on" and "off" is the light of the lamp alone. A model with invented numbers.
+The lamp goes on and off, and the glow of the flame stays. The difference between "on" and "off" is the light of the lamp by itself. A model with invented numbers.
 :::
 
 ::: example ex:flm-flicker (A lamp that blinks)

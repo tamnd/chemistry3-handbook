@@ -27,7 +27,7 @@ def widths(c):
     f.curve(lambda x: bell(x, 0, LAMP), color="#0F6868", width=1.8, dash="dashed")
     f.axes("", "", "", "", xticks=range(-6, 7, 2), yticks=(), grid=False, over=(0.2, 0))
     words(c, 6.7, 0.3, "distance from the middle of the line, pm", color="mutedtext")
-    y = f(0, 1.18)[1] + 0.3
+    y = f(0, 1.18)[1] + 0.72
     c.arrow((5.0, y), (0.6, y), color=GLOW, width=1.0)
     c.arrow((8.4, y), (12.8, y), color=GLOW, width=1.0)
     words(c, 6.7, y, "band of the slit:", "500 pm to each side", color=GLOW)

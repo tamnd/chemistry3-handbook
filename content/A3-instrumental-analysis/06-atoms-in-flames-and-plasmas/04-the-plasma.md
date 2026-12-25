@@ -11,7 +11,7 @@ No flame does it. The heat of a flame comes from bonds that form, and it breaks 
 Take argon. It is a gas of single atoms and has no bonds to break. A coil lies round the end of a tube, and a current swings to and fro in it, some 30 million times in a second [@wikipediaicp2026]. A magnetic field swings with it. Argon atoms do not feel this field. But a spark sets a few electrons free, and they do. They are driven round in circles, hit argon atoms and knock more electrons out. In a moment the gas is full of electrons and ions, and it shines like a small sun.
 
 ::: definition def:flm-plasma (Plasma) {lean="none: a definition, with nothing to prove"}
-A **plasma** is a gas in which many atoms have lost an electron, so that ions and free electrons fly about. It conducts electricity. An **inductively coupled plasma** gets its energy from a coil that lies outside of it.
+A *plasma* is a gas in which many atoms have lost an electron, so that ions and free electrons fly about. It conducts electricity. An **inductively coupled plasma** gets its energy from a coil that lies outside of it.
 :::
 
 ::: figure fig:flm-torch-fig {fig=a3-06-plasma-torch width=0.9}

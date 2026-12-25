@@ -186,7 +186,7 @@ In @law:flm-line-in-a-band the atoms took all the light in the piece $w$. Now le
 (a) Show that the instrument reads
 $$ A_\mathrm{seen} = -\log_{10}\left[1 - \frac{w}{\Delta\lambda}\left(1 - 10^{-A}\right)\right] . $$
 
-(b) Check two limits: $\Delta\lambda = w$, and $A$ very large.
+(b) Check two limits: $\Delta\lambda = w$, and $A$ much larger than 1.
 
 (c) For little metal, show that $A_\mathrm{seen} \approx \dfrac{w}{\Delta\lambda}\,A$. How much sensitivity is lost for $w = \qty{4.4}{pm}$ and a band of 1 nm?
 

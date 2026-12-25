@@ -192,13 +192,13 @@ So the exponent is $\dfrac{\Delta E}{kT}\cdot\dfrac{\Delta T}{T+\Delta T}$. For 
 :::
 
 ::: answer exr:flm-free-of-nickel
-(a) The outer skin, at one place. (b) "Nickel in the outer layer: not detected, less than …", with the limit of the instrument. (c) Which parts were measured. (d) That the spectrum cannot answer it.
+(a) The outer skin, at one place. (b) "Nickel in the outer layer: not detected", and beside it the limit of the instrument. (c) Which parts were measured. (d) That the spectrum cannot answer it.
 :::
 
 ::: solution exr:flm-free-of-nickel
 (a) It looked at the outer layer of one spot. A layer of another metal may hide the metal under it, and it can wear off.
 
-(b) "In the outer layer no nickel was detected, less than …". The shop must ask the laboratory for the limit. A spectrum without a peak and without a limit says very little.
+(b) "In the outer layer no nickel was detected", and beside it the limit of the instrument. The shop must ask the laboratory for the limit. A spectrum without a peak and without a limit says little.
 
 (c) The report must name each part that was measured: chain, clasp, back of the pendant. One reading speaks for one place.
 
@@ -236,7 +236,7 @@ Count light, not absorbance. In the piece $w$ the share $10^{-A}$ comes through.
 ::: solution exr:flm-curve-of-a-wide-lamp
 (a) Call the light in the whole band 1. The piece $w$ has the share $w/\Delta\lambda$. Of this piece $10^{-A}$ comes through, so $1 - 10^{-A}$ is lost. What reaches the detector is $1 - (w/\Delta\lambda)(1 - 10^{-A})$, and the negative logarithm is the absorbance that is read.
 
-(b) For $\Delta\lambda = w$ the bracket is $10^{-A}$, and the instrument reads the true $A$. For very large $A$ the term $10^{-A}$ goes to zero, and @eq:flm-line-in-a-band is left.
+(b) For $\Delta\lambda = w$ the bracket is $10^{-A}$, and the instrument reads the true $A$. For large $A$ the term $10^{-A}$ goes to zero, and @eq:flm-line-in-a-band is left.
 
 (c) For small $A$ we have $1 - 10^{-A} \approx A\ln 10$. Then
 $$ A_\mathrm{seen} \approx \frac{1}{\ln 10}\cdot\frac{w}{\Delta\lambda}\,A\ln 10 = \frac{w}{\Delta\lambda}\,A . $$

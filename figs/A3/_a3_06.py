@@ -44,7 +44,7 @@ def words(c, x, y, *rows, pos="center", color="ink", line=0.42):
 def flame(c, x, y, w, h, fill=HOT, edge=GLOW, lean=0.0, core=True):
     """A flame that stands on (x, y)."""
     def shape(w, h):
-        side = [(math.sin(math.pi * t ** 0.62) * w / 2 * (1 - 0.25 * t) + 0.22 * w * (1 - t), h * t) for t in [k / 24 for k in range(25)]]
+        side = [(math.sin(math.pi * t ** 0.62) * w / 2 * (1 - 0.25 * t) + 0.22 * w * (1 - t), h * t) for t in [(k / 40) ** 1.8 for k in range(41)]]
         return [(x + a + lean * b, y + b) for a, b in side] + [(x - a + lean * b, y + b) for a, b in reversed(side[:-1])]
     c.polygon(shape(w, h), fill=tint(fill, 0.25), color=edge, width=0.9)
     if core:

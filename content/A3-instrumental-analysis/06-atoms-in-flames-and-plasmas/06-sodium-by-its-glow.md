@@ -4,7 +4,7 @@ title: Sodium by its glow
 
 **For a laboratory with trained staff only.** This page tells what one sees when a laboratory measures sodium in tap water by the glow of a flame. It leaves out the steps, the amounts and the settings, and it is not enough to do the work. Nobody has done this lab for the book. The readings are invented. The working instructions and the safety plan come from the laboratory.
 
-::: lab lab:flm-sodium-in-water (Sodium in tap water, by its glow) {kind=supervised}
+::: lab lab:flm-sodium-in-water (Sodium in tap water, by its glow) {kind=supervised data=invented-glow-readings}
 
 **What it shows.** The yellow of @fig:flm-three-views becomes a number, and the number needs a curve, not a straight line.
 

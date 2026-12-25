@@ -33,5 +33,5 @@ def flicker(c):
     c.arrow((x, f(0, OFF)[1] + 0.1), (x, f(0, ON)[1]), color="#1D4ED8", width=1.1, both=True)
     words(c, 11.3, f(0, 45)[1], "light of", "the lamp", pos="right", color="#1D4ED8")
     words(c, 0.2, 6.05, "reading of the detector", pos="right", color="mutedtext")
-    words(c, 11.3, 0.7, "time", pos="right", color="mutedtext")
+    words(c, 11.3, 0.4, "time", pos="right", color="mutedtext")
     model(c, 13.3, 6.05)

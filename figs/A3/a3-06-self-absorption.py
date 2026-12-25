@@ -26,8 +26,8 @@ def self_absorption(c):
     c.circle((2.5, 3.2), 1.15, n=48, fill="#FDE68A", color=GLOW, width=0.9)
     for x, y, b in ((2.2, 3.75, True), (2.75, 2.75, False), (1.9, 2.95, False), (2.95, 3.6, False), (2.4, 3.2, False)):
         atom(c, x, y, 0.11, bright=b)
-    for k in range(9):
-        a = math.radians(20 + 40 * k)
+    for k in (20, -20, -60, -100, -140, 180, 140):
+        a = math.radians(k)
         atom(c, 2.5 + 1.68 * math.cos(a), 3.2 + 1.68 * math.sin(a), 0.11)
     wave(c, 3.2, 3.2, 4.05, 3.2, color=GLOW, amp=0.17, turns=3, head=False, width=1.8)
     wave(c, 4.05, 3.2, 5.9, 3.2, color=GLOW, amp=0.08, turns=6, width=1.1)

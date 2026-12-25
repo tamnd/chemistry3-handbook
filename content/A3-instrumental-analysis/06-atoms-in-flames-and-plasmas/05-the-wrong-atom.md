@@ -45,7 +45,7 @@ If both lines agree, does this prove that it is zinc? It makes the opposite unli
 ::: misconception mis:flm-line-is-proof (A peak in the right place is proof)
 **The idea:** each element has its own lines. So a peak at the place of zinc is zinc.
 
-**What is true:** the *whole pattern* of lines belongs to one element. A single place can belong to two, because the window is wider than a line. A line must also be read as a difference of two levels. In a study with more than a thousand students at universities this step gave serious difficulties [@ivanjek2015]. For the idea of this box itself we know of no study.
+**What is true:** the *whole pattern* of lines belongs to one element. A single place can belong to two, because the window is wider than a line. A line must also be read as a difference of two levels. In a study with more than a thousand students at universities this step gave serious difficulties [@ivanjek2015]. For the idea of this box itself we know of no study. @sec:flm-second-line shows the test.
 :::
 
 ## Atoms that became ions {#sec:flm-ions}

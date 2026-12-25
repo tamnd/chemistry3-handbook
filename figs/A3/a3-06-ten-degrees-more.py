@@ -22,7 +22,7 @@ def bars(c):
     c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], fill=tint(GLOW, 0.5), color=GLOW, width=1.2)
     c.segment(f(6.2, 0), f(8.5, 0), color=ANALYTE, width=3.0)
     words(c, (x0 + x1) / 2, y1 + 0.35, "4 percent more", color=GLOW)
-    words(c, f(7.35, 0)[0], y0 + 0.85, "0.0007 percent", "fewer", color=ANALYTE)
+    words(c, f(7.35, 0)[0], y0 + 1.25, "0.0007 percent fewer", color=ANALYTE)
     words(c, (x0 + x1) / 2, 0.75, "atoms that glow")
     words(c, f(7.35, 0)[0], 0.75, "atoms that can absorb")
     words(c, 0.2, 5.95, "change in percent, for 10 K more", pos="right", color="mutedtext")

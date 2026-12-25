@@ -4,7 +4,7 @@ In both flames ions of sodium times electrons over atoms of sodium is 3, so the 
 """
 
 from _a3 import DISTURB, page
-from _a3_06 import atom, electron, flame, ion, words
+from _a3_06 import atom, burner, electron, flame, ion, words
 
 from chb.figlib import FULL, figure
 
@@ -29,12 +29,13 @@ assert 3 * 3 / 3 == 1 * 15 / 5 == 3
 def balance(c):
     page(c, FULL, H)
     for x, name, places in ((3.4, "sodium alone", LEFT), (8.6, "sodium and much potassium", RIGHT)):
-        flame(c, x, 1.0, 3.5, 6.4, core=False)
+        burner(c, x, 1.55, 0.5, 0.7)
+        flame(c, x, 1.55, 3.5, 6.2, core=False)
         words(c, x, 0.4, name)
         k = 0
         for part, n in ROWS:
             for j in range(n):
-                what, px, py = places[k], x + 0.56 * (j - (n - 1) / 2), 1.0 + 6.4 * part + 0.07 * (-1) ** j
+                what, px, py = places[k], x + 0.56 * (j - (n - 1) / 2), 1.55 + 6.2 * part + 0.07 * (-1) ** j
                 k += 1
                 if what == "a":
                     atom(c, px, py, 0.16)
