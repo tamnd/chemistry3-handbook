@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure a1-07-look-here-first from figs/A1/a1-07-look-here-first.py, function look; fig:edt-look-here -->
-<metadata id="m3-figure">{"name": "a1-07-look-here-first", "source": "figs/A1/a1-07-look-here-first.py", "function": "look", "labels": ["fig:edt-look-here"], "sha256": "897b3ac23e759d20ba013710233ff75513b9583f65d68f0f92d5d70f217c626b", "kind": "structure", "alt": "The ion of EDTA, C10H12N2O8 with four minus charges, as a skeletal formula. Six places have a coloured disc: the two nitrogens in the middle and one oxygen with a minus charge at the end of each of the four arms."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-look-here-first", "source": "figs/A1/a1-07-look-here-first.py", "function": "look", "labels": ["fig:edt-look-here"], "sha256": "5f41e463207a45570b25f88af0973c20149d3b957066393f5c1bf8a530095fc1", "kind": "structure", "alt": "The ion of EDTA, C10H12N2O8 with four minus charges, as a skeletal formula. Six places have a coloured disc: the two nitrogens in the middle and one oxygen with a minus charge at the end of each of the four arms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

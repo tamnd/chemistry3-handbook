@@ -1,0 +1,12 @@
+key: twagirayezu2016
+type: preprint
+authors: [Sylvestre Twagirayezu, Gregory E. Hall, Trevor J. Sears]
+title: "Quadrupole splittings in the near-infrared spectrum of 14NH3"
+year: 2016
+arxiv: "1607.01646"
+url: https://arxiv.org/abs/1607.01646
+accessed: 2026-12-24
+open: true
+note: "Only the introduction was read, for the effective height of 2020 cm-1 of the curve with two valleys."
+uses:
+  F7/14: "The height of the way in ammonia, 2020 cm-1."

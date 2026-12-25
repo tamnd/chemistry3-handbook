@@ -247,5 +247,5 @@ Hãy phá một C=C và dựng hai C-C. Làm với 6,11 eV, rồi làm với 7,5
 ::: answer exr:shr-a-dearer-world
 Ở đây: $2 \times 3{,}43 - 6{,}11 = 0{,}75$ eV toả ra cho mỗi liên kết đôi mở ra. Ở thế giới kia: $6{,}86 - 7{,}5 = -0{,}64$ eV. Mỗi bước đều phải đưa năng lượng vào.
 
-Vậy ở thế giới ấy, những chuỗi dài sẽ vỡ ra thành các phân tử nhỏ có liên kết đôi, và năng lượng toả ra. Không cái túi hay cái chai nào bằng chất dẻo như thế bền được. Các chuỗi ở thế giới của chúng ta tồn tại nhờ một điều: giữa hai nguyên tử carbon, hai cặp rẻ hơn hai lần một cặp. Các giá trung bình đủ tốt cho lập luận này, nhưng không đủ cho một nhiệt lượng chính xác.
+Vậy ở thế giới ấy, những chuỗi dài sẽ vỡ ra thành các phân tử nhỏ có liên kết đôi, và năng lượng toả ra. Không cái túi hay cái chai nào bằng chất dẻo như thế bền được. Các chuỗi ở thế giới của chúng ta tồn tại nhờ một điều: giữa hai nguyên tử carbon, giá của hai cặp chưa bằng hai lần giá của một cặp. Các giá trung bình đủ tốt cho lập luận này, nhưng không đủ cho một nhiệt lượng chính xác.
 :::
