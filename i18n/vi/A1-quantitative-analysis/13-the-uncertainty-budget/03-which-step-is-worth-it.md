@@ -1,7 +1,7 @@
 ---
 title: Bước nào đáng làm cho tốt hơn
 source: content/A1-quantitative-analysis/13-the-uncertainty-budget/03-which-step-is-worth-it.md
-source_hash: f547affd
+source_hash: 57932af4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Khi các nguồn không biết gì về nhau, tổng không bao giờ nhỏ hơn
 :::
 
 ::: lean law:ubg-largest-rules
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra hai câu có con số, cho số lượng nguồn bất kì. Tổng không bao giờ nhỏ hơn nguồn lớn nhất, và không bao giờ lớn hơn tất cả các nguồn cộng thẳng lại. Thêm một nguồn không quá một phần ba nguồn lớn nhất thì tổng tăng chưa đến 6 phần trăm. Điều tổng là căn của tổng các bình phương thì đưa vào làm giả thiết, và nó cần các nguồn không biết gì về nhau. Nên làm việc với nguồn nào trước là một lời khuyên, và không máy tính nào kiểm tra điều đó.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra hai câu đầu của quy tắc này, cho số lượng nguồn bất kì. Tổng không bao giờ nhỏ hơn nguồn lớn nhất, và không bao giờ lớn hơn tất cả các nguồn cộng thẳng lại. Thêm một nguồn không quá một phần ba nguồn lớn nhất thì tổng tăng chưa đến 6 phần trăm. Việc tổng là căn của tổng các bình phương thì đưa vào làm giả thiết, và nó cần các nguồn không biết gì về nhau. Nên làm việc với nguồn nào trước là một lời khuyên, và không máy tính nào kiểm tra điều đó.
 :::
 
 Bạn sẽ tự chứng tỏ con số trong định luật này (@exr:ubg-a-third). Bản hướng dẫn của các phòng thí nghiệm châu Âu có cùng cái một phần ba ấy: một nguồn nhỏ hơn mức này thì không cần xem xét chi tiết, trừ khi có nhiều nguồn như thế [@ellison2012]. Mười nguồn nhỏ gộp lại thì không nhỏ.

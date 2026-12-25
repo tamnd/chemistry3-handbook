@@ -35,7 +35,7 @@ $$ m(t) = m_\infty + (m_0 - m_\infty)\,\mathrm{e}^{-t/\tau}. $$ {#eq:wdg-approac
 :::
 
 ::: lean der:wdg-approach
-**A computer checked this.** Lean checked both directions, for each residence time above zero. A store that obeys the law of the store follows @eq:wdg-approach at each time from the start on, and a store on this curve obeys the law. So there is no second curve with the same start. That the source and the residence time do not change after the start went in as it is.
+**A computer checked this.** Lean checked both directions, for each residence time above zero. A store that obeys the law of the store follows @eq:wdg-approach at each time from the start on, and a store on this curve obeys the law. So there is no second curve with the same start. That the change in a short time becomes a rate at one moment went in as it is, and so did the source and the residence time that do not change after the start.
 :::
 
 Test it with the table. After one day the formula gives $50 + 50 \times 0.368 = 68.4$, and our steps gave 67.4. The steps are a little too fast, because we let a tenth of the *old* store leave during the whole step. With steps of a hundredth of a day you get 68.3.

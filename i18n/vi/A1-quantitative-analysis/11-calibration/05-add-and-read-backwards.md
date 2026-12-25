@@ -1,7 +1,7 @@
 ---
 title: Thêm vào rồi đọc ngược
 source: content/A1-quantitative-analysis/11-calibration/05-add-and-read-backwards.md
-source_hash: f6254317
+source_hash: d3090862
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Một mẫu có nồng độ $c_0$ của một chất. Tín hiệu tỉ lệ v�
 :::
 
 ::: lean der:cal-crossing
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng đường thẳng cắt trục tại $-c_0$ và không cắt ở chỗ nào khác, với mọi độ dốc $k$ khác không. Nó cũng kiểm tra rằng hai phần mẫu có lượng thêm khác nhau là đủ: hai tín hiệu của chúng cho ra $c_0$, và không cần biết $k$. Điều tín hiệu tỉ lệ với nồng độ tổng, với cùng một $k$ trong mọi phần mẫu, thì đưa vào làm giả thiết. Chỉ thí nghiệm của bạn mới kiểm tra được điều đó.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng đường thẳng cắt trục tại $-c_0$ và không cắt ở chỗ nào khác, với mọi độ dốc $k$ khác không. Nó cũng kiểm tra rằng hai phần mẫu có lượng thêm khác nhau là đủ: hai tín hiệu của chúng cho ra $c_0$, và không cần biết $k$. Việc tín hiệu tỉ lệ với nồng độ tổng, với cùng một $k$ trong mọi phần mẫu, thì đưa vào làm giả thiết. Chỉ thí nghiệm của bạn mới kiểm tra được điều đó.
 :::
 
 @fig:cal-additions-slider cho bạn thấy điều đó. Bạn làm món súp đặc hơn, đường thẳng ngày càng thoải, và chỗ cắt không nhúc nhích.

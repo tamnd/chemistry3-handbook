@@ -1,7 +1,7 @@
 ---
 title: Con đường đến với chim cánh cụt
 source: content/E2-environmental-chemistry/02-will-it-move-will-it-last/06-the-road-to-the-penguins.md
-source_hash: 4aca3dc6
+source_hash: d240e371
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ và với hai hộp kia cũng như vậy. Bạn không cần biết đã cho và
 :::
 
 ::: lean der:mvl-three-boxes
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần của không khí đúng như công thức ở đây. Nó cũng kiểm tra điều đó cho số hộp bất kì: tổng lượng biến mất khỏi mỗi phần, và các phần cộng lại bằng 1. Điều mỗi hộp chứa một lượng tỉ lệ với $c$ thì đưa vào làm giả thiết. Điều này cần một căn phòng kín và đủ thời gian.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần của không khí đúng như công thức ở đây. Nó cũng kiểm tra điều đó cho số hộp bất kì: tổng lượng biến mất khỏi mỗi phần, và các phần cộng lại bằng 1. Việc mỗi hộp chứa một lượng tỉ lệ với $c$ thì đưa vào làm giả thiết. Điều này cần một căn phòng kín và đủ thời gian.
 :::
 
 ::: example ex:mvl-small-world (DDT và benzene trong thế giới nhỏ)

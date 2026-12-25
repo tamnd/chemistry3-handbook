@@ -38,7 +38,7 @@ When the sources do not know of each other, the total is never smaller than the 
 :::
 
 ::: lean law:ubg-largest-rules
-**A computer checked this.** Lean checked the two sentences with numbers, for any number of sources. The total is never smaller than the largest source, and never larger than all sources added up. One more source of at most a third of the largest one adds less than 6 percent. That the total is the root of the sum of squares went in as it is, and this needs sources that do not know of each other. Which source you should work on first is advice, and no computer checked it.
+**A computer checked this.** Lean checked the first two sentences of this law, for any number of sources. The total is never smaller than the largest source, and never larger than all sources added up. One more source of at most a third of the largest one adds less than 6 percent. That the total is the root of the sum of squares went in as it is, and this needs sources that do not know of each other. Which source you should work on first is advice, and no computer checked it.
 :::
 
 You will show the number in it yourself (@exr:ubg-a-third). The guide of the European laboratories has the same third in it: a source below it need not be studied in detail, unless there are many of them [@ellison2012]. Ten small sources together are not small.
