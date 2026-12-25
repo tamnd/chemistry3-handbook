@@ -9,3 +9,4 @@ open: true
 note: "The 1431 letters of the gene of human insulin and the places of its exons. Ensembl puts no restriction on the use of its data."
 uses:
   B3/00: "The gene of the book: data/B3/insulin-gene."
+  B3/01: "The gene of insulin on one page, and its place on chromosome 11."

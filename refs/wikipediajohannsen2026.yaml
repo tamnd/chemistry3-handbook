@@ -1,0 +1,11 @@
+key: wikipediajohannsen2026
+type: web
+title: "Wilhelm Johannsen"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Wilhelm_Johannsen"
+accessed: 2026-12-26
+open: true
+note: "Read for one line."
+uses:
+  B3/01: "The word gene, 1909."

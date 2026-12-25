@@ -1,0 +1,13 @@
+key: avery1944
+type: article
+authors: ["Oswald T. Avery", "Colin M. MacLeod", "Maclyn McCarty"]
+title: "Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types: Induction of Transformation by a Desoxyribonucleic Acid Fraction Isolated from Pneumococcus Type III"
+journal: "Journal of Experimental Medicine"
+volume: "79"
+year: 1944
+pages: "137-158"
+doi: 10.1084/jem.79.2.137
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/01: "What the substance is, within the limits of the methods."

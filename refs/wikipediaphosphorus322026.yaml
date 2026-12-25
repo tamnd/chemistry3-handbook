@@ -1,0 +1,11 @@
+key: wikipediaphosphorus322026
+type: web
+title: "Phosphorus-32"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Phosphorus-32"
+accessed: 2026-12-26
+open: true
+note: "Read for the half-life."
+uses:
+  B3/01: "Half-life of 14.269 days."
