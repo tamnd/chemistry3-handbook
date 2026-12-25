@@ -1,0 +1,12 @@
+key: wegstein1958
+type: article
+authors: [J. H. Wegstein]
+title: "Accelerating convergence of iterative processes"
+journal: Communications of the Association for Computing Machinery
+volume: 1
+pages: 9-13
+year: 1958
+open: false
+note: "We have read only the title and the place, in the list of sources of the thesis of Barchers (1975). The paper was not opened."
+uses:
+  T1/11: "The jump along the line through two rounds has its name from the author of this paper."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.87pt" viewBox="0 0 378.1 255.87">
 <!-- figure i2-08-ladder-to-fill from figs/I2/i2-08-ladder-to-fill.py, function ladder_to_fill; fig:mlo-sheet -->
-<metadata id="m3-figure">{"name": "i2-08-ladder-to-fill", "source": "figs/I2/i2-08-ladder-to-fill.py", "function": "ladder_to_fill", "labels": ["fig:mlo-sheet"], "sha256": "f9858c37075f97b56cf6d3fff732a93c128deee6b05781be85a0752761f05b42", "kind": "energy-profile", "alt": "A sheet with one large empty ladder: boxes for the levels a1g one, t1u three, e g two, then t2g three and e g star two. On the right lines to write: the ion, electrons of the ligands, d electrons, single electrons, foretold magnet, and how far the lower shelf moved."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-ladder-to-fill", "source": "figs/I2/i2-08-ladder-to-fill.py", "function": "ladder_to_fill", "labels": ["fig:mlo-sheet"], "sha256": "1c0693a4aef0f943cfd56bffc4e1be2415969223cfab41c23390a45abe82715e", "kind": "energy-profile", "alt": "A sheet with one large empty ladder: boxes for the levels a1g one, t1u three, e g two, then t2g three and e g star two. On the right lines to write: the ion, electrons of the ligands, d electrons, single electrons, foretold magnet, and how far the lower shelf moved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

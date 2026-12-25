@@ -602,7 +602,7 @@ status: planned
 
 **Lean.** The tetrahedral angle is good ground: Lean can check that its cosine is -1/3, and that four equal vectors at that angle add to zero, so CH₄ has no dipole. The claim that electron pairs settle there is a model of chemistry.
 
-**Links.** Uses S13 and solid geometry from `math3:S16`. Opens S16, S21 and S22. Orbitals, hybridization and molecular orbitals wait for P1; crystals continue in I3, and forces between molecules in P5.
+**Links.** Uses S13 and solid geometry from `math3:S16`. Opens S16, S21 and S22. Orbitals, hybridization and molecular orbitals wait for P1; crystals continue in I3, and forces between molecules in P1 and P8.
 
 ### S15 Moles and Equations
 
@@ -676,7 +676,7 @@ status: planned
 
 **Lean.** Lean can check that Boyle's, Charles's and Avogadro's rules together give pV proportional to nT, and that partial pressures add up. That real gases come close to this at low pressure is an experiment.
 
-**Links.** Uses S14, S15, functions from `math3:S17` and kinetic theory from `physics3:S16`. It is the school home of the gas laws for chemists. Opens S17. Real gases are in P2 and P5, colloids in P6, and the ocean as a solution in E6.
+**Links.** Uses S14, S15, functions from `math3:S17` and kinetic theory from `physics3:S16`. It is the school home of the gas laws for chemists. Opens S17. Real gases are in P3, colloids in P8, and the ocean as a solution in E6.
 
 ### S17 Energy and Rates of Reaction
 
@@ -1132,7 +1132,7 @@ University homes for the same ideas are listed in the README and on shelves F to
 | Periodic trends (school) | S13, 10 | S20, P1 |
 | Ionic, covalent and metallic bonds | S14, 2 to 8 | S16, S20, P1 |
 | Shapes of molecules (four pairs) | S14, 6 | S21, S24, P1 |
-| Forces between molecules, hydrogen bond | S14, 9 and 10 | S16, S22, P5 |
+| Forces between molecules, hydrogen bond | S14, 9 and 10 | S16, S22, P1 |
 | Mole and Avogadro constant | S15, 2 | S16 to S25, P1 |
 | Limiting reagent and yield | S15, 7 and 8 | S21, S23, P2 |
 | Concentration | S15, 9 | S18, S23, A1 |

@@ -20,7 +20,7 @@ The sign $w$ is the same as in Chapter 5. There it was the share of an element i
 *Guess.* Is it nearer to 1 g, to 3 g or to 10 g of salt in 100 g?
 
 *Solve.*
-$$ w = \frac{35\ \text{g}}{1000\ \text{g}} = 0.035 = 3.5\ \%. $$
+$$ w = \frac{35\ \text{g}}{1000\ \text{g}} = \qty{0.035}{} = \qty{3.5}{}\ \%. $$
 
 *Look back.* A percent by mass is the number of grams in 100 g. So 100 g of the sea have 3.5 g of salts and 96.5 g of water. @fig:mlr-hundred-grams-of-sea shows it. The bucket has gone out of the sum, and the number belongs to each drop.
 :::

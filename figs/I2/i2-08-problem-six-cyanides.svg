@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.47pt" viewBox="0 0 378.1 187.47">
 <!-- figure i2-08-problem-six-cyanides from figs/I2/i2-08-problem-six-cyanides.py, function problem_six_cyanides; fig:mlo-problem-cyanides -->
-<metadata id="m3-figure">{"name": "i2-08-problem-six-cyanides", "source": "figs/I2/i2-08-problem-six-cyanides.py", "function": "problem_six_cyanides", "labels": ["fig:mlo-problem-cyanides"], "sha256": "548fb20a92aac58154e4e4097d7f17a2b40afb3945d00a3bae1b101c7ff5570a", "kind": "graph", "alt": "Six rows with the range of the distance from metal to carbon in pm and the number of d electrons. Chromium(III) 203.8 to 209.9, 3 electrons. Iron(III) 192.9 to 194.4, 5. Iron(II) 191.6 to 194.2, 6. Prussian blue 191.8 to 192.3, 6. Cobalt(III) 189.6 to 191.0, 6. Nickel(II) with four cyanide 185.9 to 186.1, 8."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-problem-six-cyanides", "source": "figs/I2/i2-08-problem-six-cyanides.py", "function": "problem_six_cyanides", "labels": ["fig:mlo-problem-cyanides"], "sha256": "7f2f5cafea25b6a92d931b728e9d7e6c2bdcb25bbb384c17689333fc1ca48f84", "kind": "graph", "alt": "Six rows with the range of the distance from metal to carbon in pm and the number of d electrons. Chromium(III) 203.8 to 209.9, 3 electrons. Iron(III) 192.9 to 194.4, 5. Iron(II) 191.6 to 194.2, 6. Prussian blue 191.8 to 192.3, 6. Cobalt(III) 189.6 to 191.0, 6. Nickel(II) with four cyanide 185.9 to 186.1, 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

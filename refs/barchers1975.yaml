@@ -1,0 +1,12 @@
+key: barchers1975
+type: thesis
+authors: [Daniel E. Barchers]
+title: "Optimal Convergence of Complex Recycle Process Systems"
+publisher: Oregon State University
+year: 1975
+url: https://ir.library.oregonstate.edu/downloads/r494vp74r
+accessed: 2026-12-24
+open: true
+note: "Doctoral thesis in chemical engineering. Its review of earlier work tells of the method of Wegstein, of jumps to flows below zero, and of the limits that were set for the jump."
+uses:
+  T1/11: "The jump of Wegstein can land at a flow below zero, and early users set limits for it."

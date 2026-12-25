@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure i2-02-check-count-neighbours from figs/I2/i2-02-check-count-neighbours.py, function check_count_neighbours; fig:lig-check-count -->
-<metadata id="m3-figure">{"name": "i2-02-check-count-neighbours", "source": "figs/I2/i2-02-check-count-neighbours.py", "function": "check_count_neighbours", "labels": ["fig:lig-check-count"], "sha256": "4b03d33a7776ed381d8fef0e223e41611982da23c2b39fbf346c6becb2cdd441", "kind": "structure", "alt": "Five formulas with a card for each ligand; the donor atoms stand on discs. A: nickel with two en and two water, 2 plus. B: platinum with four chloride, 2 minus. C: three potassium, iron with three oxalate, and three water behind a dot. D: cobalt with one edta, 1 minus; the card shows six discs. E: cobalt with one chloride and five ammonia, 2 plus."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-check-count-neighbours", "source": "figs/I2/i2-02-check-count-neighbours.py", "function": "check_count_neighbours", "labels": ["fig:lig-check-count"], "sha256": "17780ea00be4a22abe2530c778c2e20aa3f25353cbc6aefc9164751db619ba06", "kind": "structure", "alt": "Five formulas with a card for each ligand; the donor atoms stand on discs. A: nickel with two en and two water, 2 plus. B: platinum with four chloride, 2 minus. C: three potassium, iron with three oxalate, and three water behind a dot. D: cobalt with one edta, 1 minus; the card shows six discs. E: cobalt with one chloride and five ammonia, 2 plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

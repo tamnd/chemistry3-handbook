@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.69pt" height="252.07pt" viewBox="0 0 368.69 252.07">
 <!-- figure i2-08-table-of-partners from figs/I2/i2-08-table-of-partners.py, function table_of_partners; fig:mlo-partners -->
-<metadata id="m3-figure">{"name": "i2-08-table-of-partners", "source": "figs/I2/i2-08-table-of-partners.py", "function": "table_of_partners", "labels": ["fig:mlo-partners"], "sha256": "38ea828302386dfe80a6234e2821da1db27da9683e56917078a0f1c3daea2f44", "kind": "drawing", "alt": "A table with pictures. Row 1: six plus clouds, partner s, name a 1 g, one pair. Row 2: a plus and a minus across, partner p, name t 1 u, three pairs. Row 3: signs plus, minus, plus, minus round the square, partner d x squared minus y squared and d z squared, name e g, two pairs. Row 4: nothing on the side of the ligands, d x y, d x z and d y z, name t 2 g, no pair with round clouds."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-table-of-partners", "source": "figs/I2/i2-08-table-of-partners.py", "function": "table_of_partners", "labels": ["fig:mlo-partners"], "sha256": "bcb40810b49e930f53570214f7f0736143146df65174430ba037caff9e41188d", "kind": "drawing", "alt": "A table with pictures. Row 1: six plus clouds, partner s, name a 1 g, one pair. Row 2: a plus and a minus across, partner p, name t 1 u, three pairs. Row 3: signs plus, minus, plus, minus round the square, partner d x squared minus y squared and d z squared, name e g, two pairs. Row 4: nothing on the side of the ligands, d x y, d x z and d y z, name t 2 g, no pair with round clouds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

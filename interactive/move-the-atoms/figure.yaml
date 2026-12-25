@@ -3,7 +3,7 @@
 # and (alpha - beta)/(1 - S) for the difference, in hartree. The shaded product is drawn relative to the height of a function.
 inputs:
   - key: d
-    label: {en: "Distance of the protons (bohr)", vi: "Khoảng cách hai proton (bohr)"}
+    label: {en: "Distance of the protons (bohr)", vi: "Khoảng cách giữa hai proton (bohr)"}
     min: 0.6
     max: 8
     step: 0.1
@@ -33,7 +33,7 @@ say:
     vi: "Tổng nằm thấp hơn một nguyên tử và một proton ở xa: có một liên kết. Hãy tìm chỗ thấp nhất."
   far:
     en: "Far apart, the functions share little. The two energies come together at -0.5 hartree."
-    vi: "Khi ở xa, hai hàm xen phủ rất ít. Hai năng lượng tiến lại gần nhau tại -0.5 hartree."
+    vi: "Khi ở xa, hai hàm có chung rất ít. Hai năng lượng tiến lại gần nhau tại −0,5 hartree."
 # The checks come from data/Q1/h2plus-exact, which adds the kinetic and the potential energy of each function.
 checks:
   - in: {d: 2.5}

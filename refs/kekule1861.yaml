@@ -6,4 +6,7 @@ publisher: Ferdinand Enke, Erlangen
 year: 1861
 url: https://archive.org/details/lehrbuchderorga01lacogoog
 open: true
-note: "In German. Page 58 was read on a picture of the page: a list of nineteen formulas for acetic acid that had been used or proposed. A note at its foot says that the list may be incomplete. Pages 56 and 57 were read in the scanned text."
+note: "In German. Page 58 was read on a picture of the page: a list of nineteen formulas for acetic acid that had been used or proposed. A note at its foot says that the list may be incomplete. Section 93 on the same page was read on the picture too. Pages 56 and 57 were read in the scanned text."
+uses:
+  F6/07: "The nineteen formulas of acetic acid, and the sentence under them on facts and quarrels."
+  F6/08: "Nineteen formulas for acetic acid on page 58."
