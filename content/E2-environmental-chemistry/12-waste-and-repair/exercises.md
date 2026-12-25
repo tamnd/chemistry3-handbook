@@ -120,7 +120,7 @@ In some grounds microbes take the solvent apart while it walks. Suppose that it 
 1. How far does the solvent go in one half-life?
 2. Derive a formula for the share that is left at the distance $x$ from the source.
 3. At which distance is one thousandth left?
-4. The village has its well at 1000 m. The water at the source has 1000 µg/L. What do you expect at the well? And what if the half-life is 20 years?
+4. A farm has its well at 1000 m. The water at the source has 1000 µg/L. What do you expect at the well? And what if the half-life is 20 years?
 5. Why does such a plume stop growing, although the source never ends?
 :::
 

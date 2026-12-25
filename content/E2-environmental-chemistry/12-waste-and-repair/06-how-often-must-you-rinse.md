@@ -79,7 +79,7 @@ is left. In the pot of @sec:wst-two-rinses it was $1/(1+2)$ in each round.
 2. **How much is left?** Use @eq:wst-rinse with 4 mL and 50 mL. Our result is one part in 2500, or 0.05 mg.
 3. **How large is chance?** The two clean filters should be equal. How far apart are your two counts? A difference between salty and clean that is no larger than this one tells you nothing.
 
-**What your data rule out.** "Once it is in the ground, it is there for ever." Three glasses of water are enough here. And if the rinsed salty filter is still worse than the clean one, it rules out something as well: that the water mixed with everything.
+**What your data rule out.** "Once it is in the ground, it is there for ever." Less than one glass of water, 150 mL in three parts, is enough here. And if the rinsed salty filter is still worse than the clean one, it rules out something as well: that the water mixed with everything.
 
 *Why is this so easy, and the yard so hard?* Look at the numbers. You used 150 mL for 4 mL of water in the sand, which is nearly forty fillings. Sand does not hold table salt, so $R_\mathrm{f}$ is 1. No drop lies at the bottom, and there is no clay beside it. In the yard, all of these are different. A cloth that holds a dye shows you the other case, in @lab:mvl-cloth-holds-back. And do not take the pot for a repair of real ground: the salt has not gone, it is in the sink.
 

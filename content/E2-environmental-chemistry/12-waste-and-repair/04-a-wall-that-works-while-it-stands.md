@@ -33,7 +33,7 @@ The ledger of one molecule. Four iron atoms give two electrons each. Tetrachloro
 
 Look at what comes out. Ethene is the gas that ripe fruit gives off, and chloride is half of table salt. In numbers, 1.00 g of the solvent needs 1.35 g of iron. If that were all, a wall would last for a long time. It is not all. Water takes electrons from iron too, and there is far more water than solvent, so it uses up most of the iron.
 
-*Is the solvent destroyed, or does it only stick to the iron?* The chloride tells. In 1991 the Waterloo group built the first wall in a field, at Borden, with only 22 percent of iron in it. 90 percent of the trichloroethene and 86 percent of the tetrachloroethene disappeared on the way through, and chloride came out in their place. For five years nobody saw the wall become weaker [@ohannesin1998].
+*Is the solvent destroyed, or does it only stick to the iron?* The chloride tells. In 1991 the Waterloo group built the first wall in a field, at Borden, with only 22 percent of iron in it. 90 percent of the trichloroethene and 86 percent of the tetrachloroethene disappeared on the way through, and chloride came out in their place [@epaprb1998]. For five years nobody saw the wall become weaker [@ohannesin1998].
 
 ## How thick must it be? {#sec:wst-thickness}
 
@@ -53,7 +53,7 @@ The sum: ten half-lives make $(1/2)^{10} = 1/1024$, about one thousandth. That i
 How much of the solvent is left at each depth in the iron, for the wall of @ex:wst-wall. Each 1.2 cm takes half. Computed.
 :::
 
-Nobody builds 12 cm. A digger cannot, and there are better reasons too. After a wet winter the water is faster. In cold ground the iron works more slowly: in one test the solvents lasted 1.4 times as long at 15 °C as at 23 °C [@epaprb1998]. And then there is the matter of the children.
+Nobody builds 12 cm. A digger cannot, and there are better reasons too. After a wet winter the water is faster. In cold ground the iron works more slowly: in one test trichloroethene lasted 1.4 times as long at 15 °C as at 23 °C [@epaprb1998]. And then there is the matter of the children.
 
 ## The children decide {#sec:wst-children}
 
@@ -81,14 +81,16 @@ The share that is left against the way through the wall, on a scale of powers of
 
 ## What became of the wall {#sec:wst-old-wall}
 
-Iron does not last for ever, and rust takes more room than the metal. So people feared that such walls would clog. In North Carolina researchers came back, year after year.
+Iron does not last for ever, and rust takes more room than the metal. So people feared that such walls would clog. At Elizabeth City in North Carolina a wall was built in 1996 against two substances at once, a solvent and chromium from a metal shop. Researchers came back to it, year after year.
 
 ::: figure fig:wst-old-wall {fig=e2-12-fifteen-years-later width=1}
-The wall at Elizabeth City: trichloroethene in front of it and behind it. In front the bar goes from the lowest to the highest yearly mean. In the wall and behind it the bar holds all the values. The dashed line is the limit for drinking water in the United States, 5 µg/L. Measured, 1996 to 2018 [@wilkin2019].
+The wall at Elizabeth City: trichloroethene in front of it and behind it. In front the bar goes from the lowest to the highest yearly mean. The lower bar holds all the values in the wall and in the wells directly behind it. The dashed line is the limit for drinking water in the United States, 5 µg/L. Measured, 1996 to 2018 [@wilkin2019].
 :::
 
-After 15 years the wall still did its work, and water still ran through it [@wilkin2014]. After 22 years the report is a mixed one [@wilkin2019]. The wall took out between 81 and 99.6 percent of the trichloroethene, in most years more than 95. That is a success. But since 2008 much more solvent has come than anybody had planned for, over ten times more. And then 98 percent is too little: in the middle of the wall the water behind it has more than the 5 µg/L that are allowed.
+After 15 years the wall still did its work on both, and water still ran through it [@wilkin2014]. After 22 years the report is a mixed one [@wilkin2019]. The wall took out between 81 and 99.6 percent of the trichloroethene, and close to 98 percent from 2014 to 2018. That is a success. But since 2008 the solvent that arrives at the middle of the wall has grown more than ten times. And then 98 percent is too little: in the middle of the wall the water behind it has more than the 5 µg/L that are allowed.
+
+Farther behind the wall two wells had up to 630 µg/L in some samples. The authors think of other sources, and of solvent that lay in the ground there before the wall was built.
 
 *What this means:* a share says how good a wall is. A concentration says how good the water is. You need both.
 
-Two pictures of the same wall are possible after this, and both are honest. One says that a day's work in 1996 has cleaned water for more than two decades without a pump. The other says that a wall treats the plume and never the source, and as long as the source is there somebody has to come and measure.
+Two pictures of the same wall are possible after this, and both are honest. One says that a day's work in 1996 has cleaned water for more than two decades without a pump. The other says that a wall treats what comes through it, never the source and never what lies behind it, and as long as the source is there somebody has to come and measure.

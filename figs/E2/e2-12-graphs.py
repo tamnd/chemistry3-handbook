@@ -247,12 +247,12 @@ def iron(c):
 
 
 @figure("e2-12-fifteen-years-later", size=(FULL, 2.2), kind="graph",
-        alt="Two bars on a scale of powers of ten from 0.1 to 10,000 micrograms per litre. In front of the wall: from 150 to 2309. In the wall and behind it: from 0.25 to 165. A dashed line at 5 is the limit for drinking water, and it cuts the lower bar.")
+        alt="Two bars on a scale of powers of ten from 0.1 to 10,000 micrograms per litre. In front of the wall: from 150 to 2309. In the wall and in the wells directly behind it: from 0.25 to 165. A dashed line at 5 is the limit for drinking water, and it cuts the lower bar.")
 def old_wall(c):
     page(c, FULL, 2.2)
     a = Ladder(c, 3.6, 13.0, 1.2, -1, 4)
     a.axis(label="trichloroethene in µg/L", top=4.9, plain=False)
-    for y, lo, hi, name, ink in ((3.75, 150, 2309, ["in front of", "the wall"], STUFF), (2.15, 0.25, 165, ["in the wall", "and behind it"], COMPUTED)):
+    for y, lo, hi, name, ink in ((3.75, 150, 2309, ["in front of", "the wall"], STUFF), (2.15, 0.25, 165, ["in the wall and", "right behind it"], COMPUTED)):
         c.polygon([(a.x(lo), y - 0.32), (a.x(hi), y - 0.32), (a.x(hi), y + 0.32), (a.x(lo), y + 0.32)], fill=tint(ink, 0.5), color=ink, width=1.0, layer=FILL)
         for k, t in enumerate(name):
             words(c, 0.1, y + 0.22 - 0.44 * k, t, pos="right")

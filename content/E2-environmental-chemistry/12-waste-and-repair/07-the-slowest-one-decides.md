@@ -2,7 +2,7 @@
 title: The Slowest One Decides
 ---
 
-This is a lab on paper. In 1994 Robert Gillham and Stephanie O'Hannesin put iron into closed bottles with water and fourteen solvents, one after the other, and measured how fast each one disappeared [@gillham1994]. Their half-lives stand in the guide books for reactive walls. You use them for what they are there for: to say how thick a wall must be.
+This is a lab on paper. In 1994 Robert Gillham and Stephanie O'Hannesin put iron into closed bottles with water and fourteen solvents, one after the other, and measured how fast each one disappeared, if it did [@gillham1994]. Their half-lives stand in the guide books for reactive walls. You use them for what they are there for: to say how thick a wall must be.
 
 ::: lab lab:wst-iron (How thick for which solvent?) {kind=data data=iron-half-lives}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e2-12-fifteen-years-later from figs/E2/e2-12-graphs.py, function old_wall; fig:wst-old-wall -->
-<metadata id="m3-figure">{"name": "e2-12-fifteen-years-later", "source": "figs/E2/e2-12-graphs.py", "function": "old_wall", "labels": ["fig:wst-old-wall"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Two bars on a scale of powers of ten from 0.1 to 10,000 micrograms per litre. In front of the wall: from 150 to 2309. In the wall and behind it: from 0.25 to 165. A dashed line at 5 is the limit for drinking water, and it cuts the lower bar."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-fifteen-years-later", "source": "figs/E2/e2-12-graphs.py", "function": "old_wall", "labels": ["fig:wst-old-wall"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Two bars on a scale of powers of ten from 0.1 to 10,000 micrograms per litre. In front of the wall: from 150 to 2309. In the wall and in the wells directly behind it: from 0.25 to 165. A dashed line at 5 is the limit for drinking water, and it cuts the lower bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,23 +255,30 @@
 <use xlink:href="#glyph-2-6" x="43.619" y="90.903"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="7.049" y="102.685"/>
-<use xlink:href="#glyph-2-9" x="11.143" y="102.685"/>
-<use xlink:href="#glyph-2-22" x="15.999" y="102.685"/>
+<use xlink:href="#glyph-2-16" x="48.224" y="90.903"/>
+<use xlink:href="#glyph-2-9" x="52.318" y="90.903"/>
+<use xlink:href="#glyph-2-22" x="57.174" y="90.903"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-23" x="22.772" y="102.685"/>
+<use xlink:href="#glyph-2-2" x="7.049" y="102.685"/>
+<use xlink:href="#glyph-2-3" x="10.382" y="102.685"/>
+<use xlink:href="#glyph-2-11" x="12.81" y="102.685"/>
+<use xlink:href="#glyph-2-5" x="17.289" y="102.685"/>
+<use xlink:href="#glyph-2-1" x="22.109" y="102.685"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="27.278" y="102.685"/>
-<use xlink:href="#glyph-2-5" x="31.283" y="102.685"/>
-<use xlink:href="#glyph-2-3" x="36.103" y="102.685"/>
-<use xlink:href="#glyph-2-9" x="38.53" y="102.685"/>
-<use xlink:href="#glyph-2-22" x="43.386" y="102.685"/>
+<use xlink:href="#glyph-2-23" x="27.18" y="102.685"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="50.159" y="102.685"/>
-<use xlink:href="#glyph-2-1" x="52.587" y="102.685"/>
+<use xlink:href="#glyph-2-8" x="31.686" y="102.685"/>
+<use xlink:href="#glyph-2-5" x="35.69" y="102.685"/>
+<use xlink:href="#glyph-2-3" x="40.51" y="102.685"/>
+<use xlink:href="#glyph-2-9" x="42.938" y="102.685"/>
+<use xlink:href="#glyph-2-22" x="47.794" y="102.685"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-3" x="54.567" y="102.685"/>
+<use xlink:href="#glyph-2-1" x="56.995" y="102.685"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-18" x="99.741" y="96.794"/>
