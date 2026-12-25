@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure b1-14-break-and-make from figs/B1/b1-14-coin.py, function account; fig:nrg-break-make -->
-<metadata id="m3-figure">{"name": "b1-14-break-and-make", "source": "figs/B1/b1-14-coin.py", "function": "account", "labels": ["fig:nrg-break-make"], "sha256": "7fc1bc7caf698d769d57d2c8f2b39220643ee2ecd3c3bd5c89ffb4cfa39f4a9c", "kind": "graph", "alt": "Five bars one after the other in kilojoules per mole. The bond P-O breaks, plus 366. The bond O-H breaks, plus 463, and the account stands at 829. A new bond O-H forms, minus 463. A new bond P-O forms, minus 366, and the account stands at zero. The measured rest is minus 20.5, a thin bar under the line."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-break-and-make", "source": "figs/B1/b1-14-coin.py", "function": "account", "labels": ["fig:nrg-break-make"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "graph", "alt": "Five bars one after the other in kilojoules per mole. The bond P-O breaks, plus 366. The bond O-H breaks, plus 463, and the account stands at 829. A new bond O-H forms, minus 463. A new bond P-O forms, minus 366, and the account stands at zero. The measured rest is minus 20.5, a thin bar under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

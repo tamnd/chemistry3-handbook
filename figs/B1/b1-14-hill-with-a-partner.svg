@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.5pt" height="218.68pt" viewBox="0 0 347.5 218.68">
 <!-- figure b1-14-hill-with-a-partner from figs/B1/b1-14-partner.py, function hill; fig:nrg-hill -->
-<metadata id="m3-figure">{"name": "b1-14-hill-with-a-partner", "source": "figs/B1/b1-14-partner.py", "function": "hill", "labels": ["fig:nrg-hill"], "sha256": "b4004d92b85b4006b1d75aa62b02cf8317b3e3584291b0bd37ea68df76fd87cd", "kind": "graph", "alt": "Levels of Gibbs energy. Left, apart: glucose and phosphate go up by 13.8 kilojoules per mole to glucose phosphate, and ATP with water goes down by 30.5 to ADP and phosphate. Right, together: glucose and ATP go down by 16.7 to glucose phosphate and ADP."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-hill-with-a-partner", "source": "figs/B1/b1-14-partner.py", "function": "hill", "labels": ["fig:nrg-hill"], "sha256": "4b3abc86363e4dae7f185e12013d02af3aad6cbd3d1c7b567623584ecdce927a", "kind": "graph", "alt": "Levels of Gibbs energy. Left, apart: glucose and phosphate go up by 13.8 kilojoules per mole to glucose phosphate, and ATP with water goes down by 30.5 to ADP and phosphate. Right, together: glucose and ATP go down by 16.7 to glucose phosphate and ADP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

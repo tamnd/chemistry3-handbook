@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-14-kilograms-a-day from figs/B1/b1-14-coin.py, function kilograms; fig:nrg-kilograms -->
-<metadata id="m3-figure">{"name": "b1-14-kilograms-a-day", "source": "figs/B1/b1-14-coin.py", "function": "kilograms", "labels": ["fig:nrg-kilograms"], "sha256": "7fc1bc7caf698d769d57d2c8f2b39220643ee2ecd3c3bd5c89ffb4cfa39f4a9c", "kind": "drawing", "alt": "Two cubes of one material drawn to the same scale. The small one is the stock of ATP, 51 grams. The large one, nearly nine times as high, is what is made in one day, 34 kilograms. Between them a loop from ATP to ADP and back, with the words: each one about 670 times."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-kilograms-a-day", "source": "figs/B1/b1-14-coin.py", "function": "kilograms", "labels": ["fig:nrg-kilograms"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "drawing", "alt": "Two cubes of one material drawn to the same scale. The small one is the stock of ATP, 51 grams. The large one, nearly nine times as high, is what is made in one day, 34 kilograms. Between them a loop from ATP to ADP and back, with the words: each one about 670 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

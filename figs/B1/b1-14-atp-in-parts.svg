@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-14-atp-in-parts from figs/B1/b1-14-coin.py, function atp; fig:nrg-atp -->
-<metadata id="m3-figure">{"name": "b1-14-atp-in-parts", "source": "figs/B1/b1-14-coin.py", "function": "atp", "labels": ["fig:nrg-atp"], "sha256": "7fc1bc7caf698d769d57d2c8f2b39220643ee2ecd3c3bd5c89ffb4cfa39f4a9c", "kind": "structure", "alt": "ATP in three tinted fields. Left: three phosphorus atoms in a row with oxygen atoms between them. The last one has two oxygen atoms with a minus sign, the two others have one each. Middle: the ring of the sugar ribose with two OH groups. Right: the base adenine with its two rings and an NH2 group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-atp-in-parts", "source": "figs/B1/b1-14-coin.py", "function": "atp", "labels": ["fig:nrg-atp"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "structure", "alt": "ATP in three tinted fields. Left: three phosphorus atoms in a row with oxygen atoms between them. The last one has two oxygen atoms with a minus sign, the two others have one each. Middle: the ring of the sugar ribose with two OH groups. Right: the base adenine with its two rings and an NH2 group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

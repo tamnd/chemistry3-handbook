@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.07pt" height="176.47pt" viewBox="0 0 332.07 176.47">
 <!-- figure b1-14-joined-constant from figs/B1/b1-14-partner.py, function joined; fig:nrg-joined -->
-<metadata id="m3-figure">{"name": "b1-14-joined-constant", "source": "figs/B1/b1-14-partner.py", "function": "joined", "labels": ["fig:nrg-joined"], "sha256": "b4004d92b85b4006b1d75aa62b02cf8317b3e3584291b0bd37ea68df76fd87cd", "kind": "graph", "alt": "Two scales, one above the other. The upper one is the standard Gibbs energy from plus 20 to minus 35 kilojoules per mole. An arrow goes to plus 13.8, and a longer one from there by minus 30.5 to minus 16.7. The lower scale has the constants for the same places: 0.0038, then times 220,000, then 840."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-joined-constant", "source": "figs/B1/b1-14-partner.py", "function": "joined", "labels": ["fig:nrg-joined"], "sha256": "4b3abc86363e4dae7f185e12013d02af3aad6cbd3d1c7b567623584ecdce927a", "kind": "graph", "alt": "Two scales, one above the other. The upper one is the standard Gibbs energy from plus 20 to minus 35 kilojoules per mole. An arrow goes to plus 13.8, and a longer one from there by minus 30.5 to minus 16.7. The lower scale has the constants for the same places: 0.0038, then times 220,000, then 840."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

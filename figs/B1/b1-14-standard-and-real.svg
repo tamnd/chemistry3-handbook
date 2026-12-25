@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-14-standard-and-real from figs/B1/b1-14-coin.py, function ratio; fig:nrg-ratio -->
-<metadata id="m3-figure">{"name": "b1-14-standard-and-real", "source": "figs/B1/b1-14-coin.py", "function": "ratio", "labels": ["fig:nrg-ratio"], "sha256": "7fc1bc7caf698d769d57d2c8f2b39220643ee2ecd3c3bd5c89ffb4cfa39f4a9c", "kind": "graph", "alt": "What ATP pays in kilojoules per mole against the ratio of ATP to ADP, from 1 to 1000 in steps of ten. A straight line goes from 40.6 over 46.5 and 52.5 to 58.4. A dot at the ratio 17 stands at 48, for a bacterium. A dashed level line at 30.5 is the standard value."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-standard-and-real", "source": "figs/B1/b1-14-coin.py", "function": "ratio", "labels": ["fig:nrg-ratio"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "graph", "alt": "What ATP pays in kilojoules per mole against the ratio of ATP to ADP, from 1 to 1000 in steps of ten. A straight line goes from 40.6 over 46.5 and 52.5 to 58.4. A dot at the ratio 17 stands at 48, for a bacterium. A dashed level line at 30.5 is the standard value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -305,35 +305,35 @@
 <use xlink:href="#glyph-0-12" x="287.786" y="70.139"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="286.751" y="40.025"/>
-<use xlink:href="#glyph-0-15" x="291.393" y="40.025"/>
-<use xlink:href="#glyph-0-9" x="296.205" y="40.025"/>
-<use xlink:href="#glyph-0-20" x="300.713" y="40.025"/>
-<use xlink:href="#glyph-0-18" x="304.201" y="40.025"/>
-<use xlink:href="#glyph-0-15" x="308.843" y="40.025"/>
-<use xlink:href="#glyph-0-16" x="313.655" y="40.025"/>
-<use xlink:href="#glyph-0-17" x="317.742" y="40.025"/>
-<use xlink:href="#glyph-0-12" x="320.569" y="40.025"/>
-<use xlink:href="#glyph-0-29" x="324.567" y="40.025"/>
+<use xlink:href="#glyph-0-18" x="286.751" y="99.744"/>
+<use xlink:href="#glyph-0-15" x="291.393" y="99.744"/>
+<use xlink:href="#glyph-0-9" x="296.205" y="99.744"/>
+<use xlink:href="#glyph-0-20" x="300.713" y="99.744"/>
+<use xlink:href="#glyph-0-18" x="304.201" y="99.744"/>
+<use xlink:href="#glyph-0-15" x="308.843" y="99.744"/>
+<use xlink:href="#glyph-0-16" x="313.655" y="99.744"/>
+<use xlink:href="#glyph-0-17" x="317.742" y="99.744"/>
+<use xlink:href="#glyph-0-12" x="320.569" y="99.744"/>
+<use xlink:href="#glyph-0-29" x="324.567" y="99.744"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-37" x="286.751" y="51.42"/>
-<use xlink:href="#glyph-0-1" x="290.91" y="51.42"/>
+<use xlink:href="#glyph-0-37" x="286.751" y="111.14"/>
+<use xlink:href="#glyph-0-1" x="290.91" y="111.14"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="297.305" y="51.42"/>
-<use xlink:href="#glyph-0-25" x="304.371" y="51.42"/>
-<use xlink:href="#glyph-0-9" x="311.437" y="51.42"/>
-<use xlink:href="#glyph-0-26" x="315.945" y="51.42"/>
-<use xlink:href="#glyph-0-24" x="318.306" y="51.42"/>
-<use xlink:href="#glyph-0-38" x="321.195" y="51.42"/>
+<use xlink:href="#glyph-0-25" x="297.305" y="111.14"/>
+<use xlink:href="#glyph-0-25" x="304.371" y="111.14"/>
+<use xlink:href="#glyph-0-9" x="311.437" y="111.14"/>
+<use xlink:href="#glyph-0-26" x="315.945" y="111.14"/>
+<use xlink:href="#glyph-0-24" x="318.306" y="111.14"/>
+<use xlink:href="#glyph-0-38" x="321.195" y="111.14"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="286.751" y="62.816"/>
-<use xlink:href="#glyph-0-39" x="290.91" y="62.816"/>
+<use xlink:href="#glyph-0-0" x="286.751" y="122.535"/>
+<use xlink:href="#glyph-0-39" x="290.91" y="122.535"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-40" x="297.305" y="62.816"/>
-<use xlink:href="#glyph-0-41" x="299.693" y="62.816"/>
+<use xlink:href="#glyph-0-40" x="297.305" y="122.535"/>
+<use xlink:href="#glyph-0-41" x="299.693" y="122.535"/>
 </g>
 </svg>

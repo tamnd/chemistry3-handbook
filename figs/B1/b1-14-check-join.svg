@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure b1-14-check-join from figs/B1/b1-14-partner.py, function check; fig:nrg-check-join -->
-<metadata id="m3-figure">{"name": "b1-14-check-join", "source": "figs/B1/b1-14-partner.py", "function": "check", "labels": ["fig:nrg-check-join"], "sha256": "b4004d92b85b4006b1d75aa62b02cf8317b3e3584291b0bd37ea68df76fd87cd", "kind": "graph", "alt": "Four bars in kilojoules per mole. Step P plus 12, step Q plus 28, step R plus 41, and the step of ATP minus 30.5."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-check-join", "source": "figs/B1/b1-14-partner.py", "function": "check", "labels": ["fig:nrg-check-join"], "sha256": "4b3abc86363e4dae7f185e12013d02af3aad6cbd3d1c7b567623584ecdce927a", "kind": "graph", "alt": "Four bars in kilojoules per mole. Step P plus 12, step Q plus 28, step R plus 41, and the step of ATP minus 30.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
