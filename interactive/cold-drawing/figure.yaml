@@ -1,0 +1,33 @@
+# F6, chapter 13. A thread is pulled to four times its length, the factor of the text. The volume is kept, so the cross-section is one part in
+# the factor. A drawing of twelve chains, no simulation. The still picture is figs/F6/f6-13-cold-drawing.py.
+inputs:
+  - key: pull
+    label: {en: "Length, as a multiple of the first", vi: "Chiều dài, so với lúc đầu"}
+    min: 1
+    max: 4
+    step: 0.25
+    start: 1
+readout:
+  - key: cross
+    label: {en: "Cross-section, of the first (%)", vi: "Tiết diện, so với lúc đầu (%)"}
+    digits: 0
+  - key: chains
+    label: {en: "Chains in the thread", vi: "Số mạch trong sợi"}
+    digits: 0
+say:
+  start:
+    en: "The chains lie in all directions. Pull at the ends: only few chains lie along your pull, so few of them hold."
+    vi: "Các mạch nằm theo mọi hướng. Hãy kéo hai đầu: chỉ ít mạch nằm dọc theo lực kéo, nên ít mạch chịu lực."
+  turn:
+    en: "The chains turn towards the pull. None is cut and none is added. The thread grows longer and thinner."
+    vi: "Các mạch xoay dần theo hướng kéo. Không mạch nào đứt, cũng không có thêm mạch nào. Sợi dài ra và mảnh đi."
+  done:
+    en: "Side by side now. Along the thread the strong bonds hold, and across it many weak forces keep the neighbours in place."
+    vi: "Giờ các mạch nằm cạnh nhau. Dọc theo sợi có liên kết mạnh, còn theo chiều ngang nhiều lực yếu giữ các mạch cạnh nhau ở đúng chỗ."
+checks:
+  - in: {pull: 1}
+    out: {cross: 100, chains: 12, say: start}
+  - in: {pull: 2}
+    out: {cross: 50, chains: 12, say: turn}
+  - in: {pull: 4}
+    out: {cross: 25, chains: 12, say: done}

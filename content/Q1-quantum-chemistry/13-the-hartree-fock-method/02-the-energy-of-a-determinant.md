@@ -38,14 +38,14 @@ The two kinds of push for the 1s and the 2s orbital of beryllium, from simple fu
 *Do these few terms make the energy of an atom?* The numbers are from one determinant with a large set of functions, in $E_\mathrm{h}$.
 
 *Helium, two electrons.* $h_1 = -1.9437$ and $J_{11} = 1.0258$. There is one pair.
-$$ 2 \cdot (-1.9437) + 1.0258 = -2.8616 $$
+$$ 2 \cdot (\qty{-1.9437}{}) + \qty{1.0258}{} = -\qty{2.8616}{} $$
 With still more functions it is −2.8617, the number of Chapter 8.
 
 *Lithium, three electrons, 1s↑ 1s↓ 2s↑.* The three pairs are 1s with 1s, and 2s with each of the two 1s. One of the last two has equal spins. $h_1 = -4.4431$, $h_2 = -0.8274$, $J_{11} = 1.6499$, $J_{12} = 0.3227$, $K_{12} = 0.0143$.
-$$ -8.8863 - 0.8274 + 1.6499 + 0.6454 - 0.0143 = -7.4327 $$
+$$ -\qty{8.8863}{} - \qty{0.8274}{} + \qty{1.6499}{} + \qty{0.6454}{} - \qty{0.0143}{} = -\qty{7.4327}{} $$
 
 *Beryllium, four electrons.* $h_1 = -7.9421$, $h_2 = -1.5890$, $J_{11} = 2.2730$, $J_{22} = 0.3432$, $J_{12} = 0.4809$, $K_{12} = 0.0254$.
-$$ -15.8842 - 3.1779 + 2.2730 + 0.3432 + 1.9236 - 0.0507 = -14.5730 $$
+$$ -\qty{15.8842}{} - \qty{3.1779}{} + \qty{2.2730}{} + \qty{0.3432}{} + \qty{1.9236}{} - \qty{0.0507}{} = -\qty{14.5730}{} $$
 
 *Check.* The measured energies, from all ionization energies of each atom, are −2.9034, −7.4780 and −14.6684 [@kramida2024]. The sums miss 1.4 percent for helium and less for the others, and they lie above the measured values.
 :::
