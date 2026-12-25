@@ -41,9 +41,9 @@ Now do the account with oxidation numbers. The middle carbon atom of acetone has
 
 *Solution.* Hydrogen itself has the enthalpy of formation zero. So
 
-$$ \Delta H(\text{acetone}) = -272.3 - (-217.1) = \qty{-55.2}{kJ/mol}, $$
+$$ \Delta H(\text{acetone}) = \qty{-272.3}{} - (\qty{-217.1}{}) = \qty{-55.2}{kJ/mol}, $$
 
-$$ \Delta H(\text{propene}) = -104.7 - 20.4 = \qty{-125.1}{kJ/mol}. $$
+$$ \Delta H(\text{propene}) = \qty{-104.7}{} - \qty{20.4}{} = \qty{-125.1}{kJ/mol}. $$
 
 The C=C bond gives more than twice as much heat.
 
