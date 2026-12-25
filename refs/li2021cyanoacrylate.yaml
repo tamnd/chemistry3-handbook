@@ -12,3 +12,5 @@ url: https://europepmc.org/article/PMC/PMC8512224
 accessed: 2026-12-23
 open: true
 note: Figure 1 has the start and the growth of a chain of cyanoacrylate; anions and other electron pair donors start it.
+uses:
+  M1/10: "That a weak pair of electrons, as in water, is enough to start a chain of a cyanoacrylate."

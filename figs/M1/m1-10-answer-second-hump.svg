@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m1-10-answer-second-hump from figs/M1/m1-10-answer-second-hump.py, function answer; fig:ctl-answer-hump -->
-<metadata id="m3-figure">{"name": "m1-10-answer-second-hump", "source": "figs/M1/m1-10-answer-second-hump.py", "function": "answer", "labels": ["fig:ctl-answer-hump"], "sha256": "dfb05acf033d5825530d4b83f8d6fa9fe79a2b5955cde6cd924c83635a2bd4ff", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Joined: a high peak at 10,000 g/mol and a small one at 20,000. Handed over: one peak at 10,000 and a low tail to the left of it, which a dashed line shows ten times higher."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-answer-second-hump", "source": "figs/M1/m1-10-answer-second-hump.py", "function": "answer", "labels": ["fig:ctl-answer-hump"], "sha256": "ffa1d60eef89bea9ec062b4ed758ce7f8d4f6e12f88afa2e0cd817a0b8b0cf96", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Joined: a high peak at 10,000 g/mol and a small one at 20,000. Handed over: one peak at 10,000 and a low tail to the left of it, which a dashed line shows ten times higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -340,42 +340,42 @@
 <use xlink:href="#glyph-1-18" x="335.614" y="19.376"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-5" x="202.078" y="93.524"/>
-<use xlink:href="#glyph-1-6" x="204.899" y="93.524"/>
-<use xlink:href="#glyph-1-7" x="209.702" y="93.524"/>
+<use xlink:href="#glyph-1-5" x="211.928" y="93.524"/>
+<use xlink:href="#glyph-1-6" x="214.75" y="93.524"/>
+<use xlink:href="#glyph-1-7" x="219.553" y="93.524"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-15" x="215.925" y="93.524"/>
-<use xlink:href="#glyph-1-7" x="220.442" y="93.524"/>
-<use xlink:href="#glyph-1-1" x="224.433" y="93.524"/>
-<use xlink:href="#glyph-1-15" x="228.513" y="93.524"/>
-<use xlink:href="#glyph-1-20" x="233.031" y="93.524"/>
+<use xlink:href="#glyph-1-15" x="225.775" y="93.524"/>
+<use xlink:href="#glyph-1-7" x="230.293" y="93.524"/>
+<use xlink:href="#glyph-1-1" x="234.284" y="93.524"/>
+<use xlink:href="#glyph-1-15" x="238.364" y="93.524"/>
+<use xlink:href="#glyph-1-20" x="242.881" y="93.524"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-15" x="237.227" y="93.524"/>
-<use xlink:href="#glyph-1-18" x="241.744" y="93.524"/>
-<use xlink:href="#glyph-1-1" x="245.066" y="93.524"/>
-<use xlink:href="#glyph-1-16" x="249.146" y="93.524"/>
-<use xlink:href="#glyph-1-10" x="255.815" y="93.524"/>
+<use xlink:href="#glyph-1-15" x="247.077" y="93.524"/>
+<use xlink:href="#glyph-1-18" x="251.595" y="93.524"/>
+<use xlink:href="#glyph-1-1" x="254.916" y="93.524"/>
+<use xlink:href="#glyph-1-16" x="258.996" y="93.524"/>
+<use xlink:href="#glyph-1-10" x="265.665" y="93.524"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-5" x="201.524" y="104.785"/>
-<use xlink:href="#glyph-1-7" x="204.345" y="104.785"/>
-<use xlink:href="#glyph-1-10" x="208.336" y="104.785"/>
+<use xlink:href="#glyph-1-5" x="211.375" y="104.785"/>
+<use xlink:href="#glyph-1-7" x="214.196" y="104.785"/>
+<use xlink:href="#glyph-1-10" x="218.187" y="104.785"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-5" x="215.407" y="104.785"/>
-<use xlink:href="#glyph-1-9" x="218.228" y="104.785"/>
-<use xlink:href="#glyph-1-0" x="220.648" y="104.785"/>
-<use xlink:href="#glyph-1-7" x="227.701" y="104.785"/>
-<use xlink:href="#glyph-1-2" x="231.692" y="104.785"/>
+<use xlink:href="#glyph-1-5" x="225.258" y="104.785"/>
+<use xlink:href="#glyph-1-9" x="228.079" y="104.785"/>
+<use xlink:href="#glyph-1-0" x="230.498" y="104.785"/>
+<use xlink:href="#glyph-1-7" x="237.551" y="104.785"/>
+<use xlink:href="#glyph-1-2" x="241.542" y="104.785"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-6" x="237.405" y="104.785"/>
-<use xlink:href="#glyph-1-9" x="242.209" y="104.785"/>
-<use xlink:href="#glyph-1-11" x="244.628" y="104.785"/>
-<use xlink:href="#glyph-1-6" x="249.092" y="104.785"/>
-<use xlink:href="#glyph-1-7" x="253.895" y="104.785"/>
-<use xlink:href="#glyph-1-18" x="257.886" y="104.785"/>
+<use xlink:href="#glyph-1-6" x="247.256" y="104.785"/>
+<use xlink:href="#glyph-1-9" x="252.059" y="104.785"/>
+<use xlink:href="#glyph-1-11" x="254.479" y="104.785"/>
+<use xlink:href="#glyph-1-6" x="258.942" y="104.785"/>
+<use xlink:href="#glyph-1-7" x="263.746" y="104.785"/>
+<use xlink:href="#glyph-1-18" x="267.736" y="104.785"/>
 </g>
 </svg>

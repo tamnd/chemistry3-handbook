@@ -4,7 +4,7 @@ import math
 import random
 
 import numpy as np
-from _m1_10 import BACK, ONE, bead, lines, page, panel, strand, tint, words
+from _m1_10 import FILL, ONE, bead, lines, page, panel, strand, tint, words
 
 from chb.figlib import FULL, figure
 
@@ -13,7 +13,7 @@ H = 2.9
 
 
 @figure("m1-10-blocks-in-a-shoe-sole", size=(FULL, H), aspect="auto", kind="particles",
-        alt="Left: one chain with four dark beads at each end and ten light beads between them. Right: a field with seven round balls of dark beads. Light, wavy pieces of chain run from ball to ball.")
+        alt="Left: one chain with four dark beads at each end and ten light beads between them. Right: a field with eight round balls of dark beads. Light, wavy pieces of chain run from ball to ball.")
 def sole(c):
     page(c, FULL, H)
     words(c, 2.45, 5.7, "one chain")
@@ -52,4 +52,4 @@ def sole(c):
         turns[b] += 1
     assert turns == share
     for p in balls:
-        c.circle(p, 0.66, fill=tint(ONE, 0.75), color=ONE, width=0.8, layer=BACK)
+        c.circle(p, 0.66, fill=tint(ONE, 0.75), color=ONE, width=0.8, layer=FILL)

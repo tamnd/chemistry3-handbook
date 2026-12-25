@@ -17,4 +17,4 @@ def turns(c):
         words(c, x, 5.85, f"step {step}", pos="right")
         for j, n in enumerate(after(step)):
             strand(c, x + 0.1, 5.05 - 0.8 * j, n, "cap", step=0.3, r=0.11)
-            words(c, x + (1.35, 2.25, 2.75)[k], 5.05 - 0.8 * j, str(n), "mutedtext", "left")
+            words(c, x + 0.75 + 0.3 * n, 5.05 - 0.8 * j, str(n), "mutedtext")

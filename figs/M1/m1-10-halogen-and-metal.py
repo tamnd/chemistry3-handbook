@@ -24,7 +24,7 @@ def halogen(c):
     new = (q[0] + cu[0]) / 2 - 0.02
     bow(c, (m[0] + 0.1, m[1] + 0.12), (new - 0.06, y + 0.16), 0.75)
     bow(c, (cu[0] - 0.05, y + 0.24), (new + 0.08, y + 0.16), 0.38)
-    x = cu[0] + 0.6
+    x = cu[0] + 0.85
     for s in (0.09, -0.09):
         arrow(c, (x if s > 0 else x + 0.9, 2.9 + s), (x + 0.9 if s > 0 else x, 2.9 + s), width=0.9)
     e, to = scheme(c, end_of_chain(electron=True), 1, x + 1.4, 2.65, bond=b, rest=(1,), glow=(3,))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-10-sleep-and-grow from figs/M1/m1-10-sleep-and-grow.py, function turns; fig:ctl-sleep-and-grow -->
-<metadata id="m3-figure">{"name": "m1-10-sleep-and-grow", "source": "figs/M1/m1-10-sleep-and-grow.py", "function": "turns", "labels": ["fig:ctl-sleep-and-grow"], "sha256": "379e34aceaa3d8deac8c0074e50be147c1b3ed8c58941de277f24e761325904a", "kind": "particles", "alt": "Six chains at three moments. At the start each has two units and a cap. After four steps four of them have grown and two have not. After twelve steps four of them have six units and two have five."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-sleep-and-grow", "source": "figs/M1/m1-10-sleep-and-grow.py", "function": "turns", "labels": ["fig:ctl-sleep-and-grow"], "sha256": "5e4907e7a6f23e03b33ad2ec03a0298ddc8b906c910fe856d10caf34b5ad742c", "kind": "particles", "alt": "Six chains at three moments. At the start each has two units and a cap. After four steps four of them have grown and two have not. After twelve steps four of them have six units and two have five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,22 +169,22 @@
 <use xlink:href="#glyph-0-4" x="32.59" y="18.186"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="39.694"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="39.694"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="61.229"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="61.229"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="82.765"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="82.765"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="104.272"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="104.272"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="125.808"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="125.808"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="45.18" y="147.315"/>
+<use xlink:href="#glyph-0-5" x="48.947" y="147.315"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="103.812" y="18.186"/>
@@ -196,22 +196,22 @@
 <use xlink:href="#glyph-0-6" x="120.993" y="18.186"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="158.425" y="39.694"/>
+<use xlink:href="#glyph-0-6" x="153.912" y="39.694"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="158.425" y="61.229"/>
+<use xlink:href="#glyph-0-5" x="137.322" y="61.229"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="158.425" y="82.765"/>
+<use xlink:href="#glyph-0-7" x="162.192" y="82.765"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="158.425" y="104.272"/>
+<use xlink:href="#glyph-0-6" x="153.912" y="104.272"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="158.425" y="125.808"/>
+<use xlink:href="#glyph-0-5" x="137.322" y="125.808"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="158.425" y="147.315"/>
+<use xlink:href="#glyph-0-8" x="145.631" y="147.315"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="230.877" y="18.186"/>
@@ -224,21 +224,21 @@
 <use xlink:href="#glyph-0-5" x="252.216" y="18.186"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="299.283" y="39.694"/>
+<use xlink:href="#glyph-0-10" x="297.539" y="39.694"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="299.283" y="61.229"/>
+<use xlink:href="#glyph-0-10" x="297.539" y="61.229"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="299.283" y="82.765"/>
+<use xlink:href="#glyph-0-10" x="297.539" y="82.765"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="299.283" y="104.272"/>
+<use xlink:href="#glyph-0-7" x="289.258" y="104.272"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="299.283" y="125.808"/>
+<use xlink:href="#glyph-0-10" x="297.539" y="125.808"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="299.283" y="147.315"/>
+<use xlink:href="#glyph-0-7" x="289.258" y="147.315"/>
 </g>
 </svg>

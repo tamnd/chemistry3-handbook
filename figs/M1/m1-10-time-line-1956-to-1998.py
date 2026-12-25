@@ -25,8 +25,8 @@ def years(c):
         c.segment((at(t), y), (at(t), high - 0.45), color=ONE, width=1.0)
         lines(c, at(t), high, what, "ink" if t == 1936 else ONE)
         dot(c, (at(t), y))
-    for t, high, what in ((1993, 4.55, "1993: nitroxide"), (1995, 3.95, "1995: halogen and metal"), (1998, 3.35, "1998: relay with sulfur")):
-        c.segment((at(t), y), (at(t), high - 0.05), color=RADICAL, width=1.0)
+    for t, high, what in ((1993, 3.4, "1993: nitroxide"), (1995, 3.95, "1995: halogen and metal"), (1998, 4.5, "1998: relay with sulfur")):
+        c.segment((at(t), y), (at(t), high + 0.1), color=RADICAL, width=1.0)
         words(c, at(t) - 0.1, high, what, RADICAL, "left")
         dot(c, (at(t), y), colour=RADICAL)
     c.path([(at(1956) + 0.15, 1.85), (at(1993) - 0.15, 1.85)], color="muted", width=0.9, arrow="<->")

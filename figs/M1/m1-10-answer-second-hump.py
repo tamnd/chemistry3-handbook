@@ -30,6 +30,6 @@ def answer(c):
         c.path([f(x, y) for x, y in zip(xs, ys, strict=True) if 3.3 <= x <= 4.6], color=ONE, width=1.9)
         if k:
             c.path([f(x, 10 * y) for x, y in zip(xs, tail, strict=True) if 3.3 <= x <= 4.6], color=RADICAL, width=1.3, dash="dashed")
-            lines(c, *f(3.52, 0.42), ("the dead, drawn", "ten times higher"), RADICAL)
+            lines(c, *f(3.6, 0.42), ("the dead, drawn", "ten times higher"), RADICAL)
         else:
             lines(c, *f(4.4, 0.42), ("two in", "one"), RADICAL)
