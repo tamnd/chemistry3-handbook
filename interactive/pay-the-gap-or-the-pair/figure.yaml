@@ -1,0 +1,53 @@
+# I2, chapter 6. Four to seven electrons on a lower shelf of three places and an upper shelf of two, filled in two ways, with a price for a step up and a
+# price for a pair. By hand: spread out has 1, 2, 2, 2 steps and 0, 0, 1, 2 pairs for 4 to 7 electrons, together below has 0, 0, 0, 1 steps and 1, 2, 3, 3
+# pairs. Six electrons, step 4, pair 7: 2 x 4 + 7 = 15 and 3 x 7 = 21. Step 12: 31 and 21. Each step saved makes one pair, so the two costs are equal
+# when the two prices are.
+inputs:
+  - key: n
+    label: {en: "Electrons", vi: "Số electron"}
+    min: 4
+    max: 7
+    step: 1
+    start: 6
+  - key: gap
+    label: {en: "Price of a step up", vi: "Giá của một bậc lên"}
+    min: 1
+    max: 16
+    step: 1
+    start: 4
+  - key: pair
+    label: {en: "Price of a pair", vi: "Giá của một cặp"}
+    min: 1
+    max: 16
+    step: 1
+    start: 7
+readout:
+  - key: spread
+    label: {en: "Cost, spread out", vi: "Tổng giá khi trải ra"}
+    unit: ""
+    digits: 0
+  - key: together
+    label: {en: "Cost, together below", vi: "Tổng giá khi ghép ở dưới"}
+    unit: ""
+    digits: 0
+say:
+  high:
+    en: "A step costs less than a pair. The electrons spread out: this is high spin."
+    vi: "Một bậc rẻ hơn một cặp. Các electron trải ra: đây là spin cao."
+  low:
+    en: "A pair costs less than a step. The electrons stay together below: this is low spin."
+    vi: "Một cặp rẻ hơn một bậc. Các electron ghép ở dưới: đây là spin thấp."
+  same:
+    en: "A step and a pair cost the same. Neither way wins."
+    vi: "Một bậc và một cặp có giá bằng nhau. Không cách nào thắng."
+checks:
+  - in: {n: 6, gap: 4, pair: 7}
+    out: {spread: 15, together: 21, say: high}
+  - in: {n: 6, gap: 12, pair: 7}
+    out: {spread: 31, together: 21, say: low}
+  - in: {n: 4, gap: 16, pair: 1}
+    out: {spread: 16, together: 1, say: low}
+  - in: {n: 5, gap: 1, pair: 16}
+    out: {spread: 2, together: 32, say: high}
+  - in: {n: 7, gap: 8, pair: 8}
+    out: {spread: 32, together: 32, say: same}

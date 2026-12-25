@@ -1,0 +1,1 @@
+- Added: Chapter 3 of S2, "Back to Ice", in Vietnamese, with the Vietnamese labels of 16 figures.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-05-green-needs-two-bites from figs/I2/i2-05-green-needs-two-bites.py, function green_needs_two_bites; fig:hue-green -->
-<metadata id="m3-figure">{"name": "i2-05-green-needs-two-bites", "source": "figs/I2/i2-05-green-needs-two-bites.py", "function": "green_needs_two_bites", "labels": ["fig:hue-green"], "sha256": "4da1af1d7ae4fdc59b939f2a1e5e5ee9797b808d8cda301a276594f29dc1f78d", "kind": "spectrum", "alt": "Three small spectra from 400 to 700 nm. First: one band at 430 nm, the light that is left looks yellow. Second: one band at 660 nm, it looks blue-green. Third: both bands together, it looks green."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-green-needs-two-bites", "source": "figs/I2/i2-05-green-needs-two-bites.py", "function": "green_needs_two_bites", "labels": ["fig:hue-green"], "sha256": "6035ef2de303dc2424cf0a1032857943fb13d366351427a94aedb487cf44331d", "kind": "spectrum", "alt": "Three small spectra from 400 to 700 nm. First: one band at 430 nm, the light that is left looks yellow. Second: one band at 660 nm, it looks blue-green. Third: both bands together, it looks green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

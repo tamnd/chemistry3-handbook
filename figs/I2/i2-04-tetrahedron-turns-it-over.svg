@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-04-tetrahedron-turns-it-over from figs/I2/i2-04-tetrahedron-turns-it-over.py, function tetrahedron_turns_it_over; fig:cfs-turned-over -->
-<metadata id="m3-figure">{"name": "i2-04-tetrahedron-turns-it-over", "source": "figs/I2/i2-04-tetrahedron-turns-it-over.py", "function": "tetrahedron_turns_it_over", "labels": ["fig:cfs-turned-over"], "sha256": "4e733a936c7e6f62ab90c8680888729aed30b7ac075db8b0891a797910618637", "kind": "energy-profile", "alt": "Two columns of levels on one scale. Octahedron: two levels at plus 0.60 and three at minus 0.40. Tetrahedron: three levels at plus 0.18 and two at minus 0.27. The gap of the tetrahedron is four ninths of the other one."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-tetrahedron-turns-it-over", "source": "figs/I2/i2-04-tetrahedron-turns-it-over.py", "function": "tetrahedron_turns_it_over", "labels": ["fig:cfs-turned-over"], "sha256": "ce65176177b1a0cc414e08521a6a81d448c39b2c1dc4c6ce0074bbc8857926e2", "kind": "energy-profile", "alt": "Two columns of levels on one scale. Octahedron: two levels at plus 0.60 and three at minus 0.40. Tetrahedron: three levels at plus 0.18 and two at minus 0.27. The gap of the tetrahedron is four ninths of the other one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
