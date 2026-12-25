@@ -64,7 +64,7 @@ For the question below. The end of arginine, and four atoms with letters.
 :::
 
 ::: check chk:ure-atoms
-In @fig:ure-check-urea-atoms the end of arginine has three N and one C, with letters.
+In @fig:ure-check-urea-atoms the end of arginine has three N and one C, with letters. W, Y and Z are N, and X is C.
 
 1. Which letter stands at the atom that never leaves the circle?
 2. Which one came as free ammonium, and which one from aspartate? Can you tell the two apart in this drawing?

@@ -5,8 +5,8 @@ title: Solutions
 ## Answers to the checks
 
 ::: answer chk:ure-twin
-1. TWIN. It has the side chain of valine and =O at the carbon atom beside the acid group.
-2. WRONGS
+1. C. It has the side chain of valine and =O at the carbon atom beside the acid group.
+2. A has OH in place of =O. B has one carbon atom fewer at the end. D has as many carbon atoms as valine, but its =O is at the other end of the molecule, and nothing is at the carbon atom beside the acid group.
 3. The twin, 3-methyl-2-oxobutanoate, and glutamate.
 4. One of five. The other four have the same neighbours as before.
 :::
@@ -19,7 +19,10 @@ title: Solutions
 :::
 
 ::: answer chk:ure-atoms
-ATOMS
+1. W. It came with ornithine and stays with ornithine when water cuts.
+2. Y and Z. You cannot tell which is which. The double bond and the plus charge belong to both of them, and also to W, so in the ion the two outer groups are equal.
+3. From hydrogencarbonate, and that comes from CO₂. It is X.
+4. The O. It takes the place of the bond from X to W.
 :::
 
 ::: answer chk:ure-price

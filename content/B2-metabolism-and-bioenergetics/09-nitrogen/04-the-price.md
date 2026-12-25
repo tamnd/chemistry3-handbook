@@ -47,15 +47,15 @@ And look at the tray of the amino group. It gives 2.7 ATP, and the N costs 2. On
 Here are the four books for two molecules of alanine, which make one urea.
 
 ::: figure fig:ure-check-price {fig=b2-09-check-price width=1}
-Two molecules of alanine burned to CO₂ and urea. In the row of the phosphate three places are empty, for the question below.
+Two molecules of alanine burned to CO₂ and urea. In the row of the phosphate two places are empty, for the question below.
 :::
 
 ::: check chk:ure-price
 Use @fig:ure-check-price.
 
 1. How many C atoms go in, and in which two molecules do they come out?
-2. Twelve pairs of electrons ride on ten NADH and two FADH₂. How many ATP do they make?
-3. Two GTP are made in the cycle, and the urea takes four ATP. What stands in the last place of the row?
+2. Twelve pairs of electrons ride on ten NADH and two FADH₂. How many ATP do they make? This is the first empty place.
+3. Two GTP are made in the cycle, and the urea takes four ATP. What stands in the second empty place?
 4. If the urea were free, how many ATP would there be?
 :::
 
