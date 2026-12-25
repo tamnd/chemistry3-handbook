@@ -1,0 +1,46 @@
+# O3, chapter 2. Cyclopropane in its measured shape (structures/cyclopropane.yaml: NIST CCCBDB, Release 22). The figure turns, and it counts how far the line of
+# sight is from the nearest side of the ring. The still picture is figs/O3/o3-02-twist-in-the-flat-ring.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: angle
+    label: {en: "Angle between your line of sight and the nearest side of the ring", vi: "Góc giữa hướng nhìn và cạnh gần nhất của vòng"}
+    unit: "°"
+    digits: 0
+say:
+  along:
+    en: "You look along a side of the ring. Two hydrogen atoms in front hide two behind."
+    vi: "Bạn đang nhìn dọc theo một cạnh của vòng. Hai nguyên tử hydrogen phía trước che hai nguyên tử phía sau."
+  near:
+    en: "Nearly there. Turn a little more, until one carbon atom hides another."
+    vi: "Gần được rồi. Xoay thêm một chút, đến khi một nguyên tử carbon che một nguyên tử khác."
+  above:
+    en: "You look straight down on the ring. Each hydrogen atom hides its partner on the same carbon atom."
+    vi: "Bạn đang nhìn thẳng từ trên xuống vòng. Mỗi nguyên tử hydrogen che nguyên tử kia trên cùng một carbon."
+  free:
+    en: "The dashed lines join the six hidden pairs, two for each side of the ring."
+    vi: "Các đường nét đứt nối sáu cặp bị che, mỗi cạnh của vòng có hai cặp."
+# By hand: a turn of 90 puts the side between the lower atoms on the line of sight. At turn 0 and tilt 0 the ring lies in the page, so every side is 90 degrees away.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: above}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: along}
+  - in: {turn: 90, tilt: -60}
+    out: {angle: 0, say: along}
+  - in: {turn: 75, tilt: 0}
+    out: {angle: 15, say: near}
+  - in: {turn: 45, tilt: 0}
+    out: {angle: 45, say: free}

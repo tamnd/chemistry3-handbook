@@ -484,7 +484,7 @@
     vi: dữ liệu dưới giới hạn phát hiện
   forms:
     en: [value below the limit, censored data]
-  home: E2/13-measuring-a-trace
+  home: E2/13-measuring-a-trace/04-half-the-list-says-less-than-one
   prerequisites: [detection-limit]
 - id: precautionary-principle
   term:

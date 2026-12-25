@@ -1,0 +1,11 @@
+key: appletextedit2026
+type: web
+title: "Create, open, and convert documents in TextEdit on Mac"
+publisher: Apple
+year: 2026
+url: https://support.apple.com/guide/textedit/create-open-and-convert-documents-txtee6663a0e/mac
+accessed: 2026-12-24
+open: true
+note: "New documents are rich text by default; Format, Make Plain Text removes all formatting, and the file is saved as .txt. The page on the settings, in the same guide, has the switch that turns straight quotation marks into curly ones."
+uses:
+  F5/00: "How to make a plain text in the simple editor of a Mac."
