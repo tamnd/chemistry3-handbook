@@ -19,7 +19,7 @@ The spread of the lengths in the lowest state is $\Delta R = \sqrt{\hbar/2m_\mat
 $$ \Delta R = \sqrt{\frac{\qty{1.05457e-34}{J.s}}{2 \cdot \qty{1.6267e-27}{kg} \cdot \qty{5.436e14}{1/s}}} = \qty{7.7}{pm}. $$
 The valley has its lowest point at 127.5 pm [@huberherzberg2026]. The spread is 6 % of this.
 
-*Look back.* In carbon monoxide the atoms are heavier and the spring is stiffer. There the spread is 3.4 pm, on a bond of 112.8 pm. (Carbon monoxide is a poison that nobody can see or smell, and it kills [@epaco2026].)
+*Look back.* In carbon monoxide the atoms are heavier and the spring is stiffer. There the spread is 3.4 pm, on a bond of 112.8 pm. (Carbon monoxide is a poison that nobody can see or smell, and it kills. A detector belongs in each home that burns something, for heat or for cooking [@epaco2026].)
 :::
 
 So light does not wake a sleeping bond. The bond is moving all the time, and light lifts it from its smallest motion to the next larger one.

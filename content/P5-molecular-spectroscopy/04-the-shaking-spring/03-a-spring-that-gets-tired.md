@@ -2,7 +2,7 @@
 title: A Spring That Gets Tired
 ---
 
-Pull a rubber band far enough, and it breaks. A parabola never breaks. It goes up and up, and with it the energy of the pull. So the parabola is a good picture near the bottom of the valley and a bad one farther out. In this section two lines of a spectrum show how bad.
+A rubber band that is pulled too far breaks. A parabola never breaks. It goes up and up, and with it the energy of the pull. So the parabola is a good picture near the bottom of the valley and a bad one farther out. In this section two lines of a spectrum show how bad.
 
 ## Shorter steps {#sec:shk-shorter-steps}
 
