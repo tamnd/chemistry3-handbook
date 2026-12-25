@@ -16,7 +16,7 @@ So everything hangs on one share: how much of its time does it swim? And if a gr
 
 Take one litre of ground. It has $\varepsilon$ litres of water, and $\rho$ kilograms of dry soil. For each part in one litre of water there are $K_\mathrm{d}$ parts at one kilogram of soil. So in the water there are $\varepsilon$ parts, at the grains there are $\rho K_\mathrm{d}$, and all together there are $\varepsilon + \rho K_\mathrm{d}$.
 
-::: law law:wst-retardation (The retardation factor) {evidence=fig:wst-three-fronts lean="none: holds only if holding and letting go are fast"}
+::: law law:wst-retardation (The retardation factor) {evidence=xp:wst-borden-held lean="none: holds only if holding and letting go are fast"}
 $$ R_\mathrm{f} = \frac{\text{speed of the water}}{\text{speed of the substance}} = 1 + \frac{\rho\,K_\mathrm{d}}{\varepsilon} $$ {#eq:wst-retardation}
 $R_\mathrm{f}$ is the **retardation factor**. It is 1 for a substance that is never held, and larger for all others. It has no unit.
 :::
@@ -30,10 +30,14 @@ A guess first: such a poor sand holds hardly anything. Then the solvent is about
 
 The sum: by @law:mvl-organic-carbon, $K_\mathrm{d} = 0.0004 \times 10^{2.4} = 0.10$ L/kg. Then $R_\mathrm{f} = 1 + 1.85 \times 0.10/0.30 = 1.62$. The water goes 53 m in a year, and the solvent goes $53/1.62 = 33$ m.
 
-*What this means:* there is so much more sand than water in the ground that even a tiny liking counts. And here is the answer to half of the question of this chapter. In fifty years the front has gone 1.6 km. The water that was under the pipe in 1970 is a kilometre further on.
+*What this means:* there is so much more sand than water in the ground that even a weak hold counts. And here is the answer to half of the question of this chapter. In fifty years the front has gone 1.6 km. The water that was under the pipe in 1970 is a kilometre further on.
 :::
 
-In such a poor sand the law of the brown part is at its limit, and bare grains hold a little too. So 1.62 is a computed number, and not a measured one. At Borden they were measured. For five organic substances the factors lay between 1.5 and 9.0. And they did not stand still: in two years some of them grew, by up to 150 percent [@roberts1986]. A molecule that has more time finds deeper hiding places in the grain.
+In such a poor sand the law of the brown part is at its limit, and bare grains hold a little too. So 1.62 is a computed number, and not a measured one.
+
+::: experiment xp:wst-borden-held (How far they stayed behind)
+At Borden the factors were measured. For five organic substances they lay between 1.5 and 9.0. And they did not stand still: in two years some of them grew, by up to 150 percent [@roberts1986]. A molecule that has more time finds deeper hiding places in the grain.
+:::
 
 ::: example ex:wst-ddt-does-not-walk (The one that stands still)
 In a brown field soil DDT has a $K_\mathrm{d}$ of about 3000 L/kg (@ex:mvl-ddt-soil). How far would it go with the same water?

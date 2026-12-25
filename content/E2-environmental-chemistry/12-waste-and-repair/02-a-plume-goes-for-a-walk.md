@@ -20,7 +20,7 @@ This is why it is slow. The Geological Survey of the United States calls 1 foot 
 
 What makes it faster? Three things, and you could guess all of them. Take a garden hose that is full of sand. Lift one end higher, and more comes out. Take gravel in place of sand, and more comes out. And the third one is a little odd: the same amount of water goes *faster* when there is less room between the grains, as a river does in a narrow place.
 
-::: law law:wst-water-speed (How fast ground water walks) {evidence=fig:wst-plume-years lean="none: an empirical law"}
+::: law law:wst-water-speed (How fast ground water walks) {evidence=xp:wst-borden lean="none: an empirical law"}
 $$ v = \frac{K\,i}{\varepsilon} $$ {#eq:wst-water-speed}
 Here $v$ is the speed of the water, $i$ is the slope of the water table (how many metres it falls for each metre of way), $\varepsilon$ is the share of the room that is gaps, and $K$ is the conductivity of the soil, in m/s. It says how easily this soil lets water through.
 :::
@@ -38,7 +38,7 @@ The sum: $v = 1.0\times10^{-4} \times 0.005 / 0.30 = 1.67\times10^{-6}$ m/s. A d
 :::
 
 ::: figure fig:wst-plume-years {fig=e2-12-plume-in-years width=1 interactive=walk-the-plume}
-The yard from above after 1, 10 and 50 years. Blue is how far the water has gone since the day of the leak. Red is where the solvent is, and it is a story for @sec:wst-slower. In the moving figure you set the slope and the soil. Computed for the invented yard with @eq:wst-water-speed.
+The yard from above after 1, 10 and 50 years. Blue is how far the water has gone since the day of the leak. Red is where the solvent is, and it is a story for @sec:wst-slower. In the moving figure you set the slope, the soil and the years. Computed for the invented yard with @eq:wst-water-speed.
 :::
 
 ## A cloud with a source {#sec:wst-plume}
@@ -51,7 +51,13 @@ A **plume** is the part of the ground water, or of the air, that carries a subst
 
 You know one with your eyes: the smoke behind a chimney. Smoke in the wind becomes wide quickly. A plume in the ground stays narrow, because the water does not whirl. It goes around each grain, a bit to the left, a bit to the right. So a plume gets a little wider and a little thinner on its way, and that is all.
 
-*Is this more than a story?* In 1982 a team let 12 m³ of water with a few known substances into the sand under a field at Borden in Canada. Then they followed it. They had over 5000 sampling points in the ground, and in three years they took more than 19,900 samples [@mackay1986]. The cloud went with a steady speed, as the law says. And it did something else. The substances did not stay together. Salt went ahead, and the solvents stayed behind it. Keep this for the next section.
+*Is this more than a story?*
+
+::: experiment xp:wst-borden (A cloud under a field)
+In 1982 a team let 12 m³ of water with a few known substances into the sand under a field at Borden in Canada. Then they followed it. They had over 5000 sampling points in the ground, and in three years they took more than 19,900 samples [@mackay1986]. The cloud went with a steady speed, as the law says. And it did something else. The substances did not stay together. Salt went ahead, and the solvents stayed behind it.
+:::
+
+Keep this for the next section.
 
 *The source is the hard part.* Tetrachloroethene is heavier than water, 1.63 kg in a litre, and only 150 mg of it dissolve in a litre [@gavaskar2000]. So a large leak does not float on the ground water as petrol does. It sinks into it, drop by drop, until it meets a layer that is too tight, such as clay. There it lies and dissolves slowly. 150 mg/L sounds like little. But the limit for drinking water in the United States is 0.005 mg/L [@epadrinking2026], and that is 30,000 times less.
 

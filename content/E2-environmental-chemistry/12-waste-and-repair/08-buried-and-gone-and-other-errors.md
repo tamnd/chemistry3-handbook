@@ -19,7 +19,7 @@ It is in a tub with a lid (@sec:wst-lorry). Dry paper keeps for decades there, w
 ::: misconception mis:wst-digging (Cleaning up means digging out)
 "Take a digger, bring the bad soil to a landfill, and the place is clean."
 
-For a thing that stays where it fell, this can be the best way: DDT, lead, oil in a corner. But look at @fig:wst-error-digging. The hill has only moved. Somebody now looks after it in another town, and lorries drove for it. And the plume was not in the hole. For a solvent that has walked for fifty years, the digger is at the wrong place. We found no study about this idea.
+For a thing that stays where it fell, this can be the best way: DDT, lead, oil in a corner. But look at @fig:wst-error-digging. The hill has only moved. Somebody now looks after it in another town, and lorries drove for it. And the plume was not in the hole. For a solvent that has walked for fifty years, the digger is at the wrong place (@sec:wst-three-things). We found no study about this idea.
 :::
 
 ::: figure fig:wst-error-digging {fig=e2-12-error-digging-ends-it width=1}

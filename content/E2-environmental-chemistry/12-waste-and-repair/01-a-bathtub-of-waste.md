@@ -22,7 +22,7 @@ A landfill cut open. From below: clay, a sheet of plastic, gravel with pipes, th
 
 In the United States a new landfill needs a floor of two parts that lie on each other [@cfrliner2026]. The upper part is a sheet of plastic, 1.5 mm thick if it is polyethylene. The lower part is clay, pressed together, at least 0.6 m of it. On top of the sheet there are pipes that take the leachate away, so that it never stands deeper than 30 cm.
 
-Why two parts? The sheet lets nothing through, but it can get a hole. The clay has no holes, but it lets a little through. How little? The rule names a number for it: at a slope of one, water may not go through the clay faster than $10^{-9}$ m/s. Suppose that the sheet is gone. The water stands 0.3 m deep, and the clay is 0.6 m thick, so the push is $(0.6 + 0.3)/0.6 = 1.5$ times as large as at a slope of one. Then $1.5 \times 10^{-9}$ m go through in a second, and that is 47 mm in a year. So a clay floor is no lid. It is a very narrow drain, and it wins time.
+Why two parts? The sheet lets nothing through, but it can get a hole. The clay has no holes, but it lets a little through. How little? The rule names a number for it: at a slope of one, water may not go through the clay faster than $10^{-9}$ m/s. Suppose that the sheet is gone. The water stands 0.3 m deep, and the clay is 0.6 m thick, so the push is $(0.6 + 0.3)/0.6 = 1.5$ times as large as at a slope of one. Then $1.5 \times 10^{-9}$ m go through in a second, and that is 47 mm in a year. So a clay floor is no lid. It is a narrow drain, and it wins time.
 
 ## Dinner without air {#sec:wst-gas}
 
@@ -73,7 +73,7 @@ Three landfills, and at each one a guard that has failed. The arrows show what l
 
 One day the hill is full. A roof goes on it, with grass. Is it over?
 
-Put it into the box of Chapter 1. The waste is a store, and the methane is the drain. The EPA computes it with a first-order loss: each year the same share of what can still become gas becomes gas. For a landfill that gets more than 25 inches of rain in a year, that is 640 mm, it takes 4 percent a year, and for a dry one 2 percent [@epaap42landfill1998]. The half-lives are 17 and 35 years.
+Put it into the box of Chapter 1. The waste is a store, and the methane is the drain. The EPA computes it with a first-order loss: each year the same share of what can still become gas becomes gas. For a landfill that gets 25 inches of rain or more in a year, that is 640 mm, it takes 4 percent a year, and for a dry one 2 percent [@epaap42landfill1998]. The half-lives are 17 and 35 years.
 
 ::: figure fig:wst-after {fig=e2-12-after-it-is-closed width=1}
 The gas of two landfills that were filled evenly for 20 years and then closed. Computed with the equation and the two constants of the EPA [@epaap42landfill1998], in parts of the highest rate that a landfill with this supply could ever reach. The grey field is the 30 years of care that the rule of the United States asks for [@cfrpostclosure2026]. The curves are a model.

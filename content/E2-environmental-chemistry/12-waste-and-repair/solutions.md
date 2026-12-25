@@ -42,7 +42,7 @@ title: Answers
 3. In $K$. From gravel to clay it goes over many powers of ten, and one sand can have ten times the $K$ of another. The slope and the gaps are known much better.
 :::
 
-::: answer exr:wst-four-ways
+::: solution exr:wst-four-ways
 Down: the floor and the pipes. Up: the wells and the cover. Over the side: soil on the waste, and a fence. With the rain that runs off: a ditch. The equation for the way up is @eq:wst-gas. Without a cover all the rain goes through the waste, so expect much leachate. The drawing shows neither a fence nor a ditch, so the last two ways have no guard there apart from the cover.
 :::
 
@@ -67,7 +67,7 @@ The rows: 3 chlorine atoms, 6 electrons, 3 iron atoms, 3 chloride ions; then 2, 
 3. For example faster water in a wet year, colder ground, iron that gets weaker, a trench that is not equally thick everywhere, and a plume that brings more than today.
 :::
 
-::: answer exr:wst-smell
+::: solution exr:wst-smell
 1. A trace. Of a million molecules 35 or 36 are hydrogen sulfide, and it is enough for a nose.
 2. It needs sulfur. Gypsum from building waste is a sulfate, and microbes without air use sulfate as we use oxygen. Eggs, meat and cabbage have sulfur in their proteins.
 3. "The two main gases have no smell. A nose is no guard here. Only an instrument can say it."
@@ -88,7 +88,7 @@ The rows: 3 chlorine atoms, 6 electrons, 3 iron atoms, 3 chloride ions; then 2, 
 4. To dig the ore and make the oxide, which would make the saving larger. To collect, sort and clean the cans, to burn off the paint, and to drive, which would make it smaller.
 :::
 
-::: answer exr:wst-ten-years-of-pumping
+::: solution exr:wst-ten-years-of-pumping
 1. What the grains hold, drops at the source, and clay that gives back.
 2. You can write: "The water at the pump has 110 times less solvent than at the beginning." You cannot write that the ground is clean, and with a limit of 5 µg/L not even that the water is.
 3. While it pumps, the water is thinned by clean water that is pulled in. When it rests, the ground shows what it still has.

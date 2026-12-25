@@ -23,7 +23,7 @@ The order of the papers is not the order of the work. The table of half-lives on
 - **The even ground.** We let the yard's ground be alike for 2.6 km. No real ground is. After fifty years a real front is somewhere, and it takes many wells to find it.
 - **The pumped well** in @fig:wst-pump has two stores. 98 percent empty with a half-life of 3 months, and 2 percent with one of 48.
 - **The half-lives on iron** are from the table of a guide. Of the paper of 1994 we read the summary [@gillham1994]. It says that the half-lives go from 0.013 to 20 hours, and that fits.
-- **Elizabeth City:** the bars show the range of the yearly means in the paper of 2019. Single samples in front of the wall went up to 10,670 µg/L [@wilkin2019].
+- **Elizabeth City:** in front of the wall the bar shows the range of the yearly means in the paper of 2019, and in the wall and behind it the range of all values. Single samples in front of the wall went up to 10,670 µg/L [@wilkin2019].
 - **What we did not read:** of the papers on Borden, on the clay in the second place, on the bacteria and on the waste in old landfills we could open only the summaries.
 
 ## One open question

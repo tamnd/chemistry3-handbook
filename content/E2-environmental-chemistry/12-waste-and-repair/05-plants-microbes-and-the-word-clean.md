@@ -20,7 +20,7 @@ Which one do people choose? The American programme for the worst places counted.
 
 ## Slow helpers {#sec:wst-helpers}
 
-In 1996 a group at Aberdeen in Maryland planted 182 poplars on a field with solvents in its ground water. Poplars drink a lot. Their roots pull at the water, some of the solvent is changed in the root and the tree, and some leaves through the leaves into the air [@epaphytoguide2021].
+In 1996 a group at Aberdeen in Maryland planted 182 poplars on a field with solvents in its ground water. A poplar is a thirsty tree. Their roots pull at the water, some of the solvent is changed in the root and the tree, and some leaves through the leaves into the air [@epaphytoguide2021].
 
 ::: figure fig:wst-plants-microbes {fig=e2-12-plants-and-microbes width=1}
 Left: what a tree does. It takes up water and keeps the plume from walking on. Right: what microbes do. They take the chlorine atoms one after the other, and the last step gives ethene. A drawing.
