@@ -20,12 +20,12 @@ You need squared paper, or a program that draws points, and a calculator. The wo
 | 4 | 10,922.83 | | 8414.47 | |
 
 1. **Guess.** Which of the two bonds has the straighter ladder? Say why, before you compute.
-2. **Divide** each place by its number of steps, and keep one digit after the point.
-3. **Draw** $\tilde\nu_n/n$ against $n + 1$, for each gas on a sheet of its own. Let the vertical axis begin a little below the smallest number. Leave room on the left, down to $n + 1 = 0$.
-4. **Lay a ruler** through the four points. By @eq:shk-per-step the slope is $-\tilde\omega_\mathrm ex_\mathrm e$, and the line meets the axis $n + 1 = 0$ at $\tilde\omega_\mathrm e$. Read both.
+2. **Divide.** Divide each place by its number of steps, and keep one digit after the point.
+3. **Draw.** Draw $\tilde\nu_n/n$ against $n + 1$, for each gas on a sheet of its own. Let the vertical axis begin a little below the smallest number. Leave room on the left, down to $n + 1 = 0$.
+4. **The ruler.** Lay a ruler through the four points. By @eq:shk-per-step the slope is $-\tilde\omega_\mathrm ex_\mathrm e$, and the line meets the axis $n + 1 = 0$ at $\tilde\omega_\mathrm e$. Read both.
 5. **The spring.** Compute the stiffness from $\tilde\omega_\mathrm e$ with @eq:shk-stiffness. The reduced masses are 0.9796 and 6.8562 u.
 6. **The depth.** Compute $D_\mathrm e$ with @eq:shk-depth, take away the energy of the lowest rung, and turn the result into kJ/mol. (One cm⁻¹ is 0.01196 kJ/mol.)
-7. **Compare** with 428 kJ/mol for hydrogen chloride [@janaf1998] and 1072 kJ/mol for carbon monoxide [@koput2024]. Give both errors in percent, with their signs.
+7. **Compare.** Set your numbers beside 428 kJ/mol for hydrogen chloride [@janaf1998] and 1072 kJ/mol for carbon monoxide [@koput2024]. Give both errors in percent, with their signs.
 
 :::
 

@@ -9,7 +9,7 @@ Why is the band of carbon monoxide stronger than the band of hydrogen chloride, 
 Draw the dipole of a molecule against the length of its bond. The atoms swing by a few picometres only. On this short way the curve is nearly a straight line, and a straight line has a slope.
 
 ::: definition def:shk-dipole-slope (Dipole slope) {lean="none: a definition"}
-The **dipole slope** $\mu'$ of a bond is the change of its dipole for a small change of its length, at the lowest point of the valley:
+The *dipole slope* $\mu'$ of a bond is the change of its dipole for a small change of its length, at the lowest point of the valley:
 $$ \mu' = \left(\frac{\mathrm d\mu}{\mathrm dR}\right)_{R_\mathrm e}. $$
 Its unit in this chapter is debye per picometre, D/pm.
 :::

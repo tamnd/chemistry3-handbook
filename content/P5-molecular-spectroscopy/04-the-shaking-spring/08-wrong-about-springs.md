@@ -35,7 +35,7 @@ More energy sounds like more speed. We found no study about this idea.
 
 A pendulum keeps its pace when it swings wider, and so does a perfect spring: all its steps are equal. A real bond even gets *slower*. The steps of $\ce{HCl}$ go down from 2886 to 2576 cm⁻¹ over the first four rungs. The atoms move faster when they pass the middle, but the way has become longer, and more so.
 
-*A better sentence:* higher up the bond swings wider and a little slower (@law:shk-two-constants).
+*A better sentence:* higher up the bond swings wider and a little slower (@law:shk-two-constants, in @sec:shk-shorter-steps).
 :::
 
 ## Is the pool a mirror? {#sec:shk-mirror-of-the-sky}

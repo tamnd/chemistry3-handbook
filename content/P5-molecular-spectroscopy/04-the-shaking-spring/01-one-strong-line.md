@@ -33,7 +33,7 @@ The ladder of a perfect spring. All rungs have the same distance, so each arrow 
 :::
 
 - *All steps are equal.* The step from 0 to 1 and the step from 5 to 6 take the same light.
-- *Only one step is allowed.* The integral over the shapes says so (@rule:jmp-spring).
+- *Only one step is allowed.* The integral over the shapes says so (@prop:jmp-spring).
 - *Nearly all molecules are on the lowest rung.* At 298 K one molecule of $\ce{HCl}$ in a million stands on the next one (@ex:vib-who-shakes).
 
 ::: law law:shk-fundamental (The strong line of a bond) {evidence=lab:shk-four-lines-one-valley lean="none: from the ladder of the spring and the rule of one step"}

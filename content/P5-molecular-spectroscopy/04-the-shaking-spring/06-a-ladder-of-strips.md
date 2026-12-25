@@ -1,5 +1,5 @@
 ---
-title: A Ladder of Paper
+title: A Ladder of Strips
 ---
 
 **Not yet tested by a person.** We planned this lab on paper. A program did the sums, and nobody has cut the strips yet.
@@ -10,7 +10,7 @@ Four steps of a molecule are measured. How far does the ladder go, if it goes on
 
 Before you start, write down two forecasts. The ladder will have about ______ rungs. It will be about ______ cm high.
 
-::: lab lab:shk-ladder-of-strips (The ladder of hydrogen chloride) {kind=home kit=kitchen adult=true materials="paper 4 sheets"}
+::: lab lab:shk-ladder-of-strips (The ladder of hydrogen chloride) {kind=home kit=kitchen adult=true materials="paper 4 pieces"}
 
 You need 4 sheets of squared writing paper, scissors, a ruler, a pencil, a glue stick and a free door or a wall. No substance is measured or mixed. The molecule is a list of numbers here. The lab takes about an hour, and it is quicker with two people: one cuts, the other glues.
 

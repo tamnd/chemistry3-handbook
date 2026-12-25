@@ -33,7 +33,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need the spring and its ladder (@law:vib-ladder), the energy that is left in the lowest state (@def:vib-zero-point-energy), and the first correction for a real bond (@law:vib-anharmonic). You need the valley of two atoms (@sec:bon-two-numbers). From Chapter 2 of this volume come the transition dipole (@def:jmp-transition-dipole) and the rule of one step (@rule:jmp-spring).
+You need the spring and its ladder (@law:vib-ladder), the energy that is left in the lowest state (@def:vib-zero-point-energy), and the first correction for a real bond (@law:vib-anharmonic). You need the valley of two atoms (@sec:bon-two-numbers). From Chapter 2 of this volume come the transition dipole (@def:jmp-transition-dipole) and the rule of one step (@prop:jmp-spring).
 
 1. A spring gets four times as stiff, and the masses stay. What happens to its frequency?
 2. The lowest state of a spring has the energy $\tfrac12h\nu$. What energy has the state $v = 2$?
