@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e2-00-how-a-range-is-written from figs/E2/e2-00-front.py, function a_range; fig:e2-how-a-range -->
-<metadata id="m3-figure">{"name": "e2-00-how-a-range-is-written", "source": "figs/E2/e2-00-front.py", "function": "a_range", "labels": ["fig:e2-how-a-range"], "sha256": "32afb20169eae02ea9431068d55cd6c66a11fa5f1872ddcdb2c69cfd259f7327", "kind": "graph", "alt": "A scale from 500 to 900 Tg a year with two bars. The upper bar goes from 553 to 586 with a dot at 575. The lower bar goes from 512 to 849 with a dot at 669."}</metadata>
+<metadata id="m3-figure">{"name": "e2-00-how-a-range-is-written", "source": "figs/E2/e2-00-front.py", "function": "a_range", "labels": ["fig:e2-how-a-range"], "sha256": "e17b874ccff00603da6cd6390d4cb491789b035f087c01e687571a184670cf44", "kind": "graph", "alt": "A scale from 500 to 900 Tg a year with two bars. The upper bar goes from 553 to 586 with a dot at 575. The lower bar goes from 512 to 849 with a dot at 669."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

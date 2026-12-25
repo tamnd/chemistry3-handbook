@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-00-four-boxes from figs/E2/e2-00-front.py, function four_boxes; fig:e2-four-boxes -->
-<metadata id="m3-figure">{"name": "e2-00-four-boxes", "source": "figs/E2/e2-00-front.py", "function": "four_boxes", "labels": ["fig:e2-four-boxes"], "sha256": "32afb20169eae02ea9431068d55cd6c66a11fa5f1872ddcdb2c69cfd259f7327", "kind": "drawing", "alt": "Air at the upper left, living things at the upper right, soil at the lower left, water at the lower right, and a drop in the middle. Arrows go round: rain from the air to the soil, rivers and ground water from the soil to the water, the tap and fish from the water to living things, and smoke and gases from living things to the air. Each has the numbers of its chapters."}</metadata>
+<metadata id="m3-figure">{"name": "e2-00-four-boxes", "source": "figs/E2/e2-00-front.py", "function": "four_boxes", "labels": ["fig:e2-four-boxes"], "sha256": "e17b874ccff00603da6cd6390d4cb491789b035f087c01e687571a184670cf44", "kind": "drawing", "alt": "Air at the upper left, living things at the upper right, soil at the lower left, water at the lower right, and a drop in the middle. Arrows go round: rain from the air to the soil, rivers and ground water from the soil to the water, the tap and fish from the water to living things, and smoke and gases from living things to the air. Each has the numbers of its chapters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

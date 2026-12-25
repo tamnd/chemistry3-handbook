@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e2-00-three-columns from figs/E2/e2-00-front.py, function three_columns; fig:e2-three-columns -->
-<metadata id="m3-figure">{"name": "e2-00-three-columns", "source": "figs/E2/e2-00-front.py", "function": "three_columns", "labels": ["fig:e2-three-columns"], "sha256": "32afb20169eae02ea9431068d55cd6c66a11fa5f1872ddcdb2c69cfd259f7327", "kind": "drawing", "alt": "A sentence on a strip of paper, and three cards under it. Measured: 1936 ppb of methane, the mean of 2025. Calculated: 575 with a range of 553 to 586 Tg a year. Still argued about: do 165 or 248 Tg of it come from wetlands, lakes and rivers."}</metadata>
+<metadata id="m3-figure">{"name": "e2-00-three-columns", "source": "figs/E2/e2-00-front.py", "function": "three_columns", "labels": ["fig:e2-three-columns"], "sha256": "e17b874ccff00603da6cd6390d4cb491789b035f087c01e687571a184670cf44", "kind": "drawing", "alt": "A sentence on a strip of paper, and three cards under it. Measured: 1936 ppb of methane, the mean of 2025. Calculated: 575 with a range of 553 to 586 Tg a year. Still argued about: do 165 or 248 Tg of it come from wetlands, lakes and rivers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

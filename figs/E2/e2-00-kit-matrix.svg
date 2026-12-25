@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-00-kit-matrix from figs/E2/e2-00-front.py, function kit_matrix; fig:e2-kit-matrix -->
-<metadata id="m3-figure">{"name": "e2-00-kit-matrix", "source": "figs/E2/e2-00-front.py", "function": "kit_matrix", "labels": ["fig:e2-kit-matrix"], "sha256": "5f91cacb1878d8a55e90b5c9fbb54ed80c7c4783dd14de78c966dedc91169cd4", "kind": "drawing", "alt": "A table of the things of the ten home labs. Each row is one thing, each column one chapter, and a dot stands where the lab of the chapter uses the thing. Safety glasses have a dot in every column but that of Chapter 3. The last column has the largest amount for one time."}</metadata>
+<metadata id="m3-figure">{"name": "e2-00-kit-matrix", "source": "figs/E2/e2-00-front.py", "function": "kit_matrix", "labels": ["fig:e2-kit-matrix"], "sha256": "e17b874ccff00603da6cd6390d4cb491789b035f087c01e687571a184670cf44", "kind": "drawing", "alt": "A table of the things of the ten home labs. Each row is one thing, each column one chapter, and a dot stands where the lab of the chapter uses the thing. Safety glasses have a dot in every column but that of Chapter 3. The last column has the largest amount for one time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure e2-00-week-plan from figs/E2/e2-00-front.py, function week_plan; fig:e2-week-plan -->
-<metadata id="m3-figure">{"name": "e2-00-week-plan", "source": "figs/E2/e2-00-front.py", "function": "week_plan", "labels": ["fig:e2-week-plan"], "sha256": "32afb20169eae02ea9431068d55cd6c66a11fa5f1872ddcdb2c69cfd259f7327", "kind": "drawing", "alt": "Four rows of boxes, one box for each week. The whole book takes 18 weeks with four free weeks. What is in my glass takes 10 weeks. The climate and the air of my street take 7 weeks each."}</metadata>
+<metadata id="m3-figure">{"name": "e2-00-week-plan", "source": "figs/E2/e2-00-front.py", "function": "week_plan", "labels": ["fig:e2-week-plan"], "sha256": "e17b874ccff00603da6cd6390d4cb491789b035f087c01e687571a184670cf44", "kind": "drawing", "alt": "Four rows of boxes, one box for each week. The whole book takes 18 weeks with four free weeks. What is in my glass takes 10 weeks. The climate and the air of my street take 7 weeks each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
