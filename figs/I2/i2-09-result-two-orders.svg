@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure i2-09-result-two-orders from figs/I2/i2-09-result-two-orders.py, function ten; fig:hsb-result -->
-<metadata id="m3-figure">{"name": "i2-09-result-two-orders", "source": "figs/I2/i2-09-result-two-orders.py", "function": "ten", "labels": ["fig:hsb-result"], "sha256": "d57de470c37a3bde81944b93aeddb24b807b5cb8971c462ee672f88e30f511db", "kind": "graph", "alt": "The ten graphs again, sorted by the step. C is iron(III), hard, minus 4.56. J copper(II), middle, minus 1.60. G manganese(II), hard, minus 1.50. E nickel(II), minus 0.99. K cobalt(II), minus 0.96. A zinc(II), minus 0.90. B lead(II), minus 0.30. H cadmium(II), soft, plus 0.78. F silver(I), soft, plus 2.91. D mercury(II), soft, plus 5.73."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-result-two-orders", "source": "figs/I2/i2-09-result-two-orders.py", "function": "ten", "labels": ["fig:hsb-result"], "sha256": "c525f18684e7a0624d597cc752a4ebffece6530f02438e799dc194df9bffbe1e", "kind": "graph", "alt": "The ten graphs again, sorted by the step. C is iron(III), hard, minus 4.56. J copper(II), middle, minus 1.60. G manganese(II), hard, minus 1.50. E nickel(II), minus 0.99. K cobalt(II), minus 0.96. A zinc(II), minus 0.90. B lead(II), minus 0.30. H cadmium(II), soft, plus 0.78. F silver(I), soft, plus 2.91. D mercury(II), soft, plus 5.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

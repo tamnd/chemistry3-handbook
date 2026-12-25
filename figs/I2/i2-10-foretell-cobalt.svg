@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure i2-10-foretell-cobalt from figs/I2/i2-10-foretell-cobalt.py, function cobalt; fig:stb-foretell -->
-<metadata id="m3-figure">{"name": "i2-10-foretell-cobalt", "source": "figs/I2/i2-10-foretell-cobalt.py", "function": "cobalt", "labels": ["fig:stb-foretell"], "sha256": "453fc808f5cb365f0e17d16823fa90a3a343505f2a03508c67c5b1c28f1fd3e1", "kind": "graph", "alt": "Seven rows, one for each ligand, over an axis from 0 to 20. An open ring and a full point stand in each, nearly on top of each other. The largest distance is 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-foretell-cobalt", "source": "figs/I2/i2-10-foretell-cobalt.py", "function": "cobalt", "labels": ["fig:stb-foretell"], "sha256": "abf2c9984dacd76fffb5b36ef044b23c7eb0e289fd5fa72bc5c1c6ceccfd4ffb", "kind": "graph", "alt": "Seven rows, one for each ligand, over an axis from 0 to 20. An open ring and a full point stand in each, nearly on top of each other. The largest distance is 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

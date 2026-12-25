@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure i2-01-loose-and-tight from figs/I2/i2-01-loose-and-tight.py, function loose_and_tight; fig:wer-loose-tight -->
-<metadata id="m3-figure">{"name": "i2-01-loose-and-tight", "source": "figs/I2/i2-01-loose-and-tight.py", "function": "loose_and_tight", "labels": ["fig:wer-loose-tight"], "sha256": "0cff62056b06cd253f194a4087c0f5b0970e64977b54eb568fc2e4ab215a04be", "kind": "structure", "sidecar": "3faf2013a3fd262acdc194fb394e182517fa437f1a8a80519bca4b076a649889", "alt": "Left, a chlorine at the end of a chain: cobalt, two ammonia, chlorine. It is brown and marked loose, and silver finds it at once. Right, a chlorine directly on the cobalt. It is blue and marked tight, and silver does not find it."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-loose-and-tight", "source": "figs/I2/i2-01-loose-and-tight.py", "function": "loose_and_tight", "labels": ["fig:wer-loose-tight"], "sha256": "26018b2d3fcce47edad4b752a26f2ce7c9c61ede975501f5e947e95cfef1fe04", "kind": "structure", "sidecar": "3faf2013a3fd262acdc194fb394e182517fa437f1a8a80519bca4b076a649889", "alt": "Left, a chlorine at the end of a chain: cobalt, two ammonia, chlorine. It is brown and marked loose, and silver finds it at once. Right, a chlorine directly on the cobalt. It is blue and marked tight, and silver does not find it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

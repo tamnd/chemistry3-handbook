@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b1-07-contacts-in-a-pocket from figs/B1/b1-07-contacts-in-a-pocket.py, function draw; fig:enz-pocket -->
-<metadata id="m3-figure">{"name": "b1-07-contacts-in-a-pocket", "source": "figs/B1/b1-07-contacts-in-a-pocket.py", "function": "draw", "labels": ["fig:enz-pocket"], "sha256": "32efb80dfb68243adea53403519b8e2a39cfd605bbb7b69abfc0d5173a5f6b14", "kind": "structure", "alt": "A ring of six atoms with its side groups in a pocket. Four dotted lines go to the protein: from the OH at the top left to the N H of Trp 62, 2.91 ångström; from the OH at the bottom left to the N H of Trp 63, 2.91; from the N H of the extra group to a C=O of the backbone at Ala 107, 2.80; and from its C=O to an N H of the backbone at Asn 59, 2.84. A brown arc, Trp 108, lies around the CH3."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-contacts-in-a-pocket", "source": "figs/B1/b1-07-contacts-in-a-pocket.py", "function": "draw", "labels": ["fig:enz-pocket"], "sha256": "8003a87d5765418c5908688ccf6b7ec005fadb7b509506bdb50df08198d62c4b", "kind": "structure", "alt": "A ring of six atoms with its side groups in a pocket. Four dotted lines go to the protein: from the OH at the top left to the N H of Trp 62, 2.91 ångström; from the OH at the bottom left to the N H of Trp 63, 2.91; from the N H of the extra group to a C=O of the backbone at Ala 107, 2.80; and from its C=O to an N H of the backbone at Asn 59, 2.84. A brown arc, Trp 108, lies around the CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

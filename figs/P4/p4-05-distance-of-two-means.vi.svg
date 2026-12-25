@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure p4-05-distance-of-two-means from figs/P4/p4-05-distance-of-two-means.py, function means; fig:war-distance -->
-<metadata id="m3-figure">{"name": "p4-05-distance-of-two-means", "source": "figs/P4/p4-05-distance-of-two-means.py", "function": "means", "labels": ["fig:war-distance"], "sha256": "c2b8041b548517039f784960b51644901b13787f687ca33ec551665f25f4092e", "kind": "graph", "sidecar": "38c0368e1968b856e8dc84d0a963b73faa7e55b64c5959b672f344403a836c58", "alt": "Two parallel lines against the temperature from 200 to 800 kelvin. The mean of all molecules climbs from 1.7 to 6.7 kilojoules per mole, the mean of those that react from 51.7 to 56.7. Two arrows between them have the same length, 50."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-distance-of-two-means", "source": "figs/P4/p4-05-distance-of-two-means.py", "function": "means", "labels": ["fig:war-distance"], "sha256": "c2b8041b548517039f784960b51644901b13787f687ca33ec551665f25f4092e", "kind": "graph", "sidecar": "b66c0bc16a39229022d9a8cb9e99dcfc9fc5415aeb5e177c5a0e6db9a8691019", "alt": "Two parallel lines against the temperature from 200 to 800 kelvin. The mean of all molecules climbs from 1.7 to 6.7 kilojoules per mole, the mean of those that react from 51.7 to 56.7. Two arrows between them have the same length, 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
