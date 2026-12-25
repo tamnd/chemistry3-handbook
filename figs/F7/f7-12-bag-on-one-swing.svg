@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f7-12-bag-on-one-swing from figs/F7/f7-12-bag-on-one-swing.py, function swings; fig:brk-bag -->
-<metadata id="m3-figure">{"name": "f7-12-bag-on-one-swing", "source": "figs/F7/f7-12-bag-on-one-swing.py", "function": "swings", "labels": ["fig:brk-bag"], "sha256": "44a5dabde75331ba1a609c682a08f7c8b370827feb8590b0cec162dcad8ba525", "kind": "drawing", "alt": "Left, a frame with two swings and two equal children. A mirror line stands between the swings, and two lines of equal height stand under them. Right, the same frame, but one child holds a bag. The mirror line is gone, and of the two lines one is lower than the other."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-bag-on-one-swing", "source": "figs/F7/f7-12-bag-on-one-swing.py", "function": "swings", "labels": ["fig:brk-bag"], "sha256": "08d2f714c38273916beafe867c2dd1f8df65d3f76bf8b3bf3d53dc28592ba4b9", "kind": "drawing", "alt": "Left, a frame with two swings and two equal children. A mirror line stands between the swings, and two lines of equal height stand under them. Right, the same frame, but one child holds a bag. The mirror line is gone, and of the two lines one is lower than the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

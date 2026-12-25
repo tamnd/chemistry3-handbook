@@ -85,7 +85,7 @@ The theorem holds in the same way for all three curves. Where their valleys lie,
 
 The blue salt of copper shows it. In $\ce{CuSO4.5H2O}$ there are two kinds of places for copper. In one kind the two far neighbors stand at 236 pm, in the other at 241 pm [@cod7061270]. The same metal, the same charge, the same crystal, and two different answers.
 
-So make three columns when you talk about such a thing.
+So ask five questions when you talk about such a thing, and ask the right one for each answer.
 
 | Question | Who answers? |
 | ---------------------- | -------------------------------- |
