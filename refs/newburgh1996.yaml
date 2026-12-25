@@ -1,0 +1,12 @@
+key: newburgh1996
+type: article
+authors: [Ronald Newburgh]
+title: "Real, imaginary, and complex numbers: Where does the physics hide?"
+journal: "The Physics Teacher"
+year: 1996
+doi: 10.1119/1.2344330
+accessed: 2026-12-24
+open: false
+note: "Only the title record was read. The book uses the title."
+uses:
+  P7/11: "The question of the title, for the wrong idea that an imaginary part is not real."

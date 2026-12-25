@@ -1,0 +1,12 @@
+key: epaminteqa2supplement1999
+type: report
+authors: [HydroGeoLogic Inc., Allison Geoscience Consultants Inc.]
+title: "MINTEQA2/PRODEFA2, A Geochemical Assessment Model for Environmental Systems: User Manual Supplement for Version 4.0"
+publisher: U.S. Environmental Protection Agency
+year: 1999
+url: https://www.epa.gov/sites/default/files/documents/SUPPLE1.PDF
+accessed: 2026-12-24
+open: true
+note: "Sections 5.1 and 5.2 were read: where the constants of the data file come from, what the marks behind them mean, and how they were carried to an ionic strength of 0 and to 25 degrees."
+uses:
+  I2/09: "Where the constants of the file minteq.v4.dat come from in their turn."

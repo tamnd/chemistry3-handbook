@@ -1,0 +1,13 @@
+key: litke1999
+type: web
+authors:
+  - "David W. Litke"
+title: "Review of Phosphorus Control Measures in the United States and Their Effects on Water Quality"
+publisher: "U.S. Geological Survey, Water-Resources Investigations Report 99-4007"
+year: 1999
+url: "https://pubs.usgs.gov/wri/wri994007/pdf/wri99-4007.pdf"
+accessed: 2026-12-24
+open: true
+note: "Public domain in the United States. Phosphate in laundry powder, the bans, the treatment plants, and the fields."
+uses:
+  E2/08: "Laundry powder with phosphate, and where the phosphorus comes from."

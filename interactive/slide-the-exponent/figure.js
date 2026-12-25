@@ -47,7 +47,7 @@ chbFigure("slide-the-exponent", (function () {
       out.push(text("lab", 110, 126, name ? words[name] : "", "middle", MARK));
       out.push('<text class="lab" x="290" y="58" text-anchor="middle" ' + ink("fill", MARK) + '>10<tspan dy="-6">' + (v.step < 0 ? "\u2212" : "") + Math.abs(v.step) + '</tspan><tspan dy="6">\u00a0m</tspan></text>');
       if (t.num(0.5, 1).indexOf(",") > 0) digits = digits.replace(".", ",");
-      if (v.step === 4) digits = t.lang === "vi" ? "10.000" : "10,000";
+      if (v.step === 4) digits = t.lang === "vi" ? "10 000" : "10,000";
       out.push(text("lab", 290, 86, "= " + digits + " m"));
       out.push(line("axis", 14, LINE, 392, LINE));
       for (i = -10; i <= 4; i++) {

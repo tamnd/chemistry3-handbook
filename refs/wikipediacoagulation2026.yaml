@@ -1,0 +1,11 @@
+key: wikipediacoagulation2026
+type: web
+title: "Coagulation (water treatment)"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Coagulation_(water_treatment)
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/09: "How a salt of aluminium or iron brings small grains together."

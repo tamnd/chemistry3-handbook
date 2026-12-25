@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure i2-05-two-windows from figs/I2/i2-05-two-windows.py, function two_windows; fig:hue-windows -->
-<metadata id="m3-figure">{"name": "i2-05-two-windows", "source": "figs/I2/i2-05-two-windows.py", "function": "two_windows", "labels": ["fig:hue-windows"], "sha256": "931c13f1fec5294d2acd356d0fab9641d39e9373254b9ce80d47fb314df0c612", "kind": "spectrum", "alt": "Two measured spectra from 400 to 700 nm under one another. Ruby: hills with tops at 414 and 560 nm, a small gap at 480 nm, and from 620 nm on nearly nothing is taken; the light that is left is mostly red. Emerald: hills at 434 and 605 nm, a wide gap at 510 nm; the light that is left is mostly green. On the right two squares for each stone, thin and thick: pink and deep crimson for ruby, light green and deep green for emerald."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-two-windows", "source": "figs/I2/i2-05-two-windows.py", "function": "two_windows", "labels": ["fig:hue-windows"], "sha256": "fc9df98c84d47378acc9f6e396f27b81d13104f6e2ea70d45ccd6da3957572a1", "kind": "spectrum", "alt": "Two measured spectra from 400 to 700 nm under one another. Ruby: hills with tops at 414 and 560 nm, a small gap at 480 nm, and from 620 nm on nearly nothing is taken; the light that is left is mostly red. Emerald: hills at 434 and 605 nm, a wide gap at 510 nm; the light that is left is mostly green. On the right two squares for each stone, thin and thick: pink and deep crimson for ruby, light green and deep green for emerald."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

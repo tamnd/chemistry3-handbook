@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-08-empty-cloud-of-co from figs/I2/i2-08-empty-cloud-of-co.py, function empty_cloud_of_co; fig:mlo-empty-co -->
-<metadata id="m3-figure">{"name": "i2-08-empty-cloud-of-co", "source": "figs/I2/i2-08-empty-cloud-of-co.py", "function": "empty_cloud_of_co", "labels": ["fig:mlo-empty-co"], "sha256": "c985da1a29bf1f5e06a48a4b20b082b29af731008b398201ef126d0ad66ab922", "kind": "orbital", "alt": "Left: carbon monoxide with its empty cloud. It has a plus and a minus lobe at carbon, larger, and the other way round at oxygen, smaller. Two broken lines show the nodes: one along the bond and one between carbon and oxygen. Right: a metal with a clover leaf; its plus lobe and its minus lobe on the side of carbon meet the plus and the minus lobe at carbon. An arrow goes from the metal to the carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-empty-cloud-of-co", "source": "figs/I2/i2-08-empty-cloud-of-co.py", "function": "empty_cloud_of_co", "labels": ["fig:mlo-empty-co"], "sha256": "3845c078cef512a42e43c953ec3628252d4f42404395c2f5d0bde8f56d412947", "kind": "orbital", "alt": "Left: carbon monoxide with its empty cloud. It has a plus and a minus lobe at carbon, larger, and the other way round at oxygen, smaller. Two broken lines show the nodes: one along the bond and one between carbon and oxygen. Right: a metal with a clover leaf; its plus lobe and its minus lobe on the side of carbon meet the plus and the minus lobe at carbon. An arrow goes from the metal to the carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

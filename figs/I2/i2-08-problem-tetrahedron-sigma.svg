@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure i2-08-problem-tetrahedron-sigma from figs/I2/i2-08-problem-tetrahedron-sigma.py, function problem_tetrahedron_sigma; fig:mlo-problem-tetrahedron -->
-<metadata id="m3-figure">{"name": "i2-08-problem-tetrahedron-sigma", "source": "figs/I2/i2-08-problem-tetrahedron-sigma.py", "function": "problem_tetrahedron_sigma", "labels": ["fig:mlo-problem-tetrahedron"], "sha256": "e1dd2dc0d2c11cc92f3f23eb90543b386af0e8e064e8527441602ff7a31b666e", "kind": "drawing", "alt": "Left a cube with the metal in the middle and four ligands on every second corner. Right a table for one ligand on a corner: along the bond, zero for d z squared and d x squared minus y squared and one third for each of xy, xz, yz; beside the bond, two thirds for each of the first two and two ninths for each of the last three."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-problem-tetrahedron-sigma", "source": "figs/I2/i2-08-problem-tetrahedron-sigma.py", "function": "problem_tetrahedron_sigma", "labels": ["fig:mlo-problem-tetrahedron"], "sha256": "a1cdcfbf62fec55f8dd1c4fdfdd28f596bfb30abedf0d7ee12e6bdf5d461382f", "kind": "drawing", "alt": "Left a cube with the metal in the middle and four ligands on every second corner. Right a table for one ligand on a corner: along the bond, zero for d z squared and d x squared minus y squared and one third for each of xy, xz, yz; beside the bond, two thirds for each of the first two and two ninths for each of the last three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

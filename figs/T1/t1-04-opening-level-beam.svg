@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t1-04-opening-level-beam from figs/T1/t1-04-opening-level-beam.py, function way; fig:rxb-opening-level-beam -->
-<metadata id="m3-figure">{"name": "t1-04-opening-level-beam", "source": "figs/T1/t1-04-opening-level-beam.py", "function": "way", "labels": ["fig:rxb-opening-level-beam"], "sha256": "54fbe63b65aaf2f4dc5c76776c262da3ff12c1603359822b7ab56f39a310d89e", "kind": "drawing", "alt": "A beam that is level. On its left side stands one small block, the fuel, 1 tonne. On its right side stand five blocks of the same size: 2.7 tonnes of carbon dioxide and 2.2 tonnes of steam. Beside the small block there is an empty place with a dashed edge and a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-opening-level-beam", "source": "figs/T1/t1-04-opening-level-beam.py", "function": "way", "labels": ["fig:rxb-opening-level-beam"], "sha256": "ca180b3ccac6b1ba9fc70fd092ca026571307c5e635a6210f6f6d096ede74fa8", "kind": "drawing", "alt": "A beam that is level. On its left side stands one small block, the fuel, 1 tonne. On its right side stand five blocks of the same size: 2.7 tonnes of carbon dioxide and 2.2 tonnes of steam. Beside the small block there is an empty place with a dashed edge and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,25 +139,25 @@
 <use xlink:href="#glyph-0-1" x="325.354" y="127.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="236.068" y="85.445"/>
-<use xlink:href="#glyph-1-1" x="239.895" y="85.445"/>
-<use xlink:href="#glyph-1-4" x="243.981" y="85.445"/>
-<use xlink:href="#glyph-1-9" x="247.308" y="85.445"/>
+<use xlink:href="#glyph-1-8" x="236.068" y="81.375"/>
+<use xlink:href="#glyph-1-1" x="239.895" y="81.375"/>
+<use xlink:href="#glyph-1-4" x="243.981" y="81.375"/>
+<use xlink:href="#glyph-1-9" x="247.308" y="81.375"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="251.805" y="85.445"/>
-<use xlink:href="#glyph-1-0" x="256.312" y="85.445"/>
+<use xlink:href="#glyph-1-10" x="251.805" y="81.375"/>
+<use xlink:href="#glyph-1-0" x="256.312" y="81.375"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="235.254" y="96.244"/>
-<use xlink:href="#glyph-1-12" x="239.778" y="96.244"/>
-<use xlink:href="#glyph-1-10" x="242.202" y="96.244"/>
+<use xlink:href="#glyph-1-11" x="235.254" y="92.202"/>
+<use xlink:href="#glyph-1-12" x="239.778" y="92.202"/>
+<use xlink:href="#glyph-1-10" x="242.202" y="92.202"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="246.655" y="96.244"/>
-<use xlink:href="#glyph-1-12" x="251.036" y="96.244"/>
-<use xlink:href="#glyph-1-11" x="253.46" y="96.244"/>
-<use xlink:href="#glyph-1-14" x="257.984" y="96.244"/>
+<use xlink:href="#glyph-1-13" x="246.655" y="92.202"/>
+<use xlink:href="#glyph-1-12" x="251.036" y="92.202"/>
+<use xlink:href="#glyph-1-11" x="253.46" y="92.202"/>
+<use xlink:href="#glyph-1-14" x="257.984" y="92.202"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="308.162" y="97.601"/>

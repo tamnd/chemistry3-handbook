@@ -1,0 +1,15 @@
+key: lusk2011
+type: web
+authors:
+  - "Mary Lusk"
+  - "Gurpal S. Toor"
+  - "Tom Obreza"
+title: "Onsite Sewage Treatment and Disposal Systems: Phosphorus"
+publisher: "University of Florida, IFAS Extension, SL349"
+year: 2011
+url: "https://journals.flvc.org/edis/article/download/127184/126968"
+accessed: 2026-12-24
+open: true
+note: "Gives 2.7 g of phosphorus per person and day in the waste water of the United States, after a manual of the EPA of 2002."
+uses:
+  E2/08: "The phosphorus of one person in one day."
