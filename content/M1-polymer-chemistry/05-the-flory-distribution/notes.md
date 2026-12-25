@@ -13,7 +13,7 @@ Flory's paper of 1936 is about chains that grow in steps [@flory1936]. The same 
 ## Loose ends
 
 - *The town.* The town with 100,000 people is invented, and so are its numbers. They only show the size of the scatter.
-- *The gram of nylon.* The count for 37 units takes $p = 0.99$ as exact. If $p$ is 0.9901, the count changes by about 0.6 percent. So the law is much more exact than our knowledge of $p$. The part in a hundred million is the scatter by chance only.
+- *The gram of nylon.* The count for 37 units takes $p = 0.99$ as exact. If $p$ is 0.9901, the count is about 1.6 percent smaller. So the law is much more exact than our knowledge of $p$. The part in a hundred million is the scatter by chance only.
 - *Units of the same mass.* A nylon has two sorts of units, with different masses. We took the mean mass for both.
 - *Rings.* A chain can bite its own tail. The law does not count rings, and in a melt they are a small part. In a thin solution they are many.
 - *The first steps.* For two small molecules that join, the second end may react faster or slower than the first one. The shares of the shortest chains then differ from the law.

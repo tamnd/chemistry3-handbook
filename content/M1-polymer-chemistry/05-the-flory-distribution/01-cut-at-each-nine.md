@@ -17,7 +17,7 @@ Sixty random digits. A line stands after each 9. The numbers above are the lengt
 The first chain of @fig:flr-digits-cut-at-nine has 8 units, the second one 17 and the third one 7. Then come two short ones and one of a single unit. Go on like this for some rows, and you have a crowd of chains (@fig:flr-sample-of-forty-chains).
 
 ::: figure fig:flr-sample-of-forty-chains {fig=m1-05-sample-of-forty-chains width=1 interactive=chance-draws-lengths}
-The first forty chains of the same digits, in the order in which they come. Each bar is one chain. The dashed line is the mean that the rule promises, 10 units. Simulated.
+The first forty chains of the same digits, in the order in which they come. Each bar is one chain. The dashed line is the mean that the rule promises, 10 units. Simulated. The moving picture on the web draws chains of its own.
 :::
 
 Look at the picture for a moment. No bar has told the next one how long to be. There are bars of one unit beside a bar of 39. The mean of these forty chains is 9.25 units, and the rule for a long row of digits is 10.
