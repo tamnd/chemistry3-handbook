@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure o2-00-sheet-to-print from figs/O2/o2-00-sheet-to-print.py, function to_print; fig:o2-sheet-to-print -->
-<metadata id="m3-figure">{"name": "o2-00-sheet-to-print", "source": "figs/O2/o2-00-sheet-to-print.py", "function": "to_print", "labels": ["fig:o2-sheet-to-print"], "sha256": "d0e84004f04fc383d466db0b8a5c159287f5d0fad7fbf3625c41b113670207c5", "kind": "structure", "alt": "A sheet with 24 numbered places in three columns of eight. Each place has a start and a partner in its first line. In its second line stand an arrow, a line for the product and an empty yellow box for the word. Left are the places 1 to 8, from aldehyde and water to hydride and ketone; in the middle 9 to 16, from a carbon-metal reagent to amide and water; right 17 to 24, from a ketone to diester, base and enone."}</metadata>
+<metadata id="m3-figure">{"name": "o2-00-sheet-to-print", "source": "figs/O2/o2-00-sheet-to-print.py", "function": "to_print", "labels": ["fig:o2-sheet-to-print"], "sha256": "cb83c1d1d547424e5330bf058c2f8f9b039537c1269db87cde260bd7436bbd6b", "kind": "structure", "alt": "A sheet with 24 numbered places in three columns of eight. Each place has a start and a partner in its first line. In its second line stand an arrow, a line for the product and an empty yellow box for the word. Left are the places 1 to 8, from aldehyde and water to hydride and ketone; in the middle 9 to 16, from a carbon-metal reagent to amide and water; right 17 to 24, from a ketone to diester, base and enone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
