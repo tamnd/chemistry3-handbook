@@ -1,7 +1,7 @@
 ---
 title: Kí hiệu và dấu
 source: content/O2-organic-chemistry-ii/99-back/03-o2-symbols.md
-source_hash: a9a9c1e0
+source_hash: 0be81639
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bảng này ghi các đại lượng của sách cùng kí hiệu và đơn vị
 ## Một chữ cái, nhiều việc
 
 | Chữ cái | Các việc của nó | Ở đâu |
-| --- | ------------------------------------ | ------------ |
+| -------------------- | ------------------------------------ | -------------- |
 | α, β, bên cạnh một nguyên tử carbon | nguyên tử carbon thứ nhất và thứ hai tính từ C=O | từ Chương 6 |
 | α, β, trước tên một loại đường | hai dạng ở C1 | Chương 13 |
 | $\alpha$, $\beta$, trong một năng lượng | hai năng lượng của mô hình Hückel | Chương 9 |
@@ -30,7 +30,7 @@ Bảng này ghi các đại lượng của sách cùng kí hiệu và đơn vị
 ## Các mũi tên
 
 | Dấu | Ý nghĩa |
-| --- | ------------------------------------ |
+| ---------- | ------------------------------------ |
 | mũi tên cong | một cặp electron chuyển chỗ |
 | → | một phản ứng |
 | ⇌ | một phản ứng đi được cả hai chiều |
