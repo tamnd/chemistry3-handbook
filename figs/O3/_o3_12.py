@@ -93,6 +93,21 @@ def hold(string=None, n=360):
     return float(w[(d >= BALL) & (d <= BALL + REACH)].sum() / free)
 
 
+def fits(points, error=0.05, xs=(0.0, 0.1)):
+    """The band of straight lines that pass within the relative error of every point (q, k): the lowest and the highest value at each
+    place of xs. The corners of the room of all such lines come from pairs of its limits."""
+    limits = [(q, k * (1 + s * error)) for q, k in points for s in (-1, 1)]
+    good = []
+    for i, (q1, y1) in enumerate(limits):
+        for q2, y2 in limits[i + 1:]:
+            if q1 != q2:
+                b = (y2 - y1) / (q2 - q1)
+                a = y1 - b * q1
+                if all(abs(a + b * q - k) <= k * error * (1 + 1e-9) for q, k in points):
+                    good.append((a, b))
+    return [(min(a + b * x for a, b in good), max(a + b * x for a, b in good)) for x in xs], (min(b for _, b in good), max(b for _, b in good))
+
+
 STRINGS = (2.0, 5.0, 10.0, None)
 
 
@@ -112,7 +127,7 @@ def pocket():
     return rows("O3", "empty-lysozyme", "extract", "chain.csv"), rows("O3", "empty-lysozyme", "extract", "pocket.csv")
 
 
-__all__ = ["BALL", "BOX", "BUFFER", "HUDSON", "HUDSON_KW", "KW", "R", "STRINGS", "acids", "bend", "bronsted", "crowd", "factor", "hold", "hudson", "line", "lowest",
+__all__ = ["BALL", "BOX", "BUFFER", "HUDSON", "HUDSON_KW", "KW", "R", "STRINGS", "acids", "bend", "bronsted", "crowd", "factor", "fits", "hold", "hudson", "line", "lowest",
            "pocket", "roads", "rows", "shakes", "total"]
 
 if __name__ == "__main__":
