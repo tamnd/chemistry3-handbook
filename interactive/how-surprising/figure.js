@@ -8,7 +8,7 @@ chbFigure("how-surprising", (function () {
     view: "0 0 540 256",
     model: function (v) {
       var p = v.share / 100, few = 100 * (lot(p, 0) + lot(p, 1) + lot(p, 2));
-      return { mean: N * p, few: few, say: v.share === 6.5 ? "chem" : v.share === 13.5 ? "all" : few >= 50 ? "likely" : few >= 10 ? "often" : few >= 1 ? "seldom" : "no" };
+      return { mean: N * p, few: few, say: v.share === 6.5 ? "chem" : v.share === 13.5 ? "all" : few >= 50 ? "likely" : few >= 10 ? "often" : few >= 1 ? "seldom" : "hardly" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="256"/>'], p = v.share / 100, k, h;
