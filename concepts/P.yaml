@@ -1560,7 +1560,7 @@
     vi: thế tương tác cặp
   forms:
     en: [pair potentials]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [virial-coefficient]
 - id: configurational-integral
   term:
@@ -1568,7 +1568,7 @@
     vi: tích phân cấu hình
   forms:
     en: [configurational integrals]
-  home: P6/10-when-molecules-feel-each-other
+  home: P6/10-when-molecules-feel-each-other/02-a-bonus-for-near-places
   prerequisites: [partition-function, pair-potential]
 - id: pair-distribution-function
   term:
@@ -1725,7 +1725,7 @@
     vi: đường von-ampe vòng
   forms:
     en: [cyclic voltammograms]
-  home: P7/10-the-curve-with-two-peaks
+  home: P7/10-the-curve-with-two-peaks/01-an-axis-that-is-a-clock
   prerequisites: [nernst-equation, cottrell-equation]
 - id: electrochemical-impedance
   term:

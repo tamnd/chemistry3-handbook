@@ -1,0 +1,1 @@
+- Added: Chapter 7 of S2, "Rain in a Box", in Vietnamese, with the Vietnamese labels of 16 figures.

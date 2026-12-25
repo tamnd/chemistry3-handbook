@@ -1,0 +1,127 @@
+number,country_in_the_account,place_in_the_account,name_in_the_account
+1,Belgium,Brussels,Stas
+2,Belgium,Ghent,Donny
+3,Belgium,Ghent,A. Kekulé
+4,Germany,Berlin,Ad. Baeyer
+5,Germany,Berlin,G. Quinke
+6,Germany,Bonn,Landolt
+7,Germany,Breslau,Lothar Meyer
+8,Germany,Kassel,Guckelberger
+9,Germany,Klausthal,Streng
+10,Germany,Darmstadt,E. Winkler
+11,Germany,Erlangen,v. Gorup-Besanez
+12,Germany,Freiburg i.B.,v. Babo
+13,Germany,Freiburg i.B.,Schneyder
+14,Germany,Giessen,Boeckmann
+15,Germany,Giessen,H. Kopp
+16,Germany,Giessen,H. Will
+17,Germany,Göttingen,F. Beilstein
+18,Germany,Halle a.S.,W. Heintz
+19,Germany,Hanover,Heeren
+20,Germany,Heidelberg,Becker
+21,Germany,Heidelberg,O. Braun
+22,Germany,Heidelberg,R. Bunsen
+23,Germany,Heidelberg,L. Carius
+24,Germany,Heidelberg,E. Erlenmeyer
+25,Germany,Heidelberg,O. Mendius
+26,Germany,Heidelberg,Schiel
+27,Germany,Jena,Lehmann
+28,Germany,Jena,H. Ludwig
+29,Germany,Karlsruhe,A. Klemm
+30,Germany,Karlsruhe,R. Muller
+31,Germany,Karlsruhe,J. Nessler
+32,Germany,Karlsruhe,Petersen
+33,Germany,Karlsruhe,K. Seubert
+34,Germany,Karlsruhe,Weltzien
+35,Germany,Leipzig,O. L. Erdmann
+36,Germany,Leipzig,Hirzel
+37,Germany,Leipzig,Knop
+38,Germany,Leipzig,Kuhn
+39,Germany,Mannheim,Gundelach
+40,Germany,Mannheim,Schroeder
+41,Germany,Marburg a.L.,R. Schmidt
+42,Germany,Marburg a.L.,Zwenger
+43,Germany,Munich,Geiger
+44,Germany,Nuremberg,v. Bibra
+45,Germany,Offenbach,Grimm
+46,Germany,Rappenau,Finck
+47,Germany,Schönberg,R. Hoffmann
+48,Germany,Speyer,Keller
+49,Germany,Speyer,Mühlhaüser
+50,Germany,Stuttgart,v. Fehling
+51,Germany,Stuttgart,W. Hallwachs
+52,Germany,Tübingen,Finckh
+53,Germany,Tübingen,A. Naumann
+54,Germany,Tübingen,A. Strecker
+55,Germany,Wiesbaden,Kasselmann
+56,Germany,Wiesbaden,R. Fresenius
+57,Germany,Wiesbaden,C. Neubauer
+58,Germany,Würzburg,Scherer
+59,Germany,Würzburg,v. Schwarzenbach
+60,England,Dublin,Apjohn
+61,England,Edinburgh,Al. Crum Brown
+62,England,Edinburgh,Wanklyn
+63,England,Edinburgh,F. Guthrie
+64,England,Glasgow,Anderson
+65,England,London,B. J. Duppa
+66,England,London,G. C. Foster
+67,England,London,Gladstone
+68,England,London,Müller
+69,England,London,Noad
+70,England,London,A. Normandy
+71,England,London,Odling
+72,England,Manchester,Roscoë
+73,England,Oxford,Daubeny
+74,England,Oxford,G. Griffeth
+75,England,Oxford,F. Schickendantz
+76,England,Woolwich,Abel
+77,France,Montpellier,A. Béchamp
+78,France,Montpellier,A. Gautier
+79,France,Montpellier,C. G. Reichauer
+80,France,Mülhousen i.E.,Th. Schneider
+81,France,Nancy,J. Nicklès
+82,France,Paris,Boussingault
+83,France,Paris,Dumas
+84,France,Paris,C. Friedel
+85,France,Paris,L. Grandeau
+86,France,Paris,Le Canu
+87,France,Paris,Persoz
+88,France,Paris,Alf. Riche
+89,France,Paris,P. Thénard
+90,France,Paris,Verdét
+91,France,Paris,Wurtz
+92,France,Strasbourg i.E.,Jacquemin
+93,France,Strasbourg i.E.,Oppermann
+94,France,Strasbourg i.E.,F. Schlagdenhaussen
+95,France,Strasbourg i.E.,Schützenberger
+96,France,Tann,Ch. Kestner
+97,France,Tann,Scheurer-Kestner
+98,Italy,Genoa,Cannizzaro
+99,Italy,Pavia,Pavesi
+100,Mexico,,Posselt
+101,Austria,Innsbruck,Hlasiwetz
+102,Austria,Lemberg,Pebal
+103,Austria,Pesth,Th. Wertheim
+104,Austria,Vienna,V. v. Lang
+105,Austria,Vienna,A. Lieben
+106,Austria,Vienna,Folwarezny
+107,Austria,Vienna,F. Schneider
+108,Portugal,Coïmbra,Mide Carvalho
+109,Russia,Kharkov,Sawitsch
+110,Russia,St. Petersburg,Borodin
+111,Russia,St. Petersburg,Mendelyeev
+112,Russia,St. Petersburg,L. Schischkoff
+113,Russia,St. Petersburg,Zinin
+114,Russia,Warsaw,T. Lesinski
+115,Russia,Warsaw,J. Natanson
+116,Sweden,Harpenden,J. H. Gilbert
+117,Sweden,Lund,Berlin
+118,Sweden,Lund,C. W. Blomstrand
+119,Sweden,Stockholm,Bahr
+120,Switzerland,Bern,C. Brunner
+121,Switzerland,Bern,H. Schiff
+122,Switzerland,Geneva,C. Marignac
+123,Switzerland,Lausanne,Bischoff
+124,Switzerland,Reichenau bei Chur,A. v. Planta
+125,Switzerland,Zurich,J. Wislicenus
+126,Spain,Madrid,R. de Suna
