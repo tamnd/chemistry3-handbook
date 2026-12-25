@@ -1,0 +1,15 @@
+key: istvan2001
+type: article
+authors: [E. S. Istvan, J. Deisenhofer]
+title: "Structural mechanism for statin inhibition of HMG-CoA reductase"
+journal: Science
+volume: 292
+number: 5519
+year: 2001
+pages: "1160-1164"
+doi: 10.1126/science.1059344
+accessed: 2026-12-24
+open: false
+note: "We read the abstract and the structure file 1HWK. The statins lie on a part of the seat of the substrate."
+uses:
+  B1/09: "Where the statin lies."
