@@ -21,7 +21,7 @@ Ten digits, and the first one is wrong. The other number has two digits and is r
 
 Which box meets the dye?
 
-Only the cup does. The detector meets light, and it counts photons. It cannot say whether some are missing because of a dye, a scratch, a finger mark or a bubble. All knowledge about the *substance* sits in the choice of the wavelength and in the blank. This is why a good instrument with a bad blank gives a bad answer with great care.
+Only the cup does. The detector meets light, and it counts photons. It cannot say whether some are missing because of a dye, a scratch, a finger mark or a bubble. All knowledge about the *substance* sits in the choice of the wavelength and in the blank (@sec:ins-kitchen, @sec:ins-the-question). This is why a good instrument with a bad blank gives a bad answer with great care.
 :::
 
 ::: misconception mis:ins-zero-button (I pressed the button for zero, so the blank is done)
@@ -29,7 +29,7 @@ Only the cup does. The detector meets light, and it counts photons. It cannot sa
 
 What did you have in the instrument when you pressed the button?
 
-The button takes the reading of this moment and subtracts it from all that come after. If the cup had pure water in it, you have subtracted the water and the cup. If your sample has salt, then the salt is still in your number. And the zero belongs to the moment. When the lamp gets weaker in the next hour, the button does not know. Press it with the *right* blank, and read the blank again at the end.
+The button takes the reading of this moment and subtracts it from all that come after. If the cup had pure water in it, you have subtracted the water and the cup. If your sample has salt, then the salt is still in your number. And the zero belongs to the moment. When the lamp gets weaker in the next hour, the button does not know. Press it with the *right* blank (@sec:ins-into-a-blank), and read the blank again at the end.
 :::
 
 ::: misconception mis:ins-same-is-right (Ten equal readings prove that it is right)
@@ -37,5 +37,5 @@ The button takes the reading of this moment and subtracts it from all that come 
 
 Think of two ways in which this can happen without a good instrument.
 
-First, the steps are too coarse, and the converter cannot show that anything moves. Second, the detector is on its roof, as in @fig:ins-real-top with its 51 equal readings. In a third case the readings stand close together, and all of them are wrong by the same amount, because the blank is wrong. Repeats show how much an instrument *trembles*. They do not show where it *stands*.
+First, the steps are too coarse, and the converter cannot show that anything moves (@sec:ins-too-coarse). Second, the detector is on its roof, as in @fig:ins-real-top with its 51 equal readings. In a third case the readings stand close together, and all of them are wrong by the same amount, because the blank is wrong. Repeats show how much an instrument *trembles*. They do not show where it *stands*.
 :::

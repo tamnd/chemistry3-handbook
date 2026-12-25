@@ -75,7 +75,7 @@ The **dynamic range** of a detector goes from the smallest signal that it can te
 ::: example ex:ins-tens (Powers of ten)
 A converter has 65,536 steps. Suppose that one step is the smallest thing that you can see and all steps together are the roof. How many powers of ten is this?
 
-*Solution.* $\log_{10} \num{65536} = 4.8$. So the range has at most 4.8 powers of ten. With 1024 steps it is 3.0, and with the 256 values of a picture it is 2.4.
+*Solution.* $\log_{10} \qty{65536}{} = 4.8$. So the range has at most 4.8 powers of ten. With 1024 steps it is 3.0, and with the 256 values of a picture it is 2.4.
 
 *Check.* In a lake one metal can be a million times as frequent as another one. This is 6 powers of ten, and none of the three converters can hold both in one reading. One must dilute, or change the gain, or measure twice.
 :::

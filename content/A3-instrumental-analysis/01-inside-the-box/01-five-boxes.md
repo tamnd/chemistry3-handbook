@@ -14,11 +14,11 @@ Each instrument in this volume has these five parts. We give them names that fit
 The five boxes of an instrument, with the colour meter below them. The arrow is the way of the signal.
 :::
 
-- The **source** sends something out: light, a flame, a small current, a stream of gas.
-- The **sample** changes it. Here, and only here, the substance has a chance to say something.
-- The **selector** chooses what may go on: one colour, one mass, one moment in time.
-- The **detector** turns what arrives into electricity.
-- The **number** is made at the end, by a converter and a program.
+- The *source* sends something out: light, a flame, a small current, a stream of gas.
+- The *sample* changes it. Here, and only here, the substance has a chance to say something.
+- The *selector* chooses what may go on: one colour, one mass, one moment in time.
+- The *detector* turns what arrives into electricity.
+- The *number* is made at the end, by a converter and a program.
 
 What runs from box to box needs a name too, because it changes its nature on the way.
 

@@ -31,8 +31,8 @@ A weak lamp sends \qty{1.0}{\micro W} of light with \qty{500}{nm} on a photodiod
 
 *Solution.* First the photons. One of them has the energy
 $$ E = \frac{hc}{\lambda} = \frac{\qty{6.626e-34}{J.s} \times \qty{2.998e8}{m/s}}{\qty{500e-9}{m}} = \qty{3.97e-19}{J} . $$
-In each second \qty{1.0e-6}{J} arrive, so $N = \num{1.0e-6}/\num{3.97e-19} = \num{2.52e12}$. Then the current:
-$$ i = 0.7 \times \num{2.52e12}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
+In each second \qty{1.0e-6}{J} arrive, so $N = \qty{1.0e-6}{}/\qty{3.97e-19}{} = \qty{2.52e12}{}$. Then the current:
+$$ i = 0.7 \times \qty{2.52e12}{}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
 
 *Check.* It goes in one line as well. The energy of the photon in electronvolts is $1240/500 = 2.48$. One watt would give $1/2.48 = \qty{0.403}{A}$ if no photon were lost, and seven tenths of this are \qty{0.28}{A}. For a millionth of a watt it is \qty{0.28}{\micro A}.
 :::
@@ -70,8 +70,8 @@ A photomultiplier. One photon frees one electron at the first layer, and at each
 ::: example ex:ins-million-fold (A million for one)
 The light is \qty{1.0}{pW} at \qty{500}{nm}. The first layer of the tube frees an electron for 2 of 10 photons. Then come ten plates, and each of them makes four electrons of one. What is the current at the end?
 
-*Solution.* The number of photons is a millionth of that in @ex:ins-one-microwatt: \num{2.52e6} each second. The first layer frees $0.2 \times \num{2.52e6} = \num{5.0e5}$ electrons. The plates multiply by $4^{10} = \num{1.05e6}$. So
-$$ i = \num{5.0e5} \times \num{1.05e6} \times \qty{1.602e-19}{C} = \qty{8.5e-8}{A} . $$
+*Solution.* The number of photons is a millionth of that in @ex:ins-one-microwatt: \qty{2.52e6}{} each second. The first layer frees $0.2 \times \qty{2.52e6}{} = \qty{5.0e5}{}$ electrons. The plates multiply by $4^{10} = \qty{1.05e6}{}$. So
+$$ i = \qty{5.0e5}{} \times \qty{1.05e6}{} \times \qty{1.602e-19}{C} = \qty{8.5e-8}{A} . $$
 This is \qty{85}{nA}, and any simple meter can read it. A diode with $q = 0.7$ would have given \qty{0.00028}{nA}.
 
 *Check.* The tube catches *fewer* photons than the diode, 2 of 10 and not 7. It wins all the same, because it multiplies before any wire or chip has added its own trouble.
@@ -89,7 +89,7 @@ It does not show zero (@fig:ins-dark). In a crystal the warmth of the room lifts
 The reading of a detector for five minutes with the shutter shut, then two minutes with a faint light. A model. The whole step is the light; what lies under it belongs to the box.
 :::
 
-You see two things in the picture. There is a *height*, which you can subtract. And there is a *tremble* that you cannot subtract, because you do not know which way it will go in the next second. The height is a matter for @sec:if-it-were-not-there. The tremble has a chapter of its own, the next one.
+You see two things in the picture. There is a *height*, which you can subtract. And there is a *tremble* that you cannot subtract, because you do not know which way it will go in the next second. The height is a matter for @sec:ins-empty-readings. The tremble has a chapter of its own, the next one.
 
 ::: check chk:from-light-to-a-current
 1. In @fig:ins-check-current one lamp shines on a diode. A grey glass that lets through half of the light comes between them. The dark current is \qty{2}{nA}, and the reading before was \qty{42}{nA}. What does the meter show now?

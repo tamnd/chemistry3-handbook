@@ -10,7 +10,7 @@ One bottle and two machines. The bottle, the machines and their numbers are a mo
 
 *Which number knows more about the dye?* Most people point at the first one, because it has four digits. Before you do so, ask each machine one more question. What would it say if the bottle held nothing but water?
 
-Neither laboratory has asked. So far we have two numbers and no answer, and you will have the answer at the end of @sec:if-it-were-not-there. On the way you open the box. A number on a screen looks like a property of the water, as if somebody had read it off the bottle. In fact it is made, in steps, one after the other. Light becomes a current, the current becomes a voltage, and the voltage becomes a row of digits. Each step can lose a part of the message, can add something of its own, and can bend it. When you know the steps, you know what the digits are worth.
+Neither laboratory has asked. So far we have two numbers and no answer, and you will have the answer at the end of @sec:ins-into-a-blank. On the way you open the box. A number on a screen looks like a property of the water, as if somebody had read it off the bottle. In fact it is made, in steps, one after the other. Light becomes a current, the current becomes a voltage, and the voltage becomes a row of digits. Each step can lose a part of the message, can add something of its own, and can bend it. When you know the steps, you know what the digits are worth.
 
 You carry a good example in your pocket. Suppose that one half of a sheet of paper gets twice as much light as the other half. A phone takes a picture of it, and a program reads the picture. The bright half has the number 255 and the dark half has 188. Twice the light, and not twice the number! Something in the box has bent it, and it did this on purpose.
 
@@ -37,8 +37,8 @@ After this chapter you can:
 4. A current of one ampere flows for one second. How much charge has gone by?
 5. A calibration line has the slope 0.040 for each mg/L. What does the slope tell you?
 
-In question 1 it is the one with \qty{500}{nm}: the energy of a photon is $hc/\lambda$ (@law:lin-photon). In question 2 it is 1.00, because $A = -\log_{10} 0.1$ (@def:bee-transmittance). In question 3 everything is in it that the sample has, except the substance you look for (@def:tru-blank). In question 4 it is one coulomb, by the definition of the ampere. In question 5 it tells by how much the reading grows when the concentration grows by \qty{1}{mg/L} (@sec:cal-five-and-blank). If question 2 was hard, read @sec:bee-blank again before you go to @sec:if-it-were-not-there.
+In question 1 it is the one with \qty{500}{nm}: the energy of a photon is $hc/\lambda$ (@law:lin-photon). In question 2 it is 1.00, because $A = -\log_{10} 0.1$ (@def:bee-transmittance). In question 3 everything is in it that the sample has, except the substance you look for (@def:tru-blank). In question 4 it is one coulomb, by the definition of the ampere. In question 5 it tells by how much the reading grows when the concentration grows by \qty{1}{mg/L} (@sec:cal-five-and-blank). If question 2 was hard, read @sec:bee-blank again before you go to @sec:ins-the-question.
 
 ## Predict
 
-In the file of a picture one patch has the value 200 and another patch has 100. The two patches got light from the same window. How much more light came from the first patch? Exactly twice as much, less than twice as much, or more than four times as much? Write down your guess. @sec:is-twice-as-much-twice-the-number has the answer.
+In the file of a picture one patch has the value 200 and another patch has 100. The two patches got light from the same window. How much more light came from the first patch? Exactly twice as much, less than twice as much, or more than four times as much? Write down your guess. @sec:ins-phone-bends has the answer.

@@ -60,9 +60,9 @@ title: Solutions
 :::
 
 ::: solution exr:ins-photons-violet
-*(a)* One photon has $hc/\lambda = \qty{4.97e-19}{J}$, so $N = \num{1.0e-6}/\num{4.97e-19} = \num{2.01e12}$ each second.
+*(a)* One photon has $hc/\lambda = \qty{4.97e-19}{J}$, so $N = \qty{1.0e-6}{}/\qty{4.97e-19}{} = \qty{2.01e12}{}$ each second.
 
-*(b)* $i = 0.50 \times \num{2.01e12} \times \num{1.602e-19} = \qty{1.6e-7}{A}$.
+*(b)* $i = 0.50 \times \qty{2.01e12}{} \times \qty{1.602e-19}{} = \qty{1.6e-7}{A}$.
 
 *(c)* The number of photons grows by $700/400 = 1.75$, and so does the current: \qty{0.28}{\micro A}.
 
@@ -184,7 +184,7 @@ The instrument of @exr:ins-unknown-box with the names of its boxes.
 :::
 
 ::: solution exr:ins-six-digits
-*(a)* $2^{24} = \num{16777216}$, more than 7 powers of ten.
+*(a)* $2^{24} = \qty{16777216}{}$, more than 7 powers of ten.
 
 *(b)* The mean is 0.41222 and the standard deviation is 0.0019. The second digit is safe, the third trembles by 2. One writes 0.412 with the standard deviation 0.002. The last three digits on the screen are only steps.
 
@@ -222,9 +222,9 @@ Go in three steps: lumens on the page, watts from the page, share into the eye. 
 ::: solution exr:ins-photons-in-the-eye
 *(a)* The page has \qty{0.062}{m^2} and gets $500 \times 0.062 = 31$ lumens. It gives back 25 of them, and $25/300 = \qty{0.083}{W}$.
 
-*(b)* The hole has the area $\pi (\qty{2e-3}{m})^2 = \qty{1.26e-5}{m^2}$. The share is $\num{1.26e-5}/(\pi \times 0.40^2) = \num{2.5e-5}$.
+*(b)* The hole has the area $\pi (\qty{2e-3}{m})^2 = \qty{1.26e-5}{m^2}$. The share is $\qty{1.26e-5}{}/(\pi \times 0.40^2) = \qty{2.5e-5}{}$.
 
-*(c)* $0.083 \times \num{2.5e-5} = \qty{2.1e-6}{W}$. A photon with \qty{550}{nm} has \qty{3.6e-19}{J}, so there are about \num{5.8e12} each second.
+*(c)* $0.083 \times \qty{2.5e-5}{} = \qty{2.1e-6}{W}$. A photon with \qty{550}{nm} has \qty{3.6e-19}{J}, so there are about \qty{5.8e12}{} each second.
 
 *(d)* This is two of our microwatts. So reading is no work for a detector of weak light, and there is much to spare. In a room with a thousandth of the light one still gets thousands of millions of photons each second, and one still finds the door. The number 300 lumens for each watt is an upper value for white light. With a real lamp each watt of light gives less, so there are more photons. A factor of 3 does not matter here.
 :::

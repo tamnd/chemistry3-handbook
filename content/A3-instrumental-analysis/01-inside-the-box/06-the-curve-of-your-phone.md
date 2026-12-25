@@ -21,7 +21,7 @@ Take a field of paper with black and white stripes. When half of its width is wh
 - **The phone** lies on its battery, without a cable, on something firm that cannot tip. Keep the floor between phone and card free, so that nobody trips.
 - **Paper burns:** no candle, no heater and no hot lamp is near the card.
 - **Safety glasses:** nobody needs them here, because nothing splashes and nothing flies.
-- **Afterwards:** the card goes into the paper recycling or into your notebook. The books and the phone go back to their places. You keep the pictures or delete them. No step asks you to send them to anybody.
+- **Afterwards:** the card goes into the waste bin for paper or into your notebook. The books and the phone go back to their places. You keep the pictures or delete them. No step asks you to send them to anybody.
 
 :::
 
@@ -33,7 +33,7 @@ The card. In each field the stripes repeat every four millimetres, and the numbe
 
 1. **Check the card with the ruler.** In the field 1/2 eight black stripes and eight white ones fill 32 millimetres. If your printer has changed the size, the shares are still right as long as all stripes got wider together. Look at the field 1/8. If the ink has run together there, leave this field out.
 2. **Set up the card.** Lean it upright on books on a table, so that the light from the window falls on it from the side. All of it should look equally bright.
-3. **Set up the phone** about one and a half metres away, on a pile of books, as high as the card. No zoom, no flash, no filter, no night mode.
+3. **Set up the phone.** Put it about one and a half metres away, on a pile of books, as high as the card. No zoom, no flash, no filter, no night mode.
 4. **Make it blurred, on purpose.** Hold the second sheet of paper about 30 centimetres before the camera. Let the phone focus on it and hold the focus there; on many phones a long press on the screen does it. Then take the sheet away. The card must look like eight even grey fields.
 5. **Take three pictures.** Then turn the card upside down and take three more.
 6. **Look at a picture as large as you can.** Do you still see stripes? Then hold the focus on something nearer, 20 centimetres, and start again at step 4. Is the value of the white field 250 or more? Then make the picture darker with the slider for the exposure, and start again.
