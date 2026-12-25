@@ -16,7 +16,7 @@ def scale(c):
         c.text((at(v), y + 0.28), f"${v:.2f}$", pos="above", gap=5)
     say(c, at(1 / 1.42) - 0.3, 3.0, "end of the model", "mutedtext", "right")
     say(c, at(1.42) + 0.3, 3.0, "end of the model", "mutedtext", "left")
-    where = {"C4": (-1.15, 3.35), "C5": (-0.55, 4.05), "C6": (0.1, 4.6), "C3": (0.75, 4.05), "C2": (1.35, 3.35), "C1": (0, 4.05)}
+    where = {"C4": (-1.15, 3.35), "C5": (-0.55, 4.05), "C6": (0.1, 4.6), "C3": (0.75, 4.05), "C2": (1.1, 3.35), "C1": (0, 4.05)}
     for n, v in SUGAR:
         dx, h = where[n]
         x = at(v)

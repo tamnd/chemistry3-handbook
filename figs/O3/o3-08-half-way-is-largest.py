@@ -23,8 +23,10 @@ def half_way(c):
               xl=[r"\text{still old}", r"\text{half way}", r"\text{nearly new}"])
     curve(c, f, rule, 0, 1)
     c.segment(tuple(f(0, 2.4)), tuple(f(1, 2.4)), color=GREY, width=0.9, dash="dashed")
-    dot(c, f, HIT, 2.4, "early: 2.4", "above left" if HIT > 0.3 else "below right", "accent")
-    dot(c, f, 1 - HIT, 2.4, "late: 2.4", "below left", "accent")
+    dot(c, f, HIT, 2.4, "", "right", "accent")
+    say(c, f(HIT, 0)[0] + 0.5, f(0, 2.4)[1] + 0.27, "early: 2.4", pos="right")
+    dot(c, f, 1 - HIT, 2.4, "", "left", "accent")
+    say(c, f(1 - HIT, 0)[0] - 0.5, f(0, 2.4)[1] + 0.27, "late: 2.4", pos="left")
     dot(c, f, 0.5, rule(0.5), "6.9", "above", "accent")
     model(c, 10.8, 7.35)
     for x, h in ((0.08, 0.28), (0.5, 0.5), (0.92, 0.72)):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.5pt" viewBox="0 0 378.1 194.5">
 <!-- figure o3-08-hidden-behind-a-step from figs/O3/o3-08-hidden-behind-a-step.py, function hidden; fig:kie-hidden -->
-<metadata id="m3-figure">{"name": "o3-08-hidden-behind-a-step", "source": "figs/O3/o3-08-hidden-behind-a-step.py", "function": "hidden", "labels": ["fig:kie-hidden"], "sha256": "446e863fce4a125d8375488927edd6ca30a22ad7aae55d279713342a26117fe6", "kind": "energy-profile", "alt": "A way with two passes. The first pass is high, and the gap between the floors of H and D is the same there as at the start. The second pass is lower, and the gap is gone there. H and D climb equally far to the highest pass."}</metadata>
+<metadata id="m3-figure">{"name": "o3-08-hidden-behind-a-step", "source": "figs/O3/o3-08-hidden-behind-a-step.py", "function": "hidden", "labels": ["fig:kie-hidden"], "sha256": "c387240ae622bb6e4224a9f184500f69ea434dc46479a4a979c36f5ed98f60c0", "kind": "energy-profile", "alt": "A way with two passes. The first pass is high, and the gap between the floors of H and D is the same there as at the start. The second pass is lower, and the gap is gone there. H and D climb equally far to the highest pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,22 +97,16 @@
 <path fill="#86198f" stroke-width="0.825" stroke="#86198f" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.84 L 2.15 0 L 1.37 -0.84 Z M 3.67 0 " transform="matrix(0, 0.997, 0.997, 0, 53.737, 136.555)"/>
 <path fill="#86198f" stroke-width="0.825" stroke="#86198f" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.84 L 2.14 0 L 1.37 -0.84 Z M 3.68 0 " transform="matrix(0, -0.997, -0.997, 0, 53.737, 43.565)"/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="71.203" y="130.803"/>
+<use xlink:href="#glyph-0-0" x="15.887" y="130.803"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-1" x="71.203" y="144.318"/>
+<use xlink:href="#glyph-0-1" x="16.146" y="144.318"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-0" x="149.974" y="28.026"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-0-1" x="149.974" y="41.57"/>
-</g>
-<g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="221.819" y="103.745"/>
-</g>
-<g fill="#86198f">
-<use xlink:href="#glyph-0-1" x="221.819" y="117.26"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="289.536" y="71.266"/>

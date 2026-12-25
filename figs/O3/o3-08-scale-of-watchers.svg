@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o3-08-scale-of-watchers from figs/O3/o3-08-scale-of-watchers.py, function scale; fig:kie-scale -->
-<metadata id="m3-figure">{"name": "o3-08-scale-of-watchers", "source": "figs/O3/o3-08-scale-of-watchers.py", "function": "scale", "labels": ["fig:kie-scale"], "sha256": "363ad49b6ee42c60ffe779d1ad5856fc18eddc32c233400ccf7b141cdfa03e74", "kind": "graph", "alt": "A line of factors from 0.7 to 1.4. Usual range for a carbon atom that closes: 0.8 to 0.9. For one that opens: 1.1 to 1.2. C1 of glucose stands at 1.119, in the second range. C2, C3, C4, C5 and C6 crowd near 1. Open points at 0.70 and 1.42 are the ends of the model."}</metadata>
+<metadata id="m3-figure">{"name": "o3-08-scale-of-watchers", "source": "figs/O3/o3-08-scale-of-watchers.py", "function": "scale", "labels": ["fig:kie-scale"], "sha256": "ef27c15e1814e0e05d9e04bd9bda798193a90d16384ff4909d8b994d21502e36", "kind": "graph", "alt": "A line of factors from 0.7 to 1.4. Usual range for a carbon atom that closes: 0.8 to 0.9. For one that opens: 1.1 to 1.2. C1 of glucose stands at 1.119, in the second range. C2, C3, C4, C5 and C6 crowd near 1. Open points at 0.70 and 1.42 are the ends of the model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,7 +117,7 @@
 <path fill="#ffffff" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 352.1 -87.93 C 352.1 -86.6 350.98 -85.52 349.6 -85.52 C 348.22 -85.52 347.11 -86.6 347.11 -87.93 C 347.11 -89.26 348.22 -90.34 349.6 -90.34 C 350.98 -90.34 352.1 -89.26 352.1 -87.93 Z M 352.1 -87.93 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 243.27 -87.93 L 243.27 -32.77 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
 <path fill="#86198f" stroke-width="0.797" stroke="#86198f" stroke-miterlimit="10" d="M 245.77 -87.93 C 245.77 -86.6 244.65 -85.52 243.27 -85.52 C 241.89 -85.52 240.78 -86.6 240.78 -87.93 C 240.78 -89.26 241.89 -90.34 243.27 -90.34 C 244.65 -90.34 245.77 -89.26 245.77 -87.93 Z M 245.77 -87.93 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
-<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 200.61 -87.93 L 238.03 -51.42 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 200.61 -87.93 L 231.08 -51.42 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
 <path fill="#86198f" stroke-width="0.797" stroke="#86198f" stroke-miterlimit="10" d="M 203.1 -87.93 C 203.1 -86.6 201.99 -85.52 200.61 -85.52 C 199.23 -85.52 198.12 -86.6 198.12 -87.93 C 198.12 -89.26 199.23 -90.34 200.61 -90.34 C 201.99 -90.34 203.1 -89.26 203.1 -87.93 Z M 203.1 -87.93 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 197.1 -87.93 L 217.87 -32.77 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
 <path fill="#86198f" stroke-width="0.797" stroke="#86198f" stroke-miterlimit="10" d="M 199.59 -87.93 C 199.59 -86.6 198.47 -85.52 197.1 -85.52 C 195.72 -85.52 194.6 -86.6 194.6 -87.93 C 194.6 -89.26 195.72 -90.34 197.1 -90.34 C 198.47 -90.34 199.59 -89.26 199.59 -87.93 Z M 199.59 -87.93 " transform="matrix(0.996, 0, 0, -0.996, -1.48, 2.547)"/>
@@ -254,8 +254,8 @@
 <use xlink:href="#glyph-1-14" x="252.579" y="32.066"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="230.691" y="50.649"/>
-<use xlink:href="#glyph-1-16" x="236.461" y="50.649"/>
+<use xlink:href="#glyph-1-15" x="223.772" y="50.649"/>
+<use xlink:href="#glyph-1-16" x="229.542" y="50.649"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-15" x="210.612" y="32.066"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure o3-08-normal-and-inverse from figs/O3/o3-08-normal-and-inverse.py, function normal_inverse; fig:kie-normal-inverse -->
-<metadata id="m3-figure">{"name": "o3-08-normal-and-inverse", "source": "figs/O3/o3-08-normal-and-inverse.py", "function": "normal_inverse", "labels": ["fig:kie-normal-inverse"], "sha256": "4005ec35e65bc3a7f20e45563bf4d098d9a43729de9bfc83f4a0b34432941a47", "kind": "energy-profile", "alt": "Two ways up to a pass. On the left the gap between the floors of H and D is large at the start and small on the pass, so H has the shorter climb. On the right the gap is small at the start and large on the pass, so D has the shorter climb."}</metadata>
+<metadata id="m3-figure">{"name": "o3-08-normal-and-inverse", "source": "figs/O3/o3-08-normal-and-inverse.py", "function": "normal_inverse", "labels": ["fig:kie-normal-inverse"], "sha256": "f97579e63b653972e224e6bd9a252e8469f0510aec43536d97f75d735c6d6c3b", "kind": "energy-profile", "alt": "Two ways up to a pass. On the left the gap between the floors of H and D is large at the start and small on the pass, so H has the shorter climb. On the right the gap is small at the start and large on the pass, so D has the shorter climb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,10 +133,10 @@
 <use xlink:href="#glyph-0-6" x="136.961" y="15.008"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-13" x="68.789" y="123.513"/>
+<use xlink:href="#glyph-0-13" x="18.714" y="123.513"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-14" x="68.789" y="150.479"/>
+<use xlink:href="#glyph-0-14" x="18.973" y="150.479"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-13" x="154.318" y="68.253"/>
@@ -194,10 +194,10 @@
 <use xlink:href="#glyph-0-6" x="321.001" y="15.008"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-13" x="255.067" y="138.365"/>
+<use xlink:href="#glyph-0-13" x="204.992" y="138.365"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-14" x="255.067" y="150.479"/>
+<use xlink:href="#glyph-0-14" x="205.251" y="150.479"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-13" x="340.624" y="53.429"/>
