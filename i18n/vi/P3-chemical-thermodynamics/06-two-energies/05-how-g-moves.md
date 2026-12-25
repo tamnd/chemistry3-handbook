@@ -1,7 +1,7 @@
 ---
 title: G thay đổi thế nào
 source: content/P3-chemical-thermodynamics/06-two-energies/05-how-g-moves.md
-source_hash: e4064fe6
+source_hash: 8bd6a12f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -63,12 +63,16 @@ Hãy nén nước đá và nước lỏng ở −1 °C. Dưới 1 bar, nước �
 
 Còn một độ dốc nữa, và nó được dùng nhiều hơn cả. Người ta thường đo một phản ứng ở vài nhiệt độ, mỗi lần được một $\Delta G$. Nhiệt của phản ứng có nằm khuất trong đó không?
 
-::: derivation der:gib-gibbs-helmholtz (Một lượng nhiệt không cần nhiệt lượng kế) {lean="none: quy tắc đạo hàm của một thương"}
+::: derivation der:gib-gibbs-helmholtz (Một lượng nhiệt không cần nhiệt lượng kế)
 Chia $G$ cho $T$ và hỏi độ dốc theo $T$ khi áp suất không đổi:
 $$ \frac{\partial}{\partial T}\left(\frac{G}{T}\right)_p = \frac1T\left(\frac{\partial G}{\partial T}\right)_p - \frac{G}{T^2} = -\frac{S}{T} - \frac{G}{T^2} = -\frac{TS + G}{T^2} = -\frac{H}{T^2}. $$
 Một bước nhỏ của $1/T$ là $-\mathrm{d}T/T^2$. Vậy dấu trừ và $T^2$ biến mất khi ta lấy $1/T$ làm trục:
 $$ \left(\frac{\partial (G/T)}{\partial (1/T)}\right)_p = H. $$ {#eq:gib-gibbs-helmholtz}
 Công thức đúng với mỗi chất, nên cũng đúng với một hiệu: độ dốc của $\Delta G/T$ theo $1/T$ là $\Delta H$.
+:::
+
+::: lean der:gib-gibbs-helmholtz
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra cả hai dạng, độ dốc của $G/T$ theo $T$ và độ dốc theo $1/T$, ở áp suất không đổi và với mọi nhiệt độ lớn hơn không. Có hai điều được đưa vào: độ dốc của $G$ theo $T$ là $-S$, và $H = G + TS$.
 :::
 
 Đó là phương trình Gibbs-Helmholtz. Hãy thử nó với nước đang bay hơi. Nước đứng cân bằng cạnh hơi của nó khi cả hai có cùng một $G$. Khi ấy $\Delta G^\circ$ của hơi ở 1 bar chỉ là đoạn leo từ áp suất hơi $p$ lên đến 1 bar, $\Delta G^\circ = RT\ln(\qty{1}{bar}/p)$. Vậy một cái áp kế đo được $\Delta G^\circ/T$.
