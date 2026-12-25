@@ -1,0 +1,30 @@
+code: B2
+title: Metabolism and Bioenergetics
+description: >-
+  You eat about ten megajoules of chemical energy in a day, and your temperature hardly changes. Where does it go? In this volume you follow the electrons of a spoon of sugar from one reaction to the next, as far as oxygen. At each step you keep four books: carbon atoms, electrons, protons and Gibbs energy. First come the books, then the names. One map grows from chapter to chapter, and on it you find sugar, fat, protein, the leaf and the breath. You learn why yeast makes bread rise, why the energy of ATP is not "in" a bond, and how a ring with eight teeth sets the price of an ATP. In the end you count the ATP of one glucose yourself. You find about 30, and you can say why old books have 38.
+slug: metabolism-and-bioenergetics
+level: undergraduate
+year: 3
+budget: 440                      # the plan expects 586; two chapters are built and counted first (docs/plan/volumes/B2.md, Section 2.3)
+prerequisites: [B1, P3]
+math3: []
+phys3: []
+cas: [7, 13]
+units: SI
+lean_lib: B2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-a-calorie-on-the-table
+  - 02-free-energy-in-a-cell
+  - 03-atp
+  - 04-electron-carriers
+  - 05-glycolysis
+  - 06-fermentation
+  - 07-the-citric-acid-cycle
+  - 08-fats-and-ketones
+  - 09-nitrogen
+  - 10-the-respiratory-chain
+  - 11-mitchell-and-the-turning-enzyme
+  - 12-photosynthesis
+  - 13-traffic-lights
+  - 14-the-whole-body
