@@ -14,11 +14,11 @@ chbFigure("report-in-five-fields", (function () {
     },
     vi: {
       page: "Báo cáo", name: "không cần ghi tên ai", closed: "Bạn sẽ viết gì ở đây?",
-      heads: [["Chuyện đã xảy ra"], ["Chuyện đã có thể", "xảy ra"], ["Vì sao trước đó", "trông bình thường"], ["Điều được sửa"], ["Báo cho ai"]],
+      heads: [["Chuyện gì", "đã xảy ra"], ["Chuyện gì đã", "có thể xảy ra"], ["Vì sao trước đó", "trông bình thường"], ["Sửa điều gì"], ["Báo cho ai"]],
       lines: [["Thứ Ba, 15 giờ, phòng 12. Một chai acetone đầy", "rơi khỏi mép bàn. Không ai bị thương."],
-        ["Cách đó hai mét có một bếp điện đang bật.", "Hơi acetone đã có thể bắt lửa."],
+        ["Cách đó hai mét có một bếp đun đang bật.", "Hơi acetone đã có thể bén lửa."],
         ["Chai đứng ở mép bàn vì kệ đầy hộp rỗng.", "Tuần trước đã có người đỡ kịp một chai."],
-        ["Trước thứ Sáu, các hộp được chuyển xuống kho.", "Thứ Hai có người kiểm tra lại."],
+        ["Chậm nhất thứ Sáu, chuyển các hộp xuống kho.", "Thứ Hai có người kiểm tra lại."],
         ["Cả nhóm, các phòng bên cạnh,", "phòng an toàn."]],
     },
   };
