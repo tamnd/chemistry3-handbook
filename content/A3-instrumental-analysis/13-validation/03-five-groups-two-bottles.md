@@ -75,7 +75,9 @@ This is worth a second look. The best guess for the scatter between groups is 2.
 ::: example ex:vad-same-or-not (Two drinks or one?)
 The mean of the five differences is 0.1 mg/L, and they scatter by 3.1 mg/L. So the uncertainty of the mean is $3.13/\sqrt 5 = 1.4$ mg/L. A gap of 0.1 with an uncertainty of 1.4 is no gap that anybody can see. You did this test in @lab:glw-five-groups, and there group 2 decided much.
 
-Look at group 2 in the new chart. It lies 5.4 mg/L from the mean difference, 1.7 times the standard deviation. In a set of five this is not rare. So the chart gives no right to throw it out.
+Look at group 2 in the new chart. It lies 5.4 mg/L from the mean difference, 1.72 times the standard deviation. In a set of five no dot can lie farther than 1.79 times, because a far dot stretches the standard deviation itself. By luck the farthest dot gets to 1.72 only about once in 25 sets. So group 2 *is* strange.
+
+May you throw it out? No. Nobody knows of a slip, and we chose this dot after we had seen it, because it is the farthest. In five dots there is always a farthest one. What hangs on it you see in @lab:vad-five-groups.
 :::
 
 ## How far do laboratories differ? {#sec:vad-how-far}
@@ -87,7 +89,7 @@ F3 has a rule of thumb (@mod:man-horwitz). William Horwitz looked at trials in w
 $$ \frac{s_R}{\text{mean}} = 2^{\,1 - 0.5 \log_{10} C}\ \text{percent} . $$ {#eq:vad-horwitz}
 
 ::: figure fig:vad-horn {fig=a3-13-rule-of-the-horn width=1}
-The rule of thumb, drawn to both sides of the true value, so that it looks like a horn. The green dot shows how far one group scatters for the tonic water.
+The rule of thumb, drawn to both sides of the mean of all laboratories, so that it looks like a horn. The green dot shows how far one group scatters for the tonic water.
 :::
 
 ::: example ex:vad-rule-of-thumb (Students and laboratories)

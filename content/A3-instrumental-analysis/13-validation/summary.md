@@ -5,7 +5,7 @@ title: Summary
 Is the method good? The question has no answer until somebody says what the number is for. Then it has a list of answers, and each of them needs its own test. @fig:vad-summary shows which test finds which fault.
 
 ::: figure fig:vad-summary {fig=a3-13-summary-tests width=1}
-Four faults and five tests. A filled dot: the test finds the fault. An empty ring: the test cannot see it.
+Four faults and five tests. A filled dot: the test can find the fault. An empty ring: it is not made for this fault.
 :::
 
 - *Demands come first.* A demand has a number, a sample and a condition, and one can fail it (@sec:vad-words).

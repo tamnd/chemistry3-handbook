@@ -135,7 +135,7 @@ def horn(c):
     p.points(x, [-v for v in y], DISTURB, 1.6)
     p.level(0, color=GREY)
     p.axes((), range(-40, 41, 20), "", "")
-    words(c, 1.8, 6.85, "from the true value, percent", pos="right")
+    words(c, 1.8, 6.85, "from the mean of all, percent", pos="right")
     for v, s in ((1, "10 percent"), (3, "1 g/kg"), (6, "1 mg/kg"), (9, r"1 µg/kg")):
         c.segment((p.u(v), 1.21), (p.u(v), 1.3), color=INK, width=0.6)
         words(c, p.u(v), 0.95, s, size="footnotesize")

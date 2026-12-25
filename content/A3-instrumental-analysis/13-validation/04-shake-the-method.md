@@ -52,6 +52,8 @@ The model results are 99.1, 96.3, 97.4, 100.3, 96.0, 99.9, 101.2 and 97.4 mg/L.
 *The warmth, row B.* It is usual in the runs 1, 2, 5 and 6. The sums are 391.3 and 396.3, and $E = -1.25$ mg/L.
 
 *Which one counts?* A run scatters by 2 mg/L, so an effect scatters by $2/\sqrt2 = 1.4$ mg/L. We take twice this as the border, 2.8 mg/L. The filter is above it. The warmth is not, and neither are the other five (@fig:vad-which-count).
+
+*Is the filter proven?* Not yet. With seven effects mere luck passes such a border in 28 of 100 plans in which nothing matters. You know this from the four numbers of the morning (@ex:vad-false-alarm). The filter is a good reason to look again.
 :::
 
 ::: figure fig:vad-four {fig=a3-13-four-against-four interactive=shake-seven-things width=1}

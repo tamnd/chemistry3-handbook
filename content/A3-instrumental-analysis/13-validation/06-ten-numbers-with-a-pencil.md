@@ -20,7 +20,7 @@ You need squared paper, a ruler and a calculator. The numbers are in the folder 
 3. **Look before you compute.** Which dots lie along the slanted line? Which one lies off it?
 4. **Sums and differences.** Compute $T$ and $D$ for each group, and then their standard deviations.
 5. **The two kinds of scatter.** Use @eq:vad-two-samples.
-6. **Is the second one sure?** Divide the larger variance by the smaller one. Mere luck reaches 6.4 once in 20 times for 4 and 4 free distances.
+6. **Is the second one sure?** Divide the variance of the sums by the variance of the differences. Mere luck reaches 6.4 once in 20 times for 4 and 4 free distances.
 7. **The rule of thumb.** Compute how far different laboratories would differ at 65 mg/L (@eq:vad-horwitz), and compare it with one answer of one group.
 8. **Write two sentences.** The first one says what these groups can tell about the two drinks. The second one says what they cannot tell.
 

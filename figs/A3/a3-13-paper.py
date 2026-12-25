@@ -182,11 +182,11 @@ def name(c):
 
 
 FAULTS = ("the column is old", "a weak standard", "a loss on the filter", "a hot room")
-FINDS = (("the test of the morning", "1000"), ("repeats by one person", "0000"), ("many groups, two samples", "0100"), ("a known addition", "0010"), ("seven changes in eight runs", "0001"))
+FINDS = (("the test of the morning", "1001"), ("repeats by one person", "0000"), ("many groups, two samples", "0100"), ("a known addition", "0010"), ("seven changes in eight runs", "0011"))
 
 
 @figure("a3-13-summary-tests", size=(FULL, 2.6), kind="graph",
-        alt="A table with five tests and four faults. The test of the morning finds an old column. Repeats by one person find none of the four. Many groups with two samples find a weak standard. A known addition finds a loss on the filter. Seven changes in eight runs find that a hot room matters.")
+        alt="A table with five tests and four faults. The test of the morning finds an old column and a hot room. Repeats by one person find none of the four. Many groups with two samples find a weak standard. A known addition finds a loss on the filter. Seven changes in eight runs find a loss on the filter and a hot room.")
 def summary(c):
     page(c, FULL, 2.6)
 

@@ -144,7 +144,7 @@ AREAS = (98.6, 104.1, 96.2, 101.9, 95.4, 103.8)
 
 
 @figure("a3-13-check-may-it-work", size=(FULL, 2.9), kind="graph",
-        alt="Four small charts with six injections each. The time stays at 3.40 minutes, between its limits of 3.30 and 3.50. The plates stay near 2,480, above the limit of 2,000. The tail stays near 1.3, under the limit of 2. The areas jump up and down between 95 and 104, and the lines for 2 percent lie at 98 and 102.")
+        alt="Four small charts with six injections each. The time stays at 3.40 minutes, between its limits of 3.30 and 3.50. The plates stay near 2,480, above the limit of 2,000. The tail stays near 1.3, under the limit of 2. The areas jump up and down between 95 and 104, and beside them stands: limit, scatter 2.")
 def check(c):
     page(c, FULL, 2.9)
     assert abs(mean(AREAS) - 100) < 1e-9 and round(stdev(AREAS), 1) == 3.8
@@ -153,7 +153,7 @@ def check(c):
             ("time, min", (3.2, 3.6), (3.3, 3.5), (3.40, 3.41, 3.40, 3.39, 3.40, 3.41), (3.2, 3.4, 3.6), "{:.1f}"),
             ("plates", (1500, 3000), (2000,), (2490, 2470, 2510, 2480, 2460, 2500), (1500, 2000, 2500, 3000), "{:,.0f}"),
             ("tail", (1.0, 2.4), (2.0,), (1.3, 1.31, 1.29, 1.3, 1.32, 1.3), (1.0, 1.5, 2.0), "{:.1f}"),
-            ("areas, mean = 100", (92, 108), (98, 102), AREAS, (92, 96, 100, 104, 108), "{:.0f}"))):
+            ("areas, mean = 100", (92, 108), (), AREAS, (92, 96, 100, 104, 108), "{:.0f}"))):
         x, y = 1.5 + 6.7 * (k % 2), 4.35 - 3.35 * (k // 2)
         p = Plot(c, (x, y, x + 4.95, y + 2.05), (0.4, 6.6), ys)
         for v in lim:
@@ -163,6 +163,7 @@ def check(c):
             c.segment((p.u(j), y - 0.07), (p.u(j), y), color=INK, width=0.6)
         p.dots(n, vals, 2.4, ANALYTE)
         words(c, x + 0.05, y + 2.38, head, pos="right")
+    words(c, 13.1, 3.38, "limit: scatter 2", WRONG, pos="left")
     words(c, 1.5 + 2.47, 0.55, "six injections")
     words(c, 8.2 + 2.47, 0.55, "six injections")
     model(c, 13.3, 7.1)

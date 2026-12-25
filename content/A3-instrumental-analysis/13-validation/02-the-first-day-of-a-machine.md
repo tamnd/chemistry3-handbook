@@ -100,5 +100,5 @@ If the third picture differs from the second by more than usual, the cup does no
 :::
 
 ::: figure fig:vad-check-work {fig=a3-13-check-may-it-work width=1}
-Check question. Six injections of the known mixture this morning, with four numbers for each. The limits are dashed. A model.
+Check question. Six injections of the known mixture this morning, with four numbers for each. Three limits are dashed. For the areas the limit is a scatter of 2 percent. A model.
 :::

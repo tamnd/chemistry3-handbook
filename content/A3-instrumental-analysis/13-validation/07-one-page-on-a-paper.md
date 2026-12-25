@@ -10,7 +10,7 @@ You measured the caffeine in a cup of tea with a chromatograph in @lab:clm-caffe
 
 You need the paper [@ayakdas2025], a pencil and the list in @fig:vad-lab-list. If you cannot open the paper, use the box below. It has the sentences that matter, in our words. The numbers stand in `data/A3/tea-caffeine` and `data/A3/validated-methods`.
 
-1. **Your question first.** Write it down with a number. For example: "Has my green tea more caffeine than the mean of the paper, by at least 5 mg in a cup of 200 mL?"
+1. **Your question first.** Write it down with a number. For example: "Has my green tea more caffeine than the mean of the green teas in the paper, by at least 5 mg in a cup of 200 mL?"
 2. **Fill in the list.** Read the part on methods. For each test write the number that the paper gives and the *sample* on which it was found: pure caffeine in water, or tea?
 3. **Mark the gaps.** Which tests did nobody do? What do the authors say about it?
 4. **Judge.** Look at your question from step 1. Which of the gaps touch it, and which do not?
@@ -28,15 +28,17 @@ The list for a paper. Copy it, or write in the book if it is yours.
 
 *The list.* Shown on standards: the line, and the two limits that follow from it. Shown on tea: the scatter of two infusions, and that the peak looks right. Not shown: trueness, recovery, what another laboratory finds, and robustness.
 
-*What touches the question?* The limits do not. A cup of green tea had at least 11 mg in 200 mL, which is 55 mg/L, more than 100 times the limit of quantification. The scatter does. One infusion scatters by 12.7 percent, about 2 mg in a cup with 17 mg. So the difference of two single cups scatters by 3 mg, and a gap of 5 mg is not yet sure. Here two or three more infusions help.
+*What touches the question?* The limits do not. On the mean a cup of green tea had 11 mg in 200 mL. This is 55 mg/L, more than 100 times the limit of quantification.
 
-The missing recovery touches the question, too. If the method of the paper loses a tenth, its mean is 2 mg too low, and your tea looks stronger than it is. No repeat will show you that.
+*The scatter does, and on both sides.* On your side: one infusion scatters by 12.7 percent, about 2.2 mg in a cup with 17 mg. On the side of the paper: its mean comes from 12 green teas, and they differ. So the mean has an uncertainty of its own, 2.1 mg. Together this is $\sqrt{2.2^2 + 2.1^2} = 3.0$ mg, and a gap of 5 mg is not yet sure. More infusions of your tea make only your side smaller. The 2.1 mg stay, and only more green teas could make them smaller.
+
+The missing recovery touches the question, too. If the method of the paper loses a tenth, its mean is about 1 mg too low, and your tea looks stronger than it is. No repeat will show you that.
 
 *And the peak?* The same time and the same shape are good signs. They are no proof, for a second substance can hide under a peak. A second look at another wavelength, or a mass spectrometer, would tell more.
 
-*One page* may end like this: "The paper shows that the method sees caffeine far below the amounts in tea, and that two infusions differ by 13 percent. It does not show that the mean is right. I take its number as good to about 15 percent. Before anybody says that my tea is stronger, a laboratory should add a known amount to it."
+*One page* may end like this: "The paper shows that the method sees caffeine far below the amounts in tea, that two infusions differ by 13 percent, and that green teas differ among themselves. It does not show that the mean is right. I take the mean for green tea as good to about 25 percent. Before anybody says that my tea is stronger, a laboratory should add a known amount to it."
 
-Is the 15 percent a computed number? No. It is a judgement. It takes the 13 percent and leaves a little room for the gap. Write such a thing down as what it is.
+Is the 25 percent a computed number? No. It is a judgement. The 2.1 mg are 19 percent of 11 mg, and the rest is a little room for the missing recovery. Write such a thing down as what it is.
 
 ## Change one thing {#sec:vad-paper-change}
 
