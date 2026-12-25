@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="187.27pt" viewBox="0 0 373.65 187.27">
 <!-- figure o3-12-check-read-the-curve from figs/O3/o3-12-check-read-the-curve.py, function check_read_the_curve; fig:nbr-check-curve -->
-<metadata id="m3-figure">{"name": "o3-12-check-read-the-curve", "source": "figs/O3/o3-12-check-read-the-curve.py", "function": "check_read_the_curve", "labels": ["fig:nbr-check-curve"], "sha256": "b74953ee19e6f2a4f1df7e0050f32de554f75e085b5a7f9f0026091ecd5d4e48", "kind": "graph", "alt": "Three graphs of lg k against pH. A falls with slope minus one and is flat from pH 6 on. B falls and rises with its lowest point at pH 7 and no flat part. C rises with slope one and bends down to a flat part near pH 6."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-check-read-the-curve", "source": "figs/O3/o3-12-check-read-the-curve.py", "function": "check_read_the_curve", "labels": ["fig:nbr-check-curve"], "sha256": "4da577d929c84e6f0bbec759debc5755608e5bad9a69d8663e0479cd239d7a30", "kind": "graph", "alt": "Three graphs of lg k against pH. A falls with slope minus one and is flat from pH 6 on. B falls and rises with its lowest point at pH 7 and no flat part. C rises with slope one and bends down to a flat part near pH 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

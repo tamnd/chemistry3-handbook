@@ -1,0 +1,44 @@
+# O3, chapter 12. A ring of six with bromine and an ethanoate group, on opposite sides and on one side, to turn. The places are TRANS and CIS
+# of figs/O3/_o3_12.py (ETKDGv3 with seed 1 and MMFF94, rdkit 2026.09.3, with the oxygen atom held at 2.4 angstroms from the carbon atom).
+# The still picture is figs/O3/o3-12-neighbour-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: away
+    label: {en: "Your view is away from the place where both angles have their true size by, degrees", vi: "Hướng nhìn lệch khỏi chỗ thấy đúng độ lớn của hai góc, độ"}
+    digits: 0
+say:
+  flat:
+    en: "You see both angles in their true size. Left the oxygen atom comes from behind, right from the side."
+    vi: "Bạn thấy đúng độ lớn của cả hai góc. Bên trái, nguyên tử oxygen đến từ phía sau; bên phải, nó đến từ bên cạnh."
+  other:
+    en: "The angles look a little different from here. In the molecule they stay as they are."
+    vi: "Nhìn từ đây hai góc trông hơi khác. Trong phân tử chúng vẫn giữ nguyên."
+  edge:
+    en: "From here nearly everything seems to stand on one line, also on the right. Turn back and look again."
+    vi: "Nhìn từ đây gần như mọi thứ có vẻ thẳng hàng, cả ở bên phải. Hãy xoay lại và nhìn lần nữa."
+# By hand: the oxygen, carbon and bromine atoms lie in the plane of the page at the start. A turn of 90 degrees shows this plane from its edge.
+# With a turn of 60 and no tilt the view is 60 degrees away. From behind (180) the angles have their true size again.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {away: 0, say: flat}
+  - in: {turn: 90, tilt: 0}
+    out: {away: 90, say: edge}
+  - in: {turn: 60, tilt: 0}
+    out: {away: 60, say: other}
+  - in: {turn: 180, tilt: 0}
+    out: {away: 0, say: flat}
+  - in: {turn: 0, tilt: -90}
+    out: {away: 90, say: edge}

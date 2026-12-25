@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-12-four-flasks-one-ph from figs/O3/o3-12-four-flasks-one-ph.py, function four_flasks_one_ph; fig:nbr-four-flasks -->
-<metadata id="m3-figure">{"name": "o3-12-four-flasks-one-ph", "source": "figs/O3/o3-12-four-flasks-one-ph.py", "function": "four_flasks_one_ph", "labels": ["fig:nbr-four-flasks"], "sha256": "bb09f3325e95b64444e404ddaebc62e3588183723cab0699778fa6e5aac8c493", "kind": "drawing", "alt": "Four flasks in a row, each with pH 5.0 and three blue free protons. The flasks hold two, four, six and eight orange acid molecules HA and as many purple partners A minus."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-four-flasks-one-ph", "source": "figs/O3/o3-12-four-flasks-one-ph.py", "function": "four_flasks_one_ph", "labels": ["fig:nbr-four-flasks"], "sha256": "db57335a52b1427ef3e1cc6c66e073d87d803ac9019f324a6660a362c48aa288", "kind": "drawing", "alt": "Four flasks in a row, each with pH 5.0 and three blue free protons. The flasks hold two, four, six and eight orange acid molecules HA and as many purple partners A minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

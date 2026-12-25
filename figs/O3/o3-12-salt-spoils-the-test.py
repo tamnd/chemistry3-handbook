@@ -14,8 +14,8 @@ def salt_spoils_the_test(c):
              ("a salt fills up the ions", "ions", 1.32 + 0 * q, "ions of the flask", 0.02 * np.arange(1, 5), "flat: this is the true answer", CENTRE),
              ("the pH slips", "pH", 10 ** (np.array([0.0, 0.03, 0.05, 0.10])), "", None, "it rises, for there is more H$^+$", BASE))
     for j, (title, kind, y, _, ion, say, ink) in enumerate(rowsy):
-        y0 = 6.3 - 2.75 * j
-        words(c, 0.25, y0 + 2.1, title, ink, pos="right")
+        y0 = 6.5 - 2.87 * j
+        words(c, 0.25, y0 + 1.95, title, ink, pos="right")
         for i in range(4):
             x = 0.75 + 1.25 * i
             if kind == "ions":

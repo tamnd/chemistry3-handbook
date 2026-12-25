@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="194.47pt" viewBox="0 0 373.65 194.47">
 <!-- figure o3-12-ph-curve-builder from figs/O3/o3-12-ph-curve-builder.py, function ph_curve_builder; fig:nbr-builder -->
-<metadata id="m3-figure">{"name": "o3-12-ph-curve-builder", "source": "figs/O3/o3-12-ph-curve-builder.py", "function": "ph_curve_builder", "labels": ["fig:nbr-builder"], "sha256": "fe206dc6102fbab4681af3985eb8031f90ce674b95d45e7984cff5fa0da041ce", "kind": "graph", "alt": "Three small graphs of lg k against pH. In each the thin curve is the model reaction from before, and the thick one has one constant a hundred times as large. Water lifts the floor, acid moves the left arm to the right, base moves the right arm to the left."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-ph-curve-builder", "source": "figs/O3/o3-12-ph-curve-builder.py", "function": "ph_curve_builder", "labels": ["fig:nbr-builder"], "sha256": "52d9479079028b5a15097dc5ed3c16673e9678da61de09702014c7a0466a7676", "kind": "graph", "alt": "Three small graphs of lg k against pH. In each the thin curve is the model reaction from before, and the thick one has one constant a hundred times as large. Water lifts the floor, acid moves the left arm to the right, base moves the right arm to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

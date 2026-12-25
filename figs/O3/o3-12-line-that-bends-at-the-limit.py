@@ -9,7 +9,7 @@ from _o3_12_draw import FULL, page, ACID, axes, computed, GREY, lines, model, np
             "acids the curve bends into a flat line at lg k equal to 10, the speed of meeting.")
 def line_that_bends_at_the_limit(c):
     page(c, FULL, 2.75)
-    at = axes(c, (1.6, 9.6, 1.1, 6.2), (-10, 10), (2, 12), [-10, -5, 0, 5, 10], [2, 4, 6, 8, 10, 12], "p$K_\\mathrm{a}$ of the acid", "$\\lg k_\\mathrm{HA}$")
+    at = axes(c, (1.6, 9.6, 1.1, 6.2), (-10, 10), (2, 12), [-10, -5, 0, 5, 10], [2, 4, 6, 8, 10, 12], "p$K_\\mathrm{a}$ of the acid", "$\\lg k_\\mathrm{HA}$", ["$-$10", "$-$5", "0", "5", "10"])
     x = np.linspace(-10, 10, 201)
     c.path([at(-10, 10), at(10, 10)], color=GREY, width=1.0, dash="dashed")
     c.path([at(u, 9 - 0.7 * u) for u in (-4.2, 10)], color=GREY, width=1.0, dash="dashed")

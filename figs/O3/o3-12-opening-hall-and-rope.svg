@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="209.02pt" viewBox="0 0 378.1 209.02">
 <!-- figure o3-12-opening-hall-and-rope from figs/O3/o3-12-opening-hall-and-rope.py, function opening_hall_and_rope; fig:nbr-opening -->
-<metadata id="m3-figure">{"name": "o3-12-opening-hall-and-rope", "source": "figs/O3/o3-12-opening-hall-and-rope.py", "function": "opening_hall_and_rope", "labels": ["fig:nbr-opening"], "sha256": "cd11df07d26c7e4907fde0a97a437ca2f18194e79ec82ba30fdeba2dda0a75b6", "kind": "drawing", "alt": "Two square halls of 20 metres seen from above. On the left two people walk on long broken ways far apart. On the right they stay close together, and a lens shows them tied with a rope of one metre."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-opening-hall-and-rope", "source": "figs/O3/o3-12-opening-hall-and-rope.py", "function": "opening_hall_and_rope", "labels": ["fig:nbr-opening"], "sha256": "88981fa27878379e963569b0b354b2aadfe13074da1ee3381d2d6a706ed99723", "kind": "drawing", "alt": "Two square halls of 20 metres seen from above. On the left two people walk on long broken ways far apart. On the right they stay close together, and a lens shows them tied with a rope of one metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

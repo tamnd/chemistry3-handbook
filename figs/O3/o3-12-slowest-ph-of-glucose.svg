@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.42pt" height="208.87pt" viewBox="0 0 362.42 208.87">
 <!-- figure o3-12-slowest-ph-of-glucose from figs/O3/o3-12-slowest-ph-of-glucose.py, function slowest_ph_of_glucose; fig:nbr-glucose-valley -->
-<metadata id="m3-figure">{"name": "o3-12-slowest-ph-of-glucose", "source": "figs/O3/o3-12-slowest-ph-of-glucose.py", "function": "slowest_ph_of_glucose", "labels": ["fig:nbr-glucose-valley"], "sha256": "8f07b5e7894c915f9b21edab501f871d59b9f6e2ee27f5bbfd735cbed9afe7c0", "kind": "graph", "alt": "Logarithm of Hudson's rate constant of glucose against pH. Thirteen measured points: a flat floor from about pH 3 to pH 7, a rise on the left in acid and a steep rise on the right in base. A band from pH 3.4 to pH 5.9 marks the slowest region, and its middle is at 4.6."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-slowest-ph-of-glucose", "source": "figs/O3/o3-12-slowest-ph-of-glucose.py", "function": "slowest_ph_of_glucose", "labels": ["fig:nbr-glucose-valley"], "sha256": "e980e44f4b60ea361d018ea7bf8b4f80c7e35e752c1baafd02d513aede77cab7", "kind": "graph", "alt": "Logarithm of Hudson's rate constant of glucose against pH. Thirteen measured points: a flat floor from about pH 3 to pH 7, a rise on the left in acid and a steep rise on the right in base. A band from pH 3.4 to pH 5.9 marks the slowest region, and its middle is at 4.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

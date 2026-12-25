@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.64pt" height="180.07pt" viewBox="0 0 370.64 180.07">
 <!-- figure o3-12-shapes-of-ph-curves from figs/O3/o3-12-shapes-of-ph-curves.py, function shapes_of_ph_curves; fig:nbr-shapes -->
-<metadata id="m3-figure">{"name": "o3-12-shapes-of-ph-curves", "source": "figs/O3/o3-12-shapes-of-ph-curves.py", "function": "shapes_of_ph_curves", "labels": ["fig:nbr-shapes"], "sha256": "bcad92e6e2827f42fbc15f1809693f40c4efb5ba3bfd95612544b0ec22a6c365", "kind": "graph", "alt": "Four small graphs of lg k against pH: a V with acid and base arms, a U with a flat floor, an L that falls and stays flat, and a curve that rises and then bends down to a flat part near pH 4."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-shapes-of-ph-curves", "source": "figs/O3/o3-12-shapes-of-ph-curves.py", "function": "shapes_of_ph_curves", "labels": ["fig:nbr-shapes"], "sha256": "6daf10d43b9da613de49dc311c065424559ff6d086d55867087f2ea283829bec", "kind": "graph", "alt": "Four small graphs of lg k against pH: a V with acid and base arms, a U with a flat floor, an L that falls and stays flat, and a curve that rises and then bends down to a flat part near pH 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

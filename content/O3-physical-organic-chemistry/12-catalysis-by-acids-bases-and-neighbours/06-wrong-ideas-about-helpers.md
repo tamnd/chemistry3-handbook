@@ -21,7 +21,7 @@ There is a true core: at a given pH the free protons are all the same, whoever b
 
 The first two sentences belong together. The third does not follow. Look at the sum of roads (@law:nbr-sum-of-roads): *every* term but the first has a catalyst in it. The equation of the reaction counts what comes and goes. The rate law counts who is there at the pass, and the helper is there.
 
-A study on learners is told with @mis:cat-a-trace-is-enough. What helps: ask of each letter in a rate law "is it on the pass?" and not "is it used up?"
+A study on learners is told with @mis:cat-a-trace-is-enough. What helps: go through the sum in @sec:nbr-sum and ask of each letter "is it on the pass?" and not "is it used up?"
 :::
 
 ::: misconception mis:nbr-enzyme-is-acid (An enzyme works because it is an acid and a base)

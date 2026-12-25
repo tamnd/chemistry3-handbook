@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.33pt" height="187.27pt" viewBox="0 0 374.33 187.27">
 <!-- figure o3-12-flat-or-rising from figs/O3/o3-12-flat-or-rising.py, function flat_or_rising; fig:nbr-flat-or-rising -->
-<metadata id="m3-figure">{"name": "o3-12-flat-or-rising", "source": "figs/O3/o3-12-flat-or-rising.py", "function": "flat_or_rising", "labels": ["fig:nbr-flat-or-rising"], "sha256": "50ed3ab9a3c9d18d1f3ebaa6b2ecefc14f1d6c59c2781d5d238c47e030fa7fdc", "kind": "graph", "alt": "Rate constant against the concentration of the acid HA, for two reactions in four flasks. The points of A lie on a flat line. The points of B lie on a rising line that starts above zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-flat-or-rising", "source": "figs/O3/o3-12-flat-or-rising.py", "function": "flat_or_rising", "labels": ["fig:nbr-flat-or-rising"], "sha256": "a3f2ce1f694d60cff9f3eb6861183196148920a6aed3dd9e35a7daa13a364b91", "kind": "graph", "alt": "Rate constant against the concentration of the acid HA, for two reactions in four flasks. The points of A lie on a flat line. The points of B lie on a rising line that starts above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

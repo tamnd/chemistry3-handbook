@@ -84,10 +84,10 @@ In @fig:nbr-holds-place the carbon atom turns *twice*. After two turns it looks 
 There is a condition. The helper must reach the back of the carbon atom. On a ring it can do so only if it stands on the other side of the ring than the group that leaves.
 
 ::: figure fig:nbr-turn {fig=o3-12-neighbour-turn width=1 interactive=neighbour-turn}
-The two partners of the ring in space. Left, the helper and the bromine atom point to opposite sides, and the way from the oxygen atom to the back of the carbon atom is free. Right, both are on the same side, and the helper cannot get behind. In the reader you turn both molecules.
+The two partners of the ring in space. A program computed them with the free oxygen atom of the helper 2.4 Å from the carbon atom that holds bromine (dashed). Left, the two groups are on opposite sides of the ring, and the oxygen atom comes from behind. Right, both are on the same side, and it comes from the side. In the reader you turn both molecules.
 :::
 
-Turn the left molecule of @fig:nbr-turn until the oxygen atom, the carbon atom and the bromine atom stand on one line. With the right one you will not manage it. So the two partners differ in their atoms' *places* only, and one of them has a helper and the other one has not. Such a pair is a gift for an experiment: compare their rates, and you see what the neighbour is worth.
+A push from behind means that the oxygen atom, the carbon atom and the bromine atom stand on one line, with 180° at the carbon atom. The left molecule of @fig:nbr-turn comes near it, with 152°. The right one has 96°. The program tried sixty shapes of it at this distance, and none had more than 101°. So the two partners differ in their atoms' *places* only, and one of them has a helper and the other one has not. Such a pair is a gift for an experiment: compare their rates, and you see what the neighbour is worth.
 
 ## How to catch a neighbour {#sec:nbr-catch}
 

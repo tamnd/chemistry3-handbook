@@ -66,7 +66,7 @@ The lab in three steps: the two balls with their patches, the string under one p
 Read this when your table is full. We let a program do the same. It throws the two balls at places chosen by chance into a box of 30 cm by 18 cm, and they hold when their gap is less than 3 mm. The numbers are a model.
 
 ::: figure fig:nbr-lab-shakes {fig=o3-12-lab-shakes-until-they-meet width=1}
-The page for your counts, to copy. Left it is empty. Right it has ten counts for each string from a program. The thick mark is the mean of the ten, and the thin line is the value that the program would find after a great many runs.
+The page for your counts, to copy. Left it is empty. Right it has ten counts for each string from a program. The thick mark is the mean of the ten, and the thin line is the value that the program would find after a great many runs. We picked a run whose means lie near the thin lines. Many runs scatter more, and this program does not stop at 100.
 :::
 
 In the model it takes 57 shakes on the average without a string, 40 with 10 cm, 20 with 5 cm and 7 with 2 cm. So the last column would be 1, 1.4, 2.8 and 7.7. Now give it a meaning. One free ball in the box is a concentration of *one ball per box*. The string of 2 cm does what 7.7 free balls in the box would do. That is the effective molarity.

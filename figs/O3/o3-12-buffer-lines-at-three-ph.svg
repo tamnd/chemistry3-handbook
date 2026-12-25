@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure o3-12-buffer-lines-at-three-ph from figs/O3/o3-12-buffer-lines-at-three-ph.py, function buffer_lines_at_three_ph; fig:nbr-three-ph -->
-<metadata id="m3-figure">{"name": "o3-12-buffer-lines-at-three-ph", "source": "figs/O3/o3-12-buffer-lines-at-three-ph.py", "function": "buffer_lines_at_three_ph", "labels": ["fig:nbr-three-ph"], "sha256": "c0e3dcc8c1ca62360a5934fc8b405dce71b592cb7dee083b1b778ed4287d6d7c", "kind": "graph", "alt": "Two graphs of the rate constant against the whole buffer, each with lines at pH 4, 5 and 6. On the left, where the acid helps, the line at pH 4 is steepest. On the right, where the base helps, the line at pH 6 is steepest."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-buffer-lines-at-three-ph", "source": "figs/O3/o3-12-buffer-lines-at-three-ph.py", "function": "buffer_lines_at_three_ph", "labels": ["fig:nbr-three-ph"], "sha256": "1a7f92385d53133f0b308dfe03541694f6ad936733d834ecb685adc251c18248", "kind": "graph", "alt": "Two graphs of the rate constant against the whole buffer, each with lines at pH 4, 5 and 6. On the left, where the acid helps, the line at pH 4 is steepest. On the right, where the base helps, the line at pH 6 is steepest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-12-check-slope-of-bronsted from figs/O3/o3-12-check-slope-of-bronsted.py, function check_slope_of_bronsted; fig:nbr-check-bronsted -->
-<metadata id="m3-figure">{"name": "o3-12-check-slope-of-bronsted", "source": "figs/O3/o3-12-check-slope-of-bronsted.py", "function": "check_slope_of_bronsted", "labels": ["fig:nbr-check-bronsted"], "sha256": "91f5af61806f4d01b33ba3386e2fd7f01c8634a139424894b445ff2f034bdf86", "kind": "graph", "alt": "Two graphs of lg k against pKa with six points each. In A the points fall slowly, by about 0.3 for one unit. In B they fall by about 0.8, and one of the six lies far below the others."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-check-slope-of-bronsted", "source": "figs/O3/o3-12-check-slope-of-bronsted.py", "function": "check_slope_of_bronsted", "labels": ["fig:nbr-check-bronsted"], "sha256": "bfea7c5bc7a8d700754c56ff5d7834004c468d532bea269aee990ba0f6e7bdb4", "kind": "graph", "alt": "Two graphs of lg k against pKa with six points each. In A the points fall slowly, by about 0.3 for one unit. In B they fall by about 0.8, and one of the six lies far below the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

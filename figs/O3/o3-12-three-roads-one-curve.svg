@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.38pt" height="201.67pt" viewBox="0 0 375.38 201.67">
 <!-- figure o3-12-three-roads-one-curve from figs/O3/o3-12-three-roads-one-curve.py, function three_roads_one_curve; fig:nbr-three-roads -->
-<metadata id="m3-figure">{"name": "o3-12-three-roads-one-curve", "source": "figs/O3/o3-12-three-roads-one-curve.py", "function": "three_roads_one_curve", "labels": ["fig:nbr-three-roads"], "sha256": "2a44ad20e0ddfbce34c8cbcf719338e5b67593b224872a2ce9cc2c4eb77ed1cf", "kind": "graph", "alt": "Logarithm of the rate constant against pH from 0 to 14. A blue line falls with slope minus one, a green line is flat at minus six, and a purple line rises with slope one. The thick black curve follows the highest line: down to pH 4, flat to pH 8, then up."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-three-roads-one-curve", "source": "figs/O3/o3-12-three-roads-one-curve.py", "function": "three_roads_one_curve", "labels": ["fig:nbr-three-roads"], "sha256": "f2d690d6a7d1f72546a00251dc83c83023e80fd2024582fe4c8a4b4b0cab7939", "kind": "graph", "alt": "Logarithm of the rate constant against pH from 0 to 14. A blue line falls with slope minus one, a green line is flat at minus six, and a purple line rises with slope one. The thick black curve follows the highest line: down to pH 4, flat to pH 8, then up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

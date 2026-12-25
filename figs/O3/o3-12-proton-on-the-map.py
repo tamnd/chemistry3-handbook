@@ -9,7 +9,7 @@ from _o3_12_draw import FULL, page, ACID, CENTRE, GREY, lines, model, pass_at, t
             "broken, and the proton is over as far as before.")
 def proton_on_the_map(c):
     page(c, FULL, 3.35)
-    at = the_map(c, 3.6, 1.5, 6.3, 0.0, 15)
+    at = the_map(c, 3.6, 1.5, 6.3, 0.0, 10)
     for q, text, pos in (((0, 0), ["acid and", "molecule"], "left"), ((1, 0), ["proton over,", "bond whole"], "right"), ((1, 1), ["proton over,", "bond broken"], "right"), ((0, 1), ["bond broken,", "no proton"], "left")):
         x, y = at(*q)
         c.circle((x, y), 0.1, fill=CENTRE if q in ((0, 0), (1, 1)) else GREY, color="ink", width=0.6, layer=5)

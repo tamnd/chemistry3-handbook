@@ -8,7 +8,7 @@ Words, axes, levels and bars come from Chapter 2.
 import math
 
 import numpy as np
-from _o3 import CENTRE, GREY, IN, LINES, MODELS, OUT, POINT, POOR, RICH, STRUT, computed, cross, hook, kill, leave, measured, model, page, state, tag, tint, two
+from _o3 import CENTRE, GREY, IN, LINES, MODELS, OUT, POINT, POOR, RICH, STRUT, computed, cross, hook, kill, leave, measured, model, page, put, state, tag, tint, two
 from _o3_02_draw import axes, balls, bar, bond_letters, frame, level, lines, rise, words
 from _o3_ideas import box, card, link, point
 
@@ -113,4 +113,4 @@ def the_map(c, x, y, size, pull=0.0, step=15, colour=GREY, names=True, small=Fal
 
 __all__ = ["ACID", "BACK", "BASE", "CENTRE", "FILL", "FREE", "FULL", "GREY", "IN", "LINES", "MODELS", "OUT", "POINT", "POOR", "RICH", "STRUT", "WATER", "axes", "balls", "bar",
            "bond_letters", "box", "card", "computed", "cross", "curve", "elements", "figure", "flask", "frame", "height", "hook", "kill", "leave", "level", "lines", "link", "math",
-           "measured", "model", "molecules", "np", "page", "pass_at", "person", "point", "rise", "state", "tag", "the_map", "tint", "two", "words"]
+           "measured", "model", "molecules", "np", "page", "pass_at", "person", "point", "put", "rise", "state", "tag", "the_map", "tint", "two", "words"]
