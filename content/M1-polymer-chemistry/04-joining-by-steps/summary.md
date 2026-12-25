@@ -15,7 +15,7 @@ Free ends of three reactions as time goes on. The first one goes on without a li
 5. Single molecules are used up early. Long chains come from the last links.
 6. When both sorts of ends meet as in a reaction of second order, the mean length grows as a straight line in time (@der:stg-second-order).
 7. One sort of ends too many sets a ceiling. The chains then have the same end at both sides (@der:stg-balance).
-8. Chains for each unit can be added: the part from the free ends and the part from the slip (@eq:stg-add).
+8. Chains for each unit can be added: the part from the free ends and the part from the slip, @eq:stg-add.
 9. A guest with one end sets the length on purpose: as many chains as guests.
 10. In a closed vessel the mean length is $1 + \sqrt K$. For long chains the water must go, nearly to the last trace.
 11. Water in a hot melt opens links. A wet plastic loses length and not mass.
