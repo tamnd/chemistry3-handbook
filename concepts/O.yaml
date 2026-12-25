@@ -939,13 +939,13 @@
   term:
     en: specific acid catalysis
     vi: xúc tác acid đặc trưng
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/02-the-buffer-test
   prerequisites: [catalyst, ph]
 - id: general-acid-catalysis
   term:
     en: general acid catalysis
     vi: xúc tác acid tổng quát
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/02-the-buffer-test
   prerequisites: [specific-acid-catalysis]
 - id: bronsted-relation
   term:
@@ -953,7 +953,7 @@
     vi: hệ thức Brønsted
   forms:
     en: [Brønsted plot, Brønsted plots]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/03-bronsteds-line
   prerequisites: [general-acid-catalysis, linear-free-energy-relation]
 - id: effective-molarity
   term:
@@ -961,7 +961,7 @@
     vi: nồng độ mol hiệu dụng
   forms:
     en: [effective molarities]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/04-the-rope
   prerequisites: [rate-constant]
 - id: neighbouring-group-participation
   term:
@@ -969,7 +969,7 @@
     vi: sự tham gia của nhóm lân cận
   forms:
     en: [help of a neighbouring group]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/04-the-rope
   prerequisites: [nucleophilic-substitution, effective-molarity]
 - id: potential-energy-surface
   term:

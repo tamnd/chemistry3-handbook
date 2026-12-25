@@ -1,0 +1,14 @@
+key: bronsted1924
+type: article
+authors: [J. N. Brönsted, Kai Pedersen]
+title: "Die katalytische Zersetzung des Nitramids und ihre physikalisch-chemische Bedeutung"
+journal: Zeitschrift für Physikalische Chemie
+volume: 108U
+number: 1
+year: 1924
+pages: 185-235
+doi: 10.1515/zpch-1924-10814
+open: false
+note: "Not read. Named as the place where the relation between the strength of an acid or base and its rate constant comes from."
+uses:
+  O3/12: "The year and the names of the relation."
