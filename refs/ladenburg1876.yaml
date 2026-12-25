@@ -1,0 +1,12 @@
+key: ladenburg1876
+type: book
+authors: [Albert Ladenburg]
+title: "Theorie der aromatischen Verbindungen"
+publisher: "Friedrich Vieweg und Sohn, Braunschweig"
+year: 1876
+url: https://archive.org/details/theoriederaromat00lade
+accessed: 2026-12-24
+open: true
+note: "In German. Pages 39 to 43 and the table on page 50 were read. They report on work of Wilhelm Körner and of Peter Griess, both printed in 1874. We did not open those two papers themselves."
+uses:
+  F6/08: "The test with a third change, on the ring and on the prism, and the melting points of the three bases."

@@ -30,7 +30,7 @@ So you need one more measurement, and it must tell the size of the molecule. The
 A laboratory measures a molar mass of 180 g/mol for the powder in dish A. What is it?
 
 *Solve.* One unit of $\ce{CH2O}$ has 30.03 g/mol. Ask how many times it fits into the molar mass:
-$$ \frac{180}{30.03} = 5.99. $$
+$$ \frac{180}{\qty{30.03}{}} = \qty{5.99}{}. $$
 It fits six times. So each number in $\ce{CH2O}$ is multiplied by 6, and the molecule is $\ce{C6H12O6}$.
 
 *Look back.* This is the formula of glucose, a white powder. The gas has 30.03 g/mol, and the unit fits once. The acid of vinegar has 60.05 g/mol, and it fits twice.
