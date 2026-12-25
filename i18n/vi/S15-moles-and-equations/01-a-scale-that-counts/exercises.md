@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-moles-and-equations/01-a-scale-that-counts/exercises.md
-source_hash: 1e735b97
+source_hash: c730d1b7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

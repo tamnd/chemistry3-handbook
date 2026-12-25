@@ -10,4 +10,4 @@ open: true
 note: "Sections 5.1 and 5.2 were read: where the constants of the data file come from, what the marks behind them mean, and how they were carried to an ionic strength of 0 and to 25 degrees."
 uses:
   I2/09: "Where the constants of the file minteq.v4.dat come from in their turn."
-  I2/11: "Where the numbers of the file come from."
+  I2/11: "Where the numbers of the file minteq.v4.dat come from."

@@ -92,7 +92,7 @@ Compare this with the game of chips. There 31 of 100 had exactly three, by mere 
 The highest share that each ion of nickel ever gets, at the best concentration of free ammonia for it. No ion in the middle gets past 52 percent. The two ends can come as near to 100 percent as you like, if you take ammonia away or if there were no limit to it.
 :::
 
-So there is no solution in which all nickel carries three ammonia. It is not a question of care or of clean glass. The mixture *is* the equilibrium. If somebody could take out all other ions and leave those with three, the three would share out their ammonia among themselves until the mixture is back.
+So there is no solution in which all nickel carries three ammonia. It is not a question of care or of clean glass. The mixture *is* the equilibrium. If somebody could take out all other ions and leave those with three, these ions would share out their ammonia among themselves until the mixture is back.
 
 ::: figure fig:stb-error-three {fig=i2-10-error-all-take-three width=1}
 Two drawings of ten nickel ions with thirty ammonia. The left one is the drawing that most of us make first. The right one has the shares.
