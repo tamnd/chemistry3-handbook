@@ -1635,7 +1635,7 @@ symbols:
     concept: mixed-potential
     volume: P7/12-rust-and-its-map
     local: false
-  - latex: \Phi
+  - latex: W
     macro: ""
     meaning: work function of a metal
     concept: ""

@@ -4,7 +4,7 @@ title: The kit and the rules
 
 **No child under six years and no animal is in the room during a home lab.** A small child can swallow a resistor, a paper clip or an AAA battery.
 
-## What to buy, and what is there {#sec:p7-kit}
+## What to buy, and what is there {#sec:p7-what-to-buy}
 
 Nine chapters have no home lab, and for those you need a pencil, some paper and two dice. For the other five @fig:p7-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. An open plastic box, glasses, tape and distilled water are only on the lab page.
 

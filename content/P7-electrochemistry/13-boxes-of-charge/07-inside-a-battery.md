@@ -18,7 +18,7 @@ You write down three guesses first. The battery has about 1.6 V at rest. You joi
 
 One more guess: will an old battery show the difference already at rest, or only under the load? ______
 
-::: lab lab:pwr-inside-a-battery (Inside a battery without opening it) {kind=home kit=electric adult=true materials="battery-1-5-v 2 pieces, resistor 5 pieces, safety-glasses 2 pieces"}
+::: lab lab:pwr-inside-a-battery (Inside a battery without opening it) {kind=home kit=electric,pharmacy adult=true materials="battery-1-5-v 2 pieces, resistor 5 pieces, safety-glasses 2 pieces"}
 
 You need half an hour. Read the safety box to its end first. The adult reads it, too.
 
