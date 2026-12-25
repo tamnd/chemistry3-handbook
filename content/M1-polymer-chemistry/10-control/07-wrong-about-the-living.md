@@ -2,7 +2,7 @@
 title: Wrong about the Living
 ---
 
-We looked for studies with learners about these three ideas and found none. They come from the words that chemists use, and from the traps in this chapter.
+We looked for studies with learners about these three ideas and found none. So the choice is our own. We took them from the words that chemists use, and from the traps in this chapter.
 
 ## Three wrong ideas {#sec:ctl-wrong-ideas}
 
