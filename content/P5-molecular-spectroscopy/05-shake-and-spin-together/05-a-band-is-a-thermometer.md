@@ -6,7 +6,7 @@ The places of the teeth belong to the molecule. The heights belong to the crowd,
 
 ## Warm hills {#sec:hcl-warm-hills}
 
-Take a closed tube, so that the number of molecules stays the same. Warm it from 298 K to 1000 K. What did you predict?
+Think of a gas in a closed space, so that the number of molecules stays the same. Now it is not at 298 K but at 1000 K. What did you predict?
 
 The hills *sink*, and they *move apart*. In the cold tube the strongest line of the R branch is R(2), and the one of the P branch is P(3). In the hot tube they are R(5) and P(5). The two tops were 123 cm⁻¹ apart, and now they are 222. The same molecules are spread over more rungs, so each single rung holds fewer of them. The tallest tooth is only half as high as before. No tooth has moved from its place.
 
@@ -49,7 +49,7 @@ How sure is such a temperature? Suppose each area is wrong by 3 percent. Then th
 
 Why areas, and not heights? A height is easier to read.
 
-A line of a thin gas is very narrow, often only a hundredth of a wavenumber wide or less. Many machines cannot see so finely. Such a machine takes a mean over a window, say of 0.5 or 1 cm⁻¹. A deep and narrow gap becomes a shallow and wide one (@fig:hcl-height-lies). Its height is smaller, ten times or a hundred times. But what is lost in height is won in width, and the *area* stays the same.
+A line of a thin gas is narrow, often only a hundredth of a wavenumber wide or less. Many machines cannot see so finely. Such a machine takes a mean over a window, say of 0.5 or 1 cm⁻¹. A deep and narrow gap becomes a shallow and wide one (@fig:hcl-height-lies). Its height is smaller, ten times or a hundred times. But what is lost in height is won in width, and the *area* stays the same.
 
 ::: figure fig:hcl-height-lies {fig=p5-05-height-lies-area-does-not width=1}
 One line, seen by two machines. Its own width is 0.1 cm⁻¹. The coarse machine has a window of 1 cm⁻¹ and shows a tenth of the height. The two areas are equal. Calculated.

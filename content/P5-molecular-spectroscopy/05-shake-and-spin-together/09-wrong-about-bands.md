@@ -33,7 +33,7 @@ Left, the wrong picture, crossed out: one level for each line. Right, two ladder
 ::: misconception mis:hcl-two-bonds (Two hills belong to two bonds or to two gases)
 It is a good thought. In A2 two different bonds do give two bands, and two gases do as well. We found no study of it.
 
-Hydrogen chloride has a single bond, and the hills come together. Warm the gas, and both change in the same way. Take away half of the gas, and both lose half. Two gases would not be so polite. And the twins, which *are* two gases, do not make two hills but two teeth, side by side, in each place.
+Hydrogen chloride has a single bond, and the hills come together. In a warmer gas both change in the same way. With half as much gas both are half as high. Two gases would not be so polite. And the twins, which *are* two gases, do not make two hills but two teeth, side by side, in each place.
 
 *A better sentence:* one jump of the shaking, and with it one turn more or one turn less (@sec:hcl-letters).
 :::

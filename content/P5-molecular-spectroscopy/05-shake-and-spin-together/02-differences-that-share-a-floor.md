@@ -19,7 +19,7 @@ So the difference of the two lines knows nothing about the upper ladder, and not
 ::: law law:hcl-same-upper (Two lines with the same upper state) {evidence=lab:hcl-one-hundred-twenty-seven lean="none: the derivation is a problem of this chapter"}
 For a stiff molecule
 $$ \tilde\nu_\mathrm{R}(J-1) - \tilde\nu_\mathrm{P}(J+1) = 4\tilde B_0\,(J + \tfrac12), \qquad J = 1, 2, 3, \ldots $$ {#eq:hcl-lower-ladder}
-The difference belongs to the state $v$ = 0 alone.
+The difference belongs to the state $v$ = 0 and to nothing else.
 :::
 
 ::: example ex:hcl-lower-ladder (The lower ladder from two lines)
@@ -44,7 +44,7 @@ Two arrows from one lower rung. Their difference is the distance between two run
 ::: law law:hcl-same-lower (Two lines with the same lower state) {evidence=lab:hcl-one-hundred-twenty-seven lean="none: the derivation is a problem of this chapter"}
 For a stiff molecule
 $$ \tilde\nu_\mathrm{R}(J) - \tilde\nu_\mathrm{P}(J) = 4\tilde B_1\,(J + \tfrac12), \qquad J = 1, 2, 3, \ldots $$ {#eq:hcl-upper-ladder}
-The difference belongs to the state $v$ = 1 alone.
+The difference belongs to the state $v$ = 1 and to nothing else.
 :::
 
 ::: example ex:hcl-upper-ladder (The upper ladder from two lines)
@@ -70,7 +70,7 @@ The measured differences of H³⁵Cl. The filled points belong to the lower ladd
 
 Two lines, two slopes. The lower ladder has the steeper one. A picture like this is a strong test. If one line had a wrong number, its point would jump out by 20 or 40 cm⁻¹, and you would see it from the other end of the room.
 
-But is the line really straight? Your eye says yes. Do not ask the eye, ask the rest. Take the line $4\tilde B_0(J + \tfrac12)$ away from the points and enlarge what is left (@fig:hcl-bend).
+But is the line straight? Your eye says yes. Do not ask the eye, ask the rest. Take the line $4\tilde B_0(J + \tfrac12)$ away from the points and enlarge what is left (@fig:hcl-bend).
 
 ::: figure fig:hcl-bend {fig=p5-05-slopes-that-bend width=1}
 What is left when the straight line is taken away. If the molecule were stiff, all points would lie at zero. They fall, slowly first and then fast. The curve is $-8\tilde D(J+\tfrac12)^3$.

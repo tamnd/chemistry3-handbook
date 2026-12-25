@@ -56,10 +56,10 @@ title: Solutions
 :::
 
 ::: solution exr:hcl-four-halides
-- *(a)* From left to right: $\ce{HI}$, $\ce{HBr}$, $\ce{HCl}$, $\ce{HF}$. The place alone needs a table. The teeth help without one: the shorter the bond, the wider they stand, and $\ce{HF}$ has the shortest one.
+- *(a)* From left to right: $\ce{HI}$, $\ce{HBr}$, $\ce{HCl}$, $\ce{HF}$. For the place you need a table. The teeth help without one: the shorter the bond, the wider they stand, and $\ce{HF}$ has the shortest one.
 - *(b)* The ratio of the masses is 1.000311, and half of 0.000311 of 2558 is 0.40 cm⁻¹.
 - *(c)* It sees those of $\ce{HCl}$, 2 cm⁻¹ apart. Those of $\ce{HBr}$ run together to one tooth.
-- *(d)* Each tooth stands alone, without a twin. The hydrogen has a heavy kind as well, deuterium, but only about one atom in 6400, and its band stands far away.
+- *(d)* No tooth has a twin. The hydrogen has a heavy kind as well, deuterium, but only about one atom in 6400, and its band stands far away.
 :::
 
 ## Two ideas at once
@@ -115,7 +115,7 @@ title: Solutions
 ::: solution exr:hcl-forgotten-line
 - *(a)* Near 2886 the neighbours are about 20.5, and near 2963 they are 18. Both gaps are twice as wide as their neighbours. The larger one is not a proof.
 - *(b)* 55.11/6 = 9.185 and 91.82/10 = 9.182 cm⁻¹.
-- *(c)* They agree as well as the right ones do, 10.437 and 10.433. The places follow a smooth curve with two gaps in it, and from the places alone you cannot tell which gap is the hole. A good fit does not prove good names.
+- *(c)* They agree as well as the right ones do, 10.437 and 10.433. The places follow a smooth curve with two gaps in it, and from the places without the heights you cannot tell which gap is the hole. A good fit does not prove good names.
 - *(d)* The heights: near the hole the teeth are small, and at the forgotten line they are high. The twin: at the forgotten place the line of ³⁷Cl is still there, at 2961.08, and in the hole there is none. A third witness is the first line of the turning at 20.88 cm⁻¹, which is $2\tilde B_0$. And 9.18 would make a bond of 136.9 pm.
 :::
 

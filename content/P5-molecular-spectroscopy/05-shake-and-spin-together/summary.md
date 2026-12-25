@@ -10,7 +10,7 @@ One band and the questions that it answers. On each arrow stands what you read.
 
 - *Two things in one jump.* The photon brings one step of shaking and one turn. The turning goes up by one or down by one, so the band has two branches (@def:hcl-branch).
 - *The hole.* A jump without a change of the turning is not allowed here, and it would stand in the middle. The hole is twice as wide as a normal gap (@sec:hcl-hole).
-- *Two places, one rung.* Two lines that share a rung differ by the other ladder alone. So you get $\tilde B_0$ and $\tilde B_1$ apart from each other, and you do not need the middle (@law:hcl-same-upper and @law:hcl-same-lower).
+- *Two places, one rung.* Two lines that share a rung differ by the other ladder and nothing else. So you get $\tilde B_0$ and $\tilde B_1$ apart from each other, and you do not need the middle (@law:hcl-same-upper and @law:hcl-same-lower).
 - *To the floor.* A shaking molecule is a little longer. From the two constants you go back to the bottom of the valley, 127.46 pm for hydrogen chloride (@def:hcl-coupling-constant).
 - *Twins.* The heavier chlorine shakes a little slower. Its lines stand 2 cm⁻¹ to the left, with one third of the height (@ex:hcl-twins).
 - *A thermometer.* The hills show the crowd over the turning states. Warm gas has flat hills that stand far apart. For a number, take areas, and divide by the directions (@eq:hcl-boltzmann-plot).

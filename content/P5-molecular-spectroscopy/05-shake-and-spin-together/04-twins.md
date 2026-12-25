@@ -40,7 +40,7 @@ The turning feels the mass, too. $\tilde B$ goes with $1/m_\mathrm{r}$, so all t
 R(2) and its twin, enlarged. The places are measured [@plyler1960]. The heights are calculated from the shares of the isotopes, and the lines are drawn with a width of 0.5 cm⁻¹.
 :::
 
-From the heavy lines you can compute the whole chapter again. They give $\tilde B_0$ = 10.4246, $\tilde B_1$ = 10.1218, and for the lowest point of the valley 127.46 pm. It is the same length. *That* is the proof that both molecules sit in one valley. In the isotopes of Chapter 3 the lengths did not quite agree, because they belonged to shaking molecules. At the floor of the valley they do.
+From the heavy lines you can compute the whole chapter again. They give $\tilde B_0$ = 10.4246, $\tilde B_1$ = 10.1218, and for the lowest point of the valley 127.46 pm. It is the same length. *That* is the proof that both molecules sit in one valley. In the isotopes of Chapter 3 the lengths did not agree to the last digits, because they belonged to shaking molecules. At the floor of the valley they do.
 
 ## What twins are good for {#sec:hcl-use-of-twins}
 
@@ -48,7 +48,7 @@ From the heavy lines you can compute the whole chapter again. They give $\tilde 
 
 **They check your numbering.** For each line you can compute where its twin must stand. If you have given a wrong number to a line, its twin does not fit.
 
-**They measure a mixture.** The ratio of the areas is the ratio of the atoms. Whoever knows it well can say from where a sample comes, or how old it is, because nature does not mix isotopes in quite the same way everywhere.
+**They measure a mixture.** The ratio of the areas is the ratio of the atoms. Whoever knows it well can say from where a sample comes, or how old it is, because nature does not mix isotopes in the same way everywhere.
 
 But look at the record of 1960 once more. There the twins are more than a third as deep as their large neighbours. Has the gas too much ³⁷Cl? No. In the strong lines nearly all light of this colour is gone already. A line cannot swallow more than everything. So the strong one is cut short, and the weak one is not. Heights are not amounts. The next section is about that.
 
