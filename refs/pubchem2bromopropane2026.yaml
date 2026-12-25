@@ -1,0 +1,11 @@
+key: pubchem2bromopropane2026
+type: web
+title: "PubChem, compound 6358, 2-bromopropane"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/6358
+accessed: 2026-12-24
+open: true
+note: "Highly flammable liquid and vapour (H225), may damage fertility (H360F), may damage organs when a person meets it often (H373)."
+uses:
+  O3/11: "The hazard of 2-bromopropane at its first mention."

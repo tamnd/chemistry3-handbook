@@ -1,0 +1,15 @@
+key: fu2025
+type: article
+authors: [Gang Fu, Hongyi Wang, Wenqing Zhen, Xin Zhou, Li Yang, Jiaxu Zhang]
+title: "How Microsolvation Affects the Balance of Atomic Level Mechanism in Substitution and Elimination Reactions: Insights into the Role of Solvent Molecules in Inducing Mechanistic Transitions"
+journal: Molecules
+volume: "30"
+number: "3"
+year: 2025
+pages: "496"
+doi: 10.3390/molecules30030496
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11819716/
+open: true
+note: "Computed energies for hydroxide with one, two and three molecules of water and bromoethane, and for hydroxide in smooth water. Table 1 was read."
+uses:
+  O3/11: "The energy of the pass with one, two and three molecules of water."

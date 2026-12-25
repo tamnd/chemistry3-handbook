@@ -1,0 +1,14 @@
+key: xie2015
+type: article
+authors: [Jing Xie, Michael J. Scott, William L. Hase, Peter M. Hierl, Albert A. Viggiano]
+title: "Determination of the Temperature-Dependent OH⁻(H₂O) + CH₃I Rate Constant by Experiment and Simulation"
+journal: Zeitschrift für Physikalische Chemie
+volume: "229"
+number: "10-12"
+year: 2015
+pages: "1747-1763"
+doi: 10.1515/zpch-2015-0663
+open: false
+note: "Only the abstract was read. With one molecule of water the reaction in the gas is about 1.6 times slower."
+uses:
+  O3/11: "How much one molecule of water slows hydroxide with iodomethane in a gas."
