@@ -1,0 +1,14 @@
+key: wang2016london
+type: article
+authors: ["Gehui Wang", "Renyi Zhang", "Mario E. Gomez", "Lingxiao Yang", "Misti Levy Zamora", "and others"]
+title: "Persistent sulfate formation from London Fog to Chinese haze"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 113
+number: 48
+year: 2016
+pages: "13630-13635"
+doi: 10.1073/pnas.1616540113
+open: true
+note: "Sulfur dioxide becomes sulfate with nitrogen dioxide in water: in the drops of a cloud, or on fine grains with ammonia."
+uses:
+  E2/05: "How sulfur dioxide becomes acid in a drop of fog."

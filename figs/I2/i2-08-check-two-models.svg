@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-08-check-two-models from figs/I2/i2-08-check-two-models.py, function check_two_models; fig:mlo-check-models -->
-<metadata id="m3-figure">{"name": "i2-08-check-two-models", "source": "figs/I2/i2-08-check-two-models.py", "function": "check_two_models", "labels": ["fig:mlo-check-models"], "sha256": "6433c1dd1db9236a20b9c5d9e10bd87738345e026552eced2c8e1f89e439ab0c", "kind": "drawing", "alt": "Six cards with questions. A: how many levels has a square complex? B: why is the gap with fluoride smaller than with cyanide? C: is an ion with d8 drawn to a magnet? D: why is C to O longer in chromium hexacarbonyl than free? E: how much energy frees one ligand? F: which electrons are lifted by red light?"}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-check-two-models", "source": "figs/I2/i2-08-check-two-models.py", "function": "check_two_models", "labels": ["fig:mlo-check-models"], "sha256": "8e2ac740d768e888d3c9ea60470c508b4d58c762ba7e5c255fb5ac1493472cdb", "kind": "drawing", "alt": "Six cards with questions. A: how many levels has a square complex? B: why is the gap with fluoride smaller than with cyanide? C: is an ion with d8 drawn to a magnet? D: why is C to O longer in chromium hexacarbonyl than free? E: how much energy frees one ligand? F: which electrons are lifted by red light?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ One mole of carbon dioxide, taken apart on paper. One mole of C atoms has 12.01 
 :::
 
 @fig:pct-one-mole-taken-apart shows the two piles. How large is the part of carbon? In words: *grams of the element in one mole, divided by the grams of the whole mole*. For carbon this is
-$$ \frac{12.01\ \text{g}}{44.01\ \text{g}} = 0.273 = 27.3\ \%. $$
+$$ \frac{\qty{12.01}{}\ \text{g}}{\qty{44.01}{}\ \text{g}} = \qty{0.273}{} = \qty{27.3}{}\ \%. $$
 The rest is oxygen: $32.00 / 44.01 = 0.727$, or 72.7 %. The two parts make 100 %, and this is your first check.
 
 ::: informal (In this book we say)
@@ -42,9 +42,9 @@ What percent of the mass of water is hydrogen?
 *Guess.* Write down a number. Two of three atoms are hydrogen, but each of them is light.
 
 *Solve.* One mole of water has 2 moles of H atoms and 1 mole of O atoms:
-$$ 2 \times 1.008\ \text{g} + 16.00\ \text{g} = 18.02\ \text{g}. $$
+$$ 2 \times \qty{1.008}{}\ \text{g} + \qty{16.00}{}\ \text{g} = \qty{18.02}{}\ \text{g}. $$
 The part of hydrogen is
-$$ w = \frac{2 \times 1.008\ \text{g}}{18.02\ \text{g}} = 0.112 = 11.2\ \%. $$
+$$ w = \frac{2 \times \qty{1.008}{}\ \text{g}}{\qty{18.02}{}\ \text{g}} = \qty{0.112}{} = \qty{11.2}{}\ \%. $$
 
 *Look back.* In your head: 2 of 18 is one of 9, and that is 11 %. The oxygen has $100 - 11.2 = 88.8$ %. So a tenth was the best guess, and @fig:pct-water-in-two-bars shows why. There are many hydrogen atoms, but each has only a sixteenth of the mass of an oxygen atom.
 :::
@@ -79,7 +79,7 @@ Two white fertilizers stand in a shop: urea, $\ce{CO(NH2)2}$, and ammonium sulfa
 *Guess.* Both formulas have two N. So is it the same?
 
 *Solve.* Both have $2 \times 14.01 = 28.02$ g of nitrogen in one mole. But the moles differ. One mole of urea has 60.06 g, and one mole of ammonium sulfate has 132.1 g:
-$$ w_\text{urea} = \frac{28.02}{60.06} = 0.467, \qquad w_\text{sulfate} = \frac{28.02}{132.1} = 0.212. $$
+$$ w_\text{urea} = \frac{\qty{28.02}{}}{\qty{60.06}{}} = \qty{0.467}{}, \qquad w_\text{sulfate} = \frac{\qty{28.02}{}}{\qty{132.1}{}} = \qty{0.212}{}. $$
 
 *Look back.* In your head: 28 of 60 is a little less than a half, and 28 of 132 is about a fifth. So 100 g of urea have 46.7 g of nitrogen, and 100 g of ammonium sulfate have 21.2 g. @fig:pct-two-fertilizers shows both. The two N in the formulas were not enough to know. You also need the rest of the formula.
 :::

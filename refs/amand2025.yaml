@@ -1,0 +1,13 @@
+key: amand2025
+type: dataset
+authors: ["Thibaut Amand", "Marjorie Olivier", "Leonardo Bertolucci Coelho"]
+title: "Potentiodynamic polarisation curves and pitting descriptors of 316L stainless steel in NaCl electrolyte"
+publisher: Zenodo
+year: 2025
+doi: 10.5281/zenodo.15284154
+url: https://zenodo.org/records/15284154
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0. Version 2 of 25 April 2025. 84 curves, 28 in each of three waters. The numbers are in data/P7/skin-316l."
+uses:
+  P7/12: "One curve of a steel with a skin, the flat part, and the potentials at which 83 pieces broke."
