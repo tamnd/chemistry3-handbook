@@ -1,0 +1,2 @@
+- Added: the front pages of Volume E2, with a preface, four ways through the book, the list of things for the home labs and twelve questions to see if you are ready.
+- Added: the back pages of Volume E2, with the answers, a card for checking a sentence, tables, signs, words, open questions and the sources of the data.

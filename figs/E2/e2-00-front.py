@@ -152,7 +152,8 @@ def a_range(c):
 
 NICE = {"red-cabbage": "red cabbage", "coffee-filter": "coffee filters, white", "measuring-jug": "measuring jug", "pocket-scale": "pocket scale, 0.01 g",
         "safety-glasses": "safety glasses", "cloth": "white cotton cloth", "rain-water": "rain water", "syringe": "syringe, no needle", "hand-lens": "hand lens",
-        "vinegar": "vinegar, 5 percent", "sand": "washed play sand", "cress-seeds": "cress seeds, for eating", "warm-water": "warm water", "paper": "paper"}
+        "vinegar": "vinegar, 5 percent", "sand": "washed play sand", "cress-seeds": "cress seeds, for eating", "warm-water": "warm water", "paper": "paper",
+        "phone": "phone with a barometer"}
 
 
 def largest(amounts):
@@ -167,7 +168,7 @@ def largest(amounts):
 
 
 @figure("e2-00-kit-matrix", size=(FULL, 3.6), kind="drawing",
-        alt="A table of the things of the ten home labs. Each row is one thing, each column one chapter, and a dot stands where the lab of the chapter uses the thing. Safety glasses have a dot in every column. The last column has the largest amount for one time.")
+        alt="A table of the things of the ten home labs. Each row is one thing, each column one chapter, and a dot stands where the lab of the chapter uses the thing. Safety glasses have a dot in every column but that of Chapter 3. The last column has the largest amount for one time.")
 def kit_matrix(c):
     page(c, FULL, 3.6)
     things = materials()

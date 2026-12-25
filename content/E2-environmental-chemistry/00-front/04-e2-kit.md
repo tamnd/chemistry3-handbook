@@ -6,7 +6,7 @@ title: The kit and the rules
 
 ## What to buy, and what is there {#sec:e2-what-to-buy}
 
-Ten chapters have a home lab. Chapters 4, 6, 10 and 14 have none, and you can answer everything in them with a pencil. @fig:e2-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. Cups, plates, spoons, bowls and trays are only on the lab page.
+Ten chapters have a home lab. Chapters 4, 6, 10 and 14 have none, and you can answer everything in them with a pencil. @fig:e2-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. Cups, plates, spoons, bowls and trays are only on the lab page. The lab of Chapter 3 needs no substance, only a telephone that can measure the pressure of the air.
 
 ::: figure fig:e2-kit-matrix {fig=e2-00-kit-matrix width=1}
 What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing. The column on the right is the largest amount for one time.

@@ -18,11 +18,14 @@ COLOUR = {n: GREY if n < 3 or n > 12 else AIR if n < 7 else WATER if n < 10 else
 
 
 def materials():
-    """{name: {chapter: amount in words}} of the home labs, from the attribute `materials` of each lab block."""
+    """{name: {chapter: amount in words}} of the home labs, from the attribute `materials` of each lab block. A lab without this attribute
+    needs no substance; the lab of Chapter 3 has a phone that knows the pressure."""
     out = {}
     for path in sorted(CONTENT.glob("[0-9][0-9]-*/*.md")):
         for line in re.findall(r"^:::+ lab [^\n]*", path.read_text(encoding="utf-8"), re.MULTILINE):
             found = re.search(r'materials="([^"]*)"', line)
+            if "kind=home" in line and not found:
+                out.setdefault("phone", {})[int(path.parent.name[:2])] = "1 piece"
             if "kind=home" in line and found:
                 for part in found[1].split(", "):
                     name, _, amount = part.partition(" ")
