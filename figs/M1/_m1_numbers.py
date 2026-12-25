@@ -28,8 +28,10 @@ MONOMER, INITIATOR, KD, SHARE = 0.67, 0.05, 1.10e-5, 0.64    # mol/L, mol/L, 1/s
 STYRENE = (-70.0, -104.0)
 CEILING = {"α-methylstyrene": 66, "isobutene": 175, "methyl methacrylate": 198, "styrene": 395, "isoprene": 466, "butadiene": 585, "ethene": 610}
 
-# Table F: the two reactivity ratios
+# Table F: the two reactivity ratios. The second number of the fluorostyrene pair is the printed one; the points of the same paper ask
+# for 0.81 (data/M1/copolymer-points)
 RATIOS = {"styrene and methyl methacrylate": (0.44, 0.44), "pentafluorostyrene and methyl methacrylate": (3.50, 0.20),
+          "methyl methacrylate and dibutyl itaconate": (3.53, 0.38),
           "maleic anhydride and styrene": (0.01, 0.02)}
 
 # Table G: glass transition and melting, in degrees Celsius, from the lower to the upper number
