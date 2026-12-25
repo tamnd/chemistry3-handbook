@@ -10,6 +10,12 @@ Atoms in a molecule hold hands all the time. Think of a molecule that has got a 
 
 What makes a dance special? It keeps its form. Water in the dance at 1595 cm⁻¹ opens and closes its angle, and the bonds have almost nothing to do. If nothing disturbs the molecule, it will still do only this after a million swings. A single bond that you have pulled out does not keep its form. Soon the other bond moves, too.
 
+You can see the sum in @fig:nmd-by-hand. One H atom of water is pulled away from its place, and then it is left to itself. The curve of this atom looks wild. But it is the sum of three regular curves, one for each dance.
+
+::: figure fig:nmd-by-hand {fig=p5-06-normal-modes-by-hand width=1 interactive=normal-modes-by-hand}
+One H atom of water was pulled out along its bond. Top: how far this bond is stretched in the first 60 fs. The three lower curves are the parts of the three dances. All is computed from the springs of @sec:nmd-three-springs. In the moving picture you choose how the atom is pulled.
+:::
+
 This is why the light knows the dances and not the bonds. A wave with one frequency pushes in one beat. A motion that has *one* beat can answer it. A bond has two beats mixed together, so it is no partner for this wave.
 
 @fig:nmd-dances has the dances of two molecules. The arrows show where each atom goes. In the next half of the swing all arrows turn round. Look at the oxygen in water: it moves, too, but little, because it is heavy.

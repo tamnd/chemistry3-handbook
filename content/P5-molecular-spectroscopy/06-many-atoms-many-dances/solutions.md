@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:nmd-count
-1. Benzene. It has 12 atoms, so $3 \cdot 12 - 6 = 30$ dances. The number 24 in the picture comes from counting two arrows for each atom.
+1. Ethene, $\ce{C2H4}$. It has six atoms, so $3 \cdot 6 - 6 = 12$ dances. The number 10 in the picture comes from counting two dances for each of the five bonds.
 2. Ethyne lies on one line: $3 \cdot 4 - 5 = 7$. Formaldehyde does not: $3 \cdot 4 - 6 = 6$.
 3. Draw the molecule and hold it before a mirror. The left bond has become the right one, and the molecule is the same as before. So a line that belongs only to the left bond would belong only to the right one as well.
 :::
