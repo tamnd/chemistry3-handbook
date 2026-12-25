@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a2-10-hmbc-over-the-wall from figs/A2/a2-10-hmbc-over-the-wall.py, function wall; fig:crs-over-the-wall -->
-<metadata id="m3-figure">{"name": "a2-10-hmbc-over-the-wall", "source": "figs/A2/a2-10-hmbc-over-the-wall.py", "function": "wall", "labels": ["fig:crs-over-the-wall"], "sha256": "357c174c8d0444fb91dde2a7723a3d15430090a1868450adfbacdfbb4c86e641", "kind": "spectrum", "sidecar": "1a533bab3a711206c56d623e003bc683e13825de123b8efcfcf3c708b2aae3dd", "alt": "Left a narrow strip of the measured HMBC map of linalool, around the proton shift 1.28 ppm. Three tall spots stand at the carbon lines F 42.0, E 73.5 and A 145.0. Right the part of the molecule around the C-OH: three dashed arrows go from the CH3 to E over two bonds and to A, the CH of the CH2=CH group, and to F over three bonds."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-hmbc-over-the-wall", "source": "figs/A2/a2-10-hmbc-over-the-wall.py", "function": "wall", "labels": ["fig:crs-over-the-wall"], "sha256": "f0cc02824628624749ed55f7dd7e19ec64f4d0362b970e2a7ea2806aa7ebe471", "kind": "spectrum", "sidecar": "1a533bab3a711206c56d623e003bc683e13825de123b8efcfcf3c708b2aae3dd", "alt": "Left a narrow strip of the measured HMBC map of linalool, around the proton shift 1.28 ppm. Three tall spots stand at the carbon lines F 42.0, E 73.5 and A 145.0. Right the part of the molecule around the C-OH: three dashed arrows go from the CH3 to E over two bonds and to A, the CH of the CH2=CH group, and to F over three bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
