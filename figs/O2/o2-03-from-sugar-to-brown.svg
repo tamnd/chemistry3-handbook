@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o2-03-from-sugar-to-brown from figs/O2/o2-03-from-sugar-to-brown.py, function brown; fig:imi-sugar-brown -->
-<metadata id="m3-figure">{"name": "o2-03-from-sugar-to-brown", "source": "figs/O2/o2-03-from-sugar-to-brown.py", "function": "brown", "labels": ["fig:imi-sugar-brown"], "sha256": "3e7a1c9d905cb08d27c9a43cb73c70bbaec9dd0a7e8b3a6d117b48fad772fbf0", "kind": "mechanism", "alt": "Glucose as an open chain with an aldehyde group, and an amine with R, give an imine, and water leaves: the letters A and L. From the imine many arrows go out in all directions. Three of them have words: the smell of bread, the smell of roast, large brown molecules. The others end at a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-from-sugar-to-brown", "source": "figs/O2/o2-03-from-sugar-to-brown.py", "function": "brown", "labels": ["fig:imi-sugar-brown"], "sha256": "8e204d626443603609549ea10bf713a5da3a1c7614e7d49a37e5062f43ea1a9d", "kind": "mechanism", "alt": "Glucose as an open chain with an aldehyde group, and an amine with R, give an imine, and water leaves: the letters A and L. From the imine many arrows go out in all directions. Three of them have words: the smell of bread, the smell of roast, large brown molecules. The others end at a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

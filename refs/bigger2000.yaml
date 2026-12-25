@@ -1,0 +1,15 @@
+key: bigger2000
+type: article
+title: "Quinine Fluorescence Quenching at Low Ionic Strength"
+authors: [S. W. Bigger, P. J. Watkins, B. Verity]
+journal: International Journal of Chemical Kinetics
+year: 2000
+volume: 32
+issue: 8
+pages: "473-477"
+doi: 10.1002/1097-4601(2000)32:8<473::AID-KIN4>3.0.CO;2-9
+accessed: 2026-12-24
+open: false
+note: "Read in the copy of a course at Colorado State University."
+uses:
+  A3/05: "The bumps with chloride work less often when more salt is in the water."

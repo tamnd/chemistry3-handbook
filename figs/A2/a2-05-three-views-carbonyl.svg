@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="119.95pt" viewBox="0 0 377.51 119.95">
 <!-- figure a2-05-three-views-carbonyl from figs/A2/a2-05-three-views-carbonyl.py, function views; fig:ifr-three-views-carbonyl -->
-<metadata id="m3-figure">{"name": "a2-05-three-views-carbonyl", "source": "figs/A2/a2-05-three-views-carbonyl.py", "function": "views", "labels": ["fig:ifr-three-views-carbonyl"], "sha256": "5a981eb06426e0aaa5c180318a0d3d533a49bfc7b4b61657e9b94b6a9f6ae244", "kind": "three-views", "alt": "Three views of a C=O. What you see: a deep valley at 1715. What the particles do: a carbon and an oxygen atom go apart, and then they come together. What the symbols say: 130.28 times the root of 1188 over 6.856 is 1715."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-three-views-carbonyl", "source": "figs/A2/a2-05-three-views-carbonyl.py", "function": "views", "labels": ["fig:ifr-three-views-carbonyl"], "sha256": "d8ad6ba6f5f008cabaeb9b2f67dc5fab6d982d2416ef8e533483c69ac2eb67cb", "kind": "three-views", "alt": "Three views of a C=O. What you see: a deep valley at 1715. What the particles do: a carbon and an oxygen atom go apart, and then they come together. What the symbols say: 130.28 times the root of 1188 over 6.856 is 1715."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

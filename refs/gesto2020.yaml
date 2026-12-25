@@ -1,0 +1,15 @@
+key: gesto2020
+type: article
+authors: [D. S. Gesto, C. M. S. Pereira, N. M. F. S. Cerqueira, S. F. Sousa]
+title: "An atomic-level perspective of HMG-CoA-reductase: the target enzyme to treat hypercholesterolemia"
+journal: Molecules
+volume: 25
+number: 17
+year: 2020
+pages: "3891"
+doi: 10.3390/molecules25173891
+accessed: 2026-12-24
+open: true
+note: "We read the part on the steps of the reaction. Licence CC BY 4.0."
+uses:
+  B1/09: "The half finished stage."

@@ -1,0 +1,11 @@
+key: wikipediaplatelet2026
+type: web
+title: "Platelet"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Platelet
+accessed: 2026-12-24
+open: true
+note: "No nucleus, and a life of eight to nine days. The papers that the page cites were not opened."
+uses:
+  B1/09: "The cells that cannot make new enzyme."
