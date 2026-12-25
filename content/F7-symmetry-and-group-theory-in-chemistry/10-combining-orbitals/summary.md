@@ -15,7 +15,7 @@ From the clouds of the atoms to the levels: do all moves, multiply by the charac
 5. *A mixture of full orbitals does not change the cloud* (@prop:cmb-two-pictures). So the bonds and the levels of methane are two pictures of the same eight electrons.
 6. *The table of the hexagon grows from three rows* (@sec:cmb-d6h), and it finds the six combinations of benzene without an equation for the energy (@ex:cmb-benzene-six).
 
-So far the outer atoms brought one cloud each, and the middle atom had s and p. What happens when the middle atom brings five d clouds and six neighbors stand around it? Then the rows split the five into two and three, and you get colors. That is Chapter 11.
+So far the outer atoms brought one cloud each, and the middle atom had s and p. What happens when the middle atom brings five d clouds and six neighbours stand around it? Then the rows split the five into two and three, and you get colours. That is Chapter 11.
 
 ## Formulas
 
@@ -24,7 +24,7 @@ So far the outer atoms brought one cloud each, and the middle atom had s and p. 
 | $S = \int f g\,\mathrm dV$ | zero for two different rows | it does not say how strong a bond is |
 | $S(\theta) = S_0\cos\theta$ | a ball that goes round a p cloud at one distance | for d clouds, and if the distance changes |
 | $\hat P_i = \frac{l_i}{h}\sum_R \chi_i(R)\,R$ | the part of a function that is in the row $i$ | it gives only one member of a pair at a time; in a row with complex numbers take the conjugate character |
-| $\alpha + x\beta$, neighbors add up to $x$ times the atom | the energies of flat rings and chains | if the distances are not equal; for numbers that must be exact |
+| $\alpha + x\beta$, neighbours add up to $x$ times the atom | the energies of flat rings and chains | if the distances are not equal; for numbers that must be exact |
 
 ## Signs
 
@@ -34,7 +34,7 @@ So far the outer atoms brought one cloud each, and the middle atom had s and p. 
 | $\hat P_i$ | the sum over the moves for the row $i$ | @sec:cmb-projection |
 | $l_i$ | the first number of the row $i$ | @sec:cmb-projection |
 | $2\mathrm{a_1}$, $1\mathrm e$ | names of orbitals: a number from below and the row in small letters | @prop:cmb-names-in-small-letters |
-| $\alpha$, $\beta$ | the energy of one cloud, and the energy for each neighbor | @sec:cmb-one-two-two-one |
+| $\alpha$, $\beta$ | the energy of one cloud, and the energy for each neighbour | @sec:cmb-one-two-two-one |
 
 ## Six questions for tomorrow
 

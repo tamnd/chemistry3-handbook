@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.16pt" height="111.67pt" viewBox="0 0 288.16 111.67">
 <!-- figure f7-10-check-ring-of-five from figs/F7/f7-10-check-ring-of-five.py, function rings; fig:cmb-check-ring -->
-<metadata id="m3-figure">{"name": "f7-10-check-ring-of-five", "source": "figs/F7/f7-10-check-ring-of-five.py", "function": "rings", "labels": ["fig:cmb-check-ring"], "sha256": "24eab5138d4d2e8424c5e56cb9e30322411f346d61872ea9a8551c19c189009e", "kind": "drawing", "alt": "Left a hexagon. Its places have the numbers 1, minus 1, 0, 1, minus 1, 0. Right a ring of five with the signs plus, minus, plus, minus, plus. At one side of this ring two plus signs are neighbors."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-check-ring-of-five", "source": "figs/F7/f7-10-check-ring-of-five.py", "function": "rings", "labels": ["fig:cmb-check-ring"], "sha256": "2d3c065b0ac4c39b5ca38510da428c9e1e5bf416cdf9e8fb60b5dc616f260e9c", "kind": "drawing", "alt": "Left a hexagon. Its places have the numbers 1, minus 1, 0, 1, minus 1, 0. Right a ring of five with the signs plus, minus, plus, minus, plus. At one side of this ring two plus signs are neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

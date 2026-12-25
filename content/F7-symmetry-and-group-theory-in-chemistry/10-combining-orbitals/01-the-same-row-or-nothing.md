@@ -74,13 +74,13 @@ Can the s orbital meet $x^2 - y^2$? Both mirrors keep it, since squares do not n
 The second half of the example has a warning in it. If the first two moves find nothing, it does not follow that the pair can meet. You must have looked at all moves, or at the table.
 
 ::: misconception mis:cmb-touch (Orbitals combine when they touch)
-**The idea:** Two clouds of neighboring atoms lie in each other. So they combine, and there is a bond.
+**The idea:** Two clouds of neighbouring atoms lie in each other. So they combine, and there is a bond.
 
 **What is true:** The overlap is a sum with signs. If one move of the molecule keeps one cloud and reverses the other, plus and minus are equally large, and the sum is zero at each distance (@sec:cmb-touch). The other direction is true: clouds that are far apart have nearly no overlap, also in the same row. So the row says whether they *may* combine, and the distance says how much. We know of no study on this slip.
 :::
 
 ::: figure fig:cmb-error-neighbours {fig=f7-10-error-neighbour-only width=0.95}
-At the left the idea of an orbital between each two neighbors that touch. At the right the same three atoms with their signs.
+At the left the idea of an orbital between each two neighbours that touch. At the right the same three atoms with their signs.
 :::
 
 ::: figure fig:cmb-check-twelve {fig=f7-10-check-can-they-meet width=1}

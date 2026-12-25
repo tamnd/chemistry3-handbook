@@ -40,9 +40,9 @@ With this table you can finish the slip of paper from the opening. The nine sums
 
 ## Counting things {#sec:apt-counting}
 
-Now to the colored balls. An octahedron with two red and four blue corners can be painted in fifteen ways: $6 \times 5/2$ choices for the red corners. Turn one of these fifteen in your hand, and it becomes another one of the fifteen. So the fifteen drawings fall into heaps. Two drawings are in one heap if a turn makes the one from the other. A heap is one *thing*. How many heaps are there?
+Now to the coloured balls. An octahedron with two red and four blue corners can be painted in fifteen ways: $6 \times 5/2$ choices for the red corners. Turn one of these fifteen in your hand, and it becomes another one of the fifteen. So the fifteen drawings fall into heaps. Two drawings are in one heap if a turn makes the one from the other. A heap is one *thing*. How many heaps are there?
 
-For two red balls you can see it. Either they stand opposite each other or they are neighbors. That is easy because the numbers are small. For two red, two blue and two green balls there are 90 drawings, and nobody sees the heaps at a glance.
+For two red balls you can see it. Either they stand opposite each other or they are neighbours. That is easy because the numbers are small. For two red, two blue and two green balls there are 90 drawings, and nobody sees the heaps at a glance.
 
 ::: figure fig:apt-two-red {fig=f7-07-two-red-balls width=1 interactive=two-red-balls}
 The fifteen drawings of two red balls. Three of them are one thing, seen from three sides. The twelve others are the second thing.
@@ -62,12 +62,12 @@ $$ \text{number of different things} = \frac1h \sum_R (\text{number of drawings 
 *This is proved for each group*, because @der:apt-count-of-ones is. No table is needed, only the moves. Now you need only five turns, one for each class. For each of them you count the drawings that stay, among the ninety.
 
 ::: example ex:apt-octahedron-two-red (Two red, four blue)
-A turn leaves a drawing as it is if each ball goes to a place with its own color.
+A turn leaves a drawing as it is if each ball goes to a place with its own colour.
 
 - *$E$, one move.* It leaves all 15.
-- *$C_3$, eight moves.* It moves the corners round in two rings of three. Each ring must have one color. Two red balls cannot fill a ring of three: 0.
+- *$C_3$, eight moves.* It moves the corners round in two rings of three. Each ring must have one colour. Two red balls cannot fill a ring of three: 0.
 - *$C_2'$, six moves.* It exchanges the corners in three pairs. The red balls must be one of the pairs: 3.
-- *$C_4$, six moves.* Two corners stay, and four go round. The four must have one color, so the two that stay are red: 1.
+- *$C_4$, six moves.* Two corners stay, and four go round. The four must have one colour, so the two that stay are red: 1.
 - *$C_2$, three moves.* Two corners stay, and there are two pairs. The red balls are the two that stay or one of the pairs: 3.
 
 $$ \frac{1\cdot15 + 8\cdot0 + 6\cdot3 + 6\cdot1 + 3\cdot3}{24} = \frac{48}{24} = 2 $$
@@ -81,9 +81,9 @@ One turn of each class, looked at along its axis, and the red pairs that it leav
 The number of drawings that each of the 24 turns leaves. The mean height is 2, and this is the number of different things.
 :::
 
-## More colors, and hands {#sec:apt-more-colors}
+## More colours, and hands {#sec:apt-more-colors}
 
-*Three red and three blue.* There are $6\cdot5\cdot4/6 = 20$ drawings. $E$ leaves 20. A $C_3$ leaves 2: its two rings have one color each. $C_2'$ and $C_4$ leave none, because pairs and a ring of four cannot make three red ones. A half turn $C_2$ leaves 4: one of the two corners that stay is red, and so is one of the two pairs. The mean is $(20 + 8\cdot2 + 3\cdot4)/24 = 2$.
+*Three red and three blue.* There are $6\cdot5\cdot4/6 = 20$ drawings. $E$ leaves 20. A $C_3$ leaves 2: its two rings have one colour each. $C_2'$ and $C_4$ leave none, because pairs and a ring of four cannot make three red ones. A half turn $C_2$ leaves 4: one of the two corners that stay is red, and so is one of the two pairs. The mean is $(20 + 8\cdot2 + 3\cdot4)/24 = 2$.
 
 ::: figure fig:apt-three-three {fig=f7-07-three-and-three width=1 interactive=three-and-three}
 The two ways to have three of each: three at the corners of one face, or three in a belt round the middle. Chemists call them *fac* and *mer*.
@@ -96,13 +96,13 @@ How many forms has a complex $\ce{[MA2B2C2]}$?
 
 *Drawings.* $6!/(2\cdot2\cdot2) = 90$.
 
-*What each turn leaves.* $E$: 90. $C_3$: 0, since no color is there three times. $C_2'$ exchanges three pairs, and each pair must have one color: $3\cdot2\cdot1 = 6$. $C_4$ needs four of one color: 0. $C_2$ has two corners that stay and two pairs. The two that stay must have one color too, because each color is there twice: 6.
+*What each turn leaves.* $E$: 90. $C_3$: 0, since no colour is there three times. $C_2'$ exchanges three pairs, and each pair must have one colour: $3\cdot2\cdot1 = 6$. $C_4$ needs four of one colour: 0. $C_2$ has two corners that stay and two pairs. The two that stay must have one colour too, because each colour is there twice: 6.
 
 $$ \frac{90 + 6\cdot6 + 3\cdot6}{24} = \frac{144}{24} = 6 $$
 
 *And with mirrors?* Now let the 48 moves of the whole octahedron act, so that a thing and its mirror image count as one. The inversion leaves 6, a mirror $\sigma_\mathrm{d}$ leaves 6, a mirror $\sigma_\mathrm{h}$ leaves 18, and $S_4$ and $S_6$ leave none. The mean is $(144 + 6 + 6\cdot6 + 3\cdot18)/48 = 240/48 = 5$.
 
-*Six and five.* With turns only you find one more. So exactly one of the five shapes comes as a pair of hands: two forms that are mirror images of each other and cannot be turned into each other (@sec:fbd-mirror-picture). It is the one in which no color stands opposite itself.
+*Six and five.* With turns only you find one more. So exactly one of the five shapes comes as a pair of hands: two forms that are mirror images of each other and cannot be turned into each other (@sec:fbd-mirror-picture). It is the one in which no colour stands opposite itself.
 :::
 
 ::: figure fig:apt-two-two-two {fig=f7-07-two-two-two width=1 interactive=two-two-two}

@@ -74,7 +74,7 @@ So the two dots of the school drawing have a good place here. In ammonia there i
 Two diagrams with the same rows, the same lines and the same number of levels. The table allows both of them. A lamp decides.
 :::
 
-There is one help, and it comes from outside of the table. A combination with more changes of sign between neighbors usually lies higher, because each change of sign empties the space between two atoms. In @sec:cmb-six this will be enough to sort six levels.
+There is one help, and it comes from outside of the table. A combination with more changes of sign between neighbours usually lies higher, because each change of sign empties the space between two atoms. In @sec:cmb-six this will be enough to sort six levels.
 
 ::: figure fig:cmb-check-lines {fig=f7-10-check-line-or-no-line width=0.95}
 For the check: a level diagram for a flat molecule with the box $\mathrm{D_{3h}}$. Two of its lines cannot be there.

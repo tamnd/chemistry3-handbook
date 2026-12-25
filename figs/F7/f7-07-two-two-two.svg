@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure f7-07-two-two-two from figs/F7/f7-07-two-two-two.py, function six; fig:apt-two-two-two -->
-<metadata id="m3-figure">{"name": "f7-07-two-two-two", "source": "figs/F7/f7-07-two-two-two.py", "function": "six", "labels": ["fig:apt-two-two-two"], "sha256": "42b970b97a123467ff477dffc6ce7c7b1db1ab15f468d6c9adeefc2566646807", "kind": "drawing", "alt": "Six octahedra with two red, two blue and two green corners. In the first each color stands opposite itself. In the next three only one color does: red, blue or green. In the last two no color does. A broken orange line stands between these two, and each is the mirror picture of the other."}</metadata>
+<metadata id="m3-figure">{"name": "f7-07-two-two-two", "source": "figs/F7/f7-07-two-two-two.py", "function": "six", "labels": ["fig:apt-two-two-two"], "sha256": "4e9d0e47dfe091ad353ed6830a608157d03aab1abb4ba361c7932dff50e66173", "kind": "drawing", "alt": "Six octahedra with two red, two blue and two green corners. In the first each colour stands opposite itself. In the next three only one colour does: red, blue or green. In the last two no colour does. A broken orange line stands between these two, and each is the mirror picture of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

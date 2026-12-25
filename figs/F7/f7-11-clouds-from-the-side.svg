@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure f7-11-clouds-from-the-side from figs/F7/f7-11-clouds-from-the-side.py, function twelve; fig:oct-side-clouds -->
-<metadata id="m3-figure">{"name": "f7-11-clouds-from-the-side", "source": "figs/F7/f7-11-clouds-from-the-side.py", "function": "twelve", "labels": ["fig:oct-side-clouds"], "sha256": "2bbd85a8d87eba7d08ea6b36bcbe46376c43ace3fcf23dfa6053d89c734c4901", "kind": "orbital", "alt": "Left: six balls on the corners of an octahedron. Each has two arrows across its bond. The arrows along x are orange, those along y are green and those along z are blue, four of each color. Right: one ligand on the bond to the metal, with two clouds of two lobes each, which stand across the bond and at right angles to each other."}</metadata>
+<metadata id="m3-figure">{"name": "f7-11-clouds-from-the-side", "source": "figs/F7/f7-11-clouds-from-the-side.py", "function": "twelve", "labels": ["fig:oct-side-clouds"], "sha256": "296763669a6f653caf40ea7bdfd535c07fe535aea94cd633d399cffe96359def", "kind": "orbital", "alt": "Left: six balls on the corners of an octahedron. Each has two arrows across its bond. The arrows along x are orange, those along y are green and those along z are blue, four of each colour. Right: one ligand on the bond to the metal, with two clouds of two lobes each, which stand across the bond and at right angles to each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

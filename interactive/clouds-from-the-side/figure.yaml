@@ -1,5 +1,5 @@
 # F7, chapter 11. The twelve clouds across the bonds, sorted into four sets of three combinations. The still picture is figs/F7/f7-11-clouds-from-the-side.py.
-# Four clouds make one combination. The gray lines are the eight clouds that have no part in it.
+# Four clouds make one combination. The grey lines are the eight clouds that have no part in it.
 uses: space
 inputs:
   - key: set

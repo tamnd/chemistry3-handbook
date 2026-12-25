@@ -9,7 +9,7 @@ INK = {"A1": TURN, "E": MIRROR}
 
 
 @figure("f7-10-ammonia-diagram-by-rows", size=(FULL, 3.6), kind="drawing",
-        alt="Three columns of levels. At the left the nitrogen atom: 2s of the row a1, 2p along z of a1, and the pair 2p along x and y of e. At the right the hydrogen atoms: a pair e and one a1. In the middle ammonia from below: 2a1 at 26.8, the pair 1e at 16.6 with four electrons, and 3a1 at 10.93 electronvolts. On top two empty levels, 4a1 and the pair 2e. Lines of one color join equal rows.")
+        alt="Three columns of levels. At the left the nitrogen atom: 2s of the row a1, 2p along z of a1, and the pair 2p along x and y of e. At the right the hydrogen atoms: a pair e and one a1. In the middle ammonia from below: 2a1 at 26.8, the pair 1e at 16.6 with four electrons, and 3a1 at 10.93 electronvolts. On top two empty levels, 4a1 and the pair 2e. Lines of one colour join equal rows.")
 def ammonia(c):
     page(c, FULL, 3.6)
 

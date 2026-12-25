@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:cmb-benzene
-1. The pattern 1, −1, 0, 1, −1, 0 has four changes of sign and is in $\mathrm{e_{2u}}$. Atom 1 has the neighbors −1 and 0, so $x = -1$. It is a mixture of the two members in the table.
+1. The pattern 1, −1, 0, 1, −1, 0 has four changes of sign and is in $\mathrm{e_{2u}}$. Atom 1 has the neighbours −1 and 0, so $x = -1$. It is a mixture of the two members in the table.
 2. After one trip round the ring you are back at the first sign. Each change exchanges plus and minus, so their number is even.
 3. All rows with a positive number for $\sigma_\mathrm h$: $\mathrm{A_{1g}}$, $\mathrm{A_{2g}}$, $\mathrm{E_{2g}}$, $\mathrm{B_{1u}}$, $\mathrm{B_{2u}}$ and $\mathrm{E_{1u}}$. This mirror turns *every* cloud over, so each combination changes its sign.
 4. No. A turn by one place moves the spot where two equal signs meet. The new pattern is neither the old one nor its opposite.
@@ -100,7 +100,7 @@ title: Solutions
 :::
 
 ::: solution exr:cmb-triangle-or-chain
-(a) In (1, 1, 1) each atom has two neighbors with 1, so $x = 2$. In (2, −1, −1) atom 1 has 2, and its neighbors add up to −2, so $x = -1$. In (0, 1, −1) atom 2 has 1 and its neighbors give $0 - 1 = -1$, so $x = -1$. Atom 1 has 0, and its neighbors give $1 - 1 = 0$, as it must be.
+(a) In (1, 1, 1) each atom has two neighbours with 1, so $x = 2$. In (2, −1, −1) atom 1 has 2, and its neighbours add up to −2, so $x = -1$. In (0, 1, −1) atom 2 has 1 and its neighbours give $0 - 1 = -1$, so $x = -1$. Atom 1 has 0, and its neighbours give $1 - 1 = 0$, as it must be.
 
 (b) In $(1, \sqrt2, 1)$ atom 1 sees $\sqrt2$, so $x = \sqrt2$. The middle atom sees $1 + 1 = 2 = \sqrt2 \cdot \sqrt2$. In (1, 0, −1) atom 1 sees 0 and the middle one sees 0, so $x = 0$. The last pattern gives $-\sqrt2$.
 
@@ -120,7 +120,7 @@ title: Solutions
 
 (b) Four columns count, with 1, 2, 1 and 2 moves. For $\mathrm{A_{2u}}$ the row has 1, −1, −1 and 1 there: $4 + 4 + 4 + 4 = 16$, and $16/16 = 1$. For $\mathrm{B_{2u}}$ the four numbers are the same, so it is in the set once. For $\mathrm{E_g}$ they are 2, 0, −2 and 0: $8 + 8 = 16$, so once. The directions are $1 + 2 + 1 = 4$.
 
-(c) (1, 1, 1, 1) with $x = 2$; (1, 0, −1, 0) and (0, 1, 0, −1) with $x = 0$, because the neighbors of an atom with a number are both empty; (1, −1, 1, −1) with $x = -2$.
+(c) (1, 1, 1, 1) with $x = 2$; (1, 0, −1, 0) and (0, 1, 0, −1) with $x = 0$, because the neighbours of an atom with a number are both empty; (1, −1, 1, −1) with $x = -2$.
 
 (d) Two electrons at $\alpha + 2\beta$ and two at $\alpha$ make $4\alpha + 4\beta$. This is the same as two separate double bonds. The ring gains nothing in this rule. Q1 goes on from here (@ex:huc-cyclobutadiene).
 :::
@@ -200,7 +200,7 @@ The first place gives $\tfrac43 + \tfrac13 + \tfrac13 = 2$, and the second one $
 
 (c) Two electrons and two orbitals of the same energy: by Hund's rule each of them gets an orbital of its own. So there are two electrons without a partner.
 
-(d) With 6 electrons nothing is half full. With 4 or 8 a pair of orbitals is half full, and then the ring can often gain energy if it gives up its regular shape. The rule used here knows only equal neighbors in a ring and cannot show this. So it is a suggestion. Q1 does the calculation for the ring of four (@ex:huc-cyclobutadiene).
+(d) With 6 electrons nothing is half full. With 4 or 8 a pair of orbitals is half full, and then the ring can often gain energy if it gives up its regular shape. The rule used here knows only equal neighbours in a ring and cannot show this. So it is a suggestion. Q1 does the calculation for the ring of four (@ex:huc-cyclobutadiene).
 :::
 
 ::: answer exr:cmb-one-pattern-two-views
@@ -208,7 +208,7 @@ The first place gives $\tfrac43 + \tfrac13 + \tfrac13 = 2$, and the second one $
 :::
 
 ::: solution exr:cmb-one-pattern-two-views
-(a) Atom 1 has a large circle in the color of plus, and atom 4 a large one in the color of minus. Atoms 2 and 6 have small ones in plus, atoms 3 and 5 small ones in minus.
+(a) Atom 1 has a large circle in the colour of plus, and atom 4 a large one in the colour of minus. Atoms 2 and 6 have small ones in plus, atoms 3 and 5 small ones in minus.
 
 (b) At the right stands a large cloud with plus above and minus below. Next to it is a small one with the same signs, which is atom 2 or 6. Then come a small and a large cloud with minus above and plus below.
 
@@ -236,13 +236,13 @@ From the table: (a), (c), (d), (f). From a measurement or a calculation: (b), (e
 
 (g) Table and calculation. The table gives four rows, so there are four levels at most from these six clouds. Two of them could have the same energy by accident. That they do not needs a number.
 
-(h) The sizes 1, 2, 2 and 1 come from the table. The order needs an energy, here from the rule of the neighbors.
+(h) The sizes 1, 2, 2 and 1 come from the table. The order needs an energy, here from the rule of the neighbours.
 :::
 
 ## Harder
 
 ::: hint exr:cmb-two-rings
-Begin with one cloud of a set of four and give the three others their signs by the two mirrors. This works for all four choices of signs. For the two atoms on $M_1$ only two choices are possible. In (d) ask for the neighbors of one atom of each kind in the right ring.
+Begin with one cloud of a set of four and give the three others their signs by the two mirrors. This works for all four choices of signs. For the two atoms on $M_1$ only two choices are possible. In (d) ask for the neighbours of one atom of each kind in the right ring.
 :::
 
 ::: answer exr:cmb-two-rings
@@ -256,13 +256,13 @@ Begin with one cloud of a set of four and give the three others their signs by t
 
 (c) No. All rows of this box have a 1 in the first column. Equal energies could only be an accident.
 
-(d) In this row the two middle atoms have zero. An atom of the kind $a$ has the neighbors 0 and $b$, so $x a = b$. An atom of the kind $b$ has the neighbors $a$ and the other outer atom of its ring. $M_2$ exchanges the two outer atoms of a ring, and the row is even, so this one has $b$ too: $x b = a + b$. Put $b = xa$ into it: $x^2 = 1 + x$, and $x = (1 \pm \sqrt5)/2$, which is 1.618 or −0.618.
+(d) In this row the two middle atoms have zero. An atom of the kind $a$ has the neighbours 0 and $b$, so $x a = b$. An atom of the kind $b$ has the neighbours $a$ and the other outer atom of its ring. $M_2$ exchanges the two outer atoms of a ring, and the row is even, so this one has $b$ too: $x b = a + b$. Put $b = xa$ into it: $x^2 = 1 + x$, and $x = (1 \pm \sqrt5)/2$, which is 1.618 or −0.618.
 
 (e) Now the other outer atom has $-b$: $x b = a - b$, and $x^2 = 1 - x$. So $x$ is 0.618 or −1.618. You have found four of the ten levels of naphthalene with two equations of the second degree.
 :::
 
 ::: hint exr:cmb-no-pairs-in-a-chain
-Write the rule for the first atom: it has only one neighbor. What does it say about $c_2$?
+Write the rule for the first atom: it has only one neighbour. What does it say about $c_2$?
 :::
 
 ::: answer exr:cmb-no-pairs-in-a-chain
@@ -276,9 +276,9 @@ Write the rule for the first atom: it has only one neighbor. What does it say ab
 
 (c) Each $x$ of a chain has one pattern only. There is no double level, for any length.
 
-(d) In a ring the first atom has two neighbors. The rule for it gives only the sum of $c_2$ and $c_n$, so you may choose $c_1$ and $c_2$ freely before the others follow. So two independent patterns can have the same $x$.
+(d) In a ring the first atom has two neighbours. The rule for it gives only the sum of $c_2$ and $c_n$, so you may choose $c_1$ and $c_2$ freely before the others follow. So two independent patterns can have the same $x$.
 
-(e) A flat chain has no turn by less than 180° in its box. So all its rows have a 1 in the first column, and no row asks for a pair. The two arguments fit together, but they are not the same one. The table does not forbid that two levels agree by accident. The rule of the neighbors does.
+(e) A flat chain has no turn by less than 180° in its box. So all its rows have a 1 in the first column, and no row asks for a pair. The two arguments fit together, but they are not the same one. The table does not forbid that two levels agree by accident. The rule of the neighbours does.
 :::
 
 ::: hint exr:cmb-one-atom-exchanged

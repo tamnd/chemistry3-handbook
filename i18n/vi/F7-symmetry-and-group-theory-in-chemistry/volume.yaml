@@ -1,7 +1,7 @@
 code: F7
 title: Đối xứng và lí thuyết nhóm trong hoá học
 description: >-
-  Quay một bông tuyết 60 độ, và không ai nhận ra bạn vừa làm điều đó. Cái "không có gì" ấy rất đáng giá. Bạn bắt đầu với một tam giác giấy, hai chiếc gương nối bằng bản lề và những mô hình đất nặn, rồi lập danh sách các phép mà sau đó đồ vật trông vẫn như cũ. Sau đó bạn tìm xem một danh sách như thế làm được gì. Danh sách cho biết phân tử nào có thể có moment lưỡng cực, ánh sáng hồng ngoại tìm thấy bao nhiêu dải ở carbon dioxide, orbital nào có thể trộn với nhau, vì sao năm orbital d tách thành ba và hai, và vì sao không tinh thể nào có trục bậc năm. Bạn lập bảng đặc biểu đầu tiên từ sáu phép của ammonia mà không cần quyển sách nào bên cạnh, và ở từng bước bạn biết điều ấy đã được chứng minh hay mới chỉ được kiểm tra. Cuối cùng bạn đếm dải bằng ngón tay, mở một phổ đã công bố, và nói được trong mẫu là phức chất nào trong hai phức chất platinum.
+  Quay một bông tuyết 60 độ, và không ai nhận ra bạn vừa làm điều đó. Cái "không có gì" ấy rất đáng giá. Bạn bắt đầu với một tam giác giấy, hai chiếc gương nối bằng bản lề và những mô hình đất nặn, rồi lập danh sách các phép mà sau đó đồ vật trông vẫn như cũ. Sau đó bạn tìm xem một danh sách như thế làm được gì. Danh sách cho biết phân tử nào có thể có moment lưỡng cực, ánh sáng hồng ngoại tìm thấy bao nhiêu dải ở carbon dioxide, orbital nào có thể trộn với nhau, vì sao năm orbital d tách thành ba và hai, và vì sao một tinh thể có bước lặp lại đều thì không có trục bậc năm. Bạn lập bảng đặc biểu đầu tiên từ sáu phép của ammonia mà không cần quyển sách nào bên cạnh, và ở từng bước bạn biết điều ấy đã được chứng minh hay mới chỉ được kiểm tra. Cuối cùng bạn đếm dải bằng ngón tay, mở một phổ đã công bố, và nói được trong mẫu là phức chất nào trong hai phức chất platinum.
 slug: symmetry-and-group-theory-in-chemistry
 level: undergraduate
 year: 3
@@ -29,6 +29,6 @@ chapters:
   - 13-crystals
   - 14-fluxional-molecules
 source: content/F7-symmetry-and-group-theory-in-chemistry/volume.yaml
-source_hash: f22e32cd
+source_hash: 31f08b0e
 translator: agent:vi-2026-12
 reviewed_by: ""

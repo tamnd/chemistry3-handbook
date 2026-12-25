@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure f7-10-ammonia-diagram-by-rows from figs/F7/f7-10-ammonia-diagram-by-rows.py, function ammonia; fig:cmb-ammonia-diagram -->
-<metadata id="m3-figure">{"name": "f7-10-ammonia-diagram-by-rows", "source": "figs/F7/f7-10-ammonia-diagram-by-rows.py", "function": "ammonia", "labels": ["fig:cmb-ammonia-diagram"], "sha256": "3a9357396e63f13180d89872c05cbc1cf7c0983f661783a74fd03f9f65b2d2c4", "kind": "drawing", "alt": "Three columns of levels. At the left the nitrogen atom: 2s of the row a1, 2p along z of a1, and the pair 2p along x and y of e. At the right the hydrogen atoms: a pair e and one a1. In the middle ammonia from below: 2a1 at 26.8, the pair 1e at 16.6 with four electrons, and 3a1 at 10.93 electronvolts. On top two empty levels, 4a1 and the pair 2e. Lines of one color join equal rows."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-ammonia-diagram-by-rows", "source": "figs/F7/f7-10-ammonia-diagram-by-rows.py", "function": "ammonia", "labels": ["fig:cmb-ammonia-diagram"], "sha256": "6b9f379cc2e02a0bae7c32603f39b8bde73ae8a8be7c7deb873e1267b1a8b039", "kind": "drawing", "alt": "Three columns of levels. At the left the nitrogen atom: 2s of the row a1, 2p along z of a1, and the pair 2p along x and y of e. At the right the hydrogen atoms: a pair e and one a1. In the middle ammonia from below: 2a1 at 26.8, the pair 1e at 16.6 with four electrons, and 3a1 at 10.93 electronvolts. On top two empty levels, 4a1 and the pair 2e. Lines of one colour join equal rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

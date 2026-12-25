@@ -11,13 +11,13 @@ You find a slip of paper in a book from a library. It has ten numbers in a line:
 And yet nearly everything is still on it. The numbers belong to the vibrations of one molecule, and at the end of this chapter you can say which kinds of vibration it has and how many of each. You will need the table of the box and one short sum for each row. Each of these sums ends in a whole number. If one of them does not, somebody has made an error, and you know it before you know where.
 
 ::: figure fig:apt-three-views {fig=f7-07-three-views-sf6 width=1}
-Sulfur hexafluoride three times: as a gas in a closed steel bottle, as a molecule with six fluorine atoms round one sulfur atom, and as a list of ten numbers with its parts. The gas has no color and no smell. The list cannot tell you that.
+Sulfur hexafluoride three times: as a gas in a closed steel bottle, as a molecule with six fluorine atoms round one sulfur atom, and as a list of ten numbers with its parts. The gas has no colour and no smell. The list cannot tell you that.
 :::
 
-You know this kind of work from other places. White light goes into a prism, and a band of colors comes out. A person with a trained ear hears a chord of a piano and names its three notes. In both cases a mixture comes in, and its parts come out, each with its amount. For symmetry the mixture is a list of characters, and the prism is a formula with one line.
+You know this kind of work from other places. White light goes into a prism, and a band of colours comes out. A person with a trained ear hears a chord of a piano and names its three notes. In both cases a mixture comes in, and its parts come out, each with its amount. For symmetry the mixture is a list of characters, and the prism is a formula with one line.
 
 ::: figure fig:apt-prism {fig=f7-07-prism-for-a-list width=1}
-A mixture goes in, and its parts come out. Light has colors, and a list of characters has rows.
+A mixture goes in, and its parts come out. Light has colours, and a list of characters has rows.
 :::
 
 The formula has a bad name among learners. It has a fraction, a sum sign and three letters with small marks, and it looks like something that one must believe. So we begin without it. When it comes, you will know it already: it is the scalar product of two arrows, and it asks how long the shadow of one is on the other.
@@ -30,7 +30,7 @@ After this chapter you can:
 - say why the result must be whole, and find an error from the fraction that it leaves;
 - multiply two rows and say what is in the product;
 - build the tables of the square, of allene, of the tetrahedron and of the octahedron, and explain each number;
-- count how many different things you can make when you color the corners of a body, and count the forms of a complex in this way.
+- count how many different things you can make when you colour the corners of a body, and count the forms of a complex in this way.
 
 ## Are you ready?
 

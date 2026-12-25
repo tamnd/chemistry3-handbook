@@ -1,0 +1,2 @@
+- Added: the front and back pages of F7 (Symmetry and Group Theory in Chemistry): how to use the book, the kit, a test before you begin, answers, tables, symbols, words, and pictures and data.
+- Changed: the page budget of F7 comes from the built draft; Chapters 7, 10, 11 and 12 keep to British spelling.

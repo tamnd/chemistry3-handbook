@@ -9,7 +9,7 @@ INK = {"A1": TURN, "B2": MIRROR, "B1": "#15803D"}
 
 
 @figure("f7-10-water-diagram-by-rows", size=(FULL, 3.6), kind="drawing",
-        alt="Three columns of levels. At the left the oxygen atom: 2s of the row a1, and 2p with b1, a1 and b2. At the right the hydrogen atoms with a1 and b2. In the middle water from below: 2a1 at 32.4, 1b2 at 18.7, 3a1 at 14.8 and 1b1 at 12.6 electronvolts, each with two electrons, and two empty levels on top, 4a1 and 2b2. Lines of one color join equal rows. The level 1b1 has a line to the oxygen atom only.")
+        alt="Three columns of levels. At the left the oxygen atom: 2s of the row a1, and 2p with b1, a1 and b2. At the right the hydrogen atoms with a1 and b2. In the middle water from below: 2a1 at 32.4, 1b2 at 18.7, 3a1 at 14.8 and 1b1 at 12.6 electronvolts, each with two electrons, and two empty levels on top, 4a1 and 2b2. Lines of one colour join equal rows. The level 1b1 has a line to the oxygen atom only.")
 def water(c):
     page(c, FULL, 3.6)
 

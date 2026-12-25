@@ -15,7 +15,7 @@ From one sentence to two lights, to the centre, and to the conclusions that you 
 5. *No is hard, yes is soft.* A band that is there refutes each shape in which it is forbidden, if no leak explains it. A band that is missing refutes nothing by itself (@prop:see-one-way-only).
 6. *The rule holds for one molecule by itself, and for one step.* Double steps, neighbours, close levels and turning can bring bands that you did not count (@sec:see-two-steps, @sec:see-meet, @sec:see-neighbour, @sec:see-not-seen).
 
-One question stays open. In this chapter a vibration, a push and a state each had *one* row. In the examples with a pair we only said that the first row is in the product. How do you find *all* the rows of a product? That is the work of Chapter 7. When you go on to colours of metal complexes, you will need both.
+One tool was not used here. In this chapter a vibration, a push and a state each had *one* row. In the examples with a pair we only said that the first row is in the product. To find *all* the rows of a product, multiply the characters and take the list apart, as in Chapter 7 (@sec:apt-two-things). When you go on to colours of metal complexes, you will need both.
 
 ## Formulas
 

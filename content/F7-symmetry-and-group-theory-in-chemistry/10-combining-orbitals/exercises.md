@@ -53,10 +53,10 @@ To take one electron out of ammonia costs 10.93 eV or 16.6 eV. A third price, 26
 ## With more thought
 
 ::: exercise exr:cmb-triangle-or-chain {level=2 kind=computation}
-Three hydrogen atoms can stand in a triangle or in a line. With two electrons they make the ion $\ce{H3+}$. Use the rule of the neighbors: the numbers on the neighbors of an atom add up to $x$ times its own number, and the energy is $\alpha + x\beta$ with $\beta < 0$.
+Three hydrogen atoms can stand in a triangle or in a line. With two electrons they make the ion $\ce{H3+}$. Use the rule of the neighbours: the numbers on the neighbours of an atom add up to $x$ times its own number, and the energy is $\alpha + x\beta$ with $\beta < 0$.
 
 ::: figure fig:cmb-problem-ring {fig=f7-10-problem-hydrogen-ring width=0.9}
-Three hydrogen atoms in a triangle and in a line. In the triangle each atom has two neighbors. In the line only the middle one has two.
+Three hydrogen atoms in a triangle and in a line. In the triangle each atom has two neighbours. In the line only the middle one has two.
 :::
 
 (a) For the triangle use the three patterns of @ex:cmb-ammonia-three. Find the three values of $x$.
@@ -77,7 +77,7 @@ Four equal atoms stand on the axes $x$ and $y$ at the corners of a flat square. 
 
 (b) Show that the set is $\mathrm{A_{2u}} + \mathrm{E_g} + \mathrm{B_{2u}}$.
 
-(c) Write down the four patterns, and find $x$ for each of them with the rule of the neighbors.
+(c) Write down the four patterns, and find $x$ for each of them with the rule of the neighbours.
 
 (d) Fill in four electrons. How much lower do they lie than four electrons in two separate double bonds, $4\alpha + 4\beta$?
 :::
@@ -156,7 +156,7 @@ Fill the levels of @fig:cmb-one-two-two-one with 4, with 6 and with 8 electrons.
 ::: exercise exr:cmb-one-pattern-two-views {level=2 kind=context views=true}
 Take the pattern 2, 1, −1, −2, −1, 1 of benzene. Each number is a p cloud across the ring.
 
-(a) Draw it from above. Use a large and a small circle and two colors.
+(a) Draw it from above. Use a large and a small circle and two colours.
 
 (b) Draw it from the side, with your eye in the plane of the ring and atom 1 at the right. Atoms 2 and 6 stand behind each other, and so do 3 and 5.
 
@@ -196,13 +196,13 @@ Naphthalene is flat and has ten carbon atoms: two rings of six with one common s
 
 (c) Can two energies be equal because of the symmetry?
 
-(d) Take the row that is odd for $M_1$ and even for $M_2$. Let $a$ be the number on the four atoms that are bound to the common side, and $b$ the number on the four outer atoms. Write down the rule of the neighbors, and find the two values of $x$.
+(d) Take the row that is odd for $M_1$ and even for $M_2$. Let $a$ be the number on the four atoms that are bound to the common side, and $b$ the number on the four outer atoms. Write down the rule of the neighbours, and find the two values of $x$.
 
 (e) Do the same for the row that is odd for both mirrors.
 :::
 
 ::: exercise exr:cmb-no-pairs-in-a-chain {level=3 kind=derivation}
-In a chain each atom has a neighbor at the left and one at the right, except at the ends. Use the rule of the neighbors.
+In a chain each atom has a neighbour at the left and one at the right, except at the ends. Use the rule of the neighbours.
 
 (a) The first atom has the number $c_1$, and $x$ is known. Show that all other numbers follow, one after the other.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure f7-07-check-count-the-square from figs/F7/f7-07-check-count-the-square.py, function count; fig:apt-count-square -->
-<metadata id="m3-figure">{"name": "f7-07-check-count-the-square", "source": "figs/F7/f7-07-check-count-the-square.py", "function": "count", "labels": ["fig:apt-count-square"], "sha256": "b8fdc5614d01e756f6f8d0c86d66f566fd110f64e6b6f0253b3898539fd870f9", "kind": "drawing", "alt": "A flat square with two red balls at neighboring corners and two blue balls at the others. In the middle is the filled square of a quarter turn. Four blue lines in the plane have the sign of a half turn: two through opposite corners and two through the middles of opposite sides."}</metadata>
+<metadata id="m3-figure">{"name": "f7-07-check-count-the-square", "source": "figs/F7/f7-07-check-count-the-square.py", "function": "count", "labels": ["fig:apt-count-square"], "sha256": "a93207969a04fefb1c7bb350dfbcaaf44a8b91740b618eebdcae86da1ec606f1", "kind": "drawing", "alt": "A flat square with two red balls at neighbouring corners and two blue balls at the others. In the middle is the filled square of a quarter turn. Four blue lines in the plane have the sign of a half turn: two through opposite corners and two through the middles of opposite sides."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 127 2.07 L 167 2.07 L 167 35 L 127 35 Z M 127 2.07 "/>

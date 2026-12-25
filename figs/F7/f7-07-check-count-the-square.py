@@ -6,7 +6,7 @@ from chb.figlib import WIDE, figure
 
 
 @figure("f7-07-check-count-the-square", size=(WIDE, 2.2), kind="drawing",
-        alt="A flat square with two red balls at neighboring corners and two blue balls at the others. In the middle is the filled square of a quarter turn. Four blue lines in the plane have the sign of a half turn: two through opposite corners and two through the middles of opposite sides.")
+        alt="A flat square with two red balls at neighbouring corners and two blue balls at the others. In the middle is the filled square of a quarter turn. Four blue lines in the plane have the sign of a half turn: two through opposite corners and two through the middles of opposite sides.")
 def count(c):
     page(c, WIDE, 2.2)
     at = (5.4, 2.79)

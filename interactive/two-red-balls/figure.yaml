@@ -53,7 +53,7 @@ say:
     en: "Now it is another drawing of the same thing. The red corners are still opposite, so it is one of the three."
     vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn đối diện nhau, nên nó là một trong ba hình."
   twelve:
-    en: "Now it is another drawing of the same thing. The red corners are still neighbors, so it is one of the twelve."
+    en: "Now it is another drawing of the same thing. The red corners are still neighbours, so it is one of the twelve."
     vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn kề nhau, nên nó là một trong mười hai hình."
 checks:
   - in: {drawing: 1, do: 0, go: 100, turn: 0, tilt: 0}
