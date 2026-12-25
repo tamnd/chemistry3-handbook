@@ -1,7 +1,7 @@
 ---
 title: Kết quả ra sao
 source: content/Q1-quantum-chemistry/13-the-hartree-fock-method/06-what-comes-out.md
-source_hash: bafb1200
+source_hash: d20f2850
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Hydrogen ở 1,4 bohr với các bộ hàm lớn dần. Màu xanh: một định
 
 Chỗ mà các điểm màu xanh dừng lại là *giới hạn* của phương pháp. Phần còn lại là 0,041 $E_\mathrm{h}$ với hydrogen, tức 1,1 eV. Không bộ hàm nào xoá được nó, vì đó không phải lỗi của các hàm. Nó đến từ quyết định đầu tiên, tức đám mây trung bình. Các điểm màu tím đỏ dùng cùng những hàm ấy nhưng bỏ quyết định này, và chúng đi tiếp xuống đến giá trị chính xác.
 
-Vậy bạn có hai sai số với hai cách chữa, và phân biệt chúng thì có lợi. Nếu có quá ít hàm, hãy lấy thêm. Nếu chỗ hỏng là đám mây trung bình thì thêm hàm chỉ là ném tiền qua cửa sổ. Chương 14 có một cái tên cho sai số thứ hai, và cho thấy nó trông thế nào.
+Vậy bạn có hai sai số với hai cách chữa, và phân biệt chúng thì có lợi. Nếu có quá ít hàm, hãy lấy thêm. Nếu chỗ hỏng là đám mây trung bình thì thêm hàm chỉ là ném tiền qua cửa sổ. Sai số thứ hai chính là sự *tương quan* mà Chương 8 đã cân cho helium. Chương 14 cân nó cho các phân tử và cho thấy nó trông thế nào.
 
 Với ion của ta cũng vậy. Tấm thẻ cho −2,8607 $E_\mathrm{h}$. Với một bộ hàm lớn, một định thức cho −2,9329, còn mọi cách xếp trong bộ ấy cho −2,9775. Trong chỗ lệch 0,117 $E_\mathrm{h}$, các hàm chịu 0,072 và đám mây trung bình chịu 0,045.
 

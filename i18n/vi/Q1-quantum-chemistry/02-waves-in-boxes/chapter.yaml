@@ -1,10 +1,10 @@
 title: Sóng trong hộp
-budget: 48
+budget: 52
 concepts: [schrodinger-equation, normalization, particle-in-a-box, tunnelling, degeneracy]
 figures: [q1-02-opening-four-dyes, q1-02-string-to-equation, q1-02-curvature-by-finger, q1-02-equation-as-a-sentence, q1-02-flat-high-low-potential, q1-02-bend-toward-the-axis, q1-02-check-bending, q1-02-box-functions-1-to-4, q1-02-level-is-not-a-place, q1-02-normalize-by-area, q1-02-box-chances-1-to-4, q1-02-chance-in-a-window, q1-02-many-nodes-one-third, q1-02-length-of-the-box, q1-02-check-area, q1-02-chain-of-a-cyanine, q1-02-two-in-each-level, q1-02-gap-against-length, q1-02-colour-taken-colour-seen, q1-02-three-views-dye, q1-02-where-the-box-fails, q1-02-check-fifth-dye, q1-02-soft-well, q1-02-one-step-of-the-pencil, q1-02-pencil-table, q1-02-shoot-too-low-too-high, q1-02-find-the-level, q1-02-levels-hard-and-soft, q1-02-check-runaway, q1-02-tail-in-the-wall, q1-02-thicker-wall, q1-02-two-wells-share, q1-02-needle-over-metal, q1-02-current-falls-by-ten, q1-02-check-wall, q1-02-ring-must-close, q1-02-ring-levels-in-pairs, q1-02-close-the-ring, q1-02-square-drum, q1-02-lab-led-circuit, q1-02-lab-led-curves, q1-02-error-tunnel-loses-energy, q1-02-error-level-as-place, q1-02-summary-box, q1-02-problem-one-soft-wall, q1-02-problem-two-currents, q1-02-problem-two-chains, q1-02-problem-quantum-dots]
 data: [cyanine-dyes]
 sources: [binnig1986, cox1989, kuhn1949, lakehead2013, mckagan2008, schrodinger1926, zhu2012]
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/chapter.yaml
-source_hash: 732257f1
+source_hash: 7ee5d806
 translator: agent:vi-2026-12
 reviewed_by: ""

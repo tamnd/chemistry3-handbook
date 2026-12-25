@@ -5,7 +5,7 @@ description: >-
 slug: quantum-chemistry
 level: undergraduate
 year: 3
-budget: 500                      # the number of the roadmap; the plan counts more, and the budget is set when Chapters 1 and 7 are built and counted (plan, Section 2.3)
+budget: 738                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 646, front and back matter 40, index 2, solutions 50
 prerequisites: [P2, F1]
 math3: [A2, N4]
 phys3: [Q1]
@@ -30,6 +30,6 @@ chapters:
   - 13-the-hartree-fock-method
   - 14-what-is-missing
 source: content/Q1-quantum-chemistry/volume.yaml
-source_hash: 527838b6
+source_hash: 63dfb29b
 translator: agent:vi-2026-12
 reviewed_by: ""

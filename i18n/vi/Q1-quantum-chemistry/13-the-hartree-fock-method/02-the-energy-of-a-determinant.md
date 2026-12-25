@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của một định thức
 source: content/Q1-quantum-chemistry/13-the-hartree-fock-method/02-the-energy-of-a-determinant.md
-source_hash: 4a98b18d
+source_hash: b1561de1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,7 @@ Hai loại lực đẩy cho orbital 1s và 2s của beryllium, tính từ nhữn
 
 *Helium, hai electron.* $h_1 = -1{,}9437$ và $J_{11} = 1{,}0258$. Có một cặp.
 $$ 2 \cdot (\qty{-1.9437}{}) + \qty{1.0258}{} = -\qty{2.8616}{} $$
+Với nhiều hàm hơn nữa thì được −2,8617, đúng con số của Chương 8.
 
 *Lithium (liti), ba electron, 1s↑ 1s↓ 2s↑.* Ba cặp là 1s với 1s, và 2s với từng electron 1s. Một trong hai cặp sau cùng spin. $h_1 = -4{,}4431$, $h_2 = -0{,}8274$, $J_{11} = 1{,}6499$, $J_{12} = 0{,}3227$, $K_{12} = 0{,}0143$.
 $$ -\qty{8.8863}{} - \qty{0.8274}{} + \qty{1.6499}{} + \qty{0.6454}{} - \qty{0.0143}{} = -\qty{7.4327}{} $$
