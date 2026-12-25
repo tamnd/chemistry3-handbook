@@ -61,7 +61,7 @@ Lấy 25 °C và các viên gạch của @sec:mob-bricks, nên $t_+$ là 0,823 c
 :::
 
 ::: figure fig:sit-junction-sizes {fig=p7-02-junction-sizes width=1}
-Thế tiếp xúc lỏng giữa hai dung dịch 0,1 mol/L, bên nào cũng có chloride. Cột: đo bằng hai điện cực silver chloride, bởi MacInnes và Yeh. Vòng: công thức của Henderson cho. Các số lấy từ bảng trong [@mesmer1991], một báo cáo của Phòng thí nghiệm quốc gia Oak Ridge.
+Thế tiếp xúc lỏng giữa hai dung dịch 0,1 mol/L, bên nào cũng có chloride. Cột: số đo của MacInnes và Yeh, với hai điện cực silver chloride. Vòng: công thức của Henderson cho. Các số lấy từ bảng trong [@mesmer1991], một báo cáo của Phòng thí nghiệm quốc gia Oak Ridge.
 :::
 
 Hãy nhìn các vòng và các cột trong @fig:sit-junction-sizes. Lí thuyết xếp đúng thứ tự và lệch một hai milivôn. Khó mà làm tốt hơn thế. Không đo trực tiếp được thế tiếp xúc lỏng, vì nó là một bậc giữa hai chỗ nước mà đồng hồ thì cần dây [@wikipedialiquidjunction2026]. Ở đây "đo" có nghĩa là: ta tin rằng hai dây silver chloride cảm nhận chloride như nhau, và tất cả phần còn lại ta gán cho chỗ hai chất lỏng gặp nhau.
