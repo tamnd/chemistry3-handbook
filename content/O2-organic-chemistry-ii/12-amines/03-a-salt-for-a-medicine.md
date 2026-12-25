@@ -33,7 +33,7 @@ Look at the shape in @fig:amn-free-ph. All the change happens in a narrow window
 *Guess first.* Will the share fall to a half, to a hundredth, or to less?
 
 *At pH 7.0.* The power is $10^{9.80 - 7.0} = 10^{2.80} = 631$, and
-$$ f = \frac{1}{1 + 631} = 0.0016. $$
+$$ f = \frac{1}{1 + 631} = \qty{0.0016}{}. $$
 That is 0.16 %. One molecule in about 630 is free. You smell the fish by this one.
 
 *At pH 2.5.* The power is $10^{7.30} = \qty{2.0e7}{}$, so one molecule in twenty million is free. The share is 0.000005 %.

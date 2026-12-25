@@ -17,26 +17,26 @@ inputs:
     start: -20
 readout:
   - key: open
-    label: {en: "How much of the face of the trans form you see", vi: "Bạn nhìn thấy bao nhiêu phần mặt phẳng của dạng trans"}
+    label: {en: "How much of the face of the trans form you see", vi: "Bạn thấy bao nhiêu phần của mặt dạng trans"}
     unit: "%"
     digits: 0
   - key: long
-    label: {en: "How much of its length you see", vi: "Bạn nhìn thấy bao nhiêu phần chiều dài của dạng này"}
+    label: {en: "How much of its length you see", vi: "Bạn thấy bao nhiêu phần chiều dài của dạng này"}
     unit: "%"
     digits: 0
 say:
   face:
     en: "You look at the face of the trans form. Its two rings are far apart. In the cis form they stand near each other, and each is turned."
-    vi: "Bạn đang nhìn thẳng vào mặt phẳng của dạng trans. Hai vòng của nó ở xa nhau. Ở dạng cis, hai vòng ở gần nhau, và mỗi vòng đều bị xoay đi."
+    vi: "Bạn nhìn thẳng vào mặt của dạng trans. Hai vòng của nó ở xa nhau. Ở dạng cis, hai vòng đứng gần nhau, và mỗi vòng đều xoay đi."
   edge:
     en: "You look along the plane of the trans form, and all its atoms lie in one line: it is flat. The cis form is not flat."
-    vi: "Bạn đang nhìn dọc theo mặt phẳng của dạng trans, và mọi nguyên tử của nó nằm trên một đường: nó phẳng. Dạng cis thì không phẳng."
+    vi: "Bạn nhìn dọc mặt phẳng của dạng trans, và mọi nguyên tử của nó nằm trên một vạch: nó phẳng. Dạng cis thì không phẳng."
   end:
     en: "You look along the trans form from one end, so it seems short. One ring hides the other."
-    vi: "Bạn đang nhìn dạng trans từ một đầu, nên nó có vẻ ngắn. Vòng này che vòng kia."
+    vi: "Bạn nhìn dạng trans từ một đầu, nên nó có vẻ ngắn. Vòng này che vòng kia."
   between:
     en: "Turn on until the trans form is a thin line. Then look at the cis form: it is never a thin line."
-    vi: "Hãy xoay tiếp cho đến khi dạng trans chỉ còn là một đường mảnh. Rồi nhìn dạng cis: nó không bao giờ thành một đường mảnh."
+    vi: "Hãy xoay tiếp cho đến khi dạng trans chỉ còn là một vạch mảnh. Rồi nhìn dạng cis: nó không bao giờ thành một vạch mảnh."
 # By hand: the face shows the part |cos turn cos tilt| of its area. The length lies from left to right and shows the part sqrt(1 - (sin turn cos tilt)^2).
 checks:
   - in: {turn: 0, tilt: 0}

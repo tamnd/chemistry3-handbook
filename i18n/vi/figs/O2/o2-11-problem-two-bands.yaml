@@ -1,0 +1,5 @@
+"absorbance": "độ hấp thụ"
+"curve 1": "đường 1"
+"curve 2": "đường 2"
+"wavelength in nm": "bước sóng, nm"
+"A graph of absorbance over the wavelength from 380 to 700 nm. Curve 1, full, has its peak at 458 nm and is near zero from 580 nm on. Curve 2, dashed, has its peak at 510 nm and is a little higher. They cross at about 478 nm.": "Đồ thị của độ hấp thụ theo bước sóng từ 380 đến 700 nm. Đường 1, nét liền, có đỉnh ở 458 nm và gần sát mức 0 từ 580 nm trở đi. Đường 2, nét đứt, có đỉnh ở 510 nm và cao hơn một chút. Chúng cắt nhau ở khoảng 478 nm."
