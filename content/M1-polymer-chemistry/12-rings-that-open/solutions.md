@@ -58,11 +58,11 @@ In the first two rings the end of a chain attacks the C=O group. The atom that h
 :::
 
 ::: answer exr:rop-unit-from-a-ring
-$\ce{=CH-(CH2)3-CH=}$, with the formula C₅H₈ like the ring.
+${=}\ce{CH-(CH2)3-CH}{=}$, with the formula C₅H₈ like the ring.
 :::
 
 ::: solution exr:rop-unit-from-a-ring
-Cut the double bond, and the piece has two halves of a double bond at its ends and three CH₂ groups between them. In the chain two such ends form a double bond, so you can also write $\ce{-CH=CH-(CH2)3-}$. Both forms have five carbon and eight hydrogen atoms. If you wrote $\ce{-(CH2)5-}$, you lost the double bond and got two hydrogen atoms from nowhere.
+Cut the double bond, and the piece has two halves of a double bond at its ends and three CH₂ groups between them. In the chain two such ends form a double bond, so you can also write ${-}\ce{CH=CH-(CH2)3}{-}$. Both forms have five carbon and eight hydrogen atoms. If you wrote ${-}\ce{(CH2)5}{-}$, you lost the double bond and got two hydrogen atoms from nowhere.
 :::
 
 ::: answer exr:rop-water-of-the-step-route
@@ -108,11 +108,11 @@ For @exr:rop-line-of-a-ring. The line through the five invented points, and wher
 :::
 
 ::: answer exr:rop-ring-with-two
-$\ce{=CH-CH2-CH2-CH=}$, four carbon atoms, two times in each ring. Butadiene gives the same chain when it joins at its two ends.
+${=}\ce{CH-CH2-CH2-CH}{=}$, four carbon atoms, two times in each ring. Butadiene gives the same chain when it joins at its two ends.
 :::
 
 ::: solution exr:rop-ring-with-two
-Cut both double bonds. The ring falls into two equal pieces, each with two CH₂ groups in the middle. In the chain the smallest unit is $\ce{-CH2-CH=CH-CH2-}$ (@fig:rop-answer-new-ring).
+Cut both double bonds. The ring falls into two equal pieces, each with two CH₂ groups in the middle. In the chain the smallest unit is ${-}\ce{CH2-CH=CH-CH2}{-}$ (@fig:rop-answer-new-ring).
 
 This is the chain from butadiene of Chapter 7, joined at its first and its fourth carbon atom. By that road two double bonds go in for each unit and one is left. By the road of the ring one goes in for each unit and one is left. So butadiene gives off much heat, and the ring only its strain.
 :::

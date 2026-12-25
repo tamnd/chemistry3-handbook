@@ -38,7 +38,7 @@ Cut each double bond of the ring in the middle. Pull the piece straight. Join ea
 From cyclooctene to its chain in three steps: cut, straighten, join.
 :::
 
-Count in @fig:rop-cut-and-swap. The ring has eight carbon atoms, two of them with the double bond. The unit is $\ce{=CH-(CH2)6-CH=}$, and it also has eight. In Chapter 7 each double bond that opened was lost for good. Here the chain has as many double bonds as before. That is why the heat is so small. No pi bond is given away, and only the strain is left to pay for the freedom.
+Count in @fig:rop-cut-and-swap. The ring has eight carbon atoms, two of them with the double bond. The unit is ${=}\ce{CH-(CH2)6-CH}{=}$, and it also has eight. In Chapter 7 each double bond that opened was lost for good. Here the chain has as many double bonds as before. That is why the heat is so small. No pi bond is given away, and only the strain is left to pay for the freedom.
 
 This also tells you why cyclohexene does not work. A chain from it would have nothing that the ring has not, and the ring has hardly any strain. All of the loss of freedom would be unpaid.
 
