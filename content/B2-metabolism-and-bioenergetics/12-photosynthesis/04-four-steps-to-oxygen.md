@@ -36,7 +36,7 @@ And why do the tops get lower? Not every flash hits. In about one case of ten th
 O₂ for each flash in the model of @ex:psn-kok. The bars count only the misses. Their tops are at 3 and 7, and then they slip to 12 and 16. For the open dots five of a hundred centres are hit twice by each flash, and the tops stay at 11 and 15. The grey line is the level after many flashes. Computed.
 :::
 
-Did you see the slip? Misses alone put the collectors behind the beat. In the measurement the tops stay at 11 and 15. So some centres must run ahead, because a flash that lasts too long hits them a second time [@han2012]. A model is useful here in the place where it fails.
+Did you see the slip? A model with misses only puts the collectors behind the beat. In the measurement the tops stay at 11 and 15. So some centres must run ahead, because a flash that lasts too long hits them a second time [@han2012]. A model is useful here in the place where it fails.
 
 Here is the second proof for @law:psn-oxygen-from-water that we promised. No CO₂ is needed for these flashes. A light workshop that is cut off from the carbon workshop still gives O₂, if something else takes the electrons. This was shown in the 1930s already, by Robert Hill [@wikipediaphotosynthesis2026]. The oxygen comes from a place that has nothing to do with CO₂.
 

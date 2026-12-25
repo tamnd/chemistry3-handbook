@@ -15,7 +15,7 @@ Where can a plant get carbon? Rain has almost none. Soil has some, but van Helmo
 
 *The books.* The atoms close with CO₂ + H₂O → CH₂O + O₂. One mole of each.
 
-*The sum.* 1000 kg are $\num{1000000}/30 = 33\,300$ mol of CH₂O. This needs 33,300 mol of CO₂, or 1470 kg. It needs as many moles of water, 600 kg. And 33,300 mol of O₂ go off, 1070 kg.
+*The sum.* 1000 kg are $1\,000\,000/30 = 33\,300$ mol of CH₂O. This needs 33,300 mol of CO₂, or 1470 kg. It needs as many moles of water, 600 kg. And 33,300 mol of O₂ go off, 1070 kg.
 
 *How much air is this?* One mole of a gas has a volume of 24.79 L at 25 °C and 1 bar. We use this number in the whole chapter. So the CO₂ by itself fills 826 m³. In air it is thinned out to 432 parts in a million, and this makes 1.9 million cubic metres of air. That is a cube with an edge of 124 m.
 
@@ -42,7 +42,7 @@ In plants, algae and some bacteria, both atoms of the O₂ that goes off come fr
 
 So one O₂ needs *two* molecules of water. If we write all the water in, the equation for one carbon atom is
 
-$$ \text{CO₂} + 2\,\text{H₂O} \longrightarrow \text{CH₂O} + \text{O₂} + \text{H₂O} . $$ {#eq:psn-overall}
+$$ \ce{CO2 + 2 H2O -> CH2O + O2 + H2O} . $$ {#eq:psn-overall}
 
 One water on the right is new. Its oxygen comes from CO₂. Now you can follow each atom (@fig:psn-books-of-a-leaf).
 

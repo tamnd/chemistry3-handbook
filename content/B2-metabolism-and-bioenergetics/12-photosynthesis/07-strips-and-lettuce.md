@@ -22,7 +22,7 @@ Take thirty minutes. You need one sheet of paper of the size A4, a ruler, a penc
 
 :::
 
-1. Draw five strips, 9 cm long and 3 cm wide. Divide each one into three squares. Cut out the 15 squares, and lay them on the table as five rows of three. A row is a sugar, and a square is a carbon atom (@fig:psn-lab-strips).
+1. Draw five strips, 9 cm long and 3 cm wide. Divide each one into three squares. Cut out the 15 squares, and lay them on the table as five rows of three. A row is a chain, and a square is a carbon atom (@fig:psn-lab-strips).
 2. *Guess first.* How many moves will you need to get three rows of five?
 3. These are the only two moves. *Join:* push two rows together to make one. *Hand on two:* take two squares from the end of one row, and put them on another row. No row may ever have fewer than three squares.
 4. Play. Write down each move and the length of the rows after it.
@@ -41,11 +41,11 @@ The table at the start, and the two moves. Nothing else is allowed.
 
 *The first way:* 3 + 3 = 6. The six hands on two, and there are 4 and 5. Then 4 + 3 = 7. The seven hands on two, and there are 5 and 5. This is the way of the leaf.
 
-*The second way:* 3 + 3 = 6, then 6 + 3 = 9. The nine hands on two and is a 7, and then again and is a 5. It is just as short. Did you find this one? The leaf does not use it. The strips cannot tell you why. They know lengths, and they know nothing of shapes. A sugar with nine carbon atoms would have to fit into an enzyme, and none is known in this round.
+*The second way:* 3 + 3 = 6, then 6 + 3 = 9. The nine hands on two and is a 7, and then again and is a 5. It is just as short. Did you find this one? The leaf does not use it. The strips cannot tell you why. They know lengths, and they know nothing of shapes. A chain of nine carbon atoms would have to fit into an enzyme, and none is known in this round.
 
 *The books:* 3 ATP for the three fives and 6 ATP for the six threes make 9, and there are 6 NADPH. That is @eq:psn-carbon-books.
 
-*What is wrong with the model?* The squares all look alike. In a sugar the end of a chain is not like its middle, and the enzymes know the difference.
+*What is wrong with the model?* The squares all look alike. In a real chain the end is not like its middle, and the enzymes know the difference.
 
 *Change one thing.* Allow a third move, handing on *one* square. How many moves do you need now? (Still four. There are only more ways to do it.)
 

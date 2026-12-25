@@ -44,10 +44,10 @@ The electrons get as far as the second photosystem. Who takes them there?
 
 ::: solution exr:psn-one-light
 The Z has its first lift and its first fall, and then it ends at P700. Nobody lifts there, so P700 has no hole and takes no electron. The trays between the two fill up, one after another, and after a short time all six are full (@fig:psn-answer-one-light). Now photosystem II cannot get rid of its electrons either. So a little O₂ comes off at the beginning, and then no more. No NADPH is made. The sac gets a few H⁺, and then no new ones, because the ring road needs photosystem I. Two lifts in a row must run equally fast, or the slower one sets the speed.
-:::
 
 ::: figure fig:psn-answer-one-light {fig=b2-12-answer-one-light width=1}
 Only the first lift works. The trays between the two photosystems before the light and a minute later.
+:::
 :::
 
 ## Two ideas at once
@@ -90,10 +90,10 @@ Each CO₂ meets another five, and each six breaks at once. How many filled bead
 
 ::: solution exr:psn-draw-the-round
 @fig:psn-answer-round has the beads. Each of the three sixes breaks into one three with a filled bead and one three without. So three of the six threes have a filled bead. If chance takes one of the six, it has a filled bead in half of the cases. In the mean half a bead of three leaves, that is *one sixth*. The other five sixths are in the fives of the next round. The sum of numbers is $15 + 3 = 18 = 3 + 15$, with 6 ATP and 6 NADPH after the threes, and 3 ATP before the fives are ready.
-:::
 
 ::: figure fig:psn-answer-round {fig=b2-12-answer-round width=1}
 One round as rows of beads. The filled beads came in with the three CO₂. Here the gain is a three that has one.
+:::
 :::
 
 ::: hint exr:psn-price-of-a-mistake
@@ -142,6 +142,10 @@ Eight photons of the wavelength $\lambda$ have the energy $8 \times 119\,630/\la
 The best case is $479\lambda/(8 \times 119\,630) = \lambda/1998$, with $\lambda$ in nm. It is 0.340 for 680 nm and 0.350 for 700 nm. The longer wave is cheaper and does the same work. But this ends soon after 700 nm, because the photons are then too small for the lifts. For whole sunlight the parts that are left are 0.53, 0.70, 0.76, 0.32 and 0.55 to 0.65. The first four give 0.090, and all five give *0.050 to 0.059*. The fourth loss is ours: 32 percent is left on the way from photons of 700 nm to glucose, and our sum gives 35 percent with eight photons and 31 percent with nine. The other four are things that our red lamp left out.
 :::
 
+::: hint exr:psn-bottom-of-the-z
+Which way does an electron fall by itself on the ladder? Then count how many volts are lost between the photon and the two ends.
+:::
+
 ::: solution exr:psn-bottom-of-the-z
-Electrons go by themselves only to the place with the higher potential. Water holds its electrons at $+0.82$ V, so the hole must be further down. A hole at $+0.80$ V would be 0.02 V too weak. It could take electrons only as long as there is little O₂, and slowly. P680 has about $+1.25$ V, and the 0.4 V in between pay for the speed. The hole of photosystem I is at about $+0.6$ V. It cannot take electrons out of water, and it lives on what the first photosystem sends. With 2.7 V one lift could do the whole work, or could move more H⁺ for each electron. But then somewhere in the leaf there would be a hole or a carrier that is still hungrier or still more generous. A hole that is much stronger than $+1.25$ V takes electrons from the protein around it. A carrier that is much higher than photosystem I gives them to O₂. Both happen even now, and a leaf has to repair photosystem II all the time. (The last two sentences are general knowledge, not from our sums.)
+Electrons go by themselves only to the place with the higher potential. Water holds its electrons at $+0.82$ V, so the hole must be further down. A hole at $+0.80$ V would be 0.02 V too weak. It could take electrons only as long as there is little O₂, and slowly. P680 has about $+1.25$ V, and the 0.4 V in between pay for the speed. The hole of photosystem I is at about $+0.6$ V. It cannot take electrons out of water, and it lives on what the first photosystem sends. With 2.7 V one lift could do the whole work, or could move more H⁺ for each electron. But then somewhere in the leaf there would be a hole at a still higher potential, or a carrier at a still lower one. A hole that is much stronger than $+1.25$ V takes electrons from the protein around it. A carrier that is much higher than photosystem I gives them to O₂. Both happen even now, and a leaf has to repair photosystem II all the time. (The last two sentences are general knowledge, not from our sums.)
 :::

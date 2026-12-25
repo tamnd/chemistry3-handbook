@@ -29,7 +29,7 @@ But RuBisCO is slow. One active site catches only about three CO₂ in a second 
 
 *The sites.* Each site does three turns in a second. So there must be $20/3 = 6.7$ µmol of sites.
 
-*The protein.* There is one site for each 70 kg/mol of protein. $6.7\times10^{-6} \times \num{70000} = \qty{0.47}{g}$ on a square metre.
+*The protein.* There is one site for each 70 kg/mol of protein. $6.7\times10^{-6} \times 70\,000 = \qty{0.47}{g}$ on a square metre.
 
 *Look back.* This is the smallest amount, if every site is busy all the time. A real leaf has several times as much. Together the RuBisCO of the world has been estimated at 0.7 billion tonnes, about 3 percent of the mass of all leaves. In the mean over day and night and all seasons one site on land does only 0.03 turns in a second, a hundredth of what it can do [@baron2019].
 :::
@@ -69,7 +69,7 @@ The three new fives have only one phosphate each. Three ATP put on the second on
 
 *Phosphate.* 9 ATP are cut. 8 of the 9 phosphates come off free, and one leaves with the sugar.
 
-$$ 3\,\text{CO₂} + 9\,\text{ATP} + 6\,\text{NADPH} \longrightarrow \text{one three} + 9\,\text{ADP} + 8\,\text{P}_\mathrm{i} + 6\,\text{NADP⁺} $$ {#eq:psn-carbon-books}
+$$ 3\,\ce{CO2} + 9\,\text{ATP} + 6\,\text{NADPH} \longrightarrow \text{one three} + 9\,\text{ADP} + 8\,\text{P}_\mathrm{i} + 6\,\text{NADP}^+ $$ {#eq:psn-carbon-books}
 
 (H⁺ and water are left out here. With them the equation has 6 H⁺ on the left and 3 H₂O on the right [@wikipediacalvincycle2026].)
 

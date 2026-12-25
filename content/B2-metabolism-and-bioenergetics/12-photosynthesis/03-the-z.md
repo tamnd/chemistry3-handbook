@@ -48,7 +48,7 @@ Look at the two holes, and you see why there must be two photosystems. The first
 
 One O₂ gives four electrons. Each of them is lifted twice. So the leaf needs *eight* photons at least:
 
-$$ 2\,\text{H₂O} + 2\,\text{NADP⁺} \xrightarrow{\ 8\,h\nu\ } \text{O₂} + 2\,\text{NADPH} + 2\,\text{H⁺} . $$ {#eq:psn-light-books}
+$$ 2\,\ce{H2O} + 2\,\text{NADP}^+ \xrightarrow{\ 8\,h\nu\ } \ce{O2} + 2\,\text{NADPH} + 2\,\ce{H+} . $$ {#eq:psn-light-books}
 
 This is the answer to the question of the first pages. If you wrote one, you may have thought that one photon makes one O₂. If you wrote four, you counted the electrons and forgot the second lift.
 
