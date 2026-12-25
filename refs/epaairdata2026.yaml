@@ -1,0 +1,11 @@
+key: epaairdata2026
+type: dataset
+title: "Air Quality System Data Mart, AirData, hourly files of 2024"
+year: 2026
+publisher: "U.S. Environmental Protection Agency"
+url: https://aqs.epa.gov/aqsweb/airdata/download_files.html
+accessed: 2026-12-24
+open: true
+note: "Public domain. NO, NO2, ozone and fine particles of three stations are in data/E2/street-hours."
+uses:
+  E2/05: "The air of Salt Lake City, Los Angeles and Riverside in each hour of 2024."

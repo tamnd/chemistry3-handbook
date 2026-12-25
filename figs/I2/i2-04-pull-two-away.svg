@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="197.62pt" viewBox="0 0 378.1 197.62">
 <!-- figure i2-04-pull-two-away from figs/I2/i2-04-pull-two-away.py, function pull_two_away; fig:cfs-pull -->
-<metadata id="m3-figure">{"name": "i2-04-pull-two-away", "source": "figs/I2/i2-04-pull-two-away.py", "function": "pull_two_away", "labels": ["fig:cfs-pull"], "sha256": "9712a4e95ab847d87166c7f3b8c83e337bbe549eff7db389944931840b7145fb", "kind": "graph", "alt": "A graph of the energies of the five d orbitals against the distance of the two charges on the z axis, from the same distance as the others to three times that. The upper pair opens at once: x squared minus y squared climbs from 0.6 to 2.0 and z squared falls from 0.6 to minus 1.1. Of the lower three, xy climbs to 1.0 and xz with yz falls to minus 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-pull-two-away", "source": "figs/I2/i2-04-pull-two-away.py", "function": "pull_two_away", "labels": ["fig:cfs-pull"], "sha256": "24082b821ec4a1302db64224fb26175045026579a81a729743827e9e314d7c07", "kind": "graph", "alt": "A graph of the energies of the five d orbitals against the distance of the two charges on the z axis, from the same distance as the others to three times that. The upper pair opens at once: x squared minus y squared climbs from 0.6 to 2.0 and z squared falls from 0.6 to minus 1.1. Of the lower three, xy climbs to 1.0 and xz with yz falls to minus 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

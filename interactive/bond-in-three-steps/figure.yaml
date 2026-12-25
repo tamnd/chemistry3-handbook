@@ -27,13 +27,13 @@ say:
     vi: "Một nguyên tử, và một proton ở xa. Mọi năng lượng được tính từ đây."
   share:
     en: "Share. The electron has two atoms for itself. The kinetic energy falls, and the potential energy rises."
-    vi: "Chia chung. Electron có hai nguyên tử cho riêng mình. Động năng giảm, còn thế năng tăng."
+    vi: "Dùng chung. Electron có hai nguyên tử cho riêng mình. Động năng giảm, còn thế năng tăng."
   shrink:
     en: "Shrink. Both functions become narrower. Now the signs are turned round: the kinetic energy is high and the potential energy low."
     vi: "Co lại. Cả hai hàm hẹp hơn. Bây giờ dấu đảo ngược: động năng cao và thế năng thấp."
   settle:
     en: "Settle. The charge leans to the middle. This is the exact answer, 2.79 eV below the separate parts."
-    vi: "Ổn định. Điện tích nghiêng vào giữa. Đây là đáp số chính xác, thấp hơn các phần tách rời 2.79 eV."
+    vi: "Định hình. Điện tích nghiêng vào giữa. Đây là đáp án chính xác, thấp hơn các phần tách rời 2,79 eV."
 # The checks come from data/Q1/h2plus-exact.
 checks:
   - in: {step: 0}

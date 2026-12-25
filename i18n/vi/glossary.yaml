@@ -387,6 +387,15 @@ entries:
     home: S15
     source: choice of this project
     note: "beside hiệu suất, the yield; no school textbook was opened for this term yet"
+  - en: density
+    vi: khối lượng riêng
+    home: S15
+    source: GDPT 2018
+  - en: percent by mass
+    vi: nồng độ phần trăm
+    home: S15
+    source: GDPT 2018
+    note: "of a solution; the share of an element in a substance is phần trăm khối lượng"
   - en: parts per million
     vi: phần triệu
     home: S15
@@ -6364,6 +6373,157 @@ entries:
     home: M1
     source: university textbooks
     kept: true
+  - en: repeat unit
+    vi: mắt xích
+    home: M1
+    source: choice of this project
+    note: "the piece that comes again and again in a chain. No textbook was opened for this term yet"
+  - en: end group
+    vi: nhóm cuối mạch
+    home: M1
+    source: choice of this project
+    note: "what stands at the two ends of a chain. No textbook was opened for this term yet"
+  - en: limiting viscosity number
+    vi: độ nhớt đặc trưng
+    home: M1
+    source: choice of this project
+    note: "the extra thickness of a very thin solution for each gram in a millilitre; the older English name is intrinsic viscosity. No textbook was opened for this term yet"
+  - en: number-average molar mass
+    vi: khối lượng mol trung bình số
+    home: M1
+    source: choice of this project
+    note: "each chain counts once. No textbook was opened for this term yet"
+  - en: mass-average molar mass
+    vi: khối lượng mol trung bình khối
+    home: M1
+    source: choice of this project
+    note: "each gram counts once. No textbook was opened for this term yet"
+  - en: dispersity
+    vi: độ đa phân tán
+    home: M1
+    source: choice of this project
+    note: "the mass average divided by the number average; the term độ phân tán is the scatter of P2. No textbook was opened for this term yet"
+  - en: size-exclusion chromatography
+    vi: sắc kí loại trừ theo kích thước
+    home: M1
+    source: choice of this project
+    note: "large coils leave the column first. No textbook was opened for this term yet"
+  - en: step-growth polymerization
+    vi: sự polymer hoá từng bước
+    home: M1
+    source: choice of this project
+    note: "a wider term than the school word trùng ngưng, which asks for a small molecule that leaves. No textbook was opened for this term yet"
+  - en: Carothers equation
+    vi: phương trình Carothers
+    home: M1
+    source: choice of this project
+    note: "the mean chain length from the share of the ends that have reacted. No textbook was opened for this term yet"
+  - en: Flory distribution
+    vi: phân bố Flory
+    home: M1
+    source: choice of this project
+    note: "the lengths of the chains when each end has the same chance to be joined. No textbook was opened for this term yet"
+  - en: functionality
+    vi: độ chức
+    home: M1
+    source: choice of this project
+    note: "the number of arms of a monomer that can join; not the kind of a functional group (nhóm chức). No textbook was opened for this term yet"
+  - en: polymer network
+    vi: mạng lưới polymer
+    home: M1
+    source: choice of this project
+    note: "one molecule that reaches from wall to wall. No textbook was opened for this term yet"
+  - en: gel point
+    vi: điểm gel
+    home: M1
+    source: choice of this project
+    note: "the conversion at which the first endless network appears. No textbook was opened for this term yet"
+  - en: chain-growth polymerization
+    vi: sự polymer hoá dây chuyền
+    home: M1
+    source: choice of this project
+    note: "units join one by one at an active end; after phản ứng dây chuyền. No textbook was opened for this term yet"
+  - en: radical initiator
+    vi: chất khơi mào gốc tự do
+    home: M1
+    source: choice of this project
+    note: "a molecule that breaks into two radicals. No textbook was opened for this term yet"
+  - en: chain transfer
+    vi: sự chuyển mạch
+    home: M1
+    source: choice of this project
+    note: "one chain ends and a new one starts. No textbook was opened for this term yet"
+  - en: ceiling temperature
+    vi: nhiệt độ trần
+    home: M1
+    source: choice of this project
+    note: "above it a chain loses units faster than it wins them. No textbook was opened for this term yet"
+  - en: depolymerization
+    vi: sự giải trùng hợp
+    home: M1
+    source: choice of this project
+    note: "a chain goes back to its monomer. No textbook was opened for this term yet"
+  - en: copolymer
+    vi: copolymer
+    home: M1
+    source: choice of this project
+    note: "a chain of two or more sorts of units. No textbook was opened for this term yet"
+    kept: true
+  - en: reactivity ratio
+    vi: tỉ số hoạt tính
+    home: M1
+    source: choice of this project
+    note: "how much faster an end takes its own monomer than the other one. No textbook was opened for this term yet"
+  - en: living polymerization
+    vi: sự polymer hoá sống
+    home: M1
+    source: choice of this project
+    note: "no chain ends and no chain transfers. No textbook was opened for this term yet"
+  - en: dormant chain
+    vi: mạch ngủ
+    home: M1
+    source: choice of this project
+    note: "a chain with a cap that can come off again. No textbook was opened for this term yet"
+  - en: block copolymer
+    vi: copolymer khối
+    home: M1
+    source: choice of this project
+    note: "a long piece of one sort of units and then a long piece of another. No textbook was opened for this term yet"
+  - en: tacticity
+    vi: độ điều hoà lập thể
+    home: M1
+    source: choice of this project
+    note: "the order of the hands along a chain. No textbook was opened for this term yet"
+  - en: coordination polymerization
+    vi: sự polymer hoá phối trí
+    home: M1
+    source: choice of this project
+    note: "each unit enters between a metal and the chain. No textbook was opened for this term yet"
+  - en: ring-opening polymerization
+    vi: sự polymer hoá mở vòng
+    home: M1
+    source: choice of this project
+    note: "a ring becomes one unit of a chain. No textbook was opened for this term yet"
+  - en: semicrystalline polymer
+    vi: polymer bán tinh thể
+    home: M1
+    source: choice of this project
+    note: "small crystals with chains without order between them. No textbook was opened for this term yet"
+  - en: elastomer
+    vi: chất đàn hồi
+    home: M1
+    source: choice of this project
+    note: "a loose network that comes back after a large stretch. No textbook was opened for this term yet"
+  - en: plasticizer
+    vi: chất hoá dẻo
+    home: M1
+    source: choice of this project
+    note: "small molecules between the chains that make a plastic soft. No textbook was opened for this term yet"
+  - en: chain scission
+    vi: sự cắt mạch
+    home: M1
+    source: choice of this project
+    note: "a cut in the middle of a chain. No textbook was opened for this term yet"
   # M2 Solid State Chemistry
   - en: unit cell
     vi: ô mạng cơ sở
@@ -7990,3 +8150,30 @@ entries:
     home: A3
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: Fock matrix
+    vi: ma trận Fock
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error function
+    vi: hàm sai số
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hückel's rule
+    vi: quy tắc Hückel
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pairing rule
+    vi: quy tắc ghép cặp
+  - en: ionic term
+    vi: số hạng ion
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: covalent term
+    vi: số hạng cộng hoá trị
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

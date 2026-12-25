@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-08-fit-or-no-fit from figs/I2/i2-08-fit-or-no-fit.py, function fit_or_no_fit; fig:mlo-fit -->
-<metadata id="m3-figure">{"name": "i2-08-fit-or-no-fit", "source": "figs/I2/i2-08-fit-or-no-fit.py", "function": "fit_or_no_fit", "labels": ["fig:mlo-fit"], "sha256": "1b3acc1781031d52fba81d357f6bb3215c441732635f87ae479ab4bc3a250f9f", "kind": "orbital", "alt": "Three drawings of a ligand cloud with plus above a cloud of the metal. First: z squared, plus meets plus, it fits. Second: the clover leaf in the plane x z, the round cloud lies between a plus lobe and a minus lobe, the two shares cancel, it does not fit. Third: z squared with a ligand on the side, plus meets the minus of the ring, it fits with the other sign, and weakly."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-fit-or-no-fit", "source": "figs/I2/i2-08-fit-or-no-fit.py", "function": "fit_or_no_fit", "labels": ["fig:mlo-fit"], "sha256": "f0718e8cbb3d6eed2778a5fb45feeae499bf41ea554a84bc43b081cb55b4236c", "kind": "orbital", "alt": "Three drawings of a ligand cloud with plus above a cloud of the metal. First: z squared, plus meets plus, it fits. Second: the clover leaf in the plane x z, the round cloud lies between a plus lobe and a minus lobe, the two shares cancel, it does not fit. Third: z squared with a ligand on the side, plus meets the minus of the ring, it fits with the other sign, and weakly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

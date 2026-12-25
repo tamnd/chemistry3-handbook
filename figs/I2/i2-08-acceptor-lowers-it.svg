@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-08-acceptor-lowers-it from figs/I2/i2-08-acceptor-lowers-it.py, function acceptor_lowers_it; fig:mlo-acceptor -->
-<metadata id="m3-figure">{"name": "i2-08-acceptor-lowers-it", "source": "figs/I2/i2-08-acceptor-lowers-it.py", "function": "acceptor_lowers_it", "labels": ["fig:mlo-acceptor"], "sha256": "4e4a4d4855e7a725279a872afb1d825c4ac52a2e5b6fdd6b74ca6ebcdce16f38", "kind": "energy-profile", "alt": "Left, bonds along the line only: t2g below and e g star above. Right, the empty pi star levels of carbon monoxide, higher than t2g. In the middle the result: t2g is pushed down and holds the electrons of the metal, and an empty level goes up. The gap to e g star is larger."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-acceptor-lowers-it", "source": "figs/I2/i2-08-acceptor-lowers-it.py", "function": "acceptor_lowers_it", "labels": ["fig:mlo-acceptor"], "sha256": "7f641e838171d6babcc36974857ded9ae75ea2780e5d497acb1400467a176434", "kind": "energy-profile", "alt": "Left, bonds along the line only: t2g below and e g star above. Right, the empty pi star levels of carbon monoxide, higher than t2g. In the middle the result: t2g is pushed down and holds the electrons of the metal, and an empty level goes up. The gap to e g star is larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

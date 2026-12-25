@@ -1,0 +1,14 @@
+key: laden2006
+type: article
+authors: ["Francine Laden", "Joel Schwartz", "Frank E. Speizer", "Douglas W. Dockery"]
+title: "Reduction in Fine Particulate Air Pollution and Mortality: Extended Follow-up of the Harvard Six Cities Study"
+journal: "American Journal of Respiratory and Critical Care Medicine"
+volume: 173
+number: 6
+year: 2006
+pages: "667-672"
+doi: 10.1164/rccm.200503-443OC
+open: true
+note: "Read at PubMed Central, PMC2662950. The numbers of its Tables 1 and 2 are in data/E2/six-cities."
+uses:
+  E2/05: "Six cities in two periods, before and after the air got better."
