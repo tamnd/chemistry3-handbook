@@ -41,13 +41,13 @@ After this chapter you can:
 
 You need three tools, and you have used all of them before.
 
-1. A sample has the values 10, 10 and 40. What is the mean, and how far from it is a typical value? (Chapter 3 of Volume F3 has the [[standard deviation]].)
-2. How many moles are 5 g of chains with 20,000 g/mol? (The [[molar mass]] stands in Volume P1.)
+1. A sample has the values 10, 10 and 40. What is the mean, and how far from it is a typical value? (Chapter 3 of Volume F3 has the [[standard-deviation]].)
+2. How many moles are 5 g of chains with 20,000 g/mol? (The [[molar-mass]] stands in Volume P1.)
 3. The decimal logarithm of a molar mass in g/mol is 4.0. What is the molar mass? And if the logarithm is 4.3?
 
 The answers are: the mean is 20, and the typical distance is 14 (the root of the mean square: the distances are 10, 10 and 20); 0.00025 mol, a quarter of a millimole; 10,000 g/mol, and 4.3 is a factor of 2 more, so 20,000 g/mol. Remember the last one. On a logarithmic axis each step of 0.3 doubles the chain.
 
-If the first [[chromatography]] of your life was a line of ink on wet paper, that is enough for @sec:avg-large-ones-first.
+If the first chromatography of your life was a line of ink on wet paper, that is enough for @sec:avg-large-ones-first.
 
 ## Predict
 

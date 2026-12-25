@@ -30,6 +30,6 @@ def cut(c):
         c.segment((x, s.y(LABEL[k])), (x + 0.9, s.y(LABEL[k])), color=GREY, width=1.3, dash="dashed")
         mark(c, x + 0.45, s.y(v), kind, 0.12)
         say(c, x + 0.1, 7.05, words.split(), color=ink)
-    c.segment((9.2, 0.6), (9.75, 0.6), color=GREY, width=1.3, dash="dashed")
-    say(c, 9.9, 0.6, "value of the certificate", pos="right", color=GREY)
+    c.segment((9.2, 0.35), (9.75, 0.35), color=GREY, width=1.3, dash="dashed")
+    say(c, 9.9, 0.35, "value of the certificate", pos="right", color=GREY)
     says(c, 8.7, 7.05, "computed")
