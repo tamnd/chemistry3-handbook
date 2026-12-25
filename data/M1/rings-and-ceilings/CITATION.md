@@ -1,7 +1,7 @@
 # Citation
 
-- Four lactones with a ring of six: P. Olsén, K. Odelius and A.-C. Albertsson, "Thermodynamic Presynthetic Considerations for Ring-Opening Polymerization", *Biomacromolecules* 17, 699-709 (2016). The book reference is `olsen2016thermodynamic`.
-- The lactone with a ring of five: W. Zhao, J. He and Y. Zhang, "Chemical closed-loop recycling of polymers realized by monomer design", *Fundamental Research* 5, 951-965 (2025). The book reference is `monomerdesign2025`.
+- Four lactones with a ring of six: P. Olsén, K. Odelius and A.-C. Albertsson, "Thermodynamic Presynthetic Considerations for Ring-Opening Polymerization", *Biomacromolecules* 17, 699-709 (2016), https://doi.org/10.1021/acs.biomac.5b01698, PMC4793204. The book reference is `olsen2016thermodynamic`.
+- The lactone with a ring of five: W. Zhao, J. He and Y. Zhang, "Chemical closed-loop recycling of polymers realized by monomer design", *Fundamental Research* 5, 951-965 (2025), https://doi.org/10.1016/j.fmre.2024.05.015, PMC12167886. The book reference is `monomerdesign2025`.
 
 ## File
 
@@ -14,6 +14,8 @@
 | `heat` | the heat that one mole of rings gives off, in kJ |
 | `entropy` | the entropy that one mole of rings loses, in J/K |
 | `ceiling` | the ceiling temperature that the review prints, in °C |
+
+`SHA256SUMS` has also the two texts, without tags and spaces, as the program saves them (`PMC4793204.txt`, `PMC12167886.txt`). The texts are not kept here.
 
 ## A slip in the review
 

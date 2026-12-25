@@ -7,6 +7,7 @@ usage:
 """
 
 import csv
+import hashlib
 import html
 import os
 import re
@@ -24,12 +25,19 @@ faults = []
 
 
 def words(folder):
+    with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
+        sums = {name: value for value, name in (line.split() for line in f)}
     for name, some in WORDS.items():
         path = os.path.join(folder, name + ".xml")
         urllib.request.urlretrieve(PAGE.format(name[3:]), path)
         with open(path, encoding="utf-8") as f:
-            text = html.unescape(re.sub(r"<[^>]+>", "", f.read()))
+            text = f.read()
+        text = html.unescape(re.sub(r"<[^>]+>", "", text[text.index("<article"):]))  # the head has the hour of the request
         text = re.sub(r"\s+", "", text)
+        with open(os.path.join(folder, name + ".txt"), "w", encoding="utf-8") as f:
+            f.write(text)
+        if hashlib.sha256(text.encode("utf-8")).hexdigest() != sums[name + ".txt"]:
+            print(f"{name}: the text is not the one that we read; the numbers are looked for all the same")
         for w in some:
             if w not in text:
                 faults.append(f"{name}: {w} is not in the text")
