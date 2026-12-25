@@ -19,9 +19,9 @@ You need paper, a pencil and something that can take a logarithm. No substance i
 *The doubt.* We take it as follows, and it is our assumption for this lab. ATP and phosphate are known to 10 percent. ADP is known only to a factor of 2. There is a reason for the difference. ADP is rare, and many proteins hold on to it. If you open a cell and count all the ADP, you count the held part as well. But only the free part belongs in $Q$.
 
 1. **Guess first.** Which of the three doubts will move $\Delta G$ most? By how many kJ/mol?
-2. **Compute** $\Delta G$ for the first two cells with @eq:adp-cell-gibbs, and compare with the example.
+2. Compute $\Delta G$ for the first two cells with @eq:adp-cell-gibbs, and compare with the example.
 3. **Move one number at a time.** In the red blood cell raise ATP by 10 percent and compute again. Go back. Raise phosphate by 10 percent. Go back. Double ADP. Then halve it. Write down the four changes.
-4. **Do the same** for *E. coli*. What do you notice?
+4. Do the same for *E. coli*. What do you notice?
 5. **Put them together.** Three doubts that have nothing to do with each other are added as squares: $u = \sqrt{u_1^2 + u_2^2 + u_3^2}$.
 6. **Answer the question.** Draw the two cells as points with their doubt on a line of kJ/mol. Do the bars overlap?
 

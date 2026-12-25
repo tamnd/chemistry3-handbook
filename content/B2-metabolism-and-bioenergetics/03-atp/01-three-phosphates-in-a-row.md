@@ -6,13 +6,13 @@ title: Three Phosphates in a Row
 
 Look at the end of the molecule. Three phosphorus atoms stand in a row, and an oxygen atom sits between each two of them. The last phosphate has the name γ, the one in the middle β, and the first one α. When ATP reacts with water, the link between β and γ opens:
 
-$$ \ce{ATP^4- + H2O -> ADP^3- + HPO4^2- + H+} $$ {#eq:adp-hydrolysis}
+$$ \text{ATP}^{4-} + \ce{H2O} \to \text{ADP}^{3-} + \ce{HPO4^2-} + \ce{H+} $$ {#eq:adp-hydrolysis}
 
 We say in the text "ATP to ADP and phosphate", and we write P$_\mathrm{i}$ for the phosphate that swims free in the water. It is $\ce{HPO4^2-}$ and $\ce{H2PO4-}$ together.
 
 Now do the books for the bonds. What has to break? One bond between phosphorus and oxygen, and one bond between oxygen and hydrogen in the water. What is made? The oxygen of the water binds to the last phosphorus: one bond between phosphorus and oxygen. And the hydrogen that the water gives up binds to another oxygen atom, of a phosphate or of water: one bond between oxygen and hydrogen.
 
-One P–O breaks and one P–O is made. One O–H breaks and one O–H is made. *So where is the profit?* The two columns hold the same kinds of bonds (@fig:adp-break-and-make). If all P–O bonds were alike, the sum would be about zero.
+One P-O breaks and one P-O is made. One O-H breaks and one O-H is made. *So where is the profit?* The two columns hold the same kinds of bonds (@fig:adp-break-and-make). If all P-O bonds were alike, the sum would be about zero.
 
 ::: figure fig:adp-break-and-make {fig=b2-03-break-and-make-again width=1}
 The books of the bonds. Two bonds break, and this costs energy. Two bonds of the same kinds are made, and this pays about the same. The fall comes from what stands around the bonds. The arrows of the bonds are drawn and not measured. Only the last number is from a table.
@@ -50,11 +50,11 @@ Now look at the same group while it is the end of ATP. It has three free oxygen 
 Left: three drawings of one free phosphate ion. Right: in the link of ATP one oxygen atom stands between two phosphorus atoms that both draw on it.
 :::
 
-A warning belongs to these drawings. A phosphorus atom with a true double bond to one oxygen is an old habit of the pen. All the P–O bonds to free oxygen atoms are about alike, and each has a part of the double bond [@bettendorff2026]. We draw the habit because the arrows are easy to follow in it.
+A warning belongs to these drawings. A phosphorus atom with a true double bond to one oxygen is an old habit of the pen. All the P-O bonds to free oxygen atoms are about alike, and each has a part of the double bond [@bettendorff2026]. We draw the habit because the arrows are easy to follow in it.
 
 ## The water around {#sec:adp-water-around}
 
-An ion in water is never alone. The molecules of water turn their hydrogen atoms towards a minus sign and hold it. The more openly a charge lies in the water, the more it gains. In ATP the oxygen atoms of neighbouring phosphates stand in each other's way, and one shell of water has to serve them all. In the products there are two ions, and each of them has a shell of its own (@fig:adp-water-around). This is the third reason: **water holds the products better.**
+An ion in water always has company. The molecules of water turn their hydrogen atoms towards a minus sign and hold it. The more openly a charge lies in the water, the more it gains. In ATP the oxygen atoms of neighbouring phosphates stand in each other's way, and one shell of water has to serve them all. In the products there are two ions, and each of them has a shell of its own (@fig:adp-water-around). This is the third reason: **water holds the products better.**
 
 ::: figure fig:adp-water-around {fig=b2-03-water-around width=1}
 Water around the charged ends, before and after. After the split there are two shells, and more places where water can hold a charge. A drawing: the numbers of the water molecules are not measured.

@@ -24,7 +24,7 @@ The section on the first seconds invites talk about sport and powders. Keep it a
 
 - **The list of phosphates** is a part of Table 2 of a review of 2026 [@bettendorff2026]. Chapter 5 uses −62.2 kJ/mol for phosphoenolpyruvate from another source, and here it is −61.9. Do not mix lists. A difference between two numbers is only good if both come from the same table.
 - **Creatine kinase.** The list gives 161 at 25 °C and pH 7. The constant that is used for muscles gives 166. We take the second one for the model.
-- **−30.5 kJ/mol** is for 25 °C, and we use it at 37 °C, as the whole volume does. Other books use other values, and @sec:adp-lab-limits shows what follows from this.
+- The value −30.5 kJ/mol is for 25 °C, and we use it at 37 °C, as the whole volume does. Other books use other values, and @sec:adp-lab-limits shows what follows from this.
 - **The concentrations.** For *E. coli* the paper has 9.6 mmol/L of ATP and 0.56 of ADP, and it takes 20 for phosphate from an older work [@bennett2009]. Those of the red blood cell stand in a table that names a textbook [@wikipediaglycolysis2026]. We read the table and not the textbook. The numbers of a muscle at rest come from a review of measurements with magnets [@valkovic2017].
 - **Invented:** the tired cell, the four cells of the check, the use of 3 mmol/L in each second and all other uses of ATP, the model curves, the doubts of the data lab, the coins of −80 and −10 kJ/mol, and the heights of all hills.
 

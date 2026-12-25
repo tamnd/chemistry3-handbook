@@ -9,7 +9,7 @@ All three can be found in print, and each of them begins with something right.
 ::: misconception mis:adp-energy-in-the-bond (The energy sits in the bond)
 "ATP has a high-energy bond. When it breaks, the energy comes out." The picture behind this is a spring that is held down in a box.
 
-But a bond is a valley and not a spring. To break it, you have to climb. The energy of the reaction is the difference between all that breaks and all that is made, with the charges and the water around it (@sec:adp-count-bonds). The bond that breaks is not even a strange one. It is a common P–O bond.
+But a bond is a valley and not a spring. To break it, you have to climb. The energy of the reaction is the difference between all that breaks and all that is made, with the charges and the water around it (@sec:adp-count-bonds). The bond that breaks is not even a strange one. It is a common P-O bond.
 
 The idea is hard to get rid of. In a study at a university, 61 percent of the written answers named the breaking of bonds as the source of the energy, and none of them spoke of new bonds. With a diagram in front of them, a third of the students corrected themselves. Afterwards all of them went back to the old answer [@hallyang2026].
 
@@ -25,7 +25,7 @@ Most drawings of the reaction show ATP on the left, ADP and phosphate on the rig
 
 How much a drawing can do was tested with 33 students. They saw one of two versions of a figure of this reaction. Of those with the first version, 30 percent said that the reaction takes up energy. With the second version all of them said that it gives energy off. The same authors had looked at figures in textbooks before, and 64 percent of them left out the water [@uminski2025].
 
-*A better habit:* look at a figure of a reaction and count the atoms on both sides. If something is missing, the figure cannot tell you where the energy comes from.
+*A better habit:* look at a figure of a reaction and count the atoms on both sides, as in @sec:adp-count-bonds. If something is missing, the figure cannot tell you where the energy comes from.
 :::
 
 ::: misconception mis:adp-water-first (ATP reacts with water, and the energy then drives something else)

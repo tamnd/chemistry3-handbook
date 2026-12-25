@@ -31,6 +31,7 @@ Phosphocreatine with water has −43.1 kJ/mol, and ATP with water has −30.5 [@
 
 *Estimate.* The first falls deeper than the second by about 13 kJ/mol. This is a little more than two powers of ten.
 
+<!-- chb:allow N007 the two energies are given in the example, from the table that it cites; the volume names no table of its own -->
 *Solution.* $\Delta G^{\circ\prime} = -43.1 + 30.5 = -12.6$ kJ/mol, and $K' = e^{12.6/2.479} = 161$.
 
 *Check.* There is a second way to this number. People who study muscles use $1.66 \times 10^9$ L/mol for the reaction with its H⁺ written out [@valkovic2017]. At pH 7 this is $1.66 \times 10^9 \times 10^{-7} = 166$. The two values come from different tables and differ by 3 percent. We go on with 166.
@@ -44,7 +45,7 @@ Now we can compute the first seconds. In the muscle at rest the review gives 42 
 
 $$ [\text{ADP}] = \frac{[\text{ATP}]\,[\text{creatine}]}{K'\,[\text{phosphocreatine}]} = \frac{8.2 \times 6.3}{166 \times 35.7} = 0.0087\ \text{mmol/L}. $$ {#eq:adp-free-adp}
 
-About 9 µmol/L! For each ADP that swims free there are more than 900 ATP. This is too little to be seen directly, and it is found by this very sum. An open collection of numbers on cells has the same 9 µmol/L for a human muscle at rest [@bionumbersatp2026].
+About 9 µmol/L! For each ADP that swims free there are more than 900 ATP. This is too little to be seen directly, and it is found by this sum. An open collection of numbers on cells has the same 9 µmol/L for a human muscle at rest [@bionumbersatp2026].
 
 The model has three rules. The work takes 3 mmol/L of phosphate groups in each second. Creatine kinase is so fast that its reaction is always at rest. And for ten seconds nothing else makes ATP.
 
@@ -78,7 +79,7 @@ A sentence about what is *not* said here. This section speaks of a molecule in a
 @fig:adp-check-store shows two model muscles in the same hard work. One has a store of phosphocreatine and the other one has none.
 
 1. Which pair of curves belongs to which muscle?
-2. At which second does ATP begin to fall clearly in the muscle with the store? Why then?
+2. At which second does ATP begin to fall fast in the muscle with the store? Why then?
 3. What is the slope of the straight part of phosphocreatine, and what does it tell you?
 :::
 

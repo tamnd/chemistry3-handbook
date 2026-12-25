@@ -65,8 +65,8 @@ title: Answers
 
 ::: solution exr:adp-close-the-books
 1. Left: 12 + 2 = 14 H and 13 + 1 = 14 O. Right: 12 + 1 + 1 = 14 H and 10 + 4 = 14 O. The charge on the right is −3 − 2 + 1 = −4.
-2. $\ce{ATP^4- + H2O -> ADP^3- + H2PO4-}$. The H⁺ sits on the phosphate, and none goes into the water. Near pH 7 both forms are there, so a little less than one H⁺ comes out for each ATP.
-3. $\ce{C6H12O6 + ATP^4- -> C6H11O9P^2- + ADP^3- + H+}$. Both sides have 24 H, 19 O and a charge of −4. The text left out the H⁺, as is common at a fixed pH. Here, too, the cell gets an acid.
+2. $\text{ATP}^{4-} + \ce{H2O} \to \text{ADP}^{3-} + \ce{H2PO4-}$. The H⁺ sits on the phosphate, and none goes into the water. Near pH 7 both forms are there, so a little less than one H⁺ comes out for each ATP.
+3. $\ce{C6H12O6} + \text{ATP}^{4-} \to \ce{C6H11O9P^2-} + \text{ADP}^{3-} + \ce{H+}$. Both sides have 24 H, 19 O and a charge of −4. The text left out the H⁺, as is common at a fixed pH. Here, too, the cell gets an acid.
 :::
 
 ## Two ideas at once
