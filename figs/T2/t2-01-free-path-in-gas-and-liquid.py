@@ -26,9 +26,9 @@ def views(c):
     r = 0.44
     for j in range(6):
         for i in range(6):
-            x, y = 7.85 + 0.9 * i + (0.42 if j % 2 else 0), 2.2 + 0.78 * j
+            x, y = 7.85 + 0.9 * i + (0.42 if j % 2 else 0), 2.18 + 0.75 * j
             x, y = x + rng.uniform(-0.05, 0.05), y + rng.uniform(-0.04, 0.04)
-            if x > 12.75 - r + 0.1:
+            if x > 12.75 - r:
                 continue
             me = i == 2 and j == 3
             c.circle((x, y), r * 0.86, fill=tint(MOLECULES if me else WATER, 0.0 if me else 0.62), color=MOLECULES if me else WATER, width=0.8, layer=FILL)

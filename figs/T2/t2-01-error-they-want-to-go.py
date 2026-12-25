@@ -15,7 +15,7 @@ def views(c):
         rect(c, x, 1.35, x + 2.85, 4.1, colour=GREY, fill=MOLECULES, k=0.86, width=0.9, layer=BACK)
         rect(c, x + 2.85, 1.35, x + 5.7, 4.1, colour=GREY, fill=MOLECULES, k=0.96, width=0.9, layer=BACK)
         (hook if right else cross)(c, x + 0.2, 4.75)
-        words(c, x + 0.55, 4.75, "five over, two back" if right else "\"they go where there is room\"", pos="right", colour=RIGHT if right else WRONG)
+        words(c, x + 0.55, 4.75, "five over, two back" if right else "“they go where there is room”", pos="right", colour=RIGHT if right else WRONG)
         for k, (a, b) in enumerate(((0.45, 0.45), (0.45, 1.05), (0.45, 1.65), (0.45, 2.25), (1.1, 0.75), (1.1, 1.35), (1.1, 1.95), (1.75, 0.45),
                 (1.75, 1.5), (1.75, 2.25))):
             c.circle((x + a, 1.35 + b), 0.12, fill=MOLECULES, color=MOLECULES, width=0.5, layer=MARK)
@@ -25,7 +25,7 @@ def views(c):
     for k in range(5):
         y = 1.7 + 0.5 * k
         c.arrow((7.2 + 2.25, y), (7.2 + 3.3, y), color=MOLECULES, width=1.3)
-    for y in (2.45, 2.95):
+    for y in (2.67, 3.38):
         c.arrow((7.2 + 4.75, y), (7.2 + 3.45, y), color=SUGAR, width=1.3)
     words(c, 3.45, 0.8, "nobody pulls them", colour=WRONG)
     words(c, 10.05, 0.8, "half of ten, half of four", colour=RIGHT)

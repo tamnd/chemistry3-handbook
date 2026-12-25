@@ -16,7 +16,7 @@ assert [float(f"{clock(10.0 ** (k - 6)):.1g}") for k in range(3)] == [0.001, 0.1
             "them, from a millisecond to 30 years. A line at 1 millimetre points to 16 minutes.")
 def views(c):
     page(c, FULL, 2.35)
-    at = lambda k: 1.1 + 1.88 * k                                      # noqa: E731
+    at = lambda k: 1.15 + 1.84 * k                                      # noqa: E731
     rect(c, 0.45, 3.35, 13.0, 4.15, colour=WATER, fill=WATER, k=0.9, width=0.9, layer=BACK)
     rect(c, 0.45, 1.05, 13.0, 2.35, colour=SUGAR, fill=SUGAR, k=0.92, width=0.9, layer=BACK)
     for k in range(7):

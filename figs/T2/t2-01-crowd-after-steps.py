@@ -16,7 +16,7 @@ def views(c):
         g = graph(c, (x, 1.45, x + 3.55, 5.4), (-24, 24), (0, 0.4), [-20, 0, 20], [0, 0.2, 0.4] if i == 0 else [], "place in steps",
                 "share at a place" if i == 0 else "", low=0.8)
         for p, share in crowd(n).items():
-            if abs(p) <= 24:
+            if abs(p) < 24:
                 a, b = g(p - 0.75, 0), g(p + 0.75, share)
                 rect(c, a[0], a[1], b[0], b[1], colour=MOLECULES, fill=MOLECULES, k=0.45, width=0.4)
         r = math.sqrt(n)
