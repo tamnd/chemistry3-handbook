@@ -1,0 +1,35 @@
+# M1, chapter 11. Four frames of an insertion at a metal (def:tac-coordination-polymerization). A scheme without distances.
+# The still picture is figs/M1/m1-11-insertion-in-four-frames.py.
+inputs:
+  - key: step
+    label: {en: "Frame", vi: "Khung hình"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: carbon
+    label: {en: "Carbon atoms drawn in the chain", vi: "Số nguyên tử cacbon vẽ trong mạch"}
+    digits: 0
+say:
+  comes:
+    en: "The metal holds the chain on the left. The place on the right is empty, and a monomer comes."
+    vi: "Kim loại giữ mạch ở bên trái. Chỗ bên phải còn trống, và một monome đi tới."
+  lies:
+    en: "The monomer lies in the empty place. The electron pair of its double bond holds it at the metal."
+    vi: "Monome nằm vào chỗ trống. Cặp electron của liên kết đôi giữ nó ở kim loại."
+  goes:
+    en: "The bond from the metal to the chain opens. Two new bonds form: metal to monomer, and monomer to chain."
+    vi: "Liên kết giữa kim loại và mạch mở ra. Hai liên kết mới hình thành: kim loại với monome, và monome với mạch."
+  free:
+    en: "The chain is two carbon atoms longer and hangs on the right. Now the left place is empty, and the next monomer comes there."
+    vi: "Mạch dài thêm hai nguyên tử cacbon và treo ở bên phải. Giờ chỗ bên trái trống, và monome kế tiếp sẽ tới đó."
+checks:
+  - in: {step: 1}
+    out: {carbon: 4, say: comes}
+  - in: {step: 2}
+    out: {carbon: 4, say: lies}
+  - in: {step: 3}
+    out: {carbon: 4, say: goes}
+  - in: {step: 4}
+    out: {carbon: 6, say: free}

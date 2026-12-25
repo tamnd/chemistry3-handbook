@@ -1,0 +1,44 @@
+# M1, chapter 11. Three flat chains of polypropylene turn round their long axis; the pattern stays (def:tac-tacticity).
+# Bond lengths 1.54 angstrom and corners of the tetrahedron. Hydrogen is left out. The still picture is figs/M1/m1-11-three-chains-turn.py.
+inputs:
+  - key: turn
+    label: {en: "Turn round the long axis", vi: "Quay quanh trục dọc"}
+    unit: "°"
+    min: 0
+    max: 360
+    step: 10
+    start: 50
+readout:
+  - key: iso
+    label: {en: "Isotactic: groups in front of the chain", vi: "Isotactic: số nhóm ở trước mạch"}
+    digits: 0
+  - key: syn
+    label: {en: "Syndiotactic: groups in front of the chain", vi: "Syndiotactic: số nhóm ở trước mạch"}
+    digits: 0
+  - key: ata
+    label: {en: "Atactic: groups in front of the chain", vi: "Atactic: số nhóm ở trước mạch"}
+    digits: 0
+say:
+  flat:
+    en: "You look straight at the zigzag. The two rows of the middle chain lie at one height, one in front and one behind."
+    vi: "Bạn nhìn thẳng vào đường gấp khúc. Hai hàng nhóm của mạch giữa ở cùng độ cao, một hàng trước, một hàng sau."
+  front:
+    en: "All groups are in front of their chains now. The middle chain still has two rows, and the upper one has one row."
+    vi: "Lúc này mọi nhóm đều ở trước mạch. Mạch giữa vẫn có hai hàng, còn mạch trên chỉ có một hàng."
+  back:
+    en: "All groups are behind their chains now. The turn took both rows along together, and the pattern is the same."
+    vi: "Lúc này mọi nhóm đều ở sau mạch. Khi quay, cả hai hàng đi cùng nhau, và trật tự vẫn như cũ."
+  turned:
+    en: "The upper chain has one row of groups at every angle, the middle one has two. No turn brings a group into the other row."
+    vi: "Ở mọi góc, mạch trên có một hàng nhóm, mạch giữa có hai. Không góc quay nào đưa một nhóm sang hàng kia."
+checks:
+  - in: {turn: 0}
+    out: {iso: 6, syn: 3, ata: 3, say: flat}
+  - in: {turn: 50}
+    out: {iso: 6, syn: 3, ata: 3, say: turned}
+  - in: {turn: 90}
+    out: {iso: 6, syn: 6, ata: 6, say: front}
+  - in: {turn: 180}
+    out: {iso: 0, syn: 3, ata: 3, say: flat}
+  - in: {turn: 270}
+    out: {iso: 0, syn: 0, ata: 0, say: back}

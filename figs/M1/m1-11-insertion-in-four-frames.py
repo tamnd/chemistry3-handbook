@@ -21,6 +21,8 @@ def insertion_in_four_frames(c):
         left, right = (x - 0.85, y + 0.75), (x + 0.85, y + 0.75)
         if k < 2:
             c.segment((x, y), left, color="ink", width=1.8)
+        if k == 3:
+            c.segment((x, y), right, color=ONE, width=1.8)
         way = {0: [left], 1: [left], 2: [left], 3: [right]}[k]
         s = 1 if k == 3 else -1
         x1, y1 = way[0]

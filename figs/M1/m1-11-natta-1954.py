@@ -13,8 +13,8 @@ def natta_1954(c):
     for k, title in enumerate(("1. A mixture", "2. Two sorts", "3. An X-ray picture")):
         panel(c, 0.1 + 4.45 * k, 0.15, 4.4 + 4.45 * k, 6.5, k=0.97)
         words(c, 0.2 + 4.45 * k, 6.95, title, pos="right")
-    for k, (x, y) in enumerate(((0.9, 3.0), (1.6, 4.9), (2.3, 3.4), (1.1, 4.1))):
-        c.path(walk(14, (x, y), 0.24, 75, seed=5 + k), color=LOOSE, width=1.2)
+    for k, (x, y) in enumerate(((0.6, 3.0), (1.4, 5.3), (0.6, 4.4), (1.5, 3.9))):
+        c.path(walk(14, (x, y), 0.2, 80, seed=5 + k, toward=0), color=LOOSE, width=1.2)
     for x, y in ((2.45, 4.6), (1.0, 3.55), (2.5, 2.9)):
         for j in range(4):
             c.segment((x, y + 0.13 * j), (x + 1.1, y + 0.13 * j + 0.25), color=CRYSTAL, width=1.3)

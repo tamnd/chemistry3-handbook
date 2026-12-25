@@ -4,10 +4,10 @@ from _m1_11 import CRYSTAL, GREY, ONE, page, tint, words
 from chb.figlib import FULL, figure
 
 
-@figure("m1-11-check-which-face", size=(FULL, 2.4), aspect="auto", kind="drawing",
+@figure("m1-11-check-which-face", size=(FULL, 1.95), aspect="auto", kind="drawing",
         alt="A metal in the middle, a wall below the right place and a wall below the left place. At each place two dashed positions for the methyl group are marked, A above and B below.")
 def check_which_face(c):
-    page(c, FULL, 2.4)
+    page(c, FULL, 1.95)
     m = (6.7, 3.1)
     for s, name in ((-1, "left place"), (1, "right place")):
         x = m[0] + 2.4 * s
