@@ -21,7 +21,7 @@ What helps: say "bonds" where you wanted to say "hydrogen atoms", and count pair
 ::: misconception mis:eth-other-molecule (Gauche and anti are two different substances)
 "Butane has three forms. So a bottle of butane is a mixture of three substances, and one could separate them."
 
-One molecule of butane changes its form many thousand million times in a second. While you look for a second bottle, each molecule has been in all three valleys. The forms are places where a molecule stays for a moment. A study on this idea is told with @mis:trn-two-bottles.
+One molecule of butane changes its form many thousand million times in a second. While you look for a second bottle, each molecule has been in all three valleys (@sec:eth-butane). The forms are places where a molecule stays for a moment. A study on this idea is told with @mis:trn-two-bottles.
 
 What helps: put a time beside each hill. For 12.5 kJ/mol it is 25 ps, and for a hill of 100 kJ/mol about half a day at 298 K. Only a high hill makes two bottles.
 :::
