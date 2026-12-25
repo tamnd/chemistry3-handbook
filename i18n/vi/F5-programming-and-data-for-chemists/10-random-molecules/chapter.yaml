@@ -1,5 +1,5 @@
 title: Những phân tử ngẫu nhiên
-budget: 42
+budget: 46
 concepts: [pseudorandom-number, random-seed, monte-carlo-method, metropolis-rule]
 figures:
   - f5-10-opening-twenty-cells
