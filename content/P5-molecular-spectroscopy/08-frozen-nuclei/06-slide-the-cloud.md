@@ -21,7 +21,7 @@ The lab. On top the old cloud, which you trace. Below, the six lowest states of 
 1. **Trace** the old cloud from the top of the figure on the thin sheet, with its base line and its middle line. Mark the squares along the base line, too.
 2. **No shift.** Lay the sheet on state 0, middle on middle. Count the squares that lie under *both* curves. Count a cut square as a half. Write the number in the sheet of @fig:fcp-lab-table.
 3. **Go on to state 1**, still with no shift. Now there are two hills. Count the squares under the teal hill and those under the orange hill, and take the difference. The sign of the result does not matter.
-4. **The same for states 2 and 3.**
+4. **The same for states 2 to 5.**
 5. **Two squares.** Move the thin sheet two squares to the left, so that its middle stands two squares left of the dashed line. Do states 0 to 3 again.
 6. **Four squares**, states 0 to 3.
 7. **Seven squares**, all six states.

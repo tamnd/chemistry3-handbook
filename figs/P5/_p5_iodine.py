@@ -71,7 +71,7 @@ def turn_lower(v):
 def vapour(T=295.0, first=15000.0, last=26000.0, step=2.0, spread=3.0):
     """The absorption of the row for all lower states up to 7, computed. Each band has its foot to the red from the turning,
     and a bell with the standard deviation spread, in cm-1, from the instrument or the neighbours."""
-    k = np.arange(first, last, step)
+    k = np.arange(float(first), last, step)
     s = np.zeros_like(k)
     levels = np.array([upper(v) for v in range(60)])
     share = [math.exp(-WARM * (lower(a) - lower(0)) / T) for a in range(40)]
