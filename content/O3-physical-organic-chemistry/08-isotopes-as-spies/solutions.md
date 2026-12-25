@@ -123,7 +123,7 @@ The map of the model chain of @exr:kie-map.
 ::: solution exr:kie-parts
 *(a)* One proton with the effect 3: 1.00, 0.83, 0.67, 0.50, 0.33. Two protons with $\sqrt 3 = 1.73$ each: 1.00, 0.80, 0.62, 0.47, 0.33.
 
-*(b)* Two protons fit all five points. In the middle, at $n = ½$, the two curves are 0.045 apart, and this is 7 percent of the rate. An error of 2 percent is good enough, one of 5 percent is not.
+*(b)* Two protons fit all five points. In the middle, at $n = \tfrac12$, the two curves are 0.045 apart, and this is 7 percent of the rate. An error of 2 percent is good enough, one of 5 percent is not.
 
 *(c)* Three protons with 1.44 each give 1.00, 0.79, 0.61, 0.46, 0.33. The largest distance from the data is about 0.015. You would have to measure to 1 percent or better. So the honest answer is "at least two".
 

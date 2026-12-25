@@ -64,7 +64,7 @@ Stop here if step 11 is not on paper yet.
 
 *Step 5.* You may say: "Three of the four runs, and the older set, have C1 above C4, by about 0.004." You may not say that the bond at C1 is further made on the pass. The difference is as large as one error, and the effect depends on more than on how far the bond is made.
 
-*Step 11.* **Open** is the leaving group. Does X go in the same instant as the hydrogen atom, or a step later, from a carbanion? Both ways have the base in the slow step, and both have a minus near the ring. So neither ρ nor the effect of the hydrogen atom can tell them apart. Which spy would you send? One who sits on X or on the carbon atom that holds it. A heavy atom there has an effect only if this bond, too, is breaking on the pass.
+*Step 11.* The leaving group is still open. Does X go in the same instant as the hydrogen atom, or a step later, from a carbanion? Both ways have the base in the slow step, and both have a minus near the ring. So neither ρ nor the effect of the hydrogen atom can tell them apart. Which spy would you send? One who sits on X or on the carbon atom that holds it. A heavy atom there has an effect only if this bond, too, is breaking on the pass.
 
 Put your sheets of Chapter 7 and of this chapter together. With two numbers, both from ordinary measurements, you have ruled out one mechanism in two independent ways, and you know the name of the question that is left. That is how this work goes.
 

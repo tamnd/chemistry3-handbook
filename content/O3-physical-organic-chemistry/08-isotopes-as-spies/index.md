@@ -39,8 +39,8 @@ After this chapter you can:
 
 The answers are these. In question 1 the light one stands on top (@def:eli-isotope-effect), so a value above 1 means that the light molecule is faster. In question 2 it is not. It keeps its *zero-point energy*, half of one step of the vibration (@def:vib-zero-point-energy). If this is new to you, read the box below. In question 3 the factor is $e^{4.8/2.48} = 7$ (@eq:hil-ratio). In question 4 it is 3 % (@def:fas-half-life).
 
-::: note {for=recall}
-**One box from quantum chemistry.** A bond is a spring between two balls. A spring that belongs to atoms can only have certain energies, like the steps of a ladder. The steps are $hc\tilde\nu$ apart, where $\tilde\nu$ is the wavenumber that you read in an infrared spectrum. The lowest step is not at the bottom of the valley. It is half a step above it, at $\tfrac12 hc\tilde\nu$. For one mole you multiply by $N_\mathrm{A}$, and $hcN_\mathrm{A} = 11.96$ J/mol for each cm⁻¹. No cooling takes this energy away.
+::: remark rem:kie-one-box (One box from quantum chemistry)
+A bond is a spring between two balls. A spring that belongs to atoms can only have certain energies, like the steps of a ladder. The steps are $hc\tilde\nu$ apart, where $\tilde\nu$ is the wavenumber that you read in an infrared spectrum. The lowest step is not at the bottom of the valley. It is half a step above it, at $\tfrac12 hc\tilde\nu$. For one mole you multiply by $N_\mathrm{A}$, and $hcN_\mathrm{A} = 11.96$ J/mol for each cm⁻¹. No cooling takes this energy away.
 :::
 
 ## Predict

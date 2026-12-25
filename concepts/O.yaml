@@ -867,7 +867,7 @@
     vi: hiệu ứng đồng vị bậc một
   forms:
     en: [primary isotope effects]
-  home: O3/08-isotopes-as-spies/01-the-energy-that-is-left
+  home: O3/08-isotopes-as-spies/01-the-energy-that-cold-leaves
   prerequisites: [isotope-effect, zero-point-energy]
 - id: secondary-isotope-effect
   term:
