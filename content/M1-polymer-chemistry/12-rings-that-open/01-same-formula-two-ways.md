@@ -11,7 +11,7 @@ You know the first one from Chapter 4. Nylon 6,6 is made from a diamine with six
 The second one is nylon 6. It has only one unit. At one end of this unit stands the nitrogen of an amine, at the other end the carbon of an acid, and five CH₂ groups lie between them. You could make it from an acid that carries its own amine. In practice one starts from caprolactam. This is the same unit, bent round, so that its own two ends have formed an amide. A cyclic amide has the name *lactam*.
 
 ::: figure fig:rop-nylons {fig=m1-12-nylon-6-and-66 width=1}
-The repeat units of nylon 6 and nylon 6,6. The arrows go from the N to the C=O of each unit. In nylon 6 all arrows have the same direction. In nylon 6,6 they change it from half to half.
+The repeat units of nylon 6 and nylon 6,6. Each arrow goes over one link, from its N to its C=O. In nylon 6 all arrows point the same way. In nylon 6,6 the direction changes from link to link.
 :::
 
 ::: example ex:rop-two-nylons (The same formula, twice)

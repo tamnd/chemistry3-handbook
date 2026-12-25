@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure m1-12-check-ring-or-step from figs/M1/m1-12-check-ring-or-step.py, function f; fig:rop-check-ring-or-step -->
-<metadata id="m3-figure">{"name": "m1-12-check-ring-or-step", "source": "figs/M1/m1-12-check-ring-or-step.py", "function": "f", "labels": ["fig:rop-check-ring-or-step"], "sha256": "d9ae4a512922a3c6fdc5eb35bb2231c3283078a25e28ce88cbf953e0f158690e", "kind": "mechanism", "alt": "Three rows. A: a unit with an oxygen atom, five CH2 groups and a C=O group; the monomer is a ring of seven atoms. B: the unit of PET; the monomers are a diol and terephthalic acid. C: the unit of polylactide; the monomer is lactic acid."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-check-ring-or-step", "source": "figs/M1/m1-12-check-ring-or-step.py", "function": "f", "labels": ["fig:rop-check-ring-or-step"], "sha256": "d53227dd22ddbb2ec4ff5a0b0103c9964929360e2884d79835feff46aab769fe", "kind": "mechanism", "alt": "Three rows. A: a unit with an oxygen atom, five CH2 groups and a C=O group; the monomer is a ring of seven atoms. B: the unit of PET; the monomers are a diol and terephthalic acid. C: the unit of polylactide; the monomer is lactic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="262.87pt" viewBox="0 0 386.72 262.87">
 <!-- figure m1-12-strain-is-not-all from figs/M1/m1-12-strain-is-not-all.py, function f; fig:rop-strain-is-not-all -->
-<metadata id="m3-figure">{"name": "m1-12-strain-is-not-all", "source": "figs/M1/m1-12-strain-is-not-all.py", "function": "f", "labels": ["fig:rop-strain-is-not-all"], "sha256": "be59ae0fc1f89b1015af63f990081ef9d1fd01b1cee9a1b749bdd9f7fc25a0eb", "kind": "graph", "alt": "A table of six rings. Cyclopentene, five atoms, strain 28.5, opens when it is cold. Cyclohexene, six atoms, strain 10.5, does not. Cyclooctene, eight atoms, strain 31.0, opens. Gamma-butyrolactone, five atoms, heat 5.4, opens only cold and concentrated. Delta-valerolactone, six atoms, heat 12.2, opens up to 155 degrees. L-Lactide, six atoms, heat 17 to 21, opens."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-strain-is-not-all", "source": "figs/M1/m1-12-strain-is-not-all.py", "function": "f", "labels": ["fig:rop-strain-is-not-all"], "sha256": "bdf43cc7748dfca97649d647c3f589ba66f4fa77141f4238c4eb699c7997ff7f", "kind": "graph", "alt": "A table of six rings. Cyclopentene, five atoms, strain 28.5, opens when it is cold. Cyclohexene, six atoms, strain 10.5, does not. Cyclooctene, eight atoms, strain 31.0, opens. Gamma-butyrolactone, five atoms, heat 5.4, opens only cold and concentrated. Delta-valerolactone, six atoms, heat 12.2, opens up to 155 degrees. L-Lactide, six atoms, heat 17 to 21, opens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

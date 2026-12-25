@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure m1-12-nylon-6-and-66 from figs/M1/m1-12-nylon-6-and-66.py, function f; fig:rop-nylons -->
-<metadata id="m3-figure">{"name": "m1-12-nylon-6-and-66", "source": "figs/M1/m1-12-nylon-6-and-66.py", "function": "f", "labels": ["fig:rop-nylons"], "sha256": "ed468afdb53fa476d386a7a5fccb7efc179437931d91620cb3cea92c2482c3f4", "kind": "mechanism", "alt": "Pieces of two chains. In nylon 6 the unit has one NH and one CO, and both arrows from N to C=O point to the left. In nylon 6,6 the unit has two NH and two CO, and the arrows point against each other. Melting points 218 and 264 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-nylon-6-and-66", "source": "figs/M1/m1-12-nylon-6-and-66.py", "function": "f", "labels": ["fig:rop-nylons"], "sha256": "cfac062a2e4fbd08d6f1442ce04fd95845e8d6c4eab278f442f76ff06b39a5fa", "kind": "mechanism", "alt": "Pieces of two chains. In nylon 6 the unit has one NH and one CO, and both arrows from N to C=O point to the left. In nylon 6,6 the unit has two NH and two CO, and the arrows point against each other. Melting points 218 and 264 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

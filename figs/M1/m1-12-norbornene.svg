@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="138.32pt" viewBox="0 0 310.41 138.32">
 <!-- figure m1-12-norbornene from figs/M1/m1-12-norbornene.py, function f; fig:rop-norbornene -->
-<metadata id="m3-figure">{"name": "m1-12-norbornene", "source": "figs/M1/m1-12-norbornene.py", "function": "f", "labels": ["fig:rop-norbornene"], "sha256": "bbdd0d200f2cd6a1eb27ab80aef514bda897319b9ac645f8c9f5f362c4fb4b67", "kind": "molecule-3d", "alt": "Left, the formula of norbornene, a ring of six carbon atoms with one double bond and a bridge of one carbon atom. Right, a ball and stick model, in which the ring of six is a boat and the bridge stands above it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-norbornene", "source": "figs/M1/m1-12-norbornene.py", "function": "f", "labels": ["fig:rop-norbornene"], "sha256": "57222a076f6ac5107a97323ec02deab99e2b277cd4b87cda08241579896c81da", "kind": "molecule-3d", "alt": "Left, the formula of norbornene, a ring of six carbon atoms with one double bond and a bridge of one carbon atom. Right, a ball and stick model, in which the ring of six is a boat and the bridge stands above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

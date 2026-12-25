@@ -1,0 +1,36 @@
+# M1, chapter 12. L-Lactide in space, a boat that turns. The places are those of structures/l-lactide.yaml, a calculated
+# shape, turned as a whole so that the two CH groups are at the left and at the right and up is up.
+# The still picture is figs/M1/m1-12-ring-of-lactide.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: height
+    label: {en: "The two CH carbon atoms lie above the other four atoms of the ring by", vi: "Hai nguyên tử carbon CH nằm cao hơn bốn nguyên tử còn lại của vòng"}
+    unit: "pm"
+    digits: 0
+say:
+  boat:
+    en: "Look from the side: the two ends of the ring point up. It is a boat."
+    vi: "Nhìn từ bên cạnh: hai đầu của vòng hướng lên. Đó là hình thuyền."
+  top:
+    en: "Look from above: the ring is a hexagon, and the boat is hidden."
+    vi: "Nhìn từ trên xuống: vòng là một hình lục giác, và hình thuyền bị che mất."
+# By hand: the CH atoms lie at 0.43, the other four ring atoms at -0.028, -0.059, -0.028, -0.059, mean -0.0435;
+# the difference is 0.4735 angstrom, 47.35 pm. "top" is said when the tilt is 65 degrees or more to either side.
+checks:
+  - in: {turn: 20, tilt: 20}
+    out: {height: 47.35, say: boat}
+  - in: {turn: 0, tilt: 90}
+    out: {height: 47.35, say: top}

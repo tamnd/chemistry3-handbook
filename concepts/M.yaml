@@ -221,7 +221,7 @@
     vi: sự polymer hoá mở vòng
   forms:
     en: [ring-opening polymerizations]
-  home: M1/12-rings-that-open
+  home: M1/12-rings-that-open/01-same-formula-two-ways
   prerequisites: [chain-growth-polymerization, ring-strain, ceiling-temperature]
 - id: semicrystalline-polymer
   term:

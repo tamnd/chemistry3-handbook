@@ -15,7 +15,7 @@ Two double bonds change their partners. Each colour is one half of a molecule. F
 This reaction is called *metathesis*, the Greek word for a change of places. The Nobel committee of 2005 called it a dance in which one changes the partner [@nobelchemistry2005popular]. The double bonds do not do it by themselves. A metal must lead the dance, and it does so as one of the dancers.
 
 ::: figure fig:rop-metathesis {fig=m1-12-metathesis-in-a-ring width=1}
-Metathesis with a ring. A metal M is bound to a carbon atom by a double bond. It meets the double bond of the ring, and for a moment four atoms form a square. The square opens the other way. Now the ring is open, and the metal sits at its new end.
+Metathesis with a ring. A metal M is bound to a carbon atom by a double bond. It meets the double bond of the ring, and for a moment four atoms form a square. The square opens the other way. Now the ring is open, and the metal sits at its new end. P is the rest of the chain.
 :::
 
 Follow the metal in @fig:rop-metathesis. At the start it has a double bond to the end of the chain. At the end it has a double bond to the end of the chain, too, and the chain has one ring more. This is again the picture of a growth at a living end. Yves Chauvin proposed this way through a square with the metal in 1970, when others still thought of quite different pictures [@nobelchemistry2005popular]. How the electrons of the metal do it is a subject of I3, Chapter 9.
@@ -50,7 +50,7 @@ The strain sits in the ring and not in the chain. So one can turn it like a scre
 Ceilings at 1 mol/L for chains from cyclooctenes with a second ring, and the range for relatives of cyclopentene, from a review [@plummer2023depolymerization].
 :::
 
-With a fused ring of four atoms the ceiling is 335 °C, with one of five atoms it is 614 °C. Two methyl groups on the second kind of ring bring it down again to 376 °C, and one methyl group does nearly nothing. All these ceilings lie much higher than the temperature at which the chains go back in practice, and in between lies the trick. In a thin solution the ceiling falls, and with a catalyst the chains find their way back. Without the catalyst they stay what they are, even in the heat.
+With a fused ring of four atoms the ceiling is 335 °C, with one of five atoms it is 614 °C. When two of the five are oxygen atoms, it is 646 °C. One methyl group on this last ring does nearly nothing (675 °C), and two of them on the same atom bring it down to 376 °C. All these ceilings lie much higher than the temperature at which the chains go back in practice, and in between lies the trick. In a thin solution the ceiling falls, and with a catalyst the chains find their way back. Without the catalyst they stay what they are, even in the heat.
 
 Is this not what one would like to have? A plastic that holds as long as it is used, and that goes back to its ring when somebody adds the right metal. It exists in flasks. Whether it can be made cheaply, from rings that nobody has to build in many steps, is an open question.
 

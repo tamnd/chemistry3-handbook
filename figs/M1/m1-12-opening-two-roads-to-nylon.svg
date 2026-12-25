@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure m1-12-opening-two-roads-to-nylon from figs/M1/m1-12-opening-two-roads-to-nylon.py, function f; fig:rop-opening -->
-<metadata id="m3-figure">{"name": "m1-12-opening-two-roads-to-nylon", "source": "figs/M1/m1-12-opening-two-roads-to-nylon.py", "function": "f", "labels": ["fig:rop-opening"], "sha256": "550ec8c04f84d3c017662df02d75df9488b6b3e6311e9c1c2800ccf859ad4d6d", "kind": "mechanism", "alt": "Two rows. Above, a diamine and a diacid join to a piece of nylon 6,6, and water leaves. Below, a ring of seven atoms with an amide opens and becomes a piece of nylon 6, and nothing leaves. The two pieces of chain look nearly the same."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-opening-two-roads-to-nylon", "source": "figs/M1/m1-12-opening-two-roads-to-nylon.py", "function": "f", "labels": ["fig:rop-opening"], "sha256": "bf161fc88d6748997761c268cb8585a4baa439a8a148beceb24e08132f4276f9", "kind": "mechanism", "alt": "Two rows. Above, a diamine and a diacid join to a piece of nylon 6,6, and water leaves. Below, a ring of seven atoms with an amide opens and becomes a piece of nylon 6, and nothing leaves. The two pieces of chain look nearly the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

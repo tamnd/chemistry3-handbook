@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure m1-12-check-which-opens from figs/M1/m1-12-check-which-opens.py, function f; fig:rop-check-which-opens -->
-<metadata id="m3-figure">{"name": "m1-12-check-which-opens", "source": "figs/M1/m1-12-check-which-opens.py", "function": "f", "labels": ["fig:rop-check-which-opens"], "sha256": "b2bdd587dd71432157e96545b17f7543cfca80366cb22b9d02343e7588a2c1c5", "kind": "graph", "alt": "Four rings. A: a ring of six with an ester group, heat 12.2 kilojoules for each mole. B: a ring of six carbon atoms with a double bond, strain 10.5. C: a ring of five with an ester group, heat 5.4. D: a ring of five carbon atoms with a double bond, strain 28.5."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-check-which-opens", "source": "figs/M1/m1-12-check-which-opens.py", "function": "f", "labels": ["fig:rop-check-which-opens"], "sha256": "7d2197f1006b526afc60c0c043894e8d28f593bcb770dfb325efdd3052830c1e", "kind": "graph", "alt": "Four rings. A: a ring of six with an ester group, heat 12.2 kilojoules for each mole. B: a ring of six carbon atoms with a double bond, strain 10.5. C: a ring of five with an ester group, heat 5.4. D: a ring of five carbon atoms with a double bond, strain 28.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure m1-12-five-rings-in-space from figs/M1/m1-12-five-rings-in-space.py, function f; fig:rop-five-in-space -->
-<metadata id="m3-figure">{"name": "m1-12-five-rings-in-space", "source": "figs/M1/m1-12-five-rings-in-space.py", "function": "f", "labels": ["fig:rop-five-in-space"], "sha256": "4d08db4a3d175521eb3ab8975580aa40a628d06978d39907e91680e94a152486", "kind": "molecule-3d", "alt": "Five ball and stick models of rings with 3, 4, 5, 6 and 8 carbon atoms and one double bond. The angles at the double bond are 63, 94, 112, 123 and 125 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-five-rings-in-space", "source": "figs/M1/m1-12-five-rings-in-space.py", "function": "f", "labels": ["fig:rop-five-in-space"], "sha256": "b127e4f33270ff09a225776767474b5af66d199185558139340ce7727f1c10bb", "kind": "molecule-3d", "alt": "Five ball and stick models of rings with 3, 4, 5, 6 and 8 carbon atoms and one double bond. The angles at the double bond are 63, 94, 112, 123 and 125 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

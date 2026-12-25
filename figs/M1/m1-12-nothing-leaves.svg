@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m1-12-nothing-leaves from figs/M1/m1-12-nothing-leaves.py, function f; fig:rop-nothing-leaves -->
-<metadata id="m3-figure">{"name": "m1-12-nothing-leaves", "source": "figs/M1/m1-12-nothing-leaves.py", "function": "f", "labels": ["fig:rop-nothing-leaves"], "sha256": "8a9eee69d34781f7419b8476eec87d18f3c53cb855fff7c861a9834403323b01", "kind": "apparatus", "alt": "Two balances. Left, the step route: the box with the chains stands higher than the box with the monomers, and drops of water lie beside it, 14 percent of the mass. Right, the ring route: the box with rings and the box with chains stand level."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-nothing-leaves", "source": "figs/M1/m1-12-nothing-leaves.py", "function": "f", "labels": ["fig:rop-nothing-leaves"], "sha256": "0b8ada80f999b475354107c848ff4f95b4237ec11878e5f51cbf5b5675495143", "kind": "apparatus", "alt": "Two balances. Left, the step route: the box with the chains stands higher than the box with the monomers, and drops of water lie beside it, 14 percent of the mass. Right, the ring route: the box with rings and the box with chains stand level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

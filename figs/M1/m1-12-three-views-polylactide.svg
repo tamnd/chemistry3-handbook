@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure m1-12-three-views-polylactide from figs/M1/m1-12-three-views-polylactide.py, function f; fig:rop-three-views -->
-<metadata id="m3-figure">{"name": "m1-12-three-views-polylactide", "source": "figs/M1/m1-12-three-views-polylactide.py", "function": "f", "labels": ["fig:rop-three-views"], "sha256": "891a1a4bd319a9c033c204c6fa45667b31333d3896144a333eaed383c1bce1b6", "kind": "three-views", "alt": "Three panels. Left: a clear cup with a green leaf on it. Middle: three bent chains of balls. Right: the repeat unit of polylactide between brackets, with an oxygen atom, a carbon atom with a methyl group, and a C=O group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-three-views-polylactide", "source": "figs/M1/m1-12-three-views-polylactide.py", "function": "f", "labels": ["fig:rop-three-views"], "sha256": "e7235d50217f3b0bf24bfa24756881344ba4722de5ed2b3f94a8c40356152ae7", "kind": "three-views", "alt": "Three panels. Left: a clear cup with a green leaf on it. Middle: three bent chains of balls. Right: the repeat unit of polylactide between brackets, with an oxygen atom, a carbon atom with a methyl group, and a C=O group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
